@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 490134ab5599396c
+CONTENT-HASH: 383c94116f576a00
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fy3-16-L3-03 Formula block — $E_\text{tot}$ is introduced in the chain without a word saying what it is (the energy the ice must take in). Add "where $E_\text{tot}$ is …" after the block. Not blocking.
+- [Minor] exercises.json fy3-16-L3-01 — "water at 20 °C" is plain text among LaTeX quantities — set $20\,{}^\circ\text{C}$.
+- [Minor] solutions.md fy3-16-L3-04 — "Wood: mass = …" sets the words outside the formula, leaving a leading "=" that wraps oddly at 390 px — write $m = \dfrac{…}{…} = 1866\,\text{kg}$.
+- [Minor] solutions.md fy3-16-L3-04 — the model answer for part c) starts in lower case — "Heating with wood is cheaper."
 
 ## Checked
-- Delta: the hand-stacked `array` numerator in the Formula block of fy3-16-L3-03 (16-22) was replaced by `X &= Y` rows with $E_\text{tot}$. Captures current for this hash (stamp.txt).
-- 1280 px, level 3, every solution open: fy3-16-open-exercises-L3-1280-4 (the 16-22 task, Given, Principle, start of Formula) and -5 (the whole Formula block, Conversions, Substitution, Answer, Reasonableness).
-- The seven rows align at "=". The final fraction has a single-line numerator and denominator, nothing is stacked by hand, and nothing is clipped or shrunk. The layout around the block is intact.
-- Not opened: 390 px solution captures. None exist, and the 360/390 layout check is covered by the packet's deterministic scope.
+- Delta: the changed tasks and solutions L3-01, L3-04.
+- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L3-04 also at 1280 px.
+- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4

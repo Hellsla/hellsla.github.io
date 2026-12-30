@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 4e1a211f752c40d9
+CONTENT-HASH: 98a704e581e14533
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-12/exercises/solutions.md (graph-reading task at @@ -34, Kaava) — "nopeus on $v = \dfrac{\Delta x}{\Delta t}$" is stated but the step does not say that $v_\text{A}$ and $v_\text{B}$ are read from the graph this way; "nopeudet luetaan kuvaajasta, $v = \Delta x/\Delta t$" ties it to Sijoitus.
-- solutions.md (bus, no meeting; Kaava) — "Sijoitetaan tämä välimatkaan ja sievennetään" jumps to $s_\text{min} = -x_{0\text{R}} - \dfrac{v^2}{2a}$; one intermediate row ($\tfrac12 a (v/a)^2 - x_{0\text{R}} - v \cdot v/a$) would let a student follow the simplification.
-- solutions.md (bus, first meeting) — saying that $x_{0\text{R}} < 0$ (the runner behind the bus) is why both roots are positive would make "pienempi juuri" self-explaining.
+- exercises.json:65 (L1-06) — "Kohtaamisen näkee vain (t,x)-kuvaajasta" is stricter than the new model answer, which allows areas together with the starting positions — "Leikkauspiste on kohtaaminen vain (t,x)-kuvaajassa".
+- solutions.md:129 (L1-06) — "Leikkauspiste ei ole kohtaaminen" is absolute, though the cars may happen to be at the same place — "ei kerro kohtaamisesta".
+- solutions.md:241 (L3-05) — 52,5 m followed by "noin 52 m" looks like wrong rounding; the value is 52.46 m — write 52,46 m.
+- solutions.md:174 (L2-07; repeated) — B's slower start alone does not show that A is ahead for the whole table — add that at 10 s A is at 120 m and B at 100 m.
+- solutions.md:233 (L3-05; repeated) — "auton nopeus verrataan" — "auton nopeutta verrataan".
 
 ## Checked
-- Hash 4e1a211f752c40d9 at the start and the end; since 062f457c28^ only solutions.md changed: `**Kaava:**` lines and five Sijoitus lines that now substitute into the general symbolic form (signed $v_\text{B}$: $2{,}0 - (-3{,}0)$, $6{,}0 - (-2{,}0)$; $s_\text{min}$ from the simplified formula; $t = v_\text{A}/a_\text{B}$ shown); numbers, answers, tolerances, tasks, ids, exercises.json and answers.py unchanged.
-- Recomputed: $t = 20/5{,}0 = 4{,}0\,\text{s}$; $40/8{,}0 = 5{,}0\,\text{s}$; $30/8{,}0 = 3{,}75\,\text{s}$; $s_\text{min} = 20 - 16 = 4{,}0\,\text{m}$ (same as the old $16 + 20 - 32$); $t = 6{,}0\,\text{s}$, $s_\text{max} = 36\,\text{m}$.
-- $s_\text{min} = -x_{0\text{R}} - v^2/(2a)$ and $s_\text{max} = \tfrac12 v_\text{A} t$ at equal speeds derived correctly; equal speeds give the extreme distance, not the meeting, as the brief's lesson says.
-- Every meeting task now starts from $x = x_0 + vt$ or $x = x_0 + v_0 t + \tfrac12 a t^2$, writes both position functions in one coordinate system and sets $x_\text{A} = x_\text{B}$ (the lesson's Kohtaamisehto); signs of velocities toward each other right (trains $D - v_2 t$, scooter $D - vt$).
-- Quadratic roots: bus/runner, scooter, car/cyclist and delayed-start ($\tau$) roots right; root choice justified.
-- Overtaking task: relative advance $\tfrac12 a t^2$ from $x_\text{h} - x_\text{k}$; consistent with Periaate.
-- Captures: none opened (fi-easy judged from text and the packet).
+- Mode: delta. The changed lines of L1-03, L1-06, L2-07 and L3-05 judged with their tasks; the rest stands on the previous PASS.
+- L1-03: the mean speed is half the final speed for uniform acceleration from rest; the condition is now stated. 24 m.
+- L1-06: areas plus starting positions do give a meeting from a (t,v) graph; exactly one option is correct.
+- L2-07: 36 m at 6.0 s, 32 m at 4.0 and 8.0 s. The two figures come from 2.0 m/s² and 6.0 s, as the new text says.
+- L3-05: τ = 7.243 s, t = 8.743 s, x = 52.46 m from both bodies, car 14.49 m/s = 52 km/h; the limit is reached 5.56 s after the car starts.
+- Captures not opened (text change). Hash the same at the start and the end.

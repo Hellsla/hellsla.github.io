@@ -209,7 +209,7 @@ Q &= (1115.683 - 938.272 \\
 \end{aligned}
 $$
 
-**Answer:** $37.84\,\text{MeV}$; the masses are given to the precision of a thousandth, so $37.841\,\text{MeV}$ is accepted too.
+**Answer:** $37.841\,\text{MeV}$, to the thousandth like the given masses.
 
 **Reasonableness:** Rounded, $1116 - 938 - 140 = 38$, close to the result. The energy is positive, so the decay is possible as far as energy is concerned, and it is only about $3\,\%$ of the rest energy of the lambda, because the products are almost as heavy.
 
@@ -423,7 +423,7 @@ $$. A common mistake would be to use only the mass of the antimatter, which woul
 
 **Answer:** $L_X = -1$. The result is an exact whole number. The particle with $q = +1$, $B = 0$ and $L = -1$ is an antilepton, that is the positron $e^+$: $\bar{\nu}_e + p \to n + e^+$.
 
-**Reasonableness:** The reaction is like beta plus decay: a proton turns into a neutron and a positron is produced. The experiment of Cowan and Reines observed precisely the $511\,\text{keV}$ photons produced in the annihilation of the positron and the capture of the neutron.
+**Reasonableness:** The reaction is like beta plus decay: a proton turns into a neutron and a positron is produced. The experiment of Cowan and Reines observed precisely the $511\,\text{keV}$ photons from the annihilation of the positron, and also the capture of the neutron.
 
 ## fy8-15-L3-04
 **Given:** photon energies from the table $0.662$; $1.173$; $1.332$; $1.461$ and $2.615\,\text{MeV}$; rest energy $m_e c^2 = 0.511\,\text{MeV}$ for both the electron and the positron

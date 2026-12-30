@@ -1,18 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: b65b3de4d420a42f
+CONTENT-HASH: 498e96b36acac536
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:384 — "In the spectrum of an instrument the peaks are at the frequencies of the harmonic series" holds for strings and open tubes only; a closed pipe has mainly odd harmonics, so its peaks are spaced $2f_1$ apart. — Add "a string or open-tube instrument", or "usually".
-- lesson.md:468 — The conditions name only the source's speed; a listener moving away also needs $v_\text{H} < v$. — Write "the speeds are less than the speed of sound".
-- inquiry.json `simulaatio.model` — "slowed down by about 400" is true only at *normal* (*slow* gives 800, *fast* 200). Taste only.
+- lesson.md:468 — only the source's speed is limited, but a listener moving away must also be slower than sound — "the speeds are less than the speed of sound" (same in Finnish).
+- lesson.md:542 — 55.32 Hz comes from the rounded intermediates; unrounded it is 55.31 Hz; the answer 55 Hz is unaffected.
+- inquiry.json:404 — "about 3.7 %, that is, about 75 Hz": 3.7 % of 2000 Hz is 74 Hz and the actual rise 76.8 Hz — "about 74 Hz, slightly more with the exact formula".
+- inquiry.json:107 — "the speed of the source": in the other situation the same slider sets the listeners' speed — "the speed of the source or the listeners".
 
 ## Checked
-- One script recomputed every number of the inquiry and the lesson with my own formulas; all match lesson-answers.py. Covered: experiments, predictions, worked example (341.10, 285.78, 55.32 Hz), find the error (659 Hz), transfer (2076.8 Hz; all its mistake values lie outside the tolerance), check 2 (342.9 m/s), retrieval, λ range, exit ticket.
-- sim.js: I derived the arrival-time geometry myself. The Doppler formula is never used, and the wavelength is $|v \mp v_\text{L}|T_0$. In Playwright, `simState` at u = 0, 34, 102 and 150 m/s equals the formulas in both situations. The measured keys are present, and the restart comes before the source and a listener meet.
-- Experiments: situation and f₀ are locked, only u varies, and the required speeds are reachable.
-- Every choice item has exactly one correct option, and every distractor's feedback gives the right mechanism (wavelength versus meeting rate, speed relative to the air).
-- Figures: compressions lie at the pressure peaks; the positions on the log scale are right; the spectrum bars sit at 220·n Hz; the beat figure has 12 and 14 cycles, so two beats; the beat task's loud moments are 0.25 s apart; the spectrum task's strongest peak is 400 Hz; the Doppler picture is correct.
-- The conditions (air at rest, motion along the line, speeds below v) are stated in the theory, the sim boxes and the worked example. The roadside versus on-line distinction is consistent everywhere.
-- Scope fits the slot, with the Doppler formulas as optional further information. Solutions are symbolic first, with justified rounding. The FFT resolution and the sampling statement are correct.
+- English against Finnish, text by text: same claims, conditions, numbers and formulas; the added note on the subscripts H and L is right.
+- Doppler values recomputed by solving arrival times numerically: 444 and 571 Hz for the moving source, 440 and 520 Hz for the moving listener; λ_A 0.765 and 0.595 m.
+- Simulation run on the English page gives the same values; its code uses no Doppler formula.
+- Recomputed: train 341.1, 285.8 and 55.3 Hz, violin 437 Hz, moped 586 and 659 Hz, buzzer 2077 Hz (mistakes 1929 and 2012 Hz), microphones 343 m/s, siren 0.49 m.
+- Spectrum task figure with its new axis "strength": peaks at 200–1000 Hz, strongest at 400 Hz; matches the question and feedback.
+- Beat task figure: tallest at 0, 0.25, 0.50, 0.75 and 1.00 s, so 4.0 Hz.
+- Theory figures viewed: pressure maxima at the compressions, hearing range, same period T, beat period, wavefront spacing in both Doppler cases.
+- Experiments: situation and f₀ locked, only the speed varies; measured keys exist in simState.
+- Choices: exactly one correct option each; feedback names the right mechanism.
+- Peak spacing f₁ (string, open pipe) and 2f₁ (closed pipe) stated with its condition; Doppler formulas marked as further information.

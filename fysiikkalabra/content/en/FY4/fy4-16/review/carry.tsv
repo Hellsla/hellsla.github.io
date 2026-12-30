@@ -10,3 +10,13 @@ date	reviewer	from	to	base	categories
 2026-11-21	science	c1dfda2de74048f1	3e0b8f7235f134e6	75794fc510c5	teacher-figure
 2026-11-21	pedagogy	c1dfda2de74048f1	3e0b8f7235f134e6	75794fc510c5	teacher-figure
 2026-11-21	visual	c1dfda2de74048f1	3e0b8f7235f134e6	75794fc510c5	teacher-figure
+2026-12-22	science	53c0b19efc77a393	ba8087153a2e14a5	0f92547858b7	teacher-text
+2026-12-22	pedagogy	53c0b19efc77a393	ba8087153a2e14a5	0f92547858b7	teacher-text
+2026-12-22	visual	53c0b19efc77a393	ba8087153a2e14a5	0f92547858b7	teacher-text
+2026-12-23	science	5bc66cd29ddf7464	2847a2ebfbf41d81	792000b1d05e	teacher-text
+2026-12-23	pedagogy	5bc66cd29ddf7464	2847a2ebfbf41d81	792000b1d05e	teacher-text
+2026-12-23	visual	5bc66cd29ddf7464	2847a2ebfbf41d81	792000b1d05e	teacher-text
+2026-12-23	science	5bc66cd29ddf7464	1a3a442edc5d95a7	792000b1d05e	teacher-figure,teacher-text
+2026-12-23	pedagogy	5bc66cd29ddf7464	1a3a442edc5d95a7	792000b1d05e	teacher-figure,teacher-text
+2026-12-23	visual	5bc66cd29ddf7464	1a3a442edc5d95a7	792000b1d05e	teacher-figure,teacher-text
+2026-12-23	visual	5bc66cd29ddf7464	69c184d929fcd140	792000b1d05e	answers,comments,teacher-figure,teacher-text

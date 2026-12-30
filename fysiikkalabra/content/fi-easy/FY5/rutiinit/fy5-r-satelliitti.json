@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Satelliitti ympyräradalla",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "*": "Satelliitti kiertää Maata ympyrärataa. Se on ${{h}}\\,\\text{km}$ korkeudella maan pinnasta. Maan säde on ${{R}}\\,\\text{km}$. Gravitaatiovakio kertaa Maan massa on $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
+   },
+   "kysymys": "Mikä on satelliitin ratanopeus (nopeus rataa pitkin)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $h={{h}}\\,\\text{km}$, $R={{R}}\\,\\text{km}$, $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$. Kysytty: ratanopeus $v$",
+    "**Periaate.** Vain gravitaatiovoima vaikuttaa. Se kääntää liikkeen ympyräradalle. Radan säde on $r=R+h$ (mitattuna Maan keskipisteestä).",
+    "**Kaava.** $r=R+h$, $\\gamma\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\dfrac{\\gamma M}{r}}$",
+    "**Muunnokset.** Muunna kilometrit metreiksi: $1\\,\\text{km}=1000\\,\\text{m}$",
+    "**Laskeminen.** $v=\\sqrt{\\dfrac{ 398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg} }{({{R}}+{{h}})\\cdot10^3\\,\\text{m}}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{km/s}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Matalalla radalla satelliitin nopeus on noin $8\\,\\text{km/s}$"
+   ],
+   "kuva_alt": "Kuvassa on Maa ja satelliitin ympyrärata. R on Maan säde. h on radan korkeus maan pinnasta. Kuva ei ole mittakaavassa."
+  },
+  "kiertoaika": {
+   "tilanne": {
+    "*": "Satelliitti kiertää Maata ympyrärataa. Se on ${{h}}\\,\\text{km}$ korkeudella maan pinnasta. Maan säde on ${{R}}\\,\\text{km}$. Gravitaatiovakio kertaa Maan massa on $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
+   },
+   "kysymys": "Kuinka kauan satelliitilta menee yhteen kierrokseen?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $h={{h}}\\,\\text{km}$, $R={{R}}\\,\\text{km}$, $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$. Kysytty: kiertoaika $T$",
+    "**Periaate.** Vain gravitaatiovoima vaikuttaa. Se kääntää liikkeen ympyräradalle. Radan säde on $r=R+h$ (mitattuna Maan keskipisteestä).",
+    "**Kaava.** $r=R+h$, $v=\\sqrt{\\dfrac{\\gamma M}{r}}$, $T=\\dfrac{2\\pi r}{v}$, $T=2\\pi\\sqrt{\\dfrac{r^3}{\\gamma M}}$",
+    "**Muunnokset.** Muunna kilometrit metreiksi: $1\\,\\text{km}=1000\\,\\text{m}$. Lopuksi $1\\,\\text{min}=60\\,\\text{s}$",
+    "**Laskeminen.** $T=2\\pi\\sqrt{\\dfrac{(({{R}}+{{h}})\\cdot10^3\\,\\text{m})^3}{ 398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg} }}$",
+    "**Vastaus.** $T={{a}}\\,\\text{min}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Matalalla radalla yksi kierros kestää noin puolitoista tuntia."
+   ],
+   "kuva_alt": "Kuvassa on Maa ja satelliitin ympyrärata. R on Maan säde. h on radan korkeus maan pinnasta. Kuva ei ole mittakaavassa."
+  }
+ },
+ "virheet": {
+  "ilman-r": "Radan säde alkaa Maan keskipisteestä: $r=R+h$, ei pelkkä $h$.",
+  "ilman-kaksipii": "Yhden kierroksen matka on kehän pituus $2\\pi r$."
+ }
+}

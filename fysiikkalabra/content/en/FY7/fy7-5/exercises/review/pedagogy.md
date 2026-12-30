@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 93b99db3b9e06085
+CONTENT-HASH: e5f851505ac9c006
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md L1-03 and L2-10 (rod task) — F_s is Finnish sähköinen; use F_e.
-- solutions.md L3-05 (A_a), L2 flux-graph task (e_ka) — Finnish subscripts a and ka; use A_pulse / e_avg (same in the task text).
-- Carried: L3-05 is the heaviest task; L3-01 vertical-component hint.
+- none
 
 ## Checked
-- Delta: Formula rows now run basic law, derived formula, symbolic simplification, then Substitution uses the last symbolic form; symbols match between rows.
-- Rod, flip-coil, cart and pulse solutions: Φ, ΔΦ, e, N, k, a keep one meaning from Formula to Substitution.
-- Aligned blocks render in the source (packet diff shows them flattened only).
-- Paragraph splits keep content.
-- Language checked: en.
+- Delta: common-mistake feedback added to 11 numeric tasks (solutions.md wording is teacher-approved).
+- Each trigger value matches a realistic error: side length as area (42), one turn only (0.0075, 3.75), N forgotten (54, 18), inverted ratio (0.36), a single area (16, 64), voltage given as current (0.6), km/h unconverted (15.24), one flux instead of the reversal (100), rectangular pulse (0.12).
+- Each message names the error and points to the repair without stating the answer.
+- No trigger value falls within the accepted tolerance of its correct answer.

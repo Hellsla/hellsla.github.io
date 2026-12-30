@@ -55,17 +55,17 @@ def scale_task():
 
 def exposure():
     """Kaava: the daily reference time (the time in which the dose of the upper action value accumulates) against the level, 85 ... 100 dB in 3 dB steps (bars to scale)."""
-    f = Fig("fy516-exposure", 340, "Pylväskuvaaja mittakaavassa: päivittäinen vertailuaika t tunteina melutason L funktiona. "
+    f = Fig("fy516-exposure", 340, "Pylväskuvaaja mittakaavassa: päivittäinen vertailuaika t v tunteina melutason L funktiona. "
             "Melutasolla 85 dB aika on 8 tuntia, 88 dB 4 tuntia, 91 dB 2 tuntia, 94 dB 1 tunti, 97 dB 0,5 tuntia ja 100 dB "
             "0,25 tuntia. Jokainen kolmen desibelin nousu puolittaa pylvään korkeuden.")
     ax = Axes(f, (96, 300), (470, 56), x=(82, 101), y=(0, 9), xticks=[85, 88, 91, 94, 97, 100], yticks=[2, 4, 6, 8],
-              xlabel=r"L\ (\text{dB})", ylabel=r"t\ (\text{h})", origin_label=False)
+              xlabel=r"L\ (\text{dB})", ylabel=r"t_\text{v}\ (\text{h})", origin_label=False)
     for L in (85, 88, 91, 94, 97, 100):
         t = t_allowed(L)
         xa, xb = ax.X(L - 0.7), ax.X(L + 0.7)
         f.rect(xa, ax.Y(t), xb - xa, ax.Y(0) - ax.Y(t), COLD, INK, 1.5, 2)
         f.tex(ax.X(L), ax.Y(t) - 18, fi(t), "middle", COLD)
-    f.tex(296, 94, r"+3\,\text{dB} \;\Rightarrow\; t : 2", "start")
+    f.tex(296, 94, r"+3\,\text{dB} \;\Rightarrow\; t_\text{v} : 2", "start")
     return f.svg()
 
 
@@ -87,14 +87,14 @@ def control():
     for k in range(4):
         f.line(48 + 6 * k, 138, 48 + 6 * k, 252, GRAIN, 1.5)
     # waves leaving the enclosure: weakened
-    for r, op in ((70, 0.9), (100, 0.6)):
+    for r, op in ((70, 0.9), (102, 0.6)):
         f.path(f"M{n(100 + r * math.cos(math.radians(-50)))},{n(195 + r * math.sin(math.radians(-50)))} "
                f"A{r},{r} 0 0 1 {n(100 + r * math.cos(math.radians(10)))},{n(195 + r * math.sin(math.radians(10)))}",
                stroke=COLD, w=3, extra=f'stroke-opacity="{op}" stroke-linecap="round"')
     # path: barrier, waves bend over its top
     f.rect(292, 120, 18, 140, ALUMINIUM, INK, 2.5, 2)
     f.line(214, 260, 386, 260, INK, 2.5)
-    for r in (34, 60):
+    for r in (34, 66):
         f.path(f"M{n(301 + r)},{120} A{r},{r} 0 0 1 {n(301 + r * math.cos(math.radians(50)))},{n(120 + r * math.sin(math.radians(50)))}",
                stroke=COLD, w=3, extra='stroke-opacity="0.45" stroke-linecap="round"')
     for x in (230, 262):
@@ -113,8 +113,8 @@ def control():
 def room():
     """Tilan akustiikka: direct sound and two reflected rays (ceiling, floor) from a loudspeaker to a listener."""
     f = Fig("fy516-room", 340, "Kaavakuva huoneesta sivulta, ei mittakaavassa. Vasemmalla kaiutin, oikealla kuulijan pää samalla "
-            "korkeudella. Suora ääni kulkee vaakasuoraan kaiuttimesta kuulijaan. Katkoviivoilla piirretyt heijastuneet äänet "
-            "kulkevat katon ja lattian kautta: ne heijastuvat pinnoista heijastuslain mukaan ja saapuvat kuulijalle pidemmän "
+            "korkeudella. Suora ääni kulkee vaakasuoraan kaiuttimesta kuulijaan. Heijastuneet äänet kulkevat "
+            "katkoviivaa pitkin kattoon ja lattiaan ja niistä yhtenäistä nuolta pitkin kuulijalle: ne heijastuvat pinnoista heijastuslain mukaan ja saapuvat kuulijalle pidemmän "
             "matkan jälkeen eli myöhemmin kuin suora ääni.")
     f.rect(40, 60, 520, 240, GLASS, INK, 3, 2)
     f.rect(40, 290, 520, 10, SAND, INK, 2)
@@ -189,7 +189,7 @@ def transducers():
     def unit(dx, mirror_cone):
         # magnet with its centre pole and the coil around the pole (cross-section)
         f.rect(dx + 40, 120, 60, 100, IRON, INK, 2.5, 3)
-        f.rect(dx + 100, 155, 40, 30, IRON, INK, 2.5)
+        f.rect(dx + 100, 155, 26, 30, IRON, INK, 2.5)             # the pole ends before the cone or membrane, which must move
         f.rect(dx + 116, 145, 20, 10, COPPER, INK, 1.5)
         f.rect(dx + 116, 185, 20, 10, COPPER, INK, 1.5)
         for xw in (dx + 120, dx + 132):
@@ -205,18 +205,20 @@ def transducers():
     f.tex(232, 58, r"\text{kartio}", "middle")
     f.tex(146, 262, r"\text{kela}", "start")
     f.tex(126, 302, r"\text{vaihtovirta}", "middle")
-    f.tex(150, 348, r"\text{sähkö} \to \text{liike} \to \text{ääni}", "middle")
+    f.tex(150, 338, r"\text{sähkö} \to \text{liike}", "middle")
+    f.tex(150, 366, r"\to \text{ääni}", "middle")
     # microphone membrane and incoming sound
     f.rect(436, 100, 8, 140, ALUMINIUM, INK, 2, 2)
     for r in (56, 86, 116):
         a = math.radians(32)
-        f.path(f"M{n(640 - r * math.cos(a))},{n(170 - r * math.sin(a))} A{r},{r} 0 0 0 {n(640 - r * math.cos(a))},{n(170 + r * math.sin(a))}",
+        f.path(f"M{n(626 - r * math.cos(a))},{n(170 - r * math.sin(a))} A{r},{r} 0 0 0 {n(626 - r * math.cos(a))},{n(170 + r * math.sin(a))}",
                stroke=COLD, w=3, extra='stroke-linecap="round"')
     f.tex(450, 26, r"\text{mikrofoni}", "middle")
     f.tex(372, 100, r"\text{magneetti}", "middle")
     f.tex(452, 262, r"\text{kalvo}", "start")
     f.tex(426, 302, r"\text{jännite}", "middle")
-    f.tex(450, 348, r"\text{ääni} \to \text{liike} \to \text{sähkö}", "middle")
+    f.tex(450, 338, r"\text{ääni} \to \text{liike}", "middle")
+    f.tex(450, 366, r"\to \text{sähkö}", "middle")
     return f.svg()
 
 

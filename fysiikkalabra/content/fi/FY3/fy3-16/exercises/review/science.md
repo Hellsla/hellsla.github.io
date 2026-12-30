@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 746496959811ec08
+CONTENT-HASH: cb78c6596a4e2b0f
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:167 (fy3-16-L3-03), carried over: the energy conducted through the wall still sits under $Q_\text{luovutettu}$ together with the drinks' heat. As an energy balance this is right, and the Periaate already says it exactly ("seinän läpi tuleva energia sekä juomien luovuttama energia"). Writing the first row as $Q_\text{vastaanotettu} = E + Q_\text{luovutettu}$ would match the Periaate.
+- exercises/solutions.md:12, 32, 57, 74, 105, 121, 139, 160, 303 (Annettu) — 's', 'r' or 'c' is said to come 'taulukosta', but the task text gives it — write 'tehtävässä annettu' as in L1-01.
 
 ## Checked
-- I read the changed Kaava block on disk (solutions.md:163–172). There is no array numerator any more, and the total energy is named $E_\text{yht}$.
-- The chain is correct:
-  - $Q_\text{vastaanotettu} = m(c_\text{jää}\Delta T_\text{jää} + s)$.
-  - $P = UA\Delta T$ and $E = Pt$, so $Q_\text{luovutettu} = E + cm_\text{j}\Delta T_\text{j}$.
-  - $E_\text{yht} = UA\Delta T\,t + cm_\text{j}\Delta T_\text{j}$ is the same quantity with $E$ substituted.
-  - The balance then gives $m = E_\text{yht}/(c_\text{jää}\Delta T_\text{jää} + s)$, the last symbolic form, which the Sijoitus evaluates.
-- I recomputed with my own formulas: $(486\,000 + 50\,280)/355\,000 = 1{,}511\,\text{kg}$. The Vastaus $1{,}6\,\text{kg}$ is rounded up as an "at least" value, as the guardrail and the house rule require.
-- The model's conditions are stated: the inside stays at $0\,{}^\circ\text{C}$, so the wall's power is constant, and the ice warms from $-10\,{}^\circ\text{C}$ before it melts.
-- No Sijoitus, answer or answers.py value changed.
-- The hash was the same at the start and the end.
+- Full review: every task, option, feedback, solution and answers.py.
+- All 21 numeric answers recomputed from the task texts with own formulas; all agree with exercises.json and answers.py within tolerance.
+- Limit values: L2-01 1,617 kg to 1,7 kg and L3-03 1,511 kg to 1,6 kg are rounded up with the reason; the tolerances reject 1,6 and 1,5 kg.
+- L2-06: least-squares slope −99,8 kWh/K, zero at 20,1 °C; UA = 139 W/K; the point (−8 °C; 2810 kWh) is on the line and is named as no measurement.
+- L2-05: interval efficiencies 82, 75 and 70 %; the growing heat loss is the right cause.
+- L3-02: the check of whether the ice melts comes first, and the 0 °C case is stated. L3-05: 21,32 GJ, 592 kW, freezing 85 %.
+- L3-04: 5443 kWh, 816,5 € and 335,9 €; break-even wood price 0,44 €/kg.
+- Multiple choice (L1-06, L1-07, L2-08): one right option each, every feedback's physics is right.
+- Figures heating-line and melting-curve viewed on the page: read-off points match the tasks; 220 kJ = 20,2 + 200,4 kJ.
+- Hash the same at the start and the end.

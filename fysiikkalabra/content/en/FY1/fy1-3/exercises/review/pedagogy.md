@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0316364d9101fcb8
+CONTENT-HASH: ab4c768a4569dc84
 
 ## Blocking
 
 ## Polish
-- exercises.json fy1-3-L1-10: the tub volume must be assumed, not given; level 1 is acceptable because the solution gives the bucket anchor (15 buckets), but a hint in the task such as "a bucket holds about 10 l" would be fairer.
-- Solution Reasonableness: "a couple of adults" is an odd comparison; "two adults" is clearer.
+- content/en/FY1/fy1-3/exercises/exercises.json:477 — L3-06: the new summary lets a) and c) be answered by copying its sentences (distance and time accuracy, loose connector, later result). The text is teacher-approved (B 629) — if it is revisited, have a) and c) ask what these facts mean for the claim.
 
 ## Checked
-- New exercise judged in full; the rest of the set was fixed in round 1 and not re-read line by line.
-- Level 1 fits (one given conversion rate and one assumed volume); no repeat of the worked example.
-- Rules: 150 l, range 100…250 l gives 10^2 kg throughout (R2); reference mantissa 1.5 (R1).
-- Each wrong option names a real error and computes it (one bottle, one bucket, 10 m^3 pool); feedback numbers check.
-- Solution has all seven steps, including "no conversion needed".
-- Options fit 360 px.
+- New common-mistake feedbacks: each value matches the named slip; they prompt a repair without giving the answer.
+- L2-05: the added answer-box sentence removes the ambiguity about what to type.
+- L3-06 b) still needs the student's own calculation; the error type and its justification in c) are not disclosed.
+- Solutions: the B series rounding (0.55 to 0.6 ml), the error divided by the true time, and the removed tolerance note can all be followed.

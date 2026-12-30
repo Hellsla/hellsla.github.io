@@ -48,6 +48,28 @@ def jobs_of(text):
     return out
 
 
+def workflow_errors(text):
+    """Why a workflow file would not parse (GitHub then runs no job at all). With PyYAML the file is parsed; CI's Python has none,
+    so an unquoted `name:` holding ': ' (the mistake that happened) is also looked for by line, outside `run: |` blocks."""
+    out, block = [], None
+    for n, l in enumerate(text.split("\n"), 1):
+        indent = len(l) - len(l.lstrip())
+        if block is not None:
+            if not l.strip() or indent > block: continue
+            block = None
+        m = re.match(r"^(\s*(?:- )?)[\w-]+:\s+[|>][+-]?\s*$", l)
+        if m: block = len(m.group(1)); continue
+        m = re.match(r"^\s*(?:- )?name:\s+([^\"'{|>\[].*)$", l)
+        if m and re.search(r": |:$", m.group(1).split(" #")[0]): out.append(f"line {n}: unquoted ': ' in a name")
+    try:
+        import yaml
+    except ImportError:
+        return out
+    try: yaml.safe_load(text)
+    except yaml.YAMLError as e: out.append(str(e).replace("\n", " "))
+    return out
+
+
 def commands(job_lines):
     """The commands of a job's `run:` steps, in order (see the docstring)."""
     out, i = [], 0
@@ -120,15 +142,19 @@ for n, cs in jobs.items():
 dup_in_job = {n: [c for c in set(cs) if cs.count(c) > 1 and c not in ON_PURPOSE] for n, cs in jobs.items()}
 check("no job repeats a command", not any(dup_in_job.values()), str(dup_in_job))
 
+COMMON = {"checks-17": "common"}   # beside its shards, a job of its own for the part that is not divided (116.3)
 # work queue 83 (B 437): a check divided between the jobs of a matrix (`--shard "${{ matrix.shard }}"`) has the shards 0/n … n-1/n, every one of them once, and the command runs once per shard
 for n, l in J.items():
     if n not in jobs: continue
     flagged = [c for c in commands(l) if SHARD_FLAG in c]
     sh = matrix_shards(l)
+    if n in COMMON:
+        check(f"{n}: the matrix has the job {COMMON[n]} once, beside the shards", (sh or []).count(COMMON[n]) == 1, str(sh))
+        sh = [x for x in sh or [] if x != COMMON[n]]
     check(f"{n}: a command with the shard flag has a matrix of shards 0/k … k-1/k, each once", not flagged or (sh is not None and len(sh) >= 2 and sh == [f"{i}/{len(sh)}" for i in range(len(sh))]), f"{flagged} {sh}")
     check(f"{n}: a matrix of shards has a command that takes the shard", sh is None or bool(flagged), str(sh))
     check(f"{n}: every check that is divided takes the shard and no other check of the job does by accident", not flagged or all(c.startswith("python scripts/") for c in flagged))
-SPLIT = {"checks-8": "python scripts/rutiini.py check", "checks-9": "python scripts/test_rutiini.py", "checks-11": "python scripts/test_inquiry.py", "checks-12": "python scripts/test_tarkka.py", "figrow": "python scripts/test_fig_row.py"}
+SPLIT = {"checks-8": "python scripts/rutiini.py check", "checks-9": "python scripts/test_rutiini.py", "checks-11": "python scripts/test_inquiry.py", "checks-12": "python scripts/test_tarkka.py", "checks-17": "python scripts/test_oppituntikalvot.py", "figrow": "python scripts/test_fig_row.py"}
 for n, c in SPLIT.items():
     check(f"{n}: {c} runs with the shard flag in a matrix of at least two shards (it is one check divided, not dropped)", c + SHARD_FLAG in "\n".join(commands(J[n])) and len(matrix_shards(J[n]) or []) >= 2, str(matrix_shards(J[n])))
 # the scripts accept --shard i/n (their own tests: test_ci_parallel.py for the units, the scripts' own parse)
@@ -234,7 +260,7 @@ check("site: makes the grading page before the upload", "palautus_tasks.py" in S
 check("site: needs mode and plan, runs unless a draft", set(needs_of(J["site"]) or []) == {"mode", "plan"} and any("mode != 'draft'" in l for l in J["site"] if l.startswith("    if:")))
 
 # 83.4b: who opens what. site/ readers wait for plan, download it and verify it before their first check; preview/ readers the same with build-preview
-SITE_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "figrow", "layout"}
+SITE_READERS = {"vastauskentat", "checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "figrow", "layout"}
 PREVIEW_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "sims", "simtext"}
 for n in sorted(SITE_READERS | PREVIEW_READERS):
     cs, L = commands(J[n]), "\n".join(J[n])
@@ -257,6 +283,16 @@ for n in ("checks-1", "checks-4", "checks-8", "checks-9", "checks-11", "checks-1
     check(f"{n} downloads no build artifact", "name: built-" not in "\n".join(J[n]))
 check("checks-15 is gone: the determinism check is build-site-b and qa's manifest comparison (the former check is not lost)", "checks-15" not in J)
 every = set(J) - {"qa"}
+# a built artifact is downloaded only through .github/actions/download-built (mainin run 51168134023: a download ended silently without its files)
+wf = (pathlib.Path(__file__).resolve().parents[2] / ".github/workflows/fysiikkalabra-ci.yml").read_text()
+act = (pathlib.Path(__file__).resolve().parents[2] / ".github/actions/download-built/action.yml").read_text()
+check("every built-site / built-preview download goes through the retrying action", not re.findall(r"actions/download-artifact@v4[^\n]*\n(?:        if: [^\n]*\n)?        with: \{ name: built-", wf) and wf.count("uses: ./.github/actions/download-built") >= 20)
+tries = act.split("- uses: actions/download-artifact@v4")[1:]
+check("download-built: three attempts, the last one may fail the job", len(tries) == 3 and all("continue-on-error: true" in t for t in tries[:2]) and "continue-on-error" not in tries[2], str(len(tries)))
+# one build date per run: every job that builds the site takes the commit's time (luvut.py today()), so two renders of a commit cannot differ by the day
+for n in ("plan", "build-preview", "build-site-b"):
+    L = "\n".join(J[n])
+    check(f"{n} sets SOURCE_DATE_EPOCH from the commit before it builds", 'SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)' in L and L.index("SOURCE_DATE_EPOCH=") < L.index("scripts/build.py"))
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 check("inquiry waits for mode and plan only (its workers build their pages)", (needs_of(J["inquiry"]) or []) == ["mode", "plan"], str(needs_of(J["inquiry"])))
 check("layout waits for mode and plan only (plan uploads the site it opens)", (needs_of(J["layout"]) or []) == ["mode", "plan"], str(needs_of(J["layout"])))
@@ -301,6 +337,18 @@ check("deploy: the deploy's `site` is uploaded by the site job on every push run
 D = (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text()
 check("deploy: publishes the `site` artifact of the run's own head_sha after a passed run (a scoped run's site is whole)", "workflow_run.head_sha" in D and "name: site" in D and "conclusion == 'success'" in D and "event != 'pull_request'" in D)
 check("the deploy workflow never cancels a deploy that is running", "cancel-in-progress: false" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text())
+
+# work queue 83 (CI throughput): a full-history checkout leaves out large old blobs (a third of the time of a full fetch), and never every blob
+CO = [l for l in text.splitlines() if "fetch-depth: 0" in l and not l.lstrip().startswith("#")]
+check("checkout: every full-history checkout has filter blob:limit=100k (the text files of the history come with the fetch; blob:none would fetch them one by one)",
+      bool(CO) and all("filter: 'blob:limit=100k'" in l for l in CO), str([l.strip() for l in CO if "filter: 'blob:limit=100k'" not in l]))
+
+# an invalid workflow file never runs, so this test cannot save it in CI: run it before pushing a workflow change (work queue 102.3)
+BAD = "jobs:\n  a:\n    steps:\n      - name: the index (work queue 86.1): cases\n        run: x\n"
+check("yaml: a step name with an unquoted ': ' is found", workflow_errors(BAD) != [], "not found")
+check("yaml: a quoted name and a run block with ': ' pass", workflow_errors('jobs:\n  a:\n    steps:\n      - name: "x: y"\n        run: |\n          echo name: a: b\n') == [], str(workflow_errors('jobs:\n  a:\n    steps:\n      - name: "x: y"\n        run: |\n          echo name: a: b\n')))
+for f in sorted(WF.parent.glob("*.yml")):
+    check(f"yaml: {f.name} parses", workflow_errors(f.read_text(encoding="utf-8")) == [], str(workflow_errors(f.read_text(encoding="utf-8"))))
 
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)

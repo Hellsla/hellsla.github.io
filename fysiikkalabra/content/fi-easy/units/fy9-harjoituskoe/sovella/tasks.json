@@ -683,7 +683,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Silmä jatkaa taittuneita säteitä suoraan taaksepäin. Siksi säteet näyttävät tulevan matalammalta."
+              "detail": "Silmä jatkaa taittuneita säteitä suoraan taaksepäin. Siksi säteet näyttävät tulevan valaisimen todellisen paikan yläpuolelta."
             }
           ]
         }
@@ -1027,7 +1027,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuri teho muuttuu rengossa keskimäärin sisäenergiaksi?",
+          "text": "Kuinka suuri teho muuttuu renkaassa keskimäärin sisäenergiaksi?",
           "answer": {
             "value": 1.06,
             "unit": "mW",
@@ -1274,7 +1274,7 @@
           "id": "a",
           "kind": "graph",
           "points": 6,
-          "text": "Esitä mittaukset kuvaajana. Sovita mittauksiin malli.",
+          "text": "Esitä mittaukset kuvaajana. Sovita mittauksiin malli. Jatka mallia kuvaajassa syvyyteen $6{,}0\\,\\text{km}$. Kerro myös, mitä sovitteen vakiot tarkoittavat.",
           "criteria": [
             {
               "key": "graph_axes",
@@ -1506,7 +1506,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Suora ei kulje origon kautta. Selitä, mistä tämä johtuu. Osa jousen omasta massasta värähtelee ikään kuin punnuksen mukana. Määritä kuvaajasta, kuinka suuri tämä osa on.",
+          "text": "Suora ei kulje origon kautta. Selitä, mistä tämä johtuu. Osa jousen omasta massasta värähtelee ikään kuin punnuksen mukana. Määritä kuvaajasta, kuinka monta grammaa tämä osa on.",
           "answer": {
             "value": 20.5,
             "unit": "g",

@@ -1,9 +1,10 @@
 {
-  "intro": "Kolme tehtävää kokoaa moduulin liikkeen, voimien, energian ja liikemäärän. Jokaisessa päätät itse, mitkä lait ja mallit tilanteeseen sopivat, ja perustelet valintasi.",
+  "intro": "Kolme tehtävää kokoaa moduulin liikkeen, voimien, energian ja liikemäärän. Jokaisessa päätät itse, mitkä lait ja mallit tilanteeseen sopivat, ja perustelet valintasi. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy4-s1",
       "title": "Suksivoiteiden vertailu",
+      "rasti": true,
       "source": "simulated",
       "source_note": "Aineisto on laskettu malleista, eikä se ole oikean mittauksen tulos. Ensimmäisessä taulukossa kiihtyvyys on vakio; toisessa kiihtyvyys pienenee nopeuden kasvaessa ilmanvastuksen takia. Kumpaankin on lisätty pientä satunnaista vaihtelua mittauksen tapaan.",
       "text": "Hiihtoseuran valmentaja vertaa kahta liukuvoidetta, A ja B. Sama hiihtäjä, jonka massa varusteineen on $72\\,\\text{kg}$, laskee kummallakin voiteella samaa tasaista rinnettä, jonka kaltevuuskulma on $4{,}0^\\circ$. Hiihtäjä seisoo suorana eikä työnnä sauvoilla. Rinteen sivulla oleva kamera kuvaa laskut, ja hiihtäjän nopeus määritetään videolta sekunnin välein. Ajanotto alkaa, kun hiihtäjä ohittaa lähtömerkin.\n\n| $t\\ (\\text{s})$ | $v_\\text{A}\\ (\\text{m/s})$ | $v_\\text{B}\\ (\\text{m/s})$ |\n|---|---|---|\n| $0$ | $2{,}10$ | $1{,}90$ |\n| $1$ | $2{,}52$ | $2{,}12$ |\n| $2$ | $2{,}86$ | $2{,}42$ |\n| $3$ | $3{,}31$ | $2{,}62$ |\n| $4$ | $3{,}63$ | $2{,}90$ |\n| $5$ | $4{,}06$ | $3{,}09$ |\n| $6$ | $4{,}40$ | $3{,}40$ |\n| $7$ | $4{,}86$ | $3{,}59$ |\n| $8$ | $5{,}23$ | $3{,}86$ |\n\nIlmanvastuksen vaikutuksen arvioimiseksi hiihtäjä laski voiteella A vielä kuusi kertaa samaa rinnettä eri kohdista lähtien, jolloin hän ohitti rinteen keskellä olevan mittausvälin eri nopeuksilla. Jokaisesta laskusta määritettiin mittausvälin nopeus $v$ ja kiihtyvyys $a$ niin lyhyeltä matkalta, että nopeus muuttui sillä vain vähän.\n\n| $v\\ (\\text{m/s})$ | $a\\ (\\text{m/s}^2)$ |\n|---|---|\n| $2{,}0$ | $0{,}43$ |\n| $3{,}0$ | $0{,}41$ |\n| $4{,}5$ | $0{,}36$ |\n| $6{,}0$ | $0{,}30$ |\n| $7{,}5$ | $0{,}20$ |\n| $9{,}0$ | $0{,}10$ |",
@@ -74,7 +75,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta merkitystä suoran pisteestä, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen.",
+              "tag": "graph",
               "points": 1,
               "detail": "Kiihtyvyydet suorien kulmakertoimina: $a_\\text{A} \\approx 0{,}39\\,\\text{m/s}^2$ ja $a_\\text{B} \\approx 0{,}245\\,\\text{m/s}^2$."
             },
@@ -94,7 +96,8 @@
               "detail": "Molempien voiteiden kertoimet on laskettu samalla tavalla."
             },
             {
-              "key": "units_precision",
+              "text": "Annoin kitkakertoimet ilman yksikköä ja pyöristin ne lähtötietojen tarkkuuden mukaan.",
+              "tag": "math",
               "points": 1,
               "detail": "$\\mu_\\text{A} \\approx 0{,}030$ ja $\\mu_\\text{B} \\approx 0{,}045$, ilman yksikköä."
             }
@@ -112,7 +115,8 @@
               "detail": "Esimerkiksi kulmakertoimen lukemisen epävarmuus $\\pm 0{,}02\\,\\text{m/s}^2$ muuttaa kitkakerrointa vain noin $\\pm 0{,}002$, mikä on paljon vähemmän kuin voiteiden ero $0{,}015$."
             },
             {
-              "key": "error_sources",
+              "text": "Nimesin ilmanvastuksen virhelähteeksi ja kirjoitin, että se tekee lasketusta kitkakertoimesta todellista suuremman.",
+              "tag": "experiment",
               "points": 1,
               "detail": "Ilmanvastus pienentää kiihtyvyyttä, joten laskettu kitkakerroin on todellista suurempi; nopeammassa laskussa A vaikutus on suurempi."
             },
@@ -127,7 +131,7 @@
           "id": "e",
           "kind": "graph",
           "points": 5,
-          "text": "Piirrä lisämittauksen $(v, a)$-kuvaaja. Määritä kuvaajasta kiihtyvyys, joka hiihtäjällä olisi ilman ilmanvastusta, ja arvioi sen avulla, kuinka paljon ilmanvastus muutti c-kohdan kitkakerrointa $\\mu_\\text{A}$.",
+          "text": "Piirrä lisämittauksen $(v, a)$-kuvaaja. Määritä kuvaajasta kiihtyvyys, joka hiihtäjällä olisi ilman ilmanvastusta, ja arvioi sen avulla, kuinka paljon ilmanvastus muutti c-kohdan kitkakerrointa $\\mu_\\text{A}$. Poistaisiko mäenlaskujen toistaminen tämän virheen?",
           "answer": [
             {
               "name": "a0",
@@ -157,12 +161,14 @@
               "detail": "Pisteisiin on sovitettu kaareva käyrä, joka loivenee pienillä nopeuksilla; suora ei sovi pisteistöön."
             },
             {
-              "key": "graph_read",
+              "text": "Jatkoin käyrää nopeuteen $v = 0$ ja luin kiihtyvyyden $a_0$ pystyakselilta.",
+              "tag": "graph",
               "points": 1,
               "detail": "Käyrää on jatkettu nopeuteen $v = 0$, ja sen leikkauskohta pystyakselilla on luettu: $a_0 \\approx 0{,}45\\,\\text{m/s}^2$."
             },
             {
-              "key": "error_sources",
+              "text": "Laskin $a_0$:n avulla, että $\\mu_\\text{A}$ on $0{,}022\\text{–}0{,}026$, ja kirjoitin, että ilmanvastus suurensi c-kohdan arvoa eikä toistaminen poista tätä virhettä.",
+              "tag": "experiment",
               "points": 1,
               "detail": "$\\mu_\\text{A} \\approx 0{,}024$. Ilmanvastus on systemaattinen virhe: se suurensi c-kohdan arvoa noin $0{,}006$:lla, mikä on enemmän kuin lukemisen epävarmuus $0{,}002$ mutta vähemmän kuin voiteiden ero $0{,}015$, eikä toistaminen poista sitä."
             }
@@ -180,6 +186,7 @@
     {
       "id": "fy4-s2",
       "title": "Vaijeriliuku",
+      "rasti": true,
       "source": "example",
       "source_note": "Vaijeriliuku ja mittaustulos ovat keksittyjä esimerkkejä.",
       "text": "Leirikeskuksen vaijeriliu'ussa laskija roikkuu valjaissa pyörillä kulkevan vaunun alla ja liukuu teräsvaijeria pitkin rinteen yli. Lähtölava on $15{,}0\\,\\text{m}$ korkeammalla kuin jarrun alkukohta, ja vaijeria on lähtölavalta jarrun alkuun $180\\,\\text{m}$. Laskija lähtee levosta. Jarrun alusta eteenpäin vaijeri on lähes vaakasuora, ja siinä jousijarru pysäyttää laskijan.\n\nOhjaaja kertoo laskijoille: ”Jarrulle tullaan yli $60\\,\\text{km/h}$:n vauhdilla.” Tutkamittarilla mitattiin jarrun alussa $62\\,\\text{kg}$:n laskijan nopeudeksi $11{,}2\\,\\text{m/s}$.",
@@ -196,7 +203,7 @@
           },
           "criteria": [
             {
-              "text": "Valitsee mekaanisen energian säilymisen ja perustelee sen: kun kitka ja ilmanvastus jätetään pois, vain paino tekee työtä, koska vaijerin voima on kohtisuorassa liikettä vastaan.",
+              "text": "Käytin mekaanisen energian säilymistä ja kirjoitin syyksi, että ilman kitkaa ja ilmanvastusta vain paino tekee työtä, koska vaijerin voima on kohtisuorassa liikettä vastaan.",
               "tag": "transfer",
               "points": 1
             },
@@ -224,7 +231,7 @@
           },
           "criteria": [
             {
-              "text": "Selittää eron: kitka ja ilmanvastus tekevät negatiivista työtä, joten mekaaninen energia pienenee, ja käyttää siksi mekaniikan energiaperiaatetta.",
+              "text": "Kirjoitin, että kitka ja ilmanvastus tekevät negatiivista työtä, joten mekaaninen energia pienenee, ja käytin siksi mekaniikan energiaperiaatetta.",
               "tag": "transfer",
               "points": 1
             },
@@ -280,17 +287,18 @@
           "text": "Toinen ohjaaja väittää: ”Painava laskija ei tule yhtään nopeammin, koska kitkakin kasvaa massan mukana.” Arvioi kummankin ohjaajan mallia. Kumman arvion mukaan jarru kannattaa mitoittaa?",
           "criteria": [
             {
-              "text": "Osoittaa, että jos koko vastusvoima olisi verrannollinen massaan, massa supistuisi energiayhtälöstä ja nopeus olisi sama $11{,}2\\,\\text{m/s}$ kuin kevyellä laskijalla.",
+              "text": "Näytin, että jos koko vastusvoima olisi verrannollinen massaan, massa supistuisi ja nopeus olisi sama $11{,}2\\,\\text{m/s}$ kuin kevyellä laskijalla.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Erittelee vastusvoimat: vaunun pyörien kitka kasvaa tukivoiman ja siten massan mukana, mutta ilmanvastus riippuu nopeudesta ja laskijan koosta eikä massasta.",
+              "text": "Erottelin vastusvoimat: pyörien kitka kasvaa massan mukana, mutta ilmanvastus riippuu nopeudesta ja laskijan koosta eikä massasta.",
               "tag": "concept",
               "points": 1
             },
             {
-              "key": "assumptions",
+              "text": "Kirjoitin, että todellinen nopeus on kahden arvion välissä, ja miksi kumpikin arvio poikkeaa siitä.",
+              "tag": "transfer",
               "points": 1,
               "detail": "Todellinen nopeus on arvioiden välissä: c-kohdan arvio on liian suuri, koska kitka kasvaa massan mukana, ja toisen ohjaajan arvio liian pieni, koska ilmanvastus ei kasva massan mukana."
             },
@@ -312,6 +320,7 @@
     {
       "id": "fy4-s3",
       "title": "Peräänajo liikennevaloissa",
+      "rasti": true,
       "source": "example",
       "source_note": "Onnettomuus ja raportin luvut ovat keksittyjä esimerkkejä.",
       "text": "Henkilöauto A seisoo punaisissa valoissa, ja sen kuljettaja painaa jarrua. Takaa tuleva auto B ajaa sen perään. Autot kiilautuvat toisiinsa kiinni ja liukuvat yhdessä suoraan eteenpäin, kunnes ne pysähtyvät. Kummankin auton pyörät ovat lukossa koko liukumisen ajan.\n\nPoliisin raportista:\n\n- auton A massa kuljettajineen $1250\\,\\text{kg}$ ja auton B massa kuljettajineen $1700\\,\\text{kg}$\n- autojen yhteinen liukumamatka törmäyskohdasta pysähtymiseen $4{,}2\\,\\text{m}$ vaakasuoralla, kuivalla asfaltilla\n- lukossa olevien renkaiden ja tien välinen kitkakerroin $0{,}75$\n- nopeusrajoitus $40\\,\\text{km/h}$; auton B kuljettaja kertoo ajaneensa alle $40\\,\\text{km/h}$:n nopeudella.",
@@ -328,7 +337,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee mallin: liukuessa autoja hidastaa vain kitka $\\mu (m_\\text{A} + m_\\text{B}) g$, koska tukivoima on vaakasuoralla tiellä yhtä suuri kuin paino.",
+              "text": "Kirjoitin, että liukuessa autoja hidastaa vain kitka $\\mu (m_\\text{A} + m_\\text{B}) g$, koska vaakasuoralla tiellä tukivoima on painon suuruinen.",
               "tag": "transfer",
               "points": 1
             },
@@ -361,7 +370,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, miksi liikemäärä säilyy lähes: törmäys on lyhyt ja autojen väliset voimat ovat paljon suurempia kuin kitka, joten kitkan impulssi törmäyksen aikana on pieni.",
+              "text": "Kirjoitin, että törmäys on lyhyt ja autojen väliset voimat ovat paljon kitkaa suuremmat, joten kitkan impulssi on pieni ja liikemäärä säilyy lähes.",
               "tag": "transfer",
               "points": 1
             },
@@ -417,17 +426,17 @@
           "text": "Selitä, miksi lähelle takaraivoa säädetty niskatuki vähentää niskavammoja peräänajossa ja miksi hieman joustava selkänoja on parempi kuin täysin jäykkä.",
           "criteria": [
             {
-              "text": "Selittää hitaudella: selkänoja työntää vartaloa eteenpäin, mutta pää pyrkii jatkamaan entisellä nopeudellaan, kunnes niska vetää sen mukaan, jolloin niska taipuu taaksepäin.",
+              "text": "Kirjoitin, että selkänoja työntää vartaloa eteenpäin, mutta pää jatkaa hitautensa vuoksi entisellä nopeudellaan, joten niska taipuu taaksepäin, kunnes se vetää pään mukaan.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että lähellä oleva niskatuki antaa päälle saman nopeuden muutoksen yhtä aikaa vartalon kanssa, joten niskan ei tarvitse välittää suurta voimaa.",
+              "text": "Kirjoitin, että lähellä oleva niskatuki antaa päälle saman nopeuden muutoksen yhtä aikaa vartalon kanssa, joten niskan ei tarvitse välittää suurta voimaa.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Perustelee impulssilla: nopeuden muutos on sama, mutta joustava selkänoja pidentää aikaa $\\Delta t$, joten keskimääräinen voima $F_\\text{ka} = m\\,\\Delta v : \\Delta t$ pienenee.",
+              "text": "Kirjoitin, että nopeuden muutos on sama mutta joustava selkänoja pidentää aikaa $\\Delta t$, joten keskimääräinen voima $F_\\text{ka} = m\\,\\Delta v : \\Delta t$ pienenee.",
               "tag": "communication",
               "points": 1
             }

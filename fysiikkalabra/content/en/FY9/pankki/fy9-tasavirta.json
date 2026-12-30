@@ -125,7 +125,7 @@
    "choices": [
     {
      "text": "$0.15\\,\\text{A}$, because the lamps use up half of the current.",
-     "feedback": "Current is not used up in the lamps. They change electrical energy into light and heat, but as much charge passes through them as enters them."
+     "feedback": "Current is not used up in the lamps. They change electrical energy into light and internal energy, but as much charge passes through them as enters them."
     },
     {
      "text": "$0\\,\\text{A}$, because the lamps use up all of the current.",

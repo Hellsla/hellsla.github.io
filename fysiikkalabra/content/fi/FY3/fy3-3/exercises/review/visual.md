@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1fa2d7945c0c3eaf
+CONTENT-HASH: d7f777e5ac044f5c
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (Kaava steps re-broken into aligned rows with quad continuations in 3-13 and the mittaus task). Captures in content/fi/FY3/fy3-3/review/shots; exercise captures at 1280 px only.
-- fy3-3-open-exercises-L3-1280-5 (Kaava with three formula blocks and Sijoitus sums, continuation rows legible), L3-1280-6 (Sijoitus/Vastaus/Järkevyys), L2-1280-2 (3-13 Kaava, graph with ticks and units).
-- Equals signs aligned, nothing clipped, surrounding layout intact.
+- Delta: cards 3-4, 3-5, 3-10, 3-12, 3-18 (graph and reading text) at 390 px, solutions open; 3-18 also at 1280 px.
+- Figure change is its description only; drawing intact.
+- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

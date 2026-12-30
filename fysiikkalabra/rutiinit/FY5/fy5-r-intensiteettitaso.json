@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "fy5-r-intensiteettitaso",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-15"
+ ],
+ "taito": "intensiteettitaso",
+ "siemen": 20261717,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "taso",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "I": {
+     "yksikko": "mW/m^2",
+     "sn": 3
+    },
+    "O": {
+     "yksikko": "pW/m^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "mittaus",
+     "alue": {
+      "I": [
+       "0.0110",
+       "8.90"
+      ],
+      "O": [
+       "1.00",
+       "1.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "10 * lg(I / O)",
+    "yksikko": "dB",
+    "sn": [
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ei-kymmenta",
+     "kaava": "lg(I * 1000000000 / O)"
+    },
+    {
+     "id": "ln",
+     "kaava": "10 * ln(I * 1000000000 / O)"
+    },
+    {
+     "id": "milli",
+     "kaava": "10 * lg(I * 1000000000000 / O)"
+    }
+   ]
+  },
+  {
+   "id": "intensiteetti",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "L": {
+     "yksikko": "dB",
+     "sn": 3
+    },
+    "O": {
+     "yksikko": "pW/m^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "mittaus",
+     "alue": {
+      "L": [
+       "70.5",
+       "98.5"
+      ],
+      "O": [
+       "1.00",
+       "1.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "O * 10^(L / 10)",
+    "yksikko": "mW/m^2",
+    "sn": [
+     "L"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ilman-milli",
+     "kaava": "O * 10^(L / 10) / 1000000000000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "taso",
+   "syote": {
+    "I": "0.320",
+    "O": "1.00"
+   },
+   "vastaus": "85.1"
+  },
+  {
+   "variantti": "taso",
+   "syote": {
+    "I": "0.0110",
+    "O": "1.00"
+   },
+   "vastaus": "70.4"
+  },
+  {
+   "variantti": "taso",
+   "syote": {
+    "I": "8.90",
+    "O": "1.00"
+   },
+   "vastaus": "99.5"
+  },
+  {
+   "variantti": "taso",
+   "syote": {
+    "I": "1.45",
+    "O": "1.00"
+   },
+   "vastaus": "91.6"
+  },
+  {
+   "variantti": "intensiteetti",
+   "syote": {
+    "L": "85.0",
+    "O": "1.00"
+   },
+   "vastaus": "0.316"
+  },
+  {
+   "variantti": "intensiteetti",
+   "syote": {
+    "L": "70.5",
+    "O": "1.00"
+   },
+   "vastaus": "0.0112"
+  },
+  {
+   "variantti": "intensiteetti",
+   "syote": {
+    "L": "98.5",
+    "O": "1.00"
+   },
+   "vastaus": "7.08"
+  },
+  {
+   "variantti": "intensiteetti",
+   "syote": {
+    "L": "91.2",
+    "O": "1.00"
+   },
+   "vastaus": "1.32"
+  }
+ ]
+}

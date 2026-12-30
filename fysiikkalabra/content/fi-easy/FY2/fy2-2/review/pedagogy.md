@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 03ad264fc835e129
+CONTENT-HASH: 44e65a4f3604d803
+
 ## Blocking
+- none
 
 ## Polish
-- inquiry.json (akun energia -vaihtoehdon palaute) — "yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)" on raskas ja "lämpöenergian määrä" jää epäselväksi — esim. "Akun kemiallinen energia pienenee yhtä paljon kuin valon, äänen ja lämmön energia yhteensä kasvaa. Lopulta kaikki muuttuu lämpöenergiaksi."
-- Tulos-vaiheessa (aiemmasta raportista) "pyöristetään tulokseen" → "pyöristetään arvoon".
+- content/fi-easy/FY2/fy2-2/inquiry.json:314 — sulkulauseke "(lopulta kaikki lämpöenergiaa)" on S2-lukijalle vaikea — "Lopulta myös valo ja ääni muuttuvat lämpöenergiaksi."
+- content/fi-easy/FY2/fy2-2/lesson.md:48 — "Omena painaa noin $0{,}1\,\text{kg}$" on arkikieltä — "Omenan massa on noin $0{,}1\,\text{kg}$."
+- content/fi-easy/FY2/fy2-2/inquiry.json:59 — päivän ruoka on simulaatiossa arvio, ei taulukkoarvo — "Lukuarvot kumoavat tämän: …"
+
 ## Checked
-- Esimerkin Järkevyys-lause "Se sopii voimalaitosketjuun." on selkeämpi kuin edellinen "Voimalaitoksissa niin on."; sisältö ja laskut ennallaan.
-- Joule-kappaleesta poistettu lupauslause ("Tässä luvussa opit...") ei jätä aukkoa; kappale toimii omenaesimerkkinä ja kuva seuraa heti.
-- Palauteteksti korjaa väärinkäsityksen (energia ei kasva uutena) ja nimeää energian muuntumisen; ei paljasta vastausta ennen sitoutumista.
-- Muutokset eivät kosketa ennusteita, koetta, tehtäviä tai tikettiä.
+- Ennusteet edeltävät näyttöä; tikapuiden arvot voivat kumota väärät vaihtoehdot.
+- Painikkeet siirtävät tarkasti yhden kymmenpotenssin; lukema on luettava 390 px:ssä.
+- Kuvat ovat selittämiensä kappaleiden vieressä; esimerkki on vaiheistettu.
+- Selkeä suomi: lyhyet lauseet, käsitteet selitetty (systeemi, energiaketju).
+- Alun kysymykseen vastataan; tehtäväsarjaa ei arvioitu.

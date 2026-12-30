@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9d79209e497bd7e5
+CONTENT-HASH: ee7aadffa02e5030
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Round 2 delta; overwrites the round-1 report (hash 730ce4b24a881528).
-- Grammar fix "kolme/kaksi ensimmäistä" confirmed in fi, fi-easy (and en wording) sources and in the fi 360 capture (pyorista-2 solution).
-- Trailing-zero line present in fi, fi-easy, en and renders without clipping at 360 px (fi capture); the round-1 trailing-zero polish item is addressed by the juoksija t range 50-99 (template).
-- Quotient principle "epätarkimmassa luvussa" in fi, fi-easy, en; no new issues.
-- Captures were opened for fi 360 only; the rest was checked from the source.
+- Delta: the quotient variant's conditions now also exclude s = 200…600 m, and one test input changed from 600 to 601. Only number rows are removed; layout and texts are unchanged.
+- Judged from the diff: no new rendering or captures this time. The layout was last rendered at 360 px (fi, en, fi-easy) in the previous delta review.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

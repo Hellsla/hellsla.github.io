@@ -119,7 +119,7 @@ Mittaa pituus ripustuskohdasta kuulan keskipisteeseen. Keskipistettä on vaikea 
 Tee tarkistusmittaus päämittauksesi pisimmällä pituudella, jolta sinulla on jo tulos tavallisella kuulalla ja pienellä kulmalla. Mittaa samalla pituudella kymmenen heilahduksen aika kolme kertaa:
 
 - toisella kuulalla, jonka massa on selvästi erilainen, kun vedät sen sivuun enintään noin kymmenesosan heilurin pituudesta
-- tavallisella kuulalla, kun vedät sen sivuun noin kuusikymmentä prosenttia heilurin pituudesta, jolloin kulma on noin $40^\circ$ ($\sin 40^\circ \approx 0{,}64$). Suurella kulmalla heilahdus vaimenee nopeammin, joten mittaa harvempien heilahdusten aika.
+- tavallisella kuulalla, kun vedät sen sivuun noin kuusikymmentä prosenttia heilurin pituudesta, jolloin kulma on noin $40^\circ$ ($\sin 40^\circ \approx 0{,}64$). Suurella kulmalla heilahdus vaimenee nopeammin, joten aloita ajanotto heti ensimmäisestä alimman kohdan ohituksesta. Mittaa silti kymmenen heilahduksen aika, jotta pieni ero jaksonajoissa erottuu ajanoton epävarmuudesta.
 
 Punnitse molemmat kuulat. Jos toinen kuula on eri kokoinen, säädä langan pituutta niin, että pituus kuulan keskipisteeseen pysyy samana. Kirjaa tulokset samanlaiseen taulukkoon, jossa ensimmäisessä sarakkeessa on pituuden sijasta kuula ja kulma.
 :::
@@ -220,7 +220,7 @@ T = T_0\left(1 + \frac{\theta^2}{16}\right)
 missä $T_0 = 2\pi\sqrt{\dfrac{l}{g}}$ on pienten kulmien mallin jaksonaika ja heilahduskulma $\theta$ on radiaaneina. Piirrä kuvaaja, joka on mallin mukaan suora, ja tarkista, noudattavatko mittauksesi mallia. Millä heilahduskulmalla jaksonajan kasvu ylittää jaksonajan epävarmuuden?
 
 ::: tuki O OO
-**Vihjeitä.** Valitse pystyakselille jaksonaika $T$ ja vaaka-akselille heilahduskulman neliö $\theta^2$. Mallin mukaan kuvaaja on suora, jonka vakiotermi on $T_0$ ja kulmakerroin $\dfrac{T_0}{16}$. Muunna asteet radiaaneiksi: $\theta\ (\text{rad}) = \dfrac{\pi}{180^\circ}\cdot\theta\ (^\circ)$. Kulman voit mitata kulmamittarilla ripustuskohdasta tai laskea kuulan vaakasuorasta siirtymästä $x$: $\sin\theta = \dfrac{x}{l}$. Suurilla kulmilla heilahdus pienenee ilmanvastuksen takia nopeammin, joten mittaa harvempien heilahdusten aika ja kirjaa, kuinka paljon kulma pieneni mittauksen aikana.
+**Vihjeitä.** Valitse pystyakselille jaksonaika $T$ ja vaaka-akselille heilahduskulman neliö $\theta^2$. Mallin mukaan kuvaaja on suora, jonka vakiotermi on $T_0$ ja kulmakerroin $\dfrac{T_0}{16}$. Muunna asteet radiaaneiksi: $\theta\ (\text{rad}) = \dfrac{\pi}{180^\circ}\cdot\theta\ (^\circ)$. Kulman voit mitata kulmamittarilla ripustuskohdasta tai laskea kuulan vaakasuorasta siirtymästä $x$: $\sin\theta = \dfrac{x}{l}$. Suurilla kulmilla heilahdus pienenee ilmanvastuksen takia nopeammin, joten aloita ajanotto heti ensimmäisestä alimman kohdan ohituksesta. Mittaa silti kymmenen heilahduksen aika ja kirjaa, kuinka paljon kulma pieneni mittauksen aikana.
 :::
 
 ## Arvioi omaa työtäsi

@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Tutkit vuoristoradan simulaatiota ja löydät kaksi asiaa. Ilman vastusvoimaa nopeus laakson pohjalla ei riipu massasta eikä radan muodosta. Vastusvoiman kanssa mekaaninen energia pienenee täsmälleen vastusvoiman työn $-F s$ verran. Sen jälkeen johdetaan, että kokonaisvoiman työ on liike-energian muutos. Lisäksi paino ja kitka erotetaan konservatiiviseksi ja ei-konservatiiviseksi voimaksi.",
   "learn": [
-    "selittämään, milloin mekaaninen energia säilyy ja miksi se muuttuu, kun kitka tai ilmanvastus tekee työtä.",
+    "selittämään, milloin mekaaninen energia säilyy ja mihin se muuttuu, kun kitka tai ilmanvastus tekee työtä.",
     "laskemaan nopeuden tai korkeuden mekaanisen energian säilymislailla.",
     "laskemaan muiden voimien kuin painon tekemän työn energiaperiaatteella."
   ],
@@ -83,7 +83,7 @@
         {
           "text": "Vastusvoiman ja koko kuljetun matkan tulon $F_\\text{vast}\\,s$ verran.",
           "correct": true,
-          "feedback": "Oikein. Mallin arvoissa vastusvoima on $200\\,\\text{N}$ ja kuljettu matka $45{,}9\\,\\text{m}$. Ne antavat työn $-9{,}19\\,\\text{kJ}$, ja mekaaninen energia pienenee täsmälleen $9{,}19\\,\\text{kJ}$. Vaunu nousee vain $7{,}66\\,\\text{m}$:n korkeudelle."
+          "feedback": "Oikein. Mallin arvoissa vastusvoima on $200\\,\\text{N}$ ja kuljettu matka $45{,}9\\,\\text{m}$. Ne antavat työn $-9{,}19\\,\\text{kJ}$, ja mekaaninen energia pienenee $9{,}19\\,\\text{kJ}$. Vaunu nousee vain $7{,}66\\,\\text{m}$:n korkeudelle."
         },
         {
           "text": "Vastusvoiman ja lähtökorkeuden tulon $F_\\text{vast}\\,h_1$ verran.",
@@ -115,11 +115,11 @@
         },
         {
           "text": "Suoralla radalla, koska jyrkkä rinne kiihdyttää enemmän.",
-          "feedback": "Jyrkkä rinne kiihdyttää enemmän, mutta lyhyemmän matkan. Painon tekemä työ on $mgh$ reitistä riippumatta, joten liike-energia pohjalla on sama. Mallin arvoissa vaunu kulkee pohjalla $14{,}0\\,\\text{m/s}$ kummallakin radalla."
+          "feedback": "Jyrkkä rinne kiihdyttää keskimäärin enemmän, mutta lyhyemmän matkan. Painon tekemä työ on $mgh$ reitistä riippumatta, joten liike-energia pohjalla on sama. Mallin arvoissa vaunu kulkee pohjalla $14{,}0\\,\\text{m/s}$ kummallakin radalla."
         },
         {
           "text": "Kaarevalla radalla, koska sen rinne on pidempi ja vaunu kiihtyy pidempään.",
-          "feedback": "Pidempi rinne on myös loivempi, joten kiihtyvyys on pienempi. Painon tekemä työ riippuu vain korkeuserosta. Mallin arvoissa nopeus pohjalla on $14{,}0\\,\\text{m/s}$ kummallakin radalla."
+          "feedback": "Pidempi rinne on myös keskimäärin loivempi, joten kiihtyvyys on keskimäärin pienempi. Painon tekemä työ riippuu vain korkeuserosta. Mallin arvoissa nopeus pohjalla on $14{,}0\\,\\text{m/s}$ kummallakin radalla."
         }
       ]
     },
@@ -127,7 +127,7 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Simulaatiossa vuoristoradan vaunu rullaa laakson läpi. Vasemmalla on tilannekuva mittatolppineen. Oikealla ovat vaunun energiat palkkeina samassa mittakaavassa.",
+      "text": "Simulaatiossa vuoristoradan vaunu rullaa laakson läpi. Näet tilannekuvan mittatolppineen. Näet myös vaunun energiat palkkeina samassa mittakaavassa.",
       "howto": "Valitse lähtökorkeus $h_1$, vastusvoima $F_\\text{vast}$, vaunun massa ja radan muoto. Paina *Käynnistä*. Vaunu lähtee levosta ja liikkuu, kunnes se pysähtyy ensimmäisen kerran. Silloin lukemiin tulevat kaksi arvoa. Toinen on nopeus laakson pohjan keskellä $v_\\text{pohja}$. Toinen on korkeus $h_2$, jolle vaunu nousi. *Alusta* palauttaa vaunun lähtökohtaan. *Nopeus* hidastaa tai nopeuttaa liikettä, mutta lukemat eivät muutu.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Vaunu on pistemäinen kappale, joka pysyy radalla. Laakson pohja on $6\\,\\text{m}$ pitkä ja vaakasuora. Rinteet ovat joko $21\\,\\text{m}$:n säteisiä kaaria tai suoria $45^\\circ$:n rinteitä. Suoran rinteen ja pohjan liitoskohta oletetaan niin loivasti pyöristetyksi, ettei vaunun nopeus muutu siinä. Vastusvoima $F_\\text{vast}$ kuvaa vierimisvastusta eli pyörien ja radan vastusta sekä ilmanvastusta yhdessä. Se on vakiosuuruinen ja osoittaa aina liikettä vastaan. Radan tukivoima on kohtisuorassa liikettä vastaan, joten se ei tee työtä.",
       "calc": "Vaunun liike lasketaan Newtonin toisesta laista radan suunnassa pienin aika-askelin. Energiat lasketaan vaunun tilasta. Potentiaalienergia on $E_\\text{p} = mgh$, missä $h$ on korkeus laakson pohjasta. Liike-energia on $E_\\text{k} = \\tfrac{1}{2} mv^2$, ja $g = 9{,}81\\,\\text{m/s}^2$. Mekaaninen energia on $E_\\text{mek} = E_\\text{k} + E_\\text{p}$, ja $\\Delta E_\\text{mek}$ on sen muutos lähtöhetkestä. Vastusvoiman työ lasketaan määritelmästä $W = -F_\\text{vast}\\,s$, missä $s$ on radalla kuljettu matka. Palkeissa $W$ on negatiivinen, joten se piirretään nollatasosta alaspäin."
@@ -250,7 +250,7 @@
           {
             "text": "$\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$: mekaaninen energia pienenee vastusvoiman työn verran.",
             "correct": true,
-            "feedback": "Oikein. Esimerkiksi mallin arvoilla $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} = 9{,}19\\,\\text{kJ}$ ja $\\Delta E_\\text{mek} = -9{,}19\\,\\text{kJ}$. Tämä on energiaperiaate: $\\Delta E_\\text{mek} = W$."
+            "feedback": "Oikein. Esimerkiksi mallin arvoilla $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} \\approx 9{,}2\\,\\text{kJ}$ ja $\\Delta E_\\text{mek} = -9{,}19\\,\\text{kJ}$. Tämä on energiaperiaate: $\\Delta E_\\text{mek} = W$."
           },
           {
             "text": "$\\Delta E_\\text{mek}$ on yhtä suuri kuin $-F_\\text{vast}\\,h_1$.",
@@ -323,14 +323,14 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, milloin vaunun mekaaninen energia säilyy. Selitä myös, kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole.",
+      "prompt": "Selitä simulaation lukemien avulla, milloin vaunun mekaaninen energia säilyy. Selitä myös, kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole. Kerro myös, mihin mekaaninen energia muuttuu vastusvoiman vaikuttaessa.",
       "criteria": [
         "Vastaus kertoo, että ilman vastusvoimaa vaunu nousi lähtökorkeudelle. Mekaaninen energia siis säilyi.",
-        "Vastaus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran. Vastaus käyttää omaa mittausriviä.",
+        "Vastaus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran. Vastaus käyttää omaa simulaation lukemien riviä.",
         "Vastaus selittää, miksi massalla ei ole väliä: sekä potentiaalienergia että liike-energia ovat verrannollisia massaan.",
         "Vastaus kertoo, että hävinnyt mekaaninen energia muuttui sisäenergiaksi eikä kadonnut."
       ],
-      "model": "Kokeessa 1 vastusvoimaa ei ollut. Mallin arvoissa nopeus pohjalla oli $14{,}0\\,\\text{m/s}$ sekä $400\\,\\text{kg}$:n että $800\\,\\text{kg}$:n vaunulla. Vaunu nousi takaisin $10{,}0\\,\\text{m}$:n korkeuteen, joten mekaaninen energia säilyi. Massa ei vaikuta, koska yhtälön $mgh = \\tfrac{1}{2} mv^2$ molemmat puolet ovat verrannollisia massaan. Siitä saadaan $v = \\sqrt{2gh}$. Kokeessa 2 vastusvoima $200\\,\\text{N}$ vaikutti $45{,}9\\,\\text{m}$:n matkan. Mekaaninen energia pieneni $9{,}19\\,\\text{kJ}$, mikä on täsmälleen $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m}$. Vaunu nousi vain $7{,}66\\,\\text{m}$:n korkeuteen. Mekaaninen energia pienenee siis vastusvoiman tekemän työn verran, $\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$. Hävinnyt mekaaninen energia muuttui pyörien, kiskojen ja ilman sisäenergiaksi."
+      "model": "Kokeessa 1 vastusvoimaa ei ollut. Mallin arvoissa nopeus pohjalla oli $14{,}0\\,\\text{m/s}$ sekä $400\\,\\text{kg}$:n että $800\\,\\text{kg}$:n vaunulla. Vaunu nousi takaisin $10{,}0\\,\\text{m}$:n korkeuteen, joten mekaaninen energia säilyi. Massa ei vaikuta, koska yhtälön $mgh = \\tfrac{1}{2} mv^2$ molemmat puolet ovat verrannollisia massaan. Siitä saadaan $v = \\sqrt{2gh}$. Kokeessa 2 vastusvoima $200\\,\\text{N}$ vaikutti $45{,}9\\,\\text{m}$:n matkan. Mekaaninen energia pieneni $9{,}19\\,\\text{kJ}$, mikä sopii tuloon $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} \\approx 9{,}2\\,\\text{kJ}$. Vaunu nousi vain $7{,}66\\,\\text{m}$:n korkeuteen. Mekaaninen energia pienenee siis vastusvoiman tekemän työn verran, $\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$. Hävinnyt mekaaninen energia muuttui pyörien, kiskojen ja ilman sisäenergiaksi."
     },
     {
       "id": "theory",

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 79d96816f2860c14
+CONTENT-HASH: 16a67769c64d0f28
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim canvas, kettle state — the label "$P_\text{h} = 200\,\text{W}$ (lämpö)" looks slightly wider spaced than "1,8 kW" on the same canvas; check that fP gives the same thin space everywhere (not caused by this diff).
-- [Minor] the motor and LED states are not in the standard captures (only the lamp is); I looked at them only through my own renders of the preview, so the capture set could include a second device.
+- [Minor] lang/fi.json `sims.fy2-4.sisaan_valo` (solar panel, 360 px, seen in own render) — "auringonvalo" crosses the device box outline; still readable, older than this change — place this label like P_o (move it lower when wider than the room left of the box) in assets/sims/fy2/fy2-4/sim.js:122.
 
 ## Checked
-- review/shots/fy2-4-sim-390.png and fy2-4-lab-1280.png (lamp): new light card, soft shadows, chevrons inside the arrows, glowing bulb; labels (LaTeX, in colour), readout, controls and closed boxes intact, no clipping or overflow at 390 or 1280 px.
-- My own 1280 px renders of the canvas from preview/fy2-4.html for the kettle, car engine and solar panel (the motor and LED states were not opened): arrow widths still proportional to power (kettle: wide green, thin orange), colours still carry the meaning (grey in, green useful, orange loss), chevrons point along the flow, device icons clear and not cluttered, labels do not collide with the shading.
-- Diff read: the visual redesign, the language-aware decimal sign (Finnish output unchanged) and the comments; no text or figure outside the canvas changed.
+- Delta. Captures: exp-koe-1-390-1, exp-koe-2-390-1 (new intro wording, P_o label above the arrow), sim-390, sim-1280, contact-2.
+- Own 360 px renders of the preview simulation, all six devices (kettle and motor also at maximum): the P_o label clears the other labels and arrows; no label–label overlap or clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

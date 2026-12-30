@@ -28,7 +28,7 @@
 
 **Substitution:** $A = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{24.0\,\text{h} / 6.01\,\text{h}} = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{3.9933} = 600\,\text{MBq} \cdot 0.062789 = 37.67\,\text{MBq}$
 
-**Answer:** $38\,\text{MBq}$, two significant figures, because the activity $600\,\text{MBq}$ is given with two or three significant figures.
+**Answer:** $38\,\text{MBq}$, two significant figures. The final zeros of $600\,\text{MBq}$ may or may not be significant, so the result is not stated more precisely than this.
 
 **Reasonableness:** In a day almost exactly four half-lives pass, and $600\,\text{MBq} : 16 = 37.5\,\text{MBq}$. In reality the activity is even smaller, because part of the tracer leaves in the urine.
 
@@ -67,7 +67,7 @@
 **Reasonableness:** The energy is very small: it would warm the tumour by only about $0.0005\,\text{K}$. The effect is based on the energy arriving as ionisations that break DNA, not on warming.
 
 ## fy8-14-L1-05
-**Given:** initial activity $A_0 = 37\,\text{kBq}$, half-life of americium-241 $T_{1/2} = 432\,\text{a}$, time $t = 100\,\text{a}$
+**Given:** initial activity $A_0 = 37\,\text{kBq}$, half-life of americium-241 $T_{1/2} = 433\,\text{a}$, time $t = 100\,\text{a}$
 
 **Asked:** the activity $A$ in kilobecquerels
 
@@ -77,7 +77,7 @@
 
 **Conversions:** Not needed: the time and the half-life are both in years.
 
-**Substitution:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 432\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0.23148} = 37\,\text{kBq} \cdot 0.85176 = 31.52\,\text{kBq}$
+**Substitution:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 433\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0.23095} = 37\,\text{kBq} \cdot 0.85208 = 31.53\,\text{kBq}$
 
 **Answer:** $32\,\text{kBq}$, two significant figures like the activity $37\,\text{kBq}$.
 
@@ -219,7 +219,7 @@ $$
 
 **Answer:** about $8.9$, two significant figures like the half-value thicknesses $1.8\,\text{cm}$ and $0.27\,\text{cm}$.
 
-**Reasonableness:** The calcification is about $3.7$ half-value thicknesses, whereas soft tissue would have been about $0.56$, so beam B is halved about three more times: $2^3 = 8$. At low energy the contrast is large, and this is why even small calcifications show up in mammography.
+**Reasonableness:** The calcification is about $3.7$ half-value thicknesses, whereas soft tissue would have been about $0.56$, so beam B goes through about three more halvings than beam A: $2^3 = 8$. At low energy the contrast is large, and this is why even small calcifications show up in mammography.
 
 ## fy8-14-L3-03
 **Given:** half-value thickness of lead for photons of $511\,\text{keV}$ $d_{1/2} = 3.9\,\text{mm}$, share that gets through ${I : I_0} = 5.0\,\% = 0.050$
@@ -252,7 +252,7 @@ $$
 
 **Principle:** A positron is a charged particle, so it stops in the tissue within a few millimetres and annihilates with an electron. At that moment its momentum is almost zero, so the annihilation produces two photons that leave in opposite directions and have the same energy $E_\gamma = m_e c^2 = 511\,\text{keV}$.
 
-**Model answer:** The positron annihilates with an electron into two photons in opposite directions, and the line segment joining them passes through the source. The detector registers the photons at the same time, and the source lies on this segment. The intersection of many segments reveals the position of the tracer.
+**Model answer:** The positron annihilates with an electron into two photons in opposite directions, and the line segment joining them passes through the source. The detector registers the photons at the same time, and the source lies on this segment. An image calculated from many segments reveals the position of the tracer.
 
 The detector does not register the positron itself, because it stops in the tissue; it is electrically charged and does not travel straight out. The energy of the photons is always $511\,\text{keV}$, so it does not tell the depth but only that an annihilation has taken place.
 
@@ -395,7 +395,7 @@ The dose of the PET part, $4.2\,\text{mSv}$, is of the same order of magnitude a
 
 **Principle:** If the radiation is attenuated according to the half-value thickness, every additional layer of equal thickness reduces the count rate by the same factor. The count rate is proportional to the intensity of the radiation reaching the detector, so $R = R_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, and the unknown thickness has to be solved with a logarithm.
 
-**Reading the graph:** The count rates of all the plates are read from the table. In part a) the ratios are calculated: $689 : 1006 = 0.685$, $468 : 689 = 0.679$, $327 : 468 = 0.699$ and $221 : 327 = 0.676$. They are almost the same, about $0.68$, although the measurement has small random variation.
+**Reading the table:** The count rates of all the plates are read from the table. In part a) the ratios are calculated: $689 : 1006 = 0.685$, $468 : 689 = 0.679$, $327 : 468 = 0.699$ and $221 : 327 = 0.676$. They are almost the same, about $0.68$, although the measurement has small random variation.
 
 So every $5.0\,\text{mm}$ of plate reduces the count rate to the same fraction, which fits exponential attenuation. In part b) the half-value thickness is calculated from the first and the last row of the table. As a check, a line fitted to all five points between $\ln R$ and $d$ gives $d_{1/2} = 9.18\,\text{mm}$ and $d_x = 12.1\,\text{mm}$, that is, the same answer.
 
@@ -421,7 +421,7 @@ $$
 
 **Conversions:** Not needed: the thicknesses are in millimetres, and the ratio of the count rates is a pure number.
 
-**Substitution:** b) $d_{1/2} = \dfrac{20.0\,\text{mm} \cdot 0.69315}{\ln (1006 : 221)} = \dfrac{13.863\,\text{mm}}{1.5157} = 9.147\,\text{mm}$. c) $d_x = 9.147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0.69315} = 9.147\,\text{mm} \cdot \dfrac{0.9174}{0.69315} = 9.147\,\text{mm} \cdot 1.3236 = 12.11\,\text{mm}$
+**Substitution:** b) $d_{1/2} = \dfrac{20.0\,\text{mm} \cdot 0.69315}{\ln (1006 : 221)} = \dfrac{13.863\,\text{mm}}{1.5156} = 9.147\,\text{mm}$. c) $d_x = 9.147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0.69315} = 9.147\,\text{mm} \cdot \dfrac{0.9173}{0.69315} = 9.147\,\text{mm} \cdot 1.3234 = 12.11\,\text{mm}$
 
 **Answer:** c) $12\,\text{mm}$, two significant figures, because the half-value thickness $d_{1/2}$ has been determined from a calibration in which the random variation of the measurements limits the precision to about two figures (ratios $0.68 \pm 0.01$). In part b) the half-value thickness of aluminium is $9.1\,\text{mm}$.
 
@@ -501,6 +501,6 @@ $$
 \end{aligned}
 $$
 
-**Answer:** b) $t = 330\,\text{min}$, that is $5.5\,\text{h}$, three significant figures like the half-life read from the graph. In part c) the curve is at $60\,\text{MBq}$ at $t = 330\,\text{min}$ (three half-lives: $480 \to 240 \to 120 \to 60$), so the results agree.
+**Answer:** b) $t \approx 330\,\text{min}$, that is about $5.5\,\text{h}$, two significant figures, because the half-life is read to about $5\,\text{min}$. In part c) the curve is at $60\,\text{MBq}$ at $t = 330\,\text{min}$ (three half-lives: $480 \to 240 \to 120 \to 60$), so the results agree.
 
 **Reasonableness:** The activity falls to the ratio $60 : 480 = 1 : 8 = \left(\tfrac{1}{2}\right)^3$, so three half-lives are needed. The time $330\,\text{min}$ is three times $110\,\text{min}$.

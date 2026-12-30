@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3cdbb20d29217efb
+CONTENT-HASH: 553d021587d0ef4b
 
-(one line: delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged)
+Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content was not re-assessed.
 
 ## Blocking
-None.
+none
 
 ## Polish
-- s2 d and s4 c: the merged criterion holds several observations for 2 points. Split of points inside it (for example 1 for the observation, 1 for the cause) is not stated; a student can still self-assess, but a short note would help.
-- s3 c reasonableness: the model comparison (open mug, about ten minutes) is given as one example only; the "any justified comparison" wording keeps it fair and not circular.
-
+none
 
 ## Checked
-- s2 d (3 p): the intercept observation and its cause are one 2-point criterion, followed by the conclusion criterion. Gradable, no circularity: the observation is read from the graph and the cause explained.
-- s3 c (4 p): the new reasonableness criterion asks for a justified comparison, not a fixed number, so it is fair and checkable by the student. The earlier criteria are unchanged.
-- s4 c (3 p): the uncertainty is folded into the error-source criterion; measures stay a separate criterion. Clear and gradable.
-- Points sum to 15 per task as stated by the caller (not re-counted).
+- unit.md and figures.json: added rounding sentence; the chart shares 3+6+15+16+17+14+15+16 = 102, matching the figure description. The Finnish source keys for the "steps" figure changed ("yksikköineen"); the English values are unchanged.

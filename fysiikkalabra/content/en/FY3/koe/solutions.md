@@ -28,7 +28,7 @@ The skin cools, and the metal feels cold. Cold is not a substance that would mov
 The mass does not change in melting. The greater specific heat capacity of water explains why water warms more gently than ice, but not the lengths of the horizontal sections, because the temperature does not change during them.
 
 ### h)
-**Justification:** When the plate is heated, all its dimensions grow in the same proportion, as if the plate were enlarged in a picture. The length of the edge of the hole also grows, so the hole becomes larger. The idea that the metal expands into the hole is a common misconception: the distances between the atoms at the edge of the hole increase along the edge, so the circle of the edge becomes longer.
+**Justification:** When a plate that heats evenly, is free to expand and is made of a material that is the same in every direction warms, all its dimensions grow in the same proportion, as if the plate were enlarged in a picture. The length of the edge of the hole also grows, so the hole becomes larger. The idea that the metal expands into the hole is a common misconception: the distances between the atoms at the edge of the hole increase along the edge, so the circle of the edge becomes longer.
 
 ### i)
 **Justification:** In a rigid tank the volume and the amount of substance are constant, so $\dfrac{p}{T}$ is constant when the temperature is in kelvins. The ratio of the pressures is $\dfrac{p_2}{p_1} = \dfrac{313.15\,\text{K}}{293.15\,\text{K}} \approx 1.07$, so the pressure increases by about $7\,\%$. Doubling arises if the degrees Celsius $40 : 20$ are used as if they were absolute temperatures, and $20\,\%$ arises if the rise of $20$ degrees is interpreted as a percentage.
@@ -136,8 +136,8 @@ The cross-sectional area $A$ of the tube is constant, so the volume $V = AL$ is 
 - In part d it is thought that the slope changes too, or the error is considered random.
 
 ### Hyväksytään myös
-- Reading the zero point directly from the intersection of the extended line and the horizontal axis, when the line has been drawn carefully.
-- In parts b and d the result $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ from any point $(\theta_1, L_1)$ of the line.
+- Reading the zero point directly from the intersection of the extended line and the horizontal axis, when the line has been drawn carefully. This fills the ticks *I read the slope …* and *I used the condition that at absolute zero …* in part b.
+- In parts b and d the result $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ from any point $(\theta_1, L_1)$ of the line. This fills the tick *I used the condition that at absolute zero …* in part b.
 
 ## fy3-k3
 
@@ -171,23 +171,23 @@ $\Delta h = 30.12\,\text{cm} - 25.0\,\text{cm} \approx 5.1\,\text{cm}$
 
 ### c)
 **Given:** $p = 130.4\,\text{kPa}$, $A = 4.00 \cdot 10^{-3}\,\text{m}^2$ and $\Delta h = 5.12\,\text{cm}$
-**Find:** the work $W$ done by the air
+**Find:** the work $W_\text{g}$ done by the air
 **Principle:** The air pushes the piston with a constant force $F = pA$, and the piston moves a distance $\Delta h$ in the direction of the force. The work is the product of the force and the distance.
-**Formula:** $$\begin{aligned} W &= Fs \\ F &= pA \\ s &= \Delta h \\ W &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
+**Formula:** $$\begin{aligned} W_\text{g} &= Fs \\ F &= pA \\ s &= \Delta h \\ W_\text{g} &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
 **Conversions:** $\Delta h = 0.0512\,\text{m}$
 **Substitution:** $F = 130\,400\,\text{Pa} \cdot 4.00 \cdot 10^{-3}\,\text{m}^2 \approx 521.7\,\text{N}$
 
-$W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
-**Answer:** The air does work $W \approx 27\,\text{J}$, two significant figures, as in the rise of the piston.
+$W_\text{g} = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
+**Answer:** The air does work $W_\text{g} \approx 27\,\text{J}$, two significant figures, as in the rise of the piston.
 **Reasonableness:** Of the work, about $6\,\text{J}$ lifts the piston and the mass ($117.7\,\text{N} \cdot 0.0512\,\text{m}$) and about $21\,\text{J}$ pushes the outside air out of the way. A small cylinder does a small amount of work.
 
 ### d)
-**Given:** $Q = 93\,\text{J}$ and $W = 26.7\,\text{J}$
+**Given:** $Q = 93\,\text{J}$ and the work done by the air $26.7\,\text{J}$ (part c)
 **Find:** the change in internal energy $\Delta U$ and an explanation
 **Principle:** Energy is conserved: part of the heat received by the air is used in the work done by the air, and the rest increases the internal energy of the air.
-**Formula:** $\Delta U = Q - W$, where $W$ is the work done by the air.
+**Formula:** $\Delta U = Q + W$, where $W$ is the work done on the air. The air does the work of part c, so the work done on the air is $W = -W_\text{g} = -26.7\,\text{J}$.
 **Conversions:** Not needed.
-**Substitution:** $\Delta U = 93\,\text{J} - 26.7\,\text{J} \approx 66\,\text{J}$
+**Substitution:** $\Delta U = 93\,\text{J} + (-26.7\,\text{J}) \approx 66\,\text{J}$
 **Answer:** The internal energy increased by about $66\,\text{J}$. The air received heat $93\,\text{J}$, but as it expanded it transferred part of the energy to the surroundings as work: it lifted the piston and the mass and pushed the outside air. Only the rest of the energy stayed in the air and raised its temperature.
 **Reasonableness:** $\Delta U > 0$ because the temperature of the air rose, and $\Delta U < Q$ because part of the energy was transferred to the surroundings as work. Both conditions are satisfied.
 
@@ -195,7 +195,7 @@ $W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
 - The pressure of the outside air is forgotten, so the pressure of the air comes out as only about $29\,\text{kPa}$.
 - Square centimetres are converted to square metres with the factor $10^{-2}$.
 - Temperatures are used in degrees Celsius, so the height would grow to four times.
-- In part d the work is added to the heat, although the air does the work on the surroundings.
+- In part d the work done by the air is added to the heat, although the work done on the air is negative.
 
 ## fy3-k4
 
@@ -205,14 +205,14 @@ $W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
 **Principle:** The snow first warms to the melting point $0\,{}^\circ\text{C}$, then melts at constant temperature and finally the water warms to the boiling point. The amounts of heat of the stages are added together.
 **Formula:** $$\begin{aligned} Q_1 &= c_\text{i}m\,\Delta T_1 \\ Q_2 &= sm \\ Q_3 &= c_\text{w}m\,\Delta T_2 \\ Q &= Q_1 + Q_2 + Q_3 \\ &= c_\text{i}m\,\Delta T_1 + sm + c_\text{w}m\,\Delta T_2 \end{aligned}$$
 **Conversions:** $\Delta T_1 = 8.0\,\text{K}$ and $\Delta T_2 = 100\,\text{K}$
-**Substitution:** $Q_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 8.0\,\text{K} \approx 20\,\text{kJ}$
+**Substitution:** $Q_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 8.0\,\text{K} \approx 20.06\,\text{kJ}$
 
-$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1.20\,\text{kg} \approx 400\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1.20\,\text{kg} \approx 399.6\,\text{kJ}$
 
-$Q_3 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 100\,\text{K} \approx 503\,\text{kJ}$
+$Q_3 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 100\,\text{K} \approx 502.8\,\text{kJ}$
 
-$Q = 20\,\text{kJ} + 400\,\text{kJ} + 503\,\text{kJ} \approx 922\,\text{kJ}$
-**Answer:** The snow and the water receive about $920\,\text{kJ}$ of energy. The result is given with three significant figures, as the mass.
+$Q = 20.06\,\text{kJ} + 399.6\,\text{kJ} + 502.8\,\text{kJ} \approx 922\,\text{kJ}$
+**Answer:** The snow and the water receive $922\,\text{kJ}$ of energy. The result is given with three significant figures, as the mass.
 **Reasonableness:** Melting takes almost as much energy as heating water from zero to boiling, which fits the fact that $333\,\tfrac{\text{kJ}}{\text{kg}}$ is almost as great as $419\,\tfrac{\text{kJ}}{\text{kg}}$ for warming by a hundred degrees.
 
 ### b)
@@ -244,11 +244,11 @@ $\eta_\text{min} = \dfrac{922\,\text{kJ}}{0.044\,\text{kg} \cdot 46\,000\,\tfrac
 **Principle:** Eaten snow is warmed and melted by the heat of the body just as in the pot, and most of the energy is used in melting.
 **Model answer:** When snow is eaten, the body has to give the energy that warms the snow to zero degrees, melts it and warms the resulting water to body temperature $37\,{}^\circ\text{C}$. Melting requires the most energy of these, although the temperature of the snow does not change during melting. A quantity of half a kilogram of snow takes energy in three stages (specific heat capacity of ice $2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, specific latent heat of fusion $333\,\tfrac{\text{kJ}}{\text{kg}}$, specific heat capacity of water $4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$):
 
-$$\begin{aligned} Q_1 &= 2.09 \cdot 0.50 \cdot 8.0\,\text{kJ} \\ &\approx 8\,\text{kJ} \end{aligned}$$
+$$\begin{aligned} Q_1 &= c_\text{ice}m\,\Delta T_1 \\ &= 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 8.0\,\text{K} \\ &\approx 8\,\text{kJ} \end{aligned}$$
 
-$Q_2 = 333 \cdot 0.50\,\text{kJ} \approx 167\,\text{kJ}$
+$$\begin{aligned} Q_2 &= 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0.50\,\text{kg} \\ &\approx 167\,\text{kJ} \end{aligned}$$
 
-$$\begin{aligned} Q_3 &= 4.19 \cdot 0.50 \cdot 37\,\text{kJ} \\ &\approx 78\,\text{kJ} \end{aligned}$$
+$$\begin{aligned} Q_3 &= c_\text{w}m\,\Delta T_2 \\ &= 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 37\,\text{K} \\ &\approx 78\,\text{kJ} \end{aligned}$$
 
 The total is about $250\,\text{kJ}$, about half of the food energy of a banana. In frost the body needs its energy to stay warm, so eating snow cools the body and exposes it to frostbite. That is why snow is melted with a stove.
 
@@ -275,19 +275,19 @@ The total is about $250\,\text{kJ}$, about half of the food energy of a banana. 
 **Principle:** Thermal expansion changes the length of the pipe whenever the temperature of the water changes. If the change in length is prevented, large forces arise in the pipe.
 **Model answer:** The pipe becomes longer when it warms, in the case of part a already over a distance of $120$ metres by about $15\,\text{cm}$, and shorter again when it cools, for example when the temperature of the water is lowered for the summer or the network is repaired.
 
-A U-shaped bend is flexible: its arms bend slightly, so the change in length is not transferred to the supports and devices of the pipe. If the pipe were fixed rigidly straight, thermal expansion would create such large forces that the pipe could buckle at a bend or its supports and joints could break.
+A U-shaped bend is flexible: its arms bend slightly, so the change in length is not transferred to the supports and devices of the pipe. If the pipe were fixed rigidly straight, thermal expansion would create such large forces that the pipe could buckle into a bend or its supports and joints could break.
 
 ### c)
-**Given:** total pressure $p_1 = 650\,\text{kPa}$, $h = 35\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ and $g = 9.81\,\text{m/s}^2$
+**Given:** total pressure $p_1 = 650\,\text{kPa}$, $h = 35.0\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ and $g = 9.81\,\text{m/s}^2$
 **Find:** the pressure of the water $p_2$ at the hill
 **Principle:** In a liquid at rest the pressure increases downwards and decreases upwards by the hydrostatic pressure $\rho g h$. The shape of the pipe does not matter, only the difference in height.
 **Formula:** $$\begin{aligned} p_\text{h} &= \rho g h \\ p_1 &= p_2 + p_\text{h} \\ p_2 &= p_1 - p_\text{h} \\ &= p_1 - \rho g h \end{aligned}$$
 **Conversions:** $p_1 = 650\,000\,\text{Pa}$
-**Substitution:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35\,\text{m} \approx 325\,000\,\text{Pa}$
+**Substitution:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35.0\,\text{m} \approx 325\,000\,\text{Pa}$
 
 $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
-**Answer:** The pressure at the hill is about $325\,\text{kPa}$, about half of the pressure at the pumping station. The result is given to three significant figures, because the pressures are given with three.
-**Reasonableness:** Every $10\,\text{m}$ of height reduces the pressure by about $93\,\text{kPa}$, so $35\,\text{m}$ corresponds to about $325\,\text{kPa}$. The pressure is still clearly greater than $169\,\text{kPa}$, so the water does not boil.
+**Answer:** The pressure at the hill is about $325\,\text{kPa}$, about half of the pressure at the pumping station. The result is given to three significant figures, because the pressures, the density and the height are given with three.
+**Reasonableness:** Every $10\,\text{m}$ of height reduces the pressure by about $93\,\text{kPa}$, so $35.0\,\text{m}$ corresponds to about $325\,\text{kPa}$. The pressure is still clearly greater than $169\,\text{kPa}$, so the water does not boil.
 
 ### d)
 **Given:** $p_1 = 650\,\text{kPa}$, boiling pressure $p_\text{b} = 169\,\text{kPa}$, $\rho = 947\,\text{kg/m}^3$
@@ -297,7 +297,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 **Conversions:** $p_1 - p_\text{b} = 650\,000\,\text{Pa} - 169\,000\,\text{Pa} = 481\,000\,\text{Pa}$
 **Substitution:** $h_\text{max} = \dfrac{481\,000\,\text{Pa}}{947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}} \approx 51.8\,\text{m}$
 **Answer:** According to the model of water at rest, the pipe can run at most about $51\,\text{m}$ above the pumping station. The real limit is lower: the pressure of flowing water decreases along the way because of friction in the pipe, so at the hill the pressure is lower than in the model of part c. That is why a safety margin is kept in the network, for example with an additional pumping station or a higher pressure.
-**Reasonableness:** The result is greater than the $35\,\text{m}$ of part c, where the pressure was still $325\,\text{kPa}$, and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
+**Reasonableness:** The result is greater than the $35.0\,\text{m}$ of part c, where the pressure was still $325\,\text{kPa}$, and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
 
 ### Yleisiä virheitä
 - The final temperature $115\,\text{K}$ is used as the change in temperature.
@@ -305,16 +305,16 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 - The value $1000\,\text{kg/m}^3$ is used as the density of the water; the result changes by only about $5\,\%$, but the given information is left unused.
 
 ### Hyväksytään myös
-- In part b also a description of expansion joints or bellows, when the explanation is based on thermal expansion.
+- In part b also a description of expansion joints or bellows, when the explanation is based on thermal expansion. This fills the tick *I wrote that the bend flexes …* in part b.
 
 ## fy3-k6
 
 ### a)
 **Find:** why the temperature stays constant at first and then starts to rise
-**Principle:** During a change of state the energy received by the substance changes the state and does not raise the temperature.
+**Principle:** When a pure substance changes state at constant pressure, the energy it receives changes the state and does not raise the temperature.
 **Model answer:** The container holds a mixture of ice and water, which is at the melting point $0\,{}^\circ\text{C}$. The energy given by the heating element is used in melting the ice: it detaches water molecules from the regular structure of the ice and increases the interaction energy between the molecules.
 
-The temperature, which describes the mean kinetic energy of the particles, does not change. As long as there is ice left and the mixture is stirred, the temperature stays almost at zero. When all the ice has melted, the energy of the heating element warms the water, and the temperature starts to rise steadily.
+The mean kinetic energy of the particles, and therefore the temperature, does not change. As long as there is ice left and the mixture is stirred, the temperature stays almost at zero. When all the ice has melted, the energy of the heating element warms the water, and the temperature starts to rise steadily.
 
 ### b)
 **Find:** the $(t, T)$ graph and the moment when the ice has melted
@@ -410,12 +410,12 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0.500\,\text{kg} \cd
 **Find:** the specific latent heat of fusion of ice $s$
 **Principle:** During melting all the energy of the heating element was used in melting the ice, and the power of the heating element was the same as in the warming phase.
 **Formula:** $$\begin{aligned} Q &= P\,\Delta t \\ Q &= sm_\text{ice} \\ s &= \dfrac{Q}{m_\text{ice}} \\ &= \dfrac{P\,\Delta t}{m_\text{ice}} \end{aligned}$$
-**Conversions:** $\Delta t = 7.6 \cdot 60\,\text{s} \approx 457\,\text{s}$
-**Substitution:** $Q = 277\,\text{W} \cdot 457\,\text{s} \approx 126\,000\,\text{J}$
+**Conversions:** $\Delta t = 7.6 \cdot 60\,\text{s} = 456\,\text{s}$
+**Substitution:** $Q = 277\,\text{W} \cdot 456\,\text{s} \approx 126\,300\,\text{J}$
 
-$s = \dfrac{126\,000\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
+$s = \dfrac{126\,300\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
 **Answer:** According to the measurement, the specific latent heat of fusion of ice is about $320\,\tfrac{\text{kJ}}{\text{kg}}$. Two significant figures, as the power and the time read from the graph.
-**Reasonableness:** The result is of the same order of magnitude as the value in the data book, and melting requires about $75$ times as much energy as warming a kilogram of water by one degree.
+**Reasonableness:** The result is of the same order of magnitude as the value in the data book, and melting a kilogram of ice requires about $75$ times as much energy as warming a kilogram of water by one degree.
 
 ### e)
 **Find:** the reliability of the measurement, the explanations for the difference and their directions of effect
@@ -424,7 +424,7 @@ $s = \dfrac{126\,000\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text
 
 - During melting the mixture at $0\,{}^\circ\text{C}$ also received heat from the room air at $21\,{}^\circ\text{C}$. Melting therefore took more energy than $P\,\Delta t$, so melting ended earlier and the result is too small.
 - In the warming phase part of the energy of the heating element warmed the container and the heating element, and water above $21\,{}^\circ\text{C}$ gave heat to the room. The water therefore warmed more slowly than the power of the heating element would imply, and the power obtained from the slope is smaller than the true power.
-- If the crushed ice contained meltwater, there was less ice than was weighed, and the result is too small. Because the sources of error act in the same direction, they fit the observed difference. The measurement is a good determination to within a few per cent. The result would be improved by, for example, a lid on the container, drying the ice before weighing and a measurement in which the temperature varies by the same amount below and above room temperature.
+- If the crushed ice contained meltwater, there was less ice than was weighed, and the result is too small. Because the sources of error act in the same direction, they fit the observed difference. The measurement is a good determination to within a few per cent. The result would be improved by, for example, a lid on the container, better insulation of the container and drying the ice before weighing.
 
 ### Yleisiä virheitä
 - In part c only the mass of the ice or only the mass of the original water is used, although the whole $0.500\,\text{kg}$ of water warms in the warming phase.
@@ -433,8 +433,8 @@ $s = \dfrac{126\,000\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text
 - In part e the sources of error are listed without saying in which direction they act.
 
 ### Hyväksytään myös
-- In part b a rising line through the points $8$–$13\,\text{min}$ or $9$–$13\,\text{min}$.
-- In parts b and d a melting time of $7$–$8\,\text{min}$; the result is then about $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$.
+- In part b a rising line through the points $8$–$13\,\text{min}$ or $9$–$13\,\text{min}$. This fills the tick *I fitted a separate rising line …* in part b.
+- In parts b and d a melting time of $7$–$8\,\text{min}$; the result is then about $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$. This fills the tick *I read the time …* in part b.
 
 ## fy3-k7
 
@@ -444,7 +444,7 @@ $s = \dfrac{126\,000\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text
 **Principle:** The heat power conducted through a building part is proportional to the U-value, the area and the temperature difference. The building parts conduct heat in parallel, so the powers are added.
 **Formula:** $$\begin{aligned} P_i &= U_iA_i\,\Delta T \\ P &= P_1 + P_2 + P_3 \\ &= (U_1A_1 + U_2A_2 + U_3A_3)\,\Delta T \end{aligned}$$
 **Conversions:** $\Delta T = 21\,{}^\circ\text{C} - 1.0\,{}^\circ\text{C} = 20\,\text{K}$
-**Substitution:** External walls $0.40 \cdot 140\,\tfrac{\text{W}}{\text{K}} = 56\,\tfrac{\text{W}}{\text{K}}$, roof space $0.25 \cdot 100\,\tfrac{\text{W}}{\text{K}} = 25\,\tfrac{\text{W}}{\text{K}}$ and windows $2.0 \cdot 20\,\tfrac{\text{W}}{\text{K}} = 40\,\tfrac{\text{W}}{\text{K}}$.
+**Substitution:** External walls $0.40\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 140\,\text{m}^2 = 56\,\tfrac{\text{W}}{\text{K}}$, roof space $0.25\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 100\,\text{m}^2 = 25\,\tfrac{\text{W}}{\text{K}}$ and windows $2.0\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 20\,\text{m}^2 = 40\,\tfrac{\text{W}}{\text{K}}$.
 
 $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} \approx 2400\,\text{W}$
 **Answer:** The heat power conducted through the building parts is about $2.4\,\text{kW}$. Two significant figures, as in the U-values. The most heat is conducted through the external walls, but almost as much through the windows, although their area is only a seventh of the area of the walls: the U-value of the windows is five times as great.
@@ -459,7 +459,7 @@ $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac
 **Substitution:** $Q_1 = 12.3\,\text{MWh} + 8.0\,\text{MWh} \approx 20.3\,\text{MWh}$
 
 $W = \dfrac{20.3\,\text{MWh}}{3.0} \approx 6.8\,\text{MWh}$
-**Answer:** The house needs about $20\,\text{MWh}$ of heat a year. With a ground-source heat pump heating uses about $6.8\,\text{MWh}$ of electricity, and with direct electric heating about $20\,\text{MWh}$, almost three times as much.
+**Answer:** The house needs about $20\,\text{MWh}$ of heat a year. With a ground-source heat pump heating uses about $6.8\,\text{MWh}$ of electricity, and with direct electric heating about $20\,\text{MWh}$, three times as much.
 **Reasonableness:** About $20\,\text{MWh}$ a year is a typical heating energy demand of an old detached house.
 
 ### c)
@@ -504,5 +504,5 @@ $m_\text{oil} = 4000\,\text{MJ} \cdot 74.1\,\tfrac{\text{g}}{\text{MJ}} \approx 
 - In part e the efficiency of the condensing power plant is forgotten, so the emissions of the heat pump look too small.
 
 ### Hyväksytään myös
-- In part a the temperature difference in kelvins or degrees Celsius, when it is calculated correctly ($20\,\text{K}$).
-- In part d a payback time of $70$–$90$ years depending on rounding.
+- In part a the temperature difference in kelvins or degrees Celsius, when it is calculated correctly ($20\,\text{K}$). This fills the tick *I substituted the values with their units …* in part a.
+- In part d a payback time of $70$–$90$ years depending on rounding. This fills the tick *I calculated a payback time …* in part d.

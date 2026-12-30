@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Final speed with constant acceleration",
+ "variantit": {
+  "ln-ms": {
+   "tilanne": {
+    "auto": "A car moves at ${{v0}}\\,\\text{m/s}$. On a straight road it accelerates at ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$.",
+    "juna": "A train moves at ${{v0}}\\,\\text{m/s}$. On a straight track it accelerates at ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$.",
+    "moottoripyora": "A motorbike moves at ${{v0}}\\,\\text{m/s}$. On a straight road it accelerates at ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the speed at the end of the acceleration.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v_0={{v0}}\\,\\text{m/s}$, $a={{kiih}}\\,\\text{m/s}^{2}$, $t={{t}}\\,\\text{s}$. Asked: the final speed $v$.",
+    "**Principle.** The acceleration is constant, so the velocity changes by the same amount every second.",
+    "**Formula.** $v=v_0+a\\,t$",
+    "**Conversions.** Not needed: the units are $\\text{m/s}$, $\\text{m/s}^{2}$ and $\\text{s}$.",
+    "**Substitution.** $v={{v0}}\\,\\text{m/s}+{{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{m/s}-{{v0}}\\,\\text{m/s}\\approx a\\,t$. The speed is greater than at the start because the body speeds up."
+   ]
+  },
+  "ln-levosta": {
+   "tilanne": {
+    "keskusta": "A tram starts from rest at a stop in the city centre and accelerates at ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$.",
+    "kampus": "A tram starts from rest at a stop by a university and accelerates at ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$.",
+    "asema": "A tram starts from rest at a stop by the railway station and accelerates at ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the speed of the tram at the end of the acceleration.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $a={{kiih}}\\,\\text{m/s}^{2}$, $t={{t}}\\,\\text{s}$. Asked: the final speed $v$.",
+    "**Principle.** The acceleration is constant, so the velocity changes by the same amount every second.",
+    "**Formula.** $v=v_0+a\\,t=a\\,t$, since $v_0=0$",
+    "**Conversions.** Not needed: the units are $\\text{m/s}$, $\\text{m/s}^{2}$ and $\\text{s}$.",
+    "**Substitution.** $v={{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{m/s} }{{{kiih}}\\,\\text{m/s}^{2}}\\approx{{t}}\\,\\text{s}$."
+   ],
+   "kuva_alt": "A tram travels along a city street between two stops."
+  },
+  "ln-jarrutus": {
+   "tilanne": {
+    "auto": "A car moves at ${{v0}}\\,\\text{m/s}$. On a straight road it brakes with a deceleration of ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$.",
+    "moottoripyora": "A motorbike moves at ${{v0}}\\,\\text{m/s}$. On a straight road it brakes with a deceleration of ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$.",
+    "juna": "A train moves at ${{v0}}\\,\\text{m/s}$. On a straight track it brakes with a deceleration of ${{kiih}}\\,\\text{m/s}^{2}$ for ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the speed at the end of the braking.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v_0={{v0}}\\,\\text{m/s}$, $a={{kiih}}\\,\\text{m/s}^{2}$, $t={{t}}\\,\\text{s}$. Asked: the final speed $v$.",
+    "**Principle.** The acceleration is constant, so the velocity changes by the same amount every second. When braking, the acceleration is against the motion, so the speed decreases.",
+    "**Formula.** $v=v_0-a\\,t$",
+    "**Conversions.** Not needed: the units are $\\text{m/s}$, $\\text{m/s}^{2}$ and $\\text{s}$.",
+    "**Substitution.** $v={{v0}}\\,\\text{m/s}-{{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{m/s}+{{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}\\approx{{v0}}\\,\\text{m/s}$. The speed is smaller than at the start."
+   ]
+  }
+ },
+ "virheet": {
+  "ln-ms-ilman-v0": "The initial speed is missing. The acceleration only gives the change in speed, so it has to be combined with the initial speed.",
+  "ln-ms-ilman-t": "The time is missing as a factor of the acceleration. The change in speed is acceleration times time.",
+  "ln-levosta-jako": "Do not divide the acceleration by the time. The change in speed is acceleration times time.",
+  "ln-levosta-puolet": "The factor $\\tfrac12$ belongs to the formula for distance, not to the formula for speed.",
+  "ln-jarrutus-etumerkki": "Braking reduces the speed. The change in speed is subtracted from the initial speed, not added.",
+  "ln-jarrutus-ilman-v0": "The initial speed is missing. The acceleration only gives the change in speed, so it has to be combined with the initial speed."
+ }
+}

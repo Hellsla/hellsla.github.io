@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0316364d9101fcb8
+CONTENT-HASH: ab4c768a4569dc84
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-3-L1-10 "Model answer" repeats the formula already under Formula in symbols; optional.
-- [Minor] fy1-3-L1-10 the litre symbol is set sans-serif $\textsf{l}$, looks like "I" next to "10": consider \ell only if the site convention allows (project-wide, so only a note).
+- [Minor] 3-18 (fy1-3-L2-08) model answer at 360 px: the denominator 5 of the first inline fraction touches the numerator 71.8 s of the next; set the two means on their own rows (aligned).
+- [Minor] 3-3, 3-5, 3-14 answer blocks: the text after the boxed answer starts as a fragment ("Is exactly half of the range", "; the error estimate…", "Times; …"); open it with a full sentence.
+- [Minor] for science: 3-24 new source paragraph already states the answers to parts a) and c); check that the task still asks something.
 
 ## Checked
-- Captures (content/en/FY1/fy1-3/review/shots): fy1-3-open-exercises-1280-10 (whole solution, last level-1 task). Hash matches.
-- Options are short ($10^{n}\,\text{kg}$), fit 360 px; level 1, no reasons list. KaTeX clean, units upright with thin space, no clipping. Each wrong option feedback names its error and computes the result (150 kg vs 1, 10, 10^4 kg).
+- Delta: cards 3-3, 3-4, 3-5, 3-9, 3-12, 3-14, 3-15, 3-16, 3-18, 3-19, 3-21, 3-22, 3-24 rendered at 390 px, solutions open, wrong-answer feedback triggered; 3-18 also at 360 px.
+- Pendulum dot figure legible and matches the text; new feedback and the longer 3-24 text wrap without clipping; no KaTeX errors.
+- Contact sheet 6 (current captures).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

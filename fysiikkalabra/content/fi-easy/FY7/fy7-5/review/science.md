@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 91d684009e24aaae
+CONTENT-HASH: 1feaef3e647a21c7
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy7/fy7-5/sim.js:896-900 — the new field tint is not uniform: it is deeper in a central band and towards the left and right edges, while the model is a uniform field with a sharp edge. The even crosses carry the meaning, but the deeper edges could be read as a stronger field there. — Keep the tint uniform, or faint enough to read as lighting.
-- exit-ticket.json item 2 (answer) — at the instant $t_1$ it calls the rate of change "$\Delta\Phi : \Delta t$". The lesson gives the instantaneous value as the tangent slope, $e(t) = -N\,\mathrm{d}\Phi/\mathrm{d}t$. — Write "tangentin kulmakerroin $\mathrm{d}\Phi/\mathrm{d}t$".
+- lesson.md:29 — "Jännite lataa lampun": the voltage drives a current, which charges the lamp's energy store — "Jännite synnyttää virran, joka lataa lampun" (C).
 
 ## Checked
-- The sim.js diff is drawing only. overlap, phiAt, eAt, finish, simState, the controls and the adapter are unchanged.
-- e_tulo is sampled at x = 0.05 m and e_sisalla at x = 0.15 m, both in the right phases. The fi-easy sim capture (initial state, 390 px) shows the right axes and readout.
-- Before/after captures: the curves, steps, axis scales and overlap shading match the model. The shadow and glow do not mislead.
-- I recomputed all 31 lesson-answers.py values in one script with my own formulas: they match, and the selkokieli text carries the same numbers.
-- The graph figure is to scale (breakpoints at 0.5/1.5/2.5/3.5 s, 2.0 mWb, ±20 mV).
-- Rod figure: qv×B for an electron points down, so the bottom end is negative, E points down and F_s points up.
-- koe-1 isolates v and koe-2 isolates N. The model answer's e·Δt = −N·ΔΦ = −20 mWb is right.
-- kertaus, both predictions, virhe and check-1 each have exactly one correct option, and every distractor's feedback is right.
-- Splitting the sentences kept every condition. The added definition of a homogeneous field ("joka paikassa yhtä voimakas ja samansuuntainen") is correct.
-- Scope is within FY7 (no self-induction).
+- Recomputed with my own script (numerical derivative of the flux): e = -10, -20, -30, -40 mV while entering at 0.05, 0.10, 0.15, 0.20 m/s for 2.0, 1.0, 0.67, 0.50 s; 0 inside; opposite sign leaving; -10 and -40 mV for 5 and 20 turns.
+- Worked example 0.20 V; pause tasks 8.0 V and 0.30 V; error task 0.72 V; flashlight 4.8 V; rod 0.50 V; electron 1.6e-13 N; every mistake value right.
+- Mean and instantaneous voltage are kept apart; the magnitude and the sign are explained separately.
+- Rod figure: B into the page, v right: magnetic force on the electron down, electric force up, E down, + at the top. e = vBl has its perpendicularity condition.
+- Flux figure (5, 3, 0 lines) and the graph agree with the stated data.
+- sim.js: constant-speed run and hand-moved coil both give e as -N times the slope of the drawn flux; hand runs give no recorded result; limits stated.
+- Experiments isolate v and N; one correct option in each choice task.
+- Self-induction is not taught, as the scope requires.
+- Hash identical at the start and the end.

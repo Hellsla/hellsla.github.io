@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
+CONTENT-HASH: 61a69ec926e816f9
 
-Delta review of the changed text under B 312; the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
 None.
+
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min in the unit.md bullets, the plan figure (aria-label, labels 25/60/140/110/25) and teacher.md; same numbers as fi. Figure geometry at 560 px per 360 min: edges 39, 152.5, 370 px; Part II dividers 206.5, 261, 315.5 px. Part I 60/10 = 6 min per item.
-- teacher.md 75-minute lessons: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min.
-- New Rakenne sentence (real exam Part II has seven problems, choose four; this one has eight) has the same meaning as fi and agrees with the table.
-- The translation carries the same numbers and meaning as fi.
-- Plan figure aria-label (unit.md line 335) rechecked: 25, 60, 140 (4 x 35), 110 (2 x 55), 25 min; 25+60+140+110+25 = 360 min = 6 h, matching the bullets.
+- Compared with origin/main by script: in the changed text lines only the force subscript differs; no number, sign, unit or formula changed.
+- Every replaced symbol is the air resistance on the coffee filters (s8 a–d): text, force diagrams, table, graph axis, line label, alternative texts, rubric.
+- Built page: no F_v left; F_d has no second meaning. The velocity labels in the diagrams are still v, and k and v² are unchanged.
+- The force diagrams still say F_d < G while the speed increases and F_d = G at constant speed.
+- Recomputed: 4 · 1.20 g · 9.81 m/s² = 47.1 mN; 64.2 mN / 6.00 m²/s² = 0.0107 kg/m. The texts agree.

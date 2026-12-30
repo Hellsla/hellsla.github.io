@@ -64,7 +64,7 @@ $$
 ## fy3-8-L2-02
 **Given:** steel kettlebell, $V_0 = 2.0\,\text{dm}^3$, $T_0 = -22\,{}^\circ\text{C}$, $T = 20\,{}^\circ\text{C}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (given in the problem)
 **Find:** the increase in volume $\Delta V$ in cubic centimetres
-**Principle:** The kettlebell expands in all three directions in the same proportion, so its volume grows in relative terms about three times as much as its length: $\gamma \approx 3\alpha$. This holds for a solid whose state of matter does not change. The change in volume is proportional to the initial volume and the change in temperature.
+**Principle:** The kettlebell expands in all three directions in the same proportion, so its volume grows in relative terms about three times as much as its length: $\gamma \approx 3\alpha$. This holds for a solid that is the same in every direction and whose state of matter does not change. The change in volume is proportional to the initial volume and the change in temperature.
 **Formula:** $$\begin{aligned} \Delta V &= \gamma V_0 \Delta T \\
 \gamma &\approx 3\alpha \\
 \Delta V &\approx 3\alpha V_0 \Delta T
@@ -114,12 +114,12 @@ So $\Delta l_\text{B} : \Delta l_\text{A} = 0.5 \cdot 3 = 1.5$, that is, the cha
 
 Estimate: if the coefficient is about $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, rod A lengthens by about $0.5\,\text{mm}$ and rod B by about $0.7\,\text{mm}$.
 
-The shorter rod lengthens more, because its temperature rises three-fold even though its initial length is only half. The change would triple only if the rods were equally long.
+The shorter rod lengthens more, because its temperature change is three times as large, even though its initial length is only half. The change would triple only if the rods were equally long.
 
 ## fy3-8-L3-01
 **Given:** steel gear, diameter of the hole $d_0 = 75.000\,\text{mm}$ at the temperature $T_0 = 20\,{}^\circ\text{C}$, diameter of the axle $d = 75.090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (given in the problem)
 **Find:** the lowest temperature $T$ at which the hole is at least as big as the axle
-**Principle:** An object expands in all directions in the same proportion, as when a photograph is enlarged, and so does a hole. The diameter of the hole is a dimension of the object itself, so its change follows the same formula $\Delta d = \alpha d_0 \Delta T$ as a change in length. So the hole does not get smaller even though the material around it expands. When it cools, the hole tries to return to the size $75.000\,\text{mm}$, but the axle is in the way, and the gear is pressed tightly in place.
+**Principle:** An evenly heated metal object expands in all directions in the same proportion, as when a photograph is enlarged, and so does a hole. The diameter of the hole is a dimension of the object itself, so its change follows the same formula $\Delta d = \alpha d_0 \Delta T$ as a change in length. So the hole does not get smaller even though the material around it expands. When it cools, the hole tries to return to the size $75.000\,\text{mm}$, but the axle is in the way, and the gear is pressed tightly in place.
 **Formula:** $$\begin{aligned} \Delta d &= \alpha d_0 \Delta T \\
 \Delta T &= \dfrac{\Delta d}{\alpha d_0} \\
 T &= T_0 + \Delta T
@@ -207,9 +207,9 @@ So the table value $210 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ cannot be used over 
 
 Unlike most liquids, water shrinks when it warms up over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$.
 
-In winter the surface water of a lake cools, becomes denser and sinks until all the water is at about $4\,{}^\circ\text{C}$.
+In autumn the surface water of a lake cools, becomes denser and sinks until all the water is at about $4\,{}^\circ\text{C}$.
 
-After that the colder water is lighter and stays at the surface, so the water at the bottom stays at about $4\,{}^\circ\text{C}$ and the lake freezes from the surface.
+After that the colder water is less dense and stays at the surface, so even in winter the water at the bottom stays at about $4\,{}^\circ\text{C}$ and the lake freezes from the surface.
 
 **Reasonableness:** The coefficient $45 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is clearly smaller than the comparison value of part c), about a fifth of it, because $\gamma$ grows with temperature. Over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ the volume decreases, so the coefficient there is negative.
 
@@ -224,7 +224,7 @@ After that the colder water is lighter and stays at the surface, so the water at
 $$
 **Conversions:** $\Delta l = 1.10\,\text{mm} = 0.00110\,\text{m}$, so that the units cancel. The result is given in the unit $10^{-6}\,\tfrac{1}{\text{K}}$.
 **Substitution:** $\alpha = \dfrac{0.00110\,\text{m}}{0.800\,\text{m} \cdot 60\,\text{K}} = \dfrac{0.00110}{48}\,\tfrac{1}{\text{K}} = 22.9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
-**Answer:** a) $\alpha \approx 22.9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, three significant figures, because the change in length $1.10\,\text{mm}$ is given to three figures.
+**Answer:** a) $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (calculated $22.9$), two significant figures, because the temperature difference $60\,\text{K}$, a difference of whole degrees, has two figures.
 
 Model answer b): the coefficient is closest to the value for aluminium, $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, so the rod is aluminium.
 
@@ -232,7 +232,7 @@ The value for steel, $12$, and for copper, $17$, are clearly further away.
 
 The measurement points usually do not lie exactly on the same straight line because of measurement uncertainty: every reading has an uncertainty, and the rod does not warm up completely evenly.
 
-So the variation of the steps $0.17\ldots 0.20\,\text{mm}$ is to be expected, and a straight line fitted through all the points gives the same slope as the end points, $\alpha \approx 22.9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
+So the variation of the steps $0.17\ldots 0.20\,\text{mm}$ is to be expected, and a straight line fitted through all the points gives the same slope as the end points, $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
 
 **Reasonableness:** The expected change in the length of an aluminium rod over the whole range is $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 0.800\,\text{m} \cdot 60\,\text{K} = 1.10\,\text{mm}$, which matches the measured value. For steel it would be $0.58\,\text{mm}$ and for copper $0.82\,\text{mm}$, which differ from the measured value clearly more than the accuracy of the dial gauge, $0.01\,\text{mm}$.
 
@@ -248,8 +248,8 @@ l_0 &= \dfrac{\Delta l}{\alpha \Delta T}
 $$
 **Conversions:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, the same in kelvins. The change in length $10\,\text{mm} = 0.010\,\text{m}$, so that $l_0$ comes out in metres.
 **Substitution:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1.00\,\text{m} \cdot 80\,\text{K} = 0.00096\,\text{m} = 0.96\,\text{mm}$. c) The required change is $\Delta l = \dfrac{0.5\,\text{mm}}{0.050} = 10\,\text{mm} = 0.010\,\text{m}$, so
-$l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.4\,\text{m}$
-**Answer:** c) $l_0 \approx 10.4\,\text{m}$, three significant figures as calculated; the reading accuracy $0.5\,\text{mm}$ is a one-figure value, so in practice the length is about $10\,\text{m}$.
+$l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.42\,\text{m}$
+**Answer:** c) The tube must be at least $10.5\,\text{m}$ long. The calculated lower limit $10.42\,\text{m}$ is rounded up.
 
 Model answer b): the change in part a), $0.96\,\text{mm}$, is only about twice the reading accuracy of the tape measure, $0.5\,\text{mm}$, so the measurement uncertainty could be over half of the result ($52\,\%$) and the coefficient $\alpha$ could not be obtained reliably.
 
@@ -274,7 +274,7 @@ Here $g_\text{limit}$ is the greatest gap allowed in winter.
 **Substitution:** a)
 $g_\text{min} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 44\,\text{K} = 0.0132\,\text{m} = 13.2\,\text{mm}$
 b) The change in winter is $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 40\,\text{K} = 0.0120\,\text{m} = 12.0\,\text{mm}$, so $g_\text{max} = 30\,\text{mm} - 12.0\,\text{mm} = 18\,\text{mm}$.
-**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$ (the lower limit is rounded up: at least $14\,\text{mm}$), and b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
+**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$. In whole millimetres the gap must be at least $14\,\text{mm}$. b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
 
 Model answer c): the gap $15\,\text{mm}$ is in the range $13.2\,\text{mm} \ldots 18\,\text{mm}$, so it is acceptable when installing at $8\,{}^\circ\text{C}$: in summer a gap of $15\,\text{mm} - 13.2\,\text{mm} = 1.8\,\text{mm}$ is left, and in winter it is $$\begin{aligned} &15\,\text{mm} + 12.0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
 
@@ -298,18 +298,18 @@ h &= \dfrac{\Delta V_\text{ethanol} - \Delta V_\text{bulb}}{A} \\
 &= \dfrac{\Delta V_\text{ethanol} - \Delta V_\text{bulb}}{\pi r^2}
 \end{aligned}
 $$
-**Conversions:** $V_0 = 1.00\,\text{cm}^3 = 1000\,\text{mm}^3$, so that the volumes and the area of the capillary are in the same unit, and $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. The area of the capillary is $A = \pi \cdot (0.30\,\text{mm})^2 = 0.283\,\text{mm}^2$.
+**Conversions:** $V_0 = 1.00\,\text{cm}^3 = 1000\,\text{mm}^3$, so that the volumes and the area of the capillary are in the same unit, and $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. The area of the capillary is $A = \pi \cdot (0.30\,\text{mm})^2 = 0.2827\,\text{mm}^2$.
 **Substitution:** $$\begin{aligned} \Delta V_\text{ethanol} &= 1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 22.0\,\text{mm}^3 \end{aligned}$$ and $$\begin{aligned} \Delta V_\text{bulb} &= 3 \cdot 9.0 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 0.54\,\text{mm}^3 \end{aligned}$$. So
-$h = \dfrac{22.0\,\text{mm}^3 - 0.54\,\text{mm}^3}{0.283\,\text{mm}^2} = 75.9\,\text{mm}$
-**Answer:** a) $h \approx 75.9\,\text{mm}$, three significant figures as calculated; the coefficients $1.1 \cdot 10^{-3}$ and $9.0 \cdot 10^{-6}$ are values with 2–3 figures, so in practice the rise is about $76\,\text{mm}$.
+$h = \dfrac{22.0\,\text{mm}^3 - 0.54\,\text{mm}^3}{0.2827\,\text{mm}^2} = 75.9\,\text{mm}$
+**Answer:** a) $h \approx 75.9\,\text{mm}$, three significant figures as calculated; the coefficients $1.1 \cdot 10^{-3}$ and $9.0 \cdot 10^{-6}$ are values with two figures, so in practice the rise is about $76\,\text{mm}$.
 
-Model answer b): without the expansion of the bulb the rise would be $\dfrac{22.0\,\text{mm}^3}{0.283\,\text{mm}^2} = 77.8\,\text{mm}$, that is $\dfrac{77.8\,\text{mm} - 75.9\,\text{mm}}{75.9\,\text{mm}} = 2.5\,\%$ greater. So the expansion of the bulb is a small but not negligible correction.
+Model answer b): without the expansion of the bulb the rise would be $\dfrac{22.0\,\text{mm}^3}{0.2827\,\text{mm}^2} = 77.8\,\text{mm}$, that is $\dfrac{77.8\,\text{mm} - 75.9\,\text{mm}}{75.9\,\text{mm}} = 2.5\,\%$ greater. So the expansion of the bulb is a small but not negligible correction.
 
 Model answer c): with water $\gamma = 0.21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ the growth in volume would be $4.2\,\text{mm}^3$, of which the bulb's share $0.54\,\text{mm}^3$ leaves $3.66\,\text{mm}^3$, that is a rise of only $12.9\,\text{mm}$.
 
-That is less than a fifth of the rise of the ethanol, so the scale would be dense and the uncertainty of reading large. In addition, water shrinks over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ and freezes, so the column would not work correctly in the cold.
+That is less than a fifth of the rise of the ethanol, so the scale marks would be very close together and the uncertainty of reading large. In addition, water shrinks over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ and freezes, so the column would not work correctly in the cold.
 
-**Reasonableness:** The density of the scale is $\dfrac{75.9\,\text{mm}}{20\,\text{K}} = 3.8\,\tfrac{\text{mm}}{\text{K}}$, so reading one degree is possible, and the length of the column, $76\,\text{mm}$, fits in an ordinary thermometer. The relative growth in the volume of the ethanol is $1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 2.2\,\%$ and that of the bulb only $0.054\,\%$, so the effect of the bulb is small, as the result shows.
+**Reasonableness:** The spacing of the scale is $\dfrac{75.9\,\text{mm}}{20\,\text{K}} = 3.8\,\tfrac{\text{mm}}{\text{K}}$, so reading one degree is possible, and the length of the column, $76\,\text{mm}$, fits in an ordinary thermometer. The relative growth in the volume of the ethanol is $1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 2.2\,\%$ and that of the bulb only $0.054\,\%$, so the effect of the bulb is small, as the result shows.
 
 ## fy3-8-L1-09
 **Given:** length $l_0 = 25\,\text{m}$, temperature change $\Delta T = 50\,\text{K}$; from the table (MAFY table, coefficients of linear expansion, steel) $\alpha = 12 \cdot 10^{-6}\,\dfrac{1}{\text{K}}$
@@ -324,7 +324,7 @@ That is less than a fifth of the rise of the ethanol, so the scale would be dens
 ## fy3-8-L2-09
 **Given:** change in length $\Delta l = 2.0\,\text{mm}$ from the starting temperature $20\,{}^\circ\text{C}$; the $(T,\Delta l)$ graph
 **Find:** the temperature $T$ at which $\Delta l = 2.0\,\text{mm}$
-**Principle:** The measurement points lie on a line, so the change in length is directly proportional to the change in temperature: $\Delta l = k\,\Delta T$. The slope $k$ comes from the end points of the graph, and it is used to solve $\Delta T$.
+**Principle:** The graph is a straight line, so the change in length is directly proportional to the change in temperature: $\Delta l = k\,\Delta T$. The slope $k$ comes from the end points of the graph, and it is used to solve $\Delta T$.
 **Reading the graph:** The line starts at the grid intersection $(20\,{}^\circ\text{C};\ 0\,\text{mm})$ and ends at the intersection $(70\,{}^\circ\text{C};\ 3.0\,\text{mm})$. So $\Delta T_\text{whole} = 70\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 50\,\text{K}$ and $\Delta l_\text{whole} = 3.0\,\text{mm}$.
 **Formula:** $$\begin{aligned} \Delta l_\text{whole} &= k\,\Delta T_\text{whole} \\
 k &= \dfrac{\Delta l_\text{whole}}{\Delta T_\text{whole}} \\
@@ -335,7 +335,7 @@ T &= 20\,{}^\circ\text{C} + \Delta T
 $$
 **Conversions:** None needed: all lengths are in millimetres and the temperature changes in kelvins.
 **Substitution:** $k = \dfrac{3.0\,\text{mm}}{50\,\text{K}} = 0.060\,\dfrac{\text{mm}}{\text{K}}$, so $\Delta T = \dfrac{2.0\,\text{mm}}{0.060\,\text{mm/K}} = 33.3\,\text{K}$ and $T = 20\,{}^\circ\text{C} + 33.3\,\text{K} = 53.3\,{}^\circ\text{C}$
-**Answer:** $53\,{}^\circ\text{C}$, two significant figures, like the datum $2.0\,\text{mm}$. The values are read from grid intersections, so $51.7\ldots54.9\,{}^\circ\text{C}$ is accepted.
+**Answer:** $53\,{}^\circ\text{C}$, two significant figures, like the datum $2.0\,\text{mm}$. The temperature can also be read directly from the graph at the height $2.0\,\text{mm}$. Because of the reading accuracy, $51.7\ldots54.9\,{}^\circ\text{C}$ is accepted.
 **Reasonableness:** The change in length $2.0\,\text{mm}$ is two thirds of the whole change $3.0\,\text{mm}$, so the temperature must be two thirds of the way from $20\,{}^\circ\text{C}$ to $70\,{}^\circ\text{C}$: $20 + \dfrac{2}{3} \cdot 50 \approx 53\,{}^\circ\text{C}$. The result is inside the measured range $20\ldots70\,{}^\circ\text{C}$.
 
 ## fy3-8-L2-10
@@ -353,7 +353,7 @@ $$
 The area $A$ cancels.
 **Conversions:** The change in temperature is the same in degrees Celsius and in kelvins, so $\Delta T = 0.30\,\text{K}$. The height is in metres, so $\Delta h$ comes out in metres; finally $1\,\text{m} = 1000\,\text{mm}$.
 **Substitution:** a) $$\begin{aligned} v &= \dfrac{\Delta h_\text{sea}}{\Delta t} \\ &= \dfrac{115.8\,\text{mm}}{33.8\,\text{a}} \\ &= 3.43\,\tfrac{\text{mm}}{\text{a}} \end{aligned}$$ c) $$\begin{aligned} \Delta h &= \gamma h_0 \Delta T \\ &= 2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \\ &\cdot 0.30\,\text{K} \\ &= 0.060\,\text{m} \\ &= 60\,\text{mm} \end{aligned}$$
-**Answer:** c) $\Delta h = 60\,\text{mm}$, that is $6.0\,\text{cm}$, two significant figures, like the data $0.30\,{}^\circ\text{C}$ and $2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}}$. a) With this dated material $v \approx 3.4\,\tfrac{\text{mm}}{\text{a}}$. With values read on another day the result can differ slightly from this: the correct answer is the rate calculated correctly from your own readings, when the reading day and the values read are stated.
+**Answer:** c) $\Delta h = 60\,\text{mm}$, that is $6.0\,\text{cm}$, two significant figures, like the data $0.30\,{}^\circ\text{C}$ and $2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}}$. a) With the data as read on that date $v \approx 3.4\,\tfrac{\text{mm}}{\text{a}}$. With values read on another day the result can differ slightly from this: the correct answer is the rate calculated correctly from your own readings, when the reading day and the values read are stated.
 **Model answer a):** The sea level has risen through the whole measurement period: from the beginning of 1993 to October 2026 by about $116\,\text{mm}$, on average about $3.4\,\text{mm}$ per year.
 
 The curve does not rise evenly: it shows a rise and a fall every year. According to the source, the data includes the seasonal cycle of the sea level. A rate calculated from the two end points tells neither this variation nor whether the rise has become faster during the period.
@@ -390,9 +390,9 @@ In part a) the uncertainty of the latest measurement, $\pm 4.0\,\text{mm}$, corr
 
 **Formula in symbols.** $\Delta l = \alpha l_0 \Delta T$.
 
-**Estimate in your head.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ and $\Delta T \approx 10^{1}\,\text{K}$ give $\Delta l \approx 10^{-5+3+1}\,\text{m} = 10^{-1}\,\text{m}$. Here the rounding causes a tenfold error, so the more exact calculation is needed.
+**Estimate in your head.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ and $\Delta T = 4\cdot10^{1}\,\text{K} \approx 10^{2}\,\text{K}$ give $\Delta l \approx 10^{-5+3+2}\,\text{m} = 10^{0}\,\text{m}$. The more exact calculation confirms the result.
 
-**More exact calculation.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0.48\,\text{m} \end{aligned}$$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\,\text{m}$.
+**More exact calculation.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0.48\,\text{m} \end{aligned}$$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over the limit $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{0}\,\text{m}$.
 
 **Answer:** $10^{0}\,\text{m}$.
 

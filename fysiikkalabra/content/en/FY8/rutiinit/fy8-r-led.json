@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "nimi": "LED threshold voltage",
+ "variantit": {
+  "led-kuva": {
+   "tilanne": {
+    "merkki": "The LED of a device's indicator light has a threshold voltage of $U_\\text{k}={{U}}\\,\\text{V}$. The figure shows a line fitted to measurements, and this LED is assumed to lie on it too. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "koriste": "The LED of a decorative light has a threshold voltage of $U_\\text{k}={{U}}\\,\\text{V}$. The figure shows a line fitted to measurements, and this LED is assumed to lie on it too. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "tyo": "The LED of a work lamp has a threshold voltage of $U_\\text{k}={{U}}\\,\\text{V}$. The figure shows a line fitted to measurements, and this LED is assumed to lie on it too. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "According to the line in the figure, what is the wavelength of this LED's light in $\\text{nm}$?",
+   "kuva_alt": "Graph: the threshold voltage U_k (V) of LEDs against the frequency f (10^14 Hz) of the light. The data points of LEDs of different colours lie close to a rising straight line. The horizontal axis starts at 4 and the vertical axis at 1.5, and a grid helps with reading. The line passes through the grid points (4.6, 1.80) and (7.0, 2.80).",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U_\\text{k}={{U}}\\,\\text{V}$, the graph and $c$. Asked: the wavelength $\\lambda$ in $\\text{nm}$.",
+    "**Principle.** The line shows how the threshold voltage depends on the frequency. The wavelength follows from the frequency with the wave equation $c=f\\lambda$.",
+    "**Formula.** **Reading the graph:** the line goes through the points with $f_1=4.6\\cdot10^{14}\\,\\text{Hz}$, $U_1=1.80\\,\\text{V}$ and $f_2=7.0\\cdot10^{14}\\,\\text{Hz}$, $U_2=2.80\\,\\text{V}$. So $f=f_1+(U_\\text{k}-U_1)\\dfrac{\\Delta f}{\\Delta U}$ and $\\lambda=\\dfrac{c}{f}$.",
+    "**Conversions.** $\\Delta f=2.4\\cdot10^{14}\\,\\text{Hz}$ and $\\Delta U=1.00\\,\\text{V}$. Finally $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+    "**Substitution.** $\\begin{aligned}f&=4.6\\cdot10^{14}\\,\\text{Hz}\\\\&+({{U}}-1.80)\\,\\text{V}\\cdot2.4\\cdot10^{14}\\,\\tfrac{\\text{Hz}}{\\text{V}}\\\\\\lambda&=\\dfrac{2.998\\cdot10^{8}\\,\\text{m/s}}{f}\\end{aligned}$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have three significant figures, so the answer has three.",
+    "**Reasonableness.** The result is in the visible range, and a larger threshold voltage corresponds to a shorter wavelength. The line does not pass through the origin, so the equation $eU_\\text{k}=hc/\\lambda$ would give only an estimate."
+   ]
+  },
+  "led-eu": {
+   "tilanne": {
+    "punainen": "A red LED emits light with the wavelength $\\lambda={{lam}}\\,\\text{nm}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, the speed of light $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and the elementary charge $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "vihrea": "A green LED emits light with the wavelength $\\lambda={{lam}}\\,\\text{nm}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, the speed of light $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and the elementary charge $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "sininen": "A blue or violet LED emits light with the wavelength $\\lambda={{lam}}\\,\\text{nm}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, the speed of light $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and the elementary charge $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Using the estimate $eU_\\text{k}=hc/\\lambda$, what is the threshold voltage of the LED in $\\text{V}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$, $h$, $c$ and $e$. Asked: the threshold voltage $U_\\text{k}$ in $\\text{V}$.",
+    "**Principle.** The electron gets the energy $eU_\\text{k}$ from the source and releases it approximately as one photon of energy $hc/\\lambda$.",
+    "**Formula.** $eU_\\text{k}=\\dfrac{hc}{\\lambda}$, so $U_\\text{k}=\\dfrac{hc}{e\\lambda}$.",
+    "**Conversions.** $\\lambda={{lam}}\\cdot10^{-9}\\,\\text{m}$, because $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+    "**Substitution.** $\\begin{aligned}U_\\text{k}&=\\dfrac{6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}}{1.602\\cdot10^{-19}\\,\\text{C}}\\\\&\\quad\\cdot\\dfrac{2.998\\cdot10^{8}\\,\\text{m/s}}{{{lam}}\\cdot10^{-9}\\,\\text{m}}\\end{aligned}$",
+    "**Answer.** $U_\\text{k}={{a}}\\,\\text{V}$. The given values have three significant figures, so the answer has three.",
+    "**Reasonableness.** The photon energy of visible light is about $1.8$–$3.1\\,\\text{eV}$, so the voltage is of the same order. The real threshold voltage can differ from this estimate."
+   ]
+  }
+ },
+ "virheet": {
+  "led-pikkuruutu": "One small square on the horizontal axis is $0.2\\cdot10^{14}\\,\\text{Hz}$, not $0.1\\cdot10^{14}\\,\\text{Hz}$. Count the squares between two numbers.",
+  "led-akselin-alku": "The horizontal axis does not start at zero but at $4\\cdot10^{14}\\,\\text{Hz}$. The frequency is the value read on the axis, not the distance from the start of the axis.",
+  "led-ei-nm": "The wavelength is still in nanometres. Convert it to metres: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+  "led-kaanteinen": "The equation is solved the wrong way round. From $eU_\\text{k}=hc/\\lambda$ you get $U_\\text{k}=hc/(e\\lambda)$."
+ }
+}

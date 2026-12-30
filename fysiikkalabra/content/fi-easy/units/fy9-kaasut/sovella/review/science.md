@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 46a6160cfad44f18
+CONTENT-HASH: 947b4f479044d367
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-s8 b "calculation" rounds to -273 °C while the solution gives -273,15 °C; the units_precision criterion covers the rounding, so no change needed.
+- None.
 
 ## Checked
-Task totals: s8 5+6+4=15; s9 4+4+4+3=15; criterion points inside each part sum to the part total.
-Changed criteria recomputed against the solutions: n_B/n_A = 0,60 at 400 K and 200 K; T0 = 0 K = -273 °C; extension 200 K equals the measured span; p2 = 63,3 kPa -> 63 kPa (2 s.f.); dU = 2600-750 = 1850 J -> 1,85 kJ (decimals match Q = 2,60 kJ).
+s11 b: 1000·48·1.10 − 9000 kg = 43.8 t; the band 42.92–44.68 t rejects the sea-water density (44.86 t), the total mass (52.8 t) and the full hull height (63.0 t). Solution and criteria unchanged and consistent.

@@ -35,5 +35,12 @@
       "term": "ydinreaktori",
       "explain": "Laite, jossa ketjureaktio pidetään hallitusti tasaisena. Hidastin ja säätösauvat säätävät neutronien määrää."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-sidosenergia": "Kun sidosenergia nukleonia kohti kasvaa, energiaa vapautuu.",
+    "card:fy8-atomimassayksikko": "Yksi atomimassayksikkö vastaa energiaa $931{,}5\\,\\text{MeV}$.",
+    "card:fy8-massaluku": "Ydinreaktiossa massalukujen summa ja varauslukujen summa säilyvät.",
+    "card:fy8-puoliintumisaika": "Puoliintumisajassa aktiivisuus puolittuu.",
+    "card:fy7-generaattori": "Generaattori tekee pyörimisliikkeestä sähköä induktiolla."
+  }
 }

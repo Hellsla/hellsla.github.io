@@ -17,7 +17,7 @@ a["fy6-6-L1-05"] = 20 / 2.0 ** 2                          # R = P / I^2 = 20 W :
 a["fy6-6-L2-01"] = 1.8 * 1000 / 230                       # hair dryer: I = P / U = 1800 W : 230 V = 7,83 A
 I_s = 12 / (10 + 20)                                      # series 10 + 20 ohm on 12 V: I = 0,40 A
 a["fy6-6-L2-02"] = 20 * I_s ** 2                          # P2 = R2 I^2 = 20 ohm · 0,16 A^2 = 3,2 W
-a["fy6-6-L2-03"] = (0.25 * 1.0 * 1000) ** 0.5             # rated 0,25 W, 1,0 kOhm: U = sqrt(P R) = sqrt(250) V = 15,8 V
+a["fy6-6-L2-03"] = round((15 + (0.25 * 1.0 * 1000) ** 0.5) / 2, 1)   # U = sqrt(P R) = sqrt(250) V = 15,8 V; a limit is rounded down to 15 V, and 15…15,8 V is accepted (B 739)
 a["fy6-6-L2-04"] = 200 * 5.0 * 60 / (4190 * 0.80)         # immersion heater: dT = P t / (c m) = 60 000 J / 3352 J/K = 17,9 K
 # Level 3: reasoning
 R40 = 230 ** 2 / 40                                       # 40 W lamp at 230 V: 1322,5 ohm (assumed constant)

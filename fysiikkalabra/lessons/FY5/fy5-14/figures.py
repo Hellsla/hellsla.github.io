@@ -107,7 +107,7 @@ def ranges():
     f.tex((X(2e4) + X(1e7)) / 2, ya + 60, r"\text{ultraääni}", "middle")
     for fr, lab in ((20, r"20\,\text{Hz}"), (2e4, r"20\,\text{kHz}")):
         f.line(X(fr), ya - 30, X(fr), ya - 44, INK, 2)
-        f.tex(X(fr), ya - 56, lab, "middle")
+        f.tex(X(fr) + (4 if fr == 20 else -4), ya - 56, lab, "start" if fr == 20 else "end")
     marks = ((1, r"\text{maanjäristys}", 34, "start", 30), (15, r"\text{norsu}", 82, "middle", None),
              (1200, r"\text{puhe}", 34, "middle", None), (5e4, r"\text{lepakko}", 82, "middle", None),
              (3e6, r"\text{ultraäänikuvaus}", 34, "end", 572))
@@ -121,7 +121,7 @@ def ranges():
 def timbre():
     f = Fig("fy514-timbre", 372, "Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla "
             "kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta "
-            "kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: äänirauralla on yksi "
+            "kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: ääniraudalla on yksi "
             "piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden "
             "monikerroilla, ja piikit pienenevät taajuuden kasvaessa.")
     amps = ((1.0,), (1.0, 0.62, 0.42, 0.24, 0.14))
@@ -195,7 +195,7 @@ def beats():
     for u in (0, 0.5):
         f.line(x0 + W * u, yc - amp - 4, x0 + W * u, 286, MUTED, 1.5, "3 4")
     f.path(f"M{n(x0)},{n(282)} V{n(290)} H{n(x0 + W / 2)} V{n(282)}", stroke=INK, w=2)
-    f.tex(x0 + W / 4, 316, r"T_\text{H}", "middle", bg=True)
+    f.tex(x0 + W / 4, 320, r"T_\text{H}", "middle")
     return f.svg()
 
 
@@ -219,7 +219,7 @@ def doppler():
     f.add(f'<g clip-path="url(#fy514-clip1)">{"".join(g)}</g>')
     speaker(f, xs, ys, 0.9)
     f.arrow(xs + 14, ys - 40, xs + 76, ys - 40, VEL, 3, 14)
-    f.tex(xs + 84, ys - 40, r"\overline{v}_\text{L}", "start", color=VEL)
+    f.tex(xs + 84, ys - 40, r"\overline{v}_\text{L}", "start", color=VEL, bg=True)
     H.person(f, 566, ys + 34, IRON, INK, 0.2); f.tex(566, 160 + 8, r"\text{A}", "middle")   # drawn people as in the lessons
     H.person(f, 34, ys + 34, IRON, INK, 0.2); f.tex(34, 160 + 8, r"\text{B}", "middle")
     ra = [xs - m * vsT + m * vT for m in (2, 3)]
@@ -247,11 +247,11 @@ def spectrum_task():
     """The spectrum of an unknown tone: peaks at 200, 400, 600, 800 and 1000 Hz, the strongest at 400 Hz (lesson-answers
     spektri-*). No fundamental is written: the student reads it."""
     f = Fig("fy514-spek", 330, "Kuvaaja: äänen FFT-spektri. Vaaka-akselilla taajuus f hertseinä nollasta 1200 hertsiin, apuviivat "
-            "sadan hertsin välein ja lukuarvot kahdensadan hertsin välein. Pystyakselilla piikin suhteellinen korkeus nollasta "
-            "yhteen. Spektrissä on viisi kapeaa piikkiä 200, 400, 600, 800 ja 1000 hertsin kohdalla. Piikkien korkeudet ovat "
-            "noin 0,6, 1,0, 0,45, 0,3 ja 0,15; korkein piikki on 400 hertsin kohdalla.")
+            "sadan hertsin välein ja lukuarvot kahdensadan hertsin välein. Pystyakselilla piikin suhteellinen voimakkuus nollasta "
+            "yhteen. Spektrissä on viisi kapeaa piikkiä 200, 400, 600, 800 ja 1000 hertsin kohdalla. Piikkien voimakkuudet ovat "
+            "noin 0,6, 1,0, 0,45, 0,3 ja 0,15; voimakkain piikki on 400 hertsin kohdalla.")
     ax = Axes(f, (96, 280), (480, 52), x=(0, 1200), y=(0, 1.0), xticks=[100 * k for k in range(1, 13)], yticks=[0.25, 0.5, 0.75, 1.0],
-              xlabel=r"f\ (\text{Hz})", ylabel=r"\text{korkeus}", xfmt=lambda v: (str(int(v)) if v % 200 == 0 and v < 1200 else ""),
+              xlabel=r"f\ (\text{Hz})", ylabel=r"\text{voimakkuus}", xfmt=lambda v: (str(int(v)) if v % 200 == 0 and v < 1200 else ""),
               yfmt=lambda v: ("0{,}5" if v == 0.5 else "1" if v == 1.0 else ""))
     heights = (0.6, 1.0, 0.45, 0.3, 0.15)
     def spec(x):
@@ -265,8 +265,8 @@ def beats_task():
     so the band between the envelope ±2A|cos(π Δf t)| is filled (lesson-answers huojunta-*). Loud moments 0,25 s apart."""
     f = Fig("fy514-huoj", 300, "Kuvaaja: kahden yhtä aikaa soivan ääniraudan yhteinen ääni mikrofonilla mitattuna, paine ajan funktiona "
             "nollasta yhteen sekuntiin. Aika-akselilla apuviivat 0,1 sekunnin välein ja lukuarvot 0,2 sekunnin välein. Värähtely on niin tiheää, "
-            "että se näkyy täytettynä sinisenä alueena. Alueen leveys vaihtelee: se on suurimmillaan hetkillä 0, 0,25, 0,50, "
-            "0,75 ja 1,00 sekuntia ja kapenee lähes nollaan näiden puolivälissä.")
+            "että se näkyy täytettynä sinisenä alueena. Alueen korkeus vaihtelee: se on suurimmillaan hetkillä 0, 0,25, 0,50, "
+            "0,75 ja 1,00 sekuntia ja madaltuu lähes nollaan näiden puolivälissä.")
     ax = Axes(f, (80, 262), (480, 64), x=(0, 1.0), y=(-1.2, 1.2), xticks=[0.1 * k for k in range(1, 11)], yticks=[],
               xlabel=r"t\ (\text{s})", ylabel=r"p",
               xfmt=lambda v: ("0{,}" + str(round(v * 10)) if round(v * 10) < 10 else "1{,}0") if round(v * 10) % 2 == 0 else "")
@@ -373,11 +373,46 @@ def pick_f_higher():
     return _pick_f("fy514-pick-higher", _F_BASE + "Kuultu taajuus on koko ajan vakio ja suurempi kuin f0: käyrä on vaakasuora f0:n yläpuolella.", lambda t: 1.2)
 
 
-FIGURES = {"pick-rise": pick_f_rise, "pick-same": pick_f_same, "pick-lower": pick_f_lower, "pick-higher": pick_f_higher,
+def huojunta():
+    """fy5-14-L3-02: viritysääni 440 Hz, huojunta 4 Hz; kiristys nostaa taajuutta 2 Hz."""
+    f0, fH, df = 440, 4, 2
+    lo, hi = f0 - fH, f0 + fH
+    assert abs(lo + df - f0) == 2 and abs(hi + df - f0) == 6
+    f = Fig("fy514-huojunta-ratkaisu", 340, "Taajuusakseli 434 hertsistä 448 hertsiin. Viritysääni on 440 Hz. Kielen taajuus voi olla joko "
+            "436 Hz tai 444 Hz, koska kummankin ero viritysääneen on 4 Hz. Kiristäminen nostaa taajuutta 2 Hz. Taajuudesta 436 Hz "
+            "kieli siirtyy 438 hertsiin ja ero pienenee 2 hertsiin, joten huojunta hidastuu. Taajuudesta 444 Hz kieli siirtyy 446 "
+            "hertsiin ja ero kasvaa 6 hertsiin, joten huojunta nopeutuu, kuten havaittiin.")
+    X = lambda v: 40 + (v - 434) * 37.0
+    y = 200
+    f.arrow(20, y, 586, y, INK, 2.5, 14)
+    for v in range(434, 449):
+        f.line(X(v), y - (8 if v % 2 == 0 else 5), X(v), y + (8 if v % 2 == 0 else 5), INK, 2)
+        if v in (436, 440, 444): f.tex(X(v), y + 28, str(v), "middle")
+    f.tex(586, y + 58, r"f\ (\text{Hz})", "end")
+    f.line(X(f0), 80, X(f0), y, INK, 3, "7 5")
+    f.tex(X(f0), 24, r"\text{viritysääni}", "middle")
+    f.tex(X(f0), 56, r"440\,\text{Hz}", "middle")
+    for v, col, good in ((lo, MUTED, False), (hi, COLD, True)):
+        f.circle(X(v), y, 9, col, WHITE, 2)
+        f.circle(X(v + df), y, 9, WHITE, col, 3)
+        f.arrow(X(v), y - 28, X(v + df), y - 28, col, 4, 16)
+        f.tex((X(v) + X(v + df)) / 2, y - 56, r"\text{kiristys}", "middle", col)
+    def br(a, b, yy, lab, col):
+        f.line(X(a), yy, X(b), yy, col, 2)
+        for v in (a, b): f.line(X(v), yy - 8, X(v), yy + 8, col, 2)
+        f.tex((X(a) + X(b)) / 2, yy + 22, lab, "middle", col)
+    br(438, 440, 260, r"2\,\text{Hz}", MUTED); br(440, 446, 260, r"6\,\text{Hz}", COLD)
+    f.tex(X(437), 316, r"\text{hidastuu}", "middle", MUTED)
+    f.tex(X(443), 316, r"\text{nopeutuu: havainto}", "middle", COLD)
+    return f.svg()
+
+
+FIGURES = {"huojunta-ratkaisu": huojunta, "pick-rise": pick_f_rise, "pick-same": pick_f_same, "pick-lower": pick_f_lower, "pick-higher": pick_f_higher,
            "hero": hero, "pitkittainen": longitudinal, "alueet": ranges, "sointi": timbre, "huojunta": beats,
            "doppler": doppler, "spektri-tehtava": spectrum_task, "huojunta-tehtava": beats_task}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "huojunta-ratkaisu": 'reveals: the solution of task fy5-14-L3-02 (the frequencies 436/444 Hz and which one it is)',
     "pick-rise": "safe: one option of task fy5-14-L1-07 (heard frequency rising), no verdict",
     "pick-same": "safe: one option of task fy5-14-L1-07 (heard frequency equal to f0), no verdict",
     "pick-lower": "safe: one option of task fy5-14-L1-07 (constant, lower than f0), no verdict",

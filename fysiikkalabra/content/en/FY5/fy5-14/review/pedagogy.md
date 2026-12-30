@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: b65b3de4d420a42f
+CONTENT-HASH: 498e96b36acac536
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json ennuste-2 — the correct option ("The listener towards whom the loudspeaker moves") and the wrong one ("The listener who moves towards the loudspeaker") differ by word order only, so a student can pick by guessing. Fix: name the situation ("The listener in situation 1 (source moving)" / "in situation 2 (listener moving)").
-- inquiry.json koe-1 / koe-2 intro — "because the feedback of the predictions uses them" explains the page, not the physics. Fix: "to compare a slow, a fast and a still case".
-- inquiry.json lisatieto-doppler and esimerkki are optional, but the Doppler formulas and the worked example (and the exercises and siirto that use them) live there. A student on the core path meets the formulas only in the exercises. Fix: make the formula box non-optional or add a pointer from the exercises stage.
-- Speed-of-sound measurement (slot's experimental goal) is only prose plus one numeric check (tarkistus-2); there is no data activity. Acceptable for one hour, but a small echo or two-microphone data table would carry the goal. The FFT task relies on equipment; the made-up fallback data is fine.
-- inquiry.json ennuste-1 prompt — it has to say "unlike the roadside at the start" to avoid contradicting the hook. This is fair, but the hook's final question could mention the side of the road once, so that the reflection (pohdi) is easier to link.
+- content/en/FY5/fy5-14/lesson.md:384 — the closed-pipe spacing has no reason, "pipe" and "tube" alternate, and the paragraph is about 160 words — add "because only the odd multiples of the fundamental sound", use "tube", and split at "In the spectrum".
+- content/en/FY5/fy5-14/inquiry.json:158 — on a phone, experiment 2, which tests prediction 2 and feeds the conclusion, is inside the closed "More to investigate" box — add "core": true.
+- content/en/FY5/fy5-14/inquiry.json:212 — the conclusion prompt states part of prediction 2 ("do not give exactly the same frequency") — "Compare a moving source and a moving listener at the same speed. Are the frequencies the same? Explain."
+- content/en/FY5/fy5-14/inquiry.json:116 — "(each is a required row, because the feedback of the predictions uses them)" is authoring reasoning — "(record all three)".
+- content/en/FY5/fy5-14/exit-ticket.json:7 — neither exit question touches the Doppler effect, the opening question — replace the temperature question with one on the pitch as a siren passes.
 
 ## Checked
-- Path: hook (passing siren) → retrieval (lambda = v/f) → two committed predictions → two experiments (min 3 rows, locked f0 and situation) → conclusion with observable criteria → FFT and beats graph tasks. Matches the slot's goals and one hour's work.
-- Both predictions can be refuted by the sim tables (444 Hz constant; 571 vs 520 Hz). Each option's feedback repairs its own misconception and uses model values only after commitment.
-- Sim at 390 and 1280 px: picture, readout, locked controls and the three closed boxes are clear; the lab is side by side with the experiments at 1280 px.
-- Worked example: 7 stages, symbolic first, units converted, answer with significant figures, reasonableness. I recomputed the numbers (341.10, 285.78, 55.32 Hz) and they are right.
-- Siirto numbers and the mistake values (1929, 2012, 2000) are consistent. The exit ticket (beats, temperature) tests core ideas.
-- Tarkista checks: the concept check has misconception distractors and the explain tasks have observable criteria.
-- Figures: the packet's figure captions and aria-labels give a reader who cannot see them the data without the answer; the spektri and huojunta task figures show only data.
-- Common-misconception section (pitch depends on speed, not distance) matches the hook and prediction 1.
-- Not judged: exercises (reviewed apart), Finnish (English review).
+- Read the whole packet; path follows from the prerequisites, slot goals covered, opening question answered.
+- Predictions precede the evidence; hook, recap and simulation text disclose no answer.
+- Simulation moved at 102 m/s in both modes: readouts 571/308 Hz and 520/280 Hz, arrows and fronts make sense; one variable per experiment, both can refute.
+- Spectrum task axis now reads "strength"; the graph gives the data without the fundamental.
+- Beats graph is needed to answer and is readable.
+- Theory figures are beside their text and legible; the worked example is staged in seven steps.
+- Checks test concepts with misconception-based options; explain criteria are observable.
+- Exercises not judged (reviewed apart).

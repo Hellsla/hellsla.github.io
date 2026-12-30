@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8714d203727c4572
+CONTENT-HASH: 2d24c222012e7b37
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] fy4-s1 b) figure 3 at 390 px — the labels of the force diagram are small on a phone (about 11 px rendered); the geometry and colours are correct and the description is complete. Optional enlargement.
-- [Minor] fy4-s2/s3 Kaava lines — a few start with the law's name in a sentence-initial position ("Mekaniikan energiaperiaate ...") and then break into long single paragraphs; still readable, no change required.
+- [Minor] model answers (task 1 b, task 3 e): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] for science: task 3 "Yleisiä virheitä" blames c-kohta for a wrong km/h conversion, but c has none — point it to b.
+- [Minor] "Also accepted" and "Common mistakes" (tasks 1 and 3 against task 2) come in different orders — use one order.
+- [Minor] score line at 390 px wraps before "p" — use a non-breaking space.
 
 ## Checked
-- Kaava text read in solutions.md for all parts: each starts from the basic law (Newton II, energy principle, p_ennen = p_jälkeen, impulse principle), then the derived formula, symbolic simplification to the end ("Massa supistuu"), then Sijoitus into the last symbolic form.
-- FY4-sovella-fig-1-390.png (v,t graph: markers vs fitted lines, units, labels), fig-3 (slope force diagram, dashed components, colours), fig-4 (a,v graph, dashed extrapolation to v = 0), fig-5 (collision before/after, v blue, p purple).
-- FY4-sovella-page-390-12.png (rubric rows with inline maths) and -30 (e-part model answer): nothing clipped, formulas inline and legible.
+- fi: review/shots (current): contact-1..3, fig-2/3/4/5-390, fig 1 in contact-3, top-1280, page-1280-5.
+- The G_x label of the task 1 b diagram is now clear of the box and reads beside its own arrow.
+
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

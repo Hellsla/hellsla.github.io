@@ -2,7 +2,7 @@
 
 > **Miksi** pulkka voi painaa alustaansa eri tavalla, kun sitä vedetään narusta vinosti ylöspäin, kuin silloin, kun se vain seisoo paikallaan?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan. Se on painunut syvälle lumeen. Oikealla lapsi vetää samanlaista pulkkaa narusta. Naru on vinosti ylöspäin. Tämän pulkan jälki lumessa on matalampi." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan lumessa. Oikealla lapsi vetää samanlaista pulkkaa narusta. Naru on vinosti ylöspäin." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -36,7 +36,7 @@ Et. Nopeus ei ole voima. Mikään toinen kappale ei työnnä kiekkoa eteenpäin.
 Voimakuvio piirretään aina samoilla kahdeksalla vaiheella. Käy ne läpi joka kerta. Tee niin myös silloin, kun tilanne näyttää helpolta.
 
 1. **Valitse kappale.** Päätä, minkä kappaleen voimat piirrät. Voimakuvioon tulevat vain voimat, jotka vaikuttavat **tähän kappaleeseen**. Voimat, joilla kappale itse vaikuttaa muihin, eivät kuulu kuvioon.
-2. **Etsi vuorovaikutukset.** Luettele kaikki, mikä vaikuttaa kappaleeseen. Maa aiheuttaa painon. Jokainen pinta, jota kappale koskettaa, aiheuttaa tukivoiman ja kitkan. Jokainen naru aiheuttaa jännitysvoiman. Työntö tai veto on voima. Ilma tai vesi aiheuttaa vastuksen ja nosteen. Jokaisella voimalla on aiheuttaja kappaleen ulkopuolella. Pelkkä liike ei aiheuta voimaa.
+2. **Etsi vuorovaikutukset.** Luettele kaikki, mikä vaikuttaa kappaleeseen. Maa aiheuttaa painon. Jokainen pinta, jota kappale koskettaa, voi aiheuttaa tukivoiman ja kitkan. Jokainen naru aiheuttaa jännitysvoiman. Työntö tai veto on voima. Ilma tai vesi voi aiheuttaa vastuksen ja nosteen. Jokaisella voimalla on aiheuttaja kappaleen ulkopuolella. Pelkkä liike ei aiheuta voimaa.
 3. **Piirrä kappale ja voimat.** Piirrä kappale yksinkertaisena suorakulmiona. Piirrä yksi nuoli kutakin voimaa kohti. Nuoli lähtee siitä kohdasta, johon voima vaikuttaa. Työntävän voiman nuoli voi myös päättyä siihen kohtaan.
     - Paino $\overline{G}$ osoittaa suoraan alas.
     - Tukivoima $\overline{N}$ on kohtisuorassa kosketuspintaa vastaan. Kohtisuorassa tarkoittaa suorassa kulmassa. Tukivoima työntää kappaletta pois pinnasta. Se ei aina osoita ylös. Katto työntää alas ja seinä sivulle.
@@ -45,7 +45,7 @@ Voimakuvio piirretään aina samoilla kahdeksalla vaiheella. Käy ne läpi joka 
     - Ilmanvastus piirretään vain, jos tilanne ja sen oletukset vaativat sen.
 4. **Nimeä voimat.** Anna jokaiselle voimalle oma tunnus. Kaksi samanlaista voimaa erotetaan alaindekseillä, esimerkiksi $\overline{T}_1$ ja $\overline{T}_2$.
 5. **Mieti suuruudet.** Levossa ja tasaisessa liikkeessä kokonaisvoima on nolla. Silloin nuolet kumoavat toisensa. Kiihtyvässä liikkeessä kokonaisvoima osoittaa kiihtyvyyden suuntaan. Kiihtyvyyden suunta ei aina ole nopeuden suunta. Älä keksi tarkkoja pituuksia, jos tiedot eivät määrää niitä.
-6. **Vain voimat.** Nopeus, kiihtyvyys ja siirtymä eivät ole voimia. Jos niitä tarvitaan, piirrä ne kappaleen viereen ohuina nuolina ja eri värein. Tässä kurssissa voimat ovat punaisia, nopeus on sininen ja kiihtyvyys oranssi. Kokonaisvoima ei ole yksi voima lisää.
+6. **Vain voimat.** Nopeus, kiihtyvyys ja siirtymä eivät ole voimia. Jos niitä tarvitaan, piirrä ne kappaleen viereen ohuina nuolina. Merkitse niihin tunnukset $\overline{v}$ ja $\overline{a}$ ja käytä eri väriä. Tässä kurssissa voimat ovat punaisia, nopeus on sininen ja kiihtyvyys oranssi. Kokonaisvoima ei ole yksi voima lisää.
 7. **Komponentit eivät ole uusia voimia.** Komponentti on voiman osa jonkin akselin suunnassa. Kun voima jaetaan komponentteihin, laskussa käytetään komponentteja voiman sijasta. Piirrä ne katkoviivalla. Silloin niitä ei sekoiteta voimiin.
 8. **Liikeyhtälö.** Vasta nyt valitaan akselit. Sitten kirjoitetaan Newtonin toinen laki komponenteittain. Käytä kuvion voimia ja etumerkkejä.
 
@@ -75,7 +75,7 @@ Laatikko on paikallaan kaltevalla rinteellä. Osoittaako tukivoima pystysuoraan 
 Ei osoita. Tukivoima on kohtisuorassa rinnettä vastaan. Rinteen suuntainen kitkavoima osoittaa ylös, ja se pitää laatikon paikallaan.
 ```
 
-Voimakuviossa kappale on aina yksinkertainen suorakulmio. Jokainen voima lähtee omasta vaikutuskohdastaan. Paino lähtee keskipisteestä. Tukivoima ja kitka lähtevät kosketuspinnasta. Jännitysvoima lähtee narun kiinnityskohdasta. Työntävän voiman nuoli voi myös päättyä siihen kohtaan, johon työntö kohdistuu. Tilannekuvassa kappaleet piirretään sellaisina kuin ne näyttävät. Voimakuvioon piirretään vain suorakulmio ja voimat.
+Voimakuviossa kappale on aina yksinkertainen suorakulmio. Jokainen voima lähtee omasta vaikutuskohdastaan. Paino lähtee painopisteestä. Mallisuorakulmiossa se on keskipiste. Tukivoima ja kitka lähtevät kosketuspinnasta. Jännitysvoima lähtee narun kiinnityskohdasta. Työntävän voiman nuoli voi myös päättyä siihen kohtaan, johon työntö kohdistuu. Tilannekuvassa kappaleet piirretään sellaisina kuin ne näyttävät. Voimakuvioon piirretään vain suorakulmio ja voimat.
 
 Ylioppilaskokeiden arviointiohjeissa voimakuviosta saa tehtäväkohtaisia pisteitä. Kevään 2025 heliumpallotehtävässä puuttuva, ylimääräinen tai väärään suuntaan piirretty voima vei kaikki voimakuvion pisteet. Samoin kävi, jos pallon voimaksi piirrettiin nopeus tai kiihtyvyys. Syksyn 2025 kokeessa puuttuvasta nimestä vähennettiin piste. Tarkka pisteytys vaihtelee tehtävästä toiseen. Joka kokeessa vaaditaan samaa: kaikki voimat, ei keksittyjä voimia, oikeat suunnat ja yksiselitteiset nimet.
 
@@ -150,7 +150,7 @@ Kysytään kiihtyvyyttä $a$ ja tukivoimaa $N$.
   <path d="M336.5,123 L330,110 L323.5,123" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="303.5" y="79.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}_{y}$</div></foreignObject>
   <path d="M370.0,163.0 A40,40 0 0 0 362.8,140.1" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round"/>
-  <foreignObject x="378" y="134.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$35^\circ$</div></foreignObject>
+  <foreignObject x="376" y="130.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$35^\circ$</div></foreignObject>
   <line x1="70" y1="320" x2="107" y2="320" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <path d="M116,320 L106,324.5 L106,315.5 Z" fill="#6b7480" stroke-linejoin="round"/>
   <line x1="70" y1="320" x2="70" y2="283" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
@@ -177,7 +177,7 @@ Kysytään kiihtyvyyttä $a$ ja tukivoimaa $N$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 &a = \frac{T\cos\alpha - F_\mu}{m} \\

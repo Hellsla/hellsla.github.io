@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c192882451053381
+CONTENT-HASH: 6444361d3e3ff0c6
 
 ## Blocking
+(none)
 
 ## Polish
-- exercises.json:211 (fy1-6-L1-10, option $10^{-1}$) — "This would need a speed of $v = t/g$" mixes a consequence with a formula. $t/g$ has unit s³/m, not m/s. — "The error: $t$ divided by $g$, $2.0 : 9.81 \approx 0.2$; besides, the unit would not be m/s."
+- solutions.md:200 (L3-04) — the deviation at 0,10 s is written "≈ 5 %", but the criterion is "more than 5 %" and the answer says it is exceeded — write 5,2 % (0,981 and 0,93 m/s; with the rounded 0,98 it is 5,1 %), so that the reader sees the limit crossed.
+- exercises.json:497 (L3-04), from the earlier report — the mistake values 37,9135 and 163,758 use the ball's 3,93 m/s; the model's 3,924 m/s gives 37,97 and 163,4. The tolerance covers both.
 
 ## Checked
-- Recomputed all 19 numeric answers in one script against answers.py and exercises.json. All agree: L2-05 9.74 (fit), L2-06 0.201 s, L2-07 9.82, L3-04 62.0 %, L3-05 0.15 s and the rest. The tolerances fit.
-- L1-10: $v = gt = 19.62\,\text{m/s}$, mantissa 1.96, so $10^{1}$. This is the one correct option. R1 holds. R2: 19.1…20.5 m/s is $10^{1}$ at both ends. answers.py asserts this and runs.
-- L1-10 distractors: $t/g = 0.20$ gives $10^{-1}$; $g$ dropped gives 2.0, so $10^{0}$; 1962 cm/s read as m/s gives $10^{3}$ = 3600 km/h > 343 m/s. Each names its error and its number is right.
-- The round 1 polish is fixed: the solution no longer gives a fall height ($s = \tfrac12 gt^2$ is outside FY1).
-- The model's conditions are stated in the tasks: from rest, air resistance ignored, or a vacuum or the Moon.
-- L3-04: the filter paper deviates 5 % at 0.10 s, and the levelling off is described without forces, which is a fair simplification for FY1.
-- L2-07: the mid-blocking speed equals the mean speed under uniform acceleration. The clock offset cancels in Δt. The check (0.204 s, 0.459 s) is right.
-- $g = 9.81\,\text{m/s}^2$, Moon 1.62 (1.622 MAFY), Mars 3.71.
-- The options fit 360 px.
-- Hash with --exercises --lang en at the start and the end: c192882451053381.
+- Delta review of the English diff (L1-07 option, L2-01 and L3-05 typesetting, L3-04 criterion).
+- L3-04: the 5 % criterion is now in the task, so the question has one answer. Deviations from 9,81 m/s² · t: paper 0,1 % at 0,05 s, 5,2 % at 0,10 s, 17,8 % at 0,15 s and growing; ball at most 0,6 % in every row.
+- L3-04: (3,924 − 1,49) : 3,924 = 62,0 %.
+- L1-07: the old option (9,8 m farther each second) was a true statement about the distances of successive seconds; the new one (9,8 m every second) is plainly wrong, and its feedback fits. One correct option.
+- L2-01: 12,0 : 9,81 = 1,22 s; the product is 117,72.
+- L3-05: 7,5, 8,9, 9,2 and 9,8 m/s², t₀ = 0,15 s, unchanged.
+- Hash the same at the start and the end.

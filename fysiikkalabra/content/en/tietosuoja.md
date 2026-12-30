@@ -16,7 +16,7 @@ As a backup you can save all the work in this browser to one file on your device
 
 <div class="work-tools" id="kaikki-tyo" hidden></div>
 
-Moving your progress: in a module's progress area (Show progress) and on this page you can download only your progress as a backup, or move it to another device and import it there. The file holds only the stages and tasks you have done, self-assessments, concept cards, routine counters and, on FY9, the Coach records, goal and revision path. It holds none of the solutions or answers you wrote, no name and no device information. The file is made and opened only in your browser and is not sent anywhere. The file is not encrypted and contains your own data, so keep it safe. An import merges the data with this browser's data and removes nothing; before it the browser saves a restore point of this browser's data (key ruukkilabra:palautuspiste), which the button Undo the last import brings back. Tasks that another device marked as done are remembered in the key ruukkilabra:tuotu.
+Moving your progress: in a module's progress area (Show progress) and on this page you can download only your progress as a backup, or move it to another device and import it there. The file holds only the stages and tasks you have done, self-assessments, concept cards, routine counters and, on FY9, the Coach records, goal and revision path. It holds none of the solutions or answers you wrote, no name and no device information. The file is made and opened only in your browser and is not sent anywhere. The file is not encrypted and contains your own data, so keep it safe. An import merges the data with this browser's data and removes nothing; before it the browser saves a restore point of this browser's data (key ruukkilabra:palautuspiste), which the button Undo the last import brings back. Tasks that another device marked as done are remembered in the key ruukkilabra:tuotu. Your progress can also be moved with QR codes: the codes are made and read in the browser, the camera starts only when you press Scan QR code, the picture is not saved, and nothing is sent over the network. QR codes are not encrypted, so show them only to your own device.
 
 <div id="siirto-host"></div>
 
@@ -39,6 +39,10 @@ The file reaches your teacher only if you send it yourself with your group's for
 Submitted work is handled in the school's teaching in the same way as work returned in the school's other services. The education provider is responsible for it, and your school's privacy notice tells you more. Ruukkilabra does not receive submitted files.
 
 ## How do I delete it?
+
+The button *Delete all my learning data* removes all learning data from this browser: solutions and answers, progress, self-assessments and the other data listed above. It first tells you what will go and offers to save a file. Pages saved for offline use, the read-aloud speech model and settings, and the data of the teacher's tools stay.
+
+<div class="work-tools" id="poista-tiedot" hidden></div>
 
 You can clear the data saved in your browser at any time by deleting the site data in your browser settings (Cookies and site data). On a shared computer, clear it when you finish or use a private window. The work files you saved are ordinary files on your device, so delete them yourself. Clearing the browser does not delete a file you have already submitted. The task record is removed together with the browser's site data. On the coach page you can remove the task record alone with the button Clear the coach's data.
 

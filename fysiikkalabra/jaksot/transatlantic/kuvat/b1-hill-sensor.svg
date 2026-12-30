@@ -4,8 +4,8 @@
 <path d="M40 250L300 110L420 250Z" fill="var(--kr-pink,#FCA5C7)" fill-opacity=".35"/>
 <path d="M120 207V172" /><rect x="104" y="150" width="32" height="22" rx="4" fill="var(--surface,#fff)"/>
 <path d="M300 110V84"/><rect x="284" y="64" width="32" height="22" rx="4" fill="var(--surface,#fff)"/>
-<path d="M350 150V250M338 160l12-12 12 12M338 240l12 12 12-12" stroke-width="3"/>
-<path d="M136 160H196M316 74H400" stroke-width="2" stroke-dasharray="4 8"/>
+<path d="M350 110V207M338 122l12-12 12 12M338 195l12 12 12-12" stroke-width="3"/>
+<path d="M300 110H362M120 207H362" stroke-width="2" stroke-dasharray="4 8"/>
 <rect x="200" y="262" width="150" height="26" rx="4" fill="var(--surface,#fff)" stroke-width="3"/>
 <path d="M275 262V288" stroke-width="3"/>
 </g>

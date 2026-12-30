@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 631ccc6ac2265706
+CONTENT-HASH: a52372b9140f6ecf
 
 ## Blocking
 (none)
 
 ## Polish
-- Ydinajatuksen ensimmäinen virke sanoo 'korkeusenergiaa', joka ei ole sanastotermi; käytä 'potentiaalienergiaa (korkeuden energiaa)' heti, kuten seuraava virke tekee.
-- Pysähdy "Ilmassa on paljon energiaa" and pred-1 feedback are fine; the pred-1 wrong-option feedback quotes the 144 and 1285 kW values that the later interpret task asks the student to read; acceptable because it is gated on commitment and revealed after Teoria.
+- content/fi-easy/FY4/fy4-15/lesson.md:231 — "tai $P$ on ajan keskiteho" is unclear for an S2 reader (which time?). — "Energia on teho kertaa aika, $E = Pt$. Tällöin teho on vakio, tai $P$ on keskiteho kyseisen ajan aikana."
 
 ## Checked
-- Round-1 blocker fixed: Hyötysuhde Pysähdy answer and exit ticket now say internal energy transferred to the surroundings as heat; no "lämmöksi" left in the lesson text.
-- Path: Pohdinta (Imatra vs Tainionkoski, wind gust), retrieval, two predictions refutable by the Vuoksi table and the V82 power curve, conclusion explain, theory, staged 7-step example, error-spotting, transfer, checks, exit ticket; one lesson's workload.
-- Slot goals (potential and kinetic energy to electricity, power, efficiency) met; no extra topics. The Betz limit, rated power and cut-out are stated with their conditions.
-- Predictions can be refuted: data gives 8.9x, not 2x or 4x; hydro choice refuted by P:h about 8 MW/m at both plants.
-- Distractors are misconception-based; each feedback repairs the misconception and names the evidence; speakers not used.
-- Interpret tasks carry source lines; figure descriptions give the data without the answer.
-- Explain criteria observable and match the prompts; model answers use data values.
-- Phone captures and 1280 px layout: no clipping reported by checks; figures follow their paragraphs.
-- Hash unchanged at the end.
+- Delta only (lesson.md diff in the packet); captures and simulation not needed.
+- "Teho on kymmeniä megawatteja tai jopa yli sata megawattia" fits "satoja kuutiometrejä" at 24 m and replaces the overstatement; reads clearly.
+- Stop-and-think answer now states the needed condition (same flow and efficiency); the reason through mgh still follows.
+- Summary bullet now limits E = Pt to constant or average power; physics and learning path unchanged.
+- No new answer disclosed before the student acts.

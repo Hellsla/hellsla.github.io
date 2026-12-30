@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 75065823e5630611
+CONTENT-HASH: 9fc864161e712278
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta (Kaava-vaihe): perusyhtälö tai peruslaki ensin, sitten johdettu kaava, symbolinen sieventäminen ja vasta sitten sijoitus; järjestys on looginen ja seurattavissa.
-- Kaavarivit ovat samat kuin suomenkielisessä, jo hyväksytyssä versiossa; muuttuneet rivit eivät muuta lukuja, yksiköitä tai vastauksia.
-- Sijoitus käyttää viimeistä symbolista muotoa; Periaate-vaihe ja Kaava-vaihe täsmäävät.
-- Selkeä suomi: ei uusia vaikeita sanoja; Mallivastausten kappalejako parantaa luettavuutta.
-- Hash sama alussa ja lopussa.
+- Delta: L3-06 text is self-contained without "Samaan".
+- Reworded tangent-slope explanation is clearer and correct.
+- "Tämä sähkökenttä" removes the ambiguity noted earlier.
+- "putoamisaikojen keskiarvojen" and 1,0·10^2 mW (two figures) read well.
+- Language checked: fi-easy. Hash unchanged at start and end.

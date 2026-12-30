@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Total pressure at depth",
+ "variantit": {
+  "paine": {
+   "tilanne": {
+    "jarvi": "A diver is in a lake whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. Consider a point at the depth $h={{h}}\\,\\text{m}$.",
+    "meri": "A diver is in the sea, whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. Consider a point at the depth $h={{h}}\\,\\text{m}$.",
+    "sailio": "An open tank holds glycerol with the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. Consider a point at the depth $h={{h}}\\,\\text{m}$."
+   },
+   "kysymys": "What is the pressure at this point? Give the answer in kilopascals.",
+   "ratkaisu": [
+    "**Given and asked.** $\\rho={{rho}}\\,\\text{kg/m}^3$, $p_0={{p0}}\\,\\text{kPa}$, $h={{h}}\\,\\text{m}$. Asked: the pressure $p$.",
+    "**Principle.** The pressure at depth is the air pressure on the surface plus the hydrostatic pressure of the liquid.",
+    "**Equation.** $p=p_0+\\rho g h$.",
+    "**Conversions.** $p_0={{p0}}\\,\\text{kPa}$ is changed to pascals by multiplying by $1000$, and the result is given in kilopascals.",
+    "**Substitution.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9.81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
+    "**Answer.** $p\\approx {{a}}\\,\\text{kPa}$ (three significant figures).",
+    "**Check.** The pressure is more than the air pressure on the surface and rises by about $10$–$12\\,\\text{kPa}$ per metre."
+   ]
+  },
+  "syvyys": {
+   "tilanne": {
+    "jarvi": "A diver is in a lake whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. A pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$.",
+    "meri": "A diver is in the sea, whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. A pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$.",
+    "sailio": "An open tank holds glycerol with the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. A pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$."
+   },
+   "kysymys": "How deep is the gauge? Give the answer in metres.",
+   "ratkaisu": [
+    "**Given and asked.** $\\rho={{rho}}\\,\\text{kg/m}^3$, $p_0={{p0}}\\,\\text{kPa}$, $p={{p}}\\,\\text{kPa}$. Asked: the depth $h$.",
+    "**Principle.** Subtract the air pressure on the surface from the total pressure; what is left is the hydrostatic pressure.",
+    "**Equation.** $p=p_0+\\rho g h$, so $h=\\dfrac{p-p_0}{\\rho g}$.",
+    "**Conversions.** The pressures are changed to pascals by multiplying by $1000$.",
+    "**Substitution.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9.81\\,\\text{m/s}^2}$",
+    "**Answer.** $h\\approx {{a}}\\,\\text{m}$ (three significant figures).",
+    "**Check.** About $10\\,\\text{kPa}$ of extra pressure corresponds to about a metre, so the size is right."
+   ]
+  }
+ },
+ "virheet": {
+  "ilman-p0": "You calculated only the pressure of the liquid. The air pressure already acts on the surface and belongs to the total pressure.",
+  "muunnos": "You added a pressure in pascals to the air pressure in kilopascals. Change the pressures to the same unit before adding.",
+  "lisatty": "You added the air pressure to the total pressure. The gauge reading already contains it, so it is subtracted.",
+  "koko-paine": "You used the total pressure as the pressure of the liquid. Subtract the air pressure first."
+ }
+}

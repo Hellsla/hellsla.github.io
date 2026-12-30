@@ -92,8 +92,8 @@ header.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 .brand-name{display:flex;flex-direction:column;font:800 1.14rem/1.1 var(--sans);letter-spacing:-.01em;color:var(--brand-green);overflow-wrap:break-word}
 .brand-name small{font:700 .68rem/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
 header.top nav{display:flex;align-items:center;gap:4px;flex:none;margin-left:auto}
-header.top nav>a,.lang-menu>summary,.nav-menu>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);text-decoration:none;border-radius:999px}
-header.top nav>a:hover,.lang-menu>summary:hover,.nav-menu>summary:hover{color:var(--ink);background:var(--bg-tint)}
+header.top nav>a,.lang-menu>summary,.nav-menu>summary,.nav-more>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);text-decoration:none;border-radius:999px}
+header.top nav>a:hover,.lang-menu>summary:hover,.nav-menu>summary:hover,.nav-more>summary:hover{color:var(--ink);background:var(--bg-tint)}
 header.top nav>a:active,.lang-menu>summary:active{background:var(--line)}
 @media (max-width:29.99rem){.brand{gap:8px}.brand-mark{width:34px;height:34px}.brand-name small{letter-spacing:.06em;max-width:7.5rem}.lang-menu>summary{padding:0 6px;gap:.3rem}header.top{column-gap:8px}header.top nav{gap:2px}}   /* room for the menu button beside "Selkeä suomi" and under "Upper secondary physics" (two lines) at 360 px */
 /* Valikko (design audit 2026-11-10, P0-1): under 72rem (58rem until the Kuuntele ja katso link, 2026-11-17) the header's links no longer disappear one by one; they all give
@@ -101,12 +101,56 @@ header.top nav>a:active,.lang-menu>summary:active{background:var(--line)}
    of the header is reachable on a phone. From 72rem the links show and the button is gone. The limit was 52rem until
    Opettajalle joined the links (2026-11-11): the English header then needs 904 px to stay on one row. */
 .nav-menu{display:none;position:relative;margin:0}
-@media (max-width:71.99rem){header.top nav>a{display:none}.nav-menu{display:block}}
+@media (max-width:71.99rem){header.top nav>a,.nav-more{display:none}.nav-menu{display:block}}
 /* on a phone the word gives way to the three bars (the button keeps its name for a screen reader): "Selkeä suomi" and
    "English" beside the brand leave no room for it at 360 px */
 @media (max-width:29.99rem){.nav-menu-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .nav-menu>summary{justify-content:center;width:44px;padding:0}
   .nav-menu>summary::after{content:"";width:18px;height:2px;border-radius:1px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}}
+/* Haku (work queue 86.2-86.3): the magnifier stays in the header at every width, beside the menu button; the field with
+   its results (templates/haku.js) and the shortcuts on the front page and haku.html */
+header.top nav>a.nav-search{display:inline-flex;justify-content:center;width:44px;padding:0;color:var(--ink);border:1px solid var(--line);background:var(--surface)}
+/* Materiaalit (menu plan 2026-12-23): Kirjavinkit, Kuuntele ja katso and Vihkot are one entry. In the header's row of links
+   it is a small menu of its own (details.nav-more, the list as the language list); in the menu of a narrow screen it is
+   the third row, which opens the three under it (details.nav-sub). The magnifier is in the header at every width and
+   Haku is no row of the menu; Opettajalle and Sivustosta are in the footer. */
+.nav-more{position:relative;margin:0}
+/* at 360 px the magnifier, the menu button and a long language name ("Selkeä suomi", "English"; build.py marks it data-long)
+   leave no room for the word Ruukkilabra: the mark alone is the brand there (the link keeps its name), so the header stays one row */
+@media (max-width:26.24rem){header.top:has(.lang-current[data-long]) .brand-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+.nav-more>summary,.nav-sub>summary{gap:.4rem;list-style:none;cursor:pointer}
+.nav-more>summary::-webkit-details-marker,.nav-sub>summary::-webkit-details-marker{display:none}
+.nav-more>summary::before,.nav-more[open]>summary::before,.nav-sub>summary::before,.nav-sub[open]>summary::before{content:none;display:none}
+.nav-more>summary::after,.nav-sub>summary::after{content:"";width:.45rem;height:.45rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);flex:none}
+.nav-more[open]>summary::after,.nav-sub[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.nav-more[open]>summary{color:var(--ink);background:var(--bg-tint)}
+.nav-sub{margin:0}
+.nav-sub>summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 .75rem;border-radius:8px;color:var(--ink);font:600 var(--fs-ui) var(--sans)}
+.nav-sub>summary:hover{background:var(--bg-tint);color:var(--accent-deep)}
+.nav-sub>ul{list-style:none;margin:0;padding:0 0 0 .75rem}
+.haku{margin:0 0 .6rem;max-width:44rem}
+.haku input{box-sizing:border-box;width:100%;min-height:48px;padding:.5rem 1rem;font:500 1.0625rem var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.haku input:focus-visible{outline:2px solid var(--accent-deep);outline-offset:1px}
+.haku-results{margin:.5rem 0 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.25rem .5rem .5rem}
+.haku-g{font:700 var(--fs-small) var(--sans);color:var(--ink-2);padding:.6rem .5rem .2rem}
+.haku-row{display:flex;flex-wrap:wrap;align-items:center;gap:0 .1rem;border-top:1px solid var(--line);padding:.15rem 0}
+.haku-g+.haku-row{border-top:0}
+.haku-cell{display:inline-flex;min-width:0}
+.haku-cell:first-child{flex:1 0 100%}
+.haku-results a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 .35rem;min-height:44px;min-width:44px;padding:0 .5rem;border-radius:8px;text-decoration:none;color:var(--ink);font:600 1.0625rem/1.35 var(--sans);overflow-wrap:anywhere}
+.haku-results .haku-hit{display:block;width:100%;box-sizing:border-box;padding-block:.65rem}
+.haku-results .haku-act{justify-content:center;padding:0 .3rem;color:var(--accent-deep);font-size:var(--fs-ui)}
+.haku-mod{color:var(--ink-2);font-weight:700;font-size:var(--fs-ui)}
+.haku-formula{display:inline-block;margin-left:.75rem;font-weight:400}
+.haku-results a:hover,.haku-cell[aria-selected=true] a{background:var(--bg-tint);color:var(--accent-deep)}
+.haku-cell[aria-selected=true] a{outline:2px solid var(--accent-deep);outline-offset:-2px}
+.haku-none{margin:.5rem .25rem;color:var(--ink-2);font:500 1.0625rem var(--sans)}
+.shortcuts{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0 0 1rem;padding:0}
+.shortcuts li{margin:0}
+.shortcuts a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 var(--fs-ui) var(--sans);text-decoration:none}
+.shortcuts a:hover{background:var(--bg-tint);color:var(--accent-deep)}
+@media (min-width:62.5rem){.home-search{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1rem}.home-search .haku{flex:1;margin:0}.home-search nav{padding-top:2px}.home-search .shortcuts{margin:0;flex-wrap:nowrap}}
+@media print{.haku,.shortcuts,a.nav-search{display:none!important}}
 header.top nav>a[aria-current="page"]{color:var(--accent-deep);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
 /* Siirry sisältöön: the first stop of the keyboard, visible only when focused */
 .skip{position:absolute;left:8px;top:-4rem;z-index:100;padding:.6rem 1rem;background:var(--surface);color:var(--accent-deep);font:700 var(--fs-ui) var(--sans);border:2px solid var(--accent-deep);border-radius:8px}
@@ -252,6 +296,22 @@ main.home+footer.bottom{margin-top:1.75rem}
   .tile-start-text{flex:1 1 auto}
   .tile-start .resume-clear{margin-left:0}}
 @media (min-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.tile-start{margin-bottom:1rem}}
+/* a phone (teacher 2026-12-23, docs/audits/2026-12-23-etusivu-mobiili): the large tile in two columns, its text and the
+   stage on the left, Jatka (or Aloita) and under it Tyhjennä on the right, and less air around the heading, so that the
+   first course tile is in the first screen. Under 22.5rem the text column is too narrow for a long word: the tile keeps
+   its rows there, only without the minimum height. From 37.5rem the tile is the wide one above. */
+@media (max-width:37.49rem){
+  .home-intro{padding:.2rem 0 .7rem}
+  .home-intro h1{margin-bottom:.3rem}
+  .tile-start{min-height:0;padding:.8rem 1rem;gap:.5rem .7rem}}
+@media (min-width:22.5rem) and (max-width:37.49rem){
+  .tile-start{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center}
+  .tile-start-text{grid-column:1;grid-row:1/3}
+  .tile-start-title{font-size:1.0625rem;line-height:1.25}   /* 17 px: the longest word of a chapter name (Kokonaisheijastuminen) fits the text column at 360 px, so no word is cut where the browser has no Finnish hyphenation (test_jatka.py) */
+  .tile-start .button{grid-column:2;grid-row:1/3;min-width:0;padding:0 1rem}
+  .tile-start[data-state=doing] .button{grid-row:1;align-self:end}
+  .tile-start .resume-clear{grid-column:2;grid-row:2;margin:0;padding:0 .7rem;align-self:start;justify-content:center}
+  .tile-stage .tile-bar{flex:1 1 4rem}}
 @media print{.tile{border-color:#999;box-shadow:none;background:none;break-inside:avoid}.tile-start .button,.tile-start .resume-clear,.tile-prog,.tile-stage{display:none!important}}
 @media (prefers-reduced-motion:reduce){.tile{transition:none}}
 /* Näin opit fysiikkaa, nain-opiskelet.html (teacher 2026-11-08, renewed 2026-11-17, build.py study_guide): a wider column than the
@@ -523,8 +583,11 @@ p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;back
 @media (max-width:600px){.sol-step .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}   /* a phone: a calculation in rows may use the padding of the box around the solution, so a fraction row (fy9-moderni, the minikoe pages: Sijoitus in rontgen) is not clipped 19 px short (2026-11-28) */
 @media (max-width:389px){.eq-chain .katex,.katex.kx-wide{font-size:.95em}}   /* the narrowest phones: a calculation row or a wide inline formula in a solution, hint or feedback 16 px like the display formulas around it (above), so a row 4-9 px too long fits (fy9 pankki pages, fy1-rutiinit en, main run 49205202980) */
 .rutiini-kortti .steps .eq-chain .katex{white-space:normal}   /* a long row of a routine's model solution may break after an operator (46.9: FY9's products with units at 360 px; the global .katex nowrap held it on one line) */
+@media (max-width:600px){.rutiini-kortti .steps .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}
+@media (max-width:389px){.rutiini-kortti .steps .katex.kx-wide{font-size:.95em}}   /* a routine's wide aligned block (FY8 LED, 6 px cut at 360 px): the size of the other wide formulas on the narrowest phone */   /* a phone: as .sol-step above; a routine's long calculation row was cut by 5-10 px at 360 px (FY5, FY9) */
 @media (max-width:389px){.rutiini-kortti .steps .katex{font-size:1.1em}}   /* a routine's model solution on the narrowest phone: KaTeX's 1.21em is 1.1em (18.7 px, over the 17 px text) because this page has no lesson.js to give a too-wide inline formula its own scrolling line; the cm²→m² chain was 14 px too wide (fy1-rutiinit, main run 49294380967; the page draws its tasks at random, so only some runs met it) */
 @media (max-width:30rem){.kr-open>.kr-open-body{padding-left:.5rem}.kr-open-body .katex-display>.katex{font-size:.95em}}   /* a phone: an opened solution's text and display formulas use the width the indent took (transatlantic-lesson-8/9, 390 px) */
+p.bank-back>a{display:inline-flex;align-items:center;min-height:40px}
 p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is a line of text, not wider than a reading column (1024-1920 px) */
 .ml-entry{max-width:44rem}
 
@@ -537,6 +600,14 @@ p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is
 #sim-root{position:relative}#sim-root canvas{max-width:100%;height:auto!important;display:block;border-radius:10px}
 .sim-canvas{position:relative;margin-inline:auto}.sim-tex-layer{position:absolute;inset:0;pointer-events:none;overflow:visible}.sim-tex{position:absolute;white-space:nowrap;line-height:1.15}.sim-tex .katex{font-size:1em}#sim-root .readout .katex,#sim-root label .katex{font-size:1.05em}
 #sim-root .readout{font-size:var(--fs-ui);line-height:1.5;margin:.6rem 0;font-variant-numeric:tabular-nums}
+/* drag handles over the picture (sim-embed.js flSimDrag, work queue 58.1): a focusable target of at least 40 px at each thing the reader moves; only the handle
+   takes the touch (touch-action:none), so the page scrolls from everywhere else on the canvas; no transition, so nothing moves by itself under reduced motion */
+.sim-handles{position:absolute;inset:0;pointer-events:none}
+.sim-handle{position:absolute;transform:translate(-50%,-50%);min-width:40px;min-height:40px;border-radius:50%;pointer-events:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.sim-handle[hidden]{display:none}.sim-handle.dragging{cursor:grabbing}.sim-handle.locked{cursor:not-allowed}
+.sim-handle:focus{outline:none}.sim-handle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 2px #fff}
+@media (hover:hover){.sim-handle:not(.locked):not(.dragging):hover{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--accent)}}
+@media print{.sim-handles{display:none}}
 #sim-root .note{font-size:var(--fs-small);color:var(--ink-2);margin:.5rem 0 0}
 #sim-root .controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.5rem 1.5rem;margin:.5rem 0}
 #sim-root label{display:flex;flex-direction:column;flex:1 1 11rem;min-width:0;font-size:var(--fs-ui)}
@@ -646,7 +717,7 @@ nav.toc .toc-tools{position:sticky;right:0;flex:none;display:flex;align-items:ce
 nav.toc .toc-tools[hidden]{display:none}
 @media (max-width:1099.98px){nav.toc .toc-tools{right:-16px;margin-right:-16px;padding-right:16px}}   /* covers the bar's own side padding too, so no chip shows beside it */
 @media (min-width:1100px){nav.toc{margin-inline:0;padding-inline:0}}
-article h2,article h3,.stage,.activity{scroll-margin-top:var(--sticky-top)}#sim,#exercises,#exit{scroll-margin-top:var(--sticky-top)}
+article h2,article h3,.stage,.activity{scroll-margin-top:var(--sticky-top)}#sim,#exercises,#exit,#exercises li[id]{scroll-margin-top:var(--sticky-top)}
 
 /* answer check: browser-side only, nothing is stored or sent */
 p.howto{font-size:var(--fs-small);color:var(--ink-2);margin:0 0 .8rem}
@@ -735,6 +806,10 @@ article .palautus-btn .dl-ic{width:20px;height:20px;max-width:none;padding:0;bor
 /* the module page's work file (teacher 2026-11-07): Tallenna työ tiedostoon, Avaa tallennettu työ (palautus.js) */
 .work-tools{max-width:var(--measure);margin:0 0 1.6rem}.work-row{display:flex;flex-wrap:wrap;gap:.6rem}.work-row .palautus-btn{margin:0}.work-tools .palautus-status:empty{display:none}
 @media print{.palautus,.palautus-btn,.palautus-link,.work-tools{display:none!important}}
+/* Poista kaikki oppimistietoni (poista.js): the panel that asks twice */
+.poista-panel{margin:.8rem 0;padding:.2rem 1rem 1rem;border:2px solid #8a3b1a;border-radius:12px}.poista-panel[hidden]{display:none}.poista-ok{display:flex;align-items:center;gap:.6rem;min-height:44px;margin:.4rem 0 .8rem}.poista-ok input{flex:none;width:22px;height:22px}
+.poista-panel .work-row{margin-bottom:.8rem}
+.poista-panel .poista-go:not(:disabled){background:#8a3b1a;border-color:#8a3b1a;color:#fff}.poista-panel .poista-go:disabled,.poista-panel .poista-go:disabled:hover{background:var(--line-2);border:1px dashed var(--ink-2);color:var(--ink-2);opacity:1;cursor:not-allowed}footer.bottom .privacy-line{flex-basis:100%}
 @media print{.pad-img-bar,.pad-img-handle,.pad-open,.pad-tools,.pad-note,.pad-save,.pad-saved,.pad .rich-text-editor-toolbar-root{display:none!important}}
 
 /* print: the lesson as a handout. lesson.js opens every collapsed block while printing. */
@@ -945,7 +1020,7 @@ textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border
 @media (max-width:30rem){.exp-controls button{padding:0 .8rem}.exp-controls{gap:.4rem}}
 .exp-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.7rem 0 .9rem}
 /* five buttons with the CSV export (52.1): one row on a 360 px phone too (teacher 2026-11-13); only the experiments that export are tighter */
-@media (max-width:30rem){.experiment[data-export] .exp-controls,.experiment[data-export] .exp-icons{gap:.25rem}.experiment[data-export] .exp-controls button:not(.exp-icon){padding:0 .35rem}}
+@media (max-width:30rem){.experiment .exp-controls,.experiment .exp-icons{gap:.25rem}.experiment .exp-controls button:not(.exp-icon){padding:0 .35rem}}
 .exp-controls .exp-reset,.exp-controls .exp-copy,.exp-controls .exp-export,.choice-actions .copy-notes{background:var(--surface);color:var(--accent-deep)}
 .exp-controls .exp-reset:hover:not(:disabled),.exp-controls .exp-copy:hover:not(:disabled),.exp-controls .exp-export:hover:not(:disabled){background:var(--accent-soft);color:var(--accent-deep)}
 .exp-export-status{align-self:center;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
@@ -996,6 +1071,17 @@ details.fold[open]>summary{border-bottom:1px solid var(--line);margin-bottom:1.1
 details.fold[open]{padding-bottom:.1rem}
 @media (max-width:26rem){details.fold>.fold-body{margin-inline:-.7rem}details.fold .task-card{padding-inline:.45rem}}   /* a phone: a task card inside a fold stood 37 px in from each edge (the fold's padding and border, then the card's), so a table with a formula column no longer fitted (fy8-15, fy5-6 at 360 px); the fold's heading keeps its place, its body and the cards in it reach closer to the edge */
 @media print{.fold-status{display:none}}
+/* YO task index at the end of Testaa ja arvioi (work queue 47.4): one link per row, 44 px or more, the topic wraps and the link area does not */
+details.yo-fold{margin:1.25rem 0 0}
+@media (max-width:26rem){details.yo-fold>.fold-body{margin-inline:0}}   /* a phone: the heading and its rule start at the same edge as the hint and the rows (B 534); other folds keep the wider body */
+.yo-hint{margin:0 0 .6rem;font-size:1.0625rem;color:var(--ink-2)}
+.yo-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.4rem}
+.yo-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:44px;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);text-decoration:none}
+.yo-row:hover,.yo-row:focus-visible{border-color:var(--accent-deep);background:var(--accent-soft)}
+.yo-text{display:grid;gap:.1rem;min-width:0}
+.yo-ref{font:700 1.0625rem/1.35 var(--sans);overflow-wrap:anywhere}
+.yo-topic{font-size:1.0625rem;line-height:1.4;color:var(--ink-2);overflow-wrap:anywhere}
+.yo-ext{flex:none;font-size:1.0625rem;color:var(--accent-deep)}
 details.fold.more{margin:0 0 1.25rem}   /* Tutki: the investigations after the first one (teacher 2026-11-06) */
 
 /* exercises: each level a box, each exercise a numbered item on a rule */
@@ -1053,12 +1139,17 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
 .tbl-pair>table{width:100%;margin:1rem 0}
 .fig-row .fig-text>.tbl-pair{margin:0}.fig-row .fig-text>.tbl-pair>table{margin:0}
 .fig-row .fig-text>:first-child,.fig-row .fig-more>:first-child{margin-top:0}.fig-row .fig-text>:last-child{margin-bottom:0}
+.fig>p+figure.unit-photo{margin:1.75rem 0 0}.fig:has(>p+figure.unit-photo){margin-bottom:1.5rem}   /* a photograph moved into the figure's column (build.py fig_flow): on a phone the same space above and below it as after the figure */
+/* what follows a side-by-side unit, moved beside its figure (build.py fig_flow): a plain block with no space of its own, its
+   blocks as wide as they are in the column, so on a phone, a tablet and in print it lays out as before the move. Never
+   display:contents: lesson.js measures a table's parent */
+.fig-row:has(>.fig-flow){max-width:none}.fig-row:has(>.fig-flow)>:is(.fig-text,.fig,.fig-more){max-width:var(--measure)}
 
 /* ---- wide content (main at least 60rem): a text track and a margin track ----
    inquiry.js reads --wide on .lab to know that the simulation sits beside the experiments. */
 @container content (min-width:60rem){
   /* text and tasks in one reading column, whatever the width */
-  .stage>*:not(.lab,.act-theory,.act-sim),.act-theory>*:not(.fig-row),.lab-main>*,article#teoria:not(.inquiry)>:not(.fig-row,#sim){max-width:calc(var(--measure) + 3rem)}
+  .stage>*:not(.lab,.act-theory,.act-sim),.act-theory>*:not(.fig-row),.fig-flow>*:not(.fig-row),.lab-main>*,article#teoria:not(.inquiry)>:not(.fig-row,#sim){max-width:calc(var(--measure) + 3rem)}
   .act-theory>p,.act-theory>ul,.act-theory>ol,.act-theory>h3,.act-theory>h4,.act-theory>blockquote{max-width:var(--measure)}
   .stage>.act-sim{max-width:40rem}
   /* the opening: the illustration (its size set by what it shows, not by the column) beside the key facts, from the same height */
@@ -1111,12 +1202,16 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
   /* a figure beside the paragraph it explains, when the two are about as tall (build.py fig_side); the text after the
      unit runs on in the reading column */
   .fig-row.side{display:grid;grid-template-columns:minmax(0,var(--measure)) minmax(0,26rem);column-gap:var(--gap);align-items:start;max-width:none;margin:0 0 1.25rem}   /* text at the top of the row, never centred: a centred text left a gap above and below it (work queue 8e) */
-  .fig-row.side>.fig{margin:0;grid-column:2;grid-row:1 / span 2}
-  .fig-row.side>.fig-text,.fig-row.side>.fig-more{grid-column:1;min-width:0}
-  .fig-row.side>.fig-text{grid-row:1}.fig-row.side>.fig-more{grid-row:2}
-  .fig-row.side:has(>.fig-more){row-gap:1rem}   /* the paragraphs a tall figure takes in stand under the text, beside the figure */
+  .fig-row.side>.fig{margin:0;grid-column:2;grid-row:1 / span 3}
+  .fig-row.side>.fig-text,.fig-row.side>.fig-more,.fig-row.side>.fig-flow{grid-column:1;min-width:0}
+  .fig-row.side>.fig-text{grid-row:1}.fig-row.side>.fig-more{grid-row:2}.fig-row.side>.fig-flow{grid-row:3}
+  .fig-row.side{grid-template-rows:auto auto 1fr}   /* a figure taller than its column stretches the last row only: nothing opens between the text and what follows it */
+  .fig-row.side>.fig-more{margin-top:1rem}   /* the paragraphs a tall figure takes in stand under the text, beside the figure */
   .fig-row.side>.fig-more>:first-child{margin-top:0}.fig-row.side>.fig-more>:last-child{margin-bottom:0}
+  /* what follows runs on beside the figure, with the space it has in the column */
+  .fig-row.side>.fig-flow>:is(p,ul,ol,table):first-child{margin-top:1rem}.fig-row.side>.fig-flow>:last-child{margin-bottom:0}
   .fig-row.side>.fig>figure.unit-photo{float:none;margin:0;max-width:100%}   /* a photograph with its caption in the figure column */
+  .fig-row.side>.fig>p+figure.unit-photo{margin-top:1.25rem}   /* the photograph that followed the figure, under it (build.py fig_flow) */
   .fig-row.side>.fig-text>:last-child{margin-bottom:0}
 }
 
@@ -1140,6 +1235,8 @@ ol.parts>li{display:grid;grid-template-columns:1.8rem minmax(0,1fr) auto;gap:.2r
 ol.parts>li>.hints{min-width:0;grid-column:2/-1;display:flex;flex-wrap:wrap;gap:0 1.2rem;margin:.1rem 0 0}   /* a part's hints under its text, closed ones on one row (work queue 11c) */
 @media (max-width:600px){ol.parts>li>.hints details>div{margin-left:0}}   /* the box fills its column; the 1.2rem of .hints details>div (line 910) overrode the phone rule above it (11c PR 2, 390 px) */
 ol.parts>li>form.long-check{grid-column:2/-1;min-width:0;margin:.2rem 0 0}   /* a calculation part's field under its text and hints, the whole width of the text column (work queue 26a) */
+ol.parts>li>.task-fig{grid-column:2/-1;min-width:0}   /* a part's figure under its text, not in the narrow letter column (25 px wide without this; test_part_figure.py) */
+@media (max-width:600px){ol.parts>li>.task-fig{grid-column:1/-1;margin-inline:-.25rem}}   /* on a phone the whole row and .25rem into the card's padding: at 360 px at least 300 px wide */
 ol.parts>li>.hints details{margin:0;min-width:0;max-width:100%}ol.parts>li>.hints details[open]{flex:1 1 100%}ol.parts>li>.hints summary{display:inline-flex;align-items:center;min-height:40px;cursor:pointer}
 .part-id{font-weight:700}.pts{font:600 var(--fs-small) var(--sans);color:var(--ink-2);white-space:nowrap}
 details.reveal{margin:1rem 0 0;border-top:1px solid var(--line)}
@@ -1280,6 +1377,7 @@ ul.inv-prereq li{margin:0;padding:.5rem 0;border-bottom:1px solid var(--line-2)}
 .inv-help a{font-style:normal;font-weight:600}
 .inv-tuki{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;background:var(--accent-soft)}
 .inv-tuki>p{margin:.3rem 0}
+.inv-tuki svg[data-fig]{background:var(--bg)}   /* a figure keeps the page's beige inside the green support box (work queue 117.10) */
 ul.inv-safety li::marker{color:var(--copper)}
 details.inv-teacher{margin:2.4rem 0 1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 1rem}
 details.inv-teacher>summary{min-height:48px;display:flex;align-items:center;font:700 var(--fs-ui) var(--sans);color:var(--accent-deep);cursor:pointer}
@@ -1385,6 +1483,7 @@ article .zoom-btn svg,article .sim-expand svg,.sim-expand svg{flex:none;width:20
 .zoom-btn:focus-visible,.zoom-close:focus-visible,.sim-expand:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (hover:none){.zoom-btn{opacity:0;pointer-events:none}}   /* a phone: the figure itself is the target, no icon over its labels */
 html.zoom-open,html.sim-open{overflow:hidden}
+html.sim-open :is(.lab-side,.kr-sim){position:static}   /* a sticky column would keep the fixed layer (no Fullscreen API: a direct ?demo link, an iPad) under the page's own text and stage bar (111.5) */
 dialog.zoom-dlg{box-sizing:border-box;width:fit-content;max-width:min(96vw,1240px);max-height:96vh;margin:auto;padding:.6rem .8rem .8rem;border:0;border-radius:14px;background:var(--surface);color:var(--ink);box-shadow:0 18px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden}
 dialog.zoom-dlg:not([open]){display:none}
 dialog.zoom-dlg::backdrop{background:rgba(14,17,22,.78)}
@@ -1398,6 +1497,10 @@ dialog.zoom-dlg::backdrop{background:rgba(14,17,22,.78)}
 #sim{position:relative}#sim>h2,#sim>h3{padding-right:3rem}
 .sim-expand{position:absolute;top:.45rem;right:.6rem;z-index:3;display:grid;place-items:center;width:40px;height:40px;min-height:40px;padding:0;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep);background:var(--surface);border:1px solid var(--accent-deep);border-radius:999px;cursor:pointer}
 .sim-expand:hover{background:var(--accent-soft)}
+#sim-root>.sim-panel-swap{display:block;align-self:flex-start;min-height:40px;margin:.6rem 0 .2rem;padding:.4rem 1rem;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep);background:var(--surface);border:1px solid var(--accent-deep);border-radius:999px;cursor:pointer}
+#sim-root>.sim-panel-swap:hover{background:var(--accent-soft)}#sim-root>.sim-panel-swap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#sim-root>.sim-panel-swap[hidden]{display:none}
+@media print{#sim-root>.sim-panel-swap{display:none}}
 #sim.sim-expanded{position:fixed;inset:0;z-index:1000;margin:0!important;max-width:none;width:auto;height:auto;border:0;border-radius:0;padding:.4rem 1.2rem 1.2rem;overflow:auto;overscroll-behavior:contain;background:var(--surface)}
 #sim.sim-expanded:fullscreen{width:100%;height:100%;box-sizing:border-box}
 #sim.sim-expanded::backdrop{background:var(--surface)}
@@ -1411,6 +1514,20 @@ dialog.zoom-dlg::backdrop{background:rgba(14,17,22,.78)}
   #sim.sim-expanded #sim-root>:not(.sim-canvas){grid-column:2}
   #sim.sim-expanded #sim-root .controls>label{flex-basis:100%}
 }
+/* demo mode of the enlarged simulation (work queue 111.5, sim-embed.js): the bar shows only there */
+.sim-demo-bar{display:none}
+#sim.sim-expanded>.sim-demo-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:0 0 .5rem}
+.simpage #sim>.sim-demo-bar{display:none}   /* a slide's simulation frame: no demo mode bar, the frame has no room for it */
+.sim-demo-bar button{min-height:40px;padding:.4rem 1rem;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep);background:var(--surface);border:1px solid var(--accent-deep);border-radius:999px;cursor:pointer}
+.sim-demo-bar button[aria-pressed="true"]{color:var(--surface);background:var(--accent-deep)}
+.sim-demo-bar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sim-demo-keys{margin:0;font-size:var(--fs-small);color:var(--ink-2)}
+#sim:not(.sim-demo)>.sim-demo-bar>:is(.sim-demo-hide,.sim-demo-keys){display:none}
+@media (pointer:coarse){#sim>.sim-demo-bar>.sim-demo-keys{display:none}}   /* no keyboard: no key help */
+#sim.sim-expanded.sim-demo{--fs-ui:clamp(1rem,.5rem + .9vw,1.9rem);--fs-small:clamp(.9375rem,.45rem + .75vw,1.6rem)}
+#sim.sim-expanded.sim-demo #sim-root .readout{font-size:clamp(1.15rem,.6rem + 1.2vw,2.4rem);line-height:1.45}
+#sim.sim-demo.sim-hide #sim-root .readout,#sim.sim-demo.sim-hide .sim-tex.sim-tex-value{visibility:hidden}
+@media (min-width:62rem){#sim.sim-expanded.sim-demo #sim-root:has(>.sim-canvas){grid-template-columns:minmax(0,1fr) clamp(22rem,28vw,42rem)}}
 @media print{.zoom-btn,.sim-expand,dialog.zoom-dlg{display:none!important}}
 /* Animated figures (work queue 8f, pilot fy3-8; figlib Fig(anim=True), vibrate()). The drawing is the still; a group
    .fa-vib moves only while lesson.js part 7b has marked its figure .is-playing: on screen, not paused with the button
@@ -1654,6 +1771,8 @@ html.ex-focus-on{overflow:hidden}
 .ex-focus-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:1rem 1rem 3rem}
 .ex-focus-task{list-style:none;margin:0 auto;padding:0;max-width:44rem}
 .ex-focus-task>li{margin:0;padding:0}
+.ex-focus-task .ex-num,.ex-focus-task .task-no,.ex-focus-task .stage-no{display:none}   /* the number stands in the bar only (teacher 2026-12-26, B 1099) */
+.ex-focus-task .ex-head:not(:has(>:not(.ex-num,.ex-big,.pad-open))){display:none}   /* a head row that held only the number takes no room */
 .ex-focus-task .ex-big,.ex-focus-task .pad-open{display:none}   /* already big; the editor is always open here */
 .ex-focus-task>.practice-task{margin:0;max-width:none}
 .practice-task>:is(h2,h3):has(>.ex-big){position:relative;padding-right:3rem;flex-wrap:wrap;min-height:40px}.practice-task>:is(h2,h3)>.ex-big{position:absolute;top:50%;right:0;margin:-20px 0 0}   /* at the right end of the task's heading */
@@ -2157,7 +2276,10 @@ main.kr-team{max-width:68rem}
 .ahjo-unit-n{display:inline-grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--kr-pink);color:var(--kr-navy);font-size:1.05rem;align-self:center}
 .ahjo-unit-r{font:600 var(--fs-ui)/1.3 var(--ahjo-text);color:var(--ink-2)}
 .ahjo-lcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,14.5rem),1fr));gap:1rem;margin:0;padding:0;list-style:none}
-.ahjo-lcard{display:flex;flex-direction:column;height:100%;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;color:var(--ink)!important;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.ahjo-lcards>li{display:flex;flex-direction:column}
+.ahjo-lcard-timer{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 .25rem;font:700 var(--fs-ui)/1.3 var(--ahjo-head);color:var(--kr-navy)}
+@media print{.ahjo-lcard-timer{display:none}}
+.ahjo-lcard{display:flex;flex-direction:column;flex:1;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;color:var(--ink)!important;text-decoration:none;transition:border-color .15s,box-shadow .15s}
 .ahjo-lcard:hover{border-color:var(--kr-navy);box-shadow:0 4px 14px rgba(1,33,105,.12)}
 .ahjo-lcard:focus-visible{outline:3px solid var(--kr-navy);outline-offset:2px}
 .ahjo-lcard-art .ahjo-art{border-radius:0}
@@ -2217,6 +2339,10 @@ main.kr-team{max-width:68rem}
 .ahjo-step{padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:#fff}
 .ahjo-step h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem;margin:0 0 .3rem;font-size:1.125rem;font-weight:900}
 .ahjo-step p{margin:0;line-height:1.5}
+.ahjo-step .ahjo-own-decide{margin:.5rem 0 0}
+.ahjo-lteacher{margin-bottom:1.5rem}
+@media (min-width:700px){#arviointi .kr-table tbody th{min-width:10rem}}
+.ahjo-predict{margin:0 0 .9rem;padding:.7rem 1rem;border-left:4px solid var(--kr-pink);background:var(--kr-pink-soft);border-radius:0 12px 12px 0;line-height:1.5}
 .ahjo-step .ahjo-level-n{font:600 var(--fs-small)/1.3 var(--ahjo-text);color:var(--ink-2)}
 .ahjo-step-3{border-style:dashed;background:var(--bg-tint)}
 .ahjo-done .ahjo-done-row{margin:0 0 .4rem}
@@ -2648,7 +2774,8 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-done{color:var(--accent-deep);font-weight:700;font-size:var(--fs-ui);white-space:nowrap}
 .coach-tierlist li{justify-content:flex-start;align-items:center}.coach-tierlist .coach-min{margin-left:auto}
 @media (max-width:40rem){
-.coach-heat-table .hm-full{display:none}.coach-heat-table .hm-short{display:inline}
+.coach-heat-table .hm-full{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.coach-heat-table .hm-short{display:inline}   /* out of sight, not display:none: it is the header's name for a screen reader (76.5-G) */
+.coach-heat-table th{position:relative}
 .coach-heat-table tbody th{width:22%;overflow-wrap:anywhere}.coach-heat-table thead td{width:22%}
 .hm-n{display:none}
 .coach-heat-table{border-spacing:2px}
@@ -2671,7 +2798,7 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-ladder-list{list-style:none;margin:.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
 .coach-rung{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
 .coach-rung.cur{border:2px solid var(--accent);background:var(--accent-soft)}
-.coach-rung h4{margin:0;font:700 var(--fs-h3) var(--sans)}
+.coach-rung h3{margin:0;font:700 var(--fs-h3) var(--sans)}
 .coach-dots{display:flex;gap:6px}
 .coach-dots b{width:18px;height:18px;border-radius:50%;border:2px solid var(--accent-deep);display:inline-block;box-sizing:border-box}
 .coach-dots b.f{background:var(--accent-deep)}
@@ -2691,12 +2818,12 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .act-theory h4{margin-top:1.4rem}
 .hook{font-family:var(--sans)}
 
-/* The stage bar on a phone and Seuraavaksi (design audit 2026-11-10; docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md
-   step 2; lesson.js part 2). Under 700 px the chips give way to one button, "3/7 Tutki", beside Kuuntele; it opens the
+/* The stage bar on a phone or a tablet, and Seuraavaksi (design audit 2026-11-10; docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md
+   step 2; lesson.js part 2). Under 1024 px (teacher B 740; before 700 px, and the last chips went under Kuuntele up to 1023 px) the chips give way to one button, "3/7 Tutki", beside Kuuntele; it opens the
    whole list under the bar, each stage on its own 44 px row with its tick. The line under the bar is the share of done
    stages. Without JavaScript (no .has-now) the bar is the scrolling list as before. */
 .toc-now{display:none}
-@media (max-width:699.98px){
+@media (max-width:1023.98px){
   nav.toc.has-now{flex-wrap:wrap;overflow-x:visible;row-gap:0;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:left bottom;background-size:calc(var(--p,0) * 100%) 3px}
   nav.toc.has-now>.toc-now{order:0;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;min-width:0;flex:0 1 auto;padding:0 .9rem 0 .7rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:700 var(--fs-ui) var(--sans);cursor:pointer}
   .toc-now-n{font-variant-numeric:tabular-nums;color:var(--accent-deep)}
@@ -2765,7 +2892,7 @@ ol.lessons.ch-cards:has(>li.ch-theme-row)>li.ch-card>.ch-box{flex:1;min-width:0}
 .level-done[hidden]{display:none}
 .level-done.is-all::before{content:"\2713\00a0"}
 @media print{.level-done{display:none}}
-@media (min-width:600px) and (max-width:699.98px){nav.toc.has-now>.toc-now{max-width:calc(100% - 11.5rem)}}   /* from 600 px Kuuntele shows its word (about 170 px, not the icon's 5.75rem): a long section name pushed it onto a second row and the 98 px bar covered the heading it had scrolled to (fy10-kondensaattori at 640 px, check_layout 2026-11-12) */
+@media (min-width:600px) and (max-width:1023.98px){nav.toc.has-now>.toc-now{max-width:calc(100% - 11.5rem)}}   /* from 600 px Kuuntele shows its word (about 170 px, not the icon's 5.75rem): a long section name pushed it onto a second row and the 98 px bar covered the heading it had scrolled to (fy10-kondensaattori at 640 px, check_layout 2026-11-12) */
 
 details.theory-box{max-width:calc(var(--measure) + 3rem);margin:1.6rem 0 0;border:1px dashed #cfc6b2;border-radius:var(--card-radius);padding:0 1rem;background:transparent}
 details.theory-box>summary{min-height:48px;gap:.2rem;font:600 var(--fs-ui) var(--sans);color:var(--ink-2)}
@@ -2806,6 +2933,7 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .kt-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.3rem 0 .8rem}
 .kt-current{outline:2px solid var(--accent-deep);outline-offset:3px}
 .kt-off{opacity:.7}
+.kt-off.kt-past{opacity:1;border:2px dashed var(--ink-2)}   /* ended: read as the other tasks (contrast, 76.5-G); the edge and the tag say it was not chosen */
 .kt-tag{margin-left:.4rem;padding:.1rem .5rem;border:1px solid var(--ink-2);border-radius:999px;font:600 var(--fs-small) var(--sans);color:var(--ink-2);white-space:nowrap}
 .kt-num{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}
 .kt-num input{min-height:44px;max-width:12rem}
@@ -2856,15 +2984,28 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .kaava-moduuli{margin:2rem 0}
 .kaava-moduuli h2{scroll-margin-top:5rem}
 .kaava-page .kaavat dd .katex-display{margin:.2rem 0}
-.kaava-luvut{margin:.4rem 0 0;font-family:var(--sans);font-size:var(--fs-small);line-height:1.5;color:var(--ink-2)}
+.kaava-luvut,.kaava-huom{margin:.4rem 0 0;font-family:var(--sans);font-size:var(--fs-small);line-height:1.5;color:var(--ink-2)}
 .kaava-luvut-t{font-weight:600}
 .kc-more,.study-more{font-family:var(--sans);font-size:var(--fs-small);margin:.6rem 0 0}
 .study-sec>.study-more{max-width:var(--measure)}   /* a line of links is a paragraph too: never wider than the reading column (nain-opiskelet, check_layout line length, 2026-11-28) */
 
-/* Simulaatiogalleria (work queue 17f PR 2): simulaatiot.html, chapter tiles without a picture, so no picture column */
-.sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:minmax(0,1fr);grid-template-areas:"num" "title";grid-template-rows:auto 1fr;padding:.75rem 1rem .9rem;overflow:visible}
+/* Simulaatiogalleria (work queue 17f PR 2; pictures 86.7): simulaatiot.html, chapter tiles with the simulation's 3:2 preview above the text */
+/* the gallery's filter (work queue 111.5): the investigation bank's form; its selects side by side only from 30rem */
+.sim-page .bank-filter{grid-template-columns:minmax(0,1fr)}
+@media (min-width:30rem){.sim-page .bank-filter{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sim-page li.ch-card.bank-item[hidden]{display:none}
+.sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:minmax(0,1fr);grid-template-areas:"img" "num" "title";grid-template-rows:auto auto 1fr;padding:0 0 .9rem;overflow:hidden}
 .sim-page ol.lessons li.ch-card.live>.ch-box>*{margin-inline:0}
+.sim-page ol.lessons li.ch-card.live>.ch-box>*:not(.ch-img){margin-inline:1rem}
 .sim-page ol.lessons li.ch-card.live .l-num{margin-top:0}
+.sim-page ol.lessons.ch-cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:.8rem}
+.sim-page .ch-card .ch-img{aspect-ratio:3/2;border-radius:0;border-bottom:1px solid var(--line-2);margin-bottom:.6rem}
+.sim-page .ch-card .ch-img img{display:block;width:100%;height:100%}
+@media (max-width:599px){   /* a phone: a small picture beside the title, several simulations on one screen (teacher B 569) */
+  .sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:7.5rem minmax(0,1fr);grid-template-areas:"img num" "img title";grid-template-rows:auto 1fr;column-gap:.75rem;padding:.6rem .75rem .6rem .6rem;align-content:center}
+  .sim-page ol.lessons li.ch-card.live>.ch-box>*:not(.ch-img){margin-inline:0}
+  .sim-page .ch-card .ch-img{align-self:center;border:1px solid var(--line-2);border-radius:8px;margin:0}
+}
 /* Lähtötasotesti on fy9-koe.html (work queue 33.2, scripts/lahtotaso.py, templates/valmentaja.js part g): one test, a closed box per module (FY1-FY8) with its three
    tasks; the task boxes inside keep the look of the other closed boxes. */
 .lt{margin:1.2rem 0 0;scroll-margin-top:4.5rem}
@@ -3005,7 +3146,7 @@ main:has(.jk-stagebar){--jk-main:var(--kr-navy,var(--accent-deep));--jk-accent:v
 .rutiini-kuva{display:block;max-width:100%;height:auto;margin:.2rem 0 .7rem;border-radius:var(--inner-radius)}
 .rutiini-vaihtoehdot{display:flex;flex-direction:column;gap:.5rem;margin:.2rem 0 .7rem}
 .rutiini-vaihtoehto{display:flex;gap:.7rem;align-items:flex-start;min-height:44px;padding:.55rem .8rem;border:1px solid var(--line);border-radius:var(--inner-radius);background:var(--surface);cursor:pointer;font-size:var(--fs-task,1.19rem);line-height:1.45}
-form.check .rutiini-vaihtoehto input{margin:.3rem 0 0;flex:none;width:1.25rem;min-width:1.25rem;min-height:0;height:1.25rem;padding:0;border-radius:50%;accent-color:var(--accent-deep)}
+form.check .rutiini-vaihtoehto input{margin:-.4rem 0;flex:none;width:1.25rem;min-width:1.25rem;min-height:0;height:2.5rem;padding:0;border-radius:50%;accent-color:var(--accent-deep)}   /* 40 px tall to hit (check_layout "small"); the circle stays 1.25rem, centred on the first line */
 .rutiini-vaihtoehto span{flex:1 1 auto;min-width:0}
 .rutiini-vaihtoehto:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
 form.rutiini-valinta{display:block}form.rutiini-valinta button:disabled{opacity:.55;cursor:not-allowed}
@@ -3101,12 +3242,12 @@ body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:check
 @media (min-width:720px){.ml-fields{grid-template-columns:12rem 1fr}.ml-field:nth-child(n+2){grid-column:1/-1}}
 .ml-entry a,.ml-add a{color:var(--kr-navy);text-underline-offset:.15em}
 .ml-entry a:focus-visible,.ml-add a:focus-visible{outline:3px solid var(--kr-navy);outline-offset:3px;border-radius:3px}
-.ml-add{margin:1.25rem 0;padding:.8rem 1rem;border:1px solid var(--line);border-left:6px solid var(--kr-navy);border-radius:10px;background:var(--bg-tint)}
+.ml-add{max-width:44rem;margin:1.25rem 0;padding:.8rem 1rem;border:1px solid var(--line);border-left:6px solid var(--kr-navy);border-radius:10px;background:var(--bg-tint)}
 .ml-add p{margin:0}.ml-add-k{font:800 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}.ml-add-t{margin:.2rem 0 .4rem!important}
 .ml-add-a{display:inline-block;padding:.5rem 0;min-height:2.5rem;box-sizing:border-box}
 @page mission-log{size:A4;margin:14mm}
 @media print{
-  .ml{page:mission-log}
+  body:has(.ml){page:mission-log}   /* the whole page, not only the list: a change of named page forces a break, and the footer landed on a sheet of its own */
   .ml-list{display:block}.ml-entry{border:1px solid #000;border-top:3px solid #000;border-radius:0;break-inside:avoid;margin:0 0 6mm;padding:3mm 4mm}
   .ml-fields{display:block}.ml-field{margin-bottom:2mm}.ml-label{color:#000;font-size:11pt}
   .ml-box{border:1px solid #000;border-radius:0}.ml-box-0{min-height:9mm}.ml-box-1,.ml-box-2{min-height:30mm}.ml-box-3{min-height:18mm}
@@ -3152,6 +3293,32 @@ body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:check
 .coach-ladder{margin:.4rem 0 0}
 .coach-pathsum{margin:0 0 .8rem;font-weight:600}
 .coach-pathtoday{margin:1.1rem 0 .3rem;font:700 var(--fs-ui) var(--sans)}
+/* work queue 110: "Kolme tärkeintä ensin" in place of the one card; the other ways to practise become one row of links under it */
+.coach-one-card .coach-focus-h{margin:0 0 .3rem;font:700 1.25rem/1.3 var(--sans)}
+.coach-focus-goal{margin:0 0 .5rem;font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-focus .coach-focus-rows,.coach-focus .coach-focus-tasks{list-style:none;margin:0;padding:0}
+.coach-focus .coach-focus-rows>li{margin:0;padding:.45rem 0;border-top:1px solid var(--line)}
+.coach-focus details{margin:0;padding:0;border:0;background:none}
+.coach-focus details>summary{display:block;position:relative;margin:0;min-height:44px;padding:0 1.6rem 0 0;list-style:none;cursor:pointer;font-weight:400}
+.coach-focus details>summary::-webkit-details-marker{display:none}
+.coach-focus details>summary::before{content:none}
+.coach-focus details>summary::after{content:"▸";position:absolute;top:0;right:.1rem;color:var(--ink-2)}
+.coach-focus details[open]>summary::after{content:"▾"}
+.coach-focus-name,.coach-focus-why,.coach-focus-meta{display:block}
+.coach-focus-name{font:600 1.06rem/1.35 var(--sans)}
+.coach-focus-why{font-size:var(--fs-ui);line-height:1.4}
+.coach-focus-meta{font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-focus .coach-focus-tasks>li{display:flex;justify-content:space-between;align-items:center;gap:.75rem;margin:0;line-height:1.35}
+.coach-focus-tasks a{display:flex;align-items:center;min-height:44px}
+.coach-focus .coach-focus-tasks .coach-min{align-self:center;margin:0;white-space:nowrap}
+.coach-focus .coach-go{margin:.3rem 0 .7rem}
+.coach-focus-next{margin:0;padding:.6rem 0 0;border-top:1px solid var(--line);font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-one.is-focus~.coach-more{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:1.4rem;border-top:0}
+.coach-one.is-focus~.coach-more .coach-mini-box{margin:0;padding:0;border:0;background:none}
+.coach-one.is-focus~.coach-more>li{border:0}
+.coach-one.is-focus~.coach-more>li>a::after{content:none}
+.coach-one.is-focus~.coach-more>li>a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:.18em}
+.coach-one.is-focus~.coach-more>li:has(details[open]){flex-basis:100%}
 button.coach-go{border:0;cursor:pointer}
 .coach-pathedit{min-height:44px;padding:0 .4rem;border:0;background:none;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
 .coach-pathacts{align-items:center}
@@ -3168,6 +3335,8 @@ body.has-daybar{padding-bottom:4.5rem}
 .coach-pathtoday{margin-top:1.1rem}
 .coach-sum li a.coach-st{font-weight:600;color:var(--accent-deep);display:inline-flex;align-items:center;min-height:40px}
 .coach-sum>ul{margin-top:0}
+.siirto-qr{padding-top:.8rem;border-top:1px solid var(--line)}.siirto-qr h3{margin:0 0 .5rem;font-size:1.1rem}.siirto-qr-code{display:flex;justify-content:center;margin:.4rem 0}.siirto-qr-code canvas{width:min(100%,320px);height:auto;aspect-ratio:1;image-rendering:pixelated;border:1px solid var(--line)}.siirto-qr-video{display:block;width:100%;max-width:320px;border-radius:10px;background:#000}.siirto-qr-help,.siirto-qr-progress{font-size:var(--fs-small);margin:.5rem 0}
+@media print{.siirto-qr{display:none!important}}
 
 /* 75.I TSC partner logo ("partners" in jakso.json, scripts/jaksot.py): unaltered, no link; a strip at the foot of every page, and on the front page also at the right edge from 56 rem (below that only the foot, as on every page). */
 .kr-partners{margin:2.5rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line)}
@@ -3176,3 +3345,23 @@ body.has-daybar{padding-bottom:4.5rem}
 .kr-partners-edge{display:none}
 @media (min-width:56rem){.kr-partners-edge{display:block;float:right;margin:0 0 1rem 1.5rem;padding:0;border:0}.kr-partners-edge img{width:112px;height:112px}}
 @media print{.kr-partners-edge{display:none}}
+
+/* Kiviruukki CSI course page (local-courses.json "theme": "csi", work queue 81.2 B1, teacher 2026-12-13; docs/audits/2026-12-12-csi-suunnittelu/D2 A5):
+   graphite #2b2f36 text, navy #1f3a5f links, a restrained teal #2f6f78 for the rule and markers, on the site's cream.
+   Contrast on the cream #f7f3ec: graphite 12.2:1, navy 10.4:1, teal 5.2:1 (WCAG AA for text). Only the variables and the
+   few accents below; the site has no dark theme. Affects a page whose main has "csi-theme" and nothing else. */
+:root:has(main.csi-theme){--ink:#2b2f36;--ink-2:#4a505b;--accent:#2f6f78;--accent-deep:#1f3a5f;--accent-soft:#e6f0f1;--brand-green:#1f3a5f;--csi-teal:#2f6f78}
+.csi-theme .mod-head{padding-bottom:.75rem;border-bottom:4px solid var(--csi-teal)}
+.csi-theme h2{display:flex;align-items:center;gap:.6rem}
+.csi-theme h2::before{content:"";flex:none;width:22px;height:4px;border-radius:2px;background:var(--csi-teal)}
+.csi-theme .notice{border-color:var(--csi-teal);background:var(--accent-soft)}
+.bank-page .task-card>h2.bank-h{margin:0 0 .5rem;font:700 var(--fs-h3)/var(--lh-head) var(--sans)}   /* the bank cards are h2 under the page's h1 (76.5-G); they look as the h3 did */
+/* Theme paths (work queue 88.6, scripts/polku.py): the path's cards and the course page's box. */
+.polku .polku-cards{list-style:none;margin:0;padding:0}
+.polku .polku-h{margin:0 0 .2rem}
+.polku .polku-src{margin:0 0 .6rem}
+.polku-box{margin:1.2rem 0;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
+.polku-box h2{margin:0 0 .3rem}
+.polku-box ul{list-style:none;margin:0;padding:0}
+.polku-box li>a{display:inline-flex;align-items:center;min-height:40px;font-weight:600}
+.polku-box p{margin:0}

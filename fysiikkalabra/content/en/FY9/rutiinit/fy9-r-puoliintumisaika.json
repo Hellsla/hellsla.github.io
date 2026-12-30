@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "nimi": "Half-life",
+ "variantit": {
+  "neljasosa": {
+   "tilanne": {
+    "varasto": "A waste store holds a radioactive sample. The half-life of its isotope is ${{T}}\\,\\text{d}$.",
+    "tutkimus": "A research laboratory uses a radioactive sample. The half-life of its isotope is ${{T}}\\,\\text{d}$."
+   },
+   "kysymys": "After how long has the activity fallen to a quarter of its original value? Give the answer in $\\text{d}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $T_{1/2}={{T}}\\,\\text{d}$. Asked: the time $t$.",
+    "**Principle.** The activity halves during one half-life. So after $n$ half-lives the fraction $\\left(\\tfrac12\\right)^n$ of the activity is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$, so $n=2$. The time is $t=nT_{1/2}$.",
+    "**Conversions.** None needed: the answer is given in the same time unit as the given time.",
+    "**Substitution.** $t=2\\cdot{{T}}\\,\\text{d}$",
+    "**Answer.** $t={{a}}\\,\\text{d}$. The given time has 3 significant figures, so the answer has 3. The number of half-lives is exact.",
+    "**Reasonableness.** The activity halves step by step: $\\tfrac1{2}, \\tfrac1{4}$. The time is longer than one half-life of ${{T}}\\,\\text{d}$."
+   ]
+  },
+  "kahdeksasosa": {
+   "tilanne": {
+    "sairaala": "A patient in a hospital is given a radioactive tracer. Its half-life is ${{T}}\\,\\text{h}$. Only radioactive decay is counted here.",
+    "naytteenotto": "A radioactive sample has a half-life of ${{T}}\\,\\text{h}$."
+   },
+   "kysymys": "After how long has the activity fallen to one eighth of its original value? Give the answer in $\\text{h}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $T_{1/2}={{T}}\\,\\text{h}$. Asked: the time $t$.",
+    "**Principle.** The activity halves during one half-life. So after $n$ half-lives the fraction $\\left(\\tfrac12\\right)^n$ of the activity is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$, so $n=3$. The time is $t=nT_{1/2}$.",
+    "**Conversions.** None needed: the answer is given in the same time unit as the given time.",
+    "**Substitution.** $t=3\\cdot{{T}}\\,\\text{h}$",
+    "**Answer.** $t={{a}}\\,\\text{h}$. The given time has 3 significant figures, so the answer has 3. The number of half-lives is exact.",
+    "**Reasonableness.** The activity halves step by step: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}$. The time is longer than one half-life of ${{T}}\\,\\text{h}$."
+   ]
+  },
+  "kuudestoistaosa": {
+   "tilanne": {
+    "kuvantaminen": "A short-lived radioactive substance is used in medical imaging. Its half-life is ${{T}}\\,\\text{min}$.",
+    "laboratorio": "A laboratory makes a sample with a half-life of ${{T}}\\,\\text{min}$."
+   },
+   "kysymys": "After how long has the activity fallen to one sixteenth of its original value? Give the answer in $\\text{min}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $T_{1/2}={{T}}\\,\\text{min}$. Asked: the time $t$.",
+    "**Principle.** The activity halves during one half-life. So after $n$ half-lives the fraction $\\left(\\tfrac12\\right)^n$ of the activity is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$, so $n=4$. The time is $t=nT_{1/2}$.",
+    "**Conversions.** None needed: the answer is given in the same time unit as the given time.",
+    "**Substitution.** $t=4\\cdot{{T}}\\,\\text{min}$",
+    "**Answer.** $t={{a}}\\,\\text{min}$. The given time has 3 significant figures, so the answer has 3. The number of half-lives is exact.",
+    "**Reasonableness.** The activity halves step by step: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}, \\tfrac1{16}$. The time is longer than one half-life of ${{T}}\\,\\text{min}$."
+   ]
+  },
+  "puoliintumisaika": {
+   "tilanne": {
+    "varasto": "The activity of a sample in a waste store falls to one eighth of its original value in ${{t}}\\,\\text{d}$.",
+    "tutkimus": "A researcher measures the activity of a sample. The activity falls to one eighth of its original value in ${{t}}\\,\\text{d}$."
+   },
+   "kysymys": "What is the half-life of the sample? Give the answer in $\\text{d}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\text{d}$. Asked: the half-life $T_{1/2}$.",
+    "**Principle.** The activity halves during one half-life. So after $n$ half-lives the fraction $\\left(\\tfrac12\\right)^n$ of the activity is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac18$, so $n=3$. From $t=nT_{1/2}$ we get $T_{1/2}=\\dfrac{t}{n}$.",
+    "**Conversions.** None needed: the answer is given in the same time unit as the given time.",
+    "**Substitution.** $T_{1/2}=\\dfrac{ {{t}}\\,\\text{d} }{3}$",
+    "**Answer.** $T_{1/2}={{a}}\\,\\text{d}$. The given time has 3 significant figures, so the answer has 3. The number of half-lives is exact.",
+    "**Reasonableness.** Three half-lives add up to $3\\cdot{{a}}\\,\\text{d}\\approx{{t}}\\,\\text{d}$."
+   ]
+  }
+ },
+ "virheet": {
+  "neljasosa-nimittaja": "You multiplied the half-life by the denominator of the fraction. The number of half-lives is the exponent $n$ in $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$.",
+  "neljasosa-jaettu": "You divided the half-life. Each halving takes one half-life, so the times add up: $t=nT_{1/2}$.",
+  "neljasosa-yksi-liikaa": "You counted one half-life too many. The starting state is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kahdeksasosa-nimittaja": "You multiplied the half-life by the denominator of the fraction. The number of half-lives is the exponent $n$ in $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$.",
+  "kahdeksasosa-jaettu": "You divided the half-life. Each halving takes one half-life, so the times add up: $t=nT_{1/2}$.",
+  "kahdeksasosa-yksi-liikaa": "You counted one half-life too many. The starting state is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kuudestoistaosa-nimittaja": "You multiplied the half-life by the denominator of the fraction. The number of half-lives is the exponent $n$ in $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$.",
+  "kuudestoistaosa-jaettu": "You divided the half-life. Each halving takes one half-life, so the times add up: $t=nT_{1/2}$.",
+  "kuudestoistaosa-yksi-liikaa": "You counted one half-life too many. The starting state is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "t-kerrottu": "You multiplied the time. The given time contains several half-lives, so one half-life is shorter than the whole time: $T_{1/2}=t/n$.",
+  "t-nimittaja": "You divided the time by the denominator of the fraction. The divisor is the number of half-lives $n$, found from $\\left(\\tfrac12\\right)^n=\\tfrac18$.",
+  "t-yksi-liikaa": "You counted one half-life too many. The starting state is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\dots$"
+ }
+}

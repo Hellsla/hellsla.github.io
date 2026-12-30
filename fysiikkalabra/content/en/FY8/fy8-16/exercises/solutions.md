@@ -1,5 +1,5 @@
 ## fy8-16-L1-01
-**Given:** wavelength of the $\text{H}\beta$ line in the laboratory $\lambda_0 = 486.1\,\text{nm}$ and in the spectrum of the galaxy $\lambda = 492.4\,\text{nm}$
+**Given:** wavelength of the $\text{H}\beta$ line in the laboratory $\lambda_0 = 486.1\,\text{nm}$ and in the spectrum of the galaxy $\lambda = 511.0\,\text{nm}$
 
 **Asked:** the redshift $z$, a pure number without a unit
 
@@ -9,11 +9,11 @@
 
 **Conversions:** None needed: both wavelengths are in nanometres, and the unit cancels.
 
-**Substitution:** $z = \dfrac{492.4\,\text{nm} - 486.1\,\text{nm}}{486.1\,\text{nm}} = \dfrac{6.3\,\text{nm}}{486.1\,\text{nm}} = 0.01296$
+**Substitution:** $z = \dfrac{511.0\,\text{nm} - 486.1\,\text{nm}}{486.1\,\text{nm}} = \dfrac{24.9\,\text{nm}}{486.1\,\text{nm}} = 0.05122$
 
-**Answer:** $0.013$, two significant figures, as in the wavelength difference $6.3\,\text{nm}$.
+**Answer:** $0.0512$, three significant figures, as in the wavelength difference $24.9\,\text{nm}$.
 
-**Reasonableness:** The line shifted by about $6\,\text{nm}$, a little over one percent of its wavelength, so $z \approx 0.01$ is of the right order of magnitude. The redshift is positive because the line shifted to a longer wavelength.
+**Reasonableness:** The line shifted by about $25\,\text{nm}$, about five percent of its wavelength, so $z \approx 0.05$ is of the right order of magnitude. The redshift is positive because the line shifted to a longer wavelength.
 
 ## fy8-16-L1-02
 **Given:** redshift $z = 0.0250$, speed of light $c = 2.998 \cdot 10^{5}\,\text{km/s}$
@@ -252,12 +252,12 @@ $$
 
 **Substitution:** $m_\text{initial} - m_\text{final} = 3 \cdot 4.002603\,\text{u} - 12.000000\,\text{u} = 12.007809\,\text{u} - 12.000000\,\text{u} = 0.007809\,\text{u}$, so $Q = 0.007809 \cdot 931.5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 = 7.2741\,\text{MeV}$
 
-**Answer:** $7.274\,\text{MeV}$, four significant figures, as in the mass difference $0.007809\,\text{u}$ and in the conversion factor $931.5\,\tfrac{\text{MeV}}{c^2}$.
+**Answer:** $7.27\,\text{MeV}$, three significant figures are enough.
 
-**Reasonableness:** $Q > 0$, so the reaction releases energy, as it must in fusion to the left of the peak of the binding energy curve. Per nucleon, the energy released is $7.274\,\text{MeV} : 12 \approx 0.6\,\text{MeV}$, which matches the rise of the curve from $7.07\,\text{MeV}$ for helium-4 to $7.68\,\text{MeV}$ for carbon-12.
+**Reasonableness:** $Q > 0$, so the reaction releases energy, as it must in fusion to the left of the peak of the binding energy curve. Per nucleon, the energy released is $7.27\,\text{MeV} : 12 \approx 0.6\,\text{MeV}$, which matches the rise of the curve from $7.07\,\text{MeV}$ for helium-4 to $7.68\,\text{MeV}$ for carbon-12.
 
 ## fy8-16-L3-03
-**Given:** lines of the galaxy $447.2\,\text{nm}$, $500.9\,\text{nm}$ and $676.2\,\text{nm}$; laboratory lines $434.0\,\text{nm}$, $486.1\,\text{nm}$ and $656.3\,\text{nm}$; $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2.998 \cdot 10^{5}\,\text{km/s}$
+**Given:** lines of the galaxy $447.2\,\text{nm}$, $500.9\,\text{nm}$ and $676.2\,\text{nm}$; laboratory lines $434.0\,\text{nm}$, $486.1\,\text{nm}$ and $656.3\,\text{nm}$; $H_0 = 70.0\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2.998 \cdot 10^{5}\,\text{km/s}$
 
 **Asked:** the distance of the galaxy $d$ in megaparsecs
 
@@ -277,9 +277,9 @@ $$
 
 **Conversions:** None needed: the nanometres and the kilometres per second cancel.
 
-**Substitution:** $z = \dfrac{676.2\,\text{nm} - 656.3\,\text{nm}}{656.3\,\text{nm}} = \dfrac{19.9\,\text{nm}}{656.3\,\text{nm}} = 0.030322$, $v = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.030322 = 9090.5\,\text{km/s}$ and $d = \dfrac{9090.5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129.9\,\text{Mpc}$
+**Substitution:** $z = \dfrac{676.2\,\text{nm} - 656.3\,\text{nm}}{656.3\,\text{nm}} = \dfrac{19.9\,\text{nm}}{656.3\,\text{nm}} = 0.030322$, $v = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.030322 = 9090.5\,\text{km/s}$ and $d = \dfrac{9090.5\,\text{km/s}}{70.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129.9\,\text{Mpc}$
 
-**Answer:** $1.3 \cdot 10^{2}\,\text{Mpc}$, two significant figures, as in the Hubble constant $70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Answer:** $1.30 \cdot 10^{2}\,\text{Mpc}$, three significant figures, as in the Hubble constant $70.0\,\tfrac{\text{km/s}}{\text{Mpc}}$ and the shift $19.9\,\text{nm}$.
 
 **Reasonableness:** The shifts $13.2\,\text{nm}$, $14.8\,\text{nm}$ and $19.9\,\text{nm}$ are not equal, but each is $3.0\,\%$ of its own wavelength, as it should be in redshift. Estimate: $$
 \begin{aligned}
@@ -317,7 +317,7 @@ The motion of galaxies through space (the Doppler effect) does not explain the s
 **Reasonableness:** Check by multiplying: $69.2\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 185\,\text{Mpc} = 12\,800\,\text{km/s}$. The value is close to the known value of the Hubble constant, $70\,\tfrac{\text{km/s}}{\text{Mpc}}$, and in the measurement of a single galaxy the small difference is due to measurement uncertainty and the galaxy's own motion.
 
 ## fy8-16-L1-08
-**Asked:** where the almost uniform radiation of the cosmic background radiation, arriving from every direction, comes from.
+**Asked:** where the cosmic background radiation, which arrives almost uniformly from every direction, comes from.
 
 **Principle:** About $380\,000$ years after the Big Bang, protons and electrons formed atoms. The photons no longer scattered continuously from free electrons, so the universe became transparent and the radiation could travel freely. It arrives from every direction because the hot, dense universe was the same everywhere.
 
@@ -425,7 +425,7 @@ Reasonableness: the line of galaxy B has shifted about $3\,\%$ and the line of g
 
 **Asked:** a) the relative changes of the speeds between $10$–$30\,\text{kpc}$; b) the ratio $\tfrac{v_\text{obs}}{v_\text{vis}}$ at the distance $30\,\text{kpc}$; c) the interpretation about mass and dark matter
 
-**Principle:** If all the matter of the galaxy were visible as stars, gas and dust, the orbital speed should fall towards the edges, because the mass further out no longer grows but the distance grows. This is the column $v_\text{vis}$.
+**Principle:** If all the matter of the galaxy were visible as stars, gas and dust, the orbital speed should fall towards the edges, because further out the mass inside the orbit no longer grows while the distance does. This is the column $v_\text{vis}$.
 
 If the observed speed stays high, the galaxy contains other matter in addition to the visible matter, and it affects the stars through its gravity.
 
@@ -499,12 +499,12 @@ $$
 **Conversions:** None needed: the nanometres cancel in the redshift, and the speed is in kilometres per second and $H_0$ in $\tfrac{\text{km/s}}{\text{Mpc}}$, so the distance comes out in megaparsecs.
 
 **Substitution:**
-a) $z = \dfrac{449.3\,\text{nm} - 434.0\,\text{nm}}{434.0\,\text{nm}} = \dfrac{15.3\,\text{nm}}{434.0\,\text{nm}} = 0.03525$
-a) $v = c\,z = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.03525 = 10\,569\,\text{km/s}$
+a) $z = \dfrac{449.3\,\text{nm} - 434.0\,\text{nm}}{434.0\,\text{nm}} = \dfrac{15.3\,\text{nm}}{434.0\,\text{nm}} = 0.035253$
+$v = c\,z = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.035253 = 10\,569\,\text{km/s}$
 b) $H_0 = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 c) $d = \dfrac{v}{H_0} = \dfrac{10\,569\,\text{km/s}}{72.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 146.8\,\text{Mpc}$
 
-**Answer:** $1.47 \cdot 10^{2}\,\text{Mpc}$, about $147\,\text{Mpc}$, three significant figures, as in the wavelengths $434.0\,\text{nm}$ and $449.3\,\text{nm}$. Along the way $z = 0.0353$, $v = 1.06 \cdot 10^{4}\,\text{km/s}$ and $H_0 = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Answer:** $1.47 \cdot 10^{2}\,\text{Mpc}$, about $147\,\text{Mpc}$, three significant figures, as in the difference of the wavelengths, $15.3\,\text{nm}$. Along the way $z = 0.0353$, $v = 1.06 \cdot 10^{4}\,\text{km/s}$ and $H_0 = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 **Reasonableness:** The redshift $0.035$ is below $0.1$, so the formula $v = c\,z$ holds. The speed $10\,569\,\text{km/s}$ is about $3.5\,\%$ of the speed of light. The distance $147\,\text{Mpc}$ lies between the points $120\,\text{Mpc}$ and $160\,\text{Mpc}$ of the figure, whose speeds $8300\,\text{km/s}$ and $11\,900\,\text{km/s}$ are on either side of $10\,569\,\text{km/s}$. Check by multiplying: $72.0 \cdot 146.8 = 10\,570\,\text{km/s}$.
 
@@ -530,7 +530,7 @@ $$
 **Substitution:**
 a) $H_0 = \dfrac{18\,000\,\text{km/s}}{250\,\text{Mpc}} = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 b) $v = 0.10 \cdot 2.998 \cdot 10^{5}\,\text{km/s} = 2.998 \cdot 10^{4}\,\text{km/s}$
-b) $d = \dfrac{v}{H_0} = \dfrac{2.998 \cdot 10^{4}\,\text{km/s}}{72.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416.4\,\text{Mpc}$
+$d = \dfrac{v}{H_0} = \dfrac{2.998 \cdot 10^{4}\,\text{km/s}}{72.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416.4\,\text{Mpc}$
 
 **Answer:** b) $4.2 \cdot 10^{2}\,\text{Mpc}$, about $416\,\text{Mpc}$; a) $72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$. Two significant figures in b), because the speed $0.10\,c$ is given with two figures; $H_0$ comes from the grid point with three figures.
 

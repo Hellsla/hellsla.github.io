@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: de64c6015046f816
+CONTENT-HASH: 44be28d3678cd357
 
 ## Blocking
 None.
 
 ## Polish
-1. solutions.md ice-hockey Kaava — "; Kappaleiden liike-energian pieneneminen ..." has a capital letter after a semicolon (still open from earlier rounds); use a full stop.
-2. Same Kaava — "joten ... joten ... joten" chain; vary with "eli" or a full stop.
+- content/fi-easy/FY4/fy4-10/exercises/solutions.md (fy4-10-L3-05, Sijoitus b) — 1,958 m/s² appears although the graph reading above gives 1,96 m/s² — write in Kuvaajan lukeminen: $a = -1{,}958\,\text{m/s}^2 \approx -1{,}96\,\text{m/s}^2$.
 
 ## Checked
-- Only the last formula changed: "joten $\Delta E$ on sama kuin $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1+m_2)v'^2$" replaces the equals-chain; mathematically identical, and it follows the pieneneminen definition on the same line.
-- Sijoitus unchanged and consistent: v' = 3,1875 m/s, ΔE = 717 J.
-- No number, symbol, answer or id changed; hash unchanged at end.
-- Captures: none opened (text-only delta).
+- Delta: L3-01 height now 0,2018 m = 20,18 cm, consistent with the displayed v' = 1,990 m/s; the answer 20 cm and the tolerance are unaffected.
+- L3-04: the heading is now 'Mallivastaus'; the model answer is unchanged and clear.
+- L3-05 b): the force 1,175 N and the final 1,2 N are consistent.
+- Captures not opened (small number and wording changes).

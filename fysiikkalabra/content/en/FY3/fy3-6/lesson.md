@@ -11,7 +11,7 @@ When heat is transferred to an object and its phase does not change, its interna
 
 <figure class="unit-photo"><img src="pics/fy3/steaming-kettle.webp" alt="Hot water is poured from a kettle into a glass jug against a dark background, and the water is steaming."><figcaption>Hot water is poured from a kettle. The visible mist is condensed water droplets.</figcaption></figure>
 
-An important reason is that the specific heat capacity of water is exceptionally large: water warms slowly in the Sun and cools slowly in the evening, whereas sand, whose $c$ is about one fifth of that of water, gets many times hotter with the same energy. In addition, the Sun heats only a thin surface layer of the sand, whereas in water the warming reaches deeper. Because of their large specific heat capacity, lakes even out the temperatures of the coast, and water is a good heat-transfer medium in heating pipes.
+Beach sand heats up faster than water. An important reason is that the specific heat capacity of water is exceptionally large: water warms slowly in the Sun and cools slowly in the evening, whereas sand, whose $c$ is about one fifth of that of water, gets many times hotter with the same energy. In addition, the Sun heats only a thin surface layer of the sand, whereas in water the warming reaches deeper. Because of their large specific heat capacity, lakes even out the temperatures of the coast, and water is a good heat-transfer medium in heating pipes.
 
 <svg data-fig="water-sand" viewBox="0 0 600 384" role="img" aria-label="Schematic: the same quantity of heat Q is transferred to equal masses of water and sand, shown by arrows of equal length. The reading of the water thermometer rises a little, that of the sand about five times as much, because the specific heat capacity of sand, 800 J/(kg·K), is about one fifth of that of water, 4190 J/(kg·K). The rises in temperature are drawn to scale and highlighted in red. The sand takes up less volume in its container, because it is denser than water." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-6-water-sand.webp" x="0" y="1.2" width="600" height="392.5" preserveAspectRatio="none"/>
@@ -40,9 +40,8 @@ When a hot and a cold object are put into one insulated container, heat is trans
   <foreignObject x="415" y="7.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{after}$</div></foreignObject>
   <foreignObject x="137" y="77.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$T_\text{m} = 100.0\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="137" y="107.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$m_\text{m} = 0.200\,\text{kg}$</div></foreignObject>
-  <foreignObject x="50" y="317.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$T_\text{v} = 20.0\,{}^\circ\text{C}$</div></foreignObject>
-  <foreignObject x="50" y="351.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_\text{v} = 0.300\,\text{kg}$</div></foreignObject>
-  <foreignObject x="456" y="221.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$Q$</span></div></foreignObject>
+  <foreignObject x="50" y="317.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$T_\text{w} = 20.0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="50" y="351.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_\text{w} = 0.300\,\text{kg}$</div></foreignObject>
   <foreignObject x="350" y="317.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T = 24.5\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="340" y="351.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{same } T \text{ everywhere}$</div></foreignObject>
   <foreignObject x="130" y="399.5" width="340" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q_\text{given out} = Q_\text{received}$</div></foreignObject>
@@ -68,7 +67,7 @@ The heat capacity of an object is $C = 300\,\text{J/K}$. How much energy is need
 The heat capacity gives the energy per kelvin, so $300\,\text{J/K} \cdot 4.0\,\text{K} = 1200\,\text{J}$ is needed.
 ```
 
-In an insulated container, energy is conserved when the heat capacity of the container itself is ignored. The heat given out by the hot object $1$ is equal to the heat received by the cold object $2$:
+The container is insulated and its own heat capacity is ignored. By conservation of energy, the heat given out by the hot object $1$ is equal to the heat received by the cold object $2$:
 ```latex
 Q_\text{given out} = Q_\text{received}
 ```
@@ -146,7 +145,7 @@ We want the specific heat capacity of the metal $c_\text{m}$.
 
 <!-- vaihe -->
 
-**Principle.** Energy is conserved. When the calorimeter and the air take up no heat, the heat given out by the metal is equal to the heat received by the water. Each one only warms or cools and its phase does not change, so $Q = c m \Delta T$ holds for both. At the end both are at the same temperature $T$.
+**Principle.** The calorimeter and the air take up no heat, so by conservation of energy the heat given out by the metal is equal to the heat received by the water. Each one only warms or cools and its phase does not change, so $Q = c m \Delta T$ holds for both. At the end both are at the same temperature $T$.
 
 <!-- vaihe -->
 

@@ -29,4 +29,4 @@ Harjoituskoe on täysimittainen: $6\,\text{h}$, $12$ tehtävää, joista opiskel
 ## Eriyttäminen
 - **Nopeat**: jos aikaa jää, opiskelija ratkaisee yhden valitsematta jääneen tehtävän ilman mallivastausta ja pisteyttää sen erikseen. Sitä ei lasketa kokeen pisteisiin.
 - **Tukea tarvitsevat**: lyhyempi versio, jossa on Osa I, kaksi Osan II tehtävää ja yksi Osan III tehtävä ($70$ p, noin $3{,}5\,\text{h}$). Erityisjärjestelyt, kuten lisäaika, toteutetaan samoin kuin oikeassa kokeessa.
-- Sivu ei tallenna vastauksia eikä pisteitä mihinkään; tulokset näkee vain opiskelija itse.
+- Sivu ei lähetä vastauksia eikä pisteitä mihinkään. Sivu tallentaa ne vain opiskelijan omaan selaimeen, joten yhteiskäyttöisellä koneella seuraava käyttäjä voi nähdä ne.

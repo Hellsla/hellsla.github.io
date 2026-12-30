@@ -36,7 +36,7 @@
 **Conversions:** Finally $1\,\text{kW} = 1000\,\text{W}$.
 **Substitution:** $P_\text{h} = 2.5\,\Omega \cdot (120\,\text{A})^2 = 2.5\,\Omega \cdot 14\,400\,\text{A}^2 = 36\,000\,\text{W} = 36\,\text{kW}$
 **Answer:** $36\,\text{kW}$, two significant figures like the resistance $2.5\,\Omega$.
-**Reasonableness:** Units: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. The loss corresponds to the power of about five electric stoves; in a distribution line such a power can be lost when the current is over a hundred amperes.
+**Reasonableness:** Units: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. The loss corresponds to the power of about five electric sauna heaters; a loss this large is possible in a distribution line when the current is over a hundred amperes.
 
 ## fy7-8-L1-05
 **Given:** line voltage of the three-phase line $U = 400\,\text{kV}$, current of a phase conductor $I = 800\,\text{A}$, power factor $\cos\varphi = 1$
@@ -126,7 +126,7 @@ $$, which fits between the measurement points $3.1\,\text{W}$ ($2.0\,\text{A}$) 
 **Conversions:** Not needed: in the ratio of the voltages the kilovolts cancel.
 **Substitution:** $\dfrac{P_2}{P_1} = \dfrac{(400\,\text{kV})^2}{(220\,\text{kV})^2} = (1.818)^2 = 3.306$
 **Answer:** about $3.3$ times the power, two significant figures like the voltage $220\,\text{kV}$.
-**Reasonableness:** The voltage increases to somewhat less than double, so the power can increase to somewhat less than four times. For example, the powers $100\,\text{MW}$ and $331\,\text{MW}$ give the currents $455\,\text{A}$ and $826\,\text{A}$, and the share of the losses $R I : U$ is the same in both.
+**Reasonableness:** The voltage increases to somewhat less than double, so the power can increase to somewhat less than four times. For example, the powers $100\,\text{MW}$ and $330.6\,\text{MW}$ give the currents $455\,\text{A}$ and $826\,\text{A}$, and the share of the losses $R I : U$ is the same in both.
 
 The same ratio $(400 : 220)^2$ is obtained in the real three-phase grid too, because there as well the share of the loss is proportional to the power and inversely proportional to the square of the voltage.
 
@@ -144,7 +144,7 @@ Alternating current changes the flux continuously, which is why a transformer wo
 **Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ &= \frac{R P^2}{U^2} \\ P_\text{h,1} &= \frac{R P^2}{U_1^2} \\ P_\text{h,2} &= \frac{R P^2}{U_2^2} \\ \frac{P_\text{h,2}}{P_\text{h,1}} &= \frac{U_1^2}{U_2^2} \\ P_\text{h,2} &= P_\text{h,1} \cdot \frac{U_1^2}{U_2^2} \end{aligned}$$
 **Conversions:** Not needed: the power loss is in kilowatts, and the ratio of the voltages has no unit.
 **Substitution:** $P_\text{h,2} = 840\,\text{kW} \cdot \dfrac{U_1^2}{(2U_1)^2} = 840\,\text{kW} \cdot \dfrac{1}{4} = 210\,\text{kW}$
-**Answer:** $210\,\text{kW}$, two significant figures like the power loss $840\,\text{kW}$.
+**Answer:** $210\,\text{kW}$, to the same precision as the power loss $840\,\text{kW}$, because the factor $1 : 4$ is exact.
 **Reasonableness:** The current is halved, so the square of the current is a quarter: $840\,\text{kW} : 4 = 210\,\text{kW}$. The loss decreases, but not to a half, because it depends on the square of the current.
 
 ## fy7-8-L1-08
@@ -201,10 +201,10 @@ Because the power is constant, the lost energy is the power loss multiplied by t
 **Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ &= \frac{R P^2}{U^2} \\ E &= P_\text{h} t = \frac{R P^2 t}{U^2} \\ \text{saving} &= (E_\text{A} - E_\text{B}) \cdot \text{price} \\ &= R P^2 t \left(\frac{1}{U_\text{A}^2} - \frac{1}{U_\text{B}^2}\right) \cdot \text{price} \end{aligned}$$
 **Conversions:** $P = 200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $U_\text{A} = 220 \cdot 10^{3}\,\text{V}$ and $U_\text{B} = 400 \cdot 10^{3}\,\text{V}$. The power loss is finally converted to megawatts, $1\,\text{MW} = 10^{6}\,\text{W}$.
 **Substitution:** a) $R = 0.040\,\tfrac{\Omega}{\text{km}} \cdot 150\,\text{km} = 6.0\,\Omega$, $I_\text{A} = \dfrac{200 \cdot 10^{6}\,\text{W}}{220 \cdot 10^{3}\,\text{V}} = 909.1\,\text{A}$ and $I_\text{B} = \dfrac{200 \cdot 10^{6}\,\text{W}}{400 \cdot 10^{3}\,\text{V}} = 500\,\text{A}$. b) $P_\text{h,A} = 6.0\,\Omega \cdot (909.1\,\text{A})^2 = 4.959\,\text{MW}$ and $P_\text{h,B} = 6.0\,\Omega \cdot (500\,\text{A})^2 = 1.500\,\text{MW}$, so $E_\text{A} = 4.959\,\text{MW} \cdot 8760\,\text{h} = 43\,440\,\text{MWh}$ and $E_\text{B} = 1.500\,\text{MW} \cdot 8760\,\text{h} = 13\,140\,\text{MWh}$. c) Saving $$\begin{aligned} &= (43\,440\,\text{MWh} - 13\,140\,\text{MWh}) \\ &\cdot 50\,\tfrac{\text{€}}{\text{MWh}} \\ &= 30\,300\,\text{MWh} \cdot 50\,\tfrac{\text{€}}{\text{MWh}} \\ &= 1.515 \cdot 10^{6}\,\text{€} \end{aligned}$$
-**Answer:** about $1.5\,\text{million €}$ a year, two significant figures like the power $200\,\text{MW}$. Justification: the transmitted power is the same, but at a higher voltage the current is smaller ($500\,\text{A}$ and not $909\,\text{A}$).
+**Answer:** about $1.5\,\text{million €}$ a year, two significant figures like the resistance $0.040\,\Omega$ per kilometre. Justification: the transmitted power is the same, but at a higher voltage the current is smaller ($500\,\text{A}$ and not $909\,\text{A}$).
 
 The power loss depends on the square of the current, so it falls to about a third even though the resistance is the same. The high voltage of the transmission grid is therefore economical.
-**Reasonableness:** The ratio of the voltages is $400 : 220 = 1.82$, and the ratio of the losses is its square, $3.3$. Indeed, $$\begin{aligned} &4.959\,\text{MW} : 1.500\,\text{MW} \\ &= 3.3 \end{aligned}$$. The loss in option B is $$\begin{aligned} &1.5\,\text{MW} : 200\,\text{MW} \\ &= 0.75\,\% \end{aligned}$$ and in option A $2.5\,\%$, of the order of magnitude of the transmission grid.
+**Reasonableness:** The ratio of the voltages is $400 : 220 = 1.82$, and the ratio of the losses is its square, $3.3$. Indeed, $$\begin{aligned} &4.959\,\text{MW} : 1.500\,\text{MW} \\ &= 3.3 \end{aligned}$$. The loss in option B is $$\begin{aligned} &1.5\,\text{MW} : 200\,\text{MW} \\ &= 0.75\,\% \end{aligned}$$ and in option A $2.5\,\%$, of the same order of magnitude as the losses of the transmission grid.
 
 ## fy7-8-L3-05
 **Given:** the powers of the table $(P_\text{out};\ P_\text{in})$: $(0.0\,\text{kW};\ 0.6\,\text{kW})$, $(10.0\,\text{kW};\ 10.6\,\text{kW})$, $(20.0\,\text{kW};\ 20.7\,\text{kW})$, $(40.0\,\text{kW};\ 40.9\,\text{kW})$, $(60.0\,\text{kW};\ 61.3\,\text{kW})$ and $(80.0\,\text{kW};\ 81.9\,\text{kW})$, model $P_\text{h} = P_0 + a P_\text{out}^2$
@@ -214,12 +214,12 @@ The power loss depends on the square of the current, so it falls to about a thir
 The efficiency is greatest when the share of the loss in the output power is smallest. The condition given in the task (the constant loss and the load-dependent loss are equal) is obtained from this by differentiation, but it is not derived here.
 **Formula:** $P_\text{h} = P_\text{in} - P_\text{out}$, $\eta = \dfrac{P_\text{out}}{P_\text{in}}$, $P_0 = P_\text{h}(0)$, $a = \dfrac{P_\text{h} - P_0}{P_\text{out}^2}$ and from the condition $P_0 = a P_\text{out}^2$ we get $P_\text{out} = \sqrt{\dfrac{P_0}{a}}$
 **Conversions:** Not needed: all the powers are in kilowatts, and $a$ gets the unit $\text{kW}^{-1}$.
-**Substitution:** a) The power losses are $0.6$; $0.6$; $0.7$; $0.9$; $1.3$ and $1.9\,\text{kW}$ and the efficiencies on the rows $10\text{–}80\,\text{kW}$ are $94.3$; $96.6$; $97.8$; $97.9$ and $97.7\,\%$. b) At no load $P_0 = 0.6\,\text{kW}$. The greatest load has the smallest relative reading error, so $a = \dfrac{1.9\,\text{kW} - 0.6\,\text{kW}}{(80.0\,\text{kW})^2} = 2.03 \cdot 10^{-4}\,\text{kW}^{-1}$. c) $P_\text{out} = \sqrt{\dfrac{0.6\,\text{kW}}{2.03 \cdot 10^{-4}\,\text{kW}^{-1}}} = \sqrt{2954\,\text{kW}^2} = 54.35\,\text{kW}$
+**Substitution:** a) The power losses are $0.6$; $0.6$; $0.7$; $0.9$; $1.3$ and $1.9\,\text{kW}$ and the efficiencies on the rows $10\text{–}80\,\text{kW}$ are $94.3$; $96.6$; $97.8$; $97.9$ and $97.7\,\%$. b) At no load $P_0 = 0.6\,\text{kW}$. The greatest load has the smallest relative reading error, so $a = \dfrac{1.9\,\text{kW} - 0.6\,\text{kW}}{(80.0\,\text{kW})^2} = 2.031 \cdot 10^{-4}\,\text{kW}^{-1}$. c) $P_\text{out} = \sqrt{\dfrac{0.6\,\text{kW}}{2.031 \cdot 10^{-4}\,\text{kW}^{-1}}} = \sqrt{2954\,\text{kW}^2} = 54.35\,\text{kW}$
 **Answer:** about $54\,\text{kW}$, two significant figures, because the difference of the losses $1.9\,\text{kW} - 0.6\,\text{kW} = 1.3\,\text{kW}$ is known to two significant figures. The $a$ determined from the rows $20$–$60\,\text{kW}$ would give values of $49$–$57\,\text{kW}$, so the result is imprecise.
-**Reasonableness:** In the table the efficiency is greatest on the row $60\,\text{kW}$ ($97.9\,\%$), close to the result $54\,\text{kW}$. At the result the loss according to the model is $$\begin{aligned} &0.6\,\text{kW} \\ &+ 2.03 \cdot 10^{-4}\,\text{kW}^{-1} \\ &\cdot (54.35\,\text{kW})^2 \\ &= 1.2\,\text{kW} \end{aligned}$$, and the efficiency is $\dfrac{54.35}{54.35 + 1.2} = 97.8\,\%$. The two parts of the loss are here $0.6\,\text{kW}$ each.
+**Reasonableness:** In the table the efficiency is greatest on the row $60\,\text{kW}$ ($97.9\,\%$), close to the result $54\,\text{kW}$. At the result the loss according to the model is $$\begin{aligned} &0.6\,\text{kW} \\ &+ 2.031 \cdot 10^{-4}\,\text{kW}^{-1} \\ &\cdot (54.35\,\text{kW})^2 \\ &= 1.2\,\text{kW} \end{aligned}$$, and the efficiency is $\dfrac{54.35}{54.35 + 1.2} = 97.8\,\%$. The two parts of the loss are here $0.6\,\text{kW}$ each.
 
 ## fy7-8-L2-08
-**Find:** the order of magnitude of the power loss $P_\text{h}$ that turns into heat in the cable of the wind turbine.
+**Find:** the order of magnitude of the power loss $P_\text{h}$ that becomes internal energy in the cable of the wind turbine.
 **Principle:** The task uses the simplified two-wire model. An ideal transformer does not change the power, so the cable transmits the power $3.0\,\text{MW}$ at the voltage $20\,\text{kV}$. The current of the cable is obtained from the transmitted power and the transmission voltage, $I = P : U$, and the power loss is $P_\text{h} = RI^2$.
 
 The transmission voltage is not the voltage across the resistance of the cable, so the expression $U^2 : R$ cannot be used.
@@ -239,22 +239,22 @@ The power loss is about $11\,\text{kW}$, so the order of magnitude is $10\,\text
 
 If the transformer is forgotten and the current is calculated with the voltage $690\,\text{V}$, the current is about $4\,350\,\text{A}$ and the power loss about $9.5\,\text{MW}$, which is more than the turbine produces. The expression $U^2 : R$ with the transmission voltage gives $800\,\text{MW}$, that is, an order of magnitude of $1000\,\text{MW}$, which is even more impossible.
 
-Reasonableness: the transformer reduces the current to about $29$ times smaller and the losses to about $840$ times smaller than they would be at the voltage $690\,\text{V}$.
+Reasonableness: the transformer reduces the current by a factor of about $29$ and the losses by a factor of about $840$ compared with what they would be at the voltage $690\,\text{V}$.
 
 ## fy7-8-L2-09
 **Given:** the transmitted power $P = 200\,\text{MW}$ and the curve of the graph showing the share $P_\text{h} : P$ of the power loss as a function of the transmission voltage $U$
 **Find:** the total resistance $R$ of the conductors in ohms
 **Principle:** The task uses the simplified two-wire model. The line is heated by the current, and the power loss is $P_\text{h} = R I^2$. The current follows from the transmitted power and the transmission voltage, $P = U I$. When one point is read from the curve, the share gives the power loss and the power loss gives the resistance.
-**Reading the graph:** The curve passes through the grid point ($200\,\text{kV}$; $3.0\,\%$): at the voltage $200\,\text{kV}$ the power loss is $3.0\,\%$ of the transmitted power.
-**Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0.030\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0.030\,P}{(P/U)^2} = \frac{0.030\,U^2}{P} \end{aligned}$$
-**Conversions:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ and $3.0\,\% = 0.030$.
-**Substitution:** $P_\text{h} = 0.030 \cdot 200 \cdot 10^{6}\,\text{W} = 6.0 \cdot 10^{6}\,\text{W}$
+**Reading the graph:** The curve passes through the grid point ($200\,\text{kV}$; $2.0\,\%$): at the voltage $200\,\text{kV}$ the power loss is $2.0\,\%$ of the transmitted power.
+**Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0.020\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0.020\,P}{(P/U)^2} = \frac{0.020\,U^2}{P} \end{aligned}$$
+**Conversions:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ and $2.0\,\% = 0.020$.
+**Substitution:** $P_\text{h} = 0.020 \cdot 200 \cdot 10^{6}\,\text{W} = 4.0 \cdot 10^{6}\,\text{W}$
 
 $I = \dfrac{200 \cdot 10^{6}\,\text{W}}{200 \cdot 10^{3}\,\text{V}} = 1000\,\text{A}$
 
-$R = \dfrac{6.0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 6.0\,\Omega$
-**Answer:** $6.0\,\Omega$, two significant figures like the share $3.0\,\%$ read from the graph.
-**Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 3.0\,\% = 12\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line hundreds of kilometres long.
+$R = \dfrac{4.0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4.0\,\Omega$
+**Answer:** $4.0\,\Omega$, two significant figures like the share $2.0\,\%$ read from the graph.
+**Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 2.0\,\% = 8.0\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line about a hundred kilometres long.
 
 ## fy7-8-L2-10
 **Given:** from the source material ([Fingrid – Suomen sähköjärjestelmä](https://www.fingrid.fi/kantaverkko/kehittaminen/suomen-sahkojarjestelma/), read 16 November 2026) the voltage levels and lengths of the power lines of the transmission grid and the voltage levels of the distribution networks; from the task the active power $P = 200\,\text{MW}$, the power factor $\cos\varphi = 1$, the line voltages $U_{110} = 110\,\text{kV}$ and $U_{400} = 400\,\text{kV}$ and the resistance of one phase conductor $R = 4.0\,\Omega$
@@ -307,7 +307,7 @@ Third: the power was assumed constant and the load even. The real transmitted po
 Raising and lowering the voltage needs transformers, which have losses of their own, and a higher voltage requires better insulation of the line. That is why the voltage is not raised without limit, and a lower voltage is enough for small powers and short distances, as in the distribution networks of the material.
 
 The conclusion still stays the same: a high transmission voltage reduces the current and the losses caused by the resistance. The simplifications affect only the numerical values.
-**Answer:** $13\,\text{MW}$ is the power loss at the line voltage $110\,\text{kV}$ (more precisely $13.2\,\text{MW}$). At the line voltage $400\,\text{kV}$ the power loss is $1.0\,\text{MW}$. The currents are $1050\,\text{A}$ and $289\,\text{A}$. The power losses have two significant figures like the resistance $4.0\,\Omega$, and the currents three like the power $200\,\text{MW}$ and the voltages.
+**Answer:** $13\,\text{MW}$. This is the power loss at the line voltage $110\,\text{kV}$ (more precisely $13.2\,\text{MW}$). At the line voltage $400\,\text{kV}$ the power loss is $1.0\,\text{MW}$. The currents are $1050\,\text{A}$ and $289\,\text{A}$. The power losses have two significant figures like the resistance $4.0\,\Omega$. The currents are given to three figures because they are used in part c).
 **Reasonableness:** The same power losses follow from the currents of part b) with the equation of the task, $P_\text{h} = 3RI^2$:
 
 $P_{\text{h},110} = 3 \cdot 4.0\,\Omega \cdot (1049.7\,\text{A})^2 = 13.22\,\text{MW}$

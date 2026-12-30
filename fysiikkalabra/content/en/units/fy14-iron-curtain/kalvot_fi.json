@@ -1,0 +1,376 @@
+{
+ "title": "Tiede rautaesiripun yli",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 5.1",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Tokamakin** tulos **rautaesiripun** takaa",
+    "Miten plasmaa mitataan **laservalolla**",
+    "Näyttöä vai olosuhteita?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Ketä uskot?",
+   "left": [
+    {
+     "p": "Elokuu 1968, Novosibirsk: neuvostofyysikko kertoo, että hänen laitteensa on kuumentanut plasman noin kymmeneen miljoonaan asteeseen.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi tutkijan pitäisi uskoa kilpailevan maan tulosta?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Lännen tutkijat eivät päässeet laboratorioon: heidän hallituksensa olivat kylmän sodan kilpailijoita."
+  },
+  {
+   "type": "teoria",
+   "id": "curtain",
+   "title": "Tiede muurin yli",
+   "left": [
+    {
+     "p": "**Rautaesirippu** jakoi idän ja lännen. Fuusiotutkimus oli avointa mutta jumissa.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/curtain",
+     "f": false
+    },
+    {
+     "p": "Jos nopea **Bohmin diffuusio** olisi luonnonlaki, fuusioreaktori olisi mahdoton.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Fuusiotutkimus oli ollut avointa Geneven konferenssista 1958 lähtien. Elokuussa 1968 Varsovan liiton joukot miehittivät Tšekkoslovakian."
+  },
+  {
+   "type": "ennusta",
+   "id": "settle",
+   "title": "Miten kysymys ratkaistaan?",
+   "left": [
+    {
+     "p": "Mikä tapa poistaisi epäilyn vakuuttavimmin?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/claim",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Neuvostoryhmä toistaa mittauksensa monta kertaa."
+      },
+      {
+       "text": "Ulkopuolinen ryhmä mittaa eri menetelmällä.",
+       "right": true
+      },
+      {
+       "text": "Maailman johtavat asiantuntijat äänestävät."
+      }
+     ],
+     "row": true
+    },
+    {
+     "p": "**B.** Lähteet C ja D kertovat, mitä tapahtui.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "source-a",
+   "title": "Lähde A: Novosibirsk 1968",
+   "left": [
+    {
+     "p": "**Lev Artsimovitš**: **T-3-tokamakissa** elektronien lämpötila oli noin $1\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "p": "Se piti energiansa yli $10\\,\\text{ms}$.",
+     "f": false
+    },
+    {
+     "p": "Lämpötila **laskettiin** plasman magneettisista ominaisuuksista.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/artsimovich",
+     "f": false,
+     "credit": "Photo: В. Савостьянов, Е. Кассин, CC BY 4.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "Tulos oli moninkertaisesti Bohmin rajaa parempi ja noin kymmenen kertaa parempi kuin millään muulla laitteella."
+  },
+  {
+   "type": "pohdi",
+   "id": "source-b",
+   "title": "Lähde B: miksi epäillä?",
+   "left": [
+    {
+     "p": "**Miten magneettinen menetelmä voisi antaa liian suuren lämpötilan?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/method",
+     "f": false
+    },
+    {
+     "p": "Se mittaa **kokonaisenergian**. Muutama nopea **karkuelektroni** voisi kantaa siitä suuren osan, vaikka useimmat elektronit ovat kylmiä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Jo 1965 Lyman Spitzer Princetonista epäili neuvostoliittolaisia mittauksia. Neuvostoliittolaisten vastaus: plasma oli lämpötasapainossa, mutta heidän menetelmällään sitä ei voinut todistaa."
+  },
+  {
+   "type": "tilanne",
+   "id": "moscow",
+   "title": "Lähteet C ja D: Moskova",
+   "left": [
+    {
+     "p": "Artsimovitš kutsui **Culhamista** brittiryhmän mittaamaan T-3:a **rubiinilaserilla**.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/moscow",
+     "f": false
+    },
+    {
+     "p": "22. heinäkuuta 1969 signaali näkyi: noin $1\\,\\text{keV}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Culhamin viisikko: Peacock, Forrest, Wilcock, Robinson ja teknikko. Arvokasta tietoa hallitseva sai matkustaa vain asianmukaisesti saatettuna; ryhmä tunsi olevansa tarkkailtu. Elokuun alkuun mennessä noin 88 mittausta; Nature-artikkelissa marraskuussa 1969 oli mukana neuvostotutkija V. V. Sannikov."
+  },
+  {
+   "type": "ennusta",
+   "id": "spread",
+   "title": "Kuumemmat elektronit?",
+   "left": [
+    {
+     "p": "Laservalo siroaa liikkuvista elektroneista usealle aallonpituudelle. **Kuumemmat** elektronit: mitä alueelle tapahtuu?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Se levenee.",
+       "right": true
+      },
+      {
+       "text": "Se kapenee."
+      },
+      {
+       "text": "Sama alue, vain kirkkaampi."
+      }
+     ]
+    },
+    {
+     "p": "**A.** Nopeammat elektronit, leveämpi hajonta.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false,
+     "crop": "0 90 1070 360"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "oivalla",
+   "id": "doppler",
+   "title": "Dopplerin ilmiö",
+   "left": [
+    {
+     "p": "**Thomsonin sironnassa** vapaat elektronit sirottavat laservaloa.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/doppler",
+     "f": false
+    },
+    {
+     "p": "Satunnainen liike kaikkiin suuntiin levittää valoa aallonpituuden $694\\,\\text{nm}$ ympärille.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Lyhyempi kohti ilmaisinta liikkuessa, jos elektroni ei samalla liiku lasersäteen suunnassa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "width",
+   "title": "Leveys kertoo lämpötilan",
+   "left": [
+    {
+     "fig": "kalvo/shape",
+     "f": false
+    },
+    {
+     "p": "Mitä kuumemmat elektronit, sitä **leveämpi** spektri. Mittaus on **suora**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "Muutama karkuelektroni lisäisi vain heikon, kaukaisen hännän. Menetelmä ei riipu neuvostoliittolaisten magneettisista mittauksista. Valoa siroaa hyvin vähän, joten tarvittiin tehokas laser."
+  },
+  {
+   "type": "tulkitse",
+   "id": "read",
+   "title": "Lue leveys",
+   "left": [
+    {
+     "p": "**Noin kuinka kuumia T-3:n elektronit olivat?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/widths",
+     "f": false
+    },
+    {
+     "p": "Noin $1\\,\\text{keV}$: $100\\,\\text{nm}$ on kahden leveimmän välissä.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "kelvin",
+   "title": "Kymmenen miljoonaa astetta?",
+   "left": [
+    {
+     "p": "Laske $T$, kun $k_\\text{B}T = 1{,}00\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{E}{k_\\text{B}}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{1{,}00 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}}{1{,}381 \\cdot 10^{-23}\\,\\text{J/K}}",
+     "f": "g2"
+    },
+    {
+     "answer": "$T \\approx 11{,}6 \\cdot 10^{6}\\,\\text{K}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kelvin",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "evidence",
+   "title": "Näyttöä vai olosuhde?",
+   "left": [
+    {
+     "p": "**Kumpi on tieteellistä näyttöä plasmasta?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/evidence",
+     "f": false
+    },
+    {
+     "p": "**A.** Mittaus, jonka muut voivat tarkistaa. **B** on poliittinen olosuhde: se voi selittää epäilyä, mutta ei kerro luonnosta.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "verify",
+   "title": "Riippumaton varmistus",
+   "left": [
+    {
+     "fig": "kalvo/verify",
+     "f": false
+    },
+    {
+     "p": "**Riippumaton varmistus**: eri ryhmä, omat laitteet, eri menetelmä.",
+     "f": "g1"
+    },
+    {
+     "p": "Saman epäsuoran mittauksen toistaminen ei poista sen heikkoutta.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "Yleinen virhekäsitys: tulos hyväksyttiin, koska idän ja lännen suhteet paranivat. Eivät parantuneet; tulos hyväksyttiin, koska mittaus oli riippumaton ja suora."
+  },
+  {
+   "type": "tilanne",
+   "id": "after",
+   "title": "Tokamak-ryntäys",
+   "left": [
+    {
+     "fig": "kalvo/after",
+     "f": false
+    },
+    {
+     "p": "Vuoden 1969 jälkeen laboratoriot eri puolilla maailmaa rakensivat tokamakeja. ITER on tokamak.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Princeton sulki Model C:n joulukuussa 1969; symmetrinen tokamak käynnistyi toukokuussa 1970 ja ylsi kuukausissa T-3:n tasolle."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin kysymykseen",
+   "left": [
+    {
+     "p": "**Miksi tutkijan pitäisi uskoa kilpailevan maan tulosta?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Arvioi **näyttöä**, älä maata.",
+     "f": "g1"
+    },
+    {
+     "p": "Riippumaton ryhmä voi tarkistaa sen eri menetelmällä.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

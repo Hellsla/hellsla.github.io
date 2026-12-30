@@ -105,7 +105,10 @@ new p5((p) => {
     }
     lSl = p.createElement('label').parent(rView); const lsp = p.createSpan('').parent(lSl); sl = p.createSlider(N_MIN, N_MAX, N_MIN, 0.01).parent(lSl);
     lSel = lsp;
-    sl.elt.addEventListener('input', () => { jump(Math.pow(10, Number(sl.value())) / MOON_KM); });
+    sl.elt.addEventListener('input', () => {
+      if (sliderBusy) sl.value(Math.round(Number(sl.value()) * 10) / 10);   // a finger moves about two steps per pixel: a drag lands on tenths, the arrow keys keep the 0,01 step
+      jump(Math.pow(10, Number(sl.value())) / MOON_KM);
+    });
     sl.elt.addEventListener('pointerdown', () => { sliderBusy = true; });
     for (const ev of ['pointerup', 'pointercancel', 'blur']) sl.elt.addEventListener(ev, () => { sliderBusy = false; });
     const ld = p.createElement('label').parent(rPlaces); p.createSpan(__('voyager_paiva')).parent(ld);
@@ -126,6 +129,7 @@ new p5((p) => {
     });
     for (const ev of ['pointerup', 'pointercancel']) cv.addEventListener(ev, () => { dragging = false; cv.style.cursor = 'grab'; });
     cv.addEventListener('wheel', (e) => {
+      if (document.activeElement !== cv) return;   // the page scrolls past; a click or Tab gives the wheel to the picture
       e.preventDefault(); const now = performance.now();
       wheelM = now - wheelT < 250 ? Math.min(200, wheelM * 1.1) : 1; wheelT = now;
       const d = (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * (e.deltaMode === 1 ? 16 : 1);
@@ -142,6 +146,8 @@ new p5((p) => {
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { n: { input: sl.elt, unit: '' }, pvm: { input: inDate.elt, unit: '' }, nopeus: { input: selSp.elt, unit: '' } },
       reset, step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
+      // nearer the Sun than the slider's 10^6 km the slider stands at its end and shows no true n: nothing to record there
+      get: () => { const s = { ...window.simState }; if (s.dKm < Math.pow(10, N_MIN) * (1 - 1e-9)) delete s.n; return s; },
     });
   };
 
@@ -155,13 +161,17 @@ new p5((p) => {
       xc = trip.pos; if (trip.pos >= trip.end) trip.on = false;
     }
     xc = clamp(xc, 0, XMAX);
-    const iso = dateIso(); lastDate = iso;
+    const iso = dateIso();
+    // a date change moves the probe by hundreds of pixels a day: a view that was on the probe follows it
+    if (iso !== lastDate && !trip.on && Math.abs(xc - voyager(lastDate).x) < 1) { xc = voyager(iso).x; vel = 0; }
+    lastDate = iso;
     if (inDate.value() !== iso && /^\d{4}-\d{2}-\d{2}$/.test(inDate.value())) inDate.value(iso);
     const vz = voyager(iso), dKm = xc * MOON_KM, nView = dKm > 1 ? Math.log10(dKm) : 0;
     if (!sliderBusy) sl.value(clamp(nView, N_MIN, N_MAX));
     const tripS = (trip.pos - trip.start) * MOON_KM, tripT = (trip.pos - trip.start) / CPX;
 
-    lSel.html(__('etaisyys_n', { n: tx(Number(sl.value()), 2) }));
+    // nearer the Sun than the slider's 10^6 km the slider stands at its end: the caption says d < 10^6 km, not d = 10^6,00 km
+    lSel.html(dKm < Math.pow(10, N_MIN) * (1 - 1e-9) ? __('etaisyys_alle') : __('etaisyys_n', { n: tx(Number(sl.value()), 2) }));
     let html = __('nakyma', { km: sci(dKm), au: num3(dKm / AU_KM), t: tTex(dKm / C_KMS) });
     if (trip.active) html += __('matka', { s: sci(tripS), t: tTex(tripT), x: group(speed) });
     html += __('voyager_rivi', { pvm: fiDate(iso), km: sci(vz.dKm), au: num3(vz.dAU), v: tx(V_KMS, 3), t: tTex(vz.t) });

@@ -70,7 +70,7 @@ a 0
 &= 932{,}8\,\text{N}
 \end{aligned}
 $$; rajakulma $\alpha_0 = \arctan 0{,}35 = 19{,}29^\circ$
-**Vastaus:** Vene pysyy paikallaan, koska $664{,}5\,\text{N} < 932{,}8\,\text{N}$ (yhtä hyvin $\tan 14^\circ \approx 0{,}25 < 0{,}35$). Itsestään se lähtisi liukumaan, jos luiska olisi vähintään noin $19^\circ$:n kulmassa; kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}35$.
+**Vastaus:** Vene pysyy paikallaan, koska $664{,}5\,\text{N} < 932{,}8\,\text{N}$ (yhtä hyvin $\tan 14^\circ \approx 0{,}25 < 0{,}35$). Itsestään se lähtisi liukumaan, jos luiska olisi vähintään noin $20^\circ$:n kulmassa. Rajakulma on $19{,}3^\circ$, ja se pyöristetään kahteen merkitsevään numeroon ylöspäin, koska $19^\circ$:n kulmassa vene vielä pysyisi paikallaan.
 **Järkevyys:** Rajakulma ei riipu massasta, koska sekä alas vievä komponentti että kitkan yläraja ovat verrannollisia massaan. Märkä, liukas tai jäinen lista voi pienentää lepokitkakerrointa, jolloin vene voi lähteä liikkeelle loivemmallakin luiskalla: venettä ei kannata jättää pelkän kitkan varaan.
 
 ### Yleisiä virheitä
@@ -317,7 +317,7 @@ Ellan lihakset ovat hänen sisäisiä voimiaan, eivätkä ne yksin voi muuttaa k
 **Periaate:** Auton liikkeen muuttavat vain autoon kohdistuvat ulkoiset voimat. Moottori on auton osa, joten sen voimat pyöriin ja koriin ovat sisäisiä voimia, jotka kumoavat toisensa (kolmas laki).
 **Mallivastaus:** Väite on vain osittain oikein. Moottori pyörittää etupyöriä, mutta se ei voi yksin työntää koko autoa, koska se on auton sisällä. Pyörivä rengas pyrkii liukumaan taaksepäin tien pinnan suhteen, ja tien lepokitka vastustaa tätä liukumista osoittamalla eteenpäin.
 
-Tämä tien voima vetäviin pyöriin on ulkoinen voima, joka kiihdyttää autoa. Siksi auto ei pääse liikkeelle peilijäällä, vaikka moottori kävisi täysillä: pyörät vain sutivat, koska kitka ei riitä.
+Tämä tien voima vetäviin pyöriin on ulkoinen voima, joka kiihdyttää autoa. Siksi auto kiihtyy peilijäällä vain hitaasti, vaikka moottori kävisi täysillä: tien renkaisiin kohdistama suurin mahdollinen kitkavoima on pieni, ja jos moottori pyörittää pyöriä liian voimakkaasti, ne sutivat.
 
 ### c)
 **Kysytty:** kiihtyvän auton voimakuvio, kun ilmanvastus ja vierimisvastus otetaan huomioon
@@ -330,8 +330,8 @@ pinta 0
 G 100
 N 100
 F_mu 30 oikea
-F_r 6 vasen @vasen
-F_v 10 vasen
+F_r 6 vasen kitka
+F_v 10 vasen työntö @oikea
 a oikea
 v oikea
 ```

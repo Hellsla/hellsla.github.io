@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 82eecf4a59175fb2
+CONTENT-HASH: 9313b045c23a4bc1
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
+- exercises.json:98 — the answer key of L1-07 is 9.0 kJ, while the solution now gives 9 kJ, to the nearest kilojoule — 9, if the key is shown to the student.
+- solutions.md:130 — carried over: E_o cancels from the share saved, so 240 J does not limit the result — name the 90 % efficiency as the limiting datum.
 
 ## Checked
-- Hash 82eecf4a59175fb2 at the start and the end; delta judged against the current L3-01 task, table, solution and answers.py.
-- Recomputed in one script: halving gives 150, 40, 10 (A) and 20, 100 kJ (B), greatest 150 kJ = answer (unit kJ, tolerance 2 %, unchanged in answers.py and exercises.json); η_A 50 % → 68,75 % ≈ 69 %, η_B 40 % → 65 %; rises 18,75 ≈ 19 and 25 percentage points, as the new Vastaus says; A after the change 550 + 150 + 80 + 20 = 800 kJ.
-- The added condition {'fi': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"', 'en': '"The values of both pumps cover the same running time"', 'fi-easy': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"'} is exactly the one the cross-pump comparison of kilojoules needs (my earlier Polish item, now closed, B fixed).
-- The new justification (gain in kJ per pump) matches the question the task now asks; the Kysytty line in solutions.md was changed to match, so task, solution and answer agree.
-- "Efficiency tells the useful share, not the size of a loss in joules" is right; the contrast "B gains more percentage points, A gains more useful energy because it takes in more energy" is correct physics and a fair distractor-explaining point.
-- The table data and the assumptions (input energy unchanged, the halved loss becomes useful) are unchanged; scope stays at one device's efficiency.
+- Delta judged: the mistake values of 18 tasks, four changed solutions and one reworded task (L3-04, "overall efficiency").
+- Every mistake value recomputed from its task with the error its feedback names; all agree, e.g. 0.60 · 100 / 5 = 12 W, 9.0 · 0.050 : 0.30 = 1.5 W, 15 · 0.25 = 3.75 kW, 192 : 17 = 11.3, 2.7 : 2.8 = 0.964.
+- No mistake value lies inside the tolerance of its answer.
+- L1-07: 36 − 27 = 9 kJ; decimal places decide in a subtraction, so the new reason is right.
+- L1-01: reading at least two significant digits in 400 J and 340 J is stated and fits the house rule.
+- L2-05: "greatest light power" is more exact than "most light".
+- Boiler: 80 : (40.6 · 2.5) = 0.788, that is 79 %.
+- L3-03: 1 − 0.25 : 0.90 = 72.2 %; subtraction of the efficiencies gives 65.
+- No capture was opened. Hash the same at the start and the end.

@@ -19,3 +19,14 @@ date	reviewer	from	to	base	categories
 2026-11-17	science	40c224ba78887336	e0221d0e718eb68b	-	translation-of-passed
 2026-11-17	pedagogy	4b0cc38bf955e1fc	e0221d0e718eb68b	a5182aa75cb9	md-paragraphs,reflow
 2026-11-18	science	454ce7b2aaed25f0	92e1e66d944cf1d4	-	translation-of-passed
+2026-12-12	science	82175993dbe4271b	69c274d57b7f2eb9	-	translation-of-passed
+2026-12-12	pedagogy	92e1e66d944cf1d4	69c274d57b7f2eb9	81a42e5eb2f3	teacher-figure
+2026-12-23	science	c818f91745cedb65	8774958444a1b02c	-	translation-of-passed
+2026-12-23	pedagogy	dd862f8c34869c9e	8774958444a1b02c	33ec4929efc0	teacher-text
+2026-12-23	visual	dd862f8c34869c9e	8774958444a1b02c	33ec4929efc0	teacher-text
+2026-12-23	science	de2345c8dcbb1900	66ca783a9e677574	082f50308293	teacher-figure,teacher-text
+2026-12-23	pedagogy	de2345c8dcbb1900	66ca783a9e677574	082f50308293	teacher-figure,teacher-text
+2026-12-23	visual	de2345c8dcbb1900	66ca783a9e677574	082f50308293	teacher-figure,teacher-text
+2026-12-29	science	c1fa0296d32a0da7	e918c1242af8ddbd	8f57dcbaf6a9	teacher-text
+2026-12-29	pedagogy	c1fa0296d32a0da7	e918c1242af8ddbd	8f57dcbaf6a9	teacher-text
+2026-12-29	visual	c1fa0296d32a0da7	e918c1242af8ddbd	8f57dcbaf6a9	teacher-text

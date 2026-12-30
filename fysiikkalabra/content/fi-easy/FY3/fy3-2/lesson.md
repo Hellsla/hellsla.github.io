@@ -1,13 +1,13 @@
 # Työ ja energia
 
-> **Miksi** painavan repun kantaminen tasaista käytävää pitkin ei fysiikan mielessä ole työtä, vaikka olkapäät väsyvät?
+> **Miksi** painava reppu väsyttää olkapäät, kun kävelet tasaista käytävää pitkin? Onko kantaminen silloin fysiikan mielessä työtä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: opiskelija kävelee koulun tasaista käytävää pitkin. Hänellä on selässä painava reppu. Lattia on vaakasuora. Katkoviivanuoli lattian suuntaisesti näyttää, mihin suuntaan opiskelija kulkee. Taustalla on rivi kaappeja ja ikkunoita." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
 ## Ydinajatus
-Arkikielessä työ tarkoittaa usein ponnistelua. Fysiikassa työllä on täsmällisempi merkitys. Voima tekee työtä, kun kappale siirtyy ja voimalla on siirtymän suuntainen osa eli komponentti.
+Arkikielessä työ tarkoittaa usein ponnistelua. Fysiikassa työllä on täsmällisempi merkitys. Voima tekee työtä, kun kappale siirtyy ja voima vaikuttaa ainakin osittain siirtymän suuntaan.
 
 Kannat reppua vaakasuoraan tasaisella vauhdilla. Reppua kannatteleva voimasi osoittaa ylöspäin, mutta reppu siirtyy vaakasuunnassa. Voima on kohtisuorassa siirtymään nähden. Siksi tämän voiman tekemä mekaaninen työ on nolla. Lihaksesi kuluttavat silti energiaa myös repun kannattelemiseen.
 
@@ -29,18 +29,18 @@ Ei tee. Kirja ei siirry. Silloin ei tehdä mekaanista työtä.
   <foreignObject x="415" y="291.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,s$</div></foreignObject>
 </svg>
 
-Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla. Hän antoi putoavan painon pyörittää siipipyörää vedessä. Paino teki työn. Vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty. Työ kasvatti veden sisäenergiaa. Kokeissa veden lämpeneminen oli verrannollinen painon ja pudotusmatkan tuloon eli kasvoi samassa suhteessa kuin tämä tulo. Tämä tulo on sama kuin voiman ja matkan tulo. Tämä koetulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan myös lämmittämällä. Työ ja lämpö ovat siis kaksi tapaa siirtää energiaa. Molemmat mitataan samalla yksiköllä, joulella.
+Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla. Hän antoi putoavan punnuksen pyörittää siipipyörää vedessä. Punnuksen paino teki työn. Vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty. Työ kasvatti veden sisäenergiaa. Sisäenergia on aineen hiukkasten energiaa. FY2:n luvussa *Energialajit ja energian säilyminen* sitä kutsuttiin lämpöenergiaksi. Siihen palataan luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Kokeissa veden lämpeneminen oli verrannollinen painon ja pudotusmatkan tuloon eli kasvoi samassa suhteessa kuin tämä tulo. Tämä tulo on sama kuin voiman ja matkan tulo. Tämä koetulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan myös lämmittämällä. Työ ja lämpö ovat siis kaksi tapaa siirtää energiaa. Molemmat mitataan samalla yksiköllä, joulella.
 
 ```pysahdy
 Joulen kokeessa vettä ei lämmitetty, mutta se lämpeni. Mistä se johtui?
 ---
-Putoavan painon työ pyöritti siipipyörää. Työ kasvatti veden sisäenergiaa.
+Putoavan punnuksen painon työ pyöritti siipipyörää. Työ kasvatti veden sisäenergiaa.
 ```
 
-<svg data-fig="joule" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva Joulen kokeesta. Putoava paino vetää narua. Naru kulkee väkipyörän yli ja pyörittää siipipyörää. Siipipyörä on vesiastiassa. Painon voima tekee työn pudotusmatkalla h. Siipipyörä lämmittää vettä: työ kasvattaa veden sisäenergiaa." style="max-width:100%;font-size:24px">
+<svg data-fig="joule" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva Joulen kokeesta. Putoava punnus vetää narua. Naru kulkee väkipyörän yli ja pyörittää siipipyörää. Siipipyörä on vesiastiassa. Punnuksen paino tekee työn pudotusmatkalla h. Siipipyörä lämmittää vettä: työ kasvattaa veden sisäenergiaa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-joule.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
   <foreignObject x="152.5" y="15.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{työ} \to \text{sisäenergia}$</div></foreignObject>
-  <foreignObject x="304" y="165.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{paino}$</div></foreignObject>
+  <foreignObject x="291" y="165.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{punnus}$</div></foreignObject>
   <foreignObject x="500" y="185.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
   <foreignObject x="81" y="289.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi lämpenee}$</div></foreignObject>
 </svg>
@@ -54,7 +54,7 @@ Kun vakiovoima on liikkeen suuntainen, voiman tekemä työ on voiman ja matkan t
 ```kaavat
 voiman tekemä työ :: W = F s
 ```
-missä $W$ on työ (J), $F$ voiman suuruus (N) ja $s$ kappaleen kulkema matka (m). Yksi joule on työ, jonka yhden newtonin voima tekee yhden metrin matkalla: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
+missä $W$ on työ (J), $F$ voiman suuruus (N) ja $s$ kappaleen kulkema matka (m). Liikettä vastustavan voiman, kuten kitkan, työ on negatiivinen: $W = -F s$. Yksi joule on työ, jonka yhden newtonin voima tekee yhden metrin matkalla: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
 
 Jos voima muuttuu matkan aikana, työ on $(s,F)$-kuvaajassa pinta-ala. Se on voimakäyrän ja $s$-akselin välissä oleva alue. Vakiovoimalla alue on suorakulmio, jonka ala on $F \cdot s$. Sama laskusääntö toimii siis molemmissa tapauksissa. Monimutkaisen kuvaajan pinta-alan voi laskea jakamalla kuvaaja osiin. Osat ovat suorakulmioita, kolmioita ja puolisuunnikkaita.
 
@@ -122,7 +122,7 @@ missä $G$ on paino (N), $m$ massa (kg), $g = 9{,}81\,\text{m/s}^2$ ja $h$ nosto
   <foreignObject x="372" y="235.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$W = m\,g\,h$</div></foreignObject>
 </svg>
 
-Teho on työ jaettuna työhön kuluneella ajalla. Liike on tasaista ja voima on liikkeen suuntainen. Silloin teho saadaan myös voiman ja nopeuden tulona, koska $s/t = v$:
+Teho on työ jaettuna työhön kuluneella ajalla. Jos liike on tasaista ja voima on liikkeen suuntainen, teho saadaan myös voiman ja nopeuden tulona, koska $s/t = v$:
 ```kaavat
 teho :: P = \frac{W}{t} = F v
 ```
@@ -205,7 +205,7 @@ W &= A_\text{kolmio} \\
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 ```latex
 \begin{aligned}
 W &= A_\text{kolmio} \\
@@ -238,4 +238,4 @@ Työ ei ole sama asia kuin ponnistelu. Väsyminen ei tarkoita, että olisit tehn
 - Liikkeen suuntainen vakiovoima tekee työn $W = F s$. Muuttuvalla voimalla työ on $(s,F)$-kuvaajan pinta-ala.
 - Liikettä vastaan kohtisuora voima ei tee työtä. Siksi vaakasuora kantaminen tasaisella vauhdilla ei ole kantajan voiman tekemää työtä.
 - Työ siirtää energiaa. Työ voi kasvattaa nostetun kappaleen energiaa ($W = m g h$). Se voi venyttää jousta. Kitkassa se voi kasvattaa pintojen sisäenergiaa. Joulen koe osoitti, että työ ja lämpö ovat kaksi tapaa siirtää energiaa.
-- Teho on työ aikayksikössä: $P = W/t = F v$. Yksiköt: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ ja $1\,\text{W} = 1\,\text{J/s}$.
+- Teho on työ aikayksikössä: $P = W/t$. Tasaisessa liikkeessä, kun voima on liikkeen suuntainen, $P = Fv$. Yksiköt: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ ja $1\,\text{W} = 1\,\text{J/s}$.

@@ -17,5 +17,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka": "The rise height of an object thrown upwards is calculated with this equation.",
+    "card:fy2-energia": "Energy changes from one form to another, and its unit is the joule.",
+    "card:fy3-paino": "Potential energy needs the weight $G = mg$.",
+    "math:potenssit": "Kinetic energy depends on $v^2$, and speed is solved with a square root."
+  }
 }

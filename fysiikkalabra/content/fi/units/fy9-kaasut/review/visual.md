@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 25bc9b68d5df2da0
+CONTENT-HASH: c082c50a4c9ad65a
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review (24.12.2026, d92d32ba7 against origin/main): one Sovella answer tolerance (0.03 to 0.02); no displayed text, formula or figure changed; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-- [Minor] s8 b: criteria "calculation" and "units_precision" both show $\theta_0 \approx -273\,{}^\circ\text{C}$ (calculation also gives it without the approximation sign); symbols $p_1, T_1, k, T_0, \theta_0$ are used consistently, no symbol serves two quantities.
+None.
+
 ## Checked
-- Changed criteria of s8 a-c and s9 a (fi): all numbers carry units in LaTeX, \textsf{l}, thin spaces, decimal separator right for the language, formulas well-formed.
-- Wording of the [NEW/CHANGED] criteria matches across the three language versions.
+- Source diff only (kaasut.diff); no capture opened, nothing visible changes.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

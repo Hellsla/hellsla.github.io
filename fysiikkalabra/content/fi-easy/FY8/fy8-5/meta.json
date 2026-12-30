@@ -21,7 +21,7 @@
     },
     {
       "term": "orbitaali",
-      "explain": "Alue ytimen ympärillä, jonka sisällä elektroni havaitaan valitulla todennäköisyydellä."
+      "explain": "Elektronin kvanttitila eli atomin sallittu seisova aalto. Kuvassa se näytetään alueena, jonka sisällä elektroni havaitaan valitulla todennäköisyydellä."
     },
     {
       "term": "todennäköisyystulkinta",
@@ -30,5 +30,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-kaksoisrakokoe": "Yksitellen lähetetyt elektronit tekevät interferenssikuvion.",
+    "card:fy5-seisova-aalto": "Molemmista päistä kiinni olevaan kieleen syntyy vain tietyt seisovat aallot.",
+    "card:fy8-vetyatomin-energia": "Vedyn energiatasot ovat $E_n = -13{,}6\\,\\text{eV}/n^2$.",
+    "card:fy8-emissio": "Siirtymässä syntyy fotoni. Sen energia on kahden energiatason erotus."
+  }
 }

@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 29cdb0b8577df7b1
+CONTENT-HASH: c8952e60a934c3ec
 
 ## Blocking
 
 ## Polish
-- fy8-10-L2-10 task: the rule that a factor under 3 rounds down to the nearest power of ten is used in the feedback but never stated to the student; one short hint in the task would help.
+- content/fi-easy/FY8/fy8-10/exercises/solutions.md:766 — the 35 % appears without its step (carried over) — add: "Ytimessä on vain kymmenesosa vedystä. Siksi kulunut osuus on kymmenkertainen."
 
 ## Checked
-- Diff only: the feedback value for 10^-11 now uses 3,15·10^7 s, matching the solution (earlier Polish fixed).
-- Järkevyys now compares 20 µg with "pienen hiekanjyvän massa", which is a fair, looser comparison than the dust particle.
-- Neither change alters a number the student computes or the answer 2·10^-8 kg.
-- Level 2 stays two steps (E = Pt, m = E/c²) plus a year-to-seconds conversion; no repeat of the He-4 example or L2-04.
-- Finnish correct; units in LaTeX.
+- Delta: one phrase added to L3-05's reasonableness paragraph ("per year" on the radiative mass loss 3.5e18 kg); no captures opened.
+- It agrees with part a) (mass decrease in one year), so the annual figure is no longer read as the billion-year total in the surrounding text.
+- 3.5e18 kg / 2.0e31 kg = 1.8e-13 holds for one year; the sentence reads naturally.

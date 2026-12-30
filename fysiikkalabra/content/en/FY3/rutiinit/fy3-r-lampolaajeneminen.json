@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "nimi": "Linear expansion",
+ "variantit": {
+  "pidentyma": {
+   "tilanne": {
+    "teras": "A steel rail has the length $l_0={{l}}\\,\\text{m}$ at the winter temperature $-{{tk}}\\,{}^\\circ\\text{C}$. Its coefficient of linear expansion is $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. In summer the temperature is ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "alumiini": "An aluminium profile has the length $l_0={{l}}\\,\\text{m}$ at the winter temperature $-{{tk}}\\,{}^\\circ\\text{C}$. Its coefficient of linear expansion is $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. In summer the temperature is ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "kupari": "A copper pipe has the length $l_0={{l}}\\,\\text{m}$ at the winter temperature $-{{tk}}\\,{}^\\circ\\text{C}$. Its coefficient of linear expansion is $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. In summer the temperature is ${{ts}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "How much longer is it in summer than in winter? Give the answer in millimetres.",
+   "ratkaisu": [
+    "**Given and asked.** Asked: $\\Delta l$. Given: the temperature change $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$, the coefficient $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ and the length $l_0={{l}}\\,\\text{m}$.",
+    "**Principle.** The length changes in proportion to the original length and the temperature change.",
+    "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$.",
+    "**Conversions.** The result is changed to millimetres at the end. The temperature change is: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",
+    "**Substitution.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$",
+    "**Answer.** $\\Delta l\\approx {{a}}\\,\\text{mm}$ (two significant figures).",
+    "**Check.** The change is millimetres or centimetres, which is why structures have expansion joints."
+   ]
+  }
+ },
+ "virheet": {
+  "miinus": "The winter temperature is below zero. The change is the final temperature minus the initial one, so the number of degrees below zero is added.",
+  "vain-kesa": "The change is counted from the winter temperature, not from zero."
+ }
+}

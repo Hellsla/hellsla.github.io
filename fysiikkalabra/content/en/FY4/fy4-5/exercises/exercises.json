@@ -17,7 +17,13 @@
       "answer": 15,
       "unit": "N",
       "tolerance": 0.02,
-      "figure": "fy4-5/ruutu"
+      "figure": "fy4-5/ruutu",
+      "mistakes": [
+        {"value": 125, "feedback": "You added the lengths of all the arrows. Forces have direction: forces in opposite directions are subtracted."},
+        {"value": 65, "feedback": "The horizontal forces point in opposite directions. What do you do with them when you find the net force?"},
+        {"value": 40, "feedback": "This is a single force. The net force is the vector sum of all the forces."},
+        {"value": 1.5, "feedback": "You counted in squares. Convert the squares to newtons: the task tells you what one square stands for."}
+      ]
     },
     {
       "id": "fy4-5-L1-03",
@@ -289,7 +295,14 @@
       "unit": "m/s²",
       "tolerance": 0.02,
       "figure": "fy4-5/ruutu-vinot",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 2, "feedback": "You calculated the forces in squares. Convert them to newtons before dividing by the mass."},
+        {"value": 10, "feedback": "This is the net force. The question asks for the acceleration: which law connects the two?"},
+        {"value": 5.6, "feedback": "You added the x and y sums. They are perpendicular, so find the magnitude with the Pythagorean theorem."},
+        {"value": 8.511, "feedback": "You added the magnitudes of the forces. They point in different directions, so first add the x and y components separately."},
+        {"value": 3.2, "feedback": "You used only one direction. The net force has both an x and a y component."}
+      ]
     }
   ],
   "level3": [

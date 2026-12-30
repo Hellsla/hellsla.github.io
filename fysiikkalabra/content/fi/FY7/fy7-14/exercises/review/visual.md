@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2bbaaafd7c5191b8
+CONTENT-HASH: 8322d19395d7dc1b
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy7-14-L2-09 Periaate — "tästä seuraa luvun kaava $d = \lambda : (4n)$" is garbled — "tästä seuraa kaava $d = \lambda : (4n)$".
-- [Minor] same task, "Kerroin 9,96" is plain text beside $3$ in maths — "$9{,}96$".
-- [Minor] Tarkempi lasku is a comma list of three equalities — one chain $d = \dfrac{550\,\text{nm}}{4\cdot1{,}38} = 99{,}6\,\text{nm} = 9{,}96\cdot10^{-8}\,\text{m}$.
+- [Minor] card 14-20 Järkevyys — the line breaks right after an opening bracket before "90,06 : 70,36" — move the ratio to its own sentence.
 
 ## Checked
-- open-exercises-L2-1280-9 and -10 (task 14-18): new choice $10^{2}\,\text{m}$ and its feedback, changed Järkevyys with $99{,}6 : 550 \approx 0{,}18$; render cleanly, no clipping.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-14.html with the solutions open (changed steps only).
+- Cards: 14-14, 14-17, 14-20, 14-23 (approved ilmakiila figure).
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6a3d9aac2c78af03
+CONTENT-HASH: 7e493ab6ae348aeb
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-batch delta review: recomputed 100 W x 3600 s = 360 kJ vs 2000 W x 60 s = 120 kJ (A transforms more), 60 J : 5 s = 12 W, 2 kW x 3 h = 6 kWh; agree with P = E/t and the kWh paragraph.
+- Delta judged: one sentence added to the prompt of the conclusion (inquiry.json:264). The rest of the lesson was not judged again.
+- The question has one right answer: the energies are simulation values calculated from rated powers, not measurements.
+- It agrees with criterion 4 and with the end of the model answer.
+- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
+- Hash the same at the start and at the end.

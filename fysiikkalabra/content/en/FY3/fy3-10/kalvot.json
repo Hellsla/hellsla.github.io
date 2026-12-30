@@ -1,0 +1,501 @@
+{
+ "title": "Ideal gas law",
+ "calc": {
+  "ex_n": "101000*0.0050/(8.31*293.15)",
+  "ex_m": "101000*0.0050/(8.31*293.15)*4.0"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "Amount of substance $n$ and the **mole**",
+    "Equation of state $pV = nRT$",
+    "Pressure as **collisions of particles**"
+   ],
+   "notes": "Why is a helium balloon lighter than an air balloon of the same size? We return to this at the end of the lesson."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which balloon has more particles?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The balloons are the same size, and the pressure and temperature are the same.",
+     "f": false
+    },
+    {
+     "p": "**A** The helium balloon",
+     "f": false
+    },
+    {
+     "p": "**B** The air balloon",
+     "f": false
+    },
+    {
+     "p": "**C** The same number",
+     "f": false
+    },
+    {
+     "p": "**D** You cannot know without counting the particles",
+     "f": false
+    },
+    {
+     "p": "**C.** There is the same number of particles. This can be worked out by weighing."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pair",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies to a partner before the reveal. B is common: the heavier one feels as if it contains more."
+  },
+  {
+   "type": "tilanne",
+   "id": "punnitus",
+   "title": "Weighing the same flask with four gases",
+   "box": "Investigate",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The molar mass $M$ is the mass of one mole. Calculate $m/M$ (invented example values).",
+     "f": false
+    },
+    {
+     "list": [
+      "helium: $0.83\\,\\text{g}$, $4.00\\,\\text{g/mol}$",
+      "nitrogen: $5.78\\,\\text{g}$, $28.0\\,\\text{g/mol}$",
+      "air: $6.02\\,\\text{g}$, $29.0\\,\\text{g/mol}$",
+      "carbon dioxide: $9.10\\,\\text{g}$, $44.0\\,\\text{g/mol}$"
+     ],
+     "f": false
+    },
+    {
+     "p": "$\\dfrac{m}{M}$: ${n:inq-n-He:4}$, ${n:inq-n-N2:4}$, ${n:inq-n-ilma:4}$ and ${n:inq-n-CO2:4}\\,\\text{mol}$"
+    },
+    {
+     "p": "Same $p$, $V$ and $T$: **the same number of moles**, whatever the gas."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weigh",
+     "f": false
+    }
+   ],
+   "notes": "The masses are invented example values with some scatter of weighing (about ±0.02 g). The flask was first weighed pumped empty."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ainemaara",
+   "title": "Amount of substance $n$",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **amount of substance** $n$ tells how many **moles** of particles there are.",
+     "f": false
+    },
+    {
+     "p": "$1\\,\\text{mol}$ is $6.022 \\cdot 10^{23}$ particles."
+    },
+    {
+     "math": "n = \\frac{N}{N_\\text{A}} = \\frac{m}{M}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$N$",
+       "number of particles"
+      ],
+      [
+       "$N_\\text{A}$",
+       "Avogadro constant $6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$"
+      ],
+      [
+       "$m$",
+       "mass"
+      ],
+      [
+       "$M$",
+       "molar mass (g/mol)"
+      ]
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/moles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "vakio",
+   "title": "What number do the example values give?",
+   "box": "Think",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The mean amount of substance was $n = {n:inq-n-ka:4}\\,\\text{mol}$. Calculate the quotient $pV/(nT)$.",
+     "f": false
+    },
+    {
+     "math": "\\frac{pV}{nT} = \\frac{101\\,000\\,\\text{Pa} \\cdot 0.00500\\,\\text{m}^3}{{n:inq-n-ka:4}\\,\\text{mol} \\cdot 293.15\\,\\text{K}}"
+    },
+    {
+     "math": "\\frac{pV}{nT} \\approx {n:inq-R:2}\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}"
+    },
+    {
+     "p": "$n$ was almost the same for all the gases, so this number is also **the same for all of them**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/flask-r",
+     "f": false
+    }
+   ],
+   "notes": "Unit: Pa · m³ = J. Precise measurements give 8.31."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tilanyhtalo",
+   "title": "Equation of state of an ideal gas",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "pV = nRT",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$p$",
+       "absolute pressure (Pa)"
+      ],
+      [
+       "$V$",
+       "volume ($\\text{m}^3$)"
+      ],
+      [
+       "$n$",
+       "amount of substance (mol)"
+      ],
+      [
+       "$T$",
+       "temperature in kelvins (K)"
+      ]
+     ]
+    },
+    {
+     "p": "Molar gas constant $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$"
+    },
+    {
+     "p": "$T$ always in kelvins: add $273.15$ to the value of $\\theta$."
+    },
+    {
+     "p": "It works when the pressure is not very high and the temperature is not very low."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermo",
+     "f": false
+    }
+   ],
+   "notes": "The type of gas does not appear in the equation."
+  },
+  {
+   "type": "tilanne",
+   "id": "malli",
+   "title": "Where does the pressure of a gas come from?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **ideal gas** is a model: the particles are points and interact only when they collide.",
+     "f": false
+    },
+    {
+     "p": "Pressure comes from **collisions with the walls**.",
+     "f": "g1"
+    },
+    {
+     "p": "The temperature in kelvins is proportional to the **mean kinetic energy** of the particles."
+    },
+    {
+     "p": "The model fails at high pressures and low temperatures: the gas begins to condense into a liquid."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-paine",
+   "title": "Which change does not double the pressure?",
+   "box": "Predict",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The other quantities stay the same.",
+     "f": false
+    },
+    {
+     "p": "**A** The number of particles is doubled.",
+     "f": false
+    },
+    {
+     "p": "**B** The temperature in kelvins is doubled.",
+     "f": false
+    },
+    {
+     "p": "**C** The volume is halved.",
+     "f": false
+    },
+    {
+     "p": "**D** The temperature is raised $20\\,{}^\\circ\\text{C} \\rightarrow 40\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**D.** In kelvins $293\\,\\text{K} \\rightarrow 313\\,\\text{K}$: the pressure increases by only about ${n:inq-c2-prosentti:1}\\,\\%$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cyl-base",
+     "f": false
+    }
+   ],
+   "notes": "Have the pairs justify it with particle collisions first and only then with the equation."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "verrannollisuus",
+   "title": "What does the pressure depend on?",
+   "left": [
+    {
+     "math": "p = \\frac{nRT}{V}, \\quad p \\propto \\frac{NT}{V}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "The pressure doubles when $N$ or $T$ doubles or $V$ is halved (the others unchanged)."
+    },
+    {
+     "p": "When **the amount of gas does not change**:"
+    },
+    {
+     "math": "\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/factors",
+     "f": false
+    }
+   ],
+   "notes": "Keeping one quantity constant gives the gas laws of the previous chapter."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksi-muutosta",
+   "title": "$T$ and $V$ double. What about the pressure?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The amount of gas stays the same.",
+     "f": false
+    },
+    {
+     "math": "p_2 = p_1 \\cdot \\frac{V_1}{V_2} \\cdot \\frac{T_2}{T_1}"
+    },
+    {
+     "math": "p_2 = p_1 \\cdot \\frac{1}{2} \\cdot 2 = p_1"
+    },
+    {
+     "p": "**The pressure does not change.** The particles hit harder, but they hit the wall less often."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cyl-pair",
+     "f": false
+    }
+   ],
+   "notes": "First your own answer, then reveal step by step."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Change the number of particles, the temperature and the volume."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "pen": false,
+   "title": "Party balloon",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A party balloon is filled with helium until its volume is $5.0\\,\\text{L}$. The pressure is $101\\,\\text{kPa}$ and the temperature $20\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How many moles of helium are in the balloon?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the mass of the helium? ${M = 4.0\\,\\text{g/mol}}$",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/party",
+     "f": false
+    }
+   ],
+   "notes": "Students try on their own first. Remind them of unit conversions only if someone asks."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: party balloon",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$V = 0.0050\\,\\text{m}^3$, $p = 101\\,000\\,\\text{Pa}$, $T = 293.15\\,\\text{K}$",
+     "f": false
+    },
+    {
+     "h": "a) Helium behaves as an ideal gas: $pV = nRT$"
+    },
+    {
+     "math": "n = \\frac{pV}{RT} = \\frac{101\\,000\\,\\text{Pa} \\cdot 0.0050\\,\\text{m}^3}{8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}} \\cdot 293.15\\,\\text{K}}"
+    },
+    {
+     "math": "n = {n:ex_n:4}\\,\\text{mol}"
+    },
+    {
+     "h": "b) Mass from the amount of substance: $n = m/M$"
+    },
+    {
+     "math": "m = nM = {n:ex_n:4}\\,\\text{mol} \\cdot 4.0\\,\\tfrac{\\text{g}}{\\text{mol}}"
+    },
+    {
+     "answer": "$n \\approx {n:ex_n:2}\\,\\text{mol}$ and $m \\approx {n:ex_m:2}\\,\\text{g}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/party-2",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: at room temperature and normal pressure one mole takes up about 24 L, so 5.0 L is about 0.21 mol. Two significant figures (V and M)."
+  },
+  {
+   "type": "tilanne",
+   "id": "virheet",
+   "title": "Three common mistakes",
+   "box": "Watch out",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Degrees Celsius.** $0\\,{}^\\circ\\text{C}$ would give a pressure of zero, although the gas has a pressure.",
+     "f": "a"
+    },
+    {
+     "p": "**Mixed units.** kPa with $\\text{m}^3$, or Pa with litres: the result is wrong by a factor of a thousand.",
+     "f": "b"
+    },
+    {
+     "p": "**“Less of a heavy gas fits in.”** $n$ depends only on pressure, volume and temperature.",
+     "f": "c"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pair-n",
+     "f": false
+    }
+   ],
+   "notes": "Safest: Pa, m³ and K. kPa and litres together also give joules."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuumailma",
+   "title": "The burner heats the air. What happens inside the envelope?",
+   "box": "Application",
+   "left": [
+    {
+     "p": "The mouth of the balloon is open: the pressure stays close to that of the outside air. The volume of the envelope hardly changes.",
+     "f": false
+    },
+    {
+     "math": "n = \\frac{pV}{RT}"
+    },
+    {
+     "p": "$T$ increases, so $n$ **decreases**: air flows out, and there is less air in the envelope."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/hot-air-balloon-burner.webp",
+     "alt": "The burner of a hot air balloon heats the air inside the envelope.",
+     "f": false
+    }
+   ],
+   "notes": "Ask first which of the quantities p, V, n and T stay the same."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteenveto",
+   "title": "Why is a helium balloon lighter?",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "pV = nRT",
+     "main": true
+    },
+    {
+     "p": "Same $p$, $V$ and $T$: **same amount of substance** $n$."
+    },
+    {
+     "p": "$m = nM$: helium particles are **lighter**, there are not fewer of them."
+    },
+    {
+     "p": "Pressure comes from collisions: $p \\propto NT/V$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/title",
+     "f": false
+    }
+   ],
+   "notes": "To finish: everyone answers the question in the title to a partner before the reveal."
+  }
+ ]
+}

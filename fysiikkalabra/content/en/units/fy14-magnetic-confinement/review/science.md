@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0fb5ed28dd755d9a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 5b39c9be51b00485
 
-1. Blocking: none
-2. Checked: Box 1 (after the direction figure): proton along a field line, F = |q|vB sin(alpha) with alpha = 0 gives zero; formula and alpha defined in the Lorentz section above, which also states 'a charge that moves along the field feels no force'. Box 2 (after the mirror figure): v_parallel shrinks because the magnetic force does no work (stated in the Lorentz section, line 17), so kinetic energy is constant and the growing circling part leaves less for v_parallel; matches the mirror paragraph, correct at this level, one answer. The added blank line before the latex fence is harmless. Fences well formed. Polish: none.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
+
+- r = mv/(2eB) = 5.08 cm; answer 5.08 with "cm" is right and is the unit the prompt asks for.
+- Built page: 5.08, 5.1 cm and 0.0508 m are accepted; 0.0508 without a unit gets its own feedback (metres).

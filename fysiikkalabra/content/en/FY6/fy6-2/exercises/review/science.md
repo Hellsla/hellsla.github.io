@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7bf074f5d538ca25
-SCOPE: delta wording from 017653cf72f2fca8 base 0e8231e
+CONTENT-HASH: 171e70eaaae2e8bb
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md L1-03, L2-07, L3-04 Formula — $s$ still names three different quantities: $\Delta U : U$, the half-range spread and the relative decrease. Fix: use distinct symbols, or name each one in words.
-- solutions.md L3-05 Formula — the earlier note on the circular row $\Delta R = \tfrac{\Delta R}{R} \cdot R$ still applies. It is outside this diff.
+None.
 
 ## Checked
-- Hash at the start and at the end: 7bf074f5d538ca25, unchanged.
-- The diff removes only the labels $\Sigma U = 0$ and $\Sigma I = 0$ in L2-03 (L2-04) and L3-04. My previous polish item is resolved, and nothing else changed.
-- The lamp task now starts from the basic equation $U_\text{battery} = U_\text{m} + U_\text{lamp}$. The Principle states it in words. The chain with $I \approx 0$ is correct.
-- L3-04: the loop and junction rows are stated in words in the Principle. The algebra to $U = U_0 / (1 + R_1/R_2 + R_1/R_\text{m})$ is correct.
-- Recomputed: $5.714\,\text{V}$, $4.76\,\%$ and $0.0486\,\text{V}$. All agree with the solution.
+- Delta review: the diff and the tasks it touches read; hash the same at the start and the end.
+- Changed answers recomputed with my own formulas: L2-03 ratio 3.20, L3-02 sum 0.1522 V, L3-05 difference 2.90 ohm, range limits 11.2 / 29.25 / 209 mV. All agree.
+- 0.15 A lies on a grid line of the figure (0.05 A grid); the battery-voltage explanation is taught in the lesson's text.
+- Mistake values are the results of the errors their feedback names (percent part alone, rounded limits).
+- Answers, tolerances, units and mistake values compared by script in fi, fi-easy and en: identical.
+- answers.py run; answers of tasks outside the diff were printed, not recomputed.

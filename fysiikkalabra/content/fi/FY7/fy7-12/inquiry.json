@@ -36,7 +36,7 @@
         },
         {
           "text": "Se ei taitu, koska $30^\\circ$ on pieni tulokulma.",
-          "feedback": "Säde taittuu aina, kun se tulee vinosti rajapintaan, jonka eri puolilla taitekertoimet eroavat. Vain kohtisuoraan tuleva säde jatkaa suoraan. Taittumislaista taitekulma on noin $19{,}7^\\circ$."
+          "feedback": "Ilmasta lasiin vinosti tuleva säde taittuu aina. Vain kohtisuoraan tuleva säde jatkaa suoraan. Taittumislaista taitekulma on noin $19{,}7^\\circ$."
         }
       ],
       "optional": true
@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "Valo pysyy ytimessä millä tahansa kulmalla, koska kuori heijastaa sen aina takaisin.",
-          "feedback": "Mallin arvot kumoavat tämän: kun kulma on $15^\\circ$, säde osuu ytimen seinään tulokulmassa $\\alpha = 79{,}93^\\circ$, joka on pienempi kuin rajakulma $80{,}57^\\circ$, ja osa valosta taittuu kuoreen. Kokonaisheijastus vaatii, että tulokulma on suurempi kuin rajakulma."
+          "feedback": "Mallissa käy toisin: kun kulma on $15^\\circ$, säde osuu ytimen seinään tulokulmassa $\\alpha = 79{,}93^\\circ$, joka on pienempi kuin rajakulma $80{,}57^\\circ$, ja osa valosta taittuu kuoreen. Kokonaisheijastus vaatii, että tulokulma on suurempi kuin rajakulma."
         },
         {
           "text": "Kun kulma ylittää tietyn rajan, valoa alkaa vuotaa ytimestä kuoreen.",
           "correct": true,
-          "feedback": "Oikein. Kun kulma kasvaa, seinän tulokulma pienenee, ja kun se painuu rajakulman alle, valoa alkaa vuotaa kuoreen. Raja selviää kokeessa 1. Jyrkempi valo osuu seinään loivemmin eli pienemmällä tulokulmalla."
+          "feedback": "Oikein. Kun kulma kasvaa, seinän tulokulma pienenee, ja kun se painuu rajakulman alle, valoa alkaa vuotaa kuoreen. Raja selviää kokeessa 1. Jyrkempi valo osuu myös seinään jyrkemmin eli pienemmällä tulokulmalla."
         },
         {
           "text": "Mitä pienempi kulma on, sitä enemmän valoa vuotaa, koska valo osuu seinään hyvin vinosti.",
-          "feedback": "Mallin arvot kumoavat tämän: akselin suuntainen valo osuu seinään lähes $90^\\circ$:n tulokulmassa, joka on suurempi kuin rajakulma $80{,}57^\\circ$, joten se pysyy ytimessä. Vuoto alkaa vasta, kun kulma on yli $14^\\circ$. Tulokulma mitataan seinän normaalista, ei seinästä."
+          "feedback": "Mallissa käy toisin: akselin suuntainen valo osuu seinään lähes $90^\\circ$:n tulokulmassa, joka on suurempi kuin rajakulma $80{,}57^\\circ$, joten se pysyy ytimessä. Vuoto alkaa vasta, kun kulma on yli $14^\\circ$. Tulokulma mitataan seinän normaalista, ei seinästä."
         }
       ]
     },
@@ -72,6 +72,7 @@
       "id": "ennuste-kuori",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: ilma vai kuori",
       "prompt": "Valo tulee lasiseen ytimeen ($n_1 = 1{,}48$) $30^\\circ$:n kulmassa akseliin nähden. Ytimen ympärillä on joko ilmaa ($n_2 = 1{,}00$) tai kuorilasia ($n_2 = 1{,}46$). Kummassa tapauksessa valo pysyy ytimessä?",
       "justify": true,
@@ -82,20 +83,24 @@
       "choices": [
         {
           "text": "Kun ympärillä on ilmaa.",
+          "figure": "fy7-12/opt-kuori-air",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: säde osuu seinään tulokulmassa $70{,}25^\\circ$. Ilmaa vasten rajakulma on vain $42{,}51^\\circ$, joten valo kokonaisheijastuu. Kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, ja valoa vuotaa. Mitä suurempi taitekertoimien ero, sitä pienempi rajakulma."
+          "feedback": "Mallissa käy juuri näin: säde osuu seinään tulokulmassa $70{,}25^\\circ$. Ilmaa vasten rajakulma on vain $42{,}51^\\circ$, joten valo kokonaisheijastuu. Kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, ja valoa vuotaa. Mitä suurempi taitekertoimien ero, sitä pienempi rajakulma."
         },
         {
           "text": "Kun ympärillä on kuorilasia.",
-          "feedback": "Mallin arvot kumoavat tämän: kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, suurempi kuin säteen tulokulma $70{,}25^\\circ$, joten valoa vuotaa. Ilmaa vasten rajakulma on $42{,}51^\\circ$, ja valo pysyy ytimessä. Kuori ei siis paranna heijastusta, vaan suojaa rajapintaa."
+          "figure": "fy7-12/opt-kuori-clad",
+          "feedback": "Mallissa käy toisin: kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, suurempi kuin säteen tulokulma $70{,}25^\\circ$, joten valoa vuotaa. Ilmaa vasten rajakulma on $42{,}51^\\circ$, ja valo pysyy ytimessä. Kuori ei siis paranna heijastusta, vaan suojaa rajapintaa."
         },
         {
           "text": "Molemmissa, koska valo tulee aina suuremman taitekertoimen aineesta pienemmän.",
+          "figure": "fy7-12/opt-kuori-both",
           "feedback": "Suunta on oikea, mutta se ei riitä: tulokulman on myös oltava suurempi kuin rajakulma. Mallissa tulokulma on $70{,}25^\\circ$. Ilmaa vasten rajakulma on $42{,}51^\\circ$, mutta kuorta $1{,}46$ vasten $80{,}57^\\circ$, joten kuoren tapauksessa valoa vuotaa."
         },
         {
           "text": "Ei kummassakaan, koska $30^\\circ$ on liian jyrkkä kulma kuidulle.",
-          "feedback": "Mallin arvot kumoavat tämän: ilmaa vasten rajakulma on $42{,}51^\\circ$, ja säteen tulokulma seinään $70{,}25^\\circ$ on sitä suurempi, joten valo pysyy ytimessä. Liian jyrkkä kulma on vain kuorilasin tapauksessa, jossa rajakulma on $80{,}57^\\circ$."
+          "figure": "fy7-12/opt-kuori-none",
+          "feedback": "Mallissa käy toisin: ilmaa vasten rajakulma on $42{,}51^\\circ$, ja säteen tulokulma seinään $70{,}25^\\circ$ on sitä suurempi, joten valo pysyy ytimessä. Liian jyrkkä kulma on vain kuorilasin tapauksessa, jossa rajakulma on $80{,}57^\\circ$."
         }
       ]
     },
@@ -294,7 +299,7 @@
         },
         {
           "value": 0.0057428,
-          "feedback": "Sijoitit matkan kilometreinä. Muunna ensin $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
+          "feedback": "Tarkista yksiköt: joko matka jäi kilometreiksi tai aika sekunneiksi. Muunna ensin $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
         }
       ],
       "solution": "**Annettu:** kaapelin pituus $s = 1172\\,\\text{km}$, lasin taitekerroin $n = 1{,}47$, valon nopeus tyhjiössä $c = 3{,}00 \\cdot 10^8\\,\\text{m/s}$\n\n**Kysytty:** valopulssin kulkuaika $t$ millisekunteina\n\n**Periaate:** Lasissa valo etenee tasaisella nopeudella $v = c : n$, joka on pienempi kuin valon nopeus tyhjiössä. Pulssi kulkee akselin suuntaisesti, joten sen matka on kaapelin pituus, ja kulkuaika on matka jaettuna nopeudella.\n\n**Kaava:** $v = \\dfrac{c}{n}$ ja $t = \\dfrac{s}{v}$, josta $t = \\dfrac{n s}{c}$\n\n**Muunnokset:** $s = 1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m} = 1{,}172 \\cdot 10^6\\,\\text{m}$. Lopuksi $1\\,\\text{s} = 1000\\,\\text{ms}$.\n\n**Sijoitus:** $t = \\dfrac{1{,}47 \\cdot 1{,}172 \\cdot 10^6\\,\\text{m}}{3{,}00 \\cdot 10^8\\,\\text{m/s}} = 5{,}743 \\cdot 10^{-3}\\,\\text{s} = 5{,}743\\,\\text{ms}$\n\n**Vastaus:** $5{,}74\\,\\text{ms}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}47$ ja valon nopeus.\n\n**Järkevyys:** Valo kulkee lasissa nopeudella noin $2 \\cdot 10^8\\,\\text{m/s}$ eli $200\\,\\text{km}$ millisekunnissa, joten $1172\\,\\text{km}$:n matkaan kuluu noin $6\\,\\text{ms}$. Tyhjiössä aika olisi $3{,}91\\,\\text{ms}$, ja lasissa se on $1{,}47$-kertainen."

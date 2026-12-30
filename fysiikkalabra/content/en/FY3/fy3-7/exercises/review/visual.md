@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3b01f951d4bbbae1
+CONTENT-HASH: ae0aa8a3ca67000e
 
 ## Blocking
 - none
@@ -8,10 +8,10 @@ CONTENT-HASH: 3b01f951d4bbbae1
 - none
 
 ## Checked
-- Delta: only the fy3-7-L1-10 reasonableness block in solutions.md. Captures current (stamp.txt matches the hash).
-- Opened fy3-7-open-exercises-1280-10 at 1280 px, answers and solution open: the chain now shows c and m separately, cm = 8.4 kJ/K, and the closing sentence reads fluently. Renders as KaTeX, units upright with thin space, no clipping or overflow; the surrounding layout survived. No figure involved.
-- No 390 px open-solution capture exists; 360 px layout is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L1-10 assumptions and calculation paragraphs.
+- Exercise figures at 390 px: L1-05, L2-09 heating curves, L1-06 options.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

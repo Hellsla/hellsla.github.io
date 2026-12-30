@@ -1,11 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9758ee06b9a1a5ef
+CONTENT-HASH: c96aaa6921771998
+
 ## Blocking
-- Ei.
+
 ## Polish
-- Ei huomautettavaa. Zoomin tiloissa 10^-10, 10^4, 10^9,6 ja 10^21,2 m sekä automaattisen zoomauksen aikana kohteet, nimet ja arvot erottuvat myös 360 ja 390 px:llä.
+- inquiry.json:97 — "Neljä suuruusluokkaa on vasta Neptunuksen radan ja lähimmän tähden etäisyyden luokkaa" is garbled — "Neljä suuruusluokkaa on vasta ero Neptunuksen radan koon ja lähimmän tähden etäisyyden välillä, ja Linnunrata on vielä paljon suurempi."
+- inquiry.json:58 — "suuruusluokkaa suurempi" is used before the theory explains it — add "Yksi suuruusluokka tarkoittaa kymmenkertaista kokoa." (fi-easy already does).
+- inquiry.json:506 — "se on eksponenttien erotus ylhäällä" is unclear — "ja sen eksponentti on eksponenttien erotus: $10^{8-3} = 10^{5}$."
+- inquiry.json:18 — the hook gives the proton's size, so prediction 1 can be calculated instead of predicted — use another smallest size in the hook.
+- inquiry.json:544 — the prompt does not ask about "ero 5" or rounded sizes (line 546) — word the criteria to what is asked.
+
 ## Checked
-- Muutos on vain simulaation piirtokoodi (työjono 91): ohjaimet, tekstit, nimet, luvut ja malli ennallaan, joten oppimispolku (Pohdinta, Ennusta, Tutki, Teoria, Esimerkit, Tehtävät, Testaa ja arvioi), ennusteet, kokeet, palautteet ja harjoitukset ovat edellisen PASSin kaltaiset.
-- Simulaation kuvat ovat tunnistettavia (ihminen, sinivalas, vuori, Linnunrata): värillä on merkitys (väriryhmät kokoakselilla) eikä väri ole ainoa tieto, sillä jokaisella kohteella on nimi ja arvo. Kuva ei ole sotkuinen eikä paljasta ennusteiden vastauksia ennen kokeilua.
-- Teksti on laatikoiden takana, ohjeet eivät vie tilaa; 1280 px:n asettelu on leveä ja selkeä.
-- Sisällön tarkistus: tavoitteet (tiedonhankinta, aineen rakenne ja mittasuhteet) katetaan; esimerkki on vaiheistettu seitsemään vaiheeseen.
+- Full read; both slot goals and the opening question are answered in one lesson's workload (extras optional).
+- Predictions precede evidence and the recorded n values can refute them; option feedback, including the new 'this is what happens in the model' wording, repairs or names evidence.
+- Sim change: the object named in the readout now keeps its canvas label; 390 px captures legible, readout repeats the small labels.
+- Theory figures sit by their paragraphs and are legible in the captures opened.
+- Worked example is staged and followable.
+- Checks use misconception-based distractors, numeric solutions are complete, exit ticket tests the core idea.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 95fdb7a6565fcd50
+CONTENT-HASH: b7bb8f56a79b48eb
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] fy4-10 14-10 Kaava: "Liike-energian pieneneminen" starts with a capital after a semicolon, and "joten ... joten" repeats; wording only.
+- [Minor] 15-22 (L3-04) Mallivastaus (unchanged sentence) — "jolloin sen todellinen nopeus oli ollut tulosta suurempi" has the wrong tense — "jolloin sen todellinen nopeus on ollut tulosta suurempi".
 
 ## Checked
-- Delta (L2-02, 14-10): fy4-10-open-exercises-L2-1280-2.png (Kaava now ends "joten ΔE on sama kuin ½m1v1² - ½(m1+m2)v'²", Periaate, Sijoitus start) and fy4-10-open-exercises-L2-1280-3.png (aligned ΔE rows, Vastaus 720 J, Järkevyys, next task 14-11).
-- The long inline formula is no longer one run-on chain: the symbol ΔE leads, the expression follows on the wrapped line; nothing clipped, primes and fractions render cleanly. 1280 px; packet layout checks passed at 360-1280. Hash unchanged.
+- Delta: own 390 px captures from preview/ of 15-19 (L3-01), 15-21 (L3-03), 15-22 (L3-04), 15-23 (L3-05), solutions open; 15-22 partly also at 1280 px.
+- $20{,}18\,\text{cm}$, $1{,}958\,\text{m/s}^2$, the reworded Periaate passages and "Mallivastaus" heading render; no .katex-error, no overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

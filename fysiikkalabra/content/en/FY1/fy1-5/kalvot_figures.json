@@ -1,0 +1,22 @@
+{
+ "Aurinko ja Voyager 2 kaukana siitä. Ei mittakaavassa.": "The Sun and Voyager 2 far from it. Not to scale.",
+ "Aurinko": "Sun",
+ "Voyager 2": "Voyager 2",
+ "ei mittakaavassa": "not to scale",
+ "Sama kärry viitenä peräkkäisenä hetkenä 0–4 s. Välit ovat yhtä pitkät: yhtä pitkissä ajoissa yhtä pitkät matkat.": "The same trolley at five successive instants, 0–4 s. The gaps are equal: equal distances in equal times.",
+ "Kärry kulkee 6 m kolmessa sekunnissa; 9 sekunnin matka on kysymys.": "A trolley covers 6 m in three seconds; the distance covered in 9 seconds is the question.",
+ "Paikka ajan funktiona: positiiviseen suuntaan suora nousee, vastakkaiseen suuntaan se laskee.": "Position as a function of time: moving in the positive direction the line rises, in the opposite direction it falls.",
+ "Kävelijän paikka ajan funktiona: suora laskee pisteestä (0 s; 12 m) pisteeseen (4 s; 4 m).": "A walker's position as a function of time: the line falls from (0 s; 12 m) to (4 s; 4 m).",
+ "Kärry alussa paikassa 6 m, nopeus 2 m/s: hetkellä 2 s paikka on 10 m ja hetkellä 4 s paikka 14 m.": "A trolley starts at position 6 m with speed 2 m/s: at 2 s the position is 10 m and at 4 s it is 14 m.",
+ "(t, s)-kuvaaja: kaksi tasaista liikettä nopeudella 3 m/s. Toinen lähtee paikasta 0 ja toinen paikasta 5 m; suorat ovat yhdensuuntaiset.": "A (t, s) graph: two uniform motions at 3 m/s. One starts at position 0 and the other at 5 m; the lines are parallel.",
+ "Muunnos: kilometriä tunnissa metreiksi sekunnissa jakamalla 3,6:lla.": "Conversion: kilometres per hour to metres per second by dividing by 3.6.",
+ "km/h": "km/h",
+ "Auto ajaa nopeudella 90 km/h: kuinka pitkän matkan se kulkee sekunnissa?": "A car drives at 90 km/h: how far does it travel in a second?",
+ "Aurinko, Maan rata ja Voyager 2 kaukana Auringosta. Etäisyydet eivät ole mittakaavassa.": "The Sun, the orbit of the Earth and Voyager 2 far from the Sun. Distances are not to scale.",
+ "Maan rata": "Earth's orbit",
+ "AU": "AU",
+ "Voyager 2:n etäisyys Auringosta ja Maasta. Tässä Maa on Auringon takana luotaimesta katsoen, joten etäisyys Maasta on suurempi. Ei mittakaavassa.": "The distance of Voyager 2 from the Sun and from the Earth. Here the Earth is behind the Sun as seen from the probe, so the distance from the Earth is larger. Not to scale.",
+ "luotain": "probe",
+ "Auringosta": "from the Sun",
+ "Maasta": "from the Earth"
+}

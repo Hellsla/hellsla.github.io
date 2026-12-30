@@ -196,5 +196,21 @@ if (SITE / "fy9-voimat.html").is_file():
 else:
     print("skip  the built pages are not there (python scripts/build.py first)")
 
+# ---- part 6: the material marks of the side file (work queue 73.2, scripts/aineisto.py) ---------------------------------------------
+import aineisto as A
+bk = {"fy9-liike#p-1": task(1, figure="fy3-4/x"), "fy9-liike#p-2": task(2), "fy9-liike#p-3": task(3)}
+ex = [("fy3-4/level1", {"id": "fy3-4-L1-01"})]
+pr = lambda side, b=bk, e=ex: A.problems(side, b, e)
+expect("aineisto: the grandfathered and the marked tasks pass", pr({"_vanhat": ["fy9-liike#p-2"], "fy9-liike#p-1": ["figure"], "fy9-liike#p-3": []}) == [])
+expect("aineisto: a new task with no mark fails", any("p-3" in m and "needs its mark" in m for m in pr({"_vanhat": ["fy9-liike#p-2"], "fy9-liike#p-1": ["graph"]})))
+expect("aineisto: a missing file fails while a bank exists, not without one", pr(None) != [] and A.problems(None, {}, ex) == [])
+expect("aineisto: an unknown type, a duplicate and a non-list fail", len(pr({"_vanhat": list(bk), "fy9-liike#p-1": ["video"], "fy3-4-L1-01": ["table", "table"], "fy9-liike#p-2": "table"})) == 3)
+expect("aineisto: a stale key and a stale _vanhat entry fail", len(pr({"_vanhat": list(bk) + ["fy9-liike#p-9"], "fy3-9-L1-01": ["table"]})) == 2)
+expect("aineisto: a task with a figure must mark figure or graph", any("figure" in m for m in pr({"_vanhat": list(bk), "fy9-liike#p-1": ["table"]})))
+expect("aineisto: an exercise's mark is accepted", pr({"_vanhat": list(bk), "fy3-4-L1-01": ["table", "text"]}) == [])
+expect("aineisto: `material` inside exercises.json or a bank task fails", len(pr({"_vanhat": list(bk)}, e=[("w", {"id": "e", "material": ["table"]})])) == 1 and len(pr({"_vanhat": list(bk)}, b={**bk, "fy9-liike#p-2": task(2, material=["table"])})) == 1)
+expect("aineisto: the real repository passes", A.check(REAL_ROOT) == [], A.check(REAL_ROOT)[:3])
+expect("aineisto: luvut reads the file as the marks of its exercises", __import__("luvut").materials_of({"id": "e1"}, {"e1": ["text", "figure"]}) == {"text", "graph"})
+
 print("\n" + ("FAILED: " + ", ".join(failures) if failures else "all passed"))
 sys.exit(1 if failures else 0)

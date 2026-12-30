@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f7c887067ef7229c
-SCOPE: delta added-exercise from 5c5e2726a63ff9d8 base 7c23a78e2fbb
+CONTENT-HASH: d4abf389a5972f59
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-9/exercises/solutions.md (L2-10 Järkevyys) and the last reason's feedback — "voima on vain $620\,\text{N}$" is the net force, less than the weight $687\,\text{N}$. The floor pushes with about $1{,}3\,\text{kN}$. Write "kokonaisvoima" there so it cannot be read as the floor's force.
 
 ## Checked
-- Round 1 blocker fixed: the $10^{3}$ option now stands for $\Delta t$ read as $0{,}5\,\text{s}$, which gives $620\,\text{N}$ (mantissa $6{,}2$, decade 3, unambiguous). answers.py asserts it.
-- Recomputed: $v = \sqrt{2gh} = 4{,}43\,\text{m/s}$, $p = 310\,\text{kg·m/s}$ and $F = 6{,}20\cdot10^{3}\,\text{N}$, so $10^{4}\,\text{N}$. The extremes $4{,}62\ldots8{,}49\cdot10^{3}\,\text{N}$ stay in the same decade.
-- The other options: $5\,\text{s}$ gives $62\,\text{N}$ ($10^{2}$) and $5\,\text{ms}$ gives $6{,}2\cdot10^{4}\,\text{N}$ ($10^{5}$). Exactly one option is correct.
-- Reasons: exactly one is correct. The numbers $a = 88{,}6\,\text{m/s}^2$ and $F/mg \approx 9$ are right, as is the unit argument against $mv$ as a force.
-- The task asks for the net force, so $F = \Delta p/\Delta t$ applies. The solution states its assumptions.
-- answers.py runs, and its asserts hold.
-- Hash f7c887067ef7229c at start and end.
+- Mode: delta. Judged: L3-05 whole (task, table, key, solution, answers.py line). The other tasks stand on the earlier PASS.
+- Times from the table: fall 0.500 s, contact 0.520 − 0.500 = 0.020 s, rise 0.920 − 0.520 = 0.400 s. A 20 ms contact is realistic for a basketball.
+- a) v₁ = −4.905 m/s, v₂ = +3.924 m/s.
+- b) Δp = 5.297 kg·m/s, mg = 5.886 N, N = 5.886 + 264.9 = 270.76 N. The key, answers.py and the solution agree; the answer 2.7·10² N is 0.3 % off, inside 2 %. The floor's force is taken from the net force N − mg, so the weight is counted once.
+- c) 5.886 + 147.2 = 153.0 N, answer 1.5·10² N.
+- Check step: weight is 2.2 % of the floor's force; heights 1.23 m and 0.78 m. Right.
+- No old value (447 N, 251 N, 0.012 s) is left in L3-05. The 0.012 s elsewhere belongs to the kick graph task.
+- Captures not opened (text change). Hash the same at the start and the end.

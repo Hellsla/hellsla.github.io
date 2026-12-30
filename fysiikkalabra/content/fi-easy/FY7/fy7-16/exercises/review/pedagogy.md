@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 328f42eda8a13503
+CONTENT-HASH: 8029bfa3331dbba3
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta: Kaava step now in order basic law, derived formula, simplification, then substitution, as aligned lines; the order teaches the derivation.
-- Each Kaava derivation read for algebra (sign, inequality, interpolation, ratios): consistent with the Sijoitus step.
-- Long derivations are split over lines, so they stay readable at 360 px.
-- Split paragraphs in Mallivastaus and Kuvaajan lukeminen (fy7-13) read better; content unchanged.
+- Delta: L2-09 case ending added ($6\,\text{mm}$:n päässä); correct after number and unit.
+- No numbers, tasks or answers changed.
+- Language checked: fi-easy. Hash unchanged at start and end.

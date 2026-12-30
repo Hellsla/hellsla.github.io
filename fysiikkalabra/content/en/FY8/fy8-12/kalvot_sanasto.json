@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["ionisation"], ["penetrating-power"], ["half-value-thickness"]],
+    "miksi": [["alpha-radiation"]],
+    "valo": [["ionisation"], ["photon"]],
+    "maaritelma": [["ionising-radiation"], ["ion-pair", "left2"]],
+    "ennuste": [["gm-tube"]],
+    "sim": [],
+    "lapaisy": [["ionisation"], ["penetrating-power"], ["range-of-force", "left4"]],
+    "sisalla": [["alpha-radiation", "t"]],
+    "ennuste2": [["half-value-thickness"], ["gamma-radiation"]],
+    "vaimeneminen": [["half-value-thickness"], ["intensity", "left3"]],
+    "aineet": [["density", "left2"], ["atomic-number", "left2"]],
+    "esim": [["half-value-thickness"], ["intensity"], ["gamma-radiation"]],
+    "ratk": [["half-value-thickness", "left1"], ["intensity", "left4"]],
+    "gm": [["gm-tube"], ["radiation"]],
+    "steril": [["gamma-radiation"], ["ionisation", "left2"], ["radioactive"], ["neutron", "left4"]],
+    "lopuksi": [["ionisation", "left2"], ["range-of-force", "left4"]]
+  }
+}

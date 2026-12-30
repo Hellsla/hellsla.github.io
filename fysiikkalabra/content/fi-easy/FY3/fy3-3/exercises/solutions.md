@@ -21,16 +21,9 @@
 **Järkevyys:** Veden kiehumispiste normaalipaineessa on $373\,\text{K}$ eli $100\,{}^\circ\text{C}$. Lämpötila $350\,\text{K}$ on $23\,\text{K}$ sen alapuolella. Arvio on siis $100 - 23 = 77\,{}^\circ\text{C}$. Tulos on myös yli nollan, koska $350\,\text{K} > 273\,\text{K}$. Lasketaan vielä takaisin: $76{,}85 + 273{,}15 = 350$.
 
 ## fy3-3-L1-03
-**Annettu:** $T = 77{,}4\,\text{K}$
-**Kysytty:** lämpötila celsiusasteina, $\theta$
-**Periaate:** Celsius- ja kelvinasteikon välit ovat yhtä suuret. Nollakohtien ero on $273{,}15$. Siksi $\theta$ saadaan vähentämällä kelvinlukemasta $273{,}15$. Kaava pätee myös silloin, kun tulos on negatiivinen.
-**Kaava:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273{,}15
-\end{aligned}$$
-**Muunnokset:** Kelvinlämpötila muutetaan celsiusasteiksi tämän kaavan avulla. Muita yksikkömuunnoksia ei tarvita.
-**Sijoitus:** $\theta = (77{,}4 - 273{,}15)\,{}^\circ\text{C} = -195{,}75\,{}^\circ\text{C}$
-**Vastaus:** $-196\,{}^\circ\text{C}$. Vastauksessa on kolme merkitsevää numeroa, kuten arvossa $77{,}4\,\text{K}$. Tarkka vakio $273{,}15$ ei rajoita tarkkuutta. Desimaalin tarkkuudella tulos olisi $-195{,}8\,{}^\circ\text{C}$.
-**Järkevyys:** Typpi on ilman pääainesosa. Se muuttuu nesteeksi vasta hyvin kylmässä. Tulos on selvästi alle veden jäätymispisteen $0\,{}^\circ\text{C}$. Se on kuitenkin yli absoluuttisen nollapisteen $-273{,}15\,{}^\circ\text{C}$. Lasketaan vielä takaisin: $$\begin{aligned} &-195{,}75 + 273{,}15 \\ &= 77{,}4\,\text{K} \end{aligned}$$. Arvio: $77 - 273 \approx -196$.
+**Kysytty:** miten kaasun hiukkasten keskimääräinen liike-energia muuttuu, kun lämpötila nousee $300\,\text{K}$:stä $600\,\text{K}$:iin.
+**Periaate:** Harvan kaasun hiukkasten keskimääräinen liike-energia on suoraan verrannollinen kelvinlämpötilaan.
+**Mallivastaus:** Keskimääräinen liike-energia kaksinkertaistuu, koska kelvinlämpötila kaksinkertaistuu: $\dfrac{600\,\text{K}}{300\,\text{K}} = 2$. Hiukkasten määrä tai paine ei vaikuta päätelmään. Hiukkasten nopeus ei kaksinkertaistu. Verrannollisuus koskee liike-energiaa.
 
 ## fy3-3-L1-04
 **Annettu:** $\theta_1 = 20\,{}^\circ\text{C}$, $\theta_2 = 45\,{}^\circ\text{C}$
@@ -47,16 +40,14 @@
 **Järkevyys:** Tarkistetaan kelvineinä: $T_1 = 293{,}15\,\text{K}$ ja $T_2 = 318{,}15\,\text{K}$. Ero on $318{,}15 - 293{,}15 = 25\,\text{K}$. Etumerkki on positiivinen, koska vesi lämpenee.
 
 ## fy3-3-L1-05
-**Annettu:** $T = 2{,}7\,\text{K}$
-**Kysytty:** lämpötila celsiusasteina, $\theta$
-**Periaate:** Celsius- ja kelvinasteikon välit ovat yhtä suuret. Nollakohtien ero on $273{,}15$. Siksi $\theta$ saadaan vähentämällä kelvinlukemasta $273{,}15$. Kelvinlukema on pieni, joten tulos on negatiivinen.
-**Kaava:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273{,}15
-\end{aligned}$$
-**Muunnokset:** Kelvinlämpötila muutetaan celsiusasteiksi tämän kaavan avulla. Muita yksikkömuunnoksia ei tarvita.
-**Sijoitus:** $\theta = (2{,}7 - 273{,}15)\,{}^\circ\text{C} = -270{,}45\,{}^\circ\text{C}$
-**Vastaus:** $-270\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, kuten arvossa $2{,}7\,\text{K}$. Tarkka vakio $273{,}15$ ei rajoita tarkkuutta. Desimaalin tarkkuudella tulos olisi $-270{,}5\,{}^\circ\text{C}$.
-**Järkevyys:** Lämpötila on vain $2{,}7\,\text{K}$ absoluuttisen nollapisteen yläpuolella. Siksi sen täytyy olla vain vähän yli $-273{,}15\,{}^\circ\text{C}$: $-273{,}15 + 2{,}7 = -270{,}45$. Tulos ei ole alle absoluuttisen nollapisteen. Niin ei saakaan olla.
+**Annettu:** $\theta_1 = 27\,{}^\circ\text{C}$, $\theta_2 = 327\,{}^\circ\text{C}$
+**Kysytty:** kuinka moninkertaiseksi hiukkasten keskimääräinen liike-energia kasvaa, $E_2/E_1$
+**Periaate:** Harvan kaasun hiukkasten keskimääräinen liike-energia on suoraan verrannollinen kelvinlämpötilaan. Siksi suhde lasketaan kelvineinä, ei celsiusasteina.
+**Kaava:** $$\dfrac{E_2}{E_1} = \dfrac{T_2}{T_1}$$
+**Muunnokset:** $T_1 = (27 + 273{,}15)\,\text{K} = 300{,}15\,\text{K}$ ja $T_2 = (327 + 273{,}15)\,\text{K} = 600{,}15\,\text{K}$
+**Sijoitus:** $\dfrac{E_2}{E_1} = \dfrac{600{,}15\,\text{K}}{300{,}15\,\text{K}} \approx 2{,}00$
+**Vastaus:** $2{,}00$. Liike-energia kasvaa siis kaksinkertaiseksi. Vastauksessa on kolme merkitsevää numeroa, koska kelvinlämpötilat $300\,\text{K}$ ja $600\,\text{K}$ tunnetaan kelvinin tarkkuudella.
+**Järkevyys:** Kelvinlämpötila noin kaksinkertaistuu ($300\,\text{K} \to 600\,\text{K}$). Celsiuslukujen suhde on $327/27 \approx 12$. Se antaisi väärän tuloksen, koska celsiusasteikon nolla ei ole absoluuttinen nollapiste.
 
 ## fy3-3-L1-06
 **Kysytty:** onko tiiviissä sylinterissä oleva kaasu suljettu vai avoin systeemi.
@@ -102,7 +93,7 @@ p &= p_1 + k\theta \quad (\theta_1 = 0\,{}^\circ\text{C}) \\
 **Muunnokset:** Muunnoksia ei tarvita. Paineet ovat samassa yksikössä. Lämpötilaero $\theta_2 - \theta_1$ on sama celsiusasteina ja kelvineinä. Kulmakertoimen yksikkö on $\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 **Sijoitus:** $k = \dfrac{(123 - 90{,}0)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, ja $p = 90{,}0\,\text{kPa} + 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot 35\,{}^\circ\text{C} = 101{,}55\,\text{kPa}$
 **Vastaus:** $102\,\text{kPa}$. Paine-ero $\Delta p = 123 - 90{,}0 = 33\,\text{kPa}$ on kaksinumeroinen. Siksi $k = 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $k\theta \approx 12\,\text{kPa}$. Summa $90{,}0 + 12 = 102\,\text{kPa}$ pyöristetään kokonaisiin kilopascaleihin.
-**Järkevyys:** Lämpötila $35\,{}^\circ\text{C}$ on $35\,\%$ matkasta $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:een. Siksi paineen pitää olla $35\,\%$ matkasta välillä $90{,}0\ldots123\,\text{kPa}$: $$\begin{aligned} &90{,}0 + 0{,}35 \cdot 33 \\ &= 101{,}55\,\text{kPa} \end{aligned}$$. Tulos on pisteiden paineiden välissä. Se on myös alle välin keskiarvon $106{,}5\,\text{kPa}$.
+**Järkevyys:** Lämpötila $35\,{}^\circ\text{C}$ on $35\,\%$ matkasta $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen. Siksi paineen pitää olla $35\,\%$ matkasta välillä $90{,}0\ldots123\,\text{kPa}$: $$\begin{aligned} &90{,}0 + 0{,}35 \cdot 33 \\ &= 101{,}55\,\text{kPa} \end{aligned}$$. Tulos on pisteiden paineiden välissä. Se on myös alle välin keskiarvon $106{,}5\,\text{kPa}$.
 
 ## fy3-3-L2-03
 **Annettu:** kuvaajasta luettuna pisteet $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$. Paine riippuu lämpötilasta lineaarisesti, myös mittausalueen ulkopuolella.
@@ -112,7 +103,7 @@ p &= p_1 + k\theta \quad (\theta_1 = 0\,{}^\circ\text{C}) \\
 **Kaava:** $k = \dfrac{p_2 - p_1}{\theta_2 - \theta_1}$ ja $p = p_1 + k(\theta - \theta_1)$
 **Muunnokset:** Muunnoksia ei tarvita. Paineet ovat kilopascaleina. Lämpötilaerot ovat samat celsiusasteina ja kelvineinä.
 **Sijoitus:** $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, ja $$\begin{aligned} p &= 75\,\text{kPa} \\ &+ 0{,}275\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-100 - 0)\,{}^\circ\text{C} \\ &= 75\,\text{kPa} - 27{,}5\,\text{kPa} \\ &= 47{,}5\,\text{kPa} \end{aligned}$$
-**Vastaus:** $p \approx 48\,\text{kPa}$. Vastaus annetaan kahdella merkitsevällä numerolla. Kuvaajasta luettu paine-ero $27{,}5\,\text{kPa}$ on kolmen numeron arvo, mutta lukutarkkuus on vain noin $1\,\text{kPa}$.
+**Vastaus:** $p \approx 48\,\text{kPa}$. Vastaus annetaan kahdella merkitsevällä numerolla. Kuvaajasta luettu paine-ero $27{,}5\,\text{kPa}$ on kolmen numeron arvo, mutta lukutarkkuus on vain noin $2\,\text{kPa}$.
 **Järkevyys:** Lämpötila on mittausalueen alapuolella. Siksi paineen pitää olla pienempi kuin pienin mitattu paine $75\,\text{kPa}$. Paineen pitää kuitenkin olla selvästi yli nollan. Tehdään vielä riippumaton tarkistus. Jos paine on verrannollinen kelvinlämpötilaan, $p \approx 75\,\text{kPa} \cdot \dfrac{173{,}15\,\text{K}}{273{,}15\,\text{K}} = 47{,}5\,\text{kPa}$. Tulos on sama.
 
 ## fy3-3-L2-04
@@ -150,7 +141,7 @@ $$\begin{aligned}
 \Delta\theta_4 &= 54{,}4 - 48{,}6 = 5{,}8\,\text{K} \\
 \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10{,}1\,\text{K}}{5{,}8\,\text{K}} = 1{,}741
 \end{aligned}$$
-**Vastaus:** $1{,}7$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ tunnin alun lämpötilaerosta. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$ tunnin alun lämpötilaerosta. Vesi lähestyy huoneen lämpötilaa, mutta ei ylitä sitä.
+**Vastaus:** $1{,}7$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku jaettuna tunnin alun lämpötilaerolla on $10{,}1 : 60{,}0 \approx 0{,}17$. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$. Vesi lähestyy huoneen lämpötilaa, mutta ei jäähdy sitä kylmemmäksi.
 **Järkevyys:** Jäähtyvän veden lasku hidastuu. Siksi suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: tuntilaskut ovat $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$ eli pienenevä jono. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-07
@@ -209,7 +200,7 @@ T_2 &= \dfrac{T_1}{2} \\
 
 ## fy3-3-L3-04
 **Annettu:** viiden mittauksen lukemat (esimerkkiaineisto): korvamittari $36{,}9$, $37{,}1$, $36{,}8$, $37{,}0$, $37{,}2$; otsamittari $36{,}2$, $36{,}7$, $36{,}0$, $36{,}5$, $36{,}6$; suumittari (viite) $37{,}0$, $37{,}0$, $37{,}1$, $36{,}9$, $37{,}0$, kaikki celsiusasteina; kuumeen raja $37{,}5\,{}^\circ\text{C}$ ja suumittarilla mitattu $37{,}6\,{}^\circ\text{C}$
-**Kysytty:** otsamittarin keskiarvon ero viitemenetelmään, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b)
+**Kysytty:** kuinka paljon pienempi otsamittarin keskiarvo on kuin viitemenetelmän keskiarvo, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b)
 **Periaate:** Toistetuista mittauksista lasketaan keskiarvo. Ero viitemenetelmään kertoo menetelmän virheen suunnan ja suuruuden. Lukemien hajonta kertoo satunnaisen vaihtelun suuruusluokan. Jos ero on suurempi kuin hajonta ja kaikki lukemat poikkeavat samaan suuntaan, virhe on systemaattinen. Hajonnan yksinkertainen arvio on vaihteluvälin puolikas.
 **Kaava:** $\theta_\text{ka} = \dfrac{\sum \theta_i}{n}$, hajonnan arvio $s = \dfrac{\theta_\text{max} - \theta_\text{min}}{2}$ ja $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$
 **Muunnokset:** Muunnoksia ei tarvita, koska lämpötilaero on sama celsiusasteina ja kelvineinä.
@@ -234,7 +225,7 @@ s_\text{korva} &= (37{,}2 - 36{,}8) : 2 = 0{,}2\,\text{K} \\
 s_\text{otsa} &= (36{,}7 - 36{,}0) : 2 = 0{,}35\,\text{K} \\
 s_\text{suu} &= (37{,}1 - 36{,}9) : 2 = 0{,}1\,\text{K} 
 \end{aligned}$$
-$$\theta_\text{otsa,korj} = 37{,}6 - 0{,}6 = 37{,}0\,{}^\circ\text{C}$$
+$$\theta_\text{otsa} = 37{,}6 - 0{,}6 = 37{,}0\,{}^\circ\text{C}$$
 **Vastaus:** $0{,}6\,\text{K}$. Vastauksessa on yksi merkitsevä numero, koska lukemat on annettu $0{,}1\,\text{K}$:n tarkkuudella. Ero on systemaattinen. Jokainen otsalukema ($36{,}0\ldots 36{,}7\,{}^\circ\text{C}$) on pienempi kuin jokainen suulukema ($36{,}9\ldots 37{,}1\,{}^\circ\text{C}$).
 
 Lisäksi ero $0{,}6\,\text{K}$ on suurempi kuin otsamittarin hajonta $0{,}35\,\text{K}$. Kun suu näyttää $37{,}6\,{}^\circ\text{C}$, otsamittari näyttäisi keskimäärin $37{,}0\,{}^\circ\text{C}$. Se on alle kuumerajan, joten kuume jäisi havaitsematta, vaikka henkilöllä on kuume.
@@ -290,17 +281,17 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 **Muunnokset:** Celsius-lukema sijoitetaan lukuarvona: $\theta = -196$. Tulos on kelvineinä.
 **Sijoitus:** $T = (-196 + 273{,}15)\,\text{K} = 77{,}15\,\text{K}$
 **Vastaus:** $T \approx 77\,\text{K}$. Vastauksessa on kaksi merkitsevää numeroa, koska taulukon arvo $-196\,{}^\circ\text{C}$ on kokonaisina asteina. Arvo $-196\,{}^\circ\text{C}$ on MAFY-taulukosta *Aineiden olomuodon muutokset: Kaasut*. Eri taulukoiden arvot poikkeavat hieman toisistaan. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Kelvinlukema on positiivinen, kuten pitääkin. Kelvinasteikolla ei ole negatiivisia lukemia. Lämpötila on lähellä absoluuttista nollapistettä, vain noin $77\,\text{K}$ sen yläpuolella. Typpi on siis todella kylmää. Tarkistus: $$\begin{aligned} &77{,}15\,\text{K} - 273{,}15\,\text{K} \\ &= -196\,{}^\circ\text{C} \end{aligned}$$.
+**Järkevyys:** Kelvinlukema on positiivinen, kuten pitääkin. Kelvinasteikolla ei ole negatiivisia lukemia. Lämpötila on lähellä absoluuttista nollapistettä, vain noin $77\,\text{K}$ sen yläpuolella. Typpi on siis todella kylmää. Tarkistus: $$\begin{aligned} &77{,}15 - 273{,}15 \\ &= -196 \end{aligned}$$, eli lämpötila on $-196\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-08
 **Annettu:** kuvaajasta luetut pisteet: ensimmäinen piste $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ on ruudukon ristikohdassa ja viimeinen piste on lämpötilassa $100\,{}^\circ\text{C}$ vähän ruudukon $100\,\text{kPa}$-viivan yläpuolella, noin $102{,}5\,\text{kPa}$. Paine on $p = 100\,\text{kPa}$.
 **Kysytty:** lämpötila $\theta$ celsiusasteina, kun paine on $100\,\text{kPa}$
 **Periaate:** Kaasun tilavuus ja ainemäärä pysyvät samoina. Silloin paine riippuu lämpötilasta lineaarisesti: $p = p_0 + k\theta$. Suoran kulmakerroin saadaan kahdesta kaukana toisistaan olevasta pisteestä. Sen avulla ratkaistaan lämpötila, jossa paine on $100\,\text{kPa}$.
-**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Pystyakselin leikkauspiste $p_0 = 75\,\text{kPa}$ luetaan ruudukon viivalta. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Paine lämpötilassa $0\,{}^\circ\text{C}$ on $p_0 = 75\,\text{kPa}$. Ensimmäinen piste on ruudukon ristikohdassa. Kuvan pystyakseli on kohdassa $-150\,{}^\circ\text{C}$, joten arvoa $p_0$ ei lueta siltä. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
 **Kaava:** $$\begin{aligned} p &= p_0 + k\theta \\
 \theta &= \dfrac{p - p_0}{k}
 \end{aligned}$$
 **Muunnokset:** Muunnoksia ei tarvita. Paine on kilopascaleina ja lämpötila celsiusasteina.
 **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
-**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $8\,\%$ sisällä oleva arvo $84$–$98\,{}^\circ\text{C}$ hyväksytään.
+**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $7\,\%$ sisällä oleva arvo $85$–$97\,{}^\circ\text{C}$ hyväksytään.
 **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.

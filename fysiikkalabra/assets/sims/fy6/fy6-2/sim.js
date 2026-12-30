@@ -7,6 +7,13 @@
 // a current above the range blows the meter's fuse (the meter then leaves the circuit and reads 0). The 3½-digit
 // display shows the reading rounded to the range's resolution, or OL above the range. Conventional current arrows in
 // their own colour. Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9.
+// The probes (work queue 58.3): the red and the black probe are dragged (sim-embed.js flSimDrag) or stepped with the arrow
+// keys to ten points of the circuit, where they snap. The wires are ideal, so the points fall into three zones of equal
+// potential (battery + to the lamp, lamp to the resistor, resistor to battery −): probes in two zones measure across the
+// lamp, the resistor or the battery; probes on the two ends of a gap are in series; anything else (a probe in the air, or
+// both on the same wire) is "not connected" and the meter reads zero. The connection found is written to the select
+// "Mittarin kytkentä", which stays the truth for experiments. Red on the lower potential (or current entering the black
+// lead) gives the same reading with a minus sign.
 new p5((p) => {
   const INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [201, 194, 178], LCDC = [227, 220, 203], BODY = [196, 204, 212], HILITE = [255, 192, 120],
         FACE = [108, 117, 125], EDGE = [138, 150, 163], LEADR = [201, 42, 42], CURR = [112, 72, 232], GLOW = [255, 192, 120],
@@ -22,8 +29,6 @@ new p5((p) => {
   // circuit geometry in circuit units (wide layout = canvas pixels); nodes where the probes can touch
   const TOP = 96, BOT = 300, LEFT = 48, RIGHT = 340, LAMPX = 176, LAMPR = 20, RES = [148, 248], BATX = 194;
   const GAP1 = [84, 124], GAP2 = [236, 276];
-  const PTS = { sarja1: [[GAP1[0], TOP], [GAP1[1], TOP]], sarja2: [[GAP2[0], TOP], [GAP2[1], TOP]],
-                lamppu: [[144, TOP], [208, TOP]], vastus: [[RIGHT, RES[0] - 16], [RIGHT, RES[1] + 16]], paristo: [[150, BOT], [238, BOT]] };
   // the leads run in lanes round the circuit: right of it (circuit x), above it (circuit y) and between the circuit and
   // the jacks (canvas y); index 0 is the black lead's lane, 1 the red one's
   const LANE_R = [368, 384], LANE_T = [56, 36];
@@ -33,6 +38,36 @@ new p5((p) => {
                    ang: [-75, -30, 30, 75], jacks: [[90, 556], [190, 556], [290, 556]], jackLab: 586, laneB: [517, 505] };
   let G = WIDE, sk = 1, fh = 13, labels = [];
   let selN, selPos, selRange, readout;
+  const NODES = { g1a: [GAP1[0], TOP], g1b: [GAP1[1], TOP], lampA: [144, TOP], lampB: [208, TOP], g2a: [GAP2[0], TOP], g2b: [GAP2[1], TOP],
+                  resA: [RIGHT, RES[0] - 16], resB: [RIGHT, RES[1] + 16], batB: [238, BOT], batA: [150, BOT] };
+  const ORDER = ['g1a', 'g1b', 'lampA', 'lampB', 'g2a', 'g2b', 'resA', 'resB', 'batB', 'batA'];          // round the loop, along the current
+  const ZONE = { batA: 0, g1a: 0, g1b: 0, lampA: 0, lampB: 1, g2a: 1, g2b: 1, resA: 1, resB: 2, batB: 2 };   // equal potential: the wires are ideal
+  const CANON = { sarja1: ['g1a', 'g1b'], sarja2: ['g2a', 'g2b'], lamppu: ['lampA', 'lampB'], vastus: ['resA', 'resB'], paristo: ['batA', 'batB'] };   // red, black
+  const PARK = { red: [304, 180], black: [128, 180] }, SNAP = 26;
+  const probes = { red: { node: 'g1a', at: null }, black: { node: 'g1b', at: null } };
+  let pol = 1, internal = false;
+  const ptOf = (w) => (probes[w].node ? NODES[probes[w].node] : probes[w].at);
+  // the connection the probes make and its polarity (+1: red on the higher potential, or the current enters the red lead)
+  const classify = () => {
+    const a = probes.red.node, b = probes.black.node;
+    if (!a || !b) return ['ei', 1];
+    for (const k of ['sarja1', 'sarja2']) { const [u, v] = CANON[k]; if (a === u && b === v) return [k, 1]; if (a === v && b === u) return [k, -1]; }
+    const za = ZONE[a], zb = ZONE[b], lo = Math.min(za, zb), hi = Math.max(za, zb);
+    if (za === zb) return ['ei', 1];                                       // both on one wire: nothing between the probes
+    return [lo === 0 && hi === 1 ? 'lamppu' : lo === 1 ? 'vastus' : 'paristo', za < zb ? 1 : -1];
+  };
+  const sameWire = () => !!probes.red.node && !!probes.black.node && ZONE[probes.red.node] === ZONE[probes.black.node];   // both probes touch one wire: connected, but no voltage between them
+  const place = (pos) => {                                                 // the select's choice puts the probes in their usual places, the right way round
+    for (const [i, w] of ['red', 'black'].entries()) probes[w] = pos === 'ei' ? { node: null, at: PARK[w].slice() } : { node: CANON[pos][i], at: null };
+    pol = 1;
+  };
+  const apply = () => {                                                    // the probes were moved: the select follows
+    const [k, s] = classify(); pol = s;
+    if (selPos.value() === k) return;
+    internal = true; selPos.selected(k);
+    selPos.elt.dispatchEvent(new Event('input', { bubbles: true })); selPos.elt.dispatchEvent(new Event('change', { bubbles: true }));
+    internal = false;
+  };
 
   const X = (x) => G.ox + G.s * x, Y = (y) => G.oy + G.s * y, S = (d) => G.s * d;
 
@@ -52,15 +87,16 @@ new p5((p) => {
   }
 
   function state() {
-    const N = Number(selN.value()), pos = selPos.value(), key = selRange.value(), R = RANGE[key], U0 = N * CELL;
-    let c = solve(U0, pos, R.R), fuse = false;
-    if (R.mode === 'A' && c.Im > R.max) { fuse = true; c = solve(U0, pos, null); }   // the fuse blows: the meter is open
-    const raw = R.mode === 'V' ? c.Um : c.Im;
+    const N = Number(selN.value()), pos = selPos.value(), key = selRange.value(), R = RANGE[key], U0 = N * CELL, off = pos === 'ei';
+    let c = solve(U0, pos, off ? null : R.R), fuse = false;                         // not connected: the circuit without the meter
+    if (!off && R.mode === 'A' && c.Im > R.max) { fuse = true; c = solve(U0, pos, null); }   // the fuse blows: the meter is open
+    const raw = off ? 0 : R.mode === 'V' ? c.Um : c.Im, sign = off ? 1 : pol;
     const ol = !fuse && raw > R.max + R.res / 2;
     const shown = fuse ? 0 : Math.round(raw / R.res) * R.res;           // the display's last digit
     const PL = c.IL * c.IL * RL, Pnom = Math.pow(3 * CELL / (RL + RR), 2) * RL;
-    const reading = fuse ? 'sulake' : ol ? 'OL' : Number((R.mode === 'A' ? shown * R.k : shown).toFixed(R.dec));
-    return { N, U0, pos, key, R, ...c, fuse, ol, raw, reading, PL, bright: Math.min(1, Math.sqrt(PL / Pnom)), on: PL >= 0.004 };
+    const mag = Number((R.mode === 'A' ? shown * R.k : shown).toFixed(R.dec));
+    const reading = fuse ? 'sulake' : ol ? 'OL' : mag === 0 ? 0 : sign * mag;        // the probes the wrong way round: a minus sign
+    return { N, U0, pos, key, R, ...c, fuse, ol, raw, reading, off, pol: sign, PL, bright: Math.min(1, Math.sqrt(PL / Pnom)), on: PL >= 0.004 };
   }
 
   p.setup = () => {
@@ -68,8 +104,9 @@ new p5((p) => {
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
     const l1 = p.createElement('label').parent(controls); p.createSpan(__('kytkenta')).parent(l1); selPos = p.createSelect().parent(l1);
-    for (const k of ['sarja1', 'sarja2', 'lamppu', 'vastus', 'paristo']) selPos.option(__('pos_' + k), k);
+    for (const k of ['sarja1', 'sarja2', 'lamppu', 'vastus', 'paristo', 'ei']) selPos.option(__('pos_' + k), k);
     selPos.selected('sarja1');
+    for (const ev of ['input', 'change']) selPos.elt.addEventListener(ev, () => { if (!internal) place(selPos.value()); });
     const l2 = p.createElement('label').parent(controls); p.createSpan(__('valitsin')).parent(l2); selRange = p.createSelect().parent(l2);
     for (const k of DIAL) selRange.option(__('alue_' + k), k);
     selRange.selected('mA200');
@@ -78,10 +115,31 @@ new p5((p) => {
     selN.selected('3');
     p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
+    // the probes: dragged to a point of the circuit (they snap within SNAP units), or stepped from point to point with the arrow keys
+    const other = (w) => (w === 'red' ? 'black' : 'red');
+    if (window.flSimDrag) window.flSimDrag(p.canvas, {
+      handles: () => ['black', 'red'].map((w) => { const q = ptOf(w); return { id: w, x: X(q[0]), y: Y(q[1]), disabled: selPos.elt.disabled,
+        label: __(w === 'black' ? 'musta_paa' : 'punainen_paa'), value: selPos.elt.options[selPos.elt.selectedIndex].text }; }),
+      onDrag: (x, y, h, phase) => {
+        const cx = Math.max(8, Math.min(392, (x - G.ox) / G.s)), cy = Math.max(34, Math.min(372, (y - G.oy) / G.s));
+        probes[h.id] = { node: null, at: [cx, cy] };
+        if (phase === 'end') {
+          const near = ORDER.filter((n) => n !== probes[other(h.id)].node).map((n) => [Math.hypot(NODES[n][0] - cx, NODES[n][1] - cy), n]).sort((a, b) => a[0] - b[0])[0];
+          if (near && near[0] <= SNAP) probes[h.id] = { node: near[1], at: null };
+        }
+        apply();
+      },
+      onKey: (dx, dy, h) => {
+        const stops = ORDER.filter((n) => n !== probes[other(h.id)].node).concat([null]), i = stops.indexOf(probes[h.id].node);
+        const n = stops[(i + (dx + dy > 0 ? 1 : -1) + stops.length) % stops.length];
+        probes[h.id] = n ? { node: n, at: null } : { node: null, at: PARK[h.id].slice() };
+        apply();
+      },
+    });
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { kytkenta: { input: selPos.elt, unit: '' }, alue: { input: selRange.elt, unit: '' }, N: { input: selN.elt, unit: '' } },
-      reset: () => { selPos.selected('sarja1'); selRange.selected('mA200'); selN.selected('3'); },
+      reset: () => { selPos.selected('sarja1'); place('sarja1'); selRange.selected('mA200'); selN.selected('3'); },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
@@ -89,11 +147,11 @@ new p5((p) => {
   p.draw = () => {
     const st = state(), R = st.R;
     const unitTex = '\\,\\text{' + R.unit + '}', q = R.mode === 'V' ? 'U' : 'I';
-    const val = st.fuse ? __('lukema_sulake') : st.ol ? __('lukema_ol')
+    const val = st.off ? __(sameWire() ? 'sama_johdin_rivi' : 'ei_kytketty_rivi') : st.fuse ? __('lukema_sulake') : st.ol ? __('lukema_ol')
       : __('lukema', { q: q, v: tx(typeof st.reading === 'number' ? st.reading : 0, R.dec) + unitTex });
     readout.html(__('lukemat', { alue: R.name, lukema: val, lamppu: st.on ? __('palaa') : __('ei_pala') }));
     window.simState = { N: st.N, U0: st.U0, kytkenta: st.pos, alue: st.key, mode: R.mode, IL: st.IL, IR: st.IR, Im: st.Im, Um: st.Um,
-      UL: st.IL * RL, UR: st.IR * RR, fuse: st.fuse, ol: st.ol, reading: st.reading, PL: st.PL, lamppu: st.on ? 'palaa' : 'ei',
+      UL: st.IL * RL, UR: st.IR * RR, napaisuus: st.pol, mittapaat: { punainen: probes.red.node || 'irti', musta: probes.black.node || 'irti' }, fuse: st.fuse, ol: st.ol, reading: st.reading, PL: st.PL, lamppu: st.on ? 'palaa' : 'ei',
       // ImA and UV go into the experiment tables: as the display shows them (the range's own decimals, the page's decimal sign), so a table row keeps the digits the range gives
       ImA: R.mode === 'A' ? (typeof st.reading === 'number' ? shownAs(st.reading * (R.unit === 'A' ? 1000 : 1), R.unit === 'A' ? 0 : 1) : st.reading) : '–',
       UV: R.mode === 'V' ? (typeof st.reading === 'number' ? shownAs(st.reading, R.dec) : st.reading) : '–', labels: null };
@@ -129,6 +187,11 @@ new p5((p) => {
     p.stroke(...INKC); p.strokeWeight(3 * sk);
     for (const [x1, y1, x2, y2] of segs) p.line(X(x1), Y(y1), X(x2), Y(y2));
     for (const [cx, cy] of [[LEFT, TOP], [LEFT, BOT], [RIGHT, TOP], [RIGHT, BOT]]) { p.noStroke(); p.fill(...INKC); p.circle(X(cx), Y(cy), 3 * sk); p.noFill(); p.stroke(...INKC); }   // clean corners
+    for (const n of ORDER) {                                                // the points a probe can touch: a small metal dot on the wire
+      if (gap && NODES[n][1] === TOP && gap.includes(NODES[n][0])) continue;
+      p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.fill(236, 239, 243); p.circle(X(NODES[n][0]), Y(NODES[n][1]), S(6));
+    }
+    p.noFill(); p.stroke(...INKC);
     if (gap) for (const gx of gap) {
       const c = p.drawingContext, tg = c.createRadialGradient(X(gx) - S(1.2), Y(TOP) - S(1.2), S(0.5), X(gx), Y(TOP), S(4.5));
       tg.addColorStop(0, 'rgb(255,255,255)'); tg.addColorStop(1, 'rgb(222,226,231)');
@@ -238,11 +301,12 @@ new p5((p) => {
 
   // --- the leads: red from V mA (or 10 A on that range) and black from COM, along their lanes to the probe points ---
   function leads(st) {
-    const [pa, pb] = PTS[st.pos], red = G.jacks[st.key === 'A10' ? 2 : 1], black = G.jacks[0];
-    const lead = (j, pt, k, col) => {
+    const pa = ptOf('red'), pb = ptOf('black'), red = G.jacks[st.key === 'A10' ? 2 : 1], black = G.jacks[0];
+    const lead = (j, pt, k, col, onNode) => {
       const px = X(pt[0]), py = Y(pt[1]), yb = G.laneB[k], xr = X(LANE_R[k]);
       let pts;
-      if (pt[1] === BOT) pts = [[j[0], j[1]], [j[0], yb], [px, yb], [px, py]];
+      if (!onNode) pts = [[j[0], j[1]], [j[0], yb], [xr, yb], [xr, Y(LANE_T[k])], [px, Y(LANE_T[k])], [px, py]];   // a probe in the air: down from the top lane
+      else if (pt[1] === BOT) pts = [[j[0], j[1]], [j[0], yb], [px, yb], [px, py]];
       else if (pt[0] === RIGHT) pts = [[j[0], j[1]], [j[0], yb], [xr, yb], [xr, py], [px, py]];
       else pts = [[j[0], j[1]], [j[0], yb], [xr, yb], [xr, Y(LANE_T[k])], [px, Y(LANE_T[k])], [px, py]];
       // the lead: a soft shadow on the bench, the cable, light along its upper side; a plug in the jack, a metal tip at the probe point
@@ -256,8 +320,8 @@ new p5((p) => {
       p.fill(...col); p.circle(px, py, 11 * sk);
       p.fill(...WHITE); p.circle(px, py, 4 * sk);
     };
-    lead(black, pb, 0, INKC);
-    lead(red, pa, 1, LEADR);
+    lead(black, pb, 0, INKC, !!probes.black.node);
+    lead(red, pa, 1, LEADR, !!probes.red.node);
   }
   // a polyline with rounded corners (a lead lying on the bench)
   function rounded(pts, r) {
@@ -289,5 +353,5 @@ new p5((p) => {
   // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (e) { return '{,}'; } })();
   const tx = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC);
-  const shownAs = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC === '.' ? '.' : ',');   // plain text for a table cell
+  const shownAs = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC === '.' ? '.' : ',').replace('-', '\u2212');   // plain text for a table cell
 });

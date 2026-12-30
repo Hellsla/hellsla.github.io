@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cf55cc570bb5e568
+CONTENT-HASH: 0673f507d2e95110
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] free-body diagrams in the solutions — labels are small and the figure has an empty band at the sides (unchanged, shared with the Finnish figures).
-- [Minor] graph in 9-12 — mark the points as example data in the figure itself, not only in the text (unchanged).
+- [Minor] solutions.md, 9-6 Answer: "Three significant figures. The difference of the readings, $14.7\,\text{N}$, is accurate to three figures." repeats itself — "Three significant figures, because the difference of the readings, $14.7\,\text{N}$, has three."
 
 ## Checked
-- Delta only: the single changed word in the 9-10 free-body diagram line ("raft" to "ice floe"), judged from the diff in the packet. The earlier Polish item is fixed.
-- Opened fy4-17-open-exercises-L2-1280-1 and -2: the 9-10 solution layout, the diagram and the following 9-11 solution render fine. The capture is stale (it still shows "raft"), but the diff changes only that word, so layout cannot be affected.
-- The remaining "raft" at line 253 belongs to a different exercise (raft with a load), so it is correct.
+- Delta, own 390 px element captures of preview/en/fy4-17.html with solutions open: cards 9-1, 9-6, 9-15 and 9-16 in full.
+- Free-body diagrams of L1-01/02/04/05, L2-01 to L2-05 and L3-02, L3-03, L3-05 cropped from their cards: each buoyant force arrow points up and ends at the bottom surface, as the new wording says.
+- Rounded answers $9.1\,\text{kg}$ and $1.0 \cdot 10^4\,\text{m}^3$ agree with the answer chips and their justifications; the longer substitution in 9-6 fits the phone width.
+- New English figure descriptions judged from the packet. No .katex-error, no horizontal overflow; 1280 px not re-captured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

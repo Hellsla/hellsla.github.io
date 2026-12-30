@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 238e593134987e6b
-SCOPE: delta numbers,teacher-figure from dc09b0ce9519b96f base 146d1b7
+CONTENT-HASH: 7ddb48710e22fa5c
 
 ## Blocking
 
 ## Polish
-- solutions.md:186 (L3-04, Sijoitus): the Kaava chain now solves $\alpha_1 = \arctan(h'\tan\alpha_2/d)$, but Sijoitus still begins with $\tan\alpha_1 = \dots$. Write it as $\alpha_1 = \arctan\dfrac{44{,}9\cdot\tan 10{,}0^\circ}{60{,}0} = 7{,}517^\circ$ so that it substitutes into the last symbolic form.
-- solutions.md:186 (L3-04, Sijoitus): $n = \sin 10{,}0^\circ / \sin 7{,}517^\circ$ leaves out $n_2 = 1{,}00$, which the Kaava chain keeps. The number is the same.
-- lessons/FY7/fy7-10/answers.py:51–52: the dead slope line from my earlier report is still there (carried).
+- exercises.json (L2-09): the tolerance 2 % accepts 22.03–22.93°, that is ±0.45°, while the solution states an accuracy of about 0.5°. A 0.01 reading error at one point passes (22.1° or 22.9°); opposite errors at both points (21.7° or 23.3°) do not. Either 2.5 % or "noin 0,4°" would match better.
 
 ## Checked
-- Delta: the L3-04 Kaava line was rewritten as an aligned chain. No number, answer, Muunnokset or Sijoitus changed. The protractor picture and drawing are teacher-approved (teacher-figure). The hash was the same at the start and the end.
-- Geometry: the ray meets the surface at horizontal offset $x = d\tan\alpha_1$ (true depth) and $x = h'\tan\alpha_2$ (image straight above the object, as Periaate states). Setting them equal gives $\alpha_1 = \arctan(h'\tan\alpha_2/d)$, which is correct.
-- Snell at the water–air surface: $n\sin\alpha_1 = n_2\sin\alpha_2 \Rightarrow n = n_2\sin\alpha_2/\sin\alpha_1$ is correct. $\alpha_1$ is the angle in water and $\alpha_2$ the angle in air.
-- Recomputed with $d = 60{,}0\,\text{cm}$: $\alpha_1 = 7{,}517^\circ;\ 14{,}880^\circ;\ 22{,}006^\circ;\ 28{,}978^\circ$ and $n = 1{,}3274;\ 1{,}3319;\ 1{,}3344;\ 1{,}3268$. These match the solution.
-- The mean is $1{,}3301$. This matches the solution and answers.py ($1{,}330124$). The answer $1{,}33$ with three significant figures is justified.
+- Scope: the diff only: three check lines in solutions.md, and the exercises.json change, which the packet does not show; read from git it is three tolerances (L2-04, L2-07, L2-09), no task text.
+- L1-04: 34.733°; 1.52 · sin 34.73° = 0.8660 = sin 60.0°. The check is now exact; with 34.7° it gave 0.8653.
+- L2-06: 35.168°; 1.33 · sin 35.17° = 0.7661 = sin 50.0°; the student's 37.6° gives 0.811.
+- L3-05: 19.47 mm; "paksuuden" is right, since 26.0 mm is the layers' total thickness and 26.0 mm · tan 55.0° = 37.1 mm.
+- L2-04: tolerance 2.5 % accepts 1.494–1.570, so a 1° error in the angle of incidence passes (1.509–1.554).
+- L2-07: tolerance 8 % accepts 0.0349–0.0409: 0.038 and the one-figure 0.04 pass, the full range 0.0758 does not.
+- answers.py runs and agrees with every numeric key. Hash the same at the start and the end.

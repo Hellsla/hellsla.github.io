@@ -11,7 +11,7 @@
 - One device per student or per pair. The 3D component works best on a laptop or tablet; on a phone, turn it sideways.
 - Hands help: let students show *toroidal* (a finger round a ring, the long way) and *poloidal* (round the cross-section) with a ring-shaped object such as a bagel, a rubber ring or a roll of tape. A twisted paper strip glued into a ring shows a helical line.
 - Remind students of the transformer from the electromagnetism course: only a *changing* primary current induces a current.
-- Records change. The unit gives the state on 1 November 2026 (WEST 1337 s in February 2025); check the CEA, IPP and ITER news pages before the lesson.
+- Records change. The data tasks use WEST 1337 s (February 2025); on 10 December 2026 WEST reached 2322 s (CEA); check the CEA, IPP and ITER news pages before the lesson.
 
 ## Plan for fast pairs and for running out of time
 - **Fast pairs:** the optional error-spotting task; then calculate the field at the outer edge of ITER's plasma ($R = 8.2\ \text{m}$, $4.0\ \text{T}$) and explain why the inner and outer fields differ by a factor of two.
@@ -30,6 +30,6 @@
 - In the formula, $N$ is the total number of turns of all coils, and $R$ is measured from the central axis, not from the centre of the plasma tube.
 
 ## Extension ideas
-- Compare Wendelstein 7-X's 8-minute plasma of 2023 (about $1.3\ \text{GJ}$ of energy) with WEST's 22 minutes: what was the average heating power of each? Why is energy, not only time, a fair measure?
+- Compare Wendelstein 7-X's 8-minute plasma of 2023 (about $1.3\ \text{GJ}$ of energy) with WEST's 22-minute plasma of 2025: what was the average heating power of each? Why is energy, not only time, a fair measure?
 - Look up the spherical tokamak (unit *Pinches, lasers and other paths to fusion*): is it a tokamak or something new?
 - Find out what a *heliotron* or a *quasi-symmetric* stellarator is, and which private companies are building stellarators (claims, not results).

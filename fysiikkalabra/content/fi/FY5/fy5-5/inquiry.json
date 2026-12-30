@@ -63,16 +63,16 @@
       "choices": [
         {
           "text": "Pienempään, koska suurempi lohkare vetää voimakkaammin.",
-          "feedback": "Mallin arvot kumoavat tämän: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$:n voima, ja voimanuolet ovat yhtä pitkät. Gravitaatio on kahden kappaleen vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat yhtä suuret. Massojen ero näkyy kiihtyvyyksissä: pienempi lohkare kiihtyy viisi kertaa enemmän, $41{,}7\\,\\text{nm/s}^2$, kun suurempi kiihtyy $8{,}34\\,\\text{nm/s}^2$."
+          "feedback": "Mallissa käy toisin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$:n voima, ja voimanuolet ovat yhtä pitkät. Gravitaatio on kahden kappaleen vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat yhtä suuret. Massojen ero näkyy kiihtyvyyksissä: pienempi lohkare kiihtyy viisi kertaa enemmän, $41{,}7\\,\\text{nm/s}^2$, kun suurempi kiihtyy $8{,}34\\,\\text{nm/s}^2$."
         },
         {
           "text": "Kumpaankin vaikuttaa yhtä suuri voima.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$, ja voimat pysyvät keskenään yhtä suurina, vaikka toisen massaa muutetaan. Voimat ovat vuorovaikutuspari (Newtonin kolmas laki). Kiihtyvyydet sen sijaan ovat erisuuret: pienempi lohkare kiihtyy $41{,}7\\,\\text{nm/s}^2$, suurempi vain $8{,}34\\,\\text{nm/s}^2$."
+          "feedback": "Mallissa käy juuri näin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$, ja voimat pysyvät keskenään yhtä suurina, vaikka toisen massaa muutetaan. Voimat ovat vuorovaikutuspari (Newtonin kolmas laki). Kiihtyvyydet sen sijaan ovat erisuuret: pienempi lohkare kiihtyy $41{,}7\\,\\text{nm/s}^2$, suurempi vain $8{,}34\\,\\text{nm/s}^2$."
         },
         {
           "text": "Suurempaan, koska suurempi massa vetää enemmän.",
-          "feedback": "Mallin arvot kumoavat tämän: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$. Voima riippuu molemmista massoista yhdessä, tulosta $m_1 m_2$, ja on sama kummallekin kappaleelle. Suuri massa näkyy siinä, että sama voima kiihdyttää sitä vähemmän: suurempi lohkare kiihtyy vain $8{,}34\\,\\text{nm/s}^2$."
+          "feedback": "Mallissa käy toisin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$. Voima riippuu molemmista massoista yhdessä, tulosta $m_1 m_2$, ja on sama kummallekin kappaleelle. Suuri massa näkyy siinä, että sama voima kiihdyttää sitä vähemmän: suurempi lohkare kiihtyy vain $8{,}34\\,\\text{nm/s}^2$."
         }
       ]
     },
@@ -90,20 +90,20 @@
       "choices": [
         {
           "text": "Voima puolittuu, koska etäisyys kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin eli neljäsosaan. Voima ei ole kääntäen verrannollinen etäisyyteen vaan etäisyyden neliöön: kaksinkertainen etäisyys tarkoittaa $2^2 = 4$ kertaa pienempää voimaa."
+          "feedback": "Mallissa käy toisin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin eli neljäsosaan. Voima ei ole kääntäen verrannollinen etäisyyteen vaan etäisyyden neliöön: kaksinkertainen etäisyys tarkoittaa $2^2 = 4$ kertaa pienempää voimaa."
         },
         {
           "text": "Voima pienenee neljäsosaan alkuperäisestä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Tulo $F r^2$ on noin $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ jokaisella etäisyydellä, joten $F$ on kääntäen verrannollinen etäisyyden neliöön."
+          "feedback": "Mallissa käy juuri näin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Tulo $F r^2$ on noin $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ jokaisella etäisyydellä, joten $F$ on kääntäen verrannollinen etäisyyden neliöön."
         },
         {
           "text": "Voima pysyy samana, koska lohkareiden massat eivät muutu.",
-          "feedback": "Mallin arvot kumoavat tämän: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Gravitaatiovoima riippuu massojen lisäksi etäisyydestä, ja se heikkenee nopeasti, kun kappaleet loittonevat."
+          "feedback": "Mallissa käy toisin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Gravitaatiovoima riippuu massojen lisäksi etäisyydestä, ja se heikkenee nopeasti, kun kappaleet loittonevat."
         },
         {
           "text": "Voima häviää lähes kokonaan, koska gravitaatio vaikuttaa vain lähellä.",
-          "feedback": "Mallin arvot kumoavat tämän: etäisyydellä $6{,}0\\,\\text{m}$ voima on vielä $185\\,\\mu\\text{N}$ ja etäisyydellä $10\\,\\text{m}$ $66{,}7\\,\\mu\\text{N}$. Gravitaatiovoima heikkenee etäisyyden kasvaessa, mutta se ei koskaan muutu nollaksi."
+          "feedback": "Mallissa käy toisin: etäisyydellä $6{,}0\\,\\text{m}$ voima on vielä $185\\,\\mu\\text{N}$ ja etäisyydellä $10\\,\\text{m}$ $66{,}7\\,\\mu\\text{N}$. Gravitaatiovoima heikkenee etäisyyden kasvaessa, mutta se ei koskaan muutu nollaksi."
         }
       ]
     },
@@ -112,7 +112,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Kaksi lohkaretta avaruudessa. Muuta massoja ja etäisyyttä ja vertaa voimanuolia keskenään ja kiihtyvyysnuolia keskenään.",
-      "howto": "Liukusäätimet muuttavat lohkareiden massoja $m_1$ ja $m_2$ sekä niiden keskipisteiden etäisyyttä $r$. Punaiset nuolet lohkareiden yläpuolella ovat lohkareisiin vaikuttavat gravitaatiovoimat $\\overline{F}_1$ ja $\\overline{F}_2$, oranssit nuolet niiden alapuolella lohkareiden kiihtyvyydet $\\overline{a}_1$ ja $\\overline{a}_2$. Oikean yläkulman janat näyttävät nuolten mittakaavan. Mittakaava vaihtuu, kun voimat tai kiihtyvyydet muuttuvat paljon, mutta saman väriset nuolet ovat aina samassa mittakaavassa. Kuvaaja kerää pisteen jokaisesta etäisyydestä, jolla olet käynyt; pisteet katoavat, kun muutat massaa tai painat *Tyhjennä kuvaaja*.",
+      "howto": "Liukusäätimet muuttavat lohkareiden massoja $m_1$ ja $m_2$ sekä niiden keskipisteiden etäisyyttä $r$. Punaiset nuolet ovat lohkareisiin vaikuttavat gravitaatiovoimat $\\overline{F}_1$ ja $\\overline{F}_2$; kumpikin alkaa sen lohkareen keskeltä, johon voima vaikuttaa. Oranssit nuolet lohkareiden alapuolella ovat lohkareiden kiihtyvyydet $\\overline{a}_1$ ja $\\overline{a}_2$. Oikean yläkulman janat näyttävät nuolten mittakaavan. Voiman mittakaava pysyy samana koko kokeen ajan, vaikka etäisyys tai massa muuttuu. Samanväriset nuolet ovat aina samassa mittakaavassa. Hyvin pieni voima tai kiihtyvyys piirretään lyhimpänä nuolena. Kuvaaja kerää pisteen jokaisesta etäisyydestä, jolla olet käynyt; pisteet katoavat, kun muutat massaa tai painat *Tyhjennä kuvaaja*.",
       "model": "Lohkareet ovat tasa-aineisia kivipalloja, joiden tiheys on $3000\\,\\text{kg/m}^3$, ja ne on piirretty mittakaavassa. Pallosymmetrinen kappale vetää toista ikään kuin sen massa olisi keskipisteessä, joten etäisyys mitataan keskipisteiden välillä. Lähellä ei ole muita kappaleita, joten lohkareisiin vaikuttaa vain niiden keskinäinen gravitaatio. Kuva näyttää voimat ja kiihtyvyydet yhdellä hetkellä: lohkareet eivät liiku, koska näin pienillä kiihtyvyyksillä ne siirtyisivät minuutissa enintään noin $0{,}3\\,\\text{mm}$. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Voiman suuruus lasketaan Newtonin gravitaatiolaista $F = \\gamma \\tfrac{m_1 m_2}{r^2}$, missä $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ ja massat muutetaan kilogrammoiksi ($1\\,\\text{t} = 1000\\,\\text{kg}$). $F_1$ on lohkareeseen 1 ja $F_2$ lohkareeseen 2 vaikuttavan voiman suuruus. Kiihtyvyydet saadaan Newtonin toisesta laista: $a_1 = \\tfrac{F_1}{m_1}$ ja $a_2 = \\tfrac{F_2}{m_2}$. Voimat näytetään mikronewtoneina, $1\\,\\mu\\text{N} = 10^{-6}\\,\\text{N}$, ja kiihtyvyydet nanometreinä sekunnissa toiseen, $1\\,\\text{nm/s}^2 = 10^{-9}\\,\\text{m/s}^2$."
     },
@@ -244,7 +244,7 @@
             "feedback": "Etäisyys on jäänyt kilometreiksi, eikä tulosta ole muunnettu yksikköön $\\text{mm/s}^2$. Muunna $r = 384\\,400\\,\\text{km} = 3{,}844 \\cdot 10^{8}\\,\\text{m}$ ennen sijoitusta."
           }
         ],
-        "solution": "**Annettu:** Kuun keskietäisyys $r = 384\\,400\\,\\text{km}$, kiertoaika $T = 27{,}32\\,\\text{vrk}$; vertailuun $g = 9{,}80\\,\\text{m/s}^2$ ja $R = 6378\\,\\text{km}$\n\n**Kysytty:** Kuun normaalikiihtyvyys $a_\\text{n}$ yksikössä $\\text{mm/s}^2$\n\n**Periaate:** Kuu kiertää Maata lähes tasaisella vauhdilla lähes ympyrärataa, joten sillä on normaalikiihtyvyys kohti Maan keskipistettä. Ratanopeus saadaan yhden kierroksen matkasta ja ajasta.\n\n**Kaava:** $a_\\text{n} = \\tfrac{v^2}{r}$ ja $v = \\tfrac{2\\pi r}{T}$, josta $a_\\text{n} = \\dfrac{4\\pi^2 r}{T^2}$\n\n**Muunnokset:** $r = 384\\,400\\,\\text{km} = 3{,}844 \\cdot 10^{8}\\,\\text{m}$; $T = 27{,}32 \\cdot 24 \\cdot 3600\\,\\text{s} = 2{,}3604 \\cdot 10^{6}\\,\\text{s}$; lopuksi $1\\,\\text{m/s}^2 = 1000\\,\\text{mm/s}^2$\n\n**Sijoitus:** $a_\\text{n} = \\dfrac{4\\pi^2 \\cdot 3{,}844 \\cdot 10^{8}\\,\\text{m}}{(2{,}3604 \\cdot 10^{6}\\,\\text{s})^2} = 2{,}724 \\cdot 10^{-3}\\,\\text{m/s}^2 = 2{,}724\\,\\text{mm/s}^2$\n\n**Vastaus:** $2{,}72\\,\\text{mm/s}^2$, kolme merkitsevää numeroa kuten etäisyydessä ja kiertoajassa.\n\n**Järkevyys:** Neliölain ennuste on $$\n\\begin{aligned}\n&g \\cdot \\left(\\tfrac{R}{r}\\right)^2 \\\\\n&= 9{,}80\\,\\text{m/s}^2 \\cdot \\left(\\tfrac{6378}{384\\,400}\\right)^2 \\\\\n&\\approx 2{,}70\\,\\text{mm/s}^2\n\\end{aligned}\n$$. Arvot eroavat alle prosentin, joten sama Maan veto, joka saa omenan putoamaan, riittää selittämään Kuun liikkeen."
+        "solution": "**Annettu:** Kuun keskietäisyys $r = 384\\,400\\,\\text{km}$, kiertoaika $T = 27{,}32\\,\\text{vrk}$; vertailuun $g = 9{,}80\\,\\text{m/s}^2$ ja $R = 6378\\,\\text{km}$\n\n**Kysytty:** Kuun normaalikiihtyvyys $a_\\text{n}$ yksikössä $\\text{mm/s}^2$\n\n**Periaate:** Kuu kiertää Maata lähes tasaisella vauhdilla lähes ympyrärataa, joten sillä on normaalikiihtyvyys kohti Maan keskipistettä. Ratanopeus saadaan yhden kierroksen matkasta ja ajasta.\n\n**Kaava:** $a_\\text{n} = \\tfrac{v^2}{r}$ ja $v = \\tfrac{2\\pi r}{T}$, josta $a_\\text{n} = \\dfrac{4\\pi^2 r}{T^2}$\n\n**Muunnokset:** $r = 384\\,400\\,\\text{km} = 3{,}844 \\cdot 10^{8}\\,\\text{m}$; $T = 27{,}32 \\cdot 24 \\cdot 3600\\,\\text{s} = 2{,}3604 \\cdot 10^{6}\\,\\text{s}$; lopuksi $1\\,\\text{m/s}^2 = 1000\\,\\text{mm/s}^2$\n\n**Sijoitus:** $a_\\text{n} = \\dfrac{4\\pi^2 \\cdot 3{,}844 \\cdot 10^{8}\\,\\text{m}}{(2{,}3604 \\cdot 10^{6}\\,\\text{s})^2} = 2{,}724 \\cdot 10^{-3}\\,\\text{m/s}^2 = 2{,}724\\,\\text{mm/s}^2$\n\n**Vastaus:** $2{,}72\\,\\text{mm/s}^2$ kolmen merkitsevän numeron tarkkuudella.\n\n**Järkevyys:** Neliölain ennuste on $$\n\\begin{aligned}\n&g \\cdot \\left(\\tfrac{R}{r}\\right)^2 \\\\\n&= 9{,}80\\,\\text{m/s}^2 \\cdot \\left(\\tfrac{6378}{384\\,400}\\right)^2 \\\\\n&\\approx 2{,}70\\,\\text{mm/s}^2\n\\end{aligned}\n$$. Arvot eroavat alle prosentin, joten sama Maan veto, joka saa omenan putoamaan, riittää selittämään Kuun liikkeen."
       }
     },
     {
@@ -256,7 +256,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten lohkareisiin vaikuttavat voimat suhtautuvat toisiinsa? Miksi lohkareiden kiihtyvyydet ovat erisuuret, ja kumman kiihtyvyys pysyi kokeessa 1 samana? Miten voima muuttuu, kun etäisyys kaksin- tai kolminkertaistuu?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten lohkareisiin vaikuttavat voimat suhtautuvat toisiinsa? Miksi lohkareiden kiihtyvyydet ovat erisuuret, ja kumman kiihtyvyys pysyi kokeessa 1 samana? Miten voima muuttuu, kun etäisyys kaksin- tai kolminkertaistuu? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 kumpaankin lohkareeseen vaikutti joka kerta yhtä suuri voima: $83{,}4\\,\\mu\\text{N}$, kun $m_2 = 2\\,\\text{t}$, ja $250\\,\\mu\\text{N}$, kun $m_2 = 6\\,\\text{t}$. Voima kasvoi samassa suhteessa kuin $m_2$. Kiihtyvyys $a = \\tfrac{F}{m}$ oli suurempi kevyemmällä lohkareella. Lohkareen 2 kiihtyvyys pysyi samana, $41{,}7\\,\\text{nm/s}^2$, vaikka sen massa muuttui: kun massa kasvaa, voima kasvaa samassa suhteessa, joten kappaleen kiihtyvyys ei riipu sen omasta massasta. Kokeessa 2 voima pieneni neljäsosaan, kun etäisyys kaksinkertaistui ($742\\,\\mu\\text{N}$ ja $185\\,\\mu\\text{N}$), ja yhdeksäsosaan, kun se kolminkertaistui ($82{,}4\\,\\mu\\text{N}$). Tulo $F r^2$ pysyi samana, joten voima on kääntäen verrannollinen etäisyyden neliöön. Luvut ovat mallin laskemia arvoja.",
       "criteria": [
         "Totean lukujen perusteella, että voimat $F_1$ ja $F_2$ ovat aina yhtä suuret.",

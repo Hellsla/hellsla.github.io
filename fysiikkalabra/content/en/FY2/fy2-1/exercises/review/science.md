@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ca2195fd373612f9
-SCOPE: delta added-exercise from bb80515a60a9b5f8 base 16be6589b711
+CONTENT-HASH: deb39f92d1b0a4d3
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY2/fy2-1/exercises/solutions.md (fy2-1-L1-11 Reasonableness) — "since the heating value of wood is clearly smaller than that of petrol" reads as the reason the comparison holds; it explains why the petrol mass (1.5 kg) is smaller than the wood mass (4 kg). — Say "less petrol than wood is needed, because …" (C).
+- exercises.json:373 (L3-02 mistake feedback) — "turned into heat": the task says thermal energy — "turned into thermal energy" (C).
+- solutions.md:346 (L3-05) — "cannot be turned back into a useful form" is too absolute: in L3-03 thermal energy becomes electricity — "is hard to turn back" (C).
 
 ## Checked
-- Hash ca2195fd373612f9 at the start and the end. Delta judged: fy2-1-L1-11 only (task, choices, solution, answers.py lines).
-- Recomputed in one script with my own E = Hm: 4 logs × 0.8 / 1.0 / 1.5 kg at 16.2 MJ/kg = 5.2e7 / 6.5e7 / 9.7e7 J, all 10^8 J (factor > 3 rounds up); agrees with answers.py and the key.
-- Distractors recomputed: kJ/kg misread 6.5e4 J → 10^5; one 1 kg log 1.6e7 J → 10^7; 10 kg logs 6.5e8 J → 10^9. Each feedback names the error that really gives its option; exactly one option correct.
-- Physics: chemical energy released and changed to thermal energy fits FY2's energy-forms model; H = 16.2 MJ/kg is MAFY's dry-wood LHV, consistent with L1-10's source. A 1 kg dry log (forearm-long, palm-wide) is realistic.
-- Petrol comparison 64.8 / 43.4 = 1.49 kg correct.
-- Solution complete: asked, principle, assumptions, symbols, head estimate, closer calculation, answer, reasonableness. In FY2 scope.
+- L1-11 recomputed: 16.2 MJ/kg · 1 kg = 1.6·10^7 J for one log; four logs 6.5·10^7 J (6·10^7 J in the head estimate); 0.8–1.5 kg logs give 5.2–9.7·10^7 J; order of magnitude 10^8 J.
+- The changed feedback on 10^7 J names both real routes to that option (one log only; 6·10^7 J rounded down) and corrects both; it agrees with the correct option's feedback and the solution (6.5 is above √10).
+- One correct option; 10^5 J (kJ/kg read, 6.5·10^4 J) and 10^9 J (10 kg logs, 6.5·10^8 J) are wrong for the reasons given.
+- Task, answer, solution and answers.py are outside the diff, as approved.
+- Hash the same at the start and the end.

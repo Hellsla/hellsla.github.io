@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Hyötysuhde",
+ "variantit": {
+  "hy-eta": {
+   "tilanne": {
+    "moottori": "Sähkömoottori ottaa sähköverkosta energiaa ${{wo}}\\,\\text{kJ}$. Se tekee hyödyllistä työtä ${{wa}}\\,\\text{kJ}$.",
+    "pumppu": "Vesipumppu käyttää energiaa ${{wo}}\\,\\text{kJ}$. Veden nostamiseen menee ${{wa}}\\,\\text{kJ}$."
+   },
+   "kysymys": "Laske hyötysuhde prosentteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $W_\\text{a}={{wa}}\\,\\text{kJ}$, $W_\\text{o}={{wo}}\\,\\text{kJ}$. Kysytty: hyötysuhde $\\eta$ prosentteina.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteen ottamasta energiasta tulee hyötykäyttöön.",
+    "**Kaava.** $\\eta=\\dfrac{W_\\text{a}}{W_\\text{o}}$",
+    "**Muunnokset.** Kumpikin energia on kilojouleina, joten yksiköt häviävät jakolaskussa. Prosentit saadaan, kun $\\eta$ kerrotaan luvulla $100\\,\\%$.",
+    "**Laskeminen.** $\\eta=\\dfrac{ {{wa}}\\,\\text{kJ} }{ {{wo}}\\,\\text{kJ} }\\cdot100\\,\\%$",
+    "**Vastaus.** $\\eta={{a}}\\,\\%$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Hyötysuhde on alle $100\\,\\%$, koska osa energiasta menee hukkaan."
+   ],
+   "kuva_alt": "Laite. Siihen menee energia W alaindeksillä o. Siitä tulee hyötyenergia W alaindeksillä a ja hukkaenergia."
+  },
+  "hy-hyoty": {
+   "tilanne": {
+    "moottori": "Moottorin hyötysuhde on ${{eta}}\\,\\%$. Se ottaa sähköverkosta energiaa ${{wo}}\\,\\text{kJ}$.",
+    "pumppu": "Pumpun hyötysuhde on ${{eta}}\\,\\%$. Se käyttää energiaa ${{wo}}\\,\\text{kJ}$."
+   },
+   "kysymys": "Laske hyötyenergia yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\eta={{eta}}\\,\\%$, $W_\\text{o}={{wo}}\\,\\text{kJ}$. Kysytty: hyötyenergia $W_\\text{a}$.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa otetusta energiasta on hyötyenergiaa.",
+    "**Kaava.** $\\eta=\\dfrac{W_\\text{a}}{W_\\text{o}}\\;\\Rightarrow\\;W_\\text{a}=\\eta W_\\text{o}$",
+    "**Muunnokset.** Prosentti tarkoittaa sadasosaa: $\\eta={{eta}}\\,\\%=\\dfrac{ {{eta}} }{100}$.",
+    "**Laskeminen.** $W_\\text{a}=\\dfrac{ {{eta}} }{100}\\cdot{{wo}}\\,\\text{kJ}$",
+    "**Vastaus.** $W_\\text{a}={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Hyötyenergia on pienempi kuin ${{wo}}\\,\\text{kJ}$, koska hyötysuhde on alle $100\\,\\%$."
+   ],
+   "kuva_alt": "Laite. Siihen menee energia W alaindeksillä o. Siitä tulee hyötyenergia W alaindeksillä a ja hukkaenergia."
+  },
+  "hy-otto": {
+   "tilanne": {
+    "moottori": "Moottori tekee hyödyllistä työtä ${{wa}}\\,\\text{kJ}$. Sen hyötysuhde on ${{eta}}\\,\\%$.",
+    "pumppu": "Pumppu nostaa vettä ja tekee työtä ${{wa}}\\,\\text{kJ}$. Sen hyötysuhde on ${{eta}}\\,\\%$."
+   },
+   "kysymys": "Laske laitteen ottama energia yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $W_\\text{a}={{wa}}\\,\\text{kJ}$, $\\eta={{eta}}\\,\\%$. Kysytty: otettu energia $W_\\text{o}$.",
+    "**Periaate.** Laite ottaa enemmän energiaa kuin siitä saadaan hyötykäyttöön, koska osa menee hukkaan.",
+    "**Kaava.** $\\eta=\\dfrac{W_\\text{a}}{W_\\text{o}}\\;\\Rightarrow\\;W_\\text{o}=\\dfrac{W_\\text{a}}{\\eta}$",
+    "**Muunnokset.** Prosentti tarkoittaa sadasosaa: $\\eta=\\dfrac{ {{eta}} }{100}$.",
+    "**Laskeminen.** $W_\\text{o}=\\dfrac{ {{wa}}\\,\\text{kJ} }{ {{eta}}/100 }$",
+    "**Vastaus.** $W_\\text{o}={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Otettu energia on suurempi kuin ${{wa}}\\,\\text{kJ}$, joten tulos on järkevä."
+   ],
+   "kuva_alt": "Laite. Siihen menee energia W alaindeksillä o. Siitä tulee hyötyenergia W alaindeksillä a ja hukkaenergia."
+  }
+ },
+ "virheet": {
+  "hy-eta-jarjestys": "Jakolasku on väärin päin. Jaa hyötyenergia $W_\\text{a}$ koko energialla $W_\\text{o}$. Tulos on alle $100\\,\\%$.",
+  "hy-eta-ei-prosentteja": "Tulos on vielä pelkkä suhdeluku. Kerro se luvulla $100\\,\\%$, niin saat prosentit.",
+  "hy-hyoty-ei-prosentteja": "Prosentit puuttuvat: $\\eta={{eta}}\\,\\%$ tarkoittaa sadasosia. Jaa luvulla $100$.",
+  "hy-hyoty-jako": "Jaoit väärin. Kerro otettu energia hyötysuhteella: $W_\\text{a}=\\eta W_\\text{o}$.",
+  "hy-otto-kertolasku": "Kerroit väärin. Jaa hyötyenergia hyötysuhteella: $W_\\text{o}=W_\\text{a}/\\eta$.",
+  "hy-otto-ei-prosentteja": "Muuta prosentit ensin: jaa hyötysuhde luvulla $100$."
+ }
+}

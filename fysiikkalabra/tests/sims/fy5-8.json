@@ -159,5 +159,11 @@
   "expected": 1,
   "tol": 0,
   "note": "adapter reset: x = 0, spring B, only the current point"
+ },
+ {
+  "expr": "(async () => { const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; const W=(ms)=>new Promise(r=>setTimeout(r,ms)); I(S[0],'B'); I(R[0],0.2); await W(300); const c=document.querySelector('#sim-root canvas'), k=c.width/600, d=c.getContext('2d').getImageData(Math.round(463*k),Math.round(274*k),1,1).data; return d[1]>d[0]+20 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the potential-energy triangle is green (B 1039)"
  }
 ]

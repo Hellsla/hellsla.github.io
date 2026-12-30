@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b9882c7e7bed8b24
+CONTENT-HASH: f89b35b1b25b1f96
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md L3-03 (r_α : r_p) Kaava — the chain goes from $qvB = mv^2/r$ to $r = \tfrac{1}{B}\sqrt{2mU/q}$ without the rows $v = \sqrt{2qU/m}$ and $r = mv/(qB)$ that L3-01 shows (carried). — Add the two rows.
+- solutions.md:187 (r² against U, Periaate) — the only place where the change to |q| was missed; the Kaava step two rows below has |q| — "josta $v = qBr : m$" → "josta $v = |q|Br : m$".
 
 ## Checked
-- Delta: only fy7-2-L2-11 was added (exercises.json, solutions.md, answers.py). The four pick-* figures are teacher-approved and not mine to judge.
-- L2-11 model: $eU = \tfrac12 mv^2$, then $evB = mv^2/r$, so $r = \tfrac1B\sqrt{2mU/e}$. Derived symbolically before any numbers. Conditions stated: start from rest, homogeneous field, $v \perp B$, nonrelativistic ($v/c = 3{,}4\,\%$).
-- Recomputed: $v = 1{,}027\cdot10^{7}\,\text{m/s}$, $r = 5{,}84\cdot10^{-2}\,\text{m}$, giving $10^{-1}\,\text{m}$ (the cut at 3 and the $\sqrt{10}$ convention agree). R2: $B = 0{,}95\ldots1{,}05\,\text{mT}$ gives $5{,}56\ldots6{,}15\cdot10^{-2}\,\text{m}$, the same decade. R1: the mantissa 5,8 is outside 2,5…3,5.
-- Distractors recomputed: mT taken as T gives $5{,}8\cdot10^{-5}\,\text{m}$, so $10^{-4}$. The proton mass gives $2{,}50\,\text{m}$, so $10^{0}$. Rounding 5,8 down gives $10^{-2}$. Each lands in its option under both conventions, and each feedback is right.
-- Reasons: $v = eU/m$ gives $5{,}28\cdot10^{13}\,\text{m/s}$ and $r = U/B = 3{,}0\cdot10^{5}\,\text{m}$, both right. $r \propto \sqrt m$ is right. Exactly one correct choice and one correct reason.
-- The head estimate ($2eU \approx 10^{-16}\,\text{J}$, $v \approx 10^{7}\,\text{m/s}$, $r \approx 0{,}06\,\text{m}$) is sound. The notation $r = mv : (eB)$ matches the lesson's $r = mv : (|q|B)$.
-- answers.py asserts run and pass. The hash was the same at the start and the end.
+- Delta review: only the diff and the tasks it touches were judged; the rest stands as approved earlier.
+- |q| in F = |q|vB, r = mv : (|q|B), T = 2πm : (|q|B) and in the velocity selector is right for both signs and matches the lesson; "varauksen suuruus" is right for the electron.
+- q without bars remains in qU and in r = (1/B)√(2mU/q), used only for positive ions, where |q| = q: no error.
+- L1-02 7.58 mm, L1-07 0.4265 mT, L1-08 1.786 ns recomputed; r = 1.4215 mm, and its circumference over the speed gives 1.786 ns.
+- Cyclotron: v = 1.915 · 10⁷ m/s, E_k = 3.07 · 10⁻¹³ J, period 6.56 · 10⁻⁸ s, v : c = 0.064; the answer 1.92 · 10⁷ m/s is the same value rounded.
+- 32 · 9.61 · 10⁻¹⁵ J = 3.08 · 10⁻¹³ J, "lähes sama" is right.
+- Order of magnitude: the limit of about 3 (√10 ≈ 3.2) is the rule the FY1 chapter teaches; 5.8 cm → 10⁻¹ m.
+- "elektronin nopeus on kohtisuorassa" is right: a direction belongs to the velocity.
+- answers.py runs. Hash identical at the start and the end.

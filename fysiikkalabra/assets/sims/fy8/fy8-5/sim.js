@@ -30,7 +30,7 @@ new p5((p) => {
 
   // --- the threshold density that encloses probability p: cells of a (r, mu) grid sorted by density ---
   function makeThresholds(orb) {
-    const nr = 1500, nmu = orb === '2p' ? 160 : 1, rmax = 40, dr = rmax / nr, f = DENS[orb];
+    const nmu = orb === '2p' ? 160 : 1, nr = nmu === 1 ? 40000 : 1500, rmax = 40, dr = rmax / nr, f = DENS[orb];
     const d = new Float64Array(nr * nmu), w = new Float64Array(nr * nmu);
     let tot = 0;
     for (let i = 0; i < nr; i++) {

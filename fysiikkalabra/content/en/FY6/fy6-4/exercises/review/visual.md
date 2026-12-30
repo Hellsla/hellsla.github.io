@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cdf30d1f28121f1a
-SCOPE: delta numbers from 934ed52fd84979e7 base a2442fe
+CONTENT-HASH: d61257bc6592f749
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] 4-21 solution (L3-3) — the last Formula row still writes $R_1/2$ with a slash inside a fraction — write the nested fraction or a colon.
-- [Minor] Formula blocks with fractions in every row (4-21, 4-13) are tight vertically; shared mathlayout row spacing, not a per-lesson fix.
+- [Minor] figure:fy6-4/task-parallel, task-mixed (4-17, 4-18) — a hairline gap remains between the upper wire end and the long (+) plate (visible when zoomed; the removed white patch had the same extent) — end the wires at the plates (cy−8 and cy+8) at the next figure change.
 
 ## Checked
-- Diff `git diff a2442fe -- content/en/FY6/fy6-4/exercises` read: 11 Formula blocks only, bare $\Sigma U$/$\Sigma I$ labels removed, rows read `X &= ...`.
-- Captures (content/en/FY6/fy6-4/review/shots) opened: open-exercises-L3-1280-3 (4-21, longest block: equals signs in one column, nothing clipped) and the earlier L1/L2/L3 open-solution captures (4-1, 4-10, 4-13, L3-6 corrected circuit); layout survived.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 4-15 (L2-07), 4-17 (L2-09), 4-18 (L3-01), with zoomed crops of both batteries.
+- Changed values 24.14 and 0.02476 render cleanly; without the white rectangle the battery symbol sits on the paper with no patch, no wire between the plates, signs legible. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 (English text) · accessibility 5

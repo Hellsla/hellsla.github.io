@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "De Broglie wavelength of an electron",
+ "variantit": {
+  "debroglie-v": {
+   "tilanne": {
+    "rako": "In an electron double-slit experiment each electron moves at a speed of ${{v}}\\cdot10^{6}\\,\\text{m/s}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and the electron mass is $m_\\text{e}=9.109\\cdot10^{-31}\\,\\text{kg}$.",
+    "putki": "In a vacuum tube the electrons of a beam move at a speed of ${{v}}\\cdot10^{6}\\,\\text{m/s}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and the electron mass is $m_\\text{e}=9.109\\cdot10^{-31}\\,\\text{kg}$.",
+    "kide": "In a crystal diffraction experiment electrons hit a thin crystal at a speed of ${{v}}\\cdot10^{6}\\,\\text{m/s}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and the electron mass is $m_\\text{e}=9.109\\cdot10^{-31}\\,\\text{kg}$."
+   },
+   "kysymys": "What is the de Broglie wavelength of the electron in $\\text{pm}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\cdot10^{6}\\,\\text{m/s}$, $h$ and $m_\\text{e}$. Asked: the wavelength $\\lambda$ in $\\text{pm}$.",
+    "**Principle.** A moving particle has a de Broglie wavelength that is shorter the larger the momentum of the particle is.",
+    "**Formula.** $\\lambda=\\dfrac{h}{p}$ and $p=m_\\text{e}v$, so $\\lambda=\\dfrac{h}{m_\\text{e}v}$.",
+    "**Conversions.** $1\\,\\text{pm}=10^{-12}\\,\\text{m}$. The speed is already in $\\text{m/s}$ when the power of ten is included.",
+    "**Substitution.** $\\begin{aligned}\\lambda&=\\dfrac{6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}}{9.109\\cdot10^{-31}\\,\\text{kg}\\cdot v}\\\\v&={{v}}\\cdot10^{6}\\,\\text{m/s}\\end{aligned}$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{pm}$. The given values have three significant figures, so the answer has three.",
+    "**Reasonableness.** The wavelength is of the order of atomic sizes ($10^{-10}\\,\\text{m}$), so it can show up as diffraction in a crystal. The speed is below $4\\,\\%$ of the speed of light, so no relativistic correction is needed."
+   ]
+  },
+  "debroglie-u": {
+   "tilanne": {
+    "tykki": "In an electron gun an electron is accelerated from rest through a voltage of ${{U}}\\,\\text{V}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and the electron mass is $m_\\text{e}=9.109\\cdot10^{-31}\\,\\text{kg}$. The elementary charge is $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "pinta": "A crystal surface is studied with electrons accelerated from rest through a voltage of ${{U}}\\,\\text{V}$. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and the electron mass is $m_\\text{e}=9.109\\cdot10^{-31}\\,\\text{kg}$. The elementary charge is $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "putki": "In a diffraction tube an electron is accelerated from rest through a voltage of ${{U}}\\,\\text{V}$ before it hits a graphite film. The Planck constant is $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and the electron mass is $m_\\text{e}=9.109\\cdot10^{-31}\\,\\text{kg}$. The elementary charge is $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the de Broglie wavelength of the electron in $\\text{pm}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $h$, $m_\\text{e}$ and $e$. Asked: the wavelength $\\lambda$ in $\\text{pm}$.",
+    "**Principle.** The electric field does work $eU$ on the electron, which becomes kinetic energy. The momentum follows from the kinetic energy, and the de Broglie wavelength from the momentum.",
+    "**Formula.** $eU=\\dfrac{p^2}{2m_\\text{e}}$, so $p=\\sqrt{2m_\\text{e}eU}$ and $\\lambda=\\dfrac{h}{p}=\\dfrac{h}{\\sqrt{2m_\\text{e}eU}}$.",
+    "**Conversions.** $1\\,\\text{pm}=10^{-12}\\,\\text{m}$. The other units are SI units.",
+    "**Substitution.** $\\begin{aligned}\\lambda&=\\dfrac{6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}}{\\sqrt{D}}\\\\D&=2\\cdot9.109\\cdot10^{-31}\\,\\text{kg}\\\\&\\quad\\cdot1.602\\cdot10^{-19}\\,\\text{C}\\cdot{{U}}\\,\\text{V}\\end{aligned}$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{pm}$. The given values have three significant figures, so the answer has three.",
+    "**Reasonableness.** The wavelength is of the order of atomic sizes, so the electrons can diffract in a crystal. A larger voltage would give a shorter wavelength."
+   ]
+  }
+ },
+ "virheet": {
+  "db-v-ei-potenssia": "The power of ten $10^{6}$ is missing from the speed. Substitute the whole speed, including $10^{6}$.",
+  "db-v-metreina": "The result is in metres. Convert it to picometres: $1\\,\\text{pm}=10^{-12}\\,\\text{m}$.",
+  "db-v-kaanteinen": "The division is the wrong way round. The de Broglie wavelength is $\\lambda=h/p$, with $p$ in the denominator.",
+  "db-u-ei-kaksi": "The factor 2 is missing under the root. Since $eU=p^2/(2m_\\text{e})$, the momentum is $p=\\sqrt{2m_\\text{e}eU}$.",
+  "db-u-ei-juurta": "The square root is missing. The momentum is $p=\\sqrt{2m_\\text{e}eU}$, not $2m_\\text{e}eU$.",
+  "db-u-metreina": "The result is in metres. Convert it to picometres: $1\\,\\text{pm}=10^{-12}\\,\\text{m}$."
+ }
+}

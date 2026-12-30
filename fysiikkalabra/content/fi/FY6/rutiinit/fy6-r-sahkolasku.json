@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "Sähkölaskun energia",
+ "variantit": {
+  "tunnit": {
+   "tilanne": "Laitteen teho on ${{P}}\\,\\text{kW}$, ja se on päällä ${{t}}\\,\\text{h}$ vuorokaudessa.",
+   "kysymys": "Kuinka paljon sähköenergiaa laite käyttää $30$ vuorokaudessa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{kW}$, ${{t}}\\,\\text{h}$ vuorokaudessa ja $30$ vuorokautta. Kysytty: energia $E$.",
+    "**Periaate.** Energia on tehon ja käyttöajan tulo.",
+    "**Kaava.** $E=Pt$, jossa $t$ on koko käyttöaika.",
+    "**Muunnos.** Teho on kilowatteina ja aika tunteina, joten energia saadaan suoraan kilowattitunteina.",
+    "**Sijoitus.** $E=30\\cdot {{P}}\\,\\text{kW}\\cdot {{t}}\\,\\text{h}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kWh}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Suurempi teho tai pidempi käyttö kuluttaa enemmän energiaa."
+   ],
+   "kuva_alt": "Piirros: lämmityspatteri, kello ja sähkömittari."
+  },
+  "minuutit": {
+   "tilanne": "Laitteen teho on ${{P}}\\,\\text{kW}$, ja se on päällä ${{t}}\\,\\text{min}$ vuorokaudessa.",
+   "kysymys": "Kuinka paljon sähköenergiaa laite käyttää $30$ vuorokaudessa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{kW}$, ${{t}}\\,\\text{min}$ vuorokaudessa ja $30$ vuorokautta. Kysytty: energia $E$.",
+    "**Periaate.** Energia on tehon ja käyttöajan tulo.",
+    "**Kaava.** $E=Pt$, jossa $t$ on koko käyttöaika.",
+    "**Muunnos.** Aika muunnetaan tunneiksi: $1\\,\\text{h}=60\\,\\text{min}$.",
+    "**Sijoitus.** $E=30\\cdot {{P}}\\,\\text{kW}\\cdot\\dfrac{ {{t}} }{60}\\,\\text{h}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kWh}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Suurempi teho tai pidempi käyttö kuluttaa enemmän energiaa."
+   ],
+   "kuva_alt": "Piirros: lämmityspatteri, kello ja sähkömittari."
+  }
+ },
+ "virheet": {
+  "tunnit-vrk": "Tämä on yhden vuorokauden energia. Kysytään $30$ vuorokautta.",
+  "minuutit-vrk": "Tämä on yhden vuorokauden energia. Kysytään $30$ vuorokautta.",
+  "minuutit-min": "Minuutit on käytetty tunteina. Muunna ensin aika tunneiksi."
+ }
+}

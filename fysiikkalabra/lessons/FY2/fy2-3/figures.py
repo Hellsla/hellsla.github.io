@@ -9,8 +9,8 @@ from herolib import grad, steel
 
 def hero():
     """The chapter's opening illustration: a powerful kettle on for minutes, a small lamp on all evening, and the electricity meter between them."""
-    f = H.hero("fy23-hero", "Kuvitus: keittiössä vasemmalla höyryävä vedenkeitin, jonka yllä kello näyttää lyhyttä aikaa, ja oikealla pieni "
-               "pöytävalaisin, jonka yllä kello näyttää pitkää aikaa. Keskellä seinällä sähkömittari, josta johto kulkee laitteille.")
+    f = H.hero("fy23-hero", "Kuvitus: keittiössä vasemmalla höyryävä vedenkeitin, jonka vieressä kello näyttää lyhyttä aikaa, ja oikealla pieni "
+               "pöytävalaisin, jonka vieressä kello näyttää pitkää aikaa. Keskellä seinällä sähkömittari, josta johto kulkee laitteille.")
     H.tiles(f, 400)
     f.rect(0, 400, 1200, 26, RULE, INK, 3); f.rect(0, 426, 1200, 174, RULE_LIGHT)
     for x in (300, 600, 900): f.line(x, 426, x, 600, INK, 2)
@@ -66,7 +66,6 @@ def bars():
         f.tex(30, y, rf"\text{{{name}}},\ P = {p}\,\text{{W}}", "start")
         f.rect(30, y + 18, p * scale, 32, HEAT_LIGHT, HEAT, 1.5, 3)   # one flat colour, as fy2-6/fi-bars (teacher 2026-11-11)
         f.tex(30 + p * scale + 12, y + 34, rf"{p}\,\text{{J}}", "start")
-    f.line(30, 306, 570, 306, "#c9c2b2", 1.5, "6 5")
     return f.svg()
 
 
@@ -105,8 +104,27 @@ def graph_ab():
     f.tex(ax.X(80) + 14, ax.Y(40), r"\text{B}", "start", COLD, w=30)
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import HEAT, HEAT_LIGHT, MUTED
 
-FIGURES = {"hero": hero, "bars": bars, "graph": graph, "graph-ab": graph_ab}
+
+def kwh():
+    f = _fl.Fig("d2-kwh", 620, "Kaksi (t, P)-kuvaajaa samassa mittakaavassa. Ylemmässä 2 kW:n teho vaikuttaa puoli tuntia: "
+            "kapea ja korkea suorakulmio. Alemmassa 0,1 kW:n teho vaikuttaa kymmenen tuntia: leveä ja matala "
+            "suorakulmio. Kummankin pinta-ala on 1 kWh.")
+    for k, (top, P, t, lab) in enumerate(((40, 2.0, 0.5, r"2\,\text{kW} \cdot 0{,}5\,\text{h} = 1\,\text{kWh}"),
+                                          (350, 0.1, 10, r"0{,}1\,\text{kW} \cdot 10\,\text{h} = 1\,\text{kWh}"))):
+        ax = _fl.Axes(f, (80, top + 220), (500, top + 20), x=(0, 10), y=(0, 2), xticks=[2, 4, 6, 8, 10], yticks=[1, 2],
+                  xlabel=r"t\ (\text{h})", ylabel=r"P\ (\text{kW})")
+        f.rect(ax.X(0), ax.Y(P), ax.X(t) - ax.X(0), ax.Y(0) - ax.Y(P), HEAT_LIGHT, HEAT, 2)
+        f.tex(ax.X(5.5), ax.Y(1.4), lab, "middle", bg=True)
+        f.line(ax.X(3.0), ax.Y(1.2), ax.X(t) + 4 if k == 0 else ax.X(3.0), ax.Y(1.0) if k == 0 else ax.Y(P) - 4, MUTED, 1.5)
+    return f.svg()
+
+
+FIGURES = {"kwh": kwh, "hero": hero, "bars": bars, "graph": graph, "graph-ab": graph_ab}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "graph": "reveals: the power of each line printed beside it and the slope triangle 40 kJ in 20 s",

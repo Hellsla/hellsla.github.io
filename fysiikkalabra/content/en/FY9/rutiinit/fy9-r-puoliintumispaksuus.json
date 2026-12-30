@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "nimi": "Half-value thickness",
+ "variantit": {
+  "neljasosa": {
+   "tilanne": {
+    "lyijy": "In lead, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A lead plate weakens the radiation.",
+    "betoni": "In concrete, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A concrete wall weakens the radiation.",
+    "vesi": "In water, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A layer of water weakens the radiation."
+   },
+   "kysymys": "How thick must the layer be for the intensity of the radiation to fall to a quarter? Give the answer in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d_{1/2}={{dp}}\\,\\text{cm}$. Asked: the thickness $d$ of the layer.",
+    "**Principle.** A layer one half-value thickness thick halves the intensity of gamma radiation. So after $n$ such layers the fraction $\\left(\\tfrac12\\right)^n$ is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$, so $n=2$. The thickness is $d=nd_{1/2}$.",
+    "**Conversions.** None needed: the thicknesses are in centimetres.",
+    "**Substitution.** $d=2\\cdot{{dp}}\\,\\text{cm}$",
+    "**Answer.** $d={{a}}\\,\\text{cm}$. The half-value thickness has 2 significant figures, so the answer has 2.",
+    "**Reasonableness.** The intensity halves step by step: $\\tfrac1{2}, \\tfrac1{4}$. The layer is thicker than one half-value thickness of ${{dp}}\\,\\text{cm}$."
+   ]
+  },
+  "kahdeksasosa": {
+   "tilanne": {
+    "lyijy": "In lead, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A lead plate weakens the radiation.",
+    "betoni": "In concrete, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A concrete wall weakens the radiation.",
+    "vesi": "In water, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A layer of water weakens the radiation."
+   },
+   "kysymys": "How thick must the layer be for the intensity of the radiation to fall to one eighth? Give the answer in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d_{1/2}={{dp}}\\,\\text{cm}$. Asked: the thickness $d$ of the layer.",
+    "**Principle.** A layer one half-value thickness thick halves the intensity of gamma radiation. So after $n$ such layers the fraction $\\left(\\tfrac12\\right)^n$ is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$, so $n=3$. The thickness is $d=nd_{1/2}$.",
+    "**Conversions.** None needed: the thicknesses are in centimetres.",
+    "**Substitution.** $d=3\\cdot{{dp}}\\,\\text{cm}$",
+    "**Answer.** $d={{a}}\\,\\text{cm}$. The half-value thickness has 2 significant figures, so the answer has 2.",
+    "**Reasonableness.** The intensity halves step by step: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}$. The layer is thicker than one half-value thickness of ${{dp}}\\,\\text{cm}$."
+   ]
+  },
+  "kuudestoistaosa": {
+   "tilanne": {
+    "lyijy": "In lead, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A lead plate weakens the radiation.",
+    "betoni": "In concrete, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A concrete wall weakens the radiation.",
+    "vesi": "In water, the half-value thickness of gamma radiation is ${{dp}}\\,\\text{cm}$. A layer of water weakens the radiation."
+   },
+   "kysymys": "How thick must the layer be for the intensity of the radiation to fall to one sixteenth? Give the answer in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d_{1/2}={{dp}}\\,\\text{cm}$. Asked: the thickness $d$ of the layer.",
+    "**Principle.** A layer one half-value thickness thick halves the intensity of gamma radiation. So after $n$ such layers the fraction $\\left(\\tfrac12\\right)^n$ is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$, so $n=4$. The thickness is $d=nd_{1/2}$.",
+    "**Conversions.** None needed: the thicknesses are in centimetres.",
+    "**Substitution.** $d=4\\cdot{{dp}}\\,\\text{cm}$",
+    "**Answer.** $d={{a}}\\,\\text{cm}$. The half-value thickness has 2 significant figures, so the answer has 2.",
+    "**Reasonableness.** The intensity halves step by step: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}, \\tfrac1{16}$. The layer is thicker than one half-value thickness of ${{dp}}\\,\\text{cm}$."
+   ]
+  },
+  "puoliintumispaksuus": {
+   "tilanne": {
+    "lyijy": "The intensity of gamma radiation falls to one eighth behind a lead plate that is ${{d}}\\,\\text{cm}$ thick.",
+    "betoni": "The intensity of gamma radiation falls to one eighth behind a concrete wall that is ${{d}}\\,\\text{cm}$ thick.",
+    "vesi": "The intensity of gamma radiation falls to one eighth behind a layer of water that is ${{d}}\\,\\text{cm}$ thick."
+   },
+   "kysymys": "What is the half-value thickness of the gamma radiation in this material? Give the answer in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d={{d}}\\,\\text{cm}$. Asked: the half-value thickness $d_{1/2}$.",
+    "**Principle.** A layer one half-value thickness thick halves the intensity of gamma radiation. So after $n$ such layers the fraction $\\left(\\tfrac12\\right)^n$ is left.",
+    "**Formula.** $\\left(\\tfrac12\\right)^n=\\tfrac18$, so $n=3$. From $d=nd_{1/2}$ we get $d_{1/2}=\\dfrac{d}{n}$.",
+    "**Conversions.** None needed: the thicknesses are in centimetres.",
+    "**Substitution.** $d_{1/2}=\\dfrac{ {{d}}\\,\\text{cm} }{3}$",
+    "**Answer.** $d_{1/2}={{a}}\\,\\text{cm}$. The given thickness has 3 significant figures, so the answer has 3.",
+    "**Reasonableness.** Three half-value thicknesses add up to $3\\cdot{{a}}\\,\\text{cm}\\approx{{d}}\\,\\text{cm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "neljasosa-nimittaja": "You multiplied the half-value thickness by the denominator of the fraction. The number of layers is the exponent $n$ in $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$.",
+  "neljasosa-jaettu": "You divided the half-value thickness. Each halving needs one more half-value thickness: $d=nd_{1/2}$.",
+  "neljasosa-yksi-liikaa": "You counted one layer too many. The radiation before the material is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kahdeksasosa-nimittaja": "You multiplied the half-value thickness by the denominator of the fraction. The number of layers is the exponent $n$ in $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$.",
+  "kahdeksasosa-jaettu": "You divided the half-value thickness. Each halving needs one more half-value thickness: $d=nd_{1/2}$.",
+  "kahdeksasosa-yksi-liikaa": "You counted one layer too many. The radiation before the material is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kuudestoistaosa-nimittaja": "You multiplied the half-value thickness by the denominator of the fraction. The number of layers is the exponent $n$ in $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$.",
+  "kuudestoistaosa-jaettu": "You divided the half-value thickness. Each halving needs one more half-value thickness: $d=nd_{1/2}$.",
+  "kuudestoistaosa-yksi-liikaa": "You counted one layer too many. The radiation before the material is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "d-kerrottu": "You multiplied the thickness. The given layer contains several half-value thicknesses, so one is thinner than the whole layer: $d_{1/2}=d/n$.",
+  "d-nimittaja": "You divided the thickness by the denominator of the fraction. The divisor is the number of halvings $n$, found from $\\left(\\tfrac12\\right)^n=\\tfrac18$.",
+  "d-yksi-liikaa": "You counted one halving too many. The radiation before the material is not a halving: count only the halvings, $1\\to\\tfrac12\\to\\dots$"
+ }
+}

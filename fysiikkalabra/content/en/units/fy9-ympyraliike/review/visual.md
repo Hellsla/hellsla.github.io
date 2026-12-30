@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5b197db226a82089
+CONTENT-HASH: 804ac6c31891f872
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review (23.12.2026) of the geostationary-orbit figure (polar view, Earth, dish, labels) and its description, 24.0 h in aineisto-geo; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
+- [Minor] figure fy9yl-geo (lessons/units/fy9-ympyraliike/figures.py, size=20 and size=22 labels) — the new "seen from above the North Pole" and "6 h later" labels are small and grey at 360 px (still readable) — raise both to size 24.
 
 ## Checked
-- Changed criteria texts in packet-en.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
+- 360 px captures, theory card with the figure ("seen from above the North Pole" clear of the orbit), aineisto-geo opened.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

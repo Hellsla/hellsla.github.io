@@ -93,14 +93,14 @@ The same speed is found by first calculating the speed of A and then the time th
 **Reasonableness:** The result is close to the table value $9.81\,\text{m/s}^2$. Calculating from the first measurement by simple division, $\dfrac{9.7\,\text{m/s}}{1.0\,\text{s}} = 9.7\,\text{m/s}^2$, and from the second, $\dfrac{29.3\,\text{m/s}}{3.0\,\text{s}} = 9.8\,\text{m/s}^2$, gives almost the same, so the measurements fit a straight line through the origin.
 
 ## fy1-6-L3-01
-**Given:** two balls in a vacuum, masses $m_1 = 0.50\,\text{kg}$ and $m_2 = 4.0\,\text{kg}$, both start from rest, $t = 1.5\,\text{s}$
-**Find:** the ratio of the speeds $\dfrac{v_2}{v_1}$ (no unit)
-**Principle:** In a vacuum there is no air resistance, so both balls are in free fall. The acceleration of free fall $g$ is the same for all objects regardless of mass, so the speed of each is $g\,t$.
-**Formula:** $$\begin{aligned} v_1 &= g\,t \\ v_2 &= g\,t \\ \dfrac{v_2}{v_1} &= \dfrac{g\,t}{g\,t} \\ &= 1 \end{aligned}$$
+**Given:** two balls in a vacuum, masses $0.50\,\text{kg}$ and $4.0\,\text{kg}$, both start from rest; the heavier one starts $0.50\,\text{s}$ after the lighter one and has fallen for $t_2 = 1.5\,\text{s}$
+**Find:** the difference of the speeds $\Delta v = v_1 - v_2$ in $\text{m/s}$ (lighter $v_1$, heavier $v_2$) and whether the difference changes
+**Principle:** In a vacuum there is no air resistance, so both balls are in free fall. The acceleration of free fall $g$ does not depend on mass, so the speed of each is $g$ times the ball's own fall time. The lighter ball has fallen $0.50\,\text{s}$ longer: $t_1 = 2.0\,\text{s}$.
+**Formula:** $$\begin{aligned} \Delta v &= v_1 - v_2 \\ &= g\,t_1 - g\,t_2 \\ &= g\,(t_1 - t_2) \end{aligned}$$
 **Conversions:** The times are in seconds, and the masses are not needed in the calculation. No conversions are needed.
-**Substitution:** $v_1 = v_2 = 9.81\,\text{m/s}^2 \cdot 1.5\,\text{s} = 14.715\,\text{m/s}$, so $\dfrac{v_2}{v_1} = \dfrac{14.715\,\text{m/s}}{14.715\,\text{m/s}} = 1.0$
-**Answer:** $1.0$, that is, the speeds are equal. The ratio is exactly one, because the speed of each ball is $g\,t$ and the mass does not appear in the formula. So the result does not depend on the precision of the time $1.5\,\text{s}$.
-**Reasonableness:** If the heavier ball fell faster, mass would have to appear in the formula, but the formula $v = g\,t$ has no mass. This matches the hammer and feather experiment on the Moon, where the objects hit the ground at the same time.
+**Substitution:** $v_1 = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s} = 19.62\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 1.5\,\text{s} = 14.715\,\text{m/s}$, so $\Delta v = 4.905\,\text{m/s}$
+**Answer:** $4.9\,\text{m/s}$, two significant figures. The difference does not change as the fall continues: $t_1 - t_2$ is always $0.50\,\text{s}$, so $\Delta v = g \cdot 0.50\,\text{s}$.
+**Reasonableness:** Both speeds increase by the same amount every second, so the difference stays what it was when the heavier ball started: $9.81\,\text{m/s}^2 \cdot 0.50\,\text{s} \approx 4.9\,\text{m/s}$. Mass does not appear in the formula.
 
 ## fy1-6-L3-02
 **Given:** the planet has no atmosphere, the stone starts from rest, $v_1 = 14.8\,\text{m/s}$ at the moment $t_1 = 4.0\,\text{s}$, desired speed $v_2 = 30.0\,\text{m/s}$
@@ -125,7 +125,7 @@ The same speed is found by first calculating the speed of A and then the time th
 ## fy1-6-L1-06
 **Find:** whether the hammer or the feather hits the surface of the Moon first, or whether they hit it at the same time.
 **Principle:** The Moon has no atmosphere, so there is no air resistance and the objects are in free fall. In free fall the speed of an object that starts from rest is $v = g\,t$, and the acceleration of free fall $g$ is the same for all objects regardless of mass.
-**Model answer:** The hammer and the feather hit the ground at the same time. The speed of both increases by the same amount every second ($1.62\,\text{m/s}$ on the Moon), so they have the same speed the whole way. On Earth the feather falls more slowly only because air slows a light, wide object the most.
+**Model answer:** The hammer and the feather hit the ground at the same time. The speed of both increases by the same amount every second ($1.62\,\text{m/s}$ on the Moon), so their speeds are equal at every moment. On Earth the feather falls more slowly only because air slows a light, wide object the most.
 
 ## fy1-6-L1-07
 **Find:** what the slope $9.8\,\text{m/s}^2$ of the $(t, v)$ line tells.
@@ -199,7 +199,7 @@ The speed $2.00\,\text{m/s}$ corresponds to a falling time of $\dfrac{2.00\,\tex
 The filter paper is light and wide, so air slows it: its graph first lies on the same line but then bends downward from it and levels off to an almost constant speed of $1.5\,\text{m/s}$, because air resistance grows as the speed grows and finally almost cancels the increase in speed.
 **Reading the graph:** At the moment $0.05\,\text{s}$ the point of the paper is on the line of the ball, but at the moment $0.10\,\text{s}$ the speed of the paper $0.93\,\text{m/s}$ is already $\dfrac{0.98 - 0.93}{0.98} \approx 5\,\%$ below the value of the model $0.98\,\text{m/s}$.
 
-The criterion is taken to be a deviation of more than $5\,\%$. After the moment $0.30\,\text{s}$ the speed of the paper hardly increases any more, although the speed of the ball keeps increasing.
+According to the criterion of the task, the model stops being valid when the deviation is more than $5\,\%$. After the moment $0.30\,\text{s}$ the speed of the paper hardly increases any more, although the speed of the ball keeps increasing.
 **Formula:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ v_\text{model} &= g\,t \\ \text{shortfall} &= \dfrac{v_\text{model} - v_\text{paper}}{v_\text{model}}\cdot 100\,\% \end{aligned}$$
 **Conversions:** Not needed: the speeds are in $\text{m/s}$ and the times in $\text{s}$.
 **Substitution:** $v_\text{model} = 9.81\,\text{m/s}^2 \cdot 0.40\,\text{s} = 3.924\,\text{m/s}$. The difference is $$\begin{aligned} &3.924\,\text{m/s} - 1.49\,\text{m/s} \\ &= 2.434\,\text{m/s} \end{aligned}$$, so
@@ -217,8 +217,8 @@ Air resistance affects the ball little, so the model is valid for it over the wh
 The change in speed $\Delta v$ and the time difference $\Delta t$ do not depend on the zero point of the clock, because $t_0$ cancels in the difference. Therefore $g = \dfrac{\Delta v}{\Delta t}$ is the correct method.
 **Formula:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v_2 - v_1}{t_2 - t_1} \\ t_\text{fall} &= \dfrac{v}{g} \\ t_0 &= t - t_\text{fall} \\ &= t - \dfrac{v}{g} \end{aligned}$$
 **Conversions:** Not needed: the speeds are in $\text{m/s}$ and the times in $\text{s}$.
-**Substitution:** The quotients: $\dfrac{4.9}{0.65} = 7.5$, $\dfrac{14.7}{1.65} = 8.9$ and $\dfrac{24.5}{2.65} = 9.2$ (unit $\text{m/s}^2$); they approach the value $9.8$ as the clock reading grows. The slope: $g = \dfrac{24.5\,\text{m/s} - 4.9\,\text{m/s}}{2.65\,\text{s} - 0.65\,\text{s}} = \dfrac{19.6\,\text{m/s}}{2.00\,\text{s}} = 9.8\,\text{m/s}^2$, and the pairs $(1)$ and $(2)$ and also $(2)$ and $(3)$ give the same value. The real falling time in the first row is $\dfrac{4.9\,\text{m/s}}{9.8\,\text{m/s}^2} = 0.50\,\text{s}$, so $t_0 = 0.65\,\text{s} - 0.50\,\text{s} = 0.15\,\text{s}$.
-**Answer:** $t_0 = 0.15\,\text{s}$, two significant figures as in the clock readings. The acceleration of free fall is $9.8\,\text{m/s}^2$. The quotients $\dfrac{v}{t}$ are too small, because the clock reading is always $0.15\,\text{s}$ too large, and the error affects the short reading most.
+**Substitution:** The quotients: $\tfrac{4.9}{0.65} = 7.5$, $\tfrac{14.7}{1.65} = 8.9$ and $\tfrac{24.5}{2.65} = 9.2$ (unit $\text{m/s}^2$); they approach the value $9.8$ as the clock reading grows. The slope: $g = \dfrac{24.5\,\text{m/s} - 4.9\,\text{m/s}}{2.65\,\text{s} - 0.65\,\text{s}} = \dfrac{19.6\,\text{m/s}}{2.00\,\text{s}} = 9.8\,\text{m/s}^2$, and the pairs $(1)$ and $(2)$ and also $(2)$ and $(3)$ give the same value. The real falling time in the first row is $\dfrac{4.9\,\text{m/s}}{9.8\,\text{m/s}^2} = 0.50\,\text{s}$, so $t_0 = 0.65\,\text{s} - 0.50\,\text{s} = 0.15\,\text{s}$.
+**Answer:** $t_0 = 0.15\,\text{s}$, two decimal places like the clock readings: in a difference the number of decimal places decides. The acceleration of free fall is $9.8\,\text{m/s}^2$. The quotients $\dfrac{v}{t}$ are too small, because the clock reading is always $0.15\,\text{s}$ too large, and the error affects the short reading most.
 
 The slope works, because the change in speed and the time difference do not depend on the zero point of the clock.
 **Reasonableness:** The clock error is the same in every row: the real falling times are $0.50\,\text{s}$, $1.50\,\text{s}$ and $2.50\,\text{s}$, and $9.8 \cdot 2.50 = 24.5\,\text{m/s}$ matches the third row. The result $9.8\,\text{m/s}^2$ is close to the known value $9.81\,\text{m/s}^2$.
@@ -231,14 +231,14 @@ The slope works, because the change in speed and the time difference do not depe
 The result is the same as the speed of the heavier ball given in the task, $19.6\,\text{m/s}$.
 
 ## fy1-6-L1-09
-**Given:** time $t = 3.0\,\text{s}$, initial speed $0$; from the table (MAFY table, Aurinkokunta, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$
-**Find:** speed $v$ in $\text{m/s}$
+**Given:** speed $v = 4.0\,\text{m/s}$, initial speed $0$; from the table (MAFY table, Aurinkokunta, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$
+**Find:** time $t$ in $\text{s}$
 **Principle:** There is no air resistance, so the hammer is in free fall and starts from rest. Its speed then grows steadily and $v = gt$.
-**Formula:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v}{t} \\ v &= g\,t \end{aligned}$$
+**Formula:** $$\begin{aligned} v &= g\,t \\ t &= \dfrac{v}{g} \end{aligned}$$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
-**Substitution:** $v = 1.622\,\tfrac{\text{m}}{\text{s}^2} \cdot 3.0\,\text{s} = 4.866\,\tfrac{\text{m}}{\text{s}}$
-**Answer:** $4.9\,\text{m/s}$, two significant figures as in the time $3.0\,\text{s}$. The answer is accepted within about $\pm 4\,\%$.
-**Reasonableness:** On Earth the speed would be $$\begin{aligned} &9.81\,\text{m/s}^2 \cdot 3.0\,\text{s} \\ &= 29.4\,\text{m/s} \end{aligned}$$. The Moon's free-fall acceleration is about one sixth of Earth's, so the speed is about one sixth too: $29.4\,\text{m/s} : 6 \approx 4.9\,\text{m/s}$.
+**Substitution:** $t = \dfrac{4.0\,\text{m/s}}{1.622\,\text{m/s}^2} = 2.466\,\text{s}$
+**Answer:** $2.5\,\text{s}$, two significant figures as in the speed $4.0\,\text{m/s}$. The answer is accepted within about $\pm 4\,\%$.
+**Reasonableness:** On the Moon the speed grows by about $1.6\,\text{m/s}$ every second, so in $2.5$ seconds it is about $4\,\text{m/s}$.
 
 ## fy1-6-L1-10
 **Asked:** the order of magnitude of the speed $v$ at which the pot hits the paving stones.
@@ -250,6 +250,6 @@ The result is the same as the speed of the heavier ball given in the task, $19.6
 **Conversion.** None needed: $g$ is in $\text{m/s}^2$ and $t$ in $\text{s}$, so $v$ comes out in $\text{m/s}$.
 **Formula in symbols.** $v = g\,t$.
 **Estimate in your head.** $g \approx 10\,\text{m/s}^2$ and $t = 2\,\text{s}$ give $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
-**More exact calculation.** $v = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s}$, that is $v = 19.62\,\text{m/s}$, so $1.96\cdot10^{1}\,\text{m/s}$. The factor 1.96 is below 3, so the order of magnitude is $10^{1}\,\text{m/s}$.
+**More exact calculation.** $v = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s}$, that is $v = 19.62\,\text{m/s}$, so $1.96\cdot10^{1}\,\text{m/s}$. The factor 1.96 is below 3 (the boundary is explained in chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{1}\,\text{m/s}$.
 **Answer:** $10^{1}\,\text{m/s}$.
 **Reasonableness:** With other assumptions ($t = 1.95\ldots2.05\,\text{s}$, $g = 9.81\ldots10\,\text{m/s}^2$) the speed is $19.1\ldots20.5\,\text{m/s}$, always the same order of magnitude. The result is sensible: $19.6\,\text{m/s}$ is about $71\,\text{km/h}$, and a drop of about two seconds is ordinary from a high balcony.

@@ -31,6 +31,8 @@ expect("nothing stored or sent: no form, input, textarea, script, storage or net
 expect("no names, money or promises in the page", not re.search(r"€|\bEUR\b|guarantee|prize|credit points", jaksot.json.dumps(next(p for p in d["pages"] if p["file"] == PAGE))))
 css = (jaksot.ROOT / "templates" / "site.css").read_text()
 expect("the print rules: A4 on a named page, entries kept whole, the way back and the note not printed", "@page mission-log{size:A4" in css and "page:mission-log" in css and re.search(r"@media print\{[^@]*\.ml-entry\{[^}]*break-inside:avoid", css) is not None and ".ml-note{display:none}" in css)
+expect("the named page covers the whole Mission Log page (a change of named page would put the footer on a sheet of its own)", "body:has(.ml){page:mission-log}" in css)
+expect("the Mission Log row of a lesson page is no wider than the reading column", re.search(r"\n\.ml-add\{max-width:44rem;", css) is not None)
 
 # the row of a lesson page
 p5 = next(p for p in d["pages"] if p["file"] == "transatlantic-lesson-5.html")

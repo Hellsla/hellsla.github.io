@@ -1,0 +1,20 @@
+{
+ "slides": {
+  "ominaisuudet": {
+   "cols": "c64"
+  },
+  "keskiteho": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "ydin": {
+   "cols": "c55"
+  },
+  "viikko": {
+   "class": "tight"
+  },
+  "ratk2": {
+   "class": "tight"
+  }
+ }
+}

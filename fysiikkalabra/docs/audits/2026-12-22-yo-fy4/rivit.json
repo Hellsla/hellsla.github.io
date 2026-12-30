@@ -1,0 +1,2051 @@
+[
+ {
+  "id": "2018-09-28-t9-9.1",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.1",
+  "pisteet": 5,
+  "aihe": "vesivoimalan energiamuutokset yläaltaasta turbiiniin",
+  "luvut": [
+   "fy4-15"
+  ],
+  "paaluku": "fy4-15",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t9-9.2",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.2",
+  "pisteet": 3,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t9-9.3",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.3",
+  "pisteet": 7,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t9-9.4",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.4",
+  "pisteet": 5,
+  "aihe": "vesivoimalan teho putouskorkeuden ja virtaaman avulla",
+  "luvut": [
+   "fy4-15"
+  ],
+  "paaluku": "fy4-15",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t4-4.1",
+  "kerta": "2019-03-15",
+  "tehtava": 4,
+  "nimi": "Vaunujen törmäyksiä",
+  "osa": "4.1",
+  "pisteet": 7,
+  "aihe": "vaunujen nopeudet paikan kuvaajista ennen ja jälkeen törmäyksen",
+  "luvut": [
+   "fy4-1"
+  ],
+  "paaluku": "fy4-1",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t4-4.2",
+  "kerta": "2019-03-15",
+  "tehtava": 4,
+  "nimi": "Vaunujen törmäyksiä",
+  "osa": "4.2",
+  "pisteet": 8,
+  "aihe": "liikemäärän ja liike-energian säilymisen tarkistaminen vaunukokeessa",
+  "luvut": [
+   "fy4-10"
+  ],
+  "paaluku": "fy4-10",
+  "tyyppi": "aineisto",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t5-5.1",
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "nimi": "Benji-hyppy",
+  "osa": "5.1",
+  "pisteet": 2,
+  "aihe": "benjihypyn alin kohta liikettä kuvaavan kuvaajan perusteella",
+  "luvut": [
+   "fy4-7"
+  ],
+  "paaluku": "fy4-7",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t5-5.2",
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "nimi": "Benji-hyppy",
+  "osa": "5.2",
+  "pisteet": 2,
+  "aihe": "benjiköyden löystyminen hypyn aikana",
+  "luvut": [
+   "fy4-4"
+  ],
+  "paaluku": "fy4-4",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t5-5.3",
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "nimi": "Benji-hyppy",
+  "osa": "5.3",
+  "pisteet": 2,
+  "aihe": "benjihyppääjän suurimman kiihtyvyyden ajankohta",
+  "luvut": [
+   "fy4-4"
+  ],
+  "paaluku": "fy4-4",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t5-5.4",
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "nimi": "Benji-hyppy",
+  "osa": "5.4",
+  "pisteet": 2,
+  "aihe": "benjihypyn voimien tasapaino kuvaajan perusteella",
+  "luvut": [
+   "fy4-4",
+   "fy4-5"
+  ],
+  "paaluku": "fy4-5",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t5-5.5",
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "nimi": "Benji-hyppy",
+  "osa": "5.5",
+  "pisteet": 2,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t5-5.6",
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "nimi": "Benji-hyppy",
+  "osa": "5.6",
+  "pisteet": 2,
+  "aihe": "köyden jännittyneisyys benjihypyn aikana",
+  "luvut": [
+   "fy4-4"
+  ],
+  "paaluku": "fy4-4",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t5-5.7",
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "nimi": "Benji-hyppy",
+  "osa": "5.7",
+  "pisteet": 3,
+  "aihe": "benjihyppääjän suurimman liike-energian ajankohta",
+  "luvut": [
+   "fy4-7"
+  ],
+  "paaluku": "fy4-7",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t4-4.1",
+  "kerta": "2019-09-26",
+  "tehtava": 4,
+  "nimi": "Mäenlaskua",
+  "osa": "4.1",
+  "pisteet": 7,
+  "aihe": "hiihtäjän nopeus kitkallisen mäen lopussa energiaperiaatteella",
+  "luvut": [
+   "fy4-6",
+   "fy4-8"
+  ],
+  "paaluku": "fy4-8",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t4-4.2",
+  "kerta": "2019-09-26",
+  "tehtava": 4,
+  "nimi": "Mäenlaskua",
+  "osa": "4.2",
+  "pisteet": 8,
+  "aihe": "liukumismatka tasamaalla mäen kaltevuuden funktiona",
+  "luvut": [
+   "fy4-6",
+   "fy4-8"
+  ],
+  "paaluku": "fy4-8",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t9-9.1",
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "nimi": "Tuulivoimala",
+  "osa": "9.1",
+  "pisteet": 5,
+  "aihe": "tuulivoimalan energian muuntuminen tuulesta sähköksi",
+  "luvut": [
+   "fy4-15"
+  ],
+  "paaluku": "fy4-15",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t9-9.2",
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "nimi": "Tuulivoimala",
+  "osa": "9.2",
+  "pisteet": 4,
+  "aihe": "tuulen liike-energian teho roottorin pinta-alan läpi",
+  "luvut": [
+   "fy4-7",
+   "fy4-15"
+  ],
+  "paaluku": "fy4-15",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t9-9.3",
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "nimi": "Tuulivoimala",
+  "osa": "9.3",
+  "pisteet": 3,
+  "aihe": "tuulivoimalan suurin teoreettinen hyötysuhde",
+  "luvut": [
+   "fy4-15"
+  ],
+  "paaluku": "fy4-15",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t9-9.4",
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "nimi": "Tuulivoimala",
+  "osa": "9.4",
+  "pisteet": 8,
+  "aihe": "tuulivoimalan todellinen hyötysuhde mittausdatasta",
+  "luvut": [
+   "fy4-15"
+  ],
+  "paaluku": "fy4-15",
+  "tyyppi": "aineisto",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t11-11.1",
+  "kerta": "2019-09-26",
+  "tehtava": 11,
+  "nimi": "Vaimeneva värähtely",
+  "osa": "11.1",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t11-11.2",
+  "kerta": "2019-09-26",
+  "tehtava": 11,
+  "nimi": "Vaimeneva värähtely",
+  "osa": "11.2",
+  "pisteet": 10,
+  "aihe": "pysyykö kappale värähtelevällä alustalla lepokitkan varassa",
+  "luvut": [
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t11-11.3",
+  "kerta": "2019-09-26",
+  "tehtava": 11,
+  "nimi": "Vaimeneva värähtely",
+  "osa": "11.3",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t2-2.1",
+  "kerta": "2020-03-26",
+  "tehtava": 2,
+  "nimi": "Laatikko ja punnus",
+  "osa": "2.1",
+  "pisteet": 6,
+  "aihe": "narulla kytketyn laatikon ja punnuksen voimakuviot",
+  "luvut": [
+   "fy4-5",
+   "fy4-13",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-13",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t2-2.2",
+  "kerta": "2020-03-26",
+  "tehtava": 2,
+  "nimi": "Laatikko ja punnus",
+  "osa": "2.2",
+  "pisteet": 9,
+  "aihe": "lepokitkakertoimen määrittäminen simulaatiolla kytketyillä kappaleilla",
+  "luvut": [
+   "fy4-13",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "aineisto",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t6-6.1",
+  "kerta": "2020-03-26",
+  "tehtava": 6,
+  "nimi": "Hyppy ilman laskuvarjoa",
+  "osa": "6.1",
+  "pisteet": 8,
+  "aihe": "ilmanvastuksen määrittäminen hypyn tasaisen loppuvaiheen kuvaajasta",
+  "luvut": [
+   "fy4-1",
+   "fy4-4",
+   "fy4-14"
+  ],
+  "paaluku": "fy4-14",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t6-6.2",
+  "kerta": "2020-03-26",
+  "tehtava": 6,
+  "nimi": "Hyppy ilman laskuvarjoa",
+  "osa": "6.2",
+  "pisteet": 7,
+  "aihe": "energiaa ja törmäystä koskevien väitteiden arviointi laskuvarjottomassa hypyssä",
+  "luvut": [
+   "fy4-14",
+   "fy4-8",
+   "fy4-9",
+   "fy4-11"
+  ],
+  "paaluku": "fy4-11",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t4-4.1",
+  "kerta": "2020-09-29",
+  "tehtava": 4,
+  "nimi": "Pitkäjousi",
+  "osa": "4.1",
+  "pisteet": 7,
+  "aihe": "jousen jännittämiseen tehty työ voiman kuvaajasta",
+  "luvut": [
+   "fy4-7"
+  ],
+  "paaluku": "fy4-7",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t4-4.2",
+  "kerta": "2020-09-29",
+  "tehtava": 4,
+  "nimi": "Pitkäjousi",
+  "osa": "4.2",
+  "pisteet": 8,
+  "aihe": "nuolen suurin lähtönopeus työ-energiaperiaatteella",
+  "luvut": [
+   "fy4-7",
+   "fy4-8"
+  ],
+  "paaluku": "fy4-8",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t2-2.1",
+  "kerta": "2021-03-26",
+  "tehtava": 2,
+  "nimi": "Pikajuoksu",
+  "osa": "2.1",
+  "pisteet": 5,
+  "aihe": "juoksijan väliaikojen graafinen esitys",
+  "luvut": [
+   "fy4-1"
+  ],
+  "paaluku": "fy4-1",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t2-2.2",
+  "kerta": "2021-03-26",
+  "tehtava": 2,
+  "nimi": "Pikajuoksu",
+  "osa": "2.2",
+  "pisteet": 4,
+  "aihe": "väliajan lukeminen juoksun kuvaajalta",
+  "luvut": [
+   "fy4-1"
+  ],
+  "paaluku": "fy4-1",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t2-2.3",
+  "kerta": "2021-03-26",
+  "tehtava": 2,
+  "nimi": "Pikajuoksu",
+  "osa": "2.3",
+  "pisteet": 6,
+  "aihe": "tasaisen loppuosan jatkaminen pidemmälle matkalle",
+  "luvut": [
+   "fy4-1"
+  ],
+  "paaluku": "fy4-1",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t5-5.1",
+  "kerta": "2021-03-26",
+  "tehtava": 5,
+  "nimi": "Voimat",
+  "osa": "5.1",
+  "pisteet": 9,
+  "aihe": "oikean voimakuvion valinta ja voimien nimeäminen",
+  "luvut": [
+   "fy4-5",
+   "fy4-6",
+   "fy4-14"
+  ],
+  "paaluku": "fy4-5",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t5-5.2",
+  "kerta": "2021-03-26",
+  "tehtava": 5,
+  "nimi": "Voimat",
+  "osa": "5.2",
+  "pisteet": 6,
+  "aihe": "toisen tilanteen voimakuvion valinta ja voimien nimeäminen",
+  "luvut": [
+   "fy4-5"
+  ],
+  "paaluku": "fy4-5",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t2-2.1",
+  "kerta": "2021-09-15",
+  "tehtava": 2,
+  "nimi": "Sulkapallo",
+  "osa": "2.1",
+  "pisteet": 4,
+  "aihe": "sulkapallon nopeuden esittäminen ajan funktiona",
+  "luvut": [
+   "fy4-1"
+  ],
+  "paaluku": "fy4-1",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t2-2.2",
+  "kerta": "2021-09-15",
+  "tehtava": 2,
+  "nimi": "Sulkapallo",
+  "osa": "2.2",
+  "pisteet": 4,
+  "aihe": "lakikorkeus ja rajanopeuden aikaväli nopeuskuvaajasta",
+  "luvut": [
+   "fy4-2",
+   "fy4-14"
+  ],
+  "paaluku": "fy4-14",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t2-2.3",
+  "kerta": "2021-09-15",
+  "tehtava": 2,
+  "nimi": "Sulkapallo",
+  "osa": "2.3",
+  "pisteet": 7,
+  "aihe": "sulkapallon ilmanvastuskertoimen määrittäminen voimatasapainosta",
+  "luvut": [
+   "fy4-14"
+  ],
+  "paaluku": "fy4-14",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t5-5.1",
+  "kerta": "2022-03-30",
+  "tehtava": 5,
+  "nimi": "Hissi",
+  "osa": "5.1",
+  "pisteet": 8,
+  "aihe": "hissin kiihtyvyys ripustetun puhelimen vaakalukemista",
+  "luvut": [
+   "fy4-4",
+   "fy4-5"
+  ],
+  "paaluku": "fy4-4",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#5",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t5-5.2",
+  "kerta": "2022-03-30",
+  "tehtava": 5,
+  "nimi": "Hissi",
+  "osa": "5.2",
+  "pisteet": 7,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#5",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t10-10.1",
+  "kerta": "2022-03-30",
+  "tehtava": 10,
+  "nimi": "Vierivä lieriö",
+  "osa": "10.1",
+  "pisteet": 4,
+  "aihe": "kaltevalla tasolla vierivän lieriön voimakuvio",
+  "luvut": [
+   "fy4-5",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t10-10.2",
+  "kerta": "2022-03-30",
+  "tehtava": 10,
+  "nimi": "Vierivä lieriö",
+  "osa": "10.2",
+  "pisteet": 2,
+  "aihe": "vierivän kappaleen kitkan laji",
+  "luvut": [
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t10-10.3",
+  "kerta": "2022-03-30",
+  "tehtava": 10,
+  "nimi": "Vierivä lieriö",
+  "osa": "10.3",
+  "pisteet": 5,
+  "aihe": "vierivän lieriön tukivoiman vaihtelu",
+  "luvut": [
+   "fy4-4"
+  ],
+  "paaluku": "fy4-4",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t10-10.4",
+  "kerta": "2022-03-30",
+  "tehtava": 10,
+  "nimi": "Vierivä lieriö",
+  "osa": "10.4",
+  "pisteet": 4,
+  "aihe": "kappaleen irtoaminen alustasta tukivoiman kuvaajasta",
+  "luvut": [
+   "fy4-4",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t10-10.5",
+  "kerta": "2022-03-30",
+  "tehtava": 10,
+  "nimi": "Vierivä lieriö",
+  "osa": "10.5",
+  "pisteet": 5,
+  "aihe": "kiihtyvyyden raja-arvo nopeusdatan graafisesta esityksestä",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t2-2.1",
+  "kerta": "2022-09-22",
+  "tehtava": 2,
+  "nimi": "Astronautin hyppy",
+  "osa": "2.1",
+  "pisteet": 7,
+  "aihe": "hypyn paikka ajan funktiona ja liikkeen malli",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t2-2.2",
+  "kerta": "2022-09-22",
+  "tehtava": 2,
+  "nimi": "Astronautin hyppy",
+  "osa": "2.2",
+  "pisteet": 2,
+  "aihe": "hypyn lakipisteen ajankohta",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t2-2.3",
+  "kerta": "2022-09-22",
+  "tehtava": 2,
+  "nimi": "Astronautin hyppy",
+  "osa": "2.3",
+  "pisteet": 6,
+  "aihe": "putoamiskiihtyvyys toisella taivaankappaleella mittausaineistosta",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t3-3.1",
+  "kerta": "2022-09-22",
+  "tehtava": 3,
+  "nimi": "Vastapainohissi",
+  "osa": "3.1",
+  "pisteet": 9,
+  "aihe": "vaijerivoimat kiihtyvässä vastapainohississä",
+  "luvut": [
+   "fy4-4",
+   "fy4-13"
+  ],
+  "paaluku": "fy4-13",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#3",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t3-3.2",
+  "kerta": "2022-09-22",
+  "tehtava": 3,
+  "nimi": "Vastapainohissi",
+  "osa": "3.2",
+  "pisteet": 6,
+  "aihe": "hissin nopeus ja moottorin teho kiihdytyksen aikana",
+  "luvut": [
+   "fy4-2",
+   "fy4-13"
+  ],
+  "paaluku": "fy4-13",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#3",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.1",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.1",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.2",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.2",
+  "pisteet": 3,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.3",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.3",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.4",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.4",
+  "pisteet": 8,
+  "aihe": "ilmassa leijuvan kuplan noste ja paino",
+  "luvut": [
+   "fy4-17"
+  ],
+  "paaluku": "fy4-17",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t2-2.1",
+  "kerta": "2023-03-24",
+  "tehtava": 2,
+  "nimi": "Ariane 5 -kantoraketti",
+  "osa": "2.1",
+  "pisteet": 5,
+  "aihe": "raketin vauhdin graafinen esitys ajan funktiona",
+  "luvut": [
+   "fy4-1"
+  ],
+  "paaluku": "fy4-1",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t2-2.2",
+  "kerta": "2023-03-24",
+  "tehtava": 2,
+  "nimi": "Ariane 5 -kantoraketti",
+  "osa": "2.2",
+  "pisteet": 5,
+  "aihe": "raketin kulkema matka graafisesti integroimalla",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t2-2.3",
+  "kerta": "2023-03-24",
+  "tehtava": 2,
+  "nimi": "Ariane 5 -kantoraketti",
+  "osa": "2.3",
+  "pisteet": 5,
+  "aihe": "raketin kiihtyvyys vauhtikuvaajan suorasta osasta",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t5-5.1",
+  "kerta": "2023-03-24",
+  "tehtava": 5,
+  "nimi": "Kynttilä",
+  "osa": "5.1",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#5",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t5-5.2",
+  "kerta": "2023-03-24",
+  "tehtava": 5,
+  "nimi": "Kynttilä",
+  "osa": "5.2",
+  "pisteet": 10,
+  "aihe": "kelluvan palavan kynttilän uppoaminen nosteen ja painon avulla",
+  "luvut": [
+   "fy4-17"
+  ],
+  "paaluku": "fy4-17",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#5",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t2-2.1",
+  "kerta": "2023-09-13",
+  "tehtava": 2,
+  "nimi": "Pirttikoski",
+  "osa": "2.1",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t2-2.2",
+  "kerta": "2023-09-13",
+  "tehtava": 2,
+  "nimi": "Pirttikoski",
+  "osa": "2.2",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t2-2.3",
+  "kerta": "2023-09-13",
+  "tehtava": 2,
+  "nimi": "Pirttikoski",
+  "osa": "2.3",
+  "pisteet": 5,
+  "aihe": "vesivoimalan virtaaman potentiaalienergia vuorokaudessa",
+  "luvut": [
+   "fy4-15"
+  ],
+  "paaluku": "fy4-15",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t5-5.1",
+  "kerta": "2023-09-13",
+  "tehtava": 5,
+  "nimi": "Automatka",
+  "osa": "5.1",
+  "pisteet": 9,
+  "aihe": "polttoaineen kulutusero ylämäkeen ja alamäkeen ajettaessa",
+  "luvut": [
+   "fy4-7",
+   "fy4-8"
+  ],
+  "paaluku": "fy4-8",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-5",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t5-5.2",
+  "kerta": "2023-09-13",
+  "tehtava": 5,
+  "nimi": "Automatka",
+  "osa": "5.2",
+  "pisteet": 6,
+  "aihe": "ajonopeuden vaikutus kulutuseroon vastusvoimien kautta",
+  "luvut": [
+   "fy4-8"
+  ],
+  "paaluku": "fy4-8",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-5",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t4-4.1",
+  "kerta": "2024-03-27",
+  "tehtava": 4,
+  "nimi": "Voimat",
+  "osa": "4.1",
+  "pisteet": 4,
+  "aihe": "lentävän nuolen voimakuvion valinta",
+  "luvut": [
+   "fy4-5",
+   "fy4-14"
+  ],
+  "paaluku": "fy4-14",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t4-4.2",
+  "kerta": "2024-03-27",
+  "tehtava": 4,
+  "nimi": "Voimat",
+  "osa": "4.2",
+  "pisteet": 5,
+  "aihe": "liukuvan curlingkiven voimakuvion valinta",
+  "luvut": [
+   "fy4-5",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t4-4.3",
+  "kerta": "2024-03-27",
+  "tehtava": 4,
+  "nimi": "Voimat",
+  "osa": "4.3",
+  "pisteet": 6,
+  "aihe": "vedessä vedettävän poijun voimakuvion valinta",
+  "luvut": [
+   "fy4-5",
+   "fy4-17",
+   "fy4-14"
+  ],
+  "paaluku": "fy4-17",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t10-10.1",
+  "kerta": "2024-03-27",
+  "tehtava": 10,
+  "nimi": "Autorata",
+  "osa": "10.1",
+  "pisteet": 6,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t10-10.2",
+  "kerta": "2024-03-27",
+  "tehtava": 10,
+  "nimi": "Autorata",
+  "osa": "10.2",
+  "pisteet": 7,
+  "aihe": "leikkiauton radan vastusvoimien työ energiaperiaatteella",
+  "luvut": [
+   "fy4-2",
+   "fy4-8"
+  ],
+  "paaluku": "fy4-8",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t10-10.3",
+  "kerta": "2024-03-27",
+  "tehtava": 10,
+  "nimi": "Autorata",
+  "osa": "10.3",
+  "pisteet": 7,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t2-2.1",
+  "kerta": "2024-09-24",
+  "tehtava": 2,
+  "nimi": "Aitajuoksu",
+  "osa": "2.1",
+  "pisteet": 7,
+  "aihe": "juoksijan kiihtyvyys vauhtikuvaajan lineaarisesta osasta",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t2-2.2",
+  "kerta": "2024-09-24",
+  "tehtava": 2,
+  "nimi": "Aitajuoksu",
+  "osa": "2.2",
+  "pisteet": 5,
+  "aihe": "kahden juoksijan kulkema matka vauhtikuvaajien avulla",
+  "luvut": [
+   "fy4-2",
+   "fy4-12"
+  ],
+  "paaluku": "fy4-12",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t2-2.3",
+  "kerta": "2024-09-24",
+  "tehtava": 2,
+  "nimi": "Aitajuoksu",
+  "osa": "2.3",
+  "pisteet": 3,
+  "aihe": "ohituskohta kahden juoksijan vauhtikuvaajista",
+  "luvut": [
+   "fy4-12"
+  ],
+  "paaluku": "fy4-12",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t4-4.1",
+  "kerta": "2024-09-24",
+  "tehtava": 4,
+  "nimi": "Maanvyöry",
+  "osa": "4.1",
+  "pisteet": 8,
+  "aihe": "kaltevalla pinnalla liukuvan lohkareen kiihtyvyys kitkan kanssa",
+  "luvut": [
+   "fy4-5",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t4-4.2",
+  "kerta": "2024-09-24",
+  "tehtava": 4,
+  "nimi": "Maanvyöry",
+  "osa": "4.2",
+  "pisteet": 7,
+  "aihe": "liukuvan kappaleen liike-energia ajan funktiona",
+  "luvut": [
+   "fy4-2",
+   "fy4-7"
+  ],
+  "paaluku": "fy4-7",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t9-9.1",
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "nimi": "Trampoliini",
+  "osa": "9.1",
+  "pisteet": 6,
+  "aihe": "hyppijän nopeus paikkamittauksista",
+  "luvut": [
+   "fy4-1",
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t9-9.2",
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "nimi": "Trampoliini",
+  "osa": "9.2",
+  "pisteet": 1,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t9-9.3",
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "nimi": "Trampoliini",
+  "osa": "9.3",
+  "pisteet": 1,
+  "aihe": "liikkeen mallin tunnistaminen ilmalennon aikana",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t9-9.4",
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "nimi": "Trampoliini",
+  "osa": "9.4",
+  "pisteet": 1,
+  "aihe": "liikkeen tyypin muuttumisen ajankohta",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t9-9.5",
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "nimi": "Trampoliini",
+  "osa": "9.5",
+  "pisteet": 4,
+  "aihe": "hyppijän suurin kiihtyvyys nopeuskuvaajasta",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t9-9.6",
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "nimi": "Trampoliini",
+  "osa": "9.6",
+  "pisteet": 7,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t4-4.1",
+  "kerta": "2025-03-21",
+  "tehtava": 4,
+  "nimi": "Heliumpallo",
+  "osa": "4.1",
+  "pisteet": 5,
+  "aihe": "heliumpallon voimakuvio katossa",
+  "luvut": [
+   "fy4-5",
+   "fy4-17"
+  ],
+  "paaluku": "fy4-17",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t4-4.2",
+  "kerta": "2025-03-21",
+  "tehtava": 4,
+  "nimi": "Heliumpallo",
+  "osa": "4.2",
+  "pisteet": 6,
+  "aihe": "katon pallon kohdistama voima nosteen avulla",
+  "luvut": [
+   "fy4-5",
+   "fy4-17"
+  ],
+  "paaluku": "fy4-17",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t4-4.3",
+  "kerta": "2025-03-21",
+  "tehtava": 4,
+  "nimi": "Heliumpallo",
+  "osa": "4.3",
+  "pisteet": 4,
+  "aihe": "nousevan pallon ilmanvastus tasaisen nopeuden vaiheessa",
+  "luvut": [
+   "fy4-17",
+   "fy4-14"
+  ],
+  "paaluku": "fy4-14",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t11-11.1",
+  "kerta": "2025-03-21",
+  "tehtava": 11,
+  "nimi": "DART-luotain",
+  "osa": "11.1",
+  "pisteet": 8,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t11-11.2",
+  "kerta": "2025-03-21",
+  "tehtava": 11,
+  "nimi": "DART-luotain",
+  "osa": "11.2",
+  "pisteet": 3,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t11-11.3",
+  "kerta": "2025-03-21",
+  "tehtava": 11,
+  "nimi": "DART-luotain",
+  "osa": "11.3",
+  "pisteet": 6,
+  "aihe": "törmäyksen nopeusmuutos liikemäärän säilymisen mukaan",
+  "luvut": [
+   "fy4-10"
+  ],
+  "paaluku": "fy4-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t11-11.4",
+  "kerta": "2025-03-21",
+  "tehtava": 11,
+  "nimi": "DART-luotain",
+  "osa": "11.4",
+  "pisteet": 3,
+  "aihe": "törmäyksessä sinkoutuvan aineen vaikutus liikemäärään",
+  "luvut": [
+   "fy4-10"
+  ],
+  "paaluku": "fy4-10",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t2-2.1",
+  "kerta": "2025-09-17",
+  "tehtava": 2,
+  "nimi": "Kuula putkessa",
+  "osa": "2.1",
+  "pisteet": 4,
+  "aihe": "kaltevassa putkessa liikkuvan kuulan matka ajan funktiona",
+  "luvut": [
+   "fy4-1"
+  ],
+  "paaluku": "fy4-1",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t2-2.2",
+  "kerta": "2025-09-17",
+  "tehtava": 2,
+  "nimi": "Kuula putkessa",
+  "osa": "2.2",
+  "pisteet": 6,
+  "aihe": "veteen osumisen ajankohta liikkeen mallin muuttumisesta",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t2-2.3",
+  "kerta": "2025-09-17",
+  "tehtava": 2,
+  "nimi": "Kuula putkessa",
+  "osa": "2.3",
+  "pisteet": 5,
+  "aihe": "kuulan rajanopeus vedessä kuvaajan suorasta osasta",
+  "luvut": [
+   "fy4-1",
+   "fy4-14"
+  ],
+  "paaluku": "fy4-14",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-2",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t4-4.1",
+  "kerta": "2025-09-17",
+  "tehtava": 4,
+  "nimi": "Jalkaprässi",
+  "osa": "4.1",
+  "pisteet": 3,
+  "aihe": "jalkaprässin kelkan voimakuvio paikallaan",
+  "luvut": [
+   "fy4-5",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t4-4.2",
+  "kerta": "2025-09-17",
+  "tehtava": 4,
+  "nimi": "Jalkaprässi",
+  "osa": "4.2",
+  "pisteet": 6,
+  "aihe": "kelkan pitämiseen tarvittava voima kaltevilla kiskoilla",
+  "luvut": [
+   "fy4-5",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t4-4.3",
+  "kerta": "2025-09-17",
+  "tehtava": 4,
+  "nimi": "Jalkaprässi",
+  "osa": "4.3",
+  "pisteet": 6,
+  "aihe": "kelkan nostamiseen kuluva keskimääräinen teho",
+  "luvut": [
+   "fy4-6",
+   "fy4-7"
+  ],
+  "paaluku": "fy4-7",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t9-9.1",
+  "kerta": "2025-09-17",
+  "tehtava": 9,
+  "nimi": "Kalan uimarakko",
+  "osa": "9.1",
+  "pisteet": 8,
+  "aihe": "sukeltaneeseen kalaan kohdistuva kokonaisvoima",
+  "luvut": [
+   "fy4-5",
+   "fy4-17"
+  ],
+  "paaluku": "fy4-17",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t9-9.2",
+  "kerta": "2025-09-17",
+  "tehtava": 9,
+  "nimi": "Kalan uimarakko",
+  "osa": "9.2",
+  "pisteet": 6,
+  "aihe": "kelluvuuteen tarvittava lisäilma uimarakossa",
+  "luvut": [
+   "fy4-17"
+  ],
+  "paaluku": "fy4-17",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t9-9.3",
+  "kerta": "2025-09-17",
+  "tehtava": 9,
+  "nimi": "Kalan uimarakko",
+  "osa": "9.3",
+  "pisteet": 6,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t4-4.1",
+  "kerta": "2026-03-25",
+  "tehtava": 4,
+  "nimi": "Lentokone kiitoradalla",
+  "osa": "4.1",
+  "pisteet": 8,
+  "aihe": "lentokoneen kiihdytysmatka nostovoiman ja painon avulla",
+  "luvut": [
+   "fy4-2",
+   "fy4-5"
+  ],
+  "paaluku": "fy4-5",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t4-4.2",
+  "kerta": "2026-03-25",
+  "tehtava": 4,
+  "nimi": "Lentokone kiitoradalla",
+  "osa": "4.2",
+  "pisteet": 2,
+  "aihe": "kiihdytysmatkan lukuarvo matalalla kentällä",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t4-4.3",
+  "kerta": "2026-03-25",
+  "tehtava": 4,
+  "nimi": "Lentokone kiitoradalla",
+  "osa": "4.3",
+  "pisteet": 5,
+  "aihe": "ohuemman ilman vaikutus kiihdytysmatkaan",
+  "luvut": [
+   "fy4-2"
+  ],
+  "paaluku": "fy4-2",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t4-4.1",
+  "kerta": "2026-09-22",
+  "tehtava": 4,
+  "nimi": "Lankku ja punnus",
+  "osa": "4.1",
+  "pisteet": 4,
+  "aihe": "riippuvan lankun voimakuvio",
+  "luvut": [
+   "fy4-5",
+   "fy4-13"
+  ],
+  "paaluku": "fy4-13",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t4-4.2",
+  "kerta": "2026-09-22",
+  "tehtava": 4,
+  "nimi": "Lankku ja punnus",
+  "osa": "4.2",
+  "pisteet": 4,
+  "aihe": "lankulla olevan punnuksen voimakuvio",
+  "luvut": [
+   "fy4-5",
+   "fy4-13"
+  ],
+  "paaluku": "fy4-13",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t4-4.3",
+  "kerta": "2026-09-22",
+  "tehtava": 4,
+  "nimi": "Lankku ja punnus",
+  "osa": "4.3",
+  "pisteet": 7,
+  "aihe": "punnuksen pienin massa kytketyn järjestelmän tasapainossa",
+  "luvut": [
+   "fy4-5",
+   "fy4-13"
+  ],
+  "paaluku": "fy4-13",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-4",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t11-11.1",
+  "kerta": "2026-09-22",
+  "tehtava": 11,
+  "nimi": "Leija",
+  "osa": "11.1",
+  "pisteet": 4,
+  "aihe": "leijan langalla vedettävän tuolin voimakuvio",
+  "luvut": [
+   "fy4-5",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t11-11.2",
+  "kerta": "2026-09-22",
+  "tehtava": 11,
+  "nimi": "Leija",
+  "osa": "11.2",
+  "pisteet": 7,
+  "aihe": "tuolin liukumiseen tarvittava lankavoima",
+  "luvut": [
+   "fy4-5",
+   "fy4-6"
+  ],
+  "paaluku": "fy4-6",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t11-11.3",
+  "kerta": "2026-09-22",
+  "tehtava": 11,
+  "nimi": "Leija",
+  "osa": "11.3",
+  "pisteet": 9,
+  "aihe": "tuulen nopeus ilmavirran liikemäärän muutoksesta",
+  "luvut": [
+   "fy4-9"
+  ],
+  "paaluku": "fy4-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ }
+]

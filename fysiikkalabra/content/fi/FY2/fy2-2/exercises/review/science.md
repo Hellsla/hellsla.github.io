@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e1ef5a61fd629f76
-SCOPE: delta added-exercise from c9585195d61ae4a7 base 16be6589b711
+CONTENT-HASH: c1b158e48c28cd62
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md fy2-2-L1-12 Periaate — "$E = N \cdot 1\,\text{cal}$" mixes a count with a unit as the symbol of the energy of one calorie. "$E = N \cdot 4{,}1868\,\text{J}$" or a named symbol would read more clearly (C).
-- Earlier items outside this delta (L1-11 Järkevyys heat estimate, L3-05 symbol H, L1-10 thermochemical kcal) are unchanged.
+- solutions.md, L3-04 Vastaus — `$\text{toe} 42\,\text{GJ}$` prints "toe42 GJ" (a space in maths is lost) — `$\text{toe}$ $42\,\text{GJ}$`, as for PJ and MWh.
 
 ## Checked
-- Hash e1ef5a61fd629f76 at the start and at the end.
-- Delta only: fy2-2-L1-12 added.
-- One script, my own model: 2000 kcal = 2·10^6 cal; × 4,1868 J = 8,37·10^6 J → 10^7 J. The extremes 1800…2500 kcal give 7,5·10^6…1,05·10^7 J, all 10^7.
-- Distractors: kcal read as cal → 8,4·10^3 J → 10^4; kcal read as kJ → 2,0·10^6 J → 10^6; kilo read as mega without the factor → 2,0·10^9 J → 10^9. Exactly one option is correct, and each feedback is right.
-- The conversion factor is the MAFY value, given in the task. Consistent with the lesson's "päivän ruoka noin 10 MJ" (same decade), which the Järkevyys cites.
-- Food-energy wording: "ruoasta saama energia" agrees with the guardrail (available energy, not a heating value).
-- answers.py block: reference, extremes and wrong-option decades asserted. Agrees with my numbers.
+- Delta judged: the L1-09 task text and the changed solution lines.
+- Rounded results recomputed, and ≈ is right in each: 2,27; 954,5; 5,64; 3194; 1,16 · 10^7; 7,3; 250,4; 0,89.
+- L3-04: 18 · 3,6 = 64,8 GJ; 3 200 000 : 64,8 = 49 383, so 49 000.
+- L1-11: 0,25 kg from 20 °C to 100 °C takes 84 kJ, so "noin 80 kJ" is right (the old 90 was not).
+- L1-12: 8,37 · 10^6 J; 7,5 · 10^6 and 1,05 · 10^7 J are both of the order 10^7; the limit √10 is right.
+- L1-09: a boiler produces thermal energy, it does not have it; 1 MJ = 1000 kJ is the only right option.
+- L3-05: the removed tolerance remark was not physics; 33 : 37 = 0,89 kg stands.
+- Figure `tikapuut-kohteet`: tea is two decades above 1 kJ; description and picture code agree.
+- The built page was not opened.

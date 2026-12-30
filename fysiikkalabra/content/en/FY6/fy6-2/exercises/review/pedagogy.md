@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7bf074f5d538ca25
-SCOPE: delta wording from 017653cf72f2fca8 base 0e8231e
+CONTENT-HASH: 171e70eaaae2e8bb
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- The bare ΣU = 0 and ΣI = 0 labels are gone from the Kaava rows of L2-04 and L3 (voltage divider with meter); the Periaate text still says the voltages are in the same loop and the currents add, so the principle stays explained.
-- Rows now start from an equation with aligned equals signs; the L2-04 row is less cramped (my earlier polish point is met).
-- Derivation order, numbers, units and answers unchanged; no new trap for the student.
+- Full delta packet read (diff of exercises.json and solutions.md, figure list).
+- The new mistake feedbacks of L2-03 (3.75) and L3-02 (0.16 V) name the error (early rounding) and the repair without giving the answer.
+- L3-03 answer, model answer and self-assessment criterion give the same cause: the large current drops the battery voltage and the lamp goes out until the fuse blows.
+- L2-05 rounded error limits (30 mV, 0.2 V) are followed by the calculator values.
+- "five significant figures" matches 117.71.
+- Capture opened: level 3 at 1280 px (part 4): the L3-03 answer, solution and criteria, nothing clipped.
+- Not opened: other captures, including 360/390 px; the four redrawn figures were not looked at (teacher-approved).

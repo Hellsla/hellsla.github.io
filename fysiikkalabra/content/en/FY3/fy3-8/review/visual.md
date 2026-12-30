@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d535df7513a07cfe
+CONTENT-HASH: 1bea8633ad1bac8f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, 390 px — the micro-model particles are small and the new shading is subtle at this size; acceptable, optional larger radius.
+- [Minor] review/shots/fy3-8-exp-exp-2-390-2.png: in the narrow extra-experiment column the readout row ΔT = T − 20 °C = … = 50 K runs to the card's border; let it wrap.
 
 ## Checked
-- delta (sim.js drawing only): opened sim-1280 and sim-390. Lit-sphere particles, shaded rod with fixed support, white plot card with soft shadow, line glow and point halo all render cleanly. Nothing clipped or overlapping, labels (KaTeX) legible, the graph's data line and point remain distinct, the dashed reference outlines survive. Readout and controls layout unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: sim-390, all figures (390), both experiments (390), opened Summary and the new optional task with model answer.

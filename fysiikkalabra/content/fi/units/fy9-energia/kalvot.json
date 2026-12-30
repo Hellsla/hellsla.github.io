@@ -1,0 +1,88 @@
+{
+ "title": "Energia, teho ja hyötysuhde",
+ "calc": {"Ek": "0.100*168", "Po": "1000*0.80*9.81*6.0/1000", "Pa": "0.82*1000*0.80*9.81*6.0/1000", "Ed": "0.82*1000*0.80*9.81*6.0/1000*24", "eta3": "600/(600+200)*100", "eta2": "0.90*0.45*0.98"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Energia säilyy", "Teho kertoo nopeuden", "Hyötysuhde kertoo hyödyn osuuden"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Kumpi käyttää enemmän energiaa?", "cols": "c46",
+   "left": [{"p": "Sähkökiuas on päällä tunnin. Pienen akvaarion lämmittimen keskiteho on $100\\,\\text{W}$, ja se on päällä viikon.", "f": false},
+     {"options": [{"text": "Kiuas"}, {"text": "Akvaarion lämmitin", "right": true}, {"text": "Yhtä paljon"}], "f": false},
+     {"p": "**Lämmitin:** $0{,}100\\,\\text{kW} \\cdot 168\\,\\text{h} \\approx {n:Ek:2}\\,\\text{kWh}$, kiuas vain $6{,}0\\,\\text{kWh}$."}],
+   "right": [{"fig": "kalvo/devices", "f": false}],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Teho ei yksin ratkaise; aika on mukana."},
+
+  {"type": "muistiinpano", "id": "laki", "title": "Säilyminen, teho ja hyötysuhde", "cols": "c46",
+   "left": [{"p": "Energia **säilyy**: se muuttuu muodosta toiseen ja siirtyy, mutta ei synny eikä katoa. Eristetyssä systeemissä kokonaisenergia pysyy samana:", "f": false},
+     {"math": "E_\\text{alussa} = E_\\text{lopussa}", "main": true},
+     {"math": "P = \\frac{\\Delta E}{\\Delta t}"},
+     {"math": "\\eta = \\frac{W_\\text{a}}{W_\\text{o}} = \\frac{P_\\text{a}}{P_\\text{o}}"},
+     {"symbols": [["$E$", "kaikkien energialajien summa"], ["$P$", "teho ($\\text{W}$)"], ["$\\eta$", "hyötysuhde"]]}],
+   "right": [{"fig": "kalvo/flows", "f": false}],
+   "notes": "Häviöt ovat energiaa, joka on muuttunut hyödyttömään muotoon, yleensä sisäenergiaksi, joka siirtyy lämpönä ympäristöön."},
+
+  {"type": "muistiinpano", "id": "lahteet", "title": "Mistä energia tulee?", "cols": "c46",
+   "left": [{"p": "**Palaminen:**", "f": false}, {"math": "Q = Hm", "main": true, "f": false},
+     {"p": "**Liikkeen suuntaisen vakiovoiman työ** ja **tasainen nosto:**"}, {"math": "W = Fs, \\qquad W = mgh", "main": true},
+     {"p": "**Kilowattitunti** on energian yksikkö:"}, {"math": "1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}"}],
+   "right": [{"fig": "kalvo/heating", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Kysy ensin: mikä on alussa ja mikä lopussa, kysytäänkö määrää (J, kWh) vai nopeutta (W)?"},
+
+  {"type": "teoria", "id": "kuvaaja", "title": "Teho on energiakuvaajan kulmakerroin", "cols": "c46",
+   "left": [{"p": "Kun teho on tasainen, $(t, E)$-kuvaaja on suora.", "f": false},
+     {"math": "P = \\frac{\\Delta E}{\\Delta t}", "main": true},
+     {"p": "**Jyrkempi suora** tarkoittaa suurempaa tehoa."},
+     {"p": "Kilowattitunteina: $E = P\\,t$, kun $P$ on kilowatteina ja $t$ tunteina."}],
+   "right": [{"fig": "kalvo/graph", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-kwh", "title": "Virhe 1: teho ja energia sekaisin", "cols": "c46",
+   "left": [{"p": "Opiskelija kirjoittaa: ”Paneelin teho on $1{,}2\\,\\text{kWh}$.” Mitä on vialla?", "f": false},
+     {"p": "**Teho on kilowatteina**, energia kilowattitunteina: $1{,}2\\,\\text{kW}$.", "f": "x"},
+     {"p": "Suuri teho ei tarkoita suurta energiaa, jos laite on päällä vain hetken."}],
+   "right": [{"fig": "kalvo/unit-area", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-ketju", "title": "Virhe 2: häviöprosentit lasketaan yhteen", "cols": "c46",
+   "left": [{"p": "Vaiheiden häviöt ovat $10\\,\\%$, $55\\,\\%$ ja $2\\,\\%$. Opiskelija laskee: $\\eta = 100\\,\\% - 67\\,\\% = 33\\,\\%$. Mikä on oikein?", "f": false},
+     {"p": "Hyötysuhteet **kerrotaan**: $\\eta = 0{,}90 \\cdot 0{,}45 \\cdot 0{,}98 \\approx {n:eta2:2}$.", "f": "x"},
+     {"p": "Jokainen vaihe hukkaa osan vain siitä, mitä se saa."}],
+   "right": [{"fig": "kalvo/chain", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Kuinka suuri osa energiasta menee hyötyyn?", "sim": "fy2-4", "poster": "kalvo/hero", "notes": "Kysy ensin arvio laitteen hyötysuhteesta ja valitse laite vasta sitten. Kysy hehkulampusta ennen kuin avaat kalvon. Vertaa nuolten paksuuksia: hyöty ja häviöt yhteensä ovat yhtä suuret kuin otettu energia."},
+
+  {"type": "pohdi", "id": "virhe-nimittaja", "title": "Virhe 3: väärä nimittäjä", "cols": "c46",
+   "left": [{"p": "Moottorista saadaan hyötyenergiaa $600\\,\\text{J}$ ja häviöitä on $200\\,\\text{J}$. Opiskelija laskee $\\eta = 600 : 200 = 3$. Mitä pitää jakaa millä?", "f": false},
+     {"p": "Nimittäjä on **otettu** energia: $W_\\text{o} = 600\\,\\text{J} + 200\\,\\text{J} = 800\\,\\text{J}$."},
+     {"p": "$\\eta = \\dfrac{600\\,\\text{J}}{800\\,\\text{J}} = {n:eta3:2}\\,\\%$. Hyötysuhde on enintään $100\\,\\%$."}],
+   "right": [{"fig": "kalvo/motor", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Pieni vesivoimala", "cols": "c46",
+   "left": [{"p": "Vesivoimalan turbiinille putoaa $6{,}0\\,\\text{m}$:n korkeudelta $0{,}80\\,\\text{m}^3$ vettä sekunnissa. Voimalan hyötysuhde on $82\\,\\%$. Veden tiheys on $1000\\,\\text{kg/m}^3$.", "f": false},
+     {"p": "**a)** Kuinka suuren sähkötehon voimala antaa?", "f": false},
+     {"p": "**b)** Kuinka monta kilowattituntia se tuottaa vuorokaudessa, jos virtaus pysyy samana?", "f": false}],
+   "right": [{"fig": "kalvo/hydro", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: pieni vesivoimala", "cols": "c64",
+   "left": [{"h": "a) Veden teho ja hyötysuhde"},
+     {"math": "P_\\text{o} = \\frac{mgh}{t} = \\frac{800\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 6{,}0\\,\\text{m}}{1{,}0\\,\\text{s}} \\approx {n:Po:2}\\,\\text{kW}"},
+     {"math": "P_\\text{a} = \\eta P_\\text{o} = 0{,}82 \\cdot {n:Po:3}\\,\\text{kW} \\approx {n:Pa:2}\\,\\text{kW}", "main": true},
+     {"h": "b) Energia on teho kertaa aika"},
+     {"math": "E = P_\\text{a} t = {n:Pa:3}\\,\\text{kW} \\cdot 24\\,\\text{h} \\approx {n:Ed:2}\\,\\text{kWh}"},
+     {"answer": "$P_\\text{a} \\approx {n:Pa:2}\\,\\text{kW}$ ja $E \\approx {n:Ed:2}\\,\\text{kWh}$"}],
+   "right": [{"fig": "kalvo/hydro-flow", "f": false}],
+   "notes": "Sekunnissa putoava vesi: $m = \\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}80\\,\\text{m}^3 = 800\\,\\text{kg}$. Järkevyys: 39 kW riittää noin kuudelletoista 2,4 kW:n laitteelle yhtä aikaa."},
+
+  {"type": "pohdi", "id": "soveltava", "title": "Ovi auki: viileneekö keittiö?", "cols": "c46",
+   "left": [{"p": "Kuumana päivänä joku jättää jääkaapin oven auki, jotta keittiö viilenisi. Mitä tapahtuu?", "f": false},
+     {"p": "**Keittiö lämpenee.** Jääkaappi ottaa lämpöä keittiöstä ja luovuttaa sen takaosastaan takaisin samaan huoneeseen. Tämä ei viilennä huonetta.", "f": "x"},
+     {"p": "Huonetta lämmittää jääkaapin ottama **sähköenergia**, joka päätyy lopulta keittiöön. Energia säilyy."}],
+   "right": [{"fig": "kalvo/fridge", "f": false}],
+   "notes": "Kysy vielä: miksi ilmalämpöpumppu voi viilentää huoneen? (Siinä lämpö siirretään ulos.)"},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["**Energia säilyy**: kirjoita ensin, mitä on alussa ja lopussa.", "**Teho** $\\text{W}$, **energia** $\\text{J}$ tai $\\text{kWh}$.", "$\\eta = W_\\text{a} : W_\\text{o}$, enintään $100\\,\\%$.", "Ketjussa hyötysuhteet **kerrotaan**.", "Minuutit tunneiksi ennen $\\text{kWh}$-laskua."]}],
+   "right": [{"fig": "kalvo/graph", "f": false}]}
+ ]
+}

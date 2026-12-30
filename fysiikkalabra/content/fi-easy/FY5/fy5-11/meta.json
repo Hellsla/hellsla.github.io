@@ -36,5 +36,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aallonpituus": "Aallonpituus $\\lambda$ on kahden peräkkäisen aallonharjan etäisyys.",
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\\lambda$."
+  }
 }

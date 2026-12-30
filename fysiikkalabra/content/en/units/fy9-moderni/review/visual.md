@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 4ed04837c0d1962a
+CONTENT-HASH: 48045d2aa0f0d474
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review (24.12.2026, claude/fy9-vastausrajat against 8255b78357 (#2039)): s5 a accepted range 150–156 s, tolerances of s5 a and s8 d, and the symbol paragraph now naming $d$ in Hubble's law; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] s8 b calculation: the exponent `-0,1386 \cdot 18` has no units (1/cm and cm), unlike the model solution; add them if the criterion is shown to students.
-- [Minor] unit written both as `\dfrac{1}{\text{cm}}` and `1/\text{cm}` within one criterion (s8 a, s9 a `km/s/Mpc`); acceptable, optionally unify.
+- [Minor] (carried over, open) sovella/tasks.json line 106 (s1 c rubric) — “$A m$” reads as one quantity — write $A_m \cdot m$.
+- [Minor] (carried over, open) units/fy9-moderni/kalvot.json, radiation and dose slide — still $I = I_0 e^{-\mu x}$ while the lesson writes $d$ — use $e^{-\mu d}$.
 
 ## Checked
-- Changed criteria texts of s8 a, b and s9 a, c (en packet): all numbers with units in LaTeX, aligned blocks well formed, no clipped formulas.
-- Wording and numbers consistent across the three language versions.
+- Source diff (moderni2.diff).
+- moderni-hubble-en-360: the new clause wraps cleanly, $d$ named; this resolves the #2039 Polish on the unnamed $d$.
+- moderni-s5-en-360 pieces 5–11: new range in the solution and rubric wraps cleanly, decimal mark and dash right.
+- s8 d is a tolerance only (nothing displayed); 1280 px captures not opened.
+- Recognition chart not re-opened (unchanged here; passed in #2039).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

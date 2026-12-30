@@ -1,0 +1,197 @@
+{
+ "v": 1,
+ "id": "fy6-r-potentiaali",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-5"
+ ],
+ "taito": "potentiaali-sarjapiirissa",
+ "siemen": 20262405,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "potentiaali",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "piiri",
+     "alue": {
+      "U": [
+       "5.00",
+       "24.0"
+      ],
+      "r1": [
+       "10.0",
+       "99.0"
+      ],
+      "r2": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U*r2/(r1+r2)",
+    "yksikko": "V",
+    "sn": [
+     "U",
+     "r1",
+     "r2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "potentiaali-toinen",
+     "kaava": "U*r1/(r1+r2)"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-potentiaali.png"
+  },
+  {
+   "id": "jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "piiri",
+     "alue": {
+      "U": [
+       "5.00",
+       "24.0"
+      ],
+      "r1": [
+       "10.0",
+       "99.0"
+      ],
+      "r2": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U*r1/(r1+r2)",
+    "yksikko": "V",
+    "sn": [
+     "U",
+     "r1",
+     "r2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jannite-toinen",
+     "kaava": "U*r2/(r1+r2)"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-potentiaali.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "potentiaali",
+   "syote": {
+    "U": "9.00",
+    "r1": "20.0",
+    "r2": "10.0"
+   },
+   "vastaus": "3.00"
+  },
+  {
+   "variantti": "potentiaali",
+   "syote": {
+    "U": "5.00",
+    "r1": "99.0",
+    "r2": "10.0"
+   },
+   "vastaus": "0.459"
+  },
+  {
+   "variantti": "potentiaali",
+   "syote": {
+    "U": "24.0",
+    "r1": "10.0",
+    "r2": "99.0"
+   },
+   "vastaus": "21.8"
+  },
+  {
+   "variantti": "potentiaali",
+   "syote": {
+    "U": "12.0",
+    "r1": "33.0",
+    "r2": "47.0"
+   },
+   "vastaus": "7.05"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "9.00",
+    "r1": "20.0",
+    "r2": "10.0"
+   },
+   "vastaus": "6.00"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "5.00",
+    "r1": "99.0",
+    "r2": "10.0"
+   },
+   "vastaus": "4.54"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "24.0",
+    "r1": "10.0",
+    "r2": "99.0"
+   },
+   "vastaus": "2.20"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "12.0",
+    "r1": "33.0",
+    "r2": "47.0"
+   },
+   "vastaus": "4.95"
+  }
+ ]
+}

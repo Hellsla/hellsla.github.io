@@ -2,7 +2,7 @@
 
 > **Miksi** sähköautoa ei kannata ladata jatkojohdolla tavallisesta pistorasiasta, ja riittävätkö kodin sähköt saunaan ja auton lataukseen yhtä aikaa?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvi-ilta ja punainen omakotitalo lumen keskellä. Talon ikkunoista loistaa valo, ja saunan piipusta nousee savua. Talon päätyseinällä on latausasema, josta kiemurteleva latauskaapeli kulkee pihalla seisovan sinisen sähköauton etuoven alla olevaan latausliitäntään. Taustalla on kuusia ja sähkölinjan pylväs, josta johdot tulevat talon katolle." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvi-ilta ja punainen omakotitalo lumen keskellä. Talon ikkunoista loistaa valo, ja saunan piipusta nousee savua. Talon päätyseinällä on latausasema, josta kiemurteleva latauskaapeli kulkee pihalla seisovan sinisen sähköauton etulokasuojassa olevaan latausliitäntään. Taustalla on kuusia ja sähkölinjan pylväs, josta johdot tulevat talon katolle." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -24,7 +24,7 @@ Vain $85\,\%$ verkosta otetusta energiasta varastoituu akkuun. Loput $15\,\%$ mu
 ### Yksi vaihe vai kolme
 Suomalaiseen omakotitaloon tulee yleensä **kolmivaihesähkö**: kolme vaihejohdinta $\text{L}_1$, $\text{L}_2$ ja $\text{L}_3$ sekä nollajohdin $\text{N}$. Jokaisen vaihejohtimen ja nollajohtimen välillä on jännite $230\,\text{V}$. Tavallinen pistorasia ja vedenkeitin käyttävät yhtä vaihetta, kiuas ja latausasema yleensä kaikkia kolmea. Kun laite ottaa jokaisesta vaihejohtimesta saman virran $I$, jokainen vaihe siirtää tehon $UI$, ja kokonaisteho on kolminkertainen. Vaihejohtimien välinen jännite on $400\,\text{V}$, mutta sitä ei tässä tarvita.
 
-Laitteen virta saadaan tehosta kuten luvussa *Sähköenergia kotona*: yhdessä vaiheessa $I = P : U$. Tavallisesta pistorasiasta ladattaessa latauskaapeli rajoittaa virran yleensä noin $8\,\text{A}$:iin, jolloin teho on $230\,\text{V} \cdot 8\,\text{A} \approx 1{,}8\,\text{kW}$. Yksivaiheinen latausasema, jonka virta on $16\,\text{A}$, lataa teholla noin $3{,}7\,\text{kW}$, ja kolmivaiheinen samalla virralla kolminkertaisella teholla, noin $11\,\text{kW}$. Sama $40\,\text{kWh}$:n lataus kestää pistorasiasta yli vuorokauden, kun latauksen häviöt otetaan huomioon, kolmivaiheisella asemalla noin neljä tuntia.
+Laitteen virta saadaan tehosta kuten luvussa *Sähköenergia kotona*: yhdessä vaiheessa $I = P : U$. Tavallisesta pistorasiasta ladattaessa latauskaapeli rajoittaa virran yleensä noin $8\,\text{A}$:iin, jolloin teho on $230\,\text{V} \cdot 8\,\text{A} \approx 1{,}8\,\text{kW}$. Yksivaiheinen latausasema, jonka virta on $16\,\text{A}$, lataa teholla noin $3{,}7\,\text{kW}$, ja kolmivaiheinen samalla virralla kolminkertaisella teholla, noin $11\,\text{kW}$. Tämä edellyttää, että auton oma laturi osaa ottaa virran kaikista kolmesta vaiheesta. Sama $40\,\text{kWh}$:n lataus kestää pistorasiasta yli vuorokauden, kun latauksen häviöt otetaan huomioon, kolmivaiheisella asemalla noin neljä tuntia.
 
 ```pysahdy
 Kolmivaiheisen latausaseman teho on $6{,}9\,\text{kW}$ ja vaihejännite $230\,\text{V}$. Kuinka suuri on virta jokaisessa vaihejohtimessa?
@@ -95,12 +95,49 @@ Pääsulakkeet rajoittavat koko talon virtaa. Kun pääsulakkeet ovat $3 \cdot 2
   <foreignObject x="221" y="7.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{pääsulake}\ 25\,\text{A}$</div></foreignObject>
 </svg>
 
-Pääsulake ei pala heti pienestä ylikuormasta, mutta jos ylikuorma on riittävän suuri ja jatkuu pitkään, se voi palaa, ja koko talo pimenee. Siksi latausasemassa on usein **kuormanhallinta**: se mittaa pääsulakkeiden virtaa ja pienentää latausvirtaa, kun muut laitteet ovat päällä. Kun kiuas ottaa $13{,}0\,\text{A}$, autolle jää jokaisessa vaiheessa noin $12\,\text{A}$ eli noin $8{,}3\,\text{kW}$. Jos vedenkeitinkin kytketään, vaiheeseen $\text{L}_1$ jää vain noin $3\,\text{A}$, joten kuormanhallinta keskeyttää latauksen hetkeksi.
+Pääsulake ei pala heti pienestä ylikuormasta, mutta jos ylikuorma on riittävän suuri ja jatkuu pitkään, se voi palaa, ja koko talo pimenee. Siksi latausasemassa on usein **kuormanhallinta**: se mittaa pääsulakkeiden virtaa ja pienentää latausvirtaa, kun muut laitteet ovat päällä. Kun kiuas ottaa $13{,}0\,\text{A}$, autolle jää jokaisessa vaiheessa enintään $11{,}96\,\text{A}$. Turvalliseen suuntaan pyöristettynä latausvirta saa olla $11\,\text{A}$, eli latausteho on noin $7{,}6\,\text{kW}$. Jos vedenkeitinkin kytketään, vaiheeseen $\text{L}_1$ jää vain noin $3\,\text{A}$, joten kuormanhallinta keskeyttää latauksen hetkeksi.
 
 ### Johdon ja liitoksen lämpeneminen
 Johto on vastus, jonka läpi kulkee sama virta kuin laitteen. Virta kulkee laitteelle vaihejohdinta ja palaa nollajohdinta pitkin, joten kuparia on kaksi kertaa johdon pituus. Joulen lain mukaan johtoon tuleva teho on $RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*): kun virta kaksinkertaistuu, lämpenemisteho nelinkertaistuu. Kelalla olevan $25\,\text{m}$:n jatkojohdon, jonka johtimet ovat $1{,}5\,\text{mm}^2$, resistanssi on noin $0{,}57\,\Omega$, ja virralla $10\,\text{A}$ siihen tulee noin $57\,\text{W}$. Kelalta siirtyy energiaa lämpönä ympäristöön huonosti, joten kela kuumenee, ja kuumeneminen vanhentaa eristettä. Eristeen läpilyöntilujuus voi silloin heiketä, ja eriste voi pettää.
 
 Vielä vaarallisempi on löystynyt tai hapettunut liitos. Vanhan pistorasian kosketusresistanssi voi olla esimerkiksi $0{,}10\,\Omega$, jolloin virralla $10\,\text{A}$ liitokseen tulee teho $10\,\text{W}$. Se keskittyy herneen kokoiseen kohtaan, ja lataus kestää tunteja. Siksi säännölliseen lataamiseen suositellaan latausasemaa, ja jatkojohtoa ei käytetä.
+
+Kuvassa näkyy, mihin lämpenemisteho kummassakin tapauksessa kohdistuu.
+
+<svg data-fig="liitos" viewBox="0 0 600 590" role="img" aria-label="Kaksi periaatekuvaa, ei mittakaavassa. Molemmissa virta on 10 ampeeria. Ylempi: kelalle kierretty 25 metrin jatkojohto, jonka johtimien resistanssi on 0,57 ohmia. Johtoon tuleva teho 57 wattia jakautuu koko pituudelle. Alempi: pistorasian löystynyt liitos, jonka kosketusresistanssi on 0,10 ohmia. Teho on vain 10 wattia, mutta se keskittyy herneen kokoiseen kosketuskohtaan." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="5.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Kelalla oleva jatkojohto}$</div></foreignObject>
+  <circle cx="150" cy="164" r="112" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="100" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="89" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="78" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="67" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="56" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="44" fill="#c4ccd4" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="9" fill="#1f2933"/>
+  <path d="M250,164 C268,234 210,292 110,298" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="70" y="286" width="40" height="24" rx="5" fill="#1f2933"/>
+  <foreignObject x="292" y="61.5" width="174" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$25\,\text{m},\ R = 0{,}57\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="103.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="151.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R I^2$</div></foreignObject>
+  <foreignObject x="292" y="190" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P \approx 57\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="237.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{koko 25 m:n matkalle}$</div></foreignObject>
+  <line x1="12" y1="320" x2="588" y2="320" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="333.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Löystynyt liitos}$</div></foreignObject>
+  <rect x="52" y="420" width="196" height="130" rx="10" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <rect x="72" y="500" width="156" height="34" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <rect x="130" y="380" width="40" height="72" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <line x1="130" y1="392" x2="170" y2="402" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="412" x2="170" y2="422" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="432" x2="170" y2="442" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M20,478 L112,478 C140,478 140,492 150,494 C162,492 162,478 190,478 L228,478" fill="none" stroke="#b8622d" stroke-width="16" stroke-linejoin="round"/>
+  <circle cx="150" cy="500" r="22" fill="#ffc078"/>
+  <circle cx="150" cy="500" r="11" fill="#c92a2a"/>
+  <foreignObject x="292" y="375.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{k} = 0{,}10\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="417.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="465.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R_\text{k} I^2$</div></foreignObject>
+  <foreignObject x="292" y="504" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P = 10\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="547.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{herneen kokoinen kohta}$</div></foreignObject>
+</svg>
 
 ### Lukuarvojen lähteet
 Luvun lukuarvot ovat tyypillisiä esimerkkiarvoja, eivät tietyn auton tai talon mittauksia. Verkkojännite $230\,\text{V}$ ja vakiovirrat $10\,\text{A}$, $16\,\text{A}$ ja $25\,\text{A}$ ovat Suomen sähköverkon ja kotien asennusten tavallisia arvoja. Akun koko $64\,\text{kWh}$ ja kulutus $18\,\text{kWh}$ sadalla kilometrillä ovat pienen ja keskikokoisen sähköauton suuruusluokkaa. Hyötysuhde $80\text{–}95\,\%$ on arvio. Vaatimus latauspisteen omasta ryhmästä ja vikavirtasuojasta on sähköasennusstandardista SFS 6000-7-722, ja Tukes ohjeistaa sähköauton latauksesta kotona. Kuparin resistiivisyys on luvun *Resistanssi ja Ohmin laki* taulukosta.
@@ -174,7 +211,7 @@ missä $t$ on latausaika ($\text{h}$) ja $P$ verkosta otettu teho ($\text{kW}$).
   <circle cx="340" cy="89" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="265" y="52.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 90\,\%$</span></div></foreignObject>
   <circle cx="424" cy="279" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="349" y="234.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 99\,\%$</span></div></foreignObject>
+  <foreignObject x="434" y="242.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 99\,\%$</span></div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -183,7 +220,7 @@ Akkuun pitää varastoida $20\,\text{kWh}$. Hyötysuhde on $0{,}90$ ja latausteh
 $t = \tfrac{W_\text{akku}}{\eta P}$. Sijoitus: $\tfrac{20\,\text{kWh}}{0{,}90 \cdot 5{,}0\,\text{kW}} \approx 4{,}4\,\text{h}$.
 ```
 
-Luvussa oletetaan, että latauslaitteen virta ja jännite ovat samanvaiheiset eli tehokerroin on likimain yksi. Silloin yksivaiheisen laitteen teho on $P = UI$. Tasaisesti kuormitetussa kolmivaihejärjestelmässä, jossa laite ottaa jokaisesta vaihejohtimesta saman virran, kokonaisteho on tässä mallissa
+Tässä luvussa latauslaitteen teho lasketaan samoin kuin tasajännitteellä. Silloin yksivaiheisen laitteen teho on $P = UI$. Tasaisesti kuormitetussa kolmivaihejärjestelmässä, jossa laite ottaa jokaisesta vaihejohtimesta saman virran, kokonaisteho on tässä mallissa
 ```latex
 P = 3UI
 ```
@@ -261,7 +298,7 @@ Toinen yleinen virhe on olettaa, että $64\,\text{kWh}$:n akun täyttäminen vie
 
 ## Tiivistelmä
 - Latausaika on akkuun siirrettävä energia jaettuna hyötysuhteen ja tehon tulolla, $t = W_\text{akku} : (\eta P)$. Hyötysuhde jää alle $100\,\%$, koska latauksessa on aina häviöitä, joten verkosta otetaan enemmän energiaa kuin akkuun varastoituu, ja hinta maksetaan verkosta otetusta energiasta.
-- Yksivaiheisen latauksen teho on $P = UI$, kolmivaiheisen $P = 3UI$, kun jokaisessa vaihejohtimessa on sama virta. Samalla $16\,\text{A}$:n virralla kolmivaiheinen asema lataa kolme kertaa nopeammin.
+- Yksivaiheisen latauksen teho on $P = UI$, kolmivaiheisen $P = 3UI$, kun jokaisessa vaihejohtimessa on sama virta. Samalla $16\,\text{A}$:n virralla kolmivaiheinen asema lataa kolme kertaa nopeammin, jos auto osaa käyttää kaikkia kolmea vaihetta ja hyötysuhde on sama.
 - Pääsulakkeet rajoittavat jokaisen vaihejohtimen virtaa. Saman vaiheen virrat lasketaan yhteen, ja kuormanhallinta pienentää latausvirtaa, kun kiuas tai muut laitteet ovat päällä.
 - Latausasemalla on oma ryhmä ja oma vikavirtasuoja: lataus on pitkä suuri kuorma, ja ulkona kaapelin eriste voi vaurioitua.
 - Johdon lämpenemisteho on $RI^2$: kaksinkertainen virta nelinkertaistaa sen. Kelattu jatkojohto ja löystynyt liitos kuumenevat: kelalta siirtyy huonosti lämpöä ympäristöön, ja löystyneessä liitoksessa lämpenemisteho keskittyy pieneen kohtaan.

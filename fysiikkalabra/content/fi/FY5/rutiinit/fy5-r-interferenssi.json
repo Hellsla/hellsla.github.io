@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "nimi": "Vahvistava vai heikentävä",
+ "variantit": {
+  "vahvistava": {
+   "tilanne": {
+    "l400": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
+    "l600": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
+    "l900": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$."
+   },
+   "kysymys": "Millainen interferenssi pisteessä P on?",
+   "vaihtoehdot": {
+    "vahvistava": "vahvistava",
+    "heikentava": "heikentävä"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Kysytty: interferenssin tyyppi.",
+    "**Periaate.** Tyypin ratkaisee matkaero $\\Delta s$ aallonpituuksina.",
+    "**Kaava.** $\\Delta s=|s_1-s_2|$; vahvistava, kun $\\Delta s=n\\lambda$, ja heikentävä, kun $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
+    "**Vastaus.** Interferenssi on vahvistava: osamäärä on kokonaisluku.",
+    "**Järkevyys.** Aallot saapuvat samassa vaiheessa, harja harjan kanssa."
+   ],
+   "kuva_alt": "Kaksi lähdettä S1 ja S2 ja piste P, etäisyydet s1 ja s2 niistä pisteeseen P."
+  },
+  "heikentava": {
+   "tilanne": {
+    "l400": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
+    "l600": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
+    "l900": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$."
+   },
+   "kysymys": "Millainen interferenssi pisteessä P on?",
+   "vaihtoehdot": {
+    "vahvistava": "vahvistava",
+    "heikentava": "heikentävä"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Kysytty: interferenssin tyyppi.",
+    "**Periaate.** Tyypin ratkaisee matkaero $\\Delta s$ aallonpituuksina.",
+    "**Kaava.** $\\Delta s=|s_1-s_2|$; vahvistava, kun $\\Delta s=n\\lambda$, ja heikentävä, kun $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
+    "**Vastaus.** Interferenssi on heikentävä: osamäärä on kokonaisluku ja puoli.",
+    "**Järkevyys.** Aallot saapuvat vastakkaisissa vaiheissa, harja pohjan kanssa."
+   ],
+   "kuva_alt": "Kaksi lähdettä S1 ja S2 ja piste P, etäisyydet s1 ja s2 niistä pisteeseen P."
+  }
+ },
+ "virheet": {
+  "vaarin": "Laske matkaero ja jaa se aallonpituudella: kokonaisluku tarkoittaa vahvistavaa, kokonaisluku ja puoli heikentävää."
+ }
+}

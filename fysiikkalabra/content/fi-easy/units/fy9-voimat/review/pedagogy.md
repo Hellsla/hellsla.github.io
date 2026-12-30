@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: abc0f07034e445e8
+CONTENT-HASH: 1d0786386b67f3ca
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), fi-easy fy9-voimat: Sovella s1 c (limit angle rounded up to 20 degrees) and s7 c tolerance; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-- s8 d: the five criteria for a 5 p part are well graded; the reasonableness criterion is checkable by a student (17.6 m upper bound).
-- Merging sig-fig precision into the calculation criterion (s7 a/b, s9 a) is fine, but state in the criterion that the unrounded value is credited if the answer is rounded to two figures.
+None.
+
 ## Checked
-- Changed points sum to task totals; weights follow demand (a/b with 3-5 criteria 3-5 p, reasoning parts not over-weighted).
-- Criteria observable and non-duplicating; the new reasonableness (s8 d) and units_precision (s9 b) criteria are distinct from the neighbouring ones. No new mandatory tasks.
+- s1 c: the question asks for the smallest angle, the hint now prompts the rounding direction, rubric and model answer give 19,3 degrees rounded up to 20 degrees; the field accepts 19,3 and 20, not 19. Wording in all three languages is clear (diff).
+- s7 c: tolerance 0.02 accepts 48 and 48,4 m/s and rejects the graph's last point 47,3 m/s named in the common mistakes.
+- Captures: part of s1 at 360 px (fi, rubric); the others not opened.

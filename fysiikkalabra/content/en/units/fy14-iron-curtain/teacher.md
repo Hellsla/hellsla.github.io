@@ -28,5 +28,5 @@
 
 ## Extension ideas
 - Estimate the width: an electron with $k_\text{B} T = 1\ \text{keV}$ has a typical speed of about $\sqrt{2 k_\text{B} T / m_\text{e}} \approx 1.9 \cdot 10^{7}\ \text{m/s}$, about $6\ \%$ of the speed of light. What relative change of wavelength does the Doppler effect give at this speed?
-- Compare with ZETA (unit *Secret beginnings*): what did Rose's neutron-direction measurement and the Culham laser measurement have in common?
+- Compare with ZETA (unit *Secret beginnings*): what did Rose's neutron measurement and the Culham laser measurement have in common?
 - Discuss: is science more international today? Look at ITER's seven members and the effect of the 2022 war in Ukraine on cooperation with Russia (teacher-led, as of November 2026).

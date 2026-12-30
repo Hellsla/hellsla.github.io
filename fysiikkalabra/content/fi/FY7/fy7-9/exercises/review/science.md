@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cca5a03ce618c26d
-SCOPE: delta added-exercise from 78e62a186299e842 base 80871a5bf658
+CONTENT-HASH: 74f25b111f73d9a0
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (L2-11 Kohta c): "kuten artikkelissa Säteilyturvakeskuksen asiantuntijakin sanoo" (carried). Write "kuten artikkelikin toteaa".
-- solutions.md (L2-11 Kohta d): "Kumpaakaan ei markkinoinnissa ole esitetty" (carried). Add "artikkelin perusteella".
-- exercises.json fy7-9-L1-10, correct option feedback: "$\lambda_\text{max} = b : T$, eli $\lambda_\text{max} = b : T = …$" repeats itself. Drop the first clause.
-- exercises.json fy7-9-L1-10, $10^{-8}$ feedback: $9{,}3\,\text{nm}$ lies at the extreme-UV / soft X-ray border. "röntgensäteilyä" is loose; "äärimmäistä ultraviolettia tai pehmeää röntgensäteilyä" is exact.
+- exercises.json:123 (L1-10, 10⁻⁸ feedback) — carried over: 9,3 nm lies at the border of extreme ultraviolet and soft X-rays — name both.
 
 ## Checked
-- Added fy7-9-L1-10: Wien's law $\lambda_\text{max} T = b$ fits. The task states the condition that skin radiates approximately as a black body in the IR, and gives $T$ in kelvins.
-- Recomputed: $b/310\,\text{K} = 9{,}35\cdot10^{-6}\,\text{m}$, giving $10^{-5}\,\text{m}$ (both conventions). R2: $303\ldots313\,\text{K}$ gives $9{,}26\ldots9{,}56\,\mu\text{m}$, the same decade. R1: the mantissa 9,35 is outside 2,5…3,5.
-- Distractors: Celsius 37 gives $7{,}8\cdot10^{-5}$, so $10^{-4}$. $bT$ gives $0{,}90\,\text{m}$, so $10^{0}$. µm read as nm gives $9{,}3\cdot10^{-9}$, so $10^{-8}$. All feedback numbers are right, and exactly one option is correct. "310 K on kahdeksan kertaa 37" holds loosely (the ratio is 8,4).
-- The solution is symbolic first, and its reasonableness check (IR, the thermal camera band) is right and consistent with the lesson's 307 K, 9,4 µm.
-- answers.py asserts run and pass. The hash was the same at the start and the end.
+- Delta review: only the diff and the tasks it touches were judged; the rest stands as approved earlier.
+- L1-10: b : 310 K = 9.35 µm, order of magnitude 10⁻⁵ m; the feedback lost only a repeated formula.
+- L1-06: the model answer now refutes the option that is really there ("Vain sähkökenttä värähtelee"); the magnetic field oscillates with the electric field. One option is correct.
+- L2-06: 1.634 µm; 1.93 : 1.63 = 1773 : 1500 = 1.18; the pizza oven vault at 723 K has its peak at 4.0 µm.
+- L2-07: products 2.940, 2.832, 2.968 and 2.848, mean 2.897 · 10⁻³ m·K; it differs from b by 0.03 % and each product by at most 2.4 %. The new reason for three figures says honestly that one measurement is less precise.
+- L3-04: T_B = 6038 K, so 6,04 · 10³ K agrees with the answer line.
+- answers.py runs. Hash identical at the start and the end.

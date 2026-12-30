@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e3dadaa5c7980891
-SCOPE: delta wording from fbfd66f2dc582710 base 5ed432a
+CONTENT-HASH: de665ed6535c4ac2
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- content/fi-easy/FY6/fy6-4/exercises/solutions.md:233 — L2-09: the row "$U = RI \Rightarrow R = \dots$" still skips $\tfrac{U}{R} = U\cdot\tfrac{R_1+R_2}{R_1R_2}$ (C).
+None.
 
 ## Checked
-- Hash e3dadaa5c7980891 at the start and at the end.
-- The delta only moves the alignment marker in the twelve Kaava blocks: "$&I = I_1 + I_2$" becomes "$I &= I_1 + I_2$", and the other rows likewise. No symbol, number or relation changed.
-- The rows are the ones I derived in the previous round. Each final symbolic form is still the one substituted below it.
-- No $\Sigma$ is left, and the opening rows are the lesson's own principle rows.
-- answers.py (shared) recomputed in one script with my own formulas: all 19 answers agree.
+- Delta review: one word changed in L3-04 (Annettu), "ampeerimittarien" to "virtamittarien". The task, its table and the solution now use one term, and no "ampeerimittari" is left in the set. This was a term difference, not a physics change. The rest of the set was not read again.
+- L3-04 recomputed: 70 + 55 = 125 Ω; with R3 loose 70 + 110 = 180 Ω, 9.0 V : 180 Ω = 50 mA, which fits the readings 49.8 and 49.7 mA; repaired 72 mA in total, 36 mA in R3. Key 36 mA agrees.
+- Hash the same at the start and at the end.

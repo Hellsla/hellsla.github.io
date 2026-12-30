@@ -89,14 +89,14 @@ No. Electricity can be used for anything and transmitted far, but district heati
 <figure class="unit-photo"><img src="pics/fy3/nesjavellir.webp" alt="White power plant buildings in a green valley among mountains, with a tall white cloud rising from one of them."><figcaption>The Nesjavellir geothermal power plant in Iceland produces electricity and district heat. The cloud rising from the plant is condensed water vapour that carries waste heat to the surroundings.</figcaption></figure>
 
 ## Formula: Efficiency of a power plant
-The efficiency of one step or of the whole plant is the ratio of the useful energy obtained, the output work, to the energy brought in, the input work. The same ratio follows from the powers: the output power divided by the input power. The power of waste heat is the part of the input power that is not put to use:
+The efficiency of one step or of the whole plant is the ratio of the useful energy obtained, the output work, to the energy brought in, the energy input. The same ratio follows from the powers: the output power divided by the input power. The power of waste heat is the part of the input power that is not put to use:
 ```kaavat
 efficiency :: \eta = \frac{W_\text{a}}{W_\text{o}} = \frac{P_\text{a}}{P_\text{o}}
 ```
 ```latex
 P_\text{h} = P_\text{o} - P_\text{a}
 ```
-where $\eta$ is the efficiency (often as a percentage), $W_\text{a}$ is the output work, the useful energy obtained (J), $W_\text{o}$ is the input work, the energy brought in (J), $P_\text{a}$ is the output power, the useful power obtained (W), $P_\text{o}$ is the input power, the power brought in, for example the fuel power (W), and $P_\text{h}$ is the power of waste heat (W). The subscripts follow the Finnish formula tables: a for *anto* (output) and o for *otto* (input); the subscript of $P_\text{o}$ is the letter o, not zero. In a power plant the steps are in series, and the chain starts from the input power $P_\text{o}$. The output power of each step is the product of its efficiency and the power coming in:
+where $\eta$ is the efficiency (often as a percentage), $W_\text{a}$ is the output work, the useful energy obtained (J), $W_\text{o}$ is the energy input, the energy brought in (J), $P_\text{a}$ is the output power, the useful power obtained (W), $P_\text{o}$ is the input power, the power brought in, for example the fuel power (W), and $P_\text{h}$ is the power of waste heat (W). The subscripts follow the Finnish formula tables: a for *anto* (output) and o for *otto* (input); the subscript of $P_\text{o}$ is the letter o, not zero. In a power plant the steps are in series, and the chain starts from the input power $P_\text{o}$. The output power of each step is the product of its efficiency and the power coming in:
 ```latex
 \begin{aligned}
 P_1 &= \eta_1 P_\text{o} \\
@@ -227,7 +227,7 @@ Another mistake is to add the efficiencies of the steps or to take their mean. W
 ## Summary
 - A power plant converts energy step by step in an energy chain, and in each step part of it is transferred to the surroundings as heat.
 - Efficiency is $\eta = P_\text{a}/P_\text{o}$, and the power of waste heat is $P_\text{h} = P_\text{o} - P_\text{a}$.
-- The efficiency of the chain is the product of the efficiencies of the steps, $\eta = \eta_1\,\eta_2\,\eta_3$, and it is smaller than that of the weakest step.
+- The efficiency of the chain is the product of the efficiencies of the steps, $\eta = \eta_1\,\eta_2\,\eta_3$, so it is at most that of the weakest step (in a real plant, smaller).
 - The biggest loss of a condensing power plant is the heat transferred to the condenser of the steam cycle, which a heat engine cannot avoid completely. The efficiency of electricity production is about $40\,\%$ (typically $38$–$42\,\%$).
 - In combined heat and power production the heat of the condenser is led into the district heating network, and the overall efficiency is $\eta_\text{tot} = (P_\text{s} + P_\text{k})/P_\text{o}$, about 85–$90\,\%$. Then less electricity is obtained.
 - A hydropower plant, a wind turbine and a solar panel are not heat engines, but the denominator of their efficiencies is the power of flowing water, wind or radiation, not bought fuel.

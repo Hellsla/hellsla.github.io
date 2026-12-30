@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d6eb36c4a11d687c
+CONTENT-HASH: 8d3daeda1bfcd7bc
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim at 390 px, cart near h_max — the label "h_max = 0,204 m" sits close to the cart and arrow head at the top of the run (as before the change) — move it a little right if the layout is next touched.
+- [Minor] lesson.md: "Siitä kerrotaan FY5:n gravitaatiossa" is clumsy for S2 readers — "Asiaa opiskellaan lisää moduulissa FY5, jossa käsitellään gravitaatiota."
+- [Minor] inquiry.json howto: "Normaali on puolet hitaampi" is ambiguous — "Normaali näyttää liikkeen puolet hitaampana."
 
 ## Checked
-- Delta (simulation drawing only): opened fy4-7-sim-t50-390.png, fy4-7-sim-t100-390.png, fy4-7-sim-t50-1280.png and the audit picture fy4-7-ennen-jalkeen.png (both ramps, 360/390/1280 px, running states).
-- Wall, floor, ramp shading, cart, wheels, velocity arrow with sharp head, energy bars and panel edge read cleanly; no position, label or text moved; no clipping or overlap beyond the above. Colours kept (velocity blue, E_k orange, E_p green).
-- Webp figures are teacher-approved and were not judged.
+- Delta: the rewritten hook in stage-herata-390 (quantities render, paragraph flows, question block and retrieval card intact).
+- top-1280 (opening and Miksi question, consistent with the new hook).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

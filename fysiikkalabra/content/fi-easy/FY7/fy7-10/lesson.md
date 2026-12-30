@@ -72,7 +72,7 @@ Kun valo siirtyy optisesti harvempaan aineeseen, se taittuu **normaalista poisp�
 
 Valon kulku on käännettävissä. Jos säde kulkee ilmasta veteen tiettyä reittiä, vedestä ilmaan tuleva säde voi kulkea saman reitin takaisin.
 
-Mitä suurempi on taitekertoimien ero, sitä enemmän säde taittuu samalla tulokulmalla. Siksi timantti taittaa valoa paljon enemmän kuin vesi. Timantin taitekerroin on $2{,}42$.
+Mitä enemmän taitekertoimien suhde eroaa ykkösestä, sitä enemmän säde taittuu samalla tulokulmalla. Siksi timantti taittaa valoa paljon enemmän kuin vesi. Timantin taitekerroin on $2{,}42$.
 
 ### Osittainen heijastuminen
 Tavallisesti kahden läpinäkyvän aineen rajapinnassa valo jakautuu kahteen osaan. Yksi osa heijastuu, ja toinen menee läpi. Tähän on kuitenkin poikkeuksia. Kokonaisheijastumisessa toiseen aineeseen ei etene taittunutta valonsädettä (luku *Kokonaisheijastuminen ja valokuitu*). Brewsterin kulmassa tietty valon polarisaatiosuunta ei heijastu (luku *Valon polarisaatio*). Kun valo tulee kohtisuoraan ilmasta lasiin, lasin kummastakin pinnasta heijastuu noin $4\,\%$ valosta. Vedenpinnasta heijastuu noin $2\,\%$.
@@ -94,7 +94,7 @@ Samasta syystä pillin vedessä oleva osa näyttää nousseen ylemmäs, kun lasi
   <foreignObject x="514" y="281.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/pencil-in-water.webp" alt="Sininen kynä vesilasissa. Kynä näyttää katkeavan vedenpinnan kohdalla."><figcaption>Kynä vesilasissa näyttää katkenneelta. Valo taittuu, kun se tulee vedestä ilmaan. Siksi näemme veden alla olevan kynän osan eri paikassa kuin se oikeasti on.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/pencil-in-water.webp" alt="Sininen lyijykynä on vinossa vesilasissa. Taustalla on harmaa seinä. Kynä näyttää katkeavan lasin reunan alla ja vääntyvän vedessä."><figcaption>Lyijykynä vesilasissa näyttää vääntyneeltä. Vedenpinnan yläpuolella lasin seinämä vääristää kuvaa. Veden alla olevasta osasta lähtevä valo taittuu lisäksi, kun se tulee vedestä lasin läpi ilmaan.</figcaption></figure>
 
 ## Kaava: Heijastuslaki ja taittumislaki
 Heijastuslaki: heijastuskulma on yhtä suuri kuin tulokulma,
@@ -107,7 +107,7 @@ Aineen taitekerroin on valon nopeuden suhde tyhjiössä ja aineessa:
 ```kaavat
 taitekerroin sähkömagneettiselle aaltoliikkeelle (valolle) :: n = \frac{c}{v}
 ```
-missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s). Taitekerroin on yksikötön. Näkyvälle valolle läpinäkyvissä aineissa se on aina suurempi kuin $1$.
+missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s). Tarkasti sanottuna $v$ on aallon vaihenopeus eli nopeus, jolla aallon harjat etenevät. Taitekerroin on yksikötön. Näkyvälle valolle läpinäkyvissä aineissa se on aina suurempi kuin $1$.
 
 ```pysahdy
 Valon nopeus tyhjiössä on $3{,}00 \cdot 10^{8}\,\text{m/s}$. Timantin taitekerroin on $2{,}42$. Kuinka nopeasti valo etenee timantissa?

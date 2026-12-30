@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "nimi": "Carbon dioxide emissions of electricity",
+ "variantit": {
+  "paasto": {
+   "tilanne": {
+    "kivihiili": "Electricity is produced with coal. A household uses ${{E}}\\,\\text{kWh}$ of it.",
+    "maakaasu": "Electricity is produced with natural gas. A household uses ${{E}}\\,\\text{kWh}$ of it.",
+    "vesivoima": "Electricity is produced with hydropower. A household uses ${{E}}\\,\\text{kWh}$ of it.",
+    "ydinvoima": "Electricity is produced with nuclear power. A household uses ${{E}}\\,\\text{kWh}$ of it."
+   },
+   "kysymys": "How much carbon dioxide equivalent is emitted? Give the answer in kilograms.",
+   "kuva_alt": "Bar chart of emission factors of electricity production (g CO₂-eq/kWh): coal 820, natural gas 490, biomass 230, solar 41–48, hydro 24, nuclear 12 and wind 11–12.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{kWh}$ and the emission factor from the picture. Asked: the emission $m$ in kilograms.",
+    "**Principle.** The emission factor $e$ tells how many grams of carbon dioxide equivalent are emitted per kilowatt hour. The emission is proportional to the energy.",
+    "**Formula.** $m=eE$",
+    "**Conversions.** The factor in the picture is in grams per kilowatt hour. In kilograms $e={{e}}\\,\\text{kg/kWh}$, because $1\\,\\text{g}=0.001\\,\\text{kg}$.",
+    "**Substitution.** $m=eE={{e}}\\,\\text{kg/kWh}\\cdot{{E}}\\,\\text{kWh}$",
+    "**Answer.** $m\\approx{{a}}\\,\\text{kg}$. The emission factors in the picture are rounded to two figures, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** Each kilowatt hour emits ${{e}}\\,\\text{kg}$, which is less than one kilogram. So the number of kilograms must be smaller than the number of kilowatt hours, ${{E}}$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "kivihiili": "Electricity is produced with coal. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
+    "maakaasu": "Electricity is produced with natural gas. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
+    "vesivoima": "Electricity is produced with hydropower. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
+    "ydinvoima": "Electricity is produced with nuclear power. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent."
+   },
+   "kysymys": "How much electrical energy was produced? Give the answer in kilowatt hours.",
+   "kuva_alt": "Bar chart of emission factors of electricity production (g CO₂-eq/kWh): coal 820, natural gas 490, biomass 230, solar 41–48, hydro 24, nuclear 12 and wind 11–12.",
+   "ratkaisu": [
+    "**Given and asked.** Given: the emission $m={{m}}\\,\\text{kg}$ and the emission factor from the picture. Asked: the energy $E$ in kilowatt hours.",
+    "**Principle.** The emission factor $e$ tells how many grams of carbon dioxide equivalent are emitted per kilowatt hour. The emission is proportional to the energy.",
+    "**Formula.** $m=eE\\ \\Rightarrow\\ E=\\dfrac{m}{e}$",
+    "**Conversions.** The factor in the picture is in grams per kilowatt hour. In kilograms $e={{e}}\\,\\text{kg/kWh}$, because $1\\,\\text{g}=0.001\\,\\text{kg}$.",
+    "**Substitution.** $E=\\dfrac{m}{e}=\\dfrac{ {{m}}\\,\\text{kg} }{ {{e}}\\,\\text{kg/kWh} }$",
+    "**Answer.** $E\\approx{{a}}\\,\\text{kWh}$. The emission factors in the picture are rounded to two figures, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** The product $eE$ is about the given emission, ${{m}}\\,\\text{kg}$."
+   ]
+  }
+ },
+ "virheet": {
+  "paasto-grammoina": "The number is in grams. Convert to kilograms: $1000\\,\\text{g}=1\\,\\text{kg}$.",
+  "paasto-jaettu": "You divided the energy by the emission factor. Emission is factor times energy: $m=eE$.",
+  "energia-ei-muunnosta": "A conversion is missing: you divided kilograms by the factor given in grams. First convert the factor to kilograms per kilowatt hour.",
+  "energia-kerrottu": "You multiplied the emission by the factor. Energy is emission divided by the factor: $E=m/e$."
+ }
+}

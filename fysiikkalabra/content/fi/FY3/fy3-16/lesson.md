@@ -1,6 +1,6 @@
 # Soveltava tunti: lämpöilmiöt arjessa
 
-> **Miksi** kylmälaukun jääpussi pitää juomat viileinä tuntikausia helteellä, mutta kun jää on sulanut, juomat lämpenevät nopeasti?
+> **Mikä** määrää, kuinka kauan kylmälaukun jääpussi pitää juomat kylminä helteellä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: helteinen rantapiknik. Viltillä on avoin kylmälaukku, jossa on jääpussi ja juomapulloja. Aurinko paistaa, ja taustalla on järvi." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -112,7 +112,7 @@ missä $m/t$ on nesteen sekunnissa kuljettama massa (kg/s) ja $\Delta T = T_2 - 
   <image href="pics/fy3/fy3-16-cooling-circuit.webp" x="1.2" y="10" width="600" height="347.5" preserveAspectRatio="none"/>
   <foreignObject x="81" y="255.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{moottori}$</div></foreignObject>
   <foreignObject x="386.5" y="255.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{jäähdytin}$</div></foreignObject>
-  <foreignObject x="112" y="203.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P$</div></foreignObject>
+  <foreignObject x="112" y="203.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#ffffff">$P$</div></foreignObject>
   <foreignObject x="520" y="123.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P$</div></foreignObject>
   <foreignObject x="244" y="85.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$T_2$</div></foreignObject>
   <foreignObject x="236" y="243.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$T_1$</div></foreignObject>
@@ -202,7 +202,7 @@ Kun jää on sulanut, laukussa on $1{,}0\,\text{kg}$ sulamisvettä ja $0{,}50\,\
 \begin{aligned}
 &C = (m_\text{jää} + m_\text{j})\,c \\
 &= 1{,}50\,\text{kg} \cdot 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \\
-&\approx 6285\,\tfrac{\text{J}}{\text{K}}
+&= 6285\,\tfrac{\text{J}}{\text{K}}
 \end{aligned}
 ```
 Kun lämpöä siirtyy laukkuun teholla $33{,}6\,\text{W}$, sisällön lämpötila alkaa nousta mallin mukaan noin $19\,\text{K}$ tunnissa:
@@ -232,7 +232,7 @@ mutta kaiken jään sulattaminen vaatii $334\,\text{kJ}$. Jää sulaa vain ositt
 
 ## Tiivistelmä
 - Arjen lämpöilmiö ratkeaa energiakirjanpidolla: tuleva energia ($Pt$ tai toisen kappaleen luovuttama lämpömäärä) kuluu lämpenemiseen, $Q = cm\Delta T$, tai olomuodon muutokseen, $Q = sm$ tai $Q = rm$.
-- Olomuodon muutoksen aikana lämpötila pysyy vakiona. Jään sulattaminen vaatii yhtä paljon energiaa kuin saman vesimäärän lämmittäminen 80 kelvinillä.
-- Kylmälaukun seinän läpi tuleva teho on $P = UA\Delta T$, ja jään kestoaika on $t = sm/(UA\Delta T)$.
+- Puhtaalla aineella lämpötila pysyy olomuodon muutoksen aikana vakiona, kun paine on vakio ja faasit ovat tasapainossa. Jään sulattaminen vaatii yhtä paljon energiaa kuin saman vesimäärän lämmittäminen 80 kelvinillä.
+- Kylmälaukun seinän läpi tuleva teho on $P = UA\Delta T$, ja kun jää on $0\,{}^\circ\text{C}$:ssa ja sitä sulattaa vain seinän läpi tuleva lämpö, jään kestoaika on $t = sm/(UA\Delta T)$.
 - Jäähdytysnesteen siirtämä teho on $P = c\,(m/t)\,\Delta T$. Pienempi ominaislämpökapasiteetti vaatii saman tehon siirtoon suuremman massavirran.
 - Sekoitustehtävässä tarkista ensin, riittääkö luovutettu energia sulattamaan kaiken jään. Kun jää on aluksi $0\,{}^\circ\text{C}$:ssa ja energia ei riitä, lämpötila on $0\,{}^\circ\text{C}$.

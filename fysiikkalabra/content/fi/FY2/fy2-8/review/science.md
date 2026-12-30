@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 5218d1d40f22f48b
+CONTENT-HASH: 3ab4b7354b325cd1
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:59 (ennuste-1, "Se nousisi" feedback) — "ei lisäisi Auringosta maanpinnalle tulevaa energiaa" is too absolute, since water vapour and clouds also absorb or reflect some sunlight — write "ei juuri lisäisi".
-- inquiry.json:383 (perustele model) — "päästöjä syntyy vain valmistuksessa ja rakentamisessa" leaves out transport and dismantling, which the theory and `alkupera` list — add them.
-- inquiry.json:357–361 (siirto hint 3 and solution) — the aligned chain breaks inside one product (`· 100 \\ · 10^6 kWh`) — keep the product on one row, as in the perustele model answer.
-- lesson.md Esimerkki, Tulos — the two significant figures rest on 490 being a rounded median — add "(pyöristetty mediaani)", as the `aineisto` solution does.
+- inquiry.json:146 — the experiment table shows the source values as −18,0 and so on, with one decimal, though the model box calls them rounded "about" values — show them as whole degrees (C).
+- lesson.md:111 — "polttoaine on kaivettava tai kerättävä" leaves out drilling, named for gas later — "hankittava" (C, repeated).
+- inquiry.json:36 — "kemiallinen energia muuttuu lämmöksi"; the correct option of the same task says "lämpöenergiaksi" — use that here too (C).
+- inquiry.json:120 — from +16 °C to −18 °C the reading says −18 °C but stays "jäähtyy" until about 20 s at normal speed, and the student is told to wait for settling — mention the fast speed or widen the sim's 0.05 °C limit (C).
 
 ## Checked
-- I recomputed all 22 numbers of lesson-answers.py in one script with my own formulas, and all match.
-- The table values match IPCC AR5 WG III Annex III medians. The note that combustion CO₂ of biomass is counted as zero is consistent across the theory, summary, ennuste-2, check-c2 and kuljetus.
-- The bar chart is to scale (0,44 px per g/kWh, every bar within 0,5 px).
-- Sim levels: 14 + 3·log₂(420/280) ≈ 15,8, shown as +16 °C settled. It starts from the measured +15 °C, and 560 ppm gives +17 °C (ECS 3 °C). The halving time of 2,1 s matches "noin kahdessa sekunnissa". The model box says the temperatures are source values, that −18 °C is the effective radiating temperature, and that the absorbed share is exaggerated.
-- The sim.js change is drawing only. step(), LEV and simState are unchanged. The 1280 px capture shows the thermometer ticks at the right values and a readout that matches Teq.
-- koe-1: Teq equals the source value at each select value, speed does not affect Teq, and at 0 ppm water vapour is removed too, as the intro says.
-- Every choice item has exactly one correct option, and the distractor feedback is right. Wood does emit at least as much CO₂ per unit of energy as coal.
-- The greenhouse mechanism is described the same way throughout the lesson.
-- Scope: no radiative-balance calculation (that is FY3), and "lämpöenergia" is allowed in FY2.
+- Full review: lesson.md, inquiry.json, lesson-answers.py, exit ticket, sim-spec and sim.js read.
+- Numbers recomputed in one script from the task data: example 2.352 t, wind 57.6 kg, ratios 40.8 and 68.3, 820 kg, 43.2 kg, 49 000 t, 1200 t, 15.9 kg, 120 g; all agree, as do the mistake values.
+- Radiative balance gives about −18 °C (albedo 0.29); the text says what the value is and that it is no exact prediction.
+- Settled temperatures: 14 + 3·log2(c/280) gives 15.8 °C at 420 ppm and 17 °C at 560 ppm, as in the sim (+16, +17).
+- Simulation run in the preview: four levels settle at −18, +14, +16 and +17 °C; half the difference goes in about 2 s; the initial-state button restarts at +15 °C.
+- The experiment varies only the gas level; that level 0 also removes water vapour and methane is said, and that the sim does not calculate temperatures.
+- Mechanism (absorption, re-emission in all directions, slower escape) is the same in theory, options, feedback, model answers and sim.
+- CO2 graph points agree with NOAA annual means (from memory, not looked up) within 0.6 ppm; emission bars are to scale.
+- Every choice has exactly one right option; biomass accounting and its limits agree throughout.
+- Hash the same at the start and at the end.

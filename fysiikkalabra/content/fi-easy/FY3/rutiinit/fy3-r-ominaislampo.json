@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Ominaislämpökapasiteetti kuvaajasta",
+ "variantit": {
+  "c": {
+   "tilanne": "Metallikappaleen massa on $m={{m}}\\,\\text{kg}$. Sitä lämmitetään koko ajan samalla teholla $P={{p}}\\,\\text{W}$. Kuva näyttää lämpötilan. Lämpöä ei mene hukkaan.",
+   "kysymys": "Mikä on metallin ominaislämpökapasiteetti? Anna vastaus yksikössä $\\text{J/(kg}\\cdot\\text{K)}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $m={{m}}\\,\\text{kg}$, $P={{p}}\\,\\text{W}$. Kuvasta: lämpötila muuttuu $\\Delta T=40{,}0\\,\\text{K}$ ajassa $\\Delta t=180\\,\\text{s}$. Kysytään $c$.",
+    "**Periaate.** Lämmitin antaa energian $Q=P\\Delta t$. Se lämmittää kappaletta: $Q=cm\\Delta T$.",
+    "**Kaava.** $P\\Delta t=cm\\Delta T$. Ratkaise: $c=\\dfrac{P\\Delta t}{m\\Delta T}$.",
+    "**Muunnokset.** $60\\,{}^\\circ\\text{C}-20\\,{}^\\circ\\text{C}=40{,}0\\,\\text{K}$",
+    "**Sijoitus.** $c=\\dfrac{{{p}}\\,\\text{W}\\cdot 180\\,\\text{s}}{{{m}}\\,\\text{kg}\\cdot 40{,}0\\,\\text{K}}$",
+    "**Vastaus.** $c\\approx {{a}}\\,\\text{J/(kg}\\cdot\\text{K)}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Metallien arvo on yleensä $100$–$1000\\,\\text{J/(kg}\\cdot\\text{K)}$."
+   ],
+   "kuva_alt": "Kuvaaja: metallin lämpötila T ja aika t. Lämpötila nousee suoraan. Alussa aika on 0 sekuntia ja lämpötila 20 astetta. Lopussa aika on 180 sekuntia ja lämpötila 60 astetta."
+  },
+  "teho": {
+   "tilanne": "Kappaleen massa on $m={{m}}\\,\\text{kg}$. Sen ominaislämpökapasiteetti on $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$. Sitä lämmitetään samalla teholla koko ajan. Kuva näyttää lämpötilan. Lämpöä ei mene hukkaan.",
+   "kysymys": "Mikä on lämmittimen teho? Anna vastaus watteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään $P$. Annettu: $m={{m}}\\,\\text{kg}$ ja kuvasta $\\Delta T=40{,}0\\,\\text{K}$ ajassa $\\Delta t=180\\,\\text{s}$. Ominaislämpökapasiteetti on $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$",
+    "**Periaate.** Lämmitin antaa energian $Q=P\\Delta t$. Se lämmittää kappaletta: $Q=cm\\Delta T$.",
+    "**Kaava.** $P\\Delta t=cm\\Delta T$. Ratkaise: $P=\\dfrac{cm\\Delta T}{\\Delta t}$.",
+    "**Muunnokset.** $\\Delta T=60\\,{}^\\circ\\text{C}-20\\,{}^\\circ\\text{C}=40{,}0\\,\\text{K}$",
+    "**Sijoitus.** $P=\\dfrac{{{c}}\\,\\text{J/(kg}\\cdot\\text{K)}\\cdot {{m}}\\,\\text{kg}}{180\\,\\text{s}}\\cdot 40{,}0\\,\\text{K}$",
+    "**Vastaus.** $P\\approx {{a}}\\,\\text{W}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Teho sopii pienelle sähkölämmittimelle."
+   ],
+   "kuva_alt": "Kuvaaja: metallin lämpötila T ja aika t. Lämpötila nousee suoraan. Alussa aika on 0 sekuntia ja lämpötila 20 astetta. Lopussa aika on 180 sekuntia ja lämpötila 60 astetta."
+  }
+ },
+ "virheet": {
+  "loppu": "Käytit loppulämpötilaa $60\\,{}^\\circ\\text{C}$. Tarvitset lämpötilan muutoksen: loppu miinus alku.",
+  "aika": "Aika puuttuu. Energia on teho kertaa aika."
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Pariston napajännite",
+ "variantit": {
+  "nj-virta-tunnettu": {
+   "tilanne": {
+    "paristo": "Pariston lähdejännite on ${{emf}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Piirissä kulkee virta ${{i}}\\,\\text{A}$.",
+    "akku": "Auton akun lähdejännite on ${{emf}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Käynnistysmoottori ottaa virran ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Laske napajännite.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{emf}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$, $I={{i}}\\,\\text{A}$. Kysytty: napajännite $U$.",
+    "**Periaate.** Piirin jännitelaki: lähdejännite on yhtä suuri kuin sisäisen ja ulkoisen resistanssin jännitehäviöiden summa.",
+    "**Kaava.** $U=E-R_\\text{s}I$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $U={{emf}}\\,\\text{V}-{{rs}}\\,\\Omega\\cdot{{i}}\\,\\text{A}$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{V}<{{emf}}\\,\\text{V}$. Kun piirissä kulkee virta, napajännite on lähdejännitettä pienempi."
+   ]
+  },
+  "nj-virta": {
+   "tilanne": {
+    "paristo": "Pariston lähdejännite on ${{emf}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus, jonka resistanssi on ${{rv}}\\,\\Omega$.",
+    "lamppu": "Lamppu, jonka resistanssi on ${{rv}}\\,\\Omega$, kytketään lähteeseen. Lähdejännite on ${{emf}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Oleta, että lampun resistanssi pysyy samana."
+   },
+   "kysymys": "Laske piirin virta.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{emf}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$, $R_\\text{s}={{rs}}\\,\\Omega$. Kysytty: virta $I$.",
+    "**Periaate.** Piirin jännitelaki: lähdejännite on yhtä suuri kuin sisäisen ja ulkoisen resistanssin jännitehäviöiden summa.",
+    "**Kaava.** $E=R_\\text{s}I+RI$, joten $I=\\dfrac{E}{R+R_\\text{s}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $I=\\dfrac{ {{emf}}\\,\\text{V} }{ {{rv}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: virta on pienempi kuin ilman sisäistä resistanssia, koska kokonaisresistanssi on suurempi."
+   ]
+  },
+  "nj-jannite": {
+   "tilanne": {
+    "paristo": "Pariston lähdejännite on ${{emf}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Ulkoisen vastuksen resistanssi on ${{rv}}\\,\\Omega$.",
+    "koe": "Kokeessa mitataan pariston napajännite. Lähdejännite on ${{emf}}\\,\\text{V}$, sisäinen resistanssi ${{rs}}\\,\\Omega$ ja ulkoinen resistanssi ${{rv}}\\,\\Omega$."
+   },
+   "kysymys": "Laske napajännite.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{emf}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$, $R_\\text{s}={{rs}}\\,\\Omega$. Kysytty: napajännite $U$.",
+    "**Periaate.** Piirin jännitelaki: lähdejännite on yhtä suuri kuin sisäisen ja ulkoisen resistanssin jännitehäviöiden summa.",
+    "**Kaava.** $I=E/(R+R_\\text{s})$, joten $U=RI=\\dfrac{ER}{R+R_\\text{s}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $U=\\dfrac{ {{emf}}\\,\\text{V}\\cdot{{rv}}\\,\\Omega }{ {{rv}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{V}<{{emf}}\\,\\text{V}$. Osa lähdejännitteestä jää sisäiseen resistanssiin."
+   ]
+  }
+ },
+ "virheet": {
+  "nj-etumerkki": "Sisäisen resistanssin jännitehäviö vähennetään lähdejännitteestä, ei lisätä siihen.",
+  "nj-ilman-e": "Tuo on sisäisen resistanssin jännitehäviö. Vähennä se lähdejännitteestä.",
+  "nj-ilman-sisainen": "Myös sisäinen resistanssi rajoittaa virtaa, joten se lisätään ulkoiseen resistanssiin.",
+  "nj-vain-sisainen": "Virtaa rajoittaa koko piirin resistanssi, ei vain sisäinen.",
+  "nj-lahdejannite": "Kun piirissä kulkee virta, napajännite on lähdejännitettä pienempi.",
+  "nj-sisainen-osa": "Tuo on sisäiselle resistanssille jäävä jännite. Napajännite on ulkoisen vastuksen jännite."
+ }
+}

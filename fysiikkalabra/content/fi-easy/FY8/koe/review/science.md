@@ -1,26 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 72d14eb6f650520b
+CONTENT-HASH: 944bacee916ac5d1
 
 ## Blocking
 None.
 
 ## Polish
-- k5 b (C, fair simplification): "absorboi vain fotoneja, joiden energia on täsmälleen sama kuin kahden energiatason erotus" leaves out ionisation, which part c uses (a photon above the ionisation energy is also absorbed). It does not change the answer, because visible photons ($1{,}8$–$3{,}1\,\text{eV}$) can do neither. The Finnish original says the same.
-- k6 source note: the $1\,\text{mSv}$ limit is credited to säteilylaki 859/2018. From memory, not checked against the source: the number itself is set in the decree VNa 1034/2018. Chapter fy8-13 cites the act too, so any change belongs in both.
+- k2 c, tasks.json (carried): the tolerance 0.33 means 0.40–0.80 · 10⁻³⁴ J s, while the accepted answers say 0.5–0.8.
+- k3 d, solutions.md (carried): the "asked" line does not mention the comparison with √N that the task asks for; the answer makes it.
+- k1 c (carried): "absorb only photons whose energy …" lacks the ionisation exception that k5 b states; no error in the item's setting.
 
 ## Checked
-- Hash 72d14eb6f650520b at start and end.
-- Previous findings are fixed: k6 d now has $e^{\mu d} = \tfrac{\dot{H}_0/9}{\dot{H}}$; the answer is rounded up to $32\,\text{mm}$ and agrees in solution d, solution e and both rubrics; k2 d Periaate states the condition "yhtä paljon" and agrees with the Mallivastaus.
-- Dose recomputed: $1{,}05\,\text{mSv}$ a year at $31\,\text{mm}$, $0{,}94$ at $32\,\text{mm}$, $0{,}67$ at $35\,\text{mm}$.
-- Numbers recomputed from the task data in an own script; all agree with the solutions and answers.py:
-  - k1: $f_0 = 5{,}6 \cdot 10^{14}\,\text{Hz}$, ratio $5{,}4$, $2{,}74\,\text{V}$, $20\,\text{h}$, $5 \cdot 10^{7}$.
-  - k2: $h = 6{,}81 \cdot 10^{-34}\,\text{J}\,\text{s}$, extreme lines $7{,}37$ and $6{,}18$, deviations from $hf/e$ $0{,}02$–$0{,}07\,\text{V}$ downwards.
-  - k3: $3{,}18\,\text{min}$, $0{,}218\,\text{min}^{-1}$, $N(15) = 30{,}5$ (fit) or $31{,}0$ (read values), $3{,}5\,\%$.
-  - k4: $28{,}30$ and $17{,}59\,\text{MeV}$, $3{,}37 \cdot 10^{14}\,\text{J/kg}$.
-  - k5: $656{,}5$ and $121{,}6\,\text{nm}$, $2{,}80\,\text{eV}$.
-  - k6: $0{,}1137\,\text{mm}^{-1}$, $6{,}10\,\text{mm}$, $31{,}4\,\text{mm}$, $3{,}9\,\%$.
-  - k7: $0{,}321$, $1540\,\text{MBq}$, $511\,\text{keV}$, $2{,}43\,\text{pm}$, $5{,}32\,\text{mSv}$, $2{,}7\,\text{TBq}$.
-- Each k1 item has exactly one correct option, and each explanation is right. Rubric points add up in every part.
-- Correct options, answers, tolerances and points are identical to the fi and en versions (script).
-- Model graphs k2, k3 and k6 viewed (raw SVG, labels not typeset): points, lines and marked readings are right. The k1 b graph was judged from figures.py only.
-- Scope: no de Broglie wavelength, no Schrödinger equation; energy levels are given. Invented data is marked as invented.
+- Delta review: only the lines changed since aba17d7605404f0e, and the task, options and criteria they touch. The rest rests on the earlier report.
+- k1 a: electrons per second double with the photons per second; right.
+- k1 f: the emitted photon also has the same polarisation; right. The correct option names frequency, direction and phase, which stays true; still one correct option. Coherence as a constant phase difference is a better definition than the old "in the same phase".
+- k2 LED: emission starts at roughly the gap energy, below the peak photon energy; agrees with the criterion detail.
+- k3 half-life: half of the nuclei decay on average, so the activity halves; the reading 3.2 min is unchanged and agrees.
+- k4 criterion: only the formula was split; 28.3 > 2.2 + 8.5 MeV holds, difference 17.6 MeV.
+- k5 d: wave function, |ψ|² as probability density; agrees with the criterion that names the wave function.
+- k6: the point-like source and negligible air attenuation are the conditions of the inverse-square step in part d. Recomputed: μ = 0.1137 1/mm, 160/9 = 17.8 and 0.5 µSv/h, d = 31.4 mm, so 32 mm.
+- Intro: "central topics" instead of the whole module; no physics changed.
+- Figure: only the grey of the extrapolation label changed, judged from the code and the SVG diff; not rendered.
+- practice.py check: OK (120 points). Hash the same at the start and the end.

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3ff7bca0bf35a747
+CONTENT-HASH: 8cf210c7eace69e6
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] solutions.md, runway estimate, Closer calculation: the chapter name runs into the sentence "see the FY1 chapter Physics as a science and the scales of the universe" — italicise the name (*Physics as a science and the scales of the universe*).
 
 ## Checked
-- Round 2 delta: opened fy4-2-open-exercises-1280-8.png (L1-10 choices, answer, whole solution). Reasonableness line now ends "needs extra margin"; my earlier polish item is fixed. The reworded 10^2 m feedback ($35\,\text{m/s}\cdot25\,\text{s}\approx875\,\text{m}$, units in LaTeX) is in the source diff; no figure involved.
+- Own element captures from the current preview/en/fy4-2.html, all details open (no build or screenshot.py run); no .katex-error, page width equals viewport at 390 and 1280.
+- 390: line-fit solution (changed Reasonableness, $2.73\,\text{m/s}$) and runway estimate (added sentence on the limit $3$).
+- 1280: runway estimate. Formulas render, lines wrap cleanly.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["intensity"], ["intensity-level"], ["combined-level"]],
+    "ennuste": [],
+    "testaa": [],
+    "intensiteetti": [["intensity"], ["point-source", "left3"], ["sound-power", "left6"]],
+    "kynnykset": [["hearing-threshold"], ["pain-threshold"], ["logarithmic", "left4"]],
+    "taso": [["intensity-level"], ["intensity", "left3"], ["decibel", "left3"]],
+    "erotus": [["intensity", "left2"], ["point-source", "left3"]],
+    "koneet": [["intensity", "left2"]],
+    "yhteistaso": [["combined-level"], ["intensity"]],
+    "mittari": [["intensity"], ["sound-pressure-level", "right2"]],
+    "esim1": [["intensity-level"], ["intensity"], ["sound-power"]],
+    "ratk1": [["intensity", "left2"], ["intensity-level"]],
+    "esim2": [["combined-level"]],
+    "ratk2": [["intensity", "left1"]],
+    "loppu": [["intensity", "left2"], ["decibel", "left4"], ["logarithmic", "left3"]]
+  }
+}

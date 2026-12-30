@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Jännite ja kenttä levyjen välissä",
+ "variantit": {
+  "tk-jannite": {
+   "tilanne": {
+    "levyt": "Kahden yhdensuuntaisen metallilevyn välissä on tasainen sähkökenttä. Kentän voimakkuus on ${{e}}\\,\\text{kV/m}$ ja levyjen etäisyys ${{d}}\\,\\text{mm}$.",
+    "kondensaattori": "Levykondensaattorin levyjen välissä on tasainen sähkökenttä. Kentän voimakkuus on ${{e}}\\,\\text{kV/m}$ ja levyjen etäisyys ${{d}}\\,\\text{mm}$."
+   },
+   "kysymys": "Laske levyjen välinen jännite.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kV/m}$, $d={{d}}\\,\\text{mm}$. Kysytty: jännite $U$.",
+    "**Periaate.** Tasaisessa sähkökentässä levyjen välinen jännite on kentän voimakkuus kertaa levyjen etäisyys.",
+    "**Kaava.** $U=Ed$",
+    "**Muunnokset.** $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ ja $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+    "**Sijoitus.** $U={{e}}\\cdot10^{3}\\,\\text{V/m}\\cdot{{d}}\\cdot10^{-3}\\,\\text{m}$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{U}{d}=\\dfrac{ {{a}}\\,\\text{V} }{ {{d}}\\,\\text{mm} }$ antaa ${{e}}\\,\\text{kV/m}$."
+   ]
+  },
+  "tk-kentta": {
+   "tilanne": {
+    "levyt": "Kahden yhdensuuntaisen metallilevyn välissä on tasainen sähkökenttä. Levyjen välinen jännite on ${{u}}\\,\\text{V}$ ja levyjen etäisyys ${{d}}\\,\\text{mm}$.",
+    "kondensaattori": "Levykondensaattorin levyjen välissä on tasainen sähkökenttä. Levyjen välinen jännite on ${{u}}\\,\\text{V}$ ja levyjen etäisyys ${{d}}\\,\\text{mm}$."
+   },
+   "kysymys": "Laske sähkökentän voimakkuus levyjen välissä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $d={{d}}\\,\\text{mm}$. Kysytty: kentän voimakkuus $E$.",
+    "**Periaate.** Tasaisessa sähkökentässä levyjen välinen jännite on kentän voimakkuus kertaa levyjen etäisyys.",
+    "**Kaava.** $E=\\dfrac{U}{d}$",
+    "**Muunnokset.** $1\\,\\text{mm}=10^{-3}\\,\\text{m}$ ja $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$.",
+    "**Sijoitus.** $E=\\dfrac{ {{u}}\\,\\text{V} }{ {{d}}\\cdot10^{-3}\\,\\text{m} }$",
+    "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $Ed={{a}}\\,\\text{kV/m}\\cdot{{d}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
+   ]
+  },
+  "tk-etaisyys": {
+   "tilanne": {
+    "levyt": "Kahden yhdensuuntaisen metallilevyn välissä on tasainen sähkökenttä. Levyjen välinen jännite on ${{u}}\\,\\text{V}$ ja kentän voimakkuus ${{e}}\\,\\text{kV/m}$.",
+    "kondensaattori": "Levykondensaattorin levyjen välissä on tasainen sähkökenttä. Levyjen välinen jännite on ${{u}}\\,\\text{V}$ ja kentän voimakkuus ${{e}}\\,\\text{kV/m}$."
+   },
+   "kysymys": "Laske levyjen välinen etäisyys.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $E={{e}}\\,\\text{kV/m}$. Kysytty: levyjen etäisyys $d$.",
+    "**Periaate.** Tasaisessa sähkökentässä levyjen välinen jännite on kentän voimakkuus kertaa levyjen etäisyys.",
+    "**Kaava.** $d=\\dfrac{U}{E}$",
+    "**Muunnokset.** $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ ja $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+    "**Sijoitus.** $d=\\dfrac{ {{u}}\\,\\text{V} }{ {{e}}\\cdot10^{3}\\,\\text{V/m} }$",
+    "**Vastaus.** $d={{a}}\\,\\text{mm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $Ed={{e}}\\,\\text{kV/m}\\cdot{{a}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
+   ]
+  }
+ },
+ "virheet": {
+  "tk-jako": "Jännite on kentän voimakkuus kertaa etäisyys, ei niiden osamäärä.",
+  "tk-etuliite": "Muunna millimetrit metreiksi: $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+  "tk-tulo": "Kentän voimakkuus on jännite jaettuna etäisyydellä, ei niiden tulo.",
+  "tk-kaant": "Jakolasku on väärin päin. Jännite jaetaan etäisyydellä.",
+  "tk-tulo2": "Etäisyys on jännite jaettuna kentän voimakkuudella, ei niiden tulo.",
+  "tk-kaant2": "Jakolasku on väärin päin. Jännite jaetaan kentän voimakkuudella."
+ }
+}

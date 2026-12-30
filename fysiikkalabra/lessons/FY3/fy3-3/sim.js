@@ -1,6 +1,8 @@
 // fy3-3 Kaasun mikromalli: particles in a box, temperature sets their speed, volume sets the box width.
-// Physics (2D model): all particles have speed v = V_REF * sqrt(T / 300 K) and random directions, so the
-// mean kinetic energy is proportional to T. Pressure is measured from the momentum the particles give the
+// Physics (2D model): the particles have different speeds, drawn once from the 2D Maxwell (Rayleigh)
+// distribution and scaled so that the mean of the squared speeds is exactly V_REF² at 300 K; every speed grows with
+// sqrt(T / 300 K) and the directions are random, so the mean kinetic energy is proportional to T. The histogram
+// under the box shows the speeds in units of the mean speed at 300 K, with a mark at the mean speed. Pressure is measured from the momentum the particles give the
 // walls over the last second and a half, as force per wall length, and shown relative to the state
 // 300 K, 1,00 dm³ (= 100). In this model p is proportional to T / V, which the readout also states as
 // "teoria" so the measured value can be compared with it.
@@ -21,7 +23,7 @@ new p5((p) => {
   const BOX = { x: 40, y: 80, h: 200 };                       // left wall and height; effective width = PX px per dm³
   const PX = 192;                                             // effective width in px per dm³ (= 200 - 2R at 1,00 dm³)
   const WINDOW = 90;                                          // frames in the pressure window (1,5 s)
-  let sT, sV, lT, lV, sSp, readout, parts = [], hist = [], lastT = null, lastV = null, acc = 0;
+  let sT, sV, lT, lV, sSp, readout, parts = [], hist = [], lastT = null, lastV = null, acc = 0, mf = 1;
 
   const slider = (parent, min, max, val, step) => {
     const label = p.createElement('label').parent(parent);
@@ -47,9 +49,14 @@ new p5((p) => {
   p.setup = () => {
     p.createCanvas(600, 400).parent('sim-root');
     p.randomSeed(7);                                          // fixed seed: the start is the same every time
+    // one Rayleigh speed factor f per particle from evenly spaced quantiles, shuffled; mean of f² made exactly 1
+    let f = Array.from({ length: N }, (x, i) => Math.sqrt(-Math.log(1 - (i + 0.5) / N)));
+    const rms = Math.sqrt(f.reduce((a, x) => a + x * x, 0) / N); f = f.map((x) => x / rms);
+    for (let i = N - 1; i > 0; i--) { const j = Math.floor(p.random(i + 1)); [f[i], f[j]] = [f[j], f[i]]; }
+    mf = f.reduce((a, x) => a + x, 0) / N;
     for (let i = 0; i < N; i++) {
       const a = p.random(p.TWO_PI);
-      parts.push({ x: BOX.x + 20 + p.random(160), y: BOX.y + 20 + p.random(160), vx: Math.cos(a), vy: Math.sin(a) });   // unit direction
+      parts.push({ x: BOX.x + 20 + p.random(160), y: BOX.y + 20 + p.random(160), vx: f[i] * Math.cos(a), vy: f[i] * Math.sin(a), f: f[i] });   // velocity in units of speed(T)
     }
     readout = p.createDiv('').parent('sim-root').class('readout');
     const controls = p.createDiv('').parent('sim-root').class('controls');
@@ -87,12 +94,38 @@ new p5((p) => {
     readout.html(`<strong>$T = ${T}\\,\\text{K} = ${tx(theta, 0)}\\,{}^\\circ\\text{C}$</strong>` +
                  __(`hiukkasten_keskinopeus`, {math: tx(Math.sqrt(T / 300), 2)}) +
                  __(settling ? `paine_tasaantuu` : `paine_suhteellinen_ja`, {prel: tx(pRel, 0), ptheory: tx(pTheory, 0)}));
-    window.simState = { T, theta, V, vRel: v / V_REF, pRel, pTheory, settling, N, speedCheck: Math.hypot(parts[0].vx, parts[0].vy) * v };
+    window.simState = { T, theta, V, vRel: v / V_REF, ...(settling ? {} : { pRel }), pTheory, settling, N, speedCheck: Math.hypot(parts[0].vx, parts[0].vy) / parts[0].f * v,
+      meanSpeed: parts.reduce((a, q) => a + Math.hypot(q.vx, q.vy), 0) / N / mf * v / V_REF, msq: parts.reduce((a, q) => a + q.vx * q.vx + q.vy * q.vy, 0) / N };
 
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));
     const ts = (n) => Math.round(n * k);
+    const H = k > 1.2 ? 620 : 570;
+    if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
     scene(T, V, v, W, right, top, bottom, ts);
+    speeds(T, ts, H);
   };
+
+  // the speed distribution under the box: how many particles have each speed (in units of the mean speed at 300 K)
+  function speeds(T, ts, H) {
+    const X0 = 70, X1 = 470, Y1 = H - ts(52), Y0 = 378, BIN = 0.25, MAX = 4, YM = 30;
+    const counts = new Array(MAX / BIN).fill(0), s = Math.sqrt(T / 300);
+    for (const q of parts) counts[Math.min(counts.length - 1, Math.floor(q.f / mf * s / BIN))] += 1;
+    const x = (u) => X0 + (X1 - X0) * u / MAX, y = (n) => Y1 - (Y1 - Y0) * Math.min(n, YM) / YM;
+    p.noStroke(); p.fill(249, 250, 252); p.rect(0, 350, 600, H - 350);
+    p.fill(26, 77, 46, 190);
+    counts.forEach((n, i) => { if (n) p.rect(x(i * BIN) + 1, y(n), x(BIN) - x(0) - 2, Y1 - y(n)); });
+    p.stroke(60); p.strokeWeight(1.5); p.line(X0, Y1, X1, Y1); p.line(X0, Y1, X0, Y0);
+    for (let n = 10; n <= YM; n += 10) p.line(X0 - 5, y(n), X0, y(n));
+    for (let u = 1; u <= MAX; u++) p.line(x(u), Y1, x(u), Y1 + 5);
+    p.stroke(200, 60, 40); p.strokeWeight(2); p.drawingContext.setLineDash([6, 4]); p.line(x(s), Y1, x(s), Y0); p.drawingContext.setLineDash([]);
+    p.noStroke(); p.fill(90); p.textSize(ts(12)); p.textAlign(p.RIGHT);
+    for (let n = 0; n <= YM; n += 10) p.text(`$${n}$`, X0 - 8, y(n) + ts(4));
+    p.textAlign(p.CENTER);
+    for (let u = 1; u <= MAX; u++) p.text(u === 1 ? '$v_{300\\,\\text{K}}$' : `$${u}\\,v_{300\\,\\text{K}}$`, x(u), Y1 + ts(20));
+    p.text(`$\\text{${__('akseli_v')}}$`, (X0 + X1) / 2, Y1 + ts(40));
+    p.textAlign(p.LEFT); p.text(`$\\text{${__('akseli_n')}}$`, X0 - 20, Y0 - ts(10));
+    p.fill(200, 60, 40); p.text(`$\\text{${__('keskinopeus')}}$`, x(s) + 6, Y0 + ts(10));
+  }
 
   // --- the picture: lab wall, a glass cylinder with a metal end and a piston on a rod, glossy particles with
   // short speed streaks (length proportional to the speed), a glass thermometer. Only drawing: no state is changed. ---

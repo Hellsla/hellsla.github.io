@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "nimi": "Etäisyyslaki",
+ "variantit": {
+  "kauemmas": {
+   "tilanne": {
+    "laboratorio": "Laboratoriossa on pieni pistemäinen gammasäteilyn lähde. Työntekijä seisoo ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä ja siirtyy sitten etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei vaimenna säteilyä. Periaatekuva ei ole mittakaavassa.",
+    "teollisuus": "Teollisuuslaitoksen mittalaitteessa on pistemäinen gammalähde. Työntekijä seisoo ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä ja siirtyy sitten etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei vaimenna säteilyä. Periaatekuva ei ole mittakaavassa.",
+    "sairaala": "Sairaalan huoneessa on pistemäinen gammasäteilyn lähde. Työntekijä seisoo ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä ja siirtyy sitten etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei vaimenna säteilyä. Periaatekuva ei ole mittakaavassa."
+   },
+   "kysymys": "Kuinka monta prosenttia annosnopeus uudessa paikassa on alkuperäisen paikan annosnopeudesta?",
+   "kuva_alt": "Periaatekuva: pistemäinen säteilylähde ja kaksi etäisyyttä siitä. Sama säteilykeila levittäytyy kauempana pidemmälle kaarelle kuin lähempänä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: suhde $\\dfrac{\\dot H_2}{\\dot H_1}$ prosentteina.",
+    "**Periaate.** Pistelähteen säteily leviää joka suuntaan pallon pinnalle. Pallon ala kasvaa verrannollisena etäisyyden neliöön, joten annosnopeus on kääntäen verrannollinen etäisyyden neliöön.",
+    "**Kaava.** $\\dot H r^2$ on vakio, joten $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
+    "**Muunnokset.** Ei tarvita: etäisyydet ovat molemmat metreinä. Suhde kerrotaan lopuksi prosenteiksi: $1=100\\,\\%$.",
+    "**Sijoitus.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Vastaus.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. Etäisyyksissä on 3 merkitsevää numeroa, joten vastauksessa on 3.",
+    "**Järkevyys.** Etäisyys kasvaa, joten annosnopeus pienenee ja suhde on alle $100\\,\\%$."
+   ]
+  },
+  "lahemmas": {
+   "tilanne": {
+    "laboratorio": "Laboratoriossa on pieni pistemäinen gammasäteilyn lähde. Työntekijä seisoo ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä ja siirtyy sitten etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei vaimenna säteilyä. Periaatekuva ei ole mittakaavassa.",
+    "teollisuus": "Teollisuuslaitoksen mittalaitteessa on pistemäinen gammalähde. Työntekijä seisoo ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä ja siirtyy sitten etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei vaimenna säteilyä. Periaatekuva ei ole mittakaavassa.",
+    "sairaala": "Sairaalan huoneessa on pistemäinen gammasäteilyn lähde. Työntekijä seisoo ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä ja siirtyy sitten etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei vaimenna säteilyä. Periaatekuva ei ole mittakaavassa."
+   },
+   "kysymys": "Kuinka monta prosenttia annosnopeus uudessa paikassa on alkuperäisen paikan annosnopeudesta?",
+   "kuva_alt": "Periaatekuva: pistemäinen säteilylähde ja kaksi etäisyyttä siitä. Sama säteilykeila levittäytyy kauempana pidemmälle kaarelle kuin lähempänä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: suhde $\\dfrac{\\dot H_2}{\\dot H_1}$ prosentteina.",
+    "**Periaate.** Pistelähteen säteily leviää joka suuntaan pallon pinnalle. Pallon ala kasvaa verrannollisena etäisyyden neliöön, joten annosnopeus on kääntäen verrannollinen etäisyyden neliöön.",
+    "**Kaava.** $\\dot H r^2$ on vakio, joten $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
+    "**Muunnokset.** Ei tarvita: etäisyydet ovat molemmat metreinä. Suhde kerrotaan lopuksi prosenteiksi: $1=100\\,\\%$.",
+    "**Sijoitus.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Vastaus.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. Etäisyyksissä on 3 merkitsevää numeroa, joten vastauksessa on 3.",
+    "**Järkevyys.** Etäisyys pienenee, joten annosnopeus kasvaa ja suhde on yli $100\\,\\%$."
+   ]
+  }
+ },
+ "virheet": {
+  "kauemmas-ei-nelio": "Etäisyyksien suhdetta ei ole korotettu toiseen. Pallon pinta-ala kasvaa etäisyyden neliössä, joten annosnopeus muuttuu suhteen neliön mukaan.",
+  "kauemmas-vaarin-pain": "Etäisyydet ovat väärin päin. Annosnopeus on kääntäen verrannollinen etäisyyden neliöön, joten vanha etäisyys on osoittajassa ja uusi nimittäjässä.",
+  "kauemmas-ei-prosentteja": "Vastaus on vielä desimaalilukuna. Muunna suhde prosenteiksi kertomalla se luvulla $100$.",
+  "lahemmas-ei-nelio": "Etäisyyksien suhdetta ei ole korotettu toiseen. Pallon pinta-ala kasvaa etäisyyden neliössä, joten annosnopeus muuttuu suhteen neliön mukaan.",
+  "lahemmas-vaarin-pain": "Etäisyydet ovat väärin päin. Annosnopeus on kääntäen verrannollinen etäisyyden neliöön, joten vanha etäisyys on osoittajassa ja uusi nimittäjässä.",
+  "lahemmas-ei-prosentteja": "Vastaus on vielä desimaalilukuna. Muunna suhde prosenteiksi kertomalla se luvulla $100$."
+ }
+}

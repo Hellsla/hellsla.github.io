@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5c6002d8df8940b4
+CONTENT-HASH: 8f618c7d3049a694
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] exercises/solutions.md, 15-22 Vastaus and Järkevyys — division written with a slash (0,34 / 1,0; 3,6·10¹² / 5,1·10¹⁴) — use a colon.
 
 ## Checked
-- Delta (Kaava step of model solutions re-set as aligned blocks, solutions.md only). Opened at 1280 px with every solution open: fy3-12-open-exercises-L2-1280-1 (15-11, five-row Kaava).
-- Kaava blocks read as aligned rows, equals signs in one column, short rows, no clipping, no horizontal overflow; surrounding steps (Muunnokset, Sijoitus, Vastaus, Järkevyys) intact. No quad continuations or array breaks in this set. check_layout at 360/390 is clean per packet.
-- Hash same at start and end.
+- Delta; own element captures of the preview page at 390 px, everything opened: 15-19, 15-22: task texts and open solutions (intensiteetti wording, "osuus a heijastuu").
+- 1280: 15-22.
+- Changed text and maths render; no clipping or overflow seen.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

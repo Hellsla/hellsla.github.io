@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0e84dce4a3dc6679
+CONTENT-HASH: 81cbabd31ad61084
 
 ## Blocking
 
@@ -9,6 +9,6 @@ None.
 
 None.
 
-## Checked (delta 2026-11-16)
+## Checked (delta, 2026-12-23)
 
-- Step 5 split into three paragraphs (how to add a calculated column and name rule; syntax examples and operators; recalculation and checking one row) before the figure; the sequence reads in order and the 'check one row with a calculator' advice stays; expressions in code style as before.
+Dimensionless-quantity additions in the common errors and checklist agree with each other.

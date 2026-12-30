@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "For light $c = f\\lambda$: a shorter wavelength means a higher frequency.",
+    "card:fy4-liike-energia": "Kinetic energy is $E_\\text{k} = \\tfrac12 mv^2$.",
+    "card:fy2-energian-sailymislaki": "Energy is conserved: energy received = energy used + energy left over.",
+    "card:fy6-potentiaaliero": "When a charge $q$ moves through a voltage $U$, the electric work has magnitude $|q|U$."
+  }
 }

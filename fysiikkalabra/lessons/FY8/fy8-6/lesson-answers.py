@@ -45,7 +45,7 @@ for key in ("R", "G", "B"):
 # --- worked example: two points on a fitted line ---
 k_ex = (2.96 - 1.74) / (7.50e14 - 4.50e14)                  # (4,50e14 Hz; 1,74 V) and (7,50e14 Hz; 2,96 V): 4,067e-15 V s
 a["ex-k"] = k_ex
-a["ex-h"] = e * k_ex                                        # 6,515e-34 J s -> 6,52e-34 J s
+a["ex-h"] = e * k_ex                                        # 6,5148e-34 J s -> 6,51e-34 J s
 a["ex-dev-pct"] = (e * k_ex - h) / h * 100                  # −1,7 %
 
 # --- simulation and experiments ---

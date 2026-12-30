@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 372b620339fb13c4
+CONTENT-HASH: 56c6bc0151ad768e
 
 ## Blocking
 
 ## Polish
+- inquiry.json:369 (Etsi virhe, friction option) — the feedback is correct but, unlike the two others, no longer points the student onward to the real error — add the same sentence, "Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
+- lesson.md:302 and exit-ticket.json question 1 (unchanged text) — "vaikuttavat eri kappaleisiin. Ne eivät ole voima ja vastavoima": a force and its reaction also act on different bodies, so this alone is no reason — "kuuluvat eri vuorovaikutuksiin (lanka–kärry ja lanka–punnus), joten ne eivät ole voima ja vastavoima".
+- inquiry.json:113 (sim `howto`, unchanged) — values "näkyvät heti, myös ennen käynnistystä": a cart held still has T = m₂g, not the value shown — say they are the values after release.
+- lesson.md:10 (unchanged) — "Jos väkipyörä liikkuisi": true for an accelerating pulley, not for one at constant velocity — "Jos väkipyörä kiihtyisi".
+- inquiry.json:428, check-1 feedback (unchanged) — "kokonaisvoima on paino miinus jännitysvoima" has the wrong sign for the lighter body (T − G₁, upwards) — name both bodies.
 
 ## Checked
-- Read the whole packet: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, guardrails, force-diagram checklist.
-- Recomputed every number in one script with my own formulas: the cart and weight case a = m2 g/(m1+m2), T = m1 a; the two hanging bodies (Atwood) case a = |m2−m1| g/(m1+m2), T = 2m1m2 g/(m1+m2). Checked pred-1/2, exp-1/2 answers and mistakes, the conclusion's three T values, aineisto (a = 2s/t² → 3,27 N; mistake 1,63 N), the worked example (2,80 m/s², 4,20 N, net force 1,68 N), siirto (0,3073 kg and both mistakes), check-1/2/3 and the exit ticket (T goes from 3,27 to 3,92 N when m1 doubles). All agree within rounding, and the rounding reasons are right.
-- sim.js diff against origin/main: only drawing changed (wall, floor, table, rod, pulley spokes, wheels, weights, open-headed v/a arrows on a white edge). physics(), tEnd, the speed scaling, the readout, window.simState, the mass lists, diagrams() and arrow() are untouched.
-- The new rotations match the motion: the wheels turn by sp/r and the pulley by ±sp/PR, both clockwise when the string moves over the top towards m2 (canvas y points down). They cannot mislead.
-- Velocity and acceleration stay off the bodies, in blue and orange with open heads; forces stay red with filled heads, and each body's force diagram is a rectangle. This follows the force-diagram drawing rules.
-- The experiments: exp-1 locks tapa and m2 and varies only m1 (0,5/1/1,5 are in M1); exp-2 locks tapa and m2 and varies m1 (0,3/0,5/1 are in M1). simState gives T, a and G1. For m1 = 1,0 kg > m2 the direction (dir) flips correctly, and for equal masses a = 0.
-- The force diagrams: no third-law pair sits on one diagram, T1 = T2, G2 > T for the cart's weight, and the Atwood lengths are right. The example SVG is to scale: G1 66 px, T1 19 px, G2 26,5 px at 4,49 px/N.
-- Conditions are stated where they are used: light, inextensible string; light, frictionless pulley; no friction or air resistance; release from rest. The definitions of jännitysvoima and liikeyhtälö match the glossary.
-- Every correct option is correct and exactly one per item. Each distractor's feedback is right, including the virhe item (G2 drawn on the cart).
-- Screenshots at 1280 px (sim) and 390 px (exp-2): the drawing and the readout match the model values.
+- Delta review: the diff changes only three feedback texts of the Etsi virhe task; hash the same at the start and the end.
+- Normal-force option: no vertical acceleration, so N = G₁; agrees with the picture.
+- Velocity option: velocity is not a force and is drawn beside the body in its own colour; agrees with the force-diagram rules.
+- Friction option: the prompt states that friction is ignored, so no friction arrow is right.
+- The new hint (which interaction causes each arrow on the cart) is the right test: it finds G₂, the interaction of the Earth and the weight, not of the cart.
+- Exactly one option is correct; its feedback (T₁ on the cart, T < G₂ as the weight accelerates down) still names the full reason.
+- Picture `virhe` opened: N and G₁ equal, the only error is G₂ on the cart.
+- No number, formula or figure changed, so the earlier recomputation stands.

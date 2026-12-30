@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 083059e3b97a61b2
+CONTENT-HASH: 05139096bddb8a1a
+
 ## Blocking
-- none.
+none
+
 ## Polish
-- none.
+none
+
 ## Checked
-- solutions.md clock-correction Periaate: "lisää jokaisesta jaksosta ajan T, jonka jakso kesti keväällä" is clearer than the earlier wording and says why the clock lags; numbers and symbols unchanged.
-- The Kaava chain still follows the Periaate (T, T', N, Δt) and is symbolic before Sijoitus.
-- Finnish correct.
-- Hash unchanged at the end.
+- Delta only.
+- L2-07 key 7 % with tolerance 0.05 accepts 7,17 and 7,2; the solution explains why the second figure is uncertain.
+- The graph readings (0,750 m; 3,03 s²) and (0,250 kg; 0,49 s²) give the same slopes and are stated to be non-data points.
+- Pendulum quarter period: 0,549 s by the formula and 0,550 s corrected, both explained.

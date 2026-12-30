@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5d77f8e0c894b7d4
-SCOPE: delta added-exercise from a87d1199dc24605e base 16be6589b711
+CONTENT-HASH: ecba366f62d5c474
 
 ## Blocking
 
 ## Polish
-- solutions.md:331 (L1-12 Järkevyys) — the range $r = 6357\ldots6378\,\text{km}$ uses the polar radius, which does not apply to someone standing on the equator. Keep only $T = 86\,164\ldots86\,400\,\text{s}$ ($464\ldots465\,\text{m/s}$), or call 6357 km a deliberately rough value.
+- content/fi/FY5/fy5-3/exercises/solutions.md:203 — the L2-06 check uses 3075 m/s while the substitution ends in 3074,5 m/s — use 3074,5 in both (carried over).
+- content/fi/FY5/fy5-3/exercises/solutions.md:331 — L1-12: 6357 km is the polar radius and does not apply at the equator — vary only T, 464…465 m/s (carried over).
 
 ## Checked
-- The hash was c1fe3d3f7bf2174d at the start. Commit ab0cadbe95 then changed only the `10^6` feedback of L1-12. The broken `1{D}7\cdot10^{{6}}\,\text{{m/s}}` is now `1{,}7\cdot10^{6}\,\text{m/s}`. I re-judged the current file, and the hash 5d77f8e0c894b7d4 was the same in my final check.
-- Physics: the model is the lesson's $v = 2\pi r/T$, with $r$ the equatorial radius from MAFY and $T = 24\,\text{h}$. The symbolic form comes before the numbers, and $T = 86\,400\,\text{s}$ is converted correctly. The scope is right: no angular quantities.
-- Recomputed in one script:
-  - ref 463,8 m/s, sidereal 465,1, polar 462,3 m/s, all in the decade $10^3$ under the factor-3 rule
-  - the mental estimate $4\cdot10^7/9\cdot10^4 = 444$ m/s
-  - 1670 km/h
-- Distractors recomputed. Each one is wrong for the reason its feedback gives:
-  - $r/T = 73{,}8$ ($10^2$)
-  - $T = 1\,\text{h}$: 11 130 m/s ($10^4$)
-  - dividing by 24 gives $1{,}67\cdot10^6$ ($10^6$)
-- Exactly one option is correct. The answers.py asserts match the reference and the extremes.
-- "Emme tunne sitä, koska nopeus on tasainen" is a fair simplification at this level (C). The normal acceleration of $0{,}034\,\text{m/s}^2$ is negligible.
+- Judged the diff only: L1-06 feedback, L1-12 feedback and solution, L2-06, L2-08, L3-04 and L3-05.
+- L1-12: v = 463,8 m/s; the limit between orders of magnitude is √10 ≈ 3,16, so 4,4 and 4,6 both round up to 10³ m/s. The new reason is right and agrees in the options and the solution.
+- L2-06: 7,588, 3,874 and 3,0745 km/s. The low orbit's data (6,92 and 95,5) have three figures, the others four or more, so the new rounding reason is right.
+- L2-08: "Kuinka monta metriä sekunnissa suurempi" asks for the difference without ambiguity; 2,513 m/s.
+- L3-04: 462,67 − 213,08 = 249,59 m/s, so 250 m/s to the nearest 1 m/s; the old reason (two figures from 5,2°) did not hold. Share of 7,7 km/s: 6,0 %.
+- L3-05: 458 · 25/58 = 197,4, against 198 in the solution; the text now calls this a rounding difference. The mean 20 625 / 74,7 min = 276 1/min.
+- No answer, unit or tolerance changed.
+- Hash the same at the start and the end.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3af3da68806795ec
-SCOPE: delta added-exercise from e2c412a0f8374d2d base 16be6589b711
+CONTENT-HASH: 67dce1c3bd15b52c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy5-6-L1-12 task text — the order-of-magnitude definition sits between the estimate request and the question — move it before "Arvioi ensin päässä".
+- [Minor] for science: solutions.md — changed solutions now use $\gamma M = 3{,}98438\cdot10^{14}$, while others on the page (e.g. open-exercises-L3, task before 6-25) and some checks still use $3{,}984$ — use one value per page.
+- [Minor] solutions.md, Earth–Moon order-of-magnitude task — "alle noin $3$" is awkward — "pienempi kuin raja $\sqrt{10}\approx 3{,}2$".
 
 ## Checked
-- Delta: fy5-6-L1-12 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- contact-7 and contact-9 (6-11 to 6-19 and last L3 cards): longer numbers fit their calculation cards, the Jupiter-limit remark wraps normally.
+- Changed lines read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e0780dd22ec79110
+CONTENT-HASH: 1039f24cb339b94a
 
 ## Blocking
+(none)
 
 ## Polish
-- content/fi/FY1/fy1-2/exercises/exercises.json:205 (fy1-2-L2-09) — The task says the signal travels "korkeintaan valon nopeudella" but asks how far light itself travels, while solutions.md calls uniform motion at $c$ "tehtävän oletus". The two are consistent, but the solution could add one clause: on a real chip the signal is slower, so $10^{-1}\,\text{m}$ is an upper limit.
+(none)
 
 ## Checked
-- Round-1 blocking finding is fixed. The reason "$s = c\cdot3{,}2$" now reads "noin $2{,}5$ kertaa Kuun etäisyys", and $9{,}6\cdot10^{8}/3{,}84\cdot10^{8} = 2{,}5$ is right.
-- Round-1 polish is done: the Järkevyys line now compares the distance with "piirilevyn mitat", and the garbled sentence now reads "Tavallisen tietokoneen prosessorin taajuus on välillä $2{,}5\ldots4{,}0\,\text{GHz}$".
-- Recomputed: $s = c/f = 2{,}998\cdot10^{8}/3{,}2\cdot10^{9} = 0{,}0937\,\text{m}$. Its mantissa 9,4 gives $10^{-1}\,\text{m}$, and R1 holds. The extremes at 4,0 GHz and 2,5 GHz give 0,075 m and 0,120 m, both $10^{-1}$ (R2). answers.py runs and its asserts hold.
-- Each distractor follows from a named error, and its consequence is computed correctly:
-  - km/s left unconverted gives $9{,}4\cdot10^{-5}$, so $10^{-4}$.
-  - G taken as $10^{10}$ gives $9{,}4\cdot10^{-3}\,\text{m}$, so $10^{-2}$.
-  - G taken as $10^{8}$ gives $0{,}94\,\text{m}$, so $10^{0}$.
-- Reasons: exactly one is correct ($s = c/f$). The unit check for $cf$ ($\text{m/s}^2$) is right. $t = 1/f = 3{,}1\cdot10^{-10}\,\text{s}$ and $94\,\text{mm}$ are right.
-- solutions.md:82 diff: dropping the middle "$= 3{,}2\cdot10^{9}\,\text{Hz}$" changes no number.
-- The 360 px layout passed in the deterministic checks.
+- Delta review of the diff in the packet; every answer and mistake value it touches was recomputed from the task text.
+- L1-05: 400,7 px; inverted ratio 0,0024957.
+- L2-01: 3,2·10^9 · 5,0·10^-3 = 1,6·10^7; division gives 6,4·10^11, as the feedback says.
+- L2-07: 12 : 0,20 = 60 s = 1,0 min; the product qV = 2,4 has the unit l²/s, so the unit hint is right.
+- L3-02: 1,2949·10^6 px : 1920 px = 674,4; the longer intermediate value now gives the printed answer.
+- L3-03: one way 20,10 h, both ways 40,2 h. L3-04: a = 1/2 gives 2,0 s; direct proportionality gives 4 s.
+- L3-05: 7,647 h and 6,111 h, difference 1,54 h; 650 Wh : 90 W ≈ 7,2 h agrees with "noin 7 h".
+- Order-of-magnitude task: 0,0937 m = 9,4·10^-2 m, above the limit 3, so 10^-1 m; the limit agrees with the glossary.
+- L2-08: only the source's Finnish title changed.
+- Hash the same at the start and the end.

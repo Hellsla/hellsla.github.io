@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 92e1e66d944cf1d4
+CONTENT-HASH: c1fa0296d32a0da7
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises.json:93 (L1-07) — "Voima ei riipu etäisyyden neliöstä" on epätarkka (aiempi huomio) — "Voima ei ole kääntäen verrannollinen etäisyyden neliöön."
+- exercises.json:356 (L3-03) — "kentän osa", vaikka ratkaisu puhuu komponenteista (aiempi huomio) — "Tarkista, mikä Maan kentän komponentti aiheuttaa lankaan pystysuoran voiman."
 
 ## Checked
-- Delta (Kaava-vaihe): perusyhtälö tai peruslaki ensin, sitten johdettu kaava, symbolinen sieventäminen ja vasta sitten sijoitus; järjestys on looginen ja seurattavissa.
-- Kaavarivit ovat samat kuin suomenkielisessä, jo hyväksytyssä versiossa; muuttuneet rivit eivät muuta lukuja, yksiköitä tai vastauksia.
-- Sijoitus käyttää viimeistä symbolista muotoa; Periaate-vaihe ja Kaava-vaihe täsmäävät.
-- Selkeä suomi: ei uusia vaikeita sanoja; Mallivastausten kappalejako parantaa luettavuutta.
-- Hash sama alussa ja lopussa.
+- Delta: hyphenation "etelä-suuntaan", "länsi-suunnassa" correct.
+- Comparison mass 37 g in the reasonableness check reads correctly.
+- Tasks, levels and feedback otherwise unchanged.
+- Language checked: fi-easy. Hash unchanged at start and end.

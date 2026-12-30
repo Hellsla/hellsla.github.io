@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 75d985d8944cf205
+CONTENT-HASH: ca3edd276dee9ec3
 
 ## Blocking
 - none
 
 ## Polish
-- none. The prior line now reads naturally with "(go further: chapter ...)".
+- none
 
 ## Checked
-- No captures made (no packet for course units; Playwright unavailable). Judged from the source and the diff only, as in fy14-nucleus.
-- inquiry.json prior line only; wording and LaTeX-free text read, nothing can break the layout.
+- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("eV"). Not a full review.
+- Built page preview/en/fy14-secret-fusion.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
+- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
 
-## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -187,7 +187,7 @@
       "kysymys": "The graph shows the gravitational potential energy of a box as a function of height, with the floor as the zero level. The graph passes through the point $(1.0\\,\\text{m};\\ 20\\,\\text{J})$. Calculate the mass of the box.",
       "answer": 2.04,
       "unit": "kg",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "mistakes": [
         {
           "value": 20,
@@ -252,7 +252,7 @@
       ],
       "figure": "fy4-8/palkit-asteikko",
       "nimi": "Energy bars of a sled",
-      "kysymys": "In the picture a sled slides down a slope from rest. The picture shows the potential energy at the start and the kinetic energy at the end. Calculate the total work $W$ done by friction and other forces on the way.",
+      "kysymys": "In the picture a sled slides down a slope from rest. The picture shows the potential energy at the start and the kinetic energy at the end. Calculate the total work $W$ done on the way by forces other than the weight, such as friction.",
       "answer": -15.0,
       "unit": "J",
       "tolerance": 0.01,

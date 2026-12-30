@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 870b888366bc5011
-SCOPE: delta numbers from 1f8c74036f192058 base 3076572
+CONTENT-HASH: 952bc6220fea6e0c
 
 ## Blocking
-(none)
+-
 
 ## Polish
-(none)
+-
 
 ## Checked
-- Diff read in full: Kaava steps start from basic equations as `aligned` blocks, one equation per row; numbers, units and substitutions unchanged.
-- Opened at 1280 px: open-exercises-L3-1280-1 (L3-01 energy conservation, five-row Kaava with subscripts `E_{\text{k},A}`, the longest): equals signs aligned, subscripts and roots legible, nothing clipped.
-- Layout checks at 360-1280 px are green in the packet.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-12.html: L3-05. Contact sheets not reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5

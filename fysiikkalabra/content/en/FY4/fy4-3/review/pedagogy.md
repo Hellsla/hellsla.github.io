@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: ed13143d368b650b
+CONTENT-HASH: d8dc06454d52df71
 
 ## Blocking
 None.
 
 ## Polish
-- Simulation force diagram (390 and 1280 px): the normal-force arrow N starts at the bottom edge and runs up through the box, beside the weight G. It is readable and follows the side-by-side rule, but at 390 px the N arrowhead and label sit close to the box corner, and the arrow looks like it crosses the body. A slightly shorter or more offset N would be cleaner.
-- The "Force diagram" and "Situation" captions are small serif text on the canvas (about 9 px at 1280). They are legible, but larger labels would help a phone reader.
-- After a run the readout shows t = 1.00 s for the wooden-floor run at v0 = 2.0 m/s. The graph shows the push (0.5 s) and the slide together, while the manual says t counts from the release. This is the same as before the redraw and the text did not change, so I record it only as a note for the next text revision.
+- content/en/FY4/fy4-3/inquiry.json:206 — The collision data, the only evidence for Prediction 2, is folded under "More to investigate", while that prediction's feedback is revealed after the theory, so a student can skip the graph. — Add `"core": true` to `tormays` (in every language) so it stays in view beside Experiment 1.
+- content/en/FY4/fy4-3/inquiry.json:18 — The opening asks what happens to each stone in the collision, but no text answers it for the stones; only the optional reflection returns to it, without a model answer. — In lesson.md after the third-law definition add: "When a sliding curling stone hits another, each stone pushes the other with an equally large force, so the motion of both changes."
+- lang/en.json:286 — "I have drawn the free-body diagram on paper" uses a term the lesson never uses. — "I have drawn the force diagram on paper."
+- Simulation panel (assets/sims/fy4/fy4-3 or its strings) — A box "Assumptions of the model and explanation", holding one sentence about arrow colours, sits above a second box "Assumptions of the model". — Move the sentence into "How to use" and drop the extra box.
 
 ## Checked
-Read the whole packet: course goals and slot; lesson.md (Key idea, formula, worked example in 6 stages, misconception, summary); all of inquiry.json (hook, retrieval, both predictions with option feedback, sim text, exp-1 with its numeric question, hints and mistakes, conclusion, cart-collision interpret task, reflect, find-the-error, transfer task with solution, three checks, exit); the exit ticket; the sim-spec; and the force-diagram standard. I did not judge the exercise set (reviewed apart).
-Pictures: sim at 1280 px (lab layout and end-of-run), 390 px mid-run (wooden floor), and the English-beside-Finnish 390 px comparison.
-Judgement: only the drawing changed. The situation picture is now pictorial (room, windows, scale, hand and crate, blue v arrow during motion). The graph is clear and labelled with units. The force diagram uses a rectangle with red arrows from their points of application, and G and N are side by side. This matches the drawing rules, and nothing but force is drawn red. The texts, controls and tasks are unchanged and still match what the sim shows (the model note says velocity is blue and not in the force diagram, and the picture agrees). Experiment 1 can still refute prediction 1, because the frictionless run shows v constant. Readout and controls are not clipped at 390 px. The English labels fit.
-Hash at start and end: ed13143d368b650b.
+- Path from uniform motion to first and third law is followable; slot goals covered, including the curling stone with no forward force; no full diagram method taught early.
+- Predictions precede evidence; the frictionless run can refute both wrong options of Prediction 1.
+- English preview run: sliding distances 1.125, 2.25, 4.5 m and 3.0 m/s over 12 m match feedback and solution.
+- Sensor graph and its distractors can refute Prediction 2; legible at 390 px.
+- Worked example: seven stages, one step each, diagram before equation; trailer solution likewise.
+- Force diagrams: identify tasks plus one draw-alone task; each cart and conveyor distractor has one error that the feedback names.
+- Theory figures sit beside their paragraphs at 1280 px; no wall of text.
+- Checks and exit ticket test the core misconceptions with repairing feedback.
+- Phone captures: nothing clipped in those opened; controls and readout understandable.

@@ -21,7 +21,8 @@ NAV = re.compile(r'<nav class="chapter-nav"[^>]*>(.*?)</nav>', re.S)
 CRUMBS = re.compile(r'<nav class="crumbs"[^>]*>(.*?)</nav>', re.S)
 A = re.compile(r'<a class="(prev|next)[^"]*" href="([^"]+)"')
 pages = 0
-for out in [root] + sorted(p for p in root.iterdir() if p.is_dir() and (p / "index.html").is_file() and len(p.name) <= 8):
+langs = [root] + sorted(p for p in root.iterdir() if p.is_dir() and (p / "index.html").is_file() and len(p.name) <= 8 and p.name not in ("kalvot", "ke"))   # kalvot/: the teacher's slides, no chapter pages
+for out, cur in [(o, cur) for o in langs] + [(o / "ke", courses.chemistry()) for o in langs if (o / "ke").is_dir()]:   # ke/: the chemistry chapters
     for code, mod in cur.items():
         if code.startswith("_"): continue
         seq = [l["id"] + ".html" for l in mod.get("lessons", []) if (out / f"{l['id']}.html").is_file()]
@@ -54,6 +55,14 @@ _h = lambda w: tablefit.hyphenate_card(w).replace(tablefit.SHY, "-")
 check("card title: syllables", _h("Liukukitkakertoimen") == "Liu-ku-kit-ka-ker-toi-men", _h("Liukukitkakertoimen"))
 for _w, _want in (("Potentiaalienergia", "Po-ten-tiaa-li-ener-gia"), ("puoliintumisaika", "puo-liin-tu-mis-ai-ka"), ("desibeliasteikko", "de-si-be-li-as-teik-ko"), ("mikroaaltouunilla", "mik-ro-aal-to-uu-nil-la")):
     check(f"card title: the joint of the compound {_w}", _h(_w) == _want, _h(_w))
+# compound joints the syllable rule gets wrong (scripts/hyphen_joints.txt; external review 2026-12-25, item 29)
+for _w, _want in (("pätevyysalue", "pä-te-vyys-alue"), ("massaprosentti", "mas-sa-pro-sent-ti"), ("muodostumisentalpia", "muo-dos-tu-mis-en-tal-pia"), ("ioniyhdisteet", "io-ni-yh-dis-teet"),
+                   ("autoprotolyysi", "au-to-pro-to-lyy-si"), ("stereoisomeria", "ste-reo-iso-me-ria"),   # chemistry, work queue 121
+                   ("atomiydin", "ato-mi-ydin"), ("tilavuusyksikköä", "ti-la-vuus-yk-sik-köä"),
+                  ("latausasema", "la-taus-ase-ma"), ("perusilmiöitä", "pe-rus-il-miöi-tä"), ("rakenneosa", "ra-ken-ne-osa"),
+                  ("ylöskvarkkeja", "ylös-kvark-ke-ja"), ("pääasiassa", "pää-asias-sa"), ("mittausalue", "mit-taus-alue"),
+                  ("Massaspektrometri", "Mas-sa-spekt-ro-met-ri"), ("kuvaajasta", "ku-vaa-jas-ta")):
+    check(f"hyphenation: {_w}", _h(_w) == _want, _h(_w))
 _card = '<li><div class="ch-box"><span class="l-num">1</span><a href="a.html">Liukukitkakertoimen määrittäminen $F_\\text{kitkakerroinkitkakerroin}$</a></div></li>'
 _out = tablefit.cards(_card, True)
 check("card title: only the very long word gets soft hyphens, a formula and the link are left alone", _out.replace(tablefit.SHY, "") == _card and _out.count(tablefit.SHY) == 6 and "määrittäminen $F" in _out, _out.replace(tablefit.SHY, "-"))
@@ -63,5 +72,5 @@ _cell = tablefit.fit("<td><strong>Lämpöenergia</strong> $E_\\text{lämpö}$</t
 check("table cell: the joint of the compound Lämpöenergia, Ydinenergia", "Läm-pö-ener-gia</strong> $E_\\text{lämpö}$" in _cell and "Ydin-ener-gia" in _cell, _cell)
 if (root / "FY10.html").is_file():
     check("FY10: the long card titles of the built page carry soft hyphens", "Liu\u00adku\u00adkit\u00adka\u00adker\u00adtoi\u00admen" in (root / "FY10.html").read_text())
-check("pages were checked", pages > 0)
+check("pages were checked", pages > 0)   # the chemistry ones too, once a chapter is published
 print(f"{pages} pages, {fails} failure(s)"); sys.exit(1 if fails else 0)

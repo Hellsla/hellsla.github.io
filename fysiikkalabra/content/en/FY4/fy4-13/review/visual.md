@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 83b3326dfe3c6071
+CONTENT-HASH: 7917452b87047a46
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] extra-fy4-13-jalkeen-karry-raskas-390 — once the weight has reached the floor, the orange/blue labels $\overline{v}$, $\overline{a}$ sit on the tan floor strip and read with lower contrast than on the wall — give those two labels a light halo, or leave as is (position unchanged).
+- [Minor] inquiry.json, activity "virhe", two wrong-option feedbacks: "check which interaction causes it on the cart" reads loosely, since an interaction does not cause an arrow. Possible wording: "For each arrow, check which interaction on the cart it represents."
 
 ## Checked
-- Extra captures after the change: karry-liike 390 and 1280, karry-raskas 390, kaksi-liike 390, kaksi-m1-raskas 1280, koko-360; before: kaksi-m1-raskas 1280.
-- Sim frames sim-t50-1280. Layout survived: nothing clipped, no horizontal overflow at 360 or 390 px, controls and readout intact.
-- Redrawn scene (wall, floor, table, rod, spoked pulley, wheeled cart, steel weights) is restrained, consistent across states. The v (blue) and a (orange) arrows with white edge stay distinct from the red forces; all labels are LaTeX; the force diagrams are unchanged.
-- Readout numbers use the decimal point on the English page ($9.81\,\text{N}$, $3.27\,\text{m/s}^2$, $t=0.43\,\text{s}$).
-- Pre-existing, not from this diff: in kaksi-m1-raskas the $\overline{G}_2$ label touches the box edge in the force diagram (same before).
+- Delta: the three changed feedbacks of "Find the error". Each option was answered on the rebuilt page and captured at 390 px, plus the normal-force option at 1280 px. The text wraps inside its cards, nothing is clipped, and the correct option's G2/T1 notation renders.
+- The new feedbacks no longer name the wrong arrow before a second attempt.
+- fig-9-390 (the diagram the feedback refers to, labels clear) and contact-3 (Examples stage layout intact).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

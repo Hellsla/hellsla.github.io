@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3d28316f761b3f87
-SCOPE: delta added-exercise from 3c539493529e1ad9 base 7c23a78e2fbb
+CONTENT-HASH: 333d0a28918faef7
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] solutions.md fy3-6-L2-06, Reading the table — "ΔT_A = 38.1 °C − 20.0 °C that is 18.1 K" (and ΔT_B) reads as a broken sentence — write "…, that is, 18.1 K" with both commas.
+- [Minor] solutions.md fy3-6-L3-04, part b) — "heats almost entirely the water" is unidiomatic — "goes almost entirely into heating the water".
 
 ## Checked
-- Delta: only the added exercise fy3-6-L1-10. Captures current for this hash (stamp.txt matches).
-- Opened at 1280 px with answers, feedback and solution open: fy3-6-open-exercises-1280-9.
-- Question, options, reason options, feedback, solution blocks (asked, principle, assumptions, formula, estimate, calculation, answer, reasonableness) render as KaTeX, aligned rows, no clipping or overflow; units upright with thin space; the new exercise reads like its neighbours. No figure is shown by it.
-- No 390 px open-solution capture exists; layout at 360 px is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta: the changed tasks and solutions L2-05, L2-06, L3-04 (task and solution), L1-10.
+- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L2-06 also at 1280 px.
+- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 4

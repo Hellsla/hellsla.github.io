@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2df36472e10b6147
+CONTENT-HASH: fec89d76dff534dc
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md fy3-10-L3-04: c) still subtracts from 5.318 mol while b) now shows 5.3183 mol — show the same digits.
 
 ## Checked
-- Delta: only one wrong-option feedback in exercises.json (fy3-10-L2-10, the "size of the room does not matter" option). Captures current (stamp.txt matches the hash).
-- Opened fy3-10-open-exercises-L2-1280-12 at 1280 px, answers and solution open: the exercise card with options, reason options, feedback and solution; the changed feedback sentence is plain prose with no symbol or number left to format. Renders as KaTeX, units upright with thin space, no clipping or overflow; the surrounding layout survived. No figure involved.
-- No 390 px open-solution capture exists; 360 px layout is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L3-04, L3-05 whole cards; other changed paragraphs.
+- Exercise figures at 390 px: L2-04, L2-09 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

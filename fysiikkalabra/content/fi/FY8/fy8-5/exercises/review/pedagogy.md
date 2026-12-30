@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 94ec7083fba52991
+CONTENT-HASH: f7951672c22b36e7
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- solutions.md, L3 line-series Järkevyys — "Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin, kuten kuorelta $n = 2$ irrottavan fotonin suurin aallonpituus." is hard to follow — "Sama raja pyöristettiin alaspäin arvoon $364\,\text{nm}$, kun kysyttiin suurinta aallonpituutta, joka irrottaa elektronin kuorelta $n = 2$, joten se kirjoitetaan tässä samoin."
 
 ## Checked
-- All five flagged answers are whole counts (electrons in a shell or subshell, outer-shell electrons, orbitals, atom electrons) with unit kpl; exact:true is right, since a near integer is a wrong count and the old 2 % band (e.g. 49 or 51 for 50) would have accepted it.
-- Task texts and solutions unchanged.
+- Delta review: the added 365 nm remark explains why the value is rounded down.
+- "Bohrin mallin rataan verrattuna" and "ulko-osan" correct.
+- The string solution's wavelengths now carry two figures consistently; the frequencies still follow.

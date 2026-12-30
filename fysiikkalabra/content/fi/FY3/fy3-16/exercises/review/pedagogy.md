@@ -1,12 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 746496959811ec08
+CONTENT-HASH: cb78c6596a4e2b0f
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- solutions.md L3-03 Kaava — E_yht is introduced without a word; add "$E_\text{yht}$ on jäälle siirtyvä kokonaisenergia" after the block. The Sijoitus rows name the parts, so this is only for the reader of the symbols.
+- content/fi/FY3/fy3-16/exercises/solutions.md:244 — L2-06 c) states "noin +20 °C" without showing how it is read — add "E = 0, kun T = 8 °C + 1210 kWh : 100 kWh/K ≈ 20 °C".
+- content/fi/FY3/fy3-16/exercises/solutions.md:71 — "Palautus:" (also line 102) reads as "return" — "Takaisinlasku:".
+- content/fi/FY3/fy3-16/exercises/solutions.md:261 — "kappaleen esimerkissä" — "luvun esimerkissä".
+- content/fi/FY3/fy3-16/exercises/exercises.json:316 — L3-03 "sama teho koko ajan kuin sisällä olisi 0 °C" — "koko ajan sama teho kuin jos sisällä olisi 0 °C".
+- content/fi/FY3/fy3-16/exercises/exercises.json:116 — L1-09 repeats L1-02's Q = rm, and "keittolevyltä sitoutuu" is unclear — "Kuinka suuri lämpömäärä veteen siirtyy höyrystymisen aikana?"
+
 ## Checked
-- Delta: the array-numerator fraction is replaced by the named quantity E_yht, laid out one equation per row.
-- Algebra read from the file: Q_vastaanotettu = m(c_jää ΔT_jää + s), Q_luovutettu = UAΔT t + c m_j ΔT_j, hence m = E_yht/(c_jää ΔT_jää + s). It is consistent with Sijoitus (486 000 J + 50 280 J over 355 000 J/kg = 1,511 kg).
-- The chain starts from Q_vastaanotettu = Q_luovutettu, then P = UAΔT and E = Pt, and simplifies symbolically to the end.
-- The answer 1,6 kg is rounded up (an "at least" value) and explained.
-- Judged from the solutions text; captures not opened.
+- Counts 9/10/5; levels fit; none repeats the worked example.
+- Sauna, cool box and coolant contexts match the slot; data, error, model and cost tasks included.
+- Solutions followable; answers agree with tasks.
+- L2-09/L2-10 figures give the needed values without the answer.
+- Sampled 390 and 1280 captures: nothing clipped.

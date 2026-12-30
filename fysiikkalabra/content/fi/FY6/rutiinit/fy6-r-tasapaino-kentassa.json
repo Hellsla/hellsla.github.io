@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "nimi": "Varattu kappale tasapainossa sähkökentässä",
+ "variantit": {
+  "kentta": {
+   "tilanne": "Pieni kappale, jonka massa on ${{m}}\\,\\text{mg}$ ja varaus $+{{q}}\\,\\text{nC}$, leijuu paikallaan kahden vaakasuoran levyn välissä. $g={{g}}\\,\\text{m/s}^2$.",
+   "kysymys": "Kuinka suuri sähkökentän voimakkuus on? Vastaa kilovoltteina metriä kohti.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{mg}$, $q={{q}}\\,\\text{nC}$ ja $g={{g}}\\,\\text{m/s}^2$. Kysytty: kentän voimakkuus $E$.",
+    "**Periaate.** Kappale on paikallaan, joten sähköinen voima ylöspäin on yhtä suuri kuin paino.",
+    "**Kaava.** $qE=mg$, joten $E=\\dfrac{mg}{q}$.",
+    "**Muunnos.** $1\\,\\text{mg}=10^{-6}\\,\\text{kg}$ ja $1\\,\\text{nC}=10^{-9}\\,\\text{C}$.",
+    "**Sijoitus.** $E=\\dfrac{ {{m}}\\cdot 10^{-6}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2 }{ {{q}}\\cdot 10^{-9}\\,\\text{C} }$",
+    "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Varauksessa on kaksi merkitsevää numeroa.",
+    "**Järkevyys.** $\\text{N/C}=\\text{V/m}$, joten yksikkö on kentän voimakkuus."
+   ],
+   "kuva_alt": "Kaksi vaakasuoraa levyä, ylempi negatiivinen ja alempi positiivinen, etäisyys d. Levyjen välissä leijuu positiivisesti varattu pieni kappale, johon vaikuttavat painovoima mg alas ja sähköinen voima qE ylös."
+  },
+  "jannite": {
+   "tilanne": "Pieni kappale, jonka massa on ${{m}}\\,\\text{mg}$ ja varaus $+{{q}}\\,\\text{nC}$, leijuu kahden vaakasuoran levyn välissä. Levyjen etäisyys on ${{d}}\\,\\text{cm}$ ja $g={{g}}\\,\\text{m/s}^2$.",
+   "kysymys": "Kuinka suuri jännite levyjen välillä on? Vastaa kilovoltteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{mg}$, $q={{q}}\\,\\text{nC}$, $d={{d}}\\,\\text{cm}$ ja $g={{g}}\\,\\text{m/s}^2$. Kysytty: jännite $U$.",
+    "**Periaate.** Sähköinen voima ylöspäin on yhtä suuri kuin paino, ja homogeenisessa kentässä $E=U:d$.",
+    "**Kaava.** $qE=mg$ ja $E=\\dfrac{U}{d}$, joten $U=\\dfrac{mgd}{q}$.",
+    "**Muunnos.** $1\\,\\text{mg}=10^{-6}\\,\\text{kg}$, $1\\,\\text{nC}=10^{-9}\\,\\text{C}$ ja $1\\,\\text{cm}=10^{-2}\\,\\text{m}$. Kertoimista tulee $10^{-6}\\cdot 10^{-2}:10^{-9}=10$.",
+    "**Sijoitus.** Luvut yksiköissä mg, cm ja nC: $U=\\dfrac{ {{m}}\\cdot {{g}}\\cdot {{d}} }{ {{q}} }\\cdot 10\\,\\text{V}$",
+    "**Vastaus.** $U={{a}}\\,\\text{kV}$, koska $1\\,\\text{kV}=1000\\,\\text{V}$. Varauksessa ja etäisyydessä on kaksi merkitsevää numeroa.",
+    "**Järkevyys.** Suurempi levyjen väli vaatii suuremman jännitteen."
+   ],
+   "kuva_alt": "Kaksi vaakasuoraa levyä, ylempi negatiivinen ja alempi positiivinen, etäisyys d. Levyjen välissä leijuu positiivisesti varattu pieni kappale, johon vaikuttavat painovoima mg alas ja sähköinen voima qE ylös."
+  }
+ },
+ "virheet": {
+  "kentta-ei-g": "Paino on $mg$, ei pelkkä massa. Kerro massa putoamiskiihtyvyydellä.",
+  "kentta-mg": "Massa jäi muuntamatta: $1\\,\\text{mg}=10^{-6}\\,\\text{kg}$.",
+  "jannite-ei-cm": "Etäisyys jäi senttimetreiksi. $1\\,\\text{cm}=10^{-2}\\,\\text{m}$.",
+  "jannite-ei-g": "Paino on $mg$, ei pelkkä massa. Kerro massa putoamiskiihtyvyydellä."
+ }
+}

@@ -1,0 +1,3 @@
+- Head ennen tätä muistiinpanoa: 46debda508 (claude/fy7-viimeistely, PR #1897).
+- B-rivit: tekstimuutokset ja kuvat riviin B 830 asti, docs/hyvaksynnat.md.
+- Katselmoinnit valmiit: FY7:n luvut 1–16, Sovella ja koe (fi, en, fi-easy); `reviews.py verify` läpi.

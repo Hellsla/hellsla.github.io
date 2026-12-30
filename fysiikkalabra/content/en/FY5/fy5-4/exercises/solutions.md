@@ -118,7 +118,7 @@ akselit 0
 **Principle:** In a bend the only horizontal force on the car is the static friction of the road, and by Newton's second law it must be $m\tfrac{v^2}{r}$ towards the centre. Static friction can be at most $\mu_0 N$. At the greatest speed the friction is at its maximum.
 **Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up.
 
-The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, one tenth of the length of the weight. The acceleration separately towards the centre.
+The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, one tenth of the weight in magnitude (the horizontal direction has its own scale in the figure). The acceleration separately towards the centre.
 ```voimakuvio
 pinta 0
 G 100
@@ -162,7 +162,7 @@ akselit 0
 **Principle:** In a bend the only horizontal force on the car is the friction of the road, and by Newton's second law it must be $m\tfrac{v^2}{r}$ towards the centre. The smaller the radius, the greater the friction needed, so the smallest allowed radius is found when the friction is the greatest allowed.
 **Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up.
 
-The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, a quarter of the length of the weight. The acceleration separately towards the centre.
+The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, a quarter of the weight in magnitude (the horizontal direction has its own scale in the figure). The acceleration separately towards the centre.
 ```voimakuvio
 pinta 0
 G 100
@@ -175,7 +175,7 @@ akselit 0
 **Conversions:** $v = 80\,\text{km/h} = \dfrac{80\cdot 1000\,\text{m}}{3600\,\text{s}} = 22.22\,\text{m/s}$
 **Substitution:** $r = \dfrac{(22.22\,\text{m/s})^2}{0.25\cdot 9.81\,\text{m/s}^2} = \dfrac{493.8\,\text{m}^2/\text{s}^2}{2.4525\,\text{m/s}^2} = 201.4\,\text{m}$
 **Answer:** $210\,\text{m}$ or $2.1 \cdot 10^{2}\,\text{m}$. The exact value is $201.4\,\text{m}$, and two significant figures match the speed $80\,\text{km/h}$ and the coefficient $0.25$. This is a smallest allowed radius, so the limit is rounded up: $200\,\text{m}$ would fall short of it.
-**Reasonableness:** The radii of the bends of country roads are hundreds of metres, so the result is believable. The radius grows with the square of the speed: for $120\,\text{km/h}$ a radius $2.25$ times as large would be needed, about $450\,\text{m}$. The mass cancelled, so the same radius is enough for all cars.
+**Reasonableness:** The radii of the bends of country roads are hundreds of metres, so the result is believable. The radius grows with the square of the speed: for $120\,\text{km/h}$ a radius $2.25$ times as large would be needed, at least $460\,\text{m}$ ($453\,\text{m}$ rounded up). The mass cancelled, so the same radius is enough for all cars.
 
 ## fy5-4-L1-06
 **Find:** what explains why the passenger is pressed against the door in the bend.
@@ -199,7 +199,7 @@ An acceleration in the direction of motion would change the speed, which is not 
 **Conversions:** No conversions are needed, because the acceleration is already in $\text{m/s}^2$ and the speed appears only as a ratio.
 **Substitution:** $a_2 = 9\cdot 1.0\,\text{m/s}^2 = 9.0\,\text{m/s}^2$
 **Answer:** $9.0\,\text{m/s}^2$, two significant figures like the original acceleration $1.0\,\text{m/s}^2$.
-**Reasonableness:** Triple speed means $3^2 = 9$ times the acceleration. The result $9.0\,\text{m/s}^2$ is about $0.92$ times the free-fall acceleration $9.81\,\text{m/s}^2$, so it already requires very good grip, but it is possible on dry asphalt. At double speed the acceleration would be only $4\cdot 1.0\,\text{m/s}^2 = 4.0\,\text{m/s}^2$.
+**Reasonableness:** Triple speed means $3^2 = 9$ times the acceleration. The result $9.0\,\text{m/s}^2$ is about $0.92$ times the free-fall acceleration $9.81\,\text{m/s}^2$, so the coefficient of static friction must be at least $0.92$. That is more than on ordinary dry asphalt (about $0.8$), so it needs exceptionally good grip. At double speed the acceleration would be only $4\cdot 1.0\,\text{m/s}^2 = 4.0\,\text{m/s}^2$.
 
 ## fy5-4-L2-05
 **Given:** radius $r = 0.80\,\text{m}$; from the table $(v, F)$ pairs in the range $v = 3.0\ldots 7.0\,\text{m/s}$ and $F = 0.28\ldots 1.53\,\text{N}$; sample data
@@ -254,7 +254,7 @@ The expression $m\tfrac{v^2}{r}$ is the magnitude of the net force and not a for
 
 ## fy5-4-L2-08
 **Find:** which of the four free-body diagrams correctly shows the forces acting on the car at the topmost point of the loop.
-**Principle:** The body chosen is the car. The Earth (weight $\overline{G}$) and the track (support force $\overline{N}$) act on it; air resistance and friction are neglected. At the topmost point the centre of the loop is below the car, so the normal acceleration and, by Newton's second law, the net force point down.
+**Principle:** The body chosen is the car. The Earth (weight $\overline{G}$) and the track (support force $\overline{N}$) act on it; air resistance and friction are neglected. At the topmost point the centre of the loop is below the car, so the centripetal acceleration and, by Newton's second law, the net force point down.
 
 The track is above the car, so its support force pushes the car away from the track, that is, down. There is no real centrifugal force, and velocity is not a force.
 **Model answer:** The correct one is free-body diagram C. Let the positive direction be down towards the centre. Then
@@ -267,7 +267,7 @@ $N = 1.5\,mg - mg$, that is, $N = 0.5\,mg$
 
 The support force points down and is half of the weight, as in diagram C. In diagram A the support force has been drawn upwards like that of a floor; then the net force would be $G - N = 0.5\,G$ and not $1.5\,G$.
 
-In diagram B the upward centrifugal force $\overline{F}_\text{cf}$ cancels the net force although the car accelerates, and no object acts with such a force. In diagram D the velocity has been drawn as a force, although no force acts on the car in the direction of motion.
+In diagram B the upward centrifugal force $\overline{F}_\text{cf}$ cancels the net force although the car accelerates, and no object acts with such a force. In diagram D there is a force $\overline{F}$ in the direction of the velocity, although no object pushes the car in the direction of motion: velocity is not a force.
 
 ## fy5-4-L2-09
 **Given:** the point of the graph $v = 15\,\text{m/s}$, $a_\text{n} = 3.0\,\text{m/s}^2$; uniform circular motion in a level bend
@@ -283,7 +283,7 @@ In diagram B the upward centrifugal force $\overline{F}_\text{cf}$ cancels the n
 ## fy5-4-L3-04
 **Given:** $m = 60.0\,\text{kg}$; at the bottom $v_1 = 27.2\,\text{m/s}$ and $a_1 = 53.2\,\text{m/s}^2$; at the top $v_2 = 14.0\,\text{m/s}$ and $a_2 = 14.1\,\text{m/s}^2$; $g = 9.81\,\text{m/s}^2$; sample data; air resistance and rolling resistance are neglected
 **Find:** a) the radius $r$ of the loop; b) the support force $N$ of the car on the passenger at the top and at the bottom; c) the smallest speed $v_\text{min}$ at the top, in $\text{m/s}$. The answer box takes the support force at the top, in $\text{N}$.
-**Principle:** In the loop the passenger is for a moment in uniform circular motion, and the net force points towards the centre of the loop and is $ma_\text{n}$. The radius is found from the tangential speed and the centripetal acceleration by the formula $a_\text{n} = \tfrac{v^2}{r}$.
+**Principle:** At the lowest and highest points of the loop the speed is momentarily not changing, so the acceleration of the passenger points towards the centre and the net force points towards the centre of the loop and is $ma_\text{n}$. The radius is found from the tangential speed and the centripetal acceleration by the formula $a_\text{n} = \tfrac{v^2}{r}$.
 
 Only the weight $\overline{G}$ and the support force $\overline{N}$ of the car act on the passenger, and they are solved from the equation of motion in the direction of the centre. At the top the centre is below and at the bottom above.
 **Force diagram:** At the bottom the passenger as a rectangle, $y$ up towards the centre.
@@ -318,7 +318,7 @@ c) $v_\text{min} = \sqrt{9.81\,\text{m/s}^2\cdot 13.90\,\text{m}} = \sqrt{136.4\
 
 At the bottom he is pressed into the seat, which agrees with the experience of a roller coaster. The two values of the radius are close to each other ($13.91\,\text{m}$ and $13.90\,\text{m}$), so the data fit a circular track.
 
-Energy check (no friction): $v_1^2 - v_2^2 = 543.8\,\text{m}^2/\text{s}^2$ and $4\,g\,r = 545.6\,\text{m}^2/\text{s}^2$, so the data agree with conservation of energy, and at the bottom the support force is over $6\,mg$, as it should be in a frictionless loop.
+Energy check (no friction): $v_1^2 - v_2^2 = 543.8\,\text{m}^2/\text{s}^2$ and $4\,g\,r = 545.4\,\text{m}^2/\text{s}^2$, so the data agree with conservation of energy, and at the bottom the support force is over $6\,mg$, as it should be in a frictionless loop.
 
 ## fy5-4-L3-05
 **Given:** radius $r = 130\,\text{m}$, angle of banking $\alpha = 8.0\,{}^\circ$ (the road slopes down towards the inner edge), coefficient of static friction $\mu_0 = 0.40$; $g = 9.81\,\text{m/s}^2$; air resistance and rolling resistance are neglected

@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8bc437a6bc72e9
+CONTENT-HASH: 27b428eedd0ad15c
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] fig 3 and fig 4 at 390 px: the grey labels are about 10 px; enlarge or darken them.
-- [Minor] fig 2: the broken vertical axis (starts at 3,6 V) is explained in prose only; add a short note or an axis-break mark.
-- [Minor] fy6-s1 task text: the situation paragraph is over the 120-word guideline; split it, question last.
+- [Minor] solutions.md, loop-rule Periaate — 'akun jännite jakautuu' although the source is a battery pack — 'akuston jännite'.
+- [Minor] tasks.json fy6-s4 b — no full stop before 'Tai:' — add it after the formula.
+- [Minor] solutions.md fy6-s4 d — 'kondensaattorin varattu energia' — 'kondensaattoriin varastoitunut energia'.
+- [Minor] tasks.json fy6-s3 c rubric — 'ja sen, että se on noin 14 %' — make it a sentence of its own.
+- [Minor] solutions.md s1 b Vastaus — only the first value is boxed, then 'Ja Rs ≈ 1,2 Ω' — give both values in one sentence.
 
 ## Checked
-- Round 3 delta: only fy6-s4 solution changed (ΔE = 14,85 J − 7,99 J = 6,86 J is now a two-row aligned block).
-- Rebuilt and rendered the page at 360 px with every box open (own Chrome capture, sol-fi): the Sijoitus block shows "ΔE = 14,85 J − 7,99 J" and "= 6,86 J." with the equals signs aligned, inside its card, left edge 51 px and right edge 309 px of 360. Page scrollWidth 360, no clipping.
-- Opened stage-fy6-s4-390-8 and -9 (task rubric rows with the s4 numbers) and the 360 px solution capture; KaTeX renders without red source.
-- Figures and the rest unchanged since my previous PASS.
+- Full review, own captures of the built preview page (review/shots not opened): whole page at 390 px in four-column montages with every hint, solution and box open; layout overview at 1280 px.
+- All 4 figures: source circuit, U–I fit graph, lamp circuit, nozzle-plate field sketch.
+- Capture run: no horizontal overflow at 390 or 1280 px, no KaTeX errors.
+- Text diff since the previous report read and seen rendered; figures unchanged.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

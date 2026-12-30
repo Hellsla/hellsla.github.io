@@ -301,5 +301,11 @@
   "expected": 1,
   "tol": 0,
   "note": "Alusta stops the run"
+ },
+ {
+  "expr": "(() => { const R=[...document.querySelectorAll('#sim-root input[type=range]')], S=[...document.querySelectorAll('#sim-root select')], ev=(e)=>{e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}; let bad=0; for (const h of [1,2,3]) for (const k of ['0','1','2']) { S[0].value=k; ev(S[0]); R[1].value=h; ev(R[1]); const tot=new Set(); for (let t=0;t<=16;t+=0.5) { R[0].value=t; ev(R[0]); window.simAdapter.get(); const q=window.simState; tot.add(q.Ekok); if (q.Ep+q.Ek+q.Eth!==q.Ekok) bad++; } if (tot.size!==1) bad++; } return bad; })()",
+  "expected": 0,
+  "tol": 0,
+  "note": "for every start height 1, 2, 3 m and friction level the shown total is one number for all t = 0…16 s and equals the sum of the shown parts"
  }
 ]

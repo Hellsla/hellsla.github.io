@@ -123,7 +123,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 **Kysytty:** molempien komponenttien $(I, U)$-kuvaajat samassa koordinaatistossa ja niihin sopivat mallit
 **Kuvaaja:** Vaaka-akselilla on virta $I\ (\text{mA})$ ja pystyakselilla jännite $U\ (\text{V})$, molemmilla tasavälinen asteikko. Vastuksen ja lampun pisteet merkitään eri merkeillä tai väreillä.
 
-<svg data-fig="fy6-k2-graph" viewBox="0 0 600 460" role="img" aria-label="Kuvaaja: jännite U voltteina virran I funktiona milliampeereina. Vastuksen mittauspisteet ovat sinisiä ympyröitä origon kautta kulkevalla suoralla, joka kulkee pisteen 300 mA ja 5,4 V kautta. Lampun mittauspisteet ovat oransseja ympyröitä origosta alkavalla, ylöspäin kaartuvalla käyrällä, joka päättyy pisteeseen 300 mA ja 6,0 V. Käyrät leikkaavat noin 260 milliampeerin kohdalla. Pystysuora katkoviiva virran 189 mA kohdalla osoittaa sarjaankytkennän: vastuksen jännite 3,4 V ja lampun jännite 2,6 V, yhteensä 6,0 V." style="max-width:100%;font-size:24px">
+<svg data-fig="fy6-k2-graph" viewBox="0 0 600 460" role="img" aria-label="Kuvaaja: jännite U voltteina virran I funktiona milliampeereina. Vastuksen mittauspisteet ovat sinisiä ympyröitä origon kautta kulkevalla suoralla, joka kulkee pisteen 300 mA ja 5,4 V kautta. Lampun mittauspisteet ovat oransseja ympyröitä origosta alkavalla, ylöspäin kaartuvalla käyrällä, joka päättyy pisteeseen 300 mA ja 6,0 V. Käyrät leikkaavat noin 260 milliampeerin kohdalla. Pystysuora katkoviiva virran 190 mA kohdalla osoittaa sarjaankytkennän: vastuksen jännite 3,4 V ja lampun jännite 2,6 V, yhteensä 6,0 V." style="max-width:100%;font-size:24px">
   <line x1="144.5" y1="400" x2="144.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="198.5" y1="400" x2="198.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="253" y1="400" x2="253" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -177,7 +177,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
   <polyline points="90,400 92.5,400 95.5,400 98,399.5 101,399.5 103.5,399 106.5,399 109,398.5 111.5,398 114.5,397.5 117,397 120,396.5 122.5,395.5 125.5,395 128,394.5 130.5,393.5 133.5,392.5 136,392 139,391 141.5,390 144.5,389 147,388 149.5,387 152.5,386 155,385 158,383.5 160.5,382.5 163.5,381 166,380 168.5,378.5 171.5,377.5 174,376 177,374.5 179.5,373 182.5,371.5 185,370 187.5,368.5 190.5,366.5 193,365 196,363.5 198.5,361.5 201.5,360 204,358 206.5,356 209.5,354.5 212,352.5 215,350.5 217.5,348.5 220.5,346.5 223,344.5 225.5,342.5 228.5,340.5 231,338 234,336 236.5,334 239.5,331.5 242,329 244.5,327 247.5,324.5 250,322 253,320 255.5,317.5 258.5,315 261,312.5 263.5,310 266.5,307 269,304.5 272,302 274.5,299.5 277.5,296.5 280,294 282.5,291 285.5,288.5 288,285.5 291,282.5 293.5,279.5 296.5,276.5 299,274 301.5,271 304.5,267.5 307,264.5 310,261.5 312.5,258.5 315.5,255.5 318,252 320.5,249 323.5,245.5 326,242.5 329,239 331.5,235.5 334.5,232.5 337,229 339.5,225.5 342.5,222 345,218.5 348,215 350.5,211.5 353.5,208 356,204.5 358.5,200.5 361.5,197 364,193 367,189.5 369.5,185.5 372.5,182 375,178 377.5,174.5 380.5,170.5 383,166.5 386,162.5 388.5,158.5 391.5,154.5 394,150.5 396.5,146.5 399.5,142.5 402,138 405,134 407.5,130 410.5,125.5 413,121.5 415.5,117" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="415.5" y1="145.5" x2="415.5" y2="400" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="145.5" x2="415.5" y2="145.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <polyline points="295,400 295,117" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <polyline points="296.5,400 296.5,117" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
   <circle cx="90" cy="400" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="120.5" cy="376.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="149.5" cy="353" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -196,13 +196,13 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
   <circle cx="415.5" cy="117" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="381.5" y="65" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\text{vastus}$</div></foreignObject>
   <foreignObject x="318.5" y="102.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{lamppu}$</span></div></foreignObject>
-  <line x1="289" y1="239.5" x2="227" y2="239.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
-  <circle cx="295" cy="239.5" r="3" fill="#6b7480"/>
+  <line x1="290.5" y1="239.5" x2="227" y2="239.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
+  <circle cx="296.5" cy="239.5" r="3" fill="#6b7480"/>
   <foreignObject x="102" y="225" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U_R \approx 3{,}4\,\text{V}$</span></div></foreignObject>
-  <line x1="301" y1="277.5" x2="423.5" y2="277.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
-  <circle cx="295" cy="277.5" r="3" fill="#6b7480"/>
+  <line x1="302.5" y1="277.5" x2="423.5" y2="277.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
+  <circle cx="296.5" cy="277.5" r="3" fill="#6b7480"/>
   <foreignObject x="427.5" y="263" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U_\text{L} \approx 2{,}6\,\text{V}$</span></div></foreignObject>
-  <foreignObject x="303" y="364.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$189\,\text{mA}$</span></div></foreignObject>
+  <foreignObject x="304.5" y="364.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$190\,\text{mA}$</span></div></foreignObject>
 </svg>
 
 **Mallivastaus:** Vastuksen pisteet asettuvat origon kautta kulkevalle suoralle: jännite on suoraan verrannollinen virtaan, eli vastus noudattaa Ohmin lakia. Lampun pisteisiin sovitetaan origosta alkava sileä käyrä, joka kaartuu ylöspäin: jännite kasvaa virtaa nopeammin, joten lampun resistanssi kasvaa virran kasvaessa. Pisteitä ei yhdistetä murtoviivaksi.
@@ -246,8 +246,8 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 - Kohdassa d lampun resistanssiksi otetaan $20\,\Omega$, jolloin virraksi saadaan $6{,}0\,\text{V} : 38\,\Omega \approx 0{,}16\,\text{A}$. Lampun resistanssi on kuitenkin pienempi, koska sen jännite on sarjaankytkennässä pienempi kuin $6{,}0\,\text{V}$.
 
 ### Hyväksytään myös
-- Kohdassa b pienimmän neliösumman suoran kulmakerroin tai yksittäisten pisteiden $U : I$ -arvojen keskiarvo, kun tulos on $17{,}5\text{–}18{,}5\,\Omega$.
-- Kohdassa d summakäyrän piirtäminen; tulos $0{,}18\text{–}0{,}20\,\text{A}$ ja $2{,}4\text{–}2{,}8\,\text{V}$.
+- Kohdassa b pienimmän neliösumman suoran kulmakerroin tai yksittäisten pisteiden $U : I$ -arvojen keskiarvo, kun tulos on $17{,}5\text{–}18{,}5\,\Omega$. Täyttää rastit *Luin vastuksen suoralta kaksi…* (b), *Laskin resistanssin suhteena $\Delta U : \Delta I$, sovitetun…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- Kohdassa d summakäyrän piirtäminen; tulos $0{,}18\text{–}0{,}20\,\text{A}$ ja $2{,}4\text{–}2{,}8\,\text{V}$. Täyttää rastit *Etsin kuvaajista virran, jolla…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
 
 ## fy6-k3
 
@@ -258,7 +258,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 **Kaava:** $$\begin{aligned} U - U_R - U_\text{D} &= 0 \\ U_R &= RI \\ R &= \dfrac{U - U_\text{D}}{I} \\ I &= \dfrac{U - U_\text{D}}{R} \end{aligned}$$
 **Muunnokset:** $15\,\text{mA} = 0{,}015\,\text{A}$
 **Sijoitus:** $R = \dfrac{5{,}0\,\text{V} - 2{,}0\,\text{V}}{0{,}015\,\text{A}} = 200\,\Omega$ ja $I = \dfrac{3{,}0\,\text{V}}{220\,\Omega} \approx 0{,}0136\,\text{A}$
-**Vastaus:** Etuvastukseksi tarvitaan $200\,\Omega$. $220\,\Omega$:n vastuksella LEDin virta on noin $13{,}6\,\text{mA}$.
+**Vastaus:** Etuvastukseksi tarvitaan $200\,\Omega$. $220\,\Omega$:n vastuksella LEDin virta on noin $13{,}6\,\text{mA}$. Lähtöarvoissa on kaksi merkitsevää numeroa, joten myös $14\,\text{mA}$ kelpaa.
 **Järkevyys:** Suurempi vastus antaa pienemmän virran, ja $13{,}6\,\text{mA}$ on yhä välillä $10\text{–}20\,\text{mA}$, jolla LEDin jännite on $2{,}0\,\text{V}$. Laskun oletus pitää siis paikkansa.
 
 ### b)
@@ -278,7 +278,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 **Kaava:** $$\begin{aligned} I_1 &= I_\text{D} + I_\text{D} = 2I_\text{D} \\ U - 2U_\text{D} - RI_2 &= 0 \\ I_2 &= \dfrac{U - 2U_\text{D}}{R} \\ P &= UI \\ \text{osuus} &= \dfrac{2U_\text{D} I_\text{D}}{UI} \end{aligned}$$
 **Muunnokset:** $13{,}6\,\text{mA} = 0{,}0136\,\text{A}$
 **Sijoitus:** Kytkentä 1: $I_1 = 2 \cdot 0{,}0136\,\text{A} \approx 0{,}0273\,\text{A}$ ja $P_1 = 5{,}0\,\text{V} \cdot 0{,}0273\,\text{A} \approx 0{,}136\,\text{W}$. LEDit saavat $$\begin{aligned} &2 \cdot 2{,}0\,\text{V} \cdot 0{,}0136\,\text{A} \\ &\approx 0{,}055\,\text{W} \end{aligned}$$, eli $40\,\%$. Kytkentä 2: $I_2 = \dfrac{5{,}0\,\text{V} - 4{,}0\,\text{V}}{68\,\Omega} \approx 0{,}0147\,\text{A}$ ja $P_2 = 5{,}0\,\text{V} \cdot 0{,}0147\,\text{A} \approx 0{,}074\,\text{W}$. LEDit saavat $4{,}0\,\text{V} \cdot 0{,}0147\,\text{A} \approx 0{,}059\,\text{W}$, eli $80\,\%$.
-**Vastaus:** Kytkennässä 1 lähteestä otetaan noin $27\,\text{mA}$ ja lähde antaa noin $136\,\text{mW}$, josta LEDeihin siirtyy $40\,\%$. Kytkennässä 2 lähteestä otetaan noin $14{,}7\,\text{mA}$ ja lähde antaa noin $74\,\text{mW}$, josta LEDeihin siirtyy $80\,\%$. Loput muuttuvat vastusten sisäenergiaksi.
+**Vastaus:** Kytkennässä 1 lähteestä otetaan noin $27\,\text{mA}$ ja lähde antaa noin $136\,\text{mW}$, josta LEDeihin siirtyy $40\,\%$. Kytkennässä 2 lähteestä otetaan noin $14{,}7\,\text{mA}$ ja lähde antaa noin $74\,\text{mW}$, josta LEDeihin siirtyy $80\,\%$. Loput muuttuvat vastusten sisäenergiaksi. Kahden merkitsevän numeron tarkkuudella tehot ovat $0{,}14\,\text{W}$ ja $0{,}074\,\text{W}$.
 **Järkevyys:** Osuus on sama kuin LEDien jännitteen osuus lähteen jännitteestä: $2{,}0\,\text{V} : 5{,}0\,\text{V} = 0{,}40$ ja $4{,}0\,\text{V} : 5{,}0\,\text{V} = 0{,}80$, koska sama virta kulkee LEDin ja sen vastuksen läpi.
 
 ### d)
@@ -303,8 +303,8 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 - Kohdassa c kytkennän 1 lähteen virraksi otetaan yhden haaran virta.
 
 ### Hyväksytään myös
-- Kohdassa b ääriarvomenetelmä: $\tfrac{2{,}945\,\text{V}}{231\,\Omega} \approx 12{,}7\,\text{mA}$ ja $\tfrac{3{,}015\,\text{V}}{209\,\Omega} \approx 14{,}4\,\text{mA}$, eli $I \approx (13{,}6 \pm 0{,}8)\,\text{mA}$.
-- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehon kulutuksella.
+- Kohdassa b ääriarvomenetelmä: $\tfrac{2{,}945\,\text{V}}{231\,\Omega} \approx 12{,}7\,\text{mA}$ ja $\tfrac{3{,}015\,\text{V}}{209\,\Omega} \approx 14{,}4\,\text{mA}$, eli $I \approx (13{,}6 \pm 0{,}8)\,\text{mA}$. Täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin mittauksen epävarmuudelle suuruuden…* (b).
+- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehon kulutuksella. Täyttää rastin *Annoin suosituksen ja kirjoitin…* (d).
 
 ## fy6-k4
 
@@ -355,7 +355,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 - Vuorokaudeksi otetaan $24\,\text{s}$ tai $1440\,\text{s}$.
 
 ### Hyväksytään myös
-- Kohdassa b liikeyhtälö: $a = \tfrac{eE}{m}$ ja tasaisesti kiihtyvän liikkeen yhtälö $v^2 = 2ad$, joka antaa saman nopeuden.
+- Kohdassa b liikeyhtälö: $a = \tfrac{eE}{m}$ ja tasaisesti kiihtyvän liikkeen yhtälö $v^2 = 2ad$, joka antaa saman nopeuden. Täyttää rastit *Kirjoitin yhtälön, josta nopeus…* (b), *Ratkaisin nopeuden symbolein ennen…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 
 ## fy6-k5
 
@@ -406,8 +406,8 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 - Kohdassa c virta lasketaan Ohmin lailla vakioresistanssista, vaikka ohjauselektroniikka pitää valon tehon vakiona.
 
 ### Hyväksytään myös
-- Kohdassa c selitys ilman jännitteen muutosnopeuden lukuarvoja, kun virtojen ja jännitteen pienenemisen yhteys perustellaan.
-- Kohdassa d valinta, jossa otetaan huomioon myös kondensaattorin koko tai hinta, kun molemmat paloajat on laskettu ja jännitteen raja-arvon riski arvioitu.
+- Kohdassa c selitys ilman jännitteen muutosnopeuden lukuarvoja, kun virtojen ja jännitteen pienenemisen yhteys perustellaan. Täyttää rastit *Kirjoitin, että suurempi virta…* (c) ja *Vertasin lopun ja alun…* (c).
+- Kohdassa d valinta, jossa otetaan huomioon myös kondensaattorin koko tai hinta, kun molemmat paloajat on laskettu ja jännitteen raja-arvon riski arvioitu. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (d).
 
 ## fy6-k6
 
@@ -456,15 +456,12 @@ Vaaka-akselille merkitään $r^{-2}\ (\text{m}^{-2})$ ja pystyakselille $F\ (\te
   <line x1="90" y1="381" x2="90" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M90,44 L96,57 L84,57 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="149" y1="380" x2="149" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="126.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$200$</div></foreignObject>
   <line x1="208.5" y1="380" x2="208.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="186" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$400$</div></foreignObject>
   <line x1="267.5" y1="380" x2="267.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="245" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$600$</div></foreignObject>
   <line x1="326.5" y1="380" x2="326.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="304" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$800$</div></foreignObject>
   <line x1="386" y1="380" x2="386" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="357" y="389.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000$</div></foreignObject>
   <line x1="445" y1="380" x2="445" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="416" y="389.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1200$</div></foreignObject>
   <line x1="83" y1="335.5" x2="90" y2="335.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -547,10 +544,10 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 - Kulmakertoimesta lasketaan $q$ unohtamalla neliöjuuri.
 
 ### Hyväksytään myös
-- Kohdassa b tulon $Fr^2$ laskeminen jokaiselle mittaukselle, kun todetaan sen olevan vakio etäisyyksillä $r \ge 5\,\text{cm}$, tai logaritminen kuvaaja, jonka kulmakerroin on $-2$.
-- Kohdissa b ja e opiskelijan oma perusteltu sovitus; e-kohdan prosenttiero lasketaan oman suoran ennusteesta.
-- Kohdassa d luotettavimmiksi rajattu väli $6\text{–}10\,\text{cm}$, kun rajaus perustellaan.
-- Kohdassa c kulmakerroin pienimmän neliösumman suorasta; tulos $24\text{–}26\,\text{nC}$.
+- Kohdassa b tulon $Fr^2$ laskeminen jokaiselle mittaukselle, kun todetaan sen olevan vakio etäisyyksillä $r \ge 5\,\text{cm}$, tai logaritminen kuvaaja, jonka kulmakerroin on $-2$. Täyttää rastit *Valitsin muuttujat, joilla riippuvuus…* (b) ja *Kirjoitin johtopäätöksen, joka vastaa…* (b). Kuvaajarastit saa vain kuvaajasta.
+- Kohdissa b ja e opiskelijan oma perusteltu sovitus; e-kohdan prosenttiero lasketaan oman suoran ennusteesta. Täyttää rastit *Piirsin pisteisiin sopivan suoran…* (b) ja *Laskin eron suoran ennusteeseen…* (e).
+- Kohdassa d luotettavimmiksi rajattu väli $6\text{–}10\,\text{cm}$, kun rajaus perustellaan. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (d).
+- Kohdassa c kulmakerroin pienimmän neliösumman suorasta; tulos $24\text{–}26\,\text{nC}$. Täyttää rastit *Luin kulmakertoimen origon kautta…* (c), *Sijoitin lukuarvot yksiköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
 - Kohdassa e lisäselityksenä varauksen vuotaminen ilmaan, kun todetaan, ettei se yksin selitä, miksi poikkeama on vain lyhyillä etäisyyksillä.
 
 ## fy6-k7
@@ -582,7 +579,7 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{s} &= 16\,R_1 \\ R &= R_\text{s} + R_\text{k} \\ P_\text{h} &= RI^2 \end{aligned}$$
 **Muunnokset:** $5{,}0\,\text{kW} = 5000\,\text{W}$; $R_\text{s} = 16 \cdot 0{,}50\,\text{m}\Omega = 8{,}0\,\text{m}\Omega$, joten $R_\text{s} + R_\text{k} = 12\,\text{m}\Omega = 0{,}012\,\Omega$
 **Sijoitus:** $I = \dfrac{5000\,\text{W}}{51{,}2\,\text{V}} \approx 97{,}7\,\text{A}$ ja $P_\text{h} = 0{,}012\,\Omega \cdot (97{,}7\,\text{A})^2 \approx 114\,\text{W}$
-**Vastaus:** Akuston virta on noin $98\,\text{A}$, ja sisäenergiaksi muuttuu noin $110\,\text{W}$: noin $76\,\text{W}$ akustossa ja $38\,\text{W}$ kaapelissa. Se on noin $2\,\%$ siirrettävästä tehosta.
+**Vastaus:** Akuston virta on noin $98\,\text{A}$, ja energiaa muuttuu sisäenergiaksi noin $110\,\text{W}$:n teholla: noin $76\,\text{W}$ akustossa ja $38\,\text{W}$ kaapelissa. Se on noin $2\,\%$ siirrettävästä tehosta.
 **Järkevyys:** Resistansseissa jännite pienenee $0{,}012\,\Omega \cdot 98\,\text{A} \approx 1{,}2\,\text{V}$, joten vaihtosuuntaajalle tulee hieman nimellisjännitettä pienempi jännite ja todellinen virta on muutaman prosentin suurempi, noin $100\,\text{A}$. Virta on alle sulakkeen nimellisvirran $125\,\text{A}$.
 
 ### d)
@@ -592,11 +589,11 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Kaava:** $$\begin{aligned} E - R_\text{s} I_\text{k} &= 0 \\ I_\text{k} &= \dfrac{E}{R_\text{s}} \end{aligned}$$
 **Muunnokset:** $8{,}0\,\text{m}\Omega = 0{,}0080\,\Omega$
 **Sijoitus:** $I_\text{k} = \dfrac{51{,}2\,\text{V}}{0{,}0080\,\Omega} = 6400\,\text{A}$
-**Vastaus:** Oikosulkuvirta voi olla noin $6\,\text{kA}$, noin $50$ kertaa sulakkeen nimellisvirta.
+**Vastaus:** Oikosulkuvirta voi olla noin $6{,}4\,\text{kA}$ (myös noin $6\,\text{kA}$ käy arvioksi), noin $50$ kertaa sulakkeen nimellisvirta.
 
-Sisäenergiaksi muuttuu satoja kilowatteja, enimmäkseen kennojen sisäisessä resistanssissa.
+Energiaa muuttuu sisäenergiaksi satojen kilowattien teholla, enimmäkseen kennojen sisäisessä resistanssissa.
 
-Kiloampeerien virralla myös jakoavaimen ja liitosten pieneen resistanssiin muuttuu kilowatteja, joten jakoavain ja navat kuumenevat hetkessä hehkuviksi: syntyy valokaari, sulaa metallia roiskuu, ja palovammojen ja tulipalon vaara on suuri.
+Kiloampeerien virralla myös jakoavaimen ja liitosten pieneen resistanssiin energiaa muuttuu sisäenergiaksi kilowattien teholla, joten jakoavain ja navat kuumenevat hetkessä hehkuviksi: syntyy valokaari, sulaa metallia roiskuu, ja palovammojen ja tulipalon vaara on suuri.
 
 Siksi sulake asennetaan aivan akuston navan viereen ja akuston lähellä käytetään eristettyjä työkaluja.
 
@@ -606,7 +603,7 @@ Akuston jännite, noin $51\,\text{V}$ ja täyteen ladattuna noin $58\,\text{V}$,
 
 Sähköiskun riski riippuu muun muassa kosketusolosuhteista, kuten ihon kosteudesta, ja virtatiestä kehon läpi.
 
-Lisäksi akustoon on varastoitunut noin $10\,\text{kWh}$ energiaa, ja jo yksi oikosulkeva työkalu tai koru voi vapauttaa sen valokaarena ja lämpönä.
+Lisäksi akustoon on varastoitunut noin $10\,\text{kWh}$ energiaa, ja jo yksi oikosulkeva työkalu tai koru voi vapauttaa suuren osan siitä valokaarena ja lämpönä.
 
 Siksi akuston paljaita johtavia osia ei käsitellä ilman asianmukaisia suojauksia ja osaamista, ja akustoon liittyvissä töissä noudatetaan valmistajan ohjeita ja sähköturvallisuusmenettelyjä.
 **Järkevyys:** Arvio on yläraja, koska jakoavaimen ja liitoskohtien resistanssi pienentää virtaa. Jos mukana olisi kaapelin $4{,}0\,\text{m}\Omega$, virta olisi silti noin $4\,\text{kA}$.
@@ -645,6 +642,6 @@ Siksi tehoa siirretään suurella jännitteellä myös sähköverkossa.
 - Kohdassa d päätellään pelkästä suojajänniterajasta, että akuston paljaisiin napoihin on turvallista koskea, tai oikosulkua pidetään vaarattomana pienen jännitteen vuoksi.
 
 ### Hyväksytään myös
-- Kohdassa c virran tarkempi arvio, noin $100\,\text{A}$, kun napajännitteen pieneneminen otetaan huomioon.
-- Kohdassa e tarkempi ratkaisu yhtälöstä $P = (E - RI)\,I$: virta noin $470\,\text{A}$, kaapelin lämpöteho noin $870\,\text{W}$ ja akuston noin $110\,\text{W}$.
-- Kohdassa d oikosulkuvirta, johon on lisätty kaapelin tai jakoavaimen resistanssi, kun valinta perustellaan.
+- Kohdassa c virran tarkempi arvio, noin $100\,\text{A}$, kun napajännitteen pieneneminen otetaan huomioon. Täyttää rastit *Laskin akuston sisäisen resistanssin…* (c) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
+- Kohdassa e tarkempi ratkaisu yhtälöstä $P = (E - RI)\,I$: virta noin $470\,\text{A}$, kaapelin lämpöteho noin $870\,\text{W}$ ja akuston noin $110\,\text{W}$. Täyttää rastit *Laskin virran $12{,}8\,\text{V}$:n akustossa…* (e), *Laskin kaapelin lämpötehon, noin…* (e), *Laskin akuston sisäisen resistanssin…* (e) ja *Kirjoitin johtopäätöksen, joka vastaa…* (e).
+- Kohdassa d oikosulkuvirta, johon on lisätty kaapelin tai jakoavaimen resistanssi, kun valinta perustellaan. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).

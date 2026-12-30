@@ -7,7 +7,7 @@
 // small. The readout shows only the sensor's force F = |q E| and its direction; E itself is not displayed, so the
 // student computes E = F : q. Field lines (traced along E, their number proportional to the field between the
 // plates) or field vectors (length proportional to E) are drawn in green, the force on the ball as a red arrow
-// (0,3 px per µN; 2300 px per metre). Static picture, so no speed control. Every canvas text goes through lab(), which pushes its box to
+// (0,2 px per µN; 2300 px per metre). Static picture, so no speed control. Every canvas text goes through lab(), which pushes its box to
 // simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const L = 0.20, N = 40, SC = 2300, CX = 300, CY = 205;           // plate length (m), strips per plate, px per m, centre
@@ -200,22 +200,24 @@ new p5((p) => {
       }
     }
     // the ball on the force sensor and the force on it
-    const bx = PX(P.x / 100), by = PY(P.h / 100 - P.d / 2), r = 9 * sk;
+    // on a phone the ball stays small in canvas px, so that at h = 0,5 cm it does not touch the plate
+    const bx = PX(P.x / 100), by = PY(P.h / 100 - P.d / 2), r = sk > 1 ? 7.5 : 9, edge = Math.min(2 * sk, 2.4);
+    window.simState.ball = { r: r + edge / 2, gap: Math.min(bot - by, by - top) - 0.75 * sk };   // the plate's drawn edge
     { const c = p.drawingContext, tint = P.q > 0 ? POSL : P.q < 0 ? NEGL : [255, 255, 255], g = c.createRadialGradient(bx - r * 0.35, by - r * 0.4, r * 0.1, bx, by, r);   // a small ball: the same tint, lit from the upper left
       g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(0.65, `rgb(${tint.join(',')})`); g.addColorStop(1, `rgb(${tint.map((u) => Math.round(u * 0.86)).join(',')})`);
       c.save(); c.fillStyle = 'rgba(31,41,51,0.14)'; c.beginPath(); c.arc(bx + 1.5 * sk, by + 2.5 * sk, r + 1 * sk, 0, 2 * Math.PI); c.fill();
       c.fillStyle = g; c.beginPath(); c.arc(bx, by, r, 0, 2 * Math.PI); c.fill(); c.restore(); }
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(bx, by, 2 * r);
-    p.strokeWeight(2 * sk);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(edge); p.circle(bx, by, 2 * r);
     if (P.q !== 0) { p.line(bx - r * 0.5, by, bx + r * 0.5, by); if (P.q > 0) p.line(bx, by - r * 0.5, bx, by + r * 0.5); }
     if (F > 0.5) {
-      const len = Math.min(140, 0.3 * F), ux = Fx / F, uy = -Fy / F;
+      const len = Math.min(140, 0.2 * F), ux = Fx / F, uy = -Fy / F;
       const xa = bx + ux * r, ya = by + uy * r, xt = bx + ux * (r + len), yt = by + uy * (r + len);
       // a straight shaft and a sharp filled head on a white edge; the tip marks the length
-      const hs = 14 * sk, hd = () => p.quad(xt, yt, xt - ux * hs - uy * hs * 0.5, yt - uy * hs + ux * hs * 0.5, xt - ux * hs * 0.8, yt - uy * hs * 0.8, xt - ux * hs + uy * hs * 0.5, yt - uy * hs - ux * hs * 0.5);
+      window.simState.tip = [xt, yt];
+      const hs = Math.min(14 * sk, 0.7 * len + 3), hd = () => p.quad(xt, yt, xt - ux * hs - uy * hs * 0.5, yt - uy * hs + ux * hs * 0.5, xt - ux * hs * 0.8, yt - uy * hs * 0.8, xt - ux * hs + uy * hs * 0.5, yt - uy * hs - ux * hs * 0.5);
       p.strokeJoin(p.ROUND); p.strokeCap(p.SQUARE);
-      p.stroke(255, 255, 255, 240); p.strokeWeight(6.5 * sk); p.line(xa, ya, xt - ux * 10 * sk, yt - uy * 10 * sk); p.strokeWeight(3 * sk); p.fill(255); hd();
-      p.stroke(...FORCE); p.strokeWeight(3.5 * sk); p.line(xa, ya, xt - ux * 10 * sk, yt - uy * 10 * sk);
+      p.stroke(255, 255, 255, 240); p.strokeWeight(6.5 * sk); p.line(xa, ya, xt - ux * 0.7 * hs, yt - uy * 0.7 * hs); p.strokeWeight(3 * sk); p.fill(255); hd();
+      p.stroke(...FORCE); p.strokeWeight(3.5 * sk); p.line(xa, ya, xt - ux * 0.7 * hs, yt - uy * 0.7 * hs);
       p.noStroke(); p.fill(...FORCE); hd(); p.strokeJoin(p.MITER); p.strokeCap(p.ROUND);
       const side = P.x <= 0 ? 1 : -1, xm = (xa + xt) / 2 + side * (12 * sk + 6), ym = (ya + yt) / 2;
       lab('$\\overline{F}$', xm, ym + fs * 0.35, side > 0 ? 'l' : 'r', FORCE);

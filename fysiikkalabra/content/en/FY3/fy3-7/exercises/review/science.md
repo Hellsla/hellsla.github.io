@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3b01f951d4bbbae1
-SCOPE: delta added-exercise from f349fa81cb155b7b base 7c23a78e2fbb
+CONTENT-HASH: ae0aa8a3ca67000e
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json (fy3-7-L1-10, option $10^{5}$ feedback) — $Q = s : m$ uses the Finnish division colon in English text — write $Q = s/m$.
+- solutions.md:412 (L1-10) — the limit is √10 ≈ 3.2 here but "over 3" in the option's feedback; 6.7 passes both — name one limit.
+- exercises.json:39 and :340 (L1-05, L2-09) — "the temperature of the ice": after 220 kJ it is water — "the temperature".
 
 ## Checked
-- Only `fy3-7-L1-10` was added. It uses $Q = sm$ for ice already at $0\,{}^\circ\text{C}$, and the solution states that no warming is needed. The MAFY value $s = 333\,\text{kJ/kg}$ differs from the lesson's $334\,\text{kJ/kg}$, a small P9 difference and not a contradiction.
-- Recomputed: $Q = 333\,\text{kJ/kg} \cdot 2.0\,\text{kg} = 6.66\cdot10^{5}\,\text{J}$, which gives $10^{6}\,\text{J}$ (mantissa above $3$). The extremes for $1.5\ldots3.0\,\text{kg}$ come to $5.0\cdot10^{5}$ and $9.99\cdot10^{5}\,\text{J}$, both $10^{6}$.
-- Distractors: $666\,\text{J}$ gives $10^{3}$, $s/m = 1.7\cdot10^{5}\,\text{J}$ gives $10^{5}$ and $rm = 4.5\cdot10^{6}\,\text{J}$ gives $10^{7}$. Each feedback is right, and exactly one option is correct.
-- Reasonableness: $\Delta T = 666/(4.19\cdot2.0) = 79.5\,\text{K} \approx 80\,\text{K}$. This is correct.
-- answers.py: the asserts match the solution.
-- The hash was the same at the start and the end.
+- Full review: exercises.json, solutions.md, answers.py and the figures.
+- All 21 numeric answers recomputed with my own formulas from the task texts; all inside tolerance.
+- L1-06, L1-07 and L1-10: exactly one correct option, feedback right; the wrong values 666 J, 1.7·10⁵ J and 4.5·10⁶ J give the orders shown.
+- L2-08 order: 83.8, 167, 201 and 226 kJ.
+- Melting curve seen in the capture: corners at 20 and 220 kJ on grid crossings; 333 kJ/kg and 2083 J/(kg·K).
+- L1-10: the note on 333 against 334 kJ/kg is right, both give 10⁶ J.
+- L3-01 and L3-05 state no heat losses; the ice is checked to melt completely.
+- Every solution has the same numbers as the Finnish one. Hash the same at the start and the end.

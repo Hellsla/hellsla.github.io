@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 45a65391862e273b
+CONTENT-HASH: 728f41812d2b0b24
 
 ## Blocking
 
 ## Polish
-- [Minor] none.
+
 
 ## Checked
-- fy3-9-open-exercises-L2-1280-1 (task 11-10, (1 bar = 100 kPa)) (opened at readable size, 1280 px, solutions open). The merged equation is one formula with "=" set in the maths font and spaced correctly, on one line, nothing clipped.
-- Delta is only "$a$ = $b$" merged into "$a = b$"; words and numbers unchanged.
+- Delta at 390 px: L1-04, L1-07, L2-07, L2-09, L3-01, L3-05; at 1280 px: L2-09, L3-05.
+- Captures current for this hash (stamp); own element captures from preview/fi-easy with solutions open.
+- Changed text, maths and surrounding layout: no clipping or overflow seen. Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

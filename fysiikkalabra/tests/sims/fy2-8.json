@@ -110,5 +110,19 @@
   "expected": 1,
   "tol": 0,
   "note": "readout names the CO2 level and the settling value"
+ },
+ {
+  "setup": "const s=document.querySelector('#sim-root select'); s.value='0'; s.dispatchEvent(new Event('change',{bubbles:true}));",
+  "expr": "window.simState.T < 14 ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "with no greenhouse gases the temperature has started to fall"
+ },
+ {
+  "setup": "const s=document.querySelector('#sim-root select'); s.value='420'; s.dispatchEvent(new Event('change',{bubbles:true})); const b=document.querySelector('.exp-start'); b.disabled=false; b.click();",
+  "expr": "window.simState.T",
+  "expected": 15.07,
+  "tol": 0.02,
+  "note": "an experiment's Alkutila starts the temperature from +15 °C again (it was still falling)"
  }
 ]

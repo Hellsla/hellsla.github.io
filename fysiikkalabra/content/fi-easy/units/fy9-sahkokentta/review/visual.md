@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: 137acf5ff5ff7a9c
+
+Delta review (24.12.2026, d92d32ba7 against origin/main): Sovella s1, s3, s4, s5, s6, s8 wording, model answers and rubrics, one figure's alt text, one tolerance and answer key; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] Sovella solution s1, "Sijoitus" — mixed precision (7,19 / 43,14 · 10^-6 N) before rounding to 36 µN — keep one number of figures in intermediate rows.
-- [Minor] fy9-sahkokentta-s1-fbd — body drawn as a square while the situation sketch shows a sphere — draw a small circle.
-- [Minor] "Mikä vaihe oli sinusta vaikein?" chips — "Kuvaaja" offered for tasks with no graph — for science/pedagogy: template matter, not this unit.
+- [Minor] sovella/solutions.md s4 b, s4 c, s8 d, KYSYTTY lines — the appended clause makes a chain “…, ja …, ja …” — keep one “ja”, e.g. s4 c “…, miten alueelta poistutaan, miksi lehmä on suuremmassa vaarassa kuin ihminen ja mihin vahingosta ilmoitetaan” (teacher-approved wording, their call).
 
 ## Checked
-- Round 2 full review, brief: contact sheets 1–4 opened (#1–#48): opening, key concepts at 390 px (the changed "potentiaali" phrase fits, no clipping), Pohdinta, Ennusta, Tutki graph, Teoria, figures (kartta, kipina, levyt, etuvastus), Esimerkit, Sovella solutions, Tehtävät, Testaa ja arvioi, teacher page.
-- No overflow, clipped formulas or layout regressions seen; layout unchanged since round 1.
+- Source diff (sahkokentta.diff), alt text included.
+- sahkokentta fi-easy-360: s3 pieces 5–8, s4 pieces 5–8, s5 pieces 5–8, s6 pieces 9–12.
+- 1280 px, s1 and s8 fi-easy captures not opened; judged from the diff.
+- Changed lines wrap cleanly; the s3 graphs are unchanged and legible.
+- Round 2: the three KYSYTTY lines (s4 b, s4 c, s8 d), kysytty.diff and new fi-easy-360 captures (s4 pieces 1–8, s8 pieces 5–8): they now name every part asked and wrap cleanly. The earlier Polish on these omissions is resolved.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

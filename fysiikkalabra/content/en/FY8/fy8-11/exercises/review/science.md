@@ -1,22 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 364279c08bcfaf40
-SCOPE: delta md-paragraphs,numbers,reflow,typography from ec86a73cd1b31a70 base 64d4935
+CONTENT-HASH: 98b0358a05629da4
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-11/exercises/solutions.md (L2-02, L2-03 Formula): as in fy8-10, the aligned rows are wrapped by hand with `\quad`. This is a layout point only.
+- exercises/solutions.md:143 (L2-01) — "three significant figures, as in the time 365 d" (carried over, not in this diff): a time span the task sets is exact, so it is not the limiting datum — say that three figures are enough. The value 1.51 kg is right.
 
 ## Checked
-- I compared the removed text with the added text outside the Formula lines, ignoring whitespace. They are identical: the rest of the diff is paragraph breaks only. No number, answer or tolerance changed.
-- In every rewritten step Q = Δm c² comes first, then Δm = m_initial − m_final with both sides listed, and only then the combined form:
-  - L1-01, Li-6 + n → He-4 + T: (m_Li + m_n − m_He − m_T)c².
-  - L1-04, D + D → He-3 + n: (2m_D − m_He − m_n)c².
-  - L2-03: x = 2 neutrons, then (m_n + m_U − m_Xe − m_Sr − 2m_n)c².
-  - L1-02: Δm is given, which is stated.
-  - Each combined form is correct.
-- L2-02: E/m = Q/(m_D + m_T) per reaction is right.
-- L3-01: E = Pt = NQ and m = N·m_U give m = Pt·m_U/Q. This is right.
-- L3-02: Q = (4m_H − m_He)c² from atomic masses, with N/t = P/Q, gives the total energy including positron annihilation. This is acceptable at FY8 level and unchanged from before.
-- I recomputed the touched answers in one script with my own formulas: L1-01 4.7834 MeV, L1-02 178.38 MeV, L1-04 3.2690 MeV, L2-01 1.5087 kg, L2-02 3.374e14 J/kg, L3-01 4.525 kg, L3-02 8.942e37 1/s. All agree with answers.py and lie inside their tolerance. All 19 answers in the set are still inside their tolerance against answers.py.
-- The hash was 364279c08bcfaf40 at the start and at the end.
+- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
+- Moderator: slowing neutrons, removing them (control rods) and carrying away heat (coolant) are kept apart, and the text now rightly says that in a light-water reactor the same water is also the coolant, as the lesson does.
+- figures.json: the new description of the binding energy graph gives the right values (deuterium 1.1, helium-4 7.1, carbon-12 7.7, iron-56 8.8, krypton-92 8.5, barium-141 8.3, uranium-235 7.6 MeV).
+- answers.py run: every numeric answer within its tolerance, and the same key as in the Finnish set.

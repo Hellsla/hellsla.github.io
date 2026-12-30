@@ -1,0 +1,160 @@
+{
+  "title": "The atomic nucleus and radioactive decay",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · Chapter 8", "fig": "kalvo/title",
+     "keys": ["The **nucleons** of a nucleus: $Z$, $N$ and $A$", "**Alpha, beta and gamma decay**", "Mass number and charge number are **conserved**"],
+     "notes": "Ask: do you have a smoke detector at home, and what do you think is inside it?"},
+
+    {"type": "tilanne", "id": "savuilmaisin", "title": "What happens inside a smoke detector?", "cols": "c46",
+     "left": [
+       {"p": "Many smoke detectors contain a small sample of **americium-241**.", "f": false},
+       {"p": "Tens of thousands of **alpha particles** leave it every second and ionise the air between two metal plates."},
+       {"p": "The sample works like this for decades."},
+       {"p": "What happens to an americium nucleus when a particle leaves?"}
+     ],
+     "right": [{"fig": "kalvo/chamber", "f": false}],
+     "notes": "Collect guesses on the board. They are returned to on the last slide."},
+
+    {"type": "muistiinpano", "id": "ydin", "title": "The nucleus is made of nucleons", "cols": "c46",
+     "left": [
+       {"p": "Protons and neutrons are **nucleons**.", "f": false},
+       {"p": "**Atomic number** $Z$: the number of protons. It determines the element."},
+       {"p": "**Mass number** $A$: the number of nucleons. Neutron number:"},
+       {"math": "N = A - Z, \\qquad {}^{A}_{Z}\\text{X}", "main": true},
+       {"p": "**Isotopes:** the same element, different numbers of neutrons."}
+     ],
+     "right": [{"fig": "kalvo/isotopes", "f": false}],
+     "notes": "The diameter of a nucleus is of the order of $10^{-15}$–$10^{-14}\\,\\text{m}$, that of an atom about $10^{-10}\\,\\text{m}$."},
+
+    {"type": "ennusta", "id": "ennuste1", "title": "An alpha particle leaves a uranium nucleus. What is left?", "cols": "c46",
+     "left": [
+       {"p": "An alpha particle is a helium nucleus: $2$ protons and $2$ neutrons.", "f": false},
+       {"p": "**A** $Z = 92$, $A = 234$", "f": false},
+       {"p": "**B** $Z = 90$, $A = 234$", "f": false},
+       {"p": "**C** $Z = 90$, $A = 236$", "f": false},
+       {"p": "**D** $Z = 88$, $A = 234$", "f": false},
+       {"p": "**B:** a thorium nucleus ${}^{234}_{\\phantom{1}90}\\text{Th}$ is left, that is **another element**.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/u238", "f": false}],
+     "notes": "Everyone chooses and gives a reason before the reveal."},
+
+    {"type": "ennusta", "id": "ennuste2", "title": "An electron leaves a thorium nucleus. How do $Z$ and $A$ change?", "cols": "c46",
+     "left": [
+       {"p": "In beta minus decay an electron and an antineutrino leave.", "f": false},
+       {"p": "**A** $Z$ increases by one, $A$ stays the same.", "f": false},
+       {"p": "**B** $Z$ decreases by one, $A$ stays the same.", "f": false},
+       {"p": "**C** $Z$ and $A$ stay the same.", "f": false},
+       {"p": "**D** $A$ decreases by one.", "f": false},
+       {"p": "**A:** a neutron changes into a proton. ${}^{234}_{\\phantom{1}91}\\text{Pa}$ is formed.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/th234", "f": false}],
+     "notes": "Everyone chooses and gives a reason. The predictions are tested next with the simulation."},
+
+    {"type": "kokeile", "id": "sarja", "title": "The decay series of uranium-238: where does the nucleus move?", "poster": "fy8-8/shifts",
+     "notes": "Start from step $k = 0$ and press Decay one step at a time. Ask every time: how did $Z$, $N$ and $A$ change? The series ends at stable lead-206 ($8$ alpha and $6$ beta decays)."},
+
+    {"type": "tilanne", "id": "vyo", "title": "Why do some nuclei decay?", "cols": "c46",
+     "left": [
+       {"p": "Protons repel each other electrically. The **strong interaction** holds the nucleus together, but only over a very short distance.", "f": false},
+       {"p": "Neutrons add attraction without adding repulsion, so stable heavy nuclei have more neutrons than protons."},
+       {"p": "A nucleus outside the band of stable nuclei is **radioactive**: over time it decays by itself."},
+       {"p": "The moment when a single nucleus decays cannot be predicted."}
+     ],
+     "right": [{"fig": "kalvo/chart", "f": false}],
+     "notes": "Show on the chart on which side of the band each beta decay takes place."},
+
+    {"type": "muistiinpano", "id": "yhtalot", "title": "Decay equations",
+     "left": [
+       {"p": "**Mass number and charge number are conserved.**", "f": false},
+       {"p": "Alpha:"},
+       {"math": "{}^{A}_{Z}\\text{X} \\to {}^{A-4}_{Z-2}\\text{Y} + {}^{4}_{2}\\text{He}", "f": "a"},
+       {"p": "Beta minus and beta plus:", "f": "b"},
+       {"math": "{}^{A}_{Z}\\text{X} \\to {}^{A}_{Z+1}\\text{Y} + {}^{0}_{-1}\\text{e} + \\bar{\\nu}", "f": "b"},
+       {"math": "{}^{A}_{Z}\\text{X} \\to {}^{A}_{Z-1}\\text{Y} + {}^{0}_{+1}\\text{e} + \\nu", "f": "b"},
+       {"p": "Gamma:", "f": "g"},
+       {"math": "{}^{A}_{Z}\\text{X}^{\\ast} \\to {}^{A}_{Z}\\text{X} + \\gamma", "f": "g"}
+     ],
+     "right": [{"fig": "kalvo/decays", "f": false}],
+     "notes": "Also mention electron capture: the nucleus captures an electron and emits a neutrino, so $Z$ decreases by one. The asterisk marks an excited state."},
+
+    {"type": "tilanne", "id": "sumukammio", "title": "Particle tracks in a cloud chamber",
+     "left": [
+       {"img": "pics/fy8/cloud-chamber-alpha.webp", "alt": "Short, thick, straight tracks in different directions in a cloud chamber.", "f": false},
+       {"p": "**Alpha** ionises air strongly: the track is short, thick and straight."}
+     ],
+     "right": [
+       {"img": "pics/fy8/cloud-chamber-beta.webp", "alt": "Thin, winding tracks starting at a radiation source in a cloud chamber.", "f": false},
+       {"p": "**Beta:** the light electron ionises less: the track is thin, long and winding."}
+     ],
+     "notes": "Ask first: which picture has alpha particles? Give a reason. In a branching pattern each branch is a straight track of its own, and both pictures also show other particles."},
+
+    {"type": "pohdi", "id": "elektroni", "title": "There are no electrons in the nucleus. Where does the electron come from?", "cols": "c46",
+     "left": [
+       {"p": "Also give a reason why $Z$ increases.", "f": false},
+       {"p": "A **neutron** of the nucleus **changes into a proton** (weak interaction).", "f": "v"},
+       {"p": "The electron and the antineutrino are **created** in this change.", "f": "v"},
+       {"p": "There is now one more proton, so $Z$ increases by one.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/birth", "f": false}]},
+
+    {"type": "pohdi", "id": "spektri", "title": "The gamma spectrum of cobalt-60: what do the two peaks tell?", "cols": "c46",
+     "left": [
+       {"p": "After the beta decay the nickel-60 nucleus returns from an excited state to the ground state by emitting these two photons one after the other.", "f": false},
+       {"p": "Why are the peaks separate? (The figure is schematic.)", "f": false},
+       {"p": "Separate peaks: the energy of a nucleus is **quantised**.", "f": "v"}
+     ],
+     "right": [{"fig": "fy8-8/spectrum", "f": false}],
+     "notes": "The figure is schematic: the energies are measured values, the shape and height of the peaks are drawn. The continuous background comes from photons that give only part of their energy to the detector."},
+
+    {"type": "muistiinpano", "id": "tasot", "title": "Energy levels of the nucleus and the gamma photon", "cols": "c46",
+     "left": [
+       {"p": "The energy of a nucleus is quantised, so the gamma spectrum is a **line spectrum**.", "f": false},
+       {"p": "The difference between the upper (u) and the lower (l) level:"},
+       {"math": "E_\\gamma = E_\\text{u} - E_\\text{l}", "main": true},
+       {"math": "\\lambda = \\frac{hc}{E_\\gamma}", "main": true},
+       {"p": "The differences between levels are typically tens of kiloelectronvolts or more, in an atom electronvolts."}
+     ],
+     "right": [{"fig": "fy8-8/levels", "f": false}],
+     "notes": "The sum of the photon energies $2505.7\\,\\text{keV}$ falls about $0.1\\,\\text{keV}$ short of the level: mostly rounding, the recoil is only about $0.03\\,\\text{keV}$."},
+
+    {"type": "pohdi", "id": "gamma", "title": "An excited technetium nucleus emits a gamma photon. Does the element change?", "cols": "c46",
+     "left": [
+       {"p": "Give reasons using the protons and neutrons of the nucleus.", "f": false},
+       {"p": "**It does not change.** The mass number and charge of a photon are zero.", "f": "v"},
+       {"p": "The nucleus stays technetium. Only its energy decreases.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/technetium", "f": false}],
+     "notes": "Technetium-99m is used in isotope examinations in hospitals. The mark m: the nucleus is in a long-lived (metastable) excited state."},
+
+    {"type": "esimerkki", "id": "esim", "title": "The decay of caesium-137", "box": "Example", "cols": "c64",
+     "left": [
+       {"p": "Caesium-137 ${}^{137}_{\\phantom{1}55}\\text{Cs}$ decays by beta minus decay. The daughter nucleus is usually formed in an excited state and emits a gamma photon with an energy of $661.7\\,\\text{keV}$.", "f": false},
+       {"p": "**a)** What is the daughter nucleus?", "f": false},
+       {"p": "**b)** What is the wavelength of the gamma photon?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/cesium", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: caesium-137", "box": "Solution", "cols": "c64",
+     "left": [
+       {"h": "a) Mass number and charge number are conserved"},
+       {"math": "A' = 137, \\quad Z' = 55 + 1 = 56"},
+       {"math": "{}^{137}_{\\phantom{1}55}\\text{Cs} \\to {}^{137}_{\\phantom{1}56}\\text{Ba}^{\\ast} + {}^{\\phantom{-}0}_{-1}\\text{e} + \\bar{\\nu}"},
+       {"h": "b) Wavelength from the photon energy"},
+       {"math": "E_\\gamma = \\frac{hc}{\\lambda} \\;\\Rightarrow\\; \\lambda = \\frac{hc}{E_\\gamma}", "main": true},
+       {"math": "E_\\gamma = 661.7 \\cdot 1000 \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = {n:ex-E-J-e13:5} \\cdot 10^{-13}\\,\\text{J}"},
+       {"math": "\\lambda = \\frac{6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2.998 \\cdot 10^{8}\\,\\text{m/s}}{{n:ex-E-J-e13:5} \\cdot 10^{-13}\\,\\text{J}} = {n:ex-lambda-pm:4}\\,\\text{pm}"},
+       {"answer": "**a)** ${}^{137}_{\\phantom{1}56}\\text{Ba}$ (barium), **b)** $\\lambda \\approx {n:ex-lambda-pm:4}\\,\\text{pm}$"}
+     ],
+     "right": [{"fig": "kalvo/cesium", "f": false}],
+     "notes": "Reasonableness: the $500\\,\\text{nm}$ of visible light is about $270\\,000$ times longer, so the photon energy is hundreds of thousands of times greater."},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "What happens to an americium nucleus in a smoke detector?", "cols": "c46",
+     "left": [
+       {"p": "And why can gamma radiation also come from the nucleus?", "f": false},
+       {"p": "In alpha decay $Z$ decreases by two and $A$ by four: **another element** is formed.", "f": "v"},
+       {"p": "The daughter nucleus can be left in an **excited state**. When it moves to a lower level, it emits a gamma photon.", "f": "g"}
+     ],
+     "right": [{"fig": "kalvo/americium", "f": false}],
+     "notes": "Return to the guesses from the beginning. Working out the daughter nucleus and the equation is left as homework."}
+  ]
+}

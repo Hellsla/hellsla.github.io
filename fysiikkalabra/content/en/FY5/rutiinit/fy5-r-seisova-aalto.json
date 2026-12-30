@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "nimi": "Standing wave on a string",
+ "variantit": {
+  "kupua2": {
+   "tilanne": {
+    "*": "A string fixed at both ends is ${{L}}\\,\\text{m}$ long. Waves travel on it at ${{v}}\\,\\text{m/s}$, and it vibrates as in the picture."
+   },
+   "kysymys": "What is the frequency of the vibration?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $L={{L}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Asked: the frequency $f$",
+    "**Principle.** The picture shows two antinodes (loops), and each loop is half a wavelength. The ends are nodes.",
+    "**Formula.** $L=2\\cdot\\dfrac{\\lambda}{2}$, $f=\\dfrac{v}{\\lambda}$, $f=\\dfrac{v}{L}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{L}}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The frequency is twice the fundamental frequency $v/(2L)$"
+   ],
+   "kuva_alt": "A standing wave on a string of length L with two loops."
+  },
+  "kupua3": {
+   "tilanne": {
+    "*": "A string fixed at both ends is ${{L}}\\,\\text{m}$ long. Waves travel on it at ${{v}}\\,\\text{m/s}$, and it vibrates as in the picture."
+   },
+   "kysymys": "What is the frequency of the vibration?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $L={{L}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Asked: the frequency $f$",
+    "**Principle.** The picture shows three antinodes (loops), and each loop is half a wavelength. The ends are nodes.",
+    "**Formula.** $L=3\\cdot\\dfrac{\\lambda}{2}$, $f=\\dfrac{v}{\\lambda}$, $f=\\dfrac{3v}{2L}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $f=\\dfrac{3\\cdot{{v}}\\,\\text{m/s} }{2\\cdot{{L}}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The frequency is three times the fundamental frequency $v/(2L)$"
+   ],
+   "kuva_alt": "A standing wave on a string of length L with three loops."
+  },
+  "kupua4": {
+   "tilanne": {
+    "*": "A string fixed at both ends is ${{L}}\\,\\text{m}$ long. Waves travel on it at ${{v}}\\,\\text{m/s}$, and it vibrates as in the picture."
+   },
+   "kysymys": "What is the frequency of the vibration?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $L={{L}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Asked: the frequency $f$",
+    "**Principle.** The picture shows four antinodes (loops), and each loop is half a wavelength. The ends are nodes.",
+    "**Formula.** $L=4\\cdot\\dfrac{\\lambda}{2}$, $f=\\dfrac{v}{\\lambda}$, $f=\\dfrac{2v}{L}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $f=\\dfrac{2\\cdot{{v}}\\,\\text{m/s} }{ {{L}}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The frequency is four times the fundamental frequency $v/(2L)$"
+   ],
+   "kuva_alt": "A standing wave on a string of length L with four loops."
+  }
+ },
+ "virheet": {
+  "perustaajuus": "That is the fundamental frequency. Count the half wavelengths in the picture.",
+  "lambda": "One loop is half a wavelength, not a whole one."
+ }
+}

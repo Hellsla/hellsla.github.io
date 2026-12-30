@@ -328,7 +328,7 @@
      "feedback": "Koko intensiteetti pääsee läpi vain, kun $\\theta = 0^\\circ$ tai $180^\\circ$."
     },
     {
-     "text": "$0{,}5$, koska kulma on puolet suorasta kulmasta.",
+     "text": "$0{,}5$, koska kulma on puolet oikokulmasta $180^\\circ$.",
      "feedback": "Kuvaajan mukaan osuus $0{,}5$ saavutetaan noin kulmalla $45^\\circ$. Kulmalla $90^\\circ$ osuus on pienempi."
     },
     {
@@ -636,7 +636,7 @@
    "kysymys": "Kuvassa on hehkuvan kappaleen säteilyn spektri. Lue kuvasta aallonpituus, jolla säteily on voimakkainta. Laske sitten kappaleen pintalämpötila Wienin siirtymälain avulla. Käytä vakiota $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
    "answer": 2415.0,
    "unit": "K",
-   "tolerance": 0.03,
+   "tolerance": 0.05,
    "mistakes": [
     {
      "value": 2141.85,
@@ -842,7 +842,7 @@
     "fy7-8"
    ],
    "nimi": "Siirtojohdon häviöteho",
-   "kysymys": "Voimalinjaa pitkin siirretään teho $5{,}0\\,\\text{MW}$ jännitteellä $110\\,\\text{kV}$. Johdon resistanssi on $8{,}0\\,\\Omega$. Laske häviöteho kilowatteina. Se on teho, joka muuttuu johdossa lämmöksi.",
+   "kysymys": "Voimalinjaa pitkin siirretään teho $5{,}0\\,\\text{MW}$ jännitteellä $110\\,\\text{kV}$. Johdon resistanssi on $8{,}0\\,\\Omega$. Laske häviöteho kilowatteina. Se on teho, joka muuttuu johdossa sisäenergiaksi.",
    "answer": 16.5289,
    "unit": "kW",
    "tolerance": 0.03,

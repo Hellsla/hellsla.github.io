@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Tukivoima nyppylällä ja notkossa",
+ "variantit": {
+  "notko": {
+   "tilanne": {
+    "*": "Auton massa on ${{m}}\\,\\text{t}$. Se ajaa nopeudella ${{v}}\\,\\text{m/s}$ notkon pohjan kautta. Tien kaarevuussäde siinä kohdassa on ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka suuri on tien autoon kohdistama tukivoima?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{t}$, $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Kysytty: tukivoima $N$",
+    "**Periaate.** Notkossa ympyräradan keskipiste on auton yläpuolella, joten kiihtyvyys osoittaa ylös ja $N-mg=m\\dfrac{v^2}{r}$",
+    "**Kaava.** $N=m\\left(g+\\dfrac{v^2}{r}\\right)$",
+    "**Muunnokset.** $1\\,\\text{t}=1000\\,\\text{kg}$, joten voima saadaan suoraan kilonewtoneina.",
+    "**Sijoitus.** $\\begin{aligned}&N={{m}}\\cdot10^3\\,\\text{kg}\\cdot\\bigg(9{,}81\\,\\text{m/s}^2\\\\&\\qquad+\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\,\\text{m} }\\bigg)\\end{aligned}$",
+    "**Vastaus.** $N={{a}}\\,\\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Notkossa tukivoima on suurempi kuin paino $mg$"
+   ],
+   "kuva_alt": "Auto notkon pohjalla."
+  },
+  "huippu": {
+   "tilanne": {
+    "*": "Auton massa on ${{m}}\\,\\text{t}$. Se ajaa nopeudella ${{v}}\\,\\text{m/s}$ nyppylän huipun kautta. Tien kaarevuussäde siinä kohdassa on ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka suuri on tien autoon kohdistama tukivoima?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{t}$, $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Kysytty: tukivoima $N$",
+    "**Periaate.** Huipulla ympyräradan keskipiste on auton alapuolella, joten kiihtyvyys osoittaa alas ja $mg-N=m\\dfrac{v^2}{r}$",
+    "**Kaava.** $N=m\\left(g-\\dfrac{v^2}{r}\\right)$",
+    "**Muunnokset.** $1\\,\\text{t}=1000\\,\\text{kg}$, joten voima saadaan suoraan kilonewtoneina.",
+    "**Sijoitus.** $\\begin{aligned}&N={{m}}\\cdot10^3\\,\\text{kg}\\cdot\\bigg(9{,}81\\,\\text{m/s}^2\\\\&\\qquad-\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\,\\text{m} }\\bigg)\\end{aligned}$",
+    "**Vastaus.** $N={{a}}\\,\\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Huipulla tukivoima on pienempi kuin paino $mg$"
+   ],
+   "kuva_alt": "Auto nyppylän huipulla."
+  }
+ },
+ "virheet": {
+  "etumerkki": "Tarkista kiihtyvyyden suunta: se osoittaa ympyräradan keskipisteeseen. Notkossa ylös, huipulla alas.",
+  "vain-paino": "Tukivoima ei ole painon suuruinen, kun auto on kaarevalla tiellä. Ota kiihtyvyys mukaan."
+ }
+}

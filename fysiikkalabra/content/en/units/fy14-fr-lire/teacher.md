@@ -8,7 +8,7 @@ against the CEA's announcement (via EUROfusion and AFP), iter.org and the ITER p
 
 ## Before the lesson
 
-- **Check the changing facts** in the main text: is WEST's 1,337-second plasma (12 February 2025) still described
+- **Check the changing facts** in the main text: is WEST's 1,337-second plasma (12 February 2025; surpassed by 2,322 seconds on 10 December 2026) still described
   correctly? Is the ITER schedule (research operation from 2034) still current on iter.org? If a newer record or
   milestone exists, keep the text as it is (it is dated) and mention the news as a discussion point: *"What has
   changed since the text was written?"*

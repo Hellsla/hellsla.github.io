@@ -562,7 +562,7 @@ E &\approx 6\,\text{J/kg} \cdot 70\,\text{kg} \\
 &\approx 4\cdot10^{2}\,\text{J}
 \end{aligned}$$
 
-Siis noin $10^{3}\,\text{J}$.
+Kerroin 4 on yli rajan $\sqrt{10} \approx 3{,}2$, joten suuruusluokka on noin $10^{3}\,\text{J}$.
 
 **Tarkempi lasku.** $$\begin{aligned}
 E &= Dm \\
@@ -571,7 +571,7 @@ E &= Dm \\
 &= 4{,}2\cdot10^{2}\,\text{J}
 \end{aligned}$$
 
-Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\,\text{J}$.
+Kerroin 4,2 on yli noin $3$, joten suuruusluokka on $10^{3}\,\text{J}$. Raja on $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
 
 **Vastaus:** $10^{3}\,\text{J}$. Perustelu: $E = Dm$ ja $1\,\text{Gy} = 1\,\text{J/kg}$.
 

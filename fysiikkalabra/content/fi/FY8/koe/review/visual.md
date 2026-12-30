@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 516da8de4528adf2
+CONTENT-HASH: c18a9c5524a09a67
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] koe fy8-k3 'Hyväksytään myös': ranges written as 0{,}21\\text{–}0{,}23\\,\\text{min}^{-1} and N = 26–35 render consistently with the other ranges; no fix needed (optional: none).
+- [Minor] solutions.md 1 f — "samaan suuntaan ja samalla tavalla polarisoitunut" lacks a verb for the direction — "etenee samaan suuntaan ja on samalla tavalla polarisoitunut" (adjust the sentence).
+- [Minor] LED threshold graph at 360 px — tick, point and extrapolation labels are very small (also task 2 c's two-panel graph) — larger figure text at the next figure revision.
+- [Minor] solutions.md 1 b — "Kynnystaajuus $5{,}6 \cdot 10^{14}$" lacks the unit — add $\text{Hz}$.
+- [Minor] task 7 intro — "ja siitä kuljetetaan sairaalaan" — "ja se kuljetetaan sieltä sairaalaan".
+- [Minor] task 2 d — "leikkaa pystyakselin alapuolelta", "ääriviivat" — "leikkaa pystyakselin origon alapuolella", "äärisuorat".
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-k3 c solution (Annettu to Järkevyys), 'Hyväksytään myös' tolerance bullet and the exponent chain: aligned, readable, order principle-formula-substitution-answer kept.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
-- Delta (B 524) from 588cfd25965186aa; earlier checks stand. Changes are short inline text and formula edits (e^{μd} row, 31,4 mm, 32 mm, k5 b sentence); no layout, figure or table effect.
+- Delta: changed intro, solutions 1a, 1f, LED threshold, half-life, orbital and lead-shield texts, gamma-source task text, the task 4 rubric row, and the graph label colour (figures.py).
+- Own captures of the built fi page (details open) at 360 and 1280 px: those paragraphs and rows, and the LED threshold graph with its darker extrapolation label. Viewed as contact montages.
+- Wrapping is clean, nothing clipped; page width equals viewport, no KaTeX or page errors. The darker label reads well.
+- Unchanged parts and the carried Polish items rest on the previous reviews; not re-inspected visually.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

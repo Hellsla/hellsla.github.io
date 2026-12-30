@@ -41,5 +41,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "fy6-2": "Virtamittari kytketään sarjaan, jännitemittari rinnan komponentin kanssa.",
+    "card:fy6-sahkovirta": "Ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan. Elektronit kulkevat toisin päin.",
+    "card:fy1-suoraan-verrannollisuus": "Suoraan verrannollisten suureiden kuvaaja on suora, joka kulkee origon kautta.",
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin on pystymuutos jaettuna vaakamuutoksella.",
+    "card:fy1-kerrannaisyksikko": "Kun muunnat pinta-alan yksikköä, korota myös etuliitteen kerroin toiseen."
+  }
 }

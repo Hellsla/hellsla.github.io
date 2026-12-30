@@ -16,6 +16,8 @@ fy4-2	551	a_\text{k} = \frac{\Delta v}{\Delta t}	a_\text{k} = \frac{\Delta v}{\D
 fy4-2	555	v = v_0 + a\,t	v = v_0 + a\,t	nopeus tasaisesti kiihtyvässä suoraviivaisessa liikkeessä	velocity in uniformly accelerated linear motion	MAFY	Mekaniikan kaavoja	
 fy4-2	589	x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2	x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2	paikka tasaisesti kiihtyvässä suoraviivaisessa liikkeessä	position in uniformly accelerated linear motion	MAFY	Mekaniikan kaavoja	
 fy4-2	596	a = 2A	a = 2A					
+fy4-2	617	t = \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a}	t = \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a}					
+fy4-2	617	= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}	= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}					
 fy4-2	617	t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}	t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}					
 fy4-2	628	v_0^2 + 2a\,\Delta x	v_0^2 + 2a\,\Delta x					
 fy4-2	628	= (4{,}0\,\text{m/s})^2	= (4.0\,\text{m/s})^2					
@@ -43,7 +45,7 @@ fy4-4	590	a = \frac{T - mg}{m}	a = \frac{T - mg}{m}
 fy4-4	590	mg = 480\,\text{kg}\cdot 9{,}81\,\text{m/s}^2	mg = 480\,\text{kg}\cdot 9.81\,\text{m/s}^2					
 fy4-4	590	= 4708{,}8\,\text{N}	= 4708.8\,\text{N}					
 fy4-4	590	a = \frac{5200\,\text{N} - 4708{,}8\,\text{N}}{480\,\text{kg}}	a = \frac{5200\,\text{N} - 4708.8\,\text{N}}{480\,\text{kg}}					
-fy4-4	590	\approx 1{,}02\,\text{m/s}^2	\approx 1.02\,\text{m/s}^2					
+fy4-4	590	\approx 1{,}0\,\text{m/s}^2	\approx 1.0\,\text{m/s}^2					
 fy4-5	320	\Sigma\overline{F} = m\overline{a}	\Sigma\overline{F} = m\overline{a}	Newtonin 2. laki (dynamiikan peruslaki)	Newton's second law (fundamental law of dynamics)	MAFY	Mekaniikan kaavoja	
 fy4-5	324	\Sigma F_x = m a_x	\Sigma F_x = m a_x					
 fy4-5	324	\Sigma F_y = m a_y	\Sigma F_y = m a_y					
@@ -142,7 +144,7 @@ fy4-11	296	s_\text{r} = v_0\,t_\text{r}	s_\text{r} = v_0\,t_\text{r}
 fy4-11	327	t_\text{j} = \frac{v_0}{a}	t_\text{b} = \frac{v_0}{a}					
 fy4-11	331	s_\text{j} = \frac{v_0^2}{2a}	s_\text{b} = \frac{v_0^2}{2a}					
 fy4-11	335	s_\text{p} = v_0\,t_\text{r} + \frac{v_0^2}{2a}	s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}					
-fy4-11	342	a = \mu g	a = \mu g					
+fy4-11	342	a_\text{max} = \mu_0 g	a_\text{max} = \mu_0 g					
 fy4-11	349	F_\text{ka} = \frac{m\,\Delta v}{\Delta t}	F_\text{avg} = \frac{m\,\Delta v}{\Delta t}					
 fy4-11	422	s_\text{p} = s_\text{r} + s_\text{j}	s_\text{stop} = s_\text{r} + s_\text{b}					
 fy4-11	422	s_\text{p} = v_0\,t_\text{r} + \frac{v_0^2}{2a}	s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}					
@@ -188,10 +190,10 @@ fy4-13	388	\phantom{a} = \frac{0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{1{,
 fy4-13	388	\phantom{a} \approx 2{,}80\,\text{m/s}^2	\phantom{a} \approx 2.80\,\text{m/s}^2					
 fy4-13	388	T = m_1 a = 1{,}5\,\text{kg} \cdot 2{,}803\,\text{m/s}^2	T = m_1 a = 1.5\,\text{kg} \cdot 2.803\,\text{m/s}^2					
 fy4-13	388	\phantom{T} \approx 4{,}20\,\text{N}	\phantom{T} \approx 4.20\,\text{N}					
-fy4-14	228	\overline{G} + \overline{F}_\text{v} = m\overline{a}	\overline{G} + \overline{F}_\text{v} = m\overline{a}					
-fy4-14	441	mg - F_\text{v} = ma	mg - F_\text{v} = ma					
-fy4-14	441	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{v}}{m}					
-fy4-14	455	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{v}}{m}					
+fy4-14	228	\overline{G} + \overline{F}_\text{v} = m\overline{a}	\overline{G} + \overline{F}_\text{d} = m\overline{a}					
+fy4-14	441	mg - F_\text{v} = ma	mg - F_\text{d} = ma					
+fy4-14	441	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{d}}{m}					
+fy4-14	455	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{d}}{m}					
 fy4-14	455	mg = 85{,}0\,\text{kg}\cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}	mg = 85.0\,\text{kg}\cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}					
 fy4-14	455	\phantom{mg} = 833{,}85\,\text{N}	\phantom{mg} = 833.85\,\text{N}					
 fy4-14	455	a = \frac{833{,}85\,\text{N} - 2400\,\text{N}}{85{,}0\,\text{kg}}	a = \frac{833.85\,\text{N} - 2400\,\text{N}}{85.0\,\text{kg}}					

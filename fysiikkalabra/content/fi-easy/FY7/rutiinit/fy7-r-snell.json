@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Taittumislaki",
+ "variantit": {
+  "kulma": {
+   "tilanne": {
+    "vesi": "Valo tulee ilmasta veteen. Veden taitekerroin on $n_2={{n2}}$. Tulokulma on ${{a1}}^\\circ$.",
+    "lasi": "Valo tulee ilmasta lasiin. Lasin taitekerroin on $n_2={{n2}}$. Tulokulma on ${{a1}}^\\circ$.",
+    "timantti": "Valo tulee ilmasta timanttiin. Timantin taitekerroin on $n_2={{n2}}$. Tulokulma on ${{a1}}^\\circ$."
+   },
+   "kysymys": "Mikä on taitekulma? Ilman taitekerroin on $1{,}00$. Vastaa asteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\alpha_1={{a1}}^\\circ$, $n_1=1{,}00$, $n_2={{n2}}$. Kysytty: taitekulma $\\alpha_2$.",
+    "**Periaate.** Valo muuttaa suuntaa kahden aineen rajalla. Tätä sanotaan taittumiseksi. Kulmat mitataan normaalista eli pinnan kohtisuorasta viivasta.",
+    "**Kaava.** $n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\;\\Rightarrow\\;\\sin\\alpha_2=\\dfrac{n_1}{n_2}\\sin\\alpha_1$",
+    "**Muunnokset.** Ei tarvita.",
+    "**Sijoitus.** $\\alpha_2=\\arcsin\\left(\\dfrac{1{,}00}{ {{n2}}}\\sin {{a1}}^\\circ\\right)$",
+    "**Vastaus.** $\\alpha_2={{a}}^\\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Aine on optisesti tiheämpi kuin ilma. Siksi valo taittuu kohti normaalia, ja taitekulma on pienempi kuin tulokulma."
+   ]
+  },
+  "kerroin": {
+   "tilanne": {
+    "koe": "Valonsäde tulee ilmasta ($n_1=1{,}00$) läpinäkyvään aineeseen. Tulokulma on ${{a1}}^\\circ$. Taitekulma on ${{a2}}^\\circ$."
+   },
+   "kysymys": "Mikä on aineen taitekerroin?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\alpha_1={{a1}}^\\circ$, $\\alpha_2={{a2}}^\\circ$, $n_1=1{,}00$. Kysytty: taitekerroin $n_2$.",
+    "**Periaate.** Valo muuttaa suuntaa kahden aineen rajalla. Tätä sanotaan taittumiseksi. Kulmat mitataan normaalista eli pinnan kohtisuorasta viivasta.",
+    "**Kaava.** $n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\;\\Rightarrow\\; n_2=n_1\\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$",
+    "**Muunnokset.** Ei tarvita.",
+    "**Sijoitus.** $n_2=1{,}00\\cdot\\dfrac{\\sin {{a1}}^\\circ}{\\sin {{a2}}^\\circ}$",
+    "**Vastaus.** $n_2={{a}}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Aineen taitekerroin on suurempi kuin ilman, joten taitekulma on pienempi kuin tulokulma ja $n_2>1$."
+   ]
+  }
+ },
+ "virheet": {
+  "kulma-jako": "Kulmia ei jaeta suoraan: taittumislaissa verrannollisia ovat kulmien sinit.",
+  "kerroin-jako": "Kerroin ei ole kulmien suhde: taittumislaissa verrannollisia ovat kulmien sinit."
+ }
+}

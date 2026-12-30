@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7472bc97c979a46f
+CONTENT-HASH: 26be36d2c9fa9148
 
 ## Blocking
 None.
@@ -8,7 +8,5 @@ None.
 None.
 
 ## Checked
-- "täydellä teholla" added in task and solution; same numbers as fi.
-- Feedback "yli kolme kertaluokkaa suurempi" is correct (factor 3600); "120 min" slip stated clearly.
-- Closing comparison corrected (about 150 times a car's kinetic energy; 5,76e7 / 3,9e5 = 148).
-- Wrong choices name real errors with results computed; sentences stay short and clear.
+- Delta: "kuusi sadasosaa kilowattitunnista" agrees with 0,060 kWh and is clearer than the order-of-magnitude wording.
+- Diff and previous report only; no captures opened.

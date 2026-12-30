@@ -94,8 +94,8 @@ $$. Kynnysjännitteisiin perustuvassa mittauksessa muutaman prosentin ero on tav
 
 ## fy8-6-L2-01
 **Annettu:** aallonpituus $\lambda = 470\,\text{nm}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
-**Kysytty:** pienin jännite eli kynnysjännite $U_\text{k}$ voltteina
-**Periaate:** LED säteilee vasta, kun jokainen elektroni saa jännitelähteeltä vähintään likimain yhden fotonin energian. Kynnysjännitteellä elektronin energia $eU_\text{k}$ on fotonin energian $\tfrac{hc}{\lambda}$ suuruinen.
+**Kysytty:** kynnysjännite $U_\text{k}$ voltteina
+**Periaate:** LEDin virta ja valo kasvavat jyrkästi, kun jokainen elektroni saa jännitelähteeltä likimain yhden fotonin energian. Kynnysjännitteellä elektronin energia $eU_\text{k}$ on fotonin energian $\tfrac{hc}{\lambda}$ suuruinen.
 **Kaava:** Kynnysjännitteellä elektronin energia on yhden fotonin energia, $eU_\text{k} = E$, ja $E = hf$, $c = f\lambda$, joten $$
 \begin{aligned}
 eU_\text{k} &= hf \\
@@ -190,7 +190,7 @@ $$
 **Annettu:** neljän LEDin huippuaallonpituudet ja kynnysjännitteet: $625\,\text{nm}$ ja $1{,}86\,\text{V}$, $590\,\text{nm}$ ja $1{,}97\,\text{V}$, $520\,\text{nm}$ ja $2{,}27\,\text{V}$, $465\,\text{nm}$ ja $2{,}55\,\text{V}$; $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
 **Kysytty:** Planckin vakio $h$ yksikössä $\text{J}\,\text{s}$
 **Periaate:** Kynnysjännitteellä $eU_\text{k} \approx hf$, joten pisteet $(f, U_\text{k})$ ovat likimain suoralla, jonka kulmakerroin on mallissa noin $\tfrac{h}{e}$. Pisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten suora sovitetaan kaikkiin pisteisiin. Jos poikkeama on lähes sama kaikilla LEDeillä, se siirtää lähinnä suoraa eikä juuri muuta kulmakerrointa.
-**Kuvaajan lukeminen:** Kun taajuudet lasketaan ja suora sovitetaan Graphical Analysis Prossa valinnoilla **Käyrän sovitus** ja **Lineaarinen**, tulosruudussa on $m = 4{,}212 \cdot 10^{-15}\,\tfrac{\text{V}}{\text{Hz}}$ ja $b = -0{,}164\,\text{V}$.
+**Kuvaajan lukeminen:** Kun taajuudet lasketaan ja suora sovitetaan Graphical Analysis Pro -⁠ohjelmassa valinnoilla **Käyrän sovitus** ja **Lineaarinen**, tulosruudussa on $m = 4{,}212 \cdot 10^{-15}\,\tfrac{\text{V}}{\text{Hz}}$ ja $b = -0{,}164\,\text{V}$.
 **Kaava:** $f = \dfrac{c}{\lambda}$ ja $k = \dfrac{h}{e}$, joten $h = ek$
 **Muunnokset:** aallonpituudet metreiksi, esimerkiksi $625\,\text{nm} = 625 \cdot 10^{-9}\,\text{m}$; $\tfrac{\text{V}}{\text{Hz}} = \text{V}\,\text{s}$
 **Sijoitus:** $f_1 = \dfrac{2{,}998 \cdot 10^8\,\text{m/s}}{625 \cdot 10^{-9}\,\text{m}} = 4{,}797 \cdot 10^{14}\,\text{Hz}$, samoin $f_2 = 5{,}081 \cdot 10^{14}\,\text{Hz}$, $f_3 = 5{,}765 \cdot 10^{14}\,\text{Hz}$ ja $f_4 = 6{,}447 \cdot 10^{14}\,\text{Hz}$. Sovituksen kulmakertoimesta $$
@@ -259,7 +259,7 @@ $$, joten jos jokainen elektroni synnyttäisi fotonin, säteilyteho olisi noin $
 ## fy8-6-L1-06
 **Kysytty:** miksi LED syttyy vasta kynnysjännitteellä
 **Periaate:** LEDissä elektroni putoaa johtavuusvyöstä valenssivyön aukkoon ja luovuttaa energiansa yhtenä fotonina, jonka energia on likimain $hf \approx E_\text{g}$. Elektroni saa jännitelähteeltä energian $eU$, ja kynnysjännitteellä $eU_\text{k} \approx hf$.
-**Mallivastaus:** Fotoni voi syntyä vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen. Pienemmällä jännitteellä energia ei riitä, joten fotoneja ei synny ja LED pysyy pimeänä. Kynnysjännitteen jälkeen virta kasvaa jyrkästi, ja fotoneja syntyy enemmän, joten LED loistaa kirkkaammin.
+**Mallivastaus:** Fotoneja syntyy runsaasti vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen. Selvästi pienemmällä jännitteellä energia ei yleensä riitä, joten fotoneja syntyy hyvin vähän ja LED näyttää pimeältä. Kynnysjännitteen jälkeen virta kasvaa jyrkästi, ja fotoneja syntyy enemmän, joten LED loistaa kirkkaammin.
 
 Väärät selitykset ovat muut vaihtoehdot: LEDin valo ei synny lämpenemisestä, saman LEDin valon väri ei muutu jännitettä säätämällä, koska fotonin energian määrää energia-aukko, eikä LEDin kuori estä fotoneja pääsemästä ulos.
 
@@ -306,7 +306,7 @@ $$. Aallonpituus on näkyvän valon vihreällä alueella ($500$–$570\,\text{nm
 **Kuvaajan lukeminen:** Pisteet $U = 0{,}50\,\text{V}$–$1{,}70\,\text{V}$ ovat kuvaajan loivassa alkuosassa, ja piste $1{,}80\,\text{V}$ on vielä kaarevassa kohdassa. Pisteet $1{,}90\,\text{V}$–$2{,}30\,\text{V}$ ovat suoralla, koska virta kasvaa jokaisella $0{,}10\,\text{V}$:n askeleella likimain yhtä paljon, noin $6\,\text{mA}$. Näihin viiteen pisteeseen sovitettu suora on $I = k(U - U_\text{k})$ kulmakertoimella $k = 61{,}5\,\tfrac{\text{mA}}{\text{V}}$, ja se leikkaa jänniteakselin kohdassa $U_\text{k}$.
 **Kaava:** Suoralla $I = k(U - U_\text{k})$, joten suoran pisteestä $(U_1, I_1)$: $I_1 = k(U_1 - U_\text{k})$ ja $U_\text{k} = U_1 - \dfrac{I_1}{k}$. Vertailujännite: $eU = hf$ ja $c = f\lambda$, joten $U = \dfrac{hf}{e} = \dfrac{hc}{e\lambda}$.
 **Muunnokset:** Ei tarvita kohdassa b); kohdassa c) $\lambda = 650\,\text{nm} = 650 \cdot 10^{-9}\,\text{m}$ ja $1\,\tfrac{\text{J}}{\text{C}} = 1\,\text{V}$.
-**Sijoitus:** Sovitetun suoran kautta kulkee pisteiden keskipiste $(2{,}10\,\text{V};\ 14{,}92\,\text{mA})$, joten $U_\text{k} = 2{,}10\,\text{V} - \dfrac{14{,}92\,\text{mA}}{61{,}5\,\text{mA/V}} = 2{,}10\,\text{V} - 0{,}243\,\text{V} = 1{,}857\,\text{V}$. Vertailu: $\dfrac{hc}{e\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1{,}908\,\text{V}$
+**Sijoitus:** Sovitettu suora kulkee pisteiden keskipisteen $(2{,}10\,\text{V};\ 14{,}92\,\text{mA})$ kautta, joten $U_\text{k} = 2{,}10\,\text{V} - \dfrac{14{,}92\,\text{mA}}{61{,}5\,\text{mA/V}} = 2{,}10\,\text{V} - 0{,}243\,\text{V} = 1{,}857\,\text{V}$. Vertailu: $\dfrac{hc}{e\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1{,}908\,\text{V}$
 **Vastaus:** $U_\text{k} = 1{,}86\,\text{V}$, kolme merkitsevää numeroa kuten jännitteissä. Mitattu kynnysjännite on noin $0{,}05\,\text{V}$ pienempi kuin $\tfrac{hc}{e\lambda} = 1{,}91\,\text{V}$, mikä on tavallinen pieni ero.
 **Järkevyys:** Punaisen LEDin kynnysjännite on tyypillisesti $1{,}8$–$2{,}0\,\text{V}$, ja tulos on sen sisällä. Tarkistus pisteestä $(2{,}30\,\text{V};\ 27{,}3\,\text{mA})$: $$
 \begin{aligned}
@@ -365,7 +365,7 @@ Sallan arvo osuu sattumalta lähemmäs hyväksyttyä arvoa, koska hänen ylimä�
 $$
 **Muunnokset:** $\lambda_1 = 620 \cdot 10^{-9}\,\text{m}$, $\lambda_2 = 640 \cdot 10^{-9}\,\text{m}$; energiat jouleista elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$
 **Sijoitus:** $hc = 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}$, joten $\dfrac{hc}{\lambda_1} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3{,}2040 \cdot 10^{-19}\,\text{J} = 2{,}0000\,\text{eV}$ ja $\dfrac{hc}{\lambda_2} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{640 \cdot 10^{-9}\,\text{m}} = 3{,}1039 \cdot 10^{-19}\,\text{J} = 1{,}9375\,\text{eV}$, joten $\Delta E = 2{,}0000\,\text{eV} - 1{,}9375\,\text{eV} = 0{,}0625\,\text{eV}$
-**Vastaus:** $\Delta E = 0{,}0625\,\text{eV}$, kolme merkitsevää numeroa kuten aallonpituuksissa. LED ei ole yksivärinen, koska sen fotonien energiat vaihtelevat: intensiteetti on vähintään puolet maksimista, kun fotonin energia on välillä $1{,}94\,\text{eV}$–$2{,}00\,\text{eV}$, ja nämä fotonit muodostavat spektrin pääosan. Huipun fotonin energia on noin $1{,}97\,\text{eV}$.
+**Vastaus:** $\Delta E \approx 0{,}06\,\text{eV}$. Kahden lähes yhtä suuren energian erotuksessa merkitseviä numeroita häviää: $0{,}5\,\text{nm}$:n epävarmuus aallonpituuksissa antaa erotukseksi $0{,}059\ldots0{,}066\,\text{eV}$. LED ei ole yksivärinen, koska sen fotonien energiat vaihtelevat: intensiteetti on vähintään puolet maksimista, kun fotonin energia on välillä $1{,}94\,\text{eV}$–$2{,}00\,\text{eV}$, ja nämä fotonit muodostavat spektrin pääosan. Huipun fotonin energia on noin $1{,}97\,\text{eV}$.
 
 Energia-aukko on materiaalin ominaisuus, mutta elektronit ja aukot ovat vöissä lämpöliikkeen vuoksi hieman eri energioilla, joten fotonien energiat jakautuvat kapealle välille energia-aukon kohdalle.
 
@@ -390,7 +390,7 @@ $$\begin{aligned}
 &= 0{,}336 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}$$
 
-Ryhmän tulos on $h = (6{,}4 \pm 0{,}3) \cdot 10^{-34}\,\text{J}\,\text{s}$, eli väli on $(6{,}04\text{–}6{,}71) \cdot 10^{-34}\,\text{J}\,\text{s}$. Ero hyväksyttyyn arvoon on
+Ryhmän tulos on $h = (6{,}38 \pm 0{,}34) \cdot 10^{-34}\,\text{J}\,\text{s}$, eli väli on $(6{,}04\text{–}6{,}71) \cdot 10^{-34}\,\text{J}\,\text{s}$. Ero hyväksyttyyn arvoon on
 
 $$\begin{aligned}
 &6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
@@ -478,6 +478,6 @@ $$, sama kuin sovituksen kulmakerroin. Korjattu leikkauskohta $-0{,}11\,\text{V}
 **Kaava:** Malli antaa $eU_\text{malli} = hf$, joten $U_\text{malli} = \dfrac{hf}{e}$, ja erotus on $\Delta U = U_\text{malli} - U_\text{suora}$.
 **Muunnokset:** Ei tarvita: $f$ on jo hertseinä ja $1\,\tfrac{\text{J}}{\text{C}} = 1\,\text{V}$.
 **Sijoitus:** Ensin fotonin energia: $hf = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 7{,}0 \cdot 10^{14}\,\text{Hz} = 4{,}638 \cdot 10^{-19}\,\text{J}$. Sitten malli: $U_\text{malli} = \dfrac{4{,}638 \cdot 10^{-19}\,\text{J}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 2{,}895\,\text{V}$. Lopuksi erotus: $\Delta U = 2{,}895\,\text{V} - 2{,}80\,\text{V} = 0{,}095\,\text{V}$.
-**Vastaus:** $\Delta U = 0{,}095\,\text{V}$, kaksi merkitsevää numeroa, koska erotus on pieni ero kahden kolmenumeroisen jännitteen välillä. Mitattu arvo on noin $0{,}1\,\text{V}$ pienempi kuin malli.
+**Vastaus:** $\Delta U \approx 0{,}10\,\text{V}$. Suoralta luettu jännite $2{,}80\,\text{V}$ tunnetaan sadasosien tarkkuudella, joten myös erotus ilmoitetaan sadasosien tarkkuudella (laskimen tulos $0{,}095\,\text{V}$). Mitattu arvo on noin $0{,}1\,\text{V}$ pienempi kuin malli.
 **Mallivastaus (c):** Malli olettaa, että koko elektronin saama energia $eU_\text{k}$ muuttuu yhdeksi fotoniksi. Todellisessa LEDissä kynnysjännite on menetelmällä määritetty likiarvo: siihen vaikuttavat LEDin rakenne ja materiaali, lämpötila, valittu virta-alue ja se, mihin kohtaan suora sovitetaan. Elektronit saavat lisäksi hieman energiaa lämpöliikkeestä. Siksi mitattu jännite on yleensä hieman pienempi, ja ero vaihtelee LEDistä toiseen.
 **Järkevyys:** Ero $0{,}095\,\text{V}$ on noin $3\,\%$ jännitteestä $2{,}9\,\text{V}$ ja sama suuruusluokka kuin luvun aineistoissa, noin $0{,}1\,\text{V}$. Pyöreillä luvuilla $1240 : 430 = 2{,}9\,\text{V}$, kun $\lambda = \tfrac{c}{f} \approx 430\,\text{nm}$.

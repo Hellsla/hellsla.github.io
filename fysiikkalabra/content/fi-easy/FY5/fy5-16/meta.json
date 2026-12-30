@@ -38,5 +38,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-intensiteettitaso": "Kun intensiteettitaso $L$ kasvaa $3\\,\\text{dB}$, intensiteetti noin kaksinkertaistuu.",
+    "card:fy5-heijastuminen": "Aalto heijastuu esteestä heijastuslain mukaan.",
+    "card:fy5-interferenssi": "Kohtaavat aallot voivat vahvistaa tai heikentää toisiaan.",
+    "card:fy5-diffraktio": "Aalto taipuu esteen reunan taakse. Pidempi aallonpituus taipuu enemmän.",
+    "math:potenssit": "Potenssi $2^n$ on kertolasku, jossa luku 2 on $n$ kertaa."
+  }
 }

@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Paine nesteessä",
+ "variantit": {
+  "hp-kpa": {
+   "tilanne": {
+    "bensiini": "Bensiinitankissa on bensiiniä, jonka tiheys on $ {{rho}}\\,\\text{kg/m}^{3}$. Tankin pohja on syvyydellä $ {{h}}\\,\\text{m}$ bensiinin pinnasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "oljy": "Varastosäiliössä on öljyä, jonka tiheys on $ {{rho}}\\,\\text{kg/m}^{3}$. Öljyn syvyys säiliössä on $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kasvioljy": "Pullossa on ruokaöljyä, jonka tiheys on $ {{rho}}\\,\\text{kg/m}^{3}$. Öljypatsaan korkeus on $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske nesteen hydrostaattinen paine pohjalla yksikössä $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: hydrostaattinen paine $p$ yksikössä $\\text{kPa}$.",
+    "**Periaate.** Nesteen omasta painosta syntyvä paine kasvaa syvyyden mukana ja riippuu nesteen tiheydestä, putoamiskiihtyvyydestä ja syvyydestä.",
+    "**Kaava.** $p=\\rho g h$",
+    "**Muunnokset.** Tiheys, putoamiskiihtyvyys ja syvyys ovat SI-yksiköissä, joten paine tulee pascaleina. Kilopascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Laskeminen.** $p={{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$ pascaleina; kilopascaleina tulos on tämän tuhannesosa.",
+    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $p/(\\rho g)={{a}}\\cdot1000\\,\\text{Pa}/({{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2})\\approx{{h}}\\,\\text{m}$. Paine on pienempi kuin ilmanpaine ($101\\,\\text{kPa}$), koska syvyys on vain muutama metri tai vähemmän."
+   ]
+  },
+  "hp-vesi": {
+   "tilanne": {
+    "allas": "Uima-altaan veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$. Altaan pohja on syvyydellä $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "meri": "Sukeltaja on meressä. Merivedessä tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja sukeltaja on syvyydellä $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "jarvi": "Mittalaite on laskettu järveen. Veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja laite on syvyydellä $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske veden hydrostaattinen paine kyseisellä syvyydellä yksikössä $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: hydrostaattinen paine $p$ yksikössä $\\text{kPa}$.",
+    "**Periaate.** Nesteen omasta painosta syntyvä paine kasvaa syvyyden mukana ja riippuu nesteen tiheydestä, putoamiskiihtyvyydestä ja syvyydestä.",
+    "**Kaava.** $p=\\rho g h$",
+    "**Muunnokset.** Tiheys on yksikössä $\\text{g/cm}^{3}$: $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$, joten $\\rho={{rho}}\\cdot1000\\,\\text{kg/m}^{3}$. Paine tulee pascaleina, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Laskeminen.** $p={{rho}}\\cdot1000\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$ pascaleina; kilopascaleina tulos on tämän tuhannesosa.",
+    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: vesi lisää painetta noin $10\\,\\text{kPa}$ jokaista metriä kohti, joten syvyydellä $ {{h}}\\,\\text{m}$ paine on noin $10\\,\\text{kPa/m}\\cdot{{h}}\\,\\text{m}\\approx{{a}}\\,\\text{kPa}$."
+   ]
+  },
+  "hp-syvyys": {
+   "tilanne": {
+    "sukeltaja": "Sukeltaja mittaa järvessä veden aiheuttamaksi paineeksi $ {{p}}\\,\\text{kPa}$. Veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g={{g}}\\,\\text{m/s}^{2}$.",
+    "torni": "Vesitornin putkessa vesi aiheuttaa paineen $ {{p}}\\,\\text{kPa}$. Syvyys mitataan säiliön vedenpinnasta. Veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g={{g}}\\,\\text{m/s}^{2}$.",
+    "sukellusvene": "Sukellusveneen ulkopuolella meriveden aiheuttama paine on $ {{p}}\\,\\text{kPa}$. Meriveden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske syvyys veden pinnasta yksikössä $\\text{m}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p={{p}}\\,\\text{kPa}$, $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: syvyys $h$ yksikössä $\\text{m}$.",
+    "**Periaate.** Nesteen omasta painosta syntyvä paine on suoraan verrannollinen syvyyteen, joten syvyys saadaan jakamalla paine tekijällä $\\rho g$.",
+    "**Kaava.** $p=\\rho g h$, josta $h=\\dfrac{p}{\\rho g}$.",
+    "**Muunnokset.** Paine on kilopascaleina ja tiheys yksikössä $\\text{g/cm}^{3}$: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ ja $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$ ja $\\rho={{rho}}\\cdot1000\\,\\text{kg/m}^{3}$.",
+    "**Laskeminen.** $h=\\dfrac{ {{p}}\\cdot1000\\,\\text{Pa} }{ {{rho}}\\cdot1000\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2} }$",
+    "**Vastaus.** $h={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: vesi lisää painetta noin $10\\,\\text{kPa}$ jokaista metriä kohti, joten paine $ {{p}}\\,\\text{kPa}$ vastaa syvyyttä noin $ {{p}}\\,\\text{kPa}/(10\\,\\text{kPa/m})\\approx{{a}}\\,\\text{m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "hp-kpa-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Hydrostaattinen paine on $p=\\rho g h$, ei $\\rho h$.",
+  "hp-kpa-pascaleina": "Tulos on pascaleina. Jaa se luvulla $1000$, kun haluat kilopascaleina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "hp-kpa-jaettu-h": "Syvyys kerrotaan, ei jaeta. Hydrostaattinen paine on suoraan verrannollinen syvyyteen: $p=\\rho g h$.",
+  "hp-vesi-ei-tiheyden-muunnosta": "Tiheys on vielä yksikössä $\\text{g/cm}^{3}$. Muunna se: $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$.",
+  "hp-vesi-pascaleina": "Tulos on pascaleina. Jaa se luvulla $1000$, kun haluat kilopascaleina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "hp-vesi-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Hydrostaattinen paine on $p=\\rho g h$, ei $\\rho h$.",
+  "hp-syvyys-ei-tiheyden-muunnosta": "Tiheys on vielä yksikössä $\\text{g/cm}^{3}$. Muunna se: $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$.",
+  "hp-syvyys-ei-paineen-muunnosta": "Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "hp-syvyys-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Syvyys saadaan kaavasta $h=\\dfrac{p}{\\rho g}$."
+ }
+}

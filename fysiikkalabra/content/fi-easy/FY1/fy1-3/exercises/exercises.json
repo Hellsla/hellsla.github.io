@@ -24,7 +24,10 @@
       "figure": "fy1-3/pendulum-dots",
       "answer": 0.35,
       "unit": "s",
-      "tolerance": 0.15
+      "tolerance": 0.15,
+      "mistakes": [
+        {"value": 0.7, "feedback": "Tämä on koko vaihteluväli. Kysytään sen puolta."}
+      ]
     },
     {
       "id": "fy1-3-L1-04",
@@ -32,7 +35,10 @@
       "text": "Keittiövaaka näyttää tyhjänä lukeman $0{,}9\\,\\text{g}$. Vaa'alle pannaan kappale, ja vaaka näyttää $36{,}4\\,\\text{g}$. Mikä on kappaleen massa?",
       "answer": 35.5,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 37.3, "feedback": "Lisäsit tyhjän vaa'an lukeman. Näyttääkö vaaka liikaa vai liian vähän?"}
+      ]
     },
     {
       "id": "fy1-3-L1-05",
@@ -110,7 +116,7 @@
     {
       "id": "fy1-3-L1-10",
       "level": 1,
-      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Yksi litra vettä painaa noin $1\\,\\text{kg}$. Arvioi ensin päässä, kuinka suuri on ammeessa olevan veden massa. Valitse suuruusluokka eli lähin kymmenpotenssi.",
+      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Yksi litra vettä painaa noin $1\\,\\text{kg}$. Arvioi ensin päässä, kuinka suuri on ammeessa olevan veden massa. Valitse suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -147,7 +153,10 @@
       "text": "Kuulan vierimisaika mitataan kuusi kertaa: $1{,}84\\,\\text{s}$, $1{,}91\\,\\text{s}$, $1{,}78\\,\\text{s}$, $1{,}88\\,\\text{s}$, $1{,}96\\,\\text{s}$ ja $1{,}82\\,\\text{s}$. Satunnaisvirheen arvioksi otetaan vaihteluvälin puolikas. Kuinka monta prosenttia se on keskiarvosta?",
       "answer": 4.83,
       "unit": "%",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 9.65147, "feedback": "Käytit koko vaihteluväliä. Virhearvio on sen puolikas."}
+      ]
     },
     {
       "id": "fy1-3-L2-02",
@@ -163,7 +172,10 @@
       "text": "Lasiputken pituus mitataan kolme kertaa. Tulokset on kirjattu eri yksiköillä: $12{,}4\\,\\text{cm}$, $0{,}125\\,\\text{m}$ ja $123\\,\\text{mm}$. Mikä on keskiarvo senttimetreinä?",
       "answer": 12.4,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 45.175, "feedback": "Tuloksilla on eri yksiköt. Muuta ne ensin samaan yksikköön."}
+      ]
     },
     {
       "id": "fy1-3-L2-04",
@@ -176,7 +188,7 @@
     {
       "id": "fy1-3-L2-05",
       "level": 2,
-      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$.",
+      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$. Kirjoita vastauskenttään vain yhden kierroksen ajan keskiarvo sekunteina.",
       "kind": [
         "data",
         "reasoning"
@@ -285,7 +297,12 @@
       ],
       "answer": 14,
       "unit": "heilahdusta",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true,
+      "mistakes": [
+        {"value": 13, "feedback": "Pyöristit alaspäin. Tarkista, riittääkö tämä määrä."},
+        {"value": 20, "feedback": "Tämä on aika sekunteina. Kysytään heilahdusten määrää. Kauanko yksi heilahdus kestää?"}
+      ]
     },
     {
       "id": "fy1-3-L2-08",
@@ -361,7 +378,10 @@
       "text": "Käsin tehdyssä ajanotossa kello käynnistetään aina $0{,}18\\,\\text{s}$ liian myöhään. Kello pysäytetään aina $0{,}12\\,\\text{s}$ liian myöhään. Viiveet ovat joka kerralla samat. Yhdessä mittauksessa kellon lukema on $3{,}44\\,\\text{s}$. Systemaattinen virhe on lukema miinus oikea aika. Kuinka monta prosenttia se on oikeasta ajasta? Anna vastaus etumerkkeineen.",
       "answer": -1.714,
       "unit": "%",
-      "tolerance": 0.3
+      "tolerance": 0.3,
+      "mistakes": [
+        {"value": -8.02139, "feedback": "Laskit viiveet yhteen. Toinen on alussa ja toinen lopussa. Miten ne muuttavat aikaa?"}
+      ]
     },
     {
       "id": "fy1-3-L3-02",
@@ -370,7 +390,10 @@
       "figure": "fy1-3/paper-stack",
       "answer": 2.0,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 500, "feedback": "Tämä on koko pinon virhearvio. Kysytään yhtä arkkia."}
+      ]
     },
     {
       "id": "fy1-3-L3-03",
@@ -443,12 +466,15 @@
       ],
       "answer": 0.04,
       "unit": "g/cm³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.14, "feedback": "Tämä on tulosten ero. Kysytään välien rakoa. Mihin kumpikin väli loppuu?"}
+      ]
     },
     {
       "id": "fy1-3-L3-06",
       "level": 3,
-      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Neutriino on hyvin pieni hiukkanen. CERN on eurooppalainen tutkimuskeskus. Vuonna 2011 OPERA-kokeen tutkijat kertoivat mittauksista. CERNistä lähetettiin neutriinoja Italiaan Gran Sasson laboratorioon. Mittausten mukaan neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on ensin myöhemmät päivitykset. Alkuperäinen tiedote on sivulla niiden alapuolella.\n\na) Mitä tutkijat mittasivat? Kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Kuinka suuri on $60\\,\\text{ns}$:n poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittauslaitteistosta löydettiin myöhemmin? Mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Fysiikan teoriaa on usein testattu monissa kokeissa. Selitä esimerkin avulla, miksi yksi poikkeava mittaustulos ei riitä osoittamaan, että tällainen teoria on väärä.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
+      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Neutriino on hyvin pieni hiukkanen. CERN on eurooppalainen tutkimuskeskus. Vuonna 2011 OPERA-kokeen tutkijat kertoivat mittauksista. CERNistä lähetettiin neutriinoja Italiaan Gran Sasson laboratorioon. Mittausten mukaan neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on ensin myöhemmät päivitykset. Alkuperäinen tiedote on sivulla niiden alapuolella.\n\nTiedotteen mukaan neutriinot näyttivät kulkevan $730\\,\\text{km}$:n matkan hieman valoa nopeammin. Matka tunnettiin noin $20\\,\\text{cm}$:n tarkkuudella. Kulkuaika tunnettiin alle $10\\,\\text{ns}$:n tarkkuudella. Vuonna 2012 huomattiin, että ajanmittauksen valokuitukaapelin liitin oli huonosti kiinni. Uusissa mittauksissa neutriinojen nopeus ei ylittänyt valon nopeutta.\n\na) Mitä tutkijat mittasivat? Kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Neutriinot näyttivät saapuvan $60\\,\\text{ns}$ aikaisemmin kuin valo. Kuinka suuri on tämän poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittauslaitteistosta löydettiin myöhemmin? Mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Fysiikan teoriaa on usein testattu monissa kokeissa. Selitä esimerkin avulla, miksi yksi poikkeava mittaustulos ei riitä osoittamaan, että tällainen teoria on väärä.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
       "kind": [
         "data",
         "error",

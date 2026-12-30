@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: ebb6f29dc41c825b
+CONTENT-HASH: d869a549628a1423
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md "Jousen potentiaalienergia" — "Siksi työ on $(x, F_\text{v})$-kuvaajan ja $x$-akselin välissä oleva kolmio." Työ ei ole kolmio — fix: "Siksi työ on kuvaajan ja $x$-akselin välissä olevan kolmion pinta-ala."
-- lesson.md "Kaava: Harmoninen voima" — the paragraph after the formula is long — fix: move "Laki pätee vain, kun..." and the car/toy comparison into their own short paragraph.
-- lesson.md example "Järkevyys" — "venyy senttimetrin noin 4 N:n voimalla" reads oddly; fix: "venyy yhden senttimetrin, kun voima on noin 4 N."
-- inquiry.json pred-2 — the distractor 3,5 N is a guess; fix: use 7,5 N (additive thinking, 2,5 + 5) and name it in the feedback.
+- lesson.md:222 — the theory never returns to the Miksi question; only the transfer solution (and the optional reflection) answers it — add: "Siksi pitempi veto antaa flipperin kuulalle enemmän energiaa ja suuremman nopeuden."
+- lesson.md:117 — the paragraph after the formula is about 140 words and mixes symbols, sign, stiffness and validity, heavy for selkeä suomi — start new paragraphs at "Jousivakio kertoo, kuinka jäykkä" and at "Vaakasuorassa jousessa".
+- inquiry.json:337 — "aseta viivoitin kuvan päälle" is hard to do on a phone — write "Piirrä tarvittaessa pisteet ruutupaperille ja aseta viivoitin kuvaajan päälle."
+- inquiry.json:360 — "Etsi virhe" is on the core path although the hour is already full (three predictions, graph fit, transfer, drawing task) — add "optional": true.
 
 ## Checked
-- Round 2: the sim graphics changed (finger lines on the hand drawn again); in the 1280 and 390 px captures the cart, spring, hand, force arrows, x axis and graph are legible and uncluttered, and nothing is clipped. The sim's numeric readout and colour-plus-label meanings are unchanged.
-- Changed sentence in "mittaus" Järkevyys ("sen suhteellinen mittausepävarmuus on suurin") is correct, clearer than before and uses the course's term.
-- Learning path: fy5-7 prerequisite recalled; F = -kx, direction, k from slope and E_p = ½kx² all covered, no more; the hook's two questions are answered in the experiments.
-- Predictions precede evidence; exp-1/exp-2 vary only x with the spring locked and can refute their predictions.
-- The hand/spring Newton-3 pair is taught with a figure, an Etsi virhe item and the exit ticket.
-- Worked example is staged step by step and differs from the transfer task.
-- Phone: simulation, controls and readout fit 390 px; at 1280 px the sim sits beside the experiment text.
-- Finnish: glossary terms and case after number+unit correct; reading level fits fi-easy.
-- Workload fits one lesson (core: 2 experiments, exp-3 optional).
+- Full packet read: lesson, inquiry, exit ticket, sim spec.
+- Captures (built from the current preview): contact sheets 1–4 (phone and 1280 px).
+- Simulation moved in Playwright to -0,10, 0,05 and 0,20 m: signs, proportionality and energy match the feedback texts and can refute every wrong option.
+- Path from restoring force to F = -kx, k from a graph and triangle-area energy is followable; slot goals covered.
+- Predictions precede evidence; theory figures come after them.
+- Force diagrams: action–reaction pair distinguished, one recognisable error with naming feedback, one unaided drawing, diagram before equations.
+- Worked example staged, symbolic first, with area check.
+- Figures sit beside their paragraphs and are legible at 390 px.
+- Checks and exit ticket test direction, proportionality, energy and the force pair.
+- Exercises not judged.

@@ -15,9 +15,9 @@ Puhdas jää sulaa normaalipaineessa. Mitä sen sisäenergialle ja lämpötilall
 Sisäenergia kasvaa, mutta lämpötila pysyy $0\,{}^\circ\text{C}$:ssa, koska lämpötila ja sisäenergia eivät ole sama asia.
 ```
 
-Systeemin sisäenergiaa voi muuttaa kahdella tavalla. Ensimmäinen on työ: kun pumpun mäntä puristaa ilmaa, ympäristö tekee kaasuun työtä, ja kaasun sisäenergia kasvaa, koska liikkuva mäntä osuu hiukkasiin kuin maila palloon ja ne kimpoavat nopeampina. Simulaatiossa tämän näkee hiukkastasolla. Siksi pumppu kuumenee. Toinen on lämpö: kun kaksi eri lämpötilassa olevaa kappaletta koskettavat, energiaa siirtyy itsestään kuumemmasta kylmempään, kunnes lämpötilat ovat samat. Näin siirtynyttä energiaa sanotaan lämmöksi, ja siirtyneen energian määrä on lämpömäärä $Q$. Lämpö on siis energian siirtymistä, ei aineen ominaisuus: kappaleella on lämpötila ja sisäenergia, mutta ei lämpöä.
+Systeemin sisäenergiaa voi muuttaa kahdella tavalla. Ensimmäinen on työ: kun pumpun mäntä puristaa ilmaa, ympäristö tekee kaasuun työtä, ja kaasun sisäenergia kasvaa, koska liikkuva mäntä osuu hiukkasiin kuin maila palloon ja ne kimpoavat nopeampina. Simulaatiossa tämän näkee hiukkastasolla. Siksi pumppu kuumenee. Toinen on lämpö: kun kaksi eri lämpötilassa olevaa kappaletta koskettavat toisiaan, energiaa siirtyy itsestään kuumemmasta kylmempään, kunnes lämpötilat ovat samat. Näin siirtynyttä energiaa sanotaan lämmöksi, ja siirtyneen energian määrä on lämpömäärä $Q$. Lämpö on siis energian siirtymistä, ei aineen ominaisuus: kappaleella on lämpötila ja sisäenergia, mutta ei lämpöä.
 
-<svg data-fig="two-ways" viewBox="0 0 600 316" role="img" aria-label="Kaksi tapaa muuttaa sisäenergiaa (kaaviokuva, ei mittakaavassa). Vasemmalla mäntä työntyy sylinteriin ja tekee ilmaan työn W, ja ilman hiukkaset liikkuvat nopeammin. Oikealla kuuma ja kylmä kappale koskettavat, ja lämpömäärä Q siirtyy kuumasta kylmään." style="max-width:100%;font-size:24px">
+<svg data-fig="two-ways" viewBox="0 0 600 316" role="img" aria-label="Kaksi tapaa muuttaa sisäenergiaa (kaaviokuva, ei mittakaavassa). Vasemmalla mäntä työntyy sylinteriin ja tekee ilmaan työn W, ja ilman hiukkaset liikkuvat nopeammin. Oikealla kuuma ja kylmä kappale koskettavat toisiaan, ja lämpömäärä Q siirtyy kuumasta kylmään." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-5-two-ways.webp" x="0" y="0" width="600" height="327.5" preserveAspectRatio="none"/>
   <foreignObject x="137.5" y="13.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{työ}$</div></foreignObject>
   <foreignObject x="415" y="13.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lämpö}$</div></foreignObject>
@@ -40,7 +40,7 @@ Energia säilyy. Kun systeemiin siirtyy energiaa lämpönä tai työnä eikä sy
 <figure class="unit-photo"><img src="pics/fy3/glowing-metal-furnace.webp" alt="Teollisuusuunin aukosta näkyy oranssina hehkuva metallikappale."><figcaption>Kuumennettu metalli hehkuu uunissa. Kun metallia kuumennetaan, sen sisäenergia kasvaa.</figcaption></figure>
 
 ## Kaava: Termodynamiikan ensimmäinen pääsääntö
-Sisäenergian muutos on systeemiin tuodun lämpömäärän ja systeemiin tehdyn työn summa:
+Kun systeemin liike- ja potentiaalienergia eivät muutu, sisäenergian muutos on systeemiin tuodun lämpömäärän ja systeemiin tehdyn työn summa:
 ```kaavat
 lämpöopin 1. pääsääntö :: \Delta U = Q + W
 ```

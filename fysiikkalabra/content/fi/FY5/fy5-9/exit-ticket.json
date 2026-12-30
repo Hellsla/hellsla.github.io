@@ -1,6 +1,6 @@
 [
   {
-    "q": "Jousen ja kappaleen jousi vaihdetaan jouseen, jonka jousivakio on nelinkertainen. Massa pysyy samana. Miten jaksonaika muuttuu?",
+    "q": "Kappale värähtelee jousen varassa. Jousi vaihdetaan jouseen, jonka jousivakio on nelinkertainen. Massa pysyy samana. Miten jaksonaika muuttuu?",
     "a": "Jaksonaika puolittuu. Kaavassa $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ jousivakio on nimittäjässä neliöjuuren alla, ja $\\sqrt{4} = 2$: jäykempi jousi vetää kappaletta suuremmalla voimalla, joten se värähtelee nopeammin."
   },
   {

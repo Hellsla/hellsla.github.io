@@ -30,5 +30,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "Kun aine palaa, kemiallinen energia muuttuu toiseen muotoon. Energiaa ei synny.",
+    "card:fy2-joule": "Energian yksikkö on joule, ja $1\\,\\text{MJ} = 1000\\,\\text{kJ}$.",
+    "card:fy2-kilowattitunti": "Energia voidaan antaa kilowattitunteina: $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$.",
+    "card:fy2-hyotysuhde": "Hyötysuhde kertoo, kuinka suuri osa palamisen energiasta saadaan käyttöön."
+  }
 }

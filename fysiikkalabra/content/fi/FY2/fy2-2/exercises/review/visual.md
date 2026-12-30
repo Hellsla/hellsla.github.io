@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e1ef5a61fd629f76
-SCOPE: delta added-exercise from c9585195d61ae4a7 base 16be6589b711
+CONTENT-HASH: c1b158e48c28cd62
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fy2-2-L1-12 Mallivastaus — only restates the method — fold into Periaate.
+- [Minor] lessons/FY2/fy2-2/figures.py, figure fy2-2/tikapuut-kohteet (task 2-11) — the dashed leader of "salama" runs through the word "kiehautus" of the label the task asks the student to read — move that label left or end the leader beside it.
 
 ## Checked
-- fy2-2-open-exercises-1280-11.png (L1-12 solution, every part); task text and feedback read from the packet. Set still reads as one.
+- Own 390 px element captures of the built preview page, every solution open, no KaTeX errors, width 390: tasks 2-9 to 2-12, 2-16, 2-17, 2-19 to 2-24 (changed text, ≈ rows and 64,8 GJ chain). Chains wrap cleanly.
+- Zoomed the task 2-11 figure.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

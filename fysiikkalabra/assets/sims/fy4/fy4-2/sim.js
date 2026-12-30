@@ -143,8 +143,10 @@ new p5((p) => {
     cart(cx, 1, xAt(q, tau) * pxm / (5.5 * CS));                         // the wheels roll without slipping (radius 5,5·CS px)
     // velocity arrow (blue) above, acceleration arrow (orange) below it; their labels at the tips, inside the canvas
     const vy = narrow ? 16 : 14, ay = narrow ? 64 : 40;
-    if (Math.abs(v) > 0.05) { const L = v / vmax * (narrow ? 200 : 110); arrow(cx, vy, cx + L, vy, VEL); tipLabel('$\\overline{v}$', cx, L, vy, VEL, fh); }
-    if (Math.abs(q.a) > 0.01) { const L = q.a * (narrow ? 28 : 14); arrow(cx, ay, cx + L, ay, ACC); tipLabel('$\\overline{a}$', cx, L, ay, ACC, fh); }
+    // near an edge the whole arrow slides inwards, with room for its label at the tip; its length never changes
+    const tail = (L) => { const m = fh * 1.1 + 10; return L >= 0 ? Math.min(cx, 600 - m - L) : Math.max(cx, m - L); };
+    if (Math.abs(v) > 0.05) { const L = v / vmax * (narrow ? 200 : 110), x1 = tail(L); arrow(x1, vy, x1 + L, vy, VEL); tipLabel('$\\overline{v}$', x1, L, vy, VEL, fh); }
+    if (Math.abs(q.a) > 0.01) { const L = q.a * (narrow ? 28 : 14), x1 = tail(L); arrow(x1, ay, x1 + L, ay, ACC); tipLabel('$\\overline{a}$', x1, L, ay, ACC, fh); }
   }
   function tipLabel(s, cx, L, y, col, fh) {
     const w = fh * 1.1, right = L >= 0;

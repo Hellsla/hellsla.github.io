@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c75ece6b0157834e
-SCOPE: delta added-exercise from 66cbf9bb521d16b8 base 59cea5741c08
+CONTENT-HASH: ee4012b7a9c79f53
 
 ## Blocking
 - none
@@ -9,9 +8,8 @@ SCOPE: delta added-exercise from 66cbf9bb521d16b8 base 59cea5741c08
 - none
 
 ## Checked
-- Delta: added exercise fy6-1-L1-10 (level 1); opened the last open-exercises captures of level 1 at 1280 px (single 664 px reading column: question, options with feedback, answer, full solution, reasonableness) in lesson review/shots, current for this hash.
-- The packet has no 360 px capture of the new exercise; check_layout.py at 360 px on the page (all three languages, every solution open) passed, so I judged the 664 px column captures for typography and language.
-- Formulas (powers of ten, units upright with thin space, fractions, aligned rows, : for division), order principle, estimate, exact calculation, answer, reasonableness: render cleanly. The set still reads as one.
+- Delta: changed wording read in the diff and in the 1280 px captures open-exercises-1280-2 (task 1-4) and open-exercises-L3-1280-2 (task 1-20); "siirtyy jokaista coulombia kohti" is clear, no layout break.
+- No 390 px capture of these solutions was opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

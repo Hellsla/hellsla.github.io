@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f2a9c4e680e2ecd6
+CONTENT-HASH: fd8ff4f9564a9041
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json avoin-1, first table at 360 px: in the card layout the row labels are bare "100", "400", "1600" under "$N_0 = 20$"; make the headers "$N_0 = 100$", "$N_0 = 400$", "$N_0 = 1600$" if the 390 px table still fits.
+- [Minor] avoin-1, second table: the ranges wrap after the dash at 360 and 390 px; a narrower last header would let them stay on one line.
+- [Minor] theory-1280-2: the subheading "Aktiivisuus" stands about 100 px above its paragraph beside the Geiger photo (shared layout).
 
 ## Checked
-- Delta round 2: the diff is one sentence in inquiry.json simulaatio.calc. Read the new text: fluent Finnish, all symbols and the interval in inline LaTeX ($\Delta t$, $\lambda \Delta t$), no plain quantities, the glossary's terms kept. "oli se säilynyt kuinka kauan tahansa" is clear and says what the memorylessness means.
-- Opened sim-t50-390 and sim-1280: the simulation layout, the drawing and the KaTeX readout survived the change, nothing clipped. The calc box (Laskennan selitys) is collapsed in the captures; I judged it from source.
-- Everything else was passed in round 1 and is unchanged.
+- Own captures of the opened avoin-1 model answer at 360 and 390 px (no KaTeX errors, no horizontal overflow, tables inside their box; at 360 the first table becomes five cards).
+- Own captures of the decay paragraph and the opened fit solution at 390 px; existing theory-1280-1 and -2.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

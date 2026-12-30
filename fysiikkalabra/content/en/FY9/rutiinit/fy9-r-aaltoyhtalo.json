@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Wave speed, frequency and wavelength",
+ "variantit": {
+  "ay-nopeus": {
+   "tilanne": {
+    "vesi": "Waves move on a water surface. Their frequency is ${{f}}\\,\\text{Hz}$ and their wavelength is ${{lam}}\\,\\text{m}$.",
+    "koysi": "A wave moves along a rope when one end is shaken. The frequency of the wave is ${{f}}\\,\\text{Hz}$ and its wavelength is ${{lam}}\\,\\text{m}$."
+   },
+   "kysymys": "Calculate the speed of the wave.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $f={{f}}\\,\\text{Hz}$, $\\lambda={{lam}}\\,\\text{m}$. Asked: the wave speed $v$.",
+    "**Principle.** In one period the wave moves one wavelength, and the frequency tells how many periods there are in a second.",
+    "**Formula.** $v=f\\lambda$",
+    "**Conversions.** Not needed: $\\text{Hz}=1/\\text{s}$, so the product is in $\\text{m/s}$.",
+    "**Substitution.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{m/s} }{ {{f}}\\,\\text{Hz} }\\approx{{lam}}\\,\\text{m}$, the given wavelength."
+   ]
+  },
+  "ay-aallonpituus": {
+   "tilanne": {
+    "pilli": "A whistle is blown in a swimming hall. The frequency of the sound is ${{f}}\\,\\text{Hz}$ and the speed of sound in the hall air is ${{v}}\\,\\text{m/s}$.",
+    "allas": "A lifeguard blows a whistle at the edge of the pool. The frequency of the sound is ${{f}}\\,\\text{Hz}$. The speed of sound in the hall air is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the wavelength of the sound in air.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $f={{f}}\\,\\text{Hz}$. Asked: the wavelength $\\lambda$.",
+    "**Principle.** The wave speed is the product of the frequency and the wavelength.",
+    "**Formula.** $v=f\\lambda$, so $\\lambda=\\dfrac{v}{f}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $\\lambda=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{f}}\\,\\text{Hz} }$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $f\\lambda={{f}}\\,\\text{Hz}\\cdot{{a}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
+   ],
+   "kuva_alt": "Cross-section of a swimming hall: sound waves leave the whistle on the lifeguard's chair into air and water."
+  },
+  "ay-taajuus": {
+   "tilanne": {
+    "urut": "An organ pipe gives a sound with a wavelength of ${{lam}}\\,\\text{m}$ in air. The speed of sound is ${{v}}\\,\\text{m/s}$.",
+    "aanirauta": "A tuning fork makes the air vibrate. The wavelength of the sound wave is ${{lam}}\\,\\text{m}$ and the speed of sound is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the frequency of the sound.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $\\lambda={{lam}}\\,\\text{m}$. Asked: the frequency $f$.",
+    "**Principle.** The wave speed is the product of the frequency and the wavelength.",
+    "**Formula.** $v=f\\lambda$, so $f=\\dfrac{v}{\\lambda}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\lambda f={{lam}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ay-jako-f": "The speed is not the frequency divided by the wavelength. The wave moves one wavelength during each period.",
+  "ay-jako-l": "The wavelength is not divided by the frequency. The frequency tells how many wavelengths the wave moves in a second.",
+  "ay-pit-tulo": "The wavelength is not found by multiplying. Solve $v=f\\lambda$ for the wavelength.",
+  "ay-pit-kaant": "The division is the wrong way round. The speed is divided by the frequency.",
+  "ay-taa-tulo": "The frequency is not found by multiplying. Solve $v=f\\lambda$ for the frequency.",
+  "ay-taa-kaant": "The division is the wrong way round. The speed is divided by the wavelength."
+ }
+}

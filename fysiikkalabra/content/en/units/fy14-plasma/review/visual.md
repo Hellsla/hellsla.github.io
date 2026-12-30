@@ -1,7 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 828f14b73a8d0998
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: e562d46cd20bac8b
 
-1. Blocking: none
-   All boxes otherwise render cleanly: no overflow at 390 or 1280 px, answer opens inside the box, math renders (no raw $ or \n), consistent look and spacing.
-2. Checked: preview/en/fy14-plasma.html, every Stop and think box with all details open, clipped context captures at 390 px and 1280 px (page overflow test, no overflow). Built with scripts/screenshot.py (review/shots/ contact sheets generated).
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("s"). Not a full review.
+- Built page preview/en/fy14-plasma.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
+- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

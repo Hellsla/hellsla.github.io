@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "nimi": "Etäisyys kaiun avulla",
+ "variantit": {
+  "ultraaani": {
+   "tilanne": {
+    "*": "Ultraäänen kaiku palaa luun pinnasta laitteeseen. Aikaa kuluu ${{t}}\\,\\mu\\text{s}$. Äänen nopeus on ${{v}}\\,\\text{km/s}$."
+   },
+   "kysymys": "Kuinka syvällä luun pinta on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\mu\\text{s}$, $v={{v}}\\,\\text{km/s}$. Kysytty: etäisyys $d$",
+    "**Periaate.** Ääni menee kohteeseen ja tulee takaisin. Ajassa $t$ se kulkee siis matkan $2d$",
+    "**Kaava.** $2d=vt$, $d=\\dfrac{vt}{2}$",
+    "**Muunnokset.** $1\\,\\text{km/s}=1000\\,\\text{m/s}$, $1\\,\\mu\\text{s}=10^{-6}\\,\\text{s}$, $1\\,\\text{m}=100\\,\\text{cm}$",
+    "**Laskeminen.** $d=\\dfrac{ {{v}}\\cdot10^3\\,\\text{m/s}\\cdot{{t}}\\cdot10^{-6}\\,\\text{s} }{2}$",
+    "**Vastaus.** $d={{a}}\\,\\text{cm}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Etäisyys on puolet matkasta, jonka ääni kulkee ajassa $t$"
+   ],
+   "kuva_alt": "Kuvassa anturi on ihon päällä. Ääni menee alas ja kaiku tulee takaisin."
+  },
+  "luotain": {
+   "tilanne": {
+    "*": "Kaikuluotain on veden pinnalla. Sen ääni heijastuu meren pohjasta ja palaa. Aikaa kuluu ${{t}}\\,\\text{ms}$. Äänen nopeus on ${{v}}\\,\\text{km/s}$."
+   },
+   "kysymys": "Kuinka syvä meri on siinä kohdassa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{ms}$, $v={{v}}\\,\\text{km/s}$. Kysytty: etäisyys $d$",
+    "**Periaate.** Ääni menee kohteeseen ja tulee takaisin. Ajassa $t$ se kulkee siis matkan $2d$",
+    "**Kaava.** $2d=vt$, $d=\\dfrac{vt}{2}$",
+    "**Muunnokset.** $1\\,\\text{km/s}=1000\\,\\text{m/s}$, $1\\,\\text{ms}=10^{-3}\\,\\text{s}$",
+    "**Laskeminen.** $d=\\dfrac{ {{v}}\\cdot10^3\\,\\text{m/s}\\cdot{{t}}\\cdot10^{-3}\\,\\text{s} }{2}$",
+    "**Vastaus.** $d={{a}}\\,\\text{m}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Etäisyys on puolet matkasta, jonka ääni kulkee ajassa $t$"
+   ]
+  },
+  "lepakko": {
+   "tilanne": {
+    "*": "Lepakon huuto heijastuu hyönteisestä, ja kaiku palaa. Aikaa kuluu ${{t}}\\,\\text{ms}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka kaukana hyönteinen on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{ms}$, $v={{v}}\\,\\text{m/s}$. Kysytty: etäisyys $d$",
+    "**Periaate.** Ääni menee kohteeseen ja tulee takaisin. Ajassa $t$ se kulkee siis matkan $2d$",
+    "**Kaava.** $2d=vt$, $d=\\dfrac{vt}{2}$",
+    "**Muunnokset.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$",
+    "**Laskeminen.** $d=\\dfrac{ {{v}}\\,\\text{m/s}\\cdot{{t}}\\cdot10^{-3}\\,\\text{s} }{2}$",
+    "**Vastaus.** $d={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Etäisyys on puolet matkasta, jonka ääni kulkee ajassa $t$"
+   ]
+  }
+ },
+ "virheet": {
+  "ei-puolitettu": "Ääni menee ja tulee takaisin. Jaa matka $vt$ kahdella."
+ }
+}

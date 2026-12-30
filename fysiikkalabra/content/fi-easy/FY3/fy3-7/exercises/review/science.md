@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7170611c28d3b0b4
-SCOPE: delta added-exercise from 78c192e9688da8a6 base 59cea5741c08
+CONTENT-HASH: c151351fbe47fb52
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json (L1-10, correct option's feedback) — compares 6,7 with 3, the solution (solutions.md:403) with √10 ≈ 3,2. Same result; use one limit.
+- exercises.json:39 and 340 (L1-05, L2-09) — "jään lämpötila" also covers the part after 220 kJ, where the substance is water — "lämpötila".
 
 ## Checked
-- Round 2, delta: added fy3-7-L1-10 only. $Q = sm$ applies: the task states the ice is at $0\,{}^\circ\text{C}$ and melts completely, and the Periaate adds that the temperature does not change, so no $cm\Delta T$ term is needed.
-- I recomputed it in one script: $Q = 333\,\text{kJ/kg}\cdot2{,}0\,\text{kg} = 666\,\text{kJ} = 6{,}7\cdot10^{5}\,\text{J}$, so $10^{6}\,\text{J}$. A bag of $1{,}5\ldots3{,}0\,\text{kg}$ gives $5{,}0\cdot10^{5}\ldots1{,}0\cdot10^{6}\,\text{J}$, the same decade. This agrees with answers.py.
-- Distractors: reading the value as J/kg gives $666\,\text{J}$ ($10^3$), $s/m$ gives $1{,}7\cdot10^5$ ($10^5$), and using $r$ gives $4{,}5\cdot10^6$ ($10^7$). Each slip lands on its option and its feedback is right. Exactly one correct option.
-- Järkevyys: $666\,\text{kJ}/(4190\cdot2{,}0)\,\text{J/K} = 79{,}5\,\text{K} \approx 80\,\text{K}$. This matches the lesson's "sulattaminen = lämmittäminen $0\to80\,{}^\circ\text{C}$".
-- The MAFY $s = 333\,\text{kJ/kg}$ against the lesson's $334$ is a P9 small difference. The MAFY lookup and the hint are consistent.
-- The hash was the same at the start and the end.
+- Full review of the set (exercises.json, solutions.md, answers.py, figure code), read against the Finnish set; numbers match.
+- All 21 numeric answers recomputed from the task texts, among them 278,9 kJ, 0,938 MJ, 333,6 kJ/kg, 14,35 K, 2083 J/(kg·K), 9,68 °C, 27,0 K, 2,264 MJ/kg, 19,9 kJ, 23,5 g; all inside tolerance.
+- L2-05 and L3-04: plateau ends extrapolated from the slopes (18 and 157 s; 3,2 and 30,9 min) agree with the tables. Ordering task: 84, 167, 201, 226 kJ.
+- L3-03: the loss power cancels in the difference; single runs give 2,45 and 2,67 MJ/kg, too large, for the stated reason.
+- Melting energy goes into the interaction energy between particles; constant temperature needs a pure substance and constant pressure; no bonds inside molecules break.
+- Word explanations added for easy Finnish (sulamispiste, tasanne, the two specific heats) are right.
+- Multiple choice: one correct option each; the wrong values in L1-10 follow from the named errors.
+- Figure code: melting curve (0; −16), (20; 0), (220; 0) and the gentler water slope are right for 0,60 kg; the four option curves of L1-06 match their texts.
+- Hash the same at the start and the end.

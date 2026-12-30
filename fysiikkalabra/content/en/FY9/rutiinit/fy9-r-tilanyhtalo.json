@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Ideal gas law",
+ "variantit": {
+  "ty-p": {
+   "tilanne": {
+    "astia": "A closed vessel contains $ {{n}}\\,\\text{mol}$ of ideal gas. The temperature of the gas is $ {{T}}\\,\\text{K}$ and the volume of the vessel is $ {{V}}\\,\\text{L}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "rengas": "A car tyre contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$. The inner volume of the tyre is $ {{V}}\\,\\text{L}$. Pressure means the total pressure, atmospheric pressure included. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pullo": "A gas cylinder contains $ {{n}}\\,\\text{mol}$ of gas at a temperature of $ {{T}}\\,\\text{K}$. The volume of the cylinder is $ {{V}}\\,\\text{L}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
+   },
+   "kysymys": "Calculate the pressure of the gas in $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $n={{n}}\\,\\text{mol}$, $T={{T}}\\,\\text{K}$, $V={{V}}\\,\\text{L}$, $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. Asked: the pressure $p$ in $\\text{kPa}$.",
+    "**Principle.** The ideal gas law connects the pressure, volume, amount of substance and temperature of a gas.",
+    "**Formula.** $pV=nRT$, so $p=\\dfrac{nRT}{V}$.",
+    "**Conversions.** The volume is in litres: $1\\,\\text{L}=0.001\\,\\text{m}^{3}$, so $V={{V}}\\cdot0.001\\,\\text{m}^{3}$. The temperature is already in kelvins. The pressure comes out in pascals, and $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Substitution.** $p=\\dfrac{ \\begin{gathered} {{n}}\\,\\text{mol} \\\\ {}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K}) \\\\ {}\\cdot{{T}}\\,\\text{K} \\end{gathered} }{ {{V}}\\cdot0.001\\,\\text{m}^{3} }$ in pascals; in kilopascals the result is a thousandth of this.",
+    "**Answer.** $p={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{pV}{nT}={{a}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}/({{n}}\\,\\text{mol}\\cdot{{T}}\\,\\text{K})\\approx{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. The pressure is of the order of atmospheric pressure ($101\\,\\text{kPa}$) or larger, which suits a closed gas."
+   ]
+  },
+  "ty-v": {
+   "tilanne": {
+    "ilmapallo": "A balloon contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$. The pressure of the air in the balloon is $ {{p}}\\,\\text{kPa}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pullo": "A gas cylinder contains $ {{n}}\\,\\text{mol}$ of gas at a temperature of $ {{T}}\\,\\text{K}$ and a pressure of $ {{p}}\\,\\text{kPa}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pumppu": "The cylinder of a bicycle pump contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$ and a pressure of $ {{p}}\\,\\text{kPa}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
+   },
+   "kysymys": "Calculate the volume of the gas in $\\text{L}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $n={{n}}\\,\\text{mol}$, $T={{T}}\\,\\text{K}$, $p={{p}}\\,\\text{kPa}$, $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. Asked: the volume $V$ in $\\text{L}$.",
+    "**Principle.** The ideal gas law connects the pressure, volume, amount of substance and temperature of a gas.",
+    "**Formula.** $pV=nRT$, so $V=\\dfrac{nRT}{p}$.",
+    "**Conversions.** The pressure is in kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$. The temperature is already in kelvins. The volume comes out in cubic metres, and $1\\,\\text{m}^{3}=1000\\,\\text{L}$.",
+    "**Substitution.** $V=\\dfrac{ \\begin{gathered} {{n}}\\,\\text{mol} \\\\ {}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K}) \\\\ {}\\cdot{{T}}\\,\\text{K} \\end{gathered} }{ {{p}}\\cdot1000\\,\\text{Pa} }$ in cubic metres; in litres the result is a thousand times this.",
+    "**Answer.** $V={{a}}\\,\\text{L}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $pV={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{a}}\\cdot0.001\\,\\text{m}^{3}\\approx{{n}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}$. For comparison, one mole of gas takes up about $24\\,\\text{L}$ at atmospheric pressure ($101\\,\\text{kPa}$) and room temperature, so the volume is about $ {{n}}\\,\\text{mol}\\cdot24\\,\\text{L/mol}\\cdot\\dfrac{101\\,\\text{kPa}}{ {{p}}\\,\\text{kPa} }$."
+   ]
+  },
+  "ty-n": {
+   "tilanne": {
+    "ilmapallo": "The pressure of a balloon is $ {{p}}\\,\\text{kPa}$, its volume is $ {{V}}\\,\\text{L}$ and its temperature is $ {{T}}\\,\\text{K}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "rengas": "The total pressure in a car tyre (atmospheric pressure included) is $ {{p}}\\,\\text{kPa}$ and its inner volume is $ {{V}}\\,\\text{L}$. The temperature of the air is $ {{T}}\\,\\text{K}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pullo": "The pressure in a gas cylinder is $ {{p}}\\,\\text{kPa}$ and its volume is $ {{V}}\\,\\text{L}$. The temperature of the gas is $ {{T}}\\,\\text{K}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
+   },
+   "kysymys": "Calculate the amount of substance of the gas in $\\text{mol}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $p={{p}}\\,\\text{kPa}$, $V={{V}}\\,\\text{L}$, $T={{T}}\\,\\text{K}$, $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. Asked: the amount of substance $n$ in $\\text{mol}$.",
+    "**Principle.** The ideal gas law connects the pressure, volume, amount of substance and temperature of a gas.",
+    "**Formula.** $pV=nRT$, so $n=\\dfrac{pV}{RT}$.",
+    "**Conversions.** The pressure is in kilopascals and the volume in litres: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ and $1\\,\\text{L}=0.001\\,\\text{m}^{3}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$ and $V={{V}}\\cdot0.001\\,\\text{m}^{3}$. The temperature is already in kelvins.",
+    "**Substitution.** $n=\\dfrac{ {{p}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3} }{ {{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K} }$",
+    "**Answer.** $n={{a}}\\,\\text{mol}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $nRT={{a}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}\\approx{{p}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}$. For comparison, one mole of gas takes up about $24\\,\\text{L}$ at atmospheric pressure ($101\\,\\text{kPa}$), so the amount of substance is about $\\dfrac{ {{V}}\\,\\text{L} }{24\\,\\text{L/mol}}\\cdot\\dfrac{ {{p}}\\,\\text{kPa} }{101\\,\\text{kPa}}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ty-p-ei-litroja": "The volume is still in litres. Convert it to cubic metres: $1\\,\\text{L}=0.001\\,\\text{m}^{3}$.",
+  "ty-p-pascaleina": "The result is in pascals. Divide it by $1000$ to get kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "ty-p-ilman-r": "The gas constant $R$ is missing. The ideal gas law is $pV=nRT$, so $p=\\dfrac{nRT}{V}$.",
+  "ty-v-ei-paineen-muunnosta": "The pressure is still in kilopascals. Convert it to pascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "ty-v-ei-litroja": "The result is in cubic metres. Convert it to litres: $1\\,\\text{m}^{3}=1000\\,\\text{L}$.",
+  "ty-v-ilman-r": "The gas constant $R$ is missing. The ideal gas law is $pV=nRT$, so $V=\\dfrac{nRT}{p}$.",
+  "ty-n-ei-paineen-muunnosta": "The pressure is still in kilopascals. Convert it to pascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "ty-n-ei-litroja": "The volume is still in litres. Convert it to cubic metres: $1\\,\\text{L}=0.001\\,\\text{m}^{3}$.",
+  "ty-n-ilman-r": "The gas constant $R$ is missing. The ideal gas law is $pV=nRT$, so $n=\\dfrac{pV}{RT}$."
+ }
+}

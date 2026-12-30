@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["internal-energy"], ["heat"], ["work"]],
+    "ennuste": [],
+    "sisaenergia": [["internal-energy"], ["amount-substance", "left3"]],
+    "jaa": [["internal-energy"], ["temperature"]],
+    "kipina": [["temperature"], ["internal-energy"]],
+    "kaksi-tapaa": [["work", "left1"], ["heat", "left2"], ["quantity-of-heat", "left3"]],
+    "teekuppi": [["heat"], ["internal-energy", "left2"]],
+    "paasaanto": [["first-law-thermo"], ["internal-energy", "left3"], ["quantity-of-heat", "left3"], ["energy-conservation", "left4"]],
+    "merkit": [["system"]],
+    "laajenee": [["work"], ["internal-energy"]],
+    "simulaatio": [],
+    "eristetty": [["isolated-system"], ["closed-system"], ["heat"], ["work"]],
+    "esim1": [["work"], ["surroundings"], ["quantity-of-heat"], ["internal-energy"]],
+    "ratk1": [["system"], ["first-law-thermo", "left2"]],
+    "kooste": []
+  }
+}

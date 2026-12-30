@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 06f9a2c2f9c5f7dc
+CONTENT-HASH: ab4bc64898dc7337
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] exercises.json fy6-10-L2-05 (untouched line) — the display formula for $k$ is followed by a line that starts with a lone period (". Vastaa nanocoulombeina.") — drop the period after the closing $$ or end the sentence with inline maths.
 
 ## Checked
-- fy6-10-open-exercises-L2-1280-14/15/16: question, choices, reasons, solution with fractions, Vastaus/Perustelu, a = F : m block.
-- Delta: wording of the new exercise, Vastaus/Perustelu line and feedback texts checked in the captures.
-- No clipping or overflow; layout checks green in the packet.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-03, L2-05, L2-09, L2-10, L3-04; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

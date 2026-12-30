@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 963273a6027383af
+CONTENT-HASH: 537770b251043afa
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json:428 (transfer `model`) — "constant speed" is the right condition for F = G, but a student may not see why a constant speed makes the force equal to the weight (that is Newton's first law, which is FY4). Optional: add "(no acceleration, so the lifting force just balances the weight)" so the condition is not left as a bare phrase.
-- The earlier Polish items (potential energy in the crane caption, "component" in the Key idea, the length of the simulation lead, exp-1 and exp-2 that cannot refute their predictions, and the glossary entries for work, energy and power) are untouched by this diff and still stand.
+- content/en/FY3/fy3-2/lesson.md:50 — the crane caption brings in potential energy (FY4) — "As the load rises, the lifting force does work and transfers energy to the load."
+- content/en/FY3/fy3-2/inquiry.json:120 — only the correct option of prediction 3 carries a full physical argument — "Aino: $W = 0$, because the force is perpendicular to the motion."
+- content/en/FY3/fy3-2/inquiry.json:234 — the correct Joule option is conspicuously complete — remove ": work transfers energy to the water"; the feedback says it
 
 ## Checked
-- The diff is one clause in the transfer task's model answer, in an optional task. It adds the condition that the lift rises at a constant speed, which makes the F = G claim correct.
-- The change removes a hidden assumption and does not disclose an answer or add a term outside FY3 scope.
-- The rest of the lesson is unchanged and stays as I approved it.
+- Opening question is answered in theory; prediction 3 says the simulation cannot test it.
+- Predictions 1 and 2 are tested with one variable at a time; the conclusion separates model values from evidence.
+- Worked example staged; symbolic before numbers; area-under-graph goal practised in check and transfer.
+- Figures beside their text and legible at 390 px; simulation controls and W, P readout usable.
+- Retrieval, error item, checks and exit ticket have misconception feedback; workload one lesson.
+- Exercise set not judged (reviewed apart).

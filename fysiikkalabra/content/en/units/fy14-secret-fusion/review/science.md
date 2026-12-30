@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 75d985d8944cf205
+CONTENT-HASH: ca3edd276dee9ec3
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- The stored answer 430.9 should be 431.0 (1.381·10^-23 · 5.0·10^6 / 1.602·10^-19 = 431.02). Not changed by this delta, and well inside the 2 % tolerance.
 
 ## Checked
-- I read the diff against main (`git diff -- content`). The only change is one `prior` line in inquiry.json, which now says "go further:". The physics is unchanged.
-- "A magnetic field pushes moving charges sideways and can guide them along field lines" is right: the Lorentz force is perpendicular to the velocity, and charges gyrate about the field lines while they stream along them.
-- It agrees with the unit's pinch section (the force on moving charges) and with its stellarator drift sentence.
-- The previous full review is unaffected.
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
+
+- E = k_B·T = 431 eV; the label "eV" is right for the answer and is the unit the prompt asks for.
+- Built page: 430, 431 eV and 0.431 keV are accepted; 0.431 without a unit gets its own feedback (kiloelectronvolts).

@@ -68,7 +68,7 @@
         },
         {
           "text": "Hintaa, koska sähköyhtiö laskuttaa sähkön tunnin jaksoissa kerrallaan.",
-          "feedback": "Kilowattitunti on fysikaalinen suure, ei raha. Hinta lasketaan kertomalla kulutettu energia hinnalla, joka on esimerkiksi $15\\,\\text{snt/kWh}$."
+          "feedback": "Kilowattitunti on energian yksikkö, ei rahan. Hinta lasketaan kertomalla kulutettu energia hinnalla, joka on esimerkiksi $15\\,\\text{snt/kWh}$."
         }
       ]
     },
@@ -83,14 +83,17 @@
     {
       "id": "fy6-7-L1-08",
       "level": 1,
-      "text": "Oppilas laskee, kuinka kauan $1{,}0\\,\\text{kWh}$ energiaa riittää pöytätuulettimelle, jonka teho on $40\\,\\text{W}$.\n\nHänen ratkaisunsa on: ”Aika on energian ja tehon tulo, $t = E \\cdot P = 1{,}0 \\cdot 40 = 40$. Tuuletin toimii siis $40$ tuntia.”\n\nEtsi oppilaan virhe ja laske oikea aika tunteina.",
+      "text": "Opiskelija laskee, kuinka kauan $1{,}0\\,\\text{kWh}$ energiaa riittää pöytätuulettimelle, jonka teho on $40\\,\\text{W}$.\n\nHänen ratkaisunsa on: ”Aika on energian ja tehon tulo, $t = E \\cdot P = 1{,}0 \\cdot 40 = 40$. Tuuletin toimii siis $40$ tuntia.”\n\nEtsi opiskelijan virhe ja laske oikea aika tunteina.",
       "kind": [
         "error",
         "reasoning"
       ],
       "answer": 25.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 40, "feedback": "Tarkista opiskelijan kaava yksiköillä: antaako energia kertaa teho ajan?"}
+      ]
     },
     {
       "id": "fy6-7-L1-09",
@@ -147,7 +150,10 @@
       "figure": "fy6-7/washer",
       "answer": 0.8,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.35, "feedback": "Käytit kuvaajan aika-akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
+      ]
     },
     {
       "id": "fy6-7-L2-02",
@@ -171,7 +177,10 @@
       "text": "Työpöydän $60\\,\\text{W}$:n hehkulamppu vaihdetaan yhtä kirkkaaseen LED-lamppuun, jonka teho on $8{,}0\\,\\text{W}$. Lamppu palaa $4{,}0\\,\\text{h}$ vuorokaudessa. Kuinka paljon sähköenergiaa vaihto säästää vuodessa ($365$ vuorokautta)? Vastaa kilowattitunteina.",
       "answer": 75.92,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 87.6, "feedback": "Säästö on kahden lampun energioiden ero. Laskit vain yhden lampun energian."}
+      ]
     },
     {
       "id": "fy6-7-L2-05",
@@ -277,7 +286,7 @@
     {
       "id": "fy6-7-L2-07",
       "level": 2,
-      "text": "Oppilas mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta) olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Opiskelija mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta) olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "experiment",
         "data",
@@ -323,7 +332,11 @@
       "figure": "fy6-7/dryer",
       "answer": 0.45,
       "unit": "€",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 2.5, "feedback": "Tämä on energia kilowattitunteina. Kysyttiin hintaa."},
+        {"value": 0.612, "feedback": "Käytit kuvaajan aika-akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
+      ]
     },
     {
       "id": "fy6-7-L2-09",
@@ -379,7 +392,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli noin $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
           "correct": true
         },
         {
@@ -424,7 +437,11 @@
       "text": "Kuukauden sähkölaskun summa on $64{,}20\\,\\text{€}$. Siihen sisältyvät energian ja siirron perusmaksut, yhteensä $8{,}50\\,\\text{€}$. Energia ja siirto maksavat yhteensä $15{,}0\\,\\text{snt/kWh}$. Kuinka paljon sähköenergiaa kotona käytettiin kuukauden aikana?",
       "answer": 371.333333,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 428, "feedback": "Kaikki laskun rahat eivät ole kulutetusta energiasta. Mitä summaan kuuluu, joka ei riipu kulutuksesta?"},
+        {"value": 484.7, "feedback": "Kaikki laskun rahat eivät ole kulutetusta energiasta. Mitä summaan kuuluu, joka ei riipu kulutuksesta?"}
+      ]
     },
     {
       "id": "fy6-7-L3-03",
@@ -432,7 +449,10 @@
       "text": "Lämminvesivaraajan lämmitysvastuksen resistanssi on $26{,}5\\,\\Omega$, ja se on kytketty $230\\,\\text{V}$:n jännitteeseen. Varaaja lämmittää vettä yöllä $2{,}50\\,\\text{h}$. Oletetaan, että vastuksen resistanssi pysyy vakiona. Kuinka paljon sähköenergiaa varaaja käyttää yön aikana? Vastaa kilowattitunteina.",
       "answer": 4.990566,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.996, "feedback": "Tämä on teho kilowatteina. Kysyttiin energiaa yön ajalta."}
+      ]
     },
     {
       "id": "fy6-7-L3-04",

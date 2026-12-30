@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["net-force"], ["mass"], ["acceleration"]],
+    "karry": [["velocity"]],
+    "ennuste-massa": [["net-force"], ["mass"], ["acceleration", "left3"]],
+    "testaa": [["net-force"], ["mass"]],
+    "kokonaisvoima": [["net-force"], ["vector-sum"]],
+    "ennuste-voima": [["net-force"], ["mass"], ["acceleration"], ["directly-proportional", "v"]],
+    "laki": [["dynamics-law"], ["net-force", "s"], ["mass", "s"], ["acceleration", "s"]],
+    "massa": [["net-force"], ["mass"], ["acceleration", "right2"]],
+    "suunta": [["net-force"], ["acceleration"], ["velocity", "left2"]],
+    "ennuste-lasku": [["acceleration", "left2"]],
+    "tasapaino": [["net-force"], ["constant-velocity", "right1"]],
+    "esim1": [["tension"], ["free-body"], ["air-resistance"], ["acceleration"]],
+    "ratk1": [["weight", "a"], ["tension", "a"], ["second-law", "left3"]],
+    "jarrutus": [["net-force"], ["air-resistance"], ["acceleration", "right2"]],
+    "kuorma": [["net-force"], ["mass", "right2"]],
+    "pallo": [["net-force"], ["air-resistance"], ["weight", "v"]]
+  }
+}

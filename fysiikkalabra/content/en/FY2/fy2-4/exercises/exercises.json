@@ -7,7 +7,10 @@
       "text": "An electric motor takes electrical energy of $400\\,\\text{J}$ and gives $340\\,\\text{J}$ of kinetic energy. What is the efficiency of the motor? Give the answer as a percentage.",
       "answer": 85,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 117.647, "feedback": "Efficiency cannot exceed $100\\,\\%$. Which energy is taken in and which is obtained?"}
+      ]
     },
     {
       "id": "fy2-4-L1-02",
@@ -15,7 +18,10 @@
       "text": "An LED lamp takes a power of $8.0\\,\\text{W}$ from the electricity grid and gives a light power of $2.4\\,\\text{W}$. What is the efficiency of the lamp? Give the answer as a percentage.",
       "answer": 30,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 333.333, "feedback": "Efficiency cannot exceed $100\\,\\%$. Check which power goes on top."}
+      ]
     },
     {
       "id": "fy2-4-L1-03",
@@ -23,7 +29,11 @@
       "text": "The efficiency of an incandescent lamp is $5.0\\,\\%$, and the lamp takes a power of $60\\,\\text{W}$ from the electricity grid. How large is the light power given by the lamp? Give the answer in watts.",
       "answer": 3.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12, "feedback": "You divided the power by the percentage. The light power is a share of the input power."},
+        {"value": 57, "feedback": "This is the loss power. The question asks for the light power."}
+      ]
     },
     {
       "id": "fy2-4-L1-04",
@@ -31,7 +41,10 @@
       "text": "The efficiency of an electric motor is $90\\,\\%$, and it gives useful energy of $1800\\,\\text{J}$. How much electrical energy did the motor take? Give the answer in joules.",
       "answer": 2000,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1620, "feedback": "You multiplied the useful energy by the efficiency. Should the input be larger or smaller than the useful energy?"}
+      ]
     },
     {
       "id": "fy2-4-L1-05",
@@ -39,7 +52,10 @@
       "text": "Radiation energy of $5.0\\,\\text{kJ}$ hits a solar panel, and the efficiency of the panel is $20\\,\\%$. How much energy becomes losses? Give the answer in kilojoules.",
       "answer": 4.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "This is the useful energy. The question asks for the losses."}
+      ]
     },
     {
       "id": "fy2-4-L1-06",
@@ -63,8 +79,8 @@
           "feedback": "Careful building can only reduce the losses. The efficiency approaches $100\\,\\%$ but does not exceed it, because there cannot be more useful energy than energy taken."
         },
         {
-          "text": "The claim is possible if the device turns some of the energy into new energy.",
-          "feedback": "Energy is neither created nor destroyed; it changes from one form to another. If a device gave more energy than it takes, energy would appear out of nothing, which is impossible."
+          "text": "The claim is impossible, because energy is conserved and so the efficiency is always exactly $100\\,\\%$.",
+          "feedback": "Energy is conserved, but part of it turns into losses, so the efficiency is usually below $100\\,\\%$. Only more than $100\\,\\%$ is impossible."
         },
         {
           "text": "The claim is possible if the device runs for a long time, because then the useful energy grows.",
@@ -81,7 +97,10 @@
       ],
       "answer": 9.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 63, "feedback": "You added the energies. The kinetic energy is part of the battery energy."}
+      ]
     },
     {
       "id": "fy2-4-L1-08",
@@ -92,7 +111,10 @@
       ],
       "answer": 200,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 162, "feedback": "You multiplied the output power by the efficiency. Should the input be larger or smaller?"}
+      ]
     },
     {
       "id": "fy2-4-L1-09",
@@ -115,7 +137,11 @@
       "text": "An electric motor takes a power of $1.0\\,\\text{kW}$ from the electricity grid, and its efficiency is $80\\,\\%$. The motor runs for $2.0\\,\\text{min}$. How much kinetic energy does the motor give? Give the answer in kilojoules.",
       "answer": 96,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "This is the energy taken by the motor. Part of it is lost."},
+        {"value": 1.6, "feedback": "You multiplied the power by minutes. Convert the time to seconds."}
+      ]
     },
     {
       "id": "fy2-4-L2-02",
@@ -123,7 +149,11 @@
       "text": "An LED lamp with an efficiency of $30\\,\\%$ takes a power of $9.0\\,\\text{W}$. An incandescent lamp with an efficiency of $5.0\\,\\%$ gives the same light power. How large a power does the incandescent lamp take from the electricity grid? Give the answer in watts.",
       "answer": 54,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.7, "feedback": "This is the light power of the lamps. The question asks for the input power of the incandescent lamp."},
+        {"value": 1.5, "feedback": "You swapped the efficiencies. Which lamp must take more power?"}
+      ]
     },
     {
       "id": "fy2-4-L2-03",
@@ -131,7 +161,11 @@
       "text": "An incandescent lamp with an electrical power of $60\\,\\text{W}$ and an efficiency of $5.0\\,\\%$ burns for $4.0\\,\\text{h}$. How much electrical energy becomes heat? Give the answer in kilowatt-hours.",
       "answer": 0.228,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.24, "feedback": "This is the whole electrical energy taken in. Part of it becomes light."},
+        {"value": 0.012, "feedback": "This is the energy that becomes light. The question asks for the heat."}
+      ]
     },
     {
       "id": "fy2-4-L2-04",
@@ -139,7 +173,11 @@
       "text": "The efficiency of the petrol engine of a car is $25\\,\\%$, and the engine gives a power of $15\\,\\text{kW}$ to move the car. How large is the loss power, that is, the power that becomes heat? Give the answer in kilowatts.",
       "answer": 45,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "This is the input power of the engine. The question asks for the loss power."},
+        {"value": 3.75, "feedback": "You multiplied the useful power by the efficiency. First find the input power."}
+      ]
     },
     {
       "id": "fy2-4-L2-05",
@@ -181,7 +219,10 @@
             "2.7"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.964286, "feedback": "You compared the light powers. The question asks for the ratio of efficiencies."}
+      ]
     },
     {
       "id": "fy2-4-L2-06",
@@ -239,25 +280,25 @@
         "concept",
         "reasoning"
       ],
-      "answer": "The efficiency of motor B is greater: it turns $80\\,\\%$ of the power taken into useful power, motor A only $75\\,\\%$.",
+      "answer": "The efficiency of motor B is greater, because its losses are a smaller share of the power taken.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "The efficiency of motor B is greater: it turns $80\\,\\%$ of the power taken into useful power, motor A only $75\\,\\%$.",
+          "text": "The efficiency of motor B is greater, because its losses are a smaller share of the power taken.",
           "feedback": "Correct: $\\eta_\\text{B} = \\dfrac{400\\,\\text{W}}{500\\,\\text{W}} = 0.80$ and $\\eta_\\text{A} = \\dfrac{1.5\\,\\text{kW}}{2.0\\,\\text{kW}} = 0.75$. Efficiency compares the useful power with the power taken; it does not tell how large the power is.",
           "correct": true
         },
         {
-          "text": "The efficiency of motor A is greater, because it gives a greater useful power.",
+          "text": "The efficiency of motor A is greater, because the useful power it gives is many times that of B.",
           "feedback": "A greater useful power does not mean a greater efficiency. Efficiency is the share of the useful power in the power taken, and A also takes much more power."
         },
         {
-          "text": "The efficiencies of the motors are the same, because the loss power of both is $0.5\\,\\text{kW}$.",
+          "text": "The efficiencies of the motors are equally great, because the loss power of each motor is $0.5\\,\\text{kW}$.",
           "feedback": "The loss powers are $2.0\\,\\text{kW} - 1.5\\,\\text{kW} = 0.5\\,\\text{kW}$ and $500\\,\\text{W} - 400\\,\\text{W} = 100\\,\\text{W}$, which are not the same. Besides, the efficiency is decided by the share of the loss in the power taken, not by the size of the loss."
         },
         {
-          "text": "The efficiencies cannot be compared, because the powers of the motors are different.",
+          "text": "The efficiencies of the motors cannot be compared, because the powers they take are quite different.",
           "feedback": "Efficiency is a ratio, so the efficiencies of devices of different sizes can be compared. That is exactly why a ratio is useful."
         }
       ]
@@ -265,7 +306,7 @@
     {
       "id": "fy2-4-L2-08",
       "level": 2,
-      "text": "An electric motor takes power $2.5\\,\\text{kW}$ steadily from the mains and runs for $4.0\\,\\text{min}$. During that time it gives kinetic energy $360\\,\\text{kJ}$. A student calculated the efficiency of the motor like this:\n\nLine 1: power $P_\\text{o} = 2.5\\,\\text{kW} = 2500\\,\\text{W}$ and time $t = 4.0\\,\\text{min} = 240\\,\\text{s}$.\n\nLine 2: energy taken $E_\\text{o} = P_\\text{o} \\cdot t$, so $E_\\text{o} = 2500\\,\\text{W} \\cdot 240\\,\\text{s}$, which gives $E_\\text{o} = 600\\,\\text{kJ}$.\n\nLine 3: loss energy $E_\\text{h} = E_\\text{o} - E_\\text{a}$, so $E_\\text{h} = 600\\,\\text{kJ} - 360\\,\\text{kJ}$, which gives $E_\\text{h} = 240\\,\\text{kJ}$.\n\nLine 4: efficiency $\\eta = E_\\text{o} : E_\\text{a}$, so $\\eta = 600\\,\\text{kJ} : 360\\,\\text{kJ}$, which gives $\\eta = 1.67 = 167\\,\\%$.\n\nWhich line is wrong?",
+      "text": "An electric motor steadily takes a power of $2.5\\,\\text{kW}$ from the mains and runs for $4.0\\,\\text{min}$. During that time it gives $360\\,\\text{kJ}$ of kinetic energy. A student calculated the efficiency of the motor like this:\n\nLine 1: power $P_\\text{o} = 2.5\\,\\text{kW} = 2500\\,\\text{W}$ and time $t = 4.0\\,\\text{min} = 240\\,\\text{s}$.\n\nLine 2: energy taken $E_\\text{o} = P_\\text{o} \\cdot t$, so $E_\\text{o} = 2500\\,\\text{W} \\cdot 240\\,\\text{s}$, which gives $E_\\text{o} = 600\\,\\text{kJ}$.\n\nLine 3: loss energy $E_\\text{h} = E_\\text{o} - E_\\text{a}$, so $E_\\text{h} = 600\\,\\text{kJ} - 360\\,\\text{kJ}$, which gives $E_\\text{h} = 240\\,\\text{kJ}$.\n\nLine 4: efficiency $\\eta = E_\\text{o} : E_\\text{a}$, so $\\eta = 600\\,\\text{kJ} : 360\\,\\text{kJ}$, which gives $\\eta = 1.67 = 167\\,\\%$.\n\nWhich line is wrong?",
       "kind": [
         "error",
         "reasoning"
@@ -304,7 +345,11 @@
       "figure": "fy2-4/grid",
       "answer": 25,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33.3333, "feedback": "You divided the useful energy by the losses. Efficiency compares with the energy going in."},
+        {"value": 75, "feedback": "This is the share of losses. The question asks for the efficiency."}
+      ]
     }
   ],
   "level3": [
@@ -353,7 +398,10 @@
             "0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 100, "feedback": "You halved the largest loss of pump B. Compare pump A's losses too."}
+      ]
     },
     {
       "id": "fy2-4-L3-02",
@@ -361,7 +409,10 @@
       "text": "A radiation power of $1.2\\,\\text{kW}$ hits a solar panel, and the efficiency of the panel is $20\\,\\%$. How long does the panel need to produce $0.50\\,\\text{MJ}$ of electrical energy? Give the answer in seconds.",
       "answer": 2083.33,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 416.667, "feedback": "You used the power hitting the panel. Not all radiation becomes electricity."}
+      ]
     },
     {
       "id": "fy2-4-L3-03",
@@ -374,19 +425,26 @@
       "figure": "fy2-4/grid",
       "answer": 72.22,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 65, "feedback": "You subtracted the efficiencies. Find how much energy the new motor takes in."},
+        {"value": 27.7778, "feedback": "This is the new motor's input as a share of the old. The question asks for the saving."}
+      ]
     },
     {
       "id": "fy2-4-L3-04",
       "level": 3,
-      "text": "An electric car takes energy of $17\\,\\text{kWh}$ from its battery over a distance of one hundred kilometres, and the combined efficiency of its motor and transmission is $90\\,\\%$. A petrol car uses $6.0\\,\\textsf{l}$ of petrol per hundred kilometres, and the energy content of petrol is $32\\,\\text{MJ/l}$. The efficiency of the petrol engine is $25\\,\\%$.\n\nConvert the energy that the petrol car takes from its tank into kilowatt-hours and calculate how many times as large it is compared with the energy the electric car takes from its battery. Also calculate the useful energy of each car per hundred kilometres and use it to explain why the energies taken by the cars differ so much. The cars are of similar size and are driven in the same way. The examination covers only the cars' own use of energy: the production of electricity and petrol is not taken into account.",
+      "text": "An electric car takes energy of $17\\,\\text{kWh}$ from its battery over a distance of one hundred kilometres, and the overall efficiency of its motor and transmission is $90\\,\\%$. A petrol car uses $6.0\\,\\textsf{l}$ of petrol per hundred kilometres, and the energy content of petrol is $32\\,\\text{MJ/l}$. The efficiency of the petrol engine is $25\\,\\%$.\n\nConvert the energy that the petrol car takes from its tank into kilowatt-hours and calculate how many times as large it is compared with the energy the electric car takes from its battery. Also calculate the useful energy of each car per hundred kilometres and use it to explain why the energies taken by the cars differ so much. The cars are of similar size and are driven in the same way. The examination covers only the cars' own use of energy: the production of electricity and petrol is not taken into account.",
       "kind": [
         "model",
         "reasoning"
       ],
       "answer": 3.1,
       "unit": "times",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 11.2941, "feedback": "You compared megajoules with kilowatt-hours. Convert to the same unit."}
+      ]
     },
     {
       "id": "fy2-4-L3-05",
@@ -434,7 +492,10 @@
             "1510"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 9.855, "feedback": "This is the whole year's electrical energy. Only part of it becomes heat in the lamp."}
+      ]
     }
   ]
 }

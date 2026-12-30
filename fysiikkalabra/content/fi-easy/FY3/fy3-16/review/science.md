@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4efb7d3ab5342f
+CONTENT-HASH: 4c3f67117162f219
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: layout figures and four option figures added to Tarkista 1 (teacher-approved; descriptions: constant 0 °C, rise towards outside temperature, fall below 0 °C, step to outside temperature) match the option texts and the correct option's feedback (rise slowing as the difference shrinks); texts unchanged; exactly one correct option.
+- batch delta review: one added sentence asks whether the numbers are model values or measurements; the model answer says they are computed with a model and names its assumption. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
+- Hash the same at the start and the end.

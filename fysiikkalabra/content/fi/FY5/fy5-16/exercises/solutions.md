@@ -215,7 +215,10 @@ D &= 2{,}0 + 1{,}0 + 0{,}375 \\
 \end{aligned}$$
 Kohta b:
 $$\begin{aligned}
-2^{\,\Delta L / (3\,\text{dB})} &\ge 3{,}375 \\
+2^{\,\Delta L / (3\,\text{dB})} &\ge 3{,}375
+\end{aligned}$$
+Tuntematon on eksponentissa, joten otetaan molemmista puolista $\lg$. Koska $\lg(2^x) = x \cdot \lg 2$, saadaan $\dfrac{\Delta L}{3\,\text{dB}} \cdot \lg 2 \ge \lg 3{,}375$.
+$$\begin{aligned}
 \Delta L &\ge 3\,\text{dB} \cdot \frac{\lg 3{,}375}{\lg 2} \\
 &= 3\,\text{dB} \cdot 1{,}755 \\
 &= 5{,}26\,\text{dB}
@@ -241,7 +244,7 @@ t_\text{v} &= \frac{8\,\text{h}}{2^{\,2{,}33}} \\
 \end{aligned}$$
 Kohta c: annos on $\dfrac{3{,}0\,\text{h}}{1{,}59\,\text{h}} = 1{,}89$ eli $190\,\%$. Etäisyydellä $16\,\text{m}$ taso on $100\,\text{dB} - 6\,\text{dB} = 94\,\text{dB}$ ja tulpat korvissa $86\,\text{dB}$. Silloin $n = \dfrac{1}{3}$, $t_\text{v} = \dfrac{8\,\text{h}}{2^{1/3}} = 6{,}35\,\text{h}$ ja annos on $\dfrac{3{,}0\,\text{h}}{6{,}35\,\text{h}} = 0{,}47$ eli $47\,\%$.
 **Vastaus:** a) $100\,\text{dB}$. b) $1{,}6\,\text{h}$, kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. c) Paikallaan etäisyydellä $8{,}0\,\text{m}$ annos on $190\,\%$ vertailuannoksesta. Jos kuulija pitää tulpat korvissa myös etäisyydellä $16\,\text{m}$, annos putoaa noin $47\,\%$:iin eli jää vertailuannoksen alle. Se ei takaa kuulon turvallisuutta, mutta pienentää rasitusta selvästi.
-**Järkevyys:** Ilman tulppia vertailuaika olisi vain $8\,\text{h} : 2^5 = 0{,}25\,\text{h}$, joten $8\,\text{dB}$:n vaimennus pidentää sitä noin kuusinkertaiseksi, ja $1{,}59\,\text{h} : 0{,}25\,\text{h} = 6{,}3 \approx 2^{8/3} = 6{,}35$.
+**Järkevyys:** Ilman tulppia vertailuaika olisi vain $8\,\text{h} : 2^5 = 0{,}25\,\text{h}$, joten $8\,\text{dB}$:n vaimennus pidentää sitä noin kuusinkertaiseksi, ja $1{,}587\,\text{h} : 0{,}25\,\text{h} \approx 6{,}35 \approx 2^{8/3}$.
 
 ## fy5-16-L1-09
 **Annettu:** kuvasta ruohonleikkurin taso $L = 90\,\text{dB}$; vertailu $L_0 = 85\,\text{dB}$ ja $t_0 = 8\,\text{h}$
@@ -296,13 +299,13 @@ $$\begin{aligned}
 t_2 &= \frac{8\,\text{h}}{7{,}943} \\
 &\approx 1{,}007\,\text{h}
 \end{aligned}$$
-**Vastaus:** $t_2 \approx 1{,}0\,\text{h}$ on c-kohdan aika kahdella merkitsevällä numerolla, koska tasot on annettu kokonaisina desibeleinä.
+**Vastaus:** $t_2 \approx 1{,}0\,\text{h}$. C-kohdan aika annetaan kahden merkitsevän numeron tarkkuudella, koska tasot on annettu kokonaisina desibeleinä.
 
 a) Taso ei ole verrannollinen intensiteettiin $I$, vaan sen logaritmiin: yhtä suuri lisäys tasossa vastaa aina yhtä suurta kerrointa intensiteetissä. Siksi kuuloalueen intensiteetit, jotka kasvavat kuulokynnyksestä kipukynnykseen noin $10^{12}$-kertaisiksi, mahtuvat välille $0$–$120\,\text{dB}$.
 
 b) $3\,\text{dB}$:n lisäys noin kaksinkertaistaa intensiteetin (kerroin $2{,}0$), ja $10\,\text{dB}$:n lisäys kymmenkertaistaa sen.
 
-c) Tasolla $85\,\text{dB}$ työnantajan on aineiston mukaan laadittava meluntorjuntaohjelma, kuulonsuojaimia on käytettävä ja alueet, joilla tällaista altistumista voi esiintyä, on merkittävä.
+c) Kun altistus saavuttaa ylemmän toiminta-arvon $85\,\text{dB}$ tai ylittää sen, kuulonsuojaimia on käytettävä. Jos arvo ylittyy, työnantajan on lisäksi laadittava meluntorjuntaohjelma ja merkittävä alueet, joilla tällaista altistumista voi esiintyä.
 
 Taulukon kolme arvoa ovat kahdeksan tunnin työpäivän altistustasoja, koska melun energia-annos määritetään aina kahdeksan tunnin työpäivälle. Jos taso $94\,\text{dB}$ kestää koko työpäivän, päivän altistustaso on $94\,\text{dB(A)}$ eli $7\,\text{dB}$ raja-arvon $87\,\text{dB(A)}$ yläpuolella. Raja-arvo arvioidaan kuulonsuojaimen sisäpuolelta, joten suojainten olisi silloin vaimennettava korvaan tulevaa tasoa vähintään $7\,\text{dB}$.
 

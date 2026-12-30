@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d5d83fa07cf2b78a
+CONTENT-HASH: 0747c774674f8ed1
 
-Delta review (Malusin laki poisto), scope: the unit "Valo" formula block and the paragraph after it. The row and the two explanation sentences (I_0, theta) are removed cleanly. The list of symbols now runs from the grating equation straight to the thin-film sentence, with no dangling "and" or orphan reference to Malus. The text reads smoothly in this language. The only remaining mention is the review link to fy7-15 (Valon polarisaatio), which is right for a prerequisite pointer.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+none
+
+## Checked
+Rajakulmakuva renderöity (suomenkielinen lähde, 360 px; sama koordinaattimuutos kaikissa kielissä): merkintä α₁ > α_r on oman kaarensa vieressä tiheämmässä aineessa eikä peitä säteitä; α_r erillään. Ideaalinen muuntaja: termi sama kuin jakson muissa kohdissa.

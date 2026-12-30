@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: fb46aec0512cf1e0
-SCOPE: delta numbers,reflow,typography from 15261a26498e83ce base 4b05399
+CONTENT-HASH: 659933a9aa75096b
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:76 (L1-05) — "$E = hf$, josta:" is followed by $f = c/\lambda$, which does not follow from $E = hf$: it is the wave equation, a second basic law. The chain is right. Fix: "$E = hf$ ja $f = c/\lambda$, joten $E = hc/\lambda$ ja $\lambda = hc/E$".
-- exercises/solutions.md:143 (L2-02) and :472 (L3-05) — the same "josta" problem. $I_2 = I_1(\tfrac12)^{\dots}$ and $T = (\tfrac12)^{d/d_{1/2}}$, $R = AT\eta$ are further relations, not consequences of the first row. Fix: write "ja" or "sekä" for the added laws.
-- exercises/solutions.md:249 (L3-02) — the required net rate ($30\,\text{min}^{-1}$) is written as $R_\text{t}$ in $(\tfrac12)^{d/d_{1/2}} = R_\text{t}/(R_0 - R_\text{t})$. This is only correct because the requirement happens to equal the background. The text before 8g had the same issue. Fix: a symbol of its own, e.g. $R_\text{s}$.
+- exercises.json:496 (L3-06, table caption) — "suuruusluokat NIST XCOM -tietokannan vaimennuskertoimista" undersells the data, which the earlier review found equal to the XCOM shares rounded to a whole per cent — for example "laskettu NIST XCOM -tietokannan vaimennuskertoimista".
+- answers.py:11 (L1-01, code comment only) — the comment says 18,93 %, the line computes 18,896 %; the answer 18,9 % is right — correct the comment to 18,90 %.
 
 ## Checked
-- The hash was fb46aec0512cf1e0 at the start and the end. Scope: delta on solutions.md only.
-- The packet's diff view flattens the aligned blocks, so I read the Kaava blocks on disk. Each is a proper `aligned` block with one equation per row.
-- A script compared the file with the pre-8g commit e16119cde8. Every changed line lies inside a Kaava step. No Annettu, Muunnokset, Sijoitus, Vastaus or Järkevyys line changed, and exercises.json and answers.py are unchanged.
-- I checked each new derivation step. The ratio form $\tfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}}$, its logarithm and $d_{1/2} = \tfrac{d \ln 2}{\ln(\dots)}$ are correct (L2-03, L2-06, L3-04). So are the equal-attenuation rearrangement (L2-04), the net rate (L2-01, L1-07), the two-shield product (L2-02), the activity $A = R/(T\eta)$ (L3-05) and $d = d_{1/2}\ln(R_0/R)/\ln 2$ (L3-07).
-- Every Kaava now starts from the basic law and ends in the symbolic form that is substituted.
-- I recomputed L1-05: $\lambda = hc/E = 98{,}4\,\text{nm}$ for $12{,}6\,\text{eV}$. L3-02 gives $d_{1/2} = 5{,}55\,\text{mm}$ and $d = 34{,}99\,\text{mm}$. Both are unchanged and agree with the solutions.
+- Delta review: only the L2-09 answer line in solutions.md changed; unchanged tasks stand on the earlier PASS.
+- L2-09 recomputed: 800 · (1/2)^(30/12) = 141,42 per minute, so 140 with two figures.
+- Unit: `min⁻¹` in the answer line equals the task's `unit` and "pulsseina minuutissa"; "pulssia/min" in the substitution is the same unit, as a pulse count is a bare number.
+- Notation matches the other count-rate solutions of the set (L1-07, L3-02), which use min⁻¹.
+- Tolerance: 140 differs from 141,4 by 1,0 %, inside the 2 % allowed; 141,4 is accepted too.
+- Two figures follow from the half-value thickness 12 mm read off the graph; the figure's generator uses 800 per minute at d = 0.
+- Reasonableness check: 200 per minute at 24 mm and 100 at 36 mm; 140 lies between them.
+- Hash the same at start and end.

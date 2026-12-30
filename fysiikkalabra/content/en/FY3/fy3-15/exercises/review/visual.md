@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 7d50ade4747619cc
-SCOPE: delta added-exercise from af6e1c0f678902a1 base 7c23a78e2fbb
+CONTENT-HASH: e1e3e94ef4480025
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fy3-15-L2-10 — the heating value is a small stacked $\tfrac{\text{MJ}}{\text{kg}}$ in prose and feedback; a slash form $\text{MJ/kg}$ reads better inline and matches the rest of the set.
+- [Minor] solutions.md fy3-15-L1-03, Given — still "radiation power per unit area" while the Answer now says "intensity" — "intensity (power per unit area) I".
+- [Minor] solutions.md fy3-15-L2-05, Substitution — at both widths the first quotient becomes a box and "(2021)," starts the next line — give the three years the same inline form or one display row each.
+- [Minor] fy3-15-L2-05 — the table has E_fuel, E_electricity, E_district heating but the solution uses E_o, E_s, E_k (Finnish-derived) — use matching subscripts when the set is next edited.
 
 ## Checked
-- Delta: only the added exercise fy3-15-L2-10. Captures current for this hash (stamp.txt matches).
-- Opened at 1280 px with answers, feedback and solution open: fy3-15-open-exercises-L2-1280-11, fy3-15-open-exercises-L2-1280-12.
-- Question, options, reason options, feedback, solution blocks (asked, principle, assumptions, formula, estimate, calculation, answer, reasonableness) render as KaTeX, aligned rows, no clipping or overflow; units upright with thin space; the new exercise reads like its neighbours. No figure is shown by it.
-- No 390 px open-solution capture exists; layout at 360 px is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta: the changed tasks and solutions L1-03, L1-05, L2-04, L2-05, L3-05.
+- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L2-05 also at 1280 px.
+- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4

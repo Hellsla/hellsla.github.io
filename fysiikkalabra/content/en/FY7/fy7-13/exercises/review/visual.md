@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c9fbe0149ec09fe8
+CONTENT-HASH: 47ab59517c9f9e15
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md Formula in symbols — "Neighbouring fringes differ by one order" can be misread as order of magnitude; write "differ by one in the order number $k$".
+- [Minor] solutions.md fy7-13-L2-03, Given (not changed here) — "separation of the maxima ±1 66.8 cm" can be read as ±166.8 cm (same pattern, "±1 89 mm", later) — write "separation of the maxima $k = \pm 1$: $66.8\,\text{cm}$".
 
 ## Checked
-- Delta: fy7-13-L1-10 solution (full-size captures open-exercises-1280-9 and -10) and the reworded feedback from the task text. The closer calculation is now three separate display rows (\lambda L, d, \Delta y), each in its own box, units upright with thin space, no clipping; the threshold is now 3, as in the other estimation tasks. Formula-in-symbols paragraph and boxed formula read well; the answer is set apart and the reasonableness block is clear.
+- Delta: own 390 px renders of the current preview, solutions open: 13-13 (L2-03), 13-20 (L2-10, with figure), 13-25 (L3-05, with table).
+- 595 lines per millimetre, the shortened formula block and the N = 1 mm : d form render cleanly; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish n/a (English: 5) · accessibility 5

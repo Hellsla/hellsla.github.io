@@ -29,7 +29,7 @@ a ylös
 **Conversions:** $2.10\,\text{kN} = 2.10\cdot 1000\,\text{N} = 2100\,\text{N}$; the result is changed back into kilonewtons at the end.
 **Substitution:** $\Sigma F = 2100\,\text{N} - 90.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 2100\,\text{N} - 882.9\,\text{N} = 1217.1\,\text{N} \approx 1.22\,\text{kN}$
 **Answer:** $1.22\,\text{kN}$ upwards, three significant figures like the mass $90.0\,\text{kg}$ and the air resistance $2.10\,\text{kN}$.
-**Reasonableness:** The air resistance is about $2.4$ times the weight $883\,\text{N}$, so about $1.4$ weights are left upwards, about $1.2\,\text{kN}$. The net force points up although the skydiver moves down, so the skydiver slows down.
+**Reasonableness:** The air resistance is about $2.4$ times the weight $883\,\text{N}$, so a net upward force of about $1.4$ times the weight is left, about $1.2\,\text{kN}$. The net force points up although the skydiver moves down, so the skydiver slows down.
 
 ## fy4-16-L1-03
 **Given:** height difference $h = 3.20\,\text{m}$, initial speed $v_1 = 0$, friction and air resistance are ignored; $g = 9.81\,\text{m/s}^2$
@@ -69,7 +69,7 @@ a vasen
 **Conversions:** The quantities are in SI units, so no conversions are needed. The mass cancels.
 **Substitution:** $s = \dfrac{(6.0\,\text{m/s})^2}{2\cdot 0.080\cdot 9.81\,\text{m/s}^2} = \dfrac{36\,\text{m}^2/\text{s}^2}{1.5696\,\text{m/s}^2} = 22.94\,\text{m}$
 **Answer:** $23\,\text{m}$, two significant figures like the speed $6.0\,\text{m/s}$ and the coefficient of friction $0.080$.
-**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{s} : 0.8 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
+**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{m/s} : 0.8\,\text{m/s}^2 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
 
 ## fy4-16-L1-05
 **Given:** $\mu = 0.15$, the speed is constant, air resistance is ignored
@@ -107,7 +107,7 @@ a ylös
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$. When the reading is $L = \tfrac{N}{g}$, $N = Lg$ and $a = g\left(\dfrac{L}{m} - 1\right)$
 **Conversions:** The reading is changed into the normal force by multiplying by $g$: $N = 66.5\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 652.4\,\text{N}$.
 **Substitution:** $a = 9.81\,\text{m/s}^2\cdot\left(\dfrac{66.5\,\text{kg}}{60.0\,\text{kg}} - 1\right) = 9.81\,\text{m/s}^2\cdot 0.10833 = 1.063\,\text{m/s}^2$
-**Answer:** $1.06\,\text{m/s}^2$ upwards, three significant figures like the mass $60.0\,\text{kg}$ and the reading $66.5\,\text{kg}$.
+**Answer:** $1.1\,\text{m/s}^2$ upwards, two significant figures, because the difference $66.5\,\text{kg} - 60.0\,\text{kg} = 6.5\,\text{kg}$ is known to two figures.
 **Reasonableness:** The reading is about $11\,\%$ larger than the mass, so the acceleration is about $11\,\%$ of the acceleration of free fall, about $1\,\text{m/s}^2$. The lift either starts up or slows down while moving down: both give an acceleration pointing up.
 
 ## fy4-16-L2-02
@@ -128,7 +128,7 @@ komponentit G
 ```
 **Formula:** Work-energy principle, zero level at the foot: $E_\text{initial} = E_\text{p} = mgh$ with $h = L\sin\alpha$, and $E_\text{final} = E_\text{k} = \tfrac12 mv_2^2$. The work of friction is $W_\mu = -F_\mu L$, and $F_\mu = \mu N = \mu mg\cos\alpha$. So $E_\text{initial} + W_\mu = E_\text{final}$, that is $$\begin{aligned} &mgL\sin\alpha \\ &- \mu mg\cos\alpha\cdot L \\ &= \tfrac12 mv_2^2 \end{aligned}$$, and $\mu = \dfrac{gL\sin\alpha - \tfrac12 v_2^2}{gL\cos\alpha}$
 **Conversions:** The quantities are in SI units, so no conversions are needed. The mass cancels.
-**Substitution:** The numerator is $$\begin{aligned} &9.81\cdot 18.0\cdot\sin 12.0^\circ\,\tfrac{\text{m}^2}{\text{s}^2} \\ &- \tfrac12\cdot 5.10^2\,\tfrac{\text{m}^2}{\text{s}^2} \\ &= 36.71\,\tfrac{\text{m}^2}{\text{s}^2} - 13.01\,\tfrac{\text{m}^2}{\text{s}^2} \\ &= 23.71\,\tfrac{\text{m}^2}{\text{s}^2} \end{aligned}$$ and the denominator $9.81\cdot 18.0\cdot\cos 12.0^\circ\,\tfrac{\text{m}^2}{\text{s}^2} = 172.72\,\tfrac{\text{m}^2}{\text{s}^2}$, so $\mu = \dfrac{23.71}{172.72} = 0.1373$
+**Substitution:** The numerator is $$\begin{aligned} &9.81\cdot 18.0\cdot\sin 12.0^\circ\,\tfrac{\text{m}^2}{\text{s}^2} \\ &- \tfrac12\cdot 5.10^2\,\tfrac{\text{m}^2}{\text{s}^2} \\ &= 36.713\,\tfrac{\text{m}^2}{\text{s}^2} - 13.005\,\tfrac{\text{m}^2}{\text{s}^2} \\ &= 23.708\,\tfrac{\text{m}^2}{\text{s}^2} \end{aligned}$$ and the denominator $9.81\cdot 18.0\cdot\cos 12.0^\circ\,\tfrac{\text{m}^2}{\text{s}^2} = 172.72\,\tfrac{\text{m}^2}{\text{s}^2}$, so $\mu = \dfrac{23.708}{172.72} = 0.1373$
 **Answer:** $0.137$, three significant figures like the length of the slope $18.0\,\text{m}$, the angle $12.0^\circ$ and the speed $5.10\,\text{m/s}$.
 **Reasonableness:** Without friction the speed would be $$\begin{aligned} &\sqrt{2\cdot 9.81\cdot 3.74}\,\text{m/s} \\ &\approx 8.6\,\text{m/s} \end{aligned}$$ from the drop height $h = 18.0\,\text{m}\cdot\sin 12.0^\circ \approx 3.74\,\text{m}$, so friction takes about two thirds of the energy. The coefficient is smaller than $\tan 12.0^\circ \approx 0.21$, as it should be, because the sled accelerates.
 
@@ -145,7 +145,7 @@ v alas
 **Principle:** By the work–energy principle the change in mechanical energy is the work done by forces other than the weight, here the negative work done by air resistance. Both the kinetic energy and the potential energy decrease, and the change in both is counted.
 **Formula:** Mechanical energy $E_\text{mech} = E_\text{k} + E_\text{p}$, where $E_\text{k} = \tfrac12 mv^2$ and $E_\text{p} = mgh$. Zero level at the height of the final situation: $E_\text{initial} = \tfrac12 mv_1^2 + mgh$ and $E_\text{final} = \tfrac12 mv_2^2$. The change is $\Delta E_\text{mech} = E_\text{final} - E_\text{initial}$, so $|\Delta E_\text{mech}| = \dfrac{m\left(v_1^2 - v_2^2\right)}{2} + mgh$
 **Conversions:** We calculate in joules and finally change to kilojoules: $1\,\text{kJ} = 1000\,\text{J}$.
-**Substitution:** $|\Delta E_\text{mech}| = \tfrac12\cdot 80.0\,\text{kg}\cdot\left(52.0^2 - 6.0^2\right)\,\text{m}^2/\text{s}^2 + 80.0\,\text{kg}\cdot 9.81\,\text{m/s}^2\cdot 145\,\text{m} = 106\,720\,\text{J} + 113\,796\,\text{J} = 220\,516\,\text{J} \approx 221\,\text{kJ}$
+**Substitution:** $$\begin{aligned} &|\Delta E_\text{mech}| \\ &= \tfrac12\cdot 80.0\,\text{kg}\cdot\left(52.0^2 - 6.0^2\right)\,\text{m}^2/\text{s}^2 \\ &+ 80.0\,\text{kg}\cdot 9.81\,\text{m/s}^2\cdot 145\,\text{m} \\ &= 106\,720\,\text{J} + 113\,796\,\text{J} \\ &= 220\,516\,\text{J} \\ &\approx 221\,\text{kJ} \end{aligned}$$
 **Answer:** $221\,\text{kJ}$, three significant figures like the mass $80.0\,\text{kg}$ and the speed $52.0\,\text{m/s}$.
 **Reasonableness:** Each part is about $110\,\text{kJ}$: the kinetic energy decreases almost completely ($\tfrac12\cdot 80\cdot 52^2\,\text{J} \approx 108\,\text{kJ}$), and the potential energy decreases by $mgh \approx 800\,\text{N}\cdot 145\,\text{m} \approx 116\,\text{kJ}$. The energy does not disappear but turns into motion of the air and finally into internal energy.
 
@@ -311,7 +311,7 @@ a ylös
 ```
 **Formula:** Acceleration $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newton's second law $\Sigma F = ma$, positive direction up: $N - mg = ma$, so $N = m(g + a)$
 **Conversions:** The quantities are in SI units, so no conversions are needed.
-**Substitution:** $a = \dfrac{1.20\,\text{m/s} - 0}{3.0\,\text{s} - 0} = 0.400\,\text{m/s}^2$ and $N = 62.0\,\text{kg}\cdot(9.81 + 0.400)\,\text{m/s}^2 = 62.0\,\text{kg}\cdot 10.21\,\text{m/s}^2 = 633.0\,\text{N}$
+**Substitution:** $a = \dfrac{1.20\,\text{m/s} - 0}{3.0\,\text{s} - 0} = 0.40\,\text{m/s}^2$ and $N = 62.0\,\text{kg}\cdot(9.81 + 0.40)\,\text{m/s}^2 = 62.0\,\text{kg}\cdot 10.21\,\text{m/s}^2 = 633.0\,\text{N}$
 **Answer:** $633\,\text{N}$ upwards, three significant figures like the mass $62.0\,\text{kg}$.
 **Reasonableness:** The weight is $$\begin{aligned} &62.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 \\ &\approx 608\,\text{N} \end{aligned}$$, and the normal force is $ma \approx 25\,\text{N}$ larger than that, about $4\,\%$. The acceleration is about $4\,\%$ of the free-fall acceleration, so the share matches. From the middle of the table, the points $t = 1.0\,\text{s}$ and $t = 2.0\,\text{s}$, we get $a = 0.38\,\text{m/s}^2$, so the acceleration is almost the same all the time.
 
@@ -383,30 +383,18 @@ The decrease of potential energy is used up by the negative work of friction, fi
 
 On the slope the friction force comes from the free-body diagram, and its work is $-\mu_1 mg\cos\alpha\cdot L$.
 
-A longer slope would give more speed, so the sled stops next to the fence exactly at the maximum allowed length.
+A longer slope would give more speed, so at the maximum allowed length the sled stops exactly $5.0\,\text{m}$ before the fence.
 **Free-body diagram:** On the slope the sled as a rectangle along the slope: the weight $\overline{G}$ from the centre straight down, the normal force $\overline{N}$ perpendicularly out of the slope, $N = mg\cos\alpha$, and the sliding friction $\overline{F}_\mu$ up the slope.
 
 On the flat the weight down, the normal force up, equally long, and the friction backwards, and the friction is larger there because $\mu_2 > \mu_1$. The velocity is not drawn as a force.
-```voimakuvio
-pinta -14
-G 100
-N 97,03
-F_mu 5,82 ylös
-a alas
----
-pinta 0
-G 100
-N 100
-F_mu 15 vasen
-a vasen
-```
+<svg data-fig="fy4-16/kitka-tosi"></svg>
 **Formula:** Work-energy principle for the whole way, zero level at the flat: at the start $E_\text{initial} = mgh$ with $h = L\sin\alpha$, and at the end, at rest, $E_\text{final} = 0$. The work of friction is $W_\mu = -F_\mu s$ and $F_\mu = \mu N$: on the slope $N = mg\cos\alpha$, on the flat $N = mg$. So $E_\text{initial} + W_{\mu 1} + W_{\mu 2} = E_\text{final}$, that is $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &- \mu_2 mgd \\ &= 0 \end{aligned}$$, so $L = \dfrac{\mu_2 d}{\sin\alpha - \mu_1\cos\alpha}$. At the foot of the slope $E_\text{initial} + W_{\mu 1} = E_\text{k}$, that is $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &= \tfrac12 mv^2 \end{aligned}$$, so $v = \sqrt{2gL\left(\sin\alpha - \mu_1\cos\alpha\right)}$
 **Conversions:** The quantities are in SI units, and the coefficients of friction have no unit. The mass cancels in both equations.
 **Substitution:** The expression in the denominator is $\sin 14.0\,{}^\circ - 0.060\cdot\cos 14.0\,{}^\circ = 0.2419 - 0.0582 = 0.1837$, so $L = \dfrac{0.150\cdot 20.0\,\text{m}}{0.1837} = 16.33\,\text{m}$. At the foot $v = \sqrt{2\cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}\cdot 16.33\,\text{m}\cdot 0.1837} = 7.67\,\text{m/s}$
 **Answer:** b) $16\,\text{m}$, two significant figures like the coefficient of friction $0.060$; c) $7.7\,\text{m/s}$. The mass cancels, because both the weight and the friction are proportional to the mass: a heavier child gets a larger kinetic energy but also a larger friction force, and the speed is the same.
 **Reasonableness:** The height of the slope is $h = 16.33\,\text{m}\cdot\sin 14.0\,{}^\circ = 3.95\,\text{m}$ and the horizontal distance $$\begin{aligned} &16.33\,\text{m}\cdot\cos 14.0\,{}^\circ \\ &= 15.85\,\text{m} \end{aligned}$$.
 
-On the slope friction uses up a height of $0.060\cdot 15.85\,\text{m} = 0.95\,\text{m}$ and on the flat $0.150\cdot 20.0\,\text{m} = 3.00\,\text{m}$, together $3.95\,\text{m}$, as it should. On the flat the stopping distance is $\dfrac{v^2}{2\mu_2 g} = \dfrac{(7.67\,\text{m/s})^2}{2\cdot 0.150\cdot 9.81\,\text{m/s}^2} = 20.0\,\text{m}$. The sled slides because $\tan 14.0\,{}^\circ = 0.249 > \mu_1$.
+On the slope friction uses up a height of $0.060\cdot 15.85\,\text{m} = 0.95\,\text{m}$ and on the flat $0.150\cdot 20.0\,\text{m} = 3.00\,\text{m}$, together $3.95\,\text{m}$, as it should. On the flat the stopping distance is $\dfrac{v^2}{2\mu_2 g} = \dfrac{(7.67\,\text{m/s})^2}{2\cdot 0.150\cdot 9.81\,\text{m/s}^2} = 20.0\,\text{m}$. A sliding sled accelerates down the slope because $\tan 14.0\,{}^\circ = 0.249 > \mu_1$.
 
 The calculated greatest length $16.3\,\text{m}$ holds only under the assumptions of the task.
 
@@ -435,7 +423,7 @@ The highest speed is at the start, $46.0\,\text{m/s}$, and the speed first decre
 **Formula:** The distance is mean speed times time, $s = v\Delta t$, and in uniformly changing motion the mean speed of an interval is the mean of its end speeds, so $h = \sum \dfrac{v_i + v_{i+1}}{2}\,\Delta t$. Work-energy principle, zero level at the height of the final situation: $E_\text{k} = \tfrac12 mv^2$, $E_\text{p} = mgh$ and the work of air resistance $W_\text{d} = -F_\text{d} h$, $E_\text{initial} + W_\text{d} = E_\text{final}$, that is $E_{\text{k}0} + mgh - F_\text{d} h = E_\text{k}$, so $F_\text{d} = mg + \dfrac{E_{\text{k}0} - E_\text{k}}{h}$. In part c) Newton's second law $\Sigma F = ma$, positive direction down: $mg - F_\text{d} = ma$, so $F_\text{d} = m(g - a)$
 **Conversions:** We calculate in newtons and convert to kilonewtons at the end: $1\,\text{kN} = 1000\,\text{N}$.
 **Substitution:** a) The distances of the intervals are $18.95\,\text{m}$, $12.475\,\text{m}$, $8.625\,\text{m}$, $6.35\,\text{m}$, $5.00\,\text{m}$ and $4.225\,\text{m}$. The sum is $h = 55.625\,\text{m}$. b) The kinetic energies are $E_{\text{k}0} = \tfrac12\cdot 78.0\,\text{kg}\cdot(46.0\,\text{m/s})^2 = 82\,524\,\text{J}$ and $E_\text{k} = \tfrac12\cdot 78.0\,\text{kg}\cdot(7.9\,\text{m/s})^2 = 2434\,\text{J}$, so $$\begin{aligned} &F_\text{d} = 78.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 \\ &+ \dfrac{82\,524\,\text{J} - 2434\,\text{J}}{55.625\,\text{m}} \\ &= 765.2\,\text{N} + 1439.8\,\text{N} \\ &= 2205\,\text{N} \end{aligned}$$. c) Between $3.0$ and $4.0\,\text{s}$ the speed decreases from $7.9\,\text{m/s}$ to $6.8\,\text{m/s}$, so $a = \dfrac{6.8 - 7.9}{1.0}\,\text{m/s}^2 = -1.1\,\text{m/s}^2$, that is, the acceleration points up, and $F_\text{d} = 78.0\,\text{kg}\cdot(9.81 + 1.1)\,\text{m/s}^2 = 851\,\text{N}$
-**Answer:** b) $2.21\,\text{kN}$ upwards, three significant figures like the mass $78.0\,\text{kg}$ and the speeds; a) $h = 55.6\,\text{m}$; c) the air resistance is larger than the weight, because the speed decreases and the acceleration points up.
+**Answer:** b) $2.2\,\text{kN}$ upwards, two significant figures like the speed $7.9\,\text{m/s}$; a) $h = 55.6\,\text{m}$; c) the air resistance is larger than the weight, because the speed decreases and the acceleration points up.
 **Reasonableness:** The average air resistance is about $2.9$ times the weight $765\,\text{N}$, so the net force points up and the skydiver slows down.
 
 The time average from the equation of motion is smaller: the mean acceleration is $\dfrac{46.0 - 7.9}{3.0}\,\text{m/s}^2 = 12.7\,\text{m/s}^2$, so $$\begin{aligned} &F_\text{d} \\ &\approx 78.0\,\text{kg}\cdot(9.81 \\ &+ 12.7)\,\text{m/s}^2 \\ &\approx 1.76\,\text{kN} \end{aligned}$$.
@@ -476,8 +464,15 @@ The result is reasonable: the ratio $h : x \approx 0.10$ is almost the same in e
 **Find:** the magnitude of the acceleration $a$ of the lift in $\text{m/s}^2$
 **Principle:** The weight acts on the person downwards and the normal force upwards, and by Newton's second law their sum gives the acceleration. In a lift the reading of the plate equals the weight only when the lift does not accelerate, so the acceleration comes from the difference between the reading and the weight.
 **Reading the graph:** At the start and at a steady speed the reading is about $589\,\text{N}$, the weight of the person. From $9.0\,\text{s}$ on the reading is on the grid line $550\,\text{N}$, smaller than the weight, and stays there until about $12.2\,\text{s}$. Then the acceleration points down: a lift moving up slows down.
+**Free-body diagram:** The person as a rectangle, positive direction up. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the plate up from the bottom surface, shorter than the weight. The acceleration points down.
+```voimakuvio
+pinta 0
+G 588,6
+N 550
+a alas
+```
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = \dfrac{550\,\text{N} - 60.0\,\text{kg} \cdot 9.81\,\text{m/s}^2}{60.0\,\text{kg}} = \dfrac{550\,\text{N} - 588.6\,\text{N}}{60.0\,\text{kg}} = -0.643\,\text{m/s}^2$
-**Answer:** the magnitude of the acceleration is $0.643\,\text{m/s}^2$ and its direction is down, three significant figures like the mass $60.0\,\text{kg}$.
+**Answer:** the magnitude of the acceleration is $0.64\,\text{m/s}^2$ and its direction is down, two significant figures, because the result is a difference of forces.
 **Reasonableness:** The reading is only about $7\,\%$ smaller than the weight, so the acceleration is a small part of the free-fall acceleration: $0.643 : 9.81 \approx 0.066$. A lift usually slows down at about $0.5\ldots1\,\text{m/s}^2$, so the result fits.

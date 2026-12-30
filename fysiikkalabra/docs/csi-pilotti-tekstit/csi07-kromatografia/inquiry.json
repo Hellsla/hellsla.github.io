@@ -1,0 +1,279 @@
+{
+ "version": 1,
+ "contribution": "Luku opettaa paperikromatografian erotusperiaatteen ja Rf-arvon oman mittauksen kautta ja käyttää niitä koodattujen mustenäytteiden vertailuun: toistettavuus määrää, kuinka pienen eron voi erottaa, ja yhteensopivuus erotetaan samuudesta.",
+ "learn": [
+  "selittämään, miksi seoksen aineet erottuvat paperikromatografiassa",
+  "mittaamaan Rf-arvon kuvasta ja arvioimaan sen toistettavuuden",
+  "vertaamaan mustenäytteitä koodattuina ja kertomaan, mitä yhteensopivuus ei osoita"
+ ],
+ "prior": [
+  "Seos koostuu useasta aineesta, jotka voidaan erottaa fysikaalisin menetelmin (kemian perusopinnot)",
+  "Mittaustulos ilmoitetaan epävarmuuksineen, ja toistot kertovat mittauksen hajonnasta (luku *Mittaaminen ja mittauksen luotettavuus*)"
+ ],
+ "activities": [
+  {
+   "id": "hook",
+   "stage": "herata",
+   "type": "hook",
+   "text": "Ahjo-tiimin lokikirjan sivulla on viisi merkintää, kaikki mustalla kynällä. Sivun jäljennös ja kuusi mustaa kynää ovat todiste EV-12. Paperilla jokainen musta viiva näyttää samalta.",
+   "question": "Miten voisit selvittää, onko kaksi mustaa merkintää kirjoitettu erilaisella musteella? Mitä et saisi selville, vaikka musteet osoittautuisivat samanlaisiksi?"
+  },
+  {
+   "id": "kertaus",
+   "stage": "herata",
+   "type": "choice",
+   "title": "Kertaa: seos vai puhdas aine?",
+   "prompt": "Vesiliukoisella mustalla tussilla piirretty viiva kastuu, ja sen reunoille leviää sinistä ja punertavaa väriä. Mitä havainto kertoo musteesta?",
+   "choices": [
+    {
+     "text": "Muste on seos, jossa on ainakin kaksi eri väriainetta.",
+     "correct": true,
+     "feedback": "Oikein. Seoksen aineet säilyttävät omat ominaisuutensa, ja ne voidaan erottaa toisistaan fysikaalisin menetelmin. Tässä väriaineet kulkevat veden mukana eri matkan."
+    },
+    {
+     "text": "Vesi reagoi musteen kanssa ja muodostaa uusia värillisiä aineita.",
+     "feedback": "Uusia aineita ei synny: värit olivat musteessa jo valmiiksi. Vesi vain kuljettaa väriaineita eri matkan, jolloin ne erottuvat. Erottuminen on fysikaalinen muutos, ei kemiallinen reaktio."
+    },
+    {
+     "text": "Muste on yhtä ainetta, joka näyttää eriväriseltä eri paksuisina kerroksina.",
+     "feedback": "Yksi väriaine voi vaalentua laimetessaan, mutta se ei muutu sinisestä punertavaksi. Kaksi eri väriä eri kohdissa kertoo kahdesta eri aineesta, jotka kulkevat eri matkan."
+    }
+   ]
+  },
+  {
+   "id": "ennuste-erottuminen",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste 1: mikä erottaa aineet?",
+   "prompt": "Kaksi väriainetta lähtee samalta lähtöviivalta, kun vesi nousee paperissa. Toinen kulkee lähes rintaman mukana, toinen jää lähelle lähtöviivaa. Mikä selittää eron parhaiten?",
+   "reveal": {
+    "after": "teoria",
+    "pending": "Palaute avautuu, kun olet tehnyt kromatografia-ajon ja lukenut teorian."
+   },
+   "justify": true,
+   "choices": [
+    {
+     "text": "Pitkälle kulkeva aine viihtyy paremmin liikkuvassa vedessä, ja lähelle jäävä tarttuu voimakkaammin paperiin.",
+     "correct": true,
+     "feedback": "Oikein. Jokainen aine jakautuu omalla tavallaan liikkuvan ja paikallaan pysyvän faasin kesken. Katso omasta kromatogrammistasi: mikä väri kulki pisimmälle?"
+    },
+    {
+     "text": "Pitkälle kulkevan aineen hiukkaset ovat kevyempiä, joten vesi jaksaa nostaa ne ylemmäs.",
+     "feedback": "Painovoimalla ei ole tässä merkitystä: kromatogrammi syntyy samalla tavalla vaakasuorassa paperissa. Ratkaisevaa on, kuinka hyvin aine liukenee liikkuvaan faasiin ja kuinka voimakkaasti se tarttuu paperiin."
+    },
+    {
+     "text": "Pitkälle kulkevaa ainetta on musteessa enemmän.",
+     "feedback": "Aineen määrä vaikuttaa täplän voimakkuuteen ja kokoon, ei siihen, kuinka pitkälle se kulkee. Matkan ratkaisee aineen jakautuminen liikkuvan ja paikallaan pysyvän faasin kesken."
+    }
+   ]
+  },
+  {
+   "id": "ennuste-toisto",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste 2: kuinka toistettava Rf on?",
+   "prompt": "Sama kynä ajetaan kolme kertaa samalla tavalla. Mitä odotat kolmen Rf-arvon tekevän?",
+   "reveal": {
+    "after": "teoria",
+    "pending": "Palaute avautuu, kun olet tehnyt kromatografia-ajon ja lukenut teorian."
+   },
+   "justify": true,
+   "choices": [
+    {
+     "text": "Ne ovat lähellä toisiaan mutta eivät täsmälleen samat.",
+     "correct": true,
+     "feedback": "Näin yleensä käy. Täplän keskikohta ja rintama luetaan noin millimetrin tarkkuudella, ja pisteen koko ja paperin asento vaihtelevat. Katso omista tuloksistasi, kuinka suuri vaihteluväli oli: se on menetelmäsi erottelukyky."
+    },
+    {
+     "text": "Ne ovat täsmälleen samat, koska Rf on aineen ominaisuus.",
+     "feedback": "$R_\\text{f}$ riippuu aineen lisäksi liuottimesta, paperista ja oloista, ja jokaisessa mittauksessa on lukutarkkuus. Vertaa omiin kolmeen arvoosi."
+    },
+    {
+     "text": "Ne vaihtelevat niin paljon, ettei niitä voi käyttää vertailuun.",
+     "feedback": "Huolellisessa työssä vaihtelu on yleensä selvästi pienempi kuin eri väriaineiden erot. Katso omista tuloksistasi, onko vaihteluväli pienempi kuin kahden eri komponentin $R_\\text{f}$-arvojen ero."
+    }
+   ]
+  },
+  {
+   "id": "tutkimus-1",
+   "stage": "tutki",
+   "type": "theory",
+   "sections": [
+    "Tutkimus1"
+   ]
+  },
+  {
+   "id": "ennuste-parit",
+   "stage": "ennusta",
+   "type": "text",
+   "fold": "Tunti 2",
+   "text": "**Toinen oppitunti.** Katso lokikirjan sivun jäljennöstä ennen ajoa ja kirjaa Tutkintakansion päiväkirjaan ennuste: mitkä merkinnät on mielestäsi kirjoitettu samalla kynällä? Kirjaa myös, mihin arviosi perustuu. Palaat ennusteeseen, kun parit on lukittu."
+  },
+  {
+   "id": "tutkimus-2",
+   "stage": "tutki",
+   "type": "theory",
+   "fold": "Tunti 2",
+   "sections": [
+    "Tutkimus2"
+   ]
+  },
+  {
+   "id": "teoria",
+   "stage": "selita",
+   "type": "theory",
+   "sections": [
+    "Ydinajatus",
+    "Kaava",
+    "Virheet",
+    "Kertaa"
+   ]
+  },
+  {
+   "id": "esimerkit",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Esimerkki 1",
+    "Esimerkki 2"
+   ]
+  },
+  {
+   "id": "virhe-reuna",
+   "stage": "sovella",
+   "type": "choice",
+   "title": "Mikä meni vikaan?",
+   "prompt": "Kaksi ryhmää ajaa saman kynän samalla liuottimella. Ryhmä 1 saa siniselle komponentille $R_\\text{f} = 0{,}42$ ja ryhmä 2 $R_\\text{f} = 0{,}54$. Ryhmä 2 on mitannut molemmat etäisyydet paperin alareunasta. Miksi tulokset eroavat?",
+   "choices": [
+    {
+     "text": "Alareunasta mitattuna kumpaankin matkaan tulee sama lisäys, ja se suurentaa suhdetta.",
+     "correct": true,
+     "feedback": "Oikein. Kun osoittajaan ja nimittäjään lisätään sama matka, ykköstä pienempi suhde kasvaa. Etäisyydet mitataan lähtöviivalta, koska aine ja liuotin lähtevät liikkeelle sieltä."
+    },
+    {
+     "text": "Ryhmän 2 liuotin nousi pidemmälle, joten Rf kasvoi.",
+     "feedback": "Rintaman matka ei muuta suhdetta: jos liuotin nousee pidemmälle, täpläkin kulkee pidemmälle. Ero syntyy siitä, mistä etäisyydet on mitattu."
+    },
+    {
+     "text": "Ero on tavallista toistovaihtelua.",
+     "feedback": "Ero $0{,}12$ on selvästi suurempi kuin huolellisen työn toistovaihtelu, ja tehtävässä kerrotaan sille syy: ryhmä 2 mittasi paperin alareunasta eikä lähtöviivalta."
+    }
+   ]
+  },
+  {
+   "id": "rf-lasku",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "Punaisen täplän Rf",
+   "prompt": "Kromatogrammissa liuotinrintama on noussut lähtöviivalta $75\\,\\text{mm}$ ja punaisen täplän keskikohta $36\\,\\text{mm}$. Mikä on punaisen väriaineen $R_\\text{f}$-arvo?",
+   "answer": 0.48,
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Minkä kahden matkan suhde Rf on?",
+    "$R_\\text{f} = \\dfrac{d_\\text{aine}}{d_\\text{liuotin}}$.",
+    "$R_\\text{f} = \\dfrac{36\\,\\text{mm}}{75\\,\\text{mm}}$."
+   ],
+   "mistakes": [
+    {
+     "value": 2.08,
+     "feedback": "Suhde on väärin päin. Aineen matka on osoittajassa, joten $R_\\text{f}$ on aina enintään $1$."
+    },
+    {
+     "value": 0.52,
+     "feedback": "Laskit, kuinka suuri osa matkasta jäi täplän ja rintaman väliin. $R_\\text{f}$ on täplän kulkema osuus: $\\tfrac{36}{75}$."
+    },
+    {
+     "value": 48,
+     "feedback": "$R_\\text{f}$ ilmoitetaan desimaalilukuna, ei prosentteina."
+    }
+   ],
+   "solution": "**Annettu:** $d_\\text{aine} = 36\\,\\text{mm}$, $d_\\text{liuotin} = 75\\,\\text{mm}$\n\n**Kysytty:** $R_\\text{f}$\n\n**Periaate:** $R_\\text{f}$ kertoo, kuinka suuren osan liuottimen matkasta aine kulki. Molemmat matkat mitataan lähtöviivalta.\n\n**Kaava:** $R_\\text{f} = \\dfrac{d_\\text{aine}}{d_\\text{liuotin}}$\n\n**Muunnokset:** Ei tarvita: molemmat matkat ovat millimetreinä.\n\n**Sijoitus:** $R_\\text{f} = \\dfrac{36\\,\\text{mm}}{75\\,\\text{mm}} = 0{,}48$\n\n**Vastaus:** $R_\\text{f} = 0{,}48$ (kaksi merkitsevää numeroa, kuten lähtöarvoissa).\n\n**Järkevyys:** Täplä on kulkenut vähän alle puolet rintaman matkasta, ja arvo on välillä $0$–$1$. Jos etäisyydet tunnetaan millimetrin tarkkuudella, tulos on $0{,}48 \\pm 0{,}02$."
+  },
+  {
+   "id": "todiste",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Todiste"
+   ]
+  },
+  {
+   "id": "tehtavat",
+   "stage": "sovella",
+   "type": "exercises",
+   "text": "Tee ainakin ydintehtävät. Kirjoita vertailutehtävissä näkyviin, millä säännöllä päätit, sopivatko näytteet yhteen."
+  },
+  {
+   "id": "tarkistus-1",
+   "stage": "tarkista",
+   "type": "choice",
+   "title": "1. Käsite",
+   "prompt": "Ryhmä toistaa ajon, mutta antaa liuottimen nousta kaksi kertaa pidemmälle kuin ensimmäisellä kerralla. Olot ovat muuten samat. Mitä väriaineen Rf-arvolle tapahtuu?",
+   "choices": [
+    {
+     "text": "Se pysyy likimain samana.",
+     "correct": true,
+     "feedback": "Oikein. Täplä kulkee pidemmälle samassa suhteessa kuin rintama, joten suhde $\\tfrac{d_\\text{aine}}{d_\\text{liuotin}}$ säilyy. Pidemmässä ajossa suhteellinen lukuvirhe on lisäksi pienempi."
+    },
+    {
+     "text": "Se kaksinkertaistuu.",
+     "feedback": "Täplän matka kasvaa, mutta niin kasvaa rintamankin matka. $R_\\text{f}$ on näiden suhde, ja se säilyy."
+    },
+    {
+     "text": "Se puolittuu.",
+     "feedback": "Näin kävisi, jos täplä jäisi paikalleen ja vain rintama etenisi. Täplä kulkee liuottimen mukana koko ajon ajan, joten suhde säilyy."
+    }
+   ],
+   "practice": "Kertaa kohta *Määritelmä* ja tee tehtävä *Lyhyt ja pitkä ajo*."
+  },
+  {
+   "id": "tarkistus-2",
+   "stage": "tarkista",
+   "type": "numeric",
+   "title": "2. Laskeminen",
+   "prompt": "Liuotinrintama on kulkenut lähtöviivalta $60\\,\\text{mm}$ ja keltaisen täplän keskikohta $27\\,\\text{mm}$. Mikä on keltaisen väriaineen $R_\\text{f}$-arvo?",
+   "answer": 0.45,
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Kumpi matka on osoittajassa?",
+    "$R_\\text{f} = \\dfrac{d_\\text{aine}}{d_\\text{liuotin}}$.",
+    "$R_\\text{f} = \\dfrac{27\\,\\text{mm}}{60\\,\\text{mm}}$."
+   ],
+   "mistakes": [
+    {
+     "value": 2.22,
+     "feedback": "Suhde on väärin päin: $R_\\text{f}$ on enintään $1$."
+    },
+    {
+     "value": 0.55,
+     "feedback": "Laskit täplän ja rintaman välisen matkan osuuden. $R_\\text{f}$ on täplän kulkema osuus."
+    }
+   ],
+   "practice": "Kertaa *Esimerkki 1: Rf-arvo ja lukutarkkuus*.",
+   "solution": "**Annettu:** $d_\\text{aine} = 27\\,\\text{mm}$, $d_\\text{liuotin} = 60\\,\\text{mm}$\n\n**Kysytty:** $R_\\text{f}$\n\n**Periaate:** $R_\\text{f}$ on aineen ja liuottimen lähtöviivalta kulkemien matkojen suhde.\n\n**Kaava:** $R_\\text{f} = \\dfrac{d_\\text{aine}}{d_\\text{liuotin}}$\n\n**Muunnokset:** Ei tarvita.\n\n**Sijoitus:** $R_\\text{f} = \\dfrac{27\\,\\text{mm}}{60\\,\\text{mm}} = 0{,}45$\n\n**Vastaus:** $R_\\text{f} = 0{,}45$\n\n**Järkevyys:** Täplä on kulkenut vähän alle puolet rintaman matkasta, ja arvo on välillä $0$–$1$."
+  },
+  {
+   "id": "tarkistus-3",
+   "stage": "tarkista",
+   "type": "explain",
+   "title": "3. Selitä",
+   "prompt": "Merkinnän mustenäyte ja erään kynän muste antavat saman kromatogrammin. Selitä, miksi tästä ei voi päätellä, että merkintä on kirjoitettu juuri sillä kynällä. Kerro myös, miksi poissulkeminen on vahvempi tulos kuin yhteensopivuus.",
+   "criteria": [
+    "Vastaus kertoo, että samaa mustetta on kaikissa saman mallin kynissä tai että toisella kynällä voi olla sama kuvio.",
+    "Vastaus kertoo, että sama kuvio voi johtua myös siitä, ettei menetelmä erota kahta eri mustetta (yksi liuotin, rajallinen toistettavuus).",
+    "Vastaus kertoo, että kromatogrammi ei kerro kirjoittajaa eikä kirjoitusaikaa.",
+    "Vastaus perustelee, että selvästi eri kuvio osoittaa musteet erilaisiksi, kun ero on toistettavuutta suurempi."
+   ],
+   "model": "Sama kromatogrammi kertoo, että musteet ovat tässä kokeessa samanlaisia. Samaa mustetta on kuitenkin kaikissa saman mallin kynissä, ja jollakin muulla kynällä voi olla sama kuvio. Lisäksi kaksi eri mustetta voi näyttää samalta, jos käytetty liuotin ei erota niiden väriaineita tai ero on pienempi kuin mittauksen toistettavuus. Kromatogrammi ei myöskään kerro, kuka kynää käytti tai milloin.\n\nPoissulkeminen on vahvempi, koska siihen riittää yksi selvä ero: jos näytteessä on komponentti, jota kynässä ei ole, tai Rf-arvot eroavat selvästi yli toistettavuuden, musteet eivät ole samaa. Yhteensopivuus taas sanoo vain, ettei eroa löytynyt.",
+   "practice": "Kertaa kohta *Mitä todiste kertoo ja mitä se ei kerro*."
+  },
+  {
+   "id": "pohdinta-lopuksi",
+   "stage": "tarkista",
+   "type": "exit",
+   "text": ""
+  }
+ ]
+}

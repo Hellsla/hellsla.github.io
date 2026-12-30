@@ -3,6 +3,7 @@
   "tasks": [
     {
       "id": "fy2-s1",
+      "rasti": true,
       "title": "A city gives up coal power",
       "source": "example",
       "source_note": "The city, its electricity consumption, the plants' powers, capacity factors and seasonal shares are invented example values whose order of magnitude matches Finnish power plants. The emission factors are real: the IPCC Fifth Assessment Report (AR5, 2014), Working Group III, Annex III, life-cycle emission medians, rounded. The biomass factor is the median of the IPCC's life-cycle comparison of certain biomass supply chains, not a universal factor for all electricity produced from forest wood chips.",
@@ -68,7 +69,7 @@
               "detail": "Coal $3.1 \\cdot 10^{5}\\,\\text{t}$, natural gas $1.9 \\cdot 10^{5}\\,\\text{t}$ and wind power $4.2 \\cdot 10^{3}\\,\\text{t}$ per year, in tonnes or kilograms."
             },
             {
-              "text": "Compares the alternatives: natural gas reduces the emission by about $40\\,\\%$, wind power by about $99\\,\\%$.",
+              "text": "I compared the alternatives and wrote that natural gas reduces the emission by about $40\\,\\%$ and wind power by about $99\\,\\%$.",
               "tag": "math",
               "points": 1
             }
@@ -86,7 +87,7 @@
           },
           "criteria": [
             {
-              "text": "Uses the seasonal table: the winter energy is $32\\,\\%$ of the annual energy of the wind turbines and $31\\,\\%$ of the city's annual consumption.",
+              "text": "I read the winter shares from the seasonal table: $32\\,\\%$ of the annual wind energy and $31\\,\\%$ of the city's annual consumption.",
               "tag": "transfer",
               "points": 1
             },
@@ -101,9 +102,10 @@
               "detail": "The average power of the wind turbines in winter $\\approx 58\\,\\text{MW}$ and the city's average demand $\\approx 55\\,\\text{MW}$."
             },
             {
-              "text": "Concludes that the winter energy is enough on average, but on a calm, frosty evening the combined output of the wind turbines can fall below $7\\,\\text{MW}$ when the demand is $80\\,\\text{MW}$, so more than $73\\,\\text{MW}$ is needed from elsewhere.",
+              "text": "I wrote that the winter energy is enough on average, but on a calm, frosty evening more than $73\\,\\text{MW}$ is needed from elsewhere.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "On a calm, frosty evening the combined output of the turbines can fall below $7\\,\\text{MW}$ when the demand is $80\\,\\text{MW}$."
             }
           ]
         },
@@ -114,19 +116,21 @@
           "text": "The annual electricity could also be produced by about $40$ solar parks. Using the material, estimate how much the solar parks would help on the peak evening in January. Which production methods in the table could produce power on a calm, frosty evening, and what limitations do they have?",
           "criteria": [
             {
-              "text": "Uses the material: in winter solar power gives only about $4\\,\\%$ of the annual energy (about $7\\,\\text{MW}$ on average), and on a dark evening the power is zero.",
+              "text": "I used the material and wrote that in winter solar power gives only about $4\\,\\%$ of the annual energy (about $7\\,\\text{MW}$ on average) and nothing on a dark evening.",
               "tag": "graph",
               "points": 1
             },
             {
-              "text": "Names at least two controllable or steadily producing alternatives (natural gas, biomass, hydropower, nuclear power, electricity bought from the grid).",
+              "text": "I named at least two controllable or steadily producing alternatives.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "For example natural gas, biomass, hydropower, nuclear power or electricity bought from the grid."
             },
             {
-              "text": "Describes their limitations as properties rather than absolute categories: for example, the energy of hydropower depends on rainfall, a nuclear plant runs steadily but its power cannot be raised above the rated power, and electricity bought from the grid depends on the production of others.",
+              "text": "For each alternative I named, I wrote what limits it, without claiming that its control is unlimited or impossible.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "For example, the energy of hydropower depends on rainfall, the power of a nuclear plant cannot be raised above the rated power and bought electricity depends on others' production."
             }
           ]
         },
@@ -139,20 +143,21 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "A clear recommendation that covers the annual energy and either covers the winter peak power or estimates the missing power and says how it is handled. The point comes from the reasoning, not from the production method chosen."
+              "detail": "A clear recommendation that covers the annual energy and either covers the winter peak power or gives an estimate of the missing power and how it is handled. The production method chosen does not affect the point."
             },
             {
-              "text": "Shows by calculation that the annual energy of the recommendation covers the consumption, calculates its annual emission and compares it with at least one other alternative.",
+              "text": "I showed by calculation that the annual energy of my recommendation covers the consumption, calculated its emission and compared it with at least one other alternative.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Uses at least two other arguments from the material correctly besides emissions (controllability or weather dependence, land use, fuel availability, waste, safety, construction time).",
+              "text": "Besides emissions, I used at least two other facts from the material to support the recommendation.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "For example controllability or weather dependence, land use, fuel availability, waste, safety or construction time."
             },
             {
-              "text": "Presents the strongest counterargument to the recommendation and answers it properly, without claiming that any production method is emission-free.",
+              "text": "I wrote the strongest counterargument to my recommendation and answered it without claiming that any production method is emission-free.",
               "tag": "communication",
               "points": 1
             },
@@ -174,6 +179,7 @@
     },
     {
       "id": "fy2-s2",
+      "rasti": true,
       "title": "Two sources on the same energy question",
       "text": "Many figures are published about energy production, and two publications can give very different answers to the same question. A difference does not always mean that one of them is wrong: the publications may calculate a different thing, for a different year or with a different boundary. In this task you find out what causes the difference between two publications.\n\n**Choose a question.** Choose one question about energy production that is answered with a number. For example:\n\n- How large are the carbon dioxide emissions of a production method, for example wind power, nuclear power, natural gas or peat, per unit of energy produced?\n- What share of Finland's electricity or of all its energy is produced from renewable energy sources?\n- How large is the capacity factor or the annual production of a production method in Finland?\n\nYou can also choose your own question, as long as it is answered with a number and two publications can be found on it.\n\n**Find two publications.** Find two publications yourself that answer the same question and have different publishers. The publishers can be, for example, a statistics authority, a research institute, an international organisation, a ministry, an energy company or its trade association, an environmental organisation or a news medium. Record a reference for each: author or publisher, title, year of publication, web address and the date on which you read the publication.\n\n**Answer template.** For each source, write a short answer to the following items in your notebook or file. Then write your answers to parts a)–e).\n\n1. Reference\n2. Author, publisher and purpose\n3. Time of publication and period of the data\n4. Figure, quantity and unit\n5. System boundary\n6. Assumptions and uncertainties",
       "parts": [
@@ -184,19 +190,21 @@
           "text": "State your question, the reference of each source and the figure of each source with its quantity and unit. For each source, tell who made and published it and for what purpose. Assess how the purpose may show in which figures the publication presents and how it presents them.",
           "criteria": [
             {
-              "text": "Both sources have a reference from which the publication can be found (author or publisher, title, year of publication, web address and date of reading), and the figure of each source has been written with its quantity and unit.",
+              "text": "For both sources I wrote a reference from which the publication can be found, and the figure with its quantity and unit.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "Author or publisher, title, year, web address and date of reading."
             },
             {
-              "text": "The sources have different publishers, and they answer the same question, which is answered with a number.",
+              "text": "I chose two sources from different publishers that answer the same question with a number.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "The purpose of each source has been named (for example statistics, research, press release, advertisement or position statement), and its possible effect on the choice or presentation of the figures has been assessed. A source is not rejected on the basis of its publisher alone.",
+              "text": "I wrote the purpose of each source and how it may show in the figures, and did not reject a source because of its publisher alone.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "The purpose may be, for example, statistics, research, a press release, an advertisement or a position statement."
             }
           ]
         },
@@ -207,12 +215,12 @@
           "text": "Compare the time of publication of the sources and the period their data comes from. If the units of the figures are different, convert the figures to the same unit.",
           "criteria": [
             {
-              "text": "The time of publication and the period of the data have been given for each source, and the difference between them has been taken into account. If the period is not given, this is stated.",
+              "text": "I wrote the publication time and data period of each source (or that it is not given) and how they differ.",
               "tag": "communication",
               "points": 1
             },
             {
-              "text": "The figures have been converted correctly to the same unit, or it has been justified that the units are already the same or that the figures cannot be converted into each other.",
+              "text": "I converted the figures to the same unit or wrote why no conversion is needed or possible.",
               "tag": "math",
               "points": 1
             }
@@ -225,14 +233,15 @@
           "text": "Find out the system boundary of each source. Does the figure concern electricity or all energy? Do the emissions concern only the time of operation or the whole life cycle? What other assumptions does the figure contain, and how uncertain is it?",
           "criteria": [
             {
-              "text": "For each source it has been stated whether the figure concerns electricity or total energy, or that the source does not say.",
+              "text": "For each source I wrote whether the figure concerns electricity or all energy, or that the source does not say.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "For emission figures it has been stated whether they are operational or life-cycle emissions. For other questions the corresponding boundary has been stated, for example which production methods are counted as renewable or whether the figure concerns rated power or energy produced.",
+              "text": "For each figure I wrote what it covers: operational or life-cycle emissions, or for other questions the corresponding boundary.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Another boundary is, for example, which methods count as renewable or whether the figure concerns rated power or energy produced."
             },
             {
               "key": "assumptions",
@@ -240,7 +249,7 @@
               "detail": "For example the country or region considered, the plant type, the way the emissions of combined heat and power production are allocated or the weather conditions of the period, and the effect of the assumption on the figure has been stated."
             },
             {
-              "text": "The uncertainty of the figure has been assessed: the range given by the source, the rounding, or the fact that the source does not give the uncertainty.",
+              "text": "About the uncertainty of the figure I wrote the source's range, the rounding, or that the source does not give it.",
               "tag": "experiment",
               "points": 1
             }
@@ -253,22 +262,22 @@
           "text": "Assess whether the figures of the sources are comparable. Write a justified conclusion: what can be said in answer to your question on the basis of the sources, and what causes any difference? The conclusion can also be that the figures cannot be compared.",
           "criteria": [
             {
-              "text": "Comparability has been assessed item by item: period, quantity and unit, system boundary and assumptions.",
+              "text": "I compared the sources item by item: period, quantity and unit, system boundary and assumptions.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "The difference between the figures has been explained with the findings of parts a)–c), or it has been justified why the difference remains unexplained.",
+              "text": "I wrote which finding of parts a–c causes the difference between the figures, or why the difference remains open.",
               "tag": "communication",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The conclusion answers the chosen question or justifies why the sources are not enough for an answer. A justified statement that the figures are not comparable is an acceptable conclusion."
+              "detail": "The conclusion answers the chosen question or says why the sources are not enough for an answer. A statement that the figures cannot be compared is also acceptable when the reason is written."
             },
             {
-              "text": "The conclusion distinguishes the figure presented by the source from one's own interpretation, and it does not claim more than the sources support.",
+              "text": "I wrote separately what the source states and what I interpret, and claimed no more than the sources support.",
               "tag": "communication",
               "points": 1
             }
@@ -291,9 +300,10 @@
               "detail": "The result has been calculated with each figure, with units, and the difference between the results has been given."
             },
             {
-              "text": "Assesses how large the difference is compared with the result, a reference value or the source's own range (or states that the source gives no uncertainty), and concludes whether the difference changes the conclusion.",
+              "text": "I compared the difference of the results with a result, the reference value or the source's range, and wrote whether it changes the conclusion.",
               "tag": "experiment",
-              "points": 1
+              "points": 1,
+              "detail": "If the source gives no uncertainty, you may state that."
             }
           ]
         }

@@ -57,7 +57,7 @@
 **Conversions:** None needed: the current is zero, so the value of the resistor does not need converting.
 **Substitution:** $U_\text{D} = 9.0\,\text{V} - 470\,\Omega \cdot 0\,\text{A} = 9.0\,\text{V}$
 **Answer:** $9.0\,\text{V}$, two significant figures like the voltage of the battery.
-**Reasonableness:** The series resistor does not protect an LED in the reverse direction, because there is no voltage across the resistor. An ordinary LED often withstands only about $5\,\text{V}$ in the reverse direction, so $9.0\,\text{V}$ can break it; this is why the polarity is checked before connecting.
+**Reasonableness:** The resistor does not reduce the reverse voltage across the LED, because no current flows. An ordinary LED often withstands only about $5\,\text{V}$ in the reverse direction, so $9.0\,\text{V}$ can break it. If a breakdown happens, the resistor limits the current, but the LED can still be damaged. This is why the polarity is checked before connecting.
 
 ## fy6-14-L2-02
 **Given:** voltage of the battery $U = 9.0\,\text{V}$, two LEDs in series, the voltage of each $U_\text{D} = 2.0\,\text{V}$, current $I = 20\,\text{mA}$
@@ -217,18 +217,18 @@ So the reason is that a diode conducts only when the anode is on the positive te
 The need for a series resistor is a true fact, but it does not tell the direction of the current. If the branches were in series, even one diode in the reverse direction would interrupt the current of the whole circuit, and no light would be on.
 
 ## fy6-14-L3-04
-**Given:** area $A = 24\,\text{m}^2$, efficiency $\eta = 19\,\%$, monthly radiation energies $H$ and consumptions $E_\text{kul}$ in the table
+**Given:** area $A = 24\,\text{m}^2$, efficiency $\eta = 19\,\%$, monthly radiation energies $H$ and consumptions $E_\text{cons}$ in the table
 **Find:** a) the annual production $E$, b) the degree of self-sufficiency as a percentage, c) the months in which the production is smaller than the consumption, and the limitation of the degree of self-sufficiency
 **Principle:** The efficiency is the electrical energy divided by the radiation energy falling on the panels. The radiation energy is the radiation energy per square metre times the area, $H A$, so the electrical energy produced is $E = \eta H A$.
 
 The annual production is obtained by adding up the radiation energies of the months, and the degree of self-sufficiency is the ratio of the annual production to the annual consumption.
-**Formula:** $$\begin{aligned} \eta &= \dfrac{E}{HA} \\ E &= \eta H A \\ E_\text{year} &= \eta A \sum H \\ \text{self-sufficiency} &= \dfrac{E_\text{year}}{\sum E_\text{kul}} \end{aligned}$$
+**Formula:** $$\begin{aligned} \eta &= \dfrac{E}{HA} \\ E &= \eta H A \\ E_\text{year} &= \eta A \sum H \\ \text{self-sufficiency} &= \dfrac{E_\text{year}}{\sum E_\text{cons}} \end{aligned}$$
 **Conversions:** $\eta = 19\,\% = 0.19$. No others: the energies are in kilowatt-hours.
 **Substitution:** a) The sum of the radiation energies is $\sum H = 1027\,\text{kWh/m}^2$, so $E = 0.19 \cdot 24\,\text{m}^2 \cdot 1027\,\tfrac{\text{kWh}}{\text{m}^2} = 4683\,\text{kWh}$.
 
-b) The sum of the consumptions is $\sum E_\text{kul} = 5340\,\text{kWh}$, so the degree of self-sufficiency is $\dfrac{4683\,\text{kWh}}{5340\,\text{kWh}} = 0.877 = 87.7\,\%$.
+b) The sum of the consumptions is $\sum E_\text{cons} = 5340\,\text{kWh}$, so the degree of self-sufficiency is $\dfrac{4683\,\text{kWh}}{5340\,\text{kWh}} = 0.877 = 87.7\,\%$.
 
-c) The monthly production is $E_\text{kk} = 0.19 \cdot 24\,\text{m}^2 \cdot H = 4.56\,\text{m}^2 \cdot H$. It is smaller than the consumption in January, February and March and in October, November and December: for example in January $4.56\,\text{m}^2 \cdot 12\,\tfrac{\text{kWh}}{\text{m}^2} = 55\,\text{kWh}$ when the consumption is $620\,\text{kWh}$, and in December $36\,\text{kWh}$ when the consumption is $650\,\text{kWh}$. The consumption of these six months is $3370\,\text{kWh}$ in total and the production $853\,\text{kWh}$ in total, so the shortfall is $2517\,\text{kWh}$.
+c) The monthly production is $E_\text{month} = 0.19 \cdot 24\,\text{m}^2 \cdot H = 4.56\,\text{m}^2 \cdot H$. It is smaller than the consumption in January, February and March and in October, November and December: for example in January $4.56\,\text{m}^2 \cdot 12\,\tfrac{\text{kWh}}{\text{m}^2} = 55\,\text{kWh}$ when the consumption is $620\,\text{kWh}$, and in December $36\,\text{kWh}$ when the consumption is $650\,\text{kWh}$. The consumption of these six months is $3370\,\text{kWh}$ in total and the production $853\,\text{kWh}$ in total, so the shortfall is $2517\,\text{kWh}$.
 **Answer:** $88\,\%$, two significant figures like the efficiency $19\,\%$. The annual production is about $4.7 \cdot 10^{3}\,\text{kWh}$.
 **Reasonableness:** The production is about $4.7\,\text{MWh}$, which fits a panel array of $24\,\text{m}^2$ in Finland, and it is a little below the consumption of the house, $5340\,\text{kWh}$, so the degree of self-sufficiency is below $100\,\%$.
 
@@ -241,7 +241,7 @@ So at least this share is bought from the grid, although the degree of self-suff
 **Find:** a) the threshold voltage, b) the current at the operating point in milliamperes, c) the change in the voltage of the LED as the current grows, and the justification for a constant voltage
 **Principle:** In a series circuit the same current flows through the resistor and the LED, and $U = U_R + U_\text{D}$. The current coming through the resistor is $I = \dfrac{U - U_\text{D}}{R}$ at each voltage of the LED, and the current of the LED is obtained from the characteristic curve.
 
-The operating point is the voltage at which these two currents are equal: the intersection of the load line and the characteristic curve.
+The operating point is the voltage at which these two currents are equal. The graph of the current through the resistor against $U_\text{D}$ is a straight line, called the load line, and the operating point is where it crosses the characteristic curve.
 **Reading the graph:** a) The steep straight part of the characteristic curve lies between the last two points of the table: the current grows from $20\,\text{mA}$ to $41\,\text{mA}$ when the voltage grows from $2.05\,\text{V}$ to $2.10\,\text{V}$, so the slope of the line is $\dfrac{41\,\text{mA} - 20\,\text{mA}}{2.10\,\text{V} - 2.05\,\text{V}} = 420\,\tfrac{\text{mA}}{\text{V}}$.
 
 The line meets the voltage axis at $2.05\,\text{V} - \dfrac{20\,\text{mA}}{420\,\text{mA/V}} = 2.05\,\text{V} - 0.048\,\text{V} = 2.00\,\text{V}$. The threshold voltage is about $2.0\,\text{V}$.

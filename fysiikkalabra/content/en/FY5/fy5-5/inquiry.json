@@ -63,16 +63,16 @@
       "choices": [
         {
           "text": "On the smaller one, because the larger boulder pulls harder.",
-          "feedback": "The values of the model disprove this: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the force arrows are equally long. Gravitation is an interaction between two bodies, so by Newton's third law the forces are equal. The difference in mass shows in the accelerations: the smaller boulder accelerates five times as much, $41.7\\,\\text{nm/s}^2$, while the larger one accelerates at $8.34\\,\\text{nm/s}^2$."
+          "feedback": "In the model, something different happens: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the force arrows are equally long. Gravitation is an interaction between two bodies, so by Newton's third law the forces are equal. The difference in mass shows in the accelerations: the smaller boulder accelerates five times as much, $41.7\\,\\text{nm/s}^2$, while the larger one accelerates at $8.34\\,\\text{nm/s}^2$."
         },
         {
           "text": "The same force acts on both.",
           "correct": true,
-          "feedback": "The values of the model support this: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the forces stay equal to each other even when the mass of one is changed. The forces are an interaction pair (Newton's third law). The accelerations, on the other hand, are different: the smaller boulder accelerates at $41.7\\,\\text{nm/s}^2$, the larger only at $8.34\\,\\text{nm/s}^2$."
+          "feedback": "This is exactly what happens in the model: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the forces stay equal to each other even when the mass of one is changed. The forces are an interaction pair (Newton's third law). The accelerations, on the other hand, are different: the smaller boulder accelerates at $41.7\\,\\text{nm/s}^2$, the larger only at $8.34\\,\\text{nm/s}^2$."
         },
         {
           "text": "On the larger one, because the greater mass pulls more.",
-          "feedback": "The values of the model disprove this: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder. The force depends on both masses together, on the product $m_1 m_2$, and it is the same for both bodies. A large mass shows in that the same force accelerates it less: the larger boulder accelerates at only $8.34\\,\\text{nm/s}^2$."
+          "feedback": "In the model, something different happens: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder. The force depends on both masses together, on the product $m_1 m_2$, and it is the same for both bodies. A large mass shows in that the same force accelerates it less: the larger boulder accelerates at only $8.34\\,\\text{nm/s}^2$."
         }
       ]
     },
@@ -90,20 +90,20 @@
       "choices": [
         {
           "text": "The force halves, because the distance doubles.",
-          "feedback": "The values of the model disprove this: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$, that is, to a quarter. The force is not inversely proportional to the distance but to the square of the distance: doubling the distance makes the force $2^2 = 4$ times smaller."
+          "feedback": "In the model, something different happens: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$, that is, to a quarter. The force is not inversely proportional to the distance but to the square of the distance: doubling the distance makes the force $2^2 = 4$ times smaller."
         },
         {
           "text": "The force falls to a quarter of the original.",
           "correct": true,
-          "feedback": "The values of the model support this: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The product $F r^2$ is about $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ at every distance, so $F$ is inversely proportional to the square of the distance."
+          "feedback": "This is exactly what happens in the model: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The product $F r^2$ is about $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ at every distance, so $F$ is inversely proportional to the square of the distance."
         },
         {
           "text": "The force stays the same, because the masses of the boulders do not change.",
-          "feedback": "The values of the model disprove this: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The gravitational force depends on the distance as well as on the masses, and it weakens quickly as the bodies move apart."
+          "feedback": "In the model, something different happens: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The gravitational force depends on the distance as well as on the masses, and it weakens quickly as the bodies move apart."
         },
         {
           "text": "The force almost disappears, because gravitation acts only nearby.",
-          "feedback": "The values of the model disprove this: at a distance of $6.0\\,\\text{m}$ the force is still $185\\,\\mu\\text{N}$ and at a distance of $10\\,\\text{m}$ it is $66.7\\,\\mu\\text{N}$. The gravitational force weakens as the distance grows, but it never becomes zero."
+          "feedback": "In the model, something different happens: at a distance of $6.0\\,\\text{m}$ the force is still $185\\,\\mu\\text{N}$ and at a distance of $10\\,\\text{m}$ it is $66.7\\,\\mu\\text{N}$. The gravitational force weakens as the distance grows, but it never becomes zero."
         }
       ]
     },
@@ -112,7 +112,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Two boulders in space. Change the masses and the distance, and compare the force arrows with each other and the acceleration arrows with each other.",
-      "howto": "The sliders change the masses $m_1$ and $m_2$ of the boulders and the distance $r$ between their centres. The red arrows above the boulders are the gravitational forces $\\overline{F}_1$ and $\\overline{F}_2$ acting on the boulders, and the orange arrows below them are the accelerations $\\overline{a}_1$ and $\\overline{a}_2$ of the boulders. The bars in the top right corner show the scale of the arrows. The scale changes when the forces or accelerations change a lot, but arrows of the same colour are always on the same scale. The graph collects a point from every distance you have visited; the points disappear when you change a mass or press *Clear graph*.",
+      "howto": "The sliders change the masses $m_1$ and $m_2$ of the boulders and the distance $r$ between their centres. The red arrows are the gravitational forces $\\overline{F}_1$ and $\\overline{F}_2$ acting on the boulders; each starts at the centre of the boulder it acts on. The orange arrows below the boulders are their accelerations $\\overline{a}_1$ and $\\overline{a}_2$. The bars in the top right corner show the scale of the arrows. The scale of the force arrows stays the same for a whole experiment, even when the distance or a mass changes. Arrows of the same colour are always on the same scale. A very small force or acceleration is drawn as the shortest arrow. The graph collects a point from every distance you have visited; the points disappear when you change a mass or press *Clear graph*.",
       "model": "The boulders are uniform stone spheres with a density of $3000\\,\\text{kg/m}^3$, drawn to scale. A spherically symmetric body attracts another as if its mass were at its centre, so the distance is measured between the centres. There are no other bodies nearby, so only the gravitation between the boulders acts on them. The picture shows the forces and accelerations at one instant: the boulders do not move, because with such tiny accelerations they would shift at most about $0.3\\,\\text{mm}$ in a minute. The numbers are values calculated by the model, not measurements.",
       "calc": "The magnitude of the force is calculated from Newton's law of gravitation $F = \\gamma \\tfrac{m_1 m_2}{r^2}$, where $\\gamma = 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ and the masses are converted to kilograms ($1\\,\\text{t} = 1000\\,\\text{kg}$). $F_1$ is the magnitude of the force acting on boulder 1 and $F_2$ that on boulder 2. The accelerations come from Newton's second law: $a_1 = \\tfrac{F_1}{m_1}$ and $a_2 = \\tfrac{F_2}{m_2}$. The forces are shown in micronewtons, $1\\,\\mu\\text{N} = 10^{-6}\\,\\text{N}$, and the accelerations in nanometres per second squared, $1\\,\\text{nm/s}^2 = 10^{-9}\\,\\text{m/s}^2$."
     },
@@ -244,7 +244,7 @@
             "feedback": "The distance was left in kilometres, and the result was not converted to $\\text{mm/s}^2$. Convert $r = 384\\,400\\,\\text{km} = 3.844 \\cdot 10^{8}\\,\\text{m}$ before substituting."
           }
         ],
-        "solution": "**Given:** mean distance of the Moon $r = 384\\,400\\,\\text{km}$, orbital period $T = 27.32\\,\\text{d}$; for comparison $g = 9.80\\,\\text{m/s}^2$ and $R = 6378\\,\\text{km}$\n\n**Find:** the centripetal acceleration of the Moon $a_\\text{n}$ in $\\text{mm/s}^2$\n\n**Principle:** The Moon moves round the Earth at a nearly constant speed along a nearly circular path, so it has a centripetal acceleration towards the Earth's centre. The orbital speed is obtained from the distance and the time of one revolution.\n\n**Formula:** $a_\\text{n} = \\tfrac{v^2}{r}$ and $v = \\tfrac{2\\pi r}{T}$, so $a_\\text{n} = \\dfrac{4\\pi^2 r}{T^2}$\n\n**Conversions:** $r = 384\\,400\\,\\text{km} = 3.844 \\cdot 10^{8}\\,\\text{m}$; $T = 27.32 \\cdot 24 \\cdot 3600\\,\\text{s} = 2.3604 \\cdot 10^{6}\\,\\text{s}$; finally $1\\,\\text{m/s}^2 = 1000\\,\\text{mm/s}^2$\n\n**Substitution:** $a_\\text{n} = \\dfrac{4\\pi^2 \\cdot 3.844 \\cdot 10^{8}\\,\\text{m}}{(2.3604 \\cdot 10^{6}\\,\\text{s})^2} = 2.724 \\cdot 10^{-3}\\,\\text{m/s}^2 = 2.724\\,\\text{mm/s}^2$\n\n**Answer:** $2.72\\,\\text{mm/s}^2$, three significant figures as in the distance and the period.\n\n**Reasonableness:** The prediction of the inverse-square law is $$\n\\begin{aligned}\n&g \\cdot \\left(\\tfrac{R}{r}\\right)^2 \\\\\n&= 9.80\\,\\text{m/s}^2 \\cdot \\left(\\tfrac{6378}{384\\,400}\\right)^2 \\\\\n&\\approx 2.70\\,\\text{mm/s}^2\n\\end{aligned}\n$$. The values differ by less than one per cent, so the same pull of the Earth that makes the apple fall is enough to explain the motion of the Moon."
+        "solution": "**Given:** mean distance of the Moon $r = 384\\,400\\,\\text{km}$, orbital period $T = 27.32\\,\\text{d}$; for comparison $g = 9.80\\,\\text{m/s}^2$ and $R = 6378\\,\\text{km}$\n\n**Find:** the centripetal acceleration of the Moon $a_\\text{n}$ in $\\text{mm/s}^2$\n\n**Principle:** The Moon moves round the Earth at a nearly constant speed along a nearly circular path, so it has a centripetal acceleration towards the Earth's centre. The orbital speed is obtained from the distance and the time of one revolution.\n\n**Formula:** $a_\\text{n} = \\tfrac{v^2}{r}$ and $v = \\tfrac{2\\pi r}{T}$, so $a_\\text{n} = \\dfrac{4\\pi^2 r}{T^2}$\n\n**Conversions:** $r = 384\\,400\\,\\text{km} = 3.844 \\cdot 10^{8}\\,\\text{m}$; $T = 27.32 \\cdot 24 \\cdot 3600\\,\\text{s} = 2.3604 \\cdot 10^{6}\\,\\text{s}$; finally $1\\,\\text{m/s}^2 = 1000\\,\\text{mm/s}^2$\n\n**Substitution:** $a_\\text{n} = \\dfrac{4\\pi^2 \\cdot 3.844 \\cdot 10^{8}\\,\\text{m}}{(2.3604 \\cdot 10^{6}\\,\\text{s})^2} = 2.724 \\cdot 10^{-3}\\,\\text{m/s}^2 = 2.724\\,\\text{mm/s}^2$\n\n**Answer:** $2.72\\,\\text{mm/s}^2$ to three significant figures.\n\n**Reasonableness:** The prediction of the inverse-square law is $$\n\\begin{aligned}\n&g \\cdot \\left(\\tfrac{R}{r}\\right)^2 \\\\\n&= 9.80\\,\\text{m/s}^2 \\cdot \\left(\\tfrac{6378}{384\\,400}\\right)^2 \\\\\n&\\approx 2.70\\,\\text{mm/s}^2\n\\end{aligned}\n$$. The values differ by less than one per cent, so the same pull of the Earth that makes the apple fall is enough to explain the motion of the Moon."
       }
     },
     {
@@ -256,7 +256,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Based on your tables, write: how do the forces acting on the boulders compare with each other? Why are the accelerations of the boulders different, and which boulder's acceleration stayed the same in experiment 1? How does the force change when the distance doubles or triples?",
+      "prompt": "Based on your tables, write: how do the forces acting on the boulders compare with each other? Why are the accelerations of the boulders different, and which boulder's acceleration stayed the same in experiment 1? How does the force change when the distance doubles or triples? Also say whether the numbers are model values or measured results.",
       "model": "In experiment 1 an equal force acted on both boulders every time: $83.4\\,\\mu\\text{N}$ when $m_2 = 2\\,\\text{t}$ and $250\\,\\mu\\text{N}$ when $m_2 = 6\\,\\text{t}$. The force grew in the same proportion as $m_2$. The acceleration $a = \\tfrac{F}{m}$ was greater for the lighter boulder. The acceleration of boulder 2 stayed the same, $41.7\\,\\text{nm/s}^2$, although its mass changed: when the mass grows, the force grows in the same proportion, so the acceleration of a body does not depend on its own mass. In experiment 2 the force fell to a quarter when the distance doubled ($742\\,\\mu\\text{N}$ and $185\\,\\mu\\text{N}$) and to a ninth when it tripled ($82.4\\,\\mu\\text{N}$). The product $F r^2$ stayed the same, so the force is inversely proportional to the square of the distance. The numbers are values calculated by the model.",
       "criteria": [
         "I state, based on the numbers, that the forces $F_1$ and $F_2$ are always equal.",

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 88ae4d407ba8dae1
-SCOPE: delta numbers from b3743d67cdede78a base 4d1dce4
+CONTENT-HASH: c0fb8bbf847d669d
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] answer boxes fy6-6 L2-06, L3-05 — the box shows more figures (172 %, 152.5 W) than the solution says are justified — match the stated rounding.
 
 ## Checked
-- delta (solutions.md, Formula steps rewritten as aligned principle-first blocks): opened fy6-6-open-exercises-1280 captures -2 and L3-3 at 1280 px.
-- Formula blocks render in KaTeX, equals signs aligned, one equation per row, fractions and subscripts clean, no clipping or overflow; spacing to Conversions and Substitution intact.
-- Units, numbers and notation consistent with the Substitution rows.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-6 L1-01, L2-03, L2-06, L3-01, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

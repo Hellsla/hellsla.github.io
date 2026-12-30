@@ -64,7 +64,7 @@ The claim about the average value is wrong, because the average is zero. The cla
 **Formula:** $f = \dfrac{n}{t}$ and $T = \dfrac{1}{f}$
 **Conversions:** $t = 1\,\text{min} = 60\,\text{s}$ and finally $1\,\text{s} = 1000\,\text{ms}$
 **Substitution:** $f = \dfrac{3000}{60\,\text{s}} = 50\,\text{Hz}$ and $T = \dfrac{1}{50\,\tfrac{1}{\text{s}}} = 0.020\,\text{s} = 0.020 \cdot 1000\,\text{ms} = 20\,\text{ms}$
-**Answer:** $20\,\text{ms}$; the reading $3000$ revolutions per minute is exact, so the result is exactly $20\,\text{ms}$.
+**Answer:** $20\,\text{ms}$. The reading $3000$ revolutions per minute is exact, so the result is exactly $20\,\text{ms}$.
 **Reasonableness:** The frequency $50\,\text{Hz}$ is the frequency of the electricity grid, and its period is $20\,\text{ms}$. Check: $50 \cdot 20\,\text{ms} = 1000\,\text{ms} = 1\,\text{s}$.
 
 ## fy7-7-L1-08
@@ -85,7 +85,7 @@ The claim about the average value is wrong, because the average is zero. The cla
 **Conversions:** $A = 6.0 \cdot 0.01\,\text{m} \cdot 8.0 \cdot 0.01\,\text{m} = 0.0048\,\text{m}^2$ and $f = \dfrac{1200}{60\,\text{s}} = 20\,\text{Hz}$
 **Substitution:** $$\begin{aligned} e_0 &= 150 \cdot 0.25\,\text{T} \cdot 0.0048\,\text{m}^2 \\ &\cdot 2\pi \cdot 20\,\tfrac{1}{\text{s}} \\ &= 22.62\,\text{V} \end{aligned}$$
 **Answer:** $23\,\text{V}$, two significant figures like the dimensions of the coil and the magnetic flux density.
-**Reasonableness:** With round numbers $$\begin{aligned} &150 \cdot 0.25\,\text{T} \cdot 0.005\,\text{m}^2 \\ &\approx 0.19\,\text{Wb} \end{aligned}$$ and $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, so $e_0 \approx 23\,\text{V}$. If the rotation rate $1200\,\text{r/min}$ had been used as hertz, the result would have been $60$ times as large.
+**Reasonableness:** With round numbers $$\begin{aligned} &150 \cdot 0.25\,\text{T} \cdot 0.005\,\text{m}^2 \\ &\approx 0.19\,\text{Wb} \end{aligned}$$ and $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, so $e_0 \approx 24\,\text{V}$, the same order of magnitude as $23\,\text{V}$. If the rotation rate $1200\,\text{r/min}$ had been used as hertz, the result would have been $60$ times as large.
 
 ## fy7-7-L2-02
 **Given:** number of turns $N = 200$, area $A = 30\,\text{cm}^2$, peak value and period read from the graph
@@ -115,14 +115,14 @@ The claim about the average value is wrong, because the average is zero. The cla
 **Formula:** $P = \dfrac{E}{t}$ and share $= \dfrac{P}{P_\text{n}} \cdot 100\,\%$
 **Conversions:** $t = 366 \cdot 24\,\text{h} = 8784\,\text{h}$, $E = 19.8\,\text{TWh} = 19.8 \cdot 10^{12}\,\text{Wh}$ and $P_\text{n} = 8358\,\text{MW} = 8358 \cdot 10^{6}\,\text{W}$
 **Substitution:** $P = \dfrac{19.8 \cdot 10^{12}\,\text{Wh}}{8784\,\text{h}} = 2.254 \cdot 10^{9}\,\text{W}$ and share $$\begin{aligned} &= \dfrac{2.254 \cdot 10^{9}\,\text{W}}{8358 \cdot 10^{6}\,\text{W}} \cdot 100\,\% \\ &= 26.97\,\% \end{aligned}$$
-**Answer:** $27\,\%$, two significant figures, because the production $19.8\,\text{TWh}$ is given to three figures and the result is an estimate.
+**Answer:** $27\,\%$; the result is an estimate, so it is given to two significant figures.
 **Reasonableness:** The average power of wind turbines is typically a quarter to a third of the rated power, so $27\,\%$ is believable. The true share is slightly larger, because the rated power grew during the year: at the beginning of the year there were fewer turbines than at the end.
 
 ## fy7-7-L2-05
 **Given:** the $14$ data points of the table, where the voltage $e$ is given as a function of time $t$; the voltage is sinusoidal
 **Find:** a) the period $T$ and the frequency $f$, b) the peak value $e_0$, c) the rms value $U$ in volts
 **Principle:** The period of a sinusoidal voltage is the time after which the voltage has the same value and is going in the same direction. The peak value is the greatest value of the absolute value of the voltage, and the rms value is the peak value divided by $\sqrt{2}$.
-**Reading the graph:** In the table the voltage is zero and rising at the time $0\,\text{ms}$ (value $0.1\,\text{V}$) and again at the time $24\,\text{ms}$ (value $0.0\,\text{V}$), so $T = 24\,\text{ms}$.
+**Reading the table:** In the table the voltage is zero and rising at the time $0\,\text{ms}$ (value $0.1\,\text{V}$) and again at the time $24\,\text{ms}$ (value $0.0\,\text{V}$), so $T = 24\,\text{ms}$.
 
 The voltage is zero also at the time $12\,\text{ms}$ (value $-0.1\,\text{V}$), that is, at half a period. The greatest voltage is $8.4\,\text{V}$ at the time $6\,\text{ms}$ and the smallest $-8.4\,\text{V}$ at the time $18\,\text{ms}$, so $e_0 = 8.4\,\text{V}$.
 **Formula:** $f = \dfrac{1}{T}$ and $U = \dfrac{e_0}{\sqrt{2}}$
@@ -198,7 +198,7 @@ In a direct-drive turbine the generator rotates at the same rate as the rotor, s
 **Find:** a) the slope $k$ of the line $e_0 = kf + c$, b) the magnetic flux density $B$ and an explanation of why the line passes through the origin, c) the peak value at the frequency $22\,\text{Hz}$ and the significance of the constant term
 **Principle:** The peak value $e_0 = NBA \cdot 2\pi f$ is a linear function of the rotation frequency, with slope $k = NBA \cdot 2\pi$. A line is fitted to the data points with the linear fit of a calculator (or by eye), and $B$ is solved from the slope.
 
-A coil that is not rotating gives zero voltage, so the line should pass through the origin. The roller of a bottle dynamo rotates against the tyre, and the frequency $f$ is the rotation frequency of the roller and the coil.
+When the dynamo does not rotate, the flux does not change and the voltage is zero, so the line should pass through the origin. The roller of a bottle dynamo rotates against the tyre, and the frequency $f$ is the rotation frequency of the roller and the magnet.
 **Formula:** $$\begin{aligned} k &= NBA \cdot 2\pi \\ B &= \dfrac{k}{NA \cdot 2\pi} \end{aligned}$$
 **Conversions:** $A = 6.0\,\text{cm}^2 = 6.0 \cdot 0.0001\,\text{m}^2 = 6.0 \cdot 10^{-4}\,\text{m}^2$
 **Substitution:** a) Check with the two extreme points: $k \approx \dfrac{(9.1 - 1.4)\,\text{V}}{(30 - 5)\,\text{Hz}} = 0.308\,\tfrac{\text{V}}{\text{Hz}}$. The fit of the calculator gives $k = 0.308\,\tfrac{\text{V}}{\text{Hz}} = 0.308\,\text{V}\cdot\text{s}$ and $c = -0.107\,\text{V}$. b) $B = \dfrac{0.308\,\text{V}\cdot\text{s}}{240 \cdot 6.0 \cdot 10^{-4}\,\text{m}^2 \cdot 2\pi} = \dfrac{0.308\,\text{V}\cdot\text{s}}{0.9048\,\text{m}^2} = 0.3404\,\text{T}$. c) $e_0 = 0.308\,\tfrac{\text{V}}{\text{Hz}} \cdot 22\,\text{Hz} - 0.107\,\text{V} = 6.67\,\text{V}$; without the constant term the result would be $6.78\,\text{V}$.
@@ -244,15 +244,15 @@ The peak value of graph D is correct, but its period is $40\,\text{ms}$: the num
 
 ## fy7-7-L2-08
 **Given:** the simulation ([PhET – Faraday's Law](https://phet.colorado.edu/en/simulations/faradays-law)) with a bar magnet, a coil, a bulb and a voltmeter without numerical values; in the example of part c) the number of turns $N = 4$, the change of the flux through one turn $\Delta\Phi = 0.25\,\text{mWb}$ and the durations of the push $\Delta t_1 = 2.0\,\text{s}$ and $\Delta t_2 = 0.50\,\text{s}$
-**Find:** a) when a voltage is induced in the coil; b) the effect of the speed and the direction of motion; c) the explanation of the observations and the magnitude of the average voltage $|e_\text{ka}|$ in millivolts for both durations; d) how the alternating voltage arises and how energy is converted in a generator
+**Find:** a) when a voltage is induced in the coil; b) the effect of the speed and the direction of motion; c) the explanation of the observations and the magnitude of the average voltage $|e_\text{avg}|$ in millivolts for both durations; d) how the alternating voltage arises and how energy is converted in a generator
 **Principle:** By the law of induction, a voltage is produced in a coil only when the magnetic flux through the coil changes (chapter *Electromagnetic induction*). The magnitude of the voltage depends on the rate of change of the flux and on the number of turns, not on the size of the flux.
 
 The meter of the simulation shows only the direction and the deflection of the needle, so the observations are qualitative and the numbers of part c) are assumptions of the task.
 
 In the example the change of the flux is the same both times, so only the time taken by the change differs.
-**Formula:** $e_\text{ka} = -N\dfrac{\Delta\Phi}{\Delta t}$, so the magnitude is $|e_\text{ka}| = \dfrac{N \cdot |\Delta\Phi|}{\Delta t}$
+**Formula:** $e_\text{avg} = -N\dfrac{\Delta\Phi}{\Delta t}$, so the magnitude is $|e_\text{avg}| = \dfrac{N \cdot |\Delta\Phi|}{\Delta t}$
 **Conversions:** $\Delta\Phi = 0.25\,\text{mWb} = 0.25 \cdot 0.001\,\text{Wb} = 0.00025\,\text{Wb}$. The result is converted into millivolts: $1\,\text{V} = 1000\,\text{mV}$.
-**Substitution:** Slow push: $|e_\text{ka}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{2.0\,\text{s}} = 0.00050\,\text{V} = 0.50\,\text{mV}$. Fast push: $|e_\text{ka}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{0.50\,\text{s}} = 0.0020\,\text{V} = 2.0\,\text{mV}$
+**Substitution:** Slow push: $|e_\text{avg}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{2.0\,\text{s}} = 0.00050\,\text{V} = 0.50\,\text{mV}$. Fast push: $|e_\text{avg}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{0.50\,\text{s}} = 0.0020\,\text{V} = 2.0\,\text{mV}$
 **Part a):** The observations are the student's own. Example observations from the simulation on 16 November 2026: when the magnet is at rest, the needle is at zero and the bulb is dark.
 
 This is so both far from the coil and inside the coil. The needle deflects and the bulb lights only when the magnet moves relative to the coil. A voltage is therefore induced when the magnet moves, not because the magnet is near.
@@ -271,7 +271,7 @@ The sign of the voltage therefore changes periodically, and an alternating volta
 When a load, for example a bulb, is connected to the generator, an induced current flows in the coil. The magnetic field exerts a force on the current-carrying coil, and by Lenz's law this force opposes the rotation.
 
 Whatever turns the coil, for example a turbine, has to do work against this force. This mechanical work is converted into electrical energy, which the current transfers to the load. Without a load the voltage is produced, but no current flows and no electrical energy is transferred.
-**Answer:** $2.0\,\text{mV}$ in the fast push and $0.50\,\text{mV}$ in the slow one. The results have two significant figures like the change of the flux $0.25\,\text{mWb}$ and the times; the number of turns is an exact value.
+**Answer:** The average voltage is $2.0\,\text{mV}$ in the fast push and $0.50\,\text{mV}$ in the slow one. The results have two significant figures like the change of the flux $0.25\,\text{mWb}$ and the times; the number of turns is an exact value.
 **Reasonableness:** The units agree: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. The ratio of the voltages is $2.0\,\text{mV} : 0.50\,\text{mV} = 4$, the same as the ratio of the times $2.0\,\text{s} : 0.50\,\text{s} = 4$, as inverse proportionality requires.
 
 Millivolts are a plausible order of magnitude for a coil of four turns. A generator's coil has hundreds of turns and its flux changes tens of times per second, so its voltage is volts or more.

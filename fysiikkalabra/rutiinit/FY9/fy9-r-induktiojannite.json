@@ -1,0 +1,437 @@
+{
+ "v": 1,
+ "id": "fy9-r-induktiojannite",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-magnetismi-valo"
+ ],
+ "taito": "induktiojannite",
+ "siemen": 20261443,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "vuo",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "dF": {
+     "yksikko": "mV*s",
+     "sn": 2
+    },
+    "dt": {
+     "yksikko": "ms",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "labra",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "dF": [
+       "1.0",
+       "6.0"
+      ],
+      "dt": [
+       "20",
+       "90"
+      ]
+     }
+    },
+    {
+     "id": "sensori",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "dF": [
+       "1.0",
+       "3.0"
+      ],
+      "dt": [
+       "20",
+       "90"
+      ]
+     }
+    },
+    {
+     "id": "generaattori",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "dF": [
+       "1.0",
+       "6.0"
+      ],
+      "dt": [
+       "20",
+       "90"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N * dF / dt",
+    "yksikko": "V",
+    "sn": [
+     "dF",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "vuo-mwb",
+     "kaava": "N * dF / dt * 1000"
+    },
+    {
+     "id": "vuo-ei-n",
+     "kaava": "dF / dt"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 1.0",
+    "vastaus <= 99"
+   ]
+  },
+  {
+   "id": "kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 2
+    },
+    "dB": {
+     "yksikko": "mN/A/m",
+     "sn": 2
+    },
+    "dt": {
+     "yksikko": "ms",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "labra",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "A": [
+       "10",
+       "50"
+      ],
+      "dB": [
+       "20",
+       "95"
+      ],
+      "dt": [
+       "10",
+       "90"
+      ]
+     }
+    },
+    {
+     "id": "sensori",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "A": [
+       "10",
+       "50"
+      ],
+      "dB": [
+       "20",
+       "95"
+      ],
+      "dt": [
+       "10",
+       "90"
+      ]
+     }
+    },
+    {
+     "id": "sahkomagneetti",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "A": [
+       "10",
+       "50"
+      ],
+      "dB": [
+       "20",
+       "95"
+      ],
+      "dt": [
+       "10",
+       "90"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N * dB * A / dt",
+    "yksikko": "V",
+    "sn": [
+     "A",
+     "dB",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kentta-cm2",
+     "kaava": "N * dB * A / dt"
+    },
+    {
+     "id": "kentta-cm2-sata",
+     "kaava": "N * dB * A / dt / 100"
+    },
+    {
+     "id": "kentta-mt",
+     "kaava": "N * dB * A / dt / 10"
+    },
+    {
+     "id": "kentta-ei-n",
+     "kaava": "dB * A / dt / 10000"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.10",
+    "vastaus <= 30"
+   ]
+  },
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "dF": {
+     "yksikko": "mV*s",
+     "sn": 2
+    },
+    "U": {
+     "yksikko": "V",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "labra",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "dF": [
+       "1.0",
+       "6.0"
+      ],
+      "U": [
+       "1.0",
+       "20"
+      ]
+     }
+    },
+    {
+     "id": "sensori",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "dF": [
+       "1.0",
+       "3.0"
+      ],
+      "U": [
+       "1.0",
+       "20"
+      ]
+     }
+    },
+    {
+     "id": "generaattori",
+     "alue": {
+      "N": [
+       "100",
+       "600"
+      ],
+      "dF": [
+       "1.0",
+       "6.0"
+      ],
+      "U": [
+       "1.0",
+       "20"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N * dF / U",
+    "yksikko": "ms",
+    "sn": [
+     "dF",
+     "U"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aika-s",
+     "kaava": "N * dF / U / 1000"
+    },
+    {
+     "id": "aika-mwb",
+     "kaava": "N * dF / U * 1000"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 5.0",
+    "vastaus <= 99"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "vuo",
+   "syote": {
+    "N": "200",
+    "dF": "3.0",
+    "dt": "50"
+   },
+   "vastaus": "12"
+  },
+  {
+   "variantti": "vuo",
+   "syote": {
+    "N": "100",
+    "dF": "1.0",
+    "dt": "90"
+   },
+   "vastaus": "1.1"
+  },
+  {
+   "variantti": "vuo",
+   "syote": {
+    "N": "600",
+    "dF": "6.0",
+    "dt": "40"
+   },
+   "vastaus": "90"
+  },
+  {
+   "variantti": "vuo",
+   "syote": {
+    "N": "137",
+    "dF": "4.7",
+    "dt": "33"
+   },
+   "vastaus": "20"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "300",
+    "A": "20",
+    "dB": "50",
+    "dt": "25"
+   },
+   "vastaus": "1.2"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "100",
+    "A": "10",
+    "dB": "95",
+    "dt": "90"
+   },
+   "vastaus": "0.11"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "600",
+    "A": "50",
+    "dB": "95",
+    "dt": "11"
+   },
+   "vastaus": "26"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "240",
+    "A": "31",
+    "dB": "44",
+    "dt": "22"
+   },
+   "vastaus": "1.5"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "N": "200",
+    "dF": "3.0",
+    "U": "12"
+   },
+   "vastaus": "50"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "N": "100",
+    "dF": "1.0",
+    "U": "20"
+   },
+   "vastaus": "5.0"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "N": "600",
+    "dF": "1.6",
+    "U": "10"
+   },
+   "vastaus": "96"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "N": "330",
+    "dF": "2.9",
+    "U": "17"
+   },
+   "vastaus": "56"
+  }
+ ]
+}

@@ -181,7 +181,7 @@
       "type": "interpret",
       "title": "Kaksi vastausta, yksi tehtävä",
       "source": "example",
-      "text": "**Tehtävä (6 p.)** Sähköpotkulaudan ja sen kuljettajan yhteinen massa on $64\\,\\text{kg}$. Ne lähtevät levosta ja kiihtyvät tasaisesti nopeuteen $20\\,\\text{km/h}$ ajassa $5{,}0\\,\\text{s}$. Kuinka suuri on niihin vaikuttava keskimääräinen kokonaisvoima?\n\n**Pisteytysohje.** Jokaisesta kohdasta saa yhden pisteen: periaate ja sen perustelu, kaava ratkaistuna kysytyn suureen suhteen, yksikkömuunnos, sijoitus yksiköineen (ilman yksiköitä ei pistettä), oikea vastaus oikealla tarkkuudella ja yksiköllä, järkevyystarkastelu eli tuloksen järkevyyden tarkistus. Kohdat ovat täydellisen ratkaisun vaiheet. Ne kerrataan Teoriatiivistelmässä.\n\n**Vastaus A.** $20 : 3{,}6 : 5 = 1{,}11$ ja $64 \\cdot 1{,}11 = 71{,}04$\n\n**Vastaus B.**\n\n- Kokonaisvoima antaa kappaleelle kiihtyvyyden Newtonin toisen lain mukaan, $F = ma$. Kiihtyvyys on tasainen, joten $a = \\tfrac{\\Delta v}{\\Delta t}$ ja $F = \\tfrac{m\\Delta v}{\\Delta t}$.\n- Muunnos: $$\n\\begin{aligned}\n&20\\,\\text{km/h} \\\\\n&= \\tfrac{20}{3{,}6}\\,\\text{m/s} \\\\\n&= 5{,}556\\,\\text{m/s}\n\\end{aligned}\n$$\n- Sijoitus: $a = \\tfrac{5{,}556\\,\\text{m/s}}{5{,}0\\,\\text{s}} = 1{,}111\\,\\text{m/s}^2$\n- $$\n\\begin{aligned}\nF &= 64\\,\\text{kg} \\cdot 1{,}111\\,\\text{m/s}^2 \\\\\n&= 7{,}1\\,\\text{N}\n\\end{aligned}\n$$\n- Vastaus: $F \\approx 7{,}1\\,\\text{N}$",
+      "text": "**Tehtävä (6 p.)** Sähköpotkulaudan ja sen kuljettajan yhteinen massa on $64\\,\\text{kg}$. Ne lähtevät levosta ja kiihtyvät tasaisesti nopeuteen $20\\,\\text{km/h}$ ajassa $5{,}0\\,\\text{s}$. Kuinka suuri on niihin vaikuttava keskimääräinen kokonaisvoima?\n\n**Pisteytysohje.** Jokaisesta kohdasta saa yhden pisteen: periaate ja sen perustelu, kaava ratkaistuna kysytyn suureen suhteen, yksikkömuunnos, sijoitus yksikköineen (ilman yksiköitä ei pistettä), oikea vastaus oikealla tarkkuudella ja yksiköllä, järkevyystarkastelu eli tuloksen järkevyyden tarkistus. Kohdat ovat täydellisen ratkaisun vaiheet. Ne kerrataan Teoriatiivistelmässä.\n\n**Vastaus A.** $20 : 3{,}6 : 5 = 1{,}11$ ja $64 \\cdot 1{,}11 = 71{,}04$\n\n**Vastaus B.**\n\n- Kokonaisvoima antaa kappaleelle kiihtyvyyden Newtonin toisen lain mukaan, $F = ma$. Kiihtyvyys on tasainen, joten $a = \\tfrac{\\Delta v}{\\Delta t}$ ja $F = \\tfrac{m\\Delta v}{\\Delta t}$.\n- Muunnos: $$\n\\begin{aligned}\n&20\\,\\text{km/h} \\\\\n&= \\tfrac{20}{3{,}6}\\,\\text{m/s} \\\\\n&= 5{,}556\\,\\text{m/s}\n\\end{aligned}\n$$\n- Sijoitus: $a = \\tfrac{5{,}556\\,\\text{m/s}}{5{,}0\\,\\text{s}} = 1{,}111\\,\\text{m/s}^2$\n- $$\n\\begin{aligned}\nF &= 64\\,\\text{kg} \\cdot 1{,}111\\,\\text{m/s}^2 \\\\\n&= 7{,}1\\,\\text{N}\n\\end{aligned}\n$$\n- Vastaus: $F \\approx 7{,}1\\,\\text{N}$",
       "question": {
         "type": "explain",
         "prompt": "Anna kummallekin vastaukselle pisteet ohjeen mukaan. Kumpi saa enemmän pisteitä? Mitä kummankin pitäisi lisätä tai korjata?",
@@ -191,7 +191,7 @@
           "Vastaus kertoo, että B saa enemmän pisteitä, vaikka A:n luku $71$ on lähempänä oikeaa tulosta $71\\,\\text{N}$.",
           "Vastaus kertoo, että järkevyystarkastelu olisi paljastanut B:n virheen. B olisi voinut esimerkiksi verrata tulosta painoon tai kiihtyvyyteen."
         ],
-        "model": "Vastaus A saa yhden pisteen, koska siinä on muunnos $20 : 3{,}6$. Periaate ja sen perustelu puuttuvat. Kaavaa ei ole ratkaistu symboleilla eli kirjaimilla. Sijoituksessa ei ole yksiköitä. Lopputuloksesta $71{,}04$ puuttuu yksikkö, ja siinä on liikaa numeroita. Järkevyystarkastelua ei ole.\n\nVastaus B saa neljä pistettä. Periaate on perusteltu, ja kaava on ratkaistu. Muunnos ja sijoitus yksiköineen ovat oikein. Viimeisessä kertolaskussa on kuitenkin pilkkuvirhe, sillä $64 \\cdot 1{,}111 \\approx 71$. Siksi vastauksen piste menee. Järkevyystarkastelua ei ole, ja juuri se olisi paljastanut virheen. Voima $7{,}1\\,\\text{N}$ antaisi $64\\,\\text{kg}$:n kappaleelle vain kiihtyvyyden $0{,}11\\,\\text{m/s}^2$. Laskettu kiihtyvyys oli kuitenkin $1{,}1\\,\\text{m/s}^2$. B saa siis enemmän pisteitä, vaikka A:n luku on oikeampi.\n\nA:n pitäisi kirjoittaa periaate ja vaiheet yksiköineen ja vastaus $F \\approx 71\\,\\text{N}$. B:n pitäisi tarkistaa tulos. Hän voi verrata sitä kokemukseen tai laskea kiihtyvyyden takaisin.",
+        "model": "Vastaus A saa yhden pisteen, koska siinä on muunnos $20 : 3{,}6$. Periaate ja sen perustelu puuttuvat. Kaavaa ei ole ratkaistu symboleilla eli kirjaimilla. Sijoituksessa ei ole yksiköitä. Lopputuloksesta $71{,}04$ puuttuu yksikkö, ja siinä on liikaa numeroita. Järkevyystarkastelua ei ole.\n\nVastaus B saa neljä pistettä. Periaate on perusteltu, ja kaava on ratkaistu. Muunnos ja sijoitus yksikköineen ovat oikein. Viimeisessä kertolaskussa on kuitenkin pilkkuvirhe, sillä $64 \\cdot 1{,}111 \\approx 71$. Siksi vastauksen piste menee. Järkevyystarkastelua ei ole, ja juuri se olisi paljastanut virheen. Voima $7{,}1\\,\\text{N}$ antaisi $64\\,\\text{kg}$:n kappaleelle vain kiihtyvyyden $0{,}11\\,\\text{m/s}^2$. Laskettu kiihtyvyys oli kuitenkin $1{,}1\\,\\text{m/s}^2$. B saa siis enemmän pisteitä, vaikka A:n luku on oikeampi.\n\nA:n pitäisi kirjoittaa periaate ja vaiheet yksikköineen ja vastaus $F \\approx 71\\,\\text{N}$. B:n pitäisi tarkistaa tulos. Hän voi verrata sitä kokemukseen tai laskea kiihtyvyyden takaisin.",
         "practice": "Kertaa täydellisen ratkaisun vaiheet luvussa [*Aineen lämpeneminen ja jäähtyminen*](fy3-6.html) ja Newtonin toinen laki luvussa [*Newtonin toinen laki*](fy4-4.html)."
       }
     },
@@ -737,26 +737,26 @@
       "type": "numeric",
       "fold": "Kertaustesti FY7",
       "title": "19. Valon taittuminen",
-      "prompt": "Valonsäde tulee ilmasta veden pintaan. Tulokulma on $40{,}0^\\circ$ pinnan normaaliin nähden. Normaali on suora, joka on kohtisuorassa pintaa vastaan. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$. Kuinka suuri on taitekulma?",
-      "answer": 28.9,
+      "prompt": "Valonsäde tulee ilmasta veden pintaan. Tulokulma on $48{,}0^\\circ$ pinnan normaaliin nähden. Normaali on suora, joka on kohtisuorassa pintaa vastaan. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$. Kuinka suuri on taitekulma?",
+      "answer": 34.0,
       "unit": "°",
       "tolerance": 0.02,
       "hints": [
         "Mihin suuntaan valo taittuu, kun se hidastuu?",
         "Taittumislaki: $n_1 \\sin\\alpha = n_2 \\sin\\beta$.",
-        "$\\sin\\beta = \\dfrac{\\sin 40{,}0^\\circ}{1{,}33}$. Kulma saadaan laskimen käänteisfunktiolla."
+        "$\\sin\\beta = \\dfrac{\\sin 48{,}0^\\circ}{1{,}33}$. Kulma saadaan laskimen käänteisfunktiolla."
       ],
       "mistakes": [
         {
-          "value": 58.75,
+          "value": 81.26,
           "feedback": "Kerroit taitekertoimella, ja kulma kasvoi. Kun valo tulee veteen, se taittuu normaalia kohti: $\\sin\\beta = \\tfrac{n_1 \\sin\\alpha}{n_2}$. Kertaa luvussa [*Valon heijastuminen ja taittuminen*](fy7-10.html)."
         },
         {
-          "value": 30.08,
+          "value": 36.09,
           "feedback": "Jaoit kulman taitekertoimella. Taittumislaki koskee kulmien sinejä. Se ei koske kulmia. Kertaa luvussa [*Valon heijastuminen ja taittuminen*](fy7-10.html)."
         }
       ],
-      "solution": "**Annettu:** tulokulma $\\alpha = 40{,}0^\\circ$, ilman taitekerroin $n_1 = 1{,}00$, veden taitekerroin $n_2 = 1{,}33$\n\n**Kysytty:** taitekulma $\\beta$ asteina normaaliin nähden\n\n**Periaate:** Valo hidastuu, kun se siirtyy ilmasta veteen. Siksi se taittuu rajapinnassa normaalia kohti. Taittumislaki kertoo, miten tulokulma ja taitekulma liittyvät toisiinsa.\n\n**Kaava:** $n_1 \\sin\\alpha = n_2 \\sin\\beta$, josta $\\sin\\beta = \\dfrac{n_1 \\sin\\alpha}{n_2}$\n\n**Muunnokset:** Muunnoksia ei tarvita: kulmat ovat asteina, eikä taitekertoimilla ole yksikköä.\n\n**Sijoitus:** $\\sin\\beta = \\dfrac{1{,}00 \\cdot \\sin 40{,}0^\\circ}{1{,}33} = \\dfrac{0{,}64279}{1{,}33} = 0{,}48330$, joten $\\beta = 28{,}901^\\circ$\n\n**Vastaus:** $\\beta \\approx 28{,}9^\\circ$. Vastauksessa on kolme merkitsevää numeroa, kuten tulokulmassa ja taitekertoimessa.\n\n**Järkevyys:** Taitekulma on pienempi kuin tulokulma. Se sopii, koska valo taittuu optisesti tiheämmässä aineessa normaalia kohti."
+      "solution": "**Annettu:** tulokulma $\\alpha = 48{,}0^\\circ$, ilman taitekerroin $n_1 = 1{,}00$, veden taitekerroin $n_2 = 1{,}33$\n\n**Kysytty:** taitekulma $\\beta$ asteina normaaliin nähden\n\n**Periaate:** Valo hidastuu, kun se siirtyy ilmasta veteen. Siksi se taittuu rajapinnassa normaalia kohti. Taittumislaki kertoo, miten tulokulma ja taitekulma liittyvät toisiinsa.\n\n**Kaava:** $n_1 \\sin\\alpha = n_2 \\sin\\beta$, josta $\\sin\\beta = \\dfrac{n_1 \\sin\\alpha}{n_2}$\n\n**Muunnokset:** Muunnoksia ei tarvita: kulmat ovat asteina, eikä taitekertoimilla ole yksikköä.\n\n**Sijoitus:** $\\sin\\beta = \\dfrac{1{,}00 \\cdot \\sin 48{,}0^\\circ}{1{,}33} = \\dfrac{0{,}74314}{1{,}33} = 0{,}55876$, joten $\\beta = 33{,}970^\\circ$\n\n**Vastaus:** $\\beta \\approx 34{,}0^\\circ$. Vastauksessa on kolme merkitsevää numeroa, kuten tulokulmassa ja taitekertoimessa.\n\n**Järkevyys:** Taitekulma on pienempi kuin tulokulma. Se sopii, koska valo taittuu optisesti tiheämmässä aineessa normaalia kohti."
     },
     {
       "id": "testi-20",

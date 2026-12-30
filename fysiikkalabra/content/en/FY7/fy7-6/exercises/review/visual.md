@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7ac25460a754c064
+CONTENT-HASH: 8b9cf53f24e2e56c
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Formula blocks — the aligned blocks are numerous and vertically tall on a phone; acceptable, no change needed.
+- [Minor] solutions.md fy7-6-L3-05, Substitution (card 6-22) — the four ratio fractions no longer collide, but their rows stand very close (little space between a denominator and the next numerator) — an aligned display block would give them more air.
 
 ## Checked
-- Delta (Formula steps rewritten as aligned display blocks; round 1, lang en). Opened full-size captures in the lesson folder review/shots (current for this hash): fy7-6-open-exercises-L2-1280-6. Equals signs align in one column, fractions and subscripts readable, cards contain the blocks, no clipping, overflow or red KaTeX; Conversions and Substitution blocks keep their layout. No figure captures apply. Unopened captures show the same component with other formulas.
+- Round 2 delta on own renders of a fresh preview build (the packet's shots folder was absent), solutions open, 390 px: 6-13, 6-17 (with graph), 6-18, 6-21, 6-22, 6-23 (with graph); 3x zoom of the 6-22 ratios.
+- 1280 px: the 6-22 ratios.
+- Previous Major (fraction collision) is resolved: no overlap at either width; m_tube, "mean falling times", 1.0·10² mW and the task wording read well; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

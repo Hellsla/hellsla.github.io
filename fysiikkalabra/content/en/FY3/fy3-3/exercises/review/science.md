@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1044d5e0eb32dd28
+CONTENT-HASH: ecf07122d7f52b0f
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (fy3-3-L2-08, Formula): $p_0$ here is the intercept at $0\,{}^\circ\text{C}$, but in L3-05 $p_0$ is the atmospheric pressure. The two tasks are separate, but $p_{0\,{}^\circ\text{C}}$ or $p_1$ (as in L2-02) would avoid the clash.
+None.
 
 ## Checked
-- The diff changes only the Formula steps and splits paragraphs. I compared the non-Formula text with whitespace removed: it is identical before and after.
-- The Kelvin–Celsius conversion is written with numerical values, $T/\text{K} = \theta/{}^\circ\text{C} + 273.15$, and is solved correctly for $\theta$ (L1-02, L1-03, L1-05, L2-01). In L1-04 the derivation $\Delta T = \Delta\theta$ cancels 273.15 correctly.
-- L3-01 and L3-02: $p_2/p_1 = T_2/T_1$ is solved for $p_2$ and for $T_2$. Its conditions (constant volume and amount of gas) are stated in each principle.
-- L3-03: $E_2/E_1 = T_2/T_1$ for the mean kinetic energy uses kelvins, which is correct.
-- L3-05: the total pressure $p = p_\text{g} + p_0$ is used in the proportionality, and the relative change $\Delta E_\text{k}/E_\text{k,1} = (T_2 - T_1)/T_1$ is right.
-- L2-02 and L2-04: the linear model and the temperature ratio are derived symbolically to their final forms.
-- Recomputed: L3-05 $\theta_3 = 145.46\,{}^\circ\text{C}$, L2-04 ratio $3.9955$. Both match.
-- The hash was the same at the start and the end.
+- Delta review: only L2-03, L2-08 and L3-04 (the changed tasks) were judged with their solutions; the rest rests on the previous PASS. The packet lists the text changes without content, so they were read from git.
+- L2-08: slope 0.275 kPa/°C, θ = 90.9 °C. The 7 % band is 84.5–97.3 °C, stated as 85–97 °C. It covers last-point readings 101–104.5 kPa (96.2–84.7 °C) and leaves out p ∝ θ (97.6 °C).
+- L2-03: 75 − 27.5 = 47.5 kPa; the reading accuracy 2 kPa now agrees with L2-08.
+- L3-04: mean of the forehead thermometer 36.4 °C, of the mouth thermometer 37.0 °C: 0.6 K lower. The new wording gives the sign of θ_mouth − θ_forehead correctly in task and solution.
+- answers.py run: every key in exercises.json is inside its tolerance.
+- Captures not opened (no figure changed). Hash the same at the start and the end.

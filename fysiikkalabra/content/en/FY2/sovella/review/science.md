@@ -1,29 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c445c48d4308dd13
+CONTENT-HASH: 137f9233437de352
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] fy2-s1 a) The Formula block ends in $N = E/(kP_\text{n}t)$, but Substitution computes $E_1$ first. This is form only; the numbers are right. Carried from the previous report.
-- [Minor] fy2-s1 b) Formula: $E$ is the general energy in $E = Pt$ and the city's consumption in the last row. It is not wrong (category 6). Carried.
+- s1 d) criterion 3: the old text asked that the two other facts be used "oikein" (correctly); the tick only says they were used to support the recommendation. The same word is gone from s2 b) criterion 2 (unit conversion). A student could tick a wrong conversion; the model answer still shows the right one. Not a physics error.
 
 ## Checked
-- Round 1 of the corrected set, full packet. The changes are the merged part a) (number of turbines, then emissions and cuts, 4 p) and the new s2 e) (household emission with each source's figure).
-- I recomputed every number with my own formulas:
-  - $14.016\,\text{GWh}$, $27.1 \to 28$ ($378\,\text{GWh}$ with 27), and $43.8\,\text{GWh}$, which leads to 9;
-  - $3.116 \cdot 10^5$, $1.862 \cdot 10^5$ and $4.18 \cdot 10^3\,\text{t}$; $40.2\,\%$ and $98.7\,\%$;
-  - $58.1$, $54.5$, $7$ and $73\,\text{MW}$; $9.636\,\text{GWh}$ and $7.1\,\text{MW}$;
-  - the mix: $252.3 + 87.6 + 40.1\,\text{GWh}$, $k = 0.114$, $14\,103\,\text{t}$, $95\,\%$, $64.5$ and $15.5\,\text{MW}$;
-  - the alternatives: $473\,\text{GWh}$, $0.54$, $8.7 \cdot 10^4\,\text{t}$, $72\,\%$;
-  - s2 e): $33$, $0$ and $2460\,\text{kg}$, $1.3\,\%$, $21\text{–}168\,\text{kg}$.
-
-  All agree with answers.py.
-- A script compared every number in en's tasks.json and solutions.md with fi. The two sets are identical.
-- The physics of the merged a) and s2 e) matches the Finnish version:
-  - the emission comes from life-cycle factors;
-  - the energy cancels in the relative cut;
-  - "emission-free during operation, not over its lifecycle";
-  - the difference between the sources is compared with the source's own range.
-- The tolerances accept the rounded answers.
-- Points: 4+4+3+5 = 16 and 3+2+4+4+3 = 16. The criteria add up per part and ask only what the tasks give.
-- The hash was the same at the start and at the end.
+- Delta review of the rasti criteria: only the self-assessment criteria changed in tasks.json. Tasks, answers and solutions were not re-reviewed in full.
+- Recomputed from the task data with own formulas: 311 600 / 186 200 / 4 180 t, reductions 40.2 % and 98.7 %, winter means 58.1 and 54.5 MW, calm output under 7 MW, so over 73 MW from elsewhere at a demand of 80 MW, solar in winter 7.1 MW on average (4 %). Every number in the ticks agrees.
+- s1 b): the condition (demand 80 MW, wind under 7 MW) moved to the detail line; the 73 MW claim keeps its condition.
+- s1 c): limits are still required for each named alternative, and the examples (rainfall, rated power, others' production) are right. s1 d): annual energy, peak power, emission, comparison, counterargument and assumptions are all still scored.
+- s2 a)-e): publisher, data period, unit, electricity or all energy, operational or life-cycle emissions, uncertainty and the effect of the difference are all still scored. No tick asks for anything the task does not ask.
+- The points of every part are unchanged and add up.
+- Equivalence with fi: a script compared every criterion (order, key, tag, points, all numbers in text and detail) and found no difference; the changed texts were also read against fi and claim the same physics. The en solutions.md was not reread; it is outside this delta.

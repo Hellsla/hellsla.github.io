@@ -1,0 +1,330 @@
+{
+ "v": 1,
+ "id": "fy9-r-fotonin-energia",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-moderni"
+ ],
+ "taito": "fotonin-energia",
+ "siemen": 20261363,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "taajuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kymmenpotenssit": true,
+   "muuttujat": {
+    "f": {
+     "yksikko": "THz",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "J*s",
+     "sn": 4,
+     "alue": [
+      "6.626e-34",
+      "6.626e-34"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "infrapuna",
+     "alue": {
+      "f": [
+       "315",
+       "353"
+      ]
+     }
+    },
+    {
+     "id": "nakyva",
+     "alue": {
+      "f": [
+       "400",
+       "750"
+      ]
+     }
+    },
+    {
+     "id": "uv",
+     "alue": {
+      "f": [
+       "800",
+       "900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "h * f",
+    "yksikko": "J",
+    "sn": "f",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "taajuus-ei-thz",
+     "kaava": "h * f"
+    },
+    {
+     "id": "taajuus-nurin",
+     "kaava": "f * 10^12 / h"
+    }
+   ]
+  },
+  {
+   "id": "aallonpituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kymmenpotenssit": true,
+   "muuttujat": {
+    "lam": {
+     "yksikko": "nm",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "J*s",
+     "sn": 4,
+     "alue": [
+      "6.626e-34",
+      "6.626e-34"
+     ]
+    },
+    "c": {
+     "yksikko": "m/s",
+     "sn": 4,
+     "alue": [
+      "2.998e8",
+      "2.998e8"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "infrapuna",
+     "alue": {
+      "lam": [
+       "780",
+       "999"
+      ]
+     }
+    },
+    {
+     "id": "nakyva",
+     "alue": {
+      "lam": [
+       "400",
+       "750"
+      ]
+     }
+    },
+    {
+     "id": "uv",
+     "alue": {
+      "lam": [
+       "200",
+       "380"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "h * c / lam * 1.602176634 / 1.602",
+    "yksikko": "eV",
+    "sn": "lam",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aallon-jouleina",
+     "kaava": "h * c / (lam * 10^-9)"
+    },
+    {
+     "id": "aallon-nurin",
+     "kaava": "lam * 10^-9 / (h * c) / (1.602 * 10^-19)"
+    }
+   ]
+  },
+  {
+   "id": "energiasta-aallonpituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kymmenpotenssit": true,
+   "muuttujat": {
+    "E": {
+     "yksikko": "eV",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "J*s",
+     "sn": 4,
+     "alue": [
+      "6.626e-34",
+      "6.626e-34"
+     ]
+    },
+    "c": {
+     "yksikko": "m/s",
+     "sn": 4,
+     "alue": [
+      "2.998e8",
+      "2.998e8"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "infrapuna",
+     "alue": {
+      "E": [
+       "1.25",
+       "1.65"
+      ]
+     }
+    },
+    {
+     "id": "nakyva",
+     "alue": {
+      "E": [
+       "1.70",
+       "3.10"
+      ]
+     }
+    },
+    {
+     "id": "uv",
+     "alue": {
+      "E": [
+       "3.30",
+       "6.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "h * c / E * 1.602176634 / 1.602",
+    "yksikko": "nm",
+    "sn": "E",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "energiasta-ei-ev",
+     "kaava": "h * c / E * 10^9"
+    },
+    {
+     "id": "energiasta-nurin",
+     "kaava": "E * 1.602 * 10^-19 / (h * c)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "f": "500",
+    "h": "0.0000000000000000000000000000000006626"
+   },
+   "vastaus": "0.000000000000000000331"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "f": "315",
+    "h": "0.0000000000000000000000000000000006626"
+   },
+   "vastaus": "0.000000000000000000209"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "f": "900",
+    "h": "0.0000000000000000000000000000000006626"
+   },
+   "vastaus": "0.000000000000000000596"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "f": "446",
+    "h": "0.0000000000000000000000000000000006626"
+   },
+   "vastaus": "0.000000000000000000296"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "lam": "500",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "2.48"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "lam": "200",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "6.20"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "lam": "999",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "1.24"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "lam": "651",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "1.90"
+  },
+  {
+   "variantti": "energiasta-aallonpituus",
+   "syote": {
+    "E": "2.00",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "620"
+  },
+  {
+   "variantti": "energiasta-aallonpituus",
+   "syote": {
+    "E": "6.00",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "207"
+  },
+  {
+   "variantti": "energiasta-aallonpituus",
+   "syote": {
+    "E": "1.25",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "992"
+  },
+  {
+   "variantti": "energiasta-aallonpituus",
+   "syote": {
+    "E": "4.24",
+    "h": "0.0000000000000000000000000000000006626",
+    "c": "299800000"
+   },
+   "vastaus": "292"
+  }
+ ]
+}

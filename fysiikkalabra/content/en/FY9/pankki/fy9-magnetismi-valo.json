@@ -328,7 +328,7 @@
      "feedback": "The whole intensity passes through only when $\\theta = 0^\\circ$ or $180^\\circ$."
     },
     {
-     "text": "$0.5$, because the angle is half of a right angle.",
+     "text": "$0.5$, because the angle is half of a straight angle, $180^\\circ$.",
      "feedback": "According to the graph, the fraction $0.5$ is reached at about $\\theta = 45^\\circ$. At $90^\\circ$ the fraction is smaller."
     },
     {
@@ -636,7 +636,7 @@
    "kysymys": "The figure shows the spectrum of the radiation from a glowing body. Read from the figure the wavelength at which the radiation is strongest and calculate the surface temperature of the body using Wien's displacement law. Use the constant $b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
    "answer": 2415.0,
    "unit": "K",
-   "tolerance": 0.03,
+   "tolerance": 0.05,
    "mistakes": [
     {
      "value": 2141.85,
@@ -842,7 +842,7 @@
     "fy7-8"
    ],
    "nimi": "Power loss in a transmission line",
-   "kysymys": "A power of $5.0\\,\\text{MW}$ is transmitted along a power line at a voltage of $110\\,\\text{kV}$. The resistance of the line is $8.0\\,\\Omega$. Calculate the power loss in the line that is converted to heat, in kilowatts.",
+   "kysymys": "A power of $5.0\\,\\text{MW}$ is transmitted along a power line at a voltage of $110\\,\\text{kV}$. The resistance of the line is $8.0\\,\\Omega$. Calculate the power loss that is converted into internal energy of the line, in kilowatts.",
    "answer": 16.5289,
    "unit": "kW",
    "tolerance": 0.03,

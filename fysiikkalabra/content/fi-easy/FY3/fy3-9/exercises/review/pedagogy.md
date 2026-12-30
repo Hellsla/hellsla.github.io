@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e77e39f9be6d4a2e
+CONTENT-HASH: 728f41812d2b0b24
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- Polish: L2-10 model answer d) says temperature measures the mean kinetic energy; FY3 scope leaves E_k to FY4, so say 'the particles move faster on average' (unchanged from last report).
-- Polish: L2-10 b) calls the 51 kPa deviation 'one reading of a fluctuating gauge' although the stated fluctuation is ±30 kPa (unchanged).
+None.
+
 ## Checked
-- Delta: Kaava rows stacked in aligned blocks, one equation per row, symbols first, then solved form; the long paragraphs split into shorter ones with the same text.
-- L3 V_h and the zero-pressure rows now derive the formula step by step before substitution.
-- Numbers, units and answers unchanged; no `$$` left open.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta: the diver's "Järkevyys" sentence about each 10 m of water is clearer.
+- 0,6313 l is consistent in the substitution and the pV check.
+- "noin 0,04 kPa:n päässä" is correct wording.
+- L3-05 "Kysytty" c) now names the two ratios and their comparison, matching the question.
+- Parentheses in (100 + 273,15) K are correct.
+- Judged from the packet diff; captures not opened.

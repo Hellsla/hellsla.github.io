@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 94a3473fbdb31621
-SCOPE: delta added-exercise from d78f2368cbfbb8e4 base 59cea5741c08
+CONTENT-HASH: 029f8c88e8f8ce09
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Added fy3-4-L2-09 only (delta). Law $p = F/A \Rightarrow F = pA$ fits a horizontal palm; the pressure acts perpendicular to the surface, as the Periaate says.
-- I recomputed it in one script: $F = 101\,325\,\text{Pa}\cdot0{,}010\,\text{m}^2 = 1013\,\text{N}$, so $10^3\,\text{N}$. The extremes give $665\ldots1365\,\text{N}$, which stays in the same order of magnitude. This agrees with answers.py and the solution.
-- Distractors are each really wrong, with the stated slip: $A = 10^{-4}\,\text{m}^2$ gives $10\,\text{N}$, $A = 1\,\text{m}^2$ gives $1{,}01\cdot10^5\,\text{N}$, and $p/A$ gives $1{,}0\cdot10^7$. Each lands on its option's power of ten. Exactly one correct option and one correct reason.
-- The reason feedback "Pa/m², ei voima" is right. "Noin sadan kilon massan paino" is right ($1013/9{,}81 = 103\,\text{kg}$).
-- Järkevyys: the forces above and below cancel, so the palm feels no net force. This is the right mechanism, not a strength claim.
-- MAFY normal pressure is used. In scope (FY3: paine). Notation matches the lesson.
-- The hash was the same at the start and the end.
+- Delta review: L2-09 now substitutes 101 325 Pa · 0,010 m² = 1013 N, which corrects my earlier remark.
+- L3-05: four equal parts of 5,00 m are an exact division, so three figures from 20,0 m are justified; forces 122,6, 367,9, 613,1 and 858,4 kN, sum 1962 kN, recomputed.
+- L3-04: the reasonableness check now speaks of the hydrostatic pressure, which is right since the air pressure is left out.
+- The order-of-magnitude explanations added to two tasks (over 3 → next power of ten) agree with the solutions; other numbers match the Finnish set.
+- Hash the same at the start and the end.

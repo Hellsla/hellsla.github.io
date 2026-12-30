@@ -15,7 +15,7 @@ a["virhe-suhde"] = 14 * h_year / (3.0e4 * 1e3 / h_year)   # 14 GWh·8760 h = 122
 kul = [11.3, 11.9, 12.6, 13.1, 12.7, 11.4, 10.8]
 ydin = [4.3] * 7
 tuuli = [6.4, 5.1, 2.2, 0.4, 1.1, 3.6, 5.8]
-a["viikko-muut-to_GW"] = kul[3] - ydin[3] - tuuli[3]   # Thursday: 13,1 - 4,3 - 0,4 = 8,4 GW from other sources
+a["viikko-muut-pe_GW"] = kul[4] - ydin[4] - tuuli[4]   # Friday: 12,7 - 4,3 - 1,1 = 7,3 GW from other sources
 a["viikko-muut-ma_GW"] = kul[0] - ydin[0] - tuuli[0]   # Monday: 11,3 - 4,3 - 6,4 = 0,6 GW
 a["viikko-tuuli-max-osuus"] = max(tuuli) / 8          # windiest day 6,4 GW of about 8 GW nominal = 0,8
 a["viikko-tuuli-min-osuus"] = min(tuuli) / 8          # calmest day 0,4 GW of about 8 GW nominal = 0,05

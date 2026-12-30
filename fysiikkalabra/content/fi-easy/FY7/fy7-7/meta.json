@@ -41,5 +41,11 @@
       "term": "tehollinen arvo",
       "explain": "Se tasajännitteen arvo, joka antaisi vastuksessa saman keskimääräisen tehon kuin vaihtojännite. Pistorasian jännite ilmoitetaan tehollisena arvona."
     }
-  ]
+  ],
+  "prior": {
+    "fy7-5": "Jännite syntyy, kun vuo muuttuu. Se syntyy myös, kun johdin leikkaa kenttää kohtisuoraan ($e=vBl$).",
+    "card:fy7-lenzin-laki": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa.",
+    "card:fy5-taajuus": "Taajuus on $f = \\tfrac1T$, missä $T$ on jaksonaika.",
+    "card:fy6-sahkoteho": "Sähköteho on $P = UI$."
+  }
 }

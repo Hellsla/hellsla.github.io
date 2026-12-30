@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 92ce78f9ea543246
-SCOPE: delta added-exercise from dcbba2c0d74162dd base 16be6589b711
+CONTENT-HASH: 17b11d0d43aa4512
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY2/fy2-5/exercises/solutions.md (fy2-5-L1-10, Closer calculation) — the extremes sentence (1250 and 2031 MJ) still sits in "Closer calculation", not in Reasonableness. — Optional: move it into Reasonableness (C; the content is right where it is).
+- exercises.json:12, 35, 96, 174, 362 — the hints say "heating value", the tasks and the lesson "heat of combustion" (C, repeated) — "heat of combustion".
+- exercises.json:249 (hint for 13.6054) — "the dry wood" is air-dried wood (C, repeated) — "the air-dried wood".
 
 ## Checked
-- Hash 92ce78f9ea543246 at the start and the end. Delta judged: fy2-5-L1-10 only.
-- Previous Blocking fixed: a **Reasonableness:** paragraph now checks the result physically (about 1.6 GJ per tank; at 6 l/100 km a tank lasts 50/6·100 ≈ 830 km, "about 800 km" is right).
-- Recomputed E = HρV: 43.4 MJ/kg × 0.75 kg/l × 50 l = 1627.5 MJ → 10^3 MJ (mantissa 1.6 < 3); extremes 1250 and 2031 MJ, same decade; agrees with answers.py and the key.
-- Distractors recomputed: 5 l 163 MJ → 10^2; 500 l 1.63·10^4 MJ → 10^4; mass in grams 1.63·10^6 MJ → 10^6. Each feedback correct; exactly one option correct.
-- m = ρV (FY1 prerequisite) and E = Hm inside FY2 scope; H = 43.4 MJ/kg is MAFY's petrol LHV; 50 l tank and 0.75 kg/l realistic.
-- Solution symbolic first (E = HρV), units right, answer as a power of ten with its unit.
+- Delta judged: the L1-07 hint and the L1-08 solution.
+- L1-07: 255 · 17 = 4335, energy multiplied by the heat of combustion, as the hint says; E = Hm gives 15 kg.
+- L1-08: 144 MJ : 3.6 MJ/kWh = 40.0 kWh; three figures from 144 MJ is right, because the conversion factor is exact.
+- L1-08 Given: the task states the mass (three kilograms), and it is not needed for the conversion: right. The answer field (40, 2 %) accepts 40.0.
+- The rest of the set was not judged again.
+- Hash the same at the start and at the end.

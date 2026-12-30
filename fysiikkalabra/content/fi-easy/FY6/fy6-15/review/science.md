@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5bcc779a6fb068f3
+CONTENT-HASH: bdba80fa13fc14e3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-batch delta review: pysähdy boxes and diff only, numbers recomputed in one script; P = RI² gives 9× (R constant); RCD box matches line 367; (1100 + 700) W / 230 V = 7,83 A → 7,8 A; figure caption wording; worked-example knowns/question split.
+batch delta review: 4500 W : 200 V = 22.5 A is exact; device currents 9.6 + 4.3 + 5.7 = 19.6 A agree with the worked example; the divisor argument is right.

@@ -1,0 +1,35 @@
+{
+  "ke1-7-nacl-crystals.webp": {
+    "title": "Close-up view of Sodium Chloride crystals in a water bubble on Expedition Six (iss006e39211)",
+    "creator": "NASA",
+    "source": "https://images.nasa.gov/details/iss006e39211",
+    "licence": "public domain",
+    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "edit": "Alareunan kuvatunnus rajattu pois, pienennetty, WebP",
+    "checked": "2026-12-28",
+    "width": 1600,
+    "height": 1048
+  },
+  "ke1-7-sugar-crystals.webp": {
+    "title": "View of sugar crystals in a water bubble on Expedition Six (iss006e39259)",
+    "creator": "NASA",
+    "source": "https://images.nasa.gov/details/iss006e39259",
+    "licence": "public domain",
+    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "edit": "Alareunan kuvatunnus rajattu pois, pienennetty, WebP",
+    "checked": "2026-12-28",
+    "width": 1600,
+    "height": 1048
+  },
+  "ke1-7-silicon-sphere.webp": {
+    "title": "Silicon sphere, similar to those used in the Avogadro project (SiliconSphere-Closeup)",
+    "creator": "NIST",
+    "source": "https://commons.wikimedia.org/wiki/File:SiliconSphere-Closeup.png",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "WebP",
+    "checked": "2026-12-28",
+    "width": 800,
+    "height": 800
+  }
+}

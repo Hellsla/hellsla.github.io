@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8329bbbc066fe2f7
+CONTENT-HASH: d91cab9ecacbbdc7
 
 ## Blocking
 
 ## Polish
-- solutions.md:354 (L3-05) — "tasaisesti muuttuvassa liikkeessä välin keskinopeus on päätenopeuksien keskiarvo": the motion is not uniformly decelerated (the table shows it); say the trapezoid sum is an approximation on each $0{,}5\,\text{s}$ interval (carried over).
-- solutions.md L2-07 (line ~318) — "Keskinopeus $v = \Delta x/\Delta t$" is added to Kaava but the solution reads velocities from the table; drop it or show where it is used (carried over).
-- solutions.md:155 (L2-04, crane) — "$E = Pt$ ja $E = W$" is right; "$P = W/t$" directly would be shorter (carried over). (carried over; untouched by this change)
+- content/fi/FY4/fy4-16/exercises/solutions.md:345 (L3-05; carried over) — two figures "kuten nopeudessa 7,9 m/s", but that speed hardly affects the result (±0.05 m/s changes F_v by about 0.6 N) — give the real reason: the distance is estimated from mean speeds over the intervals.
+- content/fi/FY4/fy4-16/exercises/solutions.md:274 (L2-05; carried over) — a = 0,40 m/s² has two figures while N keeps three "kuten massassa" — add that g + a = 10,21 m/s² is known to two decimals.
 
 ## Checked
-- Delta: exercises.json, 1 task text(s): each changed line differs from the passed version only by the removed prefix "Esimerkkiaineisto: " (and the capital of the next letter), checked mechanically line by line.
-- No number, unit, symbol, table value, answer, tolerance or solution changed; the previous quantitative checks stand.
-- Data provenance: removing the badge follows the teacher's rule (no provenance badge on example or simulated data); no task now claims a real published source it lacks.
-- `reviews.py hash fy4-16 --exercises` the same at start and end.
+- Mode: delta, after a FAIL. Judged: the previous Blocking finding and the changed lines of L2-02, L2-05, L2-08, L3-04 and L3-05; the rest stands on the earlier PASS.
+- The Blocking finding is fixed: L3-04 now says that a sliding sled speeds up down the slope because tan 14.0° = 0.249 > μ₁. That is the right use of the sliding friction coefficient, and no claim about starting from rest is left there.
+- L3-04 recomputed: bracket 0.1837, L = 16.33 m, v = 7.67 m/s, height 3.95 m, horizontal distance 15.85 m. Typo "yksiköttömiä" fixed.
+- L2-02 recomputed: 36.713 − 13.005 = 23.708; μ = 0.1373.
+- L2-05 recomputed: a = 0.40 m/s², N = 633.0 N.
+- L2-08: "Mitä" changes no physics.
+- L3-05 recomputed from h = 55.625 m: F_v = 2205 N, c) 851 N; the shown 2.2 kN is inside the 2 % tolerance of the key 2.205 kN.
+- Captures not opened (text change). Hash the same at the start and the end.

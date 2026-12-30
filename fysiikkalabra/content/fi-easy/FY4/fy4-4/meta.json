@@ -44,5 +44,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-kiihtyvyys": "Toisesta laista saadaan kiihtyvyys. Siitä saadaan nopeuden muutos $\\Delta v = a\\,\\Delta t$.",
+    "card:fy4-newtonin-ensimmainen-laki": "Kun kokonaisvoima on nolla, kiihtyvyys on nolla.",
+    "card:fy1-suoraan-verrannollisuus": "Tutkimuksessa mittauksista päätellään, ovatko suureet suoraan vai kääntäen verrannollisia."
+  }
 }

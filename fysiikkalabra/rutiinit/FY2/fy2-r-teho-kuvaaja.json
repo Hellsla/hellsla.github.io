@@ -1,0 +1,343 @@
+{
+ "v": 1,
+ "id": "fy2-r-teho-kuvaaja",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-3"
+ ],
+ "taito": "teho-kuvaajasta",
+ "siemen": 20261225,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "energia-a",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laite",
+     "alue": {
+      "P": [
+       "1.50",
+       "1.50"
+      ],
+      "t": [
+       "10.0",
+       "79.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P*t",
+    "yksikko": "kJ",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "energia-a-toinen-suora",
+     "kaava": "P*t/3"
+    },
+    {
+     "id": "energia-a-jaettu",
+     "kaava": "t/P"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-teho-kuvaaja.png"
+  },
+  {
+   "id": "energia-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laite",
+     "alue": {
+      "P": [
+       "0.500",
+       "0.500"
+      ],
+      "t": [
+       "10.0",
+       "79.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P*t",
+    "yksikko": "kJ",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "energia-b-toinen-suora",
+     "kaava": "P*t*3"
+    },
+    {
+     "id": "energia-b-jaettu",
+     "kaava": "t/P"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-teho-kuvaaja.png"
+  },
+  {
+   "id": "aika-a",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "e": {
+     "yksikko": "kJ",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laite",
+     "alue": {
+      "P": [
+       "1.50",
+       "1.50"
+      ],
+      "e": [
+       "15.0",
+       "119"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "e/P",
+    "yksikko": "s",
+    "sn": [
+     "P",
+     "e"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aika-a-kerrottu",
+     "kaava": "e*P"
+    },
+    {
+     "id": "aika-a-toinen-suora",
+     "kaava": "e/P*3"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-teho-kuvaaja.png"
+  },
+  {
+   "id": "aika-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "e": {
+     "yksikko": "kJ",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laite",
+     "alue": {
+      "P": [
+       "0.500",
+       "0.500"
+      ],
+      "e": [
+       "5.00",
+       "39.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "e/P",
+    "yksikko": "s",
+    "sn": [
+     "P",
+     "e"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aika-b-kerrottu",
+     "kaava": "e*P"
+    },
+    {
+     "id": "aika-b-toinen-suora",
+     "kaava": "e/P/3"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-teho-kuvaaja.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "energia-a",
+   "syote": {
+    "P": "1.50",
+    "t": "10.0"
+   },
+   "vastaus": "15.0"
+  },
+  {
+   "variantti": "energia-a",
+   "syote": {
+    "P": "1.50",
+    "t": "50.0"
+   },
+   "vastaus": "75.0"
+  },
+  {
+   "variantti": "energia-a",
+   "syote": {
+    "P": "1.50",
+    "t": "79.9"
+   },
+   "vastaus": "120"
+  },
+  {
+   "variantti": "energia-a",
+   "syote": {
+    "P": "1.50",
+    "t": "66.7"
+   },
+   "vastaus": "100"
+  },
+  {
+   "variantti": "energia-b",
+   "syote": {
+    "P": "0.500",
+    "t": "10.0"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "energia-b",
+   "syote": {
+    "P": "0.500",
+    "t": "50.0"
+   },
+   "vastaus": "25.0"
+  },
+  {
+   "variantti": "energia-b",
+   "syote": {
+    "P": "0.500",
+    "t": "79.8"
+   },
+   "vastaus": "39.9"
+  },
+  {
+   "variantti": "energia-b",
+   "syote": {
+    "P": "0.500",
+    "t": "23.4"
+   },
+   "vastaus": "11.7"
+  },
+  {
+   "variantti": "aika-a",
+   "syote": {
+    "P": "1.50",
+    "e": "15.0"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "aika-a",
+   "syote": {
+    "P": "1.50",
+    "e": "75.0"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "aika-a",
+   "syote": {
+    "P": "1.50",
+    "e": "119"
+   },
+   "vastaus": "79.3"
+  },
+  {
+   "variantti": "aika-a",
+   "syote": {
+    "P": "1.50",
+    "e": "100"
+   },
+   "vastaus": "66.7"
+  },
+  {
+   "variantti": "aika-b",
+   "syote": {
+    "P": "0.500",
+    "e": "5.00"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "aika-b",
+   "syote": {
+    "P": "0.500",
+    "e": "25.0"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "aika-b",
+   "syote": {
+    "P": "0.500",
+    "e": "39.9"
+   },
+   "vastaus": "79.8"
+  },
+  {
+   "variantti": "aika-b",
+   "syote": {
+    "P": "0.500",
+    "e": "11.7"
+   },
+   "vastaus": "23.4"
+  }
+ ]
+}

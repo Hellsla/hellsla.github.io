@@ -129,7 +129,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$. Sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
-**Vastaus:** $365\,\text{nm}$. Vastauksessa on kolme merkitsevää numeroa, koska energiassa $13{,}6\,\text{eV}$ on kolme.
+**Vastaus:** $364\,\text{nm}$. Kysytään suurinta aallonpituutta, joka vielä riittää. Siksi $364{,}70\,\text{nm}$ pyöristetään alaspäin. Esimerkiksi $365\,\text{nm}$:n fotonin energia ei enää riittäisi. Vastauksessa on kolme merkitsevää numeroa, koska energiassa $13{,}6\,\text{eV}$ on kolme.
 **Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian. Aallonpituus on siis ultraviolettia, juuri näkyvän alueen ulkopuolella. Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
 
 ## fy8-5-L3-01
@@ -193,7 +193,7 @@ Pallopinta ei kelpaa, koska mittaustulokset hajaantuvat eri etäisyyksille. Pilv
 ## fy8-5-L1-07
 **Kysytty:** mitä $5000$ mittauksen pistepilvi kuvaa.
 **Periaate:** Todennäköisyystulkinnan mukaan aalto ei kerro hiukkasen paikkaa. Aalto kertoo, kuinka todennäköisesti hiukkanen havaitaan kussakin kohdassa. Yksi mittaus antaa yhden satunnaisen tuloksen. Jakauma näkyy vasta monesta mittauksesta.
-**Mallivastaus:** Pilvi kuvaa mittaustulosten jakaumaa. Pisteitä on eniten siellä, missä elektroni havaitaan todennäköisimmin. Siksi pilvi on tiheimmillään ytimen lähellä. Jokainen piste on oma mittaustulos, joka ei riipu muista. Pisteet eivät siis ole elektronin reitti. Sumenemisselitys ei kelpaa, koska jokainen mittaus löytää elektronin tarkasti yhdestä kohdasta. Pilvi syntyy vasta, kun tulokset kertyvät.
+**Mallivastaus:** Pilvi kuvaa mittaustulosten jakaumaa. Pisteitä on eniten siellä, missä elektroni havaitaan todennäköisimmin. Siksi pilvi on tiheimmillään ytimen lähellä. Jokainen piste on oma mittaustulos, joka ei riipu muista. Pisteet eivät siis ole elektronin reitti. Mittalaitteen kohina ei kelpaa selitykseksi, koska jokainen piste on yhtä pätevä mittaustulos. Pilvi syntyy vasta, kun tulokset kertyvät.
 
 Elektroni ei myöskään hajoa osiin. Jokaisessa mittauksessa havaitaan kokonainen elektroni.
 
@@ -266,14 +266,14 @@ f &= \frac{v}{\lambda}
 \end{aligned}
 $$
 **Muunnokset:** Ei tarvita, koska pituus on metreinä ja nopeus yksikössä $\text{m/s}$.
-**Sijoitus:** a) Tilassa $m = 1$ aallonpituus on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{1} = 1{,}60\,\text{m}$. Tilassa $m = 2$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{2} = 0{,}80\,\text{m}$. Tilassa $m = 3$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{3} = 0{,}533\,\text{m}$. b) Tilassa $m = 1$ taajuus on $f_1 = \dfrac{64\,\text{m/s}}{1{,}60\,\text{m}} = 40\,\text{Hz}$. Tilassa $m = 2$ se on $f_2 = \dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$. Tilassa $m = 3$ (kaksi solmua) se on $f_3 = \dfrac{64\,\text{m/s}}{0{,}5333\,\text{m}} = 120\,\text{Hz}$.
+**Sijoitus:** a) Tilassa $m = 1$ aallonpituus on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{1} = 1{,}6\,\text{m}$. Tilassa $m = 2$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{2} = 0{,}80\,\text{m}$. Tilassa $m = 3$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{3} = 0{,}53\,\text{m}$. b) Tilassa $m = 1$ taajuus on $f_1 = \dfrac{64\,\text{m/s}}{1{,}6\,\text{m}} = 40\,\text{Hz}$. Tilassa $m = 2$ se on $f_2 = \dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$. Tilassa $m = 3$ (kaksi solmua) se on $f_3 = \dfrac{64\,\text{m/s}}{0{,}5333\,\text{m}} = 120\,\text{Hz}$.
 **Vastaus:** kahden solmun tilan taajuus on $120\,\text{Hz}$. Vastauksessa on kaksi merkitsevää numeroa, kuten nopeudessa $64\,\text{m/s}$.
 
-a) Aallonpituudet ovat $1{,}60\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}533\,\text{m}$.
+a) Aallonpituudet ovat $1{,}6\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}53\,\text{m}$.
 
 b) Taajuudet ovat $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$.
 
-c) Kun solmuja on enemmän, kieleen mahtuu enemmän kupuja. Silloin aallonpituus lyhenee ja taajuus kasvaa. Aallonpituudet $1{,}60\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}533\,\text{m}$ antavat taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$. Atomin elektronin tilaa kuvaa myös seisova aalto. Siksi vain tietyt aallon muodot ovat mahdollisia ja energia on kvantittunut (energia voi saada vain tiettyjä arvoja).
+c) Kun solmuja on enemmän, kieleen mahtuu enemmän kupuja. Silloin aallonpituus lyhenee ja taajuus kasvaa. Aallonpituudet $1{,}6\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}53\,\text{m}$ antavat taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$. Atomin elektronin tilaa kuvaa myös seisova aalto. Siksi vain tietyt aallon muodot ovat mahdollisia ja energia on kvantittunut (energia voi saada vain tiettyjä arvoja).
 
 Vetyatomissa mitä enemmän solmuja, sitä suurempi energia. Kielellä mitä enemmän solmuja, sitä suurempi taajuus.
 
@@ -326,7 +326,7 @@ c) Kulmakerroin on $13{,}6\,\text{eV}$. Se on energiatasokaavan vakio eli vetyat
 
 d) Aallonpituus on noin $397\,\text{nm}$.
 
-**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio. Suora kulkee origon kautta, kuten yhtälö $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ vaatii. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$. Viivat tihenevät kohti rajaa, jossa $n \to \infty$. Silloin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 365\,\text{nm}$. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
+**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio. Suora kulkee origon kautta, kuten yhtälö $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ vaatii. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$. Viivat tihenevät kohti rajaa, jossa $n \to \infty$. Silloin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 364\,\text{nm}$. Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin. Sama luku on kuorelta $n = 2$ irrottavan fotonin suurin aallonpituus. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
 
 ## fy8-5-L3-05
 **Annettu:** $Z = 11$. Ionisaatioenergiat $E_\text{i}$ (NIST Atomic Spectra Database): Li $5{,}39\,\text{eV}$ ($n = 2$), Na $5{,}14\,\text{eV}$ ($n = 3$), K $4{,}34\,\text{eV}$ ($n = 4$). Siirtymän $3\text{s} \to 3\text{p}$ energia on $\Delta E = 2{,}10\,\text{eV}$. Lisäksi $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ ja $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
@@ -364,8 +364,8 @@ d) Ionisaatioon kelpaa fotoni, jonka aallonpituus on enintään $241\,\text{nm}$
 ## fy8-5-L2-08
 **Annettu:** kuvassa orbitaalit $1\text{s}$, $2\text{s}$ ja $2\text{p}$; kuvan $2\text{p}$-orbitaali on yksi kolmesta $2\text{p}$-orbitaalista; orbitaalilla enintään $2$ elektronia
 **Kysytty:** a) orbitaalien solmut, b) miksi elektronia ei havaita solmussa, c) alikuorten $1\text{s}$, $2\text{s}$ ja $2\text{p}$ elektronien enimmäismäärä $N_\text{max}$
-**Periaate:** Orbitaali kertoo, missä elektroni todennäköisesti on. Solmussa aalto on nolla, joten siellä elektronia ei havaita koskaan. Alikuoren elektronien enimmäismäärä on orbitaalien lukumäärä kertaa kaksi, koska orbitaalilla on enintään kaksi elektronia (Paulin kieltosääntö).
-**Kuvaajan lukeminen:** Kuvassa $1\text{s}$ on pallo, jossa ei ole solmua. Orbitaalissa $2\text{s}$ on pallon sisällä solmupallo. Orbitaalissa $2\text{p}$ on kaksi lohkoa ja niiden välissä ytimen kautta kulkeva solmutaso. Kuva näyttää $2\text{p}$-alikuoresta vain yhden orbitaalin, mutta tehtävän mukaan niitä on $3$. Orbitaaleja on siis $1$ ($1\text{s}$), $1$ ($2\text{s}$) ja $3$ ($2\text{p}$).
+**Periaate:** Orbitaali kertoo, millä todennäköisyydellä elektroni havaitaan eri kohdissa. Solmussa aalto on nolla, joten siellä elektronia ei havaita koskaan. Alikuoren elektronien enimmäismäärä on orbitaalien lukumäärä kertaa kaksi, koska orbitaalilla on enintään kaksi elektronia (Paulin kieltosääntö).
+**Kuvaajan lukeminen:** Kuvassa $1\text{s}$ on pallo, jossa ei ole solmua. Orbitaalissa $2\text{s}$ on pallon sisällä solmupallo. Orbitaalissa $2\text{p}$ on kaksi lohkoa ja niiden välissä ytimen kautta kulkeva solmutaso. Kuva näyttää $2\text{p}$-alikuoresta vain yhden orbitaalin, mutta tehtävän mukaan $2\text{p}$-orbitaaleja on $3$. Orbitaaleja on siis $1$ ($1\text{s}$), $1$ ($2\text{s}$) ja $3$ ($2\text{p}$).
 **Kaava:** $N_\text{max} = 2 N_\text{orb}$, missä $N_\text{orb}$ on orbitaalien lukumäärä, alikuorille $1\text{s}$, $2\text{s}$ ja $2\text{p}$ yhteensä
 **Muunnokset:** Ei tarvita, koska kysytään lukumäärää.
 **Sijoitus:** Orbitaaleja on yhteensä $1 + 1 + 3 = 5$.

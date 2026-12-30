@@ -81,12 +81,25 @@
     const ans = Number(form.dataset.answer), tol = Number(form.dataset.tol), step = Number(form.dataset.step) || 0, exact = form.dataset.exact === '1';
     form.hidden = false;   // a long task's field (class long-check, practice.py; work queue 26a) is hidden in the source: without this script there is no empty Tarkista
     let tries = 0;
+    // Misconception hints (work queue 86.8, B 409): data-wrong from scripts/virhe_saannot.py; the texts are lang js `virhe_<id>_<1|2|3>`.
+    // Without a text the general message stays (the engine is silent until the teacher approves the texts). Stage 1: the first
+    // recognised wrong number (a question), stage 2: the next (more specific, names the solution below), stage 3: only when the
+    // student opens the answer or the solution. Never a number. A task's own `mistakes` (inquiry.js) still wins.
+    let wrong = []; try { wrong = JSON.parse(form.dataset.wrong || '[]'); } catch (e) { wrong = []; }
+    const dHits = {}; let dLast = null;
+    const hasText = (k) => typeof (L10N.js || {})[k] === 'string';
+    const dBox = form.closest('#exercises li[id]');
+    if (wrong.length && dBox) dBox.querySelectorAll(':scope > details.answer, :scope > details.solution').forEach((d) => d.addEventListener('toggle', () => {
+      if (d.open && dLast && out.dataset.state === 'no' && hasText('virhe_' + dLast + '_3')) out.textContent = msg('virhe_' + dLast + '_3');
+    }));
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const j = window.flJudge(input.value, ans, tol, form.dataset.unit, step, exact);   // virhe.js: the one rule of the check, also used by the grading page (17e)
       if (!j) { out.textContent = msg('check_number'); out.dataset.state = 'hint'; return; }
+      if (j.state === 'hint') { out.textContent = msg('check_unit_unknown'); out.dataset.state = 'hint'; return; }   // a unit virhe.js cannot read (88.1b): no attempt
       tries += 1;
       const { value: v, state, mistake } = j;
+      let diag = null;
       if (state === 'ok') {
         out.textContent = partFeedback(form) || msg('correct'); form.classList.add('is-ok'); input.setAttribute('aria-invalid', 'false');
       } else if (state === 'close') {
@@ -96,9 +109,17 @@
         if (mistake) out.textContent = msg('check_mistake_' + mistake);
         else if (Math.abs(v) > 0 && ans !== 0 && (Math.abs(v / ans) > 900 || Math.abs(ans / v) > 900)) out.textContent = msg('check_magnitude');
         else out.textContent = tries >= 2 && !form.classList.contains('long-check') ? msg('check_give_up') : msg('check_retry');   // a long task's model answer opens by its own rule (part 8), so no promise of it
+        if (!mistake && wrong.length && window.flDiagnose) {
+          diag = window.flDiagnose(v, wrong, ans, tol, step);
+          if (diag) {
+            dHits[diag.id] = (dHits[diag.id] || 0) + 1; dLast = diag.id;
+            const stage = Math.min(2, dHits[diag.id] - diag.need + 1), key = 'virhe_' + diag.id + '_' + stage;
+            if (stage >= 1 && hasText(key)) out.textContent = msg(key);
+          }
+        }
       }
       out.dataset.state = state;
-      attempt(form, 'check', state, Object.assign({ first: tries === 1 }, mistake ? { mistake } : {}));   // mistake: a string for a general kind (virhe.js), an index for the task's own (inquiry.js)
+      attempt(form, 'check', state, Object.assign({ first: tries === 1 }, mistake ? { mistake } : {}, diag ? { diag: diag.id } : {}));   // mistake: a string for a general kind (virhe.js), an index for the task's own (inquiry.js)
     });
   });
 
@@ -108,14 +129,22 @@
   // { v: 1, items: { "<task id>:<kind><n>": value } }. A choice, a written explanation and a reflection keep their own
   // keys (inquiry.js store), the solution editor its IndexedDB (padstore.js). Restored before the other scripts wire the
   // controls; nothing is checked or revealed again, the values are only back where the student left them.
-  const ANS_KEY = 'ruukkilabra:vastaukset:' + ((location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index');
-  const ansRead = () => { try { const v = JSON.parse(localStorage.getItem(ANS_KEY)); return v && v.v === 1 && v.items && typeof v.items === 'object' ? v : { v: 1, items: {} }; } catch (e) { return { v: 1, items: {} }; } };
+  const ANS_KEY = 'ruukkilabra:vastaukset:' + ((location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?(?:ke\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index');
+  const ansRead = (key = ANS_KEY) => { try { const v = JSON.parse(localStorage.getItem(key)); return v && v.v === 1 && v.items && typeof v.items === 'object' ? v : { v: 1, items: {} }; } catch (e) { return { v: 1, items: {} }; } };
   const ANS_TASK = '#exercises li[id], .practice-task[id], .activity[id]';
   // a control's key: its task's id, its kind and its place among the same kind in that task ("fy3-1-L1-02:num0")
   const ansKey = (el, kind, sel) => { const host = el.closest(ANS_TASK); if (!host) return null; return host.id + ':' + kind + [...host.querySelectorAll(sel)].filter((x) => x.closest(ANS_TASK) === host).indexOf(el); };
   window.flAnswers = {
     key: ansKey,
-    get(k) { return k ? ansRead().items[k] : undefined; },
+    get(k) {
+      if (!k) return undefined;
+      const own = ansRead().items[k];
+      if (own !== undefined || !/:num\d+$/.test(k)) return own;
+      // a typed number with nothing in this language: the one typed in another language version (88.3; read only)
+      const page = ANS_KEY.slice('ruukkilabra:vastaukset:'.length).replace(/^(en|fi-easy|fr|sv)\//, '');
+      for (const pre of ['', 'en/', 'fi-easy/']) { const v = ansRead('ruukkilabra:vastaukset:' + pre + page).items[k]; if (v !== undefined) return v; }
+      return undefined;
+    },
     set(k, value) {
       if (!k) return;
       const all = ansRead();
@@ -166,7 +195,8 @@
     // The bar on a phone (design audit 2026-11-10, step 2 of docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md): under
     // 700 px only three of the seven chips fitted, with no sign that the bar scrolled. There the bar is now one button,
     // "3/7 Tutki", that opens the whole list with its ticks under the bar (site.css nav.toc.has-now); the thin line
-    // under the bar is the share of done stages (--p). From 700 px the chips show as before. Without JavaScript the
+    // under the bar is the share of done stages (--p). The one button goes up to 1023 px (B 740: between 700 and 1023 px
+    // the last chips went under Kuuntele); from 1024 px the chips show. Without JavaScript the
     // bar stays the list of links that scrolls sideways.
     let now = null;
     if (pairs.length >= 3) {
@@ -251,7 +281,7 @@
     update();
 
     // done stages
-    const page = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index';
+    const page = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?(?:ke\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index';
     const KEY = 'ruukkilabra:' + page;
     let saved = { done: [], answered: [] };
     try { const v = JSON.parse(localStorage.getItem(KEY)); if (v && Array.isArray(v.done)) saved = { done: v.done, answered: Array.isArray(v.answered) ? v.answered : [] }; } catch (e) { /* no storage */ }
@@ -267,7 +297,7 @@
     // n, of, t }, so that the module page and the front page can say where to go on. This browser only, nothing sent.
     if (stages.length) {
       saved.of = stages.length;
-      const pre = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)[^/]*$/) || [])[1] || '';
+      const pre = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)(?:ke\/)?[^/]*$/) || [])[1] || '';   // chemistry pages are one folder deeper (ke/)
       const file = location.pathname.split('/').pop().replace(/^([\w-]+)$/, '$1.html');   // an address without .html (72.1) is the same page
       const h1 = document.querySelector('main h1'), num = document.querySelector('.crumbs .ch-menu > summary .t');
       const mod = ((toc.querySelector('.toc-head span') || {}).textContent || '').trim();
@@ -795,8 +825,9 @@
   // exercise drawn on paper and a Sovella itsenäisesti task's model answer and rubric (build.py and practice.py mark
   // them data-written) once the student has written something in the solution editor (part 6, event fl:written; the
   // tick "Olen tehnyt ratkaisun" was removed 2026-11-06 and came back 2026-12-05 for a paper solution of a Sovella or exam task only (B 247 (4), .paper-done); an inquiry explanation's is in inquiry.js). A locked control stays in view,
-  // dimmed, with a lock symbol beside it (the reason as hover and screen-reader text), so the student knows the solution is there. Nothing is kept: a reload locks
-  // again. ?ratkaisut=1 (the teacher) opens every lock on the page.
+  // dimmed, with a lock symbol beside it (the reason as hover and screen-reader text), so the student knows the solution is there. A reload locks
+  // again, except a chapter exercise already counted done (every Tarkista checked once, ruukkilabra:tarkistettu above;
+  // teacher B 740: the lock is for the first attempt only). Nothing new is stored. ?ratkaisut=1 (the teacher) opens every lock on the page.
   const OPEN_ALL = (() => { try { return new URLSearchParams(location.search).get('ratkaisut') === '1'; } catch (e) { return false; } })();
   window.flSolutionsOpen = OPEN_ALL;
   if (OPEN_ALL) {
@@ -841,9 +872,11 @@
     };
   };
   const boxesIn = (el) => [...el.querySelectorAll(':scope > details.answer, :scope > details.solution, :scope > details.reveal')];
+  // only the chapter's exercises: their ids are unique on the site, an activity's (exp-1-q) repeats in every chapter
+  const doneBefore = (() => { try { return JSON.parse(localStorage.getItem(CHECKED) || '{}') || {}; } catch (e) { return {}; } })();
   document.querySelectorAll('form.check:not(.long-check)').forEach((form) => {
     const box = form.closest('#exercises li[id]') || form.closest('.numeric');
-    if (!box) return;
+    if (!box || (box.matches('#exercises li[id]') && doneBefore[box.id] && doneBefore[box.id].done)) return;
     const unlock = lockBoxes(boxesIn(box), 'locked_try');
     form.addEventListener('fl:attempt', unlock);
   });
@@ -928,7 +961,15 @@
       }
     });
   }
-  const fitAll = root => { fit(root); fitDisplay(root); };
+  // A formula box that still scrolls sideways is reachable with the keyboard (76.5-G; Chromium does this by itself,
+  // Safari does not). Only a box that overflows gets a tab stop, and loses it when it no longer does.
+  function keys(root) {
+    [...(root || document).querySelectorAll('.katex-display,.eq-chain,.katex.kx-wide,[data-kbscroll]')].forEach(b => {
+      if (b.offsetParent && b.scrollWidth > b.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(b).overflowX)) { b.tabIndex = 0; b.dataset.kbscroll = ''; }
+      else if ('kbscroll' in b.dataset) { b.removeAttribute('tabindex'); delete b.dataset.kbscroll; }
+    });
+  }
+  const fitAll = root => { fit(root); fitDisplay(root); keys(root); };
   let t; const later = () => { clearTimeout(t); t = setTimeout(() => fitAll(), 150); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => fitAll()); else fitAll();
   window.addEventListener('load', () => fitAll()); window.addEventListener('resize', later);
@@ -972,11 +1013,14 @@
   const anchor = () => {
     if (window.scrollY < 2) return null;                // at the top of the page it stays at the top
     const y = barBottom() + 6, x0 = main.getBoundingClientRect().left;   // what is seen just under the bar, in the reading column
-    for (const dx of [40, 120, 240]) for (const dy of [0, 24, 60]) {
+    for (const dx of [40, 120, 240]) for (const dy of [0, 24, 60, 120]) {
       const hit = document.elementFromPoint(x0 + dx, y + dy);
       if (!hit || !main.contains(hit) || ex.contains(hit) || hit.closest('.lab-side, #sim')) continue;
       let el = hit.closest('p, li, h1, h2, h3, h4, figure, table, summary, .katex-display, .eq-chain') || hit;
       if (el.getBoundingClientRect().height > window.innerHeight) el = hit;
+      // a container taller than the window is not a place in the text (82.3b): at the start of a stage the point under the
+      // bar is empty and hits the whole lesson, whose top says nothing once the column is narrower
+      if (el.getBoundingClientRect().height > window.innerHeight) continue;
       return [el, el.getBoundingClientRect().top];
     }
     return null;
@@ -1045,7 +1089,8 @@
   const nameOf = (task, i) => {
     if (task.matches('li')) return say('big_title', 'Tehtävä {{num}}', { num: task.dataset.num || i + 1 });
     const h = headOf(task).cloneNode(true); h.querySelectorAll('.ex-big, .pts, .stage-no').forEach((e) => e.remove());
-    const t = h.textContent.replace(/\s+/g, ' ').trim();
+    const no = !task.dataset.num && headOf(task).querySelector(':scope > .stage-no');   // a Sovella page's own task: its number is in the circle, which the big view hides
+    const t = (no ? no.textContent.trim() + '. ' : '') + h.textContent.replace(/\s+/g, ' ').trim();
     return task.dataset.num && !t.includes(task.dataset.num) ? say('big_title', 'Tehtävä {{num}}', { num: task.dataset.num }) + (t ? ' · ' + t : '') : t;
   };
   let n = 0;
@@ -1129,11 +1174,53 @@
       b.setAttribute('aria-haspopup', 'dialog');
       b.addEventListener('click', () => open(i));
       headOf(task).append(b);
+      // a heading's number written as text ("3. Title") gets a span of its own, so the big view can hide it: the bar says it
+      const lead = !task.matches('li') && headOf(task).firstChild, m = lead && lead.nodeType === 3 && /^\s*\d+\.\s+/.exec(lead.data);
+      if (m) { const no = mk('span', 'task-no', m[0]); lead.data = lead.data.slice(m[0].length); lead.before(no); }
     });
   };
   const ex = document.getElementById('exercises');
   if (ex) build([...ex.querySelectorAll('li[id]')].filter((li) => li.querySelector(':scope > .ex-head')), ex);
   build([...document.querySelectorAll('.practice-task[id]')].filter((t) => headOf(t)), document.querySelector('main') || document.body);
+})();
+
+/* The language menu keeps the reader's place (work queue 88.3, B 416). The header with the menu scrolls away, so at the
+   click the page is usually at its top: the place is the last one where the page stood still with the header out of view,
+   the task at the reading line, else the stage. The ids are the same in every language; nothing is stored. A link with an
+   anchor of its own or to another page (a language that lacks this one) is left as it is. */
+(() => {
+  const links = [...document.querySelectorAll('.lang-menu a.lang')];
+  const header = document.querySelector('header.top'), bar = document.querySelector('nav.toc');
+  if (!links.length || !header) return;
+  const page = (u) => (u.split(/[?#]/)[0].split('/').pop() || 'index').replace(/\.html$/, '');
+  const atTop = () => header.getBoundingClientRect().bottom > 0;
+  const placeNow = () => {
+    const line = (bar ? Math.max(0, bar.getBoundingClientRect().bottom) : 0) + 24;
+    let cross = null, below = null;
+    for (const t of document.querySelectorAll('#exercises li[id], .practice-task[id], .activity[id]')) {
+      const r = t.getBoundingClientRect();
+      if (!r.height || (t.checkVisibility && !t.checkVisibility())) continue;
+      if (r.top <= line && r.bottom > line) cross = t;                       // the innermost one at the line
+      else if (!below && r.top > line && r.top < window.innerHeight * 0.5) below = t;
+    }
+    if (cross || below) return (cross || below).id;
+    let stage = '', k = 0;
+    if (bar) bar.querySelectorAll('a[href^="#"]').forEach((a, i) => {
+      const t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t && t.getBoundingClientRect().top <= window.innerHeight * 0.35) { stage = t.id; k = i; }
+    });
+    return k > 0 || window.scrollY > window.innerHeight ? stage : '';          // the opening stays in view near the top (as Jatka, 82.1)
+  };
+  let last = '', wait;
+  const note = () => { clearTimeout(wait); wait = setTimeout(() => { if (!atTop()) last = placeNow(); }, 700); };
+  window.addEventListener('scroll', note, { passive: true });
+  window.addEventListener('load', note);
+  links.forEach((a) => {
+    const href = a.getAttribute('href');
+    if (href.includes('#') || page(href) !== page(location.pathname)) return;
+    const aim = () => { const id = atTop() ? last : placeNow(); a.setAttribute('href', id ? href + '#' + encodeURIComponent(id) : href); };
+    ['click', 'auxclick', 'contextmenu'].forEach((e) => a.addEventListener(e, aim));
+  });
 })();
 
 /* The chapter menu in the path (teacher 2026-11-08, build.py chapter_crumbs): opening it shows the current chapter in the

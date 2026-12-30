@@ -139,5 +139,19 @@
   "expected": 35,
   "tol": 0.001,
   "note": "the same material on both sides: no refraction"
+ },
+ {
+  "setup": "const S=document.querySelectorAll('#sim-root select'), R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'lasi'); I(S[1],'lasi'); I(R,40);",
+  "expr": "(() => { const S=window.simState, r=document.querySelector('#sim-root .readout').textContent; return S.labels.some(q=>q.s==='$\\\\beta$') || r.includes('beta') || r.includes('β') ? 1 : 0 })()",
+  "expected": 0,
+  "tol": 0,
+  "note": "glass on glass: no reflected ray, no β in the picture or the readout"
+ },
+ {
+  "setup": "const S=document.querySelectorAll('#sim-root select'), R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'ilma'); I(S[1],'vesi'); I(R,40);",
+  "expr": "(() => { const S=window.simState, r=document.querySelector('#sim-root .readout').textContent; return S.labels.some(q=>q.s==='$\\\\beta$') || r.includes('beta') || r.includes('β') ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "air to water: the reflected ray and β are back"
  }
 ]

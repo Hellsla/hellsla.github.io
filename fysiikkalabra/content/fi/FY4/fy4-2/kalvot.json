@@ -1,0 +1,142 @@
+{
+  "title": "Kiihtyvyys ja tasaisesti kiihtyvä liike",
+  "calc": {"ex_mean": "(4.0+4.0+0.50*(-4.0+sqrt(4.0**2+2*0.50*60))/0.50)/2", "br_h": "0.5*9.81*1.8**2", "br_v": "9.81*1.8", "d1": "0.5*9.81*1**2", "d2": "0.5*9.81*2**2", "d3": "0.5*9.81*3**2", "i2": "d2-d1", "i3": "d3-d2"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 2", "fig": "kalvo/title",
+     "keys": ["**Kiihtyvyys** kertoo, miten nopeus muuttuu", "$(t,v)$-kuvaaja ja liikkeen yhtälöt", "**Vapaa pudotus** ja $g$"],
+     "notes": "Kysy: miksi sillalta pudotettu kivi kulkee jokaisen sekunnin aikana pidemmän matkan kuin edellisen?"},
+
+    {"type": "kokeile", "id": "karry", "title": "Kärry suoralla tiellä", "poster": "fy4-2/strobe",
+     "notes": "Aloita levosta ja pienellä kiihtyvyydellä. Kysy: kuinka paljon nopeus muuttuu joka sekunti? Vertaa sekuntien matkoja."},
+
+    {"type": "ennusta", "id": "lakipiste", "title": "Pallo heitetään suoraan ylös. Mikä on kiihtyvyys lakipisteessä?", "box": "Ennusta",
+     "left": [
+       {"p": "Ylimmässä kohdassa pallo on hetken paikallaan. Ilmanvastus on pieni.", "f": false},
+       {"options": [{"fig": "kalvo/opt-up"}, {"fig": "kalvo/opt-zero"}, {"fig": "kalvo/opt-down", "right": true}, {"fig": "kalvo/opt-less"}], "f": false},
+       {"p": "**C:** $g$ alaspäin koko lennon ajan. Nopeus on hetken nolla, mutta se muuttuu koko ajan."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+    {"type": "muistiinpano", "id": "kiihtyvyys", "title": "Kiihtyvyys", "cols": "c46",
+     "left": [
+       {"p": "**Kiihtyvyys** kertoo, kuinka paljon nopeus muuttuu aikayksikössä.", "f": false},
+       {"math": "\\qa{a_\\text{k}} = \\frac{\\Delta \\qv{v}}{\\Delta t}", "main": true},
+       {"p": "$\\qa{a_\\text{k}}$ on **keskikiihtyvyys**, yksikkö $\\text{m/s}^2$. Kun kiihtyvyys on vakio, $\\qa{a} = \\qa{a_\\text{k}}$."},
+       {"p": "Vektorisuure $\\qa{\\overline{a}}$. Suoralla suunta ilmoitetaan **etumerkillä**."}
+     ],
+     "right": [{"fig": "kalvo/strobe", "f": false}],
+     "notes": "Mitä tarkoittaa $2{,}0\\,\\text{m/s}^2$? Nopeus kasvaa joka sekunti $2{,}0\\,\\text{m/s}$."},
+
+    {"type": "tilanne", "id": "etumerkki", "title": "Kummankin kärryn kiihtyvyys on negatiivinen", "cols": "c46",
+     "left": [
+       {"p": "Samansuuntaiset $\\qv{\\overline{v}}$ ja $\\qa{\\overline{a}}$: vauhti **kasvaa**.", "f": "kasvaa"},
+       {"p": "Vastakkaissuuntaiset: vauhti **pienenee**.", "f": "pienenee"},
+       {"p": "$\\qa{a} < 0$ ei aina tarkoita hidastumista."}
+     ],
+     "right": [{"fig": "kalvo/signs", "f": false}],
+     "notes": "Kysy ensin: kumman kärryn vauhti kasvaa? Paljasta vasta sitten."},
+
+    {"type": "tilanne", "id": "tvkuvaaja", "title": "Mitä $(t,v)$-suoran jyrkkyys kertoo?", "box": "Kuvaaja",
+     "left": [
+       {"fig": "kalvo/tv-graph", "f": false},
+       {"p": "**Tasaisesti kiihtyvä liike:** kiihtyvyys on vakio, kuvaaja on suora.", "f": false},
+       {"p": "Suoran **kulmakerroin** on kiihtyvyys $\\qa{a}$. Vaakasuora suora: $\\qa{a} = 0$.", "f": "a"}
+     ]},
+
+    {"type": "pohdi", "id": "tangentti", "title": "Suora kulkee käyrän kahden pisteen kautta. Mitä sen kulmakerroin kertoo?", "cols": "c46",
+     "left": [
+       {"p": "Se kertoo **keskinopeuden** pisteiden välillä."},
+       {"p": "**Hetkellinen nopeus** saadaan käyrän **tangentin** kulmakertoimesta.", "f": "tan"},
+       {"p": "Tangentilta valitaan kaksi kaukana toisistaan olevaa pistettä.", "f": "tan"}
+     ],
+     "right": [{"fig": "kalvo/secant", "f": false}],
+     "notes": "Pyydä vastaus ennen paljastusta. Tangentti tulee kuvaan paljastuksessa."},
+
+    {"type": "muistiinpano", "id": "yhtalot", "title": "Tasaisesti kiihtyvän liikkeen yhtälöt", "cols": "c46",
+     "left": [
+       {"math": "\\qv{v} = \\qv{v_0} + \\qa{a}\\,t", "main": true},
+       {"math": "x = x_0 + \\qv{v_0}\\,t + \\tfrac{1}{2}\\,\\qa{a}\\,t^2", "main": true},
+       {"symbols": [["$\\qv{v_0}$", "alkunopeus"], ["$x_0$", "alkupaikka"], ["$\\qa{a}$", "kiihtyvyys"], ["$t$", "aika"]]},
+       {"p": "**Siirtymä** on $(t,v)$-kuvaajan ja aika-akselin välinen pinta-ala."},
+       {"p": "Akselin alapuolinen ala ($\\qv{v} < 0$) lasketaan negatiivisena."}
+     ],
+     "right": [{"fig": "fy4-2/area", "f": false}],
+     "notes": "Kysy: mistä suorakulmio ja kolmio tulevat? Aika-akselin alapuolinen ala lasketaan negatiivisena."},
+
+    {"type": "kokeile", "id": "kaanto", "start": {"Alkunopeus v0": 6, "Kiihtyvyys a": -2}, "title": "Käänny takaisin: $v_0 > 0$ ja $a < 0$", "poster": "fy4-2/tv-graph",
+     "notes": "Aseta $v_0 = 6{,}0\\,\\text{m/s}$ ja $a = -2{,}0\\,\\text{m/s}^2$. Kysy ennen ajoa: mitä tapahtuu hetkellä $3{,}0\\,\\text{s}$? Mikä on silloin kiihtyvyys?"},
+
+    {"type": "muistiinpano", "id": "pudotus", "title": "Vapaa pudotus", "cols": "c46",
+     "left": [
+       {"p": "Kun ilmanvastus on pieni, **kaikki kappaleet putoavat samalla kiihtyvyydellä** massasta riippumatta.", "f": false},
+       {"math": "\\qa{g} = 9{,}81\\,\\text{m/s}^2 \\ \\text{alaspäin}", "main": true},
+       {"p": "Arvo on Maan pinnalla. Levosta peräkkäisten sekuntien matkat ovat $1 : 3 : 5$."}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}],
+     "notes": "Kumpi osuu maahan ensin, tennispallo vai teräskuula? Kysy ennen kalvoa."},
+
+    {"type": "tilanne", "id": "heitto", "title": "Ylös heitetty pallo",
+     "left": [{"fig": "kalvo/throw", "f": false}],
+     "right": [
+       {"p": "Pallo heitetään **suoraan ylös**. Kuvassa on kolme hetkeä.", "f": false},
+       {"p": "Nopeus muuttuu: ylös, nolla, alas."},
+       {"p": "Kiihtyvyys pysyy samana: $\\qa{g}$ **alaspäin**."},
+       {"p": "Kiihtyvyys ei ole nolla, vaikka nopeus on hetken nolla."}
+     ],
+     "cols": "c64"},
+
+    {"type": "tilanne", "id": "sovitus", "title": "Putoamiskiihtyvyys mittauksista", "box": "Mittaus", "cols": "c64",
+     "left": [{"fig": "kalvo/fit", "f": false}],
+     "right": [
+       {"p": "Teräskuulan paikka videolta, esimerkkiaineisto.", "f": false},
+       {"p": "Sovitetaan $s = A\\,t^2 + B\\,t + C$.", "f": "fit"},
+       {"math": "\\qa{a} = 2A \\approx {n:data-g:3}\\,\\text{m/s}^2"},
+       {"p": "Sovitus käyttää kaikkia pisteitä yhtä aikaa."}
+     ],
+     "notes": "Kysy: miksi ei lasketa yhdestä pisteestä? Viimeisestä pisteestä saataisiin ${n:data-g-lastpoint:3}\\,\\text{m/s}^2$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Pyöräilijä alamäessä", "box": "Esimerkki 1",
+     "left": [
+       {"p": "Pyöräilijä tulee mäen alkuun nopeudella $4{,}0\\,\\text{m/s}$ ja lakkaa polkemasta. Kiihtyvyys on $0{,}50\\,\\text{m/s}^2$, ja mäkeä on $60\\,\\text{m}$.", "f": false},
+       {"p": "**a)** Kuinka kauan alamäen laskeminen kestää?", "f": false},
+       {"p": "**b)** Mikä on nopeus mäen alla?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/bike", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: pyöräilijä", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"h": "a) Kiihtyvyys on vakio"},
+       {"math": "\\Delta x = \\qv{v_0}\\,t + \\tfrac{1}{2}\\,\\qa{a}\\,t^2", "main": true},
+       {"math": "t = \\frac{-\\qv{v_0} + \\sqrt{\\qv{v_0}^2 + 2\\qa{a}\\,\\Delta x}}{\\qa{a}}"},
+       {"math": "\\sqrt{(4{,}0\\,\\text{m/s})^2 + 2 \\cdot 0{,}50\\,\\text{m/s}^2 \\cdot 60\\,\\text{m}} \\approx {n:ex-sqrt:3}\\,\\text{m/s}"},
+       {"math": "t = \\frac{-4{,}0\\,\\text{m/s} + {n:ex-sqrt:3}\\,\\text{m/s}}{0{,}50\\,\\text{m/s}^2} \\approx {n:ex-t:3}\\,\\text{s}"},
+       {"h": "b) Nopeus mäen alla"},
+       {"math": "\\qv{v} = \\qv{v_0} + \\qa{a}\\,t"},
+       {"math": "\\qv{v} = 4{,}0\\,\\text{m/s} + 0{,}50\\,\\text{m/s}^2 \\cdot {n:ex-t:3}\\,\\text{s} \\approx {n:ex-v:3}\\,\\text{m/s}"},
+       {"answer": "$t \\approx {n:ex-t:2}\\,\\text{s}$ ja $\\qv{v} \\approx {n:ex-v:2}\\,\\text{m/s}$"}
+     ],
+     "right": [{"fig": "kalvo/bike", "f": false}],
+     "notes": "Toinen juuri $t \\approx {n:ex-t-neg:2}\\,\\text{s}$ hylätään. Järkevyys: keskinopeus noin ${n:ex_mean:3}\\,\\text{m/s}$ kertaa ${n:ex-t:3}\\,\\text{s}$ on noin $60\\,\\text{m}$."},
+
+    {"type": "pohdi", "id": "silta", "title": "Kuinka korkealta kivi putosi?", "box": "Lisäesimerkki", "cols": "c46",
+     "left": [
+       {"p": "Kivi pudotetaan levosta, ja se osuu veteen $1{,}8\\,\\text{s}$:n kuluttua. Ilmanvastus on pieni.", "f": false},
+       {"math": "h = \\tfrac{1}{2}\\,\\qa{g}\\,t^2"},
+       {"math": "h = \\tfrac{1}{2} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot (1{,}8\\,\\text{s})^2 \\approx {n:br_h:2}\\,\\text{m}"},
+       {"p": "Entä nopeus juuri ennen vettä?"},
+       {"math": "\\qv{v} = \\qa{g}\\,t = 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}8\\,\\text{s} \\approx {n:br_v:2}\\,\\text{m/s}"}
+     ],
+     "right": [{"fig": "kalvo/bridge", "f": false}],
+     "notes": "Virhe: $h = vt$ loppunopeudella antaa kaksinkertaisen tuloksen."},
+
+    {"type": "pohdi", "id": "kertaus", "title": "Miksi kivi kulkee joka sekunti pidemmän matkan?", "cols": "c46",
+     "left": [
+       {"p": "Kun ilmanvastus on pieni, nopeus kasvaa joka sekunti noin $9{,}8\\,\\text{m/s}$."},
+       {"p": "Siksi jokaisen sekunnin keskinopeus on edellistä suurempi."},
+       {"math": "{n:d1:2}\\,\\text{m}, \\ \\ {n:i2:3}\\,\\text{m}, \\ \\ {n:i3:3}\\,\\text{m}"},
+       {"p": "Matkat suhtautuvat kuin $1 : 3 : 5$."}
+     ],
+     "right": [{"fig": "kalvo/seconds", "f": false}],
+     "notes": "Palaa tunnin alun kysymykseen. Pyydä selitys omin sanoin ennen paljastusta."}
+  ]
+}

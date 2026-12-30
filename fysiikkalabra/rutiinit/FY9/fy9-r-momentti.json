@@ -1,0 +1,356 @@
+{
+ "v": 1,
+ "id": "fy9-r-momentti",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-ympyraliike"
+ ],
+ "taito": "voiman-momentti",
+ "siemen": 20261407,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "mm-nm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jakoavain",
+     "alue": {
+      "F": [
+       "50.0",
+       "200"
+      ],
+      "r": [
+       "0.150",
+       "0.400"
+      ]
+     }
+    },
+    {
+     "id": "ovi",
+     "alue": {
+      "F": [
+       "10.0",
+       "40.0"
+      ],
+      "r": [
+       "0.600",
+       "0.900"
+      ]
+     }
+    },
+    {
+     "id": "poljin",
+     "alue": {
+      "F": [
+       "100",
+       "500"
+      ],
+      "r": [
+       "0.160",
+       "0.180"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F * r",
+    "yksikko": "N*m",
+    "sn": [
+     "F",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "mm-nm-jako",
+     "kaava": "F / r"
+    },
+    {
+     "id": "mm-nm-kaanteinen",
+     "kaava": "r / F"
+    }
+   ]
+  },
+  {
+   "id": "mm-cm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "cm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jakoavain",
+     "alue": {
+      "F": [
+       "50.0",
+       "150"
+      ],
+      "r": [
+       "15.0",
+       "40.0"
+      ]
+     }
+    },
+    {
+     "id": "kahva",
+     "alue": {
+      "F": [
+       "10.0",
+       "30.0"
+      ],
+      "r": [
+       "8.00",
+       "12.0"
+      ]
+     }
+    },
+    {
+     "id": "hana",
+     "alue": {
+      "F": [
+       "5.00",
+       "20.0"
+      ],
+      "r": [
+       "5.00",
+       "10.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F * r",
+    "yksikko": "N*m",
+    "sn": [
+     "F",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "mm-cm-ei-cm",
+     "kaava": "F * r"
+    },
+    {
+     "id": "mm-cm-jako",
+     "kaava": "F / r"
+    }
+   ]
+  },
+  {
+   "id": "mm-massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lauta",
+     "alue": {
+      "m": [
+       "20.0",
+       "40.0"
+      ],
+      "r": [
+       "1.00",
+       "2.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "amparimuuri",
+     "alue": {
+      "m": [
+       "5.00",
+       "15.0"
+      ],
+      "r": [
+       "0.500",
+       "1.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kyltti",
+     "alue": {
+      "m": [
+       "3.00",
+       "10.0"
+      ],
+      "r": [
+       "0.400",
+       "1.20"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * r",
+    "yksikko": "N*m",
+    "sn": [
+     "m",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "mm-massa-ilman-g",
+     "kaava": "m * r"
+    },
+    {
+     "id": "mm-massa-ilman-r",
+     "kaava": "m * g"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "mm-nm",
+   "syote": {
+    "F": "100",
+    "r": "0.250"
+   },
+   "vastaus": "25.0"
+  },
+  {
+   "variantti": "mm-nm",
+   "syote": {
+    "F": "10.0",
+    "r": "0.600"
+   },
+   "vastaus": "6.00"
+  },
+  {
+   "variantti": "mm-nm",
+   "syote": {
+    "F": "500",
+    "r": "0.180"
+   },
+   "vastaus": "90.0"
+  },
+  {
+   "variantti": "mm-nm",
+   "syote": {
+    "F": "137",
+    "r": "0.173"
+   },
+   "vastaus": "23.7"
+  },
+  {
+   "variantti": "mm-cm",
+   "syote": {
+    "F": "80.0",
+    "r": "25.0"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "mm-cm",
+   "syote": {
+    "F": "5.00",
+    "r": "5.00"
+   },
+   "vastaus": "0.250"
+  },
+  {
+   "variantti": "mm-cm",
+   "syote": {
+    "F": "150",
+    "r": "40.0"
+   },
+   "vastaus": "60.0"
+  },
+  {
+   "variantti": "mm-cm",
+   "syote": {
+    "F": "23.0",
+    "r": "9.30"
+   },
+   "vastaus": "2.14"
+  },
+  {
+   "variantti": "mm-massa",
+   "syote": {
+    "m": "10.0",
+    "r": "1.20",
+    "g": "9.81"
+   },
+   "vastaus": "118"
+  },
+  {
+   "variantti": "mm-massa",
+   "syote": {
+    "m": "3.00",
+    "r": "0.400",
+    "g": "9.81"
+   },
+   "vastaus": "11.8"
+  },
+  {
+   "variantti": "mm-massa",
+   "syote": {
+    "m": "40.0",
+    "r": "2.50",
+    "g": "9.81"
+   },
+   "vastaus": "981"
+  },
+  {
+   "variantti": "mm-massa",
+   "syote": {
+    "m": "7.50",
+    "r": "0.800",
+    "g": "9.81"
+   },
+   "vastaus": "58.9"
+  }
+ ]
+}

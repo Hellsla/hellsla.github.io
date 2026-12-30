@@ -1,6 +1,6 @@
 # Acceleration of free fall: $v = g\,t$
 
-> **Why** did a hammer and a feather hit the Moon's surface together when the astronaut dropped them at the same time, even though on Earth a feather drifts slowly down?
+> **How** do a hammer and a feather fall when an astronaut drops them on the Moon at the same time, and why does a feather drift slowly down on Earth?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: an astronaut on the grey surface of the Moon against a black sky, with the lunar module behind and the Earth in the sky. The astronaut has dropped a hammer and a feather at the same time; faint in-between images show that they are at the same height at every moment and that the gaps between the images grow during the fall." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -10,7 +10,7 @@
 When an object is released from rest, its speed increases. **Free fall** is falling with no air resistance. Measurements show that in free fall the speed increases by the same amount every second: on the surface of the Earth by $9.81\,\text{m/s}$ per second. After one second the speed is $9.81\,\text{m/s}$, after two seconds $19.6\,\text{m/s}$ and after three seconds $29.4\,\text{m/s}$. So the object does not fall at a constant speed as in uniform motion (chapter *Uniform motion: speed, position and graphs*) but accelerates.
 
 <svg data-fig="free-fall" data-style="house" viewBox="0 0 600 560" role="img" aria-label="Diagram to scale: a ball falls from rest beside a measuring rod, and its positions are drawn at 0, 1, 2 and 3 seconds. The fall distances are 0, 4.9, 19.6 and 44.1 metres, and the gaps between successive positions, 4.9, 14.7 and 24.5 metres, grow. The arrow below the ball shows its velocity, and its length is proportional to the speed: 0, 9.81, 19.6 and 29.4 metres per second, so the speed grows by the same amount every second." style="max-width:100%;font-size:24px">
-  <image href="pics/fy1/fy1-6-free-fall.webp" x="0" y="0" width="600" height="562.5" preserveAspectRatio="none"/>
+  <image href="pics/fy1/fy1-6-free-fall.webp" x="0" y="-8.4" width="600" height="578.5" preserveAspectRatio="none"/>
   <foreignObject x="60" y="41.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
   <foreignObject x="47" y="127.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$10$</div></foreignObject>
   <foreignObject x="47" y="213.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$20$</div></foreignObject>
@@ -52,12 +52,12 @@ When there is no air resistance, all objects fall with the same acceleration reg
   <foreignObject x="255" y="391.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{same speed}$</div></foreignObject>
 </svg>
 
-In air the situation is different. Air resistance slows the fall more the smaller the mass of the object is when the size and speed are the same: of two balls of the same size, the lighter one lags behind in air. A feather has a large surface and a small mass, so air resistance slows it much more than a hammer, and this is why at home a feather falls more slowly. Mass matters in air only because air resistance is also acting; in a vacuum all objects fall alike.
+In air the situation is different. When two objects of the same shape and size move in the same air at the same speed, the air resistance on them is equally large. It slows the fall more the smaller the mass is: of two balls of the same size, the lighter one lags behind in air. A feather has a large surface and a small mass, so air resistance slows it much more than a hammer, and this is why at home a feather falls more slowly. Mass matters in air only because air resistance is also acting; in a vacuum all objects fall alike.
 
 ```pysahdy
 In free fall all objects have the same $g$. Why does a feather still fall more slowly than a hammer at home?
 ---
-Air resistance slows the lighter of two objects of the same size more when the speed is the same. A feather has a large surface and a small mass, so air slows it much more than a hammer. Mass matters only because air resistance is also acting.
+When the shape, size and speed relative to the air are the same, air resistance slows the light object more than the heavy one. A feather has a large surface and a small mass, so air slows it much more than a hammer. Mass matters only because air resistance is also acting.
 ```
 
 ## Formula: Speed in free fall
@@ -76,7 +76,7 @@ v = g\,t
 
 where $v$ is the downward speed ($\text{m/s}$), $g = 9.81\,\text{m/s}^2$ is the acceleration of free fall and $t$ is the time from the start of the fall ($\text{s}$). The formula is a linear model $v = kt$ in which the slope $k$ is $g$. It holds when there is no air resistance.
 
-<svg data-fig="vt-graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="(t,v) graph to scale: the speed of a freely falling object is a straight line starting from the origin. The points are 9.81 m/s at 1.0 s, 19.6 m/s at 2.0 s, 29.4 m/s at 3.0 s and 39.2 m/s at 4.0 s. Between the moments 1.0 s and 3.0 s the time increases by 2.0 s and the speed by 19.6 m/s, so the slope of the line is 9.81 m/s², the acceleration of free fall g." style="max-width:100%;font-size:24px">
+<svg data-fig="vt-graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="(t,v) graph to scale: the speed of a freely falling object is a straight line starting from the origin. The points are 9.81 m/s at 1.0 s, 19.6 m/s at 2.0 s, 29.4 m/s at 3.0 s and 39.2 m/s at 4.0 s. Between the moments 1.0 s and 3.0 s the time increases by 2.0 s and the speed by 19.6 m/s, so the slope of the line is about 9.8 m/s², the acceleration of free fall g." style="max-width:100%;font-size:24px">
   <line x1="184.5" y1="304" x2="184.5" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="277.5" y1="304" x2="277.5" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="370" y1="304" x2="370" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -120,7 +120,7 @@ where $v$ is the downward speed ($\text{m/s}$), $g = 9.81\,\text{m/s}^2$ is the 
   <foreignObject x="382" y="185" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\Delta v = 19.6\,\text{m/s}$</div></foreignObject>
   <foreignObject x="477.5" y="106" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v = g\,t$</div></foreignObject>
   <foreignObject x="120" y="78" width="170" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$g = \dfrac{\Delta v}{\Delta t} = \dfrac{19.6\,\text{m/s}}{2.0\,\text{s}}$</div></foreignObject>
-  <foreignObject x="146" y="148.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$= 9.81\,\text{m/s}^2$</div></foreignObject>
+  <foreignObject x="146" y="148.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\approx 9.8\,\text{m/s}^2$</div></foreignObject>
 </svg>
 
 So the $(t, v)$ graph of a falling object is a rising straight line through the origin. Its slope $\tfrac{\Delta v}{\Delta t}$ is the acceleration of free fall, so $g$ can be found from the graph by reading two points far apart. Because the acceleration is constant, $\Delta v = g\,\Delta t$ holds for any time interval: the speed of an object moving downwards increases by $9.81\,\text{m/s}$ every second even when the object did not start from rest.
@@ -185,11 +185,11 @@ v &= 14.715 \cdot 1\,\text{m/s} \\
 **Reasonableness.** The graph shows the same: at the moment $1\,\text{s}$ the speed is $9.81\,\text{m/s}$ and at the moment $2\,\text{s}$ it is $19.6\,\text{m/s}$, so at the moment $1.5\,\text{s}$ it is about $15\,\text{m/s}$. A speed of $53\,\text{km/h}$ is a normal speed for a car in city traffic, and it is a reasonable result for a fall that lasts only one and a half seconds.
 
 ## Common misconception
-A heavy object does not fall faster than a light one: when there is no air resistance, all objects have the same $g$. Everyday experience seems to show otherwise, because air resistance slows the lighter of two objects of the same size more than the heavier one, and a feather has a large surface and a small mass. Another mistake is to treat the number $g = 9.81\,\text{m/s}^2$ as a speed: it tells how much the speed increases every second, and the speed itself is $g\,t$.
+A heavy object does not fall faster than a light one: when there is no air resistance, all objects have the same $g$. Everyday experience seems to show otherwise, because air resistance slows the lighter of two objects of the same shape and size more than the heavier one at the same speed, and a feather has a large surface and a small mass. Another mistake is to treat the number $g = 9.81\,\text{m/s}^2$ as a speed: it tells how much the speed increases every second, and the speed itself is $g\,t$.
 
 ## Summary
 - In free fall there is no air resistance. The speed of the object increases by the same amount every second.
 - The acceleration of free fall on the surface of the Earth is $g = 9.81\,\text{m/s}^2$, and it is the same for all objects regardless of mass.
 - The speed of an object that starts from rest is $v = g\,t$, and the $(t, v)$ graph is a straight line through the origin with slope $g$.
-- In air, air resistance slows the fall more the smaller the mass is for objects of the same size and speed, so the formula $v = g\,t$ holds only when air resistance can be ignored.
+- In air, air resistance slows objects of the same shape and size at the same speed more the smaller the mass is, so the formula $v = g\,t$ holds only when air resistance can be ignored.
 - Conversion: at a speed of $1\,\text{m/s}$ an object travels $3600\,\text{m} = 3.6\,\text{km}$ in an hour, so $1\,\text{m/s} = 3.6\,\text{km/h}$.

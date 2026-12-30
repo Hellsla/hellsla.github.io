@@ -66,7 +66,7 @@ new p5((p) => {
     backdrop();
 
     // pool: air above, liquid below (darker for denser liquid), depth scale on the left
-    const PXM = (TANK.bottom - TANK.top) / H_MAX, gy = TANK.top + h * PXM, gx = TANK.x + TANK.w / 2;
+    const PXM = (TANK.bottom - 40 - TANK.top) / H_MAX, gy = TANK.top + h * PXM, gx = TANK.x + TANK.w / 2;
     water(rho);
     p.fill(255, 255, 255, 90); p.rect(gx - 18, TANK.top, 36, gy - TANK.top);           // liquid column above the gauge
     p.stroke(255); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]); p.noFill(); p.rect(gx - 18, TANK.top, 36, gy - TANK.top); p.drawingContext.setLineDash([]);
@@ -81,7 +81,6 @@ new p5((p) => {
     p.stroke(200, 40, 40); p.strokeWeight(2.5); p.fill(200, 40, 40);
     for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
       const ex = gx + dx * 12, ey = gy + dy * 12, sx = ex + dx * L, sy = ey + dy * L;
-      if (sy > TANK.bottom) continue;                          // no arrow through the floor when the gauge rests on it
       p.stroke(255, 255, 255, 235); p.strokeWeight(5.5); p.fill(255); p.strokeJoin(p.ROUND);          // white edge under the arrow
       p.line(sx, sy, ex + dx * 5, ey + dy * 5); p.triangle(ex, ey, ex + dx * 6 - dy * 4, ey + dy * 6 - dx * 4, ex + dx * 6 + dy * 4, ey + dy * 6 + dx * 4);
       p.stroke(200, 40, 40); p.strokeWeight(2.5); p.fill(200, 40, 40);

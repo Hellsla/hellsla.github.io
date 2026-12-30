@@ -66,6 +66,43 @@ Fysiikan kohteiden koot ovat valtavan erilaisia: protoni on noin $1{,}7\cdot10^{
 
 **Suuruusluokka** on se kymmenpotenssi, joka on kymmenpotenssien akselilla lähinnä lukua. Jos kerroin on alle noin 3, suuruusluokka on $10^{n}$, ja jos se on yli noin 3, suuruusluokka on $10^{n+1}$. Esimerkiksi ihmisen pituus $1{,}7\,\text{m}$ on suuruusluokkaa $10^{0}\,\text{m}$, mutta Mount Everestin korkeus $8{,}8\cdot10^{3}\,\text{m}$ on suuruusluokkaa $10^{4}\,\text{m}$.
 
+Raja on noin 3, koska kymmenpotenssiakselilla 3,2 on lukujen 1 ja 10 puolivälissä.
+
+<svg data-fig="magnitude" viewBox="0 0 600 372" role="img" aria-label="Kymmenpotenssien väli 10^3–10^4 suurennettuna kymmenpotenssiakselilla, jossa akselin puoliväli on luvun 3,2 · 10^3 kohdalla (noin 3 · 10^3). Puolivälin vasemmalla puolella olevien lukujen suuruusluokka on 10^3 ja oikealla puolella olevien 10^4. Esimerkiksi 8,8 · 10^3 on oikealla puolella, joten sen suuruusluokka on 10^4. Akseli on mittakaavassa: kertoimet 2, 3, …, 9 eivät ole tasavälein." style="max-width:100%;font-size:24px">
+  <rect x="40" y="164" width="260" height="36" fill="#d0e6fb"/>
+  <rect x="300" y="164" width="260" height="36" fill="#ffc078"/>
+  <line x1="30" y1="200" x2="570" y2="200" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="40" y1="186" x2="40" y2="214" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="196.5" y1="192" x2="196.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="288" y1="192" x2="288" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="353" y1="192" x2="353" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="403.5" y1="192" x2="403.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="444.5" y1="192" x2="444.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479.5" y1="192" x2="479.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="509.5" y1="192" x2="509.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="536" y1="192" x2="536" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="560" y1="186" x2="560" y2="214" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="186.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$2$</div></foreignObject>
+  <foreignObject x="278" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$3$</div></foreignObject>
+  <foreignObject x="343" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$4$</div></foreignObject>
+  <foreignObject x="393.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$5$</div></foreignObject>
+  <foreignObject x="469.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$7$</div></foreignObject>
+  <foreignObject x="12.5" y="228" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10^{3}$</div></foreignObject>
+  <foreignObject x="532.5" y="228" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10^{4}$</div></foreignObject>
+  <line x1="300" y1="96" x2="300" y2="214" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <line x1="300" y1="244" x2="300" y2="268" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <foreignObject x="196" y="275.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{akselin puoliväli}$</div></foreignObject>
+  <foreignObject x="215" y="307.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}2 \cdot 10^{3} \approx 3 \cdot 10^{3}$</div></foreignObject>
+  <foreignObject x="110" y="125.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{lähin: } 10^{3}$</div></foreignObject>
+  <foreignObject x="350" y="125.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\text{lähin: } 10^{4}$</div></foreignObject>
+  <circle cx="531" cy="200" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="531" y1="190" x2="531" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="456" y="27.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$8{,}8 \cdot 10^{3}$</div></foreignObject>
+  <line x1="537" y1="184" x2="543" y2="184" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M556,184 L542,190.5 L542,177.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="121.5" y="338" width="357" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$8{,}8 \cdot 10^{3} \rightarrow \text{suuruusluokka } 10^{4}$</div></foreignObject>
+</svg>
+
 ```pysahdy
 Kappaleen pituus on $4{,}2\cdot10^{5}\,\text{m}$. Mikä on sen suuruusluokka?
 ---
@@ -198,6 +235,8 @@ Aurinko on yksi Linnunradan sadoista miljardeista tähdistä. **Linnunrata** on 
 
 ### Aurinkokunnan reuna riippuu siitä, mitä mitataan
 
+Ydinasia tässä osassa on kokoluokkien ja rakenteiden järjestys; heliosfäärin, Oortin pilven ja eri kohdetyyppien yksityiskohdat ovat lisätietoa.
+
 Aurinkokunnalla ei ole yhtä tarkkaa reunaa. Auringosta virtaa hiukkasia, **aurinkotuulta**, joka puhaltaa ympärilleen kuplan, **heliosfäärin**. Sen raja, heliopaussi, on noin $120\,\text{AU}$:n päässä Auringosta, ja Voyager-luotaimet ovat ylittäneet sen. Auringon painovoima hallitsee kuitenkin paljon kauempana. Pitkäjaksoisten komeettojen radoista päätellään, että Aurinkoa kiertää kaukana komeettojen parvi, Oortin pilvi, noin $2000$–$100\,000\,\text{AU}$:n päässä. Voyagerit ovat siis tähtienvälisessä avaruudessa mutta yhä Auringon painovoiman piirissä.
 
 ### Kohdetyyppejä, ei portaita
@@ -206,7 +245,7 @@ Kaikki tähtitieteelliset kohteet eivät ole portaita samassa sisäkkäisyydess�
 
 **Musta aukko** on alue, josta painovoiman takia mikään, ei edes valo, pääse ulos. Sillä ei ole pintaa: sen kooksi ilmoitetaan rajan eli **tapahtumahorisontin** halkaisija, joka kasvaa massan mukana. Linnunradan keskustan mustan aukon massa on noin neljä miljoonaa Auringon massaa ja tapahtumahorisontin halkaisija noin $2{,}5\cdot10^{10}\,\text{m}$. Koko ei siis kerro kohteen tyyppiä: neutronitähti on Maata pienempi, ja tämä musta aukko on Aurinkoa suurempi.
 
-<svg data-fig="object-types" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Kaaviokuva: tähtitieteellisten kohteiden tyyppejä kokoakselilla, jossa jokainen askel on kymmenkertainen koko. Neutronitähti noin 2 · 10 potenssiin 4 metriä, planeetta Maa 1,3 · 10 potenssiin 7 metriä, tähti Aurinko 1,4 · 10 potenssiin 9 metriä, musta aukko Sgr A* (tapahtumahorisontin halkaisija) 2,5 · 10 potenssiin 10 metriä, Orionin sumu 2 · 10 potenssiin 17 metriä ja galaksi Linnunrata 10 potenssiin 21 metriä. Akselin paikat ovat mittakaavassa, kuvakkeiden koot eivät." style="max-width:100%;font-size:24px">
+<svg data-fig="object-types" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Kaaviokuva: tähtitieteellisten kohteiden tyyppejä kokoakselilla, jossa yksi asteikkoväli tarkoittaa satakertaista kokoa. Neutronitähti noin 2 · 10 potenssiin 4 metriä, planeetta Maa 1,3 · 10 potenssiin 7 metriä, tähti Aurinko 1,4 · 10 potenssiin 9 metriä, musta aukko Sgr A* (tapahtumahorisontin halkaisija) 2,5 · 10 potenssiin 10 metriä, Orionin sumu 2 · 10 potenssiin 17 metriä ja galaksi Linnunrata 10 potenssiin 21 metriä. Akselin paikat ovat mittakaavassa, kuvakkeiden koot eivät." style="max-width:100%;font-size:24px">
   <line x1="24" y1="250" x2="576" y2="250" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
   <path d="M584,250 L572.5,255 L576,250 L572.5,245 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="62" y1="246" x2="62" y2="258" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
@@ -284,10 +323,10 @@ Rakenteet pysyvät koossa ja muuttuvat **vuorovaikutusten** takia. Kaikki tunnet
   <foreignObject x="310" y="19.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{sähkömagneettinen}$</div></foreignObject>
   <foreignObject x="16" y="227.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vahva}$</div></foreignObject>
   <foreignObject x="310" y="227.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{heikko}$</div></foreignObject>
-  <foreignObject x="183" y="79.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="183" y="125.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="36.5" y="173.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Maa kiertää Aurinkoa}$</div></foreignObject>
-  <foreignObject x="386" y="89.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$+$</div></foreignObject>
-  <foreignObject x="506" y="89.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$-$</div></foreignObject>
+  <foreignObject x="383" y="93.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$+$</div></foreignObject>
+  <foreignObject x="501" y="93.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$-$</div></foreignObject>
   <foreignObject x="369" y="127.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ydin}$</div></foreignObject>
   <foreignObject x="456" y="125.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{elektroni}$</div></foreignObject>
   <foreignObject x="343" y="173.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{atomi pysyy koossa}$</div></foreignObject>

@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "nimi": "Sähkön hiilidioksidipäästö",
+ "variantit": {
+  "paasto": {
+   "tilanne": {
+    "kivihiili": "Sähkö tuotetaan kivihiilellä. Talous käyttää sitä ${{E}}\\,\\text{kWh}$.",
+    "maakaasu": "Sähkö tuotetaan maakaasulla. Talous käyttää sitä ${{E}}\\,\\text{kWh}$.",
+    "vesivoima": "Sähkö tuotetaan vesivoimalla. Talous käyttää sitä ${{E}}\\,\\text{kWh}$.",
+    "ydinvoima": "Sähkö tuotetaan ydinvoimalla. Talous käyttää sitä ${{E}}\\,\\text{kWh}$."
+   },
+   "kysymys": "Kuinka paljon hiilidioksidiekvivalenttia syntyy? Anna vastaus kilogrammoina.",
+   "kuva_alt": "Pylväskaavio sähköntuotannon päästökertoimista (g CO₂-ekv./kWh): kivihiili 820, maakaasu 490, biomassa 230, aurinko 41–48, vesivoima 24, ydinvoima 12 ja tuuli 11–12.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{kWh}$ ja päästökerroin kuvasta. Kysytty: päästö $m$ kilogrammoina.",
+    "**Periaate.** Päästökerroin $e$ kertoo, montako grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan.",
+    "**Kaava.** $m=eE$",
+    "**Muunnokset.** Kuvan kerroin on grammoina kilowattituntia kohti. Kilogrammoina $e={{e}}\\,\\text{kg/kWh}$, koska $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
+    "**Sijoitus.** $m=eE={{e}}\\,\\text{kg/kWh}\\cdot{{E}}\\,\\text{kWh}$",
+    "**Vastaus.** $m\\approx{{a}}\\,\\text{kg}$. Kuvan päästökertoimet on pyöristetty kahteen numeroon, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Jokaisesta kilowattitunnista syntyy ${{e}}\\,\\text{kg}$ päästöä, eli alle yksi kilogramma. Siksi päästön kilogrammaluvun pitää olla pienempi kuin energian kilowattituntiluku ${{E}}$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "kivihiili": "Sähkö tuotetaan kivihiilellä. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
+    "maakaasu": "Sähkö tuotetaan maakaasulla. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
+    "vesivoima": "Sähkö tuotetaan vesivoimalla. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
+    "ydinvoima": "Sähkö tuotetaan ydinvoimalla. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia."
+   },
+   "kysymys": "Kuinka paljon sähköenergiaa tuotettiin? Anna vastaus kilowattitunteina.",
+   "kuva_alt": "Pylväskaavio sähköntuotannon päästökertoimista (g CO₂-ekv./kWh): kivihiili 820, maakaasu 490, biomassa 230, aurinko 41–48, vesivoima 24, ydinvoima 12 ja tuuli 11–12.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: päästö $m={{m}}\\,\\text{kg}$ ja päästökerroin kuvasta. Kysytty: energia $E$ kilowattitunteina.",
+    "**Periaate.** Päästökerroin $e$ kertoo, montako grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan.",
+    "**Kaava.** $m=eE\\ \\Rightarrow\\ E=\\dfrac{m}{e}$",
+    "**Muunnokset.** Kuvan kerroin on grammoina kilowattituntia kohti. Kilogrammoina $e={{e}}\\,\\text{kg/kWh}$, koska $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
+    "**Sijoitus.** $E=\\dfrac{m}{e}=\\dfrac{ {{m}}\\,\\text{kg} }{ {{e}}\\,\\text{kg/kWh} }$",
+    "**Vastaus.** $E\\approx{{a}}\\,\\text{kWh}$. Kuvan päästökertoimet on pyöristetty kahteen numeroon, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Tulo $eE$ on likimain annettu päästö ${{m}}\\,\\text{kg}$."
+   ]
+  }
+ },
+ "virheet": {
+  "paasto-grammoina": "Luku on grammoina. Muunna kilogrammoiksi: $1000\\,\\text{g}=1\\,\\text{kg}$.",
+  "paasto-jaettu": "Jaoit energian päästökertoimella. Päästö on kerroin kertaa energia: $m=eE$.",
+  "energia-ei-muunnosta": "Muunnos puuttuu: jaoit kilogrammat grammoina annetulla kertoimella. Muunna kerroin ensin kilogrammoiksi kilowattituntia kohti.",
+  "energia-kerrottu": "Kerroit päästön kertoimella. Energia on päästö jaettuna kertoimella: $E=m/e$."
+ }
+}

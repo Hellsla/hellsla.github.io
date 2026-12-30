@@ -47,7 +47,7 @@
 #                           A job that needs the built pages downloads them (83.4b; until then it built them itself, 13-22 minutes of a job), so a job takes about
 #                           3 minutes of set-up, the download and its own checks. Their numbers are as before except that checks-15 is gone (see build-site-b). qa needs every job)
 #   sims, layout, inquiry   the browser checks: scripts/ci_parallel.py runs the unchanged test_sims.py, check_layout.py
-#                           and test_inquiry.py page by page, two at a time (each browser keeps the cores it had
+#                           and test_inquiry.py page by page, two at a time, the inquiry tests three (each browser keeps the cores it had
 #                           when it ran alone); a full run has eight simulation jobs, two layout jobs for each
 #                           width and up to eight inquiry jobs. Work queue 83.6 (teacher 2026-12-14, B 421): the inquiry jobs are one per four
 #                           units the run tests (10 units: 3 jobs; a full run: 8 of about 14 units; scripts/ci_parallel.py inquiry_shards): a unit
@@ -81,6 +81,10 @@
 # `tested-<tree>` (the tree of the commit it tested). A push to main whose `HEAD^{tree}` is that very tree has nothing left to test: the mode is `reuse`, and the run does only `mode`,
 # `plan` (it builds the site), `site` (the artifact the deploy publishes, built from this commit as always) and `qa`; every other job is skipped. Every other push, the nightly run
 # (01:30 UTC, automatic) and a manual run are `full` as before and are never `reuse`; a red nightly run is a red main. `qa` decides again, itself, and fails a `reuse` it cannot confirm.
+# Checkout (work queue 83, CI throughput 2026-12-22): every job that needs the history fetches all of it, but leaves out the blobs over 100 kB that
+# the checked-out commit does not hold (`filter: blob:limit=100k`): a full fetch took about 3 minutes of every job (5 GB), this one under 1 (1.3 GB). git
+# fetches a left-out blob itself when a command reads it, so every check reads the same bytes as before. Never `blob:none`: `reviews.py verify` reads old
+# texts one at a time and every one would be a fetch of its own. scripts/test_ci_jobs.py holds both rules.
 # The checks need about 20 core-hours for the whole site. As one job on one core a full run did not fit into the six
 # hours a job may take, and a failing simulation kept every later check from running. Each job fails on its own now.
 name: fysiikkalabra-ci
@@ -90,6 +94,7 @@ on:
     paths:             # work queue 83.2: a push of documentation only starts no run (below)
       - "fysiikkalabra/**"
       - ".github/workflows/fysiikkalabra-ci.yml"
+      - ".github/actions/**"
       # A push that changes only fysiikkalabra/docs/ Markdown, images or HTML builds no page (CLAUDE.md rule 4, B 330; the same files as DOCS_ONLY in
       # scripts/ci_scope.py): the full run of a docs-only merge would take the place of the waiting run of a content merge before it, and the site
       # it published is the site that run published already. Any other file in the push starts the run. Later patterns win: the six docs folders that
@@ -110,7 +115,7 @@ on:
       - "fysiikkalabra/docs/coverage/**"
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]   # the two draft events: a run per change of state (cancel-in-progress below ends the older one)
-    paths: ["fysiikkalabra/**", ".github/workflows/fysiikkalabra-ci.yml"]
+    paths: ["fysiikkalabra/**", ".github/workflows/fysiikkalabra-ci.yml", ".github/actions/**"]
   schedule: [{ cron: "30 1 * * *" }]   # work queue 83.3: the whole site every night (03:30 Helsinki in winter), replacing the weekly run; a red nightly run is a red main
   workflow_dispatch: {}                 # a full run by hand (Actions -> fysiikkalabra-ci -> Run workflow)
 permissions: { contents: read }
@@ -133,7 +138,7 @@ jobs:
       mode: ${{ steps.m.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }
       - id: m
         env: { EVENT: "${{ github.event_name }}", BASE_REF: "${{ github.base_ref }}", DRAFT: "${{ github.event.pull_request.draft }}", GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}" }
         run: |
@@ -155,14 +160,14 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
       - name: one Playwright version in requirements-ci.txt, the workflow's images and the instructions
         run: python scripts/ci_env.py check
-      - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests
-        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py && python scripts/test_ci_jobs.py && python scripts/test_ci_reuse.py
+      - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests, the roadmap check's tests (tiekartta.py, work queue 70.1)
+        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py && python scripts/test_ci_jobs.py && python scripts/test_ci_reuse.py && python scripts/test_tiekartta.py
       - name: no tracked site/ and no tracked generated files (as in the plan job)
         run: |
           n=$(git ls-files fysiikkalabra/site fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
@@ -173,10 +178,12 @@ jobs:
     needs: mode
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75   # was 45: the builds take up to 43 minutes, and run 51391986703 of main was cut at 45 (teacher 2026-12-23)
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -190,10 +197,12 @@ jobs:
     needs: mode
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75   # was 45: the builds take up to 43 minutes, and run 51391986703 of main was cut at 45 (teacher 2026-12-23)
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -218,7 +227,7 @@ jobs:
     needs: mode
     if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75   # was 45: the builds take up to 43 minutes, and run 51391986703 of main was cut at 45 (teacher 2026-12-23)
     permissions: { contents: read, actions: read }   # work queue 83.3: a push to main reads the list of its own passed runs
     outputs:
       pages: ${{ steps.scope.outputs.pages }}
@@ -228,7 +237,9 @@ jobs:
       simtext: ${{ steps.scope.outputs.simtext }}
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # ci_scope.py compares with the base branch
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # ci_scope.py compares with the base branch
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -291,6 +302,10 @@ jobs:
           { echo "### Browser checks: ${pages:-no page changed}"; sed 's/^/    /' /tmp/scope.txt
             echo "### Builds: $(tr '\n' ',' < /tmp/build-times.txt)"
             if [ -d /tmp/base-tree/fysiikkalabra/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-tree/fysiikkalabra/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: a unit reviewed on the base is still reviewed, in every language (the pull request's base, on main the last passed commit; work queue 103.3; here because the base tree is checked out already)
+        run: |
+          if [ -z "$(cat /tmp/base.txt)" ]; then echo "::warning::no comparison commit (a nightly, manual or reuse run, or none found): the review states were not compared"; exit 0; fi
+          python scripts/check_drafted.py /tmp/base-tree/fysiikkalabra
       - name: a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the pages the base render has and this one lacks)
         if: github.event_name == 'pull_request'
         run: python scripts/check_site_removals.py --built /tmp/base-tree/fysiikkalabra/site site
@@ -311,13 +326,13 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - uses: actions/download-artifact@v4
+      - uses: ./.github/actions/download-built
         with: { name: built-site, path: fysiikkalabra }
       - name: the downloaded site is exactly the files the plan job listed
         run: python scripts/ci_built.py verify site
@@ -340,7 +355,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
@@ -350,6 +365,8 @@ jobs:
         run: python scripts/ci_env.py check
       - name: the check that a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the check itself runs in the plan job, from two renders)
         run: python scripts/test_check_site_removals.py
+      - name: the roadmap check's tests (tiekartta.py, work queue 70.1)
+        run: python scripts/test_tiekartta.py
       - name: every worked example and exercise has a complete model solution (teacher 2026-10-27)
         run: python scripts/check_solutions.py --all
       - name: the prerequisite map (work queue 48), its checks and the whole present Pohjatiedot material as a graph (at most five, targets exist, no cycle, no forward reference inside a module)
@@ -369,22 +386,32 @@ jobs:
         run: python scripts/test_notation.py
       - name: learning goals complete their heading "Tällä tunnilla opit" / "you will learn to" (teacher 2026-10-29)
         run: python scripts/objectives.py && python scripts/test_objectives.py
+      - name: the goal map ties self-assessment statements to theory, experiments and exercises that exist, and leaves no exercise of a mapped chapter out (work queue 115)
+        run: python scripts/test_tavoitteet.py && python scripts/tavoitteet.py
       - name: every numeric exercise shows its model solution's rounded answer, and it agrees with the value the check accepts (teacher 2026-10-30)
         run: python scripts/answers_shown.py
+      - name: no internal marks in the texts a student reads, except the listed ones the courses still correct (external review 2026-12-25, item 28; work queue 110.9)
+        run: python scripts/internal_marks.py
+      - name: ids of lessons, exercises, activities, exam tasks, cards and simulations are unique and no exercise lacks a required field (external review 2026-12-25, QA-01, QA-02; work queue 110.9)
+        run: python scripts/inventory.py
       - name: Sovella itsenäisesti tasks (points, criteria, competencies, links, solutions, answers, translations) and their tests (teacher 2026-10-28)
         run: python scripts/practice.py check && python scripts/test_practice.py
       - name: the FY9 coach's task index (kertaus/FY9.json against the units, the index's fields and parity, minikoe budgets; work queue 11b PR 2)
         run: python scripts/valmentaja.py check && python scripts/pankki.py check && python scripts/koetila.py check && python scripts/test_valmentaja.py && python scripts/test_pankki.py
       - name: the YO task index (yo/*.json, schema, links, points, chapters, no network; work queue 47.1)
         run: python scripts/yo_index.py check && python scripts/test_yo_index.py
+      - name: the simulations' preview pictures (every simulation has a small 3:2 picture taken from its current code; work queue 86.6)
+        run: python scripts/sim_esikatselu.py check && python scripts/test_sim_esikatselu.py
       - name: experimental investigations (metadata, prerequisites, F/E levels, working-mode blocks, help links, figures; teacher 2026-10-30)
         run: python scripts/investigations.py check
       - name: TVT-ohjeet (fields, links to and from investigations, figures; teacher 2026-10-31)
         run: python scripts/guides.py check
       - name: course units of local courses (FY14 Road to Fusion; fields, chapters, inquiry, components, sources, figures; teacher 2026-11-01)
-        run: python scripts/units.py check
+        run: python scripts/units.py check && python scripts/test_units.py
       - name: CSI course base (registry row, unit naming, the key guard; work queue 81.1 B0)
         run: python scripts/csi.py check && python scripts/test_csi_ei_avainta.py
+      - name: "CSI investigation folder (tyokalut/csi: storage, export/import, 360 px; work queue 81.1 B3)"
+        run: python scripts/test_csi_tutkintakansio.py
       - name: "the generated reports (none is committed; work queue 0h PR 2): the figure catalog builds and is deterministic, the assessment and coverage reports build, the force-diagram gate holds, the cache of figcat.load() works, and figures in tasks resolve, render and hash as they should"
         run: |
           t0=$(date +%s)
@@ -408,15 +435,15 @@ jobs:
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -446,8 +473,16 @@ jobs:
         run: python scripts/test_models.py
       - name: every lesson has Edellinen luku / Seuraava luku in the teaching order (teacher 2026-10-29)
         run: python scripts/test_chapter_nav.py site
+      - name: the search index of every language (work queue 86.1), relevance cases, and every link leads to a page and an anchor that are there
+        run: python scripts/test_haku.py site && python scripts/haku.py check site
+      - name: the search interface (work queue 86.2-86.3), haku.js ranks as haku.py and haku.html, the front page field and the keys in a browser
+        run: python scripts/test_haku_js.py && python scripts/test_haku_ui.py site
       - name: front page and module pages list what each language published, one link per row, language links land on a note (teacher 2026-10-29)
         run: python scripts/test_home.py
+      - name: the chemistry pages at ke/ (teacher 2026-12-28, scripts/kemia.py), LOPS 2019 word for word, every link resolves
+        run: python scripts/test_kemia.py
+      - name: a chapter's printed booklet drawn as pictures (square roots show, QR codes read, page numbers with the pypdf in use, a stop-and-think box not split; 2026-12-23)
+        run: python scripts/test_print_book.py
       - name: every page has its share image (og:image, size, twitter:card) and the front pages' og:url is the folder (teacher 2026-12-02)
         run: python scripts/test_share.py
       - name: Ahjo Makerspace pages (original logo, links, no equipment outside the list, safety draft, widths, keyboard; teacher 2026-11-08)
@@ -468,6 +503,8 @@ jobs:
         run: python scripts/test_tsc_missioncontrol.py
       - name: TSC share data per page, picture formats and sizes, headings, language, no simulation script outside lessons (75.C5)
         run: python scripts/test_tsc_meta.py
+      - name: TSC lesson 1 timeline, 25 events, keyboard, themes, Play and Pause, reduced motion, 360 and 1280 px (75.G)
+        run: python scripts/test_tsc_timeline.py
       - name: the thermal-insulation simulation of Transatlantic Space Camp (model against the closed form, strings; 71.1 PR 2.5b)
         run: python scripts/test_thermal_insulation.py
       - name: TSC links at 360, 390, 768, 1280 and 1440 px (visible, inside the screen, 40 px targets, built pages, no planned lesson linked; 75.S2)
@@ -476,10 +513,15 @@ jobs:
         run: python scripts/check_tsc_projects.py --dir site
       - name: TSC audit at eight widths (no sideways scroll, targets 24 px, names, headings, contrast, focus, LCP and CLS) on the five unit pages and lessons 1 and 16 (75.C5)
         run: python scripts/check_tsc_audit.py --dir site --quick
+        timeout-minutes: 5   # normally about 1 min; the script's own --step-timeout names a stuck step before this
+      - name: a page that hangs in the TSC audit is opened once more in a new browser and says so; a second hang fails (work queue 103.7)
+        run: python scripts/test_check_tsc_audit.py
       - name: the solution editor under every exercise (Abitti's Digabi editor, loaded on the first click; copy for L'Math; teacher 2026-11-01)
         run: python scripts/test_writepad.py
       - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
       - run: python scripts/test_reviews.py
+      - name: a reviewed unit that turns draft fails the run, in every language (work queue 103.3)
+        run: python scripts/test_check_drafted.py
 
   checks-3:   # page components in a browser: FY9 exam mode, offline use, read aloud, progress bar, menu and Jatka, hint formula, Luvut
     needs: [mode, plan, build-preview]
@@ -489,15 +531,15 @@ jobs:
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -506,7 +548,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: generated-palautus, path: fysiikkalabra/generated-palautus, if-no-files-found: error, retention-days: 14 }
       - name: the FY9 exam mode's pages (the minikoe pages and the practice exam, closed, started and ended; work queue 11b PR 6; ci_scope.py leaves them out of the page plan)
-        run: python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 360 --site && python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 1280 --site
+        run: python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 360 --site && python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 1280 --site && python scripts/check_layout.py fy9-polku-pinta-ala --width 360 --site && python scripts/check_layout.py fy9-polku-pinta-ala --width 1280 --site
       - name: offline use (service worker, visited pages, KaTeX, simulation and answer check without a network; newest page wins; old caches removed; emergency switch; work queue 17a PR 1)
         run: python scripts/test_offline.py
       - name: read aloud on every lesson page (browser voice, formulas as words, the sentence and word highlighted; teacher 2026-11-03)
@@ -532,7 +574,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
@@ -546,20 +588,20 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: submission and grading trial (part 1 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
-        run: python scripts/palautus_tasks.py && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_edistyminen.py && python scripts/test_valmentaja_log.py
+        run: python scripts/palautus_tasks.py && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_edistyminen.py && python scripts/test_poista.py && python scripts/test_valmentaja_log.py
 
   checks-6:   # the submission and grading trial, part 2 of 3 (the twenty-one commands of the former checks-5 step, palautus_tasks.py first in each; work queue 83.2)
     needs: [mode, plan, build-preview]
@@ -569,20 +611,20 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: submission and grading trial (part 2 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
-        run: python scripts/palautus_tasks.py && python scripts/test_valmentaja_coach.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_rutiini_selain.py
+        run: python scripts/palautus_tasks.py && python scripts/test_valmentaja_coach.py && python scripts/test_axe.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_part_figure.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/polku.py check && python scripts/test_polku.py site && python scripts/test_rutiini_selain.py
 
   checks-7:   # the submission and grading trial, part 3 of 3 (the twenty-one commands of the former checks-5 step, palautus_tasks.py first in each; work queue 83.2)
     needs: [mode, plan, build-preview]
@@ -592,15 +634,15 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -619,7 +661,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
@@ -638,7 +680,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
@@ -655,15 +697,15 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -672,10 +714,16 @@ jobs:
         run: python scripts/test_check_layout.py
       - name: the motion frames of a simulation in the reviewers' captures (sim_motion.py, screenshot.py; work queue 93, B 445)
         run: python scripts/test_sim_motion.py
+      - name: the simulation measurements on a phone and the panel swap button (scripts/sim_mobile.py, sim-embed.js flSimPanels; work queue 53.2)
+        run: python scripts/test_sim_mobile.py && python scripts/test_sim_panel.py && python scripts/test_sim_yhteiset.py   # test_sim_yhteiset.py (111.5): library filter, general CSV, demo mode
+      - name: simulations on a phone, report only, never fails on a finding (scripts/sim_mobile.py; the plan's 12 pages; blocking is work queue 53.8)
+        run: python scripts/sim_mobile.py fy4-13 fy6-14 fy6-9 fy8-3 fy6-13 fy7-4 fy5-7 fy6-12 fy5-9 fy6-5 fy6-6 fy1-2 --langs fi,en,fi-easy --jobs 2
       - name: the FY9 recognition chart in two layouts from the same rows, one column under 1024 px and in print, two from 1024 px (work queue 60, B 274 and B 279)
         run: python scripts/test_tunnistuskaavio.py
       - name: the sticky stage bar covers what scrolls under it and marks the right stage, with and without the tasks' side panel (work queue 51.1, 2026-12-05)
         run: python scripts/test_stagebar.py
+      - name: the language menu keeps the reader's place and typed numbers (templates/lesson.js, work queue 88.3, B 416)
+        run: python scripts/test_kielenvaihto.py
       - name: named formulas (```kaavat, FY9's names from mafytaulukot.fi) and the carry over approved formula names (teacher 2026-11-12)
         run: python scripts/test_kaavat.py
       - name: Pysähdy ja mieti (```pysahdy, work queue 0i)
@@ -686,6 +734,10 @@ jobs:
         run: python scripts/test_answer_check.py
       - name: general common-mistake recognition of a wrong number (templates/virhe.js, work queue 17c PR 1)
         run: python scripts/test_virhe.py
+      - name: the answer check as it is today, golden table of typed answers and the unit report (work queue 88.1a, scripts/yksikot.py)
+        run: python scripts/test_vastaus_nykykaytos.py --no-built && python scripts/yksikot.py report > /dev/null
+      - name: "misconception engine (scripts/virhe_saannot.py, templates/virhe.js flDiagnose; work queue 86.8): derived wrong answers, sufficient evidence, coverage report"
+        run: python scripts/virhe_saannot.py check && python scripts/virhe_saannot.py report && python scripts/test_virhe_saannot.py
 
   checks-11:   # the inquiry framework's suite (test_inquiry.py builds the pilot page itself; no build step before it; work queue 83.2)
     name: checks-11 ${{ matrix.shard }}
@@ -697,7 +749,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
@@ -715,7 +767,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
@@ -732,7 +784,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
@@ -748,15 +800,15 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -785,11 +837,8 @@ jobs:
         run: python scripts/test_cleanurls.py && python scripts/test_deploy_site.py
       - name: the copy published at https://ruukkilab.fi/ (site/ at the root) names none of the teacher's other sites and has no broken relative link (scripts/deploy_site.py, teacher 2026-11-04)
         run: python scripts/deploy_site.py /tmp/ruukkilab
-      - run: |
-          for d in content/fi/*/*/; do
-            case "$d" in *_gold*) continue;; esac
-            python scripts/check_latex.py "$d"
-          done
+      - name: every LaTeX fragment of every content folder of every language parses, JSON embedded in a text decoded first (work queue 103.8)
+        run: python scripts/test_check_latex.py && python scripts/check_latex.py content/{fi,en,fi-easy}/*/*/
 
   checks-16:   # a course unit's translation through translate_kit, the checks, the reviews and the build
     needs: [mode, plan, build-preview]
@@ -799,15 +848,15 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -816,8 +865,10 @@ jobs:
         run: python scripts/test_unit_i18n.py
 
   checks-17:   # the presentations of ruukkilab.fi/esitykset in a browser: slides, reveal steps, languages, deep links, phone swipe, print (scripts/test_esitykset.py; no build, about a minute; work queue 87.1)
+    name: checks-17 ${{ matrix.shard }}
     needs: mode
     if: needs.mode.outputs.mode == 'full'
+    strategy: { fail-fast: false, matrix: { shard: ["common", "0/12", "1/12", "2/12", "3/12", "4/12", "5/12", "6/12", "7/12", "8/12", "9/12", "10/12", "11/12"] } }   # twelve jobs for the decks since 2026-12-29 (one of eight normally took 7-11 minutes and was cut at the job's 20 on a slow runner, run 52409653087); eight since work queue 116.3 (six still took up to the 20 minute limit) and one, common, for the checks of all decks together and of the template (16 decks and those together did not fit): the EN+FI decks of every chapter came on top (three since 105: the lesson slides alone took 16 of the job's 20 minutes)
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 20
@@ -827,8 +878,12 @@ jobs:
         working-directory: .
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12; the browser is the image's
       - run: python scripts/test_esitykset.py
+        if: matrix.shard != 'common'   # every deck shard runs it; the common job has no minutes to spare
       - name: the catalogue of the presentations (cards equal presentations, planted faults, dates, previews in a browser; work queue 87.3)
+        if: matrix.shard != 'common'
         run: python scripts/test_esitykset_katalogi.py
+      - name: the lesson slides (sources, computed numbers, no link and noindex, sizes at 1920x1080, keys from the simulation, print; work queue 87.20)
+        run: python scripts/test_oppituntikalvot.py --shard "${{ matrix.shard }}"
 
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); two jobs (--shard i/2) until 2026-12-15 (work queue 83 --shard: one of two took 20 minutes in a pull request run), now three (--shard i/3), each page in exactly one
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)
@@ -840,13 +895,13 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - name: the downloaded site is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site
@@ -863,13 +918,13 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify preview
@@ -889,13 +944,13 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify preview
@@ -915,7 +970,7 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
@@ -923,7 +978,7 @@ jobs:
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       # no `build.py --all` here (work queue 83.6): the workers run in work trees of HEAD and test_inquiry.py builds its own page there, so the
       # whole-site build in this checkout (7-10 min a job) was never read by the inquiry tests (checked: a clean checkout without preview/ passes)
-      - name: inquiry tests (scripts/test_inquiry.py <id> lesson by lesson, two at a time, each worker in its own work tree; scripts/ci_parallel.py)
+      - name: inquiry tests (scripts/test_inquiry.py <id> lesson by lesson, three at a time, each worker in its own work tree; scripts/ci_parallel.py)
         env: { PAGES: "${{ needs.plan.outputs.pages }}" }
         run: python scripts/ci_parallel.py inquiry --pages "$PAGES" --shard "${{ matrix.shard }}" --report "$GITHUB_WORKSPACE/ci-report/inquiry-${{ strategy.job-index }}.json"
       - uses: actions/upload-artifact@v4
@@ -939,13 +994,13 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - name: the downloaded site is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site
@@ -955,15 +1010,41 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "report-layout-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
+  vastauskentat:   # work queue 117.2 (QA-05): every numeric answer field of every published page is tried in a browser. Only the nightly and a manual run, never a pull request or a push
+    name: answer fields ${{ matrix.shard }} (scripts/vastauskentat.py)
+    needs: [mode, plan]
+    if: needs.mode.outputs.mode == 'full' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    strategy: { fail-fast: false, matrix: { shard: ["1/8", "2/8", "3/8", "4/8", "5/8", "6/8", "7/8", "8/8"] } }
+    runs-on: ubuntu-latest
+    container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+        working-directory: .
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt
+      - uses: ./.github/actions/download-built   # the site as the plan job built it
+        with: { name: built-site, path: fysiikkalabra }
+      - name: the downloaded site is exactly the files the build job (the plan job for site/) listed
+        run: python scripts/ci_built.py verify site
+      - name: every numeric answer field answers as it should (scripts/vastauskentat.py)
+        run: python scripts/vastauskentat.py --shard "${{ matrix.shard }}" --jobs 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "vastauskentat-${{ strategy.job-index }}", path: "fysiikkalabra/preview/vastauskentat", if-no-files-found: ignore, retention-days: 14 }
+
   qa:   # the required check of a pull request, and the run ruukkilabra-deploy.yml waits for on main
-    needs: [mode, light, build-site-b, build-preview, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-16, checks-17, figrow, sims, simtext, inquiry, layout]
+    needs: [mode, light, build-site-b, build-preview, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-16, checks-17, figrow, sims, simtext, inquiry, layout, vastauskentat]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions: { contents: read, actions: read }   # work queue 83.8a: a `reuse` is confirmed against the artifact list and the pull request run
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the mode is recomputed from the diff
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the mode is recomputed from the diff
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install markdown
@@ -1008,7 +1089,7 @@ jobs:
         run: python scripts/ci_built.py same "${{ runner.temp }}/manifests/manifest-build-site/site.manifest" "${{ runner.temp }}/manifests/manifest-build-site-b/site.manifest"
       - name: every job passed (a browser job is skipped only when no page changed; in a docs run only mode, plan, site and light ran, in a reuse run only mode, plan and site; scripts/ci_reuse.py verdict)
         if: always()
-        env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}", MODE: "${{ steps.mode.outputs.mode }}" }
+        env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}", MODE: "${{ steps.mode.outputs.mode }}", EVENT: "${{ github.event_name }}" }
         run: python scripts/ci_reuse.py verdict
       - name: this exact tree was tested whole and passed (work queue 83.8a; a push to main with the same tree is then a reuse run)
         id: tested

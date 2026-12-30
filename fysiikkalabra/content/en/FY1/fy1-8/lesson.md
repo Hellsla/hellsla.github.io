@@ -2,7 +2,7 @@
 
 > **Why** do two groups get different speeds for the same toy car, even though both measure carefully?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a track on a classroom floor along which a toy car runs beside a tape measure. A group stands on each side of the track, and each group has its own stopwatch; the hands of the watches have stopped at different places." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a track on a classroom floor along which a toy car runs beside a tape measure. A group stands on each side of the track, and each group has its own stopwatch; the hands of the watches are at different places." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-8-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -37,7 +37,7 @@ A group changes the distance and, at the same time, puts new batteries in the to
 No. Two variables changed at the same time, so the cause cannot be determined. Only the independent variable may change.
 ```
 
-<svg data-fig="setup" data-style="house" viewBox="0 0 600 414" role="img" aria-label="Diagram of the experimental set-up: a battery toy car runs on a table from a start line to a finish line with a chequered flag. A tape measure with a scale in metres runs along the edge of the table, and the gap between the start line and the finish line is the independent variable, the distance s. A stopwatch measures the time t, which is the dependent variable. The car, the surface and the batteries are kept constant. The scale is accurate: 150 units in the picture correspond to one metre." style="max-width:100%;font-size:24px">
+<svg data-fig="setup" data-style="house" viewBox="0 0 600 414" role="img" aria-label="Diagram of the experimental set-up: a battery toy car runs on a table from a start line to a finish line with a chequered flag. A tape measure with a scale in metres runs along the edge of the table, and the gap between the start line and the finish line is the independent variable, the distance s. A stopwatch measures the time t, which is the dependent variable. The car, the surface and the batteries are kept constant. The tape measure and the distance s are to scale, the car is drawn larger." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-8-setup.webp" x="0" y="-1.2" width="600" height="420" preserveAspectRatio="none"/>
   <foreignObject x="24" y="13.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{independent: } s$</div></foreignObject>
   <foreignObject x="24" y="47.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{dependent: } t$</div></foreignObject>
@@ -64,7 +64,7 @@ Choose the measuring range so that the quantity being measured is clearly larger
 ### Lab record
 A **lab record** is a log made during the experiment, not from memory afterwards. It contains the research question, the date, the equipment and its accuracy, the controlled variables, the measurements as a table with units, and observations, for example "the car veered sideways".
 
-Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not quietly delete or correct a measurement that looks odd: mark it and write down what happened. A short example:
+Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not delete or correct an odd measurement without saying so: mark it and write down what happened. A short example:
 
 | $s\ (\text{m})$ | $t_1\ (\text{s})$ | $t_2\ (\text{s})$ | $t_3\ (\text{s})$ | note |
 |---|---|---|---|---|
@@ -84,7 +84,7 @@ A **report** describes the investigation so that someone else can repeat it and 
 A conclusion is only as strong as the data. If the measurements agree with the prediction within the uncertainty, the hypothesis has gained support, but it has not been proved.
 
 ## Formula: Relative uncertainty and choosing the measuring range
-The uncertainty $\Delta t$ of a time measured by hand comes mainly from reaction time, and it is almost the same in a short and a long measurement. The quality of a measurement is therefore described by the **relative uncertainty**, the uncertainty compared with the measured value. To keep it at most $\varepsilon_\text{max}$, the measured time must be at least
+The uncertainty $\Delta t$ of a time measured by hand comes mainly from reaction time, and it is almost the same in a short and a long measurement. Here $\Delta t$ is the uncertainty of the time, as in the chapter *Measuring and the reliability of a measurement*, not a time interval as in the chapters on motion. The quality of a measurement is therefore described by the **relative uncertainty**, the uncertainty compared with the measured value. It is given with the same number of significant figures as the uncertainty it is calculated from: one figure, or two if the first figure of the uncertainty is 1. To keep it at most $\varepsilon_\text{max}$, the measured time must be at least
 ```latex
 \begin{aligned}
 \varepsilon &= \frac{\Delta t}{t} \\
@@ -93,7 +93,7 @@ t &\ge \frac{\Delta t}{\varepsilon_\text{max}}
 ```
 where $\varepsilon$ is the relative uncertainty (often given as a percentage), $\Delta t$ the uncertainty of the time (s) and $t$ the measured time (s). With an uncertainty $\Delta t = 0.2\,\text{s}$ and a limit of $5\,\%$, the time must be at least $4\,\text{s}$.
 
-<svg data-fig="epavarmuus" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Graph of relative uncertainty as a function of time when the uncertainty of the time is 0.2 s: at a time of 1 s the uncertainty is 20 %, at 4 s it is 5.0 %, and at 10 s it is 2.0 %. The green region shows measurements whose uncertainty is at most 5.0 %: they require a time of at least 4 s. The graph is drawn to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="epavarmuus" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Graph of relative uncertainty as a function of time when the uncertainty of the time is 0.2 s: at a time of 1 s the uncertainty is 20 %, and at 4 s it is 5.0 %. After that the curve falls more and more gently. The green region shows measurements whose uncertainty is at most 5.0 %: they require a time of at least 4 s. The graph is drawn to scale." style="max-width:100%;font-size:24px">
   <line x1="176" y1="286" x2="176" y2="54" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="256" y1="286" x2="256" y2="54" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="336" y1="286" x2="336" y2="54" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -139,7 +139,7 @@ where $\varepsilon$ is the relative uncertainty (often given as a percentage), $
 </svg>
 
 ```pysahdy
-The uncertainty of the time is $0.2\,\text{s}$ and the relative uncertainty may be at most $2.0\,\%$. How long a time must be measured at least?
+The uncertainty of the time is $0.2\,\text{s}$ and the relative uncertainty may be at most $2.0\,\%$. What is the shortest time that must be measured?
 ---
 The time must be at least $t = \Delta t/\varepsilon_\text{max}$, so $t = 0.2\,\text{s}/0.020 = 10\,\text{s}$.
 ```
@@ -192,7 +192,7 @@ s_\text{min} &= v\, t_\text{min} \\
 
 <!-- vaihe -->
 
-**Reasonableness.** Over $1.7\,\text{m}$ the travel time of the car is about $1.7\,\text{m} : 0.42\,\text{m/s} \approx 4.05\,\text{s}$, so $\varepsilon = 0.2\,\text{s} : 4.05\,\text{s} \approx 4.9\,\%$, which is just within the limit. Over $0.50\,\text{m}$ the time would be only $1.2\,\text{s}$ and the uncertainty about $17\,\%$, which is why the short distance was a poor choice.
+**Reasonableness.** Over $1.7\,\text{m}$ the travel time of the car is about $1.7\,\text{m} : 0.42\,\text{m/s} \approx 4.05\,\text{s}$, so $\varepsilon = 0.2\,\text{s} : 4.05\,\text{s} \approx 4.9\,\%$, which is just within the limit. Over $0.50\,\text{m}$ the time would be only $1.2\,\text{s}$ and the uncertainty about $17\,\%$ (calculator values, used for comparing with the limit), which is why the short distance would be a poor choice.
 
 ## Common misconception
 Many people think an investigation has failed if the measurement does not support the hypothesis. This is not so: if a measurement disproves the hypothesis, the investigator knows something they did not know before. A failed investigation is one from which nothing can be concluded, because the variables were not controlled or the measurements are too uncertain.

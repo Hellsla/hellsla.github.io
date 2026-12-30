@@ -1,0 +1,363 @@
+{
+ "v": 1,
+ "id": "fy9-r-tiheys-upottamalla",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-mittaaminen"
+ ],
+ "taito": "tiheys-upottamalla",
+ "siemen": 20261802,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tu-rho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-tiheys-upottamalla.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "mL",
+     "sn": 3
+    },
+    "v2": {
+     "yksikko": "mL",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "avain",
+     "alue": {
+      "m": [
+       "20.0",
+       "300"
+      ],
+      "v1": [
+       "20.0",
+       "40.0"
+      ],
+      "v2": [
+       "50.0",
+       "99.9"
+      ]
+     }
+    },
+    {
+     "id": "mutteri",
+     "alue": {
+      "m": [
+       "50.0",
+       "500"
+      ],
+      "v1": [
+       "40.0",
+       "55.0"
+      ],
+      "v2": [
+       "65.0",
+       "99.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m / (v2 - v1)",
+    "yksikko": "g/cm^3",
+    "sn": [
+     "m",
+     "v1",
+     "v2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "v2 - v1 >= 10",
+    "vastaus >= 2.70",
+    "vastaus <= 9.00"
+   ],
+   "virheet": [
+    {
+     "id": "tu-rho-ei-erotusta",
+     "kaava": "m / v2"
+    },
+    {
+     "id": "tu-rho-summa",
+     "kaava": "m / (v2 + v1)"
+    }
+   ]
+  },
+  {
+   "id": "tu-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-tiheys-upottamalla.webp",
+   "muuttujat": {
+    "rho": {
+     "yksikko": "g/cm^3",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "mL",
+     "sn": 3
+    },
+    "v2": {
+     "yksikko": "mL",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "avain",
+     "alue": {
+      "rho": [
+       "2.70",
+       "8.90"
+      ],
+      "v1": [
+       "20.0",
+       "40.0"
+      ],
+      "v2": [
+       "50.0",
+       "99.9"
+      ]
+     }
+    },
+    {
+     "id": "mutteri",
+     "alue": {
+      "rho": [
+       "2.70",
+       "8.90"
+      ],
+      "v1": [
+       "40.0",
+       "55.0"
+      ],
+      "v2": [
+       "65.0",
+       "99.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "rho * (v2 - v1)",
+    "yksikko": "g",
+    "sn": [
+     "rho",
+     "v1",
+     "v2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "v2 - v1 >= 10",
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "tu-m-ei-erotusta",
+     "kaava": "rho * v2"
+    },
+    {
+     "id": "tu-m-summa",
+     "kaava": "rho * (v2 + v1)"
+    }
+   ]
+  },
+  {
+   "id": "tu-v2",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-tiheys-upottamalla.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "rho": {
+     "yksikko": "g/cm^3",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "mL",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "avain",
+     "alue": {
+      "m": [
+       "20.0",
+       "200"
+      ],
+      "rho": [
+       "2.70",
+       "8.90"
+      ],
+      "v1": [
+       "20.0",
+       "40.0"
+      ]
+     }
+    },
+    {
+     "id": "mutteri",
+     "alue": {
+      "m": [
+       "50.0",
+       "500"
+      ],
+      "rho": [
+       "2.70",
+       "8.90"
+      ],
+      "v1": [
+       "40.0",
+       "55.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v1 + m / rho",
+    "yksikko": "mL",
+    "sn": [
+     "m",
+     "rho",
+     "v1"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus <= 99.9"
+   ],
+   "virheet": [
+    {
+     "id": "tu-v2-ei-alkutilavuutta",
+     "kaava": "m / rho"
+    },
+    {
+     "id": "tu-v2-kertolasku",
+     "kaava": "v1 + m * rho"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tu-rho",
+   "syote": {
+    "m": "135",
+    "v1": "50.0",
+    "v2": "100"
+   },
+   "vastaus": "2.70"
+  },
+  {
+   "variantti": "tu-rho",
+   "syote": {
+    "m": "79.0",
+    "v1": "30.0",
+    "v2": "40.0"
+   },
+   "vastaus": "7.90"
+  },
+  {
+   "variantti": "tu-rho",
+   "syote": {
+    "m": "350",
+    "v1": "25.0",
+    "v2": "95.0"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "tu-rho",
+   "syote": {
+    "m": "100",
+    "v1": "40.0",
+    "v2": "53.0"
+   },
+   "vastaus": "7.69"
+  },
+  {
+   "variantti": "tu-m",
+   "syote": {
+    "rho": "2.70",
+    "v1": "50.0",
+    "v2": "70.0"
+   },
+   "vastaus": "54.0"
+  },
+  {
+   "variantti": "tu-m",
+   "syote": {
+    "rho": "7.87",
+    "v1": "30.0",
+    "v2": "45.0"
+   },
+   "vastaus": "118"
+  },
+  {
+   "variantti": "tu-m",
+   "syote": {
+    "rho": "8.90",
+    "v1": "30.0",
+    "v2": "90.0"
+   },
+   "vastaus": "534"
+  },
+  {
+   "variantti": "tu-m",
+   "syote": {
+    "rho": "2.70",
+    "v1": "20.0",
+    "v2": "30.0"
+   },
+   "vastaus": "27.0"
+  },
+  {
+   "variantti": "tu-v2",
+   "syote": {
+    "m": "54.0",
+    "rho": "2.70",
+    "v1": "50.0"
+   },
+   "vastaus": "70.0"
+  },
+  {
+   "variantti": "tu-v2",
+   "syote": {
+    "m": "79.0",
+    "rho": "7.90",
+    "v1": "30.0"
+   },
+   "vastaus": "40.0"
+  },
+  {
+   "variantti": "tu-v2",
+   "syote": {
+    "m": "445",
+    "rho": "8.90",
+    "v1": "40.0"
+   },
+   "vastaus": "90.0"
+  },
+  {
+   "variantti": "tu-v2",
+   "syote": {
+    "m": "100",
+    "rho": "2.70",
+    "v1": "40.0"
+   },
+   "vastaus": "77.0"
+  }
+ ]
+}

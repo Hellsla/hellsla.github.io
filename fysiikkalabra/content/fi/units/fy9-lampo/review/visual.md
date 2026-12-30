@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3836cf021de5481a
+CONTENT-HASH: 85fe58ce8b2b59ab
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-- s8 part d units_precision writes the result as $m \approx 0{,}101\,\text{kg}$ (plain m) while the calculation criterion now uses m_jäljellä / m_left; using the same symbol would be tidier (optional).
+- [Minor] sovella s9 (earlier, still open) — the task gives $70{,}0\,\%$ and $40{,}0\,\text{m}^3$, the hints write $70\,\%$ — use one precision.
 
 ## Checked
-- s8 part d: second formula's left-hand symbol is now m_jäljellä / m_left (matches the model solution); the equation, calculation and units_precision texts are consistent.
-- Changed criteria in s7 and s8: LaTeX for numbers with units, thin spaces, decimal comma / point, no malformed formulas.
+- Kaava T = θ + 273,15 K renderöity 390 ja 1280 px: desimaalipilkku, pysty yksikkö ja ohut väli.
+- Yksikköineen-kohdat (arviointilauseet, representatiivinen näyte) renderöity 390 px; ei KaTeX-virheitä eikä vaakaylivuotoa.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

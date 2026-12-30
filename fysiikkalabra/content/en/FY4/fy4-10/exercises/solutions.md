@@ -4,7 +4,7 @@
 **Principle:** The total momentum of the system is the vector sum of the momenta of the carts. In one dimension it is the sum of the signed momenta: the velocity and momentum of the cart moving to the left are negative.
 **Formula:** $p = mv$, and the total momentum of the system is the sum of the parts' momenta, so $p_\text{tot} = m_1 v_1 + m_2 v_2$
 **Conversions:** The masses are in kilograms and the velocities in $\text{m/s}$, so no conversions are needed.
-**Substitution:** $p_\text{tot} = (0.40 \cdot 0.50 + 0.25 \cdot (-0.60))\,\text{kg}\cdot\text{m/s} = (0.20 - 0.15)\,\text{kg}\cdot\text{m/s} = 0.050\,\text{kg}\cdot\text{m/s}$
+**Substitution:** $$\begin{aligned} p_\text{tot} &= (0.40 \cdot 0.50 \\ &\quad + 0.25 \cdot (-0.60))\,\text{kg}\cdot\text{m/s} \\ &= (0.20 - 0.15)\,\text{kg}\cdot\text{m/s} \\ &= 0.050\,\text{kg}\cdot\text{m/s} \end{aligned}$$
 **Answer:** $0.050\,\text{kg}\cdot\text{m/s}$, that is, to the right, two significant figures like the masses and velocities.
 **Reasonableness:** The total momentum is positive, because the momentum of the cart moving to the right, $0.20\,\text{kg}\cdot\text{m/s}$, is greater than that of the cart moving to the left, $0.15\,\text{kg}\cdot\text{m/s}$. It is smaller than the momentum of either cart, because the momenta are in opposite directions and partly cancel each other.
 
@@ -110,7 +110,7 @@ In the horizontal direction the external forces do not change the momentum, so t
 (2) The swing: only the weight does work on the block and the bullet, because the force of the string is perpendicular to the motion and air resistance is neglected, so the mechanical energy is conserved. Kinetic energy cannot be used across the collision, because the collision is inelastic.
 **Formula:** In the collision $p_\text{before} = p_\text{after}$, where $p = mv$ and the block is at rest at first, so $mv = (m + M)\,v'$ and $v' = \dfrac{mv}{m + M}$. In the swing the mechanical energy is conserved: $E_\text{k,start} + E_\text{p,start}$ equals $E_\text{k,end} + E_\text{p,end}$, where $E_\text{k} = \tfrac12 mv^2$ and $E_\text{p} = mgh$, so $\tfrac12 (m + M)\,v'^2 + 0$ equals $0 + (m + M)\,gh$ and $h = \dfrac{v'^2}{2 \cdot g}$
 **Conversions:** $m = 10\,\text{g} = 0.010\,\text{kg}$, and finally $1\,\text{m} = 100\,\text{cm}$.
-**Substitution:** $v' = \dfrac{0.010\,\text{kg} \cdot 400\,\text{m/s}}{2.010\,\text{kg}} = 1.990\,\text{m/s}$ and $h = \dfrac{(1.990\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.2019\,\text{m} = 20.19\,\text{cm}$
+**Substitution:** $v' = \dfrac{0.010\,\text{kg} \cdot 400\,\text{m/s}}{2.010\,\text{kg}} = 1.990\,\text{m/s}$ and $h = \dfrac{(1.990\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.2018\,\text{m} = 20.18\,\text{cm}$
 **Answer:** $20\,\text{cm}$, two significant figures like the mass of the bullet $10\,\text{g}$ and the mass of the block $2.0\,\text{kg}$.
 **Reasonableness:** The velocity of the block is about $\tfrac{1}{200}$ of the velocity of the bullet, because the mass is about $200$ times as great.
 
@@ -139,7 +139,7 @@ Gravity acts on both the astronaut and the tool, but they are in the same free f
 
 The total momentum relative to the station is conserved, and it is zero at first: the throw is an explosion. The astronaut gets a momentum as large as the tool's, in the opposite direction, that is, towards the station.
 
-(2) After the throw, no forces other than gravity act on the astronaut, and it is the same free fall as the station's, so the astronaut moves at a constant velocity.
+(2) After the throw, no forces other than gravity act on the astronaut, and gravity only keeps the astronaut in the same free fall as the station, so the astronaut moves at a constant velocity.
 **Formula:** $p_\text{before} = p_\text{after}$, where $p = mv$ and $p_\text{before} = 0$, so $0 = M v_\text{a}' + m v_\text{t}'$, where $v_\text{t}' = -4.0\,\text{m/s}$, so $v_\text{a}' = -\dfrac{m v_\text{t}'}{M}$; in uniform motion $v = \dfrac{s}{t}$, so $t = \dfrac{s}{v_\text{a}'}$
 **Conversions:** The masses are in kilograms, the distance in metres and the velocity in $\text{m/s}$, so no conversions are needed.
 **Substitution:** $v_\text{a}' = -\dfrac{3.0\,\text{kg} \cdot (-4.0\,\text{m/s})}{120\,\text{kg}} = 0.10\,\text{m/s}$ and $t = \dfrac{12.0\,\text{m}}{0.10\,\text{m/s}} = 120\,\text{s}$
@@ -184,7 +184,7 @@ When an object hits an object of equal mass at rest head-on elastically, the obj
 ## fy4-10-L2-05
 **Given:** $m_\text{A} = 0.50\,\text{kg}$, $m_\text{B} = 0.30\,\text{kg}$, $v_\text{A} = 0.60\,\text{m/s}$, $v_\text{B} = 0$ in all experiments; after: experiment 1 $v_\text{A}' = 0.16\,\text{m/s}$, $v_\text{B}' = 0.74\,\text{m/s}$, experiment 2 $0.37\,\text{m/s}$ and $0.37\,\text{m/s}$, experiment 3 $0.25\,\text{m/s}$ and $0.58\,\text{m/s}$
 **Find:** a) conservation of momentum, b) classification of experiments 1 and 2, c) the fraction of kinetic energy remaining in experiment 3 as a percentage
-**Principle:** We choose the original direction of motion of cart A as the positive direction. The weight and the normal force cancel each other and friction is neglected, so the total momentum is conserved. The collision is elastic if kinetic energy is also conserved, perfectly inelastic if the objects stick together, and otherwise partially elastic.
+**Principle:** We choose the original direction of motion of cart A as the positive direction. The weight and the normal force cancel each other and friction is neglected, so the total momentum is conserved. The collision is elastic if kinetic energy is also conserved, perfectly inelastic if the objects stick together, and otherwise inelastic but not perfectly inelastic.
 **Reading the graph:** A row of the table gives the velocities before and after in one experiment. In all experiments cart A arrives at $0.60\,\text{m/s}$ and B is at rest, so the experiments differ only in the velocities after the collision.
 **Formula:** $p = mv$, so the total momentum is $p = m_\text{A} v_\text{A} + m_\text{B} v_\text{B}$, and momentum is conserved if $p_\text{before} = p_\text{after}$; $E_\text{k} = \tfrac12 mv^2$, so $E_\text{k} = \tfrac12 m_\text{A} v_\text{A}^2 + \tfrac12 m_\text{B} v_\text{B}^2$, and the remaining fraction $\dfrac{E_\text{k}'}{E_\text{k}} \cdot 100\,\%$
 **Conversions:** The masses are in kilograms and the velocities in $\text{m/s}$, so no conversions are needed.
@@ -196,7 +196,7 @@ c) After experiment 3: $$\begin{aligned} &(\tfrac12 \cdot 0.50 \cdot 0.25^2 \\ &
 **Answer:** $73\,\%$, two significant figures like the velocities and masses.
 **Reasonableness:** Momentum is conserved within the measurement accuracy in all experiments: the deviations are at most $0.004\,\text{kg}\cdot\text{m/s}$, that is, less than $2\,\%$. Experiment 1 is elastic, because almost all of the kinetic energy remains.
 
-Experiment 2 is perfectly inelastic, because the carts stick together and only $61\,\%$ of the kinetic energy remains, which is close to $\tfrac{m_\text{A}}{m_\text{A} + m_\text{B}} = \tfrac{0.50}{0.80} = 62.5\,\%$. Experiment 3 is partially elastic, because the carts separate but only $73\,\%$ of the kinetic energy remains, so the result lies between experiments 1 and 2.
+Experiment 2 is perfectly inelastic, because the carts stick together and only $61\,\%$ of the kinetic energy remains, which is close to $\tfrac{m_\text{A}}{m_\text{A} + m_\text{B}} = \tfrac{0.50}{0.80} = 62.5\,\%$. Experiment 3 is inelastic but not perfectly inelastic, because the carts separate but only $73\,\%$ of the kinetic energy remains, so the result lies between experiments 1 and 2.
 
 ## fy4-10-L2-06
 **Given:** $m_\text{A} = 0.40\,\text{kg}$, $m_\text{B} = 0.60\,\text{kg}$; from the table: A: $0.00\,\text{m}$ at $0.0\,\text{s}$ and $0.51\,\text{m}$ at $1.0\,\text{s}$, after: $1.10\,\text{m}$ at $3.0\,\text{s}$ and $1.21\,\text{m}$ at $4.0\,\text{s}$; B: $1.00\,\text{m}$ the whole time before the collision, after: $1.27\,\text{m}$ at $3.0\,\text{s}$ and $1.54\,\text{m}$ at $4.0\,\text{s}$
@@ -272,7 +272,7 @@ c) Comparison: the claim $50\,\text{km/h}$ corresponds to a velocity of $13.9\,\
 The uncertainty of the friction coefficient $\pm 0.10$ changes the result by less than $\pm 7\,\text{km/h}$, and the result does not come anywhere near the limit of $50\,\text{km/h}$: the driver's claim is not consistent with the result.
 
 In the collision a fraction $\tfrac{m_\text{B}}{m_\text{A} + m_\text{B}} = 56\,\%$ of the cars' kinetic energy is lost, because B was at rest.
-**Model answer on the error:** The claim is not consistent with the result. Even the smallest reasonable friction coefficient gives $72.5\,\text{km/h}$, so speeding is a certain conclusion even though the exact speed is uncertain.
+**Model answer:** The claim is not consistent with the result. Even the smallest reasonable friction coefficient gives $72.5\,\text{km/h}$, so speeding is a certain conclusion even though the exact speed is uncertain.
 
 The model is rough, because it assumes the friction coefficient to be constant and neglects, for example, the possibility that car A braked before the collision, in which case its real speed had been higher than the result.
 
@@ -287,7 +287,7 @@ The law of conservation of momentum can be used only across the collision, so we
 **Reading the graph:** The velocity in the table decreases uniformly, so the $(t,v)$ graph is a descending line, and its slope is the deceleration. The slope through the first and last points is $a = \dfrac{0.41\,\text{m/s} - 0.88\,\text{m/s}}{0.30\,\text{s} - 0.06\,\text{s}} = -1.96\,\text{m/s}^2$, so the magnitude of the deceleration is $1.96\,\text{m/s}^2$. The line intersects the vertical axis at $v_0 = 0.88\,\text{m/s} + 1.96\,\text{m/s}^2 \cdot 0.06\,\text{s} = 1.00\,\text{m/s}$.
 **Formula:** The equation of motion is $\Sigma F = ma$, and only friction acts in the horizontal direction, so $-F_\mu = (m_\text{A} + m_\text{B})\,a$ and $F_\mu = (m_\text{A} + m_\text{B})\,\lvert a \rvert$. In the collision $p_\text{before} = p_\text{after}$, where $p = mv$ and $v_\text{B} = 0$, so $m_\text{A} v_\text{A} = (m_\text{A} + m_\text{B})\,v_0$
 **Conversions:** $m_\text{A} + m_\text{B} = 0.40\,\text{kg} + 0.20\,\text{kg} = 0.60\,\text{kg}$. No other conversions are needed.
-**Substitution:** b) $F_\mu = 0.60\,\text{kg} \cdot 1.96\,\text{m/s}^2 = 1.175\,\text{N}$
+**Substitution:** b) $F_\mu = 0.60\,\text{kg} \cdot 1.958\,\text{m/s}^2 = 1.175\,\text{N}$
 
 c) The momentum before the collision is $$\begin{aligned} &0.40 \cdot 1.50\,\text{kg}\cdot\text{m/s} \\ &= 0.600\,\text{kg}\cdot\text{m/s} \end{aligned}$$ and immediately after $$\begin{aligned} &0.60 \cdot 1.00\,\text{kg}\cdot\text{m/s} \\ &= 0.600\,\text{kg}\cdot\text{m/s} \end{aligned}$$, so momentum is conserved. The first measurement point the student used would give $$\begin{aligned} &0.60 \cdot 0.88\,\text{kg}\cdot\text{m/s} \\ &= 0.528\,\text{kg}\cdot\text{m/s} \end{aligned}$$, which is $12\,\%$ too small.
 **Answer:** $1.2\,\text{N}$, two significant figures like the velocities and masses. The corresponding coefficient of sliding friction is $\mu = \dfrac{F_\mu}{(m_\text{A} + m_\text{B})\,g} = 0.20$.

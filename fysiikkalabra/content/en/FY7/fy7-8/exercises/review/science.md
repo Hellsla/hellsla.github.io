@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2d5871271805ce79
-SCOPE: delta numbers,reflow from c6b17c0a5ccb80ab base c48271b
+CONTENT-HASH: aea6f94148302637
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta round 1 (Formula steps simplified symbolically to the end): hash `2d5871271805ce79` identical at start and end.
-- L3-04 Formula: $E = P_\text{h} t = R P^2 t / U^2$ and saving $= R P^2 t\,(1/U_\text{A}^2 - 1/U_\text{B}^2)\cdot\text{price}$ re-derived; algebra correct, and the starting laws $P = UI$, $P_\text{h} = RI^2$ still come before the combined form.
-- L3-04 recomputed by script from the closed form: $R = 6.0\,\Omega$, $E_\text{A} = 43\,438\,\text{MWh}$, $E_\text{B} = 13\,140\,\text{MWh}$, saving $1.515 \cdot 10^{6}\,\text{€}$, the same as the substitution chain.
-- L2-09 Formula: $R = P_\text{h}/I^2 = 0.030\,P/(P/U)^2 = 0.030\,U^2/P$ correct; $0.030 \cdot (200 \cdot 10^{3})^2 / (200 \cdot 10^{6}) = 6.0\,\Omega$ matches the answer and the curve in `loss-graph-curve` (which is drawn with $R = 6.0\,\Omega$).
-- Substitution, answer, rounding, exercises.json and answers.py unchanged; the earlier recomputation stands.
+- Delta review: only the reworded Answer line of L2-10 (solutions.md:310) and the solution and task around it; the rest was not judged again.
+- Currents recomputed from the task: 200 MW : (√3 · 110 kV) = 1049.7 A and 200 MW : (√3 · 400 kV) = 288.7 A, shown as 1050 A and 289 A.
+- Power losses with P_h = 3RI², R = 4.0 Ω per conductor: 13.22 MW and 1.000 MW, shown as 13 MW (13.2 MW) and 1.0 MW.
+- The answer now leads with the quantity the box asks for (110 kV, MW); it agrees with exercises.json (13.2231 MW), and the rounded 13 MW stays inside the 2 % tolerance.
+- "This is the power loss at the line voltage 110 kV" refers to the right value; parts c) and d) and the reasonableness check say the same.
+- Two significant figures follow from the resistance 4.0 Ω.

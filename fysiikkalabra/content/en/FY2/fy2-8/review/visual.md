@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e200fecd2c184bfc
+CONTENT-HASH: eb7e997e261f8ed6
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] extra-fy2-8-c-*-390 and koko-360 — at 390 and 360 px the thermometer's tick labels "+15 °C" and "−18 °C" touch or cross the card's left edge, so the plus and minus signs sit on the border (the new soft shadow and gradient make the edge a little more visible). The signs stay readable at 390 px — nudge the labels left or the card right by a few canvas units when convenient.
-- [Minor] canvas at 390 px — the "atmosphere" label has a red or yellow wave passing behind it now and then; the labels are dark blue on a pale sky, so they stay readable.
+- [Minor] assets/sims/fy2/fy2-8/sim.js thermometer (sim-390, exp-koe-1-390-1): at phone width the "+15 °C" and "−18 °C" scale labels touch or cross the left edge of the thermometer card (older than this change). Widen the card leftwards on narrow canvases.
+- [Minor] inquiry.json experiment intro (exp-koe-1-390-1): it refers to "Model assumptions", but the box is headed "Assumptions of the model" (older than this change). Use the box's name.
 
 ## Checked
-- Delta (sim.js drawing only): extra-fy2-8-c-0-390, c-280-390, c-560-1280, koko-360, fy2-8-sim-1280. Shaded atoms, halos, fading waves, stars, hills, the shaded ground and the glass thermometer are all clean. Atoms keep their colour, size and outline. Absorbing molecules still glow orange. Waves still read as yellow solar and red thermal radiation, and the legend matches the atoms. The temperature readout and the labels are unchanged and nothing is clipped. Stars stay clear of the "Sun" and "space" words, and the specks stay clear of "ground". The layout around the canvas survived at 360, 390 and 1280 px.
+- Delta: the sim.js tick-mark stroke (sim-390, sim-1280, exp-koe-1-390-1, contact-1 for the running states): the ticks at −18, 0 and +15 draw cleanly in ink.
+- lesson.md: fig-4-390 (axis title moved under the axis, legend below it, nothing clipped), fig-2-390, theory-1280-2, -3 and -4, stage-selita-390-4.
+- The new hydrogen sentences, the coal and gas sentence and "short but not zero" read well. The layout survived.
+- The changed arrow-thickness aria-label and the closed "Stop and think" answer were read in the diff only.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

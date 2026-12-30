@@ -130,7 +130,7 @@ The distance is $10\,\text{m}$ for the first time before the meeting and for the
 ## fy4-12-L1-06
 **Find:** what the intersection point of the $(t,v)$ graphs tells.
 **Principle:** A point of a $(t,v)$ graph tells the velocity of the object at the moment $t$. When two graphs intersect, both objects have the same velocity at that moment. The position is determined by all the earlier motion, that is, by the area under the velocity graph, not by a single value of the velocity.
-**Model answer:** The velocities of the cars are equal at the moment $4.0\,\text{s}$, but the positions may differ. A meeting cannot be read from this graph, because that needs a $(t,x)$ graph or a comparison of the position functions.
+**Model answer:** The velocities of the cars are equal at the moment $4.0\,\text{s}$, but the positions may differ. A meeting cannot be read from this graph, because the intersection is not a meeting. From velocity graphs a meeting can only be deduced from the areas and the starting positions.
 
 The claim that the cars are at the same place mixes up velocity and position. The claim of the same distance travelled does not hold, because the distance is an area and not a single value.
 
@@ -181,12 +181,12 @@ Then the car is at the place $4.0\,\text{m}$ and the cyclist at the place $20\,\
 ## fy4-12-L2-07
 **Given:** from the table: A: $v_\text{A} = 12.0\,\text{m/s}$ all the time; B: the velocity increases by $4.0\,\text{m/s}$ in two seconds, $v_\text{B} = 0$ at $0\,\text{s}$ and $20.0\,\text{m/s}$ at $10\,\text{s}$; start from the same place
 **Find:** the moment when the distance is at its greatest, and the distance $s_\text{max}$ in $\text{m}$
-**Principle:** A is ahead all the time, when B starts from the same place as the slower one. As long as $v_\text{A} > v_\text{B}$, the distance grows, and when B is faster, the distance decreases. So the distance is at its greatest when the velocities are equal. The distance is the area between the graphs up to that moment.
+**Principle:** A is ahead during the whole time of the table, because B starts from the same place but is slower at first. As long as $v_\text{A} > v_\text{B}$, the distance grows, and when B is faster, the distance decreases. So the distance is at its greatest when the velocities are equal. The distance is the area between the graphs up to that moment.
 **Reading the graph:** The graph of A is a horizontal line at $12.0\,\text{m/s}$. The graph of B is a straight line rising from the origin with the slope $a_\text{B} = \dfrac{4.0\,\text{m/s}}{2.0\,\text{s}} = 2.0\,\text{m/s}^2$. The lines intersect at the moment $t = 6.0\,\text{s}$, when in the table the velocity of both is $12.0\,\text{m/s}$.
 **Formula:** A moves uniformly, $x_\text{A} = v_\text{A}\,t$, and B starts from rest with uniform acceleration, $x_\text{B} = \tfrac12\,a_\text{B}\,t^2$. The distance is $s = x_\text{A} - x_\text{B} = v_\text{A}\,t - \tfrac12\,a_\text{B}\,t^2$. It is greatest when the velocities are equal: $v_\text{A} = a_\text{B}\,t$, that is, $t = \dfrac{v_\text{A}}{a_\text{B}}$. Then $\tfrac12\,a_\text{B}\,t^2 = \tfrac12\,v_\text{A}\,t$, so $s_\text{max} = \tfrac12\,t\,v_\text{A}$, which is the area of the triangle between the graphs
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $t = \dfrac{v_\text{A}}{a_\text{B}} = \dfrac{12.0\,\text{m/s}}{2.0\,\text{m/s}^2} = 6.0\,\text{s}$ and $s_\text{max} = \tfrac12 \cdot 6.0\,\text{s} \cdot 12.0\,\text{m/s} = 36\,\text{m}$
-**Answer:** The greatest distance is $36\,\text{m}$, and it is at the moment $6.0\,\text{s}$. Two significant figures like the velocities.
+**Answer:** The greatest distance is $36\,\text{m}$, and it is at the moment $6.0\,\text{s}$. Two significant figures like the time $6.0\,\text{s}$ and the acceleration $2.0\,\text{m/s}^2$.
 **Reasonableness:** From the difference of the positions: A is at the place $12.0\,\text{m/s} \cdot 6.0\,\text{s} = 72\,\text{m}$ and B at the place $$\begin{aligned} &\tfrac12 \cdot 2.0\,\text{m/s}^2 \cdot (6.0\,\text{s})^2 \\ &= 36\,\text{m} \end{aligned}$$, so the difference is $36\,\text{m}$. At the moments $4.0\,\text{s}$ and $8.0\,\text{s}$ the difference is $32\,\text{m}$ in both, so $36\,\text{m}$ is the greatest.
 
 ## fy4-12-L2-08
@@ -194,7 +194,7 @@ Then the car is at the place $4.0\,\text{m}$ and the cyclist at the place $20\,\
 **Principle:** The motion of the moped is uniform, so its $(t,v)$ graph is a horizontal straight line. The deceleration of the car is constant, so its velocity decreases by the same amount every second, $v = v_0 + a\,t$, and the graph is a falling straight line.
 
 The positive direction is the direction of travel, so the acceleration of the car is $a = -2.0\,\text{m/s}^2$. The intersection of the velocity graphs is the moment when the velocities are equal, not the moment of meeting.
-**Model answer:** The correct one is graph 3. The velocity of the car is
+**Model answer:** The correct one is graph 4. The velocity of the car is
 
 $v_\text{A} = v_{0\text{A}} + a\,t$
 
@@ -208,7 +208,7 @@ The velocities are equal when $v_\text{A} = 12\,\text{m/s}$:
 
 $t = \dfrac{20\,\text{m/s} - 12\,\text{m/s}}{2.0\,\text{m/s}^2}$, that is $t = 4.0\,\text{s}$
 
-Graph 3 passes through the points $(0;\ 20\,\text{m/s})$, $(4.0\,\text{s};\ 12\,\text{m/s})$ and $(10\,\text{s};\ 0)$. The meeting at the moment $8.0\,\text{s}$ does not show as the intersection of the velocity graphs. Check of the positions at the moment $t = 8.0\,\text{s}$:
+Graph 4 passes through the points $(0;\ 20\,\text{m/s})$, $(4.0\,\text{s};\ 12\,\text{m/s})$ and $(10\,\text{s};\ 0)$. The meeting at the moment $8.0\,\text{s}$ does not show as the intersection of the velocity graphs. Check of the positions at the moment $t = 8.0\,\text{s}$:
 
 $x_\text{A} = v_{0\text{A}}\,t + \tfrac{1}{2}\,a\,t^2$
 
@@ -216,30 +216,32 @@ $x_\text{A} = 160\,\text{m} - 64\,\text{m}$, that is $x_\text{A} = 96\,\text{m}$
 
 $x_\text{B} = 12\,\text{m/s} \cdot 8.0\,\text{s}$, that is $x_\text{B} = 96\,\text{m}$
 
-In graph 2 the intersection is at the moment $8.0\,\text{s}$, which confuses the same velocity with the meeting. In graph 1 the velocity decreases along a curve, although the velocity of a uniformly decelerating body is a straight line.
+In graph 3 the intersection is at the moment $8.0\,\text{s}$, which confuses the same velocity with the meeting. In graph 2 the velocity decreases along a curve, although the velocity of a uniformly decelerating body is a straight line.
 
-In graph 4 the car starts with the velocity of the moped, as if the same place meant the same velocity.
+In graph 1 the car starts with the velocity of the moped, as if the same place meant the same velocity.
 
 **Reading the graph:** From each graph we read the velocity of the car at the moments $0$, $4\,\text{s}$ and $10\,\text{s}$ and the height of the horizontal line of the moped.
 
-Only in graph 3 does the line of the car start at $20\,\text{m/s}$, intersect the line of the moped, $12\,\text{m/s}$, at $4\,\text{s}$ and end at zero at $10\,\text{s}$.
+Only in graph 4 does the line of the car start at $20\,\text{m/s}$, intersect the line of the moped, $12\,\text{m/s}$, at $4\,\text{s}$ and end at zero at $10\,\text{s}$.
 
 ## fy4-12-L3-04
 **Given:** both $v_0 = 20\,\text{m/s}$; length of the truck $L_\text{T} = 12\,\text{m}$, length of the car $L_\text{c} = 5.0\,\text{m}$, initial gap (front – rear) $10\,\text{m}$; acceleration of the car $a = 1.5\,\text{m/s}^2$; velocity of the oncoming car $v_\text{o} = 20\,\text{m/s}$; speed limit $80\,\text{km/h}$
 **Find:** the duration of the passing $t$ and the distance $s_\text{c}$; the smallest distance $d$ in $\text{m}$; the final velocity compared with the limit
-**Principle:** Three ideas. First: the motions of the car and the truck are described relative to each other. The truck moves uniformly at $20\,\text{m/s}$ and the car starts from the same velocity, so the difference arises only from the acceleration: the difference of the advance is $\tfrac12\,a\,t^2$.
+**Principle:** Three ideas. First: the motions of the car and the truck are described relative to each other. The truck moves uniformly at $20\,\text{m/s}$ and the car starts from the same velocity, so the difference arises only from the acceleration: the difference between the distances travelled is $\tfrac12\,a\,t^2$.
 
-Second: the passing is complete when the difference of the advance is equal to the gap between the front and the rear, the length of the truck and the length of the car together.
+Second: the passing is complete when the difference between the distances travelled is equal to the sum of the initial gap (front of the car to rear of the truck), the length of the truck and the length of the car.
 
 Third: the cars do not have time to meet if the distances travelled by the car and the oncoming car together are at most $d$.
-**Formula:** The truck moves uniformly, $x_\text{T} = v_0\,t$, and the car accelerates from the same velocity, $x_\text{c} = v_0\,t + \tfrac12\,a\,t^2$. The difference of the advance is $x_\text{c} - x_\text{T} = \tfrac12\,a\,t^2$. The passing is complete when the difference is $s_\text{rel} = 10\,\text{m} + L_\text{T} + L_\text{c}$, so $\tfrac12\,a\,t^2 = s_\text{rel}$ and $t = \sqrt{\dfrac{2\,s_\text{rel}}{a}}$. The distance of the car is $s_\text{c} = v_0\,t + \tfrac12\,a\,t^2$, the distance of the oncoming car is $s_\text{o} = v_\text{o}\,t$ and $d_\text{min} = s_\text{c} + s_\text{o}$. The final velocity is $v = v_0 + a\,t$.
+<svg data-fig="fy4-12/ohitus"></svg>
+
+**Formula:** The truck moves uniformly, $x_\text{T} = v_0\,t$, and the car accelerates from the same velocity, $x_\text{c} = v_0\,t + \tfrac12\,a\,t^2$. The difference between the distances travelled is $x_\text{c} - x_\text{T} = \tfrac12\,a\,t^2$. The passing is complete when the difference is $s_\text{rel} = 10\,\text{m} + L_\text{T} + L_\text{c}$, so $\tfrac12\,a\,t^2 = s_\text{rel}$ and $t = \sqrt{\dfrac{2\,s_\text{rel}}{a}}$. The distance of the car is $s_\text{c} = v_0\,t + \tfrac12\,a\,t^2$, the distance of the oncoming car is $s_\text{o} = v_\text{o}\,t$ and $d_\text{min} = s_\text{c} + s_\text{o}$. The final velocity is $v = v_0 + a\,t$.
 **Conversions:** $80\,\text{km/h} = 80 : 3.6\,\text{m/s} = 22.2\,\text{m/s}$. The other quantities are in SI units.
 **Substitution:** $s_\text{rel} = 10\,\text{m} + 12\,\text{m} + 5.0\,\text{m} = 27\,\text{m}$. So $t = \sqrt{\dfrac{2 \cdot 27\,\text{m}}{1.5\,\text{m/s}^2}} = \sqrt{36\,\text{s}^2} = 6.0\,\text{s}$.
 Distance of the car:
 $$\begin{aligned} &s_\text{c} = 20\,\text{m/s} \cdot 6.0\,\text{s} \\ &+ \tfrac12 \cdot 1.5\,\text{m/s}^2 \cdot (6.0\,\text{s})^2 \\ &= 120\,\text{m} + 27\,\text{m} \\ &= 147\,\text{m} \end{aligned}$$.
 Distance of the oncoming car: $s_\text{o} = 20\,\text{m/s} \cdot 6.0\,\text{s} = 120\,\text{m}$. So $d_\text{min} = 147\,\text{m} + 120\,\text{m} = 267\,\text{m}$.
 Final velocity: $v = 20\,\text{m/s} + 1.5\,\text{m/s}^2 \cdot 6.0\,\text{s} = 29\,\text{m/s}$.
-**Answer:** The smallest distance is $d = 267\,\text{m}$ (three significant figures, because the result is the sum of two three-digit values). The passing takes $6.0\,\text{s}$, and the car drives $147\,\text{m}$ during it. The distance $300\,\text{m}$ is sufficient by calculation, and a margin of $33\,\text{m}$ remains, but at the end of the passing it is only about $0.7\,\text{s}$ at the common approach velocity of the two cars $\left(33\,\text{m} : 49\,\text{m/s}\right)$. The final velocity $29\,\text{m/s} = 104\,\text{km/h}$ exceeds the limit $80\,\text{km/h}$, so the passing is not allowed even if the distance would be sufficient.
+**Answer:** The smallest distance is about $d = 270\,\text{m}$ (two significant figures like the given values, and a lower limit is rounded up). The passing takes $6.0\,\text{s}$, and the car drives $147\,\text{m}$ during it. The distance $300\,\text{m}$ is sufficient by calculation, and a margin of $33\,\text{m}$ remains, but at the end of the passing it is only about $0.7\,\text{s}$ at the combined closing speed of the two cars $\left(33\,\text{m} : 49\,\text{m/s}\right)$. The final velocity $29\,\text{m/s} = 104\,\text{km/h}$ exceeds the limit $80\,\text{km/h}$, so the passing is not allowed even if the distance would be sufficient.
 **Model answer on the justification:** The passing should not be done. The calculated margin is too small, because even a small error in the acceleration or in the velocity of the oncoming car uses it up.
 
 In addition, the car would have to exceed the speed limit $80\,\text{km/h}$ by about $24\,\text{km/h}$. The model assumes a constant acceleration and exact lengths, so it is rough.
@@ -254,16 +256,16 @@ Finally the velocity of the car is compared with the limit to see whether the mo
 **Reading the graph:** The points of the table are almost on a straight line: the position grows by about $6.0\,\text{m}$ every second, so the motion is uniform. From the end points $v = \dfrac{23.9\,\text{m} - 0}{4.0\,\text{s} - 0} = 5.975\,\text{m/s} \approx 6.0\,\text{m/s}$.
 **Formula:** The cyclist moves uniformly, $x_\text{C} = v\,t$, and the car starts from rest at the moment $t_0$ with uniform acceleration, $x_\text{car} = \tfrac12\,a\,(t - t_0)^2$. Let $\tau = t - t_0$, so that $x_\text{C} = v\,(\tau + t_0)$. At the passing $x_\text{C} = x_\text{car}$, that is, $\tfrac12\,a\,\tau^2 = v\,(\tau + t_0)$ and $\tfrac12\,a\,\tau^2 - v\,\tau - v\,t_0 = 0$. The positive root is $\tau = \dfrac{v + \sqrt{v^2 + 2\,a\,v\,t_0}}{a}$.
 **Conversions:** $40\,\text{km/h} = 40 : 3.6\,\text{m/s} = 11.1\,\text{m/s}$. The other quantities are in SI units.
-**Substitution:** The expression under the root is $$\begin{aligned} &v^2 + 2\,a\,v\,t_0 = 36\,\text{m}^2/\text{s}^2 \\ &+ 2 \cdot 2.0 \cdot 6.0 \cdot 1.5\,\text{m}^2/\text{s}^2 \\ &= 72\,\text{m}^2/\text{s}^2 \end{aligned}$$, and the square root is $8.49\,\text{m/s}$. So
-$\tau = \dfrac{6.0\,\text{m/s} + 8.49\,\text{m/s}}{2.0\,\text{m/s}^2} = 7.24\,\text{s}$,
-$t = \tau + t_0 = 7.24\,\text{s} + 1.5\,\text{s} = 8.74\,\text{s}$.
+**Substitution:** The expression under the root is $$\begin{aligned} &v^2 + 2\,a\,v\,t_0 = 36\,\text{m}^2/\text{s}^2 \\ &+ 2 \cdot 2.0 \cdot 6.0 \cdot 1.5\,\text{m}^2/\text{s}^2 \\ &= 72\,\text{m}^2/\text{s}^2 \end{aligned}$$, and the square root is $8.485\,\text{m/s}$. So
+$\tau = \dfrac{6.0\,\text{m/s} + 8.485\,\text{m/s}}{2.0\,\text{m/s}^2} = 7.243\,\text{s}$,
+$t = \tau + t_0 = 7.243\,\text{s} + 1.5\,\text{s} = 8.743\,\text{s}$.
 Place of passing:
-$x = v\,t = 6.0\,\text{m/s} \cdot 8.74\,\text{s} = 52.4\,\text{m}$.
-Velocity of the car at the passing: $v_\text{car} = a\,\tau = 2.0\,\text{m/s}^2 \cdot 7.24\,\text{s} = 14.5\,\text{m/s}$.
-**Answer:** The car passes the cyclist about $52\,\text{m}$ from the stop line, at the moment $8.7\,\text{s}$ counted from the moment the cyclist passed; two significant figures like the velocity and the acceleration. The velocity of the car is then $14.5\,\text{m/s} \approx 52\,\text{km/h}$, which exceeds the limit $40\,\text{km/h}$. So the model does not obey the limit.
+$x = v\,t = 6.0\,\text{m/s} \cdot 8.743\,\text{s} = 52.5\,\text{m}$.
+Velocity of the car at the passing: $v_\text{car} = a\,\tau = 2.0\,\text{m/s}^2 \cdot 7.243\,\text{s} = 14.5\,\text{m/s}$.
+**Answer:** The car passes the cyclist about $52\,\text{m}$ from the stop line, at the moment $t = 8.7\,\text{s}$; two significant figures like the velocity and the acceleration. The velocity of the car is then $14.5\,\text{m/s} \approx 52\,\text{km/h}$, which exceeds the limit $40\,\text{km/h}$. So the model does not obey the limit.
 **Model answer on the effect of the limit:** The model assumes that the car accelerates all the time with the same acceleration.
 
 The limit $11.1\,\text{m/s}$ is reached already $5.6\,\text{s}$ after the start, before the calculated moment of passing, so the acceleration would end and the car would drive at a constant velocity.
 
 Then the passing would happen later and farther than the calculated $52\,\text{m}$, but the car is still faster than the cyclist ($11.1\,\text{m/s} > 6.0\,\text{m/s}$), so it finally passes.
-**Reasonableness:** The car has moved $$\begin{aligned} &\tfrac12 \cdot 2.0\,\text{m/s}^2 \cdot (7.24\,\text{s})^2 \\ &= 52.4\,\text{m} \end{aligned}$$, the same as the position of the cyclist, so the positions agree. The velocity of the car $14.5\,\text{m/s}$ is greater than that of the cyclist $6.0\,\text{m/s}$, as it should be at a passing.
+**Reasonableness:** The car has moved $$\begin{aligned} &\tfrac12 \cdot 2.0\,\text{m/s}^2 \cdot (7.243\,\text{s})^2 \\ &= 52.5\,\text{m} \end{aligned}$$, the same as the position of the cyclist, so the positions agree. The velocity of the car $14.5\,\text{m/s}$ is greater than that of the cyclist $6.0\,\text{m/s}$, as it should be at a passing.

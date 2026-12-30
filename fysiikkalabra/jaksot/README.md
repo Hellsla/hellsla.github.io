@@ -7,6 +7,7 @@ jaksot/<id>/
   jakso.json        jakso suomeksi
   kohteet/          yksi tiedosto per kohde (ohje, työpaja, projekti)
   kuvat/            jakson SVG-kuvat (`kuva`-lohko); käännös voi tarjota oman `<kieli>/kuvat/`-tiedoston samalla nimellä
+  kalvot/<id>/      opettajan oppituntikalvot, vain EN+FI (työjono 120; `scripts/oppituntikalvot.py`); sivuja ei rakenneta näistä
   en/, fi-easy/     käännös: jakso.json ja kohteet/ samoilla nimillä; puuttuva tiedosto näytetään suomeksi
 assets/sims/<id>/<nimi>/   jakson simulaatiot (`simulaatio`-lohko): sim.js, valinnainen model.js ja sim.css; julkaistaan polkuun sims/<id>/<nimi>/
 ```
@@ -90,13 +91,18 @@ Kilparobotiikan etusivu on samalla opintojakson sivu (`local-courses.json`, kood
 `"course": "KILPAROBO"`, ensimmäinen sivu on `KILPAROBO.html`, ja sen otsikkolohko, kuvat ja opiskelijoiden kokemukset
 tulevat rekisteristä. Etusivun rivi tulee myös sieltä.
 
-## Jaksot, joilla on oma sivukoodi
+## Jaksot, joilla on oma datamuoto
 
-Ahjolla ja LUMA-tutorilla on sisältöä, jota lohkot eivät vielä kata (oppitunnit, ohjeet kuvineen, lomakepohjat,
-työpajakortit suodattimineen). Niiden sivut tekee `scripts/ahjo.py` ja `scripts/lumatutor.py`. Kilparobotiikan sivut
-tehdään lohkoista; `scripts/kilparobo.py`:ssä on enää jakson omat säännöt (vain VEXin ja RECF:n viralliset linkit,
-kahdeksan kausivaihetta, viisi polun vaihetta). Tiedostojen paikat ja kielten varajärjestyksen tietää vain
-`scripts/jaksot.py`.
+Ahjon ja LUMA-tutorin sisällöllä on oma rakenteensa (oppitunnit, aineistopankki, työpajat, lomakepohjat), joten niiden
+`jakso.json` ei ole `pages`-muodossa. Sivut ovat silti lohkoja: `scripts/ahjo.py` ja `scripts/lumatutor.py` koostavat
+jokaisen sivun lohkolistaksi datasta, ja `jaksot.draw()` piirtää sen. Kumpikaan moduuli ei kirjoita sivun HTML:ää.
+Yhteiset lohkot (`osio`, `skripti`) ja osat (osio, lista, valikko, ulkoinen linkki) ovat tiedostossa `scripts/jaksot.py`;
+Ahjon lohkot (`ahjo-…`) tiedostossa `scripts/lohkot_ahjo.py` ja LUMA-tutorin (`lt-…`) tiedostossa
+`scripts/lohkot_lumatutor.py`. Näitä lohkoja ei voi kirjoittaa `jakso.json`:n `pages`-kenttään.
+
+Kilparobotiikan sivut tehdään `jakso.json`:n lohkoista; `scripts/kilparobo.py`:ssä on enää jakson omat säännöt (vain
+VEXin ja RECF:n viralliset linkit, kahdeksan kausivaihetta, viisi polun vaihetta). Tiedostojen paikat ja kielten
+varajärjestyksen tietää vain `scripts/jaksot.py`.
 
 ## Tarkistus
 

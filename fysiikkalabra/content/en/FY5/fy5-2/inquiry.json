@@ -57,23 +57,23 @@
         {
           "text": "Each support still carries half of the weight, because the plank is uniform.",
           "figure": "fy5-2/opt-equal",
-          "feedback": "The values of the model refute this: when support 2 moves from $3.5\\,\\text{m}$ to $2.5\\,\\text{m}$, the support force $N_2$ grows from $98\\,\\text{N}$ to $147\\,\\text{N}$ and $N_1$ drops to $49\\,\\text{N}$. Each support carries half of the weight only when the supports are at equal distances from the centre of mass."
+          "feedback": "In the model, something different happens: when support 2 moves from $3.5\\,\\text{m}$ to $2.5\\,\\text{m}$, the support force $N_2$ grows from $98\\,\\text{N}$ to $147\\,\\text{N}$ and $N_1$ drops to $49\\,\\text{N}$. Each support carries half of the weight only when the supports are at equal distances from the centre of mass."
         },
         {
           "text": "The moved support carries more and the other less, and their sum stays the same.",
           "figure": "fy5-2/opt-moved",
           "correct": true,
-          "feedback": "The values of the model support this: when support 2 is at $2.5\\,\\text{m}$, $N_2 = 147\\,\\text{N}$ and $N_1 = 49\\,\\text{N}$. The sum is always the weight of the plank, $196\\,\\text{N}$. Support 2 is then $0.5\\,\\text{m}$ and support 1 $1.5\\,\\text{m}$ from the centre of mass, and the ratio of the support forces, $3 : 1$, is the inverse ratio of the distances."
+          "feedback": "This is exactly what happens in the model: when support 2 is at $2.5\\,\\text{m}$, $N_2 = 147\\,\\text{N}$ and $N_1 = 49\\,\\text{N}$. The sum is always the weight of the plank, $196\\,\\text{N}$. Support 2 is then $0.5\\,\\text{m}$ and support 1 $1.5\\,\\text{m}$ from the centre of mass, and the ratio of the support forces, $3 : 1$, is the inverse ratio of the distances."
         },
         {
           "text": "The support farther from the middle carries more, because its lever arm is longer.",
           "figure": "fy5-2/opt-far",
-          "feedback": "The values of the model show the opposite: the farther support 1 carries only $49\\,\\text{N}$, the nearer support 2 $147\\,\\text{N}$. A long lever arm means that a *smaller* force is enough to cancel the moment of the other support about the centre of mass: $N_1 r_1 = N_2 r_2$."
+          "feedback": "In the model, something different happens: the farther support 1 carries only $49\\,\\text{N}$, the nearer support 2 $147\\,\\text{N}$. A long lever arm means that a *smaller* force is enough to cancel the moment of the other support about the centre of mass: $N_1 r_1 = N_2 r_2$."
         },
         {
           "text": "Both support forces grow, because the supports are now closer to each other.",
           "figure": "fy5-2/opt-both",
-          "feedback": "The values of the model refute this: $N_1$ drops from $98\\,\\text{N}$ to $49\\,\\text{N}$. The plank is at rest, so the sum of the support forces is always the weight of the plank, $196\\,\\text{N}$; moving the supports only redistributes it."
+          "feedback": "In the model, something different happens: $N_1$ drops from $98\\,\\text{N}$ to $49\\,\\text{N}$. The plank is at rest, so the sum of the support forces is always the weight of the plank, $196\\,\\text{N}$; moving the supports only redistributes it."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "As soon as the box is past support 2, because its centre of mass is then outside the supports.",
-          "feedback": "The values of the model refute this: when the box is at $3.2\\,\\text{m}$, it is past support 2, but the plank stays in place and $N_1 = 47\\,\\text{N}$. The weight of the plank itself between the supports rotates the plank in the other direction and cancels the moment of the box about support 2."
+          "feedback": "In the model, something different happens: when the box is at $3.2\\,\\text{m}$, it is past support 2, but the plank stays in place and $N_1 = 47\\,\\text{N}$. The weight of the plank itself between the supports rotates the plank in the other direction and cancels the moment of the box about support 2."
         },
         {
           "text": "When the common centre of mass of the plank and the box moves past support 2.",
           "correct": true,
-          "feedback": "The values of the model support this: $N_1$ decreases as the box moves and is zero when the box is at $3.5\\,\\text{m}$. The common centre of mass is then at support 2, $x_\\text{cm} = 3.0\\,\\text{m}$. Beyond that the moments of the weights about support 2 rotate the plank in one direction, and the plank topples."
+          "feedback": "This is exactly what happens in the model: $N_1$ decreases as the box moves and is zero when the box is at $3.5\\,\\text{m}$. The common centre of mass is then at support 2, $x_\\text{cm} = 3.0\\,\\text{m}$. Beyond that the box's moment about support 2 is greater than the moment of the plank's own weight, and the plank topples."
         },
         {
           "text": "Only when the box is at the end of the plank, because only a centre of mass at the edge topples it.",
-          "feedback": "The values of the model refute this: the plank topples as soon as the box passes $3.5\\,\\text{m}$, although the end of the plank is only at $4.0\\,\\text{m}$. What decides is the position of the common centre of mass, not the distance of the load from the edge."
+          "feedback": "In the model, something different happens: the plank topples as soon as the box passes $3.5\\,\\text{m}$, although the end of the plank is only at $4.0\\,\\text{m}$. What decides is the position of the common centre of mass, not the distance of the load from the edge."
         },
         {
           "text": "When the weight of the box is greater than the weight of the plank, because a heavy load topples the plank.",
-          "feedback": "The values of the model refute this: the $40\\,\\text{kg}$ box is always heavier than the plank ($20\\,\\text{kg}$), but the plank still stays in place at $3.2\\,\\text{m}$, where $N_1 = 47\\,\\text{N}$. What matters is not which is heavier but where the weights act together."
+          "feedback": "In the model, something different happens: the $40\\,\\text{kg}$ box is always heavier than the plank ($20\\,\\text{kg}$), but the plank still stays in place at $3.2\\,\\text{m}$, where $N_1 = 47\\,\\text{N}$. What matters is not which is heavier but where the weights act together."
         }
       ]
     },
@@ -115,7 +115,7 @@
       "text": "Move the supports and the box. Follow the free-body diagram to see how the support forces change, and the situation picture to see where the common centre of mass of the plank and the box is.",
       "howto": "The sliders move supports 1 and 2 and the box; the positions are measured from the left end of the plank. Choose the mass of the box or *no box*. The dashed line of the situation picture passes through the common centre of mass of the plank and the box down to the metre scale on the floor; the ball at its lower end is green when the centre of mass is between the supports and red when it is not. Below is the free-body diagram of the plank on the same horizontal scale: $\\overline{G}$ is the weight of the plank, $\\overline{F}_\\text{b}$ the force of the box on the plank, and $\\overline{N}_1$, $\\overline{N}_2$ the support forces. For a given mass of the box the arrows have the same scale at all settings; a heavier box makes the scale smaller so that even the largest support force fits in the picture. *Reset* restores the initial settings. The simulation has no animation, so no speed control is needed.",
       "model": "The plank is uniform and rigid: length $4.0\\,\\text{m}$, mass $20\\,\\text{kg}$, centre of mass in the middle at $2.0\\,\\text{m}$. The supports are points that can only push the plank upwards. The box is at rest on the plank, so the force it exerts on the plank is equal to the weight of the box. When equilibrium is not possible, the plank is drawn toppled, and a negative support force in the table means that the support would have to pull the plank down, which a support cannot do. The values are calculated by the model, not measured.",
-      "calc": "The weight is $G = m_\\text{p} g$ and the force of the box $F_\\text{b} = m_\\text{b} g$, $g = 9.81\\,\\text{m/s}^2$. The moment condition about support 1, with anticlockwise positive:\n\n$$\\begin{aligned} &N_2 (x_2 - x_1) \\\\ &\\quad - G (2.0\\,\\text{m} - x_1) \\\\ &\\quad - F_\\text{b} (x_\\text{b} - x_1) = 0 \\end{aligned}$$\n\nfrom which $N_2$ is solved. Then from the sum of the forces $N_1 = G + F_\\text{b} - N_2$. The readout shows the moments about support 1, and their sum is zero. The common centre of mass is $x_\\text{cm} = \\dfrac{m_\\text{p} \\cdot 2.0\\,\\text{m} + m_\\text{b} x_\\text{b}}{m_\\text{p} + m_\\text{b}}$."
+      "calc": "The weight is $G = m_\\text{p} g$ and the force of the box $F_\\text{b} = m_\\text{b} g$, $g = 9.81\\,\\text{m/s}^2$. The moment condition about support 1, with anticlockwise positive:\n\n$$\\begin{aligned} &N_2 (x_2 - x_1) \\\\ &\\quad - G (2.0\\,\\text{m} - x_1) \\\\ &\\quad - F_\\text{b} (x_\\text{b} - x_1) = 0 \\end{aligned}$$\n\nfrom which $N_2$ is solved. Then from the sum of the forces $N_1 = G + F_\\text{b} - N_2$. The readout shows the moments about support 1, and their sum is zero. The sum of the values rounded to whole numbers can differ from zero by $1\\,\\text{Nm}$. The common centre of mass is $x_\\text{cm} = \\dfrac{m_\\text{p} \\cdot 2.0\\,\\text{m} + m_\\text{b} x_\\text{b}}{m_\\text{p} + m_\\text{b}}$."
     },
     {
       "id": "koe-1",

@@ -34,5 +34,9 @@
       "term": "valokuitu",
       "explain": "Ohut lasikuitu, jossa ytimen taitekerroin on vähän suurempi kuin kuoren. Valo etenee ytimessä kokonaisheijastuen ja kuljettaa tietoa valopulsseina."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-snellin-laki": "Snellin laki: $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$. Kulmat mitataan normaalista.",
+    "card:fy7-taitekerroin": "Valon nopeus aineessa on $v = \\tfrac cn$."
+  }
 }

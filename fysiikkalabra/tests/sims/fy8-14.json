@@ -138,5 +138,19 @@
   "expected": -1,
   "tol": 0,
   "note": "N = 0: no image yet"
+ },
+ {
+  "setup": "window.simAdapter.set({kohde:'1',ilmaisu:'1',N:2000});",
+  "expr": "window.simState.osuus",
+  "expected": 27.7,
+  "tol": 0.001,
+  "note": "N = 2000: 27,7 % of the segments pass through the tumour (the feedback text says 28 %)"
+ },
+ {
+  "setup": "window.simAdapter.set({N:200});",
+  "expr": "(()=>{const c=document.querySelector('#sim-root canvas'), k=c.width/600, g=c.getContext('2d'); const dark=(x,y)=>{const d=g.getImageData(Math.round(x*k),Math.round(y*k),1,1).data; return d[0]+d[1]+d[2]<300}; const IX=406,IY=44,IC=4.4,y=IY+41*IC+4; return [0,15].every(v=>[-1,0,1].some(o=>dark(IX+(v+20.5)*IC+o,y)))?1:0})()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the image's x axis has tick marks at 0 and 15, not only at -15"
  }
 ]

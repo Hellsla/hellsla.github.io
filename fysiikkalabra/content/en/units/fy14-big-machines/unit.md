@@ -2,7 +2,7 @@
 
 > **Why** did fusion machines grow so large in the 1970s and 1980s?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a vast, brightly lit experimental hall with a travelling crane under the roof. In the middle stands a huge ring-shaped machine as tall as a three-storey house: a grey vacuum vessel inside large D-shaped blue coils, surrounded by pipes. To its right, a big box on legs points a tube into the ring. Five small people in different coloured shirts stand on the floor in front of it and look tiny next to the machine." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a vast, brightly lit experimental hall with a travelling crane under the roof. In the middle stands a huge ring-shaped machine as tall as a three-storey house: a grey ring-shaped vacuum vessel with large blue coils around its tube, a central column in the hole of the ring and two pipes on the left. To its right, a big box on legs points a tube into the ring. Five small people in different coloured shirts stand on the floor in front of it and look tiny next to the machine." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-big-machines-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -49,7 +49,6 @@ A superconductor has no electrical resistance, so the current flows without heat
 In October 1973 Arab oil-producing countries stopped selling oil to the United States and several other countries that had supported Israel in the Yom Kippur War. The **oil crisis** lasted until March 1974, and oil prices rose sharply. Suddenly, energy security was a political priority. Governments in the West spent much more on new energy sources, including fusion.
 
 <svg data-fig="budget" viewBox="0 0 600 420" role="img" aria-label="Bar chart of the yearly US government budget for fusion research, in millions of dollars of the time: 40 in 1973, 332 in 1978 and 469 in 1984. The 1978 bar is about eight times as tall as the 1973 bar." style="max-width:100%;font-size:28px">
-  <rect x="0" y="0" width="600" height="420" fill="#ffffff"/>
   <line x1="110" y1="350" x2="580" y2="350" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <foreignObject x="28" y="334.5" width="70" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:26px">$0$</div></foreignObject>
   <line x1="110" y1="301" x2="580" y2="301" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

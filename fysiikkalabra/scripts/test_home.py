@@ -24,8 +24,8 @@ For every language, from the pages that are actually in site/ (so nothing here h
     school-specific and says what is still planned,
     and links only chapters published in that language; a language without the course has the note
     #unavailable-<CODE> on its front page
-  - Käsitetakomo (teacher 2026-11-03, scripts/concept_cards.py): the card data is valid; the front page has no card
-    link (compact front page); a module page with cards has "Kertauspakkasi"; exactly the chapters with cards have "Kertaa luvun
+  - Käsitetakomo (teacher 2026-11-03, scripts/concept_cards.py): the card data is valid; the front page's only card
+    link is its shortcut (compact front page; B 409); a module page with cards has "Kertauspakkasi"; exactly the chapters with cards have "Kertaa luvun
     käsitteet" after the exit ticket (a definition list without JavaScript) and its "Käsitteet" stage; card terms are
     marked only in Teoriatiivistelmä; in a browser the card turns by keyboard, the marks go to localStorage
     ruukkilabra:kortit (three "Osasin" in a row leave the deck), the popover closes with Esc, the deck shows on the
@@ -142,10 +142,10 @@ for lang in i18n.languages():
     expect(f"{lang}: the heading and one line under it, then the tiles",
            bool(intro) and intro.group(1) == T("site.home_h1") and intro.group(2) == T("site.home_sub") and home.find('class="catalogue"') > intro.end())
     hdr = re.search(r'<header class="top">.*?</header>', home, re.S).group(0); ftr = re.search(r'<footer class="bottom">.*?</footer>', home, re.S).group(0)
-    expect(f"{lang}: the header links Näin opiskelet and Lukuvinkit in that order, no Moduulit on the front page (teacher 2026-11-04)",
-           'nav-modules' not in hdr and re.findall(r'<nav [^>]*><a class="nav-study" href="nain-opiskelet.html">([^<]*)</a><a class="nav-reading" href="lukuvinkit.html">', hdr) == [_h.escape(T("site.study"))], hdr[-400:])
-    expect(f"{lang}: the footer is Ruukkilabra and Tietosuoja only, no Lukuvinkit or Sivustosta (teacher 2026-11-04)",
-           'href="tietoa.html"' not in ftr and 'href="lukuvinkit.html"' not in ftr and 'href="tietosuoja.html"' in ftr and "LOPS" not in ftr, ftr)
+    expect(f"{lang}: the header links Näin opiskelet and then Materiaalit, no Moduulit on the front page (teacher 2026-11-04; menu plan 2026-12-23)",
+           'nav-modules' not in hdr and re.findall(r'<nav [^>]*><a class="nav-study" href="nain-opiskelet.html">([^<]*)</a><details class="nav-more"><summary>([^<]*)</summary>', hdr) == [(_h.escape(T("site.study")), _h.escape(T("site.materials")))], hdr[-400:])
+    expect(f"{lang}: the footer is Ruukkilabra, Sivustosta and Tietosuoja (Opettajalle before Sivustosta where the grading file is, and no Työkalut link: one link to that page, teacher 2026-12-23), no Lukuvinkit (teacher 2026-11-04; Sivustosta moved here by the menu plan 2026-12-23)",
+           re.search(r'<a href="tietoa\.html">' + re.escape(_h.escape(T("site.about"))) + r'</a><a href="tietosuoja\.html">', ftr) and ftr.count('href="tyokalut.html"') <= 1 and 'href="lukuvinkit.html"' not in ftr and "LOPS" not in ftr, ftr)
     expect(f"{lang}: the footer ends with © 2026 Lauri Hellsten and the rights notice (teacher 2026-11-04, 2026-11-10)",
            ftr.endswith(f'<span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">{_h.escape(T("site.rights"))}</span></footer>'), ftr)
     priv = (out / "tietosuoja.html").read_text() if (out / "tietosuoja.html").is_file() else ""
@@ -162,8 +162,9 @@ for lang in i18n.languages():
            and f'src="{"" if out == SITE else "../"}brand/kiviruukin-lukio-oikea-valkoinen.svg"' in about)
     leaks = sorted(str(f.relative_to(out)) for f in out.glob("*.html") if ('href="' + "../" * len(out.relative_to(ROOT.parent).parts) + 'index.html"') in f.read_text())
     expect(f"{lang}: no page links out of the site to the teacher's portfolio (teacher 2026-11-04)", not leaks, leaks[:5])
-    expect(f"{lang}: the front page header links Vihkot and Sivustosta after Lukuvinkit (teacher 2026-11-07)",
-           f'<a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a><a class="nav-about" href="tietoa.html">{_h.escape(T("site.about"))}</a>' in hdr, hdr[-400:])
+    expect(f"{lang}: the header's Materiaalit holds Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat and Käsitetakomo; no Haku row, Opettajalle or Sivustosta in the header (menu plan 2026-12-23)",
+           f'<ul class="nav-list"><li><a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a></li><li><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a></li><li><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a></li><li><a href="kaavat.html">{_h.escape(T("haku.formulas"))}</a></li><li><a href="kasitteet.html">{_h.escape(T("haku.cards"))}</a></li></ul>' in hdr
+           and 'tietoa.html' not in hdr and 'tyokalut.html' not in hdr and hdr.count('haku.html') == 1 and 'class="nav-search"' in hdr, hdr[-400:])
     src = next((f for f in (ROOT / "content" / lang / "tietoa.md", ROOT / "content" / "fi" / "tietoa.md") if f.is_file()), None)
     heads = re.findall(r"^#+ (.+)$", src.read_text(), re.M) if src else []
     expect(f"{lang}: Sivustosta shows the teacher's text (content/{lang}/tietoa.md) with all its headings and bold parts",
@@ -198,13 +199,21 @@ for lang in i18n.languages():
         school = next(iter(local.values()))["school"]
         expect(f"{lang}: the school's courses under its logo (alt = its name), after the modules' tiles",
                bool(sec) and re.search(r'<h3 class="mod-school"><img src="(?:\.\./)?brand/kiviruukin-lukio-rivi-musta\.svg" alt="' + re.escape(_h.escape(school)) + r'"[^>]*></h3><ul class="tiles local-tiles">', home) is not None and grid.end() < sec.start(), sec and sec.start())
-        lrows = [r for _, r in ltiles][:len(local)]
-        lcodes = [h[:-5] for h, _ in ltiles][:len(local)]
-        expect(f"{lang}: one tile per local course, in registry order, then the units of jaksot/ and Ahjo's courses (B 287: every course shows)",
-               [h for h, _ in ltiles] == [f"{c}.html" for c in local] + jrows + acourses, [h for h, _ in ltiles])
+        tiled = [c for c in local if local_courses.tiled(local[c])]
+        lrows = dict(zip(tiled, [r for _, r in ltiles]))
+        lcodes = [h[:-5] for h, _ in ltiles][:len(tiled)]
+        expect(f"{lang}: one tile per local course that has a visible chapter or no chapters, in registry order, then the units of jaksot/ and Ahjo's courses",
+               [h for h, _ in ltiles] == [f"{c}.html" for c in tiled] + jrows + acourses, [h for h, _ in ltiles])
+        # only a course whose chapters are all hidden has no tile (CSI until its first visible chapter); every other course keeps its own
+        hid = {"title": "t", "hidden": True}
+        expect(f"{lang}: a course gets its tile as soon as one chapter is not hidden",
+               not local_courses.tiled({"chapters": [hid]}) and local_courses.tiled({"chapters": [hid, {"title": "u"}]}) and local_courses.tiled({}) and local_courses.tiled({"chapters": []}))
+        expect(f"{lang}: no course but CSI is left off the front page", set(local) - set(tiled) <= {"CSI"}, sorted(set(local) - set(tiled)))
         expect(f"{lang}: every tile's page exists", all((out / h).is_file() for h, _ in ltiles), [h for h, _ in ltiles if not (out / h).is_file()])
-        for code, r in zip(local, lrows):
-            expect(f"{lang} {code}: the row has its front_line or subtitle as the question", f'<span class="mod-q">{_h.escape(local[code].get("front_line") or local[code]["subtitle"])}</span>' in r, r[:300])
+        for code in local:
+            if code in lrows:
+                r = lrows[code]
+                expect(f"{lang} {code}: the row has its front_line or subtitle as the question", f'<span class="mod-q">{_h.escape(local[code].get("front_line") or local[code]["subtitle"])}</span>' in r, r[:300])
             pg = (out / f"{code}.html").read_text() if (out / f"{code}.html").is_file() else ""
             expect(f"{lang} {code}: the page exists, says it is school-specific and what is planned",
                    bool(pg) and ('class="notice local-kind"' in pg) == local[code].get("kind_note", True) and (('class="notice local-status"' not in pg) if local[code]["status"] == "ready" else ('class="notice local-status"' in pg and T("site.local_status_" + local[code]["status"]) in pg)))
@@ -227,14 +236,17 @@ for lang in i18n.languages():
                        and sum(int(n) for _, n, _ in trows) == len(ihrefs), [(t, n) for t, n, _ in trows])
                 expect(f"{lang} {code}: every investigation is a card with its opening illustration and its question (teacher 2026-11-04)",
                        len(cards) == len(ihrefs) and all('class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in cards))
-            if local[code].get("chapters") and not local[code].get("coach"):  # units as cards under the course's chapters (teacher 2026-11-04, scripts/cardgrid.py)
+            seen = [(i, ch) for i, ch in enumerate(local[code].get("chapters", []), 1) if not ch.get("hidden")]   # a hidden chapter is not on the page
+            if local[code].get("chapters") and not seen:
+                expect(f"{lang} {code}: a course whose chapters are all hidden shows no chapter row or unit card", 'class="ch-theme"' not in pg and '<li class="live ch-card">' not in pg)
+            if seen and not local[code].get("coach"):  # units as cards under the course's chapters (teacher 2026-11-04, scripts/cardgrid.py)
                 uc = re.search(r'<ol class="lessons ch-cards" id="unit-cards">(.*?)</ol>', pg, re.S)
                 live = re.findall(r'<li class="live ch-card">(.*?)</li>', uc.group(1), re.S) if uc else []
-                expect(f"{lang} {code}: one section per chapter, its heading without the question (teacher 2026-11-08)", uc and uc.group(1).count('class="ch-theme"') == len(local[code]["chapters"]) and 'class="ch-theme-q"' not in uc.group(1))
+                expect(f"{lang} {code}: one section per chapter, its heading without the question (teacher 2026-11-08)", uc and uc.group(1).count('class="ch-theme"') == len(seen) and 'class="ch-theme-q"' not in uc.group(1))
                 crows = re.findall(r'<li class="ch-theme-row"><h3 class="ch-theme"[^>]*>(\d+) · [^<]+</h3><span class="ch-range">(\d+)[^<]*</span>(?:<div class="ch-intro".*?</div>)?</li>(.*?)(?=<li class="ch-theme-row"|$)', uc.group(1) if uc else "", re.S)
                 expect(f"{lang} {code}: each chapter is a row of its own before its units, in order, with their count (teacher 2026-11-10)",
-                       [int(k) for k, _, _ in crows] == list(range(1, len(local[code]["chapters"]) + 1))
-                       and [int(n) for _, n, _ in crows] == [len(ch["units"]) for ch in local[code]["chapters"]]
+                       [int(k) for k, _, _ in crows] == [i for i, _ in seen]
+                       and [int(n) for _, n, _ in crows] == [len(ch["units"]) for _, ch in seen]
                        and all(len(re.findall(r'<li class="(?:live|soon) ch-card">', body)) == int(n) for _, n, body in crows), [(k, n) for k, n, _ in crows])
                 expect(f"{lang} {code}: every published unit is a card with one link, its opening illustration and its question ({len(live)})",
                        all(len(re.findall(r"<a ", c)) == 1 and 'class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in live)
@@ -250,6 +262,8 @@ for lang in i18n.languages():
                        all(len(re.findall(r"<a ", c)) == 1 for c in live) and all((out / h).resolve().is_file() for c in live for h in link_hrefs(c)))
                 expect(f"{lang} {code}: the yo exam ring has the whole percentages that add up to 100, a label and an arc per module",
                        sum(int(x) for x in re.findall(r"<b>FY\d</b> (\d+)&nbsp;%", pg)) == 100 and len(re.findall(r"<path d=", pg.split('class="fy9-donut"')[1].split("</svg>")[0])) == 8 and 'role="img" aria-label="' in pg)
+                _L = json.loads((ROOT / "lang" / f"{lang}.json").read_text())["coach"]["donut_note"] if code == "FY9" else None
+                expect(f"{lang} {code}: the ring has the note that the classification is preliminary and not YTL's (76.5-F), once, after the source line", _L is None or (pg.count(_L) == 1 and pg.index(_L) > pg.index("fy9-src")))
             ghrefs = re.findall(r'href="(tvt-[\w-]+\.html)"', pg)
             expect(f"{lang} {code}: listed TVT-ohjeet are published pages ({len(ghrefs)})", all((out / h).is_file() for h in ghrefs), ghrefs)
     else: expect(f"{lang}: no local-course section without a course in this language", not sec)
@@ -345,11 +359,11 @@ for lang in i18n.languages():
     expect(f"{lang} kaavat.html: every formula row has a name and a formula", kp.count('class="kaava-rivi"') == kp.count("<dt>") and "$$" in kp)
     for pg_ in ("kasitteet.html", "nain-opiskelet.html"):
         if (out / pg_).is_file(): expect(f"{lang} {pg_}: links the formula index", 'href="kaavat.html"' in (out / pg_).read_text())
-    expect(f"{lang}: no header or menu link to kaavat.html", 'href="kaavat.html"' not in re.search(r'<header class="top">.*?</header>', kp, re.S).group(0))
+    expect(f"{lang}: the header links kaavat.html in Materiaalit, in the links' list and in the menu (teacher 2026-12-23; not in the menu before, K9)", re.search(r'<header class="top">.*?</header>', kp, re.S).group(0).count('href="kaavat.html"') == 2)
     # Simulaatiogalleria (work queue 17f PR 2): every tile opens a built chapter page at its Tutki stage, where the simulation is
     sp = (out / "simulaatiot.html").read_text() if (out / "simulaatiot.html").is_file() else ""
     expect(f"{lang}: simulaatiot.html exists", bool(sp))
-    tl = re.findall(r'<li class="live ch-card"[^>]*>.*?href="([^"]+)"', sp, re.S)
+    tl = re.findall(r'<li class="live ch-card[^"]*"[^>]*>.*?href="([^"]+)"', sp, re.S)   # the gallery's tiles carry the filter class "bank-item" (111.5)
     bad = [h for h in tl if not (out / h.split("#")[0]).is_file() or not h.endswith("#tutki") or 'id="sim-root"' not in (out / h.split("#")[0]).read_text()]
     expect(f"{lang} simulaatiot.html: every tile opens a built chapter with a simulation at its Tutki stage", tl and not bad, bad[:5])
     for pg_ in ("kasitteet.html", "nain-opiskelet.html"):
@@ -363,7 +377,7 @@ for lang in i18n.languages():
     out = SITE if lang == i18n.SOURCE else SITE / lang
     has = bool(concept_cards.modules(concept_cards.data_lang(lang)))
     home = (out / "index.html").read_text()
-    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page has no card link (teacher 2026-11-03, compact front page)", 'kasitteet.html' not in home and (out / "kasitteet.html").is_file() == has)
+    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page's only card links are the menu's (teacher 2026-11-03, compact front page; in Materiaalit since 2026-12-23)", 'kasitteet.html' not in re.sub(r'<header class="top">.*?</header>', '', home, flags=re.S) and (out / "kasitteet.html").is_file() == has)
     for code in curriculum:
         f = out / f"{code}.html"
         if not f.is_file(): continue

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a8a78cd65866b1c8
+CONTENT-HASH: 07afcb9cd3d16151
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (Kaava steps as aligned multi-row blocks). Captures in content/fi/FY3/fy3-5/review/shots; exercise captures at 1280 px only.
-- fy3-5-open-exercises-L2-1280-3 (two-row Kaava ΔU = Q + W / Q = ΔU − W aligned, Muunnokset, Sijoitus, boxed Vastaus).
-- No clipping; surrounding layout intact.
+- Delta: cards 6-12, 6-17, 6-19, 6-20, 6-22, 6-23 at 390 px, solutions open; 6-22 also at 1280 px.
+- New wording, "Taulukon lukeminen" and rounded answers render; nothing clipped.
+- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

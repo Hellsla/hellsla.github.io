@@ -1,0 +1,370 @@
+{
+ "v": 1,
+ "id": "fy9-r-noste",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-voimat"
+ ],
+ "taito": "noste",
+ "siemen": 20261805,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "no-f",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-noste.webp",
+   "muuttujat": {
+    "rho": {
+     "yksikko": "kg/m^3",
+     "sn": 3
+    },
+    "vk": {
+     "yksikko": "dm^3",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vesi",
+     "alue": {
+      "rho": [
+       "998",
+       "998"
+      ],
+      "vk": [
+       "0.500",
+       "20.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "etanoli",
+     "alue": {
+      "rho": [
+       "789",
+       "789"
+      ],
+      "vk": [
+       "0.500",
+       "20.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "rho * vk * g",
+    "yksikko": "N",
+    "sn": [
+     "rho",
+     "vk"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "no-f-ei-muunnosta",
+     "kaava": "rho * vk * g"
+    },
+    {
+     "id": "no-f-ei-g",
+     "kaava": "rho * vk / 1000"
+    }
+   ]
+  },
+  {
+   "id": "no-v",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-noste.webp",
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "rho": {
+     "yksikko": "kg/m^3",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vesi",
+     "alue": {
+      "F": [
+       "5.00",
+       "150"
+      ],
+      "rho": [
+       "998",
+       "998"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "etanoli",
+     "alue": {
+      "F": [
+       "5.00",
+       "150"
+      ],
+      "rho": [
+       "789",
+       "789"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F / (rho * g)",
+    "yksikko": "dm^3",
+    "sn": [
+     "F",
+     "rho"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "no-v-ei-muunnosta",
+     "kaava": "F / (rho * g)"
+    },
+    {
+     "id": "no-v-ei-g",
+     "kaava": "F / rho * 1000"
+    }
+   ]
+  },
+  {
+   "id": "no-vaaka",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-noste.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "rho": {
+     "yksikko": "kg/m^3",
+     "sn": 3
+    },
+    "vk": {
+     "yksikko": "dm^3",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vesi",
+     "alue": {
+      "m": [
+       "1.00",
+       "10.0"
+      ],
+      "rho": [
+       "998",
+       "998"
+      ],
+      "vk": [
+       "0.100",
+       "1.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "etanoli",
+     "alue": {
+      "m": [
+       "1.00",
+       "10.0"
+      ],
+      "rho": [
+       "789",
+       "789"
+      ],
+      "vk": [
+       "0.100",
+       "1.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(m - rho * vk) * g",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "rho",
+     "vk"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "m >= vk * 3"
+   ],
+   "virheet": [
+    {
+     "id": "no-vaaka-ei-nostetta",
+     "kaava": "m * g"
+    },
+    {
+     "id": "no-vaaka-vain-noste",
+     "kaava": "rho * vk * g / 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "no-f",
+   "syote": {
+    "rho": "998",
+    "vk": "2.00",
+    "g": "9.81"
+   },
+   "vastaus": "19.6"
+  },
+  {
+   "variantti": "no-f",
+   "syote": {
+    "rho": "998",
+    "vk": "0.500",
+    "g": "9.81"
+   },
+   "vastaus": "4.90"
+  },
+  {
+   "variantti": "no-f",
+   "syote": {
+    "rho": "789",
+    "vk": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "155"
+  },
+  {
+   "variantti": "no-f",
+   "syote": {
+    "rho": "789",
+    "vk": "5.00",
+    "g": "9.81"
+   },
+   "vastaus": "38.7"
+  },
+  {
+   "variantti": "no-v",
+   "syote": {
+    "F": "19.6",
+    "rho": "998",
+    "g": "9.81"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "no-v",
+   "syote": {
+    "F": "5.00",
+    "rho": "998",
+    "g": "9.81"
+   },
+   "vastaus": "0.511"
+  },
+  {
+   "variantti": "no-v",
+   "syote": {
+    "F": "150",
+    "rho": "789",
+    "g": "9.81"
+   },
+   "vastaus": "19.4"
+  },
+  {
+   "variantti": "no-v",
+   "syote": {
+    "F": "50.0",
+    "rho": "789",
+    "g": "9.81"
+   },
+   "vastaus": "6.46"
+  },
+  {
+   "variantti": "no-vaaka",
+   "syote": {
+    "m": "2.00",
+    "rho": "998",
+    "vk": "0.250",
+    "g": "9.81"
+   },
+   "vastaus": "17.2"
+  },
+  {
+   "variantti": "no-vaaka",
+   "syote": {
+    "m": "1.00",
+    "rho": "998",
+    "vk": "0.100",
+    "g": "9.81"
+   },
+   "vastaus": "8.83"
+  },
+  {
+   "variantti": "no-vaaka",
+   "syote": {
+    "m": "10.0",
+    "rho": "789",
+    "vk": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "90.4"
+  },
+  {
+   "variantti": "no-vaaka",
+   "syote": {
+    "m": "5.00",
+    "rho": "789",
+    "vk": "0.600",
+    "g": "9.81"
+   },
+   "vastaus": "44.4"
+  }
+ ]
+}

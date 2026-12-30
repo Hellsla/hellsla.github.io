@@ -1,0 +1,500 @@
+{
+ "v": 1,
+ "id": "fy9-r-tilanyhtalo",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kaasut"
+ ],
+ "taito": "tilanyhtalo",
+ "siemen": 20261603,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ty-p",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "n": {
+     "yksikko": "mol",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "V": {
+     "yksikko": "L",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "J/mol/K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "astia",
+     "alue": {
+      "n": [
+       "0.500",
+       "1.50"
+      ],
+      "T": [
+       "280",
+       "320"
+      ],
+      "V": [
+       "5.00",
+       "10.0"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    },
+    {
+     "id": "rengas",
+     "alue": {
+      "n": [
+       "3.00",
+       "4.00"
+      ],
+      "T": [
+       "270",
+       "310"
+      ],
+      "V": [
+       "28.0",
+       "32.0"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    },
+    {
+     "id": "pullo",
+     "alue": {
+      "n": [
+       "2.00",
+       "8.00"
+      ],
+      "T": [
+       "280",
+       "310"
+      ],
+      "V": [
+       "20.0",
+       "30.0"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "n * R * T / V",
+    "yksikko": "kPa",
+    "sn": [
+     "n",
+     "T",
+     "V"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "ty-p-ei-litroja",
+     "kaava": "n * R * T / V / 1000"
+    },
+    {
+     "id": "ty-p-pascaleina",
+     "kaava": "n * R * T / V * 1000"
+    },
+    {
+     "id": "ty-p-ilman-r",
+     "kaava": "n * T / V"
+    }
+   ]
+  },
+  {
+   "id": "ty-v",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "n": {
+     "yksikko": "mol",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "J/mol/K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilmapallo",
+     "alue": {
+      "n": [
+       "0.0500",
+       "0.200"
+      ],
+      "T": [
+       "285",
+       "305"
+      ],
+      "p": [
+       "100",
+       "120"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    },
+    {
+     "id": "pullo",
+     "alue": {
+      "n": [
+       "2.00",
+       "8.00"
+      ],
+      "T": [
+       "280",
+       "310"
+      ],
+      "p": [
+       "300",
+       "800"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    },
+    {
+     "id": "pumppu",
+     "alue": {
+      "n": [
+       "0.0100",
+       "0.0300"
+      ],
+      "T": [
+       "280",
+       "310"
+      ],
+      "p": [
+       "101",
+       "120"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "n * R * T / p",
+    "yksikko": "L",
+    "sn": [
+     "n",
+     "T",
+     "p"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 0.0500"
+   ],
+   "virheet": [
+    {
+     "id": "ty-v-ei-paineen-muunnosta",
+     "kaava": "n * R * T / p * 1000"
+    },
+    {
+     "id": "ty-v-ei-litroja",
+     "kaava": "n * R * T / p / 1000"
+    },
+    {
+     "id": "ty-v-ilman-r",
+     "kaava": "n * T / p"
+    }
+   ]
+  },
+  {
+   "id": "ty-n",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "V": {
+     "yksikko": "L",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "J/mol/K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilmapallo",
+     "alue": {
+      "p": [
+       "100",
+       "130"
+      ],
+      "V": [
+       "2.00",
+       "5.00"
+      ],
+      "T": [
+       "280",
+       "310"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    },
+    {
+     "id": "rengas",
+     "alue": {
+      "p": [
+       "250",
+       "330"
+      ],
+      "V": [
+       "28.0",
+       "32.0"
+      ],
+      "T": [
+       "270",
+       "310"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    },
+    {
+     "id": "pullo",
+     "alue": {
+      "p": [
+       "500",
+       "900"
+      ],
+      "V": [
+       "10.0",
+       "30.0"
+      ],
+      "T": [
+       "280",
+       "310"
+      ],
+      "R": [
+       "8.31",
+       "8.31"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p * V / (R * T)",
+    "yksikko": "mol",
+    "sn": [
+     "p",
+     "V",
+     "T"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 0.0500"
+   ],
+   "virheet": [
+    {
+     "id": "ty-n-ei-paineen-muunnosta",
+     "kaava": "p * V / (R * T) / 1000"
+    },
+    {
+     "id": "ty-n-ei-litroja",
+     "kaava": "p * V / (R * T) * 1000"
+    },
+    {
+     "id": "ty-n-ilman-r",
+     "kaava": "p * V / T"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ty-p",
+   "syote": {
+    "n": "1.00",
+    "T": "300",
+    "V": "10.0",
+    "R": "8.31"
+   },
+   "vastaus": "249"
+  },
+  {
+   "variantti": "ty-p",
+   "syote": {
+    "n": "0.500",
+    "T": "280",
+    "V": "10.0",
+    "R": "8.31"
+   },
+   "vastaus": "116"
+  },
+  {
+   "variantti": "ty-p",
+   "syote": {
+    "n": "1.50",
+    "T": "320",
+    "V": "5.00",
+    "R": "8.31"
+   },
+   "vastaus": "798"
+  },
+  {
+   "variantti": "ty-p",
+   "syote": {
+    "n": "3.00",
+    "T": "290",
+    "V": "30.0",
+    "R": "8.31"
+   },
+   "vastaus": "241"
+  },
+  {
+   "variantti": "ty-v",
+   "syote": {
+    "n": "0.100",
+    "T": "300",
+    "p": "101",
+    "R": "8.31"
+   },
+   "vastaus": "2.47"
+  },
+  {
+   "variantti": "ty-v",
+   "syote": {
+    "n": "0.0500",
+    "T": "285",
+    "p": "120",
+    "R": "8.31"
+   },
+   "vastaus": "0.987"
+  },
+  {
+   "variantti": "ty-v",
+   "syote": {
+    "n": "8.00",
+    "T": "310",
+    "p": "300",
+    "R": "8.31"
+   },
+   "vastaus": "68.7"
+  },
+  {
+   "variantti": "ty-v",
+   "syote": {
+    "n": "5.00",
+    "T": "295",
+    "p": "450",
+    "R": "8.31"
+   },
+   "vastaus": "27.2"
+  },
+  {
+   "variantti": "ty-v",
+   "syote": {
+    "n": "0.0200",
+    "T": "290",
+    "p": "105",
+    "R": "8.31"
+   },
+   "vastaus": "0.459"
+  },
+  {
+   "variantti": "ty-n",
+   "syote": {
+    "p": "101",
+    "V": "3.00",
+    "T": "300",
+    "R": "8.31"
+   },
+   "vastaus": "0.122"
+  },
+  {
+   "variantti": "ty-n",
+   "syote": {
+    "p": "100",
+    "V": "2.00",
+    "T": "310",
+    "R": "8.31"
+   },
+   "vastaus": "0.0776"
+  },
+  {
+   "variantti": "ty-n",
+   "syote": {
+    "p": "900",
+    "V": "30.0",
+    "T": "280",
+    "R": "8.31"
+   },
+   "vastaus": "11.6"
+  },
+  {
+   "variantti": "ty-n",
+   "syote": {
+    "p": "260",
+    "V": "30.0",
+    "T": "300",
+    "R": "8.31"
+   },
+   "vastaus": "3.13"
+  },
+  {
+   "variantti": "ty-n",
+   "syote": {
+    "p": "250",
+    "V": "30.0",
+    "T": "290",
+    "R": "8.31"
+   },
+   "vastaus": "3.11"
+  }
+ ]
+}

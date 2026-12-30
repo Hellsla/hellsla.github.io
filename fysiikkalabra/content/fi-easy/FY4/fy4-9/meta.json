@@ -30,5 +30,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "Impulssiperiaate johdetaan yhtälöstä $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-kiihtyvyys": "Kiihtyvyys $a = \\tfrac{\\Delta v}{\\Delta t}$ yhdistää voiman ja nopeuden muutoksen.",
+    "card:fy4-kuvaajan-pinta-ala": "Impulssi on $(t, F)$-kuvaajan pinta-ala. Sillä on etumerkki.",
+    "math:vektorit": "Liikemäärällä ja impulssilla on suunta. Se näkyy etumerkissä."
+  }
 }

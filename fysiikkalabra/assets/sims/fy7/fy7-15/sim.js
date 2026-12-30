@@ -16,7 +16,7 @@ new p5((p) => {
     const n = Number(sel.value()), t = sl.map((s) => Number(s.value()));
     const i1 = 50, i2 = n === 3 ? i1 * c2(t[1] - t[0]) : i1;
     const i3 = n === 3 ? i2 * c2(t[2] - t[1]) : i1 * c2(t[2] - t[0]);
-    return { n, theta1: t[0], theta2: t[1], theta3: t[2], i1, i2, i3, d: Math.abs(t[2] - t[0]), cos2: c2(t[2] - t[0]) };
+    return { n, theta1: t[0], theta2: t[1], theta3: t[2], i1, i2, i3, d: Math.min(Math.abs(t[2] - t[0]), 180 - Math.abs(t[2] - t[0])), cos2: c2(t[2] - t[0]) };
   };
 
   p.setup = () => {
@@ -79,7 +79,7 @@ new p5((p) => {
     lab(`$\\text{${__('lamppu')}}$`, 14, 55, 'l', fh, INKC);
     // the beam axis, fainter where the light is weaker
     for (const [xa, xb, I] of out) {
-      const al = 60 + 195 * Math.min(1, I / 50);
+      const al = I < 0.05 ? 0 : 60 + 195 * Math.min(1, I / 50);
       p.stroke(...RAYC, al * 0.18); p.strokeWeight(8); p.line(xa, YB, xb, YB);                    // the beam's glow, as bright as the beam
       p.stroke(...RAYC, al); p.strokeWeight(2); p.line(xa, YB, xb, YB);
     }
@@ -132,7 +132,7 @@ new p5((p) => {
   }
 
   function star(x, y, L) {
-    for (const a of [0, 45, 90, 135]) dbl(x, y, Math.sin(rad(a)) * SQ * 1.6, -Math.cos(rad(a)), L * 0.55, 2, 7);
+    for (const a of [0, 45, 90, 135]) dbl(x, y, Math.sin(rad(a)) * SQ * 1.6, -Math.cos(rad(a)), L * 0.55 * Math.hypot(Math.sin(rad(a)) * SQ, Math.cos(rad(a))), 2, 7);   // foreshortened like the discs: dbl() normalises the direction
   }
 
   // a double arrow through (x, y) along the screen direction (dx, dy) with half-length L

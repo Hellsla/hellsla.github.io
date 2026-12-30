@@ -7,7 +7,7 @@
     "form the equations of motion with the help of a free-body diagram."
   ],
   "prior": [
-    "Newton's second law $\\Sigma\\overline{F} = m\\overline{a}$ from the chapter *Newton's second law*",
+    "Newton's second law $\\Sigma\\overline{F} = m\\overline{a}$ (chapter *Newton's second law*)",
     "The sine and cosine of a right triangle"
   ],
   "activities": [
@@ -119,8 +119,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "In the simulation a sled on ice is pulled by a rope or pushed from a handle. On the left is the situation diagram and on the right the free-body diagram of the sled, with the lengths of the arrows to scale.",
-      "howto": "Choose *Situation* (pull or push) and adjust the force $F$ and the angle $\\alpha$. The free-body diagram updates immediately. Press *Start* and the sled starts to move; press *Reset* and it stops at the start. The *Show the components of the force F* box shows the components of the force $F$ with dashed lines. *Speed* slows down or speeds up the motion without changing the readings. The readings are under the picture.",
+      "text": "In the simulation a sled on ice is pulled by a rope or pushed from a handle. Beside the situation diagram, or below it on a narrow screen, is the free-body diagram of the sled, with the lengths of the arrows to scale.",
+      "howto": "Choose *Situation* (pull or push) and adjust the force $F$ and the angle $\\alpha$. The free-body diagram updates immediately. In *build it yourself*, add the forces and set the direction and length of each by dragging the tip of the arrow or with the arrow keys. Then press *Check*. Press *Start* and the sled starts to move; press *Reset* and it stops at the start. The *Show the components of the force F* box shows the components of the force $F$ with dashed lines. *Speed* slows down or speeds up the motion without changing the readings. The readings are under the picture.",
       "model": "The values are model values calculated by the simulation. The ice is horizontal and friction is ignored, so only the weight $\\overline{G}$, the normal force $\\overline{N}$ from the ice and the force $\\overline{F}$ of the rope or handle act on the sled. The rope's force is the rope's tension, usually written $\\overline{T}$; here it and the handle's push share the symbol $\\overline{F}$, because the simulation switches between pulling and pushing. The force is so small that the sled does not lift off the ice. There is no air drag. The blue arrow of the velocity is in the situation diagram, not in the free-body diagram, because velocity is not a force.",
       "calc": "The components of the force are $F_x = F\\cos\\alpha$ and $F_y = F\\sin\\alpha$. In a pull $F_y$ points up and in a push down. Vertically the sled does not accelerate, so $N + F_y - G = 0$ in a pull and $N - F_y - G = 0$ in a push, with $G = mg$ and $g = 9.81\\,\\text{m/s}^2$. Horizontally $F_x = ma$, so $a = \\dfrac{F\\cos\\alpha}{m}$."
     },
@@ -272,12 +272,12 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Using your measurements and the free-body diagram, explain why the normal force and the acceleration decrease when the pulling angle grows and the force stays the same.",
+      "prompt": "Using your simulation readings and the free-body diagram, explain why the normal force and the acceleration decrease when the pulling angle grows and the force stays the same.",
       "criteria": [
         "The answer says that the force of the rope is split into a horizontal component $F\\cos\\alpha$ and a vertical component $F\\sin\\alpha$.",
         "The answer says that the vertical component supports part of the weight, so the normal force is $G - F\\sin\\alpha$.",
         "The answer says that only the horizontal component accelerates the sled, so $a = \\dfrac{F\\cos\\alpha}{m}$ decreases as the angle grows.",
-        "The answer uses a measurement result, for example the normal force or the acceleration at two different angles."
+        "The answer uses a simulation reading, for example the normal force or the acceleration at two different angles."
       ],
       "model": "The rope force $F = 100\\,\\text{N}$ is split into the components $F_x = F\\cos\\alpha$ and $F_y = F\\sin\\alpha$. As the angle grows, the vertical component grows and supports a larger part of the weight, so the normal force $N = G - F\\sin\\alpha$ from the ice decreases: in the model values $196\\,\\text{N}$ in a horizontal pull and $146\\,\\text{N}$ at an angle of $30^\\circ$. At the same time the horizontal component decreases, and since there is no friction, only it accelerates the sled: $a = \\dfrac{F\\cos\\alpha}{m}$ is $5.0\\,\\text{m/s}^2$ at $0^\\circ$ and $2.5\\,\\text{m/s}^2$ at $60^\\circ$. So a force affects the motion not only by its magnitude but also by its direction."
     },
@@ -330,7 +330,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What did you learn about the size of the normal force and the importance of the direction of a force? Also return to the sled at the beginning: how does the normal force from the ice differ in a pull and in a push, and why?",
+      "prompt": "Compare your predictions with the simulation readings. What did you learn about the size of the normal force and the importance of the direction of a force? Also return to the sled at the beginning: how does the normal force from the ice differ in a pull and in a push, and why?",
       "predictions": [
         "pred-1",
         "pred-2"

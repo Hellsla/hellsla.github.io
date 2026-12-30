@@ -1,0 +1,520 @@
+{
+ "id": "fy3-7",
+ "title": "Olomuodon muutokset",
+ "calc": {
+  "r_ex": "1000*300/0.128/1000000",
+  "dm_tab": "1000*300/2260000",
+  "rh": "100*1.227/2.339"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "Kiinteä, neste ja **kaasu**",
+    "Sulamis- ja höyrystymislämpö",
+    "Mihin **energia** menee?"
+   ],
+   "notes": "Kysy: levy on täysillä ja vesi kiehuu. Kuumeneeko vesi koko ajan?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Kumpi kestää kauemmin?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Sama kuumennin: $0\\,{}^\\circ\\text{C}$:n jää sulaa, sitten sama vesi kiehuu pois.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/bars-a"
+      },
+      {
+       "fig": "kalvo/bars-b"
+      },
+      {
+       "fig": "kalvo/bars-c"
+      },
+      {
+       "fig": "kalvo/bars-d",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**D:** kiehuminen kestää noin seitsemän kertaa niin kauan kuin sulaminen: hiukkaset irrotetaan kokonaan toisistaan."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee hiukkasten avulla ennen paljastusta. Oletus: kuumentimen energia siirtyy kokonaan aineeseen. Kaikki kuumentimen energia siirtyy aineeseen.",
+   "layout": "pick"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "olomuodot",
+   "title": "Olomuodot ja olomuodon muutos",
+   "left": [
+    {
+     "p": "Muutoksessa hiukkasten **vuorovaikutukset** muuttuvat.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/states",
+     "narrow": "kalvo/states-n",
+     "f": false
+    },
+    {
+     "read": true,
+     "p": "**Sublimoituminen** on muutos kiinteästä suoraan kaasuksi. **Härmistyminen** on muutos kaasusta suoraan kiinteäksi."
+    }
+   ],
+   "notes": "Kun vesi kiehuu, vesimolekyylien sisäiset kemialliset sidokset eivät katkea.",
+   "layout": "hero"
+  },
+  {
+   "type": "havainnoi",
+   "id": "tasanteet",
+   "title": "Miten lämpötila muuttuu?",
+   "box": "Havainnoi",
+   "layout": "hero",
+   "left": [
+    {
+     "fig": "kalvo/heat-build",
+     "narrow": "kalvo/heat-build-n",
+     "f": false
+    },
+    {
+     "read": true,
+     "p": "Vaakasuorilla osilla aine **muuttaa olomuotoaan**: energia kasvattaa hiukkasten välistä **vuorovaikutusenergiaa**, eikä hiukkasten keskimääräinen liike-energia kasva."
+    }
+   ],
+   "notes": "Pysähdy joka vaiheeseen ja kysy ennen klikkausta: mitä lämpötilalle käy, mihin energia menee? Kaavakuva: vaakasuorat osat on lyhennetty (kiehuminen kestää noin seitsemän kertaa niin kauan kuin sulaminen). Pisteet ovat vesimolekyylejä, nuolet niiden nopeuksia; liike on suuntaa antava."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Energia sitoutuu ja vapautuu",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun **puhtaan aineen** olomuoto muuttuu **vakiopaineessa**, lämpötila pysyy **vakiona**.",
+     "f": false
+    },
+    {
+     "p": "Sulaminen ja höyrystyminen **sitovat** energiaa.",
+     "f": false
+    },
+    {
+     "p": "Jähmettyminen ja tiivistyminen **vapauttavat** saman energian.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ladder",
+     "narrow": "kalvo/ladder-n",
+     "f": false
+    }
+   ],
+   "notes": "Suurempi teho nopeuttaa muutosta, mutta aine ei ole kuumempaa. Kysy: miksi höyryn aiheuttama palovamma on paha? (Tiivistyessään höyry vapauttaa lisäenergiaa iholle.) Tikkaat ovat mittakaavassa.",
+   "layout": "side"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Sulamis- ja höyrystymislämpö",
+   "cols": "c55",
+   "left": [
+    {
+     "p": "Sulattaminen:",
+     "f": false
+    },
+    {
+     "math": "Q = sm",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Höyrystäminen:",
+     "f": "g1"
+    },
+    {
+     "math": "Q = rm",
+     "main": true,
+     "f": "g1"
+    },
+    {
+     "symbols": [
+      [
+       "$Q$",
+       "lämpömäärä (J)"
+      ],
+      [
+       "$m$",
+       "massa (kg)"
+      ],
+      [
+       "$s$",
+       "ominaissulamislämpö (J/kg)"
+      ],
+      [
+       "$r$",
+       "ominais­höyrystymis­lämpö (J/kg)"
+      ]
+     ],
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sr",
+     "f": false
+    }
+   ],
+   "notes": "Vesi: $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$. Sama $Q$ vapautuu, kun aine jähmettyy (laava) tai tiivistyy. Kiehuminen kestää tällä teholla noin seitsemän kertaa niin kauan kuin sulaminen.",
+   "layout": "side"
+  },
+  {
+   "type": "pohdi",
+   "id": "osat",
+   "title": "Mikä kaava kuuluu millekin osalle?",
+   "box": "Pohdi",
+   "left": [
+    {
+     "p": "Yhdistä kaava ja osa.",
+     "f": false
+    },
+    {
+     "p": "**1, 3 ja 5:** aine lämpenee, ${Q = cm\\Delta T}$ ($c$ on ominais­lämpö­kapasiteetti).",
+     "f": "g1"
+    },
+    {
+     "p": "**2:** jää sulaa, $Q = sm$.",
+     "f": "g2"
+    },
+    {
+     "p": "**4:** vesi kiehuu, $Q = rm$.",
+     "f": "g3"
+    },
+    {
+     "p": "Vaakasuorilla osilla ei ole lämpötilan muutosta $\\Delta T$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve-num",
+     "f": false
+    }
+   ],
+   "notes": "Kertaa: $c$ on ominaislämpökapasiteetti. Kysy: miksi jään ja höyryn osat ovat jyrkempiä kuin veden? (Niiden $c$ on noin puolet pienempi.) Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa.",
+   "cols": "c55",
+   "layout": "side"
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Teho kaksinkertaistuu. Mitä kuvaajalle tapahtuu?",
+   "poster": "kalvo/title",
+   "notes": "Ennuste ensin, sitten kokeilu. Tässä vaakasuorat osat ovat mittakaavassa: kiehuminen kestää noin $6{,}8$ kertaa niin kauan kuin sulaminen."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "Veden höyrystymislämpö mittaamalla",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Vaa'an päällä olevassa avoimessa astiassa vesi kiehuu $1000\\,\\text{W}$:n uppokuumentimella. Vaa'an lukema pienenee $300\\,\\text{s}$:ssa $128\\,\\text{g}$ (keksitty esimerkkiluku). Kaiken energian oletetaan siirtyvän veteen.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on veden ominaishöyrystymislämpö tämän mittauksen mukaan?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka paljon vettä olisi höyrystynyt, jos $r = 2260\\,\\text{kJ/kg}$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler",
+     "f": false
+    }
+   ],
+   "notes": "Lukema on keksitty esimerkkiluku, ei oikean mittauksen tulos."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu a: höyrystymislämpö mittaamalla",
+   "box": "Ratkaisu",
+   "cols": "c55",
+   "left": [
+    {
+     "h": "a) Energia höyrystää vettä",
+     "f": false
+    },
+    {
+     "math": "Pt = r\\,\\Delta m",
+     "f": "g1"
+    },
+    {
+     "math": "r = \\frac{Pt}{\\Delta m}",
+     "f": "g2"
+    },
+    {
+     "math": "r = \\frac{1000\\,\\text{W} \\cdot 300\\,\\text{s}}{0{,}128\\,\\text{kg}} \\approx {n:r_ex:3}\\,\\tfrac{\\text{MJ}}{\\text{kg}}",
+     "f": "g3"
+    },
+    {
+     "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$",
+     "f": "g4"
+    },
+    {
+     "p": "Taulukkoarvo $2{,}26\\,\\text{MJ/kg}$: energiaa karkaa.",
+     "f": "g5"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler-dm",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: mitattu $r$ on hieman taulukkoarvoa suurempi, koska osa energiasta siirtyy ympäristöön eikä höyrystä vettä.",
+   "layout": "side"
+  },
+  {
+   "type": "ratkaisu",
+   "pen": false,
+   "id": "ratk1-b",
+   "title": "Ratkaisu b: höyrystyneen veden massa",
+   "box": "Ratkaisu",
+   "cols": "c55",
+   "left": [
+    {
+     "h": "b) Ratkaistaan massa",
+     "f": false
+    },
+    {
+     "math": "\\Delta m = \\frac{Pt}{r}",
+     "f": "g1"
+    },
+    {
+     "math": "\\Delta m = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\approx {n:dm_tab:3}\\,\\text{kg}",
+     "f": "g2"
+    },
+    {
+     "answer": "$\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler",
+     "f": false
+    }
+   ],
+   "layout": "side"
+  },
+  {
+   "type": "pohdi",
+   "id": "kyllainen",
+   "title": "Nesteen määrä ei enää muutu. Pysähtyivätkö hiukkaset?",
+   "box": "Pohdi",
+   "cols": "c55",
+   "left": [
+    {
+     "p": "Neste on ollut pitkään suljetussa astiassa.",
+     "f": false
+    },
+    {
+     "p": "**Eivät.** Yhtä moni höyrystyy kuin tiivistyy: **dynaaminen tasapaino**.",
+     "f": "g1"
+    },
+    {
+     "p": "Höyry on silloin **kylläistä**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jar",
+     "f": false
+    }
+   ],
+   "notes": "Luonteva taukokohta ennen tätä kalvoa. Kysy ensin: mitä tapahtui aivan alussa, kun astia suljettiin? (Höyrystyminen oli nopeampaa kuin tiivistyminen.)",
+   "layout": "side"
+  },
+  {
+   "type": "tulkitse",
+   "id": "hoyrynpaine",
+   "title": "Milloin neste kiehuu?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kylläisen höyryn paine kasvaa lämpötilan noustessa.",
+     "f": false
+    },
+    {
+     "p": "Neste **kiehuu**, kun kylläisen höyryn paine on yhtä suuri kuin ulkopaine.",
+     "f": "g1"
+    },
+    {
+     "p": "Vesi: $101{,}3\\,\\text{kPa}$ vasta $100\\,{}^\\circ\\text{C}$:ssa."
+    },
+    {
+     "p": "Silloin höyrykuplat eivät painu kasaan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vapour-curve",
+     "f": false
+    }
+   ],
+   "notes": "Miksi höyrykuplat eivät painu kasaan: kuplan sisällä paine on kylläisen höyryn paine, joka kiehumispisteessä on ulkopaineen suuruinen. Älä jätä väliin: kiehumisen ehto.",
+   "layout": "side",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "faasi",
+   "title": "Miksi ruoka kypsyy painekattilassa nopeammin?",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Faasikaavio:** olomuoto eri lämpötiloissa ja paineissa.",
+     "f": false
+    },
+    {
+     "p": "Suurempi paine **nostaa kiehumispistettä**: vesi on kuumempaa ja ruoka kypsyy nopeammin.",
+     "f": "g1"
+    },
+    {
+     "p": "Vuorella vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:ssa.",
+     "f": "g2"
+    },
+    {
+     "p": "**Kiehumispiste riippuu paineesta.**",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/phase",
+     "f": false
+    }
+   ],
+   "notes": "Kaavakuva: akselit ja käyrät eivät ole mittakaavassa. Kysy kysymys ennen klikkausta. Valinnainen kalvo, jos aika loppuu.",
+   "layout": "side"
+  },
+  {
+   "type": "ennusta",
+   "id": "kosteus",
+   "title": "Miksi kylmä lasi huurtuu?",
+   "left": [
+    {
+     "p": "Mistä lasin ulkopinnalle tuleva vesi on peräisin?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/glass",
+     "narrow": "kalvo/glass-n",
+     "f": false
+    },
+    {
+     "p": "Näkymätön **vesihöyry** jäähtyy lasin pinnalla ja **tiivistyy** nesteeksi.",
+     "f": "g1"
+    },
+    {
+     "p": "Tiivistyessä vapautuu energiaa.",
+     "f": "g2"
+    }
+   ],
+   "notes": "Ennuste ensin, perustele pareittain. Demo: punnitse kuiva, suljettu pullo jäävettä ja huurtunut pullo: massa kasvaa, joten vesi tuli ulkoa. Jääkaapista otettu suljettu pullo huurtuu samoin. Jos tunti loppuu, lopeta tämän jälkeen ja siirrä kastepiste seuraavalle tunnille.",
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "kastepiste",
+   "title": "Milloin höyry tiivistyy?",
+   "box": "Tulkitse",
+   "layout": "side",
+   "left": [
+    {
+     "p": "Huone $20\\,{}^\\circ\\text{C}$, osapaine $1{,}227\\,\\text{kPa}$.",
+     "f": false
+    },
+    {
+     "p": "**Suhteellinen kosteus** = osapaine / kylläisen höyryn paine",
+     "f": "g1"
+    },
+    {
+     "math": "\\frac{1{,}227\\,\\text{kPa}}{2{,}339\\,\\text{kPa}} \\approx {n:rh:2}\\,\\%",
+     "f": "g1"
+    },
+    {
+     "p": "Ilma jäähtyy, osapaine pysyy samana.",
+     "f": "g2"
+    },
+    {
+     "p": "**Kastepiste** $10\\,{}^\\circ\\text{C}$: höyry on kylläistä, kylmempänä se tiivistyy.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dew",
+     "narrow": "kalvo/dew-n",
+     "f": false
+    }
+   ],
+   "notes": "Käyrä on kylläisen vesihöyryn paine (Buckin yhtälö, sama kuin luvun kuvassa; MAFY: $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$). Jäähtyessä osapaine pysyy samana, kunnes tiivistyminen alkaa. Kysy: mitä suhteelliselle kosteudelle käy, kun ilmaa lämmitetään? (Se pienenee.) Kastepistettä kylmemmälle pinnalle tiivistyy. Kastepisteessä suhteellinen kosteus on $100\\,\\%$.",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "kooste",
+   "title": "Mihin energia menee?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Miksi kiehuva vesi ei kuumene, vaikka liesi on täysillä?",
+     "f": false
+    },
+    {
+     "list": [
+      "Energia muuttaa vuorovaikutuksia.",
+      "Puhdas aine, vakiopaine: lämpötila pysyy vakiona."
+     ],
+     "f": "a"
+    },
+    {
+     "list": [
+      "Sulaminen $Q = sm$, höyrystyminen $Q = rm$.",
+      "Kiehumispiste riippuu **paineesta**."
+     ],
+     "f": "b"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/summary",
+     "f": false
+    }
+   ],
+   "notes": "Vastaus: siirtyvä energia höyrystää vettä eikä nosta sen lämpötilaa.",
+   "layout": "side"
+  }
+ ]
+}

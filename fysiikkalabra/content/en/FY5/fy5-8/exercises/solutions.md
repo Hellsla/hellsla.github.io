@@ -75,7 +75,7 @@
 **Principle:** The elastic potential energy depends on the extension from the rest length, not on the change in the extension. The increase is the difference between the energies of the final and initial states. In the graph it is the difference between the areas of two triangles.
 **Formula:** $$\begin{aligned} \Delta E_\text{p} &= E_\text{p2} - E_\text{p1} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ \Delta E_\text{p} &= \tfrac{1}{2}kx_2^2 - \tfrac{1}{2}kx_1^2 \\ &= \tfrac{1}{2}k\left(x_2^2 - x_1^2\right) \end{aligned}$$
 **Conversions:** $x_1 = 3.0\,\text{cm} = 0.030\,\text{m}$ and $x_2 = 9.0\,\text{cm} = 0.090\,\text{m}$
-**Substitution:** $\Delta E_\text{p} = \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}}\cdot\left((0.090\,\text{m})^2 - (0.030\,\text{m})^2\right) = 75\,\tfrac{\text{N}}{\text{m}}\cdot 0.0072\,\text{m}^2 = 0.54\,\text{J}$
+**Substitution:** $$\begin{aligned} \Delta E_\text{p} &= \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}} \\ &\quad \cdot\left((0.090\,\text{m})^2 - (0.030\,\text{m})^2\right) \\ &= 75\,\tfrac{\text{N}}{\text{m}}\cdot 0.0072\,\text{m}^2 \\ &= 0.54\,\text{J} \end{aligned}$$
 **Answer:** $0.54\,\text{J}$, two significant figures like the extensions.
 **Reasonableness:** At the start the energy is $0.0675\,\text{J}$ and at the end $0.6075\,\text{J}$, nine times as much, because the extension became three times as large. If $\tfrac{1}{2}k(\Delta x)^2$ had been calculated, the result would be only $0.27\,\text{J}$, which is too little: the last centimetres are stretched with an already large force.
 
@@ -145,7 +145,7 @@ akselit 0
 **Principle:** The harmonic force is a model that holds when the spring is not stretched too much. Then the $(x, F_\text{v})$ graph is a line through the origin, and its slope is the spring constant.
 
 At too large an extension the material of the spring begins to stretch in a different way or stays permanently deformed, and the graph bends away from the line.
-**Model answer:** The expression describes a spring well only when the spring is not stretched too far, because otherwise the force no longer grows steadily with the extension. The position of the spring does not matter: the spring constant of a vertical spring is measured exactly by using the weight of a mass.
+**Model answer:** The expression describes a spring well only when the spring is not stretched too far, because otherwise the force no longer grows steadily with the extension. The orientation of the spring does not matter: the spring constant of a vertical spring is measured exactly by using the weight of a mass.
 
 The expression holds equally well for a stretched and a compressed spring, and the spring constant is constant only in the working range of the spring.
 
@@ -188,7 +188,7 @@ A line through the origin fitted by hand to the first four points (or a calculat
 **Formula:** $k = \dfrac{\Delta F_\text{v}}{\Delta x}$
 **Conversions:** $F_\text{v} = mg$, for example $300\,\text{g} = 0.300\,\text{kg}$; extension $x = 12.1\,\text{cm} = 0.121\,\text{m}$.
 **Substitution:** $k = \dfrac{2.44\,\text{N} - 1.22\,\text{N}}{0.100\,\text{m} - 0.050\,\text{m}} = \dfrac{1.22\,\text{N}}{0.050\,\text{m}} = 24.4\,\text{N/m}$
-**Answer:** a) the points $100\,\text{g}$–$400\,\text{g}$ are in the linear range, the point $500\,\text{g}$ is not. b) $24.4\,\text{N/m}$, three significant figures like the forces $F_\text{v}$; the scatter of the measurement points around the line is, however, about $\pm 2\,\%$, so the result $24\,\text{N/m}$ is also acceptable.
+**Answer:** a) the points $100\,\text{g}$–$400\,\text{g}$ are in the linear range, the point $500\,\text{g}$ is not. b) $24\,\text{N/m}$, two significant figures, because the smallest extensions $4.1\,\text{cm}$ and $7.9\,\text{cm}$ are given with two figures and the measurement points scatter around the line by about $\pm 2\,\%$.
 **Reasonableness:** The single point $300\,\text{g}$ gives
 ```latex
 \dfrac{2.943\,\text{N}}{0.121\,\text{m}} = 24.3\,\text{N/m}
@@ -223,7 +223,7 @@ close to the value of the fitted line. The order of magnitude is usual for a lab
 A rubber band does not return all of the work (hysteresis), so the area is an upper limit for the recoverable energy of the band. The area is divided into trapezoids.
 **Reading the graph:** The quotients $\tfrac{F_\text{v}}{x}$ at the extensions $3.0$, $6.0$, $9.0$ and $12.0\,\text{cm}$ are $50\,\text{N/m}$, $37\,\text{N/m}$, $31\,\text{N/m}$ and $33\,\text{N/m}$.
 
-They are not constant: the largest and the smallest differ by more than $40\,\%$, which is much more than measurement uncertainty would explain. A rubber band does not follow the harmonic force, and it has no single spring constant.
+They are not constant: the largest is about $60\,\%$ greater than the smallest, which is much more than measurement uncertainty would explain. A rubber band does not follow the harmonic force, and it has no single spring constant.
 **Formula:** $W_i = \Delta x\cdot\dfrac{F_{i} + F_{i+1}}{2}$ and $W = \sum W_i$
 **Conversions:** $\Delta x = 3.0\,\text{cm} = 3.0 \cdot 0.01\,\text{m} = 0.030\,\text{m}$
 **Substitution:** $W_1 = 0.030\,\text{m}\cdot\tfrac{0 + 1.5}{2}\,\text{N} = 0.0225\,\text{J}$, and all the trapezoids are
@@ -255,20 +255,20 @@ E_\text{p} &= \tfrac{1}{2}kx^2 \\
 ```latex
 \dfrac{0.255\,\text{J}}{0.12\,\text{m}} = 2.1\,\text{N}
 ```
-about half of the final force $4.0\,\text{N}$, as the area under the graph should be.
+that is, close to half of the final force $4.0\,\text{N}$. The work $0.255\,\text{J}$ is slightly greater than the triangle $\tfrac{1}{2}\cdot 4.0\,\text{N}\cdot 0.12\,\text{m} = 0.24\,\text{J}$ and clearly smaller than the rectangle $4.0\,\text{N}\cdot 0.12\,\text{m} = 0.48\,\text{J}$, as it should be when the graph runs mostly between these.
 
 ## fy5-8-L3-05
 **Given:** draw distance $x$ and pull force $F_\text{v}$ from the table (last point $0.50\,\text{m}$, $151\,\text{N}$), mass of the arrow $m = 25\,\text{g}$, launch speed $v = 47.0\,\text{m/s}$
 **Find:** a) the spring constant $k$ and the stored energy $E_\text{p}$, b) the kinetic energy $E_\text{k}$ of the arrow and c) the efficiency $\eta = \tfrac{E_\text{k}}{E_\text{p}}$ as a percentage
 **Principle:** A crossbow follows the harmonic force over the measured range, so its spring constant is the slope of the fitted line of the $(x, F_\text{v})$ graph and the stored energy is the area of the triangle $\tfrac{1}{2}kx^2$.
 
-The arrow starts from rest, so its kinetic energy at launch is $\tfrac{1}{2}mv^2$. If energy were conserved, it should equal the stored energy; the difference is a loss.
+The arrow starts from rest, so its kinetic energy at launch is $\tfrac{1}{2}mv^2$. If all the stored energy became kinetic energy of the arrow, the kinetic energy would equal the stored energy; the difference is a loss.
 **Reading the graph:** The points are close to a line through the origin that passes through the point $(0.50\,\text{m};\ 151\,\text{N})$.
 
-The quotients $\tfrac{F_\text{v}}{x}$ are $295$, $307$, $303$ and $302\,\text{N/m}$, so they are approximately constant and the harmonic force is acceptable. The slope is read from two points of the fitted line: the origin and the point $(0.50\,\text{m};\ 151\,\text{N})$.
+The quotients $\tfrac{F_\text{v}}{x}$ are $295$, $307$, $303$ and $302\,\text{N/m}$, so they are approximately constant and the harmonic force is acceptable. The slope is read from two points of the fitted line: the origin and $(0.25\,\text{m};\ 75.5\,\text{N})$, which is not a measured point.
 **Formula:** $$\begin{aligned} F_\text{v} &= kx \\ k &= \dfrac{F_\text{v}}{x} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ E_\text{k} &= \tfrac{1}{2}mv^2 \\ \eta &= \dfrac{E_\text{k}}{E_\text{p}} \end{aligned}$$
 **Conversions:** $x = 50\,\text{cm} = 50 \cdot 0.01\,\text{m} = 0.50\,\text{m}$ and $m = 25\,\text{g} = 25 \cdot 0.001\,\text{kg} = 0.025\,\text{kg}$
-**Substitution:** $k = \dfrac{151\,\text{N}}{0.50\,\text{m}} = 302\,\text{N/m}$, and the energy is
+**Substitution:** $k = \dfrac{75.5\,\text{N}}{0.25\,\text{m}} = 302\,\text{N/m}$, and the energy is
 ```latex
 \begin{aligned}
 E_\text{p} &= \tfrac{1}{2}\cdot 302\,\tfrac{\text{N}}{\text{m}}\cdot(0.50\,\text{m})^2 \\
@@ -285,7 +285,7 @@ E_\text{k} &= \tfrac{1}{2}\cdot 0.025\,\text{kg}\cdot(47.0\,\text{m/s})^2 \\
 ```
 **Answer:** $73\,\%$ of the stored energy changed into the kinetic energy of the arrow, two significant figures like the mass of the arrow $25\,\text{g}$.
 
-The rest, about $27\,\%$ or about $10\,\text{J}$, probably went into the kinetic energy of the spring and the string, vibration and sound, and finally the internal energy of the spring, the string and the air (which is transferred to the surroundings as heat): the spring and the string move themselves and finally stop.
+The rest, about $27\,\%$ or about $10\,\text{J}$, probably went into the kinetic energy of the bow and the string, vibration and sound, and finally the internal energy of the bow, the string and the air (which is transferred to the surroundings as heat): the bow and the string are moving too, and they eventually stop.
 
 The answer is based on the assumption that the graph is a line over the whole draw distance.
 **Reasonableness:** The efficiency is below $100\,\%$, as it must be, and an efficiency above $70\,\%$ is usual for real crossbows. The speed is checked the other way round: if all of the $37.75\,\text{J}$ went to the arrow, its speed would be

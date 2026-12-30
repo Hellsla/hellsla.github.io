@@ -1,0 +1,93 @@
+[
+ {
+  "expr": "(() => { const S=window.simState; return S.kuva===0 && S.pisteet===0 && S.mittaukset===0 && S.tila==='pituus' && S.yksikko==='mm' && S.tarkkuus===2 && S.kalibroitu===0 && S.vaihe==='ei_kuvaa' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "on load: no picture (none in the package), length mode, mm, precision 2 px, nothing calibrated"
+ },
+ {
+  "expr": "(() => { const f=document.querySelector('#sim-root input[type=file]'); const s=[...document.querySelectorAll('#sim-root select')].map(x=>[...x.options].map(o=>o.value).join(',')); return f && f.accept==='image/*' && s.length===3 && s[0]==='pituus,rf' && s[1]==='µm,mm,cm' && s[2]==='1,2,4' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a file input for the student's own picture; selects: mode, unit, precision"
+ },
+ {
+  "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='tarkkuus,tila,tunnettu,yksikko' && P.tarkkuus.unit==='px' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "adapter declares mode, unit, known length, precision (the points are set by pointing, not by the adapter)"
+ },
+ {
+  "setup": "window.__kmClick=(x,y)=>{const c=document.querySelector('#sim-root canvas'),r=c.getBoundingClientRect();c.dispatchEvent(new PointerEvent('pointerdown',{clientX:r.left+x*r.width/600,clientY:r.top+y*r.height/400,bubbles:true,cancelable:true}))};window.__km=async(img)=>{const cv=document.createElement('canvas');cv.width=400;cv.height=200;const g=cv.getContext('2d');g.fillStyle='#ddd';g.fillRect(0,0,400,200);g.fillStyle='#333';g.fillRect(50,40,4,120);const b=await new Promise(f=>cv.toBlob(f,'image/png'));const dt=new DataTransfer();dt.items.add(new File([b],'t.png',{type:'image/png'}));const fi=document.querySelector('#sim-root input[type=file]');fi.files=dt.files;fi.dispatchEvent(new Event('change',{bubbles:true}));await new Promise(f=>setTimeout(f,300))};window.__set=(i,v)=>{const e=document.querySelectorAll('#sim-root select, #sim-root input[type=number]')[i];e.value=v;e.dispatchEvent(new Event('change',{bubbles:true}))};window.__km();",
+  "expr": "(() => { const S=window.simState; return S.kuva===1 && S.pisteet===0 && S.vaihe==='kalibroi' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a loaded picture asks for the two calibration points"
+ },
+ {
+  "setup": "window.__set(2,'2'); window.__kmClick(60,100); window.__kmClick(360,100); window.__kmClick(60,200); window.__kmClick(240,200);",
+  "expr": "(() => { const S=window.simState; return S.kalibroitu===1 && Math.abs(S.mittakaava-0.01)<1e-9 && S.mittaukset===1 && Math.abs(S.pituudet[0]-1.2)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "calibration 200 px = 2,0 mm gives 0,01 mm/px; a 120 px line is 1,2 mm"
+ },
+ {
+  "expr": "(() => { const S=window.simState, u=1.2*Math.hypot(Math.SQRT2*2/120, Math.SQRT2*2/200); return Math.abs(S.epavarmuudet[0]-u)<1e-9 && S.epavarmuudet[0]>0 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the uncertainty comes from the reading precision of the four points (quadrature)"
+ },
+ {
+  "setup": "window.__set(3,'4');",
+  "expr": "(() => { const S=window.simState, u=1.2*Math.hypot(Math.SQRT2*4/120, Math.SQRT2*4/200); return Math.abs(S.epavarmuudet[0]-u)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a coarser reading precision (4 px) enlarges the uncertainty"
+ },
+ {
+  "expr": "(() => { const t=document.querySelector('#sim-root .kuvamittari-taulu table'); return t && t.rows.length===2 && /1[,.]2\\d* ± 0[,.]\\d+ mm/.test(t.rows[1].cells[1].textContent) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the table row shows value ± uncertainty in the chosen unit"
+ },
+ {
+  "setup": "document.querySelector('#sim-root canvas').dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true,cancelable:true}));",
+  "expr": "(() => { const S=window.simState; return Math.abs(S.pituudet[0]-1.2066666667)<1e-6 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "an arrow key moves the last point by one image pixel (1 screen px = 0,67 image px: 1,207 mm)"
+ },
+ {
+  "setup": "document.querySelector('#sim-root canvas').dispatchEvent(new KeyboardEvent('keydown',{key:'Backspace',bubbles:true,cancelable:true}));",
+  "expr": "(() => { const S=window.simState; return S.pisteet===3 && S.mittaukset===0 && S.vaihe==='seuraava_loppu' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Backspace undoes the last point"
+ },
+ {
+  "setup": "window.__set(0,'rf'); window.__kmClick(100,100); window.__kmClick(100,160); window.__kmClick(100,100); window.__kmClick(100,250);",
+  "expr": "(() => { const S=window.simState; return S.tila==='rf' && S.kalibroitu===0 && S.mittaukset===2 && S.rf.length===1 && Math.abs(S.rf[0]-60/150)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Rf mode needs no calibration: 60 px / 150 px = 0,40, whatever the scale"
+ },
+ {
+  "expr": "(() => { const t=document.querySelector('#sim-root .kuvamittari-taulu table'); return t && t.rows[2].cells[2].textContent.indexOf('0,40')===0 && t.rows[1].cells[2].textContent==='' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Rf shows on the front row with its uncertainty, decimal comma"
+ },
+ {
+  "setup": "window.__kmClick(500,0);",
+  "expr": "(() => window.simState.pisteet===4 && !document.querySelector('script[src^=\"http\"]') ? 1 : 0)()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a click outside the picture adds no point; no external script"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return JSON.stringify(S).indexOf('data:')<0 && Object.keys(localStorage).length===0 && Object.keys(sessionStorage).length===0 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "nothing about the picture or the points is stored in the browser"
+ }
+]

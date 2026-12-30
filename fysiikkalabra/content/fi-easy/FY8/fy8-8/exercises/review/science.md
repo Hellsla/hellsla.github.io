@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 036346551f043b4d
+CONTENT-HASH: c314599ea2df621b
 
 ## Blocking
 
 ## Polish
-- solutions.md:177 (L2-05 c) — the round-1 item still applies: the solution says "elektronisieppaus", but the lesson says "elektroninsieppaus". Use one form.
-- lessons/FY8/fy8-8/answers.py:24-25 — the comments still say "2,2546 eV", but the value is 2,25454 eV. Correct the comments.
 
 ## Checked
-- The delta is in L1-02. I recomputed it: Rn-222 (Z = 86) decays by α to A' = 222 − 4 = 218 and Z' = 84. The answer 218 and answers.py line 14 agree.
-- The only mistake value left is 222, which means A unchanged. The new hint defines a nucleon correctly (a proton or a neutron of the nucleus), then asks how many leave with the α. It points to the right physics and makes no wrong claim.
-- With 220 removed, that answer now gets the generic wrong-answer response. This is a loss of feedback, not a physics error.
-- 222 is 1,8 % from 218, which is inside 2 %, but the task is `exact: true`, so 222 is still rejected.
-- answers.py: only the comment changed, and it matches the remaining mistake value.
-- Nothing else changed since my round-1 PASS.
-- The hash was 036346551f043b4d at the start and at the end.
+- Round: 1. Delta only.
+- Level X: 1332,5 keV + 826,1 keV = 2158,6 keV; one decimal is the right precision for a sum of values with one decimal, and it now equals the answer in exercises.json and the later task that uses it.
+- 2505,7 keV gives 0,4949 pm, so 0,495 pm; the reason for three figures (level energies with at least four) is right.
+- Comparison wavelengths 0,93 pm and 1,06 pm right; 347,1 + 826,1 = 1173,2.
+- Hash the same at the start and at the end.

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1158a87cfa9aa918
+CONTENT-HASH: fef03702a714bcbf
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md ~217 — the Formula writes $\Phi_\text{min}$ and the Substitution $\Phi_{\min}$; use one form.
+None.
 
 ## Checked
-- Delta only: the changed Formula steps run basic law, derived formula, simplification, then substitution.
-- Symbols stay consistent between Formula and Substitution (A, a, L, P_0, P, e_0, Φ_0, N, f, f').
-- No Finnish subscripts or words in the formulas; the subscripts (max, min, in, battery, number of amplifiers) are English.
-- The dB derivation (lg P_0/P = A/10 dB, then 10^(-A/10 dB)) is correct and complete.
-- Language checked: en. Hash 1158a87cfa9aa918 at start and end.
+Charger-points figure: larger labels, captured at 390 px in this language; no overlaps or clipping, leader lines point at the coils, the figure still gives no answer. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
+Second delta: the receiver-coil label move (figures.py, comparison sheet) is legible and clear of the leader line.
+Third delta: panel titles moved up and the receiver-coil label down (figures.py diff; rendered in Finnish at 330 px): no overlap, leader line clear, nothing new disclosed.

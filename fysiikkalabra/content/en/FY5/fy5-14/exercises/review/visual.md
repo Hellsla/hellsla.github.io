@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c20352cb9b8b18de
-SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
+CONTENT-HASH: fa84115b05e58311
+
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-14-L1-11 — the 20 kHz comparison in Reasonableness could state the number: "about $1.7\,\text{cm}$".
+- [Minor] solutions.md fy5-14-L2-06 Processing the data at 390 px — stacked inline fractions nearly touch between lines (unchanged text) — set the four ratios in display.
 
 ## Checked
-- Opened fy5-14 open-exercises-1280-10 and -11 (new task, wrong-choice feedback, full solution). Aligned chain, conversion row, answer and reasonableness blocks fine.
+- Delta: element captures of task 14-17 (fy5-14-L2-06) with answer and solution open, at 390 and 1280 px, taken from the current preview page (capture stamp matches this hash).
+- New wording "relative strengths" (Given) and "the strength 0.80" (Answer) renders, is consistent with the task text and table caption; layout intact (the stage bar over the element capture is the sticky header).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 4

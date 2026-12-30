@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f4803935f76f20b9
+CONTENT-HASH: 24c081b7a7d78ce1
 
 ## Blocking
 
 ## Polish
+- inquiry.json, `simulaatio` `model`: "Kitkaa ja ilmanvastusta ei huomioida" can suggest that a car accelerates without friction; the model only takes the acceleration as given. Suggest "Voimia ei tarkastella: kiihtyvyys on annettu ja vakio."
+- inquiry.json, `exp-1` and `exp-2` intros ask for at least three moments and `exp-1` opens its prediction after two (`min` 2); `min` 3 would match the text.
 
 ## Checked
-- Hash f4803935f76f20b9 at the start and the end; whole packet read (lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, guardrails); `git diff origin/main` of sim.js: pos, vel, meetings, CASES and simState unchanged; only drawing and `tx` (decimal sign from `format.decimal`, falls back to `{,}`) changed.
-- One script recomputed every lesson and inquiry number from the task data with my own meeting solver: 12 s/36 m, 6,0 s/36 m/12 m/s, greatest gap 9 m (and 25 m in case 3), worked example 8,0 s, 64 m, 16 m/s, −2,0 s; case 1 10 s/50 m; case 4 −10 s; case 5 1,55 s and 6,45 s; transfer 8,0 s, 96 m, 24 m/s; check-2 6,0 s; retrieval 25 m. All agree with lesson-answers.py and the texts.
-- Figures to scale: tilanne (36 m at 12 s), kohtaus (B 28 m, A 48 m at 16 s), kaava (x = t², crossing at 6 s/36 m), vt (equal speeds at 3,0 s, triangles 9 m each, v = 12 m/s at 6 s), esimerkki (B 76 m at 10 s).
-- Sim drawing: bodies, ruler markers and graph points all use X(x)/GY(pos) from the same model; vehicles mirror with the sign of v; velocity arrow length ∝ |v|, acceleration arrow ∝ |a|, shown only when non-zero; wheel turning follows displacement; meeting rings at the solver's roots only once reached. Captures at 390 and 1280 px match case 1 and case 3 readouts (10,0 m / 70,0 m; 0,0 m / 16,0 m, gap 16,0 m).
-- Experiments: tapaus locked, t varied in 0,5 s steps, so t = 8,0 s and 10 s are reachable; simState gives xA, xB, vA, gap, meetings; numeric answers 50 m and 16 m/s and the mistakes (40, 10, 6,0, 64) correct.
-- Case 5 gap changes sign twice in 0…12 s (−5, +1 at 2 s, +1 at 6 s, −1,5 at 7 s): exactly one option right.
-- Predictions 1–3, Etsi virhe, ei-kohtaa, check-1: one correct option each; distractor feedback physically right.
-- Model box states constant acceleration, points, no friction/drag, instant acceleration; "higher line" wording follows the guardrail with the positive-direction condition.
-- Explain model answers and exit ticket agree with the theory (equal speeds ≠ meeting; negative root before the start).
-- Scope: FY4 uniform and uniformly accelerated straight-line motion; no later-course physics.
+- All meetings recomputed from the position functions with my own quadratic solver: figure 12 s / 36 m; same start 6.0 s / 36 m / 12 m/s; worked example 8.0 s / 64 m / 16 m/s (other root −2.0 s); `siirto` 8.0 s / 96 m / 24 m/s; `check-2` 6.0 s / 12 m. They agree with lesson-answers.py and the texts.
+- Lead: 16 m at 0, greatest 25 m at 3.0 s, zero at 8.0 s; same-start case 9 m, equal to both areas of the (t,v) figure.
+- Case 4 root −10 s; case 5 roots 1.55 s and 6.45 s, both inside 0–12 s.
+- Simulation run in the browser, cases 1–5: x, v and the gap equal my values at every time tried.
+- Simulation change: `meetings` now counts up to the shown time (case 5: 0 at 1.5 s, 1 at 2 and 6 s, 2 at 7 s), which is what the exp-3 table needs; the graph's rings still follow the visited time, as `howto` says.
+- exp-1 to exp-3: the case is locked, only t varies, and every measured key exists in simState.
+- Figures: axes, slopes, crossings and areas to scale; velocity arrows 3:2; the four lead curves each show their option, only one correct.
+- Conditions are stated: constant acceleration, a positive root counts only while both functions hold, "ahead" only for motion in the positive direction.
+- Options, feedback, mistakes, hints, model answers and exit ticket: one correct option each, physics right and consistent with the theory and summary.

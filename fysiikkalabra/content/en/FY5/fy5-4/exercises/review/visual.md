@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 05a351bf9e86775d
-SCOPE: delta answers,numbers from 0531a6d54a3e8f40 base 48ff417
+CONTENT-HASH: 30cf0c8f89b6a45c
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises.json feedback (unchanged) — "Check in the formula which power the speed has" is unidiomatic — "Check which power of the speed appears in the formula."
 
 ## Checked
-- Delta: L3-01 and L3-03 (4-20) limit values rounded to the safe side (27 km/h, 210 m).
-- Opened open-exercises-L3-1280-1, -2 (4-18 question, Sijoitus, Vastaus 27 km/h, Järkevyys) and -4, -5 (4-20 question, Kaava, Sijoitus, Vastaus 210 m) for this language.
-- KaTeX clean, rows aligned at =, units upright with thin space, no clipping or overflow; the answer box, the exact value and the rounding-direction sentence read in logical order; force diagrams unchanged.
+- Delta: the one term in solutions.md, L2-08 ("normal acceleration" to "centripetal acceleration"). Capture stamp matches this hash.
+- open-exercises-L2-1280-7, -8, -9: the changed Principle paragraph (in -9) renders cleanly and now matches the task text of 4-16; no "normal acceleration" left in the set's text files.
+- Surrounding layout intact: diagrams A–D, answer and solution card, model answer, neighbouring tasks.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 4

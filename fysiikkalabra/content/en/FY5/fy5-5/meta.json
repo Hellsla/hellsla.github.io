@@ -16,5 +16,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voima-ja-vastavoima": "You remember Newton's third law about a force and its counterforce.",
+    "card:fy4-paino": "The weight of a body on the Earth's surface is $G = mg$.",
+    "card:fy4-newtonin-toinen-laki": "The net force gives the acceleration: $a = \\tfrac{F}{m}$.",
+    "card:fy1-suoraan-verrannollisuus": "A directly proportional quantity doubles when the other quantity doubles.",
+    "math:potenssit": "Very large and very small numbers are written as powers of ten in calculations."
+  }
 }

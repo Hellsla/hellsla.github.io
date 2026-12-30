@@ -1,8 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0c6b3dd791c666c6
+CONTENT-HASH: a1d4fe3234f89b60
 
-Round 3 delta. Checked from the JSON source in fi, en and fi-easy: p-11, p-12, p-17, p-24 and p-27. I did not open the captures. Units are LaTeX with a thin space, the decimal comma is used in fi and fi-easy and the decimal point in en, the bold lead-ins are intact, and the p-24 mistake values and feedback read correctly.
+Delta: uudet mistakes-palautteet, p-2, p-7, p-9, p-10, p-19 (5 uutta kohtaa); fi, en, fi-easy. Arvioitu vain palautteiden kieli, LaTeX, desimaalipilkku/piste ja näkyvän palautteen asettelu (diff ja kuvakaappaukset). LaTeX renderöityy, fi ja fi-easy käyttävät pilkkua ja en pistettä, palaute rivittyy ilman leikkautumista tai ylivuotoa.
+Avatut kuvat: fi ja fi-easy: kaikki 390 px; en: p-2, p-7, p-9 390 px; fi p-2, p-7 1280 px.
 
-Polish
-- p-17 fi: kysymys has a curly apostrophe "vaa’alle", but everything else, including fi-easy, has "vaa'an". Use one apostrophe.
-- p-24 (all languages): kysymys writes `$^\circ\text{C/s}$` and the mistakes and solution write `${}^\circ\text{C/min}$`. Use `{}^\circ` in both.
+## Blocking
+(ei mitään)
+
+## Polish
+- [Minor] fi p-2 (arvo 3,013): "Tarkista, kuinka monella luvulla jaat" voi lukea "monellako jakajalla jaat". Selvempi olisi "Tarkista, millä luvulla jaat" (kuten fi-easy). Seuraava virke selventää, ja teksti on opettajan hyväksymä (B 593).

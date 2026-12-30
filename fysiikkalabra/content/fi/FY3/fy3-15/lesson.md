@@ -229,7 +229,7 @@ Toinen virhe on laskea vaiheiden hyötysuhteet yhteen tai ottaa niiden keskiarvo
 ## Tiivistelmä
 - Voimalaitos muuttaa energiaa vaihe vaiheelta energiaketjussa, ja jokaisessa vaiheessa osa siirtyy lämpönä ympäristöön.
 - Hyötysuhde on $\eta = P_\text{a}/P_\text{o}$, ja hukkalämmön teho on $P_\text{h} = P_\text{o} - P_\text{a}$.
-- Ketjun hyötysuhde on vaiheiden hyötysuhteiden tulo, $\eta = \eta_1\,\eta_2\,\eta_3$, ja se on pienempi kuin heikoimman vaiheen.
+- Ketjun hyötysuhde on vaiheiden hyötysuhteiden tulo, $\eta = \eta_1\,\eta_2\,\eta_3$, joten se on enintään heikoimman vaiheen hyötysuhde (todellisessa laitoksessa sitä pienempi).
 - Lauhdevoimalaitoksen suurin häviö on höyrykierron lauhduttimeen siirtyvä lämpö, jota lämpövoimakone ei voi kokonaan välttää. Sähköntuotannon hyötysuhde on noin $40\,\%$ (tyypillisesti $38$–$42\,\%$).
 - Yhteistuotannossa lauhduttimen lämpö johdetaan kaukolämpöverkkoon, ja kokonaishyötysuhde on $\eta_\text{kok} = (P_\text{s} + P_\text{k})/P_\text{o}$, noin 85–$90\,\%$. Sähköä saadaan silloin vähemmän.
 - Vesivoimala, tuulivoimala ja aurinkopaneeli eivät ole lämpövoimakoneita, mutta niiden hyötysuhteiden nimittäjä on virtaavan veden, tuulen tai säteilyn teho, ei ostettu polttoaine.

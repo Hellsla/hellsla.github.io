@@ -1,19 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: deae64720f3f90de
+CONTENT-HASH: d9ff7543d1d31fe6
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-5/sim.js:156–164 — the new white edge on force arrows also lies over the rectangle where N runs up through it from the bottom surface; harmless (same as before, only more visible), so no action needed unless the figure review minds it.
+- assets/sims/fy4/fy4-5/sim.js:24 — on a phone (stacked layout) with m = 40 kg the G arrow ends at y = 826 of an 830 px canvas, so the label of G is drawn over the arrowhead and past the canvas edge; the weight is hard to read — make the panel about 30 units taller or lower S slightly.
+- inquiry.json:124 — the run now ends at 12 m/s while the readout still shows a > 0, and no box says so — add "The run ends when the speed reaches 12 m/s", so it is not read as a physical top speed.
+- lesson.md:37 — "every surface the object touches (normal force and friction)": friction is not always present — "normal force and possibly friction".
+- inquiry.json:123 — "dragging the tip of the arrow": in a push the grip is at the tail — "the free end of the arrow".
 
 ## Checked
-- Read the whole packet: course goals, central contents and scope, slot, glossary terms, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, screenshot list, guardrails and docs/force-diagrams.md.
-- `git diff origin/main...HEAD -- assets/sims/fy4/fy4-5/sim.js`: only drawing changed (sky, hills, spruces, ice, shadow, runners, boards, rope/handle look, mitten, velocity-arrow halo, panel edge, rectangle gradient, arrow drawing with canvas paths). `forces()`, controls, adapter, `simState` and readout did not change.
-- New `arrow()`: the tip is still at distance L = |F|·S from the tail, so lengths stay to scale (S = 0.34 px/N). A push still ends at the handle corner. Components are still dashed with open heads, and velocity is still thin, blue, open-headed, beside the sled in the situation picture only.
-- Sim model: N = G ∓ F sin α, a = F cos α / m, no friction. The 150 N, m ≥ 20 kg limit keeps F sin α ≤ 0.75 G, so the sled never lifts off. The model box states these limits.
-- One script recomputed every number: worked example (a = 2.961 m/s², N = 71.83 N, T_y = 45.9 N, 5.46 m/s² without friction), exp-1 (F_y = 50 N, N₃₀ = 146.2 N, F_x = 86.6 N, a = 5.0 and 2.5 m/s²), pred-1 and pred-2 feedback, interpret (4.886 N, mistakes 5.9 and 6.9 N, friction 1.73 N), siirto (22.62 N; 19.62, 16.62 and 3.0 N), check-2 (51.22 N; 39.24, 61.05 and 102.4 N), check-3 (52 N, 147.7 N). All agree.
-- Exactly one correct option in kertaus, pred-1, pred-2, exp-2, virhe, hissi and check-1, and each distractor's feedback is physically right.
-- exp-1/exp-2: F, m and situation are locked and only α varies; simState gives N, Fx and a at those values.
-- Screenshots sim-1280 and exp-2-390-1: readouts match the model (a = 4.33 m/s² at 30°; N = G at 0°), and the arrows are proportional.
-- Force-diagram checklist on the worked-example SVG and on the sim: object a rectangle, correct directions, no third-law pair, no velocity drawn as a force, components dashed.
-- Hash the same at the start and at the end.
+- Full review; all 24 numbers of lesson-answers.py recomputed from the task texts with own formulas: all agree, and the texts round them correctly.
+- Simulation run at 390 and 1280 px, 96 settings each (pull/push, 3 masses, 4 forces, 4 angles): N, a and ΣF_y = 0 match the model; F sin α never exceeds G.
+- Changed run code: v grows as a·t, stops at 12 m/s, Start then restarts from rest; a, N and the forces are unaffected.
+- Experiments 1 and 2: situation, F and m locked, only α varies; table keys exist in simState; |F_y| is withheld until answered.
+- Build mode's check, read in code: 15° steps reach every angle within the 10° tolerance; order of lengths is judged sensibly.
+- Force diagrams (theory, options, error, elevator, solutions, model): causes, directions, points of application and relative lengths right; each wrong figure has only its intended error.
+- Choices: exactly one correct option each; feedback physics and numbers right, third-law pairs included.
+- Worked example, numeric solutions, common mistakes and hints: symbolic first, right equations, justified rounding.
+- Conditions stated: no friction on ice, no air drag, a_y = 0, constant velocity where used.
+- Matriculation scoring statements agree with docs/force-diagrams.md; scope stays in FY4.

@@ -36,5 +36,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-satunnaisvirhe": "Satunnaisvirhe hajottaa toistetut mittaustulokset kumpaankin suuntaan.",
+    "fy1-2": "Kuvaajan akseleille merkitään suure ja yksikkö, esimerkiksi $t$ ja $\\text{s}$."
+  }
 }

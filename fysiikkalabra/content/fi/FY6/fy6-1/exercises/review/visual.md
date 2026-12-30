@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6506e0800c86d566
-SCOPE: delta added-exercise from 4a6a45e6ddeaa9ce base 7c23a78e2fbb
+CONTENT-HASH: 078d1e12bf65e2b9
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy6-1-L1-10 Järkevyys — "siksi virtaa ei mitata elektroneina vaan ampeereina, jossa yksi $\text{A}$ on jo…" is clumsy ("jossa" has no clear referent) — "siksi virtaa ei mitata elektronien lukumääränä vaan ampeereina: yksi ampeeri on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa."
+- [Minor] solutions, task 1-13 (unchanged text), Muunnokset — the sentence after the conversion chain starts in lower case ("vastaus muutetaan lopuksi") — capitalise: "Vastaus muutetaan lopuksi kilojouleiksi".
 
 ## Checked
-- fy6-1-open-exercises-1280-7 and -8 (new task 1-10: text, choices, feedback, answer, full solution), fy6-1-stage-exercises-390-2 (closed level boxes, set still reads as one).
-- No separate 360 px capture exists; the 664 px open captures show no clipping, layout 360 check is green.
+- Delta: changed wording read in the diff and in the 1280 px captures open-exercises-1280-2 (task 1-4) and open-exercises-L3-1280-2 (task 1-20); both read naturally, no layout break.
+- Also opened: open-exercises-1280-6 and -7, L2-1280-3 and -6.
+- No 390 px capture of these solutions was opened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

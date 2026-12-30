@@ -1,26 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: fbe5e8ad28f64439
+CONTENT-HASH: 73c909c685321706
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-8/sim.js:1084–1086 — the new far hills on the horizon reach about 4 m on the scene's scale and sit behind the 0–5 m part of the pole and the lower ramps. They are pale and do not hide the track, so the heights are still read off the pole. — if a student ever reads the horizon as a height, lower `base` to about 1–1.5 m.
-- assets/sims/fy4/fy4-8/sim.js:1165 — `bar()` now skips any bar shorter than 0.5 px, and it also skips a negative length that the old `p.rect` would have drawn. In this model that never happens (F ≥ 0, so W ≤ 0, and E_p, E_k, E_mek ≥ 0 with the zero level at the floor). — add a comment in case W > 0 is ever added.
-- inquiry.json pred-3, feedback of the "kaarevalla radalla" option (carried over from the previous review) — "Pidempi rinne on myös loivempi": the 21 m arc starts at about 58° at h = 10 m, which is steeper than the 45° ramp. It is gentler only on average. — write "keskimäärin loivempi".
-- lesson.md:260 (carried over) — "kokonaisvoiman työ on $\Sigma F\, s$" is right only when ΣF is the component in the direction of motion. — refer back to the sign convention of W = F s.
+- lesson.md:121 — "Kitkan ja ilmanvastuksen tekemä negatiivinen työ kasvaa jokaisella kuljetulla metrillä": a negative quantity that "grows" is ambiguous; the Kaava section already says it exactly ("sen itseisarvo kasvaa") — "Kitkan ja ilmanvastuksen tekemän negatiivisen työn itseisarvo kasvaa …".
+- lesson-answers.py:889–897 — RK4 steps straight across the bends of the straight track (v 14.0099 m/s), while sim.js splits the step exactly (14.0071 m/s); no published number changes — use the same splitting.
 
 ## Checked
-- The whole packet: course goals and scope, slot, glossary, check results, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, the full sim.js and the guardrails. I also read `git diff origin/main...HEAD -- sim.js`: only the drawing in scene() (sky, hills, supports, rail, car, arrow) and in energy() changed. geo, step (RK4, a = −g·dy/du − F/m), restart, the controls, the adapter, simState and the readout texts are unchanged.
-- The bars keep one scale k = (zero − top)/E_mek0, with W drawn down from zero and clipped at `bot`. The zero line is now redrawn over the bars' feet. The E_mek0 dashed line is unchanged.
-- The arrow keeps its tangent direction and its length rule (∝ |v|, at least 10 px), and its head is at most 0.75 of the length, so a short arrow still points the right way. The car stays tilted along the track, with its wheels on the rail.
-- Screenshots sim-t50-1280 and sim-t50-390 were taken after the change. In both the readout agrees with the bars: E_k + E_p = E_mek = 39,24 kJ at the dashed line, and v_pohja = 14,01 m/s.
-- One script recomputed every number with my own formulas: for the sim, mgh1 − F(L1 + 2B + L2) = mgh2 with L = R·acos(1 − h/R) or h/sin45°; the lesson's numbers directly.
-  - F = 100 / 200 / 300 N: h2 8,79 / 7,66 / 6,60 m; s 47,4 / 45,9 / 44,5 m; ΔE_mek = −F s = −4,74 / −9,19 / −13,36 kJ.
-  - Straight track, F = 200 N: h2 8,37 m.
-  - v_pohja = 14,0 m/s for every mass and both tracks.
-  - Worked example −645 J, 9,90 m/s, 41 %, 27 N; siirto 4,852 m/s and its mistakes; virhe 4,17 / 6,44 / 5,42 m/s; check-2 14,69 m/s and its mistakes; hook 28,0 m/s.
-  - All match lesson-answers.py, the feedback and the model answers.
-- Every choice item has exactly one correct option, and each distractor's feedback gives the right physics. exp-1, exp-2 and exp-3 each lock the other three parameters, and simState gives vpohja, h2, s and dEm.
-- Figures: "palkit" is to scale as it says (160 − 64 = 96 px). "laakso" says it is not to scale.
-- Definitions, conditions and causality follow the guardrails: the normal force does no work, losses become internal energy (no "lämmöksi"), and conservation is stated only when resistance is neglected.
-- Hash fbe5e8ad28f64439 at the start and at the end.
+- Both blocking items of the previous report are fixed: pred-3's feedback says "keskimäärin", and the conclusion's prompt now asks where the mechanical energy goes, as its 4th criterion requires. The start from rest is stated in the theory.
+- Worked example (924.16 − 1569.6 = −645.44 J; 9.90 m/s; 41 %; 27 N), cart (36 J, 6.0 m/s), virhe (43.6 J, 4.2 and 6.4 m/s), siirto 4.852 m/s and check-2 14.69 m/s with every mistake value: recomputed with own formulas, all agree.
+- Experiment values from an independent energy balance: v 14.007 m/s; 100 N: −4.737 kJ; 200 N: s 45.94 m, h2 7.659 m, −9.188 kJ: agree with the feedback and the model answer.
+- Simulation run in the browser with eight settings (both tracks, F 0–300 N, h1 5–20 m, 400 and 800 kg): v_pohja, h2 and s agree with theory to four decimals, ΔE_mek = W within 0.04 J.
+- sim.js: Newton's second law along the track, energies from the state, W from −F s; bars to one scale; the model's limits are stated. The simulation tests' changes add assertions and loosen none.
+- Experiments 1–3 lock everything but the varied parameter, and the measured keys exist in simState.
+- Derivation of the work–energy relation, signs of work, displacement against distance, and the two meanings of W: correct, conditions stated.
+- Figures: laakso (car 2 at h/2, speeds 1 : √2, equal bar sums), tyo (directions, W signs), palkit (160 − 64 = 96), hero: correct.
+- Every choice has exactly one correct option with right feedback; exit ticket, check-3 criteria, summary and theory agree.
+- Scope within FY4; hash the same at start and end.

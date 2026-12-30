@@ -79,7 +79,7 @@
       "kind": [
         "reasoning"
       ],
-      "answer": 2.3,
+      "answer": 2.313753,
       "unit": "l",
       "tolerance": 0.02
     },
@@ -260,7 +260,7 @@
         },
         {
           "text": "Series A, because its pressure falls more slowly as the volume increases, so the gas is warmer.",
-          "feedback": "Wrong: in both series the product $pV$ stays constant, so the pressure decreases in the same way as the volume increases, in inverse proportion. How fast the pressure decreases does not tell the temperature."
+          "feedback": "Wrong: in both series the product $pV$ stays constant, so the pressure is inversely proportional to the volume. Starting from the same volume, the pressure falls faster in the series whose product $pV$ is greater, that is, in the warmer gas. A slower fall therefore does not mean a higher temperature."
         },
         {
           "text": "It cannot be deduced, because the volumes of the series are different and the pressure decreases in both.",
@@ -350,7 +350,7 @@
     {
       "id": "fy3-10-L2-10",
       "level": 2,
-      "text": "Estimate in your head the amount of substance $n$ of the air in a classroom. Estimate the room's volume from its length, width and height. Take the pressure to be $10^{5}\\,\\text{Pa}$ and the temperature room temperature, and use the equation of state $pV = nRT$ with $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. The order of magnitude means the nearest power of ten.",
+      "text": "Estimate in your head the amount of substance $n$ of the air in a classroom. Estimate the room's volume from its length, width and height. Take the pressure to be $10^{5}\\,\\text{Pa}$ and the temperature room temperature, and use the equation of state $pV = nRT$ with $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.",
       "kind": [
         "model",
         "reasoning"
@@ -361,7 +361,7 @@
       "choices": [
         {
           "text": "$10^{3}\\,\\text{mol}$",
-          "feedback": "The error: the floor area $56\\,\\text{m}^2$ is used as the volume. Then $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8.31\\cdot293\\,\\text{K}} = 2.3\\cdot10^{3}\\,\\text{mol}$. But the air fills the whole room, so the height $3\\,\\text{m}$ belongs in the volume."
+          "feedback": "The error: the floor area $56\\,\\text{m}^2$ is used as the volume. Then $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8.31\\cdot293\\,\\text{K}} = 2.3\\cdot10^{3}\\,\\text{mol}$. But the air fills the whole room, so the height $3\\,\\text{m}$ belongs in the volume. If you got about $7\\cdot10^{3}\\,\\text{mol}$, the calculation is right, but the factor is greater than $3$, so the order of magnitude is $10^{4}\\,\\text{mol}$."
         },
         {
           "text": "$10^{4}\\,\\text{mol}$",
@@ -394,7 +394,7 @@
         },
         {
           "text": "The temperature of $20\\,{}^\\circ\\text{C}$ can be put into the equation of state as it is.",
-          "feedback": "The equation holds only in kelvins: $T = 293\\,\\text{K}$. With $20$ the result would be $14.6$ times too large."
+          "feedback": "The equation holds only in kelvins: $T = 293\\,\\text{K}$. With $20$ the result would be about $15$ times too large."
         }
       ]
     }
@@ -403,7 +403,7 @@
     {
       "id": "fy3-10-L3-01",
       "level": 3,
-      "text": "At rest, a person breathes into the lungs with one inhalation air that takes up a volume of $0.55\\,\\textsf{l}$ at a temperature of $37\\,{}^\\circ\\text{C}$. The pressure of the air in the lungs is $101\\,\\text{kPa}$.\n\nHow many molecules are in one breath? The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Give the answer in the form $a \\cdot 10^{22}$. Justify why the calculation does not need information about which gases the air consists of.",
+      "text": "At rest, a person draws into the lungs, in one breath, air that takes up a volume of $0.55\\,\\textsf{l}$ at a temperature of $37\\,{}^\\circ\\text{C}$. The pressure of the air in the lungs is $101\\,\\text{kPa}$.\n\nHow many molecules are in one breath? The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Give the answer in the form $a \\cdot 10^{22}$. Justify why the calculation does not need information about which gases the air consists of.",
       "answer": 1.3,
       "unit": "· 10²²",
       "tolerance": 0.02

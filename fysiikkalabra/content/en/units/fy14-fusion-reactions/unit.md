@@ -58,7 +58,7 @@ The Sun turns hydrogen into helium in three steps, called the **proton–proton 
   <foreignObject x="197.5" y="386.5" width="205" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#e8590c">$\text{total}\ Q = 26.7\ \text{MeV}$</div></foreignObject>
 </svg>
 
-1. Two protons fuse into a deuteron, $^{2}_{1}\text{H}$. One proton turns into a neutron, so a **positron** $\text{e}^+$ and a **neutrino** $\nu$ are emitted.
+1. Two protons fuse into a deuteron, $^{2}_{1}\text{H}$. One proton turns into a neutron, so a **positron** $\text{e}^+$ and a **neutrino** $\nu$ are emitted. The positron soon meets an electron and both turn into gamma rays; the $1.44\ \text{MeV}$ in the figure, and so the total of $26.7\ \text{MeV}$, include this energy.
 2. The deuteron captures another proton and becomes helium-3; a gamma-ray photon $\gamma$ carries off energy.
 3. Two helium-3 nuclei, each from steps 1 and 2, fuse into helium-4 and give back two protons.
 
@@ -106,7 +106,9 @@ Two nuclei are both positive, so they repel each other. To fuse, they must come 
   <rect x="72" y="359.5" width="54" height="22" fill="#b2f2bb"/>
   <line x1="130" y1="112" x2="126" y2="382" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
   <line x1="74" y1="382" x2="126" y2="382" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
-  <foreignObject x="142" y="319.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{strong force}$</span></div></foreignObject>
+  <line x1="154" y1="338" x2="111" y2="361.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M102,366 L109.5,356.5 L114,365 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="158" y="319.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{strong force}$</span></div></foreignObject>
   <polyline points="130,112 133,123 135.5,133.5 138.5,143 141.5,151.5 144,159.5 147,167 150,173.5 152.5,180 155.5,186 158.5,191.5 161,197 164,201.5 167,206.5 169.5,210.5 172.5,215 175.5,218.5 178,222.5 181,226 184,229.5 186.5,232.5 189.5,235.5 192.5,238.5 195,241 198,244 201,246.5 203.5,248.5 206.5,251 209.5,253 212,255.5 215,257.5 218,259.5 220.5,261 223.5,263 226.5,265 229,266.5 232,268 235,269.5 237.5,271.5 240.5,272.5 243.5,274 246,275.5 249,277 252,278 254.5,279.5 257.5,280.5 260.5,282 263,283 266,284 269,285 271.5,286 274.5,287 277.5,288 280,289 283,290 286,291 288.5,292 291.5,293 294.5,293.5 297,294.5 300,295.5 303,296 305.5,297 308.5,297.5 311.5,298.5 314,299 317,300 320,300.5 322.5,301 325.5,302 328.5,302.5 331,303 334,303.5 337,304 339.5,305 342.5,305.5 345.5,306 348,306.5 351,307 354,307.5 356.5,308 359.5,308.5 362.5,309 365,309.5 368,310 371,310.5 373.5,311 376.5,311.5 379.5,312 382,312.5 385,313 388,313 390.5,313.5 393.5,314 396.5,314.5 399,315 402,315 405,315.5 407.5,316 410.5,316.5 413.5,316.5 416,317 419,317.5 422,317.5 424.5,318 427.5,318.5 430.5,318.5 433,319 436,319.5 439,319.5 441.5,320 444.5,320.5 447.5,320.5 450,321 453,321 456,321.5 458.5,321.5 461.5,322 464.5,322.5 467,322.5 470,323" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="138" y="92.5" width="107" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0.48\ \text{MeV}$</span></div></foreignObject>
   <foreignObject x="250" y="174" width="76" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U = \dfrac{ke^2}{r}$</span></div></foreignObject>
@@ -115,13 +117,13 @@ Two nuclei are both positive, so they repel each other. To fuse, they must come 
   <line x1="358" y1="308.5" x2="134" y2="308.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt" stroke-dasharray="8 7"/>
   <line x1="150" y1="308.5" x2="139" y2="308.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
   <path d="M126,308.5 L140,302 L140,314.5 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <foreignObject x="162" y="270" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{tunnelling}$</span></div></foreignObject>
-  <foreignObject x="325" y="320" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{fast nucleus}$</span></div></foreignObject>
+  <foreignObject x="133" y="275" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{tunnelling}$</div></foreignObject>
+  <foreignObject x="325" y="272" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{fast nucleus}$</span></div></foreignObject>
 </svg>
 
 The temperature of the Sun's core is about $15.7$ million kelvin. There, the average kinetic energy of a nucleus is only $\frac{3}{2}kT \approx 2\ \text{keV}$, more than $200$ times too little. By classical physics, practically no nucleus would ever get over the barrier, and the Sun could not shine.
 
-The answer is **quantum tunnelling**. A nucleus behaves partly like a wave, and it has a small probability of appearing on the other side of the barrier without having the energy to climb over it. George Gamow found this effect in 1928 for alpha decay, and in 1929 Robert Atkinson and Fritz Houtermans used it to calculate fusion in stars. Tunnelling is most likely for the fastest nuclei and for barriers that are low and thin, so fusion needs high temperatures, and it is easiest for the hydrogen isotopes, which have the smallest charge. Because of tunnelling, deuterium and tritium already fuse readily at collision energies of about $0.1\ \text{MeV}$, well below the $0.5\ \text{MeV}$ top of the barrier, and in a reactor plasma (about $15\ \text{keV}$) the fastest nuclei do most of the fusing.
+The answer is **quantum tunnelling**. A nucleus behaves partly like a wave, and it has a small probability of appearing on the other side of the barrier without having the energy to climb over it. In 1928 George Gamow, and independently Ronald Gurney and Edward Condon, used it to explain alpha decay, and in 1929 Robert Atkinson and Fritz Houtermans used it to calculate fusion in stars. Tunnelling is most likely for the fastest nuclei and for barriers that are low and thin, so fusion needs high temperatures, and it is easiest for the hydrogen isotopes, which have the smallest charge. Because of tunnelling, deuterium and tritium already fuse readily at collision energies of about $0.1\ \text{MeV}$, well below the $0.5\ \text{MeV}$ top of the barrier, and in a reactor plasma (about $15\ \text{keV}$) the fastest nuclei do most of the fusing.
 
 ```pysahdy
 The thermal energy of a nucleus in the Sun's core is about $2\,\text{keV}$, but the Coulomb barrier is about $0.5\,\text{MeV}$. How can the Sun still fuse nuclei?
@@ -158,11 +160,11 @@ A power plant cannot simply copy the Sun:
 | --- | --- | --- |
 | fuel | protons | D and T |
 | how hot | $1.6 \cdot 10^{7}\ \text{K}$ | $1.5 \cdot 10^{8}\ \text{K}$ |
-| density | $150\ \text{g/cm}^3$ | $10^{-6}$ of air |
+| density | $150\ \text{g/cm}^3$ | $4 \cdot 10^{-10}\ \text{g/cm}^3$ |
 | held by | gravity | magnetic fields |
 | power per $\text{m}^3$ | $280\ \text{W}$ | $0.6\ \text{MW}$ |
 
-The Sun's reaction is far too slow for a machine, and its gravity holds a dense core for billions of years. A reactor must use the fastest reaction, D–T, in a thin plasma that it can hold only for seconds or less. To make enough nuclei tunnel in that short time, the plasma must be about ten times hotter than the Sun's core, which ITER plans at about $150$ million kelvin. "Hotter than the Sun" refers to the temperature only; the Sun's core has a far higher density and pressure.
+The Sun's reaction is far too slow for a machine, and its gravity holds a dense core for billions of years. A reactor must use the fastest reaction, D–T, in a thin plasma that keeps its energy only for seconds or less. To make enough nuclei tunnel in that short time, the plasma must be about ten times hotter than the Sun's core, which ITER plans at about $150$ million kelvin. "Hotter than the Sun" refers to the temperature only; the Sun's core has a far higher density and pressure.
 
 The neutron has no charge, so magnetic fields cannot hold it: it leaves the plasma with $80\ \%$ of the energy and heats the wall around it, where its energy can be collected and where it can breed new tritium from lithium. The alpha particle is charged and stays in the plasma, keeping it hot.
 
@@ -226,7 +228,7 @@ Mark Oliphant was an Australian physicist from Adelaide. In 1927 he came to the 
 
 "The Sun fuses deuterium and tritium, like a fusion reactor." The Sun fuses ordinary hydrogen through the slow proton–proton chain. D–T fusion is chosen for reactors because it is the fastest reaction at reachable temperatures; tritium hardly exists in nature and must be made.
 
-"A reactor plasma is hotter than the Sun, so it is more extreme in every way." Only the temperature is higher. The Sun's core, $150\ \text{g/cm}^3$, is more than a hundred billion times denser than a reactor plasma, which is about a million times thinner than air, and its pressure is far higher.
+"A reactor plasma is hotter than the Sun, so it is more extreme in every way." Only the temperature is higher. The Sun's core, $150\ \text{g/cm}^3$, is more than a hundred billion times denser than a reactor plasma, and its pressure is far higher. Each cubic metre of the plasma contains about 250 000 times fewer nuclei than a cubic metre of air contains molecules.
 
 "Nuclei fuse when they have enough energy to get over the Coulomb barrier." At the temperatures of the Sun and of reactors, almost all fusions happen by tunnelling, *below* the top of the barrier.
 

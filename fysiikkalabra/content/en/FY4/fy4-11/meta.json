@@ -21,5 +21,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-kuvaajan-pinta-ala": "Reaction and braking distances are areas under the $(t, v)$ graph.",
+    "card:fy4-kitka": "On a level road, full braking gives the deceleration $a = \\mu g$.",
+    "card:fy4-impulssiperiaate": "The impulse–momentum principle links change in momentum, force and time.",
+    "card:fy4-newtonin-toinen-laki": "The deceleration and its direction follow from the equation of motion.",
+    "math:toisen-asteen-yhtalo": "From the stopping distance, the speed is solved with a quadratic equation."
+  }
 }

@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0c6b3dd791c666c6
+CONTENT-HASH: a1d4fe3234f89b60
 
-Round 3. Checked: re-read p-11, p-12, p-24, p-27 in fi, en and fi-easy (stems, options, feedback, solutions); counted figure fields in all three languages (9/28 each); catalog use unchanged since round 2.
+Delta: vain uudet 'mistakes'-kohdat (fi, en, fi-easy), B 593.
 
-All round-2 Major items are closed. p-27 no longer mentions a figure and stands as a text task. p-11 and p-12 have neutral titles (Mittauspisteiden esitys, Sovituksen kelpoisuus) and stems that ask rather than state; the student must look at the figure to choose. p-24 mistake value is now 360 with feedback that repairs the multiply-instead-of-divide slip; en and fi-easy match.
+## Blocking
+Ei ole.
 
-Figure share: p-3, 9, 10, 11, 12, 20, 21, 22, 23 = 9/28 (32 percent). Carrying clearly: p-3, 9, 10, 20, 21, 22, 23 = 7/28 (25 percent), at the minimum; p-11 and p-12 carry as judgement of a shown line and add margin.
+## Polish
+- Aiemman raportin Polish-kohta (p-11 ja p-12 kuvan hyödyntäminen), ei tarkistettu uudelleen.
 
-Polish
-- p-11 and p-12 carry the question only moderately (the polyline and the centred line are each visible at a glance); a data-reading figure task in their place would raise the real share above the minimum. Not required.
+## Checked
+p-2 (3,013), p-7 (36000), p-9 (116), p-10 (40), p-19 (0,01463). Palautteet nimeävät tarkistettavan asian (jakaja, tunti sekunneiksi, yksikkö, pinnan nousu, prosentit) ilman vastausta; kolme kieltä vastaavat toisiaan.

@@ -2,7 +2,7 @@
 
 > **Miksi** sähkölaskua ei voi päätellä pelkästä laitteen tehosta?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: keittiö. Vasemmalla on höyryävä vedenkeitin. Sen yllä kello näyttää lyhyttä aikaa. Oikealla on pieni pöytävalaisin. Sen yllä kello näyttää pitkää aikaa. Keskellä seinällä on sähkömittari. Mittarista kulkee johto laitteille." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: keittiö. Vasemmalla on höyryävä vedenkeitin. Sen vieressä kello näyttää lyhyttä aikaa. Oikealla on pieni pöytävalaisin. Sen vieressä kello näyttää pitkää aikaa. Keskellä seinällä on sähkömittari. Mittarista kulkee johto laitteille." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -22,7 +22,6 @@ Sitä, kuinka nopeasti energiaa muuntuu tai siirtyy, kutsutaan **tehoksi**. Teho
   <foreignObject x="30" y="243.5" width="211" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{televisio},\ P = 80\,\text{W}$</div></foreignObject>
   <rect x="30" y="276" width="16" height="32" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
   <foreignObject x="58" y="277.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$80\,\text{J}$</div></foreignObject>
-  <line x1="30" y1="306" x2="570" y2="306" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
 </svg>
 
 Teho ei kerro, kuinka paljon energiaa laite yhteensä käyttää. Sen kertoo vasta teho yhdessä ajan kanssa. Pieni teho pitkään voi muuntaa saman energian kuin suuri teho lyhyen hetken. Siksi sähkölaskun suuruuteen vaikuttavat sekä laitteen teho että käyttöaika.
@@ -33,7 +32,7 @@ Laite A on päällä $1\,\text{h}$ teholla $100\,\text{W}$ ja laite B $1\,\text{
 Laite A. Sen energia on $100\,\text{W} \cdot 3600\,\text{s} = 360\,\text{kJ}$. Laitteen B energia on vain $2000\,\text{W} \cdot 60\,\text{s} = 120\,\text{kJ}$.
 ```
 
-<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Neljä tuulivoimalaa meressä oranssia taivasta vasten."><figcaption>Tuulivoimaloita meressä auringonlaskun aikaan. Teho kertoo, kuinka nopeasti voimala tuottaa sähköenergiaa. Vuorokauden energia riippuu myös siitä, kuinka kauan ja kuinka kovaa tuulee.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Useita tuulivoimaloita meressä oranssia taivasta vasten."><figcaption>Tuulivoimaloita meressä auringonlaskun aikaan. Teho kertoo, kuinka nopeasti voimala tuottaa sähköenergiaa. Vuorokauden energia riippuu myös siitä, kuinka kauan ja kuinka kovaa tuulee.</figcaption></figure>
 
 ## Kaava: Teho
 Teho on muuntuneen tai siirtyneen energian ja siihen kuluneen ajan osamäärä. Energia siis jaetaan ajalla:
@@ -107,6 +106,73 @@ Sähköenergia laskutetaan kilowattitunteina (kWh). Yksi kilowattitunti on energ
 ```
 Kilowattitunti on siis energian yksikkö, ei tehon. Kaava $E = P\,t$ antaa suoraan kilowattitunteja, kun teho on kilowatteina ja aika tunteina. Silloin $\text{kW} \cdot \text{h} = \text{kWh}$.
 
+Kuvassa suorakulmion pinta-ala on energia. Pienitehoinen laite voi käyttää pitkässä ajassa yhtä paljon energiaa kuin suuritehoinen laite lyhyessä ajassa.
+
+<svg data-fig="kwh" viewBox="0 0 600 620" role="img" aria-label="Kaksi (t, P)-kuvaajaa samassa mittakaavassa. Ylemmässä 2 kW:n teho vaikuttaa puoli tuntia: suorakulmio on kapea ja korkea. Alemmassa 0,1 kW:n teho vaikuttaa kymmenen tuntia: suorakulmio on leveä ja matala. Molempien pinta-ala on 1 kWh." style="max-width:100%;font-size:24px">
+  <line x1="164" y1="260" x2="164" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="260" x2="248" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="332" y1="260" x2="332" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="416" y1="260" x2="416" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500" y1="260" x2="500" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="160" x2="500" y2="160" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="60" x2="500" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="79" y1="260" x2="514" y2="260" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,260 L513,266 L513,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="261" x2="80" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,34 L86,47 L74,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="164" y1="260" x2="164" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="154" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="248" y1="260" x2="248" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="332" y1="260" x2="332" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="416" y1="260" x2="416" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="406" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="500" y1="260" x2="500" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="483.5" y="269.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="73" y1="160" x2="80" y2="160" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="145.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="73" y1="60" x2="80" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="45.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="50" y="265.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="245.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="70" y="3.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P\ (\text{kW})$</div></foreignObject>
+  <rect x="80" y="60" width="21" height="200" fill="#ffc078" stroke="#e8590c" stroke-width="2"/>
+  <foreignObject x="207" y="105.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2\,\text{kW} \cdot 0{,}5\,\text{h} = 1\,\text{kWh}$</span></div></foreignObject>
+  <line x1="206" y1="140" x2="105" y2="160" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="164" y1="570" x2="164" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="570" x2="248" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="332" y1="570" x2="332" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="416" y1="570" x2="416" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500" y1="570" x2="500" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="470" x2="500" y2="470" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="370" x2="500" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="79" y1="570" x2="514" y2="570" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,570 L513,576 L513,564 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="571" x2="80" y2="356" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,344 L86,357 L74,357 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="164" y1="570" x2="164" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="154" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="248" y1="570" x2="248" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="332" y1="570" x2="332" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="416" y1="570" x2="416" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="406" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="500" y1="570" x2="500" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="483.5" y="579.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="73" y1="470" x2="80" y2="470" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="455.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="73" y1="370" x2="80" y2="370" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="355.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="50" y="575.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="555.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="70" y="313.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P\ (\text{kW})$</div></foreignObject>
+  <rect x="80" y="560" width="420" height="10" fill="#ffc078" stroke="#e8590c" stroke-width="2"/>
+  <foreignObject x="201" y="415.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0{,}1\,\text{kW} \cdot 10\,\text{h} = 1\,\text{kWh}$</span></div></foreignObject>
+  <line x1="206" y1="450" x2="206" y2="556" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+</svg>
+
 ```pysahdy
 Laite, jonka teho on $2\,\text{kW}$, on päällä kolme tuntia. Montako kilowattituntia sähkölaskuun tulee?
 ---
@@ -114,7 +180,7 @@ Energia saadaan, kun teho kerrotaan ajalla: $2\,\text{kW} \cdot 3\,\text{h} = 6\
 ```
 
 ### Tyypillisiä tehoja ja sähkölasku
-Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmistajien ilmoittamista tyyppiarvoista. Oikean laitteen teho on sen arvokilvessä. Jääkaapin teho on kompressorin käydessä. Kompressori ei käy koko ajan.
+Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmistajien ilmoittamista tyyppiarvoista. Oikean laitteen teho on sen arvokilvessä. Jääkaapin teho tarkoittaa tehoa silloin, kun kompressori käy. Kompressori ei käy koko ajan.
 
 | Laite | Teho |
 | --- | --- |
@@ -128,7 +194,7 @@ Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmi
 
 Moni laite käyttää energiaa myös silloin, kun se näyttää olevan pois päältä. Valmiustilan teho on tyypillisesti alle wattista muutamaan wattiin laitetta kohti. Se on pieni, mutta valmiustila kestää kaikki $8760\,\text{h}$ vuodessa.
 
-Sähkölasku on kulutettu energia kertaa yksikköhinta. Tässä luvussa käytetään pyöreää esimerkkihintaa $20\,\text{snt/kWh}$ eli $0{,}20\,\text{€/kWh}$. Hinta on samaa suuruusluokkaa kuin kotitalouden sähkön kokonaishinta vuonna 2025. Tilastokeskuksen mukaan kokonaishinta oli noin $18\,\text{snt/kWh}$, kun energia, siirto ja verot lasketaan yhteen. Esimerkkihinta on pyöristetty ylöspäin. Todellinen hinta vaihtelee sopimuksen ja vuodenajan mukaan.
+Sähkölaskun yksi osa riippuu kulutuksesta. Se on kulutettu energia kertaa yksikköhinta. Laskussa on yleensä myös perusmaksuja. Ne eivät riipu kulutuksesta. Joissakin sopimuksissa on myös tehomaksu. Se riippuu suurimmasta käytetystä tehosta. Tässä luvussa käytetään pyöreää esimerkkihintaa $20\,\text{snt/kWh}$ eli $0{,}20\,\text{€/kWh}$. Hinta on samaa suuruusluokkaa kuin kotitalouden sähkön kokonaishinta vuonna 2025. Tilastokeskuksen mukaan kokonaishinta oli noin $18\,\text{snt/kWh}$, kun energia, siirto ja verot lasketaan yhteen. Esimerkkihinta on pyöristetty ylöspäin. Todellinen hinta vaihtelee sopimuksen ja vuodenajan mukaan.
 
 ## Esimerkki
 Television teho on $80\,\text{W}$, ja se on päällä $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$ ajan. Mitä television katsominen maksaa kuukaudessa, kun sähkön hinta on $20\,\text{snt/kWh}$?
@@ -193,5 +259,5 @@ Moni luulee, että suuri teho tarkoittaa suurta energiankulutusta. Teho kertoo v
 ## Tiivistelmä
 - Teho kertoo, kuinka nopeasti energiaa muuntuu tai siirtyy: $P = \tfrac{\Delta E}{\Delta t}$. Yksikkö on watti, $1\,\text{W} = 1\,\text{J/s}$.
 - Tasaisella teholla $E = P\,t$ ja $t = E : P$. Energia–aika-kuvaajassa suoran jyrkkyys on teho.
-- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3{,}6\,\text{MJ} \end{aligned} $$. Kilowattitunti on energian yksikkö, ja sähkölasku on energia kWh kertaa yksikköhinta.
+- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3{,}6\,\text{MJ} \end{aligned} $$. Kilowattitunti on energian yksikkö, ja sähkölaskun kulutuksesta riippuva osa on energia kWh kertaa yksikköhinta.
 - Suuri teho lyhyen aikaa ja pieni teho pitkään voivat käyttää yhtä paljon energiaa. Valmiustila kuluttaa energiaa kaiken aikaa.

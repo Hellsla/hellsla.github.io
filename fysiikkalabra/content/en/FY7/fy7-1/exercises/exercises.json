@@ -14,7 +14,10 @@
       "text": "In Kuopio the magnetic flux density of the Earth's magnetic field is about $53\\,\\mu\\text{T}$, and the field points $75^\\circ$ below the horizontal. What is the horizontal component of the field in microtesla?",
       "answer": 13.7,
       "unit": "µT",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 51.19, "feedback": "You used the wrong component. Draw the triangle and mark the given angle: is the side asked for next to the angle or opposite it?"}
+      ]
     },
     {
       "id": "fy7-1-L1-03",
@@ -23,7 +26,10 @@
       "text": "At a compass the horizontal component of the Earth's magnetic field is $14\\,\\mu\\text{T}$ towards the north and the field of a magnet on the table is $48\\,\\mu\\text{T}$ towards the east. What is the horizontal total field in microtesla?",
       "answer": 50.0,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 62, "feedback": "You added the magnitudes directly. The fields are perpendicular: how do you add perpendicular vectors?"}
+      ]
     },
     {
       "id": "fy7-1-L1-04",
@@ -111,7 +117,10 @@
       ],
       "answer": 51.4,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.82, "feedback": "You used the wrong component. Draw the triangle and mark the given angle: is the side asked for next to the angle or opposite it?"}
+      ]
     },
     {
       "id": "fy7-1-L1-09",
@@ -161,15 +170,22 @@
       "text": "The field of a magnet at a compass is $25\\,\\mu\\text{T}$ towards the east, and the horizontal component of the Earth's magnetic field is $14\\,\\mu\\text{T}$ towards the north. Through how many degrees does the compass needle turn from north towards east?",
       "answer": 60.8,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 29.25, "feedback": "You divided the legs the wrong way round. Draw the triangle and mark the angle asked for: which field is opposite to it?"}
+      ]
     },
     {
       "id": "fy7-1-L2-02",
       "level": 2,
-      "text": "The magnetometer application of a smartphone shows the components of the Earth's magnetic field $B_x = 12\\,\\mu\\text{T}$, $B_y = -5.0\\,\\mu\\text{T}$ and $B_z = -48\\,\\mu\\text{T}$. The components are perpendicular to each other. What is the magnetic flux density of the Earth's magnetic field in microtesla?",
-      "answer": 49.7,
+      "text": "The magnetometer application of a smartphone shows the components of the Earth's magnetic field $B_x = 12\\,\\mu\\text{T}$, $B_y = -18\\,\\mu\\text{T}$ and $B_z = -48\\,\\mu\\text{T}$. The components are perpendicular to each other. What is the magnetic flux density of the Earth's magnetic field in microtesla?",
+      "answer": 52.65,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 78, "feedback": "You added the magnitudes directly. The fields are perpendicular: how do you add perpendicular vectors?"},
+        {"value": 21.6, "feedback": "You left out one component. The field vector has three components."}
+      ]
     },
     {
       "id": "fy7-1-L2-03",
@@ -177,7 +193,10 @@
       "text": "In Rovaniemi the vertical component of the Earth's magnetic field is about $52\\,\\mu\\text{T}$, and the field points $77^\\circ$ below the horizontal. What is the magnetic flux density of the field in microtesla?",
       "answer": 53.4,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 231.2, "feedback": "You used the wrong trigonometric function. Draw the triangle and mark the given angle: which side is the vertical component and which is the field asked for?"}
+      ]
     },
     {
       "id": "fy7-1-L2-04",
@@ -239,7 +258,7 @@
       "kind": [
         "data"
       ],
-      "answer": 70.7,
+      "answer": 74.76,
       "unit": "µT",
       "tolerance": 0.02,
       "data": {
@@ -266,7 +285,7 @@
           [
             "desk",
             "31",
-            "14",
+            "28",
             "-62"
           ]
         ]
@@ -281,7 +300,10 @@
       ],
       "answer": 65.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25.02, "feedback": "This is the faulty solution given in the task. Draw the triangle: which field is opposite to the angle?"}
+      ]
     },
     {
       "id": "fy7-1-L2-08",
@@ -290,7 +312,10 @@
       "figure": "fy7-1/sum-grid",
       "answer": 53.1,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 36.87, "feedback": "You divided the legs the wrong way round. Draw the triangle and mark the angle asked for: which field is opposite to it?"}
+      ]
     },
     {
       "id": "fy7-1-L2-09",
@@ -309,7 +334,10 @@
       "text": "A bar magnet lies on a table in the north–south direction with its north pole $\\text{N}$ towards the north. A compass is placed east of the magnet at the level of the middle of the magnet, where the field of the magnet is $25\\,\\mu\\text{T}$. The horizontal component of the Earth's magnetic field is $14\\,\\mu\\text{T}$ towards the north. Calculate the north component of the horizontal total field in microtesla, with north as the positive direction and south as the negative. Which way does the north end of the compass needle point?",
       "answer": -11,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39, "feedback": "You added the fields as if they pointed the same way. Draw the field lines: which way does the magnet's field point beside the magnet?"}
+      ]
     },
     {
       "id": "fy7-1-L3-02",

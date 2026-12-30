@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: de045e32f94a55db
+CONTENT-HASH: 5a9fadec88faa789
 
-Round 2 delta review, hints only. Ladder checked across all long tasks: hint 1 a guiding question, hint 2 the relation, hint 3 an intermediate step or a reasoning prompt.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
-Blocking: none.
+## Blocking
+none
 
-Polish: none required.
+## Polish
+none
 
-Checked:
-1. s2 c h3: terminal voltage now given as emf plus R_s I; no final value stated, work remains.
-2. s3 a/b/c h3 and s6 a h2, s7 b h2: shortened to questions; the evaluation and design parts guide the reasoning without dictating the conclusion; the rubric points are not free.
-3. s5 b h3: area conversion generalised to 1 mm^2; the answer is not given.
-4. fi-easy s3 b h1, c h1: shorter sentences, short-circuit and slope explained.
-5. All three languages say the same physics.
+## Checked
+s-tehtävän pisteytys: t = 10,4/7,5 = 1,387 h ja s = 27,7 km, laskettu; vanhaa 1,39 h -muotoa ei jäänyt jakson md- eikä json-teksteihin. figures.py:n piiri-johdinmuutos: sivun kuva on webp-kuvitus, jossa sarjapiiri on katkeamaton (katsottu); unit.md ei muuttunut. Aiemmasta deltasta: energia on W koko jaksossa (myös exit-ticket ja s6 d), jäljelle jäävät E:t ovat lähdejännitettä. en vastaa fi-lähdettä muutetuilla riveillä (pisteet, luvut, desimaalipiste).

@@ -31,7 +31,7 @@ Perustele ennusteesi fysiikan avulla. Palaat siihen johtopäätöksissä.
 
 ## Teoriaa lyhyesti
 
-Tämän työn fysiikkaa käsitellään tarkemmin moduuleissa FY6–FY8, joita ei ole vielä julkaistu Ruukkilabrassa. Tässä on se, mitä tutkimuksessa tarvitset.
+Tämän työn fysiikkaa käsitellään tarkemmin moduuleissa FY6–FY8. Tässä on se, mitä tutkimuksessa tarvitset.
 
 **Fotoni.** Valo siirtää energiaa pieninä paloina, fotoneina. Fotonin energia on
 
@@ -86,7 +86,7 @@ Jos kaikkien LEDien kynnysjännitteissä on suunnilleen sama lisäosa, esimerkik
 Ennen mittaamista päätä ja kirjaa ylös, mitä muutat, mitä mittaat ja mitä pidät vakiona. Piirrä kytkentäkaavio ja näytä kytkentä opettajalle ennen kuin kytket virran. LEDin kanssa sarjassa on aina oltava vastus, joka rajoittaa sähkövirtaa. Jos säädettävän vastuksen voi säätää nollaan, kytke sen lisäksi sarjaan kiinteä suojavastus, jonka opettaja antaa. Kirjaa myös, mistä saat LEDien aallonpituudet: ne luetaan LEDien tietolehdistä, tai mittaat ne itse spektrometrillä tai hilalla, jos sellainen on käytettävissä (katso laajennus). Älä arvaa aallonpituutta värin perusteella.
 
 ::: tuki O
-**Ohjattu.** Mittaat jokaisesta LEDistä sarjan, jossa muutat LEDin jännitettä $U$ säätämällä virtalähdettä tai säädettävää vastusta ja luet joka kerta jännitteen $U$ ja sähkövirran $I$. Kynnysjännitteen määrität myöhemmin näistä mittauksista. Käytä kaikkia opettajan antamia erivärisiä LEDejä, joiden aallonpituus tiedetään, mieluiten ainakin neljää. Mittaa jokaisesta LEDistä ainakin kahdeksan pistettä: muutama jännitteillä, joilla virtaa ei juuri kulje, ja ainakin viisi alueelta, jolla virta kasvaa jyrkästi. Vakiona pidät kytkennän, mittarit ja niiden mittausalueet sekä tavan, jolla mittaat.
+**Ohjattu.** Mittaat jokaisesta LEDistä sarjan, jossa muutat LEDin jännitettä $U$ säätämällä virtalähteen jännitettä nollasta ylöspäin ja luet joka kerta jännitteen $U$ ja sähkövirran $I$. Säädettävällä vastuksella voit hienosäätää virtaa, mutta pelkästään sillä LEDin jännitettä ei saa nollaan. Kynnysjännitteen määrität myöhemmin näistä mittauksista. Käytä kaikkia opettajan antamia erivärisiä LEDejä, joiden aallonpituus tiedetään, mieluiten ainakin neljää. Mittaa jokaisesta LEDistä ainakin kahdeksan pistettä: muutama jännitteillä, joilla virtaa ei juuri kulje, ja ainakin viisi alueelta, jolla virta kasvaa jyrkästi. Vakiona pidät kytkennän, mittarit ja niiden mittausalueet sekä tavan, jolla mittaat.
 :::
 
 ::: tuki OO
@@ -218,13 +218,13 @@ Koska $e$ ja $c$ ovat tarkkoja arvoja, Planckin vakion suhteellinen epävarmuus 
 - **Sovitusohjelman keskivirhe.** Monet ohjelmat ilmoittavat kulmakertoimen keskivirheen. Käytä sitä epävarmuutena $\Delta k$.
 - **Jyrkin ja loivin suora.** Piirrä jyrkin ja loivin suora, jotka vielä sopivat pisteisiin niiden epävarmuuksien rajoissa. Määritä niiden kulmakertoimet $k_\text{max}$ ja $k_\text{min}$ ja arvioi epävarmuus vaihteluvälin puolikkaana: $\Delta k = \dfrac{k_\text{max} - k_\text{min}}{2}$.
 
-Pisteiden epävarmuudet saat näin. Kynnysjännitteen epävarmuuden voit arvioida sovittamalla jyrkkään osaan jyrkimmän ja loivimman sopivan suoran ja katsomalla, kuinka paljon niiden leikkauskohdat eroavat. Suureen $\dfrac{1}{\lambda}$ suhteellinen epävarmuus on sama kuin aallonpituuden: $\dfrac{\Delta(1/\lambda)}{1/\lambda} = \dfrac{\Delta\lambda}{\lambda}$.
+Pisteiden epävarmuudet saat näin. Kynnysjännitteen epävarmuuden voit arvioida sovittamalla jyrkkään osaan jyrkimmän ja loivimman sopivan suoran: epävarmuus $\Delta U_\text{k}$ on niiden leikkauskohtien erotuksen puolikas. Suureen $\dfrac{1}{\lambda}$ suhteellinen epävarmuus on sama kuin aallonpituuden: $\dfrac{\Delta(1/\lambda)}{1/\lambda} = \dfrac{\Delta\lambda}{\lambda}$.
 
 Pyöristä $\Delta h$ yhteen merkitsevään numeroon ja $h$ samaan tarkkuuteen.
 :::
 
 ::: tuki O
-Ohjatussa työtavassa käytä kulmakertoimen epävarmuutena jyrkimmän ja loivimman suoran menetelmää.
+Ohjatussa työtavassa arvioi kulmakertoimen epävarmuus jyrkimmän ja loivimman suoran menetelmällä.
 :::
 
 Vertaa tulosta Planckin vakion tunnettuun arvoon $h = 6{,}626\,070\,15\cdot10^{-34}\,\text{J}\cdot\text{s}$. Laske, kuinka monta prosenttia tuloksesi poikkeaa siitä, ja tarkista, mahtuuko tunnettu arvo epävarmuusvälisi sisään.

@@ -139,7 +139,7 @@ Sähköverkko: $E_\text{häviö} = 0{,}040 \cdot 1000\,\text{MWh}$, eli $E_\text
 
 Kaukolämpöverkko: $E_\text{häviö} = 0{,}090 \cdot 300\,\text{MWh}$, eli $E_\text{häviö} = 27\,\text{MWh}$
 
-Sähköverkon häviö $40\,\text{MWh}$ on suurempi kuin kaukolämpöverkon $27\,\text{MWh}$, vaikka kaukolämpöverkon häviöprosentti on yli kaksinkertainen. Häviävä energia siirtyy lämpönä ympäristöön: sähköverkossa se on ensin muuttunut johtimissa sisäenergiaksi, kaukolämpöverkossa se siirtyy kuumasta vedestä putkien läpi. Energia ei katoa.
+Sähköverkon häviö $40\,\text{MWh}$ on suurempi kuin kaukolämpöverkon $27\,\text{MWh}$, vaikka kaukolämpöverkon häviöprosentti on yli kaksinkertainen. Häviävä energia siirtyy lämpönä ympäristöön: sähköverkossa se on ensin muuttunut johtimissa lämmöksi, kaukolämpöverkossa se siirtyy kuumasta vedestä putkien läpi. Energia ei katoa.
 
 ## fy2-7-L3-01
 **Annettu:** tarvittu energia perillä $E_\text{perille} = 600\,\text{MWh}$; häviö ennen $9{,}0\,\%$ ja jälkeen $6{,}0\,\%$ lähtevästä energiasta
@@ -252,28 +252,28 @@ $$.
 **Annettu:** siirretty teho $100\,\text{MW}$; häviöteho jännitteillä $20$, $40$, $80$ ja $160\,\text{kV}$ on $16$, $4{,}0$, $1{,}0$ ja $0{,}25\,\text{MW}$
 **Kysytty:** häviöteho $P_\text{häviö}$ jännitteellä $320\,\text{kV}$ megawatteina ja perustelu
 **Periaate:** Taulukosta etsitään säännönmukaisuus: verrataan häviötehoja peräkkäisillä jännitteillä, jotka ovat aina kaksinkertaisia edelliseen nähden. Oletetaan, että sama voimalinja ja sama siirretty teho $100\,\text{MW}$ pysyvät samoina, jolloin sama kuvio jatkuu ja seuraava arvo voidaan arvioida.
-**Kaava:** Häviöteho pienenee $k$-kertaiseksi jännitteen kaksinkertaistuessa: $k = \dfrac{P_\text{häviö,edellinen}}{P_\text{häviö,seuraava}}$, ja arvio on $P_\text{häviö,320} = \dfrac{P_\text{häviö,160}}{k}$
+**Kaava:** Kun jännite kaksinkertaistuu, häviöteho jaetaan luvulla $k$: $k = \dfrac{P_\text{häviö,edellinen}}{P_\text{häviö,seuraava}}$, ja arvio on $P_\text{häviö,320} = \dfrac{P_\text{häviö,160}}{k}$
 **Muunnokset:** Ei tarvita: jännitteet ovat kilovoltteina ja tehot megawatteina. Jännite $320\,\text{kV}$ on kaksinkertainen jännitteeseen $160\,\text{kV}$ verrattuna.
 **Sijoitus:** $k = \dfrac{16\,\text{MW}}{4{,}0\,\text{MW}} = \dfrac{4{,}0\,\text{MW}}{1{,}0\,\text{MW}} = \dfrac{1{,}0\,\text{MW}}{0{,}25\,\text{MW}} = 4{,}0$, joten $P_\text{häviö,320} = \dfrac{0{,}25\,\text{MW}}{4{,}0} = 0{,}0625\,\text{MW}$
-**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho on neljäsosa. Taulukon arvot ovat idealisoituja mallin arvoja, joissa häviöteho on kääntäen verrannollinen jännitteen neliöön. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla, ja pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu, ja häviö pienenee virtaa nopeammin: puolet pienempi virta antaa neljäsosan häviöstä.
-**Järkevyys:** Jännite kasvaa välillä $20\,\text{kV}$–$320\,\text{kV}$ kuusitoistakertaiseksi, ja häviöteho pienenee $$
+**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho on neljäsosa. Taulukon arvot ovat idealisoituja mallin arvoja, joissa häviöteho on kääntäen verrannollinen jännitteen neliöön. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla, ja pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu, ja häviö pienenee virtaa nopeammin: puolet virrasta antaa neljäsosan häviöstä.
+**Järkevyys:** Jännite kasvaa välillä $20\,\text{kV}$–$320\,\text{kV}$ kuusitoistakertaiseksi, ja häviöteho pienenee $256$. osaan, sillä $$
 \begin{aligned}
 &16\,\text{MW} : 0{,}0625\,\text{MW} \\
 &= 256
 \end{aligned}
-$$-kertaiseksi. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, kuten pitääkin, ja se jatkaa taulukon kuviota.
+$$. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, kuten pitääkin, ja se jatkaa taulukon kuviota.
 
 ## fy2-7-L2-07
 **Kysytty:** mikä vastaus korjaa väitteen ”sähkö kulkee valon nopeudella, joten häviöitä ei ole”.
-**Periaate:** Siirtohäviö syntyy, kun virta lämmittää johtimia: osa sähköenergiasta muuttuu johtimien sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Häviö ei riipu siitä, kuinka nopeasti energia siirtyy. Energia ei myöskään katoa, vaan muuttuu käyttäjälle hyödyttömään muotoon.
-**Mallivastaus:** Väite on virheellinen, koska nopeus ei kerro häviöistä. Virta lämmittää johdinta, ja tämä lämpö ei tule käyttäjälle asti, joten perille tulee vähemmän energiaa kuin lähtee. Häviö ei ole energian katoamista: sähköenergiaa muuttuu johtimen sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Sähköverkossa häviää noin $4\,\%$ lähtevästä energiasta, ja siksi korkea jännite, joka pienentää virtaa, vähentää häviötä.
+**Periaate:** Siirtohäviö syntyy, kun virta lämmittää johtimia: osa sähköenergiasta muuttuu johtimissa lämmöksi, joka siirtyy ympäristöön. Häviö ei riipu siitä, kuinka nopeasti energia siirtyy. Energia ei myöskään katoa, vaan muuttuu käyttäjälle hyödyttömään muotoon.
+**Mallivastaus:** Väite on virheellinen, koska nopeus ei kerro häviöistä. Virta lämmittää johdinta, ja tämä lämpö ei tule käyttäjälle asti, joten perille tulee vähemmän energiaa kuin lähtee. Häviö ei ole energian katoamista: sähköenergiaa muuttuu johtimessa lämmöksi, joka siirtyy ympäristöön. Sähköverkossa häviää noin $4\,\%$ lähtevästä energiasta, ja siksi korkea jännite, joka pienentää virtaa, vähentää häviötä.
 
 ## fy2-7-L3-04
-**Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $9{,}0\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
+**Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $20\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
 **Kysytty:** parhaan parannuksen lämpölaitoksella säästämä energia megawattitunteina; valinnan perustelu
 **Periaate:** Parannus pienentää häviötehoa tietyn osuuden, ja energia saadaan tehosta ja ajasta. Talon säästö on perille tulevaa lämpöä. Verkon häviö lasketaan lähtevästä energiasta, joten lämpölaitoksen säästö on talon säästö jaettuna hyötysuhteella.
 **Kaava:** $\Delta P = r\, P_\text{häviö}$, $\Delta E_\text{talo} = \Delta P\, t$ ja $\eta = \dfrac{E_\text{perille}}{E_\text{lähtö}}$, joten $\Delta E_\text{laitos} = \dfrac{\Delta E_\text{talo}}{\eta} = \dfrac{r\, P_\text{häviö}\, t}{\eta}$
-**Muunnokset:** $\eta = 100\,\% - 9{,}0\,\% = 91{,}0\,\% = 0{,}910$ ja $r$ on vähennys desimaalilukuna, esimerkiksi $50\,\% = 0{,}50$. Kilowatti kertaa tunti on suoraan kilowattitunti, ja $1000\,\text{kWh} = 1\,\text{MWh}$.
+**Muunnokset:** $\eta = 100\,\% - 20\,\% = 80\,\% = 0{,}80$ ja $r$ on vähennys desimaalilukuna, esimerkiksi $50\,\% = 0{,}50$. Kilowatti kertaa tunti on suoraan kilowattitunti, ja $1000\,\text{kWh} = 1\,\text{MWh}$.
 **Sijoitus:** A: $\Delta P = 0{,}50 \cdot 2{,}4\,\text{kW} = 1{,}2\,\text{kW}$ ja $\Delta E_\text{talo} = 1{,}2\,\text{kW} \cdot 5000\,\text{h} = 6000\,\text{kWh}$. B: $$
 \begin{aligned}
 &0{,}40 \cdot 1{,}8\,\text{kW} \cdot 5000\,\text{h} \\
@@ -284,17 +284,17 @@ $$. C: $$
 &0{,}60 \cdot 1{,}5\,\text{kW} \cdot 5000\,\text{h} \\
 &= 4500\,\text{kWh}
 \end{aligned}
-$$. Eniten säästää A, ja $\Delta E_\text{laitos} = \dfrac{0{,}50 \cdot 2{,}4\,\text{kW} \cdot 5000\,\text{h}}{0{,}910} = \dfrac{6{,}0\,\text{MWh}}{0{,}910} = 6{,}593\,\text{MWh}$
-**Vastaus:** $6{,}6\,\text{MWh}$, kaksi merkitsevää numeroa kuten häviötehossa $2{,}4\,\text{kW}$. Valinta: ulkoseinien eristys, koska seinien häviöteho on suurin ja sen vähennys $50\,\%$ on suuri, joten säästö $6000\,\text{kWh}$ ohittaa parannukset B ($3600\,\text{kWh}$) ja C ($4500\,\text{kWh}$).
+$$. Eniten säästää A, ja $\Delta E_\text{laitos} = \dfrac{0{,}50 \cdot 2{,}4\,\text{kW} \cdot 5000\,\text{h}}{0{,}80} = \dfrac{6{,}0\,\text{MWh}}{0{,}80} = 7{,}5\,\text{MWh}$
+**Vastaus:** $7{,}5\,\text{MWh}$, kaksi merkitsevää numeroa kuten häviötehossa $2{,}4\,\text{kW}$. Valinta: ulkoseinien eristys, koska seinien häviöteho on suurin ja sen vähennys $50\,\%$ on suuri, joten säästö $6000\,\text{kWh}$ ohittaa parannukset B ($3600\,\text{kWh}$) ja C ($4500\,\text{kWh}$).
 
-Laitoksen lisäsäästö on tämän mallin tulos: se seuraa oletuksesta, että verkon häviö on aina $9{,}0\,\%$ lähtevästä energiasta. Todellisen putken häviö riippuu pääasiassa sen lämpötilasta eikä juuri yhden talon tarpeesta, joten käytännössä lisäsäästö voi olla pienempi. Mallissa laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi: kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen matkalla häviävän osan. Parannus kannattaa kohdistaa suurimpaan häviöön, ja päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
+Laitoksen lisäsäästö on tämän mallin tulos: se seuraa oletuksesta, että verkon häviö on aina $20\,\%$ lähtevästä energiasta. Todellisen putken häviö riippuu pääasiassa sen lämpötilasta eikä juuri yhden talon tarpeesta, joten käytännössä lisäsäästö voi olla pienempi. Mallissa laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi: kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen matkalla häviävän osan. Parannus kannattaa kohdistaa suurimpaan häviöön, ja päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
 
 **Järkevyys:** Verkon häviön osuus säästöstä on $$
 \begin{aligned}
-&6{,}593\,\text{MWh} - 6{,}0\,\text{MWh} \\
-&= 0{,}593\,\text{MWh}
+&7{,}5\,\text{MWh} - 6{,}0\,\text{MWh} \\
+&= 1{,}5\,\text{MWh}
 \end{aligned}
-$$, ja $0{,}593\,\text{MWh} : 6{,}593\,\text{MWh} = 0{,}090 = 9{,}0\,\%$, kuten verkon häviö. Talon kokonaishäviöteho $8{,}0\,\text{kW}$ on yli $1{,}2\,\text{kW}$, joten säästö on järkevä osa siitä.
+$$, ja $1{,}5\,\text{MWh} : 7{,}5\,\text{MWh} = 0{,}20 = 20\,\%$, kuten verkon häviö. Talon kokonaishäviöteho $8{,}0\,\text{kW}$ on yli $1{,}2\,\text{kW}$, joten säästö on järkevä osa siitä.
 
 ## fy2-7-L3-05
 **Annettu:** taulukosta jaksojen kestot $7$, $5$, $7$ ja $5\,\text{h}$, syöttötehot $18$, $42$, $50$ ja $66\,\text{MW}$ sekä häviöosuudet $1{,}5\,\%$, $3{,}5\,\%$, $4{,}2\,\%$ ja $5{,}5\,\%$
@@ -358,7 +358,7 @@ $$ vastaa summaa $42{,}09\,\text{MWh}$.
 $$\begin{aligned} E &= 11\,603\,\text{MW} \cdot 1\,\text{h} \\ &= 11\,603\,\text{MWh} \\ &= 11{,}603\,\text{GWh} \end{aligned}$$
 
 a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$, ja nettotuonti on $210\,\text{MW}$. c) Tuulivoima $p = 5571\,\text{MW} : 11\,341\,\text{MW} = 0{,}491$ ja ydinvoima $p = 2594\,\text{MW} : 11\,341\,\text{MW} = 0{,}229$.
-**Vastaus:** b) $E \approx 11{,}6\,\text{GWh}$, kolme merkitsevää numeroa. Aika $1\,\text{h}$ on tarkka, mutta reaaliaikaisten mittausten pieni epätarkkuus näkyy kohdan a) erona $262\,\text{MW} - 210\,\text{MW} = 52\,\text{MW}$ eli noin $0{,}45\,\%$ kulutuksesta, joten useampaan numeroon luotettaminen ei ole perusteltua.
+**Vastaus:** b) $E \approx 11{,}6\,\text{GWh}$, kolme merkitsevää numeroa. Aika $1\,\text{h}$ on tarkka, mutta reaaliaikaisten mittausten pieni epätarkkuus näkyy kohdan a) erona $262\,\text{MW} - 210\,\text{MW} = 52\,\text{MW}$ eli noin $0{,}45\,\%$ kulutuksesta, joten useampaan numeroon luottaminen ei ole perusteltua.
 
 Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ tuotantoa suurempi. Nettotuonti $210\,\text{MW}$ on lähes yhtä suuri kuin tämä erotus; jäljelle jäävä $52\,\text{MW}$ on reaaliaikaisten mittausten pieniä eroja. c) Tuulivoiman osuus on noin $49\,\%$ ja ydinvoiman noin $23\,\%$ tuotannosta. Nämä ovat yhden hetken osuuksia, eivät vuoden keskiarvoja.
 **Järkevyys:** Tulos on $11\,603\,\text{MWh}$, ja $1\,\text{GWh} = 1000\,\text{MWh}$, joten yksikkömuunnos on oikein. Osuuksien $0{,}491$ ja $0{,}229$ summa on alle $1$, kuten pitää, koska muita tuotantomuotoja on lisäksi. Malli olettaa, että teho pysyy tunnin ajan samana, mutta kulutus muuttuu koko ajan, joten tulos on arvio.
@@ -382,4 +382,4 @@ Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ tuotantoa suurempi
 
 **Vastaus:** $10^{10}\,\text{J}$.
 
-**Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii tavalliseen asuntoon. Joule on pieni yksikkö: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa tarvitaan kymmeniä gigajoulea.
+**Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii suureen asuntoon. Joule on pieni yksikkö: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa kertyy parikymmentä gigajoulea (noin $16\,\text{GJ}$).

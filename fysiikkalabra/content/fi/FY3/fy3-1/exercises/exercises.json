@@ -172,9 +172,9 @@
     {
       "id": "fy3-1-L2-02",
       "level": 2,
-      "text": "Kananmunan massa on $60\\,\\text{g}$. Mikä on sen paino Maassa newtoneina?",
-      "answer": 0.59,
-      "unit": "N",
+      "text": "Kananmunan massa on $60\\,\\text{g}$. Kuinka monta kananmunaa painaa Kuussa ($g = 1{,}62\\,\\text{m/s}^2$) yhtä paljon kuin yksi kananmuna Maassa?",
+      "answer": 6.1,
+      "unit": "",
       "tolerance": 0.02
     },
     {

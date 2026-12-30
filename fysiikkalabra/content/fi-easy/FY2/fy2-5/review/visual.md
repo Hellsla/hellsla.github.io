@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d51611d0871a2502
+CONTENT-HASH: 6a539ceb756cfc2e
 
 ## Blocking
 
-
 ## Polish
-- none
+- [Minor] Pohjatiedot, `1 kWh = 3,6 MJ` item (390/1280 px) — the formula-only link gets no visible underline under KaTeX, unlike the other links, so only its colour shows it is a link — add a few words, e.g. "Yksi kilowattitunti on $1\,\text{kWh} = 3{,}6\,\text{MJ}$".
 
 ## Checked
-- Delta (Ennusta 2 prompt, choices, feedback; example text): fy2-5-open-ennusta-1280-1 (fi-easy).
-- Changed text is simple Finnish, quantities in LaTeX, feedback boxes render intact.
+- Own captures of the freshly built preview/fi-easy/fy2-5.html (packet captures stale): Prior knowledge box at 390 and 1280 px (two separate items, no stray parentheses, targets fy2-2 and fy2-3); no horizontal overflow or KaTeX errors.
+- 390 px: changed kWh hint, pellet model answer opened (formulas fit).
+- lesson.md change is a figure's aria-label only (read in the diff): nothing visual.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

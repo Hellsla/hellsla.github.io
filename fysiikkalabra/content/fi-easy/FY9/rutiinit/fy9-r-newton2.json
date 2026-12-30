@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "nimi": "Newtonin II laki",
+ "variantit": {
+  "n2-f": {
+   "tilanne": {
+    "karry": "Ostoskärryn massa on ${{m}}\\,\\text{kg}$. Se kiihtyy tasaisella lattialla kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$.",
+    "pyora": "Pyöräilijän ja pyörän yhteismassa on ${{m}}\\,\\text{kg}$. Hän lähtee liikkeelle kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$.",
+    "juoksija": "Juoksijan massa on ${{m}}\\,\\text{kg}$. Hän kiihdyttää lähdössä kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske kokonaisvoima yksikössä $\\text{N}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $a={{ak}}\\,\\text{m/s}^{2}$. Kysytty: kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$.",
+    "**Periaate.** Newtonin II lain mukaan kokonaisvoima on massa kertaa kiihtyvyys. Kokonaisvoima on kaikkien kappaleeseen vaikuttavien voimien summa.",
+    "**Kaava.** $\\Sigma F=ma$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kiihtyvyys yksikössä $\\text{m/s}^{2}$.",
+    "**Laskeminen.** $\\Sigma F={{m}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}$",
+    "**Vastaus.** $\\Sigma F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pienempi kuin saman massan paino, koska kiihtyvyys on pienempi kuin $g$."
+   ]
+  },
+  "n2-a": {
+   "tilanne": {
+    "karry": "Ostoskärryn massa on ${{m}}\\,\\text{kg}$. Siihen vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ liikkeen suuntaan.",
+    "pyora": "Pyöräilijän ja pyörän yhteismassa on ${{m}}\\,\\text{kg}$. Heihin vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ liikkeen suuntaan.",
+    "kelkka": "Lapsen ja kelkan yhteismassa on ${{m}}\\,\\text{kg}$. Heihin vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ liikkeen suuntaan."
+   },
+   "kysymys": "Laske kiihtyvyys yksikössä $\\text{m/s}^{2}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Sigma F={{fk}}\\,\\text{N}$, $m={{m}}\\,\\text{kg}$. Kysytty: kiihtyvyys $a$ yksikössä $\\text{m/s}^{2}$.",
+    "**Periaate.** Newtonin II lain mukaan kiihtyvyys on kokonaisvoima jaettuna massalla. Suuri kokonaisvoima antaa suuren kiihtyvyyden. Suuri massa antaa pienen kiihtyvyyden.",
+    "**Kaava.** $\\Sigma F=ma\\ \\Rightarrow\\ a=\\dfrac{\\Sigma F}{m}$",
+    "**Muunnokset.** Ei tarvita: voima on newtoneina ja massa kilogrammoina.",
+    "**Laskeminen.** $a=\\dfrac{ {{fk}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }$",
+    "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima. Kiihtyvyys on pienempi kuin $g$."
+   ]
+  },
+  "n2-m": {
+   "tilanne": {
+    "karry": "Ostoskärryyn vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$. Kärry kiihtyy kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$.",
+    "pyora": "Pyöräilijään ja pyörään vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$. He kiihtyvät kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$.",
+    "kelkka": "Lapseen ja kelkkaan vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$. He kiihtyvät kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske kappaleen massa yksikössä $\\text{kg}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Sigma F={{fk}}\\,\\text{N}$, $a={{ak}}\\,\\text{m/s}^{2}$. Kysytty: massa $m$ yksikössä $\\text{kg}$.",
+    "**Periaate.** Newtonin II lain mukaan $\\Sigma F=ma$. Kun kokonaisvoima ja kiihtyvyys tunnetaan, massa on kokonaisvoima jaettuna kiihtyvyydellä.",
+    "**Kaava.** $\\Sigma F=ma\\ \\Rightarrow\\ m=\\dfrac{\\Sigma F}{a}$",
+    "**Muunnokset.** Ei tarvita: voima on newtoneina ja kiihtyvyys yksikössä $\\text{m/s}^{2}$.",
+    "**Laskeminen.** $m=\\dfrac{ {{fk}}\\,\\text{N} }{ {{ak}}\\,\\text{m/s}^{2} }$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $ma={{a}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima."
+   ]
+  },
+  "n2-kn": {
+   "tilanne": {
+    "auto": "Henkilöauton massa on ${{m}}\\,\\text{t}$. Se kiihtyy kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$.",
+    "kuorma": "Kuormatun kuorma-auton massa on ${{m}}\\,\\text{t}$. Se kiihtyy kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$.",
+    "juna": "Junan massa on ${{m}}\\,\\text{t}$. Se kiihtyy kiihtyvyydellä ${{ak}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske kokonaisvoima yksikössä $\\text{kN}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{t}$, $a={{ak}}\\,\\text{m/s}^{2}$. Kysytty: kokonaisvoima $\\Sigma F$ yksikössä $\\text{kN}$.",
+    "**Periaate.** Newtonin II lain mukaan kokonaisvoima on massa kertaa kiihtyvyys. Kokonaisvoima on kaikkien kappaleeseen vaikuttavien voimien summa.",
+    "**Kaava.** $\\Sigma F=ma$",
+    "**Muunnokset.** Massa on tonneina ja tulos halutaan kilonewtoneina: $1\\,\\text{t}=1000\\,\\text{kg}$ ja $1\\,\\text{kN}=1000\\,\\text{N}$.",
+    "**Laskeminen.** $\\Sigma F={{m}}\\cdot1000\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
+    "**Vastaus.** $\\Sigma F={{a}}\\,\\text{kN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pienempi kuin saman kappaleen paino, koska kiihtyvyys on pienempi kuin $g$."
+   ]
+  }
+ },
+ "virheet": {
+  "n2-f-summa": "Massan ja kiihtyvyyden summa ei ole voima. Newtonin II laki on $\\Sigma F=ma$: kerro massa kiihtyvyydellä.",
+  "n2-f-jaettu": "Massaa ei jaeta kiihtyvyydellä. Kokonaisvoima on massan ja kiihtyvyyden tulo: $\\Sigma F=ma$.",
+  "n2-f-kaanteinen": "Kiihtyvyyttä ei jaeta massalla, kun lasketaan voimaa. Kokonaisvoima on massan ja kiihtyvyyden tulo: $\\Sigma F=ma$.",
+  "n2-a-kerrottu": "Voimaa ei kerrota massalla. Kiihtyvyys saadaan jakamalla kokonaisvoima massalla: $a=\\Sigma F/m$.",
+  "n2-a-kaanteinen": "Jakolasku meni väärin päin. Kiihtyvyys on kokonaisvoima jaettuna massalla, ei massa jaettuna voimalla: $a=\\Sigma F/m$.",
+  "n2-m-kerrottu": "Voimaa ei kerrota kiihtyvyydellä. Massa saadaan jakamalla kokonaisvoima kiihtyvyydellä: $m=\\Sigma F/a$.",
+  "n2-m-kaanteinen": "Jakolasku meni väärin päin. Massa on kokonaisvoima jaettuna kiihtyvyydellä, ei kiihtyvyys jaettuna voimalla: $m=\\Sigma F/a$.",
+  "n2-kn-ei-kn": "Tulos on newtoneina. Kun vastaus halutaan kilonewtoneina, jaa tuhannella: $1\\,\\text{kN}=1000\\,\\text{N}$.",
+  "n2-kn-t-kg": "Tonni on $1000\\,\\text{kg}$, ei $1\\,\\text{kg}$. Muuta massa kilogrammoiksi ennen laskua: $1\\,\\text{t}=1000\\,\\text{kg}$."
+ }
+}

@@ -17,7 +17,7 @@ Käytä omaa tapaasi, kuten luonnosta, lyhyttä videota tai sarjakuvaa, kunhan p
 
 ### Haasta itsesi
 
-Kirjaa yksi päätös ja sen perustelu sekä yksi mittaus taulukkona yksiköineen. Arviointikriteerit ovat alla Opi lisää -osassa.
+Kirjaa yksi päätös ja sen perustelu sekä yksi mittaus taulukkona yksikköineen. Arviointikriteerit ovat alla Opi lisää -osassa.
 
 ## Haaste
 
@@ -59,7 +59,7 @@ Kriteerit sopivat kaikenlaisiin projekteihin: laitteisiin, käsitöihin, muotoil
 4. Testaus ja kehittäminen
     - Alkava: kerrotaan, toimiko prototyyppi.
     - Kehittyvä: testi on tehty, mutta sitä ei verrata onnistumisen mittariin.
-    - Hyvä: testit tehdään onnistumisen mittarilla, ja tulokset on kirjattu. Mittaukset ovat taulukossa yksiköineen ja toistettuina, kun niitä on. Laadullinen testi, esimerkiksi käyttäjän kokeilu tai kuuntelu, on kuvattu niin, että sen voi toistaa.
+    - Hyvä: testit tehdään onnistumisen mittarilla, ja tulokset on kirjattu. Mittaukset ovat taulukossa yksikköineen ja toistettuina, kun niitä on. Laadullinen testi, esimerkiksi käyttäjän kokeilu tai kuuntelu, on kuvattu niin, että sen voi toistaa.
     - Erinomainen: testitulokset tai palaute johtavat perusteltuun muutokseen, ja muutoksen vaikutus testataan uudelleen samalla tavalla. Myös muutos, joka ei parantanut, kelpaa, kun syy pohditaan.
 5. Dokumentointi
     - Alkava: merkintöjä on harvoin, ja ne on kirjoitettu jälkikäteen.
@@ -103,7 +103,7 @@ Opettaja kertoo, mitä koulun palvelua päiväkirjaan käytetään.
 2. Kirjoita ongelma ja käyttäjä. Kuka tarvitsee ratkaisua, ja miten tiedät sen? Kirjaa myös onnistumisen mittari: mitä mittaamalla tiedät projektin lopussa, onnistuitko.
 3. Tee merkintä jokaisen tunnin lopussa. Varaa siihen viisi minuuttia. Kirjaa päivämäärä, tunnin tavoite, tehty työ, tehdyt päätökset perusteluineen, ongelmat ja seuraava askel.
 4. Ota kuvia työn aikana. Kirjoita jokaiselle kuvalle kuvateksti, joka kertoo, mitä kuvassa näkyy ja miksi kuva on otettu.
-5. Kirjaa mittaukset taulukkoon yksiköineen. Kerro, millä mittasit ja kuinka monta kertaa toistit mittauksen.
+5. Kirjaa mittaukset taulukkoon yksikköineen. Kerro, millä mittasit ja kuinka monta kertaa toistit mittauksen.
 6. Kun jokin epäonnistuu, kirjaa mitä tapahtui, mikä oli todennäköinen syy ja mitä muutat. Älä poista epäonnistuneita kokeiluja päiväkirjasta.
 7. Merkitse lähteet heti, kun käytät niitä: ohjeet, koodin osat, 3D-mallit ja kuvat. Merkitse myös niiden lisenssi, jos se on tiedossa.
 8. Lukekaa päiväkirja kerran viikossa yhdessä läpi. Tarkistakaa, löytyykö jokaiselta tunnilta merkintä ja näkyykö kaikkien osuus.

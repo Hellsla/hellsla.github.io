@@ -1,7 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 57ee233b02906b58
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: ce2a6c7145925781
 
-1. Blocking: none
-   Polish: box 1 asks two unrelated things (minutes and ITER vs CEA); split or keep one. The premier-etage box probably repeats the plan task; acceptable.
-2. Checked: each added box for answerability from the preceding paragraph, one idea, short, question last, answer teaches the reason, position (not inside derivation, worked example or list; not pre-empting the next paragraph), duplication with inquiry.json, reading level.
+## Blocking
+None.
+
+## Polish
+- (carried over) Stop and think box 1 asks two unrelated things (minutes, and ITER versus CEA).
+- (carried over, not re-checked) the premier étage box probably repeats the plan task.
+
+## Checked
+Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the listening phrases, the gap-fill lines about the conference room with feedback, the country note, and compared the directions with the plan's description and match task: "la deuxième porte" on the left now fits the library, and "tout droit, au bout du couloir" fits the conference room. Saw the phrases at 360 px.

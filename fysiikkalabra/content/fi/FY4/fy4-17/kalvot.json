@@ -1,0 +1,135 @@
+{
+  "title": "Noste",
+  "calc": {"Vs4": "0.640/1000*10000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 17", "fig": "kalvo/title",
+     "keys": ["**Noste** $\\qf{\\overline{F}_\\text{noste}}$ ylöspäin", "**Arkhimedeen laki**", "**Kelluminen** ja uppoaminen"],
+     "notes": "Paljasta ensin paino, sitten noste. Kysy: mikä voima pitää kuution pinnalla?"},
+
+    {"type": "kokeile", "id": "simu", "title": "Uppoaako kuutio vai kelluuko se?", "poster": "fy4-17/ydin",
+     "notes": "Käytä tässä koivua, mäntyä ja jäätä. Kysy ennen käynnistystä, mitä kuutiolle käy. Alumiinin voit näyttää kalvon 3 jälkeen."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Alumiinikappale vapautetaan veden alla. Mikä voimakuvio?",
+     "left": [
+       {"p": "Heti vapautushetkellä: nopeus nolla, vain paino ja noste, ei veden vastusta.", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-c"}, {"fig": "kalvo/opt-b", "right": true}, {"fig": "kalvo/opt-d"}], "crop": "30 10 260 340", "f": false},
+       {"p": "**C:** vesi työntää kappaletta ylös, mutta noste on painoa pienempi, joten kappale alkaa upota."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee. Kysy erikseen: kohdistuuko uppoavaan kappaleeseen noste?"},
+
+    {"type": "muistiinpano", "id": "noste", "title": "Noste", "cols": "c46",
+     "left": [
+       {"p": "Nesteessä tai kaasussa aine painaa kappaletta joka puolelta.", "f": false},
+       {"p": "Syvemmällä paine on suurempi: alapinnan voima on suurempi kuin yläpinnan."},
+       {"p": "Sivuvoimat kumoavat toisensa."},
+       {"p": "Jäljelle jää **noste** $\\qf{\\overline{F}_\\text{noste}}$. Levossa olevassa nesteessä se osoittaa **pystysuoraan ylös**."}
+     ],
+     "right": [{"fig": "kalvo/pressure", "f": false}],
+     "notes": "Kysy: miksi sivuvoimat kumoavat toisensa? (Sama syvyys, sama paine.) Kuvan nuolet näyttävät vain paineen kasvua syvyyden mukana."},
+
+    {"type": "muistiinpano", "id": "arkhimedes", "title": "Arkhimedeen laki", "cols": "c46",
+     "left": [
+       {"p": "Noste on kappaleen **syrjäyttämän** nesteen tai kaasun paino.", "f": false},
+       {"math": "\\qf{F_\\text{noste}} = \\rho_\\text{neste}\\,V_\\text{syrj}\\,g", "main": true},
+       {"p": "$\\rho_\\text{neste}$: nesteen tai kaasun tiheys"},
+       {"p": "$V_\\text{syrj}$: nesteen sisällä olevan osan tilavuus"},
+       {"p": "Ei riipu kappaleen aineesta eikä painosta."}
+     ],
+     "right": [{"fig": "kalvo/lump", "f": false}],
+     "notes": "Perustelu: vesimöhkäle pysyy paikallaan, koska ympäröivä vesi kannattelee sen painon. Sama voima kohdistuu mihin tahansa samanmuotoiseen kappaleeseen."},
+
+    {"type": "pohdi", "id": "syvyys", "title": "Sama kuutio syvemmällä: muuttuuko noste?",
+     "left": [
+       {"p": "Jäykkä metallikuutio on kokonaan veden alla kahdella syvyydellä. Sen tilavuus ei muutu.", "f": false},
+       {"p": "Paine kasvaa **yhtä paljon** sekä ylä- että alapinnalla.", "f": "eq"},
+       {"p": "$V_\\text{syrj} = V$ pysyy samana, joten **noste ei muutu**."}
+     ],
+     "right": [{"fig": "kalvo/depth", "f": false}],
+     "notes": "Kysy ensin ja anna äänestää: kasvaako, pieneneekö, pysyykö? Todellisuudessa vesi on lähes kokoonpuristumatonta."},
+
+    {"type": "muistiinpano", "id": "saanto", "title": "Uppoaa, kelluu vai nousee?", "cols": "c46",
+     "left": [
+       {"p": "Vain paino ja noste (ei lankaa, pohjaa eikä veden vastusta):", "f": false},
+       {"p": "$\\qf{F_\\text{noste}} < \\qf{G}$: kappale **uppoaa**."},
+       {"p": "$\\qf{F_\\text{noste}} > \\qf{G}$: kokonaan veden alla oleva kappale **nousee**."},
+       {"p": "$\\qf{F_\\text{noste}} = \\qf{G}$: levossa oleva kappale **kelluu** osittain upoksissa."}
+     ],
+     "right": [{"fig": "kalvo/states", "crop": "-15 0 600 540", "f": false}],
+     "notes": "Nousevan kappaleen noste pienenee, kun se työntyy pinnan yläpuolelle, kunnes se on painon suuruinen. Uppoavan ja nousevan kuvat ovat hetkeltä, jolloin veden vastus on pieni."},
+
+    {"type": "tilanne", "id": "kelluva", "title": "Kuinka suuri osa on veden alla?", "cols": "c46",
+     "left": [
+       {"p": "Kappale kelluu levossa: vain paino ja noste.", "f": false},
+       {"math": "\\qf{F_\\text{noste}} = \\qf{G}"},
+       {"math": "\\rho_\\text{neste}V_\\text{syrj}g = \\rho_\\text{kappale}Vg"},
+       {"math": "\\frac{V_\\text{syrj}}{V} = \\frac{\\rho_\\text{kappale}}{\\rho_\\text{neste}}", "main": true},
+       {"p": "Kelluu vain, jos $\\rho_\\text{kappale} < \\rho_\\text{neste}$."}
+     ],
+     "right": [{"fig": "kalvo/floating", "f": false}],
+     "notes": "Kysy: mitä osuudelle käy, jos sama puu on merivedessä? (Meri on tiheämpää, osuus pienenee.)"},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Kelluva puukuutio", "box": "Esimerkki 1", "cols": "c64",
+     "left": [
+       {"p": "Puinen kuutio, jonka sivu on $10{,}0\\,\\text{cm}$ ja massa $0{,}640\\,\\text{kg}$, kelluu levossa vedessä ($\\rho = 1000\\,\\text{kg/m}^3$).", "f": false},
+       {"p": "**a)** Kuinka suuri osa kuution tilavuudesta on veden alla?", "f": false},
+       {"p": "**b)** Kuinka syvällä alapinta on veden pinnan alapuolella?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/cube", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: kelluva puukuutio", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"h": "a) Levossa, vain paino ja noste"},
+       {"math": "\\rho g V_\\text{syrj} = mg \\Rightarrow V_\\text{syrj} = \\frac{m}{\\rho}"},
+       {"math": "V_\\text{syrj} = \\frac{0{,}640\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = {n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3"},
+       {"math": "\\frac{V_\\text{syrj}}{V} = \\frac{{n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3}{(0{,}100\\,\\text{m})^3} = {n:ex-frac:3}"},
+       {"h": "b) Kuutio on tasapaksu"},
+       {"math": "h = \\frac{V_\\text{syrj}}{L^2} = \\frac{{n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3}{(0{,}100\\,\\text{m})^2} = {n:ex-h:3}\\,\\text{cm}"},
+       {"answer": "Veden alla on ${n:ex-frac:3}$ tilavuudesta, $h = {n:ex-h:3}\\,\\text{cm}$."}
+     ],
+     "right": [{"fig": "kalvo/cube-fbd", "f": false}],
+     "notes": "Järkevyys: kuution tiheys on 640 kg/m³, pienempi kuin veden, joten sen pitääkin kellua."},
+
+    {"type": "pohdi", "id": "laiva", "title": "Miksi teräslaiva kelluu mutta teräskuula uppoaa?",
+     "left": [
+       {"fig": "fy4-17/hero", "crop": "90 68 1060 472", "f": false},
+       {"p": "Laivan runko on **ontto**: laiva syrjäyttää valtavan määrän vettä."},
+       {"p": "Keskitiheys (massa jaettuna rungon koko tilavuudella, ilma mukana) on pienempi kuin veden."}
+     ],
+     "notes": "Teräs on tiheämpää kuin vesi. Kysy: mitä tapahtuu, jos runkoon tulee reikä ja ilman tilalle vettä?"},
+
+    {"type": "tilanne", "id": "ilma", "title": "Noste ilmassa: pallo katossa", "cols": "c46",
+     "left": [
+       {"p": "Myös ilma aiheuttaa nosteen $\\rho_\\text{ilma}Vg$.", "f": false},
+       {"p": "Heliumpallo on levossa kattoa vasten: katto työntää sitä alas. $G$: pallon ja heliumin paino."},
+       {"math": "\\qf{F_\\text{noste}} = \\qf{G} + \\qf{N}"},
+       {"p": "Ihmisen ($0{,}070\\,\\text{m}^3$) noste on vain noin ${n:person-Fn:1}\\,\\text{N}$, paino noin ${n:person-G:2}\\,\\text{N}$."}
+     ],
+     "right": [{"fig": "kalvo/balloon", "f": false}],
+     "notes": "Kysy: miksi et huomaa ilman nostetta? Heliumpallo nousee, koska noste on suurempi kuin pallon ja heliumin paino yhteensä."},
+
+    {"type": "tilanne", "id": "lanka", "title": "Kivi langan varassa vedessä", "cols": "c46",
+     "left": [
+       {"p": "Kivi on levossa kokonaan veden alla.", "f": false},
+       {"math": "\\qf{T} + \\qf{F_\\text{noste}} = \\qf{G}", "f": "fbd"},
+       {"math": "\\qf{T} = \\qf{G} - \\qf{F_\\text{noste}}"},
+       {"p": "Lanka kannattelee painoa pienemmällä voimalla: **jousivaaka näyttää vähemmän** kuin ilmassa."}
+     ],
+     "right": [{"fig": "kalvo/hang", "f": false}],
+     "notes": "Ilman noste jätetään pois. Pyydä piirtämään voimakuvio ennen paljastusta."},
+
+    {"type": "kokeile", "id": "simu2", "start": {"Kappaleen aine": 7800}, "title": "Vaihda neste: kelluuko teräs?", "poster": "fy4-17/ydin",
+     "notes": "Valitse teräs ja kokeile vettä ja elohopeaa. Sano tiheydet: teräs 7800, vesi 1000 ja elohopea 13 530 kg/m³. Kysy ennuste ennen käynnistystä ja perustelu tiheyksillä. Elohopeassa teräksestä on upoksissa noin 58 %."},
+
+    {"type": "pohdi", "id": "kertaus", "title": "Kertaus: mikä väitteessä on vikana?", "cols": "c64",
+     "left": [
+       {"p": "1. \"Kevyt kelluu, raskas uppoaa.\"", "f": false},
+       {"p": "**Ratkaisee tiheys**, ei paino."},
+       {"p": "2. \"Syvemmällä noste on suurempi.\"", "f": "q2"},
+       {"p": "Jäykkä kappale kokonaan upoksissa: **noste ei muutu**."},
+       {"p": "3. \"Aina $\\qf{F_\\text{noste}} = \\qf{G}$.\"", "f": "q3"},
+       {"p": "Vain **levossa, ilman muita voimia**."}
+     ],
+     "right": [{"fig": "kalvo/title", "f": false}],
+     "notes": "Jokainen korjaa väitteen parin kanssa ennen paljastusta. Lopuksi: mihin syrjäytetty tilavuus liittyy?"}
+  ]
+}

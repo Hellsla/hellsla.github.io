@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 9cb0de34f923201f
+CONTENT-HASH: c0a96dcc358ff4c1
 
 ## Blocking
 
 ## Polish
-- lesson.md:175 (`ydin`, *uppoaa* column): the moving aluminium cube has a long v arrow, but no drag is drawn and the caption states no condition. Add "heti vapautuksen jälkeen" or shorten v (carried over).
-- lesson.md:153 (hero iceberg): about 78 % of the iceberg is drawn below the surface, but the exit ticket says about 90 %. Draw about 90 % below if the proportion matters (carried over).
-- sim.js:1317 (mercury): the three horizontal sheen bands span the whole tank. The top one lies near the floating steel cube's lower face. A student could read a band as a second level line. Fainter, shorter or slanted bands, like those in the water, would avoid that.
-- sim.js:1266: before *Käynnistä*, a free cube shows a nonzero ΣF together with *levossa*. A word such as "ennen vapautusta" would remove the doubt (carried over).
+- inquiry.json `siirto` — 282 kg assumes that the load itself displaces no water — say that the load stays above the surface.
+- exit-ticket.json (Ilmapallo leijuu) — "pallon paino" should include the gas inside, as the theory says ("pallon ja heliumin paino yhteensä") — write "pallon ja sen sisällä olevan kaasun paino".
+- lesson.md (Esimerkki, task text) — h = V_syrj/L² holds only when the cube floats with its bottom face horizontal — say so in the task.
+- inquiry.json `simulaatio` `calc` — in F_noste + F_v − G = ma the F_v is signed (negative when the cube rises), but the readout shows its magnitude — add "F_v on negatiivinen, kun kuutio nousee".
 
 ## Checked
-- `git diff origin/main` of sim.js: only drawing changed (wall, bench, glass, liquid shading, light bands or mercury sheen, submerged tint, cube shading, rod, open-headed v arrow). The physics (buoy, update, advance, settle), simState, the adapter and diagram() are unchanged.
-- In Playwright (1280 px), settled values: pine in water 45,0 % with Fn = G = 4,41 N; steel in mercury 57,6 % with Fn = G = 76,5 N; aluminium in water on the bottom with N = 16,7 N and ΣF = 0. In the captures the drawn waterline cuts the cube at 44 % and 57 %, and the submerged tint covers only the part below the surface.
-- One script recomputed all 41 lesson-answers.py values with my own formulas, and all agree. The inquiry's numbers are also right: 4,91 N at 5 cm, 133 N for a cube fully in mercury, 9,81 kPa/m, 10,0 N in sea water, 89,9 %.
-- Worked example (0,640; 6,40 cm), siirto (288 kg; mistakes 300 and 12), check-2 (0,320 dm³; mistakes 0,500 and 0,180) and check-3 (2,65, 0,981 and 1,67 N): each is solved symbolically first, rounded to the data's figures and given a real reasonableness check.
-- Figures to scale: in `ydin` the ratio Fn/G is 0,369, 1 and 1,67, and the floating cube is 60 % under; `kaava` is 60 %, `esimerkki-tulos` 0,640.
-- check-1: exactly one option is correct; each distractor has one error, and its feedback names it. malli-lanka gives T + Fn = G.
-- Experiments: each locks everything but its varied parameter. Every measured key is in simState, and the exp-1 cube is fully submerged at 15 cm.
-- The sim's limits are stated in its boxes: model drag, a wide tank, no co-moving water, no air buoyancy.
-- Air buoyancy on a person (0,886 N against 687 N) and the ceiling balloon (Fn = G + N, N down) are right.
-- `reviews.py hash fy4-17` gave 9cb0de34f923201f at the start and at the end.
+- Hash the same at the start and the end; since the last PASS only the x position of the upward F_v arrow (sim.js) and the simulation lead sentence changed; the new lead is true in both layouts.
+- F_v while sinking: still pushes up on the bottom face, opposite to the velocity; it uses the place of N, but the code never draws both (v = 0 on the bottom).
+- Diagrams of a sinking cube seen at 390 and 1280 px (pine, ice, aluminium, steel in water; steel in mercury): directions, application points, names and break marks right; G, F_noste and F_v clearly apart.
+- 20 released runs (10 set-ups at both widths), sampled frame by frame: no two label boxes overlap (the previous F_v/G remark is fixed), F_v always opposes v, and the net force equals ma.
+- The same runs settle at my own values of F_noste, N and the submerged share.
+- Held cube: 180 states at each width (5 materials, 3 liquids, 3 volumes, 4 depths); G, F_noste and F_p agree with my own formulas.
+- Recomputed: worked example 0,640 and 6,40 cm, `siirto` 282 kg, `check-2` 320 cm³, `check-3` 2,65 / 0,981 / 1,67 N, person in air 0,89 N, iceberg 0,90, steel in mercury 57,6 %.
+- Experiments 1–4: each setup isolates its varied parameter, and the quoted values are the sim's.
+- Predictions, questions and check-1 figures: exactly one correct option, one error in each wrong diagram, feedback physics right.
+- Theory, summary, model answers and exit ticket agree; the conditions for depth independence, F_noste = G and the release equation are stated.

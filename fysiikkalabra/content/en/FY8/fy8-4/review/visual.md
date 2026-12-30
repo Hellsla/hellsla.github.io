@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e97b3ead0226816b
+CONTENT-HASH: 1f49a4859cd10d9c
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-2: the floated microscope photo leaves the "Four models of the photon" heading with a tall empty gap above its text at 1280 px; harmless, but a clear after the caption would tighten it.
-- [Minor] fy8-4-fig-2..5 (carried): the beige box behind the axis-title letter still reads as a stray highlight on a white card; use a transparent or white label background.
+- [Minor] inquiry.json, prediction 2, faint-fringes feedback — "In the model, something different happens: if the fringes only became fainter, …" announces an event but gives a hypothetical — "In the model, something different happens: the dark fringe disappears completely. If the fringes only became fainter, …" (then drop "and the dark fringe was gone").
 
 ## Checked
-- Delta: recaptioned electron-microscope photo (theory-1280-1, theory-1280-2): the caption reads fluently ("it resolves much smaller details than a light microscope"), credit line present, alt text adequate, photo and caption aligned, no clipping.
-- sim-1280 (initial state), sim-t100-390 (running, hits and histogram drawn): source, slit plate, screen, ticks, units and dashed model curve legible; 390 px layout intact; no overlap.
-- Round-1 drawing changes unchanged in my judgement.
+batch delta review: selita-390 1, 2, 4, 5, theory-1280-2, open-ennusta-1280-1, contact-1; changed theory paragraphs, wave-function notation and Compton figure render without clipping; feedback wording read from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

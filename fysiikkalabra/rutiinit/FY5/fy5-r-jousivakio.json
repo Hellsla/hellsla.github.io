@@ -1,0 +1,109 @@
+{
+ "v": 1,
+ "id": "fy5-r-jousivakio",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-8"
+ ],
+ "taito": "jousivakio",
+ "siemen": 20261720,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "punnus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-jousivakio.png",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "dl": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "m": [
+       "0.110",
+       "0.950"
+      ],
+      "dl": [
+       "2.50",
+       "9.90"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g / dl",
+    "yksikko": "N/m",
+    "sn": [
+     "m",
+     "dl"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "massa",
+     "kaava": "m / dl * 100"
+    },
+    {
+     "id": "cm",
+     "kaava": "m * g / dl"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "punnus",
+   "syote": {
+    "m": "0.350",
+    "dl": "8.40",
+    "g": "9.81"
+   },
+   "vastaus": "40.9"
+  },
+  {
+   "variantti": "punnus",
+   "syote": {
+    "m": "0.110",
+    "dl": "9.90",
+    "g": "9.81"
+   },
+   "vastaus": "10.9"
+  },
+  {
+   "variantti": "punnus",
+   "syote": {
+    "m": "0.950",
+    "dl": "2.50",
+    "g": "9.81"
+   },
+   "vastaus": "373"
+  },
+  {
+   "variantti": "punnus",
+   "syote": {
+    "m": "0.525",
+    "dl": "6.35",
+    "g": "9.81"
+   },
+   "vastaus": "81.1"
+  }
+ ]
+}

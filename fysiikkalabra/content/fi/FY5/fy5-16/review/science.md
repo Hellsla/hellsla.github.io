@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b23cd29c00b2e05e
+CONTENT-HASH: 5c3befa4c3c6aaf2
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Round 1 Blocking 1 fixed: lesson.md:208-211 now uses 115 dB. Recomputed: n = (115 dB - 85 dB) : 3 dB = 10, t_v = 8 h : 2^10 = 28,1 s ≈ 28 s. Correct, and consistent with t_v = t_0/2^n just above it.
-- 115 dB, 28 s and n = 10 appear in no exercise, solution, inquiry item or exit ticket (grep), so the block no longer gives away fy5-16-L2-07 (109 dB) or any other task.
-- Round 1 Blocking 2 fixed: lesson.md:341-344 (ruokala block). The question no longer says nobody speaks louder. The answer names the mechanism first: reflected sound fills the room and dies away slowly, so the same speech gives a higher level everywhere and the syllables run together. Raised voices come only after that, as an added effect. This is answerable from lesson.md:258 (reverberant field) and the Jälkikaiunta paragraph just before the block. No contradiction now.
-- Block 1 (pain at about 120 dB, hair cells strained at lower levels and not regenerating) is unchanged and still agrees with lesson.md:89, the glossary and the exit ticket.
-- Worked example stage 1: only split into two paragraphs (the question last), numbers unchanged.
-- All three language versions have the same three blocks with the same numbers.
-- Deterministic checks, including layout at 360 px, pass (packet).
-- Hash recomputed at the start and the end: unchanged.
-
-## Vanhan sisällön löydökset
-- lesson.md:282 (Jälkikaiunta): this gives raised voices as the only reason a reverberant room feels noisy. The new block now also names the reverberant level, but the paragraph could name it too (not blocking).
+- Delta: lesson.md:66 only, read in its context. The polish item of the previous report (information and training due already when 80 dB(A) is reached) is corrected.
+- Decree 85/2006 opened on Finlex: information, instruction and training for workers whose exposure equals or exceeds the lower action value; protectors available when it is exceeded; protectors used when the upper value is equalled or exceeded; noise control programme when the upper value is exceeded. The text says exactly this.
+- Decree: action values 80 and 85 dB, limit value 87 dB; protectors' attenuation counts for the limit value only. The unchanged sentences agree.
+- "Upper value" is now named in the programme sentence, so its reference is unambiguous.
+- kalvot.json (law slide) states the same three thresholds; the summary and lesson.md:140 (duties begin at 80 dB(A)) agree.
+- Reference times next to the change recomputed with t0/2^((L-85)/3): 94 dB 1 h, 100 dB 15 min, 115 dB 28 s, 91 dB 2 h.
+- Hash the same at the start and the end.

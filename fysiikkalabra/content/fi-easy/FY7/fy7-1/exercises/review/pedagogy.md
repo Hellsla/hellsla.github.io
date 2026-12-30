@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 491e676514350911
+CONTENT-HASH: b17c51ac0e8cc6d8
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- exercises.json:345 — "Sen jälkeen" toistuu kahdesti (aiempi huomio) — "... ja se jäähtyy. Jäähtynyt liitin ei enää nosta nastoja."
 
 ## Checked
-- Delta (Kaava-vaihe): perusyhtälö tai peruslaki ensin, sitten johdettu kaava, symbolinen sieventäminen ja vasta sitten sijoitus; järjestys on looginen ja seurattavissa.
-- Kaavarivit ovat samat kuin suomenkielisessä, jo hyväksytyssä versiossa; muuttuneet rivit eivät muuta lukuja, yksiköitä tai vastauksia.
-- Sijoitus käyttää viimeistä symbolista muotoa; Periaate-vaihe ja Kaava-vaihe täsmäävät.
-- Selkeä suomi: ei uusia vaikeita sanoja; Mallivastausten kappalejako parantaa luettavuutta.
-- Hash sama alussa ja lopussa.
+- Delta: hyphenation "pohjois–etelä-suunnassa" and "itä–länsi-suuntaisena" correct.
+- L2-02 solution: the more precise ratio 7,346 rounds to 7,3; reasoning unchanged.
+- L3-05 Periaate: "vastakkaiseen suuntaan kuin Maan kenttä" is clearer.
+- Language checked: fi-easy. Hash unchanged at start and end.

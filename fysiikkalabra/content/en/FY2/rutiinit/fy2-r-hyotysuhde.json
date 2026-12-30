@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "nimi": "Efficiency",
+ "variantit": {
+  "eta-energia": {
+   "tilanne": {
+    "moottori": "An electric motor takes in ${{eo}}\\,\\text{kJ}$ of electrical energy and gives ${{ea}}\\,\\text{kJ}$ of useful energy.",
+    "laturi": "A charger takes ${{eo}}\\,\\text{kJ}$ of energy from the mains, and ${{ea}}\\,\\text{kJ}$ of useful energy ends up in the battery.",
+    "keitin": "An electric kettle takes in ${{eo}}\\,\\text{kJ}$ of electrical energy, and ${{ea}}\\,\\text{kJ}$ of thermal energy goes into the water."
+   },
+   "kysymys": "What is the efficiency of the device as a percentage?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E_\\text{a}={{ea}}\\,\\text{kJ}$, $E_\\text{o}={{eo}}\\,\\text{kJ}$. Asked: the efficiency $\\eta$.",
+    "**Principle.** Efficiency is the share of the energy taken in that becomes useful energy.",
+    "**Formula.** $\\eta=\\dfrac{E_\\text{a}}{E_\\text{o}}$",
+    "**Conversions.** None needed: the energies are in the same unit. A ratio is turned into a percentage by multiplying it by $100\\,\\%$.",
+    "**Substitution.** $\\eta=\\dfrac{ {{ea}}\\,\\text{kJ} }{ {{eo}}\\,\\text{kJ} }\\cdot100\\,\\%$",
+    "**Answer.** $\\eta={{a}}\\,\\%$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The useful energy is smaller than the energy taken in, so the efficiency is below $100\\,\\%$."
+   ]
+  },
+  "eta-teho": {
+   "tilanne": {
+    "moottori": "An electric motor takes in a power of ${{po}}\\,\\text{W}$ and gives a useful power of ${{pa}}\\,\\text{W}$.",
+    "virtalahde": "A computer power supply takes in a power of ${{po}}\\,\\text{W}$ and gives a useful power of ${{pa}}\\,\\text{W}$.",
+    "laturi": "A charger takes in a power of ${{po}}\\,\\text{W}$ and gives a useful power of ${{pa}}\\,\\text{W}$."
+   },
+   "kysymys": "What is the efficiency of the device as a percentage?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P_\\text{a}={{pa}}\\,\\text{W}$, $P_\\text{o}={{po}}\\,\\text{W}$. Asked: the efficiency $\\eta$.",
+    "**Principle.** Efficiency is the share of the power taken in that becomes useful power.",
+    "**Formula.** $\\eta=\\dfrac{P_\\text{a}}{P_\\text{o}}$",
+    "**Conversions.** None needed: the powers are in the same unit. A ratio is turned into a percentage by multiplying it by $100\\,\\%$.",
+    "**Substitution.** $\\eta=\\dfrac{ {{pa}}\\,\\text{W} }{ {{po}}\\,\\text{W} }\\cdot100\\,\\%$",
+    "**Answer.** $\\eta={{a}}\\,\\%$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The useful power is smaller than the power taken in, so the efficiency is below $100\\,\\%$."
+   ]
+  },
+  "hyoty": {
+   "tilanne": {
+    "moottori": "An electric motor has an efficiency of ${{eta}}\\,\\%$ and takes in ${{eo}}\\,\\text{kJ}$ of electrical energy.",
+    "keitin": "An electric kettle has an efficiency of ${{eta}}\\,\\%$ and takes in ${{eo}}\\,\\text{kJ}$ of electrical energy.",
+    "ledi": "An LED lamp has an efficiency of ${{eta}}\\,\\%$ and takes in ${{eo}}\\,\\text{kJ}$ of electrical energy."
+   },
+   "kysymys": "How much useful energy does the device give?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\eta={{eta}}\\,\\%$, $E_\\text{o}={{eo}}\\,\\text{kJ}$. Asked: the useful energy $E_\\text{a}$.",
+    "**Principle.** Efficiency is the share of the energy taken in that becomes useful energy.",
+    "**Formula.** $\\eta=\\dfrac{E_\\text{a}}{E_\\text{o}}\\ \\Rightarrow\\ E_\\text{a}=\\eta\\,E_\\text{o}$",
+    "**Conversions.** The percentage is turned into a number: $1\\,\\%=0.01$, so $\\eta={{eta}}\\cdot0.01$.",
+    "**Substitution.** $E_\\text{a}={{eta}}\\cdot0.01\\cdot{{eo}}\\,\\text{kJ}$",
+    "**Answer.** $E_\\text{a}={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The useful energy is smaller than the energy taken in, ${{eo}}\\,\\text{kJ}$, as it must be."
+   ]
+  },
+  "otettu": {
+   "tilanne": {
+    "moottori": "An electric motor has an efficiency of ${{eta}}\\,\\%$ and gives ${{ea}}\\,\\text{kJ}$ of useful energy.",
+    "keitin": "An electric kettle has an efficiency of ${{eta}}\\,\\%$, and ${{ea}}\\,\\text{kJ}$ of thermal energy goes into the water.",
+    "ledi": "An LED lamp has an efficiency of ${{eta}}\\,\\%$ and gives ${{ea}}\\,\\text{kJ}$ of light energy."
+   },
+   "kysymys": "How much electrical energy does the device take in?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\eta={{eta}}\\,\\%$, $E_\\text{a}={{ea}}\\,\\text{kJ}$. Asked: the energy taken in, $E_\\text{o}$.",
+    "**Principle.** Efficiency is the share of the energy taken in that becomes useful energy.",
+    "**Formula.** $\\eta=\\dfrac{E_\\text{a}}{E_\\text{o}}\\ \\Rightarrow\\ E_\\text{o}=\\dfrac{E_\\text{a}}{\\eta}$",
+    "**Conversions.** The percentage is turned into a number: $1\\,\\%=0.01$, so $\\eta={{eta}}\\cdot0.01$.",
+    "**Substitution.** $E_\\text{o}=\\dfrac{ {{ea}}\\,\\text{kJ} }{ {{eta}}\\cdot0.01 }$",
+    "**Answer.** $E_\\text{o}={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The energy taken in is larger than the useful energy, ${{ea}}\\,\\text{kJ}$, as it must be."
+   ]
+  }
+ },
+ "virheet": {
+  "eta-kaanteinen": "The division went the wrong way. Efficiency is the useful energy divided by the energy taken in.",
+  "eta-haviot": "You calculated the share of the losses. Efficiency is the share of the useful energy.",
+  "eta-suhdeluku": "The result is still a ratio. Turn it into a percentage by multiplying by $100\\,\\%$.",
+  "teho-kaanteinen": "The division went the wrong way. Efficiency is the useful power divided by the power taken in.",
+  "teho-haviot": "You calculated the share of the power lost. Efficiency is the share of the useful power.",
+  "teho-suhdeluku": "The result is still a ratio. Turn it into a percentage by multiplying by $100\\,\\%$.",
+  "hyoty-ei-prosentti": "You used the percentage as it is. Turn it into a number first: $1\\,\\%=0.01$.",
+  "hyoty-jaettu": "You divided the energy taken in by the efficiency. The useful energy is a share of it: $E_\\text{a}=\\eta\\,E_\\text{o}$.",
+  "hyoty-haviot": "You calculated the losses. The question asks for the useful energy, which comes from the efficiency: $E_\\text{a}=\\eta\\,E_\\text{o}$.",
+  "otettu-kerrottu": "You multiplied the useful energy by the efficiency. The energy taken in is larger than the useful energy: $E_\\text{o}=E_\\text{a}/\\eta$.",
+  "otettu-ei-prosentti": "You divided by the percentage as it is. Turn it into a number first: $1\\,\\%=0.01$."
+ }
+}

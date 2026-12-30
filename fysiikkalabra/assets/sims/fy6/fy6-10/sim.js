@@ -3,16 +3,16 @@
 // (lessons/FY6/fy6-10/lesson-answers.py): point charges, F = k |q1 q2| / r², k = 8,988 · 10⁹ N m²/C², in mN; the force on
 // sphere 1 (F21) and on sphere 2 (F12) are equal and opposite: repulsion for like signs, attraction for unlike, none
 // when either charge is zero (the model has no induction). Red force arrows are to scale (30 px per mN, cut at 130 px
-// with a break mark); sphere 1's arrow is drawn above the spheres and sphere 2's above that, so that they never cover
-// each other. The lower (on a phone: the second) panel is the (r, F) or (1/r², F) graph of the points the student marks
+// with a break mark) and start in the sphere they act on; attracting arrows run at different heights, so that they never
+// cover each other. The lower (on a phone: the second) panel is the (r, F) or (1/r², F) graph of the points the student marks
 // for the present charges, and the present reading. "Kenttäviivat" draws the field lines of the two point charges,
 // traced numerically. Every canvas text goes through lab(), which pushes its box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const K = 8.988e9, SCALE = 30, CAP = 130, PX = 30;           // px per mN, longest arrow, px per cm
+  const K = 8.988e9, SCALE = 30, CAP = 130, SHORT = 9, PX = 30;   // px per mN, longest and shortest arrow, px per cm
   const INKC = [31, 41, 51], MUTEDC = [107, 116, 128], GRID = [227, 220, 203], FORCE = [201, 42, 42], FIELDC = [43, 138, 62];
   const POSL = [242, 166, 156], NEGL = [208, 230, 251], NEG = [25, 113, 194], GLASSC = [238, 245, 249];
   const SAND = [217, 178, 106], SANDL = [241, 223, 181], GRAIN = [169, 122, 53], CURVE = [25, 113, 194];
-  let narrow = false, sk = 1, fs = 13, H = 400, labels = [];
+  let narrow = false, sk = 1, fs = 13, H = 400, labels = [], drawn = [0, 0];
   let slQ1, slQ2, slR, lQ1, lQ2, lR, selAxis, selField, readout, marks = [];
 
   const params = () => ({ q1: Number(slQ1.value()), q2: Number(slQ2.value()), r: Number(slR.value()) });
@@ -52,7 +52,7 @@ new p5((p) => {
     readout.html(__('lukemat', { f1: fmt(F), f2: fmt(F) }) + '<br>' + __(kind > 0 ? 'hylkivat' : kind < 0 ? 'vetavat' : 'ei_voimaa'));
     const key = P.q1 + '|' + P.q2, mine = marks.filter((m) => m.key === key);
     window.simState = { q1: P.q1, q2: P.q2, r: P.r, F, F12: F, F21: F, Fx1, Fx2, kind, axis: selAxis.value(), field: selField.value() === 'kylla',
-      marks: marks.length, shown: mine.length, narrow, labels: null };
+      marks: marks.length, shown: mine.length, narrow, labels: null, arrows: [0, 0], axisHead: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
     const k = Math.max(1, 600 / cw);
@@ -61,12 +61,12 @@ new p5((p) => {
     H = narrow ? 820 : 400;
     window.simState.narrow = narrow;
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
-    labels = [];
+    labels = []; drawn = [0, 0];
     p.background(255);
     const L = layout();
     picture(P, F, kind, L);
     graph(P, F, mine, L);
-    window.simState.labels = labels;
+    window.simState.labels = labels; window.simState.arrows = drawn;
   };
 
   // rows of the picture and the graph box, from the font size (a phone draws larger labels)
@@ -109,16 +109,18 @@ new p5((p) => {
       p.stroke(255, 255, 255, 110); p.strokeWeight(1 * sk); p.line(x - 19 * sk, bench - 6.4 * sk, x + 19 * sk, bench - 6.4 * sk);
       sphere(x, ys, R, q);
     }
-    // the force arrows: sphere 1's on row a1, sphere 2's on row a2; the tails above the centres
-    const len = Math.min(F * SCALE, CAP), cut = F * SCALE > CAP;
-    p.stroke(...MUTEDC); p.strokeWeight(1.2 * sk); p.drawingContext.setLineDash([4 * sk, 4 * sk]);
-    p.line(x1, ys - R - 3, x1, L.a1); p.line(x2, ys - R - 3, x2, L.a2); p.drawingContext.setLineDash([]);
-    p.noStroke(); p.fill(...INKC); p.circle(x1, L.a1, 6 * sk); p.circle(x2, L.a2, 6 * sk);
+    // the force arrows start inside the sphere they act on (teacher B 815). Repelling arrows point outwards from the
+    // middle height; attracting ones point towards each other, so sphere 1's runs along its top and sphere 2's along its bottom
     if (kind !== 0) {
-      const d1 = kind > 0 ? -1 : 1, d2 = -d1;
-      arrow(x1, L.a1, d1, len, cut); arrow(x2, L.a2, d2, len, cut);
-      lab('$\\overline{F}_{21}$', x1 - d1 * 10 * sk, L.a1 + 0.35 * fs, d1 > 0 ? 'r' : 'l', FORCE);
-      lab('$\\overline{F}_{12}$', x2 - d2 * 10 * sk, L.a2 + 0.35 * fs, d2 > 0 ? 'r' : 'l', FORCE);
+      const d1 = kind > 0 ? -1 : 1, d2 = -d1, dy = kind < 0 ? 0.72 * R : 0, dx = (kind < 0 ? 0.55 : 0.6) * R;
+      // an attracting arrow stops short of the other sphere: it is never drawn over it
+      const cap = kind < 0 ? Math.min(CAP, x2 - x1 - R - dx - 2) : CAP, len = Math.max(Math.min(F * SCALE, cap), F > 0 ? SHORT * sk : 0), cut = F * SCALE > cap;   // a tiny force keeps a visible arrow
+      drawn = [len, len];
+      // a short arrow starts at the sphere's rim instead, so that the sphere does not hide it
+      const x0 = len < R ? Math.sqrt(R * R - dy * dy) - 1 : dx, t1 = x1 + d1 * x0, t2 = x2 + d2 * x0;
+      arrow(t1, ys - dy, d1, len, cut); arrow(t2, ys + dy, d2, len, cut);
+      lab('$\\overline{F}_{21}$', x1 + d1 * (R + 3 * sk), ys - dy - 9 * sk, d1 > 0 ? 'l' : 'r', FORCE);
+      lab('$\\overline{F}_{12}$', x2 + d2 * (R + 3 * sk), kind < 0 ? ys + dy + 8 * sk + 0.75 * fs : ys - 9 * sk, d2 > 0 ? 'l' : 'r', FORCE);
     }
     lab(__('c_q1', { q: sgn(P.q1) }), x1 + 8 * sk, L.qy, 'r');
     lab(__('c_q2', { q: sgn(P.q2) }), x2 - 8 * sk, L.qy, 'l');
@@ -207,7 +209,9 @@ new p5((p) => {
     for (let j = 2; j <= 6; j += 2) lab('$' + tx(j * xstep, xd) + '$', X(j * xstep), gy0 + 8 * sk + fs, 'c');
     for (let j = 1; j <= 5; j += (narrow ? 2 : 1)) lab('$' + tx(j * ystep, yd) + '$', gx0 - 10 * sk, Y(j * ystep) + 0.35 * fs, 'r');
     lab('$0$', gx0 - 8 * sk, gy0 + 8 * sk + fs, 'r');
-    lab(inv ? '$\\tfrac{1}{r^2}\\ (\\tfrac{1}{\\text{cm}^2})$' : '$r\\ (\\text{cm})$', gx1 + 30 * sk, gy0 + 0.35 * fs, 'l');
+    window.simState.axisHead = { x0: gx1 + 14 * sk, y0: gy0 - 6 * sk, x1: gx1 + 28 * sk, y1: gy0 + 6 * sk };
+    const xtitle = inv ? '$\\tfrac{1}{r^2}\\ (\\tfrac{1}{\\text{cm}^2})$' : '$r\\ (\\text{cm})$';
+    if (narrow) lab(xtitle, 598, gy0 - 11 * sk, 'r'); else lab(xtitle, gx1 + 30 * sk, gy0 + 0.35 * fs, 'l');   // a phone: above the arrowhead
     lab('$F\\ (\\text{mN})$', gx0 + 12 * sk, gy1 - 22 * sk + 0.35 * fs, 'l');
     for (const m of mine) { p.noStroke(); p.fill(31, 41, 51, 40); p.circle(X(xv(m.r)) + 1 * sk, Y(m.F) + 1.6 * sk, 14 * sk); p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(xv(m.r)), Y(m.F), 12 * sk); }
     if (F > 0) {                                                        // the present reading: a halo, a lit ball on a white edge

@@ -54,7 +54,7 @@
 
 **Asked:** the activity $A$ of the source in kilobecquerels
 
-**Principle:** Every nucleus decays in a second with the probability $\lambda$, so of $N$ nuclei on average $\lambda N$ decay per second. This is the activity.
+**Principle:** The decay constant $\lambda$ is the probability per unit of time that a nucleus decays, so among $N$ nuclei on average $\lambda N$ decays happen per second when $\lambda$ is in the unit $\tfrac{1}{\text{s}}$. This is the activity.
 
 **Formula:** $A = \lambda N$
 
@@ -168,7 +168,7 @@ At the time $2.0\,\text{h}$ it gives $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Asked:** the decay constant $\lambda$ in the unit $10^{-6}\,\tfrac{1}{\text{s}}$
 
-**Principle:** At the half-life $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, because half of the nuclei have decayed. The decay constant is wanted in seconds, so the half-life is first converted to seconds.
+**Principle:** At the half-life $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, because half of the nuclei have decayed. The decay constant is wanted in the unit $\tfrac{1}{\text{s}}$, so the half-life is first converted to seconds.
 
 **Formula:** $$\begin{aligned} N &= N_0 e^{-\lambda t} \\ \tfrac{N_0}{2} &= N_0 e^{-\lambda T_{1/2}} \\ \lambda T_{1/2} &= \ln 2 \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \end{aligned}$$
 
@@ -178,7 +178,7 @@ At the time $2.0\,\text{h}$ it gives $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Answer:** $1.00 \cdot 10^{-6}\,\tfrac{1}{\text{s}}$, three significant figures like the half-life $8.02\,\text{d}$.
 
-**Reasonableness:** About a millionth of the nuclei decays per second, so in a day about $86\,400 \cdot 10^{-6} \approx 0.09$, that is, $9\,\%$ of the remaining nuclei decay. Because $0.91^{8} \approx 0.47$, after eight days about a half is left, which fits the half-life $8.02\,\text{d}$.
+**Reasonableness:** About a millionth of the nuclei decays per second, so in a day about $8\,\%$ of the remaining nuclei decay, because $1 - e^{-86\,400 \cdot 10^{-6}} \approx 0.083$. Because $0.917^{8} \approx 0.50$, after eight days about a half is left, which fits the half-life $8.02\,\text{d}$.
 
 ## fy8-9-L2-02
 **Given:** activity $A = 37\,\text{kBq}$, the half-life of americium-241 $T_{1/2} = 433\,\text{a}$, $1\,\text{a} = 365.25\,\text{d}$
@@ -280,7 +280,7 @@ The measured count reaches the value $100$ only later, at about $70\,\text{s}$, 
 
 **Conversions:** The length of an interval is $\Delta t = 10\,\text{s}$, so the pulse count is divided by ten to get pulses per second.
 
-**Substitution:** a) The sum of the background pulse counts is $80$, so the mean is $N_\text{bg} = \dfrac{80}{10} = 8.0$ pulses in $10\,\text{s}$. b) $N_\text{net} = 340 - 8.0 = 332$ and $R = \dfrac{332}{10\,\text{s}} = 33.2\,\tfrac{1}{\text{s}}$. c) The scatter is $\sqrt{340} = 18.4$, so the relative scatter is $\dfrac{18.4}{340} = 0.0542 = 5.4\,\%$.
+**Substitution:** a) The sum of the background pulse counts is $80$, so the mean is $N_\text{bg} = \dfrac{80}{10} = 8.0$ pulses in $10\,\text{s}$. b) $N_\text{net} = 340 - 8.0 = 332$ and $R = \dfrac{332}{10\,\text{s}} = 33.2\,\tfrac{1}{\text{s}}$. c) The scatter is $\sqrt{340} = 18.4$, so the relative scatter is $\dfrac{18.4}{340} = 0.0542 = 5.4\,\%$. In the pulse rate the same scatter is $18.4 : 10\,\text{s} \approx 1.8\,\tfrac{1}{\text{s}}$.
 
 **Answer:** $33.2\,\tfrac{1}{\text{s}}$, three significant figures like the net pulse count $332$.
 
@@ -313,7 +313,7 @@ The type of soil affects how deep the caesium has sunk and how well plants and f
 
 The concentration depends on the species and the place, and there are often few samples: only $2$ from Rovaniemi. In a small sample chance matters a lot. The measurement also has its own uncertainty, and the randomness of the decays varies from one measurement to the next. A reliable estimate needs many samples of the same species and place.
 
-**Answer:** $40\,\%$ is left (more exactly $39.7\,\%$). The answer has two significant figures, because the half-life is given as "about $30\,\text{a}$".
+**Answer:** $40\,\%$ is left (more exactly $39.7\,\%$). The answer has two significant figures, because the actual half-life is $30.1\,\text{a}$ and $30\,\text{a}$ is a rounding.
 
 **Reasonableness:** Forty years is a little more than one half-life ($30\,\text{a}$) but clearly less than two ($60\,\text{a}$). So the share left must be less than $50\,\%$ but more than $25\,\%$. The result $40\,\%$ is in this range. It fits the source's statement that caesium can still be measured but its amount has decreased.
 
@@ -375,7 +375,7 @@ That is why after an accident iodine is a big problem for the first weeks, caesi
 
 **Asked:** a) the half-life of the longer-lived nuclide in days, b) its initial activity and the share of the shorter-lived nuclide at the start, c) the check of $6.0\,\text{h}$
 
-**Principle:** Each nuclide follows its own decay law, and the total activity is their sum. The activity of the shorter-lived one has dropped almost to zero in the last measurements: at $96\,\text{h}$ there have passed $\tfrac{96}{6.0} = 16$ half-lives, and $\left(\tfrac{1}{2}\right)^{16} \approx 1.5 \cdot 10^{-5}$. So the late points describe only the longer-lived nuclide.
+**Principle:** Each nuclide follows its own decay law, and the total activity is their sum. The activity of the shorter-lived one has dropped almost to zero in the last measurements: by $96\,\text{h}$, $\tfrac{96}{6.0} = 16$ half-lives have passed, and $\left(\tfrac{1}{2}\right)^{16} \approx 1.5 \cdot 10^{-5}$. So the late points describe only the longer-lived nuclide.
 
 **Formula:** $$\begin{aligned} A_2(t_1) &= A_2(0) \left(\tfrac{1}{2}\right)^{t_1/T_2} \\ A_2(t_2) &= A_2(0) \left(\tfrac{1}{2}\right)^{t_2/T_2} \\ \dfrac{A_2(t_2)}{A_2(t_1)} &= \left(\tfrac{1}{2}\right)^{(t_2 - t_1)/T_2} \\ \ln \dfrac{A_2(t_1)}{A_2(t_2)} &= \dfrac{t_2 - t_1}{T_2} \ln 2 \\ T_2 &= \dfrac{(t_2 - t_1) \ln 2}{\ln \left(A_2(t_1) / A_2(t_2)\right)} \end{aligned}$$
 
@@ -403,16 +403,16 @@ $$, that is, $80\,\%$ of the total activity. c) At $12\,\text{h}$ the activity o
 
 $$. The initial activity $800\,\text{MBq}$ has halved twice ($12\,\text{h} = 2 \cdot 6.0\,\text{h}$): $\tfrac{800\,\text{MBq}}{4} = 200\,\text{MBq}$, which matches.
 
-**Answer:** $2.68\,\text{d}$, three significant figures like the activities of the table.
+**Answer:** about $2.7\,\text{d}$.
 
-**Reasonableness:** The result $2.68\,\text{d} = 64.4\,\text{h}$ is much longer than $6.0\,\text{h}$, as the task requires. With a third pair of points the result stays almost the same: $A(120\,\text{h}) = 55.9\,\text{MBq}$ and $A(168\,\text{h}) = 32.8\,\text{MBq}$ give $T_2 = \tfrac{48\,\text{h} \cdot 0.69315}{\ln 1.704} = 62.4\,\text{h} \approx 2.6\,\text{d}$, which is close to the result, considering the random variation of the measurement points.
+**Reasonableness:** The result $2.68\,\text{d} = 64.4\,\text{h}$ is much longer than $6.0\,\text{h}$, as the task requires. With a second pair of points the result stays almost the same: $A(120\,\text{h}) = 55.9\,\text{MBq}$ and $A(168\,\text{h}) = 32.8\,\text{MBq}$ give $T_2 = \tfrac{48\,\text{h} \cdot 0.69315}{\ln 1.704} = 62.4\,\text{h} \approx 2.6\,\text{d}$, which is close to the result, considering the random variation of the measurement points.
 
 ## fy8-9-L3-05
 **Given:** iodine-131 activity of the body in the table ($400\,\text{MBq} \to 65.5\,\text{MBq}$ in eight days), physical half-life $T_\text{phys} = 8.02\,\text{d}$, $\lambda_\text{eff} = \lambda_\text{phys} + \lambda_\text{bio}$
 
 **Asked:** a) the effective half-life $T_\text{eff}$, b) the biological half-life $T_\text{bio}$ in days, c) the remaining fraction with physical decay alone and which process decreases the activity faster
 
-**Principle:** The measured activity decreases according to the decay law with the effective half-life, because both decay and removal reduce the iodine in the body. The decay constants are added, and $\lambda = \tfrac{\ln 2}{T_{1/2}}$ gives the half-lives. The biological constant is obtained by subtracting the physical one from the total.
+**Principle:** The measured activity decreases according to the decay law with the effective half-life, because both decay and removal reduce the iodine in the body. The remaining fractions $e^{-\lambda_\text{phys} t}$ and $e^{-\lambda_\text{bio} t}$ are multiplied, so the decay constants are added, and $\lambda = \tfrac{\ln 2}{T_{1/2}}$ gives the half-lives. The biological constant is obtained by subtracting the physical one from the total.
 
 **Formula:** $$\begin{aligned} A &= A_0 \left(\tfrac{1}{2}\right)^{t/T_\text{eff}} \\ \ln \dfrac{A_0}{A} &= \dfrac{t}{T_\text{eff}} \ln 2 \\ T_\text{eff} &= \dfrac{t \ln 2}{\ln (A_0 / A)} \\ \lambda_\text{eff} &= \lambda_\text{phys} + \lambda_\text{bio} \\ \dfrac{\ln 2}{T_\text{eff}} &= \dfrac{\ln 2}{T_\text{phys}} + \dfrac{\ln 2}{T_\text{bio}} \\ \dfrac{1}{T_\text{bio}} &= \dfrac{1}{T_\text{eff}} - \dfrac{1}{T_\text{phys}} \end{aligned}$$
 
@@ -439,7 +439,7 @@ $$. On the basis of part c), biological removal decreases the iodine-131 activit
 
 **Asked:** the half-life $T_{1/2}$ in seconds.
 
-**Principle:** Only the sample's pulses follow the decay law, so the background $B$ is subtracted first. The net count is proportional to the activity and follows $y_\text{net} = y_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
+**Principle:** Only the sample's pulses follow the decay law, so the background $B$ is subtracted first. The net count is proportional to the activity and follows $y_\text{net} = (y_0 - B) \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
 
 **Reading the graph:** The counts were read from the points at $t = 0$ and $t = 200\,\text{s}$: about $380$ and $58$. Points do not lie exactly on the curve because of random variation, so the readings are only approximate and the answer is accepted within $2\,\%$, which still separates it from the $73.7\,\text{s}$ obtained without the background subtraction.
 
@@ -449,7 +449,7 @@ $$. On the basis of part c), biological removal decreases the iodine-131 activit
 
 **Substitution:** The net counts are $y_0 - B = 380 - 5 = 375$ and $y_1 - B = 58 - 5 = 53$. So $T_{1/2} = \dfrac{200\,\text{s} \cdot 0.69315}{\ln \dfrac{375}{53}} = \dfrac{138.63\,\text{s}}{1.9567} = 70.85\,\text{s}$
 
-**Answer:** $70.9\,\text{s}$, three significant figures, since the counts are given values and the result is only used to within about $2\,\%$.
+**Answer:** about $71\,\text{s}$, two significant figures like the count $58$ ($70.9$ is also accepted). The random variation of the count $58$ is about $\sqrt{58} \approx 8$ counts, so the uncertainty of the half-life is about $\pm 5\,\text{s}$.
 
 **Reasonableness:** The net count fell $375 \to 53$, about three halvings ($375 : 8 \approx 47$), so $T_{1/2} \approx 200\,\text{s} : 2.8 \approx 71\,\text{s}$. Without subtracting the background one would get $\tfrac{200\,\text{s} \cdot 0.69315}{\ln \dfrac{380}{58}} = 73.7\,\text{s}$, too long, because the background does not decay.
 
@@ -508,7 +508,7 @@ A &= \lambda N \\
 &= 4.4\cdot10^{3}\,\text{Bq}
 \end{aligned}$$
 
-The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\,\text{Bq}$.
+The limit of an order of magnitude is about $3$ ($\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*). The factor 4.4 is greater than that, so the order of magnitude is $10^{4}\,\text{Bq}$.
 
 **Answer:** $10^{4}\,\text{Bq}$. Reasoning: $A = \lambda N$ and $\lambda = \ln 2/T_{1/2}$.
 

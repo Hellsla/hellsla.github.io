@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 93871b9616c903f2
+CONTENT-HASH: 9f13828f6cdd5142
 
 ## Blocking
 None.
 
 ## Polish
-- "Per nucleon, the binding energy grows ... up to iron and nickel" is correct (maximum at Ni-62, Fe-58 and Fe-56 nearly equal); "per nucleon" could be written as $B/A$ for precision.
+None. The three old items are fixed.
 
 ## Checked
-- Re-read the three paragraphs of the fixed "Essential background" (git diff origin/main).
-- $\Delta m = B/c^2$: bound nucleus is lighter than its separate nucleons by $B/c^2$. Correct.
-- Binding energy per nucleon rises up to the Fe/Ni region. Correct.
-- $Q = \Delta m \cdot c^2$ with Q "the energy of one reaction": correct; fuel mass minus product mass.
-- Q-reaction vs plasma gain $Q$ warning agrees with fy14-inside-iter (gain = fusion power / heating power).
-- Symbol B is now consistent with the chapter Mass defect and binding energy (earlier polish item resolved).
-- No doubled backslashes remain; formulas parse as intended.
+Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- Barrier figure viewed: curve U = 1.44 MeV fm : r gives 0.48 MeV at 3 fm, 0.072 MeV at 20 fm and a turning point of 14.4 fm at 0.10 MeV, as drawn. The solid line is outside the turning point, the dashed tunnelling arrow inside the barrier, ending at 3 fm. The new labels no longer cover the curve; the green arrow points from "strong force" into the well.
+- Coal task recomputed: 1.037e7 kg, so 1.04e7 kg with three figures, roughly ten thousand tonnes; the listed mistake is 9.64e-8.
+- check-1: momenta of equal size and a lighter neutron is right; shares 14.05 and 3.54 MeV agree with the feedback.

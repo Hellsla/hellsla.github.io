@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: e965932d3844c971
+CONTENT-HASH: 2149115c77e4dcb7
 
 ## Blocking
 
 ## Polish
+- inquiry.json, `johtopaatos` model — 470 kWh is a rounded value given without "noin", while the other savings have it — "noin 470 kWh vuodessa".
 
 ## Checked
-batch delta review: recomputed 0,060 kW * 5,0 h = 0,30 kWh; 10,8 MJ : 3,6 MJ/kWh = 3,0 kWh; P = UI = 115 W, E = 0,23 kWh (two significant figures from 0,50 A and 2,0 h).
+- batch delta review: 52 · 9,0 kWh = 468 ≈ 470 kWh, kettle 121,7 ≈ 120 kWh, lamps 191,6 kWh, bill 40,86 + 9,00 = 49,86 € recomputed; no old 468 or 122 is left in lesson.md or inquiry.json; the added condition (stove at rated power, a thermostat lowers the real energy) is right; the choice still has one correct option and right feedback.

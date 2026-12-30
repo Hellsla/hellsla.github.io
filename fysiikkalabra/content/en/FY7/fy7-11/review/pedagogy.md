@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3671cd233f266635
+CONTENT-HASH: 836ca147b7d8e722
+
 ## Blocking
-(none)
+
 ## Polish
-1. assets/sims/fy7/fy7-11/sim.js (all languages) — at A=70°, α₁=25° (flint, 390 px) the new beam glow lies under the α₁ label and the dashed normal, so the label reads a little worse than before — nudge the label away from the beam or keep the glow narrower near the entry point.
+content/en/FY7/fy7-11/inquiry.json (hook question) — "why are they in the same order in the primary rainbow" reads as if compared with something — "why are they always in the same order in the primary rainbow?"
+assets/sims/fy7/fy7-11 (capture sim-1280) — at the default settings the rays look almost white, so dispersion is hard to see in the picture and is carried mainly by the readouts — consider a magnified view of the screen spectrum.
 
 ## Checked
-- Learning path: hook, retrieval, two predictions, sim, two experiments, theory, example, tasks, checks and exit ticket follow the slot's goals (dispersion, prism, rainbow); the opening question is answered only after the commitment.
-- Predictions can be refuted: experiment 1 (min 3, prediction reveal min 2, a1 and material locked) shows violet above red at every A; the feedback names the misconception (long wavelength = strong refraction; the prism colours the light).
-- Experiment 2 has a real result (a minimum of deviation) with a question; model values are called model values.
-- The staged example has one step per stage; the sine-vs-angle error item and the pool transfer task have hints and feedback for real mistakes.
-- Every inquiry.json title, option, feedback, hint and exit-ticket line read in this language: no mistranslation, no option gives the answer away before the student acts.
-- Sim change (drawing only): all eight after captures (390 and 1280 px) read clearly: prism, rays, screen, normals, A label and the 400-700 nm strip are legible; the total-reflection state (A=70°) still shows the ray turned back; colour is paired with the nm scale and the readout.
-- Workload fits one lesson (optional items marked).
+Prerequisite to theory to application path holds; the opening question is answered in the theory.
+Predictions precede evidence; experiment 1 (apex angle only) can refute each wrong option of prediction 1.
+Prediction 2 wording makes sense when reopened; its feedback repairs the sun-centred misconception.
+Figures sit beside their paragraphs and read at 390 px; worked example staged in seven steps.
+Retrieval, find-the-error and checks use misconception-based distractors; explain criteria are observable.
+Exit ticket tests dispersion with parallel faces and the sun-height condition.
+Simulation at 390 px: controls and readouts visible, explanations in closed boxes.

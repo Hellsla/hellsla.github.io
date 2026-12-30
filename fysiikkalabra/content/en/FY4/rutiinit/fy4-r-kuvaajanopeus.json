@@ -1,0 +1,99 @@
+{
+ "v": 1,
+ "nimi": "Velocity from a (t, x) graph",
+ "variantit": {
+  "paikka": {
+   "tilanne": "The figure shows the $(t, x)$ graph of two carts. Cart A keeps the same velocity after the figure ends.",
+   "kysymys": "Where is cart A at time $t={{t}}\\,\\text{s}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the graph and the time $t={{t}}\\,\\text{s}$. Asked: the position $x$ of cart A at that time.",
+    "**Principle.** Cart A moves uniformly, because its graph is a straight line. The slope of the line is the cart's velocity, and the cart starts at the origin.",
+    "**Formula.** $v=\\dfrac{\\Delta x}{\\Delta t}$ and $x=vt$.",
+    "**Conversions.** None needed. Read the points $(0\\,\\text{s};\\,0\\,\\text{m})$ and $(10\\,\\text{s};\\,60\\,\\text{m})$ from the graph, so $v=\\dfrac{60\\,\\text{m}}{10\\,\\text{s}}=6.0\\,\\text{m/s}$.",
+    "**Substitution.** $x=vt=6.0\\,\\text{m/s}\\cdot {{t}}\\,\\text{s}$",
+    "**Answer.** $x={{a}}\\,\\text{m}$. The graph readings are taken as exact, so the answer has as many significant figures as the time, {{sn}}.",
+    "**Reasonableness.** At $10\\,\\text{s}$ the cart is at $60\\,\\text{m}$, and later it is farther from the origin. The result is larger than this."
+   ],
+   "kuva_alt": "A (t, x) graph with two straight lines. Cart A starts at 0 m at time 0 s and is at 60 m at time 10 s. Cart B starts at 40 m and is at 20 m at time 10 s."
+  },
+  "hetki": {
+   "tilanne": "The figure shows the $(t, x)$ graph of two carts. Cart B keeps the same velocity after the figure ends.",
+   "kysymys": "At what time is cart B at the position $x={{x}}\\,\\text{m}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the graph and the position $x={{x}}\\,\\text{m}$. Asked: the time $t$ at which cart B is there.",
+    "**Principle.** Cart B moves uniformly, because its graph is a straight line. It starts at the position $x_0$ and moves towards the origin, so its position decreases.",
+    "**Formula.** $x=x_0-vt$, which gives $t=\\dfrac{x_0-x}{v}$.",
+    "**Conversions.** None needed. Read $x_0=40\\,\\text{m}$ and the point $(10\\,\\text{s};\\,20\\,\\text{m})$ from the graph, so the speed of B is $v=\\dfrac{40\\,\\text{m}-20\\,\\text{m}}{10\\,\\text{s}}=2.0\\,\\text{m/s}$.",
+    "**Substitution.** $t=\\dfrac{40\\,\\text{m}-{{x}}\\,\\text{m}}{2.0\\,\\text{m/s}}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The graph readings are taken as exact, so the answer has {{sn}} significant figures, like the given position.",
+    "**Reasonableness.** At $10\\,\\text{s}$ the cart is at $20\\,\\text{m}$. The asked position is closer to the origin, so the time is later than $10\\,\\text{s}$."
+   ],
+   "kuva_alt": "A (t, x) graph with two straight lines. Cart A starts at 0 m at time 0 s and is at 60 m at time 10 s. Cart B starts at 40 m and is at 20 m at time 10 s."
+  },
+  "paikka2": {
+   "tilanne": "The figure shows the $(t, x)$ graph of two carts. Cart A keeps the same velocity after the figure ends.",
+   "kysymys": "Where is cart A at time $t={{t}}\\,\\text{s}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the graph and the time $t={{t}}\\,\\text{s}$. Asked: the position $x$ of cart A at that time.",
+    "**Principle.** Cart A moves uniformly, because its graph is a straight line. The slope of the line is the cart's velocity, and the cart starts at the position $x_0=10\\,\\text{m}$.",
+    "**Formula.** $v=\\dfrac{\\Delta x}{\\Delta t}$ and $x=x_0+vt$.",
+    "**Conversions.** None needed. Read the points $(0\\,\\text{s};\\,10\\,\\text{m})$ and $(10\\,\\text{s};\\,50\\,\\text{m})$ from the graph, so $v=\\dfrac{50\\,\\text{m}-10\\,\\text{m}}{10\\,\\text{s}}=4.0\\,\\text{m/s}$.",
+    "**Substitution.** $x=10\\,\\text{m}+4.0\\,\\text{m/s}\\cdot {{t}}\\,\\text{s}$",
+    "**Answer.** $x={{a}}\\,\\text{m}$. The graph readings are taken as exact, so the answer has as many significant figures as the time, {{sn}}.",
+    "**Reasonableness.** At $10\\,\\text{s}$ the cart is at $50\\,\\text{m}$, and later it is farther from the origin. The result is larger than this."
+   ],
+   "kuva_alt": "A (t, x) graph with two straight lines. Cart A starts at 10 m at time 0 s and is at 50 m at time 10 s. Cart B starts at 70 m and is at 40 m at time 10 s."
+  },
+  "hetki2": {
+   "tilanne": "The figure shows the $(t, x)$ graph of two carts. Cart B keeps the same velocity after the figure ends.",
+   "kysymys": "At what time is cart B at the position $x={{x}}\\,\\text{m}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the graph and the position $x={{x}}\\,\\text{m}$. Asked: the time $t$ at which cart B is there.",
+    "**Principle.** Cart B moves uniformly, because its graph is a straight line. It starts at the position $x_0$ and moves towards the origin, so its position decreases.",
+    "**Formula.** $x=x_0-vt$, which gives $t=\\dfrac{x_0-x}{v}$.",
+    "**Conversions.** None needed. Read $x_0=70\\,\\text{m}$ and the point $(10\\,\\text{s};\\,40\\,\\text{m})$ from the graph, so the speed of B is $v=\\dfrac{70\\,\\text{m}-40\\,\\text{m}}{10\\,\\text{s}}=3.0\\,\\text{m/s}$.",
+    "**Substitution.** $t=\\dfrac{70\\,\\text{m}-{{x}}\\,\\text{m}}{3.0\\,\\text{m/s}}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The graph readings are taken as exact, so the answer has {{sn}} significant figures, like the given position.",
+    "**Reasonableness.** At $10\\,\\text{s}$ the cart is at $40\\,\\text{m}$. The asked position is closer to the origin, so the time is later than $10\\,\\text{s}$."
+   ],
+   "kuva_alt": "A (t, x) graph with two straight lines. Cart A starts at 10 m at time 0 s and is at 50 m at time 10 s. Cart B starts at 70 m and is at 40 m at time 10 s."
+  },
+  "paikka3": {
+   "tilanne": "The figure shows the $(t, x)$ graph of two carts. Cart A keeps the same velocity after the figure ends.",
+   "kysymys": "Where is cart A at time $t={{t}}\\,\\text{s}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the graph and the time $t={{t}}\\,\\text{s}$. Asked: the position $x$ of cart A at that time.",
+    "**Principle.** Cart A moves uniformly, because its graph is a straight line. The slope of the line is the cart's velocity, and the cart starts at the position $x_0=20\\,\\text{m}$.",
+    "**Formula.** $v=\\dfrac{\\Delta x}{\\Delta t}$ and $x=x_0+vt$.",
+    "**Conversions.** None needed. Read the points $(0\\,\\text{s};\\,20\\,\\text{m})$ and $(10\\,\\text{s};\\,100\\,\\text{m})$ from the graph, so $v=\\dfrac{100\\,\\text{m}-20\\,\\text{m}}{10\\,\\text{s}}=8.0\\,\\text{m/s}$.",
+    "**Substitution.** $x=20\\,\\text{m}+8.0\\,\\text{m/s}\\cdot {{t}}\\,\\text{s}$",
+    "**Answer.** $x={{a}}\\,\\text{m}$. The graph readings are taken as exact, so the answer has as many significant figures as the time, {{sn}}.",
+    "**Reasonableness.** At $10\\,\\text{s}$ the cart is at $100\\,\\text{m}$, and later it is farther from the origin. The result is larger than this."
+   ],
+   "kuva_alt": "A (t, x) graph with two straight lines. Cart A starts at 20 m at time 0 s and is at 100 m at time 10 s. Cart B starts at 100 m and is at 30 m at time 10 s."
+  },
+  "hetki3": {
+   "tilanne": "The figure shows the $(t, x)$ graph of two carts. Cart B keeps the same velocity after the figure ends.",
+   "kysymys": "At what time is cart B at the position $x={{x}}\\,\\text{m}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the graph and the position $x={{x}}\\,\\text{m}$. Asked: the time $t$ at which cart B is there.",
+    "**Principle.** Cart B moves uniformly, because its graph is a straight line. It starts at the position $x_0$ and moves towards the origin, so its position decreases.",
+    "**Formula.** $x=x_0-vt$, which gives $t=\\dfrac{x_0-x}{v}$.",
+    "**Conversions.** None needed. Read $x_0=100\\,\\text{m}$ and the point $(10\\,\\text{s};\\,30\\,\\text{m})$ from the graph, so the speed of B is $v=\\dfrac{100\\,\\text{m}-30\\,\\text{m}}{10\\,\\text{s}}=7.0\\,\\text{m/s}$.",
+    "**Substitution.** $t=\\dfrac{100\\,\\text{m}-{{x}}\\,\\text{m}}{7.0\\,\\text{m/s}}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The graph readings are taken as exact, so the answer has {{sn}} significant figures, like the given position.",
+    "**Reasonableness.** At $10\\,\\text{s}$ the cart is at $30\\,\\text{m}$. The asked position is closer to the origin, so the time is later than $10\\,\\text{s}$."
+   ],
+   "kuva_alt": "A (t, x) graph with two straight lines. Cart A starts at 20 m at time 0 s and is at 100 m at time 10 s. Cart B starts at 100 m and is at 30 m at time 10 s."
+  }
+ },
+ "virheet": {
+  "kv-ruutu": "You read the height of one grid square as the velocity. The velocity is the slope $v=\\Delta x/\\Delta t$: read two points and divide the change of position by the change of time.",
+  "kv-loppupiste": "This is the position at the last time shown in the figure. The cart keeps moving in the same way, so continue the line to the asked time.",
+  "kv-alkupaikka": "You divided the position by the speed. That works only if the body starts at the origin. Cart B starts at $x_0$, so take it into account in $x=x_0-vt$.",
+  "kv-ruutunopeus": "You read the height of one grid square as the speed. The speed comes from the slope of the line: the change of position between two points divided by the change of time.",
+  "kv-merkki": "You added the start position and the position. Cart B moves towards the origin, so its position decreases: the distance travelled is the difference of the start position and the current position.",
+  "kv-ei-alkupaikkaa": "The start position is missing. Cart A does not start at the origin, so the position is $x=x_0+vt$.",
+  "kv-suhde": "You divided the position by the time. That gives the velocity only if the body starts at the origin. Calculate the velocity from the change of position between two points."
+ }
+}

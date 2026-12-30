@@ -6,7 +6,11 @@
       "text": "Vihreä laserosoitin lähettää valoa, jonka aallonpituus on $532\\,\\text{nm}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on yhden fotonin energia? Anna vastaus jouleina.",
       "answer": 3.73e-19,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.331, "feedback": "Luku on fotonin energia elektronivoltteina. Missä yksikössä vastaus pyydetään?"},
+        {"value": 3.734e-28, "feedback": "Tarkista aallonpituuden yksikkö ennen sijoitusta: valon nopeudessa pituus on metreinä."}
+      ]
     },
     {
       "id": "fy8-1-L1-02",
@@ -22,7 +26,10 @@
       "text": "Fotonin energia on $3{,}2 \\cdot 10^{-19}\\,\\text{J}$. Elektronivoltti on $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on fotonin energia elektronivoltteina?",
       "answer": 2.0,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.126e-38, "feedback": "Kerroit muuntokertoimella. Mieti: onko elektronivoltti joulea suurempi vai pienempi, ja kumpaan suuntaan lukuarvo silloin muuttuu?"}
+      ]
     },
     {
       "id": "fy8-1-L1-04",
@@ -31,15 +38,22 @@
       "text": "Vettä ja pintoja desinfioidaan UV-C-lampuilla, joiden säteilyn aallonpituus on $254\\,\\text{nm}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on yhden fotonin energia? Anna vastaus elektronivoltteina.",
       "answer": 4.88,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.821e-19, "feedback": "Laskit energian jouleina. Tehtävä kysyy elektronivoltteina: mikä muunnos vielä puuttuu?"}
+      ]
     },
     {
       "id": "fy8-1-L1-05",
       "level": 1,
-      "text": "Sinkin irrotustyö on $4{,}31\\,\\text{eV}$. Sinkkilevyyn osuu fotoneja, joiden energia on $5{,}00\\,\\text{eV}$. Kuinka suuri on irtoavien elektronien suurin liike-energia? Anna vastaus elektronivoltteina.",
-      "answer": 0.69,
+      "text": "Sinkin irrotustyö on $4{,}34\\,\\text{eV}$. Sinkkilevyyn osuu fotoneja, joiden energia on $5{,}00\\,\\text{eV}$. Kuinka suuri on irtoavien elektronien suurin liike-energia? Anna vastaus elektronivoltteina.",
+      "answer": 0.66,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.34, "feedback": "Laskit energiat yhteen. Irrotustyö on energia, joka kuluu elektronin irrottamiseen: mitä siitä jää liike-energiaksi?"},
+        {"value": 5, "feedback": "Tämä on fotonin koko energia. Mihin osa siitä kuluu ennen kuin elektroni lähtee liikkeelle?"}
+      ]
     },
     {
       "id": "fy8-1-L1-06",
@@ -48,17 +62,17 @@
       "kind": [
         "concept"
       ],
-      "answer": "Elektroneja irtoaa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
+      "answer": "Elektroneja irtoaa sekunnissa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Elektroneja irtoaa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
+          "text": "Elektroneja irtoaa sekunnissa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
           "correct": true,
           "feedback": "Oikein: kirkkaampi valo tuo pinnalle enemmän fotoneja sekunnissa, ja jokainen fotoni voi irrottaa yhden elektronin, joten elektroneja irtoaa enemmän. Yhden fotonin energia $hf$ riippuu vain taajuudesta, joten suurin liike-energia $E_\\text{k,max} = hf - W$ ei muutu."
         },
         {
-          "text": "Elektroneja irtoaa enemmän ja niiden suurin liike-energia kasvaa, koska elektroni saa energiaa kaikista valon fotoneista.",
+          "text": "Elektroneja irtoaa sekunnissa enemmän ja niiden suurin liike-energia kasvaa, koska elektroni saa energiaa kaikista valon fotoneista.",
           "feedback": "Tämä on aaltomallin virhe. Yksi elektroni absorboi yhden fotonin kerrallaan eikä kerää energiaa muista fotoneista, joten sen liike-energiaa ei kasvata valon määrä. Suurin liike-energia kasvaa vain, jos taajuus kasvaa."
         },
         {
@@ -74,24 +88,27 @@
     {
       "id": "fy8-1-L1-07",
       "level": 1,
-      "text": "Kaliumin irrotustyö on $2{,}30\\,\\text{eV}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Laske kaliumin rajataajuus $f_0$.\n\nb) Laske rajataajuutta vastaava aallonpituus $\\lambda_0$ ja päättele sen avulla, irrottaako punainen valo, jonka aallonpituus on $650\\,\\text{nm}$, elektroneja kaliumista.\n\nVastaa laatikkoon kohdan a) rajataajuus hertseinä.",
+      "text": "Kaliumin irrotustyö on $2{,}29\\,\\text{eV}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Laske kaliumin rajataajuus $f_0$.\n\nb) Laske rajataajuutta vastaava aallonpituus $\\lambda_0$ ja päättele sen avulla, irrottaako punainen valo, jonka aallonpituus on $650\\,\\text{nm}$, elektroneja kaliumista.\n\nVastaa laatikkoon kohdan a) rajataajuus hertseinä.",
       "kind": [
         "data"
       ],
-      "answer": 556000000000000.0,
+      "answer": 554000000000000.0,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.456e+33, "feedback": "Planckin vakion yksikössä on joule, mutta irrotustyö on annettu elektronivoltteina. Muunna se ensin."}
+      ]
     },
     {
       "id": "fy8-1-L1-08",
       "level": 1,
       "core": true,
-      "text": "Natriumin irrotustyö on $2{,}28\\,\\text{eV}$. Himmeä ultraviolettilamppu, jonka valon aallonpituus on $365\\,\\text{nm}$, irrottaa natriumpinnasta elektroneja heti, kun lamppu sytytetään. Fotonin energia on tällä aallonpituudella $3{,}40\\,\\text{eV}$. Kirkas punainen lamppu, jonka valon aallonpituus on $650\\,\\text{nm}$ ja fotonin energia $1{,}91\\,\\text{eV}$, ei irrota elektroneja lainkaan, vaikka sitä pidettäisiin päällä pitkään.\n\nSelitä fotonimallin avulla, miksi himmeä ultraviolettilamppu irrottaa elektroneja heti mutta kirkas punainen lamppu ei irrota yhtään.",
+      "text": "Natriumin irrotustyö on $2{,}36\\,\\text{eV}$. Himmeä ultraviolettilamppu, jonka valon aallonpituus on $365\\,\\text{nm}$, irrottaa natriumpinnasta elektroneja heti, kun lamppu sytytetään. Fotonin energia on tällä aallonpituudella $3{,}40\\,\\text{eV}$. Kirkas punainen lamppu, jonka valon aallonpituus on $650\\,\\text{nm}$ ja fotonin energia $1{,}91\\,\\text{eV}$, ei irrota elektroneja lainkaan, vaikka sitä pidettäisiin päällä pitkään.\n\nSelitä fotonimallin avulla, miksi himmeä ultraviolettilamppu irrottaa elektroneja heti mutta kirkas punainen lamppu ei irrota yhtään.",
       "kind": [
         "concept",
         "reasoning"
       ],
-      "answer": "Elektroni irtoaa, kun se absorboi yhden fotonin, jonka energia on vähintään irrotustyön suuruinen. Ultraviolettifotonin energia $3{,}40\\,\\text{eV}$ on suurempi kuin irrotustyö $2{,}28\\,\\text{eV}$, joten jo yksi fotoni irrottaa elektronin heti, vaikka fotoneja tulisi vähän. Punaisen valon fotonin energia $1{,}91\\,\\text{eV}$ on pienempi kuin irrotustyö, joten yksikään fotoni ei yksin riitä, eikä energiaa kerry useammasta fotonista. Siksi fotonien suuri määrä eli kirkkaus ei auta.",
+      "answer": "Elektroni irtoaa, kun se absorboi yhden fotonin, jonka energia on vähintään irrotustyön suuruinen. Ultraviolettifotonin energia $3{,}40\\,\\text{eV}$ on suurempi kuin irrotustyö $2{,}36\\,\\text{eV}$, joten jo yksi fotoni irrottaa elektronin heti, vaikka fotoneja tulisi vähän. Punaisen valon fotonin energia $1{,}91\\,\\text{eV}$ on pienempi kuin irrotustyö, joten yksikään fotoni ei yksin riitä, eikä energiaa kerry useammasta fotonista. Siksi fotonien suuri määrä eli kirkkaus ei auta.",
       "unit": "",
       "tolerance": 0.02
     },
@@ -158,7 +175,10 @@
       "text": "Cesiumin irrotustyö on $2{,}14\\,\\text{eV}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Mikä on pisin aallonpituus, jonka valo vielä irrottaa elektroneja cesiumista? Anna vastaus nanometreinä.",
       "answer": 579,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.283e-17, "feedback": "Tulos on järjettömän pieni aallonpituus. Missä yksikössä irrotustyön pitää olla, kun käytät näitä $h$:n ja $c$:n arvoja?"}
+      ]
     },
     {
       "id": "fy8-1-L2-02",
@@ -171,24 +191,32 @@
     {
       "id": "fy8-1-L2-03",
       "level": 2,
-      "text": "Kaukoultraviolettilamppu lähettää säteilyä, jonka aallonpituus on $222\\,\\text{nm}$. Säteily osuu magnesiumpintaan, jonka irrotustyö on $3{,}68\\,\\text{eV}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on irtoavien elektronien suurin liike-energia? Anna vastaus elektronivoltteina.",
-      "answer": 1.91,
+      "text": "Kaukoultraviolettilamppu lähettää säteilyä, jonka aallonpituus on $222\\,\\text{nm}$. Säteily osuu magnesiumpintaan, jonka irrotustyö on $3{,}66\\,\\text{eV}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on irtoavien elektronien suurin liike-energia? Anna vastaus elektronivoltteina.",
+      "answer": 1.93,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.586, "feedback": "Tämä on fotonin energia. Se ei muutu kokonaan elektronin liike-energiaksi: mitä muuta pitää ottaa huomioon?"},
+        {"value": 9.246, "feedback": "Irrotustyö kuluu elektronin irrottamiseen. Lisääkö vai vähentääkö se energiaa, joka jää liikkeeseen?"}
+      ]
     },
     {
       "id": "fy8-1-L2-04",
       "level": 2,
-      "text": "Tuntematonta metallia valaistaan ultraviolettisäteilyllä, jonka aallonpituus on $300\\,\\text{nm}$. Irtoavien elektronien suurimmaksi liike-energiaksi mitataan $1{,}85\\,\\text{eV}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on metallin irrotustyö? Anna vastaus elektronivoltteina.",
-      "answer": 2.28,
+      "text": "Tuntematonta metallia valaistaan ultraviolettisäteilyllä, jonka aallonpituus on $300\\,\\text{nm}$. Irtoavien elektronien suurimmaksi liike-energiaksi mitataan $1{,}77\\,\\text{eV}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on metallin irrotustyö? Anna vastaus elektronivoltteina.",
+      "answer": 2.36,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.133, "feedback": "Tämä on fotonin energia. Elektroneilla on lisäksi liike-energiaa: mitä se kertoo irrotustyöstä?"},
+        {"value": 5.903, "feedback": "Lisäsit liike-energian fotonin energiaan. Kirjoita valosähköinen yhtälö ja ratkaise siitä irrotustyö."}
+      ]
     },
     {
       "id": "fy8-1-L2-05",
       "level": 2,
       "core": true,
-      "text": "Valosähköisessä kokeessa mitataan estojännite $U_\\text{s}$ eli pienin vastajännite, joka pysäyttää kaikki irtoavat elektronit, eri aallonpituuksilla. Taulukko on esimerkkiaineisto, ja jännitteen mittausepävarmuus on noin $\\pm 0{,}02\\,\\text{V}$. Suurin liike-energia on $E_\\text{k,max} = eU_\\text{s}$, missä $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Valon nopeus on $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$.\n\na) Laske taajuudet $f = \\tfrac{c}{\\lambda}$ ja piirrä paperille kuvaaja $U_\\text{s}(f)$.\n\nb) Sovita pisteisiin suora ja lue sen kulmakerroin $k$ kahdesta suoralta valitusta pisteestä, ei kahdesta mittauspisteestä. Laske Planckin vakio $h = ek$.\n\nc) Lue suoralta rajataajuus $f_0$ ja päättele metallin irrotustyö.\n\nVastaa laatikkoon kohdan b) Planckin vakio yksikössä $\\text{J}\\,\\text{s}$.",
+      "text": "Valosähköisessä kokeessa mitataan pysäytysjännite $U_\\text{s}$ eri aallonpituuksilla. Taulukko on esimerkkiaineisto, ja jännitteen mittausepävarmuus on noin $\\pm 0{,}02\\,\\text{V}$. Suurin liike-energia on $E_\\text{k,max} = eU_\\text{s}$, missä $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Valon nopeus on $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$.\n\na) Laske taajuudet $f = \\tfrac{c}{\\lambda}$ ja piirrä paperille kuvaaja $U_\\text{s}(f)$.\n\nb) Sovita pisteisiin suora ja lue sen kulmakerroin $k$ kahdesta suoralta valitusta pisteestä, ei kahdesta mittauspisteestä. Laske Planckin vakio $h = ek$.\n\nc) Lue suoralta rajataajuus $f_0$ ja päättele metallin irrotustyö.\n\nVastaa laatikkoon kohdan b) Planckin vakio yksikössä $\\text{J}\\,\\text{s}$.",
       "kind": [
         "data",
         "graph"
@@ -197,7 +225,7 @@
       "unit": "J s",
       "tolerance": 0.05,
       "data": {
-        "caption": "Estojännite eri aallonpituuksilla",
+        "caption": "Pysäytysjännite eri aallonpituuksilla",
         "columns": [
           "$\\lambda\\,(\\text{nm})$",
           "$U_\\text{s}\\,(\\text{V})$"
@@ -313,7 +341,10 @@
       "text": "Kuvassa on kahden metallin A ja B irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Metallia A valaistaan valolla, jonka taajuus on $12 \\cdot 10^{14}\\,\\text{Hz}$. Lue kuvaajasta, kuinka suuri on irtoavien elektronien suurin liike-energia $E_\\text{k,max}$. Anna vastaus elektronivoltteina.",
       "answer": 2.66,
       "unit": "eV",
-      "tolerance": 0.05
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 2.063, "feedback": "Luit väärää suoraa. Kumman metallin elektronien energiaa kysyttiin?"}
+      ]
     },
     {
       "id": "fy8-1-L2-09",
@@ -326,7 +357,10 @@
       "text": "Kuvassa on kahden metallin A ja B irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Käytä valon nopeutta $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$. Lue kuvaajasta metallin B rajataajuus $f_0$ ja laske sitä vastaava raja-aallonpituus $\\lambda_0$. Anna vastaus nanometreinä.",
       "answer": 428,
       "unit": "nm",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 539.1, "feedback": "Tarkista, kumman suoran rajataajuuden luit kuvasta."}
+      ]
     },
     {
       "id": "fy8-1-L2-10",
@@ -336,7 +370,7 @@
         "experiment",
         "model"
       ],
-      "text": "Aineisto: <a href=\"https://phet.colorado.edu/en/simulations/photoelectric\" target=\"_blank\" rel=\"noopener\">PhET – Photoelectric Effect (Valosähköinen ilmiö)</a> (luettu 16. marraskuuta 2026)\n\nSimulaatiossa valo osuu metallilevyyn, ja levystä irtoavat elektronit näkyvät virtana. Valon aallonpituus ($\\text{nm}$) ja intensiteetti ($\\%$) asetetaan liukusäätimillä; taajuutta ei aseteta. Simulaatio toimii selaimessa.\n\na) Valitse kohdemetalliksi natrium ja pidä akun jännite nollassa. Muuta aallonpituutta liukusäätimen koko alueella ja selvitä, millä aallonpituuksilla elektroneja irtoaa. Voit halutessasi kokeilla myös muita metalleja.\n\nb) Etsi pisin aallonpituus $\\lambda_0$, jolla elektroneja vielä irtoaa, ja kirjaa se ylös. Muunna se rajataajuudeksi $f_0 = \\tfrac{c}{\\lambda_0}$ ja laske rajataajuutta vastaava fotonin energia $hf_0$ elektronivoltteina. Käytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nc) Valitse aallonpituus, jolla elektroneja irtoaa. Muuta ensin intensiteettiä ja sitten aallonpituutta lyhyemmäksi. Kirjaa, miten virta eli irtoavien elektronien määrä ja elektronien suurin liike-energia muuttuvat. Liike-energian saat selville säätämällä akun jännitettä, kunnes virta pysähtyy (estojännite), tai simulaation energiakuvaajasta.\n\nd) Selitä, miksi pelkkä klassinen aaltomalli, jossa valon energia jakautuu tasaisesti pinnalle, ei selitä kohtien a) ja c) havaintoja.\n\nVastaa laatikkoon kohdan b) rajataajuutta vastaava fotonin energia $hf_0$ natriumille yksikössä $\\text{eV}$.",
+      "text": "Aineisto: <a href=\"https://phet.colorado.edu/en/simulations/photoelectric\" target=\"_blank\" rel=\"noopener\">PhET – Photoelectric Effect (Valosähköinen ilmiö)</a> (luettu 16. marraskuuta 2026)\n\nSimulaatiossa valo osuu metallilevyyn, ja levystä irtoavat elektronit näkyvät virtana. Valon aallonpituus ($\\text{nm}$) ja intensiteetti ($\\%$) asetetaan liukusäätimillä; taajuutta ei aseteta. Simulaatio toimii selaimessa.\n\na) Valitse kohdemetalliksi natrium ja pidä akun jännite nollassa. Muuta aallonpituutta liukusäätimen koko alueella ja selvitä, millä aallonpituuksilla elektroneja irtoaa. Voit halutessasi kokeilla myös muita metalleja.\n\nb) Etsi pisin aallonpituus $\\lambda_0$, jolla elektroneja vielä irtoaa, ja kirjaa se ylös. Muunna se rajataajuudeksi $f_0 = \\tfrac{c}{\\lambda_0}$ ja laske rajataajuutta vastaava fotonin energia $hf_0$ elektronivoltteina. Käytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nc) Valitse aallonpituus, jolla elektroneja irtoaa. Muuta ensin intensiteettiä ja sitten aallonpituutta lyhyemmäksi. Kirjaa, miten virta eli irtoavien elektronien määrä ja elektronien suurin liike-energia muuttuvat. Liike-energian saat selville säätämällä akun jännitettä, kunnes virta pysähtyy (pysäytysjännite), tai simulaation energiakuvaajasta.\n\nd) Selitä, miksi pelkkä klassinen aaltomalli, jossa valon energia jakautuu tasaisesti pinnalle, ei selitä kohtien a) ja c) havaintoja.\n\nVastaa laatikkoon kohdan b) rajataajuutta vastaava fotonin energia $hf_0$ natriumille yksikössä $\\text{eV}$.",
       "answer": 2.3,
       "unit": "eV",
       "tolerance": 0.05
@@ -397,18 +431,27 @@
     {
       "id": "fy8-1-L3-01",
       "level": 3,
-      "text": "Natriumpintaa, jonka irrotustyö on $2{,}28\\,\\text{eV}$, valaistaan ultraviolettisäteilyllä, jonka aallonpituus on $350\\,\\text{nm}$.\n\nElektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nKuinka suuri on nopeimpien irtoavien elektronien vauhti? Anna vastaus yksikössä $\\text{m/s}$.",
-      "answer": 666000.0,
+      "text": "Natriumpintaa, jonka irrotustyö on $2{,}36\\,\\text{eV}$, valaistaan ultraviolettisäteilyllä, jonka aallonpituus on $350\\,\\text{nm}$.\n\nElektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nKuinka suuri on nopeimpien irtoavien elektronien vauhti? Anna vastaus yksikössä $\\text{m/s}$.",
+      "answer": 645000.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.116e6, "feedback": "Käytit elektronin liike-energiana fotonin koko energiaa. Mikä osa fotonin energiasta jää elektronin liikkeeseen?"},
+        {"value": 1.612e+15, "feedback": "Liike-energian kaavassa massa on kilogrammoina. Missä yksikössä energian pitää silloin olla?"},
+        {"value": 4.161e+11, "feedback": "Tämä on nopeuden neliö. Mikä vaihe puuttuu?"}
+      ]
     },
     {
       "id": "fy8-1-L3-02",
       "level": 3,
-      "text": "Natriumpintaa, jonka irrotustyö on $2{,}28\\,\\text{eV}$, valaistaan hyvin himmeällä sinisellä valolla, jonka intensiteetti on $1{,}0 \\cdot 10^{-6}\\,\\text{W/m}^2$. Kokeessa elektroneja alkaa irrota heti.\n\nTutki, mitä aaltomalli ennustaisi: oletetaan, että yksi elektroni kerää kaiken energian, joka osuu sen kohdalle pinta-alalle $1{,}0 \\cdot 10^{-20}\\,\\text{m}^2$ (suunnilleen yhden atomin poikkipinta-ala), eikä energiaa häviä minnekään. $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nKuinka kauan elektronin pitäisi kerätä energiaa, ennen kuin se on saanut irrotustyön verran? Anna vastaus vuorokausina.",
-      "answer": 420,
+      "text": "Natriumpintaa, jonka irrotustyö on $2{,}36\\,\\text{eV}$, valaistaan hyvin himmeällä sinisellä valolla, jonka intensiteetti on $1{,}0 \\cdot 10^{-6}\\,\\text{W/m}^2$. Kokeessa elektroneja alkaa irrota heti.\n\nTutki, mitä aaltomalli ennustaisi: oletetaan, että yksi elektroni kerää kaiken energian, joka osuu sen kohdalle pinta-alalle $1{,}0 \\cdot 10^{-20}\\,\\text{m}^2$ (noin kymmenesosa yhden atomin poikkipinta-alasta), eikä energiaa häviä minnekään. $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nKuinka kauan elektronin pitäisi kerätä energiaa, ennen kuin se on saanut irrotustyön verran? Anna vastaus vuorokausina.",
+      "answer": 440,
       "unit": "vrk",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.781e+07, "feedback": "Tämä on aika sekunteina. Missä yksikössä vastaus pyydetään?"},
+        {"value": 10500, "feedback": "Tämä on aika tunteina. Missä yksikössä vastaus pyydetään?"}
+      ]
     },
     {
       "id": "fy8-1-L3-03",
@@ -421,7 +464,7 @@
     {
       "id": "fy8-1-L3-04",
       "level": 3,
-      "text": "Valokennon katodia valaistaan valolla, jonka aallonpituus on $400\\,\\text{nm}$. Valon teho on ensin $P_1 = 1{,}0\\,\\text{mW}$ ja sitten $P_2 = 2{,}0\\,\\text{mW}$. Taulukko on esimerkkiaineisto: se antaa kennon virran $I_1$ ja $I_2$ jännitteen $U$ funktiona. Negatiivinen jännite hidastaa elektroneja matkalla katodilta anodille, ja suuri positiivinen jännite kerää kaikki irtoavat elektronit, jolloin virta saavuttaa kyllästysarvonsa. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Lue taulukosta estojännite $U_\\text{s}$ ja laske katodin irrotustyö $W$.\n\nb) Laske, kuinka monta fotonia katodille osuu sekunnissa teholla $P_1$ ja kuinka monta elektronia sekunnissa kyllästysvirta $I_1$ vastaa. Laske näiden avulla, kuinka suuri osuus fotoneista irrottaa elektronin (kvanttisaanto).\n\nc) Laske kvanttisaanto myös teholla $P_2$ ja selitä, miksi estojännite pysyy samana, vaikka kyllästysvirta kaksinkertaistuu.\n\nVastaa laatikkoon kohdan b) kvanttisaanto prosentteina.",
+      "text": "Valokennon katodia valaistaan valolla, jonka aallonpituus on $400\\,\\text{nm}$. Valon teho on ensin $P_1 = 1{,}0\\,\\text{mW}$ ja sitten $P_2 = 2{,}0\\,\\text{mW}$. Taulukko on esimerkkiaineisto: se antaa kennon virran $I_1$ ja $I_2$ jännitteen $U$ funktiona. Negatiivinen jännite hidastaa elektroneja matkalla katodilta anodille, ja suuri positiivinen jännite kerää kaikki irtoavat elektronit, jolloin virta saavuttaa kyllästysarvonsa. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Lue taulukosta pysäytysjännite $U_\\text{s}$ ja laske katodin irrotustyö $W$.\n\nb) Laske, kuinka monta fotonia katodille osuu sekunnissa teholla $P_1$ ja kuinka monta elektronia sekunnissa kyllästysvirta $I_1$ vastaa. Laske näiden avulla, kuinka suuri osuus fotoneista irrottaa elektronin (kvanttisaanto).\n\nc) Laske kvanttisaanto myös teholla $P_2$ ja selitä, miksi pysäytysjännite pysyy samana, vaikka kyllästysvirta kaksinkertaistuu.\n\nVastaa laatikkoon kohdan b) kvanttisaanto prosentteina.",
       "kind": [
         "data",
         "model",
@@ -431,7 +474,7 @@
       "unit": "%",
       "tolerance": 0.03,
       "data": {
-        "caption": "Valokennon virta kahdella valotehoilla",
+        "caption": "Valokennon virta kahdella valoteholla",
         "columns": [
           "$U\\,(\\text{V})$",
           "$I_1\\,(\\mu\\text{A})$",
@@ -499,7 +542,7 @@
     {
       "id": "fy8-1-L3-05",
       "level": 3,
-      "text": "Valokennon katodi on kaliumia, jonka irrotustyö on $2{,}30\\,\\text{eV}$. Katodia valaistaan kolmella LED-lähteellä yhtä aikaa (taulukko, esimerkkiaineisto). Oletetaan, että jokaista tuhatta katodille osuvaa fotonia kohti, jonka energia riittää irrottamaan elektronin, irtoaa keskimäärin yksi elektroni ja että kennoon on kytketty niin suuri positiivinen jännite, että kaikki irronneet elektronit päätyvät anodille. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Laske jokaisen lähteen fotonin energia elektronivoltteina ja päättele, mitkä lähteet irrottavat elektroneja.\n\nb) Laske kennon virta, kun kaikki kolme lähdettä ovat päällä.\n\nc) Laske estojännite tässä tilanteessa ja selitä, miksi punaisen lähteen suuri teho ei vaikuta virtaan eikä estojännitteeseen.\n\nVastaa laatikkoon kohdan b) kennon virta mikroampeereina.",
+      "text": "Valokennon katodi on kaliumia, jonka irrotustyö on $2{,}29\\,\\text{eV}$. Katodia valaistaan kolmella LED-lähteellä yhtä aikaa (taulukko, esimerkkiaineisto). Oletetaan, että jokaista tuhatta katodille osuvaa fotonia kohti, jonka energia riittää irrottamaan elektronin, irtoaa keskimäärin yksi elektroni ja että kennoon on kytketty niin suuri positiivinen jännite, että kaikki irronneet elektronit päätyvät anodille. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Laske jokaisen lähteen fotonin energia elektronivoltteina ja päättele, mitkä lähteet irrottavat elektroneja.\n\nb) Laske kennon virta, kun kaikki kolme lähdettä ovat päällä.\n\nc) Laske pysäytysjännite tässä tilanteessa ja selitä, miksi punaisen lähteen suuri teho ei vaikuta virtaan eikä pysäytysjännitteeseen.\n\nVastaa laatikkoon kohdan b) kennon virta mikroampeereina.",
       "kind": [
         "data",
         "model",

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7bfa9d44cb725117
+CONTENT-HASH: 7e1d3de38d2c552c
 
 ## Blocking
-
-## Polish
 - none
 
+## Polish
+- [Minor] solutions.md:272 (for science:) — "7,1 GW eli noin 7 GW … Desimaali näyttää…" leaves a student unsure which answer counts — say in one sentence why the decimal is kept.
+
 ## Checked
-- Delta: exercises.json diff (L1-09, L1-10 moved to L2-09, L2-10; 8800 h), solutions.md headings and 4,73 : 1,73 chain, answers.py read as text.
-- Captures opened: L2-1280-10 (end of 6-17's solution, 6-18 task, hint, Annettu to Sijoitus). Units upright, display blocks on their own rows, nothing clipped; wording clear.
+- Delta: own 390 px captures of the fi-easy build, cards L1-07, L2-02, L2-06, L3-01, L3-04, answers and solutions open.
+- "opiskelija" consistent, chains wrap, tables fit; no overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

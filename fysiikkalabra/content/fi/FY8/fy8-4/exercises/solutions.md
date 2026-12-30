@@ -125,7 +125,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, joten $hf = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3{,}6118 \cdot 10^{-19}\,\text{J}$ ja $P = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 8{,}668 \cdot 10^{-15}\,\text{W}$
 **Vastaus:** $8{,}67 \cdot 10^{-15}\,\text{W}$, kolme merkitsevää numeroa kuten fotonimäärässä $2{,}40 \cdot 10^4$ ja aallonpituudessa $550\,\text{nm}$.
-**Järkevyys:** Teho on miljoonasosamiljardisosa watista, joten tällainen valo on silmälle näkymättömän heikkoa. Tarkistus toisin päin: $\tfrac{8{,}668 \cdot 10^{-15}\,\text{W}}{3{,}6118 \cdot 10^{-19}\,\text{J}} = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
+**Järkevyys:** Teho on vain noin $10^{-14}\,\text{W}$, joten valo on hyvin heikkoa. Tarkistus toisin päin: $\tfrac{8{,}668 \cdot 10^{-15}\,\text{W}}{3{,}6118 \cdot 10^{-19}\,\text{J}} = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
 
 ## fy8-4-L3-01
 **Annettu:** aallonpituus $\lambda = 589\,\text{nm}$, atomin massa $m = 3{,}82 \cdot 10^{-26}\,\text{kg}$, alkunopeus $v_0 = 3{,}00 \cdot 10^2\,\text{m/s}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -231,7 +231,7 @@ Kun $N = 50$, sivukaistojen $6$ ja $7$ ($\pm 2{,}5$) ero tummiin ($3$–$5$; $\p
 \begin{aligned}
 3 + 6 + 3 + 22 + 5 + 7 + 4 &= 50
 \end{aligned}
-$$. Keskikaistan osuus pysyy noin puolessa kaikista osumista ($44\,\%$, $49{,}6\,\%$, $47{,}5\,\%$), mutta se heilahtelee pienellä $N$:llä eniten. Jos fotonit kulkisivat kuulien tavoin, tummille kaistoille osuisi suunnilleen yhtä paljon kuin kirkkaille sivukaistoille eikä tummia raitoja syntyisi. Nyt tummille kaistoille osuu vain noin $4\,\%$ osumista (esimerkiksi $\tfrac{208}{5000} = 4{,}2\,\%$).
+$$. Keskikaistan osuus pysyy noin puolessa kaikista osumista ($44\,\%$, $49{,}6\,\%$, $47{,}5\,\%$), mutta se heilahtelee pienellä $N$:llä eniten. Jos fotonit kulkisivat kuulien tavoin, tummille kaistoille osuisi suunnilleen yhtä paljon kuin kirkkaille sivukaistoille eikä tummia raitoja syntyisi. Nyt kullekin tummalle kaistalle osuu vain noin $4\,\%$ osumista (esimerkiksi $\tfrac{208}{5000} = 4{,}2\,\%$), neljälle yhteensä noin $16\,\%$.
 
 ## fy8-4-L2-06
 **Annettu:** tulevan säteilyn aallonpituus $\lambda = 71{,}10\,\text{pm}$ ja sironneen säteilyn aallonpituudet $\lambda'$ kulmilla $\theta = 30\,{}^\circ$, $60\,{}^\circ$, $90\,{}^\circ$, $120\,{}^\circ$ ja $150\,{}^\circ$ (taulukko)
@@ -243,7 +243,7 @@ Pisteiden suhde $\tfrac{\Delta\lambda}{1 - \cos\theta}$ on $2{,}39\,\text{pm}$, 
 **Kaava:** $\Delta\lambda = k \cdot (1 - \cos\theta)$, missä $k$ on suoran kulmakerroin
 **Muunnokset:** Ei tarvita: kaikki aallonpituudet ovat pikometreinä. Luku $1 - \cos\theta$ on yksikötön.
 **Sijoitus:** Kulmalla $\theta = 180\,{}^\circ$ on $\cos 180\,{}^\circ = -1$, joten $1 - \cos\theta = 2$ ja $\Delta\lambda = 2{,}426\,\text{pm} \cdot 2 = 4{,}852\,\text{pm}$. Kulmakerroin $2{,}426\,\text{pm}$ on origon kautta kulkevan suoran sovitus kaikkiin viiteen pisteeseen. Arvo $2$ on hieman suurimman mitatun pisteen ($1{,}866$) ulkopuolella, joten tulos on suoran jatke. Jatke on perusteltu, koska pisteet asettuvat suoralle ja suora kulkee fysikaalisesti perustellusti origon kautta.
-**Vastaus:** $4{,}85\,\text{pm}$. Aallonpituuden muutokset tunnetaan noin $0{,}01\,\text{pm}$:n tarkkuudella, joten kolme merkitsevää numeroa on perusteltu.
+**Vastaus:** $4{,}85\,\text{pm}$. Pisteet poikkeavat suorasta enintään noin $0{,}04\,\text{pm}$. Viiden pisteen sovituksesta tuloksen epävarmuus on noin $0{,}02\,\text{pm}$, joten kolme merkitsevää numeroa on perusteltu.
 **Järkevyys:** Suurin kuvaajan piste $\theta = 150\,{}^\circ$ antaa $4{,}55\,\text{pm}$, ja takaisinsironta on vielä suurempi kulma, joten arvon on oltava vähän suurempi, $4{,}85\,\text{pm}$. Aallonpituus kasvaa vain noin $\tfrac{4{,}85}{71{,}10} \approx 6{,}8\,\%$, joten sironneen fotonin aallonpituus on noin $75{,}95\,\text{pm}$.
 
 ## fy8-4-L2-07
@@ -318,13 +318,13 @@ d) peräkkäisten fotonien väli on noin $75\,\text{km}$, mikä on noin $50\,000
 
 e) Raitakuvio syntyy, kun aalto kulkee molempien rakojen kautta ja aaltojen yhteisvaikutus määrää osumatodennäköisyyden. Jos mittari paljastaa reitin, fotoni on kulkenut vain toisen raon kautta, aaltojen yhteisvaikutusta ei ole, ja osumat jakautuvat kahden yhden raon kuvion summaksi ilman tummia raitoja.
 
-Kuvio edellyttää siis sitä, ettei reittiä tiedetä, eikä se voi syntyä siitä, että fotoni kulkee tunnetusti vain toisen raon kautta.
+Kuvio edellyttää siis sitä, ettei reittiä tiedetä, eikä se voi syntyä, jos jokaisen fotonin tiedetään kulkevan vain toisen raon kautta.
 **Järkevyys:** Tarkistus toisin päin: $321{,}4\,\tfrac{1}{\text{s}} \cdot 15{,}56\,\text{s} = 5000$. Rekisteröidyt osumat ovat $0{,}080 \cdot 4017 \approx 321$, noin $8\,\%$ rakoihin tulleista fotoneista. Kun fotoneja tulee noin $4000$ sekunnissa, ne tulevat keskimäärin $0{,}25\,\text{ms}$:n välein, ja valon kulku $1{,}5\,\text{m}$:n laitteen läpi kestää vain $5\,\text{ns}$, joten laite on lähes aina tyhjä.
 
 ## fy8-4-L3-05
 **Annettu:** tulevan fotonin aallonpituus $\lambda = 0{,}07110\,\text{nm}$, sironneen $\lambda' = 0{,}07476\,\text{nm}$ kulmalla $\theta = 120\,{}^\circ$ (taulukon kolmas rivi), elektroni aluksi levossa, $m_\text{e} = 9{,}109 \cdot 10^{-31}\,\text{kg}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** elektronin liikemäärän suuruus $p_\text{e}$ yksikössä $10^{-23}\,\text{kg}\cdot\text{m/s}$ ja liike-energian vertailu
-**Periaate:** Liikemäärä säilyy vektorisuureena: $\overline{p} = \overline{p}' + \overline{p}_e$, joten $\overline{p}_e = \overline{p} - \overline{p}'$. Vektorit $\overline{p}$, $\overline{p}'$ ja $\overline{p}_e$ muodostavat kolmion, jossa $\overline{p}$:n ja $\overline{p}'$:n välinen kulma on sirontakulma $\theta$. Fotonin liikemäärä on $\tfrac{h}{\lambda}$. Energia säilyy myös, joten elektronin liike-energia on fotonin energian menetys.
+**Periaate:** Liikemäärä säilyy vektorisuureena: $\overline{p} = \overline{p}' + \overline{p}_\text{e}$, joten $\overline{p}_\text{e} = \overline{p} - \overline{p}'$. Vektorit $\overline{p}$, $\overline{p}'$ ja $\overline{p}_\text{e}$ muodostavat kolmion, jossa $\overline{p}$:n ja $\overline{p}'$:n välinen kulma on sirontakulma $\theta$. Fotonin liikemäärä on $\tfrac{h}{\lambda}$. Energia säilyy myös, joten elektronin liike-energia on fotonin energian menetys.
 **Kaava:** $p = \dfrac{h}{\lambda}$, $p' = \dfrac{h}{\lambda'}$ ja kosinilauseella $p_\text{e} = \sqrt{p^2 + p'^2 - 2pp'\cos\theta}$. Liike-energia on $E_\text{k} = \dfrac{p_\text{e}^2}{2m_\text{e}}$ tai $E_\text{k} = hf - hf' = \dfrac{hc}{\lambda} - \dfrac{hc}{\lambda'}$.
 **Muunnokset:** $$
 \begin{aligned}
@@ -345,7 +345,7 @@ $$. Kulmalla $\theta = 120\,{}^\circ$ on $\cos 120\,{}^\circ = -0{,}5$.
 &\cdot 8{,}863) \cdot 10^{-48}\,\text{kg}^2\text{m}^2/\text{s}^2 \\
 &= 2{,}480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2
 \end{aligned}
-$$, joten $p_\text{e} = 1{,}575 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$. c) Liikemäärästä $E_\text{k} = \dfrac{2{,}480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2}{2 \cdot 9{,}109 \cdot 10^{-31}\,\text{kg}} = 1{,}361 \cdot 10^{-16}\,\text{J} = 850\,\text{eV}$. Energian säilymisestä $$
+$$, joten $p_\text{e} = 1{,}5748 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$. c) Liikemäärästä $E_\text{k} = \dfrac{2{,}480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2}{2 \cdot 9{,}109 \cdot 10^{-31}\,\text{kg}} = 1{,}361 \cdot 10^{-16}\,\text{J} = 850\,\text{eV}$. Energian säilymisestä $$
 \begin{aligned}
 E_\text{k} &= 2{,}794 \cdot 10^{-15}\,\text{J} \\
 &- 2{,}657 \cdot 10^{-15}\,\text{J} \\
@@ -353,6 +353,7 @@ E_\text{k} &= 2{,}794 \cdot 10^{-15}\,\text{J} \\
 &= 854\,\text{eV}
 \end{aligned}
 $$.
+<svg data-fig="fy8-4/liikemaarat"></svg>
 **Vastaus:** $1{,}57 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$, kolme merkitsevää numeroa, koska aallonpituuden muutos $$
 \begin{aligned}
 \Delta\lambda &= 0{,}07476\,\text{nm} - 0{,}07110\,\text{nm} \\
@@ -360,7 +361,7 @@ $$.
 &= 3{,}66\,\text{pm}
 \end{aligned}
 $$ tunnetaan kolmella numerolla. Kaksi liike-energian arvoa, $850\,\text{eV}$ ja $854\,\text{eV}$, poikkeavat toisistaan vain noin $0{,}5\,\%$, joten ne sopivat yhteen: liikemäärän ja energian säilyminen antavat saman tuloksen. Pieni ero johtuu siitä, että aallonpituuden muutos $3{,}66\,\text{pm}$ tunnetaan vain kolmen numeron tarkkuudella.
-**Järkevyys:** Kolmion sivun $p_\text{e}$ täytyy olla fotonien liikemäärien erotusta suurempi ja summaa pienempi: $0{,}456 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa, joten tulos on lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$ eli noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$), ja aallonpituus kasvoi noin $5\,\%$, mikä on saman suuruusluokan.
+**Järkevyys:** Kolmion sivun $p_\text{e}$ täytyy olla fotonien liikemäärien erotusta suurempi ja summaa pienempi: $0{,}046 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa, joten tulos on lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$ eli noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$), ja aallonpituus kasvoi noin $5\,\%$, mikä on saman suuruusluokan.
 
 ## fy8-4-L1-09
 **Annettu:** kuvasta luettu vihreän viivan aallonpituus $\lambda = 546\,\text{nm}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -429,7 +430,7 @@ E &\approx \dfrac{1240\,\text{eV}\,\text{nm}}{0{,}0711\,\text{nm}} \\
 \dfrac{E}{m_\text{e}c^2} &\approx \dfrac{17{,}4\,\text{keV}}{511\,\text{keV}} \\
 &\approx 0{,}034
 \end{aligned}
-$$ Fotonin energia on vain noin kolme prosenttia lepoenergiasta, joten elektroni saa törmäyksessä vain pienen osan energiasta: Comptonin ilmiössä aallonpituus kasvaa tällöin vain muutaman prosentin, kuten sirontakokeessa, jossa aallonpituus $0{,}0711\,\text{nm}$ kasvoi arvoon $0{,}0735\,\text{nm}$ eli noin $3{,}4\,\%$. Näkyvän valon fotonin energia on vielä tuhatkertaa pienempi.
+$$ Fotonin energia on vain noin kolme prosenttia lepoenergiasta, joten elektroni saa törmäyksessä vain pienen osan energiasta: Comptonin ilmiössä aallonpituus kasvaa tällöin vain muutaman prosentin, kuten sirontakokeessa, jossa aallonpituus $0{,}0711\,\text{nm}$ kasvoi arvoon $0{,}0735\,\text{nm}$ eli noin $3{,}4\,\%$. Näkyvän valon fotonin energia on vielä tuhansia kertoja pienempi.
 
 ## fy8-4-L2-09
 **Annettu:** kuvasta luetut energiatasot $E_3 = -3{,}0\,\text{eV}$ ja $E_1 = -8{,}0\,\text{eV}$; $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -483,4 +484,4 @@ p &= \dfrac{h}{\lambda} \\
 
 **Vastaus:** $10^{-27}\,\text{kg m/s}$. Perustelu: $p = h/\lambda$.
 
-**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ liikemäärä on $1{,}1\ldots1{,}3\cdot10^{-27}\,\text{kg m/s}$, aina sama suuruusluokka $10^{-27}\,\text{kg m/s}$. Vertailu: $2\,\text{mg}$ painavan hyttysen liikemäärä nopeudella $1\,\text{m/s}$ on $2\cdot10^{-6}\,\text{kg m/s}$, joten fotonin liikemäärä on noin $10^{-21}$-osa siitä. Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä.
+**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ liikemäärä on $1{,}1\ldots1{,}3\cdot10^{-27}\,\text{kg m/s}$, aina sama suuruusluokka $10^{-27}\,\text{kg m/s}$. Vertailu: $2\,\text{mg}$ painavan hyttysen liikemäärä nopeudella $1\,\text{m/s}$ on $2\cdot10^{-6}\,\text{kg m/s}$, joten fotonin liikemäärä on noin $10^{-21}$-osa siitä. Siksi yhden fotonin liikemäärää ei huomaa arjessa. Valon työntö näkyy vasta, kun fotoneja on hyvin paljon ja mittaus on herkkä.

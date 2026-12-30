@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7ac25460a754c064
+CONTENT-HASH: 635d1057b6763fcf
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md:125,127 and 202 — Formula uses t_{\text{AVG}}, \text{SUM}, Substitution uses t_{\text{avg}}, 'sum': unify to lowercase (carried from round 0). Round-1 blocking v_r/v_t is fixed: v_t throughout.
+- none
 
 ## Checked
-- Delta: Formula rows now run basic law, derived formula, symbolic simplification, then Substitution uses the last symbolic form; symbols match between rows.
-- ΣF=0, mg−kv_t=0, e=vBl→I→F=IlB→(Bl)²v/R, energy balance E_k1=E_k2+Q: symbols consistent with Substitution.
-- No Finnish subscripts in the formulas now.
-- Language checked: en.
+- Delta: L3-06 "an aluminium tube" stands alone without the earlier task.
+- Earlier Polish (ambiguous "field") is fixed: "This electric field".
+- $m_\text{tube}$, the chord-slope explanation, 4.806 and $1.0 \cdot 10^2$ mW are clear and followable.
+- Language checked: en. Hash unchanged at start and end.

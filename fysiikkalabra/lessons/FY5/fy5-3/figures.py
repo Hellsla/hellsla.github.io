@@ -27,8 +27,7 @@ def arc(cx, cy, R, d0, d1, steps=40):
 
 def hero():
     f = H.hero("fy53-hero", "Kuvitus: leikkikentän karuselli pyörii kesäpäivänä. Toinen lapsi seisoo karusellin reunalla, "
-               "toinen lähellä keskitankoa. Kummankin kohdalla on sininen nuoli liikkeen suuntaan radan tangentin suuntaisesti; "
-               "reunalla seisovan lapsen nuoli on kaksi kertaa niin pitkä kuin keskellä seisovan.")
+               "toinen lähellä keskitankoa.")
     H.sky(f, "fy53h", bottom=600)
     H.sun(f, "fy53h", 1040, 110, r=50)
     H.cloud(f, 250, 110, 1.0); H.cloud(f, 760, 80, 0.8)
@@ -66,12 +65,6 @@ def hero():
     in_k = (cx + 0.41 * rx * math.cos(math.radians(200)), cy + 0.41 * ry * math.sin(math.radians(200)))
     H.person(f, in_k[0], in_k[1], shirt=SAND_DARK, sc=0.46)
     H.person(f, rim_k[0], rim_k[1], shirt=GOOD, sc=0.52)
-    # their velocities: tangent to the circle in the floor's perspective, the rim's twice as long
-    for (px, py), deg, length in ((rim_k, 50, 190), (in_k, 200, 95)):
-        tx, ty = -rx * math.sin(math.radians(deg)), ry * math.cos(math.radians(deg))
-        L = math.hypot(tx, ty); ux, uy = tx / L, ty / L
-        x0, y0 = px + 30 * ux, py - 80 + 30 * uy
-        f.block_arrow(x0, y0, x0 + length * ux, y0 + length * uy, COLD, shaft=12, head=30, headlen=24)
     return f.svg()
 
 
@@ -169,7 +162,7 @@ def dv():
 
 
 def two_radii():
-    f = Fig("fy53-rad", 380, "Kaavakuva ylhäältä: kaksi kohtaa A ja B ovat samalla säteellä pyörivässä karusellissa, A etäisyydellä "
+    f = Fig("fy53-rad", 380, "Kaavakuva ylhäältä: kaksi kohtaa A ja B ovat pyörivässä karusellissa samalla keskipisteestä lähtevällä suoralla, A etäisyydellä "
             "r ja B etäisyydellä 2r keskipisteestä. Samassa ajassa kumpikin kiertyy yhtä suuren osan kierroksesta, mutta B:n "
             "kulkema kaari on kaksi kertaa niin pitkä, ja B:n sininen nopeusvektori on kaksi kertaa niin pitkä kuin A:n. "
             "Mittasuhteet ovat oikeat.")
@@ -204,7 +197,7 @@ def karuselli():
     f = Fig("fy53-kar", 330, "Kaavakuva ylhäältä: pyörivä karuselli, jonka keskipiste on merkitty mustalla pisteellä. Keskipisteestä oikealle "
             "kulkevalla säteellä ovat pisteet A ja B. Pisteen A etäisyys keskipisteestä on 0,60 metriä ja pisteen B 1,80 metriä; "
             "etäisyydet on merkitty mittanuolilla. Mittasuhteet ovat oikeat, ja karusellin reuna on 2,00 metrin päässä keskipisteestä.")
-    cx, cy, R, m = 200, 165, 160, 80
+    cx, cy, R, m = 200, 165, 152, 76
     f.circle(cx, cy, R, SAND_LIGHT, GRAIN, 3)
     for deg in (60, 120, 180, 240, 300):
         x, y = pos(cx, cy, R, deg); f.line(cx, cy, x, y, SAND, 2)
@@ -213,9 +206,9 @@ def karuselli():
     xa, xb = cx + 0.60 * m, cx + 1.80 * m
     for x, name in ((xa, r"\text{A}"), (xb, r"\text{B}")):
         f.circle(x, cy, 8, WHITE, INK, 2.5)
-        f.tex(x, cy - 26, name, "middle")
+        f.tex(x - (5 if x == xb else 0), cy - 26, name, "middle")
     # dimension lines: r_A above the radius, r_B below it
-    for x1, x2, y, label, tx in ((cx, xa, cy - 66, r"r_\text{A} = 0{,}60\,\text{m}", cx - 20), (cx, xb, cy + 50, r"r_\text{B} = 1{,}80\,\text{m}", cx + 20)):
+    for x1, x2, y, label, tx in ((cx, xa, cy - 63, r"r_\text{A} = 0{,}60\,\text{m}", cx - 20), (cx, xb, cy + 48, r"r_\text{B} = 1{,}80\,\text{m}", cx)):
         f.line(x1, y, x2, y, INK, 2)
         f.line(x1, y - 7, x1, y + 7, INK, 2); f.line(x2, y - 7, x2, y + 7, INK, 2)
         f.tex(tx, y + (-22 if y < cy else 24), label, "start", w=220)

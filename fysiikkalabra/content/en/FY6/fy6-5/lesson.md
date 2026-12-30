@@ -65,9 +65,9 @@ It is approximately zero. The resistance of the conductor is negligibly small, s
 ```
 
 ### A round trip in a loop: Kirchhoff's voltage law
-A **loop** is a closed path in a circuit that returns to its starting point. When a loop is traversed, the potential returns to the same value from which it started. Therefore **the sum of the rises and drops of potential in a loop is zero**. This is Kirchhoff's voltage law. In a circuit of one loop the voltage of the source is equal to the sum of the voltages of the resistors. In terms of energy, voltage tells how much energy per unit of charge changes from one form to another (chapter *Circuit, electric current and voltage*): a charge gains energy in the source and gives up the same amount in the resistors.
+A **loop** is a closed path in a circuit that returns to its starting point. When a loop of a direct-current circuit is traversed, the potential returns to the same value from which it started. Therefore **the sum of the rises and drops of potential in a loop is zero**. This is Kirchhoff's voltage law. In a circuit of one loop the voltage of the source is equal to the sum of the voltages of the resistors. In terms of energy, voltage tells how much energy per unit of charge changes from one form to another (chapter *Circuit, electric current and voltage*): a charge gains energy in the source and gives up the same amount in the resistors.
 
-The circuit of the figure has two loops through the source, one through the resistor $R_2$ and the other through the resistor $R_3$. In each of them the $9.0\,\text{V}$ of the source divides into the voltage $3.0\,\text{V}$ of the resistor $R_1$ and the voltage $6.0\,\text{V}$ of the branch. This is why the voltage across parallel branches is the same.
+The circuit of the figure has two loops through the source, one through the resistor $R_2$ and the other through the resistor $R_3$. In each of them the $9.0\,\text{V}$ of the source divides into the voltage $3.0\,\text{V}$ of the resistor $R_1$ and the voltage $6.0\,\text{V}$ of the branch. Both branches are connected between the same two points, so the voltage across parallel branches is the same.
 
 ### A bird on a wire
 The bird's feet are at two points of the same wire, only a few centimetres apart. The bird is a branch parallel to the piece of wire between its feet, whose resistance is negligible. Therefore the voltage between the feet is only millivolts, and by Ohm's law a negligible current flows through the bird. By the current law almost all the current thus continues along the wire. The potential of the bird relative to the ground is high, but danger would arise only if it touched another wire or a pylon at the same time, since their potential is different. For a person the situation is not comparable: a high-voltage line must not be approached, because an electric arc can form even without contact.
@@ -117,11 +117,11 @@ A **potential graph** shows the potential at different points of a loop. In the 
   <foreignObject x="64" y="95.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$9$</div></foreignObject>
   <foreignObject x="532" y="275.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{point}$</div></foreignObject>
   <foreignObject x="86" y="13.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V\ (\text{V})$</div></foreignObject>
-  <rect x="127.5" y="70" width="27" height="220" fill="#eef5f9"/>
+  <rect x="127.5" y="70" width="27" height="218.5" fill="#eef5f9"/>
   <foreignObject x="119" y="71.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$U$</div></foreignObject>
-  <rect x="230.5" y="70" width="45" height="220" fill="#eef5f9"/>
+  <rect x="230.5" y="70" width="45" height="218.5" fill="#eef5f9"/>
   <foreignObject x="231" y="71.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_1$</div></foreignObject>
-  <rect x="365.5" y="70" width="45" height="220" fill="#eef5f9"/>
+  <rect x="365.5" y="70" width="45" height="218.5" fill="#eef5f9"/>
   <foreignObject x="366" y="71.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_2$</div></foreignObject>
   <line x1="97" y1="230" x2="500" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="97" y1="170" x2="500" y2="170" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -173,7 +173,7 @@ The voltage of a voltage source is $12\,\text{V}$. From the positive terminal of
 
 <!-- vaihe -->
 
-**Unit conversions.** Not needed: all quantities are in base units, and $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
+**Unit conversions.** Not needed: all quantities are already in SI units without prefixes, and $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
 
 <!-- vaihe -->
 

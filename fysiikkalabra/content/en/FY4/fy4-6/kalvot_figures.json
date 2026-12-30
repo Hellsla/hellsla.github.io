@@ -1,0 +1,22 @@
+{
+ "Maa": "Earth",
+ "Kuu": "Moon",
+ "liukuu": "sliding",
+ ", levossa": ", at rest",
+ ", liukuu": ", sliding",
+ "(liukuu)": "(sliding)",
+ "Rinteellä levossa olevan laatikon voimakuvio: paino G suoraan alas, tukivoima N kohtisuoraan pintaa vastaan ja kitka rinnettä ylös.": "Free-body diagram of a box at rest on a slope: weight G straight down, normal force N perpendicular to the surface and friction up the slope.",
+ "Tilannekuva: laatikko on levossa lankulla, jonka toinen pää on nostettu tolpan varaan kulmaan alfa.": "Situation diagram: a box is at rest on a plank, one end of which is raised onto a post at an angle alpha.",
+ "Kuvaaja: kitkavoima on sama kaikilla kulmilla.": "Graph: the friction force is the same at all angles.",
+ "Kuvaaja: kitkavoima kasvaa kulman mukana koko ajan.": "Graph: the friction force keeps growing with the angle.",
+ "Kuvaaja: kitkavoima kasvaa, putoaa äkisti ja pienenee sen jälkeen hitaasti.": "Graph: the friction force grows, drops suddenly and then decreases slowly.",
+ "Kuvaaja: kitkavoima on suurin vaakatasossa ja pienenee kulman kasvaessa.": "Graph: the friction force is greatest when level and decreases as the angle grows.",
+ "Sama 60 kilogramman kappale Maassa ja Kuussa: painon nuoli on Kuussa noin kuudesosa Maan nuolesta.": "The same 60 kilogram object on the Earth and on the Moon: the weight arrow on the Moon is about one sixth of the arrow on the Earth.",
+ "Kolme voimakuviota: sama laatikko, tukivoima 100 newtonia, vetona 30, 50 ja 60 newtonia. Kitka on ensin 30, sitten 50 ja lopuksi liukuvassa laatikossa 35 newtonia.": "Three free-body diagrams: the same box, normal force 100 newtons, pulled with 30, 50 and 60 newtons. The friction is first 30, then 50 and finally, on the sliding box, 35 newtons.",
+ "Tilannekuva: avolava-auto lähtee kiihtyen liikkeelle oikealle, ja lavalla on laatikko, joka pysyy paikallaan.": "Situation diagram: a pickup truck speeds up to the right, and a box on its bed stays in place.",
+ "Voimakuvio: laatikkoon vaikuttavat paino G alas, lavan tukivoima N ylös ja lavan kitka eteenpäin.": "Free-body diagram: the weight G down, the normal force N of the truck bed up and the friction of the bed forward act on the box.",
+ "Kaksi voimakuviota samassa mittakaavassa. Loivalla rinteellä laatikko on levossa: kitka on yhtä suuri kuin G x. Jyrkällä rinteellä laatikko liukuu: G x on kitkaa pidempi, G y ja tukivoima ovat lyhyempiä, ja kiihtyvyys osoittaa rinnettä alas.": "Two free-body diagrams to the same scale. On the gentle slope the box is at rest: friction equals G x. On the steep slope the box slides: G x is longer than the friction, G y and the normal force are shorter, and the acceleration points down the slope.",
+ "Voimakuvio rajakulmalla: paino G alas, tukivoima N kohtisuoraan ja lepokitka suurimmillaan rinnettä ylös. Painon komponentit katkoviivoin.": "Free-body diagram at the limiting angle: weight G down, normal force N perpendicular and static friction at its maximum up the slope. The components of the weight are dashed.",
+ "Voimakuvio: paino G alas, tukivoima N kohtisuoraan rinteestä ulos, liukukitka rinnettä ylös ja painon komponentit katkoviivoin. Akselit x rinnettä alas, y pinnasta ulos.": "Free-body diagram: weight G down, normal force N perpendicular out of the slope, sliding friction up the slope and the components of the weight dashed. Axes: x down the slope, y out of the surface.",
+ "Tilannekuva: muuttolaatikko, 18 kilogrammaa, liukuu lastaussiltaa alas. Silta on 25 asteen kulmassa vaakatasoon nähden.": "Situation diagram: a moving box, 18 kilograms, slides down a loading ramp. The ramp is at an angle of 25 degrees to the horizontal."
+}

@@ -5,6 +5,6 @@
   },
   {
     "q": "Löylyvettä heitetään kuumille kiville. Miksi kivet jäähtyvät paljon enemmän, kun vesi höyrystyy, kuin jos se vain lämpenisi $100\\,{}^\\circ\\text{C}$:seen?",
-    "a": "Vesi myös höyrystyy, ja höyrystyminen vaatii energiaa $Q = rm$, joka on noin $2260\\,\\text{kJ/kg}$. Se on moninkertainen veden lämmittämiseen verrattuna: $1\\,\\text{kg}$ vettä $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen vaatii vain $335\\,\\text{kJ}$. Energia otetaan kivistä, joten ne jäähtyvät."
+    "a": "Vesi myös höyrystyy, ja höyrystyminen vaatii energiaa $Q = rm$, missä $r \\approx 2260\\,\\text{kJ/kg}$. Se on moninkertainen veden lämmittämiseen verrattuna: $1\\,\\text{kg}$ vettä $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen vaatii vain $335\\,\\text{kJ}$. Energia otetaan kivistä, joten ne jäähtyvät."
   }
 ]

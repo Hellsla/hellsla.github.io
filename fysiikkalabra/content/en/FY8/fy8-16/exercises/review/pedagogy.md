@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 82b8bc39f3d5254e
+CONTENT-HASH: 07ba07cc374bd58a
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
-- solutions.md (Reading the graph, around line 337) — the by-eye range "65–71" is now centred on 68.5 and consistent with the stated slope; the same sentence could say that the task's tolerance accepts it. Optional.
-
 ## Checked
-
-- The diff changes only the upper end of the by-eye range, from 72 to 71, around the slope 68.5; the answer, the tolerance, the steps and the symbols are unchanged.
-- The figures.json diff only adds an English caption for the binding-energy figure; the task text is unaffected and the caption gives no task answer.
-- Earlier checks (level mix, hubble-t figure, solutions from the basic law) are untouched by the change.
+- Delta, distance answer: the significant figures are now justified by the wavelength difference 15,3 nm, which is the quantity that limits precision; clear for the student.
+- Hash identical at start and end.

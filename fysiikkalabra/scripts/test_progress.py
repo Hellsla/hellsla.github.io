@@ -2,15 +2,17 @@
 etenemispalkki").
 Usage: python scripts/test_progress.py [site] [page ...]
 
-In a browser, on fy4-4 in every language (or the pages named), at 360, 768 and 1280 px:
+In a browser, on fy4-4 in every language (or the pages named), at 360, 768, 1023, 1024 and 1280 px:
   - the stage navigation sticks under the top edge at every width and stays in view when the page is scrolled
   - the stage on screen is marked (aria-current) as the page is scrolled (IntersectionObserver)
-  - below 700 px the chips are folded into one button that names the stage on screen ("4/7 Teoria") and opens every
+  - below 1024 px (teacher B 740) the chips are folded into one button that names the stage on screen ("4/7 Teoria") and opens every
     stage on its own row under the bar; choosing one goes there and closes the list (design audit 2026-11-10; the bar
     scrolled sideways inside itself until then, and still does without JavaScript); the page never scrolls sideways
   - no stage ends with a Seuraavaksi link (teacher 2026-11-12); the only row between stages is the reminder after Ennusta while its predictions are missing
   - a stage is marked done (a tick and a hidden "(tehty)") once its required answers are given (Vastaa / Tarkista),
     optional tasks do not count, and the state is kept in localStorage under ruukkilabra:<page> and restored on reload
+  - a chapter exercise already counted done (every Tarkista checked once) is unlocked when the page is opened again,
+    an untried one stays locked (teacher B 740)
   - without JavaScript the bar is a plain list of links and there is no Kuuntele button
 Exit status 1 on any failure."""
 import functools, http.server, json, sys, threading, pathlib
@@ -51,7 +53,7 @@ with sync_playwright() as pw:
         lang = page.split("/")[0] if "/" in page else i18n.SOURCE
         T = i18n.T(lang)
         key = "ruukkilabra:" + page[:-5]
-        for w in (1280, 768, 360):
+        for w in (1280, 1024, 1023, 768, 360):
             tag = f"{page} {w}px"
             ctx = b.new_context(viewport={"width": w, "height": 800})
             pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
@@ -64,7 +66,7 @@ with sync_playwright() as pw:
                 st = pg.evaluate(f"""() => {{ const n = document.querySelector('nav.toc'), r = n.getBoundingClientRect(), a = n.querySelector('a[aria-current]');
                     const tools = n.querySelector('.toc-tools'), right = tools && !tools.hidden ? tools.getBoundingClientRect().left : r.right;
                     const ar = a && a.getBoundingClientRect();
-                    // under 700 px the chips give way to one button that names the stage on screen, "4/7 Teoria" (2026-11-10)
+                    // under 1024 px the chips give way to one button that names the stage on screen, "4/7 Teoria" (2026-11-10)
                     const now = n.querySelector('.toc-now'), nr = now && now.getBoundingClientRect(), all = [...n.querySelectorAll('a[href^="#"]')];
                     const compact = !!now && getComputedStyle(now).display !== 'none';
                     const named = compact && !!a && now.querySelector('.toc-now-n').textContent === (all.indexOf(a) + 1) + '/' + all.length
@@ -73,8 +75,8 @@ with sync_playwright() as pw:
                       seen: compact ? named : !!ar && ar.left >= r.left - 1 && ar.right <= right + 1, sw: document.documentElement.scrollWidth, iw: innerWidth }}; }}""")
                 expect(f"{tag}: at {sid} the bar is stuck at the top, marks {sid}, shows it, and the page does not scroll sideways",
                        st["cur"] == ["#" + sid] and st["top"] == 0 and st["pos"] == "sticky" and st["seen"] and st["sw"] <= st["iw"], st)
-            if w < 700:
-                # the bar no longer scrolls sideways under 700 px (design audit 2026-11-10: three of seven chips showed, with
+            if w < 1024:
+                # the bar no longer scrolls sideways under 1024 px (design audit 2026-11-10: three of seven chips showed, with
                 # no sign of the rest): one button names the stage, and opens every stage on its own row under the bar
                 st = pg.evaluate("""() => { const n = document.querySelector('nav.toc'), links = [...n.querySelectorAll('a[href^="#"]')];
                     const vis = () => links.filter(a => a.offsetParent).length; const before = vis();
@@ -91,12 +93,20 @@ with sync_playwright() as pw:
                 pg.click(".toc-now"); pg.keyboard.press("Escape")
                 expect(f"{tag}: Esc closes the list", pg.evaluate("!document.querySelector('nav.toc').classList.contains('is-open')"))
             else:
-                expect(f"{tag}: from 700 px the chips show and there is no stage button", pg.evaluate("getComputedStyle(document.querySelector('.toc-now')).display === 'none' && [...document.querySelectorAll('nav.toc a[href^=\"#\"]')].every(a => a.offsetParent)"))
+                expect(f"{tag}: from 1024 px the chips show and there is no stage button", pg.evaluate("getComputedStyle(document.querySelector('.toc-now')).display === 'none' && [...document.querySelectorAll('nav.toc a[href^=\"#\"]')].every(a => a.offsetParent)"))
             nx = pg.evaluate("""() => { const links = [...document.querySelectorAll('nav.toc a[href^="#"]')].map(a => a.getAttribute('href'));
                 const rows = [...document.querySelectorAll('nav.next-stage a')].map(a => [a.closest('nav').previousElementSibling.id, a.getAttribute('href'), a.getBoundingClientRect().height >= 44]);
                 return { links, rows, waiting: !!document.querySelector('#ennusta + nav.next-stage.is-waiting') }; }""")
             # no row between the stages: no Seuraavaksi links (teacher 2026-11-12) and no reminder after Ennusta (2026-11-13)
             expect(f"{tag}: nothing stands between the stages: no Seuraavaksi link, no reminder after Ennusta", not nx["rows"] and not nx["waiting"] and not pg.evaluate("!!document.querySelector('.next-stage-l, nav.next-stage')"), nx["rows"])
+            if w == 360:     # B 740: the lock is for the first attempt only
+                two = pg.evaluate("[...document.querySelectorAll('#exercises li[id]')].filter(l => l.querySelectorAll('form.check').length === 1 && l.querySelector('.ex-toggle')).slice(0, 2).map(l => l.id)")
+                locked = lambda i: pg.evaluate("(i) => [...document.getElementById(i).querySelectorAll('.ex-toggle')].map(b => b.disabled)", i)
+                expect(f"{tag}: two number exercises to try, both locked at first", len(two) == 2 and all(locked(two[0])) and all(locked(two[1])), two)
+                if len(two) == 2:
+                    pg.evaluate("(i) => { const f = document.getElementById(i).querySelector('form.check'); f.closest('details') && (f.closest('details').open = true); f.querySelector('input').value = '1'; f.requestSubmit(); }", two[0])
+                    pg.wait_for_timeout(300); pg.reload(); pg.wait_for_timeout(600)
+                    expect(f"{tag}: after a reload the tried exercise is open, the untried one locked", not any(locked(two[0])) and all(locked(two[1])), (locked(two[0]), locked(two[1])))
             if w == 1280:
                 pg.evaluate("scrollTo(0, 0)"); pg.wait_for_timeout(200)
                 # optional tasks do not count: answering the optional Pohdinta question marks nothing

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3d28316f761b3f87
-SCOPE: delta added-exercise from 3c539493529e1ad9 base 7c23a78e2fbb
+CONTENT-HASH: 9f2dc7a794ac0595
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Only `fy3-6-L1-10` was added. It uses $Q = cm\Delta T$, and the solution states the no-change-of-state condition (guardrail). The given $c = 4.182\,\text{kJ/(kg}\cdot\text{K)}$ is the MAFY value.
-- Recomputed: $Q = 4182 \cdot 150 \cdot 28\,\text{J} = 1.756\cdot10^{7}\,\text{J}$, which gives $10^{7}\,\text{J}$. The extremes come to $1.20\cdot10^{7}\,\text{J}$ and $2.41\cdot10^{7}\,\text{J}$, both $10^{7}$.
-- Distractors: $1.5\,\text{kg}$ gives $1.76\cdot10^{5}\,\text{J}$, $15\,\text{kg}$ gives $1.76\cdot10^{6}\,\text{J}$ and $\Delta T = 311\,\text{K}$ gives $1.95\cdot10^{8}\,\text{J}$. Each matches its stated error and decade, and exactly one option is correct.
-- Reasonableness: $17.6\,\text{MJ} = 4.88\,\text{kWh}$, which a $3\,\text{kW}$ heater delivers in $1.6\,\text{h}$. This is correct.
-- answers.py: the asserts match the solution's reference and extremes.
-- The hash was the same at the start and the end.
+- Delta review: L2-05 and the unit correction in L2-07 (copper in water) judged with their tasks; the rest rests on the previous PASS. The packet lists the text changes without content, so they were read from git.
+- L2-05: 14.2 K / 300 s = 0.04733 K/s; c = 100 / (0.50 · 0.04733) = 4225 J/(kg·K), answer 4200. A least-squares line through the six new points gives 4234, inside the 3 % tolerance.
+- L2-05 table against the line: 22.84, 25.68, 28.52, 31.36 °C; every reading is within 0.1 K.
+- L2-05 energy check: 29 749 J of 30 000 J, difference 0.8 %. c is now slightly above 4190, the direction heat losses give, so it agrees with part c).
+- L2-07: the numerator 49 600 (J/K)·°C is the right unit (not J); 49 600 / 2172 = 22.84 °C.
+- No old value (34.5, 14.5, 4138, 4100) is left in the set. answers.py run: every key is inside its tolerance.
+- Captures not opened (no figure changed). Hash the same at the start and the end.

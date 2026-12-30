@@ -51,6 +51,34 @@ N_F = [1, 2, 3, 4, 5, 6]
 V_T = [1.06, 1.45, 1.84, 2.08, 2.39, 2.54]
 
 
+def _fall(f, cx, title, v, Fv, below):
+    """One moment of the falling stack of four filters (part b): v in m/s, the air resistance Fv in N."""
+    m = 4 * M_F; G = m * g
+    a = (G - Fv) / m
+    cy, w, h = 118, 120, 56
+    f.tex(cx, 26, title, "middle", MUTED, size=24)
+    d = FBD(f, 2600, body=(cx, cy, w, h), m=m, a=(0, -a))
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(26, -8))
+    d.force("F_v", (0, Fv), (cx - 34, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, -8 if Fv < G else -50), push=True)
+    d.draw()
+    d.motion(r"\overline{v}", (0, -1), (cx + 88, cy - 28), 36 * v, lab=(20, -10))
+    if a > 0.01: d.motion(r"\overline{a}", (0, -1), (cx - 88, cy - 28), 60, lab=(-20, -10))
+    else: f.tex(cx - 104, cy, r"a = 0", "middle", MUTED)
+    f.tex(cx, 306, below, "middle")
+
+
+def filters_fbd():
+    """fy9-harjoituskoe-s8 a: the falling stack of four filters soon after the release (1,00 m/s) and at its terminal
+    speed (2,08 m/s); the air resistance from the slope of part d, 0,0107 kg/m (teacher 2026-12-23)."""
+    f = Fig("fy9-harjoituskoe-s8-fbd", 330, "Kaksi voimakuviota neljän suodatinpussin pinosta, joka putoaa alaspäin. Vasemmalla nopeus on "
+            "vielä pieni: paino G osoittaa pinon keskipisteestä alas, ja ilmanvastus F v työntää pinoa alhaalta ylöspäin. Ilmanvastuksen "
+            "nuoli on paljon lyhyempi kuin painon, joten kiihtyvyys a osoittaa alas. Oikealla nopeus on vakio: nopeusnuoli v on pidempi, "
+            "ilmanvastuksen nuoli on yhtä pitkä kuin painon nuoli ja kiihtyvyys on nolla.")
+    _fall(f, 150, r"\text{nopeus kasvaa}", 1.00, 0.0107 * 1.00 ** 2, r"F_\text{v} < G")
+    _fall(f, 450, r"\text{vakionopeus}", 2.08, 4 * M_F * g, r"F_\text{v} = G")
+    return f.svg()
+
+
 def filters_graph():
     """fy9-harjoituskoe-s8 c and d: the drag force (= weight at terminal speed) against the square of the terminal
     speed, the six points, the line through the origin and the point of the line the slope is read from."""
@@ -84,19 +112,21 @@ def well_graph():
     f = Fig("fy9-harjoituskoe-s9-graph", 430, "Kuvaaja: kallion lämpötila T celsiusasteina syvyyden z funktiona kilometreinä. Kuusi "
             "mittauspistettä syvyyksillä 0,5–3,0 km nousee suoraan 15 asteesta 58 asteeseen. Sovitettu suora alkaa "
             "pystyakselilta noin 6,7 asteesta ja on yhtenäinen mitatulla välillä ja katkoviiva syvyydestä 3 km syvyyteen 6 km, "
-            "jossa se on noin 109 astetta. Suoralta luetut pisteet (0 km; 6,7 °C) ja (3,0 km; 58,0 °C) on ympyröity.")
+            "jossa se on noin 109 astetta. Suoralta luetut pisteet (0,75 km; 19,5 °C) ja (2,75 km; 53,7 °C) on ympyröity.")
     ax = Axes(f, (90, 380), (480, 60), x=(0, 6.5), y=(0, 120), xticks=[0, 1, 2, 3, 4, 5, 6],
               yticks=[0, 20, 40, 60, 80, 100, 120], xlabel=r"z\ (\text{km})", ylabel=r"T\ ({}^\circ\text{C})")
     ax.line([(0, b), (3.0, b + 3.0 * k)], COLD, 3)
     ax.line([(3.0, b + 3.0 * k), (6.0, b + 6.0 * k)], COLD, 3, dash="10 8")
     ax.guide(6.0, b + 6.0 * k)
-    for x in (0.0, 3.0):
+    for x in (0.75, 2.75):                                           # on the line, between the measured points
         f.circle(ax.X(x), ax.Y(b + k * x), 10, "none", INK, 1.5)
     for x, y in zip(Z, T_Z): ax.point(x, y)
-    f.tex(ax.X(0.9), ax.Y(8), r"(0;\ 6{,}7\,{}^\circ\text{C})", "start", MUTED, size=20, bg=True)
-    f.tex(ax.X(3.0) + 16, ax.Y(b + 3.0 * k) + 26, r"(3{,}0\,\text{km};\ 58{,}0\,{}^\circ\text{C})", "start", MUTED, size=20, bg=True)
+    f.circle(ax.X(0), ax.Y(b), 6, HEAT, None)
+    f.tex(ax.X(0) - 11, ax.Y(b), r"6{,}7\,{}^\circ\text{C}", "end", HEAT, size=20, bg=True)
+    for x, t in ((0.75, r"(0{,}75\,\text{km};\ 19{,}5\,{}^\circ\text{C})"), (2.75, r"(2{,}75\,\text{km};\ 53{,}7\,{}^\circ\text{C})")):
+        f.tex(ax.X(x) + 16, ax.Y(b + k * x) + 22, t, "start", MUTED, size=20, bg=True)
     f.tex(ax.X(6.0) - 16, ax.Y(b + 6.0 * k) - 26, r"\approx 109\,{}^\circ\text{C}", "end", MUTED, size=20, bg=True)
-    f.tex(ax.X(5.0), ax.Y(72), r"\text{ekstrapolaatio}", "middle", COLD, size=20, bg=True)
+    f.tex(ax.X(4.6), ax.Y(96), r"\text{ekstrapolaatio}", "end", COLD, size=20, bg=True)
     return f.svg()
 
 
@@ -112,20 +142,20 @@ def spring_graph():
     k, b = _fit(M_S, T2)
     f = Fig("fy9-harjoituskoe-s10-graph", 430, "Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona "
             "kilogrammoina. Kuusi mittauspistettä massoilla 0,100–0,600 kg nousee suoraan. Sovitettu suora leikkaa "
-            "pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0 kg; 0,032 s²) ja "
-            "(0,600 kg; 0,979 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg.")
-    ax = Axes(f, (90, 380), (480, 60), x=(0, 0.7), y=(0, 1.2), xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7],
+            "pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja "
+            "(0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg.")
+    ax = Axes(f, (100, 380), (480, 60), x=(0, 0.7), y=(0, 1.2), xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7],
               yticks=[0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2], xlabel=r"m\ (\text{kg})", ylabel=r"T^2\ (\text{s}^2)",
               xfmt=lambda v: "" if round(v * 10) % 2 else ("0" if v == 0 else dec(v, 1)),
               yfmt=lambda v: dec(v, 1))
     ax.line([(0, b), (0.7, b + 0.7 * k)], COLD, 3)
-    for x in (0.0, 0.600):
+    for x in (0.150, 0.550):                                         # on the line, between the measured points
         f.circle(ax.X(x), ax.Y(b + k * x), 10, "none", INK, 1.5)
-    ax.guide(0.600, b + 0.600 * k)
+    f.circle(ax.X(0), ax.Y(b), 6, HEAT, None)
     for x, y in zip(M_S, T2): ax.point(x, y)
-    f.line(ax.X(0.0) + 10, ax.Y(b) + 2, ax.X(0.09) - 4, ax.Y(0.075), MUTED, 1.5)  # leader below the line, clear of the m = 0,1 kg point
-    f.tex(ax.X(0.09), ax.Y(0.075), r"(0;\ 0{,}032\,\text{s}^2)", "start", MUTED, size=22, bg=True)
-    f.tex(ax.X(0.600) - 16, ax.Y(b + 0.600 * k) - 30, r"(0{,}600\,\text{kg};\ 0{,}979\,\text{s}^2)", "end", MUTED, size=20, bg=True)
+    f.tex(ax.X(0) - 11, ax.Y(b), r"0{,}032\,\text{s}^2", "end", HEAT, size=20, bg=True)
+    f.tex(ax.X(0.150) + 16, ax.Y(b + 0.150 * k) + 26, r"(0{,}150\,\text{kg};\ 0{,}269\,\text{s}^2)", "start", MUTED, size=20, bg=True)
+    f.tex(ax.X(0.550) - 16, ax.Y(b + 0.550 * k) - 30, r"(0{,}550\,\text{kg};\ 0{,}900\,\text{s}^2)", "end", MUTED, size=20, bg=True)
     f.tex(ax.X(0.70), ax.Y(0.30), r"\text{kulmakerroin} \approx 1{,}58\,\tfrac{\text{s}^2}{\text{kg}}", "end", COLD, bg=True)
     return f.svg()
 
@@ -153,14 +183,17 @@ def search_coil_graph():
     top.curve(lambda t: B0 * math.sin(2 * math.pi * t / T), 0, 40, COLD, 3, steps=160)
     bot.curve(lambda t: -e0 * math.cos(2 * math.pi * t / T), 0, 40, HEAT, 3, steps=160)
     for t in (5, 10, 15, 25, 30, 35):
-        f.line(top.X(t), top.Y(B0 * math.sin(2 * math.pi * t / T)), bot.X(t), bot.Y(-e0 * math.cos(2 * math.pi * t / T)), MUTED, 1.5, "6 5")
+        y1, y2 = top.Y(B0 * math.sin(2 * math.pi * t / T)), bot.Y(-e0 * math.cos(2 * math.pi * t / T))
+        parts = [(y1, 202), (232, y2)] if t in (10, 30) else [(y1, y2)]      # not through the upper graph's numbers 10 and 30
+        for a, b in parts: f.line(top.X(t), a, bot.X(t), b, MUTED, 1.5, "6 5")
     return f.svg()
 
 
-FIGURES = {"fy9-harjoituskoe-s2-fbd": crate_fbd, "fy9-harjoituskoe-s8-graph": filters_graph,
+FIGURES = {"fy9-harjoituskoe-s2-fbd": crate_fbd, "fy9-harjoituskoe-s8-fbd": filters_fbd, "fy9-harjoituskoe-s8-graph": filters_graph,
            "fy9-harjoituskoe-s9-graph": well_graph, "fy9-harjoituskoe-s10-graph": spring_graph,
            "fy9-harjoituskoe-s11-graph": search_coil_graph}
 REUSE = {"fy9-harjoituskoe-s2-fbd": "reveals: the model force diagram of task fy9-harjoituskoe-s2 (its solution)",
+         "fy9-harjoituskoe-s8-fbd": "reveals: the model force diagram of task fy9-harjoituskoe-s8 (its solution)",
          "fy9-harjoituskoe-s8-graph": "reveals: the model graph of task fy9-harjoituskoe-s8 (its solution)",
          "fy9-harjoituskoe-s9-graph": "reveals: the model graph of task fy9-harjoituskoe-s9 (its solution)",
          "fy9-harjoituskoe-s10-graph": "reveals: the model graph of task fy9-harjoituskoe-s10 (its solution)",

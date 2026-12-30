@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ea06ace57da3fcd9
+CONTENT-HASH: cc27d3ab267d5867
 
 ## Blocking
+- none
 
 ## Polish
-- Earlier polish items from round 0 still stand where not yet done.
+- content/en/FY7/fy7-15/exercises/exercises.json:402 — the diver plays no part in the situation — "Light from a lamp on the bottom of a pool meets the water surface from below, ...".
 
 ## Checked
-- Delta only: the Formula step now runs basic law, derived formula, simplification, then substitution; each line follows from the one before.
-- English mirrors the Finnish structure; no Finnish subscripts or words left in the changed formulas.
-- Principle split into paragraphs reads better; no content lost.
+- Delta: 51° with two figures matches the data precision and is within tolerance of the key.
+- Tolerance 0.016 accepts the range the L2-05 solution states.
+- Language checked: en. Hash unchanged at start and end.

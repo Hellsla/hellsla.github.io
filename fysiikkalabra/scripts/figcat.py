@@ -80,9 +80,9 @@ def _owner(oid):
     if oid.endswith("-sovella") and (ROOT / "lessons" / "units" / oid[:-8] / "sovella").is_dir():
         return ROOT / "lessons" / "units" / oid[:-8] / "sovella", ROOT / "content" / i18n.SOURCE / "units" / oid[:-8] / "sovella"
     m = re.match(r"^([a-z]+\d+)-(sovella|koe)$", oid)
-    if m:
+    if m and not (ROOT / "lessons" / "units" / oid / "figures.py").is_file():   # the unit fy9-koe has the form of a course exam's id: a unit's own figures.py goes first (B 869)
         code, sub = m.group(1).upper(), m.group(2); return ROOT / "lessons" / code / sub, ROOT / "content" / i18n.SOURCE / code / sub
-    for d in ("units", "tutkimukset"):                  # a course unit (fy14-plasma) or an investigation (fy10-heiluri): scripts/figimage.py, work queue 24 parts 9-11
+    for d in ("units", "tutkimukset", "polut"):         # a course unit (fy14-plasma), an investigation (fy10-heiluri): scripts/figimage.py, work queue 24 parts 9-11; a theme path (scripts/polku.py)
         if (ROOT / "lessons" / d / oid / "figures.py").is_file(): return ROOT / "lessons" / d / oid, ROOT / "content" / i18n.SOURCE / d / oid
     lid = courses.LESSON_ID.match(oid)
     if not lid: return None
@@ -118,9 +118,9 @@ def exists(fid):
 
 
 @functools.lru_cache(maxsize=None)
-def module_from(text):
+def module_from(text, path):
     """figures.py as some commit had it (the exercises a page keeps while a newer version waits for review)."""
-    mod = type(sys)("figures_at_commit"); exec(compile(text, "figures.py", "exec"), mod.__dict__)
+    mod = type(sys)("figures_at_commit"); mod.__file__ = path; exec(compile(text, "figures.py", "exec"), mod.__dict__)
     return mod
 
 
@@ -132,7 +132,7 @@ def render(fid, lang=i18n.SOURCE, read=None, raw=False):
     oid, name = split_id(fid)
     o = oid and owner(oid)
     code = read(code_rel(fid)) if (read and o) else None
-    mod = module_from(code) if code else module(str(o[0])) if o and (o[0] / "figures.py").is_file() else None
+    mod = module_from(code, str(o[0] / "figures.py")) if code else module(str(o[0])) if o and (o[0] / "figures.py").is_file() else None
     if mod is None or name not in mod.FIGURES: raise KeyError(f"no figure {fid!r} (python scripts/figcat.py find … lists them)")
     if lang != i18n.SOURCE:
         tr = text_folder(oid, lang) / "figures.json"

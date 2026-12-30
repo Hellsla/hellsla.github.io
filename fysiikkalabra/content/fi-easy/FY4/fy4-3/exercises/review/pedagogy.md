@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 298637ea9d4e8509
+CONTENT-HASH: 634710710df7593c
 
 ## Blocking
 None.
 
 ## Polish
-1. solutions.md sensor task, Kaava — "$\Sigma F = F_\text{ka} - F_\text{k} = 0$" still uses bare ΣF for a signed one-axis sum; "$\Sigma\overline{F} = \overline{0}$, eli suunnassa $\Sigma F_x = F_\text{ka} - F_\text{k} = 0$" matches the lesson's notation.
-2. Same Kaava — $F_\text{ka}$ is called "köyden voima" and also the readings' mean; one clause "(köyden keskimääräinen voima)" makes it explicit.
+- solutions.md:105 — ”Pöytään kohdistuu sen painon suuruinen voima alemman kirjan kautta voimaparien ketjuna” on raskas — ”Alempi kirja painaa pöytää myös ylemmän kirjan painon verran.”
+- solutions.md:222 — ”Pöydän paino on Maan voima pöytään” jää irralliseksi — ”Pöydän paino taas on Maan voima pöytään, joten se ei ole pöydän voima lattiaan.”
 
 ## Checked
-- Round 2 fix verified: the sum of readings is now written $F_1 + F_2 + F_3$ and ΣF is kept for the net force; no clash remains.
-- Algebra correct: $F_\text{k} = (3{,}4 + 3{,}5 + 3{,}3)\,\text{N}/3 = 3{,}40\,\text{N}$; Sijoitus matches the last symbolic form.
-- No number, answer, tolerance or id changed; Finnish of the new sentence is correct.
-- Captures: none opened (text-only delta).
+- Voimaketju ja magneettitehtävä: uusi muotoilu erottaa painon ja kosketusvoiman oikein.
+- Mallivastaus erottaa nyt pöydän voiman lattiaan pöydän painosta.
+- Sijoitus 13,0 N vastaa vastausta.
+- exercises.json: opettajan hyväksymä tekstimuutos, ei diffiä arvioitavana.
+- Delta: vain muuttuneet rivit; muu nojaa aiempaan PASS-raporttiin. Kuvakaappauksia ei avattu.

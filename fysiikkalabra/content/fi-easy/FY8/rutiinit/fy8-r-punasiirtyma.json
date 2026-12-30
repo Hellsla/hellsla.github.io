@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Punasiirtymä ja etäisyys",
+ "variantit": {
+  "etaisyys": {
+   "tilanne": {
+    "spektri": "Tähtitieteilijät mittaavat galaksin valon spektrin. Punasiirtymä on $z={{z}}$. Kuvassa on yhdeksän galaksia: niiden etääntymisnopeus $v$ (nopeus, jolla galaksi liikkuu meistä poispäin) ja etäisyys $d$. Pisteisiin on sovitettu suora. Valon nopeus on $c=2{,}998\\cdot10^{5}\\,\\text{km/s}$. Käsittele kuvasta luettuja arvoja tarkkoina.",
+    "kartoitus": "Taivaalta löytyy galaksi, jonka punasiirtymä on $z={{z}}$. Kuvassa on yhdeksän galaksia: niiden etääntymisnopeus $v$ (nopeus, jolla galaksi liikkuu meistä poispäin) ja etäisyys $d$. Pisteisiin on sovitettu suora. Valon nopeus on $c=2{,}998\\cdot10^{5}\\,\\text{km/s}$. Käsittele kuvasta luettuja arvoja tarkkoina.",
+    "vety": "Galaksin vedyn spektriviivat ovat siirtyneet pidempiin aallonpituuksiin. Punasiirtymä on $z={{z}}$. Kuvassa on yhdeksän galaksia: niiden etääntymisnopeus $v$ (nopeus, jolla galaksi liikkuu meistä poispäin) ja etäisyys $d$. Pisteisiin on sovitettu suora. Valon nopeus on $c=2{,}998\\cdot10^{5}\\,\\text{km/s}$. Käsittele kuvasta luettuja arvoja tarkkoina."
+   },
+   "kysymys": "Kuinka kaukana galaksi on kuvan tietojen mukaan?",
+   "kuva_alt": "Kuvaaja: yhdeksän galaksin etääntymisnopeus v (km/s) ja etäisyys d (Mpc). Pisteet ovat lähellä suoraa, joka alkaa origosta ja kulkee pisteen d = 250 Mpc, v = 18 000 km/s kautta.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $z={{z}}$, $c=2{,}998\\cdot10^{5}\\,\\text{km/s}$ ja kuvaaja. Kysytty: etäisyys $d$ yksikössä $\\text{Mpc}$.",
+    "**Periaate.** Hubblen ja Lemaîtren lain mukaan mitä kauempana galaksi on, sitä nopeammin se etääntyy. Nopeus ja etäisyys ovat suoraan verrannollisia. Pienellä punasiirtymällä $v=cz$. **Kuvaajan lukeminen:** suora kulkee origon ja pisteen, jossa $d=250\\,\\text{Mpc}$ ja $v=18\\,000\\,\\text{km/s}$, kautta, joten sen kulmakerroin on $H_0=72{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$.",
+    "**Kaava.** $\\begin{aligned}v&=cz\\\\[4pt]v&=H_0\\,d\\\\[4pt]d&=\\dfrac{cz}{H_0}\\end{aligned}$",
+    "**Muunnokset.** Ei tarvita: nopeus on kilometreinä sekunnissa ja $H_0$ yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Siksi etäisyys tulee megaparsekeina.",
+    "**Laskeminen.** $\\begin{aligned}d&=\\dfrac{2{,}998\\cdot10^{5}\\,\\text{km/s}\\cdot{{z}} }{72{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}}\\end{aligned}$",
+    "**Vastaus.** $d\\approx{{a}}\\,\\text{Mpc}$. Punasiirtymässä on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa) ja kuvan arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.",
+    "**Onko järkevä?** Punasiirtymä on alle $0{,}1$, joten $v=cz$ pätee likimain (suunnilleen). Etäisyys on kuvan alueella, alle $300\\,\\text{Mpc}$."
+   ]
+  }
+ },
+ "virheet": {
+  "et-ei-jaettu": "Laskit vain etääntymisnopeuden $cz$. Etäisyys saadaan, kun nopeus jaetaan Hubblen vakiolla: $d=v/H_0$.",
+  "et-valonnopeus": "Käytit nopeutena valon nopeutta. Galaksin etääntymisnopeus on $v=cz$."
+ }
+}

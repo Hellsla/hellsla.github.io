@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 921e3596eea4bebe
+CONTENT-HASH: c3e28031198f3bb4
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:2 — "Ilmakivääri on levossa" with the external impulse called negligible; a shooter's shoulder can push on the rifle during the shot — say the rifle is free (e.g. hanging on strings or lying loose) or that the shoulder's impulse during the short shot is neglected.
-- inquiry.json check-1 (correct option) — "Se siirtyi Maahan" is the usual school answer (C). For the pallo+Maa system the Earth already gained the opposite momentum through gravity during the fall, so its total stays zero all along. If you want, add half a sentence to the feedback; not required.
-- lesson.md "Törmäysten lajit" — "Kappaleet muuttavat silloin muotoaan" could suggest that elastic bodies do not deform. They do too, but only for a moment. Optional wording: "muuttavat muotoaan pysyvästi tai lämpenevät".
+- content/fi/FY4/fy4-10/inquiry.json:151 — `calc` says E_sis is computed from the damper's work only; model.js also adds the energy left in the bumper when the velcro sticks or a soft bumper relaxes on its own (the `model` box says the velcro part) — add "ja kokoon jääneen puskurin energiasta".
+- lessons/FY4/fy4-10/sim-spec.md:1 — still describes kinetic-energy bars per glider; the sim now draws one stacked column E_k + E_p + E_sis — update the spec.
 
 ## Checked
-- Recomputed with my own formulas in one script: retrieval 0,30 kg·m/s (12 000 mistake); pred-1 0,30 m/s and the distractor v/√2 = 0,424; elastic 0,20/0,80, 0/0,60 and −0,12/0,48 m/s; explosion ∓0,253 kg·m/s → 0,632/1,265 m/s; sticking 0,40/0,30/0,24 m/s with E_k 0,048/0,036/0,029 J; worked example 1,14 m/s with 38,25 → 32,49 kJ (15 %); virhe 0,025 (wrong 0,475); siirto 1,0 (mistakes 2,4, 5,76, and 0,706 = the relative-velocity case, so that feedback is right); check-2 0,15 (0,60, 0,20). All agree with the text and lesson-answers.py.
-- I ran model.js in node for every experiment row: the "after" values match the analytic ones. Momentum drift is under 1e-15 and the energy-sum drift under 1e-6 J. Conservation comes out of equal and opposite forces, as the calc box says.
-- The sim's energy bookkeeping is consistent: the damper's power c·v_r², the relaxing spring's −k·d·v_r when F = 0, and the crushed bumper's E_p goes to E_sis when the velcro holds. Critical damping does reach zero relative velocity, so the velcro case really sticks.
-- Experiments: each one locks type, m₁, v₁ and v₂ and varies only m₂. The explosion's sliders are disabled and v is forced to 0. simState gives u1, u2, pJ and EkJ.
-- The conditions of the conservation law are stated in the theory, glossary, summary, every solution and the exit ticket. The causal step from Newton's third law to equal impulses is explicit, also for a force that varies.
-- The billiard derivation (v₁'v₂' = 0, no passing through) and the hook's keilapallo bounce-back are correct.
-- Figures: "tarra" is to scale (p equal, ½v); "tyypit" has equal momenta and equal opposite ones for the explosion; "vuorovaikutus" has −F on 1 and F on 2; the option figures fit their texts.
-- Exactly one correct option in every choice item, and every distractor's feedback is physically right.
-- No "lämmöksi" or "liikekitka"; energy goes to sisäenergia. Scope is 1D only, inside FY4.
+- Recomputed with closed formulas, equal to lesson-answers.py: worked example 1.14 m/s, 38.25 to 32.49 kJ, 15 %; kertaus 0.30; virhe 0.025 and 0.475; siirto 1.0, mistakes 0.706 and 5.76; check-2 0.15, mistakes 0.60 and 0.20.
+- The 0.706 feedback is right: 2.4 m/s relative to the boat gives 120/170 m/s.
+- Experiments 1-3 at m2 = 0.20, 0.40, 0.60 kg: exact solutions, model.js and simState in the browser agree with every number in the feedback; only m2 varies.
+- model.js over 4 situations, all masses and a grid of v1, v2: total momentum constant to 1e-15 kg m/s, E_k + E_p + E_sis to 3e-6 J. Conservation is a result, not an input.
+- Browser during contact: forces equal and opposite, on the right gliders; E_k dips while E_p or E_sis grows, the column stays at the dashed total; the model box says so.
+- The law's condition (external sum zero or negligible impulse) is the same in theory, formula, summary, tasks and exit ticket.
+- Third-law derivation, equal-mass elastic argument, explosion and clay ball with the Earth: mechanism correct.
+- Every choice has exactly one right option; distractors wrong for the reason given.
+- Figures viewed: hero, vuorovaikutus, tarra (v halved, p equal), tyypit, Ennuste 2 options; Ennuste 3 options from their code. Directions and lengths right.
+- Scope: one-dimensional only. Hash the same at start and end.

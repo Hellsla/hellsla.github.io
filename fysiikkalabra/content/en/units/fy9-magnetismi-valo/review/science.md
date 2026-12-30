@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b73662d5c008530b
+CONTENT-HASH: f3426ec47e0c51de
 
-Delta review (Malusin laki poisto), scope: unit.md formula row I = I_0 cos^2 theta and its two explanation sentences removed from the Valo kaavat block and paragraph.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None. The remaining symbols (c, f, lambda, T, b, n, v, alpha_1, alpha_2, d, k, thin-film 2nd) are all still defined. No leftover Malus, I_0 or analyser wording remains in the unit (grep). The grating-order and thin-film sentences are unchanged and read coherently after the removal.
+- Ei estäviä.
 
 ## Polish
-None.
+- Ei huomautettavaa.
+
+## Checked
+- Rajakulmakuva katsottu: merkintä α₁ > α_r on nyt tiheämmässä aineessa toisen säteen tulokulman kaaren alla, eli se kuuluu oikeaan kulmaan. Ennen se oli aineen n₂ puolella. Säteet, kulmat ja kokonaisheijastuminen ennallaan ja oikein.
+- Muuntajan vihje: jännitteiden suhde on kierroslukujen suhde, U₂/U₁ = N₂/N₁; sanamuoto ja kaava sopivat yhteen.
+- Muuttuneet kohdat vastaavat suomenkielistä lähdettä: samat luvut, tunnukset ja väitteet.

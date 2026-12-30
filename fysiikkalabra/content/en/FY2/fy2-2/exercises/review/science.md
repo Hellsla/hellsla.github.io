@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ff67e720992b63fb
-SCOPE: delta added-exercise from b542695c96818401 base 16be6589b711
+CONTENT-HASH: be8c569697bc3a83
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY2/fy2-2/exercises/exercises.json (fy2-2-L1-12, option 10^6) — "the unit kcal was taken as one kilojoule" is right, but the closing "which already belongs to the next power of ten" could state the rule used (factor 8.4 above 3) as the correct option's feedback does (C).
+None.
 
 ## Checked
-- Hash ff67e720992b63fb at the start and the end. Delta judged: fy2-2-L1-12 only.
-- Recomputed in one script: 1800 / 2000 / 2500 kcal × 1000 × 4.1868 J = 7.5e6 / 8.37e6 / 1.05e7 J, all 10^7 J; agrees with answers.py and the key.
-- Distractors: calorie 8.4e3 J → 10^4; kJ 2.0e6 J → 10^6; MJ 2.0e9 J → 10^9. Each feedback's error and number correct; exactly one option correct.
-- 1 cal = 4.1868 J is MAFY's (international table) calorie; 1 kcal = 1000 cal right.
-- "One small battery": 8.4 kJ is below the AA battery's 10 kJ the set uses in L1-05, so consistent.
-- Reasonableness consistent with the set's "a day's food about 10 MJ" (L1-02). Food energy is a label value, no guardrail break (food vs fuel wording not touched).
-- Solution complete; inside FY2 (joule, prefixes, conversion).
+- Delta judged; every changed number recomputed from the data: 2.27; 954.5; 5.64; 3194; 1.16 · 10⁷ l; 7.3 km; 0.89 kg.
+- Units task: 18 · 3.6 = 64.8 GJ and 3 200 000 : 64.8 = 49 383 ≈ 49 000; the unrounded value is now used.
+- Walking data: my least-squares line is 250.5 kJ/km with intercept 7.7 kJ, so the points (0; 8) and (5.0; 1260) lie on it and s = 6.0 km.
+- Tea water: 0.25 kg from 20 to 100 °C takes 84 kJ, so "about 80 kJ" is right.
+- Order of magnitude: the limit √10 ≈ 3.2 is right; 1800–2500 kcal gives 7.5–10.5 MJ, always 10⁷ J.
+- L1-09: the new wording speaks of energy produced; exactly one option equals 1 MJ.
+- No capture was opened. Hash the same at the start and the end.

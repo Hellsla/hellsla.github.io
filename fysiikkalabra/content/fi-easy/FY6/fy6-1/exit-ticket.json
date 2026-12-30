@@ -1,7 +1,7 @@
 [
   {
     "q": "Mikä on johde ja mikä eriste? Anna kummastakin yksi esimerkki sähköjohdosta.",
-    "a": "Johteessa varaukset pääsevät liikkumaan, esimerkiksi johdon kuparissa vapaat elektronit. Eristeessä varaukset eivät pääse liikkumaan. Johdon muovikuori on eristettä."
+    "a": "Johteessa varaukset pääsevät liikkumaan, esimerkiksi johdon kuparissa vapaat elektronit. Eristeessä varaukset eivät pääse liikkumaan vapaasti. Johdon muovikuori on eristettä."
   },
   {
     "q": "Mitä tarkoittaa, että pariston jännite on $1{,}5\\,\\text{V}$? Kuinka paljon energiaa paristo siirtää, kun sen läpi kulkee varaus $4{,}0\\,\\text{C}$?",

@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "nimi": "Series and parallel combined",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": "In the circuit $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ and $R_3={{r3}}\\,\\Omega$.",
+   "kysymys": "What is the total resistance of the circuit?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ and $R_3={{r3}}\\,\\Omega$. Asked: the total resistance $R$.",
+    "**Principle.** First replace the parallel part by one resistor, then add the resistor in series.",
+    "**Formula.** $R=R_1+R_{23}$, where $R_{23}=\\dfrac{R_2R_3}{R_2+R_3}$",
+    "**Conversion.** No conversions: everything is in ohms.",
+    "**Substitution.** $R_{23}=\\dfrac{ {{r2}}\\cdot {{r3}} }{ {{r2}}+{{r3}} }\\,\\Omega$, and $R={{r1}}\\,\\Omega+R_{23}$",
+    "**Answer.** $R={{a}}\\,\\Omega$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The total is larger than $R_1$. The parallel part is smaller than either branch."
+   ],
+   "kuva_alt": "Circuit diagram: a voltage source, resistor R1 and then resistors R2 and R3 in parallel."
+  },
+  "virta": {
+   "tilanne": "The source voltage is ${{U}}\\,\\text{V}$, and $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ and $R_3={{r3}}\\,\\Omega$.",
+   "kysymys": "What is the current through the source?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ and $R_3={{r3}}\\,\\Omega$. Asked: the main current $I$.",
+    "**Principle.** Replace the whole circuit by one resistance and apply Ohm's law to it.",
+    "**Formula.** $R=R_1+\\dfrac{R_2R_3}{R_2+R_3}$ and $I=\\dfrac{U}{R}$",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $R={{r1}}\\,\\Omega+\\dfrac{ {{r2}}\\cdot {{r3}} }{ {{r2}}+{{r3}} }\\,\\Omega$, and $I={{U}}\\,\\text{V}:R$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The current is smaller than $U:R_1$, because the parallel part also resists it."
+   ],
+   "kuva_alt": "Circuit diagram: a voltage source, resistor R1 and then resistors R2 and R3 in parallel."
+  }
+ },
+ "virheet": {
+  "resistanssi-sarjassa": "Everything was added in series. $R_2$ and $R_3$ are in parallel.",
+  "resistanssi-kaanteis": "You added the reciprocals but did not invert the sum. $R_{23}$ is the reciprocal of $1:R_2+1:R_3$.",
+  "virta-sarjassa": "All resistors were added in series. $R_2$ and $R_3$ are in parallel.",
+  "virta-vain-r1": "The main current flows through the whole circuit. Use the total resistance."
+ }
+}

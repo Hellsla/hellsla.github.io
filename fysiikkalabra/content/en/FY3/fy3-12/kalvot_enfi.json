@@ -1,0 +1,27 @@
+{
+ "slides": {
+  "yo": {
+   "cols": "c73"
+  },
+  "muutos": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c64",
+   "fi": {
+    "$P \\approx {n:PkW:2}\\,\\text{kW}$ ja $E \\approx {n:E:2}\\,\\text{kWh}$": ""
+   },
+   "class": "tight"
+  },
+  "pakkanen": {
+   "fi": {
+    "**A** $0{,}8$-kertaiseksi": "",
+    "**B** $1{,}3$-kertaiseksi": "",
+    "**C** $1{,}7$-kertaiseksi": "",
+    "**D** $2{,}0$-kertaiseksi": ""
+   },
+   "class": "tight"
+  }
+ }
+}

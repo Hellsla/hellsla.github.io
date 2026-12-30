@@ -36,7 +36,7 @@ $$. Vastauksessa on kolme merkitsevää numeroa kuten puoliintumisajassa.
 **Muunnokset:** Lopuksi $1\,\text{Sv} = 1000\,\text{mSv}$.
 **Sijoitus:** Sienestäjä syö $1047{,}6\,\tfrac{\text{Bq}}{\text{kg}} \cdot 5{,}0\,\text{kg} = 5238\,\text{Bq}$, joten $H = 5238\,\text{Bq} \cdot 1{,}3 \cdot 10^{-8}\,\tfrac{\text{Sv}}{\text{Bq}} = 6{,}81 \cdot 10^{-5}\,\text{Sv} = 6{,}81 \cdot 10^{-5} \cdot 1000\,\text{mSv} = 0{,}0681\,\text{mSv}$. Osuus on $0{,}0681\,\text{mSv} : 5{,}9\,\text{mSv} = 0{,}0115 = 1{,}15\,\%$.
 **Vastaus:** Sienestäjä saa sienistä noin $0{,}068\,\text{mSv}$:n annoksen. Vastauksessa on kaksi merkitsevää numeroa kuten massassa $5{,}0\,\text{kg}$ ja annoskertoimessa. Annos on noin $1\,\%$ suomalaisen keskimääräisestä vuosiannoksesta.
-**Järkevyys:** Annos on noin seitsemän hammasröntgenkuvan annos. Yhden kuvan annos on noin $0{,}01\,\text{mSv}$. Annos on pieni verrattuna radoniin, jonka osuus on keskimäärin noin $3\,\text{mSv}$. Tämä sopii siihen, että sienet ovat Suomessa vain pieni annoksen lähde.
+**Järkevyys:** Annos on noin seitsemän hammasröntgenkuvan annos. Yhden kuvan annos on noin $0{,}01\,\text{mSv}$. Annos on pieni verrattuna radoniin, jonka osuus on keskimäärin noin $4\,\text{mSv}$. Tämä sopii siihen, että sienet ovat Suomessa vain pieni annoksen lähde.
 
 ### d)
 **Annettu:** pitoisuus $A = 1047{,}6\,\text{Bq}$ yhdessä kilogrammassa (b-kohta), $T_{1/2} = 30{,}1\,\text{a}$, $1\,\text{a} = 3{,}156 \cdot 10^{7}\,\text{s}$, atomin massa $m_\text{a} = 137\,\text{u}$, $1\,\text{u} = 1{,}66 \cdot 10^{-27}\,\text{kg}$
@@ -91,7 +91,7 @@ $$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}02362 = 7080\,\text{km/s}$ 
 **Muunnokset:** Aallonpituus pysyy nanometreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\lambda = 486{,}1\,\text{nm} \cdot (1 + 0{,}02362) = 497{,}58\,\text{nm}$
 **Vastaus:** $\lambda \approx 497{,}6\,\text{nm}$. Vastauksessa on neljä merkitsevää numeroa kuten laboratorioarvossa. Siirtymä $z$ tunnetaan kolmen numeron tarkkuudella, mutta se muuttaa vain viimeisiä numeroita.
-**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$. Syy on se, että lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Laskettu laboratorioarvo $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ antaa $486{,}3\,\text{nm}$. Tasot ja syaani viiva sopivat siis yhteen.
+**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$. Syy on se, että lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Energiaerosta $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ laskettu aallonpituus on $486{,}3\,\text{nm}$. Tasot ja syaani viiva sopivat siis yhteen.
 
 ### d)
 **Kysytty:** miksi vedyn viivat näkyvät galaksin spektrissä tummina
@@ -277,7 +277,7 @@ $$
 **Muunnokset:** $e \cdot 1\,\text{V} = 1\,\text{eV}$, joten suoraan $W = 2{,}24\,\text{eV}$. Aallonpituus $590\,\text{nm} = 590 \cdot 10^{-9}\,\text{m}$. Energia muunnetaan elektronivolteiksi, kun se jaetaan luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
 **Sijoitus:** $W = -e \cdot (-2{,}24\,\text{V}) = 2{,}24\,\text{eV}$ ja $f_0 = -\dfrac{-2{,}24\,\text{V}}{4{,}125 \cdot 10^{-15}\,\text{V}\,\text{s}} = 5{,}43 \cdot 10^{14}\,\text{Hz}$. Aallonpituudella $590\,\text{nm}$: $f = \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{590 \cdot 10^{-9}\,\text{m}} = 5{,}08 \cdot 10^{14}\,\text{Hz}$ ja $E = \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 5{,}08 \cdot 10^{14}\,\tfrac{1}{\text{s}}}{1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 2{,}10\,\text{eV}$
 **Vastaus:** Kaliumin irrotustyö on $W \approx 2{,}24\,\text{eV}$, ja rajataajuus on $f_0 \approx 5{,}43 \cdot 10^{14}\,\text{Hz}$. Vastauksissa on kolme merkitsevää numeroa kuvaajan lukutarkkuuden mukaan. Aallonpituuden $590\,\text{nm}$ valon taajuus $5{,}08 \cdot 10^{14}\,\text{Hz}$ on pienempi kuin rajataajuus. Toisin sanoen yhden fotonin energia $2{,}10\,\text{eV}$ ei riitä irrottamaan elektronia. Kymmenkertainen valomäärä tarkoittaa kymmenkertaista määrää samanlaisia fotoneja. Yksi fotoni antaa energiansa yhdelle elektronille. Siksi elektroneja ei irtoa vieläkään, eikä valovirtaa synny.
-**Järkevyys:** Rajataajuutta vastaa aallonpituus $\tfrac{c}{f_0} \approx 552\,\text{nm}$. Se on vihreää valoa. Keltainen $590\,\text{nm}$:n valo on siis rajan väärällä puolella. Kaikki mitatut violetit ja siniset aallonpituudet ovat oikealla puolella, kuten taulukossa. Alkalimetallien irrotustyöt ovat noin $2\,\text{eV}$, joten tulos on uskottava.
+**Järkevyys:** Rajataajuutta vastaa aallonpituus $\tfrac{c}{f_0} \approx 552\,\text{nm}$. Se on vihreää valoa. Keltainen $590\,\text{nm}$:n valo on siis rajan väärällä puolella. Kaikki lyhyemmät mitatut aallonpituudet ($365$–$505\,\text{nm}$) ovat oikealla puolella, kuten taulukossa. Alkalimetallien irrotustyöt ovat noin $2\,\text{eV}$, joten tulos on uskottava.
 
 ### Yleisiä virheitä
 - a-kohdassa vaaka-akselille piirretään aallonpituus. Silloin pisteet eivät ole suoralla. Joskus pisteet yhdistetään murtoviivaksi.
@@ -371,7 +371,7 @@ Mittaus toistetaan uudella näytteellä, ja tuloksia verrataan. Silloin nähdä�
 
 ### Hyväksytään myös
 - a-kohdassa kahden päätepisteen lasku taustan vähentämisen jälkeen: $T_{1/2} = \dfrac{t \ln 2}{\ln (N_0 : N)} \approx 151\,\text{s}$.
-- a-kohdassa jokin muu pistepari, jonka pisteet ovat kaukana toisistaan, kun tausta on vähennetty. Tuloksen pitää olla välillä $147$–$159\,\text{s}$.
+- a-kohdassa jokin muu pistepari, jonka pisteet ovat kaukana toisistaan, kun tausta on vähennetty. Tuloksen pitää olla välillä $150$–$156\,\text{s}$.
 
 ## fy9-moderni-s6
 
@@ -592,7 +592,7 @@ $$
 **Oletukset:** Malli ei ota sirontaa huomioon. Seinästä ja ympäristöstä sironnut säteily antaa lisäannoksen, joten todellinen annosnopeus on laskettua suurempi. Tulos on liian pieni myös, jos lähde vaihdetaan vahvempaan tai oleskeluaika pitenee. Siksi oikea seinä kannattaa tehdä tulosta paksummaksi, esimerkiksi $25\,\text{cm}$ tai enemmän.
 
 ### Yleisiä virheitä
-- a-kohdassa suhteesta ei oteta logaritmia vaan lasketaan pelkkä osamäärä: $\mu = 4 / 10\,\text{cm} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde ylösalaisin. Silloin $\mu$ tulee negatiiviseksi.
+- a-kohdassa suhteesta ei oteta logaritmia vaan lasketaan pelkkä osamäärä: $\mu = \dfrac{4}{10\,\text{cm}} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde ylösalaisin. Silloin $\mu$ tulee negatiiviseksi.
 - b-kohdassa annosnopeus lasketaan lineaarisesti: $80\,\mu\text{Sv/h} - 18 \cdot 3{,}0\,\mu\text{Sv/h}$. Tai $e$:n eksponentin etumerkki unohdetaan.
 - c-kohdassa annosnopeus kerrotaan vain yhden työpäivän ajalla $1{,}5\,\text{h}$. Tai $\mu\text{Sv}$ ja $\text{mSv}$ sekoitetaan: $6{,}6 \cdot 330 = 2178\,\text{mSv}$.
 - d-kohdassa vuosiraja $1{,}0\,\text{mSv}$ käytetään annosnopeutena $1{,}0\,\mu\text{Sv/h}$. Silloin paksuudeksi tulee $31{,}6\,\text{cm}$. Se on väärä arvo kuvaajan ulkopuolella.
@@ -600,7 +600,7 @@ $$
 ### Hyväksytään myös
 - a-kohdassa kaksi muuta kaukana toisistaan olevaa kuvaajan pistettä antaa saman tuloksen. Esimerkiksi $(0\,\text{cm};\ 80\,\mu\text{Sv/h})$ ja $(15\,\text{cm};\ 10\,\mu\text{Sv/h})$ antavat $$
 \begin{aligned}
-\mu &= \ln 8 / 15\,\text{cm} \\
+\mu &= \dfrac{\ln 8}{15\,\text{cm}} \\
 &= 0{,}139\,\text{1/cm}
 \end{aligned}
 $$.

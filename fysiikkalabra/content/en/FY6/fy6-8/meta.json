@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-kirchhoffin-jannitelaki": "The sum of the potential changes around a loop is zero.",
+    "card:fy6-ohmin-laki": "The voltage of a resistor is $U = RI$.",
+    "card:fy1-kulmakerroin": "The slope of a line is the vertical change divided by the horizontal change.",
+    "card:fy6-sahkoteho": "Electric power is $P = UI$."
+  }
 }

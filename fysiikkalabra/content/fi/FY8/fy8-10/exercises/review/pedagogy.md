@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 55c4330c3abe0bbd
+CONTENT-HASH: 87235e6e22da4b6b
 
 ## Blocking
-None.
 
 ## Polish
-- L2-10 distractor $10^{-11}$ feedback: "energiaksi lasketaan $P t$ yksiköllä $\text{W h}$ jouleina" is still hard to follow (carried over from the earlier report). Better: "Tämä syntyy, kun aika sijoitetaan tunteina ($8760\,\text{h}$) ja tulosta käytetään jouleina. Jouleihin tarvitaan aika sekunteina."
+- content/fi/FY8/fy8-10/exercises/solutions.md:766 — the 35 % appears without its step (carried over) — add: "Ytimessä on vain kymmenesosa vetyvarastosta, joten kulunut osuus on kymmenkertainen."
 
 ## Checked
-- The change is two small edits: the year in the distractor feedback becomes $3{,}15\cdot10^{7}\,\text{s}$ (365 d gives $3{,}1536\cdot10^{7}\,\text{s}$, so the rounding is right), and the Järkevyys comparison becomes "pienen hiekanjyvän massa" for $20\,\mu\text{g}$, which is plausible and better than the dust particle.
-- The change does not touch the level, the options, the answer or the solution steps, and the earlier PASS findings still hold.
-- The result keeps the earlier reasoning: the same distractor orders of magnitude and the order-of-magnitude rule remain consistent.
+- Delta: one phrase added to L3-05's reasonableness paragraph ("per year" on the radiative mass loss 3.5e18 kg); no captures opened.
+- It agrees with part a) (mass decrease in one year), so the annual figure is no longer read as the billion-year total in the surrounding text.
+- 3.5e18 kg / 2.0e31 kg = 1.8e-13 holds for one year; the sentence reads naturally.

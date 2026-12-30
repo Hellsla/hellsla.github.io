@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "NASA's Voyager 2 probe was launched in 1977, and it has crossed the heliopause, the edge of the bubble blown by the solar wind. It is now travelling in interstellar space, although it is still within the Sun's gravitational influence. We still keep in contact with it by radio signals. The distance of the probe is sometimes given in kilometres, sometimes in astronomical units and sometimes as the time a signal takes to travel from there to here.",
-      "question": "Why is the same distance given in different units, and what must be done between the numbers so that they mean the same thing?"
+      "question": "Why is the same distance given in different ways, and what must be done between the numbers so that they mean the same thing?"
     },
     {
       "id": "kertaus",
@@ -59,20 +59,20 @@
       "choices": [
         {
           "text": "About 8 minutes, because light is so fast that the distance hardly affects the time.",
-          "feedback": "The values of the model refute this: on 1 January 2026, according to the model, Voyager 2 is $142.2\\,\\text{AU}$ away and the travel time of light is $19.7\\,\\text{h}$. The speed of light is constant, so the travel time is directly proportional to the distance, $t = s : c$: a distance more than a hundred times greater takes more than a hundred times as long, even though the speed is enormous."
+          "feedback": "In the model, something different happens: on 1 January 2026, according to the model, Voyager 2 is $142.2\\,\\text{AU}$ away and the travel time of light is $19.7\\,\\text{h}$. The speed of light is constant, so the travel time is directly proportional to the distance, $t = s : c$: a distance more than a hundred times greater takes more than a hundred times as long, even though the speed is enormous."
         },
         {
           "text": "About an hour.",
-          "feedback": "The values of the model refute this: the travel time is $19.7\\,\\text{h}$. In an hour light travels only about $7\\,\\text{AU}$, a little less than the distance from the Sun to Saturn ($9.5\\,\\text{AU}$), while Voyager 2 is more than $140\\,\\text{AU}$ away."
+          "feedback": "In the model, something different happens: the travel time is $19.7\\,\\text{h}$. In an hour light travels only about $7\\,\\text{AU}$, a little less than the distance from the Sun to Saturn ($9.5\\,\\text{AU}$), while Voyager 2 is more than $140\\,\\text{AU}$ away."
         },
         {
           "text": "About a day, that is tens of hours.",
           "correct": true,
-          "feedback": "The values of the model support this: on 1 January 2026 the distance is $142.2\\,\\text{AU}$ and the travel time of the signal $19.7\\,\\text{h}$. That is about 142 times the travel time of one AU, $8.32\\,\\text{min}$, just as the distance is 142 times as great."
+          "feedback": "This is exactly what happens in the model: on 1 January 2026 the distance is $142.2\\,\\text{AU}$ and the travel time of the signal $19.7\\,\\text{h}$. That is about 142 times the travel time of one AU, $8.32\\,\\text{min}$, just as the distance is 142 times as great."
         },
         {
           "text": "Several weeks.",
-          "feedback": "The values of the model refute this: the travel time is $19.7\\,\\text{h}$. In a week light would travel more than $1200\\,\\text{AU}$. Voyager 2 is only about $142\\,\\text{AU}$ away, and a light-year is about $63\\,000\\,\\text{AU}$."
+          "feedback": "In the model, something different happens: the travel time is $19.7\\,\\text{h}$. In a week light would travel more than $1200\\,\\text{AU}$. Voyager 2 is only about $142\\,\\text{AU}$ away, and a light-year is about $63\\,000\\,\\text{AU}$."
         }
       ]
     },
@@ -80,8 +80,8 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Prediction 2: which unit gives the smallest number?",
-      "prompt": "The same distance, $10^{9}\\,\\text{km}$, is written in three ways: in kilometres, in astronomical units and as the light travel time in seconds. In which unit is the numerical value the smallest?",
+      "title": "Prediction 2: which way of writing it gives the smallest number?",
+      "prompt": "The same distance, $10^{9}\\,\\text{km}$, is written in three ways: in kilometres, in astronomical units and as the light travel time in seconds. In which of these ways is the numerical value the smallest?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -90,20 +90,20 @@
       "choices": [
         {
           "text": "In kilometres, because the kilometre is the ordinary unit of distance.",
-          "feedback": "The values of the model refute this: in kilometres the value is $10^{9}$, the greatest of the three. The kilometre is a small unit in astronomy, and a small unit gives a large numerical value."
+          "feedback": "In the model, something different happens: in kilometres the value is $10^{9}$, the greatest of the three. The kilometre is a small unit in astronomy, and a small unit gives a large numerical value."
         },
         {
           "text": "In astronomical units, because one AU is about $1.5\\cdot10^{8}\\,\\text{km}$.",
           "correct": true,
-          "feedback": "The values of the model support this: $10^{9}\\,\\text{km}$ is $6.68\\,\\text{AU}$, while the light travel time is $3340\\,\\text{s}$ and in kilometres the value is $10^{9}$. A large unit gives a small numerical value, and the AU is the largest of these units."
+          "feedback": "This is exactly what happens in the model: $10^{9}\\,\\text{km}$ is $6.68\\,\\text{AU}$, while the light travel time is $3340\\,\\text{s}$ and in kilometres the value is $10^{9}$. A large unit gives a small numerical value, and the AU is a much larger unit than the kilometre."
         },
         {
           "text": "In seconds, because light is so fast.",
-          "feedback": "The values of the model refute this: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than $6.68\\,\\text{AU}$. Light is fast, but the second is a small unit, so the value is thousands."
+          "feedback": "In the model, something different happens: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than in astronomical units ($6.68\\,\\text{AU}$). Light is fast, but the second is a small unit, so the value is thousands."
         },
         {
           "text": "The same in all, because the distance is the same.",
-          "feedback": "The values of the model refute this: the distance stays the same, but the numerical value changes with the unit ($10^{9}$, $6.68$ and $3340$). A number without a unit does not tell the distance."
+          "feedback": "In the model, something different happens: the distance stays the same, but the numerical value depends on the way it is expressed ($10^{9}$, $6.68$ and $3340$). A number without a unit does not tell the distance."
         }
       ]
     },
@@ -113,7 +113,7 @@
       "type": "sim",
       "text": "Scroll through the Solar System, where the diameter of the Moon is one pixel. Jump to an object, travel at the speed of light and read the distance in kilometres, in AU and as the travel time of light.",
       "howto": "Scroll the picture by dragging, with the mouse wheel or with the arrow keys (Shift enlarges the step) or with the arrow buttons: the longer you hold a button, the faster the picture scrolls. The slider moves the view to a distance $d = 10^{n}\\,\\text{km}$ from the Sun, and the jump buttons take you straight to the Sun, a planet or Voyager 2. *Travel at the speed of light* sends a pulse of light from the centre of the view; *Speed* tells how many times faster than real time the time passes (1, 100 or 10 000 times), and the elapsed time and the distance travelled are shown in the numbers. *Reset* returns the view to the Sun. The field *Voyager 2 day* chooses the day for which the position of the probe is calculated; by default it is today. The distance of the centre of the view is read in three ways: in kilometres, in AU and as the travel time of light.",
-      "model": "The picture is to true scale in the direction of the distance: one pixel is the diameter of the Moon, $3474\\,\\text{km}$. The planets are drawn on one straight line starting from the Sun at their mean distances, that is the semi-major axes of their orbits (JPL, *Approximate Positions of the Planets*), and their sizes are equatorial diameters (NASA). In reality the planets are on different sides of the Sun. Voyager 2 is marked with an enlarged symbol, because the probe itself is much smaller than one pixel in the picture.\n\nThe distance, speed and signal travel time of Voyager 2 are **values calculated by the model**, not measurements (initial data: Burlaga et al. 2019, *Nature Astronomy*, and NASA/JPL). The model assumes that the probe moves at a constant speed of $15.341\\,\\text{km/s}$ starting from the crossing of the heliopause, the edge of the bubble of the solar wind, on 2018-11-05, when the distance from the Sun was $119.0\\,\\text{AU}$. The speed is the value at the crossing; the Sun's pull reduces it by only about $0.1\\,\\text{km/s}$ over 2018–2026. The signal travel time is calculated from the distance to the Sun. The Earth is at most about $1\\,\\text{AU}$ nearer to or farther from the Sun, so the signal travel time to the Earth differs from the one shown by at most about eight minutes. The speed of light is $c = 299\\,792\\,458\\,\\text{m/s}$, and *Speed* changes only the pace of the animation, not the elapsed time or the distance.",
+      "model": "The picture is to true scale in the direction of the distance: one pixel is the diameter of the Moon, $3474\\,\\text{km}$. The planets are drawn on one straight line starting from the Sun at their mean distances, that is the semi-major axes of their orbits (JPL, *Approximate Positions of the Planets*), and their sizes are equatorial diameters (NASA). In reality the planets are on different sides of the Sun. Voyager 2 is marked with an enlarged symbol, because the probe itself is much smaller than one pixel in the picture.\n\nThe distance, speed and signal travel time of Voyager 2 are **values calculated by the model**, not measurements (initial data: Burlaga et al. 2019, *Nature Astronomy*, and NASA/JPL). The model assumes that the probe moves at a constant speed of $15.341\\,\\text{km/s}$ starting from the crossing of the heliopause, the edge of the bubble of the solar wind, on 2018-11-05, when the distance from the Sun was $119.0\\,\\text{AU}$. The speed is the value at the crossing; the Sun's pull reduces it by only about $0.1\\,\\text{km/s}$ over 2018–2026. The signal travel time is calculated from the distance to the Sun. The Earth is at most about $1\\,\\text{AU}$ nearer to or farther from the probe than the Sun is, so the signal travel time to the Earth differs from the one shown by at most about eight minutes. The speed of light is $c = 299\\,792\\,458\\,\\text{m/s}$, and *Speed* changes only the pace of the animation, not the elapsed time or the distance.",
       "calc": "The number of pixels is obtained by dividing the length by the diameter of the Moon:\n\n$$N = \\frac{d}{3474\\,\\text{km}}\\cdot1\\,\\text{px}$$\n\nFor example, the width of the Sun is $\\tfrac{1.392\\cdot10^{6}\\,\\text{km}}{3474\\,\\text{km}}\\cdot1\\,\\text{px} = 401\\,\\text{px}$. The distance in AU is $\\tfrac{d}{1.496\\cdot10^{8}\\,\\text{km}}$, and the travel time of light is\n\n$$t = \\frac{d}{c}\\qquad c = 2.998\\cdot10^{5}\\,\\text{km/s}$$\n\nWhen travelling, the distance travelled is $s = ct$ and the elapsed time $t = s : c$; the speed setting only tells how many seconds of the light's travel time pass in one second of viewing. The distance of Voyager 2 on day $t$ in the model is\n\n$$d = d_0 + v\\,(t - t_0)$$\n\nwhere $d_0 = 119.0\\,\\text{AU}$, $v = 15.341\\,\\text{km/s}$ and $t_0$ is 2018-11-05. The formula is used here as a ready-made model, and you do not need to solve it yourself."
     },
     {
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the power of ten of the distance",
-      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*. Look at what happens to the numbers in the table when $n$ increases by one. Finally compare the value for $n = 9$ in three units: $10^{9}\\,\\text{km}$, AU and seconds.",
+      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*. Look at what happens to the numbers in the table when $n$ increases by one. Finally compare the value for $n = 9$ written in three ways: in kilometres, in AU and as the light travel time in seconds.",
       "initial": {
         "n": 7
       },
@@ -170,6 +170,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: Voyager 2 on different days",
@@ -211,9 +212,9 @@
             "feedback": "The probe has no gauge that would report the distance from the Sun. The numbers in the table have been calculated with a formula from the initial data, so they are values of the model and not measurements."
           },
           {
-            "text": "The values were calculated from the initial data by assuming a constant speed. The real distance may differ slightly from them, because the precision of the calculated values is limited both by the initial data and by the assumption of constant speed.",
+            "text": "The values were calculated from the initial data by assuming that the speed of the probe stays constant.",
             "correct": true,
-            "feedback": "Correct. The signal travel time is calculated from the Sun, not from the Earth. For 15 February 2026 the model gives a distance from the Sun of $142.6\\,\\text{AU}$. In February 2026 JPL reported the probe's distance from the Earth as $143.05\\,\\text{AU}$. Over the year the Earth's distance from the probe differs from the Sun's by at most about $1\\,\\text{AU}$, so the model and the observation agree to within about $1\\,\\text{AU}$. This comparison does not allow a more precise check. Even so, the numbers of the model should not be given with more significant figures than the initial data has."
+            "feedback": "Correct. The signal travel time is calculated from the Sun, not from the Earth. For 15 February 2026 the model gives a distance from the Sun of $142.6\\,\\text{AU}$. In February 2026 JPL reported the probe's distance from the Earth as $143.05\\,\\text{AU}$. Over the year the Earth's distance from the probe differs from the Sun's by at most about $1\\,\\text{AU}$, so the model and the observation agree to within about $1\\,\\text{AU}$. This comparison does not allow a more precise check. Even so, the numbers of the model should not be given with more significant figures than the initial data has. The real distance may differ slightly from the calculated values, because their precision is limited both by the initial data and by the assumption of constant speed."
           },
           {
             "text": "The values were made up to illustrate, and they have no connection to real data.",
@@ -231,13 +232,13 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write, based on your tables: how does the travel time of light depend on the distance? How many times longer is the signal travel time to Voyager 2 than the travel time of one AU, and why can a distance be given in three different units?",
-      "model": "In Experiment 1 every increase of $n$ by one made both the distance in AU and the travel time of light ten times greater: $n = 7$ gave $33.4\\,\\text{s}$, $n = 8$ gave $334\\,\\text{s}$ and $n = 9$ gave $3340\\,\\text{s}$. The speed of light is constant, so the time is directly proportional to the distance, $t = s : c$. In Experiment 2 the value of the model for 1 January 2026 was $142.2\\,\\text{AU}$ and the travel time $19.7\\,\\text{h}$, which is about 142 times the travel time of one AU, $8.32\\,\\text{min}$. Later the travel time is longer, because the probe is moving away. The same distance can be written in kilometres, in AU or as the travel time of light: the numbers are different because the units are different, but they describe the same distance: in place of a unit one can always write its value in another unit. The values are calculated by the model from published initial data, and the travel time of the signal to the Earth may differ from them by at most about eight minutes.",
+      "prompt": "Write, based on your tables: how does the travel time of light depend on the distance? How many times longer is the signal travel time to Voyager 2 than the travel time of one AU, and why can a distance be given in three different ways? Also say whether the numbers are model values or measured results.",
+      "model": "In Experiment 1 every increase of $n$ by one made both the distance in AU and the travel time of light ten times greater: $n = 7$ gave $33.4\\,\\text{s}$, $n = 8$ gave $334\\,\\text{s}$ and $n = 9$ gave $3340\\,\\text{s}$. The speed of light is constant, so the time is directly proportional to the distance, $t = s : c$. In Experiment 2 the value of the model for 1 January 2026 was $142.2\\,\\text{AU}$ and the travel time $19.7\\,\\text{h}$, which is about 142 times the travel time of one AU, $8.32\\,\\text{min}$. Later the travel time is longer, because the probe is moving away. The same distance can be written in kilometres, in AU or as the travel time of light: the numbers are different, but they describe the same distance. The kilometre and the AU are units of length, so in place of a unit one can write its value in the other unit; the travel time of light is obtained by dividing the distance by the speed of light. The values are calculated by the model from published initial data, and the travel time of the signal to the Earth may differ from them by at most about eight minutes.",
       "criteria": [
         "I wrote that the travel time is directly proportional to the distance, because the speed of light is constant.",
         "I used the numbers in the tables: a ten times longer distance gives a ten times longer time.",
         "I compared the travel time to Voyager 2 with the travel time of one AU and got a ratio of about 142.",
-        "I explained that changing the unit changes the numerical value but not the quantity, and that in a conversion the unit is replaced by its value in the other unit.",
+        "I explained that changing the unit changes the numerical value but not the quantity, and that in a conversion the unit is replaced by its value in the other unit. The travel time of light is obtained by dividing the distance by the speed of light.",
         "I said that the numbers are calculated by the model and are not measurements."
       ]
     },
@@ -255,7 +256,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Return to your predictions",
-      "prompt": "Compare your predictions with the values of the model in the experiments and with the unit conversions. Then return to the question at the beginning: why can the same distance be given in kilometres, in astronomical units and as the travel time of light, and when is each unit useful?",
+      "prompt": "Compare your predictions with the values of the model in the experiments and with the unit conversions. Then return to the question at the beginning: why can the same distance be given in kilometres, in astronomical units and as the travel time of light, and when is each way of expressing it useful?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -278,16 +279,16 @@
       "prompt": "A student converts the area of a field, $2.5\\,\\text{km}^2$, to square metres. She writes: one kilometre is a thousand metres, so\n\n$$\\begin{aligned} 2.5\\,\\text{km}^2 &= 2.5\\cdot1000\\,\\text{m}^2 \\\\ &= 2500\\,\\text{m}^2 \\end{aligned}$$\n\nWhere is the error?",
       "choices": [
         {
-          "text": "She multiplied by only one thousand. A square kilometre is $(1000\\,\\text{m})^2 = 10^{6}\\,\\text{m}^2$, so the correct result is $2.5\\cdot10^{6}\\,\\text{m}^2$.",
+          "text": "She multiplied by only one thousand, although $1\\,\\text{km}^2 = (1000\\,\\text{m})^2$.",
           "correct": true,
-          "feedback": "Correct. The unit is a square, so the whole square is substituted: $$\\begin{aligned} 1\\,\\text{km}^2 &= (1000\\,\\text{m})^2 \\\\ &= 10^{6}\\,\\text{m}^2 \\end{aligned}$$. The result could have been seen to be wrong by estimating: a square kilometre is the area of a square one kilometre long and one kilometre wide, and a million squares of one metre fit in it."
+          "feedback": "Correct. The correct result is $2.5\\cdot10^{6}\\,\\text{m}^2$. The unit is a square, so the whole square is substituted: $$\\begin{aligned} 1\\,\\text{km}^2 &= (1000\\,\\text{m})^2 \\\\ &= 10^{6}\\,\\text{m}^2 \\end{aligned}$$. The result could have been seen to be wrong by estimating: a square kilometre is the area of a square one kilometre long and one kilometre wide, and a million squares of one metre fit in it."
         },
         {
           "text": "She should have divided by a thousand, because a metre is smaller than a kilometre.",
           "feedback": "When you move to a smaller unit the numerical value grows, so multiplying is the right direction. The error is in what was substituted: $1\\,\\text{km}^2 = 10^{6}\\,\\text{m}^2$, not $10^{3}\\,\\text{m}^2$."
         },
         {
-          "text": "The result must be written in scientific notation as $2.5\\cdot10^{3}\\,\\text{m}^2$.",
+          "text": "The result must always be written in scientific notation as $2.5\\cdot10^{3}\\,\\text{m}^2$.",
           "feedback": "Scientific notation only writes the number differently: $2.5\\cdot10^{3}$ and $2500$ are the same number, so a wrong result stays wrong. The correct numerical value is $2.5\\cdot10^{6}$."
         },
         {
@@ -336,7 +337,7 @@
       "hints": [
         "Speed tells the distance per second. How many seconds are there in a year, and what is the unit of the distance when the speed is in $\\text{km/s}$?",
         "The distance in a year is $s = vt$, where $t = 3.156\\cdot10^{7}\\,\\text{s}$. Then calculate how many AU fit in the distance, when $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$.",
-        "$s = 15.341\\,\\text{km/s}\\cdot3.156\\cdot10^{7}\\,\\text{s} = 4.842\\cdot10^{8}\\,\\text{km}$. The number of AU is $$\\begin{aligned} &4.842\\cdot10^{8}\\,\\text{km} \\\\ &: 1.496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$."
+        "$s = 15.341\\,\\text{km/s}\\cdot3.156\\cdot10^{7}\\,\\text{s} = 4.8416\\cdot10^{8}\\,\\text{km}$. The number of AU is $$\\begin{aligned} &4.8416\\cdot10^{8}\\,\\text{km} \\\\ &: 1.496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$."
       ],
       "mistakes": [
         {
@@ -348,7 +349,7 @@
           "feedback": "You used $1.496\\cdot10^{5}\\,\\text{km}$ as the length of an AU. An AU is $1.496\\cdot10^{8}\\,\\text{km}$, a thousand times longer, so the numerical value is a thousandth of that."
         }
       ],
-      "solution": "**Given:** speed $v = 15.341\\,\\text{km/s}$, time $t = 1\\,\\text{a} = 3.156\\cdot10^{7}\\,\\text{s}$, $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$\n\n**Find:** the distance $s$ travelled in a year in astronomical units, that is the speed of recession in the unit $\\text{AU/a}$\n\n**Principle:** By assumption the probe moves at a constant speed, so the given formula $s = vt$ gives the distance travelled in a year in kilometres. It is finally converted to astronomical units.\n\n**Formula:** $s = vt$\n\n**Conversions:** The time is already in seconds, so $\\text{s}$ cancels. Finally we calculate how many AU fit in the distance: $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$.\n\n**Substitution:** $s = 15.341\\,\\dfrac{\\text{km}}{\\text{s}}\\cdot3.156\\cdot10^{7}\\,\\text{s} = 4.842\\cdot10^{8}\\,\\text{km}$. The number of AU is $$\\begin{aligned} &4.842\\cdot10^{8}\\,\\text{km} \\\\ &: 1.496\\cdot10^{8}\\,\\text{km} \\\\ &= 3.236 \\end{aligned}$$, so $s = 3.236\\,\\text{AU}$ in a year\n\n**Answer:** The probe recedes by $3.236\\,\\text{AU}$ a year, that is $3.236\\,\\text{AU/a}$, four significant figures, because the length of the year $3.156\\cdot10^{7}\\,\\text{s}$ and the AU $1.496\\cdot10^{8}\\,\\text{km}$ are given to four.\n\n**Reasonableness:** A year has about $3\\cdot10^{7}$ seconds and the speed is about $15\\,\\text{km/s}$, so the distance is about $4.5\\cdot10^{8}\\,\\text{km}$. That is about three AU, and in the table of the model the distance grew in four years by about $13\\,\\text{AU}$, that is about $3.2\\,\\text{AU}$ a year."
+      "solution": "**Given:** speed $v = 15.341\\,\\text{km/s}$, time $t = 1\\,\\text{a} = 3.156\\cdot10^{7}\\,\\text{s}$, $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$\n\n**Find:** the distance $s$ travelled in a year in astronomical units, that is the speed of recession in the unit $\\text{AU/a}$\n\n**Principle:** By assumption the probe moves at a constant speed, so the given formula $s = vt$ gives the distance travelled in a year in kilometres. It is finally converted to astronomical units.\n\n**Formula:** $s = vt$\n\n**Conversions:** The time is already in seconds, so $\\text{s}$ cancels. Finally we calculate how many AU fit in the distance: $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$.\n\n**Substitution:** $s = 15.341\\,\\dfrac{\\text{km}}{\\text{s}}\\cdot3.156\\cdot10^{7}\\,\\text{s} = 4.8416\\cdot10^{8}\\,\\text{km}$. The number of AU is $$\\begin{aligned} &4.8416\\cdot10^{8}\\,\\text{km} \\\\ &: 1.496\\cdot10^{8}\\,\\text{km} \\\\ &= 3.236 \\end{aligned}$$, so $s = 3.236\\,\\text{AU}$ in a year\n\n**Answer:** The probe recedes by $3.236\\,\\text{AU}$ a year, that is $3.236\\,\\text{AU/a}$, four significant figures, because the length of the year $3.156\\cdot10^{7}\\,\\text{s}$ and the AU $1.496\\cdot10^{8}\\,\\text{km}$ are given to four.\n\n**Reasonableness:** A year has about $3\\cdot10^{7}$ seconds and the speed is about $15\\,\\text{km/s}$, so the distance is about $4.5\\cdot10^{8}\\,\\text{km}$. That is about three AU, and in the table of the model the distance grew in four years by about $13\\,\\text{AU}$, that is about $3.2\\,\\text{AU}$ a year."
     },
     {
       "id": "harjoitukset",
@@ -420,7 +421,7 @@
       "hints": [
         "First convert the distance to kilometres: how many kilometres is $0.387\\,\\text{AU}$?",
         "The travel time of light is $t = \\dfrac{s}{c}$. It comes out in seconds when the distance is in kilometres and the speed in $\\text{km/s}$.",
-        "$s = 0.387\\cdot1.496\\cdot10^{8}\\,\\text{km} = 5.790\\cdot10^{7}\\,\\text{km}$ and $t = \\dfrac{5.790\\cdot10^{7}\\,\\text{km}}{2.998\\cdot10^{5}\\,\\text{km/s}}$; finally convert to minutes."
+        "$s = 0.387\\cdot1.496\\cdot10^{8}\\,\\text{km} = 5.7895\\cdot10^{7}\\,\\text{km}$ and $t = \\dfrac{5.7895\\cdot10^{7}\\,\\text{km}}{2.998\\cdot10^{5}\\,\\text{km/s}}$; finally convert to minutes."
       ],
       "mistakes": [
         {
@@ -432,21 +433,21 @@
           "feedback": "You converted seconds to hours ($193\\,\\text{s} : 3600$), although the question asked for minutes. One minute is $60\\,\\text{s}$."
         }
       ],
-      "solution": "**Given:** distance $s = 0.387\\,\\text{AU}$, $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$, $c = 2.998\\cdot10^{5}\\,\\text{km/s}$\n\n**Find:** the travel time of light $t$ in minutes\n\n**Principle:** Light travels at a constant speed $c$, so the given formula $s = ct$ gives the travel time $t = s : c$. The distance must first be converted from AU to kilometres so that it fits the unit of speed.\n\n**Formula:** $t = \\dfrac{s}{c}$\n\n**Conversions:** $s = 0.387\\,\\text{AU} = 0.387\\cdot1.496\\cdot10^{8}\\,\\text{km} = 5.790\\cdot10^{7}\\,\\text{km}$. Finally seconds to minutes: $1\\,\\text{min} = 60\\,\\text{s}$.\n\n**Substitution:** $t = \\dfrac{5.790\\cdot10^{7}\\,\\text{km}}{2.998\\cdot10^{5}\\,\\text{km/s}} = 193.1\\,\\text{s}$. The number of minutes is $193.1\\,\\text{s} : 60\\,\\text{s} = 3.219$, so $t = 3.219\\,\\text{min}$\n\n**Answer:** $3.22\\,\\text{min}$, three significant figures like the distance $0.387\\,\\text{AU}$.\n\n**Reasonableness:** Light travels one AU in about $8.3\\,\\text{min}$, and Mercury is about $0.4\\,\\text{AU}$ away, so the time is about $0.4\\cdot8.3\\,\\text{min} = 3.3\\,\\text{min}$. The result is close to this estimate."
+      "solution": "**Given:** distance $s = 0.387\\,\\text{AU}$, $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$, $c = 2.998\\cdot10^{5}\\,\\text{km/s}$\n\n**Find:** the travel time of light $t$ in minutes\n\n**Principle:** Light travels at a constant speed $c$, so the given formula $s = ct$ gives the travel time $t = s : c$. The distance must first be converted from AU to kilometres so that it fits the unit of speed.\n\n**Formula:** $t = \\dfrac{s}{c}$\n\n**Conversions:** $s = 0.387\\,\\text{AU} = 0.387\\cdot1.496\\cdot10^{8}\\,\\text{km} = 5.7895\\cdot10^{7}\\,\\text{km}$. Finally seconds to minutes: $1\\,\\text{min} = 60\\,\\text{s}$.\n\n**Substitution:** $t = \\dfrac{5.7895\\cdot10^{7}\\,\\text{km}}{2.998\\cdot10^{5}\\,\\text{km/s}} = 193.11\\,\\text{s}$. The number of minutes is $193.11\\,\\text{s} : 60\\,\\text{s} = 3.219$, so $t = 3.219\\,\\text{min}$\n\n**Answer:** $3.22\\,\\text{min}$, three significant figures like the distance $0.387\\,\\text{AU}$.\n\n**Reasonableness:** Light travels one AU in about $8.3\\,\\text{min}$, and Mercury is about $0.4\\,\\text{AU}$ away, so the time is about $0.4\\cdot8.3\\,\\text{min} = 3.3\\,\\text{min}$. The result is close to this estimate."
     },
     {
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Explain and transfer",
-      "prompt": "Explain in your own words why in astronomy distances are given in astronomical units or as the travel time of light instead of kilometres. What is needed to move from one unit to another?",
-      "model": "In kilometres, astronomical distances would be huge numbers: Neptune is about $4.5\\cdot10^{9}\\,\\text{km}$ and Voyager 2 more than $2\\cdot10^{10}\\,\\text{km}$ from the Sun. The astronomical unit $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$ is close to the mean distance between the Earth and the Sun, so Neptune's distance $30.1\\,\\text{AU}$ is easy to compare with the Earth's: Neptune is about 30 times as far from the Sun as the Earth. The travel time of light tells how long a message is on its way: for Voyager 2 about 20 hours. You move from one unit to another by writing the value of the unit in place of the unit, for example $$\\begin{aligned} &30.1\\,\\text{AU} \\\\ &= 30.1\\cdot1.496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$; to get the travel time of light you divide the distance by the speed of light, $t = s : c$. The quantity stays the same, only the numerical value changes.",
+      "prompt": "Explain in your own words why in astronomy distances are given in astronomical units or as the travel time of light instead of kilometres. What is needed to move from one way of expressing it to another?",
+      "model": "In kilometres, astronomical distances would be huge numbers: Neptune is about $4.5\\cdot10^{9}\\,\\text{km}$ and Voyager 2 more than $2\\cdot10^{10}\\,\\text{km}$ from the Sun. The astronomical unit $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$ is close to the mean distance between the Earth and the Sun, so Neptune's distance $30.1\\,\\text{AU}$ is easy to compare with the Earth's: Neptune is about 30 times as far from the Sun as the Earth. The travel time of light tells how long a message is on its way: for Voyager 2 about 20 hours. You move from one unit to another by writing the value of the unit in place of the unit, for example $$\\begin{aligned} &30.1\\,\\text{AU} \\\\ &= 30.1\\cdot1.496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$; to get the travel time of light you divide the distance by the speed of light, $t = s : c$. The distance stays the same, only the way of expressing it changes.",
       "criteria": [
         "I say that in kilometres the numbers would be very large and awkward.",
         "I mention that the AU is close to the mean distance between the Earth and the Sun and gives a point of comparison.",
         "I say that the travel time of light tells how long a signal is on its way.",
         "I explain that you move from one unit to another by writing the value of the unit in place of the unit, and to the travel time of light by dividing the distance by the speed of light.",
-        "I remember that the quantity stays the same and only the numerical value changes."
+        "I remember that the distance stays the same and only the way of expressing it changes."
       ],
       "optional": true
     },

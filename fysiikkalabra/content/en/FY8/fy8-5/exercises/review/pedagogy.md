@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7e979be5267ff1a4
-SCOPE: delta wording from da32a3af6a2cd795 base 29052af
+CONTENT-HASH: 534b428f1e892616
 
 ## Blocking
 
 ## Polish
+- solutions.md (series-limit task, Reasonableness): "The limit $364.70\,\text{nm}$ is rounded down, like the greatest wavelength of a photon that removes an electron from the shell $n = 2$" brings in a value from another task. Write "$\lambda = 364.70\,\text{nm}$, given as $364\,\text{nm}$, rounded down as for the wavelength that just removes an electron from the shell $n = 2$".
+- solutions.md: "there are $3$ $2\text{p}$ orbitals" puts two numbers side by side. Write "there are three $2\text{p}$ orbitals" (carried over).
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: en. Hash 7e979be5267ff1a4 at start and end.
+- Delta: the added "a photon of $365\,\text{nm}$ would no longer have enough energy" explains the downward rounding clearly.
+- Delta: string wavelengths $1.6$, $0.80$, $0.53\,\text{m}$ are consistent through parts a to c.

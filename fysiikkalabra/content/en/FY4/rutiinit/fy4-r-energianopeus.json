@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "nimi": "Speed from conservation of energy",
+ "variantit": {
+  "heitto": {
+   "tilanne": {
+    "parveke": "A ball is thrown horizontally from a balcony with speed $v_0={{v0}}\\,\\text{m/s}$. The starting height is $h={{h}}\\,\\text{m}$ above the ground, and $g={{g}}\\,\\text{m/s}^2$. Air resistance is ignored.",
+    "silta": "A stone is thrown horizontally from a bridge with speed $v_0={{v0}}\\,\\text{m/s}$. The bridge is $h={{h}}\\,\\text{m}$ above the water, and $g={{g}}\\,\\text{m/s}^2$. Air resistance is ignored.",
+    "kallio": "A diver jumps horizontally off a cliff with speed $v_0={{v0}}\\,\\text{m/s}$. The cliff is $h={{h}}\\,\\text{m}$ above the water, and $g={{g}}\\,\\text{m/s}^2$. Air resistance is ignored."
+   },
+   "kysymys": "What is the speed just before it hits?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v_0={{v0}}\\,\\text{m/s}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^2$. Asked: the speed $v$ at the bottom.",
+    "**Principle.** With no air resistance the mechanical energy is conserved: the kinetic and potential energy at the start add up to the kinetic energy at the end. The zero level is at the final height.",
+    "**Formula.** $\\dfrac12mv_0^2+mgh=\\dfrac12mv^2$; the mass cancels and $v=\\sqrt{v_0^2+2gh}$.",
+    "**Conversions.** None needed: the values are in SI units.",
+    "**Substitution.** $v_0^2=({{v0}}\\,\\text{m/s})^2$ and $2gh=2\\cdot {{g}}\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$, so $v=\\sqrt{v_0^2+2gh}$.",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The final speed is larger than the initial speed but smaller than $v_0+\\sqrt{2gh}$."
+   ]
+  },
+  "levosta": {
+   "tilanne": {
+    "kelkka": "A sledge starts from rest at the top of an icy hill. The height of the hill is $h={{h}}\\,\\text{m}$, and $g={{g}}\\,\\text{m/s}^2$. There is no friction or air resistance.",
+    "liukumaki": "A swimmer starts from rest at the top of a water slide. The bottom is $h={{h}}\\,\\text{m}$ lower, and $g={{g}}\\,\\text{m/s}^2$. There is no friction or air resistance.",
+    "pallo": "A ball is dropped from rest from a height of $h={{h}}\\,\\text{m}$, and $g={{g}}\\,\\text{m/s}^2$. Air resistance is ignored."
+   },
+   "kysymys": "What is the speed at the bottom?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^2$, initial speed $v_0=0$. Asked: the speed $v$ at the bottom.",
+    "**Principle.** There is no friction or air resistance, so the mechanical energy is conserved: the potential energy at the start turns into kinetic energy. The zero level is at the final height.",
+    "**Formula.** $mgh=\\dfrac12mv^2$; the mass cancels and $v=\\sqrt{2gh}$.",
+    "**Conversions.** None needed: the values are in SI units.",
+    "**Substitution.** $v=\\sqrt{2\\cdot {{g}}\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The speed grows with the height but not in direct proportion: four times the height gives twice the speed."
+   ]
+  }
+ },
+ "virheet": {
+  "en-summa": "You added the speeds directly. It is the energies that add, and in them the speeds are squared: $v=\\sqrt{v_0^2+2gh}$.",
+  "en-ei-v0": "You left out the initial speed. The object already has kinetic energy when it starts: $v=\\sqrt{v_0^2+2gh}$.",
+  "en-ei-juurta": "You forgot the square root. The equation gives $v^2$, and the speed is its square root.",
+  "el-kaksi": "The factor 2 is missing. In $mgh=\\dfrac12mv^2$ the one half moves to the other side as a factor of 2.",
+  "el-ei-juurta": "You forgot the square root. The equation gives $v^2$, and the speed is its square root."
+ }
+}

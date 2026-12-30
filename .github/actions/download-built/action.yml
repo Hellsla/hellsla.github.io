@@ -1,0 +1,21 @@
+# The plan job's and build-preview's render, downloaded with retries (mainin run 51168134023, 2026-12-22: actions/download-artifact@v4 started the download,
+# never said it was complete and the step ended without an error; the manifest check then failed the job). An attempt that leaves no manifest is made again,
+# at most three times; the third one's error fails the job. Nothing is checked less: the caller's `ci_built.py verify` step still compares every file.
+name: download-built
+description: Download a built-site or built-preview artifact, trying again while its manifest is missing
+inputs:
+  name: { description: built-site or built-preview, required: true }
+  path: { description: where to put it, required: true }
+runs:
+  using: composite
+  steps:
+    - uses: actions/download-artifact@v4
+      continue-on-error: true
+      with: { name: "${{ inputs.name }}", path: "${{ inputs.path }}" }
+    - uses: actions/download-artifact@v4
+      if: hashFiles(format('{0}/ci-built/{1}.manifest', inputs.path, inputs.name == 'built-site' && 'site' || 'preview')) == ''
+      continue-on-error: true
+      with: { name: "${{ inputs.name }}", path: "${{ inputs.path }}" }
+    - uses: actions/download-artifact@v4
+      if: hashFiles(format('{0}/ci-built/{1}.manifest', inputs.path, inputs.name == 'built-site' && 'site' || 'preview')) == ''
+      with: { name: "${{ inputs.name }}", path: "${{ inputs.path }}" }

@@ -40,5 +40,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "Energia ei katoa eikä synny. Se muuttuu muodosta toiseen.",
+    "card:fy1-kymmenpotenssi": "Alkeisvaraus ja elektronien määrä kirjoitetaan kymmenen potensseina."
+  }
 }

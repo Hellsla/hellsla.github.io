@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d647d5b2f8ebc0f5
+CONTENT-HASH: d0c3d61ea57bf1ec
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- Correct-option feedback now compares the upper and lower laser levels, matching the option text and the lesson condition N2 > N1; it repairs the earlier "ground state" wording, which is wrong for a four-level laser.
+- No answer disclosed early and the task demand is unchanged.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 86f7d1dbadcfe8ae
+CONTENT-HASH: 20245fe2884ab499
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 86f7d1dbadcfe8ae
 - none
 
 ## Checked
-- Delta fy2-5-L1-10 (feedback and solution re-set): fy2-5-open-exercises-1280-9.png. "Tarkempi lasku" now one chain with ≈, "tuhansia megajoulea" and the 159 l barrel line read correctly, Järkevyys block set apart, stacked units legible, no clipping.
+- Delta: own 390 px capture of the fi-easy build, card fy2-5-L1-08 with answer and solution open.
+- "40,0 kWh" consistent in chain, answer and check; no overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

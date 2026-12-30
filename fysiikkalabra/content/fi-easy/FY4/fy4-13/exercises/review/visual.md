@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ae9268d2c79b7c5f
+CONTENT-HASH: 6af9c3fb6e2eb362
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md — 'Kirjoita Newtonin toinen laki ...' (imperative) opens about 14 Kaava lines while the rest of each solution is descriptive; and 'Kun lasket yhtälöt yhteen' switches to the second person — keep one voice, e.g. 'Newtonin toinen laki kummallekin kappaleelle: ...'.
+- [Minor] 7-18 Voimakuvio — the text lists the pulley's forces, but the diagram draws only the car and counterweight — draw the pulley or drop that sentence.
+- [Minor] 7-18 Sijoitus, 390 px — T stands alone on its row and "· 9,81 m/s²" on its own row — keep "T =" with the fraction.
 
 ## Checked
-- Opened fy4-13-open-exercises-L2-1280-6 (Atwood-type solution with voimakuvio figure: Kaava, Sijoitus chain, Vastaus, Järkevyys all intact, vectors \overline{T}, \overline{G} and figure unchanged).
-- Read all 19 changed lines.
-- Delta only (Kaava lines of solutions.md rewritten as basic equation, derived formula, symbolic simplification; numbers, answers and ids untouched). Hash rechecked at the end, unchanged.
+- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
+- 390 px: 7-6, 7-7, 7-17, 7-18, 7-23. 1280 px: 7-18.
+- The new sentence about motor and brake is clear; "lähes suoralla" matches both graphs.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ca2195fd373612f9
-SCOPE: delta added-exercise from bb80515a60a9b5f8 base 16be6589b711
+CONTENT-HASH: deb39f92d1b0a4d3
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta: fy2-1-L1-11, 1280 px with every solution open (fy2-1-open-exercises-1280-10.png); question card, choices, reasons, feedback, solution blocks and the rest of the set's layout survived.
-- KaTeX clean, units upright with thin space, chain and answer box read well, Reasonableness present; English fluent.
+- Delta: own 390 px render of task 1-11 from the built preview, $10^7\,\text{J}$ chosen and submitted, answer and solution opened: new feedback wraps inside the card, KaTeX renders, no overflow.
+- contact-6 (level 1 at 1280 px, every solution open): task 1-11 and surroundings, layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8753593a9dc177e8
+CONTENT-HASH: 2ade614c679f024a
 
 ## Blocking
 
 ## Polish
+- exercises.json:332 (L3-04), carried over — the task says the speeds "on mitattu" while the solution calls the table "esimerkkiaineisto" — say it in the task too.
+- solutions.md:513 (L3-06 b), carried over — two precisions, 4,2 · 10² Mpc and about 416 Mpc — keep the first.
 
 ## Checked
-- Delta: solutions.md fy8-16-L2-05, "Kuvaajan lukeminen": the eye-fit range changed from 65–72 to 65–71 km/s/Mpc; nothing else changed.
-- Recomputed from the task table: least-squares slope through the origin Σdv/Σd² = 11 439 330 / 167 127 = 68,45 (answers.py agrees); tolerance 5 % gives 65,0–71,9, so the new range 65–71 lies inside the accepted band (the old upper end 72 lay just outside it).
-- Ratios v/d of the nine points: 80,7 (28 Mpc), 66,4–69,8 for the other eight; a reasonable eye fit through the origin falls in 65–71; the example point (200 Mpc, 13 700 km/s) gives 68,5 as stated.
-- The rest of the solution (b-part 18 % deviation of the nearest galaxy, Järkevyys) is unchanged and still consistent with these numbers.
-- `reviews.py hash fy8-16 --exercises` the same at start and end.
+- Delta review: one rounding reason in L2-09; unchanged tasks stand on the earlier PASS.
+- Right: the wavelengths have four significant figures, but their difference 449,3 − 434,0 = 15,3 nm has three, and it limits the result.
+- The other data allow it: H₀ = 72,0 (three figures) and c (four).
+- Recomputed: z = 0,035253; v = 10 569 km/s; d = 146,8 Mpc, so 147 Mpc.
+- The reason is the same as in the lesson's worked example (difference 23,0 nm).
+- Hash the same at start and end.

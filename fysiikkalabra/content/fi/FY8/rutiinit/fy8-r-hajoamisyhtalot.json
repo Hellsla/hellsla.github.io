@@ -1,0 +1,473 @@
+{
+ "v": 1,
+ "nimi": "Hajoamisyhtälöt",
+ "variantit": {
+  "alfa-ra226": {
+   "tilanne": "Ydin radium-226 (${}^{226}_{88}\\text{Ra}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "radon-222 ($A=222$, $Z=86$)",
+    "t2": "radon-226 ($A=226$, $Z=86$)",
+    "t3": "radium-222 ($A=222$, $Z=88$)",
+    "t4": "polonium-224 ($A=224$, $Z=84$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{226}_{88}\\text{Ra}$ ($A=226$, $Z=88$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=226-4=222\\\\Z'&=88-2=86\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $86$ vastaa alkuainetta radon, joten syntyy radon-222. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $222+4=226$ ja varausluvut $86+2=88$ täsmäävät molemmin puolin."
+   ]
+  },
+  "alfa-u238": {
+   "tilanne": "Ydin uraani-238 (${}^{238}_{92}\\text{U}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "torium-234 ($A=234$, $Z=90$)",
+    "t2": "torium-238 ($A=238$, $Z=90$)",
+    "t3": "uraani-234 ($A=234$, $Z=92$)",
+    "t4": "radium-236 ($A=236$, $Z=88$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{238}_{92}\\text{U}$ ($A=238$, $Z=92$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=238-4=234\\\\Z'&=92-2=90\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $90$ vastaa alkuainetta torium, joten syntyy torium-234. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $234+4=238$ ja varausluvut $90+2=92$ täsmäävät molemmin puolin."
+   ]
+  },
+  "alfa-rn222": {
+   "tilanne": "Ydin radon-222 (${}^{222}_{86}\\text{Rn}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "polonium-218 ($A=218$, $Z=84$)",
+    "t2": "polonium-222 ($A=222$, $Z=84$)",
+    "t3": "radon-218 ($A=218$, $Z=86$)",
+    "t4": "lyijy-220 ($A=220$, $Z=82$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{222}_{86}\\text{Rn}$ ($A=222$, $Z=86$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=222-4=218\\\\Z'&=86-2=84\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $84$ vastaa alkuainetta polonium, joten syntyy polonium-218. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $218+4=222$ ja varausluvut $84+2=86$ täsmäävät molemmin puolin."
+   ]
+  },
+  "alfa-am241": {
+   "tilanne": "Ydin amerikium-241 (${}^{241}_{95}\\text{Am}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "neptunium-237 ($A=237$, $Z=93$)",
+    "t2": "neptunium-241 ($A=241$, $Z=93$)",
+    "t3": "amerikium-237 ($A=237$, $Z=95$)",
+    "t4": "protaktinium-239 ($A=239$, $Z=91$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{241}_{95}\\text{Am}$ ($A=241$, $Z=95$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=241-4=237\\\\Z'&=95-2=93\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $93$ vastaa alkuainetta neptunium, joten syntyy neptunium-237. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $237+4=241$ ja varausluvut $93+2=95$ täsmäävät molemmin puolin."
+   ]
+  },
+  "alfa-po210": {
+   "tilanne": "Ydin polonium-210 (${}^{210}_{84}\\text{Po}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "lyijy-206 ($A=206$, $Z=82$)",
+    "t2": "lyijy-210 ($A=210$, $Z=82$)",
+    "t3": "polonium-206 ($A=206$, $Z=84$)",
+    "t4": "elohopea-208 ($A=208$, $Z=80$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{210}_{84}\\text{Po}$ ($A=210$, $Z=84$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=210-4=206\\\\Z'&=84-2=82\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $82$ vastaa alkuainetta lyijy, joten syntyy lyijy-206. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $206+4=210$ ja varausluvut $82+2=84$ täsmäävät molemmin puolin."
+   ]
+  },
+  "alfa-th232": {
+   "tilanne": "Ydin torium-232 (${}^{232}_{90}\\text{Th}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "radium-228 ($A=228$, $Z=88$)",
+    "t2": "radium-232 ($A=232$, $Z=88$)",
+    "t3": "torium-228 ($A=228$, $Z=90$)",
+    "t4": "radon-230 ($A=230$, $Z=86$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{232}_{90}\\text{Th}$ ($A=232$, $Z=90$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=232-4=228\\\\Z'&=90-2=88\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $88$ vastaa alkuainetta radium, joten syntyy radium-228. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $228+4=232$ ja varausluvut $88+2=90$ täsmäävät molemmin puolin."
+   ]
+  },
+  "alfa-pu239": {
+   "tilanne": "Ydin plutonium-239 (${}^{239}_{94}\\text{Pu}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "uraani-235 ($A=235$, $Z=92$)",
+    "t2": "uraani-239 ($A=239$, $Z=92$)",
+    "t3": "plutonium-235 ($A=235$, $Z=94$)",
+    "t4": "torium-237 ($A=237$, $Z=90$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{239}_{94}\\text{Pu}$ ($A=239$, $Z=94$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=239-4=235\\\\Z'&=94-2=92\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $92$ vastaa alkuainetta uraani, joten syntyy uraani-235. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $235+4=239$ ja varausluvut $92+2=94$ täsmäävät molemmin puolin."
+   ]
+  },
+  "alfa-po218": {
+   "tilanne": "Ydin polonium-218 (${}^{218}_{84}\\text{Po}$) hajoaa alfahajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "lyijy-214 ($A=214$, $Z=82$)",
+    "t2": "lyijy-218 ($A=218$, $Z=82$)",
+    "t3": "polonium-214 ($A=214$, $Z=84$)",
+    "t4": "elohopea-216 ($A=216$, $Z=80$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{218}_{84}\\text{Po}$ ($A=218$, $Z=84$). Kysytty: tytärydin.",
+    "**Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=218-4=214\\\\Z'&=84-2=82\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $82$ vastaa alkuainetta lyijy, joten syntyy lyijy-214. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $214+4=218$ ja varausluvut $82+2=84$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-c14": {
+   "tilanne": "Ydin hiili-14 (${}^{14}_{6}\\text{C}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "typpi-14 ($A=14$, $Z=7$)",
+    "t2": "boori-14 ($A=14$, $Z=5$)",
+    "t3": "hiili-13 ($A=13$, $Z=6$)",
+    "t4": "typpi-13 ($A=13$, $Z=7$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{14}_{6}\\text{C}$ ($A=14$, $Z=6$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=14\\\\Z'&=6+1=7\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $7$ vastaa alkuainetta typpi, joten syntyy typpi-14. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $14+0=14$ ja varausluvut $7-1=6$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-cs137": {
+   "tilanne": "Ydin cesium-137 (${}^{137}_{55}\\text{Cs}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "barium-137 ($A=137$, $Z=56$)",
+    "t2": "ksenon-137 ($A=137$, $Z=54$)",
+    "t3": "cesium-136 ($A=136$, $Z=55$)",
+    "t4": "barium-136 ($A=136$, $Z=56$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{137}_{55}\\text{Cs}$ ($A=137$, $Z=55$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=137\\\\Z'&=55+1=56\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $56$ vastaa alkuainetta barium, joten syntyy barium-137. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $137+0=137$ ja varausluvut $56-1=55$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-co60": {
+   "tilanne": "Ydin koboltti-60 (${}^{60}_{27}\\text{Co}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "nikkeli-60 ($A=60$, $Z=28$)",
+    "t2": "rauta-60 ($A=60$, $Z=26$)",
+    "t3": "koboltti-59 ($A=59$, $Z=27$)",
+    "t4": "nikkeli-59 ($A=59$, $Z=28$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{60}_{27}\\text{Co}$ ($A=60$, $Z=27$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=60\\\\Z'&=27+1=28\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $28$ vastaa alkuainetta nikkeli, joten syntyy nikkeli-60. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $60+0=60$ ja varausluvut $28-1=27$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-sr90": {
+   "tilanne": "Ydin strontium-90 (${}^{90}_{38}\\text{Sr}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "yttrium-90 ($A=90$, $Z=39$)",
+    "t2": "rubidium-90 ($A=90$, $Z=37$)",
+    "t3": "strontium-89 ($A=89$, $Z=38$)",
+    "t4": "yttrium-89 ($A=89$, $Z=39$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{90}_{38}\\text{Sr}$ ($A=90$, $Z=38$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=90\\\\Z'&=38+1=39\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $39$ vastaa alkuainetta yttrium, joten syntyy yttrium-90. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $90+0=90$ ja varausluvut $39-1=38$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-i131": {
+   "tilanne": "Ydin jodi-131 (${}^{131}_{53}\\text{I}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "ksenon-131 ($A=131$, $Z=54$)",
+    "t2": "telluuri-131 ($A=131$, $Z=52$)",
+    "t3": "jodi-130 ($A=130$, $Z=53$)",
+    "t4": "ksenon-130 ($A=130$, $Z=54$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{131}_{53}\\text{I}$ ($A=131$, $Z=53$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=131\\\\Z'&=53+1=54\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $54$ vastaa alkuainetta ksenon, joten syntyy ksenon-131. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $131+0=131$ ja varausluvut $54-1=53$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-p32": {
+   "tilanne": "Ydin fosfori-32 (${}^{32}_{15}\\text{P}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "rikki-32 ($A=32$, $Z=16$)",
+    "t2": "pii-32 ($A=32$, $Z=14$)",
+    "t3": "fosfori-31 ($A=31$, $Z=15$)",
+    "t4": "rikki-31 ($A=31$, $Z=16$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{32}_{15}\\text{P}$ ($A=32$, $Z=15$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=32\\\\Z'&=15+1=16\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $16$ vastaa alkuainetta rikki, joten syntyy rikki-32. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $32+0=32$ ja varausluvut $16-1=15$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-pb214": {
+   "tilanne": "Ydin lyijy-214 (${}^{214}_{82}\\text{Pb}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "vismutti-214 ($A=214$, $Z=83$)",
+    "t2": "tallium-214 ($A=214$, $Z=81$)",
+    "t3": "lyijy-213 ($A=213$, $Z=82$)",
+    "t4": "vismutti-213 ($A=213$, $Z=83$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{214}_{82}\\text{Pb}$ ($A=214$, $Z=82$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=214\\\\Z'&=82+1=83\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $83$ vastaa alkuainetta vismutti, joten syntyy vismutti-214. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $214+0=214$ ja varausluvut $83-1=82$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bm-na24": {
+   "tilanne": "Ydin natrium-24 (${}^{24}_{11}\\text{Na}$) hajoaa beeta miinus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "magnesium-24 ($A=24$, $Z=12$)",
+    "t2": "neon-24 ($A=24$, $Z=10$)",
+    "t3": "natrium-23 ($A=23$, $Z=11$)",
+    "t4": "magnesium-23 ($A=23$, $Z=12$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{24}_{11}\\text{Na}$ ($A=24$, $Z=11$). Kysytty: tytärydin.",
+    "**Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=24\\\\Z'&=11+1=12\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $12$ vastaa alkuainetta magnesium, joten syntyy magnesium-24. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $24+0=24$ ja varausluvut $12-1=11$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-f18": {
+   "tilanne": "Ydin fluori-18 (${}^{18}_{9}\\text{F}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "happi-18 ($A=18$, $Z=8$)",
+    "t2": "neon-18 ($A=18$, $Z=10$)",
+    "t3": "happi-17 ($A=17$, $Z=8$)",
+    "t4": "happi-19 ($A=19$, $Z=8$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{18}_{9}\\text{F}$ ($A=18$, $Z=9$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=18\\\\Z'&=9-1=8\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $8$ vastaa alkuainetta happi, joten syntyy happi-18. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $18+0=18$ ja varausluvut $8+1=9$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-c11": {
+   "tilanne": "Ydin hiili-11 (${}^{11}_{6}\\text{C}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "boori-11 ($A=11$, $Z=5$)",
+    "t2": "typpi-11 ($A=11$, $Z=7$)",
+    "t3": "boori-10 ($A=10$, $Z=5$)",
+    "t4": "boori-12 ($A=12$, $Z=5$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{11}_{6}\\text{C}$ ($A=11$, $Z=6$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=11\\\\Z'&=6-1=5\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $5$ vastaa alkuainetta boori, joten syntyy boori-11. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $11+0=11$ ja varausluvut $5+1=6$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-n13": {
+   "tilanne": "Ydin typpi-13 (${}^{13}_{7}\\text{N}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "hiili-13 ($A=13$, $Z=6$)",
+    "t2": "happi-13 ($A=13$, $Z=8$)",
+    "t3": "hiili-12 ($A=12$, $Z=6$)",
+    "t4": "hiili-14 ($A=14$, $Z=6$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{13}_{7}\\text{N}$ ($A=13$, $Z=7$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=13\\\\Z'&=7-1=6\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $6$ vastaa alkuainetta hiili, joten syntyy hiili-13. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $13+0=13$ ja varausluvut $6+1=7$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-o15": {
+   "tilanne": "Ydin happi-15 (${}^{15}_{8}\\text{O}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "typpi-15 ($A=15$, $Z=7$)",
+    "t2": "fluori-15 ($A=15$, $Z=9$)",
+    "t3": "typpi-14 ($A=14$, $Z=7$)",
+    "t4": "typpi-16 ($A=16$, $Z=7$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{15}_{8}\\text{O}$ ($A=15$, $Z=8$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=15\\\\Z'&=8-1=7\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $7$ vastaa alkuainetta typpi, joten syntyy typpi-15. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $15+0=15$ ja varausluvut $7+1=8$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-na22": {
+   "tilanne": "Ydin natrium-22 (${}^{22}_{11}\\text{Na}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "neon-22 ($A=22$, $Z=10$)",
+    "t2": "magnesium-22 ($A=22$, $Z=12$)",
+    "t3": "neon-21 ($A=21$, $Z=10$)",
+    "t4": "neon-23 ($A=23$, $Z=10$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{22}_{11}\\text{Na}$ ($A=22$, $Z=11$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=22\\\\Z'&=11-1=10\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $10$ vastaa alkuainetta neon, joten syntyy neon-22. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $22+0=22$ ja varausluvut $10+1=11$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-ga68": {
+   "tilanne": "Ydin gallium-68 (${}^{68}_{31}\\text{Ga}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "sinkki-68 ($A=68$, $Z=30$)",
+    "t2": "germanium-68 ($A=68$, $Z=32$)",
+    "t3": "sinkki-67 ($A=67$, $Z=30$)",
+    "t4": "sinkki-69 ($A=69$, $Z=30$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{68}_{31}\\text{Ga}$ ($A=68$, $Z=31$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=68\\\\Z'&=31-1=30\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $30$ vastaa alkuainetta sinkki, joten syntyy sinkki-68. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $68+0=68$ ja varausluvut $30+1=31$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-al26": {
+   "tilanne": "Ydin alumiini-26 (${}^{26}_{13}\\text{Al}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "magnesium-26 ($A=26$, $Z=12$)",
+    "t2": "pii-26 ($A=26$, $Z=14$)",
+    "t3": "magnesium-25 ($A=25$, $Z=12$)",
+    "t4": "magnesium-27 ($A=27$, $Z=12$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{26}_{13}\\text{Al}$ ($A=26$, $Z=13$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=26\\\\Z'&=13-1=12\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $12$ vastaa alkuainetta magnesium, joten syntyy magnesium-26. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $26+0=26$ ja varausluvut $12+1=13$ täsmäävät molemmin puolin."
+   ]
+  },
+  "bp-k38": {
+   "tilanne": "Ydin kalium-38 (${}^{38}_{19}\\text{K}$) hajoaa beeta plus -hajoamisella.",
+   "kysymys": "Mikä tytärydin syntyy?",
+   "vaihtoehdot": {
+    "t1": "argon-38 ($A=38$, $Z=18$)",
+    "t2": "kalsium-38 ($A=38$, $Z=20$)",
+    "t3": "argon-37 ($A=37$, $Z=18$)",
+    "t4": "argon-39 ($A=39$, $Z=18$)"
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: emoydin ${}^{38}_{19}\\text{K}$ ($A=38$, $Z=19$). Kysytty: tytärydin.",
+    "**Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.",
+    "**Kaava.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.",
+    "**Sijoitus.** $\\begin{aligned}A'&=38\\\\Z'&=19-1=18\\end{aligned}$",
+    "**Vastaus.** Järjestysluku $18$ vastaa alkuainetta argon, joten syntyy argon-38. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.",
+    "**Järkevyys.** Tarkistus: massaluvut $38+0=38$ ja varausluvut $18+1=19$ täsmäävät molemmin puolin."
+   ]
+  }
+ },
+ "virheet": {
+  "alfa-a-ei-muutu": "Massaluku ei ole muuttunut. Alfahiukkanen vie mukanaan neljä nukleonia.",
+  "alfa-z-ei-muutu": "Järjestysluku ei ole muuttunut. Alfahiukkanen vie mukanaan kaksi protonia, joten alkuaine vaihtuu.",
+  "alfa-vaihdettu": "Muutokset ovat vaihtuneet keskenään. Alfahiukkasen massaluku on neljä ja järjestysluku kaksi.",
+  "bm-suunta": "Järjestysluvun muutoksen suunta on väärä. Kun neutroni muuttuu protoniksi, protoneja on yksi enemmän.",
+  "bm-neutroni-lahtee": "Neutroni ei lähde ytimestä, vaan muuttuu protoniksi. Nukleonien määrä pysyy samana, mutta järjestysluku muuttuu.",
+  "bm-a-pienenee": "Massaluku on pienentynyt. Elektroni ei ole nukleoni, joten sen lähtö ei muuta massalukua.",
+  "bp-suunta": "Järjestysluvun muutoksen suunta on väärä. Kun protoni muuttuu neutroniksi, protoneja on yksi vähemmän.",
+  "bp-protoni-lahtee": "Protoni ei lähde ytimestä, vaan muuttuu neutroniksi. Nukleonien määrä pysyy samana.",
+  "bp-a-kasvaa": "Massaluku on kasvanut. Positroni ei ole nukleoni, joten massaluku säilyy."
+ }
+}

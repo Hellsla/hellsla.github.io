@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cf1e75f3da25f7c9
-SCOPE: delta added-exercise from 6e8c288a49a9ffda base 16be6589b711
+CONTENT-HASH: 44857a99301f6990
 
 ## Blocking
 
 ## Polish
-- exercises.json:363 (L2-10, reason "Pallon pinta-ala on $r^2$") — "Kerroin $4\pi \approx 12{,}6$ muuttaa tuloksen yli kymmenesosaan" says the wrong thing. Dividing by 12,6 makes the result less than a tenth (0,080 times). Write "alle kymmenesosaan" or "yli kymmenkertaisesti".
 
 ## Checked
-- Hash cf1e75f3da25f7c9 at the start and the end. I judged only L2-10.
-- Physics: $I = P/A$ with $A = 4\pi r^2$, solved symbolically before the numbers. The task states the conditions the lesson attaches to this formula: a point source, even spreading, no reflection and no absorption.
-- Recomputed in one script:
-  - $I = 7{,}96\cdot10^{-7}\,\text{W/m}^2$ (decade $10^{-6}$)
-  - 12 m: 5,5·10⁻⁷ and 8 m: 1,24·10⁻⁶, the same decade
-  - $L = 59{,}0\,\text{dB}$, a reasonable conversation level
-- Distractors recomputed:
-  - $r$ in cm: 8,0·10⁻¹¹ ($10^{-10}$)
-  - $P/r^2 = 10^{-5}$
-  - $P/1\,\text{m}^2 = 10^{-3}$
-  - Each feedback names its error correctly. The "$10^{4}$ times too large area" for centimetres is right.
-- Reasons: exactly one is correct ($P/(4\pi r^2)$, $r$ in metres). The feedback on "teho = intensiteetti" and on the unit choice is right.
-- answers.py asserts match the reference and the extremes.
+- Delta: only the packet's diff was judged, each change in the context of its whole task and solution; the rest of the set was not reviewed again.
+- L1-05: 10 dB · lg 100 = 20 dB; an exact ratio gives an exact result.
+- L2-04: 10^0,6 = 3,98 → 4 saws; the reason for the whole number holds.
+- L3-03: 10^(−0,5) = 0,316, so I ≈ 3,2 · 10⁻¹³ W/m². The reworded criterion (only the most sensitive listeners, at the most sensitive frequencies, may hear the fan) agrees with the model answer and the key.
+- L3-04: mean power 0,3945 W gives r = 315 m → 3,2 · 10² m; "ilmassa tapahtuva vaimeneminen" is physically right, and the direction of each effect is unchanged.
+- L2-10: 1,0 mW / (4π · (10 m)²) = 7,96 · 10⁻⁷ W/m²; 7,96 is above √10 ≈ 3,2, so 10⁻⁶ W/m². The stated limit is right.
+- Figure kuvaaja-tehtava: 80,0, 74,0 and 68,0 dB at 2, 4 and 8 m follow 1/r²; the description gives the same values, and no power or intensity is shown.
+- Hash the same at the start and the end.

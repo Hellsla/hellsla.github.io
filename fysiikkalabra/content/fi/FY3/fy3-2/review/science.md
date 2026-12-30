@@ -1,12 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: ddcdf20a0e7b4612
+CONTENT-HASH: 5c96d14e60fcd625
 
 ## Blocking
 
 ## Polish
-- inquiry.json check (explain, hissi), model — the condition now stands in the model answer, but the prompt still says "riippumatta nostonopeudesta" with no condition; the start and stop phases are a fair level simplification (C). Optionally "kun hissi nousee tasaisella nopeudella" in the prompt too, so the prompt and the model answer match.
+- lessons/FY3/fy3-2/sim-spec.md:1 — 'työ muuttuu lämmöksi' breaks the energy-into-heat rule; the page itself is right — write 'työ kasvattaa laatikon ja lattian sisäenergiaa'.
+- lessons/FY3/fy3-2/ — no lesson-answers.py; the numbers of the inquiry and the worked example are right but recomputed by no script — add one.
 
 ## Checked
-- Delta only: the hissi explain model answer now says "Kun hissi nousee tasaisella nopeudella, sen nostovoima on kuorman painon suuruinen". This adds the condition (type B) that F = G needs, and it agrees with the theory's nostotyö (laatikko nostetaan tasaisella nopeudella), figure 5 and the pysähdy task at line 364.
-- W = Fs = Gh, P = W/t and "kaksi kertaa nopeampi → kaksinkertainen teho" all hold when the hissi rises at constant speed (same W in half the time); units J and 1 W = 1 J/s are right.
-- No numbers, symbols or other activities changed; my earlier PASS holds for the rest (hash 89ccb788eb9de7bf → ddcdf20a0e7b4612, start and end hashes equal).
+- Recomputed with own formulas: 98 N; 600 and 1200 J; 120 and 30 W; 2.0 kJ distractor; pause task 30 W; worked example 4.0 J (error 8.0); 240 W (mistakes 9.6, 0.24); ratio 3; 98, 590, 490 J; 180 J (mistakes 240, 120), mean 22.5 N; exit ticket 20 J.
+- Conditions stated where used: W = Fs constant force along the motion, area for a varying force, P = Fv uniform motion with the force along it, W = Gh at steady speed.
+- Joule table: 19.6 J per drop, losses about 1 % in one direction, marked as invented; Joule's 1850 value 772.7 ft·lbf/Btu = 4.16 J/(g·°C).
+- Heat is a transfer throughout; work raises internal energy; scope kept (no E_k, no cos α).
+- Simulation run in the browser on this language's preview page: W and P right at five settings; F = 0 leaves the box still; no page errors. The code empties a started pull when a slider changes.
+- exp-1 varies only s, exp-2 only t; W and P exist in simState; the model box says W and P come from the formulas.
+- One correct option in each choice item; distractor feedback right.
+- Six figures viewed in this language: F = G arrows equal, spring graph to scale (0.20 m, 40 N).
+- Hash the same at the start and the end.

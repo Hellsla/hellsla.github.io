@@ -1,0 +1,413 @@
+{
+ "v": 1,
+ "id": "fy9-r-lammitysaika",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-lampo"
+ ],
+ "taito": "lammitysaika",
+ "siemen": 20261808,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "la-t",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-lammitysaika.webp",
+   "muuttujat": {
+    "c": {
+     "yksikko": "kJ/kg/K",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "dT": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vedenkeitin",
+     "alue": {
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "0.500",
+       "1.70"
+      ],
+      "dT": [
+       "50.0",
+       "90.0"
+      ],
+      "P": [
+       "1.20",
+       "2.40"
+      ]
+     }
+    },
+    {
+     "id": "liesi",
+     "alue": {
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "1.00",
+       "2.50"
+      ],
+      "dT": [
+       "20.0",
+       "80.0"
+      ],
+      "P": [
+       "1.00",
+       "2.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c * m * dT / P",
+    "yksikko": "s",
+    "sn": [
+     "c",
+     "m",
+     "dT",
+     "P"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "la-t-ei-muunnosta",
+     "kaava": "c * m * dT * 1000 / P"
+    },
+    {
+     "id": "la-t-kertolasku",
+     "kaava": "c * m * dT * P"
+    }
+   ]
+  },
+  {
+   "id": "la-p",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-lammitysaika.webp",
+   "muuttujat": {
+    "c": {
+     "yksikko": "kJ/kg/K",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "dT": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "tm": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vedenkeitin",
+     "alue": {
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "0.500",
+       "1.70"
+      ],
+      "dT": [
+       "50.0",
+       "90.0"
+      ],
+      "tm": [
+       "2.00",
+       "6.00"
+      ]
+     }
+    },
+    {
+     "id": "liesi",
+     "alue": {
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "1.00",
+       "3.00"
+      ],
+      "dT": [
+       "20.0",
+       "80.0"
+      ],
+      "tm": [
+       "4.00",
+       "10.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c * m * dT / tm",
+    "yksikko": "W",
+    "sn": [
+     "c",
+     "m",
+     "dT",
+     "tm"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000",
+    "vastaus >= 100"
+   ],
+   "virheet": [
+    {
+     "id": "la-p-ei-sekunteja",
+     "kaava": "c * m * dT * 1000 / tm"
+    },
+    {
+     "id": "la-p-ei-muunnosta",
+     "kaava": "c * m * dT / tm"
+    }
+   ]
+  },
+  {
+   "id": "la-dt",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-lammitysaika.webp",
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "ts": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "kJ/kg/K",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vedenkeitin",
+     "alue": {
+      "P": [
+       "1.20",
+       "2.40"
+      ],
+      "ts": [
+       "60.0",
+       "200"
+      ],
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "0.500",
+       "1.70"
+      ]
+     }
+    },
+    {
+     "id": "liesi",
+     "alue": {
+      "P": [
+       "0.800",
+       "2.00"
+      ],
+      "ts": [
+       "100",
+       "600"
+      ],
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * ts / (c * m)",
+    "yksikko": "K",
+    "sn": [
+     "P",
+     "ts",
+     "c",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 5.00",
+    "vastaus <= 80.0"
+   ],
+   "virheet": [
+    {
+     "id": "la-dt-kerroin",
+     "kaava": "P * ts * 1000 / (c * m)"
+    },
+    {
+     "id": "la-dt-ei-massaa",
+     "kaava": "P * ts / c"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "la-t",
+   "syote": {
+    "c": "4.19",
+    "m": "1.00",
+    "dT": "80.0",
+    "P": "2.00"
+   },
+   "vastaus": "168"
+  },
+  {
+   "variantti": "la-t",
+   "syote": {
+    "c": "4.19",
+    "m": "0.500",
+    "dT": "20.0",
+    "P": "2.40"
+   },
+   "vastaus": "17.5"
+  },
+  {
+   "variantti": "la-t",
+   "syote": {
+    "c": "4.19",
+    "m": "2.00",
+    "dT": "80.0",
+    "P": "1.20"
+   },
+   "vastaus": "559"
+  },
+  {
+   "variantti": "la-t",
+   "syote": {
+    "c": "4.19",
+    "m": "1.50",
+    "dT": "60.0",
+    "P": "1.60"
+   },
+   "vastaus": "236"
+  },
+  {
+   "variantti": "la-p",
+   "syote": {
+    "c": "4.19",
+    "m": "1.00",
+    "dT": "60.0",
+    "tm": "5.00"
+   },
+   "vastaus": "838"
+  },
+  {
+   "variantti": "la-p",
+   "syote": {
+    "c": "4.19",
+    "m": "0.500",
+    "dT": "20.0",
+    "tm": "4.00"
+   },
+   "vastaus": "175"
+  },
+  {
+   "variantti": "la-p",
+   "syote": {
+    "c": "4.19",
+    "m": "2.00",
+    "dT": "70.0",
+    "tm": "10.0"
+   },
+   "vastaus": "978"
+  },
+  {
+   "variantti": "la-p",
+   "syote": {
+    "c": "4.19",
+    "m": "1.50",
+    "dT": "30.0",
+    "tm": "3.50"
+   },
+   "vastaus": "898"
+  },
+  {
+   "variantti": "la-dt",
+   "syote": {
+    "P": "2.00",
+    "ts": "100",
+    "c": "4.19",
+    "m": "2.00"
+   },
+   "vastaus": "23.9"
+  },
+  {
+   "variantti": "la-dt",
+   "syote": {
+    "P": "1.00",
+    "ts": "60.0",
+    "c": "4.19",
+    "m": "2.00"
+   },
+   "vastaus": "7.16"
+  },
+  {
+   "variantti": "la-dt",
+   "syote": {
+    "P": "1.50",
+    "ts": "200",
+    "c": "4.19",
+    "m": "1.50"
+   },
+   "vastaus": "47.7"
+  },
+  {
+   "variantti": "la-dt",
+   "syote": {
+    "P": "0.800",
+    "ts": "300",
+    "c": "4.19",
+    "m": "0.900"
+   },
+   "vastaus": "63.6"
+  }
+ ]
+}

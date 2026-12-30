@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Nopeusvalitsin",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "laite": "Nopeusvalitsimessa sähkökentän voimakkuus on ${{e}}\\,\\text{kV/m}$ ja magneettivuon tiheys ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "Millä nopeudella hiukkaset kulkevat suoraan läpi? Vastaa yksikössä $\\text{km/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kV/m}$, $B={{B}}\\,\\text{T}$. Kysytty: nopeus $v$.",
+    "**Periaate.** Suoraan kulkevalla hiukkasella sähköinen ja magneettinen voima ovat yhtä suuret ja vastakkaiset.",
+    "**Kaava.** $qE=qvB\\;\\Rightarrow\\; v=\\dfrac{E}{B}$",
+    "**Muunnokset.** $1\\,\\text{kV/m}=1000\\,\\text{V/m}$, ja tulos muunnetaan kilometreiksi sekunnissa.",
+    "**Laskeminen.** $v=\\dfrac{ {{e}}\\cdot1000\\,\\text{V/m}}{ {{B}}\\,\\text{T}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{km/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Varaus supistuu pois, eikä massa ole yhtälössä. Valitsin valitsee hiukkaset vain nopeuden mukaan."
+   ],
+   "kuva_alt": "Massaspektrometri. Vasemmalla on nopeusvalitsin: sähkökenttä ylöspäin ja magneettikenttä kuvasta ulos. Oikealla hiukkaset kaartuvat puoliympyröiksi."
+  },
+  "sahkokentta": {
+   "tilanne": {
+    "laite": "Nopeusvalitsimen magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "Kuinka suuri sähkökentän voimakkuus tarvitaan, jotta nopeudella ${{v}}\\,\\text{km/s}$ liikkuvat hiukkaset kulkevat suoraan? Vastaa yksikössä $\\text{kV/m}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{km/s}$, $B={{B}}\\,\\text{T}$. Kysytty: sähkökentän voimakkuus $E$.",
+    "**Periaate.** Suoraan kulkevalla hiukkasella sähköinen ja magneettinen voima ovat yhtä suuret ja vastakkaiset.",
+    "**Kaava.** $qE=qvB\\;\\Rightarrow\\; E=vB$",
+    "**Muunnokset.** $1\\,\\text{km/s}=1000\\,\\text{m/s}$, ja tulos muunnetaan yksikköön $\\text{kV/m}$.",
+    "**Laskeminen.** $E={{v}}\\cdot1000\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Nopeammat hiukkaset tarvitsevat vahvemman sähkökentän."
+   ],
+   "kuva_alt": "Massaspektrometri. Vasemmalla on nopeusvalitsin: sähkökenttä ylöspäin ja magneettikenttä kuvasta ulos. Oikealla hiukkaset kaartuvat puoliympyröiksi."
+  }
+ },
+ "virheet": {
+  "nopeus-tulo": "Nopeus on kenttien osamäärä, ei tulo.",
+  "sahkokentta-osamaara": "Voimien tasapainosta sähkökenttä on nopeuden ja magneettivuon tiheyden tulo."
+ }
+}

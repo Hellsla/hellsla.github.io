@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b48d8b6e59446d85
+CONTENT-HASH: 5de45f8fb2fd388c
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-2 feedback — "noin kolmasosa janoista" at large N: the model gives 32 % at N = 200 and 28,4 % at N = 1000; "noin 30 %" would match both. Not wrong at this level.
-- inquiry.json ennuste-1, lesson.md:335 / tarkistus-2, lesson.md:124 (Kα only), sim-spec.md and lesson-answers.py comments — the earlier polish items still stand; none is a physics error.
+- lessons/FY8/fy8-14/lesson-answers.py:80 — Am-241 432,2 a, the lesson says 433 a; the 2 % result is the same — use 433 (carried over).
 
 ## Checked
-- The diff (ennuste-2 correct option's feedback): the illustration of "noin kolmasosa" now uses N = 200 → 32 %, which is a large-N value and matches lesson-answers.py (koe1-N200-osuus = 32,0) and the simState values I verified in the previous round. The earlier wording, which cited 30 % and 20 % at N = 10 and 20 to illustrate a large-N claim, is gone.
-- The other numbers in the same feedback (4,1 / 1,0 / 1,0 / 0 cm at N = 10/20/50/200) are unchanged and agree with lesson-answers.py output.
-- The option stays the one correct choice; the feedback's physics (only part of the lines pass through the tumour, the others cross at random) is unchanged and right.
-- Content hash the same at start and end of the review.
+- Delta review: the added reference level sentence (lesson.md:117); the rest stands on the earlier PASS.
+- Definition: the level describes the dose that is usually enough in a typical examination; a fair simplification of the national diagnostic reference level (C), no wrong picture.
+- Use: repeated exceeding leads to a check of the imaging method; right, it is a tool for a practice, not a limit for one patient.
+- Placed under Optimisation, before Dose limits, so it is not mixed up with a limit; the next sentences still say that dose limits do not apply to the patient's dose.
+- Consistent with the summary (lesson.md:307); the earlier Polish item on unexplained reference levels is resolved.
+- No number, unit or formula changed, so there was nothing to recompute.
+- Hash the same at the start and the end.

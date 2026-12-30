@@ -118,7 +118,7 @@
     "cm2-m2-vaarin-pain-ei-nelioity": "Muunnos meni väärään suuntaan, ja kerroin on neliöimättä. Yksikkö $\\text{m}^{2}$ on suurempi, joten luvun pitää pienentyä, ja pinta-alassa kerroin neliöidään: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}$.",
     "gcm3-kgm3-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tiheys yksiköstä $\\text{g/cm}^{3}$ yksikköön $\\text{kg/m}^{3}$.",
     "gcm3-kgm3-vain-tilavuus": "Tilavuus on muutettu, mutta massaa ei: gramma on tuhannesosa kilogrammasta. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
-    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin on kuutioitu: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin pitää kuutioida: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
     "min-s-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna aika minuuteista sekunneiksi.",
     "min-s-kerrottu-100": "Minuutissa ei ole $100$ vaan $60$ sekuntia: $1\\,\\text{min}=60\\,\\text{s}$.",
     "cm3-l-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tilavuus yksiköstä $\\text{cm}^{3}$ litroiksi.",

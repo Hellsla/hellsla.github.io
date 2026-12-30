@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 80e0d96fb6147360
+CONTENT-HASH: 50aed9a538072523
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md Oletukset — "Painovoima ohitetaan" is fine; consider explaining "suuruusluokka" rule (kerroin yli 3) once in plain words in the task for S2 readers, e.g. "Pyöristä kymmenpotenssiksi: kerroin yli 3 siirtää seuraavaan".
+- [Minor] solutions.md 2-14, Järkevyys — at 390 px "H⁻-ioni" breaks between H and the minus ("H / ⁻-ioni") — keep the ion symbol in one unbreakable formula, $\text{H}^-$.
+- [Minor] solutions.md 2-14, Annettu — "q = 1,602·10⁻¹⁹ C" for all ions, although track 2 is negative and the task now says "varauksen suuruus" — write $|q| = e = …$.
+- [Minor] solutions.md 2-11, Sijoitus — at 390 px the numerator breaks inside the fraction ("·0,12 m" alone, right-aligned) — put the units conversion in a shorter fraction or let the numerator stay on one line with fewer units.
 
 ## Checked
-- Delta: new order-of-magnitude exercise L2-11 (part 15 task and options, 16-17 solution), captures fy7-2-open-exercises-L2-1280-15/16/17 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: all changed cards, 2-1 to 2-25.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

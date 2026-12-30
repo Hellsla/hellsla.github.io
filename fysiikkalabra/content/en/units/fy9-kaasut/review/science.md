@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1c9ab36f0276f19a
+CONTENT-HASH: 213a17afbc6fb7ae
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-s8 b "calculation" rounds to -273 °C while the solution gives -273,15 °C; the units_precision criterion covers the rounding, so no change needed.
+None.
 
 ## Checked
-Task totals: s8 5+6+4=15; s9 4+4+4+3=15; criterion points inside each part sum to the part total.
-Changed criteria recomputed against the solutions: n_B/n_A = 0,60 at 400 K and 200 K; T0 = 0 K = -273 °C; extension 200 K equals the measured span; p2 = 63,3 kPa -> 63 kPa (2 s.f.); dU = 2600-750 = 1850 J -> 1,85 kJ (decimals match Q = 2,60 kJ).
+- Compared with origin/main by script: in the changed text lines only the force subscript differs; no number, sign, unit or formula changed.
+- Every replaced symbol is buoyancy: helium balloon (task and solution) and floating barge.
+- Built page: no F_buoyant left; F_b has no second meaning. F_p (pressure difference) and F_μ0 are other forces and unchanged.
+- Hints, rubric lines and solutions use the same F_b.
+- Recomputed: 1.223 · 1.5 · 9.81 = 18.0 N; 1000 · 48 · 1.10 kg − 9.0 t = 43.8 t; 52.8 t · g = 518 kN. The texts agree.

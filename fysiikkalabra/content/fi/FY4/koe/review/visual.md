@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c8437a8e3387cbf1
+CONTENT-HASH: eaf15357947b8c12
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] fy4-k4 a/b Sijoitus at 390 px: stacked unit fractions (\tfrac{m}{s}) inside nested fractions are small; legible but dense. Optional: write the unit once on the result row.
-- [Minor] fig-2 (force-diagram options A-D): the labels \overline{v} and \overline{F} in B sit close to the arrow heads at the right edge of their panels; no clipping, but a little tighter than the 12 px margin.
-- [Minor] fy4-k6 graph (fig-6): the "+" and "-" area marks are small relative to the 24 px label standard; they read, but could be larger.
+- [Minor] k1 e figure D (carried): the normal-force arrow runs into its label N — move the label beside the arrow.
+- [Minor] 390 px (carried): short ranges and bracketed formulas can break at the dash or bracket — keep each in one LaTeX span.
+- [Minor] k7 b first tick (carried): hint "Δt = 9,0 ms." repeats the tick — drop it.
+- [Minor] 390 px (carried): solution-figure labels and stacked unit fractions in substitution rows are small but legible — enlarge them.
 
 ## Checked
-- Opened at readable size: fig-1 (v-t graphs A-D), fig-2 (force diagrams A-D), fig-3 (F-t impulse triangle, axes with units, ticks), fig-4 (k2 v-t graph: points distinct from the fitted line, shaded area, dashed read-off lines), fig-5 (k3 force diagram: force red, v blue, a orange, v and a drawn apart as non-forces), fig-6 (k6 force-plate graph: points, curve, weight line G, signed areas), fig-7 (a-t graph).
-- top-390 (opening, draft banner, intro with g in LaTeX), and contact-3 (#25-#36: osa 2 tasks k3-k5 with open Mallivastaus blocks, Sijoitus chains broken into aligned rows, Järkevyys blocks).
-- No red KaTeX, clipping or horizontal overflow seen in the captures; packet layout and a11y results are clean.
-- Not all 176 captures were opened: only contact-3 of the 15 contact sheets, plus the figures and opening.
-- Delta 88.4b (fi): fy4-k6 b model answer 0,33 s -> 0,34 s checked against git diff: only that number changed, LaTeX unit intact, no other mention or rubric/figure contradicts it; practice.py check FY4/koe OK.
-- Hash: c8437a8e3387cbf1.
+- Changed phrase "kahden suuren luvun erotus" (task 6 error-source tick) at 390 and 1280 px: natural, renders, not clipped.
+- All 7 figures at 390 px (own captures of preview/FY4-koe.html): legible, no clipping.
+- Contact sheets 1, 3, 5, 8, 12 of the current review/shots/ (opening, choices, solutions of tasks 3–7); no page overflow, KaTeX or page errors.
+- Not every page tile was opened; the diff since the last PASS is this one phrase.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

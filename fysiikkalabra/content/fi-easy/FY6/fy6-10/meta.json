@@ -41,5 +41,11 @@
       "term": "influenssi",
       "explain": "Varattu kappale siirtää johteen vapaita varauksia koskematta siihen. Johteen kokonaisvaraus ei muutu, mutta kappale vetää johdetta puoleensa."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-sahkovirta": "Sähkövirta on varauksen liikettä, $I = Q : t$.",
+    "card:fy4-voima-ja-vastavoima": "Vuorovaikutuksessa molempiin kappaleisiin vaikuttaa voima.",
+    "math:vektorit": "Monta voimaa lasketaan yhteen vektoreina. Myös suunta otetaan huomioon.",
+    "math:potenssit": "Pienet varaukset, kuten $1\\,\\text{nC} = 10^{-9}\\,\\text{C}$, lasketaan potensseina."
+  }
 }

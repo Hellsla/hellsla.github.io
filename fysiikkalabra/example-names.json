@@ -1,6 +1,7 @@
 {
   "_note": "Short names of the lessons' worked examples, shown as \"Esimerkki 1: <name>\" in Esimerkit (teacher 2026-11-06). Outside the lesson folders so that no review goes stale. A language without its own name shows the Finnish one (fi-easy) or none.",
   "fi": {
+    "ke1-7": "Vesilasin molekyylit",
     "fy1-1": "Vetyatomi ja protoni",
     "fy1-2": "Valo Auringosta Neptunukseen",
     "fy1-3": "Vierimisaika ja sen virhearvio",
@@ -62,7 +63,7 @@
     "fy5-11": "Aallot aallonmurtajassa",
     "fy5-12": "Kaksi kaiutinta",
     "fy5-13": "Kitaran kieli",
-    "fy5-14": "Junan äänimerkki",
+    "fy5-14": "Viulun virittäminen huojunnan avulla",
     "fy5-15": "Konsertin äänitaso",
     "fy5-16": "Rumpalin kuulonsuojaus",
     "fy5-17": "Maanjäristyksen etäisyys",
@@ -116,6 +117,7 @@
     "fy8-16": "Galaksin punasiirtymä"
   },
   "en": {
+    "ke1-7": "Molecules in a glass of water",
     "fy1-1": "Hydrogen atom and proton",
     "fy1-2": "Light from the Sun to Neptune",
     "fy1-3": "Rolling time and its uncertainty",
@@ -177,7 +179,7 @@
     "fy5-11": "Waves at a breakwater",
     "fy5-12": "Two loudspeakers",
     "fy5-13": "A guitar string",
-    "fy5-14": "A train's horn",
+    "fy5-14": "Tuning a violin with beats",
     "fy5-15": "Sound level at a concert",
     "fy5-16": "A drummer's hearing protection",
     "fy5-17": "Distance to an earthquake",

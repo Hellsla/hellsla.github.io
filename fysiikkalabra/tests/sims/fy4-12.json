@@ -654,5 +654,12 @@
   "expected": 1,
   "tol": 0,
   "note": "every canvas text is a LaTeX label in simState.labels: the axis titles, the two letters and the legend's vectors v and a"
+ },
+ {
+  "setup": "(() => { const a=window.simAdapter.params; a.tapaus.input.value='5'; a.tapaus.input.dispatchEvent(new Event('change',{bubbles:true})); for (const t of ['7','2']) { a.t.input.value=t; a.t.input.dispatchEvent(new Event('input',{bubbles:true})); } })()",
+  "expr": "window.simState.meetings",
+  "expected": 1,
+  "tol": 1e-06,
+  "note": "case 5, after visiting t = 7 s and going back to t = 2 s: the count is that of 2 s"
  }
 ]

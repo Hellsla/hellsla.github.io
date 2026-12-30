@@ -1,0 +1,23 @@
+{
+ "Pudotettu kivi sekunnin välein: välit kasvavat suhteessa 1 : 3 : 5, sininen nopeusnuoli pitenee tasaisesti ja oranssi kiihtyvyysnuoli pysyy samana.": "A dropped stone at one-second intervals: the gaps grow in the ratio 1 : 3 : 5, the blue velocity arrow grows steadily and the orange acceleration arrow stays the same.",
+ "Vaihtoehto: pallo lakipisteessään, kiihtyvyys ylöspäin.": "Option: a ball at its highest point, acceleration upwards.",
+ "Vaihtoehto: pallo lakipisteessään, kiihtyvyys nolla.": "Option: a ball at its highest point, acceleration zero.",
+ "Vaihtoehto: pallo lakipisteessään, kiihtyvyys g alaspäin.": "Option: a ball at its highest point, acceleration g downwards.",
+ "Vaihtoehto: pallo lakipisteessään, kiihtyvyys alaspäin ja pienempi kuin g.": "Option: a ball at its highest point, acceleration downwards and less than g.",
+ "Kaksi kärryä, positiivinen suunta oikealle. Kummankin kiihtyvyys osoittaa vasemmalle. Vasemmalle liikkuvan kärryn nopeus on samaan suuntaan ja vauhti kasvaa, oikealle liikkuvan nopeus on vastakkainen ja vauhti pienenee.": "Two carts, the positive direction to the right. The acceleration of both points to the left. The cart moving left has its velocity in the same direction and its speed increases; the velocity of the cart moving right is opposite and its speed decreases.",
+ "vauhti kasvaa": "speed increases",
+ "vauhti pienenee": "speed decreases",
+ "Kuvaaja paikka ajan funktiona: käyrän kahden pisteen kautta kulkeva suora. Paljastuksessa käyrälle piirretään tangentti yhteen pisteeseen.": "Graph of position as a function of time: a line through two points of the curve. On the reveal a tangent is drawn to the curve at one point.",
+ "suora": "line",
+ "Tennispallo ja teräskuula pudotetaan samalta korkeudelta. Ne ovat joka hetki samalla korkeudella ja kummankin kiihtyvyys on g alaspäin.": "A tennis ball and a steel ball are dropped from the same height. At every moment they are at the same height, and the acceleration of both is g downwards.",
+ "tennispallo": "tennis ball",
+ "teräskuula": "steel ball",
+ "Ylös heitetty pallo noustessa, lakipisteessä ja pudotessa. Nopeus osoittaa ylös, on nolla ja osoittaa alas; kiihtyvyys g osoittaa joka kohdassa alas ja on yhtä suuri.": "A ball thrown upwards while rising, at the highest point and while falling. The velocity points up, is zero and points down; the acceleration g points down everywhere and is equally large.",
+ "nousee": "rising",
+ "lakipiste": "highest point",
+ "putoaa": "falling",
+ "Pudotetun teräskuulan putoamismatka ajan funktiona: mittauspisteet ja niihin sovitettu toisen asteen käyrä.": "The distance fallen by a dropped steel ball as a function of time: the data points and a second-degree curve fitted to them.",
+ "Pyöräilijä mäen alussa: alkunopeus 4,0 metriä sekunnissa ja kiihtyvyys 0,50 metriä sekunnissa toiseen alamäen suuntaan, mäen pituus 60 metriä.": "A cyclist at the top of a hill: initial velocity 4.0 metres per second and acceleration 0.50 metres per second squared down the hill, length of the hill 60 metres.",
+ "Kivi pudotetaan levosta sillalta veteen; putoamisaika on 1,8 sekuntia ja sillan korkeus h kysytään.": "A stone is dropped from rest from a bridge into water; the fall time is 1.8 seconds and the height h of the bridge is asked.",
+ "Pudotetun kiven paikka 0, 1, 2 ja 3 sekunnin kohdalla: peräkkäisten sekuntien matkat ovat 4,9 metriä, 14,7 metriä ja 24,5 metriä.": "The position of a dropped stone at 0, 1, 2 and 3 seconds: the distances in successive seconds are 4.9 metres, 14.7 metres and 24.5 metres."
+}

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5aead1b0a6495138
+CONTENT-HASH: 5ea281146a9bac46
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- content/en/FY6/fy6-9/exercises/solutions.md (internal-energy task, Formula) — $U = R_\text{s} I$ reuses $U$, the terminal voltage in this chapter — write $U_\text{s} = R_\text{s} I$, as in fi (carried from the previous report).
+None.
 
 ## Checked
-- Hash 5aead1b0a6495138 at start and end (`--exercises --lang en`).
-- The diff changes only the `unit` of the car-battery vs. scooter-battery task from the Finnish "kertaa" to "times"; a dimensionless ratio, so the English unit word is right and the answer and tolerance are unchanged.
-- Recomputed the answer: usable car-battery energy $12\,\text{V} \cdot 30\,\text{Ah} = 360\,\text{Wh}$, scooter $36\,\text{V} \cdot 7.8\,\text{Ah} = 280.8\,\text{Wh}$, ratio $1.282$; it matches the answer 1.28, and the tolerance 0.02 fits two-significant-figure data (7.8 Ah).
-- No other "kertaa" unit is left in the English exercises.json.
+- Delta, round 1: the packet's diff judged in the context of its task (L3-03); unchanged solutions were not read again.
+- L3-03: 0.15 Ω · (2.0 A)² · 5400 s = 3240 J; 4 V · 3.0 Ah = 12 Wh = 43.2 kJ; the loss is 7.5 % of it, so "less than a tenth" is right and "a few percent" was too small.
+- L3-03 answer 3.24 kJ, tolerance and unit agree with answers.py and the Finnish set; numeric answers and tolerances of the whole set equal the Finnish ones (script comparison).
+- The Finnish solution makes the same statement.
+- Hash the same at the start and the end.

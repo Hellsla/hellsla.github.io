@@ -1,0 +1,40 @@
+{
+  "title": "Mitä pinta-ala kertoo?",
+  "eyebrow": "FY9 · Teemapolku",
+  "description": "Neljä kuvaajatehtävää neljästä aiheesta: mitä pinta-ala kertoo?",
+  "lead": "Täällä on neljä tehtävää. Jokaisessa saat vastauksen pinta-alasta. Pinta-ala on kuvaajan ja vaaka-akselin välissä. Aihe vaihtuu joka tehtävässä. Lue ensin akselien suureet ja yksiköt. Mieti, mikä on yksiköiden tulo. Mitä suuretta mitataan tällä yksiköllä? Tehtävät ovat moduuleista FY3, FY4 ja FY6. Jos aihe on sinulle uusi, avaa ensin tehtävän luku. Lopussa käytät samaa ajatusta uudessa tilanteessa.",
+  "heads": [
+    "Voima ja matka",
+    "Nopeus ja aika",
+    "Teho ja aika",
+    "Virta ja aika"
+  ],
+  "row_heading": "Teemapolut",
+  "row_text": "Neljä tehtävää, sama ajatus: mitä kuvaajan pinta-ala tarkoittaa?",
+  "question_heading": "Siirtokysymys: vesisäiliö",
+  "question_intro": "Säiliöön pumpataan vettä. Sen jälkeen vettä valuu ulos. Kuvaajassa on tilavuusvirta $q_V$ ajan $t$ funktiona. Tilavuusvirta kertoo, kuinka paljon vettä virtaa minuutissa. Kun $q_V$ on positiivinen, säiliön vesimäärä kasvaa. Kun $q_V$ on negatiivinen, vesimäärä pienenee.",
+  "questions": [
+    "a) Mitä suuretta pinta-ala kuvaa? Pinta-ala on kuvaajan ja $t$-akselin välissä. Perustele yksiköillä.",
+    "b) Kuinka paljon säiliön vesimäärä muuttuu $15\\,\\text{min}$:n aikana? Mitä $t$-akselin alapuolella oleva osa tarkoittaa?",
+    "c) Opiskelija laskee molemmat pinta-alat positiivisina. Hän saa $1{,}0 \\cdot 10^{2}\\,\\text{l}$. Mitä tämä luku kertoo? Miksi se ei ole vesimäärän muutos?",
+    "d) Ajattele toista kuvaajaa. Siinä on auton paikka $x$ (m) ajan $t$ (s) funktiona. Onko pinta-alalla nyt merkitystä? Selitä, milloin pinta-alalla on merkitys. Käytä apuna neljää tehtävää."
+  ],
+  "model": [
+    "a) Pinta-ala kuvaa säiliön vesimäärän muutosta. Yksiköiden tulo on $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",
+    "b)",
+    "$\\Delta V_1 = q_{V1}\\Delta t_1 = 12\\,\\tfrac{\\text{l}}{\\text{min}} \\cdot 5{,}0\\,\\text{min} = 60\\,\\text{l}$",
+    "$\\Delta V_2 = q_{V2}\\Delta t_2 = -4{,}0\\,\\tfrac{\\text{l}}{\\text{min}} \\cdot 10\\,\\text{min} = -40\\,\\text{l}$",
+    "$\\Delta V = \\Delta V_1 + \\Delta V_2 = 60\\,\\text{l} - 40\\,\\text{l} = 20\\,\\text{l}$",
+    "Lopuksi säiliössä on $20\\,\\text{l}$ enemmän vettä kuin alussa. Akselin alapuolella oleva osa ($-40\\,\\text{l}$) on vettä, joka lähtee säiliöstä.",
+    "c) Luku kertoo, paljonko vettä kulki sisään ja ulos yhteensä. Se ei ole muutos, koska suunta katoaa. Ulos valunut vesi lasketaan mukaan lisäyksenä. Matkalla ja siirtymällä on sama ero.",
+    "d) Ei tässä. Pinta-alan yksikkö olisi $\\text{m}\\cdot\\text{s}$. Paikka ei kerro, paljonko jokin toinen suure muuttuu sekunnissa. Lue tästä kuvaajasta kulmakerroin. Se on nopeus.",
+    "Milloin pinta-alalla on merkitys? Silloin, kun pystyakselin suure kertoo, paljonko jokin toinen suure muuttuu tai kasvaa, kun vaaka-akselilla mennään yksi yksikkö. Nopeus kertoo, paljonko paikka muuttuu sekunnissa. Teho kertoo, paljonko energiaa siirtyy sekunnissa. Virta kertoo, paljonko varausta kulkee sekunnissa. Liikkeen suuntainen voima kertoo, paljonko työtä tehdään yhden metrin matkalla ($\\text{N} = \\text{J/m}$). Silloin pinta-ala kertoo, paljonko tätä toista suuretta kertyy yhteensä. Akselin alapuolella oleva osa on negatiivinen."
+  ],
+  "criteria": [
+    "a: pinta-ala on säiliön vesimäärän muutos. Perustelu: $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",
+    "b: muutos on $+20\\,\\text{l}$. Akselin alapuolella oleva osa on vettä, joka lähtee säiliöstä.",
+    "c: $1{,}0 \\cdot 10^{2}\\,\\text{l}$ on sisään ja ulos kulkenut vesi yhteensä. Muutoksessa ulos valunut vesi vähennetään.",
+    "d: paikan kuvaajan pinta-alalla ei ole merkitystä. Perustelu käyttää suureiden yhteyttä, ei vain yksikköä.",
+    "d: pinta-alalla on merkitys, kun pystyakselin suure kertoo, paljonko toinen suure muuttuu, kun vaaka-akselilla mennään yksi yksikkö. Sinulla on esimerkkinä ainakin yksi neljästä tehtävästä."
+  ]
+}

@@ -65,7 +65,7 @@ The direction of circulation does not depend on the material of the wire but on 
 **Conversions:** $l = 20 \cdot 0.01\,\text{m} = 0.20\,\text{m}$; finally $1\,\text{mT} = 10^{-3}\,\text{T}$.
 **Substitution:** $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{1000 \cdot 0.75\,\text{A}}{0.20\,\text{m}} = 4.712 \cdot 10^{-3}\,\text{T} = 4.712\,\text{mT}$
 **Answer:** $4.7\,\text{mT}$, two significant figures like the current $0.75\,\text{A}$ and the length $20\,\text{cm}$.
-**Reasonableness:** After the addition the turn density is $1000 : 0.20\,\text{m} = 5000$ turns per metre. One ampere would give about $6.3\,\text{mT}$, so $0.75\,\text{A}$ gives about $4.7\,\text{mT}$. At the start the field was $1.9\,\text{mT}$, and the number of turns grew by a factor of $2.5$, so the field is also $2.5 \cdot 1.9\,\text{mT} \approx 4.7\,\text{mT}$.
+**Reasonableness:** After the addition the turn density is $1000 : 0.20\,\text{m} = 5000$ turns per metre. One ampere would give about $6.3\,\text{mT}$, so $0.75\,\text{A}$ gives about $4.7\,\text{mT}$. At the start the field was $1.88\,\text{mT}$, and the number of turns grew by a factor of $2.5$, so the field is also $2.5 \cdot 1.88\,\text{mT} \approx 4.7\,\text{mT}$.
 
 ## fy7-3-L1-08
 **Given:** current $I = 2.0\,\text{A}$ in both; coil $N = 250$ and $l = 10\,\text{cm}$; distance from the wire $r = 2.0\,\text{cm}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
@@ -79,7 +79,7 @@ The direction of circulation does not depend on the material of the wire but on 
 
 ## fy7-3-L1-09
 **Asked:** the order of magnitude of the magnetic flux density $B$ inside the coil in tesla.
-**Principle:** Inside a long coil the field is nearly uniform, and its magnitude is $B = \mu_0 \tfrac{N I}{l}$. For an order of magnitude it is enough to get the factor and the power of ten right: a factor below about $3$ stays in the same power of ten, a factor above about $3$ moves to the next one.
+**Principle:** Inside a long coil the field is nearly uniform, and its magnitude is $B = \mu_0 \tfrac{N I}{l}$. For an order of magnitude it is enough to get the factor and the power of ten right: a factor below about $3$ stays in the same power of ten, a factor above about $3$ moves to the next one. The same boundary is given in the chapter *Physics as a science and the scales of the universe*.
 **Model answer:** The estimate is made in your head first and then checked with an exact calculation.
 
 **Assumptions.** The number of turns $N = 500$, the length $l = 0.25\,\text{m}$ and the current $I = 2.0\,\text{A}$ are given; $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$ is the lesson's value. The coil is long compared with its width, so the formula holds inside it.
@@ -139,12 +139,12 @@ Midway, each wire is $5.0\,\text{cm}$ away, so the fields are equal and strength
 ## fy7-3-L2-05
 **Given:** measurement points of the table $(I;\ B)$: $(0.0\,\text{A};\ 0.05\,\text{mT})$, $(0.5\,\text{A};\ 1.31\,\text{mT})$, $(1.0\,\text{A};\ 2.60\,\text{mT})$, $(1.5\,\text{A};\ 3.80\,\text{mT})$, $(2.0\,\text{A};\ 5.12\,\text{mT})$, $(2.5\,\text{A};\ 6.31\,\text{mT})$ and $(3.0\,\text{A};\ 7.60\,\text{mT})$; $N = 600$, $l = 0.300\,\text{m}$
 **Find:** an estimate of the permeability of free space $\mu_0$ in the unit $\mu\text{Vs/(Am)}$
-**Principle:** By the formula for a long coil $B = \mu_0 \tfrac{N}{l} I$, $B$ is directly proportional to the current, and the slope is $A = \mu_0 \tfrac{N}{l}$. The constant term describes the zero point of the sensor and the Earth's field.
+**Principle:** By the formula for a long coil $B = \mu_0 \tfrac{N}{l} I$, $B$ is directly proportional to the current, and the slope is $k = \mu_0 \tfrac{N}{l}$. The constant term describes the zero point of the sensor and the Earth's field.
 
 The line is drawn through the middle of the set of points, and the slope is calculated from points of the line, not from measurement points.
-**Reading the graph:** The points lie on a rising straight line with points on both sides of it. The fitted line passes approximately through the points $(0\,\text{A};\ 0.06\,\text{mT})$ and $(3.0\,\text{A};\ 7.59\,\text{mT})$, which have been read from the line far apart. The slope is $A = \dfrac{7.59\,\text{mT} - 0.06\,\text{mT}}{3.0\,\text{A} - 0\,\text{A}} = 2.51\,\tfrac{\text{mT}}{\text{A}}$.
-**Formula:** $$\begin{aligned} A &= \mu_0 \dfrac{N}{l} \\ \mu_0 &= \dfrac{A l}{N} \end{aligned}$$
-**Conversions:** $A = 2.51\,\tfrac{\text{mT}}{\text{A}} = 2.51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}}$; finally $1\,\mu\text{Vs/(Am)} = 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$.
+**Reading the graph:** The points lie on a rising straight line with points on both sides of it. The fitted line passes approximately through the points $(0\,\text{A};\ 0.06\,\text{mT})$ and $(3.0\,\text{A};\ 7.59\,\text{mT})$, which have been read from the line far apart. The slope is $k = \dfrac{7.59\,\text{mT} - 0.06\,\text{mT}}{3.0\,\text{A} - 0\,\text{A}} = 2.51\,\tfrac{\text{mT}}{\text{A}}$.
+**Formula:** $$\begin{aligned} k &= \mu_0 \dfrac{N}{l} \\ \mu_0 &= \dfrac{k l}{N} \end{aligned}$$
+**Conversions:** $k = 2.51\,\tfrac{\text{mT}}{\text{A}} = 2.51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}}$; finally $1\,\mu\text{Vs/(Am)} = 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$.
 **Substitution:** $\mu_0 = \dfrac{2.51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}} \cdot 0.300\,\text{m}}{600} = 1.26 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Answer:** $1.26\,\mu\text{Vs/(Am)}$, three significant figures like the slope and the length $0.300\,\text{m}$. Fitting by eye varies, so about $1.21\text{–}1.31\,\mu\text{Vs/(Am)}$ ($\pm 4\,\%$) is a good answer.
 **Reasonableness:** The result is almost the same as the literature value $4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} = 1.257 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$. The constant term $0.06\,\text{mT}$ is of the same order of magnitude as the Earth's field $0.05\,\text{mT}$, which is a part of the constant term; the rest is the zero point of the sensor.
@@ -232,7 +232,9 @@ When the current is large, the field of the wire is much greater than $B_\text{h
 **Principle:** The length of wire in one turn is $\pi d$, and in a tight layer each turn takes up a length equal to the thickness $d_\text{i}$ of the insulated wire. The current is limited by the resistance of the wire, $R = \rho L : A$ and $I = U : R$ (FY6). The coil is assumed to be long, so the field is $B = \mu_0 \tfrac{N I}{l}$.
 **Formula:** $$\begin{aligned} N &= \dfrac{L}{\pi d} \\ l &= N d_\text{i} \\ A &= \pi \left(\dfrac{d_\text{m}}{2}\right)^2 \\ R &= \dfrac{\rho L}{A} \\ I &= \dfrac{U}{R} \\ B &= \mu_0 \dfrac{N I}{l} \end{aligned}$$
 **Conversions:** $d = 0.030\,\text{m}$, $d_\text{i} = 0.55 \cdot 10^{-3}\,\text{m}$ and the diameter of the metal $d_\text{m} = 0.50 \cdot 10^{-3}\,\text{m}$; finally $1\,\text{mT} = 10^{-3}\,\text{T}$.
-**Substitution:** a) $N = \dfrac{30\,\text{m}}{\pi \cdot 0.030\,\text{m}} = 318$ and $l = 318.3 \cdot 0.55 \cdot 10^{-3}\,\text{m} = 0.175\,\text{m}$. The length is about $5.8$ times the diameter, so the coil is long enough. b) $A = \pi \cdot (0.25 \cdot 10^{-3}\,\text{m})^2 = 1.96 \cdot 10^{-7}\,\text{m}^2$, $R = \dfrac{1.7 \cdot 10^{-8}\,\Omega\,\text{m} \cdot 30\,\text{m}}{1.96 \cdot 10^{-7}\,\text{m}^2} = 2.60\,\Omega$ and $I = \dfrac{6.0\,\text{V}}{2.60\,\Omega} = 2.31\,\text{A}$. c) $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{318.3 \cdot 2.31\,\text{A}}{0.175\,\text{m}} = 5.28 \cdot 10^{-3}\,\text{T} = 5.28\,\text{mT}$
+**Substitution:** a) $N = \dfrac{30\,\text{m}}{\pi \cdot 0.030\,\text{m}} = 318$ and $l = 318.3 \cdot 0.55 \cdot 10^{-3}\,\text{m} = 0.175\,\text{m}$. The length is about $5.8$ times the diameter, so the coil is long enough.
+
+b) $A = \pi \cdot (0.25 \cdot 10^{-3}\,\text{m})^2 = 1.96 \cdot 10^{-7}\,\text{m}^2$, $R = \dfrac{1.7 \cdot 10^{-8}\,\Omega\,\text{m} \cdot 30\,\text{m}}{1.96 \cdot 10^{-7}\,\text{m}^2} = 2.60\,\Omega$ and $I = \dfrac{6.0\,\text{V}}{2.60\,\Omega} = 2.31\,\text{A}$. c) $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{318.3 \cdot 2.31\,\text{A}}{0.175\,\text{m}} = 5.28 \cdot 10^{-3}\,\text{T} = 5.28\,\text{mT}$
 **Answer:** $5.3\,\text{mT}$, two significant figures like the voltage $6.0\,\text{V}$ and the diameter $3.0\,\text{cm}$.
 **Reasonableness:** In a tight single-layer coil $N : l = 1 : d_\text{i}$, so $$\begin{aligned} B &= \mu_0 I : d_\text{i} \\ &= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 2.31\,\text{A} \\ &: 0.55 \cdot 10^{-3}\,\text{m} \\ &= 5.28\,\text{mT} \end{aligned}$$, the same result.
 

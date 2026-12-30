@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ad8ce9f8b98855f1
-SCOPE: delta added-exercise from 4ddc19b2fcb1d05d base 16be6589b711
+CONTENT-HASH: 80c08b2ad674983a
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-14-L1-11, choice $10^{-2}\,\text{m}$ feedback — "etuliite kilo on tulkittu kymmenentuhatta kertaa" is awkward; write "etuliite kilo on tulkittu arvoksi $10^{4}$".
-- [Minor] fy5-14-L1-11 solution, Tarkempi lasku — a blank line before "Kerroin 1,7 on alle 3" is harmless on the page but differs from sibling solutions; no change needed on screen.
+- [Minor] solutions.md fy5-14-L2-06 Aineiston käsittely at 390 px — stacked inline fractions make the lines crowded (unchanged text) — set the four ratios in display.
 
 ## Checked
-- Captures fy5-14-open-exercises-1280-9 (14-11 task with wrong-choice feedback open) and -10 (full solution, Vastaus, Järkevyys): chain aligned at `=`, units upright, decimal comma, no clipping.
-- Other exercises not re-reviewed (delta).
+- Delta: element captures of task 14-17 (fy5-14-L2-06) with answer and solution open, at 390 and 1280 px, taken from the current preview page (capture stamp matches this hash).
+- New wording "suhteelliset voimakkuudet" (Annettu) and "kolmannen piikin voimakkuus on 0,80" (Vastaus) renders, is consistent with the task text and table caption; layout intact (the stage bar over the element capture is the sticky header).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

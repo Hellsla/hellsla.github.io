@@ -41,6 +41,7 @@ new p5((p) => {
       if (t >= TMAX - 1e-9) t = 0;
       running = true;
     });
+    const bR = p.createButton(__('alusta')).parent(controls); bR.elt.addEventListener('click', () => { t = 0; running = false; });
     const l0 = p.createElement('label').parent(controls); p.createSpan(__('aineisto')).parent(l0); sel = p.createSelect().parent(l0);
     for (const k of ['1', '2', '3']) sel.option(__('aineisto' + k), k);
     sel.selected('1');
@@ -66,13 +67,14 @@ new p5((p) => {
     const N = Math.floor(TMAX / P.T + 1e-9);
     const xTrue = D.A * Math.sin(2 * Math.PI * t / D.T), xModel = model(P, t);
     const iNear = Math.min(50, Math.max(0, Math.round(t * 10))), xMeas = pts[iNear][1];
+    const tRead = iNear / 10, xRead = model(P, tRead);                  // the readout compares both at the measured instant
     lA.html(__('amplitudi', { A: tx(P.A, 1) }));
     lT.html(__('jaksonaika', { T: tx(P.T, 2) }));
     const bt = running ? __('pysayta') : __('kaynnista');
     if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     readout.html(__('lukemat', { A: tx(P.A, 1), T: tx(P.T, 2), f: sig3(f), d: tx(d, 2), N: String(N),
-      t: tx(t, 1), x: tx(xMeas, 1), xm: tx(xModel, 1) }));
-    window.simState = { aineisto: P.k, A: P.A, T: P.T, f, d, N, t, running, xTrue, xModel, xMeas, dataA: D.A, dataT: D.T, labels: null };
+      t: tx(tRead, 1), x: tx(xMeas, 1), xm: tx(xRead, 1) }));
+    window.simState = { aineisto: P.k, A: P.A, T: P.T, f, d, N, t, running, xTrue, xModel, xMeas, tRead, xRead, dataA: D.A, dataT: D.T, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
     const k = Math.max(1, 600 / cw);

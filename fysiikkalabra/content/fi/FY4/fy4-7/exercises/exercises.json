@@ -241,7 +241,7 @@
       "kind": [
         "error"
       ],
-      "text": "Sukeltaja, jonka massa varusteineen on $70\\,\\text{kg}$, on hypännyt tornista veteen. Kun hän on $1{,}5\\,\\text{m}$ vedenpinnan alapuolella, hänen nopeutensa on $4{,}0\\,\\text{m/s}$. Nollataso on vedenpinta. Tehtävässä lasketaan vain määritelmän mukainen mekaaninen energia $E_\\text{k} + E_\\text{p}$.\n\nOppilas laski sukeltajan mekaanisen energian näin: ”$E_\\text{mek} = \\tfrac{1}{2}\\,mv^2 + mgh = \\tfrac{1}{2} \\cdot 70\\,\\text{kg} \\cdot (4{,}0\\,\\text{m/s})^2 + 70\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}5\\,\\text{m} \\approx 1590\\,\\text{J}$.”\n\na) Selitä oppilaan virhe.\n\nb) Laske sukeltajan mekaaninen energia oikein.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Sukeltaja, jonka massa varusteineen on $70\\,\\text{kg}$, on hypännyt tornista veteen. Kun hän on $1{,}5\\,\\text{m}$ vedenpinnan alapuolella, hänen nopeutensa on $4{,}0\\,\\text{m/s}$. Nollataso on vedenpinta. Tehtävässä lasketaan vain määritelmän mukainen mekaaninen energia $E_\\text{k} + E_\\text{p}$.\n\nOppilas laski sukeltajan mekaanisen energian näin: ”$E_\\text{mek}$ $= \\tfrac{1}{2}\\,mv^2 + mgh$ $= \\tfrac{1}{2} \\cdot 70\\,\\text{kg} \\cdot (4{,}0\\,\\text{m/s})^2$ $+ 70\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}5\\,\\text{m}$ $\\approx 1590\\,\\text{J}$.”\n\na) Selitä oppilaan virhe.\n\nb) Laske sukeltajan mekaaninen energia oikein.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "answer": -470.0,
       "unit": "J",
       "tolerance": 0.03
@@ -300,7 +300,12 @@
       "answer": 8.0,
       "unit": "J",
       "tolerance": 0.05,
-      "figure": "fy4-7/pallo-ek"
+      "figure": "fy4-7/pallo-ek",
+      "mistakes": [
+        {"value": 9, "feedback": "Tämä on liike-energia yhdellä nopeudella. Kysyttiin muutosta: mitä vielä pitää vähentää?"},
+        {"value": 4, "feedback": "Nopeuden muutoksesta ei saa suoraan energian muutosta, koska liike-energia riippuu nopeuden neliöstä. Lue energia erikseen alku- ja loppunopeudella ja vähennä."},
+        {"value": 10, "feedback": "Laskit energiat yhteen. Muutos on loppuarvo miinus alkuarvo."}
+      ]
     },
     {
       "id": "fy4-7-L2-09",
@@ -313,7 +318,11 @@
       "answer": 2.0,
       "unit": "kg",
       "tolerance": 0.05,
-      "figure": "fy4-7/ep-kuvaaja"
+      "figure": "fy4-7/ep-kuvaaja",
+      "mistakes": [
+        {"value": 19.5, "feedback": "Laskit kuvaajan kulmakertoimen. Se on kappaleen paino, ei massa. Mitä vielä puuttuu?"},
+        {"value": 3.976, "feedback": "Jaoit energian vain putoamiskiihtyvyydellä. Potentiaalienergia riippuu myös korkeudesta."}
+      ]
     },
     {
       "id": "fy4-7-L2-10",

@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 5b99d8f82d884a08
+CONTENT-HASH: 3d5e5c9d27fab5ed
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md fy4-s1 c) Sijoitus — two separate calculations (g sin alpha, g cos alpha) and the two mu values sit in one paragraph; the page lays them out as rows, but a break before the mu rows would read better.
-- [Minor] solutions.md fy4-s1 d) — a chain is hand-written as an aligned block inside the sentence (0,02 m/s^2 : 9,786 m/s^2 approx 0,002); the house rule prefers one inline chain, the layout breaks it itself.
+- [Minor] model answers (task 1 b, task 3 e): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] for science: task 3 "Yleisiä virheitä" blames c-kohta for a wrong km/h conversion, but c has none — point it to b.
+- [Minor] "Also accepted" and "Common mistakes" (tasks 1 and 3 against task 2) come in different orders — use one order.
+- [Minor] score line at 390 px wraps before "p" — use a non-breaking space.
 
 ## Checked
-- Opened content/fi/FY4/sovella/review/shots/FY4-sovella-fig-1-390.png (fi capture of the shared graph: axes with units, A solid and B dashed with distinct markers, labels LaTeX, legible at 390 px). fi-easy has no captures of its own; the rest is judged from text and the packet.
-- Read all Kaava/Sijoitus pairs of fy4-s1..s3 (solutions.md lines 184-500): each Kaava now starts from the basic law (Newton II and F_mu = mu N, energy conservation or energy principle, momentum conservation, impulse principle), simplifies symbolically to the end (mass cancels), then Sijoitus substitutes into the last form; numbers, answers and ids unchanged.
-- Notation: decimal comma, \cdot, upright units, \overline{G} vectors, no plain-text quantities found.
+- fi-easy: own Playwright captures of preview/fi-easy (screenshot.py does not capture a translated Sovella): whole page at 390 px (six sheets), figures 2 and 5, 1280 px sheet 2.
+- The G_x label of the task 1 b diagram is now clear of the box and reads beside its own arrow.
+
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

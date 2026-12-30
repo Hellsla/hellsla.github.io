@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 10d12fc7d13ecf10
-Mode: delta
+CONTENT-HASH: 30648554e3fd6a55
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: the Kaava step as aligned multi-row blocks. Captures are newer than solutions.md and match the hash.
-- Opened at 1280 px, solutions open: fy3-5-open-exercises-L2-1280-4, L3-1280-4.
-- Judged: the five-row ΔU = Q + W … t = (ΔU − Q)/P block and the ΔU_A / ΔU_B / Q_B block: rows aligned at `=`, nothing clipped, subscripts legible, layout around them intact.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-02, L3-01, L3-02, L3-04, L3-05 changed paragraphs.
+- Exercise figures at 390 px: L2-01, L2-08 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

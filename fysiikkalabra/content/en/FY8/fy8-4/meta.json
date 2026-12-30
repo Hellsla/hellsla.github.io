@@ -16,5 +16,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-vahvistava-interferenssi": "In-phase sources: path difference $k\\lambda$ reinforces, $(k+\\tfrac12)\\lambda$ cancels.",
+    "card:fy8-fotonin-energia": "The energy of a photon is $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy4-liikemaaran-sailyminen": "Total momentum is conserved in a collision with no external force; $\\overline{p} = m\\overline{v}$."
+  }
 }

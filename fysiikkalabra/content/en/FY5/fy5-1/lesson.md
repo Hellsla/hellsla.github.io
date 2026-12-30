@@ -12,7 +12,7 @@ A force can change the motion of a body, but it can also rotate the body. When a
 ### A door and the point of application of a force
 A door is easy to open by pushing at the handle, which is far from the hinges. If the same force pushes close to the hinge, the door turns much less easily. If the door is pushed at its edge in the direction of the door towards the hinge, the door does not turn at all, even though the force is equally large. The three forces $\overline{F}_1$, $\overline{F}_2$ and $\overline{F}_3$ in the figure are therefore equally large, but their turning effects about the hinge are completely different.
 
-<svg data-fig="ovi" viewBox="0 0 600 330" role="img" aria-label="A door seen from above. On the left is a wall and a hinge, from which the door extends to the right as a horizontal board. Three equally long red force arrows: F1 at the handle perpendicular to the door, F2 near the hinge, also perpendicular, and F3 at the end of the door along the door towards the hinge. A dashed arc shows the direction in which the door opens. Schematic figure, not to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="ovi" viewBox="0 0 600 390" role="img" aria-label="A door seen from above. On the left is a wall and a hinge, from which the door extends to the right as a horizontal board. Three equally long red force arrows: F1 at the handle perpendicular to the door, F2 near the hinge, also perpendicular, and F3 at the end of the door along the door towards the hinge. Each force pushes the door, and the tip of the arrow touches the door. A dashed arc shows the direction in which the door opens. Schematic figure, not to scale." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="fy51-ovi-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3dccb"/><stop offset="1" stop-color="#c9c2b2"/></linearGradient><linearGradient id="fy51-ovi-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient></defs>
   <rect x="24" y="200" width="40" height="110" fill="url(#fy51-ovi-wall)" stroke="#1f2933" stroke-width="2"/>
   <line x1="26" y1="214" x2="62" y2="204" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
@@ -25,23 +25,24 @@ A door is easy to open by pushing at the handle, which is far from the hinges. I
   <rect x="84" y="242" width="400" height="16" rx="2" fill="url(#fy51-ovi-wood)" stroke="#a97a35" stroke-width="2.5"/>
   <line x1="84" y1="250" x2="490" y2="250" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="7 6"/>
   <circle cx="84" cy="250" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="75" y="275.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{hinge}$</div></foreignObject>
+  <foreignObject x="41" y="321.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{hinge}$</div></foreignObject>
+  <line x1="84" y1="320" x2="84" y2="266" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <rect x="399" y="258" width="26" height="12" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="370.5" y="275.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{handle}$</div></foreignObject>
-  <line x1="412" y1="242" x2="412" y2="167" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M412,150 L420,168 L404,168 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="350" y="141.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_1$</div></foreignObject>
-  <line x1="150" y1="242" x2="150" y2="167" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M150,150 L158,168 L142,168 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="167" y="141.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_2$</div></foreignObject>
-  <line x1="582" y1="250" x2="507" y2="250" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M490,250 L508,242 L508,258 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="513.5" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_3$</div></foreignObject>
+  <foreignObject x="438" y="275.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{handle}$</div></foreignObject>
+  <line x1="412" y1="362" x2="412" y2="287" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M412,270 L420,288 L404,288 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="350" y="331.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_1$</div></foreignObject>
+  <line x1="150" y1="350" x2="150" y2="275" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,258 L158,276 L142,276 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="167" y="319.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_2$</div></foreignObject>
+  <line x1="576" y1="250" x2="501" y2="250" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M484,250 L502,242 L502,258 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="507.5" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_3$</div></foreignObject>
   <foreignObject x="215" y="15.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{seen from above}$</div></foreignObject>
 </svg>
 
 ### The lever arm of a force
-The turning effect is decided by the **line of action** of the force, the straight line that passes through the point of application of the force (in a spanner, the point where the hand grips) in the direction of the force. The **lever arm** $r$ of a force is the perpendicular distance from the axis of rotation to the line of action. When the force is perpendicular to the handle of the spanner, the lever arm equals the distance $d$ of the point of application from the axis. When the force is oblique, the lever arm is shorter than $d$. If the line of action passes through the axis of rotation, the lever arm is zero and the force does not rotate the body at all. This is why the force $\overline{F}_3$ along the door does not open the door.
+The lever arm of a force is decided by the **line of action** of the force, the straight line that passes through the point of application of the force (in a spanner, the point where the hand grips) in the direction of the force. The **lever arm** $r$ of a force is the perpendicular distance from the axis of rotation to the line of action. When the force is perpendicular to the handle of the spanner, the lever arm equals the distance $d$ of the point of application from the axis. When the force is oblique, the lever arm is shorter than $d$. If the line of action passes through the axis of rotation, the lever arm is zero and the force does not rotate the body at all. This is why the force $\overline{F}_3$ along the door does not open the door.
 
 <svg data-fig="varsi" viewBox="0 0 600 340" role="img" aria-label="A spanner around a nut. The axis of rotation O is at the centre of the nut. The handle of the spanner points horizontally to the right, and a hand pulls it at a point at the distance d from the axis. The force F points obliquely up and to the right, at an angle of 60 degrees to the extension of the handle. The line of action of the force is drawn dashed in both directions. The segment drawn from the axis perpendicular to the line of action is the lever arm r of the force, and it is shorter than d. Schematic figure." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-1-varsi.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -102,7 +103,7 @@ Often the distance $d$ of the point of application from the axis of rotation is 
 ```latex
 r = d\sin\alpha
 ```
-where $r$ is the lever arm of the force ($\text{m}$), $d$ the distance of the point of application from the axis of rotation ($\text{m}$) and $\alpha$ the angle between the force and the extension of the arm. When $\alpha = 90^\circ$, $r = d$ and the moment is greatest. When $\alpha = 0^\circ$ or $\alpha = 180^\circ$, $r = 0$.
+where $r$ is the lever arm of the force ($\text{m}$), $d$ the distance of the point of application from the axis of rotation ($\text{m}$) and $\alpha$ the angle between the force and the extension of the handle. When $\alpha = 90^\circ$, $r = d$ and the moment is greatest. When $\alpha = 0^\circ$ or $\alpha = 180^\circ$, $r = 0$.
 
 <svg data-fig="kulma" viewBox="0 0 600 340" role="img" aria-label="A right-angled triangle whose vertices are the axis of rotation O, the point of application of the force and the foot of the perpendicular drawn from the axis to the line of action. The hypotenuse is the distance d between the axis and the point of application. The side from the axis to the foot is the lever arm r of the force. The angle at the point of application is alpha, the same as the angle between the force and the extension of the arm. Therefore r is d times sine alpha." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-1-kulma.webp" x="0" y="0" width="600" height="347.5" preserveAspectRatio="none"/>
@@ -166,5 +167,5 @@ The moment is not obtained by multiplying the force by the distance to the point
 - The turning effect of a force about an axis of rotation is measured by the moment $M = Fr$, whose unit is the newton metre $\text{Nm}$.
 - The lever arm $r$ of a force is the perpendicular distance from the axis of rotation to the line of action of the force, not the distance to the point of application.
 - The lever arm of an oblique force is $r = d\sin\alpha$. A force whose line of action passes through the axis does not rotate the body.
-- A moment that rotates anticlockwise is positive and one that rotates clockwise is negative. The net moment is the sum of the moments with their signs.
+- By convention, a moment that rotates anticlockwise is positive and one that rotates clockwise is negative. The net moment is the sum of the moments with their signs.
 - If the net moment on a body at rest that can rotate about an axis is not zero, the body starts to rotate.

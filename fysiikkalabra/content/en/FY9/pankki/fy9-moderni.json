@@ -407,7 +407,7 @@
    "ratkaisu": [
     "**From the figure:** The line starts from the horizontal axis at the frequency $f_0 \\approx 5.6 \\cdot 10^{14}\\,\\text{Hz}$.",
     "**Principle:** At the threshold frequency the photon energy is exactly the work function: $W = hf_0$.",
-    "**Substitution:** $W = 4.136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5.6 \\cdot 10^{14}\\,\\text{Hz} = 2.30\\,\\text{eV}$.",
+    "**Substitution:** $W = 4.136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5.6 \\cdot 10^{14}\\,\\text{Hz} = 2.32\\,\\text{eV}$.",
     "**Reasonableness:** The work function of the alkali metals is about $2 \\ldots 3\\,\\text{eV}$. The result fits this."
    ]
   },
@@ -579,7 +579,7 @@
    ],
    "ratkaisu": [
     "**From the figure:** The dose rate is $80\\,\\mu\\text{Sv/h}$ in front of the wall and halves to $40\\,\\mu\\text{Sv/h}$ at a thickness of $5.0\\,\\text{cm}$. So $d_{1/2} = 5.0\\,\\text{cm}$.",
-    "**Principle:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{x/d_{1/2}}$. The number of half-value thicknesses is $\\dfrac{15\\,\\text{cm}}{5.0\\,\\text{cm}} = 3$.",
+    "**Principle:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{d/d_{1/2}}$. The number of half-value thicknesses is $\\dfrac{15\\,\\text{cm}}{5.0\\,\\text{cm}} = 3$.",
     "**Substitution:** $\\dot{H} = 80\\,\\mu\\text{Sv/h} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = 10\\,\\mu\\text{Sv/h}$.",
     "**Reasonableness:** According to the graph, the value $10\\,\\mu\\text{Sv/h}$ corresponds to the point $15\\,\\text{cm}$: the curve falls $80 \\to 40 \\to 20 \\to 10$ at intervals of five centimetres."
    ]
@@ -701,7 +701,7 @@
    ],
    "figure": "fy8-6/ryhma",
    "nimi": "Planck's constant from LEDs",
-   "kysymys": "A group measured the threshold voltage $U_\\text{k}$ with LEDs of different colours as a function of the frequency $f$ of the light. The figure shows the measurement points and a fitted line that passes through the points $(4.6 \\cdot 10^{14}\\,\\text{Hz};\\ 1.80\\,\\text{V})$ and $(7.0 \\cdot 10^{14}\\,\\text{Hz};\\ 2.80\\,\\text{V})$. Calculate Planck's constant from the slope of the line, given that $eU_\\text{k} = hf - W$ and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Give the answer in the unit $10^{-34}\\,\\text{J s}$.",
+   "kysymys": "A group measured the threshold voltage $U_\\text{k}$ with LEDs of different colours as a function of the frequency $f$ of the light. The figure shows the measurement points and a fitted line that passes through the points $(4.6 \\cdot 10^{14}\\,\\text{Hz};\\ 1.80\\,\\text{V})$ and $(7.0 \\cdot 10^{14}\\,\\text{Hz};\\ 2.80\\,\\text{V})$. Calculate Planck's constant from the slope of the line: in the model $eU_\\text{k} \\approx hf$ the slope is $\\dfrac{h}{e}$, and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$.",
    "answer": 6.675,
    "unit": "10⁻³⁴ J s",
    "tolerance": 0.03,
@@ -711,14 +711,14 @@
      "feedback": "You forgot the power $10^{14}$ of the frequency. The frequency difference is $2.4 \\cdot 10^{14}\\,\\text{Hz}$, not $2.4\\,\\text{Hz}$."
     },
     {
-     "value": 6.408,
-     "feedback": "You used only one of the points. The line does not pass through the origin, because $eU_\\text{k} = hf - W$. Only the slope gives $\\dfrac{h}{e}$, and it is obtained from the difference of two points."
+     "value": 6.269,
+     "feedback": "You used only one of the points. The fitted line does not pass exactly through the origin, because $eU_\\text{k} \\approx hf$ is an approximate model. Only the slope gives $\\dfrac{h}{e}$, and it is obtained from the difference of two points."
     }
    ],
    "ratkaisu": [
     "**From the figure:** The slope of the line is $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2.80\\,\\text{V} - 1.80\\,\\text{V}}{7.0 \\cdot 10^{14}\\,\\text{Hz} - 4.6 \\cdot 10^{14}\\,\\text{Hz}} = 4.17 \\cdot 10^{-15}\\,\\text{V s}$.",
-    "**Principle:** From the condition $eU_\\text{k} = hf - W$ we get $U_\\text{k} = \\dfrac{h}{e}f - \\dfrac{W}{e}$, so the slope is $k = \\dfrac{h}{e}$ and $h = ek$.",
-    "**Substitution:** $h = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4.17 \\cdot 10^{-15}\\,\\text{V s} = 6.67 \\cdot 10^{-34}\\,\\text{J s}$.",
+    "**Principle:** In the model $eU_\\text{k} \\approx hf$ the threshold voltage grows with frequency with the slope $k = \\dfrac{h}{e}$, so $h = ek$. The small constant term of the fit does not affect the slope.",
+    "**Substitution:** $h = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4.17 \\cdot 10^{-15}\\,\\text{V s} = 6.68 \\cdot 10^{-34}\\,\\text{J s}$.",
     "**Reasonableness:** The result differs from the table value $6.626 \\cdot 10^{-34}\\,\\text{J s}$ by less than one percent. The measurement was successful."
    ]
   },
@@ -786,7 +786,7 @@
     }
    ],
    "ratkaisu": [
-    "**From the figure:** The higher peak is at $E = 1332.5\\,\\text{keV} = 1332.5 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 2.135 \\cdot 10^{-13}\\,\\text{J}$.",
+    "**From the figure:** The higher-energy peak is at $E = 1332.5\\,\\text{keV} = 1332.5 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 2.135 \\cdot 10^{-13}\\,\\text{J}$.",
     "**Principle:** The photon energy is $E = \\dfrac{hc}{\\lambda}$, so $\\lambda = \\dfrac{hc}{E}$.",
     "**Substitution:** $\\lambda = \\dfrac{6.626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3.00 \\cdot 10^{8}\\,\\text{m/s}}{2.135 \\cdot 10^{-13}\\,\\text{J}} = 9.31 \\cdot 10^{-13}\\,\\text{m} = 0.93\\,\\text{pm}$.",
     "**Reasonableness:** The wavelength is much smaller than the size of an atom ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gamma photons are extremely energetic."
@@ -954,7 +954,7 @@
    "choices": [
     {
      "text": "About $1\\,\\text{m}$",
-     "feedback": "The ratio of the size of the atom to the size of the nucleus is $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, not $100$. The atom would be hundreds of times larger than this."
+     "feedback": "The ratio of the size of the atom to the size of the nucleus is $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, not $100$. The atom would be a hundred times larger than this."
     },
     {
      "text": "About $100\\,\\text{m}$",

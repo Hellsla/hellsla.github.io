@@ -1,0 +1,17 @@
+{
+ "slides": {
+  "ennuste": {
+   "cols": "c73"
+  },
+  "patja": {
+   "cols": "c73"
+  },
+  "ratk": {
+   "cols": "c73"
+  },
+  "pehmea": {
+   "cols": "c28",
+   "class": "tight"
+  }
+ }
+}

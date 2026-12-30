@@ -43,5 +43,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voimakuvio": "Kuviosta kirjoitetaan $\\Sigma F_x = m a_x$ ja $\\Sigma F_y = m a_y$.",
+    "math:trigonometria-suorakulmainen": "Kaltevalla tasolla paino jaetaan osiin kulman avulla.",
+    "card:fy4-kiihtyvyys": "Liukuvan kappaleen kiihtyvyys saadaan nopeuden muutoksesta.",
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin kertoo, miten voimat riippuvat toisistaan."
+  }
 }

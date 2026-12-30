@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a44fd4204ae2b916
-none
+CONTENT-HASH: 625866f9974e31b5
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] Formula blocks of 16-16 and the dose task: the introductory sentence "Let I_ref be …" is fine, but the stacked fractions are tightly spaced between rows; legible. Shared component spacing.
+- [Minor] exercises.json, fy5-16-L2-10 (task 16-19) — "At the lower action value, …; when it is exceeded" is less parallel than the next sentence about the upper value — optionally "When the lower action value, five decibels below the upper action value, is reached, workers must be informed; …".
 
 ## Checked
-- Delta (solutions.md only). Opened open-exercises-L2-6 and L3-5: Formula blocks (up to nine rows, sums, powers of 2) aligned at =, no clipping or overflow, Substitution blocks unchanged and consistent with them.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta: task 16-19 intro with the changed sentence (open-exercises-L2-1280-10, -11): fluent, clear, terms match the rest of the task, no clipping.
+- Surrounding solution layout (open-exercises-L2-1280-12, -13): intact.
+- Capture stamp matches the content hash.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish (English) 5 · accessibility 4

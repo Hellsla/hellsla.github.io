@@ -6,8 +6,10 @@ links them from the lessons (ahjo.json "starters"), and scripts/test_ahjo.py che
 None of these has been printed or run on Ahjo's own equipment yet, so ahjo.json says so beside every link.
 
   python scripts/ahjo_starters.py"""
+import json
 import math, pathlib
 
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = pathlib.Path(__file__).resolve().parents[1] / "assets/shared/ahjo/aloitus"
 
 
@@ -80,6 +82,12 @@ PIN = 10.0                                       # mm, the pin's diameter
 FIT_HEIGHTS = (3, 4, 5, 6, 7)                    # mm: a ring's height tells its clearance (3 mm = 0.1 mm ... 7 mm = 0.5 mm)
 
 
+def skills():
+    """The licence skills list in Finnish and English, the rows of the self-assessment (B 625), from the plan itself."""
+    plan = lambda f: json.loads((ROOT / "jaksot/ahjo" / f).read_text())["ui"]["license_check"]
+    return [f"{fi} / {en}" for fi, en in zip(plan("jakso.json"), plan("en/jakso.json"))]
+
+
 def files():
     out = {}
     # Ahjo 1, lesson 3: a key fob to start from, 50 x 25 x 3 mm with a 5 mm hole for the ring
@@ -98,6 +106,8 @@ def files():
     out["lentodata-esimerkki.csv"] = EXAMPLE_DATA
     for name, head in TEMPLATES.items():
         out[name] = head + "\n" + "\n".join(";" * head.count(";") for _ in range(8)) + "\n"
+    out["itsearviointi.csv"] = SELF_HEAD + "\n" + "".join(x + ";" * SELF_HEAD.count(";") + "\n" for x in skills())
+    out["vertaispalaute.csv"] = PEER_HEAD + "\n" + PEER_NOTE + ";;;\n" + ";;;\n" * 8
     return out
 
 
@@ -301,6 +311,12 @@ TEMPLATES = {   # semicolons and decimal commas open in a Finnish spreadsheet; t
     "lentopoytakirja.csv": "Lento / Flight;Drone;Lentäjä / Pilot;Tähystäjä tai turvavastaava / Observer or safety officer;Akku: täysi vai käytetty / Battery: full or used;Kesto (s) / Duration (s);Mitattu arvo ja yksikkö / Measured value and unit;Havainto / Note",
     "testisuunnitelma.csv": "Testi / Test;Mittari tai havainto / Measure or observation;Toisto 1 / Run 1;Toisto 2 / Run 2;Toisto 3 / Run 3;Havainto / Note",
 }
+
+
+SELF_HEAD = ("Osaamislistan kohta / Skill;Tunti 8: osaan itse, avustettuna vai en vielä / Lesson 8: on my own, with help or not yet;"
+             "Tunti 16: osaan itse, avustettuna vai en vielä / Lesson 16: on my own, with help or not yet;Päiväkirjan merkintä / Journal entry")
+PEER_HEAD = "Kenen työ / Whose work;Havainto 1 / Observation 1;Havainto 2 / Observation 2;Kysymys / Question"
+PEER_NOTE = "Vertaispalaute ei vaikuta arviointiin. / Peer feedback does not affect assessment."
 
 
 def main():

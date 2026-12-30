@@ -146,5 +146,13 @@ a["check2-mistake-quarter"] = 2 * CHK_T                       # 10 h read at 180
 # ---------------------------------------------------------------- exit ticket
 a["exit-1"] = 0.5 ** 3                                        # 6 h with T½ = 2 h: 1/8
 
+# ---------------------------------------------------------------- time from the law: stop box (I-131) and transfer task (Tc-99m)
+a["box-t"] = 8.02 * math.log(550 / 100) / LN2                 # 19,7 d
+a["siirto"] = 6.01 * math.log(1200 / 200) / LN2               # 15,5 h
+a["siirto-mistake-no-ln2"] = 6.01 * math.log(6)                # 10,8 h
+a["siirto-mistake-ratio"] = 6.01 * 6                           # 36,1 h
+a["siirto-mistake-linear"] = 6.01 * (1200 - 200) / 600         # 10,0 h
+a["N-co60-1g"] = 1.0 / 60 * 6.022e23                          # 1,0e22 nuclei in 1,0 g of Co-60
+
 if __name__ == "__main__":
     print(json.dumps({k: (round(v, 6) if isinstance(v, float) and abs(v) > 1e-3 else v) for k, v in a.items()}))

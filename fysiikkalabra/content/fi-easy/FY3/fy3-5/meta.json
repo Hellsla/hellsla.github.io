@@ -36,5 +36,11 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-mekaaninen-tyo": "Voiman työ on $W = Fs$, kun voima on liikkeen suuntainen.",
+    "card:fy3-joulen-koe": "Joulen kokeessa mekaaninen työ lämmitti vettä.",
+    "card:fy3-lampoliike": "Lämpötila kertoo, kuinka voimakasta hiukkasten lämpöliike on.",
+    "card:fy2-teho": "Kun teho on tasainen, siirtyvä energia on $E = P\\,t$."
+  }
 }

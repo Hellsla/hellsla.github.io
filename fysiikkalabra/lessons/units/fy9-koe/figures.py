@@ -90,11 +90,11 @@ def hero():
 
 
 STEPS = [
-    (r"\text{Annettu ja kysytty}", r"\text{suureet yksiköineen}"),
+    (r"\text{Annettu ja kysytty}", r"\text{suureet yksikköineen}"),
     (r"\text{Periaate}", r"\text{laki ja miksi se pätee}"),
     (r"\text{Kaava ratkaistuna}", r"\text{kysytty symboleilla}"),
     (r"\text{Muunnokset}", r"\text{perusyksiköihin}"),
-    (r"\text{Sijoitus}", r"\text{luvut yksiköineen}"),
+    (r"\text{Sijoitus}", r"\text{luvut yksikköineen}"),
     (r"\text{Vastaus}", r"\text{yksikkö ja tarkkuus}"),
     (r"\text{Järkevyys}", r"\text{arvio tai vertailu}"),
 ]
@@ -104,8 +104,8 @@ def steps():
     """The seven steps of a complete solution: numbered cards from top to bottom, the step name in ink and what it
     holds in muted grey; all cards the same neutral tint."""
     f = Fig("fy9koe-steps", 452, "Kaavio: täydellisen ratkaisun seitsemän vaihetta allekkain numeroituina kortteina. "
-            "1 Annettu ja kysytty: suureet yksiköineen. 2 Periaate: laki ja miksi se pätee. 3 Kaava ratkaistuna: kysytty "
-            "symboleilla. 4 Muunnokset: perusyksiköihin. 5 Sijoitus: luvut yksiköineen. 6 Vastaus: yksikkö ja tarkkuus. "
+            "1 Annettu ja kysytty: suureet yksikköineen. 2 Periaate: laki ja miksi se pätee. 3 Kaava ratkaistuna: kysytty "
+            "symboleilla. 4 Muunnokset: perusyksiköihin. 5 Sijoitus: luvut yksikköineen. 6 Vastaus: yksikkö ja tarkkuus. "
             "7 Järkevyys: arvio tai vertailu. Korttien välissä on nuolet ylhäältä alas.")
     top, step = 14, 62
     for i, (name, hint) in enumerate(STEPS):

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 90a6fbdd77fbb62b
-SCOPE: delta added-exercise from 2e3722b12ecabffa base 16be6589b711
+CONTENT-HASH: 87026347baa7f6b3
+
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-10-L2-09 — Exact calculation row puts the sentence after the fraction on one line; fine, but the answer-setting is consistent with the set.
+- none
 
 ## Checked
-- Opened fy5-10 open-exercises-L2-1280-9 and -10 (10-19 task, two-part choice and reasoning feedback, full solution). Typography, units and layout fine.
+- Delta: open-exercises-1280, -L2, -L3-1280 (sheets 2–5 opened at 60 % scale).
+- 10-12 (1.50 Hz chain), 10-15 (graph reading sentence), 10-17 (task, table header t (ms), (t; d) points, justification) and 10-19 (reasonableness): consistent, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

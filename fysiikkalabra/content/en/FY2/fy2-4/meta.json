@@ -16,5 +16,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "Energy is conserved and never made from nothing; often some turns into thermal energy.",
+    "card:fy2-teho": "With constant power, energy is power times time: $E = P\\,t$."
+  }
 }

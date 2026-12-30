@@ -61,25 +61,25 @@ $$, close to the result. The emission is only under a quarter of a kilogram per 
 **Reasonableness:** With rounded numbers $200\,\text{g/kWh} \cdot 2 \cdot 10^{6}\,\text{kWh} = 4 \cdot 10^{8}\,\text{g} = 4 \cdot 10^{8} \cdot 10^{-6}\,\text{t} = 400\,\text{t}$, close to the result. With biomass, one kilowatt-hour causes $0.23\,\text{kg}$, and two million kilowatt-hours give $0.23\,\text{kg} \cdot 2 \cdot 10^{6} = 460\,000\,\text{kg} = 460\,000 \cdot 0.001\,\text{t} = 460\,\text{t}$.
 
 ## fy2-8-L2-02
-**Given:** energy $E = 3600\,\text{kWh}$; for coal $e_1 = 820\,\text{g/kWh}$ and for wind power $e_2 = 12\,\text{g/kWh}$
+**Given:** energy $E = 3600\,\text{kWh}$; for coal $e_1 = 820\,\text{g/kWh}$ and for rooftop solar panels $e_2 = 41\,\text{g/kWh}$
 **Find:** decrease in the emission $m_1 - m_2$ in tonnes
 **Principle:** The amount of energy stays the same, only the way of producing it changes. The decrease in the emission is the difference between the old and the new emission, and each emission is the factor times the energy.
 **Formula:** $m_1 = e_1 \cdot E$ and $m_2 = e_2 \cdot E$, so $m_1 - m_2 = e_1 \cdot E - e_2 \cdot E = (e_1 - e_2) \cdot E$
 **Conversions:** The kilowatt-hours cancel, so the result comes out in grams. Finally $1\,\text{g} = 10^{-6}\,\text{t}$.
 **Substitution:** $$
 \begin{aligned}
-m_1 - m_2 &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
+m_1 - m_2 &= (820\,\text{g/kWh} - 41\,\text{g/kWh}) \\
 &\cdot 3600\,\text{kWh} \\
-&= 808\,\text{g/kWh} \\
+&= 779\,\text{g/kWh} \\
 &\cdot 3600\,\text{kWh} \\
-&= 2\,908\,800\,\text{g} \\
-&= 2\,908\,800 \\
+&= 2\,804\,400\,\text{g} \\
+&= 2\,804\,400 \\
 &\cdot 10^{-6}\,\text{t} \\
-&= 2.9088\,\text{t}
+&= 2.8044\,\text{t}
 \end{aligned}
 $$
-**Answer:** $2.9\,\text{t}$, two significant figures like the factors $820\,\text{g/kWh}$ and $12\,\text{g/kWh}$ (rounded medians; the zeros of the energy $3600\,\text{kWh}$ do not show precision).
-**Reasonableness:** With coal the emission is $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2.95\,\text{t}$ and with wind $12 \cdot 3600\,\text{g} = 43\,200\,\text{g} = 43\,200 \cdot 10^{-6}\,\text{t} \approx 0.043\,\text{t}$. With wind the emission is almost zero compared with coal, so the saving is almost the whole emission of coal.
+**Answer:** $2.8\,\text{t}$, two significant figures like the factors $820\,\text{g/kWh}$ and $41\,\text{g/kWh}$ (rounded medians; the zeros of the energy $3600\,\text{kWh}$ do not show precision).
+**Reasonableness:** With coal the emission is $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2.95\,\text{t}$ and with rooftop solar panels $41 \cdot 3600\,\text{g} = 147\,600\,\text{g} = 147\,600 \cdot 10^{-6}\,\text{t} \approx 0.15\,\text{t}$. The emission of the solar panels is only $5\,\%$ of the emission of coal, so the saving is slightly smaller than the emission of coal.
 
 ## fy2-8-L2-03
 **Given:** emission $m = 12\,\text{t}$; emission factor of natural gas $e = 490\,\text{g/kWh}$
@@ -162,14 +162,14 @@ The problem is the strengthening of the phenomenon when carbon dioxide and metha
 **Principle:** Weather is the state of the atmosphere in a given place at a given moment or over a short period. Climate is the long-term average and variation of weather in an area, typically over at least thirty years.
 **Model answer:** Climate is described by the statement according to which the mean temperature in January over the period 1991–2020 is about $-10\,{}^\circ\text{C}$. The other statements tell about a single day, night or week, so they are weather. One cold day or warm week proves nothing about climate, because weather varies a lot around the average of the climate.
 ## fy2-8-L1-08
-**Given:** energy $E = 40\,000\,\text{kWh}$; emission factor of nuclear power $e = 12\,\text{g/kWh}$
-**Find:** emission $m$ in kilograms
-**Principle:** The emission is directly proportional to the energy produced, and the emission factor gives the emission per kilowatt-hour. So the emission is obtained by multiplying the energy by the emission factor.
-**Formula:** $m = e \cdot E$
-**Conversions:** The kilowatt-hours cancel, so the result comes out in grams. Grams are converted into kilograms: $1\,\text{g} = 0.001\,\text{kg}$.
-**Substitution:** $m = 12\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 480\,000\,\text{g} = 480\,000 \cdot 0.001\,\text{kg} = 480\,\text{kg}$
-**Answer:** $480\,\text{kg}$, two significant figures like the emission factor $12\,\text{g/kWh}$.
-**Reasonableness:** With rounded numbers $10\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 400\,000\,\text{g} = 400\,\text{kg}$, close to the result. The same electricity from coal would give $820\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 32\,800\,000\,\text{g} = 32\,800\,\text{kg}$, about $68$ times as much ($820 : 12 \approx 68$).
+**Given:** emission factor of wind power $e_\text{w} = 12\,\text{g/kWh}$; emission factor of coal power $e_\text{c} = 820\,\text{g/kWh}$; coal electricity $E_\text{c} = 1\,\text{kWh}$
+**Find:** the wind electricity $E_\text{w}$ with the same emission
+**Principle:** The emission is the product of the emission factor and the energy, and the two emissions are set equal.
+**Formula:** $m = eE$, so $e_\text{w} E_\text{w} = e_\text{c} E_\text{c}$ and $E_\text{w} = \dfrac{e_\text{c} E_\text{c}}{e_\text{w}}$
+**Conversions:** Not needed: both factors are in grams per kilowatt-hour.
+**Substitution:** $E_\text{w} = \dfrac{820\,\text{g/kWh} \cdot 1\,\text{kWh}}{12\,\text{g/kWh}} = 68.3\,\text{kWh}$
+**Answer:** $68\,\text{kWh}$, two significant figures like the emission factor $12\,\text{g/kWh}$.
+**Reasonableness:** The emission factor of coal electricity is nearly $70$ times that of wind electricity. Check: $12\,\text{g/kWh} \cdot 68\,\text{kWh} = 816\,\text{g}$, close to the $820\,\text{g}$ of one coal kilowatt-hour.
 
 ## fy2-8-L2-05
 **Given:** the concentration in $2005$ is $c_1 = 380\,\text{ppm}$ and in $2020$ $c_2 = 414\,\text{ppm}$; the model is a straight line over the period $2005$–$2020$ (source: NOAA, Mauna Loa yearly averages, rounded)
@@ -235,7 +235,7 @@ c(2040) &= 414\,\text{ppm} \\
 \end{aligned}
 $$
 c) The rate of growth of the whole data is $k = (414 - 317)\,\text{ppm} : 60\,\text{a} = 97\,\text{ppm} : 60\,\text{a} \approx 1.6\,\text{ppm/a}$, and the prediction is $414\,\text{ppm} + 1.6\,\text{ppm/a} \cdot 20\,\text{a} \approx 414\,\text{ppm} + 32\,\text{ppm} = 446\,\text{ppm}$.
-**Answer:** b) The prediction for $2040$ is about $458\,\text{ppm}$, three significant figures. c) The line of the whole data would give about $446\,\text{ppm}$, that is, $12\,\text{ppm}$ less.
+**Answer:** b) The concentration increases by $44\,\text{ppm}$, so the prediction for $2040$ is about $458\,\text{ppm}$. c) The line of the whole data would give about $446\,\text{ppm}$, that is, $12\,\text{ppm}$ less.
 **Reasonableness:** The change of the last period $44\,\text{ppm}$ is twice the change of the first period $22\,\text{ppm}$. The prediction $458\,\text{ppm}$ is larger than the present $414\,\text{ppm}$, as it should be for a growing concentration.
 **Conclusion:** The points of the table are not on the same line; the rate of growth has increased in every period ($1.1$, $1.6$ and $2.2\,\text{ppm/a}$), so the growth is accelerating.
 
@@ -372,7 +372,7 @@ b) At 08:00: $m = 13.7\,\text{g/kWh} \cdot 10\,\text{kWh} = 137\,\text{g}$
 b) At 10:00: $m = 15.0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 
 **Answer:** b) At 10:00 the emission is $m = 150\,\text{g}$, three significant figures as in the estimate $15.0\,\text{g/kWh}$ ($10\,\text{kWh}$ is an exact value set by the task). At 01:00 the emission is $98\,\text{g}$ and at 08:00 $137\,\text{g}$. a) The share of wind power is $59.7\,\%$, $53.4\,\%$ and $50.7\,\%$.
-**Reasonableness:** With round numbers $15 \cdot 10 = 150\,\text{g}$. For comparison, coal electricity ($820\,\text{g/kWh}$, the lesson's table) would give $8200\,\text{g}$, about $55$ times more, so Finnish electricity is very low in emissions at these moments. The direction is right: when the share of wind power decreases, $e$ grows.
+**Reasonableness:** With round numbers $15 \cdot 10 = 150\,\text{g}$. For comparison, coal electricity ($820\,\text{g/kWh}$, the lesson's table) would give $8200\,\text{g}$. The value $820$ is a life-cycle value and Fingrid's estimate is not, so an exact factor cannot be calculated, but Finnish electricity is very low in emissions at these moments. The direction is right: when the share of wind power decreases, $e$ grows.
 **Conclusion:** a) When the share of wind power is largest ($59.7\,\%$), the emission estimate of consumed electricity is smallest ($9.8\,\text{g/kWh}$), and when the share is smallest ($50.7\,\%$), the estimate is largest ($15.0\,\text{g/kWh}$).
 
 c) A wind turbine burns no fuel, so its emission during operation is practically zero (even its life-cycle factor is only $11\text{–}12\,\text{g/kWh}$). Fingrid's estimate is not a life-cycle estimate, so the larger the part of the electricity that is wind, the smaller the average emission estimate $e$. From three moments we see a connection but not all the causes, because the estimate is an average of the whole production and import.
@@ -434,7 +434,7 @@ The emission of the power plant alone would therefore underestimate the emission
 
 e) The claim does not hold. The table has only two years, $2000$ and $2025$, so it shows the total change but not what happened in the years between.
 
-The development may have been steady, but also sudden, for example with a new power plant or the weather (wind, water), and the emission factor may have grown in some years. To show steadiness every year would be needed, which the page shows.
+The development may have been steady, but also sudden, for example with a new power plant or the weather (wind, water), and the emission factor may have grown in some years. To show that the decrease was steady, the values for every year would be needed; the page shows them.
 
 The number also concerns only electricity, not all energy use, for example transport and heating.
 

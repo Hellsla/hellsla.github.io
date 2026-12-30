@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "nimi": "Massa ja energia",
+ "variantit": {
+  "defekti": {
+   "tilanne": {
+    "reaktio": "Ydinreaktiossa massa pienenee määrällä $\\Delta m={{dm}}\\,\\text{u}$. Käytä arvoa $1\\,\\text{u}\\cdot c^{2}=931{,}5\\,\\text{MeV}$.",
+    "fuusio": "Fuusioreaktiossa syntyvien hiukkasten yhteismassa on $\\Delta m={{dm}}\\,\\text{u}$ pienempi kuin lähtöytimien. Käytä arvoa $1\\,\\text{u}\\cdot c^{2}=931{,}5\\,\\text{MeV}$.",
+    "alfa": "Alfahajoamisessa tytärytimen ja alfahiukkasen yhteismassa on $\\Delta m={{dm}}\\,\\text{u}$ pienempi kuin emoytimen. Käytä arvoa $1\\,\\text{u}\\cdot c^{2}=931{,}5\\,\\text{MeV}$."
+   },
+   "kysymys": "Kuinka paljon energiaa vapautuu yksikössä $\\text{MeV}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta m={{dm}}\\,\\text{u}$ ja $1\\,\\text{u}\\cdot c^{2}=931{,}5\\,\\text{MeV}$. Kysytty: vapautuva energia $E$.",
+    "**Periaate.** Massan ja energian ekvivalenssin mukaan massan pienenemistä vastaava energia vapautuu reaktiossa.",
+    "**Kaava.** $E=\\Delta m\\,c^{2}$",
+    "**Muunnokset.** Massa on atomimassayksikköinä, joten sijoitetaan yksikön paikalle $1\\,\\text{u}\\cdot c^{2}$. Tekijä $c^{2}$ on tällöin mukana.",
+    "**Sijoitus.** $E={{dm}}\\cdot931{,}5\\,\\text{MeV}$",
+    "**Vastaus.** $E={{a}}\\,\\text{MeV}$. Massan muutoksessa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: yhden atomimassayksikön suuruinen massa vastaa lähes gigaelektronivolttia, joten tuhannesosat antavat megaelektronivoltteja."
+   ]
+  },
+  "teho-massa": {
+   "tilanne": {
+    "pieni": "Ydinvoimalassa pienen painevesireaktorin lämpöteho on ${{P}}\\,\\text{GW}$, ja reaktori käy tällä teholla ${{t}}\\,\\text{d}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "keski": "Ydinvoimalassa kiehutusvesireaktorin lämpöteho on ${{P}}\\,\\text{GW}$, ja reaktori käy tällä teholla ${{t}}\\,\\text{d}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "suuri": "Ydinvoimalassa suuren painevesireaktorin lämpöteho on ${{P}}\\,\\text{GW}$, ja reaktori käy tällä teholla ${{t}}\\,\\text{d}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka monta grammaa polttoaineen massa pienenee tänä aikana?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{GW}$, $t={{t}}\\,\\text{d}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$. Kysytty: massan pieneneminen $\\Delta m$.",
+    "**Periaate.** Reaktorin tuottama energia on teho kertaa aika. Tämä energia vastaa massan pienenemistä.",
+    "**Kaava.** $\\begin{aligned}E&=Pt\\\\E&=\\Delta m\\,c^{2}\\\\\\Delta m&=\\dfrac{Pt}{c^{2}}\\end{aligned}$",
+    "**Muunnokset.** $1\\,\\text{GW}=10^{9}\\,\\text{W}$ ja $1\\,\\text{d}=86\\,400\\,\\text{s}$. Tulos on kilogrammoina ja muunnetaan grammoiksi.",
+    "**Sijoitus.** $\\begin{aligned}E&={{P}}\\cdot10^{9}\\,\\text{W}\\\\&\\quad\\cdot{{t}}\\cdot86\\,400\\,\\text{s}\\\\\\Delta m&=\\dfrac{E}{(2{,}998\\cdot10^{8}\\,\\text{m/s})^{2}}\\end{aligned}$",
+    "**Vastaus.** $\\Delta m={{a}}\\,\\text{g}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Gigawattiluokan reaktorissa polttoaineen massa pienenee vain grammoja tai satoja grammoja kuukausissa, koska $c^{2}$ on valtava."
+   ]
+  },
+  "teho-aika": {
+   "tilanne": {
+    "pieni": "Ydinvoimalassa pienen painevesireaktorin lämpöteho on ${{P}}\\,\\text{GW}$. Polttoaineen massa pienenee ydinreaktioissa yhteensä ${{dm}}\\,\\text{g}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "keski": "Ydinvoimalassa kiehutusvesireaktorin lämpöteho on ${{P}}\\,\\text{GW}$. Polttoaineen massa pienenee ydinreaktioissa yhteensä ${{dm}}\\,\\text{g}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "suuri": "Ydinvoimalassa suuren painevesireaktorin lämpöteho on ${{P}}\\,\\text{GW}$. Polttoaineen massa pienenee ydinreaktioissa yhteensä ${{dm}}\\,\\text{g}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka monessa vuorokaudessa massa pienenee näin paljon, kun teho pysyy samana?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{GW}$, $\\Delta m={{dm}}\\,\\text{g}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$. Kysytty: aika $t$.",
+    "**Periaate.** Massan pienenemistä vastaava energia tuotetaan vakioteholla, joten energia on sekä $\\Delta m\\,c^{2}$ että $Pt$.",
+    "**Kaava.** $\\begin{aligned}Pt&=\\Delta m\\,c^{2}\\\\t&=\\dfrac{\\Delta m\\,c^{2}}{P}\\end{aligned}$",
+    "**Muunnokset.** $1\\,\\text{g}=10^{-3}\\,\\text{kg}$, $1\\,\\text{GW}=10^{9}\\,\\text{W}$ ja $1\\,\\text{d}=86\\,400\\,\\text{s}$.",
+    "**Sijoitus.** $\\begin{aligned}E&={{dm}}\\cdot10^{-3}\\,\\text{kg}\\\\&\\quad\\cdot(2{,}998\\cdot10^{8}\\,\\text{m/s})^{2}\\\\t&=\\dfrac{E}{ {{P}}\\cdot10^{9}\\,\\text{W} }\\cdot\\dfrac{1\\,\\text{d}}{86\\,400\\,\\text{s}}\\end{aligned}$",
+    "**Vastaus.** $t={{a}}\\,\\text{d}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: suurempi teho kuluttaa saman massan lyhyemmässä ajassa, ja suurempi massan muutos vie pidemmän ajan."
+   ]
+  }
+ },
+ "virheet": {
+  "defekti-jaettu": "Massan muutos on jaettu luvulla. Energia saadaan kertomalla, koska $1\\,\\text{u}\\cdot c^{2}=931{,}5\\,\\text{MeV}$.",
+  "defekti-kilo": "Tulos on kiloelektronivoltteina. Kun käytät lukua megaelektronivoltteina, tuhannella ei kerrota.",
+  "defekti-kaannetty": "Jakolasku on väärin päin. Energia kasvaa massan muutoksen mukana, joten kerrotaan massan muutos vakiolla.",
+  "teho-massa-ilman-nelioa": "Valon nopeutta ei ole korotettu toiseen. Energian ja massan yhteys on $E=\\Delta m\\,c^{2}$.",
+  "teho-massa-tunnit": "Vuorokaudet on kerrottu luvulla 3600, joka on yhden tunnin sekuntimäärä. Vuorokaudessa on $86\\,400\\,\\text{s}$.",
+  "teho-massa-kg": "Tulos on kilogrammoina. Kysytty yksikkö on gramma, joten muunna kilogrammat grammoiksi.",
+  "teho-aika-g": "Massa on sijoitettu grammoina. Energian laskussa massan pitää olla kilogrammoina.",
+  "teho-aika-sekunnit": "Tulos on sekunteina. Muunna se vuorokausiksi: $1\\,\\text{d}=86\\,400\\,\\text{s}$.",
+  "teho-aika-ilman-nelioa": "Valon nopeutta ei ole korotettu toiseen. Energian ja massan yhteys on $E=\\Delta m\\,c^{2}$.",
+  "teho-aika-tunnit": "Sekunnit on muunnettu tunneiksi, mutta kysytty yksikkö on vuorokausi."
+ }
+}

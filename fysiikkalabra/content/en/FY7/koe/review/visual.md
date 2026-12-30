@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: d3fc9adc02d29689
+CONTENT-HASH: 03a428263abfe7e2
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md headings — source headings `### Yleisiä virheitä` and `### Hyväksytään myös` are Finnish; the built English page shows no Finnish (source hygiene only).
-- [Minor] fy7-k2 graph — the error bars are short blue ticks beside a black fit line; they read well, but the description could say what the bar size means (measurement uncertainty of $r^2$). Same as the Finnish.
-- [Minor] tasks.json / solutions.md — `$q\overline{v} \times \overline{B}$` is a vector cross product, so `\times` is correct there and not a notation finding.
+- [Minor] Part headings (page at 390 px): "answer every item, at most 20 p." and "answer 2 of 4 tasks" start in lower case. Capitalise the shared English string.
+- [Minor] "Exam score" note: "Skills from chapters" does not match the label "Skills from the chapters". Use the label.
+- [Minor] solutions.md k1 e: "(the potential energy that decreases as it falls, when, after a short start, …)" is hard to read. "(after a short start the speed is almost constant, so the decreasing potential energy) is changed into …".
+- [Minor] k7 data table at 390 px: the temperature column is small grey header type while the wavelengths are full size. Style both columns as data (shared table component).
+- [Minor] solutions.md k2 b, Reasonableness: the nested unit fraction 1/(T²·m²/V) is very small on a phone. Write it in display size.
 
 ## Checked
-- Finnish captures only (the tool cannot capture the English exam, so these are the layout reference): fig-1 to fig-4 at 390 px (flux graph, k2 graph with error bars, generator voltage graph, k7 Wien graph). Axes, units, ticks and the marked read-off points are legible and nothing is clipped.
-- English figure texts: figures.json (all four aria-labels translated, decimal point, units correct) and the SVG labels in solutions.md (LaTeX, English axis titles, `(80; 1.4)`-style point labels).
-- Built page preview/en/FY7-koe.html: `lang="en"`, no katex-error, no decimal comma, no `\div`, headings and exam structure read in English; first 5 000 characters of the visible text read as prose.
-- tasks.json and solutions.md scanned for plain-text quantities (only aria-labels and SVG attributes match), `{,}` leftovers and `\times`.
-- Not opened: English-specific screenshots (none exist), so the English layout rests on the Finnish captures and the shared components. I did not open every Finnish stage capture.
-- Hash run at the start and at the end: d3fc9adc02d29689.
+- `screenshot.py` has no `--lang` for exams, so I captured preview/en/FY7-koe.html myself (scratchpad, this build).
+- 390 px, every box open: contact sheets 1–13 (whole page: tasks, criteria, model answers, score).
+- 1280 px: contact sheets 1 and 4.
+- Figures: all four at 390 px (flux, r², voltage, Wien).
+- No KaTeX errors, page errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

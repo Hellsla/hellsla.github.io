@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 525436d49c3063f1
+CONTENT-HASH: 7f4b14de5ebb804c
 
 ## Blocking
 
 ## Polish
-- The question now asks which combinations "can exist as free particles", and the solution answers with meson/baryon. This follows the definitions earlier in the chapter (hadron, baryon, meson), but the lesson never says outright that only hadrons are found free (colour confinement). One sentence in the theory would let the student reason to the answer instead of recalling it.
-- Add "(meson or baryon)" or a hint that free particles are hadrons if the box is meant as a quick check.
-
-## Vanhan sisällön löydökset
-None.
+- inquiry.json:140 (solution of "kvarkit") — "exact because the charges are whole numbers, and there are three decimals" is muddled — "**Answer:** $+0.667\,e$, the exact value $+\tfrac{2}{3}e$ rounded to three decimals."
+- lesson.md:155 — paragraph over 120 words, and its last sentence repeats the list above — delete "The mediator of gravity, the graviton, has not been observed, and gravity is not part of the Standard Model." and break before "The **strong interaction**".
 
 ## Checked
-batch delta review: "Pysähdy ja mieti" wording; charges unchanged and correct, the answer no longer wrongly implies a detector cannot see $ud$, the new reasoning fits the chapter's hadron text.
+- Full packet read: hook, predictions, data tasks, conclusion, theory, staged example and exit ticket form a followable path.
+- Captures (contact sheets 1–3): figures legible and labelled, colour not alone.
+- Error task, pion transfer and checks repair misconceptions.
+- Exercises: separate report. Hash unchanged.

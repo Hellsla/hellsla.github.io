@@ -79,7 +79,7 @@ $$
 ## fy3-6-L2-01
 **Given:** hot water $m_1 = 160\,\text{g}$, $T_1 = 95\,{}^\circ\text{C}$; cold water $m_2 = 40\,\text{g}$, $T_2 = 8.0\,{}^\circ\text{C}$; both are water, no heat losses
 **Find:** the equilibrium temperature $T$
-**Principle:** Energy is conserved: when no heat is transferred to the mug or the air, the heat given out by the hot water is equal to the heat received by the cold water. At the end both have the same temperature $T$.
+**Principle:** No heat is transferred to the mug or the air, so by conservation of energy the heat given out by the hot water is equal to the heat received by the cold water. At the end both have the same temperature $T$.
 **Formula:** $$\begin{aligned} Q_\text{out} &= Q_\text{in} \\
 Q &= c m \Delta T \\
 c m_1 (T_1 - T) &= c m_2 (T - T_2) \\
@@ -98,7 +98,7 @@ $$
 ## fy3-6-L2-02
 **Given:** power $P = 100\,\text{W}$, mass of the object $m = 0.50\,\text{kg}$, temperature as a function of time in the graph; all the energy of the heater is transferred to the object
 **Find:** the specific heat capacity of the metal $c$
-**Principle:** Energy is conserved: when all the energy of the heater is transferred to the object, the energy $Pt$ supplied by the heater in the time $t$ is equal to the heat needed to heat the object, $cm\Delta T$. The graph gives the time and the change in temperature.
+**Principle:** All the energy of the heater is transferred to the object, so by conservation of energy the energy $Pt$ supplied by the heater in the time $t$ is equal to the heat needed to heat the object, $cm\Delta T$. The graph gives the time and the change in temperature.
 **Reading the graph:** The line starts at the grid intersection $(0\,\text{s};\ 20\,{}^\circ\text{C})$ and ends at the intersection $(180\,\text{s};\ 60\,{}^\circ\text{C})$. So the heating time is $t = 180\,\text{s} - 0\,\text{s} = 180\,\text{s}$ and the change in temperature is $\Delta T = 60\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 40\,\text{K}$.
 **Formula:** $$\begin{aligned} E &= P t \\
 Q &= c m \Delta T \\
@@ -146,10 +146,10 @@ $$
 **Reasonableness:** The heat capacity of the water is about 7.5 times that of the ladle, so the ladle cools by about $68\,\text{K}$ but the water warms by only about $9\,\text{K}$. The mean of the temperatures, $56.5\,{}^\circ\text{C}$, would be wrong.
 
 ## fy3-6-L2-05
-**Given:** $m = 0.50\,\text{kg}$, $P = 100\,\text{W}$; the ends of the line $(0\,\text{s};\ 20.0\,{}^\circ\text{C})$ and $(300\,\text{s};\ 34.5\,{}^\circ\text{C})$; all the energy of the resistor is transferred to the liquid
+**Given:** $m = 0.50\,\text{kg}$, $P = 100\,\text{W}$; the ends of the line $(0\,\text{s};\ 20.0\,{}^\circ\text{C})$ and $(300\,\text{s};\ 34.2\,{}^\circ\text{C})$; all the energy of the resistor is transferred to the liquid
 **Find:** the specific heat capacity of the liquid $c$ in $\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Principle:** At constant power the quantity of heat transferred to the liquid is $Q = P t$. When the phase does not change, $Q = c m \Delta T$, so $P t = c m \Delta T$.
-**Reading the graph:** The points lie close to the line: the line gives $25.8\,{}^\circ\text{C}$ at $120\,\text{s}$ and $31.6\,{}^\circ\text{C}$ at $240\,\text{s}$, as in the table. The ends of the line give the change in temperature $\Delta T = 34.5\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 14.5\,\text{K}$ in the time $\Delta t = 300\,\text{s}$, so the slope is $\dfrac{\Delta T}{\Delta t} = \dfrac{14.5\,\text{K}}{300\,\text{s}} = 0.0483\,\tfrac{\text{K}}{\text{s}}$.
+**Reading the graph:** The points lie close to the line: the line gives $25.7\,{}^\circ\text{C}$ at $120\,\text{s}$ and $31.4\,{}^\circ\text{C}$ at $240\,\text{s}$, and the table has $25.6\,{}^\circ\text{C}$ and $31.3\,{}^\circ\text{C}$. The ends of the line give the change in temperature $\Delta T = 34.2\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 14.2\,\text{K}$ in the time $\Delta t = 300\,\text{s}$, so the slope is $\dfrac{\Delta T}{\Delta t} = \dfrac{14.2\,\text{K}}{300\,\text{s}} = 0.04733\,\tfrac{\text{K}}{\text{s}}$.
 **Formula:** $$\begin{aligned} E &= P \Delta t \\
 Q &= c m \Delta T \\
 Q &= E \\
@@ -159,20 +159,20 @@ c &= \dfrac{P \Delta t}{m \Delta T} \\
 \end{aligned}
 $$
 **Conversions:** The power $100\,\text{W} = 100\,\tfrac{\text{J}}{\text{s}}$ and the time in seconds are in SI units, so no conversions are needed. The change in temperature is the same in degrees Celsius and in kelvins.
-**Substitution:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0.50\,\text{kg} \cdot 0.0483\,\tfrac{\text{K}}{\text{s}}} = 4138\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
-**Answer:** $4100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, two significant figures as in the mass $0.50\,\text{kg}$.
+**Substitution:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0.50\,\text{kg} \cdot 0.04733\,\tfrac{\text{K}}{\text{s}}} = 4225\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
+**Answer:** $4200\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, two significant figures as in the mass $0.50\,\text{kg}$.
 
 b) The liquid is water, because the table value $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ differs from the result by only about $1\,\%$, and the values of the other substances in the table ($2100$ or less) are not close.
 
 c) Heat losses can be reduced with insulation and a lid on the calorimeter: then heat does not escape to the surroundings and the liquid does not evaporate, so a larger share of the energy of the resistor raises the temperature of the liquid and $c$ does not come out too large.
 
-**Reasonableness:** Energy balance: the resistor gives $100\,\text{W} \cdot 300\,\text{s} = 30\,000\,\text{J}$, and the liquid receives $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.50\,\text{kg} \cdot 14.5\,\text{K} = 30\,378\,\text{J}$. The numbers differ by about $1\,\%$, which is the size of the scatter of the measurements, so the losses in this interval are small.
+**Reasonableness:** Energy balance: the resistor gives $100\,\text{W} \cdot 300\,\text{s} = 30\,000\,\text{J}$, and the liquid receives $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.50\,\text{kg} \cdot 14.2\,\text{K} = 29\,749\,\text{J}$. The difference is about $1\,\%$, so the losses in this interval are small, and the calculated $c$ is slightly greater than the table value.
 
 ## fy3-6-L2-06
 **Given:** in each $m = 0.40\,\text{kg}$, the same power $P$ and the same time; in $120\,\text{s}$ the temperature of liquid A rises from $20.0\,{}^\circ\text{C}$ to $38.1\,{}^\circ\text{C}$ and that of liquid B from $20.0\,{}^\circ\text{C}$ to $29.0\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ for water
 **Find:** a) which liquid is water; b) the specific heat capacity of the oil $c_\text{oil}$
 **Principle:** The same power in the same time gives both liquids the same quantity of heat $Q$, and the masses are the same. Since $Q = c m \Delta T$, the product $c\,\Delta T$ is the same for both, so the liquid with the greater $c$ warms less.
-**Reading the graph:** The temperatures in the table rise steadily: liquid A warms by about $4.5\,\text{K}$ and liquid B by about $2.3\,\text{K}$ in each $30\,\text{s}$ interval. So in the whole $120\,\text{s}$ the changes are $\Delta T_\text{A} = 38.1\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 18.1\,\text{K}$ and $\Delta T_\text{B} = 29.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 9.0\,\text{K}$. Liquid B warms more slowly, so B is water and A is oil.
+**Reading the table:** The temperatures in the table rise steadily: liquid A warms by about $4.5\,\text{K}$ and liquid B by about $2.3\,\text{K}$ in each $30\,\text{s}$ interval. So in the whole $120\,\text{s}$ the changes are $\Delta T_\text{A} = 38.1\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C}$ that is $18.1\,\text{K}$ and $\Delta T_\text{B} = 29.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C}$ that is $9.0\,\text{K}$. Liquid B warms more slowly, so B is water and A is oil.
 **Formula:** $$\begin{aligned} Q_\text{oil} &= Q_\text{w} \\
 Q &= c m \Delta T \\
 c_\text{oil} m \Delta T_\text{A} &= c_\text{w} m \Delta T_\text{B} \\
@@ -198,7 +198,7 @@ T &= \dfrac{\begin{array}{c} c_\text{c} m_\text{c} T_\text{c} \\ + c_\text{w} m_
 \end{aligned}
 $$
 **Conversions:** The heat capacities are $c_\text{c} m_\text{c} = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.20\,\text{kg} = 77\,\tfrac{\text{J}}{\text{K}}$ and $c_\text{w} m_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.50\,\text{kg} = 2095\,\tfrac{\text{J}}{\text{K}}$. The temperatures can be substituted in degrees Celsius, because the result is a weighted mean.
-**Substitution:** The numerator is $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\text{J}$ and the denominator $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, so $T = \dfrac{49\,600\,\text{J}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22.84\,{}^\circ\text{C}$
+**Substitution:** The numerator is $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}$ and the denominator $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, so $T = \dfrac{49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22.84\,{}^\circ\text{C}$
 **Answer:** $23\,{}^\circ\text{C}$, two significant figures as in the mass $0.20\,\text{kg}$ and the temperature $20\,{}^\circ\text{C}$.
 **Reasonableness:** The result is between the initial temperatures and only about $2.8\,\text{K}$ above the initial temperature of the water. Energy balance: the copper gives out $77\,\tfrac{\text{J}}{\text{K}} \cdot 77.2\,\text{K} \approx 5.9\,\text{kJ}$ and the water receives $2095\,\tfrac{\text{J}}{\text{K}} \cdot 2.84\,\text{K} \approx 5.9\,\text{kJ}$. The student's $60\,{}^\circ\text{C}$ would require the water to receive $2095\,\tfrac{\text{J}}{\text{K}} \cdot 40\,\text{K} = 84\,\text{kJ}$, but the copper can give out at most $77\,\tfrac{\text{J}}{\text{K}} \cdot 80\,\text{K} \approx 6\,\text{kJ}$.
 
@@ -211,11 +211,9 @@ Line 2: $Q = c m \Delta T$ is correct, because the state of matter of the plate 
 
 Line 3: $450 \cdot 3.0 = 1350$ and $1350 \cdot (-180) = -243\,000$, so $Q = -243\,000\,\text{J}$ is correct.
 
-Line 4 is wrong, because a negative amount of heat is possible: it tells that the plate gives out energy.
+Line 4 is correct: a negative amount of heat means that the plate gives out energy, so the plate gives out $243\,\text{kJ}$ to the surroundings.
 
-Correct: the plate gives out $243\,\text{kJ}$ to the surroundings.
-
-Check: the plate cools, so its internal energy decreases and it cannot receive energy at the same time. The correct answer is line 4.
+Check: the plate cools, so its internal energy decreases and energy is transferred from the plate to the surroundings. There is no error in the calculation.
 
 ## fy3-6-L3-01
 **Given:** water $m_\text{w} = 20\,\text{kg}$, $T_\text{w} = 10\,{}^\circ\text{C}$, target $T = 40\,{}^\circ\text{C}$, $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; stones $T_\text{s} = 300\,{}^\circ\text{C}$, $c_\text{s} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; no losses and no vaporisation
@@ -252,7 +250,8 @@ $$
 **Find:** the volume of sand $V_\text{s}$ that stores as much energy as the water store
 **Principle:** When the heat $Q = c m \Delta T$ is transferred to the store, its internal energy increases by the same amount, and when it cools it gives out the same energy. When $Q$ and $\Delta T$ are the same, the heat capacities $c m$ are the same. The volume is obtained from the mass with the help of the density.
 **Formula:** $$\begin{aligned} Q_\text{s} &= Q_\text{w} \\
-c_\text{s} m_\text{s} \Delta T &= c_\text{w} m_\text{w} \Delta T \qquad (Q = c m \Delta T) \\
+c_\text{s} m_\text{s} \Delta T &= c_\text{w} m_\text{w} \Delta T \\
+&{}\qquad (Q = c m \Delta T) \\
 m_\text{s} &= \dfrac{c_\text{w} m_\text{w}}{c_\text{s}} \\
 \rho_\text{s} &= \dfrac{m_\text{s}}{V_\text{s}} \\
 V_\text{s} &= \dfrac{m_\text{s}}{\rho_\text{s}}
@@ -265,9 +264,9 @@ $$
 
 ## fy3-6-L3-04
 **Given:** water $m = 0.50\,\text{kg}$, $P = 200\,\text{W}$; from the table the temperatures $20.0\,{}^\circ\text{C}$ ($0\,\text{s}$), $25.6\,{}^\circ\text{C}$ ($60\,\text{s}$), $56.8\,{}^\circ\text{C}$ ($480\,\text{s}$) and $63.6\,{}^\circ\text{C}$ ($600\,\text{s}$); from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
-**Find:** a) $c$ from the first minute; b) the reason for the curvature of the graph; c) the mean power of the heat loss $P_\text{loss}$ in the interval $480\text{–}600\,\text{s}$ in watts
+**Find:** a) $c$ from the first minute; b) the reason why the temperature rise slows down; c) the mean power of the heat loss $P_\text{loss}$ in the interval $480\text{–}600\,\text{s}$ in watts
 **Principle:** The energy given by the resistor is $P t$. It is divided between the warming of the water $c m \Delta T$ and the heat loss to the surroundings, so $P t = c m \Delta T + P_\text{loss} t$. When the losses are negligible, all the energy heats the water.
-**Reading the graph:** In the first minute the temperature rises by $25.6\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 5.6\,\text{K}$. In the interval $480\text{–}600\,\text{s}$ the rise is $63.6\,{}^\circ\text{C} - 56.8\,{}^\circ\text{C} = 6.8\,\text{K}$ in $120\,\text{s}$.
+**Reading the table:** In the first minute the temperature rises by $25.6\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 5.6\,\text{K}$. In the interval $480\text{–}600\,\text{s}$ the rise is $63.6\,{}^\circ\text{C} - 56.8\,{}^\circ\text{C} = 6.8\,\text{K}$ in $120\,\text{s}$.
 **Formula:** $$\begin{aligned} E &= P t \\
 Q &= c m \Delta T \\
 E &= Q \\
@@ -287,9 +286,9 @@ a) The first minute gives $c \approx 4300\,\tfrac{\text{J}}{\text{kg}\cdot\text{
 
 b) The power is constant, but the rise in temperature falls from $5.6\,\text{K}$ to $3.4\,\text{K}$ per minute, because the warmer water and vessel give out more and more heat to the surroundings.
 
-At the start the losses are small, so $c$ should be fitted to the beginning of the graph, where the energy of the resistor heats almost entirely the water.
+At the start the losses are small, so $c$ should be determined from the beginning of the measurement, where the energy of the resistor heats almost entirely the water.
 
-**Reasonableness:** The loss power is about $41\,\%$ of the $200\,\text{W}$ power of the resistor, and the curve bending towards the end fits this.
+**Reasonableness:** The loss power is about $41\,\%$ of the $200\,\text{W}$ power of the resistor, and the warming slowing down towards the end fits this.
 
 The difference in temperature from the room is on average $60.2\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} \approx 40\,\text{K}$ in the interval, so the loss is about $81\,\text{W} : 40\,\text{K} \approx 2\,\text{W/K}$, which is of the order of magnitude of an ordinary open vessel.
 
@@ -311,7 +310,7 @@ In the same way for the other intervals: the quantities of heat are $16.2$, $12.
 
 c) All six values of $k$ are between $0.58\ldots 0.61\,\tfrac{\text{W}}{\text{K}}$, that is, within $3\,\%$ of their mean, although the power falls from $36.7\,\text{W}$ to $8.59\,\text{W}$.
 
-The model fits the measurements well; the small differences come from the $0.1\,{}^\circ\text{C}$ precision of the temperature readings.
+The model fits the measurements well; the small differences come from measurement uncertainty.
 
 The cooling slows down because the power given out is directly proportional to the difference in temperature from the room: as the temperature of the water falls, the difference becomes smaller and the power falls in the same ratio.
 
@@ -342,7 +341,7 @@ The cooling slows down because the power given out is directly proportional to t
 
 $$\begin{aligned} Q &= cm\Delta T \\ &= 4.182\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \\ &\cdot 28\,\text{K} \\ &= 17\,564\,\text{kJ} \end{aligned}$$
 
-That is $1.8 \cdot 10^{7}\,\text{J}$. The factor $1.8$ is below $3$, so the order of magnitude is $10^{7}\,\text{J}$.
+That is $1.8 \cdot 10^{7}\,\text{J}$. The factor $1.8$ is below the limit $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{7}\,\text{J}$.
 
 **Answer:** $10^{7}\,\text{J}$.
 

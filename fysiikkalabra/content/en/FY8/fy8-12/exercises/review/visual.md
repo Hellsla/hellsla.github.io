@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 43c972323ddebaa0
+CONTENT-HASH: dbb974f2247c97bf
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md, L3-07 Formula — the nested fraction $\dfrac{\ln R_0/R}{\ln 2}$ is set small in the aligned block; acceptable, untouched layout.
-- [Minor] solutions.md — units as stacked fractions in running text (carried over, untouched text).
-- [Minor] No true 390 px capture of opened solutions; phone wrapping rests on check_layout.py.
+- [Minor] solutions.md, fy8-12-L2-09 Answer — the page boxes $140\,\text{min}^{-1}$ and starts the next paragraph "That is, pulses per minute (141.4 is accepted too), …", a fragment — write "**Answer:** $140\,\text{min}^{-1}$ ($141.4$ is accepted too). The unit $\text{min}^{-1}$ means pulses per minute. Two significant figures, like …".
 
 ## Checked
-- Diff read: only decimal commas changed to decimal points in two solutions (L2-09 and L3-07), as required for English.
-- Opened fy8-12-open-exercises-L2-1280-12 (substitution rows aligned, 2.5 and 0.17678, answer box) and fy8-12-open-exercises-L3-1280-13 (formula block, substitution chain, 67.73 → 68, reasonableness): no clipping, consistent decimal point, units upright with thin spaces.
-- Captures are newer than solutions.md; no figure changed.
+- Delta only: fy8-12-L2-09 (task 12-18), solution open; own element capture of preview/en/fy8-12.html at 390 px.
+- Seen: task text, graph, answer field with min⁻¹, boxed answer 140 min⁻¹, the reworded precision sentence, Järkevyys; rows stack, nothing clipped, no KaTeX errors, page width equals the viewport.
+- Other cards and figures not re-opened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

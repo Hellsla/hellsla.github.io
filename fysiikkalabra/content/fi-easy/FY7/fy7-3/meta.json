@@ -36,5 +36,10 @@
       "term": "sähkömagneetti",
       "explain": "Käämi, jonka sisällä on rautasydän. Se on magneetti vain silloin, kun käämissä kulkee virta."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-magneettikentta": "Kompassin N-pää näyttää kentän suunnan. Magneetin ulkopuolella viivat kulkevat N→S.",
+    "card:fy6-sahkovirta": "Ulkoisessa piirissä virran $I$ sovittu suunta on plusnavasta miinusnapaan.",
+    "card:fy1-kulmakerroin": "Kulmakerroin on $\\Delta y / \\Delta x$. Yksikkö tulee akseleista."
+  }
 }

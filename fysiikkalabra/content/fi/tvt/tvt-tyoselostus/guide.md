@@ -16,7 +16,7 @@ Kaikista FY10:n tutkimuksista kirjoitetaan työselostus työselostuspohjalla. Es
 
 5. **Lisää kuvateksti ja viittaa kuvaan.** Numeroi kuva ja kirjoita sen alle kuvateksti, esimerkiksi ”Kuva 1. Heilurin jaksonajan neliö pituuden funktiona ja mittauspisteisiin sovitettu suora.” Viittaa kuvaan tekstissä: ”Kuvasta 1 nähdään, että pisteet asettuvat suoralle, joka kulkee lähes origon kautta.” Lukijan ei pidä joutua arvaamaan, miksi kuva on mukana.
 
-6. **Näytä mallilasku.** Kirjoita, miten tulos saadaan kulmakertoimesta, ensin kirjaimin ja sitten lukuarvoin yksiköineen, esimerkiksi $g = \tfrac{4\pi^2}{k}$. Jos laskit saman kaavan monelle riville, näytä yksi rivi esimerkkinä.
+6. **Näytä mallilasku.** Kirjoita, miten tulos saadaan kulmakertoimesta, ensin kirjaimin ja sitten lukuarvoin yksikköineen, esimerkiksi $g = \tfrac{4\pi^2}{k}$. Jos laskit saman kaavan monelle riville, näytä yksi rivi esimerkkinä.
 
 7. **Ilmoita tulos osassa Tulos.** Kirjoita päätulos epävarmuuksineen ja yksikköineen, esimerkiksi $g = (9{,}7 \pm 0{,}4)\,\text{m/s}^2$, ja vertaa sitä vertailuarvoon ([[ohje:tvt-epavarmuus|Kulmakertoimen epävarmuus]]).
 

@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e30e1c2845449ab0
-SCOPE: delta added-exercise from 089bb944e1a97cda base 16be6589b711
+CONTENT-HASH: efb08087c0e156a0
 
 ## Blocking
-none
 
 ## Polish
-- `kind` lists "reasoning" with no reason step.
-- Text has no explicit question sentence; end with "Mikä on aallonpituuden suuruusluokka?".
+- content/fi-easy/FY5/fy5-14/exercises/exercises.json:42 — 'Lähde menee pois päin.' — 'Lähde menee poispäin.'
+- content/fi-easy/FY5/fy5-14/exercises/solutions.md:139 — 'mitä kuulija kuulee sireenin äänenkorkeudelle auton lähestyessä' — 'millaisena kuulija kuulee sireenin äänenkorkeuden auton lähestyessä'.
 
 ## Checked
-- 10^-1 m (0,17 m) correct; distractors (T taken as length, kilo misread, kilo forgotten) are real errors with correct numbers.
-- Good Level 1: one formula, prefix conversion; not a repeat of L1-02 (bat, given kHz, exact answer).
-- Solution stepwise, sensibility check with 20 kHz.
+- Delta only: L2-06 solution Annettu and Vastaus.
+- "voimakkuudet" now matches the task text and table caption; the earlier polish finding is resolved.
+- The two polish lines above are carried over from the previous report, outside this diff.

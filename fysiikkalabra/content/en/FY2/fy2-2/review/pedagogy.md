@@ -1,12 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 73f2450c89293d0b
+CONTENT-HASH: 8bca069fb3aadb39
+
 ## Blocking
+- none
 
 ## Polish
+- content/en/FY2/fy2-2/exit-ticket.json:3 — "a household uses $50\,\text{MJ}$" lacks the period — "a household uses $50\,\text{MJ}$ a day".
+- content/en/FY2/fy2-2/inquiry.json:314 — "(in the end all of it thermal energy)" is hard to parse — "In the end the light and sound also turn into thermal energy."
+- content/en/FY2/fy2-2/inquiry.json:59 — the simulation marks the day's food as an estimate — "These values refute this: …"
+- content/en/FY2/fy2-2/lesson.md:11 — the list "mechanical, chemical, electrical, thermal energy, radiation and nuclear energy" is uneven — "mechanical, chemical, electrical, thermal and nuclear energy, and radiation".
 
 ## Checked
-- Removed "In this chapter you learn the size of the joule through examples" from the Joule section. The promise was vague and the scale figure and examples already deliver it. The apple anchor stays, so the paragraph is self-contained.
-- Phone-battery distractor feedback now says the battery's chemical energy decreases by as much as the light, sound and thermal energy together increase, and that in the end all of it is thermal. This repairs the "energy increased" misconception and matches the earlier "almost everything ends as thermal" wording.
-- Solution Reasonableness line: "fits a power-plant chain" replaces the vague "as in power plants". The sentence is clearer and the arithmetic is unchanged (60 + 2 + 4 = 66 MJ).
-- The edits add no numbers, symbols, formulas or FY3+ content. The FY2 scope is respected.
-- The earlier Polish note (state the precision of 110 kJ) is already resolved or optional, and nothing here touches it.
+- Predictions precede evidence; ladder values can refute each wrong option.
+- Simulation buttons move exactly one power of ten; labels and readout legible at 390 px.
+- Figures and example match the Finnish lesson; example staged, one step per stage.
+- Checks have misconception-based distractors and repairing feedback.
+- Opening question is answered; no extra content beyond the slot; exercise set not judged.

@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "id": "fy5-r-intensiteetti",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-15"
+ ],
+ "taito": "aanen-intensiteetti",
+ "siemen": 20261711,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "teho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kaiutin",
+     "alue": {
+      "P": [
+       "0.101",
+       "1.99"
+      ],
+      "r": [
+       "4.20",
+       "19.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P / (4 * 3.141592653589793 * r^2)",
+    "yksikko": "mW/m^2",
+    "sn": [
+     "P",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ympyra",
+     "kaava": "P / (3.141592653589793 * r^2) * 1000"
+    },
+    {
+     "id": "ei-neliota",
+     "kaava": "P / (4 * 3.141592653589793 * r) * 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "teho",
+   "syote": {
+    "P": "0.250",
+    "r": "8.00"
+   },
+   "vastaus": "0.311"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "P": "0.101",
+    "r": "19.9"
+   },
+   "vastaus": "0.0203"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "P": "1.99",
+    "r": "4.20"
+   },
+   "vastaus": "8.98"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "P": "0.750",
+    "r": "5.50"
+   },
+   "vastaus": "1.97"
+  }
+ ]
+}

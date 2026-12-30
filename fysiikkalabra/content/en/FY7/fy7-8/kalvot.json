@@ -1,0 +1,143 @@
+{
+  "title": "Transformer and power transmission",
+  "calc": {"e_I": "80e6/110e3", "e_Ph": "5.0*(80e6/110e3)**2/1e6", "e_pct": "5.0*(80e6/110e3)**2/80e6*100", "e_Ph2": "5.0*(80e6/220e3)**2/1e6", "d_RI": "6.0*(200e6/400e3)/1e3"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 8", "fig": "kalvo/title",
+     "keys": ["A **transformer** changes an alternating voltage", "**Power loss** of a line $P_\\text{h} = RI^2$", "Electricity is transmitted at **high voltage**"],
+     "notes": "Ask: where have you seen a transformer? Return to the high-voltage question on the next slide."},
+
+    {"type": "pohdi", "id": "miksi", "title": "Why is electricity carried at $400\\,\\text{kV}$ when a socket has $230\\,\\text{V}$?", "cols": "c46",
+     "left": [
+       {"p": "The voltage is first raised enormously and then lowered step by step.", "f": false},
+       {"p": "This needs expensive transformers and tall pylons."},
+       {"p": "For the **same power**, a high voltage means a **small current**, and a small current **small losses**. Today we show why."}
+     ],
+     "right": [{"img": "pics/fy7/fy7-8-hero.webp", "alt": "Illustration: a power plant, a long power line and a city in the distance.", "f": false}],
+     "notes": "Collect guesses on the board before the last step. Power lines: transmission grid 400, 220 and 110 kV."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "A battery on the primary coil: how does the secondary voltage behave?", "box": "Predict",
+     "left": [
+       {"p": "The switch is closed at the dashed line and left closed.", "f": false},
+       {"options": [{"fig": "kalvo/opt-const"}, {"fig": "kalvo/opt-pulse", "right": true}, {"fig": "kalvo/opt-ramp"}, {"fig": "kalvo/opt-zero"}], "f": false},
+       {"p": "**B:** a pulse at switch-on, then zero. A constant current gives a constant flux, and a constant flux induces no voltage."}
+     ],
+     "notes": "Everyone chooses and gives a reason before the reveal. The direction of the pulse depends on the winding directions, so it is not asked here."},
+
+    {"type": "muistiinpano", "id": "muuntaja", "title": "Transformer", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "A **transformer** has a closed iron core and two coils.", "f": false},
+       {"p": "An alternating voltage is connected to the **primary coil**; the **secondary coil** gives the voltage for a device."},
+       {"p": "The coils do not touch each other."},
+       {"p": "The changing **magnetic flux** of the alternating current goes along the core through the secondary coil and induces a voltage of the same frequency."}
+     ],
+     "right": [{"fig": "kalvo/trafo", "f": false}]},
+
+    {"type": "teoria", "id": "vuo", "title": "Why alternating current?", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "A voltage is induced only when the flux **changes**.", "f": false},
+       {"p": "The direct current of a battery gives a constant flux, so $U_2 = 0$."},
+       {"p": "A voltage pulse appears only when the current is switched on or off."},
+       {"p": "That is why the power grid uses **alternating current**."}
+     ],
+     "right": [{"fig": "kalvo/acdc", "f": false}]},
+
+    {"type": "muistiinpano", "id": "muuntosuhde", "title": "The turns decide the voltage", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "In an ideal transformer the same changing flux passes through every turn: the same voltage $u$ is induced in every turn.", "f": false},
+       {"math": "U_1 = N_1 u, \\quad U_2 = N_2 u"},
+       {"p": "Divide the equations side by side:"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2}", "main": true},
+       {"p": "The ratio $N_1 : N_2$ is the **turns ratio**. $N_2 > N_1$ raises, $N_2 < N_1$ lowers the voltage."}
+     ],
+     "right": [{"fig": "kalvo/turns", "f": false}]},
+
+    {"type": "teoria", "id": "teho", "title": "Power is conserved, current changes", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "An ideal transformer consumes no energy (resistive load):", "f": false},
+       {"math": "U_1 I_1 = U_2 I_2"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{I_2}{I_1}", "main": true},
+       {"p": "When the voltage rises tenfold, the current falls to a **tenth**."},
+       {"p": "In a real transformer some energy becomes internal energy: large transformers have an efficiency of over $99\\,\\%$."}
+     ],
+     "right": [{"fig": "kalvo/power", "f": false}]},
+
+    {"type": "tilanne", "id": "muuntajat", "title": "Transformers from small to large",
+     "left": [{"img": "pics/fy7/transformer-750kv.webp", "alt": "A large transformer at a substation.", "f": false}],
+     "right": [{"img": "pics/fy7/fy7-8-scene.webp", "alt": "Illustration: a phone charger in a socket and a phone charging.", "f": false}, {"p": "A **power plant** transformer raises the voltage, a **charger** transformer lowers it to about $5\\,\\text{V}$."}],
+     "notes": "The higher voltage of the transformer in the picture is 750 kV. A charger first changes the mains voltage to a high frequency, so that the transformer can be small."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "A substation transformer", "box": "Example 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "An ideal transformer lowers a voltage of $110\\,\\text{kV}$ to $20\\,\\text{kV}$. The secondary coil has $360$ turns, and the outgoing current is $450\\,\\text{A}$.", "f": false},
+       {"p": "**a)** How many turns does the primary coil have?", "f": false},
+       {"p": "**b)** How large a current flows in the primary coil?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/substation", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: a substation transformer", "box": "Solution 1", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) Voltages are in the ratio of the turns"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2} \\;\\Rightarrow\\; N_1 = \\frac{N_2 U_1}{U_2}"},
+       {"math": "N_1 = \\frac{360 \\cdot 110\\,\\text{kV}}{20\\,\\text{kV}} = {n:ex-N1:4}"},
+       {"h": "b) Power is conserved"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{I_2}{I_1} \\;\\Rightarrow\\; I_1 = \\frac{I_2 U_2}{U_1}"},
+       {"math": "I_1 = \\frac{450\\,\\text{A} \\cdot 20\\,\\text{kV}}{110\\,\\text{kV}} = {n:ex-I1:4}\\,\\text{A}"},
+       {"answer": "$N_1 = {n:ex-N1:4}$ and $I_1 \\approx {n:ex-I1:2}\\,\\text{A}$"}
+     ],
+     "right": [{"fig": "kalvo/substation-tall", "f": false}],
+     "notes": "Reasonableness: the voltage is lowered, so the primary has more turns and a smaller current. The power on each side is about 9.0 MW."},
+
+    {"type": "kokeile", "id": "siirto", "title": "$U = 400 \\to 200 \\to 100\\,\\text{kV}$. What happens to the power loss?", "poster": "fy7-8/grid",
+     "notes": "At the start U = 400 kV, P = 200 MW, length of line 150 km. Ask for a prediction before adjusting: 400 kV → 200 kV → 100 kV. The loss is 1.5 → 6.0 → 24 MW."},
+
+    {"type": "muistiinpano", "id": "haviot", "title": "Power loss of a transmission line", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "A power plant sends a power $P$ at a voltage $U$:", "f": false},
+       {"math": "P = UI \\;\\Rightarrow\\; I = \\frac{P}{U}"},
+       {"math": "P_\\text{h} = RI^2 = \\frac{RP^2}{U^2}", "main": true},
+       {"p": "$R$ combined resistance of the conductors, $I$ current of the line."},
+       {"p": "Same power, double $U$: the power loss falls to a **quarter**."}
+     ],
+     "right": [{"fig": "kalvo/circuit", "f": false}],
+     "notes": "The two-wire model is a simplification. The transmission grid is three-phase, and 400 kV is the line voltage. The arrows of the alternating current show the direction at one instant."},
+
+    {"type": "tilanne", "id": "verkko", "title": "The journey of electricity to your home",
+     "left": [
+       {"fig": "kalvo/grid", "f": false},
+       {"p": "The voltage is **raised** at the power plant and **lowered** step by step. Transmission grid: $400$, $220$ and $110\\,\\text{kV}$."},
+       {"p": "High voltage is not brought into homes: it would be lethal."}
+     ],
+     "notes": "The losses of the transmission grid correspond to about 2 % of the electricity used in Finland (Fingrid, Yhteisillä linjoilla 2026)."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "A power line to a city", "box": "Example 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "A power of $80\\,\\text{MW}$ is transmitted at $110\\,\\text{kV}$. The combined resistance of the conductors is $5.0\\,\\Omega$. Use the two-wire model.", "f": false},
+       {"p": "**a)** How large is the power loss?", "f": false},
+       {"p": "**b)** How large would the power loss be at $220\\,\\text{kV}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/line", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: a power line", "box": "Solution 2", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) First the current, then the power loss"},
+       {"math": "P = UI,\\; P_\\text{h} = RI^2 \\;\\Rightarrow\\; P_\\text{h} = R\\left(\\frac{P}{U}\\right)^2"},
+       {"math": "P_\\text{h} = 5.0\\,\\Omega \\cdot \\left(\\frac{80\\,\\text{MW}}{110\\,\\text{kV}}\\right)^2 = {n:e_Ph:3}\\,\\text{MW}"},
+       {"h": "b) The voltage doubles"},
+       {"math": "P_\\text{h,2} = \\frac{RP^2}{(2U)^2} = \\frac{P_\\text{h}}{4}"},
+       {"math": "P_\\text{h,2} = \\frac{{n:e_Ph:3}\\,\\text{MW}}{4} = {n:e_Ph2:2}\\,\\text{MW}"},
+       {"answer": "a) $\\approx {n:e_Ph:2}\\,\\text{MW}$, b) $\\approx {n:e_Ph2:2}\\,\\text{MW}$"}
+     ],
+     "right": [{"fig": "kalvo/line-tall", "f": false}],
+     "notes": "The current is about 730 A. Reasonableness: the loss is 3.3 % of the power, and at 220 kV a quarter of that."},
+
+    {"type": "pohdi", "id": "virhe", "title": "Why must the power loss not be calculated as $U^2 : R$?", "cols": "c46",
+     "left": [
+       {"p": "$P = 200\\,\\text{MW}$, $U = 400\\,\\text{kV}$, $R = 6.0\\,\\Omega$. A student calculated: $U^2 : R \\approx {n:virhe-wrong:2}\\,\\text{MW}$.", "f": false},
+       {"p": "The power loss cannot be greater than the transmitted power."},
+       {"p": "$U$ is not the voltage across the line. The voltage drop in the line is only $RI = {n:d_RI:2}\\,\\text{kV}$.", "f": "d"},
+       {"math": "P_\\text{h} = RI^2 = {n:virhe-right:2}\\,\\text{MW}", "main": true}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}],
+     "notes": "The current I = P : U = 500 A. Ask students to explain what the voltage U measures. Final question: why does a transformer not work with a battery?"}
+  ]
+}

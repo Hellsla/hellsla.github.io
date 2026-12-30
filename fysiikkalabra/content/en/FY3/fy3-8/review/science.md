@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d535df7513a07cfe
+CONTENT-HASH: 1bea8633ad1bac8f
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json simulaatio.howto — "the steepest is aluminium, the gentlest is borosilicate glass" describes the thin lines. That is not true when aluminium or borosilicate glass is the chosen substance, because the chosen one is drawn thick. "The dashed line is the situation at 20 °C" follows the graph sentence, but the graph has no dashed line (its ΔT = 0 line is solid). Fix: "the lines of all five substances; aluminium is the steepest" and "the dashed outlines (lattice, rod) show 20 °C".
-- inquiry.json johtopaatos.model — "Δl = 6.0 mm" sits next to "12.0 mm", while the prediction feedback says 6.00 mm. Fix: write 6.00 mm and 12.0 mm, or 6.0 mm and 12 mm.
-- inquiry.json olomuodot (correct option) and lesson.md "Thermal expansion of different substances" — the gas case is a fair simplification (C). At constant pressure a gas's expansion is set by pressure balance (ideal gas γ = 1/T), not by interaction strength. "Almost free" plus "at constant pressure" leaves no wrong picture, so this is optional: one clause could say that the volume of a gas grows until its pressure again equals the outside pressure.
+- sim.js:`tx` — the English simulation shows decimal commas (10,0000 m; 3,3 · 10⁻⁶ 1/K) while the English lesson uses points (3.3, 86.4 mm) — follow the language's decimal mark.
 
 ## Checked
-- I recomputed all the numbers in one script with my own formulas, and every one matches: worked example 86.4 mm → 87 mm (at-least value rounded up), αΔT = 0.072 %; pred-1 and pred-2 6.00/12.0 mm, 0.0600 %; the interpret table 0.36/2.1/11/34 cm³; virhe 28 → 1.8 mm, 0.7 %, ×15; siirto 44 mm, mistakes 0.044 and 110, 43 mm with the glass included (γ_glass ≈ 27·10⁻⁶ makes ethanol's coefficient about 41 times larger); check-2 23·10⁻⁶ 1/K from both columns, mistakes 46 and 15.3; exit ticket 21 mm; air/steel ≈ 94, given as "about a hundred".
-- Table values (α of steel, Al, Cu, glass, borosilicate glass; γ of water, ethanol, petrol at 20 °C; air at constant pressure = 1/293 K) are correct.
-- Conditions are stated where the laws are used: at most about 100 K for solids, liquid γ only near 20 °C, a gas at constant pressure, γ ≈ 3α only for small changes. The sim's range (ΔT −60…+100 K) stays inside them.
-- The micro model is the right mechanism: an asymmetric interaction makes the mean spacing grow, and the particles do not grow. The pred-3 options and feedback, check-3's model answer and criteria, and the misconception section all agree with it.
-- Water anomaly: the 4 °C density maximum, freezing from the surface and check-1's options and feedback are correct. The hole question has exactly one right option, and its four figures show larger, same, smaller and oval correctly; the larger hole grows in about the same ratio as the plate.
-- sim.js: ΔT = T − 20, ΔL = αL₀ΔT, drawn spacing 1 + 100·αΔT for both lattice and rod, vibration amplitude ∝ √T(K), α constant. The model box says the spacing comes from the formula and that the drawn vibration is symmetric, so the sim does not mislead. The "under 0.3 %" claim is right (largest 0.23 %).
-- Experiments: exp-1 locks material and L₀ and varies T; exp-2 locks material and T and varies L₀. simState gives dT, dL and rel.
-- The worked example follows all seven steps and solves symbolically first; the significant figures are justified by α and ΔT (two figures each).
-- Scope: thermal expansion is an FY3 central content, and nothing is used from later courses.
-- Hash at start and end: d535df7513a07cfe (--lang en).
+- Full review of the current files. The packet was older than they are: the differences are the summary's condition on γ ≈ 3α and the simulation's texts moved to the language file; both were read and judged. Hash the same at the end.
+- Every number of the worked example, options, feedback, hints, mistakes, model answers and exit ticket recomputed in an independent script: all agree (86.4 → 87 mm rounded up; 44 mm, 43 mm with the glass; 23 · 10⁻⁶ 1/K; 21 mm).
+- Conditions stated: free, even expansion, same in every direction (theory, γ ≈ 3α, summary), about 100 K for solids, near 20 °C for liquids, constant pressure for gases.
+- Mechanism: asymmetric interaction raises the mean distance; symmetric vibration is refuted; particles do not grow. Same in theory, feedback and check 4.
+- Water 0–4 °C, lake and hole explanations right; each choice task has exactly one correct option.
+- Simulation run in this language at the experiments' settings: Δl = 6.00, 12.0 and −6.00 mm (10 m), 12.0 mm (20 m), relative change 0.0600 %; 23 m steel and 12 m aluminium both −13.8 mm at −30 °C.
+- Bond graph: the numerical mean distance equals the analytic Morse value and grows with T. The box says it is qualitative and that the lattice is drawn symmetric.
+- Experiments 1 and 2 lock the other parameters, so each isolates its variable.
+- Figures (particles, flask, rod, four hole options) show what the text says; exaggeration is stated.

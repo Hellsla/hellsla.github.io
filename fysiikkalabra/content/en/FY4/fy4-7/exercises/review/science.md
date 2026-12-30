@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9b74a742cd52d2d6
+CONTENT-HASH: 179665f3bd5537e8
+
 ## Blocking
 
 ## Polish
+- content/en/FY4/fy4-7/exercises/solutions.md:166 (L2-05) — the printed row 0.241 J + 0.760 J gives 1.001 J, while the result 1.002 J comes from unrounded values — add "calculated with unrounded values", or show 0.2413 J + 0.7605 J.
 
 ## Checked
-- Captures opened: none (text and formula changes only; judged from the files and the packet).
-- L3-03 (ramp): energy balance $E_\text{mech,1} = E_\text{mech,2} + E_\text{other}$ with only kinetic energy at the foot ($h = 0$, the stated zero level) and only potential energy at the top ($v = 0$) gives $E_\text{other} = \tfrac12 mv^2 - mgh$; the Principle's "internal energy" wording follows the guardrail.
-- $(v^2, E_\text{k})$ graph: from $E_\text{k} = \tfrac12 mv^2$ the slope is $\tfrac12 m$, $m = 2k$, correct.
-- Bouncing ball: $E_\text{mech} = E_\text{k} + E_\text{p}$ with $E_\text{k} = 0$ at the top, so $E_\text{mech} = mgh$ and $\Delta E = mg(h_0 - h_4)$; the share from the height ratio is justified.
-- Roller-coaster data: $E_\text{mech} = \tfrac12 mv^2 + mgh$ and the balance $E_\text{mech,1} = E_\text{mech,5} + \Delta E$, correct.
-- Stopping distance: uniform motion in the reaction time, $s_\text{r} = v_0 t_\text{r}$; $t_\text{b} = -v_0/a$, $s_\text{b} = -v_0^2/(2a)$ (with $a < 0$), $s = s_\text{r} + s_\text{b}$, unchanged.
-- Every rewritten Formula step starts from a basic equation (energy balance, $E_\text{k}$, $E_\text{mech} = E_\text{k} + E_\text{p}$, $x = vt$) and solves symbolically before the unchanged substitution.
-- Paragraph splits in Principle, Model answer and Reasonableness change no wording, number or claim.
-- answers.py run: every numeric answer agrees with exercises.json; answers, units and tolerances identical to content/fi; git diff origin/main touches no task text, answer, unit, tolerance, id or answers.py.
+- L2-05, whole table recomputed from the task data: at 0.3 s 0.24134 + 0.76047 = 1.00181 J, so 1.002 J is the right rounding. All other rows agree.
+- The seven table values add up to 7.062 J (unrounded 7.061 J); the mean is 1.009 J either way, answer 1.0 J.
+- The largest deviation from the mean is 1.2 % (0.6 s), under the stated 1.5 %.
+- Source sentence of the driving-speed task: wording only, no number or physics changed (the link was not opened).
+- figures.json: "the first three quarters of the rise, 3/4 h" is right, since half the speed leaves a quarter of the kinetic energy; an opening illustration, not a task figure.
+- answers.py run: L2-05 1.0 agrees. Captures not opened.
+- Only the diff and the tasks it touches were judged; the rest stands on the previous PASS. Hash the same at the start and the end.

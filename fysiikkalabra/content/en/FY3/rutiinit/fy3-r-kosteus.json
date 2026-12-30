@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Relative humidity",
+ "variantit": {
+  "phi": {
+   "tilanne": {
+    "t10": "In a cool storeroom the temperature is ${{tl}}\\,{}^\\circ\\text{C}$. The partial pressure of water vapour is $p={{p}}\\,\\text{kPa}$. The saturated vapour pressure at this temperature is $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "t20": "In a classroom the temperature is ${{tl}}\\,{}^\\circ\\text{C}$. The partial pressure of water vapour is $p={{p}}\\,\\text{kPa}$. The saturated vapour pressure at this temperature is $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "t30": "In a greenhouse the temperature is ${{tl}}\\,{}^\\circ\\text{C}$. The partial pressure of water vapour is $p={{p}}\\,\\text{kPa}$. The saturated vapour pressure at this temperature is $p_\\text{k}={{pk}}\\,\\text{kPa}$."
+   },
+   "kysymys": "What is the relative humidity of the air? Give the answer in per cent.",
+   "ratkaisu": [
+    "**Given and asked.** Asked: the relative humidity $\\varphi$. Given: $p={{p}}\\,\\text{kPa}$ and $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "**Principle.** Relative humidity compares the partial pressure of the vapour with the saturated vapour pressure.",
+    "**Equation.** $\\varphi=\\dfrac{p}{p_\\text{k}}$",
+    "**Conversions.** None: both pressures are in kilopascals.",
+    "**Substitution.** $\\varphi=\\dfrac{{{p}}\\,\\text{kPa}}{{{pk}}\\,\\text{kPa}}$",
+    "**Answer.** $\\varphi\\approx {{a}}\\,\\%$ (three significant figures).",
+    "**Check.** The humidity is below one hundred per cent, because the partial pressure is below the saturated vapour pressure."
+   ]
+  }
+ },
+ "virheet": {
+  "vaarinpain": "The ratio is upside down. Divide the partial pressure by the saturated vapour pressure."
+ }
+}

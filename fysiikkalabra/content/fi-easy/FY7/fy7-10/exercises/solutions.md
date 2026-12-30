@@ -36,7 +36,7 @@
 **Muunnokset:** Niitä ei tarvita. Taitekertoimet ovat yksikköttömiä, ja kulma on asteina.
 **Sijoitus:** $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 60{,}0^\circ}{1{,}52} = \dfrac{0{,}8660}{1{,}52} = 0{,}5698$, joten $\alpha_2 = 34{,}73^\circ$
 **Vastaus:** $\alpha_2 \approx 34{,}7^\circ$. Vastauksessa on kolme merkitsevää numeroa, koska tulokulma $60{,}0^\circ$ ja taitekertoimet on annettu kolmella.
-**Järkevyys:** Taitekulma on pienempi kuin tulokulma. Säde taittui siis kohti normaalia, kuten optisesti tiheämpään aineeseen pitää. Tarkistus: $1{,}52 \cdot \sin 34{,}7^\circ \approx 0{,}866 = \sin 60{,}0^\circ$.
+**Järkevyys:** Taitekulma on pienempi kuin tulokulma. Säde taittui siis kohti normaalia, kuten optisesti tiheämpään aineeseen pitää. Tarkistus: $1{,}52 \cdot \sin 34{,}73^\circ \approx 0{,}866 = \sin 60{,}0^\circ$.
 
 ## fy7-10-L1-05
 **Annettu:** tulokulma vedessä $\alpha_1 = 40{,}0^\circ$, veden taitekerroin $n_1 = 1{,}33$, ilman taitekerroin $n_2 = 1{,}00$
@@ -165,7 +165,7 @@ Toinen vaihtoehto sanoo, että säde jatkaa samaan suuntaan. Sen väite taajuude
 **Muunnokset:** Niitä ei tarvita. Taitekertoimet ovat yksikköttömiä, ja kulma on asteina.
 **Sijoitus:** $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 50{,}0^\circ}{1{,}33} = \dfrac{0{,}7660}{1{,}33} = 0{,}5760$, joten $\alpha_2 = 35{,}17^\circ$
 **Vastaus:** $\alpha_2 \approx 35{,}2^\circ$. Vastauksessa on kolme merkitsevää numeroa, koska tulokulma ja taitekertoimet on annettu kolmella.
-**Järkevyys:** Opiskelijan tulos ei toteuta taittumislakia: $1{,}33 \cdot \sin 37{,}6^\circ = 0{,}811$, mutta $1{,}00 \cdot \sin 50{,}0^\circ = 0{,}766$. Oikealla kulmalla $1{,}33 \cdot \sin 35{,}2^\circ = 0{,}766$, joten sinit täsmäävät.
+**Järkevyys:** Opiskelijan tulos ei toteuta taittumislakia: $1{,}33 \cdot \sin 37{,}6^\circ = 0{,}811$, mutta $1{,}00 \cdot \sin 50{,}0^\circ = 0{,}766$. Oikealla kulmalla $1{,}33 \cdot \sin 35{,}17^\circ = 0{,}766$, joten sinit täsmäävät.
 
 ## fy7-10-L2-07
 **Annettu:** tulokulma $\alpha_1 = 45{,}0^\circ \pm 0{,}5^\circ$, taitekulma $\alpha_2 = 28{,}0^\circ \pm 0{,}5^\circ$, ilman taitekerroin $n_1 = 1{,}00$
@@ -200,7 +200,7 @@ Kun katselukulma kasvaa, säteiden ero kasvaa. Taittuminen on sitä voimakkaampa
 **Muunnokset:** Niitä ei tarvita. Paksuudet ovat millimetreinä, joten $x$ saadaan millimetreinä.
 **Sijoitus:** a) $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 55{,}0^\circ}{1{,}52} = 0{,}5389$, joten $\alpha_2 = 32{,}61^\circ$. b) $\sin\alpha_3 = \dfrac{1{,}00 \cdot \sin 55{,}0^\circ}{1{,}33} = 0{,}6159$, joten $\alpha_3 = 38{,}02^\circ$. Ilman lasilevyä tulos olisi sama, koska ilmasta suoraan veteen tulevalle säteelle pätee $1{,}00 \cdot \sin 55{,}0^\circ = 1{,}33 \cdot \sin\alpha_3$. c) $$\begin{aligned} x &= 6{,}0\,\text{mm} \cdot \tan 32{,}61^\circ \\ &+ 20{,}0\,\text{mm} \cdot \tan 38{,}02^\circ \\ &= 3{,}839\,\text{mm} + 15{,}636\,\text{mm} \\ &= 19{,}47\,\text{mm} \end{aligned}$$
 **Vastaus:** $x \approx 19{,}5\,\text{mm}$. Vastauksessa on kolme merkitsevää numeroa, koska tulokulma ja taitekertoimet on annettu kolmella. Lasin osuus ($3{,}8\,\text{mm}$) on pieni, joten $20{,}0\,\text{mm}$ paksu vesikerros rajoittaa tuloksen tarkkuutta.
-**Järkevyys:** Jos säde kulkisi koko $26{,}0\,\text{mm}$:n matkan ilman suunnassa $55{,}0^\circ$, vaakasuuntainen matka olisi $$\begin{aligned} &26{,}0\,\text{mm} \cdot \tan 55{,}0^\circ \\ &= 37{,}1\,\text{mm} \end{aligned}$$. Tiheämmissä aineissa säde on lähempänä normaalia, joten matka on tätä lyhyempi: $19{,}5\,\text{mm} < 37{,}1\,\text{mm}$. Kulmat $32{,}6^\circ < 38{,}0^\circ < 55{,}0^\circ$ ovat järjestyksessä taitekertoimien $1{,}52 > 1{,}33 > 1{,}00$ mukaan.
+**Järkevyys:** Jos säde kulkisi koko $26{,}0\,\text{mm}$:n paksuuden ilman suunnassa $55{,}0^\circ$, vaakasuuntainen matka olisi $$\begin{aligned} &26{,}0\,\text{mm} \cdot \tan 55{,}0^\circ \\ &= 37{,}1\,\text{mm} \end{aligned}$$. Tiheämmissä aineissa säde on lähempänä normaalia, joten matka on tätä lyhyempi: $19{,}5\,\text{mm} < 37{,}1\,\text{mm}$. Kulmat $32{,}6^\circ < 38{,}0^\circ < 55{,}0^\circ$ ovat järjestyksessä taitekertoimien $1{,}52 > 1{,}33 > 1{,}00$ mukaan.
 
 ## fy7-10-L2-08
 **Kysytty:** onko oppilaan laskussa virhe ja millä rivillä, kun lasketaan lasikuution yläpinnasta ilmaan jatkavan säteen taitekulma.
@@ -243,5 +243,5 @@ Oikea taitekulma on $\alpha_2 \approx 49{,}5^\circ$. Siinä on kolme merkitsevä
 **Kaava:** $k = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{n_2}{n_1}$, josta $n_2 = k\,n_1$, ja $\sin\alpha_2 = \dfrac{n_1 \sin\alpha_1}{n_2}$
 **Muunnokset:** Niitä ei tarvita. Sineillä ja taitekertoimilla ei ole yksikköä.
 **Sijoitus:** $k = \dfrac{0{,}90 - 0{,}30}{0{,}60 - 0{,}20} = \dfrac{0{,}60}{0{,}40} = 1{,}50$, joten $n_2 = 1{,}50 \cdot 1{,}00 = 1{,}50$. Sitten $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 35{,}0^\circ}{1{,}50} = \dfrac{0{,}5736}{1{,}50} = 0{,}3824$, joten $\alpha_2 = 22{,}5^\circ$
-**Vastaus:** $n_2 \approx 1{,}50$ ja $\alpha_2 \approx 22{,}5^\circ$. Kuvaajan lukutarkkuus on noin $0{,}01$, joten taitekulman virhe on noin $0{,}2^\circ$.
+**Vastaus:** $n_2 \approx 1{,}50$ ja $\alpha_2 \approx 22{,}5^\circ$. Vastauksessa on kolme merkitsevää numeroa. Kuvaajan lukutarkkuus on noin $0{,}01$, joten taitekulman tarkkuus on noin $0{,}5^\circ$.
 **Järkevyys:** Taitekerroin on lähellä taulukon akryylin arvoa $1{,}49$, ja kuvaajasta luettu $1{,}50$ on lukutarkkuuden sisällä. Taitekulma on pienempi kuin tulokulma $35{,}0^\circ$. Niin pitää olla, kun valo menee tiheämpään aineeseen.

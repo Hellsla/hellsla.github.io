@@ -12,7 +12,7 @@ Energia on suure. Sen avulla kuvataan, mitä systeemissä eli tarkasteltavassa k
 
 Pyöräilijän ketju alkaa Auringosta. Kasvi ottaa talteen Auringon säteilyenergiaa ja muuttaa sen kemialliseksi energiaksi. Kemiallinen energia päätyy kauraan ja aamupuuroon. Lihakset muuttavat osan puuron kemiallisesta energiasta pyörän liikkeeksi. Kun pysähdyt, liike-energia muuttuu lopulta renkaiden, jarrujen ja ilman lämpöenergiaksi.
 
-<svg data-fig="ketju" viewBox="0 0 600 370" role="img" aria-label="Kaavakuva: energiaketju Auringosta pyöräilyyn. Aurinko lähettää säteilyenergiaa. Kasvi (kaura) sitoo sen kemialliseksi energiaksi ruokaan. Lihakset muuttavat osan siitä pyörän liikkeeksi. Loppu muuttuu lämpöenergiaksi. Joka vaiheessa osa energiasta siirtyy lämpönä ympäristöön (oranssit nuolet alas). Lopuksi myös liike-energia muuttuu lämpöenergiaksi. Nuolten pituus ei ole mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="ketju" viewBox="0 0 600 370" role="img" aria-label="Kaavakuva: energiaketju Auringosta pyöräilyyn. Aurinko lähettää säteilyenergiaa. Kasvi (kaura) sitoo sen kemialliseksi energiaksi ruokaan. Lihakset muuttavat osan siitä pyörän liikkeeksi. Loppu muuttuu lämpöenergiaksi. Puurosta ja pyöräilystä osa energiasta siirtyy lämpönä ympäristöön (oranssit nuolet alas). Lopuksi myös liike-energia muuttuu lämpöenergiaksi. Nuolten pituus ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-2-ketju.webp" x="0" y="-1.2" width="600" height="377.5" preserveAspectRatio="none"/>
   <foreignObject x="136" y="29.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kasvi}$</div></foreignObject>
   <foreignObject x="5" y="157.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Aurinko}$</div></foreignObject>
@@ -26,9 +26,9 @@ Pyöräilijän ketju alkaa Auringosta. Kasvi ottaa talteen Auringon säteilyener
   <foreignObject x="150" y="307.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lämpöä ympäristöön}$</div></foreignObject>
 </svg>
 
-Joka vaiheessa osa energiasta muuttuu lämpöenergiaksi. Lämpöenergia siirtyy lämpönä ympäristöön ja hajaantuu. Energiaa ei silti katoa. Luvussa *Energialajit ja energian säilyminen* todettiin, että ketjun alussa ja lopussa energiaa on yhtä paljon. Kuvan esimerkissä puuron $800\,\text{kJ}$ jakautuu liikkeeksi ja lämpöenergiaksi. Osat ovat yhteensä yhtä paljon kuin alussa. Lämpöenergia hajaantuu niin laajalle, ettei sitä ole enää helppo käyttää hyödyksi. Siksi energia tuntuu "kuluvan loppuun".
+Tämän ketjun jokaisessa vaiheessa osa energiasta muuttuu lämpöenergiaksi. Lämpöenergia siirtyy lämpönä ympäristöön ja hajaantuu. Energiaa ei silti katoa. Luvussa *Energialajit ja energian säilyminen* todettiin, että ketjun alussa ja lopussa energiaa on yhtä paljon. Kuvan esimerkissä puuron $800\,\text{kJ}$ jakautuu liikkeeksi ja lämpöenergiaksi. Osat ovat yhteensä yhtä paljon kuin alussa. Lämpöenergia hajaantuu niin laajalle, ettei sitä ole enää helppo käyttää hyödyksi. Siksi energia tuntuu "kuluvan loppuun".
 
-<svg data-fig="sailyminen" viewBox="0 0 600 350" role="img" aria-label="Kaavakuva mittakaavassa (esimerkki): pyöräilijän aamupuuron kemiallisesta energiasta on 800 kJ. Lihakset muuttavat siitä liikkeeksi 200 kJ ja lämpöenergiaksi 600 kJ. Nuolten leveys on verrannollinen energiaan. Haarojen yhteinen leveys on yhtä suuri kuin alkuperäisen nuolen leveys." style="max-width:100%;font-size:24px">
+<svg data-fig="sailyminen" viewBox="0 0 600 350" role="img" aria-label="Kaavakuva mittakaavassa (esimerkki): pyöräilijän aamupuurossa on kemiallista energiaa 800 kJ. Lihakset muuttavat siitä liikkeeksi 200 kJ ja lämpöenergiaksi 600 kJ. Nuolten leveys on verrannollinen energiaan. Haarojen yhteinen leveys on yhtä suuri kuin alkuperäisen nuolen leveys." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-2-sailyminen.webp" x="0" y="0" width="600" height="358.8" preserveAspectRatio="none"/>
   <foreignObject x="100" y="23.5" width="400" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$800\,\text{kJ} = 200\,\text{kJ} + 600\,\text{kJ}$</div></foreignObject>
   <foreignObject x="61" y="117.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kemiallinen}$</div></foreignObject>
@@ -69,9 +69,9 @@ Kuinka monta joulea on $4{,}2\,\text{kJ}$? Kuinka monta megajoulea on $3000\,\te
 $4{,}2\,\text{kJ} = 4{,}2 \cdot 1000\,\text{J} = 4200\,\text{J}$. Koska $1\,\text{MJ} = 1000\,\text{kJ}$, niin $3000\,\text{kJ} = 3\,\text{MJ}$.
 ```
 
-Arjen energioiden suuruusluokat on koottu kuvaan. Kuvassa jokainen pieni väli on kymmenkertainen ja jokainen merkitty väli tuhatkertainen (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Joskus kahden energian suuruusluokka on hyvin erilainen. Silloin vertailuun riittää yksi jakolasku. Esimerkki: bensiinilitran $32\,\text{MJ}$ ja päivän ruoan $10\,\text{MJ}$ suhde on $32\,\text{MJ} : 10\,\text{MJ} \approx 3$.
+Arjen energioiden suuruusluokat on koottu kuvaan. Kuvassa jokainen pieni väli on kymmenkertainen ja jokainen merkitty väli tuhatkertainen (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kahta energiaa voi verrata yhdellä jakolaskulla. Energioiden pitää olla samassa yksikössä. Esimerkki: bensiinilitran $32\,\text{MJ}$ ja päivän ruoan $10\,\text{MJ}$ suhde on $32\,\text{MJ} : 10\,\text{MJ} \approx 3$.
 
-<svg data-fig="tikapuut" viewBox="0 0 600 372" role="img" aria-label="Kuvaaja mittakaavassa: energia jouleina kymmenpotenssiasteikolla 1 J:sta 10 TJ:iin ja yli. Jokainen pieni väli on kymmenkertainen ja jokainen merkitty väli tuhatkertainen. Omena metrin ylös on noin 1 J. Palava tulitikku on noin 1 kJ. Päivän ruoka on noin 10 MJ. 50 litran bensiinitankki on noin 1,6 GJ. Ydinvoimala Olkiluoto 3 tuottaa vuorokaudessa noin 140 TJ sähköä." style="max-width:100%;font-size:24px">
+<svg data-fig="tikapuut" viewBox="0 0 600 372" role="img" aria-label="Kuvaaja mittakaavassa: energia jouleina kymmenpotenssiasteikolla 1 J:sta 100 TJ:iin ja vähän yli. Jokainen pieni väli on kymmenkertainen ja jokainen merkitty väli tuhatkertainen. Omena metrin ylös on noin 1 J. Palava tulitikku on noin 1 kJ. Päivän ruoka on noin 10 MJ. 50 litran bensiinitankki on noin 1,6 GJ. Ydinvoimala Olkiluoto 3 tuottaa vuorokaudessa noin 140 TJ sähköä." style="max-width:100%;font-size:24px">
   <line x1="66" y1="292" x2="574" y2="292" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M586,292 L573,298 L573,286 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="96" y1="292" x2="96" y2="303" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -94,7 +94,7 @@ Arjen energioiden suuruusluokat on koottu kuvaan. Kuvassa jokainen pieni väli o
   <foreignObject x="250" y="307.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1\,\text{MJ}$</div></foreignObject>
   <foreignObject x="350" y="307.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1\,\text{GJ}$</div></foreignObject>
   <foreignObject x="449.5" y="307.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1\,\text{TJ}$</div></foreignObject>
-  <foreignObject x="80" y="339.5" width="440" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{pieni väli ×10, merkitty väli ×1000}$</div></foreignObject>
+  <foreignObject x="80" y="339.5" width="440" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{pieni väli 10-kertainen, iso 1000-kertainen}$</div></foreignObject>
   <line x1="96" y1="30" x2="96" y2="292" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
   <circle cx="96" cy="292" r="7" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="106" y="27.5" width="234" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{omena metrin ylös}$</div></foreignObject>
@@ -178,7 +178,7 @@ Toinen virhe on laskea yhteen energioita eri yksiköissä. Esimerkiksi $1{,}5\,\
 
 ## Tiivistelmä
 - Energia muuttuu ketjussa muodosta toiseen, esimerkiksi säteily, kemiallinen energia, liike-energia ja lämpöenergia.
-- Energia säilyy (luku *Energialajit ja energian säilyminen*). Osa muuttuu joka vaiheessa lämpöenergiaksi, ja lämpöenergia siirtyy lämpönä ympäristöön.
+- Energia säilyy (luku *Energialajit ja energian säilyminen*). Monissa todellisissa energianmuunnoksissa osa energiasta muuttuu lämpöenergiaksi. Lämpöenergia siirtyy lämpönä ympäristöön.
 - Energian yksikkö on joule (J). Etuliitteet: $1\,\text{kJ} = 1000\,\text{J}$, $1\,\text{MJ} = 1000\,\text{kJ}$, $1\,\text{GJ} = 1000\,\text{MJ}$ ja $1\,\text{TJ} = 1000\,\text{GJ}$.
 - Etuliite korvataan arvollaan: $2{,}5\,\text{kJ} = 2{,}5 \cdot 1000\,\text{J}$. Energioita lasketaan yhteen samassa yksikössä.
-- Arjen energiat ovat jouleista terajouleihin. Vertailu tehdään kymmenpotensseina.
+- Arjen energioiden koko vaihtelee jouleista terajouleihin. Vertailu tehdään kymmenpotensseina.

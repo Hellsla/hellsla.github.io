@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f08a4401ce1280bb
+CONTENT-HASH: 4fe4ffc3ee151323
 
 ## Blocking
 - none
@@ -8,6 +8,5 @@ CONTENT-HASH: f08a4401ce1280bb
 - none
 
 ## Checked
-- Delta: the rewritten Kaava rows (basic law, derived formula, symbolic simplification, then substitution) read in the same order as the Finnish; symbols, signs and steps are consistent with the Substitution rows.
-- English uses the course terms; no Finnish remnants in the formulas.
-- Language checked: en. Hash f08a4401ce1280bb at start and end.
+- Delta: the L2 ratio now shows 45.79 : 6.233 = 7.346 and rounds to 7.3; followable and consistent with the answer.
+- Language checked: en. Hash unchanged at start and end.

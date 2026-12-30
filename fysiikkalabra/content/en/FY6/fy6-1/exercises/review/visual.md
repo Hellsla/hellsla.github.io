@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 21b5e6761ae4857b
-SCOPE: delta added-exercise from 3da45d520a825869 base 7c23a78e2fbb
+CONTENT-HASH: f75dbb1550a7c001
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] open solutions, tasks 1-4 and 1-19 (shared component, not this diff) — the "Reasonableness" block lacks the accented box that "Järkevyys" has on the Finnish page — give it the same style in every language.
 
 ## Checked
-- Delta: added exercise fy6-1-L1-10 (level 1); opened the last open-exercises captures of level 1 at 1280 px (single 664 px reading column: question, options with feedback, answer, full solution, reasonableness) in lesson review/shots, current for this hash.
-- The packet has no 360 px capture of the new exercise; check_layout.py at 360 px on the page (all three languages, every solution open) passed, so I judged the 664 px column captures for typography and language.
-- Formulas (powers of ten, units upright with thin space, fractions, aligned rows, : for division), order principle, estimate, exact calculation, answer, reasonableness: render cleanly. The set still reads as one.
+- Delta: changed wording read in the diff and in the 1280 px captures open-exercises-1280-2 (task 1-4) and open-exercises-L3-1280-2 (task 1-20); "per coulomb" reads naturally in both, no layout break.
+- No 390 px capture of these solutions was opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d6968ca1a5bf1007
+CONTENT-HASH: 0845eec90da732c1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: option figures only on the Käsitetehtävä (teacher-approved drawings); texts, feedback and the single correct option ("nousee", Q = cm dT) unchanged and still right.
+batch delta review: only the prompt's request to say whether the numbers are model values changed; the model answer's last sentence and criterion 4 answer it; t ∝ 1/ΔT, 8,6 h → 2,9 h agrees.

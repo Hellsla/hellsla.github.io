@@ -85,14 +85,16 @@ def exercise_brief(folder):
     figure bodies left out; then the levels the course asks for."""
     f = folder / "lesson.md"
     text = f.read_text() if f.exists() else ""
+    local = i18n.strings(courses.lang_of(folder)).get("sections", {})      # a translation's headings (lang "sections"; 103.5)
+    wanted = [local.get(s, s) for s in BRIEF_SECTIONS]
     parts = [m.group(0).strip() for m in re.finditer(r"^## (.+?)$.*?(?=^## |\Z)", text, re.S | re.M)
-             if m.group(1).split(":")[0].strip() in BRIEF_SECTIONS]
+             if m.group(1).split(":")[0].strip() in wanted]
     body = SVG.sub(lambda m: "<!-- figure omitted -->", "\n\n".join(parts))
     body = re.sub(r"<foreignObject.*?</foreignObject>|<(?:div|figure|figcaption)[^>]*>|</(?:div|figure|figcaption)>", "", body, flags=re.S)
     levels = courses.course(courses.course_of(folder.name))["exercise_levels"]
     plan = bank_plan(folder.name)
     return (plan + f"\n## Exercise brief: the lesson as far as the exercises need it\nFrom `{f.relative_to(ROOT)}` "
-            f"({', '.join(BRIEF_SECTIONS)}; figures left out). Use its symbols and notation; an exercise needs nothing the lesson does not teach "
+            f"({', '.join(wanted)}; figures left out). Use its symbols and notation; an exercise needs nothing the lesson does not teach "
             f"(Level 3 may combine it with the prerequisites or an unfamiliar context). Do not open the lesson file, inquiry.json or the simulation.\n\n"
             f"Levels in this course, at least: {', '.join(f'{k} {v}' for k, v in levels.items())}, {courses.course(courses.course_of(folder.name))['exercise_total']} in all "
             f"(CLAUDE.md \"Exercise levels\" and the exercise bank; ids `{folder.name}-L<level>-NN`; schema with `choices`, `data` and `kind` in README \"Exercise schema\").\n\n"
@@ -118,7 +120,7 @@ def sim_code(folder, meta):
 def header(folder, role, mode, part="lesson"):
     meta = json.loads((folder / "meta.json").read_text())
     lid = folder.name; c = courses.course(courses.course_of(lid)); s = courses.slot(lid)
-    titles = {l["id"]: l["title"] for k in courses.codes() for l in courses.curriculum()[k].get("lessons", [])}
+    titles = {l["id"]: l["title"] for k in [*courses.codes(), *courses.chemistry()] if not k.startswith("_") for l in courses.entry(k).get("lessons", [])}
     gl = {e["term"]: e for e in json.loads((ROOT / "glossary.json").read_text())}
     terms = [gl[t] for t in meta.get("glossary", []) if t in gl]
     checks = (folder / "review/checks.txt").read_text().strip() if (folder / "review/checks.txt").exists() else "(check_lesson.py has not been run)"
@@ -128,7 +130,7 @@ def header(folder, role, mode, part="lesson"):
            + f"Role: **{role}**. Mode: **{mode}**. Content hash now: `{content_hash(folder, part)}`.\n"
            f"House rules: `CLAUDE.md` (in your context; if it is not, read `{(ROOT / 'CLAUDE.md').relative_to(ROOT)}` first). This packet adds what CLAUDE.md does not hold.\n\n"
            f"## Course {c['code']}: {c['title']} (LOPS 2019, {c.get('op', '?')} op, {c.get('type', '')})\n"
-           f"Source: {courses.curriculum().get('_source', {}).get('modules', 'docs/lops2019/')}.\n\n**Tavoitteet**\n{bullets(c.get('tavoitteet', []))}\n\n"
+           f"Source: {(courses.chemistry() if courses.is_chemistry(lid) else courses.curriculum()).get('_source', {}).get('modules', 'docs/lops2019/')}.\n\n**Tavoitteet**\n{bullets(c.get('tavoitteet', []))}\n\n"
            f"**Keskeiset sisällöt**\n{bullets(c.get('keskeiset_sisallot', []))}\n")
     if c.get("kokeet"): out += f"\n**Kokeellisuus**\n{bullets(c['kokeet'])}\n"
     if c.get("scope_notes"): out += f"\n**Scope of {c['code']}**\n{bullets(c['scope_notes'])}\n"
@@ -160,10 +162,17 @@ def shots(folder, role, part="lesson"):
             "| file | shows | px | ≈ tokens |\n|---|---|---|---|\n" + "\n".join(rows) + "\n")
 
 
-def guardrails():
-    """The physics guardrails (docs/physics-guardrails.md, teacher 2026-10-28): every science reviewer and developer packet."""
-    g = ROOT / "docs/physics-guardrails.md"
-    return "\n## Physics guardrails (docs/physics-guardrails.md)\n" + g.read_text().split("\n", 1)[1] + "\n" if g.exists() else ""
+def guardrails(lid=None):
+    """The physics guardrails (docs/physics-guardrails.md, teacher 2026-10-28): every science reviewer and developer packet. A
+    chemistry lesson (ke1-7) gets docs/chemistry-guardrails.md in their place, and its science review is chemistry-reviewer's."""
+    chem = bool(lid) and courses.is_chemistry(lid)
+    name = f"docs/{'chemistry' if chem else 'physics'}-guardrails.md"
+    g = ROOT / name
+    if not g.exists(): return ""
+    note = ("\n**Chemistry lesson.** The science review is done by the agent `chemistry-reviewer` (never science-reviewer); where this packet says "
+            "physics, judge the chemistry, and read docs/physics-guardrails.md as " + name + ". The report path and format are the ones below. "
+            "Chemical formulas and equations are written with mhchem: `$\\ce{2H2 + O2 -> 2H2O}$`.\n") if chem else ""
+    return note + f"\n## {'Chemistry' if chem else 'Physics'} guardrails ({name})\n" + g.read_text().split("\n", 1)[1] + "\n"
 
 
 def force_rules(lid):
@@ -192,7 +201,7 @@ def exercise_rules(role, lid, folder=None):
             "3. Every solution can be followed step by step by a student who could not solve the task (the principle explained, not just named; nothing skipped).\n"
             "4. Finnish: grammar, glossary terms, case after number+unit ($80\\,\\text{N}$:n voimalla), reading level; give the corrected sentence.\n"
             "5. Phone usability of the exercise captures listed above: nothing clipped, a long calculation still readable at 360 px.")
-    return ((guardrails() if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only the exercise set; the deterministic checks above are not repeated)\n{what}\n\n"
+    return ((guardrails(lid) if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only the exercise set; the deterministic checks above are not repeated)\n{what}\n\n"
             f"## Report: write `{report if report is not None else 'exercises/review/' + role + '.md'}` with the Write tool, under 400 words, findings only "
             f"(a report only in your reply is not recorded: the gate reads the file)\n"
             f"Line 1 `VERDICT: PASS` or `VERDICT: FAIL`; line 2 `CONTENT-HASH: <output of python3 scripts/reviews.py hash {lid} --exercises>` (exactly this command: a translation's hash needs its --lang) run at the start and again at the end "
@@ -219,7 +228,7 @@ def reviewer_rules(role, lid, both=False):
             "6. Phone usability from the captures: nothing clipped, controls and readout understandable. The inquiry mechanics (gating, locking, "
             "reveal, option feedback, 360 px) are already tested (checks above); open the preview in Playwright only for what a capture cannot show, "
             "such as whether the simulation makes sense when you move it.")
-    return ((guardrails() if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only this; the deterministic checks above are not repeated)\n{what}\n\n"
+    return ((guardrails(lid) if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only this; the deterministic checks above are not repeated)\n{what}\n\n"
             f"## Report: write `review/{role}.md`, under 400 words, findings only\n"
             f"Line 1 `VERDICT: PASS` or `VERDICT: FAIL`; line 2 `CONTENT-HASH: <output of python3 scripts/reviews.py hash {lid}>` run at the start and again at the end "
             f"(if it changed, the lesson was edited: redo the review). Then `## Blocking` (FAIL if and only if non-empty; each `file:line — problem — fix`), "
@@ -288,7 +297,7 @@ def added_delta(folder, role, sc):
             "its level, the progression within that level, no repeat of another exercise or of the worked example, the mix of kinds" if role == "pedagogy" else
             "each added exercise and its solution in their captures (mathematical typography, Finnish, the figure it shows, layout at 360 px), and that the set still reads as one")
     added = ", ".join(f"`{i}`" for i in ax["added"]); removed = ", ".join(f"`{i}`" for i in ax["removed"])
-    out = (f"\n## Delta review: whole exercises added (teacher 2026-11-12)\nYou passed this exercise set earlier (report below). Since then only whole exercises were "
+    out = (f"\n## Delta review: whole exercises added (teacher 2026-11-12)\n{passed_intro(sc, 'exercise set')} Since then only whole exercises were "
            f"added{' or replaced' if ax['removed'] else ''}: {added}" + (f"; removed (replaced): {removed}" if ax["removed"] else "") + ". "
            "Every other exercise, its solution, its answer and the figures it shows are exactly as you passed them (`scripts/reviews.py added_exercises` checked this), so do not re-review them. "
            f"Judge {what}. If that cannot be done reliably this way, write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n"
@@ -302,6 +311,14 @@ def added_delta(folder, role, sc):
             f"\n### Your previous report\n```\n{prev.strip()}\n```\n")
     if role == "science": out += block(courses.lesson_file(folder, "answers.py"), f"{at('answers.py')} (now; the lines of the added exercises are new)")
     return out, " ".join(json.dumps(B[i][1], ensure_ascii=False) + "\n" + (SB.get(i) or "") for i in ax["added"])
+
+
+def passed_intro(sc, what):
+    """The first sentence of a delta review. After a FAIL it never says the reviewer passed the current version (work queue 103.1)."""
+    if sc.get("failed"):
+        return (f"Your last report on this {what} is FAIL (below): judge again its Blocking findings, not only the diff. "
+                f"The diff is measured from the earlier version you passed.")
+    return f"You passed this {what} earlier (report below)."
 
 
 def scope_line(sc):
@@ -335,7 +352,7 @@ def exercise_packet(folder, role, fix=False):
                 out += ad[0] + figures_used(folder, role, text=ad[1]) + shots(folder, role, "exercises") + exercise_rules(role, lid, folder) + scope_line(sc)
             elif mode == "delta":
                 prev = (review_dir(folder, "exercises") / f"{role}.md").read_text()
-                out += (f"\n## Delta review\nYou passed this exercise set earlier (report below). Since then only the diff below changed ({sc['why']}). "
+                out += (f"\n## Delta review\n{passed_intro(sc, 'exercise set')} Since then only the diff below changed ({sc['why']}). "
                         f"Judge the diff in its context (the current files are on disk if you need more). If the change cannot be judged reliably this way, "
                         f"write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
                         f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n" + NO_SCOPE)
@@ -347,7 +364,7 @@ def exercise_packet(folder, role, fix=False):
         mode = "fix" if fix else "write"
         out, meta = header(folder, role, mode, "exercises")
         out += ("\n## Rules (NOTES.md; CLAUDE.md is in your context)\n" + sections("NOTES.md", "1. Maths in LaTeX", "2. Numbers, Finnish, scope") + "\n\n"
-                + items("NOTES.md", "3. Lesson form (human decisions 2026-10-25)", "Symbolic first", "Complete solutions", "Every language version") + "\n" + guardrails() + force_rules(lid))
+                + items("NOTES.md", "3. Lesson form (human decisions 2026-10-25)", "Symbolic first", "Complete solutions", "Every language version") + "\n" + guardrails(lid) + force_rules(lid))
         out += exercise_brief(folder) + figures_used(folder, role) + figures_available(folder)
         out += (f"\n## Where files go\n- `{ex.relative_to(ROOT)}/exercises.json` (schema: README \"Exercise schema\") and `{ex.relative_to(ROOT)}/solutions.md` (one `## <id>` block each)\n"
                 f"- `{courses.lesson_rel(folder, 'answers.py')}`: the exercises' answers, one commented line per step, printing `{{id: value}}`\n"
@@ -393,7 +410,7 @@ def packet(folder, role, fix=False, audit=False):
             if (folder / "inquiry.json").exists(): out += "\n" + sections("NOTES.md", "5. Inquiry sequence (teacher's brief 2026-10-25)") + "\n"
             if mode == "delta":
                 prev = (folder / "review" / f"{role}.md").read_text()
-                out += (f"\n## Delta review\nYou passed this lesson earlier (report below). Since then only the diff below changed ({sc['why']}). "
+                out += (f"\n## Delta review\n{passed_intro(sc, 'lesson')} Since then only the diff below changed ({sc['why']}). "
                         f"Judge the diff in its context; the rest of the lesson is as you approved it (the current files are on disk if you need more context). If the change cannot be judged reliably this way, "
                         f"write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
                         f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n" + NO_SCOPE)
@@ -419,7 +436,7 @@ def packet(folder, role, fix=False, audit=False):
         has_sim = d is not None or courses.lesson_file(folder, "sim-spec.md").exists() or meta.get("sim")
         out += "\n## Rules (NOTES.md; CLAUDE.md is in your context)\n" + sections("NOTES.md", "1. Maths in LaTeX", "2. Numbers, Finnish, scope", "3. Lesson form (human decisions 2026-10-25)", "5. Inquiry sequence (teacher's brief 2026-10-25)") + "\n"
         if has_sim: out += "\n" + sections("NOTES.md", "4. Simulations and pages") + "\n"
-        out += guardrails() + force_rules(lid)
+        out += guardrails(lid) + force_rules(lid)
         own = c["paths"]["sims"] / lid
         out += figures_available(folder)
         import assessment                              # the chapter's checks, figure tasks, exit ticket and repeats (NOTES.md §11)
@@ -560,7 +577,7 @@ def visual_packet(folder, part="lesson"):
         elif mode == "delta":
             prev = (review_dir(folder, part) / "visual.md").read_text()
             files = sorted({l[6:] for l in sc["diff"].splitlines() if l.startswith("+++ b/")} | {l[4:].split(":")[0] for l in sc["diff"].splitlines() if l.startswith("--- ") and ":" in l})
-            out += (f"\n## Delta review\nYou passed this {'exercise set' if part == 'exercises' else 'lesson'} earlier (report below). Since then only the diff below changed "
+            out += (f"\n## Delta review\n{passed_intro(sc, 'exercise set' if part == 'exercises' else 'lesson')} Since then only the diff below changed "
                     f"({sc['why']}; categories: {', '.join(sc['categories'])}). Judge the changed text, figures and formulas in their captures, plus enough of the "
                     f"surrounding page to see the layout survived. If that cannot be done reliably, write `ESCALATE: full review needed` as line 3 (verdict FAIL) and stop.\n"
                     f"\nChanged files: {', '.join(f'`{x}`' for x in files) or '(see the diff)'}\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
@@ -637,7 +654,7 @@ def batch(ids, role, lang=courses.SOURCE_LANG):
     """One delta packet for many lessons (module docstring)."""
     out = (f"# Batch packet: delta {role} review of {len(ids)} lessons\nRole: **{role}**. Mode: **delta (batch)**. House rules: `CLAUDE.md` "
            f"(in your context; if it is not, read it), in particular \"Lesson page\" (2026-10-26).\n")
-    if role == "science": out += guardrails()
+    if role == "science": out += "".join(guardrails(l) for l in {courses.is_chemistry(i): i for i in ids}.values())
     if role == "visual": out += visual_rules()
     if role == "pedagogy": out += "\n" + "\n".join(l for l in sections("NOTES.md", "3. Lesson form (human decisions 2026-10-25)").splitlines() if any(k in l for k in ("Figures.", "Textbook illustrations", "Opening illustration")) or l.startswith("  ")) + "\n"
     lang_arg = "" if lang == courses.SOURCE_LANG else f" --lang {lang}"
@@ -679,14 +696,32 @@ def batch(ids, role, lang=courses.SOURCE_LANG):
     print(f"{f.relative_to(ROOT)}: {len(ids) - len(skipped)} lessons, {len(out.encode())} bytes ≈ {len(out.encode()) // 4} tokens" + (f"; not in it: {'; '.join(skipped)}" if skipped else ""))
 
 
+def arguments(argv):
+    """(id or None, {option: value or True}) in any order (work queue 103.9), or None for anything the usage text does not name."""
+    positional, opts, k = [], {}, 0
+    while k < len(argv):
+        x = argv[k]
+        if x in ("--exercises", "--fix", "--audit"): opts[x] = True
+        elif x in ("--role", "--lang", "--batch") and k + 1 < len(argv) and not argv[k + 1].startswith("--"): opts[x] = argv[k + 1]; k += 1
+        elif x.startswith("-"): return None
+        else: positional.append(x)
+        k += 1
+    if opts.get("--role") not in ("science", "pedagogy", "visual", "developer"): return None
+    if "--batch" in opts:
+        return (None, opts) if not positional and set(opts) <= {"--batch", "--role", "--lang"} and opts["--role"] != "developer" else None
+    return (positional[0], opts) if len(positional) == 1 else None
+
+
 if __name__ == "__main__":
-    a = sys.argv[1:]
-    if len(a) in (4, 6) and a[0] == "--batch" and a[2] == "--role" and a[3] in ("science", "pedagogy", "visual"):
-        batch(a[1].split(","), a[3], *(a[5:6] if a[4:5] == ["--lang"] else [])); sys.exit(0)
-    if len(a) < 3 or a[1] != "--role" or a[2] not in ("science", "pedagogy", "visual", "developer"): sys.exit(__doc__)
-    lang = a[a.index("--lang") + 1] if "--lang" in a else courses.SOURCE_LANG   # a translation is a lesson of its own (README "Languages")
-    if a[2] == "visual":
-        if not any(f.name == a[0] for f in courses.lessons(lang=lang)): item_packet(a[0], lang); sys.exit(0)
-        visual_packet(courses.find_lesson(a[0], lang), "exercises" if "--exercises" in a else "lesson"); sys.exit(0)
-    if "--audit" in a and "--exercises" not in a: packet(courses.find_lesson(a[0], lang), a[2], audit=True); sys.exit(0)
-    (exercise_packet if "--exercises" in a else packet)(courses.find_lesson(a[0], lang), a[2], fix="--fix" in a)
+    parsed = arguments(sys.argv[1:])
+    if parsed is None: sys.exit(__doc__)
+    lid, o = parsed
+    role = o["--role"]
+    if "--batch" in o:
+        batch(o["--batch"].split(","), role, *([o["--lang"]] if "--lang" in o else [])); sys.exit(0)
+    lang = o.get("--lang", courses.SOURCE_LANG)   # a translation is a lesson of its own (README "Languages")
+    if role == "visual":
+        if not any(f.name == lid for f in courses.lessons(lang=lang)): item_packet(lid, lang); sys.exit(0)
+        visual_packet(courses.find_lesson(lid, lang), "exercises" if "--exercises" in o else "lesson"); sys.exit(0)
+    if "--audit" in o and "--exercises" not in o: packet(courses.find_lesson(lid, lang), role, audit=True); sys.exit(0)
+    (exercise_packet if "--exercises" in o else packet)(courses.find_lesson(lid, lang), role, fix="--fix" in o)

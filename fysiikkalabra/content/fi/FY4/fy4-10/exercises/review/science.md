@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 95fdb7a6565fcd50
+CONTENT-HASH: b7bb8f56a79b48eb
+
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-10/exercises/solutions.md:65 (L2-02 Kaava) — "joten $\Delta E$ on sama kuin $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1 + m_2)\,v'^2$" puts the final symbolic form in words; "joten $\Delta E = \dots$" or a split with "eli" keeps it an equation.
-- solutions.md:65 — "…; Liike-energian pieneneminen" capital after a semicolon; lower case or a full stop (carried over).
-- solutions.md:97 (ballistic pendulum) — "… on sama kuin …" half in words (carried over).
-- Kaava rows of many tasks — "…, joten …, joten …" twice in one sentence; second "joten" → "ja" (carried over).
-- solutions.md L2-10 c) — two results with no separator between them (carried over).
+- solutions.md:238 (L3-05) — part b uses 1.958 m/s², while the graph step just above gives 1.96 m/s² — show the unrounded value there too (−1.958 ≈ −1.96 m/s²).
 
 ## Checked
-- Round 3, delta: hash 95fdb7a6565fcd50 matches the packet; the diff is the L2-02 Kaava row only; no task, answer, tolerance or id changed.
-- The changed row keeps the physics: $p_\text{ennen} = p_\text{jälkeen}$, $v' = m_1 v_1/(m_1 + m_2)$, decrease $\Delta E = E_\text{k,ennen} - E_\text{k,jälkeen} = \tfrac12 m_1 v_1^2 - \tfrac12 (m_1 + m_2)v'^2$.
-- Recomputed: $v' = 85 \cdot 6{,}0/160\,\text{m/s} = 3{,}1875\,\text{m/s}$, $\Delta E = 1530\,\text{J} - 812{,}8\,\text{J} = 717{,}2\,\text{J}$; agrees with Sijoitus.
-- Captures: none opened (one text row, judged from the diff).
-- Hash 95fdb7a6565fcd50 at start and end.
+- Mode: delta. Only the diff and the tasks it touches were judged; captures not opened (text change).
+- L3-01: with the shown 1.990 m/s, h = 0.20184 m, so 0.2018 m = 20.18 cm is right for the written chain; unrounded 20.185 cm is the key. The answer 20 cm is unchanged; answers.py changed only in its comment.
+- L3-03: 3.0 · 4.0 / 120 = 0.10 m/s and 12.0 m / 0.10 m/s = 120 s. The new sentences keep the right mechanism: gravity acts, but the astronaut, the tool and the station share the same free fall, so the velocity relative to the station is constant.
+- L3-05: a = −0.47 / 0.24 = −1.958 m/s², F = 0.60 kg · 1.958 m/s² = 1.175 N (key), v₀ = 0.9975 ≈ 1.00 m/s, momentum 0.600 kg·m/s on both sides. "Continuing the steady change of velocity back to t = 0" is a right description of the extrapolation.
+- L3-04: only the label changed to "Mallivastaus"; 79.4 km/h, and 72.5 and 85.8 km/h at μ = 0.50 and 0.70, hold.
+- Hash the same at the start and the end.

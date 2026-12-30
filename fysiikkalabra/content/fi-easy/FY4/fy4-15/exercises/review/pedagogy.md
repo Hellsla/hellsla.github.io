@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 24b0740e94848305
+CONTENT-HASH: 7405e90213c7bc77
+
 ## Blocking
+None.
+
 ## Polish
-- None.
+- content/fi-easy/FY4/fy4-15/exercises/exercises.json (fy4-15-L2-11) — the order-of-magnitude rule follows the question — put the two rule sentences first.
+- content/fi-easy/FY4/fy4-15/exercises/exercises.json (fy4-15-L2-08) — 'suuruusluokaltaan' differs in meaning from L2-11 (power of ten) — ask 'Kuinka suuri on sähköteho suunnilleen? Valitse lähin arvo.'
+- content/fi-easy/FY4/fy4-15/exercises/solutions.md (fy4-15-L2-10) — state the graph reading accuracy that justifies a two-figure ratio.
+
 ## Checked
-- Diff: 10^2 feedback and reason feedback now say 125 N is a force (units: kg/m³·m²·m²/s² = N), not "newton of nothing"; correct and clear.
-- Järkevyys efficiency "0,4...0,5" is accurate and consistent with the Betz-limited claim.
-- Earlier polish (wording, pointer to efficiency) addressed; P = 1,7·10^3 W -> 10^3 unchanged.
+- Delta: the hydro power range 'kymmeniä megawatteja tai jopa yli sata megawattia' matches hundreds of m³ per second.
+- The added boundary √10 ≈ 3,2 makes the order-of-magnitude rule explicit, with its FY1 source.

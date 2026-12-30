@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+CONTENT-HASH: b68d03f31daa4a66
 
 ## Blocking
-(none)
 
 ## Polish
-- Line 237: "…varaus on kokonaisluku e:n monikertana, joten ne voivat esiintyä vapaina" reads as if integer charge were the reason. The reason is that they are mesons or baryons; integer charge follows from that (line 202). Two words fix it, e.g. "Kaksi ensimmäistä ovat hadroneja (mesoni ja baryoni), joten ne voivat esiintyä vapaina; niiden varaus on …". This is C as it stands, because the sentence names the hadron types first.
+- lesson.md:319 — "annihilaatiossa ... massa muuttuu kokonaan säteilyn energiaksi" holds for an electron and a positron nearly at rest, not for example for a proton and an antiproton; the theory says "esimerkiksi fotoneiksi" — add "elektronin ja positronin".
+- inquiry.json:290 — "Elektroni on lepton" — "leptoni".
 
 ## Checked
-batch delta review, round 4: both pysahdy boxes. Round 3's Blocking finding (the ud cluster "the detector cannot see") is fixed. ud is now a candidate composition that is not a meson or a baryon, so it is not formed free. This agrees with line 202 and summary line 497. Recomputed: ud̄ = +e, uud = +e, ud = +⅓e. Decay box: Q = (135 − 140) MeV = −5 MeV, so the decay cannot occur. This is consistent with the Q > 0 condition (line 501).
-
-## Vanhan sisällön löydökset
-(none)
+- Whole Finnish lesson, inquiry and exit ticket read; the lesson has no simulation.
+- Recomputed: neutron decay 0,782 MeV, mass difference 1,293 MeV/c², pion decay 33,912 MeV and its mistake values 245,2 and 139,6; hadron and D⁺ charges from the quarks.
+- q, B and L summed for all seven reactions of the table, electron capture and the exit-ticket reaction: each verdict in the texts is right.
+- Conservation of B and total L is presented as an experimentally well-kept rule, separate lepton numbers are not claimed conserved, and the conditions are called necessary, not sufficient, everywhere.
+- The proton's stability is argued from baryon number and lightest baryon; the 10³⁴ a limit is tied to one decay channel.
+- Gravity is kept outside the Standard Model and the graviton called hypothetical in theory, table, check and summary.
+- Figures viewed: scales, particle table with charges, hadrons, annihilation and pair production, photon exchange and beta decay; charges, labels and vertices are right.
+- Every choice has one correct option; every wrong option's feedback is right.
+- Hash the same at the start and the end.

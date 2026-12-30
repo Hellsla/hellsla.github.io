@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["electricity-grid"], ["district-heating"], ["transmission-loss"]],
+    "miksi": [["district-heating", "left2"], ["insulation", "left2"]],
+    "verkko": [["electricity-grid"], ["transformer", "left4"]],
+    "ennuste1": [],
+    "jannite": [["high-voltage"], ["electric-current"]],
+    "taulukko": [],
+    "kaukolampo": [["district-heating"], ["supply-pipe"], ["return-pipe", "left3"], ["insulation", "left4"]],
+    "havio": [["transmission-loss"]],
+    "vertailu": [["district-heating", "left2"], ["energy-loss"]],
+    "katosiko": [["energy-loss"], ["internal-energy", "left2"], ["heat", "left2"]],
+    "varastointi": [["pumped-storage", "left3"], ["heat-store", "left4"]],
+    "esim1": [["district-heating"]],
+    "ratk1": [["energy-loss"]],
+    "esim2": [],
+    "ratk2": [["energy-loss"], ["power", "left5"]]
+  }
+}

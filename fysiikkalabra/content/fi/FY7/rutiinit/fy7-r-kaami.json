@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Käämin magneettikenttä",
+ "variantit": {
+  "kentta": {
+   "tilanne": {
+    "labra": "Pitkässä käämissä on ${{N}}$ kierrosta, sen pituus on ${{l}}\\,\\text{cm}$ ja siinä kulkee virta ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Mikä on magneettivuon tiheys käämin sisällä? Vastaa yksikössä $\\text{mT}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $I={{i}}\\,\\text{A}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: magneettivuon tiheys $B$.",
+    "**Periaate.** Pitkän käämin sisällä magneettikenttä on lähes tasainen, ja sen voimakkuus riippuu virrasta ja kierroksista pituusyksikköä kohti.",
+    "**Kaava.** $B=\\mu_0\\dfrac{N}{l}I$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Sijoitus.** $B=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot\\dfrac{ {{N}} }{ {{l}}\\cdot0{,}01\\,\\text{m}}\\cdot{{i}}\\,\\text{A}$",
+    "**Vastaus.** $B={{a}}\\,\\text{mT}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Käämin kenttä on millitesloja tai milliteslan osia: paljon vahvempi kuin suoran johtimen kenttä senttimetrin päässä samalla virralla."
+   ],
+   "kuva_alt": "Pitkä käämi: johdinta on kierretty sylinterin ympärille. Yläpuolella oleva jana merkitsee käämin pituutta, alanuoli virtaa ja käämin sisällä oleva nuoli magneettikenttää."
+  },
+  "virta": {
+   "tilanne": {
+    "labra": "Pitkässä käämissä on ${{N}}$ kierrosta ja sen pituus on ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Kuinka suuri virta tarvitaan, jotta magneettivuon tiheys käämin sisällä on ${{B}}\\,\\text{mT}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $B={{B}}\\,\\text{mT}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: virta $I$.",
+    "**Periaate.** Pitkän käämin sisällä magneettikenttä on lähes tasainen, ja sen voimakkuus riippuu virrasta ja kierroksista pituusyksikköä kohti.",
+    "**Kaava.** $B=\\mu_0\\dfrac{N}{l}I\\;\\Rightarrow\\; I=\\dfrac{Bl}{\\mu_0 N}$",
+    "**Muunnokset.** $1\\,\\text{cm}=0{,}01\\,\\text{m}$ ja $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
+    "**Sijoitus.** $I=\\dfrac{ {{B}}\\cdot0{,}001\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{N}}}$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tällaisia virtoja saadaan koulun ja teollisuuden virtalähteistä."
+   ],
+   "kuva_alt": "Pitkä käämi: johdinta on kierretty sylinterin ympärille. Yläpuolella oleva jana merkitsee käämin pituutta, alanuoli virtaa ja käämin sisällä oleva nuoli magneettikenttää."
+  }
+ },
+ "virheet": {
+  "kentta-cm": "Muunna käämin pituus metreiksi ennen sijoitusta.",
+  "virta-N-puuttuu": "Kierrosten lukumäärä kuuluu nimittäjään: mitä enemmän kierroksia, sitä pienempi virta riittää."
+ }
+}

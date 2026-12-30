@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 488bea21891a1bfc
-SCOPE: delta numbers,teacher-figure from 799cb028f0c08717 base 146d1b737ca97eeaaeace34f65a0e2ba3434576b
-Covered: fy7-10 exercises solutions.md Kaava and Sijoitus of task 10-22, and the approved protractor figure (10-13); layout checked at 1280 px
+CONTENT-HASH: d89e7304914bd0b4
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-- Round 1 delta, fi-easy, 1280 px: open-exercises-L3-1280-5 and -6 (10-22 Kaava as aligned display block, Sijoitus, summa row, n_ka), -3 and -4 for neighbours; open-exercises-L2-1280-3 and -4 (10-13 with the teacher-approved protractor drawing, scale numbers legible, ray and labels clear, solution reads the angles).
-- Kaava rows align at =, arctan and fractions render, no clipping or red KaTeX. The sum sits as one row. No 390 px solution capture in packet.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 10-4, 10-15, 10-23.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

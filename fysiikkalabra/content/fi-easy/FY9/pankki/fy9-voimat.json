@@ -148,7 +148,7 @@
       "review": [
         "fy4-4"
       ],
-      "figure": "fy4-4/kuvaaja",
+      "figure": "fy4-4/kuvaaja-ab",
       "nimi": "Massa kuvaajasta",
       "kysymys": "Kuvaajassa on kahden kärryn kiihtyvyys. Vaaka-akselilla on kokonaisvoima. Jyrkemmän suoran kärrylle voima $2\\,\\text{N}$ antaa kiihtyvyyden $4\\,\\text{m/s}^2$. Laske kärryn massa.",
       "answer": 0.5,

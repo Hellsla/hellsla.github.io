@@ -48,7 +48,7 @@ Refraction is caused by the change in speed. In the figure, the wavefronts of a 
 </svg>
 
 ### Towards the normal or away from it
-When light passes into an optically denser material, for example from air into water, it is refracted **towards the normal**: the angle of refraction is smaller than the angle of incidence. When light passes into an optically less dense material, for example from water into air, it is refracted **away from the normal**. The path of light is reversible: if a ray travels from air into water along a certain path, a ray coming from the water into the air can travel the same path back. The greater the difference between the refractive indices, the more the ray is refracted at the same angle of incidence. This is why diamond, with a refractive index of $2.42$, bends light much more than water does.
+When light passes into an optically denser material, for example from air into water, it is refracted **towards the normal**: the angle of refraction is smaller than the angle of incidence. When light passes into an optically less dense material, for example from water into air, it is refracted **away from the normal**. The path of light is reversible: if a ray travels from air into water along a certain path, a ray coming from the water into the air can travel the same path back. The further the ratio of the refractive indices is from one, the more the ray is refracted at the same angle of incidence. This is why diamond, with a refractive index of $2.42$, bends light much more than water does.
 
 ### Partial reflection
 Usually, at the boundary between two transparent substances, part of the light is reflected and part passes through the boundary. There are exceptions, however: in total internal reflection no refracted ray travels into the second substance (chapter *Total internal reflection and optical fibre*), and at Brewster's angle a certain direction of polarisation of light is not reflected (chapter *Polarisation of light*).
@@ -66,7 +66,7 @@ When you look at a coin at the bottom of a swimming pool, the rays from the coin
   <foreignObject x="502" y="281.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{water}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/pencil-in-water.webp" alt="A blue pencil leaning in a glass of water against a grey wall; at the water surface the pencil seems to break and shift sideways."><figcaption>A pencil in a glass of water looks broken. Light from the part of the pencil under water is refracted as it passes from the water through the glass into the air, so we see the pencil in a different place from where it is.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/pencil-in-water.webp" alt="A blue pencil standing at a slant in a glass of water against a grey wall; the pencil seems to break below the rim of the glass and to bend in the water."><figcaption>A pencil in a glass of water looks bent. Above the water surface the wall of the glass distorts the view. Light from the part under water is also refracted when it passes from the water through the glass into the air.</figcaption></figure>
 
 ## Formula: Law of reflection and law of refraction
 The law of reflection: the angle of reflection is equal to the angle of incidence,
@@ -79,7 +79,7 @@ The refractive index of a material is the ratio of the speed of light in a vacuu
 ```kaavat
 refractive index for electromagnetic waves (light) :: n = \frac{c}{v}
 ```
-where $c = 3.00 \cdot 10^{8}\,\text{m/s}$ is the speed of light in a vacuum and $v$ the speed of light in the material (m/s). The refractive index has no unit, and for materials transparent to visible light it is always greater than $1$.
+where $c = 3.00 \cdot 10^{8}\,\text{m/s}$ is the speed of light in a vacuum and $v$ the speed of light in the material (m/s), strictly speaking the phase velocity of the wave. The refractive index has no unit, and for materials transparent to visible light it is always greater than $1$.
 
 ```pysahdy
 The speed of light in a vacuum is $3.00 \cdot 10^{8}\,\text{m/s}$ and the refractive index of diamond is $2.42$. How fast does light travel in diamond?

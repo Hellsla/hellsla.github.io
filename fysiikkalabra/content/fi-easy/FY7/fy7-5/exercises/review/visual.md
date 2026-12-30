@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d4743ff8db0e733b
+CONTENT-HASH: 61641859034fa442
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Kaava blocks — rows with a fraction (e.g. $F_\text{m} = m\dfrac{v^2}{r}$) sit tight against the next row; shared component line-height, not a content issue.
+- [Minor] exercises.json 5-18 mistake feedback — "Tarkista nopeuden yksikkö", but the task says "vauhdilla" — "Tarkista vauhdin yksikkö."
+- [Minor] exercises.json 5-19 mistake feedback — "Sen suunta on kääntynyt" leaves open what turned — "Vuon suunta käämin läpi on kääntynyt."
 
 ## Checked
-- fy7-5-open-exercises-L2-1280-4 (induction bar: e = vBl, e = RI, I = e/R, I = vBl/R aligned).
-- Aligned at `=`, operator spacing correct, subscripts upright, nothing clipped, no horizontal overflow; framed block reads cleanly inside the open solution; prose around the block (e.g. "Vauhti v lähtee pois laskusta, joten T ei riipu vauhdista.") reads fine.
-- Only 1280 px captures exist for exercises.
+- Own 390 px renders from preview/: the new mistake feedback triggered with a wrong value in all ten changed tasks (5-1, 5-2, 5-4, 5-7, 5-10, 5-12, 5-13, 5-18, 5-19, 5-20); 5-6 answer and solution opened.
+- Feedback stays inside its card, wraps cleanly, no overflow.
+- Delta only; other tasks and solutions not reopened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

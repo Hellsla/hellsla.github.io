@@ -28,7 +28,7 @@
 
 **Sijoitus:** $A = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{24{,}0\,\text{h} / 6{,}01\,\text{h}} = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{3{,}9933} = 600\,\text{MBq} \cdot 0{,}062789 = 37{,}67\,\text{MBq}$
 
-**Vastaus:** $38\,\text{MBq}$. Vastauksessa on kaksi merkitsevää numeroa, koska aktiivisuus $600\,\text{MBq}$ on annettu kahden tai kolmen merkitsevän numeron tarkkuudella.
+**Vastaus:** $38\,\text{MBq}$. Vastauksessa on kaksi merkitsevää numeroa. Aktiivisuuden $600\,\text{MBq}$ loppunollat voivat olla merkitseviä tai eivät, joten tulosta ei ilmoiteta tätä tarkemmin.
 
 **Järkevyys:** Vuorokaudessa kuluu lähes tasan neljä puoliintumisaikaa, ja $600\,\text{MBq} : 16 = 37{,}5\,\text{MBq}$. Todellisuudessa aktiivisuus on vielä pienempi, koska osa merkkiaineesta poistuu virtsan mukana.
 
@@ -67,7 +67,7 @@
 **Järkevyys:** Energia on hyvin pieni. Se lämmittäisi kasvainta vain noin $0{,}0005\,\text{K}$. Vaikutus ei perustu lämpenemiseen. Energia tulee ionisaatioina, jotka rikkovat DNA:ta.
 
 ## fy8-14-L1-05
-**Annettu:** alkuaktiivisuus $A_0 = 37\,\text{kBq}$, amerikium-241:n puoliintumisaika $T_{1/2} = 432\,\text{a}$, aika $t = 100\,\text{a}$
+**Annettu:** alkuaktiivisuus $A_0 = 37\,\text{kBq}$, amerikium-241:n puoliintumisaika $T_{1/2} = 433\,\text{a}$, aika $t = 100\,\text{a}$
 
 **Kysytty:** aktiivisuus $A$ kilobecquereleinä
 
@@ -77,11 +77,11 @@
 
 **Muunnokset:** Niitä ei tarvita, koska aika ja puoliintumisaika ovat molemmat vuosina.
 
-**Sijoitus:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 432\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0{,}23148} = 37\,\text{kBq} \cdot 0{,}85176 = 31{,}52\,\text{kBq}$
+**Sijoitus:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 433\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0{,}23095} = 37\,\text{kBq} \cdot 0{,}85208 = 31{,}53\,\text{kBq}$
 
 **Vastaus:** $32\,\text{kBq}$. Vastauksessa on kaksi merkitsevää numeroa, kuten aktiivisuudessa $37\,\text{kBq}$.
 
-**Järkevyys:** Sata vuotta on alle neljäsosa puoliintumisajasta. Aktiivisuus ei ehdi puolittua, vaan se pienenee selvästi alle $50\,\%$: se pieneni noin $15\,\%$. Siksi savuilmaisimen lähde toimii koko laitteen käyttöiän.
+**Järkevyys:** Sata vuotta on alle neljäsosa puoliintumisajasta. Aktiivisuus ei ehdi puolittua, vaan se pienenee selvästi vähemmän kuin $50\,\%$: se pieneni noin $15\,\%$. Siksi savuilmaisimen lähde toimii koko laitteen käyttöiän.
 
 ## fy8-14-L2-01
 **Annettu:** elävän puun hiilen aktiivisuus $A_0 = 0{,}23\,\text{Bq}$ grammaa kohti, löydön aktiivisuus $A = 0{,}029\,\text{Bq}$ grammaa kohti, hiili-14:n puoliintumisaika $T_{1/2} = 5700\,\text{a}$
@@ -219,7 +219,7 @@ $$
 
 **Vastaus:** noin $8{,}9$. Vastauksessa on kaksi merkitsevää numeroa, kuten puoliintumispaksuuksissa $1{,}8\,\text{cm}$ ja $0{,}27\,\text{cm}$.
 
-**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta. Pehmytkudoksessa olisi ollut noin $0{,}56$. Säde B puolittuu siis noin kolme kertaa useammin, ja $2^3 = 8$. Pienellä energialla kontrasti on suuri. Siksi pienetkin kalkkeumat näkyvät mammografiassa.
+**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta. Pehmytkudoksessa olisi ollut noin $0{,}56$. Säde B käy siis läpi noin kolme puoliintumista enemmän kuin säde A, ja $2^3 = 8$. Pienellä energialla kontrasti on suuri. Siksi pienetkin kalkkeumat näkyvät mammografiassa.
 
 ## fy8-14-L3-03
 **Annettu:** lyijyn puoliintumispaksuus fotoneille, joiden energia on $511\,\text{keV}$, $d_{1/2} = 3{,}9\,\text{mm}$, läpi pääsevä osuus ${I : I_0} = 5{,}0\,\% = 0{,}050$
@@ -252,7 +252,7 @@ $$
 
 **Periaate:** Positroni on varattu hiukkanen. Se pysähtyy kudoksessa jo muutaman millimetrin matkalla ja annihiloituu elektronin kanssa. Annihilaatiossa hiukkaset häviävät ja niistä syntyy säteilyä. Alussa liikemäärä on lähes nolla. Siksi syntyy kaksi fotonia, jotka lähtevät vastakkaisiin suuntiin. Niillä on sama energia $E_\gamma = m_e c^2 = 511\,\text{keV}$.
 
-**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi. Fotonien yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Kun piirretään monta janaa, niiden leikkauskohta näyttää merkkiaineen paikan. Ilmaisin ei havaitse positronia itseään. Positroni pysähtyy kudokseen, koska se on sähkövarauksellinen eikä kulje suoraan ulos. Fotonien energia on aina $511\,\text{keV}$.
+**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi. Fotonien yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Kun monista janoista lasketaan kuva, se näyttää merkkiaineen paikan. Ilmaisin ei havaitse positronia itseään, koska positroni pysähtyy kudokseen. Positronilla on sähkövaraus, eikä se kulje suoraan ulos. Fotonien energia on aina $511\,\text{keV}$.
 
 Energia ei kerro syvyyttä vaan sen, että kyseessä on annihilaatio.
 
@@ -363,7 +363,7 @@ H &= k A_0 + H_\text{TT} \\
 \end{aligned}
 $$
 
-**Muunnokset:** Niitä ei tarvita, koska odotusaika ja puoliintumisaika ovat molemmat minuutteina. Annoskerroin on millisievertteinä megabecquerelia kohti.
+**Muunnokset:** Niitä ei tarvita, koska odotusaika ja puoliintumisaika ovat molemmat minuutteina. Annoskerroin on millisieverteinä megabecquerelia kohti.
 
 **Sijoitus:** $A_\text{kuv} = 2{,}0\,\tfrac{\text{MBq}}{\text{kg}} \cdot 75\,\text{kg} = 150\,\text{MBq}$ ja $\left(\tfrac{1}{2}\right)^{60\,\text{min} / 110\,\text{min}} = \left(\tfrac{1}{2}\right)^{0{,}5455} = 0{,}6853$, joten $A_0 = \dfrac{150\,\text{MBq}}{0{,}6853} = 218{,}9\,\text{MBq}$. Tällöin $$
 \begin{aligned}
@@ -374,7 +374,7 @@ H &= 0{,}019\,\tfrac{\text{mSv}}{\text{MBq}} \cdot 218{,}9\,\text{MBq} \\
 \end{aligned}
 $$
 
-**Vastaus:** a) $10\,\text{mSv}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $75\,\text{kg}$ ja aktiivisuudessa $2{,}0\,\tfrac{\text{MBq}}{\text{kg}}$. b) Kokonaisannos on noin kaksi luonnon säteilyn vuosiannosta ($10{,}16 : 5{,}1 = 2{,}0$). Se on siis selvästi suurempi kuin vuosiannos. Tutkimus on oikeutettu, kun lääkäri arvioi kaksi asiaa. Tulos ratkaisee hoitoa koskevan kysymyksen, eikä pienemmän annoksen menetelmällä saada samaa tietoa.
+**Vastaus:** a) $10\,\text{mSv}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $75\,\text{kg}$ ja aktiivisuudessa $2{,}0\,\tfrac{\text{MBq}}{\text{kg}}$. b) Kokonaisannos on noin kaksi luonnon säteilyn vuosiannosta ($10{,}16 : 5{,}1 = 2{,}0$). Se on siis selvästi suurempi kuin vuosiannos. Tutkimus on oikeutettu, kun lääkäri arvioi, että kaksi asiaa toteutuu. Ensiksi tulos ratkaisee hoitoa koskevan kysymyksen. Toiseksi pienemmän annoksen menetelmällä ei saada samaa tietoa.
 
 Silloin hyöty potilaalle on suurempi kuin säteilyn aiheuttama pieni lisäriski. Annos optimoidaan käyttämällä pienintä aktiivisuutta, jolla kuva onnistuu.
 
@@ -387,7 +387,7 @@ Silloin hyöty potilaalle on suurempi kuin säteilyn aiheuttama pieni lisäriski
 
 **Periaate:** Oletetaan, että säteily vaimenee puoliintumispaksuuden mukaan. Silloin jokainen yhtä paksu lisäkerros pienentää laskentataajuutta samalla kertoimella. Laskentataajuus on verrannollinen ilmaisimeen osuvan säteilyn intensiteettiin. Siksi $R = R_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$. Tuntematon paksuus ratkaistaan logaritmilla.
 
-**Kuvaajan lukeminen:** Taulukosta luetaan kaikkien levyjen laskentataajuudet. Kohdassa a) lasketaan suhteet $689 : 1006 = 0{,}685$, $468 : 689 = 0{,}679$, $327 : 468 = 0{,}699$ ja $221 : 327 = 0{,}676$. Ne ovat lähes samat, noin $0{,}68$, vaikka mittauksessa on pientä satunnaisvaihtelua. Jokainen $5{,}0\,\text{mm}$ levyä pienentää siis laskentataajuuden samaan murto-osaan. Se sopii eksponentiaaliseen vaimenemiseen. Kohdassa b) lasketaan puoliintumispaksuus taulukon ensimmäisestä ja viimeisestä rivistä.
+**Taulukon lukeminen:** Taulukosta luetaan kaikkien levyjen laskentataajuudet. Kohdassa a) lasketaan suhteet $689 : 1006 = 0{,}685$, $468 : 689 = 0{,}679$, $327 : 468 = 0{,}699$ ja $221 : 327 = 0{,}676$. Ne ovat lähes samat, noin $0{,}68$, vaikka mittauksessa on pientä satunnaisvaihtelua. Jokainen $5{,}0\,\text{mm}$ levyä pienentää siis laskentataajuuden samaan murto-osaan. Se sopii eksponentiaaliseen vaimenemiseen. Kohdassa b) lasketaan puoliintumispaksuus taulukon ensimmäisestä ja viimeisestä rivistä.
 
 Tarkistuksena voi sovittaa suoran $\ln R$:n ja $d$:n välille kaikkiin viiteen pisteeseen. Se antaa $d_{1/2} = 9{,}18\,\text{mm}$ ja $d_x = 12{,}1\,\text{mm}$ eli saman vastauksen.
 
@@ -413,7 +413,7 @@ $$
 
 **Muunnokset:** Niitä ei tarvita, koska paksuudet ovat millimetreinä. Laskentataajuuksien suhde on paljas luku.
 
-**Sijoitus:** b) $d_{1/2} = \dfrac{20{,}0\,\text{mm} \cdot 0{,}69315}{\ln (1006 : 221)} = \dfrac{13{,}863\,\text{mm}}{1{,}5157} = 9{,}147\,\text{mm}$. c) $d_x = 9{,}147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0{,}69315} = 9{,}147\,\text{mm} \cdot \dfrac{0{,}9174}{0{,}69315} = 9{,}147\,\text{mm} \cdot 1{,}3236 = 12{,}11\,\text{mm}$
+**Sijoitus:** b) $d_{1/2} = \dfrac{20{,}0\,\text{mm} \cdot 0{,}69315}{\ln (1006 : 221)} = \dfrac{13{,}863\,\text{mm}}{1{,}5156} = 9{,}147\,\text{mm}$. c) $d_x = 9{,}147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0{,}69315} = 9{,}147\,\text{mm} \cdot \dfrac{0{,}9173}{0{,}69315} = 9{,}147\,\text{mm} \cdot 1{,}3234 = 12{,}11\,\text{mm}$
 
 **Vastaus:** c) $12\,\text{mm}$. Vastauksessa on kaksi merkitsevää numeroa. Puoliintumispaksuus $d_{1/2}$ on määritetty kalibroinnista, ja mittausten satunnaisvaihtelu rajoittaa sen tarkkuuden noin kahteen numeroon (suhteet $0{,}68 \pm 0{,}01$). Kohdassa b) alumiinin puoliintumispaksuus on $9{,}1\,\text{mm}$.
 
@@ -484,5 +484,5 @@ $$
 &= 330\,\text{min}
 \end{aligned}
 $$
-**Vastaus:** b) $t = 330\,\text{min}$ eli $5{,}5\,\text{h}$, kolme merkitsevää numeroa kuten luetussa puoliintumisajassa. Kohdassa c) käyrä on kohdassa $t = 330\,\text{min}$ arvossa $60\,\text{MBq}$ (kolme puoliintumisaikaa: $480 \to 240 \to 120 \to 60$), joten tulokset täsmäävät.
+**Vastaus:** b) $t \approx 330\,\text{min}$ eli noin $5{,}5\,\text{h}$, kaksi merkitsevää numeroa, koska puoliintumisajan lukutarkkuus on noin $5\,\text{min}$. Kohdassa c) käyrä on kohdassa $t = 330\,\text{min}$ arvossa $60\,\text{MBq}$ (kolme puoliintumisaikaa: $480 \to 240 \to 120 \to 60$), joten tulokset täsmäävät.
 **Järkevyys:** Aktiivisuus pienenee suhteeseen $60 : 480 = 1 : 8 = \left(\tfrac{1}{2}\right)^3$, joten tarvitaan kolme puoliintumisaikaa. Aika $330\,\text{min}$ on kolme kertaa $110\,\text{min}$.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9504f73fe260955f
+CONTENT-HASH: 847d484dbe9c377c
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta judged: in the L2 sanity check of solutions.md the number "1200" now carries its unit (1200 r/min). The student sees that the quantity is a rotation rate in r/min and not hertz, which makes the 60-fold warning clearer.
-- Physics unchanged: 1200 r/min = 20 Hz, so using 1200 as hertz gives a 60-fold result, as stated.
-- Unit style is consistent with the rest of the set (\,\text{r/min}, thin space).
-- Levels, counts, task wording, figures and the earlier PASS are untouched.
+- Delta: the 2π feedback now names the formula and defines f; repairs the confusion without giving the value.
+- The added 24 V in the reasonableness check completes the comparison with 23 V.
+- Significant-figure sentence is simpler; "Taulukon lukeminen" fits the data.
+- "Keskimääräinen jännite on" makes the answer a full sentence.
+- Language checked: fi-easy. Hash unchanged at start and end.

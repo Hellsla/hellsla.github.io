@@ -13,7 +13,7 @@ If the angle becomes so large that the measurement fails, I use the pulling meth
 
 *Repetitions.* I measure each shoe five times in turn, so that any change in the surface affects both equally. I record every reading in a table.
 
-Chooses an instrument whose resolution is sufficient to detect the difference and mentions it: the spring balance scale interval $0.2\,\text{N}$ and the kitchen scale resolution $1\,\text{g}$.
+Chooses an instrument whose resolution is sufficient to detect the difference and mentions it: when tilting, the inclinometer resolution $0.1^\circ$; when pulling, the spring balance scale interval $0.2\,\text{N}$ and the kitchen scale resolution $1\,\text{g}$.
 
 ### b)
 **Find:** how the coefficient of static friction is calculated from the measurements and how the difference between the shoes is shown
@@ -285,7 +285,7 @@ The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$.
 
 Density alone does not prove the rock type, however: the table values are typical, not absolute limits, and many other rock types also have a density of $2.6\text{–}2.8\,\text{g/cm}^3$. Certainty comes only when the density is compared with, for example, the colour, grains and hardness of the stone.
 
-The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$: ranges can be told apart only if they are more than $3\,\%$ apart.
+The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$: the upper limit of the result, $2760\,\text{kg/m}^3$, is only $40\,\text{kg/m}^3$ below the lower limit of basalt, so an uncertainty of more than $120\,\text{kg/m}^3$ (about $4.5\,\%$) would extend the interval into the basalt range as well.
 
 ### d)
 **Find:** which measurement limits the precision more and how the result is made more precise
@@ -383,7 +383,7 @@ The assumption can be tested by drawing the $(v^2, s)$ graph. If the assumption 
   <foreignObject x="97.5" y="80.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k = \tfrac{7.2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0.12\,\tfrac{\text{s}^2}{\text{m}}$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points are close to a straight line through the origin, so the assumption of constant deceleration is supported. The line is drawn through the origin, because at zero speed the braking distance is zero. The distant point $(60\,\text{m}^2/\text{s}^2;\ 7.2\,\text{m})$ is read from the line, so the slope is $k = \tfrac{7.2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0.12\,\text{s}^2/\text{m}$. Since $s = \tfrac{1}{2a}\, v^2$, the slope is $k = \tfrac{1}{2a}$ and the deceleration is
+**Model answer:** The points are close to a straight line through the origin, so the assumption of constant deceleration is supported. The line is fitted to the points, and it passes through the origin within the measurement accuracy, as the model predicts. The distant point $(60\,\text{m}^2/\text{s}^2;\ 7.2\,\text{m})$ is read from the line, so the slope is $k = \tfrac{7.2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0.12\,\text{s}^2/\text{m}$. Since $s = \tfrac{1}{2a}\, v^2$, the slope is $k = \tfrac{1}{2a}$ and the deceleration is
 
 $$
 \begin{aligned}
@@ -435,7 +435,7 @@ two significant figures as in the braking distances and the slope.
 **Principle:** The sliding friction force is directly proportional to the normal force, $F_\mu = \mu N$, so the points should lie on a straight line through the origin. A systematic error shifts all points in the same direction, a random error scatters them in both directions (chapter *Measuring and the reliability of a measurement*).
 **Reading the graph:** The points lie close to a line through the origin. The deviations of the points from the line are at most about $0.1\,\text{N}$, and they go sometimes up and sometimes down.
 **Model answer:** There is no sign of a systematic error: if the spring balance had been zeroed wrongly, the line would cross the vertical axis above or below the origin, and every point would be the same distance from its correct place. Here the line passes through the origin, so the zero point at least is in order. A scale error, that is a wrong calibration of the balance, would still give a line through the origin, so this does not rule out every systematic error. The scatter of the points on both sides of the line is random variation, for example the balance reading fluctuating while pulling and the limit of reading accuracy. Its size is of the same order as the scale division $0.1\,\text{N}$.
-**Reasonableness:** When the normal force is $0\,\text{N}$, the friction force is zero, so the line must pass through the origin. The deviations are about $2\,\%$ of the largest friction force, so the variation is small.
+**Reasonableness:** When the normal force is $0\,\text{N}$, the friction force is zero according to the model. The line fitted to the points passes through the origin, so the data agree with the model. The deviations are about $2\,\%$ of the largest friction force, so the variation is small.
 
 ### b)
 **Given:** the points $(5\,\text{N};\ 1.1\,\text{N})$, $(10\,\text{N};\ 2.1\,\text{N})$, $(15\,\text{N};\ 3.3\,\text{N})$, $(20\,\text{N};\ 4.2\,\text{N})$ and $(25\,\text{N};\ 5.4\,\text{N})$
@@ -595,7 +595,7 @@ Another weakness is that there is only one reading at each current. The measurem
 **Find:** the circuit diagram of the measurement
 **Graph:** The circuit symbols are the standard ones: in the battery the long thin line is the plus terminal and the short thick line the minus terminal, the meters are circles and the variable resistor has a slanted arrow. The ammeter measures current, so it is connected in series with the battery and the variable resistor. The voltmeter measures voltage, so it is connected in parallel with the variable resistor (chapter *Measurements in an electric circuit*).
 
-<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Circuit diagram of the measurement. A rectangular loop has on the left a battery standing upright with the plus terminal at the top, at the top an ammeter, that is, a circle with A, and on the right a variable resistor, that is, a rectangle with a slanted arrow through it. The voltmeter, a circle with V, is on a wire of its own in parallel with the variable resistor: its leads join the top wire to the right of the ammeter and the bottom wire. So the ammeter is in series between the battery and the variable resistor, and it is not between the voltmeter and the battery." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Circuit diagram of the measurement. A rectangular loop has on the left a battery standing upright with the plus terminal at the top, at the top an ammeter, that is, a circle with A, and on the right a variable resistor, that is, a rectangle with a slanted arrow through it. The voltmeter, a circle with V, is on a wire of its own in parallel with the variable resistor: its leads join the top wire to the right of the ammeter and the bottom wire. So the ammeter is in series between the battery and the junction with the voltmeter." style="max-width:100%;font-size:24px">
   <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <polyline points="380,80 380,270" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <circle cx="380" cy="80" r="6" fill="#1f2933"/>
@@ -616,12 +616,12 @@ Another weakness is that there is only one reading at each current. The measurem
   <foreignObject x="365" y="283.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{variable resistor}$</div></foreignObject>
 </svg>
 
-**Model answer:** The loop has the battery, the ammeter and the variable resistor in series. The leads of the voltmeter join on both sides of the variable resistor, so the voltmeter is in parallel with it. The ammeter is between the battery and the junction of the voltmeter.
+**Model answer:** The loop has the battery, the ammeter and the variable resistor in series. The leads of the voltmeter join on both sides of the variable resistor, so the voltmeter is in parallel with it. The ammeter is between the battery and the junction with the voltmeter.
 
 ### b)
 **Given:** the $(I, U)$ table; the model $U = E - R I$; the first row $(0.10\,\text{A};\ 4.29\,\text{V})$ and the last row $(0.50\,\text{A};\ 3.37\,\text{V})$
 **Find:** the source voltage $E$ and the resistance $R$ that reduces the voltage
-**Principle:** The model $U = E - R I$ is the equation of a straight line: when $U$ is plotted as a function of the current $I$, the slope is $-R$ and the value of the line at zero current is $E$. The slope is read from two rows far apart (chapter *Electromotive force and internal resistance*).
+**Principle:** The model $U = E - R I$ is the equation of a straight line: when $U$ is plotted as a function of the current $I$, the slope is $-R$ and the value of the line at zero current is $E$. A line is fitted to the points. Here it passes through the first and last points, so the slope is read from them (chapter *Electromotive force and internal resistance*).
 **Formula:** $R = -\dfrac{\Delta U}{\Delta I}$ and $E = U + R I$
 **Conversions:** None needed: the quantities are already in volts and amperes.
 **Substitution:** $$
@@ -641,7 +641,7 @@ $$
 ### c)
 **Given:** $R = 2.3\,\Omega$, the resistance of the ammeter $R_\text{A} = 0.50\,\Omega$
 **Find:** the internal resistance $R_\text{s}$ of the battery and the error of the result of part b as a percentage
-**Principle:** The ammeter is between the battery and the junction of the voltmeter, so the voltage drops across both the internal resistance of the battery and the ammeter: $U = E - (R_\text{s} + R_\text{A}) I$. The slope of the line is therefore $-(R_\text{s} + R_\text{A})$, and $R = R_\text{s} + R_\text{A}$ (chapter *Electromotive force and internal resistance*). The error is systematic.
+**Principle:** The ammeter is between the battery and the junction with the voltmeter, so the voltage drops across both the internal resistance of the battery and the ammeter: $U = E - (R_\text{s} + R_\text{A}) I$. The slope of the line is therefore $-(R_\text{s} + R_\text{A})$, and $R = R_\text{s} + R_\text{A}$ (chapter *Electromotive force and internal resistance*). The error is systematic.
 **Formula:** $R_\text{s} = R - R_\text{A}$ and the error $\dfrac{R - R_\text{s}}{R_\text{s}} \cdot 100\,\% = \dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\%$
 **Conversions:** None needed: all quantities are in ohms.
 **Substitution:** $$
@@ -683,7 +683,7 @@ The improvement would show in the data. At $0.50\,\text{A}$ the voltage drop in 
 ### a)
 **Given:** $\alpha_1 = 22^\circ \ldots 72^\circ$ and $\alpha_2 = 15^\circ \ldots 41^\circ$
 **Find:** the refractive index $n$
-**Principle:** The law of refraction $\sin\alpha_1 = n \sin\alpha_2$ is the equation of a straight line: when $\sin\alpha_1$ is plotted as a function of $\sin\alpha_2$, the slope is $n$. The slope is calculated from two rows far apart (chapter *Reflection and refraction of light*).
+**Principle:** The law of refraction $\sin\alpha_1 = n \sin\alpha_2$ is the equation of a straight line: when $\sin\alpha_1$ is plotted as a function of $\sin\alpha_2$, the slope is $n$. A line is fitted to the points. Here its slope is almost the same as between the first and last rows, so it is calculated from them (chapter *Reflection and refraction of light*).
 **Formula:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{\sin\alpha_{1,6} - \sin\alpha_{1,1}}{\sin\alpha_{2,6} - \sin\alpha_{2,1}}$
 **Conversions:** None needed: the angles are in degrees and the calculator uses degrees.
 **Substitution:** $$

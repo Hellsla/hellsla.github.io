@@ -15,7 +15,10 @@
       "text": "The energy of a chocolate bar ($200\\,\\text{g}$) is $4.4\\,\\text{MJ}$, and the energy of an adult's day's food is about $10\\,\\text{MJ}$. How many chocolate bars correspond in energy to a day's food?",
       "answer": 2.3,
       "unit": "bars",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.44, "feedback": "You divided the bar's energy by the daily energy. The question asks how many bars are needed."}
+      ]
     },
     {
       "id": "fy2-2-L1-03",
@@ -40,7 +43,10 @@
       "figure": "fy2-2/tikapuut-kohteet",
       "answer": 100000,
       "unit": "batteries",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "This is the number of steps on the scale. Each step is a factor of ten."}
+      ]
     },
     {
       "id": "fy2-2-L1-06",
@@ -82,7 +88,10 @@
       ],
       "answer": 1200,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4800, "feedback": "The bag holds less than $100\\,\\text{g}$. Can it contain more energy?"}
+      ]
     },
     {
       "id": "fy2-2-L1-08",
@@ -98,7 +107,7 @@
     {
       "id": "fy2-2-L1-09",
       "level": 1,
-      "text": "The thermal energy of a pellet boiler is $1\\,\\text{MJ}$. Which of the following values is equal to $1\\,\\text{MJ}$?",
+      "text": "A pellet boiler produces $1\\,\\text{MJ}$ of thermal energy. Which of the following values is equal to $1\\,\\text{MJ}$?",
       "kind": [
         "concept"
       ],
@@ -160,7 +169,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Error: the kilocalorie was read as a calorie, so the factor $1000$ was forgotten. Then $2000\\,\\text{cal}$ gives only $E \\approx 8.4\\cdot10^{3}\\,\\text{J}$. A day's food would not even match one small battery."
+          "feedback": "Error: the kilocalorie was read as a calorie, so the factor $1000$ was forgotten. Then $2000\\,\\text{cal}$ gives only $E \\approx 8.4\\cdot10^{3}\\,\\text{J}$. That is less than the energy of a phone battery ($54\\,\\text{kJ}$), so the result is far too small for a day's food."
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
@@ -185,7 +194,10 @@
       "text": "On a hike you eat a $100\\,\\text{g}$ chocolate bar with an energy of $2.2\\,\\text{MJ}$ and a bag of nuts with an energy of $800\\,\\text{kJ}$. How much energy do you get in total? Give the answer in megajoules.",
       "answer": 3.0,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 802.2, "feedback": "You added megajoules and kilojoules. Convert to the same unit first."}
+      ]
     },
     {
       "id": "fy2-2-L2-02",
@@ -202,7 +214,10 @@
       "text": "An LED lamp receives electrical energy of $6.0\\,\\text{kJ}$. It turns $1.5\\,\\text{kJ}$ of it into light, and the rest turns into thermal energy in the lamp. The light hits the walls and surfaces of the room and is absorbed by them. How much energy has finally turned into thermal energy in the room? Give the answer in kilojoules.",
       "answer": 6.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.5, "feedback": "This is the energy that turns to heat in the lamp at once. What happens to the light in the room?"}
+      ]
     },
     {
       "id": "fy2-2-L2-04",
@@ -215,7 +230,7 @@
     {
       "id": "fy2-2-L2-05",
       "level": 2,
-      "text": "Breakfast consists of the foods in the table. Calculate the total energy of the breakfast in megajoules. What length of walk corresponds to that energy, when walking uses $220\\,\\text{kJ}$ of energy per kilometre? Give the answer in kilometres.",
+      "text": "Breakfast consists of the foods in the table. In the table, $E_{100}$ is the energy in $100\\,\\text{g}$ of food. Calculate the total energy of the breakfast in megajoules. What length of walk corresponds to that energy, when walking uses $220\\,\\text{kJ}$ of energy per kilometre? Give the answer in kilometres.",
       "kind": [
         "data"
       ],
@@ -246,7 +261,10 @@
             "190"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 4.04545, "feedback": "You added the energies per hundred grams. Take into account how many grams of each are eaten."}
+      ]
     },
     {
       "id": "fy2-2-L2-06",
@@ -258,7 +276,10 @@
       ],
       "answer": 2.5,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.65085, "feedback": "You added numbers in different units, like the student. Convert each to the same unit first."}
+      ]
     },
     {
       "id": "fy2-2-L2-07",
@@ -310,7 +331,11 @@
       "text": "In Finland, on average about $790\\,\\text{TJ}$ of electrical energy is consumed per day (calculated from Statistics Finland data for 2023). An Olkiluoto 3 nuclear power plant unit produces electrical energy of $140\\,\\text{TJ}$ per day. What is the smallest number of such units whose output would cover the whole consumption? Give the answer as a whole number.",
       "answer": 6,
       "unit": "units",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true,
+      "mistakes": [
+        {"value": 5, "feedback": "You rounded down. Are this many units enough to cover the whole consumption?"}
+      ]
     },
     {
       "id": "fy2-2-L3-02",
@@ -318,7 +343,11 @@
       "text": "In the reactor of a nuclear power plant unit, thermal energy of $370\\,\\text{TJ}$ is released per day. Of this, $140\\,\\text{TJ}$ turns into electricity, and the rest is carried into the sea by the cooling water. Heating a detached house takes, for example, $72\\,\\text{GJ}$ per year. The energy transferred to the sea in one day corresponds to a year's heating for how many detached houses?",
       "answer": 3200,
       "unit": "houses",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5138.89, "feedback": "You used all the reactor's energy. Part of it becomes electricity and does not reach the sea."},
+        {"value": 1944.44, "feedback": "You used the energy turned into electricity. The question asks for the energy going to the sea."}
+      ]
     },
     {
       "id": "fy2-2-L3-03",

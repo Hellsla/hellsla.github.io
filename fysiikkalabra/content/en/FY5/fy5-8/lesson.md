@@ -93,7 +93,7 @@ Because the force of the spring always points towards the equilibrium position. 
 ```
 
 ### Harmonic force
-When a spring is neither stretched nor compressed too much, the magnitude of the spring force is directly proportional to the displacement: double the displacement gives double the force. A force whose magnitude is directly proportional to the displacement of an object from the equilibrium position and which always points towards the equilibrium position is called a **harmonic force**. The force of a spring is its most common example. The restoring force of a pendulum is also approximately harmonic for small swings. In the chapter *The mass–spring oscillator and the pendulum* we see what kind of motion a harmonic force produces.
+When a spring is neither stretched nor compressed too much, the magnitude of the spring force is directly proportional to the displacement: double the displacement gives double the force. A force whose magnitude is directly proportional to the displacement of an object from the equilibrium position and which always points towards the equilibrium position is called a **harmonic force**. The force of a spring is its most common example. In a hanging spring the equilibrium position is not at the natural length, so there the restoring force is the sum of the spring force and the weight, not the spring force alone. The restoring force of a pendulum is also approximately harmonic for small swings. In the chapter *The mass–spring oscillator and the pendulum* we see what kind of motion a harmonic force produces.
 
 ### The force of the spring and the force that stretches the spring
 When a hand stretches a spring, two objects interact: the hand pulls the spring, and the spring pulls the hand. By Newton's third law these forces are equal in magnitude and opposite in direction, but they act on different objects. The force $\overline{F}_\text{v}$ that stretches the spring acts on the spring (the subscript v comes from the Finnish *venyttävä*, stretching, as in the simulation). The spring force $\overline{F}$ acts on the hand or on the object at the end of the spring. So only the spring force is drawn in the free-body diagram of the object.
@@ -123,7 +123,7 @@ Compressed. By $F = -kx$, $F > 0$ only when $x < 0$, and then the spring is shor
 ```
 
 ### The spring constant from a measurement
-The spring constant is determined by measuring. Weights are hung from the spring, and for each weight the extension $x$ of the spring is measured. A weight hanging at rest pulls the spring with a force equal to the weight $mg$ of the weight. This is the force stretching the spring, whose magnitude is
+The spring constant is determined by measuring. Weights are hung from the spring, and for each weight the extension $x$ of the spring is measured. A mass hanging at rest pulls the spring with a force equal to the weight $mg$ of the mass. This is the force stretching the spring, whose magnitude is
 ```latex
 F_\text{v} = kx
 ```
@@ -173,7 +173,7 @@ where $F_\text{v}$ is the stretching force ($\text{N}$) and $x$ the extension ($
   <circle cx="216" cy="227" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="278" cy="184.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="340.5" cy="151.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="402.5" cy="109" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="433.5" cy="90" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="169.5" cy="253" r="8" fill="none" stroke="#c92a2a" stroke-width="2.5"/>
   <circle cx="402.5" cy="111" r="8" fill="none" stroke="#c92a2a" stroke-width="2.5"/>
   <foreignObject x="101.5" y="68" width="70" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$k = \dfrac{\Delta F_\text{v}}{\Delta x}$</div></foreignObject>
@@ -182,13 +182,13 @@ where $F_\text{v}$ is the stretching force ($\text{N}$) and $x$ the extension ($
 The gradient is read from two points of the fitted line, not from two measurement points. In the example data of the graph the line passes through the points $(0.025\,\text{m};\ 1.0\,\text{N})$ and $(0.100\,\text{m};\ 4.0\,\text{N})$, so $k = \tfrac{3.0\,\text{N}}{0.075\,\text{m}} = 40\,\text{N/m}$. The points are chosen far apart, so that the uncertainty of the reading affects the result little. You can make the same measurement yourself in the laboratory investigation [Determining the spring constant](../fy10-jousivakio.html) (page in Finnish).
 
 ### Elastic potential energy
-In the chapter *Kinetic energy, potential energy and mechanical energy* it was stated that a stretched spring has elastic potential energy. Now its magnitude can be calculated. When a spring is stretched slowly from its rest length to extension $x$, the stretching force does work, and the work is stored in the spring as potential energy. The work of a constant force, $W = Fs$, is the area of a rectangle in an $(s, F)$ graph (chapter *Conservation of mechanical energy and the work–energy principle*). The stretching force is not constant, however, but grows steadily from zero to $kx$. So the work is the triangle between the $(x, F_\text{v})$ graph and the $x$-axis, with base $x$ and height $kx$. The elastic potential energy is
+In the chapter *Kinetic energy, potential energy and mechanical energy* it was stated that a stretched spring has elastic potential energy. Now its magnitude can be calculated. When a spring is stretched slowly from its rest length to extension $x$, the stretching force does work, and the work is stored in the spring as potential energy. The work of a constant force, $W = Fs$, is the area of a rectangle in an $(s, F)$ graph (chapter *Conservation of mechanical energy and the work–energy principle*). The stretching force is not constant, however, but grows steadily from zero to $kx$. So the work is the area of the triangle between the $(x, F_\text{v})$ graph and the $x$-axis, with base $x$ and height $kx$. The elastic potential energy is
 ```kaavat
 potential energy of a harmonic oscillator :: E_\text{p} = \frac{1}{2}kx^2
 ```
 where $E_\text{p}$ is the elastic potential energy ($\text{J}$), $k$ the spring constant ($\text{N/m}$) and $x$ the extension or compression ($\text{m}$). At the rest length the elastic potential energy is zero.
 
-<svg data-fig="pinta-ala" viewBox="0 0 600 360" role="img" aria-label="Diagram without numerical values: the line F_v = kx going up from the origin. On the horizontal axis the extensions x and 2x, on the vertical axis the forces kx and 2kx. The triangle under the line for extension x is coloured orange and labelled E_p: its base is x and its height kx. The larger triangle for extension 2x is divided by dashed lines into four identical triangles, one of which is coloured, so its area is 4 E_p." style="max-width:100%;font-size:24px">
+<svg data-fig="pinta-ala" viewBox="0 0 600 360" role="img" aria-label="Diagram without numerical values: the line F_v = kx going up from the origin. On the horizontal axis the extensions x and 2x, on the vertical axis the forces kx and 2kx. The triangle under the line for extension x is coloured green and labelled E_p: its base is x and its height kx. The larger triangle for extension 2x is divided by dashed lines into four identical triangles, one of which is coloured, so its area is 4 E_p." style="max-width:100%;font-size:24px">
   <line x1="99" y1="306" x2="454" y2="306" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M466,306 L453,312 L453,300 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="100" y1="307" x2="100" y2="50" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -204,16 +204,18 @@ where $E_\text{p}$ is the elastic potential energy ($\text{J}$), $k$ the spring 
   <foreignObject x="70" y="311.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="472" y="291.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x$</div></foreignObject>
   <foreignObject x="90" y="7.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F_\text{v}$</div></foreignObject>
-  <polygon points="248,306 395.5,306 395.5,95.5 248,201" fill="#ffc078" fill-opacity="0.3"/>
-  <polygon points="100,306 248,306 248,201" fill="#ffc078" fill-opacity="0.95"/>
+  <polygon points="248,306 395.5,306 395.5,95.5 248,201" fill="#b2f2bb" fill-opacity="0.35"/>
+  <polygon points="100,306 248,306 248,201" fill="#b2f2bb" fill-opacity="0.95"/>
   <line x1="248" y1="306" x2="248" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="248" y1="201" x2="395.5" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="248" y1="306" x2="395.5" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="395.5" y1="306" x2="395.5" y2="95.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <polyline points="100,306 425,74.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="184" y="260" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E_\text{p}$</div></foreignObject>
-  <foreignObject x="409.5" y="233.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$4E_\text{p}$</div></foreignObject>
-  <path d="M401.5,304 h6 V97.5 h-6" fill="none" stroke="#e8590c" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M100,306 L395.5,306 V95.5 Z" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="407.5" y1="248" x2="297" y2="236" stroke="#2b8a3e" stroke-width="1.5" stroke-linecap="butt"/>
+  <circle cx="297" cy="236" r="4" fill="#2b8a3e"/>
+  <foreignObject x="411.5" y="233.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$4E_\text{p}$</div></foreignObject>
   <foreignObject x="200" y="65.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$F_\text{v} = kx$</div></foreignObject>
 </svg>
 
@@ -248,12 +250,12 @@ A fisherman weighs a fish with a spring balance. When a fish of mass $1.20\,\tex
   <line x1="148" y1="118" x2="154" y2="118" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="148" y1="134" x2="154" y2="134" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="148" y1="150" x2="154" y2="150" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="130" y1="168" x2="130" y2="186" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="130" y1="160" x2="130" y2="186" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M130,186 q8,0 8,8 q0,8 -8,8" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M72,250 Q130,196 190,250 Q130,300 72,250 Z" fill="url(#fy58-fish)" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M190,250 L224,226 L220,274 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <circle cx="92" cy="244" r="4" fill="#1f2933"/>
-  <path d="M130,202 L130,212" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M130,202 L130,224" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
   <line x1="270" y1="30" x2="270" y2="320" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <rect x="370" y="150" width="120" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="430" y1="180" x2="430" y2="263" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>

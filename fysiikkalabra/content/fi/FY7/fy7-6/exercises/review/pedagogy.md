@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 40335a70ce72a5eb
+CONTENT-HASH: 64b3d8b7bad3df71
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Kaava steps now start from the basic law (ΣF = 0, energy balance, e = NΔΦ/Δt) and simplify symbolically before substitution; no number, unit or answer changed.
-- Derivations are in the order law, rearranged, final form; each can be followed by a student who could not solve the task.
-- Language checked: fi. Hash 40335a70ce72a5eb at start and end.
+- Delta: sanamuotojen täsmennykset (putoamisaikojen keskiarvot, kulmakerroin likiarvona) selkeyttävät perustelua.
+- Summa 4,806 ja vastauksen 0,10 W merkitsevät numerot johdonmukaisia.
+- Delta only; language checked: fi. Hash unchanged at start and end.

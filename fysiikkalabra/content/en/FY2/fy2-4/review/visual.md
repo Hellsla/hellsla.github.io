@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 28bd50fabb5a4d1b
+CONTENT-HASH: 8c7bd8af48c3001d
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-4-lab-1280 — the capture shows the simulation at its default 60 W while the experiment card says the initial state is 40 W; this is the state before "Set up" is pressed, not a defect of the diff — no change needed unless the page is meant to open in the experiment state.
+- [Minor] lang/en.json:1247 `sims.fy2-4.nuolet` (sim-390, exp-koe-2) — over 15 words, so templates/sim-embed.js folds the colour key behind "Assumptions of the model and explanation", next to a second "Assumptions of the model"; Finnish shows the key — shorten to "Green is useful output, orange is losses. Arrow widths show the powers."
 
 ## Checked
-- Delta: only assets/sims/fy2/fy2-4/sim.js changed (simulation graphics). Opened fy2-4-sim-390.png (phone) and fy2-4-lab-1280.png (laptop, simulation beside the experiment).
-- Canvas: the energy-flow picture (grey electricity arrow, lamp box with glow, thin green light arrow, wide orange heat arrow) reads clearly; labels are LaTeX with units (P_o = 60 W, P_a = 3 W (light), P_h = 57 W (heat), eta = 5 %); arrow widths match the powers; nothing clipped or overlapping at either width; colours are consistent with the figure palette.
-- Readout, sliders, speed select and the closed boxes are legible; no horizontal overflow. The motion frames were not captured (the packet says none found), so the animation itself was not judged.
-- Surrounding page layout survived; the other captures were not opened because they do not depend on the diff.
+- Delta. Captures: exp-koe-1-390-1, exp-koe-2-390-1 (new intro wording, P_o label above the arrow), sim-390.
+- Own 360 px renders of the preview simulation, all six devices (kettle and motor also at maximum): the P_o label clears the other labels and arrows; no label–label overlap or clipping.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

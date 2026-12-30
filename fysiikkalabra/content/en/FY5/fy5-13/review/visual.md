@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4a4ce5577d9fa5d3
+CONTENT-HASH: 2e73983215c0307c
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, 390 px — the string picture is cropped at the left by the canvas edge (vibrator case touches the edge); existing layout, consider a few px margin.
+- [Minor] lesson.md, tube paragraph - "the pressure varies the opposite way" is unclear - "the pressure variation follows the opposite pattern: greatest at a displacement node, smallest at an antinode".
+- [Minor] sim canvas, 390 px - the vibrator case is still cut at the left edge (as before) - add a few px of margin.
 
 ## Checked
-- delta (sim.js render only): opened fy5-13-sim-1280.png, fy5-13-sim-t50-390.png and docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-13-ennen-jalkeen.png (string, open pipe, closed pipe, before/after at 360, 390 and 1280 px).
-- Gradients, shadows and the pale rim on the string add depth without hiding the string, nodes (N/A labels), dimension line or graph; the blue string and its envelope stay distinct; the labels and graph are unchanged and legible; no clipping or overflow.
+- Delta. Opened: sim-390, sim-1280, exp-koe-1-390-1, intro-1280, theory-1280-1 and -3, open-ennusta-1280-1.
+- The new Pause button fits the controls at both widths; "loop" is defined in the theory and matches the prediction text; no clipping or overflow from the changed text.
+- Feedback and model-answer wording (closed in the captures) judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

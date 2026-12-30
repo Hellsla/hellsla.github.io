@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 29d577a00a4f375b
+CONTENT-HASH: 97697cfee2d20008
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-2/exercises/exercises.json (L1-10, option $10^{0}\,\text{m}$ feedback) — the check still uses $10\,\text{m}$ for an option that means about $1\,\text{m}$. The numbers are right ($\sqrt{2 \cdot 2{,}8 \cdot 10} \approx 7{,}5\,\text{m/s}$). Optional: "jopa $10\,\text{m}$:n matkalla".
+- content/fi/FY4/fy4-2/exercises/solutions.md:181 (L3-04; carried over, still there) — "se pienenee joka välillä" can be read as a fall inside each interval, which the data cannot show — "se pienenee väliltä toiselle".
+- content/fi/FY4/fy4-2/exercises/solutions.md:145 (L2-05; carried over, still there) — "kärry kiihtyy tasaisesti" is listed as given, but the task does not say it — take it from the points lying close to a line.
+- content/fi/FY4/fy4-2/exercises/exercises.json L1-06 and L2-07 (carried over, not re-judged) — the option texts "painon vastavoima" and "portit mittaavat nopeuden suoraan" were reported as uncorrected in their feedback — correct them there.
 
 ## Checked
-- Round 1 blocker fixed: the $10^{2}$ feedback now argues over the whole $25\,\text{s}$ run ($35\,\text{m/s} \cdot 25\,\text{s} \approx 875\,\text{m}$). That is consistent with the uniformly accelerated model and with the correct option.
-- Recomputed: $a = 2{,}8\,\text{m/s}^2$, $s = \tfrac12 v t = 875\,\text{m}$, so $10^{3}\,\text{m}$ (mantissa $8{,}75$, clear of the $2{,}5\ldots3{,}5$ band). $t = 22\ldots28\,\text{s}$ gives $770\ldots980\,\text{m}$, the same decade.
-- Wrong options: $2{,}8$ is in $10^{0}$, $70$ in $10^{2}$, and $2{,}19\cdot10^{4}$ in $10^{4}$. Each matches its option, and exactly one option is correct.
-- solutions.md L1-10 Järkevyys now explains the real runway length with safety margin. The physics is right.
-- answers.py runs and its asserts hold.
-- Hash 29d577a00a4f375b at start and end.
+- Mode: delta. Judged: the two changed lines (L2-05, L1-10) with their whole solutions; the other tasks stand on the previous PASS.
+- L2-05: least-squares fit from the task's table gives a = 0.8371 m/s² and v₀ = 0.2171 m/s, so the line's value at 3.0 s is 2.729 m/s. The new 2.73 m/s is right and agrees with the slope calculation; the old 2.74 came from rounded coefficients.
+- L1-10: ½ · 70 m/s · 25 s = 875 m; 8.8 is above √10 ≈ 3.2, so the order of magnitude is 10³ m. The stated limit is right.
+- Captures not opened (text change). Hash the same at the start and the end.

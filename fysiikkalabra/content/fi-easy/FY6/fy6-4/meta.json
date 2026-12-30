@@ -29,5 +29,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-ohmin-laki": "Vastuksen jännite, virta ja resistanssi: $U = RI$.",
+    "fy6-2": "Virtamittari kytketään sarjaan, jännitemittari rinnan komponentin kanssa.",
+    "card:fy6-sahkovirta": "Virran suunta on sovittu: ulkoisessa piirissä plusnavasta miinusnapaan."
+  }
 }

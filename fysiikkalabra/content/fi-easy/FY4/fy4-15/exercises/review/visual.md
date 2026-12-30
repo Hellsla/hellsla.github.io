@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 24b0740e94848305
-SCOPE: delta added-exercise from 775b15e10f821e0e base 59cea5741c08
+CONTENT-HASH: 7405e90213c7bc77
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] 13-20 Tarkempi lasku — "ks." is hard for an S2 reader and the chapter name is not set off — "Katso FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*."
 
 ## Checked
-- Delta round 2: changed feedback and solution text of the order-of-magnitude task. Opened fy4-15-open-exercises-L2-1280-13 and -14 (task, answer box, Järkevyys block at 1280 px); changed feedback source read: LaTeX units with thin spaces, decimal comma, no clipping, layout intact. Hash unchanged at the end.
+- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
+- 390 px: 13-2, 13-20 (changed), 13-24. 1280 px: 13-2.
+- Both changed sentences read clearly and the maths renders.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

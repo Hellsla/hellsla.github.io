@@ -15,5 +15,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-faradayn-induktiolaki": "The induced emf is $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$; in a closed circuit it drives a current.",
+    "card:fy7-kaami": "A current-carrying coil is a magnet; the right-hand rule gives its N pole.",
+    "card:fy2-energian-sailymislaki": "Energy is neither created nor destroyed; it changes form or is transferred.",
+    "card:fy4-painon-potentiaalienergia": "If a weight falls without resisting forces, potential energy $mgh$ turns into kinetic energy.",
+    "card:fy2-teho": "Power is energy per unit time, $P = \\tfrac{E}{t}$."
+  }
 }

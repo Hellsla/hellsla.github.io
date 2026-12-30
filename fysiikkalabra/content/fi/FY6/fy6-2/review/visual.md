@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9077b8a3fdc44e8a
+CONTENT-HASH: b30cc43b6542c92f
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] sim.js diff — the change only affects the plain-text values written to the experiment tables (decimal sign and digits as the display shows them); I did not open the table captures at full size.
+- None.
 
 ## Checked
-- Delta (sim.js table values, test assertions): fy6-2-sim-390 (wires, lamp, meter, readout, selectors, no clipping; decimal comma and units in LaTeX).
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff, plus fy6-2-sim-390, fig-1–9-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).

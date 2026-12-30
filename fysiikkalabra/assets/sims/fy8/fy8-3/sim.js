@@ -19,7 +19,7 @@ new p5((p) => {
   const NARROW = { H: 1056, bx: 300, by: 208, r0: 20, dr: 34, ax: 110, eTop: 474, k: 90, gap0: 802, gap1: 814, y1: 842, l0: 125, l1: 400,
                    nx: 432, title: [118, 446], arrowX: 300, elX: 200, zy: 888, sy0: 906, sy1: 950, ty: 978, atY: 1034, panel: [0, 0, 600, 868] };
   const ZONES = [{ name: 'uv', a: 90, b: 130, x0: 20, x1: 130, ticks: [100] },
-                 { name: 'nakyva', a: 380, b: 700, x0: 150, x1: 450, ticks: [400, 500, 600, 700] },
+                 { name: 'nakyva', a: 380, b: 750, x0: 150, x1: 450, ticks: [400, 500, 600, 700] },
                  { name: 'ir', a: 1000, b: 1900, x0: 480, x1: 580, ticks: [1500] }];
   let G = WIDE, sk = 1, fh = 13, labels = [];
   let selMode, slNy, slNa, slE, selSpeed, btnGo, btnClear, lNy, lNa, lE, wrapNy, wrapE, readout;
@@ -60,7 +60,7 @@ new p5((p) => {
     }
     let nEnd = na, Ek = 0;
     if (Ef >= -Ea - 1e-9) { nEnd = 0; Ek = Ef + Ea; }
-    else for (let m = na + 1; m <= NMAX; m++) if (Math.abs(En(m) - Ea - Ef) <= TOL) { nEnd = m; break; }
+    else { let best = TOL; for (let m = na + 1; m <= NMAX; m++) { const d = Math.abs(En(m) - Ea - Ef); if (d <= best) { best = d; nEnd = m; } } }
     return { mode, ny, na, Ef, Ey: nEnd > 0 ? En(nEnd) : 0, Ea, dE: Ef, lambda: lamNm(Ef), nEnd, Ek, valid: 1 };
   }
 
@@ -233,7 +233,14 @@ new p5((p) => {
     const A = anim ? anim.S : S;
     if (A.valid && A.lambda > 0) {
       const x = zoneX(A.lambda);
-      if (x !== null) { p.noStroke(); p.fill(...HEATC); p.triangle(x, sy0 - 2 * sk, x - 6 * sk, sy0 - 12 * sk, x + 6 * sk, sy0 - 12 * sk); }
+      if (x !== null) { p.noStroke(); p.fill(...HEATC); p.triangle(x, sy0 - 2 * sk, x - 6 * sk, sy0 - 12 * sk, x + 6 * sk, sy0 - 12 * sk); window.simState.marker = { x, off: 0 }; }
+      else {   // between or outside the strip's parts: an arrow beside the nearest part, pointing towards the wavelength
+        const l = A.lambda, ends = ZONES.flatMap((z) => [{ l: z.a, x: z.x0, d: -1 }, { l: z.b, x: z.x1, d: 1 }]);
+        const e = ends.reduce((a, b) => (Math.abs(b.l - l) < Math.abs(a.l - l) ? b : a));
+        const x0 = e.x + 3 * e.d, x1 = e.x + 13 * e.d, y = sy0 - 7 * sk;
+        p.noStroke(); p.fill(...HEATC); p.triangle(x1, y, x0, y - 6 * sk, x0, y + 6 * sk);
+        window.simState.marker = { x: x1, off: e.d };
+      }
     }
     lab('$\\lambda\\ (\\text{nm})$', 590, G.atY, 'r', INKC);
   }

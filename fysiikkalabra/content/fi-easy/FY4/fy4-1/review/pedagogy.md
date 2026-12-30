@@ -1,25 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 2ebb112280ea05d7
+CONTENT-HASH: f9ed59543ac4c9fc
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json (data, solution) — "Pienimmän neliösumman suoran kulmakerroin on 1,49 ± 0,03" and "kaksi merkitsevää numeroa" are not explained, and this is the Selkeä suomi version — drop the least-squares sentence or write "Tietokoneen laskema paras suora antaa 1,49 m/s".
-- inquiry.json (data) — the solution says the graph reading is good to about 1 m, but the answer tolerance is 0,03 around 1,5. A student who reads 18,5 m gets 1,44 and may be marked wrong. Widen the tolerance (about 0,1) or tell the student to read to the nearest 0,5 m.
-- lesson.md keskinopeus formula — the lesson writes $v_\text{k}$ but the glossary term keskinopeus uses $v_\text{ka}$. Pick one symbol.
-- inquiry.json check-3, last criterion — "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä" is not what the question asks. Replace it with "Sanon, että nouseva osa tarkoittaa menoa ja laskeva osa paluuta" (the model answer already says this).
-- Workload — 3 predictions, 3 experiments, 2 interpret tasks, the worked example, Etsi virhe, Siirto, 20 exercises and 3 checks add up to more than an hour. The predictions that wait in the closed box, Etsi virhe and Siirto could be marked `optional`.
+- lesson.md:12 — Ydinajatus paragraph mixes displacement, distance and the FY1 notation change (over 120 words), and "neljä kilometriä" comes without the shop's distance. — Split before "Siirtymä ei ole sama asia" and before "FY1:n luvussa"; write "Pyöräilijä voi ajaa kahden kilometrin päässä olevalle kaupalle ja takaisin."
+- exit-ticket.json:7 — "Yksi nousee jyrkemmin kuin toinen. Kolmas laskee." is hard to parse. — "Kaksi suoraa nousee, ja toinen niistä on jyrkempi. Kolmas suora laskee."
+- exit-ticket.json:3 — "komponentti" (also lesson.md:110) is never explained. — Add once: "komponentti eli luku, jonka etumerkki kertoo suunnan x-akselilla".
+- inquiry.json:353 — The data solution uses "Pienimmän neliösumman suoran" and "±" unexplained. — "Tietokoneen sovittaman suoran kulmakerroin on noin 1,49 m/s."
+- inquiry.json:323 — The lesson text's only measured-data task (LOPS goal) sits in the closed "Lisää tutkittavaa" box (core exercise 1-14 does cover the goal). — Consider `"core": true`.
 
 ## Checked
-- Path: hook (cyclist: matka 4 km, siirtymä 0), retrieval of s/t, predictions, experiments, theory, example, transfer, checks. The Miksi question is answered in the text and again in reflect and check-3.
-- Slot goals: constant-velocity motion, graph analysis from data (robot's noisy data, fitting a line, choosing far-apart points) and vector notation (overline, signs) are all covered, with no extra content.
-- Predictions: each has distinct, misconception-based options and feedback that repairs them. The figure options (captures #7–#10) are legible and need no label to answer; the correct option's feedback cites model values and comes only after the student commits.
-- Experiments: tapaus is locked and t varies, with at least 2 rows. Values are consistent with the feedback (A and D both at 12 m at 6 s). Each can refute its prediction, and the sim says what the model leaves out.
-- Simulation (captures #2–#5): picture, graph and readout are clear, and usage and assumptions sit in closed boxes. It is usable at 390 px.
-- Figures (#6–#16): hero, displacement, round-trip, slope and jogger graph are near their paragraphs, with axes and units. The edestakainen graph is clear.
-- The example has 7 stages, symbolic first, with a reasonableness check. It differs from the exercises and the siirto task.
-- The siirto task has three hints, and its common mistakes are real (x=vt, full time, v given as the answer).
-- The exit ticket tests the core ideas: signed displacement, slope, matka versus siirtymä.
-- Finnish: grammar is correct and numbers carry units in LaTeX. Sentences are short and glossary terms are used.
-- Hash unchanged at the end. I did not judge the exercise set (it is reviewed apart).
+- Path: retrieval, three predictions, carts simulation, theory, staged example (7 steps), error spotting, transfer, three checks; fits one lesson with optional parts folded.
+- Prediction figures are legible at 390 px; wrong options match real misconceptions and feedback repairs them.
+- Experiments lock the case, vary t and record positions; readings refute each wrong prediction.
+- Theory figures sit beside or directly under their text (1280/390) and are uncluttered; colour has labels.
+- Simulation usable at 390 and 1280 px; explanations are behind the three closed boxes.
+- Opening illustration and the cyclist question are answered in theory and check 3, not disclosed before commitment.
+- Data and E-cart graphs are legible and needed for their questions.
+- check-3 criteria are observable and match the question; exit ticket tests displacement, slope sign and average velocity.

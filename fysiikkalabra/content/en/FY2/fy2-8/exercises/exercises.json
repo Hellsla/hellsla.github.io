@@ -7,7 +7,10 @@
       "text": "An example household uses $3000\\,\\text{kWh}$ of electricity a year. The electricity is produced with hydropower, whose life-cycle emission factor is $24\\,\\text{g/kWh}$. How much carbon dioxide equivalent is produced per year by the household's electricity use? Give the answer in kilograms.",
       "answer": 72,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 125, "feedback": "You divided the energy by the emission factor. Check the units g/kWh and kWh."}
+      ]
     },
     {
       "id": "fy2-8-L1-02",
@@ -23,7 +26,10 @@
       "text": "An electric car uses $18\\,\\text{kWh}$ of electricity over a distance of $100\\,\\text{km}$. The electricity used to charge the car has been produced with wind power, whose life-cycle emission factor is $12\\,\\text{g/kWh}$. How much carbon dioxide equivalent is produced per $100\\,\\text{km}$? Give the answer in grams.",
       "answer": 220,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "You divided the energy by the factor. Combine them so that kWh cancels."}
+      ]
     },
     {
       "id": "fy2-8-L1-04",
@@ -31,7 +37,10 @@
       "text": "The life-cycle emission factor of rooftop panels is $41\\,\\text{g/kWh}$ and that of natural gas electricity is $490\\,\\text{g/kWh}$. Both produce the same amount of electricity. How many times as large is the emission of natural gas electricity compared with that of rooftop panels?",
       "answer": 12,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.0836735, "feedback": "You formed the ratio the wrong way round. Which has the larger emissions?"}
+      ]
     },
     {
       "id": "fy2-8-L1-05",
@@ -40,7 +49,10 @@
       "figure": "fy2-8/emissions",
       "answer": 1.2,
       "unit": "kg",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1.968, "feedback": "You read the wrong bar. The electricity is produced from natural gas."}
+      ]
     },
     {
       "id": "fy2-8-L1-06",
@@ -55,24 +67,24 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "The gases of the atmosphere reflect most of the Sun's radiation back into space before it reaches the ground.",
+          "text": "Greenhouse gases reflect most of the Sun's radiation back into space.",
           "figure": "fy2-8/pick-reflect",
           "feedback": "That is not so. Most of the Sun's radiation passes through the atmosphere to the ground and warms it. Greenhouse gases mainly affect the thermal radiation emitted by the ground."
         },
         {
-          "text": "The atmosphere absorbs all of the Sun's radiation into itself and uses it to warm the ground from above.",
+          "text": "Greenhouse gases absorb all of the Sun's radiation and use it to warm the ground.",
           "figure": "fy2-8/pick-absorb",
           "feedback": "The atmosphere does not absorb all the radiation: most of the Sun's radiation reaches the ground directly and warms it."
         },
         {
-          "text": "The atmosphere produces thermal energy itself and uses it to warm the ground both by day and by night.",
+          "text": "Greenhouse gases produce thermal energy themselves and use it to warm the ground.",
           "figure": "fy2-8/pick-source",
           "feedback": "The atmosphere is not a source of energy. The energy that warms the ground comes from the Sun, and the atmosphere only slows down the escape of energy."
         },
         {
           "text": "Greenhouse gases let the Sun's radiation through but slow down the escape of the ground's thermal radiation.",
           "figure": "fy2-8/pick-pass",
-          "feedback": "Correct: the ground is warmed by the Sun's radiation and emits thermal radiation, whose escape greenhouse gases slow down. That is why the mean surface temperature is about $+15\\,{}^\\circ\\text{C}$, while a simple radiative balance model gives an effective radiating temperature of about $-18\\,{}^\\circ\\text{C}$.",
+          "feedback": "Correct: the ground is warmed by the Sun's radiation and emits thermal radiation, whose escape greenhouse gases slow down. If we calculate the temperature at which the Earth would radiate into space as much energy as it receives from the Sun, with no thermal radiation held back by the atmosphere, we get about $-18\\,{}^\\circ\\text{C}$. The mean temperature of the ground is about $+15\\,{}^\\circ\\text{C}$.",
           "correct": true
         }
       ]
@@ -94,7 +106,7 @@
           "correct": true
         },
         {
-          "text": "In Oulu on Tuesday morning there was a frost of $-10\\,{}^\\circ\\text{C}$ and in the afternoon it sleeted.",
+          "text": "In Oulu on Tuesday morning there was a frost of $10\\,{}^\\circ\\text{C}$ and in the afternoon it sleeted.",
           "feedback": "This describes the situation of one day in a given place, so it is weather. Weather changes from hour to hour and from day to day."
         },
         {
@@ -110,9 +122,9 @@
     {
       "id": "fy2-8-L1-08",
       "level": 1,
-      "text": "An example school uses $40\\,000\\,\\text{kWh}$ of electricity a year. The electricity is produced with nuclear power, whose life-cycle emission factor is $12\\,\\text{g/kWh}$. How much carbon dioxide equivalent is produced per year by the school's electricity use? Give the answer in kilograms.",
-      "answer": 480,
-      "unit": "kg",
+      "text": "How many kilowatt-hours of wind electricity ($12\\,\\text{g/kWh}$) can be produced before the emission is the same as from one kilowatt-hour of coal electricity ($820\\,\\text{g/kWh}$)? Give the answer in kilowatt-hours.",
+      "answer": 68,
+      "unit": "kWh",
       "tolerance": 0.02
     },
     {
@@ -125,6 +137,9 @@
       "tolerance": 0.04,
       "hints": [
         "The value is in the MAFY table *Polttoaineiden LHV-lämpöarvoja*."
+      ],
+      "mistakes": [
+        {"value": 94, "feedback": "This is the energy released in megajoules. The question asks for the mass of carbon dioxide."}
       ]
     }
   ],
@@ -141,8 +156,8 @@
       "id": "fy2-8-L2-02",
       "level": 2,
       "core": true,
-      "text": "An example household uses $3600\\,\\text{kWh}$ of electricity a year. The electricity was first produced with coal ($820\\,\\text{g/kWh}$), but the household switches to buying wind electricity ($12\\,\\text{g/kWh}$). By how many tonnes of carbon dioxide equivalent do the yearly emissions decrease? Give the answer in tonnes.",
-      "answer": 2.9,
+      "text": "An example household uses $3600\\,\\text{kWh}$ of electricity a year. The electricity was first produced with coal ($820\\,\\text{g/kWh}$), but the household switches to buying electricity produced with rooftop solar panels ($41\\,\\text{g/kWh}$). By how many tonnes of carbon dioxide equivalent do the yearly emissions decrease? Give the answer in tonnes.",
+      "answer": 2.8044,
       "unit": "t",
       "tolerance": 0.02
     },
@@ -152,7 +167,10 @@
       "text": "The electricity production of a small factory produced $12\\,\\text{t}$ of carbon dioxide equivalent during a year. The electricity was produced with natural gas, whose emission factor is $490\\,\\text{g/kWh}$. How much electricity did the factory produce? Give the answer in kilowatt-hours.",
       "answer": 24000,
       "unit": "kWh",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5880, "feedback": "You multiplied the emissions by the factor. Solve $m = eE$ for the energy and check units."}
+      ]
     },
     {
       "id": "fy2-8-L2-04",
@@ -160,7 +178,10 @@
       "text": "The emission factor for the burning of petrol is $69\\,\\text{g/MJ}$. Give the emission factor in the unit $\\text{g/kWh}$, when $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$. Only burning is counted, not the whole life cycle.",
       "answer": 250,
       "unit": "g/kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 19.1667, "feedback": "You converted the wrong way. Is there more or less emission per kilowatt-hour than per megajoule?"}
+      ]
     },
     {
       "id": "fy2-8-L2-05",
@@ -197,7 +218,10 @@
             "414"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 34, "feedback": "This is the change over the whole period. The question asks for the change per year."}
+      ]
     },
     {
       "id": "fy2-8-L2-06",
@@ -243,7 +267,11 @@
             "2"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 16, "feedback": "This is the change in millions of tonnes. The question asks for a percentage."},
+        {"value": 35.5556, "feedback": "You compared the change with the final value. Which value is the decrease measured from?"}
+      ]
     },
     {
       "id": "fy2-8-L2-07",
@@ -352,12 +380,16 @@
       "figure": "fy2-8/emissions",
       "answer": 6.6,
       "unit": "t",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 16.4, "feedback": "This is the emission with coal. The question asks how much it would fall."},
+        {"value": 9.8, "feedback": "This is the emission with gas. Compare it with the current one."}
+      ]
     },
     {
       "id": "fy2-8-L2-10",
       "level": 2,
-      "text": "We look at how low-emission the electricity of different countries is. The chart of <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (accessed 16 November 2026) shows the lifecycle emission factor $e$ of electricity production (on the page ”lifecycle carbon intensity”, source Ember) and the shares of the production methods. The table holds the values read from the page, so the task works even after the data on the page has changed. You may compare the table with the page's current view, but no answer depends on it.\n\na) Compare the electricity production of Finland, Sweden and Poland in $2025$. Which two production methods give the largest shares in each country?\n\nb) Calculate the ratio of the largest to the smallest emission factor $e$. How many times larger is the largest value?\n\nc) An appliance uses $5.0\\,\\text{kWh}$ of electrical energy. Calculate the calculated emission of this use in each of the three countries with the country's emission factor. Give the answer in kilograms.\n\nd) Explain in one sentence why the emission factor alone does not tell which country's electricity production is the most environmentally friendly.\n\nEnter in the answer box the emission of Poland's electricity from part c) in kilograms.",
+      "text": "We look at how low-emission the electricity of different countries is. The chart of <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (accessed 16 November 2026) shows the lifecycle emission factor $e$ of electricity production (on the page “lifecycle carbon intensity”, source Ember) and the shares of the production methods. The table holds the values read from the page, so the task works even after the data on the page has changed. You may compare the table with the page's current view, but no answer depends on it.\n\na) Compare the electricity production of Finland, Sweden and Poland in $2025$. Which two production methods give the largest shares in each country?\n\nb) Calculate the ratio of the largest to the smallest emission factor $e$. How many times larger is the largest value?\n\nc) An appliance uses $5.0\\,\\text{kWh}$ of electrical energy. Calculate the estimated emission of this use in each of the three countries with the country's emission factor. Give the answer in kilograms.\n\nd) Explain in one sentence why the emission factor alone does not tell which country's electricity production is the most environmentally friendly.\n\nEnter in the answer box the emission of Poland's electricity from part c) in kilograms.",
       "kind": [
         "data",
         "reasoning"
@@ -429,12 +461,15 @@
             "4.9"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.1763, "feedback": "You used another country's factor. The answer box asks for Poland."}
+      ]
     },
     {
       "id": "fy2-8-L2-11",
       "level": 2,
-      "text": "The amount of electricity produced by wind power varies with the weather. The page <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (accessed 16 November 2026) shows Finland's electricity production and the estimate of the carbon dioxide emission of the electricity consumed in $\\text{g/kWh}$. The table holds the readings at whole hours from the page's ”Today” view on 16 November 2026 (Finnish time). The page states that the estimate is based on emission factors of the production methods. You may compare the table with the page's current view, but no answer depends on it.\n\na) Calculate the share of wind power in Finland's electricity production at each of the three times. Compare the shares with the emission estimate $e$ of the electricity consumed.\n\nb) Calculate the calculated emission of consuming $10\\,\\text{kWh}$ of electricity at each time. Give the answer in grams.\n\nc) Explain in one sentence why the emission estimate $e$ is smallest when the share of wind power is largest.\n\nEnter in the answer box the emission at 10:00 in grams from part b).",
+      "text": "The amount of electricity produced by wind power varies with the weather. The page <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (accessed 16 November 2026) shows Finland's electricity production and the estimate of the carbon dioxide emission of the electricity consumed in $\\text{g/kWh}$. The table holds the readings at whole hours from the page's “Today” view on 16 November 2026 (Finnish time). The page states that the estimate is based on emission factors of the production methods. You may compare the table with the page's current view, but no answer depends on it.\n\na) Calculate the share of wind power in Finland's electricity production at each of the three times. Compare the shares with the emission estimate $e$ of the electricity consumed.\n\nb) Calculate the estimated emission of consuming $10\\,\\text{kWh}$ of electricity at each time. Give the answer in grams.\n\nc) Explain in one sentence why the emission estimate $e$ is smallest when the share of wind power is largest.\n\nEnter in the answer box the emission at 10:00 in grams from part b).",
       "kind": [
         "data",
         "reasoning"
@@ -505,20 +540,20 @@
       "reason_prompt": "Which reasoning produces your answer?",
       "reasons": [
         {
-          "text": "The mass is the product of the energy and the heating value, $m = HE$.",
+          "text": "The mass is found by multiplying the fuel's energy by the heating value, $m = HE$.",
           "feedback": "The units reveal the error: $80\\,000 \\cdot 47 = 3.8\\cdot10^{6}$ with the unit $\\text{MJ}^2/\\text{kg}$, not a mass. The mass is found by dividing: $m = \\tfrac{E}{H}$."
         },
         {
-          "text": "The fuel's energy is the heat divided by the efficiency, and the mass is this energy divided by the heating value.",
+          "text": "The heat is divided by the efficiency and the heating value, $m = \\tfrac{E_\\text{useful}}{\\eta H}$.",
           "feedback": "Correct: the boiler wastes part of the fuel's energy, so the fuel's energy is larger than the heat needed, $E = \\tfrac{E_\\text{useful}}{\\eta}$, and $m = \\tfrac{E}{H}$.",
           "correct": true
         },
         {
-          "text": "The boiler wastes energy, so we multiply by the efficiency: $m = \\tfrac{\\eta E_\\text{useful}}{H}$.",
+          "text": "The heat is multiplied by the efficiency and divided by the heating value, $m = \\tfrac{\\eta E_\\text{useful}}{H}$.",
           "feedback": "This gives $m = \\tfrac{0.90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1.4\\cdot10^{3}\\,\\text{kg}$. It is too little: the gas's energy is $64\\,800\\,\\text{MJ}$ ($1379\\,\\text{kg}$ times the heating value), of which $90\\,\\%$ is used, $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$, less than the $20\\,000\\,\\text{kWh}$ needed."
         },
         {
-          "text": "Gas is light, so the house burns only tens of kilograms in a year.",
+          "text": "Gas is light, so the house burns only tens of kilograms of it in a year.",
           "feedback": "For example $50\\,\\text{kg}$ of gas gives the energy $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$, of which $2115\\,\\text{MJ}$, or $588\\,\\text{kWh}$, is used. That is only about $3\\,\\%$ of the $20\\,000\\,\\text{kWh}$ needed. A fuel's energy density is large, but the heating need is much larger still."
         }
       ]
@@ -539,28 +574,34 @@
       "text": "An example city needs $100\\,\\text{GWh}$ of electricity a year and compares two ways. A solar park produces about $0.50\\,\\text{GWh}$ of electricity per hectare per year. A field grown for energy gives about $0.010\\,\\text{GWh}$ of electricity per hectare per year in a power plant. (The figures are rounded example values; $1\\,\\text{ha} = 0.01\\,\\text{km}^2$.)\n\nHow many times as large a field area would biomass electricity need compared with the area of the solar park? What does land use tell you about the ways of producing energy that the emission factor does not?",
       "answer": 50,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.02, "feedback": "You formed the ratio the wrong way round. Which needs more land?"}
+      ]
     },
     {
       "id": "fy2-8-L3-03",
       "level": 3,
-      "text": "Example situation: a city bus uses $30$ litres of diesel per $100\\,\\text{km}$ and has $25$ passengers. The energy content of diesel is $36\\,\\text{MJ/}\\textsf{l}$ and the emission factor of burning is $74\\,\\text{g/MJ}$. A petrol car driven by one person uses $6.0$ litres per $100\\,\\text{km}$ ($32\\,\\text{MJ/}\\textsf{l}$ and $69\\,\\text{g/MJ}$). How many times as large is the emission from burning of the car per passenger compared with that of the bus?",
+      "text": "Example situation: a city bus uses $30$ litres of diesel per $100\\,\\text{km}$ and has $25$ passengers. The energy content of diesel is $36\\,\\text{MJ/}\\textsf{l}$ and the emission factor of burning is $74\\,\\text{g/MJ}$. A petrol car driven by one person uses $6.0$ litres per $100\\,\\text{km}$ ($32\\,\\text{MJ/}\\textsf{l}$ and $69\\,\\text{g/MJ}$). How many times as large is the car's combustion emission per passenger compared with that of the bus?",
       "answer": 4.1,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.165766, "feedback": "You compared the car with the whole bus. The question asks for emissions per passenger."}
+      ]
     },
     {
       "id": "fy2-8-L3-04",
       "level": 3,
-      "text": "The table shows the carbon dioxide concentration $c$ of the atmosphere in different years (yearly averages of the NOAA Mauna Loa measuring station, rounded to whole ppm values).\n\na) Calculate the average rate of growth of the concentration in each twenty-year period.\n\nb) Predict the concentration in $2040$ with a straight line that continues from the point $2020$ with the rate of growth of the last period ($2000$–$2020$). Give the prediction in the unit ppm.\n\nc) Compare the prediction with the prediction that would be obtained with the rate of growth of the whole data ($1960$–$2020$), and justify which prediction is more credible and how far a straight line can be trusted as a model.",
+      "text": "The table shows the carbon dioxide concentration $c$ of the atmosphere in different years (yearly averages of the NOAA Mauna Loa measuring station, rounded to whole ppm values).\n\na) Calculate the average rate of growth of the concentration in each twenty-year period.\n\nb) Predict the concentration in $2040$ with a straight line that continues from the point $2020$ with the rate of growth of the last period ($2000$–$2020$). Give the prediction in the unit ppm.\n\nc) Compare the prediction with the prediction that would be obtained with the rate of growth of the whole data ($1960$–$2020$), and justify which prediction is more credible and how far a straight line can be trusted as a model.\n\nThe answer box takes the predicted increase of part b) from $2020$ to $2040$ in ppm.",
       "kind": [
         "data",
         "model",
         "reasoning"
       ],
-      "answer": 458,
+      "answer": 44,
       "unit": "ppm",
-      "tolerance": 0.01,
+      "tolerance": 0.02,
       "data": {
         "caption": "Carbon dioxide concentration of the atmosphere, Mauna Loa (NOAA)",
         "columns": [
@@ -623,12 +664,15 @@
             "10"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 47.2616, "feedback": "This is the share of emissions that remains. The question asks for the reduction."}
+      ]
     },
     {
       "id": "fy2-8-L3-06",
       "level": 3,
-      "text": "The lifecycle emission factor $e$ of electricity production tells how much carbon dioxide equivalent is produced per produced kilowatt-hour, when the fuel chain and the building of the power plants are included. The page <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (accessed 16 November 2026) shows the value for different countries in the years $1990$–$2025$ (source Ember). The table holds the values read from the page for three European countries in the years $2000$ and $2025$ and the shares of three production methods. Natural gas, oil, hydro, solar and bio are left out, so the shares do not add up to one hundred per cent. You may compare the table with the page's current view and choose other countries, but no answer depends on it.\n\na) Calculate the change $\\Delta e$ of each country's emission factor from $2000$ to $2025$ in $\\text{g/kWh}$. In which country was the change largest in absolute terms?\n\nb) Calculate the relative change of each country's emission factor as a percentage. In which country is the relative change largest?\n\nc) Use the production shares of the table to explain why the countries' emission factors and their changes differ. Why is Poland's emission factor still clearly the largest?\n\nd) Explain what lifecycle emissions mean. Evaluate why comparing electricity production methods only by the emissions produced at the power plant can be misleading.\n\ne) Evaluate the claim: ”According to the table, the emission factor has decreased steadily every year from $2000$ to $2025$ in Finland, Poland and Denmark.”\n\nEnter in the answer box the relative change of Finland in part b) as a percentage (a decrease as a negative number).",
+      "text": "The lifecycle emission factor $e$ of electricity production tells how much carbon dioxide equivalent is produced per produced kilowatt-hour, when the fuel chain and the building of the power plants are included. The page <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (accessed 16 November 2026) shows the value for different countries in the years $1990$–$2025$ (source Ember). The table holds the values read from the page for three European countries in the years $2000$ and $2025$ and the shares of three production methods. Natural gas, oil, hydro, solar and bio are left out, so the shares do not add up to one hundred per cent. You may compare the table with the page's current view and choose other countries, but no answer depends on it.\n\na) Calculate the change $\\Delta e$ of each country's emission factor from $2000$ to $2025$ in $\\text{g/kWh}$. In which country was the change largest in absolute terms?\n\nb) Calculate the relative change of each country's emission factor as a percentage. In which country is the relative change largest?\n\nc) Use the production shares of the table to explain why the countries' emission factors and their changes differ. Why is Poland's emission factor still clearly the largest?\n\nd) Explain what lifecycle emissions mean. Evaluate why comparing electricity production methods only by the emissions produced at the power plant can be misleading.\n\ne) Evaluate the claim: “According to the table, the emission factor has decreased steadily every year from $2000$ to $2025$ in Finland, Poland and Denmark.”\n\nEnter in the answer box the relative change of Finland in part b) as a percentage (a decrease as a negative number).",
       "kind": [
         "data",
         "reasoning"
@@ -689,7 +733,11 @@
             "57.7"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": -329.476, "feedback": "You compared the change with the final value. Relative change is measured from the initial value."},
+        {"value": -189.35, "feedback": "This is the change in g/kWh. The question asks for the relative change."}
+      ]
     }
   ]
 }

@@ -320,8 +320,8 @@
     {
       "id": "fy3-2-L3-03",
       "level": 3,
-      "text": "A solar panel at a cabin gives a power of $180\\,\\text{W}$ in sunshine. For how many minutes must the sun shine on the panel so that the energy is enough to lift $1000\\,\\text{kg}$ of water to a height of $50\\,\\text{m}$? Assume that all the energy goes into lifting the water.",
-      "answer": 45,
+      "text": "A solar panel at a cabin gives a power of $180\\,\\text{W}$ in sunshine. For at least how many minutes must the sun shine on the panel so that the energy is enough to lift $1000\\,\\text{kg}$ of water to a height of $50\\,\\text{m}$? Assume that all the energy goes into lifting the water.",
+      "answer": 46,
       "unit": "min",
       "tolerance": 0.02
     },

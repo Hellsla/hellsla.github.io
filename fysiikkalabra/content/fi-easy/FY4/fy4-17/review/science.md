@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: cc9767f41f9e549c
+CONTENT-HASH: 019aa76aff672f98
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-17/sim.js:1324 — in mercury the submerged part of the cube shows through a semi-transparent grey tint, so mercury looks see-through. This is a drawing convention and does not mislead about the forces — optionally make the mercury tint almost opaque, or keep the outline only.
-- content/fi-easy/FY4/fy4-17/lesson.md:290 — "Kappale, joka on kevyempi kuin neste, nousee" sits right next to the misconception box, which warns against "kevyt kelluu" — say "jonka tiheys on pienempi kuin nesteen" (C, wording only).
-- content/fi-easy/FY4/fy4-17/inquiry.json:865 (exp-4, correct option) — "kun kuutio on vain osittain veden alla" refers to mercury — "osittain elohopean pinnan alla".
-- assets/sims/fy4/fy4-17/sim.js:1260 — before release the readout shows "levossa" with ΣF ≠ 0 and only G in the diagram. That is right for the instant of release (v = 0, a ≠ 0), but a student may read it as equilibrium. Optional: a state word such as "vapautushetki".
+- inquiry.json (`siirto`, prompt) — 282 kg holds when the load itself displaces no water — add "Kuorma on veden pinnan yläpuolella".
+- inquiry.json (`kertaus`, second option's feedback) — "alapinnan päällä on enemmän vettä … korkeampi vesipatsas": directly above the bottom face is the cube; the conclusion is right — keep only "Alapinta on syvemmällä, joten siellä paine on suurempi".
+- inquiry.json (`simulaatio`, howto) — "Lue ne siksi, kun kuutio on asettunut" does not say when to read — "Lue ne vasta, kun …".
+- lesson.md (Arkhimedeen laki, last sentence) — "Se riippuu siitä, kuinka suuren tilavuuden kappale syrjäyttää" leaves out the liquid's density, which the formula and experiment 4 show — add "ja nesteen tiheydestä".
+- exit-ticket.json (question 2) — the balloon's weight includes the gas inside — "pallon ja sen sisällä olevan kaasun paino".
 
 ## Checked
-- The diff since origin/main changes only drawing (wall, bench, liquid shading, tint, cube shading, rod, open-headed velocity arrow). update/buoy/advance/settle, simState and the force diagram are unchanged. The tint area ends at the surface and at the tank bottom (H = 0,32 m matches surf→bot at both layouts).
-- One script recomputed every number of the lesson, inquiry and exit ticket with my own formulas (G 4,41/6,38/9,00/26,5/76,5 N, F_noste 9,81 and 133 N, F_p ±, 45,0/91,7/57,6/89,9 %, exp-3 4,91 N, example 0,640 and 6,40 cm, siirto 288 kg and 2943 N, check-2 0,320 dm³, check-3 2,65/0,981/1,67 N, person 0,886 N). All agree with lesson-answers.py and the texts.
-- A replica of the sim's ODE was run for all 135 settings (3 liquids × 5 materials × 3 volumes × 3 start depths). Every run settles (floating or on the bottom) before 8 s. In mercury a wooden cube hops at most 4 mm out of the liquid while settling, which is covered by the "vain havainnollistus" statement.
-- Experiments: exp-1 at 15 cm is fully submerged and gives Fn and Fp. exp-2/4 give FnS/VsS/fracS/NS only once settled. exp-3 depths 0–20 cm isolate the depth. Each experiment's locked variables isolate the one it varies.
-- Predictions, checks and distractors: exactly one correct option in each, and every distractor's feedback gives the right physics.
-- The figures ydin, kaava, esimerkki, esimerkki-tulos and check-a…d are to scale (Al 0,37 G; wood 600 → 1,67 G and 60 %; 64 %). Each check-b/c/d carries exactly the one error its feedback names. malli-lanka is drawn with fbd.py from m = 0,270 kg.
-- Force diagrams follow the checklist: rectangle body, G from the centre, F_noste/N pushing from below, rod and thread forces from the top face, velocity in blue off the body.
-- The model's limits are stated in the sim boxes (wide tank, linear drag, no added mass, no air buoyancy). Archimedes' law, the floating condition and buoyancy in air are within the scope note (B 321).
-- The worked example and the siirto/check-2 solutions are symbolic first and have all seven stages.
-- The hash was the same at the start and at the end.
+- Hash the same at the start and the end.
+- Change in sim.js: only the horizontal place of the upward F_v arrow; length, direction and physics unchanged. It still ends at the bottom face, on the spot N uses; N and F_v never appear together (every frame of 28 runs).
+- Lead sentence "Näet astian ja kuution voimakuvion" is true in both layouts.
+- Browser at 1280 and 390 px, 180 held states each (5 materials × 3 liquids × 3 volumes × 4 depths): G, F_noste, F_p and share equal my own values.
+- 14 released runs at each width: F_noste + F_v − G = ma and F_v = cv in every moving frame; settled F_noste, N and share right; no two labels overlap.
+- Sinking force diagrams viewed (aluminium, steel; water, sea water, mercury): F_v up against v, clear of G and its label; F_v points down when the cube rises; break marks on shortened arrows.
+- Recomputed: worked example (0,640; 6,40 cm), siirto (282 kg), check-2 (320 cm³), check-3 (2,65; 0,981; 1,67 N), person in air (0,89; 687 N), iceberg (0,90), steel in mercury (57,6 %; 133 N): agree.
+- Text figures: arrow ratios (0,37; 1; 1,67) and submerged shares to scale; check-1 has one right diagram and one error in each other.
+- Experiments: one varied parameter each, measured keys exist in simState; feedback numbers agree; model limits stated and match the code.
+- Predictions and questions: exactly one correct option, distractors wrong, feedback physics right.

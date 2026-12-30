@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c5ba678147e84a10
+CONTENT-HASH: ac9b7ed48b5b4218
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta round 2: fy7-11-L1-05 Kaava first row split into two lines (&+ continuation); no maths, numbers or answers changed.
-- Derivation order (basic law, derived formula, Sijoitus) and the formula used in Sijoitus unchanged.
-- Layout-only change; layout checks green. Hash identical at start and end.
+- Delta: 'Älä pyöristä välituloksia' selkeä; ratkaisun ketju päätyy 0,97°:een, vastaus 0,9659.
+- Sateenkaaren punainen reuna 42,2° (n = 1,332) johdonmukainen; L3-03:n toleranssi 0,03 kohtuullinen.
+- Delta only; language checked: fi. Hash unchanged at start and end.

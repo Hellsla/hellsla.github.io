@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 78036c61f2dcfb14
+CONTENT-HASH: 023651175f452f08
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- solutions.md fy7-15-L1-10 Kaava — I = I0·(I/I0) is a tautology — write I = I0 cos²θ first, then I/I0 = cos²θ read from the graph, then I = I0·(I/I0).
+(none)
 
 ## Checked
-- Kaava step of every solution: basic law first, derived form, symbolic simplification, then Sijoitus (diff and current solutions.md); aligned blocks render one equation per row (packet diff shows them flattened).
-- Language checked: fi-easy. Hash 78036c61f2dcfb14 at start; unchanged at end.
+- Delta: graph-reading answer now 51 degrees with two figures; the task's 50,8 stays in the Malus check, within tolerance.
+- Reason for the figures is stated; the solution remains followable.
+- Tasks, levels and feedback unchanged.
+- Language checked: fi-easy. Hash unchanged at start and end.

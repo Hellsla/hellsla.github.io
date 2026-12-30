@@ -202,20 +202,21 @@ new p5((p) => {
     for (let i = 0; i * step <= tMax; i += every) label(`$${i * step}$`, X(i * step), CH.y0 + ts(17), p.CENTER, ts(11));
     label('$t\\ (\\text{s})$', CH.x1 + 10, CH.y0 + ts(39), p.RIGHT, ts(12));                                  // below the tick labels
     label('$T\\ (^\\circ\\text{C})$', CH.x0 + 6, CH.y1 - 14, p.LEFT, ts(12));                                       // above the T axis
-    p.noFill(); p.stroke(205); p.strokeWeight(2); p.beginShape(); pts.forEach(([a, b]) => p.vertex(X(a), Y(b))); p.endShape();
-    p.strokeJoin(p.ROUND);
-    for (const [w, al] of [[9, 46], [3, 255]]) {               // a soft glow under the line, then the line
-      p.stroke(200, 60, 40, al); p.strokeWeight(w); p.beginShape();
-      pts.filter(([a]) => a < t).forEach(([a, b]) => p.vertex(X(a), Y(b))); p.vertex(X(t), Y(T)); p.endShape();
-    }
     // melting label below the 0 °C plateau (only the ice segment, to its left, is there); boiling label above the 100 °C
-    // plateau, kept left of the steam segment; both on a light background so the curve never runs through the text
+    // plateau, kept left of the steam segment; both on a light background under the curve
     const green = [26, 77, 46];
     p.textSize(ts(12)); const capH = 0.7 * ts(12);
     label(__(`sulaa`, {tmelt: tx(tMelt, 0)}), X(pts[1][0]) + 4, (Y(0) + CH.y0) / 2 + capH / 2, p.LEFT, ts(12), green);
     const kText = __(`kiehuu`, {tboil: tx(tBoil, 0)}), kw = box(kText, 0, 0, p.LEFT, ts(12)).x1;
     const kx = Math.max(CH.x0 + 6 + kw / 2, Math.min((X(pts[3][0]) + X(pts[4][0])) / 2, X(pts[4][0]) - 4 - kw / 2));
     label(kText, kx, Y(100) - 8, p.CENTER, ts(12), green);
+    // the curve is drawn after the labels, so their light backgrounds never cover a plateau
+    p.noFill(); p.stroke(205); p.strokeWeight(2); p.beginShape(); pts.forEach(([a, b]) => p.vertex(X(a), Y(b))); p.endShape();
+    p.strokeJoin(p.ROUND);
+    for (const [w, al] of [[9, 46], [3, 255]]) {               // a soft glow under the line, then the line
+      p.stroke(200, 60, 40, al); p.strokeWeight(w); p.beginShape();
+      pts.filter(([a]) => a < t).forEach(([a, b]) => p.vertex(X(a), Y(b))); p.vertex(X(t), Y(T)); p.endShape();
+    }
     p.noStroke(); p.fill(200, 60, 40, 46); p.circle(X(t), Y(T), 24);                                         // the present moment: a halo, and a ring that spreads while heating
     if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(200, 60, 40, 150 * (1 - q)); p.strokeWeight(2); p.circle(X(t), Y(T), 13 + 22 * q); }
     p.stroke(255); p.strokeWeight(1.5); p.fill(200, 60, 40); p.circle(X(t), Y(T), 11);

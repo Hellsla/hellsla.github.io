@@ -38,5 +38,10 @@
       "term": "heijastuksenestopinnoite",
       "explain": "Lasin pinnan ohut kalvo, jonka pinnoista heijastuneet aallot heikentävät toisiaan. Ohuimman pinnoitteen paksuus on $d = \\lambda : (4n)$, kun sen taitekerroin on ilman ja lasin välissä."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy5-vahvistava-interferenssi": "Samanvaiheiset aallot: $k\\lambda$ vahvistaa, $(k+\\tfrac12)\\lambda$ heikentää.",
+    "card:fy5-heijastuminen": "Kiinteästä päästä pulssi palaa ylösalaisin. Vapaasta päästä se palaa samoin päin.",
+    "card:fy7-taitekerroin": "Aineessa nopeus on $v = \\tfrac cn$. Taajuus pysyy samana."
+  }
 }

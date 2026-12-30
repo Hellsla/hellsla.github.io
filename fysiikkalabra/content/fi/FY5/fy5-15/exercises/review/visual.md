@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cf1e75f3da25f7c9
-SCOPE: delta added-exercise from 6e8c288a49a9ffda base 16be6589b711
+CONTENT-HASH: 44857a99301f6990
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-15-L2-10 solution, Vastaus — the line after the answer box begins with a stray semicolon ("; perustelu: …") — start it as its own sentence: "Perustelu: teho leviää pallopinnalle, …".
-- [Minor] fy5-15-L2-10 solution, Järkevyys — "8 m 1,2·10^-6 W/m²" runs two quantities together; add "on" ("ja etäisyydellä $8\,\text{m}$ se on …").
+- [Minor] fy5-15-L2-04 Vastaus (390 and 1280 px) — the box shows "4" and the next line is the lone sentence "Sahaa." — restore one sentence, e.g. "4 sahaa; lukumäärä on kokonaisluku …".
+- [Minor] fy5-15-L2-10 Vastaus (unchanged line) — the text under the boxed value begins with "; perustelu:" — start a sentence: "Perustelu: …".
 
 ## Checked
-- Captures fy5-15-open-exercises-L2-1280-11 (task reasons, feedback, solution start, Arvio chain) and -12 (Tarkempi lasku, Vastaus, Järkevyys with the dB chain): fractions and exponents legible, rows aligned at `=`, no clipping.
-- Other exercises not re-reviewed (delta).
+- Delta, own element captures from the current preview (shots stamp matches this hash), every solution open, 1280 px: L1-05, L2-04, L2-10, L3-03, L3-04: chains aligned, tables intact, nothing clipped.
+- 390 px: L2-04 answer, L3-04 Järkevyys; kuvaaja-tehtava figures in L1-09 and L2-09 (2x): axes, units, point labels readable.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -3,7 +3,7 @@
  "contribution": "Kertaustunti kokoaa FY1:n mittaamisen ja kuvaajien taidot ylioppilaskokeen tehtävätyyppien kannalta: tuloksen epävarmuus ja tarkkuus, kuvaaja taulukosta, suoran sovitus ja linearisointi, kulmakertoimen ja vakiotermin yksiköt ja merkitys, inter- ja ekstrapolointi sekä alkuperäiset pitkät tehtävät, joista yksi yhdistää mittaamisen kaasujen tilanyhtälöön. Taitopolku vie aineistosta kuvaajaan ja tangentin ja pinta-alan tulkintaan.",
  "learn": [
   "laatimaan mittausaineistosta kuvaajan ja valitsemaan siihen sopivan sovituksen.",
-  "tulkitsemaan kulmakertoimen, tangentin ja pinta-alan yksiköineen ja niiden fysikaalisen merkityksen.",
+  "tulkitsemaan kulmakertoimen, tangentin ja pinta-alan yksikköineen ja niiden fysikaalisen merkityksen.",
   "arvioimaan tuloksen epävarmuuden ja ilmoittamaan tuloksen perustellulla tarkkuudella."
  ],
  "prior": [
@@ -182,7 +182,7 @@
    "title": "Kaasun paine ja lämpötila",
    "source": "example",
    "figure": "fy3-3/extrapolation-points",
-   "text": "Suljetun ja jäykän astian ilmaa lämmitettiin vesihauteessa, ja paine mitattiin anturilla viidessä lämpötilassa. Kuvaajassa ovat mittauspisteet ilman sovitettua suoraa. Sovita pisteisiin suora vihkoon tai kuvaajaohjelmaan. Lue sen kulmakerroin ja vakiotermi yksiköineen ja mieti, mitä kumpikin kertoo astian kaasusta.",
+   "text": "Suljetun ja jäykän astian ilmaa lämmitettiin vesihauteessa, ja paine mitattiin anturilla viidessä lämpötilassa. Kuvaajassa ovat mittauspisteet ilman sovitettua suoraa. Sovita pisteisiin suora vihkoon tai kuvaajaohjelmaan. Lue sen kulmakerroin ja vakiotermi yksikköineen ja mieti, mitä kumpikin kertoo astian kaasusta.",
    "question": {
     "type": "numeric",
     "prompt": "Jatka sovitettua suoraa mitatun alueen ulkopuolelle. Missä lämpötilassa suora leikkaa vaaka-akselin, eli missä lämpötilassa paine olisi mallin mukaan nolla? Vastaa celsiusasteina.",

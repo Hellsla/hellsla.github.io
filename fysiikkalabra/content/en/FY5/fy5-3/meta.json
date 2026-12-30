@@ -15,5 +15,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-nopeus": "Velocity has a size and a direction, and either one can change.",
+    "card:fy4-newtonin-ensimmainen-laki": "With zero net force, a body is at rest or moves uniformly in a straight line.",
+    "card:fy4-kiihtyvyys": "Acceleration tells how quickly the velocity changes.",
+    "math:vektorit": "The change in velocity is a vector difference, $\\Delta\\overline{v} = \\overline{v}_2 - \\overline{v}_1$."
+  }
 }

@@ -14,7 +14,7 @@ def expect(name, cond, detail=""):
     if not cond: failures.append(name)
 
 
-ROW = {"title": "CSI", "status": "planning", "language": "fi", "description": "d"}
+ROW = {"title": "CSI", "status": "pilot", "theme": "csi", "language": "fi", "description": "d"}
 
 
 def tree(row=ROW, uid="csi00-nollakoe", course="CSI"):
@@ -67,7 +67,10 @@ rejected("a checking script", plant("assets/units/csi/tarkistus.py", "pass\n"), 
 rejected("a file in lessons/units/csi*", plant("lessons/units/csi00-nollakoe/avain.py", "pass\n"), "'avain'")
 rejected("a mark in the registry row", lambda r: None, "local-courses.json CSI", row=dict(ROW, description="EI REPOON"))
 rejected("a missing row", lambda r: None, "no row CSI", row=None)
-rejected("a status other than planning", lambda r: None, "status", row=dict(ROW, status="ready"))
+rejected("a status other than pilot", lambda r: None, "status", row=dict(ROW, status="ready"))
+rejected("a theme other than csi", lambda r: None, "theme", row=dict(ROW, theme="kiviruukki"))
+rejected("a hidden course", lambda r: None, "public", row=dict(ROW, hidden=True))
+rejected("the zero test in a visible chapter", lambda r: None, "hidden", row=dict(ROW, chapters=[{"title": "t", "units": [{"id": "csi00-nollakoe"}]}]))
 rejected("a language other than fi", lambda r: None, "language", row=dict(ROW, language="en"))
 rejected("a unit id outside the naming", lambda r: None, "csi<digits>", uid="csinollakoe")
 rejected("a csi* folder of another course", lambda r: None, "belongs to the course CSI", course="FY9")

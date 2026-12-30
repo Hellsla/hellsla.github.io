@@ -1,24 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 928cd137429d842f
+CONTENT-HASH: f34a3c0a528e51cf
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md:130 — "points to the side of the centre of the circle, that is, to the inside of the path" is clumsy — "points towards the centre of the circle, to the inside of the path".
-- inquiry.json (ennuste-2 / koe-2) — Experiment 2's speed is the formula 2πr/T, so it confirms the program's arithmetic, not an emergent result (koe-1 is the emergent one). Acceptable here because the prediction is a proportionality; to strengthen it, have the student compute s/t from the table and compare it with the displayed v.
-- inquiry.json: koe-1 intro — a long single paragraph (about 130 words) of instructions; split into "do" and "record" lines.
-- inquiry.json: hook — "Aino feels the wind on her face" has no bearing on the question; it can go.
-- lesson.md:211 — the reasonableness block holds three checks (product, formula, km/h); one or two are enough.
+- lessons/FY5/fy5-3/figures.py:28 — opening illustration: both children stand at about the same distance from the pole, although the question and the description contrast edge and centre. — Move one child to the rim and one beside the pole (teacher-approved figure: needs new approval).
+- content/en/FY5/fy5-3/inquiry.json:20 — "why does the edge move faster" rules out "equal speeds" before Prediction 2. — "Do Aino and Eetu move equally fast, and in which direction does the one who loses their grip go?"
+- content/en/FY5/fy5-3/inquiry.json:156 — Experiment 2 (the only test of Prediction 2) is folded under "More to investigate"; its s and t columns are never used. — Add "core": true and ask to check v = s/t.
+- content/en/FY5/fy5-3/lesson.md:64 — "rotational frequency" here, "rotation frequency" elsewhere; line 27 "counterclockwise" against "anticlockwise". — Use "rotation frequency" and "anticlockwise".
+- itsearvio/en.json:53 — "orbital speed" is not the chapter's term. — "I can calculate the speed on a circular path."
 
 ## Checked
-- Learning path: needs no prerequisites; the slot's goals (direction of velocity, v = 2πr/T, T and f) are met, with no angular quantities. The Miksi question is answered in the Formula section and in the reflection.
-- Predictions: both are committed before the evidence. The wrong options are the real misconceptions (radial exit, curving on, the 45° compromise, ×4 from area), and each option's feedback repairs its own.
-- Experiments: koe-1 and koe-2 can refute their predictions. In koe-1 α comes from the puck's own displacement, and T is locked while r is varied. koe-3 is optional.
-- Simulation (390 and 1280 px captures): picture, controls and readout are legible. The Δv panel sits under the picture on a phone and beside it on desktop. Usage, assumptions and calculation are behind closed boxes. The lead text is short.
-- Lesson form: figures follow the paragraphs they explain. The tangent, release, Δv and two-radii figures each teach one point. The worked example has 7 stages in the staged order. The paragraphs are short.
-- The conclusion `explain` comes after koe-1 and koe-2. Its criteria are observable, and it names model values.
-- Checks: the concept item (the roundabout) has misconception distractors. The grinder calculation uses units a student has to convert. The hammer-throw transfer has a model answer and three criteria.
-- Find-the-error, the Earth transfer task (three hints, mistake values) and the exit ticket (conversion; ratio of speeds) test the core idea.
-- Wording is idiomatic English; the terms match the glossary (period, rotation frequency, speed along the path). Not reviewed here: Finnish, exercises, task figures at 360 px.
-- Workload is about one lesson, since the optional items carry the extras.
+- Path follows from the prerequisites; both halves of the opening question answered; no angular quantities.
+- Prediction 1 option figures match their texts; the cut-string experiment can refute the wrong ones.
+- Feedback repairs radial-flight, equal-speed, area-scaling and diameter-for-radius errors.
+- Theory figures beside their paragraphs at 1280 px, legible at 390 px.
+- Worked example: seven stages.
+- Simulation controls, velocity panel and readout clear on phone and desktop.
+- Captures made with screenshot.py --no-build from the existing preview.
+- Workload fits one lesson.

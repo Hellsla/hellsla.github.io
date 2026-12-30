@@ -1,0 +1,459 @@
+{
+ "v": 1,
+ "id": "fy9-r-resultantti",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-voimat"
+ ],
+ "taito": "resultantti",
+ "siemen": 20261403,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "res-n",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f1": {
+     "yksikko": "N",
+     "sn": 2
+    },
+    "f2": {
+     "yksikko": "N",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "f1": [
+       "40",
+       "99"
+      ],
+      "f2": [
+       "10",
+       "29"
+      ]
+     }
+    },
+    {
+     "id": "lapset",
+     "alue": {
+      "f1": [
+       "50",
+       "99"
+      ],
+      "f2": [
+       "20",
+       "39"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "f1": [
+       "40",
+       "99"
+      ],
+      "f2": [
+       "10",
+       "29"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f1 - f2",
+    "yksikko": "N",
+    "sn": 2,
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "res-n-summa",
+     "kaava": "f1 + f2"
+    },
+    {
+     "id": "res-n-vain-f1",
+     "kaava": "f1"
+    }
+   ]
+  },
+  {
+   "id": "res-kn",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f1": {
+     "yksikko": "kN",
+     "sn": 2
+    },
+    "f2": {
+     "yksikko": "kN",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kuorma",
+     "alue": {
+      "f1": [
+       "4.0",
+       "9.9"
+      ],
+      "f2": [
+       "1.0",
+       "2.9"
+      ]
+     }
+    },
+    {
+     "id": "hinaaja",
+     "alue": {
+      "f1": [
+       "5.0",
+       "9.9"
+      ],
+      "f2": [
+       "2.0",
+       "3.9"
+      ]
+     }
+    },
+    {
+     "id": "traktori",
+     "alue": {
+      "f1": [
+       "4.0",
+       "9.9"
+      ],
+      "f2": [
+       "1.0",
+       "2.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f1 - f2",
+    "yksikko": "kN",
+    "sn": 2,
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "res-kn-summa",
+     "kaava": "f1 + f2"
+    },
+    {
+     "id": "res-kn-vain-f1",
+     "kaava": "f1"
+    }
+   ]
+  },
+  {
+   "id": "res-sama",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f1": {
+     "yksikko": "N",
+     "sn": 2
+    },
+    "f2": {
+     "yksikko": "N",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lapset",
+     "alue": {
+      "f1": [
+       "10",
+       "49"
+      ],
+      "f2": [
+       "10",
+       "49"
+      ]
+     }
+    },
+    {
+     "id": "kaverit",
+     "alue": {
+      "f1": [
+       "10",
+       "49"
+      ],
+      "f2": [
+       "10",
+       "49"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "f1": [
+       "10",
+       "49"
+      ],
+      "f2": [
+       "10",
+       "49"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f1 + f2",
+    "yksikko": "N",
+    "sn": 2,
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "res-sama-vain-f1",
+     "kaava": "f1"
+    }
+   ]
+  },
+  {
+   "id": "res-tuntematon",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f1": {
+     "yksikko": "N",
+     "sn": 2
+    },
+    "fk": {
+     "yksikko": "N",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "f1": [
+       "40",
+       "99"
+      ],
+      "fk": [
+       "10",
+       "29"
+      ]
+     }
+    },
+    {
+     "id": "karry",
+     "alue": {
+      "f1": [
+       "40",
+       "99"
+      ],
+      "fk": [
+       "10",
+       "29"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "f1": [
+       "40",
+       "99"
+      ],
+      "fk": [
+       "10",
+       "29"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f1 - fk",
+    "yksikko": "N",
+    "sn": 2,
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "res-tuntematon-summa",
+     "kaava": "f1 + fk"
+    },
+    {
+     "id": "res-tuntematon-vain-f1",
+     "kaava": "f1"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "res-n",
+   "syote": {
+    "f1": "75",
+    "f2": "20"
+   },
+   "vastaus": "55"
+  },
+  {
+   "variantti": "res-n",
+   "syote": {
+    "f1": "40",
+    "f2": "29"
+   },
+   "vastaus": "11"
+  },
+  {
+   "variantti": "res-n",
+   "syote": {
+    "f1": "99",
+    "f2": "10"
+   },
+   "vastaus": "89"
+  },
+  {
+   "variantti": "res-n",
+   "syote": {
+    "f1": "62",
+    "f2": "27"
+   },
+   "vastaus": "35"
+  },
+  {
+   "variantti": "res-n",
+   "syote": {
+    "f1": "90",
+    "f2": "28"
+   },
+   "vastaus": "62"
+  },
+  {
+   "variantti": "res-kn",
+   "syote": {
+    "f1": "6.5",
+    "f2": "2.0"
+   },
+   "vastaus": "4.5"
+  },
+  {
+   "variantti": "res-kn",
+   "syote": {
+    "f1": "4.0",
+    "f2": "2.9"
+   },
+   "vastaus": "1.1"
+  },
+  {
+   "variantti": "res-kn",
+   "syote": {
+    "f1": "9.9",
+    "f2": "1.0"
+   },
+   "vastaus": "8.9"
+  },
+  {
+   "variantti": "res-kn",
+   "syote": {
+    "f1": "7.3",
+    "f2": "1.8"
+   },
+   "vastaus": "5.5"
+  },
+  {
+   "variantti": "res-kn",
+   "syote": {
+    "f1": "5.2",
+    "f2": "2.4"
+   },
+   "vastaus": "2.8"
+  },
+  {
+   "variantti": "res-sama",
+   "syote": {
+    "f1": "25",
+    "f2": "30"
+   },
+   "vastaus": "55"
+  },
+  {
+   "variantti": "res-sama",
+   "syote": {
+    "f1": "10",
+    "f2": "10"
+   },
+   "vastaus": "20"
+  },
+  {
+   "variantti": "res-sama",
+   "syote": {
+    "f1": "49",
+    "f2": "49"
+   },
+   "vastaus": "98"
+  },
+  {
+   "variantti": "res-sama",
+   "syote": {
+    "f1": "33",
+    "f2": "17"
+   },
+   "vastaus": "50"
+  },
+  {
+   "variantti": "res-sama",
+   "syote": {
+    "f1": "44",
+    "f2": "27"
+   },
+   "vastaus": "71"
+  },
+  {
+   "variantti": "res-tuntematon",
+   "syote": {
+    "f1": "75",
+    "fk": "20"
+   },
+   "vastaus": "55"
+  },
+  {
+   "variantti": "res-tuntematon",
+   "syote": {
+    "f1": "40",
+    "fk": "29"
+   },
+   "vastaus": "11"
+  },
+  {
+   "variantti": "res-tuntematon",
+   "syote": {
+    "f1": "99",
+    "fk": "10"
+   },
+   "vastaus": "89"
+  },
+  {
+   "variantti": "res-tuntematon",
+   "syote": {
+    "f1": "62",
+    "fk": "27"
+   },
+   "vastaus": "35"
+  },
+  {
+   "variantti": "res-tuntematon",
+   "syote": {
+    "f1": "88",
+    "fk": "13"
+   },
+   "vastaus": "75"
+  }
+ ]
+}

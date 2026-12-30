@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 20fff19d13b9916e
-Mode: full (translation review against the reviewed Finnish set)
-Round 2
+CONTENT-HASH: 0883a56bb994ede1
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- solutions.md:206 (L3-05, answer) — three figures are justified by the refractive indices, but the core diameter 1,0 mm has two — say that 16,1 mm is the limit calculated from the given values, or give the diameter as 1,00 mm.
 
 ## Checked
-- New task fy7-12-L2-08: a choice-plus-reason task on total internal reflection at a water surface (critical angle 48.8 deg, incidence 50.0 deg). Compared with content/fi: ids, kinds, answers, correct flags, choice/statement counts, tolerances and every number in text, choices, feedback identical (decimal point/comma per language).
-- Recomputed the task's key numbers myself; they agree with fi and the physics is correct.
-- solutions.md: same sections and numbers as fi for the whole set; the new solution is a faithful translation.
-- All other tasks re-compared with fi by script: no number, answer, unit or tolerance differs.
-- Language: follows NOTES.md section 12: shorter sentences, same physics and numbers, decimal comma, no new content.
-- check_i18n.py: nothing for fy7-12; build.py fy7-12 succeeds.
+- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
+- L3-05: 0.50 · 2.89 : 0.09 = 16.06 mm; a least allowed radius is rounded up, right.
+- L3-04: 17.37° rounded down to 17.3°; the difference 0.03 is small, so the result is sensitive: right.
+- L2-09: n₁ = 1.74 ± 0.02 gives 1.70–1.74 · 10⁵ km/s, so two figures are right; the tolerance 0.03 accepts 1.7 · 10⁵.
+- Travel time: 4.9 · 10⁻⁴ s, above √10, so 10⁻³ s; feedback and solution give the same boundary. Vacuum 3.3 · 10⁻⁴ s.

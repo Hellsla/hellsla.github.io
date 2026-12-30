@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f4c96813537f2d5f
-SCOPE: delta wording from 9074195cdd27281d base e000744
+CONTENT-HASH: 00d3e2187ad37930
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Diff is only the first row of the Kaava aligned blocks, from \Sigma U = 0 to \sum \Delta V = 0, matching the Kirchhoff notation of the lesson.
-- The following rows (signed loop equation, then the solved formula) are unchanged and still follow from it; the principle step explains the sign convention.
-- No numbers, answers, levels, task texts or figures changed; earlier judgement stands.
+- Delta: "häviö on alle kymmenesosa siitä" follows from 3,24 kJ against about 43 kJ and is a check the student can verify.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

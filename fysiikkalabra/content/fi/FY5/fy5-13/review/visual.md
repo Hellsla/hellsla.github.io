@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2bf2f4310644d079
+CONTENT-HASH: 5564a6e61f2b3182
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 1280 px (fy5-13-lab-1280) — the apparatus picture occupies the left two thirds of the panel and leaves the right third empty (pre-existing proportion, not caused by this diff) — optionally centre or widen the apparatus.
+- [Minor] inquiry.json, closed-pipe prediction, 150 Hz feedback — "ovat perustaajuuden kokonaislukukertoja ... joten ... parittomia kertoja" says nearly the same twice and reads as a contradiction — "Koska putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä, ominaistaajuudet ovat vain perustaajuuden parittomia monikertoja."
+- [Minor] lesson.md, Ilmapatsas putkessa — "paine vaihtelee päinvastoin" is terse — "Paineen vaihtelu on päinvastainen: suurinta siirtymän solmussa ja pienintä kuvussa."
 
 ## Checked
-- delta (simulation graphics only): opened fy5-13-sim-t50-390, fy5-13-lab-1280 and docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-13-ennen-jalkeen.png (string, open pipe, closed pipe, before/after at 360, 390 and 1280 px).
-- New shading (steel, glass, wood, pulley, soft light, panel shadow, pale rim on curves) keeps the flat-textbook look. The curve, nodes K/S labels, L dimension, air-column dots and the graph's marker ring are all clearer or unchanged. Palette and blue-for-displacement are kept. Nothing is clipped or overlapped, and the labels are still LaTeX.
+- batch delta review: sim-390, sim-1280 (Tauko button), all fig-*-390 (incl. changed pipe figure title), theory-1280-2 and -3; text diffs.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

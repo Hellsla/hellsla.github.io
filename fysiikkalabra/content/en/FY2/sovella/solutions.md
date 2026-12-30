@@ -1,7 +1,7 @@
 ## fy2-s1
 
 ### a)
-**Given:** rated power of a wind turbine $P_\text{n} = 5.0\,\text{MW}$, capacity factor $k = 0.32$, length of a year $t = 8760\,\text{h}$ and the city's annual consumption $E = 380\,\text{GWh}$; annual consumption $E = 380\,\text{GWh}$ and life-cycle emission factors: coal $e = 820\,\text{g/kWh}$, natural gas $490\,\text{g/kWh}$ and onshore wind power $11\,\text{g/kWh}$
+**Given:** rated power of a wind turbine $P_\text{n} = 5.0\,\text{MW}$, capacity factor $k = 0.32$, length of a year $t = 8760\,\text{h}$ and the city's annual consumption $E = 380\,\text{GWh}$ and life-cycle emission factors: coal $e = 820\,\text{g/kWh}$, natural gas $490\,\text{g/kWh}$ and onshore wind power $11\,\text{g/kWh}$
 **Find:** the number of wind turbines needed $N$; the annual emission $m$ for each method and the decrease in the emission as a percentage compared with coal
 **Principle:** *Number of turbines.* A wind turbine does not run at rated power all year, because the wind varies. The capacity factor gives the average power over a year: $P_\text{avg} = k \cdot P_\text{n}$. The power varies, but the energy of a year is the average power times the time. Once the annual energy of one turbine is known, the number of turbines is the consumption divided by it. The number is a whole number, and it must be at least the calculated value.
 
@@ -63,7 +63,7 @@ $$
 &0.11 \cdot 10\,\text{MW} \cdot 8760\,\text{h} \\
 &\approx 9.6\,\text{GWh}
 \end{aligned}
-$$, so $40$ parks produce about $385\,\text{GWh}$ per year. In winter, according to the table, only $4\,\%$ of that comes, about $15\,\text{GWh}$, which corresponds to an average power of $\dfrac{15\,400\,\text{MWh}}{2160\,\text{h}} \approx 7\,\text{MW}$. An evening in January is dark, so the power at the peak is zero. Solar electricity is mostly produced in summer, when consumption is at its lowest.
+$$, so $40$ parks produce about $385\,\text{GWh}$ per year. According to the table, only $4\,\%$ of that, about $15\,\text{GWh}$, is produced in winter, which corresponds to an average power of $\dfrac{15\,400\,\text{MWh}}{2160\,\text{h}} \approx 7\,\text{MW}$. An evening in January is dark, so the power at the peak is zero. Solar electricity is mostly produced in summer, when consumption is at its lowest.
 
 On a calm, frosty evening power could be produced by
 
@@ -105,7 +105,7 @@ $$ per year.
 
 That is about $95\,\%$ less than with coal ($3.1 \cdot 10^{5}\,\text{t}$) and clearly less than with natural gas alone ($1.9 \cdot 10^{5}\,\text{t}$). Wind power alone ($4.2 \cdot 10^{3}\,\text{t}$) would have lower emissions, but it does not cover the peak.
 
-*Peak.* On a calm, frosty evening the biomass plant ($40\,\text{MW}$), hydropower ($20\,\text{MW}$) and the wind turbines (below $0.05 \cdot 90\,\text{MW} \approx 4.5\,\text{MW}$) give about $65\,\text{MW}$ in total. The remaining $15\,\text{MW}$ or so is bought from the grid, or part of the consumption, such as electric heating, is shifted a few hours later.
+*Peak.* On a calm, frosty evening the biomass plant ($40\,\text{MW}$), hydropower ($20\,\text{MW}$) and the wind turbines (below $0.05 \cdot 90\,\text{MW} \approx 4.5\,\text{MW}$) give at least $60\,\text{MW}$ and at most about $65\,\text{MW}$ in total. The remaining $15$–$20\,\text{MW}$ or so is bought from the grid, or part of the consumption, such as electric heating, is shifted a few hours later.
 
 *Other arguments.* The combination does not depend on a single fuel or a single kind of weather: wind power has no fuel, and the power of hydropower and biomass can be adjusted. The wind turbines take up land and change the landscape. The biomass plant needs wood chips, but only about a sixth of what it would need at the table's typical capacity factor, $0.70$.
 

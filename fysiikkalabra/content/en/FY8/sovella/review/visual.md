@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 216bb159e1ef640d
+CONTENT-HASH: 00c9c2e29fd10f41
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Sovella fy8-s3 'Yleisiä virheitä' (r = 5,0 and 6,0 cm, d ≈ 2,3 cm): for science: the rounded table values (5,0; 3,61) and (6,0; 4,10) give a zero crossing near d ≈ 2,4 cm, so check that 2,3 cm follows from the unrounded data. (English: same values, decimal point correct).
+- [Minor] fy8-s3-gm description — "A tape measure shows …", but only dimension lines are drawn — "Dimension lines show …".
+- [Minor] solutions.md, fy8-s2 e, Reasonableness — "the dose limit of the population" — "the dose limit for members of the public".
+- [Minor] fy8-s3 b model answer at 390 px — the range "1.0–1.6 cm" can break before the dash — keep it unbreakable in the shared layout.
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-s3 common-errors bullet (b): numbers and units correct, bracket reads clearly.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
+- Changed passages (fy8-s2 b significant figures, fy8-s2 d electrical power 98,48 W) with details open at 390 and 1280 px: wrap cleanly, figures consistent with the answers (3,5 kg; 98 W).
+- All four figures at 390 px and the top at 390 px (own captures from the rebuilt page); all boxes opened at 390 and 1280 px by script: no overflow, KaTeX or page errors.
+- screenshot.py cannot capture this language; the rest of the page was not re-inspected and rests on the previous PASS (unchanged text).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · English 4 · accessibility 4

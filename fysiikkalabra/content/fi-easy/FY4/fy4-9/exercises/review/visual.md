@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 330335b9ff1504e3
-SCOPE: delta added-exercise from 84dec66598eb69d3 base 59cea5741c08
+CONTENT-HASH: db302abd07878791
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] solutions.md fy4-9-L3-02 Vastaus — the answer starts in lower case ("enintään …") and is not set apart like other answers — write "Nopeus on enintään $57\,\text{km/h}$."
+- [Minor] solutions.md fy4-9-L2-10 Tarkempi lasku — the chapter name in "ks. FY1:n luku Fysiikka tieteenä …" runs into the sentence — italicise it: "ks. FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*".
 
 ## Checked
-- Delta round 2: changed feedback and solution text of the order-of-magnitude task. Opened fy4-9-open-exercises-L2-1280-12 (task, answer box, Järkevyys block at 1280 px); changed feedback source read: LaTeX units with thin spaces, decimal comma, no clipping, layout intact. Hash unchanged at the end.
+- Delta only. Own captures from the current preview (packet captures had matching stamps; not opened, as they lack 390 px solutions).
+- Details opened, 390 px: L3-02 Vastaus and Järkevyys; L2-05 Periaate, Kaava, Muunnokset; L2-07 Vastaus and Järkevyys; L2-10 whole card. 1280 px: L3-02 Vastaus, L2-05 steps, L2-07 Vastaus.
+- $v_\text{ka}$ consistent, chains unclipped, no KaTeX errors or horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

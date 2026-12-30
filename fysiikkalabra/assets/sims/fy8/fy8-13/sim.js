@@ -131,7 +131,8 @@ new p5((p) => {
     const hit = flashes.some((f) => f.kind === 'win' && f.age < 0.25);
     if (hit) { glow(xm - 26, SY, 20, HEATL, 0.8); p.noStroke(); p.fill(...HEATC); p.circle(xm - 26, SY, 15); }
     p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 5]); p.line(xm, SY - 52, xm, 3.4 * fh); p.drawingContext.setLineDash([]);
-    lab('$\\dot{H} = ' + sig(Hdot) + '\\,\\mu\\text{Sv/h}$', xm, 1.4 * fh, 'c', HEATC);
+    const hdotS = '$\\dot{H} = ' + sig(Hdot) + '\\,\\mu\\text{Sv/h}$'; p.textSize(fh);
+    lab(hdotS, sk > 1 ? xm : Math.min(xm, 565 - p.textWidth(hdotS) / 2), 1.4 * fh, 'c', HEATC);   // clear of the enlarge button at r = 4 m
     lab('$r = ' + tx(S.r, 1) + '\\,\\text{m}$', xm, 2.9 * fh, 'c', INKC);
   }
 

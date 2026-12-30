@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: de64c6015046f816
+CONTENT-HASH: 44be28d3678cd357
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] ice-hockey Kaava (14-10) — semicolon followed by capital 'Kappaleiden' (carried from earlier rounds); use a full stop.
-- [Minor] same Kaava — 'liike-energian pieneneminen muuttuu muuksi energiaksi' is slightly clumsy (carried).
+- [Minor] solutions.md fy4-10-L3-04 Mallivastaus — "nopeus oli ollut tulosta suurempi" is the wrong mood — "Silloin sen todellinen nopeus olisi ollut tulosta suurempi."
 
 ## Checked
-- Opened (content/fi-easy/FY4/fy4-10/review/shots/): fy4-10-open-exercises-L2-1280-2.png (14-10 ice-hockey Kaava: 'ΔE on sama kuin ...' now on its own line, nothing clipped, Sijoitus below intact), fy4-10-open-exercises-L2-1280-1.png, fy4-10-open-exercises-L2-1280-9.png (neighbouring tasks, layout fine).
-- Only one changed hunk; no regression.
+- Delta only. Own captures from the current preview (packet captures had matching stamps; not opened, as they lack 390 px solutions).
+- Details opened, 390 and 1280 px: L3-01 Sijoitus (0,2018 m = 20,18 cm), L3-04 Järkevyys and the relabelled Mallivastaus, L3-05 Sijoitus (1,958).
+- Rows aligned, nothing clipped, no KaTeX errors or horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

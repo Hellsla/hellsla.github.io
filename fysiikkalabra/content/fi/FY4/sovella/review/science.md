@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8714d203727c4572
+CONTENT-HASH: 2d24c222012e7b37
+
 ## Blocking
+None.
 
 ## Polish
-- solutions.md fy4-s3 e) — "eli laskettu arvo on alaraja" holds for this one assumption only; the next two items can lower $v_\text{B}$. Fix: "tämän oletuksen osalta laskettu arvo on alaraja".
-- solutions.md fy4-s3 b) Kaava — a display block followed by ", josta …" reads oddly. Fix: end the sentence after the block and start "Siitä ratkaistaan $v_\text{B} = …$".
-- tasks.json fy4-s3 b criterion units_precision — "$v_\text{B} \approx 14\,\text{m/s} \approx 50\,\text{km/h}$" while the solution gives $49\,\text{km/h}$ (from $13{,}6\,\text{m/s}$); both are accepted, but one value in both places would be clearer.
+- solutions.md:403 (s3 e): the calculated speed is called a lower limit ("alaraja"). That holds for this assumption alone; the next two bullets can make the true speed smaller. Say "tämän oletuksen osalta".
+- solutions.md:392 (s3 d, Periaate): "vain, kun siihen vaikuttaa voima" is more exact as "vain, kun kokonaisvoima ei ole nolla".
+- solutions.md:378 (s3 b): kinetic energy "kuluu peltien rutistumiseen"; it becomes mainly internal energy.
 
 ## Checked
-- Captures: none opened (judged from the packet text; the change since the last PASS is the Kaava text only).
-- New Kaava rows (commit fcc9aacbfc): s1 c starts from $\Sigma F = ma$ and $F_\mu = \mu N$; s2 a from $E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}$; s2 b, c and s3 a from the chapter's $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$ with $W = -F s$ (negative, as taught); s3 b from $p_\text{ennen} = p_\text{jälkeen}$; s3 c from $I = F_\text{ka}\,\Delta t = \Delta p$. Each simplifies symbolically before substitution.
-- Recomputed all numbers in one script: $g\sin 4{,}0^\circ = 0{,}684$, $g\cos 4{,}0^\circ = 9{,}786$; $\mu_\text{A} = 0{,}030$, $\mu_\text{B} = 0{,}045$, with $a_0 = 0{,}45$: $0{,}024$; $\sqrt{2gh} = 17{,}2\,\text{m/s} = 61{,}8\,\text{km/h}$; $F_\text{vast} = 29{,}1\,\text{N}$, lost share $0{,}574$; 95 kg: $13{,}6\,\text{m/s}$; $v' = 7{,}86\,\text{m/s}$, $v_\text{B} = 13{,}64\,\text{m/s} = 49{,}1\,\text{km/h}$; $E_\text{k}$ 158 → 91 kJ; $F_\text{ka} = 4455\,\text{N} = 6{,}7\,mg$; friction impulse $\le 2605\,\text{N·s}$, $v_\text{B} \le 15{,}2\,\text{m/s}$. All agree with answers.py.
-- Points: every part's criteria sum to its points (s1 3+3+5+3+5, s2 3+4+3+4, s3 4+4+3+3+2); each criterion asks only what the task gives and asks.
-- Physics: rope force normal to the motion does no work; friction proportional to $N = mg\cos\alpha$; air drag treated as a systematic error with the right sign; momentum over the short collision only; Newton I and impulse for the whiplash; "muuttuu sisäenergiaksi" (P1) kept.
-- Significant figures justified by the limiting data in every part.
-- Hyväksytään myös gives fit ranges and the $29\,\text{N}$ route; scope inside FY4.
-- Hash 8714d203727c4572 at the start and at the end.
+- All tasks, rubrics, solutions, answers.py and figures.py read from the packet. Since the last science report git shows one change: the label of G_x in the s1 force diagram moved (figures.py and the SVG in solutions.md). No number, arrow or sentence changed.
+- s1 b diagram opened as captured: the label now stands clear of the box beside the tip of its dashed arrow. G down from the centre, N perpendicular to the slope, friction up the slope from the contact face, a down the slope and not drawn as a force. G_x is longer than the friction, G_y as long as N. The components are dashed and the text says they are not extra forces. The c diagram agrees with it (N 704.6 N, friction 21.2 N, G 706.3 N).
+- Own script, every answer inside its tolerance: s1 slopes 0.390 and 0.245 m/s², μ 0.030 and 0.045, a₀ 0.449 m/s², μ 0.024; mean drag in run A gives the same shift, 0.006. s2 17.2 m/s, 29.1 N, 13.6 m/s, loss 57 %. s3 7.86 m/s, 13.6 m/s (49 km/h), 4455 N (6.7 times the weight), 158 to 91 kJ, friction impulse at most 2600 N·s (11 %), at most 15.2 m/s; 40 km/h would need μ of 0.50.
+- Accepted ranges recomputed (s1 slopes and a₀, s2 with 29 N, s3 with 7.9 m/s): they agree with the rubric.
+- Rubric points 19 + 14 + 16 = 49 add up; criteria ask what the tasks ask; other methods accepted. Data marked as simulated or invented. Scope: FY4 only.
+- practice.py check OK in the packet. Hash the same at the start and the end.

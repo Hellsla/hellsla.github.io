@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 494809aa821182e9
+CONTENT-HASH: ca3884cb0f3d69a2
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta round 2: fy7-11-L1-05 Kaava first row split into two lines (&+ continuation); no maths, numbers or answers changed.
-- Derivation order (basic law, derived formula, Sijoitus) and the formula used in Sijoitus unchanged.
-- Layout-only change; layout checks green. Hash identical at start and end.
+- Delta: L3-01 "Älä pyöristä välituloksia" is a clearer instruction; answer 0,9659 matches the solution's 0,97.
+- Solution chain with three-decimal angles is consistent and followable.
+- Red edge 42,2 degrees (n = 1,332) used consistently in the changed lines.
+- Figure description split into short sentences; same data.
+- Language checked: fi-easy. Hash unchanged at start and end.

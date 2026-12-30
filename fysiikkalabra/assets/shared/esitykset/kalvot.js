@@ -7,13 +7,19 @@
    not the slide, and the keyboard reaches it (tabindex, a name from the slide's heading).
    Notes (work queue 87.5): a deck with data-kalvot="notes" on <html> and an <aside class="notes"> in its slides gets a Notes button and the key N: the note of the
    slide under the slide (a panel; presenting mode); in reading mode the note is shown in the slide as its explanation. A deck without the attribute is as before.
+   data-kalvot="notes window" (the lesson slides, work queue 105): the class never sees a note. N opens the presenter's own window (the note, the slide's and the
+   next slide's title; it follows the deck and its keys move the deck); no panel and no explanation in reading mode. A blocked window gets one short line.
+   data-kv-index / data-kv-lesson on <html>: links to the list of decks and the lesson page in the control row.
    Two languages: a deck that has <l-t lang> (or .L[lang]) pairs gets a language button. The page opens in its own
    language (<html lang>) unless the address says ?lang=fi or ?lang=en; kalvot.css hides the other language.
    Addresses (work queue 87.4): #agentti is a slide by its id, #agentti/3 the slide with three steps shown, #7 and #7.3 (the old number form) still work; the address is
    replaced, never pushed, so Back leaves the deck. Reading mode (button, L, ?tila=lue or #lue): every slide one under another, every step shown, a list of
    the slides on top; the slide you were on stays in view when the mode is changed. Keys: shift+arrows a slide at a time, A all steps of the slide, R the steps
    of the slide again from the first, L reading mode, Esc leaves reading mode. Nothing is stored; the language comes from the address or the page, never from memory.
-   data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes. */
+   data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes.
+   Modes (the lesson slides, work queue 116.1): data-kv-modes="fi=a.html en=a-en.html en-fi=a-en-fi.html" and data-kv-mode (this page's)
+   on <html> add the links FI · EN · EN+FI to the control row. A link opens the sibling page with the same query, slide and
+   step; in reading mode the slide at the top of the window. */
 (function () {
   'use strict';
   var root = document.documentElement, wrap = document.getElementById('wrap'), stage = document.getElementById('stage');
@@ -23,8 +29,8 @@
   var two = !!document.querySelector('l-t,.L[lang]');
   var q = /[?&]lang=(fi|en)(&|$)/.exec(location.search); if (two && q) lang = q[1];
   q = !!q;
-  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents', notes: 'Notes', expl: 'Explanation' },
-             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys', notes: 'Muistiinpanot', expl: 'Selitys' } };
+  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents', notes: 'Notes', expl: 'Explanation', blocked: 'The browser blocked the window. Allow pop-ups and press N.', decks: 'All slides', lesson: 'Lesson' },
+             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys', notes: 'Muistiinpanot', expl: 'Selitys', blocked: 'Selain esti ikkunan. Salli ponnahdusikkunat ja paina N.', decks: 'Kaikki kalvot', lesson: 'Oppitunti' } };
   var T = TT[lang];
 
   // the steps of a slide, in order; elements with the same data-f form one step
@@ -54,27 +60,94 @@
   var useNotes = /(^|\s)notes(\s|$)/.test(root.getAttribute('data-kalvot') || '') && !!stage.querySelector('.slide aside.notes');
   var bNotes = btn('', 'N', 'kv-nbtn'), panel = document.createElement('div'), notesOn = false;
   panel.className = 'kv-notes'; panel.hidden = true; panel.setAttribute('role', 'region'); panel.tabIndex = 0;
-  if (useNotes) root.classList.add('kv-notes-on');
+  var winNotes = useNotes && /(^|\s)window(\s|$)/.test(root.getAttribute('data-kalvot')), win = null, hint = null, hintT = 0;
+  if (useNotes && !winNotes) root.classList.add('kv-notes-on');
   [bPrev, num, bNext, prog, ttl].forEach(function (e) { bar.appendChild(e); });
   if (useNotes) bar.appendChild(bNotes);
   if (two) bar.appendChild(bLang);
   bar.appendChild(bMode);
   if (wrap.requestFullscreen) bar.appendChild(bFs);
-  if (useNotes) wrap.appendChild(panel);
+  // opt-in links of a deck (data-kv-index: the list of decks, data-kv-lesson: the deck's own lesson page); full screen hides the row
+  var links = [['data-kv-index', 'decks'], ['data-kv-lesson', 'lesson']].filter(function (l) { return root.getAttribute(l[0]); }).map(function (l) {
+    var a = document.createElement('a'); a.className = 'kv-link'; a.href = root.getAttribute(l[0]); a.textContent = T[l[1]]; bar.appendChild(a); return a;
+  });
+  // the same deck in another language or in both: a link each, the current one marked
+  var modes = (root.getAttribute('data-kv-modes') || '').split(' ').filter(Boolean).map(function (x) { return x.split('='); });
+  if (modes.length) {
+    var box = document.createElement('span'); box.className = 'kv-modes'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', own === 'en' ? 'Language of the slides' : 'Kalvojen kieli');
+    modes.forEach(function (m) {
+      var a = document.createElement('a'), here = m[0] === root.getAttribute('data-kv-mode'); a.href = m[1]; a.textContent = m[0].toUpperCase().replace('-', '+'); if (here) a.setAttribute('aria-current', 'page');
+      a.addEventListener('click', function (e) {
+        if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault(); if (here) return;
+        if (reading) { i = topSlide(); booting = false; addr(); }
+        location.assign(m[1] + location.search + placeOf());
+      });
+      box.appendChild(a);
+    });
+    bar.appendChild(box);
+  }
+  if (useNotes && !winNotes) wrap.appendChild(panel);
   wrap.appendChild(bar);
   // the note of the slide on show goes into the panel (a copy: the language pairs inside it follow <html lang>)
   function fillNotes() {
     if (!useNotes) return;
+    if (winNotes) { fillWindow(); return; }
     var a = S[i] && S[i].querySelector('aside.notes'); panel.textContent = '';
     if (a) [].forEach.call(a.childNodes, function (c) { panel.appendChild(c.cloneNode(true)); });
     panel.setAttribute('aria-label', T.notes + ' ' + (i + 1));
   }
   function setNotes(on) {
     if (!useNotes) return;
+    if (winNotes) { if (on && !reading) openWindow(); else closeWindow(); return; }
     notesOn = on && !reading; panel.hidden = !notesOn; root.classList.toggle('kv-np', notesOn);
     bNotes.setAttribute('aria-pressed', notesOn ? 'true' : 'false'); fillNotes(); fitSoon();
   }
   bNotes.onclick = function () { setNotes(!notesOn); };
+
+  // the presenter's window: its own document, written here, so that nothing of a note is ever on the deck's screen
+  function pressed(on) { notesOn = on; bNotes.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+  function say(t) {
+    if (!hint) { hint = document.createElement('p'); hint.className = 'kv-hint'; hint.setAttribute('role', 'status'); wrap.appendChild(hint); }
+    hint.textContent = t; hint.hidden = !t; clearTimeout(hintT); if (t) hintT = setTimeout(function () { hint.hidden = true; }, 8000);
+  }
+  function openWindow() {
+    var w = null; try { w = window.open('', 'kalvot-notes', 'popup,width=760,height=520'); } catch (e) {}
+    if (!w) { pressed(false); say(T.blocked); return; }
+    say(''); win = w;
+    var d = w.document, css = new URL('../vendor/katex/katex.min.css', location.href).href;
+    d.open();
+    d.write('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="' + css + '">' +
+      '<style>body{margin:0;padding:20px 26px;background:#fffdf8;color:#14171e;font:22px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
+      'header{font-size:16px;color:#474c5b}h1{font-size:24px;line-height:1.25;margin:2px 0 16px}footer{margin-top:24px;padding-top:12px;border-top:1px solid #d9d0bb;font-size:18px;color:#474c5b}</style>' +
+      '<header id="kv-n"></header><h1 id="kv-t"></h1><main id="kv-m"></main><footer id="kv-next"></footer>');
+    d.close();
+    // the window has the keyboard after it opens: the presenter's keys move the deck from there too
+    d.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey || !/^(Arrow(Left|Right|Up|Down)|Page(Up|Down)| |Home|End|n|N)$/.test(e.key)) return;
+      e.preventDefault(); document.dispatchEvent(new KeyboardEvent('keydown', { key: e.key, shiftKey: e.shiftKey, bubbles: true, cancelable: true }));
+    });
+    w.addEventListener('pagehide', function () { if (win === w) { win = null; pressed(false); } });
+    pressed(true); fillWindow();
+  }
+  function closeWindow() { var w = win; win = null; pressed(false); if (w && !w.closed) w.close(); }
+  function fillWindow() {
+    if (!win || win.closed || i < 0) return;
+    var d = win.document, s = S[i];
+    function put(id, from, before) {
+      var e = d.getElementById(id); if (!e) return;
+      e.textContent = before || '';
+      if (from) [].forEach.call(from.childNodes, function (c) { e.appendChild(d.importNode(c, true)); });
+    }
+    d.documentElement.lang = lang; d.title = T.notes;
+    d.getElementById('kv-n').textContent = T.notes + ' · ' + (i + 1) + ' / ' + n;
+    put('kv-t', s.querySelector('h1,h2'));
+    put('kv-m', s.querySelector('aside.notes'));
+    var nx = S[i + 1] && S[i + 1].querySelector('h1,h2');
+    put('kv-next', nx, nx ? T.next + ': ' : '');
+    d.getElementById('kv-next').hidden = !nx;
+  }
+  window.addEventListener('pagehide', function () { if (winNotes) closeWindow(); });
 
   // the address: ?lang (when the page was opened with one) and ?tila=lue are kept, the slide is its id (or its number when it has none), a step after a slash
   function slideKey(j) { return S[j].id || String(j + 1); }
@@ -89,7 +162,29 @@
   function parseHash() {
     var m = /^#([A-Za-z][\w-]*|\d+)(?:[\/.](\d+))?$/.exec(location.hash); if (!m) return null;
     var j = /^\d+$/.test(m[1]) ? parseInt(m[1], 10) - 1 : (m[1] in ids ? ids[m[1]] : -1);
-    return j >= 0 && j < n ? { j: j, k: m[2] ? parseInt(m[2], 10) : 0 } : null;
+    if (j < 0 || j >= n) return null;
+    var k = m[2] ? parseInt(m[2], 10) : 0, two = S[j + 1];
+    // a split slide (data-kv-of on its second half): the other decks count the steps of both halves as one slide's
+    if (two && two.getAttribute('data-kv-of') === S[j].id) {
+      var left = null; try { left = (sessionStorage.getItem('ruukkilabra:kv-part') || '').split('/'); sessionStorage.removeItem('ruukkilabra:kv-part'); } catch (e) {}
+      if (left && left[0] === two.id && k === +left[1]) { j++; k = +left[2]; }          // left from the second half: back to it
+      else if (k > ST[j].length) { k -= ST[j].length - shared(j + 1); j++; }
+    }
+    return { j: j, k: k };
+  }
+  // the address's fragment for another language's deck: the second half of a split slide is that slide, its steps after the first half's
+  // (a picture's step that stands on both halves is one step)
+  function shared(j) {
+    var keys = function (s) { return [].map.call(s.querySelectorAll('.f[data-f]'), function (e) { return e.getAttribute('data-f'); }); };
+    var one = keys(S[j - 1]);
+    return keys(S[j]).filter(function (k, x, all) { return all.indexOf(k) === x && one.indexOf(k) >= 0; }).length;
+  }
+  function placeOf() {
+    var of = S[i].getAttribute('data-kv-of'); if (!of) return location.hash;
+    var n1 = ST[ids[of]].length, k = reading ? 0 : n1 + shown[i] - shared(i);
+    // where the first half's steps do not tell the halves apart, this tab remembers that it was the second
+    try { if (!reading && k <= n1) sessionStorage.setItem('ruukkilabra:kv-part', S[i].id + '/' + k + '/' + shown[i]); else sessionStorage.removeItem('ruukkilabra:kv-part'); } catch (e) {}
+    return '#' + of + (k ? '/' + k : '');
   }
   function show(k, dir) {
     var old = i; i = Math.max(0, Math.min(n - 1, k));
@@ -207,7 +302,7 @@
   function setReading(on, to, top) {
     if (on === reading) return;
     var at = on ? i : topSlide();
-    reading = on; root.classList.toggle('kv-read', on); toc.hidden = !on; if (on && notesOn) setNotes(false);
+    reading = on; root.classList.toggle('kv-read', on); toc.hidden = !on; if (on && notesOn) setNotes(false); if (on && hint) say('');
     if (on) {
       root.classList.remove('js');
       S.forEach(function (s) { s.setAttribute('aria-hidden', 'false'); if ('inert' in s) s.inert = false; s.classList.remove('cur', 'back'); });
@@ -251,7 +346,7 @@
     var back = k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp' || (k === ' ' && e.shiftKey);
     var fwd = !back && (k === 'ArrowRight' || k === 'PageDown' || k === ' ' || k === 'ArrowDown');
     if (!back && !fwd) {
-      if (k === 'Home') show(0, 0); else if (k === 'End') show(n - 1, 0); else if (k === 'f' || k === 'F') fs();
+      if (k === 'Home') { show(0, 0); e.preventDefault(); } else if (k === 'End') { show(n - 1, 0); e.preventDefault(); } else if (k === 'f' || k === 'F') fs();
       return;
     }
     var vertical = k === 'ArrowUp' || k === 'ArrowDown' || k === 'PageUp' || k === 'PageDown' || k === ' ';

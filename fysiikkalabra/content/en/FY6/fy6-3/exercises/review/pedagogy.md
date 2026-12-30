@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 95a5841ce0e658c8
+CONTENT-HASH: 6f467f93da5bb300
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Diff is punctuation only ("Answer. Reasoning:"); numbers, symbols and claims unchanged.
-- Passed exercise intact: 1.12 ohm, factor below 3 rounds down, each wrong choice names a unit slip with its R computed.
+- Delta: the two-figure reason (difference of two measured resistances carries a larger share of uncertainty) is understandable and replaces a vaguer one.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

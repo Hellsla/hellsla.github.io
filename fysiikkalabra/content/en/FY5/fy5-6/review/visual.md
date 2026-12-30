@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: bfd2b75276935490
+CONTENT-HASH: 973b69d6a44d6694
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] sim-390 — the "Launch altitude" select cuts "400 km (like the ISS)" to "400 km (like the" — shorten to "400 km (ISS)" or give the select its own row.
+- [Minor] inquiry.json simulation `model` — "At the distance of the Moon" opens two sentences in a row — write "There the Earth is also drawn larger than to scale so that it can be seen."
+- [Minor] sim-390 — two near-identical closed boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge or rename in the shared interface.
 
 ## Checked
-- Delta: only inquiry.json changed (the value of one wrong-answer feedback in the numeric question, 30.8 to 31.6). It changes no displayed text, figure or formula layout; the feedback text and its LaTeX are unchanged.
-- Opened fy5-6-stage-ennusta-390-2.png to confirm the inquiry stage layout, the maths rendering and the orbit figure survived at 390 px: no clipping, units upright, figure legible, velocity blue.
-- Source diff read: the new value is consistent with the feedback text (the altitude used in place of r), no presentation issue.
+- sim-390, sim-1280, lab-1280-1, open-ennusta-1280-1/-2, open-tarkista-1280-1, stage-herata-390.
+- Delta: simulation layout survives; readout renders; prediction cards and option drawings intact.
+- Judged from the diff only (closed in the captures opened): the new feedback lead-ins, model answer, `siirto` solution digits, the Moon sentence.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

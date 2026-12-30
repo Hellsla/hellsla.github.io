@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06991c696df18874
-Mode: full (translation review against the reviewed Finnish set)
-Round 2
+CONTENT-HASH: e5f851505ac9c006
 
 ## Blocking
-(none)
-
-## Fixed
-(none)
 
 ## Polish
-(none)
+- solutions.md:136 (L3-03) — $|A|$ for the area under the graph shares its letter with the coil area $A$ — use $|A_\text{a}|$ as in L3-05 (unchanged text).
 
 ## Checked
-- Structural diff against content/fi, all 4 FY7 exercise sets of this round: same ids, keys, answers, units, tolerances, correct flags, choice/order sequence, data cells; number multisets of every text, feedback and solution equal to fi (decimal separators normalised); LaTeX identical apart from translated subscripts.
-- New YO-skill task L1-09: order task: C 0, D 0.60, A 1.2, E 2.0, B 3.0 V; recomputed independently, matches fi and answers.py.
-- Distractor feedback says the same as fi (correct option and reason unchanged).
-- check_i18n.py: no fy7-5 finding (en: 0 errors); build.py fy7-5 succeeds.
+- Every new `mistakes` value recomputed in one script with my own formulas from the task text: each one is the result of the error its feedback names, and none lies within the tolerance of the right answer. The answers themselves were recomputed too and agree. (10 tasks, 12 values.)
+- L2-01: 16 and 64 mV are the voltages from one area only; the change of area gives 48 mV.
+- L3-02: the flux reverses, $|\Delta\Phi| = 2BA$, so 100 µT is the result of a change to zero.
+- L3-03: triangle against rectangle, and $N\Phi$ against $\Phi$; feedback right.
+- The teacher-approved change in solutions.md (magnet at rest in the coil) is right: the flux is constant, so no voltage.
+- Hash identical at the start and the end.

@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "nimi": "Kondensaattorin varaus ja jännite",
+ "variantit": {
+  "varaus": {
+   "tilanne": "Kondensaattorin kapasitanssi on ${{C}}\\,\\mu\\text{F}$, ja sen jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri on kondensaattorin varaus millicoulombeina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $C={{C}}\\,\\mu\\text{F}$ ja $U={{U}}\\,\\text{V}$. Kysytty: varaus $Q$.",
+    "**Periaate.** Kapasitanssi kertoo, kuinka paljon varausta kertyy yhtä volttia kohti.",
+    "**Kaava.** $C=\\dfrac{Q}{U}$, josta $Q=CU$.",
+    "**Muunnos.** $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$",
+    "**Sijoitus.** $Q={{C}}\\cdot 10^{-6}\\,\\text{F}\\cdot {{U}}\\,\\text{V}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{mC}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Suurempi jännite tuo levyille enemmän varausta."
+   ]
+  },
+  "kapasitanssi": {
+   "tilanne": "Kondensaattorin varaus on ${{Q}}\\,\\text{mC}$, kun sen jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Mikä on kondensaattorin kapasitanssi mikrofaradeina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{Q}}\\,\\text{mC}$ ja $U={{U}}\\,\\text{V}$. Kysytty: kapasitanssi $C$.",
+    "**Periaate.** Kapasitanssi on varaus jaettuna jännitteellä.",
+    "**Kaava.** $C=\\dfrac{Q}{U}$",
+    "**Muunnos.** $1\\,\\text{mC}=10^{-3}\\,\\text{C}$ ja $1\\,\\text{F}=10^{6}\\,\\mu\\text{F}$",
+    "**Sijoitus.** $C=\\dfrac{ {{Q}}\\cdot 10^{-3}\\,\\text{C} }{ {{U}}\\,\\text{V} }$",
+    "**Vastaus.** $C={{a}}\\,\\mu\\text{F}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Samalla jännitteellä suurempi varaus tarkoittaa suurempaa kapasitanssia."
+   ]
+  },
+  "suurin-jannite": {
+   "tilanne": {
+    "paperi": "Paperieristeen paksuus on ${{d}}\\,\\text{mm}$ ja läpilyöntilujuus ${{E}}\\,\\text{MV/m}$.",
+    "lasi": "Lasieristeen paksuus on ${{d}}\\,\\text{mm}$ ja läpilyöntilujuus ${{E}}\\,\\text{MV/m}$.",
+    "teflon": "Teflon-eristeen paksuus on ${{d}}\\,\\text{mm}$ ja läpilyöntilujuus ${{E}}\\,\\text{MV/m}$."
+   },
+   "kysymys": "Millä jännitteellä eriste pettää? Vastaa kilovoltteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E_\\text{max}={{E}}\\,\\text{MV/m}$ ja $d={{d}}\\,\\text{mm}$. Kysytty: läpilyöntijännite $U_\\text{max}$.",
+    "**Periaate.** Eriste pettää, kun kentänvoimakkuus ylittää läpilyöntilujuuden.",
+    "**Kaava.** $U_\\text{max}=E_\\text{max}d$",
+    "**Muunnos.** $1\\,\\text{MV/m}\\cdot 1\\,\\text{mm}=10^{6}\\,\\tfrac{\\text{V}}{\\text{m}}\\cdot 10^{-3}\\,\\text{m}=1\\,\\text{kV}$",
+    "**Sijoitus.** $U_\\text{max}={{E}}\\,\\text{MV/m}\\cdot {{d}}\\,\\text{mm}$",
+    "**Vastaus.** $U_\\text{max}={{a}}\\,\\text{kV}$. Lähtöarvoissa on kaksi merkitsevää numeroa.",
+    "**Järkevyys.** Paksumpi eriste kestää suuremman jännitteen."
+   ]
+  }
+ },
+ "virheet": {
+  "varaus-mikro": "Etuliite $\\mu$ jäi huomiotta: $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$.",
+  "varaus-jako": "Kapasitanssi on jaettu jännitteellä. Varaus on $Q=CU$.",
+  "kapasitanssi-kerto": "Varaus on kerrottu jännitteellä. Kapasitanssi on $C=Q:U$.",
+  "kapasitanssi-milli": "Tulos on millifaradeina. Kysytään mikrofaradeja.",
+  "suurin-jannite-jako": "Lujuus on jaettu paksuudella. Läpilyöntijännite on $U_\\text{max}=E_\\text{max}d$.",
+  "suurin-jannite-mm": "Millimetrit on käytetty metreinä: $1\\,\\text{mm}=10^{-3}\\,\\text{m}$."
+ }
+}

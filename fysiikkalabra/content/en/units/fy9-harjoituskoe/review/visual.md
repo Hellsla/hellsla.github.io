@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
-Delta review of the changed text and figure under B 312; the rest not re-judged.
+CONTENT-HASH: 61a69ec926e816f9
+
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] none.
+None.
 
 ## Checked
-- shots/fy9-harjoituskoe-stage-sovella-390-2.png and -1280-2.png: plan figure, bullets, Structure area (contact-1 for the rest).
-- Bar is proportional (25+60+140+110+25 = 360 min); dividers and brackets correct; labels legible at 390 px, nothing clipped; bullets match the figure.
-- Plan figure aria-label (unit.md and figures.json) now reads 25/60/140/35 min, matching the figure; grep finds no '15 min' or '160 min' left. Captures predate this aria-only fix, valid for the visual judgement.
-- Rakenne sentence on seven vs eight Part II problems: natural English; minutes carry LaTeX units.
-- Diff of unit.md, figures.json, teacher.md read.
+- fy9-harjoituskoe-360.png and -1280.png: s8 falling-stack diagrams (F_d arrows, F_d < G, F_d = G) and the s8 graph (axis F_d (mN), line F_d = kv^2). Labels legible, nothing clipped or overlapping.
+- preview/en/fy9-harjoituskoe.html searched: no F_v left for air resistance (the remaining subscript v is in c_v).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

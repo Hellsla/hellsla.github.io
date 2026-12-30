@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e7ab328442b3a9cb
-SCOPE: delta md-paragraphs,numbers,typography from 8612c63198757666 base 5b3ca4f
+CONTENT-HASH: b03f2097b3df50df
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:327-329 (L2-10 d) — the new paragraph break puts "Häviöteho on verrannollinen resistanssiin." in one paragraph and its example "Esimerkiksi kaksi kertaa pidempi johto…" at the start of the next one — keep the example in the same paragraph as the claim (layout only, not physics).
+- solutions.md:239 (L2-09, reasonableness) — with the line of L3-04 (0.040 Ω per kilometre of line) 4.0 Ω is a line of 100 km, not hundreds — "Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle." → "Muutaman ohmin resistanssi sopii noin sadan kilometrin voimajohdolle."
 
 ## Checked
-- Delta from 8612c63198757666 (commit 5b3ca4f): only the solutions.md Kaava steps and paragraph breaks changed. exercises.json and answers.py did not change.
-- Every new Kaava chain starts from the basic law and is simplified symbolically to the form that is substituted: L1-03 $P_1 = P_2 \Rightarrow I_1 = U_2 I_2 / U_1$; L2-01 and L2-03 $P_\text{h} = RI^2 = RP^2/U^2$, $P_\text{h}/P = RP/U^2$; L3-01 the same; L3-02 $R = 0{,}010\,U^2/P$; L3-03 $P_2/P_1 = U_2^2/U_1^2$; L1-07 $P_\text{h,2} = P_\text{h,1}U_1^2/U_2^2$; L2-09 $R = 0{,}030\,U^2/P$; L2-10 $P_\text{h} = RP^2/(U^2\cos^2\varphi)$. Every step is algebraically correct.
-- L3-04: the closed form $RP^2t(1/U_\text{A}^2 - 1/U_\text{B}^2)\cdot\text{hinta}$ is correct. Recomputed, it gives $1{,}515 \cdot 10^{6}\,\text{€}$, the same as the step-by-step route.
-- Recomputed in one script and compared with answers.py: 5,0 A; 826,4 kW; 0,9917 %; 0,75 %; 4,0 Ω; 3,306; 210 kW; 87,7 %; 1,5149 M€; 6,0 Ω; 13,22 MW and 1,000 MW. All agree.
-- The paragraph splits (L2-06, L3-05, L2-08, L2-10 a and d) change no number, sign, unit or claim.
-- The model stays the same as in the lesson: two-conductor $P = UI$, three-phase only in L2-10, and $U^2 : R$ is excluded for the right reason.
-- The hash was the same at the start and the end.
+- L2-09 recomputed: P_h = 0.020 · 200 MW = 4.0 MW, I = 1000 A, R = 4.0 Ω; it agrees with answers.py, the key and the solution. At 100 kV the share is 8.0 %, as the check says.
+- Figure loss-graph-curve drawn and looked at: the curve is 4.0 Ω · P/U², so it passes (200 kV; 2.0 %) and (100 kV; 8.0 %), both grid points; the description says the same and neither gives R.
+- L3-05: P₀ = 0.6 kW, a = 1.3/6400 = 2.03 · 10⁻⁴ kW⁻¹, P_out = 54.35 kW. The reason for the row is right: a loss read to ±0.1 kW has the smallest relative error where the loss is largest.
+- L3-05: rows 20, 40 and 60 kW give 49.0, 56.6 and 55.5 kW. Tolerance 0.1 accepts 48.9–59.8 kW, so every defensible row passes, and 60 kW read straight from the table does not.
+- All added mistake values recomputed: 4600 V, 1.391, 12 500 A, 0.3 kV, 320 and 960 MW, 420 and 3360 kW, 3 025 000 kW, 92 000 mA, 20 A, 39.67 and 4.408 MW, 300 %, 1.818, 2.172 and 0.657 million €. Each feedback names the right error; none is within a right answer's tolerance.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash b03f2097b3df50df at the start and the end.

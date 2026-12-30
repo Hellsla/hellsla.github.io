@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7c7f235348d17
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: c053c50d23bab0e5
 
-1. Blocking: none
-2. Checked: Two boxes. Ohmic heating box: resistance falls with temperature, P = I^2 R falls for the same current; 20-30 million K matches the text and is LaTeX. Superconductor box: zero resistance, no resistive heating losses, long-lived strong field; consistent with the paragraph. Polish only: cryogenic cooling still costs power, but 'without huge electric power' is in line with the text and not misleading.
+## Blocking
+None.
+
+## Polish
+- Answer check, not the label: "1960 km/s" is a correct speed but is rejected with "Check the unit conversions and prefixes". The prompt asks for units of 10^6 m/s, so this is not blocking.
+
+## Checked
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
+
+- v = sqrt(2·40 keV/m) = 1.958·10^6 m/s; answer 1.958 with the label "· 10⁶ m/s" is right and agrees with the prompt and the solution.
+- Built page: 1.958 and 1.96·10^6 m/s are accepted; 1.96·10^5 m/s is rejected.

@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Aallon nopeus, taajuus ja aallonpituus",
+ "variantit": {
+  "ay-nopeus": {
+   "tilanne": {
+    "vesi": "Veden pinnalla kulkee aaltoja. Niiden taajuus on ${{f}}\\,\\text{Hz}$ ja aallonpituus ${{lam}}\\,\\text{m}$.",
+    "koysi": "Heilutat köyden toista päätä. Köydessä kulkee aalto. Sen taajuus on ${{f}}\\,\\text{Hz}$ ja aallonpituus ${{lam}}\\,\\text{m}$."
+   },
+   "kysymys": "Laske aallon nopeus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f={{f}}\\,\\text{Hz}$, $\\lambda={{lam}}\\,\\text{m}$. Kysytty: aallon nopeus $v$.",
+    "**Periaate.** Yhden värähdyksen aikana aalto etenee yhden aallonpituuden. Taajuus kertoo, montako värähdystä on sekunnissa.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Ei tarvita: $\\text{Hz}=1/\\text{s}$. Siksi tulon yksikkö on $\\text{m/s}$.",
+    "**Laskeminen.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\,\\text{m/s} }{ {{f}}\\,\\text{Hz} }\\approx{{lam}}\\,\\text{m}$. Se on sama aallonpituus kuin tehtävässä."
+   ]
+  },
+  "ay-aallonpituus": {
+   "tilanne": {
+    "pilli": "Uimahallissa joku viheltää pilliin. Äänen taajuus on ${{f}}\\,\\text{Hz}$. Äänen nopeus hallin ilmassa on ${{v}}\\,\\text{m/s}$.",
+    "allas": "Uinninvalvoja viheltää pilliin altaan reunalla. Äänen taajuus on ${{f}}\\,\\text{Hz}$. Äänen nopeus hallin ilmassa on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske äänen aallonpituus ilmassa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $f={{f}}\\,\\text{Hz}$. Kysytty: aallonpituus $\\lambda$.",
+    "**Periaate.** Aallon nopeus saadaan, kun taajuus kerrotaan aallonpituudella.",
+    "**Kaava.** $v=f\\lambda$, joten $\\lambda=\\dfrac{v}{f}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $\\lambda=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{f}}\\,\\text{Hz} }$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $f\\lambda={{f}}\\,\\text{Hz}\\cdot{{a}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
+   ],
+   "kuva_alt": "Kuva uimahallista. Uinninvalvojan tuolin pillistä lähtee ääniaaltoja ilmaan ja veteen."
+  },
+  "ay-taajuus": {
+   "tilanne": {
+    "urut": "Urkupilli soi. Äänen aallonpituus ilmassa on ${{lam}}\\,\\text{m}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "aanirauta": "Äänirauta saa ilman värisemään. Ääniaallon aallonpituus on ${{lam}}\\,\\text{m}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske äänen taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $\\lambda={{lam}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Aallon nopeus saadaan, kun taajuus kerrotaan aallonpituudella.",
+    "**Kaava.** $v=f\\lambda$, joten $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\lambda f={{lam}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ay-jako-f": "Taajuutta ei jaeta aallonpituudella. Aalto etenee jokaisen värähdyksen aikana yhden aallonpituuden.",
+  "ay-jako-l": "Aallonpituutta ei jaeta taajuudella. Taajuus kertoo, montako aallonpituutta aalto etenee sekunnissa.",
+  "ay-pit-tulo": "Aallonpituutta ei saada kertomalla. Ratkaise yhtälöstä $v=f\\lambda$ aallonpituus.",
+  "ay-pit-kaant": "Jakolasku on väärin päin. Jaa nopeus taajuudella.",
+  "ay-taa-tulo": "Taajuutta ei saada kertomalla. Ratkaise yhtälöstä $v=f\\lambda$ taajuus.",
+  "ay-taa-kaant": "Jakolasku on väärin päin. Jaa nopeus aallonpituudella."
+ }
+}

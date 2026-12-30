@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1d513d89dd494e99
-SCOPE: delta answers,numbers from f1b67e3925bfc7d6 base 48ff417
+CONTENT-HASH: b0bc257203306de6
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] exercises.json fy5-4-L2-08 text — "voimaa, jolle on kuviossa annettu nimi nopeuden suuntainen voima": the figure shows only the letter F, so an S2 reader may look for the name in it — "Kuvioon piirretty nuoli $\overline{F}$ tarkoittaa voimaa, joka osoittaa nopeuden suuntaan." (same pattern for $\overline{F}_\text{kp}$).
 
 ## Checked
-- Delta: L3-01 and L3-03 (4-20) limit values rounded to the safe side (27 km/h, 210 m).
-- Opened open-exercises-L3-1280-1, -2 (4-18 question, Sijoitus, Vastaus 27 km/h, Järkevyys) and -4, -5 (4-20 question, Kaava, Sijoitus, Vastaus 210 m) for this language.
-- KaTeX clean, rows aligned at =, units upright with thin space, no clipping or overflow; the answer box, the exact value and the rounding-direction sentence read in logical order; force diagrams unchanged.
+- open-exercises-L2-1280-8 and -9 (card 4-16: options A–D, new arrow F in D, solution); pick-nopeus picture: arrows as described.
+- contact-7 and contact-8 (L2, L3 solutions): layout intact, nothing clipped seen; changed sentences read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -10,7 +10,9 @@
   ],
   "prerequisites": [
     "fy4-4",
-    "fy4-8"
+    "fy4-6",
+    "fy4-8",
+    "fy4-14"
   ],
   "glossary": [],
   "key_concepts": [
@@ -33,5 +35,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "Hississä ja rinteessä kirjoitetaan $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-energiaperiaate": "Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä.",
+    "math:trigonometria-suorakulmainen": "Rinteen korkeus on $L\\sin\\alpha$. Tukivoima on $mg\\cos\\alpha$.",
+    "card:fy4-kitka": "Rinteessä pulkkaan vaikuttaa liukukitka $F_\\mu = \\mu N$.",
+    "card:fy4-rajanopeus": "Rajanopeudella ilmanvastus kumoaa painon."
+  }
 }

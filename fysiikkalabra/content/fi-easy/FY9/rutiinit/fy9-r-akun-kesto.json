@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Akun kapasiteetti ja kesto",
+ "variantit": {
+  "ak-kesto": {
+   "tilanne": {
+    "valot": "Mökin akun kapasiteetti on ${{q}}\\,\\text{Ah}$. LED-valot ottavat virran ${{i}}\\,\\text{A}$.",
+    "kylma": "Mökin akun kapasiteetti on ${{q}}\\,\\text{Ah}$. Kylmälaukku ottaa virran ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Laske, kuinka monta tuntia akku riittää.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{q}}\\,\\text{Ah}$, $I={{i}}\\,\\text{A}$. Kysytty: käyttöaika $t$.",
+    "**Periaate.** Akun kapasiteetti kertoo, paljonko varausta akku voi antaa: $Q=It$.",
+    "**Kaava.** $Q=It$, joten $t=\\dfrac{Q}{I}$",
+    "**Muunnokset.** Ampeeritunnit jaettuna ampeereilla on tunteja: $\\dfrac{\\text{Ah}}{\\text{A}}=\\text{h}$.",
+    "**Laskeminen.** $t=\\dfrac{ {{q}}\\,\\text{Ah} }{ {{i}}\\,\\text{A} }$",
+    "**Vastaus.** $t={{a}}\\,\\text{h}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $It={{i}}\\,\\text{A}\\cdot{{a}}\\,\\text{h}\\approx{{q}}\\,\\text{Ah}$."
+   ],
+   "kuva_alt": "Kuvassa on mökki järven rannalla illalla. Mökin vieressä on aurinkopaneeli ja akku. Ikkunoissa palaa valo."
+  },
+  "ak-virta": {
+   "tilanne": {
+    "puhelin": "Puhelimen akun kapasiteetti on ${{q}}\\,\\text{Ah}$. Akku tyhjenee ajassa ${{t}}\\,\\text{h}$.",
+    "kuuloke": "Kuulokkeiden akun kapasiteetti on ${{q}}\\,\\text{Ah}$. Kuulokkeet toimivat ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "Laske laitteen keskimääräinen virta milliampeereina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{q}}\\,\\text{Ah}$, $t={{t}}\\,\\text{h}$. Kysytty: keskimääräinen virta $I$.",
+    "**Periaate.** Akun kapasiteetti kertoo, paljonko varausta akku voi antaa: $Q=It$.",
+    "**Kaava.** $Q=It$, joten $I=\\dfrac{Q}{t}$",
+    "**Muunnokset.** Ampeeritunnit jaettuna tunneilla on ampeereja: $\\dfrac{\\text{Ah}}{\\text{h}}=\\text{A}$. Lisäksi $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Laskeminen.** $I=\\dfrac{ {{q}}\\,\\text{Ah} }{ {{t}}\\,\\text{h} }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $It={{a}}\\,\\text{mA}\\cdot{{t}}\\,\\text{h}\\approx{{q}}\\,\\text{Ah}$."
+   ]
+  },
+  "ak-kapasiteetti": {
+   "tilanne": {
+    "anturi": "Anturi ottaa paristosta virran ${{i}}\\,\\text{mA}$. Se toimii ${{t}}\\,\\text{h}$.",
+    "lamppu": "Taskulampun LED ottaa virran ${{i}}\\,\\text{mA}$. Lamppu palaa ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "Laske, kuinka suuri kapasiteetti tarvitaan ampeeritunteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I={{i}}\\,\\text{mA}$, $t={{t}}\\,\\text{h}$. Kysytty: tarvittava kapasiteetti $Q$.",
+    "**Periaate.** Akun kapasiteetti kertoo, paljonko varausta akku voi antaa: $Q=It$.",
+    "**Kaava.** $Q=It$",
+    "**Muunnokset.** Muunnos: $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+    "**Laskeminen.** $Q={{i}}\\cdot10^{-3}\\,\\text{A}\\cdot{{t}}\\,\\text{h}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{Ah}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{Q}{t}=\\dfrac{ {{a}}\\,\\text{Ah} }{ {{t}}\\,\\text{h} }\\approx{{i}}\\,\\text{mA}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ak-tulo": "Aika saadaan jakamalla kapasiteetti virralla. Suurempi virta tyhjentää akun nopeammin.",
+  "ak-kaant": "Jakolasku on väärin päin. Jaa kapasiteetti virralla.",
+  "ak-tulo-v": "Virta saadaan jakamalla kapasiteetti ajalla.",
+  "ak-ampeeri": "Tuo on ampeereina. Kysyttiin milliampeereja: $1\\,\\text{A}=1000\\,\\text{mA}$.",
+  "ak-milli": "Muunna virta ampeereiksi. $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+  "ak-jako": "Kapasiteetti saadaan kertolaskulla: virta kertaa aika."
+ }
+}

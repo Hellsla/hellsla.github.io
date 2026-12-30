@@ -127,7 +127,7 @@ def model_v2():
     """The linearised model: v squared against h is a line through the origin with slope 2g without losses; with
     losses that grow in proportion to h the slope k is smaller."""
     f = Fig("fy10l-model-v2", 340, "Kuvaaja: nopeuden neliö v toiseen lähtökorkeuden h funktiona mallin mukaan. Katkoviivalla "
-            "on origon kautta kulkeva suora v toiseen yhtä kuin 2 g h, joka vastaa liikettä ilman energiahäviöitä. "
+            "on origon kautta kulkeva suora v toiseen yhtä kuin 2 g h, joka vastaa tilannetta, jossa kaikki energia näkyy auton nopeudessa. "
             "Yhtenäinen suora on loivempi, ja sen kulmakerroin k on pienempi kuin 2 g: se vastaa tilannetta, jossa osa "
             "energiasta ei näy auton nopeudessa. Kuvaajassa ei ole mittauspisteitä.")
     ax = Axes(f, (90, 290), (470, 60), x=(0, 10), y=(0, 10), xticks=[], yticks=[], xlabel=r"h", ylabel=r"v^2", grid=False)

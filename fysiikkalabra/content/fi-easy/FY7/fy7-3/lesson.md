@@ -2,7 +2,7 @@
 
 > **Miksi** romuttamon nosturin magneetti nostaa tonnin painoisen autonromun ilmaan ja päästää sen irti napin painalluksella, vaikka jääkaappimagneetti ei päästä irti koskaan?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä harmaa sähkömagneetti. Se pitää ruosteista autonromua kiinni pohjassaan ja nostaa sen irti romukasan päältä. Taustalla on romukasoja ja taivas." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä harmaa sähkömagneetti. Se pitää vaaleanpunaista autoa kiinni pohjassaan ja nostaa sen ilmaan hiekan yläpuolelle. Taustalla on romukasoja ja taivas." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -44,10 +44,10 @@ Käämin päissä kenttäviivat levenevät. Käämin ulkopuolella kenttä on sam
 Oikean käden sääntö toimii myös käämille. Kierrä sormet kierroksia pitkin virran suuntaan. Silloin peukalo osoittaa käämin sisällä kentän suuntaan eli kohti pohjoisnapaa.
 
 <svg data-fig="coil-field" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa. Kuvassa on pitkä käämi pituussuunnassa leikattuna. Ylärivin johdinpoikkileikkauksissa on piste, eli virta tulee kohti katsojaa. Alarivin poikkileikkauksissa on risti, eli virta menee poispäin katsojasta. Käämin sisällä vihreät kenttäviivat ovat suoria, tasavälisiä ja oikealle osoittavia. Kenttä on siis lähes homogeeninen. Ulkona kenttäviivat kaartuvat oikeasta päästä takaisin vasempaan. Oikea pää on pohjoisnapa N ja vasen pää eteläpää S, kuten sauvamagneetissa." style="max-width:100%;font-size:24px">
-  <image href="pics/fy7/fy7-3-coil-field.webp" x="0" y="0" width="600" height="370" preserveAspectRatio="none"/>
-  <foreignObject x="492" y="165.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
-  <foreignObject x="89" y="165.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
-  <foreignObject x="372" y="147.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{B}$</span></div></foreignObject>
+  <image href="pics/fy7/fy7-3-coil-field.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
+  <foreignObject x="498" y="161.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
+  <foreignObject x="82" y="161.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+  <foreignObject x="372" y="53.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
   <foreignObject x="90" y="9.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virta: } \odot \text{ kohti katsojaa, } \otimes \text{ poispäin}$</div></foreignObject>
   <foreignObject x="100" y="321.5" width="400" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sisällä lähes homogeeninen kenttä}$</div></foreignObject>
 </svg>
@@ -157,9 +157,9 @@ Kaavan mukaan $B = \mu_0 \tfrac{N I}{l} = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{
 ### Magneettivuon tiheyden määrittäminen käämin sisällä
 Kenttää mitataan magneettikenttäanturilla. Anturin kärki asetetaan käämin keskelle akselin suuntaiseksi. Virtaa muutetaan virtalähteellä. Jokaisella virralla kirjataan virta ja anturin lukema $B$.
 
-Piirrä mittauspisteet $(I, B)$-koordinaatistoon esimerkiksi Vernier Graphical Analysis -ohjelmalla. Sovita pisteisiin suora $B = A I + B_0$. Kaavan mukaan kulmakerroin on $A = \mu_0 \tfrac{N}{l}$. Siksi mittauksesta saat tyhjiön permeabiliteetille arvion $\mu_0 = A l : N$.
+Piirrä mittauspisteet $(I, B)$-koordinaatistoon esimerkiksi Vernier Graphical Analysis -ohjelmalla. Sovita pisteisiin suora $B = k I + B_0$. Kaavan mukaan kulmakerroin on $k = \mu_0 \tfrac{N}{l}$. Siksi mittauksesta saat tyhjiön permeabiliteetille arvion $\mu_0 = k l : N$.
 
-Tuloksen epävarmuus arvioidaan näin. Kulmakertoimen epävarmuus on $\Delta A$ ja pituuden epävarmuus $\Delta l$. Laske tekijöiden suhteelliset epävarmuudet yhteen: $\Delta \mu_0 : \mu_0 = \Delta A : A + \Delta l : l$. Vakiotermi $B_0$ on yleensä pieni. Siihen vaikuttavat anturin nollakohta ja Maan magneettikenttä.
+Tuloksen epävarmuus arvioidaan näin. Kulmakertoimen epävarmuus on $\Delta k$ ja pituuden epävarmuus $\Delta l$. Laske tekijöiden suhteelliset epävarmuudet yhteen: $\Delta \mu_0 : \mu_0 = \Delta k : k + \Delta l : l$. Vakiotermi $B_0$ on yleensä pieni. Siihen vaikuttavat anturin nollakohta ja Maan magneettikenttä.
 
 ## Esimerkki
 Koulun käämissä on $600$ kierrosta, ja sen pituus on $15{,}0\,\text{cm}$. Käämissä kulkee virta $2{,}50\,\text{A}$. Käämi on pitkä paksuuteensa verrattuna, ja sen sisällä on ilmaa. Kuinka suuri on magneettivuon tiheys käämin keskellä? Kuinka moninkertainen se on Maan magneettikenttään $50\,\mu\text{T}$ verrattuna?
@@ -180,7 +180,7 @@ Kysytään magneettivuon tiheyttä $B$ käämin keskellä. Lisäksi kysytään s
 ```latex
 \begin{aligned}
 &B = \mu_0 \frac{N I}{l} \\
-&k = \frac{B}{B_\text{Maa}}
+&\frac{B}{B_\text{Maa}}
 \end{aligned}
 ```
 
@@ -197,7 +197,7 @@ Kysytään magneettivuon tiheyttä $B$ käämin keskellä. Lisäksi kysytään s
 &= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \\
 &\quad \cdot \frac{600 \cdot 2{,}50\,\text{A}}{0{,}150\,\text{m}} \\
 &= 0{,}012566\,\text{T} \\[6pt]
-&k = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
+&\frac{B}{B_\text{Maa}} = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
 &= 251{,}3
 \end{aligned}
 ```
@@ -224,4 +224,4 @@ Kolmas virhe on unohtaa, että pitkän käämin kaava ei päde käämin päissä
 - Pitkän suoran johtimen kenttä on $B = \tfrac{\mu_0 I}{2\pi r}$. Se kasvaa virran mukana ja heikkenee etäisyyden kasvaessa.
 - Pitkän käämin sisällä kenttä on lähes homogeeninen, $B = \mu_0 \tfrac{N I}{l}$. Se riippuu kierrostiheydestä $N : l$ ja virrasta. Käämin ulkopuolella kenttä on kuin sauvamagneetin kenttä.
 - Rautasydän tekee käämistä sähkömagneetin. Sen kenttä on moninkertainen, ja sen voi kytkeä päälle ja pois.
-- Mittaa $B$ virran funktiona ja sovita pisteisiin suora. Kulmakertoimesta saat $\mu_0 = A l : N$.
+- Mittaa $B$ virran funktiona ja sovita pisteisiin suora. Kulmakertoimesta saat $\mu_0 = k l : N$.

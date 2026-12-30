@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["tokamak"], ["iron-curtain"], ["laser"]],
+  "why": [["plasma"], ["evidence"]],
+  "curtain": [["iron-curtain"], ["bohm-diffusion", "g1"]],
+  "settle": [["plasma"], ["measurement-method"]],
+  "source-a": [["tokamak"], ["electron-temperature"]],
+  "source-b": [["electron-temperature"], ["runaway-electron", "g1"]],
+  "moscow": [["ruby-laser"], ["electron-temperature", "g1"]],
+  "spread": [["laser"], ["electron"], ["wavelength"]],
+  "doppler": [["thomson-scattering"], ["doppler-effect"], ["wavelength"]],
+  "width": [["spectrum", "g1"], ["electron-temperature"]],
+  "read": [["spectrum"], ["electron-temperature"]],
+  "kelvin": [["electron-temperature"], ["boltzmann-constant"]],
+  "evidence": [["plasma"], ["evidence"]],
+  "verify": [["independent-verification", "g1"], ["tokamak"]],
+  "after": [["tokamak"], ["stellarator"]],
+  "back": [["evidence", "g1"], ["independent-verification", "g2"]]
+}}

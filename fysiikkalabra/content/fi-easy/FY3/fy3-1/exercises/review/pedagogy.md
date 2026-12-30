@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ca97d56eea315b06
+CONTENT-HASH: 299656ef039a77db
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-1/exercises/exercises.json:175 — L2-02:n vastaus on epäluonteva lukumäärä (noin 6,1 kananmunaa) — "Noin kuinka monta kananmunaa ..."
+
 ## Checked
-- Delta: only the note in the L3-04 Kaava row changed, from "(c: jousen vakio)" to "(c = x/F)". It now defines the spring constant by the calibration relation, so the student sees where c comes from.
-- The Kaava block still starts from x/m = c g_Maa, writes the same relation for X and solves g_X in symbols before substitution.
-- Periaate, Taulukon lukeminen and the later steps are unchanged and consistent with the note.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- Delta: L3-ratkaisun periaate on selvempi kahtena virkkeenä; päättely (12 kg kuvaajan alueen ulkopuolella) säilyy.
+- Arvioitu diffin perusteella; kuvakaappauksia ei avattu.

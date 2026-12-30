@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "nimi": "Malusin laki",
+ "variantit": {
+  "analysaattori": {
+   "tilanne": {
+    "*": "Polarisoitunut valo tulee ihanteelliseen polarisaattoriin. Valon intensiteetti on ${{i0}}\\,\\text{W/m}^2$. Polarisaattorin läpäisysuunta on kulmassa ${{al}}^\\circ$ valon värähtelysuuntaan nähden."
+   },
+   "kysymys": "Kuinka suuri on läpi tulevan valon intensiteetti?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I_0={{i0}}\\,\\text{W/m}^2$, $\\theta={{al}}^\\circ$. Kysytty: intensiteetti $I$.",
+    "**Periaate.** Polarisaattorin läpi pääsee vain sähkökentän osa $E_0\\cos\\theta$. Intensiteetti on verrannollinen amplitudin (suurimman arvon) neliöön. Tämä on Malusin laki.",
+    "**Kaava.** $I=I_0\\cos^2\\theta$",
+    "**Muunnokset.** Ei tarvita. Intensiteetin yksikkö on $\\text{W/m}^2$.",
+    "**Laskeminen.** $I={{i0}}\\,\\text{W/m}^2\\cdot\\cos^2 {{al}}^\\circ$",
+    "**Vastaus.** $I={{a}}\\,\\text{W/m}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Läpi tullut valo on heikompaa kuin tuleva."
+   ]
+  },
+  "kulma": {
+   "tilanne": {
+    "*": "Polarisoitunut valo tulee ihanteelliseen polarisaattoriin. Valon intensiteetti on ${{i0}}\\,\\text{W/m}^2$. Läpi tulevan valon intensiteetti on ${{I}}\\,\\text{W/m}^2$."
+   },
+   "kysymys": "Missä kulmassa läpäisysuunta on valon värähtelysuuntaan nähden? Vastaa asteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I_0={{i0}}\\,\\text{W/m}^2$, $I={{I}}\\,\\text{W/m}^2$. Kysytty: kulma $\\theta$.",
+    "**Periaate.** Polarisaattorin läpi pääsee vain sähkökentän osa $E_0\\cos\\theta$. Intensiteetti on verrannollinen amplitudin (suurimman arvon) neliöön. Tämä on Malusin laki.",
+    "**Kaava.** $I=I_0\\cos^2\\theta\\;\\Rightarrow\\;\\cos\\theta=\\sqrt{\\dfrac{I}{I_0}}$",
+    "**Muunnokset.** Ei tarvita. Intensiteetin yksikkö on $\\text{W/m}^2$.",
+    "**Laskeminen.** $\\cos\\theta=\\sqrt{\\dfrac{ {{I}}\\,\\text{W/m}^2}{ {{i0}}\\,\\text{W/m}^2}}$",
+    "**Vastaus.** $\\theta={{a}}^\\circ$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Mitä vähemmän valoa pääsee läpi, sitä suurempi kulma on."
+   ]
+  },
+  "kaksi": {
+   "tilanne": {
+    "*": "Polarisoimaton valo kulkee kahden ihanteellisen polarisaattorin läpi. Valon intensiteetti on ${{i0}}\\,\\text{W/m}^2$. Läpäisysuuntien välinen kulma on ${{al}}^\\circ$."
+   },
+   "kysymys": "Kuinka suuri on intensiteetti toisen polarisaattorin jälkeen?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I_0={{i0}}\\,\\text{W/m}^2$, $\\theta={{al}}^\\circ$. Kysytty: intensiteetti $I_2$.",
+    "**Periaate.** Ensimmäinen polarisaattori päästää puolet polarisoimattomasta valosta läpi. Toiseen tulee polarisoitunutta valoa, joten siihen käytetään Malusin lakia.",
+    "**Kaava.** $I_1=\\tfrac12 I_0$ ja $I_2=I_1\\cos^2\\theta\\;\\Rightarrow\\; I_2=\\tfrac12 I_0\\cos^2\\theta$",
+    "**Muunnokset.** Ei tarvita. Intensiteetin yksikkö on $\\text{W/m}^2$.",
+    "**Laskeminen.** $I_2=\\tfrac12\\cdot{{i0}}\\,\\text{W/m}^2\\cdot\\cos^2 {{al}}^\\circ$",
+    "**Vastaus.** $I_2={{a}}\\,\\text{W/m}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Toisen polarisaattorin jälkeen intensiteetti on korkeintaan puolet alkuperäisestä."
+   ],
+   "kuva_alt": "Kaksi paria pyöreitä kalvoja, jotka ovat osin päällekkäin. Vasemmalla molemmissa on pystyviivat, ja yhteinen alue on vähän tummempi. Oikealla toisessa on pystyviivat ja toisessa vaakaviivat, ja yhteinen alue on melkein musta."
+  }
+ },
+ "virheet": {
+  "analysaattori-ei-nelio": "Malusin laissa kosini korotetaan toiseen potenssiin. Intensiteetti on verrannollinen amplitudin neliöön.",
+  "analysaattori-sin": "Läpi pääsee läpäisysuunnan osa. Siksi kaavassa on kosini, ei sini.",
+  "kulma-ei-juuri": "Kosini on toiseen potenssiin korotettu. Ota ensin neliöjuuri luvusta $I:I_0$.",
+  "kulma-sin": "Käytä kosinia: $\\cos^2\\theta=I:I_0$.",
+  "kaksi-ei-puolitus": "Polarisoimaton valo puolittuu jo ensimmäisessä polarisaattorissa.",
+  "kaksi-ei-kulmaa": "Tämä on intensiteetti ensimmäisen polarisaattorin jälkeen. Ota huomioon myös toinen polarisaattori."
+ }
+}

@@ -17,5 +17,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-poikkeama": "The displacement $x$ is measured from the equilibrium position, with a sign.",
+    "card:fy4-voima-ja-vastavoima": "Two bodies act on each other with equal, opposite forces.",
+    "card:fy1-kulmakerroin": "The slope of a line fitted to measured points is calculated from two points on it.",
+    "card:fy3-mekaaninen-tyo": "The work of a constant force along the motion is $W = Fs$, and work transfers energy.",
+    "card:fy4-potentiaalienergia": "A stretched spring has potential energy."
+  }
 }

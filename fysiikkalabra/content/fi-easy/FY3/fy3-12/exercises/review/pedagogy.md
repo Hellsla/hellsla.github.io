@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9513edc0c5bdaae2
+CONTENT-HASH: 1f28a48406bc3eb6
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+None.
+
 ## Checked
-- Delta: Kaava rows now show the base law (P = UAdeltaT, Q = cm deltaT, E = Pt) before the combined form; paragraph splits keep the text.
-- Solutions still follow the seven steps.
-- Aligned blocks in the file are balanced.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta: "säteilyn intensiteetti (teho pinta-alaa kohti)" explains the new term at first use in the solution and is used consistently after it.
+- "osuus a heijastuu pois" is clearer than the earlier wording.
+- L3-01: c is given in the task text, so "Annettu" without "taulukosta" is right.
+- Judged from the packet diff and the two task texts; captures not opened.

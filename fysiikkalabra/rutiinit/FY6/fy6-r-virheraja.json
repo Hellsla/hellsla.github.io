@@ -1,0 +1,195 @@
+{
+ "v": 1,
+ "id": "fy6-r-virheraja",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-2"
+ ],
+ "taito": "yleismittarin-virheraja",
+ "siemen": 20262402,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 4
+    },
+    "p": {
+     "yksikko": "%",
+     "sn": 1
+    },
+    "r": {
+     "yksikko": "V",
+     "sn": 1
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "alue",
+     "alue": {
+      "U": [
+       "1.000",
+       "1.499"
+      ],
+      "p": [
+       "0.5",
+       "0.5"
+      ],
+      "r": [
+       "0.001",
+       "0.001"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U*p+2*r",
+    "yksikko": "V",
+    "sn": 1,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jannite-prosentti",
+     "kaava": "U*p/100"
+    },
+    {
+     "id": "jannite-numerot",
+     "kaava": "2*r"
+    }
+   ]
+  },
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "I": {
+     "yksikko": "mA",
+     "sn": 3
+    },
+    "p": {
+     "yksikko": "%",
+     "sn": 2
+    },
+    "r": {
+     "yksikko": "mA",
+     "sn": 1
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "alue",
+     "alue": {
+      "I": [
+       "20.0",
+       "74.9"
+      ],
+      "p": [
+       "1.0",
+       "1.0"
+      ],
+      "r": [
+       "0.1",
+       "0.1"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "I*p+2*r",
+    "yksikko": "mA",
+    "sn": 1,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-prosentti",
+     "kaava": "I*p/100"
+    },
+    {
+     "id": "virta-numerot",
+     "kaava": "2*r"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "1.450",
+    "p": "0.5",
+    "r": "0.001"
+   },
+   "vastaus": "0.009"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "1.000",
+    "p": "0.5",
+    "r": "0.001"
+   },
+   "vastaus": "0.007"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "1.250",
+    "p": "0.5",
+    "r": "0.001"
+   },
+   "vastaus": "0.008"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "U": "1.042",
+    "p": "0.5",
+    "r": "0.001"
+   },
+   "vastaus": "0.007"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "I": "59.4",
+    "p": "1.0",
+    "r": "0.1"
+   },
+   "vastaus": "0.8"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "I": "64.2",
+    "p": "1.0",
+    "r": "0.1"
+   },
+   "vastaus": "0.8"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "I": "60.7",
+    "p": "1.0",
+    "r": "0.1"
+   },
+   "vastaus": "0.8"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "I": "70.0",
+    "p": "1.0",
+    "r": "0.1"
+   },
+   "vastaus": "0.9"
+  }
+ ]
+}

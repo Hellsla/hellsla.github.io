@@ -1,11 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: dc92bb68991dad59
+CONTENT-HASH: 4966e83fedd72e34
 
-Kierros 2 (delta). Muutetut kohdat p-15 (uusi tekstitehtävä, `figure` poistettu), p-10, p-25 (toleranssi 0.03) ja p-19 (virhearvo 883238400 = 4182 · 1,2 · 88 · 2000, oikein) tarkistettu fi, en ja fi-easy: LaTeX ja tyypografia kunnossa, kielet vastaavat toisiaan. JSON jäsentyy. Kuvaosuus 11/28 (39 %), yli 25 %.
+Delta review (24.12.2026, claude/fy9-vastausrajat against 8255b78357 (#2039)): $\text{K}$ added to 273.15 in the principle and feedback lines of two questions, one tolerance, and the unit in the substitutions of p-1 and p-2 (three languages); the rest not re-judged.
 
 ## Blocking
-(ei mitään)
+None.
 
 ## Polish
-- [Minor] p-19: ratkaisun 221 s voisi pyöristää kahteen merkitsevään numeroon (220 s); toleranssi hyväksyy molemmat.
-- [Minor] p-15 fi: "Johtumisessa lämpö kulkisi aineessa ilman, että aine itse liikkuu" -> "Johtumisessa lämpö kulkee aineessa, mutta aine itse ei liiku."
+None.
+
+## Checked
+- Source diff (pankki2-lampo.diff), fi, en, fi-easy: decimal comma and point right, unit upright with thin space.
+- Round 3 was judged from the diff only (no capture then).
+- Round 4: lampo4.diff; real bank page captures lampo-p-1 and p-2 in fi, en, fi-easy at 360 px: the substitutions $(25 + 273{,}15)\,\text{K}$ and $(77 - 273{,}15)\,{}^\circ\text{C}$ break cleanly at the equals signs, nothing clipped, decimal marks right. The earlier Polish on the missing unit is resolved. (The sticky audio bar over p-2's heading is a capture artefact.) 390 and 1280 px not opened.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

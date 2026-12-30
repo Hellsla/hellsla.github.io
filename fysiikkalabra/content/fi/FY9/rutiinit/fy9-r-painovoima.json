@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "nimi": "Painovoima",
+ "variantit": {
+  "g-kg": {
+   "tilanne": {
+    "kirja": "Paksun kirjan massa on ${{m}}\\,\\text{kg}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "reppu": "Koululaisen reppu on täynnä kirjoja, ja sen massa on ${{m}}\\,\\text{kg}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pyora": "Polkupyörän massa on ${{m}}\\,\\text{kg}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske painovoima yksikössä $\\text{N}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: painovoima $G$ yksikössä $\\text{N}$.",
+    "**Periaate.** Painovoima eli paino $G$ on Maan kappaleeseen kohdistama voima. Se on suoraan verrannollinen massaan: jokaista kilogrammaa kohti se on $g$ newtonia.",
+    "**Kaava.** $G=mg$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina.",
+    "**Sijoitus.** $G={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
+    "**Vastaus.** $G={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$, mikä on putoamiskiihtyvyyden arvo."
+   ]
+  },
+  "g-g": {
+   "tilanne": {
+    "omena": "Omenan massa on ${{m}}\\,\\text{g}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "puhelin": "Älypuhelimen massa on ${{m}}\\,\\text{g}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kirja": "Vihkon ja oppikirjan yhteismassa on ${{m}}\\,\\text{g}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske painovoima yksikössä $\\text{N}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: painovoima $G$ yksikössä $\\text{N}$.",
+    "**Periaate.** Painovoima eli paino $G$ on Maan kappaleeseen kohdistama voima. Se on suoraan verrannollinen massaan: jokaista kilogrammaa kohti se on $g$ newtonia.",
+    "**Kaava.** $G=mg$",
+    "**Muunnokset.** Massa on grammoina, mutta kaavassa tarvitaan kilogrammoja: $1\\,\\text{g}=0{,}001\\,\\text{kg}$, joten $m={{m}}\\cdot0{,}001\\,\\text{kg}$.",
+    "**Sijoitus.** $G={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
+    "**Vastaus.** $G={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0{,}001\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Pieni esine painaa korkeintaan noin $10\\,\\text{N}$."
+   ]
+  },
+  "g-kn": {
+   "tilanne": {
+    "henkiloauto": "Henkilöauton massa on ${{m}}\\,\\text{t}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "linja": "Linja-auton massa on ${{m}}\\,\\text{t}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuorma": "Kuormatun kuorma-auton massa on ${{m}}\\,\\text{t}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske painovoima yksikössä $\\text{kN}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{t}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: painovoima $G$ yksikössä $\\text{kN}$.",
+    "**Periaate.** Painovoima eli paino $G$ on Maan kappaleeseen kohdistama voima. Se on suoraan verrannollinen massaan: jokaista kilogrammaa kohti se on $g$ newtonia.",
+    "**Kaava.** $G=mg$",
+    "**Muunnokset.** Massa on tonneina ja tulos halutaan kilonewtoneina: $1\\,\\text{t}=1000\\,\\text{kg}$ ja $1\\,\\text{kN}=1000\\,\\text{N}$.",
+    "**Sijoitus.** $G={{m}}\\cdot1000\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
+    "**Vastaus.** $G={{a}}\\,\\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Yhden tonnin massaisen kappaleen paino on noin $10\\,\\text{kN}$."
+   ]
+  },
+  "g-massa": {
+   "tilanne": {
+    "kassi": "Ostoskassiin kohdistuva painovoima on ${{G}}\\,\\text{N}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "ihminen": "Ihmiseen kohdistuva painovoima on ${{G}}\\,\\text{N}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kirja": "Kirjaan kohdistuva painovoima on ${{G}}\\,\\text{N}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske massa yksikössä $\\text{kg}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $G={{G}}\\,\\text{N}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: massa $m$ yksikössä $\\text{kg}$.",
+    "**Periaate.** Painovoima eli paino $G$ on suoraan verrannollinen massaan: $G=mg$. Kun paino tunnetaan, massa saadaan jakamalla paino putoamiskiihtyvyydellä.",
+    "**Kaava.** $G=mg\\ \\Rightarrow\\ m=\\dfrac{G}{g}$",
+    "**Muunnokset.** Ei tarvita: painovoima on newtoneina.",
+    "**Sijoitus.** $m=\\dfrac{ {{G}}\\,\\text{N} }{ {{g}}\\,\\text{m/s}^{2} }$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $mg={{a}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\approx{{G}}\\,\\text{N}$, mikä on annettu painovoima."
+   ]
+  }
+ },
+ "virheet": {
+  "g-kg-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Painovoima on $G=mg$, ei pelkkä massan lukuarvo.",
+  "g-kg-jaettu": "Massaa ei jaeta putoamiskiihtyvyydellä. Painovoima on massan ja $g$:n tulo: $G=mg$.",
+  "g-g-ei-muunnosta": "Massa on vielä grammoina. Muunna se kilogrammoiksi: $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
+  "g-g-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Painovoima on $G=mg$, ei pelkkä massa kilogrammoina.",
+  "g-g-jaettu": "Massaa ei jaeta putoamiskiihtyvyydellä. Painovoima on massan ja $g$:n tulo: $G=mg$.",
+  "g-kn-ei-kn": "Tulos on newtoneina. Kun vastaus halutaan kilonewtoneina, jaa tuhannella: $1\\,\\text{kN}=1000\\,\\text{N}$.",
+  "g-kn-t-kg": "Tonni on $1000\\,\\text{kg}$, ei $1\\,\\text{kg}$. Massa pitää muuntaa kilogrammoiksi ennen laskua: $1\\,\\text{t}=1000\\,\\text{kg}$.",
+  "g-kn-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Painovoima on $G=mg$, ei pelkkä massa tonneina.",
+  "g-massa-kerrottu": "Massa saadaan jakamalla painovoima luvulla $g$, ei kertomalla: $G=mg$, joten $m=G/g$.",
+  "g-massa-ilman-g": "Painovoima ja massa eivät ole sama luku. Jaa painovoima putoamiskiihtyvyydellä: $m=G/g$."
+ }
+}

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9080d3dd0bccfe1c
-SCOPE: delta added-exercise from 70942c7b519edcb2 base 7c23a78e2fbb
+CONTENT-HASH: a1404d2fcbb53940
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] task text 11-10 — "kipinä hyppää ilman läpi noin $5\,\text{mm}$:n matkan" and the answer "kymmeniä tuhansia voltteja" for $15\,\text{kV}$ are fine, but "Ilma pettää ja kipinä syntyy" would read better as "Ilma pettää, ja kipinä syntyy".
+- none
 
 ## Checked
-- fy6-11-open-exercises-1280-8 and -9 (new task 11-10: text, choices with feedback, full solution).
-- No separate 360 px capture; layout 360 check is green.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-04, L1-10; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

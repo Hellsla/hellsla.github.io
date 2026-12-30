@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 968b3b4deebcf585
+CONTENT-HASH: 2a48cd99eadc331f
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] tasks.json fy4-k5 d — "the forces the wagons exerted on each other during coupling with each other" is a literal carry-over and doubled — "Compare the changes in the speeds of the wagons, and the forces the wagons exerted on each other during coupling. Explain the difference with Newton's laws."
-- [Minor] fy4-k6 d/e, "rise height" — unidiomatic English — "height of the rise" or "jump height", one term throughout.
-- [Minor] solutions.md k7 b/c/d — 600 vs 603 vs 613 m/s^2 come from the Finnish original unchanged and are explained only in d; a half-sentence in b ("rounded, 603") would help. (for science: check the rounding story.)
-- [Minor] Section headings "Yleisiä virheitä" and "Hyväksytään myös" stay Finnish in the English solutions.md. This is the structural key the build maps, as in the FY1 example, so it is not a defect if the page translates them.
+- [Minor] k1 e figure D (carried): the normal-force arrow runs into its label N — move the label beside the arrow.
+- [Minor] 390 px (carried): short ranges and bracketed formulas can break at the dash or bracket — keep each in one LaTeX span.
+- [Minor] k7 b first tick (carried): hint "Δt = 9.0 ms." repeats the tick — drop it.
+- [Minor] 390 px (carried): solution-figure labels and stacked unit fractions in substitution rows are small but legible — enlarge them.
 
 ## Checked
-- Content was edited during the review (packet hash 67c6b9b62b932e59); I re-ran the maths comparison and checks on the new hash. Read the packet, tasks.json (all 7 tasks), solutions.md (all tasks) and figures.json of the translation.
-- Compared tasks.json with the Finnish original key by key: same structure, points, answers and tolerances.
-- Compared all 436 maths fragments of solutions.md with the Finnish after {,} to "."; only word subscripts differ (before/after, plate, peak) and one reordering of two fragments.
-- English maths has the decimal point, \cdot and a colon for division; there is no ×, ÷ or plain-text quantity outside alt text. All 8 figure descriptions are translated and accurate, and figure colours follow the convention.
-- practice.py check FY4/koe and check_i18n.py: 0 errors.
-- Not opened: screenshots (the tool captures only Finnish). I judged the figures from the Finnish preview/FY4-koe.html labels (all LaTeX, no Finnish words) and from the English SVG source in solutions.md.
-- Delta (88.4b): solutions.md k6 b "0.33" -> "0.34" with $\,\text{s}$ unchanged; diff is that one line only. Consistent with the table (1100 N at 0.30 s, 600 N at 0.35 s; 687 N crossed at 0.341 s); no other mention or figure contradicts it. practice.py check FY4/koe: OK.
+- Changed phrase "difference of two large numbers" (task 6 error-source tick) at 390 and 1280 px: natural, renders, not clipped.
+- All 7 figures at 390 px (own captures of preview/en/FY4-koe.html): legible, no clipping.
+- screenshot.py captures only fi, so own Playwright captures of preview/ at 390 and 1280 px; top at 390 px; no page overflow, KaTeX or page errors.
+- Not every page tile was opened; the diff since the last PASS is this one phrase.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4

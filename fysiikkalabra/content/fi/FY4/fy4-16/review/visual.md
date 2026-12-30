@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fbde69362b709559
+CONTENT-HASH: b9bb10d7ec1ada62
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json Esimerkki 3 — ratkaisun kaksi voimakuviota ja Sijoitus-rivit eivät olleet avattuna kaappauksissa; tarkistettu vain lähdeteksti (aligned-lohko jaettu rivinvaihdoin, yksiköt LaTeXina). Katso ne vielä kerran avattuna 360 px:ssä.
+- [Minor] inquiry.json transfer solution — "45 kJ/40 m" (twice) writes a division in text with a slash — use a colon, "$45\,\text{kJ} : 40\,\text{m}$".
 
 ## Checked
-- delta: fy4-16-top-390 (uusi hero), fy4-16-intro-1280, fy4-16-fig-4-390 (kolme tilannetta, voimakuviot), fy4-16-stage-sovella-390-3 (Esimerkki 3 uusi teksti, luvut ja yksiköt LaTeXina, ei ylivuotoa).
-- kitkatyo- ja kolme-kuvat ovat opettajan hyväksymiä kuvia; kolme-kuva avattu (fig-4), kitkatyo vain lähteestä (aria-label).
-- Hero: rauhallinen litteä tyyli, aihe keskikolmanneksessa, ei tekstiä.
+- batch delta review: contact-1,2,3, stage-sovella-390-3, fig-row-1280, own 390 px renders of the transfer solution with force diagram and of the Johtopäätös prompt (redone after the "taulukon" edit).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

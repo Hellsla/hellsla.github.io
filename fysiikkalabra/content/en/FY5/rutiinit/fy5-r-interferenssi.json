@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "nimi": "Constructive or destructive",
+ "variantit": {
+  "vahvistava": {
+   "tilanne": {
+    "l400": "Two sources vibrating in phase emit waves of wavelength ${{l}}\\,\\text{m}$. Point P is $s_1={{s1}}\\,\\text{m}$ from source $S_1$ and $s_2={{s2}}\\,\\text{m}$ from source $S_2$.",
+    "l600": "Two sources vibrating in phase emit waves of wavelength ${{l}}\\,\\text{m}$. Point P is $s_1={{s1}}\\,\\text{m}$ from source $S_1$ and $s_2={{s2}}\\,\\text{m}$ from source $S_2$.",
+    "l900": "Two sources vibrating in phase emit waves of wavelength ${{l}}\\,\\text{m}$. Point P is $s_1={{s1}}\\,\\text{m}$ from source $S_1$ and $s_2={{s2}}\\,\\text{m}$ from source $S_2$."
+   },
+   "kysymys": "What kind of interference occurs at P?",
+   "vaihtoehdot": {
+    "vahvistava": "constructive",
+    "heikentava": "destructive"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Asked: the type of interference.",
+    "**Principle.** The path difference $\\Delta s$ in wavelengths decides the type.",
+    "**Formula.** $\\Delta s=|s_1-s_2|$; constructive when $\\Delta s=n\\lambda$ and destructive when $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
+    "**Conversions.** No unit conversions are needed.",
+    "**Substitution.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
+    "**Answer.** The interference is constructive: the ratio is a whole number.",
+    "**Check.** The waves arrive in phase, crest with crest."
+   ],
+   "kuva_alt": "Two sources S1 and S2 and a point P, with the distances s1 and s2 to P."
+  },
+  "heikentava": {
+   "tilanne": {
+    "l400": "Two sources vibrating in phase emit waves of wavelength ${{l}}\\,\\text{m}$. Point P is $s_1={{s1}}\\,\\text{m}$ from source $S_1$ and $s_2={{s2}}\\,\\text{m}$ from source $S_2$.",
+    "l600": "Two sources vibrating in phase emit waves of wavelength ${{l}}\\,\\text{m}$. Point P is $s_1={{s1}}\\,\\text{m}$ from source $S_1$ and $s_2={{s2}}\\,\\text{m}$ from source $S_2$.",
+    "l900": "Two sources vibrating in phase emit waves of wavelength ${{l}}\\,\\text{m}$. Point P is $s_1={{s1}}\\,\\text{m}$ from source $S_1$ and $s_2={{s2}}\\,\\text{m}$ from source $S_2$."
+   },
+   "kysymys": "What kind of interference occurs at P?",
+   "vaihtoehdot": {
+    "vahvistava": "constructive",
+    "heikentava": "destructive"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Asked: the type of interference.",
+    "**Principle.** The path difference $\\Delta s$ in wavelengths decides the type.",
+    "**Formula.** $\\Delta s=|s_1-s_2|$; constructive when $\\Delta s=n\\lambda$ and destructive when $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
+    "**Conversions.** No unit conversions are needed.",
+    "**Substitution.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
+    "**Answer.** The interference is destructive: the ratio is a whole number and a half.",
+    "**Check.** The waves arrive in opposite phase, crest with trough."
+   ],
+   "kuva_alt": "Two sources S1 and S2 and a point P, with the distances s1 and s2 to P."
+  }
+ },
+ "virheet": {
+  "vaarin": "Compute the path difference and divide by the wavelength: a whole number means constructive, a whole number and a half destructive."
+ }
+}

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 899e951758f776fb
+CONTENT-HASH: 3c43974d50bf3a61
 
 ## Blocking
 None.
@@ -7,15 +7,7 @@ None.
 ## Polish
 None.
 
-## Checked (delta 2026-10-31)
-- `topic` "lampo" fits the physics area.
-- Guides mittausohjelma (pressure/temperature sensors) and the fit guides fit the need.
-- Report link `[[ohje:tvt-tyoselostus|Kuvaajat ja tulokset työselostukseen]]` fits the report task; no physics changed.
-- F2/E3 unchanged.
-
-## Delta 2 (2026-10-31)
-- Raportoi: the tvt-tyoselostus link moved to its own sentence; wording only, no physics changed.
-
-## Delta 4 (2026-10-31)
-
-- Tool wording now names Graphical Analysis Pro (teacher 2026-10-31) and the tvt-taulukkolaskenta link reads *Taulukko ja lasketut sarakkeet*; no physics changed; grammar checked.
+## Checked (delta, 2026-12-23)
+- New safety item: right and feasible. An air-filled flask is pushed up by the water, so something must hold it; a clamp keeps the hand out of the hot bath.
+- Agrees with the equipment line (stand and clamp), the planning text (clamp at the neck) and both pictures, which show the clamp.
+- The extension puts a syringe, not the glass vessel, in a warm bath, so it does not conflict.

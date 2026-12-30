@@ -1,5 +1,5 @@
 {
- "Kuvitus: kaksi samanlaista vaakaa, joiden lukemat ovat samat. Vasemmalla vaa'alla bensiinikanisteri, oikealla halkoja. Kummankin vieressä palaa tulimaljassa sama aine: bensiinin liekki on selvästi suurempi kuin puun.": "Kuvitus: kaksi samanlaista vaakaa. Vaa'at näyttävät samaa lukemaa. Vasemmalla vaa'alla on bensiinikanisteri ja oikealla halkoja. Kummankin vieressä palaa tulimaljassa sama aine. Bensiinin liekki on selvästi suurempi kuin puun liekki.",
+ "Kuvitus: kaksi samanlaista vaakaa. Vasemmalla vaa'alla bensiinikanisteri, oikealla halkoja. Kummankin vieressä palaa tulimaljassa sama aine.": "Kuvitus: kaksi samanlaista vaakaa. Vasemmalla vaa'alla on bensiinikanisteri ja oikealla halkoja. Kummankin vieressä palaa tulimaljassa sama aine.",
  "Periaatekuva, ei mittakaavassa: kasa polttopuuta sisältää kemiallista energiaa. Palaessaan puu muuttuu liekiksi, jossa kemiallinen energia vapautuu lämpönä ja valona. Vapautuva energia saadaan kertomalla polttoaineen massa lämpöarvolla.": "Periaatekuva, ei mittakaavassa: kasa polttopuuta sisältää kemiallista energiaa. Kun puu palaa, siitä tulee liekki. Liekissä kemiallinen energia vapautuu lämpönä ja valona. Vapautuva energia saadaan kertomalla polttoaineen massa lämpöarvolla.",
  "kemiallinen": "kemiallinen",
  "energia": "energia",
@@ -18,7 +18,7 @@
  "Ravintoarvo": "Ravintoarvo",
  "sadassa grammassa": "sadassa grammassa",
  "esimerkki": "esimerkki",
- "Vertailukuva, energiat mittakaavassa: kilogramma ilmakuivaa polttopuuta ja kilogramma bensiiniä. Kummankin vieressä on palamisessa vapautuva energia vaakapalkkina samalla asteikolla: polttopuusta 15 megajoulea, bensiinistä 43 megajoulea. Sama massa, eri energia: ero on polttoaineen lämpöarvossa. Vapautuva energia saadaan kertomalla polttoaineen massa lämpöarvolla.": "Vertailukuva. Energiat ovat mittakaavassa. Kuvassa on kilogramma polttopuuta ja kilogramma bensiiniä. Kummankin vieressä on palkki. Palkki näyttää, kuinka paljon energiaa vapautuu, kun aine palaa: polttopuusta 15 megajoulea ja bensiinistä 43 megajoulea. Massa on sama, mutta energia on eri. Ero johtuu polttoaineen lämpöarvosta. Vapautuva energia on massa kertaa lämpöarvo.",
+ "Vertailukuva, energiat mittakaavassa: kilogramma ilmakuivaa polttopuuta ja kilogramma bensiiniä. Kummankin vieressä on palamisessa vapautuva energia vaakapalkkina samalla asteikolla: polttopuusta 15 megajoulea, bensiinistä 43 megajoulea. Sama massa, eri energia: ero on polttoaineen lämpöarvossa. Vapautuva energia saadaan kertomalla polttoaineen massa lämpöarvolla.": "Vertailukuva. Energiat ovat mittakaavassa. Kuvassa on kilogramma ilmakuivaa polttopuuta ja kilogramma bensiiniä. Kummankin vieressä on palkki. Palkki näyttää, kuinka paljon energiaa vapautuu, kun aine palaa: polttopuusta 15 megajoulea ja bensiinistä 43 megajoulea. Massa on sama, mutta energia on eri. Ero johtuu polttoaineen lämpöarvosta. Vapautuva energia on massa kertaa lämpöarvo.",
  "sama massa": "sama massa",
  "palaessa vapautuva energia": "palaessa vapautuva energia"
 }

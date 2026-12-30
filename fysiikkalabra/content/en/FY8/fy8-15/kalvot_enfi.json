@@ -1,0 +1,39 @@
+{
+ "slides": {
+  "taulukko": {
+   "cols": "c28"
+  },
+  "sailymislait": {
+   "cols": "c64"
+  },
+  "massa": {
+   "cols": "c37",
+   "class": "tight",
+   "side": [
+    "The quarks get their own mass from interaction with the **Higgs field**. The Higgs boson was discovered at CERN in 2012."
+   ]
+  },
+  "perushiukkaset": {
+   "cols": "c37",
+   "class": "tight",
+   "side": [
+    "The proton and the neutron are **not** elementary particles: each has three quarks."
+   ]
+  },
+  "varaukset": {
+   "cols": "c46",
+   "class": "tight",
+   "fi": {
+    "**C.** Protoni: $\\left(\\tfrac{2}{3} + \\tfrac{2}{3} - \\tfrac{1}{3}\\right)e = +e$": "",
+    "Neutroni: $\\left(\\tfrac{2}{3} - \\tfrac{1}{3} - \\tfrac{1}{3}\\right)e = 0$": ""
+   }
+  },
+  "ratk": {
+   "cols": "c55",
+   "class": "tight",
+   "side": [
+    "All three are conserved, and $Q = {n:esim-Q:3}\\,\\text{MeV}$. The energy goes into the kinetic energy of the particles produced."
+   ]
+  }
+ }
+}

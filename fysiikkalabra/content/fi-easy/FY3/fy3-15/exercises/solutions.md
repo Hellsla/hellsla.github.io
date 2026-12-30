@@ -36,7 +36,7 @@ P &= \eta P_\text{o} \\
 $$
 **Muunnokset:** Yksiköt kulkevat mukana: $\tfrac{\text{kW}}{\text{m}^2} \cdot \text{m}^2 = \text{kW}$. Tulos tulee suoraan kilowatteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $P = 0{,}210 \cdot 1{,}00\,\tfrac{\text{kW}}{\text{m}^2} \cdot 20{,}0\,\text{m}^2 = 0{,}210 \cdot 20{,}0\,\text{kW} = 4{,}20\,\text{kW}$
-**Vastaus:** $4{,}20\,\text{kW}$, kolme merkitsevää numeroa. Pinta-ala $20{,}0\,\text{m}^2$, säteilyteho $1{,}00\,\tfrac{\text{kW}}{\text{m}^2}$ ja hyötysuhde $0{,}210$ ovat kaikki kolmella numerolla.
+**Vastaus:** $4{,}20\,\text{kW}$, kolme merkitsevää numeroa. Pinta-ala $20{,}0\,\text{m}^2$, intensiteetti $1{,}00\,\tfrac{\text{kW}}{\text{m}^2}$ ja hyötysuhde $0{,}210$ ovat kaikki kolmella numerolla.
 **Järkevyys:** Paneeliin osuu säteilyä $20{,}0\,\text{kW}$. Siitä noin viidennes ($0{,}210 \approx 0{,}2$) on $\approx 4\,\text{kW}$. Loput $$\begin{aligned} &20{,}0\,\text{kW} - 4{,}20\,\text{kW} \\ &= 15{,}8\,\text{kW} \end{aligned}$$ lämmittää paneelia tai heijastuu pois. Pientalon katolla $4\,\text{kW}$ on tavallinen huipputeho kirkkaalla säällä.
 
 ## fy3-15-L1-04
@@ -51,7 +51,7 @@ P_\text{h} &= P_\text{o} - P_\text{a} \\
 $$ Tässä $P_\text{o}$ on vaiheeseen tuleva ottoteho ja $P_\text{a}$ vaiheesta lähtevä antoteho. Höyrykierrossa $P_\text{o} = P_1$ ja $P_\text{a} = P_2$.
 **Muunnokset:** Ei tarvita. Kaikki tehot ovat megawatteina.
 **Sijoitus:** $P_\text{h} = 350\,\text{MW} - 150\,\text{MW} = 200\,\text{MW}$
-**Vastaus:** Eniten teho pienenee höyrykierrossa. Siinä lämpönä ympäristöön siirtyy $200\,\text{MW}$. Pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla. Lukemat $350\,\text{MW}$ ja $150\,\text{MW}$ ovat siis täysiä megawatteja eli kolmen numeron arvoja. Tulos $200\,\text{MW}$ on kolmen merkitsevän numeron tarkkuudella.
+**Vastaus:** Eniten teho pienenee höyrykierrossa. Siinä lämpönä ympäristöön siirtyy $200\,\text{MW}$. Pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla. Lukemat ovat siis $350\,\text{MW}$ ja $150\,\text{MW}$. Tulos $200\,\text{MW}$ on luettu kuvaajasta. Sen tarkkuus on noin kaksi merkitsevää numeroa.
 **Järkevyys:** Vaiheiden häviöt ovat yhteensä $$\begin{aligned} &50 + 200 + 10 \\ &= 260\,\text{MW} \\ &= P_\text{o} - P_3 \\ &= 400\,\text{MW} - 140\,\text{MW} \end{aligned}$$. Tase siis täsmää. Höyrykierron hyötysuhde on $150 / 350 \approx 0{,}43$. Se sopii höyrykierrolle. Höyrykierron häviö on yli $75\,\%$ koko laitoksen hukkalämmöstä.
 
 ## fy3-15-L1-05
@@ -61,7 +61,7 @@ $$ Tässä $P_\text{o}$ on vaiheeseen tuleva ottoteho ja $P_\text{a}$ vaiheesta 
 **Kaava:** $\eta_\text{kok} = \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}$
 **Muunnokset:** Kaikki tehot ovat megawatteina ja yksiköt supistuvat. Tulos kerrotaan sadalla, jotta saadaan prosentit.
 **Sijoitus:** $\eta_\text{kok} = \dfrac{75{,}0\,\text{MW} + 150\,\text{MW}}{250\,\text{MW}} = \dfrac{225\,\text{MW}}{250\,\text{MW}} = 0{,}900 = 90{,}0\,\%$
-**Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa. Kaikki tehot on annettu megawatin tarkkuudella. Summa $75{,}0 + 150 = 225\,\text{MW}$ säilyttää saman tarkkuuden. Osamäärässä $225/250$ on siis kolme numeroa.
+**Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa. Sähköteho on annettu $0{,}1\,\text{MW}$:n ja muut tehot megawatin tarkkuudella. Summa $75{,}0 + 150 = 225\,\text{MW}$ säilyttää saman tarkkuuden. Osamäärässä $225/250$ on siis kolme numeroa.
 **Järkevyys:** Tulos on yhteistuotannon tavallisella välillä 85–$90\,\%$. Hukkalämmön teho on $$\begin{aligned} &250\,\text{MW} - 225\,\text{MW} \\ &= 25\,\text{MW} \end{aligned}$$, ja $225 + 25 = 250$. Tase siis täsmää. Sähkön osuus on vain $\dfrac{75{,}0\,\text{MW}}{250\,\text{MW}} = 30\,\%$. Sähköhyötysuhde on siis pienempi kuin lauhdevoimalaitoksessa.
 
 ## fy3-15-L1-06
@@ -147,7 +147,7 @@ $$
 **Muunnokset:** $270\,\text{MW} = 270 \cdot 10^6\,\text{W}$ ja $1\,\text{W} = 1\,\tfrac{\text{J}}{\text{s}}$. Lämpötilan muutos $9{,}00\,\text{K}$ on sama kelvineinä ja celsiusasteina. Lopuksi $1\,\text{t} = 1000\,\text{kg}$.
 **Sijoitus:** $q_m = \dfrac{270 \cdot 10^6\,\text{W}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 9{,}00\,\text{K}} = 7159{,}9\,\tfrac{\text{kg}}{\text{s}} = 7{,}1599\,\tfrac{\text{t}}{\text{s}}$
 **Vastaus:** $7{,}16\,\tfrac{\text{t}}{\text{s}}$, kolme merkitsevää numeroa. Lämpötilan muutos $9{,}00\,\text{K}$ ja ominaislämpökapasiteetti $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ovat kolmella numerolla. Teho $270\,\text{MW}$ on annettu megawatin tarkkuudella.
-**Järkevyys:** Tarkistus: $$\begin{aligned} &4190 \cdot 7160 \cdot 9{,}00\,\text{W} \\ &= 2{,}70 \cdot 10^8\,\text{W} \end{aligned}$$. Vesivirta vastaa noin $7\,\tfrac{\text{m}^3}{\text{s}}$. Se on pienen joen virtaama. Lauhdevoimalaitos tarvitsee suuren määrän jäähdytysvettä. Siksi ne rakennetaan merenrannalle tai joen varteen.
+**Järkevyys:** Tarkistus: $$\begin{aligned} &4190 \cdot 7160 \cdot 9{,}00\,\text{W} \\ &= 2{,}70 \cdot 10^8\,\text{W} \end{aligned}$$. Vesivirta vastaa noin $7\,\tfrac{\text{m}^3}{\text{s}}$. Se on pienen joen virtaama. Lauhdevoimalaitokset tarvitsevat suuren määrän jäähdytysvettä. Siksi ne rakennetaan merenrannalle tai joen varteen.
 
 ## fy3-15-L2-05
 **Annettu:** taulukosta vuonna 2023 polttoaineen energia $E_\text{o} = 2450\,\text{GWh}$, sähkö $E_\text{s} = 735\,\text{GWh}$ ja kaukolämpö $E_\text{k} = 1470\,\text{GWh}$. Vuosien 2021 ja 2022 arvot ovat taulukossa.
@@ -155,7 +155,7 @@ $$
 **Periaate:** Yhteistuotantolaitoksessa sekä sähkö että kaukolämpö ovat hyötyä. Kokonaishyötysuhteessa lasketaan siis molemmat. Suhde on sama energioilla kuin tehoilla, koska laitos toimii saman ajan.
 **Kaava:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ ja $\eta_\text{kok} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
 **Muunnokset:** Kaikki energiat ovat gigawattitunteina, joten yksiköt supistuvat. Muunnoksia ei tarvita. Tulokset kerrotaan sadalla, jolloin saat prosentit.
-**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2500} = 32{,}0\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2500} = 88{,}4\,\%$ (2022).
+**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2550} = 31{,}4\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2550} = 86{,}7\,\%$ (2022).
 **Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa kuten taulukon energioissa.
 **Järkevyys:** Kokonaishyötysuhde on enintään $100\,\%$ ja suurempi kuin sähköhyötysuhde, kuten pitääkin. Hukkalämpöä jää vuonna 2023 $$\begin{aligned} &2450\,\text{GWh} - 2205\,\text{GWh} \\ &= 245\,\text{GWh} \end{aligned}$$. Se on noin kymmenesosa. Kylmänä vuonna kaukolämpöä tarvitaan enemmän.
 
@@ -221,7 +221,7 @@ Lähin vaihtoehto on $500\,\text{MW}$. Järkevyys: tulos on noin $42\,\%$ poltto
 ## fy3-15-L3-01
 **Annettu:** $P_\text{o} = 600\,\text{MW}$. Pelkkä sähkö: $P_\text{s,0} = 240\,\text{MW}$. Täysi yhteistuotanto: $P_\text{s,täysi} = 180\,\text{MW}$ ja $P_\text{k,täysi} = 348\,\text{MW}$. Nyt kaukolämpöteho on $P_\text{k} = 200\,\text{MW}$.
 **Kysytty:** sähköteho $P_\text{s}$ megawatteina ja kokonaishyötysuhde $\eta_\text{kok}$
-**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa. Kaksi ääritilaa määrittävät siis suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoainetehosta.
+**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa. Kaksi ääritilaa määrittävät siis suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoaineteholla.
 **Kaava:** $$\begin{aligned} k &= \dfrac{P_\text{s,0} - P_\text{s,täysi}}{P_\text{k,täysi}} \\
 P_\text{s} &= P_\text{s,0} - k P_\text{k} \\
 \eta_\text{kok} &= \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}
@@ -247,7 +247,7 @@ $$
 **Vastaus:** $13{,}6\,\text{kt}$, kolme merkitsevää numeroa. Sähköenergia $36{,}0\,\text{GWh}$, hyötysuhde $0{,}380$, lämpöarvo $25{,}0\,\tfrac{\text{MJ}}{\text{kg}}$ ja muuntokerroin $3{,}60 \cdot 10^{12}\,\text{J}/\text{GWh}$ ovat kaikki kolmella numerolla.
 **Järkevyys:** Arvio: $\tfrac{1{,}3 \cdot 10^{14}\,\text{J}}{0{,}4 \cdot 2{,}5 \cdot 10^7\,\tfrac{\text{J}}{\text{kg}}} \approx 1{,}3 \cdot 10^7\,\text{kg}$. Määrä vastaa noin 270 junavaunullista hiiltä, kun vaunuun mahtuu $50\,\text{t}$. Hyötysuhteita ei voi verrata suoraan. Hiilivoimalassa nimittäjä on ostettu polttoaine, joka kuluu.
 
-Sen energiasta noin $38\,\%$ muuttuu sähköksi ja loput siirtyy hukkalämpönä ympäristöön. Palamisessa syntyy myös päästöjä. Tuulen energia ei ole varasto, jota kuluu. Tuulipuiston hyötysuhde kertoo vain, kuinka suuri osa roottorin läpi virtaavan ilman liike-energiasta saadaan sähköksi.
+Polttoaineen energiasta noin $38\,\%$ muuttuu sähköksi ja loput siirtyy hukkalämpönä ympäristöön. Palamisessa syntyy myös päästöjä. Tuulen energia ei ole varasto, jota kuluu. Tuulipuiston hyötysuhde kertoo vain, kuinka suuri osa roottorin läpi virtaavan ilman liike-energiasta saadaan sähköksi.
 
 ## fy3-15-L3-03
 **Annettu:** lämmitystarve $Q_1 = 100\,\text{kWh}$, lämpökerroin $\varepsilon = 3{,}00$, voimalan hyötysuhde $\eta_\text{voimala} = 0{,}400$ ja siirron osuus $\eta_\text{siirto} = 0{,}950$
@@ -285,7 +285,7 @@ $$
 **Annettu:** $P_\text{o} = 2700\,\text{MW}$, $P_\text{s} = 900\,\text{MW}$, vesivirta $q_m = 38{,}0\,\text{t/s}$ ja $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$. Taulukosta lämpötilat sisään ja ulos: tammikuussa $1{,}2\,{}^\circ\text{C}$ ja $12{,}1\,{}^\circ\text{C}$, huhtikuussa $3{,}5\,{}^\circ\text{C}$ ja $14{,}2\,{}^\circ\text{C}$, heinäkuussa $17{,}8\,{}^\circ\text{C}$ ja $28{,}4\,{}^\circ\text{C}$ sekä syyskuussa $12{,}3\,{}^\circ\text{C}$ ja $23{,}2\,{}^\circ\text{C}$.
 **Kysytty:** lauhduttimeen siirtyvä lämpöteho $P_\text{L}$ megawatteina
 **Periaate:** Lauhduttimen lämpö lämmittää jäähdytysvettä. Lämpömäärä on $Q = cm\,\Delta T$, kun vesi pysyy nesteenä. Teho on lämpömäärä aikayksikköä kohti, joten $P_\text{L} = c\,q_m\,\Delta T$. Lämpötilan nousu vaihtelee kuukausittain hieman, joten käytetään keskiarvoa.
-**Kuvaajan lukeminen:** Laske taulukosta nousu $\Delta T = T_\text{ulos} - T_\text{sisään}$ kunakin kuukautena: tammikuu $10{,}9\,\text{K}$, huhtikuu $10{,}7\,\text{K}$, heinäkuu $10{,}6\,\text{K}$ ja syyskuu $10{,}9\,\text{K}$. Lämpötilaero on sama celsius- ja kelvinasteikolla.
+**Taulukon lukeminen:** Laske taulukosta nousu $\Delta T = T_\text{ulos} - T_\text{sisään}$ kunakin kuukautena: tammikuu $10{,}9\,\text{K}$, huhtikuu $10{,}7\,\text{K}$, heinäkuu $10{,}6\,\text{K}$ ja syyskuu $10{,}9\,\text{K}$. Lämpötilaero on sama celsius- ja kelvinasteikolla.
 **Kaava:** $$\begin{aligned} \Delta T_\text{ka} &= \dfrac{\Sigma\,\Delta T}{4} \\
 Q &= c m \Delta T_\text{ka} \\
 P_\text{L} &= \dfrac{Q}{t} \\
@@ -323,13 +323,13 @@ $$
 **Kaava:** $P_2 = \eta_2 P_1$. Siis $\eta_2 = \dfrac{P_2}{P_1}$.
 **Muunnokset:** Molemmat tehot ovat yksikössä $\text{MW}$. Yksikkö supistuu pois. Hyötysuhde prosentteina saadaan kertomalla sadalla.
 **Sijoitus:** $\eta_2 = \dfrac{150\,\text{MW}}{350\,\text{MW}} = 0{,}4286 = 42{,}86\,\%$
-**Vastaus:** $\eta_2 \approx 42{,}9\,\%$. Vastaus annetaan kolmella merkitsevällä numerolla. Pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla, joten lukemat $350\,\text{MW}$ ja $150\,\text{MW}$ ovat täysiä megawatteja eli kolmen numeron arvoja.
+**Vastaus:** $\eta_2 \approx 43\,\%$. Vastaus annetaan kahdella merkitsevällä numerolla, koska tehot luetaan kuvaajasta. Kuvaajan ruudukon väli on $50\,\text{MW}$.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$ ja tyypillinen höyrykierrolle. Tehdään vielä riippumaton tarkistus. Kattilan hyötysuhde on $350/400 = 0{,}875$. Generaattorin ja muuntajan hyötysuhde on $140/150 = 0{,}933$. Koko ketjun hyötysuhde on $0{,}875 \cdot 0{,}4286 \cdot 0{,}933 = 0{,}350 = 140/400$. Se täsmää.
 
 ## fy3-15-L2-10
 **Annettu:** sähköteho $P_\text{s} = 200\,\text{MW}$, hyötysuhde $\eta = 0{,}400$, lämpöarvo $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, aika $t = 1\,\text{vrk}$
 **Kysytty:** vuorokaudessa poltetun hiilen massan $m$ suuruusluokka
-**Periaate:** Hyötysuhde kertoo, kuinka suuri osa polttoaineen energiasta tulee sähkönä: $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$, ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää, joten tulos pyöristetään lähimpään kymmenpotenssiin.
+**Periaate:** Hyötysuhde kertoo, kuinka suuri osa polttoaineen energiasta tulee sähkönä: $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$, ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.
 **Mallivastaus:** Polttoaineteho:
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$
@@ -342,5 +342,5 @@ $m = \dfrac{P_\text{o}\,t}{H}$
 
 $$\begin{aligned} m &= \dfrac{5{,}00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text{s}}{2{,}5 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}} \\ &= 1{,}728 \cdot 10^{6}\,\text{kg} = 1728\,\text{t} \end{aligned}$$
 
-Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$, joten suuruusluokka on $10^{3}\,\text{t}$. Kerroin $1{,}7$ on selvästi alle puolen välin, joten lähin kymmenpotenssi on $10^{3}\,\text{t}$. Muut vaihtoehdot syntyvät virheistä: $10^{2}\,\text{t}$, kun käytetään tuntia vuorokauden sijasta, $10^{4}\,\text{t}$, kun lämpöarvo luetaan kymmenesosaksi, ja $10^{6}\,\text{t}$, kun se luetaan tuhannesosaksi.
+Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{t}$. Muut vaihtoehdot syntyvät virheistä: $10^{2}\,\text{t}$, kun käytetään tuntia vuorokauden sijasta, $10^{4}\,\text{t}$, kun lämpöarvo luetaan kymmenesosaksi, ja $10^{6}\,\text{t}$, kun se luetaan tuhannesosaksi.
 **Järkevyys:** Karkea arvio: hiiltä kuluu $\tfrac{5 \cdot 10^{8}}{2{,}5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}}$ eli $20\,\tfrac{\text{kg}}{\text{s}}$. Vuorokaudessa on noin $10^{5}\,\text{s}$, joten kulutus on noin $2 \cdot 10^{6}\,\text{kg}$, mikä vastaa tulosta. Se on noin $35$ junavaunullista ($50\,\text{t}$ vaunussa), uskottava määrä suurelle voimalaitokselle.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 35be25c2e12aa89a
+CONTENT-HASH: 499924dd23cae048
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] s8 b calculation: the exponent `-0,1386 \cdot 18` has no units (1/cm and cm), unlike the model solution; add them if the criterion is shown to students.
-- [Minor] unit written both as `\dfrac{1}{\text{cm}}` and `1/\text{cm}` within one criterion (s8 a, s9 a `km/s/Mpc`); acceptable, optionally unify.
+None.
 
 ## Checked
-- Changed criteria texts of s8 a, b and s9 a, c (fi packet): all numbers with units in LaTeX, aligned blocks well formed, no clipped formulas.
-- Wording and numbers consistent across the three language versions.
+- Captures kuvat4/fi-fy9-moderni-s5-a, fi-fy9-moderni-s8-d (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
+- Changed scoring details read from the source diff.

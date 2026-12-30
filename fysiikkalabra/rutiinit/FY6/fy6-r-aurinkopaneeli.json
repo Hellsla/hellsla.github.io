@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "fy6-r-aurinkopaneeli",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-14"
+ ],
+ "taito": "aurinkopaneelin-teho",
+ "siemen": 20262407,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "teho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "I": {
+     "yksikko": "mA",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paneeli",
+     "alue": {
+      "U": [
+       "4.00",
+       "6.00"
+      ],
+      "I": [
+       "101",
+       "199"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U*I",
+    "yksikko": "W",
+    "sn": [
+     "U",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "teho-mA",
+     "kaava": "U*I"
+    },
+    {
+     "id": "teho-jako",
+     "kaava": "U/(I/1000)"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-paneeli.png"
+  },
+  {
+   "id": "kuorma",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "I": {
+     "yksikko": "mA",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paneeli",
+     "alue": {
+      "U": [
+       "4.00",
+       "6.00"
+      ],
+      "I": [
+       "101",
+       "199"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U/I",
+    "yksikko": "Ω",
+    "sn": [
+     "U",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kuorma-mA",
+     "kaava": "U/I"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-paneeli.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "5.00",
+    "I": "184"
+   },
+   "vastaus": "0.920"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "4.00",
+    "I": "101"
+   },
+   "vastaus": "0.404"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "6.00",
+    "I": "199"
+   },
+   "vastaus": "1.19"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "4.52",
+    "I": "107"
+   },
+   "vastaus": "0.484"
+  },
+  {
+   "variantti": "kuorma",
+   "syote": {
+    "U": "5.00",
+    "I": "184"
+   },
+   "vastaus": "27.2"
+  },
+  {
+   "variantti": "kuorma",
+   "syote": {
+    "U": "4.00",
+    "I": "101"
+   },
+   "vastaus": "39.6"
+  },
+  {
+   "variantti": "kuorma",
+   "syote": {
+    "U": "6.00",
+    "I": "199"
+   },
+   "vastaus": "30.2"
+  },
+  {
+   "variantti": "kuorma",
+   "syote": {
+    "U": "5.50",
+    "I": "151"
+   },
+   "vastaus": "36.4"
+  }
+ ]
+}

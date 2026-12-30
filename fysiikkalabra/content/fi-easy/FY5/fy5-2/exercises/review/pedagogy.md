@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a013dbc7e633f71e
-none
+CONTENT-HASH: ffc112dff65d3103
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- solutions.md line 155 (mass-of-ruler task) — the Kaava starts from r_1 and r_2; add a first row `\Sigma M = 0` like the other tasks.
-- solutions.md line 108 (shelf) — the Kaava step is still a long geometry paragraph with only the last tan row displayed; consider moving the prose to Periaate.
+- content/fi-easy/FY5/fy5-2/exercises/solutions.md:6 — L1-01 takes clockwise as positive although the chapter fixes counterclockwise as positive — "Myötäpäivään kiertävä momentti on negatiivinen." and $-F_\text{k} r_\text{k} + F_\text{n} r_\text{n} = 0$.
+- content/fi-easy/FY5/fy5-2/exercises/solutions.md:149 — the check first gives the total weight as 843,7 N and then subtracts from 843,66 N — write $843{,}66\,\text{N}$ in both places.
 
 ## Checked
-- Kaava steps now open with the basic condition (ΣM = 0, ΣF = 0, M_1 = M_2) and are simplified symbolically, one equation per row, before Sijoitus.
-- Centre-of-mass tasks derive x_pp from M_1 = M_2 stepwise; the result matches the lesson's formula.
-- Lever, wheelbarrow, plank, arm-muscle, bench and ladder tasks follow the lesson's order: moment point, condition, rearranged symbol, then numbers.
-- Sijoitus, answers and tolerances unchanged; substitution uses the last symbolic form.
-- The paragraph splits in Periaate and Mallivastaus keep every paragraph short and readable.
-- Finnish unchanged and correct.
+- Delta only.
+- L1-01 rotation directions match the figure description.
+- L2-05 value 656,3 N and the L2-06 moment balance recompute.
+- "kahdestoistaosa" is correct.

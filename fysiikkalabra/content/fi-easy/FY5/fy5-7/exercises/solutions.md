@@ -71,7 +71,7 @@ Lukujen suora vertaaminen ($3{,}0$ on suurempi kuin $0{,}25$) on virhe, koska ne
 **Periaate:** Taajuus ja jaksonaika ovat toistensa käänteislukuja: $f = \tfrac{1}{T}$. Kun taajuus kasvaa, yhtä värähdystä kohti jää vähemmän aikaa. Jaksonaika pienenee siis samassa suhteessa. Oppilas luuli suureita verrannollisiksi, vaikka toinen on toisen käänteisluku.
 **Mallivastaus:** Jos taajuus kaksinkertaistuu, esimerkiksi $2{,}0\,\text{Hz}$:stä $4{,}0\,\text{Hz}$:iin, jaksonaika puolittuu $0{,}50\,\text{s}$:sta $0{,}25\,\text{s}$:iin, koska $T = \tfrac{1}{f}$. Oppilaan väite on väärä. Nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa.
 
-Jaksonaika ei ole kiinteä ominaisuus, koska se muuttuu taajuuden mukana. Se ei myöskään kasva sen takia, että värähdyksiä on enemmän. Jaksonaika on yhden värähdyksen kesto eikä kaikkien värähdysten yhteinen aika.
+Jos taajuus muuttuu, jaksonaika muuttuu aina sen mukana. Ne ovat toistensa käänteislukuja, joten ne eivät voi muuttua toisistaan riippumatta. Se ei myöskään kasva sen takia, että värähdyksiä on enemmän. Jaksonaika on yhden värähdyksen kesto eikä kaikkien värähdysten yhteinen aika.
 
 ## fy5-7-L2-01
 **Annettu:** kuvaaja vaunun poikkeamasta $x$ ajan $t$ funktiona sinimallin mukaan, aika $t = 0{,}10\,\text{s}$
@@ -118,7 +118,7 @@ Jaksonaika ei ole kiinteä ominaisuus, koska se muuttuu taajuuden mukana. Se ei 
 **Annettu:** kuuden peräkkäisen huipun ajat taulukossa: ensimmäinen $t_1 = 0{,}42\,\text{s}$ ja kuudes $t_6 = 3{,}47\,\text{s}$
 **Kysytty:** värähtelyn taajuus $f$ hertseinä
 **Periaate:** Kahden peräkkäisen huipun väli on yksi jaksonaika. Huipussa kappale on samassa paikassa ja liikkeen vaihe on sama. Ensimmäisen ja kuudennen huipun välissä on viisi jaksoa, ei kuutta. Kun käytät koko mittaussarjaa, lukemisen epätarkkuus jakautuu usealle jaksolle. Taajuus saadaan jaksonajan käänteislukuna.
-**Taulukon lukeminen:** Taulukosta luetaan ensimmäisen huipun aika $0{,}42\,\text{s}$ ja kuudennen huipun aika $3{,}47\,\text{s}$. Niiden väliin mahtuu viisi huippujen väliä.
+**Kuvaajan lukeminen:** Taulukosta luetaan ensimmäisen huipun aika $0{,}42\,\text{s}$ ja kuudennen huipun aika $3{,}47\,\text{s}$. Niiden väliin mahtuu viisi huippujen väliä.
 **Kaava:** $$\begin{aligned} t_6 - t_1 &= 5T \\ T &= \dfrac{t_6 - t_1}{5} \\ f &= \dfrac{1}{T} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Ajat ovat sekunteina, joten taajuus tulee hertseinä.
 **Sijoitus:** $T = \dfrac{3{,}47\,\text{s} - 0{,}42\,\text{s}}{5} = \dfrac{3{,}05\,\text{s}}{5} = 0{,}61\,\text{s}$, joten $f = \dfrac{1}{0{,}61\,\text{s}} = 1{,}639\,\text{Hz}$
@@ -141,7 +141,7 @@ Käsin ajanotossa virhe on samaa suuruusluokkaa riippumatta heilahdusten määr�
 **Annettu:** tasapainoaseman ohitukset hetkinä $0{,}00\,\text{s}$ (ylös), $0{,}37\,\text{s}$ (alas), $0{,}75\,\text{s}$ (ylös), $1{,}12\,\text{s}$ (alas) ja $1{,}49\,\text{s}$ (ylös). Oppilaan tulos on $T = 0{,}37\,\text{s}$.
 **Kysytty:** oppilaan virhe ja oikea taajuus $f$ hertseinä
 **Periaate:** Jaksonaika on aika, jonka kuluttua kappale on samassa paikassa ja liikkuu samaan suuntaan. Peräkkäisissä ohituksissa suunta vaihtuu (taulukossa ylös ja alas vuorotellen). Niiden väli on siis vain puoli jaksoa. Täysi jakso mitataan samansuuntaisten ohitusten väliltä.
-**Taulukon lukeminen:** Taulukosta valitaan vain ylöspäin tapahtuvat ohitukset hetkinä $0{,}00\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}49\,\text{s}$. Ensimmäisen ja viimeisen väliin mahtuu kaksi täyttä jaksoa.
+**Kuvaajan lukeminen:** Taulukosta valitaan vain ylöspäin tapahtuvat ohitukset hetkinä $0{,}00\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}49\,\text{s}$. Ensimmäisen ja viimeisen väliin mahtuu kaksi täyttä jaksoa.
 **Kaava:** $$\begin{aligned} t_5 - t_1 &= 2T \\ T &= \dfrac{t_5 - t_1}{2} \\ f &= \dfrac{1}{T} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Ajat ovat sekunteina.
 **Sijoitus:** Ylöspäin ohitukset ovat hetkinä $t_1 = 0{,}00\,\text{s}$, $t_3 = 0{,}75\,\text{s}$ ja $t_5 = 1{,}49\,\text{s}$. Niiden välillä on kaksi jaksoa. $T = \dfrac{1{,}49\,\text{s} - 0{,}00\,\text{s}}{2} = 0{,}745\,\text{s}$ ja $f = \dfrac{1}{0{,}745\,\text{s}} = 1{,}342\,\text{Hz}$
@@ -186,7 +186,7 @@ Suorakulmaisessa kolmiossa, jonka kulma on $30^\circ$, vastainen kateetti on puo
 **Periaate:** Lyönnit toistuvat likimain tasaisesti, joten niitä käsitellään jaksollisena liikkeenä. Lyöntiväli on jaksonaika $T$, ja pulssi on taajuus $f = \tfrac{1}{T}$ eli lyöntejä aikayksikössä. Jaksonaika määritetään koko kuudesta välistä, koska silloin yksittäisten välien vaihtelu tasoittuu. Pulssin kasvu on taajuuksien erotus jaettuna lepotaajuudella.
 **Kaava:** $$\begin{aligned} t_6 &= 6T \\ T &= \dfrac{t_6}{6} \\ f &= \dfrac{1}{T} \\ p &= \dfrac{f_{\text{rasitus}} - f_{\text{lepo}}}{f_{\text{lepo}}} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Pulssi minuutissa: $1\,\text{Hz} = 60\,\tfrac{1}{\text{min}}$. Prosentin laskussa yksiköt supistuvat pois.
-**Sijoitus:** Levossa $T_{\text{lepo}} = \dfrac{4{,}96\,\text{s}}{6} = 0{,}8267\,\text{s}$ ja $f_{\text{lepo}} = \dfrac{1}{0{,}8267\,\text{s}} = 1{,}210\,\text{Hz} = 72{,}6\,\tfrac{1}{\text{min}}$. Rasituksen jälkeen $T_{\text{rasitus}} = \dfrac{2{,}77\,\text{s}}{6} = 0{,}4617\,\text{s}$ ja $f_{\text{rasitus}} = \dfrac{1}{0{,}4617\,\text{s}} = 2{,}166\,\text{Hz} = 130\,\tfrac{1}{\text{min}}$. Kasvu on $p = \dfrac{2{,}166\,\text{Hz} - 1{,}210\,\text{Hz}}{1{,}210\,\text{Hz}} \cdot 100\,\% = 79{,}06\,\%$.
+**Sijoitus:** Levossa $T_{\text{lepo}} = \dfrac{4{,}96\,\text{s}}{6} = 0{,}8267\,\text{s}$ ja $f_{\text{lepo}} = \dfrac{1}{0{,}8267\,\text{s}} = 1{,}210\,\text{Hz} = 72{,}6\,\tfrac{1}{\text{min}}$. Rasituksen jälkeen $T_{\text{rasitus}} = \dfrac{2{,}77\,\text{s}}{6} = 0{,}4617\,\text{s}$ ja $f_{\text{rasitus}} = \dfrac{1}{0{,}4617\,\text{s}} = 2{,}166\,\text{Hz} = 130\,\tfrac{1}{\text{min}}$. Kasvu on $p = \left(\dfrac{4{,}96\,\text{s}}{2{,}77\,\text{s}} - 1\right) \cdot 100\,\% = 79{,}06\,\%$.
 **Vastaus:** $79{,}1\,\%$, kolme merkitsevää numeroa kuten ajoissa $4{,}96\,\text{s}$ ja $2{,}77\,\text{s}$. Kohdan c) perustelu: yksittäinen väli vaihtelee ($0{,}81\,\text{s}$ … $0{,}85\,\text{s}$ levossa). Kuuden välin kokonaisaika jaettuna kuudella tasoittaa vaihtelun, ja ajanottovirhe jakautuu kuudelle välille.
 **Järkevyys:** Lepopulssi $72{,}6\,\tfrac{1}{\text{min}}$ on tavallinen aikuisen lepopulssi. Luku $130\,\tfrac{1}{\text{min}}$ on uskottava heti rasituksen jälkeen. Lyöntiväli lyheni noin $0{,}83\,\text{s}$:sta $0{,}46\,\text{s}$:iin, eli väli on noin $0{,}56$-kertainen, ja $\tfrac{1}{0{,}56} = 1{,}79$ vastaa kasvua $79\,\%$.
 

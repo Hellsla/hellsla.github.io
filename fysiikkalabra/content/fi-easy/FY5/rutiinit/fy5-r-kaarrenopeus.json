@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "nimi": "Suurin nopeus kaarteessa",
+ "variantit": {
+  "ms": {
+   "tilanne": {
+    "*": "Auto ajaa kaarteessa. Tie on vaakasuora. Kaarteen säde on ${{r}}\\,\\text{m}$. Renkaiden ja tien lepokitkakerroin on $\\mu_0={{mu}}$."
+   },
+   "kysymys": "Kuinka nopeasti auto voi enintään ajaa, niin että se pysyy kaarteessa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\text{m}$, $\\mu_0={{mu}}$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: suurin nopeus $v$",
+    "**Periaate.** Lepokitka kääntää auton. Suurimmalla nopeudella kitka on suurimmillaan. Tien tukivoima on $N=mg$",
+    "**Kaava.** $\\mu_0 mg=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\mu_0 gr}$",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Laskeminen.** $v=\\sqrt{ {{mu}}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Massa häviää laskusta. Liukas tie tai jyrkkä kaarre pienentää suurinta nopeutta."
+   ],
+   "kuva_alt": "Kuvassa tien kaarre ylhäältä. Auto on kaarteessa. r on kaarteen säde."
+  },
+  "kmh": {
+   "tilanne": {
+    "*": "Auto ajaa kaarteessa. Tie on vaakasuora. Kaarteen säde on ${{r}}\\,\\text{m}$. Renkaiden ja tien lepokitkakerroin on $\\mu_0={{mu}}$."
+   },
+   "kysymys": "Kuinka nopeasti auto voi enintään ajaa, niin että se pysyy kaarteessa? Anna vastaus yksikössä $\\text{km/h}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\text{m}$, $\\mu_0={{mu}}$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: suurin nopeus $v$",
+    "**Periaate.** Lepokitka kääntää auton. Suurimmalla nopeudella kitka on suurimmillaan. Tien tukivoima on $N=mg$",
+    "**Kaava.** $\\mu_0 mg=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\mu_0 gr}$",
+    "**Muunnokset.** Lopuksi $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$",
+    "**Laskeminen.** $v=\\sqrt{ {{mu}}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }\\cdot\\dfrac{3{,}6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{km/h}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Massa häviää laskusta. Liukas tie tai jyrkkä kaarre pienentää suurinta nopeutta."
+   ],
+   "kuva_alt": "Kuvassa tien kaarre ylhäältä. Auto on kaarteessa. r on kaarteen säde."
+  }
+ },
+ "virheet": {
+  "ilman-juurta": "Laske ensin $v^2$ ja ota sitten neliöjuuri.",
+  "ilman-juurta-kmh": "Laske ensin $v^2$, ota neliöjuuri ja muunna vasta sitten.",
+  "ilman-g": "Kitka on $\\mu_0 mg$. Juuren sisällä on myös $g$.",
+  "ei-muunnosta": "Tulos on $\\text{m/s}$. Muunna: $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$."
+ }
+}

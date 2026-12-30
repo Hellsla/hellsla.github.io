@@ -52,13 +52,13 @@ a["fy3-10-L2-06"] = k_ruisku * 101e3 / R * 1000           # mmol
 # L3-04: helium cylinder 20,0 l: (5,0 °C; 14,2 bar), (21,0 °C; 11,0 bar), (21,0 °C; 6,5 bar); n = pV/(RT) at each moment
 n_h1 = 14.2e5 * 0.0200 / (R * K(5.0))                     # 12,29 mol
 n_h3 = 6.5e5 * 0.0200 / (R * K(21.0))                     # 5,318 mol
-a["fy3-10-L3-04"] = (n_h1 - n_h3) * 4.0                   # used mass m = Δn M = 6,968 mol · 4,0 g/mol = 27,87 g -> 28 g
+a["fy3-10-L3-04"] = (n_h1 - n_h3) * 4.0                   # used mass m = Δn M = 6,9685 mol · 4,0 g/mol = 27,87 g -> 28 g
 # (c) balloon n = 101 kPa · 5,0 l / (R 294,15 K) = 0,2066 mol: 33,7 balloons used; 21,7 more down to 101 kPa
-# L3-05: weather balloon, n = p₀V₀/(RT₀) = 105,4 mol; V₁₀ = nRT/p at 10 km (26,5 kPa, −50,0 °C) = 7,379 m³ (V₁₅ = 15,69 m³ > 12,0 m³)
+# L3-05: weather balloon, n = p₀V₀/(RT₀) = 105,45 mol; V₁₀ = nRT/p at 10 km (26,5 kPa, −50,0 °C) = 7,379 m³ (V₁₅ = 15,69 m³ > 12,0 m³)
 n_pallo = 101e3 * 2.50 / (R * K(15.0))
 a["fy3-10-L3-05"] = n_pallo * R * K(-50.0) / 26.5e3
 # Added exercises (teacher 2026-11-12: MAFY table task, figure task)
-a["fy3-10-L1-09"] = (500 / 39.95) * R * 293 / 0.0100 / 1e6   # MAFY argon M = 39,95 g/mol: n = m/M = 12,52 mol; p = nRT/V = 3,047e6 Pa = 3,05 MPa
+a["fy3-10-L1-09"] = (500 / 39.95) * R * 293 / 0.0100 / 1e6   # MAFY argon M = 39,95 g/mol: n = m/M = 12,516 mol; p = nRT/V = 3,047e6 Pa = 3,05 MPa
 a["fy3-10-L2-09"] = 100e3 / 60e3                         # fy3-10/pt-suorat: same V, n ∝ p/T slope; at 400 K n_A/n_B = 100 kPa / 60 kPa = 1,667 -> 1,67
 # fy3-10-L2-10 (order-of-magnitude task, no printed key): n = pV/(RT); reference and defensible extremes (R1, R2)
 import math

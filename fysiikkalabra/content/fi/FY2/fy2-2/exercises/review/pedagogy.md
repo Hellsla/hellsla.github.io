@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e1ef5a61fd629f76
-SCOPE: delta added-exercise from c9585195d61ae4a7 base 16be6589b711
+CONTENT-HASH: c1b158e48c28cd62
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-2-L1-12 Järkevyys — 'luvun *Energian muuntuminen ja yksikkö joule* mukaan' refers to a chapter by title; optional: 'kuten luvussa' wording or drop the reference.
+- solutions.md, yksikkövertailutehtävän vastaus — "$\text{toe} 42\,\text{GJ}$ ja" on vaikealukuinen. — "$1\,\text{PJ}$ on miljoona gigajoulea, mutta $1\,\text{toe}$ on vain $42\,\text{GJ}$ ja $1\,\text{MWh}$ vain $3{,}6\,\text{GJ}$."
 
 ## Checked
-- L1-12 level: unit conversion kcal to J with given constants plus a head estimate; fits level 1 and the energy-unit goal.
-- Distractors numerically right: 8,4e3 J (kcal read as cal), 2,0e6 J (kcal as kJ), 2,0e9 J (kilo as mega); each names one error.
-- Correct 8,4e6 J gives 1e7 J by the factor-3 rule; range 1800-2500 kcal stays 1e7 J.
-- Solution staged and followable; real-life sanity (about 10 MJ a day) fits.
-- Finnish and phone readability fine.
-- Hash at start and end identical; only the added exercise judged, set progression checked from the list.
+- L1-09: "tuottaa lämpöenergiaa" on selkeämpi.
+- Likiarvomerkit ja välitulos 64,8 GJ tekevät laskuketjuista seurattavia.
+- Teeveden arvio 80 kJ tukee edelleen suuruusluokkaa 100 kJ.
+- Suuruusluokan rajan selitys ja viittaus FY1-lukuun auttavat opiskelijaa.
+- Toleranssimainintojen poisto ei jätä aukkoa ratkaisuihin.

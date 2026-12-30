@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "contribution": "The first calculation chapter in chemistry: particles are counted by weighing, and molar mass links mass, amount of substance and number.",
+  "learn": [
+    "calculate the molar mass of a compound from its formula.",
+    "convert mass into amount of substance and back.",
+    "estimate how many particles a sample contains."
+  ],
+  "prior": [
+    "Structure of the atom and atomic mass (chapter *Atomic structure and the electron shell model*)",
+    "Element symbols and the periodic table (chapter *The periodic table as an aid to chemical reasoning*)",
+    "Pure substance, element and compound (chapter *Pure substances and mixtures*)",
+    "An ion is an atom or group of atoms with an electric charge (lower secondary)",
+    "Quantity and unit, and powers of ten (lower secondary)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "A bag of rice holds thousands of grains. A glass of water holds molecules on a completely different scale, and you cannot see a single one of them.",
+      "question": "How could you find the number without counting them one by one?"
+    },
+    {
+      "id": "pr-riisi",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Recap: number from mass",
+      "prompt": "You weigh $100$ grains of rice and they weigh $2.5\\,\\text{g}$. A bag contains $1.0\\,\\text{kg}$ of rice. About how many grains are in the bag?",
+      "choices": [
+        {
+          "text": "About $4000$ grains.",
+          "feedback": "Check the units: $1.0\\,\\text{kg} = 1000\\,\\text{g}$, and that is $400$ times $2.5\\,\\text{g}$. There are $400 \\cdot 100 = 40\\,000$ grains."
+        },
+        {
+          "text": "About $40\\,000$ grains.",
+          "feedback": "Exactly: $1000\\,\\text{g} : 2.5\\,\\text{g} = 400$ batches of a hundred grains, so $40\\,000$ grains. The number was found by weighing.",
+          "correct": true
+        },
+        {
+          "text": "About $400\\,000$ grains.",
+          "feedback": "There are $1000\\,\\text{g} : 2.5\\,\\text{g} = 400$ batches of a hundred grains, so there are $400 \\cdot 100 = 40\\,000$ grains."
+        },
+        {
+          "text": "About $2500$ grains.",
+          "feedback": "$2500$ is $1000 \\cdot 2.5$. Divide the mass by the mass of a hundred grains: $1000\\,\\text{g} : 2.5\\,\\text{g} = 400$ batches."
+        }
+      ]
+    },
+    {
+      "id": "pr-kaava",
+      "stage": "herata",
+      "type": "choice",
+      "optional": true,
+      "title": "Recap from lower secondary: the formula",
+      "prompt": "What does the formula $\\ce{H2O}$ say about one water molecule?",
+      "choices": [
+        {
+          "text": "It has two hydrogen atoms and one oxygen atom.",
+          "feedback": "Exactly. The subscript 2 belongs to hydrogen, and oxygen has no subscript because there is one atom.",
+          "correct": true
+        },
+        {
+          "text": "It has one hydrogen atom and two oxygen atoms.",
+          "feedback": "A subscript is written after the element it applies to. Here the 2 belongs to hydrogen."
+        },
+        {
+          "text": "It is two water molecules joined together.",
+          "feedback": "The formula describes one molecule. A coefficient in front of the formula would give the number of molecules."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: same mass",
+      "prompt": "You have $10\\,\\text{g}$ of aluminium $\\ce{Al}$ and $10\\,\\text{g}$ of iron $\\ce{Fe}$. Which sample contains more atoms?",
+      "justify": true,
+      "reveal": {
+        "after": "exp-1",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "The aluminium sample contains more atoms.",
+          "feedback": "Compare the readings for aluminium and iron in the simulation: there are more aluminium atoms. One aluminium atom is lighter, so more atoms fit into the same mass.",
+          "correct": true
+        },
+        {
+          "text": "The iron sample contains more atoms.",
+          "feedback": "Compare the readings for aluminium and iron in the simulation: there are more atoms in the aluminium. A heavy atom does not increase the number of atoms: fewer of them fit into the same mass."
+        },
+        {
+          "text": "The samples contain the same number of atoms.",
+          "feedback": "The mass is the same, but the atoms are not equally heavy. That is why the numbers differ. Compare the readings for aluminium and iron in the simulation."
+        },
+        {
+          "text": "The size of the sample decides the number of atoms.",
+          "feedback": "For the same mass, iron has a smaller volume than aluminium, but the number of atoms is decided by the mass divided by the mass of one atom, not by the volume."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Two scales: choose the substances and compare. The dots are a model of the particles.",
+      "howto": "Choose a substance for each scale. *Comparison* decides whether the samples have the same mass or the same amount of substance. Then set the mass or the amount of substance with the slider.",
+      "model": "The particles are drawn as a model: one dot stands for $10^{22}$ particles on both scales. The dots are not to scale and do not show how the particles are arranged in the substance. The atomic masses are periodic table values, and the substances are assumed to be pure.",
+      "calc": "The amount of substance is $n = \\dfrac{m}{M}$ and the number of particles $N = n N_\\mathrm{A}$, where $N_\\mathrm{A} = 6.022 \\cdot 10^{23}\\,\\text{1/mol}$. In the same-amount comparison the mass is calculated as $m = nM$."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 1: same mass, different substances",
+      "intro": "Which has more atoms, $10\\,\\text{g}$ of aluminium or $10\\,\\text{g}$ of iron? Check your prediction. Press *Set up*: the left scale holds aluminium and the right one iron. Compare the numbers of particles. Record the readings for aluminium. Then switch the left scale to iron and record its readings.",
+      "initial": {
+        "tila": "m",
+        "m": 10,
+        "aine": "Al",
+        "aine2": "Fe"
+      },
+      "locked": [
+        "tila",
+        "m",
+        "aine2"
+      ],
+      "vary": "aine",
+      "units": {
+        "m": "g"
+      },
+      "names": {
+        "tila": "comparison",
+        "aine": "substance on the left scale",
+        "aine2": "substance on the right scale",
+        "m": "mass"
+      },
+      "values": {
+        "tila": {
+          "m": "same mass"
+        },
+        "aine": {
+          "Al": "aluminium",
+          "Fe": "iron",
+          "H2O": "water",
+          "NaCl": "table salt"
+        },
+        "aine2": {
+          "Fe": "iron"
+        }
+      },
+      "measure": [
+        {
+          "key": "n",
+          "label": "n (mol)",
+          "decimals": 3
+        },
+        {
+          "key": "N23",
+          "label": "$N$ $(10^{23})$",
+          "decimals": 2
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 2: same amount of substance, different masses",
+      "intro": "How much do $0.50\\,\\text{mol}$ of different substances weigh? A scale measures only mass. The simulation calculates how many grams of a substance are needed for there to be $0.50\\,\\text{mol}$ of it. The right scale holds table salt for comparison. Change the substance on the left scale and record the mass of at least two substances. What changes and what stays the same when the substance changes?",
+      "initial": {
+        "tila": "n",
+        "n": 0.5,
+        "aine": "H2O",
+        "aine2": "NaCl"
+      },
+      "locked": [
+        "tila",
+        "n",
+        "aine2"
+      ],
+      "vary": "aine",
+      "units": {
+        "n": "mol"
+      },
+      "names": {
+        "tila": "comparison",
+        "aine": "substance on the left scale",
+        "aine2": "substance on the right scale",
+        "n": "amount of substance"
+      },
+      "values": {
+        "tila": {
+          "n": "same amount of substance"
+        },
+        "aine": {
+          "Al": "aluminium",
+          "Fe": "iron",
+          "H2O": "water",
+          "NaCl": "table salt"
+        },
+        "aine2": {
+          "NaCl": "table salt"
+        }
+      },
+      "measure": [
+        {
+          "key": "m",
+          "label": "m (g)",
+          "decimals": 2
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "title": "Conclusion",
+      "prompt": "Write two or three sentences about what your tables show about the link between mass, amount of substance and number of particles.",
+      "model": "When the mass was the same, the amount of substance and the number of particles depended on the substance: a substance with lighter particles had more of them. When the amount of substance was the same, there were equally many particles, but the masses differed according to the molar mass. Mass and number are linked through molar mass. The readings are model values calculated by the simulation.",
+      "criteria": [
+        "I compared the amount of substance or the number when the mass stayed the same.",
+        "I compared the masses when the amount of substance stayed the same.",
+        "I mentioned that the mass of a particle (molar mass) explains the difference."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your prediction",
+      "prompt": "Compare your prediction with the simulation readings and the theory. How would you now answer the opening question about water molecules?",
+      "predictions": [
+        "pred-1"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Find the mistake",
+      "prompt": "A student calculates the molar mass of aluminium hydroxide $\\ce{Al(OH)3}$ like this. Where is the mistake? $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= 26.98\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &\\quad + 1.008\\,\\text{g/mol} \\\\ &= 43.988\\,\\text{g/mol} \\end{aligned}$$",
+      "choices": [
+        {
+          "text": "The subscript 3 after the brackets was ignored.",
+          "feedback": "Correct. The subscript after the brackets applies to both oxygen and hydrogen, so $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= M(\\ce{Al}) \\\\ &\\quad + 3 \\cdot M(\\ce{O}) \\\\ &\\quad + 3 \\cdot M(\\ce{H}) \\\\ &= 26.98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 16.00\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1.008\\,\\text{g/mol} \\\\ &= 78.004\\,\\text{g/mol} \\end{aligned}$$",
+          "correct": true
+        },
+        {
+          "text": "The molar mass of aluminium should be multiplied by three.",
+          "feedback": "There is one aluminium atom in the formula. The subscript 3 comes after the brackets and applies only to the atoms inside them."
+        },
+        {
+          "text": "The molar masses should have been multiplied together.",
+          "feedback": "The molar mass of a compound is the sum of the molar masses of its atoms, not their product."
+        },
+        {
+          "text": "The unit should be mol, not g/mol.",
+          "feedback": "Molar mass is the mass of one mole, so the unit g/mol is correct. The mistake is in the number of atoms."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Back to the scales",
+      "prompt": "You need $0.150\\,\\text{mol}$ of table salt $\\ce{NaCl}$. How many grams do you weigh out?",
+      "answer": 8.77,
+      "unit": "g",
+      "tolerance": 0.02,
+      "hints": [
+        "Which quantity is asked for and which are known? Look at the formula $n = m/M$.",
+        "Solve for the mass: $m = n M$.",
+        "First calculate $M(\\ce{NaCl}) = M(\\ce{Na}) + M(\\ce{Cl})$ with the values from the periodic table."
+      ],
+      "mistakes": [
+        {
+          "value": 0.00257,
+          "feedback": "You divided the amount of substance by the molar mass. The mass is found by multiplying: $m = nM$."
+        },
+        {
+          "value": 3.45,
+          "feedback": "You used only the molar mass of sodium. The formula unit also contains chlorine."
+        }
+      ],
+      "solution": "**Given:** $n(\\ce{NaCl}) = 0.150\\,\\text{mol}$, table salt $\\ce{NaCl}$; from the table $M(\\ce{Na}) = 22.99\\,\\text{g/mol}$ and $M(\\ce{Cl}) = 35.45\\,\\text{g/mol}$\n\n**Asked:** mass $m(\\ce{NaCl})$ in grams\n\n**Principle:** Molar mass is the mass of one mole, so the amount of substance and the molar mass determine the mass. Table salt is a pure substance whose formula unit is $\\ce{NaCl}$.\n\n**Formula:** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ m(\\ce{NaCl}) &= n(\\ce{NaCl}) \\cdot M(\\ce{NaCl}) \\end{aligned}$$\n\n**Conversions:** None needed: the molar mass is in $\\text{g/mol}$, so the mass comes out in grams.\n\n**Substitution:** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 35.45\\,\\text{g/mol} \\\\ &= 58.44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} m(\\ce{NaCl}) &= n(\\ce{NaCl}) \\cdot M(\\ce{NaCl}) \\\\ &= 0.150\\,\\text{mol} \\cdot 58.44\\,\\text{g/mol} \\\\ &= 8.766\\,\\text{g} \\end{aligned}$$\n\n**Answer:** $8.77\\,\\text{g}$, three significant figures as in the amount of substance.\n\n**Sense check:** $0.15$ moles is about one seventh of a mole, and a seventh of $58\\,\\text{g}$ is a little over $8\\,\\text{g}$."
+    },
+    {
+      "id": "koti",
+      "stage": "sovella",
+      "type": "explain",
+      "optional": true,
+      "title": "Home investigation: water and sugar",
+      "prompt": "Weigh a decilitre of water and a decilitre of sugar in separate containers on kitchen scales. Subtract the mass of the container. Nothing is heated, mixed or tasted. Calculate the amount of substance and the number of molecules of each (sugar is sucrose $\\ce{C12H22O11}$). Compare the ratio of the masses with the ratio of the numbers of molecules and explain the difference.",
+      "model": "With example values there is $100\\,\\text{g}$ of water and $85\\,\\text{g}$ of sugar. The amount of substance of the water, mass divided by molar mass, is about $5.55\\,\\text{mol}$, or about $3.3 \\cdot 10^{24}$ molecules. The amount of substance of the sugar is about $0.25\\,\\text{mol}$, or about $1.5 \\cdot 10^{23}$ molecules. The ratio of the masses is only about $1.2$, but the ratio of the molecules is about $22$, because a sucrose molecule is much heavier than a water molecule. There is air between the sugar grains, but the weighed mass is still correct.",
+      "criteria": [
+        "I calculated both amounts of substance from the masses I weighed and the molar masses.",
+        "I compared the ratios of the masses and of the numbers of molecules.",
+        "I explained the difference with the masses of the molecules."
+      ]
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises",
+      "text": "Use the molar masses in the theory table and $N_\\mathrm{A} = 6.022 \\cdot 10^{23}\\,\\text{1/mol}$."
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Concept",
+      "prompt": "A sample contains $1\\,\\text{mol}$ of oxygen gas $\\ce{O2}$. Which statement is true?",
+      "choices": [
+        {
+          "text": "The sample contains $6.022 \\cdot 10^{23}$ oxygen atoms.",
+          "feedback": "$1\\,\\text{mol}$ of oxygen gas contains $6.022 \\cdot 10^{23}$ molecules, and each has two atoms."
+        },
+        {
+          "text": "The sample contains $1.2 \\cdot 10^{24}$ oxygen atoms.",
+          "feedback": "Correct. There are $6.022 \\cdot 10^{23}$ molecules with two atoms each, so there are about $1.2 \\cdot 10^{24}$ atoms.",
+          "correct": true
+        },
+        {
+          "text": "The mass of the sample is $16.00\\,\\text{g}$.",
+          "feedback": "One mole of oxygen atoms has a mass of $16.00\\,\\text{g}$. The gas consists of $\\ce{O2}$ molecules, so the mass is $32.00\\,\\text{g}$."
+        },
+        {
+          "text": "The sample contains $6.022 \\cdot 10^{23}$ electrons.",
+          "feedback": "A mole does not tell the number of electrons but the number of the particles being counted. Here the molecules are counted."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Hydrogen atoms",
+      "prompt": "The formula of ammonia is $\\ce{NH3}$. How many hydrogen atoms are there in $3.4\\,\\text{g}$ of ammonia?",
+      "answer": 3.6e+23,
+      "unit": "",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 1.2e+23,
+          "feedback": "This is the number of ammonia molecules. Each molecule has three hydrogen atoms."
+        },
+        {
+          "value": 0.6,
+          "feedback": "This is the amount of substance of hydrogen atoms in moles. The number is found by also multiplying by the Avogadro constant."
+        }
+      ],
+      "solution": "**Given:** ammonia $\\ce{NH3}$, $m(\\ce{NH3}) = 3.4\\,\\text{g}$; from the table $M(\\ce{N}) = 14.01\\,\\text{g/mol}$, $M(\\ce{H}) = 1.008\\,\\text{g/mol}$\n\n**Asked:** number of hydrogen atoms $N(\\ce{H})$\n\n**Principle:** The mass gives the amount of substance of the molecules, and each $\\ce{NH3}$ molecule has three hydrogen atoms.\n\n**Formula:** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3 \\cdot M(\\ce{H}) \\\\ n(\\ce{NH3}) &= \\dfrac{m(\\ce{NH3})}{M(\\ce{NH3})} \\\\ N(\\ce{H}) &= 3 \\cdot n(\\ce{NH3}) \\cdot N_\\mathrm{A} \\end{aligned}$$\n\n**Conversions:** None needed: the mass is in grams and the molar mass in $\\text{g/mol}$.\n\n**Substitution:** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3 \\cdot M(\\ce{H}) \\\\ &= 14.01\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1.008\\,\\text{g/mol} \\\\ &= 17.034\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} N(\\ce{H}) &= \\dfrac{3 \\cdot m(\\ce{NH3}) \\cdot N_\\mathrm{A}}{M(\\ce{NH3})} \\\\ &= \\dfrac{3 \\cdot 3.4\\,\\text{g}}{17.034\\,\\text{g/mol}} \\\\ &\\quad \\cdot 6.022 \\cdot 10^{23}\\,\\text{1/mol} \\\\ &= 3.61 \\cdot 10^{23} \\end{aligned}$$\n\n**Answer:** $3.6 \\cdot 10^{23}$ hydrogen atoms, two significant figures as in the mass.\n\n**Sense check:** $3.4\\,\\text{g}$ is about a fifth of the molar mass of ammonia, $17\\,\\text{g/mol}$, so there are about $0.2\\,\\text{mol}$ of molecules and about $0.6\\,\\text{mol}$ of hydrogen atoms, or $3.6 \\cdot 10^{23}$."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Table salt",
+      "prompt": "Explain why we do not say that table salt contains $\\ce{NaCl}$ molecules. What does $1\\,\\text{mol}$ of $\\ce{NaCl}$ contain?",
+      "model": "Table salt is an ionic compound: $\\ce{Na+}$ and $\\ce{Cl-}$ ions form a lattice in which no pair of ions is a separate molecule. The formula $\\ce{NaCl}$ gives the ratio of the ions and is called a formula unit. $1\\,\\text{mol}$ of $\\ce{NaCl}$ contains $1\\,\\text{mol}$ of formula units, that is, $1\\,\\text{mol}$ of $\\ce{Na+}$ ions and $1\\,\\text{mol}$ of $\\ce{Cl-}$ ions.",
+      "criteria": [
+        "I said that the ions form a lattice and there are no separate molecules.",
+        "I used the term formula unit or gave the ratio of the ions.",
+        "I stated how many moles of each ion there are."
+      ]
+    }
+  ]
+}

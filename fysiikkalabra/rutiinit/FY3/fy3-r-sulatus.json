@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "id": "fy3-r-sulatus",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-7"
+ ],
+ "taito": "lammitys-sulaminen",
+ "siemen": 10305,
+ "varianttia": [
+  {
+   "id": "sulatus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "cj": {
+     "yksikko": "kJ/kg/K",
+     "sn": 3,
+     "alue": [
+      "2.10",
+      "2.10"
+     ]
+    },
+    "s": {
+     "yksikko": "kJ/kg",
+     "sn": 3,
+     "alue": [
+      "334",
+      "334"
+     ]
+    },
+    "cv": {
+     "yksikko": "kJ/kg/K",
+     "sn": 3,
+     "alue": [
+      "4.19",
+      "4.19"
+     ]
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3,
+     "alue": [
+      "0.100",
+      "0.900"
+     ]
+    },
+    "tj": {
+     "yksikko": "K",
+     "sn": 2,
+     "alue": [
+      "5.0",
+      "25"
+     ]
+    },
+    "tv": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "10.0",
+      "40.0"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lumi"
+    },
+    {
+     "id": "jaa"
+    },
+    {
+     "id": "pakaste"
+    }
+   ],
+   "vastaus": {
+    "kaava": "m*(cj*tj + s + cv*tv)",
+    "yksikko": "kJ",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ilman-sulamista",
+     "kaava": "m*(cj*tj + cv*tv)"
+    },
+    {
+     "id": "ilman-jaata",
+     "kaava": "m*(s + cv*tv)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "sulatus",
+   "syote": {
+    "cj": "2.10",
+    "s": "334",
+    "cv": "4.19",
+    "m": "0.200",
+    "tj": "12",
+    "tv": "20.0"
+   },
+   "vastaus": "88.6"
+  },
+  {
+   "variantti": "sulatus",
+   "syote": {
+    "cj": "2.10",
+    "s": "334",
+    "cv": "4.19",
+    "m": "0.110",
+    "tj": "25",
+    "tv": "10.0"
+   },
+   "vastaus": "47.1"
+  },
+  {
+   "variantti": "sulatus",
+   "syote": {
+    "cj": "2.10",
+    "s": "334",
+    "cv": "4.19",
+    "m": "0.900",
+    "tj": "25",
+    "tv": "40.0"
+   },
+   "vastaus": "499"
+  },
+  {
+   "variantti": "sulatus",
+   "syote": {
+    "cj": "2.10",
+    "s": "334",
+    "cv": "4.19",
+    "m": "0.350",
+    "tj": "15",
+    "tv": "27.5"
+   },
+   "vastaus": "168"
+  }
+ ]
+}

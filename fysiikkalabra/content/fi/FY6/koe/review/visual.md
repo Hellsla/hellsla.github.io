@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b1a896e1400b409c
+CONTENT-HASH: 3bf2a2a6d447f4d9
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] fy6-koe-fig-6-390 (fy6-k6 set-up) — labels "eristetanko" and "vaaka" are small at 390 px — enlarge slightly if the figure is next edited.
+- [Minor] solutions.md fy6-k3 'Hyväksytään myös' line — two stacked inline fractions (2,945 V / 231 Ω, 3,015 V / 209 Ω) collide at 390 px — write them as colon divisions.
+- [Minor] solutions.md fy6-k6 — 'neljäsosagramman painavan kappaleen' — write 'neljäsosagramman massaisen kappaleen'.
+- [Minor] koe fy6-k6 figure — the label 'vaaka' touches the balance outline — move it a few units clear.
+- [Minor] tasks.json fy6-k6 rubric e — 'hylkivät toisiaan pallojen kauimmaisille puolille' — 'hylkivät toisiaan ja siirtyvät pallojen kauimmaisille puolille'.
 
 ## Checked
-- Round 2, text-only changes since the earlier PASS; the figures are unchanged. Opened fig-1 to fig-7 at 390 px (switch circuit, battery graph, charging graphs A-D, resistor/lamp graph, LED circuits, balance set-up, Coulomb graph): legible, labelled with LaTeX units, data points distinct from model lines, nothing clipped.
-- Opened contact-1 (top, intro, exam structure, k1 choices with figures, solutions): layout intact, maths set correctly, no red KaTeX source, no overflow. Read the task and solution text in the packet: units in LaTeX, decimal comma, fluent Finnish.
+- Full review, own captures of the built preview page (review/shots not opened): whole page at 390 px in four-column montages with every hint, solution and box open; layout overview at 1280 px.
+- All 7 figures: lamp circuit, U–I graph, I(t) graphs A–D, characteristic graph, LED circuits, Coulomb set-up, F–r⁻² graph.
+- Capture run: no horizontal overflow at 390 or 1280 px, no KaTeX errors.
+- Text diff since the previous report read and seen rendered; figures unchanged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

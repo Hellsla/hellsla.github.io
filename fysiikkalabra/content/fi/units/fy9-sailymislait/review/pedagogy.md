@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 95f230fe159974d0
+CONTENT-HASH: 6f64df70eb0eca3c
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review, round 3: changes of claude/fy9-vastausrajat against #2039 (8255b78357), fi fy9-sailymislait: inquiry task 'pyoraily' (initial speed 3,0 to 5,0 m/s) together with #2039. Other content was not re-assessed.
+
 ## Blocking
 None.
+
 ## Polish
-Part d: 'own' (19 % less energy, converted to internal energy) and 'reasonableness' (6,5 m < 8,0 m, force small vs weight) are close; 'work is negative' is partly already earned in the calculation criterion. Acceptable, but a teacher may need to keep them apart.
+- (carried over, not re-checked) s7 d asks what happens to the speed while the box takes a number; a prompt ending that asks for the new speed would say what to type.
+- (carried over, not re-checked) s8 b has a field although it starts from part a's result; it marks against the true value.
+
 ## Checked
-Task total 3+3+4+5=15. Part d weight 5 suits the most demanding part (energy principle, two quantities, interpretation). Reasonableness criterion is observable and a student knows what earns it. No new mandatory task.
+- The cyclist diff is the same as the one passed in round 1; unit.md does not mention the cyclist or its numbers, so it fits #2039. Prompt, answer 14,06 m/s, the four mistake values, feedback and solution agree. No new captures.

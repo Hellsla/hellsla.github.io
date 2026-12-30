@@ -31,7 +31,7 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     // controls right under the canvas with Upota first, so canvas + button fit on one phone screen; the long readout follows
     const controls = p.createDiv('').parent('sim-root').class('controls');
-    p.createButton(__('upota')).parent(controls).mousePressed(() => { tAnim = 0; running = true; key = inputKey(); });
+    p.createButton(__('upota')).parent(controls).elt.addEventListener('click', () => { tAnim = 0; running = true; key = inputKey(); });
     [sMW, lMW] = slider(controls, 0.10, 1.00, 0.30, 0.01);    // veden massa (kg)
     [sTW, lTW] = slider(controls, 5, 60, 20, 0.5);            // veden alkulämpötila (°C)
     const ls = p.createElement('label').parent(controls);

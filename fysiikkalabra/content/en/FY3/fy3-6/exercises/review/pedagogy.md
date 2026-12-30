@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3d28316f761b3f87
-SCOPE: delta added-exercise from 3c539493529e1ad9 base 7c23a78e2fbb
+CONTENT-HASH: 9f2dc7a794ac0595
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- fy3-6-L1-10: the text hands over c and the formula; the estimate still needs three factors, fine for Level 1.
-- Solution row: write the unit chain of the substitution on one line if it still fits at 360 px.
+None.
+
 ## Checked
-- Choices: each distractor is a named error (150 l read as 1.5 kg, 15 l, 311 K as ΔT) and the numbers check (1.8e5, 1.8e6, 2e8 J).
-- Reason: ΔT in kelvins equals Celsius change is taught where it matters.
-- Solution: assumptions with ranges, estimate, exact 17.6 MJ, order-of-magnitude rule, sanity check with kWh; step by step.
-- Not a repeat of other L1 tasks (the bath is a new context, estimation skill); fits the slot's Q = cmΔT.
-- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).
+- L2-05: table, line end points, graph-reading values (25.7, 31.4), ΔT, slope, c = 4225 → 4200 and answer box agree.
+- The energy balance (29 749 J, about 1 %) and part b (water) still follow; the closing sentence explains the sign of the deviation.
+- The unit added to the numerator of the mixing-temperature substitution is consistent and easy to follow.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

@@ -51,7 +51,7 @@ Tutkimuskysymyksessä on kaksi suuretta: valitsemasi tekijä ja sähköteho. Enn
 
 ## Teoriaa lyhyesti
 
-Tuuli pyörittää voimalan roottoria, ja roottorin akseli pyörittää generaattoria, joka muuntaa pyörimisen energian sähköenergiaksi. Generaattoriin kytketty kuorma, tässä kuormitusvastus, muuntaa sähköenergian lämmöksi. Energiaketjun jokaisessa vaiheessa osa energiasta muuttuu muuksi kuin siksi, mitä seuraava vaihe tarvitsee. [[apua:fy4-15|Vesi- ja tuulivoima energian muuntajina]]
+Tuuli pyörittää voimalan roottoria, ja roottorin akseli pyörittää generaattoria, joka muuntaa pyörimisen energian sähköenergiaksi. Generaattoriin kytketty kuorma, tässä kuormitusvastus, muuntaa sähköenergian sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Energiaketjun jokaisessa vaiheessa osa energiasta muuttuu muuksi kuin siksi, mitä seuraava vaihe tarvitsee. [[apua:fy4-15|Vesi- ja tuulivoima energian muuntajina]]
 
 **Teho** kertoo, kuinka paljon energiaa muuntuu tai siirtyy aikayksikössä: $P = \dfrac{\Delta E}{\Delta t}$. Voimalan **sähköteho** on energia, jonka generaattori siirtää kuormaan sekunnissa. [[apua:fy2-3|Teho]]
 
@@ -180,7 +180,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 
 ## Laajennus: tuulivoimalan hyötysuhde
 
-Kuinka suuri osa tuulen tehosta muuttuu sähköksi? Roottorin läpi virtaavan tuulen teho on
+Kuinka suuri osa tuulen tehosta muuttuu sähköksi? Häiriötön tuuli, jota roottori ei ole vielä hidastanut, kuljettaisi roottorin pyyhkäisemän pinta-alan läpi tehon
 
 ```latex
 P_\text{tuuli} = \tfrac{1}{2}\rho A v^3
@@ -201,7 +201,7 @@ Voimalan **hyötysuhde** on sen antaman sähkötehon $P$ ja tuulen tehon suhde: 
 \eta = \frac{P}{P_\text{tuuli}}
 ```
 
-Edes ihanteellinen roottori ei voi muuttaa käyttökelpoiseksi kuin noin $59\ \%$ läpi virtaavan tuulen tehosta, koska ilman on päästävä virtaamaan pois roottorin takaa. Tätä ylärajaa kutsutaan Betzin rajaksi. Todellisessa voimalassa osa energiasta menetetään lisäksi kitkaan ja generaattorissa, joten hyötysuhde jää rajan alle.
+Edes ihanteellinen roottori ei voi muuttaa käyttökelpoiseksi kuin noin $59\ \%$ häiriöttömän tuulen tehosta $P_\text{tuuli}$, koska ilman on päästävä virtaamaan pois roottorin takaa. Tätä ylärajaa kutsutaan Betzin rajaksi. Todellisessa voimalassa osa energiasta menetetään lisäksi kitkaan ja generaattorissa, joten hyötysuhde jää rajan alle.
 
 Määritä voimalan hyötysuhde epävarmuuksineen ainakin sillä tekijän arvolla, jolla voimala toimi parhaiten, ja selvitä, minkä suureen epävarmuus vaikuttaa tulokseen eniten. Onko tuloksesi uskottava, kun vertaat sitä Betzin rajaan? Miten tuulen epätasaisuus voi vaikuttaa tulokseen?
 

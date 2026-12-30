@@ -20,5 +20,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-intensiteettitaso": "When the intensity level $L$ rises by $3\\,\\text{dB}$, the intensity roughly doubles.",
+    "card:fy5-heijastuminen": "A wave reflects from an obstacle according to the law of reflection.",
+    "card:fy5-interferenssi": "Waves that meet can strengthen or weaken each other.",
+    "card:fy5-diffraktio": "A wave bends behind the edge of a barrier, more so the longer its wavelength.",
+    "math:potenssit": "Powers of two: $2^n$ means $n$ factors of 2 multiplied together."
+  }
 }

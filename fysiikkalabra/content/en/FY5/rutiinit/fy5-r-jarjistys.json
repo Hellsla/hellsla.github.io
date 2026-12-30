@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Distance of an earthquake",
+ "variantit": {
+  "asema": {
+   "tilanne": {
+    "*": "The P waves of an earthquake travel at ${{vP}}\\,\\text{km/s}$ and the S waves at ${{vS}}\\,\\text{km/s}$. A seismograph detects the S waves ${{dt}}\\,\\text{s}$ after the P waves."
+   },
+   "kysymys": "How far is the station from the source of the earthquake?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v_\\text{P}={{vP}}\\,\\text{km/s}$, $v_\\text{S}={{vS}}\\,\\text{km/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Asked: the distance $d$",
+    "**Principle.** Both waves travel the same distance $d$ at a constant speed, and the slower S wave arrives later.",
+    "**Formula.** $\\Delta t=\\dfrac{d}{v_\\text{S}}-\\dfrac{d}{v_\\text{P}}$, $d=\\dfrac{v_\\text{P}v_\\text{S}}{v_\\text{P}-v_\\text{S}}\\,\\Delta t$",
+    "**Conversions.** No unit conversions: the speeds are in $\\text{km/s}$, so the distance comes out in kilometres.",
+    "**Substitution.** $d=\\dfrac{ {{vP}}\\,\\text{km/s}\\cdot{{vS}}\\,\\text{km/s} }{ {{vP}}\\,\\text{km/s}-{{vS}}\\,\\text{km/s} }\\cdot{{dt}}\\,\\text{s}$",
+    "**Answer.** $d={{a}}\\,\\text{km}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The longer the time difference, the farther away the earthquake is."
+   ],
+   "kuva_alt": "The ground: the source of the earthquake as a star, the station and the distance d between them."
+  }
+ },
+ "virheet": {
+  "vain-s": "$v_\\text{S}\\Delta t$ is not the distance: $\\Delta t$ is the difference of the times, not the travel time of the S wave.",
+  "erotus": "The difference of speeds times the time difference is not the distance. Start from $\\Delta t=\\dfrac{d}{v_\\text{S}}-\\dfrac{d}{v_\\text{P}}$."
+ }
+}

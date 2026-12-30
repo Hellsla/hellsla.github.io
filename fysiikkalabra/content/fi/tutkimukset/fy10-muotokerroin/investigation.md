@@ -88,7 +88,7 @@ missä $g$ on putoamiskiihtyvyys. Tarvitset siis pallon massan $m$, pallon poikk
 Ennen mittaamista päätä ja kirjaa ylös, mitä mittaat, millä välineillä ja miten varmistat, että pallo on videolla rajanopeudella. Kokeile pudotusta ja kuvaamista ensin muutaman kerran.
 
 ::: tuki OO
-**Osittain ohjattu.** Valitse pallo, joka on kevyt kokoonsa nähden, esimerkiksi täytetty ilmapallo. Mitä kevyempi pallo on kokoonsa nähden, sitä lyhyemmällä matkalla se saavuttaa rajanopeuden. Painava jumppapallo tarvitsee usean metrin pudotuksen. Päätä itse, kuinka korkealta pudotat ja miten mittaat pallon halkaisijan. Kuvaa ainakin viisi pudotusta. Kirjaa päätöksesi perusteluineen.
+**Osittain ohjattu.** Valitse pallo, joka on kevyt kokoonsa nähden, esimerkiksi täytetty ilmapallo. Mitä kevyempi pallo on kokoonsa nähden, sitä lyhyemmällä matkalla se saavuttaa rajanopeuden. Täysikokoinen jumppapallo ei yleensä ehdi saavuttaa rajanopeutta edes usean metrin pudotuksessa. Päätä itse, kuinka korkealta pudotat ja miten mittaat pallon halkaisijan. Kuvaa ainakin viisi pudotusta. Kirjaa päätöksesi perusteluineen.
 
 Mieti ainakin näitä:
 

@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8a9399d5d4ff35c4
+CONTENT-HASH: 6b4d83853421bd00
 
-Kierros 1. Laskin kaikki 28 tehtävää omalla Python-skriptillä (g = 9,81) ja vertasin vastauksia, toleransseja ja mistakes-arvoja. Jokainen vastaus täsmää: p-2 637,65 N, p-3 3000 N, p-4 3,0 m/s², p-5 0,50 kg, p-10 0,50, p-11 49,05 N, p-13 0,21, p-14 46,09 N, p-17 735,75 N, p-19 1,5285 m/s², p-20 29,12 m, p-21 2,368 m/s², p-22 1,962 m/s², p-23 T = 5,232 N, p-24 660,6 N, p-25 464,8 N, p-26 0,975 N, p-28 24,23°. Kaikki mistakes-arvot ovat laskettavissa oletetusta virheestä (esim. p-14 16,8 = mg sin α, p-21 5,92 = kitka lisätty, p-28 26,7 = arcsin 0,45) ja ovat toleranssi-ikkunan ulkopuolella, ja pyöristetyt ratkaisuarvot (638 N, 1,53, 465 N, 24°) mahtuvat ikkunaan. Valintatehtävissä on tasan yksi oikea vaihtoehto ja jokaisen harhavaihtoehdon palaute on fysiikaltaan oikea. Unit "1" on oikein p-10:ssä ja p-13:ssa. Kuvaviitteet täsmäävät figcat-kuvauksiin: fy4-6/kitka (50 N, 35 N, N = 100 N), fy4-6/mittaus (20 N → 4,2 N), fy4-13/karry-vt-points (3,9 m/s 2,0 s:ssa), fy4-4/kuvaaja (2 N → 4 ja 2 m/s²), fy4-14/pudotus, fy4-13/tilanne, fy4-3/luistelijat ja auto, fy4-6/kalteva. En ja fi-easy vastaavat fi-versiota: id, tier, kind, figure, answer, unit, tolerance, mistakes-arvot, oikeat vaihtoehdot ja ratkaisujen luvut ovat samat (poikkeamat vain sanamuodossa).
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- p-15 (fi, en, fi-easy): vaihtoehdon 3 palaute "Ilmanvastus on rajanopeudella suurimmillaan" pätee vain ilman varjoa tässä pudotuksessa. Varjon avautuessa ilmanvastus ylittää painon hetkellisesti. Sanamuoto "kasvaa kunnes se on yhtä suuri kuin paino" olisi tarkempi.
-- p-16: tehtävä ei sano pöydän olevan kitkaton, mutta T₂ = T₁ ja T₂ < G₂ pätevät joka tapauksessa, joten väite on oikein.
-- p-22: "kevyt lanka ja väkipyörä" riittää, mutta "kitkaton väkipyörä" olisi eksplisiittisempi (tehtävässä ratkaisussa vain pöytä on kitkaton).
-- p-1: kuvaa ei tarvita päätelmään ("Newton I" riittäisi), mutta kuvan nuolet ovat yhtä pitkiä kuten ratkaisu sanoo.
-- p-13: toleranssi 0,06 (suhteellinen) on leveä mutta perusteltu lukemisepätarkkuudella; kaikki mittauspisteet 0,21–0,22 mahtuvat.
+None.
+
+## Checked
+- Merge-order condition: this PASS holds only if the FY4 pull request (branch claude/korjaukset-fy3-4, commit 8318467e85) is on `main` before this change. English p-15 shows the figure `fy4-14/pudotus`, which on today's `main` still says F_v while the task says F_d. The bank's hash does not cover that figure, so no check enforces the order.
+- Round 2: the branch's English fy4-14 figures.json has "v" → "d" and "F_v" → "F_d". The bank page built with that file was read and p15-360.png looked at: F_d = 0, F_d < G, F_d = G, both arrows and the alternative text say F_d; the velocity labels are still v. No F_v is left on the page.
+- p-15: figure, feedback and solution now agree; at terminal velocity the arrows F_d and G are equally long and a = 0.
+- Compared with origin/main by script: in the bank only the force subscript differs; no number, sign, unit or formula changed.
+- Every replaced symbol is a skydiver's air resistance (p-15, the 75 kg and the 80 kg task); no F_d collision.
+- The car figure `fy4-3/auto` already shows F_d.
+- Recomputed: 75 · 9.81 = 736 N; 80 · (9.81 − 4.0) = 465 N. The texts agree.

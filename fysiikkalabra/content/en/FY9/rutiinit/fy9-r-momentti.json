@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Moment of a force",
+ "variantit": {
+  "mm-nm": {
+   "tilanne": {
+    "jakoavain": "A nut is turned with a spanner. The force acts perpendicular to the handle. The force is ${{F}}\\,\\text{N}$ and the lever arm ${{r}}\\,\\text{m}$.",
+    "ovi": "A door is pushed perpendicular to its surface. The force is ${{F}}\\,\\text{N}$ and the lever arm ${{r}}\\,\\text{m}$.",
+    "poljin": "A cyclist presses the pedal perpendicular to the crank. The force is ${{F}}\\,\\text{N}$ and the lever arm ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Calculate the moment of the force about the axis.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $r={{r}}\\,\\text{m}$. Asked: the moment of the force $M$.",
+    "**Principle.** The moment of a force is the product of the force and its lever arm. The lever arm is the perpendicular distance from the axis to the line of action of the force.",
+    "**Formula.** $M=Fr$",
+    "**Conversions.** Not needed: the force is in newtons and the arm in metres.",
+    "**Substitution.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\,\\text{m}$",
+    "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx{{F}}\\,\\text{N}$."
+   ]
+  },
+  "mm-cm": {
+   "tilanne": {
+    "jakoavain": "A bolt is tightened with a spanner. The force acts perpendicular to the handle. The force is ${{F}}\\,\\text{N}$ and the lever arm ${{r}}\\,\\text{cm}$.",
+    "kahva": "A door handle is pressed down, perpendicular to the handle. The force is ${{F}}\\,\\text{N}$ and the lever arm ${{r}}\\,\\text{cm}$.",
+    "hana": "A tap lever is pulled perpendicular to the lever. The force is ${{F}}\\,\\text{N}$ and the lever arm ${{r}}\\,\\text{cm}$."
+   },
+   "kysymys": "Calculate the moment of the force about the axis in $\\text{Nm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $r={{r}}\\,\\text{cm}$. Asked: the moment of the force $M$.",
+    "**Principle.** The moment of a force is the product of the force and its lever arm. The lever arm is the perpendicular distance from the axis to the line of action of the force.",
+    "**Formula.** $M=Fr$",
+    "**Conversions.** Convert the arm to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\cdot0.01\\,\\text{m}$",
+    "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{F}}\\,\\text{N}}\\approx{{r}}\\cdot0.01\\,\\text{m}$."
+   ]
+  },
+  "mm-massa": {
+   "tilanne": {
+    "lauta": "A child of mass ${{m}}\\,\\text{kg}$ sits on a seesaw at a distance of ${{r}}\\,\\text{m}$ from the pivot. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "amparimuuri": "A bucket of total mass ${{m}}\\,\\text{kg}$ hangs from a horizontal bar at a distance of ${{r}}\\,\\text{m}$ from where the bar is fixed. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kyltti": "A sign of mass ${{m}}\\,\\text{kg}$ hangs from a horizontal rod at a distance of ${{r}}\\,\\text{m}$ from the wall. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "What is the moment of the weight about the support point?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $r={{r}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the moment of the force $M$.",
+    "**Principle.** The moment of a force is the product of the force and its lever arm. The lever arm is the perpendicular distance from the axis to the line of action of the force.",
+    "**Formula.** $M=Fr$",
+    "**Conversions.** The force from the mass is the weight $G=mg$.",
+    "**Substitution.** $M=mgr={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}$",
+    "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."
+   ]
+  }
+ },
+ "virheet": {
+  "mm-nm-jako": "Do not divide the force by the lever arm. The moment is force times lever arm.",
+  "mm-nm-kaanteinen": "The moment is not the quotient of the arm and the force. It is their product.",
+  "mm-cm-ei-cm": "The arm is still in centimetres. Convert it to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+  "mm-cm-jako": "Do not divide the force by the lever arm. The moment is force times lever arm.",
+  "mm-massa-ilman-g": "Mass is not a force. The moment needs the weight $mg$.",
+  "mm-massa-ilman-r": "The lever arm is missing. The moment is the product of force and arm."
+ }
+}

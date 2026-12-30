@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a8642f37b24ee20c
+CONTENT-HASH: bae5f22d6befd93b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-1-L1-11 Mallivastaus — repeats the last sentence of Periaate — drop it or give the mental estimate there.
-- [Minor] exercises.json fy1-1-L1-11 option $10^{8}$ — for science: check wording of the atom-size comparison in the feedback.
+- none
 
 ## Checked
-- fy1-1-open-exercises-1280-9 and -10 (task 1-11: choices, feedback open, full solution). Numbers and units in LaTeX with thin space, fraction rows and chain readable, no clipping; options are short ($10^{n}\,\text{kpl}$) and fit 360 px. Captures made by me (the packet's were not on disk); not every other capture of the full set opened, the rest of the set is unchanged since round 1.
+- Delta: task 1-16 from own element renders of the current preview, details open, 360 and 390 px (360 opened) and 1280 px: "Astronomiset yksiköt" reads well, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

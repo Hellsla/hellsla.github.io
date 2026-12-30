@@ -22,5 +22,8 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "math:potenssit": "Sizes are compared by dividing powers of ten: $10^{n} : 10^{m} = 10^{n-m}$."
+  }
 }

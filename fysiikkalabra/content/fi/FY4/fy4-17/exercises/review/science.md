@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 37c0d2a9eb9abc3a
+CONTENT-HASH: 303f72e8a23fd7f3
 
 ## Blocking
 
 ## Polish
-- solutions.md L3-03, exercises.json L2-07 — The load's own volume, and so its buoyancy, is still ignored. This suits the level. One clause ("kuorman tilavuutta ei oteta huomioon") would state the model. Carried over from the previous round.
+- content/fi/FY4/fy4-17/exercises/exercises.json:243 (L2-07) — (carried) the buoyancy on the load itself is ignored without saying so — add it to the task text. For L3-03 the item is settled: the raft is only just under water, so a load on top of it displaces no water.
 
 ## Checked
-- exercises.json L3-05: the task now says "Nesteen vastus ja ympäröivän veden liike jätetään huomiotta". This states the condition that the added-mass (B-type) polish item asked for. With it, a = g(ρ_vesi/ρ − 1) is the right model.
-- solutions.md L3-05 Periaate: it now states the same condition, word for word as in the task. The two agree.
-- Recomputed L3-05: 9,81 · (1000/600 − 1) = 6,54 m/s². This agrees with answers.py line 28, which did not change.
-- solutions.md L2-03: the change from = to ≈ is right, because 5,00·10⁶/1020 = 4901,96… is rounded. The answer 4,90·10³ m³ and answers.py line 19 still agree.
-- No other line changed. The rest of the previous PASS holds.
-- Content hash was 37c0d2a9eb9abc3a at the start and at the end.
+- Mode: delta. Judged: the new task text of L3-03 with its solution, diagram and answers.py line. The other tasks stand on the earlier PASS.
+- The task now names the object, raft and load together, which is the object the solution chooses and draws. With the old wording (the raft alone) the load's push on the raft would have been missing from the model diagram.
+- L3-03 recomputed: V = 8 · 0.150 = 1.20 m³, m = (1000 − 520) · 1.20 = 576 kg; key and solution agree.
+- Diagram data 11.77 and 11.77 (kN): buoyancy 1000 · 1.20 · 9.81 = 11 772 N, total weight (624 + 576) · 9.81 = 11 772 N. Equal, as rest requires.
+- Diagram rendered from its spec: G from the centre down, F_noste from below up to the lower face, equal lengths, no other force. Right.
+- Hash the same at the start and the end.

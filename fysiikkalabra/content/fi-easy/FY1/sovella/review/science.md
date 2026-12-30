@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: cbfaa47f63e3946a
+CONTENT-HASH: bf7f7fd86b756f72
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi-easy/FY1/sovella/solutions.md fy1-s2 a) kohta 4: "Ero 0,33 s voi olla kokonaan mittausvirhettä" (carried from round 0, unchanged). With a hand-timing uncertainty of 0,1–0,2 s, the difference more likely comes from the push and the lowered ramp (kohta 1). Suggest "ilman epävarmuusarviota ei tiedetä, onko ero epävarmuutta suurempi".
+- fy1-s1 d, tick 1: the interval is 0.4-2.0 s only, though part b also accepts points from 0.6 s (as before).
+- fy1-s1 b: the solution accepts a slope from a software fit, but the graph_read tick asks for two points read from the line (shared text, not changed here).
 
 ## Checked
-- Delta since the PASS for 3584078bb3837b3a: `git diff` from the previous report's commit to HEAD changes one line only, in content/fi-easy/FY1/sovella/solutions.md (fy1-s2 a, kohta 3). No other file of the set (tasks.json, answers.py, figures.py) changed.
-- Physics of the change: "Ihmisen reaktioaika vaihtelee kuitenkin noin 0,1–0,2 s" became "Käsin otetun ajan epävarmuus on kuitenkin noin 0,1–0,2 s". The new wording is more correct (B to C). Reaction time is about 0,2 s, but a hand-timed interval has reaction delays at both start and stop, and they partly cancel. So the uncertainty of the timed interval, not the reaction time itself, is what makes the millisecond digits meaningless. 0,1–0,2 s is a sound magnitude for hand timing.
-- Consistency: the new line matches the Finnish original (content/fi/FY1/sovella/solutions.md line 114, which passed) and fy1-s2 b). In b), the half-ranges are 0,08 s and 0,07 s, and Järkevyys says the scatter of about 0,1 s is on the scale of the reaction time. The fix (hundredths, plus an uncertainty from the repeats) agrees with the units_precision criterion of b). The earlier Polish point on kohta 3 (no uncertainty stated in the fix) is resolved, because the fix now names the uncertainty estimate.
-- No number changed: answers.py output in the packet (0,80; 0,7993; −0,1601; 7,83; 2,37; 2,40; 0,08; 0,07; 0,03) is the same as in the previous report's recomputation. practice.py check is OK.
-- Rubric: fy1-s2 a) criteria are unchanged and still accept kohta 3 as a valid flaw with a valid fix. Points still add up to 8, 15 in total.
-- Scope stays within FY1 (measurement reliability).
-- `practice.py hash FY1 --lang fi-easy` was cbfaa47f63e3946a at the start and at the end.
+- Delta review of the rubric only, against main: every other field of tasks.json is unchanged (compared by script), and solutions.md and the shared criteria texts are the same as on main. No page or capture was viewed.
+- Points: every tick is 1 point, each part has the same points as before, total 41 (12 + 15 + 14).
+- Recomputed from the task tables: fit 0.800 m/s (t from 0.4 s) and 0.799 m/s (t from 0.6 s), constant term -0.16 m, 7.8 m at 10 s; means 2.37 s and 2.40 s, half ranges 0.08 s and 0.07 s, difference 0.03 s. The ticks agree.
+- s1: each tick is asked by its part and shown in the model answer.
+- s2 a: four weaknesses, each with a reason and a fix, as the task asks. b and c agree with the solution, also when the standard error is used.
+- s3: the seven 2-point criteria are each split into two acts; the only content dropped is the word "correctly" for the calculated result.
+- Translation: every tick was read against the Finnish one; act, numbers, units, tags and keys agree.

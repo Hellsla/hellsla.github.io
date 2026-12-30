@@ -122,8 +122,8 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Kysytty:** nopein kulkuneuvo ja sen nopeus $v$ yksikössä $\text{m/s}$
 **Periaate:** Lukuarvoja voi verrata vasta, kun ne on ilmoitettu samassa yksikössä. Siksi kaikki nopeudet muunnetaan yksikköön $\text{m/s}$, ja suurin valitaan. Taulukon suurin lukuarvo $66{,}0$ ei kerro mitään, koska se on eri yksikössä kuin muut.
 **Kaava:** $$\begin{aligned} 1\,\text{solmu} &= 1{,}852\,\text{km/h} \\ 1\,\text{km/h} &= \dfrac{1000\,\text{m}}{3600\,\text{s}} \\ v &= n\cdot 1{,}852\,\text{km/h} \\ &= n\cdot 1{,}852\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} \end{aligned}$$ Tässä $n$ on solmujen määrä.
-**Muunnokset:** Pikalaiva $$\begin{aligned} &38{,}0\cdot1{,}852\,\text{km/h} \\ &= 70{,}38\,\text{km/h} \end{aligned}$$, kalastusvene $$\begin{aligned} &12{,}0\cdot1{,}852\,\text{km/h} \\ &= 22{,}22\,\text{km/h} \end{aligned}$$. Pyöräilijä on jo yksikössä $\text{m/s}$.
-**Sijoitus:** pikalaiva $70{,}38\,\text{km/h} = 70{,}38\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 19{,}55\,\text{m/s}$; juna $66{,}0\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 18{,}33\,\text{m/s}$; kalastusvene $22{,}22\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 6{,}17\,\text{m/s}$; pyöräilijä $9{,}0\,\text{m/s}$. Nopeusjärjestys on pikalaiva, juna, pyöräilijä, kalastusvene.
+**Muunnokset:** Pikalaiva $$\begin{aligned} &38{,}0\cdot1{,}852\,\text{km/h} \\ &= 70{,}376\,\text{km/h} \end{aligned}$$, kalastusvene $$\begin{aligned} &12{,}0\cdot1{,}852\,\text{km/h} \\ &= 22{,}22\,\text{km/h} \end{aligned}$$. Pyöräilijä on jo yksikössä $\text{m/s}$.
+**Sijoitus:** pikalaiva $70{,}376\,\text{km/h} = 70{,}376\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 19{,}549\,\text{m/s}$; juna $66{,}0\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 18{,}33\,\text{m/s}$; kalastusvene $22{,}22\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 6{,}17\,\text{m/s}$; pyöräilijä $9{,}0\,\text{m/s}$. Nopeusjärjestys on pikalaiva, juna, pyöräilijä, kalastusvene.
 **Vastaus:** nopein on pikalaiva, $19{,}5\,\text{m/s}$, kolme merkitsevää numeroa kuten lähtöarvossa $38{,}0$ solmua; muunnoskerroin $1{,}852$ on tarkka.
 **Järkevyys:** Pikalaiva kulkee tunnissa $70\,\text{km}$ ja juna $66\,\text{km}$, joten laiva on vähän nopeampi. Pyöräilijän $9{,}0\,\text{m/s}$ on noin $32\,\text{km/h}$, mikä on alle kummankin.
 
@@ -172,7 +172,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Periaate:** Kuva on mittakaavassa, joten kilometrit muuttuvat kuvapisteiksi jakamalla Kuun halkaisijalla. Suhde $N$ on kuvapisteiden määrä jaettuna yhden näytön leveydellä.
 **Kaava:** $$\begin{aligned} N &= \dfrac{a}{D}\cdot\dfrac{1\,\text{px}}{W} \end{aligned}$$
 **Muunnokset:** Matka kilometreinä: $a = 30{,}07\,\text{AU} = 30{,}07\cdot 1{,}496\cdot10^{8}\,\text{km} = 4{,}498\cdot10^{9}\,\text{km}$. Jokainen $3474\,\text{km}$ on yksi kuvapiste, joten kuvapisteitä on $$\begin{aligned} &4{,}498\cdot10^{9}\,\text{km} : 3474\,\text{km} \\ &= 1{,}295\cdot10^{6} \end{aligned}$$.
-**Sijoitus:** $N = \dfrac{1{,}295\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674{,}4$
+**Sijoitus:** $N = \dfrac{1{,}2949\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674{,}4$
 **Vastaus:** noin $674{,}4$-kertainen eli $674{,}4$ näytön leveyttä, neljä merkitsevää numeroa kuten tiedoissa $30{,}07\,\text{AU}$, $1{,}496\cdot10^{8}\,\text{km}$ ja $3474\,\text{km}$; näytön leveys $1920\,\text{px}$ on tarkka luku eikä rajoita.
 **Järkevyys:** Neptunus on noin 1,3 miljoonan kuvapisteen päässä, ja 1,3 miljoonaa jaettuna kahdella tuhannella on noin 650. Tulos on samaa suuruusluokkaa. Matkaa ei siis näe kuvassa yhdellä vilkaisulla, vaan sitä on vieritettävä satojen näytönleveyksien verran.
 
@@ -213,7 +213,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Muunnokset:** Kilowattitunnin paikalle kirjoitetaan $1000\,\text{W}\cdot3600\,\text{s}$, eli $1\,\text{kWh} = 3{,}6\,\text{MJ}$. $E_\text{A} = 0{,}65\cdot1000\,\text{W}\cdot3600\,\text{s} = 2{,}34\cdot10^{6}\,\text{J}$, $E_\text{B} = 2{,}20\cdot10^{6}\,\text{J}$ ja $P_\text{B} = 0{,}100\cdot1000\,\text{W} = 100\,\text{W}$. Sekunnit muunnetaan tunneiksi, $1\,\text{h} = 3600\,\text{s}$.
 **Sijoitus:** $t_\text{A} = \dfrac{2{,}34\cdot10^{6}\,\text{J}}{85{,}0\,\text{W}} = 2{,}753\cdot10^{4}\,\text{s} = 7{,}647\,\text{h}$ ja $t_\text{B} = \dfrac{2{,}20\cdot10^{6}\,\text{J}}{100\,\text{W}} = 2{,}20\cdot10^{4}\,\text{s} = 6{,}111\,\text{h}$. Erotus $7{,}647\,\text{h} - 6{,}111\,\text{h} = 1{,}54\,\text{h} \approx 1{,}5\,\text{h}$
 **Vastaus:** virtalähde A toimii kauemmin, noin $1{,}5\,\text{h}$, kaksi merkitsevää numeroa kuten energiassa $0{,}65\,\text{kWh}$. Virtalähteen B energia on vain $0{,}61\,\text{kWh}$, ja sen teho on suurempi. Väite ei siis ole oikein.
-**Järkevyys:** Virtalähteen A energia $650\,\text{Wh}$ jaettuna tehon $85\,\text{W}$ arviolla $90\,\text{W}$ antaa noin $7\,\text{h}$. Virtalähteen B energia on $2{,}2:3{,}6 = 0{,}61\,\text{kWh}$, ja $610\,\text{Wh} : 100\,\text{W}$ on noin $6\,\text{h}$.
+**Järkevyys:** Virtalähteen A energia $650\,\text{Wh}$ jaettuna teholla $90\,\text{W}$ (tehon $85\,\text{W}$ pyöristetty arvo) antaa noin $7\,\text{h}$. Virtalähteen B energia on $2{,}2:3{,}6 = 0{,}61\,\text{kWh}$, ja $610\,\text{Wh} : 100\,\text{W}$ on noin $6\,\text{h}$.
 
 ## fy1-2-L1-10
 **Annettu:** taulukosta (MAFY-taulukko, Aurinkokunta) Kuun keskietäisyys Maasta $s = 384\,400\,\text{km}$; valon nopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$
@@ -292,7 +292,7 @@ $$\begin{aligned}
 
 **Arvio päässä.** $c \approx 3\cdot10^{8}\,\text{m/s}$ ja $f \approx 3\cdot10^{9}\,\text{1/s}$ antavat $s \approx 10^{-1}\,\text{m}$.
 
-**Tarkempi lasku.** $t = \tfrac{1}{f} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \dfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}}$, eli $s = 0{,}0937\,\text{m}$, siis $9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
+**Tarkempi lasku.** Suuruusluokan raja on noin 3 (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). $t = \tfrac{1}{f} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \dfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}}$, eli $s = 0{,}0937\,\text{m}$, siis $9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 

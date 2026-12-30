@@ -7,7 +7,10 @@
       "text": "A ball is released from rest, and air resistance is ignored. What is the speed of the ball when $3.0\\,\\text{s}$ have passed since the start of the fall?",
       "answer": 29.43,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.27, "feedback": "You divided the acceleration by the time. How does the speed change as time passes?"}
+      ]
     },
     {
       "id": "fy1-6-L1-02",
@@ -16,7 +19,10 @@
       "figure": "fy1-6/apple",
       "answer": 7.848,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.1392, "feedback": "This is the height of the fall. The question asks for the speed."}
+      ]
     },
     {
       "id": "fy1-6-L1-03",
@@ -24,7 +30,11 @@
       "text": "On the surface of the Moon the acceleration of free fall is $1.62\\,\\text{m/s}^2$. An astronaut drops a stone, which falls from rest for $4.0\\,\\text{s}$. What is the speed of the stone after this time?",
       "answer": 6.48,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39.24, "feedback": "You used the Earth's gravitational acceleration. Where is the stone falling?"},
+        {"value": 12.96, "feedback": "This is the distance the stone has fallen. The question asks for the speed."}
+      ]
     },
     {
       "id": "fy1-6-L1-04",
@@ -40,7 +50,11 @@
       "text": "On Mars the acceleration of free fall is $3.71\\,\\text{m/s}^2$. An object falls on Mars from rest for $6.0\\,\\text{s}$, and air resistance is ignored. What is the speed of the object?",
       "answer": 22.26,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 58.86, "feedback": "You used the Earth's gravitational acceleration. This task is on Mars."},
+        {"value": 66.78, "feedback": "This is the distance fallen. The question asks for the speed."}
+      ]
     },
     {
       "id": "fy1-6-L1-06",
@@ -98,7 +112,7 @@
           "feedback": "The speed is not constant but increases: it is given by $v = g\\,t$. The number $9.8\\,\\text{m/s}^2$ is the size of the increase in speed per second, not the speed itself."
         },
         {
-          "text": "The object falls $9.8\\,\\text{m}$ farther every second.",
+          "text": "The object falls $9.8\\,\\text{m}$ every second.",
           "feedback": "The unit of the slope is $\\text{m/s}^2$, not metres. It tells the change in speed, not the distance travelled. The distance grows by more and more each second, because the speed increases."
         },
         {
@@ -116,15 +130,18 @@
       ],
       "answer": 35.316,
       "unit": "km/h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.725, "feedback": "You converted the unit the wrong way. Is the number in km/h larger or smaller than the number in m/s?"}
+      ]
     },
     {
       "id": "fy1-6-L1-09",
       "level": 1,
-      "text": "An astronaut drops a hammer from rest on the surface of the Moon. There is no air resistance. Look up the free-fall acceleration on the surface of the Moon in the MAFY table (mafytaulukot.fi). What is the speed of the hammer $3.0\\,\\text{s}$ after the drop begins?",
+      "text": "An astronaut drops a hammer from rest on the surface of the Moon. There is no air resistance. Look up the free-fall acceleration on the surface of the Moon in the MAFY table (mafytaulukot.fi). After how many seconds is the speed of the hammer $4.0\\,\\text{m/s}$?",
       "lookup": "MAFY",
-      "answer": 4.866,
-      "unit": "m/s",
+      "answer": 2.466,
+      "unit": "s",
       "tolerance": 0.04,
       "hints": [
         "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
@@ -170,7 +187,11 @@
       "text": "A ball is released from rest and hits the ground at a speed of $12.0\\,\\text{m/s}$. Air resistance is ignored. How long did the ball fall?",
       "answer": 1.223242,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 117.72, "feedback": "You multiplied the speed by the acceleration. Solve $v = gt$ for the time."},
+        {"value": 0.8175, "feedback": "You divided the wrong way round. Check the unit of the result."}
+      ]
     },
     {
       "id": "fy1-6-L2-02",
@@ -179,7 +200,11 @@
       "figure": "fy1-6/two-planets",
       "answer": 2.5,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5, "feedback": "The planets have different accelerations. First read A's speed, then find the same speed on B's line."},
+        {"value": 10, "feedback": "You turned the ratio upside down. On which planet does the body reach the same speed sooner?"}
+      ]
     },
     {
       "id": "fy1-6-L2-03",
@@ -187,7 +212,10 @@
       "text": "The speed of a falling object is $12.0\\,\\text{m/s}$ at some moment, and there is no air resistance. How large is the speed $1.50\\,\\text{s}$ later?",
       "answer": 26.715,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 14.715, "feedback": "This is the change in speed. The body already had a speed."}
+      ]
     },
     {
       "id": "fy1-6-L2-04",
@@ -292,7 +320,7 @@
     {
       "id": "fy1-6-L2-07",
       "level": 2,
-      "text": "Students measure the acceleration of free fall with two light gates placed one below the other vertically. The speed of an object $5.0\\,\\text{cm}$ long, dropped from rest, is obtained at each gate from the length of the object and the time $\\Delta t_\\text{light}$ for which the light is blocked.\n\nThe moment of the drop is not known accurately, but a clock measures the moments $t$ when the blocking of the light is halfway in time. At that moment the speed of the object equals its average speed during the blocking.\n\nCalculate the acceleration of free fall from the measurements in the table. Explain why $g$ can be obtained from the speeds at the two gates even though the moment of the drop is not known.",
+      "text": "Students measure the acceleration of free fall with two light gates placed one below the other vertically. The speed of an object $5.0\\,\\text{cm}$ long, dropped from rest, is obtained at each gate from the length of the object and the time $\\Delta t_\\text{light}$ for which the light is blocked.\n\nThe moment of the drop is not known accurately, but a clock records, for each gate, the time $t$ at the midpoint of the interval during which the light is blocked. At that moment the speed of the object equals its average speed during the blocking.\n\nCalculate the acceleration of free fall from the measurements in the table. Explain why $g$ can be obtained from the speeds at the two gates even though the moment of the drop is not known.",
       "figure": "fy1-6/light-gates",
       "kind": [
         "data",
@@ -320,7 +348,10 @@
             "0.575"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 7.83392, "feedback": "You divided the speed at one gate by the clock reading. The release time is unknown, so use differences between the two gates."}
+      ]
     },
     {
       "id": "fy1-6-L2-08",
@@ -363,7 +394,7 @@
           "feedback": "This is a common misconception. A heavier ball does not fall faster: the acceleration of free fall $g$ is an experimental result, and it is the same for all objects when there is no air resistance."
         },
         {
-          "text": "The acceleration of free fall $g$ is the same for all objects without air resistance, so the speed $v = g\\,t$ does not depend on mass.",
+          "text": "In a vacuum $g$ is the same for all objects, so the speed $v = g\\,t$ does not depend on mass.",
           "feedback": "Correct: the speed grows by the same amount every second, $g$, regardless of mass, so the balls are equally fast at every moment.",
           "correct": true
         },
@@ -378,9 +409,9 @@
     {
       "id": "fy1-6-L3-01",
       "level": 3,
-      "text": "In a vacuum chamber two balls with masses $0.50\\,\\text{kg}$ and $4.0\\,\\text{kg}$ are dropped from rest at the same time. How many times as large is the speed of the heavier ball as the speed of the lighter ball when $1.5\\,\\text{s}$ have passed since the start of the fall?",
-      "answer": 1.0,
-      "unit": "",
+      "text": "In a vacuum chamber two balls with masses $0.50\\,\\text{kg}$ and $4.0\\,\\text{kg}$ are dropped from rest. The heavier ball is released $0.50\\,\\text{s}$ after the lighter one. How much greater is the speed of the lighter ball when the heavier one has fallen for $1.5\\,\\text{s}$? Does the difference change as the fall continues?",
+      "answer": 4.905,
+      "unit": "m/s",
       "tolerance": 0.02
     },
     {
@@ -389,7 +420,10 @@
       "text": "An unknown planet has no atmosphere. There the speed of a stone dropped from rest is $14.8\\,\\text{m/s}$ after $4.0\\,\\text{s}$. After how many seconds from the start of the fall is the speed of the stone $30.0\\,\\text{m/s}$?",
       "answer": 8.108108,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.0581, "feedback": "You used the Earth's gravitational acceleration. Find this planet's acceleration from the data."}
+      ]
     },
     {
       "id": "fy1-6-L3-03",
@@ -397,12 +431,15 @@
       "text": "A ball is dropped from rest in air, and its speed is measured to be $25.0\\,\\text{m/s}$ after $3.00\\,\\text{s}$. By how many $\\text{m/s}$ is the speed smaller than the speed the ball would have in free fall without air resistance?",
       "answer": 4.43,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 29.43, "feedback": "This is the speed without air resistance. The question asks how much smaller the measured speed is."}
+      ]
     },
     {
       "id": "fy1-6-L3-04",
       "level": 3,
-      "text": "The speeds of two objects, a small ball and a coffee filter paper, were measured from a video at moments $t$ from the start of the fall. The objects were released from rest in air.\n\nDraw the $(t, v)$ graphs of both in the same coordinate system. At what point, and why, does the model $v = g\\,t$ stop being valid for the filter paper but not yet for the ball? By what percentage is the speed of the filter paper smaller than the speed given by the model at the moment $0.40\\,\\text{s}$?",
+      "text": "The speeds of two objects, a small ball and a coffee filter paper, were measured from a video at moments $t$ from the start of the fall. The objects were released from rest in air.\n\nDraw the $(t, v)$ graphs of both in the same coordinate system. At what point, and why, does the model $v = g\\,t$ stop being valid for the filter paper but not yet for the ball? The model stops being valid when the measured speed deviates from the speed given by the model by more than $5\\,\\%$. By what percentage is the speed of the filter paper smaller than the speed given by the model at the moment $0.40\\,\\text{s}$?",
       "kind": [
         "data",
         "graph",
@@ -455,7 +492,11 @@
             "1.50"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 37.9135, "feedback": "This tells what share of the model speed the paper has. The question asks how much smaller it is."},
+        {"value": 163.758, "feedback": "You compared the difference with the paper's speed. Which value is the reference in “smaller than”?"}
+      ]
     },
     {
       "id": "fy1-6-L3-05",
@@ -489,7 +530,10 @@
             "24.5"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.5, "feedback": "This is how long the body had been falling at the first measurement. Compare it with the clock reading."}
+      ]
     }
   ]
 }

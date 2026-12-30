@@ -41,5 +41,12 @@
       "term": "tunneloituminen",
       "explain": "Elektroni voi löytyä ohuen esteen takaa, vaikka sen energia ei riitä esteen yli."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-emissio": "Atomi lähettää tai ottaa fotonin. Sen energia on kahden tason ero.",
+    "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy2-teho": "Teho on energia jaettuna ajalla: $P = \\tfrac{E}{t}$.",
+    "card:fy8-puolijohde": "Puolijohteen energia-aukko määrää LEDin valon värin.",
+    "card:fy8-seisova-aalto": "Pienessä tilassa elektronilla voi olla vain tietyt energiat."
+  }
 }

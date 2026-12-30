@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: cdf30d1f28121f1a
-SCOPE: delta numbers from 934ed52fd84979e7 base a2442fe
+CONTENT-HASH: fd00843ffe4e9300
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- content/en/FY6/fy6-4/exercises/solutions.md:110 — in display LaTeX, "$R_1 / 2$" could be $\tfrac{R_1}{2}$ like the rest of the chain (style).
+None.
 
 ## Checked
-- Hash cdf30d1f28121f1a at the start and at the end.
-- The delta only removes the "$\Sigma I = 0 \Rightarrow$" and "$\Sigma U = 0 \Rightarrow$" prefixes from the twelve Formula blocks. Each block now opens with the lesson's principle row ($I = I_1 + I_2$, $U = U_1 + U_2$, $U = R_1 I + R_{23} I$). My earlier Polish item about the hidden sign convention is therefore resolved, and the chapter no longer relies on Kirchhoff's laws.
-- Every row that remains is unchanged algebra that I derived in the previous round. Each final symbolic form is still the one substituted below it. No Substitution, Answer or exercises.json number changed.
-- answers.py (shared with fi) recomputed in one script with my own formulas: all 19 answers agree.
-- No $\Sigma$ is left anywhere in solutions.md.
+- Delta review: judged only the changed line of L2-07 in the context of its task and solution; the other solutions were not read again.
+- Ratios U : I recomputed from the table: 24.10, 24.10, 24.29, 24.02 and 24.15 Ω; the one-decimal values in the solution are right.
+- Sum of the shown ratios 120.7 Ω, and 120.7 Ω : 5 = 24.14 Ω: the corrected mean now agrees with its own division (24.13 Ω, the old value, is the mean of the unrounded ratios).
+- 1 : 24.14 Ω − 1 : 60 Ω = 0.02476 1/Ω, so R_x = 40.4 Ω; the unrounded route also gives 40.4 Ω.
+- Answer 40 Ω (two significant figures), the field value 40.4 Ω and the 3 % tolerance still hold, and answers.py gives the same value.
+- The rest of the solution (24.1 Ω, check 60 Ω · 40.4 Ω : 100.4 Ω = 24.1 Ω) agrees with the corrected line.
+- The corrected numbers are the same as in the Finnish solution.
+- The two teacher-approved figures (task-parallel, task-mixed) do not belong to the corrected task; no change in them to judge.
+- Hash the same at the start and at the end.

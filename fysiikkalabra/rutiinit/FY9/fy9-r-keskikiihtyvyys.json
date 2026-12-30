@@ -1,0 +1,371 @@
+{
+ "v": 1,
+ "id": "fy9-r-keskikiihtyvyys",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-liike"
+ ],
+ "taito": "keskikiihtyvyys",
+ "siemen": 20261402,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kk-levosta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keskusta",
+     "alue": {
+      "v": [
+       "5.00",
+       "14.0"
+      ],
+      "dt": [
+       "6.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "kampus",
+     "alue": {
+      "v": [
+       "5.00",
+       "14.0"
+      ],
+      "dt": [
+       "6.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "asema",
+     "alue": {
+      "v": [
+       "5.00",
+       "14.0"
+      ],
+      "dt": [
+       "6.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / dt",
+    "yksikko": "m/s^2",
+    "sn": [
+     "v",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kk-levosta-kaanteinen",
+     "kaava": "dt / v"
+    },
+    {
+     "id": "kk-levosta-kerto",
+     "kaava": "v * dt"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.3",
+    "vastaus <= 1.5"
+   ],
+   "kuva": "pics/fy9/fy9-liike-hero.webp"
+  },
+  {
+   "id": "kk-kmh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "km/h",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keskusta",
+     "alue": {
+      "v": [
+       "30.0",
+       "50.0"
+      ],
+      "dt": [
+       "8.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "kampus",
+     "alue": {
+      "v": [
+       "30.0",
+       "50.0"
+      ],
+      "dt": [
+       "8.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "asema",
+     "alue": {
+      "v": [
+       "30.0",
+       "50.0"
+      ],
+      "dt": [
+       "8.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / dt",
+    "yksikko": "m/s^2",
+    "sn": [
+     "v",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kk-kmh-ei-ms",
+     "kaava": "v / dt"
+    },
+    {
+     "id": "kk-kmh-kaanteinen",
+     "kaava": "dt / v"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.4",
+    "vastaus <= 1.3"
+   ],
+   "kuva": "pics/fy9/fy9-liike-hero.webp"
+  },
+  {
+   "id": "kk-muutos",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v0": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "v0": [
+       "10.0",
+       "18.0"
+      ],
+      "v": [
+       "28.0",
+       "33.0"
+      ],
+      "dt": [
+       "5.00",
+       "12.0"
+      ]
+     }
+    },
+    {
+     "id": "moottoripyora",
+     "alue": {
+      "v0": [
+       "12.0",
+       "18.0"
+      ],
+      "v": [
+       "28.0",
+       "33.0"
+      ],
+      "dt": [
+       "3.00",
+       "7.00"
+      ]
+     }
+    },
+    {
+     "id": "juna",
+     "alue": {
+      "v0": [
+       "10.0",
+       "18.0"
+      ],
+      "v": [
+       "28.0",
+       "35.0"
+      ],
+      "dt": [
+       "30.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(v - v0) / dt",
+    "yksikko": "m/s^2",
+    "sn": [
+     "v0",
+     "v",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kk-muutos-unohdus-v0",
+     "kaava": "v / dt"
+    },
+    {
+     "id": "kk-muutos-summa",
+     "kaava": "(v + v0) / dt"
+    }
+   ],
+   "rajoitteet": [
+    "v - v0 >= 10",
+    "vastaus <= 6"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kk-levosta",
+   "syote": {
+    "v": "10.0",
+    "dt": "8.00"
+   },
+   "vastaus": "1.25"
+  },
+  {
+   "variantti": "kk-levosta",
+   "syote": {
+    "v": "5.00",
+    "dt": "12.0"
+   },
+   "vastaus": "0.417"
+  },
+  {
+   "variantti": "kk-levosta",
+   "syote": {
+    "v": "14.0",
+    "dt": "20.0"
+   },
+   "vastaus": "0.700"
+  },
+  {
+   "variantti": "kk-levosta",
+   "syote": {
+    "v": "8.00",
+    "dt": "7.00"
+   },
+   "vastaus": "1.14"
+  },
+  {
+   "variantti": "kk-kmh",
+   "syote": {
+    "v": "36.0",
+    "dt": "10.0"
+   },
+   "vastaus": "1.00"
+  },
+  {
+   "variantti": "kk-kmh",
+   "syote": {
+    "v": "30.0",
+    "dt": "20.0"
+   },
+   "vastaus": "0.417"
+  },
+  {
+   "variantti": "kk-kmh",
+   "syote": {
+    "v": "50.0",
+    "dt": "12.0"
+   },
+   "vastaus": "1.16"
+  },
+  {
+   "variantti": "kk-kmh",
+   "syote": {
+    "v": "45.0",
+    "dt": "10.0"
+   },
+   "vastaus": "1.25"
+  },
+  {
+   "variantti": "kk-muutos",
+   "syote": {
+    "v0": "15.0",
+    "v": "30.0",
+    "dt": "6.00"
+   },
+   "vastaus": "2.50"
+  },
+  {
+   "variantti": "kk-muutos",
+   "syote": {
+    "v0": "10.0",
+    "v": "28.0",
+    "dt": "12.0"
+   },
+   "vastaus": "1.50"
+  },
+  {
+   "variantti": "kk-muutos",
+   "syote": {
+    "v0": "18.0",
+    "v": "35.0",
+    "dt": "70.0"
+   },
+   "vastaus": "0.243"
+  },
+  {
+   "variantti": "kk-muutos",
+   "syote": {
+    "v0": "12.0",
+    "v": "31.0",
+    "dt": "7.00"
+   },
+   "vastaus": "2.71"
+  }
+ ]
+}

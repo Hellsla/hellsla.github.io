@@ -17,5 +17,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "In the equation of motion, choose downwards as the positive direction.",
+    "card:fy4-newtonin-ensimmainen-laki": "When the forces cancel, the velocity does not change.",
+    "card:fy4-tangentin-kulmakerroin": "The slope of the tangent to the $(t, v)$ graph is the falling object's acceleration.",
+    "card:fy4-paino": "The weight $G = mg$ is the downward force on a falling object."
+  }
 }

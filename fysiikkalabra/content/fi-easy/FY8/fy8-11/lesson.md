@@ -9,9 +9,9 @@
 ## Ydinajatus
 
 ### Raskaat ytimet jakautuvat, kevyet yhtyvät
-Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massavajeesta. Kun sidosenergia jaetaan nukleonien määrällä, saadaan **sidosenergia nukleonia kohti** $\tfrac{E_\text{B}}{A}$. Nukleoni on protoni tai neutroni. Sidosenergia nukleonia kohti kertoo, kuinka tiukasti ytimen protonit ja neutronit ovat keskimäärin sitoutuneet toisiinsa. Kuvaajan huippu on raudan ja nikkelin kohdalla, noin $8{,}8\,\text{MeV}$. Energiaa vapautuu aina, kun ydinreaktion tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden. Siksi raskas ydin voi vapauttaa energiaa jakautumalla kahdeksi keskiraskaaksi ytimeksi. Myös kevyet ytimet voivat vapauttaa energiaa yhtymällä raskaammaksi ytimeksi. Molemmissa reaktioissa siirrytään kuvaajalla ylöspäin, ja se näkyy massan pienenemisenä.
+Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massavajeesta. Kun sidosenergia jaetaan nukleonien määrällä, saadaan **sidosenergia nukleonia kohti** $\tfrac{E_\text{B}}{A}$. Nukleoni on protoni tai neutroni. Sidosenergia nukleonia kohti kertoo, kuinka tiukasti ytimen protonit ja neutronit ovat keskimäärin sitoutuneet toisiinsa. Kuvaajan huippu on raudan ja nikkelin kohdalla, noin $8{,}8\,\text{MeV}$. Jos protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissiossa), energiaa vapautuu, kun ydinreaktion tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden. Siksi raskas ydin voi vapauttaa energiaa jakautumalla kahdeksi keskiraskaaksi ytimeksi. Myös kevyet ytimet voivat vapauttaa energiaa yhtymällä raskaammaksi ytimeksi. Molemmissa reaktioissa siirrytään kuvaajalla ylöspäin, ja se näkyy massan pienenemisenä.
 
-<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun funktiona. Massaluku on nollasta 240:een. Pisteet on laskettu atomimassoista: deuterium 1,1, helium-4 7,1, hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä nousee jyrkästi kevyillä ytimillä. Se on korkeimmillaan raudan kohdalla ja laskee loivasti raskaita ytimiä kohti. Vasemmalla nuoli kulkee kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli kulkee uraanista viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio." style="max-width:100%;font-size:24px">
+<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun funktiona. Massaluku on nollasta 240:een. Pisteet on laskettu atomimassoista: deuterium 1,1, helium-4 7,1, hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä nousee jyrkästi kevyillä ytimillä. Se on korkeimmillaan raudan ja nikkelin kohdalla ja laskee loivasti raskaita ytimiä kohti. Vasemmalla nuoli kulkee kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli kulkee uraanista viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio." style="max-width:100%;font-size:24px">
   <line x1="163.5" y1="318" x2="163.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="230.5" y1="318" x2="230.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="298" y1="318" x2="298" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -58,7 +58,7 @@ Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massav
   <circle cx="102.5" cy="144" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="112.5" y="157.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{4}\text{He}$</div></foreignObject>
   <circle cx="116" cy="129" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="126" y="90.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{12}\text{C}$</div></foreignObject>
+  <foreignObject x="134" y="126.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{12}\text{C}$</div></foreignObject>
   <circle cx="190.5" cy="102" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="161.5" y="59.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{56}\text{Fe}$</div></foreignObject>
   <circle cx="251" cy="108.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
@@ -76,7 +76,7 @@ Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massav
 ```pysahdy
 Miksi rauta-56-ytimen halkaiseminen tai kahden rauta-56-ytimen yhdistäminen ei vapauta energiaa?
 ---
-Rauta-56 on kuvaajan huipulla. Kun se halkaistaan tai yhdistetään toisen rautaytimen kanssa, tuotteet ovat kuvaajalla alempana ja niiden nukleonit ovat heikommin sidottuja. Reaktio tarvitsee energiaa eikä vapauta sitä.
+Rauta-56 on aivan kuvaajan huipun lähellä. Kun se halkaistaan tai yhdistetään toisen rautaytimen kanssa, tuotteet ovat kuvaajalla alempana ja niiden nukleonit ovat heikommin sidottuja. Reaktio tarvitsee energiaa eikä vapauta sitä.
 ```
 
 ### Fissio
@@ -123,7 +123,7 @@ $N_2 = 1000 \cdot 0{,}8^2 = 640$. Neutroneja on joka sukupolvessa vähemmän, jo
 ```
 
 ### Ydinreaktori
-**Ydinreaktori** on laite, jossa ketjureaktio pidetään hallitusti kriittisenä, $k = 1$. Polttoaineena on uraanidioksidia, jossa uraani-235:n osuutta on kasvatettu eli rikastettu luonnon $0{,}7\,\%$:sta noin $3$–$5\,\%$:iin. Fissiossa syntyvät neutronit ovat nopeita, mutta uraani-235 jakautuu paljon todennäköisemmin hitaan neutronin osuessa. Siksi reaktorissa on **hidastinta**, kevytvesireaktorissa tavallista vettä: neutronit menettävät energiaansa törmäillessään vesimolekyylien vetyytimiin. Sama vesi toimii jäähdytteenä, joka kuljettaa lämmön pois. **Säätösauvat** sisältävät ainetta, kuten booria, joka absorboi neutroneja. Kun sauvoja työnnetään syvemmälle, kasvukerroin pienenee.
+**Ydinreaktori** on laite, jossa ketjureaktio pidetään hallitusti kriittisenä, $k = 1$. Polttoaineena on uraanidioksidia, jossa uraani-235:n osuutta on kasvatettu eli rikastettu luonnon $0{,}7\,\%$:sta noin $3$–$5\,\%$:iin. Fissiossa syntyvät neutronit ovat nopeita, mutta uraani-235 jakautuu paljon todennäköisemmin hitaan neutronin osuessa. Siksi reaktorissa on **hidastinta**, kevytvesireaktorissa tavallista vettä: neutronit menettävät energiaansa törmäillessään vesimolekyylien vety-ytimiin. Sama vesi toimii jäähdytteenä, joka kuljettaa lämmön pois. **Säätösauvat** sisältävät ainetta, kuten booria, joka absorboi neutroneja. Kun sauvoja työnnetään syvemmälle, kasvukerroin pienenee.
 
 Reaktoria pystytään säätämään, koska pieni osa neutroneista vapautuu vasta sekuntien kuluttua. Uraani-235:llä tämä osuus on noin $0{,}65\,\%$. Nämä **viivästyneet neutronit** vapautuvat fissiotuotteiden hajoamisesta. Ne hidastavat ketjun muutoksia niin paljon, että säätösauvat ehtivät reagoida. Ydinvoimalassa reaktorin lämpö tuottaa höyryä, joka pyörittää turbiinia ja generaattoria kuten muissakin lämpövoimaloissa.
 
@@ -134,7 +134,7 @@ Reaktoria pystytään säätämään, koska pieni osa neutroneista vapautuu vast
   <foreignObject x="205" y="315.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{höyrystin}$</div></foreignObject>
   <foreignObject x="442" y="113.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{turbiini}$</div></foreignObject>
   <foreignObject x="421" y="235.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{generaattori}$</div></foreignObject>
-  <foreignObject x="452" y="321.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{merivesi}$</div></foreignObject>
+  <foreignObject x="452" y="335.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{merivesi}$</div></foreignObject>
 </svg>
 
 ### Fuusio
@@ -144,11 +144,13 @@ $$
 $$
 Ytimet ovat positiivisesti varattuja ja hylkivät toisiaan. Ne pääsevät vahvan vuorovaikutuksen ulottuville vain törmätessään hyvin suurella nopeudella. Siksi polttoaine on kuumennettava plasmaksi, jonka lämpötila on noin $1{,}5 \cdot 10^{8}\,\text{K}$. Plasma on kuuma kaasu, jossa atomit ovat hajonneet ioneiksi ja elektroneiksi. Auringon ytimessä vety fuusioituu heliumiksi noin $1{,}5 \cdot 10^{7}\,\text{K}$:n lämpötilassa. Siellä valtava tiheys ja tunneloituminen (luku *Laser ja kvanttirakenteet*) auttavat ytimiä yhtymään.
 
-<svg data-fig="fuusio" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva, ei mittakaavassa: deuteriumin ja tritiumin fuusio. Vasemmalla on deuteriumydin, jossa on yksi protoni ja yksi neutroni. Siinä on myös tritiumydin, jossa on yksi protoni ja kaksi neutronia. Ytimet lähestyvät toisiaan suurella nopeudella, vaikka niiden positiiviset varaukset hylkivät toisiaan. Oikealla ytimistä on syntynyt helium-4-ydin ja vapaa neutroni. Samalla vapautuu energiaa 17{,}6 megaelektronivolttia." style="max-width:100%;font-size:24px">
+<svg data-fig="fuusio" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva, ei mittakaavassa: deuteriumin ja tritiumin fuusio. Vasemmalla on deuteriumydin, jossa on yksi protoni ja yksi neutroni. Vasemmalla on myös tritiumydin, jossa on yksi protoni ja kaksi neutronia. Ytimet lähestyvät toisiaan suurella nopeudella, vaikka niiden positiiviset varaukset hylkivät toisiaan. Oikealla ytimistä on syntynyt helium-4-ydin ja vapaa neutroni. Samalla vapautuu energiaa 17,6 megaelektronivolttia." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-11-fuusio.webp" x="2.5" y="0" width="597" height="328.4" preserveAspectRatio="none"/>
   <foreignObject x="53.5" y="201.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{2}\text{H}$</div></foreignObject>
   <foreignObject x="213.5" y="201.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{3}\text{H}$</div></foreignObject>
   <foreignObject x="96" y="71.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{hylkivät}$</div></foreignObject>
+  <foreignObject x="110.5" y="111.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="161.5" y="111.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="377.5" y="201.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{4}\text{He}$</div></foreignObject>
   <foreignObject x="530" y="63.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$n$</div></foreignObject>
   <foreignObject x="233.5" y="281.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$Q = 17{,}6\,\text{MeV}$</div></foreignObject>
@@ -176,7 +178,7 @@ $$.
 
 Kuvassa ovat uraani-235:n fission massat ennen reaktiota ja sen jälkeen. Massa pienenee vain noin $0{,}08\,\%$, mutta se vastaa noin $173\,\text{MeV}$:n energiaa. Kun mukaan lasketaan fissiotuotteiden myöhemmät hajoamiset, yhdestä fissiosta vapautuu keskimäärin noin $200\,\text{MeV}$.
 
-<svg data-fig="massat" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva, ei mittakaavassa: vaaka. Vasemmassa kupissa on uraani-235-ydin ja neutroni, yhteensä 236{,}0526 atomimassayksikköä. Oikeassa kupissa ovat reaktion tuotteet barium-141, krypton-92 ja kolme neutronia, yhteensä 235{,}8666 atomimassayksikköä. Vasen puoli on raskaampi. Massojen erotus 0{,}1860 atomimassayksikköä vapautuu energiana Q, noin 173 megaelektronivolttia." style="max-width:100%;font-size:24px">
+<svg data-fig="massat" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva, ei mittakaavassa: vaaka. Vasemmassa kupissa on uraani-235-ydin ja neutroni, yhteensä 236,0526 atomimassayksikköä. Oikeassa kupissa ovat reaktion tuotteet barium-141, krypton-92 ja kolme neutronia, yhteensä 235,8666 atomimassayksikköä. Vasen puoli on raskaampi. Massojen erotus 0,1860 atomimassayksikköä vapautuu energiana Q, noin 173 megaelektronivolttia." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-11-massat.webp" x="0" y="-1.2" width="600" height="367.5" preserveAspectRatio="none"/>
   <foreignObject x="43.5" y="249.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$236{,}0526\,\text{u}$</div></foreignObject>
   <foreignObject x="423.5" y="213.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$235{,}8666\,\text{u}$</div></foreignObject>
@@ -301,7 +303,7 @@ $$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Tulos on myös lähellä sidosenergiakuvaajasta saatavaa arviota: $236$ nukleonin sidosenergia nousee noin $0{,}9\,\text{MeV}$ nukleonia kohti, eli noin $210\,\text{MeV}$.
+**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Sama tulos saadaan sidosenergioista. Tuotteiden sidosenergia on $1174\,\text{MeV} + 783\,\text{MeV}$. Siitä vähennetään uraanin $1784\,\text{MeV}$, ja saadaan noin $173\,\text{MeV}$. Vapailla neutroneilla ei ole sidosenergiaa.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että fissiossa tai fuusiossa jokin osa ytimestä "muuttuu energiaksi", esimerkiksi että osa nukleoneista häviää. Nukleonien määrä kuitenkin säilyy: fissiossa ennen reaktiota on $236$ nukleonia ja sen jälkeen samoin $236$. Massa pienenee siksi, että tuotteiden nukleonit ovat tiukemmin sidottuja, ja suurempi sidosenergia tarkoittaa pienempää kokonaismassaa. Vapautunut energia on tuotteiden liike-energiaa ja säteilyä.

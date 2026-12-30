@@ -177,8 +177,8 @@ def symbolit():
             "viiva on plusnapa ja lyhyt paksu viiva miinusnapa; lamppu, ympyrä jonka sisällä on risti; vastus, suorakulmio; "
             "ampeerimittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja volttimittari, ympyrä "
             "jonka sisällä on V.")
-    f.line(306, 22, 306, 368, RULE, 1.5, "6 6")
-    rows = [62, 140, 218, 296, 344]
+    f.line(306, 22, 306, 378, RULE, 1.5, "6 6")
+    rows = [62, 140, 218, 296, 356]
     c1, c2 = 64, 362
     # column 1
     y = rows[0]; wire(f, [(c1 - 44, y), (c1 + 44, y)]); cell(f, c1, y, vertical=False, plus_first=True)
@@ -191,7 +191,7 @@ def symbolit():
     y = rows[0]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y); f.tex(416, y, r"\text{avoin kytkin}", "start")
     y = rows[1]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y, closed=True); f.tex(416, y, r"\text{suljettu kytkin}", "start")
     y = rows[2]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); f.tex(416, y, r"\text{johdin}", "start")
-    y = rows[3]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); wire(f, [(c2, y), (c2, y + 34)]); node(f, c2, y); f.tex(416, y, r"\text{liitoskohta}", "start")
+    y = rows[3]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); wire(f, [(c2, y), (c2, y + 22)]); node(f, c2, y); f.tex(416, y, r"\text{liitoskohta}", "start")
     y = rows[4]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); meter(f, c2, y, r"\text{V}"); f.tex(416, y, r"\text{volttimittari}", "start")
     return f.svg()
 
@@ -248,6 +248,7 @@ def jannite():
             "valoa ja lämpöä. Ylhäällä johto kulkee pariston plusnavasta lampun kylkeen, alhaalla johto palaa lampun kannasta pariston "
             "pohjaan, ja violetti nuoli näyttää, että sama varaus kiertää takaisin paristoon. Kaavakuva.")
     # the loop: + up and over to the lamp's side contact, the lamp's base back to the cell's bottom
+    f.circle(468, 120, 60, grad(f, "fy61-jannite-glow", HEAT_LIGHT, SAND_LIGHT))
     copper_wire(f, [(132, 56), (132, 26), (566, 26), (566, 161), (486, 161)], 7)
     copper_wire(f, [(132, 150), (132, 262), (468, 262), (468, 170)], 7)
     # the cell, standing
@@ -262,7 +263,6 @@ def jannite():
     f.tex(294, 74, r"1{,}5\,\text{J}\ \text{/}\ 1\,\text{C}", "middle", w=150)
     f.tex(294, 166, r"\text{energia}", "middle", HEAT)
     # the lamp with light rays
-    f.circle(468, 120, 60, grad(f, "fy61-jannite-glow", HEAT_LIGHT, SAND_LIGHT))
     f.circle(468, 120, 32, GLASS, INK, 2.5)
     f.path("M459,148 L459,120 L464,112 L468,120 L472,112 L477,120 L477,148", "none", HEAT, 2.2)
     f.rect(450, 148, 36, 26, IRON, INK, 2.5, rx=3)
@@ -303,6 +303,14 @@ def kaavio_malli():
     return f.svg()
 
 
+def open_lamp(f, cx, cy, r=20):
+    """lamp() without the white fill: the caller stops the wire at the circle."""
+    f.circle(cx, cy, r, "none", INK, W)
+    d = r * 0.7071
+    f.line(cx - d, cy - d, cx + d, cy + d, INK, 2.5)
+    f.line(cx - d, cy + d, cx + d, cy - d, INK, 2.5)
+
+
 def virhe_kaavio():
     """Etsi virhe: a student's diagram in which both leads of the lamp end at the + terminal, so the loop does not pass
     through the cell (the − terminal is left unconnected)."""
@@ -311,14 +319,15 @@ def virhe_kaavio():
             "johto kääntyy ylös ja liittyy pisteessä yläreunan johtoon pariston plusnavan yläpuolella. Pariston miinusnavasta lähtee "
             "lyhyt johto alas, ja se päättyy tyhjään.")
     L, R, T, B = 120, 490, 70, 260
-    wire(f, [(L, 150), (L, T), (R, T), (R, B), (200, B), (200, T)])
+    # no white fills (work queue 117.11): the wires stop at each symbol instead of being painted over
+    wire(f, [(L, 174), (L, T), (255.5, T)]); wire(f, [(264.5, T), (315.5, T)])
+    wire(f, [(324.5, T), (390, T)]); wire(f, [(430, T), (R, T), (R, B), (200, B), (200, T)])
     node(f, 200, T)
-    wire(f, [(L, 150), (L, 210)])
-    cell(f, L, 180, vertical=True, plus_first=True)
-    wire(f, [(L, 210), (L, 236)])
-    f.circle(L, 238, 4.5, WHITE, INK, 2.5)
-    switch(f, 260, 320, T, closed=True)
-    lamp(f, 410, T)
+    wire(f, [(L, 186), (L, 233)])
+    f.line(L - 24, 174, L + 24, 174, INK, 3); f.line(L - 11, 186, L + 11, 186, INK, 7)
+    f.circle(L, 238, 4.5, "none", INK, 2.5)
+    f.circle(260, T, 4.5, "none", INK, 2.5); f.circle(320, T, 4.5, "none", INK, 2.5)
+    open_lamp(f, 410, T)
     f.tex(L - 44, 164, "+", "middle", w=22); f.tex(L - 44, 200, "-", "middle", w=22)
     return f.svg()
 
@@ -344,12 +353,12 @@ def _choice(fid, label, kind):
 
 def valinta_a():
     return _choice("fy61-va", "Kytkentäkaavio. Vasemmassa reunassa paristo. Yläreunassa kaksi lampun merkkiä, ympyrät joissa on risti, peräkkäin. "
-                   "Alareunassa avoin kytkin. Kaikki ovat samassa suljetussa silmukassa.", "ok")
+                   "Alareunassa avoin kytkin. Kaikki ovat samassa silmukassa.", "ok")
 
 
 def valinta_b():
     return _choice("fy61-vb", "Kytkentäkaavio. Vasemmassa reunassa paristo. Yläreunassa kaksi suorakulmiota peräkkäin. Alareunassa avoin "
-                   "kytkin. Kaikki ovat samassa suljetussa silmukassa.", "resistors")
+                   "kytkin. Kaikki ovat samassa silmukassa.", "resistors")
 
 
 def valinta_c():
@@ -398,9 +407,25 @@ def lataus_kuvaaja():
     return f.svg()
 
 
+# --- task figures (teacher B 725): only the given situation ---
+def task_switch():
+    f = Fig("fy61-task-switch", 280, "Kytkentäkaavio: paristo, avoin kytkin ja lamppu yhdessä silmukassa. Kytkimen vipu on irti.")
+    wire(f, [(150, 126), (150, 60), (257.5, 60)]); wire(f, [(342.5, 60), (450, 60), (450, 118)])
+    wire(f, [(450, 162), (450, 220), (150, 220), (150, 144)])
+    f.line(124, 126, 176, 126, INK, 3); f.line(137, 144, 163, 144, INK, 7)
+    ang = math.radians(28)
+    f.line(262 + 4.5 * math.cos(ang), 60 - 4.5 * math.sin(ang), 262 + 76 * math.cos(ang), 60 - 76 * math.sin(ang), INK, W, cap="round")
+    f.circle(262, 60, 4.5, "none", INK, 2.5); f.circle(338, 60, 4.5, "none", INK, 2.5)
+    open_lamp(f, 450, 140, 22)
+    f.tex(114, 135, r"\text{paristo}", "end", w=110)
+    f.tex(300, 100, r"\text{kytkin}", "middle", w=100)
+    f.tex(486, 140, r"\text{lamppu}", "start", w=110)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "piiri": piiri, "johdin": johdin, "symbolit": symbolit, "kaavio": kaavio, "virta": virta, "jannite": jannite,
            "virta-kuvaaja": virta_kuvaaja, "kaavio-malli": kaavio_malli, "virhe-kaavio": virhe_kaavio, "lataus-kuvaaja": lataus_kuvaaja,
-           "valinta-a": valinta_a, "valinta-b": valinta_b, "valinta-c": valinta_c}
+           "valinta-a": valinta_a, "valinta-b": valinta_b, "valinta-c": valinta_c, "task-switch": task_switch}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",

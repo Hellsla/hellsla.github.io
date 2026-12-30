@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 981e0559e723dc36
+CONTENT-HASH: f1c1fbf63d6ce24c
 
 ## Blocking
 
 ## Polish
-- [Minor] experiment koe-1 panel — the "Initial state" row reads "galaxy: galaxy 1" and the sim's "Assumptions of the model and explanation" link sits above "Assumptions of the model", which looks like a duplicate. This is not part of the delta, so it can wait.
+- [Minor] simulation card (unchanged part) — two similar closed boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge or rename the first.
+- [Minor] for science: inquiry.json solution — "three significant figures, because the line passes through the grid point" treats a graph reading as that precise.
 
 ## Checked
-- Delta round 3: names.galaksi "galaksi" → "galaxy". I opened fy8-16-exp-koe-1-390-1 and -390-2 (Initial state, Varied, the readings table header and the galaxy selector label) and fy8-16-lab-1280 (the same panel on a laptop).
-- "galaxy" now shows in the Initial state line, the Varied line and the table header ("galaxy d (Mpc) Δλ (nm) z v (km/s)") in English. No Finnish word is left and nothing is clipped or overflowing.
-- The layout of the rest of the panel and the simulation survived the change.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: sim-390, figs 1-13 and 15, fig-row-1280; feedback and solution wording from the diff.

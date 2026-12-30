@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Voima virtajohtimeen",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "koe": "Suora johdin on tasaisessa (homogeenisessa) magneettikentässä. Johdin on kohtisuorassa kenttää vastaan, eli niiden välinen kulma on $90^\\circ$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
+    "tanko": "Vaakasuora metallitanko on tasaisessa (homogeenisessa) magneettikentässä. Tanko on kohtisuorassa kenttää vastaan, eli kulma on $90^\\circ$. Tangossa kulkee sähkövirta. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
+    "moottori": "Sähkömoottorin käämissä on suora osa. Se on kohtisuorassa tasaista (homogeenista) magneettikenttää vastaan, eli kulma on $90^\\circ$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske johtimeen kohdistuva magneettinen voima yksikössä $\\text{mN}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\text{mT}$, $I={{I}}\\,\\text{A}$, $\\ell={{l}}\\,\\text{cm}$. Kysytty: voima $F_\\text{M}$ yksikössä $\\text{mN}$.",
+    "**Periaate.** Magneettikenttä työntää virtajohdinta. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$. Voima on kohtisuorassa sekä virtaa että kenttää vastaan.",
+    "**Kaava.** $F_\\text{M}=I\\ell B$",
+    "**Muunnokset.** $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Laskeminen.** $F_\\text{M}={ {{I}}\\,\\text{A} }\\cdot{ {{l}}\\cdot10^{-2}\\,\\text{m} }\\cdot{ {{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Vastaus.** $F_\\text{M}={{a}}\\,\\text{mN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista yksiköt: $\\text{A}\\cdot\\text{m}\\cdot\\text{T}=\\text{N}$. Koulun laboratoriossa voima on pieni, alle $1\\,\\text{N}$."
+   ]
+  },
+  "virta": {
+   "tilanne": {
+    "koe": "Suora johdin on tasaisessa (homogeenisessa) magneettikentässä. Johdin on kohtisuorassa kenttää vastaan, eli niiden välinen kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
+    "tanko": "Vaakasuora metallitanko on tasaisessa (homogeenisessa) magneettikentässä. Tanko on kohtisuorassa kenttää vastaan, eli kulma on $90^\\circ$. Tangossa kulkee sähkövirta. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
+    "moottori": "Sähkömoottorin käämissä on suora osa. Se on kohtisuorassa tasaista (homogeenista) magneettikenttää vastaan, eli kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske johtimessa kulkeva virta yksikössä $\\text{A}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_\\text{M}={{F}}\\,\\text{mN}$, $B={{B}}\\,\\text{mT}$, $\\ell={{l}}\\,\\text{cm}$. Kysytty: virta $I$ yksikössä $\\text{A}$.",
+    "**Periaate.** Magneettikenttä työntää virtajohdinta. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$. Voima on kohtisuorassa sekä virtaa että kenttää vastaan.",
+    "**Kaava.** $F_\\text{M}=I\\ell B\\ \\Rightarrow\\ I=\\dfrac{F_\\text{M}}{\\ell B}$",
+    "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$, $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Laskeminen.** $I=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Virta ${{a}}\\,\\text{A}$ on tällaiselle johtimelle tavallinen. Kun virta kasvaa, voima kasvaa samassa suhteessa."
+   ]
+  },
+  "pituus": {
+   "tilanne": {
+    "koe": "Suora johdin on tasaisessa (homogeenisessa) magneettikentässä. Johdin on kohtisuorassa kenttää vastaan, eli niiden välinen kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$.",
+    "tanko": "Vaakasuora metallitanko on tasaisessa (homogeenisessa) magneettikentässä. Tanko on kohtisuorassa kenttää vastaan, eli kulma on $90^\\circ$. Tangossa kulkee sähkövirta. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$.",
+    "moottori": "Sähkömoottorin käämissä on suora osa. Se on kohtisuorassa tasaista (homogeenista) magneettikenttää vastaan, eli kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$."
+   },
+   "kysymys": "Laske kentässä olevan johtimen osan pituus yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_\\text{M}={{F}}\\,\\text{mN}$, $B={{B}}\\,\\text{mT}$, $I={{I}}\\,\\text{A}$. Kysytty: pituus $\\ell$ yksikössä $\\text{cm}$.",
+    "**Periaate.** Magneettikenttä työntää virtajohdinta. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$. Voima on kohtisuorassa sekä virtaa että kenttää vastaan.",
+    "**Kaava.** $F_\\text{M}=I\\ell B\\ \\Rightarrow\\ \\ell=\\dfrac{F_\\text{M}}{IB}$",
+    "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$ ja $B={{B}}\\cdot10^{-3}\\,\\text{T}$. Saat tuloksen metreinä. Muunna se senttimetreiksi.",
+    "**Laskeminen.** $\\ell=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{I}}\\,\\text{A}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Vastaus.** $\\ell={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Pituus ${{a}}\\,\\text{cm}$ sopii tällaiselle johtimelle. Yksiköt: $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "voima-cm": "Pituus on vielä senttimetreinä. Kaavassa $F_\\text{M}=I\\ell B$ pituuden pitää olla metreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "voima-mt": "Luku on vielä milliteslalukuna. Muunna magneettivuon tiheys tesloiksi: $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
+  "virta-cm": "Pituus on vielä senttimetreinä. Muunna se metreiksi ennen sijoitusta: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "virta-mn": "Voima on vielä millinewtoneina. Muunna se newtoneiksi: $1\\,\\text{mN}=0{,}001\\,\\text{N}$.",
+  "pituus-m": "Tulos on vielä metreinä. Kysytty yksikkö on senttimetri: $1\\,\\text{m}=100\\,\\text{cm}$.",
+  "pituus-mn": "Voima on vielä millinewtoneina. Muunna se newtoneiksi: $1\\,\\text{mN}=0{,}001\\,\\text{N}$."
+ }
+}

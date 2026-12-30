@@ -41,5 +41,12 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-paine": "Paine on $p = F/A$. Voima $F$ on kohtisuorassa pintaa vastaan.",
+    "card:fy3-kaasun-paine": "Kaasun paine syntyy, kun hiukkaset törmäävät seinämiin.",
+    "card:fy3-kelvinasteikko": "Kelvinlämpötila on $T = \\theta + 273{,}15\\,\\text{K}$. Tässä $\\theta$ on celsiusasteina.",
+    "card:fy3-kokonaispaine": "Nesteessä syvyydellä $h$ kokonaispaine on $p = p_0 + \\rho g h$.",
+    "card:fy1-suoraan-verrannollisuus": "Suoraan verrannollisten suureiden kuvaaja $y = kx$ on suora, joka kulkee origon kautta."
+  }
 }

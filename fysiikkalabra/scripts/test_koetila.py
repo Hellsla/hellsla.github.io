@@ -68,7 +68,7 @@ srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet,
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 BASE = f"http://127.0.0.1:{srv.server_port}/"
 EKEY, VKEY, SKEY = "ruukkilabra:fy9-koetila", "ruukkilabra:fy9-valmentaja", "ruukkilabra:fy9-tavoite"
-LOCKED = ".hints, details.solution, details.reveal, .feedback, .model, .solution-text, .practice-hint, .pending, .commit, .mc-score, [data-correct], [data-answer], [data-mistakes], [data-tol], [data-step], .long-check"
+LOCKED = ".hints, details.solution, details.reveal, .feedback, .model, .solution-text, .practice-hint, .pending, .commit, .mc-score, [data-correct], [data-answer], [data-mistakes], [data-wrong], [data-tol], [data-step], .long-check"
 OSA2, OSA1 = "fy9-minikoe-m60-osa2-1.html", "fy9-minikoe-m30-osa1-1.html"
 read = lambda pg, key: pg.evaluate("(k) => { const v = localStorage.getItem(k); return v === null ? null : JSON.parse(v); }", key)
 
@@ -123,16 +123,23 @@ with sync_playwright() as p:
     expect("a chosen task with no answer can be taken back, and then the other can be chosen", longs.nth(1).is_enabled())
     longs.nth(0).click()
     pg.fill('[data-kt="fy9-liike#potkulauta"] input[type=text]', "22,5")
-    pg.locator('[data-kt="fy9-koe#testi-2"] input[type=radio]').first.click()
+    radio = pg.locator("[data-kt] input[type=radio]").first   # whichever multiple-choice task the set holds (the sets change)
+    choice = radio.evaluate("e => e.closest('[data-kt]').dataset.kt")
+    expect("the set has a multiple-choice task outside the two long ones", not choice.endswith("potkulauta") and pg.locator(f'[data-kt="{choice}"] .kt-pick').count() == 0, choice)
+    radio.click()
     pg.wait_for_timeout(700)
     pg.reload(); pg.wait_for_timeout(1200)
     t1 = secs(pg.inner_text(".kt-time"))
     expect("40.5: an answered number is named with Vastattu, an unanswered one by its number alone", all((pg.get_attribute(f".kt-n >> nth={i}", "aria-label") or "").endswith("Vastattu") == pg.locator(f".kt-n >> nth={i}").evaluate("e => e.classList.contains('is-answered')") for i in range(pg.locator(".kt-n").count())) and pg.locator(".kt-n.is-answered").count() >= 1)
     expect("40.5: answered tasks are filled in the bar (also after a reload), the task worked on is current, a number links to its card", pg.locator(".kt-n.is-answered").count() == 2 and pg.locator(".kt-n[aria-current]").count() == 1 and pg.get_attribute(".kt-n >> nth=0", "href").startswith("#"), pg.locator(".kt-n.is-answered").count())
-    expect("a reload keeps the answers and the choice", pg.input_value('[data-kt="fy9-liike#potkulauta"] input[type=text]') == "22,5" and pg.locator('[data-kt="fy9-koe#testi-2"] input[type=radio]:checked').count() == 1
+    expect("a reload keeps the answers and the choice", pg.input_value('[data-kt="fy9-liike#potkulauta"] input[type=text]') == "22,5" and pg.locator(f'[data-kt="{choice}"] input[type=radio]:checked').count() == 1
            and longs.nth(0).get_attribute("aria-pressed") == "true")
     expect("a reload does not restart the clock", t1 is not None and t1 < t0 and t0 - t1 < 15, (t0, t1))
     expect("the locks hold after the reload", pg.locator(LOCKED).count() == 0)
+    # a busy page (a slow phone, a loaded CI runner) makes the second's tick late: Tauko itself draws the time it stopped at (76.5-G)
+    late = pg.evaluate("""() => { const t = document.querySelector('.kt-time'), b = document.querySelector('.kt-pause'), before = t.textContent, until = performance.now() + 1200;
+      while (performance.now() < until) {} b.click(); const after = t.textContent; b.click(); return [before, after]; }""")
+    expect("Tauko draws the clock at once, also when the tick is late", secs(late[1]) < secs(late[0]), late)
     pg.click(".kt-pause"); pg.wait_for_timeout(300)
     a = secs(pg.inner_text(".kt-time")); pg.wait_for_timeout(2300)
     expect("Tauko stops the clock", secs(pg.inner_text(".kt-time")) == a and pg.get_attribute(".kt-pause", "aria-label") == "Jatka" and pg.inner_text(".kt-pause") == "")
@@ -149,6 +156,7 @@ with sync_playwright() as p:
     expect("ended: the answers are back", pg.input_value('[data-kt="fy9-liike#potkulauta"] input[type=text]') == "22,5")
     expect("ended: the task that was not chosen is marked and its points are not counted", pg.locator(".kt-tag").count() == 1)
     expect("ended: the time table has a row per task", pg.locator(".kt-table tbody tr").count() == 5)
+    expect("ended: no header cell of the time table is empty (the corner is a plain cell)", pg.eval_on_selector_all(".kt-table th", "els => els.every((e) => e.textContent.trim())"))
     v = read(pg, VKEY)
     rows = [r for r in v["log"] if r[1] == "fy9-liike#potkulauta"]
     expect("the number's attempt is logged once, as an exam attempt, the first, with its key", len(rows) == 1 and rows[0][2:5] == ["a", "ok", 1] and rows[0][7] == "k", rows)

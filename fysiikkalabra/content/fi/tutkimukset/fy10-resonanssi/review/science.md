@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 50ebf006bdcb9f9e
+CONTENT-HASH: f185723fa1c0a6ba
 
 ## Blocking
 None.
@@ -7,5 +7,7 @@ None.
 ## Polish
 None.
 
-## Checked (delta 2026-11-24)
-Uncommitted diff (`git diff HEAD`): one word in investigation.md line 42, "harvennusten" -> "harventumien" (teacher's terminology decision 2026-11-19). "Tihentymä" and "harventuma" are the standard Finnish pair for the compressions and rarefactions of a longitudinal (sound) wave. The new word makes the pair match. The sentence's physics is unchanged and correct: air particles oscillate along the direction of propagation, and the pressure is above ambient in compressions and below it in rarefactions. The investigation's other text files use neither term, so nothing contradicts it. No numbers, formulas, conditions or other claims changed. investigation.json and teacher.md are unchanged since the previous science PASS (content hash 043d91dec723e1fb). The earlier physics review stands: resonance lengths, the end correction removed by taking differences of successive resonances, and the speed of sound with its temperature dependence.
+## Checked (delta, 2026-12-23)
+- Prerequisites link to fy5-10 (v = f lambda), fy5-13 (standing wave, air column), fy5-14 (speed of sound, depends on temperature in a gas) and fy5-16 (noise, hearing protection); chapter text searched, each `why` is covered.
+- Teacher page: the new FY5 sentence agrees with the page's theory section.
+- Resonance condition, open-open condition, the intercepts -(lambda/4 + e) and lambda/4 - e, and v(20 C) = 343 m/s rechecked.

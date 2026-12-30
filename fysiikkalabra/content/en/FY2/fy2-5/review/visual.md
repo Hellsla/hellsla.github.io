@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 644cf015613dcfed
+CONTENT-HASH: 9c61f2aca38f0346
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json Esimerkit table header "per 100 g" — plain quantity in a table header (unchanged text; also figures.json label) — write "per $100\,\text{g}$".
 
 ## Checked
-- Delta (Predict 2 rewording): en fy2-5-open-ennusta-1280-1 (the prompt now says "per hundred grams" in words, KaTeX values; feedback boxes render well); fy2-5-stage-sovella-390-2 (layout around the edited example intact).
+- contact-1, contact-2; fy2-5-top-390, top-1280, intro-1280, fig-1-390: teacher-approved hero is clear at both widths, nothing clipped, alt text matches the scene.
+- stage-selita-390-3, theory-1280-2 (and contact-2 #16): reworded firewood "Stop and think" is clear and fits its card.
+- Own captures of preview/en/fy2-5.html, Prior knowledge opened at 390 and 1280 px: four linked items, maths rendered, no overflow or KaTeX errors. Both Polish items of the previous report are fixed here.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

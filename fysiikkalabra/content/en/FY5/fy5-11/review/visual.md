@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5eaaa7b1d9de5db9
+CONTENT-HASH: 1c6627f7d48ab7cd
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the Situation label sits above the select, level with neither the select nor the Start button (carried, not new).
-- [Minor] sim-t50-1280 — at t = 2.0 s the readout may lag the drawn reflected pulse (carried; for science: check the readout text matches the moment the pulse has turned).
+- [Minor] photo caption under figure "diffraktio" — "weakens towards the sides" is said twice ("but it weakens towards the sides ... The wave weakens as it travels onwards and towards the sides.") — end the second sentence after "onwards".
 
 ## Checked
-- Delta: koe-3 intro sentence ("...strong far from the slit.") and the ripple-tank caption ("In reality the wave behind the slit is weaker and fades towards the sides; ...").
-- Opened fy5-11-exp-koe-3-390-1 (intro wraps cleanly, $\theta$ and units in KaTeX, no overflow), fy5-11-theory-1280-2 (photo, caption and credit beside the text; layout intact), fy5-11-theory-1280-1 (figures beside paragraphs), fy5-11-fig-4-390 (diffraction figure) and fy5-11-sim-1280 (rope scene, shading, labels unchanged).
-- Decimal points: all English numbers use a point inside maths; no decimal comma in prose or captions.
-- Both new sentences read as natural English; the caption keeps observation (in reality weaker) apart from the picture's simplification.
-- Not reopened: the rest of the page, unchanged since round 1.
+- Captures: sim-390, sim-1280, sim-t100-390 (new Reset button fits, reflected pulse and readout clear), fig-4-390, stage-selita-390-3 (diffraction paragraph, figure, photo, caption), contact-2, contact-5.
+- Changed feedback, prompt and model-answer wording judged mainly from the diff; aria-label of "diffraktio" agrees with its "b < λ/2" panel.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

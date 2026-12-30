@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["greenhouse-effect"], ["emission"], ["life-cycle-emissions"]],
+    "miksi": [],
+    "kasvihuone": [["atmosphere"], ["thermal-radiation", "left2"], ["greenhouse-gas", "left2"]],
+    "ennuste1": [["atmosphere"], ["greenhouse-gas"]],
+    "kokeile-kasvihuone": [["greenhouse-effect"]],
+    "muutos": [["thermal-radiation"], ["climate"]],
+    "polttaminen": [["fossil-fuel"], ["biomass", "left4"]],
+    "ennuste2": [["life-cycle-emissions"]],
+    "elinkaari": [["life-cycle-emissions"], ["co2-equivalent", "left3"]],
+    "paastot": [["biomass", "right2"]],
+    "kaava": [["emission", "left2"], ["emission-factor", "left2"]],
+    "kestava": [["sustainable-energy-economy", "left4"]],
+    "esim1": [["co2-equivalent", "left2"]],
+    "ratk1": [["emission"]],
+    "esim2": [["life-cycle-emissions"], ["emission-factor"], ["biomass"]],
+    "ratk2": [["emission", "left2"]]
+  }
+}

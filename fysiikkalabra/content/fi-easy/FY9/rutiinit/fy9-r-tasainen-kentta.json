@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Jännite ja kenttä levyjen välissä",
+ "variantit": {
+  "tk-jannite": {
+   "tilanne": {
+    "levyt": "Kahden metallilevyn välissä on kenttä, joka on joka kohdassa yhtä voimakas. Kentän voimakkuus on ${{e}}\\,\\text{kV/m}$. Levyjen väli on ${{d}}\\,\\text{mm}$.",
+    "kondensaattori": "Levykondensaattorin levyjen välissä on kenttä, joka on joka kohdassa yhtä voimakas. Kentän voimakkuus on ${{e}}\\,\\text{kV/m}$. Levyjen väli on ${{d}}\\,\\text{mm}$."
+   },
+   "kysymys": "Laske jännite levyjen välillä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kV/m}$, $d={{d}}\\,\\text{mm}$. Kysytty: jännite $U$.",
+    "**Periaate.** Levyjen välisessä kentässä jännite on kentän voimakkuus kertaa levyjen etäisyys.",
+    "**Kaava.** $U=Ed$",
+    "**Muunnokset.** Muunnokset: $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ ja $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+    "**Laskeminen.** $U={{e}}\\cdot10^{3}\\,\\text{V/m}\\cdot{{d}}\\cdot10^{-3}\\,\\text{m}$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{U}{d}=\\dfrac{ {{a}}\\,\\text{V} }{ {{d}}\\,\\text{mm} }$. Tulos on ${{e}}\\,\\text{kV/m}$."
+   ]
+  },
+  "tk-kentta": {
+   "tilanne": {
+    "levyt": "Kahden metallilevyn välissä on kenttä, joka on joka kohdassa yhtä voimakas. Levyjen välinen jännite on ${{u}}\\,\\text{V}$. Levyjen väli on ${{d}}\\,\\text{mm}$.",
+    "kondensaattori": "Levykondensaattorin levyjen välissä on kenttä, joka on joka kohdassa yhtä voimakas. Levyjen välinen jännite on ${{u}}\\,\\text{V}$. Levyjen väli on ${{d}}\\,\\text{mm}$."
+   },
+   "kysymys": "Laske kentän voimakkuus levyjen välissä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $d={{d}}\\,\\text{mm}$. Kysytty: kentän voimakkuus $E$.",
+    "**Periaate.** Levyjen välisessä kentässä jännite on kentän voimakkuus kertaa levyjen etäisyys.",
+    "**Kaava.** $E=\\dfrac{U}{d}$",
+    "**Muunnokset.** Muunnokset: $1\\,\\text{mm}=10^{-3}\\,\\text{m}$ ja $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$.",
+    "**Laskeminen.** $E=\\dfrac{ {{u}}\\,\\text{V} }{ {{d}}\\cdot10^{-3}\\,\\text{m} }$",
+    "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $Ed={{a}}\\,\\text{kV/m}\\cdot{{d}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
+   ]
+  },
+  "tk-etaisyys": {
+   "tilanne": {
+    "levyt": "Kahden metallilevyn välissä on kenttä, joka on joka kohdassa yhtä voimakas. Levyjen välinen jännite on ${{u}}\\,\\text{V}$. Kentän voimakkuus on ${{e}}\\,\\text{kV/m}$.",
+    "kondensaattori": "Levykondensaattorin levyjen välissä on kenttä, joka on joka kohdassa yhtä voimakas. Levyjen välinen jännite on ${{u}}\\,\\text{V}$. Kentän voimakkuus on ${{e}}\\,\\text{kV/m}$."
+   },
+   "kysymys": "Laske levyjen väli.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $E={{e}}\\,\\text{kV/m}$. Kysytty: levyjen väli $d$.",
+    "**Periaate.** Levyjen välisessä kentässä jännite on kentän voimakkuus kertaa levyjen etäisyys.",
+    "**Kaava.** $d=\\dfrac{U}{E}$",
+    "**Muunnokset.** Muunnokset: $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ ja $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+    "**Laskeminen.** $d=\\dfrac{ {{u}}\\,\\text{V} }{ {{e}}\\cdot10^{3}\\,\\text{V/m} }$",
+    "**Vastaus.** $d={{a}}\\,\\text{mm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $Ed={{e}}\\,\\text{kV/m}\\cdot{{a}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
+   ]
+  }
+ },
+ "virheet": {
+  "tk-jako": "Jännite saadaan kertolaskulla: kenttä kertaa etäisyys.",
+  "tk-etuliite": "Muunna millimetrit metreiksi. $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+  "tk-tulo": "Kentän voimakkuus saadaan jakamalla jännite etäisyydellä.",
+  "tk-kaant": "Jakolasku on väärin päin. Jaa jännite etäisyydellä.",
+  "tk-tulo2": "Etäisyys saadaan jakamalla jännite kentän voimakkuudella.",
+  "tk-kaant2": "Jakolasku on väärin päin. Jaa jännite kentän voimakkuudella."
+ }
+}

@@ -172,5 +172,8 @@
   "expected": 1,
   "tol": 0,
   "note": "Jatka resumes the animation"
- }
+ },
+ {"setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'2'); I(S[0],'3'); I(S[1],'1'); I(R[0],0.5);", "expr": "window.simState.curveTo", "expected": 0.5, "tol": 1e-09, "note": "after a change of medium the curve ends at the present pump power: nothing above it is shown"},
+ {"setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],3); window.__t=setTimeout(()=>I(R[0],1),60);", "expr": "window.simState.curveTo", "expected": 3, "tol": 1e-09, "note": "the curve stays up to the highest pump power used (3,0 W) after turning down"},
+ {"setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[1],'1'); I(R[0],4); window.__t=setTimeout(()=>{ I(R[0],1); setTimeout(()=>I(S[1],'0'),60); },60);", "expr": "window.simState.curveTo", "expected": 1, "tol": 1e-09, "note": "changing the mirrors starts the curve again from the present pump power"}
 ]

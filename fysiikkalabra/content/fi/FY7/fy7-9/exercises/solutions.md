@@ -35,7 +35,7 @@
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$
 **Muunnokset:** $\lambda_\text{max} = 290\,\text{nm} = 290 \cdot 10^{-9}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{290 \cdot 10^{-9}\,\text{m}} = 9993\,\text{K}$
-**Vastaus:** $1{,}0 \cdot 10^{4}\,\text{K}$, kaksi merkitsevää numeroa kuten aallonpituudessa $290\,\text{nm}$.
+**Vastaus:** $9{,}99 \cdot 10^{3}\,\text{K}$, kolme merkitsevää numeroa kuten aallonpituudessa $290\,\text{nm}$.
 **Järkevyys:** Huippu on ultraviolettialueella, lyhyemmällä aallonpituudella kuin Auringon $502\,\text{nm}$, joten tähden on oltava Aurinkoa kuumempi: $$\begin{aligned} &5772\,\text{K} \cdot 502 : 290 \\ &\approx 10\,000\,\text{K} \end{aligned}$$. Tällainen tähti näyttää sinivalkoiselta.
 
 ## fy7-9-L1-05
@@ -141,7 +141,7 @@
 **Periaate:** Sähkömagneettisessa aallossa muuttuva sähkökenttä synnyttää magneettikentän ja muuttuva magneettikenttä sähkökentän, joten kentät kuljettavat aaltoa eteenpäin tyhjiössäkin. Kentät värähtelevät kohtisuorassa toisiaan vastaan ja kohtisuorassa etenemissuuntaa vastaan, eli aalto on poikittainen.
 **Mallivastaus:** Kentät ovat kohtisuorassa toisiaan ja etenemissuuntaa vastaan, koska aalto on poikittainen; kumpikin kenttä synnyttää toisen. Väite kenttien värähtelystä etenemissuunnan suuntaisesti on väärä, koska se kuvaa pitkittäistä aaltoa kuten ääntä, ja sähkömagneettinen aalto on poikittainen.
 
-Väite, että magneettikenttä pysyy vakiona, on väärä, koska magneettikenttä värähtelee aallossa sähkökentän kanssa eikä tarvitse kestomagneettia. Väite samansuuntaisista kentistä on väärä, koska kentät ovat kohtisuorassa toisiaan vastaan.
+Väite, että vain sähkökenttä värähtelee, on väärä, koska magneettikenttä värähtelee aallossa sähkökentän kanssa eikä tarvitse kestomagneettia. Väite samansuuntaisista kentistä on väärä, koska kentät ovat kohtisuorassa toisiaan vastaan.
 
 ## fy7-9-L1-07
 **Annettu:** satelliitin korkeus $s = 20\,200\,\text{km}$, radioaallon nopeus $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$
@@ -183,7 +183,7 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Muunnokset:** $T = (1500 + 273{,}15)\,\text{K} = 1773{,}15\,\text{K}$. Lopuksi $1\,\mu\text{m} = 10^{-6}\,\text{m}$.
 **Sijoitus:** $\lambda_\text{max} = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{1773{,}15\,\text{K}} = 1{,}634 \cdot 10^{-6}\,\text{m} = 1{,}634\,\mu\text{m}$
 **Vastaus:** a) Opiskelija käytti lämpötilaa celsiusasteina eikä kelvineinä. b) $1{,}63\,\mu\text{m}$, kolme merkitsevää numeroa kuten lämpötilassa $1500\,{}^\circ\text{C}$.
-**Järkevyys:** Opiskelijan tulos on liian suuri, koska hän käytti liian pientä lämpötilaa $1500$ eikä $1773{,}15$: suhde $1{,}93 : 1{,}63 = 1{,}18$ on sama kuin lämpötilojen suhde $1773 : 1500 = 1{,}18$. Oikea huippu on infrapuna-alueella, lähempänä näkyvää valoa kuin tehtävän L2-01 pizzauunin holvin huippu $4{,}0\,\mu\text{m}$ ($723\,\text{K}$), kuten pitääkin, koska harkko on kuumempi.
+**Järkevyys:** Opiskelijan tulos on liian suuri, koska hän käytti liian pientä lämpötilaa $1500$ eikä $1773{,}15$: suhde $1{,}93 : 1{,}63 = 1{,}18$ on sama kuin lämpötilojen suhde $1773 : 1500 = 1{,}18$. Oikea huippu on infrapuna-alueella, lähempänä näkyvää valoa kuin pizzauunin holvin huippu $4{,}0\,\mu\text{m}$ ($723\,\text{K}$), kuten pitääkin, koska harkko on kuumempi.
 
 ## fy7-9-L2-07
 **Annettu:** mittaukset $(T, \lambda_\text{max})$: $(2000\,\text{K}, 1{,}47\,\mu\text{m})$, $(2400\,\text{K}, 1{,}18\,\mu\text{m})$, $(2800\,\text{K}, 1{,}06\,\mu\text{m})$ ja $(3200\,\text{K}, 0{,}89\,\mu\text{m})$; Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; lanka oletetaan mustaksi kappaleeksi
@@ -192,7 +192,7 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Kaava:** $$\begin{aligned} \lambda_\text{max} T &= b \\ b_{\text{ka}} &= \dfrac{\lambda_1 T_1 + \lambda_2 T_2 + \lambda_3 T_3 + \lambda_4 T_4}{4} \end{aligned}$$
 **Muunnokset:** $1\,\mu\text{m} = 10^{-6}\,\text{m}$, joten esimerkiksi $2000\,\text{K} \cdot 1{,}47 \cdot 10^{-6}\,\text{m} = 2{,}94 \cdot 10^{-3}\,\text{m} \cdot \text{K}$.
 **Sijoitus:** Tulot ovat $$\begin{aligned} &2000 \cdot 1{,}47 \cdot 10^{-6} \\ &= 2{,}940 \cdot 10^{-3} \end{aligned}$$, $$\begin{aligned} &2400 \cdot 1{,}18 \cdot 10^{-6} \\ &= 2{,}832 \cdot 10^{-3} \end{aligned}$$, $$\begin{aligned} &2800 \cdot 1{,}06 \cdot 10^{-6} \\ &= 2{,}968 \cdot 10^{-3} \end{aligned}$$ ja $$\begin{aligned} &3200 \cdot 0{,}89 \cdot 10^{-6} \\ &= 2{,}848 \cdot 10^{-3} \end{aligned}$$, kaikki yksikössä $\text{m} \cdot \text{K}$. Summa on $11{,}588 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, joten $b_{\text{ka}} = 11{,}588 \cdot 10^{-3}\,\text{m} \cdot \text{K} : 4 = 2{,}897 \cdot 10^{-3}\,\text{m} \cdot \text{K}$.
-**Vastaus:** $b_{\text{ka}} = 2{,}90 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kolme merkitsevää numeroa kuten mittausten aallonpituuksissa. Se poikkeaa vakiosta $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ alle $0{,}1\,\%$, ja jokainen yksittäinen tulo poikkeaa siitä alle $3\,\%$. Mittaukset tukevat lakia: lämpötila kasvaa kertoimella $3200 : 2000 = 1{,}6$ ja huippu lyhenee kertoimella $1{,}47 : 0{,}89 = 1{,}65$, joten tulo pysyy likimain vakiona.
+**Vastaus:** $b_{\text{ka}} = 2{,}90 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kolme merkitsevää numeroa, jotta sitä voi verrata vakioon $b$; yksittäisen mittauksen tarkkuus on pienempi. Se poikkeaa vakiosta $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ alle $0{,}1\,\%$, ja jokainen yksittäinen tulo poikkeaa siitä alle $3\,\%$. Mittaukset tukevat lakia: lämpötila kasvaa kertoimella $3200 : 2000 = 1{,}6$ ja huippu lyhenee kertoimella $1{,}47 : 0{,}89 = 1{,}65$, joten tulo pysyy likimain vakiona.
 **Järkevyys:** Tulot vaihtelevat välillä $2{,}832$–$2{,}968$ (yksikkö $10^{-3}\,\text{m} \cdot \text{K}$), eli noin $\pm 2{,}4\,\%$ keskiarvon ympärillä, mikä on tavallista satunnaisvaihtelua. Jos tulo olisi kasvanut tai pienentynyt systemaattisesti lämpötilan mukana, laki ei pätisi mittauksissa.
 
 ## fy7-9-L3-04
@@ -202,8 +202,8 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Kaava:** $$\begin{aligned} \lambda_\text{max} T &= b \\ T &= \dfrac{b}{\lambda_\text{max}} \\ \dfrac{T_C}{T_A} &= \dfrac{b / \lambda_C}{b / \lambda_A} \\ \dfrac{T_C}{T_A} &= \dfrac{\lambda_A}{\lambda_C} \end{aligned}$$
 **Muunnokset:** $830\,\text{nm} = 830 \cdot 10^{-9}\,\text{m}$, $480\,\text{nm} = 480 \cdot 10^{-9}\,\text{m}$ ja $260\,\text{nm} = 260 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $T_A = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{830 \cdot 10^{-9}\,\text{m}} = 3492\,\text{K}$, $T_B = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{480 \cdot 10^{-9}\,\text{m}} = 6038\,\text{K}$ ja $T_C = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{260 \cdot 10^{-9}\,\text{m}} = 11\,146\,\text{K}$. Suhde on $\dfrac{T_C}{T_A} = \dfrac{11\,146\,\text{K}}{3492\,\text{K}} = 3{,}192$, ja sama saadaan suoraan huipuista: $\dfrac{830\,\text{nm}}{260\,\text{nm}} = 3{,}192$.
-**Vastaus:** a) $T_A = 3{,}5 \cdot 10^{3}\,\text{K}$, $T_B = 6{,}0 \cdot 10^{3}\,\text{K}$ ja $T_C = 1{,}1 \cdot 10^{4}\,\text{K}$. b) Tähti C on $3{,}19$ kertaa kuumempi kuin tähti A; kolme merkitsevää numeroa kuten aallonpituuksissa $830\,\text{nm}$ ja $260\,\text{nm}$. c) Spektri on leveä, ja silmä näkee vain sen näkyvän osan. Tähden C pitkäaaltoinen reuna kattaa koko näkyvän alueen ja sininen on siinä voimakkainta, joten tähti näyttää sinivalkoiselta, vaikka huippu on ultraviolettialueella. Tähden A lyhytaaltoinen reuna ulottuu näkyvään valoon, jossa punainen on voimakkainta, joten tähti näyttää punaiselta, vaikka huippu on infrapunassa. Väri riippuu siis koko spektristä eikä pelkästä huipusta.
-**Järkevyys:** Tähti B on lähes Auringon kaltainen: huippu $480\,\text{nm}$ ja lämpötila $6{,}0 \cdot 10^{3}\,\text{K}$ (Auringolla $502\,\text{nm}$ ja $5772\,\text{K}$). Tähti A on Aurinkoa kylmempi ja sen huippu pidempi, $830\,\text{nm} > 502\,\text{nm}$, ja tähti C on Aurinkoa kuumempi ja sen huippu lyhyempi, $260\,\text{nm} < 502\,\text{nm}$, kuten pitääkin.
+**Vastaus:** a) $T_A = 3{,}49 \cdot 10^{3}\,\text{K}$, $T_B = 6{,}04 \cdot 10^{3}\,\text{K}$ ja $T_C = 1{,}11 \cdot 10^{4}\,\text{K}$. b) Tähti C on $3{,}19$ kertaa kuumempi kuin tähti A; kolme merkitsevää numeroa kuten aallonpituuksissa $830\,\text{nm}$ ja $260\,\text{nm}$. c) Spektri on leveä, ja silmä näkee vain sen näkyvän osan. Tähden C pitkäaaltoinen reuna kattaa koko näkyvän alueen ja sininen on siinä voimakkainta, joten tähti näyttää sinivalkoiselta, vaikka huippu on ultraviolettialueella. Tähden A lyhytaaltoinen reuna ulottuu näkyvään valoon, jossa punainen on voimakkainta, joten tähti näyttää punaiselta, vaikka huippu on infrapunassa. Väri riippuu siis koko spektristä eikä pelkästä huipusta.
+**Järkevyys:** Tähti B on lähes Auringon kaltainen: huippu $480\,\text{nm}$ ja lämpötila $6{,}04 \cdot 10^{3}\,\text{K}$ (Auringolla $502\,\text{nm}$ ja $5772\,\text{K}$). Tähti A on Aurinkoa kylmempi ja sen huippu pidempi, $830\,\text{nm} > 502\,\text{nm}$, ja tähti C on Aurinkoa kuumempi ja sen huippu lyhyempi, $260\,\text{nm} < 502\,\text{nm}$, kuten pitääkin.
 
 ## fy7-9-L3-05
 **Annettu:** mittaukset $(t, \lambda_\text{max})$: $(0\,\text{min}, 1{,}80\,\mu\text{m})$, $(4\,\text{min}, 2{,}05\,\mu\text{m})$, $(8\,\text{min}, 2{,}35\,\mu\text{m})$ ja $(12\,\text{min}, 2{,}75\,\mu\text{m})$; Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; tanko on musta kappale ja hehku näkyy, kun $T > 800\,\text{K}$
@@ -257,7 +257,7 @@ Perusteltu johtopäätös on siis, että asetuksella 4 levyn absoluuttinen lämp
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$
 **Muunnokset:** $\lambda_\text{max} = 350\,\text{nm} = 350 \cdot 10^{-9}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{350 \cdot 10^{-9}\,\text{m}} = 8280\,\text{K}$
-**Vastaus:** $8{,}3 \cdot 10^{3}\,\text{K}$, kaksi merkitsevää numeroa kuten aallonpituudessa $350\,\text{nm}$.
+**Vastaus:** $8{,}28 \cdot 10^{3}\,\text{K}$, kolme merkitsevää numeroa kuten aallonpituudessa $350\,\text{nm}$.
 **Järkevyys:** Tähti on kuumempi kuin Aurinko ($5772\,\text{K}$), ja sen huippu on lyhyemmällä aallonpituudella kuin Auringon $502\,\text{nm}$, kuten pitääkin. Aallonpituus on noin $0{,}7$-kertainen Auringon huippuun verrattuna, joten lämpötila on noin $1{,}43$-kertainen: $1{,}434 \cdot 5772\,\text{K} \approx 8280\,\text{K}$.
 
 ## fy7-9-L2-09

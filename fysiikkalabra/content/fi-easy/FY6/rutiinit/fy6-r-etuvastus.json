@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "LEDin etuvastus",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": "LED (valoa antava diodi) kytketään ${{U}}\\,\\text{V}$ lähteeseen. LEDin jännite on ${{ud}}\\,\\text{V}$. Virran pitää olla ${{I}}\\,\\text{mA}$.",
+   "kysymys": "Kuinka suuri vastus tarvitaan?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$, $U_\\text{D}={{ud}}\\,\\text{V}$ ja $I={{I}}\\,\\text{mA}$. Kysytään: resistanssi $R$.",
+    "**Idea.** Lähteen jännite jakautuu vastukselle ja LEDille.",
+    "**Kaava.** $U_R=U-U_\\text{D}$ ja $R=\\dfrac{U-U_\\text{D}}{I}$",
+    "**Yksiköt.** $1\\,\\text{mA}=10^{-3}\\,\\text{A}$",
+    "**Sijoita.** $R=\\dfrac{ {{U}}\\,\\text{V}-{{ud}}\\,\\text{V} }{ {{I}}\\cdot 10^{-3}\\,\\text{A} }$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Ilman vastusta virta olisi liian suuri."
+   ],
+   "kuva_alt": "Piirikaavio. Lähde U, vastus R ja LED ovat sarjassa."
+  },
+  "virta": {
+   "tilanne": "LED ja vastus ${{R}}\\,\\Omega$ ovat sarjassa. Lähde on ${{U}}\\,\\text{V}$, ja LEDin jännite on ${{ud}}\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri virta kulkee LEDin läpi? Vastaa milliampeereina.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$, $U_\\text{D}={{ud}}\\,\\text{V}$ ja $R={{R}}\\,\\Omega$. Kysytään: virta $I$.",
+    "**Idea.** Vastuksen jännite on lähteen jännite miinus LEDin jännite.",
+    "**Kaava.** $I=\\dfrac{U-U_\\text{D}}{R}$",
+    "**Yksiköt.** $1\\,\\text{A}=1000\\,\\text{mA}$",
+    "**Sijoita.** $I=\\dfrac{ {{U}}\\,\\text{V}-{{ud}}\\,\\text{V} }{ {{R}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Suuri vastus antaa pienen virran."
+   ],
+   "kuva_alt": "Piirikaavio. Lähde U, vastus R ja LED ovat sarjassa."
+  }
+ },
+ "virheet": {
+  "resistanssi-ei-vahennysta": "Vähennä ensin LEDin jännite: $U_R=U-U_\\text{D}$.",
+  "resistanssi-lisays": "Vähennä, älä lisää.",
+  "virta-ei-vahennysta": "Vähennä ensin LEDin jännite."
+ }
+}

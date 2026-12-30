@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "nimi": "Liukukitkakerroin",
+ "variantit": {
+  "kerroin": {
+   "tilanne": {
+    "laatikko": "Laatikkoa vedetään lattialla vaakasuoraan voimalla $F={{F}}\\,\\text{N}$. Laatikon massa on $m={{m}}\\,\\text{kg}$. Laatikko liikkuu tasaisella nopeudella eli nopeus pysyy samana, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "palikka": "Puupalikkaa vedetään pöydällä jousivaa'alla vaakasuoraan voimalla $F={{F}}\\,\\text{N}$. Palikan massa on $m={{m}}\\,\\text{kg}$. Palikka liikkuu tasaisella nopeudella eli nopeus pysyy samana, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "arkku": "Arkkua eli isoa laatikkoa vedetään varaston lattialla vaakasuoraan voimalla $F={{F}}\\,\\text{N}$. Arkun massa on $m={{m}}\\,\\text{kg}$. Arkku liikkuu tasaisella nopeudella, ja $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "Kuinka suuri on liukukitkakerroin $\\mu$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $F={{F}}\\,\\text{N}$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: liukukitkakerroin $\\mu$.",
+    "**Periaate.** Kun nopeus pysyy samana, kokonaisvoima on nolla. Siksi liukukitka $F_\\mu$ on yhtä suuri kuin veto $F$. Tukivoima $N$ on yhtä suuri kuin paino $mg$.",
+    "**Kaava.** $F_\\mu=\\mu N$. Ratkaise kerroin: $\\mu=\\dfrac{F_\\mu}{N}=\\dfrac{F}{mg}$.",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat newton, kilogramma ja $\\text{m/s}^2$.",
+    "**Laskeminen.** $\\mu=\\dfrac{ {{F}}\\,\\text{N} }{ {{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2 }$",
+    "**Vastaus.** $\\mu={{a}}$. Kitkakertoimella ei ole yksikköä. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tavallisilla pinnoilla liukukitkakerroin on yleensä alle 1. Silloin veto on pienempi kuin paino."
+   ]
+  }
+ },
+ "virheet": {
+  "kk-massa": "Jaoit voiman massalla. Kitkakerroin on kitkavoima jaettuna tukivoimalla. Vaakasuoralla pinnalla tukivoima on yhtä suuri kuin paino $mg$. Paino on newtoneina.",
+  "kk-nurin": "Jaoit tukivoiman kitkavoimalla. Jaa kitkavoima tukivoimalla."
+ }
+}

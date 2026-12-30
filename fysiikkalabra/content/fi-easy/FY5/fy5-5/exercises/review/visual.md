@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a76e3074147d94a4
-SCOPE: delta added-exercise from c40d9c4a41448fa7 base 16be6589b711
+CONTENT-HASH: 7328ac36a5a3bfb7
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy5-5-L2-10 reason 1 feedback — "väärä noin kertoimella $R \approx 10^{6}$" mixes a length with a factor — say "väärä noin kertoimella $10^{6}$".
+- [Minor] solutions.md L3 first task (open-exercises-L3-1280-2) — "Yhtälöllä [formula card] on toinenkin juuri" breaks the sentence around a card — put the remark in its own paragraph and keep the formula inline, or write "Myös miinusmerkkinen neliöjuuri antaa ratkaisun, $x \approx 4{,}32\cdot10^{5}\,\text{km}$."
+- [Minor] solutions.md order-of-magnitude solution — "alle noin $3$" is awkward Finnish — "Kerroin $1{,}6$ on pienempi kuin raja $\sqrt{10}\approx 3{,}2$".
+- [Minor] exercises.json, same task (5-19) — "Valitse suuruusluokka." still precedes the definition — move it to the end.
 
 ## Checked
-- Delta: fy5-5-L2-10 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- contact-6, -7, -8 (all open cards: L1–L3, task 5-19 texts and feedback), open-exercises-L3-1280-2 at full size.
+- Changed sentences and descriptions read in the diff; "Taulukon lukeminen" headings render.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

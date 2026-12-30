@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 25bc9b68d5df2da0
+CONTENT-HASH: c082c50a4c9ad65a
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the tolerance of s11 b (3 % to 2 %) (Finnish); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-s8 b "calculation" rounds to -273 °C while the solution gives -273,15 °C; the units_precision criterion covers the rounding, so no change needed.
+- s11 b, answer step (earlier text, not changed here): "enintään 43,8 t … kaksi tai kolme merkitsevää numeroa". Two figures by ordinary rounding give 44 t, slightly over the limit (freeboard 0.396 m); a largest allowed load would be rounded down to 43 t. The field accepts 43, 43.8 and 44.
 
 ## Checked
-Task totals: s8 5+6+4=15; s9 4+4+4+3=15; criterion points inside each part sum to the part total.
-Changed criteria recomputed against the solutions: n_B/n_A = 0,60 at 400 K and 200 K; T0 = 0 K = -273 °C; extension 200 K equals the measured span; p2 = 63,3 kPa -> 63 kPa (2 s.f.); dU = 2600-750 = 1850 J -> 1,85 kJ (decimals match Q = 2,60 kJ).
+- s11 b recomputed: 1000 kg/m³ · 48 m² · 1.10 m − 9.0 t = 43.8 t. Accepted range 42.92–44.68 t.
+- Typed into the page's own check function (flJudge): 43, 43.8, 44 accepted; 44.86 t (sea-water density used by mistake: 1020 · 52.8 − 9000 kg) is now "close", not accepted; 42.8 and 45 "close".
+- The Finnish text is the source; all numbers of its solutions and tasks were compared with the other two languages by script.

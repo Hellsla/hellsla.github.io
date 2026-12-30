@@ -1,25 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: b2b13b9ecb30b69c
+CONTENT-HASH: 4096cf21a178411f
 
 ## Blocking
 None.
 
 ## Polish
-- fy8-k6 d, Hyväksytään myös: "$29\text{–}33\,\text{mm}$". At $29\,\text{mm}$ the model gives $1.3\,\text{mSv}$ a year, and the key's band ($31.4 \pm 6\,\%$) starts at $29.5\,\text{mm}$. Suggest $30\text{–}33\,\text{mm}$, "when it follows from the student's own $\mu$".
-- fy8-k6 d, equation criterion: $\dot{H}_0$ there means the unshielded rate at $3.0\,\text{m}$, but in the solution it is the rate at $1.0\,\text{m}$, and the $3.0\,\text{m}$ rate is $\dot{H}_0/9$. Use $\dot{H}_\text{without}$ in the criterion.
-- fy8-k7 e, assumptions criterion: 1 p is given for naming an assumption, but the task does not ask for one. Add "State one assumption."
-- fy8-k5 b: the levels are those of a hydrogen atom, while ordinary cold hydrogen gas is molecular. "Cold atomic hydrogen gas" would be exact.
-- figures.json, alt text of fy8-k3-graph: "calculated number of decays" should be "number of pulses counted".
-- The first four apply to the Finnish and fi-easy versions too.
+- k2 c, tasks.json (carried): the tolerance 0.33 means 0.40–0.80 · 10⁻³⁴ J s, while the accepted answers say 0.5–0.8.
+- k3 d, solutions.md (carried): the "asked" line does not mention the comparison with √N that the task asks for; the answer makes it.
+- k1 c (carried): "absorb only photons whose energy …" lacks the ionisation exception that k5 b states; no error in the item's setting.
+- k3 a (carried): stray comma, "a smooth, curve that is concave up"; k5 b (carried): the tick names the ionisation exception, which the task does not ask for.
 
 ## Checked
-- Full independent review. The hash was b2b13b9ecb30b69c at the start and at the end.
-- One script with my own formulas recomputed the numbers of k1–k7 from the task data; all agree with the solutions and answers.py. The k2 extreme lines came from a slope scan: $h = 6.18$–$7.37 \cdot 10^{-34}\,\text{J}\,\text{s}$.
-- Previous blocking item (k6 d, row 4) is fixed: $e^{\mu d} = (\dot{H}_0/9)/\dot{H}$ follows from row 3 and leads to row 5.
-- k6 d: $d = 31.4\,\text{mm}$. The annual dose is $1.05\,\text{mSv}$ at $31\,\text{mm}$ and $0.94\,\text{mSv}$ at $32\,\text{mm}$, so rounding up is right. The task criteria and k6 e agree with $32\,\text{mm}$.
-- k5 b: the new Answer (exact match, smallest $10.2\,\text{eV}$) is right and agrees with the Principle and the criteria.
-- k1: exactly one correct option in each item; the distractor explanations and their numbers are right.
-- Rubric points add up in every part; totals are 20, 15, 15, 15, 15, 20 and 20 p.
-- Definitions, models and their conditions, causality, scope, units, significant figures and accepted methods were judged. Invented data is marked as an example.
-- Figures: the three SVGs in solutions.md were rendered without LaTeX typesetting. Points, error bars, lines and readings match the data. fy8-k1-stop was judged from figures.py.
-- Not checked: the built English page, and the legal source of the $1\,\text{mSv}$ limit.
+- Delta review: only the lines changed since c48cafba78995ba8, and the task, options and criteria they touch. The rest rests on the earlier report.
+- k1 a: electrons per second double with the photons per second; right.
+- k1 f: the emitted photon also has the same polarisation; right. The correct option names frequency, direction and phase, which stays true; still one correct option.
+- k2 LED: emission starts at roughly the gap energy, below the peak photon energy; agrees with the criterion detail.
+- k3 half-life: half of the nuclei decay on average, so the activity halves; the reading 3.2 min is unchanged and agrees.
+- k4 criterion: only the formula was split; 28.3 > 2.2 + 8.5 MeV holds, difference 17.6 MeV.
+- k5 d: wave function, |ψ|² as probability density; agrees with the criterion that names the wave function.
+- k6: the point-like source and negligible air attenuation are the conditions of the inverse-square step in part d. Recomputed: μ = 0.1137 1/mm, 160/9 = 17.8 and 0.5 µSv/h, d = 31.4 mm, so 32 mm.
+- Intro: "central topics" instead of the whole module; no physics changed.
+- Figure: only the grey of the extrapolation label changed, judged from the code and the SVG diff; not rendered.
+- practice.py check: OK (120 points). Hash the same at the start and the end.

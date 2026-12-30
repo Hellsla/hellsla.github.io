@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2af6e5d69798dec7
+CONTENT-HASH: ac3ec3da71dc3600
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim canvas — grass strip is lighter than the hills behind it only slightly; the rail feet on the grass are small at 360 px. Optional, no action needed.
+- [Minor] inquiry.json johtopaatos criteria — "omaa simulaation lukemien riviä" stacks genitives — "omaa riviä simulaation lukemista".
+- [Minor] lesson.md Energiaperiaate — "Yleisesti muutos on niiden voimien työ, …" — "Yleisesti muutos on yhtä suuri kuin niiden voimien työ, …".
+- [Minor] fig-2, fig-4 — small orange $E_\text{k}$ labels are paler than the simulation's orange text — use `#b84700` for label text if the figure palette allows.
 
 ## Checked
-- Delta (sim.js drawing only): fy4-8-sim-390, fy4-8-sim-t25-390, fy4-8-sim-t50-1280 (opened); docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-8-ennen-jalkeen.png (all states at 360, 390, 1280 px, both track shapes, running), fy4-8-koko-360.png.
-- Labels, h1 axis, dashed line, velocity arrow, bars and readout are in the same places as before; text is not covered by the hills or supports. Blue arrow still reads against the sky and the rail; the car stays distinct. Energy colours (Ep green, Ek blue, Emek purple, W orange) and the project's velocity/force colours are unchanged. No clipping or overflow. Page layout around the sim survived.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: sim-390, t25/t100-390, sim-1280, t50-1280; figs 1–4 (390), fig-row, theory-1280-1…4; own 390 px renders of the opened Johtopäätös model answer and Tiivistelmä; bar and label colours match the figures; nothing clipped.

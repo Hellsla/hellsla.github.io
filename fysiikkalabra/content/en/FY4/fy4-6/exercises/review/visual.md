@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f32e2283409f1d1b
-SCOPE: delta added-exercise from 1ace0703ffbec0e1 base 86e9f24666d2
+CONTENT-HASH: 68761cae93414fb7
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions.md fy4-6-L1-10, Closer calculation: the aligned block ends in a stray comma ("≈ 490 N,") because the sentence continues "that is ..."; end the block with a full stop or fold the sentence.
+- [Minor] solutions.md, order-of-magnitude task (last sentence) — the chapter name runs into the sentence: "see the FY1 chapter Physics as a science and the scales of the universe" — set the name in italics: "the FY1 chapter *Physics as a science and the scales of the universe*".
 
 ## Checked
-- Added exercise fy4-6-L1-10: opened fy4-6-open-exercises-1280-10.png and -11.png (choices, feedback colours, full solution, reasonableness). Typography, units in LaTeX, layout fine; the set still reads as one.
+- Delta. open-exercises 1280 px: the √10 sentence with its calculation block, the friction-graph task (reading $t = 2.0\,\text{s}$ / $2.5\,\text{s}$, table) and the braking-distance task (rewritten downhill formula against its free-body diagram, x down the slope).
+- Text and maths render, nothing clipped in those cards. Other cards not re-inspected; no 390 px capture of the changed solutions.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

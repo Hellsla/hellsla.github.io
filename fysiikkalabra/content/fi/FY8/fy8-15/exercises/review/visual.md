@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f2af4954a81ecd46
+CONTENT-HASH: 727b751723405385
 
 ## Blocking
 (none)
@@ -8,9 +8,7 @@ CONTENT-HASH: f2af4954a81ecd46
 (none)
 
 ## Checked
-- Delta: two exact flags (answers 6 and 18) read from source.
-- No rendered change: the "exact": true flag is data only; the layout checks (360-1280 px) are green in the packet.
-- Exercise captures are not present on disk for this packet (no review/shots); judged from the diff, since nothing visible changed.
+- delta: own 390 px element captures of preview/fy8-15.html (all details open): $37{,}841\,\text{MeV}$ Vastaus, omegabaryoni Järkevyys, vety-ytimeen task text, positron Vastaus; no KaTeX errors, width 390.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

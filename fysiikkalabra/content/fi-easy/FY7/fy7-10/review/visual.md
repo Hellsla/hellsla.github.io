@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: de45d22a44a4a5be
+CONTENT-HASH: e46c435ffd66cfc8
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] simulation canvas, weak reflected ray (a75/sim-390) — the halo around the faint reflected ray makes it slightly diffuse at small R; acceptable, optional: keep halo alpha proportional to R (already is).
+None.
 
 ## Checked
-- Delta (sim.js drawing only): after-captures extra-fy7-10-jalkeen-a75-1280, -a0-390, -lasi-ilma-kokonaisheijastus-390 (fi), before a75-1280 for comparison; this language's own fy7-10-sim-390 and fy7-10-sim-1280.
-- Gradients, light line under surface, lit point, beam halo and laser body: no clipping, labels (LaTeX) and angle arcs unobscured, ray colour unchanged, normal and protractor legible, TIR and normal-incidence states intact; page layout around the sim intact at 390 and 1280 px.
+- batch delta review: figure and row captures, sim-390, theory 1280 (new photo and caption), own captures of equal-media and other sim states, and the packet diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

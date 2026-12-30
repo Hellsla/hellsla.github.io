@@ -639,7 +639,7 @@
      "answer": {
       "value": 153,
       "unit": "s",
-      "tolerance": 0.04
+      "tolerance": 0.02
      },
      "criteria": [
       {
@@ -660,7 +660,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$T_{1/2} \\approx 153\\,\\text{s}$; tulokset $147$–$159\\,\\text{s}$ hyväksytään."
+       "detail": "$T_{1/2} \\approx 153\\,\\text{s}$; tulokset $150$–$156\\,\\text{s}$ hyväksytään."
       },
       {
        "key": "reasonableness",
@@ -1157,6 +1157,7 @@
     {
      "id": "b",
      "kind": "calc",
+     "check": false,
      "points": 4,
      "text": "Kuinka suuri on annosnopeus käytävässä seinän takana?",
      "hints": [
@@ -1228,6 +1229,7 @@
     {
      "id": "d",
      "kind": "calc",
+     "check": false,
      "points": 4,
      "text": "Kuinka paksu seinän pitää vähintään olla, jotta vuosiannos ei ylitä enimmäisannosta? Mainitse myös yksi mallin oletus, joka voi tehdä tuloksesta liian pienen, ja sen vaikutus.",
      "hints": [
@@ -1238,7 +1240,7 @@
      "answer": {
       "value": 23.6,
       "unit": "cm",
-      "tolerance": 0.03
+      "tolerance": 0.02
      },
      "criteria": [
       {
@@ -1358,6 +1360,7 @@
     {
      "id": "c",
      "kind": "calc",
+     "check": false,
      "points": 5,
      "text": "Arvioi, kuinka kauan sitten galaksien väliset etäisyydet olivat nollia, kun oletetaan, että etäisyydet ovat kasvaneet koko ajan samalla nopeudella. Anna vastaus vuosina.",
      "hints": [

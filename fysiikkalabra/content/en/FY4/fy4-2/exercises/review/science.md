@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2abc8a4bf0ab13d2
+CONTENT-HASH: 1c3cf0f0bf76f542
 
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-2/exercises/solutions.md:79 — (carried from the previous report, still open) the Substitution computes $t \approx 1.529\,\text{s}$, which only the Reasonableness check uses. Say so ("the rise time, for the check below") or move it there.
+- content/en/FY4/fy4-2/exercises/solutions.md:195 (L3-04) — "it decreases in every interval" describes the interval means, but can be read as a fall inside each interval, which the new last sentence says the data cannot show — write "it decreases from one interval to the next".
 
 ## Checked
-- L1-08: the only change is a paragraph split after the display block. The student's numbers are unchanged: $v = 19.6\,\text{m/s}$, $s = vt \approx 39\,\text{m}$, against the correct $\tfrac12 gt^2 = 19.6\,\text{m}$. The error the task targets is unchanged.
-- L3-03: the only change is that the sign convention became its own sentence ("The upward direction is positive"). Recomputed $v = B + 2At = 3.10 - 2 \cdot 4.86 \cdot 0.500 = -1.76\,\text{m/s}$, which equals the answer.
-- No answer, unit, tolerance, id or answers.py line changed in the diff.
+- Delta review: the changed lines were judged with their whole solutions and tasks; the other tasks stand on the previous PASS.
+- L3-04: the chord lies below the curve only if the slope also decreases inside the interval; the new text states this as an assumption, which is right.
+- L3-04 recomputed from the table: 5.00; 3.61; 2.92; 2.36 m/s²; 10.0 + 27.2 + 40.3 + 50.8 = 128.3 m.
+- The earlier Polish item "convex upwards" is gone with the new wording.
+- figures.json (approved change): the thrown-ball description agrees with the physics; 10/9.81 = 1.02 s.
+- Captures not opened (text change). Hash the same at the start and the end.

@@ -7,7 +7,10 @@
       "text": "A power plant feeds $500\\,\\text{MWh}$ of electrical energy into the electricity grid in a day. In the grid, $4.0\\,\\%$ of the sent energy is lost. How much energy arrives? Give your answer in megawatt-hours.",
       "answer": 480,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "This is the energy lost. The question asks for the energy delivered."}
+      ]
     },
     {
       "id": "fy2-7-L1-02",
@@ -16,7 +19,10 @@
       "figure": "fy2-7/sankey",
       "answer": 32.4,
       "unit": "MWh",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 14.4, "feedback": "You read the loss of the electricity grid. The question is about district heating."}
+      ]
     },
     {
       "id": "fy2-7-L1-03",
@@ -24,7 +30,10 @@
       "text": "$80.0\\,\\text{MWh}$ of electricity is sent into the national grid, and $76.8\\,\\text{MWh}$ reaches the users. What is the efficiency of the transfer? Give your answer as a percentage.",
       "answer": 96.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 104.167, "feedback": "Efficiency cannot exceed $100\\,\\%$. Which energy is the one sent out?"}
+      ]
     },
     {
       "id": "fy2-7-L1-04",
@@ -32,7 +41,10 @@
       "text": "A power plant feeds an electric power of $125\\,\\text{MW}$ into the network, and $4.0\\,\\%$ of the sent power is lost in the network. How much power arrives? Give your answer in megawatts.",
       "answer": 120,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "This is the loss power. The question asks for the power delivered."}
+      ]
     },
     {
       "id": "fy2-7-L1-05",
@@ -79,7 +91,10 @@
       "text": "$250\\,\\text{MWh}$ of electrical energy is sent into a regional electricity grid in a day, and $238\\,\\text{MWh}$ reaches the users. What share of the sent energy is lost? Give your answer as a percentage.",
       "answer": 4.8,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 95.2, "feedback": "This is the share delivered. The question asks for the share lost."}
+      ]
     },
     {
       "id": "fy2-7-L1-08",
@@ -92,7 +107,7 @@
     {
       "id": "fy2-7-L1-09",
       "level": 1,
-      "text": "A day, $500\\,\\text{kWh}$ of electrical energy is fed into the grid, and $4.0\\,\\%$ of the energy fed in is lost in the grid. Convert the loss to joules: look up the conversion between the kilowatt-hour and the joule in the MAFY table (mafytaulukot.fi). How much energy is lost? Give the answer in megajoules.",
+      "text": "In a day, $500\\,\\text{kWh}$ of electrical energy is fed into the grid, and $4.0\\,\\%$ of the energy fed in is lost in the grid. Convert the loss to joules: look up the conversion between the kilowatt-hour and the joule in the MAFY table (mafytaulukot.fi). How much energy is lost? Give the answer in megajoules.",
       "lookup": "MAFY",
       "answer": 72,
       "unit": "MJ",
@@ -110,7 +125,10 @@
       "text": "In a poorly insulated district heating network, $20\\,\\%$ of the energy sent into the network is lost, and $600\\,\\text{MWh}$ reaches the customers in a week. How much energy is lost in the network in a week? Give your answer in megawatt-hours.",
       "answer": 150,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "You took the loss share of the delivered energy. The loss percentage is of the energy sent."}
+      ]
     },
     {
       "id": "fy2-7-L2-02",
@@ -118,7 +136,10 @@
       "text": "A district of the city needs $1.20\\,\\text{GWh}$ of heat per week. The efficiency of the old district heating network is $80\\,\\%$. How much energy must the heating plant feed into the network per week? Give your answer in megawatt-hours.",
       "answer": 1500,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 960, "feedback": "You multiplied by the efficiency. Must more or less be fed in than is needed?"}
+      ]
     },
     {
       "id": "fy2-7-L2-03",
@@ -134,7 +155,11 @@
       "text": "A building needs district heating steadily at a power of $40.0\\,\\text{kW}$. In the old district heating network $20\\,\\%$ of the sent power is lost. How much energy must the heating plant feed into the network in a day for this building? Give your answer in kilowatt-hours.",
       "answer": 1200,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 960, "feedback": "You ignored the network loss."},
+        {"value": 768, "feedback": "You multiplied by the efficiency. The plant must feed in more than the building receives."}
+      ]
     },
     {
       "id": "fy2-7-L2-05",
@@ -176,7 +201,10 @@
             "381"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 10.6472, "feedback": "You compared the loss with the delivered energy. The question asks for the share of the energy fed in."}
+      ]
     },
     {
       "id": "fy2-7-L2-06",
@@ -297,16 +325,20 @@
     {
       "id": "fy2-7-L2-09",
       "level": 2,
-      "text": "The figure shows the energy flows of an electricity grid and a district heating network. A week, $250\\,\\text{MWh}$ of energy is fed into each of the two. Read from the figure what share of the energy fed in is lost in each network. How much more energy is lost in the district heating network than in the electricity grid in a week? Give the answer in megawatt-hours.",
+      "text": "The figure shows the energy flows of an electricity grid and a district heating network. In a week, $250\\,\\text{MWh}$ of energy is fed into each of the two. Read from the figure what share of the energy fed in is lost in each network. How much more energy is lost in the district heating network than in the electricity grid in a week? Give the answer in megawatt-hours.",
       "figure": "fy2-7/sankey",
       "answer": 12.5,
       "unit": "MWh",
-      "tolerance": 0.05
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 22.5, "feedback": "This is the district heating loss. The question asks how much more it is than in the grid."},
+        {"value": 10, "feedback": "This is the grid loss. Calculate the district heating loss too and compare."}
+      ]
     },
     {
       "id": "fy2-7-L2-10",
       "level": 2,
-      "text": "The page <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila (Power system status)</a> (read 16 November 2026) of Fingrid, the Finnish transmission system operator, shows the state of the Finnish electricity system in real time. The table gives the readings on the page on 16.11.2026 at 10.48. The task works with the table even though the readings on the page have changed since; you may also look at the current view of the page and compare it with the table. On the page, import is negative and export is positive. The production sources do not add up exactly to the total production, because real-time measurements have small differences.\n\na) Calculate the difference between the consumption power and the production power and compare it with the net import.\n\nb) Calculate how much electrical energy would be consumed in Finland in one hour if the consumption power stayed at the level of the table. Give the answer in gigawatt-hours.\n\nc) Calculate the shares of wind power and nuclear power in the total production.\n\nThe answer field takes the energy of part b).",
+      "text": "The page <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila (Power system status)</a> (read 16 November 2026) of Fingrid, the Finnish transmission system operator, shows the state of the Finnish electricity system in real time. The table gives the readings on the page on 16 November 2026 at 10:48. The task works with the table even though the readings on the page have changed since; you may also look at the current view of the page and compare it with the table. On the page, import is negative and export is positive. The production sources do not add up exactly to the total production, because real-time measurements have small differences.\n\na) Calculate the difference between the consumption power and the production power and compare it with the net import.\n\nb) Calculate how much electrical energy would be consumed in Finland in one hour if the consumption power stayed at the level of the table. Give the answer in gigawatt-hours.\n\nc) Calculate the shares of wind power and nuclear power in the total production.\n\nThe answer field takes the energy of part b).",
       "kind": [
         "data",
         "reasoning"
@@ -315,7 +347,7 @@
       "unit": "GWh",
       "tolerance": 0.02,
       "data": {
-        "caption": "Fingrid: Sähköjärjestelmän tila (power system status), read 16.11.2026 at 10.48",
+        "caption": "Fingrid: Sähköjärjestelmän tila (power system status), read 16 November 2026 at 10:48",
         "columns": [
           "Quantity",
           "Power $P\\,(\\text{MW})$"
@@ -371,7 +403,7 @@
     {
       "id": "fy2-7-L2-11",
       "level": 2,
-      "text": "The electricity use of a household can be estimated from its mean power: the energy is $E = Pt$, and the unit conversion is $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$. The electrical devices of a flat (lights, refrigerator, cooking, entertainment electronics; no electric heating) have, for example, a mean power of about $0.5\\,\\text{kW}$ over the whole year. First estimate in your head the order of magnitude of the electrical energy the flat uses in a year, in joules.",
+      "text": "The electricity use of a household can be estimated from its mean power: the energy is $E = Pt$, and the unit conversion is $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$. The electrical devices of a large flat (lights, refrigerator, cooking, entertainment electronics; no electric heating) have, for example, a mean power of about $0.5\\,\\text{kW}$ over the whole year. First estimate in your head the order of magnitude of the electrical energy the flat uses in a year, in joules.",
       "kind": [
         "model",
         "reasoning"
@@ -401,20 +433,20 @@
       "reason_prompt": "Which reasoning produces your answer?",
       "reasons": [
         {
-          "text": "The power $0.5\\,\\text{kW}$ is multiplied directly by the number of seconds in a year, $3.2\\cdot10^{7}\\,\\text{s}$, and the result is read as joules.",
+          "text": "The power $0.5\\,\\text{kW}$ is multiplied by the seconds in a year, $3.2\\cdot10^{7}\\,\\text{s}$, and the product is directly in joules.",
           "feedback": "The unit is missed: the product is $1.6\\cdot10^{7}\\,\\text{kJ}$, because the power is in kilowatts. In joules the result is $1.6\\cdot10^{10}\\,\\text{J}$, a thousand times larger."
         },
         {
-          "text": "The power is $0.5\\,\\text{kW}$ and the time $8760\\,\\text{h}$, so $E = Pt$ gives kilowatt-hours. They are converted to joules with the factor $3.6\\cdot10^{6}\\,\\text{J/kWh}$.",
-          "feedback": "Correct: $E = Pt$ holds when the mean power is known, and $1\\,\\text{kWh}$ is the power $1\\,\\text{kW}$ for one hour, $3.6\\cdot10^{6}\\,\\text{J}$.",
+          "text": "When the time is in hours, $E = Pt$ gives kilowatt-hours, and $1\\,\\text{kWh}$ is $3.6\\cdot10^{6}\\,\\text{J}$.",
+          "feedback": "Correct: $E = Pt$ holds when the mean power is known, and $1\\,\\text{kWh}$ is the energy used at a power of $1\\,\\text{kW}$ in one hour, that is, $3.6\\cdot10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {
-          "text": "A household's power can be several kilowatts at a moment, so $5\\,\\text{kW}$ is a fair mean power.",
+          "text": "The momentary power can be several kilowatts, so $5\\,\\text{kW}$ is a fair mean power.",
           "feedback": "A peak power is not a mean power: most devices are off most of the time. The power $5\\,\\text{kW}$ would give $43\\,800\\,\\text{kWh}$ or $1.6\\cdot10^{11}\\,\\text{J}$ in a year, ten times as much."
         },
         {
-          "text": "A kilowatt-hour is $3600\\,\\text{J}$ because an hour has $3600\\,\\text{s}$, so $4380\\,\\text{kWh}$ is $4380\\cdot 3600\\,\\text{J}$.",
+          "text": "An hour has $3600\\,\\text{s}$, so $1\\,\\text{kWh}$ is $3600\\,\\text{J}$ and the factor is $3600\\,\\text{J/kWh}$.",
           "feedback": "The seconds of an hour give only a watt-hour: $1\\,\\text{Wh} = 3600\\,\\text{J}$. A kilowatt-hour is a thousand times more, $3.6\\cdot10^{6}\\,\\text{J}$. The product $4380\\cdot 3600\\,\\text{J} = 1.6\\cdot10^{7}\\,\\text{J}$ would be a thousandth of the right value."
         }
       ]
@@ -427,7 +459,10 @@
       "text": "The customers of a district heating network need $600\\,\\text{MWh}$ of heat per week. The loss of the network is $9.0\\,\\%$ of the sent energy. The insulation of the pipes is improved, and the loss decreases to $6.0\\,\\%$. How much less energy must the heating plant feed into the network per week? Give your answer in megawatt-hours.",
       "answer": 21,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 18, "feedback": "You took the loss percentages of the customers' energy. The loss is a share of the energy sent."}
+      ]
     },
     {
       "id": "fy2-7-L3-02",
@@ -443,17 +478,20 @@
       "text": "The loss power of a district heating pipework is steadily $150\\,\\text{kW}$. The heating of one detached house uses $20\\,\\text{MWh}$ in a year. The annual loss of the pipework equals the annual heating energy of how many houses, when a year has $8760\\,\\text{h}$?",
       "answer": 66,
       "unit": "houses",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1314, "feedback": "This is the yearly loss in megawatt-hours. The question asks for the number of houses."}
+      ]
     },
     {
       "id": "fy2-7-L3-04",
       "level": 3,
-      "text": "The table contains an example data set of the average power of the heat losses of a detached house during the heating season, by building part. The house gets its heat from a district heating network whose loss is $9.0\\,\\%$ of the sent energy. Assume that the loss of the network is $9.0\\,\\%$ of the sent energy also after the improvement. The heating season is $5000\\,\\text{h}$. Three improvements are considered: A) insulating the external walls reduces the loss power of the walls by $50\\,\\%$, B) replacing the windows reduces the loss power of the windows by $40\\,\\%$, and C) extra insulation of the upper floor reduces the loss power of the upper floor by $60\\,\\%$.\n\na) Calculate the thermal energy that each improvement saves in the house during the heating season and choose the improvement that saves the most.\n\nb) How much less energy must the heating plant feed into the network during the heating season when the house carries out this improvement? Give your answer in megawatt-hours.\n\nc) Justify your choice in writing, and explain why the saving of the heating plant is greater than the saving of the house.",
+      "text": "The table contains an example data set of the average power of the heat losses of a detached house during the heating season, by building part. The house gets its heat from a small district heating network whose loss is $20\\,\\%$ of the sent energy. Assume that the loss of the network is $20\\,\\%$ of the sent energy also after the improvement. The heating season is $5000\\,\\text{h}$. Three improvements are considered: A) insulating the external walls reduces the loss power of the walls by $50\\,\\%$, B) replacing the windows reduces the loss power of the windows by $40\\,\\%$, and C) extra insulation of the roof (top-floor ceiling) reduces the loss power of the roof by $60\\,\\%$.\n\na) Calculate the thermal energy that each improvement saves in the house during the heating season and choose the improvement that saves the most.\n\nb) How much less energy must the heating plant feed into the network during the heating season when the house carries out this improvement? Give your answer in megawatt-hours.\n\nc) Justify your choice in writing, and explain why the saving of the heating plant is greater than the saving of the house.",
       "kind": [
         "data",
         "reasoning"
       ],
-      "answer": 6.6,
+      "answer": 7.5,
       "unit": "MWh",
       "tolerance": 0.02,
       "data": {
@@ -468,7 +506,7 @@
             "2.4"
           ],
           [
-            "upper floor",
+            "roof (top-floor ceiling)",
             "1.5"
           ],
           [
@@ -484,7 +522,10 @@
             "1.4"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 6, "feedback": "This is the saving in the house. The plant also has to supply the network loss."}
+      ]
     },
     {
       "id": "fy2-7-L3-05",
@@ -531,7 +572,10 @@
             "5.5"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 3.675, "feedback": "You averaged the loss percentages. Different amounts of energy are transferred in the periods."}
+      ]
     }
   ]
 }

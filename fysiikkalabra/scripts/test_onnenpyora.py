@@ -52,8 +52,12 @@ In a browser:
     next / previous / Lopeta, the plan is in localStorage only (no phase running after a reload), its own Peruuta muutos / Tee uudelleen (also Ctrl+Z / Ctrl+Y in the card),
     typed HTML shown as text, fi/en, 390 px, no network (this part runs over a local http server: the timer is an iframe)
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
+  - board HTML from a file or from storage is cleaned by an allowlist (audit 2026-12-23, V3): hostile payloads run and fetch nothing, formulas
+    included; a rich ordinary board comes out of Tallenna exactly as it went in
+  - a remembered name list is deleted only after a question (V5); Space presses the focused button and opens a hidden timer before starting it,
+    Esc then Tab / Shift+Tab leaves the board text (V6); a window with an old copy of a board warns and does not write over a newer one (V4)
 Exit status 1 on any failure."""
-import os, pathlib, sys
+import os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
@@ -1227,6 +1231,7 @@ with sync_playwright() as pw:
     check(st and st.count("Testinimi") == 3, f"100.2: a drawn name that is out for now stays in the saved list (names left on screen: {left})")
     # import
     page.click("#wheelForget")
+    if page.is_visible("#uiDialog"): page.click("#uiOk")     # the question before a saved list is deleted (tested below)
     check(page.input_value("#wheelNames") == "" and page.evaluate("localStorage.getItem('kiviruukki.roster')") is None and not page.is_checked("#wheelRemember"),
           "100.2: Unohda lista deletes the saved list, unticks the box and clears the list")
     check("Lista on tyhjä" in page.inner_text("#wheelNote") and page.is_disabled("#wheelSpin"), "100.2: an empty list says so and cannot spin")
@@ -1280,10 +1285,10 @@ with sync_playwright() as pw:
     fs = page.evaluate("parseFloat(getComputedStyle(document.querySelector('.lb-goal')).fontSize)")
     check(fs >= 20, f"100.1: the goal text is large ({fs:.0f} px)")
     tf = page.frame_locator("#timerFrame")
-    check(page.is_visible("#widget-timer") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko") and tf.locator("#time").inner_text().startswith("4:5"),
+    check(page.is_visible("#widget-timer") and tf.locator("#startBtn").inner_text().strip().endswith("Pysäytä") and tf.locator("#time").inner_text().startswith("4:5"),
           "100.1: starting a phase opens the Ajastin and starts it with the phase's minutes (5)")
     page.click("#lessonNext"); page.wait_for_timeout(1200)
-    check("Ohjattu työ" in ban.inner_text() and tf.locator("#time").inner_text().startswith("2:2") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko"),
+    check("Ohjattu työ" in ban.inner_text() and tf.locator("#time").inner_text().startswith("2:2") and tf.locator("#startBtn").inner_text().strip().endswith("Pysäytä"),
           "100.1: the next phase starts the timer again with its own minutes (2:30)")
     page.click("#lessonPrev"); page.wait_for_timeout(1000)
     check("Aloitus" in ban.inner_text() and page.is_disabled("#lessonPrev"), "100.1: the previous phase comes back; there is none before the first")
@@ -1345,7 +1350,239 @@ with sync_playwright() as pw:
     check(g["card"] and g["banner"] and g["noscroll"], f"100.1 (390): the lesson card and the banner fit the screen ({g})")
     if SHOTS:
         page.screenshot(path=os.path.join(SHOTS, "ruukkitaulu-100-1-390.png"))
+    ctx.close()
+
+    # ---- V3: board HTML from a file or from storage can run nothing (audit 2026-12-23) -----------------------------------
+    import json
+    BAD = "window.parent.__x=(window.parent.__x||[]).concat('%s')"
+    hostile = [
+        '<img src=x onerror="%s">' % (BAD % "img"),
+        '<svg onload="%s"><circle r="5"/></svg>' % (BAD % "svg"),
+        '<script>%s</script><img src="data:image/png;base64,AAAA" onerror="%s">' % (BAD % "script", BAD % "dataimg"),
+        '<iframe srcdoc="<script>%s</script>"></iframe><iframe src="https://evil.invalid/frame"></iframe>' % (BAD % "iframe"),
+        '<a href="javascript:%s">linkki</a><a href=" JaVaScRiPt:%s">toinen</a>' % (BAD % "a", BAD % "a2"),
+        '<div onclick="%s" onmouseover="%s" onfocus="%s" autofocus tabindex="0" id="uiDialog">teksti <b onpointerenter="%s">lihava</b></div>' % ((BAD % "ev",) * 4),
+        '<math><mtext><table><mglyph><style><img src=x onerror="%s"></style></mglyph></table></mtext></math>' % (BAD % "mxss1"),
+        '<svg></p><style><a id="</style><img src=x onerror=%s>">' % "window.__x=['mxss2']",
+        '<noscript><p title="</noscript><img src=x onerror=window.__x=[1]>">x</p></noscript>',
+        '<form id="f"><input name="attributes"><input name="childNodes"><img src=x onerror="%s"></form>' % (BAD % "form"),
+        '<video><source onerror="%s" src="https://evil.invalid/v"></video><object data="https://evil.invalid/o"></object><embed src="https://evil.invalid/e">' % (BAD % "video"),
+        '<img src="https://evil.invalid/pixel.png" srcset="https://evil.invalid/2.png 2x" alt="verkko">',
+        '<div style="background-image:url(https://evil.invalid/bg.png); color: red">tausta</div><span style="background:u\\72l(https://evil.invalid/esc.png)">x</span>',
+        '<link rel="stylesheet" href="https://evil.invalid/s.css"><meta http-equiv="refresh" content="0;url=https://evil.invalid/m"><style>@import "https://evil.invalid/i.css";</style>',
+        '<span class="math" data-latex="\\text{&lt;img src=x onerror=&quot;%s&quot;&gt;}"></span>' % "window.__x=['latex']",
+        '<span class="math" data-latex="x^{\\text{&lt;img src=&quot;https://evil.invalid/latex.png&quot;&gt;}}"></span>',
+    ]
+    payload = "<div>ALKU</div>" + "".join(hostile)
+    DANGER = """(() => { const e = document.getElementById('editor');
+      const tags = [...e.querySelectorAll('script,iframe,object,embed,link,meta,form,input,video,source,style:not(.math style),.editor > svg')].map(n => n.tagName);
+      const attrs = [...e.querySelectorAll('*')].flatMap(n => [...n.attributes].filter(a => /^on/i.test(a.name) || /javascript:|evil\\.invalid/i.test(n.closest('.math') && a.name === 'data-latex' || n.tagName === 'IMG' && a.name === 'src' ? '' : a.value) || ['autofocus', 'id', 'srcset', 'srcdoc'].includes(a.name) && !n.closest('.math')).map(a => n.tagName + ' ' + a.name));
+      return tags.concat(attrs); })()"""
+
+    def watched(context):
+        page = context.new_page(); out = []; errs = []
+        page.on("request", lambda r: out.append(r.url) if not r.url.startswith(("file:", "data:", "blob:", "about:")) else None)
+        page.on("pageerror", lambda e: errs.append(str(e)))
+        page.goto(PAGE); page.wait_for_selector(".board-tab.on")
+        out.clear()      # the page's own web font
+        return page, out, errs
+
+    def open_file(page, boards):
+        data = {"app": "kiviruukki-classroom", "version": 1, "boards": boards}
+        with page.expect_file_chooser() as fc:
+            page.click(".board-io >> text=Avaa")
+        fc.value.set_files(files=[{"name": "taulu.json", "mimeType": "application/json", "buffer": json.dumps(data).encode("utf-8")}])
+        page.wait_for_selector("#uiDialog[open]"); page.click("#uiOk")
+
+    def saved_boards(page):
+        with page.expect_download() as dl:
+            page.click(".board-io >> text=Tallenna")
+        return {b["name"]: b for b in json.loads(pathlib.Path(dl.value.path()).read_text(encoding="utf-8"))["boards"]}
+
+    def clean_after(page, out, errs, how):
+        page.wait_for_timeout(800)
+        for sel in ("#editor a", "#editor b"):
+            if page.locator(sel).count(): page.locator(sel).first.hover(force=True)
+        ran = page.evaluate("window.__x || null")
+        check(ran is None, f"V3 {how}: no code from the board runs ({ran})")
+        check([u for u in out if not u.endswith("/pixel.png")] == [], f"V3 {how}: nothing but a plain web picture is fetched ({out[:4]})")
+        check(how == "stored board" or page.locator('#editor img[src="https://evil.invalid/pixel.png"]').count() >= 1, f"V3 {how}: a picture from the web keeps its address")
+        left = page.evaluate(DANGER)
+        check(left == [] and "ALKU" in page.inner_text("#editor"), f"V3 {how}: no forbidden element or attribute is left, the text is ({left[:6]})")
+        check(not errs, f"V3 {how}: no page errors: " + "; ".join(errs[:3]))
+
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}, accept_downloads=True)
+    ctx.route("**/*evil.invalid*/**", lambda route: route.abort())
+    page, out, errs = watched(ctx)
+    open_file(page, [{"id": "bad1", "name": "Vieras", "html": payload, "strokes": []}])
+    clean_after(page, out, errs, "imported file")
+    kept = saved_boards(page)["Vieras"]["html"]
+    check(not re.search(r"<(script|iframe|svg|object|embed|form|style)\b|\son\w+=|javascript:", re.sub(r'data-latex="[^"]*"', "", kept), re.I), "V3: the imported board is stored cleaned")
+    page.reload(); page.wait_for_selector(".board-tab.on"); out.clear()
+    clean_after(page, out, errs, "the same board after a reload")
+    ctx.close()
+    # a board that is already in this browser's database (imported before the fix), and the old one-note storage
+    ctx = br.new_context(viewport={"width": 1280, "height": 720})
+    ctx.route("**/*evil.invalid*/**", lambda route: route.abort())
+    page, out, errs = watched(ctx)
+    stored = "<div>ALKU</div>" + "".join(h for h in hostile if "pixel.png" not in h)   # a web image already on a board stays
+    page.evaluate("""html => new Promise(res => { const rq = indexedDB.open('kiviruukki-classroom'); rq.onsuccess = () => {
+        const tx = rq.result.transaction('boards', 'readwrite'); tx.objectStore('boards').put({id: 'old', name: 'Vanha', html, strokes: [], created: 1});
+        tx.oncomplete = () => { localStorage.setItem('kiviruukki.board', 'old'); localStorage.removeItem('kiviruukki.rev.old'); res(); }; }; })""", stored)
+    page.evaluate("window.onbeforeunload = null")
+    page.reload(); page.wait_for_selector(".board-tab.on"); out.clear()
+    clean_after(page, out, errs, "stored board")
+    ctx.close()
+    ctx = br.new_context(viewport={"width": 1280, "height": 720})
+    ctx.add_init_script("if (!sessionStorage.getItem('seeded')){ sessionStorage.setItem('seeded', '1'); localStorage.setItem('kiviruukki.note', %s); }" % json.dumps(stored))
+    ctx.route("**/*evil.invalid*/**", lambda route: route.abort())
+    page = ctx.new_page(); page.goto(PAGE); page.wait_for_selector(".board-tab.on")
+    page.click(".board-tab button >> text=Taulu 1")     # the old note becomes the first board; the page opens on a clean one
+    page.wait_for_timeout(800)
+    check(page.evaluate("window.__x || null") is None and "ALKU" in page.inner_text("#editor"), "V3 old one-note storage: opens without running anything")
+    ctx.close()
+    # LaTeX pasted into an open equation
+    ctx = br.new_context(viewport={"width": 1280, "height": 720})
+    page, out, errs = watched(ctx)
+    page.click("#editor"); page.click("#addMathBtn"); page.wait_for_selector(".math-editor textarea", state="attached")
+    page.evaluate(r"""() => { const ta = document.querySelector('.math-editor textarea:not(.latex-src)'); const dt = new DataTransfer();
+      const text = String.raw`\text{<img src=x onerror=window.__x=1>}`; dt.setData('text/plain', text);
+      // a script's event inserts nothing: unless the page stopped it, put the text in as the browser would
+      if (ta.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true}))) ta.value = text; }""")
+    page.wait_for_timeout(500)
+    check(page.evaluate("window.__x || null") is None and page.locator(".math-editor img[src=x]").count() == 0, "V3: LaTeX pasted into an equation builds no HTML")
+    ctx.close()
+
+    # an ordinary board goes in and comes out exactly the same
+    PNG = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhWpOswAAAABJRU5ErkJggg=="
+    RICH = ('<span class="img-wrap free" contenteditable="false" style="width: 30%; left: 12.50%; top: 2.250em;"><img alt="Liitetty kuva" src="' + PNG + '">'
+            '<span class="img-label boxed" style="left: 50%; top: 40.5%;"><span class="lbl-grip" contenteditable="false" title="Siirrä tekstiä vetämällä"></span>'
+            '<span class="lbl-text" contenteditable="true" spellcheck="true">Voima <b>F</b></span></span></span>'
+            '<div style="margin-left: 2em;"><b>lihava</b> <i>kursiivi</i> <u>alle</u> <strike>yli</strike> H<sub>2</sub>O m<sup>2</sup></div>'
+            '<div><span style="color: rgb(220, 38, 38);">punainen</span> <font color="#2563eb">sininen</font> <span style="font-size: calc(var(--fs) * 1.4);">iso</span>'
+            '<span style="background-color: transparent; font-family: Lato, sans-serif; text-align: center;">keski</span></div>'
+            '<ul><li>yksi</li><li style="margin-left: 1em;">kaksi</li></ul><ol start="3"><li>kolme</li></ol><h2>Otsikko</h2><blockquote>lainaus</blockquote>'
+            '<p>rivi<br><a href="https://ruukkilab.fi/">linkki</a></p>'
+            '<div>Kaava <span class="math" contenteditable="false" data-latex="F=ma" title="Muokkaa kaavaa klikkaamalla" style="color: rgb(37, 99, 235);"></span>'
+            ' ja <span class="math" contenteditable="false" data-latex="v&lt;c\\ \\text{kun } x&gt;0" title="Muokkaa kaavaa klikkaamalla"></span></div>'
+            '<div><span class="img-wrap float-right" contenteditable="false" style="width: 25%;"><img src="' + PNG + '" alt="toinen"></span>loppu &amp; &lt;b&gt; näkyvissä</div>')
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}, accept_downloads=True)
+    page, out, errs = watched(ctx)
+    open_file(page, [{"id": "rich", "name": "Rikas", "html": RICH, "strokes": []}])
+    page.wait_for_timeout(500)
+    got = saved_boards(page)["Rikas"]["html"]
+    at = next((i for i, (a, b) in enumerate(zip(got, RICH)) if a != b), min(len(got), len(RICH)))
+    check(got == RICH, "V3: a rich ordinary board is saved exactly as it was opened" + ("" if got == RICH else f" (differs at {at}: {got[at:at + 80]!r})"))
+    check(page.locator("#editor .math .mq-root-block").count() == 2 and page.locator("#editor img").count() == 2 and out == [] and not errs, f"V3: its formulas and images show ({out} {errs})")
+    open_file(page, [{"id": "rich", "name": "Rikas", "html": RICH, "strokes": []}])
+    check(page.locator(".board-tab").count() == 1, "V3: opening the same file again adds no copy")
+    ctx.close()
+
+    # ---- V5: a remembered name list is deleted only after a question ----------------------------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabNames")
+    ROSTER = "localStorage.getItem('kiviruukki.roster')"
+    page.fill("#wheelNames", "Testinimi Alfa\nTestinimi Beeta"); page.check("#wheelRemember")
+    for button in ("#wheelClearNames", "#wheelForget"):
+        page.click(button)
+        asked = page.is_visible("#uiDialog") and page.inner_text("#uiTitle") == "Poistetaanko tallennettu nimilista?"
+        check(asked, f"V5: {button} asks 'Poistetaanko tallennettu nimilista?' first")
+        if asked: page.click("#uiCancel")
+        check("Testinimi Beeta" in (page.evaluate(ROSTER) or "") and "Testinimi Beeta" in page.input_value("#wheelNames") and page.is_checked("#wheelRemember"), f"V5: {button} then Peruuta keeps the list")
+        if not asked: page.fill("#wheelNames", "Testinimi Alfa\nTestinimi Beeta"); page.check("#wheelRemember")
+    page.click("#wheelClearNames")
+    if page.is_visible("#uiDialog"): page.click("#uiOk")
+    check(page.input_value("#wheelNames") == "" and "Testinimi" not in (page.evaluate(ROSTER) or ""), "V5: after Poista the list is gone")
+    page.uncheck("#wheelRemember"); page.fill("#wheelNames", "Testinimi Gamma"); page.click("#wheelClearNames")
+    check(not page.is_visible("#uiDialog") and page.input_value("#wheelNames") == "", "V5: a list that is not remembered is cleared without a question")
+    page.click("#langBtn"); page.fill("#wheelNames", "Testinimi Alfa"); page.check("#wheelRemember"); page.click("#wheelForget")
+    check(page.is_visible("#uiDialog") and page.inner_text("#uiTitle") == "Delete the saved name list?", "V5: the question is in English too")
+    check(not errs, f"V5: no page errors ({errs})")
+    ctx.close()
+
+    # ---- V6: Space on a button, and leaving the text area with the keyboard ------------------------------------------------
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}, reduced_motion="reduce")
+    page = ctx.new_page(); errs = []
+    page.on("pageerror", lambda e: errs.append(str(e)))
+    page.goto(URL); page.wait_for_selector("#widget-timer", state="attached"); page.wait_for_timeout(600)
+    tf = page.frame_locator("#timerFrame")
+    running = lambda: tf.locator("#startBtn").inner_text().strip().endswith("Pysäytä")
+    page.focus("#langBtn"); page.keyboard.press("Space")
+    check(page.get_attribute("#langBtn", "title") == "Suomeksi" and page.is_hidden("#widget-timer"), "V6: Space on a focused button presses that button")
+    page.wait_for_timeout(200)
+    check(not tf.locator("#startBtn").inner_text().strip().endswith(("Pysäytä", "Pause")), "V6: and starts no timer")
+    page.focus("#langBtn"); page.keyboard.press("Space")
+    page.evaluate("document.activeElement.blur()"); page.keyboard.press("Space"); page.wait_for_timeout(400)
+    check(page.is_visible("#widget-timer") and running(), "V6: Space with no focus opens the hidden Ajastin and starts it")
+    page.keyboard.press("Space"); page.wait_for_timeout(200)
+    check(page.is_visible("#widget-timer") and not running(), "V6: Space again pauses it")
+    INSIDE = "document.getElementById('editor').contains(document.activeElement)"
+    page.evaluate("""() => { document.getElementById('editor').innerHTML = '<div>rivi <span class="img-wrap" contenteditable="false"><span class="img-label"><span class="lbl-text" contenteditable="true">nimi</span></span></span></div><div>toinen</div>'; }""")
+    for key in ("Tab", "Shift+Tab"):
+        page.click("#editor > div:last-child"); page.keyboard.press("Tab")
+        check(page.evaluate(INSIDE) and "margin-left" in page.inner_html("#editor"), f"V6: Tab still indents (before Esc, {key})")
+        page.keyboard.press("Escape"); page.keyboard.press(key)
+        check(not page.evaluate(INSIDE), f"V6: Esc then {key} moves the focus out of the text")
+        page.wait_for_timeout(100)
+        check(page.locator("#editor [tabindex]").count() == 0, f"V6: nothing is left changed in the text ({key})")
+    page.click("#editor > div:last-child"); page.keyboard.press("Escape"); page.keyboard.type("a"); page.keyboard.press("Tab")
+    check(page.evaluate(INSIDE), "V6: after typing, Tab indents again")
+    check(not errs, f"V6: no page errors ({errs})")
+    ctx.close()
+
+    # ---- V4: two windows on the same board ----------------------------------------------------------------------------
+    ctx = br.new_context(viewport={"width": 1280, "height": 720})
+    a, _, errs_a = watched(ctx)
+    a.click("#editor"); a.keyboard.type("yhteinen"); a.wait_for_timeout(600)
+    b, _, errs_b = watched(ctx)
+    check("yhteinen" in b.inner_text("#editor"), "V4: the second window opens the same board")
+    WARN = "document.getElementById('noteFooter').textContent"
+    a.click("#editor"); a.keyboard.press("End"); a.keyboard.type(" uudempi"); a.wait_for_timeout(600)
+    b.click("#editor"); b.keyboard.press("End"); b.keyboard.type(" vanhempi"); b.wait_for_timeout(600)
+    check(b.evaluate(WARN) == "Taulu on muuttunut toisessa ikkunassa. Lataa sivu uudelleen.", f"V4: the window with the old copy warns ({b.evaluate(WARN)!r})")
+    STORED = """() => new Promise(res => { const rq = indexedDB.open('kiviruukki-classroom'); rq.onsuccess = () => {
+        const g = rq.result.transaction('boards').objectStore('boards').getAll(); g.onsuccess = () => res(g.result.map(x => x.html).join()); }; })"""
+    held = b.evaluate(STORED)
+    check("uudempi" in held and "vanhempi" not in held, f"V4: the newer text is not written over ({held[:60]!r})")
+    b.close(); a.reload(); a.wait_for_selector(".board-tab.on")
+    a.click("#editor"); a.keyboard.press("End"); a.keyboard.type(" jatko"); a.wait_for_timeout(100); a.reload(); a.wait_for_selector(".board-tab.on")
+    check("jatko" in a.inner_text("#editor") and a.evaluate(WARN) == "", "V4: one window saves as before, also right before a reload, without a warning")
+    check(not errs_a and not errs_b, f"V4: no page errors ({errs_a} {errs_b})")
+    ctx.close()
+    # a deleted board brought back from a file after a reload is saved again, not taken for another window's
+    ctx = br.new_context(viewport={"width": 1280, "height": 720})
+    page, _, errs = watched(ctx)
+    BOARD = [{"id": "back", "name": "Palautettu", "html": "<div>varmuuskopio</div>", "strokes": []}]
+    open_file(page, BOARD)
+    page.click("[aria-label='Poista taulu'] >> nth=-1"); page.click("#uiOk"); page.wait_for_timeout(300)
+    page.reload(); page.wait_for_selector(".board-tab.on")
+    open_file(page, BOARD); page.wait_for_timeout(300)
+    page.reload(); page.wait_for_selector(".board-tab.on")
+    check("Palautettu" in page.inner_text("#boards") and page.evaluate("document.getElementById('noteFooter').textContent") == "" and not errs,
+          "V4: a deleted board opened again from a file is saved")
     ctx.close(); srv.shutdown()
+    # B 767, S4: the small texts of Ruukkitaulu
+    ctx = br.new_context(viewport={"width": 360, "height": 740}); page = ctx.new_page(); page.goto(PAGE); page.wait_for_selector(".board-tab.on")
+    link = page.locator("#toolsLink")
+    check(page.title() == "Ruukkitaulu", "S4: the tab is called Ruukkitaulu")
+    check(link.is_visible() and link.get_attribute("href") == "luokka/index.html", "S4: a link back to the tools")
+    tall = lambda: page.evaluate("document.querySelector('.topbar').offsetHeight")
+    with_link = tall(); page.evaluate("document.getElementById('toolsLink').hidden = true")
+    check(with_link <= tall(), "S4: the link takes no extra row on a phone")
+    check(float(page.evaluate("getComputedStyle(document.querySelector('.board-io')).opacity")) == 1, "S4: Tallenna and Avaa are not faded")
+    page.click("#langBtn")
+    check(page.get_attribute("#timerFrame", "title") == "Timer" and page.get_attribute("#wheelBoard", "aria-label") == "Scoreboard", "S4: the hidden names are English in English")
+    page.click("#langBtn"); page.click("button[data-widget='lesson']")
+    page.click("#lessonAdd")
+    check(page.inner_text("#lessonStatus").rstrip().endswith("vaihetta") or page.inner_text("#lessonStatus").rstrip().endswith("1 vaihe"), "S4: one phase is 'vaihe'")
+    for _ in range(14):
+        if page.locator("#lessonAdd").is_enabled(): page.click("#lessonAdd")
+    check(page.locator(".lesson-row").count() == 12 and page.locator("#lessonAdd").is_disabled() and page.get_attribute("#lessonAdd", "title") == "Enintään 12 vaihetta",
+          "S4: with 12 phases the add button is off and says why")
+    ctx.close()
+    ctx = br.new_context(); page = ctx.new_page(); page.goto((ROOT.parent / "kiviruukki-classroom-screen.html").as_uri()); page.wait_for_selector(".board-tab.on")
+    check(page.locator("#toolsLink").is_hidden(), "S4: the copy at the root has no tools link")
+    ctx.close()
     br.close()
 
 print("FAILED" if fails else "all ok")

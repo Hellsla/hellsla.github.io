@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "nimi": "Power in a resistor",
+ "variantit": {
+  "virrasta": {
+   "tilanne": "A resistor of ${{R}}\\,\\Omega$ carries a current of ${{I}}\\,\\text{A}$.",
+   "kysymys": "What is the power of the resistor?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $R={{R}}\\,\\Omega$ and $I={{I}}\\,\\text{A}$. Asked: the power $P$.",
+    "**Principle.** By Joule's law the resistor turns electrical energy into internal energy.",
+    "**Formula.** $P=UI$ and $U=RI$, so $P=RI^2$.",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $P={{R}}\\,\\Omega\\cdot({{I}}\\,\\text{A})^2$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** Power grows with the square of the current: twice the current gives four times the power."
+   ]
+  },
+  "jannitteesta": {
+   "tilanne": "The voltage across a resistor of ${{R}}\\,\\Omega$ is ${{U}}\\,\\text{V}$.",
+   "kysymys": "What is the power of the resistor?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$ and $R={{R}}\\,\\Omega$. Asked: the power $P$.",
+    "**Principle.** Power is voltage times current, and Ohm's law gives the current.",
+    "**Formula.** $P=UI$ and $I=\\dfrac{U}{R}$, so $P=\\dfrac{U^2}{R}$.",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $P=\\dfrac{ ({{U}}\\,\\text{V})^2 }{ {{R}}\\,\\Omega }$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** At the same voltage a smaller resistance gives a larger power."
+   ]
+  },
+  "resistanssi": {
+   "tilanne": "A heating resistor has a power of ${{P}}\\,\\text{W}$ when the voltage across it is ${{U}}\\,\\text{V}$.",
+   "kysymys": "What is its resistance?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{W}$ and $U={{U}}\\,\\text{V}$. Asked: the resistance $R$.",
+    "**Principle.** The power depends on the voltage and the resistance.",
+    "**Formula.** $P=\\dfrac{U^2}{R}$, so $R=\\dfrac{U^2}{P}$.",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $R=\\dfrac{ ({{U}}\\,\\text{V})^2 }{ {{P}}\\,\\text{W} }$",
+    "**Answer.** $R={{a}}\\,\\Omega$. The data give the answer {{sn}} significant figures.",
+    "**Check.** $\\text{V}^2:\\text{W}=\\Omega$, so the unit is right."
+   ]
+  }
+ },
+ "virheet": {
+  "virrasta-ei-nelio": "The current was not squared: $P=RI^2$.",
+  "jannitteesta-ei-nelio": "This is the current. Square the voltage: $P=U^2:R$.",
+  "resistanssi-ei-nelio": "The voltage was not squared: $R=U^2:P$.",
+  "resistanssi-vaarin": "The fraction is upside down: $R=U^2:P$."
+ }
+}

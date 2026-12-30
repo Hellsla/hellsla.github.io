@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5b9d843cf80b346f
+CONTENT-HASH: 170de036c0faf620
+Round: 2
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- Ratkaisussa ei välisummaa; yksi rivi "summa = ..." auttaisi heikointa oppilasta (vain jos generaattori tukee).
+- None.
 
 ## Checked
-Kierros 2 (delta). Aiempi Polish-kohta "Onko järkevä?." korjattu fi-easyssä (0 osumaa). Ei Blocking-kohtia aiemmin; muutokset (tekstit, taulukot) luettu eikä uusia ongelmia. Taito, arvoalueet ja palaute ennallaan. Hash alussa ja lopussa sama.
+- Diff and texts in fi, en, fi-easy: four different books, pencils, tables, potatoes, apples and eggs give believable spread within the ranges.
+- `keskiarvo-yksi` (first reading copied) names the error and tells the repair, without giving the answer; distinct from sum and divide-by-3 in the formulas.
+- New principle line fits different objects; `aika` (true repeats) keeps the best-estimate line.
+- Renamed title (fi, en, fi-easy) fits both repeated and different-object variants.

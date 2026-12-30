@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Tukivoimat momenttiehdosta",
+ "variantit": {
+  "tuki1": {
+   "tilanne": {
+    "*": "Tasa-aineinen lankku, jonka massa on ${{m}}\\,\\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$ ja tuki 2 ${{r2}}\\,\\text{m}$ päässä lankun painopisteestä."
+   },
+   "kysymys": "Kuinka suuri on tuen 1 tukivoima?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: tukivoima $N_1$",
+    "**Periaate.** Lankku on levossa, joten momenttien summa on nolla minkä tahansa pisteen suhteen. Kun momentit lasketaan tuen 2 suhteen, tuen 2 voima jää pois yhtälöstä.",
+    "**Kaava.** $N_1(r_1+r_2)=mg\\,r_2$, $N_1=\\dfrac{mg\\,r_2}{r_1+r_2}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $N_1=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r2}}\\,\\text{m} }{ {{r1}}\\,\\text{m}+{{r2}}\\,\\text{m} }$",
+    "**Vastaus.** $N_1={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tukivoima on pienempi kuin lankun paino $mg$. Lähempänä painopistettä oleva tuki kantaa suuremman osan."
+   ],
+   "kuva_alt": "Lankku kahden tuen varassa: paino painopisteessä, tukivoimat tukien kohdalla ja etäisyydet r1 ja r2."
+  },
+  "tuki2": {
+   "tilanne": {
+    "*": "Tasa-aineinen lankku, jonka massa on ${{m}}\\,\\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$ ja tuki 2 ${{r2}}\\,\\text{m}$ päässä lankun painopisteestä."
+   },
+   "kysymys": "Kuinka suuri on tuen 2 tukivoima?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: tukivoima $N_2$",
+    "**Periaate.** Lankku on levossa, joten momenttien summa on nolla minkä tahansa pisteen suhteen. Kun momentit lasketaan tuen 1 suhteen, tuen 1 voima jää pois yhtälöstä.",
+    "**Kaava.** $N_2(r_1+r_2)=mg\\,r_1$, $N_2=\\dfrac{mg\\,r_1}{r_1+r_2}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $N_2=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r1}}\\,\\text{m} }{ {{r1}}\\,\\text{m}+{{r2}}\\,\\text{m} }$",
+    "**Vastaus.** $N_2={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tukivoima on pienempi kuin lankun paino $mg$. Lähempänä painopistettä oleva tuki kantaa suuremman osan."
+   ],
+   "kuva_alt": "Lankku kahden tuen varassa: paino painopisteessä, tukivoimat tukien kohdalla ja etäisyydet r1 ja r2."
+  }
+ },
+ "virheet": {
+  "ristiin": "Voima on kerrottu väärällä varrella. Kun momentit lasketaan toisen tuen suhteen, painon varsi on etäisyys siitä tuesta.",
+  "massa": "Massaa ei voi käyttää voimana. Paino on $G=mg$."
+ }
+}

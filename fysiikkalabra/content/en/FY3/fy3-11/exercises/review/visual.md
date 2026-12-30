@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1744afda0ee103a3
+CONTENT-HASH: 8902b2e425bc55dc
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] Formula blocks (all chapters) — the aligned Formula rows put the left sides right-aligned at "=", so short and long left sides sit in a stepped column; this is readable and consistent with the other aligned blocks, no action needed.
+- [Minor] for science: solutions.md fy3-11-L3-05 uses W first for the work done on the air (W = −W_g or −W_k) and then for the cycle's net work — name the net work with its own subscript.
 
 ## Checked
-- Delta: only the Formula step of the model solutions changed to aligned multi-row blocks (solutions.md).
-- 1280 px, solutions open: fy3-11-open-exercises-L2-1280-4 (four-row efficiency block).
-- Rows align at "=", fractions are in display style, subscripts and units upright, nothing clipped or overflowing, order principle then symbolic steps then asked quantity is kept, spacing to the Conversions block intact.
-- No 360/390 px capture of an opened solution; judged from 1280 px captures.
-- Hash run at start and end: unchanged.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L1-01, L1-02, L1-04, L3-05 cards (formula rows, W subscript); L1-06, L2-03 changed blocks.
+- Exercise figures at 390 px: L1-04, L2-09 (p,V) graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -40,6 +40,13 @@ expect("a list answer (s2 b) and a graph or word part have none", ("fy9-liike-s2
 t0, p0 = data["tasks"][0], data["tasks"][0]["parts"][0]
 expect("no field outside the flagged units, on a course's Sovella page or in an exam", not practice.long_check_field("units/fy9-koe", t0, p0, sols) and not practice.long_check_field("units/fy14-fotoni", t0, p0, sols) and not practice.long_check_field("FY1", t0, p0, sols) and not practice.long_check_field("FY1/koe", t0, p0, sols) and not practice.long_check_field("units/fy9-harjoituskoe", t0, p0, sols))
 expect("a part with \"check\": false has none", not practice.long_check_field(UNIT, t0, dict(p0, check=False), sols))
+SU = "units/fy9-sailymislait"            # a continuation in LONG_CHECK_SKIP has no field, the parts beside it do (teacher 2026-12-23, B 904); the 3 % is set here, so the test does not hang on tasks.json
+s_sols = practice.solution_blocks((practice.folder(SU) / "solutions.md").read_text())
+s_got = {(t["id"][-2:], p["id"]) for t in practice.load(SU)["tasks"] if t["id"][-3:] in ("-s7", "-s8") for p in t["parts"]
+         if isinstance(p.get("answer"), dict) and practice.long_check_field(SU, t, dict(p, answer=dict(p["answer"], tolerance=0.03)), s_sols)}
+expect("sailymislait s7 d and s8 b continue an earlier part: no field, s7 a and s8 a have one", s_got == {("s7", "a"), ("s8", "a")}, s_got)
+missing = {k for k in practice.LONG_CHECK_SKIP if not any(t["id"] == k[0] and p["id"] == k[1] for t in practice.load("units/" + k[0].rsplit("-s", 1)[0])["tasks"] for p in t["parts"])}
+expect("every part in LONG_CHECK_SKIP exists", not missing, missing)
 page = (SITE / "fy9-liike.html").read_text()
 forms = re.findall(r'<form class="check long-check"[^>]*>', page)
 expect(f"the page has {len(got)} hidden fields, each with data-answer, data-tol, data-unit", len(forms) == len(got) and all(" hidden " in f and "data-answer=" in f and "data-tol=" in f and "data-unit=" in f for f in forms), len(forms))

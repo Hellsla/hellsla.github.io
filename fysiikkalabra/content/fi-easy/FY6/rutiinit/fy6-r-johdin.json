@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Johdon resistanssi",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": {
+    "kupari": "Kuparijohdon pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohdon pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
+   },
+   "kysymys": "Mikä on johdon resistanssi?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $l={{l}}\\,\\text{m}$, $A={{A}}\\,\\text{mm}^2$ ja $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Kysytään: resistanssi $R$.",
+    "**Idea.** Pitkässä johdossa resistanssi on suuri. Paksussa johdossa se on pieni.",
+    "**Kaava.** $R=\\rho\\dfrac{l}{A}$",
+    "**Yksiköt.** $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$ ja $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$.",
+    "**Sijoita.** $R={{rho}}\\cdot 10^{-6}\\,\\Omega\\cdot\\text{m}\\cdot\\dfrac{ {{l}}\\,\\text{m} }{ {{A}}\\cdot 10^{-6}\\,\\text{m}^2 }$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Vastauksessa on kaksi merkitsevää numeroa.",
+    "**Tarkista.** Yksikkö on ohmi, $\\Omega$."
+   ]
+  },
+  "pituus": {
+   "tilanne": {
+    "kupari": "Kuparijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
+   },
+   "kysymys": "Kuinka pitkä johto on?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $R={{R}}\\,\\Omega$, $A={{A}}\\,\\text{mm}^2$ ja $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Kysytään: pituus $l$.",
+    "**Idea.** Mitä pidempi johto, sitä suurempi resistanssi.",
+    "**Kaava.** $R=\\rho\\dfrac{l}{A}$, joten $l=\\dfrac{RA}{\\rho}$.",
+    "**Yksiköt.** $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$ ja $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$.",
+    "**Sijoita.** $l=\\dfrac{ {{R}}\\,\\Omega\\cdot {{A}}\\cdot 10^{-6}\\,\\text{m}^2 }{ {{rho}}\\cdot 10^{-6}\\,\\Omega\\cdot\\text{m} }$",
+    "**Vastaus.** $l={{a}}\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa.",
+    "**Tarkista.** $\\Omega\\cdot\\text{m}^2:(\\Omega\\cdot\\text{m})=\\text{m}$, joten yksikkö on metri."
+   ]
+  }
+ },
+ "virheet": {
+  "resistanssi-ei-mm2": "Muunna neliömillimetrit: $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$.",
+  "resistanssi-vaihto": "Laske $R=\\rho l:A$.",
+  "pituus-vaarin": "Ratkaise kaava näin: $l=RA:\\rho$.",
+  "pituus-kertoimet": "Molemmissa on kerroin $10^{-6}$. Ne supistuvat pois."
+ }
+}

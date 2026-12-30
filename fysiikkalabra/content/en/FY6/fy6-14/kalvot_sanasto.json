@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["diode"], ["series-resistor"], ["solar-cell"]],
+    "miksi": [],
+    "ennuste": [["resistor"]],
+    "diodi": [["anode"], ["cathode"], ["forward-direction", "left2"], ["reverse-direction", "left3"]],
+    "led": [["source-voltage"]],
+    "kynnys": [["diode"], ["forward-direction"], ["threshold-voltage", "right2"], ["ohms-law", "right3"]],
+    "kaksinkertainen": [["resistor", "left4"]],
+    "etuvastus": [["series-resistor"], ["electric-current-sahkovirta"], ["source-voltage", "left3"]],
+    "virhe": [["series-resistor"]],
+    "esim": [["series-resistor"], ["internal-energy"]],
+    "ratk": [["series-resistor"], ["in-series", "left2"], ["power", "left4"]],
+    "paneeli": [["solar-panel"], ["in-series", "right2"]],
+    "kenno": [["short-circuit-current"], ["irradiance"], ["open-circuit-voltage"], ["max-power-point", "left3"]],
+    "kuorma": [["load-resistance"], ["power"]],
+    "teho": [["solar-cell"], ["power"]],
+    "kilpi": [["open-circuit-voltage", "right2"], ["short-circuit-current", "right2"], ["efficiency", "right4"], ["irradiance"]]
+  }
+}

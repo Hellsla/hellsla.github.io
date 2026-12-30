@@ -1,0 +1,10 @@
+[
+ {
+  "q": "Kappaleen aikavakio on $15\\,\\text{min}$. Kuinka kauan kestää, että sen lämpötilaero ympäristöön puolittuu?",
+  "a": "$$\n\\begin{aligned}\nt &= \\tau \\ln 2 \\\\\n&= 15\\,\\text{min} \\cdot 0{,}693 \\\\\n&\\approx 10\\,\\text{min}\n\\end{aligned}\n$$ Puolittumiseen kuluu aina sama aika, olipa ero suuri tai pieni. Aikavakio itse on aika, jossa ero pienenee $37\\,\\%$:iin."
+ },
+ {
+  "q": "Ryhmä kirjoittaa: ”Laite alkoi jäähtyä kello 14:07.” Mitkä kaksi asiaa lauseesta puuttuu?",
+  "a": "Epävarmuus ja kello. Tulos on aikaväli, koska ympäristön lämpötila, alkulämpötila ja aikavakio tunnetaan vain tietyllä tarkkuudella. Lisäksi pitää sanoa, minkä kellon mukaan aika on: laitteen oma kello voi olla väärässä, kunnes se on tarkistettu."
+ }
+]

@@ -6,7 +6,7 @@
   {
     "q": "Why is the magnitude of the acceleration of a ball thrown upward greater than $9.81\\,\\text{m/s}^2$ during the rise, when air resistance is not ignored?",
     "fbd": "identify",
-    "a": "During the rise air resistance points against the velocity, that is down, in the same direction as the weight. The net force $mg + F_\\text{v}$ is greater than the weight, so the magnitude of the acceleration $g + \\tfrac{F_\\text{v}}{m}$ is greater than $g$."
+    "a": "During the rise air resistance points against the velocity, that is down, in the same direction as the weight. The net force $mg + F_\\text{d}$ is greater than the weight, so the magnitude of the acceleration $g + \\tfrac{F_\\text{d}}{m}$ is greater than $g$."
   },
   {
     "q": "Name two ways in which a skydiver can lower the terminal velocity, and explain why they work.",

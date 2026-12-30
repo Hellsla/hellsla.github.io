@@ -172,9 +172,9 @@
     {
       "id": "fy3-1-L2-02",
       "level": 2,
-      "text": "The mass of a hen's egg is $60\\,\\text{g}$. What is its weight on Earth in newtons?",
-      "answer": 0.59,
-      "unit": "N",
+      "text": "The mass of a hen's egg is $60\\,\\text{g}$. How many eggs on the Moon ($g = 1.62\\,\\text{m/s}^2$) weigh as much as one egg on Earth?",
+      "answer": 6.1,
+      "unit": "",
       "tolerance": 0.02
     },
     {
@@ -368,7 +368,7 @@
         "model",
         "reasoning"
       ],
-      "text": "The legs of a landing unit have been tested on Earth: they withstand a total force of at most $6.00\\,\\text{kN}$. The unit is being calculated for Mars ($g = 3.71\\,\\text{m/s}^2$). The masses of the parts of the unit are in the table (example data).\n\na) Calculate the total mass of the parts and the weight of the unit on Earth and on Mars. Could the unit stand on its legs on Earth?\n\nb) Calculate how great an additional load ($\\text{kg}$) can still be added for Mars, when the legs withstand the same force as in the test. Justify why a greater total mass can be taken to Mars than to Earth.\n\nWrite the mass of the additional load of part b) in the answer box. You can check the results of part a) and the justification from the model answer.",
+      "text": "The legs of a landing unit have been tested on Earth: they withstand a total force of at most $6.00\\,\\text{kN}$. The unit is lowered onto Mars ($g = 3.71\\,\\text{m/s}^2$). The masses of the parts of the unit are in the table (example data).\n\na) Calculate the total mass of the parts and the weight of the unit on Earth and on Mars. Could the unit stand on its legs on Earth?\n\nb) Calculate how great an additional load ($\\text{kg}$) can still be added for Mars, when the legs withstand the same force as in the test. Justify why a greater total mass can be taken to Mars than to Earth.\n\nWrite the mass of the additional load of part b) in the answer box. You can check the results of part a) and the justification from the model answer.",
       "answer": 682,
       "unit": "kg",
       "tolerance": 0.02,

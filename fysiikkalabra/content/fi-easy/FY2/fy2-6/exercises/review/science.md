@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7bfa9d44cb725117
+CONTENT-HASH: cda1ade395d6557f
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:446 L2-08 Järkevyys — "noin 1400:aa voimalaa … tuhansien voimaloiden suuruusluokkaa": 1400 is about a thousand, not thousands — "noin tuhannen voimalan suuruusluokkaa" (C, still open from my previous report, not in this diff).
+- solutions.md:446 L2-08 Järkevyys — carried: "noin 1400:aa voimalaa … tuhansien voimaloiden suuruusluokkaa": 1400 is about a thousand — "noin tuhannen voimalan suuruusluokkaa" (C).
 
 ## Checked
-- Hash 7bfa9d44cb725117 identical at start and end.
-- Recomputed in one script with my own formulas: L2-02 t = E/P = 14·10⁹ kWh : 1,6·10⁶ kW = 8750 h → 8800 h (two figures, from 14 TWh and 1,6 GW); stored 8800 and answers.py round(…, -2) = 8800 agree; ±2 % still accepts the unrounded 8750 (0,57 % off).
-- L2-02 solution (unchanged) already shows 8750 h → 8800 h with the two-figure reason, and its check against the 8760 h year is right.
-- L3-02 check: 0,90 · 600 MW · 8760 h = 4,73 TWh, 0,33 · 600 MW · 8760 h = 1,73 TWh, ratio 2,727 → 2,7; the check now lands on the answer (my earlier polish item closed).
-- L2-09 (was L1-09), content unchanged: 0,33 · 3000 kW · 8760 h : 5000 kWh = 1734 → nearest option 2000, exactly one correct; distractors 2 (MWh slip, 1,7), 200 (3,3 % slip, 173) and 5000 (rated power, 5256) and their feedback right.
-- L2-10 (was L1-10), content unchanged: m = Pt/H = 2,0 MW · 3600 s : 10 MJ/kg = 720 kg; answers.py agrees.
-- The level move fits the level definitions: both need two steps or a conversion (kW·h → kWh → houses; MW·h → MJ with a table look-up). Counts now 8/10/5 = 23, above the 5/4/3 and 20 minimums; every id's prefix matches its level array; no L1-09/L1-10 left in exercises.json, solutions.md or answers.py.
-- Every numeric answer in exercises.json lies within its tolerance of answers.py; answers.py has no key without an exercise.
+- Delta judged: the git diff of exercises.json, solutions.md and answers.py since 9418787.
+- L2-07 recomputed: (820 - 45) g/kWh · 2.2·10⁹ kWh = 1.705·10¹² g = 1.705 million t → 1.7 (two figures from 2.2 TWh). Coal alone 1.804, ratio 0.945; 820 : 45 = 18.2. Task, table, solution and answers.py use the same values; no wind value is left in a). Part b) (nuclear: 12 g/kWh, 60 a) still follows from the table.
+- Answer check for L2-07: 1.7 is accepted; the wind source (1.78) gets "close" and is not accepted; forgetting the subtraction (1.80) is rejected.
+- Other wording in the delta: uranium is limited and does not form again on a human time scale (right); L2-10 accepts about ±4 %, equal to its tolerance 0.04.
+- Every numeric answer of the set lies within its tolerance of the answers.py output; answer and tolerance of the shared tasks are the same in fi, en and fi-easy. The unchanged tasks were not read again.
+- Answer checks computed from the rule in templates/virhe.js; the built page was not opened in a browser.

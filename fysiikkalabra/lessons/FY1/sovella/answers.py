@@ -12,13 +12,16 @@ k = sum((a - tm) * (b - sm) for a, b in floor) / sum((a - tm) ** 2 for a, _ in f
 b0 = sm - k * tm
 read = (1.44 - 0.32) / (2.0 - 0.6)          # two points read off the fitted line in the solution
 at10 = k * 10 + b0
+floor4 = [(a, b / 1000) for a, b in zip(t, s) if a >= 0.4]
+tm4, sm4 = mean(a for a, _ in floor4), mean(b for _, b in floor4)
+k4 = sum((a - tm4) * (b - sm4) for a, b in floor4) / sum((a - tm4) ** 2 for a, _ in floor4)   # fit from t = 0,4 s: 0,800 m/s
 
 # fy1-s2: the repeated measurements
 steel = [2.31, 2.45, 2.38, 2.29, 2.42]
 plastic = [2.40, 2.33, 2.47, 2.36, 2.44]
 half = lambda xs: (max(xs) - min(xs)) / 2
 
-out = {"fy1-s1-b": round(read, 3), "fy1-s1-fit": round(k, 4), "fy1-s1-intercept": round(b0, 4), "fy1-s1-at10": round(at10, 2),
+out = {"fy1-s1-b": round(read, 3), "fy1-s1-fit": round(k, 4), "fy1-s1-fit-04": round(k4, 4), "fy1-s1-intercept": round(b0, 4), "fy1-s1-at10": round(at10, 2),
        "fy1-s2-steel": round(mean(steel), 3), "fy1-s2-plastic": round(mean(plastic), 3),
        "fy1-s2-dsteel": round(half(steel), 3), "fy1-s2-dplastic": round(half(plastic), 3),
        "fy1-s2-b": round(mean(plastic) - mean(steel), 3)}

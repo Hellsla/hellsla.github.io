@@ -261,6 +261,10 @@
         {
           "value": 3000,
           "feedback": "Tässä energia kerrottiin ajalla. Teho saadaan jakamalla energia ajalla."
+        },
+        {
+          "value": 0.008333,
+          "feedback": "Jaoit väärin päin. Teho kertoo, paljonko energiaa muuttuu yhdessä sekunnissa."
         }
       ],
       "ratkaisu": [
@@ -427,7 +431,7 @@
       ],
       "min": 1,
       "review": [
-        "fy2-2"
+        "fy2-3"
       ],
       "nimi": "Kilowattitunnit megajouleiksi",
       "kysymys": "Sähkömittari näyttää, että kodinkone on käyttänyt sähköä $2{,}5\\,\\text{kWh}$. Muuta energia megajouleiksi.",
@@ -438,6 +442,10 @@
         {
           "value": 0.69,
           "feedback": "Tässä jaettiin kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$. Luku kerrotaan siis luvulla $3{,}6$."
+        },
+        {
+          "value": 9000000,
+          "feedback": "Annoit energian jouleina. Vastaus pitää antaa megajouleina."
         }
       ],
       "ratkaisu": [
@@ -751,7 +759,15 @@
       "mistakes": [
         {
           "value": 0.03,
-          "feedback": "Tässä aikaa $15$ ei muutettu sekunneiksi eikä tehoa watteiksi. Käytä kaavaa $E = Pt$ yksiköillä $\\text{W}$ ja $\\text{s}$."
+          "feedback": "Tässä aikaa $15\\,\\text{min}$ ei muutettu sekunneiksi. Käytä kaavaa $E = Pt$ yksiköillä $\\text{W}$ ja $\\text{s}$."
+        },
+        {
+          "value": 0.5,
+          "feedback": "Laskit energian kilowattitunteina. Muuta se vielä megajouleiksi."
+        },
+        {
+          "value": 1800000,
+          "feedback": "Annoit energian jouleina. Vastaus pitää antaa megajouleina."
         }
       ],
       "ratkaisu": [
@@ -771,7 +787,7 @@
       ],
       "min": 2,
       "review": [
-        "fy2-2",
+        "fy2-3",
         "fy6-7"
       ],
       "nimi": "Jääkaapin vuorokausienergia",
@@ -783,6 +799,10 @@
         {
           "value": 0.21,
           "feedback": "Tässä jaettiin kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$. Luku kerrotaan siis luvulla $3{,}6$."
+        },
+        {
+          "value": 2700000,
+          "feedback": "Annoit energian jouleina. Vastaus pitää antaa megajouleina."
         }
       ],
       "ratkaisu": [
@@ -954,6 +974,14 @@
         {
           "value": 29.4,
           "feedback": "Tämä on nostotyö kilojouleina. Teho saadaan jakamalla työ ajalla."
+        },
+        {
+          "value": 1472,
+          "feedback": "Annoit tehon watteina. Vastaus pitää antaa kilowatteina."
+        },
+        {
+          "value": 0.15,
+          "feedback": "Nostovoima on kuorman paino, ei massa. Mikä puuttuu työn kaavasta?"
         }
       ],
       "ratkaisu": [

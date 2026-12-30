@@ -43,5 +43,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-hyotysuhde": "Lämpövoimakoneen hyötysuhde on $\\eta = W/Q_1$.",
+    "card:fy3-lampovoimakone": "Lämpövoimakoneessa $Q_1 = W + Q_2$. Lämpö $Q_2$ siirtyy kylmempään.",
+    "card:fy3-lampomaara": "Kun vesi lämpenee, se saa lämpöä $Q = cm\\Delta T$.",
+    "card:fy2-teho": "Teho on energia aikaa kohti, $P = E : t$.",
+    "card:fy2-kilowattitunti": "Sähköenergia lasketaan kilowattitunteina: $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+  }
 }

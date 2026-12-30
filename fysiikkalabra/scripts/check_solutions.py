@@ -9,7 +9,7 @@ needed), the substitution with units, the answer rounded with its unit, and a ch
 reasonable (NOTES.md §1, §3 "Complete solutions"). The rule covers:
 
 - `exercises.json` + `solutions.md`: every exercise has its own `## <id>` block with the bold steps LABELS, each
-  with text; a task whose text refers to a graph also has `**Kuvaajan lukeminen:**`; a task whose answer is words
+  with text; a task whose text refers to a graph also has `**Kuvaajan lukeminen:**` (`**Taulukon lukeminen:**` where the data is read from a table); a task whose answer is words
   (`answer` a string) has `**Kysytty:**`, `**Periaate:**` and `**Mallivastaus:**` instead of the calculation;
 - `meta.json` `solutions` is `all` (the page shows every exercise's solution behind its own Näytä ratkaisu button);
 - `## Esimerkki` in `lesson.md`: the stages EXAMPLE_STAGES, one per `<!-- vaihe -->`;
@@ -31,6 +31,7 @@ import courses
 LABELS = ["Annettu", "Kysytty", "Periaate", "Kaava", "Muunnokset", "Sijoitus", "Vastaus", "Järkevyys"]
 WORD_LABELS = ["Kysytty", "Periaate", "Mallivastaus"]
 GRAPH_LABEL = "Kuvaajan lukeminen"
+TABLE_LABEL = "Taulukon lukeminen"       # the same step when the task's data is a table
 FBD_LABEL = "Voimakuvio"
 
 
@@ -88,7 +89,7 @@ def exercise_problems(folder):
         line, body = found[eid]
         if not body.strip(): out.append(("solutions.md", line, f"{eid}: the solution is empty")); continue
         needed = WORD_LABELS if isinstance(e.get("answer"), str) else LABELS
-        if GRAPH.search(e.get("text", "")): needed = needed[:3] + [GRAPH_LABEL] + needed[3:]
+        if GRAPH.search(e.get("text", "")): needed = needed[:3] + [TABLE_LABEL if TABLE_LABEL in steps(body) else GRAPH_LABEL] + needed[3:]
         needed = with_fbd(needed, e)
         out += [("solutions.md", line, f"{eid}: {m}") for m in check_steps(body, needed)]
     ids = {e["id"] for e in ex}

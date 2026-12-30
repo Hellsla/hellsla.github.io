@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 1a032e8a070e9e7d
+CONTENT-HASH: 088e85bef03a6191
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the captures show only T = 20 °C (zero change); the warm and cold colours of the shaded spheres and rod were not captured, so their contrast against the pale backdrop is unchecked — add a capture at 120 °C and −40 °C next time.
+- [Minor] inquiry.json avoin-1 model: $l_1$ and $l_2$ are not named. Add "missä $l_1$ on terässauvan ja $l_2$ alumiinisauvan pituus".
 
 ## Checked
-- Delta (sim.js drawing only: gradient backdrop, shaded spheres, rod with support and shadow, plot on a white card with glow and halo). Opened sim-1280, sim-390, sim-t100-390, sim-t50-1280 and lab-1280. At 390 and 1280 px the canvas text is legible, nothing is clipped or overlapping, the rod, ΔL axis, lines and red point are distinct, the particle shading stays simple and the hierarchy is unchanged. The layout around the sim (controls, readout, closed boxes) survived. The text and the figures did not change.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: sim-390, sim-1280, figs 1-4 and 8-11, fig-row-1280, exp-1/exp-2 390 (mm and % columns), stage-tutki-390; new closed task judged from diff.

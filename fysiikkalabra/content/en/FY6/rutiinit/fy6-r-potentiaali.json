@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Potential and voltage in a series circuit",
+ "variantit": {
+  "potentiaali": {
+   "tilanne": "The voltage of the source is ${{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$ and $R_2={{r2}}\\,\\Omega$. The potential at point $F$ is zero.",
+   "kysymys": "What is the potential at point $B$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ and $V_F=0$. Asked: $V_B$.",
+    "**Principle.** In a series circuit the same current flows through both resistors, and their voltages add up to the voltage of the source.",
+    "**Formula.** $I=\\dfrac{U}{R_1+R_2}$ and $V_B=R_2I$.",
+    "**Conversion.** No unit conversions are needed.",
+    "**Substitution.** $V_B=R_2I=\\dfrac{ {{r2}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
+    "**Answer.** The answer is ${{a}}\\,\\text{V}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The answer has to be between zero and the voltage of the source."
+   ],
+   "kuva_alt": "Circuit diagram: a voltage source with its plus terminal at point A, and resistors R1 and R2 in series. Point B is between the resistors and point F on the minus side."
+  },
+  "jannite": {
+   "tilanne": "The voltage of the source is ${{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$ and $R_2={{r2}}\\,\\Omega$. The potential at point $F$ is zero.",
+   "kysymys": "What is the voltage across resistor $R_1$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ and $V_F=0$. Asked: $U_1$.",
+    "**Principle.** In a series circuit the same current flows through both resistors, and their voltages add up to the voltage of the source.",
+    "**Formula.** $I=\\dfrac{U}{R_1+R_2}$ and $U_1=R_1I$.",
+    "**Conversion.** No unit conversions are needed.",
+    "**Substitution.** $U_1=R_1I=\\dfrac{ {{r1}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
+    "**Answer.** The answer is ${{a}}\\,\\text{V}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The answer has to be between zero and the voltage of the source."
+   ],
+   "kuva_alt": "Circuit diagram: a voltage source with its plus terminal at point A, and resistors R1 and R2 in series. Point B is between the resistors and point F on the minus side."
+  }
+ },
+ "virheet": {
+  "potentiaali-toinen": "You calculated the voltage of $R_1$. Between point $B$ and the zero point $F$ there is $R_2$.",
+  "jannite-toinen": "You calculated the voltage of $R_2$. The question is about $R_1$."
+ }
+}

@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a8cd92824eb0a28b
-
-Mode: full review of the English translation (task 88.4e, round 1) against the approved Finnish exam (fi science PASS b1a896e1400b409c).
+CONTENT-HASH: 05b64e4fe49d9bc7
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-k3 b, Formula (as in the Finnish): $p$, $n$ and $r$ in $\Delta U = p \cdot U_R + n \cdot r$ are not named. "$p$ the percentage error, $n$ the number of digits, $r$ the resolution" would do.
-- fy6-k7 c, Formula: $R_\text{k}$ is the resistance of the cable (Finnish "kaapeli"); an English reader cannot infer the subscript. Name it once. In k1 c the same symbol $R_\text{k}$ means the total resistance.
-- fy6-k7 d (as in the Finnish): a tool or piece of jewellery "can release it" suggests all $10\,\text{kWh}$; "a large part of it quickly" is more accurate.
-- fy6-k5 d, conclusion detail: "exceeding which as the voltage of the dynamo varies could damage the capacitor" is hard to read.
+- content/en/FY6/koe/solutions.md, fy6-k7 d — "can release a large part of it as an arc and heat" and "releases it in an instant": at 51.2 V · 6.4 kA ≈ 330 kW, 10 kWh would take about two minutes, and the same answer says most of the energy becomes internal energy of the cells — say the energy is released very fast, mostly inside the cells, partly in the arc.
 
 ## Checked
-- Script, fi against en tasks.json: same keys, sections, choose rules, points, criteria, `correct` indices, answers, units and tolerances; every number in every string agrees. No difference.
-- solutions.md: 379 non-empty lines in both; numbers, relation signs, $\Delta$, $\pm$ and roots agree line by line. The two model figures have identical geometry; their labels and aria-labels are in English with decimal points.
-- Read side by side: every option, statement, criterion and solution step. Directions (field, force on the lower sphere, first grid positive), comparisons (dims/brightens, smaller/greater, below the line), $F_\text{A}$ and $F_\text{B}$, terminal and source voltage, resolution and error limit, and "at most" conditions keep their meaning. k1 a–j have exactly one correct option each.
-- Own recomputation: k1 e 2.5, j 9.13, 7.61, 9.35, 13.5 A; k2 17.99, 8.93, 20 ohm, 188.6 mA, 2.6 V; k3 200 ohm, 13.6 mA, 13.5 ± 0.8 mA, 136 and 74 mW, 12–18 and 13.2–14.1 mA; k4 1.375e6 V/m, 2.20e-13 N, 40.2 km/s, 1.10e19 1/s, 0.207 kg, 1936 W both ways; k5 2.1 C, 4.76 and 3.82 J, 255 s, 3.3 and 7.5 mA, 411 and 542 s; k6 2.24 mN, 25.0 nC, 12 % shortfall, uncertainties 7, 5 and 4 %; k7 10.24 and 7.58 kWh, 97.7 A, 114 W, 6.4 kA, 391 A, 610 and 76 W, exact 100 A and 467 A. All agree with answers.py and the text.
-- Hash a8cd92824eb0a28b at start and end.
+- Changes since the last PASS judged one by one: I = P : U given in k1 j; 14 mA accepted in k3 a (two-figure data); 0.14 W and 0.074 W in k3 c; "energy … at a power of" in k7 c and d; k7 d now takes the voltage from part a. All correct, and task, criteria and solution agree.
+- The reasonableness request left the intro; no exam criterion asks for it.
+- All answers recomputed from the task data with my own formulas: k2 18.0 Ω, 8.9 and 20 Ω, 0.189 A and 2.6 V; k3 200 Ω, 13.6 mA, (13.5 ± 0.8) mA, 40 and 80 %; k4 1.38 MV/m, 2.2e-13 N, 40.2 km/s, 0.207 kg, 1936 W; k5 2.1 C, 4.76 J, 255 s, 411 and 542 s; k6 2.24 mN, 25 nC, 12 %; k7 10.24 and 7.58 kWh, 114 W, 6.4 kA, 391 A, 610 and 76 W. All agree.
+- Osa 1: exactly one correct option in each item; j: 9.1, 7.6, 9.3 and 13.5 A.
+- k6 total uncertainty 3.6–4.4 % for 5–12 cm, 6.8 % at 3 cm: the 12 % shortfall is real, and charge moving on conductors is the right cause.
+- Example data are marked as invented; scope kept. Figures: code unchanged since the last PASS, captures not opened.
+- Every number in tasks.json and solutions.md, every key, tolerance, correct option and criterion weight compared with the Finnish version by script: one harmless difference (the 12.8 V in a quoted tick label in k7). Task texts and solution prose read as well (not the formula and substitution lines, which were compared by number).
+- Hash the same at the start and at the end.

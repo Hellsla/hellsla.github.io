@@ -19,5 +19,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sahkovirta": "Electric current is a flow of charge through a conductor, measured in amperes.",
+    "card:fy6-jannite": "Voltage is a quantity between two points, and its unit is the volt.",
+    "card:fy1-mittalaitteen-tarkkuus": "Resolution is the smallest step the measuring instrument can show."
+  }
 }

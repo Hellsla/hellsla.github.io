@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f37502858cc80207
+CONTENT-HASH: 17e49ae3837134f3
 
 ## Blocking
 
 ## Polish
+- exercises/solutions.md:517 (L3-06, Vastaus), carried — b) is given both as 4,2 · 10² Mpc and "noin 416 Mpc" — keep the first.
 
 ## Checked
-- Delta only: in fy8-16-L2-05 the stated range of an eye fit changed from 65–72 to 65–71 km/s/Mpc. I recomputed the task data's least-squares slope through the origin: 11 439 330 / 167 127 = 68,45. The answer field accepts ±5 %, which is 65,0–71,9, so the new range lies inside the accepted band. The old upper end, 72, lay just outside it. The change is a correction.
-- The figures.json diff only adds the plain-language aria caption of the lesson's binding-energy figure. The caption has the same numbers (32 nuclei, peak about 8,8 MeV, Fe-56). No exercise, answer or answers.py line changed.
-- The rest of the L2-05 solution in context is still consistent: the line through (200 Mpc, 13 700 km/s) gives 68,5. The answer is 68 with 2 s.f. Point b): 28 Mpc gives 1917 vs 2260 km/s, an 18 % deviation.
-- Hash recomputed at the start and the end with --exercises --lang fi-easy: unchanged.
+- Delta review, round 1: one rounding reason, in the solution with the lines 434,0 nm and 449,3 nm.
+- The wavelengths have four significant figures, but their difference 15,3 nm has three and limits the result; the new reason is right and the same as in the lesson's worked example.
+- The other data allow three figures: H₀ = 72,0 and c = 2,998 · 10⁵ km/s.
+- Recomputed: z = 0,035253; v = 10 569 km/s; d = 146,8 Mpc, so 147 Mpc.
+- All 23 answers, units and tolerances are the same as in fi.
+- Hash the same at start and end.

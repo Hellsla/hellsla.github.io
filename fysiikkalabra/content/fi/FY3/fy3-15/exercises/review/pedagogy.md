@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dc18938471607f39
-SCOPE: delta added-exercise from b8da362cb104dafe base 7c23a78e2fbb
+CONTENT-HASH: 6444f277a4bc65a7
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- exercises.json fy3-15-L2-10 — nearly the same chain as L2-03 (wood chips, 150 MW, η, heating value, mass of fuel per time) — the only new part is the order of magnitude and the multiple choice — change the context to something the set lacks (a nuclear plant's uranium is out of scope; use a gas-fired plant or a biomass boiler with another unknown) or accept it as an estimation variant.
-- exercises.json fy3-15-L2-10 — "suuruusluokaltaan" and the rounding rule (nearest power of ten) is not defined in the text — add "Suuruusluokka tarkoittaa lähintä kymmenpotenssia." as in the other estimation tasks.
+- content/fi/FY3/fy3-15/exercises/solutions.md:30 — "intensiteetti" is not explained in this chapter and the task does not use it — "Paneeliin osuvan säteilyn teho on intensiteetti (teho pinta-alaa kohti) kertaa pinta-ala".
+- content/fi/FY3/fy3-15/exercises/exercises.json:238 — L2-08 asks "suuruusluokaltaan" although the options are approximate values (carried over) — "Noin kuinka suuri on lauhduttimesta veteen siirtyvä lämpöteho?"
+
 ## Checked
-- Added fy3-15-L2-10 (coal per day, order of magnitude): two steps (η gives P_o, then E = P_o t and m = E/H) with a day-to-seconds conversion; level 2 fits.
-- Distractors: one hour used (72 t), H read as one tenth (17 000 t), H read as a thousandth (10^6 t). All numbers check (1728 t, 276 t, 691 t).
-- Reasons separate misuse of η (omitted, or multiplied) from the rounding rule; the correct reason uses a realistic range (1400...2200 t).
-- Solution has the seven steps and a sound check (20 kg/s, about 35 wagons).
-- Captures not opened.
+- Delta: the significant-figure reason for 90,0 % now matches the given precision (75,0 MW).
+- Cooling-water, "polttoainetehosta" and "Taulukon lukeminen" edits read correctly.
+- Judged from the packet diff and task texts; captures not opened.

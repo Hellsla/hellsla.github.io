@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dab4dc6e74528987
+CONTENT-HASH: 855dc0077abd443b
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta (Selkeä suomi page; only sim.js drawing code changed: gradients, shaded poles, round copper wire, white-edged arrows and field lines, table shadow). Opened this language's sim-390 and sim-1280 and, from the shared extra captures, jalkeen-alku-1280, jalkeen-I4-a90-1280, jalkeen-I-neg-a45-390, jalkeen-a0-390; the Finnish lab-1280 (sim beside the experiment) for layout. Labels, S/N, $\overline{B}$, $\alpha$, $\overline{F}$ (red) and $I$ (violet) keep their positions and read clearly; force red, current violet, field green stay distinct; readout and the scale display are legible (white on dark glass); no clipping, overlap or overflow at 390 or 1280. The simulation text is unchanged, so the language's wording is untouched. The graphics are richer but stay restrained, with no physics, control or label change.
+- batch delta review: figure and row captures, sim-390, own capture of the sim with current on (F backing), and the packet diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

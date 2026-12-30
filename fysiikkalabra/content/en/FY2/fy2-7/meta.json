@@ -17,5 +17,10 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-teho": "Power is energy per time, $P = E : t$.",
+    "card:fy2-hyotysuhde": "Efficiency is useful energy as a share of input energy, $\\eta = E_\\text{a} : E_\\text{o}$.",
+    "card:fy2-energian-sailymislaki": "Energy does not disappear; it changes form, often into thermal energy."
+  }
 }

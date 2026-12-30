@@ -31,5 +31,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voimakuvio": "Molemmille kappaleille piirretään oma voimakuvio.",
+    "card:fy4-newtonin-toinen-laki": "Molempien liikeyhtälöt lasketaan yhteen.",
+    "card:fy4-voima-ja-vastavoima": "Langan voimat kahteen kappaleeseen eivät ole voima ja vastavoima.",
+    "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka": "Kun lähtö on levosta, kiihtyvyys saadaan yhtälöstä $s = \\tfrac12 a t^2$."
+  }
 }

@@ -1,0 +1,311 @@
+{
+ "v": 1,
+ "id": "fy9-r-sateilyannos",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-moderni"
+ ],
+ "taito": "sateilyannos",
+ "siemen": 20261362,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "annos",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "mJ",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kilpirauhanen",
+     "alue": {
+      "E": [
+       "0.0500",
+       "2.00"
+      ],
+      "m": [
+       "0.0150",
+       "0.0250"
+      ]
+     }
+    },
+    {
+     "id": "keuhkot",
+     "alue": {
+      "E": [
+       "0.500",
+       "20.0"
+      ],
+      "m": [
+       "0.900",
+       "1.30"
+      ]
+     }
+    },
+    {
+     "id": "maksa",
+     "alue": {
+      "E": [
+       "0.500",
+       "50.0"
+      ],
+      "m": [
+       "1.40",
+       "1.70"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E / m",
+    "yksikko": "mGy",
+    "sn": [
+     "E",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "annos-kerrottu",
+     "kaava": "E * m"
+    },
+    {
+     "id": "annos-muunnos",
+     "kaava": "E * 1000 / m"
+    }
+   ]
+  },
+  {
+   "id": "energia",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "D": {
+     "yksikko": "mGy",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kilpirauhanen",
+     "alue": {
+      "D": [
+       "1.00",
+       "50.0"
+      ],
+      "m": [
+       "0.0150",
+       "0.0250"
+      ]
+     }
+    },
+    {
+     "id": "keuhkot",
+     "alue": {
+      "D": [
+       "0.500",
+       "20.0"
+      ],
+      "m": [
+       "0.900",
+       "1.30"
+      ]
+     }
+    },
+    {
+     "id": "maksa",
+     "alue": {
+      "D": [
+       "0.500",
+       "20.0"
+      ],
+      "m": [
+       "1.40",
+       "1.70"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "D * m",
+    "yksikko": "mJ",
+    "sn": [
+     "D",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "energia-jaettu",
+     "kaava": "D / m"
+    },
+    {
+     "id": "energia-nurin",
+     "kaava": "m / D"
+    }
+   ]
+  },
+  {
+   "id": "ekvivalentti",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "D": {
+     "yksikko": "mGy",
+     "sn": 3,
+     "alue": [
+      "0.0100",
+      "0.500"
+     ]
+    },
+    "w": {
+     "yksikko": "1",
+     "sn": 2,
+     "alue": [
+      "20",
+      "20"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keuhkot"
+    },
+    {
+     "id": "maksa"
+    },
+    {
+     "id": "luuydin"
+    }
+   ],
+   "vastaus": {
+    "kaava": "w * D",
+    "yksikko": "mSv",
+    "sn": "D",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ekv-ei-painotusta",
+     "kaava": "D"
+    },
+    {
+     "id": "ekv-nurin",
+     "kaava": "w / D"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "annos",
+   "syote": {
+    "E": "0.400",
+    "m": "0.0200"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "annos",
+   "syote": {
+    "E": "0.0500",
+    "m": "0.0250"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "annos",
+   "syote": {
+    "E": "2.00",
+    "m": "0.0150"
+   },
+   "vastaus": "133"
+  },
+  {
+   "variantti": "annos",
+   "syote": {
+    "E": "10.0",
+    "m": "1.53"
+   },
+   "vastaus": "6.54"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "D": "10.0",
+    "m": "0.0200"
+   },
+   "vastaus": "0.200"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "D": "2.00",
+    "m": "0.0150"
+   },
+   "vastaus": "0.0300"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "D": "20.0",
+    "m": "1.70"
+   },
+   "vastaus": "34.0"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "D": "8.45",
+    "m": "1.19"
+   },
+   "vastaus": "10.1"
+  },
+  {
+   "variantti": "ekvivalentti",
+   "syote": {
+    "D": "0.100",
+    "w": "20"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "ekvivalentti",
+   "syote": {
+    "D": "0.0100",
+    "w": "20"
+   },
+   "vastaus": "0.200"
+  },
+  {
+   "variantti": "ekvivalentti",
+   "syote": {
+    "D": "0.500",
+    "w": "20"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "ekvivalentti",
+   "syote": {
+    "D": "0.0503",
+    "w": "20"
+   },
+   "vastaus": "1.01"
+  }
+ ]
+}

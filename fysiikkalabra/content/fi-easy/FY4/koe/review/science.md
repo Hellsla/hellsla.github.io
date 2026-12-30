@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: ea3a0d1b18152fb5
+CONTENT-HASH: c03bd3af76396c5e
 
 ## Blocking
 None.
 
 ## Polish
-- fy4-k3 c and d solutions: the original's "lähtökitka" is written as "jonka lepokitka voi enintään antaa" and "lepokitkan suurin arvo". The physics is right, but the term named in fy4-k1 f is not used again. Prefer "lähtökitka".
-- fy4-k3 a solution: "Kitka vastustaa tätä liukumista" (original: liukumistaipumusta). The crate does not slide; "Kitka estää tämän liukumisen" is exact.
-- fy4-k1 j: "keskimääräisen voiman" now shares its wording with the correct option, a small cue. Acceptable.
-- fy4-k7 text: "pään muotoiseen painoon" uses "paino" for an object, although paino is a force in this exam. Use "kappaleeseen".
-- fy4-k4 text and c rubric: a body passes through a light gate ("läpi"), not past it ("ohi").
-- fy4-k7 c: "vaikuttaa päämalliin kypärästä" is unclear; "Kuinka suurella keskimääräisellä voimalla kypärä vaikuttaa päämalliin" keeps the meaning.
+- solutions.md, k6 e: the task asks which method is worth improving, the answer says both can be improved. Name one with its reason. Stands from the previous report.
+- solutions.md, k7 d: F in the work principle is the net force, in part c the helmet's force. Say so, or write ΣF. Stands from the previous report.
+- solutions.md, k1 c: "auton rakenteesta" speaks of one car; the damage concerns both vehicles ("autojen rakenteista").
+- tasks.json, k4 statement: the block passes through the light gate: "läpi", not "ohi". Stands from the previous report.
 
 ## Checked
-- Delta review of one approved correction (B 535), fy4-k6 b model answer: "noin hetkestä 0,33 s alkaen" is now "0,34 s". The version at HEAD hashes to 79d5ec3f18be64e4, the version passed earlier, and the diff shows only this number changed.
-- Recomputed: the straight line from 1100 N (0,30 s) to 600 N (0,35 s) crosses 687 N at 0,341 s. The smooth curve drawn in the solution figure crosses the weight line at about 0,342 s. Both round to 0,34 s.
-- The notation `$0{,}34\,\text{s}$` is right, and the Finnish and English versions have the same value.
-- No other mention of the crossing time in tasks.json, the criteria, answers.py, the figure or the common mistakes, so nothing contradicts it. The other 0,34 values in fy4-k6 are heights in metres.
-- Recomputed fy4-k6 c and d from the table: area 447 N·s, v = 2,46 m/s, h = 0,31 m; they do not use the crossing time.
-- The findings of the earlier full review of the other tasks stand; they were not reviewed again.
-- practice.py check FY4/koe: OK in all three languages. Hash the same at the start and the end.
+- Delta review: the changes since the last review (git) are the intro, option c of k1 and its solution, and k6 c. The rest of the clear-Finnish wording was not re-read in full; the figures did not change.
+- k1 c: option "F₁ > F₂, because the car's velocity changes more" is still wrong (equal forces by the third law), so exactly one option is correct. The solution explains the larger change by a = F/m with other forces neglected, and says that damage also depends on structures: right, and no longer a claim the data cannot support.
+- k6 c: "two large numbers" (447 and 275 N·s) is right and agrees with part e and the rubric.
+- Intro: the request to assess reasonableness is gone, and no criterion of the exam gives points for it, so the marking stays consistent.
+- Compared by script with the English exam, which was read in full this round: same answers, tolerances, correct options, points and numbers; one sentence of k5 c gives the same two numbers in another order.
+- Own script from the task data: all 20 answers of k2–k7 inside their tolerances (for example k4 μ 0.249, 0.234–0.265; k5 0.60 m/s, 16.2 kJ, 27 kN; k6 2.46 m/s, 0.309 m, 0.294 m; k7 603 m/s², 3063 N, 2280 m/s²). k1 f, h and i recomputed: at most 196 N, 14 m/s, 67 %. Criteria sum to each part; 120 points in all.
+- practice.py check OK. Hash the same at the start and the end.

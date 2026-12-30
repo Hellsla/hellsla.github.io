@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["nucleon"], ["alpha-decay"], ["mass-number"]],
+    "savuilmaisin": [["alpha-particle", "left2"], ["nucleus", "left4"]],
+    "ydin": [["nucleon"], ["atomic-number", "left2"], ["mass-number", "left3"], ["isotope", "left5"]],
+    "ennuste1": [["alpha-particle"], ["nucleus"]],
+    "ennuste2": [["antineutrino"], ["nucleus"]],
+    "sarja": [],
+    "vyo": [["strong-interaction"], ["neutron", "left2"], ["radioactive", "left3"]],
+    "yhtalot": [["mass-number"]],
+    "sumukammio": [["cloud-chamber"], ["ionisation", "left2"]],
+    "elektroni": [["nucleus"], ["weak-interaction", "v"], ["antineutrino", "v"]],
+    "spektri": [["gamma-radiation"], ["nucleus"], ["excited-state"], ["ground-state"]],
+    "tasot": [["line-spectrum"], ["gamma-radiation"], ["energy-level"]],
+    "gamma": [["nucleus"], ["photon", "v"]],
+    "esim": [["daughter-nucleus"], ["excited-state"], ["wavelength"]],
+    "ratk": [["mass-number", "left1"], ["daughter-nucleus"]],
+    "lopuksi": [["alpha-decay", "v"], ["excited-state", "g"], ["daughter-nucleus", "g"]]
+  }
+}

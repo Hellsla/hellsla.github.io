@@ -1,0 +1,297 @@
+{
+ "v": 1,
+ "id": "fy9-r-ominaistaajuus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-aallot"
+ ],
+ "taito": "ominaistaajuudet",
+ "siemen": 20261502,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "om-kieli",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kitara",
+     "alue": {
+      "v": [
+       "330",
+       "430"
+      ],
+      "l": [
+       "0.630",
+       "0.660"
+      ]
+     }
+    },
+    {
+     "id": "viulu",
+     "alue": {
+      "v": [
+       "250",
+       "420"
+      ],
+      "l": [
+       "0.320",
+       "0.330"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / (2 * l)",
+    "yksikko": "Hz",
+    "sn": [
+     "v",
+     "l"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "om-nelja",
+     "kaava": "v / (4 * l)"
+    },
+    {
+     "id": "om-yksi",
+     "kaava": "v / l"
+    }
+   ]
+  },
+  {
+   "id": "om-avoin",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "putki",
+     "alue": {
+      "v": [
+       "335",
+       "345"
+      ],
+      "l": [
+       "0.500",
+       "1.20"
+      ]
+     }
+    },
+    {
+     "id": "huilu",
+     "alue": {
+      "v": [
+       "340",
+       "350"
+      ],
+      "l": [
+       "0.600",
+       "0.660"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / l",
+    "yksikko": "Hz",
+    "sn": [
+     "v",
+     "l"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "om-perus",
+     "kaava": "v / (2 * l)"
+    },
+    {
+     "id": "om-neljas",
+     "kaava": "v / (4 * l)"
+    }
+   ]
+  },
+  {
+   "id": "om-suljettu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "urku",
+     "alue": {
+      "v": [
+       "335",
+       "345"
+      ],
+      "l": [
+       "0.400",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "koeputki",
+     "alue": {
+      "v": [
+       "335",
+       "345"
+      ],
+      "l": [
+       "0.120",
+       "0.180"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / (4 * l)",
+    "yksikko": "Hz",
+    "sn": [
+     "v",
+     "l"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "om-avoimena",
+     "kaava": "v / (2 * l)"
+    },
+    {
+     "id": "om-yksi-s",
+     "kaava": "v / l"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "om-kieli",
+   "syote": {
+    "v": "396",
+    "l": "0.650"
+   },
+   "vastaus": "305"
+  },
+  {
+   "variantti": "om-kieli",
+   "syote": {
+    "v": "330",
+    "l": "0.660"
+   },
+   "vastaus": "250"
+  },
+  {
+   "variantti": "om-kieli",
+   "syote": {
+    "v": "420",
+    "l": "0.320"
+   },
+   "vastaus": "656"
+  },
+  {
+   "variantti": "om-kieli",
+   "syote": {
+    "v": "285",
+    "l": "0.325"
+   },
+   "vastaus": "438"
+  },
+  {
+   "variantti": "om-avoin",
+   "syote": {
+    "v": "343",
+    "l": "0.700"
+   },
+   "vastaus": "490"
+  },
+  {
+   "variantti": "om-avoin",
+   "syote": {
+    "v": "335",
+    "l": "1.20"
+   },
+   "vastaus": "279"
+  },
+  {
+   "variantti": "om-avoin",
+   "syote": {
+    "v": "345",
+    "l": "0.500"
+   },
+   "vastaus": "690"
+  },
+  {
+   "variantti": "om-avoin",
+   "syote": {
+    "v": "350",
+    "l": "0.640"
+   },
+   "vastaus": "547"
+  },
+  {
+   "variantti": "om-suljettu",
+   "syote": {
+    "v": "343",
+    "l": "0.800"
+   },
+   "vastaus": "107"
+  },
+  {
+   "variantti": "om-suljettu",
+   "syote": {
+    "v": "335",
+    "l": "1.50"
+   },
+   "vastaus": "55.8"
+  },
+  {
+   "variantti": "om-suljettu",
+   "syote": {
+    "v": "345",
+    "l": "0.120"
+   },
+   "vastaus": "719"
+  },
+  {
+   "variantti": "om-suljettu",
+   "syote": {
+    "v": "340",
+    "l": "0.150"
+   },
+   "vastaus": "567"
+  }
+ ]
+}

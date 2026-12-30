@@ -1,0 +1,273 @@
+{
+ "v": 1,
+ "id": "fy8-r-hajoamislaki",
+ "kurssi": "FY8",
+ "luvut": [
+  "fy8-9"
+ ],
+ "taito": "hajoamislaki",
+ "siemen": 20261222,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "aktiivisuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy8/rutiini-fdg.png",
+   "muuttujat": {
+    "t": {
+     "yksikko": "min",
+     "sn": 3
+    },
+    "a0": {
+     "yksikko": "MBq",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ruisku",
+     "alue": {
+      "a0": [
+       "480",
+       "480"
+      ],
+      "T": [
+       "110",
+       "110"
+      ],
+      "t": [
+       "120",
+       "360"
+      ]
+     }
+    },
+    {
+     "id": "odotus",
+     "alue": {
+      "a0": [
+       "480",
+       "480"
+      ],
+      "T": [
+       "110",
+       "110"
+      ],
+      "t": [
+       "120",
+       "360"
+      ]
+     }
+    },
+    {
+     "id": "kuvaus",
+     "alue": {
+      "a0": [
+       "480",
+       "480"
+      ],
+      "T": [
+       "110",
+       "110"
+      ],
+      "t": [
+       "120",
+       "360"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "a0 * exp(-ln(2) * t / T)",
+    "yksikko": "MBq",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "akt-e",
+     "kaava": "a0 * exp(-t / T)"
+    },
+    {
+     "id": "akt-kaannetty",
+     "kaava": "a0 * exp(-ln(2) * T / t)"
+    }
+   ],
+   "rajoitteet": [
+    "t != 220",
+    "t != 330"
+   ]
+  },
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy8/rutiini-fdg.png",
+   "muuttujat": {
+    "A": {
+     "yksikko": "MBq",
+     "sn": 3
+    },
+    "a0": {
+     "yksikko": "MBq",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ruisku",
+     "alue": {
+      "a0": [
+       "480",
+       "480"
+      ],
+      "T": [
+       "110",
+       "110"
+      ],
+      "A": [
+       "60.0",
+       "239"
+      ]
+     }
+    },
+    {
+     "id": "odotus",
+     "alue": {
+      "a0": [
+       "480",
+       "480"
+      ],
+      "T": [
+       "110",
+       "110"
+      ],
+      "A": [
+       "60.0",
+       "239"
+      ]
+     }
+    },
+    {
+     "id": "kuvaus",
+     "alue": {
+      "a0": [
+       "480",
+       "480"
+      ],
+      "T": [
+       "110",
+       "110"
+      ],
+      "A": [
+       "60.0",
+       "239"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "T * ln(a0 / A) / ln(2)",
+    "yksikko": "min",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aika-lineaarinen",
+     "kaava": "2 * T * (a0 - A) / a0"
+    },
+    {
+     "id": "aika-kaannetty",
+     "kaava": "T * ln(2) / ln(a0 / A)"
+    }
+   ],
+   "rajoitteet": [
+    "A != 60",
+    "A != 120"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "aktiivisuus",
+   "syote": {
+    "t": "250",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "99.3"
+  },
+  {
+   "variantti": "aktiivisuus",
+   "syote": {
+    "t": "120",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "225"
+  },
+  {
+   "variantti": "aktiivisuus",
+   "syote": {
+    "t": "360",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "49.7"
+  },
+  {
+   "variantti": "aktiivisuus",
+   "syote": {
+    "t": "137",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "202"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "A": "150",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "185"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "A": "60.1",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "330"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "A": "200",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "139"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "A": "100",
+    "a0": "480",
+    "T": "110"
+   },
+   "vastaus": "249"
+  }
+ ]
+}

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5aead1b0a6495138
+CONTENT-HASH: 5ea281146a9bac46
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Diff is one unit string in the car/scooter battery task, "kertaa" changed to "times", so the English exercise no longer carries a Finnish unit.
-- The question asks "How many times as much ...", so the answer unit "times" reads naturally; answer 1.28 and tolerance 0.02 are unchanged.
-- No task text, level, figure or solution changed; the earlier judgement stands.
+- Delta: "less than a tenth of it" is correct (3.24 kJ of about 43 kJ) and more precise than "a few percent".
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

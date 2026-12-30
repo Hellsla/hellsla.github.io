@@ -162,10 +162,10 @@ new p5((p) => {
     c.strokeStyle = 'rgba(255,255,255,0.65)'; c.lineWidth = 1.6 * U; c.beginPath(); c.moveTo(xb + 6 * U, cy - ch + 4.5 * U); c.lineTo(xf - 6 * U, cy - ch + 4.5 * U); c.stroke();
     c.strokeStyle = 'rgba(20,60,100,0.35)'; c.lineWidth = 1 * U; c.beginPath(); c.moveTo(xb + 3 * U, cy - 6 * U); c.lineTo(xf - 3 * U, cy - 6 * U); c.stroke();
     c.restore();
-    // arrows above the cart: velocity (blue, 34 px per m/s) and momentum (purple, 22 px per kg·m/s); the bumper's force (red, 1 px per N)
+    // arrows above the cart: velocity (blue, 34 px per m/s, 24 on a phone) and momentum (purple, 20 px per kg·m/s, 13 on a phone), small enough to stay in the picture; the bumper's force (red, 1 px per N)
     const xm = (xf + xb) / 2, loadTop = cy - ch - 10 * U * (0.5 + M.m / 2), yv = loadTop - 14 * U, yp = yv - (narrow ? 34 : 24) * U;
-    arrowH(xm, yv, S.v * 34 * U, BLUE, '$\\overline{v}$', fh);                  // from the signed v_x and p_x: they point left after a bounce
-    arrowH(xm, yp, S.m * S.v * 22 * U, PURPLE, '$\\overline{p}$', fh);
+    arrowH(xm, yv, S.v * (narrow ? 24 : 34) * U, BLUE, '$\\overline{v}$', fh);                  // from the signed v_x and p_x: they point left after a bounce
+    arrowH(xm, yp, S.m * S.v * (narrow ? 13 : 20) * U, PURPLE, '$\\overline{p}$', fh);
     if (F < -0.05) arrowH(xf, cy - ch / 2, F * U, RED, '$\\overline{F}$', fh, true);  // F_x < 0: the bumper pushes the cart to the left
     // the positive direction and the clock
     const ax = narrow ? 470 : 500, ay = fh + 4;
@@ -188,6 +188,7 @@ new p5((p) => {
   // a horizontal arrow from (x0, y) of signed length L; its label beyond the tail (or below the tip for the force)
   function arrowH(x0, y, L, col, s, fh, below) {
     if (Math.abs(L) < 3) return;
+    if (!below) window.simState.tipMin = Math.min(window.simState.tipMin ?? 600, x0 + L);
     const sg = Math.sign(L), x1 = x0 + L;
     vec(x0, y, L, col, 3 * U, true);
     if (below) lab(s, x1 + 4 * U, y - 8 * U, 'r', fh, col);

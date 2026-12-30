@@ -18,4 +18,5 @@ a["suora"] = 20 - 108.6 / k_ab                                             # θ0
 a["siirto"] = 30 - 133.0 / (26.0 / 60)                                     # −276,9 °C
 a["tarkistus-2"] = 15 - 108 / (29 / 80)                                    # −282,9 °C
 a["s2-misses"] = sum(abs(98.9 + 0.42 * t - q) > 1 for t, q in zip(th, p))  # candidate s2: p = 98,9 + 0,42θ (through (55;122)) misses 4 bars: 10, 70, 85, 100 °C
+a["tarkistus-1-ero"] = 276 - 273.15                        # difference from the accepted value, about 3 °C
 print(json.dumps({key: round(v, 6) for key, v in a.items()}))

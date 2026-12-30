@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cbfaa47f63e3946a
+CONTENT-HASH: bf7f7fd86b756f72
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- "Nimesin ensimmäisen puutteen" ei sano, että puutteen pitää olla aiheellinen: opiskelija voi rastittaa asiaan kuulumattoman puutteen (esim. rampin pituus), enintään 8/15 p. A detail on the ticks would restore the condition.
+- s3: "Toinen voisi toistaa kokeen kuvauksen avulla" reads as a fact, not as something to check; the "niin tarkasti, että" link is lost.
 
 ## Checked
-Delta review of the fy1-s2 a point-3 wording fix in solutions.md. The wording now treats half the range as a simple, cautious uncertainty estimate for single readings and says the mean's own uncertainty is usually smaller (about 0,03 s for five repeats). The conclusion holds either way: the 0,03 s difference is not clearly larger than the uncertainty. This agrees with the task rubric (uncertainty detail, experiment criterion) and with the "Hyväksytään myös" note on the standard error of the mean. The figures check: means 2,37 s and 2,40 s, uncertainties 0,08 s and 0,07 s, and the intervals overlap. The reasonableness line ties the spread to hand-timing reaction time. Language is clear and suits a first course. Nothing else in the packet changed.
+- Delta over origin/main: the point criteria became yes/no ticks. Not a new full review; earlier audit points not re-judged.
+- Point totals per task are unchanged (script comparison). Texts are teacher-approved and were not edited.
+- The fi-easy ticks use short sentences and are understandable; exceptions are under Polish.
+- s1 to s3 ticks and details read; generic keyed tick texts read from lang/.
+- practice.py hash bf7f7fd86b756f72.

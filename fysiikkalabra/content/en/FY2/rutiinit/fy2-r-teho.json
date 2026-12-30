@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "nimi": "Power",
+ "variantit": {
+  "teho": {
+   "tilanne": {
+    "keitin": "An electric kettle transforms ${{E}}\\,\\text{kJ}$ of electrical energy in ${{t}}\\,\\text{s}$.",
+    "kuivain": "A hair dryer transforms ${{E}}\\,\\text{kJ}$ of electrical energy in ${{t}}\\,\\text{s}$.",
+    "silitysrauta": "A steam iron transforms ${{E}}\\,\\text{kJ}$ of electrical energy in ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "What is the power of the device in kilowatts?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta E={{E}}\\,\\text{kJ}$, $\\Delta t={{t}}\\,\\text{s}$. Asked: the power $P$ in $\\text{kW}$.",
+    "**Principle.** Power tells how fast energy is transformed or transferred: power is energy divided by time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Conversions.** None needed: the energy is in kilojoules and the time in seconds, so the power comes out directly in kilowatts ($1\\,\\text{kJ/s}=1\\,\\text{kW}$).",
+    "**Substitution.** $P=\\dfrac{ {{E}}\\,\\text{kJ} }{ {{t}}\\,\\text{s} }$",
+    "**Answer.** $P={{a}}\\,\\text{kW}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Large household appliances typically have powers of one to three kilowatts. Back again: ${{a}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}\\approx{{E}}\\,\\text{kJ}$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "keitin": "An electric kettle runs at a power of ${{P}}\\,\\text{kW}$ for ${{t}}\\,\\text{s}$.",
+    "kuivain": "A hair dryer runs at a power of ${{P}}\\,\\text{kW}$ for ${{t}}\\,\\text{s}$.",
+    "lammitin": "An electric heater runs at a power of ${{P}}\\,\\text{kW}$ for ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "How much electrical energy does it transform? Give the answer in kilojoules.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{kW}$, $\\Delta t={{t}}\\,\\text{s}$. Asked: the energy $\\Delta E$ in $\\text{kJ}$.",
+    "**Principle.** Power tells how fast energy is transformed or transferred: power is energy divided by time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}\\ \\Rightarrow\\ \\Delta E=P\\,\\Delta t$",
+    "**Conversions.** None needed: $1\\,\\text{kW}=1\\,\\text{kJ/s}$, so the product comes out directly in kilojoules.",
+    "**Substitution.** $\\Delta E={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $\\Delta E={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{kJ}:{{t}}\\,\\text{s}\\approx{{P}}\\,\\text{kW}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "keitin": "An electric kettle transforms ${{E}}\\,\\text{kJ}$ of electrical energy. Its power is ${{P}}\\,\\text{kW}$.",
+    "kuivain": "A hair dryer transforms ${{E}}\\,\\text{kJ}$ of electrical energy. Its power is ${{P}}\\,\\text{kW}$.",
+    "lammitin": "An electric heater transforms ${{E}}\\,\\text{kJ}$ of electrical energy. Its power is ${{P}}\\,\\text{kW}$."
+   },
+   "kysymys": "How many seconds does it take?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta E={{E}}\\,\\text{kJ}$, $P={{P}}\\,\\text{kW}$. Asked: the time $\\Delta t$ in $\\text{s}$.",
+    "**Principle.** Power tells how fast energy is transformed or transferred: power is energy divided by time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}\\ \\Rightarrow\\ \\Delta t=\\dfrac{\\Delta E}{P}$",
+    "**Conversions.** None needed: $\\text{kJ}:\\text{kW}=\\text{s}$, because $1\\,\\text{kW}=1\\,\\text{kJ/s}$.",
+    "**Substitution.** $\\Delta t=\\dfrac{ {{E}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
+    "**Answer.** $\\Delta t={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{P}}\\,\\text{kW}\\cdot{{a}}\\,\\text{s}\\approx{{E}}\\,\\text{kJ}$."
+   ]
+  },
+  "teho-min": {
+   "tilanne": {
+    "keitin": "An electric kettle transforms ${{E}}\\,\\text{kJ}$ of electrical energy in ${{t}}\\,\\text{min}$.",
+    "kuivain": "A hair dryer transforms ${{E}}\\,\\text{kJ}$ of electrical energy in ${{t}}\\,\\text{min}$.",
+    "silitysrauta": "A steam iron transforms ${{E}}\\,\\text{kJ}$ of electrical energy in ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "What is the power of the device in kilowatts?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta E={{E}}\\,\\text{kJ}$, $\\Delta t={{t}}\\,\\text{min}$. Asked: the power $P$ in $\\text{kW}$.",
+    "**Principle.** Power tells how fast energy is transformed or transferred: power is energy divided by time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Conversions.** The time is in minutes: $1\\,\\text{min}=60\\,\\text{s}$, so $\\Delta t={{t}}\\cdot60\\,\\text{s}$. Then the power comes out in kilowatts ($1\\,\\text{kJ/s}=1\\,\\text{kW}$).",
+    "**Substitution.** $P=\\dfrac{ {{E}}\\,\\text{kJ} }{ {{t}}\\cdot60\\,\\text{s} }$",
+    "**Answer.** $P={{a}}\\,\\text{kW}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Large household appliances typically have powers of one to three kilowatts. Back again: ${{a}}\\,\\text{kW}\\cdot{{t}}\\cdot60\\,\\text{s}\\approx{{E}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "teho-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$.",
+  "teho-kaanteinen": "The division went the wrong way. Power is energy divided by time, not time divided by energy.",
+  "teho-watit": "The result is in watts. With energy in kilojoules and time in seconds, the power is directly in kilowatts: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
+  "energia-jaettu": "Energy is not power divided by time. Solve the energy from $P=\\Delta E/\\Delta t$: multiply the power by the time.",
+  "energia-joulet": "The result is in joules. With power in kilowatts and time in seconds, the product is directly in kilojoules: $1\\,\\text{kW}=1\\,\\text{kJ/s}$.",
+  "aika-tulo": "The product of energy and power is not a time. Solve the time from $P=\\Delta E/\\Delta t$: divide the energy by the power.",
+  "aika-watit": "You converted the power to watts but left the energy in kilojoules. Use the same prefix in both: $\\text{kJ}:\\text{kW}=\\text{s}$.",
+  "teho-min-ei-muunnosta": "The time is still in minutes. Convert it to seconds: $1\\,\\text{min}=60\\,\\text{s}$, so the denominator is $60\\,\\Delta t$.",
+  "teho-min-kerrottu-60": "The factor 60 went the wrong way. Minutes become seconds by multiplying the time by 60, and that goes in the denominator: $P=\\Delta E/(60\\,\\Delta t)$.",
+  "teho-min-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$."
+ }
+}

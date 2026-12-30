@@ -1,0 +1,60 @@
+sarja	dia	dian_id	simulaatiosivu	otsikko	nyt	ehdotus	saatimet	peruste	huomio
+fy1-1	7	zoomaus	fy1-1-sim.html	Zoomaa protonista maailmankaikkeuteen	c4=	c4=proton	c4 Siirry kohteeseen	otsikko: protonista	valikko tyhjenee siirtymän jälkeen (näkymän leveys 10^-14,2 m)
+fy1-6	10	simulaatio	fy1-6-sim.html	Pudota kaksi kappaletta	c3=1	c3=5	c3 Massa mB	ohje: massat 1,0 ja 5,0 kg	
+fy2-3	6	mittarit	fy2-3-sim.html	Kaksi laitetta, kaksi mittaria	c4=60	c4=900	c4 Käyttöaika tB	ohje: lamppu 900 min, kuivain 5 min	
+fy2-8	5	kokeile-kasvihuone	fy2-8-sim.html	Kasvihuoneilmiö: muuta kaasujen määrää	c1=420	c1=0	c1 Kasvihuonekaasut	ohje: aloita ilman kasvihuonekaasuja	
+fy3-2	11	simulaatio	fy3-2-sim.html	Kokeile simulaatiota	c1=60	c1=30	c1 Voima F	ohje: aloita 30 N ja 10 m	lievä (ohjeessa ”esim.”)
+fy9-lampo	5	simulaatio	fy9-lampo-sim-fy3-7.html	Mihin energia menee, kun lämpötila ei muutu?	c1=0.5&c2=1000&c3=1	c1=1&c2=500&c3=0.5	c1 Massa m; c2 Teho P; c3 Nopeus	ohje: 1,00 kg, 500 W, hidas	
+fy4-1	9	edestakaisin	fy4-1-sim.html	Tapaus 4: mikä on kärryn E siirtymä ja matka?	c1=1	c1=4	c1 Tapaus	otsikko: tapaus 4	
+fy4-10	5	testaa	fy4-10-sim.html	Testaa ennusteet	c1=kimmoisa	c1=tarra	c1 Tilanne	ohje: aja ensin tarranauha	
+fy4-11	2	simu	fy4-11-sim.html	Pysähtyykö auto ajoissa?	c4=ei	c4=25	c4 Edessä	ohje: este 25 m	
+fy4-12	13	testaa-ohitus	fy4-12-sim.html	Testaa tapaus 3: auto lähtee levosta	c1=1	c1=3	c1 Tapaus	otsikko: tapaus 3	
+fy4-13	10	kaksi	fy4-13-sim.html	Valitse kaksi riippuvaa: entä samat massat?	c1=karry	c1=kaksi	c1 Tilanne	otsikko: kaksi riippuvaa	massat jätetään: ennuste ennen kuin ne asetetaan
+fy4-14	15	testaa-varjo	fy4-14-sim.html	Testaa: varjo aukeaa	c3=ei	c3=auki	c3 Laskuvarjo	ohje: avataan 20 s kohdalla	
+fy4-17	14	simu2	fy4-17-sim.html	Vaihda neste: kelluuko teräs?	c1=650	c1=7800	c1 Kappaleen aine	ohje: valitse teräs	
+fy4-2	9	kaanto	fy4-2-sim.html	Käänny takaisin: $v_0 > 0$ ja $a < 0$	c1=0&c2=2	c1=6&c2=-2	c1 Alkunopeus v0; c2 Kiihtyvyys a	otsikko: v0 > 0 ja a < 0	
+fy4-3	3	laatikko	fy4-3-sim.html	Käsi päästää irti. Mitä laatikolle tapahtuu?	c2=2	c2=3	c2 Lähtönopeus v0	ohje: liukumatkat lähtönopeudella 3,0 m/s	
+fy4-4	2	karry	fy4-4-sim.html	Kärry radalla: mikä muuttaa nopeutta?	c1=1	c1=0	c1 Vetävä voima F	ohje: aja ensin nollavoimalla	
+fy4-7	12	kitka-sim	fy4-7-sim.html	Lisää pieni kitka. Mitä mekaaniselle energialle käy?	c4=ei	c4=pieni	c4 Kitka	otsikko: lisää pieni kitka	ennuste ensin: voi myös jättää opettajan lisättäväksi
+fy4-8	10	testaa-vastus	fy4-8-sim.html	Testaa: vastusvoima 200 N	c2=0	c2=200	c2 Vastusvoima Fvast	otsikko: vastusvoima 200 N	
+fy5-1	3	mutteri	fy5-1-sim.html	Juuttunut mutteri. Millä asetuksilla se aukeaa?	c1=100	c1=50	c1 Voima F	ohje: aseta ensin F = 50 N	
+fy5-11	12	rako	fy5-11-sim.html	Valitse Tilanne: aallot ja rako. Kavenna rakoa.	c1=kiintea&c5=4	c1=rako&c5=8	c1 Tilanne; c5 Raon leveys b	otsikko: aallot ja rako, b kavennetaan 8,0 cm:stä	
+fy5-12	10	solmut	fy5-12-sim.html	Näytä solmuviivat ja muuta aallonpituutta	c7=0	c7=1	c7 Näytä solmuviivat	otsikko: näytä solmuviivat	
+fy9-aallot	6	simulaatio	fy9-aallot-sim-fy5-13.html	Missä ovat solmut ja kuvut?	c2=50	c2=100	c2 Taajuus f	ohje: aseta ensin f = 100 Hz	
+fy5-2	4	koe1	fy5-2-sim.html	Siirrä tukea 2. Mikä pysyy samana?	c4=20	c4=0	c4 Laatikon massa	ohje: ei laatikkoa	
+fy5-4	2	kaarre	fy5-4-sim.html	Auto kaarteessa: kasvata nopeutta	c1=15	c1=5	c1 Ratanopeus v	ohje: aseta ensin 5 m/s	ohjeen sulku ”(alkuarvo on 15 m/s)” pitää poistaa
+fy5-5	7	kaksinkertaista	fy5-5-sim.html	Kaksinkertaista etäisyys. Mitä voimalle tapahtuu?	c2=2	c2=10	c2 Massa m2	ohje: m1 = m2 = 10 t	
+fy5-7	4	sovita-A	fy5-7-sim.html	Sovita käyrä pisteisiin: amplitudi	c3=2&c4=1	c3=3&c4=1.6	c3 Mallin amplitudi A; c4 Mallin jaksonaika T	ohje: T = 1,60 s, amplitudi 3,0 cm ensin	
+fy5-7	10	sovita-T	fy5-7-sim.html	Sovita käyrä pisteisiin: jaksonaika	c3=2&c4=1	c3=6&c4=0.8	c3 Mallin amplitudi A; c4 Mallin jaksonaika T	ohje: A = 6,0 cm, T = 0,80 s	
+fy5-7	15	sovita-itse	fy5-7-sim.html	Sovita itse: valitse aineisto 3	c1=1	c1=3	c1 Aineisto	otsikko: aineisto 3	
+fy5-9	13	tarkista	fy5-9-sim.html	Tarkista: $m = 0{,}40\,\text{kg}$ ja $k = 25\,\text{N/m}$	c3=0.5&c4=20	c3=0.4&c4=25	c3 Massa m; c4 Jousivakio k	otsikko: m = 0,40 kg, k = 25 N/m	
+fy6-1	8	mittaa	fy6-1-sim.html	Mittaa varaus kohdissa A ja B	c1=2	c1=1	c1 Paristoja	ohje: mitataan 1, 2 ja 3 paristolla	
+fy6-14	15	teho	fy6-14-sim.html	Valitse Aurinkokenno: etsi suurin teho	c1=led	c1=kenno	c1 Piiri	otsikko: aurinkokenno	
+fy6-2	9	koe2	fy6-2-sim.html	Jännitemittari rinnalle ja sarjaan	c1=sarja1&c2=mA200	c1=lamppu&c2=V20	c1 Mittarin kytkentä; c2 Valitsin	otsikko: jännitemittari rinnalle	ohjeen lause ”Simulaatio alkaa virta-alueelta: vaihda …” pitää muokata
+fy6-3	7	lamppu	fy6-3-sim.html	Testaa: hehkulamppu	c1=vastus	c1=lamppu	c1 Komponentti	otsikko: hehkulamppu	
+fy6-3	12	lanka	fy6-3-sim.html	Kokeile: langan pituus ja paksuus	c1=vastus	c1=lanka	c1 Komponentti	ohje: konstantaanilanka, 1,5 V	
+fy6-4	6	sim-rinnan	fy6-4-sim.html	Kytke rinnan: muuttuuko I₁, kun R₂ muuttuu?	c1=sarja&c4=50	c1=rinnan&c4=100	c1 Kytkentä; c4 Vastus R2	otsikko: kytke rinnan	
+fy6-6	9	koe2	fy6-6-sim.html	Rinnan: valitse kytkennäksi rinnan	c4=sarja	c4=rinnan	c4 Kytkentä	otsikko: rinnan	
+fy6-8	14	koe2	fy6-8-sim.html	Koe 2: yksi, sarjaan ja rinnan	c4=2	c4=1	c4 Kuormitusvastus R	ohje: R = 1,0 ohmia	
+fy6-9	13	koe2	fy6-9-sim.html	Koe 2: muuta vain laturin jännitettä	c2=4.5&c4=0	c2=3.6&c4=80	c2 Laturin jännite Ulat; c4 Varaustaso alussa 0 %0\,\%0%	ohje: alussa 80 %, ensin 3,6 V	
+fy7-1	3	kierros	fy7-1-sim.html	Maan kenttä pois, $\varphi = 90^\circ$: kierrä kompassia	c2=0&c4=1	c2=90&c4=0	c2 Suunta φ; c4 Maan kenttä	otsikko: Maan kenttä pois, φ = 90°	
+fy7-10	10	kaksinkertainen	fy7-10-sim.html	$\alpha_1 = 30^\circ \to 60^\circ$. Kaksinkertaistuuko taitekulma?	c3=40	c3=30	c3 Tulokulma α1	otsikko: α1 = 30° → 60°	
+fy7-12	11	aine	fy7-12-sim.html	$\theta = 30^\circ$: $n_2 = 1{,}00$, $1{,}33$ ja $1{,}46$. Milloin valoa vuotaa?	c1=10&c2=1.46	c1=30&c2=1	c1 Tulokulma päätypintaan θ; c2 Ympäröivän aineen taitekerroin n2	otsikko: θ = 30°, n2 ensin 1,00	
+fy7-14	12	sim	fy7-14-sim.html	$\lambda = 550\,\text{nm}$: $d = 0$, $103$ ja $207\,\text{nm}$. Milloin valo kumoutuu?	c2=200	c2=0	c2 Kalvon paksuus d	otsikko: d = 0 ensin	
+fy7-2	3	kokeile-kentta	fy7-2-sim.html	Protoni, kenttä paperiin sisään: laukaise	c4=ulos	c4=sisaan	c4 Kentän B‾\overline{B}B suunta	otsikko: kenttä paperiin sisään	
+fy7-2	12	kokeile-valitsin	fy7-2-sim.html	$B = 0{,}15\,\text{T}$, $E = 150\,\text{kV/m}$, $v = 1{,}0 \cdot 10^6\,\text{m/s}$: entä nopeampana?	c3=0.2&c5=0	c3=0.15&c5=150	c3 Magneettikenttä B; c5 Sähkökenttä E	otsikko: B = 0,15 T, E = 150 kV/m	
+fy7-3	14	venytys	fy7-3-sim.html	$I = 2{,}0\,\text{A}$, $N = 200$: pituus $20 \to 40\,\text{cm}$. Mitä kentälle käy?	c1=1	c1=2	c1 Virta I	otsikko: I = 2,0 A	
+fy7-4	10	kulma	fy7-4-sim.html	$I = 6{,}0\,\text{A}$: kulma $90^\circ \to 30^\circ \to 0^\circ$. Miten lukema muuttuu?	c1=0	c1=6	c1 Virta I	otsikko: I = 6,0 A	
+fy7-7	3	pyorita	fy7-7-sim.html	Käämi pyörii kentässä. Seuraa jännitettä.	c4=1	c4=0.5	c4 Nopeus	ohje: valitse nopeus hidas	
+fy7-7	14	taajuus	fy7-7-sim.html	$f = 2{,}0 \to 4{,}0\,\text{Hz}$. Mitä jännitteelle tapahtuu?	c1=500	c1=1000	c1 Kierroksia NNN	ohje: valitse N = 1000	
+fy7-9	3	kuumenna	fy7-9-sim.html	$T = 3000\,\text{K}$ ja $6000\,\text{K}$: miten väri ja spektrin huippu muuttuvat?	c1=5800	c1=3000	c1 Pintalämpötila T	otsikko: T = 3000 K ensin	
+fy7-9	12	huone	fy7-9-sim.html	$T = 300\,\text{K}$, pitkät aallonpituudet: säteileekö kivi?	c1=5800&c2=lyhyt	c1=300&c2=pitka	c1 Pintalämpötila T; c2 Aallonpituusalue	otsikko: 300 K, pitkät aallonpituudet	
+fy8-1	5	simulaatio	fy8-1-sim.html	Voiko kirkas punainen valo irrottaa elektroneja?	c1=405&c2=50	c1=650&c2=20	c1 Aallonpituus λ; c2 Intensiteetti 50 %50\,\%50%	ohje: 650 nm, 20 %	
+fy8-11	7	reaktorisimu	fy8-11-sim.html	Säätösauvat ja ketjureaktio	c1=30	c1=20	c1 Säätösauvat sisällä s	ohje: sauvat 20 %	
+fy8-12	6	sim	fy8-12-sim.html	Mikä este pysäyttää minkin säteilyn?	c2=lyijy&c3=0	c2=alumiini&c3=5	c2 Este; c3 Levyjä n	ohje: alumiini, 5 levyä	
+fy8-3	12	absorptio	fy8-3-sim.html	Valitse absorptio: mitkä fotonit absorboituvat?	c1=emis&c3=2	c1=abs&c3=1	c1 Tilanne; c3 Alempi taso na	otsikko: absorptio, na = 1	arvolla 10,20 eV lukema näyttää heti, että fotoni absorboituu: paljastaa ensimmäisen kokeen
+fy8-5	4	raja	fy8-5-sim.html	Osuuko aina 90 % mittauksista 90 %:n rajan sisään?	c2=1000	c2=10	c2 Mittauksia	ohje: aloita N = 10	
+fy8-5	6	etaisyys	fy8-5-sim.html	Kuinka kaukana elektroni havaitaan?	c2=1000	c2=5000	c2 Mittauksia	ohje: N = 5000	
+fy8-6	4	koe1	fy8-6-sim.html	Sama jännite, kuusi LEDiä. Mitkä syttyvät?	c2=2	c2=2.2	c2 Jännite U	ohje: 2,20 V	
+fy8-6	5	koe2	fy8-6-sim.html	Millä jännitteellä virta alkaa kasvaa jyrkästi?	c2=2	c2=1.5	c2 Jännite U	ohje: aloita 1,50 V	
+fy8-9	3	sim	fy8-9-sim.html	Mitkä ytimet hajoavat?	c1=400	c1=1600	c1 Ytimiä alussa	ohje: 1600 ydintä	

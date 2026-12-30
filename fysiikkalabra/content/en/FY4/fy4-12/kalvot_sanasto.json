@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["coordinate-system"], ["meeting"], ["intersection"]],
+    "ennuste-kohtaaminen": [["velocity"], ["meet"]],
+    "testaa-kohtaaminen": [["meeting"], ["velocity"]],
+    "kohtaaminen": [["coordinate-system"], ["meet", "left2"], ["overtaking", "left4"]],
+    "kuvaaja": [["coordinate-system"], ["intersection", "left2"], ["meeting", "left2"]],
+    "paikkafunktiot": [["uniform-motion"], ["position"], ["uniformly-accelerated", "left3"]],
+    "ennuste-ohitus": [["overtaking"], ["acceleration"], ["velocity"]],
+    "ohitus": [["overtaking"], ["acceleration"], ["velocity", "left4"]],
+    "saanto": [["meeting"], ["position"], ["tv-graph", "left2"], ["intersection", "left2"]],
+    "yhdensuuntaiset": [["velocity"], ["meet"]],
+    "esim1": [["uniformly-accelerated"], ["acceleration"], ["overtaking"]],
+    "ratk1": [["position", "left2"], ["velocity", "left6"]],
+    "testaa-ohitus": [["overtaking"]],
+    "kahdesti": [["acceleration"], ["velocity"], ["meet"]],
+    "miksi": [["velocity"], ["acceleration"]]
+  }
+}

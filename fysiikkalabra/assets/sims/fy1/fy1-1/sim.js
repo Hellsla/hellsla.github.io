@@ -64,7 +64,9 @@ new p5((p) => {
   const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
   const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
   const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                       // Finnish decimal comma inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);   // page language's decimal sign inside LaTeX
+  OBJ.forEach((o) => { o.lat = o.lat.replace(/\{,\}/g, DEC); });                  // the object values in the same decimal sign
   // how much of an object is shown: it fades in as its picture grows past a fraction of a pixel, and out as it passes 3 views wide
   const fadeIn = (S) => smooth(0.25, 0.7, S), fadeOut = (R) => 1 - smooth(3.0, 4.0, R);
 
@@ -234,9 +236,11 @@ new p5((p) => {
     p.textSize(fh);
     let cands = items.map((it) => ({ it, la: fadeIn(it.S * 1.6) * fadeOut(it.o.ext / Math.pow(10, L)) })).filter((cl) => cl.la > 0.03);
     const wid = (cl) => Math.max(p.textWidth(`$\\text{${__('o_' + cl.it.o.id)}}$`), p.textWidth(`$${cl.it.o.lat}$`)) + 10;
-    // no room even at 0,8 times: the labels of objects under 1 px (the smallest first) give way
+    // no room even at 0,8 times: the labels of objects under 1 px (the smallest first) give way.
+    // The object the readout names (the nearest one) never loses its label, here or below.
+    const near = OBJ[mainObj()];
     while (cands.length > 1 && 0.8 * cands.reduce((s, cl) => s + wid(cl), 0) > 584) {
-      const sm = cands.reduce((a, b) => (a.it.S < b.it.S ? a : b));
+      const sm = cands.filter((cl) => cl.it.o !== near).reduce((a, b) => (a.it.S < b.it.S ? a : b));
       if (sm.it.S >= 1) break;
       cands = cands.filter((cl) => cl !== sm);
     }
@@ -257,7 +261,7 @@ new p5((p) => {
       for (let i = 1; i < cols.length; i++) cols[i].cx = Math.max(cols[i].cx, cols[i - 1].cx + (cols[i - 1].w + cols[i].w) / 2 + 4);
       for (let i = cols.length - 1; i >= 0; i--) { const lim = i === cols.length - 1 ? 592 - cols[i].w / 2 : cols[i + 1].cx - (cols[i + 1].w + cols[i].w) / 2 - 4; cols[i].cx = Math.min(cols[i].cx, lim); }
       if (cols.length < 2 || cols[0].cx - cols[0].w / 2 >= 8) break;
-      const weak = cols.reduce((a, b) => (b.la < a.la || (b.la === a.la && b.it.S < a.it.S) ? b : a));
+      const weak = cols.filter((cl) => cl.it.o !== near).reduce((a, b) => (b.la < a.la || (b.la === a.la && b.it.S < a.it.S) ? b : a));
       cols = cols.filter((cl) => cl !== weak);
     }
     p.textSize(fh);

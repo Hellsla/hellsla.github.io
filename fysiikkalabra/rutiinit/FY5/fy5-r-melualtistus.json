@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "id": "fy5-r-melualtistus",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-16"
+ ],
+ "taito": "melualtistuksen-vertailuaika",
+ "siemen": 20261723,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "L": {
+     "yksikko": "dB",
+     "sn": 3
+    },
+    "lraja": {
+     "yksikko": "dB",
+     "sn": 3
+    },
+    "dd": {
+     "yksikko": "dB",
+     "sn": 3
+    },
+    "tnorm": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tyo",
+     "alue": {
+      "L": [
+       "86.5",
+       "99.5"
+      ],
+      "lraja": [
+       "85.0",
+       "85.0"
+      ],
+      "dd": [
+       "3.00",
+       "3.00"
+      ],
+      "tnorm": [
+       "8.00",
+       "8.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "tnorm / exp((L - lraja) / dd * ln(2))",
+    "yksikko": "min",
+    "sn": [
+     "L"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jaettu-n",
+     "kaava": "480 / ((L - 85) / 3)"
+    },
+    {
+     "id": "ilman-askelta",
+     "kaava": "480 / exp((L - 85) * ln(2))"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "aika",
+   "syote": {
+    "L": "96.5",
+    "lraja": "85.0",
+    "dd": "3.00",
+    "tnorm": "8.00"
+   },
+   "vastaus": "33.7"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "L": "86.5",
+    "lraja": "85.0",
+    "dd": "3.00",
+    "tnorm": "8.00"
+   },
+   "vastaus": "339"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "L": "99.5",
+    "lraja": "85.0",
+    "dd": "3.00",
+    "tnorm": "8.00"
+   },
+   "vastaus": "16.8"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "L": "91.7",
+    "lraja": "85.0",
+    "dd": "3.00",
+    "tnorm": "8.00"
+   },
+   "vastaus": "102"
+  }
+ ]
+}

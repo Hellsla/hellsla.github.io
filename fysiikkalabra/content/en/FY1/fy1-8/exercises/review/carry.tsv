@@ -19,3 +19,15 @@ date	reviewer	from	to	base	categories
 2026-11-22	pedagogy	25de39d17f0b1d8d	54f6f0593d8a1e0b	5b3ca4f81c77	md-paragraphs,teacher-figure
 2026-12-04	science	e0a80b8f3a0b757f	a70bb1bee141d110	0037ce48d155	typography
 2026-12-04	pedagogy	e0a80b8f3a0b757f	a70bb1bee141d110	0037ce48d155	typography
+2026-12-23	visual	a70bb1bee141d110	3080cd3a5280e230	ba23f73c16d5	teacher-text
+2026-12-23	visual	b189d2c1de2f8d16	efc26bf050d5fc7e	2f5d715fdd1f	answers,teacher-text
+2026-12-24	science	efc26bf050d5fc7e	a41b7096ad47e7d4	454c0c1536c5	teacher-text
+2026-12-24	pedagogy	efc26bf050d5fc7e	a41b7096ad47e7d4	454c0c1536c5	teacher-text
+2026-12-24	visual	b189d2c1de2f8d16	a41b7096ad47e7d4	7128a5e27bca	answers,teacher-text
+2026-12-25	visual	b47385c58006aa42	92566eec07f51be2	f0c4af40aaf1	answers
+2026-12-26	science	92566eec07f51be2	7b08038a4c9411f5	4171f95f6070	teacher-figure
+2026-12-26	pedagogy	92566eec07f51be2	7b08038a4c9411f5	4171f95f6070	teacher-figure
+2026-12-26	visual	b47385c58006aa42	7b08038a4c9411f5	f0c4af40aaf1	answers,teacher-figure
+2026-12-26	science	92566eec07f51be2	95c4910da26fc6f7	277d7473c715	teacher-figure
+2026-12-26	pedagogy	92566eec07f51be2	95c4910da26fc6f7	277d7473c715	teacher-figure
+2026-12-26	visual	b47385c58006aa42	95c4910da26fc6f7	f0c4af40aaf1	answers,teacher-figure

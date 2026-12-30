@@ -1,0 +1,134 @@
+{
+ "v": 1,
+ "id": "fy3-r-lampolaajeneminen",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-8"
+ ],
+ "taito": "lampolaajeneminen",
+ "siemen": 10306,
+ "varianttia": [
+  {
+   "id": "pidentyma",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "al": {
+     "yksikko": "MK^-1",
+     "sn": 2
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3,
+     "alue": [
+      "2.00",
+      "50.0"
+     ]
+    },
+    "tk": {
+     "yksikko": "K",
+     "sn": 2,
+     "alue": [
+      "5.0",
+      "30"
+     ]
+    },
+    "ts": {
+     "yksikko": "K",
+     "sn": 2,
+     "alue": [
+      "21",
+      "39"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "teras",
+     "alue": {
+      "al": [
+       "12",
+       "12"
+      ]
+     }
+    },
+    {
+     "id": "alumiini",
+     "alue": {
+      "al": [
+       "23",
+       "23"
+      ]
+     }
+    },
+    {
+     "id": "kupari",
+     "alue": {
+      "al": [
+       "17",
+       "17"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "al*l*(tk + ts)",
+    "yksikko": "mm",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "miinus",
+     "kaava": "al*l*(ts - tk)/1000"
+    },
+    {
+     "id": "vain-kesa",
+     "kaava": "al*l*ts/1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "pidentyma",
+   "syote": {
+    "al": "12",
+    "l": "25.0",
+    "tk": "20",
+    "ts": "36"
+   },
+   "vastaus": "17"
+  },
+  {
+   "variantti": "pidentyma",
+   "syote": {
+    "al": "23",
+    "l": "2.00",
+    "tk": "5.0",
+    "ts": "21"
+   },
+   "vastaus": "1.2"
+  },
+  {
+   "variantti": "pidentyma",
+   "syote": {
+    "al": "17",
+    "l": "50.0",
+    "tk": "30",
+    "ts": "39"
+   },
+   "vastaus": "59"
+  },
+  {
+   "variantti": "pidentyma",
+   "syote": {
+    "al": "12",
+    "l": "13.0",
+    "tk": "15",
+    "ts": "28"
+   },
+   "vastaus": "6.7"
+  }
+ ]
+}

@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: f4803935f76f20b9
+CONTENT-HASH: 24c081b7a7d78ce1
 
 ## Blocking
-(none)
 
 ## Polish
-- assets/sims/fy4/fy4-12 (tapaus 5) — the text and the experiment call A a bus and B a runner, but the canvas draws a car and a cyclist (same before and after the redraw); a student matching "bussi" and "juoksija" to the picture is briefly confused. The figure is not needed to answer, so it is not blocking — draw a bus and a runner, or call them "auto" and "pyöräilijä" in case 5.
-- inquiry.json exp-3 — in case 5 the two graph lines lie almost on top of each other, so the two rings are hard to tell from the lines; the table (the gap column) carries the task, so this is polish — a thin "x_B − x_A" hint in the intro would do.
-- inquiry.json pred-2 and the hook — the hook asks "Milloin ja missä …, ja kumpi on silloin nopeampi?", the same thing pred-2 and exp-2 then ask. The feedback names the evidence, but the hook's answer is nearly given in pred-1 and pred-2's feedback texts. This is fine behind the commitment gate; keep an eye on the length of the feedback.
+- content/fi/FY4/fy4-12/inquiry.json:416,476 (exp-1, exp-2 intro) — the suggested times include the meeting moments (10 s, 8,0 s) and the maximum lead (3,0 s), so "etsi hetki" needs no searching — suggest coarse times ("esimerkiksi t = 0, 4,0 s ja 12 s; tarkenna, kunnes x_B − x_A on nolla") and keep the exact time for hint 3.
+- content/fi/FY4/fy4-12/lesson.md:177 — the (t,v) paragraph is well over 120 words and holds two ideas — split before "Kun takana oleva lähtee hitaampana" or before "Ohitus tapahtuu, kun etumatkan pieneneminen".
+- content/fi/FY4/fy4-12/lesson.md:161 — the symbol list, the validity condition and the number of meetings share one paragraph — start a new paragraph at "Kahden tasaisen liikkeen yhtälö".
+- content/fi/FY4/fy4-12/exit-ticket.json:3 — "mitattu samasta koordinaatistosta ja samasta aikahetkestä" — "Yhtälö kertoo jotain vain, jos molemmat paikat on mitattu samassa koordinaatistossa ja ne koskevat samaa hetkeä."
+- content/fi/FY4/fy4-12/lesson.md:173 (figure "kaava", also lesson-answers/figures.py) — the line x_B crosses the label "lähtö" (captures #14, theory 1280) — move the label below or right of the curves.
 
 ## Checked
-- Read the whole packet: course goals and slot, lesson.md (all stages, the worked example in seven stages, misconceptions, summary), inquiry.json (hook, retrieval, three predictions, sim text, three experiments, interpret, conclusion, reflect, Etsi virhe, transfer, checks), the exit ticket and sim-spec.
-- Learning path: the prerequisites fy4-1 and fy4-2 are enough; the hook's question is answered by the example and exp-2; the goal (meeting moment and place from functions and graphs) is covered and nothing more.
-- Predictions can be refuted by the experiments: pred-1 against exp-1, pred-2 and pred-3 against exp-2; the distractors are real misconceptions (midpoint, equal speeds, maximum lead at the start) and the feedback repairs them.
-- The experiments vary t with the case locked, and the table lets the student find x_A = x_B and read v_A; exp-3 (optional) shows two meetings; the "ei-kohtaa" item handles a negative root.
-- Workload is one lesson: the retrieval, exp-3, Etsi virhe and check-3 are optional.
-- Simulation redraw compared before and after at 390 and 1280 px (t2, t3, t5): arrows with a white edge, a ruler with markers, lane and car and cyclist, and the graph glow and rings are clearer and more legible; the positions, texts and colour meaning (A green, B brown, v blue, a orange, with shapes and a legend) are unchanged and colour is not used alone.
-- The new arrows do not hide the figure's data: the v and a arrows are separate and their lengths are readable; the ring at the meeting stays distinct from the glow.
-- Wide layout: the simulation beside the experiments and the figure beside its paragraph are as in the 1280 px captures; the sim shows only labels and values (the text is behind the boxes).
-- Finnish: no wrong term found; "kohtaaminen" and "ohitus" follow the glossary.
-- The exercises were not judged (reviewed apart). Hash unchanged at the end.
+- Prerequisites to opening question: hook, predictions, experiments, theory, example; "vasta kaukana" answered by the (t,v) areas.
+- Slot goals: common coordinates, meeting and overtaking by calculation and from graphs; no excess content.
+- Three predictions can each be refuted by exp-1/exp-2; wrong options have their own repairing feedback.
+- Experiments lock the case and vary t; conclusion explain follows both; core workload fits one lesson.
+- Example staged in seven steps, symbolic before numbers, second root and reasonableness explained.
+- Theory figures sit at their paragraphs; option graphs and lesson figures legible at 390 px.
+- Simulation at 390 and 1280 px: controls, readouts and legend clear; text behind closed boxes.
+- Checks and exit ticket test meeting versus equal speed, common coordinates, valid root.
+- Transfer task has progressive hints and common-mistake feedback; glossary terms used correctly.

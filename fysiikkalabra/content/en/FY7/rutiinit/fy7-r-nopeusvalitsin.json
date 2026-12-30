@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Velocity selector",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "laite": "In a velocity selector the electric field strength is ${{e}}\\,\\text{kV/m}$ and the magnetic flux density ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "At what speed do particles pass straight through? Answer in $\\text{km/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{e}}\\,\\text{kV/m}$, $B={{B}}\\,\\text{T}$. Asked: the speed $v$.",
+    "**Principle.** For a particle passing straight through, the electric and magnetic forces are equal and opposite.",
+    "**Formula.** $qE=qvB\\;\\Rightarrow\\; v=\\dfrac{E}{B}$",
+    "**Conversions.** $1\\,\\text{kV/m}=1000\\,\\text{V/m}$, and the result is converted to kilometres per second.",
+    "**Substitution.** $v=\\dfrac{ {{e}}\\cdot1000\\,\\text{V/m}}{ {{B}}\\,\\text{T}}$",
+    "**Answer.** $v={{a}}\\,\\text{km/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The charge cancels and the mass does not appear in the equation: the selector picks particles by speed only."
+   ],
+   "kuva_alt": "A mass spectrometer. On the left a velocity selector: between the plates an electric field upwards and a magnetic field out of the picture. On the right a magnetic field bends the particles into semicircles."
+  },
+  "sahkokentta": {
+   "tilanne": {
+    "laite": "The magnetic flux density of a velocity selector is ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "What electric field strength is needed for particles moving at ${{v}}\\,\\text{km/s}$ to go straight? Answer in $\\text{kV/m}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{km/s}$, $B={{B}}\\,\\text{T}$. Asked: the electric field strength $E$.",
+    "**Principle.** For a particle passing straight through, the electric and magnetic forces are equal and opposite.",
+    "**Formula.** $qE=qvB\\;\\Rightarrow\\; E=vB$",
+    "**Conversions.** $1\\,\\text{km/s}=1000\\,\\text{m/s}$, and the result is converted to $\\text{kV/m}$.",
+    "**Substitution.** $E={{v}}\\cdot1000\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}$",
+    "**Answer.** $E={{a}}\\,\\text{kV/m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Faster particles need a stronger electric field."
+   ],
+   "kuva_alt": "A mass spectrometer. On the left a velocity selector: between the plates an electric field upwards and a magnetic field out of the picture. On the right a magnetic field bends the particles into semicircles."
+  }
+ },
+ "virheet": {
+  "nopeus-tulo": "From the balance of forces the speed is the quotient of the fields, not their product.",
+  "sahkokentta-osamaara": "From the balance of forces the electric field is the product of speed and magnetic flux density."
+ }
+}

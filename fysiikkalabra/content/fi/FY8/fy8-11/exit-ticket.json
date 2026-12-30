@@ -1,7 +1,7 @@
 [
   {
     "q": "Miksi kevytvesireaktorissa neutroneja hidastetaan vedellä?",
-    "a": "Fissiossa syntyvät neutronit ovat nopeita, mutta uraani-235 jakautuu paljon todennäköisemmin hitaan neutronin osuessa. Vesi hidastaa neutroneja, kun ne törmäilevät vetyytimiin, joten ketjureaktio voi jatkua, vaikka uraani-235:tä on polttoaineessa vain muutama prosentti."
+    "a": "Fissiossa syntyvät neutronit ovat nopeita, mutta uraani-235 jakautuu paljon todennäköisemmin hitaan neutronin osuessa. Vesi hidastaa neutroneja, kun ne törmäilevät vety-ytimiin, joten ketjureaktio voi jatkua, vaikka uraani-235:tä on polttoaineessa vain muutama prosentti."
   },
   {
     "q": "Miksi deuterium–tritium-polttoaine on kuumennettava fuusiovoimalassa noin $1{,}5 \\cdot 10^{8}\\,\\text{K}$:n lämpötilaan?",

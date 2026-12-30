@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: cbf45de3cbcfab83
-SCOPE: delta added-exercise from 1253e5523bf2b9f5 base 16be6589b711
+CONTENT-HASH: d2e01bda3a4b2bc0
 
 ## Blocking
-- none (the earlier broken LaTeX in the $10^6$ feedback is fixed: the packet JSON now has $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$)
+- none
 
 ## Polish
-- [Minor] fy5-3-L1-12 Arvio päässä — the chain mixes three quantities ($2\pi r$, $T$, $v$) in one aligned block, and the second row ($\approx 4\cdot10^{7}\,\text{m}$) continues the first; readable, but a short word between the steps would make it clearer.
+- [Minor] exercises.json order-of-magnitude task (open-exercises-1280-11) — the task still says "Jos kerroin … on yli 3", while the new feedback and solution use $\sqrt{10} \approx 3{,}2$ — use the same limit in the task (for science).
+- [Minor] same task, feedback of $10^{2}$ (unchanged) — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
+- [Minor] solutions.md satellite task (contact-7, #80; unchanged) — the substitution gives $3074{,}5\,\text{m/s}$, the check uses $3075\,\text{m/s}$ — use one value.
+- [Minor] figure fy5-3/karuselli (unchanged) — the label $r_\text{B} = 1{,}80\,\text{m}$ crosses the circle outline — move it inside.
 
 ## Checked
-- Delta only: fy5-3-L1-12 in open-exercises-1280 parts 11 and 12 (task, choices, correct-choice feedback, answer, solution, aligned chains, Vastaus, Järkevyys); wrong-choice feedback read from the packet JSON. Units upright, decimal comma, case endings ($24\,\text{h}$:ssa) correct, no clipping, no red KaTeX. The set still reads as one. No figure in this exercise.
+- Delta, captures (lesson review/shots, stamped with this exercise hash): open-exercises-1280-11 at full size.
+- Contact sheets 6, 7, 8 (triage of all exercise levels: satellite, rocket and CD solutions, carousel question; layout intact).
+- Other changed sentences (chain "ratanopeudella", satellite, Kourou and CD answers) judged from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

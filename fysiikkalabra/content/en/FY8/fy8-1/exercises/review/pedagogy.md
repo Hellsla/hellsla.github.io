@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c7c89a79e98c5ad2
-SCOPE: delta added-exercise from ae4830948b50fa41 base 267855b7335a
+CONTENT-HASH: d1e09b2a8050e3ec
 
 ## Blocking
 
 ## Polish
-- solutions.md fy8-1-L2-11 — the lesson text (brief) shows E = hf; E = hc/lambda needs f = c/lambda from the prerequisites; add one line "f = c/lambda" to the Principle.
+- content/en/FY8/fy8-1/exercises/solutions.md:490 (L1-10) — the shown $W = 5.126 \cdot 10^{-19}\,\text{J}$ gives $387.53\,\text{nm}$ (rounds to 388), not $387.499\,\text{nm}$, which needs the unrounded $5.1264$; a student repeating the substitution cannot reproduce the row — write $5.1264$ in Muunnokset and Sijoitus.
 
 ## Checked
-- Level 2 fits: wavelength to energy, then P/E, plus an order-of-magnitude rounding; not the worked example; new kind (estimate) in a set with data and graph tasks.
-- Everyday context (sunlight), data complete, question last.
-- Distractors each carry a real slip (eV not converted, cm2, nm to um); feedback numbers checked and consistent with the 3-rule.
-- Solution: symbols first, head estimate, then closer calculation, reasonableness; readable step by step.
+- Delta only: L1-10 substitution result now 387.499 nm; it rounds to the stated 387 nm, whereas the old 387.5 nm looked like rounding to 388 nm.
+- The method, answer, tolerance (about 5 %) and level are unchanged.

@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b636c5fd2987e576
-none
+CONTENT-HASH: d62eb466a2b2f3de
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md L3 Kaava blocks: rows with fractions sit close together in the six-row chains; readable, no change needed.
 
 ## Checked
-- Delta round 1: Kaava steps rewritten as aligned symbolic chains; teacher-approved figure ruudukko-tehtava.
-- Opened fy5-12-open-exercises-L2-1280-9 (task 12-17: grid figure, labels S1, S2, P, scale bar, no overlap) and -5 (five-row Kaava, Sijoitus) in fi-easy.
-- Kaava boxes: rows aligned at `=`, no clipping, fractions legible, units upright with thin space.
-- Not opened: 390 px captures and the longest Kaava (six rows, same component).
+- Delta review of the packet's diff.
+- Own 390 px element captures of the current preview/fi-easy (card's answer and solution open): fy5-12-L3-04, rewritten Mallivastaus c) and Vastaus. Sentences are short and clear.
+- No KaTeX error, no horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

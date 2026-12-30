@@ -17,5 +17,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-kelvinasteikko": "The temperature in kelvins is $T = \\theta + 273{,}15\\,\\text{K}$ ($\\theta$ in degrees Celsius).",
+    "card:fy3-kaasun-paine": "Gas pressure comes from particles colliding with the walls of the container.",
+    "card:fy1-kulmakerroin": "The slope of a fitted line is calculated from two points on the line.",
+    "card:fy1-ekstrapolointi": "When extrapolating, a value outside the data is a prediction of the model.",
+    "card:fy1-mittausvirhe": "Measurement uncertainty limits how precisely the line gives the zero point."
+  }
 }

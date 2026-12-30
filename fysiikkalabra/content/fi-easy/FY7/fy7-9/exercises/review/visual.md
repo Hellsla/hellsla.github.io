@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 66a0f965db33bd71
-SCOPE: delta added-exercise from 3a6d16d67c977e97 base 267855b7335a
+CONTENT-HASH: dcd6608a3badd686
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: new order-of-magnitude exercise 9-10 (task, options, solution), captures fy7-9-open-exercises-1280-8/9 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 9-6, 9-10, 9-16, 9-17, 9-25; choice feedback of 9-10 opened.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

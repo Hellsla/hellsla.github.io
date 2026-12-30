@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0456cc0dbea969e5
+CONTENT-HASH: 023eb5dd658639d0
+Round: 1
 
 ## Blocking
-None. (Kierroksen 1 raportissa ei ollut Blocking-kohtia; kierros 2 ei löytänyt uusia.)
+- None.
 
 ## Polish
-- Järkevyys-rivi palauttaa usein annetun arvon (kehäpäätelmä); suuruusluokkavertailu opettaisi enemmän.
-- fi-easy: otsikko "Onko järkevä?" on korjattu (yksi välimerkki), \text{cm}^{3} ja "watteina" korjattu mekaanisesti.
+- None.
 
 ## Checked
-- Yksi taito (E = ½kx²); uusi otos uskottava (k 20-800 N/m, x 0,4-30 cm); pienin energia kynällä 0,0016 J.
-- Uudelleenlasketut muuttujat ja pudotussyyt: ei monitulkintaisia vastauksia jäljellä, virheet erottuvat oikeasta.
-- Pohjia ei ole muutettu pedagogisesti; askelrakenne ja palaute ennallaan.
+- Diff: dynamometer extension 2-10 cm (0,4-10 N) is believable for a school dynamometer; test answers 0,160, 0,00400 and 0,0266 J follow from the formula.
+- Error formulas stay distinct from the correct answer; unchanged fi feedback fits.

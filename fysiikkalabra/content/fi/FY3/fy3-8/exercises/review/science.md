@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f68701b76c72b34e
-SCOPE: delta added-exercise from d5da62db5dfdd014 base 7c23a78e2fbb
+CONTENT-HASH: 4a61b8954d0f0fcc
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json:351 (fy3-8-L2-11, option $10^{1}\,\text{m}$) — the feedback says "Taulukon potenssi on $10^{-6}$", but the task gives $\alpha$ itself — say "Annetun kertoimen potenssi".
-- solutions.md (fy3-8-L2-11, Periaate) — the formula $\Delta l = \alpha l_0 \Delta T$ assumes the rail is free to expand, as the lesson's bridge example says, and that the 1 km total is made of jointed lengths. Add "kun kiskot saavat laajentua vapaasti" to the Periaate.
+- solutions.md:391 (L2-11, not in the diff) — the solution uses the limit √10 ≈ 3,2, while the task text and the correct option's feedback use 3. Same result (4,8); use one limit.
+- solutions.md:258 (L2-07, not in the diff) — the check uses 10,4 m, just below the limit 10,42 m — use 10,42 m.
 
 ## Checked
-- fy3-8-L2-11: the right law. The Periaate gives the range in which it holds ($40\,\text{K}$, below about $100\,\text{K}$), as the lesson and the guardrail ask.
-- Recomputed: $12\cdot10^{-6}\cdot1000\cdot40 = 0{,}48\,\text{m}$, so the order of magnitude is $10^{0}\,\text{m}$. With $\Delta T = 30\ldots50\,\text{K}$ the change is $0{,}36\ldots0{,}60\,\text{m}$, the same decade.
-- Distractors recomputed, each really wrong and its feedback right:
-  - without $\Delta T$: $0{,}012\,\text{m}$
-  - with $4\,\text{K}$: $0{,}048\,\text{m}$
-  - with $10^{-5}$: $4{,}8\,\text{m}$
-  - The 313 K reason gives $3{,}76\,\text{m}$, about $3{,}8\,\text{m}$.
-  - Exactly one option and one reason are correct.
-- The head estimate honestly notes that rounding each factor gives a tenfold error, and it is followed by the exact calculation.
-- km → m conversion right. "About 1 cm per kelvin per km" is right ($1{,}2\,\text{cm}$).
-- answers.py: the asserts match my own decade computation.
-- The hash was the same at the start and the end.
+- Delta review: the one changed sentence, in L2-08 (my previous report called it L2-03 by mistake), with its task, options and whole solution.
+- 'lämpötilan muutos on kolminkertainen' is right: 30 K against 10 K; it no longer reads as the temperature itself tripling, and it matches the options' feedback.
+- L2-08 recomputed: 0,48 mm and 0,72 mm, ratio 0,5 · 3 = 1,5; one correct option.
+- answers.py: 21 numeric answers recomputed with my own formulas, no difference.
+- Captures not opened (wording change). Hash the same at the start and the end.

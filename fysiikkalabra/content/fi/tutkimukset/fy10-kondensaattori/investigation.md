@@ -198,7 +198,7 @@ Perustele ennusteesi fysiikan avulla. Palaat siihen johtopäätöksissä.
 
 ## Teoriaa lyhyesti
 
-Sähköopin kurssin FY6 luvut eivät ole vielä tällä sivustolla, joten tässä on se, mitä tarvitset.
+Sähköoppia käsitellään tarkemmin moduulin FY6 luvuissa. Tässä on se, mitä tarvitset.
 
 **Kondensaattori** koostuu kahdesta johteesta, joiden välissä on eriste. Kun kondensaattori varataan, toiseen johteeseen kertyy varaus $+Q$ ja toiseen $-Q$, ja johteiden välille syntyy jännite $u$. Varaus on suoraan verrannollinen jännitteeseen:
 
@@ -356,7 +356,7 @@ missä $U_0$ on jännite hetkellä $t = 0$ ja $\mathrm{e} \approx 2{,}718$ on Ne
 **Kaksi tapaa määrittää aikavakio.**
 
 - **Eksponenttimallin sovitus.** Sovita pisteisiin ohjelmalla malli $u = A\,\mathrm{e}^{-Bt} + D$. Vertaa sitä malliin $u = U_0\,\mathrm{e}^{-t/\tau}$: parametri $B$ on $\dfrac{1}{\tau}$, joten $\tau = \dfrac{1}{B}$. Vakiotermi $D$ ottaa huomioon mittarin mahdollisen nollakohdan virheen, ja purkautumisessa sen pitäisi olla lähellä nollaa. Varautumisessa sovitetaan sama malli, ja silloin $A$ on negatiivinen ja $D$ on lähellä jännitettä $U_0$.
-- **Linearisointi.** Ota mallista $u = U_0\,\mathrm{e}^{-t/\tau}$ luonnollinen logaritmi: $\ln u = \ln U_0 - \dfrac{1}{\tau}\cdot t$. Kun pystyakselille valitaan $\ln u$ ja vaaka-akselille $t$, pisteiden pitäisi asettua suoralle, jonka kulmakerroin on $-\dfrac{1}{\tau}$. Laske logaritmi jännitteen lukuarvosta voltteina. Varautumisessa linearisoidaan erotus $U_0 - u$, ei jännitettä $u$; käytä jännitteenä $U_0$ mitattua loppujännitettä, jota kondensaattorin jännite ei enää ylitä. (Eksponenttimallin sovituksessa vakiotermi $D$ hoitaa tämän itse.) Jätä pois lopun pienet jännitteet, joissa mittarin lukematarkkuus on jo suuri osa jännitteestä.
+- **Linearisointi.** Ota mallista $u = U_0\,\mathrm{e}^{-t/\tau}$ luonnollinen logaritmi: $\ln u = \ln U_0 - \dfrac{1}{\tau}\cdot t$. Kun pystyakselille valitaan $\ln u$ ja vaaka-akselille $t$, pisteiden pitäisi asettua suoralle, jonka kulmakerroin on $-\dfrac{1}{\tau}$. Laske logaritmi jännitteen lukuarvosta voltteina. Varautumisessa linearisoidaan erotus $U_0 - u$, ei jännitettä $u$; käytä jännitteenä $U_0$ mitattua loppujännitettä, jota kondensaattorin jännite ei enää ylitä. (Eksponenttimallin sovituksessa vakiotermi $D$ hoitaa tämän itse.) Jätä pois lopun pisteet, joissa logaritmoitava jännite (purkautumisessa $u$, varautumisessa erotus $U_0 - u$) on niin pieni, että mittarin lukematarkkuus on jo suuri osa siitä. Nollasta ei voi ottaa logaritmia.
 
 <svg data-fig="linear" viewBox="0 0 600 320" role="img" aria-label="Kuvaaja: jännitteen luonnollinen logaritmi ln u ajan t funktiona purkautumisen mallin mukaan. Kuvaaja on laskeva suora, jonka kulmakerroin on miinus yksi jaettuna tau:lla. Kuvaajassa ei ole mittauspisteitä." style="max-width:100%;font-size:24px">
   <line x1="89" y1="270" x2="484" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -369,7 +369,7 @@ missä $U_0$ on jännite hetkellä $t = 0$ ja $\mathrm{e} \approx 2{,}718$ on Ne
   <foreignObject x="211.5" y="74" width="183" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kulmakerroin } -\dfrac{1}{\tau}$</div></foreignObject>
 </svg>
 
-Kummallakaan tavalla ei ole väliä, mihin kohtaan valitset hetken $t = 0$: eksponenttifunktio pienenee samassa suhteessa jokaisen yhtä pitkän ajan kuluessa, joten aikavakio ei riipu alkuhetken valinnasta.
+Sovita malli vain purkautumisen (tai varautumisen) aikaisiin pisteisiin: jätä sovituksesta pois alun tasainen osa, joka on mitattu ennen kytkimen kääntämistä. Kummallakaan tavalla ei ole väliä, mihin purkautumisen tai varautumisen kohtaan valitset hetken $t = 0$: eksponenttifunktio pienenee samassa suhteessa jokaisen yhtä pitkän ajan kuluessa, joten aikavakio ei riipu alkuhetken valinnasta.
 :::
 
 ::: tuki O
@@ -385,7 +385,7 @@ Mallin sovitukseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohjeet
 
 ## Epävarmuus ja luotettavuus
 
-Ilmoita kapasitanssi muodossa $C = (C \pm \Delta C)\,\mu\text{F}$ ja perustele, miten arvioit epävarmuuden. Kapasitanssi on kahden suureen osamäärä, joten sen suhteellinen epävarmuus on aikavakion ja resistanssin suhteellisten epävarmuuksien summa:
+Laske jokaisesta mittauksesta kapasitanssi ja sen epävarmuus. Jos eri resistansseilla saadut arvot ovat epävarmuuksien rajoissa samat, ilmoita lopputuloksena niiden keskiarvo muodossa $C = (C \pm \Delta C)\,\mu\text{F}$ ja perustele, miten arvioit epävarmuuden. Jos arvot poikkeavat toisistaan enemmän, ilmoita ne erikseen ja pohdi syytä. Kapasitanssi on kahden suureen osamäärä, joten sen suhteellinen epävarmuus on aikavakion ja resistanssin suhteellisten epävarmuuksien summa:
 
 ```latex
 \frac{\Delta C}{C} = \frac{\Delta \tau}{\tau} + \frac{\Delta R}{R}

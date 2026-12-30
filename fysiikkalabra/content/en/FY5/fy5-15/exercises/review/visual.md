@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 21f8c5ee33fa5609
-SCOPE: delta added-exercise from a11cba70bc69c55f base 16be6589b711
+CONTENT-HASH: 3cbc1aed9ead4811
+
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-15-L2-10 solutions.md Answer line — "**Answer:** $10^{-6}\,\text{W/m}^2$; reasoning: …" is split by the page: the answer box is set apart and the rest starts on a new line with a stray leading semicolon (capture L2-1280-12). Put the reasoning in its own sentence or drop it from the Answer line.
+- [Minor] solutions.md, fy5-15-L2-04 (task 15-14, open-exercises-L2) — the answer box shows "4" and the note below starts with the orphan sentence "Saws." — write "**Answer:** $4$ saws are needed. The number …" or start the note "The number of saws is a whole number …".
 
 ## Checked
-- Opened fy5-15 open-exercises-L2-1280-11 and -12 (reason feedback, full solution, dB chain). Chains aligned, units upright, no clipping.
+- Delta: 15-5, 15-14 and 15-19 solutions in open-exercises (level 1 and level 2 captures): answer boxes, notes, order-of-magnitude paragraph; chains aligned, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 5

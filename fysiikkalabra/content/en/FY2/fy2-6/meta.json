@@ -21,5 +21,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-teho": "Power is $P = E : t$, so with constant power $E = P\\,t$ (kWh: kW times h).",
+    "card:fy2-hyotysuhde": "In a power plant only part of the energy is used; the rest is lost.",
+    "card:fy2-lampoarvo": "The energy of a fuel is calculated with its heating value: $E = Hm$.",
+    "card:fy2-energialaji": "In a power plant the energy of a natural resource turns into electricity and heat."
+  }
 }

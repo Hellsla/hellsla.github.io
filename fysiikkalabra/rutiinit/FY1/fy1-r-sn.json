@@ -202,7 +202,17 @@
       },
       "rajoitteet": [
         "vastaus >= 1.0",
-        "vastaus <= 12"
+        "vastaus <= 12",
+        "t != 50",
+        "t != 60",
+        "t != 70",
+        "t != 80",
+        "t != 90",
+        "s != 200",
+        "s != 300",
+        "s != 400",
+        "s != 500",
+        "s != 600"
       ],
       "virheet": [
         {
@@ -324,7 +334,7 @@
       "variantti": "osamaara",
       "syote": {
         "s": "99.9",
-        "t": "50"
+        "t": "51"
       },
       "vastaus": "2.0"
     },
@@ -340,15 +350,15 @@
       "variantti": "osamaara",
       "syote": {
         "s": "399",
-        "t": "50"
+        "t": "51"
       },
-      "vastaus": "8.0"
+      "vastaus": "7.8"
     },
     {
       "variantti": "osamaara",
       "syote": {
-        "s": "600",
-        "t": "50"
+        "s": "601",
+        "t": "51"
       },
       "vastaus": "12"
     },

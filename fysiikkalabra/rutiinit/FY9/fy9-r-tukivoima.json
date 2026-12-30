@@ -1,0 +1,358 @@
+{
+ "v": 1,
+ "id": "fy9-r-tukivoima",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-voimat"
+ ],
+ "taito": "tukivoima",
+ "siemen": 20261806,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tv-ylos",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-tukivoima.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "hissi",
+     "alue": {
+      "m": [
+       "40.0",
+       "90.0"
+      ],
+      "k": [
+       "0.800",
+       "2.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "nostin",
+     "alue": {
+      "m": [
+       "20.0",
+       "80.0"
+      ],
+      "k": [
+       "0.800",
+       "2.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * (g + k)",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "k"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "tv-ylos-ei-kiihtyvyytta",
+     "kaava": "m * g"
+    },
+    {
+     "id": "tv-ylos-merkki",
+     "kaava": "m * (g - k)"
+    }
+   ]
+  },
+  {
+   "id": "tv-alas",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-tukivoima-alas.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "hissi",
+     "alue": {
+      "m": [
+       "40.0",
+       "90.0"
+      ],
+      "k": [
+       "0.800",
+       "2.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "nostin",
+     "alue": {
+      "m": [
+       "20.0",
+       "80.0"
+      ],
+      "k": [
+       "0.800",
+       "2.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * (g - k)",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "k"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "tv-alas-ei-kiihtyvyytta",
+     "kaava": "m * g"
+    },
+    {
+     "id": "tv-alas-merkki",
+     "kaava": "m * (g + k)"
+    }
+   ]
+  },
+  {
+   "id": "tv-k",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-tukivoima.webp",
+   "muuttujat": {
+    "N": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "hissi",
+     "alue": {
+      "N": [
+       "500",
+       "900"
+      ],
+      "m": [
+       "50.0",
+       "70.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "nostin",
+     "alue": {
+      "N": [
+       "300",
+       "800"
+      ],
+      "m": [
+       "30.0",
+       "60.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N / m - g",
+    "yksikko": "m/s^2",
+    "sn": [
+     "N",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 1.00",
+    "vastaus <= 3.00"
+   ],
+   "virheet": [
+    {
+     "id": "tv-k-ei-g",
+     "kaava": "N / m"
+    },
+    {
+     "id": "tv-k-summa",
+     "kaava": "N / m + g"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tv-ylos",
+   "syote": {
+    "m": "60.0",
+    "k": "1.20",
+    "g": "9.81"
+   },
+   "vastaus": "661"
+  },
+  {
+   "variantti": "tv-ylos",
+   "syote": {
+    "m": "40.0",
+    "k": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "432"
+  },
+  {
+   "variantti": "tv-ylos",
+   "syote": {
+    "m": "80.0",
+    "k": "2.50",
+    "g": "9.81"
+   },
+   "vastaus": "985"
+  },
+  {
+   "variantti": "tv-ylos",
+   "syote": {
+    "m": "55.0",
+    "k": "1.50",
+    "g": "9.81"
+   },
+   "vastaus": "622"
+  },
+  {
+   "variantti": "tv-alas",
+   "syote": {
+    "m": "60.0",
+    "k": "1.20",
+    "g": "9.81"
+   },
+   "vastaus": "517"
+  },
+  {
+   "variantti": "tv-alas",
+   "syote": {
+    "m": "40.0",
+    "k": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "352"
+  },
+  {
+   "variantti": "tv-alas",
+   "syote": {
+    "m": "80.0",
+    "k": "2.50",
+    "g": "9.81"
+   },
+   "vastaus": "585"
+  },
+  {
+   "variantti": "tv-alas",
+   "syote": {
+    "m": "55.0",
+    "k": "1.50",
+    "g": "9.81"
+   },
+   "vastaus": "457"
+  },
+  {
+   "variantti": "tv-k",
+   "syote": {
+    "N": "660",
+    "m": "60.0",
+    "g": "9.81"
+   },
+   "vastaus": "1.19"
+  },
+  {
+   "variantti": "tv-k",
+   "syote": {
+    "N": "600",
+    "m": "50.0",
+    "g": "9.81"
+   },
+   "vastaus": "2.19"
+  },
+  {
+   "variantti": "tv-k",
+   "syote": {
+    "N": "700",
+    "m": "60.0",
+    "g": "9.81"
+   },
+   "vastaus": "1.86"
+  },
+  {
+   "variantti": "tv-k",
+   "syote": {
+    "N": "800",
+    "m": "65.0",
+    "g": "9.81"
+   },
+   "vastaus": "2.50"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f7c887067ef7229c
+CONTENT-HASH: d4abf389a5972f59
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- L2-10: the 10^3 N distractor now stands for a real slip, stopping time read as 0,5 s; 310 : 0,5 ≈ 620 N is correct and rounds to 10^3 N, so the choice is a distinct wrong order of magnitude.
-- The feedback names the error and the true time (0,05 s, ten times shorter) without giving the formula away.
-- answers.py comment and assertion match the new distractor (62 N, 620 N, 6,2·10^4 N: decades 2, 3, 5).
-- Answer 10^4 N and the other choices unchanged.
+- L3-05: table times, contact time 0.020 s, 270.8 N, comparison 153 N, rounded answers and 2.2 % agree with the answer box.
+- The 2 % tolerance accepts 270 N and rejects the answer that omits the weight (264.9 N).
+- The part c explanation (larger momentum change in the same time) still holds; no step is skipped.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

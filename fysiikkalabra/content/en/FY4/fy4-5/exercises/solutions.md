@@ -56,7 +56,7 @@ G 637,65
 N 637,65
 a 0
 ```
-**Formula:** Newton's second law $\Sigma F_y = ma_y$. The person is at rest, so $a_y = 0$ and $N - mg = 0$, so $N = mg$
+**Formula:** Newton's second law $\Sigma F_y = ma_y$. The person moves at a constant velocity, so $a_y = 0$ and $N - mg = 0$, so $N = mg$
 **Conversions:** The mass is in kilograms, so no conversions are needed.
 **Substitution:** $N = 65\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 637.65\,\text{N}$
 **Answer:** $640\,\text{N}$ or $6.4\cdot 10^{2}\,\text{N}$, two significant figures like the mass $65\,\text{kg}$.
@@ -466,7 +466,7 @@ Diagram B has an extra force $\overline{F}_\text{k}$, which is the reaction forc
 **Find:** the magnitude $a$ of the acceleration of the block in $\text{m/s}^2$
 **Principle:** The vector sum of the forces on the block, the net force, determines the acceleration by Newton's second law. Vertically the weight and the normal force from the ice cancel, so only the horizontal forces in the figure matter.
 **Reading the graph:** Each arrow starts at a corner of the block and ends at a grid crossing, so the components are read as numbers of squares. $\overline{F}_1$ goes $5$ squares right and $6$ squares up, $\overline{F}_2$ goes $2$ squares left and $2$ squares down. One square is $2.0\,\text{N}$.
-**Free-body diagram:** The block as a rectangle seen from above, $x$ to the right and $y$ up. The forces $\overline{F}_1$ and $\overline{F}_2$ start at the corners of the block as in the figure.
+**Free-body diagram:** The block as a rectangle seen from above, $x$ to the right and $y$ up. The forces $\overline{F}_1$ and $\overline{F}_2$ are drawn in the same directions and in the same ratio of lengths as in the figure of the task.
 ```voimakuvio
 F_1 15,62 50,19
 F_2 5,657 225

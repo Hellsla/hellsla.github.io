@@ -60,19 +60,19 @@
         {
           "text": "Järjestysluku on $90$ ja massaluku $234$: ydin on toinen alkuaine.",
           "correct": true,
-          "feedback": "Mallin tiedot tukevat tätä. Uraani-238 ($Z = 92$, $A = 238$) muuttuu toriumiksi ${}^{234}_{90}\\text{Th}$. Sarjan jokaisessa alfahajoamisessa $Z$ pienenee kahdella ja $A$ neljällä. Protonien määrä määrää alkuaineen, joten alkuaine vaihtuu."
+          "feedback": "Mallissa käy juuri näin. Uraani-238 ($Z = 92$, $A = 238$) muuttuu toriumiksi ${}^{234}_{90}\\text{Th}$. Sarjan jokaisessa alfahajoamisessa $Z$ pienenee kahdella ja $A$ neljällä. Protonien määrä määrää alkuaineen, joten alkuaine vaihtuu."
         },
         {
           "text": "Järjestysluku on $92$ ja massaluku $234$: ydin on uraanin kevyempi isotooppi.",
-          "feedback": "Mallin tiedot kumoavat tämän. Ytimen $Z$ muuttuu arvosta $92$ arvoon $90$. Alfahiukkanen vie mukanaan kaksi protonia, joten järjestysluku pienenee ja alkuaine vaihtuu."
+          "feedback": "Mallissa käy toisin. Ytimen $Z$ muuttuu arvosta $92$ arvoon $90$. Alfahiukkanen vie mukanaan kaksi protonia, joten järjestysluku pienenee ja alkuaine vaihtuu."
         },
         {
           "text": "Järjestysluku on $90$ ja massaluku $236$: vain lähteneet protonit pienentävät massalukua.",
-          "feedback": "Mallin tiedot kumoavat tämän. Massaluku pienenee arvosta $238$ arvoon $234$. Massaluku on kaikkien nukleonien määrä, ja alfahiukkanen vie kaksi protonia ja kaksi neutronia."
+          "feedback": "Mallissa käy toisin. Massaluku pienenee arvosta $238$ arvoon $234$. Massaluku on kaikkien nukleonien määrä, ja alfahiukkanen vie kaksi protonia ja kaksi neutronia."
         },
         {
           "text": "Järjestysluku on $88$ ja massaluku $234$: kaikki neljä hiukkasta ovat protoneja.",
-          "feedback": "Mallin tiedot kumoavat tämän. $Z$ pienenee vain kahdella, arvoon $90$. Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Vain protonit muuttavat järjestyslukua."
+          "feedback": "Mallissa käy toisin. $Z$ pienenee vain kahdella, arvoon $90$. Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Vain protonit muuttavat järjestyslukua."
         }
       ]
     },
@@ -91,19 +91,19 @@
         {
           "text": "$Z$ kasvaa yhdellä ja $A$ pysyy samana.",
           "correct": true,
-          "feedback": "Mallin tiedot tukevat tätä. ${}^{234}_{90}\\text{Th}$ muuttuu protaktiniumiksi ${}^{234}_{91}\\text{Pa}$. Sarjan jokaisessa beeta miinus -hajoamisessa $Z$ kasvaa yhdellä ja $A$ pysyy samana. Neutroni muuttuu protoniksi. Nukleonien määrä ei muutu, mutta protoneja tulee yksi lisää."
+          "feedback": "Mallissa käy juuri näin. ${}^{234}_{90}\\text{Th}$ muuttuu protaktiniumiksi ${}^{234}_{91}\\text{Pa}$. Sarjan jokaisessa beeta miinus -hajoamisessa $Z$ kasvaa yhdellä ja $A$ pysyy samana. Neutroni muuttuu protoniksi. Nukleonien määrä ei muutu, mutta protoneja tulee yksi lisää."
         },
         {
           "text": "$Z$ pienenee yhdellä ja $A$ pysyy samana, koska negatiivinen hiukkanen lähtee.",
-          "feedback": "Mallin tiedot kumoavat tämän. $Z$ kasvaa arvosta $90$ arvoon $91$. Elektroni ei ollut ytimessä valmiina. Neutroni muuttuu protoniksi, ja elektroni syntyy. Varaus säilyy: $90 = 91 + (-1)$."
+          "feedback": "Mallissa käy toisin. $Z$ kasvaa arvosta $90$ arvoon $91$. Elektroni ei ollut ytimessä valmiina. Neutroni muuttuu protoniksi, ja elektroni syntyy. Varaus säilyy: $90 = 91 + (-1)$."
         },
         {
           "text": "$Z$ ja $A$ pysyvät samoina, koska elektronin massa on hyvin pieni.",
-          "feedback": "Mallin tiedot kumoavat tämän. Ydin muuttuu toriumista ($Z = 90$) protaktiniumiksi ($Z = 91$). Massaluku pysyy samana, mutta varaus ei pysy: ytimeen tulee yksi protoni lisää."
+          "feedback": "Mallissa käy toisin. Ydin muuttuu toriumista ($Z = 90$) protaktiniumiksi ($Z = 91$). Massaluku pysyy samana, mutta varaus ei pysy: ytimeen tulee yksi protoni lisää."
         },
         {
           "text": "$A$ pienenee yhdellä, koska ytimestä lähtee hiukkanen.",
-          "feedback": "Mallin tiedot kumoavat tämän. $A$ pysyy arvossa $234$. Elektroni ei ole nukleoni, joten sen lähtö ei muuta massalukua. Ytimen neutroni vain muuttuu protoniksi."
+          "feedback": "Mallissa käy toisin. $A$ pysyy arvossa $234$. Elektroni ei ole nukleoni, joten sen lähtö ei muuta massalukua. Ytimen neutroni vain muuttuu protoniksi."
         }
       ]
     },
@@ -204,7 +204,7 @@
             "feedback": "Fotonien energioiden erotus ei ole minkään tason energia. Ydin menettää molempien fotonien energian, joten energiat lasketaan yhteen."
           }
         ],
-        "solution": "**Annettu:** gammafotonien energiat $E_1 = 1173{,}2\\,\\text{keV}$ ja $E_2 = 1332{,}5\\,\\text{keV}$. Ydin lähettää ne peräkkäin palatessaan viritystilasta perustilaan.\n\n**Kysytty:** viritystilan energia $E^{\\ast}$ perustilan yläpuolella kiloelektronivoltteina\n\n**Kuvaajan lukeminen:** Spektrin kaksi piikkiä ovat kohdissa $1173{,}2\\,\\text{keV}$ ja $1332{,}5\\,\\text{keV}$. Muita vahvoja piikkejä ei ole. Ydin lähettää siis lähes aina nämä kaksi fotonienergiaa. Kaksi kapeaa piikkiä eikä jatkuvaa jakaumaa kertoo, että ytimen tasot ovat erillisiä, kuten vedyn spektrissä.\n\n**Periaate:** Ytimen energia on kvantittunut, ja kumpikin fotoni vie tasojen erotuksen. Energia säilyy. Ydin putoaa viritystilasta välitasolle ja välitasolta perustilaan. Pudotusten summa on siis viritystilan energia perustilan yläpuolella.\n\n**Kaava:** $E^{\\ast} - E_\\text{v} = E_1$ ja $E_\\text{v} - 0 = E_2$, joista $E^{\\ast} = E_1 + E_2$\n\n**Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat kiloelektronivoltteina.\n\n**Sijoitus:** $E^{\\ast} = 1173{,}2\\,\\text{keV} + 1332{,}5\\,\\text{keV} = 2505{,}7\\,\\text{keV}$\n\n**Vastaus:** $2505{,}7\\,\\text{keV}$ eli noin $2{,}51\\,\\text{MeV}$. Yhteenlaskussa on yksi desimaali, kuten fotonienergioissa.\n\n**Järkevyys:** Tulos on suurempi kuin kumpikaan fotonienergia. Niin pitää olla, kun ydin palaa yhteen tasoon kahdessa vaiheessa. NNDC:n tietokannan mukaan nikkeli-60:n viritystila on $2505{,}8\\,\\text{keV}$ perustilan yläpuolella. Fotonien summa jää siitä noin $0{,}1\\,\\text{keV}$. Ero on enimmäkseen pyöristystä. Kun fotoni lähtee, ydin saa vähän liike-energiaa. Tätä kutsutaan rekyyliksi. Rekyyli on vain noin $0{,}03\\,\\text{keV}$. Energiat ovat satojatuhansia kertoja suurempia kuin atomin siirtymien elektronivoltit."
+        "solution": "**Annettu:** gammafotonien energiat $E_1 = 1173{,}2\\,\\text{keV}$ ja $E_2 = 1332{,}5\\,\\text{keV}$. Ydin lähettää ne peräkkäin palatessaan viritystilasta perustilaan.\n\n**Kysytty:** viritystilan energia $E^{\\ast}$ perustilan yläpuolella kiloelektronivoltteina\n\n**Kuvaajan lukeminen:** Spektrin kaksi piikkiä ovat kohdissa $1173{,}2\\,\\text{keV}$ ja $1332{,}5\\,\\text{keV}$. Muita vahvoja piikkejä ei ole. Ydin lähettää siis lähes aina nämä kaksi fotonienergiaa. Kaksi kapeaa piikkiä eikä jatkuvaa jakaumaa kertoo, että ytimen tasot ovat erillisiä, kuten vedyn spektrissä.\n\n**Periaate:** Ytimen energia on kvantittunut, ja kumpikin fotoni vie tasojen erotuksen. Energia säilyy. Ydin putoaa viritystilasta välitasolle ja välitasolta perustilaan. Pudotusten summa on siis viritystilan energia perustilan yläpuolella.\n\n**Kaava:** $E^{\\ast} - E_\\text{v} = E_1$ ja $E_\\text{v} - 0 = E_2$, joista $E^{\\ast} = E_1 + E_2$\n\n**Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat kiloelektronivoltteina.\n\n**Sijoitus:** $E^{\\ast} = 1173{,}2\\,\\text{keV} + 1332{,}5\\,\\text{keV} = 2505{,}7\\,\\text{keV}$\n\n**Vastaus:** $2505{,}7\\,\\text{keV}$ eli noin $2{,}51\\,\\text{MeV}$. Yhteenlaskussa on yksi desimaali, kuten fotonienergioissa.\n\n**Järkevyys:** Tulos on suurempi kuin kumpikaan fotonienergia. Niin pitää olla, kun ydin palaa yhteen tasoon kahdessa vaiheessa. NNDC:n tietokannan mukaan nikkeli-60:n viritystila on $2505{,}8\\,\\text{keV}$ perustilan yläpuolella. Fotonien summa jää siitä noin $0{,}1\\,\\text{keV}$. Ero on enimmäkseen pyöristystä. Kun kaksi fotonia lähtee, ydin saa vähän liike-energiaa. Tätä kutsutaan rekyyliksi. Rekyyli on vain noin $0{,}03\\,\\text{keV}$. Energiat ovat satojatuhansia kertoja suurempia kuin atomin siirtymien elektronivoltit."
       }
     },
     {
@@ -292,7 +292,7 @@
           "feedback": "Jaoit järjestysluvun muutoksen kahdella. Beetahajoamiset kasvattavat järjestyslukua. Laske siksi alfahajoamiset massaluvun muutoksesta $28$."
         }
       ],
-      "solution": "**Annettu:** alkuydin ${}^{235}_{92}\\text{U}$ ja loppuydin ${}^{207}_{82}\\text{Pb}$. Sarjassa on vain alfa- ja beeta miinus -hajoamisia.\n\n**Kysytty:** alfahajoamisten lukumäärä $n_\\alpha$\n\n**Periaate:** Massaluku säilyy jokaisessa hajoamisessa. Alfahiukkanen vie neljä nukleonia. Beeta miinus -hajoaminen ei muuta massalukua, koska elektronin massaluku on nolla. Siksi massaluvun koko muutos tulee alfahajoamisista.\n\n**Kaava:** $A_\\text{alku} - A_\\text{loppu} = 4 n_\\alpha$, josta $n_\\alpha = \\dfrac{A_\\text{alku} - A_\\text{loppu}}{4}$\n\n**Muunnokset:** Ei tarvita, koska massaluvut ovat lukumääriä.\n\n**Sijoitus:** $n_\\alpha = \\dfrac{235 - 207}{4} = \\dfrac{28}{4} = 7$\n\n**Vastaus:** $7$ alfahajoamista. Tulos on tarkka kokonaisluku, koska nukleoneja lasketaan kappaleina.\n\n**Järkevyys:** Seitsemän alfahajoamista pienentäisi järjestyslukua $14$:llä arvoon $78$. Loppuytimen järjestysluku on $82$. Sarjassa on siis oltava $4$ beeta miinus -hajoamista, ja kumpikin kasvattaa järjestyslukua yhdellä: $92 - 14 + 4 = 82$. Uraani-238:n sarjassa on samoin $8$ alfahajoamista ja $6$ beetahajoamista."
+      "solution": "**Annettu:** alkuydin ${}^{235}_{92}\\text{U}$ ja loppuydin ${}^{207}_{82}\\text{Pb}$. Sarjassa on vain alfa- ja beeta miinus -hajoamisia.\n\n**Kysytty:** alfahajoamisten lukumäärä $n_\\alpha$\n\n**Periaate:** Massaluku säilyy jokaisessa hajoamisessa. Alfahiukkanen vie neljä nukleonia. Beeta miinus -hajoaminen ei muuta massalukua, koska elektronin massaluku on nolla. Siksi massaluvun koko muutos tulee alfahajoamisista.\n\n**Kaava:** $A_\\text{alku} - A_\\text{loppu} = 4 n_\\alpha$, josta $n_\\alpha = \\dfrac{A_\\text{alku} - A_\\text{loppu}}{4}$\n\n**Muunnokset:** Ei tarvita, koska massaluvut ovat lukumääriä.\n\n**Sijoitus:** $n_\\alpha = \\dfrac{235 - 207}{4} = \\dfrac{28}{4} = 7$\n\n**Vastaus:** $7$ alfahajoamista. Tulos on tarkka kokonaisluku, koska nukleoneja lasketaan kappaleina.\n\n**Järkevyys:** Seitsemän alfahajoamista pienentäisi järjestyslukua $14$:llä arvoon $78$. Loppuytimen järjestysluku on $82$. Sarjassa on siis oltava $4$ beeta miinus -hajoamista, ja jokainen niistä kasvattaa järjestyslukua yhdellä: $92 - 14 + 4 = 82$. Uraani-238:n sarjassa on samoin $8$ alfahajoamista ja $6$ beetahajoamista."
     },
     {
       "id": "harjoitukset",

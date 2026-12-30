@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 93d3c3e0471d2a02
-none
+CONTENT-HASH: 699efa377610c9b7
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-1/exercises/solutions.md:149 — L2-06 Kaava still splits the last row by hand inside the bracket (`m_B r_B \\ &\qquad - m_C r_C`) — write it on one row and let the layout wrap it (carried over from the previous round, not part of this diff).
 
 ## Checked
-- Hash the same at the start and the end (93d3c3e0471d2a02). Judged only the diff: L2-07 Kaava now defines $d$ (mitattu pituus) and $e$ (matka reunasta akselille) before the aligned block.
-- The definitions match the Annettu line and the task text: $d = 0{,}270\,\text{m}$ from the outer edge to the hand, $e = 0{,}030\,\text{m}$ from the edge to the axis towards the hand, so $r = d - e$ is right (the edge lies beyond the axis).
-- Block $r = d - e$, $M = Fr$, $M = F(d-e)$ is symbolic before Sijoitus, which substitutes the same symbols.
-- Recomputed in one script with my own formulas: $r = 0{,}240\,\text{m}$, $M = 21{,}6\,\text{Nm}$; answers.py and exercises.json agree (21.6 Nm, tolerance 2 %). Re-ran all 17 numeric answers: all agree.
-- The previous round's finding is fixed; nothing else in the set changed.
+- Judged the diff only: the L2-04 tolerance with its answers.py comment, and the L3-01 answer row.
+- L2-04: F = M/(d sin α) = 230.94 N is a lower limit; key 235.9 N with tolerance 0.025 accepts 230.0025…241.8 N.
+- L2-04 run through the page's own `flJudge` (steps 0, 1 and 10): 230.9, 231, 235, 240 and 2.4 · 10² N are accepted, 230 N is "close" and 200 N wrong. The comment in answers.py states this correctly.
+- L2-04: the mistake values 200 N and 400 N stay outside the band.
+- L3-01: 500 N · 0.175 m · cos 30° = 75.78 Nm. Reading 500 N with three figures is allowed by the house rule, and the solution now says so.
+- Hash the same at the start and the end.

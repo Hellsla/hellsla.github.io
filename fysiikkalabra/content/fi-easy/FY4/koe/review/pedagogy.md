@@ -1,25 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ea3a0d1b18152fb5
+CONTENT-HASH: c03bd3af76396c5e
 
 ## Blocking
 None.
 
 ## Polish
-- fy4-k1 e: the added sentence "Voimakuvio on kuva, jossa nuolet esittävät..." and in several tasks the glosses ("eli niin pieni, ettei se vaikuta") repeat in almost every task; acceptable for Selkeä suomi, but one gloss per term per exam would be lighter.
-- fy4-k7 intro: sentence-by-sentence splitting makes the situation slightly choppy; reads fine, wording only.
-- fy4-k2 d: "Selitä, miksi vaunua eteenpäin vievän voiman on oltava tätä suurempi" is fine; consider "suurempi kuin kokonaisvoima" for clarity.
-
-## Round 2
-- fy4-k1 j: "Impulssi on keskimääräisen voiman ja vaikutusajan tulo" is correct and consistent with option D. Polish only: "keskimääräisen" now sits next to the correct option and slightly cues it; the original's wording is neutral.
-- fy4-k1 f: "Lepokitka on kitka, joka vaikuttaa, kun kappale ei liu'u pintaa pitkin" is correct, a gloss that gives no answer. Solution f restores "täysin kehittynyt lepokitka eli lähtökitka"; consistent with the Finnish original and the task.
-- practice.py check OK for fi-easy; hash recomputed (packet showed the older hash).
+- content/fi-easy/FY4/koe/tasks.json — no item tests buoyancy (fy4-17), falling with air resistance or connected bodies — swap in an item for at least buoyancy.
+- content/fi-easy/FY4/koe/solutions.md (fy4-k4 c) — the hint asks how much the coefficient changes, the model answer compares relative uncertainties — show both changes (0.010 and 0.005) there.
+- content/fi-easy/FY4/koe/solutions.md (fy4-k6 c, reasonableness) — average force, acceleration and speed re-run the same calculation, so it checks nothing — compare with the flight-time speed (about 2.4 m/s).
+- content/fi-easy/FY4/koe/tasks.json (fy4-k6 e) — 0.49 s is not a whole number of frames at 30 frames per second — call it a mean, or use 0.50 s and recompute.
+- content/fi-easy/FY4/koe/solutions.md (fy4-k7 b) — the graph shows acceleration, not the foam's force, yet the new sentence cites the graph for the force — say the graph shows a small acceleration, so the foam's force is small too.
+- content/fi-easy/FY4/koe/tasks.json (fy4-k1 j) — the added definition of impulse (force times time) hands the key relation to the item, unlike the standard version — keep only the definition of momentum.
 
 ## Checked
-- Structure, ids, points, choose rules, "correct" indices, answer values, tolerances, rubric points and criteria keys are identical to the approved Finnish original (machine comparison of tasks.json: no key, length or number difference).
-- Every number, symbol and unit in the question texts equals the original; solutions.md numbers and equations equal the original (one added word "törmäystä" in k1-i).
-- No formula or method named in demanding parts; parts still require independent choice of model (k3 c, k4 d, k6, k7 d-e). Levels, workload (120 min) and variety are unchanged.
-- Added glosses (kitka, valoportti, impulssi, ponnistus, sertifiointi, relative uncertainty) explain terms without giving answers or hints to the solution.
-- Figure descriptions (figures.json) carry the same data as the originals without revealing answers; shortened sentences only.
-- Common mistakes remain real and match the original; solutions keep Annettu-to-Järkevyys structure.
-- practice.py check: OK.
-- Delta (88.4b): fy4-k6 b model answer "0{,}33\,\text{s}" -> "0{,}34\,\text{s}" applied exactly (git diff: only that word in solutions.md; LaTeX, comma and unit intact). Matches the line 1100 N at 0.30 s to 600 N at 0.35 s crossing 687 N at 0.341 s. No other mention, answer, rubric or figure text contradicts it. practice.py check FY4/koe OK.
+- Change since my previous PASS judged by git diff (translations corrected after a check report); tasks.json unchanged, so prompts, demand, rubric and points stand. Rest not rejudged; polish carried over.
+- Force-plate c: "kahden suuren luvun erotus" replaces the "almost equal" wording; 447 and 275 N·s are not almost equal, so the correction is right, and it matches the Finnish text. The calculation (172 N·s, 2.5 m/s) is unchanged.

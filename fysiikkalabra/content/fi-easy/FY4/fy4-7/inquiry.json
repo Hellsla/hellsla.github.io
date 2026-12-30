@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Rullalautailija ajaa tasaista maata ja menee suoraa ramppia ylös. Hän pysähtyy hetkeksi ylös ja lähtee sitten takaisin alas. Kitka ja ilmanvastus ovat pieniä. Kun hänen nopeutensa rampin juurella on $3{,}0\\,\\text{m/s}$, hän nousee noin $0{,}46\\,\\text{m}$ korkealle. Kun nopeus on kaksinkertainen, $6{,}0\\,\\text{m/s}$, hän nousee noin $1{,}8\\,\\text{m}$ korkealle. Silloin hän nousee neljä kertaa korkeammalle.",
+      "text": "Rullalautailija ajaa tasaista maata ja menee suoraa ramppia ylös. Hän pysähtyy hetkeksi ylös ja lähtee sitten takaisin alas. Kitka ja ilmanvastus ovat pieniä. Lautailijan nopeus rampin juurella voi olla $3{,}0\\,\\text{m/s}$ tai kaksi kertaa niin suuri, $6{,}0\\,\\text{m/s}$. Kun nopeus on kaksinkertainen, hän nousee neljä kertaa korkeammalle.",
       "question": "Mikä lautailijan liikkeessä kasvaa niin paljon, että kaksinkertainen nopeus riittää nelinkertaiseen nousuun?"
     },
     {
@@ -29,7 +29,7 @@
         {
           "text": "$0{,}46\\,\\text{m}$",
           "correct": true,
-          "feedback": "Oikein. Nousuaika on $t = \\tfrac{v}{g} \\approx 0{,}31\\,\\text{s}$. Nousun aikana keskinopeus on puolet alkunopeudesta. Siksi $$\\begin{aligned} &h = \\tfrac{v}{2} \\cdot \\tfrac{v}{g} \\\\ &= \\tfrac{v^2}{2g} \\\\ &= \\tfrac{(3{,}0\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\\\ &\\approx 0{,}46\\,\\text{m} \\end{aligned}$$. Tulos on sama kuin rampilla. Tässä luvussa opit, miksi nousukorkeus riippuu nopeuden neliöstä."
+          "feedback": "Oikein. Nousuaika on $t = \\tfrac{v}{g} \\approx 0{,}31\\,\\text{s}$. Nousun aikana keskinopeus on puolet alkunopeudesta. Siksi $$\\begin{aligned} &h = \\tfrac{v}{2} \\cdot \\tfrac{v}{g} \\\\ &= \\tfrac{v^2}{2g} \\\\ &= \\tfrac{(3{,}0\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\\\ &\\approx 0{,}46\\,\\text{m} \\end{aligned}$$. Pidä tulos mielessä: seuraavaksi ennustat, miten kärry nousee rampilla."
         },
         {
           "text": "$0{,}92\\,\\text{m}$",
@@ -68,7 +68,7 @@
         {
           "text": "Yhdeksän kertaa korkeammalle, koska nousukorkeus kasvaa nopeuden neliössä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Nopeuksilla $1{,}0$, $2{,}0$ ja $3{,}0\\,\\text{m/s}$ kärry nousee korkeuksille $0{,}051\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}46\\,\\text{m}$. Korkeuksien suhde on $1 : 4 : 9$. Nousuun tarvittava energia kasvaa nopeuden neliössä, ja liike-energia kasvaa samoin."
+          "feedback": "Mallissa käy juuri näin. Nopeuksilla $1{,}0$, $2{,}0$ ja $3{,}0\\,\\text{m/s}$ kärry nousee korkeuksille $0{,}051\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}46\\,\\text{m}$. Korkeuksien suhde on $1 : 4 : 9$. Nousuun tarvittava energia kasvaa nopeuden neliössä, ja liike-energia kasvaa samoin."
         },
         {
           "text": "Alle kolme kertaa korkeammalle, koska ramppi hidastaa nopeaa kärryä enemmän.",
@@ -90,7 +90,7 @@
       "choices": [
         {
           "text": "Jyrkällä matalammalle, koska jyrkkä ramppi hidastaa enemmän. Kärry palaa hitaammin.",
-          "feedback": "Jyrkällä rampilla kärry hidastuu nopeammin. Silloin se kulkee myös lyhyemmän matkan ylös. Mallin arvoissa kärry nousee kummallakin rampilla korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$."
+          "feedback": "Jyrkällä rampilla kärry hidastuu nopeammin, mutta se kulkee myös lyhyemmän matkan ylös. Mallin arvoissa kärry nousee kummallakin rampilla korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$."
         },
         {
           "text": "Jyrkällä korkeammalle, koska matka ylös on lyhyempi. Kärry palaa nopeammin.",
@@ -99,7 +99,7 @@
         {
           "text": "Yhtä korkealle kummallakin. Kärry palaa juurelle samalla nopeudella kuin lähti.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kärry nousee kummallakin rampilla korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$. Painovoiman potentiaalienergia riippuu vain korkeudesta. Painovoima palauttaa energian kokonaan liike-energiaksi."
+          "feedback": "Mallissa käy juuri näin: kärry nousee kummallakin rampilla korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$. Painovoiman potentiaalienergia riippuu vain korkeudesta. Painovoima palauttaa energian kokonaan liike-energiaksi."
         },
         {
           "text": "Yhtä korkealle kummallakin, mutta jyrkältä rampilta kärry palaa nopeammin.",
@@ -112,9 +112,9 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Kärry lähtee rampin juurelta ylös valitulla nopeudella. Se pysähtyy hetkeksi ja palaa takaisin. Pylväät näyttävät kärryn liike-energian, potentiaalienergian ja mekaanisen energian.",
-      "howto": "Valitse alkunopeus $v_0$, kärryn massa, rampin jyrkkyys ja kitka. Paina *Käynnistä*. Anna kärryn nousta ja palata rampin juurelle. Ajo päättyy siihen. Sininen nuoli on kärryn nopeus. Katkoviiva näyttää korkeimman kohdan $h_\\text{max}$. Oikealla (puhelimessa alla) oranssi pylväs on liike-energia $E_\\text{k}$ ja vihreä pylväs potentiaalienergia $E_\\text{p}$. Harmaa pylväs on niiden summa eli mekaaninen energia $E_\\text{mek}$. Pylväiden asteikko ei muutu, joten eri ajojen pylväitä voi verrata keskenään. *Animaation nopeus* -valinta muuttaa vain animaation vauhtia.",
+      "howto": "Valitse alkunopeus $v_0$, kärryn massa, rampin jyrkkyys ja kitka. Paina *Käynnistä*. Anna kärryn nousta ja palata rampin juurelle. Ajo päättyy siihen. Sininen nuoli on kärryn nopeus. Katkoviiva näyttää korkeimman kohdan $h_\\text{max}$. Rampin yläpuolella (puhelimessa alla) oranssi pylväs on liike-energia $E_\\text{k}$ ja vihreä pylväs potentiaalienergia $E_\\text{p}$. Harmaa pylväs on niiden summa eli mekaaninen energia $E_\\text{mek}$. Pylväiden asteikko ei muutu, joten eri ajojen pylväitä voi verrata keskenään. *Animaation nopeus* -valinta muuttaa vain animaation vauhtia. *Nopea* on todellinen vauhti. *Normaali* on puolet hitaampi.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Ne eivät ole mittauksia. Kärry on pistemäinen, ja ramppi on suora. Loivan rampin kaltevuuskulma on $25^\\circ$ ja jyrkän $50^\\circ$. Nollataso on rampin juuri ($h = 0$), ja $g = 9{,}81\\,\\text{m/s}^2$. Ilmanvastusta ei ole. Jos kitka on valittu, kitkavoima vastustaa liikettä. Silloin kitkakerroin on $\\mu = 0{,}10$. Muuten kitkaa ei ole.",
-      "calc": "Kärryn kiihtyvyys on rampilla ylös noustessa $g(\\sin\\alpha + \\mu\\cos\\alpha)$. Alas tullessa se on $g(\\sin\\alpha - \\mu\\cos\\alpha)$ rampin suuntaan alaspäin. Korkeus on $h = s\\sin\\alpha$, missä $s$ on rampin pintaa pitkin kuljettu matka. Energiat lasketaan joka hetki: $E_\\text{k} = \\tfrac{1}{2}\\,m v^2$, $E_\\text{p} = m g h$ ja $E_\\text{mek} = E_\\text{k} + E_\\text{p}$. Korkeus $h_\\text{max}$ on korkein kohta. Nopeus $v_\\text{paluu}$ on nopeus, kun kärry on palannut rampin juurelle."
+      "calc": "Kärryn kiihtyvyys on rampilla ylös noustessa $g(\\sin\\alpha + \\mu\\cos\\alpha)$. Alas tullessa se on $g(\\sin\\alpha - \\mu\\cos\\alpha)$ rampin suuntaan alaspäin. Korkeus on $h = s\\sin\\alpha$, missä $s$ on kärryn etäisyys rampin juuresta rampin pintaa pitkin. Energiat lasketaan joka hetki: $E_\\text{k} = \\tfrac{1}{2}\\,m v^2$, $E_\\text{p} = m g h$ ja $E_\\text{mek} = E_\\text{k} + E_\\text{p}$. Korkeus $h_\\text{max}$ on korkein kohta. Nopeus $v_\\text{paluu}$ on nopeus, kun kärry on palannut rampin juurelle."
     },
     {
       "id": "exp-1",
@@ -400,7 +400,7 @@
         "exp-2",
         "exp-3"
       ],
-      "prompt": "Kirjoita johtopäätös kokeista 1–3. Miten nousukorkeus ja liike-energia riippuvat nopeudesta? Mitä rampin jyrkkyys muutti? Mitä kitka muutti?",
+      "prompt": "Kirjoita johtopäätös kokeista 1–3. Miten nousukorkeus ja liike-energia riippuvat nopeudesta? Mitä rampin jyrkkyys muutti? Mitä kitka muutti? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Kerron, että kolminkertaisella nopeudella kärry nousi yhdeksän kertaa korkeammalle. Nousukorkeus ja liike-energia kasvavat siis nopeuden neliössä.",
         "Kerron, että loivalla ja jyrkällä rampilla nousukorkeus ja paluunopeus olivat samat. Painovoiman potentiaalienergia riippuu siis vain korkeudesta.",
@@ -468,26 +468,26 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $50\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
-      "answer": 9.83186720529568,
+      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $60\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
+      "answer": 14.16,
       "unit": "m",
       "tolerance": 0.02,
       "hints": [
         "Kirjoita yhtälö, jossa potentiaalienergia on yhtä suuri kuin liike-energia. Mitä tapahtuu massalle?",
         "$m g h = \\tfrac{1}{2}\\,m v^2$, joten massa supistuu ja $h = \\tfrac{v^2}{2g}$. Muuta ensin nopeus yksikköön $\\text{m/s}$.",
-        "$50\\,\\text{km/h} = \\tfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}9\\,\\text{m/s}$."
+        "$60\\,\\text{km/h} = \\tfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}7\\,\\text{m/s}$."
       ],
       "mistakes": [
         {
-          "value": 127.4,
-          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta se ensin: $50\\,\\text{km/h} = 50 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 13{,}9\\,\\text{m/s}$."
+          "value": 183.5,
+          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta se ensin: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s}$ $\\approx 16{,}7\\,\\text{m/s}$."
         },
         {
-          "value": 19.66,
+          "value": 28.32,
           "feedback": "Kerroin $\\tfrac{1}{2}$ puuttuu. Liike-energia on $\\tfrac{1}{2}\\,m v^2$, joten $h = \\tfrac{v^2}{2g}$."
         }
       ],
-      "solution": "**Annettu:** nopeus $v = 50\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, kun $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu. Massaa ei siis tarvita. Maan pinnan lähellä korkeus on pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $50\\,\\text{km/h} = \\dfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}89\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(13{,}89\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 9{,}83\\,\\text{m}$\n\n**Vastaus:** $9{,}8\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $50\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon yksi kerros on noin $3\\,\\text{m}$. Törmäys nopeudella $50\\,\\text{km/h}$ vastaa energialtaan putoamista noin kolmannen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{14^2}{20} \\approx 9{,}8$, joten tulos täsmää. Korkeus ei riipu massasta, joten tulos pätee yhtä hyvin pyöräilijään."
+      "solution": "**Annettu:** nopeus $v = 60\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, kun $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu. Massaa ei siis tarvita. Maan pinnan lähellä korkeus on pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $60\\,\\text{km/h} = \\dfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}67\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(16{,}67\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 14{,}2\\,\\text{m}$\n\n**Vastaus:** $14\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $60\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon yksi kerros on noin $3\\,\\text{m}$. Törmäys nopeudella $60\\,\\text{km/h}$ vastaa energialtaan putoamista noin viidennen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{17^2}{20} \\approx 14$, joten tulos täsmää. Korkeus ei riipu massasta, joten tulos pätee yhtä hyvin pyöräilijään."
     },
     {
       "id": "tehtavat",
@@ -500,7 +500,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Jousipyssyn jousi jännitetään ja nuoli ammutaan. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
+      "prompt": "Jousipyssyn jousi jännitetään ja pallo ammutaan. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
       "choices": [
         {
           "text": "Jousivoimaan, koska jousi palauttaa siihen siirretyn energian liikkeeksi.",

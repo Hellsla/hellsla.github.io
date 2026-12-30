@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7e979be5267ff1a4
+CONTENT-HASH: 534b428f1e892616
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: `"exact": true` added to five answers (L1-01, L1-08, L2-02, L3-01, L3-02); no text, number, unit, solution or answers.py line changed.
-- Every one of the five is a whole-number count, so an exact check is right physics, not a rounding choice: shell $n = 5$ holds $2n^2 = 50$ electrons; 4f has 7 orbitals, $2 \cdot 7 = 14$; argon's outermost shell $18 - 2 - 8 = 8$; half-full 3p gives $2+2+6+2+3 = 15$.
-- L3-01 recomputed: $E = hc/\lambda = 12{,}74\,\text{eV}$, $E_n = -0{,}856\,\text{eV}$, $n = 3{,}99 \to 4$, $n^2 = 16$ orbitals. The count is an integer and the near-integer $n$ is resolved before it, so exact matching does not punish a rounding step.
-- Units (electrons, orbitals) fit counts; no other exercise was touched.
-- Hash 7e979be5267ff1a4 at the start and at the end.
+- Delta review: L2-04 limit recomputed as 364.70 nm; 365 nm gives 3.397 eV, below 3.40 eV, so rounding down and its reason are right.
+- L2-04 stored key 357.8 with 2 % is deliberate (comment in answers.py): it accepts 364 and 364.7 and rejects 365. Not in the diff.
+- L2-06: wavelengths 1.6, 0.80 and 0.53 m have two figures like 0.80 m; the unrounded 0.5333 m is used for 120 Hz. Right.
+- L3-04: the series limit is now 364 nm, the same number as in L2-04; 397.1 nm for n = 7 recomputed.
+- Stored numbers compared with answers.py and the Finnish set by script: the same. The rest of the set was not read again. Hash the same at the start and the end.

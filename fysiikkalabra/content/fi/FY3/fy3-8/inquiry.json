@@ -60,7 +60,7 @@
         {
           "text": "Kaksinkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $70\\,{}^\\circ\\text{C}$:ssa $\\Delta l = 6{,}00\\,\\text{mm}$ ja $120\\,{}^\\circ\\text{C}$:ssa $12{,}0\\,\\text{mm}$. Lämpötilan muutos kasvoi $50\\,\\text{K}$:stä $100\\,\\text{K}$:iin eli kaksinkertaistui, ja niin kaksinkertaistui pituuden muutoskin."
+          "feedback": "Mallissa käy juuri näin: $70\\,{}^\\circ\\text{C}$:ssa $\\Delta l = 6{,}00\\,\\text{mm}$ ja $120\\,{}^\\circ\\text{C}$:ssa $12{,}0\\,\\text{mm}$. Lämpötilan muutos kasvoi $50\\,\\text{K}$:stä $100\\,\\text{K}$:iin eli kaksinkertaistui, ja niin kaksinkertaistui pituuden muutoskin."
         },
         {
           "text": "Alle kaksinkertainen, koska jo lämmenneen teräksen hiukkasvälit eivät enää kasva yhtä helposti.",
@@ -91,7 +91,7 @@
         {
           "text": "Kaksinkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: A pitenee $6{,}00\\,\\text{mm}$ ja B $12{,}0\\,\\text{mm}$, ja suhteellinen muutos $\\Delta l / l_0$ on molemmilla sama $0{,}0600\\,\\%$. Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä, jotka kaikki kasvavat yhtä paljon."
+          "feedback": "Mallissa käy juuri näin: A pitenee $6{,}00\\,\\text{mm}$ ja B $12{,}0\\,\\text{mm}$, ja suhteellinen muutos $\\Delta l / l_0$ on molemmilla sama $0{,}0600\\,\\%$. Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä, jotka kaikki kasvavat yhtä paljon."
         },
         {
           "text": "Puolet, koska pitkä sauva lämpenee hitaammin.",
@@ -114,13 +114,13 @@
       },
       "choices": [
         {
-          "text": "Aino: Teräksen hiukkaset itse kasvavat lämmetessään, joten ne vievät enemmän tilaa.",
+          "text": "Bea: Teräksen hiukkaset itse kasvavat lämmetessään, joten ne vievät enemmän tilaa.",
           "feedback": "Simulaation mikromalli olettaa, että hiukkaset ovat samankokoisia kaikissa lämpötiloissa, ja silti hila laajenee samassa suhteessa kuin sauva: kasvaa vain hiukkasten keskimääräinen *etäisyys*, ei niiden koko. Lämpötila kuvaa hiukkasten liikettä, ei niiden kokoa."
         },
         {
-          "text": "Bea: Hiukkaset värähtelevät voimakkaammin, ja koska niiden on helpompi loitota toisistaan kuin puristua lähemmäs, niiden keskimääräinen etäisyys kasvaa.",
+          "text": "Aino: Hiukkaset värähtelevät voimakkaammin, ja koska niiden on helpompi loitota toisistaan kuin puristua lähemmäs, niiden keskimääräinen etäisyys kasvaa.",
           "correct": true,
-          "feedback": "Tämä sopii malliin. Mikromallissa värähtely voimistuu lämpötilan noustessa, ja hiukkasvälit kasvavat samassa suhteessa kuin koko sauva, $\\Delta l/l_0 = \\alpha \\Delta T$. Värähtely kasvattaa keskimääräistä etäisyyttä vain siksi, että heilahdus kauemmas on pidempi kuin heilahdus lähemmäs. Simulaatio ei näytä tätä epäsymmetriaa, sillä se piirtää värähtelyn symmetrisenä; Teoriatiivistelmä perustelee sen."
+          "feedback": "Tämä sopii malliin. Mikromallissa värähtely voimistuu lämpötilan noustessa, ja hiukkasvälit kasvavat samassa suhteessa kuin koko sauva, $\\Delta l/l_0 = \\alpha \\Delta T$. Värähtely kasvattaa keskimääräistä etäisyyttä vain siksi, että heilahdus kauemmas on pidempi kuin heilahdus lähemmäs. Simulaation hiukkashila piirtää värähtelyn symmetrisenä, mutta potentiaalienergian kuvaajassa epäsymmetria näkyy: hiukkanen heilahtaa kauemmas kuin lähemmäs, ja keskietäisyys kasvaa lämpötilan noustessa."
         },
         {
           "text": "Cem: Hiukkaset värähtelevät voimakkaammin yhtä paljon kumpaankin suuntaan, ja suurempi heilahdus vie enemmän tilaa.",
@@ -137,15 +137,15 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse aine, sauvan alkupituus $l_0$ (mitattu $20\\,{}^\\circ\\text{C}$:ssa) ja lämpötila $T$.",
-      "howto": "Vasemmalla mikromalli, oikealla sauva ja $(T, \\Delta l)$-kuvaaja. Muutokset on piirretty sata kertaa liioiteltuina; todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat ovat muiden aineiden suorat: jyrkin on alumiini, loivin borosilikaattilasi. Katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
-      "model": "Lukemat ovat mallin arvoja, joissa kerroin $\\alpha$ oletetaan vakioksi, eivät mittauksia oikeasta sauvasta. Mikromallissa hiukkaset värähtelevät piirroksessa yhtä paljon kumpaankin suuntaan, ja niiden keskimääräinen etäisyys asetetaan suoraan kaavasta $\\Delta l/l_0 = \\alpha \\Delta T$. Malli siis näyttää, *että* etäisyys kasvaa, mutta ei sitä, *miksi*; syy on Teoriatiivistelmässä."
+      "howto": "Vasemmalla mikromalli, oikealla sauva ja $(T, \\Delta l)$-kuvaaja, alla kahden hiukkasen sidoksen potentiaalienergia. Muutokset on piirretty sata kertaa liioiteltuina; todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat ovat muiden aineiden suorat: jyrkin on alumiini, loivin borosilikaattilasi. Hilan ja sauvan katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. Potentiaalienergian kuvaajassa vaakaviiva näyttää, kuinka lähelle ja kauas toisistaan hiukkaset käyvät, liikkuva pallo on hiukkanen ja punainen katkoviiva on keskietäisyys. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
+      "model": "Lukemat ovat mallin arvoja, joissa kerroin $\\alpha$ oletetaan vakioksi, eivät mittauksia oikeasta sauvasta. Mikromallissa hiukkaset värähtelevät piirroksessa yhtä paljon kumpaankin suuntaan, ja niiden keskimääräinen etäisyys asetetaan suoraan kaavasta $\\Delta l/l_0 = \\alpha \\Delta T$. Potentiaalienergian kuvaaja on epäsymmetrinen, joten hiukkasten värähdellessä enemmän niiden keskietäisyys kasvaa. Kuvaaja on laadullinen ja sama kaikille aineille."
     },
     {
       "id": "exp-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain lämpötila muuttuu",
-      "intro": "Testaa ennuste 1. Aine ja alkupituus ovat vakioita, ja vain lämpötilaa muutetaan. Kirjaa pituuden muutos ainakin kahdessa lämpötilassa, esimerkiksi $70\\,{}^\\circ\\text{C}$ ja $120\\,{}^\\circ\\text{C}$, ja kokeile myös pakkasta, esimerkiksi $-30\\,{}^\\circ\\text{C}$. Seuraa samalla, mitä mikromallin hiukkasille ja niiden väleille tapahtuu.",
+      "intro": "Testaa ennuste 1. Aine ja alkupituus ovat vakioita, ja vain lämpötilaa muutetaan. Kirjaa pituuden muutos ainakin kahdessa lämpötilassa, esimerkiksi $70\\,{}^\\circ\\text{C}$ ja $120\\,{}^\\circ\\text{C}$, ja kokeile myös pakkasta, esimerkiksi $-30\\,{}^\\circ\\text{C}$. Seuraa samalla, mitä mikromallin hiukkasille ja niiden väleille tapahtuu ja mihin suuntaan potentiaalienergian kuvaajan punainen katkoviiva siirtyy, kun lämpötila nousee.",
       "initial": {
         "material": "teräs",
         "L0": 10,
@@ -176,8 +176,9 @@
           "label": "ΔT (K)"
         },
         {
-          "key": "dL",
-          "label": "Δl (m)"
+          "key": "dLmm",
+          "label": "Δl (mm)",
+          "decimals": 2
         }
       ],
       "min": 2
@@ -214,16 +215,32 @@
       "vary": "L0",
       "measure": [
         {
-          "key": "dL",
-          "label": "Δl (m)"
+          "key": "dLmm",
+          "label": "Δl (mm)",
+          "decimals": 2
         },
         {
-          "key": "rel",
-          "label": "Δl/l₀"
+          "key": "relPct",
+          "label": "Δl/l₀ (%)",
+          "decimals": 4
         }
       ],
       "min": 2,
       "optional": true
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kaksi sauvaa, sama piteneminen",
+      "prompt": "Vanhoissa heilurikelloissa käytettiin kahta metallia, jotta heilurin pituus ei muuttuisi lämpötilan mukana. Etsi simulaatiolla terässauvan ja alumiinisauvan alkupituudet, joilla sauvat pitenevät yhtä paljon, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Kirjaa kummankin $\\Delta l$. Ennusta sitten, ovatko muutokset yhtä suuret myös $-30\\,{}^\\circ\\text{C}$:ssa, ja tarkista. Mikä ehto alkupituuksien on täytettävä, ja miksi lämpötila ei vaikuta siihen? Mikä mallin oletus tähän tarvitaan?",
+      "model": "Esimerkiksi teräs $l_0 = 23\\,\\text{m}$ ja alumiini $l_0 = 12\\,\\text{m}$ pitenevät $70\\,{}^\\circ\\text{C}$:ssa kumpikin $13{,}8\\,\\text{mm}$. Lämpötilassa $-30\\,{}^\\circ\\text{C}$ kumpikin lyhenee $13{,}8\\,\\text{mm}$. Muutokset ovat yhtä suuret, kun $\\alpha_1 l_1 \\Delta T = \\alpha_2 l_2 \\Delta T$. Sama $\\Delta T$ supistuu pois, joten ehto on $\\alpha_1 l_1 = \\alpha_2 l_2$ eli $l_1/l_2 = \\alpha_2/\\alpha_1$ $= 23/12 \\approx 1{,}9$. Terässauvan on oltava noin $1{,}9$ kertaa niin pitkä kuin alumiinisauvan. Päättely toimii, koska malli pitää kertoimet $\\alpha$ vakioina. Oikeilla metalleilla $\\alpha$ muuttuu hieman lämpötilan mukana, joten muutokset ovat yhtä suuret vain likimain. Jos sauvat kiinnitetään niin, että toinen pidentää heiluria ja toinen lyhentää sitä yhtä paljon, heilurin pituus ei muutu.",
+      "criteria": [
+        "Löysin pituudet, joilla muutokset ovat yhtä suuret, ja kirjasin kummankin $\\Delta l$:n.",
+        "Johdin ehdon $\\alpha_1 l_1 = \\alpha_2 l_2$ ja selitin, miksi $\\Delta T$ supistuu pois.",
+        "Nimesin oletuksen, että kertoimet $\\alpha$ ovat vakioita."
+      ]
     },
     {
       "id": "johtopaatos",
@@ -307,7 +324,7 @@
       "prompt": "Alumiiniset tikkaat ($\\alpha = 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) ovat $4{,}0\\,\\text{m}$ pitkät. Opiskelija laskee, kuinka paljon ne pitenevät, kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen:\n\n$\\Delta T = 30 + 273 = 303\\,\\text{K}$, joten $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 4{,}0\\,\\text{m} \\cdot 303\\,\\text{K} \\\\ &\\approx 0{,}028\\,\\text{m} \\\\ &= 28\\,\\text{mm} \\end{aligned}$$.\n\nMissä on virhe?",
       "choices": [
         {
-          "text": "Kaavaan kuuluu lämpötilan muutos, ei loppulämpötila kelvineinä: $$\\begin{aligned} \\Delta T &= 30\\,{}^\\circ\\text{C} - 10\\,{}^\\circ\\text{C} \\\\ &= 20\\,\\text{K} \\end{aligned}$$, ja $\\Delta l \\approx 1{,}8\\,\\text{mm}$.",
+          "text": "Kaavaan kuuluu lämpötilan muutos, ei loppulämpötila kelvineinä.",
           "correct": true,
           "feedback": "Oikein. Opiskelija sijoitti loppulämpötilan kelvineinä lämpötilan muutoksen paikalle. Oikein $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\\\ &\\cdot 4{,}0\\,\\text{m} \\cdot 20\\,\\text{K} \\\\ &\\approx 1{,}8\\,\\text{mm} \\end{aligned}$$. Järkevyystarkistus: $28\\,\\text{mm}$ olisi $0{,}7\\,\\%$ tikkaiden pituudesta, mikä on lämpölaajenemiselle aivan liikaa."
         },
@@ -318,10 +335,6 @@
         {
           "text": "Pituus pitää sijoittaa millimetreinä, jotta tulos tulee millimetreinä.",
           "feedback": "Metreinä sijoitettu pituus antaa tuloksen metreinä, ja muunnos millimetreiksi on tehty oikein. Virhe on lämpötilan muutoksessa: lämpötila nousee vain $20\\,\\text{K}$."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Tarkista $\\Delta T$. Lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen eli $20\\,\\text{K}$, mutta opiskelija sijoitti loppulämpötilan kelvineinä. Tulos $28\\,\\text{mm}$ on noin viisitoista kertaa liian suuri."
         }
       ],
       "optional": true

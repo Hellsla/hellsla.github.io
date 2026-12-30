@@ -27,8 +27,11 @@ are run, not what they check:
             checks wait fixed times for a page to settle and the simulations run in real time: one test's browser used
             0.9-1.3 cores when it had the whole four-core runner (measured 2026-11-11), so two at a time leave every
             browser the room it had alone. With four at a time the runner was saturated (3.8 of 4 cores) and inquiry
-            tests that pass alone failed (fy4-14, fy8-12: "simState gives ..."). More speed comes from more jobs,
-            never from more workers than that.
+            tests that pass alone failed (fy4-14, fy8-12: "simState gives ..."). Never a worker per core.
+            The inquiry tests run three at a time on four cores (work queue 83, 2026-12-22): a unit keeps one core busy
+            (411 s of CPU in 435 s, fy7-4), and six units, fy4-14 and fy8-12 among them, passed three runs out of three
+            with three workers on a four-core machine (2.9 of 4 cores busy). If an inquiry unit fails here that passes
+            alone, go back to two.
 
 A unit passes when its script exits 0 AND printed its verdict line for every page file it had to test (a page a script
 skipped without a word fails here). Nothing is retried to turn a failure into a pass. One thing is run again, to judge
@@ -63,14 +66,19 @@ SLOW = "slow: not judged"
 TIMEOUT = {"simtext": 300, "sims": 2400, "layout": 600, "inquiry": 1500}   # seconds a unit may take; the slowest measured: 750, 60 and 410 (fy3-10)
 
 
+def default_workers(kind, cores):
+    """Units at a time (see "workers" above): half the cores; the inquiry tests one less than the cores, at most three."""
+    return max(1, min(3, cores - 1)) if kind == "inquiry" else max(1, cores // 2)
+
+
 def languages():
     sys.path.insert(0, str(HERE)); import i18n
     return i18n.languages()
 
 
 def page_files(out):
-    """The pages as test_sims.py and check_layout.py walk them: <out>/*.html, then <out>/<lang>/*.html."""
-    return sorted(out.glob("*.html")) + [f for lang in languages()[1:] for f in sorted((out / lang).glob("*.html"))]
+    """The pages as test_sims.py and check_layout.py walk them: <out>/*.html, then <out>/<lang>/*.html, then the chemistry pages <out>/ke/ and <out>/<lang>/ke/."""
+    return sorted(out.glob("*.html")) + [f for lang in languages()[1:] + ["ke"] + [f"{l}/ke" for l in languages()[1:]] for f in sorted((out / lang).glob("*.html"))]
 
 
 def universe(kind, root=ROOT):
@@ -133,7 +141,7 @@ def run(kind, args):
     ids, mine = select(units, args.pages, args.shard, kind)
     widths = [int(w) for w in args.widths.split()] if kind == "layout" else [None]
     tasks = [(u, w) for w in widths for u in mine]
-    workers = max(1, min(args.workers or (os.cpu_count() or 2) // 2, len(tasks) or 1))
+    workers = max(1, min(args.workers or default_workers(kind, os.cpu_count() or 2), len(tasks) or 1))
     lock, results, t0, c0 = threading.Lock(), [], time.time(), cpu_seconds()
     limit = args.timeout or TIMEOUT[kind]
     tmp, top = None, None

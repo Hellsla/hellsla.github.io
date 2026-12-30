@@ -1,6 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 57ee233b02906b58
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: ce2a6c7145925781
 
-1. Blocking: none
-2. Checked: Two boxes. WEST box: 1337 s / 60 = 22.3 min recomputed; 'ITER is not part of the CEA' stated in the text above (line 28); facts match the unit (12 Feb 2025 record). Two-part question but each part has one answer. Floor box: premier etage is one level up, rez-de-chaussee is the ground floor; correct French usage and matches the paragraph. LaTeX for s and min.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- Facts and consistency only; the French was checked by a separate reviewer.
+- Directions checked against the coordinates of the floor plan, seen from reception. The left side has the cafeteria door first and the library door second: "à gauche, la deuxième porte" is right. The conference room is straight on at the end of the corridor: the new gap dialogue is right.
+- They agree with the other tasks on the plan (conference room: "tout droit, au bout du couloir"; library: second door on the left, opposite the toilets).
+- The gap still has one correct option, and its feedback fits the new sentence.
+- "Every singular country that starts with a vowel" no longer conflicts with "des États-Unis".

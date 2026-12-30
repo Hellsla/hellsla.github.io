@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 42e62b5db7bbd438
-none
+CONTENT-HASH: 2748b33c79bb37ca
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains; no figure changed). Opened fy5-8 open-exercises-1280-3 (8-3, 8-4 graph), L2-1280-3 and -4 (8-12 graph and solution, 8-14), L3-1280-2 (8-17 end, start of the 8-18 block "E_start = E_end").
-- Equals signs align, one step per row, symbolic order then substitution intact; graphs with units and ticks unchanged; no clipping or overflow. The longer five-row blocks (8-7, 8-13, 8-15) not opened separately.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 8-20 (fy5-8-L3-04), whole card.
+- New sentence "about $60\,\%$ greater" reads and renders cleanly. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 4

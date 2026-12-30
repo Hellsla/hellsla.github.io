@@ -183,9 +183,9 @@ def ylos():
     while rising it adds to the weight and while falling it subtracts from it; the net force (hollow green) is drawn apart."""
     f = Fig("fy414-ylos", 430, "Kaksi tilannetta, mittakaavassa: suoraan ylös heitetty pallo, kun ilmanvastusta ei jätetä huomiotta. Ylhäällä "
             "tilannekuvat ja alhaalla voimakuviot, joissa pallo on suorakulmio. Vasemmalla pallo nousee: sininen nopeusnuoli ylös. "
-            "Voimakuviossa paino G keskipisteestä alas ja ilmanvastus F_v yläpinnasta alas. Erillään vihreä ontto kokonaisvoiman nuoli "
+            "Voimakuviossa paino G keskipisteestä alas ja ilmanvastus F_v ylhäältä alas yläpintaan asti. Erillään vihreä ontto kokonaisvoiman nuoli "
             "alas, painoa pidempi, ja oranssi kiihtyvyysnuoli alas. Oikealla pallo putoaa takaisin: nopeusnuoli alas. Voimakuviossa "
-            "paino alas ja ilmanvastus alapinnasta ylös. Kokonaisvoiman nuoli alas on painoa lyhyempi, ja kiihtyvyysnuoli on lyhyempi kuin vasemmalla.")
+            "paino alas ja ilmanvastus alhaalta ylös alapintaan asti. Kokonaisvoiman nuoli alas on painoa lyhyempi, ja kiihtyvyysnuoli on lyhyempi kuin vasemmalla.")
     f.line(14, 160, 586, 160, RULE, 1.5, "6 6"); f.line(300, 36, 300, 420, RULE_LIGHT, 1.5, "4 6")
     _rise(f, 0, r"\text{nousee}", True)
     _rise(f, 300, r"\text{putoaa}", False)
@@ -210,7 +210,7 @@ def _chute(f, ox, title, Fv_k, vlen, stage):
     if stage == 1:
         d.motion(r"\overline{a}", (0, 1), (ox + 146, 322), 56, lab=(20, 4))
         d.net((ox + 178, 470), lab=(0, -20))
-    else: f.tex(ox + 160, 372, r"a = 0", "middle", MUTED)
+    else: f.tex(ox + 150, 322, r"a = 0", "middle", MUTED)
 
 
 def varjo():
@@ -279,9 +279,9 @@ def _select(name, desc, wrong=None, mode="right"):
     return f.svg()
 
 
-def valitse_a(): return _select("a", RISE + " ja ilmanvastus F_v yläpinnasta alas.")
-def valitse_b(): return _select("b", RISE + " ja ilmanvastus F_v alapinnasta ylös.", wrong="the air resistance points up, against the weight, not against the velocity", mode="up")
-def valitse_c(): return _select("c", RISE + ", ilmanvastus F_v yläpinnasta alas ja lisäksi voima F yläpinnasta ylös.", wrong="an invented force F along the motion: the hand no longer touches the ball", mode="extra")
+def valitse_a(): return _select("a", RISE + " ja ilmanvastus F_v ylhäältä alas yläpintaan asti.")
+def valitse_b(): return _select("b", RISE + " ja ilmanvastus F_v alhaalta ylös alapintaan asti.", wrong="the air resistance points up, against the weight, not against the velocity", mode="up")
+def valitse_c(): return _select("c", RISE + ", ilmanvastus F_v ylhäältä alas yläpintaan asti ja lisäksi voima F yläpinnasta ylös.", wrong="an invented force F along the motion: the hand no longer touches the ball", mode="extra")
 def valitse_d(): return _select("d", RISE + ". Muita nuolia ei ole.", wrong="the air resistance is missing although it is not neglected", mode="missing")
 
 
@@ -290,7 +290,7 @@ def malli_alas():
     m, Fv = 0.40, 6.0
     G = m * g; ay = (Fv - G) / m
     f = Fig("fy414-malli-alas", 250, "Mallikuvio: pallo on heitetty suoraan alas nopeammin kuin sen rajanopeus, ja se hidastuu. Kuviossa on "
-            "vain pallo suorakulmiona. Keskipisteestä paino G alas ja alapinnasta ilmanvastus F_v ylös, selvästi painoa pidempänä. "
+            "vain pallo suorakulmiona. Keskipisteestä paino G alas ja ilmanvastus F_v alhaalta ylös alapintaan asti, selvästi painoa pidempänä. "
             "Erillään sininen nopeusnuoli alas ja oranssi kiihtyvyysnuoli ylös.")
     cx, cy, w, h = 250, 90, 100, 46                              # the drawing fills the figure: no empty band above it
     d = FBD(f, 18.0, body=(cx, cy, w, h), m=m, a=(0, ay))
@@ -353,7 +353,7 @@ def _pred_option(name, desc, f_of_x):
 
 def pred_levels(): return _pred_option("levels", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee aluksi jyrkästi ja loivenee vähitellen vaakasuoraksi.", lambda x: 0.8 * math.tanh(4 * x))
 def pred_line(): return _pred_option("line", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Suora alkaa origosta ja nousee tasaisesti kuvaajan oikeaan yläreunaan.", lambda x: 0.95 * x)
-def pred_peak(): return _pred_option("peak", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee huippuun vaaka-akselin keskivaiheilla (noin kahden viidenneksen kohdalla) ja laskee sitten lähes nollaan.", lambda x: 0.8 * math.sin(math.pi * x ** 0.75 * 0.97) if x < 1 else 0)
+def pred_peak(): return _pred_option("peak", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee huippuun vaaka-akselin keskivaiheilla (noin kahden viidenneksen kohdalla) ja laskee sitten lähes nollaan.", lambda x: 0.8 * math.sin(math.pi * x ** 0.75 * 0.97))
 def pred_flat(): return _pred_option("flat", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Vaakasuora viiva alkaa pystyakselilta keskikorkeudelta ja jatkuu samalla korkeudella oikealle.", lambda x: 0.6)
 
 
@@ -364,20 +364,20 @@ def _steady(name, desc, mode):
     cx, cy, w, h = 130, 150, 64, 38
     kw = {"a": (0, 0)} if mode == "equal" else {}
     d = FBD(f, 0.085, body=(cx, cy, w, h), m=m, wrong=None if mode == "equal" else "a deliberate distractor of a choice", **kw)
-    d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(14, 24) if mode == "extra" else (22, -2))
     fv = {"equal": 1.0, "weight": 0, "more": 1.5, "extra": 1.0}[mode]
     if fv: d.force("F_v", (0, fv * G), (cx - 16, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
-    if mode == "extra": d.force("F", (0, -0.6 * G), (cx + 26, cy + h / 2), "other", lab=(40, 34))
+    if mode == "extra": d.force("F", (0, -0.6 * G), (cx + 26, cy + h / 2), "other", lab=(24, -4))
     d.draw()
     d.motion(r"\overline{v}", (0, -1), (240, 100), 80)
     return f.svg()
 
 
 SKY = "Vaihtoehto: hyppääjän voimakuvio, hyppääjä suorakulmiona, ja sen vieressä sininen nopeusnuoli alas. Paino G alkaa keskipisteestä ja osoittaa alas"
-def check_equal(): return _steady("equal", SKY + ", ja ilmanvastus F_v alkaa alapinnasta ja osoittaa ylös; nuolet ovat yhtä pitkät.", "equal")
+def check_equal(): return _steady("equal", SKY + ", ja ilmanvastus F_v osoittaa ylös ja päättyy alapintaan; nuolet ovat yhtä pitkät.", "equal")
 def check_weight(): return _steady("weight", SKY + ". Muita nuolia ei ole.", "weight")
-def check_more(): return _steady("more", SKY + ", ja ilmanvastus F_v alkaa alapinnasta ja osoittaa ylös; se on painoa pidempi.", "more")
-def check_extra(): return _steady("extra", SKY + ", ilmanvastus F_v alapinnasta ylös yhtä pitkänä kuin paino, ja lisäksi voima F alapinnasta alas, noin kuusikymmentä prosenttia painon pituudesta.", "extra")
+def check_more(): return _steady("more", SKY + ", ja ilmanvastus F_v osoittaa ylös ja päättyy alapintaan; se on painoa pidempi.", "more")
+def check_extra(): return _steady("extra", SKY + ", ilmanvastus F_v alhaalta ylös alapintaan asti yhtä pitkänä kuin paino, ja lisäksi voima F alapinnasta alas, noin kuusikymmentä prosenttia painon pituudesta.", "extra")
 
 
 FIGURES = {"hero": hero, "pudotus": pudotus, "vt": vt, "ylos": ylos, "varjo": varjo, "esimerkki": esimerkki,

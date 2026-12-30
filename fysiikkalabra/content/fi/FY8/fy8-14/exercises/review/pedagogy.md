@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c25c9461478e13cd
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 674123fb01d9ff37 base 64d4935
+CONTENT-HASH: ddd0f17136a77dc3
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
-- solutions.md (L3-01, Kaava) — the Kaava step already carries the numbers n = 5, k = 1,3, N = 30; move them to Annettu/Sijoitus so the Kaava stays symbolic.
-- solutions.md (L1-03, Kaava) — `H_E = 0,019 mSv/MBq · A` is a data coefficient, not a law; name it `k` and give the value in Annettu.
-- solutions.md (L3-04) — the PET dose derivation ends with `\quad + H_TT` on a wrapped line; fine, but check it at 360 px.
-
 ## Checked
-
-- Kaava step per task: basic law, then derived formula, aligned and symbolic (L2-01, L2-02, L2-04, L3-02, L3-03, L3-05, L2-08, L2-09).
-- Decay-law and attenuation-law logarithm derivations are complete (ln 2^x = x ln 2 stated); L2-09 via log2 also correct.
-- L3-02 cancels I_0 and the common layers before substituting; the student can follow it.
-- Sijoitus/answers/tolerances not changed.
-- Hash unchanged at end.
+- Delta, L2-08 and L2-09: the wider tolerances (±0,18 cm; ±16 min) fit the stated reading precision of the graphs and do not admit a listed mistake value.
+- Delta, mammography count-rate solution: the recalculated intermediate values lead to the same 12,11 mm.
+- Delta, FDG answer: two significant figures, justified by the reading precision, can be followed.
+- Hash identical at start and end.

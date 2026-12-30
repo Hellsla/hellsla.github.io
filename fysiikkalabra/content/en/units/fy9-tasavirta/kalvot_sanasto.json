@@ -1,0 +1,17 @@
+{"slides": {
+  "otsikko": [["electric-current"], ["voltage"], ["resistance"]],
+  "ennuste": [["terminal-voltage"]],
+  "suureet": [["electric-current"], ["voltage"], ["resistance"], ["in-series", "left4"], ["in-parallel", "left4"]],
+  "kytkennat": [["in-series"], ["in-parallel", "left3"]],
+  "simulaatio": [["in-series"], ["in-parallel"]],
+  "teho": [["power", "left5"], ["in-series", "left5"], ["in-parallel", "left5"]],
+  "paristo": [["emf"], ["internal-resistance"], ["terminal-voltage", "left5"]],
+  "tunnista": [],
+  "virhe-virta": [["electric-current"]],
+  "virhe-jannite": [["voltage"]],
+  "virhe-lamppu": [["resistance", "left2"]],
+  "esim": [["terminal-voltage"], ["electric-current"]],
+  "ratk": [["resistance", "left1"], ["voltage", "left5"]],
+  "mokki": [["in-parallel", "left2"], ["electric-current", "left2"]],
+  "kooste": []
+}}

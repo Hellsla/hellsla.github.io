@@ -46,5 +46,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-pitkittainen-aaltoliike": "Pitkittäisessä aallossa hiukkaset värähtelevät samaan suuntaan kuin aalto etenee.",
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\\lambda$.",
+    "card:fy5-summa-aalto": "Kun aallot kohtaavat, niiden poikkeamat lasketaan yhteen.",
+    "card:fy5-perustaajuus": "Kielen ja molemmista päistä avoimen putken taajuudet ovat perustaajuuden monikertoja."
+  }
 }

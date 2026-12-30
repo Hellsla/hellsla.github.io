@@ -128,7 +128,7 @@
           "text": "Heat is transferred, as a net amount, from indoors to outdoors, because the temperature difference transfers energy from the warmer to the colder.",
           "figure": "fy3-12/pick-wall-net",
           "correct": true,
-          "feedback": "Correct: energy is transferred, as a net amount, from the warm indoors to the cold outdoors. Thermal radiation also goes from the cold outdoors to the indoors, but more goes from the warmer side."
+          "feedback": "Correct: energy is transferred, as a net amount, from the warm indoors to the cold outdoors."
         },
         {
           "text": "Heat is transferred from indoors to outdoors only if there is a hole in the wall, because no heat is conducted through a solid wall.",
@@ -140,7 +140,7 @@
     {
       "id": "fy3-12-L1-09",
       "level": 1,
-      "text": "The wall of a log cabin is made of pine as a single layer of logs. The area of the wall is $10\\,\\text{m}^2$ and its thickness is $d = 0.20\\,\\text{m}$. The U-value of the wall is given by $U = \\dfrac{\\lambda}{d}$, where $\\lambda$ is the thermal conductivity of the material. It is $20\\,{}^\\circ\\text{C}$ in the cabin and $-10\\,{}^\\circ\\text{C}$ outdoors.\n\nLook up the thermal conductivity of pine in the MAFY table (mafytaulukot.fi). How large is the thermal power conducted out through the wall?",
+      "text": "The wall of a log cabin is made of pine as a single layer of logs. The area of the wall is $10\\,\\text{m}^2$ and its thickness is $d = 0.20\\,\\text{m}$. The U-value of the wall is estimated with $U = \\dfrac{\\lambda}{d}$, where $\\lambda$ is the thermal conductivity of the material. The formula leaves out the thermal resistance at the wall's surfaces, so the real U-value is slightly smaller. It is $20\\,{}^\\circ\\text{C}$ in the cabin and $-10\\,{}^\\circ\\text{C}$ outdoors.\n\nLook up the thermal conductivity of pine in the MAFY table (mafytaulukot.fi). How large is the thermal power conducted out through the wall?",
       "lookup": "MAFY",
       "answer": 210,
       "unit": "W",
@@ -234,7 +234,7 @@
     {
       "id": "fy3-12-L2-06",
       "level": 2,
-      "text": "A student calculates how large a thermal power is conducted through a window. The window has an area of $1.6\\,\\text{m}^2$ and a U-value of $1.0\\,\\text{W/(m}^2\\cdot\\text{K)}$. It is $21\\,{}^\\circ\\text{C}$ indoors and $-15\\,{}^\\circ\\text{C}$ outdoors. The student's solution is: “The temperature difference is $21\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 6\\,\\text{K}$, so $P = UA\\Delta T = 1.0 \\cdot 1.6 \\cdot 6\\,\\text{W} = 9.6\\,\\text{W}$.”\n\na) Where is the error in the student's solution, and how would you notice already with rounded numbers that the result is too small?\n\nb) Calculate correctly the thermal power conducted through the window.\n\nEnter the result of part b) in the answer box.",
+      "text": "A student calculates how large a thermal power is conducted through a window. The window has an area of $1.6\\,\\text{m}^2$ and a U-value of $1.0\\,\\text{W/(m}^2\\cdot\\text{K)}$. It is $21\\,{}^\\circ\\text{C}$ indoors and $-15\\,{}^\\circ\\text{C}$ outdoors. The student's solution is: “The temperature difference is $21\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 6\\,\\text{K}$, so $P = UA\\Delta T$ $= 1.0 \\cdot 1.6 \\cdot 6\\,\\text{W} = 9.6\\,\\text{W}$.”\n\na) Where is the error in the student's solution, and how would you notice already with rounded numbers that the result is too small?\n\nb) Calculate correctly the thermal power conducted through the window.\n\nEnter the result of part b) in the answer box.",
       "kind": [
         "error"
       ],

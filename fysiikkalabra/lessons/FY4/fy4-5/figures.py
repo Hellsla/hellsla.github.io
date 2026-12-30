@@ -18,9 +18,9 @@ BOX, BOX_EDGE = SAND_LIGHT, "#a97a35"
 
 
 def hero():
-    """The chapter's opening illustration: a sled pulled by a rope slanting up leaves a shallower track than an identical sled standing still."""
-    f = H.hero("fy45-hero", "Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan ja on painunut syvälle lumeen. Oikealla lapsi vetää "
-               "samanlaista pulkkaa narusta vinosti ylöspäin, ja sen jättämä jälki lumessa on matalampi.")
+    """The chapter's opening illustration: a sled pulled by a rope slanting up beside an identical sled standing still."""
+    f = H.hero("fy45-hero", "Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan lumessa. Oikealla "
+               "lapsi vetää samanlaista pulkkaa narusta vinosti ylöspäin.")
     H.sky(f, "fy45h", 330, ICE, GLASS)
     H.sun(f, "fy45h", 1040, 90, 40, rays=False)
     H.hills(f, "fy45h", 230, [WHITE, GLASS], amp=36, seed=4)
@@ -235,7 +235,7 @@ def esimerkki():
     d.component("T_x", "T", (1, 0), lab=(0, 24)); d.component("T_y", "T", (0, 1), lab=(-4, -16))
     d.draw()
     f.path(f"M{P[0] + 40},{P[1]} A40,40 0 0 0 {P[0] + 40 * math.cos(al):.1f},{P[1] - 40 * math.sin(al):.1f}", "none", MUTED, 1.5)
-    f.tex(P[0] + 48, P[1] - 14, r"35^\circ", "start", MUTED)
+    f.tex(P[0] + 46, P[1] - 18, r"35^\circ", "start", MUTED)
     axes_hint(f, 70, 320)
     return f.svg()
 
@@ -266,11 +266,13 @@ def _lift(name, N_over_G, desc, wrong=None, v_force=False):
     G = 70.0
     d = FBD(f, 1.15, body=(cx, cy, w, h), a_dir=(0, 1) if not wrong else None, wrong=wrong)
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(20, -4))
-    d.force("N", (0, G * N_over_G), (cx - 12, cy + h / 2), "normal", surface=0, lab=(-22, 6))
+    d.force("N", (0, G * N_over_G), (cx - 12, cy + h / 2), "normal", surface=0, lab=(-34, 6))
     d.draw()
     if v_force:                                                    # the error: the velocity drawn as one more red force arrow
         (FBD(f, 1.15, body=(cx, cy, w, h), draw_body=False, wrong="velocity as a force")
          .force("v", (0, 45), (cx + w / 2, cy - 10), "other", tex=r"\overline{v}", lab=(18, 8)).draw())
+        # a velocity is blue everywhere, also in the option that draws it as a force (work queue 117.11)
+        f.body = [b.replace(FORCE, VELOCITY) if r"\overline{v}" in b else b for b in f.body]
     return f.svg()
 
 
@@ -286,7 +288,7 @@ def hissi_b():
 
 
 def hissi_c():
-    return _lift("c", 1.3, LIFT + " Nuoli N on pidempi kuin G, ja kappaleen kyljestä lähtee lisäksi punainen nuoli v ylös.",
+    return _lift("c", 1.3, LIFT + " Nuoli N on pidempi kuin G, ja kappaleen kyljestä lähtee lisäksi sininen nuoli v ylös.",
                  wrong="the velocity v drawn as a force", v_force=True)
 
 

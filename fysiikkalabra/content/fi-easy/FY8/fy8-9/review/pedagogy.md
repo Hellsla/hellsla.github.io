@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f2a9c4e680e2ecd6
+CONTENT-HASH: fd8ff4f9564a9041
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json sim `calc` — "oli se säilynyt kuinka kauan tahansa" is slightly colloquial; "riippumatta siitä, kuinka kauan se on säilynyt" is plainer. Optional.
-- Earlier optional polish items (Geiger caption pointer to the fit's `B` term, koe-2 note that the model values scatter, sovitus hint 68–69 s) still stand; none blocks.
+- content/fi-easy/FY8/fy8-9/inquiry.json:268 — the series table no longer says what its cells are — add before it "Taulukossa on jäljellä olevien ytimien määrä $N$."
+- content/fi-easy/FY8/fy8-9/inquiry.json:378 — the answer no longer says why three figures — "Vastauksessa on kolme merkitsevää numeroa, kuten pulssimäärissä."
+- content/fi-easy/FY8/fy8-9/lesson.md:14 — "nuklidiksi" is a hard word with no explanation — add "Nuklidi on ydinlaji, jossa on tietty määrä protoneja ja neutroneja."
 
 ## Checked
-- Delta: only the sim `calc` sentence changed. It now says every still-undecayed nucleus decays in the next short interval with probability λΔt however long it has survived. This states the memorylessness that the lesson's age-memory distractor (Etsi virhe, Tarkista) tests, so it supports the misconception repair.
-- No number, symbol or formula changed: τ, N, the dashed-line law and the glossary terms agree with it, and the sentence reads at the easy level.
-- The sentence sits in the sim's `calc` box, behind the named box. It discloses no answer before the student acts, and the predictions, experiments and variable control are untouched.
-- The rest of the lesson stands as passed earlier (path, predictions that can be refuted, staged example, figures, Finnish, workload).
+- Delta only: decay sentence now separates alpha/beta from gamma decay; unpredictability and probability follow as before.
+- Model answer: the series table and the summary table agree with the former single table (all 20 counts).
+- Sovitus solution: "several per cent" uncertainty agrees with the 1.6 % difference from the literature value.

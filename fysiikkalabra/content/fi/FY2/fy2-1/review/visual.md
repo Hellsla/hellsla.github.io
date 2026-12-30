@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 36f446a73fff082e
+CONTENT-HASH: 8b22b7f5f09f77b4
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 390 px — skater and legend labels are small on a phone (unchanged, optional).
 
 ## Checked
-- Delta: wording "joina" to "jouleina" (correct Finnish essive plural) in sim.js note, inquiry.json contribution and Tutki text, plus the sim drawing code. Opened fy2-1-sim-390, sim-t50-1280, sim-t100-1280, exp-exp-2-390-1.
-- Sim scene (sky, hills, skater, speed streaks), bar chart and graph render cleanly; the note line and the lead text show "jouleina". Nothing clipped or overlapping; layout survived at 390 and 1280 px.
+- Delta: fy2-1-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

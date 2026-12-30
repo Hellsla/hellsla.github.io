@@ -1,0 +1,390 @@
+{
+ "v": 1,
+ "id": "fy8-r-massa-energia",
+ "kurssi": "FY8",
+ "luvut": [
+  "fy8-10",
+  "fy8-11"
+ ],
+ "taito": "massa-energia",
+ "siemen": 20261482,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "defekti",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dm": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "MeV",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "reaktio",
+     "alue": {
+      "dm": [
+       "0.00100",
+       "0.0200"
+      ],
+      "k": [
+       "931.5",
+       "931.5"
+      ]
+     }
+    },
+    {
+     "id": "fuusio",
+     "alue": {
+      "dm": [
+       "0.00300",
+       "0.0200"
+      ],
+      "k": [
+       "931.5",
+       "931.5"
+      ]
+     }
+    },
+    {
+     "id": "alfa",
+     "alue": {
+      "dm": [
+       "0.00450",
+       "0.00700"
+      ],
+      "k": [
+       "931.5",
+       "931.5"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dm * k",
+    "yksikko": "MeV",
+    "sn": "dm",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "defekti-jaettu",
+     "kaava": "dm / k"
+    },
+    {
+     "id": "defekti-kilo",
+     "kaava": "dm * k * 1000"
+    },
+    {
+     "id": "defekti-kaannetty",
+     "kaava": "k / dm"
+    }
+   ]
+  },
+  {
+   "id": "teho-massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "GW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "d",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "Mm/s",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pieni",
+     "alue": {
+      "P": [
+       "1.00",
+       "1.80"
+      ],
+      "t": [
+       "10.0",
+       "90.0"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ]
+     }
+    },
+    {
+     "id": "keski",
+     "alue": {
+      "P": [
+       "2.00",
+       "3.00"
+      ],
+      "t": [
+       "10.0",
+       "90.0"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ]
+     }
+    },
+    {
+     "id": "suuri",
+     "alue": {
+      "P": [
+       "3.20",
+       "4.50"
+      ],
+      "t": [
+       "10.0",
+       "90.0"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * t / c^2",
+    "yksikko": "g",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "teho-massa-ilman-nelioa",
+     "kaava": "P * 10^9 * t * 86400 / (c * 10^6) * 1000"
+    },
+    {
+     "id": "teho-massa-tunnit",
+     "kaava": "P * 10^9 * t * 3600 / (c * 10^6)^2 * 1000"
+    },
+    {
+     "id": "teho-massa-kg",
+     "kaava": "P * 10^9 * t * 86400 / (c * 10^6)^2"
+    }
+   ]
+  },
+  {
+   "id": "teho-aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dm": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "P": {
+     "yksikko": "GW",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "Mm/s",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pieni",
+     "alue": {
+      "dm": [
+       "20.0",
+       "150"
+      ],
+      "P": [
+       "1.00",
+       "1.80"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ]
+     }
+    },
+    {
+     "id": "keski",
+     "alue": {
+      "dm": [
+       "20.0",
+       "150"
+      ],
+      "P": [
+       "2.00",
+       "3.00"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ]
+     }
+    },
+    {
+     "id": "suuri",
+     "alue": {
+      "dm": [
+       "20.0",
+       "150"
+      ],
+      "P": [
+       "3.20",
+       "4.50"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dm * c^2 / P",
+    "yksikko": "d",
+    "sn": [
+     "dm",
+     "P"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "teho-aika-g",
+     "kaava": "dm * (c * 10^6)^2 / (P * 10^9) / 86400"
+    },
+    {
+     "id": "teho-aika-sekunnit",
+     "kaava": "dm / 1000 * (c * 10^6)^2 / (P * 10^9)"
+    },
+    {
+     "id": "teho-aika-ilman-nelioa",
+     "kaava": "dm / 1000 * (c * 10^6) / (P * 10^9) / 86400"
+    },
+    {
+     "id": "teho-aika-tunnit",
+     "kaava": "dm / 1000 * (c * 10^6)^2 / (P * 10^9) / 3600"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "defekti",
+   "syote": {
+    "dm": "0.00550",
+    "k": "931.5"
+   },
+   "vastaus": "5.12"
+  },
+  {
+   "variantti": "defekti",
+   "syote": {
+    "dm": "0.00101",
+    "k": "931.5"
+   },
+   "vastaus": "0.941"
+  },
+  {
+   "variantti": "defekti",
+   "syote": {
+    "dm": "0.0200",
+    "k": "931.5"
+   },
+   "vastaus": "18.6"
+  },
+  {
+   "variantti": "defekti",
+   "syote": {
+    "dm": "0.00927",
+    "k": "931.5"
+   },
+   "vastaus": "8.64"
+  },
+  {
+   "variantti": "teho-massa",
+   "syote": {
+    "P": "3.00",
+    "t": "30.0",
+    "c": "299.8"
+   },
+   "vastaus": "86.5"
+  },
+  {
+   "variantti": "teho-massa",
+   "syote": {
+    "P": "1.00",
+    "t": "10.0",
+    "c": "299.8"
+   },
+   "vastaus": "9.61"
+  },
+  {
+   "variantti": "teho-massa",
+   "syote": {
+    "P": "4.50",
+    "t": "90.0",
+    "c": "299.8"
+   },
+   "vastaus": "389"
+  },
+  {
+   "variantti": "teho-massa",
+   "syote": {
+    "P": "2.20",
+    "t": "68.8",
+    "c": "299.8"
+   },
+   "vastaus": "145"
+  },
+  {
+   "variantti": "teho-aika",
+   "syote": {
+    "dm": "86.5",
+    "P": "3.00",
+    "c": "299.8"
+   },
+   "vastaus": "30.0"
+  },
+  {
+   "variantti": "teho-aika",
+   "syote": {
+    "dm": "20.0",
+    "P": "4.50",
+    "c": "299.8"
+   },
+   "vastaus": "4.62"
+  },
+  {
+   "variantti": "teho-aika",
+   "syote": {
+    "dm": "150",
+    "P": "1.10",
+    "c": "299.8"
+   },
+   "vastaus": "142"
+  },
+  {
+   "variantti": "teho-aika",
+   "syote": {
+    "dm": "79.2",
+    "P": "2.20",
+    "c": "299.8"
+   },
+   "vastaus": "37.5"
+  }
+ ]
+}

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a6c13eeb00693350
-SCOPE: delta added-exercise from 90a59599c7cac539 base 267855b7335a
+CONTENT-HASH: 2ee518fb5aeb0323
+
+Round: 1
 
 ## Blocking
 
 ## Polish
-- fy8-13-L1-09 — the closing remark (harm from ionisation, not heating) is valuable; keep it visible in the answer feedback too.
 
 ## Checked
-- Level 1: D = E/m rearranged once, values given.
-- Context links dose to a recognisable, striking fact; distractors are real slips (division, number read as energy, grams).
-- Numbers consistent with the 3-rule; solution complete.
+- Delta, dose-concept option feedback: it now separates gray (energy per mass) from sievert (weighted), and repairs the misconception without giving away the right option.
+- Delta, L2-10: tolerance 0,07 (about ±1 µSv/h) matches the stated reading precision of the graph.
+- Hash identical at start and end.

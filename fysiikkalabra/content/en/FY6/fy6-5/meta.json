@@ -19,5 +19,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sarjaankytkenta": "The same current passes through every part of a series connection.",
+    "card:fy6-rinnankytkenta": "The branches of a parallel connection have the same voltage.",
+    "card:fy6-ohmin-laki": "The voltage of a resistor is $U = RI$.",
+    "card:fy6-jannite": "Voltage is the change in energy per unit of charge."
+  }
 }

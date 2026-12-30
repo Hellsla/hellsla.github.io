@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: fe81605247093c83
+CONTENT-HASH: 85afaf21baaa585f
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md fy4-4-L2-10, Reasonableness: "about $15$ tonnes" and "$400$-tonne train" are numbers with a unit written as a word; set as $15\,\text{t}$ and $400\,\text{t}$.
-- [Minor] Conversions block: the first row starts with the quantity and the "=" is aligned a little differently from the "≈" row; acceptable, but aligning on the relation signs would read better.
+- [Minor] solutions.md, train estimate, Closer calculation: the FY1 chapter name runs into the sentence — italicise *Physics as a science and the scales of the universe*.
+- [Minor] for science: puck task now states "three significant figures like the data" for $170\,\text{g}$ and $400\,\text{m/s}^2$; confirm the reading of the integer trailing zeros is consistent with the set's other tasks.
 
 ## Checked
-- Delta: opened fy4-4-open-exercises-L2-1280-13.png and -14.png (new task L2-10: choices, reasons, feedback, conversions, estimate, closer calculation, answer, reasonableness). Display rows wrap and align; units LaTeX; no clipping. No figure shown by the task.
+- Own element captures from the current preview/en/fy4-4.html, all details open (no build or screenshot.py run); no .katex-error, page width equals viewport at 390 and 1280.
+- 390: puck solution (conversion, substitution, $68.0\,\text{N}$, Reasonableness) and train estimate (added sentence).
+- 1280: train estimate. Chains aligned, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

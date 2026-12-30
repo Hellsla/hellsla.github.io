@@ -7,7 +7,7 @@
 **Justification:** In every bounce part of the mechanical energy of the ball becomes thermal energy of the ball and the floor, and sound. Energy does not disappear, but it changes into a form from which the ball cannot get it back into motion. Conservation of energy does not require the ball to bounce back to the same height; it requires that the sum of all forms of energy stays the same.
 
 ### c)
-**Justification:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. So $15\,\text{Wh} = 15 \cdot 3600\,\text{J}$, which is $54\,000\,\text{J}$, that is, $54\,\text{kJ}$. The answer $15\,\text{kJ}$ arises if a watt-hour is mistaken for a kilojoule.
+**Justification:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. So $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, which is $43\,200\,\text{J} \approx 43\,\text{kJ}$. The answer $12\,\text{kJ}$ arises if a watt-hour is mistaken for a kilojoule.
 
 ### d)
 **Justification:** Energy is power times time: the LED lamp uses $5\,\text{W} \cdot 10\,\text{h} = 50\,\text{Wh}$ and the incandescent lamp $60\,\text{W} \cdot 1\,\text{h} = 60\,\text{Wh}$. The incandescent lamp uses more, even though it is on for only a tenth of the time. Power alone or time alone does not decide.
@@ -108,7 +108,7 @@ $$
 **Reasonableness:** About $12\,\text{kg}$ per day is of the order of a few sacks of pellets per week, which is plausible for a detached house.
 
 ### b)
-**Given:** $E_\text{useful} = 18\,000\,\text{kWh}$, $\eta = 0.90$, $H = 42.7\,\text{MJ/kg}$
+**Given:** $E_\text{useful} = 18\,000\,\text{kWh}$, $\eta = 0.90$, $H = 40.6\,\text{MJ/kg}$
 **Find:** the mass of oil and an explanation of the difference in the masses
 **Principle:** The same principle as in part a.
 **Formula:** $$
@@ -119,9 +119,9 @@ m &= \dfrac{E_\text{useful}}{\eta H}
 \end{aligned}
 $$
 **Conversions:** $E_\text{useful} = 18\,000 \cdot 3.6\,\text{MJ} = 64\,800\,\text{MJ}$
-**Substitution:** $m = \dfrac{64\,800\,\text{MJ}}{0.90 \cdot 42.7\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1690\,\text{kg}$
-**Answer:** About $1700\,\text{kg}$ of oil is needed per year. Less than half the mass of pellets is needed mainly because the heating value of oil is about $2.5$ times that of pellets. The difference in the efficiencies ($90\,\%$ and $85\,\%$) has an effect of only about $6\,\%$.
-**Reasonableness:** The ratio of the masses $\tfrac{4480}{1690} \approx 2.7$ is close to the ratio of the heating values, $2.5$, as it should be.
+**Substitution:** $m = \dfrac{64\,800\,\text{MJ}}{0.90 \cdot 40.6\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1770\,\text{kg}$
+**Answer:** About $1800\,\text{kg}$ of oil is needed per year. Less than half the mass of pellets is needed mainly because the heating value of oil is about $2.4$ times that of pellets. The difference in the efficiencies ($90\,\%$ and $85\,\%$) has an effect of only about $6\,\%$.
+**Reasonableness:** The ratio of the masses $\tfrac{4480}{1770} \approx 2.5$ is close to the ratio of the heating values, $2.4$, as it should be.
 
 ### c)
 **Given:** heat demand of the house $E_\text{useful} = 18\,000\,\text{kWh}$, efficiencies $\eta_\text{p} = 0.85$ and $\eta_\text{o} = 0.90$; emission factors $e_\text{p} = 112\,\text{g/MJ}$ and $e_\text{o} = 74\,\text{g/MJ}$
@@ -284,7 +284,7 @@ which is over $10$ times the uncertainty $40\,\text{kWh}$, and the ranges are fa
 **Reasonableness:** This is the same amount as the annual electricity consumption of about $12\,000$ detached houses, which is of the order of a large data centre.
 
 ### b)
-**Find:** where the electrical energy used by the servers ends up
+**Find:** where the electrical energy used by the servers ends up and why it is not possible to recover all of it
 **Principle:** Energy is conserved. A device that neither stores energy nor does work on its surroundings finally gives out the energy it takes in as heat.
 **Model answer:** The servers do not store energy and do not move anything significantly; processing information does not bind energy. So almost all of the electrical energy becomes heat in the circuits, and the heat has to be removed by cooling. Energy does not disappear but is transferred through the servers to the surroundings as heat. Part of the heat escapes into the air and the buildings, so not all of it can be recovered.
 
@@ -367,15 +367,12 @@ $$
 - The share is calculated from consumption, although domestic production is asked.
 - The situation at $3$ o'clock is interpreted as an import, because consumption is smaller than production.
 
-### Hyväksytään myös
-- Calculating the share from consumption, when this is stated clearly (about $55\,\%$ at $3$ o'clock, about $7\,\%$ at $18$ o'clock).
-
 ## fy2-k7
 
 ### a)
 **Find:** the energy transformations in cycling and the final form of the energy
-**Principle:** Energy is conserved and changes from one form to another. In every transformation part of the energy becomes heat.
-**Model answer:** The chemical energy of food becomes kinetic energy that turns the pedals in the muscles, but most of it, about three quarters, already becomes heat in the muscles; this is why the cyclist gets hot. The kinetic energy of the bicycle and the cyclist becomes heat in the air, the tyres and the road because of air resistance, rolling resistance and the friction of the transmission. Uphill, part of the energy is stored as potential energy, which becomes kinetic energy again downhill. Finally all the energy ends up as heat in the surroundings, but the total energy is conserved.
+**Principle:** Energy is conserved and changes from one form to another. In every transformation of this chain part of the energy becomes heat.
+**Model answer:** In the muscles, the chemical energy of food becomes kinetic energy that turns the pedals, but most of it, about three quarters, already becomes heat in the muscles; this is why the cyclist gets hot. The kinetic energy of the bicycle and the cyclist becomes heat in the air, the tyres and the road because of air resistance, rolling resistance and the friction of the transmission. Uphill, part of the energy is stored as potential energy, which becomes kinetic energy again downhill. Finally all the energy ends up as heat in the surroundings, but the total energy is conserved.
 
 ### b)
 **Given:** $P = 150\,\text{W}$, $t = 1\,\text{h}$, $\eta = 0.25$, banana $0.45\,\text{MJ}$
@@ -412,7 +409,7 @@ $$
 ### d)
 **Find:** which is more efficient in terms of energy and what a comparison of efficiencies alone overlooks
 **Principle:** The comparison must look at the whole chain from the energy source to the motion, and at the environmental effects of producing the energy.
-**Model answer:** At the level of the device the electric motor is clearly more efficient: its efficiency of $80\,\%$ is more than three times the $25\,\%$ of the muscles, so for the same distance about a third of the energy is used as electricity compared with food energy. The comparison does not, however, take into account how food and electricity are produced. Growing, processing and transporting food need energy, and the efficiency and emissions of electricity production depend on the way of production: wind electricity is almost emission-free, fossil electricity is not. In addition, the cyclist eats anyway, so the result of the comparison depends on whether his food is counted as the energy consumption of moving. In terms of energy the electric bicycle is efficient, but the best choice depends on the whole chain and the goal.
+**Model answer:** At the level of the device the electric motor is clearly more efficient: its efficiency of $80\,\%$ is more than three times the $25\,\%$ of the muscles, so the same distance needs about a third as much electrical energy as food energy. The comparison does not, however, take into account how food and electricity are produced. Growing, processing and transporting food need energy, and the efficiency and emissions of electricity production depend on the way of production: wind electricity is almost emission-free, fossil electricity is not. In addition, the cyclist eats anyway, so the result of the comparison depends on whether his food is counted as the energy consumption of moving. In terms of energy the electric bicycle is efficient, but the best choice depends on the whole chain and the goal.
 
 ### Yleisiä virheitä
 - In part b efficiency is used as a multiplier when it should be a divisor.

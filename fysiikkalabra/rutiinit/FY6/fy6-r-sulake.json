@@ -1,0 +1,294 @@
+{
+ "v": 1,
+ "id": "fy6-r-sulake",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-15"
+ ],
+ "taito": "ryhmajohdon-virta",
+ "siemen": 20262308,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 2,
+   "muuttujat": {
+    "p1": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "p2": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "p3": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keittio",
+     "alue": {
+      "p1": [
+       "801",
+       "999"
+      ],
+      "p2": [
+       "301",
+       "999"
+      ],
+      "p3": [
+       "40.0",
+       "99.0"
+      ],
+      "U": [
+       "230",
+       "230"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(p1+p2+p3)/U",
+    "yksikko": "A",
+    "sn": [
+     "p1",
+     "p2",
+     "U"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-suurin",
+     "kaava": "p1/U"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-sulake.png"
+  },
+  {
+   "id": "ylikuorma-ei",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {
+    "p1": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "p2": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "p3": {
+     "yksikko": "kW",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "koti",
+     "alue": {
+      "p1": [
+       "1.50",
+       "2.40"
+      ],
+      "p2": [
+       "1.00",
+       "2.40"
+      ],
+      "p3": [
+       "0.400",
+       "0.990"
+      ]
+     }
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "ei"
+    },
+    {
+     "id": "kylla",
+     "virhe": "ylikuorma-kylla"
+    }
+   ],
+   "rajoitteet": [
+    "(p1+p2+p3)*1000/230 <= 14"
+   ],
+   "kuva": "pics/fy6/rutiini-sulake.png",
+   "oikea": "ei"
+  },
+  {
+   "id": "ylikuorma-kylla",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {
+    "p1": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "p2": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "p3": {
+     "yksikko": "kW",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "koti",
+     "alue": {
+      "p1": [
+       "1.50",
+       "2.40"
+      ],
+      "p2": [
+       "1.00",
+       "2.40"
+      ],
+      "p3": [
+       "0.400",
+       "0.990"
+      ]
+     }
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "ei",
+     "virhe": "ylikuorma-ei"
+    },
+    {
+     "id": "kylla"
+    }
+   ],
+   "rajoitteet": [
+    "(p1+p2+p3)*1000/230 >= 18"
+   ],
+   "kuva": "pics/fy6/rutiini-sulake.png",
+   "oikea": "kylla"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "virta",
+   "syote": {
+    "p1": "850",
+    "p2": "455",
+    "p3": "75.0",
+    "U": "230"
+   },
+   "vastaus": "6.00"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "p1": "801",
+    "p2": "301",
+    "p3": "40.0",
+    "U": "230"
+   },
+   "vastaus": "4.97"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "p1": "999",
+    "p2": "999",
+    "p3": "99.0",
+    "U": "230"
+   },
+   "vastaus": "9.12"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "p1": "925",
+    "p2": "615",
+    "p3": "60.0",
+    "U": "230"
+   },
+   "vastaus": "6.96"
+  },
+  {
+   "variantti": "ylikuorma-ei",
+   "syote": {
+    "p1": "1.50",
+    "p2": "1.00",
+    "p3": "0.450"
+   },
+   "vastaus": "ei"
+  },
+  {
+   "variantti": "ylikuorma-ei",
+   "syote": {
+    "p1": "1.50",
+    "p2": "1.20",
+    "p3": "0.400"
+   },
+   "vastaus": "ei"
+  },
+  {
+   "variantti": "ylikuorma-ei",
+   "syote": {
+    "p1": "1.60",
+    "p2": "1.00",
+    "p3": "0.500"
+   },
+   "vastaus": "ei"
+  },
+  {
+   "variantti": "ylikuorma-ei",
+   "syote": {
+    "p1": "1.50",
+    "p2": "1.00",
+    "p3": "0.400"
+   },
+   "vastaus": "ei"
+  },
+  {
+   "variantti": "ylikuorma-kylla",
+   "syote": {
+    "p1": "2.00",
+    "p2": "2.10",
+    "p3": "0.600"
+   },
+   "vastaus": "kylla"
+  },
+  {
+   "variantti": "ylikuorma-kylla",
+   "syote": {
+    "p1": "2.40",
+    "p2": "2.40",
+    "p3": "0.990"
+   },
+   "vastaus": "kylla"
+  },
+  {
+   "variantti": "ylikuorma-kylla",
+   "syote": {
+    "p1": "2.20",
+    "p2": "1.80",
+    "p3": "0.500"
+   },
+   "vastaus": "kylla"
+  },
+  {
+   "variantti": "ylikuorma-kylla",
+   "syote": {
+    "p1": "1.90",
+    "p2": "2.00",
+    "p3": "0.700"
+   },
+   "vastaus": "kylla"
+  }
+ ]
+}

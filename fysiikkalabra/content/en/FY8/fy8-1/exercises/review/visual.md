@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c7c89a79e98c5ad2
+CONTENT-HASH: d1e09b2a8050e3ec
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: c7c89a79e98c5ad2
 (none)
 
 ## Checked
-- review/shots fy8-1-open-exercises-L2-1280-15.png and -16.png (task fy8-1-L2-11, choices, reasons, answer, solution blocks, reasonableness): KaTeX clean, equals signs aligned, units upright with thin space, no clipping.
-- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
+- Delta: own 390 px element captures of the built preview (en), solutions opened: fy8-1-L1-10 (387.499 nm chain, answer 387 nm, reasonableness).
+- Aligned rows; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

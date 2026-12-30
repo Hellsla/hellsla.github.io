@@ -42,5 +42,8 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-etuliite": "Etuliite kilo tarkoittaa tuhatta: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
+  }
 }

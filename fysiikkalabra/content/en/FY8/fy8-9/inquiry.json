@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "In the isotope department of a hospital a patient is given a tracer that contains radioactive technetium-$99\\text{m}$. In the morning the activity of the preparation is $740\\,\\text{MBq}$, after six hours about $370\\,\\text{MBq}$ and after another six hours about $185\\,\\text{MBq}$. The same schedule repeats every day, in every hospital. Yet the moment of decay of a single technetium nucleus is completely random: nobody can say whether it decays during the next second or only tomorrow.",
+      "text": "In the isotope department of a hospital a patient is given a tracer that contains radioactive technetium-$99\\text{m}$. In the morning the activity of the preparation is $740\\,\\text{MBq}$ and after six hours about $370\\,\\text{MBq}$. The same schedule repeats every day, in every hospital. Yet the moment of decay of a single technetium nucleus is completely random: nobody can say whether it decays during the next second or only tomorrow.",
       "question": "How can a group of randomly decaying nuclei follow such a precise schedule?"
     },
     {
@@ -59,11 +59,11 @@
         {
           "text": "About $400$, because during the second half-life half of the remaining nuclei decay.",
           "correct": true,
-          "feedback": "The values of the model support this: in series 1 there were $792$ undecayed nuclei at $20\\,\\text{s}$ and $399$ at $40\\,\\text{s}$. During every half-life the same fraction of the remaining nuclei decays, so at $40\\,\\text{s}$ about a quarter is left and at $60\\,\\text{s}$ about an eighth ($208$)."
+          "feedback": "This is exactly what happens in the model: in series 1 there were $792$ undecayed nuclei at $20\\,\\text{s}$ and $399$ at $40\\,\\text{s}$. During every half-life the same fraction of the remaining nuclei decays, so at $40\\,\\text{s}$ about a quarter is left and at $60\\,\\text{s}$ about an eighth ($208$)."
         },
         {
           "text": "None, because first one half decays and in the next half-life the other.",
-          "feedback": "The values of the model refute this: at $40\\,\\text{s}$ there were still $399$ undecayed nuclei. During the second half-life half of the *remaining* nuclei decay, that is, about $400$ nuclei, not all $800$. There are fewer and fewer decays, because there are fewer and fewer nuclei that can decay."
+          "feedback": "In the model, something different happens: at $40\\,\\text{s}$ there were still $399$ undecayed nuclei. During the second half-life half of the *remaining* nuclei decay, that is, about $400$ nuclei, not all $800$. There are fewer and fewer decays, because there are fewer and fewer nuclei that can decay."
         },
         {
           "text": "It cannot be predicted, because every nucleus decays at a random moment.",
@@ -86,19 +86,19 @@
         {
           "text": "In both about a half, but in the small sample the fraction varies more from one experiment to another.",
           "correct": true,
-          "feedback": "The values of the model support this: of $20$ nuclei the undecayed numbers were $7$, $12$, $13$, $7$ and $10$, so the fraction varied between $0.35$ and $0.65$. Of $1600$ nuclei the fraction was in every series between $0.489$ and $0.509$. The more nuclei, the smaller the relative effect of randomness."
+          "feedback": "This is exactly what happens in the model: of $20$ nuclei the undecayed numbers were $7$, $12$, $13$, $7$ and $10$, so the fraction varied between $0.35$ and $0.65$. Of $1600$ nuclei the fraction was in every series between $0.489$ and $0.509$. The more nuclei, the smaller the relative effect of randomness."
         },
         {
           "text": "In both exactly a half is undecayed every time, because the half-life is defined exactly like that.",
-          "feedback": "The values of the model refute this: of $20$ nuclei the undecayed numbers in different series were $7$, $12$, $13$, $7$ and $10$. The half-life describes the behaviour of a large group of nuclei. In a small group chance can deviate from a half by a lot."
+          "feedback": "In the model, something different happens: of $20$ nuclei the undecayed numbers in different series were $7$, $12$, $13$, $7$ and $10$. The half-life describes the behaviour of a large group of nuclei. In a small group chance can deviate from a half by a lot."
         },
         {
           "text": "The small sample decays faster, so clearly less than a half is undecayed every time.",
-          "feedback": "The values of the model refute this: in the series of $20$ nuclei the undecayed number was sometimes below and sometimes above a half ($7$, $12$, $13$ …). Every nucleus decays with the same probability regardless of how many other nuclei there are in the sample, so the half-life does not depend on the size of the sample."
+          "feedback": "In the model, something different happens: in the series of $20$ nuclei the undecayed number was sometimes below and sometimes above a half ($7$, $12$, $13$ …). Every nucleus decays with the same probability regardless of how many other nuclei there are in the sample, so the half-life does not depend on the size of the sample."
         },
         {
           "text": "The large sample decays faster, because the decaying nuclei make their neighbours decay too.",
-          "feedback": "The values of the model refute this: of the samples of $1600$ nuclei the undecayed fraction at one half-life was $0.489$–$0.509$, that is, about a half, not less. Radioactive nuclei decay independently of each other: the decay of a neighbour does not change the probability of a nucleus decaying."
+          "feedback": "In the model, something different happens: of the samples of $1600$ nuclei the undecayed fraction at one half-life was $0.489$–$0.509$, that is, about a half, not less. Radioactive nuclei decay independently of each other: the decay of a neighbour does not change the probability of a nucleus decaying."
         }
       ]
     },
@@ -259,6 +259,20 @@
       ]
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "How large a sample is enough?",
+      "prompt": "How large must a sample be for the fraction left after one half-life to differ from one half by at most a few percentage points? Plan an investigation with the simulation: decide what you change, what you keep constant and how many random draws you make. Collect the values of the model in a table and justify your answer. Also say what five draws are not enough to show.",
+      "model": "I change the number of nuclei $N_0$ and keep the half-life $20\\,\\text{s}$ and the time $t = 20\\,\\text{s}$ constant. For each number I go through all five series.\n\n| series | $N_0 = 20$ | $100$ | $400$ | $1600$ |\n| --- | --- | --- | --- | --- |\n| 1 | $7$ | $49$ | $198$ | $792$ |\n| 2 | $12$ | $51$ | $211$ | $800$ |\n| 3 | $13$ | $51$ | $200$ | $783$ |\n| 4 | $7$ | $48$ | $203$ | $815$ |\n| 5 | $10$ | $54$ | $192$ | $805$ |\n\n| $N_0$ | fraction $N : N_0$ | largest difference from one half |\n| --- | --- | --- |\n| $20$ | $0.35$–$0.65$ | $0.15$ |\n| $100$ | $0.48$–$0.54$ | $0.04$ |\n| $400$ | $0.480$–$0.528$ | $0.028$ |\n| $1600$ | $0.489$–$0.509$ | $0.011$ |\n\nThe variation decreases when there are more nuclei. In these draws $400$ nuclei were enough for the difference to be less than $3$ percentage points, and with $1600$ nuclei it was about one percentage point. With twenty nuclei the difference was as large as $15$ percentage points, so the half-life cannot be determined reliably from such a small sample. Five draws are few: a sixth one could differ more, so the result tells the order of magnitude of the variation and not an exact limit. The numbers are values of the model, not measurements.",
+      "criteria": [
+        "The variable, the constants and the number of draws have been decided.",
+        "The table has values of the model for several sample sizes.",
+        "The conclusion also says what five draws are not enough to show."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -272,9 +286,8 @@
       "model": "In experiment 1 the undecayed numbers, as values of the model, were $1600$, $792$, $399$ and $208$ at the times $0$, $20$, $40$ and $60\\,\\text{s}$: during every half-life the number halved, so after two half-lives about a quarter was left, not zero. In experiment 2, after one half-life, of $20$ nuclei $7$–$13$ were undecayed, so the fraction varied between $0.35$ and $0.65$, whereas in experiment 3 the fraction of $1600$ nuclei stayed between $0.489$ and $0.509$. Every nucleus has the same probability of decaying per unit of time, so in a given time on average the same fraction of the remaining nuclei decays. A single nucleus is unpredictable, but in a large group the random deviations are relatively small. A real sample contains for example $10^{15}$ nuclei, so the decay law holds in practice exactly.",
       "criteria": [
         "I tell with the values of the model that the number halved during every half-life and that after two half-lives about a quarter was left.",
-        "I compare the fractions of experiments 2 and 3 and state that the variation was greater in the small sample.",
-        "I explain that every nucleus has the same probability of decaying, so in a large group almost the same fraction always decays.",
-        "I call the numbers of the simulation values of the model, not measurements."
+        "I compare the fractions of experiments 2 and 3 as numbers and state that the variation was greater in the small sample.",
+        "I explain that every nucleus has the same probability of decaying, so in a large group almost the same fraction always decays."
       ]
     },
     {
@@ -292,7 +305,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the values of the model in the experiments. Then return to the question at the start: why does the activity of the technetium preparation halve every time in six hours, even though the moment of decay of a single nucleus cannot be known? What would happen if the preparation contained only ten nuclei?",
+      "prompt": "Compare your predictions with the values of the model in the experiments. Then return to the question at the start: why does the activity of the technetium preparation decrease so regularly, even though the moment of decay of a single nucleus cannot be known? What would happen if the preparation contained only ten nuclei?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -311,7 +324,6 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Find the error",
-      "optional": true,
       "prompt": "A student calculates how many technetium-$99\\text{m}$ nuclei there are in a sample whose activity is $2.0\\,\\text{MBq}$. The half-life is $6.01\\,\\text{h}$. He writes\n\n$$\\begin{aligned} \\lambda &= \\frac{1}{T_{1/2}} = \\frac{1}{6.01 \\cdot 3600\\,\\text{s}} \\\\ &= 4.62 \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}} \\end{aligned}$$\n\nand then $N = \\tfrac{A}{\\lambda} = \\tfrac{2.0 \\cdot 10^{6}\\,\\tfrac{1}{\\text{s}}}{4.62 \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}}} \\approx 4.3 \\cdot 10^{10}$.\n\nWhere is the error?",
       "choices": [
         {
@@ -350,7 +362,7 @@
         "tolerance": 0.01,
         "hints": [
           "Type or paste the time and the number of pulses into the table. From the icon in the lower left corner of the graph open the graph tools and choose **Curve Fit**.",
-          "Choose the exponential fit whose equation is $A \\cdot \\exp(-C \\cdot x) + B$ (*Natural Exponent*). Its coefficient $C$ is the decay constant $\\lambda$, and $T_{1/2} = \\tfrac{\\ln 2}{C}$.",
+          "Choose the exponential fit whose equation is $A \\cdot \\exp(-C \\cdot x) + B$ (*Natural Exponent*). Its coefficient $C$ is the decay constant $\\lambda$, and $T_{1/2} = \\tfrac{\\ln 2}{C}$. Check that the fit has the constant term $+B$: without it the pulses of the background radiation are read as slow decay and the half-life becomes too long.",
           "The fit gives $C \\approx 0.0101\\,\\tfrac{1}{\\text{s}}$. Divide the number $\\ln 2 \\approx 0.693$ by this."
         ],
         "mistakes": [
@@ -361,18 +373,40 @@
           {
             "value": 0.0101,
             "feedback": "This is the coefficient $C$ of the fit, that is, the decay constant in the unit $\\tfrac{1}{\\text{s}}$. The half-life is obtained from it: $T_{1/2} = \\tfrac{\\ln 2}{C}$."
-          },
-          {
-            "value": 71.8,
-            "feedback": "You fitted the function without the constant term $B$. Then the fit tries to explain the pulses of the background radiation as slow decay, and the half-life becomes too long. Choose the fit that has $+B$."
-          },
-          {
-            "value": 69.5,
-            "feedback": "This is the literature value of protactinium-$234\\text{m}$. In the task the half-life is determined from the data by fitting; because of randomness the result differs slightly from it. Make the fit and calculate $T_{1/2} = \\tfrac{\\ln 2}{C}$."
           }
         ],
-        "solution": "**Given:** the pulse counts of a protactinium-$234\\text{m}$ sample in periods of $10\\,\\text{s}$ at intervals of $20\\,\\text{s}$ from the time $t = 0$ to the time $t = 400\\,\\text{s}$ ($21$ points in the table), the model $y = A\\,e^{-Ct} + B$\n\n**Asked:** the half-life $T_{1/2}$ in seconds\n\n**Principle:** The number of pulses is proportional to the activity of the sample, which decreases exponentially according to the decay law, and a constant number of pulses of background radiation is added to it. That is why the model has the constant term $B$. The least-squares fit chooses the coefficients $A$, $B$ and $C$ for which the sum of the squares of the vertical deviations of the points is smallest; the coefficient $C$ is the decay constant $\\lambda$.\n\n**Reading the graph:** The points first drop steeply and level off at the end at about $5$–$15$ pulses, which is close to the background. From the result box of the fit we read $A = 376.6$, $C = 0.01013\\,\\tfrac{1}{\\text{s}}$ and $B = 5.54$ pulses in $10\\,\\text{s}$; the points are on both sides of the curve, so the model fits the data.\n\n**Formula:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, from which $C T_{1/2} = \\ln 2$ and $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Conversions:** None are needed: the time is in seconds, so $C$ is obtained in the unit $\\tfrac{1}{\\text{s}}$ and the half-life in seconds.\n\n**Substitution:** $T_{1/2} = \\dfrac{0.69315}{0.01013\\,\\tfrac{1}{\\text{s}}} = 68.45\\,\\text{s}$\n\n**Answer:** $68.4\\,\\text{s}$, three significant figures; that is enough, because owing to the randomness of decay the result of the fit can differ from the true value by a percent or two.\n\n**Reasonableness:** After the background, the number of pulses at the start is about $380 - 5 = 375$, and half of it, $188$, falls in the table between the times $60\\,\\text{s}$ ($211$) and $80\\,\\text{s}$ ($165$), that is, at about $70\\,\\text{s}$. The literature value is $1.159\\,\\text{min} = 69.5\\,\\text{s}$, and the difference is about $1.6\\,\\%$."
+        "solution": "**Given:** the pulse counts of a protactinium-$234\\text{m}$ sample in periods of $10\\,\\text{s}$ at intervals of $20\\,\\text{s}$ from the time $t = 0$ to the time $t = 400\\,\\text{s}$ ($21$ points in the table), the model $y = A\\,e^{-Ct} + B$\n\n**Asked:** the half-life $T_{1/2}$ in seconds\n\n**Principle:** The number of pulses is proportional to the activity of the sample, which decreases exponentially according to the decay law, and a constant number of pulses of background radiation is added to it. That is why the model has the constant term $B$. The least-squares fit chooses the coefficients $A$, $B$ and $C$ for which the sum of the squares of the vertical deviations of the points is smallest; the coefficient $C$ is the decay constant $\\lambda$.\n\n**Reading the graph:** The points first drop steeply and level off at the end at about $5$–$15$ pulses, which is close to the background. From the result box of the fit we read $A = 376.6$, $C = 0.01013\\,\\tfrac{1}{\\text{s}}$ and $B = 5.54$ pulses in $10\\,\\text{s}$; the points are on both sides of the curve, so the model fits the data.\n\n**Formula:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, from which $C T_{1/2} = \\ln 2$ and $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Conversions:** None are needed: the time is in seconds, so $C$ is obtained in the unit $\\tfrac{1}{\\text{s}}$ and the half-life in seconds.\n\n**Substitution:** $T_{1/2} = \\dfrac{0.69315}{0.01013\\,\\tfrac{1}{\\text{s}}} = 68.43\\,\\text{s}$\n\n**Answer:** $68.4\\,\\text{s}$, three significant figures. The last figures are not certain: owing to the randomness of decay the result of such a fit can differ from the true value by several per cent.\n\n**Reasonableness:** After subtracting the background, the number of pulses at the start is about $380 - 5 = 375$, and half of it, $188$, falls, when the background is also subtracted from the values of the table, between the times $60\\,\\text{s}$ $(211 - 5 = 206)$ and $80\\,\\text{s}$ $(165 - 5 = 160)$, that is, at about $68\\,\\text{s}$. The literature value is $1.159\\,\\text{min} = 69.5\\,\\text{s}$, and the difference is about $1.6\\,\\%$."
       }
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Apply to a new situation",
+      "prompt": "The activity of a technetium-$99\\text{m}$ preparation brought to a hospital is $1.20\\,\\text{GBq}$. The preparation can be used for imaging until its activity has fallen to $200\\,\\text{MBq}$. The half-life of technetium-$99\\text{m}$ is $6.01\\,\\text{h}$. How long can the preparation be used? Answer in hours.",
+      "answer": 15.5,
+      "unit": "h",
+      "tolerance": 0.02,
+      "hints": [
+        "Now the initial and final activities are known and the time is asked. Where in the decay law is the time?",
+        "The time is in the exponent, so first divide by $A_0$ and then take the natural logarithm: $t = T_{1/2}\\,\\tfrac{\\ln(A_0/A)}{\\ln 2}$.",
+        "$\\tfrac{A_0}{A} = \\tfrac{1200\\,\\text{MBq}}{200\\,\\text{MBq}} = 6.00$. Check the order of magnitude: $4 < 6 < 8$, so the time is between two and three half-lives."
+      ],
+      "mistakes": [
+        {
+          "value": 10.8,
+          "feedback": "You calculated $T_{1/2}\\ln(A_0/A)$. Divide by $\\ln 2$ as well: the number of half-lives is $\\tfrac{\\ln 6.00}{\\ln 2} \\approx 2.58$, not $\\ln 6.00 \\approx 1.79$."
+        },
+        {
+          "value": 36.1,
+          "feedback": "The ratio $A_0/A = 6.00$ is not the number of half-lives. Each half-life halves the activity, so the number $n$ satisfies $2^n = 6.00$."
+        },
+        {
+          "value": 10.0,
+          "feedback": "You assumed that the activity decreases steadily. In each half-life half of what is *left* disappears, not half of the original."
+        }
+      ],
+      "solution": "**Given:** initial activity $A_0 = 1.20\\,\\text{GBq}$, final activity $A = 200\\,\\text{MBq}$ and half-life $T_{1/2} = 6.01\\,\\text{h}$\n\n**Asked:** the time $t$ in hours\n\n**Principle:** The activity decreases according to the decay law, $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$. The time is in the exponent, so it is solved with a logarithm.\n\n**Formula:** $t = T_{1/2}\\,\\dfrac{\\ln(A_0/A)}{\\ln 2}$\n\n**Conversions:** $A_0 = 1.20\\,\\text{GBq} = 1200\\,\\text{MBq}$\n\n**Substitution:** $t = 6.01\\,\\text{h} \\cdot \\dfrac{\\ln 6.00}{\\ln 2} = 6.01\\,\\text{h} \\cdot 2.585 = 15.54\\,\\text{h}$\n\n**Answer:** $15.5\\,\\text{h}$, three significant figures like the activities and the half-life\n\n**Reasonableness:** Since $4 < 6 < 8$, the time is between two and three half-lives, that is, $12$–$18\\,\\text{h}$. The result is in this range."
     },
     {
       "id": "harjoitukset",
@@ -440,11 +474,11 @@
       "title": "3. Explain and transfer",
       "optional": true,
       "prompt": "Two samples contain the same number of radioactive nuclei. Sample P contains technetium-$99\\text{m}$ ($T_{1/2} = 6.01\\,\\text{h}$) and sample Q caesium-137 ($T_{1/2} = 30.1\\,\\text{a}$). Which sample has the greater activity now? Which is more active after a year? Justify with the equation $A = \\lambda N$.",
-      "model": "The technetium sample P is more active now. The number of nuclei is the same, and the activity is $A = \\lambda N$, where $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$. The half-life of technetium is about $44\\,000$ times shorter than that of caesium, so its decay constant and activity are that many times greater. During a year, however, about $1460$ half-lives pass for technetium, so practically all of its nuclei have decayed and the activity has dropped to zero. Of the caesium more than $97\\,\\%$ is left after a year, so after a year sample Q is the more active. A short half-life means strong but short-lived radiation.",
+      "model": "The technetium sample P is more active now. The number of nuclei is the same, and the activity is $A = \\lambda N$, where $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$. The half-life of technetium is about $44\\,000$ times shorter than that of caesium, so its decay constant and activity are that many times greater. During a year, however, about $1460$ half-lives pass for technetium, so practically all of its nuclei have decayed and the activity is negligibly small. Of the caesium more than $97\\,\\%$ is left after a year, so after a year sample Q is the more active. A short half-life means strong but short-lived radiation.",
       "criteria": [
         "I tell that the activity is $A = \\lambda N$ and that a shorter half-life means a greater decay constant.",
         "I conclude that with the same number of nuclei the activity of the technetium sample is greater now.",
-        "I explain that in a year hundreds of half-lives pass for technetium, so its nuclei have decayed and the caesium sample is then more active."
+        "I explain that in a year more than a thousand half-lives pass for technetium, so its nuclei have decayed and the caesium sample is then more active."
       ]
     },
     {

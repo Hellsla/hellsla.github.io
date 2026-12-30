@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 565f5925b05dbbe2
+CONTENT-HASH: f0edfc9cf231a300
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:3 — for a laser diode, "threshold" usually means the lasing threshold current — say "the voltage at which it starts to conduct", or use a violet LED (carried over from round 1, not part of this delta).
-- inquiry.json:306 (virhe, correct feedback) — "about 0.1 V lower for every LED": the data's differences are 0.06–0.12 V — "0.06–0.12 V lower", "the slope stays close to h/e" (carried over).
-- inquiry.json simulaatio `model` — "as in real LEDs" is unconditional — "as in many real LEDs" (carried over).
+- content/en/FY8/fy8-6/inquiry.json:226 — "the electron creates a photon only when this energy is approximately the energy of the photon" is stricter than the new wording elsewhere (the threshold is not sharp) — write "photons are created in large numbers only when …", as in line 416.
+- content/en/FY8/fy8-6/inquiry.json:346 — "An LED starts to emit radiation when …" has the same sharp threshold — write "The current and light of an LED grow steeply when …".
 
 ## Checked
-- Delta: lesson-answers.py `exit-1` now computes hc/(e·405 nm), so it matches the exit ticket question (violet 405 nm), not 470 nm as before. This fixes my round-1 polish item.
-- Recomputed with CODATA constants: 3.0613 V. lesson-answers.py prints 3.0617 V because it uses the rounded constants (h = 6.626e-34, e = 1.602e-19). Both round to 3.06 V, which is the exit-ticket answer, and the gap is far below the rounding.
-- The comment on the changed line is right ("hc/(e λ) ≈ 3,06 V"). The exit-ticket solution is symbolic first and uses the right units (J·m divided by C·m gives V). Its claim that a measured threshold is a little lower agrees with the theory.
-- Nothing else changed, and the delta touches no other answer key or task. The content hash was 565f5925b05dbbe2 at the start and at the end.
+- batch delta review: the threshold is now a steep rise and not a sharp limit, which is right (thermal energy of the carriers) and agrees between theory, summary, feedback and the last model answer; the slope 5.6 mA per 0.10 V fits 6.7 to 28.9 mA from 2.00 to 2.40 V. Photon energies 1.97 eV (630 nm) and 2.64 eV (470 nm) recomputed. One correct option in each changed prediction. Hash unchanged at start and end.

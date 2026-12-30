@@ -29,6 +29,7 @@ import unittest.mock as mock
 with mock.patch.object(rnd, "missing_packages", return_value=(["markdown"], [])), mock.patch.object(rnd, "shallow", return_value=False):
     check(rnd.preflight() == 1, "preflight: a missing package stops the round")
 check(rnd.import_name("Pillow") == "PIL" and rnd.import_name("numpy") == "numpy", "import_name: a package's import name, not its pip name (Pillow → PIL)")
+check(rnd.import_name("zxing-cpp") == "zxingcpp", "import_name: zxing-cpp is imported as zxingcpp")
 with mock.patch.object(rnd, "import_name", lambda n: "no_such_module_xyz"):
     check("Pillow" in rnd.missing_packages()[0], "missing_packages: a module that cannot be imported is reported")
 check(rnd.missing_packages()[0] == [] or "Pillow" not in rnd.missing_packages()[0], "missing_packages: an installed Pillow is not reported")

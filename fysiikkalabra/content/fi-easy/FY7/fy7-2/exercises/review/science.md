@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 25293e0855e68dc1
+CONTENT-HASH: 50aed9a538072523
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:253 (L2-10 Kohta c) — "Samat hiukkaset synnyttävät revontulia" is a simplification (C), as in the Finnish set: the field on the ground varies because the currents of the upper atmosphere change when particles come down, not literally because of the same particles — "Samaan aikaan yläilmakehään syöksyvät hiukkaset synnyttävät revontulia" would be exact (fi too).
+- solutions.md:187 (L3-04, principle) — $v = qBr : m$ is left where the formula step has $|q|Br : m$ — write $|q|$.
+- solutions.md:120 (L2-05, given) — $q = 1.602 · 10^{-19}$ C is given for all three ions, though path 2 is negative — write $|q|$ (unchanged text).
 
 ## Checked
-- Delta round 1: only fy7-2-L2-10 (FY7-A5) judged; hash identical at start and end.
-- Against the Finnish set (passed today) by script: answer 84, unit m, tolerance 0,02, kind, the data table and caption are identical, and every number in the task text and in the solution is the same in both languages.
-- Recomputed from the task text: $r = mv/(|q|B) = 83{,}55\,\text{m} \to 84\,\text{m}$ (two significant figures from 4,0 and 50; inside 2 %), $r/R_\text{M} = 1{,}3 \cdot 10^{-5}$, hundredfold weaker field 8,4 km, $810/1350 = 0{,}60\,\text{nT/s}$, 36 nT in a minute = 0,072 % of 50 000 nT. answers.py agrees.
-- Example table: lower threshold 200 exceeded at 20–0 (five hours), upper 400 at 21–23 (three), maximum 810 at 22. All are called invented.
-- Both source pages fetched with curl 16 Nov 2026 (HTTP 200). Aurora page: chart "Magneettinen aktiivisuus kuluneen vuorokauden aikana", R number against a lower and an upper threshold, "Kynnysarvot ovat asemakohtaisia", link to the guide, review of 16.11. 9.23 (quiet weekend, solar wind strengthening Monday and Tuesday). Guide: R describes the speed of the field's variations; divide by 1350 for nT/s; lower and upper threshold about 50 % for faint and for bright or wide auroras; statistical link, never a certain sign, short crossings without auroras, several consecutive bars a better sign; cloudiness not counted; probability grows northwards; auroral zone a ring round the magnetic pole, Lapland in it; solar wind a particle stream that causes auroras, 300–400 km/s. Every claim attributed to the source is on the pages; the solution marks its own additions (magnetosphere, city lights) as its own.
-- Physics of b) kept in the clearer language: force perpendicular to $\overline{v}$ and $\overline{B}$, no work, no force on motion along the field, helical path along the field line; uniform field over the orbit assumed and said.
-- Scope and notation as in the brief.
+- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
+- `q` → `|q|` in the force, radius, period and selector formulas: right for a charge of either sign, and the same as the lesson's $r = mv : (|q|B)$. Electron tasks now give the magnitude of the charge, which is exact.
+- Recomputed: 7.58 mm, 0.426 mT, 1.786 ns (r = 1.4215 mm), 6.46 cm, 3449 km/s, 2.05 mm/s, 22.86 MHz, 1.025 · 10⁻⁸ kg/C, 22.8 u, 1.915 · 10⁷ m/s, 3.07 · 10⁻¹³ J, 31.9 gap crossings: all agree.
+- Accelerating work stays $qU$ for positive ions: consistent.
+- Order-of-magnitude task: v = 1.027 · 10⁷ m/s, r = 5.84 cm; above √10, so 10⁻¹ m.

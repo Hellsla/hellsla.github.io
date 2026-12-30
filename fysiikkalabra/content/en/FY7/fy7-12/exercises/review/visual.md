@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 61f780b944ff6bd7
-SCOPE: delta added-exercise from ae54749381545bc8 base 267855b7335a
+CONTENT-HASH: ef94714fb315495c
 
 ## Blocking
 
 ## Polish
-- [Minor] closer calculation — "The factor 4.9" is in text font while "3" is maths; set both as maths.
+- [Minor] solutions.md fy7-12-L3-04, delay ratios A, B, C (card 12-23) — the fractions no longer overlap, but the three rows stand very close — an aligned display block would give them more air.
 
 ## Checked
-- Delta: added exercise fy7-12-L2-10 (order of magnitude), solution and feedback. Opened at full size: fy7-12-open-exercises-L2-1280-13. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Round 2 delta on own renders of a fresh preview build (the packet's shots folder was absent), solutions open, 390 px: 12-7, 12-8, 12-18 (with graph), 12-19, 12-20, 12-23, 12-24 (with figure).
+- 1280 px: the 12-23 delay ratios and the start of the answer.
+- Previous Major (overlapping fractions) is resolved: digits are separate and readable at both widths.
+- Changed feedback answered at 390 px (12-19): renders cleanly; the other changed sentences read well; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

@@ -1,0 +1,21 @@
+{
+ "slides": {
+  "laki": {
+   "cols": "c64"
+  },
+  "melu": {
+   "cols": "c55",
+   "class": "tight"
+  },
+  "torjunta": {
+   "cols": "c28"
+  },
+  "kaiutin": {
+   "cols": "c55",
+   "class": "tight",
+   "side": [
+    "The efficiency is about $1\\,\\%$: an electrical power of $50\\,\\text{W}$ produces a sound power of about ${n:P:1}\\,\\text{W}$. Most of the energy becomes internal energy of the coil."
+   ]
+  }
+ }
+}

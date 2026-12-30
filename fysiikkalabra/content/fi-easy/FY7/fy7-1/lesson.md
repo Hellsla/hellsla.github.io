@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Magneetin navat
-Magneetin vaikutus on voimakkain sen päissä. Magneetin päitä sanotaan navoiksi. Ripusta sauvamagneetti langasta niin, että se voi kääntyä vapaasti. Silloin se asettuu pohjois–eteläsuuntaan. Pohjoiseen kääntyvä pää on magneetin **pohjoisnapa** $\text{N}$. Etelään kääntyvä pää on **etelänapa** $\text{S}$.
+Magneetin vaikutus on voimakkain sen päissä. Magneetin päitä sanotaan navoiksi. Ripusta sauvamagneetti langasta niin, että se voi kääntyä vapaasti. Silloin se asettuu pohjois–etelä-suuntaan. Pohjoiseen kääntyvä pää on magneetin **pohjoisnapa** $\text{N}$. Etelään kääntyvä pää on **etelänapa** $\text{S}$.
 
 Kahden magneetin samannimiset navat hylkivät toisiaan. Erinimiset navat vetävät toisiaan puoleensa. Magneetit vaikuttavat toisiinsa myös silloin, kun ne eivät kosketa toisiaan. Vaikutus heikkenee nopeasti, kun magneetit siirtyvät kauemmas toisistaan.
 
@@ -83,7 +83,7 @@ Tuo rautakappale magneetin lähelle. Magneetin kenttä kääntää alkeisalueide
 
 Pehmeä rauta menettää magnetoitumisensa lähes kokonaan, kun magneetti viedään pois. Kovassa teräksessä ja neodyymimagneetin seoksessa alkeisalueet jäävät järjestykseen. Niistä tehdään **kestomagneetteja**.
 
-Kuumenna rautaa riittävän kuumaksi, raudalla noin $770\,{}^\circ\text{C}$:n lämpötilaan. Silloin alkeisalueiden järjestys menee sekaisin, ja ferromagnetismi katoaa.
+Aine voidaan kuumentaa hyvin kuumaksi, rauta noin $770\,{}^\circ\text{C}$:n lämpötilaan. Silloin alkeisalueiden järjestys menee sekaisin, ja ferromagnetismi katoaa.
 
 <svg data-fig="domains" viewBox="0 0 600 340" role="img" aria-label="Periaatekuva, ei mittakaavassa: rautakappaleen alkeisalueet. Vasemmalla on magnetoimaton rauta. Sen alkeisalueiden magneettiset suunnat, valkoiset nuolet, osoittavat eri suuntiin, joten niiden vaikutukset kumoavat toisensa. Oikealla rautakappaleen viereen on tuotu magneetti pohjoisnapa N edellä. Magneetin kenttä kääntää alkeisalueet ja kasvattaa niitä, joilla on kentän suunta. Lähes kaikki nuolet osoittavat magneetista poispäin. Rauta on magnetoitunut: sen magneetin puoleinen pää on etelänapa S, ja magneetti vetää sitä." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-1-domains.webp" x="0" y="-1.2" width="600" height="347.5" preserveAspectRatio="none"/>

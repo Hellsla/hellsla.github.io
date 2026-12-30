@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 94ec7083fba52991
+CONTENT-HASH: f7951672c22b36e7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: `exact: true` on L1-01, L1-08, L2-02, L3-01 and L3-02 (unit kpl).
-- I recomputed all five. 2n² = 50 for n = 5. A 4f subshell holds 2·7 = 14. Argon's outer shell holds 3s² 3p⁶ = 8. L3-02: 3p half full gives 2 + 2 + 6 + 2 + 3 = 15.
-- L3-01: 97,3 nm gives 12,74 eV, so n = 3,99 → 4, and n² = 16 orbitals. The data's rounding gives a non-integer n, but the answer is an orbital count, which is exactly an integer.
-- Every answer is a count of electrons or orbitals, never a measured or rounded quantity, so an exact check is right.
-- `exact` changes only how the answer check compares; answers, units, tolerances, texts and solutions are unchanged.
-- The hash was 94ec7083fba52991 at the start and at the end.
+- Delta review: L2-04 limit recomputed 364,705 nm; a 365 nm photon has 3,397 eV < 3,40 eV, so rounding down and the added reason are right.
+- L3-04 series limit is the same 364,70 nm and is now given as 364 nm with its reason, the same number as in L2-04 (rule B 1028).
+- String task: wavelengths 1,6, 0,80 and 0,53 m have two figures like 0,80 m and 64 m/s; the unrounded 0,5333 m is used for 120 Hz. Frequencies 40, 80 and 120 Hz recomputed.
+- 2s task: 0,90 − 0,053 of 5000 = 4235; the inner part (r < 0,106 nm) lies in the region except for the thin gap from 0,096 nm, so "käytännössä kokonaan" holds.
+- L1-06 wording only. No answer or tolerance changed. Hash the same at start and end.

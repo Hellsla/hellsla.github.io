@@ -1,0 +1,338 @@
+{
+  "level1": [
+    {
+      "id": "ke1-7-L1-01",
+      "level": 1,
+      "text": "Calculate the molar mass of carbon dioxide $\\ce{CO2}$. Give your answer in $\\text{g/mol}$.",
+      "answer": 44.01,
+      "unit": "g/mol",
+      "tolerance": 0.005,
+      "core": true
+    },
+    {
+      "id": "ke1-7-L1-02",
+      "level": 1,
+      "text": "The picture is a model of oxygen gas. What is the molar mass of oxygen gas?",
+      "answer": "$32.00\\,\\text{g/mol}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$16.00\\,\\text{g/mol}$",
+          "feedback": "This is the molar mass of oxygen atoms. In gaseous oxygen the particle is a two-atom molecule."
+        },
+        {
+          "text": "$32.00\\,\\text{g/mol}$",
+          "feedback": "Correct: the molecule has two oxygen atoms, so: $$\\begin{aligned} M(\\ce{O2}) &= 2 \\cdot M(\\ce{O}) \\\\ &= 2 \\cdot 16.00\\,\\text{g/mol} \\\\ &= 32.00\\,\\text{g/mol} \\end{aligned}$$",
+          "correct": true
+        },
+        {
+          "text": "$8.00\\,\\text{g/mol}$",
+          "feedback": "The molar mass is not halved in a molecule. The masses of the two atoms are added."
+        },
+        {
+          "text": "$6.022 \\cdot 10^{23}\\,\\text{g/mol}$",
+          "feedback": "This is the value of the Avogadro constant, which is a number, not a mass."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "figure": "ke1-7/happi"
+    },
+    {
+      "id": "ke1-7-L1-03",
+      "level": 1,
+      "text": "A crumpled ball of aluminium foil is on the scales. What is the amount of substance of aluminium in the ball?",
+      "answer": 2.0,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "core": true,
+      "figure": "ke1-7/folio",
+      "hints": [
+        "Read the mass from the display. The molar mass of aluminium is in the table."
+      ]
+    },
+    {
+      "id": "ke1-7-L1-04",
+      "level": 1,
+      "text": "You need $0.250\\,\\text{mol}$ of calcium carbonate $\\ce{CaCO3}$. How many grams do you weigh out?",
+      "answer": 25.0,
+      "unit": "g",
+      "tolerance": 0.02
+    },
+    {
+      "id": "ke1-7-L1-05",
+      "level": 1,
+      "text": "A sample contains $0.30\\,\\text{mol}$ of water. How many water molecules does it contain?",
+      "answer": 1.8e+23,
+      "unit": "",
+      "tolerance": 0.03,
+      "core": true
+    },
+    {
+      "id": "ke1-7-L1-06",
+      "level": 1,
+      "text": "The formula of sucrose is $\\ce{C12H22O11}$. How many atoms are in one sucrose molecule?",
+      "answer": 45,
+      "unit": "",
+      "tolerance": 0.01
+    },
+    {
+      "id": "ke1-7-L1-07",
+      "level": 1,
+      "text": "What is the unit of molar mass?",
+      "answer": "$\\text{g/mol}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$\\text{mol}$",
+          "feedback": "The mole is the unit of amount of substance. Molar mass gives the mass per mole."
+        },
+        {
+          "text": "$\\text{g/mol}$",
+          "feedback": "Correct: molar mass is the mass of one mole, grams per mole.",
+          "correct": true
+        },
+        {
+          "text": "$\\text{mol/g}$",
+          "feedback": "The ratio is the wrong way round: mass is divided by amount of substance, not the other way."
+        },
+        {
+          "text": "$\\text{g}$",
+          "feedback": "The gram is a unit of mass. Molar mass is mass per mole."
+        }
+      ],
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-7-L1-08",
+      "level": 1,
+      "text": "Which statement describes the mole correctly?",
+      "answer": "The mole is the unit of amount of substance: a fixed number of particles.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The mole is the unit of amount of substance: a fixed number of particles.",
+          "feedback": "Correct. $1\\,\\text{mol}$ is $6.022 \\cdot 10^{23}$ particles.",
+          "correct": true
+        },
+        {
+          "text": "A mole is a molecule made of two or more atoms.",
+          "feedback": "A molecule is a particle. A mole is an agreed number of such particles."
+        },
+        {
+          "text": "The mole is a unit of mass that is the same for all substances.",
+          "feedback": "The mass of one mole depends on the substance: it is the molar mass."
+        },
+        {
+          "text": "The mole is a unit of volume for liquids and gases.",
+          "feedback": "Volume is measured in litres or cubic metres. The mole gives the number of particles."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-7-L2-01",
+      "level": 2,
+      "text": "How many grams of water contain $1.20 \\cdot 10^{24}$ molecules?",
+      "answer": 35.9,
+      "unit": "g",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "First find the amount of substance from the number of molecules, then the mass."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-02",
+      "level": 2,
+      "text": "A vitamin C tablet contains $250\\,\\text{mg}$ of ascorbic acid $\\ce{C6H8O6}$. How many ascorbic acid molecules are in the tablet?",
+      "answer": 8.55e+20,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "First convert the mass to grams."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-03",
+      "level": 2,
+      "text": "The scales hold water and dry ice, that is, solid carbon dioxide. The masses of the containers have already been subtracted from the readings. How many times more molecules are there in the water sample?",
+      "answer": 2.44,
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning"
+      ],
+      "core": true,
+      "figure": "ke1-7/kaksi-vaakaa",
+      "hints": [
+        "When the masses are the same, the ratio of the amounts of substance depends only on the molar masses."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-04",
+      "level": 2,
+      "text": "The picture shows one formula unit of calcium hydroxide. How many oxygen atoms are there in $14.8\\,\\text{g}$ of calcium hydroxide?",
+      "answer": 2.41e+23,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "figure": "ke1-7/caoh2",
+      "hints": [
+        "Count from the ions in the picture how many oxygen atoms one formula unit contains."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-05",
+      "level": 2,
+      "text": "Blue copper sulfate is the hydrated substance $\\ce{CuSO4.5H2O}$. How many moles of water are in $12.5\\,\\text{g}$ of it?",
+      "answer": 0.25,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "There are five water molecules per formula unit, and their mass is part of the molar mass."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-06",
+      "level": 2,
+      "text": "The picture shows a food label of a ready meal (example). What is the amount of substance of table salt $\\ce{NaCl}$ in one portion?",
+      "answer": 0.031,
+      "unit": "mol",
+      "tolerance": 0.03,
+      "kind": [
+        "data"
+      ],
+      "core": true,
+      "figure": "ke1-7/suolapakkaus",
+      "hints": [
+        "First calculate how many grams of salt one portion contains."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-07",
+      "level": 2,
+      "text": "A student calculated the molar mass of aluminium sulfate $\\ce{Al2(SO4)3}$ as shown below. Find the mistake and calculate the correct molar mass. $$\\begin{aligned} &M(\\ce{Al2(SO4)3}) \\\\ &= 2 \\cdot 26.98\\,\\text{g/mol} \\\\ &\\quad + 32.06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16.00\\,\\text{g/mol} \\\\ &= 150.02\\,\\text{g/mol} \\end{aligned}$$",
+      "answer": 342.14,
+      "unit": "g/mol",
+      "tolerance": 0.005,
+      "kind": [
+        "error"
+      ],
+      "core": true,
+      "hints": [
+        "The subscript after the brackets applies to all the atoms inside them."
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-7-L3-01",
+      "level": 3,
+      "text": "In a sample of an element, the amount of substance of the atoms is $0.150\\,\\text{mol}$ and the mass of the sample is $8.38\\,\\text{g}$. Identify the element with the periodic table. Give the molar mass as your answer.",
+      "answer": 55.9,
+      "unit": "g/mol",
+      "tolerance": 0.01,
+      "kind": [
+        "reasoning"
+      ],
+      "hints": [
+        "Work out the mass of one mole and find the element with that value."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-02",
+      "level": 3,
+      "text": "Imagine one mole of rice grains. One grain weighs about $25\\,\\text{mg}$. What would the total mass of all the grains be? Give your answer in kilograms.",
+      "answer": 1.5e+19,
+      "unit": "kg",
+      "tolerance": 0.04,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "hints": [
+        "One mole of grains is $N_\\mathrm{A}$ grains."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-03",
+      "level": 3,
+      "text": "You want to estimate how many molecules one drop of water contains, using a dropper bottle and kitchen scales that show mass to the nearest $0.1\\,\\text{g}$. a) Justify why $100$ drops are weighed rather than one, and explain how the mass of the container is taken into account. b) Example data: the mass of $100$ drops is $4.5\\,\\text{g}$. How many molecules are in one drop? Write the answer to part b in the box.",
+      "answer": 1.5e+21,
+      "unit": "",
+      "tolerance": 0.03,
+      "kind": [
+        "experiment",
+        "model"
+      ],
+      "hints": [
+        "Think about how small a mass the scales can show."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-04",
+      "level": 3,
+      "text": "The graph shows the mass of samples of a metal as a function of the amount of substance. The samples are aluminium, iron or copper. Find the molar mass from the graph and decide which metal it is. Give the molar mass.",
+      "answer": 63,
+      "unit": "g/mol",
+      "tolerance": 0.04,
+      "figure": "ke1-7/mn-kuvaaja",
+      "kind": [
+        "graph",
+        "data"
+      ],
+      "hints": [
+        "The slope $\\Delta m/\\Delta n$ of the line is the molar mass."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-05",
+      "level": 3,
+      "text": "The table gives data on two made-up iron supplements. Which one contains more iron per tablet? Justify by calculating the mass of iron in each. Write the larger mass of iron in the box. The comparison is a calculation exercise, not dosing advice.",
+      "answer": 36.8,
+      "unit": "mg",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "data": {
+        "caption": "Iron supplements (example data)",
+        "columns": [
+          "Product",
+          "Iron compound",
+          "Compound (mg)"
+        ],
+        "rows": [
+          [
+            "A",
+            "$\\ce{FeSO4}$",
+            "100"
+          ],
+          [
+            "B",
+            "$\\ce{FeC4H2O4}$",
+            "100"
+          ]
+        ]
+      },
+      "hints": [
+        "One mole of either compound contains one mole of iron."
+      ]
+    }
+  ]
+}

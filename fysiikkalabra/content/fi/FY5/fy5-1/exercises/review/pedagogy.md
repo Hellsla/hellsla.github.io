@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 93d3c3e0471d2a02
-none
+CONTENT-HASH: 699efa377610c9b7
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+none
 
 ## Checked
-- The only change is the Kaava step of the wrench error-analysis task (solutions.md): it now defines d (measured length) and e (distance from the edge to the axis) before r = d - e. This repairs my earlier Polish 1.
-- The definition sits in the same step as the equations, before any number, so a student who could not solve the task can follow r = d - e, M = Fr, M = F(d - e) in order.
-- Sijoitus and Vastaus are unchanged and use the same numbers (0,270 m, 0,030 m, 90 N, 21,6 Nm), so the Kaava, the Sijoitus and the Periaate still agree.
-- Finnish is correct and in plain style: "Olkoon d mitattu pituus ja e matka reunasta akselille."
-- The rest of the set, and the earlier PASS, are unaffected. Text only.
+- Delta only: L2-04 tolerance 0.025 around 235,9 accepts 231 N and 240 N and rejects 230 N, matching the solution's 'at least' answer 2,4·10² N.
+- L3-01 added remark that 500 N is read with three figures is clear and explains the 75,8 Nm precision.
+- Lesson and captures not needed for this change.

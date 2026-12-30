@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0ec402d6d106dd02
-SCOPE: delta added-exercise from d6e6786768630175 base 16be6589b711
+CONTENT-HASH: c74c4eba4ccdf53b
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md, fy2-7-L2-06 Järkevyys (about line 182) — "häviöteho pienenee $256$. osaan" reads like a sentence break — write "kahdessadasviideskymmenesosaan" or "$256$ kertaa pienemmäksi".
+- [Minor] solutions.md:385 (fy2-7-L2-11) — "parikymmentä gigajoulea (noin $16\,\text{GJ}$)" is loose — write "toistakymmentä gigajoulea".
 
 ## Checked
-- fy2-7-open-exercises-L2-1280-14.png (fy2-7-L2-11 Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys): the earlier "Joulut ovat pieniä" is now "Joule on pieni yksikkö … gigajoulea"; formulas set correctly, no clipping. Task text and feedback read from the packet; set still reads as one.
+- Delta: own 390 px captures with solutions open: fy2-7-L2-06 (7-15, re-broken chains aligned and fit), L2-11 (7-20); no overflow or KaTeX errors.
+- L2-10 "luottaminen" judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

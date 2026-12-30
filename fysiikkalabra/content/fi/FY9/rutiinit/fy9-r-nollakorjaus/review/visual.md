@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8565149cd7f2a676
+CONTENT-HASH: b477e747119b5aea
+Round: 1
 
 ## Blocking
-None. Round 1 items fixed: fi-easy heading
+None.
 
 ## Polish
-- [Minor] Round 1 Polish items remain as noted in the earlier report; none blocks.
+None.
 
 ## Checked
-- Round 2 delta: grep of fi-easy text (heading "Onko järkevä?" without the stray period), fi-easy changed ranges. Not rendered (FY9 page not built). Hash at start and end the same.
+- Captures fi, en, fi-easy for fy9-r-nollakorjaus (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- Chocolate-bar sentence rendered in en (114 g correct); fi and fi-easy wording checked in the diff. fi and fi-easy captures show other variants.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 5 · accessibility 5

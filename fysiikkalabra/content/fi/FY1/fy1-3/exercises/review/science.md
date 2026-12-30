@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: dccbd87dc1a4a46f
-SCOPE: delta added-exercise from a36991c6e4d21630 base a8afc1694213
+CONTENT-HASH: 16d9eb5af57dc454
 
 ## Blocking
+(none)
 
 ## Polish
-- content/fi/FY1/fy1-3/exercises/solutions.md (fy1-3-L1-10, Oletukset) — The "Tarkistus" sentence with the MAFY density $998{,}2\,\text{kg/m}^3$ brings density back into the solution, although the task now gives $1\,\text{kg}$ per litre. answers.py also still computes with $\rho$ instead of $1\,\text{kg/l}$. Both are harmless, since they give the same order of magnitude. Dropping the sentence would keep the solution inside this chapter.
-- exercises.json:209 (L1-10) — "Yksi litra vettä painaa noin $1\,\text{kg}$" uses everyday wording for mass. "on massaltaan noin $1\,\text{kg}$" would match the question, which asks for "massa".
+- figure fy1-3/pendulum-dots (repeated) — the axis numbers show 12 and 13 but the description says 12,0 and 13,0 — draw them with one decimal.
 
 ## Checked
-- Round-1 blocking finding is fixed. The task gives the relation "1 litra ≈ 1 kg", and the solution works from $m = V\cdot1\,\text{kg/l}$ with no density. The task is now inside this chapter's scope.
-- The $10^{0}$ and $10^{1}$ feedbacks now name the error: one litre, or one bucket, taken as the whole tub. Each computes the consequence (150 kg).
-- Recomputed: $V = 150\,\textsf{l}$ gives $m = 150\,\text{kg} = 1{,}5\cdot10^{2}\,\text{kg}$, so $10^{2}$; R1 holds (mantissa 1,5). The extremes 100 l and 250 l give 100 kg and 250 kg, both $10^{2}$, and 300 l would also give $10^{2}$ (R2). answers.py runs and its assert holds.
-- The $10^{4}$ distractor: $10\,\text{m}^3 = 10\,000\,\textsf{l}$ gives $10^{4}\,\text{kg}$, and $150\,\textsf{l} = 0{,}150\,\text{m}^3$. Both are right. The assumed range of 100…250 l for a full tub is defensible.
-- Exactly one option is correct. Units and conversions are right.
-- The 360 px layout passed in the deterministic checks.
+- Delta review of the diff in the packet; every answer and mistake value it touches was recomputed from the task text.
+- L1-03: 12,9 − 12,2 = 0,7 s, half 0,35 s. L1-04: 36,4 − 0,9 = 35,5 g; adding gives 37,3 g.
+- L2-01: mean 1,865 s; half-range 4,83 %, whole range 9,65 %.
+- L2-03: mean 12,4 cm; the unconverted mean (12,4 + 0,125 + 123) : 3 = 45,175.
+- L2-05: the field now asks for the mean of one revolution, 1,82 s, which matches the answer.
+- L2-06: half-range 0,55 ml ≈ 0,6 ml follows the lesson's one-figure rule; the comparison 0,15 < 0,55 stands.
+- L2-07: 20 s : 1,5 s = 13,3, so 14; 13 gives 1,03 %, above the limit, as its feedback implies.
+- L3-01: −0,06 : 3,50 = −1,714 %; adding the delays gives −0,30 : 3,74 = −8,02 %. L3-02: 500 µm : 250 = 2,0 µm.
+- L3-05: gap 2,69 − 2,65 = 0,04 g/cm³, difference of the results 0,14.
+- Hash the same at the start and the end.

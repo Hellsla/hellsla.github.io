@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8527ec9d491968b6
-SCOPE: delta added-exercise from 92e799ac9ec2be47 base 267855b7335a
+CONTENT-HASH: 5706573d7f5a6062
 
 ## Blocking
 
 ## Polish
-- [Minor] none worth noting.
 
 ## Checked
-- Delta: added exercise fy7-9-L1-10 (order of magnitude), solution and feedback. Opened at full size: fy7-9-open-exercises-1280-9. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Delta: own 390 px renders of the current preview, solutions open: 9-6 (L1-06), 9-16 (L2-06), 9-17 (L2-07).
+- Corrected-option feedback answered at 390 px (L1-10, 10⁻⁵ m): renders cleanly.
+- Changed sentences read well; chains aligned, table intact, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

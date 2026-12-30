@@ -129,7 +129,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$ and then $\lambda_\text{max} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5.4468 \cdot 10^{-19}\,\text{J}} = 3.6470 \cdot 10^{-7}\,\text{m} = 364.70\,\text{nm}$
-**Answer:** $365\,\text{nm}$, three significant figures like the energy $13.6\,\text{eV}$.
+**Answer:** $364\,\text{nm}$. The question is the greatest wavelength that works, so $364.70\,\text{nm}$ is rounded down: a photon of $365\,\text{nm}$, for example, would no longer have enough energy. Three significant figures like the energy $13.6\,\text{eV}$.
 **Reasonableness:** The energy $3.4\,\text{eV}$ is slightly above the energy of a photon of violet light, so the wavelength is just outside the visible range, in the ultraviolet (UVA). Visible light with a longer wavelength does not release an electron from the shell $n = 2$.
 
 ## fy8-5-L3-01
@@ -211,7 +211,7 @@ A spherical surface is not acceptable, because the measurement results scatter o
 **Principle:** According to the probability interpretation, the wave does not tell the position of a particle but how probably the particle is detected at each place. A single measurement gives one random result, and the distribution becomes visible only from many measurements.
 **Model answer:** The cloud describes the distribution of the measurement results: there are the most points where the electron is most probably detected, so the cloud is densest near the nucleus. Each point is a separate measurement result independent of the others, so the points are not the route of the electron.
 
-The blurring explanation is not acceptable, because each measurement finds the electron precisely at one place, and the cloud arises only as the results accumulate. The electron does not break into pieces either, but in each measurement a whole electron is detected.
+Noise in the measuring device is not an acceptable explanation, because every dot is an equally valid measurement result, and the cloud arises only as the results accumulate. The electron does not break into pieces either, but in each measurement a whole electron is detected.
 
 ## fy8-5-L1-08
 **Given:** subshell $4\text{f}$; the f subshell has seven orbitals; at most two electrons in an orbital
@@ -250,7 +250,7 @@ If the states are ordered by the absolute value of the energy, the order is turn
 ## fy8-5-L2-05
 **Given:** measurements $N = 400$; class width $0.05\,\text{nm}$; counts $k$ of the classes: $118$, $171$, $79$, $23$, $7$ and $2$; radius of the $90\,\%$ boundary $0.14\,\text{nm}$
 **Find:** a) the most common class, b) the share $P$ of the measurements that land at a distance of less than $0.10\,\text{nm}$, as a percentage, c) whether the data fits the $90\,\%$ boundary
-**Principle:** The probability is estimated as the share of the measurements that land in the region out of all the measurements, $P \approx \tfrac{k}{N}$. The first two classes belong to less than $0.10\,\text{nm}$. The $90\,\%$ boundary is the distance inside which $90\,\%$ of the measurements land.
+**Principle:** The probability is estimated as the share of the measurements that land in the region out of all the measurements, $P \approx \tfrac{k}{N}$. The first two classes cover the distances below $0.10\,\text{nm}$. The $90\,\%$ boundary is the distance inside which $90\,\%$ of the measurements land.
 **Reading the graph:** The counts of the classes are read from the table: in the classes $0.00$–$0.05\,\text{nm}$ and $0.05$–$0.10\,\text{nm}$ there are $118$ and $171$ measurements. The class $0.05$–$0.10\,\text{nm}$ is the most common, because it has the greatest count, $171$.
 **Formula:** $P = \dfrac{k}{N}$, where $k$ is the sum of the measurements that land in the region
 **Conversions:** The share is converted to a percentage by multiplying by one hundred: $1 = 100\,\%$.
@@ -295,15 +295,15 @@ $$
 
 **Conversions:** None are needed, because the length is in metres and the speed in $\text{m/s}$.
 
-**Substitution:** a) In the state $m = 1$ the wavelength is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{1} = 1.60\,\text{m}$, in the state $m = 2$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{2} = 0.80\,\text{m}$ and in the state $m = 3$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{3} = 0.533\,\text{m}$. b) In the state $m = 1$ the frequency is $f_1 = \dfrac{64\,\text{m/s}}{1.60\,\text{m}} = 40\,\text{Hz}$, in the state $m = 2$ it is $f_2 = \dfrac{64\,\text{m/s}}{0.80\,\text{m}} = 80\,\text{Hz}$ and in the state $m = 3$ (two nodes) it is $f_3 = \dfrac{64\,\text{m/s}}{0.5333\,\text{m}} = 120\,\text{Hz}$.
+**Substitution:** a) In the state $m = 1$ the wavelength is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{1} = 1.6\,\text{m}$, in the state $m = 2$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{2} = 0.80\,\text{m}$ and in the state $m = 3$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{3} = 0.53\,\text{m}$. b) In the state $m = 1$ the frequency is $f_1 = \dfrac{64\,\text{m/s}}{1.6\,\text{m}} = 40\,\text{Hz}$, in the state $m = 2$ it is $f_2 = \dfrac{64\,\text{m/s}}{0.80\,\text{m}} = 80\,\text{Hz}$ and in the state $m = 3$ (two nodes) it is $f_3 = \dfrac{64\,\text{m/s}}{0.5333\,\text{m}} = 120\,\text{Hz}$.
 
 **Answer:** the frequency of the state with two nodes is $120\,\text{Hz}$, two significant figures like the speed $64\,\text{m/s}$.
 
-a) The wavelengths are $1.60\,\text{m}$, $0.80\,\text{m}$ and $0.533\,\text{m}$.
+a) The wavelengths are $1.6\,\text{m}$, $0.80\,\text{m}$ and $0.53\,\text{m}$.
 
 b) The frequencies are $40\,\text{Hz}$, $80\,\text{Hz}$ and $120\,\text{Hz}$.
 
-c) As the number of nodes increases, more antinodes fit on the string, so the wavelength gets shorter and the frequency grows: the wavelengths $1.60\,\text{m}$, $0.80\,\text{m}$ and $0.533\,\text{m}$ give the frequencies $40\,\text{Hz}$, $80\,\text{Hz}$ and $120\,\text{Hz}$.
+c) As the number of nodes increases, more antinodes fit on the string, so the wavelength gets shorter and the frequency grows: the wavelengths $1.6\,\text{m}$, $0.80\,\text{m}$ and $0.53\,\text{m}$ give the frequencies $40\,\text{Hz}$, $80\,\text{Hz}$ and $120\,\text{Hz}$.
 
 The state of the electron in an atom is also described by a standing wave, so only certain wave shapes are possible and the energy is quantised. In the hydrogen atom, the more nodes, the greater the energy, just as on a string the more nodes, the higher the frequency.
 
@@ -360,7 +360,7 @@ c) the slope is $13.6\,\text{eV}$, and it is the constant of the energy-level fo
 
 d) about $397\,\text{nm}$.
 
-**Reasonableness:** The slope $13.6\,\text{eV}$ equals the constant of the energy-level formula, and the line passes through the origin, as $E_\text{f} = 13.6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ requires. The predicted wavelength $397\,\text{nm}$ is shorter than $410.6\,\text{nm}$ of the fourth line, and the lines get closer together towards the limit where $n \to \infty$: then $E_\text{f} = \tfrac{13.6\,\text{eV}}{4} = 3.40\,\text{eV}$ and $\lambda = 365\,\text{nm}$.
+**Reasonableness:** The slope $13.6\,\text{eV}$ equals the constant of the energy-level formula, and the line passes through the origin, as $E_\text{f} = 13.6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ requires. The predicted wavelength $397\,\text{nm}$ is shorter than $410.6\,\text{nm}$ of the fourth line, and the lines get closer together towards the limit where $n \to \infty$: then $E_\text{f} = \tfrac{13.6\,\text{eV}}{4} = 3.40\,\text{eV}$ and $\lambda = 364\,\text{nm}$. The limit $364.70\,\text{nm}$ is rounded down, like the greatest wavelength of a photon that removes an electron from the shell $n = 2$.
 
 The lines are separate, because the allowed states of the electron are standing waves and the energy is quantised.
 
@@ -413,7 +413,7 @@ The ionisation limit $241\,\text{nm}$ is ultraviolet, as it should be.
 **Principle:** An orbital is the probability distribution given by the electron's wave function. At a node the wave is zero, so the probability of finding the electron there is zero. The greatest number of electrons in a subshell is the number of orbitals times two, because an orbital holds at most two electrons (Pauli exclusion principle).
 **Reading the graph:** In the figure $1\text{s}$ is a sphere with no node. The orbital $2\text{s}$ has a nodal sphere inside the sphere. The orbital $2\text{p}$ has two lobes and a nodal plane through the nucleus between them.
 
-The figure shows only one of the three orbitals of the $2\text{p}$ subshell, but the task says there are $3$ of them. So there are $1$ ($1\text{s}$), $1$ ($2\text{s}$) and $3$ ($2\text{p}$) orbitals.
+The figure shows only one of the three orbitals of the $2\text{p}$ subshell, but the task says there are $3$ $2\text{p}$ orbitals. So there are $1$ ($1\text{s}$), $1$ ($2\text{s}$) and $3$ ($2\text{p}$) orbitals.
 
 **Formula:** $N_\text{max} = 2 N_\text{orb}$, where $N_\text{orb}$ is the number of orbitals, for the subshells $1\text{s}$, $2\text{s}$ and $2\text{p}$ together
 

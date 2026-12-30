@@ -15,7 +15,7 @@ ITER*). Access to the CEA's Cadarache centre is separate; ask the CEA well in ad
   from the course's development environment, and its length and description were not readable. Watch it and check
   that it suits your class; the task only asks students to note greeting and leave-taking expressions. Leave it out
   if it does not fit.
-- **Changing facts:** check that WEST's 1,337-second plasma (12 February 2025) is still described correctly, and
+- **Changing facts:** check that WEST's plasma records (1,337 seconds on 12 February 2025; 2,322 seconds on 10 December 2026) are still described correctly, and
   that the ITER schedule (start of research operation 2034, 2024 baseline) is still current on iter.org.
 
 ## Timing (75 minutes)

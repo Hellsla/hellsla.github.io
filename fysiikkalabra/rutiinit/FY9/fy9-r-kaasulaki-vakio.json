@@ -1,0 +1,567 @@
+{
+ "v": 1,
+ "id": "fy9-r-kaasulaki-vakio",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kaasut"
+ ],
+ "taito": "kaasulaki-vakio",
+ "siemen": 20261605,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kl-isobaari-v",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "va": {
+     "yksikko": "L",
+     "sn": 3
+    },
+    "ta": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "tb": {
+     "yksikko": "K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilmapallo",
+     "alue": {
+      "va": [
+       "2.00",
+       "4.00"
+      ],
+      "ta": [
+       "265",
+       "285"
+      ],
+      "tb": [
+       "298",
+       "305"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "va": [
+       "0.500",
+       "2.00"
+      ],
+      "ta": [
+       "290",
+       "300"
+      ],
+      "tb": [
+       "400",
+       "600"
+      ]
+     }
+    },
+    {
+     "id": "astia",
+     "alue": {
+      "va": [
+       "5.00",
+       "20.0"
+      ],
+      "ta": [
+       "275",
+       "290"
+      ],
+      "tb": [
+       "310",
+       "340"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "va * tb / ta",
+    "yksikko": "L",
+    "sn": [
+     "va",
+     "ta",
+     "tb"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "kl-isobaari-v-kaanteinen",
+     "kaava": "va * ta / tb"
+    },
+    {
+     "id": "kl-isobaari-v-erotus",
+     "kaava": "va + tb - ta"
+    }
+   ]
+  },
+  {
+   "id": "kl-isobaari-t",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "va": {
+     "yksikko": "L",
+     "sn": 3
+    },
+    "vb": {
+     "yksikko": "L",
+     "sn": 3
+    },
+    "ta": {
+     "yksikko": "K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilmapallo",
+     "alue": {
+      "va": [
+       "3.00",
+       "3.20"
+      ],
+      "vb": [
+       "3.45",
+       "3.60"
+      ],
+      "ta": [
+       "270",
+       "285"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "va": [
+       "0.600",
+       "1.00"
+      ],
+      "vb": [
+       "1.20",
+       "1.50"
+      ],
+      "ta": [
+       "290",
+       "310"
+      ]
+     }
+    },
+    {
+     "id": "sylinteri",
+     "alue": {
+      "va": [
+       "4.00",
+       "5.00"
+      ],
+      "vb": [
+       "6.00",
+       "8.00"
+      ],
+      "ta": [
+       "290",
+       "300"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "ta * vb / va",
+    "yksikko": "K",
+    "sn": [
+     "va",
+     "vb",
+     "ta"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "kl-isobaari-t-kaanteinen",
+     "kaava": "ta * va / vb"
+    },
+    {
+     "id": "kl-isobaari-t-erotus",
+     "kaava": "ta + vb - va"
+    }
+   ]
+  },
+  {
+   "id": "kl-isokoori-p",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "pa": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "ta": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "tb": {
+     "yksikko": "K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pullo",
+     "alue": {
+      "pa": [
+       "500",
+       "800"
+      ],
+      "ta": [
+       "280",
+       "290"
+      ],
+      "tb": [
+       "310",
+       "330"
+      ]
+     }
+    },
+    {
+     "id": "rengas",
+     "alue": {
+      "pa": [
+       "300",
+       "350"
+      ],
+      "ta": [
+       "265",
+       "280"
+      ],
+      "tb": [
+       "295",
+       "320"
+      ]
+     }
+    },
+    {
+     "id": "astia",
+     "alue": {
+      "pa": [
+       "100",
+       "300"
+      ],
+      "ta": [
+       "290",
+       "300"
+      ],
+      "tb": [
+       "350",
+       "450"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "pa * tb / ta",
+    "yksikko": "kPa",
+    "sn": [
+     "pa",
+     "ta",
+     "tb"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "kl-isokoori-p-kaanteinen",
+     "kaava": "pa * ta / tb"
+    }
+   ]
+  },
+  {
+   "id": "kl-isoterminen-p",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "pa": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "va": {
+     "yksikko": "L",
+     "sn": 3
+    },
+    "vb": {
+     "yksikko": "L",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pumppu",
+     "alue": {
+      "pa": [
+       "101",
+       "101"
+      ],
+      "va": [
+       "0.500",
+       "1.00"
+      ],
+      "vb": [
+       "0.200",
+       "0.500"
+      ]
+     }
+    },
+    {
+     "id": "astia",
+     "alue": {
+      "pa": [
+       "101",
+       "101"
+      ],
+      "va": [
+       "10.0",
+       "20.0"
+      ],
+      "vb": [
+       "5.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "pa": [
+       "200",
+       "400"
+      ],
+      "va": [
+       "2.00",
+       "6.00"
+      ],
+      "vb": [
+       "8.00",
+       "12.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "pa * va / vb",
+    "yksikko": "kPa",
+    "sn": [
+     "pa",
+     "va",
+     "vb"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "kl-isoterminen-p-suora",
+     "kaava": "pa * vb / va"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kl-isobaari-v",
+   "syote": {
+    "va": "3.00",
+    "ta": "270",
+    "tb": "300"
+   },
+   "vastaus": "3.33"
+  },
+  {
+   "variantti": "kl-isobaari-v",
+   "syote": {
+    "va": "2.00",
+    "ta": "280",
+    "tb": "300"
+   },
+   "vastaus": "2.14"
+  },
+  {
+   "variantti": "kl-isobaari-v",
+   "syote": {
+    "va": "2.00",
+    "ta": "290",
+    "tb": "600"
+   },
+   "vastaus": "4.14"
+  },
+  {
+   "variantti": "kl-isobaari-v",
+   "syote": {
+    "va": "1.50",
+    "ta": "295",
+    "tb": "450"
+   },
+   "vastaus": "2.29"
+  },
+  {
+   "variantti": "kl-isobaari-v",
+   "syote": {
+    "va": "4.00",
+    "ta": "265",
+    "tb": "305"
+   },
+   "vastaus": "4.60"
+  },
+  {
+   "variantti": "kl-isobaari-t",
+   "syote": {
+    "va": "3.10",
+    "vb": "3.50",
+    "ta": "280"
+   },
+   "vastaus": "316"
+  },
+  {
+   "variantti": "kl-isobaari-t",
+   "syote": {
+    "va": "3.20",
+    "vb": "3.45",
+    "ta": "270"
+   },
+   "vastaus": "291"
+  },
+  {
+   "variantti": "kl-isobaari-t",
+   "syote": {
+    "va": "3.00",
+    "vb": "3.60",
+    "ta": "285"
+   },
+   "vastaus": "342"
+  },
+  {
+   "variantti": "kl-isobaari-t",
+   "syote": {
+    "va": "3.10",
+    "vb": "3.60",
+    "ta": "275"
+   },
+   "vastaus": "319"
+  },
+  {
+   "variantti": "kl-isobaari-t",
+   "syote": {
+    "va": "0.700",
+    "vb": "1.50",
+    "ta": "300"
+   },
+   "vastaus": "643"
+  },
+  {
+   "variantti": "kl-isobaari-t",
+   "syote": {
+    "va": "4.00",
+    "vb": "8.00",
+    "ta": "295"
+   },
+   "vastaus": "590"
+  },
+  {
+   "variantti": "kl-isokoori-p",
+   "syote": {
+    "pa": "300",
+    "ta": "280",
+    "tb": "300"
+   },
+   "vastaus": "321"
+  },
+  {
+   "variantti": "kl-isokoori-p",
+   "syote": {
+    "pa": "300",
+    "ta": "270",
+    "tb": "295"
+   },
+   "vastaus": "328"
+  },
+  {
+   "variantti": "kl-isokoori-p",
+   "syote": {
+    "pa": "800",
+    "ta": "280",
+    "tb": "330"
+   },
+   "vastaus": "943"
+  },
+  {
+   "variantti": "kl-isokoori-p",
+   "syote": {
+    "pa": "250",
+    "ta": "295",
+    "tb": "400"
+   },
+   "vastaus": "339"
+  },
+  {
+   "variantti": "kl-isoterminen-p",
+   "syote": {
+    "pa": "101",
+    "va": "1.00",
+    "vb": "0.250"
+   },
+   "vastaus": "404"
+  },
+  {
+   "variantti": "kl-isoterminen-p",
+   "syote": {
+    "pa": "101",
+    "va": "10.0",
+    "vb": "7.00"
+   },
+   "vastaus": "144"
+  },
+  {
+   "variantti": "kl-isoterminen-p",
+   "syote": {
+    "pa": "101",
+    "va": "0.950",
+    "vb": "0.200"
+   },
+   "vastaus": "480"
+  },
+  {
+   "variantti": "kl-isoterminen-p",
+   "syote": {
+    "pa": "300",
+    "va": "6.00",
+    "vb": "10.0"
+   },
+   "vastaus": "180"
+  },
+  {
+   "variantti": "kl-isoterminen-p",
+   "syote": {
+    "pa": "217",
+    "va": "3.40",
+    "vb": "11.0"
+   },
+   "vastaus": "67.1"
+  }
+ ]
+}

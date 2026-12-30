@@ -85,6 +85,8 @@ Oletetaan, että systeemiin vaikuttavien ulkoisten voimien summa on nolla tai ni
 ```
 missä $\overline{p}_1$ ja $\overline{p}_2$ ovat kappaleiden liikemäärät ennen, ja $\overline{p}_1'$ ja $\overline{p}_2'$ ovat liikemäärät jälkeen ($\text{kg}\cdot\text{m/s}$).
 
+Säilymislaki on vain yksi yhtälö. Siksi se ei yksin kerro kahta tuntematonta loppunopeutta. Esimerkki: $0{,}40\,\text{kg}$:n vaunu törmää nopeudella $0{,}60\,\text{m/s}$ samanlaiseen vaunuun, joka on levossa. Loppunopeuksien summan pitää olla $0{,}60\,\text{m/s}$. Se toteutuu esimerkiksi, kun nopeudet ovat $0$ ja $0{,}60\,\text{m/s}$, tai kun nopeudet ovat $0{,}30$ ja $0{,}30\,\text{m/s}$. Siksi tarvitaan toinen ehto. Vaunut tarttuvat yhteen, törmäys on kimmoisa tai toinen loppunopeus mitataan.
+
 Yksiulotteisessa törmäyksessä kaikki nopeudet ovat samalla suoralla. Valitaan positiivinen suunta. Silloin jokainen nopeus on luku, jolla on etumerkki. Vastakkaiseen suuntaan liikkuvan kappaleen nopeus on negatiivinen. Säilymislaki tulee muotoon
 ```latex
 \begin{aligned}

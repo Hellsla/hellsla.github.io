@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Radioaktiivisen hajoamisen satunnaisuus ja hajoamislaki: yksittäisen ytimen hajoaminen on arvaamaton, mutta suuren joukon määrä puoliintuu samassa ajassa; puoliintumisaika, hajoamisvakio $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$ ja aktiivisuus $A = \\lambda N$ sekä eksponenttifunktion sovitus pulssiaineistoon Graphical Analysis Prossa.",
+  "contribution": "Radioaktiivisen hajoamisen satunnaisuus ja hajoamislaki: yksittäisen ytimen hajoaminen on arvaamaton, mutta suuren joukon määrä puoliintuu samassa ajassa; puoliintumisaika, hajoamisvakio $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$ ja aktiivisuus $A = \\lambda N$ sekä eksponenttifunktion sovitus pulssiaineistoon Graphical Analysis Pro -ohjelmassa.",
   "learn": [
     "selittämään, miksi satunnaisesti hajoavien ytimien määrä puoliintuu aina samassa ajassa.",
     "laskemaan ytimien määrän ja aktiivisuuden hajoamislaista ja hajoamisvakion puoliintumisajasta.",
@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Sairaalan isotooppiosastolla potilaalle annetaan merkkiainetta, jossa on radioaktiivista teknetium-$99\\text{m}$:ää. Aamulla valmisteen aktiivisuus on $740\\,\\text{MBq}$, kuuden tunnin kuluttua noin $370\\,\\text{MBq}$ ja seuraavien kuuden tunnin kuluttua noin $185\\,\\text{MBq}$. Sama aikataulu toistuu joka päivä, jokaisessa sairaalassa. Silti yksittäisen teknetiumytimen hajoamishetki on täysin sattumanvarainen: kukaan ei voi sanoa, hajoaako se seuraavalla sekunnilla vai vasta huomenna.",
+      "text": "Sairaalan isotooppiosastolla potilaalle annetaan merkkiainetta, jossa on radioaktiivista teknetium-$99\\text{m}$:ää. Aamulla valmisteen aktiivisuus on $740\\,\\text{MBq}$ ja kuuden tunnin kuluttua noin $370\\,\\text{MBq}$. Sama aikataulu toistuu joka päivä, jokaisessa sairaalassa. Silti yksittäisen teknetiumytimen hajoamishetki on täysin sattumanvarainen: kukaan ei voi sanoa, hajoaako se seuraavalla sekunnilla vai vasta huomenna.",
       "question": "Miten sattumanvaraisesti hajoavien ytimien joukko voi noudattaa näin täsmällistä aikataulua?"
     },
     {
@@ -59,11 +59,11 @@
         {
           "text": "Noin $400$, koska toisen puoliintumisajan aikana hajoaa puolet jäljellä olevista ytimistä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: sarjassa 1 hajoamattomia oli $792$ hetkellä $20\\,\\text{s}$ ja $399$ hetkellä $40\\,\\text{s}$. Jokaisen puoliintumisajan aikana hajoaa sama osuus jäljellä olevista, joten $40\\,\\text{s}$:n kohdalla jäljellä on noin neljäsosa ja $60\\,\\text{s}$:n kohdalla noin kahdeksasosa ($208$)."
+          "feedback": "Mallissa käy juuri näin: sarjassa 1 hajoamattomia oli $792$ hetkellä $20\\,\\text{s}$ ja $399$ hetkellä $40\\,\\text{s}$. Jokaisen puoliintumisajan aikana hajoaa sama osuus jäljellä olevista, joten $40\\,\\text{s}$:n kohdalla jäljellä on noin neljäsosa ja $60\\,\\text{s}$:n kohdalla noin kahdeksasosa ($208$)."
         },
         {
           "text": "Ei yhtään, koska ensin hajoaa toinen puolisko ja seuraavassa puoliintumisajassa toinen.",
-          "feedback": "Mallin arvot kumoavat tämän: hetkellä $40\\,\\text{s}$ hajoamattomia oli vielä $399$. Toisen puoliintumisajan aikana hajoaa puolet *jäljellä olevista* eli noin $400$ ydintä, ei kaikkia $800$:aa. Hajoamisia on yhä vähemmän, koska hajoavia ytimiä on yhä vähemmän."
+          "feedback": "Mallissa käy toisin: hetkellä $40\\,\\text{s}$ hajoamattomia oli vielä $399$. Toisen puoliintumisajan aikana hajoaa puolet *jäljellä olevista* eli noin $400$ ydintä, ei kaikkia $800$:aa. Hajoamisia on yhä vähemmän, koska hajoavia ytimiä on yhä vähemmän."
         },
         {
           "text": "Sitä ei voi ennustaa, koska jokainen ydin hajoaa sattumanvaraisena hetkenä.",
@@ -86,19 +86,19 @@
         {
           "text": "Kummassakin noin puolet, mutta pienessä näytteessä osuus vaihtelee kokeesta toiseen enemmän.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $20$ ytimestä hajoamatta oli $7$, $12$, $13$, $7$ ja $10$ eli osuus vaihteli välillä $0{,}35$–$0{,}65$. Ytimistä $1600$ osuus oli joka sarjassa välillä $0{,}489$–$0{,}509$. Mitä enemmän ytimiä, sitä pienempi on satunnaisuuden suhteellinen vaikutus."
+          "feedback": "Mallissa käy juuri näin: $20$ ytimestä hajoamatta oli $7$, $12$, $13$, $7$ ja $10$ eli osuus vaihteli välillä $0{,}35$–$0{,}65$. Ytimistä $1600$ osuus oli joka sarjassa välillä $0{,}489$–$0{,}509$. Mitä enemmän ytimiä, sitä pienempi on satunnaisuuden suhteellinen vaikutus."
         },
         {
           "text": "Kummassakin on joka kerta hajoamatta tasan puolet, koska puoliintumisaika on määritelty juuri niin.",
-          "feedback": "Mallin arvot kumoavat tämän: $20$ ytimestä hajoamatta oli eri sarjoissa $7$, $12$, $13$, $7$ ja $10$. Puoliintumisaika kuvaa suuren ydinjoukon käyttäytymistä. Pienessä joukossa sattuma voi poiketa puolesta paljon."
+          "feedback": "Mallissa käy toisin: $20$ ytimestä hajoamatta oli eri sarjoissa $7$, $12$, $13$, $7$ ja $10$. Puoliintumisaika kuvaa suuren ydinjoukon käyttäytymistä. Pienessä joukossa sattuma voi poiketa puolesta paljon."
         },
         {
           "text": "Pieni näyte hajoaa nopeammin, joten siitä on joka kerta hajoamatta selvästi alle puolet.",
-          "feedback": "Mallin arvot kumoavat tämän: $20$ ytimen sarjoissa hajoamatta oli välillä alle ja välillä yli puolet ($7$, $12$, $13$ …). Jokainen ydin hajoaa samalla todennäköisyydellä riippumatta siitä, montako muuta ydintä näytteessä on, joten puoliintumisaika ei riipu näytteen koosta."
+          "feedback": "Mallissa käy toisin: $20$ ytimen sarjoissa hajoamatta oli välillä alle ja välillä yli puolet ($7$, $12$, $13$ …). Jokainen ydin hajoaa samalla todennäköisyydellä riippumatta siitä, montako muuta ydintä näytteessä on, joten puoliintumisaika ei riipu näytteen koosta."
         },
         {
           "text": "Suuri näyte hajoaa nopeammin, koska hajoavat ytimet saavat myös naapurinsa hajoamaan.",
-          "feedback": "Mallin arvot kumoavat tämän: $1600$ ytimen näytteistä hajoamatta oli puoliintumisajan kohdalla $0{,}489$–$0{,}509$ eli noin puolet, ei vähemmän. Radioaktiiviset ytimet hajoavat toisistaan riippumatta: naapurin hajoaminen ei muuta ytimen hajoamistodennäköisyyttä."
+          "feedback": "Mallissa käy toisin: $1600$ ytimen näytteistä hajoamatta oli puoliintumisajan kohdalla $0{,}489$–$0{,}509$ eli noin puolet, ei vähemmän. Radioaktiiviset ytimet hajoavat toisistaan riippumatta: naapurin hajoaminen ei muuta ytimen hajoamistodennäköisyyttä."
         }
       ]
     },
@@ -259,6 +259,20 @@
       ]
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kuinka suuri näyte riittää?",
+      "prompt": "Kuinka suuri näytteen on oltava, jotta yhden puoliintumisajan jälkeen jäljellä oleva osuus poikkeaa puolesta korkeintaan muutaman prosenttiyksikön? Suunnittele tutkimus simulaatiolla: päätä, mitä muutat, mitä pidät vakiona ja kuinka monta arvontaa teet. Kokoa mallin arvot taulukkoon ja perustele vastauksesi. Kerro myös, mitä viisi arvontaa ei riitä osoittamaan.",
+      "model": "Muutan ytimien määrää $N_0$ ja pidän vakiona puoliintumisajan $20\\,\\text{s}$ ja ajan $t = 20\\,\\text{s}$. Kullakin määrällä käyn läpi kaikki viisi sarjaa.\n\n| sarja | $N_0 = 20$ | $100$ | $400$ | $1600$ |\n| --- | --- | --- | --- | --- |\n| 1 | $7$ | $49$ | $198$ | $792$ |\n| 2 | $12$ | $51$ | $211$ | $800$ |\n| 3 | $13$ | $51$ | $200$ | $783$ |\n| 4 | $7$ | $48$ | $203$ | $815$ |\n| 5 | $10$ | $54$ | $192$ | $805$ |\n\n| $N_0$ | osuus $N : N_0$ | suurin poikkeama puolesta |\n| --- | --- | --- |\n| $20$ | $0{,}35$–$0{,}65$ | $0{,}15$ |\n| $100$ | $0{,}48$–$0{,}54$ | $0{,}04$ |\n| $400$ | $0{,}480$–$0{,}528$ | $0{,}028$ |\n| $1600$ | $0{,}489$–$0{,}509$ | $0{,}011$ |\n\nVaihtelu pienenee, kun ytimiä on enemmän. Näissä arvonnoissa $400$ ydintä riitti siihen, että poikkeama oli alle $3$ prosenttiyksikköä, ja $1600$ ytimellä se oli noin yhden prosenttiyksikön. Kahdellakymmenellä ytimellä poikkeama oli jopa $15$ prosenttiyksikköä, joten niin pienestä näytteestä puoliintumisaikaa ei voi määrittää luotettavasti. Viisi arvontaa on vähän: kuudes voisi poiketa enemmän, joten tulos kertoo vaihtelun suuruusluokan eikä tarkkaa rajaa. Luvut ovat mallin arvoja eivätkä mittauksia.",
+      "criteria": [
+        "Muuttuja, vakioina pidetyt suureet ja arvontojen määrä on päätetty.",
+        "Taulukossa on mallin arvot usealla näytteen koolla.",
+        "Päätelmä kertoo myös, mitä viisi arvontaa ei riitä osoittamaan."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -272,9 +286,8 @@
       "model": "Kokeessa 1 hajoamattomia oli mallin arvoina $1600$, $792$, $399$ ja $208$ hetkillä $0$, $20$, $40$ ja $60\\,\\text{s}$: jokaisen puoliintumisajan aikana määrä puolittui, joten kahden puoliintumisajan jälkeen jäljellä oli noin neljäsosa eikä nolla. Kokeessa 2 yhden puoliintumisajan jälkeen $20$ ytimestä oli hajoamatta $7$–$13$ eli osuus vaihteli välillä $0{,}35$–$0{,}65$, kun taas kokeessa 3 $1600$ ytimen osuus pysyi välillä $0{,}489$–$0{,}509$. Jokaisella ytimellä on sama hajoamistodennäköisyys aikayksikössä, joten tietyssä ajassa hajoaa keskimäärin sama osuus jäljellä olevista. Yksittäinen ydin on arvaamaton, mutta suuressa joukossa satunnaiset poikkeamat ovat suhteessa pieniä. Todellisessa näytteessä ytimiä on esimerkiksi $10^{15}$, joten hajoamislaki toteutuu käytännössä tarkasti.",
       "criteria": [
         "Kerron mallin arvoilla, että määrä puolittui jokaisen puoliintumisajan aikana ja kahden puoliintumisajan jälkeen jäljellä oli noin neljäsosa.",
-        "Vertaan kokeiden 2 ja 3 osuuksia ja totean, että pienessä näytteessä vaihtelu oli suurempi.",
-        "Selitän, että jokaisella ytimellä on sama hajoamistodennäköisyys, joten suuressa joukossa hajoaa aina lähes sama osuus.",
-        "Kutsun simulaation lukuja mallin arvoiksi enkä mittauksiksi."
+        "Vertaan kokeiden 2 ja 3 osuuksia lukuina ja totean, että pienessä näytteessä vaihtelu oli suurempi.",
+        "Selitän, että jokaisella ytimellä on sama hajoamistodennäköisyys, joten suuressa joukossa hajoaa aina lähes sama osuus."
       ]
     },
     {
@@ -292,7 +305,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus puolittuu joka kerta kuudessa tunnissa, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus pienenee niin säännöllisesti, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -311,7 +324,6 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Etsi virhe",
-      "optional": true,
       "prompt": "Opiskelija laskee, montako teknetium-$99\\text{m}$-ydintä on näytteessä, jonka aktiivisuus on $2{,}0\\,\\text{MBq}$. Puoliintumisaika on $6{,}01\\,\\text{h}$. Hän kirjoittaa\n\n$$\\begin{aligned} \\lambda &= \\frac{1}{T_{1/2}} = \\frac{1}{6{,}01 \\cdot 3600\\,\\text{s}} \\\\ &= 4{,}62 \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}} \\end{aligned}$$\n\nja sitten $N = \\tfrac{A}{\\lambda} = \\tfrac{2{,}0 \\cdot 10^{6}\\,\\tfrac{1}{\\text{s}}}{4{,}62 \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}}} \\approx 4{,}3 \\cdot 10^{10}$.\n\nMissä on virhe?",
       "choices": [
         {
@@ -341,16 +353,16 @@
       "source": "simulated",
       "source_note": "pulssimäärät on arvottu satunnaislukujen avulla mallista, jossa protaktinium-$234\\text{m}$:n puoliintumisaika on kirjallisuusarvo $1{,}159\\,\\text{min} = 69{,}5\\,\\text{s}$ (NNDC NuDat 3) ja taustasäteily $0{,}5$ pulssia sekunnissa. Aineisto ei ole mittaus.",
       "figure": "fy8-9/pa-points",
-      "text": "Koulun hajoamiskokeessa protaktinium-$234\\text{m}$ erotetaan uraaniyhdisteestä nesteeseen, ja säteilymittari laskee pulsseja $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein. Taulukon $t$ on jakson alkuhetki.\n\n| $t$ (s) | pulssia | $t$ (s) | pulssia | $t$ (s) | pulssia |\n| --- | --- | --- | --- | --- | --- |\n| $0$ | $380$ | $140$ | $104$ | $280$ | $33$ |\n| $20$ | $317$ | $160$ | $76$ | $300$ | $21$ |\n| $40$ | $257$ | $180$ | $60$ | $320$ | $24$ |\n| $60$ | $211$ | $200$ | $58$ | $340$ | $20$ |\n| $80$ | $165$ | $220$ | $43$ | $360$ | $7$ |\n| $100$ | $150$ | $240$ | $41$ | $380$ | $14$ |\n| $120$ | $113$ | $260$ | $35$ | $400$ | $12$ |\n\nVoit kopioida aineiston alla olevasta laatikosta ja liittää sen Graphical Analysis Pron taulukkoon (**Manuaalinen syöttö**).\n\n```\nt (s)\tpulssia\n0\t380\n20\t317\n40\t257\n60\t211\n80\t165\n100\t150\n120\t113\n140\t104\n160\t76\n180\t60\n200\t58\n220\t43\n240\t41\n260\t35\n280\t33\n300\t21\n320\t24\n340\t20\n360\t7\n380\t14\n400\t12\n```",
+      "text": "Koulun hajoamiskokeessa protaktinium-$234\\text{m}$ erotetaan uraaniyhdisteestä nesteeseen, ja säteilymittari laskee pulsseja $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein. Taulukon $t$ on jakson alkuhetki.\n\n| $t$ (s) | pulssia | $t$ (s) | pulssia | $t$ (s) | pulssia |\n| --- | --- | --- | --- | --- | --- |\n| $0$ | $380$ | $140$ | $104$ | $280$ | $33$ |\n| $20$ | $317$ | $160$ | $76$ | $300$ | $21$ |\n| $40$ | $257$ | $180$ | $60$ | $320$ | $24$ |\n| $60$ | $211$ | $200$ | $58$ | $340$ | $20$ |\n| $80$ | $165$ | $220$ | $43$ | $360$ | $7$ |\n| $100$ | $150$ | $240$ | $41$ | $380$ | $14$ |\n| $120$ | $113$ | $260$ | $35$ | $400$ | $12$ |\n\nVoit kopioida aineiston alla olevasta laatikosta ja liittää sen Graphical Analysis Pro -ohjelman taulukkoon (**Manuaalinen syöttö**).\n\n```\nt (s)\tpulssia\n0\t380\n20\t317\n40\t257\n60\t211\n80\t165\n100\t150\n120\t113\n140\t104\n160\t76\n180\t60\n200\t58\n220\t43\n240\t41\n260\t35\n280\t33\n300\t21\n320\t24\n340\t20\n360\t7\n380\t14\n400\t12\n```",
       "question": {
         "type": "numeric",
-        "prompt": "Sovita aineistoon Graphical Analysis Prossa funktio $y = A\\,e^{-Ct} + B$. Mikä on protaktinium-$234\\text{m}$:n puoliintumisaika sovituksen perusteella? Vastaa sekunteina.",
+        "prompt": "Sovita aineistoon Graphical Analysis Pro -ohjelmassa funktio $y = A\\,e^{-Ct} + B$. Mikä on protaktinium-$234\\text{m}$:n puoliintumisaika sovituksen perusteella? Vastaa sekunteina.",
         "answer": 68.4,
         "unit": "s",
         "tolerance": 0.01,
         "hints": [
           "Kirjoita tai liitä aika ja pulssimäärä taulukkoon. Avaa kuvaajan vasemman alakulman kuvakkeesta kuvaajatyökalut ja valitse **Käyrän sovitus**.",
-          "Valitse eksponenttisovitus, jonka yhtälö on $A \\cdot \\exp(-C \\cdot x) + B$. Sen kerroin $C$ on hajoamisvakio $\\lambda$, ja $T_{1/2} = \\tfrac{\\ln 2}{C}$.",
+          "Valitse eksponenttisovitus, jonka yhtälö on $A \\cdot \\exp(-C \\cdot x) + B$. Sen kerroin $C$ on hajoamisvakio $\\lambda$, ja $T_{1/2} = \\tfrac{\\ln 2}{C}$. Tarkista, että sovitteessa on vakiotermi $+B$: ilman sitä taustasäteilyn pulssit tulkitaan hitaaksi hajoamiseksi ja puoliintumisajasta tulee liian pitkä.",
           "Sovitus antaa $C \\approx 0{,}0101\\,\\tfrac{1}{\\text{s}}$. Jaa luku $\\ln 2 \\approx 0{,}693$ tällä."
         ],
         "mistakes": [
@@ -361,18 +373,40 @@
           {
             "value": 0.0101,
             "feedback": "Tämä on sovituksen kerroin $C$ eli hajoamisvakio yksikössä $\\tfrac{1}{\\text{s}}$. Puoliintumisaika saadaan siitä: $T_{1/2} = \\tfrac{\\ln 2}{C}$."
-          },
-          {
-            "value": 71.8,
-            "feedback": "Sovitit funktion ilman vakiotermiä $B$. Silloin sovitus yrittää selittää taustasäteilyn pulssit hitaana hajoamisena, ja puoliintumisajasta tulee liian pitkä. Valitse sovite, jossa on $+B$."
-          },
-          {
-            "value": 69.5,
-            "feedback": "Tämä on protaktinium-$234\\text{m}$:n kirjallisuusarvo. Tehtävässä puoliintumisaika määritetään aineistosta sovittamalla; satunnaisuuden vuoksi tulos poikkeaa siitä hieman. Tee sovitus ja laske $T_{1/2} = \\tfrac{\\ln 2}{C}$."
           }
         ],
-        "solution": "**Annettu:** protaktinium-$234\\text{m}$-näytteen pulssimäärät $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein hetkestä $t = 0$ hetkeen $t = 400\\,\\text{s}$ (taulukosta $21$ pistettä), malli $y = A\\,e^{-Ct} + B$\n\n**Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina\n\n**Periaate:** Pulssimäärä on verrannollinen näytteen aktiivisuuteen, joka pienenee hajoamislain mukaan eksponentiaalisesti, ja siihen lisätään taustasäteilyn vakiomäärä. Siksi malliin kuuluu vakiotermi $B$. Pienimmän neliösumman sovitus valitsee kertoimet $A$, $B$ ja $C$, joilla pisteiden pystysuorien poikkeamien neliöiden summa on pienin; kerroin $C$ on hajoamisvakio $\\lambda$.\n\n**Kuvaajan lukeminen:** Pisteet laskevat aluksi jyrkästi ja tasaantuvat lopussa noin $5$–$15$ pulssiin, joka on lähellä taustaa. Sovituksen tulosruudusta luetaan $A = 376{,}6$, $C = 0{,}01013\\,\\tfrac{1}{\\text{s}}$ ja $B = 5{,}54$ pulssia $10\\,\\text{s}$:ssa; pisteet ovat käyrän molemmin puolin, joten malli sopii aineistoon.\n\n**Kaava:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, josta $C T_{1/2} = \\ln 2$ ja $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Muunnokset:** Ei tarvita: aika on sekunteina, joten $C$ saadaan yksikössä $\\tfrac{1}{\\text{s}}$ ja puoliintumisaika sekunteina.\n\n**Sijoitus:** $T_{1/2} = \\dfrac{0{,}69315}{0{,}01013\\,\\tfrac{1}{\\text{s}}} = 68{,}45\\,\\text{s}$\n\n**Vastaus:** $68{,}4\\,\\text{s}$, kolme merkitsevää numeroa; se riittää, koska hajoamisen satunnaisuuden vuoksi sovituksen tulos voi poiketa todellisesta arvosta prosentin tai kaksi.\n\n**Järkevyys:** Taustan jälkeen pulssimäärä on alussa noin $380 - 5 = 375$, ja sen puolikas $188$ osuu taulukossa hetkien $60\\,\\text{s}$ ($211$) ja $80\\,\\text{s}$ ($165$) väliin, eli noin $70\\,\\text{s}$:n kohdalle. Kirjallisuusarvo on $1{,}159\\,\\text{min} = 69{,}5\\,\\text{s}$, ja ero on noin $1{,}6\\,\\%$."
+        "solution": "**Annettu:** protaktinium-$234\\text{m}$-näytteen pulssimäärät $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein hetkestä $t = 0$ hetkeen $t = 400\\,\\text{s}$ (taulukosta $21$ pistettä), malli $y = A\\,e^{-Ct} + B$\n\n**Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina\n\n**Periaate:** Pulssimäärä on verrannollinen näytteen aktiivisuuteen, joka pienenee hajoamislain mukaan eksponentiaalisesti, ja siihen lisätään taustasäteilyn vakiomäärä. Siksi malliin kuuluu vakiotermi $B$. Pienimmän neliösumman sovitus valitsee kertoimet $A$, $B$ ja $C$, joilla pisteiden pystysuorien poikkeamien neliöiden summa on pienin; kerroin $C$ on hajoamisvakio $\\lambda$.\n\n**Kuvaajan lukeminen:** Pisteet laskevat aluksi jyrkästi ja tasaantuvat lopussa noin $5$–$15$ pulssiin, joka on lähellä taustaa. Sovituksen tulosruudusta luetaan $A = 376{,}6$, $C = 0{,}01013\\,\\tfrac{1}{\\text{s}}$ ja $B = 5{,}54$ pulssia $10\\,\\text{s}$:ssa; pisteet ovat käyrän molemmin puolin, joten malli sopii aineistoon.\n\n**Kaava:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, josta $C T_{1/2} = \\ln 2$ ja $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Muunnokset:** Ei tarvita: aika on sekunteina, joten $C$ saadaan yksikössä $\\tfrac{1}{\\text{s}}$ ja puoliintumisaika sekunteina.\n\n**Sijoitus:** $T_{1/2} = \\dfrac{0{,}69315}{0{,}01013\\,\\tfrac{1}{\\text{s}}} = 68{,}43\\,\\text{s}$\n\n**Vastaus:** $68{,}4\\,\\text{s}$, kolme merkitsevää numeroa. Viimeiset numerot eivät ole varmoja: hajoamisen satunnaisuuden vuoksi sovituksen tulos voi poiketa todellisesta arvosta useita prosentteja.\n\n**Järkevyys:** Taustan jälkeen pulssimäärä on alussa noin $380 - 5 = 375$, ja sen puolikas $188$ osuu, kun tausta vähennetään myös taulukon luvuista, hetkien $60\\,\\text{s}$ $(211 - 5 = 206)$ ja $80\\,\\text{s}$ $(165 - 5 = 160)$ väliin, eli noin $68\\,\\text{s}$:n kohdalle. Kirjallisuusarvo on $1{,}159\\,\\text{min} = 69{,}5\\,\\text{s}$, ja ero on noin $1{,}6\\,\\%$."
       }
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Sovella uuteen tilanteeseen",
+      "prompt": "Sairaalaan tuodun teknetium-$99\\text{m}$-valmisteen aktiivisuus on $1{,}20\\,\\text{GBq}$. Valmistetta voi käyttää kuvauksiin, kunnes sen aktiivisuus on laskenut arvoon $200\\,\\text{MBq}$. Teknetium-$99\\text{m}$:n puoliintumisaika on $6{,}01\\,\\text{h}$. Kuinka kauan valmiste on käyttökelpoinen? Vastaa tunteina.",
+      "answer": 15.5,
+      "unit": "h",
+      "tolerance": 0.02,
+      "hints": [
+        "Nyt tunnetaan alku- ja loppuaktiivisuus ja kysytään aikaa. Missä kohdassa hajoamislakia aika on?",
+        "Aika on eksponentissa, joten jaa ensin $A_0$:lla ja ota sitten luonnollinen logaritmi: $t = T_{1/2}\\,\\tfrac{\\ln(A_0/A)}{\\ln 2}$.",
+        "$\\tfrac{A_0}{A} = \\tfrac{1200\\,\\text{MBq}}{200\\,\\text{MBq}} = 6{,}00$. Tarkista suuruusluokka: $4 < 6 < 8$, joten aikaa kuluu kahden ja kolmen puoliintumisajan väliltä."
+      ],
+      "mistakes": [
+        {
+          "value": 10.8,
+          "feedback": "Laskit $T_{1/2}\\ln(A_0/A)$. Jaa vielä luvulla $\\ln 2$: puoliintumisaikojen määrä on $\\tfrac{\\ln 6{,}00}{\\ln 2} \\approx 2{,}58$, ei $\\ln 6{,}00 \\approx 1{,}79$."
+        },
+        {
+          "value": 36.1,
+          "feedback": "Suhde $A_0/A = 6{,}00$ ei ole puoliintumisaikojen määrä. Jokainen puoliintumisaika puolittaa aktiivisuuden, joten määrä $n$ toteuttaa yhtälön $2^n = 6{,}00$."
+        },
+        {
+          "value": 10.0,
+          "feedback": "Oletit, että aktiivisuus pienenee tasaisesti. Jokaisessa puoliintumisajassa häviää puolet *jäljellä olevasta*, ei puolta alkuperäisestä."
+        }
+      ],
+      "solution": "**Annettu:** alkuaktiivisuus $A_0 = 1{,}20\\,\\text{GBq}$, loppuaktiivisuus $A = 200\\,\\text{MBq}$ ja puoliintumisaika $T_{1/2} = 6{,}01\\,\\text{h}$\n\n**Kysytty:** aika $t$ tunteina\n\n**Periaate:** Aktiivisuus pienenee hajoamislain mukaan, $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$. Aika on eksponentissa, joten se ratkaistaan logaritmin avulla.\n\n**Kaava:** $t = T_{1/2}\\,\\dfrac{\\ln(A_0/A)}{\\ln 2}$\n\n**Muunnokset:** $A_0 = 1{,}20\\,\\text{GBq} = 1200\\,\\text{MBq}$\n\n**Sijoitus:** $t = 6{,}01\\,\\text{h} \\cdot \\dfrac{\\ln 6{,}00}{\\ln 2} = 6{,}01\\,\\text{h} \\cdot 2{,}585 = 15{,}54\\,\\text{h}$\n\n**Vastaus:** $15{,}5\\,\\text{h}$, kolme merkitsevää numeroa kuten aktiivisuuksissa ja puoliintumisajassa\n\n**Järkevyys:** Koska $4 < 6 < 8$, aikaa kuluu kahden ja kolmen puoliintumisajan väliltä eli $12$–$18\\,\\text{h}$. Tulos on tällä välillä."
     },
     {
       "id": "harjoitukset",
@@ -440,11 +474,11 @@
       "title": "3. Selitä ja siirrä",
       "optional": true,
       "prompt": "Kahdessa näytteessä on yhtä monta radioaktiivista ydintä. Näytteessä P on teknetium-$99\\text{m}$:ää ($T_{1/2} = 6{,}01\\,\\text{h}$) ja näytteessä Q cesium-137:ää ($T_{1/2} = 30{,}1\\,\\text{a}$). Kumman näytteen aktiivisuus on nyt suurempi? Kumpi on aktiivisempi vuoden kuluttua? Perustele yhtälön $A = \\lambda N$ avulla.",
-      "model": "Nyt aktiivisempi on teknetiumnäyte P. Ytimiä on yhtä monta, ja aktiivisuus on $A = \\lambda N$, missä $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$. Teknetiumin puoliintumisaika on noin $44\\,000$ kertaa lyhyempi kuin cesiumin, joten sen hajoamisvakio ja aktiivisuus ovat yhtä monta kertaa suuremmat. Vuoden aikana teknetiumille kuluu kuitenkin noin $1460$ puoliintumisaikaa, joten sen ytimet ovat käytännössä kaikki hajonneet ja aktiivisuus on pudonnut nollaan. Cesiumista on vuoden jälkeen jäljellä yli $97\\,\\%$, joten vuoden kuluttua aktiivisempi on näyte Q. Lyhyt puoliintumisaika tarkoittaa voimakasta mutta lyhytaikaista säteilyä.",
+      "model": "Nyt aktiivisempi on teknetiumnäyte P. Ytimiä on yhtä monta, ja aktiivisuus on $A = \\lambda N$, missä $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$. Teknetiumin puoliintumisaika on noin $44\\,000$ kertaa lyhyempi kuin cesiumin, joten sen hajoamisvakio ja aktiivisuus ovat yhtä monta kertaa suuremmat. Vuoden aikana teknetiumille kuluu kuitenkin noin $1460$ puoliintumisaikaa, joten sen ytimet ovat käytännössä kaikki hajonneet ja aktiivisuus on häviävän pieni. Cesiumista on vuoden jälkeen jäljellä yli $97\\,\\%$, joten vuoden kuluttua aktiivisempi on näyte Q. Lyhyt puoliintumisaika tarkoittaa voimakasta mutta lyhytaikaista säteilyä.",
       "criteria": [
         "Kerron, että aktiivisuus on $A = \\lambda N$ ja lyhyempi puoliintumisaika tarkoittaa suurempaa hajoamisvakiota.",
         "Päättelen, että samalla ytimien määrällä teknetiumnäytteen aktiivisuus on nyt suurempi.",
-        "Selitän, että vuodessa teknetiumille kuluu satoja puoliintumisaikoja, joten sen ytimet ovat hajonneet ja cesiumnäyte on silloin aktiivisempi."
+        "Selitän, että vuodessa teknetiumille kuluu yli tuhat puoliintumisaikaa, joten sen ytimet ovat hajonneet ja cesiumnäyte on silloin aktiivisempi."
       ]
     },
     {

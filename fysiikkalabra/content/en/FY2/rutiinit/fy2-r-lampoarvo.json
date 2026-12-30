@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "nimi": "Heating value and energy",
+ "variantit": {
+  "energia": {
+   "tilanne": {
+    "takka": "A fireplace burns ${{m}}\\,\\text{kg}$ of air-dry firewood.",
+    "pelletti": "A pellet boiler burns ${{m}}\\,\\text{kg}$ of wood pellets.",
+    "auto": "A car engine burns ${{m}}\\,\\text{kg}$ of diesel.",
+    "ahjo": "A blacksmith's forge burns ${{m}}\\,\\text{kg}$ of coal."
+   },
+   "kysymys": "How much energy is released? Give the answer in megajoules.",
+   "kuva_alt": "Bar chart of heating values of fuels (MJ/kg): natural gas 48, petrol 43, diesel 43, coal 26, wood pellets 17, firewood 15 and peat 10.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$ and the heating value from the picture. Asked: the released energy $E$ in megajoules.",
+    "**Principle.** The heating value $H$ is the energy released per kilogram of fuel. It is read from the picture, and the released energy is proportional to the mass.",
+    "**Formula.** $E=Hm$",
+    "**Conversions.** From the picture $H={{H}}\\,\\text{MJ/kg}$. The mass is in kilograms, so no conversions are needed.",
+    "**Substitution.** $E=Hm={{H}}\\,\\text{MJ/kg}\\cdot{{m}}\\,\\text{kg}$",
+    "**Answer.** $E\\approx{{a}}\\,\\text{MJ}$. The mass and the heating value have two figures, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** One kilogram releases ${{H}}\\,\\text{MJ}$, and the mass is at least $1\\,\\text{kg}$, so at least ${{H}}\\,\\text{MJ}$ is released."
+   ]
+  },
+  "massa": {
+   "tilanne": {
+    "takka": "Burning air-dry firewood in a fireplace releases ${{E}}\\,\\text{MJ}$ of energy.",
+    "pelletti": "Burning wood pellets in a pellet boiler releases ${{E}}\\,\\text{MJ}$ of energy.",
+    "auto": "Burning diesel in a car engine releases ${{E}}\\,\\text{MJ}$ of energy.",
+    "ahjo": "Burning coal in a blacksmith's forge releases ${{E}}\\,\\text{MJ}$ of energy."
+   },
+   "kysymys": "How much fuel is burnt? Give the answer in kilograms.",
+   "kuva_alt": "Bar chart of heating values of fuels (MJ/kg): natural gas 48, petrol 43, diesel 43, coal 26, wood pellets 17, firewood 15 and peat 10.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{MJ}$ and the heating value from the picture. Asked: the mass of fuel $m$ in kilograms.",
+    "**Principle.** The heating value $H$ is the energy released per kilogram of fuel. It is read from the picture, and the released energy is proportional to the mass.",
+    "**Formula.** $E=Hm\\ \\Rightarrow\\ m=\\dfrac{E}{H}$",
+    "**Conversions.** From the picture $H={{H}}\\,\\text{MJ/kg}$. The energy is in megajoules, so no conversions are needed.",
+    "**Substitution.** $m=\\dfrac{E}{H}=\\dfrac{ {{E}}\\,\\text{MJ} }{ {{H}}\\,\\text{MJ/kg} }$",
+    "**Answer.** $m\\approx{{a}}\\,\\text{kg}$. The energy and the heating value have two figures, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** The product $Hm$ is about the given energy ${{E}}\\,\\text{MJ}$. The mass is of the order of a few kilograms."
+   ]
+  }
+ },
+ "virheet": {
+  "energia-jaettu": "You divided the heating value by the mass. The heating value is energy per kilogram, so multiply it by the mass: $E=Hm$.",
+  "massa-kerrottu": "You multiplied the energy by the heating value. Mass is energy divided by the heating value: $m=E/H$.",
+  "massa-nurin": "The division is the wrong way round. Divide the energy by the heating value: $m=E/H$."
+ }
+}

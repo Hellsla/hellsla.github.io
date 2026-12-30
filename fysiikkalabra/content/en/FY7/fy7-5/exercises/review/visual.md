@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 93b99db3b9e06085
+CONTENT-HASH: e5f851505ac9c006
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Formula blocks — the aligned blocks are numerous and vertically tall on a phone; acceptable, no change needed.
+- none
 
 ## Checked
-- Delta (Formula steps rewritten as aligned display blocks; round 1, lang en). Opened full-size captures in the lesson folder review/shots (current for this hash): fy7-5-open-exercises-1280-5. Equals signs align in one column, fractions and subscripts readable, cards contain the blocks, no clipping, overflow or red KaTeX; Conversions and Substitution blocks keep their layout. No figure captures apply. Unopened captures show the same component with other formulas.
+- Own 390 px renders from preview/: the new mistake feedback triggered with a wrong value in all ten changed tasks (5-1, 5-2, 5-4, 5-7, 5-10, 5-12, 5-13, 5-18, 5-19, 5-20); 5-6 answer and solution opened.
+- Feedback stays inside its card, wraps cleanly, no overflow.
+- Delta only; other tasks and solutions not reopened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

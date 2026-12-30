@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Valo aineessa",
+ "variantit": {
+  "vedessa": {
+   "tilanne": {
+    "allas": "Punainen lamppu on uima-altaan pohjassa. Sen valon aallonpituus tyhjiössä on ${{lam0}}\\,\\text{nm}$, ja veden taitekerroin on ${{n}}$.",
+    "jarvi": "Punainen lamppu on järven pohjassa. Sen valon aallonpituus tyhjiössä on ${{lam0}}\\,\\text{nm}$, ja veden taitekerroin on ${{n}}$.",
+    "meri": "Punainen lamppu on meressä veden alla. Sen valon aallonpituus tyhjiössä on ${{lam0}}\\,\\text{nm}$, ja veden taitekerroin on ${{n}}$."
+   },
+   "kysymys": "Laske valon aallonpituus vedessä yksikössä $\\text{nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda_0={{lam0}}\\,\\text{nm}$, $n={{n}}$. Kysytty: aallonpituus $\\lambda$ vedessä yksikössä $\\text{nm}$.",
+    "**Periaate.** Aineessa valo etenee hitaammin, $v=c/n$, mutta taajuus säilyy. Siksi aallonpituus lyhenee.",
+    "**Kaava.** $\\lambda=\\dfrac{v}{f}=\\dfrac{c}{nf}$, ja taajuus $f$ on sama kuin tyhjiössä, jossa $\\lambda_0=\\dfrac{c}{f}$. Siksi $\\lambda=\\dfrac{\\lambda_0}{n}$",
+    "**Muunnokset.** Ei tarvita: aallonpituus pysyy nanometreinä, ja taitekertoimella ei ole yksikköä.",
+    "**Sijoitus.** $\\lambda=\\dfrac{ {{lam0}}\\,\\text{nm} }{ {{n}} }$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa mitatuissa arvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Taitekerroin on suurempi kuin yksi, joten aallonpituus vedessä on lyhyempi kuin tyhjiössä."
+   ],
+   "kuva_alt": "Vedenalainen lamppu lähettää punaisia säteitä kohti veden pintaa. Yksi säde taittuu pinnan suuntaiseksi ja toinen heijastuu kokonaan takaisin veteen."
+  },
+  "kuituaika": {
+   "tilanne": {
+    "kaupunki": "Valosignaali kulkee kahden rakennuksen välillä kaupungissa valokuidussa, jonka pituus on ${{L}}\\,\\text{km}$. Kuidun ytimen taitekerroin on ${{n}}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "seutu": "Valosignaali kulkee kahden paikkakunnan välillä valokuidussa, jonka pituus on ${{L}}\\,\\text{km}$. Kuidun ytimen taitekerroin on ${{n}}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "runko": "Valosignaali kulkee kaukoverkossa valokuidussa, jonka pituus on ${{L}}\\,\\text{km}$. Kuidun ytimen taitekerroin on ${{n}}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske, kuinka kauan signaali kulkee kuidussa. Anna aika yksikössä $\\text{µs}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{km}$, $n={{n}}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$. Kysytty: aika $t$ yksikössä $\\text{µs}$.",
+    "**Periaate.** Valo etenee kuidussa nopeudella $v=c/n$. Tasaisella nopeudella aika on matka jaettuna nopeudella. Säteen heijastelu kuidun seinistä pidentää todellista matkaa hieman; sitä ei oteta huomioon.",
+    "**Kaava.** $t=\\dfrac{L}{v}=\\dfrac{nL}{c}$",
+    "**Muunnokset.** $1\\,\\text{km}=1000\\,\\text{m}$ ja $1\\,\\text{s}=10^{6}\\,\\text{µs}$.",
+    "**Sijoitus.** $t=\\dfrac{ {{n}}\\cdot{{L}}\\cdot1000\\,\\text{m} }{2{,}998\\cdot10^{8}\\,\\text{m/s}}$",
+    "**Vastaus.** $t={{a}}\\,\\text{µs}$. Annetuissa mitatuissa arvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Valo kulkee yhden kilometrin kuitua noin $5\\,\\text{µs}$:ssa. Pituudella ${{L}}\\,\\text{km}$ aika on siis noin ${{L}}\\cdot5\\,\\text{µs}$, mikä sopii vastaukseen."
+   ]
+  }
+ },
+ "virheet": {
+  "v-kerrottu": "Aallonpituus on kerrottu taitekertoimella. Vedessä valo on hitaampaa, joten aallonpituus lyhenee: $\\lambda=\\lambda_0/n$.",
+  "v-ei-muutu": "Tämä on aallonpituus tyhjiössä. Vedessä nopeus muuttuu ja samoin aallonpituus: $\\lambda=\\lambda_0/n$.",
+  "k-ei-n": "Käytit valon nopeutta tyhjiössä. Kuidussa nopeus on $v=c/n$.",
+  "k-jaettu-n": "Nopeus kuidussa on $v=c/n$, pienempi kuin $c$. Käytit nopeutta $v=cn$, joka on suurempi.",
+  "k-ei-km": "Pituus on kilometreinä. Muunna se metreiksi: $1\\,\\text{km}=1000\\,\\text{m}$."
+ }
+}

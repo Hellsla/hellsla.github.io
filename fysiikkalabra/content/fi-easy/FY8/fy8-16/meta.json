@@ -40,5 +40,11 @@
       "term": "pimeä energia",
       "explain": "Tuntematon syy sille, että maailmankaikkeuden laajeneminen kiihtyy. Sen luonnetta ei tiedetä."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-absorptiospektri": "Kaasun atomit ottavat vain tietyt aallonpituudet. Viivoista tunnistaa aineen.",
+    "card:fy5-dopplerin-ilmio": "Kun lähde loittonee, aallonpituus näyttää pidemmältä.",
+    "card:fy8-ionisaatioenergia": "Vetyatomin ionisointienergia perustilassa on $13{,}6\\,\\text{eV}$.",
+    "card:fy8-fuusio": "Fuusiossa kevyet ytimet yhdistyvät. Energiaa vapautuu rautaan asti."
+  }
 }

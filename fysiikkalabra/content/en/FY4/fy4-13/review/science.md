@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 83b3326dfe3c6071
+CONTENT-HASH: 7917452b87047a46
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-13/sim.js:1061 — the number of steel blocks on the cart (0–3) follows the m1 choice, but the block count is not proportional to the mass (0.30 kg gives an empty cart, 1.5 kg gives three blocks). Nothing in the sim claims the drawing is to scale, so the picture is not misleading. A short note in the model box ("the drawing is not to scale") would make that explicit.
+- lesson.md:14, pics/fy4/fy4-13-tilanne.webp — measured in viewBox units, G₁ : G₂ : T is 58 : 39 : 20; for 1.0 kg and 0.50 kg (figures.py) G₂ should be 29. By length the cart has a ≈ 0.35g but the mass a ≈ 0.49g. Order and directions are right and no scale is claimed — shorten G₂ to about 29 units.
+- inquiry.json:113 — the diagrams and readings "are visible at once, also before starting" and show T < m₂g, while lesson.md says a cart held still has T = m₂g — say that they describe the bodies after release.
+- inquiry.json:428 — "the net force is the weight minus the tension" fits only the heavier body; the lighter one's is the tension minus the weight, upwards — name both.
+- inquiry.json:498 — "The string is light and the pulley frictionless, so T₁ = T₂" leaves out that the pulley is light (the prompt states it) — "the pulley light and frictionless".
+- lesson.md:293 — "act on different bodies but belong to different interactions" — "and belong".
 
 ## Checked
-- Read the whole packet: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, the guardrails and docs/force-diagrams.md. Ran `git diff origin/main` on sim.js. Hash 83b3326dfe3c6071 at the start and at the end.
-- The diff touches drawing code only: `physics()`, `tEnd`, `simState`, the force-diagram scale S, `arrow()`, `cartDiagram`/`hangDiagram` and the readout are unchanged. Model: karry a = m2g/(m1+m2), T = m1a; kaksi a = |m2−m1|g/(m1+m2), T = 2m1m2g/(m1+m2). Both match the lesson and sim-spec.
-- New visuals are kinematically right. The pulley spokes turn by sp/PR and the wheels by sp/8, clockwise on screen, which is correct for the cart moving right, for m2 going down (dir = +1), and reversed for dir = −1. The string's arc stays on the pulley rim (TOP−29 = PYC−PR). Bodies stay above the floor at the full 0.60 m run in both situations.
-- v and a are drawn as thin blue and orange arrows with open heads on a white edge, in the situation picture only, never on the FBD rectangles. Forces stay solid red with filled heads, and the a arrow appears only after release.
-- One Python script recomputed every number with my own formulas and set them beside lesson-answers.py. All agree: pred-1 3.27/1.64 N, pred-2 3.68 N, exp-1 2.45/3.27/3.68 N and q 1.635 N, exp-2 q 0.736 N, aineisto 3.265 N and its 1.63 mistake, example 2.80 m/s² and 4.20 N, siirto 0.307 kg and its mistakes 0.245 and 0.203, check-1 3.27, check-2 3.363 with its mistakes 7.85, 5.61 and 4.48, check-3 3.27 m/s² and 5.23 N, and the exit-ticket item on doubling m1 (T rises from 2.45 to 3.27 N).
-- Experiments: exp-1 locks tapa and m2 and varies m1. exp-2 locks tapa and m2, and simState gives G1, T and a, including m1 = 1.0 kg (dir = −1) and equal masses (a = 0).
-- Predictions and checks: each has exactly one correct option, and every distractor's feedback gives the right reason. The T1/T2 not-a-third-law-pair argument is consistent across theory, review item, misconception, summary and exit ticket.
-- FBD checklist on the figures tilanne, atwood, esimerkki and virhe and on the sim diagrams: right interactions, N = G1, T1 = T2, the net force along a, no third-law pair in one diagram, no point-particle diagram.
-- Screenshots viewed: sim at 1280 px and the exp-2 setup at 390 px. Labels are readable, the page is in English and the decimal sign is a point.
+- Delta round with an empty diff: the content hash equals the version this review already passed (7917452b87047a46, same at start and end). The polish items above are carried from that report; none is new.
+- Re-read the last edit (three wrong-option feedbacks of "Find the error"): N = G₁ without vertical acceleration, velocity is not a force, friction neglected. All right, and exactly one option is correct.
+- Recomputed again with my own formulas: example 2.80 m/s², 4.20 N, net 1.68 N; exp-1 T 2.45, 3.27, 3.68 N; equal-ratio pulley cases 3.27 m/s², T 5.23 N for 0.40 and 0.80 kg. They agree with lesson-answers.py.
+- Not repeated this round, passed at this same hash earlier: simulation at 32 settings, experiment set-ups, figure measurements, stated conditions, third-law reasoning, exit ticket.

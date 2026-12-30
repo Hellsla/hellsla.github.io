@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "nimi": "Kokonaisvoima samalla suoralla",
+ "variantit": {
+  "res-n": {
+   "tilanne": {
+    "laatikko": "Laatikkoa työnnetään vaakasuoraan lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vastustaa liikettä voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "lapset": "Kaksi lasta vetää samaa köyttä vastakkaisiin suuntiin. Toinen vetää voimalla ${{f1}}\\,\\text{N}$ oikealle. Toinen vetää voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{N}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi."
+   },
+   "kysymys": "Laske kokonaisvoiman suuruus yksikössä $\\text{N}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_1={{f1}}\\,\\text{N}$, $F_2={{f2}}\\,\\text{N}$. Kysytty: kokonaisvoiman suuruus $\\Sigma F$ yksikössä $\\text{N}$.",
+    "**Periaate.** Kaksi voimaa vaikuttaa samalla suoralla vastakkaisiin suuntiin. Silloin kokonaisvoima on suurempi voima miinus pienempi voima. Kokonaisvoima osoittaa suuremman voiman suuntaan.",
+    "**Kaava.** $\\Sigma F=F_1-F_2$",
+    "**Muunnokset.** Ei tarvita: kaikki voimat ovat newtoneina.",
+    "**Laskeminen.** $\\Sigma F={{f1}}\\,\\text{N}-{{f2}}\\,\\text{N}$",
+    "**Vastaus.** $\\Sigma F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: kokonaisvoima ${{a}}\\,\\text{N}$ on pienempi kuin suurempi voima ${{f1}}\\,\\text{N}$. Vastakkainen voima pienentää sitä. Lisäksi $ {{a}}\\,\\text{N}+{{f2}}\\,\\text{N}={{f1}}\\,\\text{N}$."
+   ]
+  },
+  "res-kn": {
+   "tilanne": {
+    "kuorma": "Tie työntää kuorma-autoa vetopyörien kautta eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "hinaaja": "Hinaaja vetää proomua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Veden vastus vastustaa liikettä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "traktori": "Traktori vetää perävaunua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vastusvoimat vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi."
+   },
+   "kysymys": "Laske kokonaisvoiman suuruus yksikössä $\\text{kN}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_1={{f1}}\\,\\text{kN}$, $F_2={{f2}}\\,\\text{kN}$. Kysytty: kokonaisvoiman suuruus $\\Sigma F$ yksikössä $\\text{kN}$.",
+    "**Periaate.** Kaksi voimaa vaikuttaa samalla suoralla vastakkaisiin suuntiin. Silloin kokonaisvoima on suurempi voima miinus pienempi voima. Kokonaisvoima osoittaa suuremman voiman suuntaan.",
+    "**Kaava.** $\\Sigma F=F_1-F_2$",
+    "**Muunnokset.** Ei tarvita: molemmat voimat ovat kilonewtoneina ja vastaus halutaan kilonewtoneina.",
+    "**Laskeminen.** $\\Sigma F={{f1}}\\,\\text{kN}-{{f2}}\\,\\text{kN}$",
+    "**Vastaus.** $\\Sigma F={{a}}\\,\\text{kN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: kokonaisvoima ${{a}}\\,\\text{kN}$ on pienempi kuin suurempi voima ${{f1}}\\,\\text{kN}$. Vastakkainen voima pienentää sitä. Lisäksi $ {{a}}\\,\\text{kN}+{{f2}}\\,\\text{kN}={{f1}}\\,\\text{kN}$."
+   ]
+  },
+  "res-sama": {
+   "tilanne": {
+    "lapset": "Kaksi lasta työntää samaa laatikkoa samaan suuntaan. Toinen työntää voimalla ${{f1}}\\,\\text{N}$. Toinen työntää voimalla ${{f2}}\\,\\text{N}$. Muut voimat kumoavat toisensa.",
+    "kaverit": "Kaksi ystävää vetää samaa rekeä samaan suuntaan. Toinen vetää voimalla ${{f1}}\\,\\text{N}$. Toinen vetää voimalla ${{f2}}\\,\\text{N}$. Muut voimat kumoavat toisensa.",
+    "kelkka": "Kelkkaa vedetään eteenpäin voimalla ${{f1}}\\,\\text{N}$. Samalla sitä työnnetään takaa eteenpäin voimalla ${{f2}}\\,\\text{N}$. Muut voimat kumoavat toisensa."
+   },
+   "kysymys": "Laske näiden kahden voiman kokonaisvoiman suuruus yksikössä $\\text{N}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_1={{f1}}\\,\\text{N}$, $F_2={{f2}}\\,\\text{N}$. Kysytty: kokonaisvoiman suuruus $\\Sigma F$ yksikössä $\\text{N}$.",
+    "**Periaate.** Kaksi voimaa vaikuttaa samalla suoralla samaan suuntaan. Silloin voimat auttavat toisiaan ja kokonaisvoima on voimien summa. Kokonaisvoima osoittaa samaan suuntaan kuin voimat.",
+    "**Kaava.** $\\Sigma F=F_1+F_2$",
+    "**Muunnokset.** Ei tarvita: kaikki voimat ovat newtoneina.",
+    "**Laskeminen.** $\\Sigma F={{f1}}\\,\\text{N}+{{f2}}\\,\\text{N}$",
+    "**Vastaus.** $\\Sigma F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: kokonaisvoima ${{a}}\\,\\text{N}$ on suurempi kuin kumpikaan voima yksin. Näin pitää olla, kun voimat vaikuttavat samaan suuntaan."
+   ]
+  },
+  "res-tuntematon": {
+   "tilanne": {
+    "laatikko": "Laatikkoa työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vaikuttaa vasemmalle. Laatikkoon vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ oikealle. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "karry": "Kauppakärryä työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Vastusvoimat vaikuttavat taaksepäin. Kärryyn vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vaikuttavat taaksepäin. Kelkkaan vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi."
+   },
+   "kysymys": "Laske vastakkaiseen suuntaan vaikuttavan voiman $F_2$ suuruus yksikössä $\\text{N}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_1={{f1}}\\,\\text{N}$, $\\Sigma F={{fk}}\\,\\text{N}$. Kysytty: vastakkaisen voiman suuruus $F_2$ yksikössä $\\text{N}$.",
+    "**Periaate.** Kaksi voimaa vaikuttaa samalla suoralla vastakkaisiin suuntiin. Silloin kokonaisvoima on suurempi voima miinus pienempi voima. Pienempi voima saadaan, kun suuremmasta voimasta vähennetään kokonaisvoima.",
+    "**Kaava.** $\\Sigma F=F_1-F_2\\ \\Rightarrow\\ F_2=F_1-\\Sigma F$",
+    "**Muunnokset.** Ei tarvita: kaikki voimat ovat newtoneina.",
+    "**Laskeminen.** $F_2={{f1}}\\,\\text{N}-{{fk}}\\,\\text{N}$",
+    "**Vastaus.** $F_2={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $F_1-F_2={{f1}}\\,\\text{N}-{{a}}\\,\\text{N}={{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima. Vastakkainen voima on pienempi kuin $F_1$, koska kokonaisvoima osoittaa $F_1$:n suuntaan."
+   ]
+  }
+ },
+ "virheet": {
+  "res-n-summa": "Vastakkaisten voimien suuruuksia ei lasketa yhteen. Kun voimat vaikuttavat vastakkaisiin suuntiin, vähennä pienempi voima suuremmasta: $\\Sigma F=F_1-F_2$.",
+  "res-n-vain-f1": "Vastakkainen voima $F_2$ puuttuu laskusta. Kokonaisvoima on molempien voimien vaikutus yhdessä: $\\Sigma F=F_1-F_2$.",
+  "res-kn-summa": "Vastakkaisten voimien suuruuksia ei lasketa yhteen. Kun voimat vaikuttavat vastakkaisiin suuntiin, vähennä pienempi voima suuremmasta: $\\Sigma F=F_1-F_2$.",
+  "res-kn-vain-f1": "Vastakkainen voima $F_2$ puuttuu laskusta. Kokonaisvoima on molempien voimien vaikutus yhdessä: $\\Sigma F=F_1-F_2$.",
+  "res-sama-vain-f1": "Toinen voima puuttuu laskusta. Kun voimat vaikuttavat samaan suuntaan, molemmat lasketaan mukaan: $\\Sigma F=F_1+F_2$.",
+  "res-tuntematon-summa": "Kokonaisvoima on pienempi kuin $F_1$, joten $F_2$ ei voi olla summa. Ratkaise yhtälöstä $\\Sigma F=F_1-F_2$: $F_2=F_1-\\Sigma F$.",
+  "res-tuntematon-vain-f1": "Kokonaisvoima puuttuu laskusta. Vastakkainen voima on se osa $F_1$:stä, joka ei tule kokonaisvoimaksi: $F_2=F_1-\\Sigma F$."
+ }
+}

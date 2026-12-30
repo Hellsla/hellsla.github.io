@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0d9f6781a76891b9
+CONTENT-HASH: 41b0f89202119b91
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md (jarrutusmatka solution) Kaava — "Lisäksi Jarrutusmatka on kolmion ala" has a capital J mid-sentence — write "jarrutusmatka"; no blocking effect.
-- [Minor] solutions.md d-minimum and passing-distance Kaava — long Kaava paragraphs (about 90 words, three ideas) — split at 'Nopeudella v₀ ...' into its own paragraph if the shared layout does not already.
+- [Minor] solutions.md fy4-11-L1-09 Vastaus — after the boxed answer the text opens with a bracket fragment, and two sentences start "Kitkakerroin $0{,}8$" — "Laskennan tulos on $31{,}5\,\text{m}$. Kitkakerroin $0{,}8$ rajaa tarkkuuden … Se on MAFY-taulukon välin … yläpää."
+- [Minor] solutions.md fy4-11-L3-04 Järkevyys — the subtraction is told in words ("vähennettynä tulolla"), harder to follow than a chain; the square root is left unsaid — "$v^2 = v_0^2 - 2as = 494\,\text{m}^2/\text{s}^2 - 289\,\text{m}^2/\text{s}^2 = 205\,\text{m}^2/\text{s}^2$, joten $v = 14{,}32\,\text{m/s}$ …".
 
 ## Checked
-- Opened fy4-11-open-exercises-L3-1280-8 (crash-test task 15-24 and the preceding solution; formulas, rows and table intact).
-- Read all 21 changed lines: basic laws (Σ F = ma, F_μ = μN, I = Δp, s = ½ v₀ t) now precede the combined formulas; no number changed.
-- Delta only (Kaava lines of solutions.md rewritten as basic equation, derived formula, symbolic simplification; numbers, answers and ids untouched). Hash rechecked at the end, unchanged.
+- Delta only. Own captures from the current preview (packet captures had matching stamps; not opened, as they lack 390 px solutions).
+- Details opened, 390 px: L3-04 Vastaus and Järkevyys; L1-09 Vastaus and Järkevyys. 1280 px: both Vastaus steps.
+- Changed numbers render, chain unclipped, no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

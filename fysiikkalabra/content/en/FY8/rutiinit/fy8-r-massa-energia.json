@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "nimi": "Mass and energy",
+ "variantit": {
+  "defekti": {
+   "tilanne": {
+    "reaktio": "In a nuclear reaction the mass decreases by $\\Delta m={{dm}}\\,\\text{u}$. Use $1\\,\\text{u}\\cdot c^{2}=931.5\\,\\text{MeV}$.",
+    "fuusio": "In a fusion reaction the total mass of the products is $\\Delta m={{dm}}\\,\\text{u}$ smaller than that of the reactants. Use $1\\,\\text{u}\\cdot c^{2}=931.5\\,\\text{MeV}$.",
+    "alfa": "In an alpha decay the total mass of the daughter nucleus and the alpha particle is $\\Delta m={{dm}}\\,\\text{u}$ smaller than that of the parent nucleus. Use $1\\,\\text{u}\\cdot c^{2}=931.5\\,\\text{MeV}$."
+   },
+   "kysymys": "How much energy is released, in $\\text{MeV}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta m={{dm}}\\,\\text{u}$ and $1\\,\\text{u}\\cdot c^{2}=931.5\\,\\text{MeV}$. Asked: the released energy $E$.",
+    "**Principle.** By mass–energy equivalence, the energy corresponding to the decrease in mass is released in the reaction.",
+    "**Formula.** $E=\\Delta m\\,c^{2}$",
+    "**Conversions.** The mass is in atomic mass units, so $1\\,\\text{u}\\cdot c^{2}$ is replaced by its energy. The factor $c^{2}$ is then included.",
+    "**Substitution.** $E={{dm}}\\cdot931.5\\,\\text{MeV}$",
+    "**Answer.** $E={{a}}\\,\\text{MeV}$. The change in mass has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: a mass of one atomic mass unit corresponds to almost a gigaelectronvolt, so thousandths of it give megaelectronvolts."
+   ]
+  },
+  "teho-massa": {
+   "tilanne": {
+    "pieni": "The thermal power of a small pressurised water reactor in a nuclear power plant is ${{P}}\\,\\text{GW}$, and the reactor runs at this power for ${{t}}\\,\\text{d}$. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "keski": "The thermal power of a boiling water reactor in a nuclear power plant is ${{P}}\\,\\text{GW}$, and the reactor runs at this power for ${{t}}\\,\\text{d}$. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "suuri": "The thermal power of a large pressurised water reactor in a nuclear power plant is ${{P}}\\,\\text{GW}$, and the reactor runs at this power for ${{t}}\\,\\text{d}$. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "By how many grams does the mass of the fuel decrease in this time?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{GW}$, $t={{t}}\\,\\text{d}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$. Asked: the decrease in mass $\\Delta m$.",
+    "**Principle.** The energy produced by the reactor is power times time. This energy corresponds to the decrease in mass.",
+    "**Formula.** $\\begin{aligned}E&=Pt\\\\E&=\\Delta m\\,c^{2}\\\\\\Delta m&=\\dfrac{Pt}{c^{2}}\\end{aligned}$",
+    "**Conversions.** $1\\,\\text{GW}=10^{9}\\,\\text{W}$ and $1\\,\\text{d}=86\\,400\\,\\text{s}$. The result is in kilograms and is converted into grams.",
+    "**Substitution.** $\\begin{aligned}E&={{P}}\\cdot10^{9}\\,\\text{W}\\\\&\\quad\\cdot{{t}}\\cdot86\\,400\\,\\text{s}\\\\\\Delta m&=\\dfrac{E}{(2.998\\cdot10^{8}\\,\\text{m/s})^{2}}\\end{aligned}$",
+    "**Answer.** $\\Delta m={{a}}\\,\\text{g}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The mass of the fuel in a gigawatt-class reactor decreases by only grams or hundreds of grams over months, because $c^{2}$ is enormous."
+   ]
+  },
+  "teho-aika": {
+   "tilanne": {
+    "pieni": "The thermal power of a small pressurised water reactor in a nuclear power plant is ${{P}}\\,\\text{GW}$. The mass of the fuel decreases by ${{dm}}\\,\\text{g}$ in total in nuclear reactions. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "keski": "The thermal power of a boiling water reactor in a nuclear power plant is ${{P}}\\,\\text{GW}$. The mass of the fuel decreases by ${{dm}}\\,\\text{g}$ in total in nuclear reactions. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "suuri": "The thermal power of a large pressurised water reactor in a nuclear power plant is ${{P}}\\,\\text{GW}$. The mass of the fuel decreases by ${{dm}}\\,\\text{g}$ in total in nuclear reactions. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "How many days does it take for the mass to decrease this much at constant power?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{GW}$, $\\Delta m={{dm}}\\,\\text{g}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$. Asked: the time $t$.",
+    "**Principle.** The energy corresponding to the decrease in mass is produced at constant power, so the energy is both $\\Delta m\\,c^{2}$ and $Pt$.",
+    "**Formula.** $\\begin{aligned}Pt&=\\Delta m\\,c^{2}\\\\t&=\\dfrac{\\Delta m\\,c^{2}}{P}\\end{aligned}$",
+    "**Conversions.** $1\\,\\text{g}=10^{-3}\\,\\text{kg}$, $1\\,\\text{GW}=10^{9}\\,\\text{W}$ and $1\\,\\text{d}=86\\,400\\,\\text{s}$.",
+    "**Substitution.** $\\begin{aligned}E&={{dm}}\\cdot10^{-3}\\,\\text{kg}\\\\&\\quad\\cdot(2.998\\cdot10^{8}\\,\\text{m/s})^{2}\\\\t&=\\dfrac{E}{ {{P}}\\cdot10^{9}\\,\\text{W} }\\cdot\\dfrac{1\\,\\text{d}}{86\\,400\\,\\text{s}}\\end{aligned}$",
+    "**Answer.** $t={{a}}\\,\\text{d}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: a higher power uses up the same mass in a shorter time, and a larger change in mass takes longer."
+   ]
+  }
+ },
+ "virheet": {
+  "defekti-jaettu": "The change in mass has been divided by the constant. The energy is found by multiplying, since $1\\,\\text{u}\\cdot c^{2}=931.5\\,\\text{MeV}$.",
+  "defekti-kilo": "The result is in kiloelectronvolts. When the constant is in megaelectronvolts, no factor of a thousand is added.",
+  "defekti-kaannetty": "The division is the wrong way round. The energy grows with the change in mass, so multiply the change in mass by the constant.",
+  "teho-massa-ilman-nelioa": "The speed of light has not been squared. The relation between energy and mass is $E=\\Delta m\\,c^{2}$.",
+  "teho-massa-tunnit": "The days have been converted with the wrong factor: one day has $86\\,400\\,\\text{s}$.",
+  "teho-massa-kg": "The result is in kilograms. The unit asked for is grams, so convert kilograms into grams.",
+  "teho-aika-g": "The mass has been substituted in grams. In the energy formula the mass must be in kilograms.",
+  "teho-aika-sekunnit": "The result is in seconds. Convert it into days: $1\\,\\text{d}=86\\,400\\,\\text{s}$.",
+  "teho-aika-ilman-nelioa": "The speed of light has not been squared. The relation between energy and mass is $E=\\Delta m\\,c^{2}$.",
+  "teho-aika-tunnit": "The seconds have been converted into hours, but the unit asked for is days."
+ }
+}

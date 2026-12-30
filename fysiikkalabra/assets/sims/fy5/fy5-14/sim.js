@@ -19,7 +19,7 @@ new p5((p) => {
   const START = { lahde: { xs: 1.5, xA: 5.6, xB: 0.4 }, kuulija: { xs: 3.2, xA: 5.6, xB: 2.5 } };
   let G = WIDE, narrow = false, sk = 1, fh = 13, labels = [];
   let selMode, slF, slU, lF, lU, selSpeed, readout;
-  let ts = 0, runKey = '';
+  let ts = 0, running = true, btn, runKey = '';
 
   const params = () => ({ tila: selMode.value(), f0: Number(slF.value()), u: Number(slU.value()) });
   // the motion of the case: source x_s(t) = xs + vs t, listeners x(t) = x0 + vo t (metres, seconds)
@@ -43,6 +43,8 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
+    btn = p.createButton(__('tauko')).parent(controls);
+    btn.elt.addEventListener('click', () => { running = !running; });
     const l0 = p.createElement('label').parent(controls); p.createSpan(__('tilanne')).parent(l0); selMode = p.createSelect().parent(l0);
     selMode.option(__('lahde'), 'lahde'); selMode.option(__('kuulija'), 'kuulija'); selMode.selected('lahde');
     const l1 = p.createElement('label').parent(controls); lF = p.createSpan('').parent(l1); slF = p.createSlider(200, 800, 400, 10).parent(l1);
@@ -53,7 +55,7 @@ new p5((p) => {
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { tila: { input: selMode.elt, unit: '' }, f0: { input: slF.elt, unit: 'Hz' }, u: { input: slU.elt, unit: 'm/s' } },
-      reset: () => { selMode.selected('lahde'); slF.value(400); slU.value(0); ts = 0; },
+      reset: () => { selMode.selected('lahde'); slF.value(400); slU.value(0); ts = 0; running = true; },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
@@ -62,7 +64,8 @@ new p5((p) => {
     const P = params(), M = motion(P);
     const key = `${P.tila}|${P.f0}|${P.u}`;
     if (key !== runKey) { runKey = key; ts = 0; }
-    ts += Math.min(p.deltaTime, 100) / 1000 * SLOW * Number(selSpeed.value());
+    if (running) ts += Math.min(p.deltaTime, 100) / 1000 * SLOW * Number(selSpeed.value());
+    const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     // start again before the source reaches A (lähde) or A reaches the source (kuulijat)
     const xsNow = M.xs + M.vs * ts, xANow = M.xA + M.vo * ts, xBNow = M.xB + M.vo * ts;
     if ((P.tila === 'lahde' && xsNow > 4.0) || (P.tila === 'kuulija' && xANow < 4.1)) ts = 0;

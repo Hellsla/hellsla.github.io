@@ -4,7 +4,7 @@
 - **7–12 min, Predict.** Both predictions individually, committed with a short reason.
 - **12–32 min, Investigate.** *Electrons one at a time* and the three panels; the pair task *Particle or wave?* with the word bank. Then *Through the wall* and the factor task on the table.
 - **32–45 min, Theory summary.** Key idea and the formula; the vocabulary match; *Tunnelling and the Sun* with the log–log graph (read it together: each step on an axis is ten times more); back to the predictions. The biography of de Broglie is optional.
-- **45–60 min, Apply.** The worked example (electron microscope) step by step; the proton's wavelength in the Sun.
+- **45–60 min, Apply.** The worked example (electron diffraction) step by step; the proton's wavelength in the Sun.
 - **60–75 min, Check your understanding.** Three checks individually, the explanation for a younger student with the sentence starters, the summary and the French corner.
 
 ## Plan for fast pairs and for running short of time

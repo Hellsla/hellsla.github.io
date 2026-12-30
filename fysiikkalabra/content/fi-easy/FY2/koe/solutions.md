@@ -7,7 +7,7 @@
 **Perustelu:** Jokaisessa pompussa osa pallon mekaanisesta energiasta eli liike- ja potentiaalienergiasta muuttuu pallon ja lattian lämpöenergiaksi ja ääneksi. Energia ei häviä. Se muuttuu kuitenkin muotoon, josta pallo ei saa sitä takaisin liikkeeseen. Energian säilyminen ei vaadi, että pallo pomppaa yhtä korkealle. Se vaatii, että kaikkien energiamuotojen summa pysyy samana.
 
 ### c)
-**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $15\,\text{Wh} = 15 \cdot 3600\,\text{J}$, mikä on $54\,000\,\text{J}$ eli $54\,\text{kJ}$. Vastaus $15\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
+**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, mikä on $43\,200\,\text{J} \approx 43\,\text{kJ}$. Vastaus $12\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
 
 ### d)
 **Perustelu:** Energia on teho kertaa aika. LED-lamppu kuluttaa $5\,\text{W} \cdot 10\,\text{h} = 50\,\text{Wh}$ ja hehkulamppu $60\,\text{W} \cdot 1\,\text{h} = 60\,\text{Wh}$. Hehkulamppu kuluttaa enemmän, vaikka se palaa vain kymmenesosan ajasta. Pelkkä teho tai pelkkä aika ei ratkaise.
@@ -108,7 +108,7 @@ $$
 **Järkevyys:** Noin $12\,\text{kg}$ päivässä on viikossa muutaman pellettisäkin verran. Se on omakotitalolle uskottava määrä.
 
 ### b)
-**Annettu:** $E_\text{hyöty} = 18\,000\,\text{kWh}$, $\eta = 0{,}90$, $H = 42{,}7\,\text{MJ/kg}$
+**Annettu:** $E_\text{hyöty} = 18\,000\,\text{kWh}$, $\eta = 0{,}90$, $H = 40{,}6\,\text{MJ/kg}$
 **Kysytty:** öljyn massa ja selitys massojen erolle
 **Periaate:** Sama periaate kuin a-kohdassa.
 **Kaava:** $$
@@ -119,9 +119,9 @@ m &= \dfrac{E_\text{hyöty}}{\eta H}
 \end{aligned}
 $$
 **Muunnokset:** $E_\text{hyöty} = 18\,000 \cdot 3{,}6\,\text{MJ} = 64\,800\,\text{MJ}$
-**Sijoitus:** $m = \dfrac{64\,800\,\text{MJ}}{0{,}90 \cdot 42{,}7\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1690\,\text{kg}$
-**Vastaus:** Öljyä tarvitaan noin $1700\,\text{kg}$ vuodessa. Öljyä tarvitaan alle puolet pellettien massasta. Syy on pääosin se, että öljyn lämpöarvo on noin $2{,}5$-kertainen pellettien lämpöarvoon verrattuna. Hyötysuhteiden ero ($90\,\%$ ja $85\,\%$) vaikuttaa vain noin $6\,\%$.
-**Järkevyys:** Massojen suhde $\tfrac{4480}{1690} \approx 2{,}7$ on lähellä lämpöarvojen suhdetta $2{,}5$, kuten pitääkin.
+**Sijoitus:** $m = \dfrac{64\,800\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1770\,\text{kg}$
+**Vastaus:** Öljyä tarvitaan noin $1800\,\text{kg}$ vuodessa. Öljyä tarvitaan alle puolet pellettien massasta. Syy on pääosin se, että öljyn lämpöarvo on noin $2{,}4$-kertainen pellettien lämpöarvoon verrattuna. Hyötysuhteiden ero ($90\,\%$ ja $85\,\%$) vaikuttaa vain noin $6\,\%$.
+**Järkevyys:** Massojen suhde $\tfrac{4480}{1770} \approx 2{,}5$ on lähellä lämpöarvojen suhdetta $2{,}4$, kuten pitääkin.
 
 ### c)
 **Annettu:** talon lämmöntarve $E_\text{hyöty} = 18\,000\,\text{kWh}$, hyötysuhteet $\eta_\text{p} = 0{,}85$ ja $\eta_\text{ö} = 0{,}90$; päästökertoimet $e_\text{p} = 112\,\text{g/MJ}$ ja $e_\text{ö} = 74\,\text{g/MJ}$
@@ -142,7 +142,7 @@ $$
 ### d)
 **Kysytty:** millä ehdoilla pellettilämmitys voi olla ilmaston kannalta öljylämmitystä parempi
 **Periaate:** Ilmastovaikutus riippuu kahdesta asiasta. Ensimmäinen on se, lisääkö poltto ilmakehän hiilidioksidia pysyvästi vai sitoutuuko hiili takaisin. Toinen on se, kuinka pitkää aikaa tarkastellaan.
-**Mallivastaus:** Pellettien hiili on peräisin puusta, joka on sitonut sen ilmakehän hiilidioksidista lähivuosikymmeninä. Öljyn hiili taas on ollut miljoonia vuosia maan alla, ja sen poltto lisää ilmakehän hiilidioksidia pysyvästi. Pellettilämmitys voi olla ilmaston kannalta parempi vain, jos hakatun puun tilalle kasvaa uutta puuta eikä metsän hiilivarasto pienene. Näin on esimerkiksi silloin, kun pelletit tehdään sahauksen sivutuotteista eikä metsää hakata niitä varten lisää. Tarkastelujakso eli tarkasteltava aika ratkaisee. Pellettien poltossa vapautuu energiaa kohti enemmän hiilidioksidia kuin öljyn poltossa, ja hiilen sitoutuminen kestää vuosikymmeniä. Siksi lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Etu voi syntyä vasta pitkällä aikavälillä. Puun uusiutuvuus ei siis takaa ilmastohyötyä automaattisesti, eikä pellettilämmitys ole päästötöntä. Lisäksi pellettien valmistus ja kuljetus vaativat energiaa.
+**Mallivastaus:** Pellettien hiili on peräisin puusta, joka on sitonut sen ilmakehän hiilidioksidista viime vuosikymmeninä. Öljyn hiili taas on ollut miljoonia vuosia maan alla, ja sen poltto lisää ilmakehän hiilidioksidia pysyvästi. Pellettilämmitys voi olla ilmaston kannalta parempi vain, jos hakatun puun tilalle kasvaa uutta puuta eikä metsän hiilivarasto pienene. Näin on esimerkiksi silloin, kun pelletit tehdään sahauksen sivutuotteista eikä metsää hakata niitä varten lisää. Tarkastelujakso eli tarkasteltava aika ratkaisee. Pellettien poltossa vapautuu energiaa kohti enemmän hiilidioksidia kuin öljyn poltossa, ja hiilen sitoutuminen kestää vuosikymmeniä. Siksi lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Etu voi syntyä vasta pitkällä aikavälillä. Puun uusiutuvuus ei siis takaa ilmastohyötyä automaattisesti, eikä pellettilämmitys ole päästötöntä. Lisäksi pellettien valmistus ja kuljetus vaativat energiaa.
 
 ### Yleisiä virheitä
 - Hyötysuhteella kerrotaan, kun pitäisi jakaa, jolloin polttoainetta näyttää tarvittavan vähemmän kuin lämpöä.
@@ -245,7 +245,7 @@ $$
 **Annettu:** kesäkuu $880\,\text{kWh}$, heinäkuu $860\,\text{kWh}$, syyskuu $440\,\text{kWh}$; jokaisen lukeman epävarmuus $\pm 20\,\text{kWh}$
 **Kysytty:** onko kuukausien ero todellinen
 **Periaate:** Ero on todellinen vain, jos se on suurempi kuin lukemien epävarmuus. Kahden lukeman erotuksen epävarmuus on enintään lukemien epävarmuuksien summa.
-**Mallivastaus:** Epävarmuusväli on väli, johon oikea arvo kuuluu. Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on
+**Mallivastaus:** Epävarmuusväli on väli, jolla oikea arvo todennäköisesti on. Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on
 
 $$
 \begin{aligned}
@@ -284,7 +284,7 @@ Se on yli $10$ kertaa suurempi kuin epävarmuus $40\,\text{kWh}$, ja välit ovat
 **Järkevyys:** Se on sama määrä kuin noin $12\,000$ omakotitalon vuoden sähkönkulutus. Se sopii suurelle datakeskukselle.
 
 ### b)
-**Kysytty:** mihin palvelinten käyttämä sähköenergia päätyy
+**Kysytty:** mihin palvelinten käyttämä sähköenergia päätyy ja miksi kaikkea ei saada talteen
 **Periaate:** Energia säilyy. Laite, joka ei varastoi energiaa eikä tee työtä ympäristöönsä, luovuttaa ottamansa energian lopulta lämpönä.
 **Mallivastaus:** Palvelimet eivät varastoi energiaa eivätkä liikuta mitään merkittävästi. Tiedon käsittely ei sido energiaa. Siksi lähes kaikki sähköenergia muuttuu piireissä lämmöksi, ja lämpö on johdettava pois jäähdytyksellä. Energia ei häviä, vaan siirtyy palvelinten kautta ympäristöön lämpönä. Osa lämmöstä karkaa ilmaan ja rakennuksiin, joten kaikkea ei saada talteen.
 
@@ -367,14 +367,11 @@ $$
 - Osuus lasketaan kulutuksesta, vaikka kysytään kotimaista tuotantoa.
 - Kello $3$:n tilanne tulkitaan tuonniksi, koska kulutus on pienempi kuin tuotanto.
 
-### Hyväksytään myös
-- Osuuden laskeminen kulutuksesta, kun se sanotaan selvästi (kello $3$ noin $55\,\%$, kello $18$ noin $7\,\%$).
-
 ## fy2-k7
 
 ### a)
 **Kysytty:** energian muuntumiset pyöräilyssä ja energian lopullinen muoto
-**Periaate:** Energia säilyy ja muuttuu muodosta toiseen. Jokaisessa muuntumisessa osa energiasta muuttuu lämmöksi.
+**Periaate:** Energia säilyy ja muuttuu muodosta toiseen. Tämän ketjun jokaisessa muuntumisessa osa energiasta muuttuu lämmöksi.
 **Mallivastaus:** Ravinnon kemiallinen energia muuttuu lihaksissa polkimia pyörittäväksi liike-energiaksi. Suurin osa, noin kolme neljäsosaa, muuttuu kuitenkin jo lihaksissa lämmöksi. Siksi pyöräilijälle tulee kuuma. Pyörän ja pyöräilijän liike-energia muuttuu ilmanvastuksen, vierimisvastuksen ja voimansiirron kitkan takia ilman, renkaiden ja tien lämmöksi. Ylämäessä osa energiasta varastoituu potentiaalienergiaksi, joka muuttuu alamäessä takaisin liike-energiaksi. Lopulta kaikki energia päätyy ympäristön lämmöksi, mutta kokonaisenergia säilyy.
 
 ### b)
@@ -412,7 +409,7 @@ $$
 ### d)
 **Kysytty:** kumpi on energian kannalta tehokkaampi ja mitä pelkkä hyötysuhdevertailu ohittaa
 **Periaate:** Vertailussa on katsottava koko ketju energialähteestä liikkeeseen sekä energian tuotannon ympäristövaikutukset.
-**Mallivastaus:** Laitteen tasolla sähkömoottori on selvästi tehokkaampi. Sen hyötysuhde $80\,\%$ on yli kolminkertainen lihasten $25\,\%$:iin verrattuna, joten saman matkan energiasta kuluu sähkönä noin kolmasosa ravintoenergian määrästä. Vertailu ei kuitenkaan ota huomioon, miten ravinto ja sähkö tuotetaan. Ruoan viljely, jalostus ja kuljetus vaativat energiaa. Sähkön tuotannon hyötysuhde ja päästöt riippuvat tuotantotavasta: tuulisähkö on lähes päästötöntä, fossiilinen sähkö ei. Lisäksi pyöräilijä syö joka tapauksessa, joten vertailun tulos riippuu siitä, lasketaanko hänen ravintonsa liikkumisen energiankulutukseksi. Energian kannalta sähköpyörä on tehokas, mutta paras valinta riippuu koko ketjusta ja tavoitteesta.
+**Mallivastaus:** Laitteen tasolla sähkömoottori on selvästi tehokkaampi. Sen hyötysuhde $80\,\%$ on yli kolminkertainen lihasten $25\,\%$:iin verrattuna, joten samaan matkaan tarvitaan sähköenergiaa noin kolmasosa siitä, mitä tarvitaan ravintoenergiaa. Vertailu ei kuitenkaan ota huomioon, miten ravinto ja sähkö tuotetaan. Ruoan viljely, jalostus ja kuljetus vaativat energiaa. Sähkön tuotannon hyötysuhde ja päästöt riippuvat tuotantotavasta: tuulisähkö on lähes päästötöntä, fossiilinen sähkö ei. Lisäksi pyöräilijä syö joka tapauksessa, joten vertailun tulos riippuu siitä, lasketaanko hänen ravintonsa liikkumisen energiankulutukseksi. Energian kannalta sähköpyörä on tehokas, mutta paras valinta riippuu koko ketjusta ja tavoitteesta.
 
 ### Yleisiä virheitä
 - Kohdassa b hyötysuhteella kerrotaan, kun pitäisi jakaa.

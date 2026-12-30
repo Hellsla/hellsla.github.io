@@ -41,5 +41,10 @@
       "term": "vastapiste",
       "explain": "Piste suoraan aurinkoa vastapäätä, oman pään varjon kohdalla. Sateenkaari on ympyrän kaari, jonka keskipiste on vastapiste."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-snellin-laki": "Snellin laki: $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$. Kulmat mitataan normaalista.",
+    "card:fy7-taitekerroin": "Taitekerroin on $n = \\tfrac cv$. Suuri $n$ tarkoittaa hidasta valoa.",
+    "card:fy7-sahkomagneettinen-aalto": "Näkyvän valon aallonpituus on noin $400\\text{–}700\\,\\text{nm}$. Lisäksi $c = f\\lambda$."
+  }
 }

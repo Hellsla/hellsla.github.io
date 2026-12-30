@@ -10,12 +10,12 @@
    "kysymys": "Laske tilavuus yksikössä $\\text{cm}^{3}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: tilavuus $V$ yksikössä $\\text{cm}^{3}$.",
-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
+    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ V=\\dfrac{m}{\\rho}$. Kerro kumpikin puoli $V$:llä ja jaa sitten $\\rho$:lla.",
     "**Muunnokset.** Ei tarvita: $\\text{g}$, $\\text{g/cm}^{3}$ ja $\\text{cm}^{3}$ sopivat yhteen.",
     "**Laskeminen.** $V=\\dfrac{ {{m}}\\,\\text{g} }{ {{r}}\\,\\text{g/cm}^{3} }$",
     "**Vastaus.** $V={{a}}\\,\\text{cm}^{3}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Kerro takaisin: $\\rho V\\approx{{m}}\\,\\text{g}$."
+    "**Onko järkevä?** Tarkista kertolaskulla: $\\rho V\\approx{{m}}\\,\\text{g}$."
    ]
   },
   "massa": {
@@ -26,7 +26,7 @@
    "kysymys": "Laske massa yksikössä $\\text{g}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\text{cm}^{3}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: massa $m$ yksikössä $\\text{g}$.",
-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
+    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$. Kerro kumpikin puoli $V$:llä.",
     "**Muunnokset.** Ei tarvita: $\\text{g/cm}^{3}\\cdot\\text{cm}^{3}=\\text{g}$.",
     "**Laskeminen.** $m={{r}}\\,\\text{g/cm}^{3}\\cdot{{V}}\\,\\text{cm}^{3}$",
@@ -43,7 +43,7 @@
    "kysymys": "Laske, kuinka kauan kulkeminen kestää. Anna aika yksikössä $\\text{s}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: aika $t$ yksikössä $\\text{s}$.",
-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
+    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ t=\\dfrac{s}{v}$. Kerro kumpikin puoli $t$:llä ja jaa sitten $v$:llä.",
     "**Muunnokset.** Ei tarvita: $\\text{m}/(\\text{m/s})=\\text{s}$.",
     "**Laskeminen.** $t=\\dfrac{ {{s}}\\,\\text{m} }{ {{v}}\\,\\text{m/s} }$",
@@ -60,7 +60,7 @@
    "kysymys": "Laske kuljettu matka yksikössä $\\text{m}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $t={{t}}\\,\\text{s}$. Kysytty: matka $s$ yksikössä $\\text{m}$.",
-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
+    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ s=v\\,t$. Kerro kumpikin puoli $t$:llä.",
     "**Muunnokset.** Ei tarvita: $\\text{m/s}\\cdot\\text{s}=\\text{m}$.",
     "**Laskeminen.** $s={{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}$",

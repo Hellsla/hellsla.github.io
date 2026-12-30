@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "id": "fy3-r-sekoitus",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-6"
+ ],
+ "taito": "sekoitus",
+ "siemen": 10311,
+ "varianttia": [
+  {
+   "id": "loppu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-ominaislampokapasiteetit.png",
+   "muuttujat": {
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3,
+     "alue": [
+      "0.100",
+      "0.500"
+     ]
+    },
+    "t1": {
+     "yksikko": "°C",
+     "sn": 3,
+     "alue": [
+      "60.0",
+      "99.0"
+     ]
+    },
+    "m2": {
+     "yksikko": "kg",
+     "sn": 3,
+     "alue": [
+      "0.200",
+      "0.800"
+     ]
+    },
+    "t2": {
+     "yksikko": "°C",
+     "sn": 3,
+     "alue": [
+      "10.0",
+      "25.0"
+     ]
+    },
+    "c": {
+     "yksikko": "J/kg/K",
+     "sn": 3
+    },
+    "cw": {
+     "yksikko": "J/kg/K",
+     "sn": 4,
+     "alue": [
+      "4190",
+      "4190"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "al",
+     "alue": {
+      "c": [
+       "900",
+       "900"
+      ]
+     }
+    },
+    {
+     "id": "fe",
+     "alue": {
+      "c": [
+       "450",
+       "450"
+      ]
+     }
+    },
+    {
+     "id": "cu",
+     "alue": {
+      "c": [
+       "385",
+       "385"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(c*m1*t1 + cw*m2*t2)/(c*m1 + cw*m2)",
+    "yksikko": "°C",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "keskiarvo",
+     "kaava": "(t1 + t2)/2"
+    },
+    {
+     "id": "massat",
+     "kaava": "(m1*t1 + m2*t2)/(m1 + m2)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "loppu",
+   "syote": {
+    "m1": "0.250",
+    "t1": "95.0",
+    "m2": "0.400",
+    "t2": "18.0",
+    "c": "900",
+    "cw": "4190"
+   },
+   "vastaus": "27.1"
+  },
+  {
+   "variantti": "loppu",
+   "syote": {
+    "m1": "0.100",
+    "t1": "60.0",
+    "m2": "0.800",
+    "t2": "10.0",
+    "c": "385",
+    "cw": "4190"
+   },
+   "vastaus": "10.6"
+  },
+  {
+   "variantti": "loppu",
+   "syote": {
+    "m1": "0.500",
+    "t1": "99.0",
+    "m2": "0.200",
+    "t2": "25.0",
+    "c": "900",
+    "cw": "4190"
+   },
+   "vastaus": "50.9"
+  },
+  {
+   "variantti": "loppu",
+   "syote": {
+    "m1": "0.320",
+    "t1": "81.0",
+    "m2": "0.500",
+    "t2": "14.5",
+    "c": "450",
+    "cw": "4190"
+   },
+   "vastaus": "18.8"
+  }
+ ]
+}

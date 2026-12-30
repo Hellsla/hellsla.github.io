@@ -19,5 +19,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-lampoarvo": "When a fuel burns, its chemical energy is released as heat.",
+    "card:fy2-kilowattitunti": "Energy is counted in kilowatt-hours: $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$.",
+    "card:fy2-voimalaitos": "Ways of producing energy differ in features such as how easily they can be adjusted.",
+    "card:fy2-sateilyenergia": "The Sun's energy reaches the Earth as radiant energy."
+  }
 }

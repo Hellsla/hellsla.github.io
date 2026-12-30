@@ -1,6 +1,6 @@
 # Putoamiskiihtyvyys: $v = g\,t$
 
-> **Miksi** vasara ja höyhen osuivat Kuun pintaan yhtä aikaa, kun astronautti pudotti ne samaan aikaan, vaikka Maassa höyhen leijailee hitaasti alas?
+> **Miten** vasara ja höyhen putoavat, kun astronautti pudottaa ne Kuussa samaan aikaan, ja miksi Maassa höyhen leijailee hitaasti alas?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: astronautti Kuun harmaalla pinnalla mustaa taivasta vasten, taustalla kuumoduuli ja taivaalla Maa. Astronautti on pudottanut vasaran ja höyhenen samaan aikaan; haaleat välikuvat näyttävät, että ne ovat joka hetki samalla korkeudella ja että peräkkäisten välikuvien välit kasvavat putoamisen aikana." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -10,7 +10,7 @@
 Kun kappale päästetään putoamaan levosta, sen nopeus kasvaa. **Vapaa pudotus** on putoamista, jossa ilmanvastusta ei ole. Mittaukset näyttävät, että nopeus kasvaa vapaassa pudotuksessa joka sekunti yhtä paljon: Maan pinnalla $9{,}81\,\text{m/s}$ sekunnissa. Yhden sekunnin kuluttua nopeus on $9{,}81\,\text{m/s}$, kahden kuluttua $19{,}6\,\text{m/s}$ ja kolmen kuluttua $29{,}4\,\text{m/s}$. Kappale ei siis putoa tasaisella nopeudella kuten tasaisessa liikkeessä (luku *Tasainen liike – nopeus, paikka ja kuvaajat*), vaan se kiihtyy.
 
 <svg data-fig="free-fall" data-style="house" viewBox="0 0 600 560" role="img" aria-label="Kaavakuva mittakaavassa: pallo putoaa levosta mittatangon vierellä, ja sen paikat on piirretty hetkillä 0, 1, 2 ja 3 sekuntia. Pudotusmatkat ovat 0; 4,9; 19,6 ja 44,1 metriä, ja peräkkäiset välit 4,9; 14,7 ja 24,5 metriä kasvavat. Pallon alla oleva nuoli näyttää nopeuden, ja sen pituus on verrannollinen nopeuteen: 0; 9,81; 19,6 ja 29,4 metriä sekunnissa eli nopeus kasvaa joka sekunti yhtä paljon." style="max-width:100%;font-size:24px">
-  <image href="pics/fy1/fy1-6-free-fall.webp" x="0" y="0" width="600" height="562.5" preserveAspectRatio="none"/>
+  <image href="pics/fy1/fy1-6-free-fall.webp" x="0" y="-8.4" width="600" height="578.5" preserveAspectRatio="none"/>
   <foreignObject x="60" y="41.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
   <foreignObject x="47" y="127.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$10$</div></foreignObject>
   <foreignObject x="47" y="213.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$20$</div></foreignObject>
@@ -52,12 +52,12 @@ Kun ilmanvastusta ei ole, kaikki kappaleet putoavat samalla kiihtyvyydellä riip
   <foreignObject x="248.5" y="391.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{sama nopeus}$</div></foreignObject>
 </svg>
 
-Ilmassa tilanne on toinen. Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi kappaleen massa on, kun koko ja nopeus ovat samat: samankokoisista palloista kevyempi jää ilmassa jälkeen. Höyhenellä on suuri pinta ja pieni massa, joten ilmanvastus hidastaa sitä paljon enemmän kuin vasaraa, ja siksi kotona höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana; tyhjiössä kaikki kappaleet putoavat samoin.
+Ilmassa tilanne on toinen. Kun kaksi muodoltaan ja kooltaan samanlaista kappaletta liikkuu samassa ilmassa samalla nopeudella, niihin kohdistuu yhtä suuri ilmanvastus. Se hidastaa putoamista sitä enemmän, mitä pienempi massa on: samankokoisista palloista kevyempi jää ilmassa jälkeen. Höyhenellä on suuri pinta ja pieni massa, joten ilmanvastus hidastaa sitä paljon enemmän kuin vasaraa, ja siksi kotona höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana; tyhjiössä kaikki kappaleet putoavat samoin.
 
 ```pysahdy
 Vapaassa pudotuksessa kaikilla kappaleilla on sama $g$. Miksi höyhen kuitenkin putoaa kotona hitaammin kuin vasara?
 ---
-Ilmanvastus hidastaa samankokoisista kappaleista kevyttä enemmän kuin raskasta, kun nopeus on sama. Höyhenellä on suuri pinta ja pieni massa, joten ilma hidastaa sitä paljon enemmän kuin vasaraa. Massa vaikuttaa vain siksi, että ilmanvastus on mukana.
+Kun muoto, koko ja nopeus ilman suhteen ovat samat, ilmanvastus hidastaa kevyttä enemmän kuin raskasta. Höyhenellä on suuri pinta ja pieni massa, joten ilma hidastaa sitä paljon enemmän kuin vasaraa. Massa vaikuttaa vain siksi, että ilmanvastus on mukana.
 ```
 
 ## Kaava: Vapaan pudotuksen nopeus
@@ -76,7 +76,7 @@ v = g\,t
 
 missä $v$ on nopeus alaspäin ($\text{m/s}$), $g = 9{,}81\,\text{m/s}^2$ putoamiskiihtyvyys ja $t$ aika pudotuksen alusta ($\text{s}$). Kaava on lineaarinen malli $v = kt$, jossa kulmakerroin $k$ on $g$. Se pätee, kun ilmanvastusta ei ole.
 
-<svg data-fig="vt-graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="(t,v)-kuvaaja mittakaavassa: vapaasti putoavan kappaleen nopeus on suora, joka alkaa origosta. Pisteet ovat 9,81 m/s hetkellä 1,0 s, 19,6 m/s hetkellä 2,0 s, 29,4 m/s hetkellä 3,0 s ja 39,2 m/s hetkellä 4,0 s. Hetkien 1,0 s ja 3,0 s välillä aika kasvaa 2,0 s ja nopeus 19,6 m/s, joten suoran kulmakerroin on 9,81 m/s², putoamiskiihtyvyys g." style="max-width:100%;font-size:24px">
+<svg data-fig="vt-graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="(t,v)-kuvaaja mittakaavassa: vapaasti putoavan kappaleen nopeus on suora, joka alkaa origosta. Pisteet ovat 9,81 m/s hetkellä 1,0 s, 19,6 m/s hetkellä 2,0 s, 29,4 m/s hetkellä 3,0 s ja 39,2 m/s hetkellä 4,0 s. Hetkien 1,0 s ja 3,0 s välillä aika kasvaa 2,0 s ja nopeus 19,6 m/s, joten suoran kulmakerroin on noin 9,8 m/s², putoamiskiihtyvyys g." style="max-width:100%;font-size:24px">
   <line x1="184.5" y1="304" x2="184.5" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="277.5" y1="304" x2="277.5" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="370" y1="304" x2="370" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -120,7 +120,7 @@ missä $v$ on nopeus alaspäin ($\text{m/s}$), $g = 9{,}81\,\text{m/s}^2$ putoam
   <foreignObject x="382" y="185" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\Delta v = 19{,}6\,\text{m/s}$</div></foreignObject>
   <foreignObject x="477.5" y="106" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v = g\,t$</div></foreignObject>
   <foreignObject x="120" y="78" width="245" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$g = \dfrac{\Delta v}{\Delta t} = \dfrac{19{,}6\,\text{m/s}}{2{,}0\,\text{s}}$</div></foreignObject>
-  <foreignObject x="146" y="148.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$= 9{,}81\,\text{m/s}^2$</div></foreignObject>
+  <foreignObject x="146" y="148.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\approx 9{,}8\,\text{m/s}^2$</div></foreignObject>
 </svg>
 
 Putoavan kappaleen $(t, v)$-kuvaaja on siis origon kautta kulkeva nouseva suora. Sen kulmakerroin $\tfrac{\Delta v}{\Delta t}$ on putoamiskiihtyvyys, joten $g$ saadaan kuvaajasta lukemalla siltä kaksi kaukana toisistaan olevaa pistettä. Koska kiihtyvyys on vakio, mille tahansa aikavälille pätee $\Delta v = g\,\Delta t$: alaspäin liikkuvan kappaleen nopeus kasvaa sekunnissa $9{,}81\,\text{m/s}$ myös silloin, kun kappale ei lähtenyt levosta.
@@ -185,11 +185,11 @@ v &= 14{,}715 \cdot 1\,\text{m/s} \\
 **Järkevyys.** Kuvaajasta nähdään sama: hetkellä $1\,\text{s}$ nopeus on $9{,}81\,\text{m/s}$ ja hetkellä $2\,\text{s}$ se on $19{,}6\,\text{m/s}$, joten hetkellä $1{,}5\,\text{s}$ nopeus on näiden arvojen puolivälissä, noin $15\,\text{m/s}$. Nopeus $53\,\text{km/h}$ on kaupunkiliikenteen autolle tavallinen vauhti, ja se on järkevä tulos pudotukselle, joka kestää vain puolitoista sekuntia.
 
 ## Yleinen virhekäsitys
-Raskas kappale ei putoa nopeammin kuin kevyt: kun ilmanvastusta ei ole, kaikilla kappaleilla on sama $g$. Arkikokemus näyttää toista, koska ilmanvastus hidastaa samankokoisista kappaleista kevyttä enemmän kuin raskasta, ja höyhenellä on suuri pinta ja pieni massa. Toinen virhe on pitää lukua $g = 9{,}81\,\text{m/s}^2$ nopeutena: se kertoo, kuinka paljon nopeus kasvaa joka sekunti, ja nopeus itse on $g\,t$.
+Raskas kappale ei putoa nopeammin kuin kevyt: kun ilmanvastusta ei ole, kaikilla kappaleilla on sama $g$. Arkikokemus näyttää toista, koska ilmanvastus hidastaa samanmuotoisista ja samankokoisista kappaleista kevyttä enemmän kuin raskasta samalla nopeudella, ja höyhenellä on suuri pinta ja pieni massa. Toinen virhe on pitää lukua $g = 9{,}81\,\text{m/s}^2$ nopeutena: se kertoo, kuinka paljon nopeus kasvaa joka sekunti, ja nopeus itse on $g\,t$.
 
 ## Tiivistelmä
 - Vapaassa pudotuksessa ei ole ilmanvastusta. Kappaleen nopeus kasvaa joka sekunti yhtä paljon.
 - Putoamiskiihtyvyys on Maan pinnalla $g = 9{,}81\,\text{m/s}^2$, ja se on sama kaikille kappaleille massasta riippumatta.
 - Levosta lähteneen kappaleen nopeus on $v = g\,t$, ja $(t, v)$-kuvaaja on origon kautta kulkeva suora, jonka kulmakerroin on $g$.
-- Ilmassa ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samankokoisilla kappaleilla ja samalla nopeudella, joten kaava $v = g\,t$ pätee vain, kun ilmanvastus voidaan jättää huomiotta.
+- Ilmassa ilmanvastus hidastaa samanmuotoisia ja samankokoisia kappaleita samalla nopeudella sitä enemmän, mitä pienempi massa on, joten kaava $v = g\,t$ pätee vain, kun ilmanvastus voidaan jättää huomiotta.
 - Muunnos: nopeudella $1\,\text{m/s}$ kuljetaan tunnissa $3600\,\text{m} = 3{,}6\,\text{km}$, joten $1\,\text{m/s} = 3{,}6\,\text{km/h}$.

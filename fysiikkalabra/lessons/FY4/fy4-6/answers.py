@@ -28,7 +28,7 @@ a["fy4-6-L1-03"] = sf(120 / (40 * g), 2)                          # constant vel
 a["fy4-6-L1-04"] = sf(0.80 * g * math.cos(r(20)), 2)              # book on a 20° lid: y: N − mg cos α = 0 → N = 7,37 N
 a["fy4-6-L1-05"] = sf(12 * g * math.sin(r(30)), 2)                # component along the slope: G_x = mg sin α = 58,9 N
 # Level 2: two steps
-a["fy4-6-L2-01"] = sf((g * math.sin(r(12)) - 3.0 / 4.0) / (g * math.cos(r(12))), 2)   # sled from rest, v = 3,0 m/s after 4,0 s (a = 0,75 m/s²): mu = (g sin α − a)/(g cos α) = 0,134
+a["fy4-6-L2-01"] = (g * math.sin(r(20)) - 8.0 / 4.0) / (g * math.cos(r(20)))   # sled from rest, v = 8,0 m/s after 4,0 s (a = 2,0 m/s²): mu = (g sin α − a)/(g cos α) = 0,147 (with N = mg 0,138)
 a["fy4-6-L2-02"] = sf((150 - 0.30 * 40 * g) / 40, 2)              # pallet pulled by a level rope: x: T − mu mg = ma → a = 0,807 m/s²
 pts = [(5.0, 1.1), (10.0, 2.1), (15.0, 3.3), (20.0, 4.2), (25.0, 5.4)]   # graph: (N, F_mu) of the figure "mittaus"
 a["fy4-6-L2-03"] = sf(sum(n * f for n, f in pts) / sum(n * n for n, f in pts), 2)   # slope of the line through the origin = 0,213
@@ -40,7 +40,7 @@ a["fy4-6-L3-02"] = sf(3.0 ** 2 / (2 * aup), 2)                    # v² = v0² �
 muE = math.tan(r(30)) - 2.0 / (g * math.cos(r(30)))      # friction coefficient implied by a = 2,0 m/s² on Earth (0,342)
 a["fy4-6-L3-03"] = sf(gK * (math.sin(r(30)) - muE * math.cos(r(30))), 2)   # Moon: a = 2,0·g_Kuu/g = 0,33 m/s²
 # Level 1 additions
-a["fy4-6-L1-07"] = math.ceil(0.45 * 50 * g / 10) * 10           # box at rest: F = mu0 N = mu0 mg = 220,7 N; an "at least" value rounds up to two figures: 230 N (P7c)
+a["fy4-6-L1-07"] = math.ceil(0.450 * 50.0 * g)                  # box at rest: F = mu0 N = mu0 mg = 220,7 N; an "at least" value rounds up to three figures: 221 N (P7c)
 # Level 2 additions
 fs = [0.85, 1.62, 2.50, 3.31, 4.02]; Ns = [m * g for m in (0.20, 0.40, 0.60, 0.80, 1.00)]   # friction against N = mg (data table)
 a["fy4-6-L2-05"] = sf(sum(n * f for n, f in zip(Ns, fs)) / sum(n * n for n in Ns), 2)   # slope of the line through the origin = 0,416

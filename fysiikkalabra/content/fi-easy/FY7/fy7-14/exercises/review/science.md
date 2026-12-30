@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7f19929160d7f4d9
+CONTENT-HASH: 34f53dc05e8cc85a
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (fy7-14-L3-05, Kuvaajan lukeminen) — the intercept is called "eikä se ole mittaus", which implies the table rows are measurements, while the task text no longer says what kind of data the table holds. Not an error: the task nowhere claims a measurement was made. If a label is wanted, the caption can carry it.
 
 ## Checked
-- Delta: the diff is one phrase in fy7-14-L3-05, "(esimerkkiaineisto)" removed from the sentence that introduces the table. No number, symbol, answer, unit or tolerance changed; solutions.md and answers.py are untouched.
-- The removal makes no claim false: the sentence says only what the table holds (the distance $x$ of the dark fringes from the line of contact).
-- L3-05 recomputed from the table with my own least-squares fit: slope $\Delta x = 1{,}896\,\text{mm}$, intercept $0{,}05\,\text{mm}$, $D = \dfrac{L}{\Delta x}\cdot\dfrac{\lambda}{2} = 12{,}42\,\mu\text{m}$, equal to the key (12.423, tolerance 4 %). The solution's $12{,}44\,\mu\text{m}$ from the eye fit is inside it.
-- Phase-shift count unchanged and right: only the lower surface (air to glass) inverts, so the contact line is dark with $k = 0$.
-- The label still stands in the two level-2 table tasks of this set; that is a matter of consistent wording, not of physics.
-- Every other task stands as recomputed in the previous report.
-- Hash 7f19929160d7f4d9 at the start and at the end.
+- Scope: the delta only (L3-02 task, answer and solution; tolerances and ranges of L2-05 and L3-05; the ilmakiila figure; answers.py).
+- L3-02 recomputed: 0.957^8 = 70.36 %; losses added 65.6 %; coated 0.987^8 = 90.06 %; difference 19.7 percentage points, ratio 1.28. The product model and its assumptions (no absorption, reflected light lost) are stated in the task.
+- 4.3 % per surface agrees with n = 1.52 (4.26 %) and with the lesson's brief.
+- L2-05: tolerance 0.045 accepts 1.256-1.374, L3-05: 11.86-12.98 µm; the "good answer" ranges lie inside, and so do the rounded 1.3 and 12.
+- Figure ilmakiila drawn and looked at: rays 1 and 2 leave the upper and lower surface of the air layer, D and L as in the task; no inversion and no value given away.
+- answers.py runs; every key agrees with exercises.json.
+- Answers, tolerances, mistake values and data rows are the same as in Finnish; the 21 added mistake values are those already judged there, and each feedback names the error that gives the value.
+- L1-08: 1.50 with three figures is right (798 : 532).
+- Hash the same at the start and the end.

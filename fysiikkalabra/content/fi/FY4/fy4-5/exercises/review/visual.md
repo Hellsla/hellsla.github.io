@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b2662c2dc2d80dc7
+CONTENT-HASH: 13e35375a1b0dd0a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] fy4-5 L3-04 (task 6-24) Kaava — the inline $a_y = \dfrac{T - mg}{m}$ sits on tight lines; the denominator m touches the next line (h_1, h_2, h_3). Legible; a display line would be cleaner. Same pattern in a few other long Kaava paragraphs.
-- [Minor] fy4-5 L2 (task 6-13 and similar) Sijoitus — the new symbolic form is simplified to one display, good; no issue, noted only that the Kaava step of 6-24 is now a long paragraph (still under 120 words).
+- [Minor] 6-21 (L3-04, unchanged, earlier polish) — $30\,{}^\circ$ renders "30 °" with a gap — write $30^\circ$.
 
 ## Checked
-- Delta: solutions.md Kaava and two Sijoitus changes; hash same at start and end.
-- Opened fy4-5-open-exercises-1280-2.png (6-2: Kaava now opens with the vector sum ΣF = F_1 + F_2 + F_3 + F_4 as a display with overlines; the figure above is unchanged), fy4-5-open-exercises-L2-1280-6.png (a = sqrt(F_1^2 + F_2^2)/m: Sijoitus starts with a, one aligned chain, Vastaus and Järkevyys intact; start of 6-14), fy4-5-open-exercises-L3-1280-9.png (6-24 Kaava with Newton's law, h_1..h_3 and h = h_1 + h_2 + h_3, then Muunnokset and Sijoitus).
-- Section order kept, spacing even, nothing clipped; overlines on vectors and magnitudes plain as in the house rule; units and decimal commas unchanged. 1280 px captures; packet layout checks passed at all widths.
+- Delta: own 390 px captures from preview/ of 6-21 (L3-04) and 6-17 (L2-08), solutions open; 6-17 also at 1280 px.
+- Both changed sentences render; the 6-17 solution diagram does show $\overline{F}_1$ and $\overline{F}_2$ in the task picture's directions and length ratio, as the new sentence says.
+- No .katex-error, no horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

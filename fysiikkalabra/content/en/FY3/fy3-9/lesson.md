@@ -33,18 +33,18 @@ Boyle's law can be verified experimentally. Air is sealed in a syringe, and the 
 
 When a gas is heated, its particles move faster. If the piston can move so that the pressure stays constant (an isobaric change), the gas expands. When the amount of gas stays the same and the gas is dilute, its volume is directly proportional to the temperature in kelvins. If the volume is instead kept constant (an isochoric change), the pressure rises, and it is directly proportional to the temperature in kelvins. In both cases the temperature must be given in kelvins, because the proportionality starts from absolute zero.
 
-<svg data-fig="iso-processes" viewBox="0 0 600 412" role="img" aria-label="Two changes of state, schematic picture. On the left, an isobaric change: the piston of the cylinder is loaded by an object of constant weight, so when the gas warms from temperature T₁ to temperature T₂, the piston rises and the volume increases from V₁ to V₂; the velocity arrows of the particles are longer. On the right, an isochoric change: the volume V of a rigid, closed container stays the same, and when the gas warms, the needle of the pressure gauge turns to the greater pressure p₂." style="max-width:100%;font-size:24px">
+<svg data-fig="iso-processes" viewBox="0 0 600 412" role="img" aria-label="Two changes of state, schematic picture. On the left, an isobaric change: the piston of the cylinder is loaded by an object of constant weight, so when the gas warms from temperature T₁ to temperature T₂, the piston rises and the volume increases from V₁ to V₂; the velocity arrows of the particles are longer. On the right, an isochoric change: the volume V of a rigid, closed container stays the same, and when the gas warms, the needle of the pressure gauge turns to the greater pressure p₂. The heat Q enters the gas from outside: the orange arrow under the container being heated (T₁) points into the bottom of the container." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-9-iso-processes.webp" x="0" y="0" width="600" height="420" preserveAspectRatio="none"/>
   <foreignObject x="96" y="11.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{isobaric}$</div></foreignObject>
   <foreignObject x="390" y="11.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{isochoric}$</div></foreignObject>
   <foreignObject x="65" y="209.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$m$</div></foreignObject>
-  <foreignObject x="40" y="349.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_1\text{, }V_1$</div></foreignObject>
+  <foreignObject x="40" y="381.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_1\text{, }V_1$</div></foreignObject>
   <foreignObject x="205" y="164.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$m$</div></foreignObject>
   <foreignObject x="180" y="349.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_2\text{, }V_2$</div></foreignObject>
-  <foreignObject x="136" y="303.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
-  <foreignObject x="355" y="349.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_1\text{, }p_1$</div></foreignObject>
+  <foreignObject x="104" y="348.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <foreignObject x="355" y="381.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_1\text{, }p_1$</div></foreignObject>
   <foreignObject x="475" y="349.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_2\text{, }p_2$</div></foreignObject>
-  <foreignObject x="440" y="303.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <foreignObject x="404" y="348.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q$</div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -158,9 +158,9 @@ where $T_1$ and $T_2$ are the temperatures of the gas in kelvins (K) in the init
 
 The temperature in kelvins is obtained from the Celsius temperature $\theta$ by adding 273.15:
 ```latex
-T = \theta + 273.15\,\text{K}
+\frac{T}{\text{K}} = \frac{\theta}{{}^\circ\text{C}} + 273.15
 ```
-where $\theta$ is the temperature in degrees Celsius as a number; in calculations $273\,\text{K}$ is enough.
+where $T$ is the temperature in kelvins and $\theta$ the Celsius temperature; in calculations the number $273$ is enough.
 
 <svg data-fig="absolute-zero" viewBox="0 0 600 640" role="img" aria-label="Graphs to scale when T is 0–400 K. Above, the volume of a gas at constant pressure, below, the pressure of a gas at constant volume, as a function of the temperature in kelvins. The measurement points between 253 and 373 K are on a straight line. The extension of the line, drawn dashed, passes through the origin: the volume or the pressure would be zero at absolute zero, 0 K, that is, −273 °C." style="max-width:100%;font-size:24px">
   <line x1="179.5" y1="240" x2="179.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

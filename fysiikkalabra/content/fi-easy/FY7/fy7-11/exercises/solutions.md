@@ -85,7 +85,7 @@
 **Periaate:** Pisaran pinnassa valo taittuu taittumislain mukaan, ja ilman taitekerroin on pyöristettynä $1$. Säde kääntyy kahdessa taittumisessa ja yhdessä heijastuksessa. Siksi violetti valo näkyy kulmassa $\theta = 4\beta - 2\alpha$ vastapisteen suunnasta. Vastapiste on yhtä paljon horisontin alapuolella kuin aurinko on sen yläpuolella. Siksi kaaren huippu on korkeudella $\theta - h$.
 **Kaava:** $\sin\alpha = n \sin\beta$, josta $\sin\beta = \dfrac{\sin\alpha}{n}$, $\theta = 4\beta - 2\alpha$ ja $h_\text{v} = \theta - h$
 **Muunnokset:** Niitä ei tarvita: kulmat ovat asteina.
-**Sijoitus:** $\sin\beta = \dfrac{\sin 58{,}8^\circ}{1{,}343} = 0{,}63691$, joten $\beta = 39{,}56^\circ$; $\theta = 4 \cdot 39{,}56^\circ - 2 \cdot 58{,}8^\circ = 158{,}25^\circ - 117{,}60^\circ = 40{,}65^\circ$ ja $h_\text{v} = 40{,}65^\circ - 25{,}0^\circ = 15{,}65^\circ$
+**Sijoitus:** $\sin\beta = \dfrac{\sin 58{,}8^\circ}{1{,}343} = 0{,}63691$, joten $\beta = 39{,}5615^\circ$; $\theta = 4 \cdot 39{,}5615^\circ - 2 \cdot 58{,}8^\circ = 158{,}246^\circ - 117{,}600^\circ = 40{,}646^\circ$ ja $h_\text{v} = 40{,}646^\circ - 25{,}0^\circ = 15{,}646^\circ$
 **Vastaus:** $15{,}6^\circ$, yhden desimaalin tarkkuudella kuten auringon korkeus $25{,}0^\circ$.
 **Järkevyys:** Violetin kulma $40{,}6^\circ$ on pienempi kuin punaisen kulma $42^\circ$. Siksi violetti reuna on alempana kuin punainen reuna, jonka huippu on noin $17^\circ$:n korkeudella. Jos aurinko olisi yli $40{,}6^\circ$:n korkeudella, violetin kaaren huippu jäisi horisontin alapuolelle.
 
@@ -95,19 +95,19 @@
 **Periaate:** Kumpikin väri taittuu kummassakin pinnassa omalla taitekertoimellaan, koska taitekerroin riippuu aallonpituudesta. Molemmat värit tulevat samasta suunnasta, joten lähtevien säteiden välinen kulma on poikkeamakulmien erotus. Prisman geometriasta saadaan $\alpha_2 + \alpha_3 = A$ ja $\delta = \alpha_1 + \alpha_4 - A$.
 **Kaava:** $$\begin{aligned} \sin\alpha_2 &= \frac{\sin\alpha_1}{n} \\ \alpha_3 &= A - \alpha_2 \\ \sin\alpha_4 &= n \sin\alpha_3 \\ \delta &= \alpha_1 + \alpha_4 - A \\ \Delta\delta &= \delta_\text{v} - \delta_\text{p} \\ &= \alpha_{4,\text{v}} - \alpha_{4,\text{p}} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: kulmat ovat asteina, ja taitekertoimilla ei ole yksikköä.
-**Sijoitus:** Punainen: $\sin\alpha_2 = \dfrac{\sin 45{,}0^\circ}{1{,}5143} = 0{,}46695$, $\alpha_2 = 27{,}84^\circ$, $\alpha_3 = 50{,}0^\circ - 27{,}84^\circ = 22{,}16^\circ$, $\sin\alpha_4 = 1{,}5143 \cdot \sin 22{,}16^\circ = 0{,}57119$, $\alpha_4 = 34{,}83^\circ$. Violetti: $\sin\alpha_2 = \dfrac{\sin 45{,}0^\circ}{1{,}5302} = 0{,}46210$, $\alpha_2 = 27{,}52^\circ$, $\alpha_3 = 22{,}48^\circ$, $\sin\alpha_4 = 1{,}5302 \cdot \sin 22{,}48^\circ = 0{,}58509$, $\alpha_4 = 35{,}81^\circ$. $\Delta\delta = 35{,}81^\circ - 34{,}83^\circ = 0{,}98^\circ$
-**Vastaus:** $0{,}98^\circ$ sadasosa-asteiksi pyöristetyillä välituloksilla (tarkoilla välituloksilla $0{,}966^\circ \approx 0{,}97^\circ$). Vastauksessa on kaksi merkitsevää numeroa, koska tulos on kahden lähes yhtä suuren kulman erotus.
-**Järkevyys:** Poikkeamakulmat ovat $\delta_\text{p} = 29{,}83^\circ$ ja $\delta_\text{v} = 30{,}81^\circ$. Violetti poikkeaa enemmän, kuten pitää. Ero on suurempi kuin yhdessä pinnassa tasapaksussa lasissa (noin $0{,}3^\circ$), koska prisman toinen pinta kasvattaa sitä.
+**Sijoitus:** Punainen: $\sin\alpha_2 = \dfrac{\sin 45{,}0^\circ}{1{,}5143} = 0{,}46695$, $\alpha_2 = 27{,}837^\circ$, $\alpha_3 = 50{,}0^\circ - 27{,}837^\circ = 22{,}163^\circ$, $\sin\alpha_4 = 1{,}5143 \cdot \sin 22{,}163^\circ = 0{,}57127$, $\alpha_4 = 34{,}839^\circ$. Violetti: $\sin\alpha_2 = \dfrac{\sin 45{,}0^\circ}{1{,}5302} = 0{,}46210$, $\alpha_2 = 27{,}523^\circ$, $\alpha_3 = 22{,}477^\circ$, $\sin\alpha_4 = 1{,}5302 \cdot \sin 22{,}477^\circ = 0{,}58502$, $\alpha_4 = 35{,}804^\circ$. $\Delta\delta = 35{,}804^\circ - 34{,}839^\circ = 0{,}966^\circ$ (pyöristämättömistä kulmista)
+**Vastaus:** $0{,}97^\circ$. Vastauksessa on kaksi merkitsevää numeroa, koska tulos on kahden lähes yhtä suuren kulman erotus.
+**Järkevyys:** Poikkeamakulmat ovat $\delta_\text{p} = 29{,}84^\circ$ ja $\delta_\text{v} = 30{,}80^\circ$. Violetti poikkeaa enemmän, kuten pitää. Ero on suurempi kuin yhdessä pinnassa tasapaksussa lasissa (noin $0{,}3^\circ$), koska prisman toinen pinta kasvattaa sitä.
 
 ## fy7-11-L3-02
 **Annettu:** tulokulma $\alpha = 80{,}0^\circ$, veden taitekerroin punaiselle valolle $n = 1{,}332$, yksi heijastus pisaran takapinnasta
-**Kysytty:** kulma $\theta$ vastapisteen suunnasta asteina ja sen vertailu punaisen reunan kulmaan $42{,}3^\circ$
+**Kysytty:** kulma $\theta$ vastapisteen suunnasta asteina ja sen vertailu punaisen reunan kulmaan $42{,}2^\circ$ (taitekertoimella $1{,}332$)
 **Periaate:** Pisaran pinnassa valo taittuu taittumislain mukaan, ja ilman taitekerroin on pyöristettynä $1$. Säde kääntyy kahdessa taittumisessa ja yhdessä heijastuksessa. Siksi lähtevän valon kulma vastapisteen suunnasta on $\theta = 4\beta - 2\alpha$. Sateenkaaren punainen reuna on kulmassa, jota yksikään punainen säde ei ylitä.
 **Kaava:** $\sin\alpha = n \sin\beta$, josta $\sin\beta = \dfrac{\sin\alpha}{n}$, ja $\theta = 4\beta - 2\alpha$
 **Muunnokset:** Niitä ei tarvita: kulmat ovat asteina.
 **Sijoitus:** $\sin\beta = \dfrac{\sin 80{,}0^\circ}{1{,}332} = 0{,}73935$, joten $\beta = 47{,}676^\circ$, ja $\theta = 4 \cdot 47{,}676^\circ - 2 \cdot 80{,}0^\circ = 190{,}70^\circ - 160{,}0^\circ = 30{,}70^\circ$
-**Vastaus:** $30{,}7^\circ$, kolme merkitsevää numeroa kuten tulokulmassa $80{,}0^\circ$. Kulma on pienempi kuin punaisen reunan kulma $42{,}3^\circ$, joten valo näkyy kaaren sisäpuolella.
-**Järkevyys:** Punaisen valon kulma ei voi olla yli $42{,}3^\circ$, ja tulos on sitä pienempi. Pisaran reunan lähelle osuvat säteet valaisevat kaaren sisäpuolista taivasta. Siksi taivas on kaaren sisäpuolella vaaleampi kuin ulkopuolella.
+**Vastaus:** $30{,}7^\circ$, kolme merkitsevää numeroa kuten tulokulmassa $80{,}0^\circ$. Kulma on pienempi kuin punaisen reunan kulma $42{,}2^\circ$, joten valo näkyy kaaren sisäpuolella.
+**Järkevyys:** Punaisen valon kulma ei voi olla yli $42{,}2^\circ$, ja tulos on sitä pienempi. Pisaran reunan lähelle osuvat säteet valaisevat kaaren sisäpuolista taivasta. Siksi taivas on kaaren sisäpuolella vaaleampi kuin ulkopuolella.
 
 ## fy7-11-L3-03
 **Annettu:** punainen reuna: tulokulma $\alpha_\text{p} = 59{,}5^\circ$, taitekerroin $n_\text{p} = 1{,}3315$; violetti reuna: $\alpha_\text{v} = 58{,}8^\circ$, $n_\text{v} = 1{,}3431$; yksi heijastus pisaran takapinnasta

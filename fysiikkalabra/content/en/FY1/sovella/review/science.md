@@ -1,26 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9fa139dd20159877
+CONTENT-HASH: 0cb1603e1d0bd689
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY1/sovella/solutions.md fy1-s2 a) item 4: "The difference of 0.33 s may be entirely measurement error". With hand timing of about 0.1 s, the difference more likely comes from the push and the lowered ramp (item 1). Suggest "without an uncertainty estimate one cannot tell whether the difference is larger than it". This is carried over from the previous round and is not part of this delta.
+- fy1-s1 d, tick 1: the interval is 0.4-2.0 s only, though part b also accepts points from 0.6 s (as before).
+- fy1-s1 b: the solution accepts a slope from a software fit, but the graph_read tick asks for two points read from the line (shared text, not changed here).
 
 ## Checked
-- Delta review against the previous PASS (5d24bdb32e2117a4, review commit faf35f81d3). `git diff` of `content/en/FY1/sovella` and `lessons/FY1/sovella` since that commit shows one changed line: fy1-s2 a) item 3.
-  - Old wording: "a person's reaction time varies by about 0.1–0.2 s".
-  - New wording: "the uncertainty of a time taken by hand is about 0.1–0.2 s".
-- Physics of the new wording:
-  - It is correct. It gives the uncertainty of a hand-timed interval, not the reaction time itself, and the magnitude is right.
-  - It agrees with the repeat data. The half-ranges are 0.08 and 0.07 s, and the spread of the repeats is about 0.1 s.
-  - It agrees with the Reasonableness line in b), which links that spread to reaction time.
-  - It makes the fix (hundredths plus an uncertainty from the repeats) consistent. This answers the earlier Polish point on item 3.
-- The new line matches the Finnish original (fi solutions.md line 114, "käsin otetun ajan epävarmuus on noin 0,1–0,2 s").
-- The number is a LaTeX number with its unit. No rubric criterion, answer or other number depends on this line.
-- One script recomputed the fy1-s2 numbers:
-  - means 2.37 and 2.40 s;
-  - half-ranges 0.08 and 0.07 s;
-  - standard errors 0.031 and 0.025 s;
-  - original difference 0.328 s.
-  - All agree with answers.py (unchanged).
-- The hash was 9fa139dd20159877 (`practice.py hash FY1 --lang en`) at the start and at the end.
+- Delta review of the rubric only, against main: every other field of tasks.json is unchanged (compared by script), and solutions.md and the shared criteria texts are the same as on main. No page or capture was viewed.
+- Points: every tick is 1 point, each part has the same points as before, total 41 (12 + 15 + 14).
+- Recomputed from the task tables: fit 0.800 m/s (t from 0.4 s) and 0.799 m/s (t from 0.6 s), constant term -0.16 m, 7.8 m at 10 s; means 2.37 s and 2.40 s, half ranges 0.08 s and 0.07 s, difference 0.03 s. The ticks agree.
+- s1: each tick is asked by its part and shown in the model answer.
+- s2 a: four weaknesses, each with a reason and a fix, as the task asks. b and c agree with the solution, also when the standard error is used.
+- s3: the six 2-point criteria are each split into two acts; the only content dropped is the word "correctly" for the calculated result.
+- Translation: every tick was read against the Finnish one; act, numbers, units, tags and keys agree.
+- fy1-s1 d, tick 1 was re-read after its interval was restored to 0.4–2.0 s: it says the same as the Finnish tick, and `practice.py check FY1` passes.

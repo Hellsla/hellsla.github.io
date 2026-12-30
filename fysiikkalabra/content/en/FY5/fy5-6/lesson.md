@@ -122,7 +122,17 @@ In one revolution the satellite travels the circumference $2\pi r$ of the circle
 ```latex
 T = \frac{2\pi r}{v}
 ```
-where $T$ is the orbital period ($\text{s}$). The orbit of a faraway satellite is longer and its speed lower, so the orbital period grows quickly as the distance grows: the ISS goes round the Earth in about an hour and a half, the Moon in about $27\,\text{d}$. When the radius and the orbital period of a satellite are measured, the same equation can also be solved for the mass $M$ of the central body. This is how, for example, the masses of the Earth, the Sun and Mars have been determined.
+where $T$ is the orbital period ($\text{s}$). The orbit of a faraway satellite is longer and its speed lower, so the orbital period grows quickly as the distance grows: the ISS goes round the Earth in about an hour and a half, the Moon in about $27\,\text{d}$. When the orbital radius and the orbital period of a satellite are measured, the mass $M$ of the central body can also be calculated (see the next section). This is how, for example, the masses of the Earth, the Sun and Mars have been determined.
+
+### Orbital period and orbital radius
+Often the orbital period is known but the speed is not. Then the speed is eliminated from the equations: $v = \tfrac{2\pi r}{T}$ is substituted into the equation $v^2 = \tfrac{\gamma M}{r}$.
+```latex
+\begin{aligned}
+\frac{4\pi^2 r^2}{T^2} &= \frac{\gamma M}{r} \\
+r^3 &= \frac{\gamma M T^2}{4\pi^2}
+\end{aligned}
+```
+where $r$ is the radius of the orbit ($\text{m}$), $T$ the orbital period ($\text{s}$), $M$ the mass of the central body ($\text{kg}$) and $\gamma$ the gravitational constant. The radius is obtained with a cube root, and the same equation gives the mass of the central body: $M = \tfrac{4\pi^2 r^3}{\gamma T^2}$. So the orbital period determines the orbital radius. With $T = 23\,\text{h}\;56\,\text{min} = 86\,160\,\text{s}$ we get $r \approx 4.22 \cdot 10^{7}\,\text{m}$, so the orbit is about $35\,800\,\text{km}$ above the surface of the Earth.
 
 ```pysahdy
 A satellite orbits in a circle at a speed of $3.0\,\text{km/s}$, and one revolution takes $4.0\,\text{h}$. How long is the orbit?
@@ -143,7 +153,7 @@ The station and the astronaut are in free fall: only gravity acts on each, and e
   <foreignObject x="27.5" y="11.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{on the Earth's surface}$</div></foreignObject>
   <foreignObject x="352.5" y="11.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{on a space station}$</div></foreignObject>
   <foreignObject x="111.5" y="267" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
-  <foreignObject x="175.5" y="140" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <foreignObject x="185.5" y="140" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
   <foreignObject x="115" y="341.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{a} = \overline{0}$</div></foreignObject>
   <foreignObject x="411.5" y="256" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="511.5" y="203.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
@@ -177,10 +187,10 @@ The distances of the Earth and Halley's comet are measured from the Sun, the dis
   <image href="pics/fy5/fy5-6-radat.webp" x="0" y="0" width="600" height="367.5" preserveAspectRatio="none"/>
   <foreignObject x="52.5" y="11.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{orbit of the Earth}$</div></foreignObject>
   <foreignObject x="321" y="11.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{orbit of Halley's comet}$</div></foreignObject>
-  <foreignObject x="52" y="141.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Earth}$</div></foreignObject>
+  <foreignObject x="60" y="141.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Earth}$</div></foreignObject>
   <foreignObject x="14" y="309.5" width="272" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$147.1\text{–}152.1\ \text{million km}$</div></foreignObject>
   <foreignObject x="328" y="123.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{comet}$</div></foreignObject>
-  <foreignObject x="533" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{Sun}$</div></foreignObject>
+  <foreignObject x="533" y="219.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{Sun}$</div></foreignObject>
   <foreignObject x="325" y="309.5" width="250" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$88\text{–}5250\ \text{million km}$</div></foreignObject>
 </svg>
 
@@ -190,7 +200,7 @@ The distance of Halley's comet from the Sun is $88\,\text{million km}$ at its sm
 No. The greatest distance is about $60$ times the smallest, but on a circular orbit the distance from the central body would stay constant.
 ```
 
-Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS thin air brakes the station and its orbit slowly descends, so the station is raised with engines regularly.
+Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS the thin air slows the station down and its orbit slowly descends, so the station is raised with engines regularly.
 
 ## Worked example
 The International Space Station ISS orbits the Earth in a nearly circular orbit at an altitude of about $420\,\text{km}$. Calculate the orbital speed and the orbital period of the station. The mass of the Earth is $M = 5.97 \cdot 10^{24}\,\text{kg}$ and its radius $R = 6371\,\text{km}$. Air resistance is ignored.
@@ -202,6 +212,25 @@ The International Space Station ISS orbits the Earth in a nearly circular orbit 
 <!-- vaihe -->
 
 **Principle.** When air resistance is ignored, only the gravitational force of the Earth acts on the station. It is therefore the net force and, in a circular orbit, gives the centripetal acceleration towards the centre of the Earth: $\gamma \tfrac{Mm}{r^2} = \tfrac{mv^2}{r}$. The orbital radius is measured from the centre of the Earth, so $r = R + h$.
+
+<svg data-fig="iss-voimat" viewBox="0 0 600 360" role="img" aria-label="Free-body diagram: the only force on the satellite is the gravitational force towards the centre of the Earth; the velocity is tangential and the acceleration points towards the centre." style="max-width:100%;font-size:24px">
+  <rect x="240" y="58" width="100" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="290" y1="80" x2="290" y2="233" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M290,250 L282,232 L298,232 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="299.5" y="227.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="355" y1="80" x2="463" y2="80" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M452,86.5 L465,80 L452,73.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="470.5" y="61.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="215" y1="80" x2="215" y2="178" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M208.5,167 L215,180 L221.5,167" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="188.5" y="189.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}_\text{n}$</div></foreignObject>
+  <foreignObject x="267.5" y="22.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ISS}$</div></foreignObject>
+  <circle cx="290" cy="308" r="6" fill="#6b7480"/>
+  <foreignObject x="186" y="321.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{centre of the Earth}$</div></foreignObject>
+  <line x1="470" y1="150" x2="470" y2="230" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M463.5,217 L470,230 L476.5,217" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="332" y="237.5" width="236" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$+\ \text{(radial direction)}$</div></foreignObject>
+</svg>
 
 <!-- vaihe -->
 

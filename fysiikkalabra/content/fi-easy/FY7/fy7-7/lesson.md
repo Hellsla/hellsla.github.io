@@ -13,6 +13,8 @@ Luvussa *Sähkömagneettinen induktio* käämiin syntyi induktiojännite, kun se
 
 Kun käämin taso on kohtisuorassa kenttää vastaan, kenttäviivoja kulkee käämin läpi eniten. Silloin vuo on suurin, $\Phi = BA$. Neljänneskierroksen jälkeen käämin taso on kentän suuntainen. Yksikään kenttäviiva ei kulje käämin läpi, joten vuo on nolla. Seuraavan neljänneksen jälkeen kenttä kulkee käämin läpi taas kohtisuoraan, mutta käämin toiselta puolelta. Silloin vuo on $-BA$. Kun käämi pyörii tasaisesti, vuo vaihtelee siis koko ajan arvojen $BA$ ja $-BA$ välillä.
 
+Väliasennoissa vuo saadaan näin. Käämi on kääntynyt kulman $\varphi$ asennosta, jossa sen taso on kohtisuorassa kenttää vastaan. Silloin käämi näyttää kentän suunnasta katsottuna kaventuneen. Kenttäviivoja kulkee sen läpi vain pinta-alan $A\cos\varphi$ verran, joten $\Phi = BA\cos\varphi$. Kun käämi pyörii tasaisesti, kulma kasvaa tasaisesti, $\varphi = 2\pi f t$. Siksi vuo vaihtelee kosinin tavoin.
+
 <svg data-fig="generator" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva vaihtovirtageneraattorista, ei mittakaavassa. Ylhäällä on magneetin N-napa ja alhaalla S-napa, joten magneettikenttä osoittaa alaspäin. Napojen välissä on kuparinen käämi. Käämiä pyöritetään vaakasuoran akselin ympäri. Käämin johtimen päät on kytketty akselilla oleviin kahteen liukurenkaaseen. Renkaita koskettavat hiiliharjat. Harjoista johdot kulkevat lamppuun." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-7-generator.webp" x="0" y="0" width="600" height="370" preserveAspectRatio="none"/>
   <foreignObject x="200" y="36.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
@@ -148,7 +150,7 @@ Käämissä on $N$ kierrosta, ja sen pinta-ala on $A$. Käämi pyörii tasaisest
 sinimuotoinen vaihtojännite ajan funktiona :: e = e_0 \sin(2\pi f t)
 e_0 = NBA \cdot 2\pi f
 ```
-missä $\Phi$ on magneettivuo yhden kierroksen läpi ($\text{Wb}$), $e$ jännitteen hetkellinen arvo eli arvo tietyllä hetkellä ($\text{V}$), $e_0$ jännitteen huippuarvo eli suurin arvo ($\text{V}$), $N$ kierrosten lukumäärä, $B$ magneettivuon tiheys ($\text{T}$), $A$ käämin pinta-ala ($\text{m}^2$) ja $f$ pyörimistaajuus eli kierrosten määrä sekunnissa ($\text{Hz}$). Jännitteen taajuus on sama kuin pyörimistaajuus. Jaksonaika eli yhden kierroksen kesto on $T = 1 : f$. Vuo muuttuu pyöriessä epätasaisesti, joten $e$ on hetkellinen jännite. Se on suurin, kun vuo on nolla ja muuttuu nopeimmin. Se on nolla, kun vuo on suurimmillaan.
+missä $\Phi$ on magneettivuo yhden kierroksen läpi ($\text{Wb}$), $e$ jännitteen hetkellinen arvo eli arvo tietyllä hetkellä ($\text{V}$), $e_0$ jännitteen huippuarvo eli suurin arvo ($\text{V}$), $N$ kierrosten lukumäärä, $B$ magneettivuon tiheys ($\text{T}$), $A$ käämin pinta-ala ($\text{m}^2$) ja $f$ pyörimistaajuus eli kierrosten määrä sekunnissa ($\text{Hz}$). Tässä mallissa on yksi magneettinapapari (yksi N-napa ja yksi S-napa). Silloin jännitteen taajuus on sama kuin pyörimistaajuus. Jos generaattorissa on $p$ napaparia, jännitteen taajuus on $pf$. Jaksonaika eli yhden kierroksen kesto on $T = 1 : f$. Vuo muuttuu pyöriessä epätasaisesti, joten $e$ on hetkellinen jännite. Se on suurin, kun vuo on nolla ja muuttuu nopeimmin. Se on nolla, kun vuo on suurimmillaan.
 
 ```pysahdy
 Generaattorin käämi pyörii tasaisesti $20$ kierrosta sekunnissa. Mikä on syntyvän jännitteen taajuus ja jaksonaika?
@@ -175,7 +177,7 @@ Yhdessä kierroksessa jännite on siis $2 B l \cdot \pi f b \sin\theta = BA \cdo
 </svg>
 
 ### Tehollinen arvo
-Vaihtojännitteen keskiarvo yhden jakson aikana on nolla. Lamppu tai vastus lämpenee silti, koska teho $p = ui$ on positiivinen kummallakin virran suunnalla. Vastuksen teho vaihtelee nollan ja huippuarvon $P_0 = U_0 I_0$ välillä. Sen keskiarvo on puolet huippuarvosta.
+Vaihtojännitteen keskiarvo yhden jakson aikana on nolla. Lamppu tai vastus lämpenee silti, koska teho $p = ui$ on positiivinen kummallakin virran suunnalla. Vastuksen teho vaihtelee nollan ja huippuarvon $P_0 = U_0 I_0$ välillä. Sen keskiarvo on puolet huippuarvosta. Keskimääräinen teho on siis $P = \tfrac{1}{2} U_0 I_0$. Puolikas jaetaan tasan jännitteelle ja virralle: $\tfrac{1}{2} U_0 I_0 = \tfrac{U_0}{\sqrt{2}} \cdot \tfrac{I_0}{\sqrt{2}}$. Siksi jakajana on $\sqrt{2}$ eikä $2$. Näin määriteltyjen arvojen tulo on suoraan keskimääräinen teho. Generaattorin jännitteen huippuarvo $e_0$ on sama suure kuin tässä $U_0$.
 
 **Tehollinen arvo** on se tasajännite tai tasavirta, joka tuottaisi vastukseen saman keskimääräisen tehon:
 ```kaavat
@@ -281,7 +283,7 @@ Kolmas virhe on päätellä, että vaihtovirta ei siirrä energiaa, koska sen ke
 ## Tiivistelmä
 - Generaattorissa käämi pyörii magneettikentässä (tai magneetti käämin sisällä). Käämin läpi kulkeva vuo $\Phi = BA\cos(2\pi f t)$ vaihtelee jatkuvasti.
 - Induktiojännite riippuu vuon muutosnopeudesta. Se on nolla, kun vuo on suurin. Se on suurin, kun käämin taso on kentän suuntainen ja vuo on nolla.
-- Syntyy sinimuotoinen vaihtojännite $e = e_0 \sin(2\pi f t)$. Sen huippuarvo on $e_0 = NBA \cdot 2\pi f$, ja sen taajuus on sama kuin pyörimistaajuus.
+- Syntyy sinimuotoinen vaihtojännite $e = e_0 \sin(2\pi f t)$. Sen huippuarvo on $e_0 = NBA \cdot 2\pi f$, ja yhden napaparin mallissa sen taajuus on sama kuin pyörimistaajuus.
 - Sinimuotoisen vaihtojännitteen tehollinen arvo on $U = U_0 : \sqrt{2}$ ja virran $I = I_0 : \sqrt{2}$. Resistiivisen kuorman keskimääräinen teho on $P = UI$. Verkkojännitteen $230\,\text{V}$ huippuarvo on noin $325\,\text{V}$ ja taajuus $50\,\text{Hz}$.
 - Tuulivoimalan roottori pyörittää generaattoria, ja taajuusmuuttaja sovittaa jännitteen verkon taajuuteen.
 

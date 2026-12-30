@@ -21,7 +21,7 @@
 ## fy6-2-L1-03
 **Annettu:** lukema $U = 8{,}00\,\text{V}$, virheraja $\Delta U = 0{,}06\,\text{V}$
 **Kysytty:** suhteellinen virheraja $s$ prosentteina
-**Periaate:** Suhteellinen virheraja kertoo, kuinka suuri osa lukemasta virheraja on. Sen avulla voi verrata eri suuruisten mittausten tarkkuutta.
+**Periaate:** Suhteellinen virheraja kertoo, kuinka suuri osa lukemasta virheraja on. Sen avulla voi verrata erisuuruisten mittausten tarkkuutta.
 **Kaava:** $s = \dfrac{\Delta U}{U}$
 **Muunnokset:** Muunnoksia ei tarvita. Molemmat ovat voltteina, ja yksikkö supistuu. Tulos kerrotaan sadalla, jotta se saadaan prosentteina.
 **Sijoitus:** $s = \dfrac{0{,}06\,\text{V}}{8{,}00\,\text{V}} = 0{,}0075 = 0{,}75\,\%$
@@ -111,9 +111,9 @@
 ## fy6-2-L3-03
 **Kysytty:** mitä piirissä tapahtui, miksi lamppu sammui vain hetkeksi ja näyttö jäi nollaan, ja miten lampun virta olisi pitänyt mitata
 **Periaate:** Virta-alueella yleismittarin resistanssi on hyvin pieni. Silloin sarjaan kytketty mittari ei muuta piirin virtaa. Mittarin sisällä on sulake. Jos mittarin läpi kulkee liian suuri virta, sulake palaa ja katkaisee mittarin virtatien.
-**Mallivastaus:** Opiskelija kytki virtamittarin lampun rinnalle, vaikka virtamittari kytketään sarjaan. Lampun napojen välille tuli rinnakkainen tie, jonka resistanssi on hyvin pieni. Lähes koko virta kulki siksi lampun ohi mittarin kautta. Lamppu sammui, koska sen läpi ei enää kulkenut virtaa.
+**Mallivastaus:** Opiskelija kytki virtamittarin lampun rinnalle, vaikka virtamittari kytketään sarjaan. Lampun napojen välille tuli rinnakkainen tie, jonka resistanssi on hyvin pieni. Lähes koko virta kulki siksi lampun ohi mittarin kautta.
 
-Paristosta mittarin kautta takaisin paristoon johtavalla tiellä ei ollut juuri mitään, mikä olisi rajoittanut virtaa. Virta kasvoi paljon suuremmaksi kuin mittausalue $200\,\text{mA}$, ja mittarin sulake paloi. Palanut sulake katkaisi virran mittarin läpi. Mittari jäi siis pois piiristä.
+Paristosta mittarin kautta takaisin paristoon johtavalla tiellä ei ollut juuri mitään, mikä olisi rajoittanut virtaa. Virta kasvoi paljon suuremmaksi kuin mittausalue $200\,\text{mA}$. Näin suurella virralla paristo ei pystynyt pitämään jännitettään. Siksi lampun jännite putosi ja lamppu sammui, kunnes mittarin sulake paloi. Palanut sulake katkaisi virran mittarin läpi. Mittari jäi siis pois piiristä.
 
 Paristo ja lamppu muodostivat taas pelkän suljetun piirin, ja lamppu syttyi uudelleen. Näyttö jäi nollaan, koska mittarin läpi ei kulje virtaa, ennen kuin sulake vaihdetaan. Oikein mitattaessa piiri avataan esimerkiksi pariston ja lampun välistä. Virtamittari asetetaan aukkoon.
 
@@ -122,7 +122,7 @@ Silloin sama virta kulkee pariston, mittarin ja lampun läpi. Jos virran suuruut
 **Itsearviointi:** Vastauksessani
 
 - sanon, että virtamittari kytkettiin lampun rinnalle, vaikka se kuuluu kytkeä sarjaan
-- selitän, että mittarin pieni resistanssi ohjasi virran lampun ohi, minkä vuoksi lamppu sammui
+- selitän, että mittarin pieni resistanssi ohjasi virran lampun ohi ja niin suuri virta pudotti pariston jännitteen, minkä vuoksi lamppu sammui
 - selitän, että virta kasvoi niin suureksi, että mittarin sulake paloi, minkä jälkeen mittari oli poissa piiristä, lamppu syttyi uudelleen ja näyttö jäi nollaan
 - kerron, että piiri avataan ja mittari asetetaan aukkoon, jotta sama virta kulkee mittarin ja lampun läpi.
 
@@ -158,7 +158,7 @@ Mittaria ei myöskään liitetä pariston napojen väliin. Sitä ei jätetä ilm
 $$\begin{aligned} \Delta U_2 &= 0{,}005 \cdot 1{,}847\,\text{V} \\ &+ 2 \cdot 0{,}001\,\text{V} \\ &= 0{,}009235\,\text{V} + 0{,}002\,\text{V} \\ &= 0{,}011235\,\text{V} \\ &= 11{,}235\,\text{mV} \end{aligned}$$
 $\Delta U_{20} = 0{,}005 \cdot 1{,}85\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}00925\,\text{V} + 0{,}02\,\text{V} = 0{,}02925\,\text{V} = 29{,}25\,\text{mV}$
 $\Delta U_{200} = 0{,}005 \cdot 1{,}8\,\text{V} + 2 \cdot 0{,}1\,\text{V} = 0{,}009\,\text{V} + 0{,}2\,\text{V} = 0{,}209\,\text{V} = 209\,\text{mV}$
-**Vastaus:** paras alue on $2\,\text{V}$, koska sen virheraja on pienin: $11\,\text{mV}$. Vastauksessa on kaksi merkitsevää numeroa, koska ensimmäinen numero on 1. Laskimen arvo on $11{,}235\,\text{mV}$. Alueen $20\,\text{V}$ virheraja on $29\,\text{mV}$ ja alueen $200\,\text{V}$ virheraja $209\,\text{mV}$. Jännite mahtuu alueelle $2\,\text{V}$. Pienin sopiva alue antaa siis tarkimman tuloksen.
+**Vastaus:** paras alue on $2\,\text{V}$, koska sen virheraja on pienin: $11\,\text{mV}$. Vastauksessa on kaksi merkitsevää numeroa, koska ensimmäinen numero on 1. Laskimen arvo on $11{,}235\,\text{mV}$. Alueen $20\,\text{V}$ virheraja on $30\,\text{mV}$ ja alueen $200\,\text{V}$ virheraja $0{,}2\,\text{V}$. Laskimen arvot ovat $29{,}25\,\text{mV}$ ja $209\,\text{mV}$. Jännite mahtuu alueelle $2\,\text{V}$. Pienin sopiva alue antaa siis tarkimman tuloksen.
 **Järkevyys:** Prosenttiosa on kaikilla alueilla noin $9\,\text{mV}$. Numeroiden osuudet ovat $2\,\text{mV}$, $20\,\text{mV}$ ja $200\,\text{mV}$. Alueella $200\,\text{V}$ virheraja $209\,\text{mV}$ on yli $11$ prosenttia lukemasta $1{,}8\,\text{V}$. Alueella $2\,\text{V}$ se on noin $0{,}6\,\%$.
 
 ## fy6-2-L2-06
@@ -203,7 +203,7 @@ Jos vastukset olisivat $R_1 = R_2 = 10\,\text{k}\Omega$, mittarin vaikutus olisi
 **Sijoitus:** a) $R = \dfrac{4{,}52\,\text{V}}{0{,}0384\,\text{A}} = 117{,}71\,\Omega$. b) $\Delta U = 0{,}005 \cdot 4{,}52\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}0426\,\text{V}$, joten $\dfrac{\Delta U}{U} = \dfrac{0{,}0426\,\text{V}}{4{,}52\,\text{V}} = 0{,}00942 = 0{,}94\,\%$. Lisäksi $\Delta I = 0{,}010 \cdot 38{,}4\,\text{mA} + 2 \cdot 0{,}1\,\text{mA} = 0{,}584\,\text{mA}$, joten $\dfrac{\Delta I}{I} = \dfrac{0{,}584\,\text{mA}}{38{,}4\,\text{mA}} = 0{,}0152 = 1{,}5\,\%$. c) Suhteellinen virheraja on $$\begin{aligned} &0{,}00942 + 0{,}0152 \\ &= 0{,}0246 \\ &= 2{,}5\,\% \end{aligned}$$, joten $\Delta R = 0{,}0246 \cdot 117{,}71\,\Omega = 2{,}90\,\Omega$.
 **Vastaus:** c)-kohdan virheraja on $\Delta R = 3\,\Omega$. Vastauksessa on yksi merkitsevä numero. Laskimen arvo on $2{,}90\,\Omega$. Mittaustulos on $R = 118\,\Omega \pm 3\,\Omega$ eli väli $115$–$121\,\Omega$. Nimellisarvo $120\,\Omega$ mahtuu tähän väliin. Opiskelijan päätelmä on väärä. Ero nimellisarvoon on $2{,}3\,\Omega$, ja se on pienempi kuin virheraja.
 
-Mittaus ei siis osoita vastusta vialliseksi. Raportissa pitää antaa tulos virherajoineen ja pyöristää tulos virherajan mukaan. Neljää merkitsevää numeroa ei kirjoiteta ilman virherajaa. Jännitemittarin virta on $4{,}52\,\text{V} : 10\,\text{M}\Omega = 0{,}45\,\mu\text{A}$. Se on vain $0{,}001\,\%$ virrasta $38{,}4\,\text{mA}$, joten sen voi jättää huomiotta.
+Mittaus ei siis osoita vastusta vialliseksi. Raportissa pitää antaa tulos virherajoineen ja pyöristää tulos virherajan mukaan. Viittä merkitsevää numeroa ei kirjoiteta ilman virherajaa. Jännitemittarin virta on $4{,}52\,\text{V} : 10\,\text{M}\Omega = 0{,}45\,\mu\text{A}$. Se on vain $0{,}001\,\%$ virrasta $38{,}4\,\text{mA}$, joten sen voi jättää huomiotta.
 
 Mittarin resistanssi on suuri verrattuna vastukseen $118\,\Omega$.
 **Järkevyys:** Jännitteen ja virran suhteelliset virherajat ovat noin yksi ja puolitoista prosenttia. Niiden summa on noin kaksi ja puoli prosenttia. Luvusta $118\,\Omega$ $2{,}5\,\%$ on noin $3\,\Omega$. Nimellisarvo $120\,\Omega$ poikkeaa mittaustuloksesta noin $2\,\%$ ($2{,}29\,\Omega : 117{,}71\,\Omega = 1{,}95\,\%$). Se on pienempi kuin $2{,}5\,\%$.

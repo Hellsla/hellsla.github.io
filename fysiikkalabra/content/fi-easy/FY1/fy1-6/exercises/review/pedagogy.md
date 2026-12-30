@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fbfcc5c6075f9d9d
-SCOPE: delta added-exercise from bc97a94bff1baa00 base a8afc1694213
+CONTENT-HASH: 6fd0d2a45e250f9c
 
 ## Blocking
-- none
 
 ## Polish
-- exercises.json fy1-6-L1-10 — the situation changed (flowerpot, balcony, 2,0 s) but the structure is still the worked example's (dropped from rest, speed on impact, v = gt). It passes because the new demand is the power-of-ten estimate with unit-slip distractors; a different quantity (fall time for a given speed) would be a bigger step.
-- "lähintä kymmenen potenssia" if still in the text: use "lähintä kymmenpotenssia" (checked: text uses it correctly).
-- Option 10^3 feedback names the error (cm/s read as m/s) and computes 1962 cm/s: good.
-- "korkean talon parvekkeelta" with 2 s fall is about 20 m, plausible.
+- content/fi-easy/FY1/fy1-6/exercises/exercises.json:442 — the 5 % criterion sits between the two questions — move it before "Missä kohdin ..."/the first question so the task ends with the questions.
+- content/fi-easy/FY1/fy1-6/exercises/solutions.md — "≈ 5 %" right before "more than 5 %" reads as if the limit is only just reached — write 5,1 % (5.1 % in en).
 
 ## Checked
-- Round 1 repeat finding: situation changed; accepted as Polish.
-- R1: reference mantissa 1,96; R2: 19,1…20,5 m/s always 10^1.
-- Option arithmetic (0,2 m/s; 2 m/s; 1962 cm/s; 71 km/h) correct, each error nameable.
-- Level 1, seven-step solution; options fit 360 px.
+- Delta only: the stated 5 % criterion makes "when does the model stop" answerable; the data give 0.10 s for the paper and the ball stays within it.
+- Distractor "falls 9.8 m every second" now states one clear misconception and its feedback still repairs it.
+- Maths markup and \tfrac change do not affect reading the steps.

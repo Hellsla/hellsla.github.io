@@ -17,5 +17,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-puoliintumispaksuus": "Gamma radiation is halved in each half-value layer.",
+    "card:fy8-puoliintumisaika": "Activity follows $A = A_0(\\tfrac12)^{t/T_{1/2}}$.",
+    "card:fy8-sievert": "Effective dose is in $\\text{Sv}$; protection relies on time, distance and shielding.",
+    "card:fy8-beeta-hajoaminen-2": "In $\\beta^+$ decay the nucleus emits a positron.",
+    "card:fy6-potentiaaliero": "An electron accelerated by a voltage $U$ gains kinetic energy $eU$."
+  }
 }

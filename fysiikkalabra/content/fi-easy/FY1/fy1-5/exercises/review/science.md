@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f65f193ec6270d68
+CONTENT-HASH: e59e87ab86a8eb3b
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Round-2 blocker 1 fixed: option $10^{7}\,\text{s}$ (exercises.json:279) now gives $0{,}08\,\text{km/h}$; recomputed $180\,\text{km} : (7{,}8\cdot10^{6}\,\text{s} = 2160\,\text{h}) = 0{,}083\,\text{km/h}$: right, and $36\cdot3600\cdot60 = 7{,}78\cdot10^{6}\,\text{s}$ right.
-- Round-2 blocker 2 fixed: the $5\,\text{m/s}$ reason (exercises.json:299) no longer claims option $10^{4}$; $180\,\text{km} : 5\,\text{m/s} = 3{,}6\cdot10^{4}\,\text{s} = 10\,\text{h}$, $10/36 = 0{,}28$ "alle kolmasosa": right; "vaikka tulos sattuisi pyöristymään samaan kymmenpotenssiin" is true (mantissa 3,6 → $10^{5}$), so the feedback now judges the reasoning, not the rounding.
-- Recomputed: $t = s/v = 36\,\text{h} = 1{,}30\cdot10^{5}\,\text{s}$, mantissa 1,3 → $10^{5}$; R1 holds.
-- R2: $v = 4\ldots6\,\text{km/h}$ → $1{,}08\ldots1{,}62\cdot10^{5}\,\text{s}$, all $10^{5}$; range defensible for walking.
-- Distractors each name an error with a right consequence: $10^{3}$ ($\cdot60$ instead of $\cdot3600$, $2160\,\text{s}$; $648\,\text{km/h}$ ≈ airliner), $10^{4}$ (car speed $50\,\text{km/h}$ → $3{,}6\,\text{h} = 1{,}3\cdot10^{4}\,\text{s}$), $10^{7}$ (double conversion).
-- Exactly one correct option and one correct reason; $sv$ → $\text{km}^2/\text{h}$ and $180 : 5$ in hours right.
-- Solution: $t = s/v$ symbolic first, rounding rule stated, range check; uniform motion stated in the task; FY1 scope.
-- answers.py runs, its R1/R2 assertion matches my values; L1-08, L1-09 diffs only put units in LaTeX.
-- Options and reasons short enough for 360 px.
-- Hash the same at start and end.
+- Delta only; hash the same at start and end. Answers and mistake values recomputed with my own formulas.
+- Level 1 and 2 mistake values agree: L1-03 $375$, L1-04 $24$, L1-07 $15$, L1-08 $0{,}15$, L2-01 $756$, L2-03 $0{,}9$ and $1{,}515$, L2-04 $68{,}6$, L2-06 $33$ and $9$, L2-07 $10$; each feedback names the right error.
+- Level 3 mistake values agree: L3-01 $23{,}70$, L3-02 $20{,}79$, L3-03 $60$ and $180$, L3-04 $2$ and $55/35=1{,}571$, L3-05 $11/0{,}030=366{,}7$.
+- L3-03: the cyclist is now a runner in the task and the whole solution; $4{,}5\,\text{m/s}$ is a realistic running speed; $t=60\,\text{s}$, $s=90\,\text{m}$, check $4{,}5\cdot20=90$.
+- L3-04: $40/30=1{,}33\,\text{m/s}$; two figures now follow from the end point $35\,\text{s}$.
+- L2-08 option B: the return speed is $-6{,}0\,\text{m}/6\,\text{s}=-1{,}0\,\text{m/s}$, so the graph is wrong as a velocity graph too.
+- L2-09: $36\,\text{h}=1{,}3\cdot10^{5}\,\text{s}$, order $10^{5}\,\text{s}$; the conversion row and the reference to the limit 3 are right.

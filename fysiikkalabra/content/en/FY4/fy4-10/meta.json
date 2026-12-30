@@ -19,5 +19,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-impulssiperiaate": "In a collision, the impulse changes the momentum of both objects.",
+    "card:fy4-newtonin-kolmas-laki": "The collision forces are equal and opposite.",
+    "card:fy4-liike-energia": "The type of collision depends on whether $\\tfrac12 mv^2$ is conserved.",
+    "card:fy4-energian-sailyminen": "Some of the kinetic energy can turn into internal energy and sound."
+  }
 }

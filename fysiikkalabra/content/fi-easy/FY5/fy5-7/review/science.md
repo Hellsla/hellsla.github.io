@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8245d9f2e05222ce
+CONTENT-HASH: 2b16e1f08caa3646
+
 ## Blocking
+None.
+
 ## Polish
-- inquiry.json tarkistus-2 Järkevyys — the "0,8 m pendulum" uses a later chapter's formula (the number is right: 0,805 m). Say so or drop it.
-- inquiry.json koe-3 — the panel says "Muutetaan: T" only, but the intro tells the student to adjust both A and T (both sliders are now free). Name both, or say A is fitted too.
-- review/shots/fy5-7-exp-koe-3-390-1.png — taken before the inquiry.js fix, it still shows A "(vakio)"; recapture so the review evidence matches the page.
+- inquiry.json:375 (siirto) — the deck moves at 0,50 Hz "kun sillalla juostaan tahdissa", but runners take about 2,5–3 steps a second, so the named cause does not fit. The answer is unaffected — drop the cause or name another, e.g. wind.
+
 ## Checked
-- Round-1 blocker resolved: templates/inquiry.js:405 now sets every adapter parameter's lock from the koe's own `locked` list. Driven in Playwright on the rebuilt preview (390 px): after starting koe-1, koe-2, koe-3 in order, koe-3 has aineisto locked, A and T free.
-- koe-3 at A = 8,5 cm, T = 2,20 s: simState d = 0,127 cm (hint and model answer 0,13 cm), N = 2, f = 0,455 Hz; dataA 8,5, dataT 2,2.
-- koe-1 start locks aineisto and T, frees A; koe-2 locks aineisto and A, frees T: each isolates its varied parameter.
-- Koe 1–2 d, N and f; koe-3 optimum 8,5 cm, 2,20 s, unique at tolerance 0,03 s.
-- Worked example: 0,60 s, 2,0 cm; degree-mode value 0,18 cm; reasonableness check right.
-- Siirto 3,80 cm; mistakes 0,0877, −3,80, 8,0 right.
-- Tarkistus 2 0,556 Hz and its figure; tarkistus 3: 0,800 s, 1,25 Hz, range 0,378–0,482 m, C ≈ 0.
-- Vaihe, Etsi virhe, kertaus, tarkistus 1, Ennuste 2 option figures: exactly one correct option, feedback right.
-- kuvaaja, sovitus and ympyrä figures to scale; sim.js model, d, N = ⌊5/T⌋, f, simState keys and stated limits.
-- Definitions match the glossary; fits say "yleensä"; scope inside FY5.
+- Full review: lesson.md, inquiry.json, exit-ticket.json, key concepts, sim.js. Hash the same at the start and the end.
+- Script comparison with the Finnish version (hash 15bbabb5cff93a2f, science PASS): every number and formula in the lesson and inquiry.json is the same; the lesson figures' code is identical.
+- Recomputed: example 0,60 s, 2,618 rad, 2,0 cm (degrees 0,18); siirto 3,804 cm (0,0877; −3,8); check 2 0,556 Hz (1,11; 0,185); check 3 0,800 s, 1,25 Hz, 0,378–0,482 m.
+- Koe 1: d = 1,85 / 0,13 / 3,70 cm; Koe 2: N = 6 / 3, f = 1,25 / 0,625 Hz; own script and the running sim agree (Finnish slide page, same sim.js).
+- Koe 3: best grid fit A = 8,5 cm, T = 2,20 s, d = 0,13 cm; peaks at 0,55, 2,75 and 4,95 s, so "kaksi täyttä ja vähän yli neljäsosa" is right.
+- Changed code right: the readout compares the measured point and the model at the same instant (5,0 s: 8,3 and 8,4 cm); Alusta returns to t = 0. The changed button assertion follows the added button and is not a loosening.
+- Changed definition right: T is the shortest time after which position and direction of motion repeat.
+- x = A sin(2πt/T) is given with its condition (upward passage at t = 0, no damping) in theory, example, model box and tasks.
+- Figures viewed: osat, kuvaaja, ympyra, sovitus; A, T and scales right. Option figures and tarkistus-kuvaaja were not rendered; only the task texts that use them were checked.
+- One correct option in each choice; feedback right; no ω or later dynamics.

@@ -135,7 +135,9 @@ new p5((p) => {
     drawNucleus(G.cx, G.cy, showZ, showA - showZ, G.r * sk);
     lab('$' + nuc(S.Z, S.A) + '$', G.cx, G.symY, 'c', INKC, 1.6);
     if (anim && anim.t > 0.15) {
-      const u = ease((anim.t - 0.15) / 0.85), R0 = 1.02 * G.r * sk * Math.sqrt(A) + 4 * sk, d = R0 + u * 90 * sk, a = -0.75;
+      // wide layout: the nucleus sits near the right edge, so the particles leave downwards and stay on the canvas
+      const u = ease((anim.t - 0.15) / 0.85), R0 = 1.02 * G.r * sk * Math.sqrt(A) + 4 * sk, d = R0 + u * 90 * sk, a = G === WIDE ? 1.2 : -0.75;
+      window.simState.flight = { x: G.cx + (R0 + 90 * sk) * Math.cos(a) + 2.6 * G.r * sk, y: G.cy + (R0 + 90 * sk) * Math.sin(a) + 2.6 * G.r * sk };
       const x = G.cx + d * Math.cos(a), y = G.cy + d * Math.sin(a);
       const trail = (ang, col) => {   // a short fading trail behind an emitted particle
         const x1 = G.cx + d * Math.cos(ang), y1 = G.cy + d * Math.sin(ang), d0 = Math.max(R0, d - 34 * sk), x0 = G.cx + d0 * Math.cos(ang), y0 = G.cy + d0 * Math.sin(ang);
@@ -148,7 +150,7 @@ new p5((p) => {
         [[-1, -1, PROT], [1, -1, NEUT], [-1, 1, NEUT], [1, 1, PROT]].forEach(([i, j, col]) => ball(x + i * s, y + j * s, 1.2 * G.r * sk, col, INKC, 1.2 * sk));
       } else {
         ball(x, y, 5 * sk, BETAC, [255, 255, 255], 2 * sk);
-        const b = 0.6, xb = G.cx + d * Math.cos(b), yb = G.cy + d * Math.sin(b);
+        const b = G === WIDE ? 1.9 : 0.6, xb = G.cx + d * Math.cos(b), yb = G.cy + d * Math.sin(b);
         trail(b, MUTEDC);
         ball(xb, yb, 4 * sk, [255, 255, 255], MUTEDC, 1.8 * sk);
       }

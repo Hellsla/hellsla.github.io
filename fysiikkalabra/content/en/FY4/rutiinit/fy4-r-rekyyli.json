@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Recoil",
+ "variantit": {
+  "rekyyli-v": {
+   "tilanne": {
+    "jousi": "Two carts at rest are pushed apart by a compressed spring on a horizontal track. The mass of cart 1 is ${{m1}}\\,\\text{kg}$ and the mass of cart 2 is ${{m2}}\\,\\text{kg}$. Cart 1 gets a speed of ${{v1}}\\,\\text{m/s}$. Friction is ignored.",
+    "magneetit": "Two small carts have magnets that repel each other. The carts are held on a horizontal track facing each other and then released. The mass of cart 1 is ${{m1}}\\,\\text{kg}$, the mass of cart 2 is ${{m2}}\\,\\text{kg}$, and cart 1 gets a speed of ${{v1}}\\,\\text{m/s}$. Friction is ignored.",
+    "liukurit": "On an air track, two glider carts at rest are pushed apart by a spring. The mass of cart 1 is ${{m1}}\\,\\text{kg}$ and the mass of cart 2 is ${{m2}}\\,\\text{kg}$. Cart 1 gets a speed of ${{v1}}\\,\\text{m/s}$. There is no friction."
+   },
+   "kysymys": "What speed does cart 2 get?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $v_1={{v1}}\\,\\text{m/s}$, $m_2={{m2}}\\,\\text{kg}$. Asked: the speed $v_2$ of cart 2.",
+    "**Principle.** The sum of the external forces is zero horizontally, so momentum is conserved. At the start the carts are at rest and the total momentum is zero.",
+    "**Formula.** Take the direction of cart 1 as positive: $0=m_1v_1-m_2v_2$, so $v_2=\\dfrac{m_1v_1}{m_2}$.",
+    "**Conversions.** None needed: the masses are in kilograms and the speed is in $\\text{m/s}$.",
+    "**Substitution.** $v_2=\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s} }{ {{m2}}\\,\\text{kg} }$",
+    "**Answer.** $v_2={{a}}\\,\\text{m/s}$, in the direction opposite to cart 1. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness check.** The momenta are equal in magnitude, $m_2v_2=m_1v_1$: the lighter cart gets the greater speed."
+   ]
+  }
+ },
+ "virheet": {
+  "rekyyli-v-kaanteinen": "The ratio of the masses is the wrong way round. The momenta are equal in magnitude, $m_1v_1=m_2v_2$, so the heavier cart moves more slowly.",
+  "rekyyli-v-sama": "You gave both carts the same speed. The masses differ, so it is the momentum $mv$ that is conserved, not the speed.",
+  "rekyyli-v-yhteismassa": "You divided by the total mass. The carts do not move together but separate: each has its own mass and its own speed, and $m_1v_1=m_2v_2$."
+ }
+}

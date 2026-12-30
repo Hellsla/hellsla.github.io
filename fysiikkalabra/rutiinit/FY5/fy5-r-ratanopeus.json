@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "fy5-r-ratanopeus",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-3"
+ ],
+ "taito": "ratanopeus",
+ "siemen": 20261702,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "karuselli",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karuselli",
+     "alue": {
+      "r": [
+       "1.50",
+       "9.00"
+      ],
+      "T": [
+       "5.00",
+       "15.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * 3.141592653589793 * r / T",
+    "yksikko": "m/s",
+    "sn": [
+     "r",
+     "T"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ei-kaksipii",
+     "kaava": "r / T"
+    },
+    {
+     "id": "kerrottu-ajalla",
+     "kaava": "2 * 3.141592653589793 * r * T"
+    }
+   ]
+  },
+  {
+   "id": "rumpu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "d": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "f": {
+     "yksikko": "s^-1",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "rumpu",
+     "alue": {
+      "d": [
+       "36.0",
+       "56.0"
+      ],
+      "f": [
+       "11.0",
+       "25.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "3.141592653589793 * d * f",
+    "yksikko": "m/s",
+    "sn": [
+     "d",
+     "f"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "halkaisija",
+     "kaava": "2 * 3.141592653589793 * d * f / 100"
+    },
+    {
+     "id": "cm",
+     "kaava": "3.141592653589793 * d * f"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "karuselli",
+   "syote": {
+    "r": "4.50",
+    "T": "8.20"
+   },
+   "vastaus": "3.45"
+  },
+  {
+   "variantti": "karuselli",
+   "syote": {
+    "r": "1.50",
+    "T": "15.0"
+   },
+   "vastaus": "0.628"
+  },
+  {
+   "variantti": "karuselli",
+   "syote": {
+    "r": "9.00",
+    "T": "5.00"
+   },
+   "vastaus": "11.3"
+  },
+  {
+   "variantti": "karuselli",
+   "syote": {
+    "r": "6.25",
+    "T": "11.4"
+   },
+   "vastaus": "3.44"
+  },
+  {
+   "variantti": "rumpu",
+   "syote": {
+    "d": "48.0",
+    "f": "23.5"
+   },
+   "vastaus": "35.4"
+  },
+  {
+   "variantti": "rumpu",
+   "syote": {
+    "d": "36.0",
+    "f": "11.0"
+   },
+   "vastaus": "12.4"
+  },
+  {
+   "variantti": "rumpu",
+   "syote": {
+    "d": "56.0",
+    "f": "25.0"
+   },
+   "vastaus": "44.0"
+  },
+  {
+   "variantti": "rumpu",
+   "syote": {
+    "d": "42.5",
+    "f": "18.2"
+   },
+   "vastaus": "24.3"
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "title": "Forms of energy and conservation of energy",
+ "calc": {
+  "ex_loss": "840-0.72*1000",
+  "throw_loss": "12.0-11.2"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · chapter 1",
+   "fig": "kalvo/title",
+   "keys": [
+    "Seven **forms of energy**",
+    "In an isolated system energy is **conserved**: $E_\\text{initial} = E_\\text{final}$",
+    "What does friction do to energy?"
+   ],
+   "notes": "Ask before you start: in which forms have you met energy? Collect the answers on the board."
+  },
+  {
+   "type": "pohdi",
+   "id": "pallo",
+   "title": "A bouncing ball comes to rest. Where did the energy go?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Each bounce is lower than the one before, and finally the ball lies on the floor.",
+     "f": false
+    },
+    {
+     "p": "At the start the ball was high up; at the end it is neither high up nor moving."
+    },
+    {
+     "p": "Write down your own guess. We will come back to it at the end of the lesson."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/gym",
+     "f": false
+    }
+   ],
+   "notes": "Do not confirm any answer yet."
+  },
+  {
+   "type": "teoria",
+   "id": "energia",
+   "title": "Energy and the joule",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Energy** is used to describe what happens in a system when something moves, warms up, shines or changes shape.",
+     "f": false
+    },
+    {
+     "p": "Symbol $E$, unit **joule**, $\\text{J}$."
+    },
+    {
+     "math": "1\\,\\text{kJ} = 1000\\,\\text{J}",
+     "main": true
+    },
+    {
+     "p": "The **form of energy** tells what the energy is bound to or how it shows itself."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/hydropower-plant-aerial.webp",
+     "alt": "A hydroelectric power station seen from above.",
+     "f": false
+    }
+   ],
+   "notes": "Hydroelectric power station: the potential energy of water turns into kinetic energy in the turbine and into electrical energy in the generator."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lajit",
+   "title": "Seven forms of energy",
+   "left": [
+    {
+     "p": "**Potential energy** $E_\\text{p}$: position of an object",
+     "f": "p"
+    },
+    {
+     "p": "**Kinetic energy** $E_\\text{k}$: motion of an object",
+     "f": "k"
+    },
+    {
+     "p": "**Thermal energy** $E_\\text{thermal}$: motion and interactions of particles",
+     "f": "l"
+    },
+    {
+     "p": "**Chemical energy**: bonds",
+     "f": "c"
+    },
+    {
+     "p": "**Radiant energy**: radiation, also in a vacuum",
+     "f": "s"
+    },
+    {
+     "p": "**Electrical energy**: electric current",
+     "f": "sa"
+    },
+    {
+     "p": "**Nuclear energy**: atomic nuclei",
+     "f": "y"
+    },
+    {
+     "math": "E_\\text{mech} = E_\\text{p} + E_\\text{k}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/types",
+     "f": false
+    }
+   ],
+   "notes": "Ask for an example of each before revealing it.",
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "lamppu",
+   "title": "Energy changes form",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/chain",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Torch: **chemical** → **electrical energy** → **light** and **thermal energy**."
+    },
+    {
+     "p": "Plant: radiation → chemical."
+    },
+    {
+     "p": "Muscle: chemical → kinetic energy and thermal energy."
+    },
+    {
+     "p": "Nuclear power station: nuclear energy → finally electrical energy."
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "kahvi",
+   "title": "Coffee cools down. What does heat mean?",
+   "left": [
+    {
+     "p": "In physics, the word **heat** does not mean the same as **thermal energy** or temperature.",
+     "f": false
+    },
+    {
+     "p": "**Heat** is energy that is **transferred** because of a temperature difference, on balance from the warmer to the colder.",
+     "f": "l"
+    },
+    {
+     "p": "The cup has **thermal energy**. As it cools, energy is transferred to the air as heat and the thermal energy of the cup decreases."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mug",
+     "f": false
+    }
+   ],
+   "notes": "Thermal energy also depends on the amount of substance: a large tub of lukewarm water can hold more thermal energy than a small cup of hot water."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Frictionless half-pipe: what energy is there at the bottom?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "A skateboarder is released from rest. At the start $E_\\text{p} = 981\\,\\text{J}$ and $E_\\text{k} = 0$. The zero level of potential energy is the bottom.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-ek-zero"
+      },
+      {
+       "fig": "kalvo/opt-ek-more"
+      },
+      {
+       "fig": "kalvo/opt-ek-all",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-ek-less"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the potential energy is zero and the kinetic energy is $981\\,\\text{J}$. Energy is neither created nor destroyed."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. Test it in the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "halfpipe",
+   "title": "Half-pipe: follow the energies",
+   "poster": "kalvo/skate",
+   "notes": "First no friction, $h_0 = 2.0\\,\\text{m}$: stop at three points and ask for the sum. Then a little friction: what happens to the mechanical energy and the thermal energy?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sailymislaki",
+   "title": "Law of conservation of energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Energy is neither created nor destroyed. It **changes form** or is **transferred** from one place to another.",
+     "f": false
+    },
+    {
+     "p": "No energy enters or leaves an **isolated system**. Then:"
+    },
+    {
+     "math": "E_\\text{initial} = E_\\text{final}",
+     "main": true
+    },
+    {
+     "p": "$E_\\text{initial}$ and $E_\\text{final}$: the energies of all forms added together ($\\text{J}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/conserve",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kitka",
+   "title": "Friction does not create energy",
+   "left": [
+    {
+     "p": "When the skateboarder rolls down and friction acts, the mechanical energy $E_\\text{p} + E_\\text{k}$ **decreases**.",
+     "f": false
+    },
+    {
+     "p": "In an **isolated system** the thermal energy $E_\\text{thermal}$ increases by the same amount:"
+    },
+    {
+     "math": "E_\\text{p} + E_\\text{k} + E_\\text{thermal} = \\text{constant}",
+     "main": true
+    },
+    {
+     "p": "The wheels, the ramp and the air warm up slightly."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "crop": "50 10 545 420",
+     "f": false
+    }
+   ],
+   "notes": "Constant only in an isolated system. Do not leave thermal energy out of the sum: it is the most common mistake.",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Skateboarder in a half-pipe",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A skateboarder starts from rest at the edge of a half-pipe. At the edge $E_\\text{p} = 840\\,\\text{J}$ (zero level at the bottom). At the bottom $E_\\text{k} = 0.72\\,\\text{kJ}$.",
+     "f": false
+    },
+    {
+     "p": "The system is isolated.",
+     "f": false
+    },
+    {
+     "p": "How much energy does friction turn into thermal energy on the way down?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/skate",
+     "f": false
+    }
+   ],
+   "notes": "The example from the chapter text. Give two minutes for an independent attempt first.",
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: skateboarder",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E_\\text{p} = 840\\,\\text{J}$, $\\ E_\\text{k} = 0.72\\,\\text{kJ} = 720\\,\\text{J}$. At rest at the start; at the bottom $E_\\text{p} = 0$.",
+     "f": false
+    },
+    {
+     "p": "**Principle:** energy is conserved in an isolated system, $E_\\text{initial} = E_\\text{final}$."
+    },
+    {
+     "math": "E_\\text{p} = E_\\text{k} + E_\\text{thermal}"
+    },
+    {
+     "math": "E_\\text{thermal} = E_\\text{p} - E_\\text{k}",
+     "main": true
+    },
+    {
+     "math": "E_\\text{thermal} = 840\\,\\text{J} - 720\\,\\text{J} = {n:ex_loss:2}\\,\\text{J}"
+    },
+    {
+     "answer": "$E_\\text{thermal} = {n:ex_loss:2}\\,\\text{J}$",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/skate-end",
+     "f": false
+    }
+   ],
+   "notes": "Check: positive and less than $840\\,\\text{J}$; $720\\,\\text{J} + 120\\,\\text{J} = 840\\,\\text{J}$. The answer is given to the nearest ten joules because $0.72\\,\\text{kJ}$ sets the limit.",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "A ball thrown upwards",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A ball is thrown straight up. At the moment of the throw its kinetic energy is $12.0\\,\\text{J}$. At the highest point its potential energy is $11.2\\,\\text{J}$ (zero level at the point of the throw).",
+     "f": false
+    },
+    {
+     "p": "The system is isolated: the ball, the Earth and the air.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the kinetic energy of the ball at the highest point?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much energy has turned into thermal energy?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/throw",
+     "crop": "70 20 420 430",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: a ball thrown upwards",
+   "box": "Solution 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "At the start $E_\\text{k} = 12.0\\,\\text{J}$, $E_\\text{p} = 0$. At the end $E_\\text{p} = 11.2\\,\\text{J}$.",
+     "f": false
+    },
+    {
+     "h": "a) At the highest point the ball is momentarily still"
+    },
+    {
+     "p": "$E_\\text{k} = 0$ because the speed is zero.",
+     "f": "a"
+    },
+    {
+     "h": "b) Energy is conserved"
+    },
+    {
+     "math": "E_\\text{k} = E_\\text{p} + E_\\text{thermal} \\;\\Rightarrow\\; E_\\text{thermal} = E_\\text{k} - E_\\text{p}",
+     "main": true
+    },
+    {
+     "math": "E_\\text{thermal} = 12.0\\,\\text{J} - 11.2\\,\\text{J} = {n:throw_loss:1}\\,\\text{J}",
+     "f": "b"
+    },
+    {
+     "answer": "a) $0\\,\\text{J}$, b) ${n:throw_loss:1}\\,\\text{J}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/throw-end",
+     "crop": "70 20 450 430",
+     "f": false
+    }
+   ],
+   "notes": "The thermal energy in part b is due to air resistance. Check: a small part of the initial energy.",
+   "pen": false
+  },
+  {
+   "type": "pohdi",
+   "id": "kuluminen",
+   "title": "So where did the energy of the ball go?",
+   "left": [
+    {
+     "p": "Return to your first guess. What was right in it?",
+     "f": false
+    },
+    {
+     "p": "Potential energy turned into kinetic energy, and at every bounce part of the mechanical energy turned into **thermal energy**."
+    },
+    {
+     "p": "The ball, the floor and the air warmed up slightly. Their total energy stayed the same."
+    },
+    {
+     "p": "**Using up** energy means turning it into a form that is hard to make use of. It does not mean that it disappears."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bounce",
+     "f": false
+    }
+   ],
+   "notes": "A phone battery runs down: the energy has turned into, for example, light and thermal energy."
+  }
+ ]
+}

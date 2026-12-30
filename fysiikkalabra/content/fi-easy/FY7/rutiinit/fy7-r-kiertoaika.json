@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Kierrosaika magneettikentässä",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "protoni": "Protoni kiertää ympyrää magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeus on kohtisuorassa kenttää vastaan. Massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$. Varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni kiertää ympyrää magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeus on kohtisuorassa kenttää vastaan. Massa on $9{,}109\\cdot10^{-31}\\,\\text{kg}$. Varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen kiertää ympyrää magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeus on kohtisuorassa kenttää vastaan. Massa on $6{,}645\\cdot10^{-27}\\,\\text{kg}$. Varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Kuinka kauan yksi kierros kestää? Vastaa yksikössä $\\text{ns}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\text{T}$, $m={{m}}\\,\\text{kg}$, $|q|={{q}}\\,\\text{C}$. Kysytty: kierrosaika $T$.",
+    "**Periaate.** Magneettinen voima pitää hiukkasen ympyräradalla: $|q|vB=m\\dfrac{v^2}{r}$. Kierrosaika on yhteen kierrokseen kuluva aika. Se on radan pituus $2\\pi r$ jaettuna vauhdilla. Säde ja vauhti supistuvat pois.",
+    "**Kaava.** $T=\\dfrac{2\\pi r}{v}$ ja $r=\\dfrac{mv}{|q|B}\\;\\Rightarrow\\; T=\\dfrac{2\\pi m}{|q|B}$",
+    "**Muunnokset.** $1\\,\\text{ns}=10^{-9}\\,\\text{s}$. Tulos muunnetaan nanosekunneiksi.",
+    "**Laskeminen.** $T=\\dfrac{2\\pi\\cdot{{m}}\\,\\text{kg}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
+    "**Vastaus.** $T={{a}}\\,\\text{ns}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kierrosaika ei riipu vauhdista. Nopeampi hiukkanen kiertää isompaa ympyrää samassa ajassa. Näin on, kun vauhti on paljon pienempi kuin valon nopeus."
+   ]
+  },
+  "taajuus": {
+   "tilanne": {
+    "protoni": "Protoni kiertää ympyrää magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeus on kohtisuorassa kenttää vastaan. Massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$. Varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni kiertää ympyrää magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeus on kohtisuorassa kenttää vastaan. Massa on $9{,}109\\cdot10^{-31}\\,\\text{kg}$. Varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen kiertää ympyrää magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeus on kohtisuorassa kenttää vastaan. Massa on $6{,}645\\cdot10^{-27}\\,\\text{kg}$. Varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Kuinka monta kierrosta hiukkanen tekee sekunnissa (taajuus)? Vastaa yksikössä $\\text{MHz}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\text{T}$, $m={{m}}\\,\\text{kg}$, $|q|={{q}}\\,\\text{C}$. Kysytty: kiertotaajuus $f$ eli kierrosten määrä sekunnissa.",
+    "**Periaate.** Magneettinen voima pitää hiukkasen ympyräradalla: $|q|vB=m\\dfrac{v^2}{r}$. Kierrosaika on yhteen kierrokseen kuluva aika. Se on radan pituus $2\\pi r$ jaettuna vauhdilla. Säde ja vauhti supistuvat pois.",
+    "**Kaava.** $f=\\dfrac1T$ ja $T=\\dfrac{2\\pi m}{|q|B}\\;\\Rightarrow\\; f=\\dfrac{|q|B}{2\\pi m}$",
+    "**Muunnokset.** $1\\,\\text{MHz}=10^{6}\\,\\text{Hz}$. Tulos muunnetaan megahertseiksi.",
+    "**Laskeminen.** $f=\\dfrac{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}{2\\pi\\cdot{{m}}\\,\\text{kg}}$",
+    "**Vastaus.** $f={{a}}\\,\\text{MHz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Taajuus ei riipu vauhdista. Syklotroni (hiukkaskiihdytin) käyttää tätä: sen jännite vaihtaa suuntaa aina samalla taajuudella. Näin on, kun vauhti on paljon pienempi kuin valon nopeus."
+   ]
+  }
+ },
+ "virheet": {
+  "aika-ei-2pi": "Yhden kierroksen pituus on $2\\pi r$. Siksi kaavassa tarvitaan $2\\pi$.",
+  "aika-pi": "Radan pituus on $2\\pi r$, ei $\\pi r$.",
+  "taajuus-ei-2pi": "Taajuudessa jaetaan luvulla $2\\pi m$. Luku $2\\pi$ tulee kierroksen pituudesta.",
+  "taajuus-pi": "Radan pituus on $2\\pi r$, ei $\\pi r$."
+ }
+}

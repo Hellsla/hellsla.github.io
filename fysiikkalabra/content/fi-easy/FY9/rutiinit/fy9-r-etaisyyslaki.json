@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "nimi": "Etäisyyslaki",
+ "variantit": {
+  "kauemmas": {
+   "tilanne": {
+    "laboratorio": "Laboratoriossa on pieni gammasäteilyn lähde. Se on pistemäinen eli hyvin pieni. Työntekijä on ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä. Sitten hän siirtyy etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei heikennä säteilyä. Kuva näyttää vain periaatteen. Se ei ole mittakaavassa.",
+    "teollisuus": "Tehtaan mittalaitteessa on gammasäteilyn lähde. Se on pistemäinen eli hyvin pieni. Työntekijä on ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä. Sitten hän siirtyy etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei heikennä säteilyä. Kuva näyttää vain periaatteen. Se ei ole mittakaavassa.",
+    "sairaala": "Sairaalan huoneessa on gammasäteilyn lähde. Se on pistemäinen eli hyvin pieni. Työntekijä on ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä. Sitten hän siirtyy etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei heikennä säteilyä. Kuva näyttää vain periaatteen. Se ei ole mittakaavassa."
+   },
+   "kysymys": "Annosnopeus kertoo, kuinka paljon säteilyannosta kertyy aikayksikössä. Kuinka monta prosenttia uuden paikan annosnopeus on ensimmäisen paikan annosnopeudesta?",
+   "kuva_alt": "Periaatekuva: pieni säteilylähde ja kaksi etäisyyttä. Kauempana sama säteily leviää pidemmälle kaarelle.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: suhde $\\dfrac{\\dot H_2}{\\dot H_1}$ prosentteina.",
+    "**Periaate.** Pienen lähteen säteily leviää joka suuntaan pallon pinnalle. Kun etäisyys kasvaa, pallon ala kasvaa etäisyyden neliössä. Siksi annosnopeus pienenee: se on kääntäen verrannollinen etäisyyden neliöön.",
+    "**Kaava.** Tulo $\\dot H r^2$ pysyy samana. Siksi $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
+    "**Muunnokset.** Ei tarvita: molemmat etäisyydet ovat metreinä. Lopuksi suhde muutetaan prosenteiksi: $1=100\\,\\%$.",
+    "**Laskeminen.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Vastaus.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. Etäisyyksissä on 3 merkitsevää numeroa, joten vastauksessa on 3.",
+    "**Onko järkevä?** Etäisyys kasvaa. Siksi annosnopeus pienenee ja suhde on alle $100\\,\\%$."
+   ]
+  },
+  "lahemmas": {
+   "tilanne": {
+    "laboratorio": "Laboratoriossa on pieni gammasäteilyn lähde. Se on pistemäinen eli hyvin pieni. Työntekijä on ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä. Sitten hän siirtyy etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei heikennä säteilyä. Kuva näyttää vain periaatteen. Se ei ole mittakaavassa.",
+    "teollisuus": "Tehtaan mittalaitteessa on gammasäteilyn lähde. Se on pistemäinen eli hyvin pieni. Työntekijä on ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä. Sitten hän siirtyy etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei heikennä säteilyä. Kuva näyttää vain periaatteen. Se ei ole mittakaavassa.",
+    "sairaala": "Sairaalan huoneessa on gammasäteilyn lähde. Se on pistemäinen eli hyvin pieni. Työntekijä on ensin etäisyydellä ${{r1}}\\,\\text{m}$ lähteestä. Sitten hän siirtyy etäisyydelle ${{r2}}\\,\\text{m}$. Ilma ei heikennä säteilyä. Kuva näyttää vain periaatteen. Se ei ole mittakaavassa."
+   },
+   "kysymys": "Annosnopeus kertoo, kuinka paljon säteilyannosta kertyy aikayksikössä. Kuinka monta prosenttia uuden paikan annosnopeus on ensimmäisen paikan annosnopeudesta?",
+   "kuva_alt": "Periaatekuva: pieni säteilylähde ja kaksi etäisyyttä. Kauempana sama säteily leviää pidemmälle kaarelle.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: suhde $\\dfrac{\\dot H_2}{\\dot H_1}$ prosentteina.",
+    "**Periaate.** Pienen lähteen säteily leviää joka suuntaan pallon pinnalle. Kun etäisyys kasvaa, pallon ala kasvaa etäisyyden neliössä. Siksi annosnopeus pienenee: se on kääntäen verrannollinen etäisyyden neliöön.",
+    "**Kaava.** Tulo $\\dot H r^2$ pysyy samana. Siksi $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
+    "**Muunnokset.** Ei tarvita: molemmat etäisyydet ovat metreinä. Lopuksi suhde muutetaan prosenteiksi: $1=100\\,\\%$.",
+    "**Laskeminen.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Vastaus.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. Etäisyyksissä on 3 merkitsevää numeroa, joten vastauksessa on 3.",
+    "**Onko järkevä?** Etäisyys pienenee. Siksi annosnopeus kasvaa ja suhde on yli $100\\,\\%$."
+   ]
+  }
+ },
+ "virheet": {
+  "kauemmas-ei-nelio": "Unohdit korottaa suhteen toiseen potenssiin. Pallon ala kasvaa etäisyyden neliössä. Siksi annosnopeus muuttuu suhteen neliön mukaan.",
+  "kauemmas-vaarin-pain": "Etäisyydet ovat väärin päin. Vanha etäisyys tulee jakoviivan päälle ja uusi sen alle, koska annosnopeus pienenee, kun etäisyys kasvaa.",
+  "kauemmas-ei-prosentteja": "Tulos on vielä desimaaliluku. Muuta se prosenteiksi: kerro se luvulla $100$.",
+  "lahemmas-ei-nelio": "Unohdit korottaa suhteen toiseen potenssiin. Pallon ala kasvaa etäisyyden neliössä. Siksi annosnopeus muuttuu suhteen neliön mukaan.",
+  "lahemmas-vaarin-pain": "Etäisyydet ovat väärin päin. Vanha etäisyys tulee jakoviivan päälle ja uusi sen alle, koska annosnopeus pienenee, kun etäisyys kasvaa.",
+  "lahemmas-ei-prosentteja": "Tulos on vielä desimaaliluku. Muuta se prosenteiksi: kerro se luvulla $100$."
+ }
+}

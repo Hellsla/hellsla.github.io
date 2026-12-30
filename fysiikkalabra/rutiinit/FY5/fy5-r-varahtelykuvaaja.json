@@ -1,0 +1,490 @@
+{
+ "v": 1,
+ "id": "fy5-r-varahtelykuvaaja",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-7",
+  "fy5-8"
+ ],
+ "taito": "varahtelyn-kuvaaja",
+ "siemen": 20261706,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "voima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kuvaaja.png",
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "k": [
+       "12.0",
+       "80.0"
+      ],
+      "A": [
+       "4.0",
+       "4.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * A",
+    "yksikko": "N",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "huipusta-huippuun",
+     "kaava": "k * 2 * A / 100"
+    },
+    {
+     "id": "cm",
+     "kaava": "k * A"
+    }
+   ]
+  },
+  {
+   "id": "voima-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kuvaaja-b.png",
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "k": [
+       "12.0",
+       "80.0"
+      ],
+      "A": [
+       "3.0",
+       "3.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * A",
+    "yksikko": "N",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "huipusta-huippuun",
+     "kaava": "k * 2 * A / 100"
+    },
+    {
+     "id": "cm",
+     "kaava": "k * A"
+    }
+   ]
+  },
+  {
+   "id": "voima-c",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kuvaaja-c.png",
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "k": [
+       "12.0",
+       "80.0"
+      ],
+      "A": [
+       "5.0",
+       "5.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * A",
+    "yksikko": "N",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "huipusta-huippuun",
+     "kaava": "k * 2 * A / 100"
+    },
+    {
+     "id": "cm",
+     "kaava": "k * A"
+    }
+   ]
+  },
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kuvaaja.png",
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "s",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "k": [
+       "12.0",
+       "80.0"
+      ],
+      "T": [
+       "0.80",
+       "0.80"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * T^2 / (4 * 3.141592653589793^2)",
+    "yksikko": "kg",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puoli-jakso",
+     "kaava": "k * (T / 2)^2 / (4 * 3.141592653589793^2)"
+    },
+    {
+     "id": "pii",
+     "kaava": "k * T^2 / (2 * 3.141592653589793)"
+    }
+   ]
+  },
+  {
+   "id": "massa-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kuvaaja-b.png",
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "s",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "k": [
+       "12.0",
+       "80.0"
+      ],
+      "T": [
+       "1.2",
+       "1.2"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * T^2 / (4 * 3.141592653589793^2)",
+    "yksikko": "kg",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puoli-jakso",
+     "kaava": "k * (T / 2)^2 / (4 * 3.141592653589793^2)"
+    },
+    {
+     "id": "pii",
+     "kaava": "k * T^2 / (2 * 3.141592653589793)"
+    }
+   ]
+  },
+  {
+   "id": "massa-c",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kuvaaja-c.png",
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "s",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "k": [
+       "12.0",
+       "80.0"
+      ],
+      "T": [
+       "1.6",
+       "1.6"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * T^2 / (4 * 3.141592653589793^2)",
+    "yksikko": "kg",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puoli-jakso",
+     "kaava": "k * (T / 2)^2 / (4 * 3.141592653589793^2)"
+    },
+    {
+     "id": "pii",
+     "kaava": "k * T^2 / (2 * 3.141592653589793)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "voima",
+   "syote": {
+    "k": "26.0",
+    "A": "4.0"
+   },
+   "vastaus": "1.0"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "k": "12.0",
+    "A": "4.0"
+   },
+   "vastaus": "0.48"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "k": "80.0",
+    "A": "4.0"
+   },
+   "vastaus": "3.2"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "k": "43.5",
+    "A": "4.0"
+   },
+   "vastaus": "1.7"
+  },
+  {
+   "variantti": "voima-b",
+   "syote": {
+    "k": "26.0",
+    "A": "3.0"
+   },
+   "vastaus": "0.78"
+  },
+  {
+   "variantti": "voima-b",
+   "syote": {
+    "k": "12.0",
+    "A": "3.0"
+   },
+   "vastaus": "0.36"
+  },
+  {
+   "variantti": "voima-b",
+   "syote": {
+    "k": "80.0",
+    "A": "3.0"
+   },
+   "vastaus": "2.4"
+  },
+  {
+   "variantti": "voima-b",
+   "syote": {
+    "k": "43.5",
+    "A": "3.0"
+   },
+   "vastaus": "1.3"
+  },
+  {
+   "variantti": "voima-c",
+   "syote": {
+    "k": "26.0",
+    "A": "5.0"
+   },
+   "vastaus": "1.3"
+  },
+  {
+   "variantti": "voima-c",
+   "syote": {
+    "k": "12.0",
+    "A": "5.0"
+   },
+   "vastaus": "0.60"
+  },
+  {
+   "variantti": "voima-c",
+   "syote": {
+    "k": "80.0",
+    "A": "5.0"
+   },
+   "vastaus": "4.0"
+  },
+  {
+   "variantti": "voima-c",
+   "syote": {
+    "k": "43.5",
+    "A": "5.0"
+   },
+   "vastaus": "2.2"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "k": "27.0",
+    "T": "0.80"
+   },
+   "vastaus": "0.44"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "k": "12.0",
+    "T": "0.80"
+   },
+   "vastaus": "0.19"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "k": "80.0",
+    "T": "0.80"
+   },
+   "vastaus": "1.3"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "k": "43.5",
+    "T": "0.80"
+   },
+   "vastaus": "0.71"
+  },
+  {
+   "variantti": "massa-b",
+   "syote": {
+    "k": "27.0",
+    "T": "1.2"
+   },
+   "vastaus": "0.98"
+  },
+  {
+   "variantti": "massa-b",
+   "syote": {
+    "k": "12.0",
+    "T": "1.2"
+   },
+   "vastaus": "0.44"
+  },
+  {
+   "variantti": "massa-b",
+   "syote": {
+    "k": "80.0",
+    "T": "1.2"
+   },
+   "vastaus": "2.9"
+  },
+  {
+   "variantti": "massa-b",
+   "syote": {
+    "k": "43.5",
+    "T": "1.2"
+   },
+   "vastaus": "1.6"
+  },
+  {
+   "variantti": "massa-c",
+   "syote": {
+    "k": "27.0",
+    "T": "1.6"
+   },
+   "vastaus": "1.8"
+  },
+  {
+   "variantti": "massa-c",
+   "syote": {
+    "k": "12.0",
+    "T": "1.6"
+   },
+   "vastaus": "0.78"
+  },
+  {
+   "variantti": "massa-c",
+   "syote": {
+    "k": "80.0",
+    "T": "1.6"
+   },
+   "vastaus": "5.2"
+  },
+  {
+   "variantti": "massa-c",
+   "syote": {
+    "k": "43.5",
+    "T": "1.6"
+   },
+   "vastaus": "2.8"
+  }
+ ]
+}

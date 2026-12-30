@@ -18,5 +18,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampomaara": "When the state does not change, the amount of heat is $Q = cm\\Delta T$.",
+    "card:fy3-sekoituskoe": "In an insulated cup the heat given by the hot part equals the heat taken by the cold.",
+    "card:fy3-ominaissulamislampo": "A pure substance melting at constant pressure keeps its temperature, and $Q = sm$."
+  }
 }

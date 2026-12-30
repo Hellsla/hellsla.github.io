@@ -2,7 +2,7 @@
 
 > **Why** can you not work out an electricity bill from the power of a device alone?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in a kitchen, a steaming kettle on the left with a clock above it showing a short time, and a small table lamp on the right with a clock above it showing a long time. In the middle on the wall is an electricity meter, with wires running from it to the appliances." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in a kitchen, a steaming kettle on the left with a clock beside it showing a short time, and a small table lamp on the right with a clock beside it showing a long time. In the middle on the wall is an electricity meter, with wires running from it to the appliances." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -22,7 +22,6 @@ How fast energy is transformed or transferred is called **power**. Power is ener
   <foreignObject x="30" y="243.5" width="224" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{television},\ P = 80\,\text{W}$</div></foreignObject>
   <rect x="30" y="276" width="16" height="32" rx="3" fill="#ffc078" stroke="#e8590c" stroke-width="1.5"/>
   <foreignObject x="58" y="277.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$80\,\text{J}$</div></foreignObject>
-  <line x1="30" y1="306" x2="570" y2="306" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
 </svg>
 
 Power does not tell you how much energy a device uses in total. For that you need power together with time: a low power for a long time can transform the same energy as a high power for a short moment. This is why an electricity bill depends on both the power of the device and how long it is used.
@@ -33,7 +32,7 @@ Device A runs for $1\,\text{h}$ at $100\,\text{W}$ and device B for $1\,\text{mi
 Device A. Its energy is $100\,\text{W} \cdot 3600\,\text{s} = 360\,\text{kJ}$, while device B transforms only $2000\,\text{W} \cdot 60\,\text{s} = 120\,\text{kJ}$.
 ```
 
-<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Four wind turbines at sea on the horizon against an orange sunset sky."><figcaption>Offshore wind turbines at sunset. A turbine's power tells how fast it produces electrical energy. The energy produced in a day also depends on how long and how strongly the wind blows.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Several wind turbines at sea on the horizon against an orange sunset sky."><figcaption>Offshore wind turbines at sunset. A turbine's power tells how fast it produces electrical energy. The energy produced in a day also depends on how long and how strongly the wind blows.</figcaption></figure>
 
 ## Formula: Power
 Power is the quotient of the energy transformed or transferred and the time it takes:
@@ -107,6 +106,73 @@ Electrical energy is billed in kilowatt-hours (kWh). One kilowatt-hour is the en
 ```
 A kilowatt-hour is therefore a unit of energy, not of power. The formula $E = P\,t$ gives kilowatt-hours directly when power is in kilowatts and time in hours: $\text{kW} \cdot \text{h} = \text{kWh}$.
 
+In the figure the area of a rectangle is energy: a low-power device can use as much energy over a long time as a high-power one does in a short time.
+
+<svg data-fig="kwh" viewBox="0 0 600 620" role="img" aria-label="Two (t, P) graphs on the same scale. In the upper one a power of 2 kW acts for half an hour: a narrow, tall rectangle. In the lower one a power of 0.1 kW acts for ten hours: a wide, low rectangle. The area of each is 1 kWh." style="max-width:100%;font-size:24px">
+  <line x1="164" y1="260" x2="164" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="260" x2="248" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="332" y1="260" x2="332" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="416" y1="260" x2="416" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500" y1="260" x2="500" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="160" x2="500" y2="160" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="60" x2="500" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="79" y1="260" x2="514" y2="260" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,260 L513,266 L513,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="261" x2="80" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,34 L86,47 L74,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="164" y1="260" x2="164" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="154" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="248" y1="260" x2="248" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="332" y1="260" x2="332" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="416" y1="260" x2="416" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="406" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="500" y1="260" x2="500" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="483.5" y="269.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="73" y1="160" x2="80" y2="160" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="145.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="73" y1="60" x2="80" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="45.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="50" y="265.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="245.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="70" y="3.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P\ (\text{kW})$</div></foreignObject>
+  <rect x="80" y="60" width="21" height="200" fill="#ffc078" stroke="#e8590c" stroke-width="2"/>
+  <foreignObject x="207" y="105.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2\,\text{kW} \cdot 0.5\,\text{h} = 1\,\text{kWh}$</span></div></foreignObject>
+  <line x1="206" y1="140" x2="105" y2="160" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="164" y1="570" x2="164" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="570" x2="248" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="332" y1="570" x2="332" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="416" y1="570" x2="416" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500" y1="570" x2="500" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="470" x2="500" y2="470" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="370" x2="500" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="79" y1="570" x2="514" y2="570" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,570 L513,576 L513,564 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="571" x2="80" y2="356" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,344 L86,357 L74,357 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="164" y1="570" x2="164" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="154" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="248" y1="570" x2="248" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="332" y1="570" x2="332" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="416" y1="570" x2="416" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="406" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="500" y1="570" x2="500" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="483.5" y="579.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="73" y1="470" x2="80" y2="470" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="455.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="73" y1="370" x2="80" y2="370" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="355.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="50" y="575.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="555.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="70" y="313.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P\ (\text{kW})$</div></foreignObject>
+  <rect x="80" y="560" width="420" height="10" fill="#ffc078" stroke="#e8590c" stroke-width="2"/>
+  <foreignObject x="201" y="415.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0.1\,\text{kW} \cdot 10\,\text{h} = 1\,\text{kWh}$</span></div></foreignObject>
+  <line x1="206" y1="450" x2="206" y2="556" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+</svg>
+
 ```pysahdy
 A device with a power of $2\,\text{kW}$ is on for three hours. How many kilowatt-hours appear on the electricity bill?
 ---
@@ -128,7 +194,7 @@ The table shows typical powers of household appliances, rounded from the typical
 
 Many appliances use energy even when they seem to be switched off. The standby power is typically from less than a watt to a few watts per appliance. This is small, but standby lasts all $8760\,\text{h}$ of the year.
 
-An electricity bill is the energy consumed times the unit price. In this chapter we use the round example price $20\,\text{c/kWh}$, that is $0.20\,\text{€/kWh}$. This is the order of magnitude of the total price of household electricity in 2025 (Statistics Finland 2025: about $18\,\text{c/kWh}$ as a total price, when energy, transmission and taxes are added together); the example price is rounded up. The real price varies with the contract and the time of year.
+The part of an electricity bill that depends on consumption is the energy consumed times the unit price. A bill usually also has basic fees, which do not depend on consumption, and in some contracts a power charge, which depends on the highest power used. In this chapter we use the round example price $20\,\text{c/kWh}$, that is $0.20\,\text{€/kWh}$. This is the order of magnitude of the total price of household electricity in 2025 (Statistics Finland 2025: about $18\,\text{c/kWh}$ as a total price, when energy, transmission and taxes are added together); the example price is rounded up. The real price varies with the contract and the time of year.
 
 ## Worked example
 The power of a television is $80\,\text{W}$, and it is on for $4.0\,\text{h}$ a day for $30\,\text{days}$. How much does watching television cost in a month when the price of electricity is $20\,\text{c/kWh}$?
@@ -193,5 +259,5 @@ Many people think that a high power means high energy consumption. Power only te
 ## Summary
 - Power tells how fast energy is transformed or transferred: $P = \tfrac{\Delta E}{\Delta t}$. The unit is the watt, $1\,\text{W} = 1\,\text{J/s}$.
 - At steady power $E = P\,t$ and $t = E : P$. In an energy–time graph the slope of the line is the power.
-- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3.6\,\text{MJ} \end{aligned} $$. The kilowatt-hour is a unit of energy, and an electricity bill is the energy in kWh times the unit price.
+- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3.6\,\text{MJ} \end{aligned} $$. The kilowatt-hour is a unit of energy, and the consumption-based part of an electricity bill is the energy in kWh times the unit price.
 - A high power for a short time and a low power for a long time can use the same amount of energy; standby consumes energy all the time.

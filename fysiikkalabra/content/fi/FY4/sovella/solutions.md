@@ -138,7 +138,7 @@
   <foreignObject x="322.5" y="152" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
   <line x1="440" y1="190" x2="476.5" y2="203.5" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
   <path d="M464,205.5 L478.5,204 L468.5,193.5" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round"/>
-  <foreignObject x="472" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_{x}$</div></foreignObject>
+  <foreignObject x="502" y="191.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_{x}$</div></foreignObject>
   <line x1="440" y1="190" x2="402" y2="294" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
   <path d="M399.5,281.5 L401.5,296 L412,286" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="353" y="283.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_{y}$</div></foreignObject>
@@ -271,9 +271,9 @@ Kyse on systemaattisesta virheestä: se muuttaa tulosta aina samaan suuntaan, ei
 Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän, joten voide A liukuu paremmin myös korjauksen jälkeen.
 
 ### Hyväksytään myös
-- c-kohdassa kulmakertoimen saa myös laskimen tai taulukkolaskennan suoran sovituksesta ($0{,}390$ ja $0{,}245\,\text{m/s}^2$) tai kahdesta muusta kaukana toisistaan olevasta suoran pisteestä. Kulmakertoimet $0{,}37\text{–}0{,}41\,\text{m/s}^2$ ja $0{,}23\text{–}0{,}26\,\text{m/s}^2$ hyväksytään.
-- b-kohdassa ilmanvastuksen $\overline{F}_\text{v}$ saa piirtää rinnettä ylös, kun se on nimetty, mutta tehtävä ei sitä vaadi.
-- e-kohdassa käyrän ja pystyakselin leikkauskohdaksi hyväksytään $a_0 = 0{,}43\text{–}0{,}47\,\text{m/s}^2$ ja siitä laskettu $\mu_\text{A} \approx 0{,}022\text{–}0{,}026$.
+- c-kohdassa kulmakertoimen saa myös laskimen tai taulukkolaskennan suoran sovituksesta ($0{,}390$ ja $0{,}245\,\text{m/s}^2$) tai kahdesta muusta kaukana toisistaan olevasta suoran pisteestä. Kulmakertoimet $0{,}37\text{–}0{,}41\,\text{m/s}^2$ ja $0{,}23\text{–}0{,}26\,\text{m/s}^2$ hyväksytään. Täyttää c-kohdan rastin *Luin kulmakertoimen tai muun …*.
+- b-kohdassa ilmanvastuksen $\overline{F}_\text{v}$ saa piirtää rinnettä ylös, kun se on nimetty, mutta tehtävä ei sitä vaadi. Silloinkin saa b-kohdan rastin *Piirsin jokaisen kappaleeseen kohdistuvan …*.
+- e-kohdassa käyrän ja pystyakselin leikkauskohdaksi hyväksytään $a_0 = 0{,}43\text{–}0{,}47\,\text{m/s}^2$ ja siitä laskettu $\mu_\text{A} \approx 0{,}022\text{–}0{,}026$. Täyttää e-kohdan rastit *Jatkoin käyrää nopeuteen …* ja *Laskin $a_0$:n avulla …*.
 
 ### Yleisiä virheitä
 - Kitkakertoimeksi lasketaan $\mu = a : g$ kuten vaakasuoralla alustalla, jolloin rinteen kaltevuus unohtuu. Silloin voide A näyttäisi liukuvan huonommin, koska sen kiihtyvyys on suurempi.
@@ -333,8 +333,8 @@ Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän, joten voide A liukuu pa
 - d-kohdassa todetaan vain, että "raskas menee nopeammin" tai "massa ei vaikuta", vertaamatta kumpaakaan väitettä vastusvoimiin.
 
 ### Hyväksytään myös
-- b- ja c-kohdassa voi käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$: silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$.
-- d-kohdassa johtopäätöksen saa perustella c-kohdan arviolla $14\,\text{m/s}$ tai kitkattoman mallin vertailuarvolla $17{,}2\,\text{m/s}$. Kumpikin perusteltu valinta saa johtopäätöksen pisteen.
+- b- ja c-kohdassa voi käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$: silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$. Täyttää c-kohdan rastit *Sijoitin lukuarvot yksikköineen ja …* ja *Kirjoitin vastaukseen yksikön ja …*.
+- d-kohdassa johtopäätöksen saa perustella c-kohdan arviolla $14\,\text{m/s}$ tai kitkattoman mallin vertailuarvolla $17{,}2\,\text{m/s}$. Kumpikin perusteltu valinta saa johtopäätöksen pisteen. Täyttää d-kohdan rastin *Kirjoitin johtopäätöksen, joka vastaa …*.
 
 ## fy4-s3
 
@@ -407,8 +407,8 @@ Kuljettajan nopeuden muutos $\Delta v$ on sama, oli selkänoja jäykkä tai jous
 Johtopäätös rajoituksen ylittymisestä on silti vahva: kitkan vaikutus törmäyksen aikana kasvattaa arviota, ja kitkakertoimen pitäisi olla selvästi pienempi kuin $0{,}75$, jotta nopeus olisi alle $40\,\text{km/h}$.
 
 ### Hyväksytään myös
-- a-kohdan voi ratkaista Newtonin toisella lailla ja tasaisesti hidastuvan liikkeen kaavalla: $a = \mu g$ ja $v'^2 = 2as$.
-- b- ja c-kohdassa a-kohdan tulos voi olla pyöristetty, esimerkiksi $7{,}9\,\text{m/s}$; tulokset $13{,}5\text{–}14\,\text{m/s}$ ja $4{,}4\text{–}4{,}5\,\text{kN}$ hyväksytään.
+- a-kohdan voi ratkaista Newtonin toisella lailla ja tasaisesti hidastuvan liikkeen kaavalla: $a = \mu g$ ja $v'^2 = 2as$. Täyttää a-kohdan rastin *Kirjoitin lähtöyhtälön ja ratkaisin …*.
+- b- ja c-kohdassa a-kohdan tulos voi olla pyöristetty, esimerkiksi $7{,}9\,\text{m/s}$; tulokset $13{,}5\text{–}14\,\text{m/s}$ ja $4{,}4\text{–}4{,}5\,\text{kN}$ hyväksytään. Tällöinkin saa b- ja c-kohdan rastit.
 
 ### Yleisiä virheitä
 - b-kohdassa käytetään liike-energian säilymistä, vaikka autot jäävät kiinni toisiinsa ja liike-energiaa kuluu rutistumiseen. Silloin $v_\text{B}$ saadaan liian pieneksi.

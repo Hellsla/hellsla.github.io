@@ -6,7 +6,10 @@
       "text": "The period of a weight oscillating on a spring is $0.40\\,\\text{s}$. What is the frequency of the oscillation?",
       "answer": 2.5,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4, "feedback": "This is the period. The frequency tells how many oscillations happen in a second."}
+      ]
     },
     {
       "id": "fy5-7-L1-02",
@@ -24,7 +27,10 @@
       "figure": "fy5-7/l1-kuvaaja",
       "answer": 2.5,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "The amplitude is measured from the equilibrium position, not from trough to peak."}
+      ]
     },
     {
       "id": "fy5-7-L1-04",
@@ -32,7 +38,10 @@
       "text": "The pendulum of a pendulum clock makes $20$ full swings in $36\\,\\text{s}$. What is the period of the pendulum?",
       "answer": 1.8,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.5556, "feedback": "The ratio is the wrong way round. The period is the time taken by one full swing."}
+      ]
     },
     {
       "id": "fy5-7-L1-05",
@@ -40,7 +49,11 @@
       "text": "A weight oscillates on a spring, and the amplitude of the oscillation is $4.0\\,\\text{cm}$. How far does the weight travel during one period?",
       "answer": 16,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Follow the mass's path for one period and count how many times it travels one amplitude."},
+        {"value": 8, "feedback": "Follow the mass's path for one period and count how many times it travels one amplitude."}
+      ]
     },
     {
       "id": "fy5-7-L1-06",
@@ -81,7 +94,10 @@
       ],
       "answer": 25,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 64, "feedback": "Frequency is the number of oscillations per second. What does your operation mean in units?"}
+      ]
     },
     {
       "id": "fy5-7-L1-08",
@@ -169,7 +185,10 @@
       "text": "The sine fit $y = A \\sin(Bt + C) + D$ of Graphical Analysis Pro gave the coefficient $B = 12.6\\,\\tfrac{1}{\\text{s}}$ for the measurement of an oscillating weight. What is the frequency of the oscillation?",
       "answer": 2.01,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.6, "feedback": "The fit coefficient $B$ is not the frequency. Compare with the sine expression where the frequency appears."}
+      ]
     },
     {
       "id": "fy5-7-L2-03",
@@ -177,7 +196,10 @@
       "text": "The needle of a sewing machine moves up and down $900$ times a minute. What is the period of the motion of the needle? Give the answer in milliseconds.",
       "answer": 66.7,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "This is the frequency. The question asks for the duration of one cycle."}
+      ]
     },
     {
       "id": "fy5-7-L2-04",
@@ -185,7 +207,10 @@
       "text": "A motion sensor measures the distance to a weight oscillating on a spring. The smallest measured distance is $32.0\\,\\text{cm}$ and the greatest $47.0\\,\\text{cm}$. What is the amplitude of the oscillation?",
       "answer": 7.5,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "This is the distance between the extreme positions. Where is the amplitude measured from?"}
+      ]
     },
     {
       "id": "fy5-7-L2-05",
@@ -235,7 +260,7 @@
     {
       "id": "fy5-7-L2-06",
       "level": 2,
-      "text": "A student measured the period of a pendulum by timing $10$ full swings by hand five times (example data).\n\na) Calculate the period of the pendulum from the mean of the measurements.\n\nb) Estimate the uncertainty of the period as half of the range of the measurement results and explain why timing $10$ swings gives a more accurate period than timing one swing.\n\nWrite the result of part a) in the answer box.",
+      "text": "A student measured the period of a pendulum by timing $10$ full swings by hand five times (example data).\n\na) Calculate the period of the pendulum from the mean of the measurements.\n\nb) Estimate the uncertainty of the period: take half of the range of the measurement results and divide it by ten. Explain why timing $10$ swings gives a more accurate period than timing one swing.\n\nWrite the result of part a) in the answer box.",
       "kind": [
         "data",
         "experiment"
@@ -312,7 +337,10 @@
             "up"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2.7, "feedback": "This is the student's result. How many passes through equilibrium does one period contain?"}
+      ]
     }
   ],
   "level3": [
@@ -322,7 +350,10 @@
       "text": "A weight oscillates sinusoidally with the period $1.2\\,\\text{s}$, and timing starts when it passes the equilibrium position going up. How long does it take before the weight is for the first time at half the amplitude above the equilibrium position?",
       "answer": 0.1,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.15, "feedback": "The motion is not uniform, so reaching half the amplitude does not take half of a quarter period. Use the sine model."}
+      ]
     },
     {
       "id": "fy5-7-L3-02",
@@ -330,7 +361,10 @@
       "text": "A button is fixed to a disc rotating in a vertical plane at $15\\,\\text{cm}$ from the axis, and the disc rotates uniformly at $45$ revolutions per minute.\n\nThe disc is lit from the side by horizontal, parallel light coming from far away, so the shadow of the button moves up and down on the wall beside it.\n\nHow far from the middle of its motion is the shadow $0.20\\,\\text{s}$ after it passed the middle going up?",
       "answer": 12,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2467, "feedback": "Check the angle mode of your calculator: the phase angle is in radians."}
+      ]
     },
     {
       "id": "fy5-7-L3-03",

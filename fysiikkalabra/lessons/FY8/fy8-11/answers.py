@@ -25,9 +25,9 @@ a["fy8-11-L2-04"] = ((5000 / 1000) ** (1 / 40) - 1) * 100                      #
 # Level 3: reasoning or an unfamiliar context
 P_th, Q_f = 4300e6, 200e6 * EV                                                 # W, J per fission
 rate = P_th / Q_f                                                              # 1,342e20 fissions per second
-a["fy8-11-L3-01"] = rate * 24 * 3600 * m["U-235"] * U_KG                        # U-235 fissioned per day: 4,53 kg -> 4,5 kg
+a["fy8-11-L3-01"] = rate * 24 * 3600 * m["U-235"] * U_KG                        # U-235 fissioned per day: 4,53 kg
 Q_pp = (4 * m["H-1"] - m["He-4"]) * U_MEV * 1e6 * EV                            # 4 H-1 -> He-4: 26,73 MeV in J
-a["fy8-11-L3-02"] = 3.83e26 / Q_pp / 1e37                                      # Sun 3,83e26 W: 8,95e37 He-4 per s (unit 10^37 1/s)
+a["fy8-11-L3-02"] = 3.83e26 / Q_pp / 1e37                                      # Sun 3,83e26 W: 8,94e37 He-4 per s (unit 10^37 1/s)
 a["fy8-11-L3-03"] = 24100 * math.log2(1000) / 1e5                              # Pu-239 to 1/1000: 2,402e5 a (unit 10^5 a)
 # Added exercises (MC L1-06, L1-07, L2-07 have no numeric answer)
 a["fy8-11-L1-08"] = 200e6 * EV / 1e-11                                         # 200 MeV in J: 3,204e-11 J (unit 10^-11 J)

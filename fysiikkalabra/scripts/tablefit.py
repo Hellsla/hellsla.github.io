@@ -9,7 +9,7 @@ words out of the formula, since a formula never wraps. Other formulas ($...$) an
 whose table is wider than its box.
 
 Usage: python scripts/tablefit.py "satunnaisvirhe"   (prints the word with its breaks marked)"""
-import re, sys
+import pathlib, re, sys
 
 SHY = "\u00ad"
 VOWELS = set("aeiouyäöåAEIOUYÄÖÅ")
@@ -69,11 +69,31 @@ CARD_WORD = re.compile(r"[A-Za-zÅÄÖåäö]{14,}")     # a card's title column
 PARTS = re.compile(r"(?<=[a-zåäö]{3})(?=(?:energia|asteikko|aalto|aallo|aika|uuni|ääni|aktiivi|ulottei))")
 
 
+def _listed_joints():
+    f = pathlib.Path(__file__).with_name("hyphen_joints.txt")
+    return [(a + b, len(a)) for a, b in (l.strip().split("|") for l in f.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#"))]
+
+
+JOINTS = _listed_joints()
+
+
+def joints(word):
+    """The places (indexes) where a compound's parts meet: PARTS and the listed joints of hyphen_joints.txt."""
+    low = word.lower()
+    found = {m.start() for m in PARTS.finditer(low)}
+    for text, n in JOINTS:
+        i = low.find(text)
+        while i >= 0:
+            found.add(i + n); i = low.find(text, i + 1)
+    return sorted(i for i in found if 0 < i < len(word))
+
+
 def hyphenate_card(word):
-    """hyphenate_fi with the joints of a compound whose later part begins with a vowel: the syllable rule alone never
-    breaks before a vowel, so it would give "potentiaa-lienergia" and "puoliintumi-saika". The parts listed are the
-    ones the card titles have; a part not listed is simply not broken at its joint."""
-    return SHY.join(hyphenate_fi(part) for part in PARTS.split(word))
+    """hyphenate_fi with the joints of compounds: the syllable rule alone breaks a consonant away from its word before a
+    vowel-initial part ("potentiaa-lienergia", "pätevyysa-lue") or into a part's first cluster ("Mas-saspektrometri").
+    The word is broken at each joint and the parts hyphenated on their own."""
+    cuts = [0] + joints(word) + [len(word)]
+    return SHY.join(hyphenate_fi(word[a:b]) for a, b in zip(cuts, cuts[1:]))
 
 
 def cards(html, finnish):
@@ -113,4 +133,4 @@ def kc_items(html, finnish):
 
 
 if __name__ == "__main__":
-    for w in sys.argv[1:]: print(hyphenate_fi(w).replace(SHY, "-"))
+    for w in sys.argv[1:]: print(hyphenate_card(w).replace(SHY, "-"))

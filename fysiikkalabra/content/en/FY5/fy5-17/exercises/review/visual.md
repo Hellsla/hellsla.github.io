@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 946bafc94ec96ae9
-none
+CONTENT-HASH: 3672665eabac3276
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] The 12-row Formula block of the earthquake-location task (L3) is long but broken at meaningful steps; rows stay tight. Shared component spacing.
+- none
 
 ## Checked
-- Delta (solutions.md only). Opened open-exercises-L3-5 and L3-6 (stamp matches hash): the long Formula block aligned at =, fractions, squares and the square root unclipped, Conversions and Substitution blocks intact, no overflow.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta: task 17-15 solution, Substitution and mean (open-exercises-L2-1280-4..6): one-decimal values, rows aligned and wrapped cleanly, nothing clipped; neighbouring tasks intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English) 5 · accessibility 4

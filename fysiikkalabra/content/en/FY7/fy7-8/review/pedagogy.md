@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 986c68730c7b7abc
+CONTENT-HASH: ffe8c8fa356e7217
 
 ## Blocking
 (none)
 
 ## Polish
-1. lesson.md/inquiry.json — chapter names vary ("The generator and alternating current" vs "Generator and alternating current") — use one form.
-2. lesson.md three-phase section — sqrt(3)UI cos φ, active power and power factor are undefined extension; shorten or label it extension.
-3. inquiry.json siirto mistake 2.4 — "voltage drop in volts divided by a thousand" is roundabout; say R I = 2400 V = 2.4 kV, not a power.
+- lesson.md "Transmission loss and high voltage" — paragraph is about 140 words — start a new paragraph at "That is why the voltage of the generator".
+- lesson.md grid figure — at 390 px "local substation" runs into the house roof — move the label right or up.
+- inquiry.json `kertaus-induktio` — cites "chapter *Generator and alternating current*" and uses only "effective value", while that chapter is *The generator and alternating current* and leads with "rms value" — use the full title and "rms (effective) value".
 
 ## Checked
-- English read line by line (hook, options, feedback, hints, criteria, exit ticket, experiment titles): faithful to the Finnish, terms correct (primary/secondary coil, turns ratio, high voltage, power loss).
-- Sim redraw (sim.js diff, all 8 before/after captures at 390 and 1280 px): only graphics changed; the loss share is still shown by the redder line, the number of heat waves, the window glow and the labelled green/orange bars, so colour is never alone; the "ei onnistu" state reads clearly (P_h > P).
-- Learning path: hook, retrieval, two predictions (the DC one is revealed by theory, the voltage one by koe-1 min 3; the experiment can refute the wrong options), locked P and l, conclusion; theory, staged 7-step example, error-spotting, transfer with 3 hints and mistake feedback, 3 checks, exit ticket; goals of the slot met, one lesson of work.
-- Option feedback repairs the U^2/R and "transformer adds power" misconceptions rather than restating the answer; no answer disclosed before commitment.
+- Path from induction through turns ratio and power conservation to line loss has no jump; opening question and hook question are answered.
+- Prediction 1 opens after the Key idea; prediction 2 is refutable by experiment 1 (6.0 MW to 1.5 MW), with feedback per misconception.
+- Experiment 1 locks power and length and varies only voltage; conclusion follows it.
+- Simulation readable at 390 and 1280 px; transformer and loss-graph figures legible beside or after their text.
+- Worked example staged in seven steps; checks, error item, transfer and exit ticket test the core ideas; one-lesson workload.

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b9882c7e7bed8b24
+CONTENT-HASH: f89b35b1b25b1f96
 
 ## Blocking
 
-
 ## Polish
-- [Minor] solutions.md fy7-2-L2-11 Arvio päässä — $mv\approx 9\cdot10^{-24}$ and $eB\approx 1{,}6\cdot10^{-22}$ have no units in the formula (only "SI-yksiköin" in words) — write $9\cdot10^{-24}\,\text{kg}\cdot\text{m/s}$ and $1{,}6\cdot10^{-22}\,\text{C}\cdot\text{T}$ as in the next row.
+- none
 
 ## Checked
-- fy7-2-open-exercises-L2-1280-15 and -16: new task 2-20 (text, choices with feedback, reason prompt, solution, all rows). KaTeX renders cleanly, fractions and roots aligned, units upright, no clipping. Changed webp pictures are carried teacher figures, not re-judged. 360/390/768 layout checks ok in packet.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-2.html with the solutions open (changed steps only).
+- Cards: 2-1, 2-3, 2-5 to 2-8, 2-10 to 2-12, 2-14 to 2-16, 2-20 to 2-25 (|q| notation, rounding); wrong-option feedback rendered in 2-6.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

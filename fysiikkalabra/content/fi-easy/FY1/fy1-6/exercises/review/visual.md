@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fbfcc5c6075f9d9d
+CONTENT-HASH: 6fd0d2a45e250f9c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy1-6-L1-10 option $10^{3}\,\text{m/s}$ — feedback mixes cm/s into an m/s option; fine, but say "luku 1962 jäi, vaikka yksikkö oli cm/s" more plainly.
+- [Minor] 6-22 task: the new criterion sentence comes after the question that uses it. Move "Malli lakkaa pätemästä, kun …" before "Missä kohdassa …".
 
 ## Checked
-- fy1-6-open-exercises-1280-9 (task solution: assumptions, chain, answer, check). Units LaTeX, rows aligned, no clipping; short options fit 360 px. Option-feedback capture of 1280-8 not opened; options are short $10^{n}\,\text{m/s}$.
+- Own 360 px renders of the current preview, hints/solutions open: cards 6-7 (changed option) and 6-22 (task and solution); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

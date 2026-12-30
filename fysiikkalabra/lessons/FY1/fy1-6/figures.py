@@ -127,7 +127,7 @@ def free_fall():
 def vt_graph():
     f = Fig("fy16-graph", 360, "(t,v)-kuvaaja mittakaavassa: vapaasti putoavan kappaleen nopeus on suora, joka alkaa origosta. Pisteet ovat "
             "9,81 m/s hetkellä 1,0 s, 19,6 m/s hetkellä 2,0 s, 29,4 m/s hetkellä 3,0 s ja 39,2 m/s hetkellä 4,0 s. Hetkien 1,0 s ja 3,0 s "
-            "välillä aika kasvaa 2,0 s ja nopeus 19,6 m/s, joten suoran kulmakerroin on 9,81 m/s², putoamiskiihtyvyys g.")
+            "välillä aika kasvaa 2,0 s ja nopeus 19,6 m/s, joten suoran kulmakerroin on noin 9,8 m/s², putoamiskiihtyvyys g.")
     ax = Axes(f, (92, 304), (500, 70), x=(0, 4.4), y=(0, 44), xticks=[1, 2, 3, 4], yticks=[10, 20, 30, 40],
               xlabel=r"t\ (\text{s})", ylabel=r"v\ (\text{m/s})")
     X, Y = ax.X, ax.Y
@@ -141,7 +141,7 @@ def vt_graph():
     f.tex(X(3) + 12, Y(2 * G), r"\Delta v = 19{,}6\,\text{m/s}", "start")
     f.tex(X(4.05) + 10, Y(34.5), r"v = g\,t", "start", COLD)
     f.tex(X(0.3), Y(37), r"g = \dfrac{\Delta v}{\Delta t} = \dfrac{19{,}6\,\text{m/s}}{2{,}0\,\text{s}}", "start")
-    f.tex(X(0.3) + 26, Y(26.5), r"= 9{,}81\,\text{m/s}^2", "start")
+    f.tex(X(0.3) + 26, Y(26.5), r"\approx 9{,}8\,\text{m/s}^2", "start")
     return f.svg()
 
 
@@ -161,7 +161,7 @@ def same_fall():
         f.ball(f"fy16-sl{t}", xl, y, 11, STEEL)                   # steel: radius ∝ ∛m, 5 kg about 1,7 times wider
         f.ball(f"fy16-sh{t}", xr, y, 19, STEEL)
         if t:
-            f.vec(xl, y + 13, xl, y + 13 + v * k, COLD)
+            f.vec(xl, y + 21, xl, y + 21 + v * k, COLD)
             f.vec(xr, y + 21, xr, y + 21 + v * k, COLD)
             tip = y + 21 + v * k
             f.line(xl - 16, tip, xr + 46, tip, COLD, W_GUIDE, GUIDE_DASH)
@@ -214,15 +214,20 @@ def light_gates():
     f.rect(278, 56, 14, 40, light(body, 0.25), dark(body, 0.4), W_OBJ, 3)                          # the 5,0 cm body
     f.dim_v(318, 56, 96, r"5{,}0\,\text{cm}")
     gate_c = "#3b4350"
+    f.rect(354, 140, 6, base_y - 140, "#c4ccd4", dark("#c4ccd4", 0.45), W_OBJ, 2)                  # a second rod for the right halves
+    f.rect(330, base_y, 46, 14, IRON, dark(IRON), W_OBJ, 3)
+    for gy, y2 in ((170, 336), (300, 350)):                                                     # cables to the timer, right of the fall line
+        f.path(f"M349,{gy + 20} H362 V{y2} H380", stroke=gate_c, w=2)
     for gy, name in ((170, r"\text{portti 1}"), (300, r"\text{portti 2}")):
         f.rect(px + 6, gy - 5, 80, 10, "#c4ccd4", dark("#c4ccd4", 0.45), W_OBJ, 2)              # clamp arm to the gate
-        f.path(f"M{px + 86},{gy - 26} h28 v52 h-28 Z", gate_c, dark(gate_c, 0.3), W_OBJ)            # the U-shaped gate seen from the side
-        f.path(f"M{px + 86},{gy - 26} h154 v12 h-126 v28 h126 v12 h-154 Z", gate_c, dark(gate_c, 0.3), W_OBJ)
-        f.line(px + 114, gy, 390, gy, "#e03131", 2, dash="4 3")                                   # the light beam
-        f.circle(px + 114, gy, 4, "#ffd43b")
-        f.tex(408, gy, name, "start")
-    for gy, y2 in ((170, 336), (300, 350)):                                                     # cables to the timer
-        f.path(f"M{px + 100},{gy + 26} V{y2} H380", stroke=gate_c, w=2)
+        f.rect(349, gy - 5, 6, 10, "#c4ccd4", dark("#c4ccd4", 0.45), W_OBJ, 2)                  # the right half's clamp
+        for x0 in (233, 319):                                                                    # the two prongs, seen from the front
+            f.rect(x0, gy - 26, 30, 52, gate_c, dark(gate_c, 0.3), W_OBJ, 1)
+        f.line(263, gy, 319, gy, "#e03131", 2, dash="4 3")                                       # the light beam
+        f.circle(263, gy, 4, "#ffd43b")
+        f.circle(319, gy, 4, "#ffd43b")
+        f.circle(319, gy, 1.5, dark(gate_c, 0.3))
+        f.tex(366, gy, name, "start")
     f.rect(380, 318, 120, 50, "#dfe4ea", SOFT_INK, W_OBJ, 6)
     f.rect(392, 328, 96, 30, "#22303c", None, 0, 3)
     f.tex(440, 343, r"\text{kello}", "middle", "#ffffff")

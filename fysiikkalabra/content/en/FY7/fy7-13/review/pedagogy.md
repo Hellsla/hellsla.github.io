@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e6a3428cb97fd555
+CONTENT-HASH: 431ecda531167e91
+
 ## Blocking
-(none)
+
 ## Polish
-- content/en/FY7/fy7-13/lesson.md (Diffraction at a slit) — the pause question is answered by the sentence just above it (the central region widens instead of narrowing) — optionally move that sentence after the question.
-- content/en/FY7/fy7-13/review: sim-spec.md is still in Finnish; it is not shown to students, so only tidy.
+content/en/FY7/fy7-13/lesson.md (worked example, Reasonableness) — "would be a little too large, as it should be" reads as if the wrong value were expected — "A value calculated with the tangent, 660 nm, would be too large, because the tangent is always larger than the sine."
+content/en/FY7/fy7-13/exit-ticket.json (question 1) — computing d = 1 mm : N alone does not test the core idea — ask what happens to the dots when N is doubled, and why.
+
 ## Checked
-- Whole packet and every inquiry.json title, option, feedback and hint line read in this language; the text matches the Finnish structure and carries no mistranslated experiment title.
-- Predictions (denser grating, colour) are arguable before evidence; each experiment locks two parameters and can refute the prediction (model angles 11,24/22,95/40,54 deg and 15,66/18,61/22,95 deg).
-- Wrong options repair the prism-versus-grating and number-of-slits misconceptions; no answer disclosed before commitment.
-- Simulation after the redraw (extra-*-ennen/jalkeen captures, 390 and 1280 px): rays, spots, scale, arc, L and labels stay legible; the glow and gradients do not hide the spots; faint rays of orders past the screen now reach the canvas edge on both sides, also at 390 px (N1000 L2).
-- Colour carries no meaning alone: the wavelength colour is also given as a number in the readout.
-- Worked example is staged one step per stage; solutions follow given-asked-principle-formula-substitution.
-- Workload fits one lesson (core: 2 predictions, 2 experiments, 1 conclusion; the rest optional).
-- Lab layout at 1280 px (sim beside the experiments) and 390 px (sim, locked sliders marked vakio) fine.
+Path from retrieval through two predictions, grating experiments and theory holds; the opening question is answered.
+Experiments 1 and 2 lock the other parameters and can refute every wrong option of their predictions.
+Single-slit and double-slit modes tried in the preview: picture, intensity curve and readouts make sense.
+Theory figures sit by their paragraphs and are legible at 390 px; worked example staged, one step per stage.
+Measurement task with uncertainty is well supported; hints and common-mistake feedback repair real errors.
+Check distractors are misconception-based; explain criteria are observable.
+Simulation text is behind its named boxes; 390 px controls usable.

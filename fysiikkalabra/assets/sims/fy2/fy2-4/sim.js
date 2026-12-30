@@ -117,7 +117,8 @@ new p5((p) => {
 
     // labels: name, input, useful, losses, efficiency
     lab(`$\\text{${__('laite_' + key)}}$`, 220, 38, 'c', fh);
-    lab(`$P_\\text{o} = ${fP(Po)}$`, XI, 90, 'l', fh);
+    const poTex = `$P_\\text{o} = ${fP(Po)}$`; p.textSize(fh);          // on a phone the label is wider than the room left of the device: it then stands above it
+    lab(poTex, XI, p.textWidth(poTex) > XB0 - XI - 6 ? 75 : 90, 'l', fh);
     lab(`$\\text{${__('sisaan_' + dev.inn)}}$`, XI, YT + H + 26, 'l', fh);
     lab(`$P_\\text{a} = ${fP(r.Pa)}\\ (\\text{${__('ulos_' + dev.out)}})$`, XTIP, YT - 30, 'r', fh, COL.okB);
     lab(`$P_\\text{h} = ${fP(r.Ph)}\\ (\\text{${__(dev.loss)}})$`, 395, YL + Th + 34, 'c', fh, [190, 66, 8]);

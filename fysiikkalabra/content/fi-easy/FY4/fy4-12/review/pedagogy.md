@@ -1,14 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: cbaaf8d75aec5ff0
+CONTENT-HASH: 761f17606231282d
 
 ## Blocking
-None.
 
 ## Polish
-- Case 5 (exp-3, optional) tells the student A is a bus and B a runner, but the sim draws a car and a cyclist. This was already so before the change. The text is clear, so it only confuses a little. A bus and runner sprite, or a plain note, would fix it.
-- At 390 px the velocity and acceleration arrows sit over the car body. They are readable now, with a white edge, and they carry labels in the legend, so this is not a problem.
+- content/fi-easy/FY4/fy4-12/inquiry.json (exp-2) — puhelimella lukituksen ratkaiseva Koe 2 (ennusteet 2 ja 3, avauskysymys) on suljetussa laatikossa "Lisää tutkittavaa"; vain Koe 1 näkyy. Lisää kokeeseen `"core": true`, jotta se pysyy näkyvissä.
+- content/fi-easy/FY4/fy4-12/lesson.md:123 — "Kohtaamishetkellä kappaleiden kuvaajat leikkaavat toisensa" toistaa saman kappaleen alun. Poista lause.
+- content/fi-easy/FY4/fy4-12/lesson.md:165 — pitkä kappale, jossa on kaksi ajatusta (pinta-ala; etumatkan kasvu ja pieneneminen). Jaa kohdasta "Niin kauan kuin auto on pyöräilijää hitaampi".
+- content/fi-easy/FY4/fy4-12/lesson.md:171 — "Kaksi positiivista juurta voi olla kaksi kohtaamista." Korjaus: "Kaksi positiivista juurta voivat tarkoittaa kahta kohtaamista."
+- content/fi-easy/FY4/fy4-12/inquiry.json (johtopaatos, 3. kriteeri) — lopun "Silloin auto on nopeampi." on irrallinen. Korjaus: "Ohitushetkellä auto on siis nopeampi."
 
 ## Checked
-Read the whole packet: course goals, slot, glossary terms, lesson.md (Ydinajatus, Kaava, Esimerkki in seven stages, Yleinen virhekäsitys, Tiivistelmä), and inquiry.json in full (hook, retrieval, the three predictions, the sim text, experiments 1 to 3, the "no meeting" interpret task, the conclusion, reflect, Etsi virhe, transfer, the three checks), the exit ticket (3 questions) and the sim-spec.
-Opened before and after captures (t3 at 390 px, t5 at 1280 px, and the before t5). The text, positions, labels, controls and values are the same. The new ground and lanes, the car, the cyclist, the white-edged arrows, the ruler markers, the graph glow and the rings make each thing easier to tell apart. Colour never works alone: lines have different markers (circle and square), arrows are labelled in the legend, and the meeting ring is black. The arrow's length and direction are still readable. The graph still draws only the visited moments, and the prediction is not given away before the student acts.
-Learning path, predictions (each wrong option repairs its misconception), experiments (they can refute the predictions, with locked parameters) and the exit ticket are unchanged and sound. Finnish is clear. I did not run the preview; I judged from captures.
+- Polku: paikkafunktiot, koordinaatisto, kohtaamisehto ja ohitus etenevät esitietojen pohjalta; Miksi-kysymykseen vastaa (t,v)-pinta-alaselitys.
+- Ennusteet tulevat ennen näyttöä; avauskysymyksen vastaus näkyy vasta kokeessa ja esimerkissä.
+- Kokeet 1–3 voivat kumota ennusteet: Koe 3:n ehdotetuilla hetkillä etumatkan merkki vaihtuu kahdesti; arvot 50 m ja 16 m/s saadaan liukusäätimellä.
+- Simulaation koodi: tapaukset 1–5 ja kohtaamishetket vastaavat tekstiä; 390 px:n ohjaimet ja lukemat ovat luettavia.
+- Kuvat ovat selittämiensä kappaleiden vieressä ja luettavia; ennusteen 3 neljä kuvaajaa erottuvat.
+- Esimerkki on vaiheistettu (7 vaihetta), symbolinen ratkaisu ennen sijoitusta.
+- Palautteet korjaavat väärinkäsityksiä (nopeus ja paikka, puoliväli, negatiivinen juuri).
+- Pohdintatehtävä ja tarkistukset testaavat ydinajatusta.
+- Sanasto (kohtaaminen, ohitus, paikka) yhtenäinen; taso sopii selkokieliseen versioon.
+- Työmäärä sopii yhteen oppituntiin.

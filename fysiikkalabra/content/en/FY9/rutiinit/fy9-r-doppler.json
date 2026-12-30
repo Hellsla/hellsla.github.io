@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "The Doppler effect",
+ "variantit": {
+  "dp-lahestyy": {
+   "tilanne": {
+    "juna": "A high-speed train sounds a whistle with a frequency of ${{f0}}\\,\\text{Hz}$. The train approaches a listener standing beside the track at ${{vl}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$.",
+    "kilpa": "The engine sound of a racing car has a frequency of ${{f0}}\\,\\text{Hz}$. The car approaches a spectator standing beside the race track at ${{vl}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the observed frequency.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{L}={{vl}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Asked: the observed frequency $f$.",
+    "**Principle.** The source moves towards the observer, so the wavefronts in front of it are closer together.",
+    "**Formula.** $f=f_0\\,\\dfrac{v}{v-v_\\text{L}}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s}-{{vl}}\\,\\text{m/s} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. When the source approaches, the wavelength gets shorter and the frequency rises."
+   ]
+  },
+  "dp-loittonee": {
+   "tilanne": {
+    "juna": "A high-speed train sounds a whistle with a frequency of ${{f0}}\\,\\text{Hz}$. The train moves away from a listener standing beside the track at ${{vl}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$.",
+    "kilpa": "The engine sound of a racing car has a frequency of ${{f0}}\\,\\text{Hz}$. The car moves away from a spectator standing beside the race track at ${{vl}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the observed frequency.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{L}={{vl}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Asked: the observed frequency $f$.",
+    "**Principle.** The source moves away from the observer, so the wavefronts behind it are further apart.",
+    "**Formula.** $f=f_0\\,\\dfrac{v}{v+v_\\text{L}}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s}+{{vl}}\\,\\text{m/s} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{Hz}<{{f0}}\\,\\text{Hz}$. When the source moves away, the wavelength gets longer and the frequency falls."
+   ]
+  },
+  "dp-havaitsija": {
+   "tilanne": {
+    "juna": "A fixed siren beside a railway track has a frequency of ${{f0}}\\,\\text{Hz}$. A microphone on the roof of a high-speed train approaches the siren at ${{vh}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$.",
+    "kilpa": "A fixed loudspeaker beside a race track gives a sound with a frequency of ${{f0}}\\,\\text{Hz}$. A microphone on the roof of a racing car approaches the loudspeaker at ${{vh}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the observed frequency.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{H}={{vh}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Asked: the observed frequency $f$.",
+    "**Principle.** The observer moves towards a source at rest, so more wavefronts reach it in each second.",
+    "**Formula.** $f=f_0\\,\\dfrac{v+v_\\text{H}}{v}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}+{{vh}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. An approaching observer detects a higher sound."
+   ]
+  }
+ },
+ "virheet": {
+  "dp-merkki-l": "The sign is wrong: for an approaching source the denominator is $v-v_\\text{L}$, so the frequency increases.",
+  "dp-osoittaja-l": "The numerator contains the speed of sound, not the speed of the source.",
+  "dp-merkki-p": "The sign is wrong: for a receding source the denominator is $v+v_\\text{L}$, so the frequency decreases.",
+  "dp-osoittaja-p": "The numerator contains the speed of sound, not the speed of the source.",
+  "dp-merkki-h": "The sign is wrong: for an approaching observer the numerator is $v+v_\\text{H}$.",
+  "dp-osoittaja-h": "The numerator is the speed of sound plus the speed of the observer, not the observer's speed alone.",
+  "dp-vaihto-l": "This is the formula for a moving observer. Here the source moves, so its speed belongs in the denominator: $v-v_\\text{L}$.",
+  "dp-vaihto-p": "This is the formula for a moving observer. Here the source moves, so its speed belongs in the denominator: $v+v_\\text{L}$.",
+  "dp-vaihto-h": "This is the formula for a moving source. Here the observer moves, so the observer's speed belongs in the numerator: $v+v_\\text{H}$."
+ }
+}

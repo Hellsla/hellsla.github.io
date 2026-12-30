@@ -207,5 +207,11 @@
   "expected": 1,
   "tol": 0,
   "note": "the speed select changes only the current marks' pace"
+ },
+ {
+  "expr": "document.body.textContent.includes('satoja kertoja Maan') ? 0 : (document.body.textContent.includes('noin sata kertaa Maan') ? 1 : 0)",
+  "expected": 1,
+  "tol": 0,
+  "note": "feedback: a school coil (1–5 mT) is 20–100 times the Earth's field (50 µT), not hundreds of times"
  }
 ]

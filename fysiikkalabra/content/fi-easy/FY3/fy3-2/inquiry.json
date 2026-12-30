@@ -64,14 +64,13 @@
         {
           "text": "Työ kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10\\,\\text{m}$:n matkalla $W = 600\\,\\text{J}$ ja $20\\,\\text{m}$:n matkalla $W = 1200\\,\\text{J}$. Sama voima tekee kaksinkertaisella matkalla kaksinkertaisen työn, $W = Fs$."
+          "feedback": "Mallissa käy juuri näin: $10\\,\\text{m}$:n matkalla $W = 600\\,\\text{J}$ ja $20\\,\\text{m}$:n matkalla $W = 1200\\,\\text{J}$. Sama voima tekee kaksinkertaisella matkalla kaksinkertaisen työn, $W = Fs$."
         },
         {
           "text": "Työ nelinkertaistuu.",
           "feedback": "Mallin arvot näyttävät, että työ kaksinkertaistuu, ei nelinkertaistu. Nelinkertainen työ vaatisi, että sekä voima että matka kaksinkertaistuvat. Nyt vain matka muuttui."
         }
-      ],
-      "optional": true
+      ]
     },
     {
       "id": "pred-2",
@@ -92,7 +91,7 @@
         {
           "text": "Työ on sama, mutta teho pienenee neljäsosaan.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $W = 600\\,\\text{J}$ molemmissa. Aika nelinkertaistuu, joten teho $P = W/t$ putoaa $120\\,\\text{W}$:sta $30\\,\\text{W}$:iin."
+          "feedback": "Mallissa käy juuri näin: $W = 600\\,\\text{J}$ molemmissa. Aika nelinkertaistuu, joten teho $P = W/t$ putoaa $120\\,\\text{W}$:sta $30\\,\\text{W}$:iin."
         },
         {
           "text": "Työ ja teho pysyvät samoina.",
@@ -114,13 +113,13 @@
       "justify": true,
       "choices": [
         {
-          "text": "Aino: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2{,}0\\,\\text{kJ} \\end{aligned}$$, koska voima vaikuttaa koko matkan.",
+          "text": "Bea: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2{,}0\\,\\text{kJ} \\end{aligned}$$, koska voima vaikuttaa koko matkan.",
           "feedback": "Kaava $W = Fs$ pätee vain, kun voima on liikkeen suuntainen. Kannatteleva voima osoittaa ylös, mutta reppu liikkuu sivulle. Palaa tähän Teoriatiivistelmässä."
         },
         {
-          "text": "Bea: $W = 0$, koska voima on kohtisuorassa liikettä vastaan eikä reppuun siirry energiaa.",
+          "text": "Aino: $W = 0$, koska voima on kohtisuorassa liikettä vastaan eikä reppuun siirry energiaa.",
           "correct": true,
-          "feedback": "Juuri näin. Liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa, kun ne pitävät voimaa yllä. Se ei kuitenkaan ole reppuun tehtyä työtä. Todiste on Teoriatiivistelmän kuvassa ja mallissa. Työ lasketaan vain liikkeen suuntaisesta voimasta. Kannattelevassa voimassa ei ole liikkeen suuntaista osaa."
+          "feedback": "Juuri näin. Liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa, kun ne pitävät voimaa yllä. Se ei kuitenkaan ole reppuun tehtyä työtä. Todiste on Teorian kuvassa ja mallissa. Työ lasketaan vain liikkeen suuntaisesta voimasta. Kannattelevassa voimassa ei ole liikkeen suuntaista osaa."
         },
         {
           "text": "Cem: Työ on jotain nollan ja $2{,}0\\,\\text{kJ}$:n väliltä, koska osa voimasta on liikkeen suuntainen.",
@@ -169,6 +168,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Koe 2: vain aika muuttuu",
       "intro": "Testaa ennuste 2. Nyt voima ja matka ovat samoja, ja vain aika muuttuu. Kirjaa työ ja teho ainakin kahdella ajalla, esimerkiksi $5\\,\\text{s}$, $10\\,\\text{s}$ ja $20\\,\\text{s}$. Mitä työlle tapahtuu? Entä teholle?",
       "initial": {
@@ -207,7 +207,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä. Miten työ riippui matkasta ja ajasta? Miten teho riippui ajasta? Tukivatko tulokset ennustettasi 2? Mieti lopuksi, miksi simulaation lukemat eivät yksin todista kaavaa $W = Fs$ oikeaksi.",
+      "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä. Miten työ riippui matkasta ja ajasta? Miten teho riippui ajasta? Tukivatko tulokset ennustettasi 2? Mieti lopuksi, miksi simulaation lukemat eivät yksin todista kaavaa $W = Fs$ oikeaksi. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun vain matka kaksinkertaistui, myös työ kaksinkertaistui (esimerkiksi $600\\,\\text{J} \\to 1200\\,\\text{J}$). Työ on siis suoraan verrannollinen matkaan. Kun vain aika muuttui, työ pysyi $600\\,\\text{J}$:ssa. Teho kuitenkin pieneni ($5\\,\\text{s}$: $120\\,\\text{W}$, $20\\,\\text{s}$: $30\\,\\text{W}$). Työ ei riipu ajasta, mutta teho riippuu. Simulaatio laskee lukemansa kaavasta $W = Fs$. Se näyttää, mitä malli ennustaa, mutta se ei todista mallia. Kokeellinen perustelu tulee oikeista mittauksista. Esimerkki on Joulen koe alla.",
       "criteria": [
         "Kerroin, miten työ muuttui, kun matka muuttui. Kerroin myös, että työ pysyi samana, kun aika muuttui.",
@@ -221,10 +221,10 @@
       "stage": "tutki",
       "type": "interpret",
       "title": "Joulen koe: mihin työ menee?",
-      "text": "Joulen kokeessa putoava paino pyörittää siipipyörää vesiastiassa. Paino tekee työn ja siivet hämmentävät vettä. Veden lämpötila nousee, vaikka vettä ei lämmitetä. Taulukossa on painon tekemä työ $W = Gh$. Siinä on myös veden sisäenergian kasvu $\\Delta U$, joka laskettiin veden lämpötilan noususta.\n\n| Pudotuksia | $W$ (J) | $\\Delta U$ (J) |\n|---|---|---|\n| 10 | 196 | 194 |\n| 20 | 392 | 389 |\n| 30 | 588 | 583 |",
+      "text": "Joulen kokeessa putoava punnus pyörittää siipipyörää vesiastiassa. Punnuksen paino tekee työn ja siivet hämmentävät vettä. Veden lämpötila nousee, vaikka vettä ei lämmitetä. Taulukossa on punnuksen painon tekemä työ $W = Gh$. Siinä on myös veden sisäenergian kasvu $\\Delta U$, joka laskettiin veden lämpötilan noususta.\n\n| Pudotuksia | $W$ (J) | $\\Delta U$ (J) |\n|---|---|---|\n| 10 | 196 | 194 |\n| 20 | 392 | 389 |\n| 30 | 588 | 583 |",
       "question": {
         "type": "choice",
-        "prompt": "Mitä taulukko kertoo painon tekemästä työstä ja veden sisäenergiasta?",
+        "prompt": "Mitä taulukko kertoo punnuksen painon tekemästä työstä ja veden sisäenergiasta?",
         "choices": [
           {
             "text": "Veden sisäenergia kasvaa aina yhtä paljon riippumatta tehdystä työstä.",
@@ -237,7 +237,7 @@
           },
           {
             "text": "Työ muuttuu veteen lämmöksi, ja vesi varastoi tämän lämmön.",
-            "feedback": "Lämpö ei ole ainetta, joka varastoituu veteen. Lämpö tarkoittaa energian siirtymistä lämpötilaeron vuoksi. Tässä kokeessa vettä ei lämmitetty lainkaan. Painon tekemä työ kasvatti veden sisäenergiaa. Siksi lämpötila nousi."
+            "feedback": "Lämpö ei ole ainetta, joka varastoituu veteen. Lämpö tarkoittaa energian siirtymistä lämpötilaeron vuoksi. Tässä kokeessa vettä ei lämmitetty lainkaan. Punnuksen painon tekemä työ kasvatti veden sisäenergiaa. Siksi lämpötila nousi."
           },
           {
             "text": "Noin puolet työstä päätyy veteen.",
@@ -262,7 +262,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi mittauksiisi ja malliin $W = Fs$. Palaa myös alun kysymykseen. Miksi repun kantaminen tasaista käytävää pitkin ei ole fysiikan tarkoittamaa työtä, vaikka olkapäät väsyvät?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja malliin $W = Fs$. Palaa myös alun kysymykseen. Miksi repun kantaminen tasaista käytävää pitkin ei ole fysiikan tarkoittamaa työtä, vaikka olkapäät väsyvät?",
       "predictions": [
         "pred-1",
         "pred-2",
@@ -290,17 +290,13 @@
           "feedback": "Joule on työn yksikkö, ja $1\\,\\text{J} = 1\\,\\text{N}\\cdot\\text{m}$. Yksikkö on oikein; virhe on muualla."
         },
         {
-          "text": "Voima ei ole $40\\,\\text{N}$ koko matkalla. Työ on $(s, F)$-kuvaajan kolmion pinta-ala, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0{,}20\\,\\text{m} = 4{,}0\\,\\text{J}$.",
+          "text": "Voima ei ole $40\\,\\text{N}$ koko matkalla.",
           "correct": true,
-          "feedback": "Oikein. $W = Fs$ pätee vakiovoimalle. Tässä voima kasvaa tasaisesti nollasta. Silloin keskimääräinen voima on puolet huippuarvosta. Työ on siis puolet opiskelijan tuloksesta."
+          "feedback": "Oikein. $W = Fs$ pätee vakiovoimalle. Tässä voima kasvaa tasaisesti nollasta. Silloin keskimääräinen voima on puolet huippuarvosta. Työ on siis puolet opiskelijan tuloksesta. Tässä työ on $(s, F)$-kuvaajan kolmion pinta-ala, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0{,}20\\,\\text{m} = 4{,}0\\,\\text{J}$."
         },
         {
           "text": "Matkan pitäisi olla $20\\,\\text{m}$, ei $0{,}20\\,\\text{m}$.",
           "feedback": "Jousta venytettiin $20\\,\\text{cm}$, ja $20\\,\\text{cm} = 0{,}20\\,\\text{m}$. Yksikkömuunnos on oikein."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Kaava $W = Fs$ koskee vakiovoimaa. Tässä voima kasvaa nollasta $40\\,\\text{N}$:iin. Voima on siis $40\\,\\text{N}$ vain matkan lopussa."
         }
       ],
       "optional": true
@@ -374,7 +370,7 @@
         },
         {
           "text": "Noin $590\\,\\text{J}$.",
-          "feedback": "Laskit voiman kertaa koko matkan, $98{,}1\\,\\text{N} \\cdot 6{,}0\\,\\text{m} \\approx 590\\,\\text{J}$. Työ on voiman ja liikkeen suuntaisen matkan tulo. Vaakasuoralla matkalla voima ei ole liikkeen suuntainen. Siksi sen osuus on nolla."
+          "feedback": "Laskit voiman kertaa koko matkan, $98{,}1\\,\\text{N} \\cdot 6{,}0\\,\\text{m} \\approx 590\\,\\text{J}$. Työ on voiman ja matkan tulo, kun voima on liikkeen suuntainen. Vaakasuoralla matkalla voima on kohtisuorassa liikettä vastaan. Siksi se ei tee työtä."
         },
         {
           "text": "Noin $490\\,\\text{J}$, koska kantaminen on raskaampaa kuin nostaminen.",

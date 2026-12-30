@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b1a896e1400b409c
+CONTENT-HASH: 3bf2a2a6d447f4d9
 
 ## Blocking
 None.
 
 ## Polish
-The Polish items of the round-1 report that are still open stay as they were: k4 and k5 have no graph or uncertainty part, k6 e is tight for 4 p, k7 c and e name the method, k3 b gives 13,5 mA where a gives 13,6 mA, the correct option in k1 b is the longest, and k1 g should say "pallon A kokema voima". Nothing new comes from this round.
+- k1-j: "Laske virta tässä mallissa kaavalla $I = P : U$" names the method in the item, and "tässä mallissa" has no antecedent; "Laske virta tehon ja jännitteen avulla (vaihtovirran vaihe-eroa ei oteta huomioon)" or similar.
+- k5-a: "calculation" and "units_precision" have the same detail, so one result earns two points.
+- k3-a: the first criterion's detail already contains the second.
+- k2-d prompt gives away part of the method the rubric scores.
+- k6-e: "hylkivät toisiaan pallojen kauimmaisille puolille" is awkward.
+- k7-e: "sisäenergiaksi muuttuvat tehot" could follow c): "millä teholla energiaa muuttuu sisäenergiaksi".
 
 ## Checked
-- Round 2 is a delta review. The only change since the PASS is the k1 b solution. It now says why the option "näyttää nollaa, eikä lamppu muutu" describes a meter with very high resistance and not an ammeter. This repairs the misconception and does not just restate the answer. It names the wrong option and says why it fails.
-- The structure, rubrics, solutions and answers.py numbers were not re-judged. practice.py check is OK.
-- The hash was read at the start and matches the one above.
+Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. Removal of the unrewarded reasonableness instruction matches the rubrics; 14 mA and two-figure powers are accepted consistently; k7-d now uses the student's own value from a) instead of disclosing it; energy-conversion wording is correct and clear.

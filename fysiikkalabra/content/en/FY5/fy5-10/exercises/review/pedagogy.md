@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 90a6fbdd77fbb62b
-SCOPE: delta added-exercise from 2e3722b12ecabffa base 16be6589b711
+CONTENT-HASH: 87026347baa7f6b3
 
 ## Blocking
-(none)
 
 ## Polish
-- fy5-10-L2-09, option 10^-1 feedback — "its unit is not the metre" is true but f/v is given as 0.058; add "s/m" for clarity.
-- The task text says "Estimate in your head first" then the question; fine, but the question could be its own sentence "What is the order of magnitude ...?" (already close).
+- content/en/FY5/fy5-10/exercises/solutions.md:203 — the justification now gives only the cancelling constant error; a student who argues that a long range reduces the effect of reading errors finds no support — add "Also, a reading error matters less over the whole range: $0.1\,\text{ms}$ is only about $2\,\%$ of $4.4\,\text{ms}$."
 
 ## Checked
-- Level 2 fits: estimate plus reasoning on v = fλ; not the worked example.
-- Distractors map to real errors (highest sound, f/v, v·f); numbers verified (0.058, 6.9·10^3, 17 m).
-- The reasons separate λ = v/f from pitch/loudness confusion and constant-speed confusion; each feedback repairs.
-- Solution is complete: symbols, no conversion needed, estimate, exact, reasonableness (16...20 Hz range).
+- Delta only, judged from the diff and the files it touches.
+- L2-07: $t$ replaces $\Delta t$ consistently in text, table and solution; (t, d) slope gives the asked speed directly; result unchanged.
+- L3-04 shortened reasonableness and the graph-reading wording: solutions still followable.
+- Skipping-rope substitution $1.50\,\text{Hz}$: consistent with the answer.

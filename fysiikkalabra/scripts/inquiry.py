@@ -14,7 +14,7 @@ import hashlib, html as _h, json, pathlib, random, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from i18n import t as T
 import answers_shown, mathlayout
-import courses, objectives, lahtotaso, oikotiet
+import courses, objectives, lahtotaso, oikotiet, yo_index
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 VERSION = 1
@@ -119,10 +119,17 @@ def _check_choice(a, path, errs):
     if a.get("layout") not in (None, "list", "models", "figures"): errs.append(f"{path}.layout: \"list\", \"models\" or \"figures\" (each option a figure)")
 
 
+def unit_error(unit):
+    """A `unit` field is plain text (· 10⁶ m/s), shown beside the answer field and read by virhe.js flUnit: LaTeX there is not read,
+    so the full correct answer is rejected (work queue 117.2). None, or what is wrong."""
+    return f"plain text, not LaTeX (no $ or \\): {unit!r}" if isinstance(unit, str) and ("$" in unit or "\\" in unit) else None
+
+
 def _check_numeric(a, path, errs):
     if not isinstance(a.get("prompt"), str): errs.append(f"{path}.prompt: a string is required")
     if not isinstance(a.get("answer"), (int, float)) or isinstance(a.get("answer"), bool): errs.append(f"{path}.answer: a number is required")
     if not isinstance(a.get("unit", ""), str): errs.append(f"{path}.unit: a string")
+    elif unit_error(a.get("unit", "")): errs.append(f"{path}.unit: {unit_error(a['unit'])}")
     tol = a.get("tolerance", 0.02)
     if not isinstance(tol, (int, float)) or tol <= 0: errs.append(f"{path}.tolerance: a positive number (relative)")
     if "exact" in a and (a["exact"] is not True or not isinstance(a.get("answer"), (int, float)) or a["answer"] != int(a["answer"])):
@@ -167,6 +174,7 @@ def _check_predict(a, path, errs):
     if pr.get("key") not in keys: errs.append(f"{path}.predict.key: one of the measured keys ({', '.join(map(str, keys))})")
     if not isinstance(pr.get("prompt"), str) or not pr["prompt"].strip(): errs.append(f"{path}.predict.prompt: what the student predicts, as a question")
     if not isinstance(pr.get("unit", ""), str): errs.append(f"{path}.predict.unit: a string")
+    elif unit_error(pr.get("unit", "")): errs.append(f"{path}.predict.unit: {unit_error(pr['unit'])}")
     if not num(pr.get("tolerance", 0.05)) or pr.get("tolerance", 0.05) <= 0: errs.append(f"{path}.predict.tolerance: a positive number (relative)")
     if not num(pr.get("abs", 0)) or pr.get("abs", 0) < 0: errs.append(f"{path}.predict.abs: a non-negative number (the absolute margin, for a value near zero)")
     if "hide" in pr and not isinstance(pr["hide"], bool): errs.append(f"{path}.predict.hide: true or false")
@@ -275,11 +283,15 @@ def validate(folder, inquiry, lesson_md):
             if not isinstance(a.get("locked"), list): errs.append(f"{path}.locked: the parameters held constant (a list, may be empty)")
             elif isinstance(a.get("vary"), str) and a["vary"] in a["locked"]: errs.append(f"{path}.locked: the varied parameter cannot be locked")
             if not isinstance(a.get("measure"), list) or not a["measure"]: errs.append(f"{path}.measure: the simState keys to record")
+            for i, m in enumerate(a["measure"] if isinstance(a.get("measure"), list) else []):
+                if isinstance(m, dict) and "decimals" in m and (type(m["decimals"]) is not int or not 0 <= m["decimals"] <= 6): errs.append(f"{path}.measure[{i}].decimals: how many decimals the table shows (0–6)")
             if "min" in a and (not isinstance(a["min"], int) or a["min"] < 1): errs.append(f"{path}.min: measurements before the linked predictions are revealed")
             for key in ("units", "names"):
                 if key in a and (not isinstance(a[key], dict) or not all(isinstance(v, str) for v in a[key].values())): errs.append(f"{path}.{key}: {{param: text}}")
             if "predict" in a: _check_predict(a, path, errs)
             if "export" in a: _check_export(a, path, errs)
+            if "vary_decimals" in a and (not isinstance(a["vary_decimals"], int) or isinstance(a["vary_decimals"], bool) or not 0 <= a["vary_decimals"] <= 6):
+                errs.append(f"{path}.vary_decimals: an integer 0-6, the decimals of the varied parameter in the table")
         elif t == "sim":
             for k, _ in SIM_INFO:
                 if k in a and (not isinstance(a[k], str) or not a[k].strip()): errs.append(f"{path}.{k}: markdown text")
@@ -407,7 +419,7 @@ def shuffle_salt(lid):
     """The course's "shuffle_salt" in curriculum.json (0 when absent or when lid names no course, as in tests)."""
     try:
         import courses
-        return courses.curriculum().get(courses.course_of(lid), {}).get("shuffle_salt", 0)
+        return (courses.entry(courses.course_of(lid)) or {}).get("shuffle_salt", 0)
     except SystemExit: return 0
 
 
@@ -484,6 +496,12 @@ def order_html(a, md, lid, aid):
 def answer_label(unit):
     """An answer field's accessible name: "Vastaus yksikössä m/s²" (the question describes it, aria-describedby)."""
     return T("inquiry.answer_in", unit=unit) if unit.strip() else T("inquiry.answer")
+
+
+def minus_keys(html):
+    """An iPhone's decimal pad has no minus sign. When some answer of a page is negative, every number field of the page opens the
+    full keyboard: the same for all, so that the keyboard does not give the sign away. build.py rebase() calls it for each page."""
+    return html.replace('inputmode="decimal"', 'inputmode="text"') if 'data-answer="-' in html else html
 
 
 def numeric_html(a, md, aid):
@@ -578,6 +596,9 @@ def experiment_html(a, md, lid):
     vary_plain = plain_label(names.get(a["vary"], a["vary"]) + (f" ({units[a['vary']]})" if units.get(a["vary"]) else ""))
     cols = "".join(f'<th data-plain="{esc(plain_label(l))}">{tex_name(l)}</th>' for l in labels)   # data-plain: the heading in the exported table
     measure = json.dumps([m["key"] if isinstance(m, dict) else m for m in a["measure"]])
+    places = {m["key"]: m["decimals"] for m in a["measure"] if isinstance(m, dict) and "decimals" in m}
+    if "vary_decimals" in a: places[a["vary"]] = a["vary_decimals"]   # the varied parameter's column (111.5: a count is "1", not "1,00")
+    places_attr = f" data-decimals='{esc(json.dumps(places))}'" if places else ""
     pr, predict, result = a.get("predict"), "", ""
     if pr:   # the numeric prediction (work queue 53.1; inquiry.js part 3d): asked before the first measurement, compared under the table
         pid, pu = f'{a["id"]}-pq', pr.get("unit", "")
@@ -590,12 +611,12 @@ def experiment_html(a, md, lid):
                    f'<output aria-live="polite"></output></form>')
         result = '<p class="exp-predict-result" role="status" aria-live="polite" hidden></p>'
     q = f'<div class="exp-question" data-min="{a.get("min", 2)}">{question_html(a["question"], md, lid, a["id"])}</div>' if a.get("question") else ""
-    export_btn, export_attr = "", ""   # the CSV download (52.1): one icon button, its accessible name is the existing "Lataa CSV" (exp_csv)
-    if a.get("export"):
-        export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
-        export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\''
+    # the CSV download: one icon button, its accessible name is the existing "Lataa CSV" (exp_csv). Every experiment has it
+    # (work queue 111.5, B 1034); an `export` key (52.1) keeps its own Graphical Analysis format.
+    export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
+    export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\'' if a.get("export") else ""
     return (f'<div class="experiment" data-initial=\'{esc(json.dumps(a["initial"]))}\' data-locked=\'{esc(json.dumps(a["locked"]))}\' '
-            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\' data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
+            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\'{places_attr} data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
             f'<div class="intro">{md(a["intro"])}</div>'
             f'<dl class="exp-setup"><div><dt>{T("inquiry.setup").rstrip(":")}</dt><dd>{init}</dd></div>'
             f'<div><dt>{T("inquiry.locked").rstrip(":")}</dt><dd>{locked}</dd></div>'
@@ -634,15 +655,27 @@ def prior_html(item, md):
     return f'<li>{fact}<span class="prior-ref">{T("inquiry.prior_chapter")} {ref}</span></li>'
 
 
+def title_keys(title):
+    """The names a chapter is referred to by: its title, the part before ':' ("Aineen lämpeneminen ja jäähtyminen: Q = cmΔT"),
+    and both without a formula ("Polttoaineet ja lämpöarvo $E = Hm$", 82.3b)."""
+    full = title.strip().lower()
+    names = (full, full.split(":")[0])
+    return {" ".join(t.split()) for n in names for t in (n, re.sub(r"\$[^$]*\$", "", n))} - {""}
+
+
+def same_title(ref, title):
+    """Is `ref`, as written in a *Pohjatiedot* line, the chapter with this title?"""
+    return " ".join(ref.lower().split()) in title_keys(title)
+
+
 def chapter_href(title):
     """The page of the lesson with this title (curriculum.json), or None."""
     try:
         import courses
-        for code, mod in courses.curriculum().items():
+        for code, mod in [*courses.curriculum().items(), *courses.chemistry().items()]:
             if code.startswith("_"): continue
             for l in mod.get("lessons", []):
-                full = l.get("title", "").strip().lower()
-                if title.lower() in (full, full.split(":")[0].strip()):   # "Aineen lämpeneminen ja jäähtyminen: Q = cmΔT"
+                if same_title(title, l.get("title", "")):
                     try: courses.find_lesson(l["id"])
                     except SystemExit: return None
                     return f'{l["id"]}.html'
@@ -655,9 +688,9 @@ def translated_href(title):
     lang = getattr(T, "lang", None)
     if not lang or lang == courses.SOURCE_LANG: return None
     for f in sorted((courses.ROOT / "content" / lang).glob("*/*/meta.json")):
-        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "").strip().lower()
+        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "")
         except Exception: continue
-        if title.lower() in (full, full.split(":")[0].strip()): return f"{f.parent.name}.html"
+        if same_title(title, full): return f"{f.parent.name}.html"
     return None
 
 
@@ -698,7 +731,7 @@ def intro_html(intro, inquiry, n_opt, md, shortcuts="", lid=None):
     aside = f'<div class="learn"><h2 class="intro-h">{T("inquiry.learn")}</h2>{goals}</div>'
     more = prior_block(inquiry, md, lid)
     row = (f'<div class="intro-row' + ("" if media else " no-media") + '">' + (f'<div class="intro-media">{media}</div>' if media else "")
-           + f'<aside class="intro-aside">{aside}</aside></div>')
+           + f'<div class="intro-aside">{aside}</div></div>')
     return f'<div class="intro"><div class="intro-head">{head}{shortcuts}</div>{row}' + (f'<div class="intro-more">{more}</div>' if more else "") + '</div>'
 
 
@@ -1034,7 +1067,7 @@ def render(folder, inquiry, parts, md):
             if kind:
                 tag, name = esc(kind), re.sub(rf"(^|:\s*){re.escape(esc(kind))}\s*:\s*(\S)", lambda m: m.group(1) + m.group(2).upper(), name, count=1)
             content = content.replace('class="fig-row side"', 'class="fig-row stack"')   # site.css stacks a figure unit inside a box; the class says what is rendered (build.py fig_rows; fy5-9, fy5-12)
-            return (f'<details class="opt{" fold" if a.get("fold") else ""}" data-type="{t}"><summary>' + (f'<span class="opt-tag">{tag}</span> ' if tag else "") + f'{name}</summary>'
+            return (f'<details class="opt{" fold" if a.get("fold") else ""}" data-type="{t}"><summary>' + (f'<span class="opt-tag">{tag}</span> ' if tag else "") + f'<span>{name}</span></summary>'   # one span: the summary is flex, a title's formula must not become a column of its own
                     f'<div class="activity act-{t}" id="{esc(aid)}" data-type="{t}">{content}{hints}</div></details>')
         card = " task-card" if t in CARD_TYPES else ""
         return f'<div class="activity act-{t}{card}" id="{esc(aid)}" data-type="{t}">{head}{content}{hints}</div>'
@@ -1078,6 +1111,7 @@ def render(folder, inquiry, parts, md):
         else: inner = flow(items) + more
         if sid == "tarkista" and parts.get("selfassess"):   # Testaa ja arvioi (teacher 2026-11-10): the tasks first, then the goals' self-assessment, so the student assesses with the tasks' feedback in hand (the goals first until then, 2026-11-06)
             inner = inner + sa_goals_html(lid, inquiry, md, courses.lang_of(folder))   # no separate key: the chosen level's text shows under the scale (teacher 2026-11-06)
+        if sid == "tarkista": inner += yo_index.lesson_block(lid, T, esc)   # the YO task index closes Testaa ja arvioi (work queue 47.4, B 232-233 decision 3a); empty without verified rows
         if sid == cards_at: inner += parts["cards"]       # the chapter's concept cards close Esimerkit (teacher 2026-11-05)
         if sid == "ennusta":                           # the first prediction is always in view; the others wait in a closed box (teacher 2026-11-13, work queue 8h); the answers stay when it is closed
             fi = next((i for i, a in enumerate(items) if a["type"] == "choice" and not a.get("optional")), None)   # the first required prediction

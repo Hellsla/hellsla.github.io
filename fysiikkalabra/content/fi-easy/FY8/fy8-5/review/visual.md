@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9200df097ff85e04
+CONTENT-HASH: 7f1a5314af899ebe
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Ennusta option figures (opt-tasainen, opt-kumpu etc.) are qualitative sketches; the tick numbers sit close under the axis in the narrow two-column cards, but nothing clips.
+(none)
 
 ## Checked
-- delta: sim-1280 and sim-390 (new paper vignette, panel shadow, boundary on light edge, shaded nucleus, histogram bar sheen, `0,1 nm` scale now via DEC), contact-3 (surrounding page, exercise sim card), open-ennusta-1280-1 (the four teacher-approved option figures: axes, LaTeX labels, no clipping).
-- Boundary ring stays clear among the hits; readout and labels unchanged and legible; no overflow at 390 px.
+- batch delta review: sim-390 (k = 920, 80 outside, matches the changed feedback), fig-row-1280, open-ennusta-1280-1; feedback openers read naturally; initial state only, the sim has no motion frames.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

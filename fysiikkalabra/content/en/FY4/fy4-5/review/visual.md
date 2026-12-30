@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: deae64720f3f90de
+CONTENT-HASH: d9ff7543d1d31fe6
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas, situation picture — the trees on the far shore are tiny (about 13–22 px) and the cloud and hill detail is barely visible at 390 px; purely decorative, harmless. Optional.
-- [Minor] sim canvas, free-body panel — the soft shadow at the panel edge is faint and reads as a slightly grey stripe next to the sled picture; fine, optional.
+- [Minor] sim.js — the run now ends by itself at $v = 12{,}0\,\text{m/s}$ without saying why (the button returns to "Start") — mention it in How to use.
+- [Minor] fig-17/18-390 (Example 3 options) — the $\overline{N}$ label crosses the box outline — move it a few units left.
 
 ## Checked
-- Delta (sim.js drawing only): fy4-5-sim-t50-390, fy4-5-sim-t50-1280, fy4-5-sim-t100-1280 (running and Pause state), contact sheet 1.
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-5-ennen-jalkeen.png: before/after for five states (pull, push, components, 360/390/1280 px). Positions, labels and the $v$ text are unchanged. Force arrows remain red, velocity blue (white edge), components dashed, and the heads are sharper.
-- The scenery stays behind the sled, does not collide with the arrows, labels or the velocity arrow, and the sled, rope, handle and mitten stay clear. The free-body panel stays white and uncluttered.
-- Page layout around the simulation is intact at both widths: no clipping, readout and controls unchanged.
+- batch delta review: sim-390, sim-t25/50/100-390, sim-1280; fig-1, 6–9, 12–14, 16–20-390; fig-row-1280; theory-1280-1/2; stage-selita-390-1–3; stage-tarkista-390-1/2.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

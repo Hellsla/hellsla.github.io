@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
+CONTENT-HASH: b4bc8b219b394910
 
-Delta review of the changed text under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-- Uusi lause on taulukon jälkeen; se voisi olla heti taulukon edessä, jolloin "kahdeksasta" ei ehdi hämmentää.
+- (aiemmin avoin) content/fi-easy/units/fy9-harjoituskoe/inquiry.json (Osa I:n aloitusteksti) ja teacher.md (rivit 3, 19, 20, 21, 31): pisteyksikkö on yhä muodossa `$2$ p`, `$20$ p` jne., kun unit.md:ssä se on `$2\,\text{p}$`.
+- (aiemmin avoin) content/fi-easy/units/fy9-harjoituskoe/figures.json, voimakuvion tekstivastine: vasemman kuvion nopeusnuolta v ei mainita, vaikka oikean sanotaan olevan "pidempi"; myös F_v < G ja F_v = G puuttuvat.
 
 ## Checked
-- Luvut täsmäävät fi:n kanssa: 25+60+4·35+2·55+25 = 360 min kuvassa (25, 60, 140, 35, 110, 55, 25), aria-labelissa, figures.json:ssa ja teacher.md:ssä; Osan I kohtaa kohti kuusi minuuttia.
-- grep: "15 min" ja "160 min" eivät esiinny unit.md:ssä eivätkä figures.json:ssa.
-- Uusi Rakenne-lause (oikeassa kokeessa seitsemän tehtävää, tässä kahdeksan) on lyhyt ja selkeä, sama merkitys kuin fi:ssä.
-- teacher.md:n 75 min:n jako: 25 + 48 = 73 min ja 55 + 12 = 67 min; toimii opettajalle.
-- Easy-suomi: lyhyet lauseet, aria-label suomeksi ja täydellinen.
+- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) Osien II ja III ohjeessa ja Osan I pisteytyksessä (B 869:n kohta "vastaus yksikköineen" on johdonmukainen).

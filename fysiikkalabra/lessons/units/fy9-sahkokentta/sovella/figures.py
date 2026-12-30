@@ -22,7 +22,7 @@ def capacitance_distance():
     k, b = _fit(X, C)
     f = Fig("fy9sk-s3-cd", 440, "Kuvaaja: kondensaattorin kapasitanssi C pikofaradeina levyjen etäisyyden d funktiona millimetreinä. "
             "Seitsemän mustaa pistettä etäisyyksillä 1,0–6,0 mm, kapasitanssit 375 pF:stä 82 pF:iin. Pisteiden kautta kulkee "
-            "katkoviivakäyrä, joka laskee jyrkästi pienillä etäisyyksillä ja loivenee suurilla, mutta ei lähesty nollaa: "
+            "katkoviivakäyrä, joka laskee jyrkästi pienillä etäisyyksillä ja loivenee suurilla; "
             "kaksinkertainen etäisyys ei puolita kapasitanssia, joten pisteisiin ei sovi suora eikä pelkkä kääntäen verrannollisuus.",
             size=30)
     ax = Axes(f, (110, 380), (450, 76), x=(0, 6.5), y=(0, 400), xticks=[1, 2, 3, 4, 5, 6], yticks=[50 * i for i in range(1, 9)],
@@ -42,7 +42,7 @@ def linear_graph():
     f = Fig("fy9sk-s3-lin", 440, "Kuvaaja: kapasitanssi C pikofaradeina suureen yksi jaettuna d funktiona yksikössä yksi jaettuna "
             "millimetri. Seitsemän mustaa pistettä välillä 0,17–1,00, kapasitanssit 82 pF:stä 375 pF:iin. Pisteisiin on sovitettu "
             "nouseva suora, jota on jatkettu katkoviivana pystyakselille: se leikkaa pystyakselin noin 22 pF:n kohdalla eikä "
-            "kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,20; 93) ja (1,00; 376), joista luetaan kulmakerroin "
+            "kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,40; 164) ja (0,90; 341), joista luetaan kulmakerroin "
             "noin 354 pF kertaa millimetri.", size=30)
     ax = Axes(f, (110, 380), (400, 76), x=(0, 1.1), y=(0, 400), xticks=[0.1 * i for i in range(1, 11)], yticks=[50 * i for i in range(1, 9)],
               xlabel=r"1/d\ (1/\text{mm})", ylabel=r"C\ (\text{pF})",
@@ -50,12 +50,12 @@ def linear_graph():
     ax.line([(X[-1], line(X[-1])), (X[0], line(X[0]))], INK, 3)
     ax.line([(0, line(0)), (X[-1], line(X[-1]))], INK, 2.5, dash="8 6")
     for x, y in zip(X, C): ax.point(x, y)
-    for x, y in ((0.20, 93), (1.00, 376)):
+    for x, y in ((0.40, 164), (0.90, 341)):                         # on the line, away from the measured points
         f.circle(ax.X(x), ax.Y(y), 11, "none", INK, 1.5)
         ax.guide(x, y, COLD)
     f.circle(ax.X(0), ax.Y(line(0)), 7, HEAT, None)
-    f.tex(ax.X(0.04), ax.Y(line(0)) - 26, r"22\,\text{pF}", "start", HEAT, bg=True)
-    f.tex(ax.X(0.30), ax.Y(330), r"k \approx 354\,\text{pF}\cdot\text{mm}", "start", INK, bg=True)
+    f.tex(ax.X(0.10), ax.Y(26), r"22\,\text{pF}", "start", HEAT, size=26, bg=True)
+    f.tex(ax.X(0.04), ax.Y(388), r"k \approx 354\,\text{pF}\cdot\text{mm}", "start", INK, size=26, bg=True)
     return f.svg()
 
 

@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9cb0de34f923201f
+CONTENT-HASH: c0a96dcc358ff4c1
 
 ## Blocking
-None.
 
 ## Polish
-- Teräs uppoaa, 1280 px: sininen nopeusnuoli kulkee astian pohjan ja työpöydän läpi ja jatkuu kuvan reunan yli, ja nuolen kärki ja tunnus jäävät pois kuvasta. Nuolen pituus voisi rajautua astian sisään. Tämä on piirtotapa, ei fysiikkaa, ja nuolen suuruus on lukemissa.
-- Jää, pidetty, 390 px: jääkuutio on vaaleansininen sinisessä vedessä ja erottuu vain reunaviivasta ja kiillosta. Se riittää, koska kuutio on tangon päässä, mutta hieman voimakkaampi reuna auttaisi pienellä näytöllä.
-- Elohopea: harmaa neste ja tumma teräskuutio erottuvat toisistaan, ja pinnan yläpuolinen osa näkyy selvästi. Materiaalin sävy ei kerro mitään yksin, koska aine näkyy myös valikossa ja lukemissa.
+- assets/sims/fy4/fy4-17/sim.js:215 — steel, mercury, 2.0 dm³, rod, depth 5 cm: the rod force (47.7 N) is drawn as a stub hidden in its own break mark, far shorter relative to G than it is (difference of two squeezed arrows) — give the third arrow a minimum length that keeps head and break mark apart.
+- content/fi/FY4/fy4-17/lesson.md:295 — the example substitutes into V_syrj/L³ although m/(ρL³) was derived, and h is not reduced — derive h = m/(ρL²) and substitute into the final symbolic forms.
+- content/fi/FY4/fy4-17/lesson.md:103 — "kokonaan veden alla oleva levossa oleva kappale" is heavy — "kokonaan veden alla levossa oleva kappale".
+- content/fi/FY4/fy4-17/inquiry.json:594 — check-2 repeats the example's density and fraction (640 kg/m³, 64,0 %) — use a mass of 0,360 kg (72,0 %) and update answer, mistakes and solution.
+- content/fi/FY4/fy4-17/lesson.md:234 — the balloon under the ceiling (three forces) has no picture — add a small force diagram.
 
 ## Checked
-Luin koko paketin: kurssin tavoitteet ja luvun paikan, lesson.md:n kokonaan (Ydinajatus, Kaava, esimerkin seitsemän vaihetta, virhekäsitys, tiivistelmä), koko inquiry.json:n (koukku, kertaus, kolme ennustetta, simulaatio ja neljä koetta, johtopäätös, reflektio, siirtotehtävä, kolme Tarkista-tehtävää ja piirtotehtävä), poistumislipun ja sim-specin. Kuvat: koivu kelluu 1280, jää pidetty 390 (ennen ja jälkeen), teräs elohopeassa 390, teräs uppoaa 1280 ja koko simulaatio 360 px:llä.
-- Muutos koskee vain simulaation piirtämistä. Malli, tekstit ja voimakuvio ovat ennallaan, joten aiemmat havainnot ennusteiden kumottavuudesta, lukitusten toimivuudesta ja palautteen laadusta pätevät. Muutos ei paljasta vastauksia: kuution upotussyvyys näkyy kuvassa vasta kokeen jälkeen. Sama pätee ennustetilanteisiin, koska niissä kuutio on tangolla.
-- Uusi kuva opettaa paremmin. Veden alla oleva osa on sävytetty ja pinta erottuu, joten osuus V_syrj/V on luettavissa suoraan kuvasta ja siitä voi päätellä kuution kelluessa ja kokeessa 2. Elohopean kovan metallin ilme erottaa nesteen vedestä. Värit eivät kanna merkitystä yksin: aine, neste ja lukemat on nimetty tekstillä. Voimakuvio on selkeä ja ennallaan, ja nuolten pituudet ovat edelleen vertailukelpoisia.
-- 360 px: tilannekuva, voimakuvio, painikkeet, valinnat, lukemat ja suljetut Käyttöohje, Mallin oletukset ja Laskennan selitys -laatikot mahtuvat yhteen sarakkeeseen. Näkyvä teksti on lyhyt (alle 30 sanaa), ja selitykset ovat suljettujen laatikoiden takana.
-- Muu pedagogiikka on pysynyt ennallaan, ja sen tarkistivat deterministiset testit (172 läpi) ja aiempi PASS. Luvun polku, työmäärä ja piirtotehtävä ovat tarkoituksenmukaiset. Se sisältää sekä kelluvan että upoksissa olevan kappaleen sekä langallisen kuvion ja liikeyhtälön.
+- Diff since the last PASS (commit c952365680): liquid-resistance arrow moved sideways when sinking (sim.js); one simulation lead sentence.
+- Own Finnish runs: sinking steel at 390 px and aluminium at 1280 px; no page errors.
+- While sinking, the resistance arrow and its label stand clear of the G arrow and its label; it still starts at the cube's lower face and points against the velocity.
+- On a phone the arrow stays under the body rectangle, level with the pohja support-force offset.
+- Lead sentence "Näkyvillä ovat astia ja kuution voimakuvio." no longer assumes side-by-side panels and discloses no result.
+- Predictions, experiments, checks and force-diagram plan unchanged.
+- Exercise set not judged (separate review).

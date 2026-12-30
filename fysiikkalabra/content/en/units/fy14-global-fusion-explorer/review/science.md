@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fb32bb83c19af5b5
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 9bab875424cf5c9b
 
-1. Blocking: none
-2. Checked: New box (after the 'Read the data critically' list): company-reported means only the company has checked the number; until independent experts examine the data it is a claim, not a confirmed result. Factually sound and consistent with the later Story section on independent verification (T-3, Culham laser 1969). Supported by the bullet just before it (the term company-reported itself); one answer, fence well formed. Polish: the answer's reasoning (independent checking) is spelled out only later in the unit; acceptable as a think-ahead question.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
+- "The largest fusion machine on this map, ITER, is being built in France": agrees with facilities.json (largest fusion experiment, under construction) and inquiry.json:341.
+- Shared data read: WEST "its longest at that time" agrees with its 2026 pulse of 2322 s; LHD without a record claim; ASDEX link target exists.

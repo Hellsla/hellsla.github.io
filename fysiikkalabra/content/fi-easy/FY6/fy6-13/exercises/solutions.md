@@ -113,7 +113,7 @@
 ## fy6-13-L3-03
 **Annettu:** kapasitanssi $C = 1{,}0\,\text{nF}$, jännite $U = 6{,}0\,\text{kV}$, polystyreenin $\varepsilon_\text{r} = 2{,}6$ ja $E_\text{max} = 24\,\text{MV/m}$, kenttä enintään $\tfrac{1}{2} E_\text{max}$, $\varepsilon_0 = 8{,}854 \cdot 10^{-12}\,\text{F/m}$
 **Kysytty:** levyn pinta-ala $A$ neliösenttimetreinä
-**Periaate:** Levyjen välinen kenttä on $E = \tfrac{U}{d}$. Kenttä saa olla enintään puolet läpilyöntilujuudesta. Siksi eristeen on oltava vähintään niin paksu, että kenttä on tämä raja-arvo. Kun paksuus tunnetaan, levykondensaattorin kaavasta ratkaistaan pinta-ala. Sillä kapasitanssi on haluttu.
+**Periaate:** Levyjen välinen kenttä on $E = \tfrac{U}{d}$. Kenttä saa olla enintään puolet läpilyöntilujuudesta. Siksi eristeen on oltava vähintään niin paksu, että kenttä on tämä raja-arvo. Kun paksuus tunnetaan, levykondensaattorin kaavasta ratkaistaan pinta-ala, jolla kapasitanssi on haluttu.
 **Kaava:** $$\begin{aligned} \tfrac{1}{2} E_\text{max} &= \dfrac{U}{d} \\ d &= \dfrac{2U}{E_\text{max}} \\ C &= \dfrac{\varepsilon_0 \varepsilon_\text{r} A}{d} \\ A &= \dfrac{C d}{\varepsilon_0 \varepsilon_\text{r}} \end{aligned}$$
 **Muunnokset:** $U = 6{,}0\,\text{kV} = 6000\,\text{V}$, $E_\text{max} = 24 \cdot 10^{6}\,\text{V/m}$, $C = 1{,}0 \cdot 10^{-9}\,\text{F}$ ja lopuksi $1\,\text{m}^2 = 100\,\text{cm} \cdot 100\,\text{cm} = 10\,000\,\text{cm}^2$
 **Sijoitus:** $d = \dfrac{2 \cdot 6000\,\text{V}}{24 \cdot 10^{6}\,\text{V/m}} = 5{,}0 \cdot 10^{-4}\,\text{m}$ ja $A = \dfrac{1{,}0 \cdot 10^{-9}\,\text{F} \cdot 5{,}0 \cdot 10^{-4}\,\text{m}}{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 2{,}6} \approx 0{,}0217\,\text{m}^2 = 217\,\text{cm}^2$
@@ -177,7 +177,7 @@ $W = 7{,}2 \cdot 10^{-3}\,\text{J} = 7{,}2\,\text{mJ}$
 **Kaava:** $$\begin{aligned} C &= \dfrac{Q}{U} \\ W &= \tfrac{1}{2} Q U \\ Q &= C U \\ W &= \tfrac{1}{2} C U^2 \end{aligned}$$
 **Muunnokset:** $C = 47{,}2\,\tfrac{\mu\text{C}}{\text{V}} = 47{,}2\,\mu\text{F} = 47{,}2 \cdot 10^{-6}\,\text{F}$
 **Sijoitus:** $W = \tfrac{1}{2} \cdot 47{,}2 \cdot 10^{-6}\,\text{F} \cdot (12\,\text{V})^2 = 3{,}40 \cdot 10^{-3}\,\text{J} = 3{,}40\,\text{mJ}$
-**Vastaus:** $3{,}4\,\text{mJ}$. Vastauksessa on kaksi merkitsevää numeroa, kuten jännitteessä ja kulmakertoimessa. Silmämääräinen sovitus vaihtelee. Siksi noin $3{,}3\text{–}3{,}5\,\text{mJ}$ on hyvä vastaus.
+**Vastaus:** $3{,}4\,\text{mJ}$. Vastauksessa on kaksi merkitsevää numeroa, kuten jännitteessä $12\,\text{V}$. Silmämääräinen sovitus vaihtelee. Siksi noin $3{,}3\text{–}3{,}5\,\text{mJ}$ on hyvä vastaus.
 **Järkevyys:** Kolmion pinta-ala on $\tfrac{1}{2} \cdot 567\,\mu\text{C} \cdot 12\,\text{V} = 3402\,\mu\text{J} \approx 3{,}4\,\text{mJ}$, sama tulos. Kapasitanssi $47\,\mu\text{F}$ on tavallinen elektrolyyttikondensaattorin arvo.
 
 ## fy6-13-L2-06
@@ -219,9 +219,9 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin. Se on suurin sil
 **Muunnokset:** $A = 100\,\text{cm}^2 = 1{,}0 \cdot 10^{-2}\,\text{m}^2$, $d = 0{,}050\,\text{mm} = 5{,}0 \cdot 10^{-5}\,\text{m}$, $60\,\text{MV/m} = 60 \cdot 10^{6}\,\text{V/m}$ ja $14\,\text{MV/m} = 14 \cdot 10^{6}\,\text{V/m}$
 **Sijoitus:** Teflon: $U = \tfrac{1}{2} \cdot 60 \cdot 10^{6}\,\tfrac{\text{V}}{\text{m}} \cdot 5{,}0 \cdot 10^{-5}\,\text{m} = 1500\,\text{V}$, $\varepsilon_0 \varepsilon_\text{r} A = 1{,}86 \cdot 10^{-13}\,\text{F} \cdot \text{m}$, josta $C = \dfrac{1{,}86 \cdot 10^{-13}\,\text{F} \cdot \text{m}}{5{,}0 \cdot 10^{-5}\,\text{m}} = 3{,}72\,\text{nF}$ ja $W = \tfrac{1}{2} \cdot 3{,}72 \cdot 10^{-9}\,\text{F} \cdot (1500\,\text{V})^2 = 4{,}18\,\text{mJ}$. Lasille $U = 350\,\text{V}$, $C = 9{,}92\,\text{nF}$ ja $W = \tfrac{1}{2} \cdot 9{,}92 \cdot 10^{-9}\,\text{F} \cdot (350\,\text{V})^2 = 0{,}607\,\text{mJ}$. Suhde on $\dfrac{4{,}18\,\text{mJ}}{0{,}607\,\text{mJ}} = 6{,}89$.
 **Vastaus:** $6{,}9$. Vastauksessa on kaksi merkitsevää numeroa, kuten taulukon arvoissa. Suhde on pelkkä luku, jolla ei ole yksikköä.
-**Mallivastaus c):** Kun $C$ ja $U$ sijoitetaan energian kaavaan, saadaan $W = \tfrac{1}{8} \varepsilon_0 \varepsilon_\text{r} E_\text{max}^2 A d$. Samoilla mitoilla energia on siis verrannollinen suureeseen $\varepsilon_\text{r} E_\text{max}^2$. Lasin suhteellinen permittiivisyys on teflonia $\tfrac{5{,}6}{2{,}1} = 2{,}7$-kertainen.
+**Mallivastaus c):** Kun $C$ ja $U$ sijoitetaan energian kaavaan, saadaan $W = \tfrac{1}{8} \varepsilon_0 \varepsilon_\text{r} E_\text{max}^2 A d$. Samoilla mitoilla energia on siis verrannollinen suureeseen $\varepsilon_\text{r} E_\text{max}^2$. Lasin suhteellinen permittiivisyys on teflonia $\tfrac{5{,}6}{2{,}1} \approx 2{,}67$-kertainen.
 
-Teflonin läpilyöntilujuus on kuitenkin lasia $\tfrac{60}{14} = 4{,}3$-kertainen, ja se tulee kaavaan neliönä: $4{,}3^2 = 18{,}4$. Suhde on $\tfrac{18{,}4}{2{,}7} \approx 6{,}9$. Teflon kestää paljon suuremman jännitteen ja varastoi siksi enemmän energiaa, vaikka lasin kapasitanssi on suurempi.
+Teflonin läpilyöntilujuus on kuitenkin lasia $\tfrac{60}{14} = 4{,}3$-kertainen, ja se tulee kaavaan neliönä: $\left(\tfrac{60}{14}\right)^2 \approx 18{,}4$. Suhde on $\tfrac{18{,}4}{2{,}67} \approx 6{,}9$. Teflon kestää paljon suuremman jännitteen ja varastoi siksi enemmän energiaa, vaikka lasin kapasitanssi on suurempi.
 **Järkevyys:** Teflonilla jännite on $1500\,\text{V}$ ja lasilla $350\,\text{V}$. Kapasitanssit ovat $3{,}72\,\text{nF}$ ja $9{,}92\,\text{nF}$. Suhde saadaan myös näistä: $\tfrac{3{,}72}{9{,}92} \cdot \left(\tfrac{1500}{350}\right)^2 = 0{,}375 \cdot 18{,}4 = 6{,}9$.
 
 ## fy6-13-L1-10

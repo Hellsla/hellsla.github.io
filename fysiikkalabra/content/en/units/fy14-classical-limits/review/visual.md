@@ -1,6 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 89245a96de8c6c60
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 7bd00af19bed00b8
 
-1. Blocking: none
-2. Checked: every stop-think box at 390 and 1280 px (DOM checks: no horizontal overflow, no raw $ or \n, answer details open cleanly; captures of each box with surrounding text/figures); boxes sit after a complete paragraph or figure, none between a sentence and its formula/figure. Consistent look across units. Note: the unit was first built with literal *...* asterisks in boxes of fy14-fr-bonjour/fy14-fr-lire (fixed by the hash change; rebuilt output shows em tags, no asterisks).
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review of commit 7cf42db1bc, not a full review. Built English preview served locally.
+- Only the shared timeline.json changed; the card is not rendered on this page, so nothing visible changes.
+- Page loaded at 360 and 1280 px: no KaTeX or page error, no horizontal overflow.
+- Previous report had no open Polish items.
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

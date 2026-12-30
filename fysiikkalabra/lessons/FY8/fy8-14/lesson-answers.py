@@ -37,7 +37,7 @@ for E in (30, 60, 100):
     a[f"hvl-bone-{E}-cm"] = LN2 / (BONE[E] * RHO_BONE)         # 0,271; 1,147; 1,946 cm
     a[f"hvl-ratio-{E}"] = a[f"hvl-water-{E}-cm"] / a[f"hvl-bone-{E}-cm"]   # 6,8; 2,9; 2,1
     # 20 cm of soft tissue (a body): share through
-    a[f"body20-{E}"] = 0.5 ** (20 / a[f"hvl-water-{E}-cm"])     # 30 keV 5,6e-4; 60 keV 0,016; 100 keV 0,033
+    a[f"body20-{E}"] = 0.5 ** (20 / round(a[f"hvl-water-{E}-cm"], 1))   # from the shown d½ (table): 0,05 %; 1,7 %; 3,4 %
 
 # ---------------------------------------------------------------- Esimerkki: ray A 8,0 cm tissue, ray B 5,0 cm + 3,0 cm bone
 DT, DB = 3.4, 1.1                                            # cm at about 60 keV (rounded from 3,37 and 1,15)

@@ -19,5 +19,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sahkovirta": "Electric current is moving charge, $I = Q : t$.",
+    "card:fy4-voima-ja-vastavoima": "In an interaction, a force acts on each of the two bodies.",
+    "math:vektorit": "Several forces are added as vectors, taking their directions into account.",
+    "math:potenssit": "Small charges, such as $1\\,\\text{nC} = 10^{-9}\\,\\text{C}$, are handled with powers of ten."
+  }
 }

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4eb3f017e13b48cd
-SCOPE: delta added-exercise from 0403a43777fa1082 base 59cea5741c08
+CONTENT-HASH: d44a29ecac8ed927
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] solutions.md fy6-3-L3-05 Vastaus — the new reason is one long sentence for Selkeä suomi — split it: "… kaksi merkitsevää numeroa. Kasvu lasketaan kahden mitatun resistanssin erotuksesta. Erotuksessa mittausepävarmuuden osuus on suurempi kuin yksittäisessä resistanssissa."
 
 ## Checked
-- fy6-3-open-exercises-L2-1280-12/13: the whole solution incl. fraction and U = RI block.
-- Added exercise L2-09 and its solution judged in full (Selkeä suomi); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
-- No clipping or overflow; layout checks green in the packet.
+- Delta review of the packet's diff.
+- Own 390 px element captures of the current preview/fi-easy (card's answer and solution open): fy6-3-L3-05, changed Vastaus and start of Järkevyys.
+- No KaTeX error, no horizontal overflow.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

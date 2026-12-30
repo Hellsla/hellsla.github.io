@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ba30fa407900c815
+CONTENT-HASH: c8bae7cad0d6174a
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:446 L2-08 Järkevyys — "noin 1400:aa voimalaa … tuhansien voimaloiden suuruusluokkaa": 1400 is about a thousand, not thousands — "noin tuhannen voimalan suuruusluokkaa" (C, not in this diff).
+- solutions.md:446, L2-08 Järkevyys — carried, outside this diff: 1400 turbines are called "tuhansien voimaloiden suuruusluokkaa" — "noin tuhannen voimalan suuruusluokkaa" (C).
 
 ## Checked
-- Hash ba30fa407900c815 identical at start and end.
-- Recomputed in one script with my own formulas: L2-02 t = E/P = 14·10⁹ kWh : 1,6·10⁶ kW = 8750 h → 8800 h (two figures, from 14 TWh and 1,6 GW); stored 8800 and answers.py round(…, -2) = 8800 agree; ±2 % still accepts the unrounded 8750 (0,57 % off).
-- L2-02 solution (unchanged) already shows 8750 h → 8800 h with the two-figure reason, and its check against the 8760 h year is right.
-- L3-02 check: 0,90 · 600 MW · 8760 h = 4,73 TWh, 0,33 · 600 MW · 8760 h = 1,73 TWh, ratio 2,727 → 2,7; the check now lands on the answer (my earlier polish item closed).
-- L2-09 (was L1-09), content unchanged: 0,33 · 3000 kW · 8760 h : 5000 kWh = 1734 → nearest option 2000, exactly one correct; distractors 2 (MWh slip, 1,7), 200 (3,3 % slip, 173) and 5000 (rated power, 5256) and their feedback right.
-- L2-10 (was L1-10), content unchanged: m = Pt/H = 2,0 MW · 3600 s : 10 MJ/kg = 720 kg; answers.py agrees.
-- The level move fits the level definitions: both need two steps or a conversion (kW·h → kWh → houses; MW·h → MJ with a table look-up). Counts now 8/10/5 = 23, above the 5/4/3 and 20 minimums; every id's prefix matches its level array; no L1-09/L1-10 left in exercises.json, solutions.md or answers.py.
-- Every numeric answer in exercises.json lies within its tolerance of answers.py; answers.py has no key without an exercise.
+- Delta judged: L1-07, L2-02, L2-06, L3-01 and L3-04.
+- L1-07: production and imports cover consumption; the task and the solution do not conflict.
+- L2-02: 14·10^9 kWh : 1.6·10^6 kW = 8750 h; why 8800 h exceeds a year is explained rightly.
+- L2-06: A 32.0 %, B 28.5 %, C 33.3 %.
+- L3-01: 11 - 3.5 - 0.36 = 7.14 GW; 7.1 and 7 are both inside the tolerance, and the consumption given to a gigawatt is the limiting datum.
+- L3-04: 1.2, 3.2, 6.1, 6.7, 4.7, 1.0, -0.5 GW; 490 GWh, 32 %; one decimal as in the table is the right reason for a difference.
+- Hash the same at the start and at the end.

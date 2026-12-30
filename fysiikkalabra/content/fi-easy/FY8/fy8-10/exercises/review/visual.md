@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 29cdb0b8577df7b1
+CONTENT-HASH: c8952e60a934c3ec
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] level 3 uranium fission solution, principle step (unchanged text; 1280 px capture) — the line breaks right after "(", leaving it apart from $117 + 118 = 235$ — keep the parenthesis with the formula in the shared layout.
 
 ## Checked
-- Delta, fy8-10-L2-10 Järkevyys ("pienen hiekanjyvän massa", $20\,\mu\text{g}$) in capture fy8-10-open-exercises-L2-1280-11: fluent, units inline LaTeX, block layout intact.
-- Changed feedback value $3{,}15\cdot10^{7}\,\text{s}$ in task 10-19 (choice $10^{-11}\,\text{kg}$): same formatting as its neighbouring feedbacks; the open card in capture fy8-10-open-exercises-L2-1280-10 shows the task layout survived (that choice's feedback itself not shown open there, number-only change).
-- Hash re-run at the end: unchanged.
+- Delta: own 390 px capture from the built preview, solutions open: the changed last paragraph of the hydrogen-supply solution (level 3), "per year" addition.
+- Current 1280 px captures open-exercises-L3-1280-10 and -11 for surrounding layout.
+- New wording reads naturally, the quantity renders as LaTeX and wraps cleanly; page width 390, no clipping. No figures changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

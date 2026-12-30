@@ -1,29 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 2af6e5d69798dec7
+CONTENT-HASH: ac3ec3da71dc3600
 
 ## Blocking
 
 ## Polish
-- inquiry.json (simulaatio.text) — the text says "Vasemmalla on tilannekuva … Oikealla ovat … palkkeina", but on a phone (sim-390 shot) the scene sits above the bars. Fix: "Vasemmalla (puhelimessa ylhäällä) … oikealla (alhaalla)", or drop the directions.
-- inquiry.json (pred-3, curved-track distractor) — "Pidempi rinne on myös loivempi" is true only on average: at $h_1 = 10\,\text{m}$ the arc starts at about 58°, steeper than the 45° ramp. Fix: "keskimäärin loivempi". Carried over from the previous round.
-- assets/sims/fy4/fy4-8/sim.js:1080–1082 — the new horizon hills reach about 3,9 m on the scene's scale, behind the measuring pole. They read as scenery, and the pole's 0 m is still the grass line and the valley floor, so they do not mislead. Keep them low if they are changed later.
+- lesson.md:87 — "Vaunun nopeus missä tahansa kohdassa riippuu vain siitä, kuinka paljon alemmas vaunu on laskeutunut" also needs a start from rest; the figure and the quick check say so, the sentence does not — add "Kun vaunu lähtee levosta".
+- lesson.md:98 — "Silloin voima lisää kappaleen energiaa": for the weight of a falling body it is the kinetic energy that grows, not the mechanical energy — "liike-energiaa" would be exact if it is the only force doing work; "siirtää energiaa kappaleeseen" fits less well here.
+- lessons/FY4/fy4-8/lesson-answers.py, `run()` — still integrates the straight track with RK4 across the slope's bend, so it prints h2 = 8,368 m and v_pohja = 14,010 m/s where the simulation and the exact result give 8,370 m and 14,007 m/s. No printed number is affected — use the exact pieces as sim.js does.
+- assets/sims/fy4/fy4-8/sim.js, header comment — says RK4 for every run; the straight track now uses exact constant-acceleration pieces (`stepStraight`).
 
 ## Checked
-- I read the whole packet: course, slot, glossary, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, screenshot list and guardrails. I opened the screenshots sim-1280 and sim-390.
-- `git diff origin/main...HEAD -- sim.js` changes only drawing: sky, hills, grass, supports, rail, car and riders, the velocity arrow's head, gradient bars and the panel edge. These are unchanged: geo, rampLen, step (RK4, a = −g·dy/du − F/m), restart, controls, adapter, readout and simState.
-- Bars: the lengths are still Ep·k, Ek·k, Em·k and −W·k, with k = (zero−top)/E_mek0. The new hh < 0.5 px skip hides only bars under half a pixel. The W clip never cuts a bar, because |W| ≤ E_mek0.
-- Velocity arrow: the tip is still at Lv ∝ v along the track tangent, pointing the right way on both ramps. No arrow is drawn when v ≤ 0,05 m/s.
-- Scene scale: wide layout 7,5 px/m. The pole (0–20 m), the track top (20,5 m) and the track's ends (x = ±24 m) fit the panel. h1 and h2 are drawn at the right heights: the car is at 10 m at t = 0 in both shots.
-- One script recomputes the model with my own integrator (semi-implicit Euler, 0,5 ms steps):
-  - v_pohja: 14,01 m/s for every mass and both tracks.
-  - At 200 N: h2 = 7,66 m, s = 45,9 m, ΔE_mek = −F s = −9,19 kJ, so E_mek falls from 39,2 to 30,1 kJ. At 100 N: −4,74 kJ.
-  - These agree with lesson-answers.py and with every number in pred-1/2/3, exp-2 and johtopaatos.
-- The same script recomputes the rest, and every value agrees with the texts:
-  - Worked example: −645,44 J ≈ −6,5·10² J, 9,90 m/s, 41 %, 27 N against a weight of 314 N.
-  - Cart: 36 J and 6,0 m/s.
-  - Siirto: 4,852 m/s, with mistakes 23,544, 3,431 and 11,772.
-  - Check-2: 14,69 m/s, with mistakes 18,79, 11,72 and 215,82.
-  - Etsi virhe: 4,17, 6,44 and 5,42 m/s.
-- Experiments: each locks every parameter except the varied one, and simState gives vpohja, h2, s and dEm at those values.
-- Guardrail items 1–7 (definitions, the law's conditions, energy going to internal energy, signs of work, one correct option per question, consistency): no new findings.
-- The hash was the same at the start and at the end.
+- All numbers of the text, inquiry.json and lesson-answers.py recomputed with own formulas (sim values by an independent energy balance): printed values agree.
+- Simulation run in the browser: 36 runs (both tracks; h1 5, 10, 20 m; m 400, 800 kg; F 0, 200, 300 N). h2, v_pohja and s agree with the energy balance within 0,001; dEm = W within 0,04 J.
+- The earlier fault (straight track, F = 0, h2 = 9,994 m) is gone: h2 = 10,000 m, dEm = 0.
+- Experiments 1–3: each varies one parameter, locks the others, and simState gives the measured keys; the h2 estimate at 200 N is 7,66 m.
+- Theory: work–energy theorem, sign of work, displacement against distance, weight's work counted once, and the conditions for conservation and constant force are stated.
+- Figures: speed arrows in the valley 1 : √2, bars equal in sum; energy bars 160 − 64 = 96 to scale; work figure's three signs right.
+- Worked example: W = −645 J, 41 %, 27 N; symbolic first, two figures justified.
+- Choices: exactly one right option each, distractor feedback right; numeric mistakes match their causes.
+- Model answers, exit ticket and summary agree with the theory; energy becomes internal energy.
+- Hash the same at the start and the end.

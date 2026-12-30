@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: add6ed1f8827f58d
-none
+CONTENT-HASH: 0de2aece0840688f
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solutions.md, door and string at 35° — "the extension of this line" has no antecedent (no line is named before it) — write "the angle between the force and the extension of the line from the hinges to the handle".
 
 ## Checked
-- Delta, round 2: the 1-17 (student's error) Kaava now opens with the sentence defining $d$ and $e$. Opened review/shots/fy5-1-open-exercises-L2-1280-6.png (en, current for this hash).
-- The definition line reads cleanly, both symbols are in LaTeX and the three-row aligned block (r = d - e, M = Fr, M = F(d - e)) is unchanged and aligned at the equals signs. Sijoitus, Vastaus and Järkevyys are intact. No clipping.
-- The earlier Major (symbols $d$ and $e$ undefined) is fixed. Other Kaava rewrites keep the previous PASS.
+- Delta, round 1. Captures current for this hash.
+- open-exercises-1280-4 (rod reasonableness), -5; L2-1280-1, -3 (valve: smallest force, 2.4·10² N); L3-1280-1, -2 (pedal at 30°). Layout and maths intact.
+- The 35° door sentence (not in an opened capture), wrong-answer feedback and the translated figure description judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 4

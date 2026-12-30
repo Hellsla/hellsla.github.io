@@ -1,18 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 112c430d4c0f6a83
+CONTENT-HASH: fb35ef888a7e1283
+
 ## Blocking
-- none
+None.
+
 ## Polish
-- inquiry.json:390 — in the virhe feedback, 30,8 km/s is called "lähes neljä kertaa liian suuri", but 30,8 / 7,66 = 4,02, which is a little more than four. lesson.md says "nelinkertainen" — write "noin neljä kertaa".
-- inquiry.json:130 — the ennuste-3 option says "Noin 400 km", but its feedback quotes the 420 km values (8,6 m/s², 605 N). The text is consistent (ISS at 420 km), but the 400 km of the experiments is mixed into it. Optional: "Noin 420 km".
+- lesson.md:138 (pysähdy) — 3,0 km/s and 4,0 h give r ≈ 6900 km, impossible round the Earth (7,6 km/s there), and no central body is named — name another body or change the numbers.
+- inquiry.json:153 (howto) — "radan ylimmästä kohdasta" holds only below the circular speed; above it the launch point is the nearest one — "kuvan yläreunasta".
+- inquiry.json:452 (tarkistus-1, third option) — "Heikompi voima jaksaa kääntää … vain hitaammin liikkuvan kappaleen" is incomplete: a larger circle also needs less force at the same speed — say that gravitation weakens faster (1/r²) than the needed mv²/r.
+- inquiry.json:154 (model box) — the Earth is drawn too large in other very wide views too (at least 7 px in sim.js) — "Hyvin laajassa näkymässä, esimerkiksi Kuun etäisyydellä".
+- lesson.md:149 — "putoaa samalla kiihtyvyydellä kuin ympäristönsä" does not fit the section's own example of a jump — end at "Siihen vaikuttaa vain gravitaatio".
+
 ## Checked
-- Recomputed in one script: g at the ISS 8,64 m/s² (88 %), 605/687 N; worked example r = 6,791·10⁶ m, v = 7659,7 m/s, T = 5570,6 s = 92,8 min, √(gR) = 7,91 km/s; the wrong h substitution gives 30,8 km/s; geostationary h = 35 786 km; vT = 43 200 km.
-- Sim runs recomputed with my own Verlet code and checked against analytic perigee and apogee from the energy: 7,00 crashes; 7,60 gives 155/400 km and 89,9 min; 7,67 gives 396/400 km and 92,4 min; 7,68 gives hmax 432 km; 8,00 gives 1700 km; 10,0 gives 31 900 km. Every feedback, model answer and koe-1 solution number matches. The koe-1 answer 7,67 (v_c = 7,671) and its tolerance are right.
-- Koe-2: F = 8,69 N, 8,69 kN and 3,65 MN. Only m varies (h and v are locked). simState provides hmin, hmax, T and F, and F stays practically constant on the near-circular orbit.
-- Data table: v from 2πr/T is 7,65 / 3,87 / 3,07 / 1,023 km/s. The GPS mistakes give 2,95 and 232. The Moon's +0,5 % is explained correctly by the two-body correction √(1 + m/M), which gives 1,024 km/s.
-- Transfer task (Hubble): r = 6,915·10⁶ m, h = 544 km, v = 7,59 km/s. Phobos gives Mars 6,428·10²³ kg; the 7,39 h mistake gives 6,89·10²³ kg. Solutions are symbolic first and give the reason for their rounding.
-- Spreads: Earth 3,3 %, Moon 11 %, Halley about 60-fold. The vr graph's points (ISS, GPS, geostationary) and its curve are to scale, as its caption says, within 0,02 km/s.
-- Physics: weightlessness is free fall with N = 0 while weight acts, and the centrifugal force is refuted correctly. The model's conditions (central mass much larger, no other forces, circular speed) are stated in the text and in the sim box. Escape speed, Kepler's laws and angular quantities are left out, which keeps the lesson in scope.
-- Exactly one correct option in each of kertaus, ennuste-1/2/3, virhe and tarkistus-1. The distractors' feedback is right, and so is tarkistus-1's factor of 1/2 for radius 4r.
-- Figures: orbit and paino force diagrams (only F in space, a drawn beside the body, F 12 % shorter, N = F on the ground); cannon paths (slow dips, fast ellipse with perigee at launch); the malli diagram described in the catalogue; tarkistus-3's criteria.
-- sim.js: a = −γM r̄/r³, velocity Verlet with steps of 1/1500 of the local period, crash and leave-view handling, measurements fixed after one revolution. The model's limits (no air, Moon or Sun; Earth fixed; Moon-distance satellite is a test body) are stated.
+- Full review: lesson.md, inquiry.json, exit-ticket.json, key concepts, sim.js. Hash the same at the start and the end.
+- Script comparison with the Finnish version (hash 4e5516febf4f3a99, science PASS): every number and formula in the lesson and inquiry.json is the same; the lesson figures' code is identical.
+- Recomputed: ISS 7659,7 m/s, 5570,6 s, 8,64 m/s² (88 %), 605/687 N; geostationary 35 786 km; Moon 1,023 and 1,018 km/s; distance ranges 3 %, 11 %, 60-fold.
+- Numeric tasks: GPS 3,874 km/s (232; 2,95), Hubble 544 km (6915), Mars 6,43 · 10²³ kg (6,89).
+- Koe 1 by the energy equation and by running the sim on the Finnish slide page (same sim.js): 7,00 crashes; 7,60 → 155 km; 7,67 → 396; 7,70 → 503; 7,75 → 686; 8,00 → 1700 km.
+- Koe 2 run for 1 kg and 420 000 kg: same path, 92,4 min; 8,69 N and 3,65 MN.
+- Changed code right: no highest altitude when the view cuts the path; F/m with five decimals (0,00270 m/s² at the Moon).
+- Figures viewed: orbit, cannon, vr, paino, radat, iss-voimat; one force towards the Earth's centre, v and a beside the body. Option figures and malli were not rendered.
+- The shorter sentences keep the model's conditions; no ω, Kepler's laws or potential energy.
+- One correct option in each choice; feedback right except as noted.

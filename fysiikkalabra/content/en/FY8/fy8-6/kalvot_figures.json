@@ -1,0 +1,16 @@
+{
+ "Kolme LEDiä, punainen, vihreä ja sininen, loistavat ja lähettävät fotoneja.": "Three LEDs, red, green and blue, shine and emit photons.",
+ "Kuusi eriväristä LEDiä rinnakkain samassa jännitteessä 2,20 V; suojavastukset on jätetty pois kuvasta. Yksikään ei vielä loista.": "Six LEDs of different colours side by side at the same voltage of 2.20 V; the protective resistors are left out of the picture. None of them is lit yet.",
+ "violetti": "violet",
+ "Kytkentä: säädettävä jännitelähde, suojavastus, virtamittari ja LED sarjassa; jännitemittari LEDin napojen välissä.": "Circuit: an adjustable voltage source, a protective resistor, an ammeter and an LED in series; a voltmeter between the terminals of the LED.",
+ "suojavastus": "protective resistor",
+ "säädettävä jännitelähde": "adjustable voltage source",
+ "Kaavakuva: kaksi likimain yhtä korkeaa energiapylvästä; elektronin jännitteestä saama energia e U k on hieman pienempi kuin LEDistä lähtevän fotonin energia h f.": "Schematic figure: two energy bars of nearly equal height; the energy e U k that an electron receives from the voltage is slightly smaller than the energy h f of the photon leaving the LED.",
+ "elektroni": "electron",
+ "fotoni": "photon",
+ "Kaavakuva, ei mittakaavassa: mallin suora kulkee origon kautta, mitattu suora on sen suuntainen mutta hieman alempana ja leikkaa pystyakselin nollan alapuolella.": "Schematic figure, not to scale: the line of the model passes through the origin; the measured line is parallel to it but slightly lower and cuts the vertical axis below zero.",
+ "malli": "model",
+ "mitattu": "measured",
+ "ei mittakaavassa": "not to scale",
+ "Kuvaaja: kynnysjännite taajuuden funktiona; sovitettu suora kulkee pisteiden (4,50 kertaa 10 potenssiin 14 Hz; 1,74 V) ja (7,50 kertaa 10 potenssiin 14 Hz; 2,96 V) kautta.": "Graph: threshold voltage as a function of frequency; the fitted line passes through the points (4.50 times 10 to the power 14 Hz; 1.74 V) and (7.50 times 10 to the power 14 Hz; 2.96 V)."
+}

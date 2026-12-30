@@ -35,5 +35,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-momentti": "Voiman momentti on $M = Fr$. Etumerkki kertoo kiertosuunnan.",
+    "card:fy4-voimakuvio": "Voimakuvioon piirretään vain voimat, jotka vaikuttavat tähän kappaleeseen.",
+    "card:fy4-tasapainoehto": "Kun kappale on levossa, siihen vaikuttavien voimien summa on $\\Sigma\\overline{F} = \\overline{0}$.",
+    "math:trigonometria-suorakulmainen": "Vino voima jaetaan kahteen osaan. Kulman $\\alpha$ viereinen osa on $F\\cos\\alpha$, vastainen $F\\sin\\alpha$."
+  }
 }

@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Luvussa *Jousivoima ja jousen energia* jousen voima oli $F = -kx$. Voima on suoraan verrannollinen poikkeamaan $x$ tasapainoasemasta. Se osoittaa aina kohti tasapainoasemaa. Tasapainoasema on kohta, jossa kappale on levossa, kun jousi ei vedä eikä työnnä.
+Luvussa *Jousivoima ja jousen energia* jousen voima oli $F = -kx$. Voima on suoraan verrannollinen poikkeamaan $x$ tasapainoasemasta. Se osoittaa aina kohti tasapainoasemaa. Tasapainoasema on kohta, jossa kappale voi pysyä levossa, koska siihen vaikuttavat voimat kumoavat toisensa.
 
 Vedetään kappale sivuun ja päästetään irti. Voima kiihdyttää kappaletta kohti tasapainoasemaa. Tasapainoasemassa voima on nolla, mutta kappaleella on nopeutta. Siksi se jatkaa toiselle puolelle. Siellä voima jarruttaa kappaleen, pysäyttää sen ääriasennossa ja kääntää takaisin. Sama liike toistuu: kappale värähtelee. Kun värähtelyn aiheuttaa harmoninen voima, liikettä sanotaan **harmoniseksi värähtelyksi**.
 
@@ -15,15 +15,15 @@ Vedetään kappale sivuun ja päästetään irti. Voima kiihdyttää kappaletta 
   <image href="pics/fy5/fy5-9-jousi.webp" x="-1.3" y="-1.3" width="603" height="409.5" preserveAspectRatio="none"/>
   <foreignObject x="277.5" y="367.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$x = 0$</div></foreignObject>
   <foreignObject x="387.5" y="129.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$x = A$</div></foreignObject>
-  <foreignObject x="261.5" y="45.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="321.5" y="47.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="261.5" y="15.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
   <foreignObject x="444" y="81.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v = 0$</div></foreignObject>
   <foreignObject x="149" y="161.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="334" y="197.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F = 0,\ a = 0$</div></foreignObject>
   <foreignObject x="161" y="361.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$x = -A$</div></foreignObject>
-  <foreignObject x="305.5" y="277.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="101.5" y="279.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="305.5" y="247.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
-  <foreignObject x="105" y="277.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$v = 0$</div></foreignObject>
+  <foreignObject x="230" y="313.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v = 0$</div></foreignObject>
 </svg>
 
 Kuvassa näkyy liikkeen rytmi. Ääriasennoissa $x = A$ ja $x = -A$ nopeus on nolla. Siellä voima ja kiihtyvyys ovat suurimmillaan. Tasapainoasemassa on päinvastoin: voima ja kiihtyvyys ovat nolla, ja nopeus on suurimmillaan. Kiihtyvyys osoittaa aina kohti tasapainoasemaa, samaan suuntaan kuin voima.
@@ -35,7 +35,7 @@ Kappaleella on jo nopeus, kun se tulee tasapainoasemaan. Nopeus ei häviä, vaik
 ```
 
 ### Paikka ajan funktiona
-Piirretään harmonisen värähtelijän paikka ajan funktiona. Saadaan siniaallon muotoinen käyrä. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* käsitteet näkyvät siinä suoraan.
+Piirretään harmonisen värähtelijän paikka ajan funktiona. Saadaan siniaallon muotoinen käyrä. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* käsitteet näkyvät siinä suoraan. Kuvan käyrä alkaa ääriasennosta, koska kappale vedetään sivuun ja päästetään irti hetkellä $t = 0$. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* yhtälö $x = A\sin\left(\tfrac{2\pi t}{T}\right)$ kuvaa samaa liikettä, kun ajanotto aloitetaan tasapainoaseman ohituksesta. Käyrä on sama, mutta se on siirtynyt neljännesjakson verran.
 
 Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jonka kappale tarvitsee yhteen kokonaiseen edestakaiseen värähdykseen. Sen jälkeen kappale on samassa kohdassa ja liikkuu samaan suuntaan. Jaksonajan näkee esimerkiksi kahden peräkkäisen huipun välistä. Taajuus $f = \tfrac{1}{T}$ kertoo, montako värähdystä tapahtuu sekunnissa.
 
@@ -54,7 +54,7 @@ Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jon
   <foreignObject x="39" y="271.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-A$</div></foreignObject>
   <line x1="380" y1="189" x2="380" y2="108" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <path d="M380,98 L385,109 L375,109 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <foreignObject x="392" y="129" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$A$</div></foreignObject>
+  <foreignObject x="388" y="152.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$A$</div></foreignObject>
   <line x1="82" y1="78" x2="230" y2="78" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="82" y1="70" x2="82" y2="86" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="230" y1="70" x2="230" y2="86" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -67,7 +67,7 @@ Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jon
 <figure class="unit-photo"><img src="pics/fy5/foucault-pendulum.webp" alt="Kiiltävä metallipallo roikkuu ohuen vaijerin varassa. Alla on värikäs pyöreä alusta."><figcaption>Foucault'n heiluri tiedemuseossa Japanissa. Kun heilahdus on pieni, heilurin jaksonaika ei riipu amplitudista. Se riippuu vain heilurin pituudesta ja putoamiskiihtyvyydestä.</figcaption></figure>
 
 ### Miksi amplitudi ei muuta jaksonaikaa
-Harmonisella värähtelijällä on erikoinen ominaisuus. Kaksinkertaista amplitudi. Silloin kappale kulkee yhden jakson aikana kaksinkertaisen matkan. Samalla voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan.
+Harmonisella värähtelijällä on erikoinen ominaisuus. Oletetaan, että amplitudi kaksinkertaistetaan. Silloin kappale kulkee yhden jakson aikana kaksinkertaisen matkan. Samalla voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan.
 
 Kaksinkertainen voima antaa kaksinkertaisen kiihtyvyyden. Samassa ajassa kaksinkertainen kiihtyvyys kasvattaa nopeutta kaksinkertaisesti. Pidempi matka kuljetaan siis suuremmalla nopeudella, ja aikaa kuluu yhtä paljon. Harmonisen värähtelijän jaksonaika ei riipu amplitudista. Se riippuu vain siitä, kuinka suuri massa liikkuu ja kuinka jäykkä jousi palauttaa sitä.
 
@@ -79,7 +79,7 @@ harmonisen värähtelijän jaksonaika :: T = 2\pi\sqrt{\frac{m}{k}}
 ```
 missä $T$ on jaksonaika ($\text{s}$), $m$ värähtelevän kappaleen massa ($\text{kg}$) ja $k$ jousen jousivakio ($\text{N/m}$). Jousivakio kertoo, kuinka jäykkä jousi on.
 
-Suuri massa kiihtyy samasta voimasta hitaammin. Siksi jaksonaika kasvaa, kun massa kasvaa. Jäykempi jousi antaa suuremman voiman, joten jaksonaika lyhenee. Neliöjuuren takia massa täytyy nelinkertaistaa, jotta jaksonaika kaksinkertaistuu. Kaava pätee myös pystysuoraan riippuvaan jouseen. Paino siirtää vain tasapainoasemaa, ja poikkeama siitä noudattaa samaa lakia.
+Suuri massa kiihtyy samasta voimasta hitaammin. Siksi jaksonaika kasvaa, kun massa kasvaa. Jäykempi jousi antaa suuremman voiman, joten jaksonaika lyhenee. Neliöjuuren takia massa täytyy nelinkertaistaa, jotta jaksonaika kaksinkertaistuu. Kaava pätee myös pystysuoraan riippuvaan jouseen. Tasapainossa jousi on venynyt matkan $x_0$. Silloin jousivoima kumoaa painon: $kx_0 = mg$. Kun kappale on tästä matkan $x$ alempana, jousi vetää ylös voimalla $k(x_0 + x)$. Paino vetää alas voimalla $mg$. Kokonaisvoima on siis $kx$ ylöspäin. Paino siirtää vain tasapainoasemaa, ja poikkeama siitä noudattaa samaa lakia.
 
 ```pysahdy
 Jousen jousivakio on $150\,\text{N/m}$. Jouseen on kiinnitetty kappale, jonka massa on $0{,}90\,\text{kg}$. Mikä on jaksonaika?
@@ -87,7 +87,7 @@ Jousen jousivakio on $150\,\text{N/m}$. Jouseen on kiinnitetty kappale, jonka ma
 Jaksonaika on $T = 2\pi\sqrt{\tfrac{m}{k}}$. Sijoitetaan arvot: $T = 2\pi\sqrt{\tfrac{0{,}90\,\text{kg}}{150\,\text{N/m}}} \approx 0{,}49\,\text{s}$.
 ```
 
-Kaavan voi perustella ympyräliikkeen avulla. Kappale kiertää tasaisesti ympyrää, jonka säde on $A$. Sen varjo seinällä liikkuu edestakaisin halkaisijan suuntaan. Varjon kiihtyvyys on normaalikiihtyvyyden $a_\text{n} = \tfrac{4\pi^2 A}{T^2}$ komponentti. Se on $-\tfrac{4\pi^2}{T^2}x$ eli verrannollinen poikkeamaan. Jousen varassa Newtonin toisesta laista saadaan $a = -\tfrac{k}{m}x$. Merkitään kertoimet yhtä suuriksi: $\tfrac{4\pi^2}{T^2} = \tfrac{k}{m}$. Tästä ratkeaa jaksonaika.
+Kaavan voi perustella ympyräliikkeen avulla. Kappale kiertää tasaisesti ympyrää, jonka säde on $A$, ja yksi kierros kestää ajan $T$. Sen ratanopeus on $v = \tfrac{2\pi A}{T}$. Normaalikiihtyvyys on $a_\text{n} = \tfrac{v^2}{A} = \tfrac{4\pi^2 A}{T^2}$, ja se osoittaa kohti keskipistettä (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*). Kappaleen varjo halkaisijan suuntaisella seinällä liikkuu edestakaisin kuten värähtelijä. Olkoon varjon poikkeama keskikohdasta $x$. Silloin seinän suuntainen osa kiihtyvyydestä on osuus $\tfrac{x}{A}$ koko normaalikiihtyvyydestä, ja se osoittaa kohti keskikohtaa. Varjon kiihtyvyys on siis $a = -\tfrac{4\pi^2}{T^2}x$ eli verrannollinen poikkeamaan. Jousen varassa Newtonin toisesta laista saadaan $a = -\tfrac{k}{m}x$. Merkitään kertoimet yhtä suuriksi: $\tfrac{4\pi^2}{T^2} = \tfrac{k}{m}$. Tästä ratkeaa jaksonaika.
 
 ### Matemaattinen heiluri
 Matemaattisessa heilurissa pistemäinen kappale riippuu kevyen langan varassa. Se heilahtelee ilman ilmanvastusta. Ääriasennossa nopeus on nolla. Silloin langan jännitysvoima $\overline{S}$ kumoaa painon langan suuntaisen komponentin. Jännitysvoimasta käytetään tässä tunnusta $S$, koska $T$ on jaksonaika.
@@ -119,7 +119,7 @@ Liikettä ohjaa painon radan suuntainen komponentti $G_\text{t} = mg\sin\alpha$.
   <foreignObject x="408.5" y="377.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$G_\text{t} = G \sin\alpha$</div></foreignObject>
 </svg>
 
-Pienillä kulmilla $\sin\alpha$ on likimain kulma radiaaneina. Kaarenpituus tasapainoasemasta on $s = l\alpha$. Palauttava voima on silloin $\tfrac{mg}{l}s$. Se on verrannollinen poikkeamaan, joten heiluri on harmoninen värähtelijä. Sen "jousivakiona" on $\tfrac{mg}{l}$. Kun tämä sijoitetaan jousen kaavaan, massa supistuu pois. Pienillä heilahduksilla matemaattisen heilurin jaksonaika on
+Pienillä kulmilla $\sin\alpha$ on likimain kulma radiaaneina (esimerkiksi $10^\circ = 0{,}1745\,\text{rad}$ ja $\sin 10^\circ = 0{,}1736$). Kaarenpituus tasapainoasemasta on $s = l\alpha$. Palauttava voima on silloin $\tfrac{mg}{l}s$. Se on verrannollinen poikkeamaan, joten heiluri on harmoninen värähtelijä. Sen "jousivakiona" on $\tfrac{mg}{l}$. Kun tämä sijoitetaan jousen kaavaan, massa supistuu pois. Pienillä heilahduksilla matemaattisen heilurin jaksonaika on
 ```kaavat
 matemaattisen heilurin jaksonaika :: T = 2\pi\sqrt{\frac{l}{g}}
 ```
@@ -183,15 +183,15 @@ Tasapainoasemassa $x = 0$. Siellä kaikki energia on liike-energiaa, ja nopeus o
   <foreignObject x="180" y="45.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0{,}12$</span></div></foreignObject>
   <foreignObject x="472" y="285.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x\ (\text{cm})$</div></foreignObject>
   <foreignObject x="262" y="13.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E\ (\text{J})$</div></foreignObject>
-  <polyline points="60,100 63,106.5 66.5,113 69.5,119.5 72.5,126 76,132 79,138 82,144 85.5,150 88.5,155.5 91.5,161 95,166.5 98,172 101,177.5 104.5,182.5 107.5,187.5 110.5,192.5 114,197.5 117,202 120,206.5 123.5,211 126.5,215.5 129.5,220 133,224 136,228 139,232 142.5,236 145.5,239.5 148.5,243 152,246.5 155,250 158,253.5 161.5,256.5 164.5,259.5 167.5,262.5 171,265.5 174,268 177,270.5 180.5,273 183.5,275.5 186.5,278 190,280 193,282 196,284 199.5,286 202.5,287.5 205.5,289 209,290.5 212,292 215,293.5 218.5,294.5 221.5,295.5 224.5,296.5 228,297.5 231,298 234,298.5 237.5,299 240.5,299.5 243.5,300 247,300 250,300 253,300 256.5,300 259.5,299.5 262.5,299 266,298.5 269,298 272,297.5 275.5,296.5 278.5,295.5 281.5,294.5 285,293.5 288,292 291,290.5 294.5,289 297.5,287.5 300.5,286 304,284 307,282 310,280 313.5,278 316.5,275.5 319.5,273 323,270.5 326,268 329,265.5 332.5,262.5 335.5,259.5 338.5,256.5 342,253.5 345,250 348,246.5 351.5,243 354.5,239.5 357.5,236 361,232 364,228 367,224 370.5,220 373.5,215.5 376.5,211 380,206.5 383,202 386,197.5 389.5,192.5 392.5,187.5 395.5,182.5 399,177.5 402,172 405,166.5 408.5,161 411.5,155.5 414.5,150 418,144 421,138 424,132 427.5,126 430.5,119.5 433.5,113 437,106.5 440,100" fill="none" stroke="#7048e8" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="60" y1="100" x2="440" y2="100" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <foreignObject x="32" y="85.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$E$</div></foreignObject>
-  <foreignObject x="138.5" y="161.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$E_\text{p}$</div></foreignObject>
-  <line x1="345" y1="300" x2="345" y2="250" stroke="#7048e8" stroke-width="6" stroke-linecap="butt"/>
-  <line x1="345" y1="250" x2="345" y2="100" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
-  <circle cx="345" cy="250" r="6.5" fill="#7048e8" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="359" y="258.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$E_\text{p}$</div></foreignObject>
-  <foreignObject x="359" y="160.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$E_\text{k}$</div></foreignObject>
+  <polyline points="60,100 63,106.5 66.5,113 69.5,119.5 72.5,126 76,132 79,138 82,144 85.5,150 88.5,155.5 91.5,161 95,166.5 98,172 101,177.5 104.5,182.5 107.5,187.5 110.5,192.5 114,197.5 117,202 120,206.5 123.5,211 126.5,215.5 129.5,220 133,224 136,228 139,232 142.5,236 145.5,239.5 148.5,243 152,246.5 155,250 158,253.5 161.5,256.5 164.5,259.5 167.5,262.5 171,265.5 174,268 177,270.5 180.5,273 183.5,275.5 186.5,278 190,280 193,282 196,284 199.5,286 202.5,287.5 205.5,289 209,290.5 212,292 215,293.5 218.5,294.5 221.5,295.5 224.5,296.5 228,297.5 231,298 234,298.5 237.5,299 240.5,299.5 243.5,300 247,300 250,300 253,300 256.5,300 259.5,299.5 262.5,299 266,298.5 269,298 272,297.5 275.5,296.5 278.5,295.5 281.5,294.5 285,293.5 288,292 291,290.5 294.5,289 297.5,287.5 300.5,286 304,284 307,282 310,280 313.5,278 316.5,275.5 319.5,273 323,270.5 326,268 329,265.5 332.5,262.5 335.5,259.5 338.5,256.5 342,253.5 345,250 348,246.5 351.5,243 354.5,239.5 357.5,236 361,232 364,228 367,224 370.5,220 373.5,215.5 376.5,211 380,206.5 383,202 386,197.5 389.5,192.5 392.5,187.5 395.5,182.5 399,177.5 402,172 405,166.5 408.5,161 411.5,155.5 414.5,150 418,144 421,138 424,132 427.5,126 430.5,119.5 433.5,113 437,106.5 440,100" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="60" y1="100" x2="440" y2="100" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="32" y="85.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$E$</div></foreignObject>
+  <foreignObject x="138.5" y="161.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$E_\text{p}$</div></foreignObject>
+  <line x1="345" y1="300" x2="345" y2="250" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="345" y1="250" x2="345" y2="100" stroke="#e8590c" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="345" cy="250" r="6.5" fill="#2b8a3e" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="359" y="258.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$E_\text{p}$</div></foreignObject>
+  <foreignObject x="359" y="160.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
 ## Esimerkki
@@ -248,9 +248,9 @@ Toinen virhe on luulla, että suurempi heilahdus kestää kauemmin. Harmonisella
 ## Vaimeneminen
 Todellisissa värähtelijöissä ilmanvastus ja kitka muuttavat osan mekaanisesta energiasta sisäenergiaksi. Silloin energia $E = \tfrac{1}{2}kA^2$ pienenee, ja amplitudi pienenee jakso jaksolta. Tätä sanotaan **vaimenemiseksi**.
 
-Kun vaimeneminen on pientä, jaksonaika pysyy lähes samana kuin ilman vaimenemista. Heilurin jaksonaika riippuu kuitenkin hieman amplitudista. Siksi tarkassa heilurikellossa amplitudin on pysyttävä samana. Kellon paino tai jousi antaa heilurille energiaa vaimenemisen tilalle, ja heilahdukset pidetään pieninä. Silloin kello ei edistä eikä jätätä. Auton iskunvaimentimet taas on tehty vaimentamaan värähtely nopeasti. Niiden ansiosta auto ei jää keinumaan jokaisen kuopan jälkeen.
+Kun vaimeneminen on pientä, jaksonaika pysyy lähes samana kuin ilman vaimenemista. Heilurin jaksonaika riippuu kuitenkin hieman amplitudista. Siksi tarkassa heilurikellossa amplitudin on pysyttävä samana. Kellon paino tai jousi antaa heilurille energiaa vaimenemisen tilalle, ja heilahdukset pidetään pieninä. Silloin amplitudi pysyy lähes samana, eikä kello edistä eikä jätätä. Auton iskunvaimentimet taas on tehty vaimentamaan värähtely nopeasti. Niiden ansiosta auto ei jää keinumaan jokaisen kuopan jälkeen.
 
-<svg data-fig="vaimeneva" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman molemmin puolin, ja sen huiput pienenevät tasaisesti. Katkoviivat huippujen kautta näyttävät, miten amplitudi pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana." style="max-width:100%;font-size:24px">
+<svg data-fig="vaimeneva" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman molemmin puolin, ja sen huiput pienenevät jakso jaksolta, aluksi nopeammin ja sitten hitaammin. Katkoviivat huippujen kautta näyttävät, miten amplitudi pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana." style="max-width:100%;font-size:24px">
   <line x1="80" y1="290" x2="80" y2="181" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="79" y1="181" x2="484" y2="181" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M496,181 L483,187 L483,175 Z" fill="#1f2933" stroke-linejoin="round"/>

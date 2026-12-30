@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0e84dce4a3dc6679
+CONTENT-HASH: 81cbabd31ad61084
 
 ## Blocking
 (none)
 
 ## Polish
-- (none)
+- [Minor] "Tarkista ennen kuin jatkat": the exception seems to cover the name too. NEW "Jokaisella sarakkeella on nimi ja yksikkö (yksiköttömällä suureella, kuten sinillä tai logaritmilla, vain nimi)."
+- [Minor] (still open) step 6: column name `a` renders as a stray plain letter.
 
-## Checked (delta 2026-11-16)
-- Changes: step 5 split into three paragraphs. Opened page-390-2 and page-390-3: expressions in code style render, paragraphs read well, no overflow at 390 px.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+## Checked (delta, 2026-12-23)
+- Fresh captures, both changed bullets: page-390-5, page-1280-4.

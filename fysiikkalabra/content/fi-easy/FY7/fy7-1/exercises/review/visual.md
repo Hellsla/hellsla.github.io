@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 491e676514350911
+CONTENT-HASH: b17c51ac0e8cc6d8
 
 ## Blocking
 
 ## Polish
-- [Minor] Kaava blocks — none beyond the work-queue form; the aligned display blocks render with equals signs in one column.
 
 ## Checked
-- Delta (round 1, fi-easy, 8g Kaava blocks): opened open-exercises-1280-3 and open-exercises-L2-1280-3 (task 1-3 new three-row Kaava; neighbours).
-- Changed Kaava blocks render as aligned display blocks in a card, = column aligned, fractions and roots legible, units and the order principle -> equation -> substitution kept; Sijoitus, Vastaus and Järkevyys layout unchanged; nothing clipped at 1280 px.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 1-14, 1-19, 1-22, 1-23.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

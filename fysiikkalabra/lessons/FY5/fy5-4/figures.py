@@ -278,8 +278,8 @@ def esimerkki():
 def virhe():
     """Find the error: a car at the top of a bump, with an extra upward 'centrifugal force' drawn by a student."""
     f = Fig("fy54-virhe", 340, "Opiskelijan piirtämä voimakuvio autosta, joka ajaa nyppylän huipun yli; auto suorakulmiona. "
-            "Keskipisteestä nuoli G suoraan alas. Alapinnasta nuoli N suoraan ylös, lyhyempi kuin G. Yläpinnan keskeltä nuoli "
-            "F kp suoraan ylös. Nuolet N ja F kp ovat yhteensä yhtä pitkät kuin G.")
+            "Keskipisteestä nuoli G suoraan alas. Alapinnasta nuoli N suoraan ylös, lyhyempi kuin G. Yläpinnasta, hieman keskikohdan "
+            "vasemmalta puolelta, nuoli F kp suoraan ylös. Nuolet N ja F kp ovat yhteensä yhtä pitkät kuin G.")
     bx, by, w, h = 300, 180, 140, 50
     ground(f, 160, 440, by + h / 2)
     d = FBD(f, 1.1, body=(bx, by, w, h), wrong="an invented upward 'centrifugal force' F_kp: nothing exerts it, and with it the forces sum to zero although the car accelerates down towards the centre")
@@ -363,8 +363,8 @@ PK_DESC = "Vuoristoradan vaunun voimakuvio, vaunu suorakulmiona. Keskipisteestä
 def _pick(name, desc, n_up=False, kp=False, v_force=False, wrong=None):
     """An option of task fy5-4-L2-08: G from the centre; the track's normal force N a push from above ending at the top
     face (the track above pushes the car down towards the centre) or, as an error, a push from below ending at the
-    bottom face as on a floor; kp adds an invented upward 'centrifugal force' F_kp from the top face; v_force draws the
-    velocity into the diagram as if it were a force (in velocity blue)."""
+    bottom face as on a floor; kp adds an invented upward 'centrifugal force' F_kp from the top face; v_force adds an
+    invented force F in the direction of motion, drawn and labelled as a force."""
     bx, by, w, h = PK_BODY
     f = Fig(f"fy54-pick-{name}", 320, desc, width=300)
     d = FBD(f, PK_S, body=PK_BODY, a_dir=None if wrong else (0, -1), wrong=wrong)
@@ -372,11 +372,8 @@ def _pick(name, desc, n_up=False, kp=False, v_force=False, wrong=None):
     if n_up: d.force("N", (0, PK_N), (bx + 30, by + h / 2), "normal", surface=0, push=True, lab=(24, 0))
     else: d.force("N", (0, -PK_N), (bx + 30, by - h / 2), "normal", surface=0, outward=(0, -1), push=True, lab=(24, 0))
     if kp: d.force("F_kp", (0, PK_G + PK_N), (bx - 30, by - h / 2), "other", tex=r"\overline{F}_\text{kp}", lab=(-40, 8))
+    if v_force: d.force("F", (PK_N, 0), (bx + w / 2, by), "other", tex=r"\overline{F}", lab=(0, -24))   # the error
     d.draw()
-    if v_force:                                                    # the error: the velocity drawn into the force diagram
-        x1, y = bx + w / 2, by                                     # like a force, but in velocity blue (it is no force)
-        f.arrow(x1, y, x1 + PK_N * PK_S, y, VELOCITY, 4, 18)
-        f.tex(x1 + PK_N * PK_S - 10, y - 26, r"\overline{v}", "middle", VELOCITY)
     return f.svg()
 
 
@@ -397,8 +394,8 @@ def pick_ylos():
 
 def pick_nopeus():
     return _pick("nopeus", PK_DESC + "Yläpuolelta tuleva tukivoima N osoittaa suoraan alaspäin ja päättyy yläpintaan; se on puolet painon pituudesta. Oikeasta "
-                 "kyljestä lähtee sininen nopeuden nuoli v vaakasuoraan oikealle, yhtä pitkänä kuin tukivoima.", v_force=True,
-                 wrong="the velocity v drawn as a force")
+                 "kyljestä lähtee voiman nuoli F vaakasuoraan oikealle, yhtä pitkänä kuin tukivoima.", v_force=True,
+                 wrong="an invented force F in the direction of motion: nothing pushes the car that way, and velocity is not a force")
 
 # --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
@@ -431,7 +428,7 @@ def _opt_sumf(fid, label, kind):
     f.path(f"M{n(ex + 14 * ux)},{n(ey + 14 * uy)} L{n(ex - 7 * uy - 2 * ux)},{n(ey + 7 * ux - 2 * uy)} L{n(ex + 7 * uy - 2 * ux)},{n(ey - 7 * ux - 2 * uy)} Z", MUTED)
     px, py = _pos(cx, cy, 0.72 * R, 25)
     if kind == "none":
-        f.tex(px, py + 36, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
+        f.tex(px - 14, py + 36, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
     else:
         dx, dy = {"in": (cx - px, cy - py), "tan": _vdir(25), "out": (px - cx, py - cy)}[kind]
         L = math.hypot(dx, dy); dx, dy = dx / L, dy / L
@@ -457,13 +454,48 @@ def opt_sumf_zero():
     return _opt_sumf("fy54-opt-zero", "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Kokonaisvoiman nuolta ei ole piirretty, ja kokonaisvoima on merkitty nollaksi.", "none")
 
 
+def ex_silmukka():
+    """Exercise L3-04: the circular vertical loop with the car at the bottom and at the top; the measured speeds as arrows to
+    one scale (5 units per m/s). No radius, no forces."""
+    f = Fig("fy54-ex-silmukka", 500, "Vuoristoradan vaunu pystysuorassa, ympyrän muotoisessa silmukassa. Vaunu on piirretty silmukan "
+            "alimpaan kohtaan ja ylimpään kohtaan, jossa se on ylösalaisin. Alhaalla nopeuden nuoli osoittaa oikealle ja nopeus on "
+            "27,2 metriä sekunnissa, ylhäällä nuoli osoittaa vasemmalle ja nopeus on 14,0 metriä sekunnissa. Alanuoli on noin "
+            "kaksi kertaa niin pitkä kuin ylänuoli.", width=460)
+    cx, cy, r = 230, 246, 150
+    f.line(10, cy + r, 450, cy + r, INK, 4, cap="round")
+    f.circle(cx, cy, r, "none", INK, 4)
+
+    def coaster(y, flip):
+        f.add(f'<g transform="translate({cx},{n(y)}) rotate({180 if flip else 0})">')
+        f.path("M-40,-12 V-26 Q-38,-36 -24,-36 H14 Q34,-34 42,-20 V-12 Z", HOT_LIGHT, INK, 2.5)
+        f.circle(-6, -44, 9, SAND_LIGHT, INK, 2)
+        f.circle(-24, -8, 7, INK); f.circle(24, -8, 7, INK)
+        f.add("</g>")
+
+    coaster(cy + r - 2, False); coaster(cy - r + 2, True)
+
+    def speed(x0, y, L, d):
+        x1 = x0 + d * L
+        f.line(x0, y, x1, y, COLD, 3)
+        f.path(f"M{n(x1 - d * 14)},{n(y - 8)} L{n(x1 + d * 1)},{n(y)} L{n(x1 - d * 14)},{n(y + 8)}", "none", COLD, 3)
+
+    speed(cx - 68, cy + r + 30, 27.2 * 5, 1)
+    f.tex(cx, cy + r + 66, r"v = 27{,}2\,\text{m/s}", "middle", COLD)
+    speed(cx + 35, 66, 14.0 * 5, -1)
+    f.tex(cx, 30, r"v = 14{,}0\,\text{m/s}", "middle", COLD)
+    f.tex(cx, cy - r + 84, r"\text{ylhäällä}", "middle")
+    f.tex(cx, cy + r - 76, r"\text{alhaalla}", "middle")
+    return f.svg()
+
+
 FIGURES = {"opt-in": opt_sumf_in, "opt-tan": opt_sumf_tan, "opt-out": opt_sumf_out, "opt-zero": opt_sumf_zero,
            "hero": hero, "muutos": muutos, "kaarre": kaarre, "kuvaaja": kuvaaja, "kuvaaja-a": kuvaaja_a, "kuvaaja-b": kuvaaja_b, "nyppyla": nyppyla, "esimerkki": esimerkki,
            "virhe": virhe, "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "malli-kiekko": malli_kiekko, "pick-alas": pick_alas, "pick-keskipako": pick_keskipako, "pick-ylos": pick_ylos,
-           "pick-nopeus": pick_nopeus}
+           "pick-nopeus": pick_nopeus, "ex-silmukka": ex_silmukka}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-silmukka": "safe: the loop of task fy5-4-L3-04 with the measured speeds; no radius, no forces",
     "opt-in": "safe: one option of Tarkistus 1 (sum of forces towards the centre), no verdict",
     "opt-tan": "safe: one option of Tarkistus 1 (sum of forces along the velocity), no verdict",
     "opt-out": "safe: one option of Tarkistus 1 (sum of forces away from the centre), no verdict",
@@ -485,5 +517,5 @@ REUSE = {
     "pick-alas": "reveals: the right option of task fy5-4-L2-08 (a roller-coaster car at the top of a loop: G and N both down)",
     "pick-keskipako": "safe: a wrong option of task fy5-4-L2-08 (an invented upward centrifugal force F_kp)",
     "pick-ylos": "safe: a wrong option of task fy5-4-L2-08 (the track's normal force drawn up as on a floor)",
-    "pick-nopeus": "safe: a wrong option of task fy5-4-L2-08 (the velocity, a blue arrow, drawn into the force diagram as if it were a force)",
+    "pick-nopeus": "safe: a wrong option of task fy5-4-L2-08 (an invented force F in the direction of motion)",
 }

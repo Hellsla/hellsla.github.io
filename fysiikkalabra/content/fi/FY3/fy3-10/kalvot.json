@@ -1,0 +1,501 @@
+{
+ "title": "Ideaali­kaasun tilan­yhtälö",
+ "calc": {
+  "ex_n": "101000*0.0050/(8.31*293.15)",
+  "ex_m": "101000*0.0050/(8.31*293.15)*4.0"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "Ainemäärä $n$ ja **mooli**",
+    "Tilanyhtälö $pV = nRT$",
+    "Paine **hiukkasten törmäyksinä**"
+   ],
+   "notes": "Miksi heliumpallo on kevyempi kuin samankokoinen ilmapallo? Palataan tähän tunnin lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Kummassa pallossa on enemmän hiukkasia?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pallot ovat yhtä suuret, ja paine ja lämpötila ovat samat.",
+     "f": false
+    },
+    {
+     "p": "**A** Heliumpallossa",
+     "f": false
+    },
+    {
+     "p": "**B** Ilmapallossa",
+     "f": false
+    },
+    {
+     "p": "**C** Yhtä monta",
+     "f": false
+    },
+    {
+     "p": "**D** Ei voi tietää laskematta hiukkasia",
+     "f": false
+    },
+    {
+     "p": "**C.** Hiukkasia on yhtä monta. Tämä voidaan päätellä punnitsemalla."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pair",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. B on tavallinen: raskaampi tuntuu sisältävän enemmän."
+  },
+  {
+   "type": "tilanne",
+   "id": "punnitus",
+   "title": "Punnitaan sama pallo neljällä kaasulla",
+   "box": "Tutki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Moolimassa $M$ on yhden moolin massa. Laske $m/M$ (keksityt esimerkkiarvot).",
+     "f": false
+    },
+    {
+     "list": [
+      "helium: $0{,}83\\,\\text{g}$, $4{,}00\\,\\text{g/mol}$",
+      "typpi: $5{,}78\\,\\text{g}$, $28{,}0\\,\\text{g/mol}$",
+      "ilma: $6{,}02\\,\\text{g}$, $29{,}0\\,\\text{g/mol}$",
+      "hiilidioksidi: $9{,}10\\,\\text{g}$, $44{,}0\\,\\text{g/mol}$"
+     ],
+     "f": false
+    },
+    {
+     "p": "$\\dfrac{m}{M}$: ${n:inq-n-He:4}$, ${n:inq-n-N2:4}$, ${n:inq-n-ilma:4}$ ja ${n:inq-n-CO2:4}\\,\\text{mol}$"
+    },
+    {
+     "p": "Sama $p$, $V$ ja $T$: **yhtä monta moolia**, kaasusta riippumatta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weigh",
+     "f": false
+    }
+   ],
+   "notes": "Massat ovat keksittyjä esimerkkiarvoja, joissa on punnituksen hajontaa (noin ±0,02 g). Pallo on punnittu ensin tyhjäksi pumpattuna."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ainemaara",
+   "title": "Ainemäärä $n$",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Ainemäärä** $n$ kertoo, montako **moolia** hiukkasia on.",
+     "f": false
+    },
+    {
+     "p": "$1\\,\\text{mol}$ on $6{,}022 \\cdot 10^{23}$ hiukkasta."
+    },
+    {
+     "math": "n = \\frac{N}{N_\\text{A}} = \\frac{m}{M}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$N$",
+       "hiukkasten lukumäärä"
+      ],
+      [
+       "$N_\\text{A}$",
+       "Avogadron vakio $6{,}022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$"
+      ],
+      [
+       "$m$",
+       "massa"
+      ],
+      [
+       "$M$",
+       "moolimassa (g/mol)"
+      ]
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/moles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "vakio",
+   "title": "Mikä luku saadaan esimerkkiarvoista?",
+   "box": "Pohdi",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Keskimääräinen ainemäärä oli $n = {n:inq-n-ka:4}\\,\\text{mol}$. Laske osamäärä $pV/(nT)$.",
+     "f": false
+    },
+    {
+     "math": "\\frac{pV}{nT} = \\frac{101\\,000\\,\\text{Pa} \\cdot 0{,}00500\\,\\text{m}^3}{{n:inq-n-ka:4}\\,\\text{mol} \\cdot 293{,}15\\,\\text{K}}"
+    },
+    {
+     "math": "\\frac{pV}{nT} \\approx {n:inq-R:2}\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}"
+    },
+    {
+     "p": "$n$ oli kaikilla kaasuilla lähes sama, joten myös tämä luku on **sama kaikille**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/flask-r",
+     "f": false
+    }
+   ],
+   "notes": "Yksikkö: Pa · m³ = J. Tarkat mittaukset antavat arvon 8,31."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tilanyhtalo",
+   "title": "Ideaalikaasun tilanyhtälö",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "pV = nRT",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$p$",
+       "absoluuttinen paine (Pa)"
+      ],
+      [
+       "$V$",
+       "tilavuus ($\\text{m}^3$)"
+      ],
+      [
+       "$n$",
+       "ainemäärä (mol)"
+      ],
+      [
+       "$T$",
+       "kelvinlämpötila (K)"
+      ]
+     ]
+    },
+    {
+     "p": "Moolinen kaasuvakio $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$"
+    },
+    {
+     "p": "$T$ aina kelvineinä: lukuarvoon $\\theta$ lisätään $273{,}15$."
+    },
+    {
+     "p": "Toimii, kun paine ei ole kovin suuri eikä lämpötila kovin matala."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermo",
+     "f": false
+    }
+   ],
+   "notes": "Kaasun laatu ei näy yhtälössä."
+  },
+  {
+   "type": "tilanne",
+   "id": "malli",
+   "title": "Mistä kaasun paine syntyy?",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Ideaalikaasu** on malli: hiukkaset ovat pistemäisiä ja vuorovaikuttavat vain törmätessään.",
+     "f": false
+    },
+    {
+     "p": "Paine syntyy **törmäyksistä seinämiin**.",
+     "f": "g1"
+    },
+    {
+     "p": "Kelvinlämpötila on verrannollinen hiukkasten **keskimääräiseen liike-energiaan**."
+    },
+    {
+     "p": "Malli pettää suurissa paineissa ja matalissa lämpötiloissa: kaasu alkaa tiivistyä nesteeksi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-paine",
+   "title": "Mikä muutos ei kaksinkertaista painetta?",
+   "box": "Ennusta",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Muut suureet pysyvät samoina.",
+     "f": false
+    },
+    {
+     "p": "**A** Hiukkasmäärä kaksinkertaistetaan.",
+     "f": false
+    },
+    {
+     "p": "**B** Kelvinlämpötila kaksinkertaistetaan.",
+     "f": false
+    },
+    {
+     "p": "**C** Tilavuus puolitetaan.",
+     "f": false
+    },
+    {
+     "p": "**D** Lämpötila nostetaan $20\\,{}^\\circ\\text{C} \\rightarrow 40\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**D.** Kelvineinä $293\\,\\text{K} \\rightarrow 313\\,\\text{K}$: paine kasvaa vain noin ${n:inq-c2-prosentti:1}\\,\\%$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cyl-base",
+     "f": false
+    }
+   ],
+   "notes": "Anna parien perustella hiukkasten törmäysten avulla ja vasta sitten yhtälöllä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "verrannollisuus",
+   "title": "Mistä paine riippuu?",
+   "left": [
+    {
+     "math": "p = \\frac{nRT}{V}, \\quad p \\propto \\frac{NT}{V}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Paine kaksinkertaistuu, kun $N$ tai $T$ kaksinkertaistuu tai $V$ puolittuu (muut samoina)."
+    },
+    {
+     "p": "Kun **kaasun määrä ei muutu**:"
+    },
+    {
+     "math": "\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/factors",
+     "f": false
+    }
+   ],
+   "notes": "Vakioimalla yksi suure saadaan edellisen luvun kaasulait."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksi-muutosta",
+   "title": "$T$ ja $V$ kaksinkertaistuvat. Entä paine?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kaasun määrä pysyy samana.",
+     "f": false
+    },
+    {
+     "math": "p_2 = p_1 \\cdot \\frac{V_1}{V_2} \\cdot \\frac{T_2}{T_1}"
+    },
+    {
+     "math": "p_2 = p_1 \\cdot \\frac{1}{2} \\cdot 2 = p_1"
+    },
+    {
+     "p": "**Paine ei muutu.** Hiukkaset osuvat kovempaa, mutta seinämään osutaan harvemmin."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cyl-pair",
+     "f": false
+    }
+   ],
+   "notes": "Ensin oma vastaus, sitten paljastus vaihe kerrallaan."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Muuta hiukkasten määrää, lämpötilaa ja tilavuutta."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "pen": false,
+   "title": "Juhlapallo",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Juhlapallo täytetään heliumilla, kunnes sen tilavuus on $5{,}0\\,\\text{L}$. Paine on $101\\,\\text{kPa}$ ja lämpötila $20\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka monta moolia heliumia pallossa on?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on heliumin massa? ${M = 4{,}0\\,\\text{g/mol}}$",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/party",
+     "f": false
+    }
+   ],
+   "notes": "Oppilaat yrittävät ensin itse. Muistuta yksikkömuunnoksista vasta, jos joku kysyy."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Ratkaisu: juhlapallo",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$V = 0{,}0050\\,\\text{m}^3$, $p = 101\\,000\\,\\text{Pa}$, $T = 293{,}15\\,\\text{K}$",
+     "f": false
+    },
+    {
+     "h": "a) Helium käyttäytyy kuin ideaalikaasu: $pV = nRT$"
+    },
+    {
+     "math": "n = \\frac{pV}{RT} = \\frac{101\\,000\\,\\text{Pa} \\cdot 0{,}0050\\,\\text{m}^3}{8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}} \\cdot 293{,}15\\,\\text{K}}"
+    },
+    {
+     "math": "n = {n:ex_n:4}\\,\\text{mol}"
+    },
+    {
+     "h": "b) Massa ainemäärästä: $n = m/M$"
+    },
+    {
+     "math": "m = nM = {n:ex_n:4}\\,\\text{mol} \\cdot 4{,}0\\,\\tfrac{\\text{g}}{\\text{mol}}"
+    },
+    {
+     "answer": "$n \\approx {n:ex_n:2}\\,\\text{mol}$ ja $m \\approx {n:ex_m:2}\\,\\text{g}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/party-2",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: huoneenlämmössä ja normaalipaineessa mooli vie noin 24 L, joten 5,0 L on noin 0,21 mol. Kaksi merkitsevää numeroa (V ja M)."
+  },
+  {
+   "type": "tilanne",
+   "id": "virheet",
+   "title": "Kolme tavallista virhettä",
+   "box": "Varo",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Celsiusasteet.** $0\\,{}^\\circ\\text{C}$ antaisi paineeksi nollan, vaikka kaasulla on painetta.",
+     "f": "a"
+    },
+    {
+     "p": "**Sekayksiköt.** kPa ja $\\text{m}^3$, tai Pa ja litrat: tulos on tuhatkertaisesti väärä.",
+     "f": "b"
+    },
+    {
+     "p": "**”Raskasta kaasua mahtuu vähemmän.”** $n$ riippuu vain paineesta, tilavuudesta ja lämpötilasta.",
+     "f": "c"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pair-n",
+     "f": false
+    }
+   ],
+   "notes": "Varminta: Pa, m³ ja K. Myös kPa ja litra yhdessä antavat jouleja."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuumailma",
+   "title": "Poltin lämmittää ilmaa. Mitä kuvun sisällä tapahtuu?",
+   "box": "Sovellus",
+   "left": [
+    {
+     "p": "Pallon suu on auki: paine pysyy lähes ulkoilman paineena. Kuvun tilavuus ei juuri muutu.",
+     "f": false
+    },
+    {
+     "math": "n = \\frac{pV}{RT}"
+    },
+    {
+     "p": "$T$ kasvaa, joten $n$ **pienenee**: ilmaa virtaa ulos, ja kuvussa on vähemmän ilmaa."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/hot-air-balloon-burner.webp",
+     "alt": "Kuumailmapallon poltin lämmittää kuvun sisällä olevaa ilmaa.",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin, mitkä suureista p, V, n ja T pysyvät samoina."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteenveto",
+   "title": "Miksi heliumpallo on kevyempi?",
+   "box": "Yhteenveto",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "pV = nRT",
+     "main": true
+    },
+    {
+     "p": "Sama $p$, $V$ ja $T$: **sama ainemäärä** $n$."
+    },
+    {
+     "p": "$m = nM$: heliumhiukkaset ovat **kevyempiä**, niitä ei ole vähemmän."
+    },
+    {
+     "p": "Paine tulee törmäyksistä: $p \\propto NT/V$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/title",
+     "f": false
+    }
+   ],
+   "notes": "Lopuksi: jokainen vastaa otsikon kysymykseen parille ennen paljastusta."
+  }
+ ]
+}

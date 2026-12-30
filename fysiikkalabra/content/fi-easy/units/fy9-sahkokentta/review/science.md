@@ -1,31 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: 137acf5ff5ff7a9c
 
-Full review (round 2): only `unit.json` `key_concepts` "potentiaali" changed after round 1 (my Blocking item 1). I re-checked what that change touches and re-read all five key concepts. The round-1 numeric recomputation still holds because nothing else changed.
+Delta review of the changed texts, rubric lines and hints of the Sovella tasks s1, s3, s4, s5, s6, s7 and s8, the answer key of s8 c and the description of the s3 graph (plain Finnish); round 2: the "Kysytty"/"Find" lines of s4 b, s4 c and s8 d; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. (carried from round 1) The kartta figure, row "kondensaattorin energia", writes $E = \tfrac12 CU^2$. The formula section uses $W$, and $E$ is the field strength. Use $W$.
-2. (carried) s4 b: $12\,\text{kV}$ is an RMS value. The peak is about $16\,\text{kV}$, which gives about $5\,\text{mm}$ in the uniform-field model. One clause naming the RMS value would do.
-3. (carried) Ydinajatus, "Siksi varausta on vain noin $0{,}9\,\mu\text{C}$": the definition sentence now sits between the cause and "Siksi". This is optional.
-4. The potentiaali card writes $E_\text{p} = qV$, but the formula section uses $V = E_\text{p}/Q$ with $Q$. The physics is the same, so this is only a symbol choice.
+None.
 
 ## Checked
-- The potentiaali card now reads "Kertoo, kuinka paljon sähköistä potentiaalienergiaa varauksella on yhtä varausyksikköä kohti: $E_\text{p} = qV$." This is correct (potential energy per unit charge). It agrees with unit.md's "sähköinen potentiaalienergia", with the description and contribution ("sähköinen potentiaalienergia ja potentiaali"), with Ydinajatus's "potentiaalienergiaksi" and with the inquiry solutions. "Kahden kohdan potentiaalien erotus on niiden välinen jännite" agrees with $U_{AB} = V_A - V_B$.
-- Re-read of the other key concepts:
-  - sähkökenttä: $\overline{F} = q\overline{E}$, and the force on a positive charge points along the field.
-  - kapasitanssi: $C = Q/U$, unit farad.
-  - kondensaattori: energy stored in the field between the plates, $W = \tfrac12 CU^2$.
-  - läpilyöntilujuus: about $3\,\text{MV/m}$ for air.
-  
-  All five are correct and consistent with the theory and the tasks. No guardrail is broken.
-- Round 1 (unchanged text):
-  - All 80 values were recomputed in one script and agree.
-  - Every choice item has exactly one correct option, and the distractor feedback is right.
-  - The rubric points add up (8 tasks, 125 points).
-  - The s1 force diagram is right.
-  - Significant figures and safe-side rounding are right.
-  - The scope is FY4/FY6.
-- `units.py hash` gave 9731f3837d290bba at the start and at the end.
+- s1: point-charge model now stated as given. Own values: 0.493 mN, 18.74 nC, 1.17 · 10¹¹ electrons per ball; exact d = 6.354 cm, so 6.4 cm is right beside the approximation 6.3 cm.
+- s3 a: C · d = 375, 390, 398, 420, 436, 465, 492 pF·mm, growing throughout; ratios 0.531, 0.548, 0.586. Hint, rubric, solution and graph description agree; no limit value is claimed.
+- s3 c: 354.0 pF·mm / 0.0400 m² = 8.85 · 10⁻¹² F/m, rounded 8.9; own least-squares line 353.7 pF·mm gives 8.84, so 8.8 is rightly accepted. Field: 8.8, 8.85, 8.9 and 8.9e-12 F/m accepted, 9.3 not. No ±0.3 left.
+- s4 b: 20 kV/√3 = 11.5 kV ≈ 12 kV, d = 4.0 mm; peak 17.0 kV gives 5.7 ≈ 6 mm. "Certain" is gone; model and effective value are named. s4 a: 1.5 mV.
+- s5 b: 0.989 W, 16.5 %; report 21.35 %. The light intensity was assumed, so "not sufficiently justified" is the right conclusion.
+- s6 c: 349.1 m/s, 5.64 kg, 0.87 % of the mass, 76 kg for the chemical engine. A slow spiral outwards does lower the orbital speed.
+- s7 a common error: 250/5.0 = 50 V/cm = 5.0 kV/m.
+- s8 c: 3.8 V / 0.030 A = 126.7 Ω. Field (key 128.3 ± 2.8 %): 125 (curve read as 2.25 V), 126.7, 127 and 130 accepted; 122 and 124 "close", 200 wrong. s8 d: the series-resistor question matches the rubric.
+- Every changed plain Finnish sentence was read against the Finnish: same claims, conditions and numbers (numbers of solutions and tasks also compared by script).
+- Round 2: only these three lines changed since round 1. They now name the safe-distance question (s4 b), where to report the damage (s4 c; resolves the round 1 polish item) and why the LED needs a series resistor (s8 d). Each is asked, answered in the model answer and scored in the rubric. Same in all three languages.

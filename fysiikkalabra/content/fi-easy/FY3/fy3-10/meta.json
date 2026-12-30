@@ -43,5 +43,12 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-boylen-laki": "Kun kaasun määrä ja lämpötila pysyvät samoina, $pV$ ei muutu.",
+    "card:fy3-isobaarinen-muutos": "Kun paine ja määrä eivät muutu, $V$ on suoraan verrannollinen kelvinlämpötilaan.",
+    "card:fy3-kaasun-paine": "Kaasun paine syntyy, kun hiukkaset törmäävät seinämiin.",
+    "card:fy3-kelvinasteikko": "Kelvinlämpötila on $T = \\theta + 273{,}15\\,\\text{K}$. Tässä $\\theta$ on celsiusasteina.",
+    "math:potenssit": "Kun jaat kymmenpotensseja, vähennä eksponentit: $10^{23} : 10^{21} = 10^{2}$."
+  }
 }

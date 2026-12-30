@@ -4,7 +4,7 @@
 **Principle:** When a charge moves through a potential difference $U$, the electric field does the work $qU$. The proton is positive and travels from the positive plate to the negative one, that is, toward a lower potential, so the work is positive.
 **Formula:** $W = qU$, where $q = e$, so $W = eU$
 **Conversions:** Not needed: $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
-**Substitution:** $W = 1.602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3.845 \cdot 10^{-17}\,\text{J}$
+**Substitution:** $W = 1.602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3.8448 \cdot 10^{-17}\,\text{J}$
 **Answer:** $3.84 \cdot 10^{-17}\,\text{J}$, three significant figures like the voltage $240\,\text{V}$.
 **Reasonableness:** In electronvolts the work is $240\,\text{eV}$, and $$\begin{aligned} &240 \cdot 1.6 \cdot 10^{-19}\,\text{J} \\ &\approx 3.8 \cdot 10^{-17}\,\text{J} \end{aligned}$$. The energy of one particle is a very small number of joules, as it should be.
 
@@ -163,12 +163,10 @@ The voltage is neither zero nor negative, and the field is unchanged, because mo
 The measurement scatter evens out when a line is fitted to all the points by the least-squares method and $E$ is read from the slope of the line.
 
 The voltage is the potential at the positive plate, that is, $U = Ed$.
-**Reading the table:** The points rise steadily and are close to a line, but not exactly on it. The slope of the fitted line through the origin is $k = \dfrac{\sum x V}{\sum x^2}$.
+**Reading the table:** The points rise steadily and are close to a line, but not exactly on it. A point is read from the drawn line, for example $(5.0\,\text{cm};\ 25.1\,\text{V})$, so $k = 25.1\,\text{V} : 5.0\,\text{cm} = 5.02\,\text{V/cm}$. The calculator's fit gives $5.013\,\text{V/cm}$.
 **Formula:** $E = k$ and $U = Ed$
 **Conversions:** $1\,\text{V/cm} = 1\,\text{V} : 0.01\,\text{m} = 100\,\text{V/m}$ and $d = 6.0\,\text{cm} = 0.060\,\text{m}$.
-**Substitution:** The sum $$\begin{aligned} \sum x^2 &= 1.0^2 + 2.0^2 + 3.0^2 \\ &+ 4.0^2 + 5.0^2 \\ &= 55.0\,\text{cm}^2 \end{aligned}$$ and the sum $$\begin{aligned} \sum xV &= 5.2 + 19.4 + 46.2 \\ &+ 78.4 + 126.5 \\ &= 275.7\,\text{V}\cdot\text{cm} \end{aligned}$$.
-
-The slope is $$\begin{aligned} k &= 275.7 : 55.0 \\ &= 5.013\,\text{V/cm} \end{aligned}$$, so $E = 5.013\,\text{V/cm} = 501\,\text{V/m}$ and $U = Ed = 501\,\text{V/m} \cdot 0.060\,\text{m} = 30.1\,\text{V}$
+**Substitution:** $k = 5.013\,\text{V/cm}$, so $E = 5.013\,\text{V/cm} = 501\,\text{V/m}$ and $U = Ed = 501\,\text{V/m} \cdot 0.060\,\text{m} = 30.1\,\text{V}$
 **Answer:** a) $E \approx 5.0 \cdot 10^{2}\,\text{V/m}$; b) $U \approx 30\,\text{V}$ ($30.1\,\text{V}$ in the box), two significant figures like the plate separation $6.0\,\text{cm}$.
 **Reasonableness:** At $5.0\,\text{cm}$ the fitted line gives $25.1\,\text{V}$, which is close to the measured $25.3\,\text{V}$, and at $6.0\,\text{cm}$ it gives $30.1\,\text{V}$. The potential of the positive plate is equal to the voltage $U$, because the zero point is at the negative plate.
 

@@ -8,8 +8,8 @@ from figstyle import Fig as HouseFig
 def forcemeter():
     f = Fig("fy31-meter", 410, "Voimamittari, periaatekuva, ei mittakaavassa. Kaksi samanlaista jousta ripustettu "
             "telineeseen: vasemmanpuoleiseen on ripustettu kappale, jonka massa on m, oikeanpuoleiseen kaksi samanlaista "
-            "kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Kunkin kappaleen paino G on "
-            "alaspäin osoittava nuoli.")
+            "kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Alaspäin osoittava nuoli on vasemmalla kappaleen paino G "
+            "ja oikealla kahden kappaleen yhteinen paino 2G, kaksi kertaa niin pitkä.")
     f.defs_add('<pattern id="fy31-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
                f'<line x1="0" y1="0" x2="0" y2="10" stroke="{MUTED}" stroke-width="2"/></pattern>')
     f.rect(60, 20, 420, 16, "url(#fy31-hatch)")
@@ -47,7 +47,7 @@ def forcemeter():
 
 def force_extension():
     f = Fig("fy31-graph", 330, "Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on "
-            "0–11 N. Mittauspisteet 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm ovat samalla origon kautta "
+            "0–11 N. Pisteet 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm ovat samalla origon kautta "
             "kulkevalla suoralla; katkoviivat näyttävät pisteiden arvot akseleilla.")
     ax = Axes(f, (92, 290), (478, 70), x=(0, 11), y=(0, 5), xticks=[2.5, 5, 7.5, 10], yticks=[1, 2, 3, 4],
               xlabel=r"F\ (\text{N})", ylabel=r"x\ (\text{cm})",

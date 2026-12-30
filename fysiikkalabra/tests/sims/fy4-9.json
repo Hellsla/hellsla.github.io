@@ -155,5 +155,19 @@
     "expected": 1,
     "tol": 0,
     "note": "changing a control resets the run and clears the measured values"
+  },
+  {
+    "setup": "(() => { document.getElementById('sim-root').style.width='360px'; document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.m.input.value='1'; a.v1.input.value='2'; a.puskuri.input.value='kova'; a.tormays.input.value='kimpoaa'; for (const k of ['m', 'v1', 'puskuri', 'tormays']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); }  const s=document.querySelectorAll('#sim-root select')[3]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+    "expr": "(() => { const S=window.simState; return S.done && S.tipMin>=4 ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "phone, 1 kg at 2 m/s bouncing off: the velocity and momentum arrows stay inside the picture"
+  },
+  {
+    "setup": "(() => { document.getElementById('sim-root').style.width='360px'; document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.m.input.value='2'; a.v1.input.value='2'; a.puskuri.input.value='kova'; a.tormays.input.value='kimpoaa'; for (const k of ['m', 'v1', 'puskuri', 'tormays']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); }  const s=document.querySelectorAll('#sim-root select')[3]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+    "expr": "(() => { const S=window.simState; return S.done && S.tipMin>=4 ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "phone, 2 kg at 2 m/s bouncing off: the velocity and momentum arrows stay inside the picture"
   }
 ]

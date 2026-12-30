@@ -7,7 +7,7 @@ languages that have it. build.py renders each course to <CODE>.html beside the m
 the front page's own section after the national modules; nothing else names a course.
 
 A course's fields (all texts in the language of the file):
-  title, subtitle, school, status        required; status "planning" = the teacher's working version, shown as such
+  title, subtitle, school, status        required; status "planning" = the teacher's working version, "pilot" = a pilot in development (81.2 B1), shown as such
   description                            required, one paragraph
   goals, themes                          lists of one line each (goals complete "Opintojaksolla opit …")
   modes                                  [{title, text}]: how much guidance the investigations give
@@ -52,9 +52,12 @@ A course's fields (all texts in the language of the file):
                                          (green) and this short title after it on the front page, like Ahjo's rows
                                          (LUMA-tutor, Kilparobotiikka; teacher 2026-11-12)
   hidden                                 optional: true keeps the course off the site (no front-page tile, no course page) while
-                                         its units are written; load(registry=True) and units.py still see it (CSI, 81.1)
+                                         its units are written; load(registry=True) and units.py still see it
   theme                                  optional: "kiviruukki" = the page in Kiviruukin lukio's colours and fonts with
-                                         the header symbol in them, like the Ahjo pages (Kilparobotiikka, teacher 2026-11-08)
+                                         the header symbol in them, like the Ahjo pages (Kilparobotiikka, teacher 2026-11-08);
+                                         "csi" = the Kiviruukki CSI course's graphite, navy and teal (templates/site.css "csi-theme", 81.2 B1)
+  chapters[].hidden                      optional: true keeps a chapter (a technical one, the CSI zero test) off the course page;
+                                         units.py still needs the unit in a chapter
   pathway                                investigation ids in the course's order; the course page lists its published
                                          investigations in this order, any others after them by title
   python scripts/local_courses.py        validate the registry (also run by build.py and test_home.py)
@@ -66,7 +69,7 @@ import i18n
 import jaksot
 
 REGISTRY = "local-courses.json"
-STATUSES = ("planning", "building", "ready")        # add one (and its lang key site.local_status_<status>) when a course needs it; "ready" shows no status box (teacher 2026-11-01)
+STATUSES = ("planning", "pilot", "building", "ready")        # add one (and its lang key site.local_status_<status>) when a course needs it; "ready" shows no status box (teacher 2026-11-01)
 TEXT_FIELDS = ("title", "subtitle", "school", "description")
 esc = lambda s: _h.escape(str(s), quote=True)
 
@@ -80,6 +83,7 @@ def order(code):
     """Sort key of a course code: its letters, then its number as a number (FY9 < FY10 < FY14); the courses without a
     number (UNNUMBERED) after them in the teacher's order."""
     if code in UNNUMBERED: return ("~", UNNUMBERED.index(code))
+    if code == "CSI": return ("FY", 14.5)   # right after FY14, before the other courses (teacher 2026-12-13: the CSI tile after the FY courses)
     m = re.fullmatch(r"([A-Za-z]*)(\d*)", code)
     return (m.group(1), int(m.group(2) or 0)) if m else ("~~" + code, 0)
 
@@ -94,6 +98,12 @@ def label(code):
 # pages, tiles and links are Ahjo's own (scripts/ahjo.py, ahjo.json), so load() leaves them out and nothing builds
 # AHJO1.html or a second tile; load(registry=True) and validate() see them.
 AHJO_CODES = ("AHJO1", "AHJO2", "DRONELABRA")
+
+
+def tiled(c):
+    """Whether the front page has a tile for the course: a course whose chapters are all hidden has none yet (CSI until its
+    first visible chapter; its course page is still built). A course without chapters keeps its tile."""
+    return not c.get("chapters") or any(not ch.get("hidden") for ch in c["chapters"])
 
 
 def load(lang=i18n.SOURCE, registry=False):
@@ -153,7 +163,7 @@ def validate(curriculum):
             elif not (ROOT / "assets" / ph["src"]).is_file(): errs.append(f"{REGISTRY} {code}: photos[{i}] {ph['src']} is not in assets/")
         if c.get("road"):
             errs += road_errors(code, c)
-        if c.get("theme") not in (None, "kiviruukki"): errs.append(f"{REGISTRY} {code}: theme {c['theme']!r} is not 'kiviruukki'")
+        if c.get("theme") not in (None, "kiviruukki", "csi"): errs.append(f"{REGISTRY} {code}: theme {c['theme']!r} is not 'kiviruukki' or 'csi'")
         for f in ("modes", "report"):
             errs += [f"{REGISTRY} {code}: {f}[{i}] needs title and text" for i, x in enumerate(c.get(f, [])) if not (x.get("title") and x.get("text"))]
     from module_icons import ICONS
@@ -320,7 +330,7 @@ def donut_html(T):
     return (f'<section class="fy9-donut" aria-labelledby="fy9-donut-h"><h3 id="fy9-donut-h">{T("coach.donut_title")}</h3><div class="fy9-donut-row">'
             f'<svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="{esc(alt)}" focusable="false">{arcs}'
             f'<text x="60" y="59" text-anchor="middle" class="fy9-d-n">{tot}</text><text x="60" y="73" text-anchor="middle" class="fy9-d-t">{T("coach.donut_n")}</text></svg>'
-            f'<ul class="fy9-legend">{legend}</ul></div><p class="fy9-src">{T("coach.donut_src")}</p></section>')
+            f'<ul class="fy9-legend">{legend}</ul></div><p class="fy9-src">{T("coach.donut_src")}</p><p class="fy9-src fy9-note">{T("coach.donut_note")}</p></section>')
 
 
 def topics_html(c, T, hrefs, lang_attr):
@@ -381,7 +391,8 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
             out += "".join(f'<p class="unavailable" id="unavailable-{u["id"]}" role="note" tabindex="-1">{T("site.unavailable_note", title=esc(u["title"]))}</p>'
                            for ch in c["chapters"] for u in ch["units"] if hrefs.get(u["id"], (T.lang,))[0] != T.lang)
         return out + about_html(c, T, chapters, published)
-    if c.get("chapters"):                # the course's chapters and their units (scripts/units.py) as cards (scripts/cardgrid.py,
+    shown = [(i, ch) for i, ch in enumerate(c.get("chapters", []), 1) if not ch.get("hidden")]   # a hidden chapter (the CSI zero test) is not on the page
+    if shown:                            # the course's chapters and their units (scripts/units.py) as cards (scripts/cardgrid.py,
         import cardgrid, units           # teacher 2026-11-04): a section per chapter with its question, a card per unit with
         hrefs = {u: (ul, href) for u, ul, href in course_units}   # its opening illustration and question; a unit still coming is dashed
         lang_attr = f' lang="{c["language"]}"' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else ""
@@ -391,7 +402,7 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
                 + ("" if c.get("coach") else f'<p class="section-lead">{T("units.chapters_lead")}</p>'      # FY9 (work queue 40.3): no lead paragraphs under the heading
                    + (f'<p class="section-lead local-overview">{esc(c["overview"])}</p>' if c.get("overview") else "")))
         items = ""
-        for i, ch in enumerate(c["chapters"], 1):
+        for i, ch in shown:
             # the course's chapter on a row of its own over its units, with their count (teacher 2026-11-10; the heading
             # only, no question under it, teacher 2026-11-08)
             items += cardgrid.theme_row(f'{i} · {esc(ch["title"])}', T.count("units.row_units", len(ch["units"])), h_attrs=lang_attr,

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0006451fe6b8af50
+CONTENT-HASH: 40196fbe310db2ff
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md — a rewritten Kaava step runs several equations in one paragraph; it reads fine, splitting is optional.
+(none)
 
 ## Checked
-- Delta (solutions.md Kaava rewrite, SigmaF = ma per axis). Opened at 1280 px in content/fi-easy/FY4/fy4-5/review/shots/: fy4-5-open-exercises-L3-1280-3.png, fy4-5-open-exercises-L3-1280-10.png. Other hunks read from the diff.
-- Principle, derived formula, then substitution; formulas render cleanly, nothing clipped, layout intact. Hash unchanged at the end.
+- Delta at 1280 px: contact-7, contact-8, open-exercises-L2-1280-11 (6-17 Voimakuvio sentence and diagram), open-exercises-L3-1280-7 (6-21 d) answer).
+- Both changed sentences read naturally; maths renders; nothing clipped. 390 px not re-captured for this wording-only change.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

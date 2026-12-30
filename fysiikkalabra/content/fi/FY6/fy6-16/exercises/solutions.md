@@ -11,7 +11,7 @@
 ## fy6-16-L1-02
 **Annettu:** jännite $U = 230\,\text{V}$, latausvirta $I = 8{,}0\,\text{A}$
 **Kysytty:** verkosta otettu latausteho $P$ kilowatteina
-**Periaate:** Pistorasia käyttää yhtä vaihetta, joten teho on jännite kertaa virta kuten minkä tahansa yksivaiheisen laitteen teho. Verkkojännite $230\,\text{V}$ on vaihtojännitteen tehollinen arvo. Latauslaitteen tehokerroin oletetaan likimain yhdeksi, joten teho lasketaan kuten tasajännitteellä.
+**Periaate:** Pistorasia käyttää yhtä vaihetta, joten teho on jännite kertaa virta kuten minkä tahansa yksivaiheisen laitteen teho. Verkkojännite $230\,\text{V}$ on vaihtojännitettä, ja latauslaitteen teho lasketaan sillä kuten tasajännitteellä.
 **Kaava:** $P = UI$
 **Muunnokset:** Tulos watteina muunnetaan kilowateiksi: $1\,\text{W} = 0{,}001\,\text{kW}$.
 **Sijoitus:** $P = 230\,\text{V} \cdot 8{,}0\,\text{A} = 1840\,\text{W} \approx 1{,}8\,\text{kW}$
@@ -114,7 +114,7 @@
 **Kysytty:** pienin vakiovirta $I$ yhdessä vaihejohtimessa
 **Periaate:** Verkosta pitää ottaa akkuun menevä energia jaettuna hyötysuhteella, ja se pitää ottaa käytettävissä olevassa ajassa, joten teho on vähintään energia jaettuna ajalla. Kolmivaiheisen aseman teho on $P = 3UI$, kun jokaisessa vaiheessa on sama virta.
 **Kaava:** $$\begin{aligned} \eta &= \dfrac{W_\text{akku}}{W_\text{verkko}} \\ W_\text{verkko} &= Pt \\ P &= 3UI \\ W_\text{akku} &= 3\eta U I t \\ I &= \dfrac{W_\text{akku}}{3 \eta U t} \end{aligned}$$
-**Muunnokset:** $t = 7.00 - 22.00 = 9{,}0\,\text{h}$; $W_\text{akku} = 40\,\text{kWh} = 40\,000\,\text{Wh}$, jotta tulos saadaan ampeereina; $\eta = 0{,}90$
+**Muunnokset:** kello $22.00\text{–}7.00$ on $t = 2{,}0\,\text{h} + 7{,}0\,\text{h} = 9{,}0\,\text{h}$; $W_\text{akku} = 40\,\text{kWh} = 40\,000\,\text{Wh}$, jotta tulos saadaan ampeereina; $\eta = 0{,}90$
 **Sijoitus:** $I = \dfrac{40\,000\,\text{Wh}}{3 \cdot 0{,}90 \cdot 230\,\text{V} \cdot 9{,}0\,\text{h}} = \dfrac{40\,000\,\text{Wh}}{5589\,\text{Vh}} = 7{,}157\,\text{A}$
 **Vastaus:** $7{,}2\,\text{A}$, kaksi merkitsevää numeroa kuten energiassa $40\,\text{kWh}$ ja hyötysuhteessa $90\,\%$. Virran on oltava vähintään laskettu arvo, joten raja-arvo pyöristetään ylöspäin.
 **Järkevyys:** Verkosta otetaan $40\,\text{kWh} : 0{,}90 \approx 44\,\text{kWh}$, mikä yhdeksässä tunnissa vaatii noin $4{,}9\,\text{kW}$; $4900\,\text{W} : 690\,\text{V} \approx 7\,\text{A}$. Virta on alle puolet aseman $16\,\text{A}$:stä, joten hidas yölataus jättää tilaa saunalle ja muille kuormille.
@@ -156,11 +156,11 @@ Esimerkiksi $11\,\text{kW}$:n asema siirtää tunnissa $11\,\text{kWh}$.
 **Annettu:** talon teho tunneittain taulukosta, pääsulakkeet $3 \cdot 25\,\text{A}$, $U = 230\,\text{V}$, kolmivaiheinen asema
 **Kysytty:** a) huipputeho ja sen aika, b) aseman suurin latausteho $P_\text{a}$ huipun aikana kilowatteina, c) milloin $11\,\text{kW}$ sallitaan
 **Periaate:** Pääsulake rajoittaa jokaisen vaihejohtimen virtaa, ja kuormat jakautuvat tasan vaiheille, joten koko talon teho voi olla enintään $3UI_\text{p}$. Talon ja aseman tehot lasketaan yhteen, ja asemalle jää se, mitä talo ei käytä.
-**Kuvaajan lukeminen:** Taulukosta suurin teho on $6{,}8\,\text{kW}$ kello $19\text{–}20$.
+**Taulukon lukeminen:** Taulukosta suurin teho on $6{,}8\,\text{kW}$ kello $19\text{–}20$.
 **Kaava:** $$\begin{aligned} P_\text{max} &= 3UI_\text{p} \\ P_\text{talo} + P_\text{a} &\le P_\text{max} \\ P_\text{a} &= 3UI_\text{p} - P_\text{talo} \end{aligned}$$, missä $I_\text{p} = 25\,\text{A}$
 **Muunnokset:** $3UI_\text{p}$ lasketaan watteina ja muunnetaan kilowateiksi: $17\,250\,\text{W} = 17{,}25\,\text{kW}$.
 **Sijoitus:** $P_\text{max} = 3 \cdot 230\,\text{V} \cdot 25\,\text{A} = 17\,250\,\text{W} = 17{,}25\,\text{kW}$, joten $P_\text{a} = 17{,}25\,\text{kW} - 6{,}8\,\text{kW} = 10{,}45\,\text{kW}$
-**Vastaus:** Vastauslaatikkoon $10{,}4\,\text{kW}$, yksi desimaali kuten taulukon tehoissa. Teho saa olla enintään $10{,}45\,\text{kW}$, joten raja-arvo pyöristetään alaspäin. a) Huipputeho on kello $19\text{–}20$.
+**Vastaus:** Vastauslaatikkoon $10{,}4\,\text{kW}$, yksi desimaali kuten taulukon tehoissa. Teho saa olla enintään $10{,}45\,\text{kW}$, joten raja-arvo pyöristetään alaspäin. a) Huipputeho on $6{,}8\,\text{kW}$ kello $19\text{–}20$.
 
 b) Aseman teho saa olla huipun aikana enintään $10{,}4\,\text{kW}$.
 
@@ -189,7 +189,7 @@ b) Oikea latausaika on $5{,}3\,\text{h}$.
 **Kaava:** $$\begin{aligned} W_i &= \Delta t \cdot \dfrac{P_i + P_{i+1}}{2} \\ W_\text{verkko} &= \sum W_i \\ W_\text{verkko} &= \Delta t \Bigl(\dfrac{P_\text{alku} + P_\text{loppu}}{2} \\ &\qquad + \sum P_\text{väli}\Bigr) \\ P_\text{ka} &= \dfrac{W_\text{verkko}}{t} \end{aligned}$$, missä $P_\text{alku}$ ja $P_\text{loppu}$ ovat ensimmäinen ja viimeinen teho ja $P_\text{väli}$ välissä olevat tehot
 **Muunnokset:** Ei tarvita: kilowatit kertaa tunnit antaa kilowattitunnit.
 **Sijoitus:** Välitehojen summa on $$\begin{aligned} &11{,}0 + 10{,}8 + 8{,}7 + 5{,}9 + 3{,}1 \\ &= 39{,}5\,\text{kW} \end{aligned}$$ ja päätepisteiden keskiarvo $(11{,}0 + 1{,}4) : 2 = 6{,}2\,\text{kW}$, joten $$\begin{aligned} W_\text{verkko} &= 0{,}5\,\text{h} \\ &\cdot (6{,}2\,\text{kW} + 39{,}5\,\text{kW}) \\ &= 22{,}85\,\text{kWh} \end{aligned}$$ ja $P_\text{ka} = \dfrac{22{,}85\,\text{kWh}}{3{,}0\,\text{h}} = 7{,}617\,\text{kW}$
-**Vastaus:** Vastauslaatikkoon $23\,\text{kWh}$, kaksi merkitsevää numeroa kuten tehoissa. a) Verkosta otettu energia on $23\,\text{kWh}$.
+**Vastaus:** Vastauslaatikkoon $23\,\text{kWh}$, kaksi merkitsevää numeroa, koska osa tehoista, kuten $8{,}7\,\text{kW}$ ja $1{,}4\,\text{kW}$, on annettu kahdella numerolla ja puolisuunnikkailla saadaan likiarvo. a) Verkosta otettu energia on $23\,\text{kWh}$.
 
 b) Keskiteho on $7{,}6\,\text{kW}$.
 **Järkevyys:** Jos teho olisi pysynyt $11\,\text{kW}$:ssa koko ajan $3{,}0\,\text{h}$, energiaa olisi otettu $33\,\text{kWh}$. Tulos on pienempi, koska teho laskee latauksen loppua kohti, ja keskiteho $7{,}6\,\text{kW}$ on huipputehon $11\,\text{kW}$ ja loppuarvon $1{,}4\,\text{kW}$ välissä.
@@ -237,7 +237,7 @@ eli $t \approx 11\,\text{h}$. Häviöt pidentävät latausta, joten kumpikin on 
 b) Bensiiniauto maksaa vuodessa noin $1{,}37 \cdot 10^{3}\,\text{€}$ enemmän.
 
 c) Julkisella latauksella $$\begin{aligned} K_\text{s} &= 0{,}45\,\text{€/kWh} \cdot 2602{,}7\,\text{kWh} \\ &= 1171{,}2\,\text{€} \end{aligned}$$, mikä on edelleen pienempi kuin bensiiniauton $1760{,}5\,\text{€}$. Säästö pienenee arvoon $1760{,}5\,\text{€} - 1171{,}2\,\text{€} = 589{,}3\,\text{€}$ eli noin $780\,\text{€}$ pienemmäksi, mutta sähköauto on silti edullisempi, koska sen energiankulutus on pieni ja sen kustannus on noin kaksi kolmasosaa bensiiniauton kustannuksesta.
-**Järkevyys:** Arvio: $15\,000\,\text{km}$ on $150$ kertaa $100\,\text{km}$. Sähköauto maksaa noin $150 \cdot 2{,}7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ maksaa $17{,}8\,\text{kWh} \cdot 0{,}15\,\text{€/kWh} \approx 2{,}7\,\text{€}$) ja bensiiniauto $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ maksaa $6{,}5\,\textsf{l} \cdot 1{,}85\,\text{€/}\textsf{l} \approx 12\,\text{€}$), joten erotus on noin $1400\,\text{€}$. Verkosta otettu energia $17{,}8\,\text{kWh}$ sadalla kilometrillä on suurempi kuin akusta kulutettu $16{,}0\,\text{kWh}$, kuten häviöiden vuoksi pitääkin.
+**Järkevyys:** Arvio: $15\,000\,\text{km}$ on $150$ kertaa $100\,\text{km}$. Sähköauto maksaa noin $150 \cdot 2{,}7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ maksaa $17{,}8\,\text{kWh} \cdot 0{,}15\,\text{€/kWh}$ $\approx 2{,}7\,\text{€}$) ja bensiiniauto $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ maksaa $6{,}5\,\textsf{l} \cdot 1{,}85\,\text{€/}\textsf{l} \approx 12\,\text{€}$), joten erotus on noin $1400\,\text{€}$. Verkosta otettu energia $17{,}8\,\text{kWh}$ sadalla kilometrillä on suurempi kuin akusta kulutettu $16{,}0\,\text{kWh}$, kuten häviöiden vuoksi pitääkin.
 
 ## fy6-16-L3-05
 **Annettu:** pääsulakkeet $3 \cdot 25\,\text{A}$, $U = 230\,\text{V}$, kuormat $6{,}0\,\text{kW}$, $3{,}3\,\text{kW}$, $1{,}8\,\text{kW}$ ja $0{,}90\,\text{kW}$ jaettuna tasan kolmelle vaiheelle, kaapeli $l = 30\,\text{m}$, $A = 2{,}5\,\text{mm}^2$, $\rho = 1{,}7 \cdot 10^{-8}\,\Omega\cdot\text{m}$
@@ -261,5 +261,5 @@ c) Kaapelin lämpenemisteho on $24\,\text{W}$ virralla $7{,}6\,\text{A}$ ja $104
 **Kaava:** $$\begin{aligned} W_i &= P_i \Delta t \\ W &= W_1 + W_2 + W_3 + W_4 \\ W &= (P_1 + P_2 + P_3 + P_4) \Delta t \\ K &= a W \end{aligned}$$
 **Muunnokset:** $a = 16\,\text{snt/kWh} = 0{,}16\,\text{€/kWh}$
 **Sijoitus:** $$\begin{aligned} W &= (2\,\text{kW} + 5\,\text{kW} + 7\,\text{kW} \\ &+ 3\,\text{kW}) \\ &\cdot 1{,}0\,\text{h} \\ &= 17\,\text{kWh} \end{aligned}$$ ja $K = 0{,}16\,\text{€/kWh} \cdot 17\,\text{kWh} = 2{,}72\,\text{€}$
-**Vastaus:** $2{,}7\,\text{€}$, kaksi merkitsevää numeroa kuten kuvaajasta luetuissa arvoissa.
+**Vastaus:** $2{,}7\,\text{€}$, kaksi merkitsevää numeroa kuten energiassa $17\,\text{kWh}$ ja hinnassa $16\,\text{snt/kWh}$.
 **Järkevyys:** Keskiteho on $17\,\text{kWh} : 4{,}0\,\text{h} \approx 4{,}3\,\text{kW}$, mikä on kuvaajan pienimmän ja suurimman tehon välissä. Neljä tuntia noin $4\,\text{kW}$:n teholla on noin $17\,\text{kWh}$, ja se maksaa noin $17 \cdot 0{,}16\,\text{€} \approx 2{,}7\,\text{€}$.

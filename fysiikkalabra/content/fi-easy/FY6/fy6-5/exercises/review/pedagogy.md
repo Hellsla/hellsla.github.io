@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bbbe38eac621ebce
+CONTENT-HASH: 8b2a9ab7d41ccea6
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- Delta: SI-unit wording, voltage wording, current-law labels and the new circuit description are clear and give no answer away.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

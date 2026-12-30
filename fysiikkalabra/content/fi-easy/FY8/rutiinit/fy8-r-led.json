@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "nimi": "LEDin kynnysjännite",
+ "variantit": {
+  "led-kuva": {
+   "tilanne": {
+    "merkki": "Laitteessa on merkkivalo eli pieni valo, joka näyttää laitteen tilan. Sen LEDin kynnysjännite on $U_\\text{k}={{U}}\\,\\text{V}$. Kuvassa on suora, joka on piirretty mittauspisteiden mukaan. Oletetaan, että myös tämä LED on suoralla. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "koriste": "Koristevalon LEDin kynnysjännite on $U_\\text{k}={{U}}\\,\\text{V}$. Kuvassa on suora, joka on piirretty mittauspisteiden mukaan. Oletetaan, että myös tämä LED on suoralla. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "tyo": "Työvalossa on LED, jonka kynnysjännite on $U_\\text{k}={{U}}\\,\\text{V}$. Kuvassa on suora, joka on piirretty mittauspisteiden mukaan. Oletetaan, että myös tämä LED on suoralla. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Mikä on kuvan suoran mukaan tämän LEDin valon aallonpituus yksikössä $\\text{nm}$?",
+   "kuva_alt": "Kuvaaja: LEDin kynnysjännite U_k (V), kun valon taajuus f (10^14 Hz) muuttuu. Eriväristen LEDien mittauspisteet ovat lähellä nousevaa suoraa. Vaaka-akseli alkaa arvosta 4 ja pystyakseli arvosta 1,5. Ruudukko auttaa lukemisessa. Suora kulkee näiden ruudukon pisteiden kautta: (4,6; 1,80) ja (7,0; 2,80).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U_\\text{k}={{U}}\\,\\text{V}$, kuvaaja ja $c$. Kysytty: aallonpituus $\\lambda$ yksikössä $\\text{nm}$.",
+    "**Periaate.** Suora kertoo, miten kynnysjännite riippuu taajuudesta. Aallonpituus saadaan taajuudesta yhtälöllä $c=f\\lambda$.",
+    "**Kaava.** **Kuvaajan lukeminen:** suora kulkee pisteiden, joissa $f_1=4{,}6\\cdot10^{14}\\,\\text{Hz}$, $U_1=1{,}80\\,\\text{V}$ ja $f_2=7{,}0\\cdot10^{14}\\,\\text{Hz}$, $U_2=2{,}80\\,\\text{V}$ kautta. Siis $f=f_1+(U_\\text{k}-U_1)\\dfrac{\\Delta f}{\\Delta U}$ ja $\\lambda=\\dfrac{c}{f}$.",
+    "**Muunnokset.** $\\Delta f=2{,}4\\cdot10^{14}\\,\\text{Hz}$ ja $\\Delta U=1{,}00\\,\\text{V}$. Lopuksi $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+    "**Laskeminen.** $\\begin{aligned}f&=4{,}6\\cdot10^{14}\\,\\text{Hz}\\\\&+({{U}}-1{,}80)\\,\\text{V}\\cdot2{,}4\\cdot10^{14}\\,\\tfrac{\\text{Hz}}{\\text{V}}\\\\\\lambda&=\\dfrac{2{,}998\\cdot10^{8}\\,\\text{m/s}}{f}\\end{aligned}$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa arvoissa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
+    "**Onko järkevä?** Tulos on näkyvän valon alueella. Suurempi kynnysjännite tarkoittaa lyhyempää aallonpituutta. Suora ei kulje origon kautta, joten yhtälö $eU_\\text{k}=hc/\\lambda$ antaisi vain likiarvon."
+   ]
+  },
+  "led-eu": {
+   "tilanne": {
+    "punainen": "Punaisen LEDin valon aallonpituus on $\\lambda={{lam}}\\,\\text{nm}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, valon nopeus $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja alkeisvaraus $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "vihrea": "Vihreän LEDin valon aallonpituus on $\\lambda={{lam}}\\,\\text{nm}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, valon nopeus $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja alkeisvaraus $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "sininen": "Sinisen tai violetin LEDin valon aallonpituus on $\\lambda={{lam}}\\,\\text{nm}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, valon nopeus $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja alkeisvaraus $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Kuinka suuri on LEDin kynnysjännite, kun käytetään arviota $eU_\\text{k}=hc/\\lambda$? Anna vastaus yksikössä $\\text{V}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{nm}$, $h$, $c$ ja $e$. Kysytty: kynnysjännite $U_\\text{k}$ yksikössä $\\text{V}$.",
+    "**Periaate.** Elektroni saa jännitelähteeltä energian $eU_\\text{k}$. Se antaa energian likimain yhtenä fotonina (valon energiapakettina), jonka energia on $hc/\\lambda$.",
+    "**Kaava.** $eU_\\text{k}=\\dfrac{hc}{\\lambda}$, joten $U_\\text{k}=\\dfrac{hc}{e\\lambda}$.",
+    "**Muunnokset.** $\\lambda={{lam}}\\cdot10^{-9}\\,\\text{m}$, koska $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+    "**Laskeminen.** $\\begin{aligned}U_\\text{k}&=\\dfrac{6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}}{1{,}602\\cdot10^{-19}\\,\\text{C}}\\\\&\\quad\\cdot\\dfrac{2{,}998\\cdot10^{8}\\,\\text{m/s}}{{{lam}}\\cdot10^{-9}\\,\\text{m}}\\end{aligned}$",
+    "**Vastaus.** $U_\\text{k}={{a}}\\,\\text{V}$. Annetuissa arvoissa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
+    "**Onko järkevä?** Näkyvän valon fotonin energia on noin $1{,}8$–$3{,}1\\,\\text{eV}$, joten jännite on samaa luokkaa. Todellinen kynnysjännite voi poiketa arviosta."
+   ]
+  }
+ },
+ "virheet": {
+  "led-pikkuruutu": "Vaaka-akselin yksi pieni ruutu on $0{,}2\\cdot10^{14}\\,\\text{Hz}$, ei $0{,}1\\cdot10^{14}\\,\\text{Hz}$. Laske, montako ruutua on kahden numeron välissä.",
+  "led-akselin-alku": "Vaaka-akseli ei ala nollasta vaan arvosta $4\\cdot10^{14}\\,\\text{Hz}$. Taajuus on akselilta luettu arvo. Se ei ole matka akselin alusta.",
+  "led-ei-nm": "Aallonpituus on vielä nanometreinä. Muunna se metreiksi: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+  "led-kaanteinen": "Yhtälö on ratkaistu väärin. Yhtälöstä $eU_\\text{k}=hc/\\lambda$ saadaan $U_\\text{k}=hc/(e\\lambda)$."
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Muuntaja",
+ "variantit": {
+  "u2": {
+   "tilanne": {
+    "mokki": "Sähkö tulee järven toisella puolella olevalle mökille järvikaapelia pitkin. Talon vieressä on muuntaja pienessä rakennuksessa. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä (tulopuoli) on ${{n1}}$ kierrosta. Toisiokäämissä (lähtöpuoli) on ${{n2}}$ kierrosta. Ensiökäämin vaihtojännite on ${{u1}}\\,\\text{kV}$.",
+    "talo": "Sähkö tulee vastarannan talolle järvikaapelia pitkin. Talon vieressä on muuntaja pienessä rakennuksessa. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä (tulopuoli) on ${{n1}}$ kierrosta. Toisiokäämissä (lähtöpuoli) on ${{n2}}$ kierrosta. Ensiökäämin vaihtojännite on ${{u1}}\\,\\text{kV}$.",
+    "ranta": "Sähkö tulee järven rannalla olevalle punaiselle talolle järvikaapelia pitkin. Talon vieressä on muuntaja pienessä rakennuksessa. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä (tulopuoli) on ${{n1}}$ kierrosta. Toisiokäämissä (lähtöpuoli) on ${{n2}}$ kierrosta. Ensiökäämin vaihtojännite on ${{u1}}\\,\\text{kV}$."
+   },
+   "kysymys": "Laske toisiokäämin jännite yksikössä $\\text{V}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U_1={{u1}}\\,\\text{kV}$, $N_1={{n1}}$, $N_2={{n2}}$. Kysytty: $U_2$ yksikössä $\\text{V}$.",
+    "**Periaate.** Ideaalisessa muuntajassa jännitteiden suhde on sama kuin kierrosten suhde: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}=\\dfrac{I_1}{I_2}$. Muuntaja toimii vain vaihtojännitteellä.",
+    "**Kaava.** $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ U_2=U_1\\dfrac{N_2}{N_1}$",
+    "**Muunnokset.** Ensiöjännite on kilovoltteina, mutta vastaus halutaan voltteina: $1\\,\\text{kV}=1000\\,\\text{V}$, joten $U_1={{u1}}\\cdot1000\\,\\text{V}$.",
+    "**Laskeminen.** $U_2={{u1}}\\cdot1000\\,\\text{V}\\cdot\\dfrac{ {{n2}} }{ {{n1}} }$",
+    "**Vastaus.** $U_2={{a}}\\,\\text{V}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Toisiokäämissä on paljon vähemmän kierroksia kuin ensiökäämissä. Siksi jännite pienenee muutamaan sataan volttiin, kuten kotien sähköverkossa."
+   ],
+   "kuva_alt": "Voimajohto tulee pieneen muuntamoon. Kaapeli kulkee järven pohjassa. Toisella rannalla on toinen pieni muuntamo punaisen talon vieressä."
+  },
+  "i2": {
+   "tilanne": {
+    "halogeeni": "Halogeenilamppu saa vaihtovirran muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
+    "pienoisrata": "Pienoisrautatie saa vaihtovirran muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
+    "ovikello": "Ovikello saa vaihtovirran muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$."
+   },
+   "kysymys": "Laske toisiokäämin virta yksikössä $\\text{A}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I_1={{i1}}\\,\\text{A}$, $N_1={{n1}}$, $N_2={{n2}}$. Kysytty: $I_2$ yksikössä $\\text{A}$.",
+    "**Periaate.** Ideaalisessa muuntajassa teho säilyy. Virtojen suhde on kierrosten suhde toisin päin: $\\dfrac{I_1}{I_2}=\\dfrac{N_2}{N_1}$.",
+    "**Kaava.** $\\dfrac{I_1}{I_2}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ I_2=I_1\\dfrac{N_1}{N_2}$",
+    "**Muunnokset.** Ei tarvita: virta on ampeereina, ja kierrosmäärillä ei ole yksikköä.",
+    "**Laskeminen.** $I_2={{i1}}\\,\\text{A}\\cdot\\dfrac{ {{n1}} }{ {{n2}} }$",
+    "**Vastaus.** $I_2={{a}}\\,\\text{A}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Toisiokäämissä on vähemmän kierroksia, joten jännite pienenee ja virta kasvaa: $I_2$ on suurempi kuin $I_1$."
+   ]
+  },
+  "u1": {
+   "tilanne": {
+    "mokki": "Sähkö tulee järven toisella puolella olevalle mökille järvikaapelia pitkin. Talon vieressä on muuntaja pienessä rakennuksessa. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä (tulopuoli) on ${{n1}}$ kierrosta. Toisiokäämissä (lähtöpuoli) on ${{n2}}$ kierrosta. Toisiokäämin vaihtojännite on ${{u2}}\\,\\text{V}$.",
+    "talo": "Sähkö tulee vastarannan talolle järvikaapelia pitkin. Talon vieressä on muuntaja pienessä rakennuksessa. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä (tulopuoli) on ${{n1}}$ kierrosta. Toisiokäämissä (lähtöpuoli) on ${{n2}}$ kierrosta. Toisiokäämin vaihtojännite on ${{u2}}\\,\\text{V}$.",
+    "ranta": "Sähkö tulee järven rannalla olevalle punaiselle talolle järvikaapelia pitkin. Talon vieressä on muuntaja pienessä rakennuksessa. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä (tulopuoli) on ${{n1}}$ kierrosta. Toisiokäämissä (lähtöpuoli) on ${{n2}}$ kierrosta. Toisiokäämin vaihtojännite on ${{u2}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske ensiökäämin jännite yksikössä $\\text{kV}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U_2={{u2}}\\,\\text{V}$, $N_1={{n1}}$, $N_2={{n2}}$. Kysytty: $U_1$ yksikössä $\\text{kV}$.",
+    "**Periaate.** Ideaalisessa muuntajassa jännitteiden suhde on sama kuin kierrosten suhde: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}=\\dfrac{I_1}{I_2}$. Muuntaja toimii vain vaihtojännitteellä.",
+    "**Kaava.** $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ U_1=U_2\\dfrac{N_1}{N_2}$",
+    "**Muunnokset.** Vastaus halutaan kilovoltteina: $1\\,\\text{kV}=1000\\,\\text{V}$, joten $1\\,\\text{V}=0{,}001\\,\\text{kV}$.",
+    "**Laskeminen.** $U_1={{u2}}\\cdot0{,}001\\,\\text{kV}\\cdot\\dfrac{ {{n1}} }{ {{n2}} }$",
+    "**Vastaus.** $U_1={{a}}\\,\\text{kV}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Ensiökäämissä on paljon enemmän kierroksia, joten ensiöjännite on paljon suurempi. Noin $20\\,\\text{kV}$ on tavallinen jakeluverkon jännite."
+   ],
+   "kuva_alt": "Voimajohto tulee pieneen muuntamoon. Kaapeli kulkee järven pohjassa. Toisella rannalla on toinen pieni muuntamo punaisen talon vieressä."
+  }
+ },
+ "virheet": {
+  "u2-ei-muunnosta": "Ensiöjännite on kilovoltteina. Muunna se voltteiksi ennen sijoitusta: $1\\,\\text{kV}=1000\\,\\text{V}$.",
+  "u2-kaanteinen": "Kierrosten suhde on väärin päin. Jännitteiden suhde on $U_2/U_1=N_2/N_1$, joten vähempikierroksisessa käämissä jännite on pienempi.",
+  "i2-kaanteinen": "Suhde on väärin päin. Virrat ovat kääntäen verrannollisia kierrosmääriin: $I_1/I_2=N_2/N_1$.",
+  "i2-pelkka-suhde": "Tulos on pelkkä kierrosten suhde. Kerro ensiövirta tällä suhteella.",
+  "u1-ei-muunnosta": "Tulos on vielä voltteina. Muunna se kilovolteiksi: $1\\,\\text{V}=0{,}001\\,\\text{kV}$.",
+  "u1-kaanteinen": "Kierrosten suhde on väärin päin. Jännitteiden suhde on $U_2/U_1=N_2/N_1$, joten suurempikierroksisessa käämissä jännite on suurempi."
+ }
+}

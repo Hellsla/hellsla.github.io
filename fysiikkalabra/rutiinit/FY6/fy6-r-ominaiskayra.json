@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "fy6-r-ominaiskayra",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-3"
+ ],
+ "taito": "ominaiskayran-lukeminen",
+ "siemen": 20262303,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "virta-a",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kuvaaja",
+     "alue": {
+      "U": [
+       "1.00",
+       "9.99"
+      ],
+      "R": [
+       "20.0",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U/R",
+    "yksikko": "mA",
+    "sn": "U",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-a-toinen",
+     "kaava": "U/50*1000"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-ominaiskayra.png"
+  },
+  {
+   "id": "virta-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kuvaaja",
+     "alue": {
+      "U": [
+       "1.00",
+       "9.97"
+      ],
+      "R": [
+       "50.0",
+       "50.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U/R",
+    "yksikko": "mA",
+    "sn": "U",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-b-toinen",
+     "kaava": "U/20*1000"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-ominaiskayra.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "virta-a",
+   "syote": {
+    "U": "7.40",
+    "R": "20.0"
+   },
+   "vastaus": "370"
+  },
+  {
+   "variantti": "virta-a",
+   "syote": {
+    "U": "1.00",
+    "R": "20.0"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "virta-a",
+   "syote": {
+    "U": "9.90",
+    "R": "20.0"
+   },
+   "vastaus": "495"
+  },
+  {
+   "variantti": "virta-a",
+   "syote": {
+    "U": "3.30",
+    "R": "20.0"
+   },
+   "vastaus": "165"
+  },
+  {
+   "variantti": "virta-b",
+   "syote": {
+    "U": "7.40",
+    "R": "50.0"
+   },
+   "vastaus": "148"
+  },
+  {
+   "variantti": "virta-b",
+   "syote": {
+    "U": "1.00",
+    "R": "50.0"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "virta-b",
+   "syote": {
+    "U": "9.90",
+    "R": "50.0"
+   },
+   "vastaus": "198"
+  },
+  {
+   "variantti": "virta-b",
+   "syote": {
+    "U": "3.30",
+    "R": "50.0"
+   },
+   "vastaus": "66.0"
+  },
+  {
+   "variantti": "virta-b",
+   "syote": {
+    "U": "9.97",
+    "R": "50.0"
+   },
+   "vastaus": "199"
+  }
+ ]
+}

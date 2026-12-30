@@ -9,13 +9,13 @@
 // Top: the situation (wall, spring, cart, hand), the equilibrium position dashed, the position x a thin ink dimension
 // arrow (never red), the spring's force F and the hand's force F_k on the cart solid red arrows at one scale (6 px per N).
 // Below: the (x, F_v) graph; every position the student has set for the current spring stays as a point, the current one
-// in red, the triangle under it shaded light orange (E_p). No theory line: the line emerges from the points.
+// in red, the triangle under it shaded light green (E_p). No theory line: the line emerges from the points.
 // Static: no animation, so no speed control. On a narrow screen (#sim-root under 500 px) the canvas grows taller and the
 // labels bigger. Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const K = { A: 20, B: 50, C: 80 };                                     // model spring constants (N/m), hidden
   const RED = [201, 42, 42], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], GRID = [227, 220, 203];
-  const CARTC = [241, 223, 181], HANDC = [233, 201, 138], HEATL = [255, 192, 120];
+  const CARTC = [241, 223, 181], HANDC = [233, 201, 138], EPL = [178, 242, 187];   // potential energy: green (B 1039)
   const X0 = 300, PPM = 600, FS = 6, CW = 80, CH = 40;                   // equilibrium (px), px per metre, px per newton, cart size
   let narrow = false, laid = false, OY = 0, Hs = 175, Hg = 225, fh = 13, S = 1;
   let slX, lX, selJ, btnC, readout, labels = [];
@@ -172,7 +172,7 @@ new p5((p) => {
     for (const v of [-15, -10, -5, 5, 10, 15]) p.line(gx0, Y(v), gx1, Y(v));
     // E_p: the triangle under the current point
     if (Math.abs(M.x) > 0.001) {
-      p.noStroke(); p.fill(...HEATL, 190); p.triangle(X(0), Y(0), X(M.x), Y(0), X(M.x), Y(M.Fv));
+      p.noStroke(); p.fill(...EPL, 210); p.triangle(X(0), Y(0), X(M.x), Y(0), X(M.x), Y(M.Fv));
     }
     // axes through the origin with arrowheads
     p.stroke(...INKC); p.strokeWeight(2 * S); p.line(gx0, Y(0), gx1 + 10, Y(0)); p.line(X(0), gb, X(0), gt - 6);

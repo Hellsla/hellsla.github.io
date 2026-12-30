@@ -31,5 +31,9 @@
       "term": "sähköenergia",
       "explain": "Sähköenergia on energiaa, jonka laite ottaa sähköverkosta. Sen saa kertomalla laitteen tehon käyttöajalla. Lämmittävässä laitteessa se muuttuu laitteen sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-sahkoteho": "Sähköteho on jännite kertaa virta, $P = UI$.",
+    "card:fy2-kilowattitunti": "Kilowattitunti on energian yksikkö, samoin kuin joule."
+  }
 }

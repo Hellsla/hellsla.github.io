@@ -37,5 +37,12 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampo": "Lämpö on energiaa, joka siirtyy kuumemmasta kylmempään.",
+    "card:fy3-eristetty-systeemi": "Eristettyyn systeemiin ei siirry energiaa lämpönä eikä työnä.",
+    "card:fy3-energian-sailyminen": "Energia säilyy. Eristetyn systeemin kokonaisenergia pysyy samana.",
+    "card:fy1-tiheys": "Nesteen massa lasketaan tiheydestä: $m = \\rho V$.",
+    "card:fy2-kilowattitunti": "Sähköenergiassa $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+  }
 }

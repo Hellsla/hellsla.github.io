@@ -36,7 +36,7 @@
 **Conversions:** Not needed: the refractive indices have no unit, and the angle is in degrees.
 **Substitution:** $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 60.0^\circ}{1.52} = \dfrac{0.8660}{1.52} = 0.5698$, so $\alpha_2 = 34.73^\circ$
 **Answer:** $\alpha_2 \approx 34.7^\circ$, three significant figures like the angle of incidence $60.0^\circ$ and the refractive indices.
-**Reasonableness:** The angle of refraction is smaller than the angle of incidence, so the ray was refracted towards the normal, as it should be into an optically denser material. Check: $1.52 \cdot \sin 34.7^\circ \approx 0.866 = \sin 60.0^\circ$.
+**Reasonableness:** The angle of refraction is smaller than the angle of incidence, so the ray was refracted towards the normal, as it should be into an optically denser material. Check: $1.52 \cdot \sin 34.73^\circ \approx 0.866 = \sin 60.0^\circ$.
 
 ## fy7-10-L1-05
 **Given:** angle of incidence in water $\alpha_1 = 40.0^\circ$, refractive index of water $n_1 = 1.33$, refractive index of air $n_2 = 1.00$
@@ -163,7 +163,7 @@
 **Conversions:** Not needed: the refractive indices have no unit, and the angle is in degrees.
 **Substitution:** $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 50.0^\circ}{1.33} = \dfrac{0.7660}{1.33} = 0.5760$, so $\alpha_2 = 35.17^\circ$
 **Answer:** $\alpha_2 \approx 35.2^\circ$, three significant figures like the angle of incidence and the refractive indices.
-**Reasonableness:** The student's result does not satisfy the law of refraction: $1.33 \cdot \sin 37.6^\circ = 0.811$, but $1.00 \cdot \sin 50.0^\circ = 0.766$. With the correct angle $1.33 \cdot \sin 35.2^\circ = 0.766$, so the sines match.
+**Reasonableness:** The student's result does not satisfy the law of refraction: $1.33 \cdot \sin 37.6^\circ = 0.811$, but $1.00 \cdot \sin 50.0^\circ = 0.766$. With the correct angle $1.33 \cdot \sin 35.17^\circ = 0.766$, so the sines match.
 
 ## fy7-10-L2-07
 **Given:** angle of incidence $\alpha_1 = 45.0^\circ \pm 0.5^\circ$, angle of refraction $\alpha_2 = 28.0^\circ \pm 0.5^\circ$, refractive index of air $n_1 = 1.00$
@@ -173,7 +173,7 @@
 **Conversions:** Not needed: the angles are in degrees and the refractive indices have no unit.
 **Substitution:** $n = \dfrac{1.00 \cdot \sin 45.0^\circ}{\sin 28.0^\circ} = 1.506$; $n_\text{max} = \dfrac{\sin 45.5^\circ}{\sin 27.5^\circ} = 1.545$; $n_\text{min} = \dfrac{\sin 44.5^\circ}{\sin 28.5^\circ} = 1.469$; $\Delta n = \dfrac{1.545 - 1.469}{2} = 0.038$
 **Answer:** $\Delta n \approx 0.038$, two significant figures; an uncertainty is given with one or two significant figures, so the result is $n = 1.51 \pm 0.04$.
-**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
+**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading uncertainty of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
 
 ## fy7-10-L3-04
 **Given:** depth of the object $d = 60.0\,\text{cm}$, viewing angles $\alpha_2 = 10.0^\circ;\ 20.0^\circ;\ 30.0^\circ;\ 40.0^\circ$ and apparent depths $h' = 44.9;\ 43.8;\ 42.0;\ 39.6\,\text{cm}$, refractive index of air $n_2 = 1.00$
@@ -194,7 +194,7 @@
 **Conversions:** Not needed: the thicknesses are in millimetres, so $x$ is obtained in millimetres.
 **Substitution:** a) $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 55.0^\circ}{1.52} = 0.5389$, so $\alpha_2 = 32.61^\circ$. b) $\sin\alpha_3 = \dfrac{1.00 \cdot \sin 55.0^\circ}{1.33} = 0.6159$, so $\alpha_3 = 38.02^\circ$; without the glass plate the result would be the same, because for a ray passing directly from air into water $1.00 \cdot \sin 55.0^\circ = 1.33 \cdot \sin\alpha_3$. c) $$\begin{aligned} x &= 6.0\,\text{mm} \cdot \tan 32.61^\circ \\ &+ 20.0\,\text{mm} \cdot \tan 38.02^\circ \\ &= 3.839\,\text{mm} + 15.636\,\text{mm} \\ &= 19.47\,\text{mm} \end{aligned}$$
 **Answer:** $x \approx 19.5\,\text{mm}$, three significant figures like the angle of incidence and the refractive indices; the term of the glass ($3.8\,\text{mm}$) is small, so the $20.0\,\text{mm}$ water layer limits the accuracy of the result.
-**Reasonableness:** If the ray travelled the whole distance of $26.0\,\text{mm}$ in the direction of the air, $55.0^\circ$, the horizontal distance would be $$\begin{aligned} &26.0\,\text{mm} \cdot \tan 55.0^\circ \\ &= 37.1\,\text{mm} \end{aligned}$$. In denser materials the ray is closer to the normal, so the distance is shorter than this, and $19.5\,\text{mm} < 37.1\,\text{mm}$. The angles $32.6^\circ < 38.0^\circ < 55.0^\circ$ are in the order of the refractive indices $1.52 > 1.33 > 1.00$.
+**Reasonableness:** If the ray travelled the whole thickness of $26.0\,\text{mm}$ in the direction of the air, $55.0^\circ$, the horizontal distance would be $$\begin{aligned} &26.0\,\text{mm} \cdot \tan 55.0^\circ \\ &= 37.1\,\text{mm} \end{aligned}$$. In denser materials the ray is closer to the normal, so the distance is shorter than this, and $19.5\,\text{mm} < 37.1\,\text{mm}$. The angles $32.6^\circ < 38.0^\circ < 55.0^\circ$ are in the order of the refractive indices $1.52 > 1.33 > 1.00$.
 
 ## fy7-10-L2-08
 **Find:** whether there is an error in the student's calculation and on which line, when the angle of refraction of a beam continuing from the top surface of a glass cube into the air is calculated.
@@ -237,5 +237,5 @@ The correct angle of refraction is $\alpha_2 \approx 49.5^\circ$, three signific
 **Formula:** $k = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{n_2}{n_1}$, so $n_2 = k\,n_1$, and $\sin\alpha_2 = \dfrac{n_1 \sin\alpha_1}{n_2}$
 **Conversions:** Not needed: sines and refractive indices have no unit.
 **Substitution:** $k = \dfrac{0.90 - 0.30}{0.60 - 0.20} = \dfrac{0.60}{0.40} = 1.50$, so $n_2 = 1.50 \cdot 1.00 = 1.50$. Then $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 35.0^\circ}{1.50} = \dfrac{0.5736}{1.50} = 0.3824$, so $\alpha_2 = 22.5^\circ$
-**Answer:** $n_2 \approx 1.50$ and $\alpha_2 \approx 22.5^\circ$, three significant figures. The graph can be read to about $0.01$, so the angle of refraction is accurate to about $0.2^\circ$.
+**Answer:** $n_2 \approx 1.50$ and $\alpha_2 \approx 22.5^\circ$, three significant figures. The graph can be read to about $0.01$, so the angle of refraction is accurate to about $0.5^\circ$.
 **Reasonableness:** The refractive index is close to the table value of acrylic, $1.49$, and the $1.50$ read from the graph is within reading accuracy. The angle of refraction is smaller than the angle of incidence $35.0^\circ$, as it must be when entering a denser medium.

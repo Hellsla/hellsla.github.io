@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 481fdfaaae3ca241
+CONTENT-HASH: b9dcc351edbe2fcc
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy7/fy7-8/sim.js:851 — one heat-shimmer wave already shows at 0,5–2 % loss (0,75 % at the default 400 kV), so the line looks visibly "hot" at a negligible loss; existing behaviour, unchanged by this diff — consider starting the shimmer at a larger share (e.g. 2 %).
+- lesson.md:88 — P = UI for the two-conductor AC line assumes voltage and current in phase (power factor 1); the power factor appears only in the later three-phase section — add "kun virta ja jännite ovat samanvaiheiset" (C, the model is declared simplified).
+- inquiry.json:108 — in the transformer view one drawn loop stands for 50 turns (N₂ = 50 shows a single loop), which is not said — add it to `model`.
+- inquiry.json:108 — the town-side voltage falls below 20 kV with the line loss (19,9 kV at the defaults), because the step-down ratio is fixed; `model` does not say so — add one sentence.
+- assets/sims/fy7/fy7-8/sim.js:83 — `sig` rounds 0.002875 A to 0,00287 (floating point; 0,00288 expected), at N₁ = 1000, N₂ = 50, R = 200 Ω — trivial.
+- lesson.md:77 — "kierrosluvut" usually means rotational speed — "kierrosten lukumäärät", as elsewhere.
 
 ## Checked
-- Diff against origin/main: only drawing code changed (background and sky gradients, clouds, hills, shadows, box/trafo shading, line glow and pale edge, shimmer strokes, window glow, bar gradients); `state()`, simState, adapter, sliders, ranges and labels unchanged.
-- New glow alpha `70·f` uses the same loss-share factor f as the line colour (skipped at f = 0); window glow scales with P_perille : P and is 0 in the impossible state: the picture still encodes the model, nothing new can mislead.
-- Captures before/after (400 kV default, 50 kV/50 MW/100 km, 110 kV/500 MW/300 km, 20 kV impossible, 390 and 1280 px): readouts and bar lengths identical; 110 kV case I = 4545 A, P_h = 247,9 MW, P_perille = 252,1 MW recomputed; bars to one scale.
-- Impossibility condition R I ≥ U ⇔ P_h ≥ P; threshold 34,6 kV at 200 MW/150 km, so the optional 50 kV row (96 MW, 48 %) is valid.
-- One script recomputed all 37 numbers of lesson-answers.py with my own formulas: all agree (1980 turns, 81,82 A, 9,0 MW; 4000/2000/1000/500 A, 96/24/6,0/1,5 MW, 48/12/3,0/0,75 %; 720 kW and mistakes 1 512 500 / 2,4 / 0,72; 0,2609 A, 95,8 A; 11,5 V; 1 : 9; 229,8 V).
-- Loss graph: plotted points (100 kV → y 179,6; 200 → 262,4; 400 → 283,1; curve top 24,5 % at 70 kV) match R P : U² to scale.
-- Ideal transformer (U₁ : U₂ = N₁ : N₂ = I₂ : I₁, rms values), DC gives no induced voltage except at switching, P_h = R I² with U not across the line, two-wire model and three-phase √3 U I cos φ stated: correct and within FY7.
-- Predictions: exactly one correct option each; distractor feedback (halving, U²/R, unchanged power; 24 V, 12 V) correct with model numbers.
-- koe-1 isolates U (P, l locked); slider step 10 kV reaches 50/100/200/400; simState gives I, Ph, osuus.
-- Energy wording "sisäenergiaksi, joka siirtyy lämpönä ympäristöön" follows the guardrail; explain models and exit ticket agree with the theory.
+- Numbers of lesson-answers.py recomputed with my own formulas (29 compared): all agree; the 20,0 V of the check question too.
+- Worked example: symbolic first, 1980 turns, 81,82 → 82 A, 9,0 MW on both sides, rounding justified.
+- Line view run in the browser at six settings: I, P_h, share, delivered power and ratio match my model; at 20 kV, 200 MW, 150 km the transfer is declared impossible and P_h is null.
+- Transformer view run at three settings: U₂, I₂, P and I₁ match an ideal transformer with a resistive load; the note on constant load resistance prevents a contradiction with "voltage up, current down".
+- koe-1 isolates U (view, P, l locked); its keys exist at 50, 100, 200 and 400 kV: 96, 24, 6,0, 1,5 MW.
+- avoin-1: 1,98 % at 60 km, 2,31 % at 70 km, 30 km at 200 MW, 240/250 km at 220 kV: correct.
+- Choices: exactly one correct option each, feedback right; the numeric mistakes reproduce the errors they name.
+- Causality and conditions: changing flux, DC case with the switching pulse, resistive load, √3 UI cos φ with line voltage: right, inside FY7.
+- Loss graph is to scale (24,5 % at 70 kV; 12, 3,0, 0,75 %); transformer and grid figures agree with the text.
+- Theory, summary, feedback, model answers and exit ticket say the same.

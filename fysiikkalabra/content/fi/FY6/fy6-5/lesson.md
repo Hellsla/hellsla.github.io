@@ -2,7 +2,7 @@
 
 > **Miksi** lintu voi istua paljaalla suurjännitejohdolla vahingoittumatta, vaikka johdossa kulkee satojen ampeerien virta?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: suurjännitelinja peltomaiseman yllä kesäpäivänä. Kahden ristikkopylvään välissä riippuu johtimet, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja kumpuileva pelto." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: suurjännitelinja peltomaiseman yllä kesäpäivänä. Kahden ristikkopylvään välissä riippuu johtimia, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja kumpuileva pelto." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -65,7 +65,7 @@ Se on likimain nolla. Johtimen resistanssi on häviävän pieni, joten potentiaa
 ```
 
 ### Kierros silmukassa: Kirchhoffin jännitelaki
-**Silmukka** on virtapiirin suljettu reitti, joka palaa lähtökohtaansa. Kun silmukka kierretään, potentiaali palaa samaan arvoon, josta lähdettiin. Siksi **potentiaalin nousujen ja laskujen summa silmukassa on nolla**. Tämä on Kirchhoffin jännitelaki. Yhden silmukan piirissä lähteen jännite on yhtä suuri kuin vastusten jännitteiden summa. Energian kannalta jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*): varaus saa lähteessä energiaa ja luovuttaa saman määrän vastuksissa.
+**Silmukka** on virtapiirin suljettu reitti, joka palaa lähtökohtaansa. Kun tasavirtapiirin silmukka kierretään, potentiaali palaa samaan arvoon, josta lähdettiin. Siksi **potentiaalin nousujen ja laskujen summa silmukassa on nolla**. Tämä on Kirchhoffin jännitelaki. Yhden silmukan piirissä lähteen jännite on yhtä suuri kuin vastusten jännitteiden summa. Energian kannalta jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*): varaus saa lähteessä energiaa ja luovuttaa saman määrän vastuksissa.
 
 Kuvan piirissä on kaksi lähteen kautta kulkevaa silmukkaa, joista toinen kulkee vastuksen $R_2$ ja toinen vastuksen $R_3$ kautta. Kummassakin lähteen $9{,}0\,\text{V}$ jakautuu vastuksen $R_1$ jännitteeseen $3{,}0\,\text{V}$ ja haaran jännitteeseen $6{,}0\,\text{V}$. Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten rinnakkaisten haarojen yli on sama jännite.
 
@@ -117,11 +117,11 @@ Kaksi kertaa suurempi. Molempien läpi kulkee sama virta $I$, joten kaavan $U = 
   <foreignObject x="64" y="95.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$9$</div></foreignObject>
   <foreignObject x="532" y="275.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kohta}$</div></foreignObject>
   <foreignObject x="86" y="13.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V\ (\text{V})$</div></foreignObject>
-  <rect x="127.5" y="70" width="27" height="220" fill="#eef5f9"/>
+  <rect x="127.5" y="70" width="27" height="218.5" fill="#eef5f9"/>
   <foreignObject x="119" y="71.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$U$</div></foreignObject>
-  <rect x="230.5" y="70" width="45" height="220" fill="#eef5f9"/>
+  <rect x="230.5" y="70" width="45" height="218.5" fill="#eef5f9"/>
   <foreignObject x="231" y="71.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_1$</div></foreignObject>
-  <rect x="365.5" y="70" width="45" height="220" fill="#eef5f9"/>
+  <rect x="365.5" y="70" width="45" height="218.5" fill="#eef5f9"/>
   <foreignObject x="366" y="71.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_2$</div></foreignObject>
   <line x1="97" y1="230" x2="500" y2="230" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="97" y1="170" x2="500" y2="170" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -175,7 +175,7 @@ Kysytään pisteen $B$ potentiaalia $V_B$ ja virtaa $I_3$.
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Ei tarvita: kaikki suureet ovat perusyksiköissä, ja $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
+**Yksikkömuunnokset.** Ei tarvita: kaikki suureet ovat jo SI-yksiköissä ilman etuliitteitä, ja $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
 
 <!-- vaihe -->
 

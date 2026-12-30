@@ -1,0 +1,263 @@
+{
+ "v": 1,
+ "id": "fy6-r-johdin",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-3"
+ ],
+ "taito": "resistiivisyys",
+ "siemen": 20262302,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "resistanssi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "rho": {
+     "yksikko": "µΩ*m",
+     "sn": 2
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "mm^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kupari",
+     "alue": {
+      "rho": [
+       "0.017",
+       "0.017"
+      ],
+      "l": [
+       "2.00",
+       "50.0"
+      ],
+      "A": [
+       "0.500",
+       "6.00"
+      ]
+     }
+    },
+    {
+     "id": "alumiini",
+     "alue": {
+      "rho": [
+       "0.027",
+       "0.027"
+      ],
+      "l": [
+       "2.00",
+       "50.0"
+      ],
+      "A": [
+       "0.500",
+       "6.00"
+      ]
+     }
+    },
+    {
+     "id": "konstantaani",
+     "alue": {
+      "rho": [
+       "0.50",
+       "0.50"
+      ],
+      "l": [
+       "2.00",
+       "50.0"
+      ],
+      "A": [
+       "0.500",
+       "6.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "rho*l/A",
+    "yksikko": "Ω",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "resistanssi-ei-mm2",
+     "kaava": "rho*l/A/1000000"
+    },
+    {
+     "id": "resistanssi-vaihto",
+     "kaava": "rho*A/l"
+    }
+   ]
+  },
+  {
+   "id": "pituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "rho": {
+     "yksikko": "µΩ*m",
+     "sn": 2
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 2
+    },
+    "A": {
+     "yksikko": "mm^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kupari",
+     "alue": {
+      "rho": [
+       "0.017",
+       "0.017"
+      ],
+      "R": [
+       "0.10",
+       "0.99"
+      ],
+      "A": [
+       "0.500",
+       "2.50"
+      ]
+     }
+    },
+    {
+     "id": "alumiini",
+     "alue": {
+      "rho": [
+       "0.027",
+       "0.027"
+      ],
+      "R": [
+       "0.10",
+       "0.99"
+      ],
+      "A": [
+       "0.500",
+       "2.50"
+      ]
+     }
+    },
+    {
+     "id": "konstantaani",
+     "alue": {
+      "rho": [
+       "0.50",
+       "0.50"
+      ],
+      "R": [
+       "0.50",
+       "9.9"
+      ],
+      "A": [
+       "0.500",
+       "2.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "R*A/rho",
+    "yksikko": "m",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "pituus-vaarin",
+     "kaava": "rho*R/A"
+    },
+    {
+     "id": "pituus-kertoimet",
+     "kaava": "R*A/rho*1000000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "rho": "0.027",
+    "l": "2.00",
+    "A": "6.00"
+   },
+   "vastaus": "0.0090"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "rho": "0.017",
+    "l": "2.00",
+    "A": "0.500"
+   },
+   "vastaus": "0.068"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "rho": "0.017",
+    "l": "5.24",
+    "A": "1.58"
+   },
+   "vastaus": "0.056"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "rho": "0.017",
+    "l": "4.61",
+    "A": "0.970"
+   },
+   "vastaus": "0.081"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "rho": "0.017",
+    "R": "0.28",
+    "A": "1.50"
+   },
+   "vastaus": "25"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "rho": "0.027",
+    "R": "0.10",
+    "A": "0.500"
+   },
+   "vastaus": "1.9"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "rho": "0.017",
+    "R": "0.47",
+    "A": "1.20"
+   },
+   "vastaus": "33"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "rho": "0.017",
+    "R": "0.10",
+    "A": "0.500"
+   },
+   "vastaus": "2.9"
+  }
+ ]
+}

@@ -25,7 +25,14 @@ expect("every exam task (2-11) has a row", all(any(r["kerta"] == k["id"] and r["
 expect("rows exist for the audit tasks (2019 spring - 2026 autumn)", sum(1 for r in ROWS if r["kerta"] >= "2019") >= 160)
 expect("a draft row has no verified mark and a verified row has a topic and chapters", all((r["tarkistus"]["tila"] != "tarkistettu") or (r["aihe"] and r["luvut"]) for r in ROWS))
 expect("a proposed module is never a classification", not any(r.get("ehdotus") and r["luvut"] for r in ROWS))
-expect("no row is verified yet: all drafts until an independent second reader and the teacher (B)", all(r["tarkistus"]["tila"] == "luonnos" for r in ROWS))
+VER = [r for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu"]
+B394 = [r for r in VER if "B 394" in r["tarkistus"].get("toinen", "")]
+B541 = [r for r in VER if "B 541" in r["tarkistus"].get("toinen", "")]
+B542 = [r for r in VER if "B 542" in r["tarkistus"].get("toinen", "")]
+expect("verified rows are only those decided in B 394 (the 67 FY6 pilot rows), B 541 or B 542: each has a topic and chapters, a second reader and a date", len(B394) == 67 and all(all(l.startswith("fy6-") for l in r["luvut"]) for r in B394) and len(B394) + len(B541) + len(B542) == len(VER) and len(B542) == 13 and all(r["aihe"] and r["luvut"] and r["tarkistus"].get("pvm") for r in VER))
+expect("rows B 541 names as left out stay drafts: spring 2025 task 7 and spring 2020 task 4 parts 4.2-4.6", all(r["tarkistus"]["tila"] == "luonnos" for r in ROWS if r["id"].startswith("2025-03-21-t7-") or r["id"] in {f"2020-03-26-t4-4.{i}" for i in range(2, 7)}))
+expect("rows the teacher kept out stay drafts: the fy6-12 candidate, the open second-reader differences and the A4 row", all(r["tarkistus"]["tila"] == "luonnos" for r in ROWS if r["id"] in ("2018-09-28-t8", "2019-03-15-t9-9.2", "2020-09-29-t3-3.2", "2024-03-27-t6-6.2", "2020-03-26-t11-11.3", "2026-09-22-t6-6.2", "2021-03-26-t11-11.5")))
+expect("2020-03 task 9 is shown in fy7-2 (B 542) and not put in fy6-12 (B 394)", all(r["paaluku"] == "fy7-2" and "fy6-12" not in r["luvut"] for r in ROWS if r["id"] == "2020-03-26-t9"))
 expect("FY6 pilot: drafts carry a topic and chapters as proposals, 25 tasks split into sub-rows", sum(1 for r in ROWS if r["osa"] != "-") >= 74 and sum(1 for r in ROWS if r["aihe"] and r["luvut"]) >= 68)
 expect("no task has both a task-level row and sub-rows", all(not (any(x["osa"] == "-" for x in g) and len(g) > 1) for g in [[x for x in ROWS if x["kerta"] == r["kerta"] and x["tehtava"] == r["tehtava"]] for r in ROWS]))
 expect("the build shows only verified rows", all(r["tarkistus"]["tila"] == "tarkistettu" for r in Y.nakyvat(ROWS)))
@@ -42,7 +49,8 @@ def broken(label, want, mut):
     expect(f"check names: {label}", any(want in x for x in e), e[:3])
 
 
-def row(r): return next(x for x in r if x["osa"] == "-" and x["tarkistus"]["tila"] == "luonnos" and x["kerta"] >= "2019-03-16")
+# a whole-task draft of a 15 p. task: picked by what it is, not by its place in the file (rows get split into parts over time)
+def row(r): return next(x for x in r if x["osa"] == "-" and x["tarkistus"]["tila"] == "luonnos" and x["kerta"] >= "2019-03-16" and x["tehtava"] <= 8)
 broken("a wrong HTML link pattern", "HTML-linkin malli", lambda k, r: k[10].update(linkki="https://example.org/x"))
 broken("a link whose date differs from the id", "ei vastaa id", lambda k, r: k[10].update(linkki=k[11]["linkki"]))
 broken("a wrong PDF link", "PDF-linkin malli", lambda k, r: k[1].update(linkki="https://info.ylioppilastutkinto.fi/x.pdf"))
@@ -54,11 +62,11 @@ broken("a task number outside the exam", "ei ole kerran", lambda k, r: row(r).up
 broken("a wrong row id", "id pitäisi olla", lambda k, r: row(r).update(id="x"))
 broken("a duplicate id", "kahdesti", lambda k, r: r.append(copy.deepcopy(r[0])))
 broken("a link that is not the exam's anchor", "linkki ei ole", lambda k, r: row(r).update(linkki="https://example.org/"))
-broken("points that differ from the structure", "pisteet 20 ≠", lambda k, r: row(r).update(pisteet=20) if row(r)["tehtava"] <= 8 else row(r).update(pisteet=15))
+broken("points that differ from the structure", "pisteet 20 ≠", lambda k, r: row(r).update(pisteet=20))
 broken("an unknown chapter", "ei ole curriculum.json", lambda k, r: row(r).update(luvut=["fy99-1"]))
 broken("a state outside the three", "tarkistus.tila", lambda k, r: row(r).update(tarkistus={"tila": "valmis"}))
 broken("an unknown field", "tuntematon kenttä", lambda k, r: row(r).update(vastaus="x"))
-broken("a task with no row", "puuttuu rivi", lambda k, r: r.remove(r[5]))
+broken("a task with no row", "puuttuu rivi", lambda k, r: r.remove(row(r)))
 broken("a topic that is a question", "kysymys", lambda k, r: row(r).update(aihe="Mikä on kiihtyvyys?"))
 broken("a topic with a number", "numero", lambda k, r: row(r).update(aihe="liike kolmella eri tavalla 12"))
 broken("a topic that is too long", "yli 12 sanaa", lambda k, r: row(r).update(aihe=" ".join(["sana"] * 13)))
@@ -66,7 +74,7 @@ broken("an old curriculum row without its difference", "ero", lambda k, r: row(r
 broken("a verified row without topic, chapter and second reader", "tarkistettu rivi", lambda k, r: row(r).update(tarkistus={"tila": "tarkistettu"}))
 broken("the made-up example", "kuvitteellinen", lambda k, r: r.append({"id": "KUVITTEELLINEN-esim", "kerta": "KUVITTEELLINEN"}))
 broken("a part without its siblings' points", "osien pisteet", lambda k, r: (r.__setitem__(slice(0, 1), [dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-a", osa="a", pisteet=5), dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-b", osa="b", pisteet=5)])))
-broken("a part next to a whole-task row", "osa=-", lambda k, r: r.append(dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-a", osa="a")))
+broken("a part next to a whole-task row", "osa=-", lambda k, r: r.append(dict(copy.deepcopy(row(r)), id=row(r)["id"] + "-a", osa="a")))
 
 # ---- part 3: the online check against a fake site -------------------------------------------------------------------------
 def site():
@@ -118,6 +126,36 @@ k, r = copy.deepcopy(KERRAT), copy.deepcopy(ROWS)
 r[0].update(good, id=ROWS[0]["id"])
 e, _ = Y.validate(k, r, LESSONS)
 expect("a fully verified row passes the check", not [x for x in e if ROWS[0]["id"] in x], e[:3])
+
+# ---- part 4b: the chapter block (work queue 47.4) ------------------------------------------------------------------------------
+import html as _html
+from i18n import t as _T
+esc = lambda x: _html.escape(str(x), quote=True)
+def vrow(i, kerta, tehtava, osa, luvut, aihe="aihe " + "x", **kw):
+    return dict(copy.deepcopy(ROWS[0]), id=f"v{i}", kerta=kerta, tehtava=tehtava, osa=osa, aihe=aihe, luvut=luvut, nimi="SALAINEN NIMI", pisteet=77,
+                tarkistus={"tila": "tarkistettu", "toinen": "s2", "pvm": "2026-12-13"}, **kw)
+vk = [k["id"] for k in KERRAT]
+vrows = [vrow(i, vk[-1 - i], 6, "6.3", ["fy6-4"]) for i in range(8)]              # eight verified rows in fy6-4
+vrows += [vrow(20, vk[-1], 4, "4.2", ["fy6-3", "fy6-6"]), vrow(21, vk[-2], 5, "b", ["fy6-6"]), vrow(22, vk[-3], 7, "-", ["fy6-6"], ops="lops2016-ero")]
+vrows += [dict(vrows[0], id="d1", tarkistus={"tila": "luonnos"}), dict(vrows[0], id="KUVITTEELLINEN-1", kerta="KUVITTEELLINEN")]
+sel = Y.rows_for_lesson("fy6-4", vrows, KERRAT)
+expect("a chapter shows at most six rows, newest exam first", len(sel) == 6 and [r["kerta"] for r in sel] == sorted((r["kerta"] for r in sel), reverse=True) and sel[0]["kerta"] == vk[-1], [r["id"] for r in sel])
+expect("a row with several chapters is shown only in the last of them", [r["id"] for r in Y.rows_for_lesson("fy6-6", vrows, KERRAT)] == ["v20", "v21"] and not any(r["id"] == "v20" for r in sel) and not Y.rows_for_lesson("fy6-3", vrows, KERRAT))
+expect("an old-curriculum row that differs is left out; drafts and the made-up row never shown", all(r["id"] not in ("v22", "d1", "KUVITTEELLINEN-1") for lid in ("fy6-4", "fy6-6") for r in Y.rows_for_lesson(lid, vrows, KERRAT)))
+orig_load = Y.load
+Y.load = lambda root=None: (KERRAT, vrows)
+try:
+    blk = Y.lesson_block("fy6-4", _T, esc)
+    empty = Y.lesson_block("fy6-5", _T, esc)
+    blk6 = Y.lesson_block("fy6-6", _T, esc)
+finally:
+    Y.load = orig_load
+expect("a chapter without verified rows gets no block and no text", empty == "")
+expect("the block is a closed details with six one-link rows opening in a new tab", blk.startswith("<details") and " open" not in blk.split(">")[0] and blk.count('<a class="yo-row"') == 6 and blk.count('target="_blank" rel="noopener noreferrer"') == 6)
+expect("the block shows only reference, own topic and the approved texts", "SALAINEN NIMI" not in blk and "77" not in blk and "Näin tätä on kysytty YO-kokeessa" in blk and "Avaa YTL:n sivulla" in blk and "Yritä ensin itse" in blk, blk[:400])
+expect("no aria-label hides the Finnish topic's language from a screen reader", "aria-label" not in blk and 'class="visually-hidden">Avaa YTL' in blk and 'class="yo-topic" lang="fi"' in blk)
+expect("reference reads season, year and task number; a letter part follows its task", "Syksy 2026 · tehtävä 6.3" in blk and "tehtävä 5b" in blk6, blk6[:900])
+expect("every link is to the exam's own page", all(h.startswith("https://") and "ylioppilastutkinto.fi" in h for h in __import__("re").findall(r'href="([^"]+)"', blk)))
 
 # ---- part 5: the weekly workflow's script (scripts/yo_linkit.sh, work queue 47.2): a failure fails the run with a report -----------
 import os, subprocess, tempfile

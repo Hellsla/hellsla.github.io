@@ -49,10 +49,10 @@ a["inq-data-mu-g"] = sum(F / mm for mm, F in data) / 4  # mistake: F/m without g
 a["inq-siirto"] = 8.0 * g * math.sin(r(15))             # x (up the belt): F_mu0 − mg sin α = 0 → 20,3 N
 a["inq-siirto-cos"] = 8.0 * g * math.cos(r(15))         # mistake: 75,8 N
 a["inq-siirto-mg"] = 8.0 * g                            # mistake: 78,5 N
-# check-2: a book slides down at constant velocity at 17°
-a["inq-check2"] = math.tan(r(17))                       # mu = tan α = 0,306
-a["inq-check2-sin"] = math.sin(r(17))                   # mistake 0,292
-a["inq-check2-cos"] = math.cos(r(17))                   # mistake 0,956
+# check-2: a book slides down at constant velocity at 22° (sin α is over 5 % off tan α)
+a["inq-check2"] = math.tan(r(22))                       # mu = tan α = 0,404
+a["inq-check2-sin"] = math.sin(r(22))                   # mistake 0,375
+a["inq-check2-cos"] = math.cos(r(22))                   # mistake 0,927
 # check-3 (draw): box pulled up a 20° slope at constant velocity by a rope along the slope, m = 20 kg, mu = 0,25
 m3, al3, mu3 = 20, r(20), 0.25
 a["inq-check3-N"] = m3 * g * math.cos(al3)              # y: N − mg cos α = 0 → 184,4 N

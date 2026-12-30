@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b15024ef54bdee8f
+CONTENT-HASH: 4382f64601fbcdb3
 
 ## Blocking
 
 ## Polish
-- inquiry.json hook question — "mihin kaikkiin lamppuihin virta lakkaa kulkemasta, kun yksi lamppu sammuu" is clumsy — "Miksi valosarjan kaikki lamput sammuvat, kun yksi rikkoutuu, mutta jatkojohdon valaisimet eivät?"
-- inquiry.json ennuste-2 — three options, one of them nearly self-evident; add a distractor such as "90 mA" (a half-way guess) to make the prediction less guessable.
-- inquiry.json koe-1 — U1 + U2 is left to the student to add; a measured column "U_1 + U_2" would show the constant sum in the table itself.
-- lesson.md Esimerkki/siirto — "kaksi merkitsevää numeroa kuten jännitteessä" repeats in every solution; harmless, shorten if space is needed.
+- lang/fi.json, sims.fy6-4.samavirta — the series circuit is labelled "sama virta" on the canvas, stating Koe 1's finding before the student compares $I_1$ and $I_2$ — drop the label; the readings show it.
+- lesson.md:93 — the lamp-and-resistor load-line graph gives no way to find $I \approx 0{,}18\,\text{A}$, a step beyond the chapter's formulas — add "Virta on se arvo, jolla kahden jännitteen summa on $5{,}0\,\text{V}$; se etsitään kuvaajasta kokeilemalla."
+- inquiry.json:285 — the Johtopäätös prompt packs five questions and a disclaimer into one paragraph — number three: virta ja jännite sarjassa; rinnan; kokonaisresistanssi.
+- inquiry.json:20 — "mihin kaikkiin lamppuihin virta lakkaa kulkemasta" — "mitkä lamput jäävät ilman virtaa".
 
 ## Checked
-- Path: Ohm retrieval -> two predictions -> sim with two locked experiments -> conclusion -> theory -> example -> transfer; the opening question is answered only in the reflection after commitment.
-- Both predictions are refutable: the sim computes U=RI, but the emergent readouts (I1 unchanged when R2 varies, R falling) test the common misconceptions; feedback names evidence and repairs the misconception.
-- Variable control: mode, U, R1 locked, only R2 varied; min 2 before reveal.
-- Sim at 390 px: circuit, readouts and controls legible, purple dots and orange glow explained in the howto; model values labelled as such.
-- Figures (series, parallel, graph, mixed, siirto) present, each beside its paragraph, with descriptions; the siirto figure is needed to answer and its description does not give the answer.
-- Example staged in seven steps with principle explained and a sanity check; it differs from the transfer task.
-- Etsi virhe and tarkistus-1/2 use misconception-based distractors; explain criteria are observable.
-- Exit ticket tests series sum and parallel reasoning; core idea covered.
-- Finnish: terms match glossary; case after number+unit correct; reading level suitable.
-- Workload: about one lesson; reflect, kertaus and the third check are optional.
+- Packet read (lesson, inquiry, exit ticket, sim spec); both halves of the Miksi question are answered in Sarjaankytkentä and Rinnankytkentä.
+- Contact sheets 1–4 at three-quarter size, 5–7 (exercise solutions) at half size only.
+- Full size: simulation 390, Tutki 1280, theory 1280 parts 1–2.
+- Each prediction has its own experiment with locked variables and can be refuted; wrong-option feedback repairs the current-consumption and fixed-current ideas.
+- Figures sit with their paragraphs and are legible; worked example has seven stages and differs from the transfer task's values.
+- Not checked: simulation operated in a browser; exercises; theory 1280 parts 3–4 at full size.

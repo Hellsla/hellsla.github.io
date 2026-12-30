@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "fy6-r-varaus",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-1"
+ ],
+ "taito": "sahkovirta-ja-varaus",
+ "siemen": 20262301,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "varaus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "I": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lamppu",
+     "alue": {
+      "I": [
+       "0.100",
+       "0.500"
+      ],
+      "t": [
+       "1.00",
+       "30.0"
+      ]
+     }
+    },
+    {
+     "id": "laturi",
+     "alue": {
+      "I": [
+       "0.500",
+       "2.00"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "I*t",
+    "yksikko": "C",
+    "sn": [
+     "I",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "varaus-min",
+     "kaava": "I*t"
+    },
+    {
+     "id": "varaus-jako",
+     "kaava": "t*60/I"
+    }
+   ]
+  },
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "Q": {
+     "yksikko": "C",
+     "sn": 3
+    },
+    "I": {
+     "yksikko": "A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lamppu",
+     "alue": {
+      "Q": [
+       "101",
+       "999"
+      ],
+      "I": [
+       "0.100",
+       "0.500"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Q/I",
+    "yksikko": "min",
+    "sn": [
+     "Q",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aika-s",
+     "kaava": "Q/I"
+    },
+    {
+     "id": "aika-kerto",
+     "kaava": "Q*I/60"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "varaus",
+   "syote": {
+    "I": "0.350",
+    "t": "24.0"
+   },
+   "vastaus": "504"
+  },
+  {
+   "variantti": "varaus",
+   "syote": {
+    "I": "0.100",
+    "t": "1.00"
+   },
+   "vastaus": "6.00"
+  },
+  {
+   "variantti": "varaus",
+   "syote": {
+    "I": "0.500",
+    "t": "30.0"
+   },
+   "vastaus": "900"
+  },
+  {
+   "variantti": "varaus",
+   "syote": {
+    "I": "0.135",
+    "t": "2.10"
+   },
+   "vastaus": "17.0"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "Q": "504",
+    "I": "0.350"
+   },
+   "vastaus": "24.0"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "Q": "101",
+    "I": "0.500"
+   },
+   "vastaus": "3.37"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "Q": "250",
+    "I": "0.330"
+   },
+   "vastaus": "12.6"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "Q": "101",
+    "I": "0.100"
+   },
+   "vastaus": "16.8"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "Q": "999",
+    "I": "0.500"
+   },
+   "vastaus": "33.3"
+  }
+ ]
+}

@@ -54,7 +54,7 @@
 
 **Kysytty:** annosnopeus $\dot{H}_2$ etäisyydellä $r_2$
 
-**Periaate:** Pistemäisestä lähteestä säteily leviää joka suuntaan pallon pinnalle, jonka ala on $4\pi r^2$. Ilma ei vaimenna säteilyä, joten annosnopeus on kääntäen verrannollinen etäisyyden neliöön. Se tarkoittaa, että kun etäisyys kasvaa, annosnopeus pienenee etäisyyden neliön verran.
+**Periaate:** Pistemäisestä lähteestä säteily leviää joka suuntaan pallon pinnalle, jonka ala on $4\pi r^2$. Ilma ei vaimenna säteilyä, joten annosnopeus on kääntäen verrannollinen etäisyyden neliöön. Se tarkoittaa, että kun etäisyys kaksinkertaistuu, annosnopeus pienenee neljäsosaan.
 
 **Kaava:** $\dot{H}_2 = \dot{H}_1 \left(\dfrac{r_1}{r_2}\right)^2$
 
@@ -103,7 +103,7 @@ $$
 
 **Vastaus:** $1{,}2\,\text{mSv}$. Vastauksessa on kaksi merkitsevää numeroa, kuten energiassa $0{,}60\,\text{mJ}$ ja massassa $20\,\text{g}$.
 
-**Järkevyys:** Kilpirauhasen oma annos $30\,\text{mSv}$ on suuri. Säteilytetään kuitenkin vain pientä ja melko vähän herkkää elintä. Siksi efektiivinen annos on vain $4\,\%$ siitä.
+**Järkevyys:** Kilpirauhasen oma annos $30\,\text{mSv}$ on suuri. Säteilytetään kuitenkin vain pientä ja melko vähän herkkää elintä. Siksi efektiivinen annos on vain $4\,\%$ siitä. Efektiivisellä annoksella arvioidaan koko kehon pitkän aikavälin syöpäriskiä keskimääräiselle ihmiselle.
 
 ## fy8-13-L2-02
 **Annettu:** annosnopeus $\dot{H}_1 = 150\,\mu\text{Sv/h}$ etäisyydellä $r_1 = 1{,}0\,\text{m}$, työpisteen etäisyys $r_2 = 2{,}5\,\text{m}$, sallittu annos $H = 100\,\mu\text{Sv}$
@@ -562,7 +562,7 @@ E &\approx 6\,\text{J/kg} \cdot 70\,\text{kg} \\
 &\approx 4\cdot10^{2}\,\text{J}
 \end{aligned}$$
 
-Siis noin $10^{3}\,\text{J}$.
+Kerroin 4 on yli rajan $\sqrt{10} \approx 3{,}2$. Suuruusluokka on siis noin $10^{3}\,\text{J}$.
 
 **Tarkempi lasku.** $$\begin{aligned}
 E &= Dm \\
@@ -571,7 +571,7 @@ E &= Dm \\
 &= 4{,}2\cdot10^{2}\,\text{J}
 \end{aligned}$$
 
-Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\,\text{J}$.
+Kerroin 4,2 on yli noin $3$, joten suuruusluokka on $10^{3}\,\text{J}$. Raja on $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
 
 **Vastaus:** $10^{3}\,\text{J}$. Perustelu: $E = Dm$ ja $1\,\text{Gy} = 1\,\text{J/kg}$.
 

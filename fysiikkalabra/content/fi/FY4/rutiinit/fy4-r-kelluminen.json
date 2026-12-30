@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Kelluminen",
+ "variantit": {
+  "kelluminen-upos": {
+   "tilanne": {
+    "puupalikka": "Puupalikka kelluu vedessä (tiheys $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$). Sen tilavuus on ${{V}}\\,\\text{dm}^{3}$ ja tiheys ${{r}}\\,\\text{kg/m}^{3}$.",
+    "muovi": "Muovikappale kelluu vedessä (tiheys $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$). Sen tilavuus on ${{V}}\\,\\text{dm}^{3}$ ja tiheys ${{r}}\\,\\text{kg/m}^{3}$.",
+    "polli": "Puupölli kelluu vedessä (tiheys $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$). Sen tilavuus on ${{V}}\\,\\text{dm}^{3}$ ja tiheys ${{r}}\\,\\text{kg/m}^{3}$."
+   },
+   "kysymys": "Kuinka suuri tilavuus kappaleesta on upoksissa?",
+   "kuva_alt": "Kappale kelluu vesiastiassa osittain upoksissa. Mittaviivat näyttävät koko kappaleen tilavuuden V ja upoksissa olevan osan tilavuuden Vsyrj. Vieressä on voimakuvio: noste ylöspäin ja paino alaspäin.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\text{dm}^{3}$, $\\rho={{r}}\\,\\text{kg/m}^{3}$, $\\rho_\\text{vesi}=1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kysytty: upoksissa oleva tilavuus $V_\\text{syrj}$.",
+    "**Periaate.** Kelluva kappale on tasapainossa, $\\Sigma\\overline{F}=\\overline{0}$: noste ja paino ovat yhtä suuret. Arkhimedeen lain mukaan noste on syrjäytetyn veden paino.",
+    "**Kaava.** $F_\\text{noste}=G$, eli $\\rho_\\text{vesi}V_\\text{syrj}g=\\rho Vg$. Kun $g$ supistetaan, saadaan $V_\\text{syrj}=\\dfrac{\\rho}{\\rho_\\text{vesi}}\\,V$.",
+    "**Muunnokset.** Ei tarvita: tiheyksien yksiköt supistuvat keskenään, joten tilavuus saadaan yksikössä $\\text{dm}^{3}$.",
+    "**Sijoitus.** $V_\\text{syrj}=\\dfrac{ {{r}}\\,\\text{kg/m}^{3} }{1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}}\\cdot{{V}}\\,\\text{dm}^{3}$",
+    "**Vastaus.** $V_\\text{syrj}={{a}}\\,\\text{dm}^{3}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kappaleen tiheys on veden tiheyttä pienempi, joten upoksissa oleva tilavuus $V_\\text{syrj}$ on pienempi kuin koko tilavuus $V$."
+   ]
+  },
+  "kelluminen-koko": {
+   "tilanne": {
+    "puupalikka": "Puupalikka kelluu vedessä (tiheys $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$). Sen tiheys on ${{r}}\\,\\text{kg/m}^{3}$, ja pinnan alla olevan osan tilavuus on ${{vu}}\\,\\text{dm}^{3}$.",
+    "muovi": "Muovikappale kelluu vedessä (tiheys $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$). Sen tiheys on ${{r}}\\,\\text{kg/m}^{3}$, ja pinnan alla olevan osan tilavuus on ${{vu}}\\,\\text{dm}^{3}$.",
+    "polli": "Puupölli kelluu vedessä (tiheys $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$). Sen tiheys on ${{r}}\\,\\text{kg/m}^{3}$, ja pinnan alla olevan osan tilavuus on ${{vu}}\\,\\text{dm}^{3}$."
+   },
+   "kysymys": "Mikä on koko kappaleen tilavuus?",
+   "kuva_alt": "Kappale kelluu vesiastiassa osittain upoksissa. Mittaviivat näyttävät koko kappaleen tilavuuden V ja upoksissa olevan osan tilavuuden Vsyrj. Vieressä on voimakuvio: noste ylöspäin ja paino alaspäin.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $V_\\text{syrj}={{vu}}\\,\\text{dm}^{3}$, $\\rho={{r}}\\,\\text{kg/m}^{3}$, $\\rho_\\text{vesi}=1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kysytty: koko tilavuus $V$.",
+    "**Periaate.** Kelluva kappale on tasapainossa, $\\Sigma\\overline{F}=\\overline{0}$: noste ja paino ovat yhtä suuret. Arkhimedeen lain mukaan noste on syrjäytetyn veden paino.",
+    "**Kaava.** $F_\\text{noste}=G$, eli $\\rho_\\text{vesi}V_\\text{syrj}g=\\rho Vg$. Kun $g$ supistetaan, saadaan $V=\\dfrac{\\rho_\\text{vesi}}{\\rho}\\,V_\\text{syrj}$.",
+    "**Muunnokset.** Ei tarvita: tiheyksien yksiköt supistuvat keskenään, joten tilavuus saadaan yksikössä $\\text{dm}^{3}$.",
+    "**Sijoitus.** $V=\\dfrac{1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}}{ {{r}}\\,\\text{kg/m}^{3} }\\cdot{{vu}}\\,\\text{dm}^{3}$",
+    "**Vastaus.** $V={{a}}\\,\\text{dm}^{3}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kappaleen tiheys on veden tiheyttä pienempi, joten upoksissa oleva tilavuus $V_\\text{syrj}$ on pienempi kuin koko tilavuus $V$."
+   ]
+  }
+ },
+ "virheet": {
+  "kelluminen-upos-pinnan-yla": "Laskit pinnan yläpuolelle jäävän osan. Upoksissa olevan osan osuus tilavuudesta on $\\rho/\\rho_\\text{vesi}$.",
+  "kelluminen-upos-kaanteinen": "Tiheyksien suhde on väärin päin: upoksissa ei voi olla enempää kuin koko kappale. Osuus on $\\rho/\\rho_\\text{vesi}$.",
+  "kelluminen-koko-kaanteinen": "Tiheyksien suhde on väärin päin. Koko kappale on suurempi kuin upoksissa oleva osa, joten upoksissa oleva tilavuus jaetaan osuudella $\\rho/\\rho_\\text{vesi}$.",
+  "kelluminen-koko-pinnan-yla": "Käytit pinnan yläpuolisen osan osuutta $1-\\rho/\\rho_\\text{vesi}$. Upoksissa olevan osan osuus on $\\rho/\\rho_\\text{vesi}$."
+ }
+}

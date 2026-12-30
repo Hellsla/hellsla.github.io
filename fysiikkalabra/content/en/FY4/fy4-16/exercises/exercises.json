@@ -38,6 +38,7 @@
     },
     {
       "id": "fy4-16-L1-05",
+      "figure": "fy4-16/ex-pulkka",
       "level": 1,
       "text": "A sled slides down a straight slope at a steady speed. The coefficient of sliding friction between the sled and the snow is $0.15$, and air resistance is ignored. How large is the angle of inclination of the slope?",
       "answer": 8.530766,
@@ -126,7 +127,7 @@
       "text": "A student of mass $60.0\\,\\text{kg}$ stands on a bathroom scale in a lift. The scale measures the normal force and shows it in kilograms, that is, divides it by $9.81\\,\\text{m/s}^2$. For a moment the scale shows $66.5\\,\\text{kg}$. How large is the acceleration of the lift at this moment, and in which direction does it point?",
       "answer": 1.06275,
       "unit": "m/s²",
-      "tolerance": 0.02,
+      "tolerance": 0.04,
       "fbd": "equations"
     },
     {
@@ -367,7 +368,11 @@
       "figure": "fy4-16/hissi-kuvaaja",
       "answer": 0.6433,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 9.167, "feedback": "You divided the normal force by the mass. The weight also acts on the person: find the net force first."},
+        {"value": 38.6, "feedback": "This is the net force. The question asks for the acceleration: which law connects the two?"}
+      ]
     }
   ],
   "level3": [
@@ -388,7 +393,12 @@
       "unit": "m/s",
       "tolerance": 0.05,
       "figure": "fy4-16/ex-hissi",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.143, "feedback": "This is the acceleration. The question asks for the speed: for how long does the lift accelerate?"},
+        {"value": 3.43, "feedback": "The time is the duration of the acceleration phase: its end time minus its start time, not a time on the axis."},
+        {"value": 17.33, "feedback": "The acceleration comes from the net force. Remember that the weight also acts on the person."}
+      ]
     },
     {
       "id": "fy4-16-L3-03",
@@ -442,7 +452,7 @@
       ],
       "answer": 2.205,
       "unit": "kN",
-      "tolerance": 0.03,
+      "tolerance": 0.02,
       "fbd": "equations",
       "data": {
         "caption": "Speed of the skydiver after the parachute opens",

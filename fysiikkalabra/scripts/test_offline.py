@@ -35,12 +35,12 @@ expect("site/sw.js is at the root and has no placeholder left", (SITE / "sw.js")
 expect("site/offline.js is at the root", (SITE / "offline.js").is_file())
 missing = [str(p.relative_to(SITE)) for p in SITE.rglob("*.html") if "vendor" not in p.relative_to(SITE).parts
            and "<main" in p.read_text(errors="ignore") and "offline.js" not in p.read_text(errors="ignore")
-           and p.relative_to(SITE).parts[0] not in ("laskuri", "prosessi", "esitykset", "tyokalut")]   # the standalone tools are single files, not the site's pages
+           and p.relative_to(SITE).parts[0] not in ("laskuri", "prosessi", "esitykset", "tyokalut", "kalvot")]   # the standalone tools are single files, not the site's pages
 expect("every page with the shared header or the lesson template loads offline.js", not missing, missing[:5])
 
 # manifest and icons (17a PR 2)
 import json, struct
-for d in [SITE] + [x for x in sorted(SITE.iterdir()) if x.is_dir() and (x / "index.html").is_file() and x.name not in ("vendor", "sims", "pics", "brand", "laskuri", "prosessi", "esitykset", "tyokalut")]:
+for d in [SITE] + [x for x in sorted(SITE.iterdir()) if x.is_dir() and (x / "index.html").is_file() and x.name not in ("vendor", "sims", "pics", "brand", "laskuri", "prosessi", "esitykset", "tyokalut", "kalvot", "ke")]:   # ke/: checked below
     try: m = json.loads((d / "manifest.webmanifest").read_text())
     except (OSError, ValueError): m = None
     nm = d.name if d != SITE else "root"
@@ -54,6 +54,12 @@ for d in [SITE] + [x for x in sorted(SITE.iterdir()) if x.is_dir() and (x / "ind
     pages = [x for x in d.glob("*.html") if "<main" in x.read_text(errors="ignore") and x.name != "404.html"]
     nolink = [x.name for x in pages if 'rel="manifest" href="manifest.webmanifest"' not in x.read_text(errors="ignore")]
     expect(f"{nm}: every page links the manifest", not nolink, nolink[:5])
+# the chemistry pages (scripts/kemia.py) are in the root app: its scope "./" covers ke/, and they link its manifest, not one of their own
+# (another language's site/<lang>/ke/ links that language's manifest the same way)
+for folder in [SITE / "ke"] + sorted(SITE.glob("*/ke")):
+    ke = sorted(folder.glob("*.html"))
+    nolink = [x.name for x in ke if 'rel="manifest" href="../manifest.webmanifest"' not in x.read_text(errors="ignore")]
+    expect(f"{folder.relative_to(SITE)}: every chemistry page links its language's manifest", ke and not nolink and (folder.parent / "manifest.webmanifest").is_file(), nolink[:5])
 
 OVERRIDE = {}
 

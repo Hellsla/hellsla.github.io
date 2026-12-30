@@ -40,5 +40,12 @@
       "term": "Geiger-Müller-putki",
       "explain": "Mittalaite, joka laskee ionisoivia tapahtumia. Jokainen tapahtuma aiheuttaa virtapulssin, jonka laskuri laskee."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-elektronivoltti": "Elektronivoltti on energian yksikkö. $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+    "card:fy8-radioaktiivisuus": "Radioaktiivisista ytimistä lähtee $\\alpha$- tai $\\beta$-hiukkasia tai $\\gamma$-fotoneja.",
+    "card:fy8-puoliintumisaika": "Puoliintumisajassa puolet jäljellä olevista hajoaa: $N = N_0(\\tfrac12)^{t/T_{1/2}}$.",
+    "math:logaritmi": "Logaritmilla eksponentti saadaan alas: $\\ln a^b = b\\ln a$."
+  }
 }

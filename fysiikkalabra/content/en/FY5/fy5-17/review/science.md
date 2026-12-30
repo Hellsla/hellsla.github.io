@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ae9471de1dc6d58e
+CONTENT-HASH: 5ef73e2510d66c4e
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:137 — the chain jumps from m/s · µs to cm; an intermediate $0.040\,\text{m}$ would show the conversion — optional.
-- lesson.md:206 — "a higher frequency means a shorter wavelength" gives the direction; "$\lambda = v/f$ is inversely proportional to $f$" would justify the halving exactly — optional.
+- inquiry.json, `rajapinnat`: the prompt asks which information in the table explains the shadow, but the correct option's second sentence (bone attenuates) is not in the table — for example "Which explanation fits the table best?". The option is right and agrees with the theory.
 
 ## Checked
-- Scope: only the three new `pysahdy` blocks (teacher's scope note 2026-11-20).
-- Block 1 recomputed: $1540\,\text{m/s}\cdot 26\,\mu\text{s} = 0.0400\,\text{m} \approx 4.0\,\text{cm}$, depth $2.0\,\text{cm}$; two figures from the 26 µs datum; answerable from the Core idea paragraph (round trip, 1540 m/s).
-- Block 1 pre-empts no later item (Predict 65 µs, Investigate 40 µs, eye check 31.0 µs use other data).
-- Block 2: $v$ fixed by the tissue, so doubling $f$ halves $\lambda$; consistent with the table above (0.31 → 0.15 mm, recomputed 0.308 → 0.154 mm).
-- Block 3: surface waves slower than P and S, arrive last, largest amplitude; agrees with the Earthquake waves paragraph and the glossary.
-- Same numbers and claims as the Finnish blocks; decimal points correct for English.
-- Hash ae9471de1dc6d58e at start and end.
-
-## Vanhan sisällön löydökset
-- none
+- Basis: the packet's diff is empty (its base is already this hash), so the English changes were read from git against the pass of 9f9d02aacdad69a5 (de4a208ec1): one option in inquiry.json.
+- The new option is right: 40 % reflected gives the bright line, but about 60 % passes, so the shadow also needs the attenuation in bone. The old wording ("only a little sound gets behind the bone") left that cause out.
+- It agrees with its own feedback, the feedback of the speed option and the theory (lesson.md:34).
+- Exactly one option is right: a higher speed only shifts the drawn depth, and the third option contradicts the table (40 % against 1 %).
+- Hash the same at the start and the end.

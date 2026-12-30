@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3cdbb20d29217efb
+CONTENT-HASH: 553d021587d0ef4b
 
-(one line: delta review of s2 d, s3 c, s4 c under B 312; source text only, no renders; the rest not re-judged)
+Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content was not reassessed.
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] s2 d error_sources: decimal point and units correct; nothing to change.
+- [Minor] en sovella/tasks.json, conclusion detail — ”So the resistance … is about $0.5$–$3\,\Omega$, so it is larger …” has a doubled so — ”… $0.5$–$3\,\Omega$, which is larger than …”.
 
 ## Checked
-- Diff of en tasks.json (s2 d, s3 c, s4 c criteria and points); no captures opened, source text only.
-- Math notation: $...$ intact, units as \,\Omega / \,\text{W} etc., \cdot not x; JSON parses.
-- Terms consistent across fi, en, fi-easy (contact resistance, systematic error, reasonableness criterion); merged criteria read as one sentence group, lengths acceptable.
+- Sentence on the 102 % total rendered at 390 px; pie shares 3+6+15+16+17+14+15+16 = 102. The other change is only the Finnish keys in figures.json (read from the diff); the English figure texts are unchanged.
+- 273.15 K lines rendered at 390 px; no KaTeX errors or horizontal overflow at 390 and 1280 px.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

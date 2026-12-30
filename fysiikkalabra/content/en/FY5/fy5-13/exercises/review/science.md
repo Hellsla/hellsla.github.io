@@ -1,24 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 227a47f287a871f2
-Mode: delta (Formula steps rewritten as aligned derivations from the basic equations)
-Round 1
+CONTENT-HASH: dacc46adf246c363
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- solutions.md fy5-13-L3-05 Formula — $v_\text{open} = f_1 \cdot 2L$ and $v_\text{closed} = f_1 \cdot 4L$ appear with no source. The old line derived them from $f_1 = v/(2L)$ and $f_1 = v/(4L)$, and also said $n$ is odd for the closed tube — start the chain from $f_n = n\,v/(2L)$ and $f_n = n\,v/(4L)$ ($n$ odd). The Principle states both, so this is not wrong.
+- exercises.json:12–170, the shared hint "the length of the string or pipe" — each task has only one of the two — name it (carried over).
 
 ## Checked
-- The only changes are the 16 Formula lines; no other line changed (script).
-- Each chain now starts from the standing-wave condition ($L = n\lambda_n/2$, or $L = n\lambda_n/4$ with $n$ odd) and $v = f\lambda$, and is solved in symbols to the old end formula the Substitution uses.
-- L1-01, L1-02 and L1-08: $f_1 = v/(2L)$ gives 41.0 Hz, 515 Hz and 100 Hz.
-- L1-03: $f_1 = v/(4L)$ gives 32.7 Hz.
-- L2-02: $v = 4Lf$ gives 340 m/s.
-- L2-03: $L = 3v/(2f_3)$ gives 33.3 cm. L2-04: $v = 2Lf/n$ with $n = 4$ gives 60.0 m/s.
-- L2-01, L1-09 and L2-09: $\Delta f = (v_2 - v_1)/(2L)$ and $\Delta f = v/(2L)$ give 5.38 Hz, 640 Hz and 31.25 Hz.
-- L3-01: $f_\text{c} = f_\text{o}/2$ gives 131 Hz.
-- L3-02 and L3-03: adjacent resonances differ by $f_1$ (open) or $2f_1$ (closed); this gives 110 Hz and 0.500 m.
-- L2-06: $L_1 = \lambda/4 - e$ and $L_3 = 5\lambda/4 - e$, so $\lambda = L_3 - L_1 = 0.670$ m, $v = 343$ m/s and $e = 0.45$ cm.
-- L2-05 and L3-05: the mean of $f_n/n$ with $v = 2Lf_1$ (or $4Lf_1$) gives 122.8 m/s and 331 m/s. The Substitutions, answers and tolerances are unchanged.
-- Hash is the same at the start and the end.
+- Delta, round 1: the packet's diff judged in the context of its tasks.
+- L3-03: the hint is right: only odd multiples of f₁, so the gap 340 Hz is 2f₁; f₁ = 170 Hz, L = 0.500 m. It does not give the answer.
+- L2-06: λ = 67.0 cm, v = 343.0 m/s, e = 16.75 − 16.3 = 0.45 cm; "about 0.5 cm" suits readings to 0.1 cm.
+- L2-06 check with the unrounded e: 49.8 and 83.3 cm against 49.9 and 83.3 cm.
+- Answers, tolerances, mistake values and correct options equal the Finnish set (script comparison).
+- Hash the same at the start and the end.

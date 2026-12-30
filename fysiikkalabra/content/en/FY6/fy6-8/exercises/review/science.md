@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8c9f1e66f8a4dcab
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography,wording from a65b3da0c07dac65 base b5600a6
+CONTENT-HASH: 36300a016a6b6dc9
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Every new Formula block starts from the terminal-voltage law U = E − R_sI or the loop (voltage) law E − R_sI − RI = 0 and derives the asked form; each row is a correct equation.
-- Short circuit: 0 = E − R_sI_k → I_k = E/R_s; correct.
-- n identical cells in parallel: 1/R_s = n/R_s1 → R_s1/n; two in parallel with I = I1 + I1 → I1 = I/2 (current law); correct for identical cells.
-- Series cells: E = 2E1, R_s = 2R_s1; one reversed: E = E1, R_s = 3R_s1; correct.
-- Two-point fits: subtracting the two U equations gives R_s = (U1 − U2)/(I2 − I1); ΔU = −R_sΔI; the battery-crossing task U_A = U_B → I = (E_A − E_B)/(R_A − R_B); wire task slope −(R_s + R_j); all correct.
-- Recomputed: R_A 0.50 Ω, R_B 0.22 Ω, crossing ≈ 0.39 A ≈ 0.4 A, 3.91 V with wires, aged-battery powers 0.47/0.53/0.47/0.34 W; numbers in the diff unchanged.
-- Paragraph splits in Principle, Model answer and Reasonableness change no physics or reasoning order.
-- Content hash checked at start and end.
+- Delta, round 1: the packet's diff judged in the context of its task (L3-04); unchanged solutions were not read again.
+- L3-04 b: 1.10/3.10 = 0.3548, which rounds to the answer 35 % (0.355 invited rounding to 36 %). From the rounded powers 0.264/0.745 = 0.354, also 35 %.
+- L3-04 b: I = 0.490 A, EI = 0.745 W, R_s I² = 0.264 W; new battery 0.111.
+- L3-04 c: 0.47, 0.53, 0.47 and 0.34 W, largest at R = R_s, where the share is 0.50.
+- L3-04 answer 35 %, tolerance and unit agree with answers.py and the Finnish set; numeric answers and tolerances of the whole set equal the Finnish ones (script comparison).
+- Hash the same at the start and the end.

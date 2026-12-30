@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1b3607514b20a50b
-SCOPE: delta added-exercise from 61af862a9c150717 base 80871a5bf658
+CONTENT-HASH: fd0faa1b04fcfd74
 
 ## Blocking
 
-
 ## Polish
-- [Minor] solutions.md fy7-3-L1-09 Arvio päässä — ends "tarkka lasku ratkaisee" after the interval $10^{-3}\ldots10^{-2}\,\text{T}$, which leaves the in-head estimate undecided — name the estimate ($4\cdot10^{-3}\,\text{T}$, factor over 3, so $10^{-2}\,\text{T}$) instead.
+- none
 
 ## Checked
-- fy7-3-open-exercises-1280-6 and -7: new task 3-9 with choices, solution rows, stacked fractions and units; all render cleanly, set still reads as one.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-3.html with the solutions open (changed steps only).
+- Cards: 3-9, 3-24, the 4,7 mT reasonableness card, 3-22 with figure task-two-wires.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

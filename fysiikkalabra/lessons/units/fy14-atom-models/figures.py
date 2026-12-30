@@ -108,8 +108,8 @@ def scatter():
 def lines():
     """The visible lines of hydrogen on a wavelength scale, as seen through a grating."""
     f = Fig("fy14am-lines", 250, "The visible spectrum of hydrogen gas as seen through a grating, on a wavelength scale from 380 to "
-            "720 nanometres. On a dark background there are only four thin bright lines: violet at 410 nanometres, blue at 434, "
-            "turquoise at 486 and red at 656 nanometres. Between them there is no light.")
+            "720 nanometres. On a dark background there are four thin bright lines: violet at 410 nanometres, blue at 434, "
+            "turquoise at 486 and red at 656 nanometres. Weaker lines below 400 nanometres are not drawn.")
     X = lambda l: 40 + (l - 380) / (720 - 380) * 520
     f.rect(40, 60, 520, 90, "#15191e", INK, 2)
     for lam, col in BALMER:

@@ -25,7 +25,6 @@ asked anywhere. In texts, [label](page.html#id) is a link and $...$ is LaTeX.
   python scripts/lumatutor.py   validate (also run by build.py)
 """
 import json, re, sys, pathlib, html as _h
-from urllib.parse import quote
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 import i18n, jaksot
@@ -93,262 +92,84 @@ def all_pages(d, ws):
 def climate(): return json.loads(DATA_FILE.read_text())
 
 
+# --- the pages: each a list of blocks (scripts/lohkot_lumatutor.py), drawn by scripts/jaksot.py --------------------------
+SCRIPT = {"type": "skripti", "src": "lumatutor.js"}
+
+
+def _blocks():
+    import lohkot_lumatutor   # registers LUMA-tutor's block types; imported here because it imports this module
+    return lohkot_lumatutor
+
+
+def compose(*blocks):
+    _blocks()
+    return jaksot.draw(blocks)
+
+
+def sec(id_, title, *blocks, lead="", cls=""):
+    """A section of a page: the shared "osio" block; the [label](href) links of its lead become links."""
+    return {"type": "osio", "id": id_, "title": title, "inner": list(blocks), "lead": lead, "cls": "lt-sec" + (" " + cls if cls else ""), "text": _blocks().tx}
+
+
+def part(d, sid, p, *blocks, after=()):
+    """One of the five parts: its heading, its blocks and the previous and next part."""
+    return compose({"type": "lt-osan-otsake", "d": d, "id": sid, "title": p["title"], "lead": p["lead"]}, *blocks,
+                   {"type": "lt-selaus", "d": d, "current": section_of(d, sid)["page"]}, *after)
+
+
 # --- text ------------------------------------------------------------------------------------------------------------
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
-
-
-def tx(s):
-    """A text with its [label](href) links; LaTeX between $ stays as it is for KaTeX."""
-    out, pos = [], 0
-    for m in LINK.finditer(s):
-        out.append(esc(s[pos:m.start()]))
-        out.append(f'<a href="{esc(m.group(2))}">{esc(m.group(1))}</a>'); pos = m.end()
-    return "".join(out) + esc(s[pos:])
-
-
-def plain(s):
-    """The same text without link markup or LaTeX dollars, for a .txt template."""
-    s = LINK.sub(r"\1", s)
-    return re.sub(r"\$([^$]*)\$", lambda m: re.sub(r"\\[a-z]+\{([^{}]*)\}|\\[,;]|[{}\\]", lambda k: k.group(1) or " " if k.group(0).startswith("\\") else "", m.group(1)), s)
-
-
-def ul(items, cls=""):
-    return f'<ul{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{tx(x)}</li>" for x in items) + "</ul>"
-
-
-def sec(id_, title, inner, lead="", cls=""):
-    return (f'<section class="ahjo-sec kr-sec lt-sec{" " + cls if cls else ""}" id="{id_}" aria-labelledby="h-{id_}"><h2 id="h-{id_}">{esc(title)}</h2>'
-            + (f'<p class="ahjo-sec-lead">{tx(lead)}</p>' if lead else "") + inner + '</section>')
-
-
-def ext_link(d, title, url):
-    return (f'<a href="{esc(url)}" rel="external noopener" target="_blank">{esc(title)}{icon("ext", "ahjo-icon kr-ext")}'
-            f'<span class="visually-hidden"> ({esc(d["ui"]["external"])})</span></a>')
-
-
-def nav(d, current):
-    u = d["ui"]
-    items = [(PAGE, u["nav_home"])] + [(s["page"], s["title"]) for s in d["sections"]] + [(TOOLS, u["nav_tools"])]
-    return (f'<nav class="ahjo-nav kr-nav lt-nav" aria-label="{esc(u["nav_label"])}"><ul>'
-            + "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
-            + '</ul></nav>')
-
-
-def page_head(d, title, lead, current, eyebrow=None):
-    return (f'<header class="kr-head lt-head"><p class="ahjo-eyebrow">{esc(eyebrow or d["_course_title"])}</p><h1>{esc(title)}</h1>'
-            f'<p class="lead">{tx(lead)}</p></header>' + nav(d, current))
-
-
-def pager(d, current):
-    """Edellinen osa / Seuraava osa at a page's end, along the course's order."""
-    u = d["ui"]
-    order = [(PAGE, u["nav_home"])] + [(s["page"], s["title"]) for s in d["sections"]] + [(TOOLS, u["nav_tools"])]
-    i = [h for h, _ in order].index(current)
-    prev = order[i - 1] if i > 0 else None
-    nxt = order[i + 1] if i + 1 < len(order) else None
-    return ('<nav class="lt-pager" aria-label="' + esc(u["nav_label"]) + '">'
-            + (f'<a class="lt-pager-prev" href="{prev[0]}"><span class="lt-pager-k">{esc(u["prev"])}</span><span>{esc(prev[1])}</span></a>' if prev else '<span></span>')
-            + (f'<a class="lt-pager-next" href="{nxt[0]}"><span class="lt-pager-k">{esc(u["next"])}</span><span>{esc(nxt[1])}</span></a>' if nxt else '')
-            + '</nav>')
-
-
-def done_box(d, part):
-    return (f'<div class="lt-done"><h2 id="valmis">{esc(part["done_h"])}</h2>'
-            + '<ul class="lt-checks">' + "".join(f"<li>{tx(x)}</li>" for x in part["done"]) + '</ul></div>')
-
-
-def time_box(part):
-    return f'<p class="lt-time">{icon("clock")}<span><strong>{esc(part["time_h"])}.</strong> {tx(part["time"])}</span></p>'
 
 
 def lessons_label(d, n): return d["ui"]["lessons_value"].replace("{n}", str(n))
 
 
-# --- templates: one source, shown as a fill-in form, copied or downloaded as text --------------------------------------
-def form_html(blocks, fig=None, extra=None):
-    """A template's blocks as a printable form. Lines: '# title' (print only), '## heading', '? field', '?? field with
-    room', '[ ] check', '. text', '- item', '> monospace', '= a | b | c' (a table; following '- x' are its first cells,
-    none gives blank rows), '{figure:name}' (fig(name)), any other '{token}' (extra(token))."""
-    out, i, items = [], 0, []
-    def flush():
-        if items: out.append('<ul class="lt-form-list">' + "".join(items) + '</ul>'); items.clear()
-    while i < len(blocks):
-        b = blocks[i]
-        if b.startswith("- "):
-            items.append(f"<li>{tx(b[2:])}</li>"); i += 1; continue
-        flush()
-        if b.startswith("## "): out.append(f'<h3 class="lt-form-h">{tx(b[3:])}</h3>')
-        elif b.startswith("# "): out.append(f'<p class="lt-form-title">{tx(b[2:])}</p>')
-        elif b.startswith("?? "): out.append(f'<div class="lt-field lt-field-big"><span class="lt-field-q">{tx(b[3:])}</span><span class="lt-lines" aria-hidden="true"></span></div>')
-        elif b.startswith("? "): out.append(f'<div class="lt-field"><span class="lt-field-q">{tx(b[2:])}</span><span class="lt-line" aria-hidden="true"></span></div>')
-        elif b.startswith("[ ] "): out.append(f'<p class="lt-check"><span class="lt-box" aria-hidden="true"></span>{tx(b[4:])}</p>')
-        elif b.startswith(". "): out.append(f'<p class="lt-form-p">{tx(b[2:])}</p>')
-        elif b.startswith("> "): out.append(f'<p class="lt-mono">{esc(b[2:])}</p>')
-        elif b.startswith("= "):
-            cols = [c.strip() for c in b[2:].split("|")]
-            rows = []
-            while i + 1 < len(blocks) and blocks[i + 1].startswith("- "):
-                i += 1; rows.append(blocks[i][2:])
-            body = "".join(f'<tr><td>{tx(r)}</td>' + "<td></td>" * (len(cols) - 1) + '</tr>' for r in rows) if rows else \
-                "".join('<tr>' + "<td></td>" * len(cols) + '</tr>' for _ in range(10))
-            out.append(f'<table class="lt-table{"" if rows else " lt-table-log"}"><thead><tr>' + "".join(f'<th scope="col">{tx(c)}</th>' for c in cols)
-                       + f'</tr></thead><tbody>{body}</tbody></table>')
-        elif b.startswith("{figure:") and fig: out.append(fig(b[8:-1]))
-        elif b.startswith("{") and extra: out.append(extra(b[1:-1]))
-        else: out.append(f"<p>{tx(b)}</p>")
-        i += 1
-    flush()
-    return "".join(out)
-
-
-def form_text(blocks, extra=None):
-    """The same blocks as a plain text file to copy or download (no LaTeX, no links)."""
-    out, i = [], 0
-    while i < len(blocks):
-        b = blocks[i]
-        if b.startswith("## "): out += ["", b[3:].upper(), ""]
-        elif b.startswith("# "): out += [plain(b[2:]).upper(), "=" * len(b[2:]), ""]
-        elif b.startswith("?? "): out += [plain(b[3:]), "", "", ""]
-        elif b.startswith("? "): out += [plain(b[2:]) + ": ", ""]
-        elif b.startswith("[ ] "): out.append("[ ] " + plain(b[4:]))
-        elif b.startswith(". "): out += [plain(b[2:]), ""]
-        elif b.startswith("- "): out.append("- " + plain(b[2:]))
-        elif b.startswith("> "): out += [b[2:], ""]
-        elif b.startswith("= "):
-            cols = [plain(c.strip()) for c in b[2:].split("|")]
-            out.append(" | ".join(cols))
-            rows = []
-            while i + 1 < len(blocks) and blocks[i + 1].startswith("- "):
-                i += 1; rows.append(plain(blocks[i][2:]))
-            out += [r + " |" * (len(cols) - 1) for r in rows] or [" |" * (len(cols) - 1) for _ in range(10)]
-            out.append("")
-        elif b.startswith("{figure:"): pass
-        elif b.startswith("{") and extra: out += [extra(b[1:-1]), ""]
-        else: out.append(plain(b))
-        i += 1
-    return re.sub(r"\n{3,}", "\n\n\n", "\n".join(out)).strip() + "\n"
-
-
-def actions(d, tid, text, filename):
-    u = d["ui"]
-    return (f'<div class="lt-actions"><button type="button" class="kr-btn lt-btn" data-copy="lt-txt-{tid}" data-copied="{esc(u["copied"])}" hidden>{icon("copy")}{esc(u["copy"])}</button>'
-            f'<a class="kr-btn lt-btn" href="data:text/plain;charset=utf-8,{quote(text)}" download="{esc(filename)}">{icon("download")}{esc(u["download"])}</a>'
-            f'<button type="button" class="kr-btn lt-btn" data-print="{tid}" hidden>{icon("print")}{esc(u["print"])}</button>'
-            f'<span class="kr-copied lt-copied" role="status" aria-live="polite"></span></div>'
-            f'<pre id="lt-txt-{tid}" class="lt-src" hidden>{esc(text)}</pre>')
-
-
-def cards_html(blocks):
-    """The question cards: a card per question under its category, to cut out."""
-    out, cat = [], ""
-    for b in blocks:
-        if b.startswith("## "): cat = b[3:]
-        elif b.startswith("- "): out.append(f'<li class="lt-qcard"><span class="lt-qcard-k">{esc(cat)}</span><span class="lt-qcard-q">{tx(b[2:])}</span></li>')
-    return '<ul class="lt-qcards">' + "".join(out) + '</ul>'
-
-
-def template_section(d, t):
-    text = form_text(t["blocks"])
-    inner = (f'<p class="lt-tpl-use"><strong>{esc(d["ui"]["template_use"])}:</strong> {tx(t["use"])}</p>' + actions(d, t["id"], text, t["file"])
-             + f'<div class="lt-form">{cards_html(t["blocks"]) if t.get("cards") else form_html(t["blocks"])}</div>')
-    return (f'<section class="lt-tpl lt-printable" id="{t["id"]}" aria-labelledby="h-{t["id"]}"><h2 id="h-{t["id"]}">{esc(t["title"])}</h2>{inner}</section>')
-
-
-def template_ref(d, tid):
-    t = next(t for t in d["tyokalut"]["templates"] if t["id"] == tid)
-    text = form_text(t["blocks"])
-    return (f'<div class="lt-tpl-ref"><p><a href="{TOOLS}#{tid}">{icon("notebook")}{esc(t["title"])}</a> <span class="kr-note">{esc(d["ui"]["toolkit_lead_short"])}</span></p>'
-            + re.sub(r'<button type="button" class="kr-btn lt-btn" data-print=.*?</button>', "", actions(d, f"{tid}-ref", text, t["file"])) + '</div>')
-
-
 # --- the start page --------------------------------------------------------------------------------------------------
 def hub_body(d, head, ws):
     u, h = d["ui"], d["hub"]
-    head = head.replace('<p class="local-desc">', '<p class="local-desc lt-desc">', 1)
-    glance = ('<section class="lt-glance" aria-labelledby="h-glance"><h2 id="h-glance">' + esc(h["glance_h"]) + '</h2><ul class="lt-glance-list">'
-              + "".join(f'<li><a href="{esc(g["href"])}"><span class="lt-glance-q">{esc(g["q"])}</span><span class="lt-glance-a">{tx(g["a"])}</span></a></li>' for g in h["glance"])
-              + '</ul></section>')
-    plan = (f'<p class="ahjo-draft lt-plan" role="note">{icon("notebook")}<span><span class="ahjo-badge planned">{esc(u["plan_badge"])}</span> {tx(h["plan_note"])} '
-            f'{esc(u["status_ready"])}: ' + ", ".join(esc(w["title"]) for w in ws if w["status"] == "ready") + '.</span></p>')
-    intro = sec("mika", h["intro_h"], "".join(f"<p>{tx(p)}</p>" for p in h["intro"])
-                + f'<figure class="lt-idea"><blockquote><p>{esc(h["idea"])}</p></blockquote><figcaption>{tx(h["idea_text"])}</figcaption></figure>')
-    steps = ('<ol class="lt-path">' + "".join(
-        f'<li class="lt-path-step"><a href="{s["page"]}"><span class="lt-path-n" aria-hidden="true">{i}</span>{icon(s["icon"], "ahjo-icon lt-path-icon")}'
-        f'<span class="lt-path-t">{esc(s["title"])}</span><span class="lt-path-x">{tx(s["text"])}</span>'
-        f'<span class="lt-path-w">{esc(u["lessons"])}: {tx(lessons_label(d, s["lessons"]))}</span></a></li>' for i, s in enumerate(d["sections"], 1)) + '</ol>'
-        + f'<p class="lt-start"><a class="ahjo-cta lt-cta" href="{d["sections"][0]["page"]}">{esc(u["start"])}<span aria-hidden="true"> →</span></a> '
-        f'<a class="lt-tools-link" href="{TOOLS}">{icon("tools")}{esc(u["nav_tools"])}</a></p>')
-    path = sec("polku", h["path_h"], steps, h["path_lead"])
-    goals = sec("tavoitteet", h["goals_h"], f'<p>{esc(h["goals_lead"])}</p>' + ul(h["goals"], "lt-goals"))
-    rows = "".join(f'<tr><th scope="row"><a href="{s["page"]}">{esc(s["workload"])}</a></th><td>{s["lessons"]}</td><td>{s["lessons"] * 75}</td></tr>' for s in d["sections"])
-    total = sum(s["lessons"] for s in d["sections"])
-    table = (f'<table class="lt-table lt-workload"><thead><tr><th scope="col">{esc(u["time_part"])}</th><th scope="col">{esc(u["time_lessons"])}</th>'
-             f'<th scope="col">{esc(u["time_minutes"])}</th></tr></thead><tbody>{rows}</tbody><tfoot><tr><th scope="row">{esc(u["time_total"])}</th>'
-             f'<td>{total}</td><td>{big(total * 75)}</td></tr></tfoot></table>')
-    work = sec("tyomaara", h["workload_h"], table + f'<p class="kr-note">{tx(h["workload_rounding"])}</p>' + ul(h["workload_points"]), h["workload_lead"])
-    crit = '<ul class="kr-cards lt-criteria">' + "".join(f'<li class="kr-card"><h3>{esc(c["title"])}</h3><p>{tx(c["text"])}</p></li>' for c in h["criteria"]) + '</ul>'
-    req = sec("suoritus", h["requirements_h"], f'<p>{esc(h["requirements_lead"])}</p><ol class="lt-req">' + "".join(f"<li>{tx(x)}</li>" for x in h["requirements"]) + '</ol>'
-              + f'<h3 id="arviointi">{esc(h["assessment_h"])}</h3><p>{tx(h["assessment_lead"])}</p>{crit}')
-    safety = sec("vastuu", h["safety_h"], f'<p class="notice lt-safety-note" role="note">{icon("shield")}<span>{tx(h["safety"])}</span></p>')
-    cols = "".join(f'<div class="kr-ahjo-col"><h3>' + (f'<a href="{c["href"]}">{esc(c["title"])}</a>' if c["href"] else esc(c["title"])) + f'</h3>{ul(c["items"])}</div>' for c in h["links"])
-    links = sec("yhteydet", h["links_h"], f'<div class="kr-ahjo">{cols}</div>', h["links_lead"])
-    models = sec("esikuvat", h["models_h"], '<ul class="lt-models">' + "".join(
-        f'<li>{ext_link(d, m["name"], m["url"])} <span class="lt-model-org">{esc(m["org"])}</span><span class="lt-model-idea">{tx(m["idea"])}</span></li>' for m in h["models"])
-        + f'</ul><p class="kr-note">{esc(h["models_checked"])}</p>', h["models_lead"])
-    return head + nav(d, PAGE) + glance + plan + intro + path + goals + work + req + safety + links + models + pager(d, PAGE)
+    note = lambda text: {"type": "lt-kappale", "value": text, "cls": "kr-note"}
+    return compose(
+        {"type": "lt-rekisteriotsake", "head": head},
+        {"type": "lt-navi", "d": d, "current": PAGE},
+        {"type": "lt-lyhyesti", "hub": h},
+        {"type": "lt-suunnitelma", "value": h["plan_note"], "badge": u["plan_badge"], "label": u["status_ready"], "titles": [w["title"] for w in ws if w["status"] == "ready"]},
+        sec("mika", h["intro_h"], {"type": "lt-kappaleet", "texts": h["intro"]}, {"type": "lt-ajatus", "idea": h["idea"], "note": h["idea_text"]}),
+        sec("polku", h["path_h"], {"type": "lt-polku", "d": d}, lead=h["path_lead"]),
+        sec("tavoitteet", h["goals_h"], {"type": "lt-kappale", "value": h["goals_lead"]}, {"type": "lt-lista", "items": h["goals"], "cls": "lt-goals"}),
+        sec("tyomaara", h["workload_h"], {"type": "lt-tyomaara", "d": d}, note(h["workload_rounding"]), {"type": "lt-lista", "items": h["workload_points"]}, lead=h["workload_lead"]),
+        sec("suoritus", h["requirements_h"], {"type": "lt-kappale", "value": h["requirements_lead"]}, {"type": "lt-numerolista", "cls": "lt-req", "items": h["requirements"]},
+            {"type": "lt-arvioinnin-otsikko", "value": h["assessment_h"]}, {"type": "lt-kappale", "value": h["assessment_lead"]},
+            {"type": "lt-kortit", "cls": "lt-criteria", "cards": h["criteria"]}),
+        sec("vastuu", h["safety_h"], {"type": "lt-turvahuomio", "value": h["safety"]}),
+        sec("yhteydet", h["links_h"], {"type": "lt-yhteyspalstat", "cols": h["links"]}, lead=h["links_lead"]),
+        sec("esikuvat", h["models_h"], {"type": "lt-esikuvat", "d": d}, lead=h["models_lead"]),
+        {"type": "lt-selaus", "d": d, "current": PAGE})
 
 
 # --- the five parts --------------------------------------------------------------------------------------------------
 def section_of(d, sid): return next(s for s in d["sections"] if s["id"] == sid)
 
 
-def part_head(d, sid, title, lead):
-    s = section_of(d, sid); i = SECTION_IDS.index(sid) + 1
-    eyebrow = f'{d["_course_title"]} · {d["ui"]["part_n"].replace("{n}", str(i))} · {lessons_label(d, s["lessons"])}'
-    return page_head(d, title, lead, s["page"], eyebrow)
-
-
 def perehdy_body(d):
-    p = d["perehdy"]; u = d["ui"]
-    out = part_head(d, "perehdy", p["title"], p["lead"])
-    out += sec("miten", p["how_h"], "".join(f"<p>{tx(x)}</p>" for x in p["how"]))
-    titles = {t["id"]: t["title"] for t in p["topics"]}
-    meet = '<ol class="lt-meetings">' + "".join(
-        f'<li class="kr-card"><h3>{esc(m["title"])}</h3><p>{tx(m["text"])}</p><ul class="lt-meet-topics">'
-        + "".join(f'<li><a href="#{t}">{esc(titles[t])}</a></li>' for t in m["topics"]) + '</ul></li>' for m in p["meetings"]) + '</ol>'
-    out += sec("tapaamiset", p["meetings_h"], meet)
-    out += '<ol class="kr-stage-index lt-topic-index">' + "".join(f'<li><a href="#{t["id"]}">{esc(t["title"])}</a></li>' for t in p["topics"]) + '</ol>'
-    for i, t in enumerate(p["topics"], 1):
-        out += (f'<section class="kr-stage lt-topic" id="{t["id"]}" aria-labelledby="h-{t["id"]}"><header class="kr-stage-head"><span class="kr-stage-n" aria-hidden="true">{i}</span>'
-                f'<h2 id="h-{t["id"]}">{esc(t["title"])}</h2></header>'
-                + "".join(f"<p>{tx(x)}</p>" for x in t["text"])
-                + f'<div class="kr-stage-grid"><div class="lt-points">{ul(t["points"], "lt-keypoints")}</div><div class="kr-stage-do">'
-                f'<div class="kr-box kr-box-practice"><h3>{esc(t["practice"]["title"])}</h3><p>{tx(t["practice"]["text"])}</p></div>'
-                f'<div class="kr-box kr-box-mentor"><h3>{icon("bulb")}{esc(t["case"]["title"])}</h3><p>{tx(t["case"]["text"])}</p></div></div></div></section>')
-    return out + done_box(d, p) + pager(d, section_of(d, "perehdy")["page"])
+    p = d["perehdy"]
+    return part(d, "perehdy", p,
+        sec("miten", p["how_h"], {"type": "lt-kappaleet", "texts": p["how"]}),
+        sec("tapaamiset", p["meetings_h"], {"type": "lt-tapaamiset", "part": p}),
+        {"type": "lt-aiheet", "part": p},
+        {"type": "lt-valmis", "d": d, "part": p})
 
 
 def tutustu_body(d):
     p = d["tutustu"]
-    out = part_head(d, "tutustu", p["title"], p["lead"])
-    out += sec("miksi", p["why_h"], "".join(f"<p>{tx(x)}</p>" for x in p["why"]))
-    out += sec("tapahtumat", p["kinds_h"], ul(p["kinds"], "lt-tags") + f'<p class="kr-note">{tx(p["kinds_note"])}</p>', p["kinds_lead"])
-    out += sec("tavat", p["modes_h"], '<ul class="kr-cards lt-modes">' + "".join(f'<li class="kr-card"><h3>{esc(m["title"])}</h3><p>{tx(m["text"])}</p></li>' for m in p["modes"]) + '</ul>')
-    out += sec("vaiheet", p["steps_h"], '<div class="lt-steps3">' + "".join(f'<div class="lt-step3"><h3>{esc(s["title"])}</h3>{ul(s["items"])}</div>' for s in p["steps"]) + '</div>')
-    out += sec("havainnointi", p["observe_h"], '<ol class="lt-observe">' + "".join(f"<li>{tx(q)}</li>" for q in p["observe"]) + '</ol>'
-               + f'<p>{esc(p["template_note"])}</p>' + template_ref(d, "havainnointi"), p["observe_lead"])
-    out += time_box(p)
-    return out + done_box(d, p) + pager(d, section_of(d, "tutustu")["page"])
-
-
-def ws_meta(d, w, tax):
-    u = d["ui"]
-    dur = u["minutes"].replace("{n}", str(w["minutes"]))
-    return ('<dl class="lt-meta">'
-            f'<div><dt>{esc(u["audience"])}</dt><dd>{esc(tax["audience"][w["audience"]])}</dd></div>'
-            f'<div><dt>{esc(u["topic"])}</dt><dd>{esc(tax["topic"][w["topic"]])}</dd></div>'
-            f'<div><dt>{esc(u["duration"])}</dt><dd>{tx(dur)}{(" (" + esc(u["w_planned"]) + ")") if w["status"] == "idea" else ""}</dd></div>'
-            f'<div><dt>{esc(u["equipment"])}</dt><dd>{esc(", ".join(tax["equipment"][e] if i == 0 else tax["equipment"][e][0].lower() + tax["equipment"][e][1:] for i, e in enumerate(w["equipment"])))}</dd></div></dl>')
+    return part(d, "tutustu", p,
+        sec("miksi", p["why_h"], {"type": "lt-kappaleet", "texts": p["why"]}),
+        sec("tapahtumat", p["kinds_h"], {"type": "lt-lista", "items": p["kinds"], "cls": "lt-tags"}, {"type": "lt-kappale", "value": p["kinds_note"], "cls": "kr-note"}, lead=p["kinds_lead"]),
+        sec("tavat", p["modes_h"], {"type": "lt-kortit", "cls": "lt-modes", "cards": p["modes"]}),
+        sec("vaiheet", p["steps_h"], {"type": "lt-vaiheet", "steps": p["steps"]}),
+        sec("havainnointi", p["observe_h"], {"type": "lt-numerolista", "cls": "lt-observe", "items": p["observe"]},
+            {"type": "lt-kappale", "value": p["template_note"]}, {"type": "lt-pohjaviite", "d": d, "id": "havainnointi"}, lead=p["observe_lead"]),
+        {"type": "lt-aika", "part": p},
+        {"type": "lt-valmis", "d": d, "part": p})
 
 
 def duration_key(m): return "short" if m <= 20 else "mid" if m <= 30 else "long"
@@ -360,82 +181,50 @@ def lesson_links(w, ref):
 
 
 def suunnittele_body(d, ws, ref):
-    p, u, tax = d["suunnittele"], d["ui"], d["taxonomy"]
-    out = part_head(d, "suunnittele", p["title"], p["lead"])
-    def opts(key, values):
-        return (f'<label class="lt-f"><span>{esc(u["filter_" + key])}</span><select data-f="{key}"><option value="">{esc(u["filter_all"])}</option>'
-                + "".join(f'<option value="{k}">{esc(v)}</option>' for k, v in values) + '</select></label>')
-    used = lambda key: [k for k in tax[key] if any(w[key] == k for w in ws)]
-    filt = (f'<div class="lt-filter" hidden role="group" aria-labelledby="lt-filter-h"><p id="lt-filter-h" class="lt-filter-h">{esc(u["filter_h"])}</p><div class="lt-filter-row">'
-            + opts("topic", [(k, tax["topic"][k]) for k in used("topic")])
-            + opts("audience", [(k, tax["audience"][k]) for k in used("audience")])
-            + opts("duration", [(k, u["duration_" + k]) for k in ("short", "mid", "long")])
-            + opts("equipment", [(k, v) for k, v in tax["equipment"].items() if any(k in w["equipment"] for w in ws)])
-            + f'<button type="button" class="kr-btn lt-btn lt-reset">{esc(u["filter_reset"])}</button></div>'
-            f'<p class="lt-filter-n" role="status" aria-live="polite" data-shown="{esc(u["filter_shown"])}" data-none="{esc(u["filter_none"])}"></p></div>')
-    def card(w):
-        attrs = f'data-topic="{w["topic"]}" data-audience="{w["audience"]}" data-duration="{duration_key(w["minutes"])}" data-equipment="{" ".join(w["equipment"])}"'
-        badge = f'<span class="ahjo-badge{"" if w["status"] == "ready" else " planned"}">{esc(u["status_ready_short"] if w["status"] == "ready" else u["status_idea"])}</span>'
-        if w["status"] == "ready":
-            return (f'<li class="lt-wcard lt-ready" id="tp-{w["id"]}" {attrs}><a class="lt-wcard-link" href="{ws_page(w["id"])}"><span class="lt-wcard-head">{badge}</span>'
-                    f'<span class="lt-wcard-t">{esc(w["title"])}</span><span class="lt-wcard-x">{tx(w["short"])}</span>{ws_meta(d, w, tax)}'
-                    f'<span class="lt-wcard-go">{esc(u["open_card"])}<span aria-hidden="true"> →</span></span></a></li>')
-        refs = lesson_links(w, ref)
-        more = ([f'<a href="{esc(w["link"]["href"])}">{esc(w["link"]["title"])}</a>'] if w.get("link") else []) + [f'<a href="{href}">{esc(t)}</a>' for t, href in refs]
-        return (f'<li class="lt-wcard lt-idea-card" id="tp-{w["id"]}" {attrs}><div class="lt-wcard-head">{badge}</div><h4 class="lt-wcard-t">{esc(w["title"])}</h4>'
-                f'<p class="lt-wcard-x">{tx(w["short"])}</p>{ws_meta(d, w, tax)}<p><strong>{esc(u["w_idea"])}:</strong> {tx(w["idea"])}</p>'
-                f'<p class="lt-wcard-sub">{esc(u["w_open"])}</p>{ul(w["open"])}<p class="lt-wcard-sub">{esc(u["w_safety_notes"])}</p>{ul(w["safety"])}'
-                + (f'<p class="kr-note">' + " · ".join(more) + '</p>' if more else "") + '</li>')
-    ready = [w for w in ws if w["status"] == "ready"]; ideas = [w for w in ws if w["status"] == "idea"]
-    bank = (filt + f'<div class="lt-wgroup"><h3 id="valmiit">{esc(p["ready_h"])}</h3><ul class="lt-wcards">' + "".join(card(w) for w in ready) + '</ul></div>'
-            + f'<div class="lt-wgroup"><h3 id="jatkokehitys">{esc(p["ideas_h"])}</h3><p>{tx(p["ideas_lead"])}</p><ul class="lt-wcards lt-ideas">' + "".join(card(w) for w in ideas) + '</ul></div>'
-            + f'<p class="lt-filter-none kr-note" hidden>{esc(u["filter_none"])}</p>')
-    out += sec("pankki", p["bank_h"], bank, p["bank_lead"], cls="lt-bank")
-    own = '<ol class="lt-own">' + "".join(f'<li><h3>{esc(s["title"])}</h3><p>{tx(s["text"])}</p></li>' for s in p["own_steps"]) + '</ol>' + template_ref(d, "suunnittelu")
-    out += sec("oma", p["own_h"], own, p["own_lead"])
-    out += time_box(p) + sec("lisaa", p["add_h"], f'<p>{tx(p["add"])}</p>')
-    return out + done_box(d, p) + pager(d, section_of(d, "suunnittele")["page"]) + '<script src="lumatutor.js"></script>'
+    p = d["suunnittele"]
+    return part(d, "suunnittele", p,
+        sec("pankki", p["bank_h"], {"type": "lt-tyopajapankki", "d": d, "ws": ws, "ref": ref}, lead=p["bank_lead"], cls="lt-bank"),
+        sec("oma", p["own_h"], {"type": "lt-kysytyt", "cls": "lt-own", "items": p["own_steps"]}, {"type": "lt-pohjaviite", "d": d, "id": "suunnittelu"}, lead=p["own_lead"]),
+        {"type": "lt-aika", "part": p},
+        sec("lisaa", p["add_h"], {"type": "lt-kappale", "value": p["add"]}),
+        {"type": "lt-valmis", "d": d, "part": p},
+        after=(SCRIPT,))
 
 
 def toteuta_body(d):
     p = d["toteuta"]
-    out = part_head(d, "toteuta", p["title"], p["lead"])
-    out += sec("tapahtumat", p["kinds_h"], ul(p["kinds"], "lt-tags") + f'<p class="kr-note">{tx(p["kinds_note"])}</p>', p["kinds_lead"])
-    out += sec("tehtava", p["task_h"], '<ol class="lt-task">' + "".join(f'<li><h3>{esc(t["q"])}</h3><p>{tx(t["a"])}</p></li>' for t in p["task"]) + '</ol>'
-               + template_ref(d, "valmistelu"), p["task_lead"])
-    out += sec("roolit", p["roles_h"], '<ul class="kr-cards lt-roles">' + "".join(f'<li class="kr-card"><h3>{esc(r["title"])}</h3><p>{tx(r["text"])}</p></li>' for r in p["roles"]) + '</ul>'
-               + f'<p class="kr-note">{tx(p["roles_note"])}</p>')
-    out += sec("vastuu", p["responsibility_h"], f'<div class="notice lt-safety-note" role="note">{icon("shield")}{ul(p["responsibility"])}</div>' + template_ref(d, "turvallisuus"))
-    out += sec("vertaisohjaus", p["peer_h"], ul(p["peer"], "lt-tags") + f'<p class="kr-note">{tx(p["peer_note"])}</p>', p["peer_lead"])
-    out += time_box(p)
-    return out + done_box(d, p) + pager(d, section_of(d, "toteuta")["page"])
+    note = lambda text: {"type": "lt-kappale", "value": text, "cls": "kr-note"}
+    template = lambda tid: {"type": "lt-pohjaviite", "d": d, "id": tid}
+    return part(d, "toteuta", p,
+        sec("tapahtumat", p["kinds_h"], {"type": "lt-lista", "items": p["kinds"], "cls": "lt-tags"}, note(p["kinds_note"]), lead=p["kinds_lead"]),
+        sec("tehtava", p["task_h"], {"type": "lt-kysytyt", "cls": "lt-task", "items": p["task"], "head": "q", "body": "a"}, template("valmistelu"), lead=p["task_lead"]),
+        sec("roolit", p["roles_h"], {"type": "lt-kortit", "cls": "lt-roles", "cards": p["roles"]}, note(p["roles_note"])),
+        sec("vastuu", p["responsibility_h"], {"type": "lt-vastuulista", "items": p["responsibility"]}, template("turvallisuus")),
+        sec("vertaisohjaus", p["peer_h"], {"type": "lt-lista", "items": p["peer"], "cls": "lt-tags"}, note(p["peer_note"]), lead=p["peer_lead"]),
+        {"type": "lt-aika", "part": p},
+        {"type": "lt-valmis", "d": d, "part": p})
 
 
 def arvioi_body(d):
     p, h = d["arvioi"], d["hub"]
-    out = part_head(d, "arvioi", p["title"], p["lead"])
-    parts = '<ol class="lt-portfolio">' + "".join(
-        f'<li class="kr-card"><h3>{esc(x["title"])}</h3><p class="lt-when">{icon("clock")}{esc(x["when"])}</p>{ul(x["items"])}</li>' for x in p["parts"]) + '</ol>'
-    out += sec("portfolio", p["portfolio_h"], parts + f'<p>{tx(p["portfolio_template"])}</p>' + template_ref(d, "portfolio"), p["portfolio_lead"])
-    rows = "".join(f'<tr><th scope="row">{esc(s["title"])}</th><td>{s["lessons"] * 75}</td></tr>' for s in d["sections"])
-    table = (f'<table class="lt-table lt-targets"><caption>{esc(p["time_targets_h"])}</caption><thead><tr><th scope="col">{esc(d["ui"]["time_part"])}</th>'
-             f'<th scope="col">{esc(d["ui"]["time_minutes"])}</th></tr></thead><tbody>{rows}</tbody><tfoot><tr><th scope="row">{esc(d["ui"]["time_total"])}</th>'
-             f'<td>{big(sum(s["lessons"] for s in d["sections"]) * 75)}</td></tr></tfoot></table>')
-    out += sec("tyoaika", p["time_h"], table + f'<p class="kr-note">{tx(h["workload_rounding"])}</p><p>{tx(p["time_template"])}</p>' + template_ref(d, "tyoaika"), p["time_lead"])
-    crit = '<ul class="kr-cards lt-criteria">' + "".join(f'<li class="kr-card"><h3>{esc(c["title"])}</h3><p>{tx(c["text"])}</p></li>' for c in h["criteria"]) + '</ul>'
-    out += sec("itsearviointi", p["self_h"], crit + template_ref(d, "itsearviointi"), p["self_lead"])
-    out += sec("palautus", p["return_h"], "".join(f"<p>{tx(x)}</p>" for x in p["return"]) + f'<p class="ahjo-draft lt-plan" role="note">{icon("notebook")}<span>{tx(h["assessment_lead"])}</span></p>')
-    out += (f'<div class="lt-done"><h2 id="tarkista">{esc(p["check_h"])}</h2><ul class="lt-checks">' + "".join(f"<li>{tx(x)}</li>" for x in p["check"]) + '</ul></div>')
-    return out + pager(d, section_of(d, "arvioi")["page"])
+    note = lambda text: {"type": "lt-kappale", "value": text, "cls": "kr-note"}
+    para = lambda text: {"type": "lt-kappale", "value": text}
+    template = lambda tid: {"type": "lt-pohjaviite", "d": d, "id": tid}
+    return part(d, "arvioi", p,
+        sec("portfolio", p["portfolio_h"], {"type": "lt-portfolio", "parts": p["parts"]}, para(p["portfolio_template"]), template("portfolio"), lead=p["portfolio_lead"]),
+        sec("tyoaika", p["time_h"], {"type": "lt-tyoajat", "d": d, "part": p}, note(h["workload_rounding"]), para(p["time_template"]), template("tyoaika"), lead=p["time_lead"]),
+        sec("itsearviointi", p["self_h"], {"type": "lt-kortit", "cls": "lt-criteria", "cards": h["criteria"]}, template("itsearviointi"), lead=p["self_lead"]),
+        sec("palautus", p["return_h"], {"type": "lt-kappaleet", "texts": p["return"]}, {"type": "lt-suunnitelma", "value": h["assessment_lead"]}),
+        {"type": "lt-tarkista", "part": p})
 
 
 def tyokalut_body(d):
     p = d["tyokalut"]
-    out = page_head(d, p["title"], p["lead"], TOOLS)
-    out += f'<p class="lt-how">{tx(p["how"])}</p>'
-    out += ('<ol class="lt-tpl-index">' + "".join(f'<li><a href="#{t["id"]}">{esc(t["title"])}</a></li>' for t in p["templates"]) + '</ol>')
-    out += "".join(template_section(d, t) for t in p["templates"])
-    return out + pager(d, TOOLS) + '<script src="lumatutor.js"></script>'
+    return compose(
+        {"type": "lt-otsake", "d": d, "title": p["title"], "lead": p["lead"], "current": TOOLS},
+        {"type": "lt-pohjat", "d": d},
+        {"type": "lt-selaus", "d": d, "current": TOOLS},
+        SCRIPT)
 
 
 # --- a workshop's own page -------------------------------------------------------------------------------------------
@@ -533,15 +322,6 @@ def csv_text(series, header):
     return header + "\n" + "\n".join(f"{y},{v}" for y, v in series) + "\n"
 
 
-def decades_table(d, lang):
-    u = d["ui"]; rows = ""
-    for k, (m, n_, a, b) in decade_means().items():
-        label = u["decade_label"].replace("{d}", str(k)) if n_ == 10 else u["decade_partial"].replace("{a}", str(a)).replace("{b}", str(b))
-        rows += f'<tr><th scope="row">{esc(label)}</th><td>${num(m, 2, lang, True)}\\,{{}}^\\circ\\text{{C}}$</td></tr>'
-    return (f'<table class="lt-table lt-decades"><caption>{esc(u["decade_h"])}</caption><thead><tr><th scope="col">{esc(u["decade_col"])}</th>'
-            f'<th scope="col">{esc(u["mean_col"])}</th></tr></thead><tbody>{rows}</tbody></table>')
-
-
 def decades_text(d, lang):
     u = d["ui"]; out = [u["decade_h"], f'{u["decade_col"]} | {u["mean_col"]}']
     for k, (m, n_, a, b) in decade_means().items():
@@ -559,60 +339,14 @@ def big(n): return f"{n:,}".replace(",", "\u00a0")
 
 
 def workshop_body(d, w, lang, ref):
-    u, tax = d["ui"], d["taxonomy"]
-    t = tokens(w, d, lang); F = lambda s: tx(fill(s, t))
-    mod = figure_module()
-    fig = lambda name: f'<div class="fig lt-fig">{draw(name, lang, mod)[0]}</div>'
-    head = (f'<header class="kr-head lt-head lt-ws-head"><p class="ahjo-eyebrow"><a href="{section_of(d, "suunnittele")["page"]}#tp-{w["id"]}">{esc(d["suunnittele"]["bank_h"])}</a></p>'
-            f'<h1>{esc(w["title"])}</h1><p class="lead">{F(w["short"])}</p>'
-            f'<p class="lt-status"><span class="ahjo-badge planned">{esc(u["status_ready"])}</span></p>{ws_meta(d, w, tax)}'
-            f'<p class="lt-group">{icon("people")}{esc(w["group"])}</p></header>' + nav(d, section_of(d, "suunnittele")["page"]).replace(' aria-current="page"', ' aria-current="true"'))
-    parts = [("tavoitteet", u["w_goals"]), ("valineet", u["w_materials"]), ("valmistelut", u["w_prep"]), ("turvallisuus", u["w_safety"]), ("toteutus", u["w_steps"]),
-             ("tausta", u["w_background"]), ("kysymykset", u["w_questions"]), ("ongelmat", u["w_problems"]), ("eriyttaminen", u["w_variations"]),
-             ("lopetus", u["w_closing"]), ("itsearviointi", u["w_self"]), ("osallistujille", u["participant_side"])]
-    toc = (f'<nav class="lt-toc" aria-labelledby="h-toc"><h2 id="h-toc" class="lt-toc-h">{esc(u["card_parts_h"])}</h2><ol>'
-           + "".join(f'<li><a href="#{i}">{esc(n_)}</a></li>' for i, n_ in parts) + '</ol>'
-           + f'<p class="lt-toc-print"><button type="button" class="kr-btn lt-btn" data-print-all hidden>{icon("print")}{esc(u["print_page"])}</button> '
-           f'<button type="button" class="kr-btn lt-btn" data-print="osallistujille" hidden>{icon("print")}{esc(u["print"])}: {esc(u["participant_side"])}</button></p></nav>')
-    s = lambda id_, title, inner, cls="": f'<section class="lt-part{" " + cls if cls else ""}" id="{id_}" aria-labelledby="h-{id_}"><h3 id="h-{id_}">{esc(title)}</h3>{inner}</section>'
-    lst = lambda xs, cls="": f'<ul{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{F(x)}</li>" for x in xs) + "</ul>"
-    steps = '<ol class="lt-timeline">' + "".join(
-        f'<li><span class="lt-tl-time">{tl_time(st["time"])}</span><div class="lt-tl-body"><h4>{esc(st["title"])}</h4><p>{F(st["do"])}</p>'
-        + (f'<p class="lt-say"><span class="lt-say-k">{esc(u["w_say"])}:</span> ”{F(st["say"])}”</p>' if st.get("say") else "") + '</div></li>' for st in w["steps"]) + '</ol>'
-    refs = lesson_links(w, ref)
-    bg = "".join(f"<p>{F(x)}</p>" for x in w["background"]) + "".join(fig(f) for f in w.get("figures", []))
-    if refs: bg += f'<p class="kr-note">Ruukkilabra: ' + ", ".join(f'<a href="{href}">{esc(ti)}</a>' for ti, href in refs) + '</p>'
-    if w.get("data"):
-        cd = climate()
-        bg += (f'<div class="lt-data"><h4>{esc(u["data_h"])}</h4><ul>'
-               + "".join(f'<li>{esc(u["data_title_" + k])}. {ext_link(d, u["data_source_" + k], cd[k]["source_url"])} '
-                         f'<a class="kr-btn lt-btn" href="data:text/csv;charset=utf-8,{quote(csv_text(cd[k]["series"], u["csv_" + k]))}" download="{esc(u["csv_file_" + k])}">{icon("download")}{esc(u["data_download"])}</a></li>'
-                         for k in ("co2", "temp")) + f'</ul><p class="kr-note">{esc(u["data_retrieved"].replace("{d}", cd["retrieved"]))}</p></div>')
-    probs = '<dl class="lt-problems">' + "".join(f'<div><dt>{F(x["p"])}</dt><dd>{F(x["f"])}</dd></div>' for x in w["problems"]) + '</dl>'
-    var = '<ul class="kr-cards lt-vars">' + "".join(f'<li class="kr-card"><h4>{esc(v["title"])}</h4><p>{F(v["text"])}</p></li>' for v in w["variations"]) + '</ul>'
-    answers = (f'<details class="lt-answers"><summary>{esc(u["w_answers"])}</summary>{lst(w["answers"])}</details>' if w.get("answers") else "")
-    srcs = ("".join(f"<li>{ext_link(d, x['title'], x['url'])}</li>" for x in w.get("sources", [])))
-    tutor = (f'<section class="lt-side lt-tutor" aria-labelledby="h-tutor"><h2 id="h-tutor"><span class="lt-side-badge">{esc(u["tutor_side"])}</span></h2>'
-             f'<p class="lt-side-note">{esc(u["tutor_side_note"])}</p>'
-             + s("tavoitteet", u["w_goals"], lst(w["goals"]))
-             + '<div class="kr-two">' + s("valineet", u["w_materials"], lst(w["materials"])) + s("valmistelut", u["w_prep"], lst(w["prep"], "lt-checks")) + '</div>'
-             + s("turvallisuus", u["w_safety"], f'<div class="lt-safety-box">{icon("shield")}{lst(w["safety"])}</div>', "lt-part-safety")
-             + s("toteutus", u["w_steps"], steps)
-             + s("tausta", u["w_background"], bg + answers)
-             + s("kysymykset", u["w_questions"], '<ol class="lt-q3">' + "".join(f"<li>{F(q)}</li>" for q in w["questions"]) + '</ol>')
-             + s("ongelmat", u["w_problems"], probs)
-             + s("eriyttaminen", u["w_variations"], var)
-             + s("lopetus", u["w_closing"], lst(w["closing"]))
-             + s("itsearviointi", u["w_self"], lst(w["self"]) + f'<p class="kr-note"><a href="{TOOLS}#itsearviointi">{esc(next(x["title"] for x in d["tyokalut"]["templates"] if x["id"] == "itsearviointi"))}</a></p>')
-             + (s("lahteet", u["w_sources"], f'<ul>{srcs}</ul>') if srcs else "") + '</section>')
-    pb = [fill(b, t) for b in w["participant"]["blocks"]]
-    extra = lambda tok: decades_table(d, lang) if tok == "decades" else ""
-    ptext = form_text(pb, lambda tok: decades_text(d, lang) if tok == "decades" else "")
-    part = (f'<section class="lt-side lt-participant lt-printable" id="osallistujille" aria-labelledby="h-osallistujille"><h2 id="h-osallistujille"><span class="lt-side-badge">{esc(u["participant_side"])}</span> {esc(w["participant"]["title"])}</h2>'
-            f'<p class="lt-side-note">{esc(u["participant_side_note"])}</p>' + actions(d, "osallistujille", ptext, f'{w["id"]}-osallistujille.txt').replace(' data-print="osallistujille" hidden', ' data-print="osallistujille" hidden')
-            + f'<div class="lt-form lt-handout">{form_html(pb, fig, extra)}</div></section>')
-    back = f'<p class="lt-back"><a href="{section_of(d, "suunnittele")["page"]}#pankki"><span aria-hidden="true">← </span>{esc(u["back_bank"])}</a></p>'
-    return head + toc + tutor + part + back + '<script src="lumatutor.js"></script>'
+    page = {"d": d, "w": w, "lang": lang}
+    return compose(
+        {"type": "lt-tp-otsake", **page},
+        {"type": "lt-tp-sisallys", "d": d},
+        {"type": "lt-tp-ohjaajalle", **page, "ref": ref},
+        {"type": "lt-tp-osallistujille", **page},
+        {"type": "lt-tp-paluu", "d": d},
+        SCRIPT)
 
 
 # --- what build.py writes --------------------------------------------------------------------------------------------

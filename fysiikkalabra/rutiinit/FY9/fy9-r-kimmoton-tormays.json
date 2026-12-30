@@ -1,0 +1,401 @@
+{
+ "v": 1,
+ "id": "fy9-r-kimmoton-tormays",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-sailymislait"
+ ],
+ "taito": "kimmoton-tormays",
+ "siemen": 20261405,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tk-ms",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m1": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ratapiha",
+     "alue": {
+      "m1": [
+       "20.0",
+       "60.0"
+      ],
+      "m2": [
+       "20.0",
+       "60.0"
+      ],
+      "v1": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    },
+    {
+     "id": "satama",
+     "alue": {
+      "m1": [
+       "20.0",
+       "60.0"
+      ],
+      "m2": [
+       "20.0",
+       "60.0"
+      ],
+      "v1": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    },
+    {
+     "id": "tehdas",
+     "alue": {
+      "m1": [
+       "20.0",
+       "60.0"
+      ],
+      "m2": [
+       "20.0",
+       "60.0"
+      ],
+      "v1": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m1 * v1 / (m1 + m2)",
+    "yksikko": "m/s",
+    "sn": [
+     "m1",
+     "m2",
+     "v1"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "tk-ms-vain-m2",
+     "kaava": "m1 * v1 / m2"
+    },
+    {
+     "id": "tk-ms-vaara-massa",
+     "kaava": "m2 * v1 / (m1 + m2)"
+    }
+   ],
+   "kuva": "pics/fy9/fy9-sailymislait-hero.webp"
+  },
+  {
+   "id": "tk-kmh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m1": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "km/h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ratapiha",
+     "alue": {
+      "m1": [
+       "20.0",
+       "60.0"
+      ],
+      "m2": [
+       "20.0",
+       "60.0"
+      ],
+      "v1": [
+       "4.00",
+       "12.0"
+      ]
+     }
+    },
+    {
+     "id": "satama",
+     "alue": {
+      "m1": [
+       "20.0",
+       "60.0"
+      ],
+      "m2": [
+       "20.0",
+       "60.0"
+      ],
+      "v1": [
+       "4.00",
+       "12.0"
+      ]
+     }
+    },
+    {
+     "id": "tehdas",
+     "alue": {
+      "m1": [
+       "20.0",
+       "60.0"
+      ],
+      "m2": [
+       "20.0",
+       "60.0"
+      ],
+      "v1": [
+       "4.00",
+       "12.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m1 * v1 / (m1 + m2)",
+    "yksikko": "m/s",
+    "sn": [
+     "m1",
+     "m2",
+     "v1"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "tk-kmh-ei-ms",
+     "kaava": "m1 * v1 / (m1 + m2)"
+    },
+    {
+     "id": "tk-kmh-vain-m2",
+     "kaava": "m1 * v1 / m2 / 3.6"
+    }
+   ],
+   "kuva": "pics/fy9/fy9-sailymislait-hero.webp"
+  },
+  {
+   "id": "tk-kg",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "luistelijat",
+     "alue": {
+      "m1": [
+       "50.0",
+       "90.0"
+      ],
+      "m2": [
+       "50.0",
+       "90.0"
+      ],
+      "v1": [
+       "2.00",
+       "5.00"
+      ]
+     }
+    },
+    {
+     "id": "vaunut",
+     "alue": {
+      "m1": [
+       "0.200",
+       "0.900"
+      ],
+      "m2": [
+       "0.200",
+       "0.900"
+      ],
+      "v1": [
+       "0.300",
+       "1.00"
+      ]
+     }
+    },
+    {
+     "id": "pulkat",
+     "alue": {
+      "m1": [
+       "30.0",
+       "60.0"
+      ],
+      "m2": [
+       "30.0",
+       "60.0"
+      ],
+      "v1": [
+       "2.00",
+       "5.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m1 * v1 / (m1 + m2)",
+    "yksikko": "m/s",
+    "sn": [
+     "m1",
+     "m2",
+     "v1"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "tk-kg-vain-m2",
+     "kaava": "m1 * v1 / m2"
+    },
+    {
+     "id": "tk-kg-vaara-massa",
+     "kaava": "m2 * v1 / (m1 + m2)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tk-ms",
+   "syote": {
+    "m1": "40.0",
+    "m2": "20.0",
+    "v1": "1.50"
+   },
+   "vastaus": "1.00"
+  },
+  {
+   "variantti": "tk-ms",
+   "syote": {
+    "m1": "20.0",
+    "m2": "30.0",
+    "v1": "1.00"
+   },
+   "vastaus": "0.400"
+  },
+  {
+   "variantti": "tk-ms",
+   "syote": {
+    "m1": "60.0",
+    "m2": "40.0",
+    "v1": "3.00"
+   },
+   "vastaus": "1.80"
+  },
+  {
+   "variantti": "tk-ms",
+   "syote": {
+    "m1": "35.0",
+    "m2": "25.0",
+    "v1": "2.30"
+   },
+   "vastaus": "1.34"
+  },
+  {
+   "variantti": "tk-kmh",
+   "syote": {
+    "m1": "40.0",
+    "m2": "20.0",
+    "v1": "9.00"
+   },
+   "vastaus": "1.67"
+  },
+  {
+   "variantti": "tk-kmh",
+   "syote": {
+    "m1": "20.0",
+    "m2": "30.0",
+    "v1": "4.00"
+   },
+   "vastaus": "0.444"
+  },
+  {
+   "variantti": "tk-kmh",
+   "syote": {
+    "m1": "60.0",
+    "m2": "40.0",
+    "v1": "12.0"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "tk-kmh",
+   "syote": {
+    "m1": "25.0",
+    "m2": "35.0",
+    "v1": "7.00"
+   },
+   "vastaus": "0.810"
+  },
+  {
+   "variantti": "tk-kg",
+   "syote": {
+    "m1": "60.0",
+    "m2": "90.0",
+    "v1": "4.00"
+   },
+   "vastaus": "1.60"
+  },
+  {
+   "variantti": "tk-kg",
+   "syote": {
+    "m1": "50.0",
+    "m2": "70.0",
+    "v1": "2.00"
+   },
+   "vastaus": "0.833"
+  },
+  {
+   "variantti": "tk-kg",
+   "syote": {
+    "m1": "0.900",
+    "m2": "0.300",
+    "v1": "1.00"
+   },
+   "vastaus": "0.750"
+  },
+  {
+   "variantti": "tk-kg",
+   "syote": {
+    "m1": "72.0",
+    "m2": "55.0",
+    "v1": "3.40"
+   },
+   "vastaus": "1.93"
+  }
+ ]
+}

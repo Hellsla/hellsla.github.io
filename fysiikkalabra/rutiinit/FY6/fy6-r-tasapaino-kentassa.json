@@ -1,0 +1,229 @@
+{
+ "v": 1,
+ "id": "fy6-r-tasapaino-kentassa",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-11"
+ ],
+ "taito": "tasapaino-sahkokentassa",
+ "siemen": 20262408,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "mg",
+     "sn": 3
+    },
+    "q": {
+     "yksikko": "nC",
+     "sn": 2
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pallo",
+     "alue": {
+      "m": [
+       "20.0",
+       "99.9"
+      ],
+      "q": [
+       "2.0",
+       "5.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m*g/q",
+    "yksikko": "kV/m",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kentta-ei-g",
+     "kaava": "m/q"
+    },
+    {
+     "id": "kentta-mg",
+     "kaava": "m*g/q*1000000"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-leijunta.png"
+  },
+  {
+   "id": "jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "mg",
+     "sn": 3
+    },
+    "q": {
+     "yksikko": "nC",
+     "sn": 2
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "d": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pallo",
+     "alue": {
+      "m": [
+       "20.0",
+       "99.9"
+      ],
+      "q": [
+       "2.0",
+       "5.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ],
+      "d": [
+       "4.0",
+       "9.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m*g*d/q",
+    "yksikko": "kV",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jannite-ei-cm",
+     "kaava": "m*g*d/q"
+    },
+    {
+     "id": "jannite-ei-g",
+     "kaava": "m*d/(100*q)"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-leijunta.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kentta",
+   "syote": {
+    "m": "50.0",
+    "q": "5.0",
+    "g": "9.81"
+   },
+   "vastaus": "98"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "m": "20.0",
+    "q": "4.0",
+    "g": "9.81"
+   },
+   "vastaus": "49"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "m": "25.0",
+    "q": "2.5",
+    "g": "9.81"
+   },
+   "vastaus": "98"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "m": "20.0",
+    "q": "2.0",
+    "g": "9.81"
+   },
+   "vastaus": "98"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "m": "50.0",
+    "q": "5.0",
+    "g": "9.81",
+    "d": "4.0"
+   },
+   "vastaus": "3.9"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "m": "20.0",
+    "q": "4.0",
+    "g": "9.81",
+    "d": "6.0"
+   },
+   "vastaus": "2.9"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "m": "99.9",
+    "q": "2.0",
+    "g": "9.81",
+    "d": "9.0"
+   },
+   "vastaus": "44"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "m": "25.0",
+    "q": "2.5",
+    "g": "9.81",
+    "d": "5.0"
+   },
+   "vastaus": "4.9"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "m": "20.0",
+    "q": "2.0",
+    "g": "9.81",
+    "d": "4.0"
+   },
+   "vastaus": "3.9"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "m": "99.9",
+    "q": "5.0",
+    "g": "9.81",
+    "d": "9.0"
+   },
+   "vastaus": "18"
+  }
+ ]
+}

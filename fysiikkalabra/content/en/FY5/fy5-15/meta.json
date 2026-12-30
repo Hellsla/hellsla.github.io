@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aani": "Sound is a longitudinal wave in a medium, such as air.",
+    "card:fy5-aaltoliike": "A wave carries energy from the source to the surroundings.",
+    "card:fy2-teho": "Power is energy per unit time, $P = \\tfrac{\\Delta E}{\\Delta t}$.",
+    "math:logaritmi": "Base-10 logarithm: if $\\lg x = y$, then $x = 10^y$."
+  }
 }

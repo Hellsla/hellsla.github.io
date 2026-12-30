@@ -1,26 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b2b13b9ecb30b69c
+CONTENT-HASH: 4096cf21a178411f
+
+Delta over the previous PASS (c48cafba78995ba8): intro says central topics; k6 states a point-like source and negligible air attenuation; precision edits in solutions (per second, polarisation, half-life, wave function, small source); darker grey figure label.
 
 ## Blocking
-None. The English text is a faithful translation of the approved Finnish exam. Any content change below belongs in the Finnish source first.
+None.
 
 ## Polish
-1. fy8-k2 d: the part says the line "does not pass through the origin". Part c's own extreme lines contradict this. The steepest line has an intercept of about -0.3 V and the shallowest about +0.1 V, so zero lies inside the uncertainty. A careful student who writes "consistent with zero within the error bars" would earn 0 p, because the rubric demands a source of error. Add that answer to "Hyväksytään myös" (or reword the premise), and decide it in the Finnish source first.
-2. fy8-k7 e: "Justify with a calculation using the transport (3.0 h) and the whole time (4.5 h)" names the method in an Osa 3 evaluation part (guidelines: do not name the method). Ask only for a justified comparison.
-3. Part 2 selection: a student who picks k4 and k5 meets no graph, no data and no measurement uncertainty. The guideline wants any two to meet the core. A short data element in k5 or k4 would fix this.
-4. Cosmology (fy8-16) is not tested. Osa 1 item j is the only particle-physics item.
-5. Osa 1 test-wise cues: the correct option is the longest in c, f, i, j. Shorten it or lengthen the distractors.
-6. Item i uses "equivalent dose". Check it against the term the chapter uses ("effective dose" in the scope notes).
-7. fy8-k4 source_note says "heat of combustion of carbon", but the task says coal.
-8. Headings "Yleisiä virheitä" and "Hyväksytään myös" stay Finnish in the English solutions.
+- tasks.json:306 (fy8-k2 d), :98 (fy8-k1 e) — both statements give $eU_\text{k} \approx hf$, the model that fy8-k2 b asks the student to use. — k2 d: "although the simple model predicts a line through the origin".
+- tasks.json:850 (fy8-k6 c) — "constant of the attenuation law ... (chapter *Ionising radiation and the body*)" points to the model that k6 b asks the student to choose, and sends the student to a chapter in an exam. — Drop the chapter reference.
+- tasks.json (fy8-k1) — no item or task examines the development of the universe (fy8-16) or wave-particle duality (fy8-4), although cosmology is a listed central content. — Replace item g or i with a cosmology item.
+- tasks.json:690 (fy8-k5 b) — the self-marking sentence includes "unless the photon ionises the atom", which a correct answer about visible light need not mention. — "... the difference of two levels (ionising photons need not be mentioned)".
+- tasks.json:367, solutions.md:375, 415 (fy8-k3 a) — "a smooth, curve that is concave up" is broken English. — "a smooth, concave-up curve".
 
 ## Checked
-- Structure: Osa 1 has 10 items (20 p), Osa 2 offers four 15 p tasks (choose 2), Osa 3 offers two 20 p tasks (choose 1). Rubric points sum per part. Workload fits 120 min.
-- Osa 1 tests understanding: graph reading, ratio, order of magnitude, predicting a change, unit confusion, and a quarks item. Distractors are real errors (squared or inverted ratio, prefix slips, linear decay, J vs eV), and each solution names why the tempting wrong option fails. Correct positions are balanced (0:2, 1:3, 2:3, 3:2).
-- Osa 1 item b: the figure is needed. The solution gives two routes, an extrapolation and a single-point calculation. The description gives the data without the answer.
-- Osa 2 covers the course's quantitative models. k2 and k3 are data tasks with uncertainty, k4 energy and binding, k5 the hydrogen levels. Part c of k2 and part d of k3 build uncertainty reasoning from data. k3 does not name the exponential model.
-- Osa 3: k6 is experimental (linearise, subtract background, inverse square plus attenuation, extrapolation, safety margin). k7 is societal (decay, transport, annihilation, dose, tracer choice). Both start accessibly, differ in kind, and end in evaluation.
-- Solutions follow the seven-step form, with the graph or word variants. The mistakes listed are real (background not subtracted, wrong half-life relation, forgotten e).
-- Rubrics are specific, and alternative methods are accepted (least-squares slope, direct exponential fit, sqrt N alone).
-- Finnish pedagogy applies only to the source. Page captures do not exist for this translation.
-- Round 2 (B 524 corrections): k5 b answer now says exact level match, smallest 10.2 eV (old Polish 2 resolved). k6 d: e^(mu d) step fixed, 31.4 mm rounded up to 32 mm with a stated reason, rubric also accepts 31 mm; k6 e consistent with 32 mm. The diff touches only these parts; nothing else changed.
+- Read the diff for this language; k6 parts b-e and their rubrics read in the fi set.
+- The point-source assumption is a given that part d needs (the inverse-square step); it does not answer the graph, model choice or the assumptions tick of part e (narrow beam, one energy, extrapolation).
+- The solution edits are correct in level, consistent with their tasks and disclose nothing before the student answers.
+- Rest not rejudged; polish carried over. Captures not reopened (label colour only).

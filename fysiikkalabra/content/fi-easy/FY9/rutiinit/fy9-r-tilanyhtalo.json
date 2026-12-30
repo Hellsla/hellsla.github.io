@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Kaasun tilanyhtälö",
+ "variantit": {
+  "ty-p": {
+   "tilanne": {
+    "astia": "Suljetussa astiassa on ideaalikaasua $ {{n}}\\,\\text{mol}$. Kaasun lämpötila on $ {{T}}\\,\\text{K}$ ja astian tilavuus $ {{V}}\\,\\text{L}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "rengas": "Auton renkaassa on ilmaa $ {{n}}\\,\\text{mol}$ lämpötilassa $ {{T}}\\,\\text{K}$. Renkaan sisätilavuus on $ {{V}}\\,\\text{L}$. Paine tarkoittaa kokonaispainetta, ilmanpaine mukaan lukien. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pullo": "Kaasupullossa on kaasua $ {{n}}\\,\\text{mol}$ lämpötilassa $ {{T}}\\,\\text{K}$. Pullon tilavuus on $ {{V}}\\,\\text{L}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
+   },
+   "kysymys": "Laske kaasun paine yksikössä $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $n={{n}}\\,\\text{mol}$, $T={{T}}\\,\\text{K}$, $V={{V}}\\,\\text{L}$, $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. Kysytty: paine $p$ yksikössä $\\text{kPa}$.",
+    "**Periaate.** Ideaalikaasun tilanyhtälö sitoo yhteen kaasun paineen, tilavuuden, ainemäärän ja lämpötilan.",
+    "**Kaava.** $pV=nRT$, josta $p=\\dfrac{nRT}{V}$.",
+    "**Muunnokset.** Tilavuus on litroina: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $V={{V}}\\cdot0{,}001\\,\\text{m}^{3}$. Lämpötila on jo kelvineinä. Paine tulee pascaleina, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Laskeminen.** $p=\\dfrac{ \\begin{gathered} {{n}}\\,\\text{mol} \\\\ {}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K}) \\\\ {}\\cdot{{T}}\\,\\text{K} \\end{gathered} }{ {{V}}\\cdot0{,}001\\,\\text{m}^{3} }$ pascaleina; kilopascaleina tulos on tämän tuhannesosa.",
+    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{pV}{nT}={{a}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3}/({{n}}\\,\\text{mol}\\cdot{{T}}\\,\\text{K})\\approx{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. Paine on ilmanpaineen ($101\\,\\text{kPa}$) kokoluokkaa tai suurempi, mikä sopii suljettuun kaasuun."
+   ]
+  },
+  "ty-v": {
+   "tilanne": {
+    "ilmapallo": "Ilmapallossa on ilmaa $ {{n}}\\,\\text{mol}$ lämpötilassa $ {{T}}\\,\\text{K}$. Ilman paine pallossa on $ {{p}}\\,\\text{kPa}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pullo": "Kaasupullossa on kaasua $ {{n}}\\,\\text{mol}$ lämpötilassa $ {{T}}\\,\\text{K}$ ja paineessa $ {{p}}\\,\\text{kPa}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pumppu": "Polkupyöräpumpun sylinterissä on ilmaa $ {{n}}\\,\\text{mol}$ lämpötilassa $ {{T}}\\,\\text{K}$ ja paineessa $ {{p}}\\,\\text{kPa}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
+   },
+   "kysymys": "Laske kaasun tilavuus yksikössä $\\text{L}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $n={{n}}\\,\\text{mol}$, $T={{T}}\\,\\text{K}$, $p={{p}}\\,\\text{kPa}$, $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. Kysytty: tilavuus $V$ yksikössä $\\text{L}$.",
+    "**Periaate.** Ideaalikaasun tilanyhtälö sitoo yhteen kaasun paineen, tilavuuden, ainemäärän ja lämpötilan.",
+    "**Kaava.** $pV=nRT$, josta $V=\\dfrac{nRT}{p}$.",
+    "**Muunnokset.** Paine on kilopascaleina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$. Lämpötila on jo kelvineinä. Tilavuus tulee kuutiometreinä, ja $1\\,\\text{m}^{3}=1000\\,\\text{L}$.",
+    "**Laskeminen.** $V=\\dfrac{ \\begin{gathered} {{n}}\\,\\text{mol} \\\\ {}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K}) \\\\ {}\\cdot{{T}}\\,\\text{K} \\end{gathered} }{ {{p}}\\cdot1000\\,\\text{Pa} }$ kuutiometreinä; litroina tulos on tämän tuhatkertainen.",
+    "**Vastaus.** $V={{a}}\\,\\text{L}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $pV={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{a}}\\cdot0{,}001\\,\\text{m}^{3}\\approx{{n}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}$. Vertailuksi: yksi mooli kaasua vie ilmanpaineessa ($101\\,\\text{kPa}$) ja huoneenlämmössä noin $24\\,\\text{L}$, joten tilavuus on noin $ {{n}}\\,\\text{mol}\\cdot24\\,\\text{L/mol}\\cdot\\dfrac{101\\,\\text{kPa}}{ {{p}}\\,\\text{kPa} }$."
+   ]
+  },
+  "ty-n": {
+   "tilanne": {
+    "ilmapallo": "Ilmapallon paine on $ {{p}}\\,\\text{kPa}$, tilavuus $ {{V}}\\,\\text{L}$ ja lämpötila $ {{T}}\\,\\text{K}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "rengas": "Auton renkaassa kokonaispaine (ilmanpaine mukaan lukien) on $ {{p}}\\,\\text{kPa}$ ja sisätilavuus $ {{V}}\\,\\text{L}$. Ilman lämpötila on $ {{T}}\\,\\text{K}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "pullo": "Kaasupullossa paine on $ {{p}}\\,\\text{kPa}$ ja tilavuus $ {{V}}\\,\\text{L}$. Kaasun lämpötila on $ {{T}}\\,\\text{K}$. Kaasuvakio on $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
+   },
+   "kysymys": "Laske kaasun ainemäärä yksikössä $\\text{mol}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p={{p}}\\,\\text{kPa}$, $V={{V}}\\,\\text{L}$, $T={{T}}\\,\\text{K}$, $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$. Kysytty: ainemäärä $n$ yksikössä $\\text{mol}$.",
+    "**Periaate.** Ideaalikaasun tilanyhtälö sitoo yhteen kaasun paineen, tilavuuden, ainemäärän ja lämpötilan.",
+    "**Kaava.** $pV=nRT$, josta $n=\\dfrac{pV}{RT}$.",
+    "**Muunnokset.** Paine on kilopascaleina ja tilavuus litroina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ ja $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$ ja $V={{V}}\\cdot0{,}001\\,\\text{m}^{3}$. Lämpötila on jo kelvineinä.",
+    "**Laskeminen.** $n=\\dfrac{ {{p}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3} }{ {{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K} }$",
+    "**Vastaus.** $n={{a}}\\,\\text{mol}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $nRT={{a}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}\\approx{{p}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3}$. Vertailuksi: yksi mooli kaasua vie ilmanpaineessa ($101\\,\\text{kPa}$) noin $24\\,\\text{L}$, joten ainemäärä on noin $\\dfrac{ {{V}}\\,\\text{L} }{24\\,\\text{L/mol}}\\cdot\\dfrac{ {{p}}\\,\\text{kPa} }{101\\,\\text{kPa}}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ty-p-ei-litroja": "Tilavuus on vielä litroina. Muunna se kuutiometreiksi: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$.",
+  "ty-p-pascaleina": "Tulos on pascaleina. Jaa se luvulla $1000$, kun haluat kilopascaleina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "ty-p-ilman-r": "Kaasuvakio $R$ puuttuu laskusta. Tilanyhtälö on $pV=nRT$, josta $p=\\dfrac{nRT}{V}$.",
+  "ty-v-ei-paineen-muunnosta": "Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "ty-v-ei-litroja": "Tulos on kuutiometreinä. Muunna se litroiksi: $1\\,\\text{m}^{3}=1000\\,\\text{L}$.",
+  "ty-v-ilman-r": "Kaasuvakio $R$ puuttuu laskusta. Tilanyhtälö on $pV=nRT$, josta $V=\\dfrac{nRT}{p}$.",
+  "ty-n-ei-paineen-muunnosta": "Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "ty-n-ei-litroja": "Tilavuus on vielä litroina. Muunna se kuutiometreiksi: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$.",
+  "ty-n-ilman-r": "Kaasuvakio $R$ puuttuu laskusta. Tilanyhtälö on $pV=nRT$, josta $n=\\dfrac{pV}{RT}$."
+ }
+}

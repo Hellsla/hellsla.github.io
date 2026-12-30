@@ -30,5 +30,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "Energia säilyy. Sitä ei synny tyhjästä, ja osa muuttuu usein lämmöksi.",
+    "card:fy2-teho": "Kun teho on tasainen, energia on teho kertaa aika: $E = P\\,t$."
+  }
 }

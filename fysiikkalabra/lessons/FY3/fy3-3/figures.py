@@ -33,8 +33,8 @@ def system():
     f.tex(180, 190, "T", "start")
     # pressure: the gas pushes up on the piston
     for x in (262, 302):
-        f.arrow(x, 176, x, 158, INK, 2.5, 11)
-    f.tex(244, 169, "p", "end")
+        f.arrow(x, 169, x, 151, INK, 2.5, 11)
+    f.tex(244, 173, "p", "end")
     # volume bracket
     f.line(104, 150, 142, 150, MUTED, 1.5, "5 4")
     f.line(104, 290, 142, 290, MUTED, 1.5, "5 4")
@@ -129,7 +129,7 @@ def extrapolation():
     for th, p in [(0, 100), (20, 107), (40, 115), (60, 122), (80, 129), (100, 137)]:
         ax.point(th, p)
     f.circle(ax.X(th0), ax.Y(0), 7, WHITE, COLD, 3)
-    f.tex(ax.X(th0) + 4, ax.Y(0) - 40, r"p = 0", "start", COLD)
+    f.tex(ax.X(th0) + 4, ax.Y(0) - 56, r"p = 0", "start", COLD)
     f.tex(ax.X(-160), ax.Y(18), r"\text{ekstrapolointi}", "start", MUTED, bg=True)
     f.tex(ax.X(40), ax.Y(90), r"\text{mittaukset}", "start", INK, bg=True)
     return f.svg()
@@ -199,7 +199,7 @@ def extrapolation_points():
     fitted line or its extension, on axes reaching below 0 °C; the description lists the points, not the extrapolated value."""
     f = Fig("fy33-extrap-points", 330, "Kaasun paine lämpötilan funktiona suljetussa jäykässä astiassa: viisi mittauspistettä "
             "ilman piirrettyä suoraa. Pisteet ovat (0 °C; 75 kPa), (25 °C; 82 kPa), (50 °C; 89 kPa), (75 °C; 96 kPa) ja "
-            "(100 °C; 102,5 kPa). Vaaka-akseli ulottuu −150 °C:een; ruudukon väli on 25 °C ja 25 kPa.")
+            "(100 °C; 102,5 kPa). Vaaka-akseli ulottuu −150 °C:seen; ruudukon väli on 25 °C ja 25 kPa.")
     ax = Axes(f, (92, 290), (500, 56), x=(-150, 110), y=(0, 125), xticks=list(range(-125, 101, 25)),
               yticks=[25, 50, 75, 100], xlabel=r"\theta\ (^\circ\text{C})", ylabel=r"p\ (\text{kPa})",
               xfmt=lambda v: (("-" if v < 0 else "") + fi(abs(v))) if v % 50 == 0 else "", origin_label=False)

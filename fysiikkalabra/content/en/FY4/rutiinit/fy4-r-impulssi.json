@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "nimi": "Impulse and average force",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "jalkapallo": "A football with a mass of ${{m}}\\,\\text{kg}$ hits a wall horizontally at ${{v1}}\\,\\text{m/s}$ and bounces straight back at ${{v2}}\\,\\text{m/s}$. The contact lasts ${{dt}}\\,\\text{s}$.",
+    "kasipallo": "A player throws a handball with a mass of ${{m}}\\,\\text{kg}$ against a wall. The ball hits the wall horizontally at ${{v1}}\\,\\text{m/s}$ and returns in the opposite direction at ${{v2}}\\,\\text{m/s}$. The contact time is ${{dt}}\\,\\text{s}$.",
+    "koripallo": "A basketball with a mass of ${{m}}\\,\\text{kg}$ is passed horizontally against a wall at ${{v1}}\\,\\text{m/s}$. It bounces straight back at ${{v2}}\\,\\text{m/s}$ and touches the wall for ${{dt}}\\,\\text{s}$.",
+    "kumipallo": "A rubber ball with a mass of ${{m}}\\,\\text{kg}$ hits a wall horizontally at ${{v1}}\\,\\text{m/s}$ and bounces back at ${{v2}}\\,\\text{m/s}$. The collision lasts ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "What is the magnitude of the average force that the wall exerts on the ball? Give the answer in $\\text{N}$.",
+   "kuva_alt": "A ball before and after hitting a wall: it first moves towards the wall and then away from it. The momentum arrow p after the bounce is shorter than the arrow p₀ before it.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, speed towards the wall $v_1={{v1}}\\,\\text{m/s}$, speed away from it $v_2={{v2}}\\,\\text{m/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Asked: the average force $F$.",
+    "**Principle.** By the impulse–momentum theorem the impulse of the wall's force equals the change in the ball's momentum. Take the direction away from the wall as positive: the velocity changes from $-v_1$ to $+v_2$.",
+    "**Formula.** $F\\Delta t=mv_2-(-mv_1)$, so $F=\\dfrac{m(v_1+v_2)}{\\Delta t}$",
+    "**Conversions.** Not needed: all values are in SI units.",
+    "**Substitution.** $F=\\dfrac{ {{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s} }{ {{dt}}\\,\\text{s} }$",
+    "**Answer.** $F={{a}}\\,\\text{N}$, directed away from the wall. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The impulse matches the change in momentum: ${{a}}\\,\\text{N}\\cdot{{dt}}\\,\\text{s}\\approx{{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "vahennetty": "The speeds have been subtracted. The direction of motion reverses, so the velocities have opposite signs and the magnitude of the change in momentum is $m(v_1+v_2)$.",
+  "vain-tulonopeus": "The rebound is missing. The ball does not just stop: the wall also has to give it the momentum $mv_2$ away from the wall.",
+  "ei-aikaa": "This is the change in momentum (the impulse), not the force. The average force is $F=\\Delta p/\\Delta t$."
+ }
+}

@@ -1,7 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fb32bb83c19af5b5
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 9bab875424cf5c9b
 
-1. Blocking: none
-   Polish: none
-2. Checked: git diff: 6 additions only. New box follows the bullet list that introduces company-reported and plan; one idea, an inference the student can make from the text; no overlap with check-1..3, find-error or predictions; nothing disclosed. Hash same at start and end.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review (git diff origin/main HEAD of this unit and the shared fy14 assets it uses); judged from the source and diff, no page captures.
+- French-corner lead: ITER as the largest fusion machine on the map. Shared facilities.json WEST and LHD wording; no task text in the unit relies on the old 'longest' claims.

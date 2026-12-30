@@ -20,6 +20,7 @@ new p5((p) => {
   const WIDE = { H: 400, s: 1, px: 0, py: 0, picW: 330, picH: 400, ox: 384, oy: 336, gx1: 552, gy1: 62 };
   const NARROW = { H: 1100, s: 1.6, px: 36, py: 0, picW: 600, picH: 640, ox: 116, oy: 1010, gx1: 540, gy1: 720 };
   let G = WIDE, sk = 1, fh = 13, labels = [];
+  let note, noteLed = null;
   let slU, slR, slG, slK, selP, selC, selS, lU, lR, lG, lK, lC, lS, readout;
 
   // --- the models ------------------------------------------------------------------------------------------------
@@ -60,7 +61,7 @@ new p5((p) => {
     [lG, sG, slG] = mk(0, 1000, 1000, 50);
     [lK, sK, slK] = mk(0, 300, 50, 1);
     lU.span = sU; lR.span = sR; lG.span = sG; lK.span = sK;
-    p.createP(__('selite')).parent('sim-root').class('note');
+    note = p.createP(__('selite_led')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
@@ -85,6 +86,7 @@ new p5((p) => {
   p.draw = () => {
     const S = state();
     const ledMode = S.piiri === 'led';
+    if (ledMode !== noteLed) { noteLed = ledMode; note.html(__(ledMode ? 'selite_led' : 'selite_kenno')); }
     for (const l of [lU, lR, lC, lS]) l.style('display', ledMode ? '' : 'none');
     for (const l of [lG, lK]) l.style('display', ledMode ? 'none' : '');
     lU.span.html(__('jannite', { U: tx(S.U, 1) }));

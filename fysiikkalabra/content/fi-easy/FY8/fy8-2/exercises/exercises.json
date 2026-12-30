@@ -15,7 +15,10 @@
       "text": "Kaasun atomin kahden energiatilan erotus on $2{,}86\\,\\text{eV}$. Atomi siirtyy ylemmästä tilasta alempaan ja lähettää fotonin. Mikä on tämän fotonin aallonpituus? Anna vastaus nanometreinä.",
       "answer": 434,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.946e-17, "feedback": "Tulos on aivan liian pieni. Missä yksikössä energian pitää olla?"}
+      ]
     },
     {
       "id": "fy8-2-L1-03",
@@ -124,7 +127,12 @@
       "text": "Vetyatomi siirtyy tilasta $n = 4$, jonka energia on $-0{,}85\\,\\text{eV}$, tilaan $n = 2$, jonka energia on $-3{,}40\\,\\text{eV}$. Mikä on syntyvän fotonin aallonpituus? Anna vastaus nanometreinä.",
       "answer": 486,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1459, "feedback": "Käytit vain yhtä energiaa. Fotoni syntyy, kun atomi siirtyy tilasta toiseen."},
+        {"value": 364.7, "feedback": "Käytit vain lopputilan energiaa. Mikä on tilojen energioiden ero?"},
+        {"value": 291.8, "feedback": "Laskit energiat yhteen. Tarkista etumerkit, kun lasket eron."}
+      ]
     },
     {
       "id": "fy8-2-L2-02",
@@ -132,7 +140,11 @@
       "text": "Malliatomilla on kolme energiatilaa: perustila $0$ sekä viritystilat $1{,}85\\,\\text{eV}$ ja $4{,}00\\,\\text{eV}$. Kuuma kaasu, jossa on tällaisia atomeja, lähettää kolmea eri viivaa. Mikä on pisimmän viivan aallonpituus? Anna vastaus nanometreinä.",
       "answer": 670,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 310, "feedback": "Tämä on lyhin aallonpituus. Miten energia ja aallonpituus liittyvät?"},
+        {"value": 576.7, "feedback": "Tämä ei ole pisin aallonpituus. Tutki kaikki kolme siirtymää ja vertaa energioita."}
+      ]
     },
     {
       "id": "fy8-2-L2-03",
@@ -154,7 +166,7 @@
       "id": "fy8-2-L2-05",
       "level": 2,
       "core": true,
-      "text": "Tuntemattoman kaasupurkauslampun spektristä mitattiin spektroskoopilla kolme kirkasta viivaa: $435{,}7\\,\\text{nm}$ (violetti), $546{,}3\\,\\text{nm}$ (vihreä) ja $577{,}2\\,\\text{nm}$ (keltainen). Taulukossa on neljän alkuaineen kirkkaimpien emissioviivojen aallonpituudet (esimerkkiaineisto).\n\na) Mikä alkuaine lampussa on? Perustele vertaamalla kaikkia kolmea viivaa taulukkoon.\n\nb) Kuinka suuri on lampun vihreän viivan fotonin energia? Anna vastaus elektronivoltteina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Tuntemattoman kaasupurkauslampun spektristä mitattiin spektroskoopilla kolme kirkasta viivaa: $435{,}7\\,\\text{nm}$ (sininen), $546{,}3\\,\\text{nm}$ (vihreä) ja $577{,}2\\,\\text{nm}$ (keltainen). Taulukossa on neljän alkuaineen kirkkaimpien emissioviivojen aallonpituudet (esimerkkiaineisto).\n\na) Mikä alkuaine lampussa on? Perustele vertaamalla kaikkia kolmea viivaa taulukkoon.\n\nb) Kuinka suuri on lampun vihreän viivan fotonin energia? Anna vastaus elektronivoltteina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -347,7 +359,11 @@
       "text": "Vedyn näkyvät spektriviivat syntyvät, kun atomi siirtyy ylemmältä tasolta tasolle $n = 2$, jonka energia on $-3{,}40\\,\\text{eV}$. Mitä ylempi lähtötaso on, sitä lyhyempi on viivan aallonpituus. Viivat eivät kuitenkaan koskaan ylitä tiettyä rajaa. Hyvin ylhäällä olevien tasojen energia on lähes nolla.\n\nMikä on tämän sarjan lyhin mahdollinen aallonpituus? Anna vastaus nanometreinä.",
       "answer": 365,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 91.18, "feedback": "Tämän sarjan siirtymät päättyvät tasolle $n = 2$, ei perustilaan."},
+        {"value": 656.1, "feedback": "Tämä on sarjan pisin aallonpituus. Missä siirtymässä energia on suurin?"}
+      ]
     },
     {
       "id": "fy8-2-L3-02",

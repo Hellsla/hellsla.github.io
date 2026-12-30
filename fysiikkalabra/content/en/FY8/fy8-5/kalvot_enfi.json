@@ -1,0 +1,15 @@
+{
+ "slides": {
+  "kuori": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "orbitaali": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "ratk": {
+   "class": "tight"
+  }
+ }
+}

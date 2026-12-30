@@ -15,7 +15,11 @@
       "text": "The charges of two small spheres are $+15\\,\\text{nC}$ and $+25\\,\\text{nC}$, and the distance between the centres of the spheres is $4.0\\,\\text{cm}$. How large is the electric force between the spheres? Give the answer in millinewtons.",
       "answer": 2.107,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.08426, "feedback": "The distance is squared in Coulomb's law. Check the formula."},
+        {"value": 0.0002107, "feedback": "Check the unit of the distance. The constant $k$ contains the metre."}
+      ]
     },
     {
       "id": "fy6-10-L1-03",
@@ -40,7 +44,10 @@
       "text": "Two point charges, $+2.0\\,\\mu\\text{C}$ and $-4.0\\,\\mu\\text{C}$, are $0.50\\,\\text{m}$ apart. How large is the electric force between them?",
       "answer": 0.2876,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1438, "feedback": "The distance is squared in Coulomb's law. Check the formula."}
+      ]
     },
     {
       "id": "fy6-10-L1-06",
@@ -123,6 +130,9 @@
       "answer": 0.2247,
       "unit": "mN",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.008988, "feedback": "The distance is squared in Coulomb's law. Check the formula."}
+      ],
       "hints": [
         "The value is in the MAFY tables, table *Luonnonvakiot* (natural constants)."
       ]
@@ -135,7 +145,10 @@
       "text": "Two small spheres, each with a charge of $+30\\,\\text{nC}$, repel each other with a force of $2.0\\,\\text{mN}$. How far apart are the centres of the spheres? Give the answer in centimetres.",
       "answer": 6.36,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4045, "feedback": "You solved for the square of the quantity. Which operation is still needed?"}
+      ]
     },
     {
       "id": "fy6-10-L2-02",
@@ -143,7 +156,11 @@
       "text": "When the distance between the centres of two charged spheres is $4.0\\,\\text{cm}$, the force between them is $3.6\\,\\text{mN}$. The spheres are moved to a distance of $10\\,\\text{cm}$ from each other, and their charges stay the same. How large is the force now? Give the answer in millinewtons.",
       "answer": 0.576,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.44, "feedback": "The distance is squared in Coulomb's law. Check the formula."},
+        {"value": 22.5, "feedback": "The spheres move further apart. Should the force grow or shrink?"}
+      ]
     },
     {
       "id": "fy6-10-L2-03",
@@ -151,7 +168,11 @@
       "text": "The charges of two identical metal spheres are $+18\\,\\text{nC}$ and $-6.0\\,\\text{nC}$. The spheres are touched together and separated so that the distance between their centres is $4.0\\,\\text{cm}$. How large is the force between the spheres now? Give the answer in millinewtons.",
       "answer": 0.2022,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6067, "feedback": "During contact charge moves between the spheres. What are their charges afterwards?"},
+        {"value": 0.8089, "feedback": "The total charge is shared between two identical spheres. How much does each get?"}
+      ]
     },
     {
       "id": "fy6-10-L2-04",
@@ -159,7 +180,10 @@
       "text": "Two identical small spheres each have a mass of $0.50\\,\\text{g}$, and they have equal charges. The distance between the centres of the spheres is $5.0\\,\\text{cm}$. How large is the charge on the spheres when the electric force between them is equal to the weight of a sphere? Give the answer in nanocoulombs.",
       "answer": 36.94,
       "unit": "nC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 11.79, "feedback": "Weight is a force. What is its unit, and how do you get it from the mass?"}
+      ]
     },
     {
       "id": "fy6-10-L2-05",
@@ -264,7 +288,10 @@
       ],
       "answer": 0.9587,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.02876, "feedback": "You got the same result as the student. Find the step in their reasoning that does not hold and redo it."}
+      ]
     },
     {
       "id": "fy6-10-L2-08",
@@ -308,7 +335,10 @@
       ],
       "answer": 30.0,
       "unit": "nC",
-      "tolerance": 0.05
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 150, "feedback": "The distance is squared in Coulomb's law. Check the formula."}
+      ]
     },
     {
       "id": "fy6-10-L2-10",
@@ -341,11 +371,11 @@
         },
         {
           "text": "$10^{-9}\\,\\text{N}$",
-          "feedback": "This follows if the exponent of the distance is slipped by one, $r = 5.3 \\cdot 10^{-10}\\,\\text{m}$: then $F = 8.2 \\cdot 10^{-10}\\,\\text{N}$. The distance is ten times smaller, so the force is $10^{2}$ times larger."
+          "feedback": "This follows if the exponent of the distance is slipped by one, $r = 5.3 \\cdot 10^{-10}\\,\\text{m}$: then $F = 8.2 \\cdot 10^{-10}\\,\\text{N}$. The real distance is a tenth of this, so the real force is $10^{2}$ times larger."
         },
         {
           "text": "$10^{-7}\\,\\text{N}$",
-          "feedback": "Correct: $F = k\\,\\dfrac{e^2}{r^2} \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, which is of the order $10^{-7}\\,\\text{N}$.",
+          "feedback": "Correct: $F = k\\,\\dfrac{e^2}{r^2} \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, which is of the order $10^{-7}\\,\\text{N}$. The factor $8.2$ is above $3$, so it is rounded up.",
           "correct": true
         },
         {
@@ -382,7 +412,11 @@
       "text": "A point charge $q_1 = +20\\,\\text{nC}$ is at $x = 0$ and a point charge $q_2 = -20\\,\\text{nC}$ at $x = 10\\,\\text{cm}$. A point charge $q_3 = +5.0\\,\\text{nC}$ is brought to the midpoint between them, to $x = 5.0\\,\\text{cm}$. How large is the net force on the charge $q_3$? Give the answer in millinewtons.",
       "answer": 0.719,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3595, "feedback": "You worked out the force from one charge. In which directions do the two charges push or pull?"},
+        {"value": 0, "feedback": "The forces do not cancel automatically. Draw the direction of each force. If you got a very small number, check the unit: the answer is asked in millinewtons."}
+      ]
     },
     {
       "id": "fy6-10-L3-02",
@@ -398,7 +432,10 @@
       "text": "A point charge $+4.0\\,\\text{nC}$ is at $x = 0$ and a point charge $+1.0\\,\\text{nC}$ at $x = 12\\,\\text{cm}$. A third point charge is brought to a point on the $x$-axis between them. At which point is there no net force on the third charge? Give the answer in centimetres from the point $x = 0$.",
       "answer": 8.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Check which charge the point is closer to, and from which charge the distance is measured."}
+      ]
     },
     {
       "id": "fy6-10-L3-04",
@@ -410,19 +447,25 @@
       ],
       "answer": 33.85,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.293, "feedback": "At this point the forces act in the same direction. Check the directions in the three regions."}
+      ]
     },
     {
       "id": "fy6-10-L3-05",
       "level": 3,
-      "text": "Example situation: two identical small spheres, each of mass $0.80\\,\\text{g}$, are suspended from the same point by light, electrically insulating threads $0.30\\,\\text{m}$ long.\n\nThe spheres have received equal charges of the same sign and repel each other. In equilibrium each thread is at an angle $\\theta = 10\\,{}^\\circ$ to the vertical.\n\nThe spheres can be treated as point charges, and $g = 9.81\\,\\text{m/s}^2$.\n\na) Draw the forces acting on one sphere and use them to justify that the magnitude of the electric force is $F = mg\\tan\\theta$.\n\nb) Calculate the distance between the centres of the spheres and the charge $q$ of each sphere. Give the charge in nanocoulombs.\n\nc) The charge of one sphere is tripled. Explain why the angle of each thread from the vertical is still equal, even though the angle changes.\n\nWrite the charge of part b) in the answer box.",
+      "text": "Example situation: two identical small spheres, each of mass $0.80\\,\\text{g}$, are suspended from the same point by light, electrically insulating threads $0.30\\,\\text{m}$ long.\n\nThe spheres have received equal charges of the same sign and repel each other. In equilibrium each thread is at an angle $\\theta = 10\\,{}^\\circ$ to the vertical.\n\nThe spheres can be treated as point charges, and $g = 9.81\\,\\text{m/s}^2$.\n\na) Draw the forces acting on one sphere and use them to justify that the magnitude of the electric force is $F = mg\\tan\\theta$.\n\nb) Calculate the distance between the centres of the spheres and the charge $q$ of each sphere. Give the charge in nanocoulombs.\n\nc) The charge of one sphere is tripled. Explain why the two threads still make equal angles with the vertical, even though that angle changes.\n\nWrite the charge of part b) in the answer box.",
       "kind": [
         "model",
         "reasoning"
       ],
       "answer": 40.88,
       "unit": "nC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.44, "feedback": "Check the distance between the spheres in a sketch: both threads are deflected."}
+      ]
     }
   ]
 }

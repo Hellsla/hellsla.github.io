@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 37c0d2a9eb9abc3a
+CONTENT-HASH: 253476bc78800112
 
 ## Blocking
+(none)
 
 ## Polish
-1. exercises.json L1-04: "huoneilmassa ... (MAFY, 0 °C)" (from the previous round) is not covered by this diff, so it is not re-judged here. Check it if it is still open.
+- content/fi/FY4/fy4-17/exercises/exercises.json:129 — (L1-07 feedback, carried over) "eikä siihen vaikuta muu voima" also seems to exclude the weight — "eikä siihen vaikuta painon ja nosteen lisäksi muita voimia".
+- content/fi/FY4/fy4-17/exercises/exercises.json:212 — (L2-06, carried over) "syväys" is not explained in the lesson — "Mitä laivan syväykselle (kuinka syvällä pohja on veden alla) tapahtuu?"
 
 ## Checked
-- L3-05: "ympäröivän veden liike jätetään huomiotta" states the idealisation the student needs. Without it the added-mass effect would make the acceleration unclear. The task stays at level 3 and the student does not have to know the effect.
-- The prompt asks for the diagram first, and the question comes last as its own sentence.
-- The solution's Periaate step carries the same wording, so the task and the solution agree. The diagram comes before any equation.
-- Solution L2 (ship): the "≈" in the substitution is correct, because 4901,96 is rounded. The answer is then given with three significant figures and a reason. This is an improvement in the sums and does not change what the student does.
-- Nothing else changed since the PASS, so the earlier findings on levels, variety, feedback and Finnish still stand.
+- Delta only.
+- "alhaalta ylös alapintaan asti" matches the worked example's wording in every changed diagram text; each diagram still precedes the equations.
+- Removing "Voimat on piirretty ..." sentences loses nothing needed to solve.
+- L2-03 (4900) and L2-07 (9,1) answers agree with their solutions, and rounding stays inside tolerance.
+- The L2-07 rounding reason can be followed step by step.
+- L3-01's two-figure answer is justified from the sea-water density.
+- The volume-from-balance-readings substitution now shows both readings before the difference.
+- Rewritten floating-density sentence is correct Finnish.

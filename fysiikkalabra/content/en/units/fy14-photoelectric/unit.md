@@ -57,7 +57,7 @@ The electron cannot escape, so it soon loses the energy as heat in the metal.
 
 The photon model explains every observation in the table. Brighter light means *more* photons every second, not *bigger* photons. So more electrons leave, and the current grows, but each electron still gets the energy of just one photon. One photon is absorbed at once, so there is no delay. And if one photon is too small, many photons do not help, because an electron practically never collects the energy of two photons.
 
-Energies at the scale of one electron are small, so physicists measure them in **electronvolts**: $1\ \text{eV}$ is the energy an electron gains when it moves through a voltage of one volt, ${1\ \text{eV} = 1.602 \cdot 10^{-19}\ \text{J}}$. A photon of visible light has an energy of about $1.6\text{–}3.3\ \text{eV}$.
+Energies at the scale of one electron are small, so physicists measure them in **electronvolts**: $1\ \text{eV}$ is the energy an electron gains when it moves through a voltage of one volt, ${1\ \text{eV} = 1.602 \cdot 10^{-19}\ \text{J}}$. A photon of visible light has an energy of about $1.7\text{–}3.3\ \text{eV}$.
 
 ```pysahdy
 An electron moves through a voltage of $2.0\,\text{V}$. How much energy does it gain in electronvolts?
@@ -236,7 +236,7 @@ U_\text{s} &= \frac{0.772\ \text{eV}}{e} = 0.772\ \text{V}
 
 <!-- vaihe -->
 
-**Reasonableness:** A photon of violet light should have about $3\ \text{eV}$, near the top of the visible range $1.6\text{–}3.3\ \text{eV}$, and $3.06\ \text{eV}$ fits. The photon energy is larger than the work function, so electrons really do leave: the threshold wavelength of potassium is $hc/W \approx 541\ \text{nm}$, longer than $405\ \text{nm}$. Check: $W + E_{\text{k,max}} = 2.29\ \text{eV} + 0.77\ \text{eV} = 3.06\ \text{eV} = hf$.
+**Reasonableness:** A photon of violet light should have about $3\ \text{eV}$, near the top of the visible range $1.7\text{–}3.3\ \text{eV}$, and $3.06\ \text{eV}$ fits. The photon energy is larger than the work function, so electrons really do leave: the threshold wavelength of potassium is $hc/W \approx 541\ \text{nm}$, longer than $405\ \text{nm}$. Check: $W + E_{\text{k,max}} = 2.29\ \text{eV} + 0.77\ \text{eV} = 3.06\ \text{eV} = hf$.
 
 ## Common misconception
 

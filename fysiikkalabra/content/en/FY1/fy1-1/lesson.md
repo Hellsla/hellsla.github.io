@@ -48,7 +48,7 @@ The objects of physics come in hugely different sizes: a proton is about $1.7\cd
   <foreignObject x="190.5" y="123.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{person}$</div></foreignObject>
   <circle cx="229" cy="236" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <line x1="311.5" y1="230" x2="311.5" y2="206" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <foreignObject x="276.5" y="173.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Earth}$</div></foreignObject>
+  <foreignObject x="264.5" y="173.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Earth}$</div></foreignObject>
   <circle cx="311.5" cy="236" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <line x1="335" y1="230" x2="335" y2="156" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
   <foreignObject x="329.5" y="123.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Sun}$</div></foreignObject>
@@ -65,6 +65,43 @@ The objects of physics come in hugely different sizes: a proton is about $1.7\cd
 ### Order of magnitude tells the rough size
 
 The **order of magnitude** is the power of ten that is closest to the number on the axis of powers of ten. If the factor is below about 3, the order of magnitude is $10^{n}$, and if it is above about 3, the order of magnitude is $10^{n+1}$. For example, a person's height $1.7\,\text{m}$ is of the order $10^{0}\,\text{m}$, but the height of Mount Everest, $8.8\cdot10^{3}\,\text{m}$, is of the order $10^{4}\,\text{m}$.
+
+The limit is about 3 because on the axis of powers of ten 3.2 is halfway between 1 and 10.
+
+<svg data-fig="magnitude" viewBox="0 0 600 372" role="img" aria-label="The interval 10^3–10^4 enlarged on an axis of powers of ten, where the middle of the axis is at the number 3.2 · 10^3 (about 3 · 10^3). The order of magnitude of the numbers to the left of the middle is 10^3 and of those to the right 10^4. For example, 8.8 · 10^3 is on the right side, so its order of magnitude is 10^4. The axis is to scale: the factors 2, 3, …, 9 are not evenly spaced." style="max-width:100%;font-size:24px">
+  <rect x="40" y="164" width="260" height="36" fill="#d0e6fb"/>
+  <rect x="300" y="164" width="260" height="36" fill="#ffc078"/>
+  <line x1="30" y1="200" x2="570" y2="200" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="40" y1="186" x2="40" y2="214" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="196.5" y1="192" x2="196.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="288" y1="192" x2="288" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="353" y1="192" x2="353" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="403.5" y1="192" x2="403.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="444.5" y1="192" x2="444.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479.5" y1="192" x2="479.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="509.5" y1="192" x2="509.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="536" y1="192" x2="536" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="560" y1="186" x2="560" y2="214" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="186.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$2$</div></foreignObject>
+  <foreignObject x="278" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$3$</div></foreignObject>
+  <foreignObject x="343" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$4$</div></foreignObject>
+  <foreignObject x="393.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$5$</div></foreignObject>
+  <foreignObject x="469.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$7$</div></foreignObject>
+  <foreignObject x="12.5" y="228" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10^{3}$</div></foreignObject>
+  <foreignObject x="532.5" y="228" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10^{4}$</div></foreignObject>
+  <line x1="300" y1="96" x2="300" y2="214" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <line x1="300" y1="244" x2="300" y2="268" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <foreignObject x="202.5" y="275.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{middle of the axis}$</div></foreignObject>
+  <foreignObject x="215" y="307.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.2 \cdot 10^{3} \approx 3 \cdot 10^{3}$</div></foreignObject>
+  <foreignObject x="97.5" y="125.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{nearest: } 10^{3}$</div></foreignObject>
+  <foreignObject x="337.5" y="125.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\text{nearest: } 10^{4}$</div></foreignObject>
+  <circle cx="531" cy="200" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="531" y1="190" x2="531" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="456" y="27.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$8.8 \cdot 10^{3}$</div></foreignObject>
+  <line x1="537" y1="184" x2="543" y2="184" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M556,184 L542,190.5 L542,177.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="99.5" y="338" width="401" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$8.8 \cdot 10^{3} \rightarrow \text{order of magnitude } 10^{4}$</div></foreignObject>
+</svg>
 
 ```pysahdy
 An object has a length of $4.2\cdot10^{5}\,\text{m}$. What is its order of magnitude?
@@ -200,13 +237,15 @@ The Sun is one of the hundreds of billions of stars in the Milky Way. The **Milk
 
 The Solar System has no single sharp edge. Particles flow out from the Sun, the **solar wind**, which blows a bubble around it, the **heliosphere**. Its boundary, the heliopause, is about $120\,\text{AU}$ from the Sun, and the Voyager probes have crossed it. However, the Sun's gravity dominates much farther away. From the orbits of long-period comets we conclude that a swarm of comets, the Oort cloud, orbits the Sun far away, about $2000$–$100\,000\,\text{AU}$ from it. So the Voyagers are in interstellar space but still within the reach of the Sun's gravity.
 
+The key point of this part is the order of the size classes and structures; the details of the heliosphere, the Oort cloud and the different types of objects are extra information.
+
 ### Types of objects, not steps
 
 Not all astronomical objects are steps in the same nested series. Nebulae, neutron stars and black holes are types of objects found inside galaxies, among the stars. A **nebula** is a cloud of gas and dust; for example, new stars are forming in the Orion Nebula. A **neutron star** is the remnant of the explosion of a massive star. Its mass is usually greater than that of the Sun, but its diameter is only about $20$–$25\,\text{km}$, because the matter has been squeezed into almost pure neutrons.
 
 A **black hole** is a region from which, because of gravity, nothing, not even light, can escape. It has no surface: its size is given as the diameter of its boundary, the **event horizon**, which grows with the mass. The black hole at the centre of the Milky Way has a mass of about four million solar masses and an event horizon diameter of about $2.5\cdot10^{10}\,\text{m}$. So size does not tell the type of object: a neutron star is smaller than Earth, and this black hole is larger than the Sun.
 
-<svg data-fig="object-types" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Diagram: types of astronomical objects on a size axis where each step is a tenfold size. Neutron star about 2 · 10 to the power 4 metres, planet Earth 1.3 · 10 to the power 7 metres, star the Sun 1.4 · 10 to the power 9 metres, black hole Sgr A* (diameter of the event horizon) 2.5 · 10 to the power 10 metres, Orion Nebula 2 · 10 to the power 17 metres and galaxy the Milky Way 10 to the power 21 metres. The positions on the axis are to scale, the sizes of the icons are not." style="max-width:100%;font-size:24px">
+<svg data-fig="object-types" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Diagram: types of astronomical objects on a size axis where one scale interval stands for a hundredfold size. Neutron star about 2 · 10 to the power 4 metres, planet Earth 1.3 · 10 to the power 7 metres, star the Sun 1.4 · 10 to the power 9 metres, black hole Sgr A* (diameter of the event horizon) 2.5 · 10 to the power 10 metres, Orion Nebula 2 · 10 to the power 17 metres and galaxy the Milky Way 10 to the power 21 metres. The positions on the axis are to scale, the sizes of the icons are not." style="max-width:100%;font-size:24px">
   <line x1="24" y1="250" x2="576" y2="250" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
   <path d="M584,250 L572.5,255 L576,250 L572.5,245 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="62" y1="246" x2="62" y2="258" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
@@ -284,10 +323,10 @@ Structures stay together and change because of **interactions**. All known inter
   <foreignObject x="310" y="19.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{electromagnetic}$</div></foreignObject>
   <foreignObject x="16" y="227.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{strong}$</div></foreignObject>
   <foreignObject x="310" y="227.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{weak}$</div></foreignObject>
-  <foreignObject x="183" y="79.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="183" y="125.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="43" y="173.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Earth orbits the Sun}$</div></foreignObject>
-  <foreignObject x="386" y="89.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$+$</div></foreignObject>
-  <foreignObject x="506" y="89.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$-$</div></foreignObject>
+  <foreignObject x="383" y="93.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$+$</div></foreignObject>
+  <foreignObject x="501" y="93.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$-$</div></foreignObject>
   <foreignObject x="350.5" y="127.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{nucleus}$</div></foreignObject>
   <foreignObject x="462" y="125.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{electron}$</div></foreignObject>
   <foreignObject x="337" y="173.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{atom stays together}$</div></foreignObject>

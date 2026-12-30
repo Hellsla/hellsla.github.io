@@ -36,7 +36,7 @@
         },
         {
           "text": "It does not refract, because $30^\\circ$ is a small angle of incidence.",
-          "feedback": "A ray always refracts when it meets obliquely a boundary with different refractive indices on its two sides. Only a ray that arrives perpendicularly carries straight on. The law of refraction gives an angle of refraction of about $19.7^\\circ$."
+          "feedback": "A ray that comes obliquely from air into glass is always refracted. Only a ray that arrives perpendicularly carries straight on. The law of refraction gives an angle of refraction of about $19.7^\\circ$."
         }
       ],
       "optional": true
@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The light stays in the core at any angle, because the cladding always reflects it back.",
-          "feedback": "The values of the model refute this: when the angle is $15^\\circ$, the ray meets the wall of the core at an angle of incidence $\\alpha = 79.93^\\circ$, which is smaller than the critical angle $80.57^\\circ$, and some of the light refracts into the cladding. Total internal reflection requires that the angle of incidence is larger than the critical angle."
+          "feedback": "In the model, something different happens: when the angle is $15^\\circ$, the ray meets the wall of the core at an angle of incidence $\\alpha = 79.93^\\circ$, which is smaller than the critical angle $80.57^\\circ$, and some of the light refracts into the cladding. Total internal reflection requires that the angle of incidence is larger than the critical angle."
         },
         {
           "text": "When the angle exceeds a certain limit, light starts to leak from the core into the cladding.",
           "correct": true,
-          "feedback": "Correct. When the angle grows, the angle of incidence at the wall becomes smaller, and when it drops below the critical angle, light starts to leak into the cladding. Experiment 1 shows where the limit is. Steeper light meets the wall at a shallower angle, that is at a smaller angle of incidence."
+          "feedback": "Correct. When the angle grows, the angle of incidence at the wall becomes smaller, and when it drops below the critical angle, light starts to leak into the cladding. Experiment 1 shows where the limit is. Steeper light also meets the wall more steeply, that is at a smaller angle of incidence."
         },
         {
           "text": "The smaller the angle, the more light leaks, because the light meets the wall at a very oblique angle.",
-          "feedback": "The values of the model refute this: light parallel to the axis meets the wall at an angle of incidence of almost $90^\\circ$, which is larger than the critical angle $80.57^\\circ$, so it stays in the core. Leaking begins only when the angle is over $14^\\circ$. The angle of incidence is measured from the normal to the wall, not from the wall."
+          "feedback": "In the model, something different happens: light parallel to the axis meets the wall at an angle of incidence of almost $90^\\circ$, which is larger than the critical angle $80.57^\\circ$, so it stays in the core. Leaking begins only when the angle is over $14^\\circ$. The angle of incidence is measured from the normal to the wall, not from the wall."
         }
       ]
     },
@@ -72,6 +72,7 @@
       "id": "ennuste-kuori",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: air or cladding",
       "prompt": "Light enters a glass core ($n_1 = 1.48$) at an angle of $30^\\circ$ to the axis. Around the core there is either air ($n_2 = 1.00$) or cladding glass ($n_2 = 1.46$). In which case does the light stay in the core?",
       "justify": true,
@@ -82,20 +83,24 @@
       "choices": [
         {
           "text": "When there is air around it.",
+          "figure": "fy7-12/opt-kuori-air",
           "correct": true,
-          "feedback": "The values of the model support this: the ray meets the wall at an angle of incidence of $70.25^\\circ$. Against air the critical angle is only $42.51^\\circ$, so the light is totally internally reflected. Against the cladding of $1.46$ the critical angle is $80.57^\\circ$, and light leaks out. The larger the difference between the refractive indices, the smaller the critical angle."
+          "feedback": "This is exactly what happens in the model: the ray meets the wall at an angle of incidence of $70.25^\\circ$. Against air the critical angle is only $42.51^\\circ$, so the light is totally internally reflected. Against the cladding of $1.46$ the critical angle is $80.57^\\circ$, and light leaks out. The larger the difference between the refractive indices, the smaller the critical angle."
         },
         {
           "text": "When there is cladding glass around it.",
-          "feedback": "The values of the model refute this: against the cladding of $1.46$ the critical angle is $80.57^\\circ$, larger than the ray's angle of incidence $70.25^\\circ$, so light leaks out. Against air the critical angle is $42.51^\\circ$, and the light stays in the core. So the cladding does not improve the reflection; it protects the boundary."
+          "figure": "fy7-12/opt-kuori-clad",
+          "feedback": "In the model, something different happens: against the cladding of $1.46$ the critical angle is $80.57^\\circ$, larger than the ray's angle of incidence $70.25^\\circ$, so light leaks out. Against air the critical angle is $42.51^\\circ$, and the light stays in the core. So the cladding does not improve the reflection; it protects the boundary."
         },
         {
           "text": "In both, because light always goes from a larger refractive index to a smaller one.",
+          "figure": "fy7-12/opt-kuori-both",
           "feedback": "The direction is right, but it is not enough: the angle of incidence must also be larger than the critical angle. In the model the angle of incidence is $70.25^\\circ$. Against air the critical angle is $42.51^\\circ$, but against the cladding of $1.46$ it is $80.57^\\circ$, so with the cladding light leaks out."
         },
         {
           "text": "In neither, because $30^\\circ$ is too steep an angle for a fibre.",
-          "feedback": "The values of the model refute this: against air the critical angle is $42.51^\\circ$, and the ray's angle of incidence at the wall, $70.25^\\circ$, is larger than that, so the light stays in the core. The angle is too steep only with the cladding glass, where the critical angle is $80.57^\\circ$."
+          "figure": "fy7-12/opt-kuori-none",
+          "feedback": "In the model, something different happens: against air the critical angle is $42.51^\\circ$, and the ray's angle of incidence at the wall, $70.25^\\circ$, is larger than that, so the light stays in the core. The angle is too steep only with the cladding glass, where the critical angle is $80.57^\\circ$."
         }
       ]
     },
@@ -294,7 +299,7 @@
         },
         {
           "value": 0.0057428,
-          "feedback": "You substituted the distance in kilometres. First convert $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
+          "feedback": "Check the units: either the distance was left in kilometres or the time in seconds. First convert $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
         }
       ],
       "solution": "**Given:** length of the cable $s = 1172\\,\\text{km}$, refractive index of the glass $n = 1.47$, speed of light in a vacuum $c = 3.00 \\cdot 10^8\\,\\text{m/s}$\n\n**Find:** the travel time $t$ of the light pulse in milliseconds\n\n**Principle:** In glass light travels at a constant speed $v = c : n$, which is smaller than the speed of light in a vacuum. The pulse travels along the axis, so the distance it covers is the length of the cable, and the travel time is the distance divided by the speed.\n\n**Formula:** $v = \\dfrac{c}{n}$ and $t = \\dfrac{s}{v}$, so $t = \\dfrac{n s}{c}$\n\n**Conversions:** $s = 1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m} = 1.172 \\cdot 10^6\\,\\text{m}$. At the end $1\\,\\text{s} = 1000\\,\\text{ms}$.\n\n**Substitution:** $t = \\dfrac{1.47 \\cdot 1.172 \\cdot 10^6\\,\\text{m}}{3.00 \\cdot 10^8\\,\\text{m/s}} = 5.743 \\cdot 10^{-3}\\,\\text{s} = 5.743\\,\\text{ms}$\n\n**Answer:** $5.74\\,\\text{ms}$, three significant figures like the refractive index $1.47$ and the speed of light.\n\n**Reasonableness:** Light travels in glass at about $2 \\cdot 10^8\\,\\text{m/s}$, that is $200\\,\\text{km}$ in a millisecond, so a distance of $1172\\,\\text{km}$ takes about $6\\,\\text{ms}$. In a vacuum the time would be $3.91\\,\\text{ms}$, and in glass it is $1.47$ times as long."

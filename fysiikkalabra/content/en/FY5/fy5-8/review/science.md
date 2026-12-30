@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8a4c3750100c2142
+CONTENT-HASH: 3c082046db1d37a4
 
 ## Blocking
-- None.
 
 ## Polish
-- lesson.md "Elastic potential energy" — the formula label "potential energy of a harmonic oscillator" does not match the text and glossary (elastic potential energy) or LOPS (potential energy of a harmonic force) — use one of those.
-- inquiry.json check-3 `fbd_equations` — x is both the axis and the extension (kx − F_μ = 0) — write Δl, or say "extension x".
+- inquiry.json:277, `exp-3` solution, Reasonableness — "The point of spring C is the highest on the graph", but the graph shows only the chosen spring's points, so A, B and C are never seen together — say that the point of C lies higher than those of A and B when the spring is changed.
+- inquiry.json:334, `mittaus`; lesson.md:126, "The spring constant from a measurement" — "weight" names both the hung body and the force mg ("a force equal to its weight") — call the body a "mass" throughout, as the lesson's next sentence does.
 
 ## Checked
-- Full review (sim code changed). Since round 1 (3b2f0c6e70723114) the only change is sim.js line 149: `p.stroke(...INKC)` was put back before the hand's finger lines, so the lines now show. It is drawing only and does not touch model(), state(), the adapter or the arrows. No en text changed. The hash was the same at the start and the end.
-- Models: F = −kx with its origin at the rest length, which for a horizontal spring is said to be the equilibrium position. The linear limit is stated in the theory, the glossary and the sim box. F and F_v are a third-law pair everywhere (pari, misconception, summary, virhe, check-3, exit). E_p is the triangle area for slow stretching.
-- Recomputed in one script with my own formulas, all agree with lesson-answers.py: spring B ±2.5, ±5.0, −10 N and 0.0625, 0.250, 1.00 J; k_C 80 N/m; gradient figure 40 N/m (40.09 from the pixels, so it is to scale); worked example 392.4 N/m and 0.1766 J; mittaus fit 29.95 N/m, so 30 ± 7 % holds; pinball 3.354 m/s, mistakes 4.743, 0.1061 and 335.4; check-2 +10 N; check-3 0.15 m; exit 1.0 J.
-- Assessment: each choice item has exactly one correct option, and every distractor's feedback says why it is wrong. In the virhe figure F₂ is the only error.
-- Simulation: model() gives F = −kx, F_k = kx, F_v = kx, E_p = ½kx². The arrows are right for pulling and pushing at 6 px/N. The graph range (±17 N) covers 16 N. simState gives F, Fk, Fv and Ep, and the adapter sets x and jousi, so each experiment isolates the parameter it varies. The 1280 px capture shows the hand with its finger lines and no other change. The model's limits are stated in the model box.
+- English compared with the Finnish text: the same claims, conditions, signs, units and numbers in lesson.md, inquiry.json and the exit ticket (numbers also compared by script).
+- Recomputed with own formulas: k = 392.4 N/m, E_p = 0.1766 J, spring C 80 N/m, siirto 3.354 m/s, check-2 +10 N, check-3 0.15 m and N = 59 N; every listed mistake value.
+- `mittaus`: least-squares slope through the origin 29.95 N/m, read value 30 N/m.
+- F = −kx: origin at the rest length, no overstretching; the hanging spring's restoring force includes the weight.
+- E_p as the triangle's area under (x, F_v); four times at double the extension.
+- Force diagrams: `esimerkki`, `pari` and `malli-laatikko` right in objects, directions and lengths; in `virhe` F_2 is the only error.
+- `kulmakerroin`: coordinates give the slope 40 N/m; English labels name the right quantities.
+- Simulation run in the English preview (B −0.10 and 0.05 m, C and A 0.10 m): F, F_k, F_v and E_p match the model and the feedback; English interface strings right.
+- Experiments isolate x or the spring; the measured keys exist; each choice has one correct option.
+- Hash the same at the start and the end.

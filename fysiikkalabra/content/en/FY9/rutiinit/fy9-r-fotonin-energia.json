@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Photon energy",
+ "variantit": {
+  "taajuus": {
+   "tilanne": {
+    "infrapuna": "The radiation from the infrared LED of a remote control has a frequency of $f={{f}}\\,\\text{THz}$. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$.",
+    "nakyva": "Visible light has a frequency of $f={{f}}\\,\\text{THz}$. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$.",
+    "uv": "Ultraviolet radiation has a frequency of $f={{f}}\\,\\text{THz}$. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$."
+   },
+   "kysymys": "Calculate the energy of one photon in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $f={{f}}\\,\\text{THz}$, $h={{h}}\\,\\text{J}\\cdot\\text{s}$. Asked: the photon energy $E$ in $\\text{J}$.",
+    "**Principle.** Light and other electromagnetic radiation consists of photons. The energy of a photon is proportional to the frequency.",
+    "**Formula.** $E=hf$",
+    "**Conversions.** $1\\,\\text{THz}=10^{12}\\,\\text{Hz}=10^{12}\\,\\text{1/s}$.",
+    "**Substitution.** $E={{h}}\\,\\text{J}\\cdot\\text{s}\\cdot{ {{f}}\\cdot10^{12} }\\,\\text{1/s}$",
+    "**Answer.** $E={{a}}\\,\\text{J}$. The frequency has {{sn}} significant figures and the constant $h$ is more precise, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{E}{h}=\\dfrac{ {{a}}\\,\\text{J} }{ {{h}}\\,\\text{J}\\cdot\\text{s} }\\approx{{f}}\\cdot10^{12}\\,\\text{1/s}$."
+   ]
+  },
+  "aallonpituus": {
+   "tilanne": {
+    "infrapuna": "Infrared radiation has a wavelength of $\\lambda={{lam}}\\,\\text{nm}$ in vacuum. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+    "nakyva": "Visible light has a wavelength of $\\lambda={{lam}}\\,\\text{nm}$ in vacuum. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+    "uv": "Ultraviolet radiation has a wavelength of $\\lambda={{lam}}\\,\\text{nm}$ in vacuum. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$."
+   },
+   "kysymys": "Calculate the energy of one photon in $\\text{eV}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$. Asked: the photon energy $E$ in $\\text{eV}$.",
+    "**Principle.** The energy of a photon is $E=hf$, and in vacuum $c=f\\lambda$.",
+    "**Formula.** $E=hf$ and $f=\\dfrac{c}{\\lambda}$, so $E=\\dfrac{hc}{\\lambda}$",
+    "**Conversions.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+    "**Substitution.** $E=\\dfrac{\\begin{gathered} {{h}}\\,\\text{J}\\cdot\\text{s}\\\\ \\cdot\\,{{c}}\\,\\text{m/s} \\end{gathered} }{ {{lam}}\\cdot10^{-9}\\,\\text{m} }$, and the result is divided by $1.602\\cdot10^{-19}\\,\\text{J/eV}$.",
+    "**Answer.** $E={{a}}\\,\\text{eV}$. The wavelength has {{sn}} significant figures and the constants are more precise, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $E\\lambda={{a}}\\,\\text{eV}\\cdot{{lam}}\\,\\text{nm}$ is about $1240\\,\\text{eV}\\cdot\\text{nm}$."
+   ]
+  },
+  "energiasta-aallonpituus": {
+   "tilanne": {
+    "infrapuna": "An infrared photon has an energy of $E={{E}}\\,\\text{eV}$. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+    "nakyva": "A photon of visible light has an energy of $E={{E}}\\,\\text{eV}$. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+    "uv": "An ultraviolet photon has an energy of $E={{E}}\\,\\text{eV}$. Use $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$."
+   },
+   "kysymys": "Calculate the wavelength of the radiation in $\\text{nm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{eV}$. Asked: the wavelength $\\lambda$ in $\\text{nm}$.",
+    "**Principle.** The energy of a photon is $E=hf$, and in vacuum $c=f\\lambda$.",
+    "**Formula.** $E=\\dfrac{hc}{\\lambda}$, so $\\lambda=\\dfrac{hc}{E}$",
+    "**Conversions.** $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$ and $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+    "**Substitution.** $\\lambda=\\dfrac{\\begin{gathered} {{h}}\\,\\text{J}\\cdot\\text{s}\\\\ \\cdot\\,{{c}}\\,\\text{m/s} \\end{gathered} }{ {{E}}\\cdot1.602\\cdot10^{-19}\\,\\text{J} }$, and the result is converted to nanometres.",
+    "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The energy has {{sn}} significant figures and the constants are more precise, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $E\\lambda={{E}}\\,\\text{eV}\\cdot{{a}}\\,\\text{nm}$ is about $1240\\,\\text{eV}\\cdot\\text{nm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "taajuus-ei-thz": "The frequency is still in terahertz. Convert it: $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+  "taajuus-nurin": "The frequency has been divided by the Planck constant. The photon energy is the product $E=hf$.",
+  "aallon-jouleina": "The result is in joules. Convert it to electronvolts by dividing: $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+  "aallon-nurin": "The equation is upside down. The photon energy is $E=\\dfrac{hc}{\\lambda}$: the wavelength is in the denominator.",
+  "energiasta-ei-ev": "The energy is still in electronvolts. Convert it to joules: $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+  "energiasta-nurin": "The equation is upside down. Solve $E=\\dfrac{hc}{\\lambda}$ for the wavelength: $\\lambda=\\dfrac{hc}{E}$."
+ }
+}

@@ -30,7 +30,7 @@ The plasma would be lost far too fast to be held long enough, so a reactor would
 
 *Type: a summary of the scientific objections, based on histories of the tokamak.*
 
-> Many Western physicists did not accept the T-3 temperature. Already in 1965, when Artsimovich had shown earlier, smaller improvements, **Lyman Spitzer** of Princeton had questioned the Soviet measurements. The critics' main argument was physical: the magnetic method measures the *total* energy of the electrons. A small group of extremely fast **runaway electrons**, accelerated by the electric field that drives the current, could carry a lot of energy while the bulk of the plasma stayed much colder. Then the true temperature would be far lower than claimed. The Soviet scientists answered that their plasma was in thermal equilibrium, but with their method they could not prove it.
+> Many Western physicists did not accept the T-3 temperature. Already in 1965, when Artsimovich had shown earlier, smaller improvements, **Lyman Spitzer** of Princeton had questioned the Soviet measurements. The critics' main argument was physical: the magnetic method measures the *total* energy of the plasma, not the temperature of most of its electrons. A small group of extremely fast **runaway electrons**, accelerated by the electric field that drives the current, could carry a lot of energy while the bulk of the plasma stayed much colder. Then the true temperature would be far lower than claimed. The Soviet scientists answered that their plasma was in thermal equilibrium, but with their method they could not prove it.
 
 ## Source C: An invitation across the Iron Curtain {Source C}
 
@@ -52,7 +52,7 @@ The plasma would be lost far too fast to be held long enough, so a reactor would
 
 ## How Thomson scattering works {Thomson}
 
-When laser light passes through a plasma, a tiny fraction of it is scattered sideways by the free electrons. This is **Thomson scattering**. An electron that moves towards the detector scatters the light with a slightly shorter wavelength, and one that moves away with a slightly longer wavelength, because of the **Doppler effect**. In a plasma the electrons move in all directions at random, so the scattered light is spread over a range of wavelengths around the laser's own wavelength, $694\ \text{nm}$ for a ruby laser.
+When laser light passes through a plasma, a tiny fraction of it is scattered sideways by the free electrons. This is **Thomson scattering**. An electron that moves towards the detector scatters the light with a slightly shorter wavelength (if it does not also move along the laser beam), and one that moves away with a slightly longer wavelength, because of the **Doppler effect**. In a plasma the electrons move in all directions at random, so the scattered light is spread over a range of wavelengths around the laser's own wavelength, $694\ \text{nm}$ for a ruby laser.
 
 ```pysahdy
 An electron moves towards the detector. Does it scatter the laser light with a shorter or a longer wavelength?
@@ -63,7 +63,6 @@ Shorter. Because of the Doppler effect, motion towards the detector shortens the
 The hotter the electrons, the faster they move, and the **wider** the spread. So the width of the scattered spectrum gives the electron temperature *directly*, from the motion of the bulk of the electrons. A few runaway electrons cannot fake it, because they would add only a weak, far-away tail to the spectrum. And the method does not depend on the Soviet magnetic measurements at all. Its difficulty is that very little light is scattered, which is why the team needed such a powerful laser and why the vibrations and the noise were such a problem.
 
 <svg data-fig="thomson" viewBox="0 0 600 720" role="img" aria-label="Diagram of Thomson scattering. Top: a red laser beam enters from the left and crosses a grey cross-section of the plasma. In the plasma, small blue dots are electrons moving in random directions. A little light is scattered upwards, at a right angle, into a box labelled spectrometer. Bottom: a graph of the intensity of the scattered light against wavelength, with both curves centred on the laser wavelength 694 nanometres. The cooler plasma gives a tall, narrow curve; the hotter plasma gives a low, wide curve, twice as wide." style="max-width:100%;font-size:28px">
-  <rect x="0" y="0" width="600" height="720" fill="#ffffff"/>
   <ellipse cx="300" cy="230" rx="150" ry="110" fill="#e3dccb" stroke="#8a96a3" stroke-width="3"/>
   <line x1="10" y1="230" x2="590" y2="230" stroke="#c92a2a" stroke-width="10" stroke-linecap="butt"/>
   <foreignObject x="14" y="179" width="81" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:28px;color:#c92a2a">$\text{laser}$</div></foreignObject>

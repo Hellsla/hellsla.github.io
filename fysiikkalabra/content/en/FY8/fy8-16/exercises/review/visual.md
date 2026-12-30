@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 82b8bc39f3d5254e
+CONTENT-HASH: 07ba07cc374bd58a
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions, graph-reading task — the stacked unit fractions in running text raise the line height (untouched text, as before).
+(none)
 
 ## Checked
-- Delta: the solution's "65–71 km/s/Mpc" (LaTeX, en dash, unit intact) and the figure description added in figures.json.
-- Opened fig-11-390 (the graph the solution reads), open-exercises-L2-1280-1 and L3-1280-1: solution blocks, aligned rows and fractions inside their cards, nothing clipped.
-- Hash re-run at end: unchanged.
+- Delta only, own 390 px element captures of the en preview, open solution: the changed Vastaus (difference of the wavelengths, 15,3 nm) with the boxed result wraps cleanly.
+- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

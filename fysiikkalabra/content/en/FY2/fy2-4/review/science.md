@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 28bd50fabb5a4d1b
+CONTENT-HASH: 8c7bd8af48c3001d
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:250 — "The energy leaving an incandescent lamp is equal to the energy entering it" holds in steady operation (after the filament has warmed up); C at this level, but "when the lamp is lit steadily" would match the constant-power condition stated elsewhere.
-- inquiry.json ennuste-2 feedback — "heat and infrared radiation" while the theory says "heat" only; consistent enough (infrared counted with the heat losses), C.
-- inquiry.json koe-1/koe-2 — the experiments only confirm the model's arithmetic (constant eta); this is stated honestly in the intro and the model box, so it does not mislead.
+- inquiry.json:11 (`prior`) — "when energy is transformed, part of it ends up as heat" is stated without a condition, unlike fy2-2's "in many real energy conversions" — add "often". Not blocking: the built page does not show this list (its prior-knowledge rows come from the curriculum and say "often").
 
 ## Checked
-- One script recomputed every number (Sankey 5/95 J, lamp pair 60/10/57/7 W, worked example 360/324/36 kJ, retrieval 1800 J, ennuste-1 15/45/24 kW, ennuste-2 2/38/16 W, koe-1 600/450 kJ and 75 %, koe-2 400/20/800/40 J, virhe 30 % vs 333 %, siirto 250/1250/15000 W, check 80/20/125 %, exit ticket 70 %/150 J/50 W/150 W, 4.0:5.0 cm = 80 %); all agree with the text and lesson-answers.py.
-- Definitions: eta = E_a/E_o = P_a/P_o with the constant-power condition stated and the time-cancelling derivation; efficiency limit and heater ~100 % per guardrails; losses = energy in a useless form, not lost.
-- Scope: one device's efficiency and Sankey picture, no chain products, no heat-engine/Carnot, no Q = cmΔT; within FY2 notes.
-- Worked example: symbolic first, conversions, two significant figures justified, real reasonableness check.
-- Table values (5, 30, 90, 90, 25, 20 %) flagged as typical rounded values; load dependence of petrol engine and motor stated in the text, sim model box and spec.
-- Simulation: split() implements P_a = eta P_o, E = P t, E_h = E_o − E_a; arrow thicknesses eta·100 px and (1−eta)·100 px as the calc box says; simState carries Eo, Ea, Eh; captures show koe-1 (60 kW, 600/150/450 kJ) and koe-2 (40 W, 400/20/380 J) at the initial conditions with device and P_o locked, only t varied.
-- Figures lamp and pair drawn to scale by figures.py (1.6 px/W in the pair); captures match the stated numbers.
-- Assessment: exactly one correct option in every choice item; every distractor's feedback names the right reason; numeric mistakes (25, 0.75, 1250, 15000, 20, 125) correspond to the described errors.
-- explain model answers (johtopaatos, tarkistus-3) use model values and agree with the theory.
+- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec and sim.js.
+- Recomputed in one script: 5/95 J, 60 W and 10 W for 3 W of light, 36 kJ, 15/45 kW, 75 %, 2/38 W, 250 W, 80 %, 30 % (wrong way 330 %), 70 %, 50/150 W and the mistake values.
+- Simulation run in the built page: engine 60 kW and lamp 40 W at 10, 20 and 30 s give E_a : E_o = 25 % and 5 %, E_h : E_o = 75 %; only t varies.
+- Changed code moves the P_o label only; the physics is untouched and no assertion was loosened.
+- Constant efficiency, the load dependence and "model values, not measurements" are stated in the model box and the experiments.
+- Efficiency at most 100 %, heater almost 100 %, heat engine and heat pump agree with the guardrails; no Carnot limit or chain product.
+- P_a/P_o = E_a/E_o is given with its condition (constant power).
+- Figures: arrow widths agree with 5 %, 30 % and the option values seen.
+- One correct option in every choice item; the feedback is right.
+- Hash the same at the start and the end.

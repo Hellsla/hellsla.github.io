@@ -57,10 +57,13 @@ for lang in i18n.languages():
         if not m or "<li" not in m.group(1): continue
         items = re.findall(r'<li id="[^"]+"[^>]*>(?:<span class="ex-num"><span class="visually-hidden">[^<]*</span>[^<]*</span>)?(?:<span class="ex-core[^"]*">[^<]*</span>)*<p class="task"', m.group(1))   # the running number "6-3" first (build.py number_label)
         tasks = m.group(1).count('class="task"')
+        path = "-polku-" in f.name   # a theme path (scripts/polku.py, 88.6): chapter cards under the path's own headings and numbers 1-4
+        if path: items, tasks = [li for li in re.split(r'(?=<li id=")', m.group(1))[1:] if '<p class="task' in li and 'class="polku-h"' in li], 4   # polku.CARDS; an English card has "task scenario" and "task ask"
         if tasks: pages.setdefault(lang, []).append(f.relative_to(SITE).as_posix())
         if len(items) != tasks:
             expect(f"{lang} {f.name}: every exercise is an <li id> with its p.task", False, f"{len(items)} of {tasks}")
         nums = re.findall(r'<li id="[^"]+"[^>]*\bdata-num="([^"]+)"', m.group(1))   # running numbers "luku-tehtävä" (teacher 2026-11-04)
+        if path: expect(f"{lang} {f.name}: cards numbered 1 to {tasks}", nums == [str(k) for k in range(1, tasks + 1)], str(nums)); continue
         if tasks and f.stem.startswith("fy") and f.stem[2:].split("-")[0].isdigit():
             import courses as _c, json as _j
             slots = [l["id"] for l in _j.loads((SITE.parent / "curriculum.json").read_text())[_c.course_of(f.stem)]["lessons"]]
@@ -409,6 +412,43 @@ with sync_playwright() as pw:
     pg = ctx.new_page(); visit(); a = editor(0); a.locator(".rich-text-editor").click(); pg.keyboard.type("Ei tallennu"); pg.wait_for_timeout(1500)
     expect(f"{page}: a browser that does not allow storage says so, and the editor still works", a.locator(".pad-save").inner_text() == T("js.pad_save_unavailable") and "Ei tallennu" in a.locator(".rich-text-editor").inner_text(), a.locator(".pad-save").inner_text())
     ctx.close()
+    # In the big view a task's number stands in the bar only (teacher 2026-12-26, "näkyy turhaan 2 kertaan tuo
+    # tehtävänumero"): exercises with and without a mark, Sovella and exam tasks, after Seuraava, and back on the page.
+    NUMBER_JS = """() => { const d = document.querySelector('dialog.ex-focus[open]'), task = d.querySelector('.ex-focus-task').firstElementChild;
+        const shown = (e) => e.getClientRects().length > 0 && getComputedStyle(e).visibility !== 'hidden';
+        const head = task.querySelector(':scope > .ex-head, :scope > h2, :scope > h3');
+        const marks = [...task.querySelectorAll('.ex-core')].filter(shown).map((e) => e.textContent.trim());
+        const kids = head ? [...head.children].filter(shown) : [];
+        const n = task.dataset.num || (/^\\s*(\\d+)\\./.exec(head.textContent) || /^\\s*(\\d+)/.exec(head.textContent) || [])[1];
+        return { n, title: d.querySelector('.ex-focus-title').textContent, marks, twice: [...task.querySelectorAll('.ex-num, .task-no, .stage-no')].filter(shown).map((e) => e.textContent),
+                 head: head.innerText.trim(), headHeight: Math.round(head.getBoundingClientRect().height), kids: kids.length, allMarks: task.querySelectorAll('.ex-core').length,
+                 pts: head.querySelector('.pts') ? shown(head.querySelector('.pts')) : null, id: task.id }; }"""
+    for page, want in (("fy3-4.html", "#exercises .ex-big"), ("fy9-energia.html", ".practice-task .ex-big"), ("FY3-sovella.html", ".practice-task .ex-big"), ("FY3-koe.html", ".practice-task .ex-big")):
+        if not (SITE / page).is_file():
+            continue
+        for w in (1280, 390):
+            ctx = b.new_context(viewport={"width": w, "height": 900}); pg = ctx.new_page(); pg.goto(BASE + page); pg.wait_for_load_state("load")
+            pg.evaluate("document.querySelectorAll('main details').forEach(d => { d.open = true; })")
+            buttons = pg.locator(want)
+            marked = pg.evaluate("(q) => [...document.querySelectorAll(q)].findIndex((b) => b.closest('li, .practice-task').querySelector('.ex-core'))", want)
+            plain = pg.evaluate("(q) => [...document.querySelectorAll(q)].findIndex((b) => !b.closest('li, .practice-task').querySelector('.ex-core'))", want)
+            for i in sorted({x for x in (0, marked, plain) if x >= 0}):
+                buttons.nth(i).evaluate("e => e.click()"); pg.wait_for_timeout(300)
+                for step in ("opened", "after Seuraava"):
+                    if step == "after Seuraava":
+                        if pg.locator("dialog.ex-focus[open] .ex-focus-next:not(:disabled)").count() == 0: break
+                        pg.locator("dialog.ex-focus[open] .ex-focus-next").click(); pg.wait_for_timeout(300)
+                    m = pg.evaluate(NUMBER_JS); name = f"{page} {w}px {m['id']} ({step})"
+                    expect(f"{name}: the number is in the bar", bool(m["n"]) and re.search(rf"(?<![\d-]){re.escape(m['n'])}(?![\d-])", m["title"]), m)
+                    expect(f"{name}: the number is not shown again in the task", not m["twice"] and not re.match(rf"{re.escape(m['n'] or 'x')}(\.|\s|$)", m["head"]), m)
+                    expect(f"{name}: the marks still show", len(m["marks"]) >= m["allMarks"], m)
+                    expect(f"{name}: a head row with nothing in it takes no room", m["kids"] > 0 or bool(m["head"]) or m["headHeight"] == 0, m)
+                    expect(f"{name}: points stay", m["pts"] in (None, True), m)
+                tid = m["id"]
+                pg.locator("dialog.ex-focus[open] .ex-focus-close").click(); pg.wait_for_timeout(300)
+                expect(f"{page} {w}px {tid}: the number is back on the page after Sulje", pg.evaluate("""(id) => { const t = document.getElementById(id), e = t.querySelector('.ex-num, .task-no, .stage-no');
+                    return !!e && e.getClientRects().length > 0 && !t.closest('dialog'); }""", tid))
+            ctx.close()
     b.close()
 srv.shutdown()
 print("FAILURES:", fails) if fails else print("all ok")

@@ -1,0 +1,333 @@
+{
+ "v": 1,
+ "id": "fy9-r-nousukorkeus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-sailymislait"
+ ],
+ "taito": "nousukorkeus-energiaperiaatteella",
+ "siemen": 20261406,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "nk-ms",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pallo",
+     "alue": {
+      "v": [
+       "5.00",
+       "15.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "suihkulahde",
+     "alue": {
+      "v": [
+       "5.00",
+       "12.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "trampoliini",
+     "alue": {
+      "v": [
+       "3.00",
+       "7.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v^2 / (2 * g)",
+    "yksikko": "m",
+    "sn": [
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nk-ms-ilman-puolikasta",
+     "kaava": "v^2 / g"
+    },
+    {
+     "id": "nk-ms-ei-neliota",
+     "kaava": "v / (2 * g)"
+    }
+   ]
+  },
+  {
+   "id": "nk-kmh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "km/h",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pyora",
+     "alue": {
+      "v": [
+       "15.0",
+       "35.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "pallo",
+     "alue": {
+      "v": [
+       "20.0",
+       "60.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "skeitti",
+     "alue": {
+      "v": [
+       "12.0",
+       "25.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v^2 / (2 * g)",
+    "yksikko": "m",
+    "sn": [
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nk-kmh-ei-ms",
+     "kaava": "v^2 / (2 * g)"
+    },
+    {
+     "id": "nk-kmh-ilman-puolikasta",
+     "kaava": "(v / 3.6)^2 / g"
+    }
+   ]
+  },
+  {
+   "id": "nk-cm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sammakko",
+     "alue": {
+      "v": [
+       "1.50",
+       "3.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "koripallo",
+     "alue": {
+      "v": [
+       "2.50",
+       "3.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "heinasirkka",
+     "alue": {
+      "v": [
+       "2.00",
+       "3.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v^2 / (2 * g)",
+    "yksikko": "cm",
+    "sn": [
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nk-cm-ei-cm",
+     "kaava": "v^2 / (2 * g)"
+    },
+    {
+     "id": "nk-cm-ei-neliota",
+     "kaava": "v / (2 * g) * 100"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "nk-ms",
+   "syote": {
+    "v": "10.0",
+    "g": "9.81"
+   },
+   "vastaus": "5.10"
+  },
+  {
+   "variantti": "nk-ms",
+   "syote": {
+    "v": "5.00",
+    "g": "9.81"
+   },
+   "vastaus": "1.27"
+  },
+  {
+   "variantti": "nk-ms",
+   "syote": {
+    "v": "15.0",
+    "g": "9.81"
+   },
+   "vastaus": "11.5"
+  },
+  {
+   "variantti": "nk-ms",
+   "syote": {
+    "v": "6.50",
+    "g": "9.81"
+   },
+   "vastaus": "2.15"
+  },
+  {
+   "variantti": "nk-kmh",
+   "syote": {
+    "v": "36.0",
+    "g": "9.81"
+   },
+   "vastaus": "5.10"
+  },
+  {
+   "variantti": "nk-kmh",
+   "syote": {
+    "v": "12.0",
+    "g": "9.81"
+   },
+   "vastaus": "0.566"
+  },
+  {
+   "variantti": "nk-kmh",
+   "syote": {
+    "v": "60.0",
+    "g": "9.81"
+   },
+   "vastaus": "14.2"
+  },
+  {
+   "variantti": "nk-kmh",
+   "syote": {
+    "v": "27.0",
+    "g": "9.81"
+   },
+   "vastaus": "2.87"
+  },
+  {
+   "variantti": "nk-cm",
+   "syote": {
+    "v": "2.00",
+    "g": "9.81"
+   },
+   "vastaus": "20.4"
+  },
+  {
+   "variantti": "nk-cm",
+   "syote": {
+    "v": "1.50",
+    "g": "9.81"
+   },
+   "vastaus": "11.5"
+  },
+  {
+   "variantti": "nk-cm",
+   "syote": {
+    "v": "3.50",
+    "g": "9.81"
+   },
+   "vastaus": "62.4"
+  },
+  {
+   "variantti": "nk-cm",
+   "syote": {
+    "v": "2.75",
+    "g": "9.81"
+   },
+   "vastaus": "38.5"
+  }
+ ]
+}

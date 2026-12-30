@@ -39,13 +39,13 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa. Moni atomi lähettä
 **Kaava:** $$\begin{aligned} E &= hf \\ c &= f\lambda \\ E &= \dfrac{hc}{\lambda} \\ \lambda_\text{max} &= \dfrac{hc}{E} \end{aligned}$$
 **Muunnokset:** $E = 1{,}12 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 1{,}794 \cdot 10^{-19}\,\text{J}$
 **Sijoitus:** $$\begin{aligned} \lambda_\text{max} &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{1{,}794 \cdot 10^{-19}\,\text{J}} \\ &= 1{,}107 \cdot 10^{-6}\,\text{m} \end{aligned}$$. Väitteen säteilylle $$\begin{aligned} E &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{1500 \cdot 10^{-9}\,\text{m}} \\ &= 1{,}324 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{1{,}324 \cdot 10^{-19}}{1{,}602 \cdot 10^{-19}}\,\text{eV} \\ &= 0{,}83\,\text{eV} \end{aligned}$$
-**Vastaus:** Kenno havaitsee aallonpituudet $\lambda_\text{max} \approx 1110\,\text{nm}$:iin asti. Se havaitsee siis revontulten vihreän ja punaisen valon. Väite on väärä, koska $1500\,\text{nm}$:n fotonin energia $0{,}83\,\text{eV}$ on pienempi kuin $1{,}12\,\text{eV}$. Voimakkaampi säteily tuo kennolle enemmän fotoneja. Yksikään niistä ei kuitenkaan nosta elektronia johtavuusvyölle, joten pikseli ei havaitse mitään.
+**Vastaus:** Kenno havaitsee aallonpituudet $\lambda_\text{max} \approx 1110\,\text{nm}$:iin asti. Se havaitsee siis revontulten vihreän ja punaisen valon. Väite on väärä, koska $1500\,\text{nm}$:n fotonin energia $0{,}83\,\text{eV}$ on pienempi kuin $1{,}12\,\text{eV}$. Voimakkaampi säteily tuo kennolle enemmän fotoneja. Yksikään niistä ei kuitenkaan nosta elektronia johtavuusvyölle, joten pikseli ei havaitse mitään. Näin on tavallisilla säteilyn voimakkuuksilla. Silloin elektroni saa energiaa vain yhdeltä fotonilta kerrallaan.
 **Järkevyys:** Raja $1{,}1\,\mu\text{m}$ on lähi-infrapunassa, ja piikennoilla kuvataankin myös lähi-infrapunaa. Kynnys on sama ajatus kuin valosähköisessä ilmiössä: ratkaisevaa on yhden fotonin energia. Valon voimakkuus ei ratkaise.
 
 ### Hyväksytään myös
-- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$. Sitten ne verrataan annettuihin aallonpituuksiin.
-- Energiat voi laskea elektronivoltteina vakiolla $hc = 1240\,\text{eV}\cdot\text{nm}$, kun vakio on laskettu annetuista vakioista.
-- b-kohdan vastaukseksi hyväksytään $1190$ ja $1200$.
+- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$. Sitten ne verrataan annettuihin aallonpituuksiin. Täyttää rastin *Laskin kummankin värin fotonin energian …*.
+- Energiat voi laskea elektronivoltteina vakiolla $hc = 1240\,\text{eV}\cdot\text{nm}$, kun vakio on laskettu annetuista vakioista. Täyttää rastin *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …*.
+- b-kohdan vastaukseksi hyväksytään $1190$ ja $1200$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
 - Vihreä valo yhdistetään siirtymään ylemmästä viritystilasta perustilaan, koska siinä on ylin taso.
@@ -73,7 +73,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa. Moni atomi lähettä
 **Kaava:** $$\begin{aligned} P &= AQ \\ A &= \dfrac{P}{Q} \\ A &= \lambda N \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \\ N &= \dfrac{A}{\lambda} \\ m &= N m_\text{Pu} \end{aligned}$$
 **Muunnokset:** $Q = 5{,}594 \cdot 10^{6} \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 8{,}961 \cdot 10^{-13}\,\text{J}$. $T_{1/2} = 87{,}7 \cdot 365{,}25 \cdot 24 \cdot 3600\,\text{s} = 2{,}768 \cdot 10^{9}\,\text{s}$. $$\begin{aligned} m_\text{Pu} &= 238{,}049560 \\ &\cdot 1{,}66054 \cdot 10^{-27}\,\text{kg} \\ &= 3{,}953 \cdot 10^{-25}\,\text{kg} \end{aligned}$$.
 **Sijoitus:** $A = \dfrac{2000\,\text{W}}{8{,}961 \cdot 10^{-13}\,\text{J}} = 2{,}232 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, $\lambda = \dfrac{0{,}6931}{2{,}768 \cdot 10^{9}\,\text{s}} = 2{,}505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}$, $N = \dfrac{2{,}232 \cdot 10^{15}\,\tfrac{1}{\text{s}}}{2{,}505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}} = 8{,}911 \cdot 10^{24}$ ja $m = 8{,}911 \cdot 10^{24} \cdot 3{,}953 \cdot 10^{-25}\,\text{kg} = 3{,}52\,\text{kg}$. Plutoniumdioksidissa plutoniumia on $4{,}8\,\text{kg} \cdot \dfrac{238}{238 + 2 \cdot 16} = 4{,}23\,\text{kg}$, joten osuus on $3{,}52\,\text{kg} : 4{,}23\,\text{kg} = 0{,}83$.
-**Vastaus:** Generaattorissa on oltava noin $m \approx 3{,}5\,\text{kg}$ plutonium-238:aa. Vastauksessa on kaksi merkitsevää numeroa, koska polttoaineen massassa ja tehossa on kaksi. Se on noin $83\,\%$ generaattorin plutoniumista.
+**Vastaus:** Generaattorissa on oltava noin $m \approx 3{,}5\,\text{kg}$ plutonium-238:aa. Vastauksessa on kaksi merkitsevää numeroa, koska lämpöteho on likiarvo. Se on noin $83\,\%$ generaattorin plutoniumista.
 **Järkevyys:** Osuus jää alle $100\,\%$:n, kuten pitääkin. Valmistuksessa plutonium-238:n mukaan tulee muitakin plutoniumin isotooppeja, ja osa plutonium-238:sta on hajonnut ennen laukaisua. Tulos vastaa myös tunnettua lukua. Plutonium-238 tuottaa lämpöä noin $2000\,\text{W} : 3520\,\text{g} \approx 0{,}57\,\tfrac{\text{W}}{\text{g}}$.
 
 ### c)
@@ -93,7 +93,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa. Moni atomi lähettä
 **Periaate:** Lämpöteho on verrannollinen aktiivisuuteen, ja aktiivisuus on verrannollinen hajoamattomien ytimien määrään. Lämpöteho pienenee siksi samalla tavalla kuin ytimien määrä eli hajoamislain mukaan. Hyötysuhde kertoo, kuinka suuri osa lämmöstä muuttuu sähköksi. Jos hyötysuhde pysyy samana, sähköteho pienenee samassa suhteessa.
 **Kaava:** $P = P_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$
 **Muunnokset:** Ei tarvita, koska $t$ ja $T_{1/2}$ ovat samassa yksikössä.
-**Sijoitus:** $P = 2000\,\text{W} \cdot \left(\tfrac{1}{2}\right)^{14\,\text{a} / 87{,}7\,\text{a}} = 2000\,\text{W} \cdot 0{,}8953 = 1791\,\text{W}$ ja sähköteho $110\,\text{W} \cdot 0{,}8953 = 98{,}5\,\text{W}$
+**Sijoitus:** $P = 2000\,\text{W} \cdot \left(\tfrac{1}{2}\right)^{14\,\text{a} / 87{,}7\,\text{a}} = 2000\,\text{W} \cdot 0{,}8953 = 1791\,\text{W}$ ja sähköteho $110\,\text{W} \cdot 0{,}8953 = 98{,}48\,\text{W}$
 **Vastaus:** Lämpöteho on noin $P \approx 1790\,\text{W}$, ja samalla hyötysuhteella sähköteho olisi noin $98\,\text{W}$. Todellinen sähköteho pienenee nopeammin, koska lämpösähköparit vanhenevat ja hyötysuhde pienenee. Hajoamislaki antaa sähköteholle siksi vain ylärajan.
 **Järkevyys:** Aika $14$ vuotta on noin kuudesosa puoliintumisajasta. Tehosta on siis kadonnut noin $10\,\%$, selvästi alle puolet. Generaattori riittää siis vuosikymmenten lentoon.
 
@@ -112,9 +112,10 @@ Vain keuhkot säteilytetään, joten efektiivinen annos saadaan keuhkojen kudoks
 **Järkevyys:** Ulkopuolelta sama $10\,\text{Bq}$:n alfasäteilijä olisi lähes vaaraton, koska alfahiukkaset pysähtyvät ihon kuolleeseen pintakerrokseen. Keuhkoissa kerroin $20$ kasvattaa annosta, ja kerroin $0{,}12$ pienentää sen koko kehon haitaksi. Tulos on samaa suuruusluokkaa kuin väestön annosraja säteilyn käytöstä, $1\,\text{mSv}$ vuodessa.
 
 ### Hyväksytään myös
-- b-kohdassa hajoamisvakion voi laskea vuosissa ja muuttaa vasta lopuksi sekunteihin. Massan voi laskea myös ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$. Vastaukseksi hyväksytään $3{,}5\,\text{kg}$.
-- d-kohdassa voi käyttää muotoa $P = P_0 e^{-\lambda t}$.
-- e-kohdassa hajoamisen energiaksi hyväksytään myös alfahiukkasen liike-energia, noin $5{,}5\,\text{MeV}$. Silloin annos on noin $0{,}56\,\text{mSv}$.
+- b-kohdassa hajoamisvakion voi laskea vuosissa ja muuttaa vasta lopuksi sekunteihin. Massan voi laskea myös ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$. Vastaukseksi hyväksytään $3{,}5\,\text{kg}$. Täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- d-kohdassa voi käyttää muotoa $P = P_0 e^{-\lambda t}$. Täyttää rastin *Kirjoitin, että teho on verrannollinen aktiivisuuteen …*.
+- e-kohdassa hajoamisen energiaksi hyväksytään myös alfahiukkasen liike-energia, noin $5{,}5\,\text{MeV}$. Silloin annos on noin $0{,}56\,\text{mSv}$. Täyttää rastit *Kirjoitin, että alfahiukkaset pysähtyvät keuhkoon. Laskin …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- c-kohdassa koboltti-60:n voi hylätä myös puoliintumisajan perusteella. Puoliintumisaika on $5{,}27\,\text{a}$, joten $20$ vuodessa tehosta on jäljellä noin $7\,\%$. Täyttää rastin *Hylkäsin koboltti-60:n …*.
 
 ### Yleisiä virheitä
 - a-kohdassa elektronien massat vähennetään atomimassoista erikseen, mutta vain toiselta puolelta.
@@ -331,7 +332,7 @@ Silmällä sovitetuista suorista saadaan tyypillisesti $d = 1{,}0$–$1{,}6\,\te
 ### d)
 **Annettu:** b-kohdan $K = 3{,}15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ ja $d = 1{,}3\,\text{cm}$, tausta $R_\text{t} = 22{,}4\,\tfrac{1}{\text{min}}$, annosnopeus $3{,}0\,\mu\text{Sv/h}$ $10\,\text{cm}$:n päässä
 **Kysytty:** etäisyys $r$, jolla nettopulssitaajuus on yhtä suuri kuin taustan, ja arvio päättelystä
-**Periaate:** b-kohdan mallin mukaan nettopulssitaajuus pienenee kuten $\tfrac{1}{(r + d)^2}$. Asetetaan se yhtä suureksi kuin taustan pulssitaajuus. Pistemäisen lähteen annosnopeus pienenee samalla tavalla etäisyyden neliön mukaan. Annosnopeus voidaan siis arvioida samalle etäisyydelle.
+**Periaate:** b-kohdan mallin mukaan nettopulssitaajuus pienenee kuten $\tfrac{1}{(r + d)^2}$. Asetetaan se yhtä suureksi kuin taustan pulssitaajuus. Pistemäisen lähteen annosnopeus pienenee samalla tavalla etäisyyden neliön mukaan, kun ilma ei juuri vaimenna säteilyä. Annosnopeus voidaan siis arvioida samalle etäisyydelle.
 **Kaava:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{t} \\ \dfrac{K}{(r + d)^2} &= R_\text{t} \\ r &= \sqrt{\dfrac{K}{R_\text{t}}} - d \end{aligned}$$, ja annosnopeus $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $r = \sqrt{\dfrac{3{,}15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}}{22{,}4\,\tfrac{1}{\text{min}}}} - 1{,}3\,\text{cm} = 37{,}5\,\text{cm} - 1{,}3\,\text{cm} = 36{,}2\,\text{cm}$ ja $H = 3{,}0\,\mu\text{Sv/h} \cdot \left(\dfrac{10\,\text{cm}}{36{,}2\,\text{cm}}\right)^2 = 0{,}23\,\mu\text{Sv/h}$
@@ -339,9 +340,9 @@ Silmällä sovitetuista suorista saadaan tyypillisesti $d = 1{,}0$–$1{,}6\,\te
 **Järkevyys:** Lähteen annosnopeus $0{,}2\,\mu\text{Sv/h}$ on samaa suuruusluokkaa kuin ulkoilman tausta $0{,}05$–$0{,}30\,\mu\text{Sv/h}$. Pulssimittaus ja annosnopeus kertovat siis saman asian. Vertailuksi: $45\,\text{min}$ työskentely $10\,\text{cm}$:n päässä antaa noin $3{,}0\,\mu\text{Sv/h} \cdot 0{,}75\,\text{h} \approx 2\,\mu\text{Sv}$, kun taas suomalainen saa keskimäärin $5{,}9\,\text{mSv} : 365 \approx 16\,\mu\text{Sv}$ päivässä.
 
 ### Hyväksytään myös
-- a-kohdan voi ratkaista myös laskemalla taulukkoon tulon $Rr^2$ ja piirtämällä sen etäisyyden funktiona. Oletuksen mukaan pisteiden pitäisi olla vaakasuoralla suoralla.
-- b-kohdan kuvaajaksi käy myös $\sqrt{\tfrac{1}{R}}$ tai $\tfrac{1}{\sqrt{R}}$ jonkin muun yksikön kertoimella, kunhan $d$ luetaan $r$-akselin leikkauskohdasta. Myös $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ kahdesta kaukaisesta mittauspisteestä ratkaistu $d$ hyväksytään, kun valinta on perusteltu.
-- d-kohdassa annosnopeuden voi arvioida myös etäisyyksillä $r + d$. Silloin tulos on noin $0{,}27\,\mu\text{Sv/h}$.
+- a-kohdan voi ratkaista myös laskemalla taulukkoon tulon $Rr^2$ ja piirtämällä sen etäisyyden funktiona. Oletuksen mukaan pisteiden pitäisi olla vaakasuoralla suoralla. Täyttää rastit *Kirjoitin kuvaajan kummallekin akselille suureen ja …* ja *Piirsin pisteisiin sopivan suoran tai käyrän …*.
+- b-kohdan kuvaajaksi käy myös $\sqrt{\tfrac{1}{R}}$ tai $\tfrac{1}{\sqrt{R}}$ jonkin muun yksikön kertoimella, kunhan $d$ luetaan $r$-akselin leikkauskohdasta. Myös $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ kahdesta kaukaisesta mittauspisteestä ratkaistu $d$ hyväksytään, kun valinta on perusteltu. Täyttää rastin *Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta …*.
+- d-kohdassa annosnopeuden voi arvioida myös etäisyyksillä $r + d$. Silloin tulos on noin $0{,}27\,\mu\text{Sv/h}$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
 - Taustaa ei vähennetä, tai taustan $112$ pulssia vähennetään sellaisenaan, vaikka ne on laskettu viidessä minuutissa. Pulssit pitää muuttaa pulsseiksi minuutissa.
@@ -398,8 +399,8 @@ Hajoava osuus on pieni. Siksi pieni muutos alkusuhteessa muuttaa hajoavaa osuutt
 *Vertailu.* Tarkempien mallien mukaan ytimiä alkoi syntyä noin kolmen minuutin kuluttua. C-kohdan noin $2\,\text{min}$ ja suhteen $1 : 5$ noin $4{,}5\,\text{min}$ ovat molemmat samaa suuruusluokkaa: kyse on minuuteista, ei sekunneista eikä tunneista. Yksinkertainen malli antaa siis oikean suuruusluokan.
 
 ### Hyväksytään myös
-- c-kohdan voi ratkaista muodosta $N = N_0 e^{-\lambda t}$, kun $\lambda = \tfrac{\ln 2}{609\,\text{s}}$.
-- c-kohdan vastaukseksi hyväksytään $135$–$140\,\text{s}$ ja noin $2\,\text{min}$. Alkuhetken $1\,\text{s}$ voi jättää pois suuruusluokka-arviossa.
+- c-kohdan voi ratkaista muodosta $N = N_0 e^{-\lambda t}$, kun $\lambda = \tfrac{\ln 2}{609\,\text{s}}$. Täyttää rastin *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …*.
+- c-kohdan vastaukseksi hyväksytään $135$–$140\,\text{s}$ ja noin $2\,\text{min}$. Alkuhetken $1\,\text{s}$ voi jättää pois suuruusluokka-arviossa. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
 - a-kohdassa protonin ja neutronin massoja verrataan ilman elektronia. Toinen virhe on sanoa hajoamisen syyksi vahva vuorovaikutus.
@@ -417,8 +418,8 @@ Hajoava osuus on pieni. Siksi pieni muutos alkusuhteessa muuttaa hajoavaa osuutt
 **Kaava:** $N = N_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$, josta $N_0 = N \cdot 2^{t / T_{1/2}}$, ja osuus $\dfrac{N_{0,235}}{N_{0,235} + N_{0,238}}$
 **Muunnokset:** Ei tarvita, koska kaikki ajat ovat vuosina.
 **Sijoitus:** $\dfrac{t}{T_{235}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{7{,}04 \cdot 10^{8}\,\text{a}} = 2{,}841$ ja $\dfrac{t}{T_{238}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{4{,}47 \cdot 10^{9}\,\text{a}} = 0{,}447$. $N_{0,235} = 0{,}720 \cdot 2^{2{,}841} = 0{,}720 \cdot 7{,}17 = 5{,}16$ ja $N_{0,238} = 99{,}274 \cdot 2^{0{,}447} = 99{,}274 \cdot 1{,}364 = 135{,}4$. Osuus on $\dfrac{5{,}16}{5{,}16 + 135{,}4} = 0{,}0367$.
-**Vastaus:** $2{,}0$ miljardia vuotta sitten uraanista noin $3{,}7\,\%$ oli uraani-235:tä. Osuus oli sama kuin nykyisten kevytvesireaktorien rikastetussa polttoaineessa. Tavallinen vesi riitti siis hidastimeksi, ja ketjureaktio oli mahdollinen. Nyt luonnonuraanissa on vain $0{,}72\,\%$ uraani-235:tä, eikä ketjureaktio onnistu kevyen veden kanssa.
-**Järkevyys:** Uraani-235:n puoliintumisaikoja on kulunut lähes kolme, joten sitä oli noin seitsemän kertaa nykyistä enemmän. Uraani-238:n puoliintumisajasta on kulunut vain alle puolet. Osuuden kasvu noin viisinkertaiseksi on siis järkevä. Vastauksessa on kaksi merkitsevää numeroa, koska iässä $2{,}0 \cdot 10^{9}\,\text{a}$ on kaksi.
+**Vastaus:** Uraanista oli $2{,}0$ miljardia vuotta sitten noin $3{,}7\,\%$ uraani-235:tä. Osuus oli sama kuin nykyisten kevytvesireaktorien rikastetussa polttoaineessa. Tavallinen vesi riitti siis hidastimeksi, ja ketjureaktio oli mahdollinen. Nyt luonnonuraanissa on vain $0{,}72\,\%$ uraani-235:tä, eikä ketjureaktio onnistu kevyen veden kanssa.
+**Järkevyys:** Uraani-235:n puoliintumisaikoja on kulunut lähes kolme, joten sitä oli noin seitsemän kertaa nykyistä enemmän. Uraani-238:aa oli vain noin kolmanneksen nykyistä enemmän, koska sen puoliintumisajasta on kulunut alle puolet. Osuuden kasvu noin viisinkertaiseksi on siis järkevä. Vastauksessa on kaksi merkitsevää numeroa, koska iässä $2{,}0 \cdot 10^{9}\,\text{a}$ on kaksi.
 
 ### b)
 **Kysytty:** mistä pieni uraani-235:n osuus kertoo ja miten pohjavesi käynnisti ja sammutti reaktorin
@@ -439,7 +440,7 @@ Kun malmi jäähtyi, vettä virtasi takaisin ja reaktio käynnistyi uudelleen. T
 **Muunnokset:** $P_\text{O} = 100\,\text{kW} = 0{,}100\,\text{MW}$. Aikaa ei tarvitse muuttaa sekunneiksi, koska tulos saadaan suoraan vuosina.
 **Sijoitus:** $t_\text{OL3} = \dfrac{0{,}100\,\text{MW}}{4300\,\text{MW}} \cdot 150\,000\,\text{a} = 3{,}49\,\text{a}$
 **Vastaus:** Olkiluoto 3 tuottaa saman energian noin $3{,}5$ vuodessa. Teho ja aika ovat vain suuruusluokka-arvioita. Tuloksessa on siksi korkeintaan kaksi merkitsevää numeroa.
-**Järkevyys:** Luonnonreaktorin teho oli noin $43\,000$ kertaa pienempi kuin Olkiluoto 3:n, mutta se toimi noin $43\,000$ kertaa kauemmin kuin $3{,}5$ vuotta. Energia on $E = 100 \cdot 10^{3}\,\text{W} \cdot 4{,}73 \cdot 10^{12}\,\text{s} \approx 4{,}7 \cdot 10^{17}\,\text{J}$. Yksi fissio vapauttaa noin $200\,\text{MeV}$. Sen avulla energia vastaa noin $1{,}5 \cdot 10^{28}$ fissiota eli noin $6\,\text{t}$ uraani-235:tä, Tämä on samaa suuruusluokkaa kuin kirjallisuuden arviot.
+**Järkevyys:** Luonnonreaktorin teho oli noin $43\,000$ kertaa pienempi kuin Olkiluoto 3:n, mutta se toimi noin $43\,000$ kertaa kauemmin kuin $3{,}5$ vuotta. Energia on $E = 100 \cdot 10^{3}\,\text{W} \cdot 4{,}73 \cdot 10^{12}\,\text{s} \approx 4{,}7 \cdot 10^{17}\,\text{J}$. Yksi fissio vapauttaa noin $200\,\text{MeV}$. Sen avulla energia vastaa noin $1{,}5 \cdot 10^{28}$ fissiota eli noin $6\,\text{t}$ uraani-235:tä. Tämä on samaa suuruusluokkaa kuin kirjallisuuden arviot.
 
 ### d)
 **Kysytty:** miten plutoniumin pysyminen paikallaan voidaan päätellä, ja arvio väitteestä, että Oklon perusteella Onkalon loppusijoitus on varmasti turvallinen
@@ -451,9 +452,9 @@ Kun malmi jäähtyi, vettä virtasi takaisin ja reaktio käynnistyi uudelleen. T
 *Mihin turvallisuus perustuu.* Onkalon turvallisuus perustuu useaan peräkkäiseen esteeseen: kuparikapseliin, sen ympärillä olevaan bentoniittisaveen ja noin $430\,\text{m}$:n syvyiseen peruskallioon. Niiden toimintaa tutkitaan kokeilla ja malleilla satojentuhansien vuosien ajalle, ja STUK arvioi laskelmat. Oklo tukee näitä malleja, mutta ei korvaa niitä.
 
 ### Hyväksytään myös
-- a-kohdan voi laskea myös isotooppien määrien suhteena $\dfrac{0{,}720}{99{,}274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0{,}038$, josta osuus on $\dfrac{0{,}038}{1{,}038} \approx 3{,}7\,\%$, tai muodosta $N = N_0 e^{-\lambda t}$.
-- a-kohdan vastaukseksi hyväksytään $3{,}7\,\%$ ja suhde noin $1 : 26$.
-- c-kohdan voi laskea myös energian kautta jouleina: $E = P_\text{O} t_\text{O} \approx 4{,}7 \cdot 10^{17}\,\text{J}$ ja $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1{,}1 \cdot 10^{8}\,\text{s}$. Vastaukseksi hyväksytään $3{,}5\,\text{a}$.
+- a-kohdan voi laskea myös isotooppien määrien suhteena $\dfrac{0{,}720}{99{,}274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0{,}038$, josta osuus on $\dfrac{0{,}038}{1{,}038} \approx 3{,}7\,\%$, tai muodosta $N = N_0 e^{-\lambda t}$. Täyttää rastit *Laskin kummankin isotoopin ytimet ajassa taaksepäin …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- a-kohdan vastaukseksi hyväksytään $3{,}7\,\%$ ja suhde noin $1 : 26$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- c-kohdan voi laskea myös energian kautta jouleina: $E = P_\text{O} t_\text{O} \approx 4{,}7 \cdot 10^{17}\,\text{J}$ ja $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1{,}1 \cdot 10^{8}\,\text{s}$. Vastaukseksi hyväksytään $3{,}5\,\text{a}$. Täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 
 ### Yleisiä virheitä
 - a-kohdassa lasketaan vain uraani-235:n määrä taaksepäin, ja se jaetaan nykyisellä uraani-238:n määrällä.

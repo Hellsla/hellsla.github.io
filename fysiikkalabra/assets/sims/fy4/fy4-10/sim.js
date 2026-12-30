@@ -14,7 +14,7 @@
 new p5((p) => {
   const MD = window.FY410Model, L = MD.L, DT = 0.0002, TRACK = MD.TRACK;
   const BLUE = [25, 113, 194], PURPLE = [112, 72, 232], PURPLE_L = [197, 184, 248], PURPLE_M = [150, 124, 240], RED = [201, 42, 42],
-    INKC = [31, 41, 51], MUTEDC = [107, 116, 128], EK = [43, 138, 62], EP = [214, 170, 36], ESIS = [150, 100, 70];
+    INKC = [31, 41, 51], MUTEDC = [107, 116, 128], EK = [232, 89, 12], EP = [43, 138, 62], ESIS = [150, 100, 70];
   let laid = false, narrow = false, OX = 0, OY = 0, U = 1, fh = 13, labels = [];
   // panels (canvas coordinates within the panel); the wide layout first, setLayout() switches
   const TR = { w: 600, h: 215, t: 18, v2: 34, v1: 58, beam: 140, p1: 176, p2: 200, gh: 50 };
@@ -126,6 +126,7 @@ new p5((p) => {
       OX = 300; OY = TR.h; p.push(); p.translate(OX, OY); eChart(S, E); p.pop();
     }
     window.simState.labels = labels;
+    window.simState.energiavarit = [EK, EP, null];   // [E_k, E_p, E_mek] as drawn (B 1039: orange, green, grey)
   };
 
   // wide screen: the track on top, the two charts side by side under it in 600×400; phone (the sim's box under 500 px):
@@ -275,7 +276,7 @@ new p5((p) => {
   // --- energy: one stacked column before and one now, E_k + E_p + E_sis, one scale; the starting total dashed ---
   function eChart(S, E) {
     card(!narrow);
-    lab(`$E\\ (\\text{J})$`, 10, CH.title, 'l', EK);
+    lab(`$E\\ (\\text{J})$`, 10, CH.title, 'l', INKC);
     const span = CH.bot - CH.top, sc = span / (1.1 * B.E), bw = Math.min(46 * U, CH.w * 0.15);
     const Ek0 = 0.5 * S.m1 * S.v1 ** 2 + 0.5 * S.m2 * S.v2 ** 2;
     const cols = [[Ek0, S.E0 - Ek0, 0], [E.Ek, E.Ep, E.Esis]], xs = [CH.w * 0.2, CH.w * 0.45];

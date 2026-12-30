@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Värähtelijän paikka hetkellä t",
+ "variantit": {
+  "sini": {
+   "tilanne": {
+    "*": "Kappale värähtelee harmonisesti. Amplitudi on ${{A}}\\,\\text{cm}$ ja jaksonaika ${{T}}\\,\\text{s}$. Hetkellä $t=0$ kappale on tasapainoasemassa ja liikkuu positiiviseen suuntaan."
+   },
+   "kysymys": "Kuinka suuri on kappaleen poikkeama tasapainoasemasta hetkellä $t={{t}}\\,\\text{s}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $A={{A}}\\,\\text{cm}$, $T={{T}}\\,\\text{s}$, $t={{t}}\\,\\text{s}$. Kysytty: poikkeama $x$",
+    "**Periaate.** Kun liike alkaa tasapainoasemasta positiiviseen suuntaan, paikka on ajan sinifunktio.",
+    "**Kaava.** $x=A\\sin\\left(\\dfrac{2\\pi t}{T}\\right)$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Aseta laskin radiaanitilaan.",
+    "**Sijoitus.** $x={{A}}\\,\\text{cm}\\cdot\\sin\\left(\\dfrac{2\\pi\\cdot{{t}}\\,\\text{s}}{ {{T}}\\,\\text{s} }\\right)$",
+    "**Vastaus.** $x={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Poikkeama ei voi olla suurempi kuin amplitudi."
+   ]
+  }
+ },
+ "virheet": {
+  "asteet": "Laskin on astetilassa. Kulma $\\dfrac{2\\pi t}{T}$ on radiaaneina, joten vaihda laskin radiaanitilaan.",
+  "ilman-kaksipii": "Sinin sisällä on kulma $\\dfrac{2\\pi t}{T}$, ei pelkkä $\\dfrac{t}{T}$."
+ }
+}

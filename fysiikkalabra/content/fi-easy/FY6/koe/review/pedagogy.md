@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 90022d3c133db139
+CONTENT-HASH: 83e699ec44005c4a
 
 ## Blocking
-None. The exam is usable for S2 readers: statements are mostly one idea per sentence, situation first and question last, most hard words glossed with "eli" at first use, and the tasks keep the approved structure (Osa 1/2/3, rubric, solutions).
+None.
 
 ## Polish
-1. Terms used before any gloss (the page order is fixed, a student may meet them first here): oikosulkuvirta (k1-f; "oikosulku" is glossed only in k7-d), lähdejännite (k1-f), nimellisvirta (k1-j, inside the gloss of "ylikuormitus"), nimellisjännite and kenno, kapasiteetti, Ah (k7-a), tasajännite (k5), yleismittari (k3-b), eristetanko (k6), "2 numeroa" (k3-b: say "2 viimeistä numeroa"), ioni (k4). Add a short "eli" gloss at first use; "verrannollinen", "kääntäen verrannollinen" and "valokaari" are unglossed in solutions.
-2. k1-g: "Pallon B pallon A:han kohdistaman sähköisen voiman suuruus on F_A" is a nested genitive chain that S2 readers will stumble on. Rewrite as: "Pallo B vetää tai työntää palloa A voimalla, jonka suuruus on F_A."
-3. k7-e and k6-e put four or five requests in one paragraph, and k7-e repeats "Arvioi" four times ("Arvioi myös, mikä rajoittaa akuston jännitteen nostamista vielä suuremmaksi" is awkward). Split into short numbered requests, as k7-d partly does. k7-d's last question ("Miksi nimellisjännitteen vertaaminen suojajänniterajaan ei yksin riitä arvioimaan…") is a heavy noun chain; "Miksi pelkkä jännite ei kerro, onko akusto turvallinen?" is clearer.
-4. The intro names e and k but not g ("putoamiskiihtyvyys"). U_D in k3 is only in the rubric; the task could name "LEDin jännite U_D".
-5. Option glosses are parallel in Osa 1 except j (option 3 lists three devices, the others one or two) and e (option 4 gives an energy value, the others ratios); acceptable, but a parallel form would help.
-6. Solutions: some Periaate sentences are long (k3-a, k5-a "varaukset siirtyivät keskimäärin puolen loppujännitteen yli", k7-d). Split at "ja"/"koska".
+- k1-j: "tässä mallissa" is unclear for an S2 reader (no model has been named), and the added formula names the method.
+- k5-a: "calculation" and "units_precision" details are identical.
+- k6-e: "hylkivät toisiaan pallojen kauimmaisille puolille" is awkward.
+- k2-d prompt partly gives the method the rubric scores.
+- k7-e: "sisäenergiaksi muuttuvat tehot"; follow the wording of c).
+- "pienimmän neliösumman menetelmällä" (k6-c) has no plain explanation.
 
 ## Checked
-Delta re-review. The three changed sentences read well for S2 learners: k7-c "muuttuu sisäenergiaksi" is simpler and still correct (the earlier "eli lämmöksi" is gone and "sisäenergia" is already used in the course); the k7-d suojajänniteraja gloss is one clear sentence with a plain qualifier ("ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa"); the k6-e definition of pallosymmetrinen ("joka suunnassa samalla tavalla keskipisteestä katsottuna") is concrete and understandable. The packet was regenerated; the earlier full-review judgements (structure, rubric, solutions, workload, variety) are unchanged, and I found no other change in the packet. Hash at the end: 90022d3c133db139.
+Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. Removal of the unrewarded reasonableness instruction matches the rubrics; 14 mA and two-figure powers are accepted consistently; k7-d now uses the student's own value from a) instead of disclosing it; energy-conversion wording is correct and clear.

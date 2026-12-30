@@ -232,7 +232,7 @@
       "$Q$ compares the fusion power made in the plasma with the heating power put into the plasma.",
       "$Q = 1$ is **scientific breakeven**: the plasma makes as much fusion power as it receives.",
       "ITER's goal is $Q = 10$: $500\\ \\text{MW}$ of fusion power from $50\\ \\text{MW}$ of heating, in pulses of $400\\ \\text{s}$ to $600\\ \\text{s}$.",
-      "$Q$ is a plasma gain, **not electricity**. ITER will not turn its heat into electricity. During operation the whole plant draws far more electricity than the $50\\ \\text{MW}$ of heating that reaches the plasma: from about $110\\ \\text{MW}$ up to $620\\ \\text{MW}$ in peaks of $30\\ \\text{s}$. About $80\\%$ of it goes to the cooling water and the cryogenic systems."
+      "$Q$ is a plasma gain, **not electricity**. ITER will not turn its heat into electricity. During operation the whole plant draws far more electricity than the $50\\ \\text{MW}$ of heating that reaches the plasma: from about $110\\ \\text{MW}$ up to $620\\ \\text{MW}$ in peaks of $30\\ \\text{s}$."
     ],
     "sources": [
       {

@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Keskikiihtyvyys",
+ "variantit": {
+  "kk-levosta": {
+   "tilanne": {
+    "keskusta": "Raitiovaunu lähtee levosta keskustan pysäkiltä. Sen nopeus on ${{v}}\\,\\text{m/s}$ ajan ${{dt}}\\,\\text{s}$ kuluttua.",
+    "kampus": "Raitiovaunu lähtee levosta yliopiston pysäkiltä. Sen nopeus on ${{v}}\\,\\text{m/s}$ ajan ${{dt}}\\,\\text{s}$ kuluttua.",
+    "asema": "Raitiovaunu lähtee levosta rautatieaseman pysäkiltä. Sen nopeus on ${{v}}\\,\\text{m/s}$ ajan ${{dt}}\\,\\text{s}$ kuluttua."
+   },
+   "kysymys": "Laske raitiovaunun keskikiihtyvyys.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: keskikiihtyvyys $a_\\text{k}$.",
+    "**Periaate.** Keskikiihtyvyys on nopeuden muutos jaettuna siihen kuluneella ajalla.",
+    "**Kaava.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v}{\\Delta t}$, koska $v_0=0$",
+    "**Muunnokset.** Ei tarvita: nopeus on yksikössä $\\text{m/s}$ ja aika sekunteina.",
+    "**Sijoitus.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
+    "**Vastaus.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. Raitiovaunun kiihtyvyys on suuruusluokkaa $1\\,\\text{m/s}^{2}$."
+   ],
+   "kuva_alt": "Raitiovaunu kulkee kaupungin kadulla kahden pysäkin välillä."
+  },
+  "kk-kmh": {
+   "tilanne": {
+    "keskusta": "Raitiovaunu lähtee levosta keskustan pysäkiltä. Sen nopeus on ${{v}}\\,\\text{km/h}$ ajan ${{dt}}\\,\\text{s}$ kuluttua.",
+    "kampus": "Raitiovaunu lähtee levosta yliopiston pysäkiltä. Sen nopeus on ${{v}}\\,\\text{km/h}$ ajan ${{dt}}\\,\\text{s}$ kuluttua.",
+    "asema": "Raitiovaunu lähtee levosta rautatieaseman pysäkiltä. Sen nopeus on ${{v}}\\,\\text{km/h}$ ajan ${{dt}}\\,\\text{s}$ kuluttua."
+   },
+   "kysymys": "Laske raitiovaunun keskikiihtyvyys yksikössä $\\text{m/s}^{2}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{km/h}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: keskikiihtyvyys $a_\\text{k}$.",
+    "**Periaate.** Keskikiihtyvyys on nopeuden muutos jaettuna siihen kuluneella ajalla.",
+    "**Kaava.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v}{\\Delta t}$, koska $v_0=0$",
+    "**Muunnokset.** Nopeus muunnetaan yksikköön $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
+    "**Sijoitus.** $a_\\text{k}=\\dfrac{ \\frac{ {{v}} }{3{,}6}\\,\\text{m/s} }{{{dt}}\\,\\text{s}}$",
+    "**Vastaus.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $a_\\text{k}\\,\\Delta t\\cdot3{,}6\\approx{{v}}\\,\\text{km/h}$. Raitiovaunun kiihtyvyys on tavallisesti noin $1\\,\\text{m/s}^{2}$."
+   ],
+   "kuva_alt": "Raitiovaunu kulkee kaupungin kadulla kahden pysäkin välillä."
+  },
+  "kk-muutos": {
+   "tilanne": {
+    "auto": "Henkilöauton nopeus kasvaa suoralla tiellä arvosta ${{v0}}\\,\\text{m/s}$ arvoon ${{v}}\\,\\text{m/s}$ ajassa ${{dt}}\\,\\text{s}$.",
+    "moottoripyora": "Moottoripyörän nopeus kasvaa suoralla tiellä arvosta ${{v0}}\\,\\text{m/s}$ arvoon ${{v}}\\,\\text{m/s}$ ajassa ${{dt}}\\,\\text{s}$.",
+    "juna": "Junan nopeus kasvaa suoralla radalla arvosta ${{v0}}\\,\\text{m/s}$ arvoon ${{v}}\\,\\text{m/s}$ ajassa ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske keskikiihtyvyys.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v_0={{v0}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: keskikiihtyvyys $a_\\text{k}$.",
+    "**Periaate.** Keskikiihtyvyys on nopeuden muutos jaettuna siihen kuluneella ajalla.",
+    "**Kaava.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v-v_0}{\\Delta t}$",
+    "**Muunnokset.** Ei tarvita: nopeudet ovat yksikössä $\\text{m/s}$ ja aika sekunteina.",
+    "**Sijoitus.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}-{{v0}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
+    "**Vastaus.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{v0}}\\,\\text{m/s}+{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. Kiihtyvyys on positiivinen, koska nopeus kasvaa."
+   ]
+  }
+ },
+ "virheet": {
+  "kk-levosta-kaanteinen": "Jako on väärin päin. Kiihtyvyys on nopeuden muutos jaettuna ajalla.",
+  "kk-levosta-kerto": "Nopeutta ja aikaa ei kerrota keskenään. Kiihtyvyys on nopeuden muutos jaettuna ajalla.",
+  "kk-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$ jakamalla luvulla $3{,}6$.",
+  "kk-kmh-kaanteinen": "Jako on väärin päin. Kiihtyvyys on nopeuden muutos jaettuna ajalla.",
+  "kk-muutos-unohdus-v0": "Alkunopeus puuttuu. Kiihtyvyyteen tarvitaan nopeuden muutos $v-v_0$, ei loppunopeutta.",
+  "kk-muutos-summa": "Nopeudet on laskettu yhteen. Nopeuden muutos on erotus: loppunopeus miinus alkunopeus."
+ }
+}

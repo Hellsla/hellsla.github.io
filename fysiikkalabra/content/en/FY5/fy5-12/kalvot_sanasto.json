@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["superposition"], ["interference"], ["path-difference"]],
+    "allas": [["ripple-tank"]],
+    "ennuste": [["pulse"]],
+    "superpositio": [["superposition"], ["displacement"], ["medium", "left3"]],
+    "pulssit": [["displacement"]],
+    "interferenssi": [["interference"], ["constructive", "left2"], ["destructive", "left3"], ["nodal-line", "left4"]],
+    "matkaero": [["path-difference"], ["in-phase"]],
+    "ehdot": [["path-difference", "v"], ["wavelength", "v"], ["constructive", "v"], ["destructive", "h"]],
+    "viivat": [["constructive", "left2"], ["nodal-line", "left3"], ["path-difference", "left4"]],
+    "solmut": [["nodal-line"], ["wavelength"]],
+    "esim1": [["in-phase"], ["frequency"]],
+    "ratk1": [["wavelength", "left1"], ["path-difference", "left3"]],
+    "esim2": [["in-phase"], ["frequency"]],
+    "ratk2": [["path-difference"], ["wavelength", "left4"]],
+    "loppu": [["destructive"], ["reflection", "left3"]]
+  }
+}

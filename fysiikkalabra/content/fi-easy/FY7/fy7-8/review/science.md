@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7c0f41b4b2b8c452
+CONTENT-HASH: b5527228e8eb5273
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy7/fy7-8/sim.js:851 — one heat-shimmer wave already shows at 0,5–2 % loss (0,75 % at the default 400 kV); existing behaviour, unchanged by this diff — consider starting the shimmer at a larger share.
+- inquiry.json `simulaatio` `model` — in the transformer view one drawn loop stands for 50 turns, which is not said — add it.
+- inquiry.json `simulaatio` `calc` — only the line view's computation is explained — add U₂ = U₁N₂ : N₁, I₂ = U₂ : R and I₁ = P : U₁ for the transformer view.
+- inquiry.json `simulaatio` `calc` — gives the ratio as N₁ : N₂, the readout as N₂ : N₁ — use one order.
 
 ## Checked
-- Diff against origin/main: only drawing code changed; `state()`, simState, adapter, sliders, ranges and labels unchanged; the picture's new glow and window light follow the model's loss share and delivered share, nothing new can mislead.
-- Captures before/after at 390 and 1280 px (default, 50 kV, 110 kV/500 MW/300 km, 20 kV impossible): same readouts and bar lengths; impossible state shows P_perille 0 MW and P_h > P.
-- One script recomputed all 37 lesson numbers: all agree (1980 kierrosta, 81,82 A → 82 A, 9,0 MW; 2000/1000/500 A, 24/6,0/1,5 MW, 0,75 %; 720 kW and mistakes 1 512 500 / 2,4 / 0,72; 0,2609 A, 95,8 A; 11,5 V; 1 : 9; 230 V).
-- Clear-Finnish text keeps every physical condition of the Finnish lesson: ideal transformer, tehollisia arvoja, DC only a switching pulse, U not across the line resistance, simplified two-wire model, three-phase √3 U I cos φ.
-- Energy wording: "muuttuu johdon sisäenergiaksi. Se siirtyy lämpönä ympäristöön" follows the guardrail.
-- Loss graph (6,0 Ω, 200 MW; 12 %, 3,0 %, 0,75 %) to scale.
-- Predictions, Etsi virhe, check 1: exactly one correct option each; distractor feedback correct (the 2,4 mistake now says "jännitehäviö, ei teho", correct).
-- koe-1 isolates U (P, l locked); simState gives I, Ph, osuus; 50 kV row valid (threshold 34,6 kV).
-- Solutions of siirto and tarkistus-2 complete, symbolic first, rounding justified; explain models and exit ticket agree with the theory.
+- Every numeric answer recomputed with my own formulas: 1980 turns, 81,82 A, 720 kW, 0,2609 A, 20,0 V, 11,5 V; all agree, and the named mistakes come from the errors they name.
+- avoin-1: loss share 1,98 % at 60 km, 2,31 % at 70 km, 1,98 % and 2,07 % at 240 and 250 km (220 kV); right.
+- Line view run on this language's page: 96, 24, 6,0 and 1,5 MW at 50, 100, 200 and 400 kV, as in the feedback; view, P and l are locked in koe-1.
+- Impossible transfer (R I ≥ U): loss null, delivered power 0, text says "vähintään yhtä suuri"; right.
+- Town side voltage now falls with R I (19,9 kV at 400 kV); right for a fixed ratio.
+- Transformer view run at two settings: U₂, I₂, P and I₁ match an ideal transformer with a resistive load.
+- Figures viewed: loss graph passes 12, 3,0 and 0,75 %; flux and current directions consistent.
+- Conditions stated: ideal transformer, resistive load, two-wire model, same power; √3 U I cos φ right for a balanced load.
+- Choices: one correct option each; the DC case names the switching pulse.

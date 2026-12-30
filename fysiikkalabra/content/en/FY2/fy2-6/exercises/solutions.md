@@ -66,7 +66,7 @@ Wind is renewable but weather-dependent, so renewable does not always mean avail
 
 ## fy2-6-L1-07
 **Find:** what is meant by regulating power
-**Principle:** In an electricity grid, production must at every moment be equal to consumption. Regulating power is production whose power can be raised and lowered as needed. Base load power produces steadily, and the power of weather-dependent production varies without anyone being able to decide it.
+**Principle:** In an electricity grid, production and imports must cover consumption at every moment. Regulating power is production whose power can be raised and lowered as needed. Base load power produces steadily, and the power of weather-dependent production varies without anyone being able to decide it.
 **Model answer:** Regulating power is a power plant whose power can be changed quickly to follow consumption, such as a hydropower plant.
 
 A nuclear power plant that produces steadily all year is base load power, not regulating power.
@@ -127,7 +127,7 @@ This is wrong because the wind does not blow all the time, so the energy is calc
 **Conversions:** $14\,\text{TWh} = 14 \cdot 10^{9}\,\text{kWh}$ and $1.6\,\text{GW} = 1.6 \cdot 10^{6}\,\text{kW}$.
 **Substitution:** $t = 14 \cdot 10^{9}\,\text{kWh} : (1.6 \cdot 10^{6}\,\text{kW}) = 8750\,\text{h}$
 **Answer:** $8800\,\text{h}$, that is, $8.8 \cdot 10^{3}\,\text{h}$, two significant figures like the power $1.6\,\text{GW}$.
-**Reasonableness:** A year has $8760\,\text{h}$, so the result is almost the whole year: one large nuclear power plant running at full power would produce the annual energy of all Finnish hydropower.
+**Reasonableness:** A year has $8760\,\text{h}$, and the calculated value $8750\,\text{h}$ is almost the whole year. The rounded $8800\,\text{h}$ is longer than a year only because the data are given to two figures. So one large nuclear power plant running at full power for a year would produce about the same energy as Finnish hydropower.
 
 ## fy2-6-L2-03
 **Given:** energy of nuclear power $31\,\text{TWh}$, annual energy of one wind turbine $12\,\text{GWh}$
@@ -210,7 +210,7 @@ $$. The energy of wind power grew to about $20.0 : 1.5 \approx 13$ times, so a g
 
 ## fy2-6-L2-06
 **Given:** farms A $30\,\text{MW}$, $84\,\text{GWh}$; B $60\,\text{MW}$, $150\,\text{GWh}$; C $12\,\text{MW}$, $35\,\text{GWh}$; year $8760\,\text{h}$
-**Find:** the share of the average power of the rated power for each farm, and whether the student's claim is correct
+**Find:** the average power as a share of the rated power for each farm, and whether the student's claim is correct
 **Principle:** The average power is the annual energy divided by the number of hours in a year, $P_\text{avg} = E : t$. Its share of the rated power tells how well the rated power is used. The annual energy also depends on the size of the rated power, so the greatest annual energy does not tell the share.
 **Formula:** $E = P_\text{avg}\, t$, so $P_\text{avg} = \dfrac{E}{t}$, and $o = \dfrac{P_\text{avg}}{P_\text{rated}}$
 **Conversions:** $E_\text{A} = 84\,\text{GWh} = 84\,000\,\text{MWh}$, $E_\text{B} = 150\,000\,\text{MWh}$ and $E_\text{C} = 35\,000\,\text{MWh}$.
@@ -232,32 +232,32 @@ o_\text{C} &= 4.0\,\text{MW} : 12\,\text{MW} = 0.33
 **Reasonableness:** If farm B ran at its rated power the whole year, it would produce $60\,\text{MW} \cdot 8760\,\text{h} = 525\,600\,\text{MWh} \approx 526\,\text{GWh}$, and $150 : 526 = 0.29$. All the shares are below one and of the order of a third, as is typical for wind power, because the wind varies.
 
 ## fy2-6-L2-07
-**Given:** emission factors coal $820\,\text{g/kWh}$ and wind power $12\,\text{g/kWh}$, the city's electricity $E = 2.0\,\text{TWh}$ per year
-**Find:** the emission saved, in carbon dioxide equivalent, from the life-cycle emissions that belong to one year's electricity production, in millions of tonnes, when coal is replaced by wind power; the best choice
-**Principle:** The emission is the emission factor multiplied by the energy produced. The saving is the difference between the emissions of coal and wind power, because the energy is the same in both.
-**Formula:** $m = kE$, so $\Delta m = m_\text{coal} - m_\text{wind} = k_\text{coal} E - k_\text{wind} E = (k_\text{coal} - k_\text{wind})\, E$
-**Conversions:** $2.0\,\text{TWh} = 2.0 \cdot 10^{9}\,\text{kWh}$. Finally grams into tonnes: $1.616 \cdot 10^{12}\,\text{g} = 1.616 \cdot 10^{12} : 10^{6}\,\text{t} = 1.616 \cdot 10^{6}\,\text{t}$.
+**Given:** emission factors coal $820\,\text{g/kWh}$ and solar power $45\,\text{g/kWh}$, the city's electricity $E = 2.2\,\text{TWh}$ per year
+**Find:** the emission saved, in carbon dioxide equivalent, from the life-cycle emissions that belong to one year's electricity production, in millions of tonnes, when coal is replaced by solar power; the best choice
+**Principle:** The emission is the emission factor multiplied by the energy produced. The saving is the difference between the emissions of coal and solar power, because the energy is the same in both.
+**Formula:** $m = kE$, so $\Delta m = m_\text{coal} - m_\text{solar} = k_\text{coal} E - k_\text{solar} E = (k_\text{coal} - k_\text{solar})\, E$
+**Conversions:** $2.2\,\text{TWh} = 2.2 \cdot 10^{9}\,\text{kWh}$. Finally grams into tonnes: $1.705 \cdot 10^{12}\,\text{g} = 1.705 \cdot 10^{12} : 10^{6}\,\text{t} = 1.705 \cdot 10^{6}\,\text{t}$.
 **Substitution:** $$
 \begin{aligned}
-\Delta m &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
-&\cdot 2.0 \cdot 10^{9}\,\text{kWh} \\
-&= 808\,\text{g/kWh} \cdot 2.0 \\
+\Delta m &= (820\,\text{g/kWh} - 45\,\text{g/kWh}) \\
+&\cdot 2.2 \cdot 10^{9}\,\text{kWh} \\
+&= 775\,\text{g/kWh} \cdot 2.2 \\
 &\cdot 10^{9}\,\text{kWh} \\
-&= 1.616 \cdot 10^{12}\,\text{g} \\
-&= 1.616 \cdot 10^{6}\,\text{t}
+&= 1.705 \cdot 10^{12}\,\text{g} \\
+&= 1.705 \cdot 10^{6}\,\text{t}
 \end{aligned}
 $$
-**Answer:** About $1.6$ million tonnes of carbon dioxide equivalent per year, two significant figures like the energy $2.0\,\text{TWh}$.
+**Answer:** About $1.7$ million tonnes of carbon dioxide equivalent per year, two significant figures like the energy $2.2\,\text{TWh}$.
 
 On the basis of emissions and lifetime the best choice is nuclear power: its emission factor $12\,\text{g/kWh}$ is the smallest (as small as that of wind power) and its lifetime $60\,\text{a}$ is the longest.
 
 The table does not tell the controllability of power, the costs, the weather dependence, the land use or the waste, all of which affect the choice. For example, wind power and solar power are weather-dependent and need regulating power.
-**Reasonableness:** The emissions of coal are $820 : 12 \approx 68$ times the emissions of wind power, so almost the whole emission of coal, $820\,\text{g/kWh} \cdot 2.0 \cdot 10^{9}\,\text{kWh} = 1.64 \cdot 10^{6}\,\text{t}$, is saved, and $1.616 : 1.64 = 0.99$.
+**Reasonableness:** The emissions of coal are $820 : 45 \approx 18$ times the emissions of solar power, so most of the emission of coal, $820\,\text{g/kWh} \cdot 2.2 \cdot 10^{9}\,\text{kWh} = 1.804 \cdot 10^{6}\,\text{t}$, is saved, and $1.705 : 1.804 \approx 0.95$.
 
 ## fy2-6-L3-01
 **Given:** consumption $11\,\text{GW}$, nuclear power $3.5\,\text{GW}$, rated power of wind power $9.0\,\text{GW}$ and actual power $4.0\,\%$ of it
 **Find:** the power $P_\text{other}$ that other power plants and imports must produce, in gigawatts
-**Principle:** In the electricity grid, production and consumption must be equal at every moment, so the missing power is the consumption minus the power of weather-dependent and steady production.
+**Principle:** In the electricity grid, production and imports together must cover consumption at every moment, so the missing power is the consumption minus the power of weather-dependent and steady production.
 **Formula:** $P_\text{cons} = P_\text{nuc} + P_\text{wind} + P_\text{other}$ and $P_\text{wind} = 0.040 \cdot P_\text{wind,nom}$, so $$ \begin{aligned} P_\text{other} &= P_\text{cons} - P_\text{nuc} \\ &- 0.040 \cdot P_\text{wind,nom} \end{aligned} $$
 **Conversions:** Not needed: all powers are in gigawatts. The percentage is $4.0\,\% = 0.040$.
 **Substitution:** $$
@@ -269,7 +269,7 @@ P_\text{other} &= 11\,\text{GW} - 3.5\,\text{GW} \\
 &= 7.14\,\text{GW}
 \end{aligned}
 $$
-**Answer:** $7.1\,\text{GW}$, two significant figures like the rated power of wind power, $9.0\,\text{GW}$.
+**Answer:** $7.1\,\text{GW}$, that is, about $7\,\text{GW}$. The consumption $11\,\text{GW}$ is given only to the nearest gigawatt, so the difference is just as coarse. The decimal shows that wind power still provides $0.36\,\text{GW}$.
 **Reasonableness:** In weak wind, wind power covers only about $0.36 : 11 \approx 3\,\%$ of consumption, so most of the missing power must be produced by controllable means: hydropower, fuels or imports. This is why weather-dependent production needs controllable production alongside it.
 
 ## fy2-6-L3-02
@@ -309,7 +309,7 @@ The same annual energy therefore does not mean that one power plant replaces ano
 ## fy2-6-L3-04
 **Given:** rated power of wind power $P_\text{rated} = 9.0\,\text{GW}$, nuclear power $P_\text{nuclear} = 3.5\,\text{GW}$ for the whole week, the daily $P_\text{wind}$ and $P_\text{consumption}$ from the table, week $168\,\text{h}$
 **Find:** a) the weekly energy of wind power and its average power as a share of the rated power; b) the daily power of other power plants and imports, and its greatest value; c) what the variation requires of the system
-**Principle:** In the grid, production must match consumption at every moment, so the others must produce the consumption minus nuclear and wind power. The weekly energy of wind power is the sum of the daily powers multiplied by the length of a day, because on each day the power is constant on average.
+**Principle:** In the grid, production and imports must match consumption at every moment, so the others must produce the consumption minus nuclear and wind power. The weekly energy of wind power is the sum of the daily powers multiplied by the length of a day, because on each day the power is constant on average.
 **Formula:** $E = P t$ on each day, so $E_\text{wind} = \left(\sum P_\text{wind}\right) \Delta t_\text{day}$. The average power is $P_\text{avg} = \dfrac{E_\text{wind}}{\Delta t_\text{week}}$. The powers balance: $$ \begin{aligned} P_\text{consumption} &= P_\text{nuclear} + P_\text{wind} \\ &+ P_\text{other} \end{aligned} $$ so $$ \begin{aligned} P_\text{other} &= P_\text{consumption} \\ &- P_\text{nuclear} - P_\text{wind} \end{aligned} $$
 **Conversions:** Not needed: the powers are in gigawatts and the energy is calculated in gigawatt-hours. A week has $7 \cdot 24\,\text{h} = 168\,\text{h}$.
 **Substitution:** a) The sum of the daily powers of wind power is $$
@@ -336,7 +336,7 @@ P_\text{Sa} &= 8.7 - 3.5 - 4.2 = 1.0 \\
 P_\text{Su} &= 8.4 - 3.5 - 5.4 = -0.5
 \end{aligned}
 ```
-**Answer:** a) $490\,\text{GWh}$ and $32\,\%$ of the rated power. b) The greatest need is on Thursday, $6.7\,\text{GW}$, two significant figures like the rated power of wind power $9.0\,\text{GW}$. c) The power of the rest of the system must vary a great deal: the need was $6.7\,\text{GW}$ on Thursday and only $1.0\,\text{GW}$ on Saturday, so between the weekdays and Saturday the variation is $5.7\,\text{GW}$, and including Sunday ($-0.5\,\text{GW}$) as much as $7.2\,\text{GW}$ in a few days. From Wednesday to Thursday the wind produced only about $0.4$–$0.6\,\text{GW}$ although the rated power is $9.0\,\text{GW}$, so the rated power does not guarantee production. Controllable production (for example hydropower), imports or energy storage are needed for days of weak wind. On Sunday production exceeds consumption by $0.5\,\text{GW}$, so the surplus electricity must be exported, stored, or production must be reduced.
+**Answer:** a) $490\,\text{GWh}$ and $32\,\%$ of the rated power. b) The greatest need is on Thursday, $6.7\,\text{GW}$, to one decimal place like the powers in the table. c) The power of the rest of the system must vary a great deal: the need was $6.7\,\text{GW}$ on Thursday and only $1.0\,\text{GW}$ on Saturday, so between the weekdays and Saturday the variation is $5.7\,\text{GW}$, and including Sunday ($-0.5\,\text{GW}$) as much as $7.2\,\text{GW}$ in a few days. From Wednesday to Thursday the wind produced only about $0.4$–$0.6\,\text{GW}$ although the rated power is $9.0\,\text{GW}$, so the rated power does not guarantee production. Controllable production (for example hydropower), imports or energy storage are needed for days of weak wind. On Sunday production exceeds consumption by $0.5\,\text{GW}$, so the surplus electricity must be exported, stored, or production must be reduced.
 **Reasonableness:** The sum of the daily consumption powers $$
 \begin{aligned}
 &9.5 + 9.8 + 10.2 + 10.6 \\

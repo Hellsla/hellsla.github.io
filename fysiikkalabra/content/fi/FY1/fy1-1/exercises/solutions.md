@@ -77,7 +77,7 @@
 **Muunnokset:** Pituudet ovat samassa yksikössä, joten tulos on pelkkä luku. Miljoonina ilmaistuna $10^{6}$ jää pois: $1\text{ miljoona} = 10^{6}$.
 **Sijoitus:** $N = \dfrac{4{,}0\cdot10^{7}\,\text{m}}{1{,}7\,\text{m}} = \dfrac{4{,}0}{1{,}7}\cdot10^{7} = 2{,}35\cdot10^{7} = 23{,}5\cdot10^{6}$
 **Vastaus:** $24$ miljoonaa ihmistä eli $2{,}4\cdot10^{7}$, kaksi merkitsevää numeroa kuten annetuissa tiedoissa (kenttään sopii $23{,}5$).
-**Järkevyys:** Ihminen on noin $10^{0}\,\text{m}$ ja ympärysmitta noin $10^{7}\,\text{m}$, joten ero on seitsemän suuruusluokkaa ja jonossa on noin $10^{7}$ ihmistä. Tulos $2{,}4\cdot10^{7}$ eli noin 24 miljoonaa on tätä luokkaa.
+**Järkevyys:** Jos ihminen olisi $2\,\text{m}$ pitkä, jonoon mahtuisi $4{,}0\cdot10^{7}\,\text{m} : 2\,\text{m} = 2{,}0\cdot10^{7}$ ihmistä. Todellinen pituus on vähän pienempi, joten ihmisiä mahtuu vähän enemmän. Tulos $2{,}4\cdot10^{7}$ sopii tähän.
 
 ## fy1-1-L2-04
 **Annettu:** Auringon halkaisija $d_\text{A} = 1{,}39\cdot10^{9}\,\text{m}$, Maan halkaisija $d_\text{M} = 1{,}27\cdot10^{7}\,\text{m}$; tilavuus $V \propto d^{3}$
@@ -153,7 +153,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 **Kysytty:** Jupiterin etäisyys Auringosta pienoismallissa $r_\text{malli,J}$ senttimetreinä sekä planeetta, joka on lähimpänä kohtaa $1{,}0\,\text{m}$
 **Periaate:** Kaikki etäisyydet pienenevät samalla kertoimella, joten kahden planeetan etäisyyksien suhde on mallissa sama kuin todellisuudessa: $\dfrac{r_\text{malli,J}}{r_\text{malli,N}} = \dfrac{r_\text{Jupiter}}{r_\text{Neptunus}}$.
 **Kaava:** $$\begin{aligned} \dfrac{r_\text{malli,J}}{r_\text{malli,N}} &= \dfrac{r_\text{Jupiter}}{r_\text{Neptunus}} \\ r_\text{malli,J} &= r_\text{malli,N}\cdot\dfrac{r_\text{Jupiter}}{r_\text{Neptunus}} \end{aligned}$$
-**Muunnokset:** $r_\text{malli,N} = 2{,}0\,\text{m} = 2{,}0\cdot100\,\text{cm} = 200\,\text{cm}$. Tähtitieteelliset yksiköt supistuvat suhteesta pois.
+**Muunnokset:** $r_\text{malli,N} = 2{,}0\,\text{m} = 2{,}0\cdot100\,\text{cm} = 200\,\text{cm}$. Astronomiset yksiköt supistuvat suhteesta pois.
 **Sijoitus:** $r_\text{malli,J} = 200\,\text{cm}\cdot\dfrac{5{,}20\,\text{AU}}{30{,}1\,\text{AU}} = 200\,\text{cm}\cdot0{,}1727 = 34{,}6\,\text{cm}$
 **Vastaus:** $35\,\text{cm}$, kaksi merkitsevää numeroa kuten mallin pituudessa $2{,}0\,\text{m}$ (kenttään sopii $34{,}6$). Kohtaa $1{,}0\,\text{m}$ lähimpänä on Uranus: kohtaa $100\,\text{cm}$ vastaa todellinen etäisyys $$\begin{aligned} &100\,\text{cm} : 200\,\text{cm} \\ &\cdot30{,}1\,\text{AU} \\ &= 15{,}05\,\text{AU} \end{aligned}$$, joka on lähempänä Uranuksen arvoa $19{,}2\,\text{AU}$ (ero $4{,}15\,\text{AU}$) kuin Saturnuksen arvoa $9{,}58\,\text{AU}$ (ero $5{,}47\,\text{AU}$).
 **Järkevyys:** Jupiter on noin $5\,\text{AU}$:n päässä ja Neptunus noin $30\,\text{AU}$:n päässä, eli Jupiter on noin kuudesosa Neptunuksen etäisyydestä. Kuudesosa luvusta $200\,\text{cm}$ on noin $33\,\text{cm}$, ja tulos $34{,}6\,\text{cm}$ on lähellä sitä. Maa olisi mallissa vain noin $6{,}6\,\text{cm}$ päässä Auringosta.
@@ -161,11 +161,11 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 ## fy1-1-L2-06
 **Annettu:** taulukosta $d = a\cdot10^{n}\,\text{m}$: ihminen $1{,}7\cdot10^{0}$, Maa $1{,}27\cdot10^{7}$, Aurinko $1{,}39\cdot10^{9}$ ja Linnunrata $9{,}46\cdot10^{20}$
 **Kysytty:** kohteiden suuruusluokat ja suuruusluokkien ero ihmisen ja Linnunradan välillä
-**Periaate:** Luvun $a\cdot10^{n}$ suuruusluokka on lähin kymmenpotenssi: se on $10^{n}$, kun $a$ on alle noin $3$, ja $10^{n+1}$, kun $a$ on yli noin $3$. Suuruusluokkien ero on eksponenttien erotus.
+**Periaate:** Luvun $a\cdot10^{n}$ suuruusluokka on kymmenpotenssi: se on $10^{n}$, kun $a$ on alle noin $3$, ja $10^{n+1}$, kun $a$ on yli noin $3$. Suuruusluokkien ero on eksponenttien erotus.
 **Kaava:** $$\begin{aligned} \text{askelia} &= n_\text{suurempi} - n_\text{pienempi} \\ &= n_\text{Linnunrata} - n_\text{ihminen} \end{aligned}$$ Tässä $n$ on suuruusluokan eksponentti.
 **Muunnokset:** Ei tarvita: eksponentit ovat yksiköttömiä lukuja.
 **Sijoitus:** Ihminen $1{,}7 < 3$, joten $10^{0}\,\text{m}$. Maa $1{,}27 < 3$, joten $10^{7}\,\text{m}$. Aurinko $1{,}39 < 3$, joten $10^{9}\,\text{m}$. Linnunrata $9{,}46 > 3$, joten $10^{20+1} = 10^{21}\,\text{m}$. Siis $\text{askelia} = 21 - 0 = 21$.
-**Vastaus:** $21$, eli ihmisen ja Linnunradan suuruusluokkien välillä on $21$ suuruusluokkaa; luku on kokonaisluku, koska suuruusluokat ovat kokonaisia kymmenpotensseja. Linnunradan suuruusluokka on $10^{21}\,\text{m}$, koska kerroin $9{,}46$ on lähempänä lukua $10$ kuin lukua $1$: $9{,}46\cdot10^{20}\,\text{m}$ on lähempänä arvoa $10^{21}\,\text{m}$ kuin arvoa $10^{20}\,\text{m}$.
+**Vastaus:** $21$, eli ihmisen ja Linnunradan suuruusluokkien välillä on $21$ suuruusluokkaa; luku on kokonaisluku, koska suuruusluokat ovat kokonaisia kymmenpotensseja. Linnunradan suuruusluokka on $10^{21}\,\text{m}$, koska kerroin $9{,}46$ on yli $3$.
 **Järkevyys:** Linnunrata on noin $10^{21}\,\text{m}$ ja ihminen noin $1\,\text{m}$, joten suhde on $$\begin{aligned} &9{,}46\cdot10^{20}\,\text{m} : 1{,}7\,\text{m} \\ &\approx 5{,}6\cdot10^{20} \end{aligned}$$ eli noin $10^{21}$. Se sopii 21 askeleeseen.
 
 ## fy1-1-L2-07
@@ -203,7 +203,7 @@ Jos sade-intensiteetti, kesto tai ala on $20\,\%$ liian suuri, $N$ kasvaa $20\,\
 **Kaava:** $$\begin{aligned} s &= vt \\ d &= d_0 + s \end{aligned}$$ Ennen lukuarvojen yhteenlaskua molemmat matkat ilmaistaan yksikössä AU.
 **Muunnokset:** $t = 7{,}25\,\text{a} = 7{,}25\cdot3{,}156\cdot10^{7}\,\text{s} = 2{,}288\cdot10^{8}\,\text{s}$.
 **Sijoitus:** $s = 15{,}341\,\text{km/s}\cdot2{,}288\cdot10^{8}\,\text{s} = 3{,}510\cdot10^{9}\,\text{km} = \dfrac{3{,}510\cdot10^{9}\,\text{km}}{1{,}496\cdot10^{8}\,\text{km/AU}} = 23{,}46\,\text{AU}$ ja $d = 119{,}0\,\text{AU} + 23{,}46\,\text{AU} = 142{,}46\,\text{AU}$
-**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Oppilas kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka, ja lisäksi hän laski yhteen kilometrejä ja tähtitieteellisiä yksiköitä. Malli ei ollut väärä.
+**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Oppilas kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka, ja lisäksi hän laski yhteen kilometrejä ja astronomisia yksiköitä. Malli ei ollut väärä.
 **Mallivastaus mittauksesta:** Ennuste $142{,}5\,\text{AU}$ on etäisyys Auringosta, havainto $143{,}05\,\text{AU}$ Maasta. Ero, noin $0{,}6\,\text{AU}$, jää alle noin $1\,\text{AU}$:n, jonka verran nämä etäisyydet voivat Maan rataliikkeen takia erota.
 
 Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja havainto tukee mallia. Se ei kuitenkaan todista mallia kaikkiin tilanteisiin: nopeus voi muuttua hitaasti, ja malli pätee vain lähellä tarkasteltua väliä.
@@ -212,7 +212,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 ## fy1-1-L1-09
 **Annettu:** Kuun etäisyys $3{,}84\cdot10^{8}\,\text{m}$, Kuun halkaisija $3{,}47\cdot10^{6}\,\text{m}$, Auringon halkaisija $1{,}39\cdot10^{9}\,\text{m}$; pimennyksessä Aurinko ja Kuu näyttävät yhtä suurilta.
 **Kysytty:** Maan etäisyys Auringosta $d_\text{A}$, valittuna neljästä suuruusluokaltaan eri vaihtoehdosta.
-**Periaate:** Kohde näyttää yhtä suurelta, kun sen etäisyys on yhtä monta kertaa Kuun etäisyys kuin sen halkaisija on Kuun halkaisija. Tehtävän oletuksen mukaisessa pimennystilanteessa Aurinko ja Kuu näyttävät likimain yhtä suurilta, joten etäisyyksien suhde on likimain sama kuin halkaisijoiden suhde.
+**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Tehtävän oletuksen mukaisessa pimennystilanteessa Aurinko ja Kuu näyttävät likimain yhtä suurilta, joten etäisyyksien suhde on likimain sama kuin halkaisijoiden suhde.
 **Mallivastaus:** Halkaisijoiden suhde on $\dfrac{1{,}39\cdot10^{9}\,\text{m}}{3{,}47\cdot10^{6}\,\text{m}}\approx400$, joten $$\begin{aligned} d_\text{A}&\approx400\cdot3{,}84\cdot10^{8}\,\text{m} \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$. Se on oikea vastaus. Arvo $1{,}5\cdot10^{8}\,\text{m}$ on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä. Arvo $1{,}5\cdot10^{9}\,\text{m}$ on vain noin $4$ kertaa Kuun etäisyys, ja arvo $1{,}5\cdot10^{13}\,\text{m}$ noin $39\,000$ kertaa; kumpikaan ei vastaa kerrointa $400$.
 **Järkevyys:** Valo kulkee matkan $1{,}5\cdot10^{11}\,\text{m} : 3{,}0\cdot10^{8}\,\text{m/s} = 5{,}0\cdot10^{2}\,\text{s}$ eli noin $8\,\text{min}$, mikä on Auringon valon tunnettu kulkuaika.
 
@@ -223,8 +223,8 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{A}}{d_\text{M}} \\ &= \dfrac{2r_\text{A}}{2r_\text{M}} \\ &= \dfrac{r_\text{A}}{r_\text{M}} \end{aligned}$$
 **Muunnokset:** Molemmat säteet ovat valmiiksi kilometreinä, joten muunnoksia ei tarvita; kaksoiskerroin $2$ supistuu pois.
 **Sijoitus:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109{,}08$
-**Vastaus:** $k \approx 109$, kolme merkitsevää numeroa kuten taulukon arvoissa. Arvot ovat MAFY-taulukosta (Aurinkokunta); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Suuruusluokat ovat $10^{5}\,\text{km}$ ja $10^{3}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ täsmää tähän, ja Aurinko on tunnetusti Maata satakunta kertaa leveämpi.
+**Vastaus:** $k \approx 109$, kolme merkitsevää numeroa riittää tähän vertailuun. Arvot ovat MAFY-taulukosta (Aurinkokunta); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ täsmää tähän, ja Aurinko on tunnetusti Maata satakunta kertaa leveämpi.
 
 ## fy1-1-L1-11
 **Kysytty:** hiuksen paksuuden matkalle vierekkäin mahtuvien vetyatomien lukumäärän $N$ suuruusluokka.

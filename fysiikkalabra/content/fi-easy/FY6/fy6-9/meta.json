@@ -36,5 +36,11 @@
       "term": "latauspiiri",
       "explain": "Virtapiiri, jossa laturi ajaa virran akun läpi. Virta kulkee akussa toiseen suuntaan kuin purkautuessa."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-lahdejannite": "Kun paristosta otetaan virtaa, sen napojen jännite on $U = E - R_\\text{s} I$.",
+    "card:fy6-kirchhoffin-jannitelaki": "Kun silmukka kierretään ympäri, potentiaalin muutosten summa on nolla.",
+    "card:fy6-sahkoteho": "Sähköteho on $P = UI$. Energia on teho kertaa aika.",
+    "card:fy6-sahkovirta": "Varaus on virta kertaa aika: $Q = It$."
+  }
 }

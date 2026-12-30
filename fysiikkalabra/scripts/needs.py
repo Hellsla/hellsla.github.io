@@ -86,11 +86,11 @@ def _norm(t): return re.sub(r"\s+", " ", t.strip().lower())
 
 
 def title_index():
-    """{normalised title: lesson id}: the full title or its part before ':' (the rule of inquiry.chapter_href); the first lesson wins a repeated title."""
+    """{normalised title: lesson id}: the names of inquiry.title_keys, the rule of inquiry.chapter_href; the first lesson wins a repeated title."""
+    import inquiry
     out = {}
     for lid, l in lesson_slots().items():
-        full = _norm(l.get("title", ""))
-        for t in (full, _norm(full.split(":")[0])): out.setdefault(t, lid)
+        for t in inquiry.title_keys(l.get("title", "")): out.setdefault(_norm(t), lid)
     return out
 
 
@@ -349,6 +349,13 @@ def fix_links(html, folder, lang_has=None):
     for m in re.finditer(r'<li class="prior-row"[^>]* data-page="([^"]+)"[^>]*>(.*?)</li>', html, re.S):
         if has(m.group(1)) and 'class="prior-link"' not in m.group(2): errs.append(f"a prior-knowledge row names the built page {m.group(1)} but has no link")
     return html, warns, errs
+
+
+def fatal_errors(errs, page, only):
+    """The errors of fix_links that stop the build. `page` is the built page's file name without .html, `only` the unit a single-unit
+    build was asked for (None: the site or --all build, every page stops it). preview/ is never wiped, so a page of an earlier build may
+    predate a page this run builds and have no link yet: only the asked unit's own pages stop a single-unit build."""
+    return errs if only is None or page == only or page.startswith(only + "-") else []
 
 
 def removed_targets(base_rows, head_ids):

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 49df6a58b4ea100d
-SCOPE: delta added-exercise from fdb80f05d22b84c9 base 16be6589b711
+CONTENT-HASH: 3cd9198977ef04bf
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md:258 — "pienenee 256. osaan" is hard to parse for S2 readers — "häviöteho on lopuksi vain 1/256 alkuperäisestä".
 
 ## Checked
-- Delta fy2-7-L2-11: fy2-7-open-exercises-L2-1280-14.png (full solution, Järkevyys). Earlier blocking fixed: "Joule on pieni yksikkö" and "gigajoulea" now correct; maths renders cleanly, no clipping. Source text checked for the choices and reasons.
+- Delta: own 390 px captures of the fi-easy build, cards L2-06 and L2-11 with solutions open.
+- Re-broken chains and new sentences read well; no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

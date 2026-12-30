@@ -1,27 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 575b9c99184d6d8f
+CONTENT-HASH: cb66240ba08d1be6
 
 ## Blocking
 
-(none)
-
 ## Polish
-
-- inquiry.json koe-1 `intro` — "Kirjaa ainakin paksuudet 0, 20, 50, 103, 150 ja 207 nm" luettelee jo vastauksen (103 nm) kysymykseen "millä paksuudella heijastus on voimakkain"; opiskelija vain valitsee suurimman R:n valmiista riveistä. Fix: anna vain väli ja askel (esim. "0–210 nm, askel noin 25 nm") ja jätä 103 ja 207 esiin vasta kysymyksen jälkeen. Sama koe-2:n 199 nm.
-- lesson.md "Kaksi heijastusta"/inquiry.json ennuste-ohut ja ennuste-pinnoite — ennusteet vaativat säännön "suuremman taitekertoimen takana aalto kääntyy", joka opetetaan vasta teoriassa; esitiedoissa on vain köysi. Fix: lisää ennusteen kehotteeseen yksi virke säännöstä (tai köysianalogia) ennen valintaa, jotta ennuste on perusteltavissa eikä arvaus.
-- inquiry.json siirto, solution "Järkevyys" — näytön kaava `$$\begin{aligned}…$$` keskellä virkettä katkaisee lauseen. Fix: siirrä laskutoimitus omaksi riviksi tai kirjoita inline: $600\,\text{nm} : (2 \cdot 1{,}33) = 226\,\text{nm}$.
-- inquiry.json tarkistus-2, solution "Järkevyys" — "Aallonpituus on sinivioletin valon alueella" ($443\,\text{nm}$ on sinistä); kirjoita "sinisen valon alueella".
-- lesson.md Tiivistelmä — "Heijastuksen estävässä pinnoitteessa" vs termi "heijastuksenestopinnoite"; käytä lasketun sanaston muotoa: "Heijastuksenestopinnoitteessa on kaksi siirtymää".
+- content/fi/FY7/fy7-14/inquiry.json (koe-2) — on a phone prediction 2's experiment sits in closed "Lisää tutkittavaa" — mark it "core": true.
+- content/fi/FY7/fy7-14/inquiry.json:113 — listing 103 nm among the thicknesses nearly answers the question below — "Kirjaa ainakin 0, 20, 50 ja 150 nm ja etsi paksuus, jolla R on suurin."
+- content/fi/FY7/fy7-14/exit-ticket.json:7 — repeats the theory's "Pysähdy ja mieti" — ask why the bubble's bands move.
+- content/fi/FY7/fy7-14/lesson.md:363 — "Heijastuksen estävässä pinnoitteessa" differs from the glossary-style term used in the text — "Heijastuksenestopinnoitteessa".
+- content/fi/FY7/fy7-14/lesson.md ("Matkaero kalvossa") — the $2nd$ argument is told twice — drop the repeated sentence, keep the term "optinen matkaero".
 
 ## Checked
-
-- Opening question (miksi väritön kalvo värjäytyy) is answered by the lesson (kaksi heijastusta, matkaero 2nd, käännös, väriraidat paksuuden mukaan); goals of the slot covered, nothing beyond.
-- Predictions (ohut kalvo, pinnoite) can be refuted by koe-1/koe-2; feedback is gated by commitment and each wrong option repairs its own misconception; koe-3 measures colour.
-- Sim after the graphics change (extra-ennen/jalkeen, 390 and 1280): waves 1 and 2 are drawn in antiphase where the sum is small (cropped and verified), labels, marker, colour box legible; decimal comma now consistent on the canvas.
-- Figures (reflections, phase, bands, graph) legible at 390 px; theory figures come after the experiments and do not pre-empt the predictions.
-- Worked example staged one step per stage, numbers verified (673,9 / 404,3 / 505 nm; 14 vahvistuvaa aallonpituutta 5 µm:ssä).
-- Transfer task (öljykalvo) is a new situation with three hints and real common-mistake feedback; Etsi virhe distractors are misconception-based.
-- Tarkista: concept check with misconception distractors, calculation, explain with four observable criteria that match the question; exit ticket tests the core ideas (musta laikku, ikkunalasi).
-- Finnish: terms, case endings after number+unit, reading level fine; workload fits one lesson (many parts optional).
-- Phone: sim 390 px readable, nothing clipped; 1280 px layout puts experiments beside the sim.
-- Hash unchanged at the end.
+- Simulation code change: picture, controls and readout are clear and consistent at 390 px.
+- Predictions precede evidence; both refutable by the model's R readings.
+- Opening question answered; slot goals covered.
+- Worked example staged, symbols before numbers; transfer and check solutions can be followed.
+- Option feedback repairs misconceptions; criteria observable; workload one lesson.

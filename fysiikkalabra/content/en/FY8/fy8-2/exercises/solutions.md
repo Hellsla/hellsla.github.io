@@ -283,7 +283,7 @@ $$ and $E_\text{u} = -3.40\,\text{eV} + 2.5514\,\text{eV} = -0.8486\,\text{eV}$
 **Find:** a) the spectra of the sources and how to tell them apart, b) the wavelength $\lambda$ of the unknown line in nanometres
 **Principle:** An incandescent lamp emits a continuous spectrum, that is, an unbroken band of colour without separate lines, whereas the thin gas of a gas discharge tube emits a line spectrum: separate bright lines on a dark background.
 
-The scale of the spectroscope is almost linear: the deviations of the fitted line from the data points are at most $0.8\,\text{nm}$, which is small compared with the measuring range of $173\,\text{nm}$. The wavelength is therefore a linear function of the reading of the scale, $\lambda = kx + b$.
+The scale of the spectroscope is almost linear: the deviations of the fitted line from the data points are at most $0.8\,\text{nm}$, which is small compared with the measuring range of $172\,\text{nm}$. The wavelength is therefore a linear function of the reading of the scale, $\lambda = kx + b$.
 
 The known lines of mercury calibrate the scale, and the unknown line is read from the fitted line.
 **Reading the graph:** The points $(x, \lambda)$ of the graph are the four lines of mercury: $(8.7\,\text{mm}; 404.7\,\text{nm})$ and $(23.1\,\text{mm}; 577.0\,\text{nm})$ bound the measuring range. The points are approximately on a straight line but not exactly, because reading the scale is inaccurate.
@@ -341,7 +341,7 @@ However, the atom absorbs only photons whose energy is exactly the difference be
 
 The sixth line is the transition $E_1 \to 0$, that is, the energy $E_1$, so it is not among the measured ones.
 
-The pairs $E_1$ and $E_3 - E_1$, and $E_2$ and $E_3 - E_2$, each have the sum $E_3$; because $E_1$ is missing, its pair $E_3 - E_1$ has been measured without its pair, and the other pair has been measured completely.
+The pairs $E_1$ and $E_3 - E_1$, and $E_2$ and $E_3 - E_2$, each have the sum $E_3$; because $E_1$ is missing, its partner $E_3 - E_1$ has been measured without it, and the other pair has been measured completely.
 **Formula:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda} \\
@@ -364,7 +364,7 @@ The gaps $1.10\,\text{eV}$, $1.30\,\text{eV}$ and $1.50\,\text{eV}$ add up to $3
 
 ## fy8-2-L3-05
 **Given:** absorbed light $\lambda_\text{abs}$ and fluorescent light $\lambda_\text{fl}$: A $365\,\text{nm}$ and $450\,\text{nm}$, B $405\,\text{nm}$ and $520\,\text{nm}$, C $450\,\text{nm}$ and $530\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
-**Find:** the share $p$ of the energy converted to internal energy of the energy of the absorbed photon, in per cent, the greatest of the three
+**Find:** the share $p$ of the absorbed photon's energy that is converted to internal energy, in per cent, the greatest of the three
 **Principle:** The dye absorbs a photon and emits one fluorescence photon. Energy is conserved, so the energy of the absorbed photon is the sum of the energy of the emitted photon and the energy $Q$ converted to internal energy. The fluorescence photon has a longer wavelength, so its energy is smaller.
 **Formula:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
@@ -420,7 +420,7 @@ $$\begin{aligned}
 **Given:** wavelengths read from the figure: violet $\lambda_\text{viol} = 405\,\text{nm}$ and green $\lambda_\text{green} = 546\,\text{nm}$, both start from the same upper state $E_\text{u}$ and end at different lower states, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Asked:** a) the photon energies $E_\text{viol}$ and $E_\text{green}$, b) the energy difference $\Delta E$ of the lower states in electronvolts, c) why $\Delta E$ is not the sum of the energies
 **Principle:** The energy of a photon is the difference between the energies of the initial and final state of the transition. When two transitions start from the same upper state $E_\text{u}$, the difference of their photons' energies is the difference of the lower states, because $E_\text{u}$ cancels.
-**Reading the graph:** The small ticks of the scale are $10\,\text{nm}$ apart. The violet line is near $405\,\text{nm}$ and the green near $546\,\text{nm}$; the other lines are not needed. The uncertainty of the readings is a few nanometres, but subtracting two nearly equal energies loses leading digits, so the difference is secure to two significant figures only.
+**Reading the graph:** The small ticks of the scale are $10\,\text{nm}$ apart. The violet line is near $405\,\text{nm}$ and the green near $546\,\text{nm}$; the other lines are not needed. The uncertainty of the readings is a few nanometres, which changes the energy of a photon by about $0.02\,\text{eV}$, so the difference is secure to two significant figures only.
 **Formula:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda} \\
@@ -446,7 +446,7 @@ E_\text{green} &= \\
 &\dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{546 \cdot 10^{-9}\,\text{m} \cdot 1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} \\
 &= 2.2711\,\text{eV}
 \end{aligned}$$. b) $\Delta E = 3.0617\,\text{eV} - 2.2711\,\text{eV} = 0.7907\,\text{eV}$
-**Answer:** a) $3.06\,\text{eV}$ and $2.27\,\text{eV}$; b) $0.79\,\text{eV}$, two significant figures, because subtracting two nearly equal energies loses leading digits and a reading error of a few nanometres already affects the third figure; c) see the model answer.
+**Answer:** a) $3.06\,\text{eV}$ and $2.27\,\text{eV}$; b) $0.79\,\text{eV}$, two significant figures, because a reading error of a few nanometres changes the difference by about $0.02\,\text{eV}$, so the second decimal is already uncertain; c) see the model answer.
 **Reasonableness:** The difference is smaller than either photon energy. With the tabulated lower levels of mercury, $5.461\,\text{eV} - 4.667\,\text{eV}$ gives $0.794\,\text{eV}$, which agrees with the result to two significant figures.
 
 If an atom could move between these two states, the photon's wavelength would be about $\lambda = \dfrac{1240\,\text{eV}\,\text{nm}}{0.79\,\text{eV}}$, that is $1570\,\text{nm}$, infrared, so there is no such line in the visible range.

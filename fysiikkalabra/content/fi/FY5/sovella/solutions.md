@@ -31,7 +31,7 @@ Painot ovat pystysuoria ja akseli vaakasuora, joten varsi on painon vaakasuora e
 
 *Tyhjä nosturi.* Ilman kuormaa kokonaismomentti osoittaa vastapainon suuntaan: nyt se on $412\,\text{kNm}$. Kahden tonnin lisäys kasvattaa sitä $$\begin{aligned} &2000\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 10\,\text{m} \\ &= 196{,}2\,\text{kNm} \end{aligned}$$, jolloin kokonaismomentti on $608\,\text{kNm}$. Se ylittää rajan $600\,\text{kNm}$, ja torni kuormittuu liikaa vastapainon puolelle aina, kun koukussa ei ole kuormaa.
 
-*Kuinka paljon voisi lisätä.* Tyhjällä nosturilla rajaan on varaa $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$, joten vastapainoa voi lisätä enintään $$\begin{aligned} &188\,000\,\text{Nm} : (9{,}81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1{,}9\,\text{t} \end{aligned}$$. Silloin kärjen suurin kuorma olisi $$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2 \approx 3{,}0\,\text{t}$$.
+*Kuinka paljon voisi lisätä.* Tyhjällä nosturilla rajaan on varaa $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$, joten vastapainoa voi lisätä enintään $$\begin{aligned} &188\,000\,\text{Nm} : (9{,}81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1{,}9\,\text{t} \end{aligned}$$. Silloin kärjen kuorman momentti saa olla enintään $$\begin{aligned} &600\,\text{kNm} + 1071\,\text{kNm} - 471\,\text{kNm} \\ &= 1200\,\text{kNm} \end{aligned}$$, missä $1071\,\text{kNm}$ on vastapainon momentti lisäyksen jälkeen ja $471\,\text{kNm}$ puomin momentti. Kärjen suurin kuorma olisi siis $$\begin{aligned} m &= \dfrac{M}{g r} \\ &= \dfrac{1\,200\,000\,\text{Nm}}{9{,}81\,\text{m/s}^2 \cdot 40\,\text{m}} \\ &\approx 3060\,\text{kg} \end{aligned}$$, eli alaspäin pyöristettynä $3{,}0\,\text{t}$.
 
 *Johtopäätös.* Ehdotus ei käy sellaisenaan. Tehtävän mallissa vastapaino mitoitetaan niin, että raja ei ylity tyhjällä eikä täysin kuormatulla nosturilla. Kahden tonnin sijaan vastapainoa voisi lisätä enintään noin $1{,}9\,\text{t}$, eikä nostokykyä voi kasvattaa siitä enempää ilman tukevampaa tornia.
 
@@ -87,7 +87,7 @@ Mallikuvassa vaijerin kulma on piirretty paljon suuremmaksi kuin tehtävässä, 
 
 *Kuljettajan selitys.* Todellista keskipakoisvoimaa ei ole: mikään kappale ei vedä kuormaa ulospäin, eikä voimakuviossa ole ulospäin osoittavaa voimaa. Kun puomi lähtee kääntymään, kuorma pyrkii hitautensa vuoksi jatkamaan suoraan eteenpäin. Siksi se jää ympyrän ulkoreunalle ja vaijeri kallistuu, kunnes jännitysvoiman vaakakomponentti riittää kääntämään kuorman liikkeen ympyräradalle.
 
-Kuorma ei siis heitty ulospäin vaan jää jälkeen suoraviivaisesta radastaan vain sen verran, että vaijeri voi vetää sitä kohti keskipistettä.
+Kuorma ei siis heity ulospäin. Se pyrkii jatkamaan suoraan ja poikkeaa vaunun ympyräradalta vain sen verran, että vaijeri voi kääntää sitä.
 
 ### e)
 **Annettu:** a-kohdan säde $r = 21\,\text{m}$, kierrosaika $T = 90\,\text{s}$, vaijerin pituus $15\,\text{m}$ ja $g = 9{,}81\,\text{m/s}^2$
@@ -104,9 +104,9 @@ Kallistuminen siirtää kuormaa vain senttejä, joten ympyrän säteenä voidaan
 Tasaisella kääntämisellä ei siis ole nostotyössä juuri merkitystä. Äkillinen liikkeelle lähtö tai pysähdys sen sijaan saa kuorman heilumaan, koska vaijeri ei heti pysty antamaan kuormalle samaa kiihtyvyyttä kuin vaunulle.
 
 ### Hyväksytään myös
-- a- ja b-kohdan momentit voi laskea massan ja etäisyyden tuloina ilman putoamiskiihtyvyyttä, kun $g$ supistuu, kunhan b-kohdassa raja muutetaan samaan muotoon: $$\begin{aligned} &600\,000\,\text{Nm} : 9{,}81\,\text{m/s}^2 \\ &\approx 61\,160\,\text{kg}\cdot\text{m} \end{aligned}$$.
-- b-kohdassa vastaukset $2{,}5\,\text{t}$, $2500\,\text{kg}$ ja $2579\,\text{kg}$ hyväksytään.
-- e-kohdassa kulman saa myös voimien piirtämisestä mittakaavaan, kun normaalikiihtyvyys on laskettu oikein, ja vastaukseksi hyväksytään $0{,}6^\circ$.
+- a- ja b-kohdan momentit voi laskea massan ja etäisyyden tuloina ilman putoamiskiihtyvyyttä, kun $g$ supistuu, kunhan b-kohdassa raja muutetaan samaan muotoon: $$\begin{aligned} &600\,000\,\text{Nm} : 9{,}81\,\text{m/s}^2 \\ &\approx 61\,160\,\text{kg}\cdot\text{m} \end{aligned}$$. Täyttää rastit *Laskin kuorman, puomin ja vastapainon…* (a) ja *Kirjoitin lähtöyhtälön ja ratkaisin…* (b).
+- b-kohdassa vastaukset $2{,}5\,\text{t}$, $2500\,\text{kg}$ ja $2579\,\text{kg}$ hyväksytään. Täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- e-kohdassa kulman saa myös voimien piirtämisestä mittakaavaan, kun normaalikiihtyvyys on laskettu oikein, ja vastaukseksi hyväksytään $0{,}6^\circ$. Täyttää rastit *Kirjoitin liikeyhtälöt voimakuviosta valituilla…* (e), *Johdin kulmalle lausekkeen symbolein…* (e) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (e).
 
 ### Yleisiä virheitä
 - Momentit ajatellaan laskettaviksi tornin pystysuoran kääntöakselin suhteen, vaikka pystysuorat painot eivät kierrä puomia sen ympäri. Painojen momentit lasketaan vaakasuoran momenttiakselin A suhteen.
@@ -236,9 +236,9 @@ Kuun massa supistuu yhtälöstä, ja jäljelle jää $v^2 = \dfrac{\gamma M}{r}$
 - Jupiterin massa vetää kuin se olisi keskipisteeseen keskittynyt, mikä pätee pallosymmetriselle kappaleelle hyvin.
 
 ### Hyväksytään myös
-- a-kohdassa kuvaajan voi piirtää myös suureista $r^3$ ja $T^2$, koska mallista seuraa $T^2 = \dfrac{4\pi^2}{\gamma M}\,r^3$; silloin b-kohdassa $M = \dfrac{4\pi^2}{\gamma k}$. Pisteet kasautuvat silloin origon lähelle, joten kulmakerroin kannattaa lukea Kalliston pisteen läheltä.
-- b-kohdassa kulmakertoimet $1{,}22\text{–}1{,}32 \cdot 10^{17}\,\text{m}^3/\text{s}^2$ ja massat $1{,}8\text{–}2{,}0 \cdot 10^{27}\,\text{kg}$ hyväksytään. Myös laskimen tai taulukkolaskennan sovitus origon kautta hyväksytään.
-- c-kohdan voi laskea myös pelkästä kiertoajasta ja Kepler-tyyppisestä vertailusta johonkin kuuhun, esimerkiksi $r = r_\text{Io}\,\left(\tfrac{T}{T_\text{Io}}\right)^{2/3}$, kunhan yhteys on perusteltu ympyräratamallista.
+- a-kohdassa kuvaajan voi piirtää myös suureista $r^3$ ja $T^2$, koska mallista seuraa $T^2 = \dfrac{4\pi^2}{\gamma M}\,r^3$; silloin b-kohdassa $M = \dfrac{4\pi^2}{\gamma k}$. Pisteet kasautuvat silloin origon lähelle, joten kulmakerroin kannattaa lukea Kalliston pisteen läheltä. Täyttää rastit *Kirjoitin ehdon $\gamma\tfrac{Mm}{r^2} = m\tfrac{v^2}{r}$, johdin…* (a), *Sijoitin lukuarvot yksiköineen ja laskin…* (a), *Merkitsin kuvaajan kummallekin akselille…* (a), *Merkitsin jokaisen mittauksen omaksi…* (a) ja *Piirsin pisteisiin sopivan suoran…* (a).
+- b-kohdassa kulmakertoimet $1{,}22\text{–}1{,}32 \cdot 10^{17}\,\text{m}^3/\text{s}^2$ ja massat $1{,}8\text{–}2{,}0 \cdot 10^{27}\,\text{kg}$ hyväksytään. Myös laskimen tai taulukkolaskennan sovitus origon kautta hyväksytään. Täyttää rastit *Luin kulmakertoimen origon kautta…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- c-kohdan voi laskea myös pelkästä kiertoajasta ja Kepler-tyyppisestä vertailusta johonkin kuuhun, esimerkiksi $r = r_\text{Io}\,\left(\tfrac{T}{T_\text{Io}}\right)^{2/3}$, kunhan yhteys on perusteltu ympyräratamallista. Täyttää rastit *Kirjoitin, että luotaimen kiertoajan…* (c), *Kirjoitin lähtöyhtälön ja ratkaisin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
 
 ### Yleisiä virheitä
 - Ratanopeus lasketaan kilometreinä ja vuorokausina, mutta $\gamma$ sijoitetaan perusyksiköissä.
@@ -367,10 +367,10 @@ Pystysuorassa jousessa paino vain siirtää tasapainoasemaa, joten poikkeama mit
 **Järkevyys:** Jaksonaika on noin $$\begin{aligned} &2\pi\sqrt{0{,}265\,\text{kg} : 19{,}9\,\text{N/m}} \\ &\approx 0{,}73\,\text{s} \end{aligned}$$, ja punnus kulkee jakson aikana $4A = 20\,\text{cm}$, joten sen keskimääräinen vauhti on noin $0{,}28\,\text{m/s}$. Suurin nopeus on tätä suurempi, kuten pitää. Massattoman jousen mallilla saataisiin hieman suurempi nopeus, noin $0{,}45\,\text{m/s}$, koska silloin sama energia ei jakaudu lainkaan jouselle.
 
 ### Hyväksytään myös
-- b-kohdassa kulmakertoimet $1{,}95\text{–}2{,}02\,\text{s}^2/\text{kg}$ ja niistä lasketut jousivakiot $19{,}5\text{–}20{,}2\,\text{N/m}$ hyväksytään, samoin laskimen tai taulukkolaskennan suoran sovitus ($19{,}9\,\text{N/m}$).
-- a-kohdan kuvaajan voi piirtää myös suureista $m$ ja $T^2$ niin, että massa on gramma-asteikolla; b-kohdassa yksikkö on silloin muutettava.
-- c-kohdassa poikkeaman voi selittää myös systemaattisella virheellä, kun selitys on perusteltu ja todetaan, että vakiosuuruinen lisäys ei muuta kulmakerrointa.
-- d-kohdassa massattoman jousen mallilla laskettu $v_\text{max} \approx 0{,}45\,\text{m/s}$ saa kaksi pistettä, kun opiskelija kertoo jättävänsä jousen massan huomiotta ja perustelee oletuksen: energiaperiaatteen pisteen (ensimmäinen kriteeri ilman tehollista massaa) ja yhtälön pisteen (massana $m$).
+- b-kohdassa kulmakertoimet $1{,}95\text{–}2{,}02\,\text{s}^2/\text{kg}$ ja niistä lasketut jousivakiot $19{,}5\text{–}20{,}2\,\text{N/m}$ hyväksytään, samoin laskimen tai taulukkolaskennan suoran sovitus ($19{,}9\,\text{N/m}$). Täyttää rastit *Luin kulmakertoimen tai muun…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- a-kohdan kuvaajan voi piirtää myös suureista $m$ ja $T^2$ niin, että massa on gramma-asteikolla; b-kohdassa yksikkö on silloin muutettava. Täyttää rastit *Merkitsin kuvaajan kummallekin akselille…* (a) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- c-kohdassa poikkeaman voi selittää myös massan systemaattisella virheellä (esimerkiksi punnuksen koukun massa puuttuu), kun selitys on perusteltu ja todetaan, että massan vakiosuuruinen lisäys ei muuta kulmakerrointa. Täyttää rastin *Nimesin tärkeimmät virhelähteet ja kirjoitin…* (c).
+- d-kohdassa massattoman jousen mallilla laskettu $v_\text{max} \approx 0{,}45\,\text{m/s}$ saa kaksi pistettä, kun opiskelija kertoo jättävänsä jousen massan huomiotta ja perustelee oletuksen: energiaperiaatteen pisteen (ensimmäinen kriteeri ilman tehollista massaa) ja yhtälön pisteen (massana $m$). Täyttää rastit *Käytin energian säilymistä $\tfrac{1}{2}kA^2$ =…* (d ilman tehollista massaa) ja *Kirjoitin lähtöyhtälön ja ratkaisin…* (d).
 
 Tuloksen piste edellyttää tehtävän mukaista mallia. Samoin hyväksytään c-kohdan leikkauskohdasta saatu lisämassa $14\,\text{g}$, jolla tulos on sama $0{,}43\,\text{m/s}$.
 
@@ -446,9 +446,9 @@ Lähellä laajaa lähdettä taso ei kasva $6\,\text{dB}$ joka kerta, kun etäisy
 Altistus on todennäköisesti pienempi kuin d-kohdan arvio, mutta vain mittaus kertoo, tarvitaanko kuulonsuojaimia. Toiminta-arvon alittuminenkaan ei takaa kuulon turvallisuutta, joten kuulonsuojaimia kannattaa käyttää kovissa harjoituksissa.
 
 ### Hyväksytään myös
-- a-kohdassa jaksonajan voi lukea myös kahden tai kolmen jakson kestosta; vastaukset $240\text{–}260\,\text{Hz}$ hyväksytään.
-- c-kohdassa vastaukset $5\,\text{Hz}$ ja $5{,}2\,\text{Hz}$ hyväksytään. Muutoksen voi laskea myös suhteesta $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$.
-- d-kohdassa tason muutoksen voi laskea myös intensiteeteistä: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8{,}8}$ ja $I_2 = 4I_1$.
+- a-kohdassa jaksonajan voi lukea myös kahden tai kolmen jakson kestosta; vastaukset $240\text{–}260\,\text{Hz}$ hyväksytään. Täyttää rastit *Otin jaksonajaksi koko toistuvan…* (a) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (a).
+- c-kohdassa vastaukset $5\,\text{Hz}$ ja $5{,}2\,\text{Hz}$ hyväksytään. Muutoksen voi laskea myös suhteesta $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$. Täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
+- d-kohdassa tason muutoksen voi laskea myös intensiteeteistä: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8{,}8}$ ja $I_2 = 4I_1$. Täyttää rastit *Kirjoitin, että puolet pienempi etäisyys nelinkertaistaa intensiteetin…* (d), *Kirjoitin lähtöyhtälön ja ratkaisin…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
 
 ### Yleisiä virheitä
 - a-kohdassa jaksonajaksi otetaan kahden vierekkäisen huipun väli $2{,}0\,\text{ms}$, jolloin taajuudeksi saadaan $500\,\text{Hz}$.

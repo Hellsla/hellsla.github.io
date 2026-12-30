@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: de45d22a44a4a5be
+CONTENT-HASH: e46c435ffd66cfc8
 
 ## Blocking
 (none)
 
 ## Polish
-1. content/fi-easy/FY7/fy7-10/inquiry.json ennuste-1/koe-1 — prediction 1 is about 40° and its feedback quotes 28,9°, but koe-1 requires only 0°, 30°, 60° (40° optional) — require 40° among the rows.
+- content/fi-easy/FY7/fy7-10/inquiry.json:125 — prediction 1 is about $40^\circ$ and its feedback quotes $28{,}9^\circ$, but Koe 1 requires only $0^\circ$, $30^\circ$, $60^\circ$ — move $40^\circ$ to the required rows.
+- content/fi-easy/FY7/fy7-10/inquiry.json:112 (simulation default) — the simulation opens at air to water, $40^\circ$, which already shows prediction 1's case — open it at another angle.
+- content/fi-easy/FY7/fy7-10/inquiry.json:427 — the page shows "Laskutehtävä: Laske: öljyn taitekerroin" — title "2. Öljyn taitekerroin".
 
 ## Checked
-- Whole packet and every inquiry.json title, option, feedback and hint read in this language; the sim diff is drawing code only.
-- Before/after sim captures (a0, a75, alku, glass-to-air total reflection; 390 and 1280): angles, arcs, labels, R readout, ray brightness unchanged in meaning; new glow and laser body make rays easier to see; colour never alone (labels, arrows).
-- Path: hook, retrieval, two refutable predictions (koe-1 min 3 rows), koe-2 controls alpha, conclusion compares sine ratio with angle ratio; LOPS experiment covered by the acrylic slope task.
-- Example staged in 7 steps; misconception and exit ticket test the core idea; figures (interface, wavefronts, depth, graph, fit) legible and needed.
+- Path: rays, angles from the normal, reflection, refractive index, wavefronts, Snell, apparent depth; the straw question answered.
+- Predictions precede evidence; Koe 1 can refute every wrong option of both.
+- Variables locked in both experiments; the measurement fits a slope from example data (experimental goal).
+- Option figures differ only in the continuing ray; none marked as correct.
+- Theory figures beside their text and legible at 390 px; worked example staged.
+- Simulation readout and controls clear at 390 and 1280 px.
+- Etsi virhe, siirto and checks: feedback names each misconception; exit ticket tests the core.

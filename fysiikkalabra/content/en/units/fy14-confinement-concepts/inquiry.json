@@ -88,7 +88,7 @@
     {
      "text": "No: making the laser light took far more electricity.",
      "correct": true,
-     "feedback": "The evidence supports this: the theory, the NIF table and the sorting task. The laser pulse of $2.05\\ \\text{MJ}$ took about $300\\ \\text{MJ}$ of electricity, so the fusion energy was only about $1\\ \\%$ of it. The target gain above one was still a real scientific first."
+     "feedback": "The theory supports this. The laser pulse of $2.05\\ \\text{MJ}$ took about $300\\ \\text{MJ}$ of electricity, so the fusion energy was only about $1\\ \\%$ of it. The target gain above one was still a real scientific first."
     },
     {
      "text": "Yes, and since then NIF has supplied electricity to the grid.",
@@ -136,7 +136,7 @@
    "stage": "tutki",
    "type": "text",
    "title": "Investigation 2: result, plan or claim?",
-   "text": "Scientists, governments and companies all make statements about fusion. A **measured result** has already happened and been reported with data. A **public plan** is a goal of a public project or government. A **company claim** is a target that a company sets for itself. Sort the statements (all checked on 1 November 2026).\n\n<div class=\"fx\" data-fx=\"match\" id=\"fx-cc-claims\"><script type=\"application/json\">{\"prompt\": \"What kind of statement is it?\", \"options\": [\"measured result\", \"public plan\", \"company claim\"], \"items\": [{\"text\": \"On 5 December 2022, a NIF target released 3.15 MJ from 2.05 MJ of laser light.\", \"answer\": \"measured result\", \"feedback\": \"It has happened: LLNL measured and published it, and the result has been repeated.\"}, {\"text\": \"In September 2021, a large high-temperature superconducting magnet reached 20 tesla.\", \"answer\": \"measured result\", \"feedback\": \"The test was carried out and reported by MIT and Commonwealth Fusion Systems.\"}, {\"text\": \"ITER plans to start deuterium–tritium operation in 2039.\", \"answer\": \"public plan\", \"feedback\": \"It is the schedule of an international public project, from 2024. It may still change.\"}, {\"text\": \"STEP, a UK prototype plant at West Burton, aims to operate by 2040.\", \"answer\": \"public plan\", \"feedback\": \"A goal of a government programme, delivered by a public company owned by UKAEA.\"}, {\"text\": \"Helion will deliver fusion electricity to Microsoft from 2028.\", \"answer\": \"company claim\", \"feedback\": \"A commercial agreement and a target set by the company itself; no fusion device has yet produced net electricity.\"}, {\"text\": \"SPARC will make its first plasma around 2027 and reach a gain of about 11.\", \"answer\": \"company claim\", \"feedback\": \"The company's own plan and prediction. Earlier dates for SPARC have already slipped.\"}], \"done\": \"A result is evidence; a plan or a claim is a promise. Read the date and the source of every statement.\"}</script></div>"
+   "text": "Scientists, governments and companies all make statements about fusion. A **measured result** has already happened and been reported with data. A **public plan** is a goal of a public project or government. A **company claim** is a target that a company sets for itself. Sort the statements (all checked on 1 November 2026).\n\n<div class=\"fx\" data-fx=\"match\" id=\"fx-cc-claims\"><script type=\"application/json\">{\"prompt\": \"What kind of statement is it?\", \"options\": [\"measured result\", \"public plan\", \"company claim\"], \"items\": [{\"text\": \"On 5 December 2022, a NIF target released 3.15 MJ from 2.05 MJ of laser light.\", \"answer\": \"measured result\", \"feedback\": \"It has happened: LLNL measured and published it, and the result has been repeated.\"}, {\"text\": \"In September 2021, a large high-temperature superconducting magnet reached 20 tesla.\", \"answer\": \"measured result\", \"feedback\": \"The test was carried out and reported by MIT and Commonwealth Fusion Systems.\"}, {\"text\": \"ITER plans to start deuterium–tritium operation in 2039.\", \"answer\": \"public plan\", \"feedback\": \"It is the schedule of an international public project, from 2024. It may still change.\"}, {\"text\": \"STEP, a UK prototype plant at West Burton, aims to operate by 2040.\", \"answer\": \"public plan\", \"feedback\": \"A goal of a government programme, delivered by a public company owned by UKAEA.\"}, {\"text\": \"Helion will deliver fusion electricity to Microsoft from 2028.\", \"answer\": \"company claim\", \"feedback\": \"A commercial agreement and a target set by the company itself; no fusion device has yet produced net electricity. In 2026 it was reported that full power would not come before 2029 or 2030.\"}, {\"text\": \"SPARC will make its first plasma around 2027 and reach a gain of about 11.\", \"answer\": \"company claim\", \"feedback\": \"The company's own plan and prediction. Earlier dates for SPARC have already slipped.\"}], \"done\": \"A result is evidence; a plan or a claim is a promise. Read the date and the source of every statement.\"}</script></div>"
   },
   {
    "id": "lang-claims",
@@ -296,7 +296,7 @@
     },
     {
      "text": "A Z-pinch is a ring, and a theta-pinch is a sphere.",
-     "feedback": "Both were usually straight tubes. The names come from the direction of the current: along the axis $z$ or around it, in the direction of the angle $\\theta$."
+     "feedback": "Pinches were built as straight tubes and also as rings (ZETA was a ring). The names come from the direction of the current: along the axis $z$ or around it, in the direction of the angle $\\theta$."
     },
     {
      "text": "Only the theta-pinch has a magnetic field at all.",
@@ -338,7 +338,7 @@
    "prompt": "Which of these statements about fusion is an established, measured result (as of November 2026)?",
    "choices": [
     {
-     "text": "A compact HTS tokamak will reach a gain of about 11 by 2027.",
+     "text": "A compact HTS tokamak will make its first plasma in 2027 and later reach a gain of about 11.",
      "feedback": "This is a company's plan and prediction. Nothing of it has been measured yet."
     },
     {
@@ -351,8 +351,8 @@
      "feedback": "Right. NIF first did this on 5 December 2022 ($3.15\\ \\text{MJ}$ from $2.05\\ \\text{MJ}$) and has repeated it several times. It is measured and published."
     },
     {
-     "text": "A prototype fusion power plant will supply the UK grid by 2040.",
-     "feedback": "This is the goal of the public STEP programme: a plan, not a result."
+     "text": "A spherical tokamak has already supplied net electricity to a grid.",
+     "feedback": "No fusion device has produced net electricity."
     }
    ]
   },

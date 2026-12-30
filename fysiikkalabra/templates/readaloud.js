@@ -29,7 +29,6 @@
   const SCRIPT = document.currentScript;
   const canNeural = typeof Worker === 'function' && typeof WebAssembly === 'object' && !!(window.AudioContext || window.webkitAudioContext)
     && typeof Blob === 'function' && window.flTtsEngine !== 'browser';
-  if (!synth && !canNeural) return;
   const main = document.querySelector('main');
   if (!main) return;
   const L10N = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent); } catch (e) { return {}; } })();
@@ -227,6 +226,24 @@
     s = s.replace(/(\d)\s*([,.])\s*(\d)/g, '$1$2$3').replace(/(\d)\s+(?=\d{3}(?!\d))/g, '$1').replace(/\s+([,.])/g, '$1');
     return s.replace(/\s+/g, ' ').trim();
   }
+
+  /* ---------- names of formula-only choices ---------- */
+  // A radio or checkbox whose label is one formula is announced piece by piece from its MathML ("1 0 10 km"): it gets the
+  // formula's spoken form as its name. Nothing on screen changes. A closed box is not typeset yet, so the label may still be "$…$".
+  function nameFormulaChoices() {
+    main.querySelectorAll('label > input[type="radio"], label > input[type="checkbox"]').forEach((input) => {
+      const copy = input.parentElement.cloneNode(true);
+      const found = [...copy.querySelectorAll('.katex')].map((k) => { const a = k.querySelector('annotation'); k.remove(); return a ? a.textContent : ''; });
+      let rest = copy.textContent.trim();
+      const raw = rest.match(/^\$([^$]+)\$[.,]?$/);
+      if (!found.length && raw) { found.push(raw[1]); rest = ''; }
+      if (found.length !== 1 || !/^[\s.,\u2060]*$/.test(rest)) return;
+      const words = texSpeech(found[0]);
+      if (words) input.setAttribute('aria-label', words);
+    });
+  }
+  nameFormulaChoices();
+  if (!synth && !canNeural) return;      // no voice: only the names above
 
   /* ---------- the text of the page ---------- */
   const BLOCK = 'h1,h2,h3,h4,h5,p,li,dt,dd,figcaption,caption,th,td,label,legend,output,.katex-display';

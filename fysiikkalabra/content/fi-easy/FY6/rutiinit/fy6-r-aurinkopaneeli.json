@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "Aurinkopaneelin teho",
+ "variantit": {
+  "teho": {
+   "tilanne": "Valo osuu aurinkopaneeliin. Paneelin jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{mA}$. Paneeliin on kytketty vastus.",
+   "kysymys": "Kuinka suuren sähkötehon paneeli antaa?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$ ja $I={{I}}\\,\\text{mA}$. Kysytään: teho $P$.",
+    "**Idea.** Sähköteho on jännite kertaa virta.",
+    "**Kaava.** $P=UI$",
+    "**Yksiköt.** $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Sijoita.** $P={{U}}\\,\\text{V}\\cdot {{I}}\\cdot 10^{-3}\\,\\text{A}$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Pienen paneelin teho on noin yksi watti."
+   ],
+   "kuva_alt": "Piirikaavio. Valo osuu aurinkopaneeliin. Paneeliin on kytketty vastus. Jännitemittari V mittaa paneelin jännitettä ja virtamittari A virtaa."
+  },
+  "kuorma": {
+   "tilanne": "Valo osuu aurinkopaneeliin. Paneelin jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{mA}$. Paneeliin on kytketty vastus.",
+   "kysymys": "Kuinka suuri vastuksen resistanssi on?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$ ja $I={{I}}\\,\\text{mA}$. Kysytään: resistanssi $R$.",
+    "**Idea.** Vastuksen jännite on sama kuin paneelin. Käytä Ohmin lakia.",
+    "**Kaava.** $R=\\dfrac{U}{I}$",
+    "**Yksiköt.** $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Sijoita.** $R=\\dfrac{ {{U}}\\,\\text{V} }{ {{I}}\\cdot 10^{-3}\\,\\text{A} }$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Resistanssi on kymmeniä ohmeja."
+   ],
+   "kuva_alt": "Piirikaavio. Valo osuu aurinkopaneeliin. Paneeliin on kytketty vastus. Jännitemittari V mittaa paneelin jännitettä ja virtamittari A virtaa."
+  }
+ },
+ "virheet": {
+  "teho-mA": "Muuta milliampeerit ampeereiksi: $1\\,\\text{A}=1000\\,\\text{mA}$.",
+  "teho-jako": "Teho on $P=UI$.",
+  "kuorma-mA": "Muuta milliampeerit ampeereiksi."
+ }
+}

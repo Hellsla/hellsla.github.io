@@ -11,7 +11,7 @@ Kun kaksi kappaletta vaikuttaa toisiinsa eli vetää tai työntää toisiaan, ne
 
 Voiman voi mitata voimamittarilla. Siinä on jousi. Jousi venyy sitä enemmän, mitä suurempi voima siihen vaikuttaa.
 
-<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Voimamittari, periaatekuva, ei mittakaavassa. Telineessä on kaksi samanlaista jousta. Vasemmassa jousessa riippuu kappale, jonka massa on m. Oikeassa jousessa riippuu kaksi samanlaista kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Kunkin kappaleen paino G on nuoli, joka osoittaa alaspäin." style="max-width:100%;font-size:24px">
+<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Voimamittari, periaatekuva, ei mittakaavassa. Telineessä on kaksi samanlaista jousta. Vasemmassa jousessa riippuu kappale, jonka massa on m. Oikeassa jousessa riippuu kaksi samanlaista kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Alaspäin osoittava nuoli on vasemmalla kappaleen paino G. Oikealla nuoli on kahden kappaleen yhteinen paino 2G. Se on kaksi kertaa niin pitkä." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-1-forcemeter.webp" x="-1.3" y="0" width="603" height="417.1" preserveAspectRatio="none"/>
   <foreignObject x="160" y="176.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m$</div></foreignObject>
   <foreignObject x="184" y="219.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$G$</div></foreignObject>
@@ -30,7 +30,7 @@ Jousi venyy $3{,}0\,\text{cm}$, kun siihen vaikuttaa $4{,}0\,\text{N}$:n voima. 
 Venymä on suoraan verrannollinen voimaan. Voima on kolminkertainen. Siksi venymä on $3 \cdot 3{,}0\,\text{cm} = 9{,}0\,\text{cm}$.
 ```
 
-<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on 0–11 N. Kuvaajassa on kolme mittauspistettä: 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm. Pisteet ovat samalla suoralla, joka kulkee origon kautta. Katkoviivat näyttävät pisteiden arvot akseleilla." style="max-width:100%;font-size:24px">
+<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on 0–11 N. Kuvaajassa on kolme pistettä: 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm. Pisteet ovat samalla suoralla, joka kulkee origon kautta. Katkoviivat näyttävät pisteiden arvot akseleilla." style="max-width:100%;font-size:24px">
   <line x1="179.5" y1="290" x2="179.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="267.5" y1="290" x2="267.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="355" y1="290" x2="355" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -86,7 +86,7 @@ Kappaleen paino kertoo, kuinka voimakas Maan ja kappaleen välinen vuorovaikutus
 ```pysahdy
 Astronautin massa on Maassa $80\,\text{kg}$. Mikä on hänen massansa Kuussa? Mitä hänen painolleen tapahtuu?
 ---
-Massa on sama, $80\,\text{kg}$. Massa kertoo aineen määrän. Paino pienenee, koska Kuun vuorovaikutus on heikompi.
+Massa on sama, $80\,\text{kg}$. Massa kertoo aineen määrän. Paino pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi.
 ```
 
 <figure class="unit-photo"><img src="pics/fy3/iss-cupola.webp" alt="Astronautti leijuu avaruusaseman ikkunan edessä. Ikkunasta näkyy Maa."><figcaption>Astronautti Jessica Watkins leijuu avaruusasemalla vuonna 2022. Maa vetää häntä myös siellä. Asema ja astronautti putoavat yhdessä Maan ympäri.</figcaption></figure>
@@ -96,7 +96,7 @@ Kaksi samanlaista kappaletta venyttää voimamittarin jousta kaksi kertaa niin p
 ```kaavat
 kappaleeseen vaikuttava painovoima Maan pinnalla :: G = m g
 ```
-Tässä $G$ on paino (N), $m$ massa (kg) ja $g$ putoamiskiihtyvyys (m/s²). Maan pinnalla putoamiskiihtyvyys on $9{,}81\,\text{m/s}^2$. Kun massa on kilogrammoina ja $g$ yksikössä m/s², paino tulee newtoneina, sillä $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$ (tämä perustellaan FY4:ssä). Yhden kilogramman massan paino Maassa on siis $9{,}81\,\text{N}$. Muualla $g$ on erilainen. Taulukon arvot koskevat taivaankappaleen pintaa. Jupiterissa pinta tarkoittaa pilvien yläpintaa.
+Tässä $G$ on paino (N), $m$ massa (kg) ja $g$ putoamiskiihtyvyys (m/s²). Maan pinnalla putoamiskiihtyvyys on $9{,}81\,\text{m/s}^2$. Kun massa on kilogrammoina ja $g$ yksikössä m/s², paino tulee newtoneina, sillä $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$ (tämä perustellaan FY4:ssä). Yhden kilogramman massan paino Maassa on siis $9{,}81\,\text{N}$. Kerroin on sama luku kuin putoamiskiihtyvyys luvussa *Putoamiskiihtyvyys* (FY1). Se ei ole sattumaa: vapaasti putoavaan kappaleeseen vaikuttaa vain paino. Juuri paino antaa sille kiihtyvyyden $g$. Yhteys perustellaan FY4:n luvussa *Newtonin toinen laki*. Tässä se otetaan mittaustuloksena. Muualla $g$ on erilainen. Taulukon arvot koskevat taivaankappaleen pintaa. Jupiterissa pinta tarkoittaa pilvien yläpintaa.
 
 | Taivaankappale | $g$ pinnalla (m/s²) |
 | --- | --- |
@@ -186,7 +186,7 @@ G_\text{Mars} &= m g_\text{Mars}
 
 <!-- vaihe -->
 
-**Sijoitus.** Arvot sijoitetaan yksiköineen kumpaankin kaavaan:
+**Sijoitus.** Arvot sijoitetaan yksikköineen kumpaankin kaavaan:
 ```latex
 \begin{aligned}
 &G_\text{Maa} = m g_\text{Maa} \\

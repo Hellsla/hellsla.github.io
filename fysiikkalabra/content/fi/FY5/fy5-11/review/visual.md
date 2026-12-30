@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4002b072615a7fce
+CONTENT-HASH: b41fdbace95f7429
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim canvas, rope situations — the shading (rope shadow, dark edge, light strand) is subtle at 360 px; the rope stays clearly legible, so no change.
+- [Minor] lesson.md diffraction photo caption — weakening is said three times (”heikkenee sivuille päin”, ”on … paljon heikompi”, ”Aalto heikkenee, kun …”) — drop the sentence ”Aalto heikkenee, kun se etenee ja kääntyy sivuille.”
 
 ## Checked
-- Delta: two changed sentences. fy5-11-exp-koe-3-390-1: koe 3 intro now ends "…jonka sisällä aalto on voimakas kaukana raosta."; reads fluently, KaTeX numbers and units intact, no clipping, the sim and its dashed angle lines sit right below.
-- fy5-11-theory-1280-2: the ripple-tank photo caption "Todellisuudessa aalto on raon takana heikompi ja heikkenee sivuille päin; …" wraps cleanly beside the photo; the photo, caption and source line are intact, nothing overlaps; the surrounding paragraphs, the figure pair and the Heijastuslaki figure kept their layout.
-- Earlier round (sim.js drawing only, carried from the previous PASS): six situations in the before/after audit image; labels, colours and controls unchanged.
+- batch delta review: fig-1–7, fig-row, sim-390, sim-t25/50/100-390, theory-1280-2 (diffraction text, photo, caption); feedback and task texts read from diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

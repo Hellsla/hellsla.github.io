@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["disposable-battery"], ["rechargeable-battery"], ["capacity"], ["charging-circuit"]],
+    "miksi": [["charge-level", "right2"], ["charger", "right4"]],
+    "ennuste1": [["rechargeable-cell"], ["charging-current"]],
+    "koe1": [["charging-current"]],
+    "akku": [["disposable-battery"], ["rechargeable-battery"], ["chemical-energy", "left2"], ["terminal", "left3"]],
+    "kapasiteetti": [["capacity"], ["charge"]],
+    "vertailu": [["capacity"], ["energy"]],
+    "latauspiiri": [["voltage-law"], ["charging-current"], ["terminal-voltage", "left5"]],
+    "potentiaali": [["potential"], ["internal-resistance", "right2"], ["terminal-voltage", "right4"]],
+    "esim": [["source-voltage"], ["internal-resistance"], ["rechargeable-cell"], ["terminal-voltage"]],
+    "ratk": [["voltage-law", "left1"], ["terminal-voltage", "left4"]],
+    "ennuste2": [["source-voltage"]],
+    "koe2": [["rechargeable-cell"]],
+    "hidastuu": [["source-voltage", "left2"], ["charging-current", "left3"]],
+    "energia": [["source-voltage", "left3"], ["chemical-energy", "left3"], ["internal-energy", "left4"], ["efficiency", "left6"]],
+    "pikalataus": [["rechargeable-cell"], ["internal-energy"], ["efficiency", "left6"]]
+  }
+}

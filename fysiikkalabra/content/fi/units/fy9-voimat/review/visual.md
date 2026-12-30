@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6fe4417b29927f34
+CONTENT-HASH: 6549548e5f9e04f3
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review (24.12.2026, d92d32ba7 against origin/main): s1 c (limit angle rounded up to 20°: hint, answer, rubric, answer text) and two tolerances; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
+None.
 
 ## Checked
-- Changed criteria texts in packet-fi.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
+- Source diff (voimat.diff).
+- voimat s1 at 360 px (all pieces); voimat s7 at 360 px, pieces 5–12. Changed lines wrap cleanly, nothing clipped.
+- 1280 px captures not opened.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

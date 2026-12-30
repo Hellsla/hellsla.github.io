@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8217bed182aa7d58
+CONTENT-HASH: 6932f14cbe705ec7
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises/exercises.json:104 — the stem asks for the "order of magnitude", but the options are values (about 0.060 kWh), and by the √10 rule used in the sauna task its order would be 10^-1 kWh; the new solution sentence "six hundredths" no longer says an order — reword the stem to "About how much electrical energy does the oven use during the heating?" (and the Find line in solutions.md:246 likewise).
 
 ## Checked
-- "at full power" makes the assumption explicit in task and solution.
-- "more than three orders of magnitude" is correct (ratio 3600); "120 min" fixes the unit slip.
-- Comparison now "about 150 times as much energy as such a car has in motion": 5.76e7 / 3.9e5 = 148, correct.
-- Wrong choices each name a real error with consequence computed; matches the fi set.
+- Delta: the solution still reaches and states 0.060 kWh = 60 Wh, matching the correct option.
+- Microwave task stem, options and solution passage read; no captures opened.

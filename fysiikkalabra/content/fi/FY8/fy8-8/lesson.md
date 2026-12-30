@@ -129,7 +129,7 @@ missä X on emoydin, Y tytärydin ja $Z$ järjestysluku. Esimerkiksi ${}^{7}_{4}
 ### Ytimen energiatasot ja gammaspektri
 Ytimen energia on kvantittunut kuten atomin elektronien energia. Kun ydin siirtyy ylemmältä energiatasolta alemmalle, lähtevän gammafotonin energia on tasojen erotus, aivan kuten vetyatomin siirtymässä luvussa *Vetyatomin energiatasot ja Bohrin malli*. Siksi ytimen gammaspektri on viivaspektri: jokainen piikki kertoo yhden tasoparin erotuksen. Ero on mittakaavassa. Atomin siirtymät ovat elektronivoltteja, ytimen tasojen erot tyypillisesti kymmeniä kiloelektronivoltteja tai enemmän, eli kymmeniätuhansia tai satojatuhansia kertoja enemmän.
 
-Esimerkiksi koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:n viritystilaan, jonka energia on $2505{,}8\,\text{keV}$ perustilan yläpuolella. Ydin palaa perustilaan välitason $1332{,}5\,\text{keV}$ kautta, ja gammaspektrissä näkyy kaksi viivaa: $1173{,}2\,\text{keV}$ ja $1332{,}5\,\text{keV}$ (NNDC:n NuDat 3 -tietokanta, ENSDF-arvot). Fotonienergioiden summa jää tasosta noin $0{,}1\,\text{keV}$. Suurin osa tästä erosta on pyöristystä, sillä rekyyli eli ytimen saama pieni liike-energia fotonin lähtiessä on vain noin $0{,}03\,\text{keV}$. Alfahiukkasilla on samoin vain tietyt energiat. Beetahiukkasten energiat sen sijaan jakautuvat jatkuvasti, koska hajoamisenergia jakautuu elektronin ja antineutriinon kesken.
+Esimerkiksi koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:n viritystilaan, jonka energia on $2505{,}8\,\text{keV}$ perustilan yläpuolella. Ydin palaa perustilaan välitason $1332{,}5\,\text{keV}$ kautta, ja gammaspektrissä näkyy kaksi viivaa: $1173{,}2\,\text{keV}$ ja $1332{,}5\,\text{keV}$ (NNDC:n NuDat 3 -tietokanta, ENSDF-arvot). Fotonienergioiden summa jää tasosta noin $0{,}1\,\text{keV}$. Suurin osa tästä erosta on pyöristystä, sillä rekyyli eli ytimen saama pieni liike-energia kahden fotonin lähtiessä on vain noin $0{,}03\,\text{keV}$. Alfahiukkasilla on samoin vain tietyt energiat. Beetahiukkasten energiat sen sijaan jakautuvat jatkuvasti, koska hajoamisenergia jakautuu elektronin ja antineutriinon kesken.
 
 <svg data-fig="levels" viewBox="0 0 600 380" role="img" aria-label="Energiatasokaavio, energiat mittakaavassa: koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:n viritystilaan, jonka energia on 2505,8 keV perustilan yläpuolella. Ydin palaa perustilaan kahdessa vaiheessa: ensin tasolle 1332,5 keV, jolloin lähtee gammafotoni 1173,2 keV, ja sitten perustilaan, jolloin lähtee gammafotoni 1332,5 keV. Tiedot NNDC:n NuDat-tietokannasta." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-8-levels.webp" x="3.7" y="1.2" width="594.1" height="386.1" preserveAspectRatio="none"/>
@@ -160,7 +160,7 @@ ja gammahajoaminen
 ```latex
 {}^{A}_{Z}\text{X}^{\ast} \to {}^{A}_{Z}\text{X} + \gamma
 ```
-missä X on hajoava emoydin, Y syntyvä tytärydin, $A$ massaluku, $Z$ järjestysluku, $\bar{\nu}$ antineutriino, $\nu$ neutriino ja $\gamma$ gammafotoni. Tyttärytimen alkuaine luetaan jaksollisesta järjestelmästä sen järjestysluvusta.
+missä X on hajoava emoydin, Y syntyvä tytärydin, $A$ massaluku, $Z$ järjestysluku, $\bar{\nu}$ antineutriino, $\nu$ neutriino ja $\gamma$ gammafotoni. Tytärytimen alkuaine luetaan jaksollisesta järjestelmästä sen järjestysluvusta.
 
 ```pysahdy
 Uraani-238 ${}^{238}_{92}\text{U}$ hajoaa alfahajoamisella. Mikä on tytärytimen massaluku ja järjestysluku?
@@ -197,7 +197,7 @@ Alfahiukkanen ${}^{4}_{2}\text{He}$ vie neljä nukleonia ja kaksi protonia: $A =
   <path d="M335.5,189.5 L323.5,185 L331,177.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="361" y="216.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\beta^+$</div></foreignObject>
   <path d="M311,138 A 14 14 0 1 1 318,149" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
-  <foreignObject x="331" y="110.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\gamma$</div></foreignObject>
+  <foreignObject x="343" y="114.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\gamma$</div></foreignObject>
   <line x1="140" y1="334" x2="434" y2="334" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M446,334 L433,340 L433,328 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="452" y="319.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$N$</div></foreignObject>
@@ -268,11 +268,11 @@ Kysytään tytärytimen järjestyslukua $Z'$ ja massalukua $A'$ sekä fotonin aa
 ## Yleinen virhekäsitys
 Moni ajattelee, että beetahiukkanen on ytimessä valmiina oleva elektroni. Ytimessä ei ole elektroneja: elektroni ja antineutriino syntyvät, kun neutroni muuttuu protoniksi. Siksi järjestysluku kasvaa yhdellä, vaikka ytimestä lähtee negatiivinen hiukkanen.
 
-Toinen virhe on pitää gammahajoamista alkuaineen muutoksena. Gammafotoni vie vain energiaa: protonien ja neutronien määrät pysyvät, ja ydin siirtyy vain alemmalle energiatasolle. Alkuaine vaihtuu vain, kun protonien määrä muuttuu: alfa- ja beetahajoamisessa sekä elektronisieppauksessa.
+Toinen virhe on pitää gammahajoamista alkuaineen muutoksena. Gammafotoni vie vain energiaa: protonien ja neutronien määrät pysyvät, ja ydin siirtyy vain alemmalle energiatasolle. Alkuaine vaihtuu vain, kun protonien määrä muuttuu: alfa- ja beetahajoamisessa sekä elektroninsieppauksessa.
 
 ## Tiivistelmä
 - Ydin koostuu nukleoneista: $Z$ protonia ja $N = A - Z$ neutronia. Saman alkuaineen isotoopeilla on sama $Z$ mutta eri $N$.
 - Radioaktiivinen ydin hajoaa itsestään ja satunnaisesti. Alfahajoamisessa lähtee ${}^{4}_{2}\text{He}$ ($Z - 2$, $A - 4$), beeta miinus -hajoamisessa elektroni ja antineutriino ($Z + 1$), beeta plus -hajoamisessa positroni ja neutriino ($Z - 1$).
-- Elektronisieppauksessa ydin sieppaa elektronin ja lähettää neutriinon ($Z - 1$).
+- Elektroninsieppauksessa ydin sieppaa elektronin ja lähettää neutriinon ($Z - 1$).
 - Hajoamisyhtälössä massaluku ja varausluku säilyvät.
 - Ytimen energia on kvantittunut, joten gammaspektri on viivaspektri. Gammafotonin energia on ytimen tasojen erotus $E_\gamma = E_\text{y} - E_\text{a}$. Se on tyypillisesti kymmeniä tai satoja kiloelektronivoltteja tai megaelektronivoltteja.

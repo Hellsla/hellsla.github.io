@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: deb663a66b8d6c5b
+CONTENT-HASH: fa47c7fc68082ad2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy1-3-L1-10 — litre as \textsf{l} renders like the digit 1 ("150 l" reads as "1501") — write $\text{L}$ or the word litraa if the project convention allows.
-- [Minor] solutions.md fy1-3-L1-10 Mallivastaus — repeats the formula of Kaava; fine but could carry the estimate.
+- none
 
 ## Checked
-- fy1-3-open-exercises-1280-9 and -10 (task 3-10 with feedback, full solution). Numbers and units LaTeX, no clipping, short options. Captures made by me; the rest of the set unchanged.
+- Delta, 390 px: own element captures of tasks 3-3, 3-4, 3-9, 3-15 to 3-17, 3-19, 3-23, 3-24 from the current preview/fi-easy page, every solution and choice feedback open; new figure text and layout judged there.
+- 1280 px: fy1-3-open-exercises-L3-1280-5 (layout survived).
+- New typed-answer mistake feedback (hidden until a wrong answer) judged from the diff only.
+- No KaTeX errors or horizontal overflow on the captured cards.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

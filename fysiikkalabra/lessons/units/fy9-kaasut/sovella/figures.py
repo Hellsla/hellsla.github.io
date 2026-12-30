@@ -88,11 +88,12 @@ MU = 0.60
 
 def pane_horizontal():
     """fy9-kaasut-s6 a: the force diagram of the horizontal pane at the least underpressure, when the rim of the pad no
-    longer presses on the glass: the weight down from the centre and the pressure-difference force up at the pad."""
+    longer presses on the glass: the weight down from the centre and the pressure-difference force up, the outside air pushing
+    the lower face under the pad (beside the weight, so the two arrows stay apart)."""
     G = M6 * g; Fp = M6 * (g + A6)
     f = Fig("fy9ka-s6-vaaka", 270, "Voimakuvio: vaakasuora lasilevy kapeana suorakulmiona, kun nosto kiihtyy ylöspäin ja alipaine on "
-            "pienin mahdollinen. Laikka on harmaana levyn yläpinnan keskellä. Paino G lähtee levyn keskipisteestä suoraan alas. Paine-eron voima F p lähtee levyn yläpinnasta "
-            "laikan kohdalta ylös, ja se on painoa pidempi, koska levy kiihtyy ylöspäin. Laikan reunan tukivoima on tässä "
+            "pienin mahdollinen. Laikka on harmaana levyn yläpinnan keskellä. Paino G lähtee levyn keskipisteestä suoraan alas. Paine-eron voima F p työntää levyä "
+            "alhaalta ylöspäin laikan kohdalla, ja nuolen kärki koskettaa levyn alapintaa. Nuoli on painoa pidempi, koska levy kiihtyy ylöspäin. Laikan reunan tukivoima on tässä "
             "rajatapauksessa nolla. Erillään oranssi kiihtyvyysnuoli a ylöspäin.", width=420)
     s = 0.11
     cx, cy, w, h = 180, 135, 260, 20
@@ -100,7 +101,7 @@ def pane_horizontal():
     f.tex(cx - 46, cy - h / 2 - 18, r"\text{laikka}", "end", MUTED, size=18)
     d = FBD(f, s, body=(cx, cy, w, h), m=M6, a=(0, A6))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(26, 4))
-    d.force("F_p", (0, Fp), (cx, cy - h / 2), "other", tex=r"\overline{F}_\text{p}", lab=(30, 6))
+    d.force("F_p", (0, Fp), (cx - 20, cy + h / 2), "other", tex=r"\overline{F}_\text{p}", push=True, lab=(-30, 6))
     d.draw()
     d.motion(r"\overline{a}", (0, 1), (370, 165), 60, lab=(20, 4))
     return f.svg()

@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 49df6a58b4ea100d
-SCOPE: delta added-exercise from fdb80f05d22b84c9 base 16be6589b711
+CONTENT-HASH: 3cd9198977ef04bf
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (fy2-7-L2-11, Järkevyys) — "vuodessa tarvitaan kymmeniä gigajoulea": 1,6·10^10 J is 16 GJ, and the range is 7,9…28 GJ, so "kymmeniä" overstates the reference value a little. — Write "noin kymmenen tai muutamia kymmeniä gigajouleja".
+- exercises.json:404 fy2-7-L2-11 — carried: the over-3 rule is only in the solution, not in the task text; the key does not depend on it.
+- solutions.md:386 fy2-7-L2-11 — "parikymmentä gigajoulea (noin 16 GJ)": 15.8 GJ is nearer fifteen — "noin 16 gigajoulea" alone is enough (C).
 
 ## Checked
-- Hash 49df6a58b4ea100d at the start and the end (`--exercises --lang fi-easy`).
-- Delta only: fy2-7-L2-11 (added). Round 1 blocking item fixed: the reason marked correct now reads "Teho on $0{,}5\,\text{kW}$ ja aika $8760\,\text{h}$ … antaa kilowattitunteja", which is correct.
-- Round 1 polish fixed: the correct reason's feedback now calls kWh an energy ("sen verran energiaa kuluu, kun teho 1 kW on käytössä yhden tunnin").
-- Recomputed in one script with E = Pt: 0,5 kW · 8760 h = 4380 kWh = 1,58·10^10 J, so the order of magnitude is 10^10 J. The extremes 0,25 kW and 0,9 kW give 7,9·10^9 J and 2,8·10^10 J. Both are also 10^10.
-- Option distractors: 3600 J/kWh gives 1,6·10^7 J (10^7); one month (730 h, 365 kWh) gives 1,3·10^9 J (10^9); 5 kW gives 1,6·10^11 J (10^11). 8760 : 730 = 12 ("yli 10 kertaa"). Exactly one option is correct.
-- Reasons: 0,5 kW · 3,2·10^7 s = 1,6·10^7 kJ; 5 kW gives 43 800 kWh; 4380 · 3600 J = 1,6·10^7 J (one thousandth of the right value). Every feedback is right, and exactly one reason is correct.
-- answers.py runs and its decade asserts hold. A mean power of 0,5 kW without electric heating is realistic for a flat, and the task stays inside FY2 (E = Pt, kWh).
+- Delta judged: three changed lines of the voltage-table solution and the Järkevyys of L2-11 in solutions.md.
+- Voltage table: "jaetaan luvulla k" now matches the formula k = previous : next; 16 : 4.0 = 4.0 : 1.0 = 1.0 : 0.25 = 4.0, so 0.25 MW : 4.0 = 0.0625 MW.
+- Half the current gives a quarter of the loss (loss follows the current squared at the same resistance): right.
+- 16 MW : 0.0625 MW = 256 and 320 kV : 20 kV = 16, 16² = 256: "256. osaan" is right.
+- L2-11: 0.5 kW for 8760 h = 4380 kWh = 15.8 GJ; range 7.9 to 28 GJ. The earlier "kymmeniä gigajouleja" is corrected.
+- exercises.json: the packet gives only "text change approved by the teacher" without a diff; its content was not judged here.
+- The unchanged tasks were not read again.
+- Hash the same at the start and at the end.

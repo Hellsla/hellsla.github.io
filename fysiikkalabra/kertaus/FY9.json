@@ -84,7 +84,7 @@
    "chapter": 1,
    "short": [
     "fy9-koe#check-1",
-    "fy9-koe#testi-3",
+    "fy9-mittaaminen#kuula-kouru",
     "fy9-kokeellisuus#valine",
     "fy9-koe#check-2",
     "fy9-mittaaminen#kolikot"
@@ -97,10 +97,10 @@
    "points": 10,
    "chapter": 2,
    "short": [
-    "fy9-koe#testi-6",
-    "fy9-koe#testi-7",
+    "fy9-energia#kuvio",
+    "fy9-lampo#juhlajaat",
     "fy9-kaasut#celsius",
-    "fy9-koe#testi-4",
+    "fy9-energia#sauna",
     "fy9-lampo#amme"
    ]
   },
@@ -115,7 +115,7 @@
     "fy9-voimat#nosturi",
     "fy9-sailymislait#virhe-kimpoaminen",
     "fy9-ympyraliike#poljin",
-    "fy9-koe#testi-10"
+    "fy9-liike#jarrutus"
    ]
   },
   {
@@ -125,8 +125,8 @@
    "points": 10,
    "chapter": 4,
    "short": [
-    "fy9-koe#testi-15",
-    "fy9-koe#testi-14",
+    "fy9-aallot#bassot",
+    "fy9-aallot#tarkistus-2",
     "fy9-aallot#virhe-kaiku",
     "fy9-aallot#jousitus",
     "fy9-aallot#poiju"
@@ -139,10 +139,10 @@
    "points": 10,
    "chapter": 5,
    "short": [
-    "fy9-koe#testi-16",
+    "fy9-tasavirta#lue-kuvaaja",
     "fy9-sahkokentta#kolme-varausta",
-    "fy9-koe#testi-20",
-    "fy9-koe#testi-18",
+    "fy9-magnetismi-valo#putki-ennuste",
+    "fy9-tasavirta#kaynnistys",
     "fy9-sahkokentta#polyhiukkanen"
    ]
   },
@@ -153,9 +153,9 @@
    "points": 10,
    "chapter": 6,
    "short": [
-    "fy9-koe#testi-22",
-    "fy9-koe#testi-24",
-    "fy9-koe#testi-23",
+    "fy9-moderni#hiukkaset",
+    "fy9-moderni#suojaus",
+    "fy9-moderni#kaksoisrako",
     "fy9-moderni#rontgen",
     "fy9-moderni#radiohiili"
    ]
@@ -167,11 +167,11 @@
    "points": 10,
    "answer": 5,
    "short": [
-    "fy9-koe#testi-1",
-    "fy9-koe#testi-5",
-    "fy9-koe#testi-11",
+    "fy9-mittaaminen#virhe-tulos",
+    "fy9-energia#sahkoauto",
+    "fy9-voimat#virhe-rinne",
     "fy9-aallot#juna",
-    "fy9-koe#testi-17",
+    "fy9-tasavirta#akkuvertailu",
     "fy9-moderni#fuusio"
    ]
   },
@@ -183,10 +183,10 @@
    "answer": 5,
    "short": [
     "fy9-mittaaminen#jousi-suora",
-    "fy9-koe#testi-9",
-    "fy9-koe#testi-12",
+    "fy9-lampo#virhe-sulaminen",
+    "fy9-sailymislait#pyoraily",
     "fy9-aallot#lue-kuvaaja",
-    "fy9-koe#testi-19",
+    "fy9-magnetismi-valo#siipi",
     "fy9-moderni#virhe-laser"
    ]
   },
@@ -196,7 +196,7 @@
    "minutes": 60,
    "points": 21,
    "short": [
-    "fy9-koe#testi-2",
+    "fy9-mittaaminen#aika-kuvaaja",
     "fy9-liike#potkulauta",
     "fy9-tasavirta#virhe-teho"
    ],

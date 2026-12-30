@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: b2b13b9ecb30b69c
+CONTENT-HASH: 4096cf21a178411f
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md headings: source headings `### Yleisiä virheitä` and `### Hyväksytään myös` are Finnish; the built English page shows no Finnish (source hygiene only).
-- [Minor] fig-1 (LED threshold graph): the description could say what the error bar size means (measurement uncertainty of $U_\text{k}$); same as the Finnish.
-- [Minor] fig-1 label "extrapolation" is set in plain small text in the SVG; it reads, but is smaller than the axis labels (same as the Finnish).
+- [Minor] LED threshold graph at 360 px — tick, point and extrapolation labels are very small (also task 2 c's two-panel graph) — larger figure text at the next figure revision.
+- [Minor] task 3 a — "A smooth, curve that is concave up" has a stray comma — "A smooth curve that is concave up".
+- [Minor] solutions.md 1 b — "The threshold frequency 5.6·10^14 is a frequency" lacks the unit — add Hz.
+- [Minor] task 3 b, Substitution — "$N_0 / 2 = 800 / 2$" writes division with a slash — use a colon or a fraction.
+- [Minor] lang/en.json exam score note — "Skills from chapters" differs from the heading "Skills from the chapters" — use the same words.
 
 ## Checked
-- Finnish captures only (the tool cannot capture the English exam, so they are the layout reference): contact-1 (opening, Osa 1 multiple choice, opened solutions) and fig-2 at 390 px (LED threshold graph with error bars, dashed extrapolation, read-off points). Axes, units and ticks are legible and nothing is clipped. I did not open the other figure or stage captures.
-- English figure texts: figures.json (all four aria-labels translated, decimal point, units in LaTeX, "extrapolation" label translated).
-- Built page preview/en/FY8-koe.html: `lang="en"`, zero katex-error, the only Finnish string in the visible text is the language-menu link "Selkeä suomi".
-- tasks.json and solutions.md scanned for decimal commas, `\times`, `\div` and plain-text quantities outside LaTeX: none (the other matches are SVG attributes).
-- Not opened: English-specific screenshots (none exist); the English layout rests on the Finnish captures and the shared components.
-- Hash run at the start and at the end: b2b13b9ecb30b69c.
+- Delta: changed intro, solutions 1a, 1f, LED threshold, half-life, orbital and lead-shield texts, gamma-source task text, the task 4 rubric row, and the graph label colour (figures.py).
+- Own captures of the built en page (details open) at 360 and 1280 px: those paragraphs and rows, and the LED threshold graph with its darker extrapolation label. Viewed as contact montages.
+- Wrapping is clean, nothing clipped; page width equals viewport, no KaTeX or page errors. The darker label reads well.
+- Unchanged parts and the carried Polish items rest on the previous reviews; not re-inspected visually.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 4 · English 4 · accessibility 4

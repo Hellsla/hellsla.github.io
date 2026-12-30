@@ -5,7 +5,9 @@ from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, S
 from fbd import FBD, FORCE, VELOCITY, ACCEL, open_head
 import herolib as H
 
-EK, EP = "#2b8a3e", "#7048e8"          # kinetic energy green, potential energy violet (as in the simulation)
+# energy colours of the physics library (B 1039), as in the simulation: kinetic orange (its text darker), potential green,
+# mechanical grey
+EK, EKT, EP, EM = "#e8590c", "#b84700", "#2b8a3e", "#6b7480"
 
 
 def thin(f, x1, y1, x2, y2, col):
@@ -50,8 +52,8 @@ def spring():
         if kind != "tasa":
             f.tex(xb, y + 26, name, "middle")
         if kind == "ääri":
-            f.arrow(xb, top - 14, xb - 92, top - 14, FORCE, 4, 16)
-            f.tex(xb - 100, top - 14, r"\overline{F}", "end", FORCE)
+            f.arrow(left, y - 38, left - 92, y - 38, FORCE, 4, 16)      # pulling: from the block (B 820)
+            f.tex(left - 46, y - 56, r"\overline{F}", "middle", FORCE)
             thin(f, xb, top - 44, xb - 92, top - 44, ACCEL)
             f.tex(xb - 100, top - 44, r"\overline{a}", "end", ACCEL)
             f.tex(xb + 34, y - 22, r"v = 0", "start")
@@ -60,11 +62,11 @@ def spring():
             f.tex(xb - 118, top - 14, r"\overline{v}", "end", VELOCITY)
             f.tex(xb + 34, y - 22, r"F = 0,\ a = 0", "start")
         else:
-            f.arrow(xb, top - 14, xb + 92, top - 14, FORCE, 4, 16)
-            f.tex(xb + 100, top - 14, r"\overline{F}", "start", FORCE)
+            f.arrow(left - 92, y - 38, left, y - 38, FORCE, 4, 16)      # pushing: the tip on the block (B 820)
+            f.tex(left - 46, y - 56, r"\overline{F}", "middle", FORCE)
             thin(f, xb, top - 44, xb + 92, top - 44, ACCEL)
             f.tex(xb + 100, top - 44, r"\overline{a}", "start", ACCEL)
-            f.tex(xb - 40, top - 14, r"v = 0", "end")
+            f.tex(xb + 40, y - 22, r"v = 0", "start")
     return f.svg()
 
 
@@ -83,7 +85,7 @@ def xt():
     # amplitude bracket at t = 1 (a crest)
     xa = ax.X(2.0)
     f.arrow(xa, ax.Y(0) - 2, xa, ax.Y(1) + 2, INK, 2, 11)
-    f.tex(xa + 12, (ax.Y(0) + ax.Y(1)) / 2, "A", "start")
+    f.tex(xa + 8, ax.Y(0.25), "A", "start")
     # period between the crests at t = 0 and t = 1
     y = ax.Y(1) - 18
     f.line(ax.X(0) + 2, y, ax.X(1), y, INK, 2)
@@ -157,8 +159,8 @@ def energy_graph():
     f.tex(X(0) + 12, y1 - 32, r"E\ (\text{J})", "start")
     pts = [(-10 + 20 * i / 120, 0.5 * 20 * ((-10 + 20 * i / 120) / 100) ** 2) for i in range(121)]
     f.add('<polyline points="' + " ".join(f"{n(X(a))},{n(Y(b))}" for a, b in pts) + f'" fill="none" stroke="{EP}" stroke-width="3" stroke-linejoin="round"/>')
-    f.line(X(-10), Y(0.10), X(10), Y(0.10), INK, 3)
-    f.tex(X(-10) - 8, Y(0.10), "E", "end")
+    f.line(X(-10), Y(0.10), X(10), Y(0.10), EM, 3)
+    f.tex(X(-10) - 8, Y(0.10), "E", "end", EM)
     f.tex(X(-5), Y(0.062), r"E_\text{p}", "middle", EP)
     # the split at x = 5 cm
     xs = X(5)
@@ -166,14 +168,14 @@ def energy_graph():
     f.line(xs, Y(0.025), xs, Y(0.10), EK, 6)
     f.circle(xs, Y(0.025), 6.5, EP, WHITE, 2)
     f.tex(xs + 14, Y(0.0125) - 2, r"E_\text{p}", "start", EP)
-    f.tex(xs + 14, Y(0.0625), r"E_\text{k}", "start", EK)
+    f.tex(xs + 14, Y(0.0625), r"E_\text{k}", "start", EKT)
     return f.svg()
 
 
 def damped():
     """Vaimeneminen: a schematic damped x(t) curve inside its shrinking envelope."""
     f = Fig("fy59-vaimeneva", 320, "Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman "
-            "molemmin puolin, ja sen huiput pienenevät tasaisesti. Katkoviivat huippujen kautta näyttävät, miten amplitudi "
+            "molemmin puolin, ja sen huiput pienenevät jakso jaksolta, aluksi nopeammin ja sitten hitaammin. Katkoviivat huippujen kautta näyttävät, miten amplitudi "
             "pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana.")
     ax = Axes(f, (80, 290), (470, 72), x=(0, 5.2), y=(-1.2, 1.2), xticks=[], yticks=[], xlabel="t", ylabel="x",
               grid=False, origin_label=False, x_at=0)

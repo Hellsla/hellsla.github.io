@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1bcc3abff76007dc
-SCOPE: delta added-exercise from d5eedf037682347f base 59cea5741c08
+CONTENT-HASH: 0b15d22c3af613dc
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json:125 (fy3-6-L1-10, correct option's feedback) — with $c \approx 4\,\text{kJ/(kg·K)}$ the product is $1{,}7\cdot10^{7}\,\text{J}$, not $1{,}8\cdot10^{7}$ (that comes from $4{,}182$) — write "Kun $c = 4{,}182\ldots$" or "$\approx 1{,}7\cdot10^{7}$". Same order of magnitude, so not blocking.
+None.
 
 ## Checked
-- Added fy3-6-L1-10 only (delta). The solution uses $Q = cm\Delta T$ and states its condition ("ei vaihda olomuotoa"). $\Delta T$ is taken in K from the Celsius difference, as the lesson says.
-- I recomputed it in one script: $Q = 4182\cdot150\cdot28 = 1{,}756\cdot10^{7}\,\text{J}$ ($17\,564\,\text{kJ}$), so $10^{7}\,\text{J}$. The extremes give $1{,}20\cdot10^{7}$ and $2{,}41\cdot10^{7}\,\text{J}$, the same decade. This agrees with answers.py.
-- Distractors: $1{,}5\,\text{kg}$ gives $1{,}8\cdot10^5$, $15\,\textsf{l}$ gives $1{,}8\cdot10^6$, and $\Delta T = 311\,\text{K}$ gives $1{,}95\cdot10^8$. Each falls on its option and its feedback names the real slip. Exactly one correct option.
-- Järkevyys: $17{,}6\,\text{MJ} = 4{,}9\,\text{kWh}$, which a $3\,\text{kW}$ heater delivers in $1{,}6\,\text{h}$. Correct.
-- The MAFY value $4{,}182$ is given in the task. The lesson's $4190$ is a P9 small difference, not a contradiction.
-- The hash was the same at the start and the end.
+- Delta review: L2-05 and the unit correction in L2-07 (copper in water) judged with their tasks; the rest rests on the previous PASS. The packet lists the text changes without content, so they were read from git.
+- L2-05: 14.2 K / 300 s = 0.04733 K/s; c = 100 / (0.50 · 0.04733) = 4225 J/(kg·K), answer 4200. A least-squares line through the six new points gives 4234, inside the 3 % tolerance.
+- L2-05 table against the line: 22.84, 25.68, 28.52, 31.36 °C; every reading is within 0.1 K.
+- L2-05 energy check: 29 749 J of 30 000 J, difference 0.8 %. c is now slightly above 4190, the direction heat losses give, so it agrees with part c).
+- L2-07: the numerator 49 600 (J/K)·°C is the right unit (not J); 49 600 / 2172 = 22.84 °C.
+- No old value (34.5, 14.5, 4138, 4100) is left in the set. answers.py run: every key is inside its tolerance.
+- Captures not opened (no figure changed). Hash the same at the start and the end.

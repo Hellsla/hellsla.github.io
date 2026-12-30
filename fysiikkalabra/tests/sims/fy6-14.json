@@ -486,5 +486,7 @@
   "expected": 9.403262,
   "tol": 0.005,
   "note": "back to the LED circuit at the start: 9,40 mA"
- }
+ },
+ {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='led'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Violetti nuoli: sähkövirran suunta.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the LED circuit"},
+ {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='kenno'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Oranssi suorakulmio: aurinkokennon teho.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the solar cell"}
 ]

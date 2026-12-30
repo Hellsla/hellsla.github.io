@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: fac43d3c5888a291
-Mode: delta
+CONTENT-HASH: 97a844ea6dee61a3
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- [Minor] exercises.json fy3-14-L2-07: "Opiskelija mittaa … Oppilas laski" reads like two people — write "Opiskelija laski".
 
 ## Checked
-- Delta: Kaava blocks of L2-04, L3-03 and L3-04 no longer use hand-stacked array numerators; rows are `X &= Y`, with helper K or N, then `s = \dfrac{c_v K}{m_j}`.
-- Opened at 1280 px, solutions open: fy3-14-open-exercises-L2-1280-4 (L2-04), L3-1280-4 (L3-03), L3-1280-6 (L3-04), plus L3-1280-5/8 and L2-1280-6 for layout around.
-- Judged: rows aligned at `=`, one equation per row, subscripts legible, single-line fractions, nothing clipped, Muunnokset/Sijoitus below intact.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-01 whole card.
+- Exercise figures at 390 px: L1-03 energy bars.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

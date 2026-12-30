@@ -40,5 +40,12 @@
       "term": "testivaraus",
       "explain": "Pieni positiivinen varaus, jolla kenttää tutkitaan. Se on niin pieni, ettei se muuta kenttää aiheuttavien varausten paikkoja."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-coulombin-laki": "Varaukset vetävät tai hylkivät toisiaan. Kauempana voima on heikompi.",
+    "card:fy6-jannite": "Jännite on energia yhtä varausyksikköä kohti: $1\\,\\text{V} = 1\\,\\text{J/C}$.",
+    "card:fy4-newtonin-toinen-laki": "Voimasta saadaan kiihtyvyys: $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-newtonin-ensimmainen-laki": "Kun hiukkanen pysyy levossa, siihen kohdistuvat voimat kumoavat toisensa.",
+    "card:fy3-mekaaninen-tyo": "Tasaisen voiman tekemä työ on $W = Fs$."
+  }
 }

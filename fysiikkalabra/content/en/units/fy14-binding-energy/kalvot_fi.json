@@ -1,0 +1,435 @@
+{
+ "title": "Massavaje ja sidosenergia",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 2.2",
+   "fig": "fy14-binding-energy/hero",
+   "keys": [
+    "**Massavaje** ja $E = \\Delta m \\cdot c^2$",
+    "**Sidososuuden** käyrä",
+    "Miksi **fuusio** ja **fissio** vapauttavat energiaa"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Yhdistää vai halkaista?",
+   "left": [
+    {
+     "p": "Kaksi pientä ydintä yhdistyy. Yksi suuri ydin halkeaa.",
+     "f": false
+    },
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi kumpikin voi vapauttaa energiaa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Kerää ensimmäiset ajatukset ja jätä kysymys auki. Esitys palaa siihen lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "mass-predict",
+   "title": "Punnitse helium-4",
+   "left": [
+    {
+     "p": "Miten helium-4-ytimen massa vertautuu $2$ vapaaseen protoniin ja $2$ vapaaseen neutroniin?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pmass",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Ytimessä on enemmän: voima lisää massaa."
+      },
+      {
+       "text": "Ne ovat yhtä suuret: massa säilyy."
+      },
+      {
+       "text": "Ytimessä on vähemmän kuin neljässä hiukkasessa.",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** Ydin on kevyempi.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "emc",
+   "title": "Kuuma tee on painavampaa",
+   "left": [
+    {
+     "p": "$E = \\Delta m \\cdot c^2$: energia ja massa ovat saman asian kaksi puolta.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/tea",
+     "f": false
+    },
+    {
+     "p": "**Kuinka paljon painavampaa kuuma tee on?**",
+     "f": "g1"
+    },
+    {
+     "p": "Noin $7 \\cdot 10^{-13}\\,\\text{kg}$. Mikään vaaka ei mittaa sitä, mutta ytimissä **massan** muutos voidaan mitata.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Einstein 1905. c = 2,998·10⁸ m/s; 1 kg vastaa 9,0·10¹⁶ J."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "units",
+   "title": "Ydinfysiikan yksiköt",
+   "left": [
+    {
+     "fig": "kalvo/unit",
+     "f": false
+    },
+    {
+     "p": "Massat **atomimassayksikköinä**, energiat **megaelektronivoltteina**.",
+     "f": false
+    },
+    {
+     "p": "$1\\,\\text{MeV} = 1{,}602 \\cdot 10^{-13}\\,\\text{J}$",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "defect",
+   "title": "Massavaje ja sidosenergia",
+   "left": [
+    {
+     "p": "Ytimen massa on pienempi kuin sen vapaiden **nukleonien**: erotus on **massavaje** $\\Delta m$.",
+     "f": false
+    },
+    {
+     "p": "**Sidosenergia**: energia, jolla nukleonit saadaan erilleen.",
+     "f": "g1"
+    },
+    {
+     "math": "B = \\Delta m \\cdot c^2",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ladder",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Ydinmassat: vapaat nukleonit 4,031883 u, helium-4-ydin 4,001506 u."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Helium-4 lukuina",
+   "left": [
+    {
+     "p": "Helium-4:n atomimassa on $4{,}002603\\,\\text{u}$, $m_\\text{H} = 1{,}007825\\,\\text{u}$ ja $m_\\text{n} = 1{,}008665\\,\\text{u}$.",
+     "f": false
+    },
+    {
+     "p": "Määritä **massavaje**, **sidosenergia** ja $B/A$.",
+     "f": false
+    },
+    {
+     "p": "**Mieti:** miksi vetyatomin eikä protonin massa?",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/he4",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "Atomimassat sisältävät elektronit, joten vety-1-atomeilla elektronit kumoutuvat."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Helium-4: tulos",
+   "left": [
+    {
+     "math": "\\Delta m = 2 m_\\text{H} + 2 m_\\text{n} - m_\\text{He}",
+     "f": false
+    },
+    {
+     "math": "\\Delta m = 4{,}032980\\,\\text{u} - 4{,}002603\\,\\text{u} = 0{,}030377\\,\\text{u}",
+     "f": "g1"
+    },
+    {
+     "math": "B = 0{,}030377\\,\\text{u} \\cdot 931{,}5\\,\\text{MeV/u} = 28{,}30\\,\\text{MeV}",
+     "f": "g2"
+    },
+    {
+     "math": "\\frac{B}{A} = \\frac{28{,}30\\,\\text{MeV}}{4} = 7{,}074\\,\\text{MeV}",
+     "f": "g3"
+    },
+    {
+     "answer": "$\\Delta m = 0{,}0304\\,\\text{u}$, $B = 28{,}3\\,\\text{MeV}$, $B/A = 7{,}07\\,\\text{MeV}$.",
+     "f": "g4"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/he4",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64",
+   "notes": "Massavaje on 0,75 % vapaiden hiukkasten massasta: paljon enemmän kuin missään kemiallisessa reaktiossa."
+  },
+  {
+   "type": "ennusta",
+   "id": "iron-predict",
+   "title": "Raudan fuusio",
+   "left": [
+    {
+     "p": "Kuvittele kahden rauta-56-ytimen fuusio yhdeksi, jossa $A = 112$. Vapautuisiko energiaa?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/twofe",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Kyllä: jokainen fuusio vapauttaa energiaa."
+      },
+      {
+       "text": "Ei: tuote on löyhemmin sidottu.",
+       "right": true
+      },
+      {
+       "text": "Kyllä, mutta paljon vähemmän kuin vedyn fuusio."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Käyrä näyttää, miksi.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "curve",
+   "title": "Sidososuus",
+   "left": [
+    {
+     "p": "**Kumpi on lujemmin sidottu: $^{56}\\text{Fe}$ vai $^{235}\\text{U}$?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/curve",
+     "f": false
+    },
+    {
+     "p": "$^{56}\\text{Fe}$: suurempi $B/A$ tarkoittaa lujemmin sidottua ydintä.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Ytimillä, joissa A on noin 112, sidososuus on noin 8,5 MeV."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "q",
+   "title": "Vapautuva energia",
+   "left": [
+    {
+     "p": "**Q-arvo**: yhden reaktion energia.",
+     "f": false
+    },
+    {
+     "math": "Q = (m_\\text{ennen} - m_\\text{jälkeen}) c^2",
+     "f": "g1"
+    },
+    {
+     "p": "Jos **protonien** ja **neutronien** määrät säilyvät:",
+     "f": "g2"
+    },
+    {
+     "math": "Q = B_\\text{jälkeen} - B_\\text{ennen}",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/qbars",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Jos protoni muuttuu neutroniksi, kuten Auringossa, käytä massoja. Myöhemmin Q tarkoittaa myös plasman fuusiovahvistusta: eri suure."
+  },
+  {
+   "type": "vertaa",
+   "id": "two-ways",
+   "title": "Kaksi tietä huipulle",
+   "left": [
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false,
+     "crop": "0 80 600 440"
+    },
+    {
+     "h": "Fuusio",
+     "f": false
+    },
+    {
+     "list": [
+      "D + T: $Q = 17{,}6\\,\\text{MeV}$",
+      "$3{,}5\\,\\text{MeV}$ polttoaineen nukleonia kohti"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false,
+     "crop": "600 80 600 440"
+    },
+    {
+     "h": "Fissio",
+     "f": false
+    },
+    {
+     "list": [
+      "uraani-235: kaikkiaan noin $200\\,\\text{MeV}$",
+      "$0{,}85\\,\\text{MeV}$ polttoaineen nukleonia kohti"
+     ],
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "meitner",
+   "title": "1938: ydin halkeaa",
+   "left": [
+    {
+     "p": "Hahn ja Strassmann löysivät **bariumia** uraanista, jota oli pommitettu neutroneilla.",
+     "f": false
+    },
+    {
+     "p": "**Lise Meitner** ja Otto Frisch selittivät sen: ydin oli haljennut.",
+     "f": "g1"
+    },
+    {
+     "p": "Kaavalla $E = \\Delta m \\cdot c^2$ he arvioivat energiaksi noin $200\\,\\text{MeV}$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/meitner",
+     "f": false,
+     "credit": "Photo: Harris & Ewing, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "Vuoden 1944 kemian Nobel-palkinto annettiin yksin Hahnille, mitä monet tutkijat pitävät epäoikeudenmukaisena. Alkuaine 109, meitnerium, on nimetty hänen mukaansa."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "fig": "kalvo/calc",
+     "f": false
+    },
+    {
+     "p": "**Mikä meni vikaan?** Oikea arvo on $28{,}3\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "Paljaan **protonin** massaa käytettiin kokonaisen heliumatomin kanssa. Käytä arvoa $m_\\text{H} = 1{,}007825\\,\\text{u}$, niin elektronit kumoutuvat.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "star",
+   "title": "Tähden loppu",
+   "left": [
+    {
+     "p": "Massiivinen tähti yhdistää alkuaineita, kunnes sen ydin on enimmäkseen rautaa. **Miksi fuusio loppuu?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/curve-fe",
+     "f": false
+    },
+    {
+     "p": "Rauta on käyrän huipulla: sen fuusio vaatisi energiaa.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Miksi molemmat vapauttavat energiaa?",
+   "left": [
+    {
+     "p": "**Miksi sekä kevyiden ytimien yhdistäminen että raskaiden halkaiseminen voi vapauttaa energiaa?**",
+     "f": false
+    },
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false
+    },
+    {
+     "p": "Molemmat siirtyvät kohti käyrän **huippua**.",
+     "f": "g1"
+    },
+    {
+     "p": "Tuotteet ovat lujemmin sidottuja, joten niiden **massa** on pienempi.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

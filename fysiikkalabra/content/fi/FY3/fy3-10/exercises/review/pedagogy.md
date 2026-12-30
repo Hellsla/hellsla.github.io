@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fcef4760da7dd749
+CONTENT-HASH: b86da5e4be228edf
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+None.
+
 ## Checked
-- Delta: only the feedback of one wrong option of fy3-10-L2-10 changed.
-- The new feedback says the result would be the same for any room, even a cupboard; this still repairs the misconception (volume left out of n = p/RT) and no longer depends on the student's own room size.
-- No number or symbol is left that the lesson does not teach; the Finnish is correct.
-- The option's text and the other options, the solution and the level are unchanged from the earlier PASS. Captures not opened.
+- Delta: intermediate values in L3-04, L3-05 and L1-09 now carry more digits, so a student recomputing each step gets the shown results (12,2868 - 5,3183 = 6,9685; 105,45 mol gives 7,379 m³).
+- Final answers, rounding statements and the steps themselves are unchanged and still follow.
+- The teacher-approved text change in exercises.json was not re-judged.
+- Judged from the packet diff; captures not opened.

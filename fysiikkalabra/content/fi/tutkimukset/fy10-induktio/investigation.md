@@ -10,7 +10,7 @@ Kun magneetti liikkuu käämin lähellä, käämin päiden välille syntyy jänn
 
 ## Tutkimustehtävä
 
-**Selvitettävä:** miten valitsemasi tekijä vaikuttaa jännitepulssiin, joka syntyy, kun magneetti kulkee käämin läpi. Määritä jokaisesta kokeesta pulssin **huippuarvo** $U_\text{max}$ ja ensimmäisen pulssin **pinta-ala** $S$ eli jännitteen ja ajan kuvaajan ja aika-akselin väliin jäävä pinta-ala, ja selvitä, miten kumpikin riippuu tutkimastasi tekijästä.
+**Selvitettävä:** miten valitsemasi tekijä vaikuttaa jännitepulssiin, joka syntyy, kun magneetti kulkee käämin läpi. Magneetin kulkiessa käämin läpi voi syntyä useampi pulssi. Määritä jokaisesta kokeesta ensimmäisen pulssin **huippuarvo** $U_\text{max}$ ja **pinta-ala** $S$ eli jännitteen ja ajan kuvaajan ja aika-akselin väliin jäävä pinta-ala, ja selvitä, miten kumpikin riippuu tutkimastasi tekijästä.
 
 **Päätät itse (osittain ohjattu ja itsenäinen työtapa):** tutkittavan tekijän ja sen arvot, sen, miten pidät muut tekijät vakioina, toistojen määrän, kuvaajien akselit perusteluineen sekä tavan, jolla arvioit tulosten epävarmuuden. Osittain ohjatussa työtavassa valitset tekijän kahdesta vaihtoehdosta ja sivu antaa tukea, itsenäisessä työtavassa valitset ja perustelet kaiken itse. Ohjatussa työtavassa sivu kiinnittää nämä valinnat.
 

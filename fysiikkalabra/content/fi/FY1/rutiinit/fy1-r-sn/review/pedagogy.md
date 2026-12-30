@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9d79209e497bd7e5
+CONTENT-HASH: ee7aadffa02e5030
 
 ## Blocking
-None.
 
 ## Polish
-- `tulo`: Järkevyys-vaihe voisi näyttää arvion luvuin (edellisestä raportista, ei muuttunut; ei estä).
+- `osamaara` — some s (210, 250, 560 m, 22 rows) still end in a zero; t limits the answer to two figures either way, so it does not affect the answer.
+- `tulo`, Järkevyys (carried over) — where the answer equals a bound, "välissä tai yhtä suuri" would remove the doubt.
 
 ## Checked
-Kierros 2 (delta); ylikirjoittaa kierroksen 1 raportin.
-- osamaara/juoksija: t 50-99 s, s 200-399 m, nopeus <= 8 m/s; rakenne ja kuormitus pysyvät samoina.
-- pyorista-3/rata: alue 30,000-99,949; vastaus 100 ei enää tule, ja 3 sn pysyy yksiselitteisenä.
-- "Pidetään kolme ensimmäistä" fi ja fi-easy luettu; en vastaa.
-- Vastauksen rivi "loppunolla ... kuuluu vastaukseen" fi, fi-easy ja en; opettaa taitoa, ei syyllistä.
-- Osamäärän periaate ja vastausrivi: "epätarkimmassa luvussa" fi ja fi-easy; tulossa "tekijässä" on oikein.
-- Uutta ongelmaa ei syntynyt. Hash alussa ja lopussa 9d79209e497bd7e5.
+- Delta: all 300 `osamaara` rows checked by script: no s is a full hundred, answers equal s/t to two figures.
+- t has no full tens; contexts stay balanced (100 walker, runner, cyclist); answers 1,1–12 m/s.
+- Changed template test case (601/51 = 12) is consistent. What is practised is unchanged.

@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ca97d56eea315b06
-Mode: delta
+CONTENT-HASH: 299656ef039a77db
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] fy3-1 L3 1-16 Kaava: the two stacked-fraction rows sit close together; readable, optional more row spacing in the shared style.
+- none
 
 ## Checked
-- Delta: the note "(c: jousen vakio)" became "(c = x/F)". Captures (14:27) are newer than solutions.md (14:19).
-- Opened at 1280 px, solutions open: fy3-1-open-exercises-L3-1280-5 (Kaava of the g_X task, three rows aligned at `=`, note beside row 1) and L3-1280-6 (Sijoitus, Vastaus, Järkevyys below intact).
-- Judged: the note reads as a definition in LaTeX, nothing clipped, layout intact.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-08 principle paragraph; L3-05 task paragraphs.
+- Exercise figures at 390 px: L1-04, L1-09 (four options), L2-08 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

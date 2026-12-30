@@ -1,0 +1,97 @@
+{
+ "title": "Sähkökenttä ja kondensaattori",
+ "calc": {"Q": "150*0.000001*300*1000", "W": "0.5*150*0.000001*300*300", "P": "0.5*150*0.000001*300*300/0.0015/1000"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-sahkokentta/hero", "keys": ["Varaus, voima ja kenttä", "Potentiaali ja kondensaattori", "Komponentit ja turvallisuus"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Millainen on sähkökenttä pisteessä P?", "cols": "c46",
+   "left": [{"p": "Kaksi yhtä suurta positiivista varausta. P on täsmälleen niiden puolivälissä.", "f": false},
+     {"options": [{"text": "Nolla", "right": true}, {"text": "Osoittaa oikealle"}, {"text": "Osoittaa vasemmalle"}], "f": false},
+     {"p": "**Nolla:** kummankin varauksen kenttä on yhtä voimakas ja ne osoittavat vastakkaisiin suuntiin."}],
+   "right": [{"fig": "kalvo/kaksi", "f": false}],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kentät lasketaan yhteen vektoreina."},
+
+  {"type": "muistiinpano", "id": "kentta", "title": "Varaus, voima ja kenttä", "cols": "c46",
+   "left": [{"math": "F_E = k\\,\\frac{Q_1 Q_2}{r^2}", "main": true},
+     {"math": "\\overline{F}_E = Q\\overline{E}", "main": true, "f": "k"},
+     {"symbols": [["$Q$", "varaus ($\\text{C}$)"], ["$Q_1$, $Q_2$", "varausten suuruudet ($\\text{C}$)"], ["$r$", "etäisyys ($\\text{m}$)"], ["$E$", "kentän voimakkuus ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
+     {"p": "**Positiiviseen** varaukseen voima osoittaa kentän suuntaan, **negatiiviseen** kenttää vastaan."}],
+   "right": [{"fig": "kalvo/voima", "f": false}]},
+
+  {"type": "muistiinpano", "id": "potentiaali", "title": "Potentiaali ja energia", "cols": "c46",
+   "left": [{"math": "W = QU", "main": true},
+     {"math": "U = Ed", "f": "u"},
+     {"p": "$U = Ed$ pätee vain homogeenisessa kentässä, esimerkiksi yhdensuuntaisten levyjen välissä.", "f": "u"},
+     {"h": "Levosta lähtevä hiukkanen"},
+     {"math": "\\tfrac{1}{2}mv^2 = |Q|\\,U", "main": true}],
+   "right": [{"fig": "kalvo/levyt", "f": false}]},
+
+  {"type": "teoria", "id": "kondensaattori", "title": "Kondensaattori", "cols": "c46",
+   "left": [{"math": "Q = CU, \\quad W = \\tfrac{1}{2}CU^2", "main": true, "f": false},
+     {"math": "C = \\varepsilon_0 \\varepsilon_\\text{r}\\frac{A}{d}"},
+     {"p": "**Kytketty** lähteeseen: jännite pysyy."},
+     {"p": "**Irrotettu:** varaus pysyy."},
+     {"p": "Läpilyönti, kun $E$ ylittää eristeen lujuuden: $U_\\text{max} = E_\\text{max} d$."}],
+   "right": [{"fig": "kalvo/konde", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Levyt erilleen: mitä tapahtuu jännitteelle?", "sim": "fy6-13", "poster": "fy9-sahkokentta/hero", "notes": "Vertaa kytkettyä ja irrotettua lähdettä. Kysy ensin, pysyykö varaus vai jännite vakiona, ja muuta sitten etäisyyttä."},
+
+  {"type": "teoria", "id": "komponentit", "title": "Komponentit ja turvallisuus", "cols": "c46",
+   "left": [{"p": "**LED** johtaa päästösuuntaan, ja sen jännite $U_\\text{D}$ pysyy lähes samana.", "f": false},
+     {"math": "R = \\frac{U - U_\\text{D}}{I}", "main": true},
+     {"p": "**Sulake** suojaa johtoa, **vikavirtasuoja** ihmistä."},
+     {"p": "Vaara syntyy kehon kautta kulkevasta virrasta, jonka ajaa kahden kohdan välinen jännite: $I = \\tfrac{U}{R}$."}],
+   "right": [{"fig": "fy9-sahkokentta/etuvastus", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Kysy ensin luokalta: mikä tehtävän sana tai kuva kertoo lain?"},
+
+  {"type": "pohdi", "id": "virhe-suunta", "title": "Virhe 1: onko voima aina kentän suuntainen?", "cols": "c46",
+   "left": [{"p": "Kenttä osoittaa oikealle. Mihin suuntaan voima osoittaa negatiiviseen varaukseen?", "f": false},
+     {"p": "**Vasemmalle.** $\\overline{F} = Q\\overline{E}$, ja $Q$ on negatiivinen.", "f": "x"},
+     {"p": "Kenttäviivat näyttävät voiman suunnan vain positiiviselle varaukselle."}],
+   "right": [{"fig": "kalvo/voima-q", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-nelio", "title": "Virhe 2: kolminkertainen etäisyys", "cols": "c46",
+   "left": [{"p": "Varausten etäisyys kolminkertaistetaan. Kuinka suuri voima on?", "f": false},
+     {"p": "**Yhdeksäsosa** alkuperäisestä, koska $F \\propto \\tfrac{1}{r^2}$.", "f": "x"},
+     {"p": "Kuvaajassa $2r$ antaa neljäsosan voimasta."}],
+   "right": [{"fig": "kalvo/nelio", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-energia", "title": "Virhe 3: kondensaattorin energia ei ole $QU$", "cols": "c46",
+   "left": [{"p": "Lähde siirtää varauksen $Q$ jännitteellä $U$. Miksi kondensaattorin energia on vain puolet?", "f": false},
+     {"math": "W = \\tfrac{1}{2}QU", "main": true, "f": "x"},
+     {"p": "Jännite kasvaa latauksen aikana nollasta arvoon $U$, joten energia on **kolmion** pinta-ala."},
+     {"p": "Toinen puoli muuttuu johtimien sisäenergiaksi."}],
+   "right": [{"fig": "kalvo/pinta", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Kameran salama", "cols": "c46",
+   "left": [{"p": "Salamalaitteen kondensaattorin kapasitanssi on $150\\,\\mu\\text{F}$, ja se on ladattu jännitteeseen $300\\,\\text{V}$. Salamassa kondensaattori purkautuu $1{,}5$ millisekunnissa.", "f": false},
+     {"p": "**a)** Kuinka suuri varaus ja energia kondensaattorissa on?", "f": false},
+     {"p": "**b)** Kuinka suuri on purkauksen keskimääräinen teho?", "f": false}],
+   "right": [{"fig": "kalvo/salama", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: kameran salama", "cols": "c64",
+   "left": [{"h": "a) Kondensaattorilaki ja energia"},
+     {"math": "Q = CU = 150 \\cdot 10^{-6}\\,\\text{F} \\cdot 300\\,\\text{V} = {n:Q:2}\\,\\text{mC}"},
+     {"math": "W = \\tfrac{1}{2}CU^2 = \\tfrac{1}{2} \\cdot 150 \\cdot 10^{-6}\\,\\text{F} \\cdot (300\\,\\text{V})^2 \\approx {n:W:2}\\,\\text{J}"},
+     {"h": "b) Teho on energia jaettuna ajalla"},
+     {"math": "P = \\frac{W}{t} = \\frac{{n:W:3}\\,\\text{J}}{1{,}5 \\cdot 10^{-3}\\,\\text{s}} = {n:P:2}\\,\\text{kW}", "main": true},
+     {"answer": "$Q = {n:Q:2}\\,\\text{mC}$, $W \\approx {n:W:2}\\,\\text{J}$ ja $P \\approx {n:P:2}\\,\\text{kW}$"}],
+   "right": [{"fig": "kalvo/salama", "f": false}],
+   "notes": "Järkevyys: pieni energia, mutta lyhyt aika tekee tehosta suuren."},
+
+  {"type": "pohdi", "id": "kipina", "title": "Miksi tuhansien volttien kipinä vain nipistää?", "cols": "c46",
+   "left": [{"p": "Ovenkahvan kipinä on noin $3\\,\\text{mm}$ pitkä. Ilman läpilyöntilujuus on noin $3\\,\\text{MV/m}$. Mitä päättelet?", "f": false},
+     {"p": "**Jännite** on noin $U = Ed \\approx 9\\,\\text{kV}$, kun ilmavälin kenttä arvioidaan homogeeniseksi."},
+     {"p": "**Varaus** on pieni, koska keho on pieni kondensaattori ($C$ noin $100\\,\\text{pF}$): $Q \\approx 0{,}9\\,\\mu\\text{C}$, $W \\approx 4\\,\\text{mJ}$."},
+     {"p": "Vaarallinen virta kuljettaisi kehon läpi paljon enemmän varausta."}],
+   "right": [{"fig": "kalvo/kipina", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["**Voima:** $F = QE$, suunta varauksen merkistä.", "**Energia:** $W = QU$, levosta $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Kondensaattori:** kytketty $U$, irrotettu $Q$ pysyy.", "Levyjen välissä kenttä on homogeeninen.", "$U = Ed$ vain homogeenisessa kentässä."]}],
+   "right": [{"fig": "kalvo/konde", "f": false}]}
+ ]
+}

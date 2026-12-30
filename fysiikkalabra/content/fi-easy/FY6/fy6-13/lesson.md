@@ -60,7 +60,7 @@ Ladattu kondensaattori voi toimia jännitelähteenä. Jos se kytketään esimerk
 <figure class="unit-photo"><img src="pics/fy6/film-capacitor.webp" alt="Harmaa laatikon muotoinen osa piirilevyllä. Kyljessä lukee esimerkiksi 0,1 µF ja 275 VAC."><figcaption>Kondensaattori, jonka kapasitanssi on $0{,}1\,\mu\text{F}$. Eristeenä on ohut muovikalvo. Kondensaattoria saa käyttää enintään $275\,\text{V}$:n vaihtojännitteellä.</figcaption></figure>
 
 ### Kapasitanssi kertoo, kuinka paljon varausta jännite tuo
-Kun kondensaattorin jännite kaksinkertaistuu, kenttä levyjen välissä kaksinkertaistuu. Siihen tarvitaan kaksinkertainen varaus. Varaus on siis suoraan verrannollinen jännitteeseen. Verrannollinen tarkoittaa, että kun toinen suure kaksinkertaistuu, myös toinen kaksinkertaistuu. Varauksen ja jännitteen suhde on kondensaattorin **kapasitanssi**. Se kertoo, kuinka paljon varausta kondensaattoriin tulee jännitettä kohti. Kapasitanssi riippuu vain kondensaattorin rakenteesta. Rakenne tarkoittaa levyjen pinta-alaa $A$, levyjen etäisyyttä $d$ ja eristettä. Suuremmille levyille mahtuu enemmän varausta samalla kentällä. Kun levyt ovat lähempänä toisiaan, sama jännite tuottaa voimakkaamman kentän $E = \tfrac{U}{d}$. Voimakkaampi kenttä vaatii levyille enemmän varausta. Kapasitanssi ei riipu jännitteestä eikä varauksesta.
+Kun kondensaattorin jännite kaksinkertaistuu, kenttä levyjen välissä kaksinkertaistuu. Siihen tarvitaan kaksinkertainen varaus. Varaus on siis suoraan verrannollinen jännitteeseen. Suoraan verrannollinen tarkoittaa, että kun toinen suure kaksinkertaistuu, myös toinen kaksinkertaistuu. Varauksen ja jännitteen suhde on kondensaattorin **kapasitanssi**. Se kertoo, kuinka paljon varausta kondensaattoriin tulee jännitettä kohti. Kapasitanssi riippuu vain kondensaattorin rakenteesta. Rakenne tarkoittaa levyjen pinta-alaa $A$, levyjen etäisyyttä $d$ ja eristettä. Suuremmille levyille mahtuu enemmän varausta samalla kentällä. Kun levyt ovat lähempänä toisiaan, sama jännite tuottaa voimakkaamman kentän $E = \tfrac{U}{d}$. Voimakkaampi kenttä vaatii levyille enemmän varausta. Kapasitanssi ei riipu jännitteestä eikä varauksesta.
 
 ### Eriste kasvattaa kapasitanssia
 Eristeessä varaukset eivät pääse liikkumaan vapaasti. Sähkökenttä kuitenkin siirtää molekyylien elektroneja hieman kohti positiivista levyä. Eriste **polarisoituu** eli sen pinnoille syntyy varaukset. Positiivista levyä vasten olevalle pinnalle tulee negatiivista varausta. Vastakkaiselle pinnalle tulee positiivista varausta. Nämä varaukset heikentävät levyjen kenttää. Kun levyillä on sama varaus, kenttä on eristeen sisällä heikompi kuin ilmassa. Siksi myös jännite on pienempi. Kapasitanssi on silloin suurempi.
@@ -82,14 +82,14 @@ Eristeen pinnoille syntyy polarisaation vuoksi varauksia. Levyä vasten on levyn
 ```
 
 ### Energia on sähkökentässä
-Varauksen siirtäminen levystä toiseen vaatii työtä. Positiivinen levy vetää elektroneja puoleensa, ja negatiivinen levy hylkii niitä. Tämä työ varastoituu levyjen väliseen sähkökenttään energiaksi. Kun kondensaattori purkautuu, se luovuttaa energian takaisin. Salamalaitteen paristot jaksavat antaa vain pientä tehoa, joten kondensaattorin lataaminen kestää sekunteja. Salamaputken läpi kondensaattori purkautuu millisekunnissa. Silloin sama energia vapautuu tuhansia kertoja suuremmalla teholla.
+Varauksen siirtäminen levystä toiseen vaatii työtä. Positiivinen levy vetää elektroneja puoleensa, ja negatiivinen levy hylkii niitä. Tämä työ varastoituu levyjen väliseen sähkökenttään energiaksi. Kun kondensaattori purkautuu, se luovuttaa energian takaisin. Salamalaitteen paristot jaksavat antaa vain pientä tehoa. Kameran elektroniikka nostaa paristojen jännitteen. Se lataa kondensaattorin hitaasti $300\,\text{V}$:iin. Siksi lataaminen kestää sekunteja. Salamaputken läpi kondensaattori purkautuu millisekunnissa. Silloin sama energia vapautuu tuhansia kertoja suuremmalla teholla.
 
-<figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="Sähköasema ylhäältä. Aidatulla alueella on telineissä kondensaattoreita ja eristimiä."><figcaption>Sähköaseman kondensaattoreita. Niissä on suuri jännite, joten eristeen pitää kestää voimakas sähkökenttä. Alue on aidattu. Ladattu kondensaattori voi olla vaarallinen, vaikka se on irrotettu verkosta.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="Sähköasema ylhäältä. Aidatulla alueella on telineissä kondensaattoreita ja eristimiä."><figcaption>Sähköaseman kondensaattoreita. Niissä on suuri jännite, joten eristeen pitää kestää voimakas sähkökenttä. Alue on aidattu, koska ladattu kondensaattori voi olla vaarallinen, vaikka se on irrotettu verkosta.</figcaption></figure>
 
 ### Läpilyöntilujuus
-Jokainen eriste kestää vain tietyn suuruisen sähkökentän. Eristeen **läpilyöntilujuus** $E_\text{max}$ on suurin kenttä, jonka eriste kestää. Kun kenttä ylittää sen, eristeen molekyyleistä irtoaa elektroneja. Eriste alkaa johtaa, ja levyjen välillä purkautuu kipinä. Kondensaattori voi silloin vaurioitua pysyvästi. Siksi jokaiseen kondensaattoriin on merkitty suurin sallittu jännite. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Salama on ilman läpilyönti suuressa mittakaavassa.
+Jokainen eriste kestää vain tietyn suuruisen sähkökentän. Eristeen **läpilyöntilujuus** $E_\text{max}$ (MAFY-taulukossa läpilyöntikestävyys) on suurin kenttä, jonka eriste kestää. Kun kenttä ylittää sen, eristeen molekyyleistä irtoaa elektroneja. Eriste alkaa johtaa, ja levyjen välillä purkautuu kipinä. Kondensaattori voi silloin vaurioitua pysyvästi. Siksi jokaiseen kondensaattoriin on merkitty suurin sallittu jännite. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Salama on ilman läpilyönti suuressa mittakaavassa.
 
-Suuri kondensaattori voi säilyttää vaarallisen jännitteen pitkään sen jälkeen, kun laite on irrotettu sähköverkosta. Esimerkiksi mikroaaltouunin ja salamalaitteen kondensaattorit voivat antaa sähköiskun. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu.
+Suuri kondensaattori voi säilyttää vaarallisen jännitteen pitkään sen jälkeen, kun laite on irrotettu sähköverkosta. Esimerkiksi mikroaaltouunin ja salamalaitteen kondensaattorit voivat antaa sähköiskun. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu. Purkamisen tekee ammattilainen, joka varmistaa mittaamalla, ettei jännitettä ole.
 
 ## Kaava: Kapasitanssi ja kondensaattorin energia
 Kondensaattorin kapasitanssi on varauksen ja jännitteen suhde:
@@ -236,7 +236,7 @@ Kysytään energiaa $W$ ja keskimääräistä tehoa $P$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$. Tulos on sama. Oletetaan, että kondensaattoriin siirtyy noin $2\,\text{W}$. Silloin lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$. Se on yli kolmetuhatta kertaa kauemmin kuin välähdys. Tämä vastaa alun kysymykseen.
+**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$. Tulos on sama. Oletetaan, että kondensaattoria ladataan enintään noin $2\,\text{W}$:n teholla. Silloin lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$. Se on yli kolmetuhatta kertaa kauemmin kuin välähdys. Tämä vastaa alun kysymykseen.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että ladattu kondensaattori on kokonaisuutena sähköisesti varattu. Ladatun kondensaattorin levyillä on kuitenkin yhtä suuret vastakkaismerkkiset varaukset $+Q$ ja $-Q$. Latauksessa lähde vain siirtää varausta levystä toiseen. Siksi kondensaattorin kokonaisvaraus on nolla. Kondensaattoriin on kuitenkin varastoitunut energiaa. Energia on levyjen välisessä sähkökentässä.
@@ -245,7 +245,7 @@ Toinen virhe on ajatella, että virta kulkee kondensaattorin läpi. Levyjen väl
 
 ## Tiivistelmä
 - Kondensaattorissa on kaksi johdelevyä, joiden välissä on eriste. Ladattaessa levyjen varaukset ovat $+Q$ ja $-Q$. Levyjen välissä on homogeeninen kenttä $E = \tfrac{U}{d}$.
-- Latauksessa ja purkautumisessa virta on suurin alussa ja pienenee vähitellen nollaan. Kondensaattorin jännite muuttuu yhä hitaammin.
+- Kun kondensaattoria ladataan vakiojännitelähteestä vastuksen kautta tai puretaan vastuksen kautta, virta on suurin alussa ja pienenee vähitellen nollaan. Kondensaattorin jännite muuttuu yhä hitaammin.
 - Kapasitanssi on $C = \tfrac{Q}{U}$, yksikkö faradi. Levykondensaattorille $C = \tfrac{\varepsilon_0 \varepsilon_\text{r} A}{d}$. Suuret levyt, pieni etäisyys ja eriste kasvattavat kapasitanssia.
 - Kondensaattorin energia on $W = \tfrac{1}{2} Q U = \tfrac{1}{2} C U^2$, ja se on levyjen välisessä sähkökentässä.
 - Eriste kestää kentän, joka on enintään sen läpilyöntilujuus $E_\text{max}$. Siksi suurin sallittu jännite on $U_\text{max} = E_\text{max} d$. Suuri kondensaattori voi olla vaarallinen myös irrotetussa laitteessa.

@@ -83,7 +83,7 @@ def superposition():
         f.travel(-lam, SWING, clip=win)                                # the reflected wave (violet) moves left
         poly(f, run(lambda s: -amp * math.sin(wt - k * s), x0, x1 + lam, -lam), REF, 3, "2 5"); f.end()
         d = "M" + " L".join(f"{n(x0 + (x1 - x0) * i / 200)},{n(yc - 2 * amp * math.sin(k * (x1 - (x0 + (x1 - x0) * i / 200))))}" for i in range(201))
-        swing(f, d, yc, math.cos(wt), lambda t: math.cos(ph(t)), WAVE, 3.5, f"fa-fy513-sup-{yc}")   # the sum swings in place
+        swing(f, d, yc, max(math.cos(wt), 0.01), lambda t: math.cos(ph(t)), WAVE, 3.5, f"fa-fy513-sup-{yc}")   # the sum swings in place
         for m in range(5): f.circle(x1 - m * lam / 2, yc, 5.5, INK, WHITE, 1.5)
         f.motion([(0, 0, 0, 0, 0), (1, 0, 0, 0, 0)], SWING)             # the row's time label is wrong while it plays
         f.tex(16, yc, lab, "start"); f.end()
@@ -166,6 +166,7 @@ def pipes():
     f.tex(300, 234, r"\text{toinen pää suljettu}", "middle", w=260)
     pipe(294, lambda u: math.cos(math.pi * u / 2), True, (1.0,), r"f_1", r"L = \tfrac{\lambda}{4}")
     pipe(370, lambda u: math.cos(3 * math.pi * u / 2), True, (1 / 3, 1.0), r"f_3", r"L = \tfrac{3\lambda}{4}")
+    f.tex(300, 13, r"\text{ilman siirtymä}", "middle", WAVE, w=260)   # last: the ASETTELU.tsv shifts count the labels
     return f.svg()
 
 
@@ -190,7 +191,7 @@ def task_string():
     for m in range(5): f.circle(x0 + (x1 - x0) * m / 4, yc, 5.5, INK, WHITE, 1.5)
     # ruler
     ry = 196
-    f.rect(x0 - 16, ry - 4, x1 - x0 + 32, 34, SAND_LIGHT, INK, 2, 3)
+    f.rect(x0 - 16, ry - 4, x1 - x0 + 44, 42, SAND_LIGHT, INK, 2, 3)
     per = (x1 - x0) / 1.20
     for i in range(13):
         x = x0 + per * 0.1 * i
@@ -199,7 +200,7 @@ def task_string():
         f.tex(x0 + per * v, ry + 22, s, "middle", size=20)
     for v, s in ((0.2, "0{,}20"), (0.6, "0{,}60"), (1.0, "1{,}00")):
         f.tex(x0 + per * v, ry + 22, s, "middle", size=20)
-    f.tex(x1 + 26, 248, r"x\ (\text{m})", "end", size=20)
+    f.tex(x1 - 4, 252, r"x\ (\text{m})", "end", size=20)
     return f.svg()
 
 

@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 20afa8fd994ce257
+CONTENT-HASH: 645cc889fd4affe4
 
 ## Blocking
+None.
 
 ## Polish
-- lessons/FY2/fy2-6/figures.py:195 (opt-nuclear) — the icon has a cooling tower, but Finland's plants (Olkiluoto, Loviisa) are cooled by seawater and have none; as a generic symbol of a nuclear plant it is a fair simplification (C), and the plume is correctly called water vapour, not smoke. A dome-and-shore icon would match the lesson's Olkiluoto photo better; optional.
-- lessons/FY2/fy2-6/figures.py:207 (opt-fossil) — labelled "polttovoimala" for the option "Fossiiliset polttoaineet"; the fuel heap could equally be peat or wood chips. The option text names the fuel, so no wrong picture is left (C).
+- inquiry.json:266 (siirto) — "kolme merkitsevää numeroa kuten tehossa 1600 MW": 1600 does not show three figures (guardrails: trailing zeros of an integer usually do not count) — answer 14 TWh with two figures, or give another reason for the third figure.
+- inquiry.json:386 (tarkistus-3) — the criterion requires an environmental effect of both, but the prompt names the environment only as one example of the three criteria — ask for it in the prompt, or drop "kummastakin" as a requirement. The Finnish version has the same mismatch.
 
 ## Checked
-- Hash identical at start and end.
-- Diff: only `layout: figures` and one `figure` per option in Ennuste (eniten sähköä) and Käsite 1 (säätövoima); option texts, correct flags and feedback unchanged, so exactly one correct option each as before (nuclear about 31 TWh; hydro as the regulating plant).
-- opt-hydro: reservoir behind the dam at a higher level, flow through the dam to the powerhouse, tailwater lower: shows the head of falling water, the mechanism the glossary and feedback name.
-- opt-wind: two three-bladed turbines on towers; nothing implies power or share.
-- opt-nuclear: reactor building with dome plus cooling tower with white vapour, distinct from the fossil plant's dark smoke: no emissions misconception.
-- opt-fossil: building, fuel heap, chimneys with dark smoke: consistent with combustion and CO2 from carbon-containing fuel.
-- opt-solar: tilted panels and the Sun; the picture only names the option, the feedback still says there is no sunlight on a frosty evening, so the Sun in the icon does not support the wrong claim beyond the option text itself.
-- No picture carries a size, number, share or verdict that could reveal or contradict an answer (figures.py notes "safe" for each).
-- Alt texts and labels in this language describe the same drawings and say nothing physically wrong.
-- No new numbers, formulas or units; lesson-answers.py unchanged.
+- Full review: lesson.md, inquiry.json, exit-ticket.json, lesson-answers.py; the exercise set was not judged.
+- Recomputed with own formulas: 36 GWh; 2.30 GW (8784 h); 320; 7.3 GW and mistakes 8.4, 11.6, 0.6; example 1598 kW, 0.32, 43.8 GWh; 14.0 TWh (17.5 %); 8.76 GWh; 122 640 "GW", about 36 times the world's mean power. All agree with the texts and lesson-answers.py.
+- Production table sums to 79.9 TWh; nuclear 39 %, wind 25 %, fossil and peat 4 %. The statistics were not compared with the source.
+- Figures looked at in the 390 px captures. Bars: 10.5 units per TWh, right for all six. Power axis: points at the right place on the logarithmic scale.
+- Wind-year figure: areas above and below the mean line agree within 0.2 %; mean of the curve 1.50 MW.
+- Conversion-chain figure: solar has no generator, every plant loses heat: right.
+- Changed theory: supply must cover consumption, export and losses; frequency falls below 50 Hz in a shortage; capacity factor; P is the mean power when the power varies: right.
+- One correct option in every choice item; distractors, feedback, model answers and exit ticket agree with the theory.
+- Hash the same at the start and at the end.

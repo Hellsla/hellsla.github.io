@@ -15,7 +15,7 @@
     "**Formula.** $k=\\dfrac{s_2-s_1}{t_2-t_1}$",
     "**Conversions.** None needed: the values are already in $\\text{m}$ and $\\text{s}$.",
     "**Substitution.** $k=\\dfrac{ {{s2}}\\,\\text{m}-{{s1}}\\,\\text{m} }{ {{t2}}\\,\\text{s}-{{t1}}\\,\\text{s} }$",
-    "**Answer.** $k={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $k={{a}}\\,\\text{m/s}$. The difference $t_2-t_1$ has only {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{m/s}$ times $t_2-t_1$ must roughly give the difference $s_2-s_1$."
    ]
   },
@@ -49,7 +49,7 @@
     "**Formula.** $k=\\dfrac{T_2-T_1}{t_2-t_1}$",
     "**Conversions.** None needed: the values are already in $\\text{K}$ and $\\text{min}$.",
     "**Substitution.** $k=\\dfrac{ {{tl2}}\\,\\text{K}-{{tl1}}\\,\\text{K} }{ {{t2}}\\,\\text{min}-{{t1}}\\,\\text{min} }$",
-    "**Answer.** $k={{a}}\\,\\text{K/min}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $k={{a}}\\,\\text{K/min}$. The difference $T_2-T_1$ has only {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{K/min}$ times $t_2-t_1$ must roughly give the difference $T_2-T_1$."
    ]
   }

@@ -1,0 +1,17 @@
+# Hakusynonyymit (työjono 86.1, B 409 päätös 14). Käsin ylläpidetty poikkeuslista, pieni: muu taivutus ja astevaihtelu hoituvat säännöillä (scripts/haku.py).
+# Sarakkeet (tab): kieli (fi, en tai *), hakusana, vastineet pilkulla. Yksisuuntainen: kirjoita molemmat suunnat tarvittaessa.
+# Vastine on hakusana, jolla indeksistä haetaan sen sijaan, että sana haettaisiin sellaisenaan; yhden merkin tunnus (ρ) käy vastineena sellaisenaan.
+# Hakusana ei ole yhden merkin tunnus: tunnushaku osuu vain tunnuksiin (F ja f erikseen), ei suureen nimeen.
+fi	vauhti	nopeus
+fi	nopeus	vauhti
+fi	painovoima	paino
+fi	paino	painovoima
+fi	lämpömäärä	lämpö
+fi	lämpöenergia	lämpö
+fi	lämmin	lämpötila
+fi	sähkövirta	virta
+fi	kiihtyvyys	a
+fi	tiheys	ρ
+en	speed	velocity
+en	velocity	speed
+fi	kulmanopeus	ympyräliike

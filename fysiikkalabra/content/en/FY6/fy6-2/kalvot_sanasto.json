@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["ammeter"], ["voltmeter"], ["measuring-range"], ["error-limit"]],
+    "yleismittari": [["multimeter"], ["voltage", "right2"], ["electric-current-sahkovirta", "right2"]],
+    "ennuste1": [["ammeter"]],
+    "koe1": [["ammeter"]],
+    "kytkenta": [["ammeter"], ["in-series"], ["voltmeter", "left2"], ["in-parallel", "left2"]],
+    "johdot": [["voltmeter"], ["terminal"]],
+    "ennuste2": [["ammeter"], ["short-circuit", "left3"]],
+    "ennuste3": [["voltmeter"], ["in-series"], ["resistance"], ["voltage"]],
+    "koe2": [["voltmeter"], ["in-parallel"], ["in-series"]],
+    "resistanssi": [["resistance"], ["ammeter"], ["voltmeter", "left2"]],
+    "alue": [["measuring-range", "right1"]],
+    "virheraja": [["error-limit"], ["reading", "left3"], ["resolution", "left3"]],
+    "osat": [["error-limit"], ["reading"], ["resolution"]],
+    "esim": [["voltage"], ["error-limit"], ["reading"], ["measuring-range"]],
+    "ratk": [["error-limit", "left4"], ["measuring-range", "left5"]],
+    "suuri": [["reading"], ["error-limit"]]
+  }
+}

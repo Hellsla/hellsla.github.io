@@ -59,16 +59,16 @@
       "choices": [
         {
           "text": "Osuus kasvaa, koska fotoneilla on nyt kaksi reittiä samaan kohtaan.",
-          "feedback": "Mallin arvot kumoavat tämän: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa vain $3$ ($0{,}3\\,\\%$). Kuulamallissakaan osuus ei kasvaisi: kun fotoneja lähetetään yhtä monta, jakauma olisi kahden yhden raon kuvion summa, ja osuus pysyisi samana kuin yhden raon kanssa. Kohdassa $x_0 = 1{,}0\\,\\text{mm}$ kahdesta raosta tulevat aallot heikentävät toisiaan."
+          "feedback": "Mallissa käy toisin: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa vain $3$ ($0{,}3\\,\\%$). Kuulamallissakaan osuus ei kasvaisi: kun fotoneja lähetetään yhtä monta, jakauma olisi kahden yhden raon kuvion summa, ja osuus pysyisi samana kuin yhden raon kanssa. Kohdassa $x_0 = 1{,}0\\,\\text{mm}$ kahdesta raosta tulevat aallot heikentävät toisiaan."
         },
         {
           "text": "Osuus pysyy samana, koska kukin fotoni kulkee vain yhden raon kautta.",
-          "feedback": "Mallin arvot kumoavat tämän: osuus putosi $4{,}3\\,\\%$:sta $0{,}3\\,\\%$:iin, kun toinen rako avattiin. Jokaista fotonia koskee siis se, että molemmat raot ovat auki: sen aalto kulkee kummankin raon kautta ja heikkenee tässä kohdassa."
+          "feedback": "Mallissa käy toisin: osuus putosi $4{,}3\\,\\%$:sta $0{,}3\\,\\%$:iin, kun toinen rako avattiin. Jokaista fotonia koskee siis se, että molemmat raot ovat auki: sen aalto kulkee kummankin raon kautta ja heikkenee tässä kohdassa."
         },
         {
           "text": "Osuus pienenee lähes nollaan, koska kahden raon aallot heikentävät toisiaan.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa $3$ ($0{,}3\\,\\%$). Kohta $x_0 = 1{,}0\\,\\text{mm}$ on tumma raita: rakojen matkaero on siinä puolikas aallonpituus. Toisen raon avaaminen vähentää osumia, mitä kuulamalli ei selitä."
+          "feedback": "Mallissa käy juuri näin: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa $3$ ($0{,}3\\,\\%$). Kohta $x_0 = 1{,}0\\,\\text{mm}$ on tumma raita: rakojen matkaero on siinä puolikas aallonpituus. Toisen raon avaaminen vähentää osumia, mitä kuulamalli ei selitä."
         }
       ]
     },
@@ -88,23 +88,23 @@
         {
           "text": "Raidat säilyvät ennallaan, koska ilmaisin vain havaitsee elektronin.",
           "figure": "fy8-4/opt-raidat",
-          "feedback": "Mallin arvot kumoavat tämän: kun reitti mitattiin, laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta, kun ilman mittausta osui $3$. Tumma raita katosi. Kun reitti tiedetään, kahden raon aallot eivät enää interferoi."
+          "feedback": "Mallissa käy toisin: kun reitti mitattiin, laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta, kun ilman mittausta osui $3$. Tumma raita katosi. Kun reitti tiedetään, kahden raon aallot eivät enää interferoi."
         },
         {
           "text": "Raidat häviävät, ja osumat jakautuvat kuin kahden yhden raon kuvion summa.",
           "figure": "fy8-4/opt-leveahuippu",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta ($4{,}3\\,\\%$), samoin kuin yhden raon kanssa, ja ilman mittausta $3$ ($0{,}3\\,\\%$). Kun tiedetään, kumman raon kautta elektroni kulki, interferenssiä ei ole."
+          "feedback": "Mallissa käy juuri näin: kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta ($4{,}3\\,\\%$), samoin kuin yhden raon kanssa, ja ilman mittausta $3$ ($0{,}3\\,\\%$). Kun tiedetään, kumman raon kautta elektroni kulki, interferenssiä ei ole."
         },
         {
           "text": "Osumat kasautuvat kahdeksi kapeaksi viivaksi rakojen kohdalle varjostimella.",
           "figure": "fy8-4/opt-kaksiviivaa",
-          "feedback": "Mallin arvot kumoavat tämän: jakauma on leveä yksi huippu, kuten yhden raon kuviossa, ja laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta. Kapea rako levittää aallon laajalle alueelle, joten rakojen terävät varjot eivät synny."
+          "feedback": "Mallissa käy toisin: jakauma on leveä yksi huippu, kuten yhden raon kuviossa, ja laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta. Kapea rako levittää aallon laajalle alueelle, joten rakojen terävät varjot eivät synny."
         },
         {
           "text": "Raidat himmenevät mutta jäävät näkyviin, koska ilmaisin häiritsee elektroneja vain vähän.",
           "figure": "fy8-4/opt-matalaraidat",
-          "feedback": "Mallin arvot kumoavat tämän: jos raidat vain himmenisivät, tumman raidan kohtaan ($x_0 = 1{,}0\\,\\text{mm}$) osuisi yhä selvästi vähemmän elektroneja kuin kirkkaaseen raitaan. Kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta, kuten yhden raon kuviossa, eikä tummaa raitaa enää ollut. Kun reitti tiedetään, interferenssiä ei ole lainkaan."
+          "feedback": "Mallissa käy toisin: jos raidat vain himmenisivät, tumman raidan kohtaan ($x_0 = 1{,}0\\,\\text{mm}$) osuisi yhä selvästi vähemmän elektroneja kuin kirkkaaseen raitaan. Kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta, kuten yhden raon kuviossa, eikä tummaa raitaa enää ollut. Kun reitti tiedetään, interferenssiä ei ole lainkaan."
         }
       ]
     },

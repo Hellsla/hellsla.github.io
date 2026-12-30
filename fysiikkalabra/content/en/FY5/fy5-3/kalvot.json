@@ -1,0 +1,411 @@
+{
+ "title": "Circular path: period and speed",
+ "calc": {
+  "rum_r": "0.46/2",
+  "wheel_r": "30/2",
+  "wheel_T": "2*pi*30/2/0.45",
+  "wheel_C": "2*pi*30/2",
+  "wheel_min": "2*pi*30/2/0.45/60",
+  "half_v4": "2*pi*2/4",
+  "half_v2": "2*pi*2/2"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY5 · chapter 3",
+   "fig": "kalvo/title",
+   "keys": [
+    "Velocity along the **tangent** of the path",
+    "Period $T$ and frequency $f$",
+    "Speed $v$"
+   ],
+   "notes": "Reveal the arrows one at a time: velocity, force, acceleration. Ask first each time which way the arrow points."
+  },
+  {
+   "type": "kokeile",
+   "id": "kiekko",
+   "title": "A puck on a string on ice",
+   "poster": "fy5-3/release",
+   "notes": "Start. Do not cut the string yet: the prediction is on the next slide. Ask what happens to the velocity arrow as the puck goes round: its length stays the same, its direction changes. Change the radius and the period."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The string breaks. Which way does the puck go?",
+   "left": [
+    {
+     "p": "The puck circles anticlockwise, and the string breaks at the marked point.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy5-3/opt-radial"
+      },
+      {
+       "fig": "fy5-3/opt-curve"
+      },
+      {
+       "fig": "fy5-3/opt-tangent",
+       "right": true
+      },
+      {
+       "fig": "fy5-3/opt-between"
+      }
+     ],
+     "crop": "60 35 440 390",
+     "thick": true,
+     "f": false
+    },
+    {
+     "p": "**C:** straight along the tangent of the path. No force pushes the puck outwards."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. Then compare with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "katkaise",
+   "title": "Try the simulation",
+   "poster": "fy5-3/release",
+   "notes": "Cut the string at different points. Show the angle $\\alpha$ and the speed after release."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ympyraliike",
+   "title": "Uniform circular motion",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**The path is a circle** and **the speed stays the same**.",
+     "f": false
+    },
+    {
+     "p": "The velocity $\\qv{\\overline{v}}$ is at every moment along the **tangent** of the path."
+    },
+    {
+     "math": "|\\qv{\\overline{v}_1}| = |\\qv{\\overline{v}_2}|, \\quad \\qv{\\overline{v}_1} \\neq \\qv{\\overline{v}_2}"
+    },
+    {
+     "p": "The magnitude is the same, but the direction changes."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy5-3/tangent",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kiihtyvyys",
+   "title": "A change of direction is a change of velocity",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\Delta\\overline{v} = \\qv{\\overline{v}_2} - \\qv{\\overline{v}_1} \\neq \\overline{0}"
+    },
+    {
+     "p": "The object is in **accelerated motion**, although its speed is constant."
+    },
+    {
+     "p": "The net force $\\Sigma\\overline{F}$ is not zero. It points to the **inside** of the path."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy5-3/dv",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "naru",
+   "title": "Puck on a string",
+   "left": [
+    {
+     "fig": "kalvo/puck",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/puck-fbd",
+     "crop": "95 10 382 292"
+    },
+    {
+     "p": "The string pulls the puck **towards the peg**."
+    }
+   ],
+   "notes": "Seen from above. The vertical forces, the weight and the support force of the ice, cancel each other."
+  },
+  {
+   "type": "tilanne",
+   "id": "auto",
+   "title": "Car on a roundabout",
+   "left": [
+    {
+     "fig": "kalvo/car",
+     "crop": "92 22 444 406",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/car-fbd",
+     "crop": "88 8 388 296"
+    },
+    {
+     "p": "**Static friction** on the tyres points towards the centre."
+    }
+   ],
+   "notes": "Ask: what would happen if the road were completely slippery?"
+  },
+  {
+   "type": "tilanne",
+   "id": "satelliitti",
+   "title": "Satellite in orbit",
+   "left": [
+    {
+     "fig": "kalvo/sat",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sat-fbd",
+     "crop": "95 10 382 292"
+    },
+    {
+     "p": "The Earth's **gravitational force** keeps turning the velocity of the satellite."
+    }
+   ],
+   "notes": "Without the force the satellite would carry straight on along the tangent."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ratanopeus",
+   "title": "Period and speed",
+   "left": [
+    {
+     "p": "The **period** $T$ is the time of one revolution.",
+     "f": false
+    },
+    {
+     "p": "The **frequency** tells how many revolutions are made per unit of time:"
+    },
+    {
+     "math": "f = \\frac{1}{T}",
+     "f": "f1"
+    },
+    {
+     "p": "In one revolution the object travels the circumference $2\\pi r$ in the time $T$:"
+    },
+    {
+     "math": "\\qv{v} = \\frac{2\\pi r}{T} = 2\\pi r f",
+     "main": true,
+     "f": "f2"
+    },
+    {
+     "symbols": [
+      [
+       "$\\qv{v}$",
+       "speed ($\\text{m/s}$)"
+      ],
+      [
+       "$r$",
+       "radius of the path ($\\text{m}$)"
+      ],
+      [
+       "$T$",
+       "period ($\\text{s}$)"
+      ],
+      [
+       "$f$",
+       "frequency ($\\tfrac{1}{\\text{s}}$)"
+      ]
+     ],
+     "f": "f2"
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "reunalla",
+   "title": "Eetu (A) near the centre, Aino (B) at the edge: whose speed is greater?",
+   "left": [
+    {
+     "p": "A roundabout turns once in $4.0\\,\\text{s}$. Eetu stands $1.0\\,\\text{m}$ from the centre, Aino $2.0\\,\\text{m}$ from it.",
+     "f": false
+    },
+    {
+     "math": "\\qv{v}_\\text{Eetu} = \\frac{2\\pi \\cdot 1.0\\,\\text{m}}{4.0\\,\\text{s}} \\approx {n:sim-v-r1:2}\\,\\text{m/s}"
+    },
+    {
+     "math": "\\qv{v}_\\text{Aino} = \\frac{2\\pi \\cdot 2.0\\,\\text{m}}{4.0\\,\\text{s}} \\approx {n:sim-v-r2:2}\\,\\text{m/s}"
+    },
+    {
+     "p": "The same $T$, twice the radius: **twice the speed**."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy5/playground-carousel.webp",
+     "alt": "A red playground roundabout.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kaksisade",
+   "title": "Same period, twice the radius",
+   "left": [
+    {
+     "fig": "kalvo/two-radii",
+     "crop": "74 30 494 336",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "A spinning washing machine",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The drum of a washing machine has a diameter of $46\\,\\text{cm}$. When spinning it makes $1200$ revolutions per minute.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the period of the drum?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the speed of a sock pressed against the wall of the drum?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/drum",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "pen": true,
+   "title": "Solution: the washing machine",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$d = 46\\,\\text{cm} = 0.46\\,\\text{m}$",
+     "f": false
+    },
+    {
+     "p": "$f = 1200\\,\\tfrac{1}{\\text{min}} = \\dfrac{1200}{60\\,\\text{s}} = 20\\,\\tfrac{1}{\\text{s}}$",
+     "f": false
+    },
+    {
+     "h": "a) The period is the reciprocal of the frequency"
+    },
+    {
+     "math": "T = \\frac{1}{f} = \\frac{1}{20\\,\\tfrac{1}{\\text{s}}} = {n:ex-T:2}\\,\\text{s}"
+    },
+    {
+     "h": "b) The sock is in uniform circular motion"
+    },
+    {
+     "math": "\\qv{v} = 2\\pi r f, \\quad r = \\tfrac{d}{2} \\;\\Rightarrow\\; \\qv{v} = \\pi d f",
+     "main": true
+    },
+    {
+     "math": "\\qv{v} = \\pi \\cdot 0.46\\,\\text{m} \\cdot 20\\,\\tfrac{1}{\\text{s}} = {n:ex-v:3}\\,\\text{m/s}"
+    },
+    {
+     "answer": "$T = {n:ex-T:2}\\,\\text{s}$ and $\\qv{v} \\approx {n:ex-v:2}\\,\\text{m/s}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/drum-v",
+     "f": false
+    }
+   ],
+   "notes": "Sense check: the circumference of the drum is about $1.45\\,\\text{m}$, and $20$ revolutions per second give about $29\\,\\text{m}$ per second, that is, about $104\\,\\text{km/h}$."
+  },
+  {
+   "type": "kokeile",
+   "id": "sade",
+   "title": "Halve the period. What happens to the speed?",
+   "poster": "fy5-3/release",
+   "notes": "Keep $r = 2.0\\,\\text{m}$ the same and change $T$: $4\\,\\text{s}$ → $2\\,\\text{s}$. Ask for a prediction before changing it. The speed goes from ${n:half_v4:3}\\,\\text{m/s}$ to ${n:half_v2:3}\\,\\text{m/s}$, so it doubles."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Ferris wheel",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A smaller Ferris wheel has a diameter of $30\\,\\text{m}$, and a gondola on its rim moves at a constant speed of $0.45\\,\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "How long does one revolution take? Give the answer in minutes.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wheel",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: the Ferris wheel",
+   "box": "Solution 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$r = \\dfrac{30\\,\\text{m}}{2} = 15\\,\\text{m}$, $\\ \\qv{v} = 0.45\\,\\text{m/s}$",
+     "f": false
+    },
+    {
+     "h": "Solve the period from the formula for the speed"
+    },
+    {
+     "math": "\\qv{v} = \\frac{2\\pi r}{T} \\;\\Rightarrow\\; T = \\frac{2\\pi r}{\\qv{v}}"
+    },
+    {
+     "math": "T = \\frac{2\\pi \\cdot 15\\,\\text{m}}{0.45\\,\\text{m/s}} = {n:wheel_T:4}\\,\\text{s}"
+    },
+    {
+     "math": "T = {n:wheel_T:4} \\cdot \\tfrac{1}{60}\\,\\text{min} = {n:wheel_min:3}\\,\\text{min}"
+    },
+    {
+     "answer": "One revolution takes about ${n:wheel_min:2}\\,\\text{min}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wheel",
+     "f": false
+    }
+   ],
+   "notes": "Sense check: the circumference is about $94\\,\\text{m}$, and $0.45\\,\\text{m}$ per second takes about $210\\,\\text{s}$."
+  }
+ ]
+}

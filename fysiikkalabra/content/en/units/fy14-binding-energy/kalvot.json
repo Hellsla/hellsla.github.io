@@ -1,0 +1,435 @@
+{
+ "title": "Mass defect and binding energy",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 2.2",
+   "fig": "fy14-binding-energy/hero",
+   "keys": [
+    "**Mass defect** and $E = \\Delta m \\cdot c^2$",
+    "The **binding energy per nucleon** curve",
+    "Why **fusion** and **fission** release energy"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Join or split?",
+   "left": [
+    {
+     "p": "Two small nuclei join. One large nucleus splits.",
+     "f": false
+    },
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can both release energy?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Collect first ideas and leave the question open. The deck returns to it at the end."
+  },
+  {
+   "type": "ennusta",
+   "id": "mass-predict",
+   "title": "Weigh helium-4",
+   "left": [
+    {
+     "p": "How does the mass of a helium-4 nucleus compare with $2$ free protons and $2$ free neutrons?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pmass",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "The nucleus has more: the force adds mass."
+      },
+      {
+       "text": "They are equal: mass is conserved."
+      },
+      {
+       "text": "The nucleus has less than the four particles.",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** The nucleus is lighter.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "emc",
+   "title": "Hot tea is heavier",
+   "left": [
+    {
+     "p": "$E = \\Delta m \\cdot c^2$: energy and mass are two sides of the same thing.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/tea",
+     "f": false
+    },
+    {
+     "p": "**How much heavier is the hot tea?**",
+     "f": "g1"
+    },
+    {
+     "p": "About $7 \\cdot 10^{-13}\\,\\text{kg}$. No balance can measure it, but in nuclei the change in **mass** can be measured.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Einstein 1905. c = 2.998·10⁸ m/s; 1 kg corresponds to 9.0·10¹⁶ J."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "units",
+   "title": "Units of nuclear physics",
+   "left": [
+    {
+     "fig": "kalvo/unit",
+     "f": false
+    },
+    {
+     "p": "Masses in **atomic mass units**, energies in **megaelectronvolts**.",
+     "f": false
+    },
+    {
+     "p": "$1\\,\\text{MeV} = 1.602 \\cdot 10^{-13}\\,\\text{J}$",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "defect",
+   "title": "Mass defect and binding energy",
+   "left": [
+    {
+     "p": "A nucleus has less mass than its free **nucleons**: the **mass defect** $\\Delta m$.",
+     "f": false
+    },
+    {
+     "p": "**Binding energy**: the energy that separates the nucleons.",
+     "f": "g1"
+    },
+    {
+     "math": "B = \\Delta m \\cdot c^2",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ladder",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "The nuclear masses: free nucleons 4.031883 u, helium-4 nucleus 4.001506 u."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Helium-4 by numbers",
+   "left": [
+    {
+     "p": "Atomic mass of helium-4 is $4.002603\\,\\text{u}$, $m_\\text{H} = 1.007825\\,\\text{u}$ and $m_\\text{n} = 1.008665\\,\\text{u}$.",
+     "f": false
+    },
+    {
+     "p": "Find the **mass defect**, the **binding energy** and $B/A$.",
+     "f": false
+    },
+    {
+     "p": "**Think:** why the mass of a hydrogen atom, not of a proton?",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/he4",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "Atomic masses include the electrons, so with hydrogen-1 atoms the electrons cancel."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Helium-4: the result",
+   "left": [
+    {
+     "math": "\\Delta m = 2 m_\\text{H} + 2 m_\\text{n} - m_\\text{He}",
+     "f": false
+    },
+    {
+     "math": "\\Delta m = 4.032980\\,\\text{u} - 4.002603\\,\\text{u} = 0.030377\\,\\text{u}",
+     "f": "g1"
+    },
+    {
+     "math": "B = 0.030377\\,\\text{u} \\cdot 931.5\\,\\text{MeV/u} = 28.30\\,\\text{MeV}",
+     "f": "g2"
+    },
+    {
+     "math": "\\frac{B}{A} = \\frac{28.30\\,\\text{MeV}}{4} = 7.074\\,\\text{MeV}",
+     "f": "g3"
+    },
+    {
+     "answer": "$\\Delta m = 0.0304\\,\\text{u}$, $B = 28.3\\,\\text{MeV}$, $B/A = 7.07\\,\\text{MeV}$.",
+     "f": "g4"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/he4",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64",
+   "notes": "The mass defect is 0.75 % of the free particles: far more than in any chemical reaction."
+  },
+  {
+   "type": "ennusta",
+   "id": "iron-predict",
+   "title": "Fusing iron",
+   "left": [
+    {
+     "p": "Imagine two iron-56 nuclei fused into one with $A = 112$. Would this release energy?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/twofe",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Yes: every fusion releases energy."
+      },
+      {
+       "text": "No: the product is less tightly bound.",
+       "right": true
+      },
+      {
+       "text": "Yes, but much less than hydrogen fusion."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** The curve shows why.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "curve",
+   "title": "Binding energy per nucleon",
+   "left": [
+    {
+     "p": "**Which is more tightly bound: $^{56}\\text{Fe}$ or $^{235}\\text{U}$?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/curve",
+     "f": false
+    },
+    {
+     "p": "$^{56}\\text{Fe}$: a larger $B/A$ means a more tightly bound nucleus.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Nuclei with A about 112 have about 8.5 MeV per nucleon."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "q",
+   "title": "The energy released",
+   "left": [
+    {
+     "p": "**Q-value**: the energy of one reaction.",
+     "f": false
+    },
+    {
+     "math": "Q = (m_\\text{before} - m_\\text{after}) c^2",
+     "f": "g1"
+    },
+    {
+     "p": "If the numbers of **protons** and **neutrons** stay the same:",
+     "f": "g2"
+    },
+    {
+     "math": "Q = B_\\text{after} - B_\\text{before}",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/qbars",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "If a proton turns into a neutron, as in the Sun, use the masses. Later Q also names the fusion gain of a plasma: a different quantity."
+  },
+  {
+   "type": "vertaa",
+   "id": "two-ways",
+   "title": "Two ways to the peak",
+   "left": [
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false,
+     "crop": "0 80 600 440"
+    },
+    {
+     "h": "Fusion",
+     "f": false
+    },
+    {
+     "list": [
+      "D + T: $Q = 17.6\\,\\text{MeV}$",
+      "$3.5\\,\\text{MeV}$ per nucleon of fuel"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false,
+     "crop": "600 80 600 440"
+    },
+    {
+     "h": "Fission",
+     "f": false
+    },
+    {
+     "list": [
+      "uranium-235: about $200\\,\\text{MeV}$ in all",
+      "$0.85\\,\\text{MeV}$ per nucleon of fuel"
+     ],
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "meitner",
+   "title": "1938: the nucleus splits",
+   "left": [
+    {
+     "p": "Hahn and Strassmann found **barium** in uranium hit by neutrons.",
+     "f": false
+    },
+    {
+     "p": "**Lise Meitner** and Otto Frisch explained it: the nucleus had split.",
+     "f": "g1"
+    },
+    {
+     "p": "With $E = \\Delta m \\cdot c^2$ they estimated about $200\\,\\text{MeV}$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/meitner",
+     "f": false,
+     "credit": "Photo: Harris & Ewing, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "The Nobel Prize in Chemistry for 1944 went to Hahn alone, which many scientists see as unjust. Element 109, meitnerium, is named after her."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Find the error",
+   "left": [
+    {
+     "fig": "kalvo/calc",
+     "f": false
+    },
+    {
+     "p": "**What went wrong?** The correct value is $28.3\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "A bare **proton** mass was used with a whole helium atom. Use $m_\\text{H} = 1.007825\\,\\text{u}$, so the electrons cancel.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "star",
+   "title": "The end of a star",
+   "left": [
+    {
+     "p": "A massive star fuses elements until its core is mostly iron. **Why does it stop?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/curve-fe",
+     "f": false
+    },
+    {
+     "p": "Iron is at the peak: fusing it would need energy.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Why do both release energy?",
+   "left": [
+    {
+     "p": "**Why can joining light nuclei and splitting heavy nuclei both release energy?**",
+     "f": false
+    },
+    {
+     "fig": "fy14-binding-energy/hero",
+     "f": false
+    },
+    {
+     "p": "Both move towards the **peak** of the curve.",
+     "f": "g1"
+    },
+    {
+     "p": "The products are more tightly bound, so they have less **mass**.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

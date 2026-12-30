@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9d097573ebce40fc
-SCOPE: delta numbers,reflow from 619f4ca1980ab94e base c48271b
+CONTENT-HASH: d0a491d1a2aa9e3e
 
 ## Blocking
 
 ## Polish
-- [Minor] L3-04 (8-22) Sijoitus c): the row chain starts "= (43 440 MWh ..." because "Säästö" stands outside the maths; the chain does not show what it computes in its first row. Optional: put the quantity inside the formula.
+- [Minor] solutions.md fy7-8-L2-10 (card 8-18) — under the boxed 13 MW the text begins "On häviöteho pääjännitteellä …", a fragment — write "$13\,\text{MW}$. Tämä on häviöteho …" (older opening, seen in the changed paragraph).
 
 ## Checked
-- Delta, hash current. Opened L3-1280-6 and -7 (8-22: Kaava now ends in the simplified RP²t(1/U_A² − 1/U_B²) form; rows aligned at =, fractions and brackets clean, Sijoitus and Vastaus follow in order), L3-1280-4 and L2-1280-13 (neighbouring Kaava blocks, layout survived), L2-1280-10 and contact-5 #58 (8-17: Kaava ends R = 0,030 U²/P, aligned, fits).
-- No 360 px captures in the packet; check_layout 360 px is green.
-- Hash identical at start and end.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-8.html with the solutions open (changed steps only).
+- Cards: 8-4, 8-7, 8-13, 8-17 (approved graph), 8-18, 8-21, 8-22, 8-23.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

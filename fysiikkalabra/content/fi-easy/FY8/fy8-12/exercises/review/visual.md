@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6559f6723de456c3
-SCOPE: delta numbers,reflow,typography from 81b5cf5d2daaa058 base 4b05399
+CONTENT-HASH: bb33328d51a06bf7
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md, 12-20 (net-rate): the second aligned block's last rows (`d = ...\ln` over a nested \dfrac) are tall but legible at 390 px; no change asked.
-- [Minor] Kaava blocks mix a centred `=` column with left-aligned first rows (e.g. the Ln block); harmless, consistent with mathlayout.
+- [Minor] solutions.md, fy8-12-L2-09 Vastaus — the page boxes $140\,\text{min}^{-1}$ and starts the next paragraph "Eli pulsseja minuutissa (141,4 käy myös), …", a fragment that is hard for an S2 reader — write "**Vastaus:** $140\,\text{min}^{-1}$ ($141{,}4$ käy myös). Yksikkö $\text{min}^{-1}$ tarkoittaa pulsseja minuutissa. Vastauksessa on kaksi merkitsevää numeroa, koska …".
 
 ## Checked
-- Delta (all changed Kaava steps: E=hf with f, E, lambda rows; net pulse rate; lead+concrete; half-thickness ln chains; background-subtracted 30 min^-1 block; A=R/(T eta); log solution) at 390 px, own clips, 9 blocks viewed. Own 390 px clips of every Kaava block (preview build; packet captures of exercises are 1280 only): no overflow, no red KaTeX.
-- Rows break one equation per row, '=' column aligned, nested fractions and exponents legible, units upright, no clipping.
+- Delta only: fy8-12-L2-09 (task 12-18), solution open; own element capture of preview/fi-easy/fy8-12.html at 390 px.
+- Seen: task text, graph, answer field with min⁻¹, boxed answer 140 min⁻¹, the reworded precision sentence, Järkevyys; rows stack, nothing clipped, no KaTeX errors, page width equals the viewport.
+- Other cards and figures not re-opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

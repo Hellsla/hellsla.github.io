@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "nimi": "Aalto kuvaajasta",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "*": "Kuva näyttää narun yhdellä hetkellä. Narussa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "Mikä on aallon nopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Kysytty: nopeus $v$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden vierekkäisen huipun väli. Lue se kuvasta. Sen jälkeen käytä aaltoliikkeen perusyhtälöä.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m, 2,0 m ja 3,5 m."
+  },
+  "nopeus-b": {
+   "tilanne": {
+    "*": "Kuva näyttää narun yhdellä hetkellä. Narussa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "Mikä on aallon nopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Kysytty: nopeus $v$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden vierekkäisen huipun väli. Lue se kuvasta. Sen jälkeen käytä aaltoliikkeen perusyhtälöä.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 2,5 m."
+  },
+  "nopeus-c": {
+   "tilanne": {
+    "*": "Kuva näyttää narun yhdellä hetkellä. Narussa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "Mikä on aallon nopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Kysytty: nopeus $v$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden vierekkäisen huipun väli. Lue se kuvasta. Sen jälkeen käytä aaltoliikkeen perusyhtälöä.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 3,0 m."
+  },
+  "taajuus": {
+   "tilanne": {
+    "*": "Kuva näyttää narun yhdellä hetkellä. Narussa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Mikä on aallon taajuus (värähdyksiä sekunnissa)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden vierekkäisen huipun väli. Lue se kuvasta. Sen jälkeen käytä aaltoliikkeen perusyhtälöä.",
+    "**Kaava.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m, 2,0 m ja 3,5 m."
+  },
+  "taajuus-b": {
+   "tilanne": {
+    "*": "Kuva näyttää narun yhdellä hetkellä. Narussa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Mikä on aallon taajuus (värähdyksiä sekunnissa)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden vierekkäisen huipun väli. Lue se kuvasta. Sen jälkeen käytä aaltoliikkeen perusyhtälöä.",
+    "**Kaava.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 2,5 m."
+  },
+  "taajuus-c": {
+   "tilanne": {
+    "*": "Kuva näyttää narun yhdellä hetkellä. Narussa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Mikä on aallon taajuus (värähdyksiä sekunnissa)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden vierekkäisen huipun väli. Lue se kuvasta. Sen jälkeen käytä aaltoliikkeen perusyhtälöä.",
+    "**Kaava.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 3,0 m."
+  }
+ },
+ "virheet": {
+  "puolikas": "Aallonpituus on huipusta seuraavaan huippuun. Huipusta pohjaan on vain puolet siitä.",
+  "jaettu": "Kaava on $v=f\\lambda$. Kerro taajuus aallonpituudella.",
+  "kerrottu": "Jaa nopeus aallonpituudella: $f=v/\\lambda$."
+ }
+}

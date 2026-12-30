@@ -9,7 +9,7 @@
 
 ## Reading the curves {Curves}
 
-Every object sends out **thermal radiation**: electromagnetic radiation produced by the heat motion of its particles. A cold object sends out mostly invisible infrared. A hot one also glows. To compare objects fairly, physicists study an ideal object called a **black body**. It absorbs all radiation that falls on it, so all the radiation that leaves it is its own thermal radiation. A small hole in the wall of a hot oven is a very good black body, and the Sun and a lamp filament are fairly close to one.
+Every object sends out **thermal radiation**: electromagnetic radiation produced by the heat motion of its particles. A cold object sends out mostly invisible infrared. A hot one also glows. To compare objects fairly, physicists study an ideal object called a **black body**. It absorbs all radiation that falls on it, so all the radiation that leaves it is its own thermal radiation. A small hole in the wall of a hot oven is a very good black body, and we often treat the Sun and a lamp filament as black bodies, although for them this is a simplification.
 
 Around 1900, careful measurements in Berlin showed how the power of this radiation is spread over the wavelengths. The figure shows the result as model values from the law that fits those measurements. Study it carefully: how do the curves change when the temperature rises?
 
@@ -67,7 +67,7 @@ Around 1900, careful measurements in Berlin showed how the power of this radiati
 
 ## Light is an electromagnetic wave {Waves}
 
-In 1864 James Clerk Maxwell published a theory that joined electricity, magnetism and light. Light, he said, is an **electromagnetic wave**: changing electric and magnetic fields that travel through space at the speed $c = 3.00 \cdot 10^{8}\ \text{m/s}$. Between 1886 and 1889 Heinrich Hertz made such waves with electric sparks and detected them: radio waves. For every wave, the speed, the frequency $f$ and the wavelength $\lambda$ are linked by $c = f\lambda$.
+In 1864 James Clerk Maxwell presented a theory that joined electricity, magnetism and light. Light, he said, is an **electromagnetic wave**: changing electric and magnetic fields that travel through space at the speed $c = 3.00 \cdot 10^{8}\ \text{m/s}$. Between 1886 and 1889 Heinrich Hertz made such waves with electric sparks and detected them: radio waves. For every wave, the speed, the frequency $f$ and the wavelength $\lambda$ are linked by $c = f\lambda$.
 
 Visible light is only a narrow band of the **electromagnetic spectrum**. Waves shorter than violet light are ultraviolet, X-rays and gamma rays; waves longer than red light are infrared, microwaves and radio waves.
 
@@ -117,7 +117,7 @@ Visible light is only a narrow band of the **electromagnetic spectrum**. Waves s
 
 ## Key idea
 
-A black body sends out radiation at all wavelengths, but not equally. Its spectrum has one **peak**. When the temperature rises, the body radiates more power at every wavelength, and the peak moves to *shorter* wavelengths. This is why a heated iron bar first glows dull red, then orange, and finally white: at first only the long-wave edge of its spectrum reaches the visible band, and later the whole band is covered.
+A black body sends out radiation at all wavelengths, but not equally. Its spectrum has one **peak**. When the temperature rises, the body radiates more power at every wavelength, and the peak moves to *shorter* wavelengths. This is why a heated iron bar first glows dull red, then orange, and finally white: at first only the short-wave edge of its spectrum reaches the red end of the visible band, and later the whole band is covered.
 
 The Sun's surface, at about $5800\ \text{K}$, has its peak near $500\ \text{nm}$, in the middle of the visible band. Your skin, at about $300\ \text{K}$, has its peak near $10\ \mu\text{m}$, in the infrared: thermal cameras see it.
 
@@ -131,9 +131,9 @@ The Sun's surface. It is much hotter, and the peak of a black-body spectrum move
 
 Classical physics tried to explain the curve. In an oven, the radiation forms **standing waves** between the walls, like the vibrations of a guitar string. There is no limit to how short a standing wave can be, and the shorter the wavelength, the more different wave patterns fit into the oven. Classical physics says that at a temperature $T$ every wave pattern gets the same average share of the energy.
 
-Lord Rayleigh worked out what this means in 1900, and Rayleigh and James Jeans completed the calculation in 1905. At long wavelengths their result agrees with the measurements. At short wavelengths it does not: the predicted power grows without limit, and the total energy of the radiation would be infinite. Every warm oven would flood the room with ultraviolet and X-rays. In 1911 Paul Ehrenfest named this failure the **ultraviolet catastrophe**.
+Lord Rayleigh worked out what this means in 1900, and Rayleigh and James Jeans completed the calculation in 1905. The longer the wavelength, the closer their result comes to the measurements. At short wavelengths it fails: the predicted power grows without limit, and the total energy of the radiation would be infinite. Every warm oven would flood the room with ultraviolet and X-rays. In 1911 Paul Ehrenfest named this failure the **ultraviolet catastrophe**.
 
-<svg data-fig="catastrophe" viewBox="0 0 600 400" role="img" aria-label="Graph to scale at a temperature of 5000 K. Horizontal axis: wavelength from 0 to 3000 nanometres. Vertical axis: radiated power per wavelength, relative to the peak of the measured curve. The blue curve, Planck&#x27;s law, which agrees with measurements, rises to a peak near 580 nanometres and falls to zero at short wavelengths. The red dashed curve, the classical prediction of Rayleigh and Jeans, agrees with the blue curve only at long wavelengths; towards short wavelengths it rises ever more steeply and leaves the top of the graph, with an arrow pointing up: it would grow without limit." style="max-width:100%;font-size:24px">
+<svg data-fig="catastrophe" viewBox="0 0 600 400" role="img" aria-label="Graph to scale at a temperature of 5000 K. Horizontal axis: wavelength from 0 to 3000 nanometres. Vertical axis: radiated power per wavelength, relative to the peak of the measured curve. The blue curve, Planck&#x27;s law, which agrees with measurements, rises to a peak near 580 nanometres and falls to zero at short wavelengths. The red dashed curve, the classical prediction of Rayleigh and Jeans, comes closer to the blue curve only at long wavelengths and agrees with it only far beyond the right edge; towards short wavelengths it rises ever more steeply and leaves the top of the graph, with an arrow pointing up: it would grow without limit." style="max-width:100%;font-size:24px">
   <line x1="212.5" y1="330" x2="212.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="341.5" y1="330" x2="341.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="470" y1="330" x2="470" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -213,7 +213,7 @@ A filament lamp has a tungsten filament at a temperature of about $2700\ \text{K
 
 <!-- vaihe -->
 
-**Principle:** The filament is close to a black body, so Wien's law gives the peak. The energy of one packet is $E = hf$, and the frequency follows from $c = f\lambda$.
+**Principle:** We treat the filament as a black body (a simplification), so Wien's law gives the peak. The energy of one packet is $E = hf$, and the frequency follows from $c = f\lambda$.
 
 <!-- vaihe -->
 
@@ -253,7 +253,7 @@ E &= \frac{hc}{\lambda_\text{max}} \\
 
 <!-- vaihe -->
 
-**Reasonableness:** The filament is about half as hot as the Sun's surface, so its peak should be at about twice the Sun's $500\ \text{nm}$: $1070\ \text{nm}$ fits. A visible photon has $1.6\text{–}3.3\ \text{eV}$, and $1.16\ \text{eV}$ is less, as it should be for infrared. This is why an old filament lamp turns most of its electrical energy into infrared radiation (and heat), not visible light.
+**Reasonableness:** The filament is about half as hot as the Sun's surface, so its peak should be at about twice the Sun's $500\ \text{nm}$: $1070\ \text{nm}$ fits. A visible photon has $1.7\text{–}3.3\ \text{eV}$, and $1.16\ \text{eV}$ is less, as it should be for infrared. This is why an old filament lamp turns most of its electrical energy into infrared radiation (and heat), not visible light.
 
 ## Common misconception
 

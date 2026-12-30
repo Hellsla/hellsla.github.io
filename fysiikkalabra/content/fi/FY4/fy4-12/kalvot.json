@@ -1,0 +1,134 @@
+{
+  "title": "Kahden kappaleen liikkeiden vertailu",
+  "calc": {"disc": "6.0**2+2*2.0*16"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 12", "fig": "kalvo/title",
+     "keys": ["Paikat **samassa koordinaatistossa**", "**Kohtaaminen:** $x_\\text{A} = x_\\text{B}$", "**Leikkauspiste** $(t,x)$-kuvaajassa"],
+     "notes": "Kysy: paikaltaan lähtevä auto ja edellä polkeva pyöräilijä. Milloin auto saavuttaa hänet, ja miksi se kestää? Paljasta suorat ja sitten leikkauspiste."},
+
+    {"type": "ennusta", "id": "ennuste-kohtaaminen", "title": "Missä kappaleet kohtaavat?",
+     "left": [
+       {"p": "A lähtee paikasta $10\\,\\text{m}$ positiiviseen suuntaan nopeudella $4{,}0\\,\\text{m/s}$, B samalla hetkellä paikasta $70\\,\\text{m}$ vastakkaiseen suuntaan nopeudella $2{,}0\\,\\text{m/s}$. Nopeudet ovat vakioita.", "f": false},
+       {"list": ["**A:** puolivälissä, paikassa $40\\,\\text{m}$", "**B:** lähempänä B:n lähtöpaikkaa", "**C:** ne eivät kohtaa"], "f": false},
+       {"p": "**B:** paikassa ${n:inq-case1-x:2}\\,\\text{m}$. Samassa ajassa nopeampi A ehtii pidemmälle."}
+     ],
+     "right": [{"fig": "kalvo/start", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Tarkistetaan seuraavaksi simulaatiolla."},
+
+    {"type": "kokeile", "id": "testaa-kohtaaminen", "title": "Testaa: kohtaaminen vastakkain", "poster": "kalvo/start",
+     "notes": "Tapaus 1. Käynnistä ja pysäytä, kun paikat ovat samat: $t \\approx {n:inq-case1-t:2}\\,\\text{s}$. Kysy: ovatko nopeudet silloin samat?"},
+
+    {"type": "muistiinpano", "id": "kohtaaminen", "title": "Kohtaaminen", "cols": "c46",
+     "left": [
+       {"p": "**Sama koordinaatisto:** sama origo, sama positiivinen suunta ja sama kello.", "f": false},
+       {"p": "Kappaleet **kohtaavat**, kun ne ovat samassa paikassa samalla hetkellä:"},
+       {"math": "x_\\text{A}(t) = x_\\text{B}(t)", "main": true},
+       {"p": "**Ohitus:** takana kulkeva tavoittaa edellä kulkevan ja menee ohi."}
+     ],
+     "right": [{"fig": "kalvo/tilanne", "crop": "4 0 600 420", "f": false}],
+     "notes": "Kuvassa A ja B liikkuvat vastakkain tasaisesti. Kysy: miten välimatka muuttuu ennen kohtaamista?"},
+
+    {"type": "tilanne", "id": "kuvaaja", "title": "Kohtaaminen kuvaajassa", "cols": "c46",
+     "left": [
+       {"p": "Molemmat liikkeet piirretään **samaan** $(t,x)$-koordinaatistoon.", "f": false},
+       {"p": "**Leikkauspisteen** vaakakoordinaatti on kohtaamishetki, pystykoordinaatti kohtaamispaikka."},
+       {"p": "Ylempänä olevan viivan paikkakoordinaatti on suurempi. Kun molemmat liikkuvat positiiviseen suuntaan, se on edellä."}
+     ],
+     "right": [{"fig": "fy4-12/kohtaus", "f": false}],
+     "notes": "Teoriakalvo. Lue yhdessä: mistä kumpikin lähtee, kumpi on nopeampi, milloin ja missä kohdataan?"},
+
+    {"type": "muistiinpano", "id": "paikkafunktiot", "title": "Paikka ajan funktiona", "cols": "c46",
+     "left": [
+       {"p": "**Tasainen liike** ($v$ vakio):", "f": false},
+       {"math": "x = x_0 + \\qv{v}\\, t", "f": "t"},
+       {"p": "**Tasaisesti kiihtyvä** ($a$ vakio):"},
+       {"math": "x = x_0 + \\qv{v_0}\\, t + \\tfrac12\\, \\qa{a}\\, t^2", "main": true},
+       {"p": "Liike on **suoraviivaista**. Kohtaamishetki saadaan yhtälöstä $x_\\text{A}(t) = x_\\text{B}(t)$, paikka sijoittamalla $t$ paikkafunktioon."}
+     ],
+     "right": [{"fig": "kalvo/types", "crop": "30 27 480 400", "f": false}],
+     "notes": "Jos toinen kappale kiihtyy, yhtälö on toisen asteen yhtälö. Negatiivinen juuri on ennen lähtöä eikä kuulu tilanteeseen."},
+
+    {"type": "ennusta", "id": "ennuste-ohitus", "title": "Kumpi on ohitushetkellä nopeampi?",
+     "left": [
+       {"p": "Auto lähtee levosta samaan suuntaan samasta paikasta, jonka ohi pyöräilijä juuri ajaa. Suora tie, auton kiihtyvyys ja pyöräilijän nopeus ovat vakioita.", "f": false},
+       {"list": ["**A:** auto on nopeampi", "**B:** pyöräilijä on nopeampi", "**C:** yhtä nopeita"], "f": false},
+       {"p": "**A:** auton nopeus on silloin kaksi kertaa pyöräilijän nopeus."}
+     ],
+     "right": [{"fig": "kalvo/pass-start", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee. Perustelu lasketaan seuraavalla kalvolla."},
+
+    {"type": "tilanne", "id": "ohitus", "title": "Ohitus samasta paikasta", "cols": "c46",
+     "left": [
+       {"p": "Auto lähtee levosta samaan suuntaan samasta paikasta; $\\qa{a}$ ja pyöräilijän $\\qv{v}$ vakioita.", "f": false},
+       {"math": "\\tfrac12\\, \\qa{a}\\, t^2 = \\qv{v}\\, t", "f": false},
+       {"math": "t = 0 \\quad\\text{tai}\\quad t = \\frac{2\\qv{v}}{\\qa{a}}"},
+       {"p": "$t = 0$ on lähtöhetki. Ohitushetkellä auton nopeus on $\\qa{a} t = 2\\qv{v}$."},
+       {"p": "Kuvassa $\\qv{v} = 6{,}0\\,\\text{m/s}$ ja $\\qa{a} = 2{,}0\\,\\text{m/s}^2$: ohitus hetkellä ${n:lesson-kaava-t:2}\\,\\text{s}$ paikassa ${n:lesson-kaava-x:2}\\,\\text{m}$."}
+     ],
+     "right": [{"fig": "kalvo/overtake", "f": false}],
+     "notes": "Teoriakalvo. Kysy: miksi ratkaisuja on kaksi, ja mitä kuvaajan leikkauspisteet tarkoittavat?"},
+
+    {"type": "muistiinpano", "id": "saanto", "title": "Sama paikka, ei sama nopeus", "cols": "c46",
+     "left": [
+       {"p": "**Kohtaamisessa paikat ovat yhtä suuret.** Nopeudet ovat yleensä erisuuret.", "f": false},
+       {"p": "$(t,v)$-kuvaajien leikkauspiste **ei** ole kohtaaminen: siinä nopeudet ovat yhtä suuret."},
+       {"p": "Kun takana oleva lähtee hitaampana ja kiihtyy tasaisesti, tasaisesti liikkuvan **etumatka on suurimmillaan**, kun nopeudet ovat yhtä suuret."}
+     ],
+     "right": [{"fig": "kalvo/gap", "f": false}],
+     "notes": "Sama tilanne kuin edellä. Alueiden pinta-alat: etumatka kasvaa $9\\,\\text{m}$ ja pienenee $9\\,\\text{m}$."},
+
+    {"type": "pohdi", "id": "yhdensuuntaiset", "title": "Kohtaavatko autot?",
+     "left": [
+       {"p": "Kaksi autoa ajaa samaan suuntaan samalla vakionopeudella, toinen $50\\,\\text{m}$ edellä. Kohtaavatko ne?", "f": false},
+       {"p": "**Eivät.** Välimatka pysyy $50\\,\\text{m}$:nä.", "f": "g"},
+       {"p": "$(t,x)$-kuvaajan suorat ovat yhdensuuntaiset eivätkä leikkaa.", "f": "g"}
+     ],
+     "right": [{"fig": "kalvo/parallel", "f": false}],
+     "notes": "Pyydä piirtämään kuvaaja ennen paljastusta."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Auto ohittaa pyöräilijän", "cols": "c46",
+     "left": [
+       {"p": "Pyöräilijä polkee suoraa tietä tasaisella nopeudella $6{,}0\\,\\text{m/s}$. Hetkellä $t = 0$ hän on $16\\,\\text{m}$ pysäytysviivan edellä.", "f": false},
+       {"p": "Samalla hetkellä viivalla seisova auto lähtee kiihtyen tasaisesti $2{,}0\\,\\text{m/s}^2$ samaan suuntaan.", "f": false},
+       {"p": "**a)** Milloin auto ohittaa pyöräilijän?", "f": false},
+       {"p": "**b)** Kuinka kaukana viivasta?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/scene", "f": false}],
+     "notes": "Anna 5 min itse. Ensin origo ja positiivinen suunta, sitten kummankin paikkafunktio."},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: ohitus", "cols": "c64",
+     "left": [
+       {"p": "Origo viivalla, suunta kulkusuuntaan.", "f": false},
+       {"h": "a) Paikat ovat samat, positiivinen juuri"},
+       {"math": "\\tfrac12\\, \\qa{a}\\, t^2 = x_{0\\text{B}} + \\qv{v}\\, t", "main": true},
+       {"math": "t = \\frac{\\qv{v} + \\sqrt{\\qv{v}^2 + 2\\,\\qa{a}\\, x_{0\\text{B}}}}{\\qa{a}}"},
+       {"math": "t = \\frac{6{,}0\\,\\text{m/s} + \\sqrt{(36 + 64)\\,\\text{m}^2/\\text{s}^2}}{2{,}0\\,\\text{m/s}^2} = {n:inq-example-t:2}\\,\\text{s}"},
+       {"h": "b) Sijoitetaan aika auton paikkaan"},
+       {"math": "x = \\tfrac12 \\cdot 2{,}0\\,\\text{m/s}^2 \\cdot ({n:inq-example-t:2}\\,\\text{s})^2 = {n:inq-example-x:2}\\,\\text{m}"},
+       {"answer": "$t = {n:inq-example-t:2}\\,\\text{s}$ ja $x = {n:inq-example-x:2}\\,\\text{m}$", "f": "ans"}
+     ],
+     "right": [{"fig": "kalvo/solution", "f": false}],
+     "notes": "Järkevyys: $16\\,\\text{m} + 6{,}0\\,\\text{m/s} \\cdot {n:inq-example-t:2}\\,\\text{s} = {n:inq-example-xB:2}\\,\\text{m}$. Toinen juuri ${n:inq-example-t-neg:2}\\,\\text{s}$ on ennen lähtöä. Auton nopeus ${n:inq-example-vA:2}\\,\\text{m/s}$ on suurempi kuin pyöräilijän."},
+
+    {"type": "kokeile", "id": "testaa-ohitus", "start": {"Tapaus": 3}, "title": "Testaa tapaus 3: auto lähtee levosta", "poster": "kalvo/scene",
+     "notes": "Valitse tapaus 3 (sama kuin esimerkki). Kysy ennen käynnistystä: milloin etumatka on suurimmillaan? Hetkellä ${n:inq-example-eroaika:2}\\,\\text{s}$."},
+
+    {"type": "pohdi", "id": "kahdesti", "title": "Voivatko kappaleet kohdata kahdesti?",
+     "left": [
+       {"p": "Bussi A lähtee levosta kiihtyen tasaisesti. Juoksija B on $5{,}0\\,\\text{m}$ sen takana ja juoksee samaan suuntaan vakionopeudella $4{,}0\\,\\text{m/s}$. Bussin kiihtyvyys on $1{,}0\\,\\text{m/s}^2$.", "f": false},
+       {"p": "**Voivat:** juoksija saavuttaa bussin hetkellä ${n:inq-case5-t1:2}\\,\\text{s}$.", "f": "p"},
+       {"p": "Bussi saavuttaa juoksijan hetkellä ${n:inq-case5-t2:2}\\,\\text{s}$.", "f": "p"}
+     ],
+     "right": [{"fig": "kalvo/twice", "f": false}],
+     "notes": "Simulaation tapaus 5. Kysy: kumpi on edellä näiden hetkien välissä? Milloin nopeudet ovat samat? Pyydä luonnostelemaan kuvaaja ennen paljastusta."},
+
+    {"type": "pohdi", "id": "miksi", "title": "Miksi auto saavuttaa pyöräilijän vasta kaukana?", "cols": "c64",
+     "left": [{"img": "pics/fy4/fy4-12-hero.webp", "alt": "Auto lähtee liikennevaloista, pyöräilijä polkee jo edellä.", "f": false}],
+     "right": [
+       {"p": "Pyöräilijä on alussa edellä ja ajaa tasaisesti. Auto lähtee levosta ja kiihtyy tasaisesti. Perustele parille.", "f": false},
+       {"p": "Niin kauan kuin auto on **hitaampi**, etumatka kasvaa."},
+       {"p": "Vasta sen jälkeen auto **kuroo** sen umpeen: ensin kasvun, sitten alkuperäisen etumatkan."}
+     ],
+     "notes": "Lopuksi: kerro parille kolmella lauseella, miten kohtaamishetki lasketaan."}
+  ]
+}

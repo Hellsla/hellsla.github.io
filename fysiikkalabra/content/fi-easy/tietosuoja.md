@@ -12,7 +12,7 @@ Voit tallentaa kaiken tämän selaimen työn yhteen tiedostoon laitteellesi. Tie
 
 <div class="work-tools" id="kaikki-tyo" hidden></div>
 
-Edistymisen siirtäminen: Opintojakson edistymisalueella (Näytä edistyminen) ja tällä sivulla voit ladata vain edistymisesi varmuuskopioksi. Voit myös siirtää sen toiselle laitteelle ja tuoda sen siellä. Tiedostossa on vain tehdyt vaiheet ja tehtävät, itsearvioinnit, käsitekortit, rutiinilaskurit ja FY9-kurssilla Valmentajan kirjaukset, tavoite ja kertauspolku. Siinä ei ole kirjoittamiasi ratkaisuja tai vastauksia. Siinä ei ole nimeäsi eikä laitteen tietoja. Tiedosto tehdään ja avataan vain sinun selaimessasi. Sitä ei lähetetä minnekään. Tiedosto ei ole salattu. Siinä on sinun omia tietojasi, joten pidä se turvassa. Tuonti yhdistää tiedot tämän selaimen tietoihin eikä poista mitään. Ennen tuontia selain tallentaa palautuspisteen tämän selaimen tiedoista (avain ruukkilabra:palautuspiste). Voit palauttaa sen painikkeella Peruuta viimeisin tuonti. Tehtävät, jotka toinen laite on merkinnyt tehdyiksi, muistetaan avaimessa ruukkilabra:tuotu.
+Edistymisen siirtäminen: Opintojakson edistymisalueella (Näytä edistyminen) ja tällä sivulla voit ladata vain edistymisesi varmuuskopioksi. Voit myös siirtää sen toiselle laitteelle ja tuoda sen siellä. Tiedostossa on vain tehdyt vaiheet ja tehtävät, itsearvioinnit, käsitekortit, rutiinilaskurit ja FY9-kurssilla Valmentajan kirjaukset, tavoite ja kertauspolku. Siinä ei ole kirjoittamiasi ratkaisuja tai vastauksia. Siinä ei ole nimeäsi eikä laitteen tietoja. Tiedosto tehdään ja avataan vain sinun selaimessasi. Sitä ei lähetetä minnekään. Voit siirtää edistymisen myös QR-koodeilla. Koodit tehdään ja luetaan selaimessa. Kamera menee päälle vasta, kun painat Skannaa QR-koodi. Kuvaa ei tallenneta. Mitään ei lähetetä verkkoon. QR-koodeja ei ole salattu, joten näytä ne vain omalle laitteellesi. Tiedosto ei ole salattu. Siinä on sinun omia tietojasi, joten pidä se turvassa. Tuonti yhdistää tiedot tämän selaimen tietoihin eikä poista mitään. Ennen tuontia selain tallentaa palautuspisteen tämän selaimen tiedoista (avain ruukkilabra:palautuspiste). Voit palauttaa sen painikkeella Peruuta viimeisin tuonti. Tehtävät, jotka toinen laite on merkinnyt tehdyiksi, muistetaan avaimessa ruukkilabra:tuotu.
 
 <div id="siirto-host"></div>
 
@@ -36,6 +36,10 @@ Opettaja saa tiedoston vain, jos lähetät sen itse lomakkeella. Lomakkeet löyd
 Koulu vastaa palautetuista töistä. Lue lisää koulusi tietosuojaselosteesta.
 
 ## Miten poistan tiedot?
+
+Painike *Poista kaikki oppimistietoni* poistaa tästä selaimesta kaikki oppimistiedot: ratkaisut ja vastaukset, edistymisen, itsearviot ja muut yllä luetellut tiedot. Ensin näet, mitä poistuu, ja voit tallentaa tiedot tiedostoon. Ilman verkkoa toimivat sivut, ääneenluvun puhemalli ja asetukset sekä opettajan työkalujen tiedot säilyvät.
+
+<div class="work-tools" id="poista-tiedot" hidden></div>
 
 Poista sivuston tiedot selaimen asetuksista. Jos kone on yhteinen, poista tiedot lopuksi. Poista myös tallentamasi työtiedostot, jos et tarvitse niitä. Jo palauttamasi tiedosto ei poistu. Tehtäväkirjaus poistuu samalla, kun poistat selaimen sivustotiedot. Valmentajan sivulla voit poistaa vain tehtäväkirjauksen. Paina painiketta Tyhjennä valmentajan tiedot.
 

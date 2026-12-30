@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Latausaika",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "pistorasia": "Sähköauton akkuun ladataan kotipistorasiasta energiaa ${{W}}\\,\\text{kWh}$. Laturi ottaa verkosta tehon ${{P}}\\,\\text{kW}$. Hyötysuhde on ${{eta}}\\,\\%$.",
+    "kolme": "Sähköauton akkuun ladataan latausasemalta energiaa ${{W}}\\,\\text{kWh}$. Laturi ottaa verkosta tehon ${{P}}\\,\\text{kW}$. Hyötysuhde on ${{eta}}\\,\\%$.",
+    "asema": "Sähköauton akkuun ladataan nopeammalta latausasemalta energiaa ${{W}}\\,\\text{kWh}$. Laturi ottaa verkosta tehon ${{P}}\\,\\text{kW}$. Hyötysuhde on ${{eta}}\\,\\%$."
+   },
+   "kysymys": "Kuinka monta tuntia lataus kestää? Teho pysyy samana.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $W_\\text{akku}={{W}}\\,\\text{kWh}$, $P={{P}}\\,\\text{kW}$ ja $\\eta={{eta}}\\,\\%$. Kysytään: aika $t$.",
+    "**Idea.** Hyötysuhde kertoo, kuinka suuri osa energiasta menee akkuun. Verkosta otetaan enemmän energiaa kuin akkuun menee.",
+    "**Kaava.** $\\eta=\\dfrac{W_\\text{akku}}{W_\\text{verkko}}$ ja $W_\\text{verkko}=Pt$, joten $t=\\dfrac{W_\\text{akku}}{\\eta P}$.",
+    "**Yksiköt.** Kirjoita prosentti desimaalilukuna.",
+    "**Sijoita.** $t=\\dfrac{ {{W}}\\,\\text{kWh} }{ {{eta}}\\,\\%\\cdot {{P}}\\,\\text{kW} }$",
+    "**Vastaus.** $t={{a}}\\,\\text{h}$. Vastauksessa on kaksi merkitsevää numeroa.",
+    "**Tarkista.** $\\text{kWh}:\\text{kW}=\\text{h}$. Hyötysuhteen takia aika on pidempi kuin $W:P$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "pistorasia": "Sähköautoa ladataan kotipistorasiasta ${{t}}\\,\\text{h}$. Verkosta otetaan teho ${{P}}\\,\\text{kW}$. Hyötysuhde on ${{eta}}\\,\\%$.",
+    "kolme": "Sähköautoa ladataan latausasemalta ${{t}}\\,\\text{h}$. Verkosta otetaan teho ${{P}}\\,\\text{kW}$. Hyötysuhde on ${{eta}}\\,\\%$.",
+    "asema": "Sähköautoa ladataan nopeammalta latausasemalta ${{t}}\\,\\text{h}$. Verkosta otetaan teho ${{P}}\\,\\text{kW}$. Hyötysuhde on ${{eta}}\\,\\%$."
+   },
+   "kysymys": "Kuinka paljon energiaa menee akkuun? Teho pysyy samana.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $t={{t}}\\,\\text{h}$, $P={{P}}\\,\\text{kW}$ ja $\\eta={{eta}}\\,\\%$. Kysytään: akkuun menevä energia.",
+    "**Idea.** Verkosta saatu energia on teho kertaa aika. Vain osa siitä menee akkuun.",
+    "**Kaava.** $W_\\text{akku}=\\eta Pt$",
+    "**Yksiköt.** Kirjoita prosentti desimaalilukuna.",
+    "**Sijoita.** $W_\\text{akku}={{eta}}\\,\\%\\cdot {{P}}\\,\\text{kW}\\cdot {{t}}\\,\\text{h}$",
+    "**Vastaus.** $W_\\text{akku}={{a}}\\,\\text{kWh}$. Vastauksessa on kaksi merkitsevää numeroa.",
+    "**Tarkista.** Akkuun menee vähemmän kuin verkosta otetaan."
+   ]
+  }
+ },
+ "virheet": {
+  "aika-ei-hyotysuhdetta": "Muista hyötysuhde. Vain osa energiasta menee akkuun.",
+  "aika-kerto": "Jaa hyötysuhteella, älä kerro.",
+  "energia-ei-hyotysuhdetta": "Tämä on verkosta otettu energia. Kerro vielä hyötysuhteella.",
+  "energia-jako": "Kerro hyötysuhteella, älä jaa."
+ }
+}

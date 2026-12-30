@@ -94,8 +94,8 @@ $$. In a measurement based on threshold voltages a difference of a few per cent 
 
 ## fy8-6-L2-01
 **Given:** wavelength $\lambda = 470\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
-**Asked:** the smallest voltage, that is the threshold voltage $U_\text{k}$, in volts
-**Principle:** An LED emits light only when each electron receives from the voltage source at least approximately the energy of one photon. At the threshold voltage the energy $eU_\text{k}$ of an electron is equal to the energy $\tfrac{hc}{\lambda}$ of a photon.
+**Asked:** the threshold voltage $U_\text{k}$, in volts
+**Principle:** The current and light of an LED grow steeply when each electron receives from the voltage source approximately the energy of one photon. At the threshold voltage the energy $eU_\text{k}$ of an electron is equal to the energy $\tfrac{hc}{\lambda}$ of a photon.
 **Formula:** At the threshold voltage the electron's energy is one photon's energy, $eU_\text{k} = E$, and $E = hf$, $c = f\lambda$, so $$
 \begin{aligned}
 eU_\text{k} &= hf \\
@@ -116,7 +116,7 @@ $$, so $e\lambda = 1.602 \cdot 10^{-19}\,\text{C} \cdot 470 \cdot 10^{-9}\,\text
 \begin{aligned}
 1240\,\text{V}\,\text{nm} : 470\,\text{nm} &\approx 2.6\,\text{V}
 \end{aligned}
-$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate. In the data sets of this chapter the difference is about $0.1\,\text{V}$.
+$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate; the difference is about $0.1\,\text{V}$.
 
 ## fy8-6-L2-02
 **Given:** peak wavelength $\lambda = 605\,\text{nm}$, threshold voltage $U_\text{k} = 1.95\,\text{V}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
@@ -267,7 +267,7 @@ $$, so if every electron created a photon, the radiated power would be about $3.
 ## fy8-6-L1-06
 **Find:** why an LED lights up only at the threshold voltage
 **Principle:** In an LED an electron drops from the conduction band into a hole in the valence band and gives up its energy as one photon whose energy is approximately $hf \approx E_\text{g}$. The electron receives the energy $eU$ from the voltage source, and at the threshold voltage $eU_\text{k} \approx hf$.
-**Model answer:** A photon can be produced only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon. At a smaller voltage the energy is not enough, so no photons are produced and the LED stays dark.
+**Model answer:** Photons are produced in large numbers only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon. At a clearly smaller voltage the energy is usually not enough, so very few photons are produced and the LED looks dark.
 
 After the threshold voltage the current increases steeply and more photons are produced, so the LED shines brighter.
 
@@ -321,7 +321,7 @@ The line fitted to these five points is $I = k(U - U_\text{k})$ with the slope $
 
 **Conversions:** Not needed in part b); in part c) $\lambda = 650\,\text{nm} = 650 \cdot 10^{-9}\,\text{m}$ and $1\,\tfrac{\text{J}}{\text{C}} = 1\,\text{V}$.
 
-**Substitution:** The fitted line passes through the midpoint of the points $(2.10\,\text{V};\ 14.92\,\text{mA})$, so $U_\text{k} = 2.10\,\text{V} - \dfrac{14.92\,\text{mA}}{61.5\,\text{mA/V}} = 2.10\,\text{V} - 0.243\,\text{V} = 1.857\,\text{V}$. Comparison: $\dfrac{hc}{e\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1.908\,\text{V}$
+**Substitution:** The fitted line passes through the mean point of these five points $(2.10\,\text{V};\ 14.92\,\text{mA})$, so $U_\text{k} = 2.10\,\text{V} - \dfrac{14.92\,\text{mA}}{61.5\,\text{mA/V}} = 2.10\,\text{V} - 0.243\,\text{V} = 1.857\,\text{V}$. Comparison: $\dfrac{hc}{e\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1.908\,\text{V}$
 
 **Answer:** $U_\text{k} = 1.86\,\text{V}$, three significant figures like the voltages. The measured threshold voltage is about $0.05\,\text{V}$ smaller than $\tfrac{hc}{e\lambda} = 1.91\,\text{V}$, which is a usual small difference.
 
@@ -398,7 +398,7 @@ $$
 
 **Substitution:** $hc = 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}$, so $\dfrac{hc}{\lambda_1} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3.2040 \cdot 10^{-19}\,\text{J} = 2.0000\,\text{eV}$ and $\dfrac{hc}{\lambda_2} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{640 \cdot 10^{-9}\,\text{m}} = 3.1039 \cdot 10^{-19}\,\text{J} = 1.9375\,\text{eV}$, so $\Delta E = 2.0000\,\text{eV} - 1.9375\,\text{eV} = 0.0625\,\text{eV}$
 
-**Answer:** $\Delta E = 0.0625\,\text{eV}$, three significant figures like the wavelengths. An LED is not monochromatic because the energies of its photons vary: the intensity is at least half of the maximum when the energy of a photon is between $1.94\,\text{eV}$ and $2.00\,\text{eV}$, and these photons make up the main part of the spectrum.
+**Answer:** $\Delta E \approx 0.06\,\text{eV}$. Significant figures are lost in the difference of two nearly equal energies: an uncertainty of $0.5\,\text{nm}$ in the wavelengths gives a difference of $0.059\ldots0.066\,\text{eV}$. An LED is not monochromatic because the energies of its photons vary: the intensity is at least half of the maximum when the energy of a photon is between $1.94\,\text{eV}$ and $2.00\,\text{eV}$, and these photons make up the main part of the spectrum.
 
 The energy of a photon at the peak is about $1.97\,\text{eV}$. The energy gap is a property of the material, but the electrons and holes in the bands are at slightly different energies because of thermal motion, so the energies of the photons are distributed over a narrow interval around the energy gap.
 
@@ -426,7 +426,7 @@ $$\begin{aligned}
 &= 0.336 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}$$
 
-The result of the group is $h = (6.4 \pm 0.3) \cdot 10^{-34}\,\text{J}\,\text{s}$, that is, the interval is $(6.04\text{–}6.71) \cdot 10^{-34}\,\text{J}\,\text{s}$. The difference from the accepted value is
+The result of the group is $h = (6.38 \pm 0.34) \cdot 10^{-34}\,\text{J}\,\text{s}$, that is, the interval is $(6.04\text{–}6.71) \cdot 10^{-34}\,\text{J}\,\text{s}$. The difference from the accepted value is
 
 $$\begin{aligned}
 &6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
@@ -542,7 +542,7 @@ Check from the points of the line: it passes through $(4.6;\ 1.80)$ and $(7.0;\ 
 **Formula:** The model gives $eU_\text{model} = hf$, so $U_\text{model} = \dfrac{hf}{e}$, and the difference is $\Delta U = U_\text{model} - U_\text{line}$.
 **Conversions:** None needed: $f$ is already in hertz and $1\,\tfrac{\text{J}}{\text{C}} = 1\,\text{V}$.
 **Substitution:** First the photon energy: $hf = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 7.0 \cdot 10^{14}\,\text{Hz} = 4.638 \cdot 10^{-19}\,\text{J}$. Then the model: $U_\text{model} = \dfrac{4.638 \cdot 10^{-19}\,\text{J}}{1.602 \cdot 10^{-19}\,\text{C}} = 2.895\,\text{V}$. Finally the difference: $\Delta U = 2.895\,\text{V} - 2.80\,\text{V} = 0.095\,\text{V}$.
-**Answer:** $\Delta U = 0.095\,\text{V}$, two significant figures because it is a small difference between two three-figure voltages. The measured value is about $0.1\,\text{V}$ lower than the model.
+**Answer:** $\Delta U \approx 0.10\,\text{V}$. The voltage read from the line, $2.80\,\text{V}$, is known to hundredths of a volt, so the difference is also given to hundredths (calculator result $0.095\,\text{V}$). The measured value is about $0.1\,\text{V}$ lower than the model.
 **Model answer (c):** The model assumes that all the energy $eU_\text{k}$ the electron gets becomes one photon. In a real LED the threshold voltage is an approximation found by a method: the structure and material of the LED, the temperature, the chosen current range and the place where the line is fitted all affect it.
 
 The electrons also get a little energy from thermal motion. So the measured voltage is usually a little lower, and the difference varies from one LED to another.

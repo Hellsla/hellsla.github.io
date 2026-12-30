@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Siirtymän fotoni",
+ "variantit": {
+  "aallonpituus": {
+   "tilanne": {
+    "lamppu": "Purkauslampun kaasussa olevassa atomissa elektroni siirtyy energiatasolta $-{{Y}}\\,\\text{eV}$ alemmalle tasolle $-{{A}}\\,\\text{eV}$. Samalla syntyy fotoni (valon energiapaketti). Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "atomi": "Kuvitteellisessa atomissa elektroni siirtyy energiatasolta $-{{Y}}\\,\\text{eV}$ alemmalle tasolle $-{{A}}\\,\\text{eV}$. Samalla syntyy fotoni (valon energiapaketti). Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "ioni": "Erään ionin elektroni siirtyy energiatasolta $-{{Y}}\\,\\text{eV}$ alemmalle tasolle $-{{A}}\\,\\text{eV}$. Samalla syntyy fotoni (valon energiapaketti). Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on fotonin aallonpituus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: ylempi taso $E_\\text{y}=-{{Y}}\\,\\text{eV}$, alempi taso $E_\\text{a}=-{{A}}\\,\\text{eV}$ sekä vakiot. Kysytään: $\\lambda$.",
+    "**Periaate.** Fotonin energia on tasojen energiaero, koska energia säilyy.",
+    "**Kaava.** $\\begin{aligned}\\dfrac{hc}{\\lambda}&=E_\\text{y}-E_\\text{a}\\\\[4pt]\\lambda&=\\dfrac{hc}{E_\\text{y}-E_\\text{a}}\\end{aligned}$",
+    "**Yksikönmuunnokset.** $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Elektronivoltteina $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, koska $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Sijoitus.** $\\lambda=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{-{{Y}}\\,\\text{eV}-(-{{A}}\\,\\text{eV})}$",
+    "**Vastaus.** $\\lambda\\approx{{a}}\\,\\text{nm}$. Tasojen luvuissa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Aallonpituus on näkyvän valon tai ultraviolettisäteilyn alueella. Se sopii elektronin siirtymään atomissa."
+   ]
+  },
+  "energiaero": {
+   "tilanne": {
+    "uv": "Atomi siirtyy alemmalle energiatasolle. Se lähettää ultraviolettisäteilyä, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "nakyva": "Atomi siirtyy alemmalle energiatasolle. Se lähettää näkyvää valoa, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "infrapuna": "Atomi siirtyy alemmalle energiatasolle. Se lähettää infrapunasäteilyä, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on näiden kahden energiatason ero elektronivoltteina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $\\lambda={{lam}}\\,\\text{nm}$ sekä vakiot. Kysytään: $\\Delta E$.",
+    "**Periaate.** Fotonin energia on tasojen energiaero, koska energia säilyy.",
+    "**Kaava.** $\\Delta E=hf=\\dfrac{hc}{\\lambda}$",
+    "**Yksikönmuunnokset.** $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Elektronivoltteina $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, koska $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Sijoitus.** $\\Delta E=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}$",
+    "**Vastaus.** $\\Delta E\\approx{{a}}\\,\\text{eV}$. Aallonpituudessa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Mitä lyhyempi aallonpituus on, sitä suurempi on energiaero. Atomin elektronin energiaerot ovat muutamia elektronivoltteja."
+   ]
+  },
+  "ylataso": {
+   "tilanne": {
+    "lamppu": "Purkauslampun kaasun energiatasot mitataan perustilasta. Perustila on alin taso, ja sen energia on nolla. Atomi siirtyy ylemmältä tasolta alemmalle tasolle. Alemman tason energia on ${{A}}\\,\\text{eV}$. Atomi lähettää fotonin, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kaasu": "Kuvitteellisen atomin energiatasot mitataan perustilasta. Perustilan energia on nolla. Atomi siirtyy ylemmältä tasolta alemmalle tasolle. Alemman tason energia on ${{A}}\\,\\text{eV}$. Atomi lähettää fotonin, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "ioni": "Erään ionin energiatasot mitataan perustilasta. Perustilan energia on nolla. Ioni siirtyy ylemmältä tasolta alemmalle tasolle. Alemman tason energia on ${{A}}\\,\\text{eV}$. Ioni lähettää fotonin, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on ylemmän tason energia elektronivoltteina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: alempi taso $E_\\text{a}={{A}}\\,\\text{eV}$ ja $\\lambda={{lam}}\\,\\text{nm}$. Kysytään: ylempi taso $E_\\text{y}$.",
+    "**Periaate.** Ylemmän tason energia on alemman tason energia lisättynä fotonin energialla. Näin on, koska energia säilyy.",
+    "**Kaava.** $E_\\text{y}-E_\\text{a}=\\dfrac{hc}{\\lambda}$. Siis $E_\\text{y}=E_\\text{a}+\\dfrac{hc}{\\lambda}$.",
+    "**Yksikönmuunnokset.** $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Elektronivoltteina $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, koska $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Sijoitus.** $E_\\text{y}={{A}}\\,\\text{eV}+\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}$",
+    "**Vastaus.** $E_\\text{y}\\approx{{a}}\\,\\text{eV}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Ylempi taso on korkeammalla kuin alempi taso. Siksi tuloksen täytyy olla suurempi kuin alemman tason energia."
+   ]
+  }
+ },
+ "virheet": {
+  "aallonpituus-summattu": "Laskit tasojen luvut yhteen. Energiaero on tasojen erotus: ylempi miinus alempi. Muista miinusmerkit.",
+  "aallonpituus-vain-ylempi": "Käytit vain ylemmän tason energiaa. Fotonin energia on kahden tason ero.",
+  "aallonpituus-vain-alempi": "Käytit vain alemman tason energiaa. Fotonin energia on kahden tason ero.",
+  "energiaero-jouleina": "Vastauksesi on jouleina. Muunna se elektronivolteiksi: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "energiaero-taajuus": "Laskit valon taajuuden terahertseinä. Energia on $\\Delta E=hf$: kerro taajuus Planckin vakiolla.",
+  "ylataso-vain-ero": "Laskit vain fotonin energian. Lisää se alemman tason energiaan.",
+  "ylataso-jouleja-lisatty": "Lisäsit jouleina olevan energian elektronivoltteihin. Muunna fotonin energia ensin elektronivolteiksi."
+ }
+}

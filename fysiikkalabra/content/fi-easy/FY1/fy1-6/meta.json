@@ -30,5 +30,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-tasainen-liike": "Tasaisessa liikkeessä nopeus pysyy samana. Vertaa putoamista siihen.",
+    "card:fy1-kulmakerroin": "Kulmakerroin kertoo, kuinka paljon pystyakselin suure muuttuu, kun vaaka-akselin suure kasvaa yhden yksikön.",
+    "fy1-2": "Yksikön muunnat kirjoittamalla vanhan yksikön tilalle sen arvon uudessa yksikössä."
+  }
 }

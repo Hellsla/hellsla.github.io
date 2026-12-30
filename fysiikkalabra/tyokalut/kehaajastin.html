@@ -113,7 +113,7 @@
     margin:.03em 0 .18em;
   }
 
-  .card.done .time{ color:var(--pink); }
+  .card.done .time{ color:var(--navy); background:var(--pink); width:fit-content; margin-left:auto; margin-right:auto; padding:0 .25em; border-radius:.2em; }
 
   .track{
     height:10px;
@@ -580,6 +580,17 @@
   html.full .setup{ display:none; }
   html.full .scene{ width:min(92vw, calc(100vh - 120px)); }
   html.full .card{ max-width:none; }
+
+  /* full screen: the digits take the screen, the animation is left out; time up turns the whole screen pink */
+  html.full, html.full body{ height:100%; margin:0; overflow:hidden; }
+  html.full body{ padding:0; }
+  html.full .card{ box-sizing:border-box; width:100vw; height:100vh; margin:0; border:0; box-shadow:none; display:flex; flex-direction:column; justify-content:center; }
+  html.full .scene{ width:100%; height:auto; flex:1 1 auto; min-height:0; display:flex; align-items:center; justify-content:center; border:0; margin:0; background:transparent; }
+  html.full .scene > :not(.time){ display:none; }
+  html.full .scene .time{ position:static; font-size:min(calc(165vw / var(--chars, 4)), 68vh); line-height:1; letter-spacing:0; margin:0; }
+  html.full .card.done{ background:var(--pink); }
+  html.full .card.done .time{ background:none; }
+  html.full .card.done .controls button:not(#startBtn){ background:var(--white); }
 </style>
 </head>
 <body>
@@ -657,7 +668,7 @@
   <p class="msg" id="msg" aria-live="polite"></p>
   <div class="controls">
     <button type="button" id="minusBtn" aria-label="Vähennä minuutti">−1</button>
-    <button type="button" id="startBtn">▶ Aloita</button>
+    <button type="button" id="startBtn">▶ Käynnistä</button>
     <button type="button" id="resetBtn" aria-label="Nollaa">↺</button>
     <button type="button" id="plusBtn" aria-label="Lisää minuutti">+1</button>
     <button type="button" id="soundBtn" aria-pressed="true" aria-label="Äänet päällä">🔊</button>
@@ -695,7 +706,7 @@
     own: "Your own time in minutes", soundOn: "Sound on", soundOff: "Sound off", pick: "Pick a time", min: "min", mins: "Minutes", secs: "Seconds", set: "Set", need: "Enter a time, for example 3 min.",
     fs: "Full screen", fsExit: "Exit full screen", mascot: "The Kiviruukki mascot"
   } : {
-    start: "▶ Aloita", pause: "⏸ Tauko", resume: "▶ Jatka", again: "▶ Uudelleen", title: "Ajastin", brand: "Kiviruukin lukio",
+    start: "▶ Käynnistä", pause: "⏸ Pysäytä", resume: "▶ Jatka", again: "▶ Uudelleen", title: "Ajastin", brand: "Kiviruukin lukio",
     elapsed: "Aikaa kulunut", left: "Jäljellä oleva aika", minus: "Vähennä minuutti", plus: "Lisää minuutti", plus5: "Lisää viisi minuuttia", reset: "Nollaa",
     own: "Oma aika minuutteina", soundOn: "Äänet päällä", soundOff: "Äänet pois", pick: "Valitse aika", min: "min", mins: "Minuutit", secs: "Sekunnit", set: "Aseta", need: "Anna aika, esimerkiksi 3 min.",
     fs: "Koko näyttö", fsExit: "Poistu koko näytöstä", mascot: "Kiviruukin teollinen maskotti"
@@ -858,6 +869,7 @@
 
   function render(){
     timeEl.textContent = fmt(remainingMs);
+    timeEl.style.setProperty("--chars", Math.max(4, timeEl.textContent.length));
     var pct = drawRing(remainingMs);
     progressEl.setAttribute("aria-valuenow", Math.round(pct));
     document.title = (tick ? fmt(remainingMs) + " – " : "") + L.title + " | " + L.brand;
@@ -990,13 +1002,20 @@
   });
 
   document.addEventListener("keydown", function(e){
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
     if (e.code === "Space" && !(e.target instanceof HTMLButtonElement) && !(e.target instanceof HTMLInputElement)){
       e.preventDefault();
       running() ? pause() : start();
     }
     if (TOOL && (e.key === "f" || e.key === "F") && !(e.target instanceof HTMLInputElement)) toggleFs();
   });
+
+  // a button pressed with the mouse or a finger gives up the focus, so Space starts and stops again (a keyboard press keeps it)
+  document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("button"); if (e.detail > 0 && b && document.activeElement === b) b.blur(); });
+  // ask before a reload or a link throws away a running or paused countdown
+  window.addEventListener("beforeunload", function(e){ if (running() || (remainingMs > 0 && remainingMs < totalMs)){ e.preventDefault(); e.returnValue = ""; } });
+  // Space and F pressed on the page that holds this one (ajastin.html), before anything in the frame has been clicked
+  window.addEventListener("message", function(e){ var d = e.data; if (!d || d.kehaajastin !== "key" || e.source !== window.parent || window.parent === window) return; if (d.key === " ") running() ? pause() : start(); else if (d.key === "f" && TOOL) toggleFs(); });
 
   // background tabs throttle intervals; resync when the page becomes visible
   document.addEventListener("visibilitychange", function(){ if (running()) update(); });
@@ -1021,7 +1040,7 @@
   function toggleFs(){
     var on = !document.documentElement.classList.contains("full");
     setFull(on);
-    if (window.parent !== window){ window.parent.postMessage({ kehaajastin: "fs", on: on }, "*"); return; }   // the page that holds this one goes full screen
+    if (TOOL && window.parent !== window){ window.parent.postMessage({ kehaajastin: "fs", on: on }, "*"); return; }   // the page that holds this one goes full screen
     var el = document.documentElement;
     if (on && el.requestFullscreen) el.requestFullscreen().catch(function(){});
     else if (!on && document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(function(){});
@@ -1032,15 +1051,22 @@
     window.parent.postMessage({ kehaajastin: "h", h: Math.ceil(document.body.getBoundingClientRect().height) }, "*");
   }
 
+  function initFullscreen(){
+    var controls = document.querySelector(".controls");
+    var fs = document.createElement("button");
+    fs.type = "button"; fs.id = "fsBtn"; fs.setAttribute("aria-pressed", "false"); fs.setAttribute("aria-label", L.fs); fs.title = L.fs;
+    fs.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:block;margin:auto"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+    controls.insertBefore(fs, soundBtn);
+    fs.addEventListener("click", toggleFs);
+    document.addEventListener("fullscreenchange", function(){ if (!document.fullscreenElement) setFull(false); });
+    window.addEventListener("message", function(e){ var d = e.data; if (d && d.kehaajastin === "full") setFull(!!d.on); });
+  }
+
   function initTool(){
     document.documentElement.classList.add("tool");
     document.body.classList.add("tool");
     var controls = document.querySelector(".controls");
     var plus = document.getElementById("plusBtn");
-    var fs = document.createElement("button");
-    fs.type = "button"; fs.id = "fsBtn"; fs.setAttribute("aria-pressed", "false"); fs.setAttribute("aria-label", L.fs); fs.title = L.fs;
-    fs.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:block;margin:auto"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
-    controls.insertBefore(fs, soundBtn);
     var setup = document.createElement("div");
     setup.className = "setup";
     setup.innerHTML =
@@ -1048,7 +1074,6 @@
       '<form class="free" novalidate><input type="text" inputmode="decimal" id="freeT" autocomplete="off" placeholder="' + L.min + '" aria-label="' + L.own + '">' +
       '<button type="submit">' + L.set + '</button><p class="err" id="freeErr" role="alert"></p></form>';
     controls.parentNode.insertBefore(setup, controls.nextSibling);
-    fs.addEventListener("click", toggleFs);
     Array.prototype.forEach.call(setup.querySelectorAll("[data-min]"), function(b){
       b.addEventListener("click", function(){ setTime(Math.round(+b.getAttribute("data-min") * 60000)); });
     });
@@ -1061,8 +1086,6 @@
       document.getElementById("freeErr").textContent = ms > 0 ? "" : L.need;
       if (ms > 0) setTime(ms);
     });
-    document.addEventListener("fullscreenchange", function(){ if (!document.fullscreenElement) setFull(false); });
-    window.addEventListener("message", function(e){ var d = e.data; if (d && d.kehaajastin === "full") setFull(!!d.on); });
     if (window.ResizeObserver) new ResizeObserver(postHeight).observe(document.body);
     window.addEventListener("load", postHeight);
   }
@@ -1079,6 +1102,7 @@
   }
 
   applyLang();
+  initFullscreen();
   if (TOOL) initTool();
   reset();
 })();

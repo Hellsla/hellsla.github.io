@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 93d3c3e0471d2a02
-none
+CONTENT-HASH: 699efa377610c9b7
 
 ## Blocking
 (none)
@@ -9,9 +8,9 @@ none
 (none)
 
 ## Checked
-- Delta, round 2: the 1-17 (student's error) Kaava now opens with the sentence defining $d$ and $e$. Opened review/shots/fy5-1-open-exercises-L2-1280-6.png (fi, current for this hash).
-- The definition line reads cleanly, both symbols are in LaTeX and the three-row aligned block (r = d - e, M = Fr, M = F(d - e)) is unchanged and aligned at the equals signs. Sijoitus, Vastaus and Järkevyys are intact. No clipping.
-- The earlier Major (symbols $d$ and $e$ undefined) is fixed. Other Kaava rewrites keep the previous PASS.
+- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
+- 1280: 1-1, 1-14 (text, rounded-up answer), 1-18 (30°, chain, reasonableness); 390: 1-14.
+- Wrong-answer feedback stays hidden; not judged visually.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

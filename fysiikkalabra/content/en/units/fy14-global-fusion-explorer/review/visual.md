@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fb32bb83c19af5b5
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 9bab875424cf5c9b
 
-1. Blocking: none. No stray asterisks, raw $ or \n in the built HTML (the only \n are LaTeX \nu and \neq); no horizontal overflow at 390 or 1280 px; answers open cleanly and math renders.
-2. Checked: the single box after the pitfalls list, 390 and 1280.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review (diff against origin/main, working tree), not a full review.
+- French-corner sentence; map panels of WEST, LHD and ASDEX from the edited facilities data. Map tiles were blocked by the sandbox, so markers on the base map were not judged.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.

@@ -64,12 +64,13 @@ course's `scope_notes` in `curriculum.json`, not here. Lines without a date pred
   count or volume the task sets (`10 min`, `400 cm³`, `4200 m`) is an exact value and does not limit the answer's
   significant figures; the measured data do, and a justification never says "kaksi numeroa kuten 10 min". FY1
   *Suureet, yksiköt ja SI-järjestelmä* states it to the student.
-- Significant figures (teacher 2026-11-15, P7): (a) 230 V is a value with three significant figures; (b) a measured
-  or rated value's trailing zeros are significant unless the task says otherwise (480 kW has three, so a
-  justification never says "kaksi ensimmäistä numeroa varmoja"); an exact value of the rule above (10 min) does not
-  limit the answer; (c) a
+- Significant figures (teacher 2026-11-15, P7; (a) and (b) changed by the teacher 2026-12-25, B 1027): (a) an
+  integer's trailing zeros are usually not significant (1500 W: two figures, 600 J: one), but the context can make
+  them so (a meter reading of 230 V); a decimal number's trailing zeros always are (2,50 m: three); (b) the student
+  infers this: no task text explains it and no given value is rewritten; only a solution may say how it read the
+  zeros; an exact value of the rule above (10 min) does not limit the answer; (c) a
   limit value is rounded to the safe side: an "enintään" value down (10,5 kW → 10 kW, 12,4 A → 12 A), a "vähintään"
-  value up (1,511 kg → 1,6 kg with two figures).
+  value up (1,511 kg → 1,6 kg with two figures); the solution says why, and one limit has one number (B 1028).
 - Values (teacher 2026-11-15, P8, P9): a constant or material value is the MAFY table's whenever MAFY has one;
   otherwise give the value and its source behind a link. Small differences are no contradiction and stay (P9): ice
   334 kJ/kg (MAFY 333), water 4190 J/(kg·K) (MAFY 4,182 kJ/(kg·K)), sound in air 340 or 343 m/s (MAFY 343,4), Mars
@@ -339,7 +340,7 @@ What the writer still owns:
   reviewers' one-sentence statement of what the lesson adds; the page does not show it.
 - **A figure goes right after the paragraph, table or list it explains** and nowhere else. The build sets the two
   side by side on a wide screen only when they are about as tall (`build.py fig_side`), otherwise the figure stands
-  under its text; after the unit the text runs on in the reading column. So keep the paragraph a figure explains
+  under its text. What follows the unit runs on beside what is left of the figure (`build.py fig_flow`; teacher 2026-12-25); a photograph right after the figure stands under it in the figure column when enough text follows; a new `##` section starts under it. So keep the paragraph a figure explains
   about the size the figure needs (roughly 40–110 words for a 600×330 figure), and put a figure that explains a
   whole subsection after that subsection's last paragraph, not after a 200-word block.
 - **Calculations** stay in the source as one inline chain per step (§1, §3); the page splits long chains into
@@ -380,7 +381,17 @@ Exam questions are studied for patterns only (§7); every task is original, with
 - **Its solution** follows CLAUDE.md "Lesson form" 7 per part (`### a)`: calc parts the full steps, word parts Kysytty ·
   Periaate · Mallivastaus, graph parts Kysytty · Kuvaaja (the model graph from figures.py) · Mallivastaus), then
   `### Yleisiä virheitä` (real mistakes) and, where another method is right, `### Hyväksytään myös`.
-- **Its rubric**: specific criteria worth 1–4 points each; a part's points are their sum. Use a shared key
+- **Its rubric**: specific criteria; a part's points are their sum. A task with `"rasti": true` (work queue 50, B 247,
+  B 253: the courses move one at a time) has one tick per criterion, all or nothing, so every criterion is worth
+  1 point (split an old 2-point one into two acts; the part's and task's points do not change); the other tasks still
+  take 1–4 points per criterion until their course is moved. **A criterion is an observable act**: the test is "could
+  another person look at the answer paper and say whether this is there?" If not, rewrite or split it. Write it in the
+  first person past, one act, at most about 30 words, starting with what was done ("Piirsin voimakuvion, jossa on
+  kolme voimaa"; en "I drew …"): never a judgement (ymmärrän, osaa, perustelee, selittää, arvioi: write the claim that
+  was written or the comparison that was made), and in a criterion's own text "oikea/oikein" only with a `detail` that says what is right. The
+  numbers and conditions that make the act checkable stay in the criterion, not in `detail`; the act fits every
+  accepted method (`### Hyväksytään myös` names the tick it earns). `practice.py check` enforces this on rasti tasks
+  and counts the rest (`--warnings` lists them). Use a shared key
   (graph_axes, graph_points, graph_fit, graph_read, equation, calculation, units_precision, reasonableness,
   uncertainty, error_sources, assumptions, conclusion) with a `detail` for this task's specifics; write a task-specific
   criterion with its own `tag` when no key fits. Never award points for irrelevant things. The page says the points
@@ -415,6 +426,12 @@ Exam questions are studied for patterns only (§7); every task is original, with
   that finds sentences already in the texts lists them in `docs/physics-phrases-known/<course>.tsv` (folder, file, rule,
   sentence), which CI lets pass until their correction deletes the row; any other hit fails (2026-11-15: heat-into,
   P1; liikekitka, P8).
+- **Finished text** (external review 2026-12-25, items 28–29): no task ids ("L2-01"), working notes ("tarkista
+  sanamuoto"), checker talk ("toleranssi kattaa"; saying how far a graph reading may vary is fine), empty steps written out ("Ei kuvaajaa") or visible
+  escapes; `scripts/internal_marks.py` (CI) fails a new one (known ones: `docs/internal-marks-known/`). A compound
+  broken in the wrong place in a table, card or title: add its joint to `scripts/hyphen_joints.txt`.
+- **The shown answer** is the part the task asks: write "Vastauslaatikkoon tulee kohdan c) tulos." and start the
+  answer step's parts "a) …", "c) …"; `scripts/answers_shown.py` (CI) fails a shown value that is not the checked one.
 
 ## 11. Figures in tasks and assessment (teacher's brief 2026-10-28, "kuvat löydettäviksi ja tehtäviin")
 - **Find before you draw.** `docs/figures/catalog.json` lists every figure of every course (built by `python
@@ -467,7 +484,8 @@ Exam questions are studied for patterns only (§7); every task is original, with
 - **Exit ticket** keeps one to three quick questions that the checks and exercises do not already ask; a question
   that only repeats a check is removed, not replaced.
 - **Guided self-assessment of written answers** (`explain`): own answer → model answer → observable criteria
-  ("Vastaus kertoo, että …", never "Osaan …") → "Mitä vastauksestani puuttuu?" lists the unticked criteria → where to
+  ("Vastaus kertoo, että …", never "Osaan …"; a shared `key` such as fbd_* brings its own first-person act,
+  §9) → "Mitä vastauksestani puuttuu?" lists the unticked criteria → where to
   practise (the task's `practice`, markdown with a link, or the theory and the exercises). Criteria assess what the
   question asks. No runtime grading, nothing stored but in the student's own browser.
 

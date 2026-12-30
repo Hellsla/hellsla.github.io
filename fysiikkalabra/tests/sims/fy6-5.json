@@ -307,5 +307,6 @@
   "expected": 0,
   "tol": 0.001,
   "note": "back to the start: the loop sum stays zero"
- }
+ },
+ {"setup": "(async () => { const R=[...document.querySelectorAll('#sim-root input[type=range]')], L=[...document.querySelectorAll('#sim-root select')], B=[...document.querySelectorAll('#sim-root button')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const W=(ms)=>new Promise((r)=>setTimeout(r,ms)); const until=(f)=>new Promise((r)=>{const t0=Date.now(); const g=()=>{ if (f() || Date.now()-t0>12000) r(); else setTimeout(g,50); }; g();}); document.getElementById('sim-root').scrollIntoView({block:'center'}); I(R[0],9); I(R[1],10); I(R[2],30); I(R[3],35); I(L[0],'A'); I(L[1],'F'); await W(250); })()", "expr": "(() => { const v={}; window.simState.labels.forEach((a)=>{const m=a.s.match(/^\\$I_(\\d) = ([0-9{},.]+)/); if(m) v[m[1]]=Number(m[2].replace('{,}','.'));}); return v[1]!==undefined && v[2]!==undefined && v[3]!==undefined ? Math.abs(v[2]+v[3]-v[1]) : 1; })()", "expected": 0, "tol": 0.0005, "note": "P1: koe 1 with R3 = 35 ohm: the currents written in the picture obey I1 = I2 + I3"}
 ]

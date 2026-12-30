@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 355d4ee453391fe6
+CONTENT-HASH: e96915dd6946c1ab
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json:249, L2-05 hint for 13,6054 — carried, outside this diff: "kuivan puun massa" is for air-dry wood — "ilmakuivan puun massa" (C).
 
 ## Checked
-- Hash 355d4ee453391fe6 at the start and at the end.
-- Delta only: fy2-5-L1-10 correct-option feedback, the 10^4 distractor feedback, the Tarkempi lasku row and a new Järkevyys row in solutions.md.
-- Correct-option feedback: 50 l · 0,75 kg/l = 37,5 ≈ 38 kg; 38 · 40 = 1520 ≈ 1500 MJ, which is still the 10^3 decade. The typo "megajoulejaa" is fixed.
-- 10^4 distractor: 500 l / 159 l = 3,1 barrels, so "yli kolmen öljytynnyrin verran" is right. 375 kg · 43,4 MJ/kg ≈ 1,6·10^4 MJ is unchanged and right.
-- Tarkempi lasku: 43,4 · 37,5 = 1627,5 MJ ≈ 1,6·10^3 MJ. The extremes 1250 and 2031 MJ are unchanged.
-- New Järkevyys: 1,6 GJ agrees with the result. 50 l at 6 l per 100 km gives 833 km ≈ 800 km, a realistic range. This is a real check (previous Polish done).
-- answers.py is not in the diff, and its reference (1627,5 MJ, decade 3) still matches.
-- The head estimate (40 · 40 = 1600) and the feedback (38 · 40 ≈ 1500) use different roundings of the same estimate. Both give 10^3, so this is consistent at the level of a decade (C).
+- Delta judged: L1-08 solution and one hint typeset as a formula.
+- L1-08: 144 MJ : 3.6 MJ/kWh = 40.0 kWh; three figures as in 144 MJ, the factor is exact.
+- The mass (three kilograms in the text) is indeed not needed; 48 MJ/kg · 3.0 kg = 144 MJ agrees with the table.
+- Answer 40 with 2 % tolerance fits; the wrong value 518.4 is 144 · 3.6.
+- Hint 4335: energy multiplied by the heating value; E = Hm is the right relation.
+- Hash the same at the start and at the end.

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3f2e828fc2f8483e
+CONTENT-HASH: 2e1cfbcbc578c7b7
 
 ## Blocking
+- none
 
 ## Polish
-- exercises.json fy7-14-L2-09 — feedback "The result has same order of magnitude" lost its article; write "has the same order of magnitude" (and note it differs from the correct decade only by wording: the 10^-7 vs 10^-6 distinction is the real point).
+- none
 
 ## Checked
-- Delta only: L2-09 distractor changed, one feedback line, solution reasonableness, answers.py.
-- New 10^2 m distractor: 550/(4·1.38)=99.6 read as metres = 9.96e1 m, decade 2; single named slip, feedback repairs it with the unit conversion. Previous border-value polish resolved.
-- Remaining distractors 10^-4 (nm as µm) and 10^-6 (d = λ, 5.5e-7 m) stay clear of the rounding border.
-- Reasonableness now says about a fifth of the wavelength (99.6:550 ≈ 0.18): correct, garbled wording fixed.
-- Language checked: en. Hash 3f2e828fc2f8483e at start and end.
+- L3-02 (now uncoated, 4,3 %): 0.957^8 = 70.36 %, matches answers.py and the solution; adding the losses (65.6 %) falls outside tolerance.
+- L3-02 solution is followable: transmission per surface, product, then comparison with coated surfaces (90 %, about 20 points).
+- Level 3 still justified; the set still practises coatings elsewhere.
+- Hash unchanged at start and end.
+- en tolerances 0.045 agree with the solution ranges 1.27–1.36 and 12.0–12.9 µm; wording fixes read well.
+- Language checked: en.

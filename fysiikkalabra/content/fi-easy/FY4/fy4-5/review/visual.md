@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a102e18532ecd6fe
+CONTENT-HASH: c4f456385a4180cb
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim 390 px, Voimakuvio panel — the panel's left edge is now a soft grey shadow line; at 360 px it is barely visible, fine, but keep it from darkening in print.
+- [Minor] fig-17-390, fig-18-390 (Esimerkki 3, unchanged) — the $\overline{N}$ label crosses the box outline — move it a few units left.
 
 ## Checked
-- review/shots/fy4-5-sim-390.png, fy4-5-sim-t50-1280.png (sim with controls, readout, moving state, velocity arrow).
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-5-ennen-jalkeen.png (360, 390, 1280 px; pull, push, components, steep angle) and fy4-5-koko-360.png (whole sim, before and after).
-- Delta: only drawing changed. Labels, arrow positions and text did not move. Force arrows stay red, velocity blue, labels are LaTeX with vector bars, nothing clipped, scenery is restrained and does not touch the arrows or labels. Rope, handle and sled read clearly. The force diagram's content is unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: sim-390/1280 and t100-390; figs 1, 6–9, 12–14, 16–20 (390), fig-row and theory-1280-1, stage-selita-390-2/3, contact-3, open-tarkista-1280-3/4; own 390 px renders of the opened Johtopäätös and "Piirrä itse" model answers; nothing clipped.

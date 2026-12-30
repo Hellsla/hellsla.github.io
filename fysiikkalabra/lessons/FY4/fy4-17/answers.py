@@ -19,7 +19,7 @@ a["fy4-17-L2-02"] = (1 - 917 / 1000) * 100             # ice floe: share above =
 a["fy4-17-L2-03"] = 5.00e3 * 1000 / 1020               # ship 5,00·10³ t = 5,00·10⁶ kg in sea water: V_syrj = m/ρ = 4901,96 m³
 a["fy4-17-L2-04"] = 1000 * 8.0 / (8.0 - 6.0)           # graph: G = 8,0 N, reading 6,0 N, F_noste = 2,0 N → ρ_k = ρ_water G/F_noste = 4000 kg/m³
 a["fy4-17-L2-05"] = 1.20e5 / (1000 * 6.00 * 20.0)      # barge: m = ρ A h → h = 1,20·10⁵/(1000 · 120) = 1,00 m
-a["fy4-17-L2-07"] = (1.29 - 0.179) * 10.0 - 2.00      # helium balloon with a load, floating in the air: m_load = (ρ_air − ρ_He) V − m_shell = 11,11 − 2,00 = 9,11 kg
+a["fy4-17-L2-07"] = (1.29 - 0.179) * 10.0 - 2.00      # helium balloon with a load, floating in the air: m_load = (ρ_air − ρ_He) V − m_shell = 11,11 − 2,00 = 9,11 kg; subtraction rule shows 9,1 kg (1,29 has two decimals)
 # Level 3: reasoning, two ideas, an unfamiliar context
 a["fy4-17-L3-01"] = 1.00e5 * (1 - 917 / 1020)          # iceberg: V_above = V (1 − ρ_ice/ρ_sea) = 1,00·10⁵ · 0,10098 = 10098 m³
 a["fy4-17-L3-02"] = (2.00 / 1000 - 2.00 / 2.50e3) * 1000   # stone: in the boat m/ρ_water = 2,00 dm³, in water m/ρ_stone = 0,800 dm³ → 1,20 dm³ less

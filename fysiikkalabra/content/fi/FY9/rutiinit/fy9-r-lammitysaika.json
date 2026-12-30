@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Lämmitysaika, teho ja lämpötila",
+ "variantit": {
+  "la-t": {
+   "tilanne": {
+    "vedenkeitin": "Vedenkeittimen teho on ${{P}}\\,\\text{kW}$. Se lämmittää vettä, jonka massa on ${{m}}\\,\\text{kg}$, niin että lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "liesi": "Keittolevyn teho on ${{P}}\\,\\text{kW}$. Se lämmittää vettä, jonka massa on ${{m}}\\,\\text{kg}$, niin että lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Laske lämmitysaika yksikössä $\\text{s}$, kun kaikki energia siirtyy veteen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{kW}$, $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$. Kysytty: aika $t$.",
+    "**Periaate.** Laitteen siirtämä energia on yhtä suuri kuin veden saama lämpömäärä.",
+    "**Kaava.** $Pt=cm\\Delta T\\;\\Rightarrow\\;t=\\dfrac{cm\\Delta T}{P}$",
+    "**Muunnokset.** $c$ on kilojouleina ja $P$ kilowatteina, joten kilot supistuvat.",
+    "**Sijoitus.** $t=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{ {{P}} }\\,\\text{s}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Korkeintaan muutaman litran veden lämmittäminen kotitalouden laitteella kestää tavallisesti alle minuutista noin neljännestuntiin, joten tulos on uskottava."
+   ],
+   "kuva_alt": "Astia, jossa on vettä, lämmittimen päällä: teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
+  },
+  "la-p": {
+   "tilanne": {
+    "vedenkeitin": "Vedenkeitin lämmittää vettä, jonka massa on ${{m}}\\,\\text{kg}$, niin että lämpötila nousee ${{dT}}\\,\\text{K}$ ajassa ${{tm}}\\,\\text{min}$. Veden ominaislämpökapasiteetti on ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "liesi": "Keittolevy lämmittää vettä, jonka massa on ${{m}}\\,\\text{kg}$, niin että lämpötila nousee ${{dT}}\\,\\text{K}$ ajassa ${{tm}}\\,\\text{min}$. Veden ominaislämpökapasiteetti on ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Laske veden lämmittämiseen käytetty teho yksikössä $\\text{W}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$, $t={{tm}}\\,\\text{min}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$. Kysytty: teho $P$.",
+    "**Periaate.** Teho on veden saama lämpömäärä jaettuna ajalla.",
+    "**Kaava.** $P=\\dfrac{cm\\Delta T}{t}$",
+    "**Muunnokset.** ${{c}}\\,\\text{kJ}={{c}}\\cdot1000\\,\\text{J}$ ja ${{tm}}\\,\\text{min}={{tm}}\\cdot60\\,\\text{s}$.",
+    "**Sijoitus.** $P=\\dfrac{ {{c}}\\cdot1000\\cdot{{m}}\\cdot{{dT}} }{ {{tm}}\\cdot60 }\\,\\text{W}$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kotitalouden lämmityslaitteen teho on tyypillisesti satoja watteja tai muutama kilowatti."
+   ],
+   "kuva_alt": "Astia, jossa on vettä, lämmittimen päällä: teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
+  },
+  "la-dt": {
+   "tilanne": {
+    "vedenkeitin": "Vedenkeittimen teho on ${{P}}\\,\\text{kW}$. Se lämmittää ajan ${{ts}}\\,\\text{s}$ vettä, jonka massa on ${{m}}\\,\\text{kg}$. Veden ominaislämpökapasiteetti on ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "liesi": "Keittolevyn teho on ${{P}}\\,\\text{kW}$. Se lämmittää ajan ${{ts}}\\,\\text{s}$ vettä, jonka massa on ${{m}}\\,\\text{kg}$. Veden ominaislämpökapasiteetti on ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Laske veden lämpötilan muutos, kun kaikki energia siirtyy veteen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{kW}$, $t={{ts}}\\,\\text{s}$, $m={{m}}\\,\\text{kg}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$. Kysytty: lämpötilan muutos $\\Delta T$.",
+    "**Periaate.** Laitteen siirtämä energia $Pt$ on yhtä suuri kuin veden saama lämpömäärä $cm\\Delta T$.",
+    "**Kaava.** $Pt=cm\\Delta T\\;\\Rightarrow\\;\\Delta T=\\dfrac{Pt}{cm}$",
+    "**Muunnokset.** $P$ on kilowatteina ja $c$ kilojouleina, joten kilot supistuvat.",
+    "**Sijoitus.** $\\Delta T=\\dfrac{ {{P}}\\cdot{{ts}} }{ {{c}}\\cdot{{m}} }\\,\\text{K}$",
+    "**Vastaus.** $\\Delta T={{a}}\\,\\text{K}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Normaalissa ilmanpaineessa vesi ei lämpene yli sataa astetta, ja lämpötilan muutos on alle $100\\,\\text{K}$."
+   ],
+   "kuva_alt": "Astia, jossa on vettä, lämmittimen päällä: teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
+  }
+ },
+ "virheet": {
+  "la-t-ei-muunnosta": "Etuliitteet kilo supistuvat keskenään. Älä kerro tuhannella.",
+  "la-t-kertolasku": "Kerroit teholla. Aika on energia jaettuna teholla: $t=cm\\Delta T/P$.",
+  "la-p-ei-sekunteja": "Aika on minuutteina. Teho on watteina, kun aika on sekunteina: $1\\,\\text{min}=60\\,\\text{s}$.",
+  "la-p-ei-muunnosta": "Muunna sekä kilojoulet jouleiksi että minuutit sekunneiksi.",
+  "la-dt-kerroin": "Kilot supistuvat: $P$ kilowatteina ja $c$ kilojouleina. Älä kerro tuhannella.",
+  "la-dt-ei-massaa": "Veden massa puuttuu nimittäjästä: $\\Delta T=Pt/(cm)$."
+ }
+}

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bae446f409b96ef9
+CONTENT-HASH: 19f85a8670d93559
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy5-9-sim-1280 — the fullscreen button covers the top-right "n = 0" counter of the graph panel — move the button or the counter a few pixels (existing layout, not caused by this diff).
+- [Minor] inquiry.json `avoin-1` prompt and title — "spring oscillator", while the chapter and simulation say "mass on a spring" — "the period of a mass on a spring".
 
 ## Checked
-- Delta (assets/sims/fy5/fy5-9/sim.js): the new backdrop gradient, rail, wall shading and panel edge shadows.
-- Opened sim-1280 (initial state): the spring, wall, rail, red force and orange acceleration arrows and the equilibrium line are clear. The new shading is subtle and hides no labels.
-- Opened sim-t50-390: the spring is clear, F, a and v are in separate colours, the graph and the energy bar are readable and the controls are unchanged.
-- Opened docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-9-ennen-jalkeen.png (360, 390 and 1280 px, spring and pendulum, before and after): the contrast of arrows, labels and curves is the same or better. Nothing is clipped, and the backdrop does not reduce the legibility of the text.
-- I did not open the pendulum captures at full size. The audit image covers them. No text or figure changed.
+- sim-390, sim-t25-390, sim-1280, sim-t50-1280, exp-koe-3-390-1, exp-koe-4-390-1, lab-1280.
+- Delta: the force arrow sits at the block's face, clear of the velocity and acceleration arrows; pendulum arrows unclipped; orange/green energy bar labels readable; "n" counter fits at both widths.
+- Not open in any capture opened, judged from source: `avoin-1` (inside "More to investigate"; wording and four-column table, identical values to Finnish), the feedback lead-ins, conclusion prompt and `mittaus` solution.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

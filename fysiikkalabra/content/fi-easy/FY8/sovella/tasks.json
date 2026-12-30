@@ -1,8 +1,9 @@
 {
-  "intro": "Viisi tehtävää kokoaa moduulin asiat yhteen: fotonit ja atomin energiatasot, radioaktiivinen hajoaminen ja sen energia, säteilyn mittaaminen ja säteilyturvallisuus, perushiukkaset ja varhainen maailmankaikkeus sekä fissio ja ydinvoima. Jokaisessa tehtävässä päätät itse, mitkä mallit sopivat tilanteeseen. Perustelet myös valintasi.",
+  "intro": "Viisi tehtävää kokoaa moduulin asiat yhteen: fotonit ja atomin energiatasot, radioaktiivinen hajoaminen ja sen energia, säteilyn mittaaminen ja säteilyturvallisuus, perushiukkaset ja varhainen maailmankaikkeus sekä fissio ja ydinvoima. Jokaisessa tehtävässä päätät itse, mitkä mallit sopivat tilanteeseen. Perustelet myös valintasi. Arvioi laskutehtävissä myös lyhyesti, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy8-s1",
+      "rasti": true,
       "title": "Revontulet",
       "source": "statistics",
       "source_note": "Happiatomin energiatasot ja spektriviivat: NIST Atomic Spectra Database (tarkistettu 2026), pyöristetty. Viritystilojen elinajat ja revontulten korkeudet ovat kirjallisuuden tyypillisiä arvoja.",
@@ -21,9 +22,10 @@
           },
           "criteria": [
             {
-              "text": "Laskee kummankin värin fotonin energian, $2{,}22\\,\\text{eV}$ ja $1{,}97\\,\\text{eV}$. Fotoni on valon hiukkanen. Yhdistää energiat kuvan tasojen erotukseen: vihreä syntyy siirtymässä ylemmästä viritystilasta alempaan ja punainen siirtymässä alemmasta viritystilasta perustilaan.",
+              "text": "Laskin kummankin värin fotonin energian ($2{,}22$ ja $1{,}97\\,\\text{eV}$) tai tasovälien aallonpituudet ($559$ ja $629\\,\\text{nm}$). Kirjoitin, mikä tasoväli antaa kunkin värin.",
               "tag": "transfer",
-              "points": 1
+              "points": 1,
+              "detail": "Vihreä: ylemmästä viritystilasta alempaan. Punainen: alemmasta viritystilasta perustilaan."
             },
             {
               "key": "equation",
@@ -54,7 +56,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että elektroni menettää jokaisessa virittävässä törmäyksessä vähintään tasojen erotuksen $4{,}19\\,\\text{eV}$. Virityksiä on siis enintään liike-energian ja tämän energian osamäärä.",
+              "text": "Kirjoitin, että elektroni menettää virittävässä törmäyksessä vähintään $4{,}19\\,\\text{eV}$. Virityksiä on enintään liike-energia jaettuna tällä.",
               "tag": "transfer",
               "points": 1
             },
@@ -77,17 +79,17 @@
           "text": "Punaista revontulta syntyy enimmäkseen yli $200\\,\\text{km}$:n korkeudella. Vihreää revontulta syntyy noin $100$–$150\\,\\text{km}$:n korkeudella, jossa ilma on paljon tiheämpää. Ylempi viritystila purkautuu keskimäärin noin $0{,}7\\,\\text{s}$:n kuluttua viritymisestä. Alempi viritystila purkautuu vasta noin $110\\,\\text{s}$:n kuluttua. Selitä näiden tietojen avulla, miksi punaista valoa ei synny alempana. Selitä myös, miksi revontulten valon spektri koostuu erillisistä viivoista.",
           "criteria": [
             {
-              "text": "Selittää, että atomin energia voi olla vain tiettyjä arvoja. Fotonin energia ja siksi myös aallonpituus vastaa aina jonkin kahden tason erotusta. Spektrissä on siksi vain näitä viivoja.",
+              "text": "Kirjoitin, että atomin energia voi olla vain tiettyjä arvoja. Fotonin energia on aina kahden tason erotus. Siksi spektrissä on vain tiettyjä viivoja.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että tiheässä ilmassa viritetty atomi törmää toiseen hiukkaseen paljon useammin kuin kerran $110\\,\\text{s}$:ssa. Törmäys purkaa viritystilan: energia siirtyy toiselle hiukkaselle, eikä fotonia synny.",
+              "text": "Kirjoitin, että tiheässä ilmassa atomi törmää monta kertaa $110\\,\\text{s}$:n aikana eikä ehdi säteillä. Törmäys purkaa viritystilan ilman fotonia.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että ylemmän tason elinaika $0{,}7\\,\\text{s}$ on niin lyhyt, että moni atomi ehtii lähettää vihreän fotonin ennen törmäystä myös tiheämmässä ilmassa.",
+              "text": "Kirjoitin, että elinaika $0{,}7\\,\\text{s}$ on lyhyt. Moni atomi ehtii lähettää vihreän fotonin ennen törmäystä, vaikka ilma on tiheämpää.",
               "tag": "concept",
               "points": 1
             },
@@ -120,12 +122,12 @@
               "detail": "$\\lambda_\\text{max} \\approx 1110\\,\\text{nm}$ (noin $1{,}1\\,\\mu\\text{m}$). Kenno havaitsee siis revontulten vihreän ja punaisen valon."
             },
             {
-              "text": "Laskee tai perustelee, että $1500\\,\\text{nm}$:n fotonin energia, noin $0{,}83\\,\\text{eV}$, on pienempi kuin $1{,}12\\,\\text{eV}$.",
+              "text": "Näytin laskulla tai rajan $1110\\,\\text{nm}$ avulla, että $1500\\,\\text{nm}$:n fotonin energia on alle $1{,}12\\,\\text{eV}$.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Selittää, että voimakkaampi säteily tarkoittaa enemmän fotoneja, ei suurempaa fotonin energiaa. Yksikään fotoni ei nosta elektronia johtavuusvyölle, joten väite on väärä.",
+              "text": "Kirjoitin, että väite on väärä. Voimakkaampi säteily tuo lisää fotoneja, mutta yhden fotonin energia ei kasva eikä riitä.",
               "tag": "concept",
               "points": 1
             }
@@ -141,6 +143,7 @@
     },
     {
       "id": "fy8-s2",
+      "rasti": true,
       "title": "Marsmönkijän voimanlähde",
       "source": "statistics",
       "source_note": "NASA, MMRTG-generaattorin tiedot (Curiosity ja Perseverance), pyöristetty; atomimassat AME2020; puoliintumisajat NNDC (tarkistettu 2026).",
@@ -158,7 +161,7 @@
           },
           "criteria": [
             {
-              "text": "Reaktioyhtälö on ${}^{238}_{94}\\text{Pu} \\rightarrow {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}$. Nukleoniluku ja varaus säilyvät eli pysyvät samoina.",
+              "text": "Kirjoitin reaktioyhtälön ${}^{238}_{94}\\text{Pu} \\rightarrow {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}$. Nukleoniluku ja varaus säilyvät.",
               "tag": "concept",
               "points": 1
             },
@@ -200,7 +203,7 @@
           ],
           "criteria": [
             {
-              "text": "Perustelee, että aktiivisuus on teho jaettuna yhden hajoamisen energialla: $A = \\dfrac{P}{Q} \\approx 2{,}2 \\cdot 10^{15}\\,\\text{Bq}$. Aktiivisuus kertoo, kuinka monta hajoamista tapahtuu sekunnissa. Energia $Q$ on muutettu jouleiksi.",
+              "text": "Laskin aktiivisuuden: $A = \\dfrac{P}{Q} \\approx 2{,}2 \\cdot 10^{15}\\,\\text{Bq}$. Muutin energian jouleiksi.",
               "tag": "transfer",
               "points": 1
             },
@@ -215,7 +218,8 @@
               "detail": "$m \\approx 3{,}5\\,\\text{kg}$"
             },
             {
-              "key": "reasonableness",
+              "text": "Laskin, kuinka suuri osa plutoniumista on plutonium-238:aa (noin $83\\,\\%$). Tarkistin, että osuus on alle $100\\,\\%$.",
+              "tag": "math",
               "points": 1,
               "detail": "Plutoniumin osuus $\\text{PuO}_2$:sta on $238 : 270$, joten plutoniumia on noin $4{,}2\\,\\text{kg}$. Noin $83\\,\\%$ siitä on plutonium-238:aa. Loput on muita plutoniumin isotooppeja."
             }
@@ -228,24 +232,27 @@
           "text": "Miksi vuosikymmeniä kestävään lentoon valitaan plutonium-238? Perustele taulukon jokaisen muun aineen kohdalla, miksi se hylätään. Mikä on säteilyturvallisuuden kannalta tärkeää, kun generaattori kootaan ja laukaistaan Maasta?",
           "criteria": [
             {
-              "text": "Polonium-210: puoliintumisaika on lyhyt lentoon verrattuna. Teho putoaisi jo vuodessa noin kuudesosaan.",
+              "text": "Hylkäsin polonium-210:n. Sen puoliintumisaika on liian lyhyt, ja teho putoaisi nopeasti.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Teho putoaisi vuodessa noin kuudesosaan."
             },
             {
-              "text": "Uraani-238: aktiivisuus ytimien määrää kohti on kääntäen verrannollinen puoliintumisaikaan. Se on siis noin $5 \\cdot 10^{7}$ kertaa pienempi kuin plutonium-238:lla, ja tarvittava massa olisi valtava.",
+              "text": "Hylkäsin uraani-238:n. Sen puoliintumisaika on pitkä, joten aktiivisuus on pieni ja massaa tarvittaisiin valtavasti.",
               "tag": "transfer",
-              "points": 1
+              "points": 1,
+              "detail": "Aktiivisuus ydintä kohti on noin $5 \\cdot 10^{7}$ kertaa pienempi kuin plutonium-238:lla."
             },
             {
-              "text": "Koboltti-60: läpitunkeva gammasäteily vaatisi raskaan suojan ja vaurioittaisi elektroniikkaa. Alfahiukkaset taas pysähtyvät jo polttoaineeseen, ja niiden energia muuttuu sisäenergiaksi.",
+              "text": "Hylkäsin koboltti-60:n, koska sen gammasäteily vaatisi raskaan suojan ja vaurioittaisi elektroniikkaa, kun taas alfahiukkaset pysähtyvät polttoaineeseen.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että alfasäteily ei läpäise generaattorin kuorta. Plutonium on kuitenkin hyvin vaarallista elimistön sisällä. Siksi polttoaine on kestävänä keraamina kapseleissa, jotka eivät saa rikkoutua laukaisuonnettomuudessa.",
+              "text": "Kirjoitin, että alfasäteily ei läpäise kuorta mutta plutonium on elimistössä vaarallista. Siksi polttoaineen pitää pysyä kapseleissa myös onnettomuudessa.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "Polttoaine on kestävää keraamia kapseleissa."
             }
           ]
         },
@@ -270,7 +277,7 @@
           ],
           "criteria": [
             {
-              "text": "Perustelee, että lämpöteho on verrannollinen aktiivisuuteen ja siten hajoamattomien ytimien määrään. Teho pienenee siis hajoamislain mukaan: $P = P_0 \\left(\\tfrac{1}{2}\\right)^{t / T_{1/2}}$.",
+              "text": "Kirjoitin, että teho on verrannollinen aktiivisuuteen. Siksi $P = P_0 \\left(\\tfrac{1}{2}\\right)^{t / T_{1/2}}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -303,7 +310,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että alfahiukkaset pysähtyvät keuhkokudokseen. Vuodessa siihen absorboituu energia $E = AtQ$, kun aktiivisuus pysyy vuoden ajan likimain vakiona. Laskee $E \\approx 2{,}8 \\cdot 10^{-4}\\,\\text{J}$.",
+              "text": "Kirjoitin, että alfahiukkaset pysähtyvät keuhkoon. Laskin vuoden energian $E = AtQ \\approx 2{,}8 \\cdot 10^{-4}\\,\\text{J}$. Aktiivisuus pysyy vuoden likimain samana.",
               "tag": "transfer",
               "points": 1
             },
@@ -334,6 +341,7 @@
     },
     {
       "id": "fy8-s3",
+      "rasti": true,
       "title": "Koulun cesiumlähde",
       "source": "example",
       "source_note": "Pulssimäärät on laskettu mallista, ja niihin on lisätty satunnaisvaihtelua mittauksen tapaan. Ne eivät ole oikean mittauksen tuloksia. Ulkoilman taustasäteilyn annosnopeus: STUK (2026).",
@@ -346,7 +354,7 @@
           "text": "Opiskelija olettaa kolme asiaa. Lähde on pistemäinen. Sen säteily leviää tasaisesti kaikkiin suuntiin. Putki havaitsee aina saman osuuden sen ikkunaan osuvista fotoneista. Piirrä kuvaaja, jonka pisteiden pitäisi tämän oletuksen mukaan olla origon kautta kulkevalla suoralla. Mitä kuvaajasta voi päätellä?",
           "criteria": [
             {
-              "text": "Vähentää taustan $22{,}4\\,\\tfrac{1}{\\text{min}}$ jokaisesta lukemasta. Perustelee, että säteily jakautuu pallon pinnalle, jonka ala on $4\\pi r^2$. Mallin mukaan nettopulssitaajuus $R$ on siis verrannollinen suureeseen $\\tfrac{1}{r^2}$.",
+              "text": "Vähensin taustan $22{,}4\\,\\tfrac{1}{\\text{min}}$ jokaisesta lukemasta. Kirjoitin, että $R$ on verrannollinen $\\tfrac{1}{r^2}$:een, koska säteily leviää pallopinnalle $4\\pi r^2$.",
               "tag": "transfer",
               "points": 1
             },
@@ -375,6 +383,7 @@
           "id": "b",
           "kind": "graph",
           "points": 5,
+          "figure": "fy8-sovella/fy8-s3-gm",
           "text": "Opettaja huomauttaa, että GM-putken herkkä tilavuus on ikkunan takana. Malli voi silti päteä, jos etäisyydeksi otetaan $r + d$. Tässä $d$ on ikkunan ja putken tehollisen havaintokohdan välimatka. Muodosta aineistosta kuvaaja, jonka pisteiden pitäisi tämän mallin mukaan olla suoralla. Määritä kuvaajasta $d$.",
           "answer": {
             "value": 1.3,
@@ -383,7 +392,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että mallista $R = \\dfrac{K}{(r + d)^2}$ saadaan $\\dfrac{1}{\\sqrt{R}} = \\dfrac{r + d}{\\sqrt{K}}$. Suure $\\tfrac{1}{\\sqrt{R}}$ on siis $r$:n ensimmäisen asteen funktio, ja suora leikkaa $r$-akselin kohdassa $r = -d$.",
+              "text": "Sain mallista $R = \\dfrac{K}{(r + d)^2}$ yhtälön $\\dfrac{1}{\\sqrt{R}} = \\dfrac{r + d}{\\sqrt{K}}$. Kirjoitin, että suora leikkaa $r$-akselin kohdassa $r = -d$.",
               "tag": "transfer",
               "points": 1
             },
@@ -398,7 +407,8 @@
               "detail": "Piirtää suoran, joka sopii kaikkiin pisteisiin, ja jatkaa sitä $r$-akselille asti."
             },
             {
-              "key": "graph_read",
+              "text": "Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen nettopulssitaajuuksien suhteesta. Jätin laskun tai suoran jatkeen näkyviin.",
+              "tag": "graph",
               "points": 1,
               "detail": "Lukee tai laskee leikkauskohdan $r$-akselilla sovitetulta suoralta kahdesta pisteestä, jotka ovat mittausalueen päissä (esimerkiksi $r = 2{,}0\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$), ei kahdesta vierekkäisestä mittauspisteestä."
             },
@@ -413,7 +423,7 @@
           "id": "c",
           "kind": "word",
           "points": 3,
-          "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Kumpi mittauspiste on epävarmempi ja miksi? Miten mittausta voisi parantaa?",
+          "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Nimeä satunnaisvaihtelun lisäksi toinen epävarmuuden syy. Kerro, miten se vaikuttaa pulssitaajuuteen. Miten kaukaisten ja lähellä olevien pisteiden mittausta voisi parantaa? Perustele.",
           "criteria": [
             {
               "key": "uncertainty",
@@ -421,14 +431,16 @@
               "detail": "Etäisyydellä $20\\,\\text{cm}$: $\\Delta N \\approx \\sqrt{94} \\approx 10$. Nettopulssitaajuus $72 \\pm 10\\,\\tfrac{1}{\\text{min}}$ on siis epävarma noin $14\\,\\%$. Etäisyydellä $2{,}0\\,\\text{cm}$: $\\sqrt{3048} \\approx 55$ eli vain noin $2\\,\\%$."
             },
             {
-              "key": "error_sources",
+              "text": "Nimesin satunnaisuuden lisäksi toisen syyn, esimerkiksi etäisyyden lukemisen. Kirjoitin, miten se vaikuttaa pulssitaajuuteen.",
+              "tag": "experiment",
               "points": 1,
               "detail": "Lähellä lähdettä etäisyyden lukemisen virhe korostuu. Esimerkiksi $1\\,\\text{mm}$:n virhe muuttaa pulssitaajuutta noin $6\\,\\%$, koska $R$ riippuu etäisyyden neliöstä."
             },
             {
-              "text": "Ehdottaa kaukaisille pisteille pidempää laskenta-aikaa, koska suhteellinen satunnaisvaihtelu pienenee kuten $\\tfrac{1}{\\sqrt{N}}$. Lähipisteille ehdottaa tarkempaa etäisyyden asettamista, esimerkiksi telinettä.",
+              "text": "Ehdotin kaukaisille pisteille pidempää mittausaikaa. Lähipisteille ehdotin tarkempaa etäisyyttä. Kirjoitin, että pidempi aika pienentää suhteellista vaihtelua.",
               "tag": "experiment",
-              "points": 1
+              "points": 1,
+              "detail": "Suhteellinen satunnaisvaihtelu on $\\tfrac{1}{\\sqrt{N}}$. Lähellä auttaa esimerkiksi teline."
             }
           ]
         },
@@ -436,7 +448,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Opiskelija päättelee: ”Kun lähteen nettopulssitaajuus on pienentynyt taustan suuruiseksi, lähteestä ei enää tule säteilyä. Silloin säteilyturvallisuutta ei tarvitse ajatella lähteen kauempana.” Millä etäisyydellä $r$ nettopulssitaajuus on b-kohdan mallin mukaan yhtä suuri kuin taustan pulssitaajuus? Lähteen valmistajan mukaan annosnopeus on $10\\,\\text{cm}$:n päässä lähteestä noin $3{,}0\\,\\mu\\text{Sv/h}$. Annosnopeus kertoo, kuinka suuren säteilyannoksen saa tunnissa. Ulkona Suomessa taustasäteilyn annosnopeus on tavallisesti $0{,}05$–$0{,}30\\,\\mu\\text{Sv/h}$. Arvioi opiskelijan päättelyä.",
+          "text": "Opiskelija päättelee: ”Kun lähteen nettopulssitaajuus on pienentynyt taustan suuruiseksi, lähteestä ei enää tule säteilyä. Sitä kauempana säteilyturvallisuutta ei siksi tarvitse ajatella.” Millä etäisyydellä $r$ nettopulssitaajuus on b-kohdan mallin mukaan yhtä suuri kuin taustan pulssitaajuus? Lähteen valmistajan mukaan annosnopeus on $10\\,\\text{cm}$:n päässä lähteestä noin $3{,}0\\,\\mu\\text{Sv/h}$. Annosnopeus kertoo, kuinka suuren säteilyannoksen saa tunnissa. Ulkona Suomessa taustasäteilyn annosnopeus on tavallisesti $0{,}05$–$0{,}30\\,\\mu\\text{Sv/h}$. Arvioi opiskelijan päättelyä.",
           "answer": {
             "value": 36,
             "unit": "cm",
@@ -476,6 +488,7 @@
     },
     {
       "id": "fy8-s4",
+      "rasti": true,
       "title": "Ensimmäiset minuutit",
       "source": "statistics",
       "source_note": "Particle Data Group, Review of Particle Physics 2024: hiukkasten massat, neutronin keskimääräinen elinaika $878{,}4\\,\\text{s}$ (puoliintumisaika $609\\,\\text{s}$) ja havaittu heliumin massaosuus $0{,}245$, pyöristetty.",
@@ -488,22 +501,22 @@
           "text": "Vapaa neutroni hajoaa, mutta vapaa protoni ei hajoa neutroniksi. Selitä miksi. Käytä selityksessä hiukkasten massoja. Mitä hajoamisessa tapahtuu kvarkeille? Mikä vuorovaikutus sen aiheuttaa?",
           "criteria": [
             {
-              "text": "Laskee, että neutronin massa on $0{,}782\\,\\tfrac{\\text{MeV}}{c^2}$ suurempi kuin protonin ja elektronin massa yhteensä. Hajoaminen vapauttaa siis energiaa. Protonin muuttuminen neutroniksi vaatisi energiaa.",
+              "text": "Laskin, että neutroni on $0{,}782\\,\\tfrac{\\text{MeV}}{c^2}$ raskaampi kuin protoni ja elektroni yhteensä. Kirjoitin, että neutronin hajoaminen vapauttaa energiaa. Protonin muuttuminen neutroniksi vaatisi energiaa.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Kirjoittaa hajoamisyhtälön $n \\rightarrow p + e^- + \\bar{\\nu}_e$, jossa varaus säilyy.",
+              "text": "Kirjoitin hajoamisyhtälön $n \\rightarrow p + e^- + \\bar{\\nu}_e$. Varaus säilyy.",
               "tag": "communication",
               "points": 1
             },
             {
-              "text": "Neutronin ($udd$) yksi $d$-kvarkki muuttuu $u$-kvarkiksi, jolloin syntyy protoni ($uud$).",
+              "text": "Kirjoitin, että neutronin ($udd$) yksi $d$-kvarkki muuttuu $u$-kvarkiksi. Syntyy protoni ($uud$).",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Muutoksen aiheuttaa heikko vuorovaikutus.",
+              "text": "Kirjoitin, että muutoksen aiheuttaa heikko vuorovaikutus.",
               "tag": "concept",
               "points": 1
             }
@@ -521,7 +534,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että jokaisessa helium-4-ytimessä on kaksi neutronia ja kaksi protonia. Heliumin massa on siis likimain $2N_n$ nukleonin massa, kun kaikkien nukleonien massa on $N_n + N_p$ nukleonin massaa. Nukleoni on protoni tai neutroni.",
+              "text": "Kirjoitin, että heliumissa on $2N_n$ nukleonia (kaksi neutronia ja kaksi protonia ydintä kohti) ja koko aineessa $N_n + N_p$ nukleonia.",
               "tag": "transfer",
               "points": 1
             },
@@ -531,9 +544,10 @@
               "detail": "$\\dfrac{2N_n}{N_n + N_p} = 0{,}245$, josta $\\dfrac{N_p}{N_n} = \\dfrac{2 - 0{,}245}{0{,}245}$."
             },
             {
-              "key": "units_precision",
+              "text": "Pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
+              "tag": "math",
               "points": 1,
-              "detail": "Noin $7{,}2$ protonia jokaista neutronia kohti."
+              "detail": "Noin $7{,}2$ (myös $7{,}16$) protonia jokaista neutronia kohti."
             },
             {
               "key": "assumptions",
@@ -554,7 +568,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että jokaisesta hajonneesta neutronista tulee protoni. Nukleoneja on siis koko ajan $7$ jokaista alkuperäistä neutronia kohti. Ratkaisee, että neutroneja on silloin jäljellä $0{,}858$.",
+              "text": "Kirjoitin, että hajonnut neutroni muuttuu protoniksi. Siksi nukleoneja on $7$ yhtä alkuperäistä neutronia kohti. Ratkaisin, että neutroneja on jäljellä $0{,}858$.",
               "tag": "transfer",
               "points": 1
             },
@@ -597,7 +611,7 @@
               "detail": "c-kohta olettaa, että hetken $1\\,\\text{s}$ jälkeen neutronit muuttuivat protoneiksi vain vapaan neutronin hajoamisessa. Se olettaa myös, että ytimet syntyivät yhdellä hetkellä."
             },
             {
-              "text": "Vertaa c-kohdan tulosta tarkempien mallien noin kolmeen minuuttiin. Toteaa suuruusluokan oikeaksi: kyse on minuuteista, ei sekunneista eikä tunneista.",
+              "text": "Vertasin tulostani tarkempien mallien noin kolmeen minuuttiin. Kirjoitin, että kyse on minuuteista.",
               "tag": "communication",
               "points": 1
             }
@@ -613,6 +627,7 @@
     },
     {
       "id": "fy8-s5",
+      "rasti": true,
       "title": "Oklon luonnonreaktori",
       "source": "statistics",
       "source_note": "Isotooppien osuudet IUPAC, puoliintumisajat NNDC (tarkistettu 2026); Oklon tiedot: Gauthier-Lafaye ja muut (1996) sekä Meshik (2005), pyöristetty suuruusluokka-arvio.",
@@ -630,9 +645,10 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että kumpikin isotooppi hajoaa omalla puoliintumisajallaan. Laskee kummankin ytimien määrän ajassa taaksepäin, esimerkiksi $0{,}720$ ja $99{,}274$ nykyistä ydintä kohti.",
+              "text": "Laskin kummankin isotoopin ytimet ajassa taaksepäin. Käytin kummankin omaa puoliintumisaikaa.",
               "tag": "transfer",
-              "points": 1
+              "points": 1,
+              "detail": "Esimerkiksi $0{,}720$ ja $99{,}274$ nykyistä ydintä kohti."
             },
             {
               "key": "equation",
@@ -645,7 +661,8 @@
               "detail": "Kertoimet ovat $2^{2{,}841} \\approx 7{,}17$ ja $2^{0{,}447} \\approx 1{,}36$."
             },
             {
-              "key": "units_precision",
+              "text": "Pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
+              "tag": "math",
               "points": 1,
               "detail": "Noin $3{,}7\\,\\%$"
             },
@@ -663,22 +680,22 @@
           "text": "Mistä uraani-235:n tavallista pienempi osuus kertoo? Selitä, miten pohjavesi sai reaktorin sekä käynnistymään että sammumaan jaksoittain.",
           "criteria": [
             {
-              "text": "Selittää, että fissiossa kuluu juuri uraani-235:tä, koska se fissioituu helposti, kun hidas neutroni osuu siihen. Siksi sen osuus malmissa pieneni.",
+              "text": "Kirjoitin, että uraani-235:tä on vähän, koska se fissioituu helposti hitaalla neutronilla ja juuri sitä kului.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että vesi hidasti fissiossa syntyneet nopeat neutronit. Hitaat neutronit aiheuttivat uusia fissioita, ja kasvukerroin nousi ykköseen. Kasvukerroin kertoo, kuinka monta uutta fissiota yksi fissio aiheuttaa.",
+              "text": "Kirjoitin, että vesi hidasti neutronit. Ne aiheuttivat uusia fissioita, ja kasvukerroin nousi ykköseen.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että fissioiden lämpö kiehutti veden pois. Ilman hidastinta kasvukerroin putosi alle ykkösen ja ketjureaktio sammui.",
+              "text": "Kirjoitin, että lämpö kiehutti veden pois. Kasvukerroin putosi alle ykkösen, ja reaktio sammui.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että malmi jäähtyi, vesi palasi ja reaktio käynnistyi uudelleen. Tämä sopii havaittuihin jaksoihin.",
+              "text": "Kirjoitin, että malmi jäähtyi, vesi palasi ja reaktio alkoi uudelleen. Tämä sopii jaksoihin.",
               "tag": "communication",
               "points": 1
             }
@@ -719,7 +736,7 @@
           "text": "Kirjoittaja väittää: ”Oklon fissiotuotteet ja plutonium ovat pysyneet kalliossa paikallaan kaksi miljardia vuotta. Siksi on varmaa, että Onkaloon loppusijoitettu käytetty polttoaine pysyy turvallisesti paikallaan.” Plutonium-239 hajoaa alfahajoamisella uraani-235:ksi. Miten Oklosta voidaan ylipäätään päätellä, pysyikö plutonium paikallaan? Arvioi sen jälkeen kirjoittajan väitettä.",
           "criteria": [
             {
-              "text": "Toteaa, että plutonium-239:stä ei ole enää mitään jäljellä, koska kahdessa miljardissa vuodessa on kulunut noin $83\\,000$ puoliintumisaikaa. Päättelee, että plutoniumin pysyminen paikallaan nähdään sen hajoamistuotteesta uraani-235:stä.",
+              "text": "Kirjoitin, että plutonium-239:ää ei ole jäljellä ($83\\,000$ puoliintumisaikaa). Sen paikallaan pysyminen näkyy uraani-235:stä.",
               "tag": "concept",
               "points": 1
             },
@@ -734,9 +751,10 @@
               "detail": "Oklo on tukeva esimerkki siitä, että kallio voi pidättää monia aineita pitkään. Sana ”varmaa” on kuitenkin liian vahva: yksi luonnon esimerkki ei todista toisen paikan turvallisuutta."
             },
             {
-              "text": "Perustelee arvionsa selkeästi: kertoo, mitä Oklon havainto tukee ja mitä se ei osoita. Toteaa, että Onkalon turvallisuus on osoitettava sen omista oloista ja esteistä tehdyillä tutkimuksilla (esimerkiksi kapseli, savi ja kallio).",
+              "text": "Kirjoitin, mitä Oklo tukee ja mitä se ei osoita. Kirjoitin, että Onkalon turvallisuus pitää tutkia sen omista oloista ja esteistä.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "Esteitä ovat esimerkiksi kapseli, savi ja kallio."
             }
           ]
         }

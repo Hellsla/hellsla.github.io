@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Average acceleration",
+ "variantit": {
+  "kk-levosta": {
+   "tilanne": {
+    "keskusta": "A tram starts from rest at a stop in the city centre. After ${{dt}}\\,\\text{s}$ its speed is ${{v}}\\,\\text{m/s}$.",
+    "kampus": "A tram starts from rest at a stop by a university. After ${{dt}}\\,\\text{s}$ its speed is ${{v}}\\,\\text{m/s}$.",
+    "asema": "A tram starts from rest at a stop by the railway station. After ${{dt}}\\,\\text{s}$ its speed is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the average acceleration of the tram.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Asked: the average acceleration $a_\\text{k}$.",
+    "**Principle.** Average acceleration is the change in velocity divided by the time taken.",
+    "**Formula.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v}{\\Delta t}$, since $v_0=0$",
+    "**Conversions.** Not needed: the speed is in $\\text{m/s}$ and the time in seconds.",
+    "**Substitution.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
+    "**Answer.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. A tram accelerates at the order of $1\\,\\text{m/s}^{2}$."
+   ],
+   "kuva_alt": "A tram travels along a city street between two stops."
+  },
+  "kk-kmh": {
+   "tilanne": {
+    "keskusta": "A tram starts from rest at a stop in the city centre. After ${{dt}}\\,\\text{s}$ its speed is ${{v}}\\,\\text{km/h}$.",
+    "kampus": "A tram starts from rest at a stop by a university. After ${{dt}}\\,\\text{s}$ its speed is ${{v}}\\,\\text{km/h}$.",
+    "asema": "A tram starts from rest at a stop by the railway station. After ${{dt}}\\,\\text{s}$ its speed is ${{v}}\\,\\text{km/h}$."
+   },
+   "kysymys": "Calculate the average acceleration of the tram in $\\text{m/s}^{2}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{km/h}$, $\\Delta t={{dt}}\\,\\text{s}$. Asked: the average acceleration $a_\\text{k}$.",
+    "**Principle.** Average acceleration is the change in velocity divided by the time taken.",
+    "**Formula.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v}{\\Delta t}$, since $v_0=0$",
+    "**Conversions.** Convert the speed to $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3.6}\\,\\text{m/s}$.",
+    "**Substitution.** $a_\\text{k}=\\dfrac{ \\frac{ {{v}} }{3.6}\\,\\text{m/s} }{{{dt}}\\,\\text{s}}$",
+    "**Answer.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $a_\\text{k}\\,\\Delta t\\cdot3.6\\approx{{v}}\\,\\text{km/h}$. A tram usually accelerates at about $1\\,\\text{m/s}^{2}$."
+   ],
+   "kuva_alt": "A tram travels along a city street between two stops."
+  },
+  "kk-muutos": {
+   "tilanne": {
+    "auto": "On a straight road, the speed of a car increases from ${{v0}}\\,\\text{m/s}$ to ${{v}}\\,\\text{m/s}$ in ${{dt}}\\,\\text{s}$.",
+    "moottoripyora": "On a straight road, the speed of a motorbike increases from ${{v0}}\\,\\text{m/s}$ to ${{v}}\\,\\text{m/s}$ in ${{dt}}\\,\\text{s}$.",
+    "juna": "On a straight track, the speed of a train increases from ${{v0}}\\,\\text{m/s}$ to ${{v}}\\,\\text{m/s}$ in ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the average acceleration.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v_0={{v0}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Asked: the average acceleration $a_\\text{k}$.",
+    "**Principle.** Average acceleration is the change in velocity divided by the time taken.",
+    "**Formula.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v-v_0}{\\Delta t}$",
+    "**Conversions.** Not needed: the speeds are in $\\text{m/s}$ and the time in seconds.",
+    "**Substitution.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}-{{v0}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
+    "**Answer.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{v0}}\\,\\text{m/s}+{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. The acceleration is positive because the speed increases."
+   ]
+  }
+ },
+ "virheet": {
+  "kk-levosta-kaanteinen": "The division is the wrong way round. Acceleration is the change in velocity divided by time.",
+  "kk-levosta-kerto": "Do not multiply the speed by the time. Acceleration is the change in velocity divided by time.",
+  "kk-kmh-ei-ms": "The speed is still in $\\text{km/h}$. Convert it to $\\text{m/s}$ by dividing by $3.6$.",
+  "kk-kmh-kaanteinen": "The division is the wrong way round. Acceleration is the change in velocity divided by time.",
+  "kk-muutos-unohdus-v0": "The initial speed is missing. Acceleration needs the change in velocity $v-v_0$, not the final speed.",
+  "kk-muutos-summa": "The speeds were added. The change in velocity is a difference: final speed minus initial speed."
+ }
+}

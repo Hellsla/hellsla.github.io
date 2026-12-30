@@ -10,20 +10,20 @@ a = {}
 a["fy5-14-L1-01"] = 2 * 86.0 / 0.505                      # echo: v = 2d/t = 172,0 m / 0,505 s = 340,6 m/s -> 341 m/s
 a["fy5-14-L1-02"] = V / 45.0e3 * 1000                     # bat 45,0 kHz: λ = v/f = 7,556 mm -> 7,56 mm
 a["fy5-14-L1-03"] = 4 * 147                               # f4 = 4 f1 = 588 Hz
-a["fy5-14-L1-04"] = 415 * V / (V + 15.0)                  # ice-cream van receding: 415 · 340/355 = 397,5 Hz -> 397 Hz
+a["fy5-14-L1-04"] = 415 * V / (V + 60.0)                  # train receding: 415 · 340/400 = 352,75 Hz -> 353 Hz (listener formula would give 342 Hz)
 # L1-05 classification (answer in words): 12 Hz infra, 440 Hz audible, 35 kHz ultra, 2,5 MHz ultra
 a["fy5-14-L1-08"] = 1 / abs(392 - 398)                    # beats: f_h = 6 Hz, T_h = 1/6 s = 0,167 s
 # L1-06, L1-07 multiple choice (answers in words): pitch = frequency; approaching source: constant f > f0
 # Level 2: two steps, a conversion or a rearrangement
 a["fy5-14-L2-01"] = 262 - 15 / 5.0                        # piano: 15 beats in 5,0 s: f_h = 3,0 Hz; the string is lower: 259 Hz
 a["fy5-14-L2-02"] = 1480 / (V / 0.850)                    # f = 340/0,850 = 400 Hz is kept; in water λ = 1480/400 = 3,70 m
-a["fy5-14-L2-03"] = 650 * (V + 90.0 / 3.6) / V            # driver 90,0 km/h = 25,0 m/s towards a siren: 697,8 Hz -> 698 Hz
+a["fy5-14-L2-03"] = 650 * (V + 180 / 3.6) / V            # train driver 180 km/h = 50,0 m/s towards a siren: 745,6 Hz -> 746 Hz (source formula would give 762 Hz)
 a["fy5-14-L2-04"] = V * (425 / 398 - 1)                   # receding source, f0 = 425 Hz, heard 398 Hz: v_s = 23,07 m/s -> 23 m/s
 _fka = (431 + 429 + 432 + 430) / 4                        # horn approaching: mean 430,5 Hz
 a["fy5-14-L2-05"] = V * (1 - 392 / _fka)                  # v_s = V (1 - f0/f_ka) = 30,41 m/s -> 30,4 m/s
 # L2-06 spectrum peaks 262, 524, 785, 1047, 1309 Hz: f1 = 1309/5 = 261,8 Hz -> 262 Hz
 a["fy5-14-L2-06"] = round(1309 / 5)
-a["fy5-14-L2-07"] = 500 * V / (V - 30.0)                  # source approaching (not the listener formula): 548,4 Hz -> 548 Hz
+a["fy5-14-L2-07"] = 500 * V / (V - 60.0)                  # source approaching (not the listener formula, 588 Hz): 607,1 Hz -> 607 Hz
 # Level 3: reasoning or an unfamiliar context
 # L3-01 siren 476 Hz approaching and 404 Hz receding: f1/f2 = (v + v_s)/(v − v_s) -> v_s = v (f1 − f2)/(f1 + f2)
 a["fy5-14-L3-01"] = V * (476 - 404) / (476 + 404)         # 27,82 m/s -> 28 m/s
@@ -40,7 +40,7 @@ a["fy5-14-L1-10"] = 7 * 200
 # L2-08 is multiple choice (answer in words): beat 4 Hz from the figure, wax lowers f_x and beats speed up -> f_x = 523 - 4 = 519 Hz
 L2_08_beat = 1 / 0.25
 L2_08_correct = 523 - L2_08_beat
-# L2-09 (teacher's FY5-A3, Yle article on 440 vs 432 Hz): λ = v/f with v = 343 m/s; the box takes λ at 432 Hz
+# L2-09 (teacher's FY5-A3, Yle article on 440 vs 432 Hz): λ = v/f with v = 343 m/s; the box takes the difference of the wavelengths in cm
 L2_09_lam432 = 343 / 432                                  # 0,79398 m -> 0,794 m
 L2_09_lam440 = 343 / 440                                  # 0,77955 m -> 0,780 m
 L2_09_dlam_cm = (L2_09_lam432 - L2_09_lam440) * 100       # 1,443 cm -> 1,4 cm (432 Hz has the longer wave)
@@ -49,7 +49,7 @@ L2_09_df_pct = L2_09_df / 440 * 100                       # 1,818 % -> 1,8 % low
 L2_09_dlam_pct = (L2_09_lam432 / L2_09_lam440 - 1) * 100  # 1,852 % -> 1,9 % longer than at 440 Hz
 L2_09_semitone_share = L2_09_df / (440 - 415)             # 8 Hz : 25 Hz = 0,32, about a third of a semitone (article: 415 Hz)
 L2_09_check = 0.794 * 432                                 # 343,0 m/s back from the rounded wavelength
-a["fy5-14-L2-09"] = L2_09_lam432
+a["fy5-14-L2-09"] = L2_09_dlam_cm                          # 1,443 cm -> 1,44 cm
 # fy5-14-L1-11 (order-of-magnitude task, no printed key): λ = v/f, f = 2,0 kHz, v = 343,4 m/s; defensible extremes v = 331...343,4 m/s (R1, R2)
 import math
 def mant(x): return x / 10 ** math.floor(math.log10(x))

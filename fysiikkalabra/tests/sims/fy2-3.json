@@ -123,5 +123,23 @@
   "expected": 2.4,
   "tol": 1e-09,
   "note": "speed does not change the physics"
+ },
+ {
+  "expr": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[1], go=(t)=>r.dispatchEvent(new Event(t,{bubbles:true})); go('pointerdown'); r.value=894; go('input'); const v=Number(r.value); go('pointerup'); return v })()",
+  "expected": 900,
+  "tol": 0,
+  "note": "a dragged time lands on a quarter of an hour (900 min is within a finger's reach at 390 px)"
+ },
+ {
+  "expr": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[1], go=(t)=>r.dispatchEvent(new Event(t,{bubbles:true})); r.value=894; go('input'); const v=Number(r.value); go('pointerup'); return v })()",
+  "expected": 894,
+  "tol": 0,
+  "note": "without a pointer (arrow keys) the time keeps its 1 min step"
+ },
+ {
+  "expr": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[1], go=(t)=>r.dispatchEvent(new Event(t,{bubbles:true})); go('pointerdown'); r.value=1; go('input'); const v=Number(r.value); go('pointerup'); return v })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the lower end stays 1 min"
  }
 ]

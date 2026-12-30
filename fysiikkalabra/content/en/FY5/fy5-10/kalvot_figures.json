@@ -1,0 +1,21 @@
+{
+ "Narussa etenevä aalto: sininen nuoli näyttää etenemissuunnan ja mittajana aallonpituuden.": "A wave travelling along a rope: the blue arrow shows the direction of travel and the measuring bar the wavelength.",
+ "Pulssi narussa kahdella hetkellä. Ensin kumpu on lähellä kättä ja kohta P on levossa, myöhemmin kumpu on kohdassa P.": "A pulse on a rope at two moments. First the hump is near the hand and point P is at rest, later the hump is at point P.",
+ "hetki 1": "moment 1",
+ "hetki 2": "moment 2",
+ "Narun neljä kuvaa hetkillä T/4, T/2, 3T/4 ja T: aalto on edennyt neljäsosan, puolet, kolme neljäsosaa ja koko aallonpituuden.": "Four pictures of the rope at times T/4, T/2, 3T/4 and T: the wave has travelled a quarter, a half, three quarters and a whole wavelength.",
+ "Narun valokuva: aallonpituus on kahden peräkkäisen harjan väli.": "A snapshot of a rope: the wavelength is the distance between two successive crests.",
+ "harja": "crest",
+ "Vaihtoehto: aalto on samanmuotoinen kuin ennen kiristystä.": "Option: the wave has the same shape as before tightening.",
+ "Vaihtoehto: aallonpituus on pidempi kuin ennen, amplitudi sama.": "Option: the wavelength is longer than before, the amplitude is the same.",
+ "Vaihtoehto: aallonpituus on lyhyempi kuin ennen, amplitudi sama.": "Option: the wavelength is shorter than before, the amplitude is the same.",
+ "Vaihtoehto: aallonpituus on sama kuin ennen, amplitudi suurempi.": "Option: the wavelength is the same as before, the amplitude is larger.",
+ "Kaksi narua, joita heilutetaan samalla taajuudella. Löysässä narussa aalto etenee hitaammin ja aallonpituus on lyhyt, kireässä narussa nopeammin ja aallonpituus on pitkä.": "Two ropes shaken at the same frequency. In the slack rope the wave travels more slowly and the wavelength is short, in the taut rope faster and the wavelength is long.",
+ "löysä naru": "slack rope",
+ "kireä naru": "taut rope",
+ "Pitkä naru pihan poikki: yksi pulssi kulkee 6,0 metriä 2,5 sekunnissa.": "A long rope across a yard: one pulse travels 6.0 metres in 2.5 seconds.",
+ "Sama naru, kun sitä heilutetaan taajuudella 3,0 hertsiä: aallonpituus on 0,80 metriä.": "The same rope shaken at a frequency of 3.0 hertz: the wavelength is 0.80 metres.",
+ "Hetkellä nolla naru on levossa ja käsi alkaa heilua taajuudella 1,5 hertsiä. Aalto etenee narussa nopeudella 2,4 metriä sekunnissa.": "At time zero the rope is at rest and the hand starts to shake at a frequency of 1.5 hertz. The wave travels along the rope at 2.4 metres per second.",
+ "hetki ": "time ",
+ "Narun valokuva hetkellä 3,0 sekuntia: aalto on edennyt 7,2 metriä, ja matkalla on neljä ja puoli aallonpituutta, kukin 1,6 metriä.": "A snapshot of the rope at 3.0 seconds: the wave has travelled 7.2 metres, and there are four and a half wavelengths on the way, each 1.6 metres."
+}

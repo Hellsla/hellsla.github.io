@@ -29,6 +29,8 @@
 .js .slide:has(.korjattu.on) .lbul{display:none}
 .slide:has(.korjattu.on) .err{background:var(--mark);border-radius:.15em;padding:0 .15em}
 @media print{.js .korjattu{display:block}.js .lbul{display:none}.err{background:var(--mark)}.js .pcs{display:none}.js .pathfull{display:block}}
+@media (min-width:760px){#jokaisella-oppitunnilla-on .cols>.stack{font-size:.86em}#fysiikan-kasitteita-taytyy>.cols{font-size:.88em}#vaihtuvat-ryhmat-tarjoavat>.cols{font-size:.86em}}
+@media (max-width:759px){.slide .quiz ul{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script>document.documentElement.className+=' js'</script>
 </head><body>
@@ -64,7 +66,7 @@
  <div class="main"><div class="cols top-al" style="flex:none">
   <div class="card">
    <h3><l-t lang="fi">Tausta</l-t><l-t lang="en">Background</l-t></h3>
-   <p><l-t lang="fi">Espoon lukioiden <b>Akateemisen kielitaidon kehittäminen</b> -työryhmässä on laadittu yhteistä suunnitelmaa ja suunniteltu sen viemistä käytäntöön.</l-t><l-t lang="en">The <b>Developing academic language skills</b> working group of Espoo's upper secondary schools has drawn up a shared plan and planned how to put it into practice.</l-t></p>
+   <p><l-t lang="fi">Espoon lukioiden <b>Akateemisen kielitaidon kehittäminen</b> -työryhmässä on laadittu yhteistä suunnitelmaa ja pohdittu, miten se viedään käytäntöön.</l-t><l-t lang="en">The <b>Developing academic language skills</b> working group of Espoo's upper secondary schools has drawn up a shared plan and planned how to put it into practice.</l-t></p>
    <p class="small muted"><l-t lang="fi">Tulossa mm. Katriina Rapatin (OPH) koulutus Reading to Learn -menetelmästä.</l-t><l-t lang="en">Coming up, among other things: training in the Reading to Learn method, led by Katriina Rapatti (Finnish National Agency for Education).</l-t></p>
   </div>
   <div class="card warm">
@@ -405,7 +407,7 @@
    </ul>
    <div class="card f korjattu" data-f="3" style="font-size:.78em">
     <p class="lbl"><l-t lang="fi">Korjattu ratkaisu</l-t><l-t lang="en">Corrected solution</l-t></p>
-    <p><span class="mth"><i>l</i> = <span class="fr"><span><i>g</i> <i>T</i>²</span><span>4π²</span></span> = <span class="fr"><span><l-t lang="fi">9,81</l-t><l-t lang="en">9.81</l-t> <span class="fr"><span>m</span><span>s²</span></span> · (2,0 s)²</span><span>4π²</span></span> ≈ <l-t lang="fi">0,99</l-t><l-t lang="en">0.99</l-t> m</span></p>
+    <p><span class="mth"><i>l</i> = <span class="fr"><span><i>g</i> <i>T</i>²</span><span>4π²</span></span> = <span class="fr"><span><l-t lang="fi">9,81</l-t><l-t lang="en">9.81</l-t> <span class="fr"><span>m</span><span>s²</span></span> · (<l-t lang="fi">2,0</l-t><l-t lang="en">2.0</l-t> s)²</span><span>4π²</span></span> ≈ <l-t lang="fi">0,99</l-t><l-t lang="en">0.99</l-t> m</span></p>
     <p><l-t lang="fi">Mikä kummassakin vastauksessa on hyvää ja mitä pitää korjata?</l-t><l-t lang="en">What is good in each answer, and what has to be corrected?</l-t></p>
    </div>
   </div>
@@ -420,7 +422,7 @@
     <p><span class="mth"><l-t lang="fi"><i>T</i> = 2π · <span class="rt"><span><span class="fr"><span><i>l</i></span><span><i>g</i></span></span></span></span> ‖ <i>korotetaan molemmat puolet neliöön</i></l-t><l-t lang="en"><i>T</i> = 2π · <span class="rt"><span><span class="fr"><span><i>l</i></span><span><i>g</i></span></span></span></span> ‖ <i>both sides are squared</i></l-t></span></p>
     <p><span class="mth"><l-t lang="fi"><i>T</i>² = 4π² · <span class="fr"><span><i>l</i></span><span><i>g</i></span></span> &nbsp;<i>eli</i>&nbsp; <span class="err"><span class="fr"><span><i>T</i></span><span>4π²</span></span></span> = <span class="fr"><span><i>l</i></span><span><i>g</i></span></span> &nbsp;<i>eli</i>&nbsp; <span class="fr"><span><i>T</i>² · <i>g</i></span><span>4π²</span></span> = <i>l</i></l-t><l-t lang="en"><i>T</i>² = 4π² · <span class="fr"><span><i>l</i></span><span><i>g</i></span></span> &nbsp;<i>that is</i>&nbsp; <span class="err"><span class="fr"><span><i>T</i></span><span>4π²</span></span></span> = <span class="fr"><span><i>l</i></span><span><i>g</i></span></span> &nbsp;<i>that is</i>&nbsp; <span class="fr"><span><i>T</i>² · <i>g</i></span><span>4π²</span></span> = <i>l</i></l-t></span></p>
     <p><l-t lang="fi">Sijoitetaan tunnetut arvot.</l-t><l-t lang="en">We substitute the known values.</l-t></p>
-    <p><span class="mth"><i>l</i> = <span class="fr"><span>(2,0 s)² · 9,806 65 <span class="fr"><span>m</span><span>s²</span></span></span><span>4π²</span></span> = <span class="err">0,9993621… m ≈ 999,36 mm</span></span></p>
+    <p><span class="mth"><i>l</i> = <span class="fr"><span>(<l-t lang="fi">2,0</l-t><l-t lang="en">2.0</l-t> s)² · 9,806 65 <span class="fr"><span>m</span><span>s²</span></span></span><span>4π²</span></span> = <span class="err">0,9993621… m ≈ 999,36 mm</span></span></p>
    </div>
    <div class="sheet" style="font-size:.6em">
     <h4><l-t lang="fi">Opiskelijan vastaus B</l-t><l-t lang="en">Student answer B</l-t></h4>
@@ -523,7 +525,7 @@
   <div class="stack">
    <div class="card">
     <p class="lbl"><l-t lang="en">AI as a development tool</l-t><l-t lang="fi">Tekoäly kehitystyön apuna</l-t></p>
-    <p style="margin:0"><l-t lang="en">AI agents draft the first versions of the content and produce the language versions, illustrations, simulations and code. The teaching decisions and responsibility for the content stay with me.</l-t><l-t lang="fi">Agenttipohjaista tekoälytuotantoa hyödynnetään sisältöjen raakaversioiden laatimisessa sekä kieliversioiden, kuvituksen, simulaatioiden ja ohjelmoinnin toteuttamisessa.</l-t></p>
+    <p style="margin:0"><l-t lang="en">AI agents draft the first versions of the content and produce the language versions, illustrations, simulations and code.</l-t><l-t lang="fi">Agenttipohjaista tekoälytuotantoa hyödynnetään sisältöjen raakaversioiden laatimisessa sekä kieliversioiden, kuvituksen, simulaatioiden ja ohjelmoinnin toteuttamisessa.</l-t></p>
    </div>
    <p class="callout"><l-t lang="en">The pedagogical decisions and the responsibility for the content are mine.</l-t><l-t lang="fi">Pedagogiset ratkaisut ja vastuu sisällöistä ovat minulla.</l-t></p>
    <p class="small"><l-t lang="en"><a href="../en/index.html">ruukkilab.fi</a> · <a href="../en/tietoa.html">About Ruukkilabra</a></l-t><l-t lang="fi"><a href="../index.html">ruukkilab.fi</a> · <a href="../tietoa.html">Tietoa Ruukkilabrasta</a></l-t></p>

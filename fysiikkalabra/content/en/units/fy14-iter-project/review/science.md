@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 53fe96268455fad8
+CONTENT-HASH: f294d313db7ed169
 
 ## Blocking
 None.
 
 ## Polish
-- Essential background: "charged particles circle along its field lines" would be more exact as "spiral along its field lines": they gyrate around a field line and move freely along it. This is C, not wrong.
-- "A field of this kind alone cannot hold the plasma" gives no reason. One clause would help: in a purely toroidal field, particles drift upwards or downwards, ions and electrons in opposite directions, and the plasma drifts outwards. Leaving it out is an acceptable level simplification.
+- timeline.json, card iter-two-thirds-2026: the text now tells of the seventh module, but the card's own sources are from July 2026 or general. Add https://www.iter.org/node/20506 to its sources.
 
 ## Checked
-- I read the diff: the new Essential background paragraph and the reworded `prior` line in inquiry.json.
-- The toroidal field from coils around the ring is right.
-- That a toroidal field alone does not confine is right.
-- The plasma current is driven inductively by a changing current in the central solenoid, with the plasma as the transformer secondary. This is right, and it agrees with the central-solenoid photo caption in this unit and with *Inside ITER* (15 MA).
-- The current's poloidal field together with the toroidal field gives helical (twisted) field lines that confine the plasma. This is right.
-- The stellarator gets its twist from the shape of its external coils and needs no plasma current. This is right, and it is consistent with *Secret fusion* (Spitzer's figure-eight).
-- The poloidal field coils that shape the plasma and hold it in place are not mentioned. This is C: the twist mechanism is stated correctly, and *Inside ITER* covers the coils.
-- No other text in the unit contradicts the paragraph.
+Delta review of commit 7cf42db1bc, not a full review: only the changed places and the text, question or table around them were judged.
+
+- unit.md, the model answer and the timeline card agree: sixth of nine in July 2026, about six months ahead; the seventh in November 2026. "As of December 2026" fits. The six months are tied to the sixth module only.
+- The card still says that the last module is expected in 2027 and D-T operation is planned for 2039; two modules are left, so this does not conflict.
+- Searched the unit texts, questions, teacher notes and data files of the FY14 units about ITER: nothing contradicts seven of nine. fy14-fr-lire says six of nine, dated July 2026, which stays true.
+- The fact itself (seventh module, November 2026) rests on the teacher's reading of iter.org/node/20506; I could not open the page.

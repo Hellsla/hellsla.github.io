@@ -2,12 +2,14 @@
 figures fy10-hyppy` writes them into investigation.md. Forces are red and acceleration orange (fbd.py, teacher's rule:
 force, velocity and acceleration always in different colours). The force–time graph is a model shape only: no
 numbers, no measured or invented data points."""
-import math
+import math, pathlib, sys
 from figlib import Fig, Axes, INK, MUTED, WHITE, GLASS, ALUMINIUM, METAL_EDGE, IRON, SAND, SAND_DARK, SAND_LIGHT, GRAIN, \
     COLD, COLD_LIGHT, HEAT_LIGHT, n
 from fbd import FBD, ground
 import herolib as H
 from herolib import grad
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "FY10"))
+import people
 
 
 # --- the model shape of the force–time curve, N/G against t (time unit 1 s, g cancels: see model()) -----------------
@@ -77,20 +79,6 @@ def curve(t):
 
 # --- figures ---------------------------------------------------------------------------------------------------------
 
-def jumper(f, x, yfeet, shirt=COLD, trousers=INK, sc=1.0):
-    """herolib.person with the hands on the hips (the O procedure: no arm swing), elbows out."""
-    s = sc
-    f.path(f"M{n(x - 26 * s)},{n(yfeet)} L{n(x - 20 * s)},{n(yfeet - 150 * s)} H{n(x + 20 * s)} L{n(x + 26 * s)},{n(yfeet)} H{n(x + 6 * s)} L{n(x)},{n(yfeet - 100 * s)} L{n(x - 6 * s)},{n(yfeet)} Z", trousers)
-    for sgn in (-1, 1):
-        f.path(f"M{n(x + sgn * 28 * s)},{n(yfeet - 236 * s)} L{n(x + sgn * 66 * s)},{n(yfeet - 196 * s)} L{n(x + sgn * 34 * s)},{n(yfeet - 154 * s)}",
-               stroke=shirt, w=22 * s, extra='stroke-linecap="round" stroke-linejoin="round"')
-    f.path(f"M{n(x - 34 * s)},{n(yfeet - 140 * s)} Q{n(x - 38 * s)},{n(yfeet - 250 * s)} {n(x)},{n(yfeet - 256 * s)} Q{n(x + 38 * s)},{n(yfeet - 250 * s)} {n(x + 34 * s)},{n(yfeet - 140 * s)} Z", shirt)
-    for sgn in (-1, 1): f.circle(x + sgn * 32 * s, yfeet - 154 * s, 11 * s, SAND_LIGHT)
-    f.rect(x - 9 * s, yfeet - 276 * s, 18 * s, 24 * s, SAND_LIGHT)
-    f.circle(x, yfeet - 296 * s, 30 * s, SAND_LIGHT)
-    f.path(f"M{n(x - 31 * s)},{n(yfeet - 296 * s)} Q{n(x - 30 * s)},{n(yfeet - 332 * s)} {n(x)},{n(yfeet - 330 * s)} Q{n(x + 32 * s)},{n(yfeet - 330 * s)} {n(x + 31 * s)},{n(yfeet - 300 * s)} Q{n(x + 6 * s)},{n(yfeet - 312 * s)} {n(x - 31 * s)},{n(yfeet - 296 * s)} Z", INK)
-
-
 def hero():
     """The opening illustration: a student in mid-air above a force plate, hands on the hips, the plate wired to a laptop that
     shows empty axes: the curve is what the students predict in Ennusta."""
@@ -106,7 +94,10 @@ def hero():
     f.rect(342, 472, 276, 6, METAL_EDGE, None, rx=2)
     f.add(f'<ellipse cx="480" cy="465" rx="62" ry="7" fill="{INK}" fill-opacity="0.18"/>')
     # the jumper in mid-air, feet clearly above the plate
-    jumper(f, 480, 400, sc=1.05)
+    # hands on the hips, knees a little bent, the soles clear of the plate (the people of fy10-aanennopeus)
+    f.add(people.front(480, 402, 340, people.look(skin="tan", hair="brown", style="pony", shirt="blue", collar=False),
+                       arms=[((-52, -370), (-104, -316), (-54, -268), 30), ((52, -370), (104, -316), (54, -268), 150)],
+                       legs=[((-22, -250), (-38, -146), (-30, -36)), ((22, -250), (38, -146), (30, -36))], mouth="open", outline=2.6))
     # a few faint speed lines below the feet: moving up
     for dx, L in ((-28, 34), (0, 46), (28, 34)):
         f.path(f"M{480 + dx},{414} v{L}", stroke=MUTED, w=2.5, extra='stroke-linecap="round" stroke-opacity="0.5"')
@@ -151,8 +142,8 @@ def model():
     f = Fig("fy10h-model", 420, "Kuvaaja: voimalevyn tukivoima N ajan t funktiona mallin mukaan, ilman lukuarvoja. "
             "Vaakasuora katkoviiva on paino G. Kuvaajaan on merkitty numeroin kuusi vaihetta: 1 tasainen osa painon "
             "kohdalla, 2 notko painon alapuolella, 3 korkea huippu painon yläpuolella, joka laskee nollaan, 4 nollaosa, "
-            "5 jyrkkä ja korkea huippu sekä 6 paluu painon tasolle. Ennen irtoamista painon alapuolelle jäävä alue on "
-            "merkitty miinusmerkillä ja yläpuolelle jäävä alue plusmerkillä. Nollaosan pituus on merkitty t lento. "
+            "5 jyrkkä ja korkea huippu sekä 6 paluu painon tasolle. Ennen irtoamista painon alapuolelle jäävät kaksi "
+            "aluetta, notko ja ponnistuksen loppu, on merkitty miinusmerkillä ja yläpuolelle jäävä alue plusmerkillä. Nollaosan pituus on merkitty t lento. "
             "Kuvaajassa ei ole mittauspisteitä.")
     tmax = _END + 0.12
     ax = Axes(f, (70, 360), (480, 60), x=(0, tmax), y=(0, PEAK * 1.08), xticks=[], yticks=[], xlabel=r"t",
@@ -160,12 +151,17 @@ def model():
     up = [(t, curve(t)) for t in [T_DIP + (T_OFF - T_DIP) * k / 300 for k in range(301)]]
     ax.area([(T_DIP, 1)] + [(t, min(v, 1)) for t, v in up if t <= T_CROSS] + [(T_CROSS, 1)], COLD_LIGHT, 0.8)
     ax.area([(T_CROSS, 1)] + [(t, max(v, 1)) for t, v in up if t >= T_CROSS] + [(T_OFF, 1)], HEAT_LIGHT, 0.8)
+    end = [(t, v) for t, v in up if t > T_PEAK and v <= 1]                  # the end of the push: N falls below G before take-off
+    ax.area([(end[0][0], 1)] + end + [(T_OFF, 1)], COLD_LIGHT, 0.8)
     f.line(ax.X(0), ax.Y(1), ax.X(tmax), ax.Y(1), MUTED, 2, "6 5")
     f.tex(ax.X(0) - 10, ax.Y(1), r"G", "end", MUTED)
     ax.curve(curve, 0, tmax, INK, 3, steps=600)
     # the signs of the areas
-    f.tex(ax.X((T_DIP + T_CROSS) / 2), ax.Y(0.8), r"\boldsymbol{-}", "middle", size=32)
+    f.tex(ax.X(T_LOW) - 1, ax.Y(0.76), r"\boldsymbol{-}", "middle", size=22)
     f.tex(ax.X((T_PEAK + T_HOLD) / 2), ax.Y(1.5), r"\boldsymbol{+}", "middle", size=32)
+    tx, ty = ax.X(T_OFF) + 26, ax.Y(1.55)                                    # the narrow area's sign stands beside it, with a leader
+    f.line(ax.X((end[0][0] + T_OFF) / 2) + 3, ax.Y(0.75), tx - 6, ty + 10, MUTED, 1.5)
+    f.tex(tx, ty, r"\boldsymbol{-}", "middle", size=32)
     # flight time between take-off and touch-down
     yb = ax.Y(0) + 20                                   # the flight time under the time axis
     f.line(ax.X(T_OFF), yb, ax.X(T_LAND), yb, INK, 2)

@@ -65,9 +65,10 @@ def pylon(f, cx, base=206, top=112):
 
 
 def grid():
-    f = Fig("fy27-grid", 332, "Kaavakuva sähköverkon reitistä voimalaitokselta kotiin. Vasemmalta oikealle: voimalaitos ja sen muuntaja, kantaverkon "
-            "voimalinja (jännite 110 kV:sta 400 kV:iin), sähköasema, jakeluverkon pylväät (20 kV) ja koti (0,4 kV, pistorasiassa 230 V). "
-            "Alla oranssi nuoli kuvaa energian kulkua voimalaitokselta kotiin. Kuva ei ole mittakaavassa.")
+    f = Fig("fy27-grid", 332, "Kaavakuva sähköverkon reitistä voimalaitokselta kotiin. Vasemmalta oikealle: voimalaitos ja muuntaja, joka nostaa "
+            "jännitteen; kantaverkon voimalinja (110–400 kV); sähköasema, jonka muuntaja laskee jännitteen 20 kV:iin; jakeluverkon pylväät (20 kV); "
+            "pylväsmuuntaja, joka laskee jännitteen 0,4 kV:iin; ja koti (pistorasiassa 230 V). Alla oranssi nuoli kuvaa energian kulkua "
+            "voimalaitokselta kotiin. Kuva ei ole mittakaavassa.")
     g = 206
     f.line(12, g, 588, g, MUTED, 2)
     # power plant with chimney and smoke
@@ -79,20 +80,26 @@ def grid():
     # step-up transformer: a box with two coils
     f.rect(118, 172, 34, 34, IRON, INK, 2.5)
     f.circle(130, 189, 8, "none", WHITE, 2); f.circle(141, 189, 8, "none", WHITE, 2)
-    wire(f, 106, 160, 164, 124, 4)
-    wire(f, 152, 178, 164, 124, 2)
+    wire(f, 106, 189, 118, 189, 0)                      # the generator feeds the transformer, never the line
     # transmission line, two pylons
     pylon(f, 190); pylon(f, 300)
-    wire(f, 164, 124, 270, 124, 14); wire(f, 216, 124, 274, 124, 10); wire(f, 326, 124, 372, 150, 10)
-    wire(f, 190, 124, 270, 124, 12, 1.5)
+    # one circuit, hanging from the insulators (never tied to the steel)
+    wire(f, 152, 178, 164, 132, 1); wire(f, 164, 132, 216, 132, 5); wire(f, 216, 132, 274, 132, 6)
+    wire(f, 274, 132, 326, 132, 5); wire(f, 326, 132, 384, 155, 5)
     # substation: fence and transformer
     f.rect(372, 164, 54, 42, GLASS, INK, 2.5)
-    f.rect(382, 176, 18, 30, IRON, INK, 2); f.rect(406, 176, 14, 30, ALUMINIUM, INK, 2)
-    f.line(396, 164, 396, 150, INK, 2.5); f.line(380, 150, 412, 150, INK, 3)
+    f.rect(381, 172, 34, 34, IRON, INK, 2.5)
+    f.circle(393, 189, 8, "none", WHITE, 2); f.circle(404, 189, 8, "none", WHITE, 2)
+    for x in (384, 414):                                # two bushings: the two voltages never share a conductor
+        f.line(x, 164, x, 154, INK, 2.5); f.line(x - 4, 153, x + 4, 153, INK, 3)
     # distribution poles
     for px in (452, 500):
         f.line(px, 206, px, 142, INK, 4); f.line(px - 14, 150, px + 14, 150, INK, 3)
-    wire(f, 412, 150, 452, 150, 6); wire(f, 452, 150, 500, 150, 8); wire(f, 500, 150, 538, 168, 4)
+    wire(f, 414, 155, 452, 150, 5); wire(f, 452, 150, 500, 150, 8)
+    # the pole transformer: 20 kV down to 0,4 kV before the house
+    f.line(491, 150, 491, 161, INK, 2); f.rect(484, 161, 24, 24, IRON, INK, 2)
+    f.circle(492, 173, 6, "none", WHITE, 1.5); f.circle(500, 173, 6, "none", WHITE, 1.5)
+    wire(f, 508, 177, 528, 184, 2)
     # house
     f.rect(528, 172, 54, 34, SAND_LIGHT, INK, 2.5)
     f.path("M520,174 L555,142 L590,174 Z", HOT_LIGHT, INK, 2.5)
@@ -101,7 +108,7 @@ def grid():
     f.tex(245, 62, r"110\text{–}400\,\text{kV}", "middle", w=170)
     f.tex(476, 116, r"20\,\text{kV}", "middle", w=100)
     f.tex(556, 62, r"0{,}4\,\text{kV}", "middle", w=100)
-    if longer(r"\text{muuntaja}"): f.tex(122, 100.5, r"\text{muuntaja}", "middle", size=20, w=110)
+    if longer(r"\text{muuntaja}"): f.tex(132, 100.5, r"\text{muuntaja}", "middle", size=20, w=110)
     else: f.tex(130, 100.5, r"\text{muuntaja}", "middle", w=90)
     f.line(130, 118, 130, 171, MUTED, 1.5, "4 4")
     f.line(556, 82, 556, 130, RULE, 1.5, "5 5")
@@ -120,7 +127,7 @@ def grid():
 
 def district():
     f = Fig("fy27-district", 320, "Kaavakuva kaukolämmön kierrosta. Vasemmalla lämpölaitos, oikealla koti. Punainen menoputki vie kuumaa vettä "
-            "kotiin ja sininen paluuputki tuo jäähtyneen veden takaisin. Putket ovat yhteisen eristeen sisällä maan alla. Oranssit nuolet "
+            "kotiin ja sininen paluuputki tuo jäähtyneen veden takaisin. Putket ovat yhteisen eristeen sisällä. Oranssit nuolet "
             "osoittavat, että eristeestäkin pääsee vähän lämpöä maahan. Kuva ei ole mittakaavassa.")
     f.rect(20, 124, 86, 80, ALUMINIUM, INK, 2.5)
     f.rect(34, 80, 16, 44, IRON, INK, 2.5)
@@ -157,7 +164,7 @@ def district():
 
 def storage():
     f = Fig("fy27-storage", 300, "Kaavakuva kolmesta energiavarastosta. Vasemmalla akku, jossa energia on kemiallista. Keskellä pumppuvoimala: "
-            "ylempi allas, alempi allas ja putki, jossa vesi virtaa alas. Oikealla lämpövarasto, eristetty säiliö täynnä kuumaa vettä. "
+            "ylempi allas, alempi allas ja niitä yhdistävä putki, jossa on kone (ympyrä). Oikealla lämpövarasto, eristetty säiliö täynnä kuumaa vettä. "
             "Kuva ei ole mittakaavassa.")
     f.defs_add(f'<linearGradient id="fy27-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WATER_LIGHT}"/><stop offset="1" stop-color="{WATER}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy27-hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HOT_LIGHT}"/><stop offset="1" stop-color="{HOT}"/></linearGradient>')
@@ -263,7 +270,7 @@ def opt_loss_01():
 
 
 def opt_loss_4():
-    return _loss_option("fy27-ol4", _LOSS + "Häviön nuoli on ohut: noin kaksikymmenttäviidesosa syötetystä energiasta.", 0.04)
+    return _loss_option("fy27-ol4", _LOSS + "Häviön nuoli on ohut: noin kaksikymmentäviidesosa syötetystä energiasta.", 0.04)
 
 
 def opt_loss_25():
@@ -308,8 +315,38 @@ def opt_pipe_same():
 def opt_pipe_none():
     return _pipe_option("fy27-op-none", _PIPE + "Kummastakaan putkesta ei lähde ympäristöön lämpönuolia.", 0, 0)
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import ALUMINIUM, HOT, INK, IRON, RULE, n
 
-FIGURES = {"hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey,
+
+def _wave(f, x, y, h):
+    f.path(f"M{n(x)},{n(y)} q-9,{n(-h/6)} 0,{n(-h/3)} t0,{n(-h/3)} t0,{n(-h/3)}", stroke=HOT, w=3.5)
+    f.path(f"M{n(x)},{n(y-h-14)} l-7,13 h14 Z", HOT)
+def lines():
+    f = _fl.Fig("d2-lines", 620, "Kaaviokuva, ei mittakaavassa: kaksi voimalinjaa, joissa on samanlainen johdin, siirtää saman tehon P. Ylemmässä jännite "
+            "on pieni ja sähkövirta suuri (leveä nuoli), ja johdin lämpenee paljon (monta lämpönuolta). Alemmassa "
+            "jännite on suuri ja sähkövirta pieni (kapea nuoli), ja johdin lämpenee vähän (yksi lämpönuoli).")
+    f.tex(300, 24, r"\text{sama siirretty teho } P", "middle", size=28)
+    for k, (top, wid, waves, t1, t2) in enumerate(((70, 46, 5, r"\text{pieni jännite, suuri virta}", r"\text{johdin lämpenee paljon}"),
+                                                   (370, 12, 1, r"\text{suuri jännite, pieni virta}", r"\text{johdin lämpenee vähän}"))):
+        yw = top + 120
+        f.tex(300, top, t1, "middle")
+        f.rect(20, yw - 45, 100, 90, ALUMINIUM, INK, 2.5, 8); f.tex(70, yw, r"\text{lähde}", "middle", size=24)
+        f.rect(480, yw - 45, 100, 90, "#eef5f9", INK, 2.5, 8); f.tex(530, yw, r"\text{käyttö}", "middle", size=24)
+        f.line(120, yw, 480, yw, IRON, 8)
+        f.block_arrow(150, yw + 40, 450, yw + 40, INK, wid / 2 + 4, wid + 6, 30)
+        f.tex(300, yw + 40 + wid / 2 + 26, r"\text{virta } I", "middle")
+        for i in range(waves):
+            x = 300 if waves == 1 else 170 + i * 65
+            _wave(f, x, yw - 12, 48)
+        f.tex(300, yw + wid / 2 + 100, t2, "middle", HOT)
+    f.line(20, 340, 580, 340, RULE, 2, "8 6")
+    return f.svg()
+
+
+FIGURES = {"lines": lines, "hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey,
            "opt-loss-01": opt_loss_01, "opt-loss-4": opt_loss_4, "opt-loss-25": opt_loss_25, "opt-loss-50": opt_loss_50,
            "opt-pipe-thin": opt_pipe_thin, "opt-pipe-thick": opt_pipe_thick, "opt-pipe-same": opt_pipe_same, "opt-pipe-none": opt_pipe_none}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative

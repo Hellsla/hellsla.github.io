@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c192882451053381
+CONTENT-HASH: 6444361d3e3ff0c6
 
 ## Blocking
 
 ## Polish
-- exercises.json fy1-6-L1-10 text: a 2 s fall is about 20 m (six storeys), so "tall building" overstates it; say "a high balcony".
-- The 10^3 option feedback is the weakest: "unit changed but number stayed" is a sound error, but name it as "1962 cm/s read as m/s".
-- Solution Reasonableness: "a high balcony" fits better than "ordinary from a high balcony".
+- content/en/FY1/fy1-6/exercises/exercises.json:442 — the 5 % criterion sits between the two questions — move it before "Missä kohdin ..."/the first question so the task ends with the questions.
+- content/en/FY1/fy1-6/exercises/solutions.md — "≈ 5 %" right before "more than 5 %" reads as if the limit is only just reached — write 5,1 % (5.1 % in en).
 
 ## Checked
-- New exercise judged in full; the rest of the set was fixed in round 1 and not re-read line by line.
-- Level 1 fits: v = gt with given t, plus a power-of-ten estimate; no repeat of the worked example.
-- Rules: 19.6 m/s, extremes 19.1…20.5 m/s give 10^1 (R2); mantissa 1.96 (R1).
-- Wrong options: v = t/g (0.2 m/s), v = t (2 m/s, g about 1), cm/s as m/s (1962); each computed correctly.
-- Solution has all seven steps.
-- Options fit 360 px.
+- Delta only: the stated 5 % criterion makes "when does the model stop" answerable; the data give 0.10 s for the paper and the ball stays within it.
+- Distractor "falls 9.8 m every second" now states one clear misconception and its feedback still repairs it.
+- Maths markup and \tfrac change do not affect reading the steps.

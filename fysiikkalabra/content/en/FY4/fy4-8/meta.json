@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-mekaaninen-energia": "You study whether $E_\\text{mek} = E_\\text{k} + E_\\text{p}$ is conserved.",
+    "card:fy3-mekaaninen-tyo": "The work of forces other than gravity changes the mechanical energy.",
+    "card:fy4-newtonin-toinen-laki": "The energy principle is derived from the equation of motion and average velocity.",
+    "math:potenssit": "Speed is solved from kinetic energy with a square root: $v = \\sqrt{2E_\\text{k}/m}$."
+  }
 }

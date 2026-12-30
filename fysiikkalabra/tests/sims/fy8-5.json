@@ -148,5 +148,26 @@
   "expected": 1,
   "tol": 0,
   "note": "Uusi mittaussarja draws a new series (seed 2) with the same N"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'o1s'); I(R[0],70);",
+  "expr": "window.simState.R",
+  "expected": 0.095632,
+  "tol": 0.0001,
+  "note": "1s, p = 70 %: R solves 1 − e^(−2x)(1 + 2x + 2x²) = p with x = R/a0, R = 0,096 nm"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],90);",
+  "expr": "window.simState.R",
+  "expected": 0.140775,
+  "tol": 0.0001,
+  "note": "1s, p = 90 %: R = 0,141 nm"
+ },
+ {
+  "setup": "window.simAdapter.reset(); window.simAdapter.set({N:'1000'});",
+  "expr": "window.simState.k",
+  "expected": 920,
+  "tol": 0,
+  "note": "the first series of 1000: 920 inside, 80 outside (the number the feedback of prediction 1 states)"
  }
 ]

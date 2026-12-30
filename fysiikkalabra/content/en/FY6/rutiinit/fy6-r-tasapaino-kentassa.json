@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "nimi": "A charged object balanced in an electric field",
+ "variantit": {
+  "kentta": {
+   "tilanne": "A small object with a mass of ${{m}}\\,\\text{mg}$ and a charge of $+{{q}}\\,\\text{nC}$ floats at rest between two horizontal plates. $g={{g}}\\,\\text{m/s}^2$.",
+   "kysymys": "What is the electric field strength? Answer in kilovolts per metre.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{mg}$, $q={{q}}\\,\\text{nC}$ and $g={{g}}\\,\\text{m/s}^2$. Asked: the field strength $E$.",
+    "**Principle.** The object is at rest, so the electric force up equals its weight.",
+    "**Formula.** $qE=mg$, so $E=\\dfrac{mg}{q}$.",
+    "**Conversion.** $1\\,\\text{mg}=10^{-6}\\,\\text{kg}$ and $1\\,\\text{nC}=10^{-9}\\,\\text{C}$.",
+    "**Substitution.** $E=\\dfrac{ {{m}}\\cdot 10^{-6}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2 }{ {{q}}\\cdot 10^{-9}\\,\\text{C} }$",
+    "**Answer.** $E={{a}}\\,\\text{kV/m}$. The charge has two significant figures.",
+    "**Check.** $\\text{N/C}=\\text{V/m}$, so the unit is a field strength."
+   ],
+   "kuva_alt": "Two horizontal plates, the upper one negative and the lower one positive, a distance d apart. A small positively charged object floats between them with its weight mg down and the electric force qE up."
+  },
+  "jannite": {
+   "tilanne": "A small object with a mass of ${{m}}\\,\\text{mg}$ and a charge of $+{{q}}\\,\\text{nC}$ floats between two horizontal plates ${{d}}\\,\\text{cm}$ apart. $g={{g}}\\,\\text{m/s}^2$.",
+   "kysymys": "What is the voltage between the plates? Answer in kilovolts.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{mg}$, $q={{q}}\\,\\text{nC}$, $d={{d}}\\,\\text{cm}$ and $g={{g}}\\,\\text{m/s}^2$. Asked: the voltage $U$.",
+    "**Principle.** The electric force up equals the weight, and in a uniform field $E=U:d$.",
+    "**Formula.** $qE=mg$ and $E=\\dfrac{U}{d}$, so $U=\\dfrac{mgd}{q}$.",
+    "**Conversion.** $1\\,\\text{mg}=10^{-6}\\,\\text{kg}$, $1\\,\\text{nC}=10^{-9}\\,\\text{C}$ and $1\\,\\text{cm}=10^{-2}\\,\\text{m}$. The factors give $10^{-6}\\cdot 10^{-2}:10^{-9}=10$.",
+    "**Substitution.** With the numbers in mg, cm and nC: $U=\\dfrac{ {{m}}\\cdot {{g}}\\cdot {{d}} }{ {{q}} }\\cdot 10\\,\\text{V}$",
+    "**Answer.** $U={{a}}\\,\\text{kV}$, because $1\\,\\text{kV}=1000\\,\\text{V}$. The charge and the distance have two significant figures.",
+    "**Check.** A wider gap needs a higher voltage."
+   ],
+   "kuva_alt": "Two horizontal plates, the upper one negative and the lower one positive, a distance d apart. A small positively charged object floats between them with its weight mg down and the electric force qE up."
+  }
+ },
+ "virheet": {
+  "kentta-ei-g": "The weight is $mg$, not the mass alone. Multiply the mass by the acceleration of free fall.",
+  "kentta-mg": "The mass was not converted: $1\\,\\text{mg}=10^{-6}\\,\\text{kg}$.",
+  "jannite-ei-cm": "The distance stayed in centimetres. $1\\,\\text{cm}=10^{-2}\\,\\text{m}$.",
+  "jannite-ei-g": "The weight is $mg$, not the mass alone. Multiply the mass by the acceleration of free fall."
+ }
+}

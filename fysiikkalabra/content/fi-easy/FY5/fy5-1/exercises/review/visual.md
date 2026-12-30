@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ef00ff8a2f8f9fa0
-none
+CONTENT-HASH: 6b728bfc12d3e2d8
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta, round 2: the 1-17 (student's error) Kaava now opens with the sentence defining $d$ and $e$. Opened review/shots/fy5-1-open-exercises-L2-1280-6.png (fi-easy, current for this hash).
-- The definition line reads cleanly, both symbols are in LaTeX and the three-row aligned block (r = d - e, M = Fr, M = F(d - e)) is unchanged and aligned at the equals signs. Sijoitus, Vastaus and Järkevyys are intact. No clipping.
-- The earlier Major (symbols $d$ and $e$ undefined) is fixed. Other Kaava rewrites keep the previous PASS.
+- Delta, captures (lesson review/shots, stamped with this exercise hash): open-exercises-L2-1280-3 and -4 (1-14: "vähintään", answer 2,4 · 10² N, the rounding-up reason).
+- open-exercises-L3-1280-1 and -2 (1-18 at 30°: task, chains, Vastaus, Järkevyys). Rows aligned, nothing clipped, Finnish clear.
+- Figure description in figures.json judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

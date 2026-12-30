@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5d9fde5469618679
+CONTENT-HASH: 396de2bfa09f4f84
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
 ## Blocking
 None.
+
 ## Polish
-- s9 b: the units_precision criterion bundles magnitude, direction and sig figs in 1 p; accept partial wording (magnitude alone) so a student knows what earns it.
-- Merging sig-fig precision into the calculation criterion (s7 a/b, s9 a) is fine, but state in the criterion that the unrounded value is credited if the answer is rounded to two figures.
+- sovella/solutions.md s8 b, Annettu: 'piste a_n = 3,0 m/s²' equates a point with an acceleration (the old wording did too). Clearer: 'kuvaajalle merkitystä pisteestä luettu a_n = 3,0 m/s²' (check that the build still gives b an answer field).
+
 ## Checked
-- Changed points sum to task totals; weights follow demand (a/b with 3-5 criteria 3-5 p, reasoning parts not over-weighted).
-- Criteria observable and non-duplicating; the new reasonableness (s8 d) and units_precision (s9 b) criteria are distinct from the neighbouring ones. No new mandatory tasks.
+Delta review of this change only: the reworded Given line of s8 b. It reads clearly: the point marked on the graph is visible in the task figure at speed 15 m/s, and a-part hints are not needed to understand it. Part b now has its own answer field (kN) on the Finnish page. Seen in the 390 px capture; the rest of the unit was not re-judged.

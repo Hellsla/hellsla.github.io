@@ -6,7 +6,10 @@
    "text": "Neliön muotoinen johdinsilmukka, jonka sivu on $0{,}12\\,\\text{m}$, on kohtisuorassa homogeenista magneettikenttää vastaan. Kentän magneettivuon tiheys on $0{,}35\\,\\text{T}$. Kuinka suuri magneettivuo silmukan läpi kulkee? Anna vastaus milliwebereinä.",
    "answer": 5.0,
    "unit": "mWb",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 42, "feedback": "Käytit sivun pituutta. Magneettivuossa tarvitaan silmukan pinta-ala."}
+   ]
   },
   {
    "id": "fy7-5-L1-02",
@@ -15,7 +18,10 @@
    "text": "Käämissä on $400$ kierrosta. Kun magneetti työnnetään käämiin, yhden kierroksen läpi kulkeva magneettivuo kasvaa tasaisesti $1{,}5\\,\\text{mWb}$ ajassa $0{,}20\\,\\text{s}$. Kuinka suuri induktiojännite käämiin syntyy?",
    "answer": 3.0,
    "unit": "V",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 0.0075, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."}
+   ]
   },
   {
    "id": "fy7-5-L1-03",
@@ -31,7 +37,10 @@
    "text": "Käämissä on $150$ kierrosta. Kun magneetti vedetään käämistä pois, käämin päiden välille syntyy keskimäärin $0{,}45\\,\\text{V}$:n induktiojännite $0{,}12\\,\\text{s}$:n ajan. Kuinka paljon yhden kierroksen läpi kulkeva magneettivuo muuttui? Anna vastaus milliwebereinä.",
    "answer": 0.36,
    "unit": "mWb",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 54, "feedback": "Tämä on vuon muutos koko käämille yhteensä. Kysytään yhden kierroksen vuon muutosta."}
+   ]
   },
   {
    "id": "fy7-5-L1-05",
@@ -78,7 +87,10 @@
    "text": "Käämin kierrosluku on $120$, ja kun käämiin työnnetään magneetti, sen päiden välille syntyy $0{,}90\\,\\text{V}$:n induktiojännite.\n\nToinen käämi on muuten samanlainen (sama pinta-ala), mutta siinä on $300$ kierrosta. Magneetti työnnetään siihen samalla tavalla ja yhtä nopeasti. Kuinka suuri induktiojännite toisen käämin päiden välille syntyy?",
    "answer": 2.3,
    "unit": "V",
-   "tolerance": 0.03
+   "tolerance": 0.03,
+   "mistakes": [
+     {"value": 0.36, "feedback": "Suhde on väärin päin. Kasvaako vai pieneneekö jännite, kun kierroksia on enemmän?"}
+   ]
   },
   {
    "id": "fy7-5-L1-08",
@@ -126,7 +138,11 @@
    "text": "Joustava johdinsilmukka on kohtisuorassa homogeenista magneettikenttää $0{,}80\\,\\text{T}$ vastaan. Silmukkaa puristetaan kasaan niin, että sen pinta-ala pienenee tasaisesti arvosta $200\\,\\text{cm}^2$ arvoon $50\\,\\text{cm}^2$ ajassa $0{,}25\\,\\text{s}$. Kuinka suuri induktiojännite silmukkaan syntyy? Anna vastaus millivoltteina.",
    "answer": 48,
    "unit": "mV",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 16, "feedback": "Käytit vain yhtä pinta-alan arvoa. Induktiolaissa tarvitaan vuon muutos."},
+     {"value": 64, "feedback": "Käytit vain yhtä pinta-alan arvoa. Induktiolaissa tarvitaan vuon muutos."}
+   ]
   },
   {
    "id": "fy7-5-L2-02",
@@ -144,7 +160,10 @@
    "text": "Kaksi vaakasuoraa metallikiskoa on $0{,}40\\,\\text{m}$:n etäisyydellä toisistaan, ja niiden päät on yhdistetty $2{,}0\\,\\Omega$:n vastuksella. Kiskojen päällä liukuu poikittainen metallitanko vauhdilla $3{,}0\\,\\text{m/s}$. Pystysuoran magneettikentän magneettivuon tiheys on $0{,}50\\,\\text{T}$. Kiskojen ja tangon resistanssi on hyvin pieni. Kuinka suuri virta vastuksen läpi kulkee?",
    "answer": 0.3,
    "unit": "A",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 0.6, "feedback": "Tämä on induktiojännite. Kysytään virtaa: mitä vielä tarvitaan?"}
+   ]
   },
   {
    "id": "fy7-5-L2-04",
@@ -152,7 +171,10 @@
    "text": "Neliön muotoinen käämi, jonka sivu on $5{,}0\\,\\text{cm}$ ja jossa on $20$ kierrosta, vedetään tasaisella vauhdilla $0{,}25\\,\\text{m/s}$ homogeenisen magneettikentän alueelle. Kenttä $0{,}30\\,\\text{T}$ on kohtisuorassa käämin tasoa vastaan, ja käämin etusivu on kentän reunan suuntainen.\n\nKuinka suuri induktiojännite käämiin syntyy sinä aikana, kun käämi on tulossa kenttään? Anna vastaus millivoltteina.",
    "answer": 75,
    "unit": "mV",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 3.75, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."}
+   ]
   },
   {
    "id": "fy7-5-L2-05",
@@ -297,7 +319,10 @@
    "text": "Juna kulkee vauhdilla $200\\,\\text{km/h}$ vaakasuoralla radalla. Suomen rautateiden raideleveys on $1524\\,\\text{mm}$ (Väylävirasto), ja pyöräparin metalliakseli ulottuu kiskosta kiskoon. Maan magneettikentän pystykomponentti on Etelä-Suomessa noin $50\\,\\mu\\text{T}$ (WMM2025-malli, NOAA/BGS). Kuinka suuri induktiojännite syntyy akselin päiden välille kiskojen kohdalla? Anna vastaus millivoltteina.",
    "answer": 4.2,
    "unit": "mV",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 15.24, "feedback": "Tarkista vauhdin yksikkö."}
+   ]
   },
   {
    "id": "fy7-5-L3-02",
@@ -305,7 +330,10 @@
    "text": "Maan magneettikenttää mitataan kääntökelalla. Kelassa on $100$ kierrosta, ja sen pinta-ala on $0{,}020\\,\\text{m}^2$.\n\nKela on aluksi asennossa, jossa sen taso on kohtisuorassa Maan magneettikenttää vastaan. Kela käännetään puoli kierrosta ajassa $0{,}10\\,\\text{s}$, ja kelaan syntyy tänä aikana keskimäärin $2{,}0\\,\\text{mV}$:n induktiojännite.\n\nKuinka suuri on Maan magneettikentän magneettivuon tiheys? Anna vastaus mikrotesloina.",
    "answer": 50,
    "unit": "µT",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 100, "feedback": "Tarkista vuon muutos. Puolen kierroksen jälkeen vuo ei ole nolla vaan sen suunta käämin läpi on kääntynyt."}
+   ]
   },
   {
    "id": "fy7-5-L3-03",
@@ -313,7 +341,11 @@
    "text": "Sauvamagneetti pudotetaan pystysuoran $300$ kierroksen käämin läpi, ja käämin jännite mitataan datalogerilla.\n\nKun magneetti tulee käämiin, mittauksessa näkyy jännitepulssi, joka on likimain kolmion muotoinen: jännite kasvaa nollasta huippuarvoon $0{,}90\\,\\text{V}$ ja laskee takaisin nollaan, ja pulssi kestää kaikkiaan $40\\,\\text{ms}$. Ennen pudotusta magneetti on kaukana käämistä.\n\nKuinka suuri magneettivuo kulkee keskimäärin yhden kierroksen läpi silloin, kun pulssi on päättynyt ja magneetti on käämin keskellä? Anna vastaus milliwebereinä.",
    "answer": 0.06,
    "unit": "mWb",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 0.12, "feedback": "Laskit pulssin alan suorakulmiona. Minkä muotoinen pulssi on?"},
+     {"value": 18, "feedback": "Et ottanut kierrosten määrää huomioon. Kysytään yhden kierroksen läpi kulkevaa vuota."}
+   ]
   },
   {
    "id": "fy7-5-L3-04",

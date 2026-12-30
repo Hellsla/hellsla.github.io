@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Potentiaali ja jännite sarjapiirissä",
+ "variantit": {
+  "potentiaali": {
+   "tilanne": "Lähteen jännite on ${{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$ ja $R_2={{r2}}\\,\\Omega$. Kohdan $F$ potentiaali on nolla.",
+   "kysymys": "Mikä on kohdan $B$ potentiaali?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $V_F=0$. Kysytty: $V_B$.",
+    "**Periaate.** Sarjapiirissä kummankin vastuksen läpi kulkee sama virta, ja jännitteet yhdessä ovat lähteen jännite.",
+    "**Kaava.** $I=\\dfrac{U}{R_1+R_2}$ ja $V_B=R_2I$.",
+    "**Muunnos.** Yksikkömuunnoksia ei tarvita.",
+    "**Sijoitus.** $V_B=R_2I=\\dfrac{ {{r2}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
+    "**Vastaus.** Vastaus on ${{a}}\\,\\text{V}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Vastauksen täytyy olla nollan ja lähteen jännitteen välillä."
+   ],
+   "kuva_alt": "Kytkentäkaavio: jännitelähde, jonka plusnapa on kohdassa A, ja sarjassa vastukset R1 ja R2. Kohta B on vastusten välissä ja kohta F miinusnavan puolella."
+  },
+  "jannite": {
+   "tilanne": "Lähteen jännite on ${{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$ ja $R_2={{r2}}\\,\\Omega$. Kohdan $F$ potentiaali on nolla.",
+   "kysymys": "Kuinka suuri jännite on vastuksen $R_1$ päiden välillä?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $V_F=0$. Kysytty: $U_1$.",
+    "**Periaate.** Sarjapiirissä kummankin vastuksen läpi kulkee sama virta, ja jännitteet yhdessä ovat lähteen jännite.",
+    "**Kaava.** $I=\\dfrac{U}{R_1+R_2}$ ja $U_1=R_1I$.",
+    "**Muunnos.** Yksikkömuunnoksia ei tarvita.",
+    "**Sijoitus.** $U_1=R_1I=\\dfrac{ {{r1}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
+    "**Vastaus.** Vastaus on ${{a}}\\,\\text{V}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Vastauksen täytyy olla nollan ja lähteen jännitteen välillä."
+   ],
+   "kuva_alt": "Kytkentäkaavio: jännitelähde, jonka plusnapa on kohdassa A, ja sarjassa vastukset R1 ja R2. Kohta B on vastusten välissä ja kohta F miinusnavan puolella."
+  }
+ },
+ "virheet": {
+  "potentiaali-toinen": "Laskit vastuksen $R_1$ jännitteen. Kohdan $B$ ja nollakohdan $F$ välissä on $R_2$.",
+  "jannite-toinen": "Laskit vastuksen $R_2$ jännitteen. Kysytään vastusta $R_1$."
+ }
+}

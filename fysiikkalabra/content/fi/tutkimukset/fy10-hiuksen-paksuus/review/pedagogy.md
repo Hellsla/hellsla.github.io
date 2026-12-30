@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e98134b4daccc02f
+CONTENT-HASH: 5a71d0bb1362982b
 
 ## Blocking
 
-None. Gate review of current text: the only change since the earlier PASS is `\ ` to `\,` in unit expressions (10 lines of investigation.md; investigation.json and teacher.md unchanged). Nothing pedagogical changed; the earlier report stands.
+None.
 
 ## Polish
 
-None new.
+None.
+
+## Checked (delta, 2026-12-23)
+
+New metal-wire reflection warning is clear and fits the wire test and the page's laser safety.

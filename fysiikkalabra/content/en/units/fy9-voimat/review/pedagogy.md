@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e7d492cb14a01a51
+CONTENT-HASH: 04ae71951e5d2ba6
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-- s8 d: the five criteria for a 5 p part are well graded; the reasonableness criterion is checkable by a student (17.6 m upper bound).
-- Merging sig-fig precision into the calculation criterion (s7 a/b, s9 a) is fine, but state in the criterion that the unrounded value is credited if the answer is rounded to two figures.
+None.
+
 ## Checked
-- Changed points sum to task totals; weights follow demand (a/b with 3-5 criteria 3-5 p, reasoning parts not over-weighted).
-- Criteria observable and non-duplicating; the new reasonableness (s8 d) and units_precision (s9 b) criteria are distinct from the neighbouring ones. No new mandatory tasks.
+Where F_d appears (investigation solution and hints, slide, summary, recognition chart, Sovella) it stands beside the words "air resistance", so the meaning is clear. No F_v on the built page; the velocity arrows still read v. No F_v collides with the spring symbol and nothing became confusing. Captures: fbd.png, fy9-voimat-360.png; text of preview/en/fy9-voimat.html; slide context in kalvot.json.

@@ -46,13 +46,13 @@ The current is driven like the current in a transformer: the **central solenoid*
 
 The **stellarator** was invented by Lyman Spitzer at Princeton in 1951. Its **coils**, bent into complicated three-dimensional shapes, make the whole twist. No large plasma current is needed, so there are no disruptions of the tokamak kind.
 
-Early stellarators confined plasma worse than tokamaks. Modern ones are **optimised**: computers search for coil shapes that hold the plasma well. Wendelstein 7-X in Greifswald, Germany, has 50 non-planar and 20 planar superconducting coils. It made its first plasma in December 2015 and held a plasma for about eight minutes in February 2023. The price is the coils: they are very hard to design, build and place accurately.
+Early stellarators confined plasma worse than tokamaks. Modern ones are **optimised**: computers search for coil shapes that hold the plasma well. Wendelstein 7-X in Greifswald, Germany, has 50 non-planar and 20 planar superconducting coils. It made its first plasma in December 2015 and held a plasma for about eight minutes in February 2023. In 2025 it set a record triple product for long plasmas. The price is the coils: they are very hard to design, build and place accurately.
 
 <figure class="unit-photo"><img src="units/fy14/pics/wendelstein-7x-2.jpg" alt="Colour photograph of a large twisted superconducting magnet coil on display." width="1490" height="1600" loading="lazy"><figcaption>One of the 50 twisted (non-planar) superconducting coils of Wendelstein 7-X. Their shape creates the magnetic cage without a plasma current. <span class="photo-credit">Photo: Siarhei Besarab, CC BY-SA 4.0, via Wikimedia Commons</span></figcaption></figure>
 
 ## Pulsed or steady? {Operation}
 
-A transformer works only while the current in its primary coil keeps *changing*, and that cannot go on for ever. So **inductive** current drive alone gives **pulses**: ITER's solenoid can drive $15\ \text{MA}$ for about $300$ to $500\ \text{s}$.
+A transformer works only while the current in its primary coil keeps *changing*, and that cannot go on for ever. So **inductive** current drive alone gives **pulses**: ITER's solenoid can drive $15\ \text{MA}$ for some hundreds of seconds; ITER plans pulses of $400$ to $600\ \text{s}$.
 
 ```pysahdy
 Why does inductive current drive alone give only pulses?
@@ -66,7 +66,7 @@ But a tokamak current can also be driven **without induction**:
 - **radio-frequency waves**, such as lower hybrid waves, push electrons along the field;
 - the **bootstrap current**: the plasma's own pressure gradient drives part of the current.
 
-On 12 February 2025 the French tokamak WEST held a plasma for $1337\ \text{s}$, about 22 minutes, with its current driven by lower hybrid waves. A stellarator needs no driven current, so it can run steadily by design.
+On 12 February 2025 the French tokamak WEST held a plasma for $1337\ \text{s}$, about 22 minutes, with its current driven by lower hybrid waves; on 10 December 2026 it went further, to $2322\ \text{s}$ (about 39 minutes). A stellarator needs no driven current, so it can run steadily by design.
 
 <figure class="unit-photo"><img src="units/fy14/pics/west.jpg" alt="Colour photograph of the ring-shaped inside of the WEST tokamak, lined with metal tiles." width="1600" height="1199" loading="lazy"><figcaption>The vacuum chamber of WEST at CEA Cadarache, France, in 2018. WEST tests the tungsten wall components that ITER will use. <span class="photo-credit">Photo: Christophe Roux / IRFM, CC BY 4.0, via Wikimedia Commons</span></figcaption></figure>
 
@@ -118,7 +118,7 @@ B &= \frac{4\pi \cdot 10^{-7}\ \text{T} \cdot \text{m/A}}{2\pi \cdot 6.2\ \text{
 
 ## Common misconception
 
-"Every tokamak can only run in short pulses, because its current comes from a transformer." Inductive drive alone is limited in time, but neutral beams, radio-frequency waves and the bootstrap current can drive the current without induction. WEST held a plasma for over 22 minutes in this way. A second mistake: "A stellarator has no magnetic field inside the plasma made by currents." It has no *large plasma current*, but its twisted coils carry very large currents.
+"Every tokamak can only run in short pulses, because its current comes from a transformer." Inductive drive alone is limited in time, but neutral beams, radio-frequency waves and the bootstrap current can drive the current without induction. In 2025 WEST held a plasma for over 22 minutes in this way. A second mistake: "A stellarator has no magnetic field inside the plasma made by currents." It has no *large plasma current*, but its twisted coils carry very large currents.
 
 ## Summary
 

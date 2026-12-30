@@ -10,7 +10,8 @@
 // the largest speed in that run, E the mechanical energy (½kA² for the spring, mgl(1 − cos α0) for the pendulum).
 // Left (wide) or top (phone): the picture; the spring shows the force F (red, thick), the acceleration (orange, thin)
 // and the velocity (blue, thin) in rows above the block; the pendulum the velocity and the acceleration beside the
-// bob (one fixed scale for every setting); the spring's arrow lengths are relative to their largest value in the motion. Under the picture the energy as one bar of
+// bob (one fixed scale for every setting); the spring's arrow lengths are relative to their largest value in the motion,
+// the force at the block's left face. Under the picture the energy as one bar of
 // constant length split into E_k and E_p. Right (or below): the displacement against time (x in cm or α in degrees)
 // over the last 6 s, with the period marked between the two latest extreme positions, and the stopwatch t and the
 // number n of full periods since the release. Every canvas text goes through lab(), which pushes its ink box to
@@ -18,7 +19,8 @@
 new p5((p) => {
   const g = 9.81, WIN = 6;                                                // window of the graph (s)
   const RED = [201, 42, 42], BLUE = [25, 113, 194], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128];
-  const EKC = [43, 138, 62], EPC = [112, 72, 232], RULEC = [227, 220, 203];
+  // energy colours of the physics library (B 1039): kinetic orange (its text #b84700), potential green, mechanical grey
+  const EKC = [232, 89, 12], EKT = [184, 71, 0], EPC = [43, 138, 62], RULEC = [227, 220, 203];
   let narrow = false, laid = false, U = 1, fh = 13, labels = [];
   const P = {}, G = {}, EB = {};                                          // panels: picture, graph, energy bar
   let btn, selTila, selSpeed, slM, slK, slA, slL, slAl, lM, lK, lA, lL, lAl, boxK, boxA, boxL, boxAl, readout;
@@ -148,7 +150,7 @@ new p5((p) => {
   function spring(P_) {
     backdrop();
     lab(__('t_jousi'), P.x + 10, P.y + fh + 6, 'l', INKC);
-    const Amax = 0.20, bw = 44 * U, bh = 40 * U, wall = P.x + 16, room = 30 * U;
+    const Amax = 0.20, bw = 44 * U, bh = 40 * U, wall = P.x + 16, room = 42 * U;
     const s = (P.w - 16 - room - bw - 22) / (2 * Amax), xeq = wall + room + bw / 2 + Amax * s, ty = P.y + P.h * 0.7;
     p.noStroke(); p.fill(31, 41, 51, 22); p.rect(P.x + 10, ty + 8 * U, P.w - 16, 5 * U, 2);         // the track's shadow
     grect(P.x + 6, ty, P.w - 12, 8 * U, [[232, 238, 244], [186, 196, 207], [150, 162, 176]], 2);    // the track: a polished rail
@@ -182,9 +184,24 @@ new p5((p) => {
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(left, ty - bh, bw, bh, 4 * U);
     const vm = per.vmax || 1, Lmax = 70 * U, top = ty - bh;
     const LF = -x / P_.A * Lmax, LV = v / vm * Lmax;                                                 // F and a ∝ −x, v relative to v_max
-    arrowRow(cx, top - 14 * U, LF, RED, 4 * U, '$\\overline{F}$');
+    springForce(left, left + bw, ty - 34 * U, LF / Lmax * 38 * U);              // at the block's surface, under a and v
     arrowRow(cx, top - 38 * U, LF, ORANGE, 2.6 * U, '$\\overline{a}$');
     arrowRow(cx, top - 62 * U, LV, BLUE, 2.6 * U, '$\\overline{v}$');
+  }
+  // the spring's force on the block, at the block's left face (B 815, B 820): a pull (L < 0) starts at the face, a push
+  // (L > 0) has its tip on the face; its length is relative to the largest force, shorter than a and v so that the push
+  // fits between the wall and the block; the label stands above the middle of the arrow
+  function springForce(face, right, y, L) {
+    window.simState.kappale = { vasen: face, oikea: right };
+    window.simState.voimanuoli = null;
+    if (Math.abs(L) < 6 * U) return;
+    const x1 = L < 0 ? face : face - L, x2 = L < 0 ? face + L : face, d = Math.sign(L), H = Math.min(11 * U, Math.abs(L) * 0.7), w = 3.6 * U;
+    window.simState.voimanuoli = { x1, x2, y };
+    p.strokeCap(p.SQUARE); p.stroke(255, 255, 255, 215); p.strokeWeight(w + 2.4 * U); p.line(x1, y, x2 - d * H * 0.8, y);
+    p.stroke(...RED); p.strokeWeight(w); p.line(x1, y, x2 - d * H * 0.8, y); p.strokeCap(p.ROUND);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * U); p.strokeJoin(p.MITER); p.fill(...RED); p.triangle(x2, y, x2 - d * H, y - H * 0.45, x2 - d * H, y + H * 0.45);
+    p.strokeJoin(p.ROUND); p.noStroke();
+    lab('$\\overline{F}$', (x1 + x2) / 2, y - 8 * U, 'c', RED);
   }
   function arrowRow(x0, y, L, col, w, s) {                                // a horizontal arrow from x0, length L (signed)
     if (Math.abs(L) < 6 * U) return;
@@ -228,12 +245,13 @@ new p5((p) => {
     // unit vectors (screen): tangent towards growing α and outward along the string
     const tu = [Math.cos(x), -Math.sin(x)], ou = [Math.sin(x), Math.cos(x)];
     const at = -g * Math.sin(x), an = P_.l * v * v;                       // tangential and inward normal acceleration (m/s²)
-    // one fixed scale for every setting (a = g is 128 px, v = 1 m/s is 40 px, at most 90 px), so a small swing has small arrows
-    const cap = (L) => Math.min(L, 90 * U), sa = 128 * U / g, sv = 40 * U;
-    const a_ = Math.hypot(at, an), La = cap(a_ * sa), ax = a_ ? (at * tu[0] - an * ou[0]) / a_ * La : 0, ay = a_ ? (at * tu[1] - an * ou[1]) / a_ * La : 0;
+    // one fixed scale for every setting (a = g is 90 px, v = 1 m/s is 23 px), never cut: a small swing has small arrows
+    const sa = 90 * U / g, sv = 23 * U;
+    const a_ = Math.hypot(at, an), La = a_ * sa, ax = a_ ? (at * tu[0] - an * ou[0]) / a_ * La : 0, ay = a_ ? (at * tu[1] - an * ou[1]) / a_ * La : 0;
     if (La > 6 * U) { const ux = ax / La, uy = ay / La; thin(bx + ux * (br + 3 * U), by + uy * (br + 3 * U), bx + ux * (br + 3 * U) + ax, by + uy * (br + 3 * U) + ay, ORANGE);
       lab('$\\overline{a}$', bx + ux * (br + 18 * U) + ax, by + uy * (br + 18 * U) + ay + fh * 0.35, 'c', ORANGE); }
-    const Lv = Math.sign(v) * cap(Math.abs(v) * P_.l * sv), off = br + 14 * U;
+    const Lv = v * P_.l * sv, off = br + 14 * U;
+    window.simState.nuolet = { a: a_, aPx: La, v: Math.abs(v) * P_.l, vPx: Math.abs(Lv) };   // m/s², m/s and drawn px
     if (Math.abs(Lv) > 6 * U) { const sx = bx + ou[0] * off, sy = by + ou[1] * off, ex = sx + tu[0] * Lv, ey = sy + tu[1] * Lv;
       thin(sx, sy, ex, ey, BLUE); const d = Math.sign(Lv);
       lab('$\\overline{v}$', ex + tu[0] * d * 14 * U + ou[0] * 6 * U, ey + tu[1] * d * 14 * U + ou[1] * 6 * U + fh * 0.35, 'c', BLUE); }
@@ -247,7 +265,7 @@ new p5((p) => {
     }
   }
 
-  // --- the energy: one bar of constant length E, split into E_k (green) and E_p (violet) ---
+  // --- the energy: one bar of constant length E, split into E_k (orange) and E_p (green) ---
   function energyBar(P_, Ek, Ep, E) {
     grect(EB.x, EB.y, EB.w, EB.h, [[255, 255, 255], [246, 248, 251]], 0);
     edge(EB.x, EB.y, EB.w, 0);
@@ -258,9 +276,9 @@ new p5((p) => {
     if (wk > 0.5) grect(X0, y - bh / 2, wk, bh, sheen(EKC), 0);
     if (W - wk > 0.5) grect(X0 + wk, y - bh / 2, W - wk, bh, sheen(EPC), 0);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * U); p.rect(X0, y - bh / 2, W, bh);
-    lab('$E_\\text{k}$', X0, y - bh / 2 - fh * 0.45, 'l', EKC);
+    lab('$E_\\text{k}$', X0, y - bh / 2 - fh * 0.45, 'l', EKT);
     lab('$E_\\text{p}$', X0 + W, y - bh / 2 - fh * 0.45, 'r', EPC);
-    lab(`$E = E_\\text{k} + E_\\text{p} = ${en(E, E)}$`, X0 + W / 2, y + bh / 2 + fh * 1.2, 'c', INKC);
+    lab(`$E = E_\\text{k} + E_\\text{p} = ${en(E, E)}$`, X0 + W / 2, y + bh / 2 + fh * 1.2, 'c', MUTEDC);
   }
 
   // --- the displacement against time over the last WIN seconds ---
@@ -270,7 +288,7 @@ new p5((p) => {
     if (narrow) edge(G.x, G.y, G.w, 0); else edge(G.x, G.y, 0, G.h);
     p.stroke(220); p.strokeWeight(1); if (narrow) p.line(G.x, G.y, G.x + G.w, G.y); else p.line(G.x, G.y, G.x, G.y + G.h);
     lab(`$t = ${tx(t, 2)}\\,\\text{s}$`, G.x + 12, G.y + fh + 6, 'l', INKC);
-    lab(`$n = ${nper}$`, G.x + G.w - 12, G.y + fh + 6, 'r', INKC);
+    lab(`$n = ${nper}$`, G.x + G.w - (narrow ? 12 : 40), G.y + fh + 6, 'r', INKC);
     const x0 = G.x + 18 + fh * 2.4, x1 = G.x + G.w - 18 - fh * 3, yT = G.y + 2.2 * fh + (narrow ? 28 : 40) * U, yB = G.y + G.h - 2 * fh - 18;
     const ym = (yT + yB) / 2, Y0 = jousi ? P_.A * 100 : P_.al0, half = (yB - yT) / 2, Ys = half / (1.25 * Y0);
     const ta = Math.max(0, t - WIN), X = (tt) => x0 + (tt - ta) / WIN * (x1 - x0), Y = (yy) => ym - yy * Ys;

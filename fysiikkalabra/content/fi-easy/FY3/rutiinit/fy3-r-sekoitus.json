@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Loppulämpötila sekoituksessa",
+ "variantit": {
+  "loppu": {
+   "tilanne": {
+    "al": "Kuuma alumiinipala upotetaan veteen. Palan massa on $m_1={{m1}}\\,\\text{kg}$ ja lämpötila ${{t1}}\\,{}^\\circ\\text{C}$. Veden massa on $m_2={{m2}}\\,\\text{kg}$ ja lämpötila ${{t2}}\\,{}^\\circ\\text{C}$. Lämpö ei karkaa ympäristöön.",
+    "fe": "Kuuma rautapala upotetaan veteen. Palan massa on $m_1={{m1}}\\,\\text{kg}$ ja lämpötila ${{t1}}\\,{}^\\circ\\text{C}$. Veden massa on $m_2={{m2}}\\,\\text{kg}$ ja lämpötila ${{t2}}\\,{}^\\circ\\text{C}$. Lämpö ei karkaa ympäristöön.",
+    "cu": "Kuuma kuparipala upotetaan veteen. Palan massa on $m_1={{m1}}\\,\\text{kg}$ ja lämpötila ${{t1}}\\,{}^\\circ\\text{C}$. Veden massa on $m_2={{m2}}\\,\\text{kg}$ ja lämpötila ${{t2}}\\,{}^\\circ\\text{C}$. Lämpö ei karkaa ympäristöön."
+   },
+   "kysymys": "Mikä on lopussa veden ja palan lämpötila? Lue ominaislämpökapasiteetit kuvasta. Anna vastaus celsiusasteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään loppulämpötila $t$. Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $t_1={{t1}}\\,{}^\\circ\\text{C}$, $t_2={{t2}}\\,{}^\\circ\\text{C}$. Kuvasta $c_1={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$ ja veden $c_2={{cw}}\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+    "**Periaate.** Pala antaa lämpöä vedelle. Annettu lämpö on yhtä suuri kuin saatu lämpö.",
+    "**Kaava.** $Q_1=Q_2$, eli $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Ratkaise: $t=\\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$",
+    "**Muunnokset.** Et tarvitse muunnoksia. Celsiusasteet käyvät, koska yhtälössä on lämpötilaeroja.",
+    "**Sijoitus.** Lämpökapasiteeteilla $C_1={{c}}\\cdot {{m1}}\\,\\tfrac{\\text{J}}{\\text{K}}$ ja $C_2={{cw}}\\cdot {{m2}}\\,\\tfrac{\\text{J}}{\\text{K}}$ saadaan: $t=\\dfrac{C_1\\cdot {{t1}}+C_2\\cdot {{t2}}}{C_1+C_2}\\,{}^\\circ\\text{C}$",
+    "**Vastaus.** $t\\approx {{a}}\\,{}^\\circ\\text{C}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Loppulämpötila on alkulämpötilojen välissä. Se on lähempänä veden lämpötilaa kuin palan lämpötilaa."
+   ],
+   "kuva_alt": "Kuva: ominaislämpökapasiteetit, yksikkö J/(kg·K). Vesi 4190, jää 2100, alumiini 900, hiekka 800, rauta 450 ja kupari 385."
+  }
+ },
+ "virheet": {
+  "keskiarvo": "Laskit lämpötilojen keskiarvon. Massat ja ominaislämpökapasiteetit ovat erilaiset.",
+  "massat": "Käytit vain massoja. Tarvitset myös ominaislämpökapasiteetit."
+ }
+}

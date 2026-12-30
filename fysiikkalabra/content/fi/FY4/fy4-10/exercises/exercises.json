@@ -133,7 +133,7 @@
    "id": "fy4-10-L2-05",
    "level": 2,
    "core": true,
-   "text": "Ilmatyynyradalla vaunu A ($m_\\text{A} = 0{,}50\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($m_\\text{B} = 0{,}30\\,\\text{kg}$). Törmäys toteutettiin kolmella eri tavalla, ja nopeudet mitattiin videoanalyysillä. Oikealle on positiivinen suunta, kitka jätetään huomiotta ja aineisto on esimerkkiaineisto.\n\na) Laske kokonaisliikemäärä ennen ja jälkeen jokaisessa kokeessa. Säilyykö liikemäärä mittaustarkkuuden rajoissa?\n\nb) Laske kokeiden 1 ja 2 liike-energia ennen ja jälkeen ja luokittele törmäykset kimmoisiksi, täysin kimmottomiksi tai osittain kimmoisiksi.\n\nc) Laske kokeessa 3 jäljellä oleva osuus alkuperäisestä liike-energiasta ja luokittele törmäys.\n\nVastauslaatikkoon tulee osan c) osuus prosentteina.",
+   "text": "Ilmatyynyradalla vaunu A ($m_\\text{A} = 0{,}50\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($m_\\text{B} = 0{,}30\\,\\text{kg}$). Törmäys toteutettiin kolmella eri tavalla, ja nopeudet mitattiin videoanalyysillä. Oikealle on positiivinen suunta, kitka jätetään huomiotta ja aineisto on esimerkkiaineisto.\n\na) Laske kokonaisliikemäärä ennen ja jälkeen jokaisessa kokeessa. Säilyykö liikemäärä mittaustarkkuuden rajoissa?\n\nb) Laske kokeiden 1 ja 2 liike-energia ennen ja jälkeen ja luokittele törmäykset kimmoisiksi, kimmottomiksi tai täysin kimmottomiksi.\n\nc) Laske kokeessa 3 jäljellä oleva osuus alkuperäisestä liike-energiasta ja luokittele törmäys.\n\nVastauslaatikkoon tulee osan c) osuus prosentteina.",
    "kind": [
     "data",
     "reasoning"
@@ -220,7 +220,7 @@
   {
    "id": "fy4-10-L2-07",
    "level": 2,
-   "text": "Oppilas ratkaisee tehtävän: ilmatyynyradalla $0{,}60\\,\\text{kg}$:n vaunu liikkuu oikealle nopeudella $0{,}80\\,\\text{m/s}$ ja $0{,}20\\,\\text{kg}$:n vaunu vasemmalle nopeudella $0{,}40\\,\\text{m/s}$. Vaunut törmäävät ja jäävät kiinni toisiinsa. Kitka jätetään huomiotta.\n\nOppilaan ratkaisu: $v' = \\dfrac{0{,}60 \\cdot 0{,}80 + 0{,}20 \\cdot 0{,}40}{0{,}60 + 0{,}20}\\,\\text{m/s} = 0{,}70\\,\\text{m/s}$.\n\nMikä virhe ratkaisussa on? Laske oikea yhteinen nopeus etumerkkeineen, kun oikealle on positiivinen suunta.\n\nVastauslaatikkoon tulee oikea yhteinen nopeus.",
+   "text": "Oppilas ratkaisee tehtävän: ilmatyynyradalla $0{,}60\\,\\text{kg}$:n vaunu liikkuu oikealle nopeudella $0{,}80\\,\\text{m/s}$ ja $0{,}20\\,\\text{kg}$:n vaunu vasemmalle nopeudella $0{,}40\\,\\text{m/s}$. Vaunut törmäävät ja jäävät kiinni toisiinsa. Kitka jätetään huomiotta.\n\nOppilaan ratkaisu: $v' = \\dfrac{0{,}60 \\cdot 0{,}80 + 0{,}20 \\cdot 0{,}40}{0{,}60 + 0{,}20}\\,\\text{m/s}$ $= 0{,}70\\,\\text{m/s}$.\n\nMikä virhe ratkaisussa on? Laske oikea yhteinen nopeus etumerkkeineen, kun oikealle on positiivinen suunta.\n\nVastauslaatikkoon tulee oikea yhteinen nopeus.",
    "kind": [
     "error"
    ],
@@ -378,7 +378,13 @@
    "figure": "fy4-10/ex-xt-tarra",
    "answer": 0.036,
    "unit": "J",
-   "tolerance": 0.03
+   "tolerance": 0.03,
+   "mistakes": [
+    {"value": 0.054, "feedback": "Tämä on liike-energia ennen törmäystä. Vähennä siitä vaunujen liike-energia törmäyksen jälkeen."},
+    {"value": 0.018, "feedback": "Tarkista törmäyksen jälkeinen nopeus. Kysytään, paljonko liike-energia muuttuu: vertaa energiaa ennen törmäystä ja sen jälkeen."},
+    {"value": 0.048, "feedback": "Törmäyksen jälkeen liikkuvat molemmat vaunut yhdessä. Ota mukaan myös vaunun B massa."},
+    {"value": 0.024, "feedback": "Tarkista nopeus törmäyksen jälkeen: se on paikan muutos jaettuna ajan muutoksella. Laske liike-energia erikseen ennen ja jälkeen ja vähennä energiat, ei nopeuksia."}
+   ]
   }
  ]
 }

@@ -3,8 +3,9 @@
   python scripts/csi.py check      exit 0 when the base is sound, 1 with every problem named
 
 Three things, nothing else (the units themselves are checked by units.py, the registry by local_courses.py):
-  (a) local-courses.json has the row CSI, its status is "planning" and its language "fi" (no credits, no official goals
-      until the teacher confirms them);
+  (a) local-courses.json has the row CSI, its status is "pilot", its theme "csi" and its language "fi" (no credits, no
+      official goals until the teacher confirms them; the pilot is public from 2026-12-13, B1), and the technical zero test
+      csi00-nollakoe sits in a chapter marked "hidden" (it is not on the course page);
   (b) every unit whose course is CSI has an id of the form csi<digits>-<name> (csi00-nollakoe), and a unit folder named
       csi* belongs to the course CSI;
   (c) THE KEY GUARD: the teacher's solution key never reaches the repository, the browser or the site. In every folder
@@ -48,7 +49,11 @@ def check_registry(root):
     row = reg.get(CODE)
     if not isinstance(row, dict): return [f"{REGISTRY}: no row {CODE}"]
     errs = []
-    if row.get("status") != "planning": errs.append(f"{REGISTRY} {CODE}: status is 'planning' (no credits or official goals until the teacher confirms them), not {row.get('status')!r}")
+    if row.get("status") != "pilot": errs.append(f"{REGISTRY} {CODE}: status is 'pilot' (no credits or official goals until the teacher confirms them), not {row.get('status')!r}")
+    if row.get("theme") != "csi": errs.append(f"{REGISTRY} {CODE}: theme is 'csi', not {row.get('theme')!r}")
+    if row.get("hidden"): errs.append(f"{REGISTRY} {CODE}: the course is public (no 'hidden', teacher 2026-12-13)")
+    for ch in row.get("chapters", []):
+        if any(u.get("id") == "csi00-nollakoe" for u in ch.get("units", [])) and not ch.get("hidden"): errs.append(f"{REGISTRY} {CODE}: the chapter of csi00-nollakoe is 'hidden' (the technical zero test is not on the course page)")
     if row.get("language") != "fi": errs.append(f"{REGISTRY} {CODE}: language is 'fi', not {row.get('language')!r}")
     return errs
 

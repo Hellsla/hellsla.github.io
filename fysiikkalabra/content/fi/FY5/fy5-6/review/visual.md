@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4c081d3d12c30a93
+CONTENT-HASH: 4e5516febf4f3a99
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the Earth fills only about half the canvas width at 390 px; a slightly larger Earth radius on the narrow layout would enlarge the satellite and arrows (carried over from the previous report).
+- [Minor] inquiry.json sim `model` — two consecutive sentences open with "Kuun etäisyydellä" — second: "Samassa näkymässä Maa on piirretty selvyyden vuoksi suuremmaksi kuin mittakaavassa."
+- [Minor] sim, Moon distance with the default v = 7 km/s (live render; not from this diff) — the Earth is hidden under the satellite sprite — keep the Earth drawn on top or set a slower v with that height.
 
 ## Checked
-- delta (only inquiry.json changed: the wrong-answer value 30.8 → 31.6 in Koe 1's numeric question): opened fy5-6-stage-tutki-390-1 (simulation, controls, Koe 1 start) and fy5-6-stage-tutki-390-3 (data table, numeric answer row, hint and solution buttons, Johtopäätös). The changed value is a hidden mistake trigger; its feedback text is unchanged and uses LaTeX quantities with the case ending after the maths ($400\,\text{km}$, $6771\,\text{km}$). Layout, table, input and buttons are intact and nothing is clipped. Whether the value 31.6 matches the intended mistake is for science.
+- batch delta review: sim-390, live renders at Moon distance (v = 7,00 and 1,00 km/s; long F/m value fits), contact-1 (figures), fig-row-1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

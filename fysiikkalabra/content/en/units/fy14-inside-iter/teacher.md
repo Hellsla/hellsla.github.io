@@ -23,7 +23,7 @@
 - $Q = 1$ (breakeven) and ignition (no external heating) are mixed up; check 1 targets this.
 - In the tritium task, students forget the 400 s or use the deuterium mass; the mistake feedback catches both.
 - "150 million degrees" makes students think the machine is hot everywhere; the plasma is very thin and the magnets are at about 4 K.
-- The bar chart shows plant electricity as a range: 110 MW at the least and up to 620 MW in 30-second peaks (iter.org, Power supply); cooling water and cryogenics take about 80 per cent.
+- The bar chart shows plant electricity as a range: 110 MW at the least and up to 620 MW in 30-second peaks (iter.org, Power supply).
 
 ## Fast pairs and running out of time
 - **Fast pairs:** the optional parts quiz; then estimate how many pulses of 400 s a year would use one kilogram of tritium (about 2,800).

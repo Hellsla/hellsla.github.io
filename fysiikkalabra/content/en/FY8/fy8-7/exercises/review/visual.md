@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 11e728d1468966a5
+CONTENT-HASH: 358cc6bead871f4d
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta (removal of the prefix "Example data: "): opened stage-exercises-390-1 and open-exercises-L3-1280-1. Layout, maths and tables intact, nothing clipped; the edited sentences read naturally without the prefix.
+- Delta: own 390 px capture from the built preview, fy8-7-L1-08 with the correct option chosen: the new feedback on the laser levels.
+- $N_2 > N_1$ renders, feedback stays inside the card, no clipping; the tolerance change has no visible effect.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

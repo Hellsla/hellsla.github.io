@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c0d54568b62232f7
+CONTENT-HASH: 1151e1cae102f440
 
 ## Blocking
 
 ## Polish
+- exercises.json:433, fy8-9-L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs the K-40 nuclei only — say that the formula gives the number of potassium atoms, or use another symbol (carried).
 
 ## Checked
-- Delta: the one changed line (solutions.md:243, fy8-9-L2-05 Vastaus), judged in context with lines 235–245.
-- "noin $\pm 9\,\%$" now matches the stated reasoning: $\sqrt{72} = 8{,}49$, $8{,}49/64 = 13{,}3\,\%$, $\ln(283/64) = 1{,}487$, $13{,}3\,\% : 1{,}487 = 8{,}9\,\% \approx 9\,\%$ (recomputed). This resolves my previous Polish item.
-- If the scatter of $R_0$ is included as well ($\sqrt{291}/283/1{,}487 \approx 4\,\%$), the combined value is about $10\,\%$. The text bases its rough estimate on the dominant late point only, which is a fair simplification (C).
-- $T_{1/2} = 320\,\text{s}\cdot\ln 2/\ln(283/64) = 149{,}2\,\text{s}$ (recomputed), unchanged; the answer, tolerance, task data and answers.py are untouched by the diff.
-- Poisson scatter is still taken from the gross count $72$ and compared with the net count $64$, which is correct.
-- Hash (`--exercises --lang fi-easy`) `c0d54568b62232f7` at start and end.
+- Round: 1. Delta only.
+- λ as probability per unit time, with 1/s stated for decays per second: right.
+- Iodine check: 1 − e^(−0,0864) = 0,083 and 0,917⁸ = 0,50; the old 9 % and 0,47 were inexact.
+- L2-07: √340 = 18,4, 5,4 %, 1,8 1/s; standard deviation √N named rightly for a random count.
+- L3-05: the remaining fractions multiply, so the constants add: right mechanism; 3,065 d, 4,96 d, 50,1 % and 16,4 % hold.
+- L2-11: 4,4 is over √10 ≈ 3,2, so 10⁴ Bq; the options' feedback agrees.
+- Hash the same at the start and at the end.

@@ -147,8 +147,9 @@ def content_hash(uid, lang, read=None):
         if f.is_file(): h.update(ref.encode() + b"\0" + f.read_bytes() + b"\0")
     import figimage
     for ref in courses.pic_refs_in(["".join(get(folder(uid, lang) / n) or "" for n in TEXTS)]):   # the pictures of the module's own figures (scripts/figimage.py, pics/fy14/ for fy14-*): their bytes are in the hash; another module's picture (fy2-4/grid in FY9) hashes as before
-        f = courses.pic_source(ref)
-        if ref.startswith(f"pics/{uid.split('-')[0]}/") and figimage.is_base(ref) and f.is_file(): h.update(ref.encode() + b"\0" + f.read_bytes() + b"\0")
+        if not ref.startswith(f"pics/{uid.split('-')[0]}/"): continue
+        b = figimage.hashed_bytes(ref, read)
+        if b is not None: h.update(ref.encode() + b"\0" + b + b"\0")
     if has_tasks(uid, lang):                             # the unit's own task set (scripts/practice.py): reviewed with the unit
         import practice
         h.update(b"sovella\0" + practice.content_hash(task_key(uid), lang, read=read).encode() + b"\0")
@@ -174,6 +175,46 @@ def status(uid, lang):
     """{'state': reviewed|draft, 'hash', 'reports', 'baseline'}: three reviews for the current hash (reviews.item_status)."""
     from reviews import item_status
     return item_status("unit", uid, lang, folder(uid, lang), content_hash(uid, lang))
+
+
+COMPONENT = re.compile(r'<div class="fx[^"]*" data-fx="[\w-]+"[^>]*>\s*<script type="application/json">(.*?)</script>', re.S)
+
+
+def strings_of(value, path=""):
+    """Every string of a parsed JSON value with its place in the file: ("activities[12].text", "...")."""
+    if isinstance(value, dict):
+        for k, v in value.items(): yield from strings_of(v, f"{path}.{k}" if path else k)
+    elif isinstance(value, list):
+        for i, v in enumerate(value): yield from strings_of(v, f"{path}[{i}]")
+    elif isinstance(value, str): yield path, value
+
+
+def component_texts(d):
+    """(place, text) of every text of the unit folder that may hold a component, as the page gets it. A JSON file is parsed
+    first: in its source every quote of a component is \\", so a search of the source finds no component at all (an empty
+    task was published that way, fy14-iron-curtain, 2026-12-23). A file that is not JSON is reported by its own check."""
+    out = []
+    for name in TEXTS:
+        f = d / name
+        if not f.is_file(): continue
+        if f.suffix != ".json": out.append((name, f.read_text())); continue
+        try: out += [(f"{name} {path}", s) for path, s in strings_of(json.loads(f.read_text()))]
+        except ValueError: pass
+    return out
+
+
+def component_errors(texts, course):
+    """Error lines of the components (data-fx) in (place, text) pairs: a kind with no script file, and data that is not
+    JSON, which units.js cannot read, so that the page shows nothing in the component's place."""
+    errs = []; slug = course.lower()
+    for place, text in texts:
+        for kind in re.findall(r'data-fx="([\w-]+)"', text):
+            if not (ROOT / "assets" / "units" / slug / "fx" / f"{kind}.js").is_file():
+                errs.append(f"{place}: component data-fx=\"{kind}\" has no assets/units/{slug}/fx/{kind}.js")
+        for m in COMPONENT.finditer(text):
+            try: json.loads(m.group(1))
+            except ValueError as e: errs.append(f"{place}: component data is not JSON ({e})")
+    return errs
 
 
 def check(uid, lang):
@@ -231,12 +272,7 @@ def check(uid, lang):
     if has_tasks(uid, lang):                             # the unit's task set: the checks of Sovella itsenäisesti
         import practice
         errs += [f"{where}: {e}" for e in practice.check(task_key(uid), lang)]
-    for kind in re.findall(r'data-fx="([\w-]+)"', allt):
-        if not (ROOT / "assets" / "units" / d.get("course", "").lower() / "fx" / f"{kind}.js").is_file():
-            errs.append(f"{where}: component data-fx=\"{kind}\" has no assets/units/{d.get('course', '').lower()}/fx/{kind}.js")
-    for m in re.finditer(r'<div class="fx[^"]*" data-fx="[\w-]+"[^>]*>\s*<script type="application/json">(.*?)</script>', allt, re.S):
-        try: json.loads(m.group(1))
-        except ValueError as e: errs.append(f"{where}: component data is not JSON ({e})")
+    errs += [f"{where}: {e}" for e in component_errors(component_texts(folder(uid, lang)), d.get("course", ""))]
     return errs
 
 

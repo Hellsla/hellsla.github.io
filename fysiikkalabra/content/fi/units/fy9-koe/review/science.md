@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9942312e469a9a1d
+CONTENT-HASH: 58d275ec42dfad11
 
-Delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei huomautettavaa.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
 ## Checked
-- s2 d: graph_read merged into error_sources (2 p) + conclusion (1 p) = 3; matches model answer (intercept about 0.4 ohm, series contact resistance, systematic, slope unchanged).
-- s3 c: new reasonableness criterion (1 p) matches the solution's check (31 425 J / 600 s is about 52 W, tens of watts; P = 1.45 W, 1.5 W). Criteria 1+1+1+1 = 4.
-- s4 c: uncertainty folded into error_sources (2 p) + suggestions (1 p) = 3; 0.001/0.054 = 1.9 %, about 2 %, matches the solution.
-- Part sums equal task points and every task totals 15 (computed from the JSON).
-- Translations are consistent with fi in all three languages.
+- Osuudet laskettu uudelleen: piirakan kappalemäärät 4, 9, 24, 25, 27, 22, 24, 25 (yhteensä 160) antavat 2,5; 5,6; 15,0; 15,6; 16,9; 13,75; 15,0; 15,6 %, pyöristettyinä 3, 6, 15, 16, 17, 14, 15, 16 % eli 102 %. Uusi virke ja sen syy ovat oikein, ja luvut ovat samat kuvassa ja aria-labelissa.
+- Vaihekaavion teksti ja aria-label sanovat saman; seitsemän vaiheen sisältö ei muuttunut.
+- yksikköineen-korjaukset taulukoissa ja tehtävissä: fysiikka, pisteytys ja luvut ennallaan (64 · 1,111 ≈ 71).

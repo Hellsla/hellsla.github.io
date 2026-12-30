@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "The capacitor as two charged plates: capacitance as the ratio of charge to voltage, the structure of a parallel-plate capacitor and the effect of a dielectric, energy as the area under the (Q, U) graph, charging and discharging qualitatively, and dielectric strength; the model explains why a flash charges slowly and flashes quickly.",
   "learn": [
-    "calculate the charge and capacitance of a capacitor, and the capacitance of a parallel-plate capacitor from its dimensions.",
+    "calculate the charge and capacitance of a capacitor, and the capacitance of a parallel-plate capacitor from its dimensions and dielectric.",
     "calculate the energy of a capacitor and explain how a dielectric changes the charge, the voltage and the energy.",
     "describe the charging and discharging of a capacitor and estimate the maximum allowed voltage from the dielectric strength."
   ],
@@ -56,12 +56,12 @@
       "choices": [
         {
           "text": "The energy doubles, because the voltage doubles.",
-          "feedback": "The values of the model contradict this: the energy grows from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$, that is, to four times as much. When the voltage doubles, the charge also doubles, and the energy $\\tfrac{1}{2} Q U$ is their product."
+          "feedback": "In the model, something different happens: the energy grows from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$, that is, to four times as much. When the voltage doubles, the charge also doubles, and the energy $\\tfrac{1}{2} Q U$ is their product."
         },
         {
           "text": "The energy becomes four times as large, because both the charge and the voltage double.",
           "correct": true,
-          "feedback": "The values of the model support this: the charge grows from $44\\,\\text{nC}$ to $89\\,\\text{nC}$ and the energy from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$. The energy $\\tfrac{1}{2} Q U$ is the product of the charge and the voltage, and both double."
+          "feedback": "This is exactly what happens in the model: the charge grows from $44\\,\\text{nC}$ to $89\\,\\text{nC}$ and the energy from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$. The energy $\\tfrac{1}{2} Q U$ is the product of the charge and the voltage, and both double."
         },
         {
           "text": "The energy stays the same, because the capacitor does not change.",
@@ -88,7 +88,7 @@
         {
           "text": "The voltage decreases, because the charge stays the same but the capacitance increases.",
           "correct": true,
-          "feedback": "The values of the model support this: the charge stays at $89\\,\\text{nC}$, and the voltage drops from $1.0\\,\\text{kV}$ to about $0.18\\,\\text{kV}$. The glass becomes polarised and weakens the field, so $U = \\tfrac{Q}{C}$ decreases."
+          "feedback": "This is exactly what happens in the model: the charge stays at $89\\,\\text{nC}$, and the voltage drops from $1.0\\,\\text{kV}$ to about $0.18\\,\\text{kV}$. The glass becomes polarised and weakens the field, so $U = \\tfrac{Q}{C}$ decreases."
         },
         {
           "text": "The voltage stays at $1.0\\,\\text{kV}$, because the capacitor was charged to that voltage.",
@@ -416,13 +416,14 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Write on the basis of your tables: how did the charge and the energy depend on the voltage, and how did the capacitance depend on the distance of the plates? What happened to the charge, the voltage and the energy when a dielectric was added to a disconnected capacitor?",
+      "prompt": "Write on the basis of your tables: how did the charge and the energy depend on the voltage, and how did the capacitance depend on the distance of the plates? What happened to the charge, the voltage and the energy when a dielectric was added to a disconnected capacitor? Also say whether the numbers are model values or measured results.",
       "model": "In experiment 1 the charge grew in the same proportion as the voltage: $Q : U$ was about $88.5\\,\\text{nC/kV}$ in every row, that is, the capacitance was $88.5\\,\\text{pF}$. The energy grew with the square of the voltage: a doubled voltage gave four times the energy, because $W = \\tfrac{1}{2} Q U$ and both $Q$ and $U$ doubled. In experiment 2 the capacitance halved when the distance doubled, so the capacitance is inversely proportional to the distance. In experiment 3 the charge stayed at $88.5\\,\\text{nC}$, because the charge of a disconnected capacitor cannot change. The dielectric increased the capacitance, so the voltage and the energy decreased: with glass the voltage was about $0.18\\,\\text{kV}$ and the energy about $7.9\\,\\mu\\text{J}$. The values are calculated by the model.",
       "criteria": [
         "The answer states with numbers from the table that $Q : U$ stayed constant, that is, the charge is proportional to the voltage.",
         "The answer states that the energy became four times as large when the voltage doubled, and justifies this with the product of the charge and the voltage.",
         "The answer states that the capacitance decreased as the distance of the plates increased.",
-        "The answer states that in a disconnected capacitor the charge stayed the same but the voltage and the energy decreased because of the dielectric."
+        "The answer states that in a disconnected capacitor the charge stayed the same but the voltage and the energy decreased because of the dielectric.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {
@@ -576,9 +577,9 @@
       "title": "3. Explain the danger",
       "optional": true,
       "prompt": "The power supply of an old television has a capacitor with a capacitance of $220\\,\\mu\\text{F}$ and a voltage of $330\\,\\text{V}$. Explain why the capacitor can still be dangerous after the television has been disconnected from the mains, and how large its energy is.",
-      "model": "When the television is disconnected from the mains, there is no path between the plates of the capacitor along which the charge could move from one plate to the other, so the charge and the voltage are retained. The capacitor still has a voltage of $330\\,\\text{V}$, and its energy is $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. If a person touches both terminals, the capacitor discharges through the person's body, and the current is greatest at the very start. Therefore an opened device is not touched until the capacitor has been discharged.",
+      "model": "When the television is disconnected from the mains, there is no path between the plates of the capacitor along which the charge could move from one plate to the other, so the charge and the voltage are retained for a long time. The capacitor still has a voltage of $330\\,\\text{V}$, and its energy is $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. If a person touches both terminals, the capacitor discharges through the person's body, and the current is greatest at the very start. Therefore an opened device must not be touched until the capacitor has been discharged.",
       "criteria": [
-        "The answer states that the charge and the voltage of a disconnected capacitor are retained, because the charge has no path from one plate to the other.",
+        "The answer states that the charge and the voltage of a disconnected capacitor are retained for a long time, because the charge has no path from one plate to the other.",
         "The answer calculates the energy with the formula $W = \\tfrac{1}{2} C U^2$ and gets about $12\\,\\text{J}$.",
         "The answer states that on touching, the capacitor discharges through the body, and concludes that the capacitor must be discharged before the device is handled."
       ]

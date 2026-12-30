@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a6d0ea5febd9794a
+CONTENT-HASH: 2d26ceff79ac4e8c
 
 ## Blocking
 
 ## Polish
-- exercises.json L2-05 — "Whose energy decreased the most" is unnatural for a production method — write "Which source's production decreased the most".
-- exercises.json L2-10 hint — names the MAFY table in Finnish (*Polttoaineiden LHV-lämpöarvoja*); correct, since the table is Finnish, but add "(fuel heating values)".
-- solutions.md — L2-09, L2-10 and L2-08 sit out of order, as in the Finnish set.
+- exercises.json:133 — 'The park does not run at full power' while the task says wind farm — 'The farm does not run at full power all year.'
+- exercises.json:244 — 'park B's figure' while the task says Farm B — 'This is farm B's figure.'
+- solutions.md: L2-09, L2-10 and L2-08 stand out of id order (carried) — move them under their level.
 
 ## Checked
-- Levels: L1 (8) one formula or reading step; L2 (10) two steps, a conversion, data or a lookup; L3 (5) modelling, several parts, interpretation. The moved L2-09 (choice with four misconception distractors) and L2-10 (E = Pt then E = Hm, MAFY lookup) fit level 2 and do not repeat the worked example.
-- Recomputed answers: L2-02 14 TWh / 1,6 GW = 8750 h, answer 8800 within 2 %; L2-08 2,30 GW; L3-02 0,90/0,33 = 2,7; L3-04 6,7 GW; L3-05 16,6 €/MWh; L2-10 720 kg.
-- Same ids, levels, answers, tolerances and choice counts as the Finnish set; English answers of L1-06, L1-07, L2-09 match their options.
-- Solutions complete (Given, Find, Principle, Formula, Conversions, Substitution, Answer, Reasonableness); decimal point and LaTeX units used.
-- Choice feedback repairs the misconception rather than restating the answer.
+- Delta: every new mistake value recomputed from its task; each feedback names that slip without giving the answer.
+- L1-07, L3-01 and L3-04 principles now include imports and match their tasks.
+- L2-02: the 8800 h versus 8760 h note is understandable.
+- L3-01 '7.1 GW, that is, about 7 GW': both values pass the 2 % tolerance.
+- L3-04 answer precision now follows the table data.
+- Figure-description translation line is consistent.

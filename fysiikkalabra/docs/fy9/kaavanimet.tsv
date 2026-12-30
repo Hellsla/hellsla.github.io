@@ -39,7 +39,7 @@ fy9-kokeellisuus	200	\bar{x} = \frac{\sum_{i=1}^{n} x_i}{n}	\bar{x} = \frac{\sum
 fy9-kokeellisuus	200	\Delta x = \frac{x_\text{max} - x_\text{min}}{2}	\Delta x = \frac{x_\text{max} - x_\text{min}}{2}			ei MAFY:ssa		ei MAFY:ssa
 fy9-kokeellisuus	207	\varepsilon = \frac{\Delta x}{\bar{x}}	\varepsilon = \frac{\Delta x}{\bar{x}}			ei MAFY:ssa		ei MAFY:ssa
 fy9-kokeellisuus	216	y = kx + b	y = kx + b			ei MAFY:ssa	Suora	MAFY:n Suora-sivulla ei ratkaistua muotoa $y = kx + b$
-fy9-lampo	159	T = \theta + 273{,}15	T = \theta + 273.15			ei MAFY:ssa	Yksikkömuunnoksia	MAFY: lämpötila, $0\,°\text{C} = 273{,}15\,\text{K}$
+fy9-lampo	159	T = \theta + 273{,}15\,\text{K}	T = \theta + 273.15\,\text{K}			ei MAFY:ssa	Yksikkömuunnoksia	MAFY: lämpötila, $0\,°\text{C} = 273{,}15\,\text{K}$
 fy9-lampo	165	\Delta U = Q + W	\Delta U = Q + W	lämpöopin 1. pääsääntö	first law of thermodynamics	MAFY	Termodynamiikan kaavoja	$W$ kaasuun tehty työ; laajenemisessa $W = -p\Delta V$ (tekstissä)
 fy9-lampo	173	Q = cm\Delta T	Q = cm\Delta T	siirtynyt lämpömäärä	heat transferred	MAFY	Termodynamiikan kaavoja	
 fy9-lampo	179	Q = sm	Q = sm	sulamislämpö	heat of fusion	MAFY	Termodynamiikan kaavoja	
@@ -86,7 +86,7 @@ fy9-moderni	516	E = \Delta m c^2	E = \Delta m c^2	ydinreaktiossa vapautuva energ
 fy9-moderni	586	D = \frac{E}{m}	D = \frac{E}{m}			ei MAFY:ssa		ei MAFY:n kaavoissa
 fy9-moderni	586	H = w_\text{R} D	H = w_\text{R} D	ekvivalenttiannos	equivalent dose	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	
 fy9-moderni	586	H = \dot{H} t	H = \dot{H} t	+	+	lisätieto		ei MAFY:ssa; annetaan lisätietona (opettaja 2026-11-12)
-fy9-moderni	586	I = I_0 e^{-\mu x}	I = I_0 e^{-\mu x}	heikennyslaki	attenuation law	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	
+fy9-moderni	586	I = I_0 e^{-\mu d}	I = I_0 e^{-\mu d}	heikennyslaki	attenuation law	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	MAFY: I = I₀e^(−μx); yksikön merkintä d paksuudelle
 fy9-sahkokentta	267	Q = ne	Q = ne			ei MAFY:ssa		ei MAFY:ssa
 fy9-sahkokentta	267	F_E = k\,\frac{Q_1 Q_2}{r^2}	F_E = k\,\frac{Q_1 Q_2}{r^2}	Coulombin voiman suuruus	magnitude of the Coulomb force	MAFY	Sähköstatiikan kaavoja	
 fy9-sahkokentta	267	E = \frac{F_E}{Q}	E = \frac{F_E}{Q}	sähkökentän voimakkuus	electric field strength	MAFY	Sähköstatiikan kaavoja	

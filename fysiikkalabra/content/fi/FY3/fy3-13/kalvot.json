@@ -1,0 +1,447 @@
+{
+ "title": "Absoluut­tisen nolla­pisteen määrittä­minen",
+ "calc": {
+  "k": "(138.0-101.3)/100"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 13",
+   "fig": "kalvo/title",
+   "keys": [
+    "Lineaarinen riippuvuus $p(\\theta)$",
+    "**Ekstrapolointi**",
+    "**Mittausepävarmuus**"
+   ],
+   "notes": "Kysy kuvasta: mitä akseleilla on, ja mitä paineelle tapahtuisi kylmemmässä, kysymysmerkin kohdalla?"
+  },
+  {
+   "type": "pohdi",
+   "id": "herata",
+   "title": "Kuinka kylmää voi olla?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun ilma jäähtyy, sen paine renkaassa pienenee.",
+     "f": false
+    },
+    {
+     "p": "Voisiko paine pienentyä yhä lisää, jos jäähtyminen jatkuisi?",
+     "f": false
+    },
+    {
+     "p": "Koulun laboratoriossa päästään harvoin alle $-20\\,{}^\\circ\\text{C}$:n."
+    },
+    {
+     "p": "Silti **alin mahdollinen lämpötila** voidaan määrittää tavallisissa lämpötiloissa tehdyillä mittauksilla."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lab",
+     "f": false
+    }
+   ],
+   "notes": "Anna parien ehdottaa keinoa ennen paljastusta."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Miten paine käyttäytyy, kun kaasua jäähdytetään?",
+   "left": [
+    {
+     "p": "Harvaa kaasua suljetussa jäykässä astiassa. Yhtenäinen viiva: mitattu alue. Katkoviiva: ennuste.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** paine pienenee tasaisesti suoraa pitkin ja olisi nolla selvästi $0\\,{}^\\circ\\text{C}$:n alapuolella."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. A: paine ei ole verrannollinen celsiuslämpötilaan. C ja D: harvan kaasun paine pienenee yhtä paljon jokaista astetta kohti, joten kuvaaja ei loivene eikä tasaannu. Aiemmin opittu: paine on verrannollinen kelvinlämpötilaan."
+  },
+  {
+   "type": "tilanne",
+   "id": "koe",
+   "title": "Kaasulämpömittari",
+   "box": "Koejärjestely",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Suljettu jäykkä pullo: kaasun **tilavuus** ja **ainemäärä** eivät muutu.",
+     "f": false
+    },
+    {
+     "p": "Lämpötila $\\theta$ luetaan vesihauteen lämpömittarista."
+    },
+    {
+     "p": "Paine $p$ luetaan painemittarista, kun haude lämpenee."
+    },
+    {
+     "p": "Paine riippuu nyt vain lämpötilasta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermometer",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: miksi pullon pitää olla suljettu ja jäykkä?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "nollapiste",
+   "title": "Absoluuttinen nollapiste",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Absoluuttinen nollapiste** $0\\,\\text{K} = -273{,}15\\,{}^\\circ\\text{C}$ on alin mahdollinen lämpötila.",
+     "f": false
+    },
+    {
+     "p": "Ideaalikaasun mallissa paine olisi siinä nolla: hiukkasten keskimääräinen liike-energia on pienimmillään."
+    },
+    {
+     "p": "**Ekstrapolointi:** suoraa jatketaan mittausalueen ulkopuolelle, alueelle, jolla ei ole mitattu."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/extrapolation",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "pisteet",
+   "title": "Kumpi viiva kuvaa mittausta paremmin?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Paineen lukeman epävarmuus on $\\pm 1\\,\\text{kPa}$ (pystyjanat).",
+     "f": false
+    },
+    {
+     "p": "**B.** Pisteiden vaihtelu ylös ja alas johtuu **mittausepävarmuudesta**."
+    },
+    {
+     "p": "Suora vedetään pisteiden joukon keskeltä epävarmuusjanojen kautta, ei välttämättä jokaisen pisteen kautta."
+    },
+    {
+     "p": "Mittausepävarmuus ei yleensä ole ehdoton suurin mahdollinen poikkeama."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-lines",
+     "f": false
+    },
+    {
+     "p": "Periaatekuva: hajonta on liioiteltu.",
+     "f": false
+    }
+   ],
+   "notes": "Pyydä perustelu ennen paljastusta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Nollapaineen lämpötila",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Harva kaasu, **suljettu jäykkä astia**, mittausalueella:",
+     "f": false
+    },
+    {
+     "math": "p = p_0 + k\\theta",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "k = \\frac{p_2 - p_1}{\\theta_2 - \\theta_1}"
+    },
+    {
+     "p": "Kun suoraa jatketaan kohtaan $p = 0$:"
+    },
+    {
+     "math": "\\theta_0 = -\\frac{p_0}{k}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$p_0$",
+       "paine $0\\,{}^\\circ\\text{C}$:ssa (kPa)"
+      ],
+      [
+       "$k$",
+       "kulmakerroin (kPa/°C)"
+      ]
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/formula",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "epavarmuus",
+   "title": "Epävarmuus ääriviivoista",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Piirrä **jyrkin** ja **loivin** suora, jotka vielä kulkevat kaikkien epävarmuusjanojen kautta.",
+     "f": false
+    },
+    {
+     "p": "Laske kummankin nollapaineen lämpötila."
+    },
+    {
+     "math": "\\Delta\\theta_0 = \\frac{\\theta_{0,\\text{max}} - \\theta_{0,\\text{min}}}{2}",
+     "main": true
+    },
+    {
+     "p": "Tulos: $\\theta_0 \\pm \\Delta\\theta_0$, missä $\\theta_0$ on parhaan suoran arvo."
+    },
+    {
+     "p": "Väli on arvio, ei taattu raja."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fan",
+     "f": false
+    },
+    {
+     "p": "Periaatekuva, ei mittakaavassa.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "tarkkuus",
+   "title": "Kuinka tarkasti nollapiste saadaan?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Paineen epävarmuus on noin $1\\,\\%$ lukemasta.",
+     "f": false
+    },
+    {
+     "p": "**A** alle asteen tarkkuudella",
+     "f": false
+    },
+    {
+     "p": "**B** muutaman asteen tarkkuudella",
+     "f": false
+    },
+    {
+     "p": "**C** kymmenien asteiden tarkkuudella",
+     "f": false
+    },
+    {
+     "p": "**C.** Suoran kaltevuuden pienen virheen **vaikutus kasvaa jatkeessa** sitä suuremmaksi, mitä kauemmas jatketaan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/far",
+     "f": false
+    }
+   ],
+   "notes": "Äänestys A, B tai C. Palataan lukuarvoon esimerkissä."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "Missä on absoluuttinen nollapiste?",
+   "box": "Esimerkki",
+   "cols": "",
+   "left": [
+    {
+     "p": "Esimerkkiaineisto (laskettu mallista, hajontaa lisätty): suljetun pullon ilman paine välillä $10\\ldots 100\\,{}^\\circ\\text{C}$. Parhaan suoran pisteitä: $(0\\,{}^\\circ\\text{C};\\ 101{,}3\\,\\text{kPa})$ ja $(100\\,{}^\\circ\\text{C};\\ 138{,}0\\,\\text{kPa})$.",
+     "f": false
+    },
+    {
+     "p": "Jyrkin suora: $p_0 = 100{,}1\\,\\text{kPa}$, $k = 0{,}387\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$. Loivin: $p_0 = 102{,}3\\,\\text{kPa}$, $k = 0{,}347\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Määritä nollapaineen lämpötila $\\theta_0$.",
+     "f": false
+    },
+    {
+     "p": "**b)** Arvioi tuloksen epävarmuus.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/read",
+     "f": false
+    }
+   ],
+   "notes": "Aineisto on laskettu mallista ja siihen on lisätty hajontaa; se ei ole oikea mittaus. Anna laskea ensin itse."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: absoluuttinen nollapiste",
+   "box": "Ratkaisu",
+   "cols": "",
+   "left": [
+    {
+     "h": "a) Paras suora, $p = p_0 + k\\theta$"
+    },
+    {
+     "math": "k = \\frac{(138{,}0 - 101{,}3)\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = {n:k:3}\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}"
+    },
+    {
+     "math": "\\theta_0 = -\\frac{p_0}{k} = -\\frac{101{,}3\\,\\text{kPa}}{{n:k:3}\\,\\text{kPa}/{}^\\circ\\text{C}} = {n:esimerkki-theta0:3}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "h": "b) Jyrkin ja loivin suora"
+    },
+    {
+     "math": "\\theta_{0,\\text{max}} = -\\frac{100{,}1}{0{,}387}\\,{}^\\circ\\text{C} = {n:esimerkki-theta0-max:3}\\,{}^\\circ\\text{C}",
+     "f": "m"
+    },
+    {
+     "math": "\\theta_{0,\\text{min}} = -\\frac{102{,}3}{0{,}347}\\,{}^\\circ\\text{C} = {n:esimerkki-theta0-min:3}\\,{}^\\circ\\text{C}",
+     "f": "m"
+    },
+    {
+     "math": "\\Delta\\theta_0 = \\frac{\\theta_{0,\\text{max}} - \\theta_{0,\\text{min}}}{2} = {n:epavarmuus:2}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "answer": "$\\theta_0 = ({n:esimerkki-theta0:3} \\pm {n:epavarmuus:2})\\,{}^\\circ\\text{C}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lines",
+     "f": false
+    }
+   ],
+   "notes": "Päässälaskutarkistus: paine kasvaa noin $0{,}37\\,\\text{kPa}$ astetta kohti, joten $101\\,\\text{kPa}$ loppuu noin $270$ asteessa."
+  },
+  {
+   "type": "pohdi",
+   "id": "epaonnistui",
+   "title": "Tulos ei ole −273,15 °C. Epäonnistuiko mittaus?",
+   "box": "Keskustele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Tulos: $({n:esimerkki-theta0:3} \\pm {n:epavarmuus:2})\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**Ei.** Hyväksytty arvo $-273{,}15\\,{}^\\circ\\text{C}$ on välillä $-294\\,{}^\\circ\\text{C} \\ldots {-}258\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "p": "Poikkeama on noin $3\\,{}^\\circ\\text{C}$ ja epävarmuus $18\\,{}^\\circ\\text{C}$: tulos **sopii yhteen** arvon kanssa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/interval",
+     "f": false
+    }
+   ],
+   "notes": "Kysy, mitä pitäisi näkyä, jotta tulos ei sopisi yhteen hyväksytyn arvon kanssa. Väli −294…−258 on tulos −276 ± 18. Ääriviivojen nollakohdat −295 ja −259 poikkeavat siitä asteen, koska paras suora ei osu aivan niiden puoliväliin."
+  },
+  {
+   "type": "pohdi",
+   "id": "mitattu",
+   "title": "Onko nollapiste mitattu, kun se näkyy kuvaajassa?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kuvaajan suora osuu akselille.",
+     "f": false
+    },
+    {
+     "p": "**Ei.** Mitattu on vain seitsemän pistettä välillä $10\\ldots 100\\,{}^\\circ\\text{C}$.",
+     "f": "g1"
+    },
+    {
+     "p": "Jatke on **malli**: oletus, että paine käyttäytyy kylmemmässä samoin."
+    },
+    {
+     "p": "Todellinen kaasu nesteytyy jo ennen nollapistettä, joten tulos on **arvio**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/measured",
+     "f": false
+    }
+   ],
+   "notes": "Yleinen virhekäsitys. Pyydä opiskelijaa osoittamaan kuvasta, mikä osa on mitattu."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteenveto",
+   "title": "Näin nollapiste määritetään",
+   "box": "Yhteenveto",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** Mittaa $p$ eri lämpötiloissa $\\theta$.",
+     "f": false
+    },
+    {
+     "p": "**2.** Vedä suora pisteiden joukon keskeltä."
+    },
+    {
+     "p": "**3.** Jatka suoraa kohtaan $p = 0$: $\\theta_0 = -p_0/k$."
+    },
+    {
+     "p": "**4.** Arvioi $\\Delta\\theta_0$ jyrkimmästä ja loivimmasta suorasta."
+    },
+    {
+     "p": "Epävarmuutta pienentävät tarkempi painemittari, useampi mittauspiste ja leveämpi mittausalue."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

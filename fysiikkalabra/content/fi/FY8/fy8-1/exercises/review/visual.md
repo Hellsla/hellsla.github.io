@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 71e5a2e80bf99d92
-SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
+CONTENT-HASH: da82a8a9e7bc03b5
 
 ## Blocking
 (none)
@@ -9,8 +8,8 @@ SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
 (none)
 
 ## Checked
-- Delta: the added exercise fy8-1-L2-11, in the 1280 px open-exercise captures (L2 parts 15-16: task card with answer and solution open, Kysytty to Järkevyys). The kaava/estimate rows align and the 3 mmol comparison renders.
-- Read the exercise JSON (choices, reasons, feedback) and solutions.md section. All numbers carry LaTeX units, decimal comma, \cdot, one equation per row with aligned equals signs, answer boxed, sanity block set apart. No horizontal overflow or clipping seen. Set numbering and level placement unchanged. Not re-reviewed: the other exercises (unchanged).
+- Delta: own 390 px element captures of the built preview (fi), solutions opened: fy8-1-L1-10 (387,499 nm chain, answer 387 nm, reasonableness).
+- Aligned rows; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -33,5 +33,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-nopeus": "Nopeudella on suuruus ja suunta. Kumpikin voi muuttua.",
+    "card:fy4-newtonin-ensimmainen-laki": "Kun kokonaisvoima on nolla, kappale on levossa tai liikkuu tasaisesti suoraan.",
+    "card:fy4-kiihtyvyys": "Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu.",
+    "math:vektorit": "Nopeuden muutos on vektorien erotus $\\Delta\\overline{v} = \\overline{v}_2 - \\overline{v}_1$."
+  }
 }

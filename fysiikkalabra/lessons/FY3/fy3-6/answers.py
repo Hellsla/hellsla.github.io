@@ -34,7 +34,7 @@ C_alu = c_al * 0.60                                      # aluminium pan: C = c 
 a["fy3-6-L1-08"] = C_alu * (78 - 18) / 1e3               # Q = C ΔT = 540 J/K · 60 K = 32 400 J -> 32 kJ
 dT_A = 38.1 - 20.0                                       # L2-06 liquid A after 120 s: 18,1 K
 dT_B = 29.0 - 20.0                                       # liquid B (water) after 120 s: 9,0 K
-a["fy3-6-L2-05"] = 100 * (300 - 0) / (0.50 * (34.5 - 20.0))   # table (0 s; 20,0 °C) to (300 s; 34,5 °C): c = P t/(m ΔT) = 30 000 J/(0,50 kg · 14,5 K) = 4138 J/(kg·K) -> 4100
+a["fy3-6-L2-05"] = 100 * (300 - 0) / (0.50 * (34.2 - 20.0))   # table (0 s; 20,0 °C) to (300 s; 34,2 °C): c = P t/(m ΔT) = 30 000 J/(0,50 kg · 14,2 K) = 4225 J/(kg·K) -> 4200
 a["fy3-6-L2-06"] = c_vesi * dT_B / dT_A                  # same Q and m: c_oil ΔT_A = c_water ΔT_B -> 4190 · 9,0/18,1 = 2083 J/(kg·K) -> 2100
 C_k, C_v = c_kupari * 0.20, c_vesi * 0.50                # copper 77 J/K, water 2095 J/K
 a["fy3-6-L2-07"] = (C_k * 100 + C_v * 20) / (C_k + C_v)  # T = 49 600 / 2172 = 22,84 °C -> 23 °C (the student's mean 60 °C is wrong)

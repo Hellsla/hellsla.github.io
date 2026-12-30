@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 60d4488eb57e5c83
+CONTENT-HASH: cbf28aa8c5a9c1f4
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:141 — the light-trail photo under "Nopeus" is tied to nothing in the text (no moving-versus-position point, no question) and its caption only names the colours — either link it to the lesson (a long exposure adds up positions over time, so it is not a (t,x) graph) or drop it.
-- inquiry.json (data, question.tolerance 0.03) — a student reading the fitted line at 18,5 m gets 1,44 m/s; check the tolerance is relative (about 3 %) or widen it to about 5 % so honest reading error is not marked wrong.
-- inquiry.json (check-3, criterion 4) — "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä" is not something the question asks, and a student who answers well can fail it — replace it with an observable criterion about the graph (rising part to the shop, falling part home) as in the model answer.
-- lesson.md:154 vs glossary — the formula uses $v_\text{k}$ but the glossary term keskinopeus uses $v_{ka}$; use one symbol (MAFY's) in both.
-- inquiry.json (hook) — the hook asks what the cyclist's graph looks like, but no prediction or experiment returns to it (the reflect prompt asks only "why is the displacement zero"). Add "piirrä vihkoon" to the reflect prompt, or let the student sketch it, so the opening question is answered by the student's own graph.
+- content/fi/FY4/fy4-1/inquiry.json:319 — the only measured-data analysis (a slot goal) sits in the closed "Lisää tutkittavaa" box among four tasks — add `"core": true` to `data` so it stays in view beside Koe 1.
+- content/fi/FY4/fy4-1/inquiry.json:465 — the siirto solution splits one equation by hand over several rows (`+ 5,0 m/s` and `· (…)` apart), which is hard to follow — write `x &= 24\,\text{m} + 5{,}0\,\text{m/s} \cdot (10{,}0\,\text{s} - 7{,}0\,\text{s}) \\ &= 24\,\text{m} + 15\,\text{m} \\ &= 39\,\text{m}` as its own block.
+- content/fi/FY4/fy4-1/lesson.md:12 — one paragraph holds displacement, distance and the FY1 notation change — start a new paragraph at "FY1:n luvussa".
+- content/fi/FY4/fy4-1/inquiry.json:5 — the prerequisites omit FY1's graph work, which this chapter builds on — add "Paikan kuvaaja ja suoran kulmakerroin (luku *Tasainen liike – nopeus, paikka ja kuvaajat*)".
+- content/fi/FY4/fy4-1/inquiry.json:419 — in "Etsi virhe" only the correct option carries a display calculation, so it stands out by form — write it inline, as short as the distractors.
 
 ## Checked
-- Path: prior knowledge is only s/t and axes; the cycle phenomenon, then retrieval, then three predictions with the sim, then theory. The slot's three goals (uniform motion, graphs from data, vector signs) are covered and nothing more.
-- Predictions: each can be argued before the evidence and each of the three experiments can refute its prediction. Pred-1 gives B steeper than A (the sim tabulates xA and xB), pred-2 gives parallel lines with the same Δx, pred-3 gives a falling line. The wrong-option feedback repairs the misconception (position mistaken for velocity, a negative velocity thought impossible, a start position mistaken for a speed) and does not just restate the answer.
-- Sim (captures #2–5, 390 px): picture and controls are clear, only labels and values sit on the canvas, the text sits in closed boxes, and speeds are not given, so the student has to compute them. Case 4 supports the displacement-versus-distance goal.
-- Figures: the hero, displacement, round-trip, graph-slope and jogger figures are recognisable and uncluttered; the prediction graphs separate A and B by line style as well as colour; the options are shuffled.
-- The worked example has seven stages, one step each, with the symbolic form before numbers and a reasonableness check by two routes.
-- Data tasks teach fitting: the fitted line, two far-apart points, and a mistake for adjacent points that explains the cause.
-- Exit ticket tests sign of Δx, graph slopes and distance versus displacement against average velocity; it matches the core idea.
-- Finnish: terms match the glossary, the case after number plus unit is correct, and the reading level fits a 17-year-old. Phone captures show nothing clipped.
-- Workload: three short experiments and two interpret tasks, about one lesson's work.
+- Path: retrieval, three predictions, experiments, theory, staged example, transfer, checks; the Miksi question is answered in theory and checks.
+- Each prediction can be refuted by its experiment (cases 1–3; the 0,5 s slider step reaches the asked times).
+- Data task: reading from the fitted line is needed; feedback names real errors.
+- Worked example: seven stages, one step each.
+- Figures sit by their text and are legible at 390 px (contact sheets 1–3).
+- Exit ticket and checks test displacement, sign and slope.
+- Simulation at 390 and 1280 px: controls and readout clear.

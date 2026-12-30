@@ -24,7 +24,6 @@ def wire(f, *pts, w=3):
 
 def source(f, x, y, gap=16):
     """A source on a vertical wire at x, centred on y: the long thin plate (+) above, the short thick plate (−) below."""
-    f.rect(x - 28, y - gap / 2 - 3, 56, gap + 6, WHITE)
     f.line(x - 26, y - gap / 2, x + 26, y - gap / 2, INK, 3)
     f.line(x - 13, y + gap / 2, x + 13, y + gap / 2, INK, 7)
 
@@ -247,7 +246,7 @@ def hero():
 
 # --- chapter task tarkistus-2: four I(t) graphs on identical axes (options of one multiple-choice task) --------------
 def _opt_current(fid, desc, fn, zero=False, pts=None):
-    f = new(fid, 220, "Kuvaaja: virta I ajan t funktiona, aika-akseli 0–10 ja virta-akseli 0–1,25 samassa mittakaavassa. " + desc)
+    f = new(fid, 220, "Kuvaaja: virta I ajan t funktiona, akseleilla ei ole lukuja; kaikissa vaihtoehdoissa on samat akselit. " + desc)
     ax = Axes(f, (92, 190), (470, 150), x=(0, 10), y=(0, 1.25), xticks=[], yticks=[], xlabel=r"t", ylabel=r"I",
               origin_label=False)
     if fn is not None:

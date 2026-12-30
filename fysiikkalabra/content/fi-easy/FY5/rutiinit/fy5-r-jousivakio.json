@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Jousivakio venymästä",
+ "variantit": {
+  "punnus": {
+   "tilanne": {
+    "*": "Jouseen ripustetaan punnus. Sen massa on ${{m}}\\,\\text{kg}$. Jousi venyy ${{dl}}\\,\\text{cm}$. Venymä mitataan jousen lepopituudesta eli pituudesta ilman punnusta."
+   },
+   "kysymys": "Mikä on jousivakio (jousen jäykkyys)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\Delta l={{dl}}\\,\\text{cm}$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: jousivakio $k$",
+    "**Periaate.** Punnus on paikallaan. Siksi jousivoima on yhtä suuri kuin paino.",
+    "**Kaava.** $k\\Delta l=mg$, $k=\\dfrac{mg}{\\Delta l}$",
+    "**Muunnokset.** Muunna venymä metreiksi: $1\\,\\text{cm}=10^{-2}\\,\\text{m}$",
+    "**Laskeminen.** $k=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9{,}81\\,\\text{m/s}^2 }{ {{dl}}\\cdot10^{-2}\\,\\text{m} }$",
+    "**Vastaus.** $k={{a}}\\,\\text{N/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jäykkä jousi venyy vähän. Silloin jousivakio on suuri."
+   ],
+   "kuva_alt": "Kuvassa on kaksi jousta. Toisessa roikkuu punnus m. Tämä jousi on pituuden Δl verran pidempi."
+  }
+ },
+ "virheet": {
+  "massa": "Jousivoima on yhtä suuri kuin paino $mg$. Se ei ole sama kuin massa.",
+  "cm": "Muunna senttimetrit metreiksi."
+ }
+}

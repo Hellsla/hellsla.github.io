@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 43c972323ddebaa0
+CONTENT-HASH: dbb974f2247c97bf
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- The diff only changes decimal commas to points in two solutions (2.5, 0.17678, 141.42, 3.9120 and so on); numbers, steps, answers and tolerances are unchanged.
-- Both solutions still show conversions, substitution, answer and reasonableness check in order, and each can be followed.
-- Rounding explanations (two significant figures; round up to the safe side) are intact.
+- Delta, L2-09 Answer (solutions.md:567): the unit min⁻¹ matches the task's answer unit and is explained in words ("pulses per minute"), so a student can connect it to the question and to the "pulses/min" of the steps.
+- The value 140, the accepted 141.4 and the reason for two significant figures are unchanged; the calculation and the Reasonableness check still agree.
+- English of the changed sentence is correct and clear.
 - Hash identical at start and end.

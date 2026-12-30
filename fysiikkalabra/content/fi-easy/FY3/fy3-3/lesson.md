@@ -18,7 +18,7 @@ Ympäristö on kaikki systeemin ulkopuolella. Esimerkiksi rengas, vanne ja ulkoi
 <svg data-fig="system" viewBox="0 0 600 340" role="img" aria-label="Periaatekuva, ei mittakaavassa. Kaasu on sylinterissä. Sylinterin yläpään sulkee mäntä, joka voi liikkua. Kaasu on termodynaaminen systeemi. Systeemin rajapinta on piirretty katkoviivalla kaasun ympärille. Sylinterin seinät, mäntä ja koko muu maailma ovat ympäristöä. Systeemin tilaa kuvaavat tilanmuuttujat: paine p, tilavuus V ja lämpötila T." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-3-system.webp" x="0" y="0" width="600" height="351.2" preserveAspectRatio="none"/>
   <foreignObject x="180" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T$</div></foreignObject>
-  <foreignObject x="224" y="154.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$p$</div></foreignObject>
+  <foreignObject x="224" y="158.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$p$</div></foreignObject>
   <foreignObject x="72" y="205.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$V$</div></foreignObject>
   <foreignObject x="412" y="220.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{systeemi}$</div></foreignObject>
   <foreignObject x="412" y="175.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{rajapinta}$</div></foreignObject>
@@ -45,9 +45,9 @@ Kuva on kaaviokuva: nuolen pituus kuvaa hiukkasen nopeutta. Astiat ovat yhtä su
 
 Lämpötilaa mitataan celsiusasteikolla ja kelvinasteikolla. Celsiusasteikolla $0\,{}^\circ\text{C}$ on veden jäätymispiste ja $100\,{}^\circ\text{C}$ on veden kiehumispiste normaalipaineessa. Kelvinasteikon nollapiste on absoluuttinen nollapiste. Se on alin mahdollinen lämpötila. Siinä hiukkasten keskimääräinen liike-energia on pienimmillään, eikä kylmempää voi olla. Celsiusaste ja kelvin ovat yhtä suuria. Siksi lämpötilaero on sama kelvineinä ja celsiusasteina. Oletetaan, että tilavuus ja kaasun määrä pysyvät samoina. Oletetaan myös, että kaasu on harvaa eli kaukana nesteytymisestä. Silloin kaasun paine on suoraan verrannollinen kelvinlämpötilaan. Myös harvan kaasun hiukkasten keskimääräinen liike-energia on suoraan verrannollinen kelvinlämpötilaan. Siksi lämpötilojen suhteita verrataan kelvineinä. Paineen, tilavuuden ja lämpötilan yhteyttä tutkitaan tarkemmin luvussa *Kaasujen tilanmuutokset ja Boylen laki*.
 
-<figure class="unit-photo"><img src="pics/fy3/liquid-thermometer.webp" alt="Lasinen lämpömittari sinisellä taustalla."><figcaption>Lämpömittari näyttää oman lämpötilansa. Siksi mittarin ja kohteen lämpötilan on ensin tasaannuttava. Vasta sitten lukema kertoo kohteen lämpötilan.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy3/liquid-thermometer.webp" alt="Lasinen nestelämpömittari sinisellä taustalla. Asteikolla näkyvät luvut 36–39."><figcaption>Lämpömittari näyttää oman lämpötilansa. Siksi mittarin ja kohteen lämpötilan on ensin tasaannuttava. Vasta sitten lukema kertoo kohteen lämpötilan.</figcaption></figure>
 
-<figure class="unit-photo"><img src="pics/fy3/liquid-nitrogen.webp" alt="Käsi pitää lasimaljaa. Maljan ympärillä on valkoista sumua."><figcaption>Nestemäistä typpeä tiedetapahtumassa Puolassa. Typpi kiehuu hyvin kylmässä. Valkoinen sumu on pieniä vesipisaroita. Ne syntyvät kylmässä ilman vesihöyrystä.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy3/liquid-nitrogen.webp" alt="Käsi pitää lasimaljaa. Maljalta valuu nestettä. Maljan ympärillä on valkoista sumua."><figcaption>Nestemäistä typpeä kaadetaan lasimaljalta tiedetapahtumassa Puolassa. Typpi kiehuu hyvin kylmässä. Valkoinen sumu on pieniä vesipisaroita. Ne syntyvät kylmässä ilman vesihöyrystä.</figcaption></figure>
 
 ### Mallin rajat
 Lause ”lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta” on sellaisenaan totta vain harvalle kaasulle. Harvassa kaasussa hiukkaset vaikuttavat toisiinsa vain törmätessään. Silloin lämpötila on verrannollinen hiukkasten etenemisliikkeen keskimääräiseen liike-energiaan. Nesteessä ja kiinteässä aineessa hiukkaset ovat lähellä toisiaan. Ne värähtelevät, ja naapurit vetävät niitä. Lämpötila kuvaa niissäkin hiukkasten lämpöliikkeen voimakkuutta. Aineen energiaan kuuluu kuitenkin myös hiukkasten välisten vuorovaikutusten energia. Siksi lämpötila ei ole sama asia kuin aineen energia. Jäällä ja vedellä voi olla sama lämpötila $0\,{}^\circ\text{C}$, mutta samamassaisessa vedessä on enemmän sisäenergiaa kuin jäässä (luvut *Sisäenergia, lämpömäärä ja energian säilyminen* ja *Olomuodon muutokset*). Absoluuttisessa nollapisteessäkään kaikki hiukkasten liike ei lakkaa. Sen energia on kuitenkin pienin mahdollinen.
@@ -64,7 +64,7 @@ Absoluuttinen nollapiste on siis $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Ke
 ```pysahdy
 Lämpötila on $250\,\text{K}$. Mikä se on celsiusasteina?
 ---
-$\theta = 250 - 273{,}15 = -23{,}15$, eli $-23{,}15\,{}^\circ\text{C}$.
+$\theta = 250 - 273{,}15 = -23{,}15 \approx -23$, eli noin $-23\,{}^\circ\text{C}$.
 ```
 
 <svg data-fig="kelvin-scale" viewBox="0 0 600 250" role="img" aria-label="Kelvinasteikko ja celsiusasteikko rinnakkain mittakaavassa. 0 K on −273,15 °C (absoluuttinen nollapiste). 273,15 K on 0 °C (vesi jäätyy). 373,15 K on 100 °C (vesi kiehuu). Asteikkojen välit ovat yhtä suuret. Kelvinlukema saadaan, kun celsiuslukemaan lisätään 273,15." style="max-width:100%;font-size:24px">
@@ -83,7 +83,7 @@ $\theta = 250 - 273{,}15 = -23{,}15$, eli $-23{,}15\,{}^\circ\text{C}$.
   <foreignObject x="553" y="167.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\theta$</div></foreignObject>
 </svg>
 
-Kuva on piirretty mittakaavassa. Yläasteikko on kelvinasteikko ja ala-asteikko celsiusasteikko. Väli $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:een on yhtä pitkä kuin väli $273{,}15\,\text{K}$:sta $373{,}15\,\text{K}$:iin.
+Kuva on piirretty mittakaavassa. Yläasteikko on kelvinasteikko ja ala-asteikko celsiusasteikko. Väli $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen on yhtä pitkä kuin väli $273{,}15\,\text{K}$:stä $373{,}15\,\text{K}$:iin.
 
 ## Esimerkki
 Suljetussa jäykässä astiassa on kaasua. Siksi sen tilavuus ja aineen määrä pysyvät samoina. Kaasun paine mitataan eri lämpötiloissa:
@@ -149,7 +149,7 @@ Pisteet ovat kuvaajassa suoralla. Paine kasvaa jokaista $20\,{}^\circ\text{C}$ k
   <circle cx="451" cy="113" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="470" cy="102" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="120" cy="290" r="7" fill="#ffffff" stroke="#1971c2" stroke-width="3"/>
-  <foreignObject x="124" y="235.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$p = 0$</div></foreignObject>
+  <foreignObject x="124" y="219.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$p = 0$</div></foreignObject>
   <foreignObject x="224.5" y="251" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ekstrapolointi}$</span></div></foreignObject>
   <foreignObject x="413.5" y="152" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{mittaukset}$</span></div></foreignObject>
 </svg>
@@ -203,7 +203,7 @@ Tehdään vielä riippumaton tarkistus. Jos paine on verrannollinen kelvinlämp�
 Mikromallin mukaan nollapaineessa hiukkasten liike olisi niin vähäistä, ettei paine enää syntyisi. Todelliset kaasut nesteytyvät jo ennen tätä lämpötilaa. Siksi suoran jatke on vain malli, ja se kuvaa raja-arvoa.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että lämpötila kaksinkertaistuu, kun se nousee $10\,{}^\circ\text{C}$:sta $20\,{}^\circ\text{C}$:een. Fysikaalisesti oikea vertailu tehdään kelvineinä: $283\,\text{K}$:sta $293\,\text{K}$:iin. Lämpötilojen suhde on $293/283 \approx 1{,}035$, eli nousu on noin $3{,}5\,\%$. Siksi hiukkasten keskimääräinen liike-energia ei kaksinkertaistu. Toinen virhe on pitää $0\,{}^\circ\text{C}$:ta alimpana mahdollisena lämpötilana. Se on vain veden jäätymispiste. Alin mahdollinen lämpötila on $0\,\text{K}$.
+Moni ajattelee, että lämpötila kaksinkertaistuu, kun se nousee $10\,{}^\circ\text{C}$:sta $20\,{}^\circ\text{C}$:seen. Fysikaalisesti oikea vertailu tehdään kelvineinä: $283\,\text{K}$:stä $293\,\text{K}$:iin. Lämpötilojen suhde on $293/283 \approx 1{,}035$, eli nousu on noin $3{,}5\,\%$. Siksi hiukkasten keskimääräinen liike-energia ei kaksinkertaistu. Toinen virhe on pitää $0\,{}^\circ\text{C}$:ta alimpana mahdollisena lämpötilana. Se on vain veden jäätymispiste. Alin mahdollinen lämpötila on $0\,\text{K}$.
 
 ## Tiivistelmä
 - Termodynaaminen systeemi on rajattu osa maailmaa. Sen tilaa kuvaavat tilanmuuttujat: lämpötila, paine, tilavuus ja aineen määrä.

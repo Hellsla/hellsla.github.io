@@ -1,6 +1,6 @@
 # Applied lesson: heat phenomena in everyday life
 
-> **Why** does the ice pack in a cool bag keep drinks cold for hours in hot weather, but once the ice has melted, the drinks warm up quickly?
+> **What** determines how long the ice pack in a cool bag keeps the drinks cold in hot weather?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a hot beach picnic. An open cool bag with an ice pack and drink bottles sits on a blanket. The sun is shining, and a lake can be seen in the background." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -35,7 +35,7 @@ Why do the stones cool down at once when water is thrown on them?
 Vaporising $0.20\,\text{kg}$ of water takes $452\,\text{kJ}$, far more than warming it ($67\,\text{kJ}$), and this energy is taken from the stones.
 ```
 
-A car's coolant carries the waste heat of the engine to the radiator. Power is energy per second, so the power transferred depends on the mass of liquid carried per second and on its rise in temperature in the engine. With the same power, a larger mass flow means a smaller rise in temperature. Water has a large specific heat capacity, $4190\,\text{J/(kg}\cdot\text{K)}$, but it freezes in frost and boils easily, so glycol is mixed with it. The mixture withstands frost and heat, but its specific heat capacity is lower, about $3500\,\text{J/(kg}\cdot\text{K)}$.
+A car's coolant carries the waste heat of the engine to the radiator. Power is energy per second, so the power transferred depends on the mass of liquid carried per second and on its rise in temperature in the engine. With the same power, a larger mass flow means a smaller rise in temperature. Water has a large specific heat capacity, $4190\,\text{J/(kg}\cdot\text{K)}$, but it freezes in sub-zero weather and boils easily, so glycol is mixed with it. The mixture withstands frost and heat, but its specific heat capacity is lower, about $3500\,\text{J/(kg}\cdot\text{K)}$.
 
 ## Formula: Energy balance
 When energy is transferred into a system with power $P$ during a time $t$, the energy $Pt$ is shared between the heating of the parts of the system and the changes of state:
@@ -112,7 +112,7 @@ where $m/t$ is the mass of liquid carried per second (kg/s) and $\Delta T = T_2 
   <image href="pics/fy3/fy3-16-cooling-circuit.webp" x="1.2" y="10" width="600" height="347.5" preserveAspectRatio="none"/>
   <foreignObject x="81" y="255.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{engine}$</div></foreignObject>
   <foreignObject x="386.5" y="255.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{radiator}$</div></foreignObject>
-  <foreignObject x="112" y="203.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P$</div></foreignObject>
+  <foreignObject x="112" y="203.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#ffffff">$P$</div></foreignObject>
   <foreignObject x="520" y="123.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P$</div></foreignObject>
   <foreignObject x="244" y="85.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$T_2$</div></foreignObject>
   <foreignObject x="236" y="243.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$T_1$</div></foreignObject>
@@ -200,7 +200,7 @@ When the ice has melted, the bag contains $1.0\,\text{kg}$ of meltwater and $0.5
 \begin{aligned}
 &C = (m_\text{ice} + m_\text{j})\,c \\
 &= 1.50\,\text{kg} \cdot 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \\
-&\approx 6285\,\tfrac{\text{J}}{\text{K}}
+&= 6285\,\tfrac{\text{J}}{\text{K}}
 \end{aligned}
 ```
 When heat flows into the bag at a power of $33.6\,\text{W}$, the model says the temperature of the contents starts to rise by about $19\,\text{K}$ per hour:
@@ -230,7 +230,7 @@ but melting all the ice takes $334\,\text{kJ}$. The ice melts only partly, and t
 
 ## Summary
 - An everyday heat phenomenon is solved with energy bookkeeping: the incoming energy ($Pt$ or the quantity of heat given out by another object) is used for heating, $Q = cm\Delta T$, or for a change of state, $Q = sm$ or $Q = rm$.
-- During a change of state the temperature stays constant. Melting ice takes as much energy as heating the same amount of water by 80 kelvins.
-- The power coming through the wall of a cool bag is $P = UA\Delta T$, and the time the ice lasts is $t = sm/(UA\Delta T)$.
+- During a change of state of a pure substance the temperature stays constant, when the pressure is constant and the phases are in equilibrium. Melting ice takes as much energy as heating the same amount of water by 80 kelvins.
+- The power coming through the wall of a cool bag is $P = UA\Delta T$, and when the ice is at $0\,{}^\circ\text{C}$ and only the heat coming through the wall melts it, the time the ice lasts is $t = sm/(UA\Delta T)$.
 - The power transferred by coolant is $P = c\,(m/t)\,\Delta T$. A lower specific heat capacity needs a larger mass flow to transfer the same power.
 - In a mixing problem, first check whether the energy given out is enough to melt all the ice. When the ice is at $0\,{}^\circ\text{C}$ at the start and the energy is not enough, the temperature is $0\,{}^\circ\text{C}$.

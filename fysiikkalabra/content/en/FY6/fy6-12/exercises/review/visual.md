@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4661288f1dcc7a5b
-SCOPE: delta numbers from 6eddb95b3f6033e3 base 3076572
+CONTENT-HASH: fe5175952bcb92cb
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-(none)
+- None.
 
 ## Checked
-- Diff read in full: Formula steps start from basic equations as `aligned` blocks, one equation per row; numbers, units and substitutions unchanged.
-- Opened at 1280 px: open-exercises-L3-1280-1 (L3-01, five-row Formula, the longest): equals signs aligned, subscripts legible, nothing clipped.
-- Layout checks at 360-1280 px are green in the packet.
+- Delta review (en): own 390 px captures from preview/en of the full cards L3-05 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations 5 · typography 5 · English 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

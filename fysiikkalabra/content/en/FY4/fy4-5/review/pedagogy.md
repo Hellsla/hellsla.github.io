@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: deae64720f3f90de
+CONTENT-HASH: d9ff7543d1d31fe6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json exp-1 intro — "Record at least at 0°, 30° and 60°" while the unreset sim shows 30° by default (fy4-5-lab-1280.png); the student must press Set up first. A short "Press Set up first" would save confusion. Low priority.
-- sim drawing (fy4-5-sim-t50-390.png) — at 390 px the free-body diagram is small: the symbols N, G, F are tiny and the sled rectangle occupies only a fifth of the panel. Enlarge the rectangle and labels in the narrow layout. The situation panel gets more room than the force diagram, which is the thing being taught.
-- sim drawing — the new scenery (hills, trees, clouds, ice shine) is decorative and quiet, and it never carries meaning; keep it that way (no colour for meaning other than red force and blue velocity). No change needed.
+- inquiry.json:122 — Build mode marks friction as an invented force, but "friction is ignored" is only in the closed assumptions box, and the retrieval item has just said a sliding sledge on ice has friction. The check feedback does not say why — add "Friction is ignored in this model." to the simulation's lead text.
+- lesson.md:3 — The opening question says the sled presses "differently", which rules out "N is equal to G" in Prediction 1 before the student commits — ask "Why does it matter for how hard a sled presses on the ground whether it is pulled upward at an angle or just stands still?"
+- lesson.md:10 — "you learn that" refers to the prerequisite chapter — "you learned that".
+- inquiry.json:26 — The retrieval item says "sledge", the rest of the lesson "sled" — use "sled".
+- inquiry.json:123 — "In *build it yourself*" does not name the control — "Under *Free-body diagram*, choose *build it yourself*."
 
 ## Checked
-- Read the whole packet: the course goals, the slot, the lesson text, all of inquiry.json (hook, retrieval, two predictions, sim, both experiments, conclusion, interpret, find-the-error, select, transfer, three checks including the draw task), the exit ticket (3 questions), the sim-spec, the force-diagram standard and the capture list.
-- Opened: the before/after picture fy4-5-pari-390.png, the sim at 390 px with the run paused (fy4-5-sim-t50-390.png) and Tutki at 1280 px (fy4-5-lab-1280.png). I did not open the other captures, the English picture or the exercises (not mine).
-- Learning path: hook, predictions, experiment with a locked force and mass and a varied angle, a numeric question from the table, a conclusion, the theory, a staged example, tasks, checks. It fits one lesson and meets the slot goals, with a draw task (check-3) and all five fbd skills tagged.
-- The experiment can refute the predictions: N and a are measured at several angles, and the options' feedback names the vertical component.
-- The sim's drawing change does not change the pedagogy: the arrows are red, the velocity is blue and in the situation picture only, the components are dashed, and the force diagram is a rectangle with each force from its own point. Colour is not the only carrier (symbols and line style). Texts, controls and tasks are as before.
-- The sim's text sits behind the named boxes (How to use / Assumptions / How the calculation works); the wide layout puts the sim beside the experiment.
-- Hash at start and end equal.
+- Path from prerequisites: retrieval, two predictions, experiment, conclusion, eight-step method, example, checks; workload is one lesson with the optional parts marked.
+- Experiment 1 varies only the angle and records N and a, so both predictions can be refuted.
+- Force-diagram plan covered: identify, select, error, draw (check 3), equations; each distractor diagram has one error with its own feedback.
+- Worked example staged, symbols before numbers, diagram before equations; solutions of exp-1, spring balance, transfer and sign checks likewise.
+- 390 and 1280 px captures: theory figures legible and beside or after their text; simulation controls and readout usable.
+- Build mode tried at 390 px: forces can be added, checked and marked.
+- Exit ticket tests force identification, components and the vertical equation.

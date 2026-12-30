@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f2aacf5cf388e89c
+CONTENT-HASH: 0dc989c7d91637ef
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim-390 — the sticky canvas's lower edge and shadow still touch the first control row; shared component, not this diff — fix in the shared CSS if wanted.
-- [Minor] sim-1280 — the Δv panel is much smaller than the canvas and leaves empty space; optional enlargement.
+- [Minor] inquiry.json calc text — "v1 on aikaisintaan katkeamishetken nopeus" is hard to understand in clearer Finnish — write "Katkeamisen jälkeen nopeus $\overline{v}_1$ otetaan aikaisintaan katkeamishetkeltä. Siksi muutos on heti katkeamisen jälkeen nolla."
+- [Minor] sim.js velocity arrow (from source; not captured) — without the minimum length the to-scale arrow is only a few pixels at r = 0,5 m, T = 10 s and hard to see — if it is, raise the common scale instead of restoring the minimum.
 
 ## Checked
-- docs/audits/2026-12-20-sim-grafiikka-fy5/fy5-3-ennen-jalkeen.png (before/after at 360, 390 and 1280 px, three states: start, spinning with earlier positions, string cut).
-- review/shots/fy5-3-sim-390.png and fy5-3-sim-t25-1280.png.
-- Delta covers the simulation's drawing only (sim.js and figures.json). The text, example and exercises are untouched and were not opened.
-
-## Notes
-- The new drawing (shaded ice disc, rim, ball and pivot with highlights, softer panel) keeps the project colours: the velocity vectors are blue and Δv is black. The scale bar, the label r and all labels stay LaTeX and legible. The earlier-position markers and the cut-string path read as before. The Δv triangle is unchanged in meaning and has no clipping or overlap. The readout and controls are intact with no overflow.
-- The decimal comma in the readout is allowed.
+- Delta, captures current for this hash: sim-390, exp-exp-koe-1-390-1 ("Toista eri katkaisukohdissa…"), contact-4.
+- theory-1280-2 (jaksonaika, kierrostaajuus; layout intact), fig-9-390.
+- Prediction feedback, prompts and figure descriptions judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 404ccc25fca3a2a7
+CONTENT-HASH: 2bcdc8149a3d267d
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None new. Round 1's polish (double use of $\Sigma F$ in the sensor task) is fixed: the readings are now $F_1 + F_2 + F_3$ and $\Sigma F$ means only the net force.
+- [Minor] solutions.md, stacked-books task, Answer: "$13.0\,\text{N}$ Downwards." — the boxed value splits the sentence and the remainder starts with a capital fragment; if next edited, write "The force points downwards."
+- [Minor] solutions.md, table-and-floor model answer: the closing sentence "The weight of the table is the force of the Earth on the table." hangs after the point; "(The weight of the table, in turn, is …)" would link it.
 
 ## Checked
-- Round 2 delta (solutions.md, task 4-23 Formula and Substitution). Opened content/en/FY4/fy4-3/review/shots/fy4-3-open-exercises-L3-1280-6.png (cart/horse Formula, unchanged neighbour) and fy4-3-open-exercises-L3-1280-7.png (4-23 table, Given, Find, Principle, start of the new Formula).
-- The new Formula chain reads: mean of readings, then first law $\Sigma F = F_\text{av} - F_\text{f} = 0$, then solved form; Substitution now starts from "the sum of the readings". Layout fine, nothing clipped. Hash unchanged at end.
+- Own element captures from the current preview/en/fy4-3.html, all details open (no build or screenshot.py run); no .katex-error, page width equals viewport at 390 and 1280.
+- 390: stacked-books solution (with diagram), floating-magnets solution (with diagram), table-and-floor model answer, the choice list with the new option.
+- 1280: stacked-books solution. The changed choice feedback was judged from the diff (not opened in a capture).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

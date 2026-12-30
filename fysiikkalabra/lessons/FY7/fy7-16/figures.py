@@ -98,8 +98,8 @@ def charger():
             "kaksi paneelia. Kummassakin alhaalla on latausalusta, jonka sisällä lähetinkäämi, ja sen yläpuolella "
             "puhelin, jonka pohjassa on samankokoinen vastaanotinkäämi. Lähetinkäämin vaihtovirta synnyttää "
             "magneettikentän, jonka vihreät kenttäviivat kiertävät käämin johtimien ympäri ja kulkevat käämin keskeltä "
-            "ylöspäin; vihreä kolmio käämin keskellä näyttää kentän suunnan. Vasemmalla puhelin on 3 millimetrin päässä, ja kuusi kenttäviivaa kulkee vastaanotinkäämin läpi. "
-            "Oikealla puhelin on 20 millimetrin päässä, ja vastaanottimen läpi kulkee vain yksi viiva; muut viivat "
+            "ylöspäin; vihreä kolmio käämin keskellä näyttää kentän suunnan. Vasemmalla puhelin on 3 millimetrin päässä, ja kuusi kenttäviivaa kulkee vastaanotinkäämin läpi keskilinjan kummallakin puolella. "
+            "Oikealla puhelin on 20 millimetrin päässä, ja vastaanottimen läpi kulkee vain yksi viiva kummallakin puolella; muut viivat "
             "kääntyvät takaisin jo ennen puhelinta. Vastaanottimen läpi kulkevat viivat on piirretty tummemmin.")
     _panel(f, 150, 3.0, "a")
     _panel(f, 450, 20.0, "b")
@@ -198,14 +198,15 @@ def charger_points():
     _panel(f, 150, 3.0, "a", label=False)
     _panel(f, 450, 6.0, "b", label=False)
     f.line(300, 24, 300, 366, RULE, 1.5, "6 5")
-    f.tex(150, 32, r"\text{puhelin}:\ z = 3\,\text{mm}", "middle", w=230)
-    f.tex(450, 32, r"\text{puhelin}:\ z = 6\,\text{mm}", "middle", w=230)
-    f.tex(150, 318, r"\text{laturi}", "middle", w=100)
-    f.tex(450, 318, r"\text{laturi}", "middle", w=100)
-    f.tex(8, 352, r"\text{lähetinkäämi}", "start")
-    f.line(42, 340, 66, 270, MUTED, 1.5)
-    f.tex(306, 62, r"\text{vastaanotinkäämi}", "start")
-    f.line(330, 74, 366, 231, MUTED, 1.5)
+    # 30 units (not 24): the task card is about 330 px wide on a phone
+    f.tex(150, 24, r"\text{puhelin}{:}\ z = 3\,\text{mm}", "middle", w=290, size=30)
+    f.tex(450, 24, r"\text{puhelin}{:}\ z = 6\,\text{mm}", "middle", w=290, size=30)
+    f.tex(150, 318, r"\text{laturi}", "middle", w=110, size=30)
+    f.tex(450, 318, r"\text{laturi}", "middle", w=110, size=30)
+    f.tex(8, 356, r"\text{lähetinkäämi}", "start", size=30)
+    f.line(42, 342, 66, 270, MUTED, 1.5)
+    f.tex(316, 66, r"\text{vastaanotinkäämi}", "start", size=30)
+    f.line(330, 88, 366, 231, MUTED, 1.5)
     return f.svg()
 
 

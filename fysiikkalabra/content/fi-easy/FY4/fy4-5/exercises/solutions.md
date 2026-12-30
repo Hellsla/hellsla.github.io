@@ -23,7 +23,7 @@ a 0
 **Muunnokset:** Ruudut muunnetaan newtoneiksi: $4\cdot 10\,\text{N} = 40\,\text{N}$ ja $2{,}5\cdot 10\,\text{N} = 25\,\text{N}$.
 **Sijoitus:** $\Sigma F_y = 30\,\text{N} - 30\,\text{N} = 0$ ja $\Sigma F = 40\,\text{N} - 25\,\text{N} = 15\,\text{N}$
 **Vastaus:** $15\,\text{N}$ oikealle. Vastauksessa on kaksi merkitsevää numeroa. Ruudukosta voi lukea vain puolen ruudun tarkkuudella, eli $5\,\text{N}$:n tarkkuudella.
-**Järkevyys:** Pystysuorat voimat ovat yhtä pitkät, joten ne kumoavat toisensa. Vaakasuunnassa oikealle osoittava nuoli on puolitoista ruutua pidempi. Se on $15\,\text{N}$, joten kokonaisvoima osoittaa oikealle. Kokonaisvoima ei ole voimien suuruuksien summa $125\,\text{N}$.
+**Järkevyys:** Pystysuorat voimat ovat yhtä pitkät, joten ne kumoavat toisensa. Vaakasuunnassa oikealle osoittava nuoli on puolitoista ruutua pidempi. Tämä ero vastaa $15\,\text{N}$:n voimaa, joten kokonaisvoima osoittaa oikealle. Kokonaisvoima ei ole voimien suuruuksien summa $125\,\text{N}$.
 
 ## fy4-5-L1-03
 **Annettu:** $m = 0{,}50\,\text{kg}$, käden voima $F = 20\,\text{N}$ vaakasuoraan seinää kohti, kirja on paikallaan; $g = 9{,}81\,\text{m/s}^2$
@@ -56,7 +56,7 @@ G 637,65
 N 637,65
 a 0
 ```
-**Kaava:** Newtonin toinen laki: $\Sigma F_y = ma_y$. Henkilö on levossa, joten $a_y = 0$. Silloin $N - mg = 0$, joten $N = mg$
+**Kaava:** Newtonin toinen laki: $\Sigma F_y = ma_y$. Henkilö liikkuu tasaisella nopeudella, joten $a_y = 0$. Silloin $N - mg = 0$, joten $N = mg$
 **Muunnokset:** Massa on kilogrammoina. Muunnoksia ei tarvita.
 **Sijoitus:** $N = 65\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 637{,}65\,\text{N}$
 **Vastaus:** $640\,\text{N}$ eli $6{,}4\cdot 10^{2}\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska massa $65\,\text{kg}$ on annettu kahdella numerolla.
@@ -358,7 +358,7 @@ N &= 25\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\
 &= 185\,\text{N}
 \end{aligned}
 ```
-**Vastaus:** a) Voimakuvio ja yhtälöt ovat yllä. b) $a \approx 0{,}80\,\text{m/s}^2$. c) $F_\mu \approx 84\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska massassa ja kulmassa on kaksi numeroa. d) $N \approx 185\,\text{N} \approx 1{,}9\cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa kuten massassa ja kulmassa. Tukivoima on painoa $245\,\text{N}$ pienempi. Syy on, että köyden pystykomponentti $T\sin\alpha = 60\,\text{N}$ kannattelee osan painosta. Lattian tarvitsee tukea vain loppuosa: $N + T\sin\alpha = mg$.
+**Vastaus:** a) Voimakuvio ja yhtälöt ovat yllä. b) $a \approx 0{,}80\,\text{m/s}^2$. c) $F_\mu \approx 84\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska massassa ja kulmassa on kaksi numeroa. d) $N \approx 185\,\text{N} \approx 1{,}9\cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa kuten massassa ja kulmassa. Tukivoima on pienempi kuin paino $245\,\text{N}$. Syy on, että köyden pystykomponentti $T\sin\alpha = 60\,\text{N}$ kannattelee osan painosta. Lattian tarvitsee tukea vain loppuosa: $N + T\sin\alpha = mg$.
 **Järkevyys:** Köyden vaakakomponentti $104\,\text{N}$ on suurempi kuin kitka $84\,\text{N}$. Siksi kokonaisvoima $20\,\text{N}$ osoittaa eteenpäin ja laatikko kiihtyy, kuten taulukko näyttää. Kokonaisvoima $ma = 20\,\text{N}$ on noin viidennes vaakakomponentista. Tarkistus pystysuunnassa: $185\,\text{N} + 60\,\text{N} = 245\,\text{N} = mg$.
 
 ## fy4-5-L3-05
@@ -418,7 +418,7 @@ Siis $F = F_\mu$ ja $N = G$, joten vastakkaisten nuolten pitää olla yhtä pitk
 **Kysytty:** kappaleen kiihtyvyyden suuruus $a$ yksikössä $\text{m/s}^2$. Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu.
 **Periaate:** Kokonaisvoima on kaikkien voimien vektorisumma. Newtonin toisen lain mukaan kokonaisvoima määrää kiihtyvyyden. Pystysuunnassa paino ja jään tukivoima kumoavat toisensa. Siksi vain kuvan vaakasuorat voimat ratkaisevat.
 **Kuvaajan lukeminen:** Kumpikin nuoli alkaa kappaleen kulmasta ja päättyy ruudukon risteykseen. Komponentit luetaan ruutujen määristä. Nuoli $\overline{F}_1$ kulkee $5$ ruutua oikealle ja $6$ ruutua ylös. Nuoli $\overline{F}_2$ kulkee $2$ ruutua vasemmalle ja $2$ ruutua alas. Yksi ruutu on $2{,}0\,\text{N}$.
-**Voimakuvio:** Kappale on suorakulmio ylhäältä katsottuna. Akseli $x$ osoittaa oikealle ja $y$ ylös. Voimat $\overline{F}_1$ ja $\overline{F}_2$ lähtevät kappaleen kulmista kuten kuvassa.
+**Voimakuvio:** Kappale on suorakulmio ylhäältä katsottuna. Akseli $x$ osoittaa oikealle ja $y$ ylös. Voimat $\overline{F}_1$ ja $\overline{F}_2$ on piirretty samoihin suuntiin kuin tehtävän kuvassa. Niiden pituudet ovat samassa suhteessa.
 ```voimakuvio
 F_1 15,62 50,19
 F_2 5,657 225

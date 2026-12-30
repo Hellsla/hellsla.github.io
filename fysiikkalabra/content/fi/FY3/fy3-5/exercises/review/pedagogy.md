@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a8a78cd65866b1c8
+CONTENT-HASH: 07afcb9cd3d16151
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+None.
+
 ## Checked
-- Delta: only the Kaava step of the model solutions changed; read from solutions.md itself (the packet diff shows the aligned rows flattened). In fy3-5 the chains start from ΔU = Q + W, set W = 0 or Q = 0 explicitly and solve for the asked quantity.
-- Answers, Sijoitus and Muunnokset unchanged; Sijoitus substitutes into the last symbolic form.
-- Tasks whose asked quantity is already alone state so in one line; nothing skipped for a student who could not solve the task.
-- Judged from the solutions text; captures not opened.
+- Delta: L3-04 task now says the area lies under the broken line joining the points, which matches the trapezoid method and the table.
+- L3-04 answer now 19 J with two figures (from 0,20 m); a student answering 19 J is inside the 3 % tolerance of 18,7 J.
+- "Taulukon lukeminen" now names the source the student actually reads (L3-04 and the heating-data task).
+- L2 heater solution justifies two figures from the 180 kJ product; "naru" matches the everyday object.
+- Friction solution now says the block and table give off energy to the air as heat; Q < 0 follows.
+- Judged from the diff and the task text; captures not opened.

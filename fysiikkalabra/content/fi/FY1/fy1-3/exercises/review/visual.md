@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dccbd87dc1a4a46f
+CONTENT-HASH: 16d9eb5af57dc454
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-3-L1-10 — "litra vettä painaa noin 1 kg" colloquial paino for massa; for science: acceptable in an estimation task, optional "on massaltaan".
+- none
 
 ## Checked
-- Text and solution read; layout from the 360/390 px deterministic checks (short options). Capture of the new task not opened.
+- Own 390 px element renders of the current preview build, every solution open: L2-05 (new answer-field sentence, table), L2-06 (≈ 0,6 ml chain), L1-09 (shortened Vastaus): aligned, nothing clipped.
+- New mistake feedback read in source: clear Finnish.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

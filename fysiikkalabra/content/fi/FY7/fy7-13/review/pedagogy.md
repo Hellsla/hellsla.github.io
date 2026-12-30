@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: dbc56a9d19de4a12
+CONTENT-HASH: dbe657c39d60c70b
+
 ## Blocking
-(none)
+
 ## Polish
-- content/fi/FY7/fy7-13/lesson.md (Diffraktio raossa) — the pysahdy question is answered by the sentence just above it (keskialue levenee eikä kapene) — optionally ask it before that sentence.
+- content/fi/FY7/fy7-13/inquiry.json (koe-2, johtopaatos) — prediction 2's experiment and the conclusion sit in closed "Lisää tutkittavaa" — mark one "core": true.
+- content/fi/FY7/fy7-13/inquiry.json:27 — "kalvon kahden viereisen raon kautta" hints that the hook's film has slits — "Laserin valo kulkee kahden kapean, lähekkäisen raon kautta."
+- content/fi/FY7/fy7-13/inquiry.json:433 — check 1 nearly repeats the first "Pysähdy ja mieti" — test why grating maxima are sharper than double-slit fringes.
+- content/fi/FY7/fy7-13/lesson.md:3 — the text does not say why the dots form a horizontal row — add "Kalvon viivat ovat pystysuorassa, joten pisteet leviävät vaakasuoraan riviin."
+
 ## Checked
-- Whole packet and every inquiry.json title, option, feedback and hint line read in this language; the text matches the Finnish structure and carries no mistranslated experiment title.
-- Predictions (denser grating, colour) are arguable before evidence; each experiment locks two parameters and can refute the prediction (model angles 11,24/22,95/40,54 deg and 15,66/18,61/22,95 deg).
-- Wrong options repair the prism-versus-grating and number-of-slits misconceptions; no answer disclosed before commitment.
-- Simulation after the redraw (extra-*-ennen/jalkeen captures, 390 and 1280 px): rays, spots, scale, arc, L and labels stay legible; the glow and gradients do not hide the spots; faint rays of orders past the screen now reach the canvas edge on both sides, also at 390 px (N1000 L2).
-- Colour carries no meaning alone: the wavelength colour is also given as a number in the readout.
-- Worked example is staged one step per stage; solutions follow given-asked-principle-formula-substitution.
-- Workload fits one lesson (core: 2 predictions, 2 experiments, 1 conclusion; the rest optional).
-- Lab layout at 1280 px (sim beside the experiments) and 390 px (sim, locked sliders marked vakio) fine.
+- Earlier Blocking fixed: the Koe 2 question builds on Koe 1's $d\sin\theta_1=\lambda$, and the measurement task now follows the theory and worked example.
+- Both predictions are refutable by their experiments, each varying one quantity.
+- Opening question answered; slot goals covered.
+- Worked example staged; measurement, transfer and check solutions can be followed.
+- Exit ticket tests grating constant and coherence.
+- Simulation controls and readout understandable at 390 px.

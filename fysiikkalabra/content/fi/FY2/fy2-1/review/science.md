@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 36f446a73fff082e
+CONTENT-HASH: 8b22b7f5f09f77b4
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:178 (exp-1 question, correct option): "$E_\text{p}$ pienenee ja $E_\text{k}$ kasvaa yhtä paljon" covers only half of what the table shows. The suggested rows $t = 1{,}0 \to 2{,}0\,\text{s}$ go the other way ($E_\text{p}$ $63 \to 862\,\text{J}$). Suggest "Kun $E_\text{p}$ pienenee, $E_\text{k}$ kasvaa yhtä paljon (ja päinvastoin), joten summa pysyy samana."
-- lesson.md:14 (hydropower caption): "potentiaalienergia muuttuu turbiinissa liike-energiaksi" is loose. The water gains kinetic energy as it falls in the penstock, and the turbine takes that energy as rotation. Suggest "muuttuu veden liike-energiaksi, joka pyörittää turbiinia, ja generaattorissa sähköenergiaksi".
-- inquiry.json virhe, correct-option feedback: "Lämpöenergia on yhtä suuri kuin auton alkuperäinen liike-energia". This holds for the whole system (brakes, tyres, road and air), not for the brakes and tyres alone. It is a fair simplification at this level (C); adding "yhteensä" would make it exact.
+- inquiry.json:376 — "Lämpöenergia on yhtä suuri kuin auton alkuperäinen liike-energia": it is the increase that equals it — "Lämpöenergia on kasvanut yhtä paljon kuin liike-energia on pienentynyt" (C, repeated).
+- inquiry.json:389 — "ei tapahdu kemiallisia reaktioita" is too absolute — say that the kinetic energy is not stored as chemical energy (C, repeated).
+- exit-ticket.json:3 — 1.2 kJ of kinetic energy is unrealistic for a toy car — use joules, or an electric scooter (repeated).
+- lessons/FY2/fy2-1/sim-spec.md:1 — "Sininen = potentiaalienergia" is out of date — "Vihreä" (repeated).
 
 ## Checked
-- Recomputed every number in one script, using an independent arc-length integrator ($10\,\mu\text{s}$ step, constant friction $\mu m g$ along the track). Total $981\,\text{J}$. Exp-1 at $t = 1, 2, 3\,\text{s}$: $E_\text{p}/E_\text{k}$ = $63/918$, $862/119$, $424/557\,\text{J}$. Exp-2 at $t = 0, 8, 16\,\text{s}$: mechanical energy $981/469/143\,\text{J}$, thermal energy $0/512/838\,\text{J}$. All agree with lesson-answers.py, the model answer and the feedback to within $0{,}1\,\text{J}$.
-- Other answers recomputed: data task $0{,}29\,\text{J}$ (mistakes 0,31, 0,60 and 0,12 are distinct and diagnosed correctly; the "about a fifth per bounce" claim checks out at 0,20, 0,21 and 0,18), transfer task $335\,\text{kJ}$, check-2 $2380\,\text{J}$ (the rounded $2{,}4\cdot10^3\,\text{J}$ is inside the 2 % tolerance at 0,8 %), worked example $120\,\text{J}$ (rounding reason correct), exit ticket $3{,}8\,\text{kJ}$.
-- sim.js equation of motion: a bead on $y = Ax^2/2$, with friction entering as a generalised force $-\mu m g\,\mathrm{sgn}(u)\sqrt{1+h'^2}$, which is correct. Thermal energy is the friction work $\int \mu m g v\,dt$. The three energies are computed separately, so the constant sum is a result, as the model and calc boxes say. Both boxes state the limits (no air resistance, constant friction per metre).
-- simState holds Ep, Ek, Eth and Ekok. Largest-remainder rounding makes the parts add up to the total. The slider steps reach every suggested time and $h_0 = 2{,}0\,\text{m}$. Kitka and $h_0$ are locked, so each experiment varies only $t$.
-- The sailyminen figure is to scale as it claims ($0{,}16\,\text{px/J}$, every segment checked). The four option figures of pred-1 match their texts.
-- Exactly one correct option in kertaus, pred-1, pred-2, exp-1, exp-2, virhe, check-1 and check-kitka. Every distractor's feedback names the actual mechanism.
-- Definitions follow the guardrails and FY2 scope: lämpö is energy in transfer (net, from warmer to colder), lämpöenergia is MAOL's FY2 word, and the isolated system matches the glossary. No $E_\text{k}$ or $E_\text{p}$ expressions, no W = Fs and no first law appear, so the lesson stays out of FY3/FY4 content.
-- Conditions are stated where the law is used (isolated system in the example, data task and checks). The worked example solves symbolically before substituting.
-- Hash was the same at start and end.
+- Delta judged: one sentence added to the prompt of the conclusion (inquiry.json:329). The rest of the lesson was not judged again.
+- The question has one right answer: every number in both experiment tables comes from the simulation, so all are model values.
+- It agrees with criterion 4 and with the last sentence of the model answer; the criterion now asks only what the prompt asks.
+- Sums in the model answer recomputed: 63 + 918, 862 + 119, 424 + 557, 469 + 512 and 143 + 838 are all 981 J.
+- Hash the same at the start and at the end.

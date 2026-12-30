@@ -1,6 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 11541701db072d03
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 11b62245ad7b5a84
 
-1. Blocking: none
-2. Checked: One box, a clear comparison (independent replication) answerable from the T-3 and cold fusion paragraphs; teaches why, not just who. Reading level, length, question-last order and position (not inside a derivation or list) judged from the diff only.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of commit 7cf42db1bc, not a full review. The only change for this unit is the shared timeline card "Two-thirds of ITER's core in place", which now adds that the seventh module followed in late November 2026. The card reads consistently with its July 2026 title and date, and a text search of the unit found nothing that depends on the module count.

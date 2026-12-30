@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3e3c7592f8d7c322
+CONTENT-HASH: affefe7d0286cb83
 
 ## Blocking
 
 ## Polish
-- inquiry.json:448 (simulaatio.model) — the Jännitys menu also sets the spring's longitudinal speed (2,0 / 1,0 m/s), but the box explains the speed only for a rope (mass per length, tension). C, since no experiment varies tension for the spring. Add "Jousessa nopeudet ovat samat mallin arvot."
-- lesson.md:309 — "Tulo fλ on silti edelleen 2,0 m/s" uses a speed never given. Say first "narussa, jossa v = 2,0 m/s".
-- inquiry.json:710 (siirto, Järkevyys) — "kävelyvauhtia, sopii löysään pöytäjouseen" is an opinion, not a check. The 10 · T check before it is enough.
+- inquiry.json:296 — the conclusion's "Aalto kuljettaa siis energiaa, ei ainetta" has lost the Finnish text's "kuten ideaalisessa aaltomallissa"; the theory, summary and exit ticket keep the condition — add it back as a short clause.
+- lesson.md:163 — a rope strung "löysästi pihan poikki" cannot carry waves at 2,4 m/s without a sag of several metres (also in the Finnish); the method and answer are right — let the rope lie on a smooth floor.
 
 ## Checked
-- I recomputed every number in one script with my own formulas: kertaus, koe 1–3 (front 6,0 m in 3 s, P max 5,0 cm sampled at 60 frames/s, λ = 4,0 / 2,0 / 1,0 m, fλ = 2,0 m/s, λ = 1,0 m at low tension), graphs figure, example 2,4 m/s and 0,80 m, siirto 4,0 s with mistakes 25 and 9, tarkistus 2 2,7 m/s with mistakes 1,35, 0,833 and 5,4, tarkistus 1. All match lesson-answers.py.
-- sim.js uses y = A sin(2πf(t − x/v)), zero ahead of the front, and the pulse is λ/2. The λ marker sits on true crests and compressions, and the shading sign is right. dyMax and dxMax reset on change, so koe 1 gives 5,0 / 0 cm (rope) and 0 / 5,0 cm (spring).
-- Every experiment locks all but its varied key, and simState gives each measured key.
-- Each prediction and check has exactly one correct option, and every distractor's feedback is right physics. The longitudinal reference in ennuste 1 appears only after koe 1.
-- The graphs figure is to scale (λ = 1,0 m, T = 0,50 s, A = 4 cm). Valokuva crests are at 0,5, 2,0 and 3,5 m. In the birth figure the front moves λ/4 per T/4 with the correct source phase. The types figure's labels match the coil spacing.
-- Conditions are stated: ideal model, small amplitude, dispersion and tsunami as exceptions, frequency kept at a boundary.
-- Scope fits the slot. Reflection is deferred and light is absent.
-- The example and the numeric tasks solve symbolically first, with justified significant figures and real checks.
-- The exit ticket and the model answer agree with the theory and call the numbers model values.
-- Hash is the same at start and end.
+- Every changed sentence of lesson.md, and the inquiry's prompts, feedback and models, read against the Finnish: same mechanism (each part of the tense rope pulls the next) and conditions (ideal rope, small amplitude, dispersion, tsunami, surface drift).
+- Script comparison: no number, formula or unit differs; the only differences are sentence breaks.
+- Recomputed: example 2,4 m/s and 0,80 m; siirto 4,0 s (mistakes 25 and 9); check 2 2,7 m/s (1,35; 0,833; 5,4); retrieval 2,0 Hz; junction 1,5 → 0,75 m.
+- Figures: drawings identical to the Finnish; birth fronts at λ/4 … λ; graphs λ = 1,0 m, T = 0,50 s; check graph crests at 0,5, 2,0 and 3,5 m; option figures match their texts.
+- Simulation code read: y = A sin 2πf(t − x/v), zero ahead of the front, λ = v/f; the maximum of P is right for wave and pulse. Not run here (no build); one capture of the Finnish page seen.
+- Experiments 1–3 vary one parameter and lock the rest; measured keys exist in simState; feedback numbers match.
+- Same single correct option as the Finnish in all choice tasks; wrong options' feedback right.
+- Scope: no light; reflection left to its chapter.
+- Exercise set not judged.

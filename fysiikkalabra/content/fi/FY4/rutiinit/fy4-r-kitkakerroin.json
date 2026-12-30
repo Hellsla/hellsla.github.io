@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "nimi": "Liukukitkakerroin",
+ "variantit": {
+  "kerroin": {
+   "tilanne": {
+    "laatikko": "Laatikkoa, jonka massa on $m={{m}}\\,\\text{kg}$, vedetään lattialla vaakasuoraan voimalla $F={{F}}\\,\\text{N}$. Laatikko liikkuu tasaisella nopeudella, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "palikka": "Puupalikkaa, jonka massa on $m={{m}}\\,\\text{kg}$, vedetään jousivaa'alla pöydällä vaakasuoraan voimalla $F={{F}}\\,\\text{N}$. Palikka liikkuu tasaisella nopeudella, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "arkku": "Arkkua, jonka massa on $m={{m}}\\,\\text{kg}$, vedetään varaston lattialla vaakasuoraan voimalla $F={{F}}\\,\\text{N}$. Arkku liikkuu tasaisella nopeudella, ja $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "Kuinka suuri on liukukitkakerroin $\\mu$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $F={{F}}\\,\\text{N}$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: liukukitkakerroin $\\mu$.",
+    "**Periaate.** Tasaisessa liikkeessä kokonaisvoima on nolla. Siksi liukukitka $F_\\mu$ on yhtä suuri kuin veto $F$, ja tukivoima $N$ on yhtä suuri kuin paino $mg$.",
+    "**Kaava.** $F_\\mu=\\mu N$, josta $\\mu=\\dfrac{F_\\mu}{N}=\\dfrac{F}{mg}$.",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat newton, kilogramma ja $\\text{m/s}^2$.",
+    "**Sijoitus.** $\\mu=\\dfrac{ {{F}}\\,\\text{N} }{ {{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2 }$",
+    "**Vastaus.** $\\mu={{a}}$. Kitkakertoimella ei ole yksikköä. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tavallisilla pinnoilla liukukitkakerroin on yleensä alle 1, joten veto on pienempi kuin paino."
+   ]
+  }
+ },
+ "virheet": {
+  "kk-massa": "Jaoit voiman massalla. Kitkakerroin on kitkavoiman ja tukivoiman suhde. Vaakasuoralla pinnalla tukivoima on yhtä suuri kuin paino $mg$, joka on newtoneina.",
+  "kk-nurin": "Jaoit tukivoiman kitkavoimalla. Kitkakerroin on kitkavoima jaettuna tukivoimalla."
+ }
+}

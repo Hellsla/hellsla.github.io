@@ -120,7 +120,7 @@ def two_magnets():
     """Task figure: two unmarked bar magnets end to end with like poles facing; their field lines bend away from each
     other and leave an empty point midway. No letters, no arrows: the student decides which poles face."""
     f = Fig("fy71-two", 300, "Periaatekuva: kaksi merkitsemätöntä harmaata sauvamagneettia samalla suoralla päät vastakkain, "
-            "välissä rako. Vihreät kenttäviivat lähtevät kummankin magneetin raon puoleisesta päästä, kaartuvat poispäin "
+            "välissä rako. Kummankin magneetin raon puoleiseen päähän liittyy vihreitä kenttäviivoja, jotka kaartuvat poispäin "
             "toisistaan ylös ja alas eivätkä kulje magneetista toiseen. Raon keskelle jää kohta, jonka kautta ei kulje "
             "yhtään viivaa. Viivoissa ei ole suuntanuolia.")
     cy, hh = 150, 18
@@ -308,7 +308,7 @@ def sum_grid():
     arrows along the axes. No resultant, no needle, no angle."""
     f = Fig("fy71-sumgrid", 340, "Kuvaaja mittakaavassa, ylhäältä nähtynä: ruudukon ruutu on 5 µT. Kompassin kohdasta, ruudukon "
             "origosta, lähtee kaksi vihreää nuolta. Nuoli B_h osoittaa pohjoiseen eli ylöspäin ja nuoli B_m itään eli "
-            "oikealle. Nuolten pituus kuvaa kentän suuruutta mikroteslina ruudukon asteikolla. Kokonaiskenttää, "
+            "oikealle. Nuolten pituus kuvaa kentän suuruutta mikrotesloina ruudukon asteikolla. Kokonaiskenttää, "
             "kompassin neulaa ja kulmaa ei ole piirretty.")
     ax = Axes(f, (90, 300), (450, 60), x=(0, 30), y=(0, 20), xticks=list(range(5, 31, 5)), yticks=list(range(5, 21, 5)),
               xlabel=r"\text{itä}\ (\mu\text{T})", ylabel=r"\text{pohjoinen}\ (\mu\text{T})")
@@ -410,11 +410,49 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "bar-field": bar_field, "cut-magnet": cut_magnet, "domains": domains, "earth-field": earth_field,
+# --- Kuvavaihtoehdot (työjono 61.7): the picture options of Ennuste 2 (compass beside a bar magnet, no Earth field) ---
+# Top view, north up: the bar magnet lies east-west with its N pole on the east (right), a compass sits north of its middle;
+# the four options differ only in the direction of the needle's N end (the arrow-shaped half).
+def _opt_needle(fid, label, ang):
+    f = Fig(fid, 250, label, width=300)
+    bar(f, 50, 160, 200, 44)
+    compass(f, 150, 80, ang, 28)
+    f.arrow(36, 70, 36, 22, MUTED, 3, 13)
+    f.tex(50, 34, r"\text{pohjoinen}", "start", MUTED, 22, w=120)
+    return f.svg()
+
+
+_NEEDLE = ("Vaihtoehto: ylhäältä nähty sauvamagneetti vaakasuorassa, pohjoisnapa N oikealla (itä) ja etelänapa S vasemmalla (länsi). "
+           "Kompassi on magneetin pohjoispuolella keskikohdan kohdalla, ja kuvan vasemmassa reunassa nuoli osoittaa pohjoiseen ylös. "
+           "Kompassin neulan kärkinen pohjoispää osoittaa ")
+
+
+def opt_needle_west():
+    return _opt_needle("fy71-opt-west", _NEEDLE + "länteen, magneetin suuntaisesti kohti etelänapaa.", math.pi)
+
+
+def opt_needle_south():
+    return _opt_needle("fy71-opt-south", _NEEDLE + "etelään, suoraan kohti magneetin keskikohtaa.", -math.pi / 2)
+
+
+def opt_needle_north():
+    return _opt_needle("fy71-opt-north", _NEEDLE + "pohjoiseen, suoraan poispäin magneetista.", math.pi / 2)
+
+
+def opt_needle_east():
+    return _opt_needle("fy71-opt-east", _NEEDLE + "itään, kohti magneetin pohjoisnapaa.", 0.0)
+
+
+FIGURES = {"opt-needle-west": opt_needle_west, "opt-needle-south": opt_needle_south, "opt-needle-north": opt_needle_north, "opt-needle-east": opt_needle_east,
+           "hero": hero, "bar-field": bar_field, "cut-magnet": cut_magnet, "domains": domains, "earth-field": earth_field,
            "vector-sum": vector_sum, "inclination": inclination, "scene": scene, "two-magnets": two_magnets,
            "sum-grid": sum_grid, "incl-grid": incl_grid}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-needle-west": "safe: one option of Ennuste 2 (needle pointing west), no verdict",
+    "opt-needle-south": "safe: one option of Ennuste 2 (needle pointing south), no verdict",
+    "opt-needle-north": "safe: one option of Ennuste 2 (needle pointing north), no verdict",
+    "opt-needle-east": "safe: one option of Ennuste 2 (needle pointing east), no verdict",
     "bar-field": "reveals: field lines from N to S and the compass directions around a bar magnet",
     "cut-magnet": "reveals: every piece of a cut magnet has both poles",
     "domains": "reveals: an iron block near a magnet's N pole becomes S at that end",

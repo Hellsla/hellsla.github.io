@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Liikemäärä",
+ "variantit": {
+  "lm-kg": {
+   "tilanne": {
+    "juoksija": "Juoksijan massa on ${{m}}\\,\\text{kg}$ ja nopeus ${{v}}\\,\\text{m/s}$.",
+    "luistelija": "Luistelijan massa on ${{m}}\\,\\text{kg}$ ja nopeus ${{v}}\\,\\text{m/s}$.",
+    "curling": "Jäällä liukuvan curlingkiven massa on ${{m}}\\,\\text{kg}$ ja nopeus ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske liikemäärän suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $v={{v}}\\,\\text{m/s}$. Kysytty: liikemäärä $p$.",
+    "**Periaate.** Liikkuvalla kappaleella on liikemäärä, joka on massan ja nopeuden tulo.",
+    "**Kaava.** $p=mv$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
+    "**Sijoitus.** $p={{m}}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
+    "**Vastaus.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "lm-g": {
+   "tilanne": {
+    "tennis": "Lyödyn tennispallon massa on ${{m}}\\,\\text{g}$ ja nopeus ${{v}}\\,\\text{m/s}$.",
+    "salibandy": "Salibandypallon massa on ${{m}}\\,\\text{g}$ ja nopeus ${{v}}\\,\\text{m/s}$.",
+    "kiekko": "Jääkiekon massa on ${{m}}\\,\\text{g}$ ja nopeus ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske liikemäärän suuruus yksikössä $\\text{kg}\\cdot\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $v={{v}}\\,\\text{m/s}$. Kysytty: liikemäärä $p$.",
+    "**Periaate.** Liikkuvalla kappaleella on liikemäärä, joka on massan ja nopeuden tulo.",
+    "**Kaava.** $p=mv$",
+    "**Muunnokset.** Massa muunnetaan kilogrammoiksi: $m={{m}}\\cdot0{,}001\\,\\text{kg}$.",
+    "**Sijoitus.** $p={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
+    "**Vastaus.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0{,}001\\,\\text{kg}$. Pienen pallon tai kiekon liikemäärä on muutamia $\\text{kg}\\cdot\\text{m/s}$ tai vähemmän."
+   ]
+  },
+  "lm-kmh": {
+   "tilanne": {
+    "pyorailija": "Pyöräilijän ja pyörän yhteinen massa on ${{m}}\\,\\text{kg}$ ja nopeus ${{v}}\\,\\text{km/h}$.",
+    "kelkkailija": "Kelkkailijan ja kelkan yhteinen massa on ${{m}}\\,\\text{kg}$ ja nopeus ${{v}}\\,\\text{km/h}$.",
+    "lautailija": "Lumilautailijan massa on ${{m}}\\,\\text{kg}$ ja nopeus ${{v}}\\,\\text{km/h}$."
+   },
+   "kysymys": "Laske liikemäärän suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $v={{v}}\\,\\text{km/h}$. Kysytty: liikemäärä $p$.",
+    "**Periaate.** Liikkuvalla kappaleella on liikemäärä, joka on massan ja nopeuden tulo.",
+    "**Kaava.** $p=mv$",
+    "**Muunnokset.** Nopeus muunnetaan yksikköön $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
+    "**Sijoitus.** $p={{m}}\\,\\text{kg}\\cdot\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$",
+    "**Vastaus.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{p}{m}\\cdot3{,}6\\approx{{v}}\\,\\text{km/h}$."
+   ]
+  }
+ },
+ "virheet": {
+  "lm-kg-jako": "Massaa ei jaeta nopeudella. Liikemäärä on massan ja nopeuden tulo.",
+  "lm-kg-nelio": "Nopeus ei ole neliössä. Neliö kuuluu liike-energiaan, ei liikemäärään.",
+  "lm-g-ei-kg": "Massa on vielä grammoina. Muunna se kilogrammoiksi: $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
+  "lm-g-jako": "Massaa ei jaeta nopeudella. Liikemäärä on massan ja nopeuden tulo.",
+  "lm-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$ jakamalla luvulla $3{,}6$.",
+  "lm-kmh-kerroin": "Muunnoskerroin on väärin päin. Yksiköstä $\\text{km/h}$ yksikköön $\\text{m/s}$ jaetaan luvulla $3{,}6$."
+ }
+}

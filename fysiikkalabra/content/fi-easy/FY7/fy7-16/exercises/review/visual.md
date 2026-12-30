@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 328f42eda8a13503
+CONTENT-HASH: 8029bfa3331dbba3
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] aligned Kaava blocks — rows with stacked fractions sit tight against the next row (e.g. the dB block); legible, only subtle spacing — optional: a little more row spacing in the shared aligned-block style.
 
 ## Checked
-- fy7-16 captures open-exercises-L3-1280-3 (six-row power chain in Kaava, aligned, nothing clipped) and open-exercises-L2-1280-9 (four-row dB Kaava, equals signs aligned).
-- Delta: the other changed Kaava blocks use the same markup; layout around them survived.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 16-17 (with figure), 16-21.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -20,7 +20,7 @@ def water_sand():
             "tiheämpää kuin vesi.")
     defs(f)
     f.tex(300, 24, r"\text{sama } Q \text{ ja sama } m", "middle")
-    f.line(300, 56, 300, 372, RULE, 2, "6 6")
+    f.line(284, 56, 284, 372, RULE, 2, "6 6")
     for cx, kind in ((192, "water"), (512, "sand")):
         x0, x1 = cx - 77, cx + 78            # vessel outer edges
         f.path(f"M{x0},140 V250 Q{x0},262 {x0 + 12},262 H{x1 - 12} Q{x1},262 {x1},250 V140 Z", GLASS)
@@ -115,8 +115,6 @@ def calorimeter():
         else:
             mx, my = cx - 40, 246
             f.rect(mx - 22, my, 44, 46, COPPER, INK, 2.5, 5)
-            f.block_arrow(mx + 28, my + 23, mx + 84, my + 23, "url(#fy36-heat)", 14, 30, 24)
-            f.tex(mx + 56, my - 10, "Q", "middle", bg=True)
             f.tex(cx, 332, r"T = 24{,}5\,{}^\circ\text{C}", "middle", w=200)
             f.tex(cx, 366, r"\text{sama } T \text{ kaikkialla}", "middle", w=220)
     f.line(12, 394, 588, 394, RULE_LIGHT, 1.5)

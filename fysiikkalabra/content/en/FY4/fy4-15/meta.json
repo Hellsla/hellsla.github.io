@@ -22,5 +22,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-teho": "A power plant's power is calculated from energy and time: $P = \\tfrac{E}{t}$.",
+    "card:fy4-painon-potentiaalienergia": "In hydropower, falling water has potential energy $mgh$.",
+    "card:fy4-liike-energia": "In wind power, the kinetic energy of the wind is $\\tfrac12 mv^2$.",
+    "card:fy1-tiheys": "The mass of flowing water or air follows from density: $m = \\rho V$.",
+    "math:potenssit": "Powers show how a quantity changes when the speed doubles."
+  }
 }

@@ -1,23 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 9d5769fca08bd111
+CONTENT-HASH: 51475b17e2647ff4
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json `simulaatio.text` — the visible lead is about 45 words (CLAUDE.md "Lesson page" 4: at most 30), and at 390 px it stands as a block under the controls — cut it to one sentence ("Kaksi vaunua törmää ilmatyynyradalla. Pylväät näyttävät liikemäärän ja energian.") and leave the rest in `howto`.
-- lesson.md, section Kimmoisa törmäys — "Kun tunnetaan toisen kappaleen nopeus törmäyksen jälkeen, toinen nopeus saadaan liikemäärän säilymislaista. Vertaamalla liike-energioita nähdään, oliko törmäys kimmoisa." is vague, and the student gets no tool for unequal masses in an elastic collision (exp-2 shows the values but the theory never says how to get them) — say plainly that the elastic case with unequal masses is read from the simulation or the data in this chapter, or give the one-line check.
-- lesson.md (Yleinen virhekäsitys), check-3 model, inquiry `virhe` — "pallot olisivat savea" should be "pallot olisivat savesta" or "savipalloja"; "Korotetaan ensimmäinen ehto toiseen potenssiin" is heavy for an S2 reader: "Ensimmäisen ehdon molemmat puolet korotetaan neliöön."
-- Hero figure — the caption/aria say the cue ball has stopped and the red ball is racing, but the capture shows both balls near the same point with only short motion lines; strengthen the contrast (faint trail behind the stopped ball, longer lines behind the red one).
-- pred-2 prompt says "Sitten jousi palauttaa kaiken energian. Siksi liike-energia on … yhtä suuri" — it defines "kimmoisa" fully, which is right, but the pred-3 distractor figures show arrows of equal length for "yhtä nopeasti"; check that the arrow lengths in opt-fast1 and opt-only2 are drawn to scale so the figure itself does not mislead.
+- content/fi-easy/FY4/fy4-10/inquiry.json:306 — "Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\,\text{m/s}$)" reads as if 0,80 m/s were vaunu 1's speed. — "Kevyempi vaunu 2 ($m_2 = 0{,}20\,\text{kg}$) lähtee nopeudella $0{,}80\,\text{m/s}$. Se on suurempi kuin vaunun 1 alkunopeus."
+- content/fi-easy/FY4/fy4-10/meta.json:23 — "eivät muuta liikettä" is imprecise: the condition concerns the total momentum. — "Kun ulkoiset voimat eivät muuta kappaleiden yhteistä liikemäärää, se pysyy samana."
+- content/fi-easy/FY4/fy4-10/lesson.md:40 — two sentences in a row start with "Silloin" and repeat the same point. — "Silloin törmäys on **täysin kimmoton**: liike-energiaa muuttuu muiksi energiamuodoiksi niin paljon kuin mahdollista."
+- assets/sims/fy4/fy4-10 (räjähdys) — the disabled speed slider still reads $v_1 = 0{,}6\,\text{m/s}$, although Koe 3 says the carts start at rest. — Show 0,0 or hide the speed sliders in räjähdys.
 
 ## Checked
-- Path: prerequisites (impulse, energy) retrieved optionally; Newton 3 → conservation derivation precedes the formulas; the opening question is answered only in the theory, after the hook, predictions and experiments.
-- Predictions: three, each wrong option's feedback repairs a named misconception (energy conserved, momentum doubled, direction reversal, heavier moves faster); exp-1/exp-2 vary only m2 with the rest locked, `min` 2, and the data (p constant, Ek 0,029–0,048 J) can refute the predictions.
-- Simulation is a model whose momentum conservation emerges from the buffer forces (not written in); the energy bar with Ek, Ep and Esis makes "where the energy went" visible; the model's simplifications are stated in `model`.
-- Worked example: seven stages, one step each, sign convention and the condition for conservation stated; the reasonableness check includes energy.
-- Figures are legible at 390 px and sit by their paragraphs; colour pairs with labels (F, p, v arrows are named).
-- Etsi virhe and the transfer task (boy and boat) have three progressive hints and feedback for real errors (sign, mass ratio, reference frame); numbers check out (0,025 m/s; 1,0 m/s; 0,15 m/s).
-- Checks: concept (clay ball and Earth, a misconception distractor with "lämmöksi" kept as a wrong option), calculation, explain with observable criteria matching the prompt; exit ticket tests the condition for conservation and the explosion idea.
-- Workload: one lesson (pred-3, exp-3, reflect, kertaus, virhe are optional); no 2D collisions, scope kept.
-- Exercises not judged (own review).
+- Path from the retrieval through predictions and experiments to theory answers the opening question and covers the slot's goals, staying in one dimension.
+- Predictions can be refuted: results come from buffer forces (simulation run for kimmoton and räjähdys; speed sliders disabled in räjähdys).
+- Each wrong option's feedback addresses its misconception; no answer is shown before commitment.
+- Experiments lock the controlled parameters and vary only $m_2$; the conclusion criteria are observable.
+- Figures sit by their paragraphs and are legible at 390 px; option figures carry no answer cue.
+- Worked example has seven stages, symbolic before numbers.
+- Lesson checks and exit ticket test the core idea; the check-2 solution is complete and followable.
+- Core-path workload fits one lesson; extra items are optional.
+- Phone captures viewed (contact sheets 1–3): no clipping seen.

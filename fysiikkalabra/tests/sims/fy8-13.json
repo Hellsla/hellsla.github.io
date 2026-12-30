@@ -158,5 +158,12 @@
   "expected": 1,
   "tol": 0,
   "note": "Tauko stops it"
+ },
+ {
+  "setup": "window.simAdapter.set({r:4});",
+  "expr": "(()=>{const l=window.simState.labels.find(o=>o.s.includes('dot{H}')); return l.x1<=566?1:0})()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at r = 4 m the dose-rate label stays clear of the enlarge button"
  }
 ]

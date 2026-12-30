@@ -22,7 +22,11 @@
       "text": "Kaiutinvahvistimen virtalähteessä on kondensaattori, jonka kapasitanssi on $2200\\,\\mu\\text{F}$ ja jännite $16\\,\\text{V}$. Kuinka paljon energiaa kondensaattoriin on varastoitunut? Vastaa jouleina.",
       "answer": 0.2816,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.5632, "feedback": "Jännite kasvaa latauksessa nollasta. Minkä muotoinen alue on jännitteen ja varauksen kuvaajan alla?"},
+        {"value": 0.0176, "feedback": "Energian kaavassa jännite on potenssissa kaksi. Muistitko neliön?"}
+      ]
     },
     {
       "id": "fy6-13-L1-04",
@@ -40,7 +44,10 @@
       "figure": "fy6-13/ex-qu",
       "answer": 360,
       "unit": "µJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 720, "feedback": "Jännite kasvaa latauksessa nollasta. Katso alueen muotoa kuvaajan alla."}
+      ]
     },
     {
       "id": "fy6-13-L1-06",
@@ -112,7 +119,11 @@
       ],
       "answer": 144,
       "unit": "mJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 72, "feedback": "Energia riippuu jännitteen neliöstä. Laske energia erikseen alussa ja lopussa."},
+        {"value": 162, "feedback": "Tämä on lopun arvo. Kysytään muutosta."}
+      ]
     },
     {
       "id": "fy6-13-L1-09",
@@ -168,7 +179,7 @@
     {
       "id": "fy6-13-L1-11",
       "level": 1,
-      "text": "Kameran salamavalossa on kondensaattori, jonka kapasitanssi on noin $100\\,\\mu\\text{F}$. Se ladataan noin $300\\,\\text{V}$:n jännitteeseen. Arvioi ensin päässä, kuinka suuri energia kondensaattoriin varastoituu. Valitse sopiva suuruusluokka. Jos luvun kerroin on alle $3$, suuruusluokka pyöristyy alaspäin, muuten ylöspäin (esimerkiksi $4{,}5$ antaa $10^{1}$).",
+      "text": "Kameran salamavalossa on kondensaattori, jonka kapasitanssi on noin $100\\,\\mu\\text{F}$. Se ladataan noin $300\\,\\text{V}$:n jännitteeseen. Arvioi ensin päässä, kuinka suuri energia kondensaattoriin varastoituu. Valitse sopiva suuruusluokka. Jos luvun kerroin on alle $3$, suuruusluokka pyöristyy alaspäin, muuten ylöspäin.",
       "kind": [
         "model",
         "reasoning"
@@ -183,7 +194,7 @@
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
-          "feedback": "Virhe: $100\\,\\mu\\text{F}$ muunnettiin väärin, $10^{-5}\\,\\text{F}$ eikä $10^{-4}\\,\\text{F}$. Se on kymmenen kertaa liian pieni. Silloin $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2$ eli $0{,}45\\,\\text{J}$. Muista, että $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$. Siksi $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
+          "feedback": "Jos sait $4{,}5\\,\\text{J}$, lasku on oikein. Kerroin $4{,}5$ on kuitenkin yli $3$, joten suuruusluokka on $10^{1}\\,\\text{J}$. Jos sait $0{,}45\\,\\text{J}$, muunsit kapasitanssin väärin: $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
         },
         {
           "text": "$10^{1}\\,\\text{J}$",
@@ -222,7 +233,11 @@
       "text": "Sydäniskurin kondensaattoriin varastoidaan ennen iskua energiaa $200\\,\\text{J}$, kun sen jännite on $2{,}0\\,\\text{kV}$. Mikä on kondensaattorin kapasitanssi? Vastaa mikrofaradeina.",
       "answer": 100,
       "unit": "µF",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 50, "feedback": "Jännite kasvaa latauksessa nollasta. Minkä muotoinen alue on jännitteen ja varauksen kuvaajan alla?"},
+        {"value": 200000, "feedback": "Energian kaavassa jännite on potenssissa kaksi. Muistitko neliön?"}
+      ]
     },
     {
       "id": "fy6-13-L2-04",
@@ -230,7 +245,11 @@
       "text": "Superkondensaattorin kapasitanssi on $10\\,\\text{F}$, ja se on ladattu suurimpaan sallittuun jännitteeseensä $2{,}7\\,\\text{V}$. Sillä käytetään LED-valaisinta, jonka teho on $0{,}50\\,\\text{W}$. Oleta, että teho pysyy vakiona. Oleta myös, että kondensaattorin koko energia saadaan käyttöön. Kuinka kauan valaisin palaa? Vastaa sekunteina.",
       "answer": 72.9,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 145.8, "feedback": "Jännite kasvaa latauksessa nollasta. Minkä muotoinen alue on jännitteen ja varauksen kuvaajan alla?"},
+        {"value": 27, "feedback": "Energian kaavassa jännite on potenssissa kaksi. Muistitko neliön?"}
+      ]
     },
     {
       "id": "fy6-13-L2-05",
@@ -358,7 +377,10 @@
       ],
       "answer": 63.4,
       "unit": "mJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 127, "feedback": "Sait saman tuloksen kuin oppilas. Missä hänen virheensä on? Laske uudelleen."}
+      ]
     },
     {
       "id": "fy6-13-L2-08",
@@ -367,7 +389,11 @@
       "figure": "fy6-13/ex-qu2",
       "answer": 367.5,
       "unit": "µJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 735, "feedback": "Jännite kasvaa latauksessa nollasta. Katso alueen muotoa kuvaajan alla."},
+        {"value": 420, "feedback": "Lue varaus kysytyn jännitteen kohdalta. Älä lue sitä suoran päästä."}
+      ]
     },
     {
       "id": "fy6-13-L2-09",
@@ -380,7 +406,10 @@
       ],
       "answer": 72,
       "unit": "mJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 144, "feedback": "Jännite kasvaa latauksessa nollasta. Minkä muotoinen alue on jännitteen ja varauksen kuvaajan alla?"}
+      ]
     }
   ],
   "level3": [
@@ -390,7 +419,11 @@
       "text": "Ilmaeristeinen levykondensaattori, jonka kapasitanssi on $120\\,\\text{pF}$, ladataan $500\\,\\text{V}$:n jännitteeseen. Sen jälkeen lähde irrotetaan. Sitten levyt vedetään kaksi kertaa niin kauas toisistaan. Kuinka paljon kondensaattorin energia kasvaa? Vastaa mikrojouleina.",
       "answer": 15,
       "unit": "µJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 30, "feedback": "Tämä on lopun arvo. Kysytään muutosta."},
+        {"value": -7.5, "feedback": "Lähde on irti. Pysyykö jännite vai varaus samana?"}
+      ]
     },
     {
       "id": "fy6-13-L3-02",
@@ -398,7 +431,10 @@
       "text": "Ilmaeristeinen kondensaattori, jonka kapasitanssi on $220\\,\\text{pF}$, on kytketty $1{,}5\\,\\text{kV}$:n jännitelähteeseen. Levyjen väli täytetään lasilevyllä, jonka suhteellinen permittiivisyys on $5{,}6$. Lähde pysyy koko ajan kytkettynä. Kuinka suuri varaus lähteestä siirtyy kondensaattoriin lisää? Vastaa mikrocoulombeina.",
       "answer": 1.518,
       "unit": "µC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.848, "feedback": "Tämä on koko varaus lopussa. Kuinka paljon varausta oli jo ennen?"}
+      ]
     },
     {
       "id": "fy6-13-L3-03",
@@ -420,6 +456,9 @@
       "answer": 48.6,
       "unit": "kW",
       "tolerance": 0.05,
+      "mistakes": [
+        {"value": 97.2, "feedback": "Jännite kasvaa latauksessa nollasta. Minkä muotoinen alue on jännitteen ja varauksen kuvaajan alla?"}
+      ],
       "data": {
         "caption": "Kondensaattorin jännite vakiovirtalatauksessa",
         "columns": [

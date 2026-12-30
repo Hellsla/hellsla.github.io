@@ -23,7 +23,7 @@ a["fy6-15-L2-04"] = 10e-3 * 1.5e3                          # I below 10 mA throu
 P10 = 0.50 * 10 ** 2                                       # wires 0,50 Ohm at the design current 10 A: 50 W
 P22 = 0.50 * 22 ** 2                                       # at 22 A behind a 25 A fuse: 242 W
 a["fy6-15-L3-01"] = P22 / P10                              # (22 : 10)^2 = 4,84 times
-a["fy6-15-L3-02"] = U / (1.5e3 + 100e3) * 1e3              # body 1,5 kOhm + shoes and floor 100 kOhm in series: 2,27 mA
+a["fy6-15-L3-02"] = U / (1.5e3 + 30e3) * 1e3               # body 1,5 kOhm + shoes and floor 30 kOhm in series: 7,30 mA (without the body 7,67 mA)
 # figure fy6-15/ex-askel: V(r) = 1200 V·m / r; feet at 2,0 m and 3,0 m read 600 V and 400 V on gridlines
 U_step = 1200 / 2.0 - 1200 / 3.0                           # step voltage 200 V
 a["fy6-15-L3-03"] = U_step / 4.0e3 * 1e3                   # foot to foot 4,0 kOhm: I = 200 V : 4,0 kOhm = 50 mA

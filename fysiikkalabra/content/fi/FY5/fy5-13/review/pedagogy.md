@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 2bf2f4310644d079
+CONTENT-HASH: 5564a6e61f2b3182
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-2, 150 Hz -vaihtoehdon palaute — "Ominaistaajuudet ovat perustaajuuden kokonaislukukertoja, ... joten ... parittomia kertoja" on sekava, koska kokonaislukukerrat ja parittomat kerrat sotketaan — kirjoita: "Suljetun putken ominaistaajuudet ovat perustaajuuden parittomia kertoja, koska putkeen mahtuu pariton määrä neljänneksiä; puolitoistakertainen ei ole niiden joukossa."
-- lesson.md:115 ja hero-kuvan aria-label — "näppätty"/"näpätty" ei ole vakiintunut sana, ja tekstissä on myös "näppäilty" — käytä yhtenäisesti "näppäilty kitaran kieli".
-- inquiry.json `virhe`, senttimetrivaihtoehto on heikko harhauttaja, koska yksikkömuunnos ei ole tässä uskottava virhe — korvaa se todennäköisemmällä virheellä, esim. "pituus pitää jakaa kahdella, koska putken toinen pää on kiinni".
-- Simulaatio 1280 px (fy5-13-lab-1280.png) — kielikuvan oikea puoli on tyhjää, ja kieli jää pieneksi, joten solmujen ja kupujen S/K-merkit on vaikea lukea matalalla taajuudella — suurenna kuvaa tai keskitä kieli.
-- Koe 1 -ohje antaa taajuusalueen 50–320 Hz ja vihjaa jo huippujen etsimiseen; ennusteen 150 Hz -kohta tulee silti testattua, joten ei estä, mutta "yksi taajuus kahden huipun välistä" voisi olla opiskelijan oma valinta.
+- content/fi/FY5/fy5-13/inquiry.json:176 — Koe 2, which tests ennuste 2 and gates the Johtopäätös, is folded with the conclusion under the closed "Lisää tutkittavaa"; a student can easily skip both — add `"core": true` to `koe-2` so it stays in view.
+- content/fi/FY5/fy5-13/inquiry.json:108 — the 150 Hz feedback is muddled ("kokonaislukukertoja ... joten ... parittomia kertoja") — "Putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä, joten ominaistaajuudet ovat perustaajuuden parittomia kertoja: $100\,\text{Hz}$, $300\,\text{Hz}$, $500\,\text{Hz}$."
+- content/fi/FY5/fy5-13/inquiry.json:81 — the feedback does not answer "if only the driving is stronger", and the sim cannot vary drive amplitude — add "Voimakkaampi heilutus kasvattaisi poikkeamaa kaikilla taajuuksilla samassa suhteessa, eikä huippujen paikka muuttuisi."
+- content/fi/FY5/fy5-13/inquiry.json:76 — "puolet suurempi" can be read as double — "Taajuudella $150\,\text{Hz}$, joka on puolitoistakertainen."
+- assets/sims/fy5/fy5-13/sim.js — at 390 px the vibrator is cut at the left edge and the $0{,}60\,\text{m}$ string fills only about a third of the width, so at three loops the S/K letters drop out (node dots remain) — fit the drawing to the canvas with a small left margin.
 
 ## Checked
-- Polku: hook (hyppynaru) -> kertaus -> kaksi ennustetta -> sim -> kokeet -> johtopäätös -> teoria -> esimerkki -> tehtävät -> tarkistukset -> lähtölippu; avauskysymys (miksi sävel nousee) vastataan teoriassa ja tarkistus-3:ssa.
-- Ennusteet ovat perusteltavissa ($v=f\lambda$) ja koe 1 ja koe 2 voivat kumota ne (150 Hz ja 200/400 Hz antavat noin 1 mm); ominaistaajuuksia ei syötetä malliin.
-- Muuttujien kontrolli: koe 1 lukitsee L:n ja v:n, koe 2 tilan ja L:n; vain f vaihtuu; koe 3 valinnainen vertailu.
-- Palautteet korjaavat virhekäsityksen (λ = L, suljetun putken 2f1) eivätkä vain toista vastausta; ennustepalaute avautuu vasta kokeen jälkeen.
-- Kuvat (superpositio, solmut, kieli, putket) ovat selkeitä, värit eivät ole ainoa tieto, ja kuvaukset eivät paljasta vastausta; tarkistus-1:n vaihtoehtokuvat ovat tarpeen vastaamiseen.
-- Esimerkki on porrastettu (7 vaihetta), ei toista tehtäviä; ratkaisut seurattavissa; siirto (didgeridoo) kolmella vihjeellä ja todellisilla virheillä.
-- Tarkista: käsite- ja laskutehtävä sekä selitys, jonka kriteerit ovat havaittavia; lähtölippu testaa ydinideaa (solmut/kuvut, avoin vs. suljettu).
-- Suomi: termit vastaavat sanastoa; kielioppivirheitä ei löytynyt.
-- Puhelin 390 px: sim, kuvaaja ja lukemat selkeät, ei leikkautumista; työmäärä sopii yhteen oppituntiin.
-- Tehtäväsarjaa ei arvioitu (arvioitu erikseen).
+- Path: retrieval, two predictions, resonance search, theory, staged example (seven stages), transfer, checks; prerequisites suffice, the opening question is answered, slot goals only.
+- Both predictions can be refuted: peaks emerge at 100/200/300 Hz (string) and 100/300/500 Hz (closed pipe).
+- Sim moved at 390 px (string 200/300 Hz, pipes): readout, nodes and graph make sense; variables locked per experiment.
+- No answer shown before commitment (beige option highlight in captures is hover).
+- Theory figures sit beside or under their text and are legible; pipe figure names air displacement.
+- Käsitetehtävä distractors are real misconceptions with repairing feedback and distinct figures.
+- Exit ticket tests nodes/antinodes and open versus closed pipe.
+- Didgeridoo and pipe-wavelength solutions are complete; hints progressive.
+- Workload fits one lesson (Koe 3, reflect, error item optional).
+- Exercises not judged (reviewed apart).

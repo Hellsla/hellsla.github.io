@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9225593630da67d3
+CONTENT-HASH: aa5029d0537dcf91
 
 ## Blocking
 
 ## Polish
-- lesson.md:163 — $A$ is the fitted count, background removed, in the 10 s window that starts at $t = 0$. Writing "jakson alkaessa" would make that exact.
-- inquiry.json:443 (`tarkistus-3` model) — "pudonnut nollaan" → "käytännössä nollaan", so it matches "käytännössä kaikki hajonneet" in the same answer.
-- lesson-answers.py `ex-factor` comment says 0,17750; the value is 0,17754, as lesson.md shows. Only the comment is wrong.
+- lesson.md:287 (Tulos) — the reason for three figures does not mention 550 MBq, whose trailing zero is ambiguous — say that it is read with three figures (carried).
 
 ## Checked
-- Last round's blocking item is fixed: `simulaatio.calc` now says "jokainen vielä hajoamaton ydin … oli se säilynyt kuinka kauan tahansa".
-- I recomputed everything in one script with my own formulas. Worked example: (1/2)^2,4938 = 0,17754, so 97,6 MBq. Tc-99m: λ = 3,20·10⁻⁵ 1/s. Etsi virhe: 4,33·10¹⁰ vs 6,24·10¹⁰, 31 %. tarkistus-3: 43 900×, 1459 half-lives, 97,7 % of the Cs left. Ba-137m: 151,9 s vs 153,1 s (−0,8 %). Exit ticket: 1/8. Hook: 740/370/185.
-- Pa-234m: my own least-squares fit of the task table gives C = 0,010127 1/s, A = 376,6, B = 5,54, so T½ = 68,4 s. The mistake values are right: 98,7 (1/C), 71,8 (fit without B), 0,0101 (C itself), 69,5 (the literature value, outside the 1 % tolerance).
-- I ran the sim's mulberry32 code in Node. koe-1 series 1 gives 1600/792/399/208. koe-2 gives 7, 12, 13, 7, 10. koe-3 gives 792, 800, 783, 815, 805 (0,489–0,509). These match the predictions' feedback, the model answer and lesson-answers.py.
-- Sim: the new graphics leave the physics unchanged (τ = −T½/ln 2·ln u, N counts τ > t; the dashed curve is N₀(1/2)^(t/T½)). The T½ and N₀/2 guides sit at the right place in the 1280 px shot. simState gives N and frac. Each experiment locks everything except the parameter it varies. The model box states the limits: no detector, no background, stable daughter.
-- Figures: decay-curve pixels hit 1/2, 1/4 and 1/8 exactly. The ydin image has 100/53/29 orange components by pixel count, which fits N = 100/52/28 with one stray each. The Ba points and B line match. The activity graph shows 720 kBq, 5,0 h, 180 kBq at 10 h.
-- Every choice item has exactly one correct option, and every distractor's feedback gives the right physics.
-- The half-life table matches NuDat 3 after rounding, and the I-131 rounding is explained. Scope: FY8 decay law, λ, A = λN, fitting (TVT).
-- Hash 9225593630da67d3 at the start and the end.
+- Round: 2, full review of the packet; both round 1 topics (decay sentence, scatter of the fit) are corrected.
+- Decay sentence: alpha and beta change the nuclide, gamma only the energy state: right for Tc-99m and Ba-137m.
+- Scatter claim "several per cent": my 1000 simulated series give a standard deviation of 6,8 % in the half-life, 21 % within 2 %. Right.
+- Own fit of the table: A 376,6, C 0,01013 1/s, B 5,54, half-life 68,4 s, 1/C 98,7 s, difference 1,6 %.
+- avoin-1, both tables: all 20 counts, ranges and largest deviations match my own run of the generator.
+- koe-1–3 values from the same run: 1600/792/399/208; 7, 12, 13, 7, 10; 792–815. Locks isolate the varied parameter.
+- Recomputed: 97,6 MBq, 19,7 d, 3,20e-5 1/s, 6,2e10 and 31 %, 15,5 h (10,8; 36,1; 10,0), 44 000, 1460, 97,7 %, 1,0e22.
+- sim.js read: age-independent lifetimes, N(t) and the dashed law right; assumptions stated.
+- One correct option in every choice; feedback, model answers and exit ticket agree with the theory.
+- Hash the same at the start and at the end.

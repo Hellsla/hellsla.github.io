@@ -97,7 +97,7 @@ new p5((p) => {
     { const g = cv.createRadialGradient(G.cx - 2.5 * s, G.cy - 2.5 * s, 0.5 * s, G.cx, G.cy, 8 * s); g.addColorStop(0, rgb(lite(METAL, 0.65))); g.addColorStop(1, rgb(dark(METAL, 0.12))); cv.fillStyle = g; }
     p.circle(G.cx, G.cy, 16 * s);
     // the pointer swings with the beam
-    p.stroke(...PROT); p.strokeWeight(3 * s); p.line(G.cx, G.cy + 8 * s, G.cx - 70 * s * Math.sin(tilt), G.cy + 70 * s * Math.cos(tilt));
+    p.stroke(...PROT); p.strokeWeight(3 * s); p.line(G.cx, G.cy + 8 * s, G.cx + 70 * s * Math.sin(tilt), G.cy + 70 * s * Math.cos(tilt));
     for (const E of [L, R]) {
       const py = E.y + G.drop;
       p.stroke(...INKC); p.strokeWeight(1.5 * s);

@@ -97,6 +97,7 @@
     } catch (e) { throw fail('palautus_open_failed'); }
   };
 
+  window.flKaikki = { save };                                  // the delete panel offers the same file (poista.js)
   const status = document.createElement('p'); status.className = 'pad-status palautus-status'; status.setAttribute('aria-live', 'polite');
   const say = (t, state) => { status.textContent = t; if (state) status.dataset.state = state; else delete status.dataset.state; };
   let busy = false;

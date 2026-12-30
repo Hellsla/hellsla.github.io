@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Törmäys, jossa kappaleet jäävät kiinni",
+ "variantit": {
+  "tk-ms": {
+   "tilanne": {
+    "ratapiha": "Ratapihalla tavaravaunun massa on ${{m1}}\\,\\text{t}$ ja nopeus ${{v1}}\\,\\text{m/s}$. Se törmää paikallaan olevaan vaunuun, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut jäävät kiinni toisiinsa.",
+    "satama": "Sataman raiteella tavaravaunun massa on ${{m1}}\\,\\text{t}$ ja nopeus ${{v1}}\\,\\text{m/s}$. Se törmää paikallaan olevaan vaunuun, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut jäävät kiinni toisiinsa.",
+    "tehdas": "Tehtaan raiteella tavaravaunun massa on ${{m1}}\\,\\text{t}$ ja nopeus ${{v1}}\\,\\text{m/s}$. Se törmää paikallaan olevaan vaunuun, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut jäävät kiinni toisiinsa."
+   },
+   "kysymys": "Laske vaunujen yhteinen nopeus törmäyksen jälkeen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{t}$, $m_2={{m2}}\\,\\text{t}$, $v_1={{v1}}\\,\\text{m/s}$. Kysytty: yhteinen nopeus $u$.",
+    "**Periaate.** Törmäys on lyhyt. Siksi kappaleiden yhteinen liikemäärä säilyy. Törmäyksen jälkeen kappaleet liikkuvat yhdessä, kiinni toisissaan.",
+    "**Kaava.** $m_1v_1=(m_1+m_2)\\,u$, josta $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Muunnokset.** Ei tarvita: yksikkö $\\text{t}$ (tonni) supistuu pois jakolaskussa.",
+    "**Laskeminen.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
+    "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$. Sama liikemäärä jakautuu nyt suuremmalle massalle."
+   ],
+   "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua. Oikea vaunu on paikallaan."
+  },
+  "tk-kmh": {
+   "tilanne": {
+    "ratapiha": "Ratapihalla tavaravaunun massa on ${{m1}}\\,\\text{t}$ ja nopeus ${{v1}}\\,\\text{km/h}$. Se törmää paikallaan olevaan vaunuun, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut jäävät kiinni toisiinsa.",
+    "satama": "Sataman raiteella tavaravaunun massa on ${{m1}}\\,\\text{t}$ ja nopeus ${{v1}}\\,\\text{km/h}$. Se törmää paikallaan olevaan vaunuun, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut jäävät kiinni toisiinsa.",
+    "tehdas": "Tehtaan raiteella tavaravaunun massa on ${{m1}}\\,\\text{t}$ ja nopeus ${{v1}}\\,\\text{km/h}$. Se törmää paikallaan olevaan vaunuun, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut jäävät kiinni toisiinsa."
+   },
+   "kysymys": "Laske vaunujen yhteinen nopeus törmäyksen jälkeen. Anna vastaus yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{t}$, $m_2={{m2}}\\,\\text{t}$, $v_1={{v1}}\\,\\text{km/h}$. Kysytty: yhteinen nopeus $u$.",
+    "**Periaate.** Törmäys on lyhyt. Siksi kappaleiden yhteinen liikemäärä säilyy. Törmäyksen jälkeen kappaleet liikkuvat yhdessä, kiinni toisissaan.",
+    "**Kaava.** $m_1v_1=(m_1+m_2)\\,u$, josta $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Muunnokset.** Muunna nopeus yksikköön $\\text{m/s}$: $v_1=\\dfrac{ {{v1}} }{3{,}6}\\,\\text{m/s}$.",
+    "**Laskeminen.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot\\frac{ {{v1}} }{3{,}6}\\,\\text{m/s} }{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
+    "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$. Sama liikemäärä jakautuu nyt suuremmalle massalle."
+   ],
+   "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua. Oikea vaunu on paikallaan."
+  },
+  "tk-kg": {
+   "tilanne": {
+    "luistelijat": "Luistelijan massa on ${{m1}}\\,\\text{kg}$ ja nopeus ${{v1}}\\,\\text{m/s}$. Hän liukuu toisen luistelijan luo. Toinen seisoo paikallaan, ja hänen massansa on ${{m2}}\\,\\text{kg}$. He tarttuvat toisiinsa.",
+    "vaunut": "Kokeessa pienen vaunun massa on ${{m1}}\\,\\text{kg}$ ja nopeus ${{v1}}\\,\\text{m/s}$. Se törmää paikallaan olevaan vaunuun, jonka massa on ${{m2}}\\,\\text{kg}$. Vaunut jäävät kiinni toisiinsa.",
+    "pulkat": "Pulkan ja kuorman massa on ${{m1}}\\,\\text{kg}$ ja nopeus ${{v1}}\\,\\text{m/s}$. Pulkka liukuu jäällä. Se törmää paikallaan olevaan pulkkaan, jonka massa on ${{m2}}\\,\\text{kg}$. Pulkat jäävät kiinni toisiinsa."
+   },
+   "kysymys": "Laske yhteinen nopeus törmäyksen jälkeen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $v_1={{v1}}\\,\\text{m/s}$. Kysytty: yhteinen nopeus $u$.",
+    "**Periaate.** Törmäys on lyhyt. Siksi kappaleiden yhteinen liikemäärä säilyy. Törmäyksen jälkeen kappaleet liikkuvat yhdessä, kiinni toisissaan.",
+    "**Kaava.** $m_1v_1=(m_1+m_2)\\,u$, josta $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
+    "**Laskeminen.** $u=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg}}$",
+    "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$. Sama liikemäärä jakautuu nyt suuremmalle massalle."
+   ]
+  }
+ },
+ "virheet": {
+  "tk-ms-vain-m2": "Jakajasta puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
+  "tk-ms-vaara-massa": "Väärä massa on osoittajassa. Alussa vain liikkuvalla kappaleella on liikemäärä.",
+  "tk-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$: jaa luvulla $3{,}6$.",
+  "tk-kmh-vain-m2": "Jakajasta puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
+  "tk-kg-vain-m2": "Jakajasta puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
+  "tk-kg-vaara-massa": "Väärä massa on osoittajassa. Alussa vain liikkuvalla kappaleella on liikemäärä."
+ }
+}

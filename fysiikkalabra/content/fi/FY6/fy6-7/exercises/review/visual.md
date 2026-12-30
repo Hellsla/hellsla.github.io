@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0508d90b39a449f8
+CONTENT-HASH: 674b704c892d27ed
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- fy6-7-open-exercises-L2-1280-12/13/14: question with "täydellä teholla", choices, reasons, solution, Vastaus/Perustelu, kinetic-energy comparison.
-- Delta: wording of the new exercise, Vastaus/Perustelu line and feedback texts checked in the captures.
-- No clipping or overflow; layout checks green in the packet.
+- Delta. Card 7-9 (fy6-7-L1-09): new sentence "Energia on siis kuusi sadasosaa kilowattitunnista" is correct Finnish; choices and model answer intact.
+- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -16,5 +16,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-snellin-laki": "Snell's law $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; angles are measured from the normal.",
+    "card:fy7-taitekerroin": "The speed of light in a material is $v = \\tfrac cn$."
+  }
 }

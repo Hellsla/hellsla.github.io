@@ -7,7 +7,10 @@
       "text": "Ovikellon muuntajan ensiökäämissä on $1200$ kierrosta ja toisiokäämissä $60$ kierrosta. Ensiökäämi kytketään verkkojännitteeseen $230\\,\\text{V}$. Kuinka suuri on toisiojännite? Muuntaja oletetaan ideaaliseksi.",
       "answer": 11.5,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4600, "feedback": "Muuntosuhde on väärin päin. Kummassa käämissä on enemmän kierroksia? Kumpi jännite on suurempi?"}
+      ]
     },
     {
       "id": "fy7-8-L1-02",
@@ -15,7 +18,10 @@
       "text": "Puutarhavalaisimen ideaalinen muuntaja laskee verkkojännitteen $230\\,\\text{V}$ jännitteeksi $8{,}00\\,\\text{V}$. Toisiokäämissä on $40$ kierrosta. Kuinka monta kierrosta ensiökäämissä on?",
       "answer": 1150.0,
       "unit": "kierrosta",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.391, "feedback": "Muuntosuhde on väärin päin. Kummassa käämissä on enemmän kierroksia? Kumpi jännite on suurempi?"}
+      ]
     },
     {
       "id": "fy7-8-L1-03",
@@ -23,7 +29,10 @@
       "text": "Asuinalueen muuntamo laskee jakeluverkon jännitteen $20\\,\\text{kV}$ jännitteeksi $400\\,\\text{V}$. Pienjänniteverkkoon lähtevä virta on $250\\,\\text{A}$. Kuinka suuri virta kulkee muuntajan ensiökäämissä? Muuntaja oletetaan ideaaliseksi.",
       "answer": 5.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12500, "feedback": "Virtojen suhde on väärin päin. Teho säilyy. Kummalla puolella virta on suurempi?"}
+      ]
     },
     {
       "id": "fy7-8-L1-04",
@@ -31,7 +40,10 @@
       "text": "Jakelujohdon johtimien yhteinen resistanssi on $2{,}5\\,\\Omega$. Johdossa kulkee $120\\,\\text{A}$:n virta. Kuinka suuri teho johdossa muuttuu sisäenergiaksi? Anna vastaus kilowatteina.",
       "answer": 36.0,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3, "feedback": "Laskit jännitehäviön. Kysytään tehoa. Mitä vielä puuttuu?"}
+      ]
     },
     {
       "id": "fy7-8-L1-05",
@@ -39,7 +51,11 @@
       "text": "Kantaverkon $400\\,\\text{kV}$:n johto on kolmivaiheinen. Sen jokaisessa vaihejohtimessa kulkee $800\\,\\text{A}$:n virta. Jännite $400\\,\\text{kV}$ on vaihejohtimien välinen pääjännite, ja tehokerroin on $1$. Kuinka suurta tehoa johto siirtää? Anna vastaus megawatteina.",
       "answer": 554.2563,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 320, "feedback": "Tämä on kolmivaiheinen johto. Tarkista tehon kaava."},
+        {"value": 960, "feedback": "$400\\,\\text{kV}$ on pääjännite. Tarkista kolmivaihetehon kaava."}
+      ]
     },
     {
       "id": "fy7-8-L1-06",
@@ -82,7 +98,11 @@
       ],
       "answer": 210.0,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 420, "feedback": "Häviöteho ei puolitu. Miten häviöteho riippuu virrasta?"},
+        {"value": 3360, "feedback": "Häviö kasvoi. Kasvaako vai pieneneekö virta, kun jännite nousee?"}
+      ]
     },
     {
       "id": "fy7-8-L1-08",
@@ -104,7 +124,10 @@
       "text": "Vesivoimala siirtää tehon $50\\,\\text{MW}$ jännitteellä $110\\,\\text{kV}$ sähköasemalle. Johtimien yhteinen resistanssi on $4{,}0\\,\\Omega$. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka suuri teho johdossa muuttuu sisäenergiaksi? Anna vastaus kilowatteina.",
       "answer": 826.4463,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3025000, "feedback": "Käytit siirtojännitettä väärin. Se ei ole johdon jännitehäviö. Mikä on sama koko johdossa?"}
+      ]
     },
     {
       "id": "fy7-8-L2-02",
@@ -112,7 +135,10 @@
       "text": "Puhelin latautuu jännitteellä $5{,}0\\,\\text{V}$ ja virralla $2{,}0\\,\\text{A}$. Oletetaan, että laturissa on ideaalinen muuntaja, joka laskee verkkojännitteen $230\\,\\text{V}$ suoraan latausjännitteeksi. Kuinka suuri virta kulkee muuntajan ensiökäämissä? Anna vastaus milliampeereina.",
       "answer": 43.4783,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 92000, "feedback": "Virtojen suhde on väärin päin. Teho säilyy. Kummalla puolella virta on suurempi?"}
+      ]
     },
     {
       "id": "fy7-8-L2-03",
@@ -129,7 +155,7 @@
       "figure": "fy7-8/loss-current",
       "answer": 0.8,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.05
     },
     {
       "id": "fy7-8-L2-05",
@@ -231,7 +257,11 @@
       ],
       "answer": 0.2,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "Virtojen suhde on väärin päin. Teho säilyy. Kummalla puolella virta on suurempi?"},
+        {"value": 2, "feedback": "Tämä on tehtävän väärä päätelmä. Voiko muuntaja antaa enemmän tehoa kuin se saa?"}
+      ]
     },
     {
       "id": "fy7-8-L2-08",
@@ -268,7 +298,7 @@
       "level": 2,
       "text": "Tässä on siirtojohdon malli. Voimalaitos siirtää johtoa pitkin tehon $200\\,\\text{MW}$. Kuvaajassa on sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta. Osuus on siirtojännitteen funktio. Käytä yksinkertaistettua kaksijohtimista mallia. Määritä johtimien yhteenlaskettu resistanssi $R$. Lue tarvittava osuus kuvaajan käyrältä.",
       "figure": "fy7-8/loss-graph-curve",
-      "answer": 6.0,
+      "answer": 4.0,
       "unit": "Ω",
       "tolerance": 0.05
     },
@@ -283,7 +313,11 @@
       "text": "Aineisto: <a href=\"https://www.fingrid.fi/kantaverkko/kehittaminen/suomen-sahkojarjestelma/\" target=\"_blank\" rel=\"noopener\">Fingrid – Suomen sähköjärjestelmä</a> (luettu 16. marraskuuta 2026)\n\nMiksi sähköä siirretään suurella jännitteellä? Tutustu Fingridin sivuun. Sivu kertoo Suomen kantaverkosta ja sen jännitetasoista. Kantaverkko on verkko, joka siirtää sähköä pitkiä matkoja.\n\na) Selvitä aineistosta, mitä jännitetasoja kantaverkon voimajohdoissa käytetään. Selvitä myös, kuinka monta kilometriä kunkin jännitetason voimajohtoa on ja millä jännitetasoilla jakeluverkot toimivat. Jakeluverkko vie sähkön käyttäjille. Kuinka moninkertainen kantaverkon suurin jännite on jakeluverkkojen pienimpään jännitteeseen verrattuna?\n\nb) Tarkastellaan yksinkertaistettua kolmivaiheista sähkönsiirtoa. Siirrettävä pätöteho on $200\\,\\text{MW}$, ja tehokerroin on $1$. Laske vaihejohtimen sähkövirta, kun pääjännite on $110\\,\\text{kV}$ ja kun se on $400\\,\\text{kV}$. Käytä yhtälöä $P = \\sqrt{3}\\,UI\\cos\\varphi$.\n\nc) Oletetaan, että jokaisen vaihejohtimen resistanssi on kummallakin jännitteellä $4{,}0\\,\\Omega$. Laske siirtohäviöiden teho eli häviöteho molemmilla jännitteillä. Käytä yhtälöä $P_\\text{h} = 3RI^2$.\n\nd) Vertaile kohtien b) ja c) tuloksia. Selitä niiden avulla, miksi suuri siirtojännite pienentää tehohäviöitä, jotka johtuvat johtimien resistanssista. Arvioi lisäksi kahta mallin yksinkertaistusta. Miten ne vaikuttavat tulokseen?\n\nKirjoita laatikkoon kohdan c) häviöteho megawatteina, kun pääjännite on $110\\,\\text{kV}$.",
       "answer": 13.2231,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39.67, "feedback": "Tarkista virta. Käytä tehtävän tehon kaavaa."},
+        {"value": 4.408, "feedback": "Laskit yhden johtimen häviön. Montako vaihejohdinta on?"}
+      ]
     }
   ],
   "level3": [
@@ -293,7 +327,10 @@
       "text": "Voimalaitoksen generaattori tuottaa tehon $150\\,\\text{MW}$ jännitteellä $20\\,\\text{kV}$. Ideaalinen muuntaja nostaa jännitteen $400\\,\\text{kV}$:iin. Sähkö siirretään johtoa pitkin, jonka johtimien yhteinen resistanssi on $8{,}0\\,\\Omega$. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka monta prosenttia tehosta muuttuu johdossa sisäenergiaksi?",
       "answer": 0.75,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 300, "feedback": "Käytit generaattorin jännitettä. Millä jännitteellä sähkö kulkee johdossa?"}
+      ]
     },
     {
       "id": "fy7-8-L3-02",
@@ -309,7 +346,10 @@
       "text": "Vanha $220\\,\\text{kV}$:n voimajohto muutetaan $400\\,\\text{kV}$:n johdoksi. Johtimet ja niiden resistanssi pysyvät samoina. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka moninkertainen teho samaa johtoa voidaan siirtää, kun häviöteho on edelleen yhtä suuri osuus siirrettävästä tehosta kuin ennen?",
       "answer": 3.3058,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.818, "feedback": "Oletit, että teho kasvaa samassa suhteessa jännitteen kanssa. Miten häviön osuus riippuu tehosta ja jännitteestä?"}
+      ]
     },
     {
       "id": "fy7-8-L3-04",
@@ -321,12 +361,16 @@
       ],
       "answer": 1.5149,
       "unit": "milj. €",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.172, "feedback": "Tämä on yhden vaihtoehdon häviön hinta. Kysytään säästöä."},
+        {"value": 0.657, "feedback": "Tämä on yhden vaihtoehdon häviön hinta. Kysytään säästöä."}
+      ]
     },
     {
       "id": "fy7-8-L3-05",
       "level": 3,
-      "text": "Jakelumuuntajan ulostuloteho $P_\\text{ulos}$ ja sisääntuloteho $P_\\text{sisään}$ mitattiin eri kuormilla (esimerkkiaineisto). Ilman kuormaa muuntaja ottaa silti tehon. Se muuttuu rautasydämessä sisäenergiaksi. Häviöteho on $P_\\text{h} = P_\\text{sisään} - P_\\text{ulos}$.\n\na) Laske jokaiselle riville häviöteho ja hyötysuhde $\\eta = P_\\text{ulos} : P_\\text{sisään}$.\n\nb) Häviötehoa kuvaa malli $P_\\text{h} = P_0 + a P_\\text{ulos}^2$. Perustele, miksi kuormasta riippuva osa on verrannollinen ulostehon neliöön, kun jännite on vakio. Määritä vakiot $P_0$ ja $a$ taulukosta.\n\nc) Hyötysuhde on suurin kuormalla, jolla vakiohäviö $P_0$ on yhtä suuri kuin kuormasta riippuva häviö $a P_\\text{ulos}^2$. Laske tämä ulostehon arvo mallin avulla.\n\nKirjoita vastauslaatikkoon kohdan c) ulostehon arvo kilowatteina.",
+      "text": "Jakelumuuntajan ulostuloteho $P_\\text{ulos}$ ja sisääntuloteho $P_\\text{sisään}$ mitattiin eri kuormilla (esimerkkiaineisto). Ilman kuormaa muuntaja ottaa silti tehon. Se muuttuu rautasydämessä sisäenergiaksi. Häviöteho on $P_\\text{h} = P_\\text{sisään} - P_\\text{ulos}$.\n\na) Laske jokaiselle riville häviöteho ja hyötysuhde $\\eta = P_\\text{ulos} : P_\\text{sisään}$.\n\nb) Häviötehoa kuvaa malli $P_\\text{h} = P_0 + a P_\\text{ulos}^2$. Perustele, miksi kuormasta riippuva osa on verrannollinen ulostehon neliöön, kun jännite on vakio. Määritä vakiot $P_0$ ja $a$ taulukosta. Laske $a$ suurimman kuorman riviltä, koska siinä häviötehon suhteellinen lukuvirhe on pienin.\n\nc) Hyötysuhde on suurin kuormalla, jolla vakiohäviö $P_0$ on yhtä suuri kuin kuormasta riippuva häviö $a P_\\text{ulos}^2$. Laske tämä ulostehon arvo mallin avulla.\n\nKirjoita vastauslaatikkoon kohdan c) ulostehon arvo kilowatteina.",
       "kind": [
         "data",
         "model"
@@ -366,7 +410,7 @@
       },
       "answer": 54.35,
       "unit": "kW",
-      "tolerance": 0.05
+      "tolerance": 0.1
     }
   ]
 }

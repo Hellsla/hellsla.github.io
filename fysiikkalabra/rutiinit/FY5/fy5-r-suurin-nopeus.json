@@ -1,0 +1,113 @@
+{
+ "v": 1,
+ "id": "fy5-r-suurin-nopeus",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-9"
+ ],
+ "taito": "suurin-nopeus",
+ "siemen": 20261715,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "jousi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "m": [
+       "0.110",
+       "0.950"
+      ],
+      "k": [
+       "15.0",
+       "90.0"
+      ],
+      "A": [
+       "2.00",
+       "9.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "A * sqrt(k / m)",
+    "yksikko": "m/s",
+    "sn": [
+     "m",
+     "k",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "cm",
+     "kaava": "A * sqrt(k / m)"
+    },
+    {
+     "id": "ilman-juurta",
+     "kaava": "A * k / m / 100"
+    },
+    {
+     "id": "nurin",
+     "kaava": "A * sqrt(m / k) / 100"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.280",
+    "k": "45.0",
+    "A": "6.50"
+   },
+   "vastaus": "0.824"
+  },
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.950",
+    "k": "15.0",
+    "A": "2.00"
+   },
+   "vastaus": "0.0795"
+  },
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.110",
+    "k": "90.0",
+    "A": "9.50"
+   },
+   "vastaus": "2.72"
+  },
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.525",
+    "k": "33.5",
+    "A": "4.25"
+   },
+   "vastaus": "0.339"
+  }
+ ]
+}

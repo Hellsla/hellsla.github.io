@@ -21,7 +21,7 @@ The points are on the line and far apart, so the reading error has only a small 
 **Reasonableness:** In 30 minutes the surface rises about $0.5\,\tfrac{\text{cm}}{\text{min}} \cdot 30\,\text{min} = 15\,\text{cm}$ from the starting height of $12\,\text{cm}$, so the height is about $27\,\text{cm}$, which is greater than at the start, as it should be when the pool is filling.
 
 ## fy1-4-L1-03
-**Given:** the line $h = 0.60\,\tfrac{\text{cm}}{\text{day}} \cdot t + 4.0\,\text{cm}$, that is, $k = 0.60\,\tfrac{\text{cm}}{\text{day}}$ and $b = 4.0\,\text{cm}$; length $h = 10\,\text{cm}$
+**Given:** the line $h = 0.60\,\tfrac{\text{cm}}{\text{day}} \cdot t + 4.0\,\text{cm}$, that is, $k = 0.60\,\tfrac{\text{cm}}{\text{day}}$ and $b = 4.0\,\text{cm}$; height $h = 10\,\text{cm}$
 **Find:** the time $t$ in days
 **Principle:** The line gives the length as a function of time. Here the length is known and the time is asked for, so the equation of the line is solved for the time.
 **Formula:** $$\begin{aligned} h &= k t + b \\ k t &= h - b \\ t &= \dfrac{h - b}{k} \end{aligned}$$
@@ -112,7 +112,7 @@ The result assumes that the trolley was already moving at the same speed before 
 **Formula:** $$\begin{aligned} k_1 &= \dfrac{\Delta T_1}{\Delta t_1} \\ k_3 &= \dfrac{\Delta T_3}{\Delta t_3} \\ \text{ratio} &= \dfrac{|k_1|}{|k_3|} \end{aligned}$$
 **Conversions:** None needed: a temperature difference is the same in degrees Celsius and in kelvins, and the time is in minutes.
 **Substitution:** $k_1 = \dfrac{72\,{}^\circ\text{C} - 90\,{}^\circ\text{C}}{10\,\text{min}} = -1.8\,\tfrac{{}^\circ\text{C}}{\text{min}}$ and $k_3 = \dfrac{51\,{}^\circ\text{C} - 60\,{}^\circ\text{C}}{10\,\text{min}} = -0.90\,\tfrac{{}^\circ\text{C}}{\text{min}}$, so $\dfrac{|k_1|}{|k_3|} = \dfrac{1.8}{0.90} = 2.0$
-**Answer:** $2.0$ times, two significant figures, because the temperatures were measured to two figures. One line does not fit, because the slope is not constant: the coffee first cools twice as fast as at the end, and the interval 10–$20\,\text{min}$ gives a third value, $-1.2\,\tfrac{{}^\circ\text{C}}{\text{min}}$.
+**Answer:** about $2$ times ($2.0$ on the calculator). The temperature difference of the last interval, $51\,{}^\circ\text{C} - 60\,{}^\circ\text{C} = -9\,{}^\circ\text{C}$, has only one significant figure. One line does not fit, because the slope is not constant: the coffee first cools twice as fast as at the end, and the interval 10–$20\,\text{min}$ gives a third value, $-1.2\,\tfrac{{}^\circ\text{C}}{\text{min}}$.
 
 The points do not lie on a straight line.
 **Reasonableness:** The slopes are negative, because the coffee cools. The cooling slows down because the coffee approaches room temperature and the temperature difference to the surroundings gets smaller, which fits what you know about a hot drink cooling.
@@ -222,7 +222,7 @@ The points $600\,\text{g}$ and $700\,\text{g}$ are above the line, and the diffe
 
 Among the measured points, the linear model holds over the range $100\text{–}500\,\text{g}$, and by extrapolation it can be assumed to hold also for smaller loads all the way to an unloaded spring, because the line passes approximately through the origin and an unloaded spring does not stretch.
 
-The loads $600\,\text{g}$ and $700\,\text{g}$ deviate from the line clearly more than the scatter of the measurements explains: the spring is overloaded, that is, stretched beyond its elastic range, so the extension is no longer directly proportional to the load and the spring may be left permanently stretched.
+The loads $600\,\text{g}$ and $700\,\text{g}$ deviate from the line clearly more than the scatter of the measurements explains: the linear range of the spring is exceeded, so the extension is no longer directly proportional to the load. If the load is increased further, the spring may stretch permanently.
 
 The line must not be extended to this range of loads.
 **Reasonableness:** The slope of the first part, $0.080\,\text{mm/g}$, corresponds to a spring under a small load (compare $8\,\text{mm}$ with a load of $100\,\text{g}$). If a line were fitted to all seven points, the slope would increase and the range $100\text{–}500\,\text{g}$ would be described worse.
@@ -230,19 +230,24 @@ The line must not be extended to this range of loads.
 ## fy1-4-L3-05
 **Given:** the data points of the table $(t;\ s)$: $(1.0\,\text{s};\ 0.75\,\text{m})$, $(2.0\,\text{s};\ 1.40\,\text{m})$, $(3.0\,\text{s};\ 1.80\,\text{m})$, $(4.0\,\text{s};\ 2.30\,\text{m})$, $(5.0\,\text{s};\ 2.60\,\text{m})$ and $(6.0\,\text{s};\ 3.50\,\text{m})$; the steeper line passes through the points $(1.0\,\text{s};\ 0.55\,\text{m})$ and $(6.0\,\text{s};\ 3.45\,\text{m})$, the gentler line through the points $(1.0\,\text{s};\ 0.95\,\text{m})$ and $(6.0\,\text{s};\ 3.05\,\text{m})$
 **Find:** the uncertainty of the slope as a percentage of the slope, and a comparison with the slope read from your own fitted line
-**Principle:** The steeper and the gentler line pass through the band of points so that measurement points are left on both sides, and they are drawn along the edges of the band; they need not pass through any data point. They bound an estimated range for the slope.
+**Principle:** The steeper and the gentler line pass through the band of points so that measurement points are left on both sides. The steeper line is drawn from the lower edge of the band at the start of the series to the upper edge at the end, and the gentler line from the upper edge at the start to the lower edge at the end. They need not pass through any data point. They bound an estimated range for the slope.
 
 The value of the slope is the middle of the range and the uncertainty is half the width of the range, because the range extends by the uncertainty to both sides of the middle.
 
 The estimate is simple and does not guarantee that the true value is within the range.
 **Reading the graph:** The plotted points rise roughly along a line. Between the times $1.0\,\text{s}$ and $6.0\,\text{s}$ the steeper line rises $3.45\,\text{m} - 0.55\,\text{m} = 2.90\,\text{m}$ and the gentler line over the same interval $3.05\,\text{m} - 0.95\,\text{m} = 2.10\,\text{m}$. The slope read from a line fitted by eye through the middle of the set of points is about $0.5\,\tfrac{\text{m}}{\text{s}}$.
+
+The figure shows the measurement points and three lines that you can compare your own drawing with.
+
+<svg data-fig="fy1-4/three-lines"></svg>
+
 **Formula:** $$\begin{aligned} k_\text{max} &= \dfrac{\Delta s_\text{max}}{\Delta t} \\ k_\text{min} &= \dfrac{\Delta s_\text{min}}{\Delta t} \\ k &= \dfrac{k_\text{max} + k_\text{min}}{2} \\ \Delta k &= \dfrac{k_\text{max} - k_\text{min}}{2} \\ \varepsilon_k &= \dfrac{\Delta k}{k} \cdot 100\,\% \end{aligned}$$
 **Conversions:** None needed: the slopes come out in $\text{m/s}$, and the percentage is a ratio without a unit multiplied by $100$.
 **Substitution:** $k_\text{max} = \dfrac{2.90\,\text{m}}{5.0\,\text{s}} = 0.58\,\tfrac{\text{m}}{\text{s}}$ and $k_\text{min} = \dfrac{2.10\,\text{m}}{5.0\,\text{s}} = 0.42\,\tfrac{\text{m}}{\text{s}}$. The mean is $k = \dfrac{0.58 + 0.42}{2}\,\tfrac{\text{m}}{\text{s}} = 0.50\,\tfrac{\text{m}}{\text{s}}$ and $\Delta k = \dfrac{0.58 - 0.42}{2}\,\tfrac{\text{m}}{\text{s}} = 0.080\,\tfrac{\text{m}}{\text{s}}$, so $\dfrac{\Delta k}{k} \cdot 100\,\% = \dfrac{0.080}{0.50} \cdot 100\,\% = 16\,\%$
 **Answer:** The uncertainty is $16\,\%$ of the slope, two significant figures, like the coordinates of the points (for example $0.75\,\text{m}$). The slope is therefore about $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$. The slope read from your own fitted line, about $0.5\,\tfrac{\text{m}}{\text{s}}$, is in the middle of this range.
 
 The estimate tells you how much the slope can vary because of the scatter of the points, but it does not guarantee that the true speed is within this range: the range is an estimated bound and not a certain limit.
-**Reasonableness:** The range $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$ is $0.42\text{–}0.58\,\tfrac{\text{m}}{\text{s}}$, that is, exactly the slopes of the gentler and the steeper line. The slope of the best line fitted to all six points, about $0.51\,\tfrac{\text{m}}{\text{s}}$, is inside the range. The scatter of the points is about $\pm 0.2\,\text{m}$, which is about $7\,\%$ of the whole rise of $2.75\,\text{m}$, and the full width of the band, about $0.4\,\text{m}$, is about $15\,\%$ of the rise. The slope uncertainty of lines drawn along the edges is of the same order, so about $16\,\%$ is reasonable.
+**Reasonableness:** The range $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$ is $0.42\text{–}0.58\,\tfrac{\text{m}}{\text{s}}$, that is, exactly the slopes of the gentler and the steeper line. The slope of the best line fitted to all six points, about $0.51\,\tfrac{\text{m}}{\text{s}}$, is inside the range. The scatter of the points is about $\pm 0.2\,\text{m}$, which is about $7\,\%$ of the whole rise of $2.75\,\text{m}$, and the full width of the band, about $0.4\,\text{m}$, is about $15\,\%$ of the rise. The slope uncertainty of lines drawn in this way is of the same order, so about $16\,\%$ is reasonable.
 
 ## fy1-4-L2-08
 **Find:** on which line the calculation of the slope has an error.

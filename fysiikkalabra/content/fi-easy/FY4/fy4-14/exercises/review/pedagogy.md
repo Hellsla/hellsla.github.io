@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7b61c71e80ac95f1
-SCOPE: delta numbers from 4de8ceed5601dd99 base cabadc3e6179
+CONTENT-HASH: a71d048e2d916a0b
 
 ## Blocking
 None.
 
 ## Polish
-1. exercises/solutions.md (Kaava of the falling-jumper tasks: "$\Sigma F = G - F_\text{v} = mg - F_\text{v}$") — the positive direction (down) is not named in most of them, only in the rise and fall task — add "Positiivinen suunta on alas." as in that task.
-2. exercises/solutions.md (free-fall part b, Kaava) — "a = g" is derived after it has been used in $v^2 = v_0^2 + 2as$ — put "Ilman ilmanvastusta $\Sigma F = mg$, joten $a = g$" before the $v^2$ step.
-3. exercises/solutions.md (Järkevyys of L2-08) — "poikkipinta-ala" is still not opened (earlier polish) — "suurempi poikkipinta-ala eli ala, johon ilma osuu".
+- content/fi-easy/FY4/fy4-14/exercises/solutions.md (fy4-14-L2-05, Järkevyys) — Vastaus gives 0,11 N but the check says 'Ilmanvastus 0,106 N' — 'Ilmanvastus noin $0{,}11\,\text{N}$ on noin puolet siitä.'
 
 ## Checked
-- Rewrite only: each Kaava opens with ΣF = ma, shows ΣF as the sum of named forces (G, F_v, F_r), sets it equal to ma (or 0 when a = 0), then solves; no number, answer or id changed.
-- Equilibrium tasks now say a = 0 and so ΣF = 0, which makes "mg - F_v = 0" a result of a principle, not a given.
-- The rise and fall task shows why the signs differ (both forces down on the way up, air resistance up on the way down) and stays correct: Δa = 2F_v/m.
-- Terminal-speed table tasks: F_v = m(g - a) is derived from ΣF = G - F_v, and the case a = 0 is tied to ΣF = 0.
-- Free-fall part b names v² = v0² + 2as with v0 = 0, a = g, s = h before v = √(2gh).
-- Paragraph splits in Mallivastaus and Järkevyys are line breaks only.
-- Captures not opened: only solution wording and formula order changed; judged from the packet's diff.
-- Hash the same at start and end.
+- Delta: tolerance 0.05 accepts the two-figure answer 0,11 N.
+- L3-04: 2,2·10^3 N is within the tolerance of 2239 N; the precision reason is stated.
+- The 75 kg skydiver answer 620 N is explained as an estimate.
+- L2-07 and L3-04: the added sentence on the gradually filling canopy explains the data without disclosing the answer.
+- Open-canopy diagrams draw drag from the top surface, matching their text; 'v' arrows added to the ball diagrams.
+- Captures not opened; diagrams judged from their source blocks.

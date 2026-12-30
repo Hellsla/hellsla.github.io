@@ -16,6 +16,7 @@ new p5((p) => {
   const VT = { kupari: 0.15, alumiini: 0.15 * 5.96e7 / 3.77e7, rako: 1.5 };   // terminal speeds (m/s); plastic: none
   const RED = [201, 42, 42], VIOLET = [112, 72, 232], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [227, 220, 203];
   const NPOLE = [242, 166, 156], SPOLE = [208, 230, 251], HEATC = [232, 89, 12], COLDC = [25, 113, 194];
+  const EPC = [43, 138, 62], EKC = HEATC, QC = RED;                 // energies: potential green, kinetic orange, internal energy red
   const TRACE = { muovi: INKC, alumiini: [138, 150, 163], kupari: [184, 98, 45], rako: [184, 98, 45] };
   const TUBE = { muovi: [[238, 245, 249], [201, 214, 224]], alumiini: [[226, 231, 236], [160, 170, 181]],
                  kupari: [[222, 150, 104], [150, 76, 34]], rako: [[222, 150, 104], [150, 76, 34]] };
@@ -104,7 +105,7 @@ new p5((p) => {
     }
     window.simState = { putki: m.putki, kappale: m.kappale, vt: m.vt === null ? 0 : m.vt, T: m.T, t: s, y, v, Fj, G: M * g,
       Ep: Ep * 1e3, Ek: Ek * 1e3, Q: Q * 1e3, aika: done ? m.T : 0, vLoppu: done ? v : 0, lampo: done ? Q * 1e3 : 0,
-      running, valmis: done, jaljet: Object.keys(traces).length, labels };
+      running, valmis: done, pending: done ? [] : ['aika', 'vLoppu', 'lampo'], jaljet: Object.keys(traces).length, labels };
   };
 
   function panel(ox, oy, sc, fn) { OX = ox; OY = oy; SC = sc; p.push(); p.translate(ox, oy); p.scale(sc); fn(); p.pop(); OX = 0; OY = 0; SC = 1; }
@@ -142,17 +143,24 @@ new p5((p) => {
     // eddy-current rings in the wall below and above the magnet, their width the braking force (Lenz: below the
     // current is anticlockwise seen from above, above it clockwise)
     if (running && st.Fj > 1e-4) {
-      const wgt = 1 + 3.5 * Math.min(1, st.Fj / (M * g));
-      ring(yc + hh / 2 + 10, wgt, 1); ring(yc - hh / 2 - 10, wgt, -1);
+      const wgt = 1 + (m.putki === 'rako' ? 1.5 : 3.5) * Math.min(1, st.Fj / (M * g));
+      const draw = m.putki === 'rako' ? slitRings : ring;
+      draw(yc + hh / 2 + 10, wgt, 1); draw(yc - hh / 2 - 10, wgt, -1);
     }
-    // the forces on the body while it falls: the weight and the braking force, the same scale (45 px = m g)
+    // the forces on the body while it falls: the weight and the braking force, the same scale (32 px = m g), each
+    // starting on the body (its bottom and top face); the labels stand outside the tube
     if (running) {
-      const S = 45 / (M * g), xa = CX + RO + 10;
-      arrow(xa, yc, xa, yc + M * g * S, RED, 3, 10);
-      lab('$\\overline{G}$', xa + 8, yc + 30, 'l', fh, RED);
-      if (st.Fj * S > 3) { arrow(xa + 18, yc, xa + 18, yc - st.Fj * S, RED, 3, 10); lab('$\\overline{F}_\\text{j}$', xa + 26, yc - 24, 'l', fh, RED); }
+      const S = 32 / (M * g), yg = yc + hh / 2 - 2, yj = yc - hh / 2 + 2, xl = CX + RO + 8;
+      arrow(CX, yg, CX, yg + M * g * S, RED, 3, 10);
+      lab('$\\overline{G}$', xl, yg + 24, 'l', fh, RED);
+      if (st.Fj * S > 3) { arrow(CX, yj, CX, yj - st.Fj * S, RED, 3, 10); lab('$\\overline{F}_\\text{j}$', xl, yj - 10, 'l', fh, RED); }
     }
     lab(__(`n_${m.putki}`), CX, BOT + 44, 'c', fh, INKC);
+  }
+  function slitRings(yr, wgt) {            // the slit breaks the loop: only small loops inside each wall
+    if (yr < TOP + 4 || yr > BOT - 4) return;
+    p.noFill(); p.stroke(...VIOLET); p.strokeWeight(wgt);
+    for (const dx of [-13, 13]) p.ellipse(CX + dx, yr, 14, 10);
   }
   function ring(yr, wgt, dir) {
     if (yr < TOP + 4 || yr > BOT - 4) return;
@@ -213,7 +221,8 @@ new p5((p) => {
 
   // --- the energy bars (local 400 × 165): the loss of potential energy, the kinetic energy and the tube's internal energy ---
   function bars(st, fh) {
-    const L = 96, W = 270, Emax = M * g * H, rows = [['$\\Delta E_\\text{p}$', st.Ep, MUTEDC], ['$E_\\text{k}$', st.Ek, COLDC], ['$Q$', st.Q, HEATC]];
+    const L = 96, W = 270, Emax = M * g * H, rows = [['$\\Delta E_\\text{p}$', st.Ep, EPC], ['$E_\\text{k}$', st.Ek, EKC], ['$Q$', st.Q, QC]];
+    window.fy76bars = rows.map((r) => r[2].join(','));
     lab(__('energia'), 14, 22, 'l', fh, INKC);
     rows.forEach(([name, E, col], i) => {
       const yr = 52 + i * 38;
@@ -226,7 +235,7 @@ new p5((p) => {
         if (wf > 8) { c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 1.4; c.lineCap = 'round'; c.beginPath(); c.moveTo(L + 4, yr - 7.6); c.lineTo(L + wf - 4, yr - 7.6); c.stroke(); } }
       c.restore();
       p.noFill(); p.stroke(...RULEC); p.strokeWeight(1.5); p.rect(L, yr - 11, W, 22, 3);
-      lab(name, L - 12, yr + fh * 0.35, 'r', fh, col === MUTEDC ? INKC : col);
+      lab(name, L - 12, yr + fh * 0.35, 'r', fh, col);
     });
   }
 
@@ -252,7 +261,7 @@ new p5((p) => {
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === HEATC ? [184, 71, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #b84700, 4,5:1 on light (B 1032)
     labels.push({ s, x0: OX + x0 * SC, y0: OY + (y - 0.75 * size) * SC, x1: OX + (x0 + w) * SC, y1: OY + (y + 0.25 * size) * SC });
   }
   // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)

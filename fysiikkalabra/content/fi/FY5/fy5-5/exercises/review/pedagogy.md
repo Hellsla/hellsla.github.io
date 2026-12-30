@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8f03fd90c8b2d88d
-SCOPE: delta added-exercise from 97cb48e5f93cd565 base 16be6589b711
+CONTENT-HASH: 676c5ba01ed93f60
 
 ## Blocking
-(none)
+none
 
 ## Polish
-1. fy5-5-L2-10 choice `10^-2` feedback: "säde on muunnettu kymmenen kertaa liian suureksi" then "g pienenee satasosaan" is right, but name the slip once as "km → m kertoimella 10^4".
-2. Reason 2 ("etäisyys on melkein nolla") is a good misconception; add that g would then grow without limit, to show why it cannot be right.
+- content/fi/FY5/fy5-5/exercises/solutions.md:156 — 'Yhtälöllä ... on toinenkin juuri' is hard to follow, since the root comes from the other sign of the square root — 'Neliöjuuren toinen etumerkki, $\tfrac{d-x}{x} = -\sqrt{\tfrac{m_\text{K}}{M}}$, antaisi toisen kohdan $x \approx 4{,}32\cdot10^{5}\,\text{km}$ Kuun takaa, ...'.
 
 ## Checked
-- g = γM/R^2 = 1,62 m/s^2 is right; every distractor value (0,016; 162; 1,6e6) follows from its named unit slip.
-- Two-part structure (magnitude, then the reasoning) lets the student argue the principle; mass of the dropped body cancelling is made explicit.
-- Solution is step by step and the factor-3 rule is shown.
-- Level 2 fits; it differs from the other g-tasks by asking for the order of magnitude.
-- Text only.
+- Delta only: L3-05 stem now says g = 9,81 m/s² is an approximation without the rotation effect; parts a–c remain answerable.
+- Second root 4,32·10⁵ km of the Earth–Moon point recomputed; rejecting it is justified.
+- 'Taulukon lukeminen', the 81-fold mass wording and Moon estimate 1,7 m/s² are consistent.
+- L1-01 now refers to the start of the theory for the 0,28 µN value; lesson.md is out of scope, so that location was not verified.

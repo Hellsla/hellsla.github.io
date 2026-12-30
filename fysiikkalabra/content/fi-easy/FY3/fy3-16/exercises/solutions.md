@@ -104,7 +104,7 @@ $$
 ## fy3-16-L2-04
 **Annettu:** limonadi $m_\text{j} = 0{,}33\,\text{kg}$, $T_\text{alku} = 22\,{}^\circ\text{C}$, $T_\text{loppu} = 0\,{}^\circ\text{C}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (veden arvo). Taulukosta $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$.
 **Kysytty:** sulaneen jään massa $m_\text{jää}$ grammoina
-**Periaate:** Energia säilyy. Ympäristöstä ei tule lämpöä. Silloin limonadin jäähtyessä luovuttama energia kuluu kokonaan jään sulattamiseen. Jäätä on riittävästi, joten lämpötila asettuu $0\,{}^\circ\text{C}$:seen. Sulanut jää ei lämpene.
+**Periaate:** Ympäristöstä ei tule lämpöä. Energian säilymislain mukaan limonadin jäähtyessä luovuttama energia kuluu kokonaan jään sulattamiseen. Jäätä on riittävästi, joten lämpötila asettuu $0\,{}^\circ\text{C}$:seen. Sulanut jää ei lämpene.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c\,m_\text{j}\,\Delta T \\
 Q_\text{vastaanotettu} &= s\,m_\text{jää} \\
@@ -120,7 +120,7 @@ $$
 ## fy3-16-L3-01
 **Annettu:** kivet $m_\text{k} = 25\,\text{kg}$, $c_\text{k} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$. Vesi $m_\text{v} = 0{,}20\,\text{kg}$, $T_\text{alku} = 20\,{}^\circ\text{C}$, lämpenee $100\,{}^\circ\text{C}$:seen ja höyrystyy. Taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$.
 **Kysytty:** kivien lämpötilan lasku $\Delta T_\text{k}$ kelvineinä
-**Periaate:** Energia säilyy. Kaikki energia otetaan kivistä. Kivien luovuttama energia on siis yhtä suuri kuin veden vastaanottama. Vesi vastaanottaa energiaa kahdessa vaiheessa: lämpeneminen ja höyrystyminen. Kivet vain jäähtyvät, eikä niiden olomuoto muutu. Höyryn lämpenemistä ja kiukaan lämmitystä ei oteta huomioon.
+**Periaate:** Kaikki energia otetaan kivistä. Energian säilymislain mukaan kivien luovuttama energia on yhtä suuri kuin veden vastaanottama. Vesi vastaanottaa energiaa kahdessa vaiheessa: lämpeneminen ja höyrystyminen. Kivet vain jäähtyvät, eikä niiden olomuoto muutu. Höyryn lämpenemistä ja kiukaan lämmitystä ei oteta huomioon.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c_\text{k}\,m_\text{k}\,\Delta T_\text{k} \\
 Q_\text{vastaanotettu} &= Q_\text{v} \\
@@ -133,12 +133,12 @@ $$
 **Muunnokset:** $\Delta T_\text{v} = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, sama kelvineinä. Lisäksi $r = 2260\,\tfrac{\text{kJ}}{\text{kg}} = 2\,260\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** $c_\text{v}\,\Delta T_\text{v} = 4190 \cdot 80\,\tfrac{\text{J}}{\text{kg}} = 335\,200\,\tfrac{\text{J}}{\text{kg}}$, $$\begin{aligned} Q_\text{v} &= 0{,}20\,\text{kg} \\ &\cdot (335\,200 + 2\,260\,000)\,\tfrac{\text{J}}{\text{kg}} \\ &= 519\,040\,\text{J} \end{aligned}$$ ja $\Delta T_\text{k} = \dfrac{519\,040\,\text{J}}{800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 25\,\text{kg}} = 25{,}95\,\text{K}$
 **Vastaus:** $26\,\text{K}$. Vastaus on annettu kahdella merkitsevällä numerolla kuten massat $0{,}20\,\text{kg}$ ja $25\,\text{kg}$.
-**Järkevyys:** Höyrystyminen vie $452\,\text{kJ}$ eli $87\,\%$ energiasta. Pelkkä lämpeneminen laskisi kivien lämpötilaa vain noin $3{,}4\,\text{K}$. Kivien lasku on pieni verrattuna niiden $300\,{}^\circ\text{C}$:n lämpötilaan, koska kiviä on paljon. Höyryn lämpeneminen kasvattaisi laskua hieman. Kiuas lämmittää kiviä koko ajan, ja se pienentäisi laskua. Luku $26\,\text{K}$ on lasku ilman kiukaan lämmitystä.
+**Järkevyys:** Höyrystyminen vie $452\,\text{kJ}$ eli $87\,\%$ energiasta. Pelkkä lämpeneminen laskisi kivien lämpötilaa vain noin $3{,}4\,\text{K}$. Lasku on pieni, koska kiviä on paljon. Höyryn lämpeneminen kasvattaisi laskua hieman. Kiuas lämmittää kiviä koko ajan, ja se pienentäisi laskua. Luku $26\,\text{K}$ on lasku ilman kiukaan lämmitystä.
 
 ## fy3-16-L3-02
 **Annettu:** jää $m_\text{jää} = 0{,}500\,\text{kg}$, $0\,{}^\circ\text{C}$. Vesi $m_\text{v} = 2{,}00\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$. Astia on eristetty. Taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$.
 **Kysytty:** seoksen loppulämpötila $T$ celsiusasteina
-**Periaate:** Energia säilyy, koska astia on eristetty. Veden luovuttama energia sulattaa jään ja lämmittää sulaneen veden loppulämpötilaan. Se onnistuu vain, jos kaikki jää sulaa. Tarkistetaan ensin tämä. Vesi voi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen enintään $c\,m_\text{v}\,T_\text{v} = 251\,400\,\text{J}$. Jään sulattamiseen riittää $s\,m_\text{jää} = 167\,000\,\text{J}$. Koska $251\,400\,\text{J} > 167\,000\,\text{J}$, kaikki jää sulaa. Loppulämpötila on silloin yli $0\,{}^\circ\text{C}$.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan veden luovuttama energia sulattaa jään ja lämmittää sulaneen veden loppulämpötilaan. Se onnistuu vain, jos kaikki jää sulaa. Tarkistetaan ensin tämä. Vesi voi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen enintään $c\,m_\text{v}\,T_\text{v} = 251\,400\,\text{J}$. Jään sulattamiseen riittää $s\,m_\text{jää} = 167\,000\,\text{J}$. Koska $251\,400\,\text{J} > 167\,000\,\text{J}$, kaikki jää sulaa. Loppulämpötila on silloin yli $0\,{}^\circ\text{C}$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c\,m_\text{v}(T_\text{v} - T) \\
 Q_\text{vastaanotettu} &= s\,m_\text{jää} + c\,m_\text{jää}\,T \\
@@ -247,8 +247,8 @@ $$
 
 ## fy3-16-L2-07
 **Annettu:** jää $m = 0{,}80\,\text{kg}$, $T_\text{jää} = 0\,{}^\circ\text{C}$, ulkona $26\,{}^\circ\text{C}$, $A = 0{,}70\,\text{m}^2$, $U = 1{,}4\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$. Tehtävässä annettu $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$.
-**Kysytty:** jään kestoaika $t$ tunteina. Lisäksi missä oppilaan virhe on.
-**Periaate:** Oppilaan virhe on, että hän käytti lämpötilaeroksi ulkolämpötilaa kelvineinä, $26 + 273 = 299\,\text{K}$. Kaavaan $P = UA\Delta T$ tulee kahden lämpötilan erotus. Erotus on sama celsiusasteina ja kelvineinä, koska asteikoilla on sama aste: $26\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 26\,\text{K}$ eli $299\,\text{K} - 273\,\text{K}$. Oppilas jätti sisälämpötilan huomiotta. Kun jäätä on, sisällä on $0\,{}^\circ\text{C}$. Seinän läpi tuleva energia sulattaa jään, $UA\Delta T\,t = s\,m$.
+**Kysytty:** jään kestoaika $t$ tunteina. Lisäksi missä opiskelijan virhe on.
+**Periaate:** Opiskelijan virhe on, että hän käytti lämpötilaeroksi ulkolämpötilaa kelvineinä, $26 + 273 = 299\,\text{K}$. Kaavaan $P = UA\Delta T$ tulee kahden lämpötilan erotus. Erotus on sama celsiusasteina ja kelvineinä, koska asteikoilla on sama aste: $26\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 26\,\text{K}$ eli $299\,\text{K} - 273\,\text{K}$. Opiskelija jätti sisälämpötilan huomiotta. Kun jäätä on, sisällä on $0\,{}^\circ\text{C}$. Seinän läpi tuleva energia sulattaa jään, $UA\Delta T\,t = s\,m$.
 **Kaava:** $$\begin{aligned} P &= U A\,\Delta T \\
 E &= P\,t \\
 Q &= s\,m \\
@@ -260,7 +260,7 @@ $$
 **Muunnokset:** Lämpötiloja ei tarvitse muuntaa: $\Delta T = 26\,\text{K}$. Sulamislämpö on $s = 334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$. Lopuksi $1\,\text{h} = 3600\,\text{s}$.
 **Sijoitus:** $t = \dfrac{334\,000\,\tfrac{\text{J}}{\text{kg}} \cdot 0{,}80\,\text{kg}}{1{,}4\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 0{,}70\,\text{m}^2 \cdot 26\,\text{K}} = \dfrac{267\,200\,\text{J}}{25{,}48\,\text{W}} = 10\,487\,\text{s} = 2{,}913\,\text{h}$
 **Vastaus:** $2{,}9\,\text{h}$. Vastaus on annettu kahdella merkitsevällä numerolla, kuten arvot $0{,}80\,\text{kg}$, $0{,}70\,\text{m}^2$ ja $1{,}4\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$.
-**Järkevyys:** Oppilaan tulos $0{,}25\,\text{h}$ eli noin $15$ minuuttia olisi liian lyhyt. Teho $25\,\text{W}$ sulattaa kilogramman jäätä vasta tunneissa. Virheellisen ja oikean tuloksen suhde $\dfrac{2{,}913}{0{,}253} \approx 11{,}5$ on sama kuin lämpötilaerojen suhde $\dfrac{299}{26} \approx 11{,}5$. Koko ero tulee siis väärästä $\Delta T$:stä. Tulos on saman kokoluokan kuin kappaleen esimerkissä: noin kolme tuntia.
+**Järkevyys:** Opiskelijan tulos $0{,}25\,\text{h}$ eli noin $15$ minuuttia olisi liian lyhyt. Teho $25\,\text{W}$ sulattaa kilogramman jäätä vasta tunneissa. Oikean ja virheellisen tuloksen suhde $\dfrac{2{,}913}{0{,}253} \approx 11{,}5$ on sama kuin lämpötilaerojen suhde $\dfrac{299}{26} \approx 11{,}5$. Koko ero tulee siis väärästä $\Delta T$:stä. Tulos on saman kokoluokan kuin kappaleen esimerkissä: noin kolme tuntia.
 
 ## fy3-16-L2-08
 **Annettu:** ensimmäinen retki $m_1 = 1{,}0\,\text{kg}$, $U_1 = U$, $\Delta T_1 = 20\,\text{K}$; toinen retki $m_2 = 1{,}5\,\text{kg}$, $U_2 = 0{,}5\,U$, $\Delta T_2 = 30\,\text{K}$; pinta-ala $A$ sama
@@ -298,7 +298,7 @@ Sähkö: $C_\text{A} = \dfrac{5443\,\text{kWh}}{1{,}00} \cdot 0{,}15\,\tfrac{\te
 Puu: massa $= \dfrac{5443\,\text{kWh}}{0{,}70 \cdot 4{,}167\,\tfrac{\text{kWh}}{\text{kg}}} = 1866\,\text{kg}$, joten $C_\text{B} = 1866\,\text{kg} \cdot 0{,}18\,\tfrac{\text{€}}{\text{kg}} = 335{,}9\,\text{€}$
 Säästö: $C_\text{A} - C_\text{B} = 816{,}5\,\text{€} - 335{,}9\,\text{€} = 480{,}6\,\text{€}$
 **Vastaus:** noin $480\,\text{€}$ ($480{,}6\,\text{€}$). Tämän mallin mukaan puulämmitys on noin $480\,\text{€}$ edullisempi. Vastaus on annettu kahdella merkitsevällä numerolla, koska $U = 0{,}50$ ja $A = 120\,\text{m}^2$ tunnetaan kahdella numerolla.
-**Järkevyys:** Kauden energia $5443\,\text{kWh} \approx 19{,}6\,\text{GJ}$ ja puun energiasisältö $1866\,\text{kg} \cdot 15\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}70 \approx 19{,}6\,\text{GJ}$ täsmäävät. Yhden hyödyksi saadun kilowattitunnin hinta on sähköllä $0{,}15\,\tfrac{\text{€}}{\text{kWh}}$ ja puulla $\dfrac{0{,}18}{0{,}70 \cdot 4{,}167}\,\tfrac{\text{€}}{\text{kWh}} \approx 0{,}062\,\tfrac{\text{€}}{\text{kWh}}$. Sähkö on siis noin $2{,}4$ kertaa kalliimpaa. Kustannussuhde $816{,}5 : 335{,}9 \approx 2{,}4$ on sama.
+**Järkevyys:** Kauden energia $5443\,\text{kWh} \approx 19{,}6\,\text{GJ}$ ja puusta hyödyksi saatu energia $1866\,\text{kg} \cdot 15\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}70 \approx 19{,}6\,\text{GJ}$ täsmäävät. Yhden hyödyksi saadun kilowattitunnin hinta on sähköllä $0{,}15\,\tfrac{\text{€}}{\text{kWh}}$ ja puulla $\dfrac{0{,}18}{0{,}70 \cdot 4{,}167}\,\tfrac{\text{€}}{\text{kWh}} \approx 0{,}062\,\tfrac{\text{€}}{\text{kWh}}$. Sähkö on siis noin $2{,}4$ kertaa kalliimpaa. Kustannussuhde $816{,}5 : 335{,}9 \approx 2{,}4$ on sama.
 **Mallivastaus c)-kohtaan:** puulämmitys on edullisempi. Johtopäätös riippuu hinnoista ja hyötysuhteista. Jos puun hinta olisi yli noin $0{,}44\,\tfrac{\text{€}}{\text{kg}}$, sähkö olisi halvempaa. Malli olettaa, että sisälämpötila on vakio ja että kuukausien keskilämpötilat riittävät. Malli olettaa myös, että vain $UA$ kuvaa häviöt. Ilmanvaihto, takan käyttämisen vaiva ja puun varastointi eivät näy laskussa. Esimerkkiaineiston hinnat ja lämpötilat ovat keksittyjä.
 
 ## fy3-16-L3-05
@@ -327,7 +327,7 @@ Yhteensä $Q = 21{,}32 \cdot 10^{9}\,\text{J}$, ja teho $P = \dfrac{21{,}32 \cdo
 ## fy3-16-L1-09
 **Annettu:** veden massa $m = 0{,}30\,\text{kg}$, lämpötila $100\,{}^\circ\text{C}$. Taulukosta (MAFY-taulukko, aineiden olomuodon muutokset, vesi) $r = 2260\,\text{kJ/kg}$.
 **Kysytty:** höyrystymiseen sitoutuva lämpö $Q$ kilojouleina
-**Periaate:** Vesi on jo kiehumispisteessä. Siksi sen lämpötila ei muutu. Kaikki lämpö kuluu olomuodon muutokseen. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon lämpöä tarvitaan yhden kilogramman höyrystämiseen. Lämpö otetaan keittolevyltä. Energia säilyy.
+**Periaate:** Vesi on jo kiehumispisteessä. Siksi sen lämpötila ei muutu. Kaikki lämpö kuluu olomuodon muutokseen. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon lämpöä tarvitaan yhden kilogramman höyrystämiseen. Lämpö otetaan keittolevyltä.
 **Kaava:** $Q = rm$
 **Muunnokset:** Ei tarvita. Luku $r$ on yksikössä $\text{kJ/kg}$ ja massa on kilogrammoina. Tulos tulee suoraan kilojouleina.
 **Sijoitus:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}30\,\text{kg} = 678\,\text{kJ}$
@@ -337,7 +337,7 @@ Yhteensä $Q = 21{,}32 \cdot 10^{9}\,\text{J}$, ja teho $P = \dfrac{21{,}32 \cdo
 ## fy3-16-L2-09
 **Annettu:** kuvaajasta luettuna lämpötila nousee pisteestä $(0\,\text{s};\ 20\,{}^\circ\text{C})$ pisteeseen $(180\,\text{s};\ 60\,{}^\circ\text{C})$. Lisäksi $m = 2{,}0\,\text{kg}$ ja $P = 400\,\text{W}$.
 **Kysytty:** ominaislämpökapasiteetti $c$ yksikössä $\text{J/(kg}\cdot\text{K)}$
-**Periaate:** Energia säilyy. Koko vastuksen teho siirtyy kappaleeseen. Ajassa $t$ siirtyvä energia $Pt$ lämmittää kappaletta: $Pt = Q = cm\Delta T$.
+**Periaate:** Koko vastuksen teho siirtyy kappaleeseen. Energian säilymislain mukaan ajassa $t$ siirtyvä energia $Pt$ lämmittää kappaletta: $Pt = Q = cm\Delta T$.
 **Kuvaajan lukeminen:** Teho on vakio. Siksi kuvaaja on suora. Alkupiste on ruudukon risteyksessä $(0\,\text{s};\ 20\,{}^\circ\text{C})$. Loppupiste on risteyksessä $(180\,\text{s};\ 60\,{}^\circ\text{C})$. Ruudukon väli on $20\,\text{s}$ ja $10\,{}^\circ\text{C}$. Aika on siis $t = 180\,\text{s}$. Lämpötilan muutos on $\Delta T = 60 - 20 = 40\,{}^\circ\text{C} = 40\,\text{K}$.
 **Kaava:** $$\begin{aligned} E &= P\,t \\
 Q &= c\,m\,\Delta T \\
@@ -349,7 +349,7 @@ $$
 **Muunnokset:** Lämpötilan muutos on yhtä suuri celsiusasteina ja kelvineinä, $\Delta T = 40\,\text{K}$. Teho $\text{W}$ kertaa aika $\text{s}$ on jouleina. Muita muunnoksia ei tarvita.
 **Sijoitus:** $c = \dfrac{400\,\text{W} \cdot 180\,\text{s}}{2{,}0\,\text{kg} \cdot 40\,\text{K}} = \dfrac{72\,000\,\text{J}}{80\,\text{kg}\cdot\text{K}} = 900\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Vastaus:** $c \approx 900\,\text{J/(kg}\cdot\text{K)}$. Vastaus annetaan kahdella merkitsevällä numerolla, kuten massa $2{,}0\,\text{kg}$.
-**Järkevyys:** Arvo on metallille tyypillinen. Se vastaa alumiinin ominaislämpökapasiteettia $900\,\text{J/(kg}\cdot\text{K)}$. Se on selvästi pienempi kuin veden $4190\,\text{J/(kg}\cdot\text{K)}$. Metalleilla näin onkin. Oletus häviöttömyydestä tekee todellisesta arvosta hieman pienemmän.
+**Järkevyys:** Arvo on metallille tyypillinen. Se vastaa alumiinin ominaislämpökapasiteettia $900\,\text{J/(kg}\cdot\text{K)}$. Se on selvästi pienempi kuin veden $4190\,\text{J/(kg}\cdot\text{K)}$. Metalleilla näin onkin. Häviöitä ei otettu huomioon, joten todellinen arvo on hieman laskettua pienempi.
 
 ## fy3-16-L2-10
 **Annettu:** jään massa $m = 0{,}60\,\text{kg}$, alkulämpötila $-16\,{}^\circ\text{C}$ ja siirtyvä teho $P = 25\,\text{W}$. Kuvaajasta luettuna kaiken jään sulaminen vaatii energian $Q$.

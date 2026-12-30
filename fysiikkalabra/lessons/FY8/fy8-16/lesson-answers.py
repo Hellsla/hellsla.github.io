@@ -76,13 +76,13 @@ a["ordinary"] = 100 * 0.02242 / 0.6766 ** 2                 # 4,9 %
 a["dark-matter"] = 100 * 0.3111 - a["ordinary"]             # 26,2 %
 a["dark-energy"] = 100 * 0.6889                             # 68,9 %
 
-# ---------------------------------------------------------------- siirto: calcium K line 393,4 nm seen at 401,3 nm
-si_dlam = 401.3 - CAK                       # 7,9 nm
-a["siirto-z"] = si_dlam / CAK               # 0,020081
-a["siirto-v"] = C_KMS * a["siirto-z"]       # 6020 km/s
-a["siirto-d"] = a["siirto-v"] / 70          # 86,0 Mpc -> 86 Mpc (Δλ has two figures)
-a["siirto-d-lam"] = C_KMS * si_dlam / 401.3 / 70   # mistake: divided by the observed λ: 84,3 Mpc
-a["siirto-d-ms"] = 2.998e8 * a["siirto-z"] / 70    # mistake: c in m/s: 8,6e4
+# ---------------------------------------------------------------- siirto: calcium K line 393,4 nm seen at 417,0 nm
+si_dlam = 417.0 - CAK                       # 23,6 nm
+a["siirto-z"] = si_dlam / CAK               # 0,059990
+a["siirto-v"] = C_KMS * a["siirto-z"]       # 17 985 km/s
+a["siirto-d"] = a["siirto-v"] / 70          # 256,9 Mpc -> 260 Mpc (H0 has two figures)
+a["siirto-d-lam"] = C_KMS * si_dlam / 417.0 / 70   # mistake: divided by the observed λ: 242,4 Mpc
+a["siirto-d-ms"] = 2.998e8 * a["siirto-z"] / 70    # mistake: c in m/s: 2,569e5
 
 # ---------------------------------------------------------------- tarkistus-2: task figure, a line through (250 Mpc, 18 000 km/s)
 a["t2-H0"] = 18000 / 250                    # 72 km/s/Mpc

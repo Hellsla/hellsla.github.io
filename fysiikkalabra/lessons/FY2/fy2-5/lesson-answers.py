@@ -37,4 +37,5 @@ a["siirto_mistake_g"] = 46 * 230 * 0.60                   # 6 348 MJ (forgot g -
 a["tark2_kWh"] = H_bens / 3.6                             # 43 : 3,6 = 11,94 kWh -> 12 kWh
 a["tark2_mistake_kWh"] = H_bens * 3.6                     # 154,8 (multiplied instead of divided)
 # one litre of petrol (about 0,74 kg) in food terms etc. are not used
+a["lippu_pelletti_hyoty"] = 17 * 10 * 0.85              # exit ticket 2: 170 MJ released, 0,85 · 170 = 144,5 MJ -> 1,4 · 10^2 MJ
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

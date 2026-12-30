@@ -1,0 +1,335 @@
+{
+ "v": 1,
+ "id": "fy7-r-kaksi-johdinta",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-4"
+ ],
+ "taito": "kahden-johtimen-voima",
+ "siemen": 20261700,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "voima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i1": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "i2": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "d": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "N/A^2",
+     "sn": 6,
+     "alue": [
+      "0.00000125664",
+      "0.00000125664"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kisko",
+     "alue": {
+      "i1": [
+       "5.00",
+       "99.9"
+      ],
+      "i2": [
+       "5.00",
+       "99.9"
+      ],
+      "l": [
+       "1.00",
+       "9.99"
+      ],
+      "d": [
+       "1.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "kaapeli",
+     "alue": {
+      "i1": [
+       "5.00",
+       "99.9"
+      ],
+      "i2": [
+       "5.00",
+       "99.9"
+      ],
+      "l": [
+       "1.00",
+       "9.99"
+      ],
+      "d": [
+       "1.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mu * i1 * i2 * l / (2 * 3.1416 * d)",
+    "yksikko": "mN",
+    "sn": [
+     "i1",
+     "i2",
+     "l",
+     "d"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 100"
+   ],
+   "virheet": [
+    {
+     "id": "voima-l-puuttuu",
+     "kaava": "mu * i1 * i2 / (2 * 3.1416 * d) * 100000"
+    },
+    {
+     "id": "voima-cm",
+     "kaava": "mu * i1 * i2 * l / (2 * 3.1416 * d) * 1000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-4-wires.webp"
+  },
+  {
+   "id": "etaisyys",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i1": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "i2": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "F": {
+     "yksikko": "mN",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "N/A^2",
+     "sn": 6,
+     "alue": [
+      "0.00000125664",
+      "0.00000125664"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kaapeli",
+     "alue": {
+      "i1": [
+       "10.0",
+       "99.9"
+      ],
+      "i2": [
+       "10.0",
+       "99.9"
+      ],
+      "l": [
+       "1.00",
+       "9.99"
+      ],
+      "F": [
+       "1.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mu * i1 * i2 * l / (2 * 3.1416 * F)",
+    "yksikko": "cm",
+    "sn": [
+     "i1",
+     "i2",
+     "l",
+     "F"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 50",
+    "vastaus > 0.5"
+   ],
+   "virheet": [
+    {
+     "id": "etaisyys-kaanteinen",
+     "kaava": "2 * 3.1416 * F / (mu * i1 * i2 * l) / 10"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-4-wires.webp"
+  },
+  {
+   "id": "suunta-sama",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "koti"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "veta"
+    },
+    {
+     "id": "hylki"
+    },
+    {
+     "id": "eivoimaa"
+    }
+   ],
+   "oikea": "veta"
+  },
+  {
+   "id": "suunta-vasta",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "koti"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "veta"
+    },
+    {
+     "id": "hylki"
+    },
+    {
+     "id": "eivoimaa"
+    }
+   ],
+   "oikea": "hylki"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "voima",
+   "syote": {
+    "i1": "5.31",
+    "i2": "35.0",
+    "l": "4.81",
+    "d": "2.12",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "8.43"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "i1": "5.51",
+    "i2": "6.59",
+    "l": "1.83",
+    "d": "17.2",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "0.0773"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "i1": "31.0",
+    "i2": "39.5",
+    "l": "8.12",
+    "d": "1.99",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "99.9"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "i1": "7.60",
+    "i2": "40.1",
+    "l": "6.74",
+    "d": "4.22",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "9.73"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i1": "29.8",
+    "i2": "48.3",
+    "l": "5.36",
+    "F": "7.44",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "20.7"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i1": "10.1",
+    "i2": "17.5",
+    "l": "1.10",
+    "F": "6.94",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "0.560"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i1": "25.9",
+    "i2": "94.4",
+    "l": "7.36",
+    "F": "7.22",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "49.8"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i1": "44.0",
+    "i2": "26.5",
+    "l": "1.48",
+    "F": "1.73",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "suunta-sama",
+   "syote": {},
+   "vastaus": "veta"
+  },
+  {
+   "variantti": "suunta-vasta",
+   "syote": {},
+   "vastaus": "hylki"
+  }
+ ]
+}

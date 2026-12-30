@@ -81,7 +81,7 @@
 **Muunnokset:** $A = 6{,}0 \cdot 0{,}01\,\text{m} \cdot 8{,}0 \cdot 0{,}01\,\text{m} = 0{,}0048\,\text{m}^2$ ja $f = \dfrac{1200}{60\,\text{s}} = 20\,\text{Hz}$
 **Sijoitus:** $$\begin{aligned} e_0 &= 150 \cdot 0{,}25\,\text{T} \cdot 0{,}0048\,\text{m}^2 \\ &\cdot 2\pi \cdot 20\,\tfrac{1}{\text{s}} \\ &= 22{,}62\,\text{V} \end{aligned}$$
 **Vastaus:** $23\,\text{V}$, kaksi merkitsevää numeroa kuten käämin mitoissa ja magneettivuon tiheydessä.
-**Järkevyys:** Pyöreillä luvuilla $$\begin{aligned} &150 \cdot 0{,}25\,\text{T} \cdot 0{,}005\,\text{m}^2 \\ &\approx 0{,}19\,\text{Wb} \end{aligned}$$ ja $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, joten $e_0 \approx 23\,\text{V}$. Jos pyörimisnopeutta $1200\,\text{r/min}$ olisi käytetty hertseinä, tulos olisi $60$-kertainen.
+**Järkevyys:** Pyöreillä luvuilla $$\begin{aligned} &150 \cdot 0{,}25\,\text{T} \cdot 0{,}005\,\text{m}^2 \\ &\approx 0{,}19\,\text{Wb} \end{aligned}$$ ja $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, joten $e_0 \approx 24\,\text{V}$, samaa suuruusluokkaa kuin $23\,\text{V}$. Jos pyörimisnopeutta $1200\,\text{r/min}$ olisi käytetty hertseinä, tulos olisi $60$-kertainen.
 
 ## fy7-7-L2-02
 **Annettu:** kierroksia $N = 200$, pinta-ala $A = 30\,\text{cm}^2$, kuvaajasta luettu huippuarvo ja jaksonaika
@@ -111,14 +111,14 @@
 **Kaava:** $P = \dfrac{E}{t}$ ja osuus $= \dfrac{P}{P_\text{n}} \cdot 100\,\%$
 **Muunnokset:** $t = 366 \cdot 24\,\text{h} = 8784\,\text{h}$, $E = 19{,}8\,\text{TWh} = 19{,}8 \cdot 10^{12}\,\text{Wh}$ ja $P_\text{n} = 8358\,\text{MW} = 8358 \cdot 10^{6}\,\text{W}$
 **Sijoitus:** $P = \dfrac{19{,}8 \cdot 10^{12}\,\text{Wh}}{8784\,\text{h}} = 2{,}254 \cdot 10^{9}\,\text{W}$ ja osuus $$\begin{aligned} &= \dfrac{2{,}254 \cdot 10^{9}\,\text{W}}{8358 \cdot 10^{6}\,\text{W}} \cdot 100\,\% \\ &= 26{,}97\,\% \end{aligned}$$
-**Vastaus:** $27\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska tuotanto $19{,}8\,\text{TWh}$ on ilmoitettu kolmella numerolla ja tulos on arvio.
+**Vastaus:** $27\,\%$. Tulos on arvio, joten se ilmoitetaan kahdella merkitsevällä numerolla.
 **Järkevyys:** Tuulivoimaloiden keskiteho on tyypillisesti neljännes tai kolmannes nimellistehosta, joten $27\,\%$ on uskottava. Todellinen osuus on hieman suurempi. Nimellisteho kasvoi vuoden aikana, joten alkuvuonna voimaloita oli vähemmän kuin vuoden lopussa.
 
 ## fy7-7-L2-05
 **Annettu:** taulukon $14$ mittapistettä, joissa jännite $e$ on ajan $t$ funktiona; jännite on sinimuotoinen
 **Kysytty:** a) jaksonaika $T$ ja taajuus $f$, b) huippuarvo $e_0$, c) tehollinen arvo $U$ voltteina
 **Periaate:** Jaksonaika on aika, jonka kuluttua jännite on taas samassa arvossa ja kulkee samaan suuntaan. Huippuarvo on jännitteen itseisarvon suurin arvo. Tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$.
-**Kuvaajan lukeminen:** Taulukossa jännite on nolla ja nousemassa hetkellä $0\,\text{ms}$ (arvo $0{,}1\,\text{V}$). Se on taas nolla ja nousemassa hetkellä $24\,\text{ms}$ (arvo $0{,}0\,\text{V}$). Siksi $T = 24\,\text{ms}$. Jännite on nolla myös hetkellä $12\,\text{ms}$ (arvo $-0{,}1\,\text{V}$) eli jakson puolivälissä. Suurin jännite on $8{,}4\,\text{V}$ hetkellä $6\,\text{ms}$ ja pienin $-8{,}4\,\text{V}$ hetkellä $18\,\text{ms}$. Siksi $e_0 = 8{,}4\,\text{V}$.
+**Taulukon lukeminen:** Taulukossa jännite on nolla ja nousemassa hetkellä $0\,\text{ms}$ (arvo $0{,}1\,\text{V}$). Se on taas nolla ja nousemassa hetkellä $24\,\text{ms}$ (arvo $0{,}0\,\text{V}$). Siksi $T = 24\,\text{ms}$. Jännite on nolla myös hetkellä $12\,\text{ms}$ (arvo $-0{,}1\,\text{V}$) eli jakson puolivälissä. Suurin jännite on $8{,}4\,\text{V}$ hetkellä $6\,\text{ms}$ ja pienin $-8{,}4\,\text{V}$ hetkellä $18\,\text{ms}$. Siksi $e_0 = 8{,}4\,\text{V}$.
 **Kaava:** $f = \dfrac{1}{T}$ ja $U = \dfrac{e_0}{\sqrt{2}}$
 **Muunnokset:** $T = 24\,\text{ms} = 24 \cdot 0{,}001\,\text{s} = 0{,}024\,\text{s}$
 **Sijoitus:** $f = \dfrac{1}{0{,}024\,\text{s}} = 41{,}7\,\text{Hz}$ ja $U = \dfrac{8{,}4\,\text{V}}{\sqrt{2}} = 5{,}94\,\text{V}$
@@ -180,7 +180,7 @@ Mitatun arvon epävarmuus $\pm 0{,}1\,\text{V}$ tulee siihen lisäksi, joten yht
 ## fy7-7-L3-04
 **Annettu:** pullodynamon käämissä kierroksia $N = 240$, pinta-ala $A = 6{,}0\,\text{cm}^2$, taulukon kuusi mittapistettä $(f, e_0)$
 **Kysytty:** a) suoran $e_0 = kf + c$ kulmakerroin $k$, b) magneettivuon tiheys $B$ ja perustelu sille, miksi suoran pitäisi kulkea origon kautta, c) huippuarvo taajuudella $22\,\text{Hz}$ ja vakiotermin merkitys
-**Periaate:** Huippuarvo $e_0 = NBA \cdot 2\pi f$ on pyörimistaajuuden lineaarinen funktio. Sen kulmakerroin on $k = NBA \cdot 2\pi$. Mittapisteisiin sovitetaan suora laskimen lineaarisella sovituksella (tai silmämääräisesti), ja kulmakertoimesta ratkaistaan $B$. Pyörimättömässä käämissä jännite on nolla, joten suoran pitäisi kulkea origon kautta. Pullodynamon rulla pyörii rengasta vasten, ja taajuus $f$ on rullan ja käämin pyörimistaajuus.
+**Periaate:** Huippuarvo $e_0 = NBA \cdot 2\pi f$ on pyörimistaajuuden lineaarinen funktio. Sen kulmakerroin on $k = NBA \cdot 2\pi$. Mittapisteisiin sovitetaan suora laskimen lineaarisella sovituksella (tai silmämääräisesti), ja kulmakertoimesta ratkaistaan $B$. Kun dynamo ei pyöri, vuo ei muutu ja jännite on nolla, joten suoran pitäisi kulkea origon kautta. Pullodynamon rulla pyörii rengasta vasten, ja taajuus $f$ on rullan ja magneetin pyörimistaajuus.
 **Kaava:** $$\begin{aligned} k &= NBA \cdot 2\pi \\ B &= \dfrac{k}{NA \cdot 2\pi} \end{aligned}$$
 **Muunnokset:** $A = 6{,}0\,\text{cm}^2 = 6{,}0 \cdot 0{,}0001\,\text{m}^2 = 6{,}0 \cdot 10^{-4}\,\text{m}^2$
 **Sijoitus:** a) Tarkistus kahdella ääripisteellä: $k \approx \dfrac{(9{,}1 - 1{,}4)\,\text{V}}{(30 - 5)\,\text{Hz}} = 0{,}308\,\tfrac{\text{V}}{\text{Hz}}$. Laskimen sovitus antaa $k = 0{,}308\,\tfrac{\text{V}}{\text{Hz}} = 0{,}308\,\text{V}\cdot\text{s}$ ja $c = -0{,}107\,\text{V}$. b) $B = \dfrac{0{,}308\,\text{V}\cdot\text{s}}{240 \cdot 6{,}0 \cdot 10^{-4}\,\text{m}^2 \cdot 2\pi} = \dfrac{0{,}308\,\text{V}\cdot\text{s}}{0{,}9048\,\text{m}^2} = 0{,}3404\,\text{T}$. c) $e_0 = 0{,}308\,\tfrac{\text{V}}{\text{Hz}} \cdot 22\,\text{Hz} - 0{,}107\,\text{V} = 6{,}67\,\text{V}$; ilman vakiotermiä tulos olisi $6{,}78\,\text{V}$.
@@ -237,5 +237,5 @@ Nopeassa liikkeessä sama vuon muutos tapahtuu lyhyemmässä ajassa. Silloin muu
 Nopeampi pyöriminen muuttaa vuota nopeammin ja kasvattaa huippuarvoa $e_0 = NBA \cdot 2\pi f$. Simulaatiossa nopea magneetin liike teki saman. Kun generaattoriin kytketään kuorma, esimerkiksi lamppu, käämissä kulkee induktiovirta. Magneettikenttä kohdistaa virralliseen käämiin voiman. Lenzin lain mukaan tämä voima vastustaa pyörimistä.
 
 Käämin pyörittäjän, esimerkiksi turbiinin, täytyy tehdä työtä tätä voimaa vastaan. Tämä mekaaninen työ muuntuu sähköenergiaksi, ja virta siirtää sen kuormaan. Ilman kuormaa jännite syntyy, mutta virtaa ei kulje eikä sähköenergiaa siirry.
-**Vastaus:** $2{,}0\,\text{mV}$ nopeassa työnnössä ja $0{,}50\,\text{mV}$ hitaassa. Tuloksissa on kaksi merkitsevää numeroa kuten vuon muutoksessa $0{,}25\,\text{mWb}$ ja ajoissa. Kierrosten lukumäärä on tarkka arvo.
+**Vastaus:** Keskimääräinen jännite on $2{,}0\,\text{mV}$ nopeassa työnnössä ja $0{,}50\,\text{mV}$ hitaassa. Tuloksissa on kaksi merkitsevää numeroa kuten vuon muutoksessa $0{,}25\,\text{mWb}$ ja ajoissa. Kierrosten lukumäärä on tarkka arvo.
 **Järkevyys:** Yksiköt sopivat: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. Jännitteiden suhde on $2{,}0\,\text{mV} : 0{,}50\,\text{mV} = 4$. Aikojen suhde on sama, $2{,}0\,\text{s} : 0{,}50\,\text{s} = 4$. Näin pitääkin olla, koska jännite on kääntäen verrannollinen aikaan. Millivolttien suuruusluokka on uskottava käämille, jossa on neljä kierrosta. Generaattorin käämissä kierroksia on satoja ja vuo muuttuu kymmeniä kertoja sekunnissa. Siksi sen jännite on voltteja tai enemmän.

@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "The photoelectric effect",
+ "variantit": {
+  "ek": {
+   "tilanne": {
+    "cesium": "Radiation with a wavelength of ${{lam}}\\,\\text{nm}$ strikes a caesium surface. The work function of caesium is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "natrium": "Radiation with a wavelength of ${{lam}}\\,\\text{nm}$ strikes a sodium surface. The work function of sodium is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kalsium": "Radiation with a wavelength of ${{lam}}\\,\\text{nm}$ strikes a calcium surface. The work function of calcium is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the maximum kinetic energy of the emitted electrons in electron volts?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$, $W={{W}}\\,\\text{eV}$ and the constants $h$, $c$ and $e$. Asked: $E_\\text{k,max}$.",
+    "**Principle.** One photon gives its energy to one electron. The work function is used to free the electron, and the rest is the electron's kinetic energy.",
+    "**Formula.** $hf=W+E_\\text{k,max}$ and $f=c/\\lambda$, so $E_\\text{k,max}=\\dfrac{hc}{\\lambda}-W$.",
+    "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. In electron volts $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, because $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$ and $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Substitution.** $E_\\text{k,max}=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}-{{W}}\\,\\text{eV}$",
+    "**Answer.** $E_\\text{k,max}\\approx{{a}}\\,\\text{eV}$. The result is a difference of two energies, so it is given to the nearest hundredth, like the work function.",
+    "**Reasonableness.** The kinetic energy is positive, so electrons are emitted. It is smaller than the photon energy, because part of the energy is used for the work function."
+   ]
+  },
+  "us": {
+   "tilanne": {
+    "kalium": "Radiation with a wavelength of ${{lam}}\\,\\text{nm}$ strikes a potassium surface. The work function of potassium is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "magnesium": "Radiation with a wavelength of ${{lam}}\\,\\text{nm}$ strikes a magnesium surface. The work function of magnesium is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "sinkki": "Radiation with a wavelength of ${{lam}}\\,\\text{nm}$ strikes a zinc surface. The work function of zinc is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What stopping voltage stops even the fastest electrons?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$, $W={{W}}\\,\\text{eV}$ and the constants $h$, $c$ and $e$. Asked: the stopping voltage $U_\\text{s}$.",
+    "**Principle.** One photon gives its energy to one electron, and what remains after the work function is kinetic energy. The stopping voltage does work on the electron equal to the maximum kinetic energy.",
+    "**Formula.** $eU_\\text{s}=\\dfrac{hc}{\\lambda}-W$, so $U_\\text{s}=\\dfrac{hc}{\\lambda e}-\\dfrac{W}{e}$.",
+    "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Dividing by the elementary charge gives $\\dfrac{hc}{e}\\approx1240\\,\\text{V}\\cdot\\text{nm}$ and $\\dfrac{W}{e}={{W}}\\,\\text{V}$.",
+    "**Substitution.** $U_\\text{s}=\\dfrac{1240\\,\\text{V}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}-{{W}}\\,\\text{V}$",
+    "**Answer.** $U_\\text{s}\\approx{{a}}\\,\\text{V}$. The result is a difference of two energies, so it is given to the nearest hundredth, like the work function.",
+    "**Reasonableness.** The stopping voltage in volts is the same number as the maximum kinetic energy in electron volts, and it is smaller than the photon energy in electron volts."
+   ]
+  },
+  "raja": {
+   "tilanne": {
+    "katodi": "The cathode of a photocell is coated with a metal from which light frees electrons. The work function of the metal is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "levy": "A metal plate in a vacuum tube is illuminated. The work function of the metal is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "nayte": "A pure metal sample is studied in a laboratory by illuminating it. The work function of the metal is ${{W}}\\,\\text{eV}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the longest wavelength, the threshold wavelength, that frees electrons?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $W={{W}}\\,\\text{eV}$ and the constants $h$, $c$ and $e$. Asked: the threshold wavelength $\\lambda_0$.",
+    "**Principle.** At the threshold wavelength the photon energy is just enough for the work function, and the electron is left with no kinetic energy.",
+    "**Formula.** $\\dfrac{hc}{\\lambda_0}=W$, so $\\lambda_0=\\dfrac{hc}{W}$.",
+    "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. In electron volts $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, because $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$ and $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Substitution.** $\\lambda_0=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{W}}\\,\\text{eV}}$",
+    "**Answer.** $\\lambda_0\\approx{{a}}\\,\\text{nm}$. The work function has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A larger work function needs a more energetic photon, that is a shorter wavelength. The threshold wavelengths of metals are usually in the visible or ultraviolet range."
+   ]
+  }
+ },
+ "virheet": {
+  "ek-ei-irrotustyota": "You calculated the photon energy but did not subtract the work function. Part of the photon energy is used to free the electron from the metal.",
+  "ek-lisatty": "You added the work function to the photon energy. The work function is used up in freeing the electron, so it is subtracted.",
+  "ek-jouleina": "Your answer is in joules. Divide the energy by the numerical value of the elementary charge to get electron volts: $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+  "us-ei-irrotustyota": "You calculated the photon energy divided by the elementary charge but did not subtract the work function. Only the energy left after the work function is kinetic energy.",
+  "us-lisatty": "You added the work function to the photon energy. The work function is used up in freeing the electron, so it is subtracted.",
+  "us-jouleina": "Your answer is the maximum kinetic energy in joules. The stopping voltage is $U_\\text{s}=E_\\text{k,max}/e$, so divide by the elementary charge.",
+  "raja-metreina": "Your answer is in metres. Convert the wavelength to nanometres: $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+  "raja-taajuus": "You calculated the threshold frequency in terahertz. The question asks for a wavelength: $\\lambda_0=c/f_0$."
+ }
+}

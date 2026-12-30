@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3836cf021de5481a
+CONTENT-HASH: 85fe58ce8b2b59ab
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei huomautettavaa.
 
 ## Polish
-- s8 d: the "reasonableness" criterion was dropped, but the model solution still has a Järkevyys/reasonableness paragraph (33 % vs 37 %). That is fine as an unscored model step.
+- s9 (aiempi, yhä auki), `sovella/solutions.md`: ratkaisussa 70 % = 0,70, 40 m³ ja 20 °C, tehtävässä 70,0 %, 40,0 m³ ja 20,0 °C. Kirjoita 0,700 ja 40,0 m³, jotta kolmen numeron peruste näkyy.
+- `kalvot.json` rivi 19: kaava on yhä ilman yksikköä K.
 
 ## Checked
-- Recomputed: 40/180 = 0.222 K/s; c = 900 J/(kg K) (0.4 % from 896); t = 360 s; Q = 3.78 + 50.1 = 53.9 kJ; Qv = 20.1 kJ; m_s = 0.0489 kg, left 0.101 kg. All match the criteria.
-- Part points sum to 15 in s7 (4+4+4+3) and s8 (4+3+4+4); the criteria of each part sum to the part points.
-- The significant figures stated (2 in s7, 3 in s8) are consistent with the data.
+- T = θ + 273,15 K: yksikkö sopii muuttujaluetteloon (T kelvineinä, θ celsiusasteina) ja samaan kaavaan yksikössä fy9-kaasut sekä tiedostoon `docs/fy9/kaavanimet.tsv`. Lause lämpötilaeroista ja suhteista pitää yhä paikkansa.

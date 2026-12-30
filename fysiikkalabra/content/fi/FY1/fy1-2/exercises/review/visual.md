@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e0780dd22ec79110
+CONTENT-HASH: 1039f24cb339b94a
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-2-L2-09 correct reason — "kun GHz on muunnettu hertseiksi" hints at the conversion; acceptable, optional neutral wording.
+- [Minor] exercises.json L1-05 mistake feedback — "sen on oltava kuvassa yhtä pikseliä leveämpi" reads awkwardly — "sen on oltava kuvassa leveämpi kuin yksi pikseli".
 
 ## Checked
-- fy1-2-open-exercises-L2-1280-10 (reasons, feedback, solution open): formulas \tfrac, units 1/s and rows read well.
+- Own 390 px element renders of the current preview build, every solution open: L1-05, L2-08 (BIPM text, corrected "Kilogramman"), L2-09 (Sijoitus 1,2949), L3-02 (new limit-of-3 sentence), L3-05 (Järkevyys): aligned, nothing clipped.
+- New mistake feedback read in source.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f10e9d39ee6a7796
-SCOPE: delta numbers,reflow from 98f3808a9f419fe0 base 4b05399
+CONTENT-HASH: 663764a6a40d51ad
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Kaava rows: the block now stacks every step, incl. the repeated "E = hf, f = c/lambda" opener; acceptable, no change asked.
+(none)
 
 ## Checked
-- Delta (solutions.md, Kaava step re-set as aligned blocks). Source read; rendered the built fi-easy page at 390 px with every solution open and opened the three tallest Kaava blocks (own captures; the packet has no phone-width solution shots) plus lesson-level capture open-exercises-1280.
-- Result: one equation per row, equals signs aligned, fractions and subscripts legible, no clipping, scrollWidth 390, no KaTeX element beyond the viewport; the rest of the solution (Sijoitus, Vastaus, Järkevyys) unchanged.
-- Other captures not opened.
+- Delta only, own 390 px element captures of the fi-easy preview, open solution: the changed Järkevyys/Reasonableness sentence of 11-6 (fission of heavy nuclei) wraps cleanly.
+- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

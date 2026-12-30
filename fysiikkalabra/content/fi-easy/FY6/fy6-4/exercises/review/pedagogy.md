@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e3dadaa5c7980891
-SCOPE: delta numbers from 0b05edf64718632e base a2442fe
+CONTENT-HASH: 37e6b63df61c81ee
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- Some Kaava lines (e.g. L1-02) are still long display lines on a phone (carried over).
+- content/fi-easy/FY6/fy6-4/exercises/exercises.json:339 — L3-01 has the worked example's topology and method with new numbers, so it is level 2 work (level 3 still has its minimum without it) — move it to level 2 or ask something that needs reasoning, e.g. how the R3 current changes if R2 breaks.
+- content/fi-easy/FY6/fy6-4/exercises/exercises.json:336 — L2-02 feedback names "lampussa, LEDissä tai diodissa" although the task has only a lamp — "Vastus ei saa koko jännitettä. Kuinka suuri jännite on lampun yli?"
+- content/fi-easy/FY6/fy6-4/exercises/exercises.json:375 — L3-04 "Piirikaavion mukaan sen pitäisi kuitenkin olla jokin toinen" is vague — "Piirikaavion mukaan resistanssin pitäisi olla eri suuri."
+- content/fi-easy/FY6/fy6-4/exercises/solutions.md (L3-03, Vastaus) — the remark about data taken as exact and sensitivity is hard for an S2 reader — "Laskussa annetut arvot oletetaan tarkoiksi, koska pienikin muutos niissä muuttaisi tulosta paljon."
 
 ## Checked
-- Diff only removes the bare $\Sigma U = 0$ / $\Sigma I = 0$ labels from Kaava rows (all solutions); each row now starts at the plain statement ($I = I_1 + I_2$, $U = U_1 + U_2$, $R_\text{sarja} = R_a + R_b$), so the chapter no longer uses Kirchhoff notation before it is taught: the earlier Polish on this is resolved.
-- Aligned rows (`&=`) stay consistent: every step still follows from the previous one, and the Periaate lines state the same rule in words.
-- No answer, number or figure value changed; the figure tasks (task-parallel, task-mixed) are untouched and still give all values.
-- Levels, task wording, Finnish and phone captures are unchanged from the passed version.
+- 22 tasks (8, 9, 5) cover series, parallel and mixed connections; counts meet the minimums.
+- Both figures give all values, their descriptions match and no answer is shown.
+- Solutions are followable step by step; L2-07 mean 24,14 Ω and R_x 40,4 Ω agree.
+- L3-05 candidate search is complete; tolerance accepts 1,3 %.
+- Distractors and mistake feedback rest on real misconceptions.
+- Captures opened: phone stage part 1, level 2 at 1280 px (parts 4, 5, 10), level 3 part 1; nothing clipped there. Other captures not opened.

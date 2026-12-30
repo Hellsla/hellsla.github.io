@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Magneettivuo",
+ "variantit": {
+  "vuo": {
+   "tilanne": {
+    "*": "Johdinsilmukan pinta-ala on ${{A}}\\,\\text{cm}^2$. Silmukka on tasaisessa magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Kentän ja silmukan normaalin välinen kulma on ${{al}}^\\circ$. Normaali on viiva, joka on kohtisuorassa silmukan tasoa vastaan."
+   },
+   "kysymys": "Kuinka suuri magneettivuo kulkee silmukan läpi? Vastaa yksikössä $\\text{mWb}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\text{T}$, $A={{A}}\\,\\text{cm}^2$, $\\alpha={{al}}^\\circ$. Kysytty: magneettivuo $\\Phi$.",
+    "**Periaate.** Magneettivuo kertoo, kuinka paljon kenttää menee silmukan läpi. Vain se kentän osa, joka on kohtisuorassa silmukan tasoa vastaan, menee läpi.",
+    "**Kaava.** $\\Phi=BA\\cos\\alpha$",
+    "**Muunnokset.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$ ja $1\\,\\text{mWb}=10^{-3}\\,\\text{Wb}$.",
+    "**Laskeminen.** $\\Phi={{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot\\cos {{al}}^\\circ$",
+    "**Vastaus.** $\\Phi={{a}}\\,\\text{mWb}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Vuo on pienempi kuin $BA$, koska silmukka on vinossa."
+   ],
+   "kuva_alt": "Kolme kuvaa vierekkäin. Kenttäviivat osoittavat oikealle. Ensimmäisessä silmukka on pystyssä, toisessa vinossa ja kolmannessa vaakasuorassa kentän suuntaisena."
+  },
+  "kentta": {
+   "tilanne": {
+    "*": "Silmukan pinta-ala on ${{A}}\\,\\text{cm}^2$. Silmukka on tasaisessa magneettikentässä. Magneettivuo silmukan läpi on ${{P}}\\,\\text{mWb}$. Kentän ja silmukan normaalin välinen kulma on ${{al}}^\\circ$. Normaali on viiva, joka on kohtisuorassa silmukan tasoa vastaan."
+   },
+   "kysymys": "Kuinka suuri on magneettivuon tiheys?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Phi={{P}}\\,\\text{mWb}$, $A={{A}}\\,\\text{cm}^2$, $\\alpha={{al}}^\\circ$. Kysytty: magneettivuon tiheys $B$.",
+    "**Periaate.** Magneettivuo kertoo, kuinka paljon kenttää menee silmukan läpi. Vain se kentän osa, joka on kohtisuorassa silmukan tasoa vastaan, menee läpi.",
+    "**Kaava.** $\\Phi=BA\\cos\\alpha\\;\\Rightarrow\\; B=\\dfrac{\\Phi}{A\\cos\\alpha}$",
+    "**Muunnokset.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$ ja $1\\,\\text{mWb}=10^{-3}\\,\\text{Wb}$.",
+    "**Laskeminen.** $B=\\dfrac{ {{P}}\\cdot10^{-3}\\,\\text{Wb}}{ {{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot\\cos {{al}}^\\circ}$",
+    "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kenttä on suurempi kuin $\\Phi:A$, koska vain osa kentästä menee silmukan läpi."
+   ],
+   "kuva_alt": "Kolme kuvaa vierekkäin. Kenttäviivat osoittavat oikealle. Ensimmäisessä silmukka on pystyssä, toisessa vinossa ja kolmannessa vaakasuorassa kentän suuntaisena."
+  },
+  "kulma": {
+   "tilanne": {
+    "*": "Silmukan pinta-ala on ${{A}}\\,\\text{cm}^2$. Silmukka on tasaisessa magneettikentässä. Magneettivuo sen läpi on ${{P}}\\,\\text{mWb}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "Kuinka suuri on kentän ja silmukan normaalin välinen kulma? Vastaa asteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Phi={{P}}\\,\\text{mWb}$, $B={{B}}\\,\\text{T}$, $A={{A}}\\,\\text{cm}^2$. Kysytty: kulma $\\alpha$.",
+    "**Periaate.** Magneettivuo kertoo, kuinka paljon kenttää menee silmukan läpi. Vain se kentän osa, joka on kohtisuorassa silmukan tasoa vastaan, menee läpi.",
+    "**Kaava.** $\\Phi=BA\\cos\\alpha\\;\\Rightarrow\\;\\cos\\alpha=\\dfrac{\\Phi}{BA}$",
+    "**Muunnokset.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$ ja $1\\,\\text{mWb}=10^{-3}\\,\\text{Wb}$.",
+    "**Laskeminen.** $\\cos\\alpha=\\dfrac{ {{P}}\\cdot10^{-3}\\,\\text{Wb}}{ {{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2}$",
+    "**Vastaus.** $\\alpha={{a}}^\\circ$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Vuo on pienempi kuin $BA$. Siksi kulma on suurempi kuin $0^\\circ$."
+   ],
+   "kuva_alt": "Kolme kuvaa vierekkäin. Kenttäviivat osoittavat oikealle. Ensimmäisessä silmukka on pystyssä, toisessa vinossa ja kolmannessa vaakasuorassa kentän suuntaisena."
+  }
+ },
+ "virheet": {
+  "vuo-ei-cos": "Silmukka on vinossa. Kerro vielä $\\cos\\alpha$:lla. Kulma mitataan normaalista.",
+  "vuo-sin": "Kulma on kentän ja normaalin välinen. Siksi kaavassa on $\\cos\\alpha$.",
+  "vuo-cm2": "Muunna pinta-ala neliömetreiksi ennen sijoitusta.",
+  "kentta-ei-cos": "Vain osa kentästä menee silmukan läpi. Jaa myös $\\cos\\alpha$:lla.",
+  "kentta-sin": "Kulma mitataan normaalista. Siksi kaavassa on $\\cos\\alpha$.",
+  "kulma-sin": "Kaavassa on kosini, ei sini."
+ }
+}

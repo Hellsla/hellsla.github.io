@@ -106,7 +106,7 @@ The readings vary slightly because of random error, so the error is estimated as
 
 **Find:** the share of the systematic error $\Delta t_\text{sys}$ (reading − true time) in the true time, $\varepsilon_\text{sys}$ as a percentage, with its sign
 
-**Principle:** The delays are the same in every measurement, so they are systematic. A stopwatch that starts late lags behind and the reading is too short, and a stopwatch that stops late shows too much. So the delays act in opposite directions. The true time is obtained by subtracting the error from the reading, and the relative share is compared with the true time.
+**Principle:** The delays are the same in every measurement, so they are systematic. A stopwatch that starts late lags behind and the reading is too short, and a stopwatch that stops late shows too much. So the delays act in opposite directions. The true time is obtained by subtracting the error from the reading, and the relative share is calculated by dividing the error by the true time.
 
 **Formula:** $$\begin{aligned} t_\text{reading} &= t_\text{true} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{reading} - t_\text{true} = \tau_2 - \tau_1 \\ t_\text{true} &= t_\text{reading} - \Delta t_\text{sys} \\ \varepsilon_\text{sys} &= \dfrac{\Delta t_\text{sys}}{t_\text{true}} \cdot 100\,\% \end{aligned}$$
 
@@ -196,11 +196,11 @@ Timing ten revolutions reduces the relative share of the reaction time: the erro
 **Principle:** Repeatability tells about random error, and it is described by the half-range $\Delta V$. The difference between the mean and the known value tells about systematic error, which repeating does not reduce.
 **Formula:** $$\begin{aligned} \bar{V} &= \dfrac{V_1 + \dots + V_5}{5} \\ \Delta V &= \dfrac{V_\text{max} - V_\text{min}}{2} \\ \text{deviation} &= \bar{V}_\text{A} - V_\text{true} \end{aligned}$$
 **Conversions:** Not needed: all volumes are in millilitres.
-**Substitution:** $\bar{V}_\text{A} = \dfrac{254.7\,\text{ml}}{5} = 50.94\,\text{ml}$, so the deviation is $50.94\,\text{ml} - 50.0\,\text{ml} = 0.94\,\text{ml}$. In addition $\Delta V_\text{A} = \dfrac{51.1\,\text{ml} - 50.8\,\text{ml}}{2} = 0.15\,\text{ml}$ and $\Delta V_\text{B} = \dfrac{50.5\,\text{ml} - 49.4\,\text{ml}}{2} = 0.55\,\text{ml}$; $\bar{V}_\text{B} = 50.02\,\text{ml}$.
+**Substitution:** $\bar{V}_\text{A} = \dfrac{254.7\,\text{ml}}{5} = 50.94\,\text{ml}$, so the deviation is $50.94\,\text{ml} - 50.0\,\text{ml} = 0.94\,\text{ml}$. In addition $\Delta V_\text{A} = \dfrac{51.1\,\text{ml} - 50.8\,\text{ml}}{2} = 0.15\,\text{ml}$ and $\Delta V_\text{B} = \dfrac{50.5\,\text{ml} - 49.4\,\text{ml}}{2} = 0.55\,\text{ml} \approx 0.6\,\text{ml}$; $\bar{V}_\text{B} = 50.02\,\text{ml}$.
 **Answer:** $+0.94\,\text{ml}$. The readings are three-figure numbers, and since the error estimate $\Delta V_\text{A} = 0.15\,\text{ml}$ is to hundredths, the deviation is also given in hundredths. Series A is more repeatable ($0.15\,\text{ml} < 0.55\,\text{ml}$), but all its results are over $50\,\text{ml}$, so it has a systematic error.
 
 The mean of series B is closer to the true value, although its scatter is larger.
-**Reasonableness:** All of A's results are on the same side of the true value, and the deviation $0.94\,\text{ml}$ is a multiple of the scatter $\Delta V_\text{A} = 0.15\,\text{ml}$, so the deviation is probably not random. Good repeatability therefore does not guarantee a correct result.
+**Reasonableness:** All of A's results are on the same side of the true value, and the deviation $0.94\,\text{ml}$ is many times larger than the scatter $\Delta V_\text{A} = 0.15\,\text{ml}$, so the deviation is probably not random. Good repeatability therefore does not guarantee a correct result.
 
 ## fy1-3-L2-07
 **Given:** period $T \approx 1.5\,\text{s}$; uncertainty due to reaction time for the whole measured time $\Delta t = 0.2\,\text{s}$ (an estimate); required relative uncertainty at most $1\,\%$
@@ -264,7 +264,7 @@ To detect a difference, more accurate timing would be needed, for example a ligh
 **Formula:** $$\begin{aligned} \bar{x} &= \dfrac{x_1 + x_2 + x_3 + x_4 + x_5}{5} \\ \text{deviation} &= \dfrac{\bar{x} - \rho_\text{table}}{\rho_\text{table}}\cdot100\,\% \end{aligned}$$
 **Conversions:** All densities are in $\text{g/cm}^3$, so no conversions are needed; the deviation is a dimensionless ratio multiplied by one hundred to give percent.
 **Substitution:** $$\begin{aligned} \bar{x} &= \dfrac{\begin{matrix} 1.004 + 1.012 + 1.008 \\ {} + 1.014 + 1.012 \end{matrix}}{5}\,\dfrac{\text{g}}{\text{cm}^3} \\ &= 1.010\,\dfrac{\text{g}}{\text{cm}^3} \end{aligned}$$ and $$\begin{aligned} &\text{deviation} \\ &= \dfrac{1.010 - 0.998206}{0.998206} \\ &\cdot100\,\% \\ &= 1.18\,\% \end{aligned}$$
-**Answer:** $1.2\,\%$ (more precisely $1.18\,\%$), two significant figures, because the difference $$\begin{aligned} &1.010\,\text{g/cm}^3 \\ &- 0.998\,\text{g/cm}^3 \\ &= 0.012\,\text{g/cm}^3 \end{aligned}$$ has two significant figures. The table value is from the MAFY table (density of water at different temperatures); an answer within about $\pm 4\,\%$ is accepted.
+**Answer:** $1.2\,\%$ (more precisely $1.18\,\%$), two significant figures, because the difference $$\begin{aligned} &1.010\,\text{g/cm}^3 \\ &- 0.998\,\text{g/cm}^3 \\ &= 0.012\,\text{g/cm}^3 \end{aligned}$$ has two significant figures. The table value is from the MAFY table (density of water at different temperatures).
 
 Additionally: the error estimate is $$\begin{aligned} \Delta x &= \tfrac{1.014 - 1.004}{2}\,\text{g/cm}^3 \\ &= 0.005\,\text{g/cm}^3 \end{aligned}$$, so the interval $\bar{x} \pm \Delta x$ is $1.005\ldots1.015\,\text{g/cm}^3$ and does not contain the table value: the measurements probably have a systematic error.
 **Reasonableness:** All measurements are above the table value and the deviation is over one percent, but the density of water is about $1\,\text{g/cm}^3$, so the mean is of the right size and the deviation is small.
@@ -332,7 +332,7 @@ The theory would change only if independent experiments repeated the result. OPE
 
 **Answer:** The relative deviation is $\dfrac{\Delta t}{t} \approx 0.0025\,\%$, or $2.5\cdot10^{-5}$ (calculated value $0.00246\,\%$), two significant figures, because the deviation $60\,\text{ns}$ is given to two figures.
 
-**Reasonableness:** Light travels a kilometre in about $3.3\,\mu\text{s}$, so $730\,\text{km}$ takes about $730 \cdot 3.3\,\mu\text{s} \approx 2.4\,\text{ms}$. The deviation $60\,\text{ns}$ is about $40\,000$ times smaller than the travel time, which matches the ratio $2.5\cdot10^{-5}$. That is why the result was taken seriously only once the accuracy of the timing had been checked.
+**Reasonableness:** Light travels a kilometre in about $3.3\,\mu\text{s}$, so $730\,\text{km}$ takes about $730 \cdot 3.3\,\mu\text{s} \approx 2.4\,\text{ms}$. The deviation $60\,\text{ns}$ is about $40\,000$ times smaller than the travel time, which matches the ratio $2.5\cdot10^{-5}$. That is why the accuracy of the timing had to be checked before such a result could be trusted.
 
 ## fy1-3-L1-10
 **Find:** the order of magnitude of the mass $m$ of the water in the tub.

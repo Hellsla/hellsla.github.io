@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f39261485f39aebc
+CONTENT-HASH: 7f2e8430b4a50998
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: P = RI^2: 3^2 = 9 times (R constant, a fair simplification); RCD box: compares the phase and neutral currents, trips when the difference exceeds the trip current, typically 30 mA, consistent with line 264; I = (1100 W + 700 W)/230 V = 7,8 A, recomputed; worked-example paragraph split, no change in content.
+- batch delta review: 4500 W : 200 V = 22,5 A and 9,6 + 4,3 + 5,7 = 19,6 A recomputed; "Ihmistä sulake suojaa vain yhdessä suojamaadoituksen kanssa" names the right subject and agrees with the residual-current passage after it.

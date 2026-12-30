@@ -1,7 +1,7 @@
 ## fy8-k1
 
 ### a)
-**Perustelu:** Valosähköisessä ilmiössä yksi fotoni irrottaa yhden elektronin. Elektronin suurin liike-energia on $E_\text{k,max} = hf - W$, joka riippuu vain taajuudesta ja irrotustyöstä, ei intensiteetistä. Intensiteetin kaksinkertaistaminen tarkoittaa kaksi kertaa niin monta fotonia sekunnissa, joten myös irtoavia elektroneja on kaksi kertaa niin paljon. Vaihtoehto, jossa liike-energia kaksinkertaistuu, perustuu virheelliseen käsitykseen, että kirkkaampi valo antaa jokaiselle elektronille enemmän energiaa; energia kasvaisi vain taajuuden kasvaessa.
+**Perustelu:** Valosähköisessä ilmiössä yksi fotoni irrottaa yhden elektronin. Elektronin suurin liike-energia on $E_\text{k,max} = hf - W$, joka riippuu vain taajuudesta ja irrotustyöstä, ei intensiteetistä. Intensiteetin kaksinkertaistaminen tarkoittaa kaksi kertaa niin monta fotonia sekunnissa, joten myös irtoavia elektroneja on sekunnissa kaksi kertaa niin paljon. Vaihtoehto, jossa liike-energia kaksinkertaistuu, perustuu virheelliseen käsitykseen, että kirkkaampi valo antaa jokaiselle elektronille enemmän energiaa; energia kasvaisi vain taajuuden kasvaessa.
 
 ### b)
 **Perustelu:** Pysäytysjännitteelle $eU_\text{s} = hf - W$, joten kuvaajan suora leikkaa vaaka-akselin kynnystaajuudella $f_0$, jolla $hf_0 = W$. Jatkamalla suoraa kohti jännitettä $0$ saadaan $f_0 \approx 5{,}6 \cdot 10^{14}\,\text{Hz}$, joten $W = hf_0$. Sijoitus:
@@ -26,7 +26,7 @@ Suhde $3{,}0$ syntyy, jos energian luullaan olevan verrannollinen lukuun $\tfrac
 **Perustelu:** Kun $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$, kynnysjännite on kääntäen verrannollinen aallonpituuteen. Sinisen LEDin kynnysjännite on $1{,}9\,\text{V} \cdot \tfrac{650}{450} \approx 2{,}7\,\text{V}$. Lyhyempi aallonpituus tarkoittaa suurempaa fotonin energiaa, joten jännite kasvaa; arvo $1{,}3\,\text{V}$ saadaan kääntämällä suhde väärinpäin. Arvo $4{,}0\,\text{V}$ syntyy, jos suhde korotetaan toiseen potenssiin ($1{,}9\,\text{V} \cdot 1{,}44^2 \approx 4{,}0\,\text{V}$), vaikka riippuvuus on suoraan käänteinen. Arvo $1{,}9\,\text{V}$ on punaisen LEDin kynnysjännite; se pätisi vain, jos aallonpituudella ei olisi vaikutusta.
 
 ### f)
-**Perustelu:** Stimuloidussa emissiossa virittyneen atomin ohi kulkeva fotoni, jonka energia vastaa siirtymää, saa atomin siirtymään alemmalle tasolle ja lähettämään toisen fotonin, joka on samassa vaiheessa, samalla taajuudella ja samaan suuntaan. Tästä kasvaa koherentti, yhdensuuntainen laservalo.
+**Perustelu:** Stimuloidussa emissiossa virittyneen atomin ohi kulkeva fotoni, jonka energia vastaa siirtymää, saa atomin siirtymään alemmalle tasolle ja lähettämään toisen fotonin, joka on samassa vaiheessa, samalla taajuudella, samaan suuntaan ja samalla tavalla polarisoitunut. Tästä kasvaa koherentti, yhdensuuntainen laservalo.
 
 Absorptio ja satunnaisiin suuntiin tapahtuva spontaani emissio kuvaavat tavallista valonlähdettä, ja fotoni ei jakaudu kahdeksi: uuden fotonin energia tulee atomilta, joka luovuttaa koko siirtymän energian, joten molemmilla fotoneilla on koko siirtymän energia $hf$.
 
@@ -139,7 +139,7 @@ Vaihtoehto $16\,\text{h}$ on neljä puoliintumisaikaa, jolloin aktiivisuus on vi
   <line x1="90" y1="256.5" x2="302.5" y2="256.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="379" y1="160.5" x2="379" y2="510" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="160.5" x2="379" y2="160.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="222.5" y="422.5" width="154" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ekstrapolointi}$</span></div></foreignObject>
+  <foreignObject x="222.5" y="422.5" width="154" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#5f6874"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ekstrapolointi}$</span></div></foreignObject>
   <foreignObject x="387" y="174.5" width="115" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(6{,}8;\ 2{,}78)$</span></div></foreignObject>
   <foreignObject x="312.5" y="270.5" width="115" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(5{,}0;\ 2{,}02)$</span></div></foreignObject>
 </svg>
@@ -168,12 +168,110 @@ Vaihtoehto $16\,\text{h}$ on neljä puoliintumisaikaa, jolloin aktiivisuus on vi
 **Vastaus:** $h = (6{,}8 \pm 0{,}6) \cdot 10^{-34}\,\text{J}\,\text{s}$. Tunnettu arvo $6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on tällä välillä, joten mittaus on sopusoinnussa tunnetun arvon kanssa.
 **Järkevyys:** Suhteellinen epävarmuus on noin $9\,\%$, mikä sopii viiden pisteen mittaukseen, jossa jokaisella jännitteellä on epävarmuus $\pm 0{,}05\,\text{V}$ eli $2$–$3\,\%$ lukemasta.
 
+<svg data-fig="fy8-k2-lines" viewBox="0 0 600 950" role="img" aria-label="Kaksi kuvaajaa LEDien kynnysjännitteestä taajuuden funktiona, mittakaavassa. Ylempi näyttää mittausalueen: viisi pistettä virhepalkkeineen plus miinus 0,05 volttia sekä jyrkin ja loivin suora, jotka kulkevat kaikkien palkkien sisällä. Alemmassa suorat on jatkettu katkoviivoina pystyakselille taajuuteen nolla: jyrkin leikkaa akselin kohdassa −0,32 volttia ja loivin kohdassa +0,11 volttia, joten origo on niiden välissä." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="1.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Mittausalue}$</div></foreignObject>
+  <line x1="181.5" y1="430" x2="181.5" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="263" y1="430" x2="263" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="344.5" y1="430" x2="344.5" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="426" y1="430" x2="426" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="507.5" y1="430" x2="507.5" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="404.5" x2="540" y2="404.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="303" x2="540" y2="303" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="201.5" x2="540" y2="201.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="100" x2="540" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="430" x2="554" y2="430" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M566,430 L553,436 L553,424 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="431" x2="100" y2="86" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,74 L106,87 L94,87 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="181.5" y1="430" x2="181.5" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="159" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5{,}0$</div></foreignObject>
+  <line x1="263" y1="430" x2="263" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="240.5" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5{,}5$</div></foreignObject>
+  <line x1="344.5" y1="430" x2="344.5" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6{,}0$</div></foreignObject>
+  <line x1="426" y1="430" x2="426" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="403.5" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6{,}5$</div></foreignObject>
+  <line x1="507.5" y1="430" x2="507.5" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="485" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$7{,}0$</div></foreignObject>
+  <line x1="93" y1="404.5" x2="100" y2="404.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="390" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}8$</div></foreignObject>
+  <line x1="93" y1="303" x2="100" y2="303" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="288.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2{,}2$</div></foreignObject>
+  <line x1="93" y1="201.5" x2="100" y2="201.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="187" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2{,}6$</div></foreignObject>
+  <line x1="93" y1="100" x2="100" y2="100" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="85.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3{,}0$</div></foreignObject>
+  <foreignObject x="90" y="43.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{k}\ (\text{V})$</div></foreignObject>
+  <polyline points="124.5,399 523.5,112.5" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="124.5,378.5 523.5,138.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="148.5" y1="389.5" x2="148.5" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="141.5" y1="389.5" x2="155.5" y2="389.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="141.5" y1="364" x2="155.5" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="148.5" cy="376.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="194.5" y1="349" x2="194.5" y2="323.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="187.5" y1="349" x2="201.5" y2="349" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="187.5" y1="323.5" x2="201.5" y2="323.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="194.5" cy="336" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="297.5" y1="288" x2="297.5" y2="262.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="290.5" y1="288" x2="304.5" y2="288" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="290.5" y1="262.5" x2="304.5" y2="262.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="297.5" cy="275" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="406" y1="209" x2="406" y2="184" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="399" y1="209" x2="413" y2="209" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="399" y1="184" x2="413" y2="184" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="406" cy="196.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="503" y1="153.5" x2="503" y2="128" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="496" y1="153.5" x2="510" y2="153.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="496" y1="128" x2="510" y2="128" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="503" cy="140.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="245" y="141.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{jyrkin}$</span></div></foreignObject>
+  <foreignObject x="401.5" y="268.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{loivin}$</span></div></foreignObject>
+  <foreignObject x="453" y="469.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
+  <line x1="12" y1="508" x2="588" y2="508" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="519.5" width="320" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Jatkettuina pystyakselille}$</div></foreignObject>
+  <line x1="222" y1="856" x2="222" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="344.5" y1="856" x2="344.5" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="466.5" y1="856" x2="466.5" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="749.5" x2="540" y2="749.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="682.5" x2="540" y2="682.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="616" x2="540" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="856" x2="100" y2="816" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="99" y1="816" x2="554" y2="816" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M566,816 L553,822 L553,810 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="817" x2="100" y2="602" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,590 L106,603 L94,603 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="222" y1="816" x2="222" y2="823" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="212" y="865.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="344.5" y1="816" x2="344.5" y2="823" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="334.5" y="865.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="466.5" y1="816" x2="466.5" y2="823" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="456.5" y="865.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="93" y1="749.5" x2="100" y2="749.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="68" y="735" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="93" y1="682.5" x2="100" y2="682.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="68" y="668" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="93" y1="616" x2="100" y2="616" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="68" y="601.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3$</div></foreignObject>
+  <foreignObject x="90" y="559.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{k}\ (\text{V})$</div></foreignObject>
+  <polyline points="100,837 384,694.5" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <polyline points="384,694.5 528,622.5" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="100" cy="837" r="7" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <polyline points="100,809 384,689" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <polyline points="384,689 528,628.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="100" cy="809" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="66" y="801.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="126" y="730.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$+0{,}11\,\text{V}$</span></div></foreignObject>
+  <line x1="136" y1="759" x2="103" y2="802" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="128" y="836.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$-0{,}32\,\text{V}$</span></div></foreignObject>
+  <foreignObject x="453" y="899.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
+</svg>
+
 ### d)
 **Kysytty:** virhelähde, joka selittää suoran poikkeaman origosta
 **Periaate:** Jos malli $eU_\text{k} = hf$ pitäisi täsmälleen, suora kulkisi origon kautta. Systemaattinen virhe, joka vaikuttaa kaikkiin mittauksiin yhtä paljon, siirtää suoraa mutta ei muuta sen kulmakerrointa.
 **Mallivastaus:** Mitatut kynnysjännitteet ovat kaikilla väreillä $0{,}02$–$0{,}07\,\text{V}$ pienempiä kuin malli $\tfrac{hf}{e}$ ennustaa, joten suora leikkaa pystyakselin alapuolelta ($-0{,}1\,\text{V}$).
 
-Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa kaistaväliä vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
+Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa likimain energia-aukkoa vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
 
 ### Yleisiä virheitä
 - Kuvaajaan laitetaan aallonpituus taajuuden sijasta, jolloin pisteet eivät ole suoralla.
@@ -182,10 +280,11 @@ Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa kaist
 - Pisteet yhdistetään murtoviivaksi.
 
 ### Hyväksytään myös
-- Kohdassa c muu perusteltu tapa muodostaa ääriviivat (esimerkiksi piirtäen) ansaitsee samat pisteet, kun viivat kulkevat kaikkien virhepalkkien sisällä.
-- Kohdassa d muu perusteltu virhelähde (esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö) kunhan sen vaikutuksen suunta on oikein perusteltu.
-- Kohdassa b pienimmän neliösumman suoran kulmakerroin; tulos $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$.
-- Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}1{,}0 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+- Kohdassa c muu perusteltu tapa muodostaa ääriviivat (esimerkiksi piirtäen) ansaitsee samat pisteet, kun viivat kulkevat kaikkien virhepalkkien sisällä. Täyttää rastin *Piirsin jyrkimmän ja loivimman suoran, jotka …*.
+- Kohdassa d muu perusteltu virhelähde (esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö) kunhan sen vaikutuksen suunta on oikein perusteltu. Täyttää rastit *Nimesin virhelähteen ja kirjoitin, siirtääkö se …* ja *Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen …*.
+- Kohdassa b pienimmän neliösumman suoran kulmakerroin; tulos $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Luin kulmakertoimen tai muun suureen kuvaajalta …*.
+- Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}0{,}8 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Laskin epävarmuudeksi ääriarvojen eron puolikkaan*.
+- Kohdassa d perusteltu huomio, että poikkeama mahtuu mittausepävarmuuteen: c-kohdan jyrkin ja loivin suora leikkaavat pystyakselin origon eri puolilla, joten myös origon kautta kulkeva suora sopii virhepalkkeihin. Se ansaitsee samat pisteet. Täyttää rastit *Nimesin virhelähteen ja kirjoitin, siirtääkö se …* ja *Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen …*.
 
 ## fy8-k3
 
@@ -278,7 +377,7 @@ Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa kaist
 ### b)
 **Annettu:** a-kohdan käyrä, alkuarvo $N_0 \approx 800$
 **Kysytty:** puoliintumisaika $T_{1/2}$
-**Periaate:** Puoliintumisaika on aika, jonka kuluessa hajoamisten määrä (ja aktiivisuus) puolittuu. Eksponentiaalisessa laissa se on sama alkuhetkestä riippumatta.
+**Periaate:** Puoliintumisaika on aika, jonka kuluessa ytimistä hajoaa keskimäärin puolet, jolloin myös aktiivisuus puolittuu. Eksponentiaalisessa laissa se on sama alkuhetkestä riippumatta.
 **Kuvaajan lukeminen:** Käyrä on arvossa $400$ noin ajanhetkellä $3{,}2\,\text{min}$. Tarkistus: arvo $200$ saavutetaan noin $6{,}4\,\text{min}$ kohdalla, joten kahden puolittumisen aika on $2 \cdot 3{,}2\,\text{min}$.
 **Kaava:** $N(T_{1/2}) = \dfrac{N_0}{2}$
 **Muunnokset:** Ei tarvita; aika luetaan suoraan minuutteina.
@@ -313,8 +412,8 @@ Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa kaist
 - Luullaan, että hajoamislaki ennustaa jokaisen mittauksen tarkasti.
 
 ### Hyväksytään myös
-- Kohdassa a $\ln N$ ajan funktiona ja siihen sovitettu suora; tällöin kulmakertoimen vastaluku on $\lambda$.
-- Kohdassa c eksponenttisovitus mittausaineistoon (esimerkiksi taulukkolaskennalla); tulos $\lambda = 0{,}21\text{–}0{,}23\,\text{min}^{-1}$ ja $N = 26\text{–}35$.
+- Kohdassa a $\ln N$ ajan funktiona ja siihen sovitettu suora; tällöin kulmakertoimen vastaluku on $\lambda$. Täyttää rastit *Valitsin malliksi eksponentiaalisesti pienenevän lukumäärän, esimerkiksi …* ja *Piirsin sileän, alaspäin kuperan käyrän, joka …*.
+- Kohdassa c eksponenttisovitus mittausaineistoon (esimerkiksi taulukkolaskennalla); tulos $\lambda = 0{,}21\text{–}0{,}23\,\text{min}^{-1}$ ja $N = 26\text{–}35$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ## fy8-k4
 
@@ -362,8 +461,8 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 - Fuusio-olosuhteiden syyksi sanotaan ytimien liikkeen puute eikä niiden sähköistä hylkimistä.
 
 ### Hyväksytään myös
-- Kohdassa d maininta, että fuusio tapahtuu käytännössä kvanttimekaanisen tunneloitumisen avulla, vaikka lämpöenergia on pienempi kuin sähköinen potentiaalivalli.
-- Kohdassa b reaktioenergia sidosenergioiden erotuksena $E_\text{s}(\text{He}) - E_\text{s}(\text{D}) - E_\text{s}(\text{T})$, kun tulos on $17{,}5\text{–}17{,}7\,\text{MeV}$.
+- Kohdassa d maininta, että fuusio tapahtuu käytännössä kvanttimekaanisen tunneloitumisen avulla, vaikka lämpöenergia on pienempi kuin sähköinen potentiaalivalli. Täyttää rastin *Kirjoitin, että ytimien on päästävä vahvan …*.
+- Kohdassa b reaktioenergia sidosenergioiden erotuksena $E_\text{s}(\text{He}) - E_\text{s}(\text{D}) - E_\text{s}(\text{T})$, kun tulos on $17{,}5\text{–}17{,}7\,\text{MeV}$. Täyttää rastit *Laskin lähtöhiukkasten ja tuotteiden massojen summat …* ja *Laskin erotuksen: massan vähenemisen summista tai …*.
 
 ## fy8-k5
 
@@ -373,18 +472,18 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 **Periaate:** Kun atomi siirtyy ylemmältä energiatasolta alemmalle, se lähettää fotonin, jonka energia on tasojen energiaero. Fotonin energia ja aallonpituus liittyvät yhtälöllä $E = hf = \tfrac{hc}{\lambda}$.
 **Kaava:** $$\begin{aligned} E &= E_3 - E_2 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E} \end{aligned}$$
 **Muunnokset:** $$\begin{aligned} 1{,}889\,\text{eV} &= 1{,}889 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} \\ &= 3{,}026 \cdot 10^{-19}\,\text{J} \end{aligned}$$
-**Sijoitus:** $E = -\dfrac{13{,}6\,\text{eV}}{9} - \left(-\dfrac{13{,}6\,\text{eV}}{4}\right) = 1{,}889\,\text{eV}$. Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3{,}026 \cdot 10^{-19}\,\text{J}} \approx 6{,}565 \cdot 10^{-7}\,\text{m}$
+**Sijoitus:** $E = -\dfrac{13{,}6\,\text{eV}}{9} - \left(-\dfrac{13{,}6\,\text{eV}}{4}\right) = 1{,}889\,\text{eV}$. Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3{,}026 \cdot 10^{-19}\,\text{J}} \approx 6{,}56 \cdot 10^{-7}\,\text{m}$
 **Vastaus:** Fotonin aallonpituus on noin $656\,\text{nm}$, eli valo on näkyvää punaista valoa.
 **Järkevyys:** Näkyvän valon aallonpituudet ovat $400\text{–}700\,\text{nm}$, ja $656\,\text{nm}$ on vedyn Balmerin sarjan punainen viiva H$\alpha$.
 
 ### b)
 **Annettu:** vetykaasu perustilassa $n = 1$
 **Kysytty:** miksi näkyvän valon alueella ei ole absorptioviivoja ja pisin absorboituva aallonpituus
-**Periaate:** Atomi absorboi fotonin vain, jos fotonin energia on täsmälleen jonkin sallitun tasoparin energiaero. Perustilassa olevan atomin pienin mahdollinen energianotto on siirtymä $1 \to 2$.
+**Periaate:** Ellei fotoni ionisoi atomia, atomi absorboi sen vain, jos fotonin energia on täsmälleen jonkin sallitun tasoparin energiaero. Perustilassa olevan atomin pienin mahdollinen energianotto on siirtymä $1 \to 2$.
 **Kaava:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Muunnokset:** $E_2 - E_1 = -3{,}4\,\text{eV} + 13{,}6\,\text{eV} = 10{,}2\,\text{eV} = 1{,}634 \cdot 10^{-18}\,\text{J}$
 **Sijoitus:** Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}634 \cdot 10^{-18}\,\text{J}} \approx 1{,}216 \cdot 10^{-7}\,\text{m}$
-**Vastaus:** Perustilassa oleva vety absorboi vain fotoneja, joiden energia vastaa täsmälleen siirtymää ylemmälle tasolle. Pienin tällainen energia on $10{,}2\,\text{eV}$ (siirtymä $1 \to 2$). Näkyvän valon fotonien energiat ovat noin $1{,}8\text{–}3{,}1\,\text{eV}$, joten ne eivät riitä viemään atomia perustilalta yhdellekään ylemmälle tasolle, eikä kylmään vetykaasuun synny absorptioviivoja näkyvälle alueelle. Pisin absorboituva aallonpituus on noin $122\,\text{nm}$ eli ultravioletti.
+**Vastaus:** Ellei fotoni ionisoi atomia, perustilassa oleva vety absorboi vain fotoneja, joiden energia vastaa täsmälleen siirtymää ylemmälle tasolle. Pienin tällainen energia on $10{,}2\,\text{eV}$ (siirtymä $1 \to 2$). Näkyvän valon fotonien energiat ovat noin $1{,}7\text{–}3{,}3\,\text{eV}$, joten ne eivät riitä viemään atomia perustilalta yhdellekään ylemmälle tasolle, eikä kylmään vetykaasuun synny absorptioviivoja näkyvälle alueelle. Pisin absorboituva aallonpituus on noin $122\,\text{nm}$ eli ultravioletti.
 **Järkevyys:** Tulos on Lymanin sarjan ensimmäinen viiva, ultraviolettia. Näkyvät Balmerin viivat vaativat atomin olevan jo virittyneessä tilassa $n = 2$, mikä tapahtuu vasta kuumassa kaasussa.
 
 ### c)
@@ -399,7 +498,7 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 
 ### d)
 **Kysytty:** orbitaalin merkitys ja energioiden kvantittuminen
-**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltomaisella tilalla, jonka neliö kertoo löytymistodennäköisyyden. Atomissa rajoitettu aalto on seisova aalto.
+**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltofunktiolla, jonka itseisarvon neliö kertoo löytymisen todennäköisyystiheyden. Atomissa rajoitettu aalto on seisova aalto.
 **Mallivastaus:** Orbitaali on ytimen ympärillä oleva alue, jossa elektroni löytyy suurella todennäköisyydellä, esimerkiksi $90\,\%$. Se ei ole rata, eikä elektronilla ole tarkkaa paikkaa ja nopeutta samaan aikaan, toisin kuin Bohrin mallissa.
 
 Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt seisovat aallot mahtuvat atomiin. Jokaista sallittua seisovaa aaltoa vastaa tietty energia, ja siksi atomin energiat ovat erillisiä eli kvantittuneita eivätkä jatkuvia.
@@ -411,8 +510,8 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 - Orbitaalia kuvataan elektronin ratana.
 
 ### Hyväksytään myös
-- Kohdassa a laskenta tulona $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1{,}889 \approx 656\,\text{nm}$.
-- Kohdassa c vastaus pelkästään elektronivoltteina.
+- Kohdassa a laskenta tulona $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1{,}889 \approx 656\,\text{nm}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- Kohdassa c vastaus pelkästään elektronivoltteina. Täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 
 ## fy8-k6
 
@@ -508,7 +607,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 ### d)
 **Annettu:** $\dot{H}_0 = 160\,\mu\text{Sv/h}$ etäisyydellä $1{,}0\,\text{m}$, etäisyys $3{,}0\,\text{m}$, oleskelu $2000\,\text{h/a}$, raja $1\,\text{mSv/a}$, $\mu = 0{,}114\,\text{mm}^{-1}$
 **Kysytty:** lyijylevyn paksuus $d$
-**Periaate:** Sallittu annosnopeus saadaan vuosirajasta ja oleskeluajasta. Ilman suojaa annosnopeus pienenee etäisyyden neliön käänteisluvun mukaan, ja lyijy vaimentaa sen sitten eksponentiaalisesti, kunnes annosnopeus on sallittu.
+**Periaate:** Sallittu annosnopeus saadaan vuosirajasta ja oleskeluajasta. Ilman suojaa pienen lähteen annosnopeus pienenee etäisyyden neliön käänteisluvun mukaan, ja lyijy vaimentaa sen sitten eksponentiaalisesti, kunnes annosnopeus on sallittu.
 **Kaava:** Etäisyys on kolminkertainen ($r = 3r_0$), joten $$\begin{aligned} \dot{H}_\text{ilman} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{ilman}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Tässä $\dot{H}$ on sallittu annosnopeus.
 **Muunnokset:** $1\,\text{mSv} = 1000\,\mu\text{Sv}$
 **Sijoitus:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0{,}5\,\mu\text{Sv/h}$ ja ilman suojaa $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17{,}8\,\mu\text{Sv/h}$; $d = \dfrac{1}{0{,}1137\,\text{mm}^{-1}} \ln\dfrac{17{,}8}{0{,}5} = \dfrac{3{,}57}{0{,}1137\,\text{mm}^{-1}} \approx 31{,}4\,\text{mm}$
@@ -534,9 +633,9 @@ Malli olettaa kapean, yhden energian säteilykimpun; todellisessa säteilyssä o
 - Annosnopeuden rajaa verrataan vuosiannokseen ilman oleskeluaikaa.
 
 ### Hyväksytään myös
-- Kohdassa b nettopulssinopeus paksuuden funktiona (suoraan, ei logaritmia) ja siihen sovitettu eksponenttikäyrä (esimerkiksi taulukkolaskennalla); tällöin $\mu$ saadaan sovitteen eksponentista.
-- Kohdassa d tulos $29\text{–}33\,\text{mm}$.
-- Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu.
+- Kohdassa b nettopulssinopeus paksuuden funktiona (suoraan, ei logaritmia) ja siihen sovitettu eksponenttikäyrä (esimerkiksi taulukkolaskennalla); tällöin $\mu$ saadaan sovitteen eksponentista. Täyttää rastit *Valitsin esitystavan, jolla eksponentiaalinen riippuvuus näkyy …* ja *Piirsin pisteisiin sopivan suoran tai käyrän …*.
+- Kohdassa d laskettu tulos $30\text{–}33\,\text{mm}$, kun se seuraa omasta $\mu$:n arvosta. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu. Täyttää rastit *Laskin nettopulssien hajonnan pulssimäärien neliöjuuren avulla* ja *Laskin suhteellisen epävarmuuden prosentteina*.
 
 ## fy8-k7
 

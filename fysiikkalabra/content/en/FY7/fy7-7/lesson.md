@@ -11,6 +11,8 @@
 ### A rotating coil in a magnetic field
 In the chapter *Electromagnetic induction* a voltage was induced in a coil when the magnetic flux through it changed. A **generator** produces the change in flux by rotation: a coil is turned between the poles of a magnet. When the plane of the coil is perpendicular to the field, the greatest number of field lines pass through the coil and the flux is at its greatest, $\Phi = BA$. After a quarter of a turn the plane of the coil is parallel to the field, and not a single field line passes through it: the flux is zero. After the next quarter the field passes through the coil perpendicularly again, but from the other side of the coil, so the flux is $-BA$. In a rotating coil the flux thus varies smoothly and continuously between $BA$ and $-BA$.
 
+The flux in the positions in between is found like this. When the coil has turned through an angle $\varphi$ from the position where its plane is perpendicular to the field, the coil looks narrower when seen along the field: field lines pass through it only over the area $A\cos\varphi$, so $\Phi = BA\cos\varphi$. In uniform rotation the angle grows steadily, $\varphi = 2\pi f t$, and that is why the flux varies like a cosine.
+
 <svg data-fig="generator" viewBox="0 0 600 360" role="img" aria-label="Schematic picture of an alternating-current generator, not to scale. At the top is the N pole of a magnet and at the bottom the S pole, so the magnetic field points downwards. Between the poles is a copper coil that is rotated about a horizontal axis. The ends of the wire of the coil are connected to two slip rings on the axis. Carbon brushes touch the rings, and wires run from the brushes to a lamp." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-7-generator.webp" x="0" y="0" width="600" height="370" preserveAspectRatio="none"/>
   <foreignObject x="200" y="36.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
@@ -138,7 +140,7 @@ When a coil with $N$ turns and area $A$ rotates steadily in a uniform magnetic f
 sinusoidal alternating voltage as a function of time :: e = e_0 \sin(2\pi f t)
 e_0 = NBA \cdot 2\pi f
 ```
-where $\Phi$ is the magnetic flux through one turn ($\text{Wb}$), $e$ the instantaneous value of the voltage ($\text{V}$), $e_0$ the peak value of the voltage ($\text{V}$), $N$ the number of turns, $B$ the magnetic flux density ($\text{T}$), $A$ the area of the coil ($\text{m}^2$) and $f$ the rotation frequency ($\text{Hz}$). The frequency of the voltage is the same as the rotation frequency, and the period is $T = 1 : f$. The flux changes unevenly during the rotation, so $e$ is the instantaneous voltage: it is greatest when the flux is zero and changes fastest, and zero when the flux is at its greatest.
+where $\Phi$ is the magnetic flux through one turn ($\text{Wb}$), $e$ the instantaneous value of the voltage ($\text{V}$), $e_0$ the peak value of the voltage ($\text{V}$), $N$ the number of turns, $B$ the magnetic flux density ($\text{T}$), $A$ the area of the coil ($\text{m}^2$) and $f$ the rotation frequency ($\text{Hz}$). In this model with one pair of magnetic poles, the frequency of the voltage is the same as the rotation frequency, and the period is $T = 1 : f$. If the generator has $p$ pole pairs, the frequency of the voltage is $pf$. The flux changes unevenly during the rotation, so $e$ is the instantaneous voltage: it is greatest when the flux is zero and changes fastest, and zero when the flux is at its greatest.
 
 ```pysahdy
 The coil of a generator rotates steadily $20$ turns per second. What are the frequency and the period of the voltage produced?
@@ -161,7 +163,7 @@ The peak value is obtained from the voltage of a moving conductor, $e = vBl$ (ch
 </svg>
 
 ### The rms value
-The average of an alternating voltage over one period is zero, but a lamp or a resistor still heats up, because the power $p = ui$ is positive for both directions of the current. The power in a resistor varies between zero and the peak value $P_0 = U_0 I_0$, and its average is half of the peak value. The **rms value** (effective value) is the direct voltage or direct current that would deliver the same average power to a resistor:
+The average of an alternating voltage over one period is zero, but a lamp or a resistor still heats up, because the power $p = ui$ is positive for both directions of the current. The power in a resistor varies between zero and the peak value $P_0 = U_0 I_0$, and its average is half of the peak value. The average power is therefore $P = \tfrac{1}{2} U_0 I_0$. The half is shared equally between the voltage and the current: $\tfrac{1}{2} U_0 I_0 = \tfrac{U_0}{\sqrt{2}} \cdot \tfrac{I_0}{\sqrt{2}}$. That is why the divisor is $\sqrt{2}$ and not $2$: the product of the values defined in this way is directly the average power. The peak value $e_0$ of the generator voltage is the same quantity as $U_0$ here. The **rms value** (effective value) is the direct voltage or direct current that would deliver the same average power to a resistor:
 ```kaavat
 rms value of a sinusoidal alternating voltage :: U = \frac{U_0}{\sqrt{2}}
 rms value of a sinusoidal alternating current :: I = \frac{I_0}{\sqrt{2}}
@@ -259,7 +261,7 @@ Many think that the voltage is greatest when the most field lines pass through t
 ## Summary
 - In a generator a coil rotates in a magnetic field (or a magnet rotates inside a coil), and the flux through the coil, $\Phi = BA\cos(2\pi f t)$, varies continuously.
 - The induced voltage depends on the rate of change of the flux: it is zero when the flux is at its greatest, and greatest when the plane of the coil is parallel to the field and the flux is zero.
-- A sinusoidal alternating voltage $e = e_0 \sin(2\pi f t)$ arises, with peak value $e_0 = NBA \cdot 2\pi f$ and the same frequency as the rotation frequency.
+- A sinusoidal alternating voltage $e = e_0 \sin(2\pi f t)$ arises, with peak value $e_0 = NBA \cdot 2\pi f$ and, in the model with one pole pair, the same frequency as the rotation frequency.
 - The rms value of a sinusoidal alternating voltage is $U = U_0 : \sqrt{2}$ and $I = I_0 : \sqrt{2}$, and the average power of a resistive load is $P = UI$. The peak value of the mains voltage $230\,\text{V}$ is about $325\,\text{V}$ and its frequency is $50\,\text{Hz}$.
 - The rotor of a wind turbine turns the generator, and a frequency converter matches the voltage to the frequency of the grid.
 

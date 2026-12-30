@@ -53,7 +53,7 @@
     {
       "id": "fy4-17-L1-04",
       "level": 1,
-      "text": "The total mass of a balloon and its gas is $5.00\\,\\text{g}$ and the volume of the balloon is $5.00\\,\\text{dm}^3$. The balloon is in room air with a density of $1.29\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$). Draw the free-body diagram of the balloon. How large is the buoyant force on the balloon?",
+      "text": "The total mass of a balloon and its gas is $5.00\\,\\text{g}$ and the volume of the balloon is $5.00\\,\\text{dm}^3$. The balloon is outdoors in air at $0\\,{}^\\circ\\text{C}$ with a density of $1.29\\,\\text{kg/m}^3$ (MAFY). Draw the free-body diagram of the balloon. How large is the buoyant force on the balloon?",
       "answer": 0.0632745,
       "unit": "N",
       "tolerance": 0.02,
@@ -71,7 +71,7 @@
     {
       "id": "fy4-17-L1-06",
       "level": 1,
-      "text": "The table gives the reading of a spring scale when a metal body hangs in air and when it is at rest completely under water. The table is example data.\n\nCalculate the volume of the body. Answer in cubic decimetres.",
+      "text": "The table gives the reading of a spring scale when a body hangs in air and when it is at rest completely under water. The table is example data.\n\nCalculate the volume of the body. Answer in cubic decimetres.",
       "kind": [
         "data"
       ],
@@ -126,7 +126,7 @@
         {
           "text": "The buoyant force always equals the weight of the object.",
           "true": false,
-          "feedback": "False: the buoyant force equals the weight only when the object is at rest in the liquid or floats. For a sinking object the buoyant force is smaller than the weight and for a rising one greater."
+          "feedback": "False: the buoyant force equals the weight only when the object is at rest and no other force (a string, a rod, the bottom) acts on it, as for a floating object. For a sinking object the buoyant force is smaller than the weight and for a rising one greater."
         },
         {
           "text": "A buoyant force acts on the object even when it sinks.",
@@ -138,7 +138,7 @@
     {
       "id": "fy4-17-L1-08",
       "level": 1,
-      "text": "The volume of a body is $2.00\\,\\text{dm}^3$, and it floats in water so that exactly half of its volume is under water.\n\nA student calculated the buoyant force like this: \"The buoyant force is the weight of the displaced water, so $F_\\text{buoyancy} = \\rho V g = 19.6\\,\\text{N}$.\"\n\nFind the student's error in thinking and calculate the buoyant force correctly. The answer box takes the correct buoyant force.",
+      "text": "The volume of a body is $2.00\\,\\text{dm}^3$, and it floats in water so that exactly half of its volume is under water.\n\nA student calculated the buoyant force like this: \"The buoyant force is the weight of the displaced water, so $F_\\text{b} = \\rho V g = 19.6\\,\\text{N}$.\"\n\nFind the student's error in thinking and calculate the buoyant force correctly. The answer box takes the correct buoyant force.",
       "kind": [
         "error"
       ],
@@ -172,7 +172,7 @@
       "id": "fy4-17-L2-03",
       "level": 2,
       "text": "A cargo ship floats in sea water. The mass of the ship with its cargo is $5.00 \\cdot 10^3$ tonnes. The density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Draw the free-body diagram of the ship. How large a volume of water does the ship displace? Answer in cubic metres.",
-      "answer": 4901.9607843137255,
+      "answer": 4900,
       "unit": "m³",
       "tolerance": 0.02,
       "fbd": "equations"
@@ -190,7 +190,12 @@
       "unit": "kg/m³",
       "tolerance": 0.03,
       "fbd": "equations",
-      "figure": "fy4-17/ex-nosto-points"
+      "figure": "fy4-17/ex-nosto-points",
+      "mistakes": [
+        {"value": 1333, "feedback": "You divided the weight by the scale reading. The buoyant force is the difference between the weight and the reading."},
+        {"value": 250, "feedback": "The ratio is the wrong way round. Compare the densities: an object that sinks is denser than water."},
+        {"value": 3000, "feedback": "You used the reading in water in place of the weight. Read the weight when the object is in air."}
+      ]
     },
     {
       "id": "fy4-17-L2-05",
@@ -204,7 +209,7 @@
     {
       "id": "fy4-17-L2-06",
       "level": 2,
-      "text": "A ship moves from a river into the sea. In the river the water is fresh and in the sea salty, so the density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$, slightly greater than that of fresh water. The mass of the ship with its cargo does not change. What happens to the depth of the ship?",
+      "text": "A ship moves from a river into the sea. In the river the water is fresh and in the sea salty, so the density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$, slightly greater than that of fresh water. The mass of the ship with its cargo does not change. What happens to the draught of the ship?",
       "kind": [
         "concept",
         "reasoning"
@@ -223,12 +228,12 @@
           "feedback": "Correct: the buoyant force equals the weight of the ship, $\\rho V_\\text{disp} g = G$. When the density $\\rho$ increases and the weight stays the same, the displaced volume $V_\\text{disp}$ decreases."
         },
         {
-          "text": "The depth of the ship does not change, because the weight of the ship does not change",
+          "text": "The draught of the ship does not change, because the weight of the ship does not change",
           "feedback": "The weight does not change, but the buoyant force also depends on the density of the liquid. With the same displaced volume sea water would give a buoyant force greater than the weight, so the ship rises until the buoyant force again equals the weight."
         },
         {
           "text": "The ship sinks deeper, because waves in the sea press it down",
-          "feedback": "Even in a calm sea the depth of the ship changes because of the density. The buoyant force is caused by the pressure of the liquid, and a greater density gives the same buoyant force with a smaller submersion; waves are not part of this problem."
+          "feedback": "Even in a calm sea the draught of the ship changes because of the density. The buoyant force is caused by the pressure of the liquid, and a greater density gives the same buoyant force with a smaller submersion; waves are not part of this problem."
         }
       ]
     },
@@ -236,7 +241,7 @@
       "id": "fy4-17-L2-07",
       "level": 2,
       "text": "The mass of the shell of a helium balloon is $2.00\\,\\text{kg}$ and the volume of the balloon is $10.0\\,\\text{m}^3$. The density of helium is $0.179\\,\\text{kg/m}^3$ and that of air $1.29\\,\\text{kg/m}^3$. The balloon hovers in place in the air when a load is attached to it. Draw the free-body diagram of the balloon and the load as one body. How large is the mass of the load? Answer in kilograms.",
-      "answer": 9.11,
+      "answer": 9.1,
       "unit": "kg",
       "tolerance": 0.02,
       "fbd": "equations"
@@ -272,7 +277,7 @@
     {
       "id": "fy4-17-L3-03",
       "level": 3,
-      "text": "A raft is made of eight pine logs. The volume of each log is $0.150\\,\\text{m}^3$ and its density $520\\,\\text{kg/m}^3$. The raft floats in fresh water. Draw the free-body diagram of the raft when it is just barely completely under water with its load. How large a mass can be loaded onto the raft? Answer in kilograms.",
+      "text": "A raft is made of eight pine logs. The volume of each log is $0.150\\,\\text{m}^3$ and its density $520\\,\\text{kg/m}^3$. The raft floats in fresh water. Draw the free-body diagram of the raft and the load as one body when the raft is just barely completely under water. How large a mass can be loaded onto the raft? Answer in kilograms.",
       "kind": [
         "model",
         "reasoning"

@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c3d73802b5798866
+CONTENT-HASH: 8638894a62624fc2
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:84 (L2-01, Järkevyys) — The unit symbol $\text{r/min}$ appears only here; the task and Annettu say "kierrosta minuutissa". — Write "$1200$ kierrosta minuutissa" or introduce the symbol once, to match the task text.
-- solutions.md:132 (deviation, Kaava) — $\cdot 100\,\%$ still starts its own row after the fraction (carried). — One row would match the substitution row.
+None.
 
 ## Checked
-- Delta: the only change adds a unit to the rotation rate $1200$ in L2-01's reasonableness check. The physics is unchanged.
-- Recomputed L2-01: $A = 0{,}060\,\text{m}\cdot 0{,}080\,\text{m} = 0{,}0048\,\text{m}^2$, $f = 1200 : 60\,\text{s} = 20\,\text{Hz}$, $e_0 = NBA\cdot 2\pi f = 22{,}6\,\text{V} \to 23\,\text{V}$ (2 s.f., limited by the coil sides and $B$). This agrees with answers.py.
-- Rounded check: $0{,}19\,\text{Wb}\cdot 125\,\text{s}^{-1}\approx 23\,\text{V}$. The factor in "used as hertz" is right: $1200 : 20 = 60$.
-- Hash identical at start and end.
+- Delta review: only the diff and the tasks it touches were judged; the rest stands as approved earlier.
+- The new 2π feedback gives the lesson's formula e₀ = NBA · 2πf and names f as in the lesson. The four values are what the missing 2π gives: L1-01 1.35 V, L2-01 3.6 V, L2-02 0.8 T, L2-03 56.57 Hz.
+- L2-01: 22.62 V; the round-number estimate 0.19 Wb · 125 1/s = 23.75 V ≈ 24 V is now right and close to the answer.
+- 1500 revolutions in a minute: 25 Hz; only the punctuation changed.
+- Wind power: 19.8 TWh : 8784 h = 2.254 GW, 26.97 % of 8358 MW; two figures because the result is an estimate is a sound reason.
+- L2-05: the data are in a table, so "Taulukon lukeminen" is right; T = 24 ms, e₀ = 8.4 V, U = 5.94 V.
+- Pushed magnet: the voltage comes from ΔΦ : Δt, so "keskimääräinen jännite" is the right term; 2.0 mV and 0.50 mV have the ratio 4 of the times.
+- answers.py runs. Hash identical at the start and the end.

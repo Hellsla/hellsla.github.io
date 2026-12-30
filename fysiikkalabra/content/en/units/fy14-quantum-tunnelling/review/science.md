@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a0f3206874d2d73a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: e16394144eabd27d
 
-1. Blocking: none
-2. Checked: The first box is gone and nothing refers to it. The box after the `barrier` figure (a wave decays inside the barrier, a small wave comes out, so there is a small probability) matches line 3359 and is correct at this level; the table that follows does not depend on it. The box after the de Broglie formula (same E_k: p = sqrt(2mE_k) is smaller for the electron, so its lambda is longer) is correct and follows lines 3399-3403. No figures moved. Fences and LaTeX are well formed. Hash is the same at start and end.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- check-explain, sentence starter: "two protons with … would …" now agrees with the model answer, where 1.35 keV is the kinetic energy of the pair.
+- Recomputed: kT = 1.353 keV at 15.7 million K; barrier at 2 fm 720 keV; turning distance 1.44 MeV fm : 1.35 keV = 1067 fm, "roughly 1000 fm".

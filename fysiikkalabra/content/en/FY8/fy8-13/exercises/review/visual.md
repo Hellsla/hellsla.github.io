@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a6c13eeb00693350
+CONTENT-HASH: 2ee518fb5aeb0323
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-13-L1-09 reasonableness: the row $\Delta T = 420/(4190 \cdot 70)$ has no units (J/(kg K), kg); add them for consistency with the other rows.
+(none)
 
 ## Checked
-- fy8-13-open-exercises-1280-7.png and -8.png (task fy8-13-L1-09, solution blocks, answer, reasonableness with the $\Delta T$ block): clean, aligned, no clipping.
-- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
+- Delta only, own 390 px element captures of the en preview, the wrong Gray/sievert option chosen and answered: the changed feedback opens inside the task and reads well. Tolerance change has no visible text.
+- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

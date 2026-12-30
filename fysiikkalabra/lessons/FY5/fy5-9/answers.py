@@ -21,15 +21,15 @@ a["fy5-9-L2-04"] = 2.00 * math.sqrt(g / g_mars)           # T ∝ 1/√g: T_Mars
 # Level 3: reasoning, two ideas or an unfamiliar context
 k31, m31, A31, x31 = 200, 0.50, 0.100, 0.0500
 a["fy5-9-L3-01"] = math.sqrt(k31 / m31 * (A31 ** 2 - x31 ** 2))   # ½kA² = ½mv² + ½kx² -> v = √(k/m (A² − x²)) = √(400 · 0,0075) = 1,7321 m/s
-k32 = 80 * g / 0.030                                      # car sinks 3,0 cm under an 80 kg passenger: k = mg/Δx = 26 160 N/m
-a["fy5-9-L3-02"] = 2 * pi * math.sqrt((1200 + 80) / k32)  # T = 2π√(1280 kg / 26 160 N/m) = 1,3898 s -> 1,4 s
+k32 = 240 * g / 0.095                                     # car sinks 9,5 cm under three passengers, 240 kg: k = mg/Δx = 24 783 N/m
+a["fy5-9-L3-02"] = 2 * pi * math.sqrt((800 + 240) / k32)  # T = 2π√(1040 kg / 24 783 N/m) = 1,2871 s -> 1,3 s (without the passengers 1,13 s)
 l33, dl33 = 0.994, 0.50e-3                                # clock pendulum 0,994 m lengthens by 0,50 mm in the summer heat
 ratio = math.sqrt((l33 + dl33) / l33)                     # T'/T = √(l'/l) = 1,0002515
 a["fy5-9-L3-03"] = 86400 * (1 - 1 / ratio)                # the clock counts 86 400 s / T' swings of T each: it loses 86 400 s (1 − T/T') = 21,73 s -> 22 s
 
 # Added batch (L1-06..08 are multiple choice, no number)
-a["fy5-9-L2-05"] = 4 * pi ** 2 / 4.04                     # (l, T²) line through the origin and (1,00 m; 4,04 s²): slope 4,04 s²/m, g = 4π²/slope = 9,772 m/s² -> 9,77 m/s²
-a["fy5-9-L2-06"] = 4 * pi ** 2 / 1.96                     # (m, T²) line through the origin and (0,500 kg; 0,98 s²): slope 1,96 s²/kg, k = 4π²/slope = 20,14 N/m -> 20 N/m (two figures, as the solution answers: t10 has two; the stored 20,14 is the intermediate)
+a["fy5-9-L2-05"] = 4 * pi ** 2 / 4.04                     # (l, T²) line through the origin and (0,750 m; 3,03 s²): slope 4,04 s²/m, g = 4π²/slope = 9,772 m/s² -> 9,77 m/s²
+a["fy5-9-L2-06"] = 4 * pi ** 2 / 1.96                     # (m, T²) line through the origin and (0,250 kg; 0,49 s²): slope 1,96 s²/kg, k = 4π²/slope = 20,14 N/m -> 20 N/m (two figures, as the solution answers: t10 has two; the stored 20,14 is the intermediate)
 T0_27 = 2 * pi * math.sqrt(1.000 / g)                     # pendulum 1,000 m: T0 = 2,0061 s
 a["fy5-9-L2-07"] = (21.5 / 10 / T0_27 - 1) * 100          # 60° start: T = 2,15 s, (T − T0)/T0 = 7,17 % -> 7,2 %
 slope34 = (0.504 - 0.033) / 0.300                         # fitted (m, T²) line through (0; 0,033 s²) and (0,300 kg; 0,504 s²): 1,570 s²/kg

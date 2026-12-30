@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0456cc0dbea969e5
+CONTENT-HASH: 023eb5dd658639d0
+Round: 1
 
 ## Blocking
-- (none) Kierroksen 1 Blocking-kohdat korjattu: "pidemmäksi kuin sen lepopituus" korjattu (fi, fi-easy); otsikko korjattu.
+None.
 
 ## Polish
-- [Minor] Kierroksen 1 Polish-kohdat (kehätarkistukset Järkevyys-osissa, pienet sanamuotovaihtelut) harkittavissa; eivät estä.
+None.
 
 ## Checked
-- Delta: aiemmat Blocking-kohdat varmistettu grepillä fi/en/fi-easy-teksteistä (ei jäljellä `järkevä?.`, `wateissa`, vanhoja virhelauseita). Muutetut tekstialueet luettu; uusia ongelmia ei. Sivua ei ole rakennettu (46.9), joten ei renderöintiä.
-- Hash alussa ja lopussa sama.
+- Captures fi, en, fi-easy for fy9-r-jousienergia (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- Only value ranges changed. 0,0632 J, 1.53 J and 0,489 J match the givens; aligned check boxes fit without scrolling.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 5 · accessibility 5

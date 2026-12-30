@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0c9d8336c40ac1f1
+CONTENT-HASH: 8e85730d2ef2706d
 
 ## Blocking
 
 ## Polish
-- [Minor] Stop and think answer (100 MW / 90 MW): the new sentence is long; consider splitting after "transferred to the surroundings as heat".
+- [Minor] figure "m = ρAvt" (wind cylinder, carried) — an air-particle circle sits against the ρ of the label — move that particle clear of the label.
 
 ## Checked
-batch delta review: fy4-15-theory-1280-2 (Stop and think box with the 100 MW / 90 MW question: units in KaTeX; the changed answer is closed), fig-row-1280. The new wording is grammatical.
+- contact-1.png (opening, figures, worked example, first inquiry stages).
+- stage-selita-390-1, theory-1280-1, theory-1280-3: changed "Power tells how much energy per second" paragraph, figure beside and below the text, layout intact.
+- Own captures of the built en preview at 390 and 1280 px, details opened: the Stop and think answer and the Summary with the new "average power" clause; units and symbols render, no KaTeX errors, no horizontal overflow.
+- Delta only: other captures not reopened.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

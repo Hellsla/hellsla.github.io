@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b73662d5c008530b
+CONTENT-HASH: f3426ec47e0c51de
 
-Delta review (Malusin laki poisto), scope: en unit. Valo kaavat block now 4 rows (no stray separators; fenced block closes cleanly), the symbol paragraph after it: Malus-law sentence and I_0 clause removed, the list ends with a full stop and the next sentence (thin film) follows naturally; no number/unit or decimal-comma issues, no figure changed.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
+## Checked
+- Diffi fi-lähdettä vasten; rajakulmakuva renderöity 390 ja 1280 px (merkintä kaaren vieressä); s15 a:n vihje, ”ideal” jo ennestään.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

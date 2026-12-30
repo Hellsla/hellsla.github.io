@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2676589cf312b49b
-SCOPE: delta added-exercise from 33cd8c4bcb59ab68 base 16be6589b711
+CONTENT-HASH: 5bf65de788e1443c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-8-L2-12 reason 3 feedback — "Kaasun energia on 64 800 MJ (1379 kg kerrottuna lämpöarvolla)" is muddled — write "Tällä kaavalla massa on $1379\,\text{kg}$, jolloin kaasun energia on $64\,800\,\text{MJ}$."
-- [Minor] fy2-8-L2-12 choice 10^4 feedback — inline stacked fraction with long numerators is tiny — use a one-line "m = 20 000 · 36 MJ : (0,90 · 47 MJ/kg)" form.
-- [Minor] fy2-8-L2-12 Kaava symbolein — fractions set with \tfrac on their own row; \dfrac would read better.
+- none
 
 ## Checked
-- Delta fy2-8-L2-12: fy2-8-open-exercises-L2-1280-14.png and -15.png (choices, feedback, full solution); no clipping, rows aligned.
+- Delta: own 390 px captures of the fi-easy build, card fy2-8-L3-06 (8-27), answer and solution open.
+- "tuotanto-osuuksien" now hyphenated in task and solution; table fits; no overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

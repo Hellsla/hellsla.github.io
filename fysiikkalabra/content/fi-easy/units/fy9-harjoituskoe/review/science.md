@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
-Delta review of the changed text under B 312; the rest not re-judged.
+CONTENT-HASH: b4bc8b219b394910
+
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei huomautettavaa.
 
 ## Polish
-None.
+- s9, source_note (aiempi, yhä auki): ”suunnilleen yhtä paljon kuin Suomessa yleensä” on hieman vahvempi kuin b-kohdan ”hieman suurempi, mutta samaa suuruusluokkaa”; lähde sanoo ”tyypillistä suuruusluokkaa”.
 
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min; the same numbers are in the unit.md plan bullets, the plan figure's aria-label, figures.json (key and translation) and teacher.md. A grep finds no "15 min" or "160 min" left in the unit.
-- Figure geometry at 560 px per 360 min: Part I 60 min = 93.5 px, Part II 140 min = 218 px, and the dividers are at 35 min intervals. The figure is to scale.
-- teacher.md 75-minute sessions: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min. Part I has 10 items at 6 min each. The closing advice ("kuusi minuuttia kuhunkin") agrees.
-- The new Rakenne sentence (the real exam has seven Part II problems and the student picks four; this one has eight) agrees with the table and with the Finnish unit.
-- All numbers agree with the Finnish unit.
+- Kaksi yksikköineen-korjausta (Osat II ja III, Osa I:n arviointi). Ratkaisun vaiheet ja pisteet (2 p / 1 p / 0 p, 15 p, 20 p) ennallaan ja keskenään ristiriidattomat.

@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Energy chain of a power plant",
+ "variantit": {
+  "polttoaine": {
+   "tilanne": "The graph shows the power of a condensing power plant at the stages of the energy chain: $P_\\text{o}$ is the fuel power and $P_3$ the electric power. The plant produces the electrical energy $E_\\text{s}={{e}}\\,\\text{MWh}$.",
+   "kysymys": "How much fuel energy is used? Give the answer in megawatt hours.",
+   "ratkaisu": [
+    "**Given and asked.** Asked: the fuel energy $E_\\text{o}$. Given: $E_\\text{s}={{e}}\\,\\text{MWh}$ and from the graph $P_\\text{o}={{po}}\\,\\text{MW}$ and $P_3={{pe}}\\,\\text{MW}$.",
+    "**Principle.** The total efficiency is the ratio of electric power to fuel power, and the same ratio holds for the energies.",
+    "**Equation.** $\\eta=\\dfrac{P_3}{P_\\text{o}}=\\dfrac{E_\\text{s}}{E_\\text{o}}$, so $E_\\text{o}=\\dfrac{P_\\text{o}}{P_3}E_\\text{s}$",
+    "**Conversions.** None: the units cancel in the ratio of the powers.",
+    "**Substitution.** $E_\\text{o}=\\dfrac{{{po}}\\,\\text{MW}}{{{pe}}\\,\\text{MW}}\\cdot {{e}}\\,\\text{MWh}$",
+    "**Answer.** $E_\\text{o}\\approx {{a}}\\,\\text{MWh}$ (three significant figures).",
+    "**Check.** The fuel energy is larger than the electrical energy, about three times as large."
+   ],
+   "kuva_alt": "Bar graph: 400 MW in the fuel, 350 MW after the boiler, 150 MW after the steam cycle and 140 MW as electricity."
+  },
+  "sahkoteho": {
+   "tilanne": "The fuel power of a power plant is $P_\\text{o}={{p}}\\,\\text{MW}$. The efficiency of the boiler is ${{e1}}\\,\\%$, of the steam cycle ${{e2}}\\,\\%$, and of the generator and transformer together ${{e3}}\\,\\%$.",
+   "kysymys": "What is the electric power of the plant? Give the answer in megawatts.",
+   "ratkaisu": [
+    "**Given and asked.** Asked: the electric power $P_\\text{s}$. Given: $P_\\text{o}={{p}}\\,\\text{MW}$ and the efficiencies of three stages.",
+    "**Principle.** Each stage receives the power given by the previous one, so the efficiencies are multiplied.",
+    "**Equation.** $P_\\text{s}=\\eta_1\\eta_2\\eta_3P_\\text{o}$",
+    "**Conversions.** Per cents as decimals: for example $50\\,\\%=0.50$.",
+    "**Substitution.** $P_\\text{s}={{e1}}\\,\\%\\cdot {{e2}}\\,\\%\\cdot {{e3}}\\,\\%\\cdot {{p}}\\,\\text{MW}$",
+    "**Answer.** $P_\\text{s}\\approx {{a}}\\,\\text{MW}$ (three significant figures).",
+    "**Check.** The electric power is less than the share the weakest stage alone would give."
+   ]
+  }
+ },
+ "virheet": {
+  "kertoi": "You multiplied by the efficiency. More fuel energy is used than electricity produced, so divide by the efficiency.",
+  "pylvas": "You read the wrong bar. The electric power is the last bar $P_3$.",
+  "yksi": "You used only one efficiency. Multiply the efficiencies of all the stages."
+ }
+}

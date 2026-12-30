@@ -30,7 +30,7 @@
     "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $s={{s}}\\,\\text{cm}$. Kysytty: voiman tekemä työ $W$ yksikössä $\\text{J}$.",
     "**Periaate.** Kun vakiovoima on liikkeen suuntainen, sen tekemä työ on voiman ja matkan tulo.",
     "**Kaava.** $W=Fs$",
-    "**Muunnokset.** Matka on senttimetreinä, mutta työ lasketaan joulina eli yksiköillä $\\text{N}$ ja $\\text{m}$: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $s={{s}}\\cdot0{,}01\\,\\text{m}$.",
+    "**Muunnokset.** Matka on senttimetreinä, mutta työ lasketaan jouleina eli yksiköillä $\\text{N}$ ja $\\text{m}$: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $s={{s}}\\cdot0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $W={{F}}\\,\\text{N}\\cdot{{s}}\\cdot0{,}01\\,\\text{m}$",
     "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\cdot0{,}01\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
@@ -40,7 +40,7 @@
  "virheet": {
   "tyo-jaettu": "Voima jaettuna matkalla ei ole työ. Työ on voiman ja matkan tulo: $W=Fs$.",
   "tyo-summa": "Voiman ja matkan summa ei ole työ. Työ on voiman ja matkan tulo: $W=Fs$.",
-  "tyo-cm-ei-muunnosta": "Matka on vielä senttimetreinä. Muunna se metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, jolloin työ saadaan joulina.",
+  "tyo-cm-ei-muunnosta": "Matka on vielä senttimetreinä. Muunna se metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, jolloin työ saadaan jouleina.",
   "tyo-cm-kerrottu": "Muunnos meni väärin päin. Senttimetrit muutetaan metreiksi jakamalla sadalla, ei kertomalla: $s_\\text{m}=s_\\text{cm}/100$.",
   "tyo-cm-kerroin-10": "Muunnoskerroin on väärä. Yksi senttimetri on $0{,}01\\,\\text{m}$, ei $0{,}1\\,\\text{m}$.",
   "tyo-cm-jaettu": "Voima jaettuna matkalla ei ole työ. Työ on voiman ja matkan tulo: $W=Fs$."

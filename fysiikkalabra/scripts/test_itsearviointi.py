@@ -2,7 +2,7 @@
 Usage: python scripts/test_itsearviointi.py [site|preview]
 Before any criterion has points the total says lang js.rubric_start ("Pisteytä oma vastauksesi · enintään 15 p"), never "0 / 15"; once some are assessed it shows the points chosen and
 how many items are not assessed; a 0 the student chooses is an assessed item (it counts, and the total is "0 / 15" only when every item has its points); the choices come back after a
-reload; the radios work with the keyboard. Pages: a FY9 task (fy9-liike, Kiihdytyskaista) and a Sovella itsenäisesti task (FY3-sovella); fi, en, fi-easy; 360 and 1280 px. Exit status 1 on any failure."""
+reload; the radios work with the keyboard. Pages: a FY9 task (fy9-liike, Kiihdytyskaista) and another (fy9-energia); Sovella itsenäisesti pages use rasti ticks (test_rasti.py); fi, en, fi-easy; 360 and 1280 px. Exit status 1 on any failure."""
 import functools, http.server, json, pathlib, re, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
@@ -39,7 +39,7 @@ with sync_playwright() as pw:
     b = launch(pw)
     for lang, pre in (("fi", ""), ("en", "en/"), ("fi-easy", "fi-easy/")):
         J = json.loads((ROOT / "lang" / f"{lang}.json").read_text())["js"]
-        for page in ("fy9-liike.html", "FY3-sovella.html"):
+        for page in ("fy9-liike.html", "fy9-energia.html"):
             if not (SITE / pre / page).is_file(): continue
             for w, h in ((360, 740), (1280, 800)):
                 tag = f"{lang} {w}px {page}"

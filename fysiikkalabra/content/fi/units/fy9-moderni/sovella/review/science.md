@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 35be25c2e12aa89a
+CONTENT-HASH: 499924dd23cae048
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
+
 ## Blocking
-None.
+- None.
+
 ## Polish
-None. (s8 part b: "alle 1/8 H0" holds since 3.6 > 3 half-value layers.)
+- s5 a: the two endpoints without background subtraction give 154.9 s, inside the band; the criterion for subtraction must catch it.
+
 ## Checked
-Recomputed in Python: mu = ln4/10 = 0.1386/cm; H(18 cm) = 6.6 uSv/h; half-value layer 5.0 cm; 23 cm gives 3.3 uSv/h, 24 cm gives 2.9 uSv/h; H0 = 72 km/s/Mpc; 117 Mpc; 1/H0 = 1.36e10 a. New units_precision and reasonableness criteria match the model solutions and the 2 s.f. of the data.
-Points: s8 4+4+3+4 = 15; s9 4+3+5+3 = 15.
+The previous blocking item is fixed: the accepted alternatives now say 150–156 s like the criterion and the box (149.9–156.1 s). s5 a: my fit gives 153.1 s, endpoints 150.8 s (in), fit without subtraction 157.1 s (out). s8 d: ln(80·330/1000)/0.1386 = 23.6 cm; band 23.1–24.1 cm, 24 in, 23 out.

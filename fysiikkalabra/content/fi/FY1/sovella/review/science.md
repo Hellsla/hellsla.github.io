@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4ff3f721fe80c18c
+CONTENT-HASH: 2503737fc279ca15
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY1/sovella/solutions.md fy1-s2 a) point 4: this is carried over from round 0 and not yet changed. "Ero 0,33 s voi olla kokonaan mittausvirhettä" is unlikely with hand timing of about 0,1 s. Most of the difference more likely comes from the push and the lowered ramp, which point 1 already covers. Suggested wording: "ilman epävarmuusarviota ei tiedetä, onko ero mittausepävarmuutta suurempi".
+- fy1-s1 d, tick 1: the interval is 0.4-2.0 s only, though part b also accepts points from 0.6 s (as before).
+- fy1-s1 b: the solution accepts a slope from a software fit, but the graph_read tick asks for two points read from the line (shared text, not changed here).
 
 ## Checked
-- Delta review. Since the version I passed (792cce79689fef67, commit faf35f81d3), the only change is one sentence in solutions.md, fy1-s2 a) point 3. "ihmisen reaktioaika vaihtelee noin 0,1–0,2 s" became "käsin otetun ajan epävarmuus on noin 0,1–0,2 s". tasks.json, answers.py and figures.py are unchanged.
-- The new wording is physically better. A hand-timed interval has two reaction errors, one at the start and one at the stop. Their typical size (about 0,1–0,2 s) is the uncertainty of the measured time; the reaction time itself is not what varies. The wording also agrees with:
-  - the half-ranges of the repeats in b): 0,08 s and 0,07 s;
-  - b)'s Järkevyys line, "toistojen vaihtelu, noin 0,1 s, on käsin otetun ajan reaktioajan luokkaa".
-- The point's fix ("sadasosasekunnin tarkkuudella ja arvioidaan epävarmuus toistojen vaihtelusta") agrees with b)'s answer format (2,37 ± 0,08) s. My round-0 polish point on this sentence is resolved.
-- I recomputed every number in one script and compared it with answers.py. They match:
-  - s1: 0,80 m/s read from the line; least-squares fit 0,7993 m/s; intercept −0,160 m; 7,83 m at 10 s.
-  - s2: means 2,37 s and 2,40 s; half-ranges 0,08 s and 0,07 s; difference 0,03 s; standard errors of the means 0,031 s and 0,025 s.
-- Rubric points, scope, "Hyväksytään myös" and the data-honesty notes are unaffected by the change.
-- The content hash was 4ff3f721fe80c18c at the start and at the end.
+- Delta review of the rubric only, against main: every other field of tasks.json is unchanged (compared by script), and solutions.md and the shared criteria texts are the same as on main. No page or capture was viewed.
+- Points: every tick is 1 point, each part has the same points as before, total 41 (12 + 15 + 14).
+- Recomputed from the task tables: fit 0.800 m/s (t from 0.4 s) and 0.799 m/s (t from 0.6 s), constant term -0.16 m, 7.8 m at 10 s; means 2.37 s and 2.40 s, half ranges 0.08 s and 0.07 s, difference 0.03 s. The ticks agree.
+- s1: each tick is asked by its part and shown in the model answer.
+- s2 a: four weaknesses, each with a reason and a fix, as the task asks. b and c agree with the solution, also when the standard error is used.
+- s3: the seven 2-point criteria are each split into two acts; the only content dropped is the word "correctly" for the calculated result.

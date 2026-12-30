@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fd04b2c46cfd5bd7
+CONTENT-HASH: 6d06eeab04bc0a7a
+
 ## Blocking
+
 ## Polish
-- L2-05 now asks for a fourth thing (name an uncontrolled variable) in a task that already has three calculations plus a judgement; acceptable at level 2, but watch the load.
+
 ## Checked
-delta L2-05: the removed "changes only mass" claim would have contradicted the figure; the text now says the balls differ in size and material, and the new question (name one uncontrolled variable) is answerable from the figure description (orange plastic ball, steel ball) and the solution names it.
-solution adds the fairness point after the overlap conclusion, so the statistics and variable-control reasoning stay in order; answer 100 % unchanged.
-delta L3-03: "mittaustoisto" to "mittauskerta" (fi, fi-easy) removes a wrong word; answer 4 repetitions unchanged.
+- Delta only: tolerances 0.04 (toy car, 0.3 m/s) and 0.07 (ratio 3.75, so 4 is accepted) allow sensible graph readings and rounding.
+- No listed mistake value falls inside the widened ranges.

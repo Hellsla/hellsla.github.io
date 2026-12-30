@@ -1,0 +1,21 @@
+{
+ "Muuntaja: rautasydämen kaksi käämiä, vaihtojännitelähde ja lamppu; magneettivuo kiertää sydäntä.": "Transformer: two coils on an iron core, an alternating voltage source and a lamp; magnetic flux circulates in the core.",
+ "Kuvaaja: toisiokäämin jännite ajan funktiona; kytkin suljetaan katkoviivan hetkellä.": "Graph: the voltage of the secondary coil as a function of time; the switch is closed at the instant of the dashed line.",
+ "Periaatekuva muuntajasta: ensiökäämi on kytketty vaihtojännitteeseen U1 ja toisiokäämi lamppuun, jonka jännite on U2. Magneettivuo kiertää rautasydäntä.": "Schematic figure of a transformer: the primary coil is connected to an alternating voltage U1 and the secondary coil to a lamp whose voltage is U2. Magnetic flux circulates in the iron core.",
+ "Ylempi kuvaaja: vaihtovirta ja rautasydämen vuo muuttuvat koko ajan, joten toisiokäämiin syntyy jännite. Alempi: tasavirta on vakio, vuo ei muutu, joten jännitettä ei synny.": "Upper graph: an alternating current and the flux in the iron core change all the time, so a voltage is produced in the secondary coil. Lower: a direct current is constant, the flux does not change, so no voltage is produced.",
+ "vaihtovirta: ": "AC: ",
+ "tasavirta: ": "DC: ",
+ "Jokaiseen käämin kierrokseen indusoituu yhtä suuri jännite u: ensiökäämissä on 8 ja toisiokäämissä 4 kierrosta.": "An equal voltage u is induced in every turn of the coils: the primary coil has 8 turns and the secondary coil 4.",
+ "joka kierroksessa jännite ": "voltage in each turn ",
+ "Ideaalisessa muuntajassa teho säilyy: ensiökäämiin tuleva teho U1 I1 on yhtä suuri kuin toisiokäämistä lähtevä teho U2 I2.": "In an ideal transformer power is conserved: the power U1 I1 into the primary coil equals the power U2 I2 out of the secondary coil.",
+ "muuntaja": "transformer",
+ "sisään": "in",
+ "ulos": "out",
+ "Sähköaseman muuntaja: ensiöjännite 110 kV, toisiojännite 20 kV, toisiokäämissä 360 kierrosta ja toisiovirta 450 A.": "Substation transformer: primary voltage 110 kV, secondary voltage 20 kV, 360 turns in the secondary coil and secondary current 450 A.",
+ "Kaksijohtiminen malli: voimalaitos antaa jännitteen U, virta I kulkee kuormalle toista johdinta pitkin ja palaa toista. Kummankin johtimen resistanssi on puolet R:stä.": "Two-wire model: the power station supplies the voltage U, the current I flows to the load along one wire and returns along the other. The resistance of each wire is half of R.",
+ "kuorma": "load",
+ "Voimalaitos siirtää tehon 80 MW jännitteellä 110 kV voimajohtoa pitkin kaupunkiin; johtimien yhteinen resistanssi on 5,0 ohmia.": "A power station transmits a power of 80 MW at a voltage of 110 kV along a power line to a town; the total resistance of the wires is 5.0 ohms.",
+ "voimalaitos": "power station",
+ "kaupunki": "city",
+ "Siirtojännite U on johtimien välinen jännite, mutta kummankin johtimen resistanssin yli on vain RI/2, pieni osa siirtojännitteestä.": "The transmission voltage U is the voltage between the wires, but across the resistance of each wire there is only RI/2, a small part of the transmission voltage."
+}

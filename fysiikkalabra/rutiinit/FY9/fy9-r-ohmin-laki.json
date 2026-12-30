@@ -1,0 +1,298 @@
+{
+ "v": 1,
+ "id": "fy9-r-ohmin-laki",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-tasavirta"
+ ],
+ "taito": "ohmin-laki",
+ "siemen": 20261508,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ol-virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "rv": {
+     "yksikko": "V/A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lohko",
+     "alue": {
+      "u": [
+       "230",
+       "230"
+      ],
+      "rv": [
+       "55.0",
+       "99.0"
+      ]
+     }
+    },
+    {
+     "id": "talli",
+     "alue": {
+      "u": [
+       "230",
+       "230"
+      ],
+      "rv": [
+       "27.0",
+       "53.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u / rv",
+    "yksikko": "A",
+    "sn": [
+     "u",
+     "rv"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ol-tulo",
+     "kaava": "u * rv"
+    },
+    {
+     "id": "ol-kaant",
+     "kaava": "rv / u"
+    }
+   ],
+   "kuva": "pics/fy9/fy9-kaasut-hero.webp"
+  },
+  {
+   "id": "ol-jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "rv": {
+     "yksikko": "V/A",
+     "sn": 3
+    },
+    "i": {
+     "yksikko": "mA",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "led",
+     "alue": {
+      "rv": [
+       "100",
+       "990"
+      ],
+      "i": [
+       "5.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "anturi",
+     "alue": {
+      "rv": [
+       "220",
+       "990"
+      ],
+      "i": [
+       "2.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "rv * i",
+    "yksikko": "V",
+    "sn": [
+     "rv",
+     "i"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ol-milli",
+     "kaava": "rv * i"
+    },
+    {
+     "id": "ol-jako",
+     "kaava": "rv / i"
+    }
+   ]
+  },
+  {
+   "id": "ol-milliampeeri",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "rv": {
+     "yksikko": "V/A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paristo",
+     "alue": {
+      "u": [
+       "1.50",
+       "9.00"
+      ],
+      "rv": [
+       "100",
+       "990"
+      ]
+     }
+    },
+    {
+     "id": "mittaus",
+     "alue": {
+      "u": [
+       "2.00",
+       "12.0"
+      ],
+      "rv": [
+       "150",
+       "990"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u / rv",
+    "yksikko": "mA",
+    "sn": [
+     "u",
+     "rv"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ol-ampeeri",
+     "kaava": "u / rv"
+    },
+    {
+     "id": "ol-tulo-m",
+     "kaava": "u * rv"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ol-virta",
+   "syote": {
+    "u": "230",
+    "rv": "27.0"
+   },
+   "vastaus": "8.52"
+  },
+  {
+   "variantti": "ol-virta",
+   "syote": {
+    "u": "230",
+    "rv": "47.0"
+   },
+   "vastaus": "4.89"
+  },
+  {
+   "variantti": "ol-virta",
+   "syote": {
+    "u": "230",
+    "rv": "55.0"
+   },
+   "vastaus": "4.18"
+  },
+  {
+   "variantti": "ol-virta",
+   "syote": {
+    "u": "230",
+    "rv": "99.0"
+   },
+   "vastaus": "2.32"
+  },
+  {
+   "variantti": "ol-jannite",
+   "syote": {
+    "rv": "220",
+    "i": "10.0"
+   },
+   "vastaus": "2.20"
+  },
+  {
+   "variantti": "ol-jannite",
+   "syote": {
+    "rv": "470",
+    "i": "5.00"
+   },
+   "vastaus": "2.35"
+  },
+  {
+   "variantti": "ol-jannite",
+   "syote": {
+    "rv": "330",
+    "i": "20.0"
+   },
+   "vastaus": "6.60"
+  },
+  {
+   "variantti": "ol-jannite",
+   "syote": {
+    "rv": "680",
+    "i": "12.5"
+   },
+   "vastaus": "8.50"
+  },
+  {
+   "variantti": "ol-milliampeeri",
+   "syote": {
+    "u": "4.50",
+    "rv": "220"
+   },
+   "vastaus": "20.5"
+  },
+  {
+   "variantti": "ol-milliampeeri",
+   "syote": {
+    "u": "1.50",
+    "rv": "100"
+   },
+   "vastaus": "15.0"
+  },
+  {
+   "variantti": "ol-milliampeeri",
+   "syote": {
+    "u": "9.00",
+    "rv": "330"
+   },
+   "vastaus": "27.3"
+  },
+  {
+   "variantti": "ol-milliampeeri",
+   "syote": {
+    "u": "6.00",
+    "rv": "470"
+   },
+   "vastaus": "12.8"
+  }
+ ]
+}

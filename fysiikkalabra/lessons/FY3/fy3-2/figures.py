@@ -37,8 +37,8 @@ def carry_lift():
 
 
 def joule():
-    f = Fig("fy32-joule", 340, "Kaavakuva Joulen kokeesta. Putoava paino vetää narua, joka kulkee väkipyörän yli ja pyörittää "
-            "vesiastiassa olevaa siipipyörää. Painon voima tekee työn pudotusmatkalla h, ja siipipyörä lämmittää vettä: työ "
+    f = Fig("fy32-joule", 340, "Kaavakuva Joulen kokeesta. Putoava punnus vetää narua, joka kulkee väkipyörän yli ja pyörittää "
+            "vesiastiassa olevaa siipipyörää. Punnuksen paino tekee työn pudotusmatkalla h, ja siipipyörä lämmittää vettä: työ "
             "kasvattaa veden sisäenergiaa.")
     f.defs_add('<linearGradient id="fy32-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/>'
                '<stop offset="1" stop-color="#2f74b5"/></linearGradient>')
@@ -59,7 +59,7 @@ def joule():
     f.line(160, 102, 400, 102, INK, 2)
     f.line(418, 84, 418, 150, INK, 2)
     f.rect(388, 150, 60, 60, IRON, INK, 2.5, 3)
-    f.tex(374, 180, r"\text{paino}", "end")
+    f.tex(374, 180, r"\text{punnus}", "end")
     # the fall: ghost position and the distance h
     f.rect(388, 250, 60, 60, "none", MUTED, 2, 3, 'stroke-dasharray="6 5"')
     f.line(452, 150, 500, 150, MUTED, 1.5, "6 5")

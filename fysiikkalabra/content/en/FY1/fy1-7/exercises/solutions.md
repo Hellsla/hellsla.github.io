@@ -72,15 +72,13 @@
 **Given:** mass of the object $m = 89.0\,\text{g}$; a figure of the measuring cylinder before and after the object is lowered in
 **Find:** the density $\rho$ of the substance of the object in $\text{kg/m}^3$
 **Principle:** A submerged object displaces its own volume of water, so the volume of the object is the difference of the water readings. Density is mass per unit of volume.
-**Reading the graph:** The numbers on the scale are at $20\,\text{ml}$ intervals, the long marks are at $10\,\text{ml}$ intervals and the small marks at $2\,\text{ml}$ intervals. Before the object is lowered in, the water reaches the mark $V_1 = 40\,\text{ml}$.
+**Reading the figure:** The numbers on the scale are at $20\,\text{ml}$ intervals, the long marks are at $10\,\text{ml}$ intervals and the small marks at $2\,\text{ml}$ intervals. Before the object is lowered in, the water reaches the mark $V_1 = 40\,\text{ml}$.
 
 After that, the water reaches the long mark halfway between the numbers $40$ and $60$, $V_2 = 50\,\text{ml}$.
-
-An answer is accepted if it deviates by at most $3\,\%$.
 **Formula:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Conversions:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1.0 \cdot 10^{-5}\,\text{m}^3$ and $89.0\,\text{g} = 89.0 \cdot 10^{-3}\,\text{kg} = 0.0890\,\text{kg}$.
 **Substitution:** $\rho = \dfrac{0.0890\,\text{kg}}{1.0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures, because the difference of the readings is about $(10 \pm 2)\,\text{ml}$.
+**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures by the significant-figure rule when the readings are taken exactly on the lines. The real uncertainty is larger: a reading error of one small line ($2\,\text{ml}$) would change the volume by $20\,\%$, so the result can be trusted to only one significant figure: the density is about $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$.
 **Reasonableness:** Estimate: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$, which is $9000\,\tfrac{\text{kg}}{\text{m}^3}$. The result is close to the density of copper, $8960\,\tfrac{\text{kg}}{\text{m}^3}$, so the object may be copper.
 
 ## fy1-7-L2-04
@@ -100,7 +98,7 @@ An answer is accepted if it deviates by at most $3\,\%$.
 **Formula:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
 **Conversions:** Not needed: the densities are in the same unit and the mass $m$ cancels.
 **Substitution:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3.32$
-**Model answer b):** Only the copper object has to be hollow. If both objects were solid and the same size, the copper object would be about $3.3$ times as massive as the aluminium object, because the density of copper is greater. For the masses to be equal, the copper object must have a cavity with no substance in it, so that its volume of substance is smaller than the volume seen from the outer dimensions. The aluminium object can be solid. If both are hollow, the cavity of the copper object must still be relatively larger.
+**Model answer b):** Only the copper object has to be hollow. If both objects were solid and the same size, the mass of the copper object would be about $3.3$ times the mass of the aluminium object, because the density of copper is greater. For the masses to be equal, the copper object must have a cavity with no substance in it, so that its volume of substance is smaller than the volume seen from the outer dimensions. The aluminium object can be solid. If both are hollow, the cavity of the copper object must still be relatively larger.
 
 **Answer:** $3.32$ times, three significant figures, because the densities in the table are given to three significant figures ($8.96\,\text{g/cm}^3$ and $2.70\,\text{g/cm}^3$).
 **Reasonableness:** Aluminium is less dense, so a greater volume of it is needed to get the same mass. Multiplying by whole numbers, $3 \cdot 2700 = 8100$ and $4 \cdot 2700 = 10\,800$, so the ratio $8960 : 2700$ is between three and four, closer to three, like $3.32$.
@@ -210,7 +208,7 @@ In the table the density of copper is $8.96\,\tfrac{\text{g}}{\text{cm}^3}$, so 
 **Principle:** In the water displacement method the volume is the difference of the readings $V_2 - V_1$. The bubble displaces water along with the object, so the difference includes both the volume of the object and the volume of the bubble. The mass is weighed separately, so the error comes only from the volume.
 **Formula:** $$\begin{aligned} V' &= V_2 - V_1 \\ V &= V' - V_\text{b} \\ \rho &= \dfrac{m}{V} \\ \rho' &= \dfrac{m}{V'} \\ p &= \dfrac{\rho' - \rho}{\rho} \cdot 100\,\% \end{aligned}$$
 **Conversions:** $1\,\text{ml} = 1\,\text{cm}^3$, so $V' = 12.0\,\text{cm}^3$ and $V_\text{b} = 2.0\,\text{cm}^3$.
-**Substitution:** $V' = 62.0\,\text{ml} - 50.0\,\text{ml} = 12.0\,\text{ml}$ and $V = 12.0\,\text{cm}^3 - 2.0\,\text{cm}^3 = 10.0\,\text{cm}^3$. The true density is $\rho = \dfrac{113\,\text{g}}{10.0\,\text{cm}^3} = 11.3\,\tfrac{\text{g}}{\text{cm}^3}$ and the student’s result is $\rho' = \dfrac{113\,\text{g}}{12.0\,\text{cm}^3} = 9.42\,\tfrac{\text{g}}{\text{cm}^3}$. The error is $\dfrac{9.42 - 11.3}{11.3} \cdot 100\,\% = -16.7\,\%$.
+**Substitution:** $V' = 62.0\,\text{ml} - 50.0\,\text{ml} = 12.0\,\text{ml}$ and $V = 12.0\,\text{cm}^3 - 2.0\,\text{cm}^3 = 10.0\,\text{cm}^3$. The true density is $\rho = \dfrac{113\,\text{g}}{10.0\,\text{cm}^3} = 11.3\,\tfrac{\text{g}}{\text{cm}^3}$ and the student’s result is $\rho' = \dfrac{113\,\text{g}}{12.0\,\text{cm}^3} = 9.42\,\tfrac{\text{g}}{\text{cm}^3}$. The error is $\dfrac{9.417 - 11.3}{11.3} \cdot 100\,\% = -16.7\,\%$.
 **Answer:** The true density is $11.3\,\tfrac{\text{g}}{\text{cm}^3}$, three significant figures, because the mass and the readings are given to three figures.
 
 The student’s result $9.42\,\tfrac{\text{g}}{\text{cm}^3}$ is about $17\,\%$ too small, because the measured volume was too large.
@@ -227,7 +225,7 @@ The bubble can be removed by tapping the object, and it can be noticed by lookin
 **Formula:** $$\begin{aligned} V_\text{Cu} + V_\text{Al} &= V \\ \rho_\text{Cu} V_\text{Cu} + \rho_\text{Al} V_\text{Al} &= m \\ V_\text{Al} &= V - V_\text{Cu} \\ \rho_\text{Cu} V_\text{Cu} + \rho_\text{Al} (V - V_\text{Cu}) &= m \\ (\rho_\text{Cu} - \rho_\text{Al}) V_\text{Cu} &= m - \rho_\text{Al} V \\ V_\text{Cu} &= \dfrac{m - \rho_\text{Al} V}{\rho_\text{Cu} - \rho_\text{Al}} \end{aligned}$$
 **Conversions:** Not needed: the masses are in grams, the volumes in cubic centimetres and the densities in $\text{g/cm}^3$.
 **Substitution:** $V_\text{Cu} = \dfrac{520\,\text{g} - 2.70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3}{8.96\,\tfrac{\text{g}}{\text{cm}^3} - 2.70\,\tfrac{\text{g}}{\text{cm}^3}} = \dfrac{250\,\text{g}}{6.26\,\tfrac{\text{g}}{\text{cm}^3}} = 39.9\,\text{cm}^3$
-**Answer:** $39.9\,\text{cm}^3$, three significant figures, because the densities in the table have three figures. The volume $100\,\text{cm}^3$ and the mass $520\,\text{g}$ are exact values, so they do not limit the precision. The volume of aluminium is $$\begin{aligned} V_\text{Al} &= 100\,\text{cm}^3 - 39.9\,\text{cm}^3 \\ &= 60.1\,\text{cm}^3 \end{aligned}$$.
+**Answer:** $39.9\,\text{cm}^3$, three significant figures, because the densities in the table have three figures. The volume $100\,\text{cm}^3$ and the mass $520\,\text{g}$ are exact values, so they do not limit the precision. The volume of aluminium is $$\begin{aligned} V_\text{Al} &= 100\,\text{cm}^3 - 39.9\,\text{cm}^3 \\ &= 60.1\,\text{cm}^3 \end{aligned}$$. If, however, $520\,\text{g}$ is read as a measured value with two significant figures, the answer is rounded to two figures, so $40\,\text{cm}^3$ is also accepted.
 **Reasonableness:** If the object were pure aluminium, its mass would be $270\,\text{g}$, and if it were pure copper, $896\,\text{g}$.
 
 The actual mass $520\,\text{g}$ is between these and closer to aluminium, so less than half of the volume is copper, like $39.9\,\text{cm}^3$.
@@ -354,7 +352,7 @@ Data on eight planets would also not be enough for a general law, even if it sho
 - calculated the mean density of the Earth and Saturn with $\rho = 6m : (\pi d^3)$ and converted the mass and diameter to SI units
 - compared the results with NASA's values and said that the Earth's difference is small and Saturn's about $10\,\%$
 - explained Saturn's larger difference by the flattening caused by rotation: a sphere calculated from the equatorial diameter is too large
-- refuted the claim with counterexamples from the table, for example large but sparse Jupiter and small but dense Mercury
+- refuted the claim with counterexamples from the table, for example large but low-density Jupiter and small but dense Mercury
 
 ## fy1-7-L2-10
 **Given:** masses and volumes of the aluminium block read in the simulation. Example measurement on 16 November 2026; your own numbers depend on the masses you chose.

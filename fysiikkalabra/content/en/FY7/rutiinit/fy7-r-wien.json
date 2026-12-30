@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "nimi": "Wien's displacement law",
+ "variantit": {
+  "aallonpituus": {
+   "tilanne": {
+    "tahti": "The surface temperature of a star is ${{T}}\\,\\text{K}$."
+   },
+   "kysymys": "At what wavelength is the peak of the star's spectrum? Answer in $\\text{nm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $T={{T}}\\,\\text{K}$, $b=2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Asked: the peak wavelength $\\lambda_\\text{max}$.",
+    "**Principle.** The wavelength of the peak of a black-body spectrum depends only on the surface temperature (Wien's displacement law). The object is assumed to be a black body.",
+    "**Formula.** $\\lambda_\\text{max}T=b\\;\\Rightarrow\\;\\lambda_\\text{max}=\\dfrac{b}{T}$",
+    "**Conversions.** The temperature is already in kelvins. The result is converted to nanometres.",
+    "**Substitution.** $\\lambda_\\text{max}=\\dfrac{2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{T}}\\,\\text{K}}$",
+    "**Answer.** $\\lambda_\\text{max}={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The hotter the star, the shorter the peak wavelength."
+   ]
+  },
+  "lampotila": {
+   "tilanne": {
+    "tahti": "The peak of a star's spectrum is at the wavelength ${{lam}}\\,\\text{nm}$."
+   },
+   "kysymys": "What is the surface temperature of the star? Answer in $\\text{K}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda_\\text{max}={{lam}}\\,\\text{nm}$, $b=2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Asked: the surface temperature $T$.",
+    "**Principle.** The wavelength of the peak of a black-body spectrum depends only on the surface temperature (Wien's displacement law). The object is assumed to be a black body.",
+    "**Formula.** $\\lambda_\\text{max}T=b\\;\\Rightarrow\\; T=\\dfrac{b}{\\lambda_\\text{max}}$",
+    "**Conversions.** The wavelength is in nanometres: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+    "**Substitution.** $T=\\dfrac{2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{lam}}\\cdot10^{-9}\\,\\text{m}}$",
+    "**Answer.** $T={{a}}\\,\\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A shorter peak wavelength means a hotter star."
+   ]
+  },
+  "celsius": {
+   "tilanne": {
+    "hehku": "The surface temperature of a glowing piece of iron is ${{t}}\\,{}^\\circ\\text{C}$.",
+    "laava": "The surface temperature of a lava flow is ${{t}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "At what wavelength is the peak of the radiation spectrum? Answer in $\\mu\\text{m}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,{}^\\circ\\text{C}$, $b=2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Asked: the peak wavelength $\\lambda_\\text{max}$.",
+    "**Principle.** The wavelength of the peak of a black-body spectrum depends only on the surface temperature (Wien's displacement law). The object is assumed to be a black body.",
+    "**Formula.** $\\lambda_\\text{max}T=b\\;\\Rightarrow\\;\\lambda_\\text{max}=\\dfrac{b}{T}$",
+    "**Conversions.** The law requires the absolute temperature: $T=({{t}}+273.15)\\,\\text{K}$.",
+    "**Substitution.** $\\lambda_\\text{max}=\\dfrac{2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{({{t}}+273.15)\\,\\text{K}}$",
+    "**Answer.** $\\lambda_\\text{max}={{a}}\\,\\mu\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The peak is in the infrared region although the object glows visibly."
+   ]
+  }
+ },
+ "virheet": {
+  "aallonpituus-kertaluku": "Check the powers of ten: the temperature is thousands of kelvins, and $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+  "lampotila-kertaluku": "Check the power of ten: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+  "celsius-celsius": "Convert degrees Celsius to kelvins first."
+ }
+}

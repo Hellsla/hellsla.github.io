@@ -110,7 +110,12 @@
       "text": "A current of $0.040\\,\\text{A}$ flows from the point $A$ through a resistor $R_1 = 60\\,\\Omega$ in series to the point $B$ and from there through a resistor $R_2 = 90\\,\\Omega$ to the point $C$. The potential of the point $A$ is $9.0\\,\\text{V}$. What is the potential of the point $C$?",
       "answer": 3.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.6, "feedback": "This is the potential after the first resistor only. What happens before point C?"},
+        {"value": 15, "feedback": "Which way does the potential change across a resistor when you go in the direction of the current?"},
+        {"value": 6, "feedback": "This is the change in potential. What potential did you start from?"}
+      ]
     }
   ],
   "level2": [
@@ -120,7 +125,11 @@
       "text": "The resistance of a resistor is $220\\,\\Omega$, and a current of $25\\,\\text{mA}$ flows through it. The current enters the resistor from the point $A$, whose potential is $9.0\\,\\text{V}$, and leaves it to the point $B$. What is the potential of the point $B$?",
       "answer": 3.5,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.5, "feedback": "This is the change in potential. What potential did you start from?"},
+        {"value": 14.5, "feedback": "Which way does the potential change across a resistor when you go in the direction of the current?"}
+      ]
     },
     {
       "id": "fy6-5-L2-02",
@@ -128,7 +137,10 @@
       "text": "Resistors of $200\\,\\Omega$ and $400\\,\\Omega$ are connected in series to a voltage source whose voltage is $12.0\\,\\text{V}$. The positive terminal of the source is connected to the $200\\,\\Omega$ resistor and the negative terminal, which is the zero point, to the $400\\,\\Omega$ resistor. What is the potential of the wire between the resistors?",
       "answer": 8.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "This is the voltage of the other resistor. Check across which resistor the wire's potential is measured from the zero point."}
+      ]
     },
     {
       "id": "fy6-5-L2-03",
@@ -145,7 +157,10 @@
       "text": "A series connection has a voltage source whose voltage is $9.0\\,\\text{V}$, a resistor $R_1 = 120\\,\\Omega$ and an unknown resistor $R_2$. The ammeter shows $50\\,\\text{mA}$. What is the resistance of the resistor $R_2$?",
       "answer": 60,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 180, "feedback": "This is the resistance of the whole circuit. The question asks for the resistance of one part."}
+      ]
     },
     {
       "id": "fy6-5-L2-05",
@@ -234,7 +249,10 @@
       ],
       "answer": -3.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "The zero point is now at the plus terminal. Which resistor do you cross when you go from the zero point to the wire asked about?"}
+      ]
     },
     {
       "id": "fy6-5-L2-08",
@@ -295,7 +313,11 @@
       "text": "Three resistors, $R_1 = 30\\,\\Omega$, $R_2 = 50\\,\\Omega$ and $R_3 = 40\\,\\Omega$, are connected in this order in series to a voltage source whose voltage is $12\\,\\text{V}$: the positive terminal is connected to the resistor $R_1$ and the negative terminal to the resistor $R_3$.\n\nThe wire between the resistors $R_1$ and $R_2$ is chosen as the zero point.\n\nWhat is the potential of the negative terminal of the source? Give the answer with its sign.",
       "answer": -9.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -12, "feedback": "The whole source voltage is not between the zero point and the minus terminal. Walk from the zero point to the minus terminal: which resistors do you pass?"},
+        {"value": -4, "feedback": "This is the voltage of one resistor only. Walk from the zero point to the minus terminal: which resistors are in between?"}
+      ]
     },
     {
       "id": "fy6-5-L3-02",
@@ -307,17 +329,20 @@
       "tolerance": 0.02
     },
     {
-      "id": "fy6-5-L3-03",
+      "id": "fy6-5-L3-03", "figure": "fy6-5/task-lamps",
       "level": 3,
       "text": "A parallel connection of two identical bulbs is connected to a voltage source whose voltage is $12\\,\\text{V}$. A resistor of $20\\,\\Omega$ is connected between the positive terminal of the source and the bulbs.\n\nThe resistance of each bulb is $60\\,\\Omega$, and it is assumed to stay constant. The resistances of the source and the wires are neglected. The negative terminal of the source is the zero point.\n\nOne of the bulbs is unscrewed from its socket.\n\nBy how much does the potential of the junction between the resistor and the bulbs change? Give the answer with its sign (positive if the potential increases).",
       "answer": 1.8,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9, "feedback": "This is the new potential. The question asks how much it changes."}
+      ]
     },
     {
       "id": "fy6-5-L3-04",
       "level": 3,
-      "text": "A sample circuit has two ideal voltage sources and three resistors. Between the junctions $P$ and $Q$ there are three parallel branches.\n\nThe left branch has a source $U_1 = 12\\,\\text{V}$ and a resistor $R_1 = 30\\,\\Omega$, the middle one a resistor $R_2 = 20\\,\\Omega$ and the right one a source $U_2 = 9.0\\,\\text{V}$ and a resistor $R_3 = 30\\,\\Omega$.\n\nThe positive terminal of each source is on the side of the point $P$. The currents $I_1$ and $I_3$ flow from the sources to the point $P$, and the current $I_2$ flows from the point $P$ through the resistor $R_2$ to the point $Q$.\n\na) Use Kirchhoff's laws to form a system of equations for the branch currents $I_1$, $I_2$ and $I_3$ and solve it.\n\nb) Check the solution with an energy balance: the power of a source is $P = UI$ and the power of a resistor is $P = RI^2$. Justify why the sum of the powers of the sources must be equal to the sum of the powers of the resistors.\n\nThe answer box takes the current $I_2$ of part a).",
+      "text": "A sample circuit has two ideal voltage sources and three resistors. Between the junctions $M$ and $N$ there are three parallel branches.\n\nThe left branch has a source $U_1 = 12\\,\\text{V}$ and a resistor $R_1 = 30\\,\\Omega$, the middle one a resistor $R_2 = 20\\,\\Omega$ and the right one a source $U_2 = 9.0\\,\\text{V}$ and a resistor $R_3 = 30\\,\\Omega$.\n\nThe positive terminal of each source is on the side of the point $M$. The currents $I_1$ and $I_3$ flow from the sources to the point $M$, and the current $I_2$ flows from the point $M$ through the resistor $R_2$ to the point $N$.\n\na) Use Kirchhoff's laws to form a system of equations for the branch currents $I_1$, $I_2$ and $I_3$ and solve it.\n\nb) Check the solution with an energy balance: the power of a source is $P = UI$ and the power of a resistor is $P = RI^2$. Justify why the sum of the powers of the sources must be equal to the sum of the powers of the resistors.\n\nThe answer box takes the current $I_2$ of part a).",
       "kind": [
         "model",
         "reasoning"
@@ -337,6 +362,9 @@
       "answer": 250,
       "unit": "Ω",
       "tolerance": 0.03,
+      "mistakes": [
+        {"value": 71.43, "feedback": "This is the combined resistance of the parallel part. What is the load resistance if R₂ is in parallel with it?"}
+      ],
       "data": {
         "caption": "Potential of the point $P$ with different loads, sample data",
         "columns": [

@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 55c4330c3abe0bbd
-SCOPE: delta added-exercise from a6713c0322ee81f2 base 80871a5bf658
+CONTENT-HASH: 87235e6e22da4b6b
 
 ## Blocking
 (none)
@@ -9,8 +8,9 @@ SCOPE: delta added-exercise from a6713c0322ee81f2 base 80871a5bf658
 (none)
 
 ## Checked
-- Delta only: fy8-10-L2-10 (light bulb mass equivalent). Opened fy8-10-open-exercises-L2-1280-10 and -11 at 1280 px (task, choices with feedback, answer, full solution). Did not open a 360 px capture; the layout checks at 360 px are green in the packet.
-- Typography: units upright with thin space, decimal comma, aligned rows, fractions and exponents render cleanly, answer boxed, Järkevyys block separate. Finnish reads naturally and matches the set's other exercises. No figure in this exercise.
+- Delta: own 390 px capture from the built preview, solutions open: the changed last paragraph of the hydrogen-supply solution (level 3), "per year" addition.
+- Current 1280 px captures open-exercises-L3-1280-10 and -11 for surrounding layout.
+- New wording reads naturally, the quantity renders as LaTeX and wraps cleanly; page width 390, no clipping. No figures changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

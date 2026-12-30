@@ -1,0 +1,22 @@
+{
+  "este, etäisyys": "wall, distance",
+ "Kello, jossa seitsemän tuntia kahdeksasta on väritetty.": "A clock with seven hours out of eight shaded.",
+ "Kello, jossa neljä tuntia kahdeksasta on väritetty.": "A clock with four hours out of eight shaded.",
+ "Kello, jossa yksi tunti kahdeksasta on väritetty.": "A clock with one hour out of eight shaded.",
+ "Kello, jossa viisitoista minuuttia kahdeksasta tunnista on väritetty.": "A clock with fifteen minutes out of eight hours shaded.",
+ "Kaavakuva: sisäkorvan aistinkarvasoluja. Vasemmalla terveet solut, joiden karvat ovat pystyssä; oikealla vaurioituneet solut, joiden karvat ovat taipuneet ja osittain katkenneet.": "Schematic: hair cells of the inner ear. On the left healthy cells with upright hairs; on the right damaged cells whose hairs are bent and partly broken.",
+ "terveet": "healthy",
+ "vaurioituneet": "damaged",
+ "Kaavakuva: suuri kaiutin lähettää ääniaaltoja kuulijan korvaa kohti; melutaso korvalla on 115 desibeliä.": "Schematic: a large loudspeaker sends sound waves towards a listener's ear; the noise level at the ear is 115 decibels.",
+ "Kaavakuva: desibeliasteikko, johon on merkitty työmelun alempi toiminta-arvo 80 dB(A), ylempi toiminta-arvo 85 dB(A) ja raja-arvo 87 dB(A). Korkeudet mittakaavassa.": "Schematic: a decibel scale marked with the lower action value for noise at work, 80 dB(A), the upper action value, 85 dB(A), and the limit value, 87 dB(A). Heights to scale.",
+ "alempi toiminta-arvo": "lower action value",
+ "ylempi toiminta-arvo": "upper action value",
+ "raja-arvo": "limit value",
+ "dB(A)": "dB(A)",
+ "Tilannekuva: rumpali soittaa rumpusettiä kuulonsuojaimet päässä. Melutaso hänen korvallaan on 100 desibeliä, ja harjoitus kestää 2,0 tuntia päivässä.": "A drummer plays a drum kit wearing hearing protectors. The noise level at the drummer's ear is 100 decibels, and the practice lasts 2.0 hours a day.",
+ "ilman suojaimia": "without protectors",
+ "Kuvaaja: äänitaso ajan funktiona lähteen vaiettua. Paljaiden pintojen luokassa (sininen) taso putoaa 90 desibelistä 30 desibeliin 1,2 sekunnissa, akustiikkalevyillä (vihreä) 0,6 sekunnissa.": "Graph: sound level as a function of time after the source has fallen silent. In a classroom with bare surfaces (blue) the level falls from 90 decibels to 30 decibels in 1.2 seconds, with acoustic panels (green) in 0.6 seconds.",
+ "Kuvake: kaiutin soittaa toista ääntä, joka kulkee melun päällä.": "Icon: a loudspeaker plays another sound that goes over the noise.",
+ "Kuvake: melun aalto ja sille vastakkaisessa vaiheessa oleva toinen aalto.": "Icon: the wave of the noise and another wave in the opposite phase.",
+ "Kuvake: paksu kuulokkeen kupu estää ääniaaltojen pääsyn korvaan.": "Icon: a thick headphone cup keeps sound waves from reaching the ear."
+}

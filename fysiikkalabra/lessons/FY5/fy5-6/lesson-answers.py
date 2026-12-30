@@ -65,6 +65,8 @@ s700 = sim(400, 7.00); a["sim-700-hmin"] = s700["hmin"]           # 0: crash
 s760 = sim(400, 7.60); a["sim-760-hmin"] = s760["hmin"]; a["sim-760-T"] = s760["T"]   # 155 km, back up to 400 km; 89,9 min
 s767 = sim(400, 7.67); a["sim-767-hmin"] = s767["hmin"]; a["sim-767-T"] = s767["T"]; a["sim-767-close"] = s767["close"]   # 396 km; 92,4 min; closes to 1e-8
 s768 = sim(400, 7.68); a["sim-768-hmax"] = s768["hmax"]           # 432 km
+for vv in (7.70, 7.75):                                          # Koe 1 choices: lowest and highest altitude
+    s = sim(400, vv); k = round(vv * 100); a[f"sim-{k}-hmin"] = s["hmin"]; a[f"sim-{k}-hmax"] = s["hmax"]   # 400–503 km; 400–686 km
 s800 = sim(400, 8.00); a["sim-800-hmax"] = s800["hmax"]           # 1700 km
 s10 = sim(400, 10.0); a["sim-10-hmax"] = s10["hmax"]; a["sim-10-close"] = s10["close"]   # 31 900 km
 # Experiment 2 (sim, h = 400 km, v = 7,67 km/s): the force for each mass, the same path
@@ -87,7 +89,7 @@ a["hst-v"] = 2 * math.pi * a["hst-r"] / T_hst         # 7,59 km/s: a little slow
 a["err-v"] = math.sqrt(mu / 420e3)                    # 30,8 km/s: far too fast
 # Check 2: the mass of Mars from Phobos (r = 9376 km, T = 7 h 39 min)
 T_ph = 7 * 3600 + 39 * 60                             # 27 540 s
-a["check-Mmars"] = 4 * math.pi ** 2 * 9.376e6 ** 3 / (gam * T_ph ** 2)   # 6,43·10²³ kg (published 6,42·10²³)
+a["check-Mmars"] = 4 * math.pi ** 2 * 9.376e6 ** 3 / (gam * T_ph ** 2) / 1e23   # 6,43 ·10²³ kg (published 6,42·10²³)
 a["check-Mmars-wrong-h"] = 4 * math.pi ** 2 * 9.376e6 ** 3 / (gam * (7.39 * 3600) ** 2)   # mistake: 7 h 39 min as 7,39 h: 6,90·10²³
 a["check-v-phobos"] = 2 * math.pi * 9.376e6 / T_ph    # 2,14 km/s
 # Exit ticket: speed at r = 7000 km

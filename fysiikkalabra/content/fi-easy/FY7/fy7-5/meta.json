@@ -37,5 +37,11 @@
       "term": "induktiolaki",
       "explain": "Laki, jonka mukaan induktiojännite on sitä suurempi, mitä nopeammin vuo muuttuu ja mitä enemmän käämissä on kierroksia."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-magneettivuon-tiheys": "$B$ (yksikkö T) kertoo magneettikentän voimakkuuden ja suunnan.",
+    "card:fy7-magneettinen-voima": "Kun varaus liikkuu kohtisuoraan kenttää vastaan, voima on $F = |q|vB$.",
+    "fy6-11": "Tasaisessa sähkökentässä $U = Ed$. Matka $d$ on kentän suuntainen.",
+    "card:fy4-tangentin-kulmakerroin": "Muutosnopeus hetkellä $t$ on tangentin kulmakerroin."
+  }
 }

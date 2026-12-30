@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "nimi": "Frequency and wavelength of light",
+ "variantit": {
+  "taajuus": {
+   "tilanne": {
+    "laser": "A red laser pointer emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "A green LED emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "A blue LED emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "infrapuna": "The infrared LED of a remote control emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the frequency of the light in $\\text{THz}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$. Asked: the frequency $f$ in $\\text{THz}$.",
+    "**Principle.** Light is an electromagnetic wave. Its speed, frequency and wavelength are connected by $c=f\\lambda$.",
+    "**Formula.** $c=f\\lambda\\ \\Rightarrow\\ f=\\dfrac{c}{\\lambda}$",
+    "**Conversions.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ and $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+    "**Substitution.** $f=\\dfrac{2.998\\cdot10^{8}\\,\\text{m/s}}{ {{lam}}\\cdot10^{-9}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{THz}$. The given values have at least {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The frequency of visible and near-infrared light is a few hundred terahertz. A shorter wavelength gives a higher frequency."
+   ]
+  },
+  "aallonpituus": {
+   "tilanne": {
+    "laser": "A red laser pointer emits light with a frequency of ${{f}}\\,\\text{THz}$. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "A green LED emits light with a frequency of ${{f}}\\,\\text{THz}$. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "A blue LED emits light with a frequency of ${{f}}\\,\\text{THz}$. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "infrapuna": "The infrared LED of a remote control emits light with a frequency of ${{f}}\\,\\text{THz}$. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the wavelength of the light in $\\text{nm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $f={{f}}\\,\\text{THz}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$. Asked: the wavelength $\\lambda$ in $\\text{nm}$.",
+    "**Principle.** Light is an electromagnetic wave. Its speed, frequency and wavelength are connected by $c=f\\lambda$.",
+    "**Formula.** $c=f\\lambda\\ \\Rightarrow\\ \\lambda=\\dfrac{c}{f}$",
+    "**Conversions.** $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$ and $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Substitution.** $\\lambda=\\dfrac{2.998\\cdot10^{8}\\,\\text{m/s}}{ {{f}}\\cdot10^{12}\\,\\text{Hz} }$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have at least {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The wavelength is a few hundred nanometres, as it should be for visible or near-infrared light."
+   ]
+  }
+ },
+ "virheet": {
+  "f-ei-thz": "The result is in hertz. Convert it to terahertz: $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+  "f-ei-nm": "The wavelength is in nanometres. Convert it to metres: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+  "f-tulo": "The speed and the wavelength were multiplied. Solve $c=f\\lambda$ for the frequency: $f=c/\\lambda$.",
+  "l-ei-thz": "The frequency is still in terahertz. Convert it to hertz: $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+  "l-ei-nm": "The result is in metres. Convert it to nanometres: $1\\,\\text{m}=10^{9}\\,\\text{nm}$."
+ }
+}

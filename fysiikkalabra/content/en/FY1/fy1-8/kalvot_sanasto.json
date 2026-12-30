@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["research-question"], ["hypothesis"], ["variable"], ["lab-record"]],
+    "herate": [["toy-car"]],
+    "tutkimus": [["experimental"], ["investigation", "left2"], ["conclusion", "left3"], ["measurement-result", "left3"]],
+    "hypoteesi": [["research-question"], ["hypothesis"], ["testable", "left3"], ["directly-proportional", "left4"]],
+    "pysahdy-hyp": [["prediction"], ["hypothesis"]],
+    "muuttujat": [["variable"], ["independent-variable", "left2"], ["dependent-variable", "left3"], ["controlled-variable", "left4"]],
+    "pysahdy-paristot": [["toy-car"], ["variable", "left2"], ["independent-variable", "left3"]],
+    "suunnittelu": [["repeats", "left2"], ["trial-run", "left3"]],
+    "poytakirja": [["lab-record"], ["unit", "left2"], ["observation", "left2"]],
+    "epavarmuus": [["uncertainty"], ["reaction-time"], ["relative-uncertainty"]],
+    "pysahdy-eps": [["uncertainty"], ["relative-uncertainty"]],
+    "esim1": [["trial-run"], ["relative-uncertainty"], ["constant-speed"]],
+    "ratk1": [],
+    "raportti": [["report"], ["research-question", "left2"], ["source-of-error", "left5"], ["conclusion", "left6"]],
+    "ligo": [["gravitational-wave", "right1"], ["detector", "right1"]],
+    "virhekasitys": [["investigation"], ["hypothesis"], ["variable", "left3"], ["uncertainty", "left3"]]
+  }
+}

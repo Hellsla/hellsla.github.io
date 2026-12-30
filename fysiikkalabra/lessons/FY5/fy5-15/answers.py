@@ -30,7 +30,7 @@ a["fy5-15-L2-06"] = 71.9 - (86.0 - 10 * lg(8.0 ** 2))    # hall: model 86,0 - 18
 a["fy5-15-L2-07"] = 10 ** (sum([54.1 - 50, 63.8 - 60, 74.2 - 70, 83.9 - 80]) / 4 / 10)   # phone errors 4,1+3,8+4,2+3,9 = 16,0 dB, mean 4,0 dB -> I ratio 10^0,4 = 2,51 -> 2,5
 # Level 3: reasoning or an unfamiliar context
 L_crowd = 42 + 10 * lg(12000)                            # 12 000 equal independent voices of 42 dB: 42 + 40,79 = 82,79 dB
-a["fy5-15-L3-01"] = L(I_of(L_crowd) + I_of(80))          # plus a PA system alone 80 dB: 10 dB · lg(10^8,279 + 10^8) = 84,63 dB -> 85 dB
+a["fy5-15-L3-01"] = L(I_of(L_crowd) + I_of(80)) - 80     # rise over a PA system alone 80 dB: 84,63 − 80 = 4,63 dB (mistakes: +3 dB gives 5,8; doubling 3,0; crowd alone 2,8)
 a["fy5-15-L3-02"] = 0.50 * math.sqrt(10 ** ((30 - 0) / 10))   # mosquito 30 dB at 0,50 m down to the threshold 0 dB: r = 0,50 m · √1000 = 15,8 m -> 16 m
 # level 3 additions
 P_est = [I_of(l) * 4 * math.pi * r ** 2 for l, r in [(91.1, 5.0), (84.8, 10.0), (79.3, 20.0), (72.6, 40.0)]]   # P = I·4πr² from each reading: 0,405; 0,380; 0,428; 0,366 W

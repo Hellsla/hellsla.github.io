@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9d097573ebce40fc
-SCOPE: delta numbers,reflow from 619f4ca1980ab94e base c48271b
+CONTENT-HASH: d0a491d1a2aa9e3e
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:189 (L3-04, Kaava): the row $R = 0{,}040\,\tfrac{\Omega}{\text{km}} \cdot s$ is still missing, though Sijoitus a) uses it. Put it back as the first row of the chain.
-- solutions.md (L3-04, Sijoitus): the chain now ends at $R P^2 t\,(1/U_\text{A}^2 - 1/U_\text{B}^2)\cdot\text{hinta}$, but Sijoitus still goes through $I$, $P_\text{h}$ and $E$ step by step. That is fine because parts a) and b) ask for those values. A one-line substitution into the final form would show that it gives the same $1{,}515\cdot 10^{6}\,\text{€}$.
+- solutions.md:278 (L2-10 Vastaus) — part c) is calculated from P and U; the currents are used only in the check, with more figures — "koska niitä käytetään kohdassa c)" → "jotta häviötehot voi tarkistaa niistä".
 
 ## Checked
-- Delta: only the Kaava lines of L3-04 and L2-09 changed. No number, answer, Muunnokset or Sijoitus changed. The hash was the same at the start and the end.
-- L3-04: $E = P_\text{h} t = R P^2 t / U^2$ is correct at constant $P$ and $R$ (two-wire model, as Periaate says).
-- L3-04: säästö $= (E_\text{A} - E_\text{B})\cdot\text{hinta} = R P^2 t\,(1/U_\text{A}^2 - 1/U_\text{B}^2)\cdot\text{hinta}$ is correct, with the same $R$, $P$ and $t$ for both options.
-- L3-04, recomputed from the final form: $6{,}0\,\Omega$, $200\,\text{MW}$, $8760\,\text{h}$, $220/400\,\text{kV}$, $50\,\text{€/MWh}$ give $1{,}5149\cdot 10^{6}\,\text{€}$. The step-by-step route and answers.py give the same ($1{,}514901$).
-- L2-09: $R = P_\text{h}/I^2 = 0{,}030\,P/(P/U)^2 = 0{,}030\,U^2/P$ is correct algebra. This closes my earlier polish item.
-- L2-09, recomputed: $0{,}030\cdot(200\cdot10^{3}\,\text{V})^2 / (200\cdot10^{6}\,\text{W}) = 6{,}0\,\Omega$. This matches Sijoitus and answers.py.
-- Both new final forms are dimensionally right ($\Omega\cdot\text{W}^2\cdot\text{h}/\text{V}^2 = \text{Wh}$; $\text{V}^2/\text{W} = \Omega$).
+- Delta review: only the diff and the tasks it touches were judged; the rest stands as approved earlier.
+- L1-04: 2.5 Ω · (120 A)² = 36 kW, about five sauna heaters of 7 kW; the new sentence speaks of the loss, not of the transmitted power, which is right.
+- Power ratio of 400 and 220 kV: (400 : 220)² = 3.306; 330.6 MW gives 826 A and 100 MW 455 A, so R I : U is the same.
+- L1-07: 840 kW : 4 = 210 kW; the factor 1 : 4 is exact, so the reason for the figures is right.
+- Turns graph: at constant U₁, U₂ is directly proportional to N₂; the wording is now right.
+- L3-04: 4.959 and 1.500 MW, saving 30 300 MWh and 1.515 million €; the limiting datum 0,040 Ω/km has two figures.
+- L3-05: a = 2.031 · 10⁻⁴ 1/kW, 0.6 : a = 2954 kW², 54.35 kW, loss 1.2 kW; the shown numbers now agree with each other.
+- L2-09: 4.0 Ω at 0.040 Ω per kilometre is a line of 100 km; agrees with L3-04.
+- L2-10: 1049.7 and 288.7 A, 13.22 and 1.000 MW, by both formulas.
+- answers.py runs. Hash identical at the start and the end.

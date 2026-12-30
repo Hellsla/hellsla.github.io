@@ -16,5 +16,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-lineaarinen-malli": "If the line goes through the origin, the quantities are directly proportional.",
+    "card:fy1-kulmakerroin": "The slope of a fitted line is calculated from two points on the line.",
+    "card:fy1-kymmenpotenssi": "Units are converted into SI units with powers of ten.",
+    "card:fy1-merkitsevat-numerot": "Give the density with the significant figures of the starting values."
+  }
 }

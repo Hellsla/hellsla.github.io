@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Voltage and field between plates",
+ "variantit": {
+  "tk-jannite": {
+   "tilanne": {
+    "levyt": "There is a uniform electric field between two parallel metal plates. The field strength is ${{e}}\\,\\text{kV/m}$ and the distance between the plates is ${{d}}\\,\\text{mm}$.",
+    "kondensaattori": "There is a uniform electric field between the plates of a parallel-plate capacitor. The field strength is ${{e}}\\,\\text{kV/m}$ and the distance between the plates is ${{d}}\\,\\text{mm}$."
+   },
+   "kysymys": "Calculate the voltage between the plates.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{e}}\\,\\text{kV/m}$, $d={{d}}\\,\\text{mm}$. Asked: the voltage $U$.",
+    "**Principle.** In a uniform electric field the voltage between the plates equals the field strength times the distance.",
+    "**Formula.** $U=Ed$",
+    "**Conversions.** $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ and $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+    "**Substitution.** $U={{e}}\\cdot10^{3}\\,\\text{V/m}\\cdot{{d}}\\cdot10^{-3}\\,\\text{m}$",
+    "**Answer.** $U={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{U}{d}=\\dfrac{ {{a}}\\,\\text{V} }{ {{d}}\\,\\text{mm} }$ gives ${{e}}\\,\\text{kV/m}$."
+   ]
+  },
+  "tk-kentta": {
+   "tilanne": {
+    "levyt": "There is a uniform electric field between two parallel metal plates. The voltage between the plates is ${{u}}\\,\\text{V}$ and the distance between them is ${{d}}\\,\\text{mm}$.",
+    "kondensaattori": "There is a uniform electric field between the plates of a parallel-plate capacitor. The voltage between the plates is ${{u}}\\,\\text{V}$ and the distance between them is ${{d}}\\,\\text{mm}$."
+   },
+   "kysymys": "Calculate the electric field strength between the plates.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{u}}\\,\\text{V}$, $d={{d}}\\,\\text{mm}$. Asked: the field strength $E$.",
+    "**Principle.** In a uniform electric field the voltage between the plates equals the field strength times the distance.",
+    "**Formula.** $E=\\dfrac{U}{d}$",
+    "**Conversions.** $1\\,\\text{mm}=10^{-3}\\,\\text{m}$ and $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$.",
+    "**Substitution.** $E=\\dfrac{ {{u}}\\,\\text{V} }{ {{d}}\\cdot10^{-3}\\,\\text{m} }$",
+    "**Answer.** $E={{a}}\\,\\text{kV/m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $Ed={{a}}\\,\\text{kV/m}\\cdot{{d}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
+   ]
+  },
+  "tk-etaisyys": {
+   "tilanne": {
+    "levyt": "There is a uniform electric field between two parallel metal plates. The voltage between the plates is ${{u}}\\,\\text{V}$ and the field strength is ${{e}}\\,\\text{kV/m}$.",
+    "kondensaattori": "There is a uniform electric field between the plates of a parallel-plate capacitor. The voltage between the plates is ${{u}}\\,\\text{V}$ and the field strength is ${{e}}\\,\\text{kV/m}$."
+   },
+   "kysymys": "Calculate the distance between the plates.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{u}}\\,\\text{V}$, $E={{e}}\\,\\text{kV/m}$. Asked: the distance $d$.",
+    "**Principle.** In a uniform electric field the voltage between the plates equals the field strength times the distance.",
+    "**Formula.** $d=\\dfrac{U}{E}$",
+    "**Conversions.** $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ and $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+    "**Substitution.** $d=\\dfrac{ {{u}}\\,\\text{V} }{ {{e}}\\cdot10^{3}\\,\\text{V/m} }$",
+    "**Answer.** $d={{a}}\\,\\text{mm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $Ed={{e}}\\,\\text{kV/m}\\cdot{{a}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
+   ]
+  }
+ },
+ "virheet": {
+  "tk-jako": "The voltage is the field strength times the distance, not a quotient.",
+  "tk-etuliite": "Convert millimetres to metres: $1\\,\\text{mm}=10^{-3}\\,\\text{m}$.",
+  "tk-tulo": "The field strength is the voltage divided by the distance, not their product.",
+  "tk-kaant": "The division is the wrong way round. The voltage is divided by the distance.",
+  "tk-tulo2": "The distance is the voltage divided by the field strength, not their product.",
+  "tk-kaant2": "The division is the wrong way round. The voltage is divided by the field strength."
+ }
+}

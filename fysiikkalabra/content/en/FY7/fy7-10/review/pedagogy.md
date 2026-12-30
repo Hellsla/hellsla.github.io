@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 36b735bd4dae210c
+CONTENT-HASH: 105359e6d29b4af6
 
 ## Blocking
 (none)
 
 ## Polish
-1. content/en/FY7/fy7-10/inquiry.json ennuste-1/koe-1 — prediction 1 is about 40° and its feedback quotes 28.9°, but experiment 1 requires only 0°, 30°, 60° (40° optional) — require 40° among the rows.
+- inquiry.json koe-1 `intro` — prediction 1 is about $40^\circ$ and its feedback quotes $28.9^\circ$, but $40^\circ$ is only an optional row — ask for $0^\circ$, $30^\circ$, $40^\circ$ and $60^\circ$.
+- lesson.md "Light travels as rays" — the paragraph is about 150 words — start a new paragraph at "Angles are always measured".
 
 ## Checked
-- Whole packet and every inquiry.json title, option, feedback and hint read in this language; the sim diff is drawing code only.
-- Before/after sim captures (a0, a75, alku, glass-to-air total reflection; 390 and 1280): angles, arcs, labels, R readout, ray brightness unchanged in meaning; new glow and laser body make rays easier to see; colour never alone (labels, arrows).
-- Path: hook, retrieval, two refutable predictions (koe-1 min 3 rows), koe-2 controls alpha, conclusion compares sine ratio with angle ratio; LOPS experiment covered by the acrylic slope task.
-- Example staged in 7 steps; misconception and exit ticket test the core idea; figures (interface, wavefronts, depth, graph, fit) legible and needed.
+- Path from rays through speed change and wavefronts to Snell's law has no jump; the straw question is answered in "Apparent depth" and check 3.
+- Predictions precede the evidence; experiment 1 can refute every wrong option, each with its own feedback; option figures differ only in the continuing ray.
+- Experiments lock the controlled quantities and vary one; the LOPS measurement uses a sine graph and its slope.
+- Simulation readable at 390 and 1280 px; theory figures legible next to their text.
+- Worked example staged in seven steps; error item, aquarium transfer, checks and exit ticket area target real misconceptions; workload about one lesson with optional parts.

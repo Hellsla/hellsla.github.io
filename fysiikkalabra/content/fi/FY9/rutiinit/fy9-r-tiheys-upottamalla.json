@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Tiheys upottamalla",
+ "variantit": {
+  "tu-rho": {
+   "tilanne": {
+    "avain": "Metallikappaleen massa on ${{m}}\\,\\text{g}$. Mittalasissa vettä on ${{v1}}\\,\\text{mL}$, ja kun kappale upotetaan siihen, pinta nousee lukemaan ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "Metalliosan massa on ${{m}}\\,\\text{g}$. Mittalasissa vettä on ${{v1}}\\,\\text{mL}$, ja kun osa upotetaan siihen, pinta nousee lukemaan ${{v2}}\\,\\text{mL}$."
+   },
+   "kysymys": "Laske kappaleen tiheys yksikössä $\\text{g/cm}^{3}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $V_1={{v1}}\\,\\text{mL}$, $V_2={{v2}}\\,\\text{mL}$. Kysytty: tiheys $\\rho$.",
+    "**Periaate.** Upotettu kappale syrjäyttää nestettä oman tilavuutensa verran, joten tilavuus saadaan pinnan noususta.",
+    "**Kaava.** $V=V_2-V_1$ ja $\\rho=\\dfrac{m}{V}$",
+    "**Muunnokset.** $1\\,\\text{mL}=1\\,\\text{cm}^{3}$, joten tilavuuden lukuarvo pysyy samana.",
+    "**Sijoitus.** $\\rho=\\dfrac{ {{m}}\\,\\text{g} }{ ({{v2}}-{{v1}})\\,\\text{cm}^{3} }$",
+    "**Vastaus.** $\\rho={{a}}\\,\\text{g/cm}^{3}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Metallin tiheys on yleensä muutamia grammoja kuutiosenttimetriä kohden, joten tulos on uskottava."
+   ],
+   "kuva_alt": "Kaksi mittalasia: nesteen pinta on ennen upotusta V alaindeksillä 1 ja kappaleen upottamisen jälkeen V alaindeksillä 2."
+  },
+  "tu-m": {
+   "tilanne": {
+    "avain": "Metallikappaleen tiheys on ${{rho}}\\,\\text{g/cm}^{3}$. Kun se upotetaan mittalasiin, veden pinta nousee lukemasta ${{v1}}\\,\\text{mL}$ lukemaan ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "Metalliosan tiheys on ${{rho}}\\,\\text{g/cm}^{3}$. Kun se upotetaan mittalasiin, veden pinta nousee lukemasta ${{v1}}\\,\\text{mL}$ lukemaan ${{v2}}\\,\\text{mL}$."
+   },
+   "kysymys": "Laske kappaleen massa yksikössä $\\text{g}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $V_1={{v1}}\\,\\text{mL}$, $V_2={{v2}}\\,\\text{mL}$. Kysytty: massa $m$.",
+    "**Periaate.** Kappaleen tilavuus on veden pinnan nousu, ja massa saadaan tiheydestä ja tilavuudesta.",
+    "**Kaava.** $\\rho=\\dfrac{m}{V}\\;\\Rightarrow\\;m=\\rho(V_2-V_1)$",
+    "**Muunnokset.** $1\\,\\text{mL}=1\\,\\text{cm}^{3}$.",
+    "**Sijoitus.** $m={{rho}}\\,\\text{g/cm}^{3}\\cdot({{v2}}-{{v1}})\\,\\text{cm}^{3}$",
+    "**Vastaus.** $m={{a}}\\,\\text{g}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Massa on tiheys kertaa tilavuus, ja pienen metalliesineen massa on grammoista satoihin grammoihin."
+   ],
+   "kuva_alt": "Kaksi mittalasia: nesteen pinta on ennen upotusta V alaindeksillä 1 ja kappaleen upottamisen jälkeen V alaindeksillä 2."
+  },
+  "tu-v2": {
+   "tilanne": {
+    "avain": "Metallikappaleen massa on ${{m}}\\,\\text{g}$ ja tiheys ${{rho}}\\,\\text{g/cm}^{3}$. Mittalasissa on ensin vettä ${{v1}}\\,\\text{mL}$.",
+    "mutteri": "Metalliosan massa on ${{m}}\\,\\text{g}$ ja tiheys ${{rho}}\\,\\text{g/cm}^{3}$. Mittalasissa on ensin vettä ${{v1}}\\,\\text{mL}$."
+   },
+   "kysymys": "Laske, mihin lukemaan veden pinta nousee, kun kappale upotetaan (yksikössä $\\text{mL}$).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $V_1={{v1}}\\,\\text{mL}$. Kysytty: uusi lukema $V_2$.",
+    "**Periaate.** Upotettu kappale nostaa pintaa oman tilavuutensa verran.",
+    "**Kaava.** $V=\\dfrac{m}{\\rho}$, joten $V_2=V_1+\\dfrac{m}{\\rho}$",
+    "**Muunnokset.** $\\dfrac{\\text{g}}{\\text{g/cm}^{3}}=\\text{cm}^{3}=\\text{mL}$.",
+    "**Sijoitus.** $V_2={{v1}}\\,\\text{mL}+\\dfrac{ {{m}} }{ {{rho}} }\\,\\text{mL}$",
+    "**Vastaus.** $V_2={{a}}\\,\\text{mL}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Uusi lukema on suurempi kuin alkuperäinen ${{v1}}\\,\\text{mL}$."
+   ],
+   "kuva_alt": "Kaksi mittalasia: nesteen pinta on ennen upotusta V alaindeksillä 1 ja kappaleen upottamisen jälkeen V alaindeksillä 2."
+  }
+ },
+ "virheet": {
+  "tu-rho-ei-erotusta": "Jaoit koko lukemalla $V_2$. Kappaleen tilavuus on vain pinnan nousu $V_2-V_1$.",
+  "tu-rho-summa": "Lisäsit lukemat yhteen. Tilavuus on lukemien erotus $V_2-V_1$.",
+  "tu-m-ei-erotusta": "Käytit koko lukemaa $V_2$. Kappaleen tilavuus on vain pinnan nousu $V_2-V_1$.",
+  "tu-m-summa": "Lisäsit lukemat yhteen. Tilavuus on $V_2-V_1$.",
+  "tu-v2-ei-alkutilavuutta": "Tulos on vain kappaleen tilavuus. Lisää se alkuperäiseen lukemaan $V_1$.",
+  "tu-v2-kertolasku": "Kerroit massan tiheydellä. Tilavuus on $V=m/\\rho$."
+ }
+}

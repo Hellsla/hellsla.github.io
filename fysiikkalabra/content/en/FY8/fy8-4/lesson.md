@@ -2,7 +2,7 @@
 
 > **Why** does very weak light or an electron beam draw first random single points on the screen, from which a fringe pattern arises only after thousands of hits?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dim laboratory. On the table are a laser, whose light is dimmed with filters, a double-slit plate and a screen. The beam of light is so weak that it is drawn as a dashed line. On the screen are red dots that become denser into vertical fringes. Next to the table, a counter shows on the screen of a detector." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dim laboratory. On the table are a laser, whose light is dimmed with filters, a double-slit plate and a screen. The beam of light is so weak that it is drawn as a dashed line. On the screen are red dots that become denser into horizontal fringes. Next to the table, a counter shows on the screen of a detector." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-4-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -37,11 +37,11 @@ When the double-slit experiment is done with light so weak that there is on aver
 ```pysahdy
 According to the wave model, a single hit lands at a certain bright fringe with probability $0.040$. How many hits are expected at this place when $5000$ hits accumulate in total? What about $50\,000$ hits, and which result is relatively more even?
 ---
-The expected number of hits is the probability times the number of hits: $0.040 \cdot 5000 = 200$ and $0.040 \cdot 50\,000 = 2000$. The actual count varies randomly, and the variation is roughly the square root of the expected number: $\sqrt{200} \approx 14$ ($7\,\%$ of $200$) and $\sqrt{2000} \approx 44$ ($2\,\%$ of $2000$). In the larger experiment the share of hits is therefore closer to $4\,\%$.
+The expected number of hits is the probability times the number of hits: $0.040 \cdot 5000 = 200$ and $0.040 \cdot 50\,000 = 2000$. The actual count varies randomly, and the variation is roughly the square root of the expected number: $\sqrt{200} \approx 14$ ($7\,\%$ of $200$) and $\sqrt{2000} \approx 45$ ($2\,\%$ of $2000$). In the larger experiment the share of hits is therefore closer to $4\,\%$.
 ```
 
 ### The wave gives the probability
-The wave model does not tell where a single photon or electron will hit. It tells the probability with which the quantum is detected at each place: where the intensity of the wave is large, many hits arrive, and in the dark fringes hardly any. When only one slit is open, the fringes of the two slits disappear. When both slits are open, fewer hits arrive in the dark fringes than with one slit, so opening the second slit reduces the hits at these places. This cannot be explained by each quantum passing through only one slit like a small bullet. If the experiment measures through which slit each quantum passes, the fringe pattern disappears and the distribution is the sum of two one-slit patterns.
+The wave model does not tell where a single photon or electron will hit. It tells the probability with which the quantum is detected at each place: where the intensity of the wave is large, many hits arrive, and in the dark fringes hardly any. For light this is the intensity of the electromagnetic wave. For an electron the probability is given by the square of the magnitude $|\psi|^2$ of its wave function $\psi$, not by the wave function itself. When only one slit is open, the fringes of the two slits disappear. When both slits are open, fewer hits arrive in the dark fringes than with one slit, so opening the second slit reduces the hits at these places. This cannot be explained by each quantum passing through only one slit like a small bullet. If the experiment measures through which slit each quantum passes, the fringe pattern disappears and the distribution is the sum of two one-slit patterns.
 
 <svg data-fig="patterns" viewBox="0 0 600 340" role="img" aria-label="Schematic figure of three hit distributions on the same screen. On the left only one slit is open: a single wide peak without fringes. In the middle both slits are open: a fringe pattern with hardly any hits in its dark places, although in the one-slit pattern there are many hits there. On the right both slits are open, but the path is measured: the fringes disappear, and the distribution is the sum of two one-slit patterns. The vertical axes are the number of hits with the same total number of hits, with no numerical values." style="max-width:100%;font-size:24px">
   <foreignObject x="16" y="21.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{one slit}$</div></foreignObject>
@@ -94,6 +94,13 @@ photon momentum :: p = \frac{E}{c} = \frac{h}{\lambda}
 ```
 where $p$ is the momentum of the photon ($\text{kg}\cdot\text{m/s}$), $E = hf = \tfrac{hc}{\lambda}$ the energy of the photon ($\text{J}$), $c = 2.998 \cdot 10^8\,\text{m/s}$ the speed of light, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ the Planck constant and $\lambda$ the wavelength ($\text{m}$). The unit works out: $\tfrac{\text{J}\,\text{s}}{\text{m}} = \tfrac{\text{kg}\cdot\text{m}^2/\text{s}^2 \cdot \text{s}}{\text{m}} = \text{kg}\cdot\text{m/s}$. The momentum of a photon of visible light is small: at the wavelength $500\,\text{nm}$ it is ${1.3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}}$. The momentum of an X-ray photon of wavelength $0.0711\,\text{nm}$ is about $7000$ times as large, ${9.3 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}}$. A short wavelength thus means a large energy and a large momentum.
 
+### Light pushes on a surface
+Because a photon has momentum, light exerts a force on a surface it strikes. A force is the change of momentum per unit of time (chapter *Momentum and impulse*). If the power of the light striking the surface is $P$, the energy $P$ arrives at the surface every second, and with it the momentum $\tfrac{P}{c}$, since $p = \tfrac{E}{c}$ for every photon. A surface that absorbs the light takes up this momentum, so the force of the light is
+```latex
+F = \frac{P}{c}
+```
+where $F$ is the force the light exerts on the surface ($\text{N}$), $P$ the power of the light striking the surface ($\text{W}$) and $c$ the speed of light. When light falls perpendicularly on a mirror that reflects all of it, each photon goes straight back: its momentum changes from $p$ to $-p$, so the change is $2p$ and the force twice as large, $F = \tfrac{2P}{c}$. The force is small: a $1.0\,\text{W}$ laser beam pushes a black surface with a force of $\tfrac{1.0\,\text{W}}{2.998 \cdot 10^8\,\text{m/s}} \approx 3.3 \cdot 10^{-9}\,\text{N}$.
+
 ```pysahdy
 The wavelength of photon A is half the wavelength of photon B. Which has the greater momentum, and how many times greater?
 ---
@@ -101,7 +108,7 @@ Photon A, twice as great. Since $p = \tfrac{h}{\lambda}$, the momentum is invers
 ```
 
 ### The Compton effect
-In 1923 Arthur Compton directed X-rays at graphite and measured the wavelength of the scattered radiation. The wavelength of the scattered radiation was longer than that of the incident radiation, and the difference grew as the scattering angle grew. This is called the **Compton effect**. The wave model does not explain it: electrons oscillating in time with the wave would radiate at the same frequency as the incident radiation. In the photon model the phenomenon is a collision. The photon gives part of its energy and momentum to an almost free electron, which starts to move. Energy is conserved:
+In 1923 Arthur Compton directed X-rays at graphite and measured the wavelength of the scattered radiation. The wavelength of the scattered radiation was longer than that of the incident radiation, and the difference grew as the scattering angle grew. This is called the **Compton effect**. The wave model does not explain it: electrons oscillating in time with the wave would radiate at the same frequency as the incident radiation. In the photon model the phenomenon is a collision. The photon gives part of its energy and momentum to an almost free electron. In the model the electron is initially at rest, and the collision sets it moving. Energy is conserved:
 ```latex
 hf = hf' + E_\text{k}
 ```
@@ -124,7 +131,7 @@ where $hf$ is the energy of the incident photon, $hf'$ the energy of the scatter
 </svg>
 
 ### Photon flow
-The power $P$ of light tells how much energy the light carries per second. Because each photon brings the energy $hf$, the number of photons passing per second is
+The power $P$ of light tells how much energy the light carries per second. When all the photons have the same frequency, as is approximately true for laser light, each photon brings the energy $hf$. The number of photons passing per second at an average power $P$ is then
 ```latex
 \frac{N}{t} = \frac{P}{hf}
 ```

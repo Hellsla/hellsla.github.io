@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 53fe96268455fad8
+CONTENT-HASH: f294d313db7ed169
 
 ## Blocking
 None.
 
 ## Polish
-- Source has two blank lines after the Essential background paragraph; harmless, tidy when convenient.
-- The paragraph is about 110 words and carries five ideas (ring field, particles follow field lines, field alone is not enough, plasma current as transformer secondary, twist; stellarator contrast). It is dense but one chain of reasoning; a small figure could help later, not required.
+None.
 
 ## Checked
-- Essential background: self-contained for a student with FY1-FY2 only (tokamak defined in bold, magnetic field guiding charges, transformer analogy, why current is needed, stellarator in one sentence). Short enough for the Why section; placed before the 1985 story, so it does not interrupt it. Plain CLIL English, no unexplained term.
-- Reworded prior line points to the Essential background, chapter only "go further": the unit no longer depends on the optional chapter.
+Delta review of commit 7cf42db1bc, not a full review. Read the new sentence on the seventh module ("As of December 2026"), the model answer of the big question, the source row and the timeline card. Dates are consistent, July statements stay dated, and no task or check in the unit depends on the module count (text search).

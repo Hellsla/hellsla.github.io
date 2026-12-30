@@ -19,5 +19,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-nopeus": "Velocity has a size and a direction, and either one can change.",
+    "math:vektorit": "Forces have a direction: an opposite vector is written with a minus sign."
+  }
 }

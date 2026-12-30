@@ -1,24 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5494cd46a6974451
+CONTENT-HASH: 1296acb8471b3e11
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
-
-## Blocking
-None.
-
-## Polish
-None. Symbols are used consistently in the changed criteria: m, V, ρ, T, t_10, V_0, n, p each keep one meaning (m_punnus and m_weight are the same quantity in fi and en).
-
-## Checked
-All [NEW/CHANGED] criteria texts in the fi packet: LaTeX for numbers with units, thin spaces, decimal comma or point, formulas, cross-language wording.
-
-## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-- Display block ends with a comma or full stop at line start of the following text; acceptable, same pattern as other units' sovella aligned blocks.
+- [Minor] kalvot.json (opettajan koostekalvo) — NYT "**Kulmakerroin** suoralta, yksiköineen." UUSI "**Kulmakerroin** suoralta, yksikköineen."
 
 ## Checked
-Diff only (solutions.md 1 block, tasks.json 2 blocks): aligned blocks well-formed, `\\` row breaks, units upright with `\,`, numbers identical, sentence continues correctly after the block, the three languages consistent.
+- Yksikköineen-kohdat renderöity 390 px (tavoite, kysymys, vihjeet, ratkaisut, pisteytys); ”yksikköineen” on oikea muoto. Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

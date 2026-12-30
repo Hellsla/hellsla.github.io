@@ -75,7 +75,7 @@ a["pred1-P10-9"] = 10 * 0.9 ** 9 * 0.1                     # exactly nine inside
 a["pred1-P10-8"] = 45 * 0.9 ** 8 * 0.1 ** 2                # exactly eight inside: 0,194, so 80-100 % in 93 % of series
 a["pred1-sd-1000"] = 100 * math.sqrt(0.9 * 0.1 / 1000)     # N = 1000: share inside scatters by about 0,95 percentage points
 # sim model values (seeds 1, 2, 3, 4 = first series and three "Uusi mittaussarja"): N = 10 inside 8, 9, 9, 10;
-# N = 1000 inside 918, 901, 908, 903 (82 outside in the first series)
+# N = 1000 inside 920, 901, 909, 903 (80 outside in the first series)
 a["siirto"] = 0.90 * 6000 / 2                             # 2p_z, 6000 hits, 90 % inside, half in the upper lobe: 2700
 a["siirto-mis-all"] = 0.90 * 6000                         # forgot the two lobes: 5400
 a["siirto-mis-half"] = 6000 / 2                           # forgot the threshold: 3000

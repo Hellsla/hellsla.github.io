@@ -8,7 +8,8 @@
   ],
   "prior": [
     "Energia ei synny eikä häviä, vaan muuntuu muodosta toiseen (luku *Energialajit ja energian säilyminen*)",
-    "Energian yksikkö on joule, ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Energian muuntuminen ja yksikkö joule*)",
+    "Energian yksikkö on joule (luku *Energian muuntuminen ja yksikkö joule*)",
+    "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Teho*)",
     "Hyötysuhde kertoo, kuinka suuri osa otetusta energiasta on hyötyä (luku *Hyötysuhde*)",
     "Teho on energia aikayksikköä kohti (luku *Teho: $P = \\Delta E/\\Delta t$*)"
   ],
@@ -111,7 +112,7 @@
         "choices": [
           {
             "text": "Maakaasu, bensiini ja diesel vapauttavat kilogrammaa kohti enemmän energiaa kuin puu ja turve.",
-            "feedback": "Oikein. Maakaasun, bensiinin ja dieselin lämpöarvot ovat $43$–$48\\,\\text{MJ/kg}$, puun ja turpeen vain $10$–$15\\,\\text{MJ/kg}$.",
+            "feedback": "Oikein. Maakaasun, bensiinin ja dieselin lämpöarvot ovat $43$–$48\\,\\text{MJ/kg}$, polttopuun ja turpeen vain $10$–$15\\,\\text{MJ/kg}$.",
             "correct": true
           },
           {
@@ -191,7 +192,7 @@
             "feedback": "Jaoit energian megajouleina luvulla $100$ eli grammoilla. Massa pitää kuitenkin ilmoittaa kilogrammoina: $100\\,\\text{g} = 100 \\cdot (1 : 1000)\\,\\text{kg} = 0{,}100\\,\\text{kg}$."
           }
         ],
-        "solution": "**Annettu:** energia $2200\\,\\text{kJ}$ massaa $100\\,\\text{g}$ kohti\n\n**Kysytty:** energiasisältö $e$ yksikössä $\\text{MJ/kg}$\n\n**Periaate:** Energiasisältö on energia yhtä kilogrammaa kohti. Pakkausmerkintä antaa sadalle grammalle energian, jonka elimistö pystyy hyödyntämään. Merkintä muutetaan siis yksikköön megajoulea kilogrammaa kohti. Lämpöarvokin ilmoitetaan samalla tavalla.\n\n**Kaava:** $e = \\dfrac{E}{m}$\n\n**Muunnokset:** $2200\\,\\text{kJ} = 2200 \\cdot (1 : 1000)\\,\\text{MJ} = 2{,}2\\,\\text{MJ}$ ja $100\\,\\text{g} = 100 \\cdot (1 : 1000)\\,\\text{kg} = 0{,}100\\,\\text{kg}$.\n\n**Sijoitus:** $e = 2{,}2\\,\\text{MJ} : 0{,}100\\,\\text{kg} = 22\\,\\text{MJ/kg}$\n\n**Vastaus:** $22\\,\\text{MJ/kg}$, kaksi merkitsevää numeroa kuten luvussa $2200\\,\\text{kJ}$.\n\n**Järkevyys:** Polttopuun lämpöarvo on $15\\,\\text{MJ/kg}$ ja bensiinin $43\\,\\text{MJ/kg}$. Suklaan energiasisältö on näiden välissä. Tulos on uskottava, koska suklaa sisältää paljon rasvaa ja sokeria. Luvut eivät ole aivan sama suure. Suuruusluokan vertailuun ne kuitenkin käyvät."
+        "solution": "**Annettu:** energia $2200\\,\\text{kJ}$ massaa $100\\,\\text{g}$ kohti\n\n**Kysytty:** energiasisältö $e$ yksikössä $\\text{MJ/kg}$\n\n**Periaate:** Energiasisältö on energia yhtä kilogrammaa kohti. Pakkausmerkinnässä kerrotaan, kuinka paljon energiaa elimistö pystyy hyödyntämään sadasta grammasta. Merkintä muutetaan siis yksikköön megajoulea kilogrammaa kohti. Lämpöarvokin ilmoitetaan samalla tavalla.\n\n**Kaava:** $e = \\dfrac{E}{m}$\n\n**Muunnokset:** $2200\\,\\text{kJ} = 2200 \\cdot (1 : 1000)\\,\\text{MJ} = 2{,}2\\,\\text{MJ}$ ja $100\\,\\text{g} = 100 \\cdot (1 : 1000)\\,\\text{kg} = 0{,}100\\,\\text{kg}$.\n\n**Sijoitus:** $e = 2{,}2\\,\\text{MJ} : 0{,}100\\,\\text{kg} = 22\\,\\text{MJ/kg}$\n\n**Vastaus:** $22\\,\\text{MJ/kg}$, kaksi merkitsevää numeroa kuten luvussa $2200\\,\\text{kJ}$.\n\n**Järkevyys:** Polttopuun lämpöarvo on $15\\,\\text{MJ/kg}$ ja bensiinin $43\\,\\text{MJ/kg}$. Suklaan energiasisältö on näiden välissä. Tulos on uskottava, koska suklaa sisältää paljon rasvaa ja sokeria. Luvut eivät ole aivan sama suure. Suuruusluokan vertailuun ne kuitenkin käyvät."
       }
     },
     {
@@ -360,7 +361,7 @@
           "feedback": "Oikein. Ruoan energiasisältö ja polttoaineen lämpöarvo voidaan ilmoittaa yksikössä $\\text{MJ/kg}$. Ravintoarvomerkintä kertoo energian, jonka elimistö voi hyödyntää. Lämpöarvo kertoo energian, joka vapautuu palamisessa."
         },
         {
-          "text": "Luvut kertovat samaa energiaa, joten suklaa olisi lämmitykseen parempi polttoaine kuin puu.",
+          "text": "Luvut tarkoittavat samaa energiaa, joten suklaa olisi lämmitykseen parempi polttoaine kuin puu.",
           "feedback": "Sama yksikkö ei tarkoita, että luvut kertovat samaa asiaa. Ravintoarvomerkintä kertoo energian, jonka elimistö voi hyödyntää. Lämpöarvo kertoo palamisessa vapautuvan energian. Polttoaineita verrataan lämpöarvoilla, ei ravintoarvomerkinnöillä."
         },
         {
@@ -380,7 +381,7 @@
       "tolerance": 0.02,
       "hints": [
         "Ensin lasketaan energia megajouleina. Sitten se muutetaan kilowattitunneiksi.",
-        "$E = Hm$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Energian muuntuminen ja yksikkö joule*).",
+        "$E = Hm$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Teho*).",
         "$E = 43\\,\\text{MJ/kg} \\cdot 1{,}0\\,\\text{kg} = 43\\,\\text{MJ}$. Koska $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$, on $1\\,\\text{MJ} = 1\\,\\text{kWh} : 3{,}6$. Sijoita tämä."
       ],
       "mistakes": [
@@ -402,7 +403,7 @@
       "title": "5. Selitä",
       "optional": true,
       "prompt": "Kymmenen kilon säkki puupellettejä ja kymmenen kilon bensiinikanisteri poltetaan. Kumpi vapauttaa enemmän energiaa, ja kuinka paljon? Selitä myös, miksi vapautunut energia ei ole sama asia kuin hyödyksi saatu energia.",
-      "model": "Pelletin lämpöarvo on noin $17\\,\\text{MJ/kg}$ ja bensiinin noin $43\\,\\text{MJ/kg}$. Lain $E = Hm$ mukaan pelleteistä vapautuu $17\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 170\\,\\text{MJ}$ ja bensiinistä $43\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 430\\,\\text{MJ}$. Bensiinistä vapautuu siis noin $2{,}5$ kertaa enemmän. Vapautuneesta energiasta vain osa muuttuu hyödylliseen muotoon. Osa lämmöstä menee kattilassa tai moottorissa savukaasujen ja ympäristön mukana. Hyödyn osuus lasketaan hyötysuhteella.",
+      "model": "Pelletin lämpöarvo on noin $17\\,\\text{MJ/kg}$ ja bensiinin noin $43\\,\\text{MJ/kg}$. Lain $E = Hm$ mukaan pelleteistä vapautuu $17\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 170\\,\\text{MJ}$ ja bensiinistä $43\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 430\\,\\text{MJ}$. Bensiinistä vapautuu siis noin $2{,}5$ kertaa enemmän. Vapautuneesta energiasta vain osa muuttuu hyödylliseen muotoon. Osa lämmöstä menee kattilassa tai moottorissa savukaasujen mukana ja ympäristöön. Hyödyn osuus lasketaan hyötysuhteella.",
       "criteria": [
         "Käytän lakia $E = Hm$ ja massaa kilogrammoina.",
         "Sanon, että bensiinistä vapautuu enemmän, koska sen lämpöarvo on suurempi.",

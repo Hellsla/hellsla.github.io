@@ -30,13 +30,9 @@ a["sim-PL-nom"] = (U0 / (RL + RR)) ** 2 * RL              # the lamp's power wit
 # --- Kaava: the same lamp voltage on two ranges (worked example and the figure error-bands) ---
 a["ex-d20"] = limit(1.50, 0.5, 2, 0.01)                   # 20 V range, 1,50 V: 0,0075 + 0,02 = 0,0275 V -> 0,03 V (1 sf, FY1 rule)
 a["ex-d2"] = limit(1.500, 0.5, 2, 0.001)                  # 2 V range, 1,500 V: 0,0075 + 0,002 = 0,0095 V -> 0,010 V (first digit 1: 2 sf)
-a["ex-rel20"] = a["ex-d20"] / 1.50 * 100                  # 1,83 %; from the rounded 0,03 V: 2 %
-a["ex-rel2"] = a["ex-d2"] / 1.500 * 100                   # 0,633 %; from the rounded 0,010 V: 0,67 %
+a["ex-rel20"] = a["ex-d20"] / 1.50 * 100                  # 1,83 % -> 1,8 % (from the unrounded limit)
+a["ex-rel2"] = a["ex-d2"] / 1.500 * 100                   # 0,633 % -> 0,63 %
 a["ex-ratio"] = a["ex-d20"] / a["ex-d2"]                  # 2,9: the smaller range is about three times as exact
-a["ex-d20-r"] = 0.03                                     # the rounded error limits of the Tulos
-a["ex-d2-r"] = 0.010
-a["ex-rel20-r"] = a["ex-d20-r"] / 1.50 * 100              # 2,0 %
-a["ex-rel2-r"] = a["ex-d2-r"] / 1.500 * 100               # 0,667 %
 a["ex-check"] = 0.005 * 1.5                               # the percentage part alone 0,0075 V on both ranges
 
 # --- inquiry ---

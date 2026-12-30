@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6d969f889762cd7c
+CONTENT-HASH: 320a77a733d28c90
 
 ## Blocking
+(none)
 
 ## Polish
-- lesson.md "The rms value" — the factor 1/√2 follows 'average power is half the peak' without showing p = P0 sin² — optional one-sentence justification
-- inquiry.json ennuste-asento — the prediction's answer can only be tested by pausing the sim at the voltage peak; this is asked in koe-1's intro but not in the sim's howto — add one line there ("pysäytä huipussa" / equivalent) so the refuting observation is not missed.
+- lesson.md "Why the voltage is sinusoidal"/"Where the peak value comes from" — the coil's turning angle is $\varphi$ in the Key idea but $\theta$ (velocity to field) in the derivation and the simulation — add in the derivation that $\theta$ equals the turning angle $\varphi$.
+- inquiry.json koe-1 `intro` — pausing exactly at the voltage peak is hard at normal speed — add "set the animation speed to slow".
 
 ## Checked
-- Learning path: flux, rate of change, sinusoidal voltage, peak value, rms; the hook question is answered in the sections and the reflect item; slot goals (generator, sinusoidal origin, wind power) met, no extras.
-- Predictions (position of peak voltage, doubled frequency) are arguable beforehand; koe-1 locks N and B, varies f, and can refute both; the conclusion's ratio e0:f vs NBA·2π lets the student find the formula.
-- Option feedback read line by line in this language: distractors map to real misconceptions (flux = voltage, constant voltage, quadrupling), feedback repairs rather than restates.
-- Worked example is staged one step per stage, units and sanity check present; siirto and tarkistus-2 have progressive hints and mistake feedback; exit ticket tests rms/peak and why the magnet rotates.
-- Language: English clear, 'rms value (effective value)' defined at first use, units and number format correct.
-- Sim after-change captures (390, 1280, extra before/after): only graphics changed; shaded poles, copper coil, white-edged arrows and glow under traces are legible, colours match labels (green flux/field, violet voltage, blue velocity), cross/dot not colour-alone, nothing clipped; the before/after differences are the rotation phase only.
-- Phone layout and 1280 px wide layout already tested; captures show no clipping.
+- Opening question is answered (change of flux reverses every half turn; 50 Hz); slot goals including sinusoidal justification and wind power covered.
+- Both predictions are arguable beforehand and refuted or confirmed by experiment 1; theory comes after.
+- Simulation captures: position, flux and voltage consistent (θ = 90° gives Φ = 0, e = 2.51 V); controls and readout usable at 390 and 1280 px.
+- Figures sit with their text and are legible at 366 px; worked example staged, seven steps.
+- Checks, transfer hints and mistake feedback address real misconceptions; exit ticket tests the core idea; workload one lesson.

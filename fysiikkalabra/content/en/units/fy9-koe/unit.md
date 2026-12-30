@@ -110,7 +110,7 @@ Look through all the questions before choosing any. Next to each one, mark wheth
 Even a demanding question can have parts that you can reach. The points of a question usually accumulate part by part, and the first parts are often easier than the last. So read all the parts before you reject a question. Also check that no part needs something you cannot do.
 
 ### Which modules the tasks come from
-The figure shows how the optional tasks (tasks 2–11) are spread over the modules in 16 exams (spring 2019 – autumn 2026), 160 tasks in all. Each task is placed in one main module, although many tasks combine several modules.
+The figure shows how the optional tasks (tasks 2–11) are spread over the modules in 16 exams (spring 2019 – autumn 2026), 160 tasks in all. Each task is placed in one main module, although many tasks combine several modules. Because of rounding, the shares add up to $102\,\%$.
 
 <svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Pie chart: how the optional tasks of the physics matriculation exam (tasks 2–11) are divided among the modules in 16 exams, 160 tasks in all, rounded shares. FY1 3 percent, FY2 6, FY3 15, FY4 16, FY5 17, FY6 14, FY7 15 and FY8 16 percent. A preliminary classification, not an official statistic." style="max-width:100%;font-size:24px">
   <path d="M300,165 L364.5,88.5 A100,100 0 0 1 375.5,99.5 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>

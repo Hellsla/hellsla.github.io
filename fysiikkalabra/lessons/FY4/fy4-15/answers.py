@@ -46,8 +46,8 @@ surplus = [40, 52, 62, 58, 48, 40]                            # table of L3-05: 
 a["fy4-15-L3-05"] = round(0.800 * sum(surplus) * 3.6e9 / (g * 85.0) / rw, -4)   # V = ηE/(gh ρ) = 1,036·10⁶ m³ -> 1,04·10⁶
 # Additions 2026-11-12: MAFY lookup (L1-09) and two figure tasks on tehokayra-pisteet (L2-09, L2-10)
 a["fy4-15-L1-09"] = 0.5 * 0.45 * 1.29 * math.pi * 41 ** 2 * 9.0 ** 3 / 1e3   # MAFY: air 1,29 kg/m³ at 0 °C; P = ½ηρAv³ = 1117 kW
-a["fy4-15-L2-09"] = 511 * 120 / 1e3                          # read P(7 m/s) = 511 kW; E = Pt = 61 320 kWh = 61,3 MWh
-a["fy4-15-L2-10"] = 1637 / 1017                              # read P(9) = 1017 kW, P(12) = 1637 kW: ratio 1,610
+a["fy4-15-L2-09"] = round(510 * 120 / 1e3)                   # read P(7 m/s) about 510 kW; E = Pt = 61,2 MWh -> 61 MWh
+a["fy4-15-L2-10"] = round(1640 / 1020, 1)                    # read P(9) about 1020 kW, P(12) about 1640 kW: ratio 1,6
 # fy4-15-L2-11 (order of magnitude, multiple choice, reasons, no printed key): P = rho A v^3 / 2, rho = 1,29 kg/m3 (MAFY), A = 1 m2, v = 45...55 km/h (R1, R2)
 ref = 0.5 * 1.29 * (50 / 3.6) ** 3; lo = 0.5 * 1.29 * (45 / 3.6) ** 3; hi = 0.5 * 1.29 * (55 / 3.6) ** 3   # 1,7e3 W; 1,3e3 ... 2,3e3 W
 assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5

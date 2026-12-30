@@ -69,14 +69,14 @@ $$
 **Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$, joten $49\,\text{N}$ vastaa noin $5\,\text{kg}$:n massaa. Palautuslasku: $5{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 49{,}05\,\text{N} \approx 49\,\text{N}$.
 
 ## fy3-1-L2-02
-**Annettu:** $m = 60\,\text{g}$; taulukosta $g = 9{,}81\,\text{m/s}^2$ (Maa)
-**Kysytty:** paino $G$ newtoneina
-**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$. Muna on Maan pinnalla, joten käytetään Maan $g$:tä. Kaava vaatii massan kilogrammoina, joten gramma on muunnettava.
-**Kaava:** $G = m g$. Kysytty paino on jo yksin vasemmalla puolella.
-**Muunnokset:** $1\,\text{g} = 0{,}001\,\text{kg}$, joten $m = 60\,\text{g} = 0{,}060\,\text{kg}$. Näin tulos tulee newtoneina.
-**Sijoitus:** $G = 0{,}060\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 0{,}5886\,\text{N}$
-**Vastaus:** $0{,}59\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $60\,\text{g}$.
-**Järkevyys:** Noin $100\,\text{g}$:n kappaleen paino on $1\,\text{N}$, joten $60\,\text{g}$:n paino on noin $0{,}6\,\text{N}$. Jos massaa ei olisi muunnettu, olisi saatu $60 \cdot 9{,}81 \approx 589$, tuhatkertainen arvo, joka on mahdoton munalle.
+**Annettu:** $m = 60\,\text{g}$; $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$
+**Kysytty:** kuinka monta kananmunaa $N$ painaa Kuussa yhtä paljon kuin yksi muna Maassa
+**Periaate:** Paino on $G = m g$. Munan massa on sama molemmissa paikoissa, mutta $g$ on Kuussa pienempi. $N$ munan painon Kuussa on oltava yhtä suuri kuin yhden munan paino Maassa.
+**Kaava:** $N m g_\text{Kuu} = m g_\text{Maa}$, joten massa supistuu ja $N = \dfrac{g_\text{Maa}}{g_\text{Kuu}}$
+**Muunnokset:** Ei tarvita: massa supistuu, ja molemmat kiihtyvyydet ovat samassa yksikössä.
+**Sijoitus:** $N = \dfrac{9{,}81\,\text{m/s}^2}{1{,}62\,\text{m/s}^2} \approx 6{,}06$
+**Vastaus:** $6{,}1$ kananmunaa, kaksi merkitsevää numeroa.
+**Järkevyys:** Kuussa paino on noin kuudesosa Maan painosta, joten munia tarvitaan noin kuusi. Tulos ei riipu munan massasta.
 
 ## fy3-1-L2-03
 **Annettu:** $m = 145\,\text{kg}$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$
@@ -278,7 +278,7 @@ Kuviosta A puuttuu mittarin voima $F$, vaikka mittari vetää kappaletta. Kuvios
 ## fy3-1-L2-08
 **Annettu:** kuvaajan mittauspisteet ruudukon risteyksissä; kappaleen massa $m = 12\,\text{kg}$
 **Kysytty:** kappaleen paino $G$ newtoneina samalla taivaankappaleella
-**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$, ja kerroin $g$ on saman taivaankappaleen pinnalla kaikille kappaleille sama. Kun $g$ määritetään kuvaajasta, sillä voi laskea myös massan $12\,\text{kg}$, joka on kuvaajan ulkopuolella.
+**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$, ja kerroin $g$ on saman taivaankappaleen pinnalla kaikille kappaleille sama. Kun $g$ määritetään kuvaajasta, sillä voi laskea myös $12\,\text{kg}$:n kappaleen painon, vaikka massa on kuvaajan alueen ulkopuolella.
 **Kuvaajan lukeminen:** Luetaan pisteet ruudukon risteyksistä: $(4\,\text{kg};\ 20\,\text{N})$ ja $(10\,\text{kg};\ 50\,\text{N})$. Molemmissa $g = G/m = 5{,}0\,\text{m/s}^2$, joten pisteet ovat samalla origon kautta kulkevalla suoralla. Massa $12\,\text{kg}$ on viimeisen pisteen $(10\,\text{kg};\ 50\,\text{N})$ oikealla puolella, joten paino on yli $50\,\text{N}$. Suoraa voi jatkaa silmällä, ja vastaus $58{,}2$–$61{,}8\,\text{N}$ ($60\,\text{N} \pm 3\,\%$) hyväksytään.
 **Kaava:** $$\begin{aligned} G_1 &= g\, m_1 \\
 g &= \dfrac{G_1}{m_1} \\

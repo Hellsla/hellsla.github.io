@@ -41,5 +41,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-nopeus": "Nopeudella on suuruus ja suunta. Kumpikin voi muuttua.",
+    "math:vektorit": "Voimilla on suunta. Vastakkainen vektori merkitään miinusmerkillä."
+  }
 }

@@ -23,7 +23,7 @@
 - Sharing the energy equally, or giving more to the heavier product. Ask: "Which ball moves faster after a small and a large ball push apart from rest?"
 - "Hotter than the Sun" as "more extreme in every way". The table and the third check separate temperature from density and pressure.
 - The reaction diagram's arrows compare speeds within one step only; the line under the figure gives the real speeds (the products are about $13$ and $52$ times faster than a $10\ \text{keV}$ deuteron). Point this out when the products appear. The diagram shows a short-lived helium-5 nucleus between fusion and break-up. This is the usual picture of the reaction; students do not need to know more about it.
-- The value $14.1\ \text{MeV}$ is rounded from $14.06\ \text{MeV}$ with $Q = 17.6\ \text{MeV}$; with all digits the share is $14.05\ \text{MeV}$ and $3.54\ \text{MeV}$. Both round to the textbook values.
+- The value $14.1\ \text{MeV}$ is rounded from $14.06\ \text{MeV}$ with $Q = 17.6\ \text{MeV}$; with all digits, and without relativity, the share is $14.05\ \text{MeV}$ and $3.54\ \text{MeV}$ (with relativity $14.03\ \text{MeV}$ and $3.56\ \text{MeV}$). These differ from the textbook values $14.1\ \text{MeV}$ and $3.5\ \text{MeV}$ by less than $0.1\ \text{MeV}$.
 
 ## Extension ideas
 - Calculate the speed of the $14.1\ \text{MeV}$ neutron with $E_\text{k} = \frac{1}{2}mv^2$ (about $5.2 \cdot 10^{7}\ \text{m/s}$, $17\ \%$ of the speed of light) and discuss whether the classical formula is still good enough.

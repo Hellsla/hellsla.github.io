@@ -210,6 +210,10 @@ Hiuksen paksuus lasketaan kolmesta suureesta: $d = \dfrac{\lambda L}{a}$. Kun su
 Kun mittaat etäisyyden $2x_m$ suoraan, sen epävarmuus on kahden lukeman epävarmuuksien summa, ja $x_m$:n epävarmuus on siitä puolet. Pyöristä $\Delta d$ yhteen merkitsevään numeroon ja $d$ samaan tarkkuuteen.
 :::
 
+::: tuki O
+Ohjatussa työtavassa arvioi kulmakertoimen epävarmuus jyrkimmän ja loivimman suoran menetelmällä.
+:::
+
 Pohdi sitten luotettavuutta konkreettisesti: mitkä olivat suurimmat epävarmuuden lähteet, olivatko ne satunnaisia vai systemaattisia, ja mihin suuntaan ne olisivat muuttaneet tulosta? Hiuksen paksuus vaihtelee saman hiuksen eri kohdissa ja eri hiusten välillä: mitä tuloksesi silloin kertoo? Miten parantaisit mittausta?
 
 ## Johtopäätökset
@@ -228,7 +232,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 
 ## Laajennus: menetelmän testaaminen tunnetulla langalla
 
-Kuinka hyvin menetelmä toimii? Sen voi testata ohuella, alle $0{,}3\,\text{mm}$ paksulla metallilangalla, jonka paksuus saadaan myös toisella tavalla, esimerkiksi mikrometriruuvilla. Kiristä mikrometriruuvi kevyesti sen räikän eli kitkakytkimen avulla, ettei lanka tai hius litisty. Määritä langan paksuus samalla diffraktiomenetelmällä kuin hiuksen paksuus ja mittaa se lisäksi mikrometriruuvilla. Ilmoita molemmat tulokset epävarmuuksineen.
+Kuinka hyvin menetelmä toimii? Sen voi testata ohuella, alle $0{,}3\,\text{mm}$ paksulla metallilangalla, jonka paksuus saadaan myös toisella tavalla, esimerkiksi mikrometriruuvilla. Kiristä mikrometriruuvi kevyesti sen räikän eli kitkakytkimen avulla, ettei lanka tai hius litisty. Metallilanka voi heijastaa sädettä sivulle. Sammuta laser, kun kiinnität langan, ja varmista ennen käynnistämistä, ettei kenenkään silmä ole säteen korkeudella. Määritä langan paksuus samalla diffraktiomenetelmällä kuin hiuksen paksuus ja mittaa se lisäksi mikrometriruuvilla. Ilmoita molemmat tulokset epävarmuuksineen.
 
 Ovatko tulokset sopusoinnussa, eli mahtuvatko ne toistensa epävarmuusväleihin? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Mittaa lopuksi myös hius mikrometriruuvilla ja vertaa sen suhteellista epävarmuutta diffraktiomenetelmän suhteelliseen epävarmuuteen. Kumpi menetelmä sopii paremmin hiuksen mittaamiseen, ja miksi?
 

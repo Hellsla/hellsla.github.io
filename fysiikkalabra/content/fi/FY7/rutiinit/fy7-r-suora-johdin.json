@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "nimi": "Suoran johtimen magneettikenttä",
+ "variantit": {
+  "kentta": {
+   "tilanne": {
+    "kaapeli": "Pitkässä suorassa johtimessa kulkee virta ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Mikä on johtimen aiheuttama magneettivuon tiheys ${{r}}\\,\\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\\mu\\text{T}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I={{i}}\\,\\text{A}$, $r={{r}}\\,\\text{cm}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: magneettivuon tiheys $B$.",
+    "**Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.",
+    "**Kaava.** $B=\\dfrac{\\mu_0 I}{2\\pi r}$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Sijoitus.** $B=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{i}}\\,\\text{A}}{2\\pi\\cdot{{r}}\\cdot0{,}01\\,\\text{m}}$",
+    "**Vastaus.** $B={{a}}\\,\\mu\\text{T}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Maan magneettikenttä on noin $50\\,\\mu\\text{T}$. Mitä suurempi virta ja mitä lähempänä johdinta, sitä vahvempi on kenttä."
+   ],
+   "kuva_alt": "Suoran virtajohtimen magneettikenttä: kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikealla sama kuva johtimen päästä katsottuna ja kompasseja."
+  },
+  "virta": {
+   "tilanne": {
+    "kaapeli": "Pitkässä suorassa johtimessa kulkee tasavirta. Johtimen aiheuttama magneettivuon tiheys ${{r}}\\,\\text{cm}$:n etäisyydellä johtimesta on ${{B}}\\,\\mu\\text{T}$."
+   },
+   "kysymys": "Kuinka suuri virta johtimessa kulkee?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\mu\\text{T}$, $r={{r}}\\,\\text{cm}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: virta $I$.",
+    "**Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.",
+    "**Kaava.** $B=\\dfrac{\\mu_0 I}{2\\pi r}\\;\\Rightarrow\\; I=\\dfrac{2\\pi r B}{\\mu_0}$",
+    "**Muunnokset.** $1\\,\\text{cm}=0{,}01\\,\\text{m}$ ja $1\\,\\mu\\text{T}=10^{-6}\\,\\text{T}$.",
+    "**Sijoitus.** $I=\\dfrac{2\\pi\\cdot{{r}}\\cdot0{,}01\\,\\text{m}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}\\cdot{{B}}\\cdot10^{-6}\\,\\text{T}$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Muutaman tai muutaman kymmenen ampeerin virta on tavallinen kodin ja teollisuuden johtimissa."
+   ],
+   "kuva_alt": "Suoran virtajohtimen magneettikenttä: kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikealla sama kuva johtimen päästä katsottuna ja kompasseja."
+  },
+  "etaisyys": {
+   "tilanne": {
+    "kaapeli": "Pitkässä suorassa johtimessa kulkee virta ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Kuinka kaukana johtimesta johtimen aiheuttama magneettivuon tiheys on ${{B}}\\,\\mu\\text{T}$? Vastaa yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I={{i}}\\,\\text{A}$, $B={{B}}\\,\\mu\\text{T}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: etäisyys $r$.",
+    "**Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.",
+    "**Kaava.** $B=\\dfrac{\\mu_0 I}{2\\pi r}\\;\\Rightarrow\\; r=\\dfrac{\\mu_0 I}{2\\pi B}$",
+    "**Muunnokset.** $1\\,\\mu\\text{T}=10^{-6}\\,\\text{T}$. Tulos muunnetaan senttimetreiksi.",
+    "**Sijoitus.** $r=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{i}}\\,\\text{A}}{2\\pi\\cdot{{B}}\\cdot10^{-6}\\,\\text{T}}$",
+    "**Vastaus.** $r={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Mitä heikompi kenttä, sitä kauempana johtimesta ollaan."
+   ],
+   "kuva_alt": "Suoran virtajohtimen magneettikenttä: kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikealla sama kuva johtimen päästä katsottuna ja kompasseja."
+  }
+ },
+ "virheet": {
+  "kentta-2pi": "Suoran johtimen kentän kaavassa nimittäjässä on myös $2\\pi$.",
+  "kentta-cm": "Muunna etäisyys metreiksi ennen sijoitusta.",
+  "virta-2pi": "Ratkaistussa kaavassa osoittajassa on $2\\pi$.",
+  "etaisyys-2pi": "Nimittäjässä on myös $2\\pi$."
+ }
+}

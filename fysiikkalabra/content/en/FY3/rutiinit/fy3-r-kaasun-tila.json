@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Gas changes state",
+ "variantit": {
+  "paine": {
+   "tilanne": {
+    "sylinteri": "A cylinder closed by a piston holds gas at the pressure $p_1={{p}}\\,\\text{kPa}$, volume $V_1={{va}}\\,\\text{l}$ and temperature ${{ta}}\\,{}^\\circ\\text{C}$. The gas is compressed to the volume $V_2={{vb}}\\,\\text{l}$ and its temperature rises to ${{tb}}\\,{}^\\circ\\text{C}$.",
+    "ruisku": "The closed cylinder of a compressor holds gas at the pressure $p_1={{p}}\\,\\text{kPa}$, volume $V_1={{va}}\\,\\text{l}$ and temperature ${{ta}}\\,{}^\\circ\\text{C}$. The gas is compressed to the volume $V_2={{vb}}\\,\\text{l}$ and its temperature rises to ${{tb}}\\,{}^\\circ\\text{C}$.",
+    "kokeilu": "The piston cylinder of a test rig holds gas at the pressure $p_1={{p}}\\,\\text{kPa}$, volume $V_1={{va}}\\,\\text{l}$ and temperature ${{ta}}\\,{}^\\circ\\text{C}$. The gas is compressed to the volume $V_2={{vb}}\\,\\text{l}$ and its temperature rises to ${{tb}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "What is the new pressure of the gas? Give the answer in kilopascals.",
+   "ratkaisu": [
+    "**Given and asked.** $p_1={{p}}\\,\\text{kPa}$, $V_1={{va}}\\,\\text{l}$, $V_2={{vb}}\\,\\text{l}$, temperatures ${{ta}}\\,{}^\\circ\\text{C}$ and ${{tb}}\\,{}^\\circ\\text{C}$. Asked: $p_2$.",
+    "**Principle.** The gas behaves as an ideal gas and its amount of substance stays the same, so $\\dfrac{pV}{T}$ is constant.",
+    "**Equation.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ Solved for the unknown: $p_2=\\dfrac{p_1V_1T_2}{V_2T_1}$",
+    "**Conversions.** Change the temperatures to kelvins: $T=t+273.15$. Litres and kilopascals cancel, so they need no conversion.",
+    "**Substitution.** The ratio of the temperatures is: $k=\\dfrac{({{tb}}+273.15)\\,\\text{K}}{({{ta}}+273.15)\\,\\text{K}}$ The pressure is then: $p_2={{p}}\\,\\text{kPa}\\cdot\\dfrac{{{va}}\\,\\text{l}}{{{vb}}\\,\\text{l}}\\cdot k$",
+    "**Answer.** $p_2\\approx {{a}}\\,\\text{kPa}$ (three significant figures).",
+    "**Check.** Both the compression and the heating raise the pressure, so $p_2>p_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "celsius": "The equation needs temperatures in kelvins. Change the degrees Celsius to kelvins.",
+  "tilavuus": "The ratio of the volumes is upside down. When the volume gets smaller, the pressure rises.",
+  "lampo": "The temperature change is missing. The temperature changes, so it belongs in the equation."
+ }
+}

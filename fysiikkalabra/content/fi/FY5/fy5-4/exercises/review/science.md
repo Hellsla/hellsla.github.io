@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: afd4fbbebd320dc8
-SCOPE: delta answers,numbers from eeef02e000ff63e5 base 48ff417
+CONTENT-HASH: 53ade21a33222f80
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-4/exercises/solutions.md:164 (L3-03, reasonableness check) — "about 450 m" for 120 km/h is the exact 2,25 · 201,4 m = 453 m. It is also a smallest allowed radius, and by the same rule it would round up to 460 m (or 2,25 · 210 m ≈ 470 m). It is not wrong as an estimate. — Optionally write "about 460 m".
+- content/fi/FY5/fy5-4/exercises/solutions.md:186 (L1-08) — "lepokitkakertoimen on oltava vähintään 0,92" holds on a level road where friction alone turns the motorcycle; a banked curve needs less. The chapter treats curves as level, so no wrong picture is left — add "vaakasuoralla tiellä".
 
 ## Checked
-- The hash was the same at the start and the end. I judged only the diff (L3-01, L3-03: answer, tolerance, the Answer line, answers.py). My previous Polish item (limits rounded to the unsafe side) is fixed.
-- I recomputed in one script with my own formulas: L3-01 v = sqrt(mu0 g r) = 7,672 m/s = 27,62 km/h; L3-03 r = v²/(0,25 g) = 201,36 m. answers.py now gives 27 (floor) and 210 (ceil to two figures). These match exercises.json in this language.
-- Direction of rounding: L3-01 asks for the greatest speed ("at most"), so it rounds down to 27 km/h; L3-03 asks how large the radius must be at least ("at least"), so it rounds up to 210 m = 2,1·10² m. Both follow CLAUDE.md P7 (limit values to the safe side). Two figures are right (60 m, 0,10; 80 km/h, 0,25).
-- Tolerances, checked with the page's rule max(2 %, tol, half a unit): L3-01 (tol 0,03) accepts 27 and the exact 27,6, and 28 is only "near"; L3-03 (tol 0,045) accepts 210, 201 and 201,4, and 200 is only "near". So the exact value is accepted and the unsafe rounding is not.
-- The new Answer lines state the exact value, the significant figures and the reason for the rounding direction correctly. The Sijoitus rows above them are unchanged (27,62 km/h; 201,4 m).
-- The L3-01 check (sqrt 8 · 27,62 ≈ 78 km/h on dry asphalt) is still consistent.
+- Judged the diff only: L1-08, L2-08 with its four option figures, and L3-04.
+- L1-08: 9,0/9,81 = 0,917, a lower limit, so 0,92 is right; it is above the 0,8 the lesson gives for dry asphalt, so the new conclusion agrees with the lesson and the old one did not.
+- L2-08, from the figure code and the four published pictures: A has N up, B an added upward force of 1,5 G, C has G and N both down with N = 0,5 G, D an added horizontal force. Exactly one option (C) is right: G + N = 1,5 mg.
+- L2-08 D: the figure now draws a force F, not a velocity. The task text, feedback, solution and text alternative all say the same, and its only error is the invented force.
+- L3-04: at the lowest and highest points gravity has no component along the track and friction is left out, so the acceleration points exactly to the centre. The new Periaate is right; the old "tasainen ympyräliike" was not.
+- L3-04: r = 13,91 m and 13,90 m; N = 257,4 N and 3780,6 N (6,42 mg); 4gr = 545,4 m²/s² with 13,90 m, against 543,8 m²/s².
+- No answer or tolerance changed.
+- Hash the same at the start and the end.

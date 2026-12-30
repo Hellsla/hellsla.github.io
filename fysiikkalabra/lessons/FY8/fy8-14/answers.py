@@ -2,7 +2,7 @@
 I = I0 (1/2)^(d/d½) layer by layer (d½ the puoliintumispaksuus); A = A0 (1/2)^(t/T½); D = E / m; H = Hdot t;
 Hdot2 = Hdot1 (r1/r2)^2; E = m_e c^2 and E = hf = hc / λ. Data as in lesson-answers.py (NIST XCOM half-value
 thicknesses, rounded; ICRP 128 dose coefficient of FDG 0,019 mSv/MBq; half-lives Tc-99m 6,01 h, F-18 110 min,
-Am-241 432,2 a, C-14 5700 a). Prints {exercise id: number} as JSON on the last line; the lint and the gate compare
+Am-241 433 a, C-14 5700 a). Prints {exercise id: number} as JSON on the last line; the lint and the gate compare
 it with exercises.json."""
 import json, math
 
@@ -12,7 +12,7 @@ a["fy8-14-L1-01"] = 100 * 0.5 ** (6.8 / 3.4)              # 6,8 cm soft tissue, 
 a["fy8-14-L1-02"] = 600 * 0.5 ** (24.0 / 6.01)            # Tc-99m 600 MBq after 24,0 h: 37,7 MBq -> 38 MBq
 a["fy8-14-L1-03"] = 300 * 0.019                           # FDG 300 MBq · 0,019 mSv/MBq = 5,7 mSv
 a["fy8-14-L1-04"] = 2.0 * 0.050                           # tumour 50 g gets 2,0 Gy: E = D m = 0,10 J
-a["fy8-14-L1-05"] = 37 * 0.5 ** (100 / 432)               # Am-241 37 kBq after 100 a (T½ 432 a as in the task): 31,5 kBq -> 32 kBq
+a["fy8-14-L1-05"] = 37 * 0.5 ** (100 / 433)               # Am-241 37 kBq after 100 a (T½ 433 a as in the task): 31,5 kBq -> 32 kBq
 # Level 2: two steps, a conversion or a rearrangement
 a["fy8-14-L2-01"] = 5700 * math.log2(0.23 / 0.029)        # C-14 0,029 vs 0,23 Bq/g: 17 030 a -> 17 000 a
 a["fy8-14-L2-02"] = 0.73 * math.log2(1200 / 900)          # steel sheet, d½ 0,73 mm, 1200 -> 900 1/s: 0,303 mm

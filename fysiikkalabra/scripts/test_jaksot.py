@@ -52,6 +52,15 @@ expect("Kilparobotiikka: a sentence that leads to a page is left out where that 
        and "ahjo-projektipaivakirja.html" in kilparobo.season_body(kd, "ahjo-projektipaivakirja.html") and kilparobo.block(kd, "paivakirja")["more"] not in kilparobo.season_body(kd))
 expect("Kilparobotiikka: the start page takes its title block from the course registry", kilparobo.hub_body(kd, '<header id="x"><p class="local-desc">kuvaus</p></header>', "", "").startswith('<header id="x"></header><nav class="ahjo-nav kr-nav"'))
 
+# 1c. Ahjo and LUMA-tutor (work queue 14): every page is a list of blocks of the shared library, and the modules draw nothing
+tag = re.compile(r"<(?:section|div|ul|ol|li|p|h[1-6]|a|span|nav|header|table|article|button)\b")
+for m, lib in ((ahjo, "lohkot_ahjo.py"), (lumatutor, "lohkot_lumatutor.py")):
+    drawn = sorted(set(tag.findall(pathlib.Path(m.__file__).read_text())))
+    expect(f"{m.JAKSO}: the page module composes blocks and draws no HTML itself", not drawn, drawn)
+    used = set(re.findall(r'"type": "([a-z-]+)"', pathlib.Path(m.__file__).read_text()))
+    __import__(lib[:-3])
+    expect(f"{m.JAKSO}: every block it composes is registered in the shared library", used and used <= set(jaksot.LIB), used - set(jaksot.LIB))
+
 # 2. a unit without a page module, in a copy of the fixture
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-jaksot-"))
 real, real_sims = jaksot.DIR, jaksot.SIMS
@@ -145,6 +154,8 @@ try:
            '<figure class="kr-fig kr-fig-small" id="ks">' in b2 and '<figure class="kr-fig kr-fig-medium" id="km">' in b2 and '<figure class="kr-fig" id="kd">' in b2)
     expect("fixture: the size classes narrow the figure in the shared CSS", ".kr-fig-small{max-width:22.5rem}" in (ROOT / "templates" / "site.css").read_text())
     expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</span></td>' in b2)
+    b3 = jaksot._table_html({"head": ["Body", "Voltage $U$ ($\\text{V}$)", "Start ($^\\circ\\text{C}$)"], "rows": [["a", "1", "2"]]}, "c")
+    expect("a card label on a phone is text, not LaTeX (site.css td::before)", 'data-label="Voltage U (V)"' in b3 and 'data-label="Start (°C)"' in b3 and '<th scope="col">Voltage $U$' in b3, b3)
     expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
     expect("fixture (92.1): a picture pair is two figures in one section, each with its own alt, caption, label and source, the note and the question after them",
            '<section class="ahjo-sec kr-sec kr-pair" id="pr"' in b2 and b2.count('class="kr-fig kr-pair-fig"') == 2 and 'alt="A wide dot."' in b2 and 'alt="A tall dot."' in b2

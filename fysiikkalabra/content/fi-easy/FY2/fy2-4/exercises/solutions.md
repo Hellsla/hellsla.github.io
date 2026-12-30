@@ -5,7 +5,7 @@
 **Kaava:** Hyötysuhteen määritelmä $\eta = \dfrac{E_\text{a}}{E_\text{o}}$; kysytty $\eta$ on jo yksin, joten sieventämistä ei tarvita
 **Muunnokset:** Ei tarvita. Molemmat energiat ovat jouleina, joten yksiköt supistuvat. Prosenteiksi muutetaan sijoittamalla $1 = 100\,\%$.
 **Sijoitus:** $\eta = \dfrac{340\,\text{J}}{400\,\text{J}} = 0{,}85 = 0{,}85 \cdot 100\,\% = 85\,\%$
-**Vastaus:** $85\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska energiat annettiin kahden numeron tarkkuudella.
+**Vastaus:** $85\,\%$. Energioissa $400\,\text{J}$ ja $340\,\text{J}$ tulkitaan ainakin kaksi numeroa merkitseviksi. Siksi vastaus annetaan kahdella numerolla.
 **Järkevyys:** Tulos on alle $100\,\%$, kuten moottorilla pitääkin. Osa energiasta muuttuu kitkassa ja käämeissä lämpöenergiaksi. Häviöitä on $400\,\text{J} - 340\,\text{J} = 60\,\text{J}$ eli $60 : 400 = 15\,\%$. Yhteensä $85\,\% + 15\,\% = 100\,\%$. Sähkömoottorin tyypillinen hyötysuhde on noin $90\,\%$. Tulos sopii siis hyvin.
 
 ## fy2-4-L1-02
@@ -97,11 +97,11 @@ $$.
 **Annettu:** taulukosta pumppu A: otettu energia $E_\text{o,A} = 800\,\text{kJ}$, hyötyenergia $400\,\text{kJ}$ ja häviöt kitka $300\,\text{kJ}$, käämit $80\,\text{kJ}$ ja muut $20\,\text{kJ}$; pumppu B: $E_\text{o,B} = 400\,\text{kJ}$, hyötyenergia $160\,\text{kJ}$ ja häviöt kitka $40\,\text{kJ}$ ja käämit $200\,\text{kJ}$. Oletus: otettu energia pysyy samana ja puolitetun häviön energia muuttuu hyötyenergiaksi.
 **Kysytty:** mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten, ja kasvun suuruus $\Delta E_\text{a}$ kilojouleina; perustelu pumppujen saamilla hyötyenergioilla kilojouleina
 **Kuvaajan lukeminen:** Tarkistan taulukon: $400 + 300 + 80 + 20 = 800$ ja $160 + 40 + 200 = 400$, joten kummankin pumpun energiat täsmäävät otettuun energiaan. Pumpun B huonompi hyötysuhde ($40\,\%$ vastaan $50\,\%$) ei vielä kerro, mikä häviö on kooltaan suurin.
-**Periaate:** Energia säilyy, joten häviön puolittaminen vapauttaa puolet siitä hyötyenergiaksi. Kasvu on siis puolet puolitettavan häviön energiasta. Kannattavin on se häviö, jonka energia on suurin. Se ei ole sama asia kuin pumppu, jonka hyötysuhde on huonompi. Uusi hyötysuhde saadaan uudesta hyötyenergiasta.
+**Periaate:** Energia säilyy, joten häviön puolittaminen vapauttaa puolet siitä hyötyenergiaksi. Kasvu on siis puolet puolitettavan häviön energiasta. Kannattavin on se häviö, jonka energia on suurin. Se ei välttämättä ole siinä pumpussa, jonka hyötysuhde on huonompi. Uusi hyötysuhde saadaan uudesta hyötyenergiasta.
 **Kaava:** $\Delta E_\text{a} = \dfrac{E_\text{h}}{2}$ ja $\eta' = \dfrac{E_\text{a} + \Delta E_\text{a}}{E_\text{o}}$
 **Muunnokset:** Ei tarvita: kaikki energiat ovat kilojouleina. Prosentit saadaan kertomalla suhdeluku luvulla $100\,\%$.
 **Sijoitus:** Pumpun A häviöt puolitettuna antavat kasvut $300 : 2 = 150\,\text{kJ}$, $80 : 2 = 40\,\text{kJ}$ ja $20 : 2 = 10\,\text{kJ}$; pumpun B kasvut ovat $40 : 2 = 20\,\text{kJ}$ ja $200 : 2 = 100\,\text{kJ}$. Suurin kasvu on pumpun A kitkan puolittamisesta, $\Delta E_\text{a} = 150\,\text{kJ}$. Uusi hyötysuhde on $\eta'_\text{A} = \dfrac{400\,\text{kJ} + 150\,\text{kJ}}{800\,\text{kJ}} = 0{,}6875 = 69\,\%$. Insinöörin ehdotus eli pumpun B käämien puolittaminen antaa $\eta'_\text{B} = \dfrac{160\,\text{kJ} + 100\,\text{kJ}}{400\,\text{kJ}} = 0{,}65 = 65\,\%$.
-**Vastaus:** Kannattaa puolittaa pumpun A laakerien kitka. Hyötyenergia kasvaa silloin $1{,}5 \cdot 10^{2}\,\text{kJ}$ eli $150\,\text{kJ}$, taulukon arvojen tarkkuudella, ja pumpun A hyötysuhde nousee arvosta $50\,\%$ arvoon $69\,\%$. Insinöörin ehdotus lisäisi hyötyenergiaa vain $100\,\text{kJ}$, vaikka pumppu B on hyötysuhteeltaan huonompi, koska hyötysuhde kertoo hyötyosuuden eikä häviön suuruutta joulemäärinä. Pumpun B hyötysuhde nousee enemmän prosenttiyksikköinä ($25$ yksikköä vastaan $19$), mutta pumppu A saa suuremman otetun energian vuoksi enemmän hyötyenergiaa, $150\,\text{kJ}$ vastaan $100\,\text{kJ}$; kummankin pumpun arvot koskevat samaa käyntiaikaa, joten kilojoulet ovat vertailukelpoisia.
+**Vastaus:** Kannattaa puolittaa pumpun A laakerien kitka. Hyötyenergia kasvaa silloin $1{,}5 \cdot 10^{2}\,\text{kJ}$ eli $150\,\text{kJ}$, taulukon arvojen tarkkuudella, ja pumpun A hyötysuhde nousee arvosta $50\,\%$ arvoon $69\,\%$. Insinöörin ehdotus lisäisi hyötyenergiaa vain $100\,\text{kJ}$. Pumpun B hyötysuhde on kyllä huonompi. Hyötysuhde kertoo kuitenkin vain hyötyenergian osuuden. Se ei kerro, kuinka monta joulea häviö on. Pumpun B hyötysuhde nousee enemmän prosenttiyksikköinä ($25$ yksikköä vastaan $19$), mutta pumppu A saa suuremman otetun energian vuoksi enemmän hyötyenergiaa, $150\,\text{kJ}$ vastaan $100\,\text{kJ}$; kummankin pumpun arvot koskevat samaa käyntiaikaa, joten kilojoulet ovat vertailukelpoisia.
 **Järkevyys:** Pumpun A uusi energiajakauma on hyöty $550\,\text{kJ}$ ja häviöt $150 + 80 + 20 = 250\,\text{kJ}$, yhteensä $800\,\text{kJ}$ kuten otettu energia. Kasvu $150\,\text{kJ}$ on pienempi kuin pumpun A kaikki häviöt $400\,\text{kJ}$, kuten pitää. Tulos pätee vain oletuksella, että säästynyt energia muuttuu hyödyksi.
 
 ## fy2-4-L3-02
@@ -117,7 +117,7 @@ $$.
 &500\,000\,\text{J} : 1200\,\text{W} \\
 &= 417\,\text{s}
 \end{aligned}
-$$. Aika on nyt viisinkertainen, ja se vastaa hyötysuhdetta $20\,\%$.
+$$. Tehtävän paneelilla aika on viisinkertainen tähän verrattuna, ja se vastaa hyötysuhdetta $20\,\%$.
 
 ## fy2-4-L3-03
 **Annettu:** kuvasta moottoriin tuleva sähköenergia $E_\text{o} = 240\,\text{J}$ sekä nuolten paksuudet ruutuina: tuleva nuoli $d_\text{o} = 8$ ruutua ja hyötyenergian nuoli $d_\text{a} = 2$ ruutua; uuden moottorin hyötysuhde $\eta' = 90\,\%$. Oletukset: uusi moottori tuottaa saman hyötyenergian ja sen hyötysuhde on $90\,\%$ myös tällä kuormalla.
@@ -144,9 +144,9 @@ Hyötysuhde on enintään $100\,\%$. Oikeissa laitteissa se jää usein alle $10
 **Periaate:** Energia säilyy. Laitteeseen otettu energia jakautuu hyötyenergiaan ja häviöihin. Häviöt saadaan, kun hyötyenergia vähennetään otetusta energiasta.
 **Kaava:** Energian säilyminen $E_\text{o} = E_\text{a} + E_\text{h}$, josta $E_\text{h} = E_\text{o} - E_\text{a}$
 **Muunnokset:** Ei tarvita. Molemmat energiat ovat kilojouleina.
-**Sijoitus:** $E_\text{h} = 36\,\text{kJ} - 27\,\text{kJ} = 9{,}0\,\text{kJ}$
-**Vastaus:** $9{,}0\,\text{kJ}$. Vastauksessa on kaksi merkitsevää numeroa kuten annetuissa energioissa.
-**Järkevyys:** Häviöt ovat $9{,}0 : 36 = 0{,}25 = 25\,\%$ otetusta energiasta. Hyötysuhde on siis $27 : 36 = 75\,\%$, ja $75\,\% + 25\,\% = 100\,\%$. Häviöt ovat pienemmät kuin otettu energia, kuten pitääkin. Ne ovat pääosin lämpöä.
+**Sijoitus:** $E_\text{h} = 36\,\text{kJ} - 27\,\text{kJ} = 9\,\text{kJ}$
+**Vastaus:** $9\,\text{kJ}$. Vähennyslaskussa tarkkuus määräytyy desimaalien mukaan. Molemmat energiat on annettu yhden kilojoulen tarkkuudella.
+**Järkevyys:** Häviöt ovat $9 : 36 = 0{,}25 = 25\,\%$ otetusta energiasta. Hyötysuhde on siis $27 : 36 = 75\,\%$, ja $75\,\% + 25\,\% = 100\,\%$. Häviöt ovat pienemmät kuin otettu energia, kuten pitääkin. Ne ovat pääosin lämpöä.
 
 ## fy2-4-L1-08
 **Annettu:** hyötysuhde $\eta = 90\,\%$ ja hyötyteho (sähköteho) $P_\text{a} = 180\,\text{kW}$
@@ -175,7 +175,7 @@ $$ eli $10\,\%$ otetusta tehosta.
 
 Ledi tarvitsee valotehoon $2{,}7\,\text{W}$ vain $9{,}0\,\text{W}$. Halogeenilamppu tarvitsisi saman valotehon antamiseen $2{,}7\,\text{W} : 0{,}070 = 39\,\text{W}$, ja $39 : 9{,}0 = 4{,}3$.
 
-Huomaa, että loistelamppu antaa eniten valoa ($3{,}6\,\text{W}$), mutta sen hyötysuhde ei ole paras. Suuri hyötyteho ei tarkoita suurta hyötysuhdetta.
+Huomaa, että loistelampulla on suurin valoteho ($3{,}6\,\text{W}$), mutta sen hyötysuhde ei ole paras. Suuri hyötyteho ei tarkoita suurta hyötysuhdetta.
 
 ## fy2-4-L2-06
 **Annettu:** taulukosta moottoriin otettu sähköenergia $E_\text{o}$ ja moottorin antama liike-energia $E_\text{a}$ ajan $t$ funktiona. Viimeisellä rivillä $t = 40\,\text{s}$, $E_\text{o} = 120\,\text{kJ}$ ja $E_\text{a} = 95\,\text{kJ}$
@@ -280,14 +280,14 @@ Tarkistus: hyötysuhde $167\,\%$ olisi yli $100\,\%$. Oikea tulos sopii myös ri
 **Kaava:** Palamisen energia $E_\text{o} = Hm$; hyötysuhteen määritelmä $\eta = \dfrac{E_\text{a}}{E_\text{o}}$, joka on jo ratkaistu kysyttyyn muotoon
 **Muunnokset:** Kaikki energiat ovat megajouleina. Muunnoksia ei tarvita. Prosentteina $\eta \cdot 100\,\%$.
 **Sijoitus:** $E_\text{o} = 40{,}6\,\dfrac{\text{MJ}}{\text{kg}} \cdot 2{,}5\,\text{kg} = 101{,}5\,\text{MJ}$ ja $\eta = \dfrac{80\,\text{MJ}}{101{,}5\,\text{MJ}} = 0{,}788 = 78{,}8\,\%$
-**Vastaus:** Kattilan hyötysuhde on noin $79\,\%$. Lämpöarvo $H = 40{,}6\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, kevyt polttoöljy). Tehtävässä käytetään tätä MAFY-arvoa. Vastaus hyväksytään, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** Kattilan hyötysuhde on noin $79\,\%$. Lämpöarvo $H = 40{,}6\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, kevyt polttoöljy). Tehtävässä käytetään tätä MAFY-arvoa.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$. Niin sen pitääkin olla. Tee karkea arvio: $40 \cdot 2{,}5 = 100\,\text{MJ}$ otettua energiaa ja $80 : 100 = 0{,}80$. Loput noin $21\,\text{MJ}$ menee häviöihin. Osa niistä lähtee esimerkiksi savukaasujen mukana.
 
 ## fy2-4-L2-09
 **Annettu:** kuvasta luettu: tuleva nuoli on $8$ ruutua paksu, hyötyenergian (liike-energian) nuoli on $2$ ruutua paksu ja tuleva energia on $E_\text{o} = 240\,\text{J}$
 **Kysytty:** moottorin hyötysuhde $\eta$ prosentteina
 **Periaate:** Nuolen paksuus on mittakaavassa suoraan verrannollinen energiaan. Hyötysuhde on siis hyötynuolen paksuus jaettuna tulevan nuolen paksuudella. Saman tuloksen saa myös energioista.
-**Kuvaajan lukeminen:** Luetaan energiavuokaaviota. Tuleva nuoli kattaa $8$ ruutua. Vihreä hyötynuoli kattaa $2$ ruutua. Lue paksuudet ruutupaperin viivoista.
+**Kuvaajan lukeminen:** Luetaan energiavirtakuviota. Tuleva nuoli kattaa $8$ ruutua. Vihreä hyötynuoli kattaa $2$ ruutua. Lue paksuudet ruutupaperin viivoista.
 **Kaava:** $$ \begin{aligned} \eta &= \dfrac{E_\text{a}}{E_\text{o}} \\ &= \dfrac{\text{hyötynuolen paksuus}}{\text{tulevan nuolen paksuus}} \end{aligned} $$
 **Muunnokset:** Ruutuja ei tarvitse muuttaa jouleiksi. Paksuuksien suhde on pelkkä luku. Prosentteina $\eta \cdot 100\,\%$.
 **Sijoitus:** $\eta = \dfrac{2}{8} = 0{,}25 = 25\,\%$

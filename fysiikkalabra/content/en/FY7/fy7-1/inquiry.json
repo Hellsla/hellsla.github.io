@@ -54,12 +54,12 @@
       "choices": [
         {
           "text": "About $15\\,\\mu\\text{T}$, that is half.",
-          "feedback": "The field does not weaken in direct proportion to the distance. In the model values it drops from $30.0\\,\\mu\\text{T}$ to $2.9\\,\\mu\\text{T}$, about a tenth, when the distance doubles."
+          "feedback": "The field is not inversely proportional to the distance. In the model values it drops from $30.0\\,\\mu\\text{T}$ to $2.9\\,\\mu\\text{T}$, about a tenth, when the distance doubles."
         },
         {
           "text": "About $3\\,\\mu\\text{T}$, that is less than a quarter.",
           "correct": true,
-          "feedback": "Correct. In the model values the field is $30.0\\,\\mu\\text{T}$ at $10\\,\\text{cm}$ and only $2.9\\,\\mu\\text{T}$ at $20\\,\\text{cm}$, about a tenth. The field of a magnet weakens with distance much faster than in direct proportion or with the square, because farther away the effects of the two poles almost cancel each other."
+          "feedback": "Correct. In the model values the field is $30.0\\,\\mu\\text{T}$ at $10\\,\\text{cm}$ and only $2.9\\,\\mu\\text{T}$ at $20\\,\\text{cm}$, about a tenth. The field of a magnet weakens with distance much faster than in inverse proportion to the distance or to its square, because farther away the effects of the two poles almost cancel each other."
         },
         {
           "text": "About $7.5\\,\\mu\\text{T}$, that is a quarter.",
@@ -75,6 +75,7 @@
       "id": "pred-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: at the side of the magnet",
       "justify": true,
       "reveal": {
@@ -85,19 +86,23 @@
       "choices": [
         {
           "text": "West, along the magnet towards its south pole.",
+          "figure": "fy7-1/opt-needle-west",
           "correct": true,
           "feedback": "Correct. In the model values the needle points exactly west at the middle of the magnet, $\\theta = -90^\\circ$. The field lines curve from the north pole round the magnet to the south pole, so at the side of the magnet they run parallel to the magnet from the north-pole end to the south-pole end."
         },
         {
           "text": "South, straight towards the middle of the magnet.",
+          "figure": "fy7-1/opt-needle-south",
           "feedback": "There is no pole at the middle of the magnet to attract the needle. In the model values the needle points west, that is parallel to the magnet: the field lines curve past the side from the north pole to the south pole."
         },
         {
           "text": "North, straight away from the magnet.",
+          "figure": "fy7-1/opt-needle-north",
           "feedback": "The field points away from a pole only near the north pole. At the side the field lines run parallel to the magnet, and in the model values the needle points west, towards the south pole."
         },
         {
           "text": "East, towards the north pole of the magnet.",
+          "figure": "fy7-1/opt-needle-east",
           "feedback": "The north end of the needle is itself a north pole, and like poles repel each other. In the model values the needle points west, away from the north pole of the magnet."
         }
       ]
@@ -107,7 +112,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "In the simulation a bar magnet lies on a table seen from above, north upwards. Move the compass around the magnet and watch where the needle turns.",
-      "howto": "The position of the compass is given as the distance $r$ from the middle of the magnet and the direction $\\varphi$, measured anticlockwise from east: $\\varphi = 0^\\circ$ is on the axis of the magnet on the east side and $\\varphi = 90^\\circ$ is north of the magnet. You can also drag the compass with the mouse or a finger. *Magnet* turns the magnet so that its north pole is in the east or in the west. *Earth's field* adds or removes the horizontal component of the Earth's field, which points north. The checkboxes show the field lines of the magnet itself and a compass grid whose small needles show the direction of the total field at every point. *Shake the needle* gives the needle a nudge, and *Speed* changes only the pace of the motion of the needle. In the readings $B_\\text{m}$ is the field of the magnet, $B_\\text{h}$ the horizontal component of the Earth's field, $B$ the total field and $\\theta$ the direction of the needle from north: positive towards the east, negative towards the west.",
+      "howto": "The position of the compass is given as the distance $r$ from the middle of the magnet and the direction $\\varphi$, measured anticlockwise from east: $\\varphi = 0^\\circ$ is on the axis of the magnet on the east side and $\\varphi = 90^\\circ$ is north of the magnet. You can also drag the compass with the mouse or a finger, or move it with the arrow keys. *Magnet* turns the magnet so that its north pole is in the east or in the west. *Earth's field* adds or removes the horizontal component of the Earth's field, which points north. The checkboxes show the field lines of the magnet itself and a compass grid whose small needles show the direction of the total field at every point. *Shake the needle* gives the needle a nudge, and *Speed* changes only the pace of the motion of the needle. In the readings $B_\\text{m}$ is the field of the magnet, $B_\\text{h}$ the horizontal component of the Earth's field, $B$ the total field and $\\theta$ the direction of the needle from north: positive towards the east, negative towards the west.",
       "model": "The values are model values calculated by the simulation. The magnet is modelled as two poles $4\\,\\text{cm}$ from the middle of the magnet. The strength of the field is chosen so that on the axis of the magnet $10\\,\\text{cm}$ from the middle $B_\\text{m} = 30.0\\,\\mu\\text{T}$. The horizontal component of the Earth's field is the value for southern Finland, $14\\,\\mu\\text{T}$, and its vertical component does not turn a horizontal needle. The field of the compass itself does not change the field of the magnet. The needle turns with damping to point along the total field; the reading $\\theta$ is the direction in which the needle settles.",
       "calc": "The field of each pole weakens with the square of the distance, and the field $\\overline{B}_\\text{m}$ of the magnet is the vector sum of the fields of the poles. The total field is $\\overline{B} = \\overline{B}_\\text{m} + \\overline{B}_\\text{h}$. The direction of the needle from north is the angle $\\theta$ for which $\\tan\\theta$ is the ratio of the east component to the north component of the total field."
     },
@@ -179,7 +184,7 @@
             "feedback": "Four would be a weakening with the square of the distance. Calculate the ratio from the values of $B_\\text{m}$ in the table: the field of the magnet weakens even faster."
           }
         ],
-        "solution": "**Given:** from the table the model values $B_\\text{m} = 30.0\\,\\mu\\text{T}$ when $r = 10\\,\\text{cm}$ and $B_\\text{m} = 2.9\\,\\mu\\text{T}$ when $r = 20\\,\\text{cm}$\n\n**Find:** ratio of the fields $B_\\text{m}(10\\,\\text{cm}) : B_\\text{m}(20\\,\\text{cm})$, a plain number\n\n**Principle:** The question \"how many times greater\" is answered by dividing the greater value by the smaller. Both fields were measured on the same line on the axis of the magnet, so they are in the same direction and their magnitudes can be compared directly.\n\n**Formula:** $k = \\dfrac{B_1}{B_2}$, where $B_1$ is the field at $10\\,\\text{cm}$ and $B_2$ the field at $20\\,\\text{cm}$\n\n**Conversions:** Not needed: both fields are in microtesla, and the unit cancels.\n\n**Substitution:** $k = \\dfrac{30.0\\,\\mu\\text{T}}{2.9\\,\\mu\\text{T}} = 10.3$\n\n**Answer:** about $10$, to two significant figures like the reading $2.9\\,\\mu\\text{T}$; with more accurate model values the ratio is $10.4$.\n\n**Reasonableness:** If the field weakened with the square of the distance, the ratio would be $2^2 = 4$, and in direct proportion $2$. The $10$ obtained is close to $2^3 = 8$ but a little greater, because at $10\\,\\text{cm}$ the nearer pole of the magnet still acts clearly more strongly than the farther one. The needle tells the same: the angle decreased from $65^\\circ$ to about $12^\\circ$."
+        "solution": "**Given:** from the table the model values $B_\\text{m} = 30.0\\,\\mu\\text{T}$ when $r = 10\\,\\text{cm}$ and $B_\\text{m} = 2.9\\,\\mu\\text{T}$ when $r = 20\\,\\text{cm}$\n\n**Find:** ratio of the fields $B_\\text{m}(10\\,\\text{cm}) : B_\\text{m}(20\\,\\text{cm})$, a plain number\n\n**Principle:** The question \"how many times greater\" is answered by dividing the greater value by the smaller. Both fields are on the same line on the axis of the magnet, so they are in the same direction and their magnitudes can be compared directly.\n\n**Formula:** $k = \\dfrac{B_1}{B_2}$, where $B_1$ is the field at $10\\,\\text{cm}$ and $B_2$ the field at $20\\,\\text{cm}$\n\n**Conversions:** Not needed: both fields are in microtesla, and the unit cancels.\n\n**Substitution:** $k = \\dfrac{30.0\\,\\mu\\text{T}}{2.9\\,\\mu\\text{T}} = 10.3$\n\n**Answer:** about $10$, to two significant figures like the reading $2.9\\,\\mu\\text{T}$; with more accurate model values the ratio is $10.4$.\n\n**Reasonableness:** If the field weakened with the square of the distance, the ratio would be $2^2 = 4$, and if it were inversely proportional to the distance, $2$. The $10$ obtained is close to $2^3 = 8$ but a little greater, because at $10\\,\\text{cm}$ the nearer pole of the magnet still acts clearly more strongly than the farther one. The needle tells the same: the angle decreased from $65^\\circ$ to about $12^\\circ$."
       }
     },
     {
@@ -258,7 +263,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your measurements, explain where a compass needle turns near a magnet and why the effect of the magnet on the needle weakens when the compass is taken farther away. Use the words field line, magnetic field and Earth's field.",
+      "prompt": "Using your tables, explain where a compass needle turns near a magnet and why the effect of the magnet on the needle weakens when the compass is taken farther away. Use the words field line, magnetic field and Earth's field.",
       "criteria": [
         "The answer says that the needle turns to point along the total field, that is along the field line, and that its north end points in the direction of the field.",
         "The answer uses the results of experiment 2: outside the magnet the field points away from the north pole and towards the south pole, also at the side of the magnet parallel to the magnet.",

@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "nimi": "Heat and temperature change",
+ "variantit": {
+  "lampomaara-kj": {
+   "tilanne": {
+    "kupari": "A copper block has the mass ${{m}}\\,\\text{kg}$ and its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of copper is $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "alumiini": "An aluminium plate has the mass ${{m}}\\,\\text{kg}$ and its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of aluminium is $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "rauta": "An iron pan has the mass ${{m}}\\,\\text{kg}$ and its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of iron is $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Calculate the heat transferred to the object in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $c={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$. Asked: the heat $Q$ in $\\text{kJ}$.",
+    "**Principle.** The heat transferred to an object is directly proportional to its mass and to the change in its temperature. The specific heat capacity $c$ tells how much heat is needed to warm one kilogram by one kelvin.",
+    "**Formula.** $Q=cm\\Delta T$",
+    "**Conversions.** The specific heat capacity is in $\\text{J}/(\\text{kg}\\cdot\\text{K})$, so the result comes out in joules. The answer is asked in kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
+    "**Substitution.** $Q={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}={{c}}\\cdot{{m}}\\cdot{{dT}}\\,\\text{J}=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{1000}\\,\\text{kJ}$",
+    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: warming one kilogram by one kelvin takes $ {{c}}\\,\\text{J}$. With the mass ${{m}}\\,\\text{kg}$ and the change ${{dT}}\\,\\text{K}$ the heat is a multiple of this, and in kilojoules the number is a thousandth of the number of joules."
+   ]
+  },
+  "lampomaara-vesi-g": {
+   "tilanne": {
+    "tee": "Water of mass ${{m}}\\,\\text{g}$ is heated for tea. The temperature of the water rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "kylpy": "Water of mass ${{m}}\\,\\text{g}$ in a wash basin is warmed so that its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "keitto": "Water of mass ${{m}}\\,\\text{g}$ is heated in a pot. The temperature of the water rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Calculate the heat transferred to the water in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{g}$, $\\Delta T={{dT}}\\,\\text{K}$. Asked: the heat $Q$ in $\\text{kJ}$.",
+    "**Principle.** The heat transferred to an object is directly proportional to its mass and to the change in its temperature. The specific heat capacity $c$ tells how much heat is needed to warm one kilogram by one kelvin.",
+    "**Formula.** $Q=cm\\Delta T$",
+    "**Conversions.** The mass must be in kilograms because $c$ is in $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, so $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
+    "**Substitution.** $Q={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$",
+    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: there is less than a kilogram of water, and warming one kilogram by one kelvin takes $ {{c}}\\,\\text{kJ}$. So the heat must be smaller than $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot1\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$."
+   ]
+  },
+  "lampomaara-dt": {
+   "tilanne": {
+    "kupari": "A copper block has the mass ${{m}}\\,\\text{kg}$. The heat ${{Q}}\\,\\text{kJ}$ is transferred to it. The specific heat capacity of copper is $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "alumiini": "An aluminium pot has the mass ${{m}}\\,\\text{kg}$. The heat ${{Q}}\\,\\text{kJ}$ is transferred to it. The specific heat capacity of aluminium is $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "rauta": "A cast-iron pan has the mass ${{m}}\\,\\text{kg}$. The heat ${{Q}}\\,\\text{kJ}$ is transferred to it. The specific heat capacity of iron is $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Calculate the change in the temperature of the object in $\\text{K}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{Q}}\\,\\text{kJ}$, $c={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{kg}$. Asked: the temperature change $\\Delta T$ in $\\text{K}$.",
+    "**Principle.** The heat transferred to an object is directly proportional to its mass and to the change in its temperature. The specific heat capacity $c$ tells how much heat is needed to warm one kilogram by one kelvin.",
+    "**Formula.** $Q=cm\\Delta T\\;\\Rightarrow\\;\\Delta T=\\dfrac{Q}{cm}$",
+    "**Conversions.** $c$ is in joules, so the heat is converted to joules: $1\\,\\text{kJ}=1000\\,\\text{J}$, so $Q={{Q}}\\cdot1000\\,\\text{J}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
+    "**Substitution.** $\\Delta T=\\dfrac{ {{Q}}\\cdot1000\\,\\text{J} }{ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg} }$",
+    "**Answer.** $\\Delta T={{a}}\\,\\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: with $\\Delta T={{a}}\\,\\text{K}$ the heat calculated back, $cm\\Delta T={{c}}\\cdot{{m}}\\cdot{{a}}\\,\\text{J}$, is about ${{Q}}\\cdot1000\\,\\text{J}$. The temperature does not rise by thousands of degrees either, so the number is believable."
+   ]
+  },
+  "lampomaara-m": {
+   "tilanne": {
+    "kahvi": "In a coffee maker the water warms by ${{dT}}\\,\\text{K}$ and the heat ${{Q}}\\,\\text{kJ}$ is transferred to it. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "kattila": "In a pot the water warms by ${{dT}}\\,\\text{K}$ and the heat ${{Q}}\\,\\text{kJ}$ is transferred to it. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "pesu": "Washing water warms by ${{dT}}\\,\\text{K}$ and the heat ${{Q}}\\,\\text{kJ}$ is transferred to it. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Calculate the mass of the water in $\\text{g}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{Q}}\\,\\text{kJ}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, $\\Delta T={{dT}}\\,\\text{K}$. Asked: the mass $m$ in $\\text{g}$.",
+    "**Principle.** The heat transferred to an object is directly proportional to its mass and to the change in its temperature. The specific heat capacity $c$ tells how much heat is needed to warm one kilogram by one kelvin.",
+    "**Formula.** $Q=cm\\Delta T\\;\\Rightarrow\\;m=\\dfrac{Q}{c\\Delta T}$",
+    "**Conversions.** The heat and $c$ are both in kilojoules, so the units cancel and the mass comes out in kilograms. The answer is asked in grams: $1\\,\\text{kg}=1000\\,\\text{g}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
+    "**Substitution.** $m=\\dfrac{ {{Q}}\\,\\text{kJ} }{ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot{{dT}}\\,\\text{K} }=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\,\\text{kg}=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\cdot1000\\,\\text{g}$",
+    "**Answer.** $m={{a}}\\,\\text{g}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $ {{a}}\\,\\text{g}$ is under a kilogram of water, which fits a household container. Calculated back, $cm\\Delta T={{c}}\\,\\text{kJ}/(\\text{kg}\\cdot\\text{K})\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "lampomaara-kj-ei-kilo": "The result is the number of joules. When $c$ is in $\\text{J}/(\\text{kg}\\cdot\\text{K})$, $cm\\Delta T$ is in joules, and it is converted to kilojoules by dividing by $1000$.",
+  "lampomaara-kj-kerroin-vaarin": "The factor $1000$ went the wrong way. Joules are converted to kilojoules by dividing by $1000$, not by multiplying.",
+  "lampomaara-vesi-g-ei-kilo": "The mass is still in grams. When $c$ is in $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$, the mass is converted to kilograms by dividing by $1000$.",
+  "lampomaara-vesi-g-kerroin-vaarin": "The factor $1000$ went the wrong way. Grams are converted to kilograms by dividing by $1000$, not by multiplying.",
+  "lampomaara-dt-ei-kilo": "The heat is still in kilojoules. When $c$ is in $\\text{J}/(\\text{kg}\\cdot\\text{K})$, the heat is converted to joules by multiplying by $1000$.",
+  "lampomaara-m-ei-grammoja": "The result is in kilograms. The answer is asked in grams, so the number is multiplied by $1000$: $1\\,\\text{kg}=1000\\,\\text{g}$.",
+  "lampomaara-m-kaanteinen": "The ratio is upside down. The mass is the heat divided by the product $c\\Delta T$, not the other way round: $m=Q/(c\\Delta T)$."
+ }
+}

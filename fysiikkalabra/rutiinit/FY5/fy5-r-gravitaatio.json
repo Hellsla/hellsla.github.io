@@ -1,0 +1,121 @@
+{
+ "v": 1,
+ "id": "fy5-r-gravitaatio",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-5"
+ ],
+ "taito": "gravitaatiolaki",
+ "siemen": 20261704,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "pallot",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "G": {
+     "yksikko": "pN*m^2/kg^2",
+     "sn": 4
+    },
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "cm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pallot",
+     "alue": {
+      "G": [
+       "66.74",
+       "66.74"
+      ],
+      "m1": [
+       "101",
+       "199"
+      ],
+      "m2": [
+       "0.500",
+       "0.950"
+      ],
+      "r": [
+       "20.0",
+       "35.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "G * m1 * m2 / r^2",
+    "yksikko": "nN",
+    "sn": [
+     "m1",
+     "m2",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ei-neliota",
+     "kaava": "G * m1 * m2 / (r / 100) / 1000"
+    },
+    {
+     "id": "cm",
+     "kaava": "G * m1 * m2 / r^2 / 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "pallot",
+   "syote": {
+    "G": "66.74",
+    "m1": "158",
+    "m2": "0.730",
+    "r": "23.0"
+   },
+   "vastaus": "146"
+  },
+  {
+   "variantti": "pallot",
+   "syote": {
+    "G": "66.74",
+    "m1": "101",
+    "m2": "0.500",
+    "r": "35.0"
+   },
+   "vastaus": "27.5"
+  },
+  {
+   "variantti": "pallot",
+   "syote": {
+    "G": "66.74",
+    "m1": "199",
+    "m2": "0.950",
+    "r": "20.0"
+   },
+   "vastaus": "315"
+  },
+  {
+   "variantti": "pallot",
+   "syote": {
+    "G": "66.74",
+    "m1": "144",
+    "m2": "0.815",
+    "r": "21.5"
+   },
+   "vastaus": "169"
+  }
+ ]
+}

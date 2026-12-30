@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Magnetic field of a coil",
+ "variantit": {
+  "kentta": {
+   "tilanne": {
+    "labra": "A long coil has ${{N}}$ turns, its length is ${{l}}\\,\\text{cm}$ and it carries a current of ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "What is the magnetic flux density inside the coil? Answer in $\\text{mT}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $I={{i}}\\,\\text{A}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Asked: the magnetic flux density $B$.",
+    "**Principle.** Inside a long coil the magnetic field is nearly uniform, and its strength depends on the current and the number of turns per unit length.",
+    "**Formula.** $B=\\mu_0\\dfrac{N}{l}I$",
+    "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $B=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot\\dfrac{ {{N}} }{ {{l}}\\cdot0.01\\,\\text{m}}\\cdot{{i}}\\,\\text{A}$",
+    "**Answer.** $B={{a}}\\,\\text{mT}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The field of a coil is milliteslas or fractions of a millitesla: much stronger than the field one centimetre from a straight wire with the same current."
+   ],
+   "kuva_alt": "A long coil: a wire wound around a cylinder. The segment above marks the length of the coil, the lower arrow the current and the arrow inside the coil the magnetic field."
+  },
+  "virta": {
+   "tilanne": {
+    "labra": "A long coil has ${{N}}$ turns and its length is ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "What current is needed for the magnetic flux density inside the coil to be ${{B}}\\,\\text{mT}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $B={{B}}\\,\\text{mT}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Asked: the current $I$.",
+    "**Principle.** Inside a long coil the magnetic field is nearly uniform, and its strength depends on the current and the number of turns per unit length.",
+    "**Formula.** $B=\\mu_0\\dfrac{N}{l}I\\;\\Rightarrow\\; I=\\dfrac{Bl}{\\mu_0 N}$",
+    "**Conversions.** $1\\,\\text{cm}=0.01\\,\\text{m}$ and $1\\,\\text{mT}=0.001\\,\\text{T}$.",
+    "**Substitution.** $I=\\dfrac{ {{B}}\\cdot0.001\\,\\text{T}\\cdot{{l}}\\cdot0.01\\,\\text{m}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{N}}}$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** School and industrial power supplies can deliver currents like this."
+   ],
+   "kuva_alt": "A long coil: a wire wound around a cylinder. The segment above marks the length of the coil, the lower arrow the current and the arrow inside the coil the magnetic field."
+  }
+ },
+ "virheet": {
+  "kentta-cm": "Convert the length of the coil to metres before substituting.",
+  "virta-N-puuttuu": "The number of turns belongs in the denominator: the more turns, the smaller the current needed."
+ }
+}

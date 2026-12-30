@@ -1,0 +1,465 @@
+{
+ "title": "Force as a measure of interaction and weight $G = mg$",
+ "calc": {
+  "x12": "3.0*12/4.0",
+  "kilos": "70*9.81",
+  "GMaa_k": "120*9.81/1000",
+  "GMars": "120*3.71",
+  "moon": "1.62/9.81"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 1",
+   "fig": "kalvo/title",
+   "keys": [
+    "Force and **interaction**",
+    "The **force meter** and the extension of a spring",
+    "Mass, weight and $G = mg$"
+   ],
+   "notes": "Ask: why does the same backpack stretch the spring less on the Moon? We return to the answer at the end of the lesson."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "An astronaut is taken to the Moon. What changes?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**A** The mass decreases, the weight does not change.",
+     "f": false
+    },
+    {
+     "p": "**B** The mass and the weight decrease.",
+     "f": false
+    },
+    {
+     "p": "**C** The weight decreases, the mass does not change.",
+     "f": false
+    },
+    {
+     "p": "**D** Neither one changes.",
+     "f": false
+    },
+    {
+     "p": "**C.** Mass tells you how much matter there is. The interaction between the Moon and the astronaut is weaker."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-1/hero",
+     "f": false,
+     "crop": "300 20 800 560"
+    }
+   ],
+   "notes": "Everyone chooses and justifies the choice to a partner before the reveal."
+  },
+  {
+   "type": "tilanne",
+   "id": "omena",
+   "title": "Why does an apple fall?",
+   "box": "Think",
+   "left": [
+    {
+     "fig": "kalvo/apple",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Two objects that act on each other **interact**.",
+     "f": false
+    },
+    {
+     "p": "Which two objects are interacting here?"
+    },
+    {
+     "p": "**The Earth and the apple.** The greater the force, the stronger the interaction."
+    }
+   ],
+   "notes": "Ask for more examples of interactions and have students always name both objects."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "voima",
+   "title": "Force",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Force** tells you how strong the **interaction** between two objects is.",
+     "f": false
+    },
+    {
+     "p": "The unit of force is the **newton** (N)."
+    },
+    {
+     "p": "About $1\\,\\text{N}$ is the weight of a hundred-gram apple on Earth."
+    },
+    {
+     "p": "**Weight** $G$ is a force: it describes the strength of the interaction between the Earth and an object."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/apple",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "mittari",
+   "title": "Force meter",
+   "box": "Phenomenon",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A force meter has a **spring**: the greater the force, the greater the extension.",
+     "f": false
+    },
+    {
+     "p": "The extension is **directly proportional** to the force as long as the spring is not stretched too far."
+    },
+    {
+     "p": "The scale is made with small masses: on Earth a mass of about $100\\,\\text{g}$ pulls the spring with a force of about $1\\,\\text{N}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-1/forcemeter",
+     "f": false,
+     "crop": "40 5 480 395"
+    }
+   ],
+   "notes": "Show a real force meter if you have one: hang one mass on it, then two identical masses."
+  },
+  {
+   "type": "pohdi",
+   "id": "venyma",
+   "title": "How far does the spring stretch?",
+   "left": [
+    {
+     "p": "A force of $4.0\\,\\text{N}$ stretches a spring by $3.0\\,\\text{cm}$.",
+     "f": false
+    },
+    {
+     "p": "How far does it stretch with a force of $12\\,\\text{N}$?",
+     "f": false
+    },
+    {
+     "p": "The force is three times as large, so the extension is also three times as large.",
+     "f": "v"
+    },
+    {
+     "math": "x = 3 \\cdot 3.0\\,\\text{cm} = {n:x12:2}\\,\\text{cm}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-springs",
+     "f": false
+    }
+   ],
+   "notes": "Give pairs one minute."
+  },
+  {
+   "type": "tilanne",
+   "id": "kuvaaja",
+   "title": "Extension as a function of force",
+   "box": "Investigate",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/force-ext",
+     "f": false,
+     "crop": "20 5 560 325"
+    }
+   ],
+   "right": [
+    {
+     "p": "What does the shape of the graph tell you?",
+     "f": false
+    },
+    {
+     "p": "A straight line through the origin: the extension is **directly proportional** to the force.",
+     "f": "g1"
+    },
+    {
+     "p": "How far does this spring stretch when the force is $7.5\\,\\text{N}$?"
+    },
+    {
+     "p": "$3.0\\,\\text{cm}$"
+    }
+   ],
+   "notes": "The spring in the graph is a different spring from the one on the previous slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "massa-paino",
+   "title": "Mass and weight are different things",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Mass** $m$ tells you how much matter there is. The unit is the kilogram (kg). **The same everywhere.**",
+     "f": false
+    },
+    {
+     "p": "**Weight** $G$ is a force. The unit is the newton (N). **Depends on the place.**"
+    },
+    {
+     "p": "A force meter measures force, not mass."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-1/scene",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "kiloa",
+   "title": "“I weigh 70 kilos.” What is wrong?",
+   "left": [
+    {
+     "p": "Think: which quantity is measured in kilograms?",
+     "f": false
+    },
+    {
+     "p": "The kilogram is the unit of **mass**: $m = 70\\,\\text{kg}$."
+    },
+    {
+     "p": "Weight on Earth is a force: $G \\approx {n:kilos:2}\\,\\text{N}$."
+    },
+    {
+     "p": "What about this scale on the Moon?"
+    },
+    {
+     "p": "It would show only about one sixth of the mass, because it measures force and its markings were made on Earth."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bathroom",
+     "f": false
+    }
+   ],
+   "notes": "The everyday expression is common. Ask what happens to the mass on the Moon: nothing."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paino",
+   "title": "Weight",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Double the mass, double the weight.",
+     "f": false
+    },
+    {
+     "math": "G = m g",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$G$",
+       "weight (N)"
+      ],
+      [
+       "$m$",
+       "mass (kg)"
+      ],
+      [
+       "$g$",
+       "acceleration of free fall ($\\text{m/s}^2$)"
+      ]
+     ]
+    },
+    {
+     "p": "At the surface of the Earth $g = 9.81\\,\\text{m/s}^2$."
+    },
+    {
+     "p": "$1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bodies",
+     "f": false
+    }
+   ],
+   "notes": "The values in the table apply to the surface of the celestial body (for Jupiter, the level of the cloud tops). The unit relation is justified in FY4."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Ask for a prediction before you adjust anything."
+  },
+  {
+   "type": "pohdi",
+   "id": "suorat",
+   "title": "Why is the line for Jupiter the steepest?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy3-1/weight-mass",
+     "f": false,
+     "crop": "15 0 545 340"
+    }
+   ],
+   "right": [
+    {
+     "p": "Weight as a function of mass on four celestial bodies.",
+     "f": false
+    },
+    {
+     "p": "$g$ is greatest on Jupiter: **the same mass weighs more**."
+    },
+    {
+     "p": "The Moon's $g$ is about **one sixth** of the Earth's value."
+    }
+   ],
+   "notes": "First ask what the steepness of the line means."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "A research robot",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A research robot has a mass of $1.20 \\cdot 10^2\\,\\text{kg}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is its weight on Earth?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is its weight on Mars?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/robot",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: the research robot",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$m = 1.20 \\cdot 10^2\\,\\text{kg}$",
+     "f": false
+    },
+    {
+     "p": "$g_\\text{Earth} = 9.81\\,\\text{m/s}^2$, $g_\\text{Mars} = 3.71\\,\\text{m/s}^2$",
+     "f": false
+    },
+    {
+     "p": "The same mass, only $g$ changes."
+    },
+    {
+     "h": "a) Weight on Earth"
+    },
+    {
+     "math": "G_\\text{Earth} = m g_\\text{Earth} = 1.20 \\cdot 10^2\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2"
+    },
+    {
+     "math": "G_\\text{Earth} \\approx {n:GMaa_k:3}\\,\\text{kN}"
+    },
+    {
+     "h": "b) Weight on Mars"
+    },
+    {
+     "math": "G_\\text{Mars} = m g_\\text{Mars} = 1.20 \\cdot 10^2\\,\\text{kg} \\cdot 3.71\\,\\text{m/s}^2"
+    },
+    {
+     "math": "G_\\text{Mars} \\approx {n:GMars:3}\\,\\text{N}"
+    },
+    {
+     "answer": "On Earth ${n:GMaa_k:3}\\,\\text{kN}$, on Mars ${n:GMars:3}\\,\\text{N}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weights",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $1\\,\\text{kg}$ weighs about $10\\,\\text{N}$ on Earth, so $120\\,\\text{kg}$ weighs about $1200\\,\\text{N}$. Mars's $g$ is a little over one third of the Earth's value. Three significant figures, because the initial values are given that way."
+  },
+  {
+   "type": "tilanne",
+   "id": "asema",
+   "title": "Does a floating astronaut have no weight?",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "img": "pics/fy3/iss-cupola.webp",
+     "alt": "An astronaut floats in the window dome of the space station. The Earth can be seen through the windows.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "An astronaut on the International Space Station in 2022.",
+     "f": false
+    },
+    {
+     "p": "Does the Earth pull her there?"
+    },
+    {
+     "p": "**Yes.** The station and the astronaut fall around the Earth together, which is why she floats."
+    }
+   ],
+   "notes": "Picture: NASA, free to use. Circular motion is not treated in more detail here."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteenveto",
+   "title": "Why does an astronaut weigh only one sixth as much on the Moon?",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Explain to a partner using the concepts **mass**, **weight** and **interaction**.",
+     "f": false
+    },
+    {
+     "p": "The mass stays the same."
+    },
+    {
+     "p": "The same $m$, so the ratio of the weights is the same as the ratio of the values of $g$."
+    },
+    {
+     "p": "The interaction between the Moon and the astronaut is weaker: on the Moon $g = 1.62\\,\\text{m/s}^2$."
+    },
+    {
+     "math": "\\frac{g_\\text{Moon}}{g_\\text{Earth}} = \\frac{1.62}{9.81} \\approx {n:moon:2} \\approx \\frac{1}{6}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scene-again",
+     "f": false
+    }
+   ],
+   "notes": "If they like, everyone notes down one thing that is still unclear."
+  }
+ ]
+}

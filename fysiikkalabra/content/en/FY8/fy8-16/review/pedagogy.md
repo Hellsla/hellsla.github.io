@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 981e0559e723dc36
+CONTENT-HASH: f1c1fbf63d6ce24c
 
 ## Blocking
-(none)
 
 ## Polish
-- Earlier Polish items (duplicate simulation box, dense paragraphs, balance of activities) are unchanged and not blocking; this delta did not touch them.
+- Simulation at 390 px (older than this change): two boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge them, or name the first after what only it holds.
 
 ## Checked
-- Delta judged: one label in inquiry.json (data names: "galaksi" becomes "galaxy"), the English display name of the variable in the experiment table.
-- The change is a repair: an English reader no longer sees a Finnish column name beside H₀. It changes no number, symbol, prediction, option, feedback or criterion.
-- Nothing in the learning path, the experiments, the worked example, the checks or the exit ticket is touched, so my earlier judgements stand.
+- batch delta review: prediction feedback, "Direct proportionality", ordinary-matter 25 %, graph solution 72.0 and recoloured figures (captures) are clear and consistent.

@@ -39,7 +39,10 @@
       "text": "Jatkojohdon kahden johtimen yhteenlaskettu resistanssi on $0{,}20\\,\\Omega$, ja johdossa kulkee virta $16\\,\\text{A}$. Kuinka suuri lämpöteho jatkojohdossa syntyy?",
       "answer": 51.2,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.2, "feedback": "Tehon kaavassa virta on potenssissa kaksi. Muistitko neliön?"}
+      ]
     },
     {
       "id": "fy6-15-L1-06",
@@ -113,7 +116,7 @@
     {
       "id": "fy6-15-L1-09",
       "level": 1,
-      "text": "Neljässä tilanteessa ihmisen keho on osa virtapiiriä. Kosketusjännitteet $U$ ja virtatien resistanssit $R$ ovat esimerkkiarvoja.\n\nTilanne A: kuiva käsi koskettaa suojajännitteistä osaa, $U = 24\\,\\text{V}$ ja $R = 20\\,\\text{k}\\Omega$.\n\nTilanne B: kuiva käsi koskettaa jännitteistä runkoa, kengät ovat jalassa, $U = 230\\,\\text{V}$ ja $R = 46\\,\\text{k}\\Omega$.\n\nTilanne C: märkä käsi koskettaa jännitteistä runkoa, $U = 230\\,\\text{V}$ ja $R = 1{,}6\\,\\text{k}\\Omega$.\n\nTilanne D: ihminen seisoo pudonneen johtimen lähellä, askeljännite $U = 1000\\,\\text{V}$ ja $R = 25\\,\\text{k}\\Omega$. Askeljännite on jännite, joka on maassa kahden askelen välillä.\n\nMissä järjestyksessä tilanteet ovat kehon läpi kulkevan virran mukaan pienimmästä suurimpaan?",
+      "text": "Neljässä tilanteessa ihmisen keho on osa virtapiiriä. Kosketusjännitteet $U$ ja virtatien resistanssit $R$ ovat esimerkkiarvoja.\n\nTilanne A: kuiva käsi koskettaa suojajännitteistä osaa, $U = 24\\,\\text{V}$ ja $R = 20\\,\\text{k}\\Omega$.\n\nTilanne B: kuiva käsi koskettaa jännitteistä runkoa, kengät ovat jalassa, $U = 230\\,\\text{V}$ ja $R = 46\\,\\text{k}\\Omega$.\n\nTilanne C: märkä käsi koskettaa jännitteistä runkoa, $U = 230\\,\\text{V}$ ja $R = 1{,}6\\,\\text{k}\\Omega$.\n\nTilanne D: ihminen seisoo pudonneen johtimen lähellä, askeljännite $U = 1000\\,\\text{V}$ ja $R = 25\\,\\text{k}\\Omega$. Askeljännite on jännite ihmisen kahden jalan välillä.\n\nMissä järjestyksessä tilanteet ovat kehon läpi kulkevan virran mukaan pienimmästä suurimpaan?",
       "kind": [
         "model",
         "reasoning"
@@ -146,7 +149,10 @@
       "text": "Keittiön pistorasiaryhmä on suojattu $16\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$. Ryhmässä ovat päällä vedenkeitin ($2000\\,\\text{W}$) ja mikroaaltouuni, jonka ottoteho on $1200\\,\\text{W}$. Kuinka suuren tehon ryhmään voi vielä kytkeä, ennen kuin sulakkeen nimellisvirta ylittyy?",
       "answer": 480.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3680, "feedback": "Tämä on koko ryhmän suurin teho. Mitä on jo päällä?"}
+      ]
     },
     {
       "id": "fy6-15-L2-02",
@@ -154,7 +160,11 @@
       "text": "Sähköpatteri ($2000\\,\\text{W}$, $230\\,\\text{V}$) on kytketty pitkään jatkojohtoon, jonka johtimien yhteenlaskettu resistanssi on $0{,}30\\,\\Omega$. Oletetaan, että patterin virta on sama kuin suoraan pistorasiaan kytkettynä. Kuinka suuri lämpöteho jatkojohdossa syntyy?",
       "answer": 22.68431,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 176300, "feedback": "Koko verkkojännite ei ole johdossa. Mikä virta johdossa kulkee?"},
+        {"value": 2.609, "feedback": "Tehon kaavassa virta on potenssissa kaksi. Muistitko neliön?"}
+      ]
     },
     {
       "id": "fy6-15-L2-03",
@@ -212,7 +222,7 @@
     {
       "id": "fy6-15-L2-06",
       "level": 2,
-      "text": "Kodin ryhmäjohto on suojattu $10\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$. Taulukossa ovat ryhmään kytkettävät laitteet ja niiden ottotehot (esimerkkiaineisto).\n\na) Mitkä kahden laitteen yhdistelmät ylittävät sulakkeen nimellisvirran, kun molemmat ovat päällä yhtä aikaa?\n\nb) Valitse laitepari, jonka yhteisteho on mahdollisimman suuri mutta ei ylitä sulakkeen rajaa. Kuinka suuri virta ryhmäjohdossa silloin kulkee? Ylittääkö se sulakkeen nimellisvirran? Vastaa virta ampeereina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Kodin ryhmäjohto on suojattu $10\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$. Taulukossa ovat ryhmään kytkettävät laitteet ja niiden ottotehot (esimerkkiaineisto).\n\na) Mitkä kahden laitteen yhdistelmät ylittävät sulakkeen nimellisvirran, kun molemmat ovat päällä yhtä aikaa?\n\nb) Valitse laitepari, jonka yhteisteho on mahdollisimman suuri mutta ei ylitä sulakkeen rajaa. Kuinka suuri virta ryhmäjohdossa silloin kulkee? Vastaa virta ampeereina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -278,7 +288,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Aineisto: <a href=\"https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia\" target=\"_blank\" rel=\"noopener\">Tukes – tiedote pistorasiaan kytkettävistä aurinkopaneeleista</a>\n\nOletetaan, että eräs verkkokauppa myy aurinkopaneeleja, joiden mukana on vaihtosuuntaaja. Vaihtosuuntaaja on laite, joka muuttaa paneelin tasajännitteen $230\\,\\text{V}$:n vaihtojännitteeksi. Paneeli kytketään pistotulpalla tavalliseen pistorasiaan. Paneeli syöttää sähköä pistorasian kautta kodin sähköverkkoon. Tukes eli Turvallisuus- ja kemikaalivirasto on julkaissut näistä paneeleista tiedotteen. Lue tiedote.\n\na) Millaisesta aurinkopaneelijärjestelmästä tiedote varoittaa? Mitä vaaroja tiedote nimeää? Vertaa lisäksi, mihin suuntaan energia siirtyy pistorasiassa, kun siihen on kytketty tällainen paneeli ja kun siihen on kytketty tavallinen sähkölaite.\n\nb) Erään paneelin vaihtosuuntaajan suurin teho on $800\\,\\text{W}$. Laske, kuinka suuri sähkövirta vastaa $800\\,\\text{W}$:n tehoa $230\\,\\text{V}$:n vaihtojännitteellä. Oleta, että tehokerroin on yksi.\n\nc) Paneeli kytketään pistorasiaryhmään, jonka sulake on $16\\,\\text{A}$. Selitä luvun fysiikan avulla, miten kaksi vaaraa, sähköisku jännitteisistä pistotulpan nastoista ja ryhmäjohdon ylikuumeneminen, voivat syntyä, kun sähköä syötetään rakennuksen sähköjärjestelmään tavallisen pistorasian kautta. Laske perustelusi tueksi, kuinka suuri virta ryhmäjohdon osassa voi kulkea ilman, että sulakkeen nimellisvirta ylittyy.\n\nd) Arvioi tehtävän tilanteen ja tiedotteen otsikon avulla väitettä: ”Jos sähkölaite on myynnissä suomalaisessa verkkokaupassa, sen käyttäminen on varmasti turvallista ja sallittua.”\n\nKirjoita vastauslaatikkoon kohdan b) virta ampeereina.",
+      "text": "Aineisto: <a href=\"https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia\" target=\"_blank\" rel=\"noopener\">Tukes – tiedote pistorasiaan kytkettävistä aurinkopaneeleista</a>\n\nOletetaan, että eräs verkkokauppa myy aurinkopaneeleja, joiden mukana on vaihtosuuntaaja. Vaihtosuuntaaja on laite, joka muuttaa paneelin tasajännitteen $230\\,\\text{V}$:n vaihtojännitteeksi. Paneeli kytketään pistotulpalla tavalliseen pistorasiaan. Paneeli syöttää sähköä pistorasian kautta kodin sähköverkkoon. Tukes eli Turvallisuus- ja kemikaalivirasto on julkaissut näistä paneeleista tiedotteen. Lue tiedote.\n\na) Millaisesta aurinkopaneelijärjestelmästä tiedote varoittaa? Mitä vaaroja tiedote nimeää? Vertaa lisäksi, mihin suuntaan energia siirtyy pistorasiassa, kun siihen on kytketty tällainen paneeli ja kun siihen on kytketty tavallinen sähkölaite.\n\nb) Erään paneelin vaihtosuuntaajan suurin teho on $800\\,\\text{W}$. Laske, kuinka suuri sähkövirta vastaa $800\\,\\text{W}$:n tehoa $230\\,\\text{V}$:n vaihtojännitteellä. Teho lasketaan kuten tasajännitteellä, $P = UI$.\n\nc) Paneeli kytketään pistorasiaryhmään, jonka sulake on $16\\,\\text{A}$. Sähköä syötetään rakennuksen sähköjärjestelmään tavallisen pistorasian kautta. Silloin voi syntyä kaksi vaaraa. Ensimmäinen on sähköisku pistotulpan metallipiikeistä eli nastoista, joissa on jännite. Toinen on ryhmäjohdon ylikuumeneminen. Selitä luvun fysiikan avulla, miten nämä vaarat voivat syntyä. Laske perustelusi tueksi, kuinka suuri virta ryhmäjohdon osassa voi kulkea ilman, että sulakkeen nimellisvirta ylittyy.\n\nd) Arvioi tehtävän tilanteen ja tiedotteen otsikon avulla väitettä: ”Jos sähkölaite on myynnissä suomalaisessa verkkokaupassa, sen käyttäminen on varmasti turvallista ja sallittua.”\n\nKirjoita vastauslaatikkoon kohdan b) virta ampeereina.",
       "answer": 3.478261,
       "unit": "A",
       "tolerance": 0.02
@@ -291,15 +301,21 @@
       "text": "Ryhmäjohto on mitoitettu $10\\,\\text{A}$:n sulakkeelle, ja sen johtimien yhteenlaskettu resistanssi on $0{,}50\\,\\Omega$. Asukas vaihtaa palaneen sulakkeen luvatta $25\\,\\text{A}$:n sulakkeeseen ja kytkee ryhmään laitteita, jotka ottavat yhteensä $22\\,\\text{A}$:n virran. Kuinka moninkertainen johtimissa syntyvä lämpöteho on verrattuna tehoon, joka niissä syntyy virralla $10\\,\\text{A}$?",
       "answer": 4.84,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.2, "feedback": "Lämpöteho riippuu virran neliöstä. Kasvaako se yhtä paljon kuin virta?"}
+      ]
     },
     {
       "id": "fy6-15-L3-02",
       "level": 3,
-      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$. Hänellä on kuitenkin ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $100\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
-      "answer": 2.26601,
+      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$. Hänellä on kuitenkin ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $30\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
+      "answer": 7.301587,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 153.3, "feedback": "Virta kulkee muunkin kuin kehon läpi. Mitä muuta on sarjassa?"}
+      ]
     },
     {
       "id": "fy6-15-L3-03",
@@ -313,7 +329,7 @@
     {
       "id": "fy6-15-L3-04",
       "level": 3,
-      "text": "Jatkojohto lämpenee, kun siinä kulkee virta. Johdon johtimien yhteenlaskettu resistanssi on $0{,}40\\,\\Omega$. Johdon kuoren lämpötilan nousu $\\Delta T$ ympäristöön nähden mitattiin eri virroilla. Mittaus tehtiin vasta sitten, kun lämpötila oli pysähtynyt (esimerkkiaineisto). Oleta, että lämpötilan nousu riippuu johdossa syntyvästä lämpötehosta samalla tavalla kaikilla virroilla.\n\na) Laske lämpöteho $P = RI^2$ jokaiselle virralle ja piirrä pisteet $(P,\\, \\Delta T)$. Perustele kuvaajasta, että lämpötilan nousu on suoraan verrannollinen lämpötehoon. Sovita pisteisiin suora, joka kulkee origon kautta. Määritä suoran kulmakerroin $k$ yksikössä $\\text{K/W}$.\n\nb) Johdon eriste kestää enintään $50\\,\\text{K}$:n lämpötilan nousun. Laske virta, jolla tämä raja tulee vastaan. Vastaa ampeereina.\n\nc) Päättele laskemalla, riittääkö $16\\,\\text{A}$:n sulake suojaamaan johtoa ylikuumenemiselta. Entä $25\\,\\text{A}$:n sulake?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Jatkojohto lämpenee, kun siinä kulkee virta. Johdon johtimien yhteenlaskettu resistanssi on $0{,}40\\,\\Omega$. Johdon kuoren lämpötilan nousu $\\Delta T$ ympäristöön nähden mitattiin eri virroilla. Mittaus tehtiin vasta sitten, kun lämpötila ei enää muuttunut (esimerkkiaineisto). Oleta, että lämpötilan nousu riippuu johdossa syntyvästä lämpötehosta samalla tavalla kaikilla virroilla.\n\na) Laske lämpöteho $P = RI^2$ jokaiselle virralle ja piirrä pisteet $(P,\\, \\Delta T)$. Perustele kuvaajasta, että lämpötilan nousu on suoraan verrannollinen lämpötehoon. Sovita pisteisiin suora, joka kulkee origon kautta. Määritä suoran kulmakerroin $k$ yksikössä $\\text{K/W}$.\n\nb) Johdon eriste kestää enintään $50\\,\\text{K}$:n lämpötilan nousun. Laske virta, jolla tämä raja tulee vastaan. Vastaa ampeereina.\n\nc) Päättele laskemalla, riittääkö $16\\,\\text{A}$:n sulake suojaamaan johtoa ylikuumenemiselta. Entä $25\\,\\text{A}$:n sulake?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "graph",
@@ -360,6 +376,9 @@
       "answer": 6.167,
       "unit": "kΩ",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.667, "feedback": "Tämä on koko piirin resistanssi. Mikä osa kuuluu muille osille?"}
+      ],
       "data": {
         "caption": "Lämmitysvastuksen eristysresistanssi $R_\\text{e}$",
         "columns": [

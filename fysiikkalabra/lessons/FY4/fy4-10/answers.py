@@ -24,7 +24,7 @@ a["fy4-10-L2-04"] = 30000 * (1.8 - 1.2) / 1.2           # coupling: m2 = m1 (v1 
 # Level 3: reasoning, two ideas, an unfamiliar context
 m, v, M = 0.010, 400, 2.0
 u = m * v / (m + M)                                     # ballistic pendulum: 1,99 m/s just after the bullet stops in the block
-a["fy4-10-L3-01"] = u ** 2 / (2 * g) * 100              # then ½(m+M)u² = (m+M)gh → h = 0,2019 m = 20,19 cm
+a["fy4-10-L3-01"] = u ** 2 / (2 * g) * 100              # then ½(m+M)u² = (m+M)gh → h = 0,2018 m = 20,18 cm (from u = 1,990 m/s)
 a["fy4-10-L3-02"] = (0.90 * 12 - 0.30 * 40) / 0.60      # firework at 12 m/s up splits; 0,30 kg up at 40 m/s → −2,0 m/s (down)
 u = 3.0 * 4.0 / 120                                     # astronaut (120 kg with the suit) throws a 3,0 kg tool at 4,0 m/s: 0,10 m/s
 a["fy4-10-L3-03"] = 12.0 / u                            # drifts 12,0 m back to the station: t = 120 s

@@ -1,0 +1,150 @@
+{
+  "title": "Dispersion: the prism and the rainbow",
+  "calc": {"x70": "70*pi/180", "s70": "x70 - x70**3/6 + x70**5/120 - x70**7/5040 + x70**9/362880 - x70**11/39916800", "sin_p": "s70/1.5143", "sin_v": "s70/1.5302", "z_p": "sin_p/sqrt(2*(1 + sqrt(1 - sin_p**2)))", "a_p": "2*(z_p + z_p**3/6 + 3*z_p**5/40 + 5*z_p**7/112 + 35*z_p**9/1152 + 63*z_p**11/2816)*180/pi", "z_v": "sin_v/sqrt(2*(1 + sqrt(1 - sin_v**2)))", "a_v": "2*(z_v + z_v**3/6 + 3*z_v**5/40 + 5*z_v**7/112 + 35*z_v**9/1152 + 63*z_v**11/2816)*180/pi", "d_a": "a_p - a_v", "ex2_v": "3.00e8/1.3375/1e8", "ex2_lam": "486/1.3375"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 11", "fig": "kalvo/title",
+     "keys": ["The refractive index depends on **wavelength**", "A prism separates the **colours** of white light", "A rainbow forms in **water droplets**"],
+     "notes": "Ask: where have you seen the colours of the rainbow? Where do they come from, when water and glass are colourless?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Which colour is deviated most in a prism?", "box": "Predict",
+     "left": [
+       {"p": "A beam of white light hits a glass prism. Which picture is right?", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b", "right": true}, {"fig": "kalvo/opt-c"}, {"fig": "kalvo/opt-d"}], "f": false},
+       {"p": "**B:** violet is deviated the most and red the least."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. The colour differences in the pictures are exaggerated. Check on the next slide."},
+
+    {"type": "kokeile", "id": "prisma", "title": "Crown glass, $\\alpha_1 = 50^\\circ$: change the apex angle $A$", "poster": "fy7-11/prism",
+     "notes": "Material crown glass, angle of incidence $50^\\circ$. Change the apex angle: what happens to the separation of the colours?"},
+
+    {"type": "muistiinpano", "id": "dispersio", "title": "Dispersion", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Dispersion:** the refractive index $n$ of a material depends on the wavelength of light.", "f": false},
+       {"math": "n = \\frac{c}{v}", "main": true},
+       {"p": "In water and glass $n$ is greatest for violet, so violet travels most slowly."},
+       {"p": "Crown glass: red $n = 1.5143$, violet $n = 1.5302$."},
+       {"p": "Colour is determined by frequency, which does not change at a boundary."}
+     ],
+     "right": [{"fig": "kalvo/n-graph", "f": false}],
+     "notes": "Graph: N-BK7 crown glass. In air all colours travel at practically the same speed."},
+
+    {"type": "tilanne", "id": "newton", "title": "Does a prism colour light?", "cols": "c64",
+     "left": [{"fig": "kalvo/newton", "f": false}],
+     "right": [
+       {"p": "One colour is sent into a second prism.", "f": false},
+       {"p": "It is refracted but **not split** into new colours.", "f": "a"},
+       {"p": "The colours are already present in white light. A prism only **separates** them."}
+     ],
+     "notes": "Isaac Newton's experiment from the 1660s. Ask before the reveal: what comes out of the second prism? The colour difference in the picture is exaggerated."},
+
+    {"type": "muistiinpano", "id": "taittumislaki", "title": "Each colour refracts with its own index", "pen": true,
+     "left": [
+       {"p": "Law of refraction from air into a material:", "f": false},
+       {"math": "\\sin \\alpha_1 = n(\\lambda) \\sin \\alpha_2", "main": true},
+       {"list": ["$\\alpha_1$ angle of incidence", "$\\alpha_2$ angle of refraction", "$n(\\lambda)$ refractive index", "$\\lambda$ wavelength in vacuum"], "f": "sym"},
+       {"p": "Greater $n$: smaller angle of refraction, so a greater change of direction."}
+     ],
+     "right": [{"fig": "kalvo/surface", "f": false}],
+     "notes": "The colour difference in the picture is exaggerated."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "White light into crown glass", "box": "Example 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "White light arrives from air at a crown-glass plate at an angle of incidence of $70.0^\\circ$. $n_\\text{r} = 1.5143$ and $n_\\text{v} = 1.5302$.", "f": false},
+       {"p": "**a)** What are the angles of refraction of red and violet?", "f": false},
+       {"p": "**b)** How large an angle arises between the rays?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/surface-task", "f": false}],
+     "notes": "The colour difference in the picture is exaggerated."},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: two colours in glass", "box": "Solution 1", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) Each colour obeys the law of refraction"},
+       {"math": "\\sin \\alpha_2 = \\frac{\\sin \\alpha_1}{n}", "main": true},
+       {"math": "\\sin \\alpha_\\text{r} = \\frac{\\sin 70.0^\\circ}{1.5143} = {n:sin_p:5}"},
+       {"math": "\\sin \\alpha_\\text{v} = \\frac{\\sin 70.0^\\circ}{1.5302} = {n:sin_v:5}"},
+       {"math": "\\alpha_\\text{r} = {n:a_p:4}^\\circ, \\quad \\alpha_\\text{v} = {n:a_v:4}^\\circ"},
+       {"h": "b) Difference from the unrounded angles"},
+       {"math": "\\Delta\\alpha = \\alpha_\\text{r} - \\alpha_\\text{v} = {n:d_a:2}^\\circ"},
+       {"answer": "$\\alpha_\\text{r} = {n:a_p:3}^\\circ$, $\\alpha_\\text{v} = {n:a_v:3}^\\circ$, $\\Delta\\alpha = {n:d_a:2}^\\circ$"}
+     ],
+     "right": [{"fig": "kalvo/surface-sol", "f": false}],
+     "notes": "Reasonableness: both angles are smaller than the angle of incidence, and the violet angle is smaller. The difference is less than half a degree. The colour difference in the picture is exaggerated."},
+
+    {"type": "teoria", "id": "poikkeama", "title": "Prism: two refractions", "cols": "c46", "pen": false,
+     "left": [
+       {"math": "\\alpha_2 + \\alpha_3 = A", "f": false},
+       {"math": "\\delta = \\alpha_1 + \\alpha_4 - A", "main": true},
+       {"p": "$A$ is the apex angle and $\\delta$ the **angle of deviation**."},
+       {"p": "Crown glass, $A = 60^\\circ$, $\\alpha_1 = 50^\\circ$:"},
+       {"math": "\\delta_\\text{r} = {n:k1-60-p:3}^\\circ, \\quad \\delta_\\text{v} = {n:k1-60-v:3}^\\circ", "f": "arvot"},
+       {"p": "Violet is deviated the most.", "f": "arvot"}
+     ],
+     "right": [{"fig": "kalvo/prism-angles", "crop": "20 0 560 336", "f": false}],
+     "notes": "The surfaces of a window pane are parallel, those of a prism slanted: that is why a prism spreads the colours visibly."},
+
+    {"type": "kokeile", "id": "aine", "title": "$A = 60^\\circ$, $\\alpha_1 = 50^\\circ$: in which material do the colours separate most?", "poster": "fy7-11/prism",
+     "notes": "Keep $A = 60^\\circ$ and $\\alpha_1 = 50^\\circ$. Predict, then change Material: crown glass, flint glass, water."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Blue light in water", "box": "Example 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Blue light has a vacuum wavelength of $486\\,\\text{nm}$, and the refractive index of water for it is $1.3375$. $c = 3.00 \\cdot 10^8\\,\\text{m/s}$.", "f": false},
+       {"p": "**a)** How fast does the light travel in water?", "f": false},
+       {"p": "**b)** What is its wavelength in water?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/wave", "f": false}],
+     "notes": "The wavelength in air is almost the same as in vacuum."},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: blue light in water", "box": "Solution 2", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) The refractive index tells how much light slows"},
+       {"math": "n = \\frac{c}{v} \\;\\Rightarrow\\; v = \\frac{c}{n}"},
+       {"math": "v = \\frac{3.00 \\cdot 10^8\\,\\text{m/s}}{1.3375} = {n:ex2_v:3} \\cdot 10^8\\,\\text{m/s}"},
+       {"h": "b) Frequency is unchanged: $c = f\\lambda_0$ and $v = f\\lambda$"},
+       {"math": "\\frac{\\lambda}{\\lambda_0} = \\frac{v}{c} \\;\\Rightarrow\\; \\lambda = \\frac{\\lambda_0}{n}", "main": true},
+       {"math": "\\lambda = \\frac{486\\,\\text{nm}}{1.3375} = {n:ex2_lam:3}\\,\\text{nm}"},
+       {"answer": "$v = {n:ex2_v:3} \\cdot 10^8\\,\\text{m/s}$, $\\lambda = {n:ex2_lam:3}\\,\\text{nm}$"}
+     ],
+     "right": [{"fig": "kalvo/wave-sol", "f": false}],
+     "notes": "The colour stays because the frequency stays, even though the wavelength gets shorter."},
+
+    {"type": "teoria", "id": "pisara", "title": "A rainbow forms in droplets", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "1. Light **is refracted** into the droplet.", "f": false},
+       {"p": "2. It **is reflected** from the back surface of the droplet."},
+       {"p": "3. It **is refracted** out."},
+       {"p": "Violet is refracted more, so the colours separate."},
+       {"math": "\\theta = 4\\beta - 2\\alpha"},
+       {"p": "$\\theta$: the angle at which the light is seen from the direction of the antisolar point."}
+     ],
+     "right": [{"fig": "fy7-11/drop", "f": false}],
+     "notes": "The antisolar point is in the direction of the shadow of your own head. The colour difference in the picture is exaggerated."},
+
+    {"type": "muistiinpano", "id": "kaari", "title": "Red is on the outer edge", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "The sun is **behind you**.", "f": false},
+       {"p": "The brightest red is seen at $42^\\circ$ and violet at $40.6^\\circ$ from the **antisolar point**."},
+       {"p": "Droplets at the same angle form a circle."},
+       {"p": "The red circle is larger: **red outside**, violet inside."}
+     ],
+     "right": [{"fig": "fy7-11/observer", "f": false}],
+     "notes": "Each viewer sees their own rainbow: different colours reach the eye from different droplets. The angles in the picture are not to scale."},
+
+    {"type": "tilanne", "id": "korkeus", "title": "When can you see a rainbow?", "cols": "c64",
+     "left": [{"fig": "kalvo/height", "f": false}],
+     "right": [
+       {"p": "The sun is at height $h$, so the antisolar point is $h$ **below** the horizon."},
+       {"math": "\\text{top} = 42^\\circ - h"},
+       {"p": "If $h > 42^\\circ$, the primary bow is not seen from level ground."}
+     ],
+     "notes": "Ask: at what time of day are rainbows seen in midsummer, and why?"},
+
+    {"type": "pohdi", "id": "sivukaari", "title": "Why is the secondary bow fainter?", "cols": "c46",
+     "left": [
+       {"p": "Outside the primary bow a second bow is sometimes seen. In it light is reflected **twice** inside the droplet.", "f": false},
+       {"p": "At each reflection some light escapes, so the light reaching the eye gets weaker.", "f": "a"},
+       {"p": "In the secondary bow the colours are in reverse order: red is on the inner edge."}
+     ],
+     "right": [{"fig": "kalvo/secondary", "f": false}],
+     "notes": "Red is seen at about $50^\\circ$ and violet at about $54^\\circ$ from the antisolar point."}
+  ]
+}

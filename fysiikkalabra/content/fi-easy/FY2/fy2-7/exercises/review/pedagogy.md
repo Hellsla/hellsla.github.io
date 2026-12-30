@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 49df6a58b4ea100d
+CONTENT-HASH: 3cd9198977ef04bf
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-7-L2-11 Järkevyys — "vuodessa tarvitaan kymmeniä gigajoulea" for $1{,}6\cdot10^{10}\,\text{J}$ (16 GJ) is a stretch; write "noin kymmenen gigajoulea" or "toistakymmentä gigajoulea".
-- exercises.json fy2-7-L2-11 — the task still has no transmission angle (only E = Pt and a unit conversion). I noted this last round; accept it as revision of the prerequisite, or add a part on the 4 % network loss.
+- content/fi-easy/FY2/fy2-7/exercises/solutions.md:199 region (energy estimate, Järkevyys) — "parikymmentä gigajoulea (noin 16 GJ)" overstates 16 — "toistakymmentä gigajoulea (noin $16\,\text{GJ}$)".
+- content/fi-easy/FY2/fy2-7/exercises/solutions.md (voltage-table task, Järkevyys) — "pienenee 256. osaan" is hard for an S2 reader — "häviöteho jaetaan luvulla $256$".
 
 ## Checked
-- Previous Polish done: "esimerkiksi noin 0,5 kW" marks the value as an example; the unfinished "Oletukset" phrase is now complete ("pienestä yhden hengen asunnosta suuren perheen asuntoon").
-- Option text now says $0{,}5\,\text{kW}$ instead of $500\,\text{W}$, so it matches the task. The feedback now explains that a kWh is energy, which repairs the kWh-vs-kW misconception.
-- "kymmenpotenssi" and "Joule on pieni yksikkö" are better Finnish.
-- "Tarkempi lasku" merged into one paragraph; the numbers 4380 kWh, 1,58·10^10 J and the extremes 7,9·10^9...2,8·10^10 J are unchanged and correct.
-- The hash is the same at start and end.
+- Delta: the voltage-table formula sentence "häviöteho jaetaan luvulla k" agrees with the definition of k and is clearer than before.
+- "puolet virrasta antaa neljäsosan häviöstä" matches the preceding sentence.
+- The 256 check agrees with 16 MW : 0,0625 MW.
+- The energy estimate (about 16 GJ for 4380 kWh) is consistent.

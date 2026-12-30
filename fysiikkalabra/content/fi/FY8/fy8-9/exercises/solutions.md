@@ -54,7 +54,7 @@
 
 **Kysytty:** lähteen aktiivisuus $A$ kilobecquereleinä
 
-**Periaate:** Jokainen ydin hajoaa sekunnissa todennäköisyydellä $\lambda$, joten $N$ ytimestä hajoaa sekunnissa keskimäärin $\lambda N$. Tämä on aktiivisuus.
+**Periaate:** Hajoamisvakio $\lambda$ on ytimen hajoamistodennäköisyys aikayksikköä kohti, joten $N$ ytimen joukossa tapahtuu keskimäärin $\lambda N$ hajoamista sekunnissa, kun $\lambda$ on yksikössä $\tfrac{1}{\text{s}}$. Tämä on aktiivisuus.
 
 **Kaava:** $A = \lambda N$
 
@@ -164,7 +164,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Kysytty:** hajoamisvakio $\lambda$ yksikössä $10^{-6}\,\tfrac{1}{\text{s}}$
 
-**Periaate:** Puoliintumisajan kohdalla $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, koska puolet ytimistä on hajonnut. Hajoamisvakio halutaan sekunteina, joten puoliintumisaika muutetaan ensin sekunneiksi.
+**Periaate:** Puoliintumisajan kohdalla $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, koska puolet ytimistä on hajonnut. Hajoamisvakio halutaan yksikössä $\tfrac{1}{\text{s}}$, joten puoliintumisaika muutetaan ensin sekunneiksi.
 
 **Kaava:** $$\begin{aligned} N &= N_0 e^{-\lambda t} \\ \tfrac{N_0}{2} &= N_0 e^{-\lambda T_{1/2}} \\ \lambda T_{1/2} &= \ln 2 \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \end{aligned}$$
 
@@ -174,7 +174,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Vastaus:** $1{,}00 \cdot 10^{-6}\,\tfrac{1}{\text{s}}$, kolme merkitsevää numeroa kuten puoliintumisajassa $8{,}02\,\text{d}$.
 
-**Järkevyys:** Sekunnissa hajoaa noin miljoonasosa ytimistä, joten vuorokaudessa hajoaa noin $86\,400 \cdot 10^{-6} \approx 0{,}09$ eli $9\,\%$ jäljellä olevista. Koska $0{,}91^{8} \approx 0{,}47$, kahdeksan vuorokauden jälkeen jäljellä on noin puolet, mikä sopii puoliintumisaikaan $8{,}02\,\text{d}$.
+**Järkevyys:** Sekunnissa hajoaa noin miljoonasosa ytimistä, joten vuorokaudessa hajoaa noin $8\,\%$ jäljellä olevista, koska $1 - e^{-86\,400 \cdot 10^{-6}} \approx 0{,}083$. Koska $0{,}917^{8} \approx 0{,}50$, kahdeksan vuorokauden jälkeen jäljellä on noin puolet, mikä sopii puoliintumisaikaan $8{,}02\,\text{d}$.
 
 ## fy8-9-L2-02
 **Annettu:** aktiivisuus $A = 37\,\text{kBq}$, amerikium-241:n puoliintumisaika $T_{1/2} = 433\,\text{a}$, $1\,\text{a} = 365{,}25\,\text{d}$
@@ -274,7 +274,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Muunnokset:** Jakson pituus on $\Delta t = 10\,\text{s}$, joten pulssimäärä jaetaan kymmenellä, jotta saadaan pulssia sekunnissa.
 
-**Sijoitus:** a) Taustan pulssimäärien summa on $80$, joten keskiarvo on $N_\text{tausta} = \dfrac{80}{10} = 8{,}0$ pulssia $10\,\text{s}$:ssa. b) $N_\text{netto} = 340 - 8{,}0 = 332$ ja $R = \dfrac{332}{10\,\text{s}} = 33{,}2\,\tfrac{1}{\text{s}}$. c) Hajonta on $\sqrt{340} = 18{,}4$, joten suhteellinen hajonta on $\dfrac{18{,}4}{340} = 0{,}0542 = 5{,}4\,\%$.
+**Sijoitus:** a) Taustan pulssimäärien summa on $80$, joten keskiarvo on $N_\text{tausta} = \dfrac{80}{10} = 8{,}0$ pulssia $10\,\text{s}$:ssa. b) $N_\text{netto} = 340 - 8{,}0 = 332$ ja $R = \dfrac{332}{10\,\text{s}} = 33{,}2\,\tfrac{1}{\text{s}}$. c) Hajonta on $\sqrt{340} = 18{,}4$, joten suhteellinen hajonta on $\dfrac{18{,}4}{340} = 0{,}0542 = 5{,}4\,\%$. Pulssitaajuudessa sama hajonta on $18{,}4 : 10\,\text{s} \approx 1{,}8\,\tfrac{1}{\text{s}}$.
 
 **Vastaus:** $33{,}2\,\tfrac{1}{\text{s}}$, kolme merkitsevää numeroa kuten nettopulssimäärässä $332$.
 
@@ -303,7 +303,7 @@ Sienilajeilla on eri syvyydellä kasvava rihmasto, joten ne saavat cesiumia eri 
 
 Lisäksi mittauksella on oma epävarmuutensa, ja hajoamisten satunnaisuus vaihtelee mittauksesta toiseen. Luotettava arvio vaatii monta näytettä samasta lajista ja paikasta.
 
-**Vastaus:** $40\,\%$ on jäljellä (tarkemmin $39{,}7\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska puoliintumisaika on annettu muodossa "noin $30\,\text{a}$".
+**Vastaus:** $40\,\%$ on jäljellä (tarkemmin $39{,}7\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska todellinen puoliintumisaika on $30{,}1\,\text{a}$ ja $30\,\text{a}$ on pyöristys.
 
 **Järkevyys:** Neljäkymmentä vuotta on hieman yli yksi puoliintumisaika ($30\,\text{a}$) mutta selvästi alle kaksi ($60\,\text{a}$). Jäljellä pitää siis olla vähemmän kuin $50\,\%$ mutta enemmän kuin $25\,\%$. Tulos $40\,\%$ on tällä välillä. Se sopii aineiston tietoon, että cesium on yhä mitattavissa mutta sen määrä on pienentynyt.
 
@@ -391,16 +391,16 @@ $$ eli $80\,\%$ kokonaisaktiivisuudesta. c) Hetkellä $12\,\text{h}$ pitkäikäi
 
 $$. Alkuaktiivisuus $800\,\text{MBq}$ on puolittunut kaksi kertaa ($12\,\text{h} = 2 \cdot 6{,}0\,\text{h}$): $\tfrac{800\,\text{MBq}}{4} = 200\,\text{MBq}$, mikä täsmää.
 
-**Vastaus:** $2{,}68\,\text{d}$, kolme merkitsevää numeroa kuten taulukon aktiivisuuksissa.
+**Vastaus:** noin $2{,}7\,\text{d}$.
 
-**Järkevyys:** Tulos $2{,}68\,\text{d} = 64{,}4\,\text{h}$ on paljon pidempi kuin $6{,}0\,\text{h}$, kuten tehtävä edellyttää. Kolmannella pisteparilla tulos pysyy lähes samana: $A(120\,\text{h}) = 55{,}9\,\text{MBq}$ ja $A(168\,\text{h}) = 32{,}8\,\text{MBq}$ antavat $T_2 = \tfrac{48\,\text{h} \cdot 0{,}69315}{\ln 1{,}704} = 62{,}4\,\text{h} \approx 2{,}6\,\text{d}$, joka on lähellä tulosta, kun otetaan huomioon mittauspisteiden satunnainen vaihtelu.
+**Järkevyys:** Tulos $2{,}68\,\text{d} = 64{,}4\,\text{h}$ on paljon pidempi kuin $6{,}0\,\text{h}$, kuten tehtävä edellyttää. Toisella pisteparilla tulos pysyy lähes samana: $A(120\,\text{h}) = 55{,}9\,\text{MBq}$ ja $A(168\,\text{h}) = 32{,}8\,\text{MBq}$ antavat $T_2 = \tfrac{48\,\text{h} \cdot 0{,}69315}{\ln 1{,}704} = 62{,}4\,\text{h} \approx 2{,}6\,\text{d}$, joka on lähellä tulosta, kun otetaan huomioon mittauspisteiden satunnainen vaihtelu.
 
 ## fy8-9-L3-05
 **Annettu:** kehon jodi-131-aktiivisuus taulukossa ($400\,\text{MBq} \to 65{,}5\,\text{MBq}$ kahdeksassa vuorokaudessa), fysikaalinen puoliintumisaika $T_\text{fys} = 8{,}02\,\text{d}$, $\lambda_\text{eff} = \lambda_\text{fys} + \lambda_\text{bio}$
 
 **Kysytty:** a) efektiivinen puoliintumisaika $T_\text{eff}$, b) biologinen puoliintumisaika $T_\text{bio}$ vuorokausina, c) jäljellä oleva osuus pelkällä fysikaalisella hajoamisella ja se, kumpi prosessi pienentää aktiivisuutta nopeammin
 
-**Periaate:** Mitattu aktiivisuus pienenee hajoamislain mukaan efektiivisellä puoliintumisajalla, koska sekä hajoaminen että poistuminen vähentävät kehon jodia. Hajoamisvakiot lasketaan yhteen, ja $\lambda = \tfrac{\ln 2}{T_{1/2}}$ antaa puoliintumisajat. Biologinen vakio saadaan vähentämällä fysikaalinen kokonaisvakiosta.
+**Periaate:** Mitattu aktiivisuus pienenee hajoamislain mukaan efektiivisellä puoliintumisajalla, koska sekä hajoaminen että poistuminen vähentävät kehon jodia. Jäljelle jäävät osuudet $e^{-\lambda_\text{fys} t}$ ja $e^{-\lambda_\text{bio} t}$ kerrotaan, joten hajoamisvakiot lasketaan yhteen, ja $\lambda = \tfrac{\ln 2}{T_{1/2}}$ antaa puoliintumisajat. Biologinen vakio saadaan vähentämällä fysikaalinen kokonaisvakiosta.
 
 **Kaava:** $$\begin{aligned} A &= A_0 \left(\tfrac{1}{2}\right)^{t/T_\text{eff}} \\ \ln \dfrac{A_0}{A} &= \dfrac{t}{T_\text{eff}} \ln 2 \\ T_\text{eff} &= \dfrac{t \ln 2}{\ln (A_0 / A)} \\ \lambda_\text{eff} &= \lambda_\text{fys} + \lambda_\text{bio} \\ \dfrac{\ln 2}{T_\text{eff}} &= \dfrac{\ln 2}{T_\text{fys}} + \dfrac{\ln 2}{T_\text{bio}} \\ \dfrac{1}{T_\text{bio}} &= \dfrac{1}{T_\text{eff}} - \dfrac{1}{T_\text{fys}} \end{aligned}$$
 
@@ -427,7 +427,7 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina.
 
-**Periaate:** Vain näytteen pulssit hajoavat hajoamislain mukaan, joten tausta $B$ vähennetään ensin. Nettopulssimäärä on verrannollinen aktiivisuuteen ja noudattaa lakia $y_\text{netto} = y_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
+**Periaate:** Vain näytteen pulssit hajoavat hajoamislain mukaan, joten tausta $B$ vähennetään ensin. Nettopulssimäärä on verrannollinen aktiivisuuteen ja noudattaa lakia $y_\text{netto} = (y_0 - B) \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
 
 **Kuvaajan lukeminen:** Kuvan pisteistä luettiin pulssimäärät kohdista $t = 0$ ja $t = 200\,\text{s}$: noin $380$ ja $58$. Pisteet eivät ole tarkasti käyrällä satunnaisen vaihtelun vuoksi, joten luvut ovat vain likiarvoja, ja vastaus hyväksytään $2\,\%$:n tarkkuudella. Se erottaa tuloksen vielä taustaa vähentämättä saatavasta $73{,}7\,\text{s}$:sta.
 
@@ -437,7 +437,7 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Sijoitus:** Nettopulssit ovat $y_0 - B = 380 - 5 = 375$ ja $y_1 - B = 58 - 5 = 53$. Siis $T_{1/2} = \dfrac{200\,\text{s} \cdot 0{,}69315}{\ln \dfrac{375}{53}} = \dfrac{138{,}63\,\text{s}}{1{,}9567} = 70{,}85\,\text{s}$
 
-**Vastaus:** $70{,}9\,\text{s}$, kolme merkitsevää numeroa, koska pulssimäärät ovat annettuja arvoja ja tulosta käytetään vain noin $2\,\%$:n tarkkuudella.
+**Vastaus:** noin $71\,\text{s}$, kaksi merkitsevää numeroa kuten pulssimäärässä $58$ ($70{,}9$ käy myös). Pulssimäärän $58$ satunnaisvaihtelu on noin $\sqrt{58} \approx 8$ pulssia, joten puoliintumisajan epävarmuus on noin $\pm 5\,\text{s}$.
 
 **Järkevyys:** Netto putosi $375 \to 53$, eli noin kolme puolitusta ($375 : 8 \approx 47$), joten $T_{1/2} \approx 200\,\text{s} : 2{,}8 \approx 71\,\text{s}$. Ilman taustan vähennystä saataisiin $\tfrac{200\,\text{s} \cdot 0{,}69315}{\ln \dfrac{380}{58}} = 73{,}7\,\text{s}$, liian pitkä aika, koska tausta ei hajoa.
 
@@ -496,8 +496,8 @@ A &= \lambda N \\
 &= 4{,}4\cdot10^{3}\,\text{Bq}
 \end{aligned}$$
 
-Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\,\text{Bq}$.
+Suuruusluokan raja on noin $3$ ($\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kerroin 4,4 on sitä suurempi, joten suuruusluokka on $10^{4}\,\text{Bq}$.
 
 **Vastaus:** $10^{4}\,\text{Bq}$. Perustelu: $A = \lambda N$ ja $\lambda = \ln 2/T_{1/2}$.
 
-**Järkevyys:** Kaliumin massalla $100\ldots180\,\text{g}$ aktiivisuus on $3{,}2\cdot10^{3}\ldots5{,}7\cdot10^{3}\,\text{Bq}$, aina sama suuruusluokka $10^{4}\,\text{Bq}$. Tulos on samaa luokkaa kuin kirjallisuudessa ihmisen kehon K-40-aktiivisuudeksi annettu noin $4\,\text{kBq}$. Vaikka puoliintumisaika on pitkä, ytimiä on niin paljon, että kehossa tapahtuu noin neljä tuhatta hajoamista sekunnissa.
+**Järkevyys:** Kaliumin massalla $100\ldots180\,\text{g}$ aktiivisuus on $3{,}2\cdot10^{3}\ldots5{,}7\cdot10^{3}\,\text{Bq}$, aina sama suuruusluokka $10^{4}\,\text{Bq}$. Tulos on samaa luokkaa kuin kirjallisuudessa ihmisen kehon K-40-aktiivisuudeksi annettu noin $4\,\text{kBq}$. Vaikka puoliintumisaika on pitkä, ytimiä on niin paljon, että kehossa tapahtuu noin neljätuhatta hajoamista sekunnissa.

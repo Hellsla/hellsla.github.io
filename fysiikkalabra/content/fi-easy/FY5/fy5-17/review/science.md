@@ -1,19 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c2415909c3c70bbf
+CONTENT-HASH: 3da218ff33adb4cc
 
 ## Blocking
 
 ## Polish
-- lesson.md:137 — the chain jumps from m/s · µs to cm; an intermediate $0{,}040\,\text{m}$ would show the conversion — optional.
+- inquiry.json `rajapinnat` prompt — it asks "Mikä taulukon tieto", but the right option now also uses the attenuation in bone, which the table does not give (the theory does) — "Mikä selittää tämän parhaiten?"
 
 ## Checked
-- Scope: only the three new `pysahdy` blocks (teacher's scope note 2026-11-20).
-- Block 1 recomputed: $1540\,\text{m/s}\cdot 26\,\mu\text{s} = 0{,}0400\,\text{m} \approx 4{,}0\,\text{cm}$, depth $2{,}0\,\text{cm}$; two figures from the 26 µs datum; the round trip is stated in the block itself and in Ydinajatus.
-- Block 1 pre-empts no later item (Ennusta 65 µs, Tutki 40 µs, eye check 31,0 µs use other data).
-- Block 2: speed fixed by the tissue, so doubling $f$ halves $\lambda$ by $v = f\lambda$; consistent with the table above (0,31 → 0,15 mm).
-- Block 3: surface waves slower than P and S waves, arrive last, amplitude still largest; agrees with the chapter text and glossary.
-- Same numbers and claims as the standard Finnish blocks.
-- Hash c2415909c3c70bbf at start and end.
-
-## Vanhan sisällön löydökset
-- none
+- Basis: the packet's diff is empty (its "previous report" is already for this hash), so the diff judged is the one from the PASS before it (6e0c8f3f214d53f0, commit de4a208ec1) to now: one option text in inquiry.json.
+- The new option is more exact than the old one: about 60 % of the energy passes into the bone, so the shadow also needs the strong attenuation.
+- Reflection recomputed from typical impedances: soft tissue–bone 43 %, fat–muscle 1,1 %; the table's 40 % and 1 % fit.
+- Option, its feedback, the distractors' feedback and lesson.md:34 agree; exactly one correct option.

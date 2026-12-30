@@ -3,7 +3,7 @@
   "contribution": "Tällä kertaustunnilla kerrataan FY1:n taitoja: mittaamista ja kuvaajia. Taitoja harjoitellaan ylioppilaskokeen tehtävätyyppien avulla. Tunnilla käsitellään tuloksen epävarmuutta ja tarkkuutta, kuvaajan piirtämistä taulukosta, suoran sovitusta ja linearisointia sekä kulmakertoimen ja vakiotermin yksikköjä ja merkitystä. Lisäksi käsitellään interpolointia ja ekstrapolointia. Lopussa on alkuperäisiä pitkiä tehtäviä. Yksi niistä yhdistää mittaamisen kaasujen tilanyhtälöön. Taitopolku näyttää, miten aineistosta tehdään kuvaaja ja mitä tangentti ja pinta-ala kertovat.",
   "learn": [
     "piirtämään mittausaineistosta kuvaajan ja valitsemaan siihen sopivan sovituksen.",
-    "tulkitsemaan kulmakertoimen, tangentin ja pinta-alan yksiköineen eli kertomaan, mitä ne fysiikassa tarkoittavat.",
+    "tulkitsemaan kulmakertoimen, tangentin ja pinta-alan yksikköineen eli kertomaan, mitä ne fysiikassa tarkoittavat.",
     "arvioimaan tuloksen epävarmuuden ja ilmoittamaan tuloksen perustellulla tarkkuudella."
   ],
   "prior": [
@@ -182,7 +182,7 @@
       "title": "Kaasun paine ja lämpötila",
       "source": "example",
       "figure": "fy3-3/extrapolation-points",
-      "text": "Astia on suljettu ja jäykkä eli sen tilavuus ei muutu. Astian ilmaa lämmitettiin vesihauteessa. Paine mitattiin anturilla viidessä lämpötilassa. Kuvaajassa ovat mittauspisteet, mutta niissä ei ole sovitettua suoraa. Sovita ensin pisteisiin suora vihkoon tai kuvaajaohjelmaan. Lue sitten suoran kulmakerroin ja vakiotermi yksiköineen. Mieti lopuksi, mitä kumpikin kertoo astian kaasusta.",
+      "text": "Astia on suljettu ja jäykkä eli sen tilavuus ei muutu. Astian ilmaa lämmitettiin vesihauteessa. Paine mitattiin anturilla viidessä lämpötilassa. Kuvaajassa ovat mittauspisteet, mutta niissä ei ole sovitettua suoraa. Sovita ensin pisteisiin suora vihkoon tai kuvaajaohjelmaan. Lue sitten suoran kulmakerroin ja vakiotermi yksikköineen. Mieti lopuksi, mitä kumpikin kertoo astian kaasusta.",
       "question": {
         "type": "numeric",
         "prompt": "Jatka sovitettua suoraa mitatun alueen ulkopuolelle. Missä lämpötilassa suora leikkaa vaaka-akselin? Toisin sanoen: missä lämpötilassa paine olisi mallin mukaan nolla? Vastaa celsiusasteina.",

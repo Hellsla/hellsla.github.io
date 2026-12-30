@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Work from a graph",
+ "variantit": {
+  "tyo": {
+   "tilanne": {
+    "kelkka": "A sledge is pulled with a force along the motion, shown in the graph. The sledge travels $s={{x}}\\,\\text{m}$ from the start.",
+    "laatikko": "A box is pushed with a force along the motion, shown in the graph. The box moves $s={{x}}\\,\\text{m}$ from the start.",
+    "reki": "A sleigh is pulled with a force along the motion, shown in the graph. The sleigh moves $s={{x}}\\,\\text{m}$ from the start."
+   },
+   "kysymys": "How much work does the force do over this distance? Give the answer in joules.",
+   "ratkaisu": [
+    "**Given and asked.** From the graph $F_1=25\\,\\text{N}$ from $0$ to $6\\,\\text{m}$ and $F_2=10\\,\\text{N}$ after that. The distance is $s={{x}}\\,\\text{m}$. Asked: the work $W$.",
+    "**Principle.** Work is the area under the $(s,F)$ graph. The force changes, so the area is two rectangles.",
+    "**Equation.** $W=F_1 s_1+F_2(s-s_1)$, where $s_1=6\\,\\text{m}$.",
+    "**Conversions.** None: forces are in newtons and distances in metres.",
+    "**Substitution.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$",
+    "**Answer.** $W\\approx {{a}}\\,\\text{J}$ (three significant figures).",
+    "**Check.** The work is more than the first part's $150\\,\\text{J}$ but less than a $25\\,\\text{N}$ force would do over the whole distance."
+   ],
+   "kuva_alt": "Graph of the force F against the distance s: the force is 25 newtons from 0 to 6 metres and 10 newtons from 6 to 10 metres."
+  },
+  "matka": {
+   "tilanne": {
+    "kelkka": "A sledge is pulled with a force along the motion, shown in the graph. Since the start the force has done work $W={{W}}\\,\\text{J}$.",
+    "laatikko": "A box is pushed with a force along the motion, shown in the graph. Since the start the force has done work $W={{W}}\\,\\text{J}$.",
+    "reki": "A sleigh is pulled with a force along the motion, shown in the graph. Since the start the force has done work $W={{W}}\\,\\text{J}$."
+   },
+   "kysymys": "How far has it travelled? Give the answer in metres.",
+   "ratkaisu": [
+    "**Given and asked.** From the graph $F_1=25\\,\\text{N}$ from $0$ to $6\\,\\text{m}$ and $F_2=10\\,\\text{N}$ after that. The work is $W={{W}}\\,\\text{J}$. Asked: the distance $s$.",
+    "**Principle.** Work is the area under the graph. The first part does $150\\,\\text{J}$, so the rest of the work is done by the force $F_2$.",
+    "**Equation.** $W=F_1 s_1+F_2(s-s_1)$, so $s=s_1+\\dfrac{W-F_1 s_1}{F_2}$.",
+    "**Conversions.** None: $\\text{J}/\\text{N}=\\text{m}$.",
+    "**Substitution.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$",
+    "**Answer.** $s\\approx {{a}}\\,\\text{m}$ (three significant figures).",
+    "**Check.** The distance is over $6\\,\\text{m}$ because the work is over $150\\,\\text{J}$, and at most $10\\,\\text{m}$."
+   ],
+   "kuva_alt": "Graph of the force F against the distance s: the force is 25 newtons from 0 to 6 metres and 10 newtons from 6 to 10 metres."
+  }
+ },
+ "virheet": {
+  "alku": "You used the first force over the whole distance. The force changes at $6\\,\\text{m}$, so treat each part separately.",
+  "loppu": "You used the last force over the whole distance. The force is larger at the start, so treat each part separately."
+ }
+}

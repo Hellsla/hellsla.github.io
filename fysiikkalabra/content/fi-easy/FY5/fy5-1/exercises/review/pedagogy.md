@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ef00ff8a2f8f9fa0
-none
+CONTENT-HASH: 6b728bfc12d3e2d8
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+- content/fi-easy/FY5/fy5-1/exercises/exercises.json (fy5-1-L3-01 mistakes) — the sine/cosine mix-up (43,8 Nm) still has no feedback — add a mistakes entry 43.75 asking which side of the triangle is the lever arm.
 
 ## Checked
-- The only change is the Kaava step of the wrench error-analysis task (solutions.md): it now defines d (measured length) and e (distance from the edge to the axis) before r = d - e. This repairs my earlier Polish 1.
-- The definition sits in the same step as the equations, before any number, so a student who could not solve the task can follow r = d - e, M = Fr, M = F(d - e) in order.
-- Sijoitus and Vastaus are unchanged and use the same numbers (0,270 m, 0,030 m, 90 N, 21,6 Nm), so the Kaava, the Sijoitus and the Periaate still agree.
-- Finnish is correct and in plain style: "Olkoon d mitattu pituus ja e matka reunasta akselille."
-- The rest of the set, and the earlier PASS, are unaffected. Text only.
+- Delta only.
+- L2-04 tolerance 0.025 accepts about 230,0–241,8 N: 230,9, 231 and 240 N pass, 230 N does not.
+- The 200 N mistake feedback stays outside the accepted range.
+- The added sentence on reading 500 N with three figures is clear.
+- Door figure description: short sentences, same information, no answer.

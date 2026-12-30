@@ -19,5 +19,12 @@
     "quantity of heat"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampo": "Heat is energy that moves from hotter to colder because of a temperature difference.",
+    "card:fy3-eristetty-systeemi": "No energy moves into an isolated system as heat or work.",
+    "card:fy3-energian-sailyminen": "Energy is conserved: the total energy of an isolated system stays constant.",
+    "card:fy1-tiheys": "The mass of a liquid follows from its density: $m = \\rho V$.",
+    "card:fy2-kilowattitunti": "$1\\,\\text{kWh} = 3.6\\,\\text{MJ}$ when you calculate electrical energy."
+  }
 }

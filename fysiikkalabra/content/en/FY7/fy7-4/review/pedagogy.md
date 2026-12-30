@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: bf4fde7dad987c82
+CONTENT-HASH: 45c699d2610d7a08
 
 ## Blocking
-(none)
+
+None.
 
 ## Polish
-- inquiry.json `koe-1` / `koe-2` "locked" lists `l` while the sim select offers "2.5 cm" and "5.0 cm"; fine, but the conclusion only uses 5.0 cm, so magnet B and 2.5 cm are unused. Optional: one line inviting a comparison (B and l proportionality) would use the controls.
-- lesson.md "Common misconception" is one paragraph of about 115 words with three misconceptions; splitting into three short items would read better on a phone.
+
+- content/en/FY7/fy7-4/lesson.md:19 (figure swing) — the right panel shows three labelled arrows but no hand, and the force points down there but left in the left panel — draw a hand, or use the same directions in both panels.
+- content/en/FY7/fy7-4/inquiry.json:487 (tarkistus-2) — nearly the same numbers as the theory "stop and think" (0.50 m, 4.0 A, 30 degrees) and the same idea as "Find the error" — ask for another quantity, for example the angle or the current.
 
 ## Checked
-- Full review, round 2; only change is the select options in lang/en.json. fy7-4-sim-390.png shows "5.0 cm" and fy7-4-sim-1280.png "5.0 cm" with a decimal point; the readout line "l = 5.0 cm" agrees; no decimal comma on the English sim.
-- Learning path: hook, optional recall of the wire field, two predictions that the current-balance experiments can refute (each option's feedback cites model values and repairs its misconception), conclusion with the force and B calculation.
-- Experiments vary one quantity with the others locked; the zero reading is recorded first, so the prediction can be refuted.
-- Simulation has few controls with usage, model and calculation text behind closed boxes; the lead text is short.
-- Theory has six figures placed after their paragraphs; the worked example has seven stages, each with one step; the solutions follow the seven-part model.
-- Find-the-error, transfer task (jump leads) with three hints and mistake feedback, three checks and a two-question exit ticket test the core ideas.
-- Workload fits one lesson; optional items keep the core path short.
-- Exercises are not judged here (reviewed apart).
+
+- Current balance: predictions on current, direction and angle are refutable in experiments 1 and 2; B determined from the readings.
+- Field, current and force directions in figures and simulation are consistent with the text.
+- Motor, loudspeaker and parallel wires each have a legible figure; example staged.
+- Jump-lead transfer task has hints, common-mistake feedback and a complete solution.
+- Exit ticket tests F = IlB and direction. Exercises not judged.

@@ -18,5 +18,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sahkokentta": "In a uniform field the force $F = qE$ is the same everywhere, and $E = U : d$.",
+    "fy6-5": "Potential is a point's voltage relative to zero; voltage is a potential difference.",
+    "card:fy4-painon-potentiaalienergia": "When a body falls, its gravitational potential energy $mgh$ decreases.",
+    "card:fy4-mekaanisen-energian-sailyminen": "If only the field force does work, $E_\\text{p} + \\tfrac{1}{2}mv^2$ is conserved.",
+    "math:potenssit": "Speed is solved with a square root from an equation containing $v^2$."
+  }
 }

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f727f415cfbce5e0
-SCOPE: delta added-exercise from 7d6056c4e601e793 base 16be6589b711
+CONTENT-HASH: eb9766ae48eaa590
 
 ## Blocking
+None.
 
 ## Polish
+- solutions.md:283 — "Luku on järkevä" (number) and "tämän luvun mukaan" (chapter) use the same word in two meanings in one sentence — "Tulos on järkevä: …".
 
 ## Checked
-- Hash f727f415cfbce5e0 at the start and the end (`--exercises --lang fi-easy`).
-- Delta only: fy2-2-L1-12 (new) in exercises.json, solutions.md and answers.py.
-- Recomputed in one script: 2000 kcal · 1000 · 4,1868 J = 8,37·10^6 J, so the order of magnitude is 10^7 J. The 1800 and 2500 kcal extremes give 7,5·10^6 and 1,05·10^7 J, also 10^7.
-- Distractors: kcal read as cal gives 8,4·10^3 J → 10^4; kcal read as kJ gives 2,0·10^6 J → 10^6; kilo read as mega without 4,19 gives 2,0·10^9 J → 10^9. Exactly one option is correct, and each feedback is right.
-- 1 cal = 4,1868 J (MAFY) is the same value as in L1-10. The task defines the order of magnitude as the nearest power of ten, so the "kerroin > 3" rule is consistent with it.
-- The Järkevyys comparison with the lesson's "päivän ruoka noin 10 MJ" is consistent. The food energy is presented as energy the body takes from food, not as a heating value (guardrail kept).
+- Delta judged: the L1-09 task text and the changed solution lines.
+- Recomputed: 2,27; 954,5; 5,64; 3194; 1,16 · 10^7 l; 7,3 km; 250,4 kJ/km; 0,89 kg. The ≈ signs are right.
+- Unit comparison: 18 · 3,6 GJ = 64,8 GJ, and 3 200 000 : 64,8 = 49 400, so about 49 000 with two figures.
+- Tea water: 0,25 kg warmed by about 80 °C takes 84 kJ, so the new 80 kJ is right.
+- L1-12: the limit √10 ≈ 3,2 fits the rule in the task (over 3); 1800–2500 kcal gives 7,5–10,5 MJ, always 10^7 J.
+- L1-09: a boiler that produces thermal energy is the right wording; one option is correct.
+- Hash the same at the start and the end.

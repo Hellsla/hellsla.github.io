@@ -36,5 +36,12 @@
       "term": "energia-aukko",
       "explain": "Puolijohteen energiaväli, jolla elektronilla ei ole tiloja. Se määrää LEDin fotonin energian."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-energiataso": "Elektroni putoaa alemmalle tasolle. Energiaero voi lähteä fotonina.",
+    "card:fy6-diodi": "Diodi päästää virtaa vain päästösuuntaan, ei estosuuntaan.",
+    "card:fy6-potentiaaliero": "Jännite $U$ kiihdyttää elektronia. Elektroni saa energian $eU$.",
+    "card:fy1-kulmakerroin": "Kulmakerroin $k$ kertoo, paljonko $y$ muuttuu, kun $x$ kasvaa yhdellä."
+  }
 }

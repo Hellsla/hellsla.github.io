@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1d250e8158d4a046
-SCOPE: delta wording from f57c156658def7ed base 0e8231e
+CONTENT-HASH: ff2de421c4b5ba65
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- content/fi/FY6/fy6-2/exercises/exercises.json (common mistakes of L1-01, L1-02, L1-05, L1-08, L2-01, L2-02) — "Virherajassa on kaksi osaa. Huomioitko kummankin?" does not say which part is missing, although each value is the percentage part alone — "Laskit vain prosenttiosuuden. Lisää siihen numeroiden osuus $n \cdot r$."
 
 ## Checked
-- The bare ΣU = 0 and ΣI = 0 labels are gone from the Kaava rows of L2-04 and L3 (voltage divider with meter); the Periaate text still says the voltages are in the same loop and the currents add, so the principle stays explained.
-- Rows now start from an equation with aligned equals signs; the L2-04 row is less cramped (my earlier polish point is met).
-- Derivation order, numbers, units and answers unchanged; no new trap for the student.
+- Full delta packet read (brief, diff, figure list).
+- New mistake values and texts read against task texts L1-01, L1-02, L1-05, L1-08 and L2-01 to L2-04, L3-02.
+- L2-03 (3,75) and L3-02 (0,16 V) catch early rounding, lie outside the tolerance, and the theory states the rounding rule.
+- L2-04 feedback for 0 V points to where the battery voltage goes without giving the value.
+- L3-03 answer, solution and self-assessment criterion now give the same cause (voltage drop at large current), which the lesson theory states in one sentence.
+- L2-05 rounded error limits (30 mV, 0,2 V) are explained beside the calculator values.
+- Capture opened: level 3 solutions at 1280 px (part 3): L3-02 and the start of L3-03, nothing clipped.
+- Not opened: other captures, including 360/390 px; the four redrawn figures were not looked at (teacher-approved).
+- My earlier polish points outside this diff were not rechecked.

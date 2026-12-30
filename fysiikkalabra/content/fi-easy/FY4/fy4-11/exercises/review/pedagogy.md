@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0d9f6781a76891b9
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 3cec58093328684c base cabadc3e6179
+CONTENT-HASH: 41b0f89202119b91
 
 ## Blocking
 None.
 
 ## Polish
-1. exercises/solutions.md (two-car task, Kaava) — "d ja edellä ajavan pysähtymiskohta yltävät takana ajavan pysähtymiskohtaan" is hard to follow — "Autot eivät törmää, jos takana ajavan pysähtymismatka $s_2$ on enintään $d$ + edellä ajavan pysähtymismatka $s_1$; rajatapauksessa $d + s_1 = s_2$."
-2. exercises/solutions.md (braking-distance task, Kaava) — capital letter mid-sentence: "Lisäksi Jarrutusmatka on" — "Lisäksi jarrutusmatka on kolmion ala".
-3. exercises/solutions.md (L2-10 Kaava/Periaate) — the earlier polish on the 150-word Kaava paragraph still stands; it is now split in two paragraphs, which helps.
+- content/fi-easy/FY4/fy4-11/exercises/solutions.md:241 — "tulolla $2as$" käyttää kaavaa, jota ei sanota — "Nopeuden neliö saadaan kaavasta $v^2 = v_0^2 - 2as$. Siinä $s = 28{,}3\,\text{m}$ on jarrutukseen jäävä matka."
+- content/fi-easy/FY4/fy4-11/exercises/solutions.md:358 — "Kuivalla tiellä se on": sanan "se" viittauskohde on epäselvä — "Kuivalla tiellä kitkakerroin on $\mu_0 = \ldots$".
 
 ## Checked
-- Rewrite only: stopping-distance Kaava steps now begin from v = s/t, ΣF = ma with F = μN and N = mg, I = FΔt = Δp, and the triangle area s_j = ½ v0 t_j with t_j = v0/a, then give the derived formula; no number, answer or id changed.
-- Order basic equations, derived formula, then Sijoitus holds in all tasks I read; the crash task now reaches F = mv0²/(2s) in Kaava, and its Sijoitus (11 253 N) matches.
-- Friction task: Sijoitus first gives s, then a; the calculation is still easy to follow.
-- Graph-slope tasks (k = 1/(2a), kulmakerroin = mΔv): the line before the slope reading derives the quantity the slope stands for.
-- Collision-speed task: the step "stopping from v0 needs v0²/2a, which equals the braked distance plus v²/2a" is explained in words before the formula.
-- Paragraph splits in L2-10 and the Mallivastaus items are line breaks only.
-- Captures not opened: the change is solution wording and formula order; judged from the packet's diff.
-- Hash the same at start and end.
+- L3-04: 14.32 m/s times 3.6 is 51.55 km/h, so the displayed speed now rounds to the stated 52 km/h (14.3 would have given 51).
+- L3-04: the step values (28.3 m; 494 − 289 = 205) and the answer in part c) agree.
+- L1-09: the answer, the reasonableness check and the range comparison now all use about 30 m.
+- L1-09: the answer box (31.46 m, tolerance 5 %) accepts both 30 m and 31.5 m.
+- Delta only (packet diff, previous report, affected files); unchanged content rests on the previous PASS. No captures opened.

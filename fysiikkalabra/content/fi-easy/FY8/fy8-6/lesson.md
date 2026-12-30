@@ -1,6 +1,6 @@
 # LEDin valo ja Planckin vakion mittaaminen
 
-> **Miksi** sininen LED tarvitsee syttyäkseen suuremman jännitteen kuin punainen LED?
+> **Miksi** eriväriset LEDit syttyvät eri jännitteillä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion pöydällä on säädettävä jännitelähde. Siitä lähtee punainen ja musta johto kytkentälevylle. Levyllä on rinnakkain neljä LEDiä samassa syöttöjännitteessä (suojavastukset on jätetty pois kuvasta). Punainen ja keltainen LED loistavat kirkkaasti ja lähettävät valoaan aaltoviivoina. Vihreä LED hehkuu himmeästi. Sininen LED on pimeä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -61,7 +61,7 @@ Koska $E_\text{g} \approx hf = \tfrac{hc}{\lambda}$, energia-aukko on kääntäe
 ```
 
 ### Kynnysjännite
-Kun elektroni kulkee jännitteen $U$ yli, sähkökenttä tekee siihen työn $eU$. Tässä $e$ on alkeisvaraus. Juuri näin määriteltiin elektronivoltti luvussa *Valosähköinen ilmiö ja fotoni*. Elektroni voi synnyttää fotonin, jonka energia on $E_\text{g}$, vain jos se saa jännitelähteeltä vähintään likimain tämän energian. Siksi LED ei pienellä jännitteellä juuri johda virtaa eikä säteile. Virta alkaa kasvaa jyrkästi, kun jännite saavuttaa LEDin **kynnysjännitteen** $U_\text{k}$. Sille pätee $eU_\text{k} \approx E_\text{g} \approx hf$. Sinisen valon fotoni tarvitsee enemmän energiaa kuin punaisen. Siksi sinisen LEDin kynnysjännite on suurempi.
+Kun elektroni kulkee jännitteen $U$ yli, sähkökenttä tekee siihen työn $eU$. Tässä $e$ on alkeisvaraus. Juuri näin määriteltiin elektronivoltti luvussa *Valosähköinen ilmiö ja fotoni*. Elektroni voi synnyttää fotonin, jonka energia on $E_\text{g}$, vain jos se saa jännitelähteeltä vähintään likimain tämän energian. Siksi LED ei pienellä jännitteellä juuri johda virtaa eikä säteile. Kynnys ei ole tarkka raja. Jo hieman sen alapuolella kulkee pieni virta, ja LED voi hehkua heikosti. Virta alkaa kasvaa jyrkästi, kun jännite saavuttaa LEDin **kynnysjännitteen** $U_\text{k}$. Sille pätee $eU_\text{k} \approx E_\text{g} \approx hf$. Sinisen valon fotoni tarvitsee enemmän energiaa kuin punaisen. Siksi sinisen LEDin kynnysjännite on suurempi.
 
 Kun jännite on suurempi kuin kynnysjännite, virta kasvaa. Silloin LEDin läpi kulkee sekunnissa enemmän elektroneja ja syntyy enemmän fotoneja. Yksittäisen fotonin energia ei kuitenkaan kasva, koska energia-aukko määrää sen. Ylimääräinen energia muuttuu LEDissä sisäenergiaksi, joka siirtyy lämpönä ympäristöön. LEDin väri pysyy siis samana, kun jännite kasvaa. Vain valon kirkkaus kasvaa.
 
@@ -205,11 +205,11 @@ Yksinkertaistetussa mallissa $eU_\text{k} \approx hf$. Siksi kynnysjännite on l
 ```latex
 U_\text{k} \approx \frac{h}{e}\,f
 ```
-Piirretään usean eri värisen LEDin kynnysjännitteet kuvaajaksi $(f, U_\text{k})$. Pisteet ovat likimain suoralla. Mallin mukaan suoran kulmakerroin on noin $\tfrac{h}{e}$. Planckin vakiota arvioidaan kulmakertoimesta:
+Piirretään usean erivärisen LEDin kynnysjännitteet kuvaajaksi $(f, U_\text{k})$. Pisteet ovat likimain suoralla. Mallin mukaan suoran kulmakerroin on noin $\tfrac{h}{e}$. Planckin vakiota arvioidaan kulmakertoimesta:
 ```latex
 h \approx ek
 ```
-Tässä $k$ on sovitetun suoran kulmakerroin ($\tfrac{\text{V}}{\text{Hz}} = \text{V}\,\text{s}$) ja $e$ on alkeisvaraus. Yksiköt sopivat yhteen: $\text{C} \cdot \text{V}\,\text{s} = \text{J}\,\text{s}$. Kulmakerroin luetaan sovitetulta suoralta, ei kahdesta mittauspisteestä. Graphical Analysis Prossa suora sovitetaan valinnoilla **Käyrän sovitus** ja **Lineaarinen**. Tulosruudun $m$ on kulmakerroin.
+Tässä $k$ on sovitetun suoran kulmakerroin ($\tfrac{\text{V}}{\text{Hz}} = \text{V}\,\text{s}$) ja $e$ on alkeisvaraus. Yksiköt sopivat yhteen: $\text{C} \cdot \text{V}\,\text{s} = \text{J}\,\text{s}$. Kulmakerroin luetaan sovitetulta suoralta, ei kahdesta mittauspisteestä. Graphical Analysis Pro -⁠ohjelmassa suora sovitetaan valinnoilla **Käyrän sovitus** ja **Lineaarinen**. Tulosruudun $m$ on kulmakerroin.
 
 ```pysahdy
 Kuvaajaan $(f, U_\text{k})$ sovitetun suoran kulmakerroin on $4{,}2 \cdot 10^{-15}\,\text{V}\,\text{s}$. Mikä arvo saadaan Planckin vakiolle?
@@ -270,7 +270,7 @@ $h \approx ek = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 4{,}2 \cdot 10^{-15}\,\te
   <foreignObject x="60" y="327.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="452" y="307.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
   <foreignObject x="80" y="7.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{k}\ (\text{V})$</div></foreignObject>
-  <polyline points="106.5,313.5 267.5,197" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+  <polyline points="90,325.5 267.5,197" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
   <polyline points="267.5,197 416,89.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="296" y1="176.5" x2="379" y2="176.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="379" y1="176.5" x2="379" y2="116.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
@@ -290,7 +290,7 @@ Oikeissa mittauksissa pisteet eivät yleensä ole täsmälleen samalla suoralla,
 Todellisessa mittauksessa kynnysjännite on menetelmällä määritetty likiarvo. Se ei ole tarkalleen $\tfrac{hf}{e}$. Siihen vaikuttavat LEDin rakenne ja materiaali, lämpötila, valittu virta-alue ja se, mihin kohtaan suora sovitetaan. Lisäksi elektronit saavat hieman energiaa lämpöliikkeestä. Tämän luvun aineistoissa ero on noin $0{,}1\,\text{V}$. Se ei kuitenkaan ole yleispätevä arvo, eikä se ole välttämättä sama kaikilla LEDeillä. Jos ero olisi kaikille LEDeille sama, se vain siirtäisi suoraa. Ero vaihtelee LEDistä toiseen. Siksi kokeellinen kulmakerroin voi poiketa arvosta $\tfrac{h}{e}$. Mittaus antaa Planckin vakiolle arvion, jolla on epävarmuutensa. Siksi Planckin vakio määritetään monen LEDin suorasta eikä yhdestä LEDistä. Epävarmuutta tuo myös LEDin spektrin leveys: huipun aallonpituus tunnetaan vain muutaman nanometrin tarkkuudella.
 
 ## Esimerkki
-Ryhmä mittasi viiden eri värisen LEDin kynnysjännitteet. Ryhmä sovitti pisteisiin $(f, U_\text{k})$ suoran. Sovitettu suora kulkee pisteiden $(4{,}50 \cdot 10^{14}\,\text{Hz};\ 1{,}74\,\text{V})$ ja $(7{,}50 \cdot 10^{14}\,\text{Hz};\ 2{,}96\,\text{V})$ kautta. Alkeisvaraus on $e = 1{,}602 \cdot 10^{-19}\,\text{C}$. Minkä arvon ryhmä sai Planckin vakiolle?
+Ryhmä mittasi viiden erivärisen LEDin kynnysjännitteet. Ryhmä sovitti pisteisiin $(f, U_\text{k})$ suoran. Sovitettu suora kulkee pisteiden $(4{,}50 \cdot 10^{14}\,\text{Hz};\ 1{,}74\,\text{V})$ ja $(7{,}50 \cdot 10^{14}\,\text{Hz};\ 2{,}96\,\text{V})$ kautta. Alkeisvaraus on $e = 1{,}602 \cdot 10^{-19}\,\text{C}$. Minkä arvon ryhmä sai Planckin vakiolle?
 
 <!-- vaihe -->
 
@@ -320,17 +320,17 @@ h = ek = \frac{e\,(U_2 - U_1)}{f_2 - f_1}
 \begin{aligned}
 &h = \frac{e\,(U_2 - U_1)}{f_2 - f_1} \\
 &= \frac{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}22\,\text{V}}{3{,}00 \cdot 10^{14}\,\tfrac{1}{\text{s}}} \\
-&= 6{,}515 \cdot 10^{-34}\,\text{J}\,\text{s}
+&= 6{,}5148 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Tulos.** Ryhmän arvo Planckin vakiolle on $h = 6{,}52 \cdot 10^{-34}\,\text{J}\,\text{s}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla. Jännitteiden erotuksessa $1{,}22\,\text{V}$ ja taajuuksien erotuksessa $3{,}00 \cdot 10^{14}\,\text{Hz}$ on nimittäin kolme merkitsevää numeroa.
+**Tulos.** Ryhmän arvo Planckin vakiolle on $h = 6{,}51 \cdot 10^{-34}\,\text{J}\,\text{s}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla. Jännitteiden erotuksessa $1{,}22\,\text{V}$ ja taajuuksien erotuksessa $3{,}00 \cdot 10^{14}\,\text{Hz}$ on nimittäin kolme merkitsevää numeroa.
 
 <!-- vaihe -->
 
-**Järkevyys.** Planckin vakion hyväksytty arvo on $6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$. Ryhmän tulos poikkeaa siitä $(6{,}515 - 6{,}626) : 6{,}626 \approx -1{,}7\,\%$. Ero on pieni, kun kynnysjännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella. Arvio pyöreillä luvuilla: $1{,}2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, ja $1{,}6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6{,}4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+**Järkevyys.** Planckin vakion hyväksytty arvo on $6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$. Ryhmän tulos poikkeaa siitä $(6{,}5148 - 6{,}626) : 6{,}626 \approx -1{,}7\,\%$. Ero on pieni, kun kynnysjännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella. Arvio pyöreillä luvuilla: $1{,}2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, ja $1{,}6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6{,}4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että LEDin valo muuttuu sinisemmäksi, kun jännitettä kasvatetaan. Ajatellaan, että elektronit saavat silloin enemmän energiaa. Fotonin energian määrää kuitenkin puolijohteen energia-aukko, ei jännite. Kynnysjännitettä suurempi jännite kasvattaa virtaa. Silloin fotoneja syntyy enemmän ja LED loistaa kirkkaammin. Jokaisen fotonin energia on kuitenkin yhä likimain $E_\text{g}$. Ylimääräinen energia lämmittää LEDiä. Punaisesta LEDistä ei siksi saa sinistä valoa millään jännitteellä. Liian suuri virta vain rikkoo LEDin.
@@ -339,7 +339,7 @@ Toinen virhe on luulla, että mittaus on epäonnistunut, jos kuvaajan $(f, U_\te
 
 ## Tiivistelmä
 - LEDissä elektroni putoaa puolijohteen johtavuusvyöstä valenssivyön aukkoon. Se synnyttää yhden fotonin, jonka energia on likimain energia-aukon suuruinen: $hf \approx E_\text{g}$.
-- LED alkaa johtaa ja säteillä, kun jännite saavuttaa kynnysjännitteen: $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. Lyhyemmän aallonpituuden LED tarvitsee suuremman kynnysjännitteen.
+- LEDin virta ja valo kasvavat jyrkästi, kun jännite saavuttaa kynnysjännitteen (raja ei ole tarkka): $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. Lyhyemmän aallonpituuden LED tarvitsee suuremman kynnysjännitteen.
 - Kynnysjännite saadaan jatkamalla $(U, I)$-kuvaajan suora osa jänniteakselille.
 - Mallissa kuvaajan $(f, U_\text{k})$ kulmakerroin on noin $\tfrac{h}{e}$. Planckin vakiota arvioidaan kulmakertoimesta: $h \approx ek$. Suoran ei tarvitse kulkea origon kautta, ja kokeellinen kulmakerroin voi poiketa arvosta $\tfrac{h}{e}$.
 - Hehkulampun spektri on jatkuva, LEDin spektri on kapea kaista ja laserdiodin spektri on hyvin kapea viiva.

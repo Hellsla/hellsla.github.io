@@ -15,7 +15,7 @@ a["fy7-1-L1-03"] = math.hypot(14, 48)                    # B_h 14 µT north, mag
 # L1-05 (words): a compass on the axis beside the N pole: the needle's N end points away from the magnet
 # Level 2: two steps, a conversion or a rearrangement
 a["fy7-1-L2-01"] = math.degrees(math.atan2(25, 14))      # magnet 25 µT east, B_h 14 µT north: θ = 60,8° east of north
-a["fy7-1-L2-02"] = math.sqrt(12**2 + 5.0**2 + 48**2)     # phone magnetometer (12; −5,0; −48) µT: B = 49,7 µT
+a["fy7-1-L2-02"] = math.sqrt(12**2 + 18**2 + 48**2)     # phone magnetometer (12; −18; −48) µT: B = 52,65 µT -> 53 µT (without B_y 49,5 µT)
 a["fy7-1-L2-03"] = 52 / math.sin(rad(77))                # Rovaniemi B_v = 52 µT, I = 77°: B = B_v / sin I = 53,4 µT
 a["fy7-1-L2-04"] = math.tan(rad(60)) / math.tan(rad(10)) # B_m = B_h tan θ at 10 cm (60°) and 20 cm (10°): ratio 9,82
 # Level 3: reasoning, two ideas or an unfamiliar context
@@ -31,8 +31,8 @@ a["fy7-1-L1-08"] = 53 * math.sin(rad(76))                # Oulu B = 53 µT, I = 
 # L2-05: B_m = B_h tan θ at r = 12 cm (θ = 46°, B_h = 14 µT): 14,5 µT; B_m r³ is roughly constant, not B_m r
 B_h = 14
 a["fy7-1-L2-05"] = B_h * math.tan(rad(46))
-# L2-06: magnetometer at the desk (31; 14; −62) µT: B = sqrt(Bx² + By² + Bz²) = 70,7 µT, ≈ 20 µT above Earth's 50 µT: iron nearby
-a["fy7-1-L2-06"] = math.sqrt(31**2 + 14**2 + 62**2)
+# L2-06: magnetometer at the desk (31; 28; −62) µT: B = sqrt(Bx² + By² + Bz²) = 74,8 µT, ≈ 25 µT above Earth's 50 µT: iron nearby
+a["fy7-1-L2-06"] = math.sqrt(31**2 + 28**2 + 62**2)
 # L2-07 (error analysis): the student inverted the ratio; correct θ = atan(B_m / B_h) = atan(30/14) = 65,0°
 a["fy7-1-L2-07"] = math.degrees(math.atan(30 / 14))
 # L3-04: B_h = B cos I at Helsinki (53; 74°), Oulu (53; 76°), Utsjoki (52; 78°); magnet 20 µT east: θ = atan(20 / B_h), Utsjoki 61,6°

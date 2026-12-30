@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Värähtelijän paikka hetkellä t",
+ "variantit": {
+  "sini": {
+   "tilanne": {
+    "*": "Kappale värähtelee edestakaisin. Amplitudi (suurin poikkeama) on ${{A}}\\,\\text{cm}$. Jaksonaika on ${{T}}\\,\\text{s}$. Hetkellä $t=0$ kappale on keskikohdassa (tasapainoasemassa) ja liikkuu positiiviseen suuntaan."
+   },
+   "kysymys": "Kuinka kaukana keskikohdasta kappale on hetkellä $t={{t}}\\,\\text{s}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $A={{A}}\\,\\text{cm}$, $T={{T}}\\,\\text{s}$, $t={{t}}\\,\\text{s}$. Kysytty: poikkeama $x$",
+    "**Periaate.** Liike alkaa keskikohdasta. Silloin paikan kuvaaja ajan funktiona on sinikäyrä.",
+    "**Kaava.** $x=A\\sin\\left(\\dfrac{2\\pi t}{T}\\right)$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Laita laskin radiaanitilaan.",
+    "**Laskeminen.** $x={{A}}\\,\\text{cm}\\cdot\\sin\\left(\\dfrac{2\\pi\\cdot{{t}}\\,\\text{s}}{ {{T}}\\,\\text{s} }\\right)$",
+    "**Vastaus.** $x={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Poikkeama ei voi olla suurempi kuin amplitudi."
+   ]
+  }
+ },
+ "virheet": {
+  "asteet": "Laskin on astetilassa. Kulma $\\dfrac{2\\pi t}{T}$ on radiaaneina.",
+  "ilman-kaksipii": "Sinin sisällä on $\\dfrac{2\\pi t}{T}$, ei pelkkä $\\dfrac{t}{T}$."
+ }
+}

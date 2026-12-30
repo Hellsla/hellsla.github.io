@@ -127,5 +127,24 @@
     "expected": 1,
     "tol": 0,
     "note": "changing a control resets the run and clears the measured values"
+  },
+  {
+    "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],12.5); I(R[1],0); I(L[0],'800'); I(L[1],'suora'); I(L[2],'3'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.dEm : null), 4500))",
+    "expected": 0,
+    "tol": 0.5,
+    "note": "straight 45° track, no resistance, 800 kg from 12,5 m: the mechanical energy is conserved to 0,5 J, the bends add no error"
+  },
+  {
+    "expr": "window.simState.h2",
+    "expected": 12.5,
+    "tol": 1e-05,
+    "note": "and the car rises exactly to the start height"
+  },
+  {
+    "expr": "JSON.stringify(window.simState.energiavarit)==='[[232,89,12],[43,138,62],[73,80,87]]' ? 1 : 0",
+    "expected": 1,
+    "tol": 0,
+    "note": "one colour per energy (B 1039): E_k orange, E_p green, E_mek grey"
   }
 ]

@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1a68fec8b98d05e5
-Mode: delta
+CONTENT-HASH: 395527065e03dcdc
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] fy3-3 L2 thermometer-calibration Kaava: the sentence "jossa n = 5; korjattu lämpötila ..." sits under the block; fine, optional to keep the definitions inside the block.
+- [Minor] figures.json (lesson), description of fy3-3/extrapolation-points: "−150 °C:een" — write "−150 °C:seen", as the Finnish source does.
 
 ## Checked
-- Delta: the Kaava step as aligned multi-row blocks. Captures are newer than solutions.md and match the hash.
-- Opened at 1280 px, solutions open: fy3-3-open-exercises-L2-1280-4, L3-1280-3.
-- Judged: the Δθ_i / Δθ_ka block and the E2/E1 = T2/T1 = 1/2 block: rows aligned at `=`, nothing clipped, Sijoitus and Vastaus below unaffected.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L1-05 answer; L1-10 whole card; L2-08 graph-reading paragraph.
+- Exercise figures at 390 px: L2-03, L2-08 point graphs (axis at −150 °C as the text says).
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

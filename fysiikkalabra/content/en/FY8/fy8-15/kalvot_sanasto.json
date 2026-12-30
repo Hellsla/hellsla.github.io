@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["quark"], ["lepton"], ["fundamental-interaction"]],
+    "arvoitus": [["neutron"], ["proton"], ["quark"]],
+    "perushiukkaset": [["elementary-particle", "left1"], ["standard-model", "left3"], ["quark", "left1"]],
+    "varaukset": [["quark"]],
+    "taulukko": [["quark", "left1"], ["lepton", "left1"], ["elementary-particle", "left1"]],
+    "hadronit": [["baryon", "left1"], ["meson", "left2"], ["hadron", "left3"], ["quark"]],
+    "antihiukkaset": [["antiparticle", "left1"], ["annihilation", "left2"], ["pair-production", "left3"]],
+    "vuorovaikutukset": [["gluon", "a"], ["weak-interaction", "c"], ["mediator", "left5"]],
+    "sailymislait": [["baryon-number", "left2"], ["lepton-number", "left2"]],
+    "reaktiot": [["baryon-number"], ["lepton-number"]],
+    "hajoaminen": [["mass", "left3"], ["reaction-energy", "q"]],
+    "protoni": [["baryon-number"], ["proton"], ["neutron", "n"], ["baryon", "p"]],
+    "esim": [["neutron"], ["antineutrino"]],
+    "ratk": [["reaction-energy", "left6"], ["kinetic-energy", "left9"]],
+    "beeta": [["quark"], ["weak-interaction", "left4"]],
+    "massa": [["proton"], ["quark"], ["higgs-field", "left4"]]
+  }
+}

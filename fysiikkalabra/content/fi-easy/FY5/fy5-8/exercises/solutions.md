@@ -75,7 +75,7 @@
 **Periaate:** Jousen potentiaalienergia riippuu venymästä lepopituudesta, ei venymän muutoksesta. Energian kasvu on loppuenergian ja alkuenergian erotus. Kuvaajassa se on kahden kolmion pinta-alojen erotus.
 **Kaava:** $$\begin{aligned} \Delta E_\text{p} &= E_\text{p2} - E_\text{p1} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ \Delta E_\text{p} &= \tfrac{1}{2}kx_2^2 - \tfrac{1}{2}kx_1^2 \\ &= \tfrac{1}{2}k\left(x_2^2 - x_1^2\right) \end{aligned}$$
 **Muunnokset:** $x_1 = 3{,}0\,\text{cm} = 0{,}030\,\text{m}$ ja $x_2 = 9{,}0\,\text{cm} = 0{,}090\,\text{m}$
-**Sijoitus:** $\Delta E_\text{p} = \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}}\cdot\left((0{,}090\,\text{m})^2 - (0{,}030\,\text{m})^2\right) = 75\,\tfrac{\text{N}}{\text{m}}\cdot 0{,}0072\,\text{m}^2 = 0{,}54\,\text{J}$
+**Sijoitus:** $$\begin{aligned} \Delta E_\text{p} &= \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}} \\ &\quad \cdot\left((0{,}090\,\text{m})^2 - (0{,}030\,\text{m})^2\right) \\ &= 75\,\tfrac{\text{N}}{\text{m}}\cdot 0{,}0072\,\text{m}^2 \\ &= 0{,}54\,\text{J} \end{aligned}$$
 **Vastaus:** $0{,}54\,\text{J}$, kaksi merkitsevää numeroa kuten venymissä.
 **Järkevyys:** Alussa energia on $0{,}0675\,\text{J}$ ja lopussa $0{,}6075\,\text{J}$. Loppuenergia on yhdeksänkertainen, koska venymä kolminkertaistui. Jos laskisi $\tfrac{1}{2}k(\Delta x)^2$, tulos olisi vain $0{,}27\,\text{J}$. Se on liian vähän, koska viimeiset senttimetrit venytetään jo suurella voimalla.
 
@@ -172,7 +172,7 @@ Neljään ensimmäiseen pisteeseen sovitettu suora, joka kulkee origon kautta, a
 **Kaava:** $k = \dfrac{\Delta F_\text{v}}{\Delta x}$
 **Muunnokset:** $F_\text{v} = mg$, esimerkiksi $300\,\text{g} = 0{,}300\,\text{kg}$. Venymä $x = 12{,}1\,\text{cm} = 0{,}121\,\text{m}$.
 **Sijoitus:** $k = \dfrac{2{,}44\,\text{N} - 1{,}22\,\text{N}}{0{,}100\,\text{m} - 0{,}050\,\text{m}} = \dfrac{1{,}22\,\text{N}}{0{,}050\,\text{m}} = 24{,}4\,\text{N/m}$
-**Vastaus:** a) Pisteet $100\,\text{g}$–$400\,\text{g}$ ovat lineaarisella alueella. Piste $500\,\text{g}$ ei ole. b) $24{,}4\,\text{N/m}$, kolme merkitsevää numeroa kuten voimissa $F_\text{v}$. Mittauspisteet hajoavat suoran ympärillä noin $\pm 2\,\%$, joten tulos $24\,\text{N/m}$ kelpaa myös.
+**Vastaus:** a) Pisteet $100\,\text{g}$–$400\,\text{g}$ ovat lineaarisella alueella. Piste $500\,\text{g}$ ei ole. b) $24\,\text{N/m}$. Vastauksessa on kaksi merkitsevää numeroa. Pienimmissä venymissä $4{,}1\,\text{cm}$ ja $7{,}9\,\text{cm}$ on kaksi numeroa. Lisäksi mittauspisteet hajoavat suoran ympärillä noin $\pm 2\,\%$.
 **Järkevyys:** Yksittäinen piste $300\,\text{g}$ antaa
 ```latex
 \dfrac{2{,}943\,\text{N}}{0{,}121\,\text{m}} = 24{,}3\,\text{N/m}
@@ -203,7 +203,7 @@ Tulos on lähellä sovitetun suoran arvoa. Suuruusluokka on tavallinen laborator
 **Annettu:** venymät $x$ ja voimat $F_\text{v}$ taulukosta, mittauksen alku $(0;\ 0)$, askel $\Delta x = 3{,}0\,\text{cm} = 0{,}030\,\text{m}$
 **Kysytty:** a) onko $\tfrac{F_\text{v}}{x}$ vakio, b) venyttävän voiman tekemä työ $W$ venymällä $12\,\text{cm}$ yksikössä $\text{J}$, c) vertailu kaavaan $\tfrac{1}{2}kx^2$
 **Periaate:** Harmonisen voiman $F_\text{v} = kx$ mukaan osamäärä $\tfrac{F_\text{v}}{x} = k$ olisi vakio. Nauhaa venyttävän voiman tekemä työ on $(x, F_\text{v})$-kuvaajan ja $x$-akselin väliin jäävä pinta-ala. Sen voi laskea myös silloin, kun kuvaaja ei ole suora. Kuminauha ei palauta koko työtä (hystereesi). Siksi ala on yläraja nauhan palautuvalle energialle. Ala jaetaan puolisuunnikkaisiin.
-**Kuvaajan lukeminen:** Osamäärät $\tfrac{F_\text{v}}{x}$ venymillä $3{,}0$, $6{,}0$, $9{,}0$ ja $12{,}0\,\text{cm}$ ovat $50\,\text{N/m}$, $37\,\text{N/m}$, $31\,\text{N/m}$ ja $33\,\text{N/m}$. Ne eivät ole vakioita: suurin ja pienin eroavat yli $40\,\%$. Mittausepävarmuus ei selitä näin suurta eroa. Kuminauha ei noudata harmonista voimaa, eikä sillä ole yhtä jousivakiota.
+**Kuvaajan lukeminen:** Osamäärät $\tfrac{F_\text{v}}{x}$ venymillä $3{,}0$, $6{,}0$, $9{,}0$ ja $12{,}0\,\text{cm}$ ovat $50\,\text{N/m}$, $37\,\text{N/m}$, $31\,\text{N/m}$ ja $33\,\text{N/m}$. Ne eivät ole vakioita: suurin on noin $60\,\%$ suurempi kuin pienin. Mittausepävarmuus ei selitä näin suurta eroa. Kuminauha ei noudata harmonista voimaa, eikä sillä ole yhtä jousivakiota.
 **Kaava:** $W_i = \Delta x\cdot\dfrac{F_{i} + F_{i+1}}{2}$ ja $W = \sum W_i$
 **Muunnokset:** $\Delta x = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$
 **Sijoitus:** $W_1 = 0{,}030\,\text{m}\cdot\tfrac{0 + 1{,}5}{2}\,\text{N} = 0{,}0225\,\text{J}$. Kaikki puolisuunnikkaat ovat
@@ -235,16 +235,16 @@ E_\text{p} &= \tfrac{1}{2}kx^2 \\
 ```latex
 \dfrac{0{,}255\,\text{J}}{0{,}12\,\text{m}} = 2{,}1\,\text{N}
 ```
-Se on noin puolet loppuvoimasta $4{,}0\,\text{N}$, kuten kuvaajan alle jäävän alan pitääkin olla.
+Se on lähellä puolta loppuvoimasta $4{,}0\,\text{N}$. Työ $0{,}255\,\text{J}$ on hieman suurempi kuin kolmion $\tfrac{1}{2}\cdot 4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}24\,\text{J}$ ja selvästi pienempi kuin suorakulmion $4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}48\,\text{J}$, kuten pitääkin, kun kuvaaja kulkee pääosin näiden välissä.
 
 ## fy5-8-L3-05
 **Annettu:** vetomatka $x$ ja vetovoima $F_\text{v}$ taulukosta (viimeinen piste $0{,}50\,\text{m}$, $151\,\text{N}$), nuolen massa $m = 25\,\text{g}$, lähtönopeus $v = 47{,}0\,\text{m/s}$
 **Kysytty:** a) jousivakio $k$ ja varastoitunut energia $E_\text{p}$, b) nuolen liike-energia $E_\text{k}$ ja c) hyötysuhde $\eta = \tfrac{E_\text{k}}{E_\text{p}}$ prosentteina
-**Periaate:** Jousipyssy noudattaa mitatulla alueella harmonista voimaa. Sen jousivakio on $(x, F_\text{v})$-kuvaajan sovitetun suoran kulmakerroin. Varastoitunut energia on kolmion pinta-ala $\tfrac{1}{2}kx^2$. Nuoli lähtee levosta, joten sen liike-energia lähdössä on $\tfrac{1}{2}mv^2$. Jos energia säilyisi, sen pitäisi olla yhtä suuri kuin varastoitunut energia. Erotus on häviö.
-**Kuvaajan lukeminen:** Pisteet ovat lähellä suoraa, joka kulkee origon ja pisteen $(0{,}50\,\text{m};\ 151\,\text{N})$ kautta. Osamäärät $\tfrac{F_\text{v}}{x}$ ovat $295$, $307$, $303$ ja $302\,\text{N/m}$. Ne ovat likimain vakiot, joten harmoninen voima kelpaa. Kulmakerroin luetaan sovitetun suoran kahdesta pisteestä: origosta ja pisteestä $(0{,}50\,\text{m};\ 151\,\text{N})$.
+**Periaate:** Jousipyssy noudattaa mitatulla alueella harmonista voimaa. Sen jousivakio on $(x, F_\text{v})$-kuvaajan sovitetun suoran kulmakerroin. Varastoitunut energia on kolmion pinta-ala $\tfrac{1}{2}kx^2$. Nuoli lähtee levosta, joten sen liike-energia lähdössä on $\tfrac{1}{2}mv^2$. Jos kaikki varastoitunut energia muuttuisi nuolen liike-energiaksi, liike-energia olisi yhtä suuri kuin varastoitunut energia. Erotus on häviö.
+**Kuvaajan lukeminen:** Pisteet ovat lähellä suoraa, joka kulkee origon ja pisteen $(0{,}50\,\text{m};\ 151\,\text{N})$ kautta. Osamäärät $\tfrac{F_\text{v}}{x}$ ovat $295$, $307$, $303$ ja $302\,\text{N/m}$. Ne ovat likimain vakiot, joten harmoninen voima kelpaa. Kulmakerroin luetaan kahdesta sovitetun suoran pisteestä: origosta ja kohdasta $(0{,}25\,\text{m};\ 75{,}5\,\text{N})$. Jälkimmäinen ei ole mittauspiste.
 **Kaava:** $$\begin{aligned} F_\text{v} &= kx \\ k &= \dfrac{F_\text{v}}{x} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ E_\text{k} &= \tfrac{1}{2}mv^2 \\ \eta &= \dfrac{E_\text{k}}{E_\text{p}} \end{aligned}$$
 **Muunnokset:** $x = 50\,\text{cm} = 50 \cdot 0{,}01\,\text{m} = 0{,}50\,\text{m}$ ja $m = 25\,\text{g} = 25 \cdot 0{,}001\,\text{kg} = 0{,}025\,\text{kg}$
-**Sijoitus:** $k = \dfrac{151\,\text{N}}{0{,}50\,\text{m}} = 302\,\text{N/m}$. Energia on
+**Sijoitus:** $k = \dfrac{75{,}5\,\text{N}}{0{,}25\,\text{m}} = 302\,\text{N/m}$. Energia on
 ```latex
 \begin{aligned}
 E_\text{p} &= \tfrac{1}{2}\cdot 302\,\tfrac{\text{N}}{\text{m}}\cdot(0{,}50\,\text{m})^2 \\

@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b501361005d1dd83
+CONTENT-HASH: 8c31135269289253
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none. The Q sentence follows the definition of fusion gain, uses $17.6\ \text{MeV}$ and $\text{D–T}$ in LaTeX with a thin space, and the colon construction is clear. Prior line reads well.
+None.
 
 ## Checked
-- No captures made (no packet for course units; Playwright unavailable). Judged from the source and the diff only, as in fy14-nucleus.
-- Key idea paragraph with the new Q sentence (typography, LaTeX, wording, placement) and the inquiry.json prior line.
-
-## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+- Delta review (diff against origin/main, working tree), not a full review.
+- Changed theory sentence ("fewer particles per cubic metre"). The reaction.js and reactors.js edits are not used on this page.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.

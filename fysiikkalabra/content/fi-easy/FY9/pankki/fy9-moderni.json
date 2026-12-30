@@ -362,7 +362,7 @@
    "mistakes": [
     {
      "value": 3.9756e-19,
-     "feedback": "Ilmoitit energian joulina. Muuta se elektronivoltteiksi jakamalla elektronin varauksella: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
+     "feedback": "Ilmoitit energian jouleina. Muuta se elektronivoltteiksi jakamalla elektronin varauksella: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
     },
     {
      "value": 0.00248165,
@@ -397,7 +397,7 @@
    "mistakes": [
     {
      "value": 3.6846e-19,
-     "feedback": "Ilmoitit irrotustyön joulina. Kun $h$ annetaan yksikössä $\\text{eV s}$, tulos on suoraan elektronivoltteina."
+     "feedback": "Ilmoitit irrotustyön jouleina. Kun $h$ annetaan yksikössä $\\text{eV s}$, tulos on suoraan elektronivoltteina."
     },
     {
      "value": 6.61773,
@@ -407,7 +407,7 @@
    "ratkaisu": [
     "**Kuvasta:** Suora alkaa vaaka-akselilta taajuudella $f_0 \\approx 5{,}6 \\cdot 10^{14}\\,\\text{Hz}$.",
     "**Periaate:** Rajataajuudella fotonin energia on juuri irrotustyö: $W = hf_0$.",
-    "**Sijoitus:** $W = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5{,}6 \\cdot 10^{14}\\,\\text{Hz} = 2{,}30\\,\\text{eV}$.",
+    "**Sijoitus:** $W = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5{,}6 \\cdot 10^{14}\\,\\text{Hz} = 2{,}32\\,\\text{eV}$.",
     "**Järkevyys:** Alkalimetallien irrotustyö on noin $2 \\ldots 3\\,\\text{eV}$. Tulos sopii tähän."
    ]
   },
@@ -579,7 +579,7 @@
    ],
    "ratkaisu": [
     "**Kuvasta:** Annosnopeus on seinän edessä $80\\,\\mu\\text{Sv/h}$. Se puolittuu arvoon $40\\,\\mu\\text{Sv/h}$ paksuudella $5{,}0\\,\\text{cm}$. Siis $d_{1/2} = 5{,}0\\,\\text{cm}$.",
-    "**Periaate:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{x/d_{1/2}}$. Puoliintumispaksuuksia on $\\dfrac{15\\,\\text{cm}}{5{,}0\\,\\text{cm}} = 3$.",
+    "**Periaate:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{d/d_{1/2}}$. Puoliintumispaksuuksia on $\\dfrac{15\\,\\text{cm}}{5{,}0\\,\\text{cm}} = 3$.",
     "**Sijoitus:** $\\dot{H} = 80\\,\\mu\\text{Sv/h} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = 10\\,\\mu\\text{Sv/h}$.",
     "**Järkevyys:** Kuvaajassa arvo $10\\,\\mu\\text{Sv/h}$ on kohdassa $15\\,\\text{cm}$. Käyrä laskee $80 \\to 40 \\to 20 \\to 10$ viiden senttimetrin välein."
    ]
@@ -701,7 +701,7 @@
    ],
    "figure": "fy8-6/ryhma",
    "nimi": "Planckin vakio LEDeistä",
-   "kysymys": "Ryhmä mittasi eri värisillä LEDeillä kynnysjännitteen $U_\\text{k}$ valon taajuuden $f$ funktiona. Kuvassa ovat mittauspisteet ja sovitettu suora. Suora kulkee pisteiden $(4{,}6 \\cdot 10^{14}\\,\\text{Hz};\\ 1{,}80\\,\\text{V})$ ja $(7{,}0 \\cdot 10^{14}\\,\\text{Hz};\\ 2{,}80\\,\\text{V})$ kautta. Laske Planckin vakio suoran kulmakertoimesta. Tiedät, että $eU_\\text{k} = hf - W$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Anna vastaus yksikössä $10^{-34}\\,\\text{J s}$.",
+   "kysymys": "Ryhmä mittasi eri värisillä LEDeillä kynnysjännitteen $U_\\text{k}$ valon taajuuden $f$ funktiona. Kuvassa ovat mittauspisteet ja sovitettu suora. Suora kulkee pisteiden $(4{,}6 \\cdot 10^{14}\\,\\text{Hz};\\ 1{,}80\\,\\text{V})$ ja $(7{,}0 \\cdot 10^{14}\\,\\text{Hz};\\ 2{,}80\\,\\text{V})$ kautta. Laske Planckin vakio suoran kulmakertoimesta. Mallin $eU_\\text{k} \\approx hf$ mukaan suoran kulmakerroin on $\\dfrac{h}{e}$. Lisäksi $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.",
    "answer": 6.675,
    "unit": "10⁻³⁴ J s",
    "tolerance": 0.03,
@@ -711,14 +711,14 @@
      "feedback": "Unohdit taajuuden tehon $10^{14}$. Taajuusero on $2{,}4 \\cdot 10^{14}\\,\\text{Hz}$, ei $2{,}4\\,\\text{Hz}$."
     },
     {
-     "value": 6.408,
-     "feedback": "Käytit vain toista pistettä. Suora ei kulje origon kautta, koska $eU_\\text{k} = hf - W$. Vain kulmakerroin antaa $\\dfrac{h}{e}$. Kulmakerroin saadaan kahden pisteen erotuksesta."
+     "value": 6.269,
+     "feedback": "Käytit vain yhtä pistettä. Suora ei kulje aivan origon kautta, koska $eU_\\text{k} \\approx hf$ on likimääräinen malli. Vain kulmakerroin antaa $\\dfrac{h}{e}$. Kulmakerroin saadaan kahden pisteen erotuksesta."
     }
    ],
    "ratkaisu": [
     "**Kuvasta:** Suoran kulmakerroin on $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2{,}80\\,\\text{V} - 1{,}80\\,\\text{V}}{7{,}0 \\cdot 10^{14}\\,\\text{Hz} - 4{,}6 \\cdot 10^{14}\\,\\text{Hz}} = 4{,}17 \\cdot 10^{-15}\\,\\text{V s}$.",
-    "**Periaate:** Ehdosta $eU_\\text{k} = hf - W$ saadaan $U_\\text{k} = \\dfrac{h}{e}f - \\dfrac{W}{e}$. Siis kulmakerroin on $k = \\dfrac{h}{e}$ ja $h = ek$.",
-    "**Sijoitus:** $h = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4{,}17 \\cdot 10^{-15}\\,\\text{V s} = 6{,}67 \\cdot 10^{-34}\\,\\text{J s}$.",
+    "**Periaate:** Mallin $eU_\\text{k} \\approx hf$ mukaan kulmakerroin on $k = \\dfrac{h}{e}$. Siis $h = ek$. Sovitteen pieni vakiotermi ei muuta kulmakerrointa.",
+    "**Sijoitus:** $h = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4{,}17 \\cdot 10^{-15}\\,\\text{V s} = 6{,}68 \\cdot 10^{-34}\\,\\text{J s}$.",
     "**Järkevyys:** Tulos poikkeaa taulukkoarvosta $6{,}626 \\cdot 10^{-34}\\,\\text{J s}$ alle prosentin. Mittaus onnistui hyvin."
    ]
   },
@@ -786,7 +786,7 @@
     }
    ],
    "ratkaisu": [
-    "**Kuvasta:** Korkeampi piikki on kohdassa $E = 1332{,}5\\,\\text{keV} = 1332{,}5 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}135 \\cdot 10^{-13}\\,\\text{J}$.",
+    "**Kuvasta:** Korkeaenergisempi piikki on kohdassa $E = 1332{,}5\\,\\text{keV} = 1332{,}5 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}135 \\cdot 10^{-13}\\,\\text{J}$.",
     "**Periaate:** Fotonin energia on $E = \\dfrac{hc}{\\lambda}$. Siitä saadaan $\\lambda = \\dfrac{hc}{E}$.",
     "**Sijoitus:** $\\lambda = \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{2{,}135 \\cdot 10^{-13}\\,\\text{J}} = 9{,}31 \\cdot 10^{-13}\\,\\text{m} = 0{,}93\\,\\text{pm}$.",
     "**Järkevyys:** Aallonpituus on paljon pienempi kuin atomin koko ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gammafotonit ovat erittäin energisiä."
@@ -954,7 +954,7 @@
    "choices": [
     {
      "text": "Noin $1\\,\\text{m}$",
-     "feedback": "Ytimen ja atomin kokosuhde on $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, ei $100$. Atomi olisi satoja kertoja tätä suurempi."
+     "feedback": "Ytimen ja atomin kokosuhde on $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, ei $100$. Atomi olisi sata kertaa tätä suurempi."
     },
     {
      "text": "Noin $100\\,\\text{m}$",

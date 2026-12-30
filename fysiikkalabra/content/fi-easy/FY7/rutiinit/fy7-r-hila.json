@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Aallonpituus hilakokeesta",
+ "variantit": {
+  "ensimmainen": {
+   "tilanne": {
+    "labra": "Laservalo kulkee hilan läpi kohtisuorasti. Hilavakio on ${{d}}\\,\\mu\\text{m}$, ja varjostin on ${{L}}\\,\\text{m}$:n päässä hilasta."
+   },
+   "kysymys": "Ensimmäinen maksimi näkyy ${{x}}\\,\\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\\text{nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\mu\\text{m}$, $x={{x}}\\,\\text{m}$, $L={{L}}\\,\\text{m}$, $k=1$. Kysytty: aallonpituus $\\lambda$.",
+    "**Periaate.** Valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.",
+    "**Kaava.** $\\sin\\theta=\\dfrac{x}{\\sqrt{x^2+L^2}}$ ja $d\\sin\\theta=\\lambda\\;\\Rightarrow\\;\\lambda=d\\sin\\theta$",
+    "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
+    "**Laskeminen.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tulos on näkyvän valon alueella (noin $380$–$750\\,\\text{nm}$)."
+   ],
+   "kuva_alt": "Laservalo kulkee hilan läpi varjostimelle. Keskellä ja molemmilla sivuilla näkyy kirkas kohta. Alanuoli on hilan ja varjostimen väli, pystynuoli maksimien väli."
+  },
+  "toinen": {
+   "tilanne": {
+    "labra": "Laservalo kulkee hilan läpi kohtisuorasti. Hilavakio on ${{d}}\\,\\mu\\text{m}$, ja varjostin on ${{L}}\\,\\text{m}$:n päässä hilasta."
+   },
+   "kysymys": "Toisen kertaluvun maksimi näkyy ${{x}}\\,\\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\\text{nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\mu\\text{m}$, $x={{x}}\\,\\text{m}$, $L={{L}}\\,\\text{m}$, $k=2$. Kysytty: aallonpituus $\\lambda$.",
+    "**Periaate.** Valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.",
+    "**Kaava.** $\\sin\\theta=\\dfrac{x}{\\sqrt{x^2+L^2}}$ ja $d\\sin\\theta=2\\lambda\\;\\Rightarrow\\;\\lambda=\\dfrac{d\\sin\\theta}{2}$",
+    "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
+    "**Laskeminen.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{2\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tulos on näkyvän valon alueella (noin $380$–$750\\,\\text{nm}$)."
+   ]
+  }
+ },
+ "virheet": {
+  "ensimmainen-tan": "Osamäärä $x:L$ on kulman tangentti. Hilayhtälössä tarvitaan sini.",
+  "toinen-tan": "Osamäärä $x:L$ on kulman tangentti. Hilayhtälössä tarvitaan sini.",
+  "toinen-kertaluku": "Toisessa kertaluvussa matkaero on kaksi aallonpituutta."
+ }
+}

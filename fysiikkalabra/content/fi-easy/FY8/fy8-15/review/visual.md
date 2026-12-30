@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: 43b2702f9d06a573
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
-
-## Vanhan sisällön löydökset
-- none noticed
+- [Minor] lesson.md, list "Neljä perusvuorovaikutusta": "Sen välittäjää gravitonia ei ole havaittu (hypoteettinen eli vain oletettu)." — the bracket hangs after "havaittu" — "Sen oletettua eli hypoteettista välittäjää, gravitonia, ei ole havaittu." 
 
 ## Checked
-- batch delta review: opened fy8-15-stage-selita-390-3 (changed "Pysähdy ja mieti" box: u d-bar, uud, ud and the fractional charges render cleanly, no clipping) and -5, -6, -7 (context); the changed answer text is behind the closed Vastaus button and was read from the diff (fluent Finnish, formulas correct in form). Hash re-run at end unchanged.
+- batch delta review: fig-1–7 at 390, fig-row-1280, stage-selita-390-1…8 (valence quarks, gravitation item, plain Q equation); diff read.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -42,5 +42,11 @@
       "term": "läpilyöntilujuus",
       "explain": "Suurin sähkökenttä, jonka eriste kestää. Jos kenttä on sitä suurempi, eriste alkaa johtaa ja syntyy kipinä."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-sahkokentta": "Levyjen välisen tasaisen sähkökentän voimakkuus on $E = \\tfrac{U}{d}$.",
+    "card:fy6-potentiaaliero": "Kun varaus $Q$ siirtyy vakiona pysyvän jännitteen $U$ yli, energia muuttuu $QU$:n verran.",
+    "card:fy2-teho": "Keskimääräinen teho on energia jaettuna ajalla.",
+    "card:fy4-kuvaajan-pinta-ala": "Jos tulon toinen suure muuttuu, tulo on kuvaajan alle jäävä pinta-ala."
+  }
 }

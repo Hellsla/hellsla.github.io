@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8f7846df7039553c
+CONTENT-HASH: fbc8a707c3745eb5
+
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-- Rakenne-osion rivi "Kokeessa on 12 tehtävää ... vastaat seitsemään" ja uusi lause (oikeassa kokeessa seitsemän, tässä kahdeksan) sopivat yhteen, mutta lause tulee vasta taulukon jälkeen; se voisi olla heti taulukon edessä, jolloin "kahdeksasta" ei ehdi hämmentää.
-- Edellisen raportin Polish-kohdat (rengas/renkaan, s11 a periaate ennen kaavaa, fi-easy-termit, d-kohdan kolme kysymystä) ovat tämän muutoksen ulkopuolella.
+- (aiemmin avoin) content/fi/units/fy9-harjoituskoe/inquiry.json (Osa I:n aloitusteksti) ja teacher.md (rivit 3, 19, 20, 21, 31): pisteyksikkö on yhä muodossa `$2$ p`, `$20$ p` jne., kun unit.md:ssä se on `$2\,\text{p}$`.
+- (aiemmin avoin) tekstivastine (figures.py): vasemman kuvion nopeusnuolta v ei mainita, vaikka oikean sanotaan olevan "pidempi"; myös merkinnät F_v < G ja F_v = G puuttuvat.
 
 ## Checked
-- Aikasuunnitelma 25+60+4·35+2·55+25 = 360 min; Osa I 10 kohtaa × 6 min = 60 min, teksti, kuvan aria-label, figures.py ja teacher.md täsmäävät.
-- Redrawn plan-kuva: lohkojen mittasuhteet ja jakoviivat (35 min / 55 min) vastaavat lukuja; värit eivät ole ainoa tieto, minuutit on kirjoitettu.
-- Uusi lause on selkeä, tasoltaan sopiva 16–19-vuotiaille ja selittää kahdeksan tehtävän syyn.
-- Opettajan ohje (aikasuunnitelma, kuusi minuuttia per Osan I kohta) on yhdenmukainen sivun kanssa.
-- teacher.md 75 min -tuntijako: (1) 25 + 8 × 6 = 73 min, (4) 55 + 2 × 6 = 67 min; luvut täsmäävät, kaikki Osan I kymmenen kohtaa tulevat tehdyiksi ja jako mahtuu 75 min:iin, joten opettaja voi käyttää sitä sellaisenaan.
+- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) Osien II ja III ohjeessa ja Osan I pisteytyksessä (B 869:n kohta "vastaus yksikköineen" on johdonmukainen).

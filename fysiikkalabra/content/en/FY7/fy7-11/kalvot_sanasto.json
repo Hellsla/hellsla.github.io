@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["wavelength"], ["prism"], ["rainbow"]],
+    "ennuste": [["prism"]],
+    "prisma": [["prism"]],
+    "dispersio": [["dispersion"], ["refractive-index"], ["wavelength"]],
+    "newton": [["prism"]],
+    "taittumislaki": [["law-refraction"], ["refractive-index", "left3"], ["angle-of-incidence", "left3"], ["angle-refraction", "left3"]],
+    "esim1": [["angle-of-incidence"], ["angle-refraction"]],
+    "ratk1": [["law-refraction", "left1"]],
+    "poikkeama": [["deviation-angle", "left3"]],
+    "aine": [["prism"]],
+    "esim2": [["refractive-index"], ["wavelength"], ["vacuum"]],
+    "ratk2": [["refractive-index", "left1"]],
+    "pisara": [["refraction"], ["reflection", "left2"], ["antisolar-point", "left6"]],
+    "kaari": [["antisolar-point", "left2"]],
+    "korkeus": [["antisolar-point", "right1"], ["rainbow"]],
+    "sivukaari": [["secondary-bow"], ["reflection"]]
+  }
+}

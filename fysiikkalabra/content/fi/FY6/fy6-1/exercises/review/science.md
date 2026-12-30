@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6506e0800c86d566
-SCOPE: delta added-exercise from 4a6a45e6ddeaa9ce base 7c23a78e2fbb
+CONTENT-HASH: 078d1e12bf65e2b9
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:241 — the range $9{,}5\ldots10{,}5\,\text{mA}$ is only ±5 % around a given value, so it shows R2 only narrowly. This is harmless, because the current is given and the mantissa 6,2 is far from 3. A wider honest range ($8\ldots12\,\text{mA}$) still gives $10^{17}$ ($5{,}0\ldots7{,}5\cdot10^{16}$) — optional.
-- solutions.md:201 — L3-05 b) $14{,}5\,\text{h}$ intermediate (carried over; untouched by this change).
+- solutions.md:203–204, L3-05 b) — the chain ends in 14,5 h and the answer says 14 h, which looks like a rounding error (unrounded 14,46 h) — write ≈ 14,46 h (carried over).
+- solutions.md:174, L2-06 b) — "Lampun läpi ei kulje virtaa", while the principle on line 171 says "lähes koko virta" takes the wire — write "käytännössä ei kulje virtaa".
 
 ## Checked
-- Delta only: fy6-1-L1-10 (choices, solution, answers.py lines).
-- Law: $Q = It$, $Q = Ne$, so $N = It : e$, as the brief teaches. $e = 1{,}602\cdot10^{-19}\,\text{C}$ is MAFY's value.
-- I recomputed it in my own script: $N = 6{,}24\cdot10^{16}$, so the decade is 17. R1: the mantissa 6,24 is not in 2,5…3,5. R2: 9,5 mA and 10,5 mA give $5{,}93$ and $6{,}55\cdot10^{16}$, both $10^{17}$.
-- Wrong choices, recomputed: $10\,\mu\text{A}$ gives $6{,}2\cdot10^{13}$ (decade 14), $1{,}0\,\text{mA}$ gives $6{,}2\cdot10^{15}$ (16), $1{,}0\,\text{A}$ gives $6{,}2\cdot10^{18}$ (19). Every stated consequence is right, and so is "sata kertaa vähemmän".
-- There is exactly one correct choice, and `answer` matches its text.
-- The solution is solved in symbols first, has the conversion 10 mA → 0,010 A, and gives a rounding reason (6,2 > 3). Its reasonableness check is a real comparison.
-- answers.py's asserts match my values.
-- Hash read at the start and at the end: the same.
+- Delta review: judged the two changed Periaate sentences (L1-04, L3-02) with their task texts and whole solutions; the rest of the set was not reviewed again.
+- L1-04: energy "siirtyy jokaista coulombia kohti" matches U = E/Q and the lesson's definition of voltage; the step to E = UQ still follows.
+- L3-02: 1,5 J/C for the AA battery against 9,0 J/C, so the new reason is true and explains why five times the charge is not enough.
+- Recomputed with my own formulas: L1-04 1800 J, L3-02 1,2, L3-01 8,0 h, L3-05 0,0192 mm/s and 14,46 h; the keys agree.
+- Searched the set for other per-coulomb sentences: they agree with the new wording.
+- Hash the same at the start and at the end.

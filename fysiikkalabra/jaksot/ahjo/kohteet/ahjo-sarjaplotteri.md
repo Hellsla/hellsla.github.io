@@ -17,7 +17,7 @@ Tee anturista soitin tai valo, joka reagoi ympäristöön. Esimerkiksi summerin 
 
 ### Haasta itsesi
 
-Muunna lukemat jännitteeksi, kerää mittaussarja ja piirrä kuvaaja yksiköineen.
+Muunna lukemat jännitteeksi, kerää mittaussarja ja piirrä kuvaaja yksikköineen.
 
 ## Haaste
 

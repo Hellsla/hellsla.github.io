@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0eb7a990c204a076
+CONTENT-HASH: f740dec34e9c48d5
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: P = RI^2, 3^2 = 9 (R constant, fair at this level); line conductor term; (1100 W + 700 W) : 230 V = 7.8 A (recomputed).
+batch delta review: 4500 W : 200 V = 22.5 A is exact; device currents 9.6 + 4.3 + 5.7 = 19.6 A agree with the worked example; the divisor argument is right.

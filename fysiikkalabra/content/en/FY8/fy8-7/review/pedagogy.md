@@ -1,27 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 47f1f8d83a571fac
+CONTENT-HASH: d330679357a00799
 
 ## Blocking
 
-(none)
-
 ## Polish
-
-1. lesson.md "Population inversion", second paragraph (about 230 words) — it holds three ideas (why two levels fail, semiconductor lasers, ruby) and exceeds the 120-word rule. "In ruby, the green light…" comes after the semiconductor sentence, so "the level E3" appears with no lead-in. The figure follows only at the end. Split it into two-level, then three-level with ruby (the figure next), then one sentence on semiconductors.
-2. inquiry.json prediction 2 / experiment 2 — the model builds in "excite and stimulate with equal probability", so the experiment partly confirms its own assumption. The feedback explains the reason, which helps. Add a sentence in the conclusion model answer that the ½ limit comes from this equal probability, which is physics and not only a model result.
-3. inquiry.json hook question — "narrow, single-coloured beam" is answered only by theory text, since the experiments test threshold and inversion. The optional reflect task is where the student returns to it. Consider making `pohdi` core, or putting one directionality item into experiment 3.
-4. Sim graph (lab capture) — the faint model curve already shows the threshold at the first set-up. This is after the prediction commit, so it is acceptable. A note in "How to use" that the curve is the model's own would let the student judge their table against it.
-5. The glossary terms (stimulated emission, population inversion, quantum dot, quantum structure, tunnelling) are still missing, as the packet says. Add them before publishing.
+- content/en/FY8/fy8-7/lesson.md (Population inversion) — the paragraph beginning "Inversion is made by **pumping**" is about 190 words — start a new paragraph before "In ruby, the green light of the pump lamp".
+- lang/en.json sims.fy8-7.selite — "An orange atom is excited, a blue one is in the ground state. The wavy arrow is a photon." exceeds 15 words, so the colour legend is folded into a second box, "Assumptions of the model and explanation" — "Orange: excited atom. Blue: ground state. Wavy arrow: photon."
+- content/en/FY8/fy8-7 prediction-1 option figures — axis $P_\text{L}$, while the simulation and tables use $P_\text{out}$ — use one symbol.
 
 ## Checked
-
-- Learning path: the prerequisites (levels, LED energy gap, standing waves) are named in `prior`. Spontaneous, then stimulated emission, then inversion, then mirrors, then quantum dots follows the slot's goals. Tunnelling is optional.
-- Predictions have per-option feedback that cites model values, and the wrong options repair the misconception. Prediction 1's options carry graph figures that are needed and legible at 390 px, and they do not give the answer away.
-- Experiments lock levels and mirrors and vary only P. The prediction is revealed after min 4 and min 3 records. Experiment 3 is optional.
-- The sim is readable at 1280 px: rod, level bars with the 50 % line, graph, and the text behind the closed boxes.
-- The staged worked example (helium–neon photon rate) has seven stages with a check against the graph. It does not repeat the exercises' data.
-- The misconception box (photon energy vs. beam power, absorbing and emitting two photons) is real.
-- The transfer task (fibre laser heat) has three progressive hints and mistake values with feedback. The error-spotting item uses a unit check as its repair.
-- Check 3 and the conclusion have observable criteria, and the model answers call the values model values.
-- The exit ticket tests the core idea (why the output mirror leaks, and size-dependence). Workload is about one lesson, since the extras are optional.
-- Hash re-run at the end: identical to the start (47f1f8d83a571fac). The exercise set was not judged, as instructed.
+- Both predictions can be refuted: experiment 1 shows the threshold, experiment 2 the limit below 50 %; variables are locked.
+- The conclusion, theory, example and transfer task follow from the prerequisites; the opening question is answered.
+- The worked example is staged in seven steps.
+- Figures sit beside their paragraphs and are legible; the simulation reads well at 390 px and beside the experiments at 1280 px.
+- Option feedback names each misconception; checks use observable criteria.
+- The tinted option in the Predict capture is pointer hover only (computed backgrounds are identical).
+- Workload fits one lesson with the optional items. Exercises: separate report. Hash unchanged.

@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f534f162374df703
+CONTENT-HASH: fdfdbca2ba0b956b
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Diff is punctuation only: "Vastaus. Perustelu:" split; no number, symbol or claim changed.
-- Earlier-passed exercise (L3 order of magnitude, R = rho l : A, 1,12 ohm, factor below 3 rounds down) unchanged; wrong choices still recompute correctly.
+- Delta: the two-figure reason for the 38 % resistance increase (uncertainty of a difference) is understandable and the conclusion is unchanged.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

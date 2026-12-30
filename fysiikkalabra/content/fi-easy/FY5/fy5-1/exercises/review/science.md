@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ef00ff8a2f8f9fa0
-none
+CONTENT-HASH: a9d97853e22c4bdf
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-1/exercises/solutions.md:149 — L2-06 Kaava splits the last row by hand inside the bracket (`m_B r_B \\ &\qquad - m_C r_C`) — write it on one row and let the layout wrap it (same as the Finnish).
 
 ## Checked
-- Hash the same at the start and the end (ef00ff8a2f8f9fa0). Judged the diff against the files on disk (the packet's diff flattens the aligned blocks; on disk they are proper `aligned` rows, identical to the Finnish).
-- Every rewritten Kaava starts from the basic equation and ends in the form Sijoitus uses; algebra right in all 17 blocks.
-- L2-07: $d$ and $e$ defined before the block, consistent with the task (edge 0,270 m from the hand, axis 0,030 m from the edge towards the hand); $r = 0{,}240\,\text{m}$, $M = 21{,}6\,\text{Nm}$.
-- New L1-10: force perpendicular to $OP$ at $P$, so $r = OP = \sqrt{4^2+3^2} = 5$ ruutua $= 0{,}50\,\text{m}$, $M = 15\,\text{Nm}$; figure fy5-1/ruutu attached; reasonableness check (horizontal force: 0,30 m, 9,0 Nm) right. Same as the reviewed Finnish task.
-- Recomputed all 17 answers in one script with my own formulas; answers.py and exercises.json (fi-easy) agree, units and 2 % tolerances fit.
-- Caption marker removal changes no data; paragraph splits change no number.
+- Delta judged from the packet and from git (texts and solutions of L2-04 and L3-01), recomputed with my own formulas.
+- L2-04: F = M/(d sin α) = 230.94 N is a lower limit, so rounding up to 2.4 · 10² N is right.
+- L2-04 key 235.9: run through the page's own judge (`flJudge`, step 10), 230.9, 231, 235 and 240 N are accepted, 230 N is "close", 200 N is wrong.
+- L3-01: crank 30° below the horizontal, vertical force: r = d cos 30°, M = 75.78 Nm. With α = 60° from the extension d sin α gives the same; sin 30° would give 43.7 Nm, outside the tolerance.
+- L3-01: greatest moment 87.5 Nm with the crank horizontal, zero when it is vertical; the mistake value 87.5 is still outside the tolerance.
+- Values, units, tolerances and mistake values are the same in the three languages.
+- Hash a9d97853e22c4bdf unchanged at the end.

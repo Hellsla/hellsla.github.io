@@ -1,24 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8f03fd90c8b2d88d
-SCOPE: delta added-exercise from 97cb48e5f93cd565 base 16be6589b711
+CONTENT-HASH: 676c5ba01ed93f60
 
 ## Blocking
 
 ## Polish
-- solutions.md:413 (L2-10 Järkevyys) — "Kuu on massaltaan sadasosa Maasta" is off: the Moon's mass is about 1/81 of Earth's, or 1,2 %. Write "noin $\tfrac{1}{81}$" (then $\tfrac{1}{81}\cdot(\tfrac{1}{0{,}273})^2 \approx \tfrac{1}{6}$), or "runsas prosentti". The 1/6 argument still holds.
-- exercises.json L2-10 — the set marks other tasks that compute the surface $g$ as "Syventävä tehtävä." (L1-03, L1-09, L2-02), because field strength is deepening content in the lesson. L2-10 reaches $g$ through $F = mg$ (core), so it fits without the label. Check that this is intended for consistency.
+- content/fi/FY5/fy5-5/exercises/solutions.md:333 (L3-05) — "jakson 6,0 h kaksi merkitsevää numeroa rajoittaa tarkkuutta": by the house rule a time span the task sets is exact — give 575 N with three figures from the mass and g (carried over, not part of this diff; 570 N stays inside the tolerance).
 
 ## Checked
-- Hash 8f03fd90c8b2d88d at the start and the end. I judged only L2-10.
-- Physics: the Moon is treated as spherically symmetric, as the task says. $F = \gamma Mm/R^2 = mg$, so the body's mass $m$ cancels and $g = \gamma M/R^2$. The solution is symbolic before the numbers, and the km→m conversion is right.
-- Recomputed in one script:
-  - $\gamma M = 4{,}903\cdot10^{12}\,\text{m}^3/\text{s}^2$
-  - $g = 1{,}625\,\text{m/s}^2$, decade $10^0$
-  - extremes 1,44 and 1,71 m/s², the same decade
-- Distractors recomputed:
-  - $R\times10$: 0,016 ($10^{-2}$)
-  - $R/10$: 162 ($10^{2}$)
-  - $R$ left unconverted: $1{,}6\cdot10^6$ ($10^6$)
-  - Each feedback names its error correctly.
-- Reasons: exactly one is correct ($g = \gamma M/R^2$, $m$ cancels). The others are wrong, and their feedback is right: the missing square, distance from the surface, and $F/M$ instead of $F/m$.
-- answers.py asserts match the reference, the extremes and the distractor decades.
+- Judged the diff only: L3-05 task text; the solutions of L1-01, L3-01, the Earth–Moon force task, the two table tasks and L2-10; the four option figures.
+- L3-05: g = 9,81 m/s² is now said to be the value before the effect of rotation is subtracted, so N = m(g − aₙ) does not count it twice. a) 0,03373 m/s², 606,1 N; b) 0,5397 m/s², 574,8 N, key 575 N.
+- L3-01: x = 345 648 km; the second root 384 000 km / (1 − 0,11096) = 431 925 km lies behind the Moon. Rejecting it is right, because the task sends the probe straight from the Earth towards the Moon.
+- Earth–Moon mass ratio 81,2: "noin 81-kertainen" and "noin kahdeksaskymmenesosa" are right; the earlier Polish item is fixed.
+- L1-01: 0,4015 μN equals the weight of 0,041 mg. The 0,28 μN of the theory is not in the brief, so only its size was judged: it fits two people of about 65 kg at 1 m.
+- L2-10: 5/3 ≈ 1,7; the accurate value 1,62 m/s², range 1,44…1,71 m/s²; 1,6 is under √10, so 10⁰ m/s².
+- Option figures (code): forces on the Moon and the Earth point towards each other; only pick-equal has equal arrows.
+- No answer or tolerance changed.
+- Hash the same at the start and the end.

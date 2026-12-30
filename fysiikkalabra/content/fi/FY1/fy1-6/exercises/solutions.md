@@ -91,14 +91,14 @@
 **Järkevyys:** Tulos on lähellä taulukkoarvoa $9{,}81\,\text{m/s}^2$. Laskemalla ensimmäisestä mittauksesta pelkällä jakolaskulla $\dfrac{9{,}7\,\text{m/s}}{1{,}0\,\text{s}} = 9{,}7\,\text{m/s}^2$ ja toisesta $\dfrac{29{,}3\,\text{m/s}}{3{,}0\,\text{s}} = 9{,}8\,\text{m/s}^2$ saadaan lähes sama, joten mittaukset sopivat suoraan origon kautta.
 
 ## fy1-6-L3-01
-**Annettu:** kaksi palloa tyhjiössä, massat $m_1 = 0{,}50\,\text{kg}$ ja $m_2 = 4{,}0\,\text{kg}$, molemmat lähtevät levosta, $t = 1{,}5\,\text{s}$
-**Kysytty:** nopeuksien suhde $\dfrac{v_2}{v_1}$ (ei yksikköä)
-**Periaate:** Tyhjiössä ei ole ilmanvastusta, joten kumpikin pallo on vapaassa pudotuksessa. Putoamiskiihtyvyys $g$ on kaikille kappaleille sama massasta riippumatta, joten kummankin nopeus on $g\,t$.
-**Kaava:** $$\begin{aligned} v_1 &= g\,t \\ v_2 &= g\,t \\ \dfrac{v_2}{v_1} &= \dfrac{g\,t}{g\,t} \\ &= 1 \end{aligned}$$
+**Annettu:** kaksi palloa tyhjiössä, massat $0{,}50\,\text{kg}$ ja $4{,}0\,\text{kg}$, molemmat lähtevät levosta; raskaampi lähtee $0{,}50\,\text{s}$ kevyemmän jälkeen ja on pudonnut $t_2 = 1{,}5\,\text{s}$
+**Kysytty:** nopeuksien ero $\Delta v = v_1 - v_2$ yksikössä $\text{m/s}$ (kevyempi $v_1$, raskaampi $v_2$) ja se, muuttuuko ero
+**Periaate:** Tyhjiössä ei ole ilmanvastusta, joten kumpikin pallo on vapaassa pudotuksessa. Putoamiskiihtyvyys $g$ on massasta riippumaton, joten kummankin nopeus on $g$ kertaa pallon oma putoamisaika. Kevyempi pallo on pudonnut $0{,}50\,\text{s}$ kauemmin: $t_1 = 2{,}0\,\text{s}$.
+**Kaava:** $$\begin{aligned} \Delta v &= v_1 - v_2 \\ &= g\,t_1 - g\,t_2 \\ &= g\,(t_1 - t_2) \end{aligned}$$
 **Muunnokset:** Ajat ovat sekunteina, ja massoja ei tarvita laskussa. Muunnoksia ei tarvita.
-**Sijoitus:** $v_1 = v_2 = 9{,}81\,\text{m/s}^2 \cdot 1{,}5\,\text{s} = 14{,}715\,\text{m/s}$, joten $\dfrac{v_2}{v_1} = \dfrac{14{,}715\,\text{m/s}}{14{,}715\,\text{m/s}} = 1{,}0$
-**Vastaus:** $1{,}0$ eli nopeudet ovat yhtä suuret. Suhde on tarkalleen yksi, koska kummankin pallon nopeus on $g\,t$ eikä massa esiinny kaavassa. Siksi tulos ei riipu ajan $1{,}5\,\text{s}$ tarkkuudesta.
-**Järkevyys:** Jos raskaampi putoaisi nopeammin, massan pitäisi näkyä kaavassa, mutta kaavassa $v = g\,t$ ei ole massaa. Tämä vastaa Kuussa tehtyä vasara–höyhen-koetta, jossa kappaleet osuivat maahan yhtä aikaa.
+**Sijoitus:** $v_1 = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} = 19{,}62\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 1{,}5\,\text{s} = 14{,}715\,\text{m/s}$, joten $\Delta v = 4{,}905\,\text{m/s}$
+**Vastaus:** $4{,}9\,\text{m/s}$, kaksi merkitsevää numeroa. Ero ei muutu pudotuksen jatkuessa: $t_1 - t_2$ on aina $0{,}50\,\text{s}$, joten $\Delta v = g \cdot 0{,}50\,\text{s}$.
+**Järkevyys:** Kumpikin nopeus kasvaa joka sekunti yhtä paljon, joten ero säilyy sellaisena, joka se oli raskaamman lähtiessä: $9{,}81\,\text{m/s}^2 \cdot 0{,}50\,\text{s} \approx 4{,}9\,\text{m/s}$. Massa ei esiinny kaavassa.
 
 ## fy1-6-L3-02
 **Annettu:** planeetalla ei ole ilmakehää, kivi lähtee levosta, $v_1 = 14{,}8\,\text{m/s}$ hetkellä $t_1 = 4{,}0\,\text{s}$, haluttu nopeus $v_2 = 30{,}0\,\text{m/s}$
@@ -123,7 +123,7 @@
 ## fy1-6-L1-06
 **Kysytty:** osuuko vasara vai höyhen ensin Kuun pintaan vai osuvatko ne yhtä aikaa.
 **Periaate:** Kuussa ei ole ilmakehää, joten ilmanvastusta ei ole ja kappaleet ovat vapaassa pudotuksessa. Vapaassa pudotuksessa levosta lähteneen kappaleen nopeus on $v = g\,t$, ja putoamiskiihtyvyys $g$ on sama kaikille kappaleille massasta riippumatta.
-**Mallivastaus:** Vasara ja höyhen osuvat maahan yhtä aikaa. Molemmilla nopeus kasvaa joka sekunti saman verran ($1{,}62\,\text{m/s}$ Kuussa), joten ne ovat koko matkan samalla nopeudella. Maassa höyhen putoaa hitaammin vain siksi, että ilma hidastaa kevyttä ja leveää kappaletta eniten.
+**Mallivastaus:** Vasara ja höyhen osuvat maahan yhtä aikaa. Molemmilla nopeus kasvaa joka sekunti saman verran ($1{,}62\,\text{m/s}$ Kuussa), joten niiden nopeudet ovat joka hetki yhtä suuret. Maassa höyhen putoaa hitaammin vain siksi, että ilma hidastaa kevyttä ja leveää kappaletta eniten.
 
 ## fy1-6-L1-07
 **Kysytty:** mitä $(t, v)$-suoran kulmakerroin $9{,}8\,\text{m/s}^2$ kertoo.
@@ -185,7 +185,7 @@ Pudotushetkeä ei tarvita, koska vain aikaero $t_2 - t_1$ ja nopeuksien erotus v
 **Periaate:** Malli $v = g\,t$ pätee, kun ilmanvastusta ei ole. Pallon mittauspisteet asettuvat origon kautta kulkevalle suoralle, jonka kulmakerroin on noin $9{,}8\,\text{m/s}^2$, joten pallolle ilmanvastus on tässä pieni.
 
 Suodatinpaperi on kevyt ja leveä, joten ilma hidastaa sitä: sen kuvaaja on aluksi samalla suoralla mutta kaartuu siitä alaspäin ja tasoittuu lähes vakionopeuteen $1{,}5\,\text{m/s}$, koska ilmanvastus kasvaa nopeuden kasvaessa ja lopulta melkein kumoaa nopeuden kasvun.
-**Kuvaajan lukeminen:** Hetkellä $0{,}05\,\text{s}$ paperin piste on pallon suoralla, mutta hetkellä $0{,}10\,\text{s}$ paperin nopeus $0{,}93\,\text{m/s}$ jää mallin arvosta $0{,}98\,\text{m/s}$ jo $\dfrac{0{,}98 - 0{,}93}{0{,}98} \approx 5\,\%$. Kriteeriksi otetaan, että poikkeama on yli $5\,\%$. Hetken $0{,}30\,\text{s}$ jälkeen paperin nopeus ei enää juuri kasva, vaikka pallon nopeus kasvaa edelleen.
+**Kuvaajan lukeminen:** Hetkellä $0{,}05\,\text{s}$ paperin piste on pallon suoralla, mutta hetkellä $0{,}10\,\text{s}$ paperin nopeus $0{,}93\,\text{m/s}$ jää mallin arvosta $0{,}98\,\text{m/s}$ jo $\dfrac{0{,}98 - 0{,}93}{0{,}98} \approx 5\,\%$. Tehtävän kriteerin mukaan malli lakkaa pätemästä, kun poikkeama on yli $5\,\%$. Hetken $0{,}30\,\text{s}$ jälkeen paperin nopeus ei enää juuri kasva, vaikka pallon nopeus kasvaa edelleen.
 **Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ v_\text{malli} &= g\,t \\ \text{vaje} &= \dfrac{v_\text{malli} - v_\text{paperi}}{v_\text{malli}}\cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja ajat yksikössä $\text{s}$.
 **Sijoitus:** $v_\text{malli} = 9{,}81\,\text{m/s}^2 \cdot 0{,}40\,\text{s} = 3{,}924\,\text{m/s}$. Erotus on $$\begin{aligned} &3{,}924\,\text{m/s} - 1{,}49\,\text{m/s} \\ &= 2{,}434\,\text{m/s} \end{aligned}$$, joten
@@ -199,8 +199,8 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Periaate:** Kaava $v = g\,t$ pätee, kun $t$ on aika pudotuksen alusta. Kellon lukema on $t = t_0 + t_\text{putoaa}$, joten osamäärä $\dfrac{v}{t}$ on liian pieni, ja virhe on suhteellisesti suurin lyhyellä lukemalla. Nopeuden muutos $\Delta v$ ja aikaero $\Delta t$ eivät riipu kellon nollakohdasta, koska $t_0$ kumoutuu erotuksessa. Siksi $g = \dfrac{\Delta v}{\Delta t}$ on oikea menetelmä.
 **Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v_2 - v_1}{t_2 - t_1} \\ t_\text{putoaa} &= \dfrac{v}{g} \\ t_0 &= t - t_\text{putoaa} \\ &= t - \dfrac{v}{g} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja ajat yksikössä $\text{s}$.
-**Sijoitus:** Osamäärät: $\dfrac{4{,}9}{0{,}65} = 7{,}5$, $\dfrac{14{,}7}{1{,}65} = 8{,}9$ ja $\dfrac{24{,}5}{2{,}65} = 9{,}2$ (yksikkö $\text{m/s}^2$), ne lähestyvät arvoa $9{,}8$ kellon lukeman kasvaessa. Kulmakerroin: $g = \dfrac{24{,}5\,\text{m/s} - 4{,}9\,\text{m/s}}{2{,}65\,\text{s} - 0{,}65\,\text{s}} = \dfrac{19{,}6\,\text{m/s}}{2{,}00\,\text{s}} = 9{,}8\,\text{m/s}^2$, ja pareilla $(1)$ ja $(2)$ sekä $(2)$ ja $(3)$ saadaan sama arvo. Todellinen putoamisaika ensimmäisellä rivillä on $\dfrac{4{,}9\,\text{m/s}}{9{,}8\,\text{m/s}^2} = 0{,}50\,\text{s}$, joten $t_0 = 0{,}65\,\text{s} - 0{,}50\,\text{s} = 0{,}15\,\text{s}$.
-**Vastaus:** $t_0 = 0{,}15\,\text{s}$, kaksi merkitsevää numeroa kuten kellon lukemissa. Putoamiskiihtyvyys on $9{,}8\,\text{m/s}^2$. Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri, ja virhe vaikuttaa eniten lyhyeen lukemaan. Kulmakerroin toimii, koska nopeuden muutos ja aikaero eivät riipu kellon nollakohdasta.
+**Sijoitus:** Osamäärät: $\tfrac{4{,}9}{0{,}65} = 7{,}5$, $\tfrac{14{,}7}{1{,}65} = 8{,}9$ ja $\tfrac{24{,}5}{2{,}65} = 9{,}2$ (yksikkö $\text{m/s}^2$), ne lähestyvät arvoa $9{,}8$ kellon lukeman kasvaessa. Kulmakerroin: $g = \dfrac{24{,}5\,\text{m/s} - 4{,}9\,\text{m/s}}{2{,}65\,\text{s} - 0{,}65\,\text{s}} = \dfrac{19{,}6\,\text{m/s}}{2{,}00\,\text{s}} = 9{,}8\,\text{m/s}^2$, ja pareilla $(1)$ ja $(2)$ sekä $(2)$ ja $(3)$ saadaan sama arvo. Todellinen putoamisaika ensimmäisellä rivillä on $\dfrac{4{,}9\,\text{m/s}}{9{,}8\,\text{m/s}^2} = 0{,}50\,\text{s}$, joten $t_0 = 0{,}65\,\text{s} - 0{,}50\,\text{s} = 0{,}15\,\text{s}$.
+**Vastaus:** $t_0 = 0{,}15\,\text{s}$, kaksi desimaalia kuten kellon lukemissa: erotuksessa ratkaisee desimaalien määrä. Putoamiskiihtyvyys on $9{,}8\,\text{m/s}^2$. Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri, ja virhe vaikuttaa eniten lyhyeen lukemaan. Kulmakerroin toimii, koska nopeuden muutos ja aikaero eivät riipu kellon nollakohdasta.
 **Järkevyys:** Kellon virhe on sama kaikilla riveillä: todelliset putoamisajat ovat $0{,}50\,\text{s}$, $1{,}50\,\text{s}$ ja $2{,}50\,\text{s}$, ja $9{,}8 \cdot 2{,}50 = 24{,}5\,\text{m/s}$ vastaa kolmatta riviä. Tulos $9{,}8\,\text{m/s}^2$ on lähellä tunnettua arvoa $9{,}81\,\text{m/s}^2$.
 
 ## fy1-6-L2-08
@@ -209,14 +209,14 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Mallivastaus:** Kevyemmän pallon nopeus on sama kuin raskaamman eli $19{,}6\,\text{m/s}$, koska $$\begin{aligned} v &= g\,t \\ &= 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} \\ &= 19{,}62\,\text{m/s} \end{aligned}$$ ei sisällä massaa. Perustelu on, että $g$ on sama kaikille kappaleille ilman ilmanvastusta. Putoamiskiihtyvyys $g$ on koetulos: kokeissa se on sama kaikille kappaleille, kun ilmanvastusta ei ole, eikä massaa tarvita laskussa. Tulos on sama kuin tehtävässä annettu raskaamman pallon nopeus $19{,}6\,\text{m/s}$.
 
 ## fy1-6-L1-09
-**Annettu:** aika $t = 3{,}0\,\text{s}$, alkunopeus $0$; taulukosta (MAFY-taulukko, Aurinkokunta, Kuu) putoamiskiihtyvyys $g = 1{,}622\,\text{m/s}^2$
-**Kysytty:** nopeus $v$ yksikössä $\text{m/s}$
+**Annettu:** nopeus $v = 4{,}0\,\text{m/s}$, alkunopeus $0$; taulukosta (MAFY-taulukko, Aurinkokunta, Kuu) putoamiskiihtyvyys $g = 1{,}622\,\text{m/s}^2$
+**Kysytty:** aika $t$ yksikössä $\text{s}$
 **Periaate:** Ilmanvastusta ei ole, joten vasara on vapaassa pudotuksessa ja lähtee levosta. Silloin nopeus kasvaa tasaisesti ja $v = gt$.
-**Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v}{t} \\ v &= g\,t \end{aligned}$$
+**Kaava:** $$\begin{aligned} v &= g\,t \\ t &= \dfrac{v}{g} \end{aligned}$$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
-**Sijoitus:** $v = 1{,}622\,\tfrac{\text{m}}{\text{s}^2} \cdot 3{,}0\,\text{s} = 4{,}866\,\tfrac{\text{m}}{\text{s}}$
-**Vastaus:** $4{,}9\,\text{m/s}$, kaksi merkitsevää numeroa kuten ajassa $3{,}0\,\text{s}$. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Maassa nopeus olisi $$\begin{aligned} &9{,}81\,\text{m/s}^2 \cdot 3{,}0\,\text{s} \\ &= 29{,}4\,\text{m/s} \end{aligned}$$. Kuun putoamiskiihtyvyys on noin kuudesosa Maan arvosta, joten myös nopeus on noin kuudesosa: $29{,}4\,\text{m/s} : 6 \approx 4{,}9\,\text{m/s}$.
+**Sijoitus:** $t = \dfrac{4{,}0\,\text{m/s}}{1{,}622\,\text{m/s}^2} = 2{,}466\,\text{s}$
+**Vastaus:** $2{,}5\,\text{s}$, kaksi merkitsevää numeroa kuten nopeudessa $4{,}0\,\text{m/s}$. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Järkevyys:** Kuussa nopeus kasvaa joka sekunti noin $1{,}6\,\text{m/s}$, joten $2{,}5$ sekunnissa se on noin $4\,\text{m/s}$.
 
 ## fy1-6-L1-10
 **Kysytty:** ruukun osumisnopeuden $v$ suuruusluokka.
@@ -228,6 +228,6 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Muunnos.** Ei tarvita: $g$ on yksikössä $\text{m/s}^2$ ja $t$ yksikössä $\text{s}$, joten $v$ tulee yksikössä $\text{m/s}$.
 **Kaava symbolein.** $v = g\,t$.
 **Arvio päässä.** $g \approx 10\,\text{m/s}^2$ ja $t = 2\,\text{s}$ antavat $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
-**Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s}$, eli $v = 19{,}62\,\text{m/s}$, siis $1{,}96\cdot10^{1}\,\text{m/s}$. Kerroin 1,96 on alle 3, joten suuruusluokka on $10^{1}\,\text{m/s}$.
+**Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s}$, eli $v = 19{,}62\,\text{m/s}$, siis $1{,}96\cdot10^{1}\,\text{m/s}$. Kerroin 1,96 on alle 3 (raja perustellaan luvussa *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{1}\,\text{m/s}$.
 **Vastaus:** $10^{1}\,\text{m/s}$.
 **Järkevyys:** Eri oletuksilla ($t = 1{,}95\ldots2{,}05\,\text{s}$, $g = 9{,}81\ldots10\,\text{m/s}^2$) nopeus on $19{,}1\ldots20{,}5\,\text{m/s}$ eli aina sama suuruusluokka. Luku on järkevä: $19{,}6\,\text{m/s}$ on noin $71\,\text{km/h}$, ja noin kahden sekunnin pudotus on korkealta parvekkeelta tavallinen.

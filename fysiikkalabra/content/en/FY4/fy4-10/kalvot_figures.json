@@ -1,0 +1,21 @@
+{
+ "Kaksi tapahtumaa ilmatyynyradalla: törmäyksessä vaunut liikkuvat toisiaan kohti, räjähdyksen jälkeen vaunut liikkuvat erilleen.": "Two events on an air track: in a collision the carts move towards each other, after an explosion they move apart.",
+ "törmäys: ennen": "collision: before",
+ "räjähdys: jälkeen": "explosion: after",
+ "Ilmatyynyradan alkutilanne: vaunu 1 liikkuu kohti levossa olevaa vaunua 2.": "The initial situation on an air track: cart 1 moves towards cart 2, which is at rest.",
+ "Kaksi samanlaista 0,40 kilogramman vaunua ilmatyynyradalla. Vaunu 1 liikkuu 0,60 metriä sekunnissa oikealle, vaunu 2 on levossa. Vaunujen päissä on tarranauhat.": "Two identical 0.40 kilogram carts on an air track. Cart 1 moves to the right at 0.60 metres per second, cart 2 is at rest. The ends of the carts have hook-and-loop tape.",
+ "levossa": "at rest",
+ "Kaavakuva, ei mittakaavassa: kaksi ilmatyynyradan vaunua törmäyksen aikana. Punainen voimanuoli F koskee vaunun 2 vasenta reunaa ja osoittaa oikealle, yhtä pitkä voimanuoli −F koskee vaunun 1 oikeaa reunaa ja osoittaa vasemmalle. Alhaalla violetit liikemäärien muutokset ovat yhtä pitkät ja vastakkaissuuntaiset.": "Schematic, not to scale: two carts on an air track during a collision. The red force arrow F touches the left side of cart 2 and points to the right; an equally long force arrow −F touches the right side of cart 1 and points to the left. Below, the violet changes in momentum are equally long and opposite.",
+ "Törmäyksen jälkeen kumpikin vaunu liikkuu oikealle 0,30 metriä sekunnissa.": "After the collision each cart moves to the right at 0.30 metres per second.",
+ "Törmäyksen jälkeen vaunu 1 on levossa ja vaunu 2 liikkuu oikealle 0,60 metriä sekunnissa.": "After the collision cart 1 is at rest and cart 2 moves to the right at 0.60 metres per second.",
+ "Törmäyksen jälkeen vaunu 1 liikkuu vasemmalle 0,60 metriä sekunnissa ja vaunu 2 on levossa.": "After the collision cart 1 moves to the left at 0.60 metres per second and cart 2 is at rest.",
+ "Törmäyksen jälkeen vaunu 1 liikkuu vasemmalle ja vaunu 2 oikealle, kumpikin 0,30 metriä sekunnissa.": "After the collision cart 1 moves to the left and cart 2 to the right, each at 0.30 metres per second.",
+ "Kaksi vaunua liikkuu toisiaan kohti. Positiivinen suunta on oikealle: vaunun 1 nopeus on positiivinen ja vaunun 2 nopeus negatiivinen.": "Two carts move towards each other. The positive direction is to the right: the velocity of cart 1 is positive and that of cart 2 negative.",
+ "positiivinen suunta": "positive direction",
+ "Kaksi autoa törmää: törmäyksen aikana puskurit painuvat toisiaan vasten.": "Two cars collide: during the collision the bumpers are pressed against each other.",
+ "Kaksi luistelijaa jäällä, ennen ja jälkeen työnnön. Ennen työntöä molemmat ovat levossa. Jälkeen 80 kilogramman luistelija liukuu vasemmalle ja 50 kilogramman luistelija oikealle nopeammin.": "Two skaters on ice, before and after a push. Before the push both are at rest. Afterwards the 80 kilogram skater glides to the left and the 50 kilogram skater to the right, faster.",
+ "ennen: levossa": "before: at rest",
+ "Ratapiha ennen kytkeytymistä: vaunu A, 32 000 kilogrammaa, liikkuu 1,5 metriä sekunnissa ja saavuttaa samaan suuntaan 0,50 metriä sekunnissa liikkuvan vaunun B, 18 000 kilogrammaa.": "A rail yard before coupling: car A, 32 000 kilograms, moves at 1.5 metres per second and catches up with car B, 18 000 kilograms, which moves in the same direction at 0.50 metres per second.",
+ "Ratapiha ennen ja jälkeen kytkeytymisen: ennen A liikkuu 1,5 ja B 0,50 metriä sekunnissa, jälkeen kytketyt vaunut liikkuvat yhdessä samaan suuntaan.": "A rail yard before and after coupling: before, A moves at 1.5 and B at 0.50 metres per second; afterwards the coupled cars move together in the same direction.",
+ "Ilmatyynyradalla 0,50 kilogramman vaunu liikkuu oikealle 0,40 metriä sekunnissa ja 0,30 kilogramman vaunu vasemmalle 0,60 metriä sekunnissa.": "On an air track a 0.50 kilogram cart moves to the right at 0.40 metres per second and a 0.30 kilogram cart to the left at 0.60 metres per second."
+}

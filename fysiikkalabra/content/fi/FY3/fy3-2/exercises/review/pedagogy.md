@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6142c4376e8e3b18
+CONTENT-HASH: 0d4d0604b2e4484c
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+None.
+
 ## Checked
-- Delta: only the Kaava step of the model solutions changed; read from solutions.md itself (the packet diff shows the aligned rows flattened). In fy3-2 the work and power chains (W = Fs, P = W/t, P = Fv, W = mgh) now go basic law by law down to the final formula.
-- Answers, Sijoitus and Muunnokset unchanged; Sijoitus substitutes into the last symbolic form.
-- Tasks whose asked quantity is already alone state so in one line; nothing skipped for a student who could not solve the task.
-- Judged from the solutions text; captures not opened.
+- Delta: "paino" changed to "punnus" in L3-02 task and solution, which keeps the object apart from the force G = mg.
+- Spring-work solution now gives the unrounded 25,48 cm consistently with the chain above.
+- Crane chain marks rounded steps with approximately-equals; values unchanged.
+- Judged from the packet diff; captures not opened.

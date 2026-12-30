@@ -60,7 +60,7 @@
         {
           "text": "Se laskisi kymmeniä asteita, koska maanpinnan lämpösäteily pääsisi lähes esteettä avaruuteen.",
           "correct": true,
-          "feedback": "Oikein. Kasvihuonekaasut päästävät auringon säteilyn läpi, mutta hidastavat lämpösäteilyn pakoa. Osa energiasta palaa takaisin maanpinnalle. Maan yksinkertainen säteilytasapainomalli olettaa, että Maa lähettää avaruuteen yhtä paljon energiaa kuin se saa Auringolta. Mallin antama lämpötila on efektiivinen säteilylämpötila, noin $-18\\,{}^\\circ\\text{C}$. Maanpinnan keskilämpötila on kuitenkin noin $+15\\,{}^\\circ\\text{C}$. Ero on noin $33\\,\\text{K}$, ja se näyttää, kuinka tärkeä kasvihuoneilmiö on."
+          "feedback": "Oikein. Kasvihuonekaasut päästävät auringon säteilyn läpi, mutta hidastavat lämpösäteilyn pakoa. Osa energiasta palaa takaisin maanpinnalle. Lasketaan lämpötila, jossa Maa säteilisi avaruuteen yhtä paljon energiaa kuin se saa Auringosta. Lisäksi oletetaan, ettei ilmakehä pidätä lämpösäteilyä. Silloin saadaan noin $-18\\,{}^\\circ\\text{C}$. Maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$. Ero on noin $33\\,\\text{K}$, ja se näyttää, kuinka tärkeä kasvihuoneilmiö on."
         },
         {
           "text": "Se pysyisi ennallaan, koska maanpinnan lämpötilan ratkaisee pelkästään se, kuinka voimakkaasti Aurinko paistaa.",
@@ -73,7 +73,7 @@
       ],
       "reveal": {
         "after": "koe-1",
-        "min": 3
+        "min": 4
       }
     },
     {
@@ -113,7 +113,7 @@
       "type": "sim",
       "text": "Valitse kasvihuonekaasujen määrä ja seuraa säteilyä ilmakehässä ja lämpömittaria.",
       "howto": "Valitse valikosta kasvihuonekaasujen määrä. Keltaiset lyhyet aallot ovat auringon säteilyä. Punaiset pitkät aallot ovat maanpinnan lämpösäteilyä. Kun kasvihuonekaasumolekyyli imee lämpösäteilyä, se hehkuu ja lähettää säteilyn eteenpäin satunnaiseen suuntaan, ylös tai alas. Lämpömittari näyttää maanpinnan keskilämpötilan. Lukemissa on arvo, johon lämpötila asettuu. Selitteessä ovat ilmakehän molekyylit. Typpi $\\text{N}_2$ ja happi $\\text{O}_2$ eivät juuri ime lämpösäteilyä. Hiilidioksidi $\\text{CO}_2$, vesihöyry $\\text{H}_2\\text{O}$ ja metaani $\\text{CH}_4$ imevät. Nopeus muuttaa kuvan ja lämpenemisen tahtia.",
-      "model": "Simulaatio on havainnollistus, ei laskumalli. Se ei laske lämpötilaa. Lämpötilat ovat pyöristettyjä lähdearvoja: ilman kasvihuonekaasuja noin $-18\\,{}^\\circ\\text{C}$ (yksinkertaisen säteilytasapainomallin efektiivinen säteilylämpötila eli lämpötila, jonka malli antaa, kun Maa lähettää avaruuteen yhtä paljon energiaa kuin se saa Auringolta; ei tarkka ennuste), esiteollisella ajalla ($\\text{CO}_2$-pitoisuus $280\\,\\text{ppm}$) noin $+14\\,{}^\\circ\\text{C}$ ja 2020-luvun alussa (simulaatiossa pyöristetty taso $420\\,\\text{ppm}$) mitattuna noin $+15\\,{}^\\circ\\text{C}$. Vuosina 2011–2020 maapallo oli noin $1{,}1\\,{}^\\circ\\text{C}$ lämpimämpi kuin 1850–1900 (IPCC AR6, 2021). Tämä lämpötila ei ole vielä asettunut. Samalla pitoisuudella maapallo lämpenee yhä. Ilmastoherkkyyden paras arvio (alla) antaa asettuneeksi lämpötilaksi noin $+16\\,{}^\\circ\\text{C}$. Simulaatio alkaa 2020-luvun alun tilanteesta, $+15\\,{}^\\circ\\text{C}$:sta. Kun hiilidioksidia on kaksinkertaisesti esiteolliseen verrattuna ($560\\,\\text{ppm}$), lämpenemisen paras arvio on noin $3\\,{}^\\circ\\text{C}$, todennäköisesti $2{,}5\\text{–}4\\,{}^\\circ\\text{C}$ (IPCC AR6). Se on noin $+17\\,{}^\\circ\\text{C}$, kun lämpötila on ehtinyt asettua. Todellisuudessa asettuminen kestää vuosikymmeniä tai vuosisatoja. Säteilyn aallot eivät ole mittakaavassa. Todellinen ilmakehä imee suurimman osan maanpinnan lämpösäteilystä jo nykyisellä määrällä. Kuvassa tasojen eroa on korostettu. Kuvassa ei näy pilvien ja jään heijastamaa auringon säteilyä. Siinä ei näy myöskään vesihöyryn määrän muutosta lämpötilan mukana.",
+      "model": "Simulaatio on havainnollistus, ei laskumalli. Se ei laske lämpötilaa. Lämpötilat ovat pyöristettyjä lähdearvoja: ilman kasvihuonekaasuja noin $-18\\,{}^\\circ\\text{C}$ (yksinkertaisen säteilytasapainomallin efektiivinen säteilylämpötila eli lämpötila, jonka malli antaa, kun Maa lähettää avaruuteen yhtä paljon energiaa kuin se saa Auringolta; ei tarkka ennuste), esiteollisella ajalla ($\\text{CO}_2$-pitoisuus $280\\,\\text{ppm}$) noin $+14\\,{}^\\circ\\text{C}$ ja 2020-luvun alussa (simulaatiossa pyöristetty taso $420\\,\\text{ppm}$) mitattuna noin $+15\\,{}^\\circ\\text{C}$. Vuosina 2011–2020 maapallo oli noin $1{,}1\\,{}^\\circ\\text{C}$ lämpimämpi kuin 1850–1900 (IPCC AR6, 2021). Tämä lämpötila ei ole vielä asettunut. Samalla pitoisuudella maapallo lämpenee yhä. Ilmastoherkkyyden paras arvio (alla) antaa asettuneeksi lämpötilaksi noin $+16\\,{}^\\circ\\text{C}$. Simulaatio alkaa 2020-luvun alun tilanteesta, $+15\\,{}^\\circ\\text{C}$:sta. Kun hiilidioksidia on kaksinkertaisesti esiteolliseen verrattuna ($560\\,\\text{ppm}$), lämpenemisen paras arvio on noin $3\\,{}^\\circ\\text{C}$, todennäköisesti $2{,}5\\text{–}4\\,{}^\\circ\\text{C}$ (IPCC AR6). Se on noin $+17\\,{}^\\circ\\text{C}$, kun lämpötila on ehtinyt asettua. Todellisuudessa asettuminen kestää vuosikymmeniä tai vuosisatoja. Molekyylien määrät eivät ole mittakaavassa. Todellisuudessa alle puoli promillea ilman molekyyleistä on hiilidioksidia. Kuvaan niitä on piirretty paljon enemmän, jotta ne näkyvät. Säteilyn aallot eivät ole mittakaavassa. Todellinen ilmakehä imee suurimman osan maanpinnan lämpösäteilystä jo nykyisellä määrällä. Kuvassa tasojen eroa on korostettu. Kuvassa ei näy pilvien ja jään heijastamaa auringon säteilyä. Siinä ei näy myöskään vesihöyryn määrän muutosta lämpötilan mukana.",
       "calc": "Mitä lämpimämpi maanpinta on, sitä tiheämmin se lähettää kuvassa lämpösäteilyä. Lämpötila lähestyy valitun tason arvoa vähitellen. Normaalinopeudella ero puolittuu noin kahdessa sekunnissa. FY3-kurssilla käsitellään lämpösäteilyn kulkua. Siellä lämpötila myös lasketaan säteilystä. Se tehdään luvussa *Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos*."
     },
     {
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe: kasvihuonekaasujen määrä",
-      "intro": "Testaa ennuste 1. Muuta kasvihuonekaasujen määrää ja kirjaa jokainen taso: ei kasvihuonekaasuja, esiteollinen, 2020-luvun alun ja kaksinkertainen hiilidioksidi. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittari on asettunut. Katso, mitä lämpösäteilylle tapahtuu ilmakehässä.",
+      "intro": "Vertaa ennustettasi 1 lähdearvoihin. Simulaatio ei laske lämpötiloja. Ne on annettu sille valmiina (lähteet: *Mallin oletukset*). Kuva näyttää, mitä lämpösäteilylle tapahtuu. Muuta kasvihuonekaasujen määrää ja kirjaa jokainen taso: ei kasvihuonekaasuja, esiteollinen, 2020-luvun alun ja kaksinkertainen hiilidioksidi. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittari on asettunut.",
       "initial": {
         "co2": "420"
       },
@@ -147,7 +147,7 @@
           "label": "asettuva $T\\ ({}^\\circ\\text{C})$"
         }
       ],
-      "min": 3,
+      "min": 4,
       "question": {
         "type": "choice",
         "prompt": "Vertaa taulukon rivejä ja simulaation kuvaa. Mikä selittää, miksi maanpinta on kasvihuonekaasujen kanssa lämpimämpi kuin ilman niitä?",
@@ -155,7 +155,7 @@
           {
             "text": "Kasvihuonekaasut imevät maanpinnan lämpösäteilyä ja lähettävät osan takaisin alas. Siksi energia poistuu hitaammin.",
             "correct": true,
-            "feedback": "Oikein. Auringon säteily pääsee kaikilla tasoilla maanpinnalle samalla tavalla. Lämpösäteilyn kulku muuttuu: kasvihuonekaasumolekyylit imevät sitä ja lähettävät osan takaisin. Ilman kasvihuonekaasuja, myös ilman vesihöyryä, Maan yksinkertainen säteilytasapainomalli antaa lämpötilaksi noin $-18\\,{}^\\circ\\text{C}$. Kun hiilidioksidia lisätään, lämpötila nousee, mutta vähitellen. 2020-luvun alun pitoisuudella maapallo on noin $+15\\,{}^\\circ\\text{C}$ ja lämpenee yhä kohti noin $+16\\,{}^\\circ\\text{C}$:ta."
+            "feedback": "Oikein. Auringon säteily pääsee kaikilla tasoilla maanpinnalle samalla tavalla. Lämpösäteilyn kulku muuttuu: kasvihuonekaasumolekyylit imevät sitä ja lähettävät osan takaisin. Lasketaan lämpötila, jossa Maa säteilisi avaruuteen yhtä paljon energiaa kuin se saa Auringosta. Lisäksi oletetaan, ettei ilmakehä pidätä lämpösäteilyä. Silloin saadaan noin $-18\\,{}^\\circ\\text{C}$. Kun hiilidioksidia lisätään, lämpötila nousee, mutta vähitellen. 2020-luvun alun pitoisuudella maapallo on noin $+15\\,{}^\\circ\\text{C}$ ja lämpenee yhä kohti noin $+16\\,{}^\\circ\\text{C}$:ta."
           },
           {
             "text": "Kasvihuonekaasut päästävät auringon säteilyä läpi paremmin kuin muut kaasut, joten maanpinnalle tulee enemmän energiaa.",
@@ -380,7 +380,7 @@
       "title": "Perustele: miten kaupunki tuottaa sähkönsä?",
       "prompt": "Kaupunki korvaa vanhan kivihiilivoimalansa ja tuottaa jatkossa $100\\,\\text{GWh}$ sähköä vuodessa. Vaihtoehtoja ovat maakaasuvoimala, tuulivoimala-alue, ydinvoimala tai biomassalla toimiva voimala. Valitse yksi ja kirjoita perustelu seuraavassa järjestyksessä:\n\n1. **Väite:** minkä vaihtoehdon valitset?\n2. **Tieto:** laske vuosittaiset päästöt valitsemallesi tavalle ja vertaa ne yhteen toiseen vaihtoehtoon. Mainitse lisäksi vähintään yksi muu vertailuperuste (esimerkiksi maankäyttö, jäte, turvallisuus, säästä riippuvuus).\n3. **Perustelu:** miksi valittu tapa on ilmaston kannalta parempi tai huonompi, ja mikä on vahvin peruste valintaasi vastaan?",
       "pair": "Vaihtakaa perustelut parin kanssa. Löytyykö parin tekstistä jokainen kolmesta osasta? Mikä oli vahvin peruste, ja muuttaisiko se omaa valintaasi?",
-      "model": "Valitsen tuulivoiman. Päästöt: $$\n\\begin{aligned}\n&12\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 1{,}2 \\cdot 10^{9}\\,\\text{g} \\\\\n&= 1{,}2 \\cdot 10^{9} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 1200\\,\\text{t}\n\\end{aligned}\n$$. Maakaasulla ne olisivat $$\n\\begin{aligned}\n&490\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 49\\,000\\,\\text{t}\n\\end{aligned}\n$$. Se on noin $41$-kertainen määrä. Tuulivoiman päästökerroin on pieni, koska päästöjä syntyy vain valmistuksessa ja rakentamisessa. Mitään ei polteta. Kaasua poltettaessa hiili yhtyy happeen, ja hiilidioksidia vapautuu joka tuotettua kilowattituntia kohti. Muu peruste: tuulivoima vaatii paljon tilaa ja vaikuttaa maisemaan. Se ei kuitenkaan tuota radioaktiivista jätettä eikä tarvitse polttoainekuljetuksia. Vahvin vastaväite on, ettei tuuli aina puhalla. Vastaan, että tuulivoimaa voi täydentää vesivoimalla, jonka tuotantoa voi säätää, ja yhteen kytketyllä sähköverkolla. En väitä tuulivoimaa päästöttömäksi.",
+      "model": "Valitsen tuulivoiman. Päästöt: $$\n\\begin{aligned}\n&12\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 1{,}2 \\cdot 10^{9}\\,\\text{g} \\\\\n&= 1{,}2 \\cdot 10^{9} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 1200\\,\\text{t}\n\\end{aligned}\n$$. Maakaasulla ne olisivat $$\n\\begin{aligned}\n&490\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 49\\,000\\,\\text{t}\n\\end{aligned}\n$$. Se on noin $41$-kertainen määrä. Tuulivoiman päästökerroin on pieni, koska voimalassa ei polteta polttoainetta. Päästöt syntyvät valmistuksesta, kuljetuksista, rakentamisesta ja purkamisesta. Kaasua poltettaessa hiili yhtyy happeen, ja hiilidioksidia vapautuu joka tuotettua kilowattituntia kohti. Muu peruste: tuulivoima vaatii paljon tilaa ja vaikuttaa maisemaan. Se ei kuitenkaan tuota radioaktiivista jätettä eikä tarvitse polttoainekuljetuksia. Vahvin vastaväite on, ettei tuuli aina puhalla. Vastaan, että tuulivoimaa voi täydentää vesivoimalla, jonka tuotantoa voi säätää, ja yhteen kytketyllä sähköverkolla. En väitä tuulivoimaa päästöttömäksi.",
       "criteria": [
         "Esitin selvän väitteen ja valitsin yhden vaihtoehdon.",
         "Laskin päästön kaavalla $m = e \\cdot E$ oikein: muunsin gigawattitunnit kilowattitunneiksi ja grammat tonneiksi, ja vertasin tulosta toiseen vaihtoehtoon.",
@@ -416,7 +416,7 @@
         },
         {
           "text": "Kasvihuoneilmiö tarkoittaa otsonikerroksen ohenemista, joka päästää enemmän auringon säteilyä läpi.",
-          "feedback": "Otsonikato on eri ilmiö: se liittyy ultraviolettisäteilyyn. Kasvihuoneilmiössä on kyse siitä, että maanpinnan lämpösäteily hidastuu."
+          "feedback": "Otsonikato on eri ilmiö: se liittyy ultraviolettisäteilyyn. Kasvihuoneilmiössä on kyse siitä, että maanpinnan lämpösäteilyn pääsy avaruuteen hidastuu."
         }
       ]
     },

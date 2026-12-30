@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 0c6b3dd791c666c6
+CONTENT-HASH: a1d4fe3234f89b60
 
-Checked (round 3, delta): I read `git diff HEAD~2 -- content/*/FY9/pankki`. In this unit's bank files the only changes are p-11 (title), p-12 (title and stem), p-17 (fi stem, "pannulle" -> "vaa'alle"), p-24 (the second mistake and its feedback) and p-27 (stem). This holds in fi, en and fi-easy. No answer, tolerance, unit, figure, option or correct flag changed. I re-read the changed tasks in all three languages. I recomputed p-24 and p-17 and ran the values through `flJudge`/`flMistake` (templates/virhe.js) in node, and through the matching rule for a task's own `mistakes` in templates/inquiry.js part 4.
+Delta review: 5 new mistake entries. Scope: only the new `mistakes` entries (B 593) in fi, en and fi-easy. The rest of the bank, and the Polish items of earlier rounds, were not judged again.
 
-Round-2 findings resolved:
-- p-24 (fi, en, fi-easy): k = (49 − 25) °C / (4,0 · 60 s) = 0,10 °C/s. 0,10 is "ok". 6,0 and 360 are "no", and each then matches its own mistake entry within 2 %. The new value 360 = 6,0 · 60 is exactly the error its feedback describes ("Kerroit luvun 6,0 luvulla 60"). The feedback is true and is the same in all three languages.
-- p-27 (fi, en, fi-easy): the stem no longer mentions a figure. No figure is attached, and nothing in the task refers to one. The physics is unchanged and correct.
-
-Other changes verified:
-- p-12: the stem "kuusi mittauspistettä ja suora" agrees with the catalog description of `fy1-4/pick-centre` (six points, a line through the middle). The options and the solution are unchanged and still rely only on the description.
-- p-11: title only. p-17 (fi): the wording is now right. 48,7 − 3,2 = 45,5 g, which is "ok".
+## Blocking
+None.
 
 ## Polish
-- The tier-2 numeric solutions p-21, p-22 and p-24 still give no reason for the number of figures in the answer (rule 7 (6)). This carries over from round 2.
+None.
+
+## Checked
+I recomputed every wrong value from the task text in Python:
+- p-2, 3,013: 12,05 / 4 = 3,0125, the sum divided by 4 instead of 5. The feedback does not give the number of measurements.
+- p-7, 36 000: km changed to m only (36 000 m/h).
+- p-9, 116: 11,6 cm = 116 mm.
+- p-10, 40: the reading before the object is lowered in, as in the figure (40 ml, then 50 ml). The rise of the level gives the volume.
+- p-19, 0,01463: 0,3 / 20,5 = 0,014634, the ratio not in per cent. 0,0146 and 0,015 match too.
+
+The values are the same in all three languages, and the feedback says the same thing in each. No feedback states the answer. An entry applies within the task's own tolerance (templates/inquiry.js part 4), so normally rounded forms of these values match too. The content hash was the same at the start and at the end.

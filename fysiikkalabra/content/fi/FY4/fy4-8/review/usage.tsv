@@ -25,3 +25,14 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-18T14:23Z	fy4-8	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	271070	14	2246	211977	56833	57179	7	3637	8		0.2070	transcript	e959f02ca01f
 2026-12-18T14:23Z	fy4-8	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	197286	14	2156	143658	51458	51737	6	3632	8		0.1790	transcript	bf1aef30864a
 2026-12-18T14:23Z	fy4-8	FY4	orchestrator	orchestrate	claude-fable-5-2		session	1	63297890	353	151951	62676571	469015	543067	173	15791	198		32.6505	transcript	0bf2bc0c0a8a
+2026-12-26T02:35Z	fy4-8	FY4	science-reviewer	review	claude-opus-5-6				719091	16	8680	602813	107582	108195	8	221	15		0.8321	transcript	10ef94281eb7
+2026-12-26T02:35Z	fy4-8	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6		batch/6	1	268033	6	2409	241578	24040	24177	16	178	37		0.1325	transcript	87844d38ae9b
+2026-12-26T02:35Z	fy4-8	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				755226	20	8478	638922	107806	108182	10	158	23		0.4821	transcript	039658f10f28
+2026-12-26T02:35Z	fy4-8	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	1217452	30	10342	1103591	103489	110498	14	109	28		0.5829	transcript	fc048c7b258f
+2026-12-26T02:35Z	fy4-8	FY4	science-reviewer	review	claude-opus-5-6		full	1	665471	14	9970	546463	109024	116056	7	119	14		0.8539	transcript	bc6ce749b2e8
+2026-12-26T02:35Z	fy4-8	FY4	science-reviewer	review	claude-opus-5-6		batch/2	1	38007	3	445	16489	21070	24246	3	17	7		0.1176	transcript	098a00fec17f
+2026-12-26T02:35Z	fy4-8	FY4	science-reviewer	review	claude-opus-5-6				550519	12	9713	428002	112792	113680	6	193	12		0.8439	transcript	db5f8c7be466
+2026-12-26T02:35Z	fy4-8	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/17	1	34185	1	83	24393	9708	9925	6	7829	9		0.0300	transcript	b872859ce48f
+2026-12-26T02:35Z	fy4-8	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				630947	18	7335	511757	111837	112296	8	66	24		0.4553	transcript	8268e86acb12
+2026-12-26T02:35Z	fy4-8	FY4	science-reviewer	review	claude-opus-5-6				649405	14	7069	531619	110703	111253	7	200	12		0.8013	transcript	60ed2a80e8d0
+2026-12-26T02:35Z	fy4-8	FY4	orchestrator	orchestrate	claude-sonnet-5-6		session		250525286	1967	588105	247021784	2913430	363706	982	64715	1139		66.9431	transcript	4daea85d14ec

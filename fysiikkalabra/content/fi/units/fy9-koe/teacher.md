@@ -12,7 +12,7 @@
 ## Kertaustestin käyttö
 - Testi on diagnostinen, ei arvosteltava. Pyydä opiskelijoita kirjaamaan vihkoon tai omaan muistiinpanoon jokaisen väärin menneen tehtävän luku; palaute nimeää sen.
 - Kokoa seuraavan tunnin alussa käsiäänestyksellä tai nimettömällä lapulla, mitkä moduulit tuottivat eniten vaikeuksia, ja painota niitä kurssin kertaustunneilla.
-- Sivu ei tallenna vastauksia mihinkään; tulokset näkee vain opiskelija itse.
+- Sivu ei lähetä vastauksia mihinkään. Se tallentaa ne vain opiskelijan omaan selaimeen, joten yhteiskäyttöisellä koneella seuraava käyttäjä voi nähdä ne.
 
 ## Parityö
 - Tutki-vaiheessa toinen pisteyttää vastauksen A ja toinen B, sitten vaihdetaan ja verrataan. Erimielisyydet ratkaistaan pisteytysohjeen sanamuodon perusteella.

@@ -1,0 +1,261 @@
+{
+ "v": 1,
+ "id": "fy5-r-seisova-aalto",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-13"
+ ],
+ "taito": "seisova-aalto",
+ "siemen": 20261710,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kupua2",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kieli2.png",
+   "muuttujat": {
+    "L": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kieli",
+     "alue": {
+      "L": [
+       "0.301",
+       "0.999"
+      ],
+      "v": [
+       "141",
+       "479"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * v / (2 * L)",
+    "yksikko": "Hz",
+    "sn": [
+     "L",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "perustaajuus",
+     "kaava": "v / (2 * L)"
+    },
+    {
+     "id": "lambda",
+     "kaava": "v / (L / 2)"
+    }
+   ]
+  },
+  {
+   "id": "kupua3",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kieli3.png",
+   "muuttujat": {
+    "L": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kieli",
+     "alue": {
+      "L": [
+       "0.301",
+       "0.999"
+      ],
+      "v": [
+       "141",
+       "479"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "3 * v / (2 * L)",
+    "yksikko": "Hz",
+    "sn": [
+     "L",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "perustaajuus",
+     "kaava": "v / (2 * L)"
+    },
+    {
+     "id": "lambda",
+     "kaava": "v / (L / 3)"
+    }
+   ]
+  },
+  {
+   "id": "kupua4",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kieli4.png",
+   "muuttujat": {
+    "L": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kieli",
+     "alue": {
+      "L": [
+       "0.301",
+       "0.999"
+      ],
+      "v": [
+       "141",
+       "479"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "4 * v / (2 * L)",
+    "yksikko": "Hz",
+    "sn": [
+     "L",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "perustaajuus",
+     "kaava": "v / (2 * L)"
+    },
+    {
+     "id": "lambda",
+     "kaava": "v / (L / 4)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kupua2",
+   "syote": {
+    "L": "0.650",
+    "v": "285"
+   },
+   "vastaus": "438"
+  },
+  {
+   "variantti": "kupua2",
+   "syote": {
+    "L": "0.301",
+    "v": "141"
+   },
+   "vastaus": "468"
+  },
+  {
+   "variantti": "kupua2",
+   "syote": {
+    "L": "0.910",
+    "v": "413"
+   },
+   "vastaus": "454"
+  },
+  {
+   "variantti": "kupua2",
+   "syote": {
+    "L": "0.720",
+    "v": "334"
+   },
+   "vastaus": "464"
+  },
+  {
+   "variantti": "kupua3",
+   "syote": {
+    "L": "0.650",
+    "v": "285"
+   },
+   "vastaus": "658"
+  },
+  {
+   "variantti": "kupua3",
+   "syote": {
+    "L": "0.301",
+    "v": "141"
+   },
+   "vastaus": "703"
+  },
+  {
+   "variantti": "kupua3",
+   "syote": {
+    "L": "0.910",
+    "v": "413"
+   },
+   "vastaus": "681"
+  },
+  {
+   "variantti": "kupua3",
+   "syote": {
+    "L": "0.720",
+    "v": "334"
+   },
+   "vastaus": "696"
+  },
+  {
+   "variantti": "kupua4",
+   "syote": {
+    "L": "0.650",
+    "v": "285"
+   },
+   "vastaus": "877"
+  },
+  {
+   "variantti": "kupua4",
+   "syote": {
+    "L": "0.301",
+    "v": "141"
+   },
+   "vastaus": "937"
+  },
+  {
+   "variantti": "kupua4",
+   "syote": {
+    "L": "0.910",
+    "v": "413"
+   },
+   "vastaus": "908"
+  },
+  {
+   "variantti": "kupua4",
+   "syote": {
+    "L": "0.720",
+    "v": "334"
+   },
+   "vastaus": "928"
+  }
+ ]
+}

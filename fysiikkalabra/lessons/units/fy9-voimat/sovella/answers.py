@@ -25,7 +25,9 @@ alpha0 = math.degrees(math.atan(mu0))                 # the boat slides off by i
 out.update({"fy9-voimat-s1-G": round(G, 1), "fy9-voimat-s1-Gx": round(Gx, 1), "fy9-voimat-s1-N": round(Gy, 1),
             "fy9-voimat-s1-Fmu": round(mu * Gy, 1), "fy9-voimat-s1-b": round(T_const, 1),
             "fy9-voimat-s1-Tstart": round(T_start, 1), "fy9-voimat-s1-Fmax": round(mu0 * Gy, 1),
-            "fy9-voimat-s1-c": round(alpha0, 2), "fy9-voimat-s1-tan": round(math.tan(rad(al)), 4)})
+            "fy9-voimat-s1-c-limit": round(alpha0, 2),
+            # the field takes the limiting angle and its value rounded up (20 deg), not 19 deg: the key is their midpoint
+            "fy9-voimat-s1-c": round((alpha0 + 20) / 2, 2), "fy9-voimat-s1-tan": round(math.tan(rad(al)), 4)})
 
 # s2: a snowmobile tows two sleds in a row on level snow (example data)
 mA, mB, mu2, a2 = 120.0, 80.0, 0.10, 0.50

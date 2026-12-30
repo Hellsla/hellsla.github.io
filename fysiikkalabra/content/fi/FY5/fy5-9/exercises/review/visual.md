@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 816ae1ca53cd493c
+CONTENT-HASH: 089621fbb33fcc37
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta, solutions.md (wording of the clock-lag task's Periaate only). Opened lesson capture open-exercises-L3-1280-4: the new Periaate text ("lisää jokaisesta jaksosta ajan $T$, jonka jakso kesti keväällä, vaikka todellinen jakso kestää $T'$"; "$\tfrac{t}{T'}$ pidempää jaksoa $T'$") renders, KaTeX inline fractions legible, Kaava block aligned in one column and not clipped, Muunnokset intact.
-- Language: the sentence is now clear and correct Finnish (the earlier garbled "jaksonajan $T$, vaikka" repaired); glossary terms and one voice consistent.
+- Delta; standard captures current for this hash.
+- open-exercises L2 -4…-11: 9-15 and 9-16 graph-reading text (new reading points) and substitutions, rows aligned.
+- open-exercises L3 -1…-3, -7…-9: 9-21 new car task and solution, 9-24 answer with the exact period; nothing clipped.
+- Core card with solutions open (own element screenshot from preview/, 1280 window): 9-17 answer "noin 7 %" and its reasoning, layout intact.
+- The changed mistake feedback (hidden until a wrong answer) judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

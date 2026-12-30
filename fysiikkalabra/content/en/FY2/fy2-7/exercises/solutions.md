@@ -260,7 +260,7 @@ $$.
 **Given:** transmitted power $100\,\text{MW}$; the loss power at voltages $20$, $40$, $80$ and $160\,\text{kV}$ is $16$, $4.0$, $1.0$ and $0.25\,\text{MW}$
 **Find:** the loss power $P_\text{loss}$ at a voltage of $320\,\text{kV}$ in megawatts, and the justification
 **Principle:** A regularity is looked for in the table: the loss powers at consecutive voltages are compared, each voltage being double the previous one. It is assumed that the power line and the transmitted power $100\,\text{MW}$ stay the same, so the same pattern continues and the next value can be estimated.
-**Formula:** The loss power becomes $k$ times smaller when the voltage doubles: $k = \dfrac{P_\text{loss,previous}}{P_\text{loss,next}}$, and the estimate is $P_\text{loss,320} = \dfrac{P_\text{loss,160}}{k}$
+**Formula:** When the voltage doubles, the loss power is divided by $k$: $k = \dfrac{P_\text{loss,previous}}{P_\text{loss,next}}$, and the estimate is $P_\text{loss,320} = \dfrac{P_\text{loss,160}}{k}$
 **Conversions:** Not needed: the voltages are in kilovolts and the powers in megawatts. The voltage $320\,\text{kV}$ is double the voltage $160\,\text{kV}$.
 **Substitution:** $k = \dfrac{16\,\text{MW}}{4.0\,\text{MW}} = \dfrac{4.0\,\text{MW}}{1.0\,\text{MW}} = \dfrac{1.0\,\text{MW}}{0.25\,\text{MW}} = 4.0$, so $P_\text{loss,320} = \dfrac{0.25\,\text{MW}}{4.0} = 0.0625\,\text{MW}$
 **Answer:** about $0.063\,\text{MW}$, two significant figures as in the table value $0.25\,\text{MW}$. When the voltage is doubled, the loss power becomes one quarter.
@@ -269,12 +269,12 @@ The values in the table are idealised model values in which the loss power is in
 
 When the voltage doubles, the current halves, and the loss decreases faster than the current: a current half as great gives a quarter of the loss.
 
-**Reasonableness:** The voltage increases sixteen-fold between $20\,\text{kV}$ and $320\,\text{kV}$, and the loss power becomes $$
+**Reasonableness:** The voltage increases sixteen-fold between $20\,\text{kV}$ and $320\,\text{kV}$, and the loss power falls by a factor of $256$, because $$
 \begin{aligned}
 &16\,\text{MW} : 0.0625\,\text{MW} \\
 &= 256
 \end{aligned}
-$$ times smaller. The result is smaller than $0.25\,\text{MW}$ but positive, as it should be, and it continues the pattern of the table.
+$$. The result is smaller than $0.25\,\text{MW}$ but positive, as it should be, and it continues the pattern of the table.
 
 ## fy2-7-L2-07
 **Find:** which answer corrects the claim “electricity travels at the speed of light, so there are no losses”.
@@ -286,11 +286,11 @@ The loss is not the disappearance of energy: electrical energy is converted into
 About $4\,\%$ of the sent energy is lost in the electricity grid, and that is why a high voltage, which reduces the current, reduces the loss.
 
 ## fy2-7-L3-04
-**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, upper floor $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $9.0\,\%$ of the sent energy; time $t = 5000\,\text{h}$
+**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, roof (top-floor ceiling) $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $20\,\%$ of the sent energy; time $t = 5000\,\text{h}$
 **Find:** the energy that the best improvement saves at the heating plant in megawatt-hours; the justification of the choice
 **Principle:** An improvement reduces the loss power by a certain share, and energy is obtained from power and time. The saving of the house is heat that has arrived. The loss of the network is calculated from the sent energy, so the saving of the heating plant is the saving of the house divided by the efficiency.
 **Formula:** $\Delta P = r\, P_\text{loss}$, $\Delta E_\text{house} = \Delta P\, t$ and $\eta = \dfrac{E_\text{arrived}}{E_\text{sent}}$, so $\Delta E_\text{plant} = \dfrac{\Delta E_\text{house}}{\eta} = \dfrac{r\, P_\text{loss}\, t}{\eta}$
-**Conversions:** $\eta = 100\,\% - 9.0\,\% = 91.0\,\% = 0.910$ and $r$ is the reduction as a decimal number, for example $50\,\% = 0.50$. A kilowatt times an hour is directly a kilowatt-hour, and $1000\,\text{kWh} = 1\,\text{MWh}$.
+**Conversions:** $\eta = 100\,\% - 20\,\% = 80\,\% = 0.80$ and $r$ is the reduction as a decimal number, for example $50\,\% = 0.50$. A kilowatt times an hour is directly a kilowatt-hour, and $1000\,\text{kWh} = 1\,\text{MWh}$.
 **Substitution:** A: $\Delta P = 0.50 \cdot 2.4\,\text{kW} = 1.2\,\text{kW}$ and $\Delta E_\text{house} = 1.2\,\text{kW} \cdot 5000\,\text{h} = 6000\,\text{kWh}$. B: $$
 \begin{aligned}
 &0.40 \cdot 1.8\,\text{kW} \cdot 5000\,\text{h} \\
@@ -301,21 +301,21 @@ $$. C: $$
 &0.60 \cdot 1.5\,\text{kW} \cdot 5000\,\text{h} \\
 &= 4500\,\text{kWh}
 \end{aligned}
-$$. A saves the most, and $\Delta E_\text{plant} = \dfrac{0.50 \cdot 2.4\,\text{kW} \cdot 5000\,\text{h}}{0.910} = \dfrac{6.0\,\text{MWh}}{0.910} = 6.593\,\text{MWh}$
-**Answer:** $6.6\,\text{MWh}$, two significant figures as in the loss power $2.4\,\text{kW}$.
+$$. A saves the most, and $\Delta E_\text{plant} = \dfrac{0.50 \cdot 2.4\,\text{kW} \cdot 5000\,\text{h}}{0.80} = \dfrac{6.0\,\text{MWh}}{0.80} = 7.5\,\text{MWh}$
+**Answer:** $7.5\,\text{MWh}$, two significant figures as in the loss power $2.4\,\text{kW}$.
 
 Choice: insulating the external walls, because the loss power of the walls is the greatest and its reduction of $50\,\%$ is large, so the saving of $6000\,\text{kWh}$ beats improvements B ($3600\,\text{kWh}$) and C ($4500\,\text{kWh}$).
 
-The extra saving of the plant is a result of this model: it follows from the assumption that the loss of the network is always $9.0\,\%$ of the sent energy. The loss of a real pipe depends mainly on its temperature and hardly at all on the demand of one house, so in practice the extra saving may be smaller. In the model the saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
+The extra saving of the plant is a result of this model: it follows from the assumption that the loss of the network is always $20\,\%$ of the sent energy. The loss of a real pipe depends mainly on its temperature and hardly at all on the demand of one house, so in practice the extra saving may be smaller. In the model the saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
 
 The improvement should be aimed at the greatest loss, and in reality the price and the effect on living also influence the decision.
 
 **Reasonableness:** The part of the saving that is the loss of the network is $$
 \begin{aligned}
-&6.593\,\text{MWh} - 6.0\,\text{MWh} \\
-&= 0.593\,\text{MWh}
+&7.5\,\text{MWh} - 6.0\,\text{MWh} \\
+&= 1.5\,\text{MWh}
 \end{aligned}
-$$, and $0.593\,\text{MWh} : 6.593\,\text{MWh} = 0.090 = 9.0\,\%$, as the loss of the network. The total loss power of the house, $8.0\,\text{kW}$, is more than $1.2\,\text{kW}$, so the saving is a sensible part of it.
+$$, and $1.5\,\text{MWh} : 7.5\,\text{MWh} = 0.20 = 20\,\%$, as the loss of the network. The total loss power of the house, $8.0\,\text{kW}$, is more than $1.2\,\text{kW}$, so the saving is a sensible part of it.
 
 ## fy2-7-L3-05
 **Given:** from the table, the durations of the periods $7$, $5$, $7$ and $5\,\text{h}$, the fed-in powers $18$, $42$, $50$ and $66\,\text{MW}$, and the loss shares $1.5\,\%$, $3.5\,\%$, $4.2\,\%$ and $5.5\,\%$
@@ -354,27 +354,27 @@ A greater power requires a greater current, and the loss grows faster than the c
 $$ matches the sum $42.09\,\text{MWh}$.
 
 ## fy2-7-L1-09
-**Given:** energy fed into the grid $E_\text{in} = 500\,\text{kWh}$; loss $4.0\,\%$ of the energy fed in; conversion from the MAFY table (Yksikkömuunnoksia, energy/work, kilowatt-hour) $1\,\text{kWh} = 3.6 \cdot 10^{6}\,\text{J}$
+**Given:** energy fed into the grid $E_\text{sent} = 500\,\text{kWh}$; loss $4.0\,\%$ of the energy fed in; conversion from the MAFY table (Yksikkömuunnoksia, energy/work, kilowatt-hour) $1\,\text{kWh} = 3.6 \cdot 10^{6}\,\text{J}$
 **Find:** the energy lost $E_\text{loss}$ in megajoules
 **Principle:** The loss is a given share of the energy fed into the grid. We first calculate it in kilowatt-hours and then convert it to joules.
-**Formula:** $p = \dfrac{E_\text{loss}}{E_\text{in}}$, so $E_\text{loss} = p\, E_\text{in}$
+**Formula:** $p = \dfrac{E_\text{loss}}{E_\text{sent}}$, so $E_\text{loss} = p\, E_\text{sent}$
 **Conversions:** $4.0\,\% = 0.040$ and $1\,\text{kWh} = 3.6 \cdot 10^{6}\,\text{J} = 3.6\,\text{MJ}$.
 **Substitution:** $E_\text{loss} = 0.040 \cdot 500\,\text{kWh} = 20\,\text{kWh}$ and $20\,\text{kWh} \cdot 3.6\,\tfrac{\text{MJ}}{\text{kWh}} = 72\,\text{MJ}$
 **Answer:** $72\,\text{MJ}$, two significant figures like the loss percentage $4.0\,\%$. The conversion factor is from the MAFY table (Yksikkömuunnoksia); the conversion $1\,\text{kWh} = 3.6\,\text{MJ}$ is exact, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** One kilowatt-hour is $3.6\,\text{MJ}$, so $20\,\text{kWh}$ is about $20 \cdot 4 = 80\,\text{MJ}$ reduced a little. The result $72\,\text{MJ}$ fits.
 
 ## fy2-7-L2-09
-**Given:** energy fed into each network $E_\text{in} = 250\,\text{MWh}$; the loss shares are read from the figure
+**Given:** energy fed into each network $E_\text{sent} = 250\,\text{MWh}$; the loss shares are read from the figure
 **Find:** the difference of the losses $\Delta E$ in megawatt-hours
 **Principle:** The loss is a share of the energy fed into the network. We calculate the loss of each network and subtract the loss of the electricity grid from that of the district heating network.
 **Reading the graph:** From the flow of the electricity grid $4\,\%$ branches off as a loss, and from the flow of the district heating network $9\,\%$. The energy fed in is $100\,\%$ in both, so the shares can be used directly.
-**Formula:** $E_\text{loss} = p\, E_\text{in}$ and $\Delta E = E_\text{loss,dh} - E_\text{loss,el}$, so $\Delta E = (p_\text{dh} - p_\text{el})\, E_\text{in}$
+**Formula:** $E_\text{loss} = p\, E_\text{sent}$ and $\Delta E = E_\text{loss,dh} - E_\text{loss,el}$, so $\Delta E = (p_\text{dh} - p_\text{el})\, E_\text{sent}$
 **Conversions:** $9\,\% = 0.09$ and $4\,\% = 0.04$.
 **Substitution:** $\Delta E = (0.09 - 0.04) \cdot 250\,\text{MWh} = 0.05 \cdot 250\,\text{MWh} = 12.5\,\text{MWh}$
 **Answer:** $\Delta E \approx 13\,\text{MWh}$ (calculated $12.5\,\text{MWh}$), two significant figures, because the percentages in the figure, $9\,\%$ and $4\,\%$, are rounded to whole percent.
 **Reasonableness:** The difference of the shares is $9\,\% - 4\,\% = 5\,\%$, and $5\,\%$ of $250\,\text{MWh}$ is $12.5\,\text{MWh}$. More is lost in the district heating network, as the wider loss flow in the figure shows.
 ## fy2-7-L2-10
-**Given:** from the table (Fingrid, read 16.11.2026 at 10.48) consumption power $P_\text{c} = 11\,603\,\text{MW}$, production power $P_\text{p} = 11\,341\,\text{MW}$, net import $210\,\text{MW}$ (the table value is $-210\,\text{MW}$, because import is negative), wind power $5571\,\text{MW}$ and nuclear power $2594\,\text{MW}$; the time interval $\Delta t = 1\,\text{h}$ is set by the task and exact.
+**Given:** from the table (Fingrid, read 16 November 2026 at 10:48) consumption power $P_\text{c} = 11\,603\,\text{MW}$, production power $P_\text{p} = 11\,341\,\text{MW}$, net import $210\,\text{MW}$ (the table value is $-210\,\text{MW}$, because import is negative), wind power $5571\,\text{MW}$ and nuclear power $2594\,\text{MW}$; the time interval $\Delta t = 1\,\text{h}$ is set by the task and exact.
 **Find:** a) the difference between consumption power and production power compared with the net import; b) the energy consumed $E$ in $\text{GWh}$; c) the shares of wind and nuclear power in the production
 **Principle:** Power is energy divided by time, $P = \Delta E : \Delta t$, so at a steady power $E = P\,\Delta t$. The consumption power in the table is the reading of one moment; when it is assumed to stay the same for an hour, the formula for a steady power applies. A share is the ratio of a part to the whole.
 **Formula:** $P = \dfrac{\Delta E}{\Delta t}$, so $E = P\,\Delta t$, hence $E = P_\text{c}\,\Delta t$. In part a) the difference is $\Delta P = P_\text{c} - P_\text{p}$ and in part c) the share is $p = P_\text{source} : P_\text{p}$.
@@ -408,4 +408,4 @@ In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than t
 
 **Answer:** $10^{10}\,\text{J}$.
 
-**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits an ordinary flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.
+**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits a large flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes about $16\,\text{GJ}$.

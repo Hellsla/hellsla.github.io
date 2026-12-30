@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Kytketyt kappaleet",
+ "variantit": {
+  "kytketyt-a": {
+   "tilanne": {
+    "pieni": "Pöydällä olevaan kärryyn (massa $m_1=$ ${{m1}}\\,\\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuormattu": "Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\\,\\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
+    "mittaus": "Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\\,\\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\\,\\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Kuinka suuri on kärryn kiihtyvyys?",
+   "kuva_alt": "Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: kiihtyvyys $a$.",
+    "**Periaate.** Lanka ei veny, joten kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä, joten jännitysvoima $T$ on langan molemmissa päissä sama. Kummallekin kirjoitetaan Newtonin II lain mukainen liikeyhtälö $\\Sigma F=ma$.",
+    "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Laskemalla yhtälöt yhteen $T$ supistuu pois: $m_2g=(m_1+m_2)a$, joten $a=\\dfrac{m_2g}{m_1+m_2}$.",
+    "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina.",
+    "**Sijoitus.** $a=\\dfrac{ {{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
+    "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kiihtyvyys on pienempi kuin $g$, koska punnuksen paino kiihdyttää myös kärryä."
+   ]
+  },
+  "kytketyt-t": {
+   "tilanne": {
+    "pieni": "Pöydällä olevaan kärryyn (massa $m_1=$ ${{m1}}\\,\\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuormattu": "Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\\,\\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
+    "mittaus": "Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\\,\\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\\,\\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Kuinka suuri on langan jännitysvoima?",
+   "kuva_alt": "Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: langan jännitysvoima $T$.",
+    "**Periaate.** Lanka ei veny, joten kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä, joten jännitysvoima $T$ on langan molemmissa päissä sama. Kummallekin kirjoitetaan liikeyhtälö $\\Sigma F=ma$.",
+    "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Yhteenlaskettuina $a=\\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
+    "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina.",
+    "**Sijoitus.** $T=\\dfrac{ {{m1}}\\cdot{{m2}}\\cdot{{g}} }{ {{m1}}+{{m2}} }\\,\\dfrac{\\text{kg}\\cdot\\text{m}}{\\text{s}^{2}}$",
+    "**Vastaus.** $T={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Jännitysvoima on pienempi kuin punnuksen paino $m_2g$, koska punnus kiihtyy alaspäin."
+   ]
+  }
+ },
+ "virheet": {
+  "kytketyt-a-vain-karry": "Jaoit pelkällä kärryn massalla. Punnuksen paino kiihdyttää sekä kärryä että punnusta, joten jakajassa on yhteismassa $m_1+m_2$.",
+  "kytketyt-a-karryn-paino": "Käytit liikkeelle panevana voimana kärryn painoa. Kärryn paino ja pöydän tukivoima kumoavat toisensa; vain punnuksen paino $m_2g$ kiihdyttää kappaleita.",
+  "kytketyt-t-punnuksen-paino": "Jännitysvoima ei ole punnuksen paino. Punnus kiihtyy alaspäin, joten lanka kannattelee sitä painoa pienemmällä voimalla. Laske voima liikeyhtälöstä.",
+  "kytketyt-t-vaara-massa": "Kerroit kiihtyvyyden punnuksen massalla. Kärryn ainoa vaakasuora voima on jännitysvoima, joten kärryn liikeyhtälössä on kärryn massa: $T=m_1a$."
+ }
+}

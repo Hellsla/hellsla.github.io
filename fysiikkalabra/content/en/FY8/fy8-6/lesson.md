@@ -1,6 +1,6 @@
 # Light from an LED and measuring the Planck constant
 
-> **Why** does a blue LED need a higher voltage than a red LED to light up?
+> **Why** do LEDs of different colours light up at different voltages?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: on a laboratory bench there is an adjustable voltage source, from which a red and a black lead take the current to a breadboard. On the board are four LEDs side by side at the same supply voltage (the protective resistors are left out of the picture). The red and yellow LEDs shine brightly and send out their light as wavy lines, the green one glows dimly, and the blue LED is dark." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -57,7 +57,7 @@ Since $E_\text{g} \approx hf = \tfrac{hc}{\lambda}$, the energy gap is inversely
 ```
 
 ### Threshold voltage
-When an electron passes across a voltage $U$, the electric field does work $eU$ on it, where $e$ is the elementary charge. This is exactly how the electronvolt was defined in the chapter *The photoelectric effect and the photon*. For an electron to be able to create a photon whose energy is $E_\text{g}$, it must receive at least approximately this energy from the voltage source. This is why an LED hardly conducts a current or emits light at a small voltage. The current starts to grow steeply when the voltage reaches the **threshold voltage** $U_\text{k}$ of the LED, for which $eU_\text{k} \approx E_\text{g} \approx hf$. The photon of blue light needs more energy than that of red light, so the threshold voltage of a blue LED is greater.
+When an electron passes across a voltage $U$, the electric field does work $eU$ on it, where $e$ is the elementary charge. This is exactly how the electronvolt was defined in the chapter *The photoelectric effect and the photon*. For an electron to be able to create a photon whose energy is $E_\text{g}$, it must receive at least approximately this energy from the voltage source. This is why an LED hardly conducts a current or emits light at a small voltage. The threshold is not a sharp limit: a small current flows already a little below it, and the LED may glow faintly. The current starts to grow steeply when the voltage reaches the **threshold voltage** $U_\text{k}$ of the LED, for which $eU_\text{k} \approx E_\text{g} \approx hf$. The photon of blue light needs more energy than that of red light, so the threshold voltage of a blue LED is greater.
 
 A voltage greater than the threshold voltage increases the current, that is, more electrons pass through the LED every second and more photons are created. The energy of a single photon does not grow, however, because it is decided by the energy gap. The extra energy turns into internal energy in the LED, which is transferred to the surroundings as heat. So the colour of an LED stays the same when the voltage grows; only the brightness of the light grows.
 
@@ -258,7 +258,7 @@ $h \approx ek = 1.602 \cdot 10^{-19}\,\text{C} \cdot 4.2 \cdot 10^{-15}\,\text{V
   <foreignObject x="60" y="327.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="452" y="307.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
   <foreignObject x="80" y="7.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{k}\ (\text{V})$</div></foreignObject>
-  <polyline points="106.5,313.5 267.5,197" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+  <polyline points="90,325.5 267.5,197" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
   <polyline points="267.5,197 416,89.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="296" y1="176.5" x2="379" y2="176.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="379" y1="176.5" x2="379" y2="116.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
@@ -306,17 +306,17 @@ h = ek = \frac{e\,(U_2 - U_1)}{f_2 - f_1}
 \begin{aligned}
 &h = \frac{e\,(U_2 - U_1)}{f_2 - f_1} \\
 &= \frac{1.602 \cdot 10^{-19}\,\text{C} \cdot 1.22\,\text{V}}{3.00 \cdot 10^{14}\,\tfrac{1}{\text{s}}} \\
-&= 6.515 \cdot 10^{-34}\,\text{J}\,\text{s}
+&= 6.5148 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Answer.** The value of the group for the Planck constant is $h = 6.52 \cdot 10^{-34}\,\text{J}\,\text{s}$. The result is given with three significant figures, because the difference of the voltages, $1.22\,\text{V}$, and the difference of the frequencies, $3.00 \cdot 10^{14}\,\text{Hz}$, have three significant figures.
+**Answer.** The value of the group for the Planck constant is $h = 6.51 \cdot 10^{-34}\,\text{J}\,\text{s}$. The result is given with three significant figures, because the difference of the voltages, $1.22\,\text{V}$, and the difference of the frequencies, $3.00 \cdot 10^{14}\,\text{Hz}$, have three significant figures.
 
 <!-- vaihe -->
 
-**Reasonableness.** The accepted value of the Planck constant is $6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, and the result of the group differs from it by $(6.515 - 6.626) : 6.626 \approx -1.7\,\%$. The difference is small when the threshold voltages and wavelengths are known only to within a few per cent. An estimate with round numbers: $1.2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, and $1.6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6.4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+**Reasonableness.** The accepted value of the Planck constant is $6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, and the result of the group differs from it by $(6.5148 - 6.626) : 6.626 \approx -1.7\,\%$. The difference is small when the threshold voltages and wavelengths are known only to within a few per cent. An estimate with round numbers: $1.2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, and $1.6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6.4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
 
 ## Common misconception
 Many people think that by increasing the voltage of an LED its light becomes bluer, because the electrons receive more energy. The energy of a photon is decided by the energy gap of the semiconductor, however, not by the voltage. A voltage greater than the threshold voltage increases the current, so more photons are created and the LED shines brighter, but the energy of every photon is still approximately $E_\text{g}$. The extra energy heats the LED. So blue light cannot be obtained from a red LED at any voltage, and too large a current only breaks the LED.
@@ -325,7 +325,7 @@ Another mistake is to think that the measurement has failed if the line of the g
 
 ## Summary
 - In an LED an electron falls from the conduction band of the semiconductor into a hole of the valence band and creates one photon whose energy is approximately equal to the energy gap: $hf \approx E_\text{g}$.
-- An LED starts to conduct and emit light when the voltage reaches the threshold voltage: $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. An LED of a shorter wavelength needs a greater threshold voltage.
+- The current and light of an LED grow steeply when the voltage reaches the threshold voltage (the limit is not sharp): $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. An LED of a shorter wavelength needs a greater threshold voltage.
 - The threshold voltage is obtained by extending the straight part of the $(U, I)$ graph to the voltage axis.
 - In the model the slope of the graph $(f, U_\text{k})$ is about $\tfrac{h}{e}$, so the Planck constant is estimated from the slope: $h \approx ek$. The line does not have to pass through the origin, and the experimental slope can differ from $\tfrac{h}{e}$.
 - The spectrum of an incandescent lamp is continuous, that of an LED a narrow band and that of a laser diode a very narrow line.

@@ -31,7 +31,7 @@ if KEEP: shutil.rmtree(T, ignore_errors=True); T.mkdir(parents=True)
 for f in ("curriculum.json", "competencies.json", "glossary.json", "example-names.json", "CLAUDE.md", "NOTES.md"): shutil.copy(SRC / f, T / f)
 shutil.copytree(SRC / "itsearvio", T / "itsearvio")   # the goal statements of Itsearvio (2026-11-06)
 if (SRC / "palautukset.json").is_file(): shutil.copy(SRC / "palautukset.json", T / "palautukset.json")   # the submission links (build.py FORMS, #350), so fy3-2 builds as the real site has it
-for d in ("scripts", "templates", "content/_gold", "lang", "kortit"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__"))
+for d in ("scripts", "templates", "content/_gold", "lang", "kortit", "yo"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__"))
 shutil.copytree(SRC / "assets", T / "assets", ignore=shutil.ignore_patterns("fy4"))   # FY4 starts from scratch here, whatever the real project has
 c0 = json.loads((T / "curriculum.json").read_text()); c0["FY4"].pop("initialized", None)
 (T / "curriculum.json").write_text(json.dumps(c0, ensure_ascii=False, indent=2) + "\n")
@@ -40,7 +40,13 @@ for f in (SRC / "docs/lops2019").glob("*.txt"): shutil.copy(f, T / "docs/lops201
 shutil.copytree(SRC / "content/fi/FY3/fy3-2", T / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("carry.tsv"))
 (T / "docs").mkdir(exist_ok=True); shutil.copy(SRC / "docs/visual-baseline.tsv", T / "docs")   # fy3-2 is published under the visual baseline (2026-10-31)   # its carries name commits of the real history
 shutil.copytree(SRC / "lessons/FY3/fy3-2", T / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
-(T / "tests/sims").mkdir(parents=True); shutil.copy(SRC / "tests/sims/fy3-2.json", T / "tests/sims")
+# the real fy3-2 page links to two other pages of the site: chapter fy3-1 (Pohjatiedot) and the course's routine page; the copy needs their sources
+shutil.copytree(SRC / "content/fi/FY3/fy3-1", T / "content/fi/FY3/fy3-1", ignore=shutil.ignore_patterns("carry.tsv"))
+shutil.copytree(SRC / "lessons/FY3/fy3-1", T / "lessons/FY3/fy3-1", ignore=shutil.ignore_patterns("__pycache__"))
+for lang in ("fi", "en", "fi-easy"):   # a template's reviews cover its three language files
+    shutil.copytree(SRC / f"content/{lang}/FY3/rutiinit", T / f"content/{lang}/FY3/rutiinit", dirs_exist_ok=True)
+shutil.copytree(SRC / "rutiinit/FY3", T / "rutiinit/FY3"); shutil.copy(SRC / "rutiinit/yksikot.json", T / "rutiinit")
+(T / "tests/sims").mkdir(parents=True); shutil.copy(SRC / "tests/sims/fy3-2.json", T / "tests/sims"); shutil.copy(SRC / "tests/sims/fy3-1.json", T / "tests/sims")
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T), "CLAUDE_CONFIG_DIR": str(T / ".claude-config")}
 
 
@@ -142,7 +148,7 @@ ENV["CHECK_LAYOUT_NO_CLIPPED"] = "1"   # this lesson is fy3-2's text under anoth
 code, out = run("check_lesson.py", "fy4-1")
 expect("check_lesson: lint, LaTeX, build, sims, inquiry, answer positions, 360 px all ok", code == 0 and all(f"ok   {s}" in out for s in ("lint", "latex", "build", "sims", "inquiry", "answer positions", "layout 360 px")), out)
 page = (T / "preview/fy4-1.html").read_text()
-expect("the preview refers to FY4's assets by relative paths", 'src="sims/fy4/fy4-1/sim.js"' in page and 'data-base="sims/fy4/fy4-1/"' in page and 'href="sims/fy4/fy4-1/sim.css"' in page and 'src="pics/fy4/kalteva-taso.svg"' in page and "https://" not in re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:(?:url|image)"[^>]*>', "", page), "")
+expect("the preview refers to FY4's assets by relative paths", 'src="sims/fy4/fy4-1/sim.js"' in page and 'data-base="sims/fy4/fy4-1/"' in page and 'href="sims/fy4/fy4-1/sim.css"' in page and 'src="pics/fy4/kalteva-taso.svg"' in page and "https://" not in re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:(?:url|image)"[^>]*>|<a [^>]*href="https://(?:tiedostot|info)\.ylioppilastutkinto\.fi/[^>]*>', "", page), "")   # the YO task links of Testaa ja arvioi (47.4) are not assets
 expect("the assets are published at those paths", all((T / "preview" / p).is_file() for p in ("sims/fy4/fy4-1/sim.js", "sims/fy4/fy4-1/sim.css", "pics/fy4/kalteva-taso.svg")))
 expect("navigation is FY4's: crumbs and footer point to FY4.html", 'href="FY4.html">FY4</a>' in page and "FY3.html" not in page)
 
@@ -163,12 +169,20 @@ for n in ("science", "pedagogy", "visual"): (L / f"review/{n}.md").write_text(f"
 for n in ("science", "pedagogy", "visual"): (src / f"review/{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {fy3_hash}\n\n## Blocking\n")   # visual too since 2026-11-12: its real PASS carries over teacher-approved figures (review/carry.tsv), which the copy has no history to re-derive
 fy3_ex_hash = run("reviews.py", "hash", "fy3-2", "--exercises")[1].strip()   # its real PASS carries over a split and core marks (visual too) the copy has no history for
 for n in ("science", "pedagogy", "visual"): (src / f"exercises/review/{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {fy3_ex_hash}\n\n## Blocking\n")
+other = T / "content/fi/FY3/fy3-1"   # fy3-1 is published by stand-in reports too: only its page's existence matters (the link)
+for folder, flag in ((other, []), (other / "exercises", ["--exercises"])):
+    if flag and not folder.is_dir(): continue
+    h1 = run("reviews.py", "hash", "fy3-1", *flag)[1].strip()
+    (folder / "review").mkdir(parents=True, exist_ok=True)
+    for n in ("science", "pedagogy", "visual"): (folder / f"review/{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {h1}\n\n## Blocking\n")
 code, out = run("build.py")
 site = T / "site"
 expect("site build publishes fy4-1 with its assets", code == 0 and (site / "fy4-1.html").is_file() and all((site / p).is_file() for p in ("sims/fy4/fy4-1/sim.js", "sims/fy4/fy4-1/sim.css", "pics/fy4/kalteva-taso.svg")), out)
 expect("FY4.html links fy4-1 and lists the other FY4 slots as coming; FY3.html does not list it",
        'href="fy4-1.html"' in (site / "FY4.html").read_text() and "tulossa" in (site / "FY4.html").read_text() and "fy4-1" not in (site / "FY3.html").read_text())
 nolang = lambda f: re.sub(r'<details class="lang-menu">.*?</details>|<nav class="chapter-nav".*?</nav>|<nav class="crumbs".*?</nav>|<script id="fl-course"[^>]*>.*?</script>|<li><a href="tyokalut\.html">[^<]*</a></li>|<a (?:class="nav-teacher" )?href="tyokalut\.html">[^<]*</a>', "", f.read_text(), flags=re.S)   # the real site has its translations and neighbouring chapters to link to (also in the path's chapter menu and the course's task list), and the footer's Työkalut link, which needs the grading file (palautus/) this copy has not
+# a Pohjatiedot row links to its chapter only where that chapter is built: fy1-5 (Tasainen liike) is on the real site, not in this copy (B 590)
+_plain = nolang; nolang = lambda f: re.sub(r'<a class="prior-link" href="fy1-5\.html">([^<]*)</a>', r"\1", _plain(f))
 # while the real fy3-2 has new exercises waiting for review (a draft set), the real page keeps the exercises last
 # reviewed, which this copy (no history) cannot rebuild: compare the page without its exercises section then (2026-11-12)
 _real_ex = subprocess.run([sys.executable, str(SRC / "scripts/reviews.py"), "status", "fy3-2"], capture_output=True, text=True, cwd=SRC).stdout

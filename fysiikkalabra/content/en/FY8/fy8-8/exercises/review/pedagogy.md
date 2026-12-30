@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 775100da1c016eff
+CONTENT-HASH: a2b3ab0052a84d43
 
 ## Blocking
-
-(none)
+None.
 
 ## Polish
-
-(none)
+- content/en/FY8/fy8-8/exercises/solutions.md, fy8-8-L3-06 "Answer" — "The energy levels are given to at least four figures" — the levels are computed in the solution, not given. — "The peak energies are given to at least four figures, so three figures are reliable."
 
 ## Checked
-
-- L1-02: the 222 hint is now a question ("how many nucleons leave with the alpha particle?"). It names the misconception (A unchanged), points to the principle and does not give 218. Protected teacher wording, not contested.
-- Removing the 220 distractor leaves L1-02 with one real mistake; the other tasks' mistakes are unchanged and still match answers.py.
-- The change touches nothing else (levels, solutions, language, phone layout); the previous pass stands.
+- Delta review: L2-09 answer 2158.6 keV now matches the key, and the one-decimal reason is right for a sum.
+- L3-06: the precision is now justified; the levels and result are unchanged.
+- No captures opened.

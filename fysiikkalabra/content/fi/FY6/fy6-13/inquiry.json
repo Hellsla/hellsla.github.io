@@ -56,12 +56,12 @@
       "choices": [
         {
           "text": "Energia kaksinkertaistuu, koska jännite kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: energia kasvaa $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin eli nelinkertaiseksi. Kun jännite kaksinkertaistuu, myös varaus kaksinkertaistuu, ja energia $\\tfrac{1}{2} Q U$ on niiden tulo."
+          "feedback": "Mallissa käy toisin: energia kasvaa $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin eli nelinkertaiseksi. Kun jännite kaksinkertaistuu, myös varaus kaksinkertaistuu, ja energia $\\tfrac{1}{2} Q U$ on niiden tulo."
         },
         {
           "text": "Energia nelinkertaistuu, koska sekä varaus että jännite kaksinkertaistuvat.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: varaus kasvaa $44\\,\\text{nC}$:sta $89\\,\\text{nC}$:iin ja energia $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin. Energia $\\tfrac{1}{2} Q U$ on varauksen ja jännitteen tulo, ja kumpikin kaksinkertaistuu."
+          "feedback": "Mallissa käy juuri näin: varaus kasvaa $44\\,\\text{nC}$:sta $89\\,\\text{nC}$:iin ja energia $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin. Energia $\\tfrac{1}{2} Q U$ on varauksen ja jännitteen tulo, ja kumpikin kaksinkertaistuu."
         },
         {
           "text": "Energia pysyy samana, koska kondensaattori ei muutu.",
@@ -88,7 +88,7 @@
         {
           "text": "Jännite pienenee, koska varaus pysyy samana mutta kapasitanssi kasvaa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: varaus pysyy $89\\,\\text{nC}$:ssa, ja jännite laskee $1{,}0\\,\\text{kV}$:sta noin $0{,}18\\,\\text{kV}$:iin. Lasi polarisoituu ja heikentää kenttää, joten $U = \\tfrac{Q}{C}$ pienenee."
+          "feedback": "Mallissa käy juuri näin: varaus pysyy $89\\,\\text{nC}$:ssa, ja jännite laskee $1{,}0\\,\\text{kV}$:sta noin $0{,}18\\,\\text{kV}$:iin. Lasi polarisoituu ja heikentää kenttää, joten $U = \\tfrac{Q}{C}$ pienenee."
         },
         {
           "text": "Jännite pysyy $1{,}0\\,\\text{kV}$:ssa, koska kondensaattori ladattiin siihen jännitteeseen.",
@@ -416,13 +416,14 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten varaus ja energia riippuivat jännitteestä, ja miten kapasitanssi riippui levyjen etäisyydestä? Mitä tapahtui varaukselle, jännitteelle ja energialle, kun eriste lisättiin irrotettuun kondensaattoriin?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten varaus ja energia riippuivat jännitteestä, ja miten kapasitanssi riippui levyjen etäisyydestä? Mitä tapahtui varaukselle, jännitteelle ja energialle, kun eriste lisättiin irrotettuun kondensaattoriin? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 varaus kasvoi samassa suhteessa kuin jännite: $Q : U$ oli joka rivillä noin $88{,}5\\,\\text{nC/kV}$ eli kapasitanssi $88{,}5\\,\\text{pF}$. Energia kasvoi jännitteen neliön mukaan: kaksinkertainen jännite antoi nelinkertaisen energian, koska $W = \\tfrac{1}{2} Q U$ ja sekä $Q$ että $U$ kaksinkertaistuivat. Kokeessa 2 kapasitanssi puolittui, kun etäisyys kaksinkertaistui, joten kapasitanssi on kääntäen verrannollinen etäisyyteen. Kokeessa 3 varaus pysyi $88{,}5\\,\\text{nC}$:ssa, koska irrotetun kondensaattorin varaus ei voi muuttua. Eriste kasvatti kapasitanssia, joten jännite ja energia pienenivät: lasin kanssa jännite oli noin $0{,}18\\,\\text{kV}$ ja energia noin $7{,}9\\,\\mu\\text{J}$. Arvot ovat mallin laskemia.",
       "criteria": [
         "Vastaus kertoo taulukon luvuilla, että $Q : U$ pysyi vakiona eli varaus on verrannollinen jännitteeseen.",
         "Vastaus kertoo, että energia nelinkertaistui jännitteen kaksinkertaistuessa, ja perustelee sen varauksen ja jännitteen tulolla.",
         "Vastaus kertoo, että kapasitanssi pieneni levyjen etäisyyden kasvaessa.",
-        "Vastaus kertoo, että irrotetussa kondensaattorissa varaus pysyi samana mutta jännite ja energia pienenivät eristeen vuoksi."
+        "Vastaus kertoo, että irrotetussa kondensaattorissa varaus pysyi samana mutta jännite ja energia pienenivät eristeen vuoksi.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -576,9 +577,9 @@
       "title": "3. Selitä vaara",
       "optional": true,
       "prompt": "Vanhan television virtalähteessä on kondensaattori, jonka kapasitanssi on $220\\,\\mu\\text{F}$ ja jännite $330\\,\\text{V}$. Selitä, miksi kondensaattori voi olla vaarallinen vielä sen jälkeen, kun televisio on irrotettu sähköverkosta, ja kuinka suuri sen energia on.",
-      "model": "Kun televisio irrotetaan verkosta, kondensaattorin levyjen välille ei synny reittiä, jota pitkin varaus pääsisi levystä toiseen, joten varaus ja jännite säilyvät. Kondensaattorissa on yhä $330\\,\\text{V}$:n jännite, ja sen energia on $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. Jos ihminen koskettaa molempia napoja, kondensaattori purkautuu hänen kehonsa kautta, ja virta on suurin heti alussa. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattori on purettu.",
+      "model": "Kun televisio irrotetaan verkosta, kondensaattorin levyjen välille ei synny reittiä, jota pitkin varaus pääsisi levystä toiseen, joten varaus ja jännite säilyvät pitkään. Kondensaattorissa on yhä $330\\,\\text{V}$:n jännite, ja sen energia on $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. Jos ihminen koskettaa molempia napoja, kondensaattori purkautuu hänen kehonsa kautta, ja virta on suurin heti alussa. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattori on purettu.",
       "criteria": [
-        "Vastaus kertoo, että irrotetun kondensaattorin varaus ja jännite säilyvät, koska varauksella ei ole reittiä levystä toiseen.",
+        "Vastaus kertoo, että irrotetun kondensaattorin varaus ja jännite säilyvät pitkään, koska varauksella ei ole reittiä levystä toiseen.",
         "Vastaus laskee energian kaavalla $W = \\tfrac{1}{2} C U^2$ ja saa noin $12\\,\\text{J}$.",
         "Vastaus kertoo, että koskettaessa kondensaattori purkautuu kehon kautta, ja päättelee, että kondensaattori on purettava ennen laitteen käsittelyä."
       ]

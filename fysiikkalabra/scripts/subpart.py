@@ -30,6 +30,20 @@ def info(text):
     return {"part": part, "compare": named or [(k, "other") for k in others]}
 
 
+ASKED_SENTENCE = re.compile(r"laatik|kent[tä]|answer (?:box|field)|^(?:Vastaa|Anna|Kirjoita|Enter|Write|Give)\b", re.I)
+ASKED_LETTER = re.compile(r"(?:kohdan|kohdassa|kohta|osan|part)\s+([a-e])\b|\b([a-e])\)?-kohd", re.I)
+
+
+def asked(text):
+    """The one lettered part whose result the answer box takes, or None. Looser than info(): it only chooses which of
+    a solution's part answers is shown (answers_shown.shown), never the page's check feedback."""
+    i = info(text)
+    if i: return i["part"]
+    found = {(a or b).lower() for s in re.split(r"(?<=[.?!])\s+|\n+", text) if ASKED_SENTENCE.search(s)
+             for a, b in ASKED_LETTER.findall(s)}
+    return found.pop() if len(found) == 1 else None
+
+
 def attrs(text):
     """The form's data attributes ('' when the task has no such box sentence)."""
     i = info(text)

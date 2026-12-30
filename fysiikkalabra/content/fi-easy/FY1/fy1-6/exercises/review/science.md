@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: fbfcc5c6075f9d9d
+CONTENT-HASH: 6fd0d2a45e250f9c
 
 ## Blocking
+(none)
 
 ## Polish
-- content/fi-easy/FY1/fy1-6/exercises/solutions.md (fy1-6-L1-10, Oletukset) — "Ajan mittaustulos voi olla välillä $1{,}95\ldots2{,}05\,\text{s}$" still reads the given $2{,}0\,\text{s}$ as a measurement; optional "jos aika on mitattu" (carried from round 1, C).
+- solutions.md:188 (L3-04) — the deviation at 0,10 s is written "≈ 5 %", but the criterion is "more than 5 %" and the answer says it is exceeded — write 5,2 % (0,981 and 0,93 m/s; with the rounded 0,98 it is 5,1 %), so that the reader sees the limit crossed.
+- exercises.json:497 (L3-04), from the earlier report — the mistake values 37,9135 and 163,758 use the ball's 3,93 m/s; the model's 3,924 m/s gives 37,97 and 163,4. The tolerance covers both.
 
 ## Checked
-- Round-1 polish handled: the $s = \tfrac12 g t^2$ height remark ("matka noin $20\,\text{m}$") is gone from L1-10; nothing beyond $v = g t$ is used.
-- L1-10 recomputed: $v = 9{,}81\cdot2{,}0 = 19{,}6\,\text{m/s}$, mantissa 1,96 → $10^{1}$; R1 holds; R2: $t = 1{,}95\ldots2{,}05\,\text{s}$, $g = 9{,}81\ldots10\,\text{m/s}^2$ → $19{,}1\ldots20{,}5\,\text{m/s}$, all $10^{1}$; ranges defensible.
-- L1-10 distractors each name an error with right consequences: $t/g = 0{,}20\,\text{m/s}$; $v \approx t$ ($g \approx 1\,\text{m/s}^2$); $1962\,\text{cm/s}$ read as m/s; $10^{3}\,\text{m/s} = 3600\,\text{km/h}$, faster than sound. Exactly one correct option; $19{,}6\,\text{m/s} = 70{,}6\,\text{km/h}$.
-- Conditions in every task: from rest and no air resistance (or vacuum, Moon, airless planet) wherever $v = g t$ is used; L2-03 uses $\Delta v = g\,\Delta t$ without rest, as the brief teaches.
-- All 19 numeric answers recomputed in one script and equal answers.py (e.g. L2-05 slope $9{,}74$, L2-06 $t_0 = 0{,}20\,\text{s}$, L2-07 $9{,}82\,\text{m/s}^2$, L3-04 $62{,}0\,\%$, L3-05 $0{,}15\,\text{s}$, L1-09 $4{,}87\,\text{m/s}$ with MAFY $1{,}622\,\text{m/s}^2$).
-- Multiple choice (L1-06, L1-07, L2-08 with reasons): one correct option and one correct reason each; feedback physics right (mass-independence in vacuum, $g$ as rate of change of speed).
-- L2-07: mean speed over the gate = speed at mid-interval for constant acceleration; clock offset cancels in $t_2 - t_1$: right.
-- Solutions symbolic first, rounding reasons right, checks are real checks; notation as in the brief; inside FY1 scope.
-- Options short, fit 360 px; hash the same at start and end.
+- Delta review of the easy Finnish diff (L1-07 option, L2-01 and L3-05 typesetting, L3-04 criterion).
+- L3-04: the 5 % criterion is now in the task, so the question has one answer. Deviations from 9,81 m/s² · t: paper 0,1 % at 0,05 s, 5,2 % at 0,10 s, 17,8 % at 0,15 s and growing; ball at most 0,6 % in every row.
+- L3-04: (3,924 − 1,49) : 3,924 = 62,0 %.
+- L1-07: the old option (9,8 m farther each second) was a true statement about the distances of successive seconds; the new one (9,8 m every second) is plainly wrong, and its feedback fits. One correct option.
+- L2-01: 12,0 : 9,81 = 1,22 s; the product is 117,72.
+- L3-05: 7,5, 8,9, 9,2 and 9,8 m/s², t₀ = 0,15 s, unchanged.
+- Hash the same at the start and the end.

@@ -1,0 +1,146 @@
+{
+ "v": 1,
+ "id": "fy4-r-kitkakerroin",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-6"
+ ],
+ "taito": "kitkakerroin",
+ "siemen": 20261411,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kerroin",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "F": [
+       "10.0",
+       "150"
+      ],
+      "m": [
+       "5.00",
+       "40.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "palikka",
+     "alue": {
+      "F": [
+       "1.00",
+       "8.00"
+      ],
+      "m": [
+       "0.500",
+       "2.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "arkku",
+     "alue": {
+      "F": [
+       "40.0",
+       "250"
+      ],
+      "m": [
+       "20.0",
+       "60.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F / (m * g)",
+    "yksikko": "1",
+    "sn": [
+     "F",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 0.10",
+    "vastaus <= 0.80"
+   ],
+   "virheet": [
+    {
+     "id": "kk-massa",
+     "kaava": "F / m"
+    },
+    {
+     "id": "kk-nurin",
+     "kaava": "m * g / F"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "F": "25.0",
+    "m": "8.50",
+    "g": "9.81"
+   },
+   "vastaus": "0.300"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "F": "5.00",
+    "m": "5.00",
+    "g": "9.81"
+   },
+   "vastaus": "0.102"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "F": "150",
+    "m": "21.0",
+    "g": "9.81"
+   },
+   "vastaus": "0.728"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "F": "60.0",
+    "m": "18.0",
+    "g": "9.81"
+   },
+   "vastaus": "0.340"
+  }
+ ]
+}

@@ -1,12 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 984d2533e07df3e8
+CONTENT-HASH: e8b80c8fe87009f8
 
 ## Blocking
-Ei ole.
 
 ## Polish
-- Pienin sim-tilanteessa (m = 0,50 kg, F = 3 N) voimakuvion nuolet G ja N sekä pieni F ovat päällekkäin ja vaikeasti erotettavia 360 px:ssä. Sama oli ennen muutosta, ja malliteksti selittää yhteisen mittakaavan. Voisi harkita nuolten nimien siirtoa.
-- Luvun lopussa "Esimerkki 2" -otsikko (kuvien kuvaukset) ei vastaa lesson.mdn nimeä "Esimerkki". Vähäinen.
+- inquiry.json:130 — "oikealla kärryn voimakuvio" is wrong on a phone, where the force diagram is under the situation picture. Write "Ylhäällä on tilannekuva, sen jälkeen kärryn voimakuvio ja alimpana nopeuden kuvaaja, jonka kulmakerroin on kiihtyvyys."
+- inquiry.json:227 — Koe 2's table shows the mass twice ("massa m" and "m (kg)"). Drop the `m` entry from `measure`.
+- lesson.md:228 — the extra "Esimerkiksi tasaisella nopeudella..." paragraph is one hard sentence after the reasonableness check. Write "Tasaisella nopeudella nousevalle elementille $T = mg$ ja $a = 0$. Painon unohtava lasku antaisi silloinkin noin $9{,}8\,\text{m/s}^2$."
+- exit-ticket.json:9 — "$a < 0$" is used without naming the positive direction. Write "Kun ylöspäin on positiivinen, $T - G = ma$ ja $a < 0$, joten $T < G$."
+- inquiry.json (exp-2, johtopaatos) — at 390 px the mass experiment and the conclusion sit in the closed "Lisää tutkittavaa", although the mass dependence is a core goal (at 1280 px exp-2 is outside). If it can be changed, fix the placement in the shared component.
 
 ## Checked
-Luin koko paketin: kurssin tavoitteet ja slotin, lesson.md:n kaikki osat (kuvien rungot pois), koko inquiry.jsonin (koukku, kertaus, ennusteet 1-3 palautteineen, simulaatio, kokeet 1-3 lukituksineen ja mittauksineen, johtopäätös, teoria, reflektio, esimerkki, valitse-voimakuvio, siirto, tehtävät, tarkistukset 1-3), exit-ticketin ja sim-specin. Katsoin simulaation 390 px:n kuvan (t50) sekä ennen/jälkeen-kuvan (360, 390, 1280 px, kaikki tilat). Piirto on selkeä ja ehjä: nuolet nimettyine ja värikoodattuina (oranssi a, sininen v, punaiset voimat; väri ei ole ainoa tieto, koska nuolilla on tunnukset), kuvaaja luettava, ei päällekkäisyyttä paitsi edellä mainittu. Tekstit, ohjaimet ja tehtävät ovat ennallaan, joten ennusteet voi edelleen kumota kokeilla (exp-1..3 vaihtavat vain yhtä muuttujaa, muut lukittu). Vastauksia ei paljasteta ennen sitoutumista. Kokeet vastaavat ennusteita; koe 3 testaa kiihtyvyyden suunnan nopeuteen nähden. Esimerkki on vaiheistettu, voimakuvio ennen yhtälöä, draw-tehtävä (check-3) on. Suomi sujuvaa. Tehtäviä (exercises.json) ei arvioitu tässä; ne on jo hyväksytty. Hash alussa ja lopussa sama.
+- Path: retrieval, three predictions, experiments, theory, staged example, transfer and checks; the lorry question is answered.
+- Slot goals covered: rest, constant velocity, speeding up and slowing down; forces before the equation.
+- Each prediction's wrong options can be refuted by its experiment, with one varied quantity.
+- fbd plan: identify, select, equations, plus a draw task; each distractor diagram has one error that its feedback names.
+- No option figure or description discloses the answer; solutions draw the diagram before the equations.
+- Example has one step per stage and does not recur among the lesson's own tasks.
+- Theory figures sit by their paragraphs and are legible at 390 px.
+- Simulation readable at 390 and 1280 px; by the code, the track stops the run before the graph's ±5 m/s limit in the extreme settings.
+- Exit ticket tests the core idea; workload fits one lesson.

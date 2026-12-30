@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 85c8c2ba783c3023
-SCOPE: delta added-exercise from 228beb400ac948b4 base 7c23a78e2fbb
+CONTENT-HASH: d2dc70a046acf323
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Diff: the 10^3 choice no longer reads momentum as a force (that duplicated the reason option "F = mv") but misreads the time as 0.5 s (620 N); a real misreading, number checks (310/0.5), and the 10^2 and 10^5 choices still give a graded ladder of time errors.
-- Level 2 fit, staged solution and the knee-bending link are unchanged and still consistent (620 N appears in the reasonableness note).
-- Reasons still cover the momentum-as-force, weight-as-stopping-force and time-irrelevant misconceptions.
+- L3-05: table times, contact time 0.020 s, 270.8 N, comparison 153 N, rounded answers and 2.2 % agree with the answer box.
+- The 2 % tolerance accepts 270 N and rejects the answer that omits the weight (264.9 N).
+- The part c explanation (larger momentum change in the same time) still holds; no step is skipped.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

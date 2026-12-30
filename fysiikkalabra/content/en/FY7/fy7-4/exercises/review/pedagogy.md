@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 91a4bb84a032d7ab
+CONTENT-HASH: eeb866667d46b37a
 
 ## Blocking
 - none
@@ -8,6 +8,7 @@ CONTENT-HASH: 91a4bb84a032d7ab
 - none
 
 ## Checked
-- Delta: the rewritten Kaava rows (basic law, derived formula, symbolic simplification, then substitution) read in the same order as the Finnish; symbols, signs and steps are consistent with the Substitution rows.
-- English uses the course terms; no Finnish remnants in the formulas.
-- Language checked: en. Hash 91a4bb84a032d7ab at start and end.
+- Delta: 37 g matches 0.36 N : 9.81 m/s².
+- task-angle (1280 px): 40°, 15 cm, 8.0 A, 0.25 T legible; no force shown.
+- task-top-view (390 px stage capture): north, east, B and I readable; force direction not disclosed; description equivalent.
+- Language checked: en. Hash unchanged at start and end.

@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 25e7e92517ba8876
-SCOPE: delta added-exercise from 5c47178de9581cdf base 59cea5741c08
+CONTENT-HASH: 7c77b58fa1142c67
 
 ## Blocking
-None. The previous blocker is fixed: gravity is only called negligible, no numbers from L3-02.
+None.
 
 ## Polish
-- Reason 1 feedback still ends "eikä se vastaa mitään vaihtoehtoa": drop it.
+None.
 
 ## Checked
-- Same numbers as fi; F = 8,2e-8 N, wrong choices and reasons recomputed correctly, each names a real error with its consequence.
-- Question split into two short sentences, question last; clearer than fi.
-- Solution Periaate and Järkevyys have shorter sentences; steps complete.
+- Delta: test charge wording where changed, graph reading, rounding and the two-sphere principle are consistent and followable.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

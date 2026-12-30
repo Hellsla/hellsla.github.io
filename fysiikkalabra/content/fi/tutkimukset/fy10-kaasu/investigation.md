@@ -2,7 +2,7 @@
 
 > **Tutkimuskysymys:** Miten suljetun kaasun paine riippuu sen tilavuudesta ja lämpötilasta, ja kuinka hyvin mittaukset noudattavat ideaalikaasun mallia?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydällä on vasemmalla mäntäruisku, joka on liitetty lyhyellä letkulla paineanturiin. Keskellä lasikolvi on upotettu vesihauteeseen, ja sen tulpasta lähtee letku toiseen paineanturiin hauteen ulkopuolella. Hauteessa on myös lämpötila-anturi. Oikealla on astia jäävettä ja vedenkeitin. Taaempana on kannettava tietokone, johon anturit on kytketty johdoilla." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydällä on vasemmalla mäntäruisku, joka on liitetty lyhyellä letkulla paineanturiin. Keskellä lasikolvi on upotettu vesihauteeseen, ja statiivin koura pitää sitä kaulasta kiinni. Kolvin tulpasta lähtee letku toiseen paineanturiin hauteen ulkopuolella. Hauteessa on myös lämpötila-anturi. Oikealla on astia jäävettä ja vedenkeitin. Taaempana on kannettava tietokone, johon anturit on kytketty johdoilla." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy10/fy10-kaasu-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -112,7 +112,7 @@ Ennen mittaamista päätä ja kirjaa ylös kummastakin sarjasta, mitä muutat, m
 ::: tuki OO
 **Osittain ohjattu.** Ensimmäisessä sarjassa ruiskuun suljetaan ilmaa, ja ruisku liitetään paineanturiin. Muutat tilavuutta $V$ männällä ja luet jokaisella tilavuudella paineen $p$. Toisessa sarjassa suljettu, kuiva lasiastia on liitetty paineanturiin, ja astia upotetaan vuorotellen eri lämpötilaisiin vesihauteisiin. Luet hauteen lämpötilan $\theta$ lämpötila-anturista ja paineen $p$ paineanturista.
 
-<svg data-fig="setup" viewBox="0 0 600 470" role="img" aria-label="Kaaviokuva kahdesta mittausjärjestelystä. Ylhäällä mäntäruisku, jonka tilavuus V luetaan ruiskun asteikolta, on liitetty lyhyellä letkulla paineanturiin, joka mittaa paineen p. Alhaalla lasikolvi on upotettu vesihauteeseen. Kolvin tulpasta lähtee lyhyt letku hauteen ulkopuolella olevaan paineanturiin, joka mittaa paineen p. Hauteessa kolvin vieressä on lämpötila-anturi, joka mittaa hauteen lämpötilan theta." style="max-width:100%;font-size:24px">
+<svg data-fig="setup" viewBox="0 0 600 470" role="img" aria-label="Kaaviokuva kahdesta mittausjärjestelystä. Ylhäällä mäntäruisku, jonka tilavuus V luetaan ruiskun asteikolta, on liitetty lyhyellä letkulla paineanturiin, joka mittaa paineen p. Alhaalla lasikolvi on upotettu vesihauteeseen, ja statiivin koura pitää sitä kaulasta kiinni, jotta se ei nouse pintaan. Kolvin tulpasta lähtee lyhyt letku hauteen ulkopuolella olevaan paineanturiin, joka mittaa paineen p. Hauteessa kolvin vieressä on lämpötila-anturi, joka mittaa hauteen lämpötilan theta." style="max-width:100%;font-size:24px">
   <image href="pics/fy10/fy10-kaasu-setup.webp" x="1.2" y="0" width="597" height="471.4" preserveAspectRatio="none"/>
   <foreignObject x="296" y="9.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$V$</div></foreignObject>
   <foreignObject x="415.5" y="121.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{paineanturi}$</div></foreignObject>
@@ -122,7 +122,8 @@ Ennen mittaamista päätä ja kirjaa ylös kummastakin sarjasta, mitä muutat, m
   <foreignObject x="425.5" y="281.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{paineanturi}$</div></foreignObject>
   <foreignObject x="372" y="347.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\theta$</div></foreignObject>
   <foreignObject x="372" y="381.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{lämpötila-anturi}$</div></foreignObject>
-  <foreignObject x="150" y="417.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$\text{vesihaude}$</div></foreignObject>
+  <foreignObject x="212" y="416.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$\text{vesihaude}$</div></foreignObject>
+  <foreignObject x="20" y="187.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{statiivi}$</div></foreignObject>
 </svg>
 
 Päätä itse tilavuudet, lämpötilat ja mittauspisteiden määrä, mutta mieti ainakin näitä:
@@ -130,7 +131,7 @@ Päätä itse tilavuudet, lämpötilat ja mittauspisteiden määrä, mutta mieti
 - **Ruiskun alkutilavuus.** Aseta mäntä haluamaasi alkutilavuuteen ennen kuin liität ruiskun anturiin, jolloin paine on aluksi ilmanpaine. Jos kaasu puristetaan puoleen tilavuudesta, paine kaksinkertaistuu suunnilleen: varmista, että suurin paine jää anturin sallitun alueen alapuolelle.
 - **Lämpötila ruiskussa.** Puristaminen lämmittää ilmaa hetkeksi. Muuta tilavuutta rauhallisesti ja odota, että lukema asettuu. Pidä kiinni männän päästä, ei ruiskun säiliöstä, jotta käden lämpö ei lämmitä ilmaa.
 - **Vuoto.** Miten huomaat, jos ilmaa pääsee vuotamaan? Voit palata mittaussarjan lopuksi alkutilavuuteen ja verrata painetta alkuarvoon.
-- **Lasiastia.** Upota astia hauteeseen niin syvälle kuin mahdollista ja pidä letku lyhyenä, jotta mahdollisimman suuri osa kaasusta on hauteen lämpötilassa. Sekoita haudetta ja odota, että sekä lämpötila- että painelukema ovat asettuneet.
+- **Lasiastia.** Upota astia hauteeseen niin syvälle kuin mahdollista ja pidä letku lyhyenä, jotta mahdollisimman suuri osa kaasusta on hauteen lämpötilassa. Ilmaa täynnä oleva astia kelluu, joten kiinnitä se kaulastaan statiivin kouraan. Sekoita haudetta ja odota, että sekä lämpötila- että painelukema ovat asettuneet.
 - **Lämpötila-alue.** Jäävesi, huoneenlämpöinen vesi ja kuuma vesi antavat laajan alueen. Välilämpötiloja saat sekoittamalla kylmää ja kuumaa vettä.
 :::
 
@@ -169,7 +170,7 @@ Kirjoita kummankin sovitetun suoran yhtälö ja vastaa:
 ::: tuki OO
 **Akselit.** Ruiskusarjassa valitse pystyakselille paine $p$ ja vaaka-akselille $\dfrac{1}{V}$. Kulmakerroin on tulo $pV$, jonka yksikkö on $\text{kPa} \cdot \text{ml}$, ja $1\,\text{kPa} \cdot \text{ml} = 1\,\text{mJ}$. Laske lisäksi tulo $pV$ jokaiselle mittaukselle: pysyykö se vakiona, vai muuttuuko se järjestelmällisesti tilavuuden mukana?
 
-Lasiastiasarjassa valitse pystyakselille paine $p$ ja vaaka-akselille kelvinlämpötila $T$, ja aloita vaaka-akseli nollasta, jotta näet, osuuko suoran jatke origoon. Saman voi tutkia celsiusasteikolla jatkamalla suoraa nollapaineeseen. Tapa on esitetty luvussa [[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]].
+Lasiastiasarjassa valitse pystyakselille paine $p$ ja vaaka-akselille kelvinlämpötila $T$, ja aloita vaaka-akseli nollasta, jotta näet, osuuko suoran jatke origoon. Saman voi tutkia celsiusasteikolla jatkamalla suoraa nollapaineeseen. [[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]]
 
 **Jos ruiskusarjan suora ei kulje origon kautta.** Syitä on kaksi tavallista, ja ne erottaa toisistaan vakiotermin etumerkistä.
 
@@ -224,7 +225,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 
 Kumpikin mittaussarja tutki vain kahta tilanmuuttujaa kerrallaan. Ideaalikaasun mallissa kaikki kolme yhdistyvät: kun kaasun määrä pysyy samana, suure $\dfrac{pV}{T}$ on vakio, joka on tilanyhtälön mukaan $nR$.
 
-Tee ruiskusarja uudelleen toisessa lämpötilassa, esimerkiksi niin, että ruiskun ilmaa sisältävä osa on lämpimässä vesihauteessa ja paineanturi pysyy kuivana. Vertaa kahden lämpötilan suorien kulmakertoimia: mitä mallin mukaan pitäisi tapahtua, ja tapahtuiko niin? Laske suure $\dfrac{pV}{T}$ kummankin sarjan mittauksille. Pysyykö se samana epävarmuuksien rajoissa? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Mikä mittausjärjestelyssäsi rajoittaa sitä, kuinka hyvin voit testata yhdistettyä mallia?
+Tee ruiskusarja uudelleen toisessa lämpötilassa, esimerkiksi niin, että ruiskun ilmaa sisältävä osa on lämpimässä vesihauteessa ja paineanturi pysyy kuivana. Vertaa kahden lämpötilan suorien kulmakertoimia: mitä mallin mukaan pitäisi tapahtua, ja tapahtuiko niin? Laske suure $\dfrac{pV}{T}$ kummankin ruiskusarjan mittauksille. Pysyykö se samana epävarmuuksien rajoissa? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Mikä mittausjärjestelyssäsi rajoittaa sitä, kuinka hyvin voit testata yhdistettyä mallia?
 
 ::: tuki OO
 **Vihjeitä.** Mallin mukaan ruiskusarjan kulmakerroin on $pV = nRT$, joten se on suoraan verrannollinen kelvinlämpötilaan, kun kaasun määrä on sama. Jos täytät ruiskun uudelleen eri lämpötilassa, kaasun määrä voi muuttua. Jos käytät samaa ilmaa, liitä ruisku anturiin ennen lämmittämistä ja tarkista, ettei mikään vuoda. Anna ilman lämmetä hauteen lämpötilaan ennen ensimmäistä lukemaa. Letkussa ja anturissa oleva ilma ei ole hauteessa, joten pidä letku lyhyenä. Suhteen $\dfrac{pV}{T}$ suhteellinen epävarmuus on paineen, tilavuuden ja lämpötilan suhteellisten epävarmuuksien summa. Kun tunnet suureen $nR$, voit laskea myös ruiskuun suljetun ilman ainemäärän $n$, kun $R = 8{,}31\,\tfrac{\text{J}}{\text{mol} \cdot \text{K}}$.

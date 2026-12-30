@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a6d0ea5febd9794a
+CONTENT-HASH: 2d26ceff79ac4e8c
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json:133 and 244 — the hints say "park", the tasks "farm" (C) — "farm".
+- solutions.md:446 L2-08 — "about 1400 turbines …, a number of the order of thousands" (C, repeated) — "of the order of a thousand".
 
 ## Checked
-- Hash a6d0ea5febd9794a identical at start and end.
-- Recomputed in one script with my own formulas: L2-02 t = E/P = 14·10⁹ kWh : 1.6·10⁶ kW = 8750 h → 8800 h (two figures, from 14 TWh and 1.6 GW); stored 8800 and answers.py round(…, -2) = 8800 agree; ±2 % still accepts the unrounded 8750 (0.57 % off).
-- L2-02 solution (unchanged) already shows 8750 h → 8800 h with the two-figure reason, and its check against the 8760 h year is right.
-- L3-02 check: 0.90 · 600 MW · 8760 h = 4.73 TWh, 0.33 · 600 MW · 8760 h = 1.73 TWh, ratio 2.727 → 2.7; the check now lands on the answer (my earlier polish item closed).
-- L2-09 (was L1-09), content unchanged: 0.33 · 3000 kW · 8760 h : 5000 kWh = 1734 → nearest option 2000, exactly one correct; distractors 2 (MWh slip, 1.7), 200 (3.3 % slip, 173) and 5000 (rated power, 5256) and their feedback right.
-- L2-10 (was L1-10), content unchanged: m = Pt/H = 2.0 MW · 3600 s : 10 MJ/kg = 720 kg; answers.py agrees.
-- The level move fits the level definitions: both need two steps or a conversion (kW·h → kWh → houses; MW·h → MJ with a table look-up). Counts now 8/10/5 = 23, above the 5/4/3 and 20 minimums; every id's prefix matches its level array; no L1-09/L1-10 left in exercises.json, solutions.md or answers.py.
-- Every numeric answer in exercises.json lies within its tolerance of answers.py; answers.py has no key without an exercise.
+- Delta judged: the mistake hints of 12 tasks, the L1-07 task text, six changed solution lines (L1-07, L2-02, L3-01, L3-04) and one figure text.
+- Hint values recomputed from the task data: 17.5; 15; 1.143; 219; 25 and 18.5; 28.54; 1.605; 7.5 and -1.5; 0.367; 14.55; 7.1; 415.11. Each comes from the mistake its hint describes.
+- No hint value lies inside its answer's tolerance.
+- L2-02: 14 TWh : 1.6 GW = 8750 h → 8800 h to two figures; the solution says why the rounded value exceeds a year.
+- L3-01: 11 - 3.5 - 0.36 = 7.14 GW; the remark on the precision of 11 GW is right.
+- L3-04: 10.6 - 3.5 - 0.4 = 6.7 GW; one decimal place like the table is the right reason for a difference.
+- Balance: production and imports cover consumption, now the same in the principles of L1-07, L3-01 and L3-04 and in the tasks.
+- The rest of the set was not judged again.
+- Hash the same at the start and at the end.

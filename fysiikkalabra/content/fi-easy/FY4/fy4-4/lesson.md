@@ -16,12 +16,12 @@ Kuvan vasemmalla puolella laatikko on levossa lattialla. Paino $\overline{G}$ ja
 <svg data-fig="kokonaisvoima" viewBox="0 0 600 420" role="img" aria-label="Kaksi tilannetta. Vasemmalla laatikko on levossa lattialla. Voimakuviossa laatikko on suorakulmio. Paino G lähtee keskipisteestä alas, ja lattian tukivoima N lähtee alapinnasta ylös. Nuolet ovat yhtä pitkät. Oikealla samaa laatikkoa vedetään narulla vaakasuoraan oikealle. Tilannekuvassa laatikon yllä on oranssi kiihtyvyysnuoli oikealle. Voimakuviossa paino ja tukivoima ovat yhtä pitkät. Narun jännitysvoima T osoittaa oikealle. Lattian kitkavoima lähtee alapinnan takakulmasta vasemmalle, ja se on kolmasosa jännitysvoiman pituudesta. Erillään on vihreä ontto nuoli oikealle. Se on kokonaisvoima: jännitysvoiman ja kitkan erotus. Nuolet ovat mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-4-kokonaisvoima.webp" x="0" y="0" width="600" height="425" preserveAspectRatio="none"/>
   <foreignObject x="102.5" y="5.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{levossa}$</div></foreignObject>
-  <foreignObject x="153.5" y="326" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <foreignObject x="170.5" y="209" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <foreignObject x="161.5" y="326" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="178.5" y="209" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
   <foreignObject x="396" y="5.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{vedetään}$</div></foreignObject>
   <foreignObject x="423.5" y="326" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <foreignObject x="440.5" y="209" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
-  <foreignObject x="530.5" y="253.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <foreignObject x="448.5" y="209" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <foreignObject x="517.5" y="253.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
   <foreignObject x="333.5" y="301.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
   <foreignObject x="437.5" y="33.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
   <foreignObject x="513.5" y="345.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\Sigma\overline{F}$</div></foreignObject>
@@ -96,9 +96,9 @@ Simulaation mallin arvot kärrylle näyttävät kaksi sääntöä. Kun kokonaisv
 Tästä saadaan vastaus alun kysymykseen. Moottori pyörittää vetäviä pyöriä, ja tie työntää renkaita eteenpäin. Tämä voima on yhtä suuri lastatussa ja tyhjässä autossa. Lastatun auton massa on paljon suurempi, joten sen kiihtyvyys jää pieneksi. Lastin paino ei vedä autoa taaksepäin, koska tien tukivoima kumoaa sen. Raskas lasti kyllä kasvattaa renkaiden vierimisvastusta, mutta pääsyy hitaaseen lähtöön on suuri massa.
 
 ```pysahdy
-Sama voima työntää tyhjää ja täyttä kauppakärryä. Kumpi lähtee liikkeelle nopeammin ja miksi?
+Sama kokonaisvoima vaikuttaa tyhjään ja täyteen kauppakärryyn. Kumpi kiihtyy enemmän ja miksi?
 ---
-Tyhjä kärry, koska sen massa on pienempi. Suuri massa vastustaa enemmän nopeuden muuttumista.
+Tyhjä kärry, koska sen massa on pienempi. Suuri massa vastustaa enemmän nopeuden muuttumista. Kaksinkertainen massa puolittaa kiihtyvyyden.
 ```
 
 ## Kaava: Newtonin toinen laki
@@ -213,13 +213,13 @@ a &= \frac{T - mg}{m} \\
 mg &= 480\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\
 &= 4708{,}8\,\text{N} \\
 a &= \frac{5200\,\text{N} - 4708{,}8\,\text{N}}{480\,\text{kg}} \\
-&\approx 1{,}02\,\text{m/s}^2
+&\approx 1{,}0\,\text{m/s}^2
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Tulos.** Kiihtyvyys on $a \approx 1{,}02\,\text{m/s}^2$ ylöspäin. Kaikissa lähtöarvoissa on kolme merkitsevää numeroa: massa $480\,\text{kg}$, jännitysvoima $5{,}20\,\text{kN}$ ja putoamiskiihtyvyys $9{,}81\,\text{m/s}^2$. Siksi tuloksessakin on kolme merkitsevää numeroa.
+**Tulos.** Kiihtyvyys on $a \approx 1{,}0\,\text{m/s}^2$ ylöspäin. Erotus $T - mg$ on noin $490\,\text{N}$. Siinä on vain kaksi merkitsevää numeroa, koska $5{,}20\,\text{kN}$ tunnetaan kymmenen newtonin tarkkuudella. Siksi tulos annetaan kahdella merkitsevällä numerolla.
 
 <!-- vaihe -->
 

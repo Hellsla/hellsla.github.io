@@ -16,7 +16,7 @@
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten energia saadaan jouleina. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E_\text{p} = 1000\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 24{,}0\,\text{m} = 235\,440\,\text{J} \approx 235\,\text{kJ}$
 **Vastaus:** $235\,\text{kJ}$. Vastauksessa on kolme merkitsevää numeroa, koska korkeusero $24{,}0\,\text{m}$ on annettu kolmella numerolla.
-**Järkevyys:** Arvio $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ on lähellä tulosta. Jos sekunnissa putoaa satoja kuutiometrejä, teho on satoja kertoja $235\,\text{kW}$. Se on kymmeniä tai satoja megawatteja, kuten suurissa vesivoimaloissa.
+**Järkevyys:** Arvio $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ on lähellä tulosta. Jos sekunnissa putoaa satoja kuutiometrejä, teho on satoja kertoja $235\,\text{kW}$. Se on kymmeniä megawatteja tai jopa yli sata megawattia, kuten suurissa vesivoimaloissa.
 
 ## fy4-15-L1-03
 **Annettu:** turbiiniin virtaavan veden teho $P_\text{o} = 50{,}0\,\text{MW}$, sähköteho $P_\text{a} = 46{,}0\,\text{MW}$
@@ -253,22 +253,22 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 **Annettu:** tehokäyrä pisteinä, tuulen nopeus $v = 7\,\text{m/s}$, aika $t = 120\,\text{h}$
 **Kysytty:** sähköenergia $E$ yksikössä $\text{MWh}$
 **Periaate:** Kun tuuli puhaltaa tasaisesti, sähköteho pysyy samana. Silloin energia on teho kertaa aika. Tehon voi lukea valmistajan tehokäyrästä, koska se kertoo sähkötehon suoraan.
-**Kuvaajan lukeminen:** Etsi vaaka-akselilta nopeus $7\,\text{m/s}$. Lue sen kohdalla olevan pisteen korkeus: $P = 511\,\text{kW}$.
+**Kuvaajan lukeminen:** Etsi vaaka-akselilta nopeus $7\,\text{m/s}$. Lue sen kohdalla olevan pisteen korkeus: noin $P = 510\,\text{kW}$.
 **Kaava:** $E = Pt$
-**Muunnokset:** $P = 511\,\text{kW} = 0{,}511\,\text{MW}$. Aika pidetään tunteina, joten energia tulee megawattitunteina.
-**Sijoitus:** $E = 0{,}511\,\text{MW} \cdot 120\,\text{h} = 61{,}32\,\text{MWh} \approx 61{,}3\,\text{MWh}$
-**Vastaus:** $61{,}3\,\text{MWh}$. Vastauksessa on kolme merkitsevää numeroa, koska kuvaajasta luettu teho $511\,\text{kW}$ on annettu kolmella numerolla.
-**Järkevyys:** Teho on noin $0{,}5\,\text{MW}$ ja aikaa on noin $100\,\text{h}$, joten energia on noin $50\,\text{MWh}$. Arvio sopii vain siksi, että tuuli on oletettu tasaiseksi.
+**Muunnokset:** $P = 510\,\text{kW} = 0{,}51\,\text{MW}$. Aika pidetään tunteina, joten energia tulee megawattitunteina.
+**Sijoitus:** $E = 0{,}51\,\text{MW} \cdot 120\,\text{h} = 61{,}2\,\text{MWh} \approx 61\,\text{MWh}$
+**Vastaus:** noin $61\,\text{MWh}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea tehon vain noin kahden numeron tarkkuudella.
+**Järkevyys:** Teho on noin $0{,}5\,\text{MW}$ ja aikaa on noin $100\,\text{h}$, joten energia on noin $50\,\text{MWh}$. Energia on tehon ja ajan tulo vain siksi, että tuuli on oletettu tasaiseksi. Vaihtelevassa tuulessa teho muuttuu koko ajan. Silloin keskinopeudesta luettu teho ei anna oikeaa energiaa.
 
 ## fy4-15-L2-10
 **Annettu:** tehokäyrä pisteinä, tuulen nopeus kasvaa nopeudesta $9\,\text{m/s}$ nopeuteen $12\,\text{m/s}$
 **Kysytty:** tehon suhde $P_{12} : P_9$ ja sen vertailu kuutiolliseen malliin
-**Periaate:** Tuulen vertailuteho on verrannollinen nopeuden kolmanteen potenssiin. Jos hyötysuhde pysyy samana, myös sähköteho olisi. Todellisen voimalan tehokäyrä näyttää, miten sähköteho oikeasti muuttuu.
-**Kuvaajan lukeminen:** Nopeuden $9\,\text{m/s}$ kohdalla pisteen korkeus on $P_9 = 1017\,\text{kW}$. Nopeuden $12\,\text{m/s}$ kohdalla se on $P_{12} = 1637\,\text{kW}$. Käyrä alkaa jo taipua kohti nimellistehoa $1650\,\text{kW}$.
+**Periaate:** Tuulen vertailuteho on verrannollinen nopeuden kolmanteen potenssiin. Jos hyötysuhde pysyisi samana, myös sähköteho olisi verrannollinen nopeuden kolmanteen potenssiin. Todellisen voimalan tehokäyrä näyttää, miten sähköteho oikeasti muuttuu.
+**Kuvaajan lukeminen:** Nopeuden $9\,\text{m/s}$ kohdalla pisteen korkeus on noin $P_9 = 1020\,\text{kW}$. Nopeuden $12\,\text{m/s}$ kohdalla se on noin $P_{12} = 1640\,\text{kW}$. Käyrä alkaa jo taipua kohti nimellistehoa $1650\,\text{kW}$.
 **Kaava:** todellinen suhde $k = \dfrac{P_{12}}{P_9}$ ja kuutiollisen mallin suhde $k_\text{malli} = \left(\dfrac{v_2}{v_1}\right)^3$
 **Muunnokset:** Kumpikin teho on yksikössä $\text{kW}$. Yksikkö supistuu, joten muunnoksia ei tarvita.
-**Sijoitus:** $\dfrac{P_{12}}{P_9} = \dfrac{1637\,\text{kW}}{1017\,\text{kW}} = 1{,}6096$ ja malli: $\left(\dfrac{12\,\text{m/s}}{9\,\text{m/s}}\right)^3 = 2{,}370$
-**Vastaus:** teho kasvaa noin $1{,}61$-kertaiseksi. Vastauksessa on kolme merkitsevää numeroa, koska luetut tehot on annettu kolmella tai neljällä numerolla. Kuutiollinen malli antaisi $2{,}37$-kertaisen tehon.
+**Sijoitus:** $\dfrac{P_{12}}{P_9} = \dfrac{1640\,\text{kW}}{1020\,\text{kW}} = 1{,}608 \approx 1{,}6$ ja malli: $\left(\dfrac{12\,\text{m/s}}{9\,\text{m/s}}\right)^3 = 2{,}370$
+**Vastaus:** teho kasvaa noin $1{,}6$-kertaiseksi. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea tehot vain noin kahden numeron tarkkuudella. Kuutiollinen malli antaisi $2{,}37$-kertaisen tehon.
 **Järkevyys:** Ero johtuu siitä, että voimalan teho lähestyy nimellistehoa $1650\,\text{kW}$. Generaattori ei voi ylittää sitä, ja lapoja käännetään päästämään osa tuulesta ohi. Silloin hyötysuhde pienenee, eikä kuutiollinen malli enää päde. Heikommassa tuulessa teho kasvaa lähes kuution mukaan, esimerkiksi nopeuksilla $5\,\text{m/s}$ ja $10\,\text{m/s}$.
 
 ## fy4-15-L2-11
@@ -284,7 +284,7 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 
 **Arvio päässä.** Nopeus on $v \approx 14\,\text{m/s}$ ja $v^3 \approx 2700\,\text{m}^3/\text{s}^3$. Siis $P \approx 1{,}8\cdot10^{3}\,\text{W}$. Suuruusluokka on noin $10^{3}\,\text{W}$.
 
-**Tarkempi lasku.** $$\begin{aligned} &P \\ &= 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \\ &\approx 1{,}7\cdot10^{3}\,\text{W} \end{aligned}$$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$.
+**Tarkempi lasku.** $$\begin{aligned} &P \\ &= 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \\ &\approx 1{,}7\cdot10^{3}\,\text{W} \end{aligned}$$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{3}\,\text{W}$. Perustelu: $P = \tfrac{1}{2}\rho A v^3$ ja $50\,\text{km/h} = 13{,}9\,\text{m/s}$.
 

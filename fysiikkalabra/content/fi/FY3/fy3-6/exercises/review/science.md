@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4ad3f525c5c3781f
-SCOPE: delta added-exercise from 093bce03ecb85ed2 base 7c23a78e2fbb
+CONTENT-HASH: 2e65149e5ecf84ad
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- fy3-6-L1-10: $Q = cm\Delta T$ is used with water that does not change state. The Periaate states that condition, as the guardrail asks. $\Delta T$ is the celsius difference, $28\,\text{K}$.
-- Recomputed: $4182\cdot150\cdot28 = 1{,}756\cdot10^{7}\,\text{J}$, which is the decade $10^{7}$. The extremes ($120\,\textsf{l}$ and $24\,\text{K}$; $180\,\textsf{l}$ and $32\,\text{K}$) give $1{,}20\cdot10^{7}$ and $2{,}41\cdot10^{7}\,\text{J}$, so the decade stays the same.
-- Distractors recomputed, each really wrong, with its error named correctly:
-  - $1{,}5\,\text{kg}$ gives $1{,}8\cdot10^{5}\,\text{J}$
-  - $15\,\textsf{l}$ gives $1{,}8\cdot10^{6}\,\text{J}$
-  - using $311\,\text{K}$ as $\Delta T$ gives $1{,}95\cdot10^{8}\,\text{J}$
-  - Exactly one option is correct.
-- The Järkevyys holds: $17{,}6\,\text{MJ} = 4{,}9\,\text{kWh}$, and $3\,\text{kW}$ takes $1{,}6\,\text{h}$.
-- The task gives $c = 4{,}182\,\text{kJ/(kg·K)}$ (MAFY) and the lesson uses 4190. That is a P9 small difference, not a contradiction.
-- The litre-to-kilogram step is stated in the task.
-- answers.py: the asserts match my own decade computation.
-- The hash was the same at the start and the end.
+- Delta review: L2-05 (new data, answer and answers.py) and the copper-and-water mixture, read with their tasks; other tasks not re-read.
+- L2-05: the line through (0 s; 20,0 °C) and (300 s; 34,2 °C) gives 0,04733 K/s and c = 4225 J/(kg·K), answer 4200; a least-squares fit of the six points gives 4234, inside the 3 % tolerance.
+- L2-05: the line gives 25,68 °C at 120 s and 31,36 °C at 240 s, so 25,7 and 31,4 beside the table's 25,6 and 31,3 are right.
+- L2-05: the water takes in 29 749 J of 30 000 J (0,8 % less), so the losses now have the physically right sign and c comes out slightly above the table value.
+- Mixture: 49 600 (J/K)·°C : 2172 J/K = 22,84 °C; the corrected unit is right.
+- No old value (34,5 °C or 14,5 K) is left in the set.
+- Hash the same at the start and the end.

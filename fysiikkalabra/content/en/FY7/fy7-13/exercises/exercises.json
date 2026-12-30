@@ -15,7 +15,10 @@
       "text": "Light from a red laser, with a wavelength of $650\\,\\text{nm}$, hits perpendicularly a grating whose grating spacing is $2.00\\,\\mu\\text{m}$. At what angle from the direction of the central maximum is the first-order maximum?",
       "answer": 18.9656,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 71.03, "feedback": "You used the wrong function. In the grating equation the angle is measured from the central maximum: which function does it contain?"}
+      ]
     },
     {
       "id": "fy7-13-L1-03",
@@ -23,7 +26,10 @@
       "text": "Light hits perpendicularly a grating whose grating spacing is $2.50\\,\\mu\\text{m}$. The second-order maximum is at an angle of $30.0^\\circ$ from the direction of the central maximum. What is the wavelength of the light? Give the answer in nanometres.",
       "answer": 625.0,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1250, "feedback": "Check the order $k$. It belongs in the grating equation."}
+      ]
     },
     {
       "id": "fy7-13-L1-04",
@@ -31,7 +37,10 @@
       "text": "A screen is $1.20\\,\\text{m}$ from a grating, perpendicular to the beam of a laser. The first-order maximum is $30.0\\,\\text{cm}$ from the central maximum on the screen. At what angle from the direction of the central maximum is the maximum?",
       "answer": 14.0362,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 75.96, "feedback": "You divided the legs the wrong way round. Draw the triangle and mark the angle asked for: which distance is opposite to it?"}
+      ]
     },
     {
       "id": "fy7-13-L1-05",
@@ -39,7 +48,11 @@
       "text": "The wavelength of the light of a helium-neon laser is $633\\,\\text{nm}$. When the light hits a grating perpendicularly, the first-order maximum is at an angle of $22.0^\\circ$ from the direction of the central maximum. What is the grating spacing? Give the answer in micrometres.",
       "answer": 1.6898,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6827, "feedback": "You used the cosine. Check the grating equation."},
+        {"value": 0.2371, "feedback": "You solved for the grating spacing wrongly. At this angle the spacing must be larger than the wavelength."}
+      ]
     },
     {
       "id": "fy7-13-L1-06",
@@ -81,7 +94,10 @@
       ],
       "answer": 32.1407,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15.43, "feedback": "Check the order $k$. It belongs in the grating equation."}
+      ]
     },
     {
       "id": "fy7-13-L1-08",
@@ -93,7 +109,11 @@
       "answer": 4,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {"value": 5, "feedback": "The order is a whole number and a sine is at most 1. Which way must you round?"},
+        {"value": 9, "feedback": "This is the number of all the maxima. The question asks for the highest order."}
+      ]
     },
     {
       "id": "fy7-13-L1-09",
@@ -125,11 +145,11 @@
         },
         {
           "text": "$10^{-3}\\,\\text{m}$",
-          "feedback": "Here the slit separation has been read ten times too large, $2.0\\,\\text{mm}$ instead of $0.20\\,\\text{mm}$: $633 \\cdot 10^{-9} \\cdot 2.0 : (2.0 \\cdot 10^{-3})$, so $6.3 \\cdot 10^{-4}\\,\\text{m}$, so the fringes would be less than a millimetre apart."
+          "feedback": "The coefficient $6.3$ is greater than $3$, so the order of magnitude is $10^{-2}\\,\\text{m}$."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Correct: at a small angle $\\Delta y = \\lambda L : d$. With $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m}$ and $d = 2.0 \\cdot 10^{-4}\\,\\text{m}$ this gives $\\Delta y = 6.3 \\cdot 10^{-3}\\,\\text{m}$, a few millimetres.",
+          "feedback": "Correct: at a small angle $\\Delta y = \\lambda L : d$. With $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m}$ and $d = 2.0 \\cdot 10^{-4}\\,\\text{m}$ this gives $\\Delta y = 6.3 \\cdot 10^{-3}\\,\\text{m}$. The coefficient $6.3$ is greater than $3$, so the order of magnitude is $10^{-2}\\,\\text{m}$.",
           "correct": true
         },
         {
@@ -147,7 +167,11 @@
       "answer": 7,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {"value": 3, "feedback": "This is the highest order. There are maxima on both sides of the central one."},
+        {"value": 9, "feedback": "The order is a whole number and a sine is at most 1. Which way must you round?"}
+      ]
     },
     {
       "id": "fy7-13-L2-02",
@@ -164,7 +188,11 @@
       "text": "The beam of a green laser, with a wavelength of $532\\,\\text{nm}$, hits perpendicularly a grating whose line density is not known. On a screen $1.00\\,\\text{m}$ from the grating the first-order maxima $k = 1$ and $k = -1$ are $66.8\\,\\text{cm}$ apart. How many lines per millimetre does the grating have?",
       "answer": 595.4827,
       "unit": "1/mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1044, "feedback": "Check the distance $x$. The given distance runs from the maximum $k = -1$ to the maximum $k = 1$."},
+        {"value": 627.8, "feedback": "You used the tangent in place of the sine. Find the angle from the distances first."}
+      ]
     },
     {
       "id": "fy7-13-L2-04",
@@ -172,7 +200,11 @@
       "text": "White light containing all wavelengths between $400$ and $700\\,\\text{nm}$ hits perpendicularly a grating with $300$ lines per millimetre. The screen is $1.00\\,\\text{m}$ from the grating, perpendicular to the light. How wide is the first-order spectrum on the screen, that is how far apart are its violet and red edges? Give the answer in centimetres.",
       "answer": 9.3916,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.48, "feedback": "This is the distance of one edge of the spectrum from the central maximum. The question asks for the width of the spectrum."},
+        {"value": 12.09, "feedback": "This is the distance of one edge of the spectrum from the central maximum. The question asks for the width of the spectrum."}
+      ]
     },
     {
       "id": "fy7-13-L2-05",
@@ -289,7 +321,7 @@
         },
         {
           "text": "The distance grows to about $3$ times the original.",
-          "feedback": "Here only the change of the grating has been taken into account. The screen also moves half as close, and at the same angle the maximum is then closer to the central maximum, because $x = L\\tan\\theta$."
+          "feedback": "Here only the change of the grating has been taken into account. The screen is also moved to half the distance, and at the same angle the maximum is then closer to the central maximum, because $x = L\\tan\\theta$."
         },
         {
           "text": "The distance grows to about $1.5$ times the original.",
@@ -340,7 +372,10 @@
       "text": "White light containing all wavelengths between $400$ and $700\\,\\text{nm}$ hits a grating perpendicularly. In the same direction as the red edge ($700\\,\\text{nm}$) of the second-order spectrum lies a third-order maximum of another wavelength. What is this wavelength? What does the result tell about the second- and third-order spectra? Give the answer in nanometres.",
       "answer": 466.6667,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1050, "feedback": "The ratio is upside down. For which order must the wavelength be smaller so that the direction is the same?"}
+      ]
     },
     {
       "id": "fy7-13-L3-02",
@@ -348,7 +383,10 @@
       "text": "A student studies a CD as a reflection grating. She makes a hole in a cardboard screen and directs the beam of a red laser, with a wavelength of $650\\,\\text{nm}$, through the hole perpendicularly onto the surface of the disc. The beams reflected from the disc must not be aimed at anyone's eyes. The screen is parallel to the disc, $10.0\\,\\text{cm}$ from it.\n\nThe first-order maxima reflected from the disc are seen on the screen on both sides of the hole, $89\\,\\text{mm}$ apart.\n\nWhat is the distance between adjacent tracks of the disc? Give the answer in micrometres.",
       "answer": 1.5988,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9777, "feedback": "Check the distance $x$. The given distance runs from one maximum to the other across the hole."}
+      ]
     },
     {
       "id": "fy7-13-L3-03",

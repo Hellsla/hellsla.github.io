@@ -1,23 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 755ee7fbf6e87d9d
+CONTENT-HASH: ffaf3970ec19483e
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-1 / ennuste-2 feedback — the feedback cites model values at 150 Hz and 50 Hz (ennuste-1) and 150 Hz (ennuste-2) that the student need not have recorded (the experiments ask for only one in-between frequency; koe-2 names 200 and 400 Hz only) — add "kirjaa myös 150 Hz" to the experiment intros, or word the feedback so that it does not need that value.
-- inquiry.json ennuste-1 — the prompt gives the first resonance (100 Hz) and the answer is the doubling, so the wrong options are weak. A prediction asking for the 3-loop frequency or a half-length string would be argued about more.
-- inquiry.json virhe — "yläpäästään suljetun urkupillin" is unclear. Fix: "toisesta päästä suljetun urkupillin".
-- inquiry.json virhe, second option — "ääni kulkee pillin edestakaisin, joten nopeus kerrotaan kahdella" is an implausible distractor; use the real confusion "suljetulle pillille käytetään samaa kaavaa v/(2L) kuin avoimelle".
-- inquiry.json koe-3 (optional) — compare only to koe 2 in words; add the ratio "f_2 = 2f_1 vs 3f_1" to the intro so the contrast with the closed pipe is made visible.
+- content/fi-easy/FY5/fy5-13/inquiry.json:55 (ennuste-1) — vastaus seuraa suoraan yhtälöstä v = fλ, joten vain yksi vaihtoehto koettelee "voimakkaampi heilutus" -ajatusta. — Kysy myös, mitä tapahtuu välitaajuudella.
+- content/fi-easy/FY5/fy5-13/inquiry.json:126 (koe-1, koe-2) — vain taajuutta muutetaan; Miksi-kysymyksen lyhenemistä ja kiristämistä ei tutkita. — Lisää valinnainen koe, jossa L muuttuu.
+- content/fi-easy/FY5/fy5-13/lesson.md:175 — "siirtymän solmu" ja "siirtymä" otetaan käyttöön selittämättä, kun aiemmin puhuttiin poikkeamasta. — "Siirtymä tarkoittaa sitä, kuinka paljon ilma on siirtynyt paikaltaan eli sen poikkeamaa."
+- assets/sims/fy5/fy5-13/sim.js — 50 Hz:llä lukema "Solmuja 1, kupuja 1", vaikka 1,0 mm:n pakkovärähtely ei ole seisova aalto. — Mainitse käyttöohjeessa tai näytä "ei selvää seisovaa aaltoa".
+- content/fi-easy/FY5/fy5-13/inquiry.json:359 — 113 Hz:n palaute niputtaa kaksi eri virhettä. — Kysy, kumman opiskelija teki.
 
 ## Checked
-- Path: prior lessons (reflection, superposition, v = fλ) are named; the hook (jump rope) is answered in the reflection and the theory; slot goals (solmut, kuvut, string and air column) are covered without extras.
-- Predictions: two, each refutable by its experiment (min 3 frequencies); the options carry misconception-based feedback (λ = L, even multiples, 3/2 ratio).
-- Simulation: its values emerge from boundary conditions (eigenfrequencies are not input); the graph of points shows resonance peaks; model values are called model values; the model limits (damping, no end correction) are stated.
-- Locked parameters and the one varied one (f) make experiments 1 and 2 controlled; the conclusion's model answer matches the data (100/200/300 Hz; 100/300/500 Hz).
-- Figures: hero, superposition, solmut, kieli, putket and the four option figures are legible in the 390 px captures; the descriptions give the data but not the answer to the predictions.
-- Worked example: seven stages, one step per stage, with a sanity check; it does not repeat the transfer task (didgeridoo).
-- Misconception section and exit ticket test the core idea (λ = 2L, closed pipe odd harmonics); the answers are consistent with the lesson (4 nodes, 3 antinodes).
-- Finnish: readable at easy level; terms match the glossary; case after number + unit is correct.
-- Phone: the simulation fits at 390 px, the controls and readout are readable; at 1280 px the lab sits beside the experiments. Workload is about one lesson (optional items marked).
-- Exercises were not judged (a separate review).
+- Luettu paketin oppitunti, tutkimuspolku ja lähtölippu; kaappauksista contact-1. Simulaatiota ajettiin suomenkielisellä sivulla 390 px:ssä (kieli ja suljettu putki, 300 Hz); en-version 390 ja 1280 px:n näkymät katsottiin.
+- Oppimispolku ja hook vastaavat slotin tavoitteita; Miksi-kysymyksiin vastataan.
+- Ennusteet ennen näyttöä, kokeet voivat kumota väärät vaihtoehdot.
+- Vaihtoehtokuvissa kussakin yksi tunnistettava virhe ja sitä nimeävä palaute.
+- Esimerkki vaiheistettu; lähtölippu testaa ydinasian.

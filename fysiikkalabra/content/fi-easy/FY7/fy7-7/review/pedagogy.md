@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5499af1baa0bf417
+CONTENT-HASH: 675b7a2bf22c879b
 
 ## Blocking
+(none)
 
 ## Polish
-- lesson.md "Tehollinen arvo" — the factor 1/√2 follows 'keskiarvo on puolet huippuarvosta' without showing why — optional one short sentence
-- inquiry.json ennuste-asento — the prediction's answer can only be tested by pausing the sim at the voltage peak; this is asked in koe-1's intro but not in the sim's howto — add one line there ("pysäytä huipussa" / equivalent) so the refuting observation is not missed.
+- content/fi-easy/FY7/fy7-7/lesson.md:164 — the derivation uses $\theta$ for the velocity–field angle, while line 16 calls the coil's turning angle $\varphi$ (the simulation uses $\theta$) — add that $\theta$ equals the turning angle $\varphi$.
+- content/fi-easy/FY7/fy7-7/inquiry.json:141 — Koe 1 records only $e_0$ and $T$, so prediction 1 (position) rests on catching the peak by pausing and the reveal comes without it — add a prompt to step to the peak, or name the position in the row.
+- content/fi-easy/FY7/fy7-7/inquiry.json:296 — "Käämit pysyvät paikallaan" but the task has one coil — "Käämi pysyy paikallaan ja magneetti pyörii."
+- content/fi-easy/FY7/fy7-7/inquiry.json:330 — the page shows "Laskutehtävä: Laske: vedenkeittimen virta" — title "2. Vedenkeittimen virta".
 
 ## Checked
-- Learning path: flux, rate of change, sinusoidal voltage, peak value, rms; the hook question is answered in the sections and the reflect item; slot goals (generator, sinusoidal origin, wind power) met, no extras.
-- Predictions (position of peak voltage, doubled frequency) are arguable beforehand; koe-1 locks N and B, varies f, and can refute both; the conclusion's ratio e0:f vs NBA·2π lets the student find the formula.
-- Option feedback read line by line in this language: distractors map to real misconceptions (flux = voltage, constant voltage, quadrupling), feedback repairs rather than restates.
-- Worked example is staged one step per stage, units and sanity check present; siirto and tarkistus-2 have progressive hints and mistake feedback; exit ticket tests rms/peak and why the magnet rotates.
-- Language: short sentences, difficult words explained in place (homogeeninen eli joka kohdassa samanlainen, jaksonaika eli yhden kierroksen kesto), glossary terms consistent with fi.
-- Sim after-change captures (390, 1280, extra before/after): only graphics changed; shaded poles, copper coil, white-edged arrows and glow under traces are legible, colours match labels (green flux/field, violet voltage, blue velocity), cross/dot not colour-alone, nothing clipped; the before/after differences are the rotation phase only.
-- Phone layout and 1280 px wide layout already tested; captures show no clipping.
+- Path: flux, $\Phi(t)$ slope, voltage, derivation, effective value; opening question answered, wind power covered.
+- Two predictions the sweep and pausing can refute; variables locked in both experiments.
+- Simulation picture, graphs and readout readable at 390 and 1280 px.
+- Theory figures beside their text; worked example in seven stages.
+- Siirto and checks: feedback names each misconception; exit ticket tests the core.

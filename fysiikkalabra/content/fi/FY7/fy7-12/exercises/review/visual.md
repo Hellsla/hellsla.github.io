@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7a87d9ecb4c08
-SCOPE: delta added-exercise from 8f2ecbbabde652e0 base 80871a5bf658
+CONTENT-HASH: 7261a0d6adb11a49
 
 ## Blocking
 
-
 ## Polish
-- [Minor] solutions.md fy7-12-L2-10 Tarkempi lasku and Vastaus — "Kerroin 4,9" and "1,45..." mantissa in plain text beside $3$ in maths — set "$4{,}9$" as maths, as the other tasks do.
+- [Minor] card 12-23 — the three Viiveluvut fractions (A, B, C) stack with almost no line space at 390 px — set them as separate display rows. The changed feedback with √10 was read in the diff, not triggered.
 
 ## Checked
-- fy7-12-open-exercises-L2-1280-12 and -13: new task 2-10, wrong-reason options, solution rows, Järkevyys; render cleanly, no clipping.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-12.html with the solutions open (changed steps only).
+- Cards: 12-19, 12-23, 12-24, the graph task with the 1,7·10^5 km/s answer.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,0 +1,440 @@
+{
+ "v": 1,
+ "id": "fy9-r-olomuodon-lampo",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-lampo"
+ ],
+ "taito": "olomuodon-lampo",
+ "siemen": 20261502,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "olomuoto-sulaminen-q",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "s": {
+     "yksikko": "kJ/kg",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jaapala",
+     "alue": {
+      "s": [
+       "334",
+       "334"
+      ],
+      "m": [
+       "100",
+       "400"
+      ]
+     }
+    },
+    {
+     "id": "jaalohkare",
+     "alue": {
+      "s": [
+       "334",
+       "334"
+      ],
+      "m": [
+       "300",
+       "900"
+      ]
+     }
+    },
+    {
+     "id": "lumi",
+     "alue": {
+      "s": [
+       "334",
+       "334"
+      ],
+      "m": [
+       "200",
+       "600"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "s * m",
+    "yksikko": "kJ",
+    "sn": "m",
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "olomuoto-sulaminen-q-ei-kilo",
+     "kaava": "s * m"
+    },
+    {
+     "id": "olomuoto-sulaminen-q-kerroin-vaarin",
+     "kaava": "s * m * 1000"
+    }
+   ]
+  },
+  {
+   "id": "olomuoto-hoyrystyminen-q",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "r": {
+     "yksikko": "kJ/kg",
+     "sn": 4
+    },
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kiuas",
+     "alue": {
+      "r": [
+       "2260",
+       "2260"
+      ],
+      "m": [
+       "20.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "keitto",
+     "alue": {
+      "r": [
+       "2260",
+       "2260"
+      ],
+      "m": [
+       "50.0",
+       "400"
+      ]
+     }
+    },
+    {
+     "id": "kuivuu",
+     "alue": {
+      "r": [
+       "2260",
+       "2260"
+      ],
+      "m": [
+       "100",
+       "400"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "r * m",
+    "yksikko": "kJ",
+    "sn": "m",
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "olomuoto-hoyrystyminen-q-ei-kilo",
+     "kaava": "r * m"
+    },
+    {
+     "id": "olomuoto-hoyrystyminen-q-kerroin-vaarin",
+     "kaava": "r * m * 1000"
+    }
+   ]
+  },
+  {
+   "id": "olomuoto-hoyrystyminen-mj",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "r": {
+     "yksikko": "kJ/kg",
+     "sn": 4
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kattila",
+     "alue": {
+      "r": [
+       "2260",
+       "2260"
+      ],
+      "m": [
+       "5.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "teollisuus",
+     "alue": {
+      "r": [
+       "2260",
+       "2260"
+      ],
+      "m": [
+       "1.00",
+       "10.0"
+      ]
+     }
+    },
+    {
+     "id": "pyykki",
+     "alue": {
+      "r": [
+       "2260",
+       "2260"
+      ],
+      "m": [
+       "2.00",
+       "5.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "r * m",
+    "yksikko": "MJ",
+    "sn": "m",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "olomuoto-hoyrystyminen-mj-ei-mega",
+     "kaava": "r * m"
+    },
+    {
+     "id": "olomuoto-hoyrystyminen-mj-kerroin-vaarin",
+     "kaava": "r * m * 1000"
+    }
+   ]
+  },
+  {
+   "id": "olomuoto-sulaminen-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "Q": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "s": {
+     "yksikko": "kJ/kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jaahdytys",
+     "alue": {
+      "Q": [
+       "20.0",
+       "150"
+      ],
+      "s": [
+       "334",
+       "334"
+      ]
+     }
+    },
+    {
+     "id": "jaatikko",
+     "alue": {
+      "Q": [
+       "100",
+       "300"
+      ],
+      "s": [
+       "334",
+       "334"
+      ]
+     }
+    },
+    {
+     "id": "jaakaappi",
+     "alue": {
+      "Q": [
+       "40.0",
+       "250"
+      ],
+      "s": [
+       "334",
+       "334"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Q / s",
+    "yksikko": "g",
+    "sn": "Q",
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "olomuoto-sulaminen-m-ei-grammoja",
+     "kaava": "Q / s"
+    },
+    {
+     "id": "olomuoto-sulaminen-m-kaanteinen",
+     "kaava": "s / Q * 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "olomuoto-sulaminen-q",
+   "syote": {
+    "s": "334",
+    "m": "250"
+   },
+   "vastaus": "83.5"
+  },
+  {
+   "variantti": "olomuoto-sulaminen-q",
+   "syote": {
+    "s": "334",
+    "m": "100"
+   },
+   "vastaus": "33.4"
+  },
+  {
+   "variantti": "olomuoto-sulaminen-q",
+   "syote": {
+    "s": "334",
+    "m": "900"
+   },
+   "vastaus": "301"
+  },
+  {
+   "variantti": "olomuoto-sulaminen-q",
+   "syote": {
+    "s": "334",
+    "m": "333"
+   },
+   "vastaus": "111"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-q",
+   "syote": {
+    "r": "2260",
+    "m": "150"
+   },
+   "vastaus": "339"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-q",
+   "syote": {
+    "r": "2260",
+    "m": "20.0"
+   },
+   "vastaus": "45.2"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-q",
+   "syote": {
+    "r": "2260",
+    "m": "400"
+   },
+   "vastaus": "904"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-q",
+   "syote": {
+    "r": "2260",
+    "m": "123"
+   },
+   "vastaus": "278"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-mj",
+   "syote": {
+    "r": "2260",
+    "m": "5.00"
+   },
+   "vastaus": "11.3"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-mj",
+   "syote": {
+    "r": "2260",
+    "m": "1.00"
+   },
+   "vastaus": "2.26"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-mj",
+   "syote": {
+    "r": "2260",
+    "m": "20.0"
+   },
+   "vastaus": "45.2"
+  },
+  {
+   "variantti": "olomuoto-hoyrystyminen-mj",
+   "syote": {
+    "r": "2260",
+    "m": "3.33"
+   },
+   "vastaus": "7.53"
+  },
+  {
+   "variantti": "olomuoto-sulaminen-m",
+   "syote": {
+    "Q": "100",
+    "s": "334"
+   },
+   "vastaus": "299"
+  },
+  {
+   "variantti": "olomuoto-sulaminen-m",
+   "syote": {
+    "Q": "20.0",
+    "s": "334"
+   },
+   "vastaus": "59.9"
+  },
+  {
+   "variantti": "olomuoto-sulaminen-m",
+   "syote": {
+    "Q": "300",
+    "s": "334"
+   },
+   "vastaus": "898"
+  },
+  {
+   "variantti": "olomuoto-sulaminen-m",
+   "syote": {
+    "Q": "150",
+    "s": "334"
+   },
+   "vastaus": "449"
+  }
+ ]
+}

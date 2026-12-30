@@ -61,25 +61,25 @@ $$. Tämä on lähellä tulosta. Päästö on vain vajaa neljännes kilogrammaa 
 **Järkevyys:** Pyöristetyillä luvuilla $200\,\text{g/kWh} \cdot 2 \cdot 10^{6}\,\text{kWh} = 4 \cdot 10^{8}\,\text{g} = 4 \cdot 10^{8} \cdot 10^{-6}\,\text{t} = 400\,\text{t}$. Tämä on lähellä tulosta. Biomassalla kilowattitunnista syntyy $0{,}23\,\text{kg}$. Kaksi miljoonaa kilowattituntia antaa $0{,}23\,\text{kg} \cdot 2 \cdot 10^{6} = 460\,000\,\text{kg} = 460\,000 \cdot 0{,}001\,\text{t} = 460\,\text{t}$.
 
 ## fy2-8-L2-02
-**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja tuulivoiman $e_2 = 12\,\text{g/kWh}$
+**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja kattopaneelien $e_2 = 41\,\text{g/kWh}$
 **Kysytty:** päästöjen pieneneminen $m_1 - m_2$ tonneina
 **Periaate:** Energian määrä pysyy samana. Vain tuotantotapa vaihtuu. Päästöjen pieneneminen on vanhan ja uuden päästön erotus. Kummankin päästö on kerroin kertaa energia.
 **Kaava:** $m_1 = e_1 \cdot E$ ja $m_2 = e_2 \cdot E$, joten $m_1 - m_2 = e_1 \cdot E - e_2 \cdot E = (e_1 - e_2) \cdot E$
 **Muunnokset:** Kilowattitunnit supistuvat, joten tulos tulee grammoina. Lopuksi $1\,\text{g} = 10^{-6}\,\text{t}$.
 **Sijoitus:** $$
 \begin{aligned}
-m_1 - m_2 &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
+m_1 - m_2 &= (820\,\text{g/kWh} - 41\,\text{g/kWh}) \\
 &\cdot 3600\,\text{kWh} \\
-&= 808\,\text{g/kWh} \\
+&= 779\,\text{g/kWh} \\
 &\cdot 3600\,\text{kWh} \\
-&= 2\,908\,800\,\text{g} \\
-&= 2\,908\,800 \\
+&= 2\,804\,400\,\text{g} \\
+&= 2\,804\,400 \\
 &\cdot 10^{-6}\,\text{t} \\
-&= 2{,}9088\,\text{t}
+&= 2{,}8044\,\text{t}
 \end{aligned}
 $$
-**Vastaus:** $2{,}9\,\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimissa $820\,\text{g/kWh}$ ja $12\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
-**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja tuulella $12 \cdot 3600\,\text{g} = 43\,200\,\text{g} = 43\,200 \cdot 10^{-6}\,\text{t} \approx 0{,}043\,\text{t}$. Tuulella päästö on lähes nolla kivihiileen verrattuna. Säästö on siis lähes koko kivihiilen päästö.
+**Vastaus:** $2{,}8\,\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimissa $820\,\text{g/kWh}$ ja $41\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
+**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja kattopaneeleilla $41 \cdot 3600\,\text{g} = 147\,600\,\text{g} = 147\,600 \cdot 10^{-6}\,\text{t} \approx 0{,}15\,\text{t}$. Kattopaneelien päästö on vain $5\,\%$ kivihiilen päästöstä. Säästö on siis hieman pienempi kuin kivihiilen päästö.
 
 ## fy2-8-L2-03
 **Annettu:** päästö $m = 12\,\text{t}$; maakaasun päästökerroin $e = 490\,\text{g/kWh}$
@@ -99,7 +99,7 @@ $$
 **Muunnokset:** Yksikkö $\text{MJ}$ supistuu: $\text{g/MJ} \cdot \text{MJ/kWh} = \text{g/kWh}$.
 **Sijoitus:** $e_\text{kWh} = 69\,\text{g/MJ} \cdot 3{,}6\,\text{MJ/kWh} = 248{,}4\,\text{g/kWh}$
 **Vastaus:** $250\,\text{g/kWh}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimessa $69\,\text{g/MJ}$.
-**Järkevyys:** Pyöristetyillä luvuilla $70 \cdot 3{,}6 = 252$. Tämä on lähellä tulosta. Luku on päästö polttoaineen energiaa kohti. Se ei ole koko elinkaari. Siksi se ei ole sama asia kuin taulukon sähkön päästökerroin. Taulukon $\text{g/kWh}$ tarkoittaa tuotettua sähköä. Tämä luku tarkoittaa poltettua polttoainetta. Sähköä kohti päästö olisi suurempi. Voimalassa vain osa polttoaineen energiasta muuttuu sähköksi, ja loput on hukkalämpöä.
+**Järkevyys:** Pyöristetyillä luvuilla $70 \cdot 3{,}6 = 252$. Tämä on lähellä tulosta. Luku on päästö polttoaineen energiaa kohti. Siinä ei ole mukana koko elinkaarta. Siksi se ei ole sama asia kuin taulukon sähkön päästökerroin. Taulukon $\text{g/kWh}$ tarkoittaa tuotettua sähköä. Tämä luku tarkoittaa poltettua polttoainetta. Sähköä kohti päästö olisi suurempi. Voimalassa vain osa polttoaineen energiasta muuttuu sähköksi, ja loput on hukkalämpöä.
 
 ## fy2-8-L3-01
 **Annettu:** bensiiniauto $V = 6{,}0\,\textsf{l}$ sadalla kilometrillä, $32\,\text{MJ/}\textsf{l}$, $69\,\text{g/MJ}$; sähköauto $E = 18\,\text{kWh}$ sadalla kilometrillä
@@ -146,14 +146,14 @@ $$.
 **Periaate:** Sää on ilmakehän tila tietyssä paikassa tiettynä hetkenä tai lyhyenä aikana. Ilmasto on sään pitkän ajan keskiarvo ja vaihtelu alueella. Aikaa on yleensä vähintään kolmekymmentä vuotta.
 **Mallivastaus:** Ilmastoa kuvaa väite, jonka mukaan tammikuun keskilämpötila on vuosien 1991–2020 jaksolla noin $-10\,{}^\circ\text{C}$. Muut väitteet kertovat yksittäisestä päivästä, yöstä tai viikosta, joten ne ovat säätä. Yksi kylmä päivä tai lämmin viikko ei kerro ilmastosta mitään. Sää vaihtelee paljon ilmaston keskiarvon ympärillä.
 ## fy2-8-L1-08
-**Annettu:** energia $E = 40\,000\,\text{kWh}$; ydinvoiman päästökerroin $e = 12\,\text{g/kWh}$
-**Kysytty:** päästö $m$ kilogrammoina
-**Periaate:** Päästö on suoraan verrannollinen tuotettuun energiaan. Päästökerroin kertoo päästön yhtä kilowattituntia kohti. Päästö saadaan siis kertomalla energia päästökertoimella.
-**Kaava:** $m = e \cdot E$
-**Muunnokset:** Kilowattitunnit supistuvat, joten tulos tulee grammoina. Grammat muutetaan kilogrammoiksi: $1\,\text{g} = 0{,}001\,\text{kg}$.
-**Sijoitus:** $m = 12\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 480\,000\,\text{g} = 480\,000 \cdot 0{,}001\,\text{kg} = 480\,\text{kg}$
-**Vastaus:** $480\,\text{kg}$. Tuloksessa on kaksi merkitsevää numeroa, kuten päästökertoimessa $12\,\text{g/kWh}$.
-**Järkevyys:** Pyöristetyillä luvuilla $10\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 400\,000\,\text{g} = 400\,\text{kg}$. Tämä on lähellä tulosta. Sama sähkö kivihiilellä antaisi $820\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 32\,800\,000\,\text{g} = 32\,800\,\text{kg}$. Se on noin $68$ kertaa enemmän ($820 : 12 \approx 68$).
+**Annettu:** tuulisähkön päästökerroin $e_\text{t} = 12\,\text{g/kWh}$; kivihiilisähkön päästökerroin $e_\text{k} = 820\,\text{g/kWh}$; kivihiilisähköä $E_\text{k} = 1\,\text{kWh}$
+**Kysytty:** tuulisähkön energia $E_\text{t}$, jonka päästö on yhtä suuri
+**Periaate:** Päästö on päästökertoimen ja energian tulo. Kummankin sähkön päästö asetetaan yhtä suureksi.
+**Kaava:** $m = eE$, joten $e_\text{t} E_\text{t} = e_\text{k} E_\text{k}$ ja $E_\text{t} = \dfrac{e_\text{k} E_\text{k}}{e_\text{t}}$
+**Muunnokset:** Ei tarvita: molemmat kertoimet ovat grammoina kilowattituntia kohti.
+**Sijoitus:** $E_\text{t} = \dfrac{820\,\text{g/kWh} \cdot 1\,\text{kWh}}{12\,\text{g/kWh}} = 68{,}3\,\text{kWh}$
+**Vastaus:** $68\,\text{kWh}$. Tuloksessa on kaksi merkitsevää numeroa kuten päästökertoimessa $12\,\text{g/kWh}$.
+**Järkevyys:** Kivihiilisähkön päästökerroin on lähes $70$-kertainen tuulisähköön verrattuna. Tarkistus: $12\,\text{g/kWh} \cdot 68\,\text{kWh} = 816\,\text{g}$, lähellä yhden kivihiilikilowattitunnin päästöä $820\,\text{g}$.
 
 ## fy2-8-L2-05
 **Annettu:** pitoisuus vuonna $2005$ on $c_1 = 380\,\text{ppm}$ ja vuonna $2020$ $c_2 = 414\,\text{ppm}$; malli on suora jaksolla $2005$–$2020$ (lähde: NOAA, Mauna Loan vuosikeskiarvot, pyöristetty)
@@ -210,7 +210,7 @@ c(2040) &= 414\,\text{ppm} \\
 \end{aligned}
 $$
 c) Koko aineiston kasvunopeus on $k = (414 - 317)\,\text{ppm} : 60\,\text{a} = 97\,\text{ppm} : 60\,\text{a} \approx 1{,}6\,\text{ppm/a}$, ja ennuste on $414\,\text{ppm} + 1{,}6\,\text{ppm/a} \cdot 20\,\text{a} \approx 414\,\text{ppm} + 32\,\text{ppm} = 446\,\text{ppm}$.
-**Vastaus:** b) Ennuste vuodelle $2040$ on noin $458\,\text{ppm}$. Tuloksessa on kolme merkitsevää numeroa. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$ eli $12\,\text{ppm}$ vähemmän.
+**Vastaus:** b) Pitoisuus kasvaa $44\,\text{ppm}$. Ennuste vuodelle $2040$ on siis noin $458\,\text{ppm}$. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$ eli $12\,\text{ppm}$ vähemmän.
 **Järkevyys:** Viimeisen jakson muutos $44\,\text{ppm}$ on kaksi kertaa ensimmäisen jakson muutos $22\,\text{ppm}$. Ennuste $458\,\text{ppm}$ on suurempi kuin nykyinen $414\,\text{ppm}$. Näin pitää olla, kun pitoisuus kasvaa.
 **Johtopäätös:** Taulukon pisteet eivät ole samalla suoralla. Kasvunopeus on kasvanut joka jaksolla ($1{,}1$, $1{,}6$ ja $2{,}2\,\text{ppm/a}$), eli kasvu kiihtyy. Siksi koko aineiston keskimääräinen kasvunopeus aliarvioi nykyistä kasvua. Viimeisen jakson suora on uskottavampi ennuste. Sekin voi silti aliarvioida, jos kasvu jatkaa kiihtymistä.
 
@@ -267,7 +267,7 @@ Päästö muuttui, vaikka tuotanto ei muuttunut.
 **Kaava:** $E = Hm$ ja $m_\text{CO2} = eE$, joten $m_\text{CO2} = e \cdot H \cdot m$
 **Muunnokset:** $5170\,\text{g} = 5{,}17\,\text{kg}$, koska $1000\,\text{g} = 1\,\text{kg}$.
 **Sijoitus:** $E = 47\,\tfrac{\text{MJ}}{\text{kg}} \cdot 2{,}0\,\text{kg} = 94\,\text{MJ}$ ja $m_\text{CO2} = 55\,\tfrac{\text{g}}{\text{MJ}} \cdot 94\,\text{MJ} = 5170\,\text{g} = 5{,}17\,\text{kg}$
-**Vastaus:** $m_\text{CO2} \approx 5{,}2\,\text{kg}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $47\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** $m_\text{CO2} \approx 5{,}2\,\text{kg}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $47\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Yhdestä kilogrammasta maakaasua syntyy noin $2{,}6\,\text{kg}$ hiilidioksidia. Hiilidioksidia syntyy siis noin $2{,}6$ kertaa niin paljon kuin kaasua on. Näin käy hiilivedyillä, koska palaessa hiili yhtyy happeen.
 
 ## fy2-8-L2-09
@@ -310,7 +310,7 @@ d) Päästökerroin kertoo vain kasvihuonekaasujen määrän tuotettua sähköä
 ## fy2-8-L2-11
 **Annettu:** taulukosta tuulivoima $P_\text{t}$, tuotanto $P$ ja kulutetun sähkön päästöarvio $e$ kolmena hetkenä (Fingrid, Sähköjärjestelmän tila, näkymä Tänään, luettu 16. marraskuuta 2026), sekä energia $E = 10\,\text{kWh}$
 **Kysytty:** a) tuulivoiman osuus tuotannosta prosentteina; b) päästö $m$ yksikössä $\text{g}$ jokaisena hetkenä (vastauskenttään klo 10:00); c) miksi $e$ on pienin, kun tuulivoiman osuus on suurin
-**Periaate:** Osuus on tuulivoiman teho jaettuna tuotannon kokonaisteholla. Päästö on päästökerroin kertaa energia, $m = eE$, koska $e$ kertoo päästön kulutettua kilowattituntia kohti. Vertaamme kolmea hetkeä, jolloin sama energia $10\,\text{kWh}$ on aina sama, joten päästön ero tulee vain $e$:stä.
+**Periaate:** Osuus on tuulivoiman teho jaettuna tuotannon kokonaisteholla. Päästö on päästökerroin kertaa energia, $m = eE$, koska $e$ kertoo päästön kulutettua kilowattituntia kohti. Vertaamme kolmea hetkeä. Jokaisella hetkellä energia on sama $10\,\text{kWh}$, joten päästön ero tulee vain $e$:stä.
 **Kaava:** osuus $= \dfrac{P_\text{t}}{P} \cdot 100\,\%$ ja $m = eE$
 **Muunnokset:** Osuudessa yksikkö $\text{MW}$ supistuu pois. Päästö saadaan suoraan grammoina, koska $\text{g/kWh} \cdot \text{kWh} = \text{g}$.
 **Sijoitus:**
@@ -328,7 +328,7 @@ b) Klo 08:00: $m = 13{,}7\,\text{g/kWh} \cdot 10\,\text{kWh} = 137\,\text{g}$
 b) Klo 10:00: $m = 15{,}0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 
 **Vastaus:** b) Klo 10:00 päästö on $m = 150\,\text{g}$, kolme merkitsevää numeroa kuten päästöarviossa $15{,}0\,\text{g/kWh}$ ($10\,\text{kWh}$ on tehtävän asettama tarkka arvo). Klo 01:00 päästö on $98\,\text{g}$ ja klo 08:00 $137\,\text{g}$. a) Tuulivoiman osuus on $59{,}7\,\%$, $53{,}4\,\%$ ja $50{,}7\,\%$.
-**Järkevyys:** Pyöreillä luvuilla $15 \cdot 10 = 150\,\text{g}$. Vertailun vuoksi kivihiilisähkö ($820\,\text{g/kWh}$, oppitunnin taulukko) antaisi $8200\,\text{g}$, noin $55$ kertaa enemmän, joten suomalainen sähkö on näinä hetkinä hyvin vähäpäästöistä. Suunta on oikea: kun tuulivoiman osuus pienenee, $e$ kasvaa.
+**Järkevyys:** Pyöreillä luvuilla $15 \cdot 10 = 150\,\text{g}$. Vertailun vuoksi kivihiilisähkö ($820\,\text{g/kWh}$, oppitunnin taulukko) antaisi $8200\,\text{g}$. Luku $820$ on elinkaariarvo, mutta Fingridin arvio ei ole. Siksi tarkkaa kerrointa ei voi laskea. Suomalainen sähkö on kuitenkin näinä hetkinä hyvin vähäpäästöistä. Suunta on oikea: kun tuulivoiman osuus pienenee, $e$ kasvaa.
 **Johtopäätös:** a) Kun tuulivoiman osuus on suurin ($59{,}7\,\%$), kulutetun sähkön päästöarvio on pienin ($9{,}8\,\text{g/kWh}$). Kun osuus on pienin ($50{,}7\,\%$), arvio on suurin ($15{,}0\,\text{g/kWh}$).
 
 c) Tuulivoimalassa ei polteta polttoainetta, joten sen päästö käytön aikana on käytännössä nolla (koko elinkaarenkin päästökerroin on vain $11\text{–}12\,\text{g/kWh}$). Fingridin arvio ei ole elinkaariarvio. Siksi mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä, koska arvio on koko tuotannon ja tuonnin keskiarvo.
@@ -356,7 +356,7 @@ c) Tuulivoimalassa ei polteta polttoainetta, joten sen päästö käytön aikana
 
 ## fy2-8-L3-06
 **Annettu:** päästökertoimet $e$ vuosina $2000$ ja $2025$: Suomi $246{,}82$ ja $57{,}47\,\text{g/kWh}$, Puola $954{,}6$ ja $588{,}6\,\text{g/kWh}$, Tanska $627{,}89$ ja $114{,}41\,\text{g/kWh}$, sekä hiilen, ydinvoiman ja tuulivoiman osuudet (taulukosta, Our World in Data / Ember, luettu 16. marraskuuta 2026)
-**Kysytty:** a) muutos $\Delta e$ yksikössä $\text{g/kWh}$ kussakin maassa; b) suhteellinen muutos prosentteina (vastauskenttään Suomi); c) selitys tuotantoosuuksien avulla; d) mitä elinkaaren päästöt tarkoittavat ja miksi pelkkä voimalaitoksen päästö johtaa harhaan; e) väitteen arviointi
+**Kysytty:** a) muutos $\Delta e$ yksikössä $\text{g/kWh}$ kussakin maassa; b) suhteellinen muutos prosentteina (vastauskenttään Suomi); c) selitys tuotanto-osuuksien avulla; d) mitä elinkaaren päästöt tarkoittavat ja miksi pelkkä voimalaitoksen päästö johtaa harhaan; e) väitteen arviointi
 **Periaate:** Muutos on loppuarvo miinus alkuarvo, $\Delta e = e_{2025} - e_{2000}$. Suhteellinen muutos jakaa muutoksen alkuarvolla. Se kertoo, kuinka suuri muutos on alkutasoon verrattuna. Sama muutos $\text{g/kWh}$ on suuri, kun alkutaso on pieni. Se on pieni, kun alkutaso on suuri. Siksi maita verrataan suhteellisella muutoksella.
 **Kaava:** $\Delta e = e_{2025} - e_{2000}$ ja suhteellinen muutos $= \dfrac{\Delta e}{e_{2000}} \cdot 100\,\%$
 **Muunnokset:** Kaikki arvot ovat samassa yksikössä $\text{g/kWh}$, joten muunnoksia ei tarvita. Suhde muutetaan prosenteiksi kertomalla luvulla $100$.
@@ -367,7 +367,7 @@ a) Tanska: $\Delta e = 114{,}41 - 627{,}89 = -513{,}48\,\text{g/kWh}$
 b) Suomi: $\dfrac{-189{,}35}{246{,}82} \cdot 100\,\% = -76{,}72\,\%$
 b) Puola: $\dfrac{-366{,}0}{954{,}6} \cdot 100\,\% = -38{,}34\,\%$
 b) Tanska: $\dfrac{-513{,}48}{627{,}89} \cdot 100\,\% = -81{,}78\,\%$
-**Vastaus:** b) Suomen päästökerroin pieneni noin $77\,\%$ eli suhteellinen muutos on $-77\,\%$. Annetaan kaksi merkitsevää numeroa, koska elinkaaripäästöjen arvio on epävarmuudeltaan suurempi kuin $1\,\%$, joten lisänumerot eivät lisäisi tietoa. Puolassa muutos on $-38\,\%$ ja Tanskassa $-82\,\%$. a) Muutokset ovat noin $-189\,\text{g/kWh}$, $-366\,\text{g/kWh}$ ja $-513\,\text{g/kWh}$, joten absoluuttisesti suurin muutos on Tanskassa.
+**Vastaus:** b) Suomen päästökerroin pieneni noin $77\,\%$ eli suhteellinen muutos on $-77\,\%$. Annetaan kaksi merkitsevää numeroa, koska elinkaaripäästöjen arvion epävarmuus on suurempi kuin $1\,\%$, joten lisänumerot eivät lisäisi tietoa. Puolassa muutos on $-38\,\%$ ja Tanskassa $-82\,\%$. a) Muutokset ovat noin $-189\,\text{g/kWh}$, $-366\,\text{g/kWh}$ ja $-513\,\text{g/kWh}$, joten absoluuttisesti suurin muutos on Tanskassa.
 **Järkevyys:** Suomen vuoden $2025$ arvo on $57{,}47 : 246{,}82 = 0{,}233$ eli $23\,\%$ vuoden $2000$ arvosta, joten pieneneminen on $100\,\% - 23\,\% = 77\,\%$. Pyöreillä luvuilla $(60 - 250) : 250 = -0{,}76$. Tanskan loppuarvo on alle viidesosa alkuarvosta ($114{,}41 : 627{,}89 = 0{,}18$), joten noin $-82\,\%$ on uskottava. Tulosten etumerkki on negatiivinen, koska päästökerroin pieneni.
 **Johtopäätös:** a), b) Tanskassa muutos on suurin sekä $\text{g/kWh}$:na että suhteellisesti. Puolassa muutos $366\,\text{g/kWh}$ on suurempi kuin Suomessa $189\,\text{g/kWh}$. Suhteellinen muutos on kuitenkin pienempi ($38\,\%$ ja $77\,\%$), koska Puolan alkutaso oli paljon korkeampi.
 
@@ -381,5 +381,5 @@ Niiden rakentamisessa ja materiaaleissa syntyy kuitenkin päästöjä. Oppitunni
 
 e) Väite ei pidä. Taulukossa on vain kaksi vuotta, $2000$ ja $2025$. Se näyttää kokonaismuutoksen mutta ei sitä, mitä välivuosina tapahtui. Kehitys on voinut olla tasaista. Se on voinut olla myös äkillistä, esimerkiksi uuden voimalan tai sään (tuuli, vesi) takia.
 
-Päästökerroin on voinut kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin jokainen vuosi, jotka sivu näyttää. Luku koskee myös vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
+Päästökerroin on voinut kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin kaikki vuodet, jotka sivu näyttää. Luku koskee myös vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
 

@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: dc411e668a2be70e
+CONTENT-HASH: 0169b674ffdd295f
 
 ## Blocking
 
 ## Polish
-- inquiry.json tarkistus-3 `model` — the model answer is long and loops ("eikä kumpikaan tulkinta täsmää..."); the perceived-loudness aside confuses a 17-year-old who has only just met dB — fix: keep the 4 criteria's content in about four sentences and move the "10 dB kuulostaa puolta hiljaisemmalta" remark to one closing sentence.
-- lesson.md fig "asteikko" (capture fy5-15-fig-3-390.png) — the example-sound labels (moottorisaha … kuiskaus) are pale grey on the cream background and read weakly on a phone; only the end labels are dark — fix: darken the label colour to the body text colour.
-- lesson.md:131 — the photo caption holds a long A-weighting/free-field explanation before the student has met the idea; it duplicates "Mitä mittari mittaa" — fix: shorten the caption to the place, the reading and "62 dB on noin tavallisen keskustelun taso".
-- lesson.md "Mitä mittari mittaa" (line 158) — one dense paragraph of pressure level, reference pressure and echoing rooms; beyond the slot's goals (intensiteettitaso) — fix: cut to 3 sentences (the meter measures pressure; in free field the numbers match; the lesson's tasks assume that) and leave the rest to the noise chapter.
-- inquiry.json hook — "miljardikertaisesti" gives away the scale of the intensity ratio before the question; harmless, but "hyvin eri suuruisia" would leave the surprise to the dB figure.
+- inquiry.json:166 — Koe 2 (the only experiment that reveals Ennuste 2) and Johtopäätös sit in the closed box "Lisää tutkittavaa", so a student can easily skip both. Add `"core": true` to `koe-2` (and, if a third visible task is allowed, to `johtopaatos`).
+- inquiry.json:97 — in both predictions the right option reads "... vain muutama(na/lla) desibeli(nä/llä)", a cue that needs no physics. Suggest "Noin $93\,\text{dB}$, koska intensiteetti kaksinkertaistuu."
+- inquiry.json:381 — the end of the model answer is hard to follow. Replace from "Huomaa, että" to "ei puolta." with "Myöskään koettu voimakkuus ei puolitu: siihen tarvittaisiin noin $10\,\text{dB}$:n pudotus, ja tässä pudotus on noin $6\,\text{dB}$."
+- itsearvio/fi.json:65 — "Osaan laskea, miksi ... ei kaksinkertaista desibelejä" is not correct Finnish. Suggest "Osaan selittää, miksi kaksi yhtä voimakasta äänilähdettä ei kaksinkertaista desibelilukemaa."
+- lesson.md:29 — the photo caption discusses pressure level and A-weighting before the text explains them. Suggest "Melunäyttö Chengdun kansanpuistossa Kiinassa. $62\,\text{dB}$ on noin tavallisen keskustelun taso."
 
 ## Checked
-- Learning path: prerequisites (sound as a wave, power) retrieved; the opening question (why dB, what happens with distance and with more sources) is answered by the experiments, the theory and the reflection.
-- Predictions: the 4 options of each give a real, argued alternative (add the dB, divide the dB, unchanged); each wrong option's feedback repairs its misconception by pointing to the model value.
-- The experiments can refute the predictions: one variable varies, the others are locked, and the tables give 90 → 84 dB and 90 → 93 → 100 dB.
-- The simulation is worth its place: it combines the picture, the L(r) graph and the numbers, and the emergent result is the 6 dB / 3 dB pattern; its model assumptions and the model values are named (captures #2, #42).
-- Theory figures (kartio, asteikko, kuvaaja, summa) sit next to their paragraphs, are legible at 390 px, and the descriptions carry the same data for a reader who cannot see them.
-- The worked example runs in 7 single-step stages with a sanity check and a rounding reason; it differs from the transfer task, whose stepwise solution a student can follow.
-- Transfer (siirto): three hints rising in help, and mistake feedback for both real slips (3.0 dB, 1.76 dB).
-- Checks: tarkistus-1 tests the 0 dB misconception; tarkistus-2 tests the level difference (mistakes 1.4 and 20); the exit ticket tests the core (L → I, three sources).
-- Workload is one lesson (two predictions, two experiments, one transfer; the extras are optional); the 1280 px layout is wide (#42) and 390 px shows nothing clipped.
-- Finnish is correct in cases after number+unit and in glossary terms; no corrections needed apart from the style points above.
+- The opening question is answered; intensity, level, hearing threshold and the logarithm equation match the slot, with no prerequisite jump.
+- Both predictions can be refuted by the model: each experiment varies one quantity and locks the others. Wrong-option feedback names the misconception.
+- The simulation (captures at 390 and 1280 px, `sim.js`) lets the student act on distance and number of sources; readout and graph are legible, controls unclipped.
+- Theory figures sit by their paragraphs and are legible; the logarithm inversion is shown step by step.
+- The worked example is staged in seven steps.
+- Etsi virhe, siirto, the checks and the exit ticket test the core ideas with realistic mistakes and followable solutions.
+- Workload fits one lesson.

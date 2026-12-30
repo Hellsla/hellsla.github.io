@@ -125,7 +125,7 @@ def shallow():
     return r.stdout.strip() == "true"
 
 
-IMPORT_NAMES = {"pillow": "PIL"}   # requirements-ci.txt names a package by its pip name; a few import under another name
+IMPORT_NAMES = {"pillow": "PIL", "zxing-cpp": "zxingcpp"}   # requirements-ci.txt names a package by its pip name; a few import under another name
 
 
 def import_name(pkg):

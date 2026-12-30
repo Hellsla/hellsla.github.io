@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7170611c28d3b0b4
-SCOPE: delta added-exercise from 78c192e9688da8a6 base 59cea5741c08
+CONTENT-HASH: c151351fbe47fb52
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] solutions.md fy3-7-L1-10 Järkevyys — the fraction in "ΔT = Q/(cm)" sits mid-sentence and enlarges the line; acceptable, optional: put the formula after a colon.
+- none
 
 ## Checked
-- Delta: fy3-7-L1-10 (fy3-7-open-exercises-1280-10): Oletukset, Kaava, Arvio, Tarkempi lasku, Vastaus, Järkevyys. The earlier unit defect is fixed: c = 4,19 kJ/(kg·K), m = 2,0 kg, cm = 8,4 kJ/K; the vague last sentence is now explicit. Layout fine.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L1-10 assumptions and calculation paragraphs.
+- Exercise figures at 390 px: L1-05, L2-09 heating curves, L1-06 options.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

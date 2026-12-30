@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Suljettu jäykkä astia ei muuta muotoaan. Siksi kaasun tilavuus ja ainemäärä eivät muutu, ja paine riippuu vain lämpötilasta. Kaasulämpömittarissa lasipullo on vesihauteessa. Haude lämpenee. Hauteen lämpötila $\theta$ luetaan lämpömittarista. Kaasun paine $p$ luetaan painemittarista.
+Luvun *Termodynaaminen systeemi, tilanmuuttujat ja lämpötila* esimerkissä jatkoit paineen suoraa nollaan. Sait noin $-270\,{}^\circ\text{C}$. Siinä pisteet olivat valmiiksi suoralla. Nyt aineistossa on hajontaa. Uutta on kysymys: kuinka tarkka tulos on? Suljettu jäykkä astia ei muuta muotoaan. Siksi kaasun tilavuus ja ainemäärä eivät muutu, ja paine riippuu vain lämpötilasta. Kaasulämpömittarissa lasipullo on vesihauteessa. Haude lämpenee. Hauteen lämpötila $\theta$ luetaan lämpömittarista. Kaasun paine $p$ luetaan painemittarista.
 
 <svg data-fig="thermometer" viewBox="0 0 600 372" role="img" aria-label="Kaasulämpömittari. Suljettu lasipullo on vesihauteessa, ja pullossa on ilmaa. Vesihaudetta lämmitetään. Pullon kaasun tilavuus ei muutu. Vesihauteen lämpötila luetaan lämpömittarista. Kaasun paine luetaan painemittarista. Kuva on kaavio eikä mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-13-thermometer.webp" x="0" y="0" width="600" height="378.8" preserveAspectRatio="none"/>
@@ -58,11 +58,11 @@ Saman tuloksen saat mistä tahansa suoran pisteestä $(\theta_1, p_1)$. Sijoita 
 \theta_0 = \theta_1 - \frac{p_1}{k}
 ```
 
-Arvioi epävarmuus piirtämällä kaksi ääriviivaa. Molempien pitää vielä kulkea kaikkien epävarmuusvälien kautta. Toinen on jyrkin ja toinen loivin mahdollinen. Laske kummastakin nollapaineen lämpötila. Pienempi ja suurempi arvo antavat välin. Ilmoita tulos välin keskikohdan ja puolen välin avulla:
+Arvioi epävarmuus piirtämällä kaksi ääriviivaa. Molempien pitää vielä kulkea kaikkien epävarmuusvälien kautta. Toinen on jyrkin ja toinen loivin mahdollinen. Laske kummastakin nollapaineen lämpötila. Pienempi ja suurempi arvo antavat välin. Ilmoita tulokseksi parhaan suoran antama arvo. Epävarmuus on puolet välin pituudesta:
 ```latex
 \Delta\theta_0 = \frac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2}
 ```
-Tässä $\theta_{0,\text{max}}$ on suurempi (vähemmän negatiivinen) ja $\theta_{0,\text{min}}$ pienempi nollapaineen lämpötila. Tulos on muotoa $\theta_0 \pm \Delta\theta_0$. Väli on arvio, ei taattu raja. Se ottaa huomioon pisteiden epävarmuuden. Se ei ota huomioon sitä, pysyykö paineen ja lämpötilan välinen yhteys suorana mittausalueen ulkopuolella.
+Tässä $\theta_{0,\text{max}}$ on suurempi (vähemmän negatiivinen) ja $\theta_{0,\text{min}}$ pienempi nollapaineen lämpötila. Tulos on muotoa $\theta_0 \pm \Delta\theta_0$. Tämä sopii, kun parhaan suoran arvo on lähellä välin keskikohtaa. Muuten käytä epävarmuutena suurempaa poikkeamaa siitä. Väli on arvio, ei taattu raja. Se ottaa huomioon pisteiden epävarmuuden. Se ei ota huomioon sitä, pysyykö paineen ja lämpötilan välinen yhteys suorana mittausalueen ulkopuolella.
 
 <svg viewBox="0 0 600 368" role="img" aria-label="Kaasun paine lämpötilan funktiona koko lämpötila-alueella −300 °C … 100 °C. Mittauspisteet ovat vain alueella 10–100 °C. Paras suora ja sen katkoviivajatke ekstrapoloivat nollapaineeseen. Se on lämpötilassa θ₀ ≈ −276 °C. Jyrkin ja loivin ääriviiva osuvat p = 0 -akselille lämpötiloissa noin −259 °C ja −295 °C. Siitä saadaan epävarmuusväli. Kuva on mittakaavassa. Virhejanat (±1 kPa) ovat pisteiden kokoisia." style="max-width:100%;font-size:24px">
 <line x1="78.0" y1="270.0" x2="78.0" y2="30.0" stroke="#e3dccb" stroke-width="1.5"/>

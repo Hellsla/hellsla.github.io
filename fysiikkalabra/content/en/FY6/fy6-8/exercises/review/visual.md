@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8c9f1e66f8a4dcab
-SCOPE: delta numbers,reflow from 9e09cd49a1072e9c base 4d1dce4
+CONTENT-HASH: 36300a016a6b6dc9
 
 ## Blocking
 - none
@@ -9,9 +8,8 @@ SCOPE: delta numbers,reflow from 9e09cd49a1072e9c base 4d1dce4
 - none
 
 ## Checked
-- delta (solutions.md, Formula steps rewritten as aligned principle-first blocks): opened fy6-8-open-exercises-1280 captures -3 and L3-9 at 1280 px.
-- Formula blocks render in KaTeX, equals signs aligned, one equation per row, fractions and subscripts clean, no clipping or overflow; spacing to Conversions and Substitution intact.
-- Units, numbers and notation consistent with the Substitution rows.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 8-21 (fy6-8-L3-04), whole card.
+- Share 0.3548 sits aligned in its chain; answer parts a), b), c) start on their own lines. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 12b82b09f5af8447
-SCOPE: delta numbers from b985b7a417d021ea base 3076572
+CONTENT-HASH: 141cd0bff0b4f5c6
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md Formula blocks — consecutive rows of unrelated starting equations share one aligned `=` column, so the left sides drift (e.g. `I_talo + I_a = I_p` sits left of its neighbours); acceptable, no change needed.
+- [Minor] solutions fy6-16 L2-05, L2-07 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
 
 ## Checked
-- Delta (solutions.md): the new Kaava/Formula blocks that start from basic-principle equations, as aligned multi-row display maths. Captures opened (1280 px, every solution open): L3-6, L3-7 (house current + cable, 6 rows), L3-8.
-- Blocks render without red KaTeX, equals signs aligned, fractions and subscripts legible, nothing clipped at 664 px column; the following Muunnokset/Sijoitus blocks survived. English: no Finnish words in the maths of the captured blocks (text-subscript grep over every Formula line too).
-- Not opened: 390 px solution captures (none made for open solutions; check_layout 360 px passes).
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-16 L2-05, L2-07, L2-09, L3-03.
+- no horizontal overflow, no KaTeX error on these. The diff is empty (same content as the previous PASS); spot check of these four.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

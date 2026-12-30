@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Efficiency",
+ "variantit": {
+  "hy-eta": {
+   "tilanne": {
+    "moottori": "An electric motor takes ${{wo}}\\,\\text{kJ}$ of energy from the mains and does ${{wa}}\\,\\text{kJ}$ of useful work.",
+    "pumppu": "A water pump uses ${{wo}}\\,\\text{kJ}$ of energy. Of this, ${{wa}}\\,\\text{kJ}$ goes into lifting water."
+   },
+   "kysymys": "Calculate the efficiency as a percentage.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $W_\\text{a}={{wa}}\\,\\text{kJ}$, $W_\\text{o}={{wo}}\\,\\text{kJ}$. Asked: the efficiency $\\eta$ as a percentage.",
+    "**Principle.** Efficiency tells what fraction of the energy taken in is put to useful work.",
+    "**Formula.** $\\eta=\\dfrac{W_\\text{a}}{W_\\text{o}}$",
+    "**Conversions.** Both energies are in kilojoules, so the units cancel. For a percentage, $\\eta$ is multiplied by $100\\,\\%$.",
+    "**Substitution.** $\\eta=\\dfrac{ {{wa}}\\,\\text{kJ} }{ {{wo}}\\,\\text{kJ} }\\cdot100\\,\\%$",
+    "**Answer.** $\\eta={{a}}\\,\\%$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The efficiency is below $100\\,\\%$, because part of the energy is wasted."
+   ],
+   "kuva_alt": "A device that takes in energy W sub o and gives out useful energy W sub a and wasted energy."
+  },
+  "hy-hyoty": {
+   "tilanne": {
+    "moottori": "The efficiency of a motor is ${{eta}}\\,\\%$, and it takes ${{wo}}\\,\\text{kJ}$ of energy from the mains.",
+    "pumppu": "The efficiency of a pump is ${{eta}}\\,\\%$, and it uses ${{wo}}\\,\\text{kJ}$ of energy."
+   },
+   "kysymys": "Calculate the useful energy the device gives out, in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\eta={{eta}}\\,\\%$, $W_\\text{o}={{wo}}\\,\\text{kJ}$. Asked: the useful energy $W_\\text{a}$.",
+    "**Principle.** The useful energy is the share of the input energy given by the efficiency.",
+    "**Formula.** $\\eta=\\dfrac{W_\\text{a}}{W_\\text{o}}\\;\\Rightarrow\\;W_\\text{a}=\\eta W_\\text{o}$",
+    "**Conversions.** A per cent is a hundredth: $\\eta={{eta}}\\,\\%=\\dfrac{ {{eta}} }{100}$.",
+    "**Substitution.** $W_\\text{a}=\\dfrac{ {{eta}} }{100}\\cdot{{wo}}\\,\\text{kJ}$",
+    "**Answer.** $W_\\text{a}={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The useful energy is smaller than the input ${{wo}}\\,\\text{kJ}$, because the efficiency is below $100\\,\\%$."
+   ],
+   "kuva_alt": "A device that takes in energy W sub o and gives out useful energy W sub a and wasted energy."
+  },
+  "hy-otto": {
+   "tilanne": {
+    "moottori": "A motor does ${{wa}}\\,\\text{kJ}$ of useful work, and its efficiency is ${{eta}}\\,\\%$.",
+    "pumppu": "A pump does ${{wa}}\\,\\text{kJ}$ of work lifting water, and its efficiency is ${{eta}}\\,\\%$."
+   },
+   "kysymys": "Calculate the energy the device takes in, in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $W_\\text{a}={{wa}}\\,\\text{kJ}$, $\\eta={{eta}}\\,\\%$. Asked: the input energy $W_\\text{o}$.",
+    "**Principle.** The input energy is larger than the useful energy, because part of it is wasted.",
+    "**Formula.** $\\eta=\\dfrac{W_\\text{a}}{W_\\text{o}}\\;\\Rightarrow\\;W_\\text{o}=\\dfrac{W_\\text{a}}{\\eta}$",
+    "**Conversions.** A per cent is a hundredth: $\\eta=\\dfrac{ {{eta}} }{100}$.",
+    "**Substitution.** $W_\\text{o}=\\dfrac{ {{wa}}\\,\\text{kJ} }{ {{eta}}/100 }$",
+    "**Answer.** $W_\\text{o}={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The input energy is larger than the useful energy ${{wa}}\\,\\text{kJ}$, as it should be."
+   ],
+   "kuva_alt": "A device that takes in energy W sub o and gives out useful energy W sub a and wasted energy."
+  }
+ },
+ "virheet": {
+  "hy-eta-jarjestys": "The division is the wrong way round. The useful energy $W_\\text{a}$ is divided by the energy taken in $W_\\text{o}$, so the result is below $100\\,\\%$.",
+  "hy-eta-ei-prosentteja": "The result is a ratio, not a percentage. Multiply it by $100\\,\\%$.",
+  "hy-hyoty-ei-prosentteja": "The per cent is missing: $\\eta={{eta}}\\,\\%$ means hundredths, so divide by $100$.",
+  "hy-hyoty-jako": "You divided the input energy by the efficiency. The useful energy is $W_\\text{a}=\\eta W_\\text{o}$, so multiply the energy by the efficiency.",
+  "hy-otto-kertolasku": "You multiplied the useful energy by the efficiency. The input is $W_\\text{o}=W_\\text{a}/\\eta$, so it is larger than the useful energy.",
+  "hy-otto-ei-prosentteja": "The per cent is missing: divide the efficiency by $100$ first."
+ }
+}

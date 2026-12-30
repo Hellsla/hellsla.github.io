@@ -23,7 +23,6 @@ def resistor(f, cx, cy, vertical=False, w=76, h=28):
 
 def battery(f, cx, cy):
     """A battery on a vertical wire: the long thin plate (+) above, the short thick plate (−) below, with signs."""
-    f.rect(cx - 30, cy - 14, 60, 28, WHITE)                    # gap in the wire
     f.line(cx - 28, cy - 8, cx + 28, cy - 8, INK, 3)
     f.line(cx - 13, cy + 8, cx + 13, cy + 8, INK, 8)
     f.tex(cx - 36, cy - 22, "+", "end")
@@ -52,7 +51,7 @@ def series():
             "jokaisen nuolen merkintä on sama I. Sinisillä hakasilla merkityt jännitteet U1 ja U2 ovat vastusten yli, ja "
             "pariston jännite on U.")
     L, R, T, B = 86, 526, 92, 262
-    wire(f, (L, 180 - 14), (L, T), (R, T), (R, B), (L, B), (L, 180 + 14))
+    wire(f, (L, 180 - 8), (L, T), (R, T), (R, B), (L, B), (L, 180 + 8))
     battery(f, L, 180)
     f.tex(L + 40, 180, "U", "start")
     for cx, k in ((246, 1), (406, 2)):
@@ -73,7 +72,7 @@ def parallel():
             "virrat yhdistyvät taas toisessa haarautumispisteessä. Kummankin vastuksen yli on sama jännite U kuin pariston "
             "napojen välillä.")
     L, xL, xR, T, M, B = 86, 236, 476, 86, 196, 306
-    wire(f, (L, 196 - 14), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 14))
+    wire(f, (L, 196 - 8), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 8))
     wire(f, (xL, T), (xL, M), (xR, M))
     battery(f, L, 196)
     f.tex(L + 40, 196, "U", "start")
@@ -111,7 +110,7 @@ def mixed_circuit(f, x0, W, values=None, reduced=False):
     L, R, T, B = x0 + 56, x0 + W - 14, 84, 286
     xa, ym = x0 + 0.5 * W, 190                               # the parallel part between the nodes xa and R
     lab = values or {"U": "U", "R1": "R_1", "R2": "R_2", "R3": "R_3", "R23": "R_{23}"}
-    wire(f, (L, 185 - 14), (L, T), (R, T), (R, B), (L, B), (L, 185 + 14))
+    wire(f, (L, 185 - 8), (L, T), (R, T), (R, B), (L, B), (L, 185 + 8))
     battery(f, L, 185)
     f.tex(L + 34, 185, lab["U"], "start")
     resistor(f, (L + xa) / 2, T, w=60); f.tex((L + xa) / 2, T - 34, lab["R1"], "middle")
@@ -120,7 +119,7 @@ def mixed_circuit(f, x0, W, values=None, reduced=False):
         f.tex(R - 22, 185, lab["R23"], "end")
     else:
         wire(f, (xa, T), (xa, ym), (R, ym))
-        node(f, xa, T); node(f, xa, ym); node(f, R, T); node(f, R, ym)
+        node(f, xa, T); node(f, R, ym)                       # only where three wires meet, not at the plain corners
         resistor(f, (xa + R) / 2, T, w=60); f.tex((xa + R) / 2, T - 34, lab["R2"], "middle")
         resistor(f, (xa + R) / 2, ym, w=60); f.tex((xa + R) / 2, ym + 36, lab["R3"], "middle")
 
@@ -158,7 +157,7 @@ def task_parallel():
     f = Fig("fy64-task-parallel", 372, "Kytkentäkaavio: 9,0 voltin paristoon on kytketty rinnan kaksi vastusta, joista "
             "R1 on 30 ohmia ja R2 on 45 ohmia.")
     L, xL, xR, T, M, B = 86, 236, 476, 86, 196, 306
-    wire(f, (L, 196 - 14), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 14))
+    wire(f, (L, 196 - 8), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 8))
     wire(f, (xL, T), (xL, M), (xR, M))
     battery(f, L, 196)
     f.tex(L + 40, 196, r"9{,}0\,\text{V}", "start")
@@ -224,8 +223,63 @@ def hero():
     return f.svg()
 
 
+# --- theory: the characteristic curves of a resistor and a lamp in series ------------------------------------
+def lamp_U(I):
+    """The lamp model of fy6-3 inverted (its figure `curves`): R(U) = 1 + 11 (U/3)^0,6 Ω."""
+    cur = lambda U: U / (1 + 11 * (U / 3.0) ** 0.6) if U > 0 else 0.0
+    a, b = 0.0, 10.0
+    for _ in range(60):
+        m = (a + b) / 2
+        a, b = (m, b) if cur(m) < I else (a, m)
+    return a
+
+
+def bisect(fn, a, b):
+    for _ in range(60):
+        m = (a + b) / 2
+        a, b = (m, b) if fn(m) < 0 else (a, m)
+    return a
+
+
+def ominaiskayrat():
+    R, E = 20.0, 5.0
+    I = bisect(lambda i: R * i + lamp_U(i) - E, 0.001, 0.25)
+    UR, UL = R * I, lamp_U(I)
+    assert round(I, 2) == 0.18 and round(UR, 1) == 3.6 and round(UL, 1) == 1.4 and abs(UR + UL - E) < 1e-9
+    f = Fig("fy64-ominaiskayrat", 520, "Kuvaaja mittakaavassa: jännite U voltteina virran I funktiona ampeereina. Vastuksen (20 ohmia) "
+            "ominaiskäyrä on origon kautta kulkeva suora ja hehkulampun ominaiskäyrä kaareva. Sarjaan kytkettyjen vastuksen ja "
+            "lampun läpi kulkee sama virta, noin 0,18 ampeeria, joka on merkitty pystysuoralla katkoviivalla. Sen kohdalta "
+            "luetaan lampun jännite noin 1,4 volttia ja vastuksen jännite noin 3,6 volttia. Oikealla nämä kaksi jännitettä "
+            "on pinottu päällekkäin: yhteensä 5,0 volttia eli lähteen jännite.")
+    ax = Axes(f, (80, 450), (370, 50), x=(0, 0.3), y=(0, 6), xticks=[0, 0.1, 0.2, 0.3], yticks=[1, 2, 3, 4, 5, 6],
+              xlabel=r"I\ (\text{A})", ylabel=r"U\ (\text{V})", xfmt=lambda v: fi(v, 1))
+    ax.curve(lambda i: R * i, 0, 0.29, INK, 3.5)
+    ax.curve(lamp_U, 0, 0.29, HEAT, 3.5, steps=200)
+    f.line(ax.X(I), ax.Y(0), ax.X(I), ax.Y(UR) , MUTED, 2, "7 5")
+    for U, col in ((UR, INK), (UL, HEAT)):
+        ax.point(I, U, col, 7.5)
+        f.line(ax.X(0), ax.Y(U), ax.X(I), ax.Y(U), col, 2, "7 5")
+    f.line(ax.X(0), ax.Y(E), 540, ax.Y(E), CURRENT, 2.5, "3 5")
+    f.tex(ax.X(0) + 10, ax.Y(E) - 20, r"\text{lähde}\ 5{,}0\,\text{V}", "start", CURRENT)
+    f.tex(ax.X(0.262), ax.Y(5.75), r"\text{vastus}", "end", INK)
+    f.tex(ax.X(0.292), ax.Y(3.35), r"\text{lamppu}", "start", HEAT)
+    f.tex(ax.X(I) + 12, ax.Y(0.35), r"I \approx 0{,}18\,\text{A}", "start", INK, bg=True)
+    # pino: U_L alla, U_R päällä
+    x, w = 470, 44
+    f.rect(x, ax.Y(UL), w, ax.Y(0) - ax.Y(UL), HEAT_LIGHT, HEAT, 2.5)
+    f.rect(x, ax.Y(E), w, ax.Y(UL) - ax.Y(E), "#dfe3e8", INK, 2.5)
+    f.line(370, ax.Y(UL), x, ax.Y(UL), MUTED, 1.5, "2 6")
+    f.tex(x + w + 8, ax.Y(UL / 2), r"U_\text{L}", "start", HEAT)
+    f.tex(x + w + 8, ax.Y(UL / 2) + 30, r"1{,}4\,\text{V}", "start", HEAT)
+    f.tex(x + w + 8, ax.Y(UL + UR / 2), r"U_R", "start")
+    f.tex(x + w + 8, ax.Y(UL + UR / 2) + 30, r"3{,}6\,\text{V}", "start")
+    f.tex(x + w / 2, ax.Y(E) - 24, r"U_R + U_\text{L}", "middle")
+    f.tex(x + w / 2, ax.Y(0) + 34, r"\text{sarjassa}", "middle", MUTED)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "series": series, "parallel": parallel, "graph": graph, "mixed": mixed,
-           "task-mixed": task_mixed, "siirto-mixed": siirto_mixed, "task-parallel": task_parallel}
+           "task-mixed": task_mixed, "siirto-mixed": siirto_mixed, "task-parallel": task_parallel, "ominaiskayrat": ominaiskayrat}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "series": "reveals: the same current I everywhere in a series circuit",
@@ -235,4 +289,5 @@ REUSE = {
     "task-mixed": "safe: 12 V, R1 = 40 Ω in series with 60 Ω || 120 Ω, no currents",
     "siirto-mixed": "safe: 12 V, 20 Ω in series with 60 Ω || 30 Ω, no currents",
     "task-parallel": "safe: 9,0 V over 30 Ω || 45 Ω, no currents",
+    "ominaiskayrat": "reveals: a 20 ohm resistor and a lamp in series over 5,0 V, I = 0,18 A, 1,4 V and 3,6 V read off the curves",
 }

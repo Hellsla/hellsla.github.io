@@ -18,7 +18,7 @@ What does the slope of a $(t,x)$ graph tell, and what does the area under a $(t,
 The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph is the displacement.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 344 668" role="img" aria-label="Recognition chart: how do I know which law to use? See what the task gives or which graph is given. Under each sign is a situation picture. Constant velocity: position against time is x equals x zero plus v t. The picture shows a car on the position axis at x zero and later at x, with the velocity pointing right. Constant acceleration: velocity against time is v equals v zero plus a t. The picture shows a car first at velocity v zero and later at a greater velocity v, with the acceleration pointing right. Constant acceleration and the distance is asked: position is x zero plus v zero t plus half a t squared. The picture shows a car leaving x zero at velocity v zero and speeding up to x. Constant acceleration, a not known: mean velocity, so the displacement is the average of the initial and final velocity times the time. The picture is a velocity graph where a straight line rises from v zero to v and a dashed line shows the average. Velocity from a position graph: slope, v is delta x over delta t. The picture shows the straight line of a position graph with its slope triangle, whose sides are delta t and delta x. Acceleration from a velocity graph: slope, a is delta v over delta t. The picture shows the straight line of a velocity graph with its slope triangle, whose sides are delta t and delta v. Distance from a velocity graph: the area between the graph and the time axis. The picture shows the area under the line of a velocity graph shaded and marked delta x." class="fig-rows1" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta" viewBox="0 0 344 676" role="img" aria-label="Recognition chart: how do I know which law to use? See what the task gives or which graph is given. Under each sign is a situation picture. Constant velocity: position against time is x equals x zero plus v t. The picture shows a car on the position axis at x zero and later at x, with the velocity pointing right. Constant acceleration: velocity against time is v equals v zero plus a t. The picture shows a car first at velocity v zero and later at a greater velocity v, with the acceleration pointing right. Constant acceleration and the distance is asked: position is x zero plus v zero t plus half a t squared. The picture shows a car leaving x zero at velocity v zero and speeding up to x. Constant acceleration, a not known: mean velocity, so the displacement is the average of the initial and final velocity times the time. The picture is a velocity graph where a straight line rises from v zero to v and a dashed line shows the average. Velocity from a position graph: slope, v is delta x over delta t. The picture shows the straight line of a position graph with its slope triangle, whose sides are delta t and delta x. Acceleration from a velocity graph: slope, a is delta v over delta t. The picture shows the straight line of a velocity graph with its slope triangle, whose sides are delta t and delta v. Distance from a velocity graph: the area between the graph and the time axis. The picture shows the area under the line of a velocity graph shaded and marked delta x." class="fig-rows1" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="4" y="27" width="336" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{graph or formula? see what you know}$</div></foreignObject>
   <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -42,7 +42,7 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant velocity}$</div></foreignObject>
   <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{position in time}$</div></foreignObject>
   <rect x="78" y="106" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="109" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
+  <foreignObject x="82" y="107.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
   <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,146)">
   <path d="M2,56 L62,56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -66,9 +66,9 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration is constant}$</div></foreignObject>
   <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{velocity in time}$</div></foreignObject>
   <rect x="78" y="190" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="193" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
+  <foreignObject x="82" y="191.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
   <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,241)">
+  <g transform="translate(4,243)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M12,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -91,10 +91,10 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
   <foreignObject x="78" y="246" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance?}$</div></foreignObject>
   <foreignObject x="78" y="271" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{position in time}$</div></foreignObject>
-  <rect x="78" y="296" width="196" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="78" y="296" width="196" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="299" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + v_0 t + \tfrac12 at^2$</div></foreignObject>
-  <path d="M4,325.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,347)">
+  <path d="M4,329.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,353)">
   <path d="M15,52 V38 L51,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M15,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -107,13 +107,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="50.5" y="6" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$v$</div></foreignObject>
   <foreignObject x="18" y="33" width="30" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\tfrac{v_0+v}{2}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="330" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
-  <foreignObject x="78" y="352" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a not known}$</div></foreignObject>
-  <foreignObject x="78" y="377" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{average velocity}$</div></foreignObject>
-  <rect x="78" y="402" width="132" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="405" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
-  <path d="M4,431.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,439)">
+  <foreignObject x="78" y="334" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
+  <foreignObject x="78" y="356" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a not known}$</div></foreignObject>
+  <foreignObject x="78" y="381" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{average velocity}$</div></foreignObject>
+  <rect x="78" y="406" width="132" height="28" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="409" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
+  <path d="M4,439.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,447)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -125,13 +125,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="436" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity from the}$</div></foreignObject>
-  <foreignObject x="78" y="458" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{position graph}$</div></foreignObject>
-  <foreignObject x="78" y="483" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
-  <rect x="162" y="481" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="484" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
-  <path d="M4,509.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,517)">
+  <foreignObject x="78" y="444" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity from the}$</div></foreignObject>
+  <foreignObject x="78" y="466" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{position graph}$</div></foreignObject>
+  <foreignObject x="78" y="491" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
+  <rect x="162" y="489" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="166" y="490.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
+  <path d="M4,517.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,525)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -143,13 +143,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta v$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="514" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration from}$</div></foreignObject>
-  <foreignObject x="78" y="536" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the velocity graph}$</div></foreignObject>
-  <foreignObject x="78" y="561" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
-  <rect x="162" y="559" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="562" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
-  <path d="M4,587.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,595)">
+  <foreignObject x="78" y="522" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration from}$</div></foreignObject>
+  <foreignObject x="78" y="544" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the velocity graph}$</div></foreignObject>
+  <foreignObject x="78" y="569" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
+  <rect x="162" y="567" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="166" y="568.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
+  <path d="M4,595.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,603)">
   <path d="M16,52 V40 L50,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -160,14 +160,14 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <path d="M16,40 L50,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="26" y="35.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="592" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance from the}$</div></foreignObject>
-  <foreignObject x="78" y="614" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity graph}$</div></foreignObject>
-  <foreignObject x="78" y="639" width="153" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{under the graph}$</div></foreignObject>
-  <rect x="239" y="637" width="84" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="243" y="640" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{area}$</div></foreignObject>
-  <path d="M4,665.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="600" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance from the}$</div></foreignObject>
+  <foreignObject x="78" y="622" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity graph}$</div></foreignObject>
+  <foreignObject x="78" y="647" width="153" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{under the graph}$</div></foreignObject>
+  <rect x="239" y="645" width="84" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="243" y="646.5" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{area}$</div></foreignObject>
+  <path d="M4,673.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-2" viewBox="0 0 702 378" role="img" aria-label="Recognition chart: how do I know which law to use? See what the task gives or which graph is given. Under each sign is a situation picture. Constant velocity: position against time is x equals x zero plus v t. The picture shows a car on the position axis at x zero and later at x, with the velocity pointing right. Constant acceleration: velocity against time is v equals v zero plus a t. The picture shows a car first at velocity v zero and later at a greater velocity v, with the acceleration pointing right. Constant acceleration and the distance is asked: position is x zero plus v zero t plus half a t squared. The picture shows a car leaving x zero at velocity v zero and speeding up to x. Constant acceleration, a not known: mean velocity, so the displacement is the average of the initial and final velocity times the time. The picture is a velocity graph where a straight line rises from v zero to v and a dashed line shows the average. Velocity from a position graph: slope, v is delta x over delta t. The picture shows the straight line of a position graph with its slope triangle, whose sides are delta t and delta x. Acceleration from a velocity graph: slope, a is delta v over delta t. The picture shows the straight line of a velocity graph with its slope triangle, whose sides are delta t and delta v. Distance from a velocity graph: the area between the graph and the time axis. The picture shows the area under the line of a velocity graph shaded and marked delta x." class="fig-rows2" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-2" viewBox="0 0 702 382" role="img" aria-label="Recognition chart: how do I know which law to use? See what the task gives or which graph is given. Under each sign is a situation picture. Constant velocity: position against time is x equals x zero plus v t. The picture shows a car on the position axis at x zero and later at x, with the velocity pointing right. Constant acceleration: velocity against time is v equals v zero plus a t. The picture shows a car first at velocity v zero and later at a greater velocity v, with the acceleration pointing right. Constant acceleration and the distance is asked: position is x zero plus v zero t plus half a t squared. The picture shows a car leaving x zero at velocity v zero and speeding up to x. Constant acceleration, a not known: mean velocity, so the displacement is the average of the initial and final velocity times the time. The picture is a velocity graph where a straight line rises from v zero to v and a dashed line shows the average. Velocity from a position graph: slope, v is delta x over delta t. The picture shows the straight line of a position graph with its slope triangle, whose sides are delta t and delta x. Acceleration from a velocity graph: slope, a is delta v over delta t. The picture shows the straight line of a velocity graph with its slope triangle, whose sides are delta t and delta v. Distance from a velocity graph: the area between the graph and the time axis. The picture shows the area under the line of a velocity graph shaded and marked delta x." class="fig-rows2" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="212" y="4" width="486" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{graph or formula? see what you know}$</div></foreignObject>
   <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -191,7 +191,7 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant velocity}$</div></foreignObject>
   <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{position in time}$</div></foreignObject>
   <rect x="78" y="84" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="87" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
+  <foreignObject x="82" y="85.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <path d="M2,56 L62,56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -215,9 +215,9 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration is constant}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{velocity in time}$</div></foreignObject>
   <rect x="436" y="84" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,135)">
+  <g transform="translate(4,137)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M12,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -240,10 +240,10 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
   <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance?}$</div></foreignObject>
   <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{position in time}$</div></foreignObject>
-  <rect x="78" y="190" width="196" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="78" y="190" width="196" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="193" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + v_0 t + \tfrac12 at^2$</div></foreignObject>
-  <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,135)">
+  <path d="M4,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,137)">
   <path d="M15,52 V38 L51,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M15,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -259,10 +259,10 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
   <foreignObject x="436" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a not known}$</div></foreignObject>
   <foreignObject x="436" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{average velocity}$</div></foreignObject>
-  <rect x="436" y="190" width="132" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="436" y="190" width="132" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="193" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
-  <path d="M362,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,227)">
+  <path d="M362,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,231)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -274,13 +274,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity from the}$</div></foreignObject>
-  <foreignObject x="78" y="246" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{position graph}$</div></foreignObject>
-  <foreignObject x="78" y="271" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
-  <rect x="162" y="269" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="272" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
-  <path d="M4,297.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,227)">
+  <foreignObject x="78" y="228" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity from the}$</div></foreignObject>
+  <foreignObject x="78" y="250" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{position graph}$</div></foreignObject>
+  <foreignObject x="78" y="275" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
+  <rect x="162" y="273" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="166" y="274.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
+  <path d="M4,301.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,231)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -292,13 +292,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta v$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration from}$</div></foreignObject>
-  <foreignObject x="436" y="246" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the velocity graph}$</div></foreignObject>
-  <foreignObject x="436" y="271" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
-  <rect x="520" y="269" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="524" y="272" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
-  <path d="M362,297.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,305)">
+  <foreignObject x="436" y="228" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration from}$</div></foreignObject>
+  <foreignObject x="436" y="250" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the velocity graph}$</div></foreignObject>
+  <foreignObject x="436" y="275" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
+  <rect x="520" y="273" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="524" y="274.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
+  <path d="M362,301.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,309)">
   <path d="M16,52 V40 L50,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -309,18 +309,18 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <path d="M16,40 L50,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="26" y="35.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="302" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance from the}$</div></foreignObject>
-  <foreignObject x="78" y="324" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity graph}$</div></foreignObject>
-  <foreignObject x="78" y="349" width="153" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{under the graph}$</div></foreignObject>
-  <rect x="239" y="347" width="84" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="243" y="350" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{area}$</div></foreignObject>
-  <path d="M4,375.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="306" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance from the}$</div></foreignObject>
+  <foreignObject x="78" y="328" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity graph}$</div></foreignObject>
+  <foreignObject x="78" y="353" width="153" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{under the graph}$</div></foreignObject>
+  <rect x="239" y="351" width="84" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="243" y="352.5" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{area}$</div></foreignObject>
+  <path d="M4,379.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-3" viewBox="0 0 1060 322" role="img" aria-label="Recognition chart: how do I know which law to use? See what the task gives or which graph is given. Under each sign is a situation picture. Constant velocity: position against time is x equals x zero plus v t. The picture shows a car on the position axis at x zero and later at x, with the velocity pointing right. Constant acceleration: velocity against time is v equals v zero plus a t. The picture shows a car first at velocity v zero and later at a greater velocity v, with the acceleration pointing right. Constant acceleration and the distance is asked: position is x zero plus v zero t plus half a t squared. The picture shows a car leaving x zero at velocity v zero and speeding up to x. Constant acceleration, a not known: mean velocity, so the displacement is the average of the initial and final velocity times the time. The picture is a velocity graph where a straight line rises from v zero to v and a dashed line shows the average. Velocity from a position graph: slope, v is delta x over delta t. The picture shows the straight line of a position graph with its slope triangle, whose sides are delta t and delta x. Acceleration from a velocity graph: slope, a is delta v over delta t. The picture shows the straight line of a velocity graph with its slope triangle, whose sides are delta t and delta v. Distance from a velocity graph: the area between the graph and the time axis. The picture shows the area under the line of a velocity graph shaded and marked delta x." class="fig-rows3" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-3" viewBox="0 0 1060 330" role="img" aria-label="Recognition chart: how do I know which law to use? See what the task gives or which graph is given. Under each sign is a situation picture. Constant velocity: position against time is x equals x zero plus v t. The picture shows a car on the position axis at x zero and later at x, with the velocity pointing right. Constant acceleration: velocity against time is v equals v zero plus a t. The picture shows a car first at velocity v zero and later at a greater velocity v, with the acceleration pointing right. Constant acceleration and the distance is asked: position is x zero plus v zero t plus half a t squared. The picture shows a car leaving x zero at velocity v zero and speeding up to x. Constant acceleration, a not known: mean velocity, so the displacement is the average of the initial and final velocity times the time. The picture is a velocity graph where a straight line rises from v zero to v and a dashed line shows the average. Velocity from a position graph: slope, v is delta x over delta t. The picture shows the straight line of a position graph with its slope triangle, whose sides are delta t and delta x. Acceleration from a velocity graph: slope, a is delta v over delta t. The picture shows the straight line of a velocity graph with its slope triangle, whose sides are delta t and delta v. Distance from a velocity graph: the area between the graph and the time axis. The picture shows the area under the line of a velocity graph shaded and marked delta x." class="fig-rows3" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="212" y="4" width="844" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{graph or formula? see what you know}$</div></foreignObject>
   <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,51)">
+  <g transform="translate(4,53)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M13,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -337,12 +337,12 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <path d="M49.2,21.4 L54,24 L49.2,26.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="34" y="7" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant velocity}$</div></foreignObject>
-  <foreignObject x="78" y="70" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{position in time}$</div></foreignObject>
-  <rect x="78" y="95" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="98" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
-  <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,51)">
+  <foreignObject x="78" y="47" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant velocity}$</div></foreignObject>
+  <foreignObject x="78" y="72" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{position in time}$</div></foreignObject>
+  <rect x="78" y="97" width="116" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="98.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
+  <path d="M4,139.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,53)">
   <path d="M2,56 L62,56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,53.8 L62,56 L58.1,58.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="3" y="44" width="18" height="8" rx="2.5" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-dasharray="2.5 2"/>
@@ -361,12 +361,12 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <path d="M37.2,7.4 L42,10 L37.2,12.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="39" y="2" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration is constant}$</div></foreignObject>
-  <foreignObject x="436" y="70" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{velocity in time}$</div></foreignObject>
-  <rect x="436" y="95" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="98" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
-  <path d="M362,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(720,51)">
+  <foreignObject x="436" y="47" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration is constant}$</div></foreignObject>
+  <foreignObject x="436" y="72" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{velocity in time}$</div></foreignObject>
+  <rect x="436" y="97" width="116" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="98.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
+  <path d="M362,139.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,53)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M12,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -389,10 +389,10 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
   <foreignObject x="794" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance?}$</div></foreignObject>
   <foreignObject x="794" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{position in time}$</div></foreignObject>
-  <rect x="794" y="106" width="196" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="794" y="106" width="196" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="798" y="109" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + v_0 t + \tfrac12 at^2$</div></foreignObject>
-  <path d="M720,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,157)">
+  <path d="M720,139.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,163)">
   <path d="M15,52 V38 L51,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M15,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -405,13 +405,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="50.5" y="6" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$v$</div></foreignObject>
   <foreignObject x="18" y="33" width="30" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\tfrac{v_0+v}{2}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
-  <foreignObject x="78" y="162" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a not known}$</div></foreignObject>
-  <foreignObject x="78" y="187" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{average velocity}$</div></foreignObject>
-  <rect x="78" y="212" width="132" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="215" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
-  <path d="M4,241.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,157)">
+  <foreignObject x="78" y="144" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant acceleration,}$</div></foreignObject>
+  <foreignObject x="78" y="166" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a not known}$</div></foreignObject>
+  <foreignObject x="78" y="191" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{average velocity}$</div></foreignObject>
+  <rect x="78" y="216" width="132" height="28" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="219" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
+  <path d="M4,249.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,163)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -423,13 +423,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="154" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity from the}$</div></foreignObject>
-  <foreignObject x="436" y="176" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{position graph}$</div></foreignObject>
-  <foreignObject x="436" y="201" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
-  <rect x="520" y="199" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="524" y="202" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
-  <path d="M362,241.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(720,157)">
+  <foreignObject x="436" y="160" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity from the}$</div></foreignObject>
+  <foreignObject x="436" y="182" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{position graph}$</div></foreignObject>
+  <foreignObject x="436" y="207" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
+  <rect x="520" y="205" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="524" y="206.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
+  <path d="M362,249.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,163)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -441,13 +441,13 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta v$</div></foreignObject>
   </g>
-  <foreignObject x="794" y="154" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration from}$</div></foreignObject>
-  <foreignObject x="794" y="176" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the velocity graph}$</div></foreignObject>
-  <foreignObject x="794" y="201" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
-  <rect x="878" y="199" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="882" y="202" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
-  <path d="M720,241.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,249)">
+  <foreignObject x="794" y="160" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{acceleration from}$</div></foreignObject>
+  <foreignObject x="794" y="182" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the velocity graph}$</div></foreignObject>
+  <foreignObject x="794" y="207" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{slope}$</div></foreignObject>
+  <rect x="878" y="205" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="882" y="206.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
+  <path d="M720,249.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,257)">
   <path d="M16,52 V40 L50,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -458,12 +458,12 @@ The slope of a $(t,x)$ graph is the velocity and the area under a $(t,v)$ graph 
   <path d="M16,40 L50,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="26" y="35.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="246" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance from the}$</div></foreignObject>
-  <foreignObject x="78" y="268" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity graph}$</div></foreignObject>
-  <foreignObject x="78" y="293" width="153" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{under the graph}$</div></foreignObject>
-  <rect x="239" y="291" width="84" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="243" y="294" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{area}$</div></foreignObject>
-  <path d="M4,319.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="254" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{distance from the}$</div></foreignObject>
+  <foreignObject x="78" y="276" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{velocity graph}$</div></foreignObject>
+  <foreignObject x="78" y="301" width="153" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{under the graph}$</div></foreignObject>
+  <rect x="239" y="299" width="84" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="243" y="300.5" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{area}$</div></foreignObject>
+  <path d="M4,327.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 A motion problem in the exam starts with choosing the coordinate system and identifying the type of motion: is the velocity constant or the acceleration constant? Only then do you write the equation.

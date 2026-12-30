@@ -21,11 +21,11 @@
 ## fy6-7-L1-03
 **Annettu:** nimellisteho $P = 1200\,\text{W}$, jännite $U = 230\,\text{V}$
 **Kysytty:** virta $I$ ampeereina
-**Periaate:** Sähköteho on jännite kertaa virta. Verkkojännite $230\,\text{V}$ on vaihtojännitteen tehollinen arvo. Sillä lämmittävän laitteen teho lasketaan kuten tasajännitteellä.
+**Periaate:** Sähköteho on jännite kertaa virta. Verkkojännite $230\,\text{V}$ on vaihtojännitettä. Lämmittävän laitteen teho lasketaan sillä kuten tasajännitteellä.
 **Kaava:** $P = UI$, josta $I = \dfrac{P}{U}$
 **Muunnokset:** Ei tarvita: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Sijoitus:** $I = \dfrac{1200\,\text{W}}{230\,\text{V}} = 5{,}217\,\text{A}$
-**Vastaus:** $5{,}22\,\text{A}$. Vastaus on annettu kolmella merkitsevällä numerolla kuten jännite $230\,\text{V}$. Jännitteessä $230\,\text{V}$ on kolme merkitsevää numeroa.
+**Vastaus:** $5{,}2\,\text{A}$. Vastaus on annettu kahdella merkitsevällä numerolla kuten teho $1200\,\text{W}$.
 **Järkevyys:** Arvio $1200\,\text{W} : 200\,\text{V} = 6\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Virta on alle $10\,\text{A}$. Silitysrauta sopii siis $10\,\text{A}$:n tai $16\,\text{A}$:n sulakkeella suojattuun virtapiiriin, kun muita suuritehoisia laitteita ei ole samaan aikaan päällä.
 
 ## fy6-7-L1-04
@@ -122,7 +122,7 @@
 ## fy6-7-L1-06
 **Kysytty:** mitä suuretta kilowattitunti mittaa.
 **Periaate:** Laitteen teho kertoo, kuinka nopeasti laite käyttää energiaa. Energia saadaan kertomalla teho ajalla, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, tulon yksikkö on kilowatti kertaa tunti eli kilowattitunti. Yksikkö kuuluu siis suureelle, joka on teho kertaa aika.
-**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus. Teho kertoo vauhdin, ja sen yksikkö kilowatti ei sisällä aikaa tulona. Virta ei ole oikea vastaus. Sen yksikkö on ampeeri, ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus. Kilowattitunti on fysikaalinen suure. Hinta saadaan vasta, kun energia kerrotaan hinnalla.
+**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus. Teho kertoo vauhdin, ja sen yksikkö kilowatti ei sisällä aikaa tulona. Virta ei ole oikea vastaus. Sen yksikkö on ampeeri, ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus. Kilowattitunti on energian yksikkö. Hinta saadaan vasta, kun energia kerrotaan hinnalla.
 
 ## fy6-7-L1-07
 **Annettu:** teho $P = 0{,}90\,\text{kW}$, käyttöaika $15\,\text{min}$ vuorokaudessa, $30$ vuorokautta, hinta $a = 18\,\text{snt/kWh}$
@@ -136,8 +136,8 @@
 
 ## fy6-7-L1-08
 **Annettu:** energia $E = 1{,}0\,\text{kWh}$, teho $P = 40\,\text{W}$
-**Kysytty:** oppilaan virhe ja oikea aika $t$ tunteina
-**Periaate:** Energia on teho kertaa aika, $E = Pt$. Aika saadaan siis jakamalla energia teholla. Oppilas kertoi energian ja tehon keskenään. Tulon yksikkö olisi $\text{kWh} \cdot \text{W}$. Se ei ole ajan yksikkö, eikä luvulle $40$ voi antaa yksikköä tunti. Yksiköiden tarkistus paljastaa virheen.
+**Kysytty:** opiskelijan virhe ja oikea aika $t$ tunteina
+**Periaate:** Energia on teho kertaa aika, $E = Pt$. Aika saadaan siis jakamalla energia teholla. Opiskelija kertoi energian ja tehon keskenään. Tulon yksikkö olisi $\text{kWh} \cdot \text{W}$. Se ei ole ajan yksikkö, eikä luvulle $40$ voi antaa yksikköä tunti. Yksiköiden tarkistus paljastaa virheen.
 **Kaava:** $E = Pt$, josta $t = \dfrac{E}{P}$
 **Muunnokset:** $P = 40\,\text{W} = 40 \cdot 0{,}001\,\text{kW} = 0{,}040\,\text{kW}$
 **Sijoitus:** $t = \dfrac{1{,}0\,\text{kWh}}{0{,}040\,\text{kW}} = 25\,\text{h}$
@@ -153,7 +153,7 @@
 **Sijoitus:** Valaistus $0{,}090\,\text{kW} \cdot 5{,}0\,\text{h} = 0{,}45\,\text{kWh}$; televisio $0{,}110\,\text{kW} \cdot 4{,}0\,\text{h} = 0{,}44\,\text{kWh}$; tietokone $0{,}060\,\text{kW} \cdot 6{,}0\,\text{h} = 0{,}36\,\text{kWh}$; pölynimuri $1{,}200\,\text{kW} \cdot 0{,}50\,\text{h} = 0{,}60\,\text{kWh}$; leivänpaahdin $0{,}800\,\text{kW} \cdot 0{,}20\,\text{h} = 0{,}16\,\text{kWh}$. Summa on $2{,}01\,\text{kWh}$ vuorokaudessa. Siis $E_\text{vuosi} = 365 \cdot 2{,}01\,\text{kWh} = 733{,}65\,\text{kWh}$.
 **Vastaus:** Vastauslaatikkoon $7{,}3 \cdot 10^{2}\,\text{kWh}$. a) Eniten energiaa käyttää pölynimuri, vaikka se on päällä vain puoli tuntia.
 
-b) $7{,}3 \cdot 10^{2}\,\text{kWh}$. Vastaus on annettu kahdella merkitsevällä numerolla. Rajoittavat tiedot ovat tehot $90\,\text{W}$ ja $60\,\text{W}$ sekä käyttöajat. Tehoissa $110\,\text{W}$, $800\,\text{W}$ ja $1200\,\text{W}$ on enemmän numeroita.
+b) $7{,}3 \cdot 10^{2}\,\text{kWh}$. Vastaus on annettu kahdella merkitsevällä numerolla. Rajoittavat tiedot ovat tehot $90\,\text{W}$ ja $60\,\text{W}$ sekä käyttöajat.
 
 c) Säästökohteeksi sopii valaistus. Se on toiseksi suurin erä. Sen tehoa voi pienentää vaihtamalla lamput LED-lamppuihin. Pölynimurin käyttöaikaa ei voi lyhentää ilman, että siivous kärsii.
 **Järkevyys:** Vuorokauden energia on $2{,}01\,\text{kWh}$, joten keskiteho on $2{,}01\,\text{kWh} : 24\,\text{h} = 0{,}084\,\text{kW} = 84\,\text{W}$. Se on kohtuullinen koti-iltojen laitteille. Vuodessa $$\begin{aligned} &365 \cdot 2\,\text{kWh} \\ &= 7{,}3 \cdot 10^{2}\,\text{kWh} \end{aligned}$$ täsmää tulokseen. Pölynimuri käyttää enemmän kuin valaistus. Sen teho on $13$-kertainen ($1200\,\text{W} : 90\,\text{W}$), mutta aika on vain kymmenesosa.
@@ -232,7 +232,7 @@ $$\begin{aligned}
 &\phantom{E} = 0{,}060\,\text{kWh}
 \end{aligned}$$
 
-Uuni käyttää noin $0{,}060\,\text{kWh}$ eli $60\,\text{Wh}$ sähköenergiaa. Suuruusluokka on siis sadasosia kilowattitunnista. Väärät vaihtoehdot syntyvät yksikkövirheistä. Minuuttien jakaminen luvulla $3600$ antaa $0{,}0010\,\text{kWh}$. Minuuttien sijoittaminen tunteina antaa $3{,}6\,\text{kWh}$. Wattien sijoittaminen kilowatteina antaa $60\,\text{kWh}$. Wattien ja minuuttien tulo antaa $3600\,\text{kWh}$. Järkevyys: yhden kilowatin laite käyttää tunnissa $1\,\text{kWh}$, ja kolme minuuttia on vain $\tfrac{1}{20}$ tunnista.
+Uuni käyttää noin $0{,}060\,\text{kWh}$ eli $60\,\text{Wh}$ sähköenergiaa. Energia on siis kuusi sadasosaa kilowattitunnista. Väärät vaihtoehdot syntyvät yksikkövirheistä. Minuuttien jakaminen luvulla $3600$ antaa $0{,}0010\,\text{kWh}$. Minuuttien sijoittaminen tunteina antaa $3{,}6\,\text{kWh}$. Wattien sijoittaminen kilowatteina antaa $60\,\text{kWh}$. Wattien ja minuuttien tulo antaa $3600\,\text{kWh}$. Järkevyys: yhden kilowatin laite käyttää tunnissa $1\,\text{kWh}$, ja kolme minuuttia on vain $\tfrac{1}{20}$ tunnista.
 
 ## fy6-7-L1-10
 **Annettu:** teho $P = 1{,}5\,\text{kW}$, aika $t = 2{,}0\,\text{h}$; muunnos MAFY-taulukosta (Yksikkömuunnoksia, energia/työ, kilowattitunti) $1\,\text{kWh} = 3{,}6 \cdot 10^{6}\,\text{J}$
@@ -252,7 +252,7 @@ Uuni käyttää noin $0{,}060\,\text{kWh}$ eli $60\,\text{Wh}$ sähköenergiaa. 
 **Kaava:** $$\begin{aligned} E_i &= P_i t_i \\ E &= E_1 + E_2 + E_3 \\ E &= P_1 t_1 + P_2 t_2 + P_3 t_3 \\ K &= aE \end{aligned}$$
 **Muunnokset:** $a = 18\,\text{snt/kWh} = 0{,}18\,\text{€/kWh}$
 **Sijoitus:** $$\begin{aligned} E &= 2{,}4\,\text{kW} \cdot 0{,}5\,\text{h} \\ &+ 1{,}2\,\text{kW} \cdot 1{,}0\,\text{h} \\ &+ 0{,}2\,\text{kW} \cdot 0{,}5\,\text{h} \\ &= 1{,}2\,\text{kWh} + 1{,}2\,\text{kWh} \\ &+ 0{,}10\,\text{kWh} \\ &= 2{,}5\,\text{kWh} \end{aligned}$$ ja $K = 0{,}18\,\tfrac{\text{€}}{\text{kWh}} \cdot 2{,}5\,\text{kWh} = 0{,}45\,\text{€}$
-**Vastaus:** $0{,}45\,\text{€}$, kaksi merkitsevää numeroa, koska arvot luetaan $0{,}4\,\text{kW}$:n ja $0{,}25\,\text{h}$:n ruudukkoviivoilta.
+**Vastaus:** $0{,}45\,\text{€}$, kaksi merkitsevää numeroa, koska arvot luetaan kuvaajasta. Jäähdytysvaiheen teho $0{,}2\,\text{kW}$ luetaan ruutuvälin puolivälistä.
 **Järkevyys:** Kahden tunnin ohjelma keskimäärin noin $1{,}25\,\text{kW}$:n teholla antaisi $2{,}5\,\text{kWh}$. Se maksaa noin $2{,}5 \cdot 18\,\text{snt} = 45\,\text{snt}$. Se on alle euron.
 
 ## fy6-7-L2-09
@@ -293,7 +293,7 @@ d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa 
 
 **Arvio päässä.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
 
-**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
+**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli noin $3$ ($\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{8}\,\text{J}$.
 
 **Vastaus:** $10^{8}\,\text{J}$. Perustelu: $E = Pt$ ja $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$.
 

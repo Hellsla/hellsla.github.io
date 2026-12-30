@@ -270,9 +270,9 @@ PICK_DESC = "Kytkentäkaavio: paristo ja lamppu ovat samassa silmukassa, ja virt
 
 
 def pick_circuit(fid, label, mode):
-    f = Fig(fid, 300, PICK_DESC + label)
+    f = Fig(fid, 320, PICK_DESC + label)   # 320: the meter across the battery reaches y = 312
     wire(f, (BX - 12, YB), (X0, YB), (X0, YT)); wire(f, (BX + 12, YB), (X1, YB), (X1, YT), (LX + 20, YT))
-    lamp(f, LX, YT, True, fid)
+    lamp(f, LX, YT, False, fid)
     battery(f, BX, YB)
     if mode == "series":
         wire(f, (X0, YT), (MX - 22, YT)); wire(f, (MX + 22, YT), (LX - 20, YT)); meter(f, MX, YT, "A")

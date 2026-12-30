@@ -1,23 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bfd8edee0198af73
-
+CONTENT-HASH: 4a98a1966626f3d0
 ## Blocking
-None.
 
 ## Polish
-- Koe 1 and Koe 2 (vacuum) only compute v = g t, and the dashed v = g t line is already drawn in the sim, so the student cannot see a deviation from the prediction. The lesson admits this (model answer, feedback of exp-2); Koe 3 (air) is the one where the result emerges. Consider a prediction before Koe 3 (heavy vs light in air), which is the only experiment that can really refute a belief ("raskas putoaa nopeammin" holds in air).
-- The hook already tells that hammer and feather landed together on the Moon; the question then asks something wider. Acceptable, but the Moon result could stay unsaid until pred-2.
-- Koe 1 asks for dv/dt from two rows (9,81 and 29,4, answer 9,81, tolerance 0,02) while its own solution writes 9,8; a student reading 29,4 and 9,81 gets 9,795, which is inside the tolerance only barely. Widen to 0,05.
-- The air-resistance sentence ("hidastaa sitä enemmän, mitä pienempi massa") is correct only with equal size and speed; it is stated, but Ydinajatus could use "paino" vs "ilmanvastus" later in FY2. Fine for FY1.
-- Pred-1 gives the first value (10 m/s at 1 s); good scaffold, no change needed.
+- `inquiry.json` johtopäätöksen mallivastaus: "Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja" kannattaisi koskea kaikkia kolmea koetta, koska kysymys kysyy nyt luvuista yleisesti.
 
 ## Checked
-- Goals: v = g t as a linear (t,v) model (Ydinajatus, Kaava, vt-graph, slope reading in exp-1 and the optional noisy-data task "Kuulan nopeus kuvista") and mass experiment (exp-2, exp-3). Both covered.
-- Prerequisite: retrieval item on s/t in the hammer situation; feedback repairs each wrong operation; prior links to fy1-5 and the graph chapter.
-- Predictions: two, justify on, revealed after min 3 rows; each wrong option's feedback repairs its misconception (constant speed, slowing, growing increments, mass effect) and names the table, not the answer ahead of commitment.
-- Variable control: exp-1 varies t, locks air and masses; exp-2 varies mB; exp-3 varies mB in air with equal size (stated). Good.
-- Theory comes after the investigation; the conclusion `explain` has observable criteria, model-value wording and correct caution that tables are model values.
-- Worked example staged in seven steps, symbolic first, km/h conversion explained, plausibility check by the graph.
-- Etsi virhe, siirto (other planet, three hints, real mistake values), three checks with misconception-based distractors, check-1 uses figures (captures legible at 390 px), explain criteria match the prompt; exit ticket (Moon g) transfers and has a model answer.
-- Page: sim captures at 390 and 1280 px: picture, controls and key values visible, text behind Käyttöohje / Mallin oletukset / Laskennan selitys; experiments beside the sim at 1280; one reading column. Finnish terms match the glossary. Workload about an hour with the optional items skipped.
-- Exercises carried over (teacher-figure) and not re-judged.
+Full review asked because sim.js changed. `git diff 9f879606ef` (previous PASS) shows one line in `assets/sims/fy1/fy1-6/sim.js`: the caption of ball A is drawn in [179, 84, 0] instead of [232, 118, 28]; no lesson file changed. Contrast on white rises from 3.0 to 5.0, level with ball B (4.9). In the 390 px capture (fi) the A stays orange, matches the ball and legend, and is told apart by its letter, not by colour alone. No effect on the learning path, activities or disclosure. The rest carries over from the previous report.

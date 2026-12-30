@@ -148,7 +148,13 @@
       "figure": "fy4-12/kaksi-karrya",
       "answer": 3.75,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Check what the distance between the carts is at this moment: read the position of both carts from the graph."},
+        {"value": 6.25, "feedback": "At this moment the distance is right, but the carts have already passed each other. The question asks for the first moment."},
+        {"value": 7.5, "feedback": "The carts move in different directions. Use signs to take the directions of the velocities into account."},
+        {"value": 1.25, "feedback": "The carts do not start from the same place. Include the initial distance."}
+      ]
     },
     {
       "id": "fy4-12-L2-05",
@@ -274,28 +280,28 @@
         "concept"
       ],
       "text": "At the moment $t = 0$, car A and moped B are side by side on a straight road and move in the same direction. The speed of the car is $20\\,\\text{m/s}$, and it decelerates uniformly with a deceleration of $2.0\\,\\text{m/s}^2$ until it stops. The moped moves at a constant speed of $12\\,\\text{m/s}$. The moped catches up with the car at the moment $t = 8.0\\,\\text{s}$.\n\nWhich graph shows the velocities of the car and the moped as functions of time for $0 \\le t \\le 10\\,\\text{s}$?",
-      "answer": "Graph 3",
+      "answer": "Graph 4",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Graph 1",
+          "text": "Graph 2",
           "figure": "fy4-12/pick-kaari",
           "feedback": "Here the velocity of the car decreases along a curve. In uniformly decelerating motion the velocity decreases by the same amount every second, $2.0\\,\\text{m/s}$, so the $(t,v)$ graph is a straight line. A curve is the $(t,x)$ graph of uniformly accelerating motion."
         },
         {
-          "text": "Graph 2",
+          "text": "Graph 3",
           "figure": "fy4-12/pick-kohtaus",
           "feedback": "Here the velocity graphs intersect at the moment $8.0\\,\\text{s}$, when the moped catches up with the car. The intersection of $(t,v)$ graphs is the moment when the velocities are equal, not the meeting. Also, here the velocity of the car decreases by only $1.0\\,\\text{m/s}$ per second."
         },
         {
-          "text": "Graph 3",
+          "text": "Graph 4",
           "figure": "fy4-12/pick-oikea",
           "correct": true,
           "feedback": "Correct: the velocity of the car is $v_\\text{A} = 20\\,\\text{m/s} - 2.0\\,\\text{m/s}^2 \\cdot t$, so it is zero at the moment $10\\,\\text{s}$. The velocity of the moped stays at $12\\,\\text{m/s}$, and the lines intersect at the moment $4.0\\,\\text{s}$."
         },
         {
-          "text": "Graph 4",
+          "text": "Graph 1",
           "figure": "fy4-12/pick-alku",
           "feedback": "Here the car and the moped start with the same velocity, as if bodies side by side had the same velocity. The same place does not mean the same velocity: at the start the velocity of the car is $20\\,\\text{m/s}$ and that of the moped $12\\,\\text{m/s}$."
         }
@@ -342,7 +348,7 @@
     {
       "id": "fy4-12-L3-05",
       "level": 3,
-      "text": "Sample situation: a cyclist rides at a constant velocity and passes the stop line of a traffic light at the moment $t = 0$. The position $x$ of the cyclist, measured from the stop line, was measured by video analysis (table, sample data).\n\nA car standing at the stop line starts moving $1.5\\,\\text{s}$ after the cyclist has passed and accelerates uniformly with an acceleration of $2.0\\,\\text{m/s}^2$ in the same direction. The area has a speed limit of $40\\,\\text{km/h}$.\n\na) Determine the velocity of the cyclist from the table.\n\nb) At what place does the car pass the cyclist, and when, counted from the moment the cyclist passed?\n\nc) What is the velocity of the car at the moment of passing, and does the model obey the speed limit? How would the limit change the result?\n\nThe answer box takes the place of passing in part b).",
+      "text": "Sample situation: a cyclist rides at a constant velocity and passes the stop line of a traffic light at the moment $t = 0$. The position $x$ of the cyclist, measured from the stop line, was measured by video analysis (table, sample data).\n\nA car standing at the stop line starts moving $1.5\\,\\text{s}$ after the cyclist has passed the stop line and accelerates uniformly with an acceleration of $2.0\\,\\text{m/s}^2$ in the same direction. The area has a speed limit of $40\\,\\text{km/h}$.\n\na) Determine the velocity of the cyclist from the table.\n\nb) At what place does the car pass the cyclist, and when, counted from the moment $t = 0$?\n\nc) What is the velocity of the car at the moment of passing, and does the model obey the speed limit? How would the limit change the result?\n\nThe answer box takes the place of passing in part b).",
       "kind": [
         "data",
         "model"

@@ -7,30 +7,62 @@
 </svg>
 
 ## Ydinajatus
-Kun kaasu laajenee ja työntää mäntää, se tekee työtä. Kaasu painaa mäntää voimalla $F = pA$, missä $A$ on männän pinta-ala. Jos mäntä liikkuu matkan $s$ ja paine pysyy samana, kaasun tekemä työ on voima kertaa matka, $pAs$. Tulo $As$ on kaasun tilavuuden muutos $\Delta V$, joten kaasun tekemä työ on $W = p\,\Delta V$. ($V$, $p$)-kuvaajassa se on kuvaajan ja $V$-akselin väliin jäävä pinta-ala, samoin kuin työ ($s$, $F$)-kuvaajassa. Kun kaasua puristetaan, ympäristö tekee kaasuun puristustyön, jonka suuruus lasketaan samalla kaavalla. Työtä tekevä kaasu luovuttaa energiaa, joten sen sisäenergia kasvaa vähemmän kuin siihen tuotu lämpö.
+Kun kaasu laajenee ja työntää mäntää, se tekee työtä. Kaasu painaa mäntää voimalla $F = pA$, missä $A$ on männän pinta-ala. Jos mäntä liikkuu matkan $\Delta s$ ja paine pysyy samana, kaasun tekemä työ on voima kertaa matka, $pA\,\Delta s$. Tulo $A\,\Delta s$ on kaasun tilavuuden muutos $\Delta V$, joten kaasun tekemä työ on $W_\text{k} = p\,\Delta V$. ($V$, $p$)-kuvaajassa se on kuvaajan ja $V$-akselin väliin jäävä pinta-ala, samoin kuin työ ($s$, $F$)-kuvaajassa. Kun kaasua puristetaan, ympäristö tekee kaasuun puristustyön, jonka suuruus lasketaan samalla kaavalla. Työtä tekevä kaasu luovuttaa energiaa, joten sen sisäenergia kasvaa vähemmän kuin siihen tuotu lämpö.
 
-<svg data-fig="piston-work" viewBox="0 0 600 330" role="img" aria-label="Kaasun tekemä työ männälle, periaatekuva. Sylinterin poikkipinta-ala on A. Kaasun paine p työntää mäntää voimalla F = pA, ja mäntä siirtyy matkan Δs oikealle. Kaasun tilavuus kasvaa varjostetun osan verran, ΔV = AΔs. Työ on W = FΔs = pAΔs = pΔV. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="piston-work" viewBox="0 0 600 330" role="img" aria-label="Kaasun tekemä työ männälle, periaatekuva. Sylinterin poikkipinta-ala on A. Kaasun paine p työntää mäntää voimalla F = pA, ja mäntä siirtyy matkan Δs oikealle. Kaasun tilavuus kasvaa varjostetun osan verran, ΔV = AΔs. Työ on W_k = FΔs = pAΔs = pΔV. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-piston-work.webp" x="1.2" y="0" width="597" height="339.6" preserveAspectRatio="none"/>
-  <foreignObject x="449" y="85.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$F = pA$</div></foreignObject>
+  <foreignObject x="321" y="156.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$F = pA$</span></div></foreignObject>
   <foreignObject x="130.5" y="115.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kaasu},\ p$</div></foreignObject>
-  <foreignObject x="318.5" y="115.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta V$</span></div></foreignObject>
+  <foreignObject x="318.5" y="85.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta V$</span></div></foreignObject>
   <foreignObject x="46" y="115.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$A$</div></foreignObject>
   <foreignObject x="318.5" y="228.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta s$</div></foreignObject>
-  <foreignObject x="190" y="275.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,\Delta s = pA\,\Delta s = p\,\Delta V$</div></foreignObject>
+  <foreignObject x="183.5" y="275.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W_\text{k} = F\,\Delta s = pA\,\Delta s = p\,\Delta V$</div></foreignObject>
 </svg>
 
 ```pysahdy
 Kaasun paine on $100\,\text{kPa}$, ja se laajenee tilavuuden $0{,}010\,\text{m}^3$ verran. Paine pysyy vakiona. Kuinka suuren työn kaasu tekee?
 ---
-$W = p\,\Delta V$, joten $W = 1{,}0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0{,}010\,\text{m}^3$).
+$W_\text{k} = p\,\Delta V$, joten $W_\text{k} = 1{,}0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0{,}010\,\text{m}^3$).
 ```
 
 ### Lämpövoimakone toistaa liikettään
 Lämpövoimakone muuttaa lämpöä jatkuvasti työksi, joten sen on toistettava liikettään. Mäntä on saatava takaisin alas. Jos se painetaan alas samassa paineessa, palautus vie koko kaasun tekemän työn. Palautus vaatii vähemmän työtä, jos kaasu jäähdytetään ensin pienempään paineeseen, mutta silloin kaasu luovuttaa lämpöä kylmempään ympäristöön. Höyryvoimalaitoksessa vesi kiehuu kattilassa, kuuma höyry laajenee turbiinissa ja pyörittää generaattoria, ja turbiinista tuleva höyry tiivistyy jälleen vedeksi lauhduttimessa, jota merivesi jäähdyttää. Työaine kiertää samaa rataa yhä uudelleen, joten kierroksen lopussa sen sisäenergia on sama kuin alussa. Energia säilyy: kuumasta lähteestä tullut lämpö $Q_1$ on yhtä suuri kuin koneen tekemä työ $W$ ja kylmempään ympäristöön luovutettu lämpö $Q_2$ yhteensä.
 
+Kuvassa on yksinkertaistettu kierros. Kierron rajaama ala on nettotyö.
+
+<svg data-fig="cycle" viewBox="0 0 600 440" role="img" aria-label="(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasua lämmitetään, ja se laajenee suuremmassa paineessa, (2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasua jäähdytetään, ja se puristetaan takaisin pienemmässä paineessa ja (4) kaasu lämmitetään samassa tilavuudessa takaisin suurempaan paineeseen. Kierron rajaama suorakulmion ala on kaasun nettotyö: laajenemisessa tehty työ on suurempi kuin paluuseen kuluva työ." style="max-width:100%;font-size:24px">
+  <line x1="79" y1="360" x2="514" y2="360" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,360 L513,366 L513,354 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="361" x2="80" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,34 L86,47 L74,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="50" y="365.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="345.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V$</div></foreignObject>
+  <foreignObject x="70" y="3.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$p$</div></foreignObject>
+  <polygon points="206,280 416,280 416,130 206,130" fill="#e8590c" fill-opacity="0.3"/>
+  <polyline points="206,130 416,130 416,280 206,280 206,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="298.5" y1="130" x2="302.5" y2="130" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M323.5,130 L301.5,140 L301.5,120 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="416" y1="190" x2="416" y2="199" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M416,220 L406,198 L426,198 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="323.5" y1="280" x2="319.5" y2="280" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M298.5,280 L320.5,270 L320.5,290 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="206" y1="220" x2="206" y2="211" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M206,190 L216,212 L196,212 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="219.5" y="63.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{1. laajeneminen}$</div></foreignObject>
+  <foreignObject x="257" y="93.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{lämmitys}$</div></foreignObject>
+  <foreignObject x="426" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{2.}$</div></foreignObject>
+  <foreignObject x="426" y="224" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{jäähdytys}$</div></foreignObject>
+  <foreignObject x="244.5" y="289.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{3. puristus}$</div></foreignObject>
+  <foreignObject x="251" y="319.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{jäähdytys}$</div></foreignObject>
+  <foreignObject x="163" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{4.}$</div></foreignObject>
+  <foreignObject x="88" y="224" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{lämmitys}$</div></foreignObject>
+  <foreignObject x="249" y="188" width="124" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{nettotyö}$</div></foreignObject>
+  <foreignObject x="115" y="405.5" width="370" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ala = laajenemisen työ} - \text{paluun työ}$</div></foreignObject>
+</svg>
+
 <figure class="unit-photo"><img src="pics/fy3/steam-locomotive-wheel.webp" alt="Punaisen höyryveturin suuri vetopyörä ja siihen liitetty kiertokanki läheltä."><figcaption>Höyryveturissa laajeneva höyry työntää mäntää, ja kiertokanki muuttaa männän edestakaisen liikkeen pyörien pyörimiseksi.</figcaption></figure>
 
-Kokemus osoittaa, ettei lämpövoimakone voi muuttaa kaikkea saamaansa lämpöä työksi, vaan osa on aina luovutettava kylmempään ympäristöön. Tämä on termodynamiikan toisen pääsäännön sisältö. Mitä suurempi on kuuman lähteen ja kylmän ympäristön lämpötilaero suhteessa kuuman lähteen lämpötilaan (lämpötilat kelvineinä), sitä suuremman osan lämmöstä kone voi muuttaa työksi. Kiertoprosesseja ei tällä kurssilla lasketa; simulaatio näyttää vain, miksi lämpöä $Q_2$ ei voi välttää.
+Kokemus osoittaa, ettei lämpövoimakone voi muuttaa kaikkea saamaansa lämpöä työksi, vaan osa on aina luovutettava kylmempään ympäristöön. Tämä on termodynamiikan toisen pääsäännön sisältö. Mitä suurempi on kuuman lähteen ja kylmän ympäristön lämpötilaero suhteessa kuuman lähteen lämpötilaan (lämpötilat kelvineinä), sitä suuremman osan lämmöstä kone voi muuttaa työksi. Kiertoprosessien teoriaa ei tällä kurssilla käsitellä; simulaatio näyttää esimerkin avulla, miksi lämpöä $Q_2$ ei voi välttää.
 
 <svg data-fig="heat-engine" viewBox="0 0 600 340" role="img" aria-label="Lämpövoimakoneen energiavirrat nuolina, joiden leveys kuvaa energiavirtaa eli tehoa: kuumasta lähteestä, jonka lämpötila on T_1, tulee koneeseen lämpö Q_1. Kone tekee työn W, joka on 40 prosenttia Q_1:stä, ja luovuttaa loput, lämmön Q_2, kylmään ympäristöön, jonka lämpötila on T_2. Nuolten leveydet ovat mittakaavassa: Q_1 60, W 24 ja Q_2 36 yksikköä, joten Q_1-nuoli on yhtä leveä kuin W- ja Q_2-nuolet yhteensä." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-heat-engine.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -79,13 +111,13 @@ Sisälle tulee $3\,\text{kWh}$ lämpöä. Sähköä on $1\,\text{kWh}$, ja loput
 ## Kaava: Kaasun työ ja hyötysuhde
 Kun kaasun paine pysyy vakiona, kaasun tekemä laajenemistyö on
 ```kaavat
-kaasun tekemä laajenemistyö / kaasuun tehty puristustyö :: W = p\,\Delta V
+kaasun tekemä laajenemistyö / kaasuun tehty puristustyö :: W_\text{k} = p\,\Delta V
 ```
-missä $W$ on kaasun tekemä työ (J), $p$ kaasun paine (Pa) ja $\Delta V$ kaasun tilavuuden muutos (m³). Kun kaasua puristetaan, sama kaava antaa ympäristön kaasuun tekemän puristustyön suuruuden. Kaasun sisäenergian muutoksen antaa lämpöopin ensimmäinen pääsääntö
+missä $W_\text{k}$ on kaasun tekemä työ (J), $p$ kaasun paine (Pa) ja $\Delta V$ kaasun tilavuuden muutos (m³). Kun kaasua puristetaan, sama tulo antaa ympäristön kaasuun tekemän puristustyön suuruuden. Kaasun sisäenergian muutoksen antaa lämpöopin ensimmäinen pääsääntö
 ```kaavat
 lämpöopin 1. pääsääntö :: \Delta U = Q + W
 ```
-missä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J), kuten luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Pääsäännössä $W$ on siis kaasuun tehty työ: kun kaasu laajenee ja tekee työn $p\,\Delta V$, siihen tehty työ on $W = -p\,\Delta V$, joten $\Delta U = Q - p\,\Delta V$.
+missä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J), kuten luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Pääsäännössä $W$ on siis kaasuun tehty työ. Kaasun tekemä työ on $W_\text{k}$: kun kaasu laajenee, siihen tehty työ on $W = -W_\text{k}$, joten $\Delta U = Q - W_\text{k} = Q - p\,\Delta V$.
 
 Lämpövoimakoneen yhden kierroksen aikana tekemä työ ja hyötysuhde ovat
 ```latex
@@ -96,7 +128,7 @@ lämpövoimakoneen hyötysuhde :: \eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}
 ```
 missä $Q_1$ on kuumasta lähteestä koneeseen siirtynyt lämpö (J), $Q_2$ kylmempään ympäristöön luovutettu lämpö (J), $W$ koneen kierroksen aikana tekemä työ (J) ja $\eta$ hyötysuhde, joka ilmoitetaan usein prosentteina. Hyötysuhde voidaan laskea samalla tavalla tehoista, esimerkiksi sähköteho jaettuna polttoaineteholla.
 
-<svg data-fig="pv-work" viewBox="0 0 600 330" role="img" aria-label="(V, p)-kuvaaja vakiopaineessa laajenevasta kaasusta: paine p pysyy vakiona, kun tilavuus kasvaa arvosta V_1 arvoon V_2, joten kuvaaja on vaakasuora jana, jonka nuoli osoittaa laajenemisen suuntaa. Janan ja V-akselin väliin jäävä varjostettu suorakulmio, jonka leveys on tilavuuden muutos ΔV ja korkeus p, on kaasun tekemä työ W = p ΔV. Kaaviokuva." style="max-width:100%;font-size:24px">
+<svg data-fig="pv-work" viewBox="0 0 600 330" role="img" aria-label="(V, p)-kuvaaja vakiopaineessa laajenevasta kaasusta: paine p pysyy vakiona, kun tilavuus kasvaa arvosta V_1 arvoon V_2, joten kuvaaja on vaakasuora jana, jonka nuoli osoittaa laajenemisen suuntaa. Janan ja V-akselin väliin jäävä varjostettu suorakulmio, jonka leveys on tilavuuden muutos ΔV ja korkeus p, on kaasun tekemä työ W_k = p ΔV. Kaaviokuva." style="max-width:100%;font-size:24px">
   <line x1="203" y1="270" x2="203" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="363" y1="270" x2="363" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="96" y1="112.5" x2="470" y2="112.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -120,7 +152,7 @@ missä $Q_1$ on kuumasta lähteestä koneeseen siirtynyt lämpö (J), $Q_2$ kylm
   <line x1="269" y1="112.5" x2="278" y2="112.5" stroke="#1f2933" stroke-width="4.5" stroke-linecap="butt"/>
   <path d="M297,112.5 L277,121.5 L277,103.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="198" y="72" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kaasu laajenee}$</div></foreignObject>
-  <foreignObject x="241.5" y="156" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = p\,\Delta V$</div></foreignObject>
+  <foreignObject x="235.5" y="156" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W_\text{k} = p\,\Delta V$</div></foreignObject>
   <line x1="257" y1="228" x2="218" y2="228" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <path d="M206,228 L219,222 L219,234 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="309" y1="228" x2="348" y2="228" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -132,16 +164,16 @@ Lämpöpumppu luovuttaa sisälle lämmön $Q_1$, joka on ulkoilmasta otetun läm
 ```kaavat
 lämpöpumpun suorituskyky :: \varepsilon = \frac{Q_1}{W} = \frac{Q_1}{Q_1 - Q_2}
 ```
-missä $Q_1$ on lämpimälle puolelle eli sisälle luovutettu lämpö (J), $Q_2$ kylmältä puolelta eli ulkoilmasta otettu lämpö (J), $W$ pumpun käyttämä sähköenergia eli työ (J) ja $\varepsilon$ lämpökerroin. Lämpökerroin voidaan laskea samalla tavalla tehoista.
+missä $Q_1$ on lämpimälle puolelle eli sisälle luovutettu lämpö (J), $Q_2$ kylmältä puolelta eli ulkoilmasta otettu lämpö (J), $W$ pumpun käyttämä sähköenergia eli työ (J) ja $\varepsilon$ lämpökerroin eli suorituskyky. Lämpökerroin voidaan laskea samalla tavalla tehoista.
 
 ## Esimerkki
 Biovoimalaitoksen kattilaan syötetään puuhakkeen energiaa teholla $500\,\text{MW}$. Kun laitos tuottaa pelkkää sähköä, sähköteho on $190\,\text{MW}$. Talvella sama laitos toimii yhteistuotantovoimalaitoksena: se tuottaa $150\,\text{MW}$ sähköä ja $290\,\text{MW}$ kaukolämpöä. Mikä on hyötysuhde kummassakin tapauksessa, ja kuinka suuri teho siirtyy ympäristöön hukkalämpönä?
 
 <!-- vaihe -->
 
-**Tunnetut ja kysytty.** Polttoaineteho $P_1 = 500\,\text{MW}$. Pelkkää sähköä tuotettaessa sähköteho $P_\text{s} = 190\,\text{MW}$; yhteistuotannossa $P_\text{s} = 150\,\text{MW}$ ja kaukolämpöteho $P_\text{k} = 290\,\text{MW}$.
+**Tunnetut ja kysytty.** Polttoaineteho eli ottoteho $P_\text{o} = 500\,\text{MW}$. Pelkkää sähköä tuotettaessa sähköteho $P_\text{s} = 190\,\text{MW}$; yhteistuotannossa $P_\text{s} = 150\,\text{MW}$ ja kaukolämpöteho $P_\text{k} = 290\,\text{MW}$.
 
-Kysytään hyötysuhteita $\eta$ ja hukkalämmön tehoa $P_2$ kummassakin tapauksessa.
+Kysytään hyötysuhteita $\eta$ ja hukkalämmön tehoa $P_\text{h}$ kummassakin tapauksessa.
 
 <!-- vaihe -->
 
@@ -152,8 +184,8 @@ Kysytään hyötysuhteita $\eta$ ja hukkalämmön tehoa $P_2$ kummassakin tapauk
 **Kaava ratkaistuna.** Ratkaistaan kysytyt suureet symboleilla ennen lukuja:
 ```latex
 \begin{aligned}
-\eta &= \frac{P_\text{a}}{P_1} \\
-P_2 &= P_1 - P_\text{a}
+\eta &= \frac{P_\text{a}}{P_\text{o}} \\
+P_\text{h} &= P_\text{o} - P_\text{a}
 \end{aligned}
 ```
 Hyödyksi saatu teho eli antoteho on $P_\text{a}$: pelkälle sähkölle $P_\text{a} = P_\text{s}$ ja yhteistuotannolle $P_\text{a} = P_\text{s} + P_\text{k}$.
@@ -167,16 +199,16 @@ Hyödyksi saatu teho eli antoteho on $P_\text{a}$: pelkälle sähkölle $P_\text
 **Sijoitus.** Pelkälle sähkölle ja yhteistuotannolle erikseen:
 ```latex
 \begin{aligned}
-\eta_1 &= \frac{P_\text{s}}{P_1} \\
+\eta_\text{s} &= \frac{P_\text{s}}{P_\text{o}} \\
 &= \frac{190\,\text{MW}}{500\,\text{MW}} \\
 &= 0{,}380 \\
-P_{2,1} &= P_1 - P_\text{s} \\
+P_\text{h} &= P_\text{o} - P_\text{s} \\
 &= 500\,\text{MW} - 190\,\text{MW} \\
 &= 310\,\text{MW} \\[6pt]
-\eta_2 &= \frac{P_\text{s} + P_\text{k}}{P_1} \\
+\eta_\text{kok} &= \frac{P_\text{s} + P_\text{k}}{P_\text{o}} \\
 &= \frac{150\,\text{MW} + 290\,\text{MW}}{500\,\text{MW}} \\
 &= 0{,}880 \\
-P_{2,2} &= P_1 - (P_\text{s} + P_\text{k}) \\
+P_\text{h} &= P_\text{o} - (P_\text{s} + P_\text{k}) \\
 &= 500\,\text{MW} - 440\,\text{MW} \\
 &= 60\,\text{MW}
 \end{aligned}
@@ -184,7 +216,7 @@ P_{2,2} &= P_1 - (P_\text{s} + P_\text{k}) \\
 
 <!-- vaihe -->
 
-**Tulos.** Pelkällä sähköntuotannolla hyötysuhde on $\eta_1 = 0{,}380 = 38{,}0\,\%$ ja hukkalämpöä siirtyy ympäristöön $310\,\text{MW}$, suurin osa lauhduttimen kautta mereen. Yhteistuotannossa kokonaishyötysuhde on $\eta_2 = 0{,}880 = 88{,}0\,\%$ ja hukkalämpöä on vain $60\,\text{MW}$. Tehot on annettu täysinä megawatteina, joten erotukset $310\,\text{MW}$ ja $60\,\text{MW}$ tunnetaan megawatin tarkkuudella.
+**Tulos.** Pelkällä sähköntuotannolla hyötysuhde on $\eta_\text{s} = 0{,}380 = 38{,}0\,\%$ ja hukkalämpöä siirtyy ympäristöön $310\,\text{MW}$, suurin osa lauhduttimen kautta mereen. Yhteistuotannossa kokonaishyötysuhde on $\eta_\text{kok} = 0{,}880 = 88{,}0\,\%$ ja hukkalämpöä on vain $60\,\text{MW}$. Tehot on annettu täysinä megawatteina, joten erotukset $310\,\text{MW}$ ja $60\,\text{MW}$ tunnetaan megawatin tarkkuudella.
 
 Hyötysuhteet ovat osamääriä, joten niissä on yhtä monta numeroa kuin epätarkimmassa tehossa: $190\,\text{MW}$, $150\,\text{MW}$, $290\,\text{MW}$ ja $500\,\text{MW}$ ovat kaikki kolmen numeron arvoja, joten hyötysuhteet annetaan kolmella numerolla.
 
@@ -198,8 +230,8 @@ Moni ajattelee, että parempi tekniikka voisi tehdä lämpövoimakoneesta lähes
 Toinen virhe on pitää lämpöpumppua ikiliikkujana, koska se luovuttaa enemmän lämpöä kuin käyttää sähköä. Ylimääräinen lämpö tulee ulkoilmasta, eikä energiaa synny tyhjästä. Kolmas virhe on ajatella, että paineistettu kaasu tekee työtä jo sillä, että sen paine on suuri. Työtä tehdään vain, kun tilavuus muuttuu ja mäntä liikkuu.
 
 ## Tiivistelmä
-- Vakiopaineessa laajeneva kaasu tekee työn $W = p\,\Delta V$, joka on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Ensimmäisessä pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $\Delta U = Q - p\,\Delta V$.
-- Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan; silloin lämpöä siirtyy kylmempään.
+- Vakiopaineessa laajeneva kaasu tekee työn $W_\text{k} = p\,\Delta V$, joka on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Ensimmäisessä pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $W = -W_\text{k}$ ja $\Delta U = Q - p\,\Delta V$.
+- Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen männän palautusta tai sen aikana; silloin lämpöä siirtyy kylmempään.
 - Lämpövoimakone ottaa lämpöä $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$.
 - Hyötysuhde on $\eta = W/Q_1 = (Q_1 - Q_2)/Q_1$. Lämpövoimakone ei voi muuttaa kaikkea lämpöä työksi.
 - Lauhdevoimalaitoksen sähköntuotannon hyötysuhde on noin $40\,\%$. Sähkön ja lämmön yhteistuotannossa lauhduttimen lämpö käytetään kaukolämpönä, joten kokonaishyötysuhde, jossa hyödyksi lasketaan sähkö ja lämpö, on 85–$90\,\%$.

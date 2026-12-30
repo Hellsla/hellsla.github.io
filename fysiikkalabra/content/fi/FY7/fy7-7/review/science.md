@@ -1,18 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 8aca5685568d836d
+CONTENT-HASH: 81176b0f7b201021
 
 ## Blocking
 
 ## Polish
-- inquiry.json:simulaatio howto — normaali nopeus on mallissa neljäsosa todellisesta ajasta (sim.js `SLOW = 0.25`), mutta teksti sanoo vain, että nopeus "muuttaa vain esityksen tahtia". Jos opiskelija ottaa kierroksen ajan kellolla, hän saa nelinkertaisen $T$:n — lisää lause "animaatio on hidastettu; aika-akseli ja lukemat ovat mallin aikaa".
-- sim-spec.md, sim.js:1-11 kommentti — "sivujen induktiovirta näkyy pisteenä tai ristinä", mutta mallissa ei ole kuormaa eikä virtaa (model-laatikko ja howto sanovat oikein "induktiojännitteen suunta") — kirjoita speksiin "induktiojännitteen suunta".
+- inquiry.json:655 (`siirto`) — the task says only "yksinkertaistetussa mallissa"; that the magnet has one pole pair and that the flux varies as in a coil turning in a uniform field is first said in the solution — add "magneetissa on yksi napapari, ja vuo vaihtelee kuten tasaisessa kentässä pyörivässä käämissä" to the prompt.
+- lesson.md, *Pyörivä käämi magneettikentässä* — $f$ in $\varphi = 2\pi f t$ is used before it is defined in the formula section — add "missä $f$ on pyörimistaajuus".
+- inquiry.json:492 (`calc`) — the voltage axis of the simulation switches from ±8 V to ±20 V when $e_0$ exceeds 8 V, so curve heights are not comparable across the switch, and no text says so — add one sentence. Koe 1 and koe 2 stay on ±8 V over their whole ranges.
+- assets/sims/fy7/fy7-7/sim-spec.md — still says "sivujen induktiovirta" though the model has no load and no current (the student texts are right) — "induktiojännitteen suunta".
 
 ## Checked
-- Sim.js:n muutos (diff origin/main) on pelkkää piirtoa: taustan liukuväri, napakappaleet, käämin varjo, akselin pää, sivujen varjo, käyrän hehku ja nykyhetken pisteen halo. Fysiikkaan, säätimiin, `simState`en ja sijainteihin ei koskettu. Laskin, että hehku ja halo leikataan samaan ±ymax-alueeseen kuin ennenkin.
-- Ennen/jälkeen-kuvat (alku; N250/B0,05/f1; N1000/B0,3/f5; 390 ja 1280 px): kohdassa θ = 135° Φ = −0,42 mWb ja e = 13,3 V, kuten mallista seuraa. Nopeusnuolet ovat normaalin suuntaiset, risti on sivussa p1, kun e > 0, ja v×B (kenttä N→S, vasemmalta oikealle) antaa saman suunnan, mikä sopii Lenzin lakiin. Kenttänuolet osoittavat yhä N:stä S:ään.
-- Simulaation malli: Φ = BA cos θ ja e = −NΔΦ/Δt keskusdifferenssillä; laskettu huippu 2,513 V on sama kuin NBA·2πf. Asteikot ±0,6 mWb ja ±20 V riittävät (max 0,60 mWb ja 18,85 V).
-- Koe 1 ja koe 2: kokeissa on lukittu N ja B tai N ja f. Liukusäätimen askeleilla päästään arvoihin 1, 2 ja 4 Hz sekä 0,10, 0,20 ja 0,30 T, ja `simState` antaa avaimet `e0` ja `T`.
-- Laskin uudelleen yhdessä skriptissä kaikki luvut: esimerkki 6,786 V → 4,8 V; siirto 15,99 V ja sen neljä virheellistä arvoa; tarkistus-2 12,30 A, 8,70 A ja 6,15 A; johtopäätöksen suhde 1,26 V·s; kokeiden huiput 1,26/2,51/5,03 V ja 1,26/2,51/3,77 V; 325 V ja 163 V; pysähdykset 0,0020 Wb, 0,050 s ja 1,4 A. Tulokset ovat samat kuin lesson-answers.py:ssä.
-- Ennusteissa on kummassakin tasan yksi oikea vaihtoehto, ja palautteiden luvut pitävät paikkansa. Kertauksessa, Etsi virhe -tehtävässä ja tarkistus-1:ssä jokainen väärä vaihtoehto on todella väärä.
-- Johdossa e = vBl ja v sin θ on sama θ kuin vuon kaavassa, ja derive-kuvan suunnat (v×B) ovat oikein. Φ–e-kuvassa vaiheet ja asentokuvakkeet ovat oikein.
-- Tehollisarvon ehto, resistiivinen kuorma, on sanottu. Fingridin taajuuskaista sekä tuulivoiman luvut 2024 (19,8 TWh ≈ 24 %, joten kulutus ≈ 82 TWh) ovat uskottavia.
+- All numbers of the worked example, both experiments, `siirto`, `tarkistus-2`, their mistakes and the mains values recomputed from the task data (numerical flux derivative, numerical rms): all agree with lesson-answers.py.
+- Changed simulation run in the browser at seven N, B, f settings: e₀, e(θ), Φ(θ) and T match my own formulas; a change of N, B or f starts a sweep from θ = 0.
+- Directions in the simulation and the derivation figure: v × B gives the drawn cross and dot; velocities agree with the rotation.
+- Φ(t), e(t) and coil positions in the figure agree with e = −N dΦ/dt; the power figure has mean ½P₀.
+- Conditions stated: uniform field, steady rotation, start position, one pole pair (pf for p pairs), sinusoidal rms, P = UI for a resistive load only.
+- Derivation from e = vBl: two sides, radius b/2, gives NBA · 2πf.
+- Each choice has exactly one correct option; distractor feedback is right.
+- Koe 1 varies only f and koe 2 only B; the measured keys exist in simState.
+- Wind figures are mutually consistent (19,8 TWh at 24 % gives 82,5 TWh consumption; capacity factor 27 %); the source itself was not opened.
+- Scope: inside FY7; no self-induction.

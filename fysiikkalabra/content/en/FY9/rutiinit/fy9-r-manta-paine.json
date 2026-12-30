@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Pressure under a piston",
+ "variantit": {
+  "mp-kok": {
+   "tilanne": {
+    "sylinteri": "A weight with a mass of ${{m}}\\,\\text{kg}$ rests on the piston of a vertical cylinder. The piston area is ${{A}}\\,\\text{cm}^{2}$ and the outside air pressure is ${{p0}}\\,\\text{kPa}$.",
+    "ruisku": "A weight with a mass of ${{m}}\\,\\text{kg}$ rests on the piston of a vertical syringe. The piston area is ${{A}}\\,\\text{cm}^{2}$ and the outside air pressure is ${{p0}}\\,\\text{kPa}$."
+   },
+   "kysymys": "Calculate the pressure of the gas under the piston in $\\text{kPa}$. Ignore the mass of the piston.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $A={{A}}\\,\\text{cm}^{2}$, $p_0={{p0}}\\,\\text{kPa}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the pressure $p$ of the gas.",
+    "**Principle.** The piston is at rest, so the gas pressure has to carry both the air pressure and the weight.",
+    "**Formula.** $p=p_0+\\dfrac{mg}{A}$",
+    "**Conversions.** $1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$, and $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Substitution.** $p={{p0}}\\,\\text{kPa}+\\dfrac{ {{m}}\\cdot{{g}} }{ {{A}}\\cdot0.0001 }\\cdot0.001\\,\\text{kPa}$",
+    "**Answer.** $p={{a}}\\,\\text{kPa}$. The mass of the weight and the area of the piston have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The pressure is higher than the air pressure ${{p0}}\\,\\text{kPa}$, because the weight compresses the gas."
+   ],
+   "kuva_alt": "Gas under a piston in a cylinder. A weight of mass m rests on the piston, whose area is A. The outside pressure is p sub 0 and the gas pressure p."
+  },
+  "mp-lisa": {
+   "tilanne": {
+    "sylinteri": "A weight with a mass of ${{m}}\\,\\text{kg}$ is placed on the piston of a vertical cylinder. The piston area is ${{A}}\\,\\text{cm}^{2}$.",
+    "ruisku": "A weight with a mass of ${{m}}\\,\\text{kg}$ is placed on the piston of a vertical syringe. The piston area is ${{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Calculate how much the weight increases the pressure of the gas, in $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $A={{A}}\\,\\text{cm}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the extra pressure $\\Delta p$.",
+    "**Principle.** The weight is spread over the area of the piston.",
+    "**Formula.** $\\Delta p=\\dfrac{mg}{A}$",
+    "**Conversions.** $1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$, and $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Substitution.** $\\Delta p=\\dfrac{ {{m}}\\cdot{{g}} }{ {{A}}\\cdot0.0001 }\\cdot0.001\\,\\text{kPa}$",
+    "**Answer.** $\\Delta p={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The increase is small or at most of the same order as the air pressure, about $101\\,\\text{kPa}$."
+   ],
+   "kuva_alt": "Gas under a piston in a cylinder. A weight of mass m rests on the piston, whose area is A. The outside pressure is p sub 0 and the gas pressure p."
+  },
+  "mp-m": {
+   "tilanne": {
+    "sylinteri": "When a weight is placed on the piston of a vertical cylinder, the pressure of the gas rises by ${{dp}}\\,\\text{kPa}$. The piston area is ${{A}}\\,\\text{cm}^{2}$.",
+    "ruisku": "When a weight is placed on the piston of a vertical syringe, the pressure of the gas rises by ${{dp}}\\,\\text{kPa}$. The piston area is ${{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Calculate the mass of the weight.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta p={{dp}}\\,\\text{kPa}$, $A={{A}}\\,\\text{cm}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the mass $m$ of the weight.",
+    "**Principle.** The extra pressure is the weight divided by the area of the piston.",
+    "**Formula.** $\\Delta p=\\dfrac{mg}{A}\\;\\Rightarrow\\;m=\\dfrac{\\Delta p\\,A}{g}$",
+    "**Conversions.** ${{dp}}\\,\\text{kPa}={{dp}}\\cdot1000\\,\\text{Pa}$ and $1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$.",
+    "**Substitution.** $m=\\dfrac{ {{dp}}\\cdot1000\\cdot{{A}}\\cdot0.0001 }{ {{g}} }\\,\\text{kg}$",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Working backwards, $mg/A$ gives approximately the stated extra pressure."
+   ],
+   "kuva_alt": "Gas under a piston in a cylinder. A weight of mass m rests on the piston, whose area is A. The outside pressure is p sub 0 and the gas pressure p."
+  }
+ },
+ "virheet": {
+  "mp-kok-ei-ilmanpainetta": "You calculated only the extra pressure of the weight. Add the air pressure $p_0$.",
+  "mp-kok-ei-muunnosta": "The area is in square centimetres. Convert it to square metres and the pressure to kilopascals.",
+  "mp-lisa-ei-muunnosta": "The area is in square centimetres and the pressure is asked in kilopascals. Convert both.",
+  "mp-lisa-kerroin-vaarin": "The area conversion went wrong: $1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$, and the pressure is asked in kilopascals.",
+  "mp-m-ei-muunnosta": "Convert kilopascals to pascals and square centimetres to square metres.",
+  "mp-m-ei-g": "Check the units and the division by $g$: $m=\\Delta p\\,A/g$, with $\\Delta p$ in pascals and $A$ in square metres."
+ }
+}

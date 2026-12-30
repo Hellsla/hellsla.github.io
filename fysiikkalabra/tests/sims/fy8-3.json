@@ -216,5 +216,19 @@
   "expected": 1,
   "tol": 0,
   "note": "the speed select changes only the animation's pace; the outcome stays"
+ },
+ {
+  "setup": "window.simAdapter.set({mode:'abs',na:'1',Ef:13.55});",
+  "expr": "window.simState.nEnd",
+  "expected": 17,
+  "tol": 0,
+  "note": "two levels within the tolerance: the nearest one is chosen (13,55 eV from the ground state: n = 17, not 14)"
+ },
+ {
+  "setup": "window.simAdapter.set({mode:'abs',na:'2',Ef:5});",
+  "expr": "window.simState.marker && window.simState.marker.off",
+  "expected": 1,
+  "tol": 0,
+  "note": "248 nm lies between the strip's parts: an arrow beside the nearest part points towards it"
  }
 ]

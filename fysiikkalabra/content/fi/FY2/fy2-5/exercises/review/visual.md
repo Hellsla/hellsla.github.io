@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 355d4ee453391fe6
+CONTENT-HASH: e96915dd6946c1ab
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-5-L1-10 Tarkempi lasku — "0,72 kg/l: 1250 MJ" ja "0,78 kg/l: 2031 MJ" näyttävät jakolaskuilta, koska projektissa kaksoispiste on jakomerkki — kirjoita "antaa 1250 MJ" / "antaa 2031 MJ".
+- [Minor] exercises.json fy2-5-L1-01 hint — unit "MJ/kg" in plain text (older, unchanged; carried from the previous report) — write `$\text{MJ/kg}$` at the next text edit.
 
 ## Checked
-- fy2-5-open-exercises-1280-9.png (L1-10 solution: Tarkempi lasku with the new ≈, Vastaus, new Järkevyys block). The changed lines in exercises.json (feedback 1500 MJ, "megajoulea", tynnyri 159 l) read from the diff; layout survived, no clipping.
+- Delta: own 390 px capture of fy2-5-L1-08 with answer and solution open: new Annettu line and 40,0 kWh in Sijoitus, Vastaus and Järkevyys render well; no overflow or KaTeX errors.
+- Contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

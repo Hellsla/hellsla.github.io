@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 15e34c92f568c1ff
+CONTENT-HASH: a31b6ac2d560acf9
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-batch delta review: wording change mistake -> error in a wrong option (no physics change); Check 1 keeps exactly one correct option (temperature rises, curve steep first then levelling toward the outside temperature without reaching it), and the four option-figure descriptions (stay, rise, fall, jump) match their options and the feedback; layout key only.
+- batch delta review: only the question about model or measured values is new, and the model answer covers it (values calculated with a model of uniform inside temperature). Numbers and claims match the Finnish text; hash the same at the start and the end.

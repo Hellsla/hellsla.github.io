@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-lahdejannite": "When a battery delivers current, its terminal voltage is $U = E - R_\\text{s} I$.",
+    "card:fy6-kirchhoffin-jannitelaki": "The sum of the potential changes around a loop is zero.",
+    "card:fy6-sahkoteho": "Electric power is $P = UI$, and energy is power times time.",
+    "card:fy6-sahkovirta": "Charge is current times time: $Q = It$."
+  }
 }

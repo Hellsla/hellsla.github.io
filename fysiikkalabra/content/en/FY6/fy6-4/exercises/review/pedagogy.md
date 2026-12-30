@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cdf30d1f28121f1a
-SCOPE: delta numbers from 934ed52fd84979e7 base a2442fe
+CONTENT-HASH: d61257bc6592f749
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- lessons/FY6/fy6-4/figures.py:113 (also :160) — the wires end 14 units from the battery centre but the plates are at 8, so the task circuits (L2-09, L3-01) show a small break at the battery — let the wire ends reach the plates.
+- exercises/exercises.json:339 — L3-01 has the same structure as the worked example (R1 in series with R2 ∥ R3, one branch current), so it practises like level 2 — consider a less familiar twist in a later round.
+- exercises/exercises.json:149 — the L2-02 feedback says "across the lamp, LED or diode" although the task has only a lamp — "across the lamp".
 
 ## Checked
-- Diff only removes the bare $\Sigma U = 0$ / $\Sigma I = 0$ labels from Kaava rows (all solutions); each row now starts at the plain statement ($I = I_1 + I_2$, $U = U_1 + U_2$, $R_\text{sarja} = R_a + R_b$), so the chapter no longer uses Kirchhoff notation before it is taught: the earlier Polish on this is resolved.
-- Aligned rows (`&=`) stay consistent: every step still follows from the previous one, and the Periaate lines state the same rule in words.
-- No answer, number or figure value changed; the figure tasks (task-parallel, task-mixed) are untouched and still give all values.
-- Levels, task wording, Finnish and phone captures are unchanged from the passed version.
+- Full review: exercises, solutions and both figure descriptions read; 8 + 9 + 5 tasks meet the minimums.
+- Level 1–3 solutions are complete and followable; symbolic form comes before substitution.
+- L2-07 mean 24.14 Ω and Rx = 40.4 Ω agree with the data; the 40 Ω answer is within tolerance.
+- Task figures give every needed value and no current; captures of L2-09 and L3-01 and the 390 px exercise stage (part 1) opened, nothing clipped there.

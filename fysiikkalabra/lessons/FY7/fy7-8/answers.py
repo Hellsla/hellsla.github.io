@@ -40,11 +40,11 @@ P0 = 0.6                                            # idle loss, kW (row P_out =
 a5 = (81.9 - 80.0 - P0) / 80.0 ** 2                 # a = (P_h - P0) / P_out² = 2,03e-4 1/kW from the 80 kW row
 a["fy7-8-L3-05"] = (P0 / a5) ** 0.5                 # P0 = a P²: P = sqrt(P0 / a) = 54,35 kW
 # L1-06 (multiple choice) has no number
-# figure fy7-8/loss-graph-curve: the curve passes the grid point (200 kV; 3,0 %) at P = 200 MW
-sh = 3.0 / 100                                      # read share P_h : P = 3,0 %
-Ph9 = sh * 200e6                                    # P_h = 6,0 MW
+# figure fy7-8/loss-graph-curve: the curve passes the grid point (200 kV; 2,0 %) at P = 200 MW
+sh = 2.0 / 100                                      # read share P_h : P = 2,0 %
+Ph9 = sh * 200e6                                    # P_h = 4,0 MW
 I9 = 200e6 / 200e3                                  # I = P / U = 1000 A
-a["fy7-8-L2-09"] = Ph9 / I9 ** 2                    # R = P_h / I² = 6,0 Ω (= s U² / P)
+a["fy7-8-L2-09"] = Ph9 / I9 ** 2                    # R = P_h / I² = 4,0 Ω (= s U² / P)
 # L2-10 (FY7-A1, Fingrid): three-phase model P = √3 U I cos φ with cos φ = 1, P = 200 MW, R = 4,0 Ω per phase conductor
 I110 = 200e6 / (3 ** 0.5 * 110e3)                   # b) I = P / (√3 U) = 1049,7 A at 110 kV
 I400 = 200e6 / (3 ** 0.5 * 400e3)                   # b) I = 288,7 A at 400 kV

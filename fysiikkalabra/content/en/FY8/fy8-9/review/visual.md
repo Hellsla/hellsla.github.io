@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c6571058d8294089
+CONTENT-HASH: ebfaad34b6741974
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas, 390 px — decayed nuclei are rings about 6 px across, so the grey ring against the orange disc is slim but readable. No change needed.
+- [Minor] inquiry.json avoin-1, first table at 360 px: in the card layout the row labels are bare "100", "400", "1600" under "$N_0 = 20$"; make the headers "$N_0 = 100$", "$N_0 = 400$", "$N_0 = 1600$" if the 390 px table still fits.
+- [Minor] avoin-1, second table: the ranges wrap after the dash at 360 and 390 px; a narrower last header would let them stay on one line.
+- [Minor] avoin-1, first table at 390 px: the header "series" breaks as "se-/ries"; use "run" or "no." as the header.
 
 ## Checked
-- Delta round 2: the changed sentence in the calculation box (inquiry.json simulaatio.calc), plus the drawing-code changes since round 1 (before/after images not opened; I judged the current captures).
-- The new sentence reads correctly: "every nucleus that has not yet decayed decays in the next short interval $\Delta t$ with the probability $\lambda \Delta t$, however long it has survived". The maths is unchanged and in LaTeX. The box is collapsed in the captures, so I judged it from the source diff.
-- fy8-9-sim-t100-390 (tray, rings, glow, graph with halo point, controls, readout, the three collapsed boxes; no clipping).
-- fy8-9-sim-t50-1280 (grid and graph side by side, curve over the dashed law, T_1/2 guide lines, readout, controls).
-- fy8-9-stage-tutki-390-3 (layout around the experiments survived).
+- Own captures of the opened avoin-1 model answer at 360 and 390 px (no KaTeX errors, no horizontal overflow, tables inside their box; at 360 the first table becomes five cards).
+- Own captures of the decay paragraph and the opened fit solution at 390 px; existing theory-1280-1 and -2.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -95,7 +95,7 @@ def fluorescence():
     f = Fig("fy82-fluo", 352, "Energiatasokaavio fluoresenssista, energiat mittakaavassa. Väriaineen molekyyli on alussa "
             "perustilassa. Se absorboi ultraviolettifotonin, jonka aallonpituus on 365 nanometriä ja energia 3,40 "
             "elektronivolttia, ja siirtyy viritystilaan. Viritystilassa molekyyli luovuttaa pienin askelin osan "
-            "energiasta lämpönä ja laskee viritystilan alimmalle tasolle. Sieltä se palaa perustilaan ja lähettää "
+            "energiasta ja laskee viritystilan alimmalle tasolle. Sieltä se palaa perustilaan ja lähettää "
             "näkyvän valon fotonin, jonka aallonpituus on 520 nanometriä ja energia 2,38 elektronivolttia. "
             "Lähetetyn fotonin energia on pienempi ja aallonpituus pidempi kuin absorboidun.")
     ppe = 190 / 3.40                                    # pixels per eV: the UV photon 3,40 eV is 190 px
@@ -163,8 +163,8 @@ def levels():
 def greenhouse():
     f = Fig("fy82-gh", 340, "Periaatekuva kasvihuoneilmiöstä, ei mittakaavassa, yksinkertaistettu. Auringon näkyvä valo kulkee ilmakehän läpi "
             "maanpinnalle, koska ilmakehän kaasut eivät juuri absorboi näkyvää valoa. Lämmennyt maanpinta säteilee "
-            "infrapunaa. Hiilidioksidimolekyyli absorboi infrapunafotonin ja lähettää sitten uuden infrapunafotonin "
-            "satunnaiseen suuntaan, tässä kaksi fotonia: toinen alaspäin kohti maanpintaa ja toinen ylös- ja oikealle avaruuteen päin.")
+            "infrapunaa. Hiilidioksidimolekyylit absorboivat infrapunafotoneja ja lähettävät sitten uusia infrapunafotoneja "
+            "satunnaisiin suuntiin; kuvassa kaksi esimerkkiä: toinen alaspäin kohti maanpintaa ja toinen ylös ja oikealle avaruuteen päin.")
     f.defs_add(f'<linearGradient id="fy82-air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{COLD_LIGHT}"/><stop offset="1" stop-color="{GLASS}"/></linearGradient>')
     f.rect(12, 12, 576, 262, "url(#fy82-air)")
     f.rect(12, 274, 576, 54, GOOD_LIGHT, None)

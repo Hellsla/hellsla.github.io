@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bdcb6b144c13c1bb
+CONTENT-HASH: 318afc30780f2bef
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- solutions.md L2-04, L3-03, L3-04 Kaava — the helper symbols K and N are not announced in the text, and they clash with the units K (kelvin) and N (newton) — name them (for example $A$ and $B$, or "merkitään hakasulkeen lauseketta kirjaimella …") and use a short note after the block.
-- solutions.md L2-04 Sijoitus — "Hakasulkeiden lauseke" no longer matches the block, which now has K — write "Lauseke $K$ on …".
-- solutions.md L3-03 Sijoitus — "Osoittajan termit" refers to a numerator that no longer exists now that the block ends in N — say "Lausekkeen $N$ termit".
+- content/fi/FY3/fy3-14/exercises/solutions.md:70 — "noin 85 %" appears before the 23,55 kJ it is a share of, and does not visibly follow from the 26 °C comparison — "Ilman sulamislämpöä tulos olisi noin $26\,{}^\circ\text{C}$. Sulaminen vie $20{,}0\,\text{kJ}$ veden luovuttamasta $23{,}55\,\text{kJ}$:sta eli noin $85\,\%$."
+
 ## Checked
-- Delta: array-numerator fractions replaced by named intermediate quantities, laid out one equation per row, no horizontal overflow risk.
-- Algebra read from the file. L2-04: s m_j = c_v K with K = m_v(T_v - T) - m_j T. L3-03: N = c_v m_v ΔT_v + s m_v + c_j m_j T_j = c_j(m_j + m_v)T. L3-04: N = c_v K - c_j m_j ΔT_j and s = N/m_j. All correct and consistent with Sijoitus and answers.
-- The chains start from Q_luovutettu = Q_vastaanotettu and simplify symbolically to the end.
-- Judged from the solutions text; captures not opened.
+- Delta: the 85 % share is correct (20,04 kJ of 23,55 kJ given off), and the energy balance after it shows the 23,55 kJ.
+- "Opiskelija" in L2-07 is consistent wording; data and question unchanged.
+- Judged from the packet diff; captures not opened.

@@ -81,7 +81,7 @@ new p5((p) => {
                  C: sig(S.C), Q: sig(S.Q), U: tx(S.U, S.U < 10 ? 2 : 1), E: tx(S.E, S.E < 10 ? 2 : 1), Emax: String(S.Emax), W: sig(S.W) })
                  + (S.burnt ? '<br><strong>' + __('purkautui-teksti') + '</strong>' : S.lap ? '<br><strong>' + __('lapilyonti-teksti') + '</strong><br>' + __('mallirajaus') : ''));
     window.simState = { A: S.A, d: S.d, U0: S.U0, eriste: S.m, lahde: S.lahde, er: S.er, Emax: S.Emax, C: S.C, Q: S.Q, U: S.U,
-                        E: S.E, W: S.W, lapilyonti: S.lap, purkautui: S.burnt ? 1 : 0, labels: null };
+                        E: S.E, W: S.W, lapilyonti: S.lap, purkautui: S.burnt ? 1 : 0, polar: 0, labels: null };
     const cw = (p.canvas && p.canvas.parentElement && p.canvas.parentElement.clientWidth) || document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500; const k = Math.min(2.4, Math.max(1, 600 / cw));
     sk = narrow ? k : 1; fh = narrow ? Math.round(14 * k) : 13; G = narrow ? NARROW : WIDE;
@@ -131,7 +131,7 @@ new p5((p) => {
     p.stroke(...INKC); p.strokeWeight(3 * sk); p.line(src - 22 * sk, cy - 7 * sk, src + 22 * sk, cy - 7 * sk);
     p.strokeWeight(7 * sk); p.line(src - 11 * sk, cy + 7 * sk, src + 11 * sk, cy + 7 * sk);
     lab('$U_0$', src - 28 * sk, cy - 22 * sk, 'r');
-    // the dielectric and its polarised molecules
+    // the dielectric and its molecules: polarised only while there is a field, otherwise neutral (one colour)
     if (S.fill) {
       { const c = p.drawingContext, dg = c.createLinearGradient(0, top, 0, bot);                                      // the slab: the same colour, lit from above
         dg.addColorStop(0, `rgb(${S.fill.map((u) => Math.round(u + (255 - u) * 0.45)).join(',')})`); dg.addColorStop(0.3, `rgb(${S.fill.join(',')})`); dg.addColorStop(1, `rgb(${S.fill.map((u) => Math.round(u * 0.92)).join(',')})`);
@@ -141,8 +141,11 @@ new p5((p) => {
       const rx = Math.min(8 * sk, g / n * 0.32), ry = 4 * sk;
       for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) {
         const x = xl + pt / 2 + g * (i + 0.5) / n, y = top + h * (j + 0.5) / m;
-        p.noStroke(); p.fill(...MINUSC, 150); p.arc(x, y, 2 * rx, 2 * ry, p.HALF_PI, 3 * p.HALF_PI, p.CHORD);
+        p.noStroke();
+        if (!(S.E > 1e-9)) { p.fill(...MUTEDC, 110); p.ellipse(x, y, 2 * rx, 2 * ry); continue; }
+        p.fill(...MINUSC, 150); p.arc(x, y, 2 * rx, 2 * ry, p.HALF_PI, 3 * p.HALF_PI, p.CHORD);
         p.fill(...PLUSC, 150); p.arc(x, y, 2 * rx, 2 * ry, -p.HALF_PI, p.HALF_PI, p.CHORD);
+        window.simState.polar = 1;
       }
     }
     // field lines: their spacing shows E

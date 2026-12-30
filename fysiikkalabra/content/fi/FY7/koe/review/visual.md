@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7082eb05c1a35e0f
+CONTENT-HASH: 614e37e888abdc46
 
 ## Blocking
-(none) Both round-1 Major findings are fixed.
-- k4 b) Sijoitus is now one chain: B = 17,5 V / (90 · 0,0150 m² · 2π · 40 Hz) = 17,5 V / 339,3 m²/s = 0,0516 T, in one white box with the equals signs aligned.
-- k6 c) Muunnokset: both boxes (E_A and E_B) start with the quantity.
-- k6 c) Sijoitus: the S box starts with `S = (6912 MWh − 228,5 MWh) · 50 €/MWh`; the t_takaisin chain starts with its own quantity.
 
 ## Polish
-- [Minor] k4 b) Kaava — the unlabelled first line Φ = BA cos(2πft) repeats Periaate; name the quantity in words before it.
-- [Minor] k4 c) and k3 c) Järkevyys — a display box in mid-sentence ("Teho [box] on kuorman teho") splits the sentence; put the sentence together before or after the formula. k3 c) was not re-opened in round 2 (carried from round 1).
-- [Minor] k6 a) Sijoitus — "osuus 1,728 MW/12 MW = 0,144" starts with no symbol and its formula P_h/P is not in Kaava; add it to Kaava and start the row with the symbol. For science: Sijoitus uses RI² although Kaava ends in RP²/U² ("substitute into the last symbolic form").
-- [Minor] k6 c) Sijoitus — the lone "ja" between the S box and the t_takaisin box is slightly loose; fine as it is.
+- [Minor] koe, Osa 2 task 2 b Järkevyys (page-390-18) and Osa 1 h (page-390-10) — the nested unit fraction and the inline fractions with powers of ten are very small on a phone — set them as display rows with \dfrac, or write the unit with a colon.
+- [Minor] shared exam template (page-390-15, -30, -46) — "Pisteytä oma vastauksesi · enintään 15 p" wraps so that "p" stands alone — keep the number and unit together with a no-break space.
+- [Minor] koe intro (page-390-1) — "Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä" appears twice on the first screen — drop the second.
+- [Minor] tables of tasks 2, 5 and 7 — the first data row (U, k, T) is in smaller header type than the second, so measured values look like labels — style both rows as data.
+- [Minor] Yleisiä virheitä — straight quotes (tasks 4, 5, 7) and ” quotes (task 3) are mixed — use ”…” throughout.
 
 ## Checked
-- Opened page-1280-22 (k4 b Kaava, Sijoitus, Vastaus, Järkevyys; k4 c Kaava start) and page-1280-35 (k6 c Kaava, Muunnokset, Sijoitus, Vastaus, Järkevyys) at readable resolution; read the k4 and k6 solutions source.
-- Not re-opened in round 2: figures 1–4 and the other captures. The change is solutions text only, so the round-1 figure judgement stands (legible, units and ticks, data and model distinct, nothing clipped).
-- B 524 delta: one short inline formula ($b$ replacing \tfrac{1}{b}); no layout, figure or box effect, lighter than before.
+- All 62 whole-page 390 px captures (page-390-1 to -62): all choices, rubrics and model answers open.
+- Figures fig-1 to fig-4: axes, units, ticks, points and fit lines legible; nothing clipped.
+- 1280 px: top-1280 and page-1280-1 to -45 (reduced montage, layout only); contact-1; enlarged crops of page-390-10 and -18.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

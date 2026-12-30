@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "nimi": "Mechanical energy lost",
+ "variantit": {
+  "havio-j": {
+   "tilanne": {
+    "liukumaki": "A child with a mass of ${{m}}\\,\\text{kg}$ starts from rest at the top of a slide and slides ${{h}}\\,\\text{m}$ down in the vertical direction. At the bottom the speed is ${{v}}\\,\\text{m/s}$. Use $g={{g}}\\,\\text{m/s}^2$.",
+    "kelkka": "A sledder and sled have a combined mass of ${{m}}\\,\\text{kg}$. They start from rest and slide down a slope with a height difference of ${{h}}\\,\\text{m}$, reaching a speed of ${{v}}\\,\\text{m/s}$. Use $g={{g}}\\,\\text{m/s}^2$.",
+    "rullalauta": "A skateboarder with a total mass of ${{m}}\\,\\text{kg}$ starts from rest at the top of a ramp and rolls ${{h}}\\,\\text{m}$ down in the vertical direction. At the bottom the speed is ${{v}}\\,\\text{m/s}$. Use $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "How much mechanical energy is converted into other forms of energy on the way down? Give the answer in $\\text{J}$.",
+   "kuva_alt": "Energy bar diagram without numbers: at the start only the potential energy bar, then the negative work W of the resistive forces, and at the end only the kinetic energy bar, which is lower than the initial bar by the amount of W.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^2$, initial speed zero. Asked: the lost mechanical energy $|W|$ in $\\text{J}$.",
+    "**Principle.** Choose the zero level at the bottom. At the start there is only potential energy and at the end only kinetic energy. The resistive forces do negative work $W$, so the mechanical energy decreases by $|W|$: it becomes internal energy, which is transferred to the surroundings as heat.",
+    "**Formula.** $mgh+W=\\tfrac12mv^2$, so $|W|=mgh-\\tfrac12mv^2$",
+    "**Conversions.** Not needed: all values are in SI units.",
+    "**Substitution.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ and $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, so $|W|=E_\\text{p}-E_\\text{k}$.",
+    "**Answer.** $|W|={{a}}\\,\\text{J}$. The mass, height and speed have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The lost energy and the kinetic energy add up to the initial potential energy: ${{a}}\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
+   ]
+  },
+  "havio-kj": {
+   "tilanne": {
+    "laskija": "A skier with a mass of ${{m}}\\,\\text{kg}$, equipment included, starts from rest and skis down a slope with a height difference of ${{h}}\\,\\text{m}$. At the bottom the speed is ${{v}}\\,\\text{m/s}$. Use $g={{g}}\\,\\text{m/s}^2$.",
+    "pulkka": "A toboggan and rider have a combined mass of ${{m}}\\,\\text{kg}$. They start from rest and slide down a snowy hill with a height difference of ${{h}}\\,\\text{m}$, reaching a speed of ${{v}}\\,\\text{m/s}$. Use $g={{g}}\\,\\text{m/s}^2$.",
+    "pyora": "A cyclist and bicycle have a combined mass of ${{m}}\\,\\text{kg}$. Starting from rest, the cyclist rolls downhill without pedalling. The height difference is ${{h}}\\,\\text{m}$ and the speed at the bottom is ${{v}}\\,\\text{m/s}$. Use $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "How much mechanical energy is converted into other forms of energy on the way down? Give the answer in $\\text{kJ}$.",
+   "kuva_alt": "Energy bar diagram without numbers: at the start only the potential energy bar, then the negative work W of the resistive forces, and at the end only the kinetic energy bar, which is lower than the initial bar by the amount of W.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^2$, initial speed zero. Asked: the lost mechanical energy $|W|$ in $\\text{kJ}$.",
+    "**Principle.** Choose the zero level at the bottom. At the start there is only potential energy and at the end only kinetic energy. The resistive forces do negative work $W$, so the mechanical energy decreases by $|W|$: it becomes internal energy, which is transferred to the surroundings as heat.",
+    "**Formula.** $mgh+W=\\tfrac12mv^2$, so $|W|=mgh-\\tfrac12mv^2$",
+    "**Conversions.** The result is converted to kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+    "**Substitution.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ and $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, so $|W|=E_\\text{p}-E_\\text{k}$.",
+    "**Answer.** $|W|={{a}}\\,\\text{kJ}$. The mass, height and speed have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The lost energy and the kinetic energy add up to the initial potential energy: ${{a}}\\cdot1000\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "havio-j-potentiaali": "This is the potential energy at the start. Part of it is still there as kinetic energy at the bottom: the loss is the initial potential energy minus the final kinetic energy.",
+  "havio-j-liike": "This is the kinetic energy at the end. The question asks for the energy lost on the way: compare the kinetic energy with the initial potential energy $mgh$.",
+  "havio-j-summa": "The energies have been added. The loss is a difference: initial mechanical energy minus final mechanical energy.",
+  "havio-j-ei-nelio": "The speed has not been squared. Kinetic energy is $E_\\text{k}=\\tfrac12mv^2$.",
+  "havio-kj-potentiaali": "This is the potential energy at the start. Part of it is still there as kinetic energy at the bottom: the loss is the initial potential energy minus the final kinetic energy.",
+  "havio-kj-liike": "This is the kinetic energy at the end. The question asks for the energy lost on the way: compare the kinetic energy with the initial potential energy $mgh$.",
+  "havio-kj-summa": "The energies have been added. The loss is a difference: initial mechanical energy minus final mechanical energy.",
+  "havio-kj-ei-nelio": "The speed has not been squared. Kinetic energy is $E_\\text{k}=\\tfrac12mv^2$.",
+  "havio-kj-ei-kj": "The result is in joules. For kilojoules divide by 1000: $1\\,\\text{kJ}=1000\\,\\text{J}$."
+ }
+}

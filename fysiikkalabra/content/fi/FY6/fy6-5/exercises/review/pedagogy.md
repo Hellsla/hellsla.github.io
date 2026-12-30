@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5dc0b31be3d8ead4
+CONTENT-HASH: 7c1461617d1e5b57
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Task texts begin naturally without the prefix (capital letter correct, sentence grammatical); the task still states what the table or data is and no task now names its method; levels and answers unchanged.
-- Delta limited to removing the prefix "Esimerkkiaineisto: "; no number, symbol, data or question changed.
+- Delta: oppilas to opiskelija throughout the task and solution; SI-unit and decimal wording is clear and consistent.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

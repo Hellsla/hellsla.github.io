@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c9173d86883a5bba
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 83f57cae0ee3ceb9
 
-1. Blocking: none
-2. Checked: Two boxes. (1) Poloidal field: helical lines let a particle visit inside and outside, the separated charges flow back along the lines, no charge-separation field builds up; correct mechanism, as in the paragraph. Polish, not blocking: "push the plasma outward" is loose (the outward motion is an $\overline{E}\times\overline{B}$ drift, perpendicular to the field); "make the plasma drift outward" would match the text. (2) Inductive drive gives pulses because the solenoid current cannot change for ever; correct, matches the paragraph.
+## Blocking
+None.
+
+## Polish
+1. (carried over) unit.md line 23: the formula's condition appears only in the worked example. Suggest "... at a distance R from the central axis of the ring, inside the coils:".
+
+## Checked
+Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- New sentence "In 2025 it set a record triple product for long plasmas": agrees with the summary (line 128) and with what I know of Wendelstein 7-X's 2025 campaign; the source was not opened in this review. The limit "for long plasmas" is needed and is there.

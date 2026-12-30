@@ -25,6 +25,25 @@ Do not turn school physics into university physics. Do not flag "aina" or "ei ko
 defined. A wrong option stays wrong on purpose. Its feedback must say why it is wrong, and exactly one option stays
 correct.
 
+## Symbols and conditions (external review 2026-12-25, STYLE-01…13)
+One symbol per meaning within a chapter, named where it first appears; the same letter may mean another thing in
+another field when the text says so.
+- **Motion:** position $x$, displacement $\Delta x = x_2 - x_1$ (with its sign), distance travelled $s$; velocity $v$ has
+  a sign, **vauhti** is its magnitude $|v|$. MAFY's "keskivauhti" $v = \Delta s / \Delta t$ uses $s$.
+- **Mass and weight:** mass $m$, weight (paino) is the force $\overline{G}$; weight is drawn at the centre of mass.
+- **Signs:** in $\Delta U = Q + W$ both $Q$ and $W$ are into the system; the work a gas does is named as such
+  ($W = p\,\Delta V$, "kaasun tekemä työ") and never put into that equation with the same letter and no word.
+- **Energy:** heat is energy in transfer, a body has internal energy (see below).
+- **Electricity:** potentiaaliero is the voltage $U$ between two points; potential and potential energy are not voltage.
+  $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
+- **Waves and radiation:** intensity $I = P/A$ in W/m² is not radiant power $P$, and luminous flux (lm) is neither;
+  phase, wavelength, frequency and speed are not used for one another.
+- **Decay:** $\lambda$ (1/s) is the decay probability per unit time, $T_{1/2}$ the half-life, $A = \lambda N$ the activity
+  (Bq), $N$ the number of undecayed nuclei.
+- **Conditions of a boxed formula**, said in a few words only where leaving them out leads to a wrong use: $P = UI$
+  (direct current, or a resistive load with effective values); $E = Pt$ (constant or mean power); $a_\text{max} = \mu_0 g$
+  (braking on a level road, no other horizontal forces); $Q = cm\Delta T$ (no change of state, $c$ about constant).
+
 ## Measurement and data (fy1-3, fy1-4, fy1-8, fy3-13, FY1 Sovella)
 **Keep the terms apart.** Each one names a different thing:
 - **mittausvirhe**: the unknown difference from the true value; it has a sign.
@@ -121,10 +140,11 @@ values are equal.
   as a quantity, then "lähtökitka". Checker rule liikekitka.
 
 ## Values and significant figures (teacher 2026-11-15, P7, P8, P9)
-- **Significant figures.** 230 V has three. A rated or measured value's trailing zeros are significant unless the task
-  says otherwise (480 kW: three). The context decides: a time span the task sets, such as 10 min, is exact and does
+- **Significant figures.** An integer's trailing zeros are usually not significant (1500 W: two figures); the
+  context can make them so (a meter reading of 230 V), and the student infers it (teacher 2026-12-25, B 1027). A
+  decimal number's trailing zeros always are (2,50 m: three). A time span the task sets, such as 10 min, is exact and does
   not limit the answer (teacher 2026-11-16). A limit
-  value is rounded to the safe side: an "enintään" value down, a "vähintään" value up.
+  value is rounded to the safe side: an "enintään" value down, a "vähintään" value up; the solution says why (B 1028).
 - **Values.** Use the MAFY table's value whenever MAFY has one; otherwise give the value and its source behind a link.
   Small differences are not contradictions and stay (P9): ice 334 kJ/kg, water 4190 J/(kg·K), sound 340 or 343 m/s,
   Mars 3,71 m/s², Am-241 432 a, C-14 5700 a. Clear contradictions between chapters (light fuel oil, coal, a chest

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 94ec7083fba52991
+CONTENT-HASH: f7951672c22b36e7
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solutions.md fy8-5-L3-04 Järkevyys — "Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin, kuten kuorelta $n = 2$ irrottavan fotonin suurin aallonpituus" points to another task the reader may not have seen; for science: check that a series limit is rounded down here (ordinary rounding gives $365\,\text{nm}$) and state the reason in the sentence itself.
 
 ## Checked
-- Delta: five exact flags (answers 50, 14, 8, 16, 15 kpl) read from source.
-- No rendered change: the "exact": true flag is data only; the layout checks (360-1280 px) are green in the packet.
-- Exercise captures are not present on disk for this packet (no review/shots); judged from the diff, since nothing visible changed.
+- Delta: own 390 px captures of 5-6, 5-13, 5-15, 5-21, 5-22 with solutions open; "ulko-osan", "rataan verrattuna", rounded wavelengths render; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c264d7b06f65925a
+CONTENT-HASH: 0b7a33c3dc93f2b3
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content was not reassessed.
 
 ## Blocking
-None.
 
 ## Polish
-- s8 part d units_precision writes the result as $m \approx 0{,}101\,\text{kg}$ (plain m) while the calculation criterion now uses m_jäljellä / m_left; using the same symbol would be tidier (optional).
+- [Minor] sovella s9 (earlier, still open) — the task gives $70{,}0\,\%$ and $40{,}0\,\text{m}^3$, the hints write $70\,\%$ — use one precision.
 
 ## Checked
-- s8 part d: second formula's left-hand symbol is now m_jäljellä / m_left (matches the model solution); the equation, calculation and units_precision texts are consistent.
-- Changed criteria in s7 and s8: LaTeX for numbers with units, thin spaces, decimal comma / point, no malformed formulas.
+- T = theta + 273.15 K rendered at 390 and 1280 px: decimal point, upright unit with thin space; no KaTeX errors or horizontal overflow.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

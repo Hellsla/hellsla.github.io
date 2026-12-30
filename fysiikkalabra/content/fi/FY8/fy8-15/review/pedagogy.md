@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+CONTENT-HASH: b68d03f31daa4a66
 
 ## Blocking
 
 ## Polish
-- Vastaus antaa ymmärtää, että kokonaisluku-varaus riittää vapaaksi esiintymiseen. Varsinainen syy on, ettei kvarkkeja havaita yksin (rajoittuminen); lisää yksi virke tästä.
-- "Ei synny vapaana hiukkasena" kannattaisi sanoa "ei esiinny vapaana".
-
-## Vanhan sisällön löydökset
-Ei.
+- inquiry.json, `reaktiot` — the investigation behind the second learning goal and its conclusion sit in the closed "Lisää tutkittavaa" box; only the quark-charge reading shows. — Add `"core": true` to `reaktiot`, so it stays in view.
+- lesson.md, "Neljä perusvuorovaikutusta" — the last sentence "Gravitaation välittäjää gravitonia ei ole havaittu, eikä gravitaatio kuulu standardimalliin." repeats the list item above. — Delete the sentence.
 
 ## Checked
-batch delta review: pysahdy-laatikko; uusi kysymys ("mitkä voivat esiintyä vapaina") on harhaanjohtavan ilmaisinkehyksen poistettu ja vastaus laskee varaukset oikein ja yhdistää hadronit (mesoni, baryoni) vapaisiin hiukkasiin.
+- Full review: path from the prerequisites; the opening question is answered (baryon number and mass); slot goals.
+- Predictions precede the theory, and their feedback opens only after it; no prompt discloses its answer.
+- Data tables give an investigation the student acts on; no simulation, fitting for the topic.
+- Figures 2–7 legible at 390; colour carries labels.
+- Staged example, transfer mistake values, checks, exit ticket and Finnish followable.

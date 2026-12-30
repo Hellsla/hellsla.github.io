@@ -1,0 +1,13 @@
+{
+ "Kärry jousen päässä venytettynä: poikkeama x tasapainoasemasta.": "A trolley on the end of a stretched spring: displacement x from the equilibrium position.",
+ "Nouseva suora origon kautta.": "A rising straight line through the origin.",
+ "Laskeva suora origon kautta.": "A falling straight line through the origin.",
+ "V-muotoinen murtoviiva vaaka-akselin yläpuolella, kärki origossa.": "A V-shaped broken line above the horizontal axis, with its vertex at the origin.",
+ "Ylösalaisin V-muotoinen murtoviiva vaaka-akselin alapuolella, kärki origossa.": "An upside-down V-shaped broken line below the horizontal axis, with its vertex at the origin.",
+ "Kärryn jousi on peitetty laatikolla, ja x-akseli osoittaa oikealle.": "The cart's spring is covered by a box, and the x-axis points to the right.",
+ "Tilannekuva: käsi pitää jousessa kiinni olevaa kärryä paikallaan tasapainoaseman oikealla puolella.": "A hand holds a trolley attached to a spring still on the right of the equilibrium position.",
+ "Kärryn voimakuvio: paino G alas, radan tukivoima N ylös, jousen voima F vasemmalle ja käden voima F k oikealle. Vastakkaiset voimat ovat yhtä pitkät.": "Free-body diagram of the trolley: weight G down, support force N of the track up, spring force F to the left and the force F k of the hand to the right. Opposite forces are equally long.",
+ "Kaksi kuvaa allekkain. Ylhäällä käsi venyttää seinään kiinnitettyä jousta. Alhaalla jousi ja käsi on piirretty erilleen.": "Two drawings, one above the other. At the top a hand stretches a spring fixed to a wall. At the bottom the spring and the hand are drawn apart.",
+ "Jousivaaka riippuu koukusta, ja sen alapään koukussa riippuu 1,20 kilogramman kala. Vaa'an jousi on venynyt 3,0 senttimetriä.": "A spring balance hangs from a hook, and a fish of 1.20 kilograms hangs from the hook at its lower end. The spring of the balance has stretched 3.0 centimetres.",
+ "Hyppykeppi, jonka jousi on puristunut 14 senttimetriä lepopituudestaan. Jousen jousivakio on 4500 newtonia metriä kohti.": "A pogo stick whose spring is compressed 14 centimetres from its rest length. The spring constant of the spring is 4500 newtons per metre."
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Valon heijastuminen ja taittuminen",
+  "calc": {"f_g": "3.00e8/532e-9/1e14", "l_ak": "532/1.49", "v_ak": "3.00e8/1.49/1e8"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 10", "fig": "kalvo/title",
+     "keys": ["**Heijastuslaki** $\\beta = \\alpha_1$", "**Taitekerroin** $n = c : v$", "**Taittumislaki** $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$"],
+     "notes": "Kysy: mihin valo menee, kun se osuu veden pintaan? Älä vielä vastaa: seuraava kalvo on ennuste."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Laser osuu ilmasta veteen. Miten säde jatkaa?", "box": "Ennusta",
+     "left": [
+       {"p": "Tulokulma normaalista mitattuna on $40^\\circ$.", "f": false},
+       {"options": [{"fig": "kalvo/opt-straight"}, {"fig": "kalvo/opt-away"}, {"fig": "kalvo/opt-toward", "right": true}, {"fig": "kalvo/opt-reflect"}], "f": false},
+       {"p": "**C:** säde taittuu kohti normaalia, koska valo etenee vedessä hitaammin. Osa valosta heijastuu myös."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaatioon."},
+
+    {"type": "kokeile", "id": "kokeile-sade", "title": "Laser astelevyllä: $\\alpha_1 = 40^\\circ$, ilma → vesi", "poster": "fy7-10/interface",
+     "notes": "Ilma yläpuolella, vesi alapuolella, tulokulma $40^\\circ$: lue $\\beta$ ja $\\alpha_2$. Vaihda alapuolen aine timantiksi ja vertaa."},
+
+    {"type": "muistiinpano", "id": "rajapinta", "title": "Säde, rajapinta ja normaali", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Säde** näyttää valon etenemissuunnan.", "f": false},
+       {"p": "Rajapinnassa **yleensä** osa valosta **heijastuu** ja osa jatkaa toiseen aineeseen ja **taittuu**."},
+       {"p": "**Normaali** on kohtisuorassa rajapintaa vastaan säteen osumiskohdassa."},
+       {"p": "Kulmat mitataan aina **normaalista**: tulokulma $\\alpha_1$, heijastuskulma $\\beta$, taitekulma $\\alpha_2$."}
+     ],
+     "right": [{"fig": "kalvo/interface", "f": false}]},
+
+    {"type": "teoria", "id": "heijastus", "title": "Heijastuslaki", "cols": "c46", "pen": false,
+     "left": [
+       {"math": "\\beta = \\alpha_1", "main": true, "f": false},
+       {"p": "Tuleva säde, heijastunut säde ja normaali ovat samassa tasossa."},
+       {"p": "**Sileä pinta** heijastaa yhdensuuntaiset säteet yhdensuuntaisina, joten siitä näkyy kuva."},
+       {"p": "**Karhealla pinnalla** normaali osoittaa joka kohdassa eri suuntaan, joten valo heijastuu kaikkiin suuntiin."}
+     ],
+     "right": [{"fig": "kalvo/surfaces", "f": false}],
+     "notes": "Kysy: miksi paperin näkee mistä suunnasta tahansa, mutta peilistä näkee kuvan?"},
+
+    {"type": "muistiinpano", "id": "taitekerroin", "title": "Valo hidastuu aineessa", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Tyhjiössä $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$, aineessa valo etenee hitaammin.", "f": false},
+       {"math": "n = \\frac{c}{v}", "main": true},
+       {"p": "**Taitekerroin** $n$ kertoo, kuinka monta kertaa hitaammin. Se on yksikötön."},
+       {"p": "Suurempi $n$: aine on **optisesti tiheämpi**."},
+       {"p": "Taajuus $f$ ei muutu. Koska $v = f\\lambda$, myös aallonpituus lyhenee."}
+     ],
+     "right": [{"fig": "kalvo/speeds", "f": false}]},
+
+    {"type": "teoria", "id": "miksi", "title": "Miksi valo taittuu?", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Aaltorintamat ovat kohtisuorassa sädettä vastaan.", "f": false},
+       {"p": "Rintaman toinen pää saapuu veteen ensin ja **hidastuu**, kun toinen kulkee vielä ilmassa."},
+       {"p": "Siksi rintama **kääntyy**. Vedessä rintamat ovat tiheämmässä: $\\lambda_2 < \\lambda_1$."},
+       {"p": "Kohtisuoraan tuleva valo ei muuta suuntaa."}
+     ],
+     "right": [{"fig": "kalvo/wavefronts", "f": false}]},
+
+    {"type": "muistiinpano", "id": "snell", "title": "Taittumislaki eli Snellin laki", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Aineesta, jonka taitekerroin on $n_1$, aineeseen, jonka taitekerroin on $n_2$:", "f": false},
+       {"math": "n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2", "main": true},
+       {"p": "Sinien suhde on sama kuin nopeuksien suhde:"},
+       {"math": "\\frac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\frac{v_1}{v_2} = \\frac{n_2}{n_1}"},
+       {"p": "Laki koskee kulmien **sinejä**, ei kulmia."}
+     ],
+     "right": [{"fig": "kalvo/snell", "f": false}]},
+
+    {"type": "muistiinpano", "id": "suunta", "title": "Kumpaan suuntaan säde taittuu?", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Optisesti tiheämpään** aineeseen (ilma → vesi): **kohti normaalia**.", "f": false},
+       {"p": "**Optisesti harvempaan** aineeseen (vesi → ilma): **normaalista poispäin**."},
+       {"p": "Valon kulku on **käännettävissä**: vedestä tuleva säde voi kulkea saman reitin takaisin."}
+     ],
+     "right": [{"fig": "kalvo/directions", "f": false}]},
+
+    {"type": "kokeile", "id": "kaksinkertainen", "start": {"Tulokulma α1": 30}, "title": "$\\alpha_1 = 30^\\circ \\to 60^\\circ$. Kaksinkertaistuuko taitekulma?", "poster": "fy7-10/interface",
+     "notes": "Ennuste ensin. Ilma → vesi: $30^\\circ$ antaa ${n:koe1-a2-30:3}^\\circ$, $60^\\circ$ antaa ${n:koe1-a2-60:3}^\\circ$ eikä kaksinkertaista."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Laser altaan veteen", "box": "Esimerkki 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Laserin säde tulee ilmasta altaan vedenpintaan tulokulmassa $55{,}0^\\circ$. Ilman taitekerroin on $1{,}00$ ja veden $1{,}33$.", "f": false},
+       {"p": "**a)** Kuinka suuri on taitekulma vedessä?", "f": false},
+       {"p": "**b)** Kuinka suurella nopeudella valo etenee vedessä?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: laser altaan veteen", "box": "Ratkaisu 1", "cols": "", "pen": true,
+     "left": [
+       {"h": "a) Taittumislaki rajapinnassa"},
+       {"math": "n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2 \\;\\Rightarrow\\; \\sin\\alpha_2 = \\frac{n_1 \\sin\\alpha_1}{n_2}"},
+       {"math": "\\sin\\alpha_2 = \\frac{1{,}00 \\cdot \\sin 55{,}0^\\circ}{1{,}33} = {n:ex-sin2:4}"},
+       {"math": "\\alpha_2 \\approx {n:ex-a2:3}^\\circ"},
+       {"h": "b) Taitekertoimen määritelmä"},
+       {"math": "n_2 = \\frac{c}{v} \\;\\Rightarrow\\; v = \\frac{c}{n_2} = \\frac{3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{1{,}33}"},
+       {"answer": "$\\alpha_2 \\approx {n:ex-a2:3}^\\circ$, $v \\approx {n:ex-v:3} \\cdot 10^{8}\\,\\text{m/s}$"}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}],
+     "notes": "Järkevyys: taitekulma on tulokulmaa pienempi, koska vesi on optisesti tiheämpää, ja $v < c$."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Vihreä laser akryyliin", "box": "Esimerkki 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Vihreän laserin valon aallonpituus ilmassa on $532\\,\\text{nm}$. Valo etenee ilmasta akryylipalaan, jonka taitekerroin on $1{,}49$. Ilman taitekerroin on $1{,}00$.", "f": false},
+       {"p": "**a)** Kuinka suuri on valon taajuus?", "f": false},
+       {"p": "**b)** Kuinka suuri on aallonpituus akryylissä?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex2", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: vihreä laser akryyliin", "box": "Ratkaisu 2", "cols": "", "pen": false,
+     "left": [
+       {"h": "a) Aaltoliikkeen perusyhtälö ilmassa, $v_1 \\approx c$"},
+       {"math": "c = f\\lambda_1 \\;\\Rightarrow\\; f = \\frac{c}{\\lambda_1}"},
+       {"math": "f = \\frac{3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{532 \\cdot 10^{-9}\\,\\text{m}} \\approx {n:f_g:3} \\cdot 10^{14}\\,\\text{Hz}"},
+       {"h": "b) Taajuus ei muutu, nopeus on $v_2 = c : n_2$"},
+       {"math": "\\lambda_2 = \\frac{v_2}{f} = \\frac{c}{n_2 f} = \\frac{\\lambda_1}{n_2}"},
+       {"math": "\\lambda_2 = \\frac{532\\,\\text{nm}}{1{,}49} \\approx {n:l_ak:3}\\,\\text{nm}"},
+       {"answer": "$f \\approx {n:f_g:3} \\cdot 10^{14}\\,\\text{Hz}$, $\\lambda_2 \\approx {n:l_ak:3}\\,\\text{nm}$"}
+     ],
+     "right": [{"fig": "kalvo/ex2", "f": false}],
+     "notes": "Järkevyys: akryylissä aallonpituus on lyhyempi kuin ilmassa, koska nopeus pienenee ja taajuus pysyy."},
+
+    {"type": "tilanne", "id": "syvyys", "title": "Kolikko uima-altaan pohjassa", "cols": "c64",
+     "left": [{"fig": "kalvo/depth", "f": false}],
+     "right": [
+       {"p": "Säteet taittuvat vedenpinnassa **normaalista poispäin**."},
+       {"p": "Aivot tulkitsevat, että valo tuli suoraa viivaa pitkin."},
+       {"p": "Kolikko näyttää olevan **lähempänä pintaa** kuin se on."}
+     ],
+     "notes": "Kysy: miksi altaan syvyys kannattaa arvioida varovasti?"},
+
+    {"type": "pohdi", "id": "pilli", "title": "Miksi pilli näyttää katkeavan?", "cols": "c64",
+     "left": [{"img": "pics/fy7/fy7-10-hero.webp", "alt": "Kuvitus: vesilasissa on pilli, jonka vedessä oleva osa näyttää siirtyneen sivuun.", "f": false}],
+     "right": [
+       {"p": "Selitä parille taittumisen avulla, miksi pilli näyttää katkeavan juuri vedenpinnan kohdalla.", "f": false},
+       {"p": "Kun katsot vinosti ylhäältä vedenpinnan läpi, vedessä olevasta pillistä lähtevä valo **taittuu** pinnassa normaalista poispäin."},
+       {"p": "Siksi vedessä oleva osa näyttää nousseen ylemmäs."},
+       {"p": "Vinosti katsottuna se näkyy samalla **sivuun siirtyneenä**."}
+     ],
+     "notes": "Sivulta katsottaessa valo taittuu tullessaan lasin seinämän kautta ilmaan."}
+  ]
+}

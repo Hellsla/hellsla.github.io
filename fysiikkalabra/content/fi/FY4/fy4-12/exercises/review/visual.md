@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0e7961781cc75498
+CONTENT-HASH: 4aa765f99b6163b6
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md Kaava lines — "..., joten ..., joten ..." chains repeat "joten"; optional smoother "ja".
+- [Minor] L1-06 Mallivastaus: "Kohtaamista ei voi lukea tästä kuvaajasta, koska leikkauspiste ei ole kohtaaminen" is circular; write "…, koska kuvaaja näyttää nopeudet eikä paikkoja".
+- [Minor] L2-07 Periaate: "Taulukon ajan A on edellä, kun B lähtee…" reads better with "koska B lähtee…".
+- [Minor] for science: L3-05 shows x = 52,5 m, then the answer "noin 52 m"; a student may round to 53. Showing 52,46 m would avoid it.
 
 ## Checked
-- fy4-12-open-exercises-L2-1280-5.png (graph meeting-time task): Kaava x = x0 + vt, then s = xB − xA, solved for t, display cards aligned; Sijoitus now with (−2,0 m/s) in parentheses, reads correctly; nothing clipped.
-- Other changed Kaava and Sijoitus lines read in the diff (same numbers, signs and units; the substitution follows the last symbolic form).
+- Own 390 px captures from preview/ (built after the edit), solutions opened: L1-03, L1-06, L2-07, L3-05, whole cards.
+- Packet capture open-exercises-L2-1280-6 for layout. No clipping, KaTeX errors or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

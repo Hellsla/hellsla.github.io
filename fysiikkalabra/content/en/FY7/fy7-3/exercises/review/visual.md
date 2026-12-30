@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 26fdcbd4f04f618e
-SCOPE: delta added-exercise from 49a7923421663c15 base 267855b7335a
+CONTENT-HASH: 0d8ba8d80dad4243
 
 ## Blocking
 
 ## Polish
-- [Minor] solution, exact calculation — "The factor 5.0" is in text font while "3" is maths; set both as maths.
+- [Minor] solutions.md fy7-3-L1-09, "Estimate in your head" (not changed here), 390 px — the display-size fraction NI/l sits tight against the line above — write it as a colon or display maths.
 
 ## Checked
-- Delta: added exercise fy7-3-L1-09 (order of magnitude), solution and feedback. Opened at full size: fy7-3-open-exercises-1280-7. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Delta: own 390 px renders of the current preview, solutions open: 3-7 (1.88 mT), 3-9 (added chapter sentence), 3-24 (substitution split into paragraphs).
+- Chapter name in italics, part b) now on its own paragraph, chains aligned, nothing clipped, no KaTeX errors.
+- The changed figures.json entry is an alt text, read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

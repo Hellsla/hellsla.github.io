@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e45741223081c582
+CONTENT-HASH: 4636a59a5302afef
 
 ## Blocking
 
 ## Polish
-- [Minor] Option figures carry no visible caption; the correct option is told apart only by its text, which is right for a prediction and check task, so nothing to change.
 
 ## Checked
-- batch delta review: the new option figures at 390 px (all four per question) and the opened figure-layout question card; figures legible, consistent with the chapter palette, distinct from each other, nothing clipped.
+- batch delta review: fig-1–5 and 13–16-390, fig-row-1280, stage-tutki-390-3–4 (the changed prompt).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

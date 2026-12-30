@@ -34,5 +34,12 @@
       "term": "magneettinen voima",
       "explain": "Voima, jonka magneettikenttä kohdistaa johtimeen, jossa kulkee virta."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-virtajohtimen-magneettikentta": "Suoran johtimen kenttä on $B = \\tfrac{\\mu_0 I}{2\\pi r}$. Viivat kiertävät johdinta.",
+    "card:fy7-magneettinen-voima": "Magneettikentässä liikkuvaan varaukseen kohdistuu voima. Se on kohtisuorassa $v$:tä ja $B$:tä vastaan.",
+    "card:fy6-sahkovirta": "Metallissa virta on elektronien liikettä. Virran suunta on päinvastainen.",
+    "card:fy5-momentti": "Momentti $M = Fr$ kääntää kappaletta. $r$ on momenttivarsi.",
+    "card:fy4-newtonin-kolmas-laki": "Kaksi kappaletta vaikuttaa toisiinsa yhtä suurilla, vastakkaisilla voimilla."
+  }
 }

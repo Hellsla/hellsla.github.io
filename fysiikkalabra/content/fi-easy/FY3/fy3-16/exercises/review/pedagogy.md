@@ -1,11 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e099a0ff33b8b15c
+CONTENT-HASH: 8359e02d9086876f
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- solutions.md fy3-16-L3-03 Kaava — the row "E_yht = U A ΔT t + c m_j ΔT_j" has no line saying that E_yht is the total energy the ice takes. Add "E_yht = Q_luovutettu".
+- content/fi-easy/FY3/fy3-16/exercises/solutions.md:246 — L2-06 c): the crossing "+20 °C" is stated without a calculation — add "1210 kWh : 100 kWh/K = 12 K, joten suora leikkaa akselin kohdassa 8 °C + 12 °C ≈ 20 °C." (as LaTeX).
+- content/fi-easy/FY3/fy3-16/exercises/solutions.md:228 — L2-06 a) asks for a graph, but the solution shows none — add the plotted points and line, or say how to draw them.
+- content/fi-easy/FY3/fy3-16/exercises/solutions.md:263 — "kappaleen esimerkissä" reads as a physical body — "luvun esimerkissä".
+- content/fi-easy/FY3/fy3-16/exercises/solutions.md:185 — "lämpötilatasapainossa" (also in the L1-06 feedback) differs from the course term — "lämpötasapainossa".
+- content/fi-easy/FY3/fy3-16/exercises/exercises.json:238 — "Jään sulamislämpö" — "Jään ominaissulamislämpö".
+
 ## Checked
-- Delta: L3-03 Kaava is now one step per row. It starts from Q_vastaanotettu = Q_luovutettu and gives Q_vastaanotettu = m(c_jää ΔT_jää + s). Next come P = UAΔT, E = Pt and Q_luovutettu = E + c m_j ΔT_j. It ends in m = E_yht/(c_jää ΔT_jää + s).
-- The array numerator is gone, and the old repeated rows are removed.
-- Sijoitus agrees: 486 000 J + 50 280 J over 355 000 J/kg gives 1,511 kg, rounded up to 1,6 kg.
-- Judged from the diff and the solutions file on disk. Hash unchanged at start and end.
+- 24 tasks (9/10/5); levels fit; module ideas are combined in everyday settings (sauna, cool box, coolant, cabin, ice rink).
+- L3-03 is related to the worked example but adds ice warming and asks for the mass.
+- Heating-line and melting-curve figures give the data without the answer.
+- L2-05 period efficiencies and L2-06 fit recomputed; they match.
+- Error task and choice distractors target real misconceptions.
+- Captures: 390 px stage and 1280 px L2 open solutions; nothing clipped.

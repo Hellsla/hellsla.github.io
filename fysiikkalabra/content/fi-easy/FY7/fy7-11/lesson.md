@@ -22,7 +22,7 @@ Taulukon aallonpituudet ovat tyhjiössä. Kun valo menee rajapinnan läpi, sen t
 
 Veden taitekertoimet lämpötilassa $20\,{}^\circ\text{C}$: M. Daimon ja A. Masumura, *Applied Optics* 46, 2007. Kruunulasin N-BK7 taitekertoimet: SCHOTT AG, optisten lasien luettelo, 2017.
 
-<figure class="unit-photo"><img src="pics/fy7/prism-dispersion.webp" alt="Seinällä on valojuova, jossa on sateenkaaren värit."><figcaption>Valkoinen valo on kulkenut prisman läpi. Prisma taittaa sinistä valoa enemmän kuin punaista. Siksi värit erottuvat toisistaan.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/prism-dispersion.webp" alt="Seinällä on valojuova, jossa on sateenkaaren värit."><figcaption>Valkoinen valo on kulkenut prisman läpi. Prisma taittaa violettia ja sinistä valoa enemmän kuin punaista. Siksi värit erottuvat toisistaan spektriksi.</figcaption></figure>
 
 ```pysahdy
 Valkoinen valo tulee ilmasta kruunulasiin. Kumpi väri hidastuu lasissa enemmän, punainen vai violetti? Miksi?
@@ -196,7 +196,7 @@ Tässä $\alpha$ on tulokulma pisaran pinnalla ja $\beta$ on taitekulma. Ne liit
 
 Kuvaaja näyttää, että $\theta$ riippuu tulokulmasta, mutta se ei kasva yli $42{,}3^\circ$:n, kun $n = 1{,}3315$. Huipun lähellä käyrä on lähes vaakasuora. Siksi monesta eri tulokulmasta säteet lähtevät lähes samaan suuntaan, ja siihen suuntaan näkyy kirkas kaari. Muu valo lähtee pienempiin kulmiin, joten taivas on kaaren sisäpuolella vaaleampi. Violetille ($n = 1{,}3431$) suurin kulma on $40{,}6^\circ$.
 
-<svg data-fig="theta-graph" viewBox="0 0 600 350" role="img" aria-label="Kuvaaja mittakaavassa: punaisen valon (n = 1,332) säde lähtee vesipisarasta kulmassa theeta vastapisteen suuntaan nähden. Vaaka-akselilla on tulokulma alfa 0–90 astetta ja pystyakselilla theeta 0–45 astetta. Käyrä nousee origosta ja saavuttaa suurimman arvonsa 42,3 astetta, kun tulokulma on noin 59,5 astetta. Sitten se laskee noin 15 asteeseen. Huipun lähellä käyrä on lähes vaakasuora: monesta eri tulokulmasta säteet lähtevät lähes samaan suuntaan." style="max-width:100%;font-size:24px">
+<svg data-fig="theta-graph" viewBox="0 0 600 350" role="img" aria-label="Kuvaaja mittakaavassa: punaisen valon (n = 1,3315) säde lähtee vesipisarasta kulmassa theeta vastapisteen suuntaan nähden. Vaaka-akselilla on tulokulma alfa 0–90 astetta ja pystyakselilla theeta 0–45 astetta. Käyrä nousee origosta ja saavuttaa suurimman arvonsa 42,3 astetta, kun tulokulma on noin 59,5 astetta. Sitten se laskee noin 15 asteeseen. Huipun lähellä käyrä on lähes vaakasuora: monesta eri tulokulmasta säteet lähtevät lähes samaan suuntaan." style="max-width:100%;font-size:24px">
   <line x1="137.5" y1="290" x2="137.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="179" y1="290" x2="179" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="220.5" y1="290" x2="220.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -318,8 +318,8 @@ Kolmas virhe on ajatella, että sateenkaari on esine, joka on tietyssä paikassa
 - Taitekerroin riippuu aallonpituudesta. Tätä sanotaan dispersioksi. Vedessä ja lasissa violetin taitekerroin on suurin ja punaisen pienin, joten violetti taittuu eniten.
 - Prismassa valkoinen valo taittuu kahdesti vinoissa pinnoissa, ja värit erkanevat spektriksi. Poikkeamakulma on $\delta = \alpha_1 + \alpha_4 - A$, ja violetti poikkeaa eniten.
 - Sateenkaaressa valo taittuu pisaraan, heijastuu sen takapinnasta ja taittuu ulos. Punainen näkyy noin $42^\circ$:n kulmassa ja violetti noin $40{,}6^\circ$:n kulmassa vastapisteestä, joten punainen on ulkoreunalla.
-- Sateenkaari näkyy, kun aurinko on selän takana ja alle $42^\circ$:n korkeudella. Sivukaaressa valo heijastuu kahdesti, ja värit ovat päinvastaisessa järjestyksessä.
+- Tasaisella maalla pääsateenkaari näkyy horisontin yläpuolella, kun aurinko on selän takana ja alle $42^\circ$:n korkeudella. Sivukaaressa valo heijastuu kahdesti, ja värit ovat päinvastaisessa järjestyksessä.
 
-<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Vesisuihkun pisaroissa näkyy pieni sateenkaari, kun aurinko paistaa kastelijan selän takaa." style="max-width:100%;font-size:24px">
+<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Kastelija seisoo selin katsojaan. Aurinko paistaa hänen selkänsä takaa. Hänen edessään vesisuihkun pisaroissa näkyy pieni sateenkaari." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-11-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
 </svg>

@@ -1,0 +1,26 @@
+[
+ {
+  "nimi": "ominaiskayrat",
+  "luku": "Vastusten sarja- ja rinnankytkennät",
+  "id": "fy6-4",
+  "paikka": "Teoriaan, sarjaankytkennän jännitteiden summan jälkeen."
+ },
+ {
+  "nimi": "kolme-varausta",
+  "luku": "Sähkövaraus ja Coulombin laki",
+  "id": "fy6-10",
+  "paikka": "Teoriaan, kohtaan ”Usean varauksen voimat”."
+ },
+ {
+  "nimi": "lataus",
+  "luku": "Akut ja latauspiiri",
+  "id": "fy6-9",
+  "paikka": "Teoriaan, kohtaan ”Miksi lataus hidastuu lopussa”."
+ },
+ {
+  "nimi": "liitos",
+  "luku": "Soveltava luku: sähköauto ja kodin sähköjärjestelmä",
+  "id": "fy6-16",
+  "paikka": "Teoriaan, kohtaan ”Johdon ja liitoksen lämpeneminen”."
+ }
+]

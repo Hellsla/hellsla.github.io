@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6559f6723de456c3
-SCOPE: delta numbers,reflow,typography from 81b5cf5d2daaa058 base 4b05399
+CONTENT-HASH: bb33328d51a06bf7
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-
-- Delta (work queue 8g): only the Kaava step of the model solutions changed; numbers, answers and tolerances are untouched.
-- Each Kaava now starts from the basic law (or the stated starting equation) and moves to the derived formula in symbols; the step is followable by a student who could not solve the task.
-- Symbolic simplification ends before the Sijoitus step; the Sijoitus rows use the last symbolic form.
-- Spot-checked the derived chains on disk (aligned blocks, one equation per row, each row following from the previous): no algebra or sign error found.
-- The remaining solution parts (Annettu, Kysytty, Periaate, Muunnokset, Vastaus, Järkevyys) and exercise levels are unchanged and still pass.
-- Hash matches the packet at start and end.
+- Delta, L2-09 Vastaus (solutions.md:539): the unit min⁻¹ matches the task's answer unit and is explained in clear words ("pulsseja minuutissa"), so an S2 student can connect it to the question and to the "pulssia/min" of the steps.
+- The value 140, the accepted 141,4 and the reason for two significant figures are unchanged; the calculation and Järkevyys still agree.
+- Finnish of the changed sentence is correct.
+- Hash identical at start and end.

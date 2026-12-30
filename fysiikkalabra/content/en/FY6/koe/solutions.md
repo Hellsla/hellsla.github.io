@@ -100,7 +100,7 @@ Graph B is the graph of the voltage or the charge of the capacitor, not of the c
 A constant current (A) or an increasing current (D) would not decrease even though the voltage of the capacitor increases.
 
 ### j)
-**Justification:** The currents of appliances connected in parallel are added, so the current of the group is $I = \tfrac{P_1 + P_2 + \dots}{U}$.
+**Justification:** The currents of appliances connected in parallel are added, so the current of the circuit is $I = \tfrac{P_1 + P_2 + \dots}{U}$.
 
 The rated current of the fuse corresponds to the total power $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$.
 
@@ -123,7 +123,7 @@ The number of appliances does not decide; their total power does.
 **Find:** the $(I, U)$ graphs of both components in the same coordinate system and suitable models for them
 **Graph:** On the horizontal axis is the current $I\ (\text{mA})$ and on the vertical axis the voltage $U\ (\text{V})$, both with an evenly divided scale. The points of the resistor and the lamp are marked with different markers or colours.
 
-<svg data-fig="fy6-k2-graph" viewBox="0 0 600 460" role="img" aria-label="Graph: the voltage U in volts as a function of the current I in milliamperes. The measurement points of the resistor are blue circles on a line through the origin, which passes through the point 300 mA and 5.4 V. The measurement points of the lamp are orange circles on a curve that starts at the origin and curves upwards and ends at the point 300 mA and 6.0 V. The curves cross at about 260 milliamperes. A vertical dashed line at the current 189 mA shows the series connection: the voltage of the resistor 3.4 V and the voltage of the lamp 2.6 V, together 6.0 V." style="max-width:100%;font-size:24px">
+<svg data-fig="fy6-k2-graph" viewBox="0 0 600 460" role="img" aria-label="Graph: the voltage U in volts as a function of the current I in milliamperes. The measurement points of the resistor are blue circles on a line through the origin, which passes through the point 300 mA and 5.4 V. The measurement points of the lamp are orange circles on a curve that starts at the origin and curves upwards and ends at the point 300 mA and 6.0 V. The curves cross at about 260 milliamperes. A vertical dashed line at the current 190 mA shows the series connection: the voltage of the resistor 3.4 V and the voltage of the lamp 2.6 V, together 6.0 V." style="max-width:100%;font-size:24px">
   <line x1="144.5" y1="400" x2="144.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="198.5" y1="400" x2="198.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="253" y1="400" x2="253" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -177,7 +177,7 @@ The number of appliances does not decide; their total power does.
   <polyline points="90,400 92.5,400 95.5,400 98,399.5 101,399.5 103.5,399 106.5,399 109,398.5 111.5,398 114.5,397.5 117,397 120,396.5 122.5,395.5 125.5,395 128,394.5 130.5,393.5 133.5,392.5 136,392 139,391 141.5,390 144.5,389 147,388 149.5,387 152.5,386 155,385 158,383.5 160.5,382.5 163.5,381 166,380 168.5,378.5 171.5,377.5 174,376 177,374.5 179.5,373 182.5,371.5 185,370 187.5,368.5 190.5,366.5 193,365 196,363.5 198.5,361.5 201.5,360 204,358 206.5,356 209.5,354.5 212,352.5 215,350.5 217.5,348.5 220.5,346.5 223,344.5 225.5,342.5 228.5,340.5 231,338 234,336 236.5,334 239.5,331.5 242,329 244.5,327 247.5,324.5 250,322 253,320 255.5,317.5 258.5,315 261,312.5 263.5,310 266.5,307 269,304.5 272,302 274.5,299.5 277.5,296.5 280,294 282.5,291 285.5,288.5 288,285.5 291,282.5 293.5,279.5 296.5,276.5 299,274 301.5,271 304.5,267.5 307,264.5 310,261.5 312.5,258.5 315.5,255.5 318,252 320.5,249 323.5,245.5 326,242.5 329,239 331.5,235.5 334.5,232.5 337,229 339.5,225.5 342.5,222 345,218.5 348,215 350.5,211.5 353.5,208 356,204.5 358.5,200.5 361.5,197 364,193 367,189.5 369.5,185.5 372.5,182 375,178 377.5,174.5 380.5,170.5 383,166.5 386,162.5 388.5,158.5 391.5,154.5 394,150.5 396.5,146.5 399.5,142.5 402,138 405,134 407.5,130 410.5,125.5 413,121.5 415.5,117" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="415.5" y1="145.5" x2="415.5" y2="400" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="145.5" x2="415.5" y2="145.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <polyline points="295,400 295,117" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <polyline points="296.5,400 296.5,117" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
   <circle cx="90" cy="400" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="120.5" cy="376.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="149.5" cy="353" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -196,13 +196,13 @@ The number of appliances does not decide; their total power does.
   <circle cx="415.5" cy="117" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="356.5" y="65" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\text{resistor}$</div></foreignObject>
   <foreignObject x="343.5" y="102.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{lamp}$</span></div></foreignObject>
-  <line x1="289" y1="239.5" x2="227" y2="239.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
-  <circle cx="295" cy="239.5" r="3" fill="#6b7480"/>
+  <line x1="290.5" y1="239.5" x2="227" y2="239.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
+  <circle cx="296.5" cy="239.5" r="3" fill="#6b7480"/>
   <foreignObject x="102" y="225" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U_R \approx 3.4\,\text{V}$</span></div></foreignObject>
-  <line x1="301" y1="277.5" x2="423.5" y2="277.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
-  <circle cx="295" cy="277.5" r="3" fill="#6b7480"/>
+  <line x1="302.5" y1="277.5" x2="423.5" y2="277.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
+  <circle cx="296.5" cy="277.5" r="3" fill="#6b7480"/>
   <foreignObject x="427.5" y="263" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U_\text{L} \approx 2.6\,\text{V}$</span></div></foreignObject>
-  <foreignObject x="303" y="364.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$189\,\text{mA}$</span></div></foreignObject>
+  <foreignObject x="304.5" y="364.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$190\,\text{mA}$</span></div></foreignObject>
 </svg>
 
 **Model answer:** The points of the resistor lie on a line through the origin: the voltage is directly proportional to the current, that is the resistor obeys Ohm's law. A smooth curve that starts at the origin and curves upwards is fitted to the points of the lamp: the voltage increases faster than the current, so the resistance of the lamp increases as the current increases. The points are not joined with a broken line.
@@ -246,8 +246,8 @@ The number of appliances does not decide; their total power does.
 - In part d the resistance of the lamp is taken to be $20\,\Omega$, which gives the current $6.0\,\text{V} : 38\,\Omega \approx 0.16\,\text{A}$. The resistance of the lamp is, however, smaller, because its voltage in the series connection is less than $6.0\,\text{V}$.
 
 ### Hyväksytään myös
-- In part b the slope of a least-squares line or the mean of the $U : I$ values of individual points, when the result is $17.5\text{–}18.5\,\Omega$.
-- In part d drawing the sum curve; the result $0.18\text{–}0.20\,\text{A}$ and $2.4\text{–}2.8\,\text{V}$.
+- In part b the slope of a least-squares line or the mean of the $U : I$ values of individual points, when the result is $17.5\text{–}18.5\,\Omega$. This earns the ticks *I read two points…* (b), *I calculated the resistance…* (b) and *I wrote the unit…* (b).
+- In part d drawing the sum curve; the result $0.18\text{–}0.20\,\text{A}$ and $2.4\text{–}2.8\,\text{V}$. This earns the ticks *I found from the graphs…* (d) and *I wrote the unit…* (d).
 
 ## fy6-k3
 
@@ -258,7 +258,7 @@ The number of appliances does not decide; their total power does.
 **Formula:** $$\begin{aligned} U - U_R - U_\text{D} &= 0 \\ U_R &= RI \\ R &= \dfrac{U - U_\text{D}}{I} \\ I &= \dfrac{U - U_\text{D}}{R} \end{aligned}$$
 **Conversions:** $15\,\text{mA} = 0.015\,\text{A}$
 **Substitution:** $R = \dfrac{5.0\,\text{V} - 2.0\,\text{V}}{0.015\,\text{A}} = 200\,\Omega$ and $I = \dfrac{3.0\,\text{V}}{220\,\Omega} \approx 0.0136\,\text{A}$
-**Answer:** The series resistor needed is $200\,\Omega$. With the $220\,\Omega$ resistor the current of the LED is about $13.6\,\text{mA}$.
+**Answer:** The series resistor needed is $200\,\Omega$. With the $220\,\Omega$ resistor the current of the LED is about $13.6\,\text{mA}$. The data have two significant figures, so $14\,\text{mA}$ is also accepted.
 **Reasonableness:** A larger resistor gives a smaller current, and $13.6\,\text{mA}$ is still within $10\text{–}20\,\text{mA}$, where the voltage of the LED is $2.0\,\text{V}$. So the assumption of the calculation holds.
 
 ### b)
@@ -278,7 +278,7 @@ The number of appliances does not decide; their total power does.
 **Formula:** $$\begin{aligned} I_1 &= I_\text{D} + I_\text{D} = 2I_\text{D} \\ U - 2U_\text{D} - RI_2 &= 0 \\ I_2 &= \dfrac{U - 2U_\text{D}}{R} \\ P &= UI \\ \text{share} &= \dfrac{2U_\text{D} I_\text{D}}{UI} \end{aligned}$$
 **Conversions:** $13.6\,\text{mA} = 0.0136\,\text{A}$
 **Substitution:** Connection 1: $I_1 = 2 \cdot 0.0136\,\text{A} \approx 0.0273\,\text{A}$ and $P_1 = 5.0\,\text{V} \cdot 0.0273\,\text{A} \approx 0.136\,\text{W}$. The LEDs get $$\begin{aligned} &2 \cdot 2.0\,\text{V} \cdot 0.0136\,\text{A} \\ &\approx 0.055\,\text{W} \end{aligned}$$, that is $40\,\%$. Connection 2: $I_2 = \dfrac{5.0\,\text{V} - 4.0\,\text{V}}{68\,\Omega} \approx 0.0147\,\text{A}$ and $P_2 = 5.0\,\text{V} \cdot 0.0147\,\text{A} \approx 0.074\,\text{W}$. The LEDs get $4.0\,\text{V} \cdot 0.0147\,\text{A} \approx 0.059\,\text{W}$, that is $80\,\%$.
-**Answer:** In connection 1 about $27\,\text{mA}$ is drawn from the source and the source gives about $136\,\text{mW}$, of which $40\,\%$ is transferred to the LEDs. In connection 2 about $14.7\,\text{mA}$ is drawn from the source and the source gives about $74\,\text{mW}$, of which $80\,\%$ is transferred to the LEDs. The rest changes into internal energy of the resistors.
+**Answer:** In connection 1 about $27\,\text{mA}$ is drawn from the source and the source gives about $136\,\text{mW}$, of which $40\,\%$ is transferred to the LEDs. In connection 2 about $14.7\,\text{mA}$ is drawn from the source and the source gives about $74\,\text{mW}$, of which $80\,\%$ is transferred to the LEDs. The rest changes into internal energy of the resistors. To two significant figures the powers are $0.14\,\text{W}$ and $0.074\,\text{W}$.
 **Reasonableness:** The share is the same as the share of the voltage of the LEDs in the voltage of the source: $2.0\,\text{V} : 5.0\,\text{V} = 0.40$ and $4.0\,\text{V} : 5.0\,\text{V} = 0.80$, because the same current flows through an LED and its resistor.
 
 ### d)
@@ -303,8 +303,8 @@ If energy has to be saved, for example on battery power, connection 2 is justifi
 - In part c the current of one branch is taken as the current of the source in connection 1.
 
 ### Hyväksytään myös
-- In part b the extreme-value method: $\tfrac{2.945\,\text{V}}{231\,\Omega} \approx 12.7\,\text{mA}$ and $\tfrac{3.015\,\text{V}}{209\,\Omega} \approx 14.4\,\text{mA}$, that is $I \approx (13.6 \pm 0.8)\,\text{mA}$.
-- In part d either recommendation, when it is justified by the variation of the current and the consumption of power.
+- In part b the extreme-value method: $\tfrac{2.945\,\text{V}}{231\,\Omega} \approx 12.7\,\text{mA}$ and $\tfrac{3.015\,\text{V}}{209\,\Omega} \approx 14.4\,\text{mA}$, that is $I \approx (13.6 \pm 0.8)\,\text{mA}$. This earns the ticks *I substituted the values…* (b) and *I wrote a size…* (b).
+- In part d either recommendation, when it is justified by the variation of the current and the consumption of power. This earns the tick *I gave a recommendation…* (d).
 
 ## fy6-k4
 
@@ -355,7 +355,7 @@ If energy has to be saved, for example on battery power, connection 2 is justifi
 - $24\,\text{s}$ or $1440\,\text{s}$ is taken as a day.
 
 ### Hyväksytään myös
-- In part b the equation of motion: $a = \tfrac{eE}{m}$ and the equation of uniformly accelerated motion $v^2 = 2ad$, which gives the same speed.
+- In part b the equation of motion: $a = \tfrac{eE}{m}$ and the equation of uniformly accelerated motion $v^2 = 2ad$, which gives the same speed. This earns the ticks *I wrote an equation…* (b), *I solved for the speed…* (b) and *I wrote the unit…* (b).
 
 ## fy6-k5
 
@@ -406,8 +406,8 @@ If energy has to be saved, for example on battery power, connection 2 is justifi
 - In part c the current is calculated from Ohm's law with a constant resistance, even though the control electronics keep the power of the light constant.
 
 ### Hyväksytään myös
-- In part c an explanation without the numerical values of the rate of change of the voltage, when the connection between the currents and the decrease of the voltage is justified.
-- In part d a choice that also takes into account the size or price of the capacitor, when both burning times have been calculated and the risk of the voltage limit has been evaluated.
+- In part c an explanation without the numerical values of the rate of change of the voltage, when the connection between the currents and the decrease of the voltage is justified. This earns the ticks *I wrote that a larger…* (c) and *I compared the currents…* (c).
+- In part d a choice that also takes into account the size or price of the capacitor, when both burning times have been calculated and the risk of the voltage limit has been evaluated. This earns the tick *I wrote a conclusion…* (d).
 
 ## fy6-k6
 
@@ -456,15 +456,12 @@ On the horizontal axis is $r^{-2}\ (\text{m}^{-2})$ and on the vertical axis $F\
   <line x1="90" y1="381" x2="90" y2="56" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M90,44 L96,57 L84,57 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="149" y1="380" x2="149" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="126.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$200$</div></foreignObject>
   <line x1="208.5" y1="380" x2="208.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="186" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$400$</div></foreignObject>
   <line x1="267.5" y1="380" x2="267.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="245" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$600$</div></foreignObject>
   <line x1="326.5" y1="380" x2="326.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="304" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$800$</div></foreignObject>
   <line x1="386" y1="380" x2="386" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="357" y="389.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000$</div></foreignObject>
   <line x1="445" y1="380" x2="445" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="416" y="389.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1200$</div></foreignObject>
   <line x1="83" y1="335.5" x2="90" y2="335.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -547,10 +544,10 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 - $q$ is calculated from the slope by forgetting the square root.
 
 ### Hyväksytään myös
-- In part b calculating the product $Fr^2$ for each measurement, when it is observed to be constant at the distances $r \ge 5\,\text{cm}$, or a logarithmic graph whose slope is $-2$.
-- In parts b and e the student's own justified fit; the percentage difference of part e is calculated from the prediction of the student's own line.
-- In part d the interval $6\text{–}10\,\text{cm}$ chosen as the most reliable, when the choice is justified.
-- In part c the slope of a least-squares line; the result $24\text{–}26\,\text{nC}$.
+- In part b calculating the product $Fr^2$ for each measurement, when it is observed to be constant at the distances $r \ge 5\,\text{cm}$, or a logarithmic graph whose slope is $-2$. This earns the ticks *I chose variables that…* (b) and *I wrote a conclusion…* (b). The graph ticks can only be earned with a graph.
+- In parts b and e the student's own justified fit; the percentage difference of part e is calculated from the prediction of the student's own line. This earns the ticks *I drew a straight…* (b) and *I calculated the difference…* (e).
+- In part d the interval $6\text{–}10\,\text{cm}$ chosen as the most reliable, when the choice is justified. This earns the tick *I wrote a conclusion…* (d).
+- In part c the slope of a least-squares line; the result $24\text{–}26\,\text{nC}$. This earns the ticks *I read the slope…* (c), *I substituted the values…* (c) and *I wrote the unit…* (c).
 - In part e the leakage of charge into the air as an additional explanation, when it is observed that it alone does not explain why the deviation occurs only at short distances.
 
 ## fy6-k7
@@ -582,7 +579,7 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 **Formula:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{s} &= 16\,R_1 \\ R &= R_\text{s} + R_\text{k} \\ P_\text{h} &= RI^2 \end{aligned}$$
 **Conversions:** $5.0\,\text{kW} = 5000\,\text{W}$; $R_\text{s} = 16 \cdot 0.50\,\text{m}\Omega = 8.0\,\text{m}\Omega$, so $R_\text{s} + R_\text{k} = 12\,\text{m}\Omega = 0.012\,\Omega$
 **Substitution:** $I = \dfrac{5000\,\text{W}}{51.2\,\text{V}} \approx 97.7\,\text{A}$ and $P_\text{h} = 0.012\,\Omega \cdot (97.7\,\text{A})^2 \approx 114\,\text{W}$
-**Answer:** The current of the battery pack is about $98\,\text{A}$, and about $110\,\text{W}$ changes into internal energy: about $76\,\text{W}$ in the battery pack and $38\,\text{W}$ in the cable. That is about $2\,\%$ of the power transferred.
+**Answer:** The current of the battery pack is about $98\,\text{A}$, and energy is converted into internal energy at a power of about $110\,\text{W}$: about $76\,\text{W}$ in the battery pack and $38\,\text{W}$ in the cable. That is about $2\,\%$ of the power transferred.
 **Reasonableness:** In the resistances the voltage decreases by $0.012\,\Omega \cdot 98\,\text{A} \approx 1.2\,\text{V}$, so the voltage that reaches the inverter is slightly smaller than the nominal voltage and the real current is a few per cent greater, about $100\,\text{A}$. The current is below the rated current of the fuse, $125\,\text{A}$.
 
 ### d)
@@ -592,11 +589,11 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 **Formula:** $$\begin{aligned} E - R_\text{s} I_\text{k} &= 0 \\ I_\text{k} &= \dfrac{E}{R_\text{s}} \end{aligned}$$
 **Conversions:** $8.0\,\text{m}\Omega = 0.0080\,\Omega$
 **Substitution:** $I_\text{k} = \dfrac{51.2\,\text{V}}{0.0080\,\Omega} = 6400\,\text{A}$
-**Answer:** The short-circuit current can be about $6\,\text{kA}$, about $50$ times the rated current of the fuse.
+**Answer:** The short-circuit current can be about $6.4\,\text{kA}$ (about $6\,\text{kA}$ is also accepted as an estimate), about $50$ times the rated current of the fuse.
 
-Hundreds of kilowatts change into internal energy, mostly in the internal resistance of the cells.
+Energy is converted into internal energy at a power of hundreds of kilowatts, mostly in the internal resistance of the cells.
 
-With a current of kiloamperes, kilowatts change into internal energy also in the small resistance of the spanner and the joints, so the spanner and the terminals heat up to glowing in an instant: an arc is formed, molten metal splashes, and the danger of burns and fire is great.
+With a current of kiloamperes, energy is converted into internal energy at a power of kilowatts also in the small resistance of the spanner and the joints, so the spanner and the terminals heat up to glowing in an instant: an arc is formed, molten metal splashes, and the danger of burns and fire is great.
 
 That is why the fuse is installed right next to the terminal of the battery pack and insulated tools are used near the battery pack.
 
@@ -606,7 +603,7 @@ The voltage of the battery pack, about $51\,\text{V}$ and when fully charged abo
 
 The risk of electric shock depends among other things on the contact conditions, such as the moisture of the skin, and on the current path through the body.
 
-In addition, about $10\,\text{kWh}$ of energy is stored in the battery pack, and even a single short-circuiting tool or piece of jewellery can release it as an arc and heat.
+In addition, about $10\,\text{kWh}$ of energy is stored in the battery pack, and even a single short-circuiting tool or piece of jewellery can release a large part of it as an arc and heat.
 
 That is why the bare conducting parts of the battery pack are not handled without appropriate protection and skill, and in work on the battery pack the manufacturer's instructions and electrical safety procedures are followed.
 **Reasonableness:** The estimate is an upper limit, because the resistance of the spanner and the joints decreases the current. If the $4.0\,\text{m}\Omega$ of the cable were included, the current would still be about $4\,\text{kA}$.
@@ -645,6 +642,6 @@ That is why power is transmitted at a high voltage in the electricity grid too.
 - In part d it is concluded from the protective voltage limit alone that it is safe to touch the bare terminals of the battery pack, or a short circuit is considered harmless because of the small voltage.
 
 ### Hyväksytään myös
-- In part c a more accurate estimate of the current, about $100\,\text{A}$, when the decrease of the terminal voltage is taken into account.
-- In part e a more accurate solution from the equation $P = (E - RI)\,I$: a current of about $470\,\text{A}$, a heating power of the cable of about $870\,\text{W}$ and of the battery pack about $110\,\text{W}$.
-- In part d a short-circuit current to which the resistance of the cable or the spanner has been added, when the choice is justified.
+- In part c a more accurate estimate of the current, about $100\,\text{A}$, when the decrease of the terminal voltage is taken into account. This earns the ticks *I calculated the internal…* (c) and *I substituted the values…* (c).
+- In part e a more accurate solution from the equation $P = (E - RI)\,I$: a current of about $470\,\text{A}$, a heating power of the cable of about $870\,\text{W}$ and of the battery pack about $110\,\text{W}$. This earns the ticks *I calculated the current…* (e), *I calculated the heating…* (e), *I calculated the internal…* (e) and *I wrote a conclusion…* (e).
+- In part d a short-circuit current to which the resistance of the cable or the spanner has been added, when the choice is justified. This earns the ticks *I wrote the starting…* (d) and *I wrote the unit…* (d).

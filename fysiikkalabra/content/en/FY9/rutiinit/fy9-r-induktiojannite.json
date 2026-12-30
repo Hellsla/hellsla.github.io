@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Induced voltage",
+ "variantit": {
+  "vuo": {
+   "tilanne": {
+    "labra": "In a laboratory experiment, a coil has ${{N}}$ turns. The magnetic flux through each turn changes uniformly by ${{dF}}\\,\\text{mWb}$ in ${{dt}}\\,\\text{ms}$.",
+    "sensori": "The coil of a sensor has ${{N}}$ turns. The magnetic flux through each turn changes uniformly by ${{dF}}\\,\\text{mWb}$ in ${{dt}}\\,\\text{ms}$.",
+    "generaattori": "The coil of a small generator has ${{N}}$ turns. The magnetic flux through each turn changes uniformly by ${{dF}}\\,\\text{mWb}$ in ${{dt}}\\,\\text{ms}$."
+   },
+   "kysymys": "Calculate the magnitude of the induced voltage in $\\text{V}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, $\\Delta\\Phi={{dF}}\\,\\text{mWb}$, $\\Delta t={{dt}}\\,\\text{ms}$. Asked: the voltage $|e|$ in $\\text{V}$.",
+    "**Principle.** By the law of induction, a voltage is induced in a coil when the magnetic flux through it changes. The turns are in series, so the voltage is $N$ times the voltage of one turn.",
+    "**Formula.** $|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Conversions.** $\\Delta\\Phi={{dF}}\\cdot10^{-3}\\,\\text{Wb}$ and $\\Delta t={{dt}}\\cdot10^{-3}\\,\\text{s}$.",
+    "**Substitution.** $|e|={{N}}\\cdot\\dfrac{ {{dF}}\\cdot10^{-3}\\,\\text{Wb} }{ {{dt}}\\cdot10^{-3}\\,\\text{s} }$",
+    "**Answer.** $|e|={{a}}\\,\\text{V}$. The number of turns is exact. The other data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\text{Wb/s}=\\text{V}$, and the faster the flux changes, the larger the voltage."
+   ]
+  },
+  "kentta": {
+   "tilanne": {
+    "labra": "In a laboratory experiment, a coil has ${{N}}$ turns. The cross-sectional area of the coil is ${{A}}\\,\\text{cm}^2$, and the field is perpendicular to the plane of the turns. The magnetic flux density changes uniformly by ${{dB}}\\,\\text{mT}$ in ${{dt}}\\,\\text{ms}$.",
+    "sensori": "The coil of a sensor has ${{N}}$ turns. The cross-sectional area of the coil is ${{A}}\\,\\text{cm}^2$, and the field is perpendicular to the plane of the turns. The magnetic flux density changes uniformly by ${{dB}}\\,\\text{mT}$ in ${{dt}}\\,\\text{ms}$.",
+    "sahkomagneetti": "A coil next to an electromagnet has ${{N}}$ turns. The cross-sectional area of the coil is ${{A}}\\,\\text{cm}^2$, and the field is perpendicular to the plane of the turns. The magnetic flux density changes uniformly by ${{dB}}\\,\\text{mT}$ in ${{dt}}\\,\\text{ms}$."
+   },
+   "kysymys": "Calculate the magnitude of the induced voltage in $\\text{V}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, $A={{A}}\\,\\text{cm}^2$, $\\Delta B={{dB}}\\,\\text{mT}$, $\\Delta t={{dt}}\\,\\text{ms}$. Asked: the voltage $|e|$.",
+    "**Principle.** By the law of induction, a voltage is induced in a coil when the magnetic flux through it changes. The turns are in series, so the voltage is $N$ times the voltage of one turn. In a perpendicular field $\\Phi=BA$, and $A$ does not change, so $\\Delta\\Phi=A\\,\\Delta B$.",
+    "**Formula.** $|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}=\\dfrac{NA\\,\\Delta B}{\\Delta t}$",
+    "**Conversions.** $A={{A}}\\cdot10^{-4}\\,\\text{m}^2$, $\\Delta B={{dB}}\\cdot10^{-3}\\,\\text{T}$ and $\\Delta t={{dt}}\\cdot10^{-3}\\,\\text{s}$. Together $\\text{cm}^2\\cdot\\text{mT}=10^{-4}\\cdot10^{-3}\\,\\text{m}^2\\cdot\\text{T}=10^{-7}\\,\\text{T}\\cdot\\text{m}^2$.",
+    "**Substitution.** $|e|=\\dfrac{ {{N}}\\cdot{{A}}\\cdot{{dB}}\\cdot10^{-7}\\,\\text{T}\\cdot\\text{m}^2 }{ {{dt}}\\cdot10^{-3}\\,\\text{s} }$",
+    "**Answer.** $|e|={{a}}\\,\\text{V}$. The number of turns is exact. The other data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\text{T}\\cdot\\text{m}^2/\\text{s}=\\text{V}$, and a larger coil or a faster change gives a larger voltage."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "labra": "In a laboratory experiment, a coil has ${{N}}$ turns. The magnetic flux through each turn changes uniformly by ${{dF}}\\,\\text{mWb}$, and a voltage of magnitude ${{U}}\\,\\text{V}$ is induced in the coil.",
+    "sensori": "The coil of a sensor has ${{N}}$ turns. The magnetic flux through each turn changes uniformly by ${{dF}}\\,\\text{mWb}$, and a voltage of magnitude ${{U}}\\,\\text{V}$ is induced in the coil.",
+    "generaattori": "The coil of a small generator has ${{N}}$ turns. The magnetic flux through each turn changes uniformly by ${{dF}}\\,\\text{mWb}$, and a voltage of magnitude ${{U}}\\,\\text{V}$ is induced in the coil."
+   },
+   "kysymys": "Calculate how long the change of flux takes, in $\\text{ms}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, $\\Delta\\Phi={{dF}}\\,\\text{mWb}$, $|e|={{U}}\\,\\text{V}$. Asked: the time $\\Delta t$ in $\\text{ms}$.",
+    "**Principle.** By the law of induction, a voltage is induced in a coil when the magnetic flux through it changes. The turns are in series, so the voltage is $N$ times the voltage of one turn.",
+    "**Formula.** $|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}\\ \\Rightarrow\\ \\Delta t=\\dfrac{N\\,|\\Delta\\Phi|}{|e|}$",
+    "**Conversions.** $\\Delta\\Phi={{dF}}\\cdot10^{-3}\\,\\text{Wb}$. The result comes out in seconds and is converted to milliseconds.",
+    "**Substitution.** $\\Delta t=\\dfrac{ {{N}}\\cdot{{dF}}\\cdot10^{-3}\\,\\text{Wb} }{ {{U}}\\,\\text{V} }$",
+    "**Answer.** $\\Delta t={{a}}\\,\\text{ms}$. The number of turns is exact. The other data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the same change of flux in a shorter time gives a larger voltage, and $\\text{Wb/V}=\\text{s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "vuo-mwb": "The change of flux is still in milliwebers. Convert it to webers: $1\\,\\text{mWb}=0.001\\,\\text{Wb}$.",
+  "vuo-ei-n": "This is the voltage of one turn only. The turns are in series, so multiply by the number of turns $N$.",
+  "kentta-cm2": "The area is still in square centimetres. Convert it: $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
+  "kentta-cm2-sata": "The conversion factor of the area is wrong. Because it is a square, $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$, not $10^{-2}\\,\\text{m}^2$.",
+  "kentta-mt": "The flux density is still the millitesla number. Convert: $1\\,\\text{mT}=0.001\\,\\text{T}$.",
+  "kentta-ei-n": "This is the voltage of one turn only. Multiply it by the number of turns $N$.",
+  "aika-s": "The result is still in seconds. The asked unit is the millisecond: $1\\,\\text{s}=1000\\,\\text{ms}$.",
+  "aika-mwb": "The change of flux is still in milliwebers. Convert it to webers: $1\\,\\text{mWb}=0.001\\,\\text{Wb}$."
+ }
+}

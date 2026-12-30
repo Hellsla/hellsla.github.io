@@ -72,11 +72,11 @@
 **Annettu:** metallikappaleen massa $m = 89{,}0\,\text{g}$; kuva mittalasista ennen ja jälkeen kappaleen upottamisen
 **Kysytty:** kappaleen aineen tiheys $\rho$ yksikössä $\text{kg/m}^3$
 **Periaate:** Upotettu kappale syrjäyttää oman tilavuutensa verran vettä. Kappaleen tilavuus on siis veden lukemien erotus. Tiheys on massa tilavuutta kohti.
-**Kuvaajan lukeminen:** Asteikon numerot ovat $20\,\text{ml}$ välein. Pitkät viivat ovat $10\,\text{ml}$ välein ja pienet viivat $2\,\text{ml}$ välein. Ennen upotusta vesi yltää merkkiin $V_1 = 40\,\text{ml}$. Upotuksen jälkeen vesi yltää pitkään viivaan numeroiden $40$ ja $60$ puolivälissä, $V_2 = 50\,\text{ml}$. Vastaus hyväksytään, jos se poikkeaa korkeintaan $3\,\%$.
+**Kuvan lukeminen:** Asteikon numerot ovat $20\,\text{ml}$ välein. Pitkät viivat ovat $10\,\text{ml}$ välein ja pienet viivat $2\,\text{ml}$ välein. Ennen upotusta vesi yltää merkkiin $V_1 = 40\,\text{ml}$. Upotuksen jälkeen vesi yltää pitkään viivaan numeroiden $40$ ja $60$ puolivälissä, $V_2 = 50\,\text{ml}$.
 **Kaava:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Muunnokset:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1{,}0 \cdot 10^{-5}\,\text{m}^3$ ja $89{,}0\,\text{g} = 89{,}0 \cdot 10^{-3}\,\text{kg} = 0{,}0890\,\text{kg}$.
 **Sijoitus:** $\rho = \dfrac{0{,}0890\,\text{kg}}{1{,}0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$. Vastauksessa on kaksi merkitsevää numeroa, koska lukemien erotus on noin $(10 \pm 2)\,\text{ml}$.
+**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$. Vastauksessa on kaksi merkitsevää numeroa numerosäännön mukaan, kun lukemat otetaan tarkalleen viivoilta. Todellinen epävarmuus on suurempi. Yhden pienen viivan ($2\,\text{ml}$) lukuvirhe muuttaisi tilavuutta $20\,\%$. Siksi tulokseen voi luottaa vain yhden merkitsevän numeron tarkkuudella. Tiheys on noin $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$.
 **Järkevyys:** Arvio: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$. Se on $9000\,\tfrac{\text{kg}}{\text{m}^3}$. Tulos on lähellä kuparin tiheyttä $8960\,\tfrac{\text{kg}}{\text{m}^3}$. Kappale voi siis olla kuparia.
 
 ## fy1-7-L2-04
@@ -96,7 +96,7 @@
 **Kaava:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Tiheydet ovat samassa yksikössä. Massa $m$ supistuu pois.
 **Sijoitus:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3{,}32$
-**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappale olisi noin $3{,}3$ kertaa niin massiivinen kuin alumiinikappale, koska kuparin tiheys on suurempi. Massojen ollessa yhtä suuret kuparikappaleessa on oltava onkalo, jossa ei ole ainetta, jolloin sen ainetilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
+**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappaleen massa olisi noin $3{,}3$ kertaa alumiinikappaleen massa, koska kuparin tiheys on suurempi. Massat ovat kuitenkin yhtä suuret. Siksi kuparikappaleessa on oltava onkalo eli tyhjä kohta, jossa ei ole ainetta. Silloin kuparin tilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
 
 **Vastaus:** $3{,}32$ kertaa. Vastauksessa on kolme merkitsevää numeroa. Taulukon tiheydet on annettu kolmen merkitsevän numeron tarkkuudella ($8{,}96\,\text{g/cm}^3$ ja $2{,}70\,\text{g/cm}^3$).
 **Järkevyys:** Alumiinin tiheys on pienempi. Siksi alumiinia tarvitaan suurempi tilavuus, jotta massa on sama. Kerro luku $2700$ kokonaisluvuilla $3$ ja $4$: $3 \cdot 2700 = 8100$ ja $4 \cdot 2700 = 10\,800$. Suhde $8960 : 2700$ on siis kolmen ja neljän välissä ja lähempänä kolmea. Tulos $3{,}32$ sopii tähän.
@@ -114,7 +114,7 @@
 **Kaava:** $$\begin{aligned} m_i &= \rho_i V_i \\ \bar{\rho} &= \dfrac{m_1 + m_2}{V_1 + V_2} \\ &= \dfrac{\rho_1 V_1 + \rho_2 V_2}{V_1 + V_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Kaikki suureet ovat yksiköissä $\text{g}$ ja $\text{cm}^3$.
 **Sijoitus:** Massat ovat $m_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3 = 270\,\text{g}$ ja $m_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3} \cdot 50\,\text{cm}^3 = 393{,}5\,\text{g}$, joten $\bar{\rho} = \dfrac{270\,\text{g} + 393{,}5\,\text{g}}{150\,\text{cm}^3} = 4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$
-**Mallivastaus b):** Tulos on liian suuri. Keskiarvo kohtelee kumpaakin ainetta yhtä painavasti, mutta alumiinia on kaksinkertainen tilavuus. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
+**Mallivastaus b):** Tulos on liian suuri. Keskiarvossa kumpikin aine vaikuttaa tulokseen yhtä paljon, mutta alumiinin tilavuus on kaksinkertainen. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
 
 **Vastaus:** $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Vastauksessa on kolme merkitsevää numeroa kuten taulukon tiheyksissä $2{,}70\,\text{g/cm}^3$ ja $7{,}87\,\text{g/cm}^3$. Tilavuudet $100\,\text{cm}^3$ ja $50\,\text{cm}^3$ ovat tarkkoja arvoja. Ne eivät rajoita tarkkuutta.
 **Järkevyys:** Tulos on alumiinin ja raudan tiheyksien välissä. Se on lähempänä alumiinia, koska alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan. Kahden tiheyden tavallinen keskiarvo $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ olisi liian suuri.
@@ -165,7 +165,7 @@
 **Muunnokset:** Ei tarvita. Massa on grammoina ja tilavuus kuutiosenttimetreinä, kuten kysytty yksikkö $\text{g/cm}^3$.
 **Sijoitus:** $\rho = \dfrac{135\,\text{g} - 0\,\text{g}}{50{,}0\,\text{cm}^3 - 0\,\text{cm}^3} = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$
 **Vastaus:** $2{,}7\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmällä. Silmällä sovitus vaihtelee. Siksi noin $2{,}62\text{–}2{,}78\,\text{g/cm}^3$ on hyvä vastaus. Taulukossa alumiinin tiheys on $2{,}70\,\text{g/cm}^3$. Aine on siis alumiinia.
-**Järkevyys:** Suora pakotettiin kulkemaan origon kautta. Siksi tarkistetaan sen sijaan, että pisteet ovat suoran molemmin puolin. Niin ne ovat: kaksi pistettä on suoran alapuolella ja kolme yläpuolella. Tarkistus: $27{,}3\,\text{g} : 10{,}0\,\text{cm}^3 = 2{,}73\,\tfrac{\text{g}}{\text{cm}^3}$ ja $135{,}4\,\text{g} : 50{,}0\,\text{cm}^3 = 2{,}71\,\tfrac{\text{g}}{\text{cm}^3}$. Jokainen piste antaa lähes saman arvon.
+**Järkevyys:** Suora pakotettiin kulkemaan origon kautta. Siksi tarkistetaan toinen asia: pisteiden pitää olla suoran molemmin puolin. Niin ne ovat: kaksi pistettä on suoran alapuolella ja kolme yläpuolella. Tarkistus: $27{,}3\,\text{g} : 10{,}0\,\text{cm}^3 = 2{,}73\,\tfrac{\text{g}}{\text{cm}^3}$ ja $135{,}4\,\text{g} : 50{,}0\,\text{cm}^3 = 2{,}71\,\tfrac{\text{g}}{\text{cm}^3}$. Jokainen piste antaa lähes saman arvon.
 
 ## fy1-7-L2-06
 **Annettu:** taulukon mittauspisteet $(V;\ m_\text{yht})$: $(20{,}0\,\text{cm}^3;\ 103{,}6\,\text{g})$, $(40{,}0\,\text{cm}^3;\ 121{,}2\,\text{g})$, $(60{,}0\,\text{cm}^3;\ 140{,}5\,\text{g})$, $(80{,}0\,\text{cm}^3;\ 158{,}9\,\text{g})$ ja $(100{,}0\,\text{cm}^3;\ 176{,}8\,\text{g})$
@@ -194,7 +194,7 @@
 **Periaate:** Vedensiirtomenetelmässä tilavuus on lukemien erotus $V_2 - V_1$. Kupla syrjäyttää vettä kappaleen mukana. Siksi erotus sisältää sekä kappaleen että kuplan tilavuuden. Massa punnitaan erikseen, joten virhe tulee vain tilavuudesta.
 **Kaava:** $$\begin{aligned} V' &= V_2 - V_1 \\ V &= V' - V_\text{k} \\ \rho &= \dfrac{m}{V} \\ \rho' &= \dfrac{m}{V'} \\ p &= \dfrac{\rho' - \rho}{\rho} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** $1\,\text{ml} = 1\,\text{cm}^3$, joten $V' = 12{,}0\,\text{cm}^3$ ja $V_\text{k} = 2{,}0\,\text{cm}^3$.
-**Sijoitus:** $V' = 62{,}0\,\text{ml} - 50{,}0\,\text{ml} = 12{,}0\,\text{ml}$ ja $V = 12{,}0\,\text{cm}^3 - 2{,}0\,\text{cm}^3 = 10{,}0\,\text{cm}^3$. Todellinen tiheys on $\rho = \dfrac{113\,\text{g}}{10{,}0\,\text{cm}^3} = 11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ ja oppilaan tulos on $\rho' = \dfrac{113\,\text{g}}{12{,}0\,\text{cm}^3} = 9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Virhe on $\dfrac{9{,}42 - 11{,}3}{11{,}3} \cdot 100\,\% = -16{,}7\,\%$.
+**Sijoitus:** $V' = 62{,}0\,\text{ml} - 50{,}0\,\text{ml} = 12{,}0\,\text{ml}$ ja $V = 12{,}0\,\text{cm}^3 - 2{,}0\,\text{cm}^3 = 10{,}0\,\text{cm}^3$. Todellinen tiheys on $\rho = \dfrac{113\,\text{g}}{10{,}0\,\text{cm}^3} = 11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ ja oppilaan tulos on $\rho' = \dfrac{113\,\text{g}}{12{,}0\,\text{cm}^3} = 9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Virhe on $\dfrac{9{,}417 - 11{,}3}{11{,}3} \cdot 100\,\% = -16{,}7\,\%$.
 **Vastaus:** Todellinen tiheys on $11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$, kolme merkitsevää numeroa, koska massa ja lukemat on annettu kolmella numerolla.
 
 Oppilaan tulos $9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on noin $17\,\%$ liian pieni, koska mitattu tilavuus oli liian suuri. Todellinen tiheys sopii lyijylle ($11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$).
@@ -211,7 +211,7 @@ Kuplan voi poistaa napauttamalla kappaletta. Sen voi huomata katsomalla mittalas
 **Kaava:** $$\begin{aligned} V_\text{Cu} + V_\text{Al} &= V \\ \rho_\text{Cu} V_\text{Cu} + \rho_\text{Al} V_\text{Al} &= m \\ V_\text{Al} &= V - V_\text{Cu} \\ \rho_\text{Cu} V_\text{Cu} + \rho_\text{Al} (V - V_\text{Cu}) &= m \\ (\rho_\text{Cu} - \rho_\text{Al}) V_\text{Cu} &= m - \rho_\text{Al} V \\ V_\text{Cu} &= \dfrac{m - \rho_\text{Al} V}{\rho_\text{Cu} - \rho_\text{Al}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Massat ovat grammoina, tilavuudet kuutiosenttimetreinä ja tiheydet yksikössä $\text{g/cm}^3$.
 **Sijoitus:** $V_\text{Cu} = \dfrac{520\,\text{g} - 2{,}70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3}{8{,}96\,\tfrac{\text{g}}{\text{cm}^3} - 2{,}70\,\tfrac{\text{g}}{\text{cm}^3}} = \dfrac{250\,\text{g}}{6{,}26\,\tfrac{\text{g}}{\text{cm}^3}} = 39{,}9\,\text{cm}^3$
-**Vastaus:** $39{,}9\,\text{cm}^3$, kolme merkitsevää numeroa, koska taulukon tiheydet on annettu kolmella numerolla. Tilavuus $100\,\text{cm}^3$ ja massa $520\,\text{g}$ ovat tarkkoja arvoja. Ne eivät rajoita tarkkuutta. Alumiinin tilavuus on $$\begin{aligned} V_\text{Al} &= 100\,\text{cm}^3 - 39{,}9\,\text{cm}^3 \\ &= 60{,}1\,\text{cm}^3 \end{aligned}$$.
+**Vastaus:** $39{,}9\,\text{cm}^3$, kolme merkitsevää numeroa, koska taulukon tiheydet on annettu kolmella numerolla. Tilavuus $100\,\text{cm}^3$ ja massa $520\,\text{g}$ ovat tarkkoja arvoja. Ne eivät rajoita tarkkuutta. Alumiinin tilavuus on $$\begin{aligned} V_\text{Al} &= 100\,\text{cm}^3 - 39{,}9\,\text{cm}^3 \\ &= 60{,}1\,\text{cm}^3 \end{aligned}$$. Myös $40\,\text{cm}^3$ hyväksytään. Jos $520\,\text{g}$ luetaan mittausarvoksi, siinä on kaksi merkitsevää numeroa. Silloin vastaus pyöristetään kahteen numeroon.
 **Järkevyys:** Jos kappale olisi pelkkää alumiinia, sen massa olisi $270\,\text{g}$.
 
 Jos se olisi pelkkää kuparia, massa olisi $896\,\text{g}$.
@@ -311,7 +311,7 @@ Ero johtuu mallista, ei laskuvirheestä.
 
 Malli olettaa, että planeetta on pallo.
 
-Saturnus pyörähtää akselinsa ympäri noin $11$ tunnissa. Nopeasti pyörivä kaasupallo on litistynyt eli vähän lytyssä.
+Saturnus pyörähtää akselinsa ympäri noin $11$ tunnissa. Nopeasti pyörivä kaasupallo on litistynyt eli litteämpi kuin pallo.
 
 Navalta navalle se on selvästi kapeampi kuin päiväntasaajalta. Päiväntasaajan halkaisijasta laskettu pallo on siksi liian suuri, ja kun tilavuus on liian suuri, laskettu tiheys jää liian pieneksi.
 

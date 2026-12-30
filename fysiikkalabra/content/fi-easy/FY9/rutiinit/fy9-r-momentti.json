@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Voiman momentti",
+ "variantit": {
+  "mm-nm": {
+   "tilanne": {
+    "jakoavain": "Mutteria kierretään avaimella. Voima työntää kohtisuoraan (suorassa kulmassa) avaimen vartta vastaan. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{m}$.",
+    "ovi": "Ovea työnnetään suoraan sen pintaa kohti. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{m}$.",
+    "poljin": "Pyöräilijä painaa poljinta suorassa kulmassa poljinvarteen. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Laske voiman momentti akselin suhteen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $r={{r}}\\,\\text{m}$. Kysytty: voiman momentti $M$.",
+    "**Periaate.** Voiman momentti kertoo, kuinka voimakkaasti voima kiertää kappaletta. Se on voima kerrottuna voiman varrella. Varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta (suorasta, jota pitkin voima vaikuttaa).",
+    "**Kaava.** $M=Fr$",
+    "**Muunnokset.** Ei tarvita: voima on newtoneina ja varsi metreinä.",
+    "**Laskeminen.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\,\\text{m}$",
+    "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx{{F}}\\,\\text{N}$."
+   ]
+  },
+  "mm-cm": {
+   "tilanne": {
+    "jakoavain": "Pulttia kiristetään avaimella. Voima työntää suorassa kulmassa avaimen vartta. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{cm}$.",
+    "kahva": "Ovenkahvaa painetaan alaspäin suorassa kulmassa kahvaan. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{cm}$.",
+    "hana": "Vesihanan vipua vedetään suorassa kulmassa vipuun. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske voiman momentti akselin suhteen. Anna vastaus yksikössä $\\text{Nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $r={{r}}\\,\\text{cm}$. Kysytty: voiman momentti $M$.",
+    "**Periaate.** Voiman momentti kertoo, kuinka voimakkaasti voima kiertää kappaletta. Se on voima kerrottuna voiman varrella. Varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta (suorasta, jota pitkin voima vaikuttaa).",
+    "**Kaava.** $M=Fr$",
+    "**Muunnokset.** Muunna varsi metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\cdot0{,}01\\,\\text{m}$",
+    "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{F}}\\,\\text{N}}\\approx{{r}}\\cdot0{,}01\\,\\text{m}$."
+   ]
+  },
+  "mm-massa": {
+   "tilanne": {
+    "lauta": "Lapsen massa on ${{m}}\\,\\text{kg}$. Hän istuu keinulaudalla. Etäisyys tukipisteeseen on ${{r}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "amparimuuri": "Ämpärin ja sen sisällön massa on ${{m}}\\,\\text{kg}$. Se riippuu vaakasuorasta tangosta. Etäisyys tangon kiinnityskohtaan on ${{r}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kyltti": "Kyltin massa on ${{m}}\\,\\text{kg}$. Se riippuu vaakasuorasta tangosta. Etäisyys seinään on ${{r}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Kuinka suuri on painovoiman momentti tukipisteen suhteen?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $r={{r}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: voiman momentti $M$.",
+    "**Periaate.** Voiman momentti kertoo, kuinka voimakkaasti voima kiertää kappaletta. Se on voima kerrottuna voiman varrella. Varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta (suorasta, jota pitkin voima vaikuttaa).",
+    "**Kaava.** $M=Fr$",
+    "**Muunnokset.** Massasta saadaan voima: paino on $G=mg$.",
+    "**Laskeminen.** $M=mgr={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}$",
+    "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."
+   ]
+  }
+ },
+ "virheet": {
+  "mm-nm-jako": "Älä jaa voimaa varrella. Momentti on voima kertaa varsi.",
+  "mm-nm-kaanteinen": "Momentti ei synny jakolaskusta. Kerro voima ja varsi.",
+  "mm-cm-ei-cm": "Varsi on vielä senttimetreinä. Muunna se: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "mm-cm-jako": "Älä jaa voimaa varrella. Momentti on voima kertaa varsi.",
+  "mm-massa-ilman-g": "Massa ei ole voima. Laske ensin paino $mg$.",
+  "mm-massa-ilman-r": "Varsi puuttuu. Kerro voima varrella."
+ }
+}

@@ -1,5 +1,5 @@
 ## fy8-16-L1-01
-**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 492{,}4\,\text{nm}$
+**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 511{,}0\,\text{nm}$
 
 **Kysytty:** punasiirtymä $z$. Se on pelkkä luku ilman yksikköä.
 
@@ -9,11 +9,11 @@
 
 **Muunnokset:** Niitä ei tarvita. Molemmat aallonpituudet ovat nanometreinä, ja yksikkö supistuu pois.
 
-**Sijoitus:** $z = \dfrac{492{,}4\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{6{,}3\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}01296$
+**Sijoitus:** $z = \dfrac{511{,}0\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{24{,}9\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}05122$
 
-**Vastaus:** $0{,}013$. Vastauksessa on kaksi merkitsevää numeroa, koska aallonpituuksien erotus $6{,}3\,\text{nm}$ on annettu kahdella merkitsevällä numerolla.
+**Vastaus:** $0{,}0512$. Vastauksessa on kolme merkitsevää numeroa, koska aallonpituuksien erotuksessa $24{,}9\,\text{nm}$ on kolme merkitsevää numeroa.
 
-**Järkevyys:** Viiva siirtyi noin $6\,\text{nm}$. Se on hieman yli prosentin aallonpituudesta, joten $z \approx 0{,}01$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
+**Järkevyys:** Viiva siirtyi noin $25\,\text{nm}$. Se on noin viisi prosenttia aallonpituudesta, joten $z \approx 0{,}05$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
 
 ## fy8-16-L1-02
 **Annettu:** punasiirtymä $z = 0{,}0250$ ja valon nopeus $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
@@ -250,12 +250,12 @@ $$
 
 **Sijoitus:** $m_\text{alku} - m_\text{loppu} = 3 \cdot 4{,}002603\,\text{u} - 12{,}000000\,\text{u} = 12{,}007809\,\text{u} - 12{,}000000\,\text{u} = 0{,}007809\,\text{u}$, joten $Q = 0{,}007809 \cdot 931{,}5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 = 7{,}2741\,\text{MeV}$
 
-**Vastaus:** $7{,}274\,\text{MeV}$. Vastauksessa on neljä merkitsevää numeroa, koska massojen erotus $0{,}007809\,\text{u}$ ja muuntoluku $931{,}5\,\tfrac{\text{MeV}}{c^2}$ on annettu neljällä merkitsevällä numerolla.
+**Vastaus:** $7{,}27\,\text{MeV}$. Kolme merkitsevää numeroa riittää.
 
-**Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa. Näin pitää olla fuusiossa sidosenergiakäyrän huipun vasemmalla puolella. Nukleonia kohti energiaa vapautuu $7{,}274\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$. Se vastaa käyrän nousua helium-4:n arvosta $7{,}07\,\text{MeV}$ hiili-12:n arvoon $7{,}68\,\text{MeV}$.
+**Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa. Näin pitää olla fuusiossa sidosenergiakäyrän huipun vasemmalla puolella. Nukleonia kohti energiaa vapautuu $7{,}27\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$. Se vastaa käyrän nousua helium-4:n arvosta $7{,}07\,\text{MeV}$ hiili-12:n arvoon $7{,}68\,\text{MeV}$.
 
 ## fy8-16-L3-03
-**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$, laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
+**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$, laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$, $H_0 = 70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
 
 **Kysytty:** galaksin etäisyys $d$ megaparsekeina
 
@@ -275,9 +275,9 @@ $$
 
 **Muunnokset:** Niitä ei tarvita. Nanometrit ja kilometrit sekunnissa supistuvat pois.
 
-**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
+**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
 
-**Vastaus:** $1{,}3 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska Hubblen vakio $70\,\tfrac{\text{km/s}}{\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla.
+**Vastaus:** $1{,}30 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kolme merkitsevää numeroa, koska Hubblen vakiossa $70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja siirtymässä $19{,}9\,\text{nm}$ on kolme merkitsevää numeroa.
 
 **Järkevyys:** Siirtymät $13{,}2\,\text{nm}$, $14{,}8\,\text{nm}$ ja $19{,}9\,\text{nm}$ eivät ole yhtä suuria. Kukin niistä on kuitenkin $3{,}0\,\%$ viivan omasta aallonpituudesta, kuten punasiirtymässä pitää olla. Arvio: $$
 \begin{aligned}
@@ -413,7 +413,7 @@ Järkevyys: galaksin B viiva on siirtynyt noin $3\,\%$ ja galaksin A viiva noin 
 
 **Kysytty:** a) nopeuksien suhteelliset muutokset välillä $10$–$30\,\text{kpc}$; b) suhde $\tfrac{v_\text{hav}}{v_\text{näk}}$ etäisyydellä $30\,\text{kpc}$; c) tulkinta massasta ja pimeästä aineesta
 
-**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä. Ulommas tuleva massa ei enää kasva, mutta etäisyys kasvaa. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta. Se vaikuttaa tähtiin painovoimallaan.
+**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä. Ulompana radan sisään jäävä massa ei enää kasva, mutta etäisyys kasvaa. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta. Se vaikuttaa tähtiin painovoimallaan.
 
 **Kaava:** Suhteellinen muutos on $\dfrac{v_{30} - v_{10}}{v_{10}} \cdot 100\,\%$, ja nopeuksien suhde on $q = \dfrac{v_\text{hav}}{v_\text{näk}}$
 
@@ -481,12 +481,12 @@ $$
 **Muunnokset:** Ei tarvita: nanometrit supistuvat punasiirtymästä, ja nopeus on kilometreinä sekunnissa ja $H_0$ yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$, joten etäisyys tulee megaparsekeina.
 
 **Sijoitus:**
-a) $z = \dfrac{449{,}3\,\text{nm} - 434{,}0\,\text{nm}}{434{,}0\,\text{nm}} = \dfrac{15{,}3\,\text{nm}}{434{,}0\,\text{nm}} = 0{,}03525$
-a) $v = c\,z = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}03525 = 10\,569\,\text{km/s}$
+a) $z = \dfrac{449{,}3\,\text{nm} - 434{,}0\,\text{nm}}{434{,}0\,\text{nm}} = \dfrac{15{,}3\,\text{nm}}{434{,}0\,\text{nm}} = 0{,}035253$
+$v = c\,z = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}035253 = 10\,569\,\text{km/s}$
 b) $H_0 = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 c) $d = \dfrac{v}{H_0} = \dfrac{10\,569\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 146{,}8\,\text{Mpc}$
 
-**Vastaus:** $1{,}47 \cdot 10^{2}\,\text{Mpc}$ eli noin $147\,\text{Mpc}$, kolme merkitsevää numeroa kuten aallonpituuksissa $434{,}0\,\text{nm}$ ja $449{,}3\,\text{nm}$. Samalla $z = 0{,}0353$, $v = 1{,}06 \cdot 10^{4}\,\text{km/s}$ ja $H_0 = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Vastaus:** $1{,}47 \cdot 10^{2}\,\text{Mpc}$ eli noin $147\,\text{Mpc}$, kolme merkitsevää numeroa kuten aallonpituuksien erotuksessa $15{,}3\,\text{nm}$. Samalla $z = 0{,}0353$, $v = 1{,}06 \cdot 10^{4}\,\text{km/s}$ ja $H_0 = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 **Järkevyys:** Punasiirtymä $0{,}035$ on alle $0{,}1$, joten yhtälö $v = c\,z$ pätee. Nopeus $10\,569\,\text{km/s}$ on noin $3{,}5\,\%$ valon nopeudesta. Etäisyys $147\,\text{Mpc}$ on kuvan pisteiden $120\,\text{Mpc}$ ja $160\,\text{Mpc}$ välissä, ja niiden nopeudet $8300\,\text{km/s}$ ja $11\,900\,\text{km/s}$ ovat nopeuden $10\,569\,\text{km/s}$ molemmin puolin. Tarkistus kertomalla: $72{,}0 \cdot 146{,}8 = 10\,570\,\text{km/s}$.
 
@@ -512,7 +512,7 @@ $$
 **Sijoitus:**
 a) $H_0 = \dfrac{18\,000\,\text{km/s}}{250\,\text{Mpc}} = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 b) $v = 0{,}10 \cdot 2{,}998 \cdot 10^{5}\,\text{km/s} = 2{,}998 \cdot 10^{4}\,\text{km/s}$
-b) $d = \dfrac{v}{H_0} = \dfrac{2{,}998 \cdot 10^{4}\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416{,}4\,\text{Mpc}$
+$d = \dfrac{v}{H_0} = \dfrac{2{,}998 \cdot 10^{4}\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416{,}4\,\text{Mpc}$
 
 **Vastaus:** b) $4{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $416\,\text{Mpc}$; a) $72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$. Kaksi merkitsevää numeroa b)-kohdassa, koska nopeus $0{,}10\,c$ on annettu kahdella numerolla; $H_0$ saadaan ruudukon pisteestä kolmella numerolla.
 c) Arvio on epävarma, koska pisteet ulottuvat vain noin $285\,\text{Mpc}$:iin ja arvio on noin $1{,}5$-kertainen siihen verrattuna. Jatkaminen olettaa verrannollisuuden pätevän myös kuvan ulkopuolella, mitä pisteet eivät osoita.

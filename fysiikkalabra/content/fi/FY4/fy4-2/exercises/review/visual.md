@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 29d577a00a4f375b
+CONTENT-HASH: 97697cfee2d20008
 
 ## Blocking
-
+(none)
 
 ## Polish
-- [Minor] fy4-2-L1-10 vaihtoehdon $10^{2}\,\text{m}$ palaute — "ei $70\,\text{m}$" lukee hieman kömpelösti; harkitse "eikä $70\,\text{m}$".
+- [Minor] solutions.md L1-10: the chapter name in "ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet" runs into the sentence; italicise it.
+- [Minor] solutions.md L3-04 Periaate (untouched): "kun nopeus oletetaan muuttuvan tasaisesti" → "kun nopeuden oletetaan muuttuvan tasaisesti".
 
 ## Checked
-- Delta (numbers, wording): fy4-2-L1-10 vaihtoehdon palaute lähteestä ja avoin ratkaisu kuvasta fy4-2-open-exercises-1280-8 (1280 px): aiempi Järkevyys-huomautus korjattu, kaavat ja yksiköt LaTeXina, ei leikkautumista; ei kuvia.
+- Own 390 px captures from preview/ (built after the edit), solutions opened: L2-05 (changed Järkevyys) and L1-10 (changed Tarkempi lasku), whole cards.
+- Packet 1280 capture open-exercises-L2-1280-5 for layout. No clipping, KaTeX errors or overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

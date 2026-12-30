@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 272905bb6f97da37
-SCOPE: delta added-exercise from 525d746e2d9a472a base 7c23a78e2fbb
+CONTENT-HASH: d19e1e0875216a81
 
 ## Blocking
 None.
@@ -9,9 +8,8 @@ None.
 None.
 
 ## Checked
-- L1-10: static friction F = μ0·mg with given μ0 suits level 1; no repeat of L1-07 or the core tasks.
-- Answer 10^3 N (490 N, factor 4,9 > 3) correct; the feedbacks check (14 N, 50, 4,8·10^3 N).
-- Distractors are real slips (ice coefficient, mass instead of weight, g twice); feedback explains the principle.
-- Solution staged, with ± range of μ0 and a lived comparison (≈ 50 kg weight).
-- The wording "vähintään" correctly signals the maximum static friction.
-- Finnish correct.
+- "lähtee levosta" and "päästetään levosta" are correct Finnish and read clearly in L2-01, L2-04 and L3-05.
+- L2-06 graph reading agrees with the data: linear to 2,0 s, peak 3,3 N at 2,5 s.
+- L3-04: the x-axis now matches the diagram (down the slope), and the signs lead step by step to a = g(mu cos a - sin a).
+- The shortened rounding reason and the order-of-magnitude note can be followed.
+- Delta only; no captures opened.

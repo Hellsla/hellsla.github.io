@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "nimi": "Lämpöarvo ja energia",
+ "variantit": {
+  "energia": {
+   "tilanne": {
+    "takka": "Takassa poltetaan ${{m}}\\,\\text{kg}$ kuivaa polttopuuta.",
+    "pelletti": "Lämmityskattilassa poltetaan ${{m}}\\,\\text{kg}$ puupellettiä (puristettua puuta).",
+    "auto": "Auton moottorissa palaa ${{m}}\\,\\text{kg}$ dieseliä.",
+    "ahjo": "Sepän ahjossa (tulisijassa) poltetaan ${{m}}\\,\\text{kg}$ kivihiiltä."
+   },
+   "kysymys": "Kuinka paljon energiaa vapautuu? Anna vastaus megajouleina.",
+   "kuva_alt": "Pylväskaavio polttoaineiden lämpöarvoista (MJ/kg): maakaasu 48, bensiini 43, diesel 43, kivihiili 26, puupelletti 17, polttopuu 15 ja turve 10.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$ ja lämpöarvo kuvasta. Kysytty: vapautuva energia $E$ megajouleina.",
+    "**Periaate.** Lämpöarvo $H$ kertoo, kuinka paljon energiaa vapautuu, kun yksi kilogramma polttoainetta palaa. Luku luetaan kuvasta.",
+    "**Kaava.** $E=Hm$",
+    "**Muunnokset.** Kuvasta $H={{H}}\\,\\text{MJ/kg}$. Massa on kilogrammoina, joten muunnoksia ei tarvita.",
+    "**Laskeminen.** $E=Hm={{H}}\\,\\text{MJ/kg}\\cdot{{m}}\\,\\text{kg}$",
+    "**Vastaus.** $E\\approx{{a}}\\,\\text{MJ}$. Massassa ja lämpöarvossa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa).",
+    "**Onko järkevä?** Yhdestä kilogrammasta vapautuu ${{H}}\\,\\text{MJ}$. Polttoainetta on vähintään $1\\,\\text{kg}$, joten energiaa vapautuu vähintään ${{H}}\\,\\text{MJ}$."
+   ]
+  },
+  "massa": {
+   "tilanne": {
+    "takka": "Takassa poltetaan kuivaa polttopuuta. Puusta vapautuu ${{E}}\\,\\text{MJ}$ energiaa.",
+    "pelletti": "Lämmityskattilassa poltetaan puupellettiä (puristettua puuta). Siitä vapautuu ${{E}}\\,\\text{MJ}$ energiaa.",
+    "auto": "Auton moottorissa poltetaan dieseliä. Siitä vapautuu ${{E}}\\,\\text{MJ}$ energiaa.",
+    "ahjo": "Sepän ahjossa (tulisijassa) poltetaan kivihiiltä. Siitä vapautuu ${{E}}\\,\\text{MJ}$ energiaa."
+   },
+   "kysymys": "Kuinka paljon polttoainetta palaa? Anna vastaus kilogrammoina.",
+   "kuva_alt": "Pylväskaavio polttoaineiden lämpöarvoista (MJ/kg): maakaasu 48, bensiini 43, diesel 43, kivihiili 26, puupelletti 17, polttopuu 15 ja turve 10.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{MJ}$ ja lämpöarvo kuvasta. Kysytty: polttoaineen massa $m$ kilogrammoina.",
+    "**Periaate.** Lämpöarvo $H$ kertoo, kuinka paljon energiaa vapautuu, kun yksi kilogramma polttoainetta palaa. Luku luetaan kuvasta.",
+    "**Kaava.** $E=Hm\\ \\Rightarrow\\ m=\\dfrac{E}{H}$",
+    "**Muunnokset.** Kuvasta $H={{H}}\\,\\text{MJ/kg}$. Energia on megajouleina, joten muunnoksia ei tarvita.",
+    "**Laskeminen.** $m=\\dfrac{E}{H}=\\dfrac{ {{E}}\\,\\text{MJ} }{ {{H}}\\,\\text{MJ/kg} }$",
+    "**Vastaus.** $m\\approx{{a}}\\,\\text{kg}$. Energiassa ja lämpöarvossa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa).",
+    "**Onko järkevä?** Tarkista: tulo $Hm$ on noin ${{E}}\\,\\text{MJ}$. Massa on alle $10\\,\\text{kg}$."
+   ]
+  }
+ },
+ "virheet": {
+  "energia-jaettu": "Jaoit lämpöarvon massalla. Lämpöarvo on energia yhtä kilogrammaa kohti, joten se kerrotaan massalla: $E=Hm$.",
+  "massa-kerrottu": "Kerroit energian lämpöarvolla. Massa on energia jaettuna lämpöarvolla: $m=E/H$.",
+  "massa-nurin": "Jako on väärin päin. Jaa energia lämpöarvolla: $m=E/H$."
+ }
+}

@@ -20,5 +20,11 @@
     "ylipaine"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-paino": "An object at rest on a level surface presses on it with its weight $G = mg$.",
+    "card:fy1-tiheys": "Density is $\\rho = m/V$, so the mass is $m = \\rho V$.",
+    "card:fy3-kaasun-paine": "Gas pressure comes from particles colliding with a surface.",
+    "card:fy1-kulmakerroin": "In a line equation the slope tells the change per unit of depth."
+  }
 }

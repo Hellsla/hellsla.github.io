@@ -6,7 +6,10 @@
       "text": "A lawn mower is running next to the wall of a house. The area of an open window opening is $1.5\\,\\text{m}^2$, and a sound power of $3.0\\,\\text{mW}$ passes through the opening into the room. What is the intensity of the sound at the window opening? Assume that the power is spread evenly over the whole opening. Give the answer in $\\text{W/m}^2$.",
       "answer": 0.002,
       "unit": "W/m²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.0045, "feedback": "Intensity is power per area. Check your operation with the units."}
+      ]
     },
     {
       "id": "fy5-15-L1-02",
@@ -15,7 +18,11 @@
       "text": "The intensity of the sound of a vacuum cleaner at the ear of the user is $3.2 \\cdot 10^{-5}\\,\\text{W/m}^2$. What is the sound intensity level? Give the answer in decibels.",
       "answer": 75,
       "unit": "dB",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {"value": 150.1, "feedback": "Check the formula for the intensity level: which logarithm and which factor does it use?"},
+        {"value": 172.8, "feedback": "Check the formula for the intensity level: which logarithm and which factor does it use?"}
+      ]
     },
     {
       "id": "fy5-15-L1-03",
@@ -31,7 +38,11 @@
       "text": "The emergency siren of a rescue service produces a sound power of $2.0\\,\\text{W}$. What is the intensity of the sound at a distance of $25\\,\\text{m}$ from the siren when the sound spreads evenly in all directions and is not reflected? Give the answer in $\\text{W/m}^2$.",
       "answer": 0.00025,
       "unit": "W/m²",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0032, "feedback": "The sound spreads in all directions. What is the area of the surface the power is spread over?"},
+        {"value": 0.001019, "feedback": "The sound spreads in all directions. What is the area of the surface the power is spread over?"}
+      ]
     },
     {
       "id": "fy5-15-L1-05",
@@ -39,7 +50,10 @@
       "text": "The intensity of a sound increases a hundredfold. By how many decibels does the sound intensity level increase?",
       "answer": 20,
       "unit": "dB",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "The decibel scale is logarithmic: the level does not grow in the same proportion as the intensity."}
+      ]
     },
     {
       "id": "fy5-15-L1-06",
@@ -119,7 +133,10 @@
       "figure": "fy5-15/kuvaaja-tehtava",
       "answer": 2.5e-05,
       "unit": "W/m²",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0001, "feedback": "Check which distance you read from the figure."}
+      ]
     }
   ],
   "level2": [
@@ -130,7 +147,11 @@
       "text": "A portable loudspeaker produces a sound power of $0.050\\,\\text{W}$. What is the sound intensity level at a distance of $3.0\\,\\text{m}$ from the loudspeaker when the sound spreads evenly in all directions and is not reflected? Give the answer in decibels.",
       "answer": 86,
       "unit": "dB",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {"value": 97.45, "feedback": "The sound spreads in all directions. What is the area of the surface the power is spread over?"},
+        {"value": 92.48, "feedback": "The sound spreads in all directions. What is the area of the surface the power is spread over?"}
+      ]
     },
     {
       "id": "fy5-15-L2-02",
@@ -138,7 +159,11 @@
       "text": "A lawn mower and a leaf blower are running in the yard at the same time. At the meter the lawn mower alone produces $85\\,\\text{dB}$ and the leaf blower alone $88\\,\\text{dB}$. By how many decibels is the combined level greater than the level of the leaf blower alone?",
       "answer": 1.8,
       "unit": "dB",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 85, "feedback": "Decibels do not add directly. Add the intensities."},
+        {"value": 3, "feedback": "Three decibels results only when the sources are equally strong. These are not."}
+      ]
     },
     {
       "id": "fy5-15-L2-03",
@@ -146,7 +171,11 @@
       "text": "At $3.0\\,\\text{m}$ in front of a loudspeaker a meter reads $85\\,\\text{dB}$. What does the meter read at $12\\,\\text{m}$ from the same loudspeaker when the sound spreads evenly in all directions and is not reflected? Give the answer in decibels.",
       "answer": 73,
       "unit": "dB",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {"value": 78.98, "feedback": "How does the intensity depend on distance when sound spreads over a sphere?"},
+        {"value": 21.25, "feedback": "The decibel value does not fall in proportion to the distance. Work with intensity."}
+      ]
     },
     {
       "id": "fy5-15-L2-04",
@@ -154,7 +183,11 @@
       "text": "At a construction site one concrete saw produces $85\\,\\text{dB}$ at the meter. When more identical saws are brought to the site at the same distance from the meter, the level rises to $91\\,\\text{dB}$. How many saws are running at the same time now?",
       "answer": 4,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "The level difference is not the number of saws. What does the difference tell about the ratio of intensities?"},
+        {"value": 2, "feedback": "The level difference does not directly give the number of saws. Find the intensity ratio from the level difference and check the factors."}
+      ]
     },
     {
       "id": "fy5-15-L2-05",
@@ -315,12 +348,15 @@
       "figure": "fy5-15/kuvaaja-tehtava",
       "answer": 5.0,
       "unit": "mW",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 1.257, "feedback": "The sound spreads in all directions. What is the area of the surface the power is spread over?"}
+      ]
     },
     {
       "id": "fy5-15-L2-10",
       "level": 2,
-      "text": "A point-like speaker radiates sound evenly in all directions, and the sound is neither reflected nor absorbed. The speaker's sound power is $1.0\\,\\text{mW}$, and a listener is about $10\\,\\text{m}$ away from it. First estimate in your head the order of magnitude of the intensity at the listener.",
+      "text": "A point-like loudspeaker radiates sound evenly in all directions, and the sound is neither reflected nor absorbed. The loudspeaker's sound power is $1.0\\,\\text{mW}$, and a listener is about $10\\,\\text{m}$ away from it. First estimate in your head the order of magnitude of the intensity at the listener.",
       "kind": [
         "model",
         "reasoning"
@@ -331,11 +367,11 @@
       "choices": [
         {
           "text": "$10^{-10}\\,\\text{W/m}^2$",
-          "feedback": "This comes from substituting the distance in centimetres ($r = 1000$) while giving the result in $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. The area of an intensity is in square metres, so the distance is substituted in metres."
+          "feedback": "This comes from substituting the distance in centimetres ($r = 1000$) while giving the result in $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. The area in the formula for intensity is in square metres, so the distance is substituted in metres."
         },
         {
           "text": "$10^{-6}\\,\\text{W/m}^2$",
-          "feedback": "Correct: the area of the sphere is $4\\pi r^2 \\approx 10^{3}\\,\\text{m}^2$ when $r = 10\\,\\text{m}$. Intensity is power per area, so it is about $10^{-6}\\,\\text{W/m}^2$.",
+          "feedback": "Correct: the area of the sphere is $4\\pi r^2 \\approx 10^{3}\\,\\text{m}^2$ when $r = 10\\,\\text{m}$. Intensity is power per area, about $8 \\cdot 10^{-7}\\,\\text{W/m}^2$. The coefficient $8$ is over $3$, so the order of magnitude is $10^{-6}\\,\\text{W/m}^2$.",
           "correct": true
         },
         {
@@ -373,10 +409,10 @@
     {
       "id": "fy5-15-L3-01",
       "level": 3,
-      "text": "There are $12\\,000$ spectators in an ice hall.\n\nWhen one spectator shouts, the voice produces an average level of $42\\,\\text{dB}$ at the centre of the rink. At the same time the public address system of the hall is playing, and alone it produces a level of $80\\,\\text{dB}$ at the centre of the rink.\n\nWhat is the sound intensity level at the centre of the rink when all the spectators shout at once and the public address system is playing? Assume that every shout produces the same intensity at the centre of the rink and that all the sound sources are independent of each other. Give the answer in decibels.",
-      "answer": 85,
+      "text": "There are $12\\,000$ spectators in an ice hall.\n\nWhen one spectator shouts, the voice produces an average level of $42.0\\,\\text{dB}$ at the centre of the rink. At the same time the public address system of the hall is playing, and alone it produces a level of $80.0\\,\\text{dB}$ at the centre of the rink.\n\nThe public address system is playing. By how many decibels does the sound intensity level at the centre of the rink rise when all the spectators start shouting at once? Assume that every shout produces the same intensity at the centre of the rink and that all the sound sources are independent of each other. Give the answer to one decimal place.",
+      "answer": 4.63,
       "unit": "dB",
-      "tolerance": 0.01
+      "tolerance": 0.02
     },
     {
       "id": "fy5-15-L3-02",
@@ -384,7 +420,10 @@
       "text": "The whine of a mosquito has a level of $30\\,\\text{dB}$ at a distance of $0.50\\,\\text{m}$ from the mosquito. From how far away could the whine in principle be heard, that is, at what distance does its level fall to the threshold of hearing? Assume that the mosquito is a point source, the sound spreads evenly in all directions without being reflected or absorbed, and it is completely quiet all around. Give the answer in metres.",
       "answer": 16,
       "unit": "m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 500, "feedback": "Intensity falls with the square of the distance. Check how the distance is solved from the level difference."}
+      ]
     },
     {
       "id": "fy5-15-L3-03",

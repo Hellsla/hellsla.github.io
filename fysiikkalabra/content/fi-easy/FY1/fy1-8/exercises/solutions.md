@@ -35,7 +35,7 @@
 **Kaava:** $$\begin{aligned} \Delta x &= \dfrac{x_\text{max} - x_\text{min}}{2} \end{aligned}$$
 **Muunnokset:** Kaikki pituudet ovat senttimetreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta x = \dfrac{24{,}4\,\text{cm} - 24{,}0\,\text{cm}}{2} = \dfrac{0{,}4\,\text{cm}}{2} = 0{,}2\,\text{cm}$
-**Vastaus:** $0{,}2\,\text{cm}$, yksi merkitsevä numero, koska epävarmuus ilmoitetaan yhdellä numerolla.
+**Vastaus:** $0{,}2\,\text{cm}$, yksi merkitsevä numero (kaksi, jos ensimmäinen numero on 1), koska epävarmuus ilmoitetaan yhdellä numerolla.
 **Järkevyys:** Epävarmuus on kaksi millimetriä. Se sopii viivoittimella tehtyyn mittaukseen, jossa pienin asteikkoväli on millimetri. Mittausten suurin poikkeama keskiarvosta $24{,}2\,\text{cm}$ on $0{,}2\,\text{cm}$.
 
 ## fy1-8-L1-05
@@ -55,7 +55,7 @@
 **Kaava:** $$\begin{aligned} \bar{t} &= \dfrac{\sum t_i}{5} \\ \Delta t &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ \varepsilon &= \dfrac{\Delta t}{\bar{t}} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita. Osamäärä kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\bar{t} = \dfrac{40{,}0\,\text{s}}{5} = 8{,}0\,\text{s}$ ja $\Delta t = \dfrac{8{,}2\,\text{s} - 7{,}8\,\text{s}}{2} = 0{,}2\,\text{s}$, joten $\varepsilon = \dfrac{0{,}2\,\text{s}}{8{,}0\,\text{s}} = 0{,}025 = 2{,}5\,\%$
-**Vastaus:** $2{,}5\,\%$ (laskimen arvo). Epävarmuus $0{,}2\,\text{s}$ on karkea arvio yhdellä numerolla. Siksi raportissa riittää pyöristää suhteellinen epävarmuus yhteen merkitsevään numeroon, noin $3\,\%$. Vastauskenttä hyväksyy kummankin.
+**Vastaus:** $2{,}5\,\%$ (laskimen arvo). Epävarmuus $0{,}2\,\text{s}$ on karkea arvio yhdellä numerolla. Siksi raportissa riittää pyöristää suhteellinen epävarmuus yhteen merkitsevään numeroon, noin $3\,\%$.
 **Järkevyys:** Kahdeksan sekuntia on 40 kertaa epävarmuus $0{,}2\,\text{s}$, joten osuus on noin $\tfrac{1}{40} = 2{,}5\,\%$. Se on pienempi kuin $4{,}0\,\text{s}$:n mittauksen $5{,}0\,\%$. Näin pitkällä ajalla kuuluukin olla.
 
 ## fy1-8-L2-02
@@ -69,14 +69,14 @@
 **Järkevyys:** Kahden sekunnin mittauksessa ajanoton epävarmuus $0{,}20\,\text{s}$ on kymmenesosa kokonaisajasta. Tulos on kaksinkertainen esimerkiksi $5\,\%$:n rajaan verrattuna. Siksi lyhyt matka on huono valinta.
 
 ## fy1-8-L2-03
-**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 90\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 342\,\text{cm})$
+**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 110\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 362\,\text{cm})$
 **Kysytty:** nopeus $v$ yksikössä $\text{m/s}$
 **Periaate:** Liike on tasaista, joten matka muuttuu ajan mukana tasaisesti. Nopeus on matkan muutoksen ja ajan muutoksen suhde. Se on sama asia kuin kulmakerroin kahden pisteen välillä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
-**Muunnokset:** Muutetaan matkat metreiksi: $90\,\text{cm} = 0{,}90\,\text{m}$ ja $342\,\text{cm} = 3{,}42\,\text{m}$.
-**Sijoitus:** $v = \dfrac{3{,}42\,\text{m} - 0{,}90\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
+**Muunnokset:** Muutetaan matkat metreiksi: $110\,\text{cm} = 1{,}10\,\text{m}$ ja $362\,\text{cm} = 3{,}62\,\text{m}$.
+**Sijoitus:** $v = \dfrac{3{,}62\,\text{m} - 1{,}10\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
 **Vastaus:** $0{,}42\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikojen erotus $6{,}0\,\text{s}$ on annettu kahdella numerolla.
-**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$, ja matka on kasvanut vajaat kolme metriä. Siksi nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 0{,}90\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} \approx 0{,}06\,\text{m}$. Suora kulkee siis lähes origon kautta.
+**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$, ja matka on kasvanut vajaat kolme metriä. Siksi nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 1{,}10\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} = 0{,}26\,\text{m}$. Suora ei siis kulje origon kautta. Siksi nopeutta ei saa laskea suhteesta $s_2 : t_2$.
 
 ## fy1-8-L2-04
 **Annettu:** hypoteesin ennustama nopeus $v_\text{enn} = 0{,}500\,\text{m/s}$, mitattu nopeus $v_\text{mit} = 0{,}420\,\text{m/s}$
@@ -95,7 +95,7 @@
 **Kaava:** $$\begin{aligned} v &= \dfrac{v_\text{max} + v_\text{min}}{2} \\ \Delta v &= \dfrac{v_\text{max} - v_\text{min}}{2} \end{aligned}$$
 **Muunnokset:** Kulmakertoimet ovat jo samassa yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta v = \dfrac{0{,}463\,\text{m/s} - 0{,}397\,\text{m/s}}{2} = \dfrac{0{,}066\,\text{m/s}}{2} = 0{,}033\,\text{m/s}$
-**Vastaus:** $0{,}033\,\text{m/s}$ (laskettu arvo). Erotus $0{,}066\,\text{m/s}$ on kahden numeron luku. Ilmoitettu epävarmuus pyöristetään yhteen merkitsevään numeroon, joten nopeus on $v = 0{,}43\,\text{m/s} \pm 0{,}03\,\text{m/s}$. Vastauskenttä hyväksyy kummankin.
+**Vastaus:** $0{,}033\,\text{m/s}$ (laskettu arvo). Erotus $0{,}066\,\text{m/s}$ on kahden numeron luku. Ilmoitettu epävarmuus pyöristetään yhteen merkitsevään numeroon, joten nopeus on $v = 0{,}43\,\text{m/s} \pm 0{,}03\,\text{m/s}$.
 **Järkevyys:** Epävarmuus on noin $\tfrac{0{,}033}{0{,}430} \approx 8\,\%$ nopeudesta. Se sopii käsikellolla mitatulle liikkeelle. Jos hypoteesi ennustaisi $0{,}50\,\text{m/s}$, ennuste olisi yli kaksi epävarmuutta mitattua arvoa suurempi. Väli on $0{,}397$–$0{,}463\,\text{m/s}$, eikä ennuste mahdu siihen.
 
 ## fy1-8-L3-02
@@ -106,7 +106,7 @@
 **Muunnokset:** Lämpötilan lasku celsiusasteina on yhtä suuri kuin kelvineinä, joten $1\,{}^\circ\text{C}$:n muutos on $1\,\text{K}$ eikä muunnosta tarvita.
 **Sijoitus:** $r_1 = \dfrac{80{,}0\,{}^\circ\text{C} - 68{,}0\,{}^\circ\text{C}}{5{,}0\,\text{min}} = \dfrac{12{,}0\,\text{K}}{5{,}0\,\text{min}} = 2{,}4\,\text{K/min}$ ja $r_2 = \dfrac{52{,}0\,{}^\circ\text{C} - 47{,}0\,{}^\circ\text{C}}{5{,}0\,\text{min}} = \dfrac{5{,}0\,\text{K}}{5{,}0\,\text{min}} = 1{,}0\,\text{K/min}$, joten $r_1 - r_2 = 2{,}4\,\text{K/min} - 1{,}0\,\text{K/min} = 1{,}4\,\text{K/min}$
 **Vastaus:** $1{,}4\,\text{K/min}$, kaksi merkitsevää numeroa. Aikavälit $5{,}0\,\text{min}$ ja viimeisen jakson lasku $5{,}0\,\text{K}$ on annettu kahdella merkitsevällä numerolla.
-**Järkevyys:** Ensimmäinen laskunopeus on yli kaksinkertainen viimeiseen verrattuna. Tämä ero ei voi johtua pelkästä lukeman epävarmuudesta. Lukemien tarkkuuden perusteella se on noin $0{,}1\,\text{K}$. Hypoteesi tasaisesta laskusta ei siis päde. Lämpötila laskee sitä hitaammin, mitä lähempänä huoneen lämpötilaa vesi on.
+**Järkevyys:** Ensimmäinen laskunopeus on yli kaksinkertainen viimeiseen verrattuna. Tämä ero ei voi johtua pelkästä lukeman epävarmuudesta. Lukemien tarkkuuden perusteella lukeman epävarmuus on noin $0{,}1\,\text{K}$. Hypoteesi tasaisesta laskusta ei siis päde. Lämpötila laskee sitä hitaammin, mitä lähempänä huoneen lämpötilaa vesi on.
 
 ## fy1-8-L3-03
 **Annettu:** kokonaisaika $60\,\text{min}$, valmistelu $12\,\text{min}$, matkoja $N = 6$, yksi toisto $2{,}0\,\text{min}$
@@ -126,7 +126,7 @@
 ## fy1-8-L1-07
 **Kysytty:** mikä esitetyistä kysymyksistä on hyvä tutkimuskysymys.
 **Periaate:** Hyvä tutkimuskysymys on täsmällinen, ja siihen voi vastata mittaamalla. Siinä on yksi muutettava suure ja yksi mitattava suure. Koe pitää voida tehdä käytettävissä olevilla välineillä.
-**Mallivastaus:** Hyvä kysymys on ”Miten heilurin langan pituus vaikuttaa heilahdusajan pituuteen?” Langan pituutta voi muuttaa, heilahdusajan voi mitata ja muut tekijät voi pitää samoina. Kysymykset ”Millainen heiluri on?” ja ”Miksi heiluri ylipäätään heiluu?” ovat yhdelle kokeelle liian epämääräisiä tai laajoja. Kysymys ”Onko heiluri kiva?” ei koske mitattavaa suuretta.
+**Mallivastaus:** Hyvä kysymys on ”Miten heilurin langan pituus vaikuttaa heilahdusaikaan?” Langan pituutta voi muuttaa, heilahdusajan voi mitata ja muut tekijät voi pitää samoina. Kysymykset ”Millainen heiluri on ja mistä osista se on tehty?” ja ”Miksi heiluri ylipäätään heiluu edestakaisin?” ovat yhdelle kokeelle liian epämääräisiä tai laajoja. Kysymys ”Onko heiluri kiva?” ei koske mitattavaa suuretta.
 
 ## fy1-8-L1-08
 **Kysytty:** mikä lause kuuluu raportin tuloksiin eikä pohdintaan tai johtopäätökseen.
@@ -160,7 +160,7 @@
 ## fy1-8-L2-07
 **Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; oppilaan lukema kulmakerroin on $3{,}3$
 **Kysytty:** auton nopeus $v$ yksikössä $\text{m/s}$ ja se, mitä luku $3{,}3$ kuvaa
-**Periaate:** Tasaisessa liikkeessä $s = vt$. Kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit. Kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten luvulle $3{,}3$ ei voi antaa merkitystä.
+**Periaate:** Tasaisessa liikkeessä $s = vt$. Kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit. Kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
 **Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta. Sovitettu suora kulkee esimerkiksi pisteiden $(2{,}0\,\text{s};\,0{,}60\,\text{m})$ ja $(8{,}0\,\text{s};\,2{,}40\,\text{m})$ kautta. Kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Matka on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.
@@ -175,7 +175,7 @@
 **Kaava:** $$\begin{aligned} d &= \bar{t}_{50} - \bar{t}_{200} \\ k &= \dfrac{\Delta t_\text{käsi}}{d} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $d = 3{,}12\,\text{s} - 3{,}08\,\text{s} = 0{,}04\,\text{s}$, joten $k = \dfrac{0{,}15\,\text{s}}{0{,}04\,\text{s}} = 3{,}75 \approx 3{,}8$. Välit ovat $3{,}08$–$3{,}16\,\text{s}$ ja $3{,}04$–$3{,}12\,\text{s}$. Ne menevät päällekkäin välillä $3{,}08$–$3{,}12\,\text{s}$.
-**Vastaus:** noin $3{,}8$ kertaa. Aineisto ei tue väitettä ”hypoteesi oli oikein”. Erotus $0{,}04\,\text{s}$ on yhtä suuri kuin epävarmuus $0{,}04\,\text{s}$, ja välit menevät päällekkäin. Pelkkä pienempi keskiarvo ei riitä.
+**Vastaus:** noin $3{,}8$ kertaa. Erotuksessa on vain yksi merkitsevä numero, joten suhde on karkea. Aineisto ei tue väitettä ”hypoteesi oli oikein”. Erotus $0{,}04\,\text{s}$ on yhtä suuri kuin epävarmuus $0{,}04\,\text{s}$, ja välit menevät päällekkäin. Pelkkä pienempi keskiarvo ei riitä.
 
 Väite ”virheitä oli vähän” ei myöskään pidä: käsiajanoton epävarmuus on moninkertainen eroon nähden. Väite ”koe onnistui hyvin” on liian vahva, koska koe ei pystynyt osoittamaan eroa.
 
@@ -202,6 +202,6 @@ Käyrät piirretään samaan kuvaajaan. Niitä verrataan alun kulmakertoimilla (
 **Periaate:** Suhteellinen epävarmuus on $\Delta t : t$. Sen pitää olla enintään $\varepsilon_\text{max}$. Siksi mitatun ajan pitää olla vähintään $\Delta t : \varepsilon_\text{max}$. Ääni kulkee tasaisella nopeudella. Tätä aikaa vastaava matka on $s = vt$.
 **Kaava:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta t}{t} \\ \varepsilon &\le \varepsilon_\text{max} \\ t &\ge \dfrac{\Delta t}{\varepsilon_\text{max}} \\ t_\text{min} &= \dfrac{\Delta t}{\varepsilon_\text{max}} \\ s &= v\,t_\text{min} \end{aligned}$$
 **Muunnokset:** $1\,\text{km} = 1000\,\text{m}$. Matka $s$ muutetaan metreistä kilometreiksi jakamalla luvulla $1000$.
-**Sijoitus:** $t_\text{min} = \dfrac{0{,}2\,\text{s}}{0{,}05} = 4{,}0\,\text{s}$ ja $s = 343{,}4\,\tfrac{\text{m}}{\text{s}} \cdot 4{,}0\,\text{s} = 1373{,}6\,\text{m} = 1{,}3736\,\text{km}$
-**Vastaus:** $1{,}4\,\text{km}$ (tarkemmin $1{,}37\,\text{km}$). Tulos on mitoitusarvio. Se annetaan käytännön tarkkuudella ja pyöristetään ylöspäin, jotta $5\,\%$:n raja varmasti täyttyy. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Sijoitus:** $t_\text{min} = \dfrac{0{,}2\,\text{s}}{0{,}05} = 4\,\text{s}$ ja $s = 343{,}4\,\tfrac{\text{m}}{\text{s}} \cdot 4\,\text{s} = 1373{,}6\,\text{m} = 1{,}3736\,\text{km}$
+**Vastaus:** $1{,}4\,\text{km}$ (tarkemmin $1{,}37\,\text{km}$). Tulos on mitoitusarvio. Se annetaan käytännön tarkkuudella ja pyöristetään ylöspäin, jotta $5\,\%$:n raja varmasti täyttyy.
 **Järkevyys:** Tarkistus takaisin: $0{,}2\,\text{s} : 4{,}0\,\text{s} = 0{,}05 = 5\,\%$. Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$. Käsin ajanotolla matkan täytyy siis olla pitkä.

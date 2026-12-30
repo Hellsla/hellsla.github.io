@@ -18,5 +18,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-fotonin-energia": "The energy of a photon is $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-elektronivoltti": "The electronvolt is a unit of energy: $1\\,\\text{eV} = 1.602\\cdot10^{-19}\\,\\text{J}$.",
+    "card:fy8-energiataso": "An excited system returns to a lower level and can emit a photon."
+  }
 }

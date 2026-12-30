@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "nimi": "Nopeus energian säilymisestä",
+ "variantit": {
+  "heitto": {
+   "tilanne": {
+    "parveke": "Pallo heitetään vaakasuoraan parvekkeelta nopeudella $v_0={{v0}}\\,\\text{m/s}$. Lähtökorkeus on $h={{h}}\\,\\text{m}$ maasta, ja $g={{g}}\\,\\text{m/s}^2$. Ilmanvastus jätetään huomiotta.",
+    "silta": "Kivi heitetään vaakasuoraan sillalta nopeudella $v_0={{v0}}\\,\\text{m/s}$. Sillalta on veden pintaan $h={{h}}\\,\\text{m}$, ja $g={{g}}\\,\\text{m/s}^2$. Ilmanvastus jätetään huomiotta.",
+    "kallio": "Hyppääjä ponnistaa vaakasuoraan kalliolta nopeudella $v_0={{v0}}\\,\\text{m/s}$. Kalliolta on veden pintaan $h={{h}}\\,\\text{m}$, ja $g={{g}}\\,\\text{m/s}^2$. Ilmanvastus jätetään huomiotta."
+   },
+   "kysymys": "Kuinka suuri on nopeus juuri ennen osumaa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v_0={{v0}}\\,\\text{m/s}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: nopeus $v$ alhaalla.",
+    "**Periaate.** Kun ilmanvastusta ei ole, mekaaninen energia säilyy: alun liike-energia ja potentiaalienergia ovat yhteensä yhtä suuret kuin lopun liike-energia. Nollataso on loppukorkeudella.",
+    "**Kaava.** $\\dfrac12mv_0^2+mgh=\\dfrac12mv^2$, josta massa supistuu pois ja $v=\\sqrt{v_0^2+2gh}$.",
+    "**Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.",
+    "**Sijoitus.** $v_0^2=({{v0}}\\,\\text{m/s})^2$ ja $2gh=2\\cdot {{g}}\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$, joten $v=\\sqrt{v_0^2+2gh}$.",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Loppunopeus on suurempi kuin alkunopeus, mutta pienempi kuin $v_0+\\sqrt{2gh}$."
+   ]
+  },
+  "levosta": {
+   "tilanne": {
+    "kelkka": "Kelkka lähtee levosta jäisen mäen laelta. Mäen korkeus on $h={{h}}\\,\\text{m}$, ja $g={{g}}\\,\\text{m/s}^2$. Kitkaa ja ilmanvastusta ei ole.",
+    "liukumaki": "Uimari lähtee levosta vesiliukumäen yläpäästä. Alapää on $h={{h}}\\,\\text{m}$ alempana, ja $g={{g}}\\,\\text{m/s}^2$. Kitkaa ja ilmanvastusta ei ole.",
+    "pallo": "Pallo pudotetaan levosta korkeudelta $h={{h}}\\,\\text{m}$, ja $g={{g}}\\,\\text{m/s}^2$. Ilmanvastus jätetään huomiotta."
+   },
+   "kysymys": "Kuinka suuri on nopeus alhaalla?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^2$, alkunopeus $v_0=0$. Kysytty: nopeus $v$ alhaalla.",
+    "**Periaate.** Kitkaa ja ilmanvastusta ei ole, joten mekaaninen energia säilyy: alun potentiaalienergia muuttuu liike-energiaksi. Nollataso on loppukorkeudella.",
+    "**Kaava.** $mgh=\\dfrac12mv^2$, josta massa supistuu pois ja $v=\\sqrt{2gh}$.",
+    "**Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.",
+    "**Sijoitus.** $v=\\sqrt{2\\cdot {{g}}\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Nopeus kasvaa korkeuden mukana, mutta ei suoraan: nelinkertainen korkeus antaa kaksinkertaisen nopeuden."
+   ]
+  }
+ },
+ "virheet": {
+  "en-summa": "Laskit nopeudet suoraan yhteen. Energiat lasketaan yhteen, ja nopeudet ovat niissä neliöinä: $v=\\sqrt{v_0^2+2gh}$.",
+  "en-ei-v0": "Jätit alkunopeuden pois. Kappaleella on liike-energiaa jo lähtiessään: $v=\\sqrt{v_0^2+2gh}$.",
+  "en-ei-juurta": "Unohdit neliöjuuren. Yhtälöstä saadaan $v^2$, ja nopeus on sen neliöjuuri.",
+  "el-kaksi": "Kerroin 2 puuttuu. Yhtälössä $mgh=\\dfrac12mv^2$ puolikas siirtyy toiselle puolelle kertoimeksi 2.",
+  "el-ei-juurta": "Unohdit neliöjuuren. Yhtälöstä saadaan $v^2$, ja nopeus on sen neliöjuuri."
+ }
+}

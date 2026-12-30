@@ -17,7 +17,7 @@ def expect(name, cond, detail=""):
 
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-figcat-"))
 for f in ("curriculum.json", "competencies.json", "glossary.json"): shutil.copy(SRC / f, T / f)
-for d in ("scripts", "templates", "content", "lessons", "lang", "assets", "docs"):
+for d in ("scripts", "templates", "content", "lessons", "lang", "assets", "docs", "yo", "kemia"):
     shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots*", "lops2019"))
 (T / "docs/figures/catalog.json").unlink(missing_ok=True)   # a developer's cache is not part of the test: every build here starts from the sources
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T)}
@@ -129,6 +129,19 @@ expect("a unit's Sovella figure id resolves", _fc.exists("fy9-liike-sovella/" + 
 expect("a unit's and an investigation's own figure ids resolve (figimage, FY14 and FY10)", _fc.exists("fy14-plasma/hero") and _fc.exists("fy10-heiluri/hero") and not _fc.exists("fy14-plasma/nope"), "exists()")
 import reviews as _rv                                   # figcat knowing an investigation's or a unit's figure must not change the hash a teacher approval row names (reviews.figure_hash draws these as figures.py does)
 expect("a figure of an investigation approved before figcat knew its owner is still approved", _rv.approved("fy10-hiuksen-paksuus/model"), "approved()")
+# an earlier commit's figures.py (reviews.Commit.read) may use __file__, as the working tree's does: an exercise set held back for review draws from it
+_code = 'import pathlib\nFIGURES = {"f": lambda: "<svg>" + pathlib.Path(__file__).name + "</svg>"}\n'
+try: _svg = _fc.render("fy9-liike-sovella/f", read=lambda rel: _code, raw=True)
+except NameError as e: _svg = repr(e)
+expect("figures.py read from a commit sees __file__", "figures.py</svg>" in _svg, _svg)
+# the unit fy9-koe has the form of a course exam's id (fy4-koe): a unit's own figures.py goes first, the exams stay as they were (B 869, 2026-12-24)
+_code, _out = run("-c", "import sys; sys.path.insert(0, 'scripts'); import figcat; [print(o, figcat.owner(o)[0].relative_to(figcat.ROOT), figcat.owner(o)[1].relative_to(figcat.ROOT)) for o in ('fy9-koe', 'fy4-koe', 'fy4-sovella')]")
+expect("the unit fy9-koe is a unit, not a course exam; fy4-koe and fy4-sovella stay the course's", _out.split("\n")[:3] == [
+    "fy9-koe lessons/units/fy9-koe content/fi/units/fy9-koe", "fy4-koe lessons/FY4/koe content/fi/FY4/koe", "fy4-sovella lessons/FY4/sovella content/fi/FY4/sovella"], _out)
+_rows = T / "docs/teacher-figures.tsv"
+_rows.write_text("".join(l for l in _rows.read_text().splitlines(True) if "\tfy9-koe/" not in l))
+_code, _out = run(S / "reviews.py", "approve-figures", "fy9-koe")
+expect("approve-figures fy9-koe records the unit's figures", _code == 0 and "\tfy9-koe/steps\t" in _rows.read_text(), _out)
 shutil.rmtree(T, ignore_errors=True)
 print("all figure catalog tests passed" if not failures else f"{len(failures)} FAILED: {', '.join(failures)}")
 sys.exit(1 if failures else 0)

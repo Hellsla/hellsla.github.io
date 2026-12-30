@@ -117,6 +117,7 @@
             "The beat frequency is the absolute value of the difference of the frequencies: $f_\\text{h} = |f_\\text{string} - 110.0\\,\\text{Hz}|$. The beat frequency is the number of beats divided by the time.",
             "First calculate $f_\\text{h}$. The absolute value gives two possible frequencies for the string. What does tightening do to the frequency of the string? Which of the two options fits the beats becoming slower?"
           ],
+          "check": false,
           "answer": {
             "value": 108.5,
             "unit": "Hz",
@@ -263,6 +264,7 @@
             "Write each step with the formula for the Doppler effect when the distance between the source and the listener decreases. The wall receives the frequency $f_\\text{s}$, and in the next step it acts as the source:\n$$\n\\begin{aligned}\nf_\\text{s} &= f_0 \\cdot \\dfrac{v}{v - v_\\text{L}} \\\\\nf &= f_\\text{s} \\cdot \\dfrac{v + v_\\text{H}}{v}\n\\end{aligned}\n$$",
             "First calculate the frequency $f_\\text{s}$ that the wall receives and use it as the starting frequency of the next step. The speed of the bat is $6.0\\,\\text{m/s}$ in both steps and the speed of sound is $340\\,\\text{m/s}$."
           ],
+          "check": false,
           "answer": {
             "value": 31.08,
             "unit": "kHz",
@@ -408,7 +410,7 @@
           "answer": {
             "value": 9.78,
             "unit": "m/s²",
-            "tolerance": 0.02
+            "tolerance": 0.025
           },
           "criteria": [
             {

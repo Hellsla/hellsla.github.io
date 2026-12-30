@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 814a194f6ce7e51d
+CONTENT-HASH: 88248758b6c58321
 
 ## Blocking
 
 ## Polish
-- [Minor] option-figure cards at 1280 px — when a card's feedback opens, the neighbouring card in the two-column grid stretches and leaves empty space — shared component, optional.
+- None.
 
 ## Checked
-- batch delta review: figs 12-15 opened; new option figures read clearly at 390 px, palette and labels consistent, nothing clipped, new wrong-option text fluent.
+batch delta review: figures 1–5 and 13–16 (390), opened conclusion (390); no simulation change.

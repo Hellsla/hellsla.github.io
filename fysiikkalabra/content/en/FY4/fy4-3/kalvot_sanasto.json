@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["interaction"], ["newton-first"], ["newton-third"], ["action-reaction-pair"]],
+    "ennuste-kivi": [["force-diagram"], ["air-resistance"], ["friction", "left3"]],
+    "laatikko": [["friction"], ["velocity"]],
+    "voima": [["interaction"], ["force"], ["magnitude", "left2"], ["contact-force", "left4"]],
+    "curling": [["friction", "right2"]],
+    "laki1": [["newton-first"], ["constant-velocity"], ["inertia", "left4"], ["rolling-resistance"]],
+    "pyora": [["friction"], ["air-resistance"]],
+    "ennuste-karryt": [["force"]],
+    "laki3": [["newton-third"], ["force"]],
+    "luistelijat": [["force", "left2"], ["friction"]],
+    "systeemi": [["system"], ["external-force"], ["internal-force", "left2"], ["force-diagram", "left3"]],
+    "ruukku": [["weight"], ["normal-force"], ["action-reaction-pair"]],
+    "raketti": [["force"], ["weight"]],
+    "esim1": [["constant-velocity"], ["air-resistance"]],
+    "ratk1": [["newton-third", "left1"], ["newton-first", "left2"], ["air-resistance", "left5"]],
+    "astronautti": [["force", "left2"], ["constant-velocity", "left3"]]
+  }
+}

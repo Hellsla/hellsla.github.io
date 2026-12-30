@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 71e5a2e80bf99d92
-SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
+CONTENT-HASH: da82a8a9e7bc03b5
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (L2-11, Järkevyys) — "Todellinen auringonvalo sisältää kaikkia aallonpituuksia" could add that most of the 700 W/m² is visible and near-infrared light with photons of 1–3 eV, so the one-wavelength model does not shift the order of magnitude. Optional.
-- Earlier polish items (L1-10 Kaava row, the L3-03 symbol, the ±10 nm reading in L2-10, the source of 544 nm, the answers.py comment) are still open. They were not part of this change.
+- exercises/solutions.md:463–469 (L1-10) — the row divides by the rounded 5,126 · 10⁻¹⁹ J but shows the six-digit value of the unrounded 5,1264 · 10⁻¹⁹ J. A student who uses the printed numbers gets 387,53 nm, which rounds to 388, not 387 — write W = 5,1264 · 10⁻¹⁹ J on both rows.
+- lessons/FY8/fy8-1/answers.py:45 — the comment says 387,6 nm -> 388 nm; the line itself gives 387,499 and the key is 387 — correct the comment.
 
 ## Checked
-- Hash 71e5a2e80bf99d92 at the start and the end. The delta is only `fy8-1-L2-11`. The task uses E = hc/λ and P = NE, which the lesson teaches, so it is in scope.
-- Own recompute: E = 3,61·10⁻¹⁹ J (2,25 eV) and N = 1,94·10²¹ s⁻¹. The mantissa is 1,9 < 3, so the answer is 10²¹. The choice marked correct is right.
-- Defensible range: 600 W with 500 nm gives 1,51·10²¹ and 800 W with 600 nm gives 2,42·10²¹. Both round to 10²¹, the same as the reference estimate. The head estimate of 2·10²¹ also rounds to 10²¹.
-- Wrong choices: energy left in eV gives 700/2,25 = 3,1·10² (mantissa 3,1 ≥ 3, so 10³ ✓). Per cm² gives 1,94·10¹⁷ (10¹⁷ ✓). Using λ = 550·10⁻⁶ m gives 1,94·10²⁴ (10²⁴ ✓). Each feedback names its error correctly.
-- Reason feedbacks: the units argument (W·J against s⁻¹) is right, and so are the 3·10² and 1,9·10²¹ values.
-- The comparison "3 mmol fotoneja sekunnissa" is right: 1,94·10²¹/N_A = 3,2·10⁻³ mol.
-- The solution is complete: symbols first, conversions, substitution, rounding reason, and a range check.
-- The answers.py guard `_oom_fy8_1_L2_11` runs without an assertion error and matches my values.
+- Round: 1.
+- Delta review: the two result rows of L1-10 judged.
+- Recomputed: hc / (3,20 · 1,602 · 10⁻¹⁹ J) = 3,87499 · 10⁻⁷ m = 387,499 nm, so 387 nm is the right rounding, and the key agrees.
+- The task's tolerance covers 388 nm too; the physics and the answer are unchanged.
+- Hash the same at start and end.

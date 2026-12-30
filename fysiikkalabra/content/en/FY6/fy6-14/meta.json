@@ -24,5 +24,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-ohmin-laki": "A resistor obeying Ohm's law has $U = RI$ and a straight characteristic curve.",
+    "card:fy6-kirchhoffin-jannitelaki": "In series the current is the same, and the source voltage is shared out.",
+    "card:fy6-sahkoteho": "The power of a component is $P = UI$.",
+    "card:fy4-hyotysuhde": "Efficiency is the useful power divided by the input power."
+  }
 }

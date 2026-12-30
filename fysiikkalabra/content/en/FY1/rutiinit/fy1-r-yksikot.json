@@ -118,7 +118,7 @@
     "cm2-m2-vaarin-pain-ei-nelioity": "The conversion went the wrong way and the factor is not squared. The unit $\\text{m}^{2}$ is bigger, so the number should get smaller, and for an area the factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}$.",
     "gcm3-kgm3-ei-muunnosta": "The answer has the same number as the task. Convert the density from $\\text{g/cm}^{3}$ to $\\text{kg/m}^{3}$.",
     "gcm3-kgm3-vain-tilavuus": "The volume was converted but the mass was not: a gram is a thousandth of a kilogram. Convert the mass too: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
-    "gcm3-kgm3-lineaarinen": "The volume factor is cubed: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, not $10^{-2}\\,\\text{m}^{3}$. Remember to convert the mass too: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+    "gcm3-kgm3-lineaarinen": "The volume factor has to be cubed: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, not $10^{-2}\\,\\text{m}^{3}$. Remember to convert the mass too: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
     "min-s-ei-muunnosta": "The answer has the same number as the task. Convert the time from minutes to seconds.",
     "min-s-kerrottu-100": "A minute does not have $100$ seconds but $60$: $1\\,\\text{min}=60\\,\\text{s}$.",
     "cm3-l-ei-muunnosta": "The answer has the same number as the task. Convert the volume from $\\text{cm}^{3}$ to litres.",

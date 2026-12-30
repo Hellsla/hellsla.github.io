@@ -1,0 +1,298 @@
+{
+ "v": 1,
+ "id": "fy7-r-suora-johdin",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-3"
+ ],
+ "taito": "suoran-johtimen-kentta",
+ "siemen": 20261703,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "T*m/A",
+     "sn": 6,
+     "alue": [
+      "0.00000125664",
+      "0.00000125664"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kaapeli",
+     "alue": {
+      "i": [
+       "2.00",
+       "50.0"
+      ],
+      "r": [
+       "1.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mu * i / (2 * 3.1416 * r)",
+    "yksikko": "µT",
+    "sn": [
+     "i",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "kentta-2pi",
+     "kaava": "mu * i / r * 100000000"
+    },
+    {
+     "id": "kentta-cm",
+     "kaava": "mu * i / (2 * 3.1416 * r) * 1000000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-3-wire-field.webp"
+  },
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "B": {
+     "yksikko": "µT",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "T*m/A",
+     "sn": 6,
+     "alue": [
+      "0.00000125664",
+      "0.00000125664"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kaapeli",
+     "alue": {
+      "B": [
+       "10.0",
+       "99.9"
+      ],
+      "r": [
+       "1.00",
+       "9.99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * 3.1416 * r * B / mu",
+    "yksikko": "A",
+    "sn": [
+     "B",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 100"
+   ],
+   "virheet": [
+    {
+     "id": "virta-2pi",
+     "kaava": "r * B / mu / 100000000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-3-wire-field.webp"
+  },
+  {
+   "id": "etaisyys",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "B": {
+     "yksikko": "µT",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "T*m/A",
+     "sn": 6,
+     "alue": [
+      "0.00000125664",
+      "0.00000125664"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kaapeli",
+     "alue": {
+      "i": [
+       "5.00",
+       "50.0"
+      ],
+      "B": [
+       "20.0",
+       "99.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mu * i / (2 * 3.1416 * B)",
+    "yksikko": "cm",
+    "sn": [
+     "i",
+     "B"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 30"
+   ],
+   "virheet": [
+    {
+     "id": "etaisyys-2pi",
+     "kaava": "mu * i / B * 100000000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-3-wire-field.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kentta",
+   "syote": {
+    "i": "2.77",
+    "r": "1.72",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "32.2"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "i": "2.04",
+    "r": "19.8",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "2.06"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "i": "45.3",
+    "r": "1.02",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "888"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "i": "8.72",
+    "r": "8.57",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "20.4"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "B": "36.3",
+    "r": "6.61",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "12.0"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "B": "12.4",
+    "r": "1.00",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "0.620"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "B": "95.4",
+    "r": "9.98",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "47.6"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "B": "86.8",
+    "r": "1.00",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "4.34"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i": "9.48",
+    "B": "44.1",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "4.30"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i": "5.00",
+    "B": "99.2",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "1.01"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i": "38.7",
+    "B": "26.1",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "29.7"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "i": "5.38",
+    "B": "53.4",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "2.01"
+  }
+ ]
+}

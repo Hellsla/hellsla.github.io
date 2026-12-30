@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 404ccc25fca3a2a7
+CONTENT-HASH: 2bcdc8149a3d267d
+
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-3/exercises/solutions.md:329 — a) "from the fourth second on" can be read as from t = 3 s; say "from t = 4.0 s on", as Reading the graph does.
 
 ## Checked
-- Captures opened: none (one Formula/Substitution rewrite; judged from the diff and solutions.md in context).
-- L3-05 Formula now names the mean symbolically, $F_\text{av} = (F_1 + F_2 + F_3)/3$, then the first law along the motion $\Sigma F = F_\text{av} - F_\text{f} = 0$, then $F_\text{f}$ solved before substitution; signs agree with the forward rope force and backward friction.
-- The undefined $\Sigma F/n$ (sum of readings written with the net-force symbol) is gone; $\Sigma F$ now means only the net force, so the symbol clash is fixed.
-- Substitution: $3.4 + 3.5 + 3.3 = 10.2\,\text{N}$, $10.2/3 = 3.40\,\text{N}$, answer $3.4\,\text{N}$ unchanged; two significant figures match the sensor readings.
-- Principle, Answer c) and Reasonableness unchanged and still agree with the formula (third-law pair rope–cart, the cart accelerating at the start).
-- Hash identical at start and end.
+- L2-01 recomputed: 8.0 N + 5.0 N = 13.0 N. The substitution now has the same precision as the answer line and its reason (tenths of a newton, three figures).
+- The forces on the lower book balance: G1 8.0 and F2 5.0 down, N 13 up in the diagram's data; the force on the table is the third-law pair of N. Unchanged and right.
+- exercises.json and answers.py give 13 N; agrees. Captures not opened (the diagram did not change).
+- Only the diff and the tasks it touches were judged; the rest stands on the previous PASS. Hash the same at the start and the end.

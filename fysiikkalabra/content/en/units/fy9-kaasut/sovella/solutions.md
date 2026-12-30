@@ -288,7 +288,7 @@ The circled places in the graph are the two points of the line from which the sl
 **Conversions:** Not needed: the millilitres cancel, and the result comes out in degrees Celsius.
 **Substitution:** $k = \dfrac{48.5\,\text{ml} - 37.7\,\text{ml}}{80\,{}^\circ\text{C} - 0\,{}^\circ\text{C}} = 0.135\,\text{ml}/{}^\circ\text{C}$ and $\theta_0 = -\dfrac{37.7\,\text{ml}}{0.135\,\text{ml}/{}^\circ\text{C}} = -279\,{}^\circ\text{C}$. The steepest line: $k = 0.1417\,\text{ml}/{}^\circ\text{C}$, $V_0 = 37.48\,\text{ml}$, $\theta_0 = -264.5\,{}^\circ\text{C}$; the least steep: $k = 0.1286\,\text{ml}/{}^\circ\text{C}$, $V_0 = 37.86\,\text{ml}$, $\theta_0 = -294.4\,{}^\circ\text{C}$. $\Delta\theta_0 = \dfrac{-264.5\,{}^\circ\text{C} - (-294.4\,{}^\circ\text{C})}{2} = 15\,{}^\circ\text{C}$
 **Answer:** $\theta_0 \approx (-279 \pm 15)\,{}^\circ\text{C}$. The result is given in whole degrees, because the uncertainty is tens of degrees. The accepted value $-273.15\,{}^\circ\text{C}$ is inside the interval $-294$…$-265\,{}^\circ\text{C}$, so the result agrees with it, and the difference of $6\,\text{K}$ is not significant. The interval is an estimate, not a guaranteed limit: it does not tell whether the relationship stays a straight line outside the measurement range.
-**Reasonableness:** The line is extended by about $280\,\text{K}$, almost four times the length of the measurement range of $70\,\text{K}$, so even a small difference in slope grows into tens of degrees in the extension. The least-squares line gives the same: $k = 0.1351\,\text{ml}/{}^\circ\text{C}$ and $\theta_0 = -279\,{}^\circ\text{C}$.
+**Reasonableness:** The line is extended by about $280\,\text{K}$, about four times the length of the measurement range of $70\,\text{K}$, so even a small difference in slope grows into tens of degrees in the extension. The least-squares line gives the same: $k = 0.1351\,\text{ml}/{}^\circ\text{C}$ and $\theta_0 = -279\,{}^\circ\text{C}$.
 
 ### c)
 **Given:** the slope of part b $k = 0.135\,\text{ml}/{}^\circ\text{C}$, pressure $p = 101.3\,\text{kPa}$; $R = 8.31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$
@@ -382,7 +382,7 @@ The ratio $35 : 10 = 3.5$ is a coefficient of performance and not an efficiency:
 **Principle:** The conclusion is justified only if the difference from the table value is larger than the uncertainty of the result (chapter *Measuring and the reliability of a measurement*). The effect of a source of error is estimated by recalculating the result with a changed value. The molar mass is $\Delta m : \Delta n$, so a $\Delta n$ that is too large or a $\Delta m$ that is too small decreases the result.
 **Model answer:** The conclusion is not justified. The result rests on a single measurement, and the most important sources of error push it in the same direction, downwards.
 
-- *Warm air.* The pumped air warms as it is compressed, and the gauge was read immediately. The pressure of warm air is higher than that of the same amount of air at room temperature, so $\Delta n$ was calculated too large and the result too small. If the air was at $30\,{}^\circ\text{C}$, the result would be about $27\,\text{g/mol}$.
+- *Warm air.* The pumped air warms as it is compressed, and the gauge was read immediately. The pressure of warm air is higher than that of the same amount of air at room temperature, so $\Delta n$ was calculated too large and the result too small. If all the air in the bottle was at $30\,{}^\circ\text{C}$ after the pumping and the air pressure was $101\,\text{kPa}$, the pressure in the bottle was $p_2 = 311\,\text{kPa}$ (the air pressure plus the gauge reading $210\,\text{kPa}$). The bottle then held $n_2 = \dfrac{p_2V}{RT_2} = 0.1852\,\text{mol}$ of air, with $T_2 = 303.15\,\text{K}$, and before the pumping ($21\,{}^\circ\text{C}$) $0.0620\,\text{mol}$. Then $\Delta n = 0.1232\,\text{mol}$, and the result would be $3.28\,\text{g} : 0.1232\,\text{mol}$ $\approx 27\,\text{g/mol}$.
 - *The pump's gauge.* It measures the pressure in the hose during pumping and is made for rough use. If the real gauge pressure of the bottle was $10\,\text{kPa}$ lower, the result would be $27\,\text{g/mol}$; the error can go in either direction.
 - *Escaping air.* When the pump is detached, and through the valve, air escapes before the weighing, so $\Delta m$ is too small and the result too small.
 - *The volume of the bottle.* The marking $1.5\,\textsf{l}$ is the volume of the drink. The bottle is slightly larger and bulges under pressure, so the real $\Delta n$ is larger than calculated. This increases the calculated result, so it does not explain the value that is too small.
@@ -419,11 +419,11 @@ If the points lie on a straight line but the line does not pass through the orig
 
 In addition, the weight and the normal force from the rim of the pad, which presses the pane down, act on the pane. At the minimum partial vacuum the normal force from the rim is zero: the pane is on the verge of coming loose. The pane accelerates upwards, so by Newton's second law the sum of the forces is $ma$ upwards (chapter *Newton's second law*).
 
-<svg data-fig="fy9-kaasut-s6-vaaka" viewBox="0 0 420 270" role="img" aria-label="Force diagram: the horizontal glass pane as a narrow rectangle, while the lift accelerates upwards and the partial vacuum is the smallest possible. The pad is shown in grey in the middle of the upper surface of the pane. The weight G starts from the centre of the pane straight down. The force of the pressure difference F p starts from the upper surface of the pane at the pad and points up, and it is longer than the weight, because the pane accelerates upwards. In this limiting case the normal force from the rim of the pad is zero. Separately, an orange acceleration arrow a upwards." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9-kaasut-s6-vaaka" viewBox="0 0 420 270" role="img" aria-label="Force diagram: the horizontal glass pane as a narrow rectangle, while the lift accelerates upwards and the partial vacuum is the smallest possible. The pad is shown in grey in the middle of the upper surface of the pane. The weight G starts from the centre of the pane straight down. The force of the pressure difference F p pushes the pane from below upwards at the pad, and the tip of the arrow touches the lower surface of the pane. The arrow is longer than the weight, because the pane accelerates upwards. In this limiting case the normal force from the rim of the pad is zero. Separately, an orange acceleration arrow a upwards." style="max-width:100%;font-size:24px">
   <image href="pics/fy9/fy9-kaasut-sovella-fy9-kaasut-s6-vaaka.webp" x="0" y="0" width="420" height="275.6" preserveAspectRatio="none"/>
   <foreignObject x="98" y="96" width="36" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:18px;color:#6b7480">$\text{pad}$</div></foreignObject>
   <foreignObject x="189.5" y="202" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <foreignObject x="187.5" y="29.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{p}$</div></foreignObject>
+  <foreignObject x="107.5" y="223.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{p}$</div></foreignObject>
   <foreignObject x="373.5" y="94.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
 </svg>
 
@@ -757,13 +757,13 @@ $$
 ### b)
 **Given:** mass of the skin and the instrument $0.85\,\text{kg}$, mass of the helium $0.253\,\text{kg}$ (part a), volume $V = 1.5\,\text{m}^3$, molar mass of air $M_\text{air} = 29.0\,\text{g/mol}$, $p = 101\,\text{kPa}$, $T = 288.15\,\text{K}$; $g = 9.81\,\text{m/s}^2$
 **Find:** the force diagram of the balloon just after release and the initial acceleration $a$
-**Principle:** In the force diagram the weight $\overline{G}$ points down from the centre of the balloon and the buoyant force $\overline{F}_\text{buoyant}$ points up, and the buoyant force is the longer. There are no other forces, because air resistance is ignored. The buoyant force is the weight of the air displaced by the balloon (Archimedes' law, chapter *Buoyancy*), and the volume of the displaced air is the volume $V$ of the balloon. The density of air follows from the ideal gas law. The balloon accelerates in the direction of the net force, and the skin, the instrument and the helium move with it (chapter *Newton's second law*).
-**Formula:** $F_\text{buoyant} = \rho_\text{air} V g$, $\rho_\text{air} = \dfrac{pM_\text{air}}{RT}$, $G = (m_\text{skin} + m_\text{He})\,g$ and $a = \dfrac{F_\text{buoyant} - G}{m_\text{skin} + m_\text{He}}$
+**Principle:** In the force diagram the weight $\overline{G}$ points down from the centre of the balloon and the buoyant force $\overline{F}_\text{b}$ points up, and the buoyant force is the longer. There are no other forces, because air resistance is ignored. The buoyant force is the weight of the air displaced by the balloon (Archimedes' law, chapter *Buoyancy*), and the volume of the displaced air is the volume $V$ of the balloon. The density of air follows from the ideal gas law. The balloon accelerates in the direction of the net force, and the skin, the instrument and the helium move with it (chapter *Newton's second law*).
+**Formula:** $F_\text{b} = \rho_\text{air} V g$, $\rho_\text{air} = \dfrac{pM_\text{air}}{RT}$, $G = (m_\text{skin} + m_\text{He})\,g$ and $a = \dfrac{F_\text{b} - G}{m_\text{skin} + m_\text{He}}$
 **Conversions:** $M_\text{air} = 29.0 \cdot 10^{-3}\,\text{kg/mol}$ and $p = 101\,000\,\text{Pa}$.
 **Substitution:** $$
 \begin{aligned}
 \rho_\text{air} &= \dfrac{101\,000 \cdot 0.0290}{8.31 \cdot 288.15} \\ &= 1.223\,\text{kg/m}^3 \\
-F_\text{buoyant} &= 1.223 \cdot 1.5 \\ &\cdot 9.81\,\text{N} \\ &= 18.0\,\text{N} \\
+F_\text{b} &= 1.223 \cdot 1.5 \\ &\cdot 9.81\,\text{N} \\ &= 18.0\,\text{N} \\
 m &= 0.85\,\text{kg} + 0.253\,\text{kg} \\ &= 1.103\,\text{kg} \\
 G &= 1.103\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &= 10.8\,\text{N} \\
 a &= \dfrac{18.0\,\text{N} - 10.8\,\text{N}}{1.103\,\text{kg}} \\ &= 6.51\,\text{m/s}^2
@@ -773,7 +773,7 @@ $$
 **Reasonableness:** The buoyant force is $18.0\,\text{N} : 10.8\,\text{N} \approx 1.7$ times the total weight, so the balloon rises steeply. Check: the balloon displaces $1.223 \cdot 1.5\,\text{kg} = 1.83\,\text{kg}$ of air, which weighs $18.0\,\text{N}$. The real initial acceleration is smaller, because air resistance and the inertia of the air that moves with the balloon slow it.
 
 ### c)
-**Find:** how the buoyant force $F_\text{buoyant} = \rho_\text{air} V g$ changes when the balloon rises and the outside air pressure decreases at a constant temperature
+**Find:** how the buoyant force $F_\text{b} = \rho_\text{air} V g$ changes when the balloon rises and the outside air pressure decreases at a constant temperature
 **Principle:** The buoyant force depends on the density of air and the volume of the balloon. At constant temperature the density of air, $\rho = \dfrac{pM}{RT}$, is proportional to the pressure. The amount of helium in the balloon does not change, and its pressure is the outside air pressure $p$, so $pV = nRT$ gives $V = \dfrac{nRT}{p}$: the volume is inversely proportional to the pressure.
 **Model answer:** When the balloon rises and the pressure drops to one half, for example, the density of air halves and the volume of the balloon doubles. The product $\rho_\text{air} V$ stays the same, so the buoyant force $\rho_\text{air} V g \approx 18\,\text{N}$ does not change with height. The same shows directly:
 
@@ -796,14 +796,14 @@ Assumptions: the helium has the same pressure and temperature as the surrounding
 - In part c the buoyant force is claimed to decrease because the air thins, although the balloon expands at the same time.
 
 ### Hyväksytään myös
-- The buoyant force in part b can also be calculated from the amount of substance: the balloon displaces the same amount of air as there is helium in it, $n = 63.3\,\text{mol}$, so $F_\text{buoyant} = n M_\text{air}\,g \approx 18.0\,\text{N}$.
+- The buoyant force in part b can also be calculated from the amount of substance: the balloon displaces the same amount of air as there is helium in it, $n = 63.3\,\text{mol}$, so $F_\text{b} = n M_\text{air}\,g \approx 18.0\,\text{N}$.
 
 ## fy9-kaasut-s11
 
 ### a)
 **Given:** bottom $12.0\,\text{m} \times 4.0\,\text{m}$, mass of the empty barge $m = 9.0\,\text{t}$, density of river water $\rho = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the depth $h$ of the bottom below the water surface in centimetres
-**Principle:** The barge floats at rest, so the net force is zero and the buoyant force equals the weight: $F_\text{buoyant} = G$ (chapter *Buoyancy*). Under water there is a box with base area $A$ and height $h$, so the displaced volume is $V_\text{displ} = A h$.
+**Principle:** The barge floats at rest, so the net force is zero and the buoyant force equals the weight: $F_\text{b} = G$ (chapter *Buoyancy*). Under water there is a box with base area $A$ and height $h$, so the displaced volume is $V_\text{displ} = A h$.
 **Formula:** $\rho A h\,g = m g$, so $h = \dfrac{m}{\rho A}$
 **Conversions:** $9.0\,\text{t} = 9000\,\text{kg}$ and $A = 12.0\,\text{m} \cdot 4.0\,\text{m} = 48\,\text{m}^2$; at the end $1\,\text{m} = 100\,\text{cm}$.
 **Substitution:** $$
@@ -818,7 +818,7 @@ $$
 ### b)
 **Given:** height of the hull $1.50\,\text{m}$, freeboard at least $0.40\,\text{m}$, $A = 48\,\text{m}^2$, $\rho = 1000\,\text{kg/m}^3$, mass of the barge $9.0\,\text{t}$
 **Find:** the greatest allowed mass of the load $m_\text{load}$
-**Principle:** The freeboard is the difference between the height of the hull and the draught, so the draught may be at most $h_\text{max} = 1.10\,\text{m}$ (height of the hull $1.50\,\text{m}$ minus freeboard $0.40\,\text{m}$). For a floating barge $F_\text{buoyant} = G$, so the total mass for the greatest draught is $m_\text{tot} = \rho A h_\text{max}$. The load is the total mass minus the mass of the barge itself.
+**Principle:** The freeboard is the difference between the height of the hull and the draught, so the draught may be at most $h_\text{max} = 1.10\,\text{m}$ (height of the hull $1.50\,\text{m}$ minus freeboard $0.40\,\text{m}$). For a floating barge $F_\text{b} = G$, so the total mass for the greatest draught is $m_\text{tot} = \rho A h_\text{max}$. The load is the total mass minus the mass of the barge itself.
 **Formula:** $m_\text{tot} = \rho A h_\text{max}$ and $m_\text{load} = m_\text{tot} - m_\text{barge}$
 **Conversions:** The product $\rho A h_\text{max}$ comes out in kilograms; at the end $1000\,\text{kg} = 1\,\text{t}$.
 **Substitution:** $$
@@ -833,7 +833,7 @@ $$
 ### c)
 **Given:** total mass $m_\text{tot} = 52.8\,\text{t}$ (part b), $A = 48\,\text{m}^2$, density of sea water $\rho_\text{sea} = 1.02 \cdot 10^3\,\text{kg/m}^3$, height of the hull $1.50\,\text{m}$
 **Find:** the draught $h$ in sea water and a justification of why it differs from that in the river
-**Principle:** At sea, too, the barge floats at rest, so $F_\text{buoyant} = G$. The total mass does not change, so the buoyant force is the same as in the river, $52.8\,\text{t} \cdot g \approx 518\,\text{kN}$. But the buoyant force is $\rho V_\text{displ}\,g$, and the density of sea water is greater. The same buoyant force therefore needs a smaller displaced volume $V_\text{displ} = A h$, and the draught decreases.
+**Principle:** At sea, too, the barge floats at rest, so $F_\text{b} = G$. The total mass does not change, so the buoyant force is the same as in the river, $52.8\,\text{t} \cdot g \approx 518\,\text{kN}$. But the buoyant force is $\rho V_\text{displ}\,g$, and the density of sea water is greater. The same buoyant force therefore needs a smaller displaced volume $V_\text{displ} = A h$, and the draught decreases.
 **Formula:** $\rho_\text{sea} A h\,g = m_\text{tot}\,g$, so $h = \dfrac{m_\text{tot}}{\rho_\text{sea} A}$
 **Conversions:** $m_\text{tot} = 52.8\,\text{t} = 52\,800\,\text{kg}$
 **Substitution:** $$

@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 4ccb5e6651c96b17
+CONTENT-HASH: 16fa4e13f563d746
 
 ## Blocking
 None.
 
 ## Polish
-- fy5-s1 b `answer.value` 2580 kg is slightly above the limit (600,4 kNm). The text answers 2,5 t (at most 2579 kg). Use 2579 so the metadata matches the safe-side answer. Students do not see it.
-- fy5-s1 c: "≈ 3,0 t" (3054–3058 kg) is rounded down, which is right for a limit. Saying "pyöristetty alas" as in b would make the two parts consistent.
-- fy5-s3 c: a 0,02 s uncertainty in T is about 0,026 s² in T², which is close to the 0,028 s² intercept. The conclusion stands on the observed scatter (at most 0,0047 s²). Saying so would help.
-- Hyväksytään myös s3 d: the condition "Opiskelijan pitää kertoa … ja perustella oletus" stands in a separate paragraph after the bullet. It is still clear, but it belongs in the bullet.
+- solutions.md:34, fy5-s1 c — "= 1200 kNm, Vastapainon momentti": a comma before a new sentence — use a full stop.
+- solutions.md, fy5-s3 c — 0,02 s in T is about 0,02–0,03 s² in T², the size of the intercept 0,028 s²; one clause could say that the observed scatter turned out smaller than the estimate.
 
 ## Checked
-- I recomputed every number in my own script and found the same values as for the Finnish set. s1: 21,0 m; m_max = 2579,05 kg, and 2,6 t gives 608,2 kNm, so the rounding-down fix is correct and consistent across the rubric, the Vastaus and Hyväksytään myös. Also 412 / 608 kNm, 1,9 t, θ = 0,598°, 0,16 m. s2: the table and 1,27·10¹⁷ → 1,90·10²⁷ kg; 1,60·10⁸ m; 89 000 km. s3: 1,984 s²/kg, 19,9 / 20,0 / 18,9 N/m, 14 g, 0,433 m/s. s4: 250 Hz, 0,686 m, 5,2 Hz, 94 dB, 1,0 h, 0,13 W.
-- The simplified Finnish keeps every physical condition: axis A, the free sound field ("ääni etenee vapaasti ilman heijastuksia" was added, which is correct), the m ≪ M assumption, and the effective spring mass. Nothing was lost in the splitting of sentences. Every number, sign and unit matches the Finnish source.
-- The FBD shows only G and S, with a_n drawn separately. "Todellista keskipakoisvoimaa ei ole" is correct.
-- Scope is within FY5. The points add up for every part. Every criterion asks only what its task gives.
-- Hash 4ccb5e6651c96b17 is the same at the start and the end.
+- The whole set was read: tasks.json, solutions.md and answers.py. Changes since the last review: the criterion of fy5-s4 a (reading several periods, points marked) and the condition for two points in fy5-s3 d (the student says that the spring's mass is ignored and justifies it); both fit the tasks.
+- The tolerance of fy5-s3 d, 0,03 → 0,02, was edited during my review: 0,43 and 0,433 are accepted, the massless-spring value 0,446 is not, as the rubric says.
+- All answers recomputed in my own script; they agree with tasks.json and solutions.md.
+- s1: 21 m; 2579 kg, rounded down to 2,5 t; at most 1,92 t added, then 3058 kg, so 3,0 t; 608 kNm with two tonnes; 0,598° (0,602° with the load's own radius).
+- s2: slope 1,271·10¹⁷ m³/s², 1,90·10²⁷ kg, 160 100–160 200 km, also from Io by Kepler's ratio.
+- s3: slope 1,982 s²/kg, intercept 0,0278 s², 19,9 N/m, added mass 14 g, largest residual 0,0047 s², 18,9 N/m through the origin, 0,433 m/s. The data are marked as simulated.
+- s4: 250 Hz, 0,686 m, 5,25 Hz, 94,0 dB, 1,0 h, dose 3,0 times the reference, 0,13 W.
+- Rubric points add up in every part; other correct methods are accepted.
+- The diagram description has only the weight and the tension; the acceleration is separate. I did not view the drawings in this round.
+- Scope is FY5. Hash the same at the end.

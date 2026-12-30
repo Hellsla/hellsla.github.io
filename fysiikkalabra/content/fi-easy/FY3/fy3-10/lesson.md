@@ -9,7 +9,7 @@
 ## Ydinajatus
 Luvussa *Kaasujen tilanmuutokset ja Boylen laki* kaasulait koskivat suljettua kaasumäärää. Nyt verrataan eri kaasumääriä ja eri kaasuja.
 
-Täytetään $5{,}00$ litran pallo. Paine on $101\,\text{kPa}$ ja lämpötila $20\,{}^\circ\text{C}$. Täytetään pallo vuorotellen heliumilla, typellä, ilmalla ja hiilidioksidilla. Esimerkkipunnituksessa kaasujen massat ovat hyvin erilaiset: $0{,}83\,\text{g}$, $5{,}78\,\text{g}$, $6{,}02\,\text{g}$ ja $9{,}10\,\text{g}$. Arvot on keksitty, ja niissä on punnituksen hajontaa. Jaetaan sitten kunkin kaasun massa kaasun moolimassalla. Tulos on joka kerta noin $0{,}207\,\text{mol}$. Samassa paineessa ja lämpötilassa yhtä suuressa tilavuudessa on siis yhtä paljon kaasua. Kaasun laji ei vaikuta tähän. Heliumpallo on kevyempi, koska heliumhiukkaset ovat kevyempiä. Syy ei ole se, että kaasua olisi vähemmän.
+Otetaan jäykkä $5{,}00$ litran lasipallo, joka on ensin pumpattu tyhjäksi. Paine on $101\,\text{kPa}$ ja lämpötila $20\,{}^\circ\text{C}$. Täytetään pallo vuorotellen heliumilla, typellä, ilmalla ja hiilidioksidilla. Esimerkkipunnituksessa kaasujen massat ovat hyvin erilaiset: $0{,}83\,\text{g}$, $5{,}78\,\text{g}$, $6{,}02\,\text{g}$ ja $9{,}10\,\text{g}$. Arvot on keksitty, ja niissä on punnituksen hajontaa. Jaetaan sitten kunkin kaasun massa kaasun moolimassalla. Tulos on joka kerta noin $0{,}207\,\text{mol}$. Samassa paineessa ja lämpötilassa yhtä suuressa tilavuudessa on siis yhtä paljon kaasua. Kaasun laji ei vaikuta tähän. Heliumpallo on kevyempi, koska heliumhiukkaset ovat kevyempiä. Syy ei ole se, että kaasua olisi vähemmän.
 
 <svg data-fig="helium-ilma" viewBox="0 0 600 326" role="img" aria-label="Havainnekuva, hiukkaset suurennettuina. Kaksi yhtä suurta kaasupalloa on samassa paineessa ja lämpötilassa. Kummassakin on yhtä monta hiukkasta ja ainemäärä n = 0,21 mol. Heliumpallon kaasun massa on m = 0,83 g. Ilmapallon kaasun massa on m = 6,0 g, koska ilman hiukkaset ovat raskaampia. Nuolet näyttävät hiukkasten liikkeen mittakaavassa. Kevyet heliumhiukkaset liikkuvat samassa lämpötilassa nopeammin. Nuolen pituus on nopeuden suhde 2,7 : 1." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-10-helium-ilma.webp" x="3.7" y="-1.2" width="594.1" height="331.7" preserveAspectRatio="none"/>
@@ -59,7 +59,7 @@ Ideaalikaasu on mikromalli. Mallissa hiukkaset ovat pistemäisiä. Ne vaikuttava
 Todelliset kaasut noudattavat mallia hyvin tavallisissa oloissa. Malli ei toimi hyvin suurissa paineissa eikä matalissa lämpötiloissa. Silloin hiukkaset ovat lähellä toisiaan. Niiden välinen vetovoima tiivistää kaasun nesteeksi.
 
 ## Kaava: Ideaalikaasun tilanyhtälö
-Esimerkkipunnituksesta saadaan luku, joka on kaikille kaasuille sama. Se lasketaan näin: paine kerrotaan tilavuudella, ja tulo jaetaan ainemäärällä ja kelvinlämpötilalla. Neljän kaasun keskimääräinen ainemäärä on $0{,}2071\,\text{mol}$. Sillä luku on
+Esimerkkipunnituksesta saadaan luku, joka on kaikille kaasuille sama. Se lasketaan näin: paine kerrotaan tilavuudella, ja tulo jaetaan ainemäärällä ja kelvinlämpötilalla. Neljän kaasun keskimääräinen ainemäärä on $0{,}2071\,\text{mol}$. Kun käytetään tätä ainemäärää, luku on
 ```latex
 \begin{aligned}
 R &= \frac{pV}{nT} \\
@@ -165,7 +165,7 @@ m &= nM
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 ```latex
 \begin{aligned}
 n &= \frac{pV}{RT} \\
@@ -184,7 +184,7 @@ m &= nM \\
 &\approx 0{,}83\,\text{g}
 \end{aligned}
 ```
-Pallossa on $0{,}21\,\text{mol}$ heliumia, ja sen massa on $0{,}83\,\text{g}$. Tilavuus $5{,}0\,\textsf{l}$ rajoittaa ainemäärää. Massaa rajoittaa myös moolimassa $4{,}0\,\text{g/mol}$. Kummassakin on kaksi numeroa, joten tulokset annetaan kahdella merkitsevällä numerolla. Paine $101\,\text{kPa}$ ja lämpötila $293\,\text{K}$ ovat kolmen numeron arvoja. Ne eivät rajoita tulosta.
+Pallossa on $0{,}21\,\text{mol}$ heliumia, ja sen massa on $0{,}83\,\text{g}$. Tilavuus $5{,}0\,\textsf{l}$ rajoittaa ainemäärän tarkkuutta. Massan tarkkuutta rajoittaa myös moolimassa $4{,}0\,\text{g/mol}$. Kummassakin on kaksi numeroa, joten tulokset annetaan kahdella merkitsevällä numerolla. Paine $101\,\text{kPa}$ ja lämpötila $293\,\text{K}$ ovat kolmen numeron arvoja. Ne eivät rajoita tulosta.
 
 <!-- vaihe -->
 
@@ -202,7 +202,7 @@ Tilanyhtälön laskuissa toistuu kolme virhettä:
 - Ainemäärä $n$ kertoo kaasun määrän mooleina: $n = N/{N_\text{A}} = m/M$.
 - Paine on verrannollinen lausekkeeseen $NT/V$. Paine kaksinkertaistuu, kun hiukkasmäärä tai kelvinlämpötila kaksinkertaistuu. Se kaksinkertaistuu myös, kun tilavuus puolittuu.
 - Kun kaasun määrä pysyy samana, $p_1V_1/T_1 = p_2V_2/T_2$. Tästä saadaan erilliset kaasulait.
-- Samassa paineessa, lämpötilassa ja tilavuudessa on aina yhtä monta moolia kaasua. Kaasun laji ei vaikuta. Punnitus antaa kaikille kaasuille saman $m/M$.
+- Ideaalikaasumallissa samassa paineessa, lämpötilassa ja tilavuudessa on yhtä monta moolia kaasua. Kaasun laji ei vaikuta. Punnitus antaa kaikille kaasuille saman $m/M$.
 - Ideaalikaasumalli toimii hyvin tavallisissa oloissa. Se ei toimi hyvin suurissa paineissa eikä matalissa lämpötiloissa.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: kuumailmapallo leijuu järven yllä. Korin yläpuolella palava liekki lämmittää pallon sisällä olevaa ilmaa." style="max-width:100%;font-size:24px">

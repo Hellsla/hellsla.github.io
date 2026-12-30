@@ -1,24 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: bfd2b75276935490
+CONTENT-HASH: 973b69d6a44d6694
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json ennuste-1 options (opt-path-small vs opt-path-ellipse, shots #8 and #10) — at 274 px the "smaller circle" and "ellipse" drawings look almost alike (both a dark loop inside the dashed circle), so the figure does not help tell the options apart — make the small circle clearly concentric and the ellipse touching the start point at its top, with a visible lower point.
-- lesson.md "Key idea" orbit figure (shot #11) — at 390 px the labels "only force F towards Earth's centre, F = m a_n" are small and dense, and the figure states the net-force conclusion that the paragraph is about to build — fewer words in the figure, let the paragraph carry the argument.
-- inquiry.json koe-1 hint 3 — gives the formula and r = 6771 km, i.e. the exact answer route, as soon as the third hint opens; fine as a last hint, but say "after you have tried halving the interval" so the search is not skipped.
-- inquiry.json ennuste-3 — revealed only after reading the theory, not after an experiment; it is a conceptual prediction, so acceptable, but the pending text could say what to look for in the Weightlessness section.
-- lesson.md Weightlessness — "a weight of about 605 N, that is, the gravitational force" will be heard by students who define weight as the support force; the next paragraph handles it, but one sentence naming the two meanings would help.
+- content/en/FY5/fy5-6/inquiry.json:234 — experiment 2's intro states 7.67 km/s, which answers experiment 1's question for a student who reads ahead — "at the circular-orbit speed of experiment 1 (set for you)".
+- content/en/FY5/fy5-6/inquiry.json:483 (tarkistus-3) — the asked diagram (satellite at the top, F, v, a_n) is already in the theory and example figures — ask for another point of the orbit.
+- templates/sim-embed.js:75 (shared) — this sim shows "Assumptions of the model and explanation" (holding the colour legend) above "Assumptions of the model" — keep the legend visible or rename the box.
+- assets/sims/fy5/fy5-6 (launch altitude menu) — at 390 px the selected value is cut to "400 km (like the" — give the menu a full row or shorten the option.
+- shared exam-question box — task descriptions are Finnish on the English page — translate at the source.
 
 ## Checked
-- Path: prerequisites (centripetal acceleration, gravitation law) to v = sqrt(gamma M/r), T, weightlessness, model limits; slot goals covered, no Kepler or potential energy.
-- Opening question is not answered before the student commits; feedback gated.
-- Prediction 1 and 2 can be refuted by experiments 1 and 2 (hmin about 155 km at 7.60 km/s; identical T for 1 kg to 420 000 kg); variable control and locked parameters are right.
-- Experiment 1 asks the student to find 7.67 km/s by bisection: the result emerges from the integration, not from the formula; the formula is a later check.
-- Wrong-option feedback names the misconception (no gravity, centrifugal force, mass dependence) and repairs it with model values.
-- Worked example is staged (given, principle, formula, conversions, substitution, answer, reasonableness); the "r = R + h" error is addressed in the misconception, Etsi virhe and hints.
-- Transfer (Hubble altitude) and Phobos mass go beyond the example with three hints and real mistake feedback; one hour's workload with optional items.
-- Tarkista: concept check with misconception distractors; FBD draw task with observable criteria.
-- Exit ticket tests free fall and model limits, the two core ideas.
-- 390 px sim capture: controls, graph and readout legible; the sim moves sensibly (7.00 km/s hits the Earth).
+- Full review: lesson, inquiry, exit ticket, sim spec; opening question answered; no Kepler laws or field potential energy.
+- Predictions precede evidence; experiment 1 varies only v, experiment 2 only m; both can refute.
+- Simulation run at 7.00, 7.67 and 8.00 km/s: values match the feedback and model answer.
+- Real-orbit data with source, conclusion after both experiments.
+- Worked example staged in seven steps, diagram before the equation.
+- Distractors misconception-based; explain criteria observable; exit ticket tests weightlessness and validity.
+- Captures (contact sheets 1-3, sim 390): figures legible; option figures distinct.
+- Workload fits one lesson with optional items skipped.

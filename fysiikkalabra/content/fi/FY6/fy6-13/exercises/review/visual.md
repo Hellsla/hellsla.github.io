@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 54f2758604c8c9f7
-SCOPE: delta added-exercise from 330f0b13549100e6 base 7c23a78e2fbb
+CONTENT-HASH: c713f0d3eb00eecf
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] Järkevyys of L1-11 — "salamavalo välähtää hetken yhtä suurella energialla kuin nostaisi muutaman omenan metrin ylös" is awkward — "salamavalon energia vastaa muutaman omenan nostamista metrin ylös."
-- [Minor] Oletukset — straight quotes around "noin" — use ”noin”.
+- [Minor] solutions fy6-13-L3-05 Mallivastaus c) — $\tfrac{60}{14} = 4{,}3$ uses = for a rounded value while the neighbouring ratios use ≈ — write $\tfrac{60}{14} \approx 4{,}29$ (for science: same rounding check).
 
 ## Checked
-- fy6-13-open-exercises-1280-10 and -11 (new task 13-11: text, choices with feedback, full solution with $\tfrac{1}{2}CU^2$)
-- No separate 360 px capture; layout 360 check is green.
+- Delta. Cards 13-16 (fy6-13-L2-05, shortened precision reason) and 13-25 (fy6-13-L3-05, ratios $2{,}67$ and $18{,}4$): render and wrap cleanly, nothing clipped.
+- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

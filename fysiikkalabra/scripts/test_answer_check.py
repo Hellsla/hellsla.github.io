@@ -13,6 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
 from playwright.sync_api import sync_playwright
+import inquiry
 
 fails = 0
 
@@ -55,6 +56,11 @@ def main():
     page = ('<!doctype html><html lang="fi"><head><meta charset="utf-8"></head><body><main>'
             '<script type="application/json" id="fl-strings">' + json.dumps({"js": {k: k for k in ("correct", "check_near", "check_number", "check_retry", "check_give_up", "check_magnitude", "check_mistake_sign", "check_mistake_magnitude", "check_mistake_time", "check_mistake_kelvin")}}) + '</script>'
             + forms + "</main></body></html>")
+    # the keyboard: an iPhone's decimal pad has no minus sign (teacher's phone trial 2026-12-23)
+    field = lambda a: f'<form class="check" data-answer="{a}"><input type="text" inputmode="decimal"></form>'
+    modes = lambda h: [m for m in ("decimal", "text") for _ in range(inquiry.minus_keys(h).count(f'inputmode="{m}"'))]
+    expect("a page with a negative answer: every number field opens the full keyboard, so the keyboard does not give the sign away", modes(field(2.5) + field(-1.5) + field("-3e-05")) == ["text"] * 3, modes(field(2.5) + field(-1.5)))
+    expect("a page without a negative answer keeps the decimal pad, also for a small number", inquiry.minus_keys(field(2.5) + field("3e-05")) == field(2.5) + field("3e-05"))
     with sync_playwright() as pw:
         b = launch(pw); pg = b.new_page(); errors = []
         pg.on("pageerror", lambda e: errors.append(str(e)))

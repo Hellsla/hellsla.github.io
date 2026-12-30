@@ -140,5 +140,40 @@
   "expected": 1,
   "tol": 0,
   "note": "slider labels show z = 20 mm and R1 = 20 mm"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.fieldErr<0.01 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],10); I(R[0],20);",
+  "note": "R1 = 10 mm: every field-line point in the picture has the flux of its own line (no kink)"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.fieldErr<0.01 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],20); I(R[0],20);",
+  "note": "R1 = 20 mm: every field-line point in the picture has the flux of its own line (no kink)"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.fieldErr<0.01 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],35); I(R[0],20);",
+  "note": "R1 = 35 mm: every field-line point in the picture has the flux of its own line (no kink)"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.fieldErr<0.01 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],40); I(R[0],20);",
+  "note": "R1 = 40 mm: every field-line point in the picture has the flux of its own line (no kink)"
+ },
+ {
+  "expr": "(() => { const a=window.simState.arrows, cv=document.querySelector('#sim-root canvas'), k=cv.width/600, g=cv.getContext('2d'); if(!a || a.length<4) return 0; return a.every(q=>{const d=g.getImageData(Math.round(q.x*k),Math.round((q.y+1)*k),1,1).data; return d[1]>d[0]+20 && d[1]>d[2]+10}) && a.every(q=>Math.abs(q.x-178)>=6) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],20); I(R[0],20);",
+  "note": "the direction arrowheads sit on field lines (green pixels), none on the bare axis"
  }
 ]

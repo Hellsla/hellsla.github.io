@@ -7,7 +7,7 @@
 </svg>
 
 ## Key idea
-In a closed rigid container, the volume and the amount of gas do not change, so the pressure depends only on temperature. In a gas thermometer, a glass flask stands in a water bath. As the bath warms up, you read the bath temperature $\theta$ from a thermometer and the gas pressure $p$ from a pressure gauge.
+In the example of the chapter *Thermodynamic system, state variables and temperature*, you extended the pressure line down to zero and got about $-270\,{}^\circ\text{C}$. There the points already lay on a line. Now the data are scattered, and the new question is: how accurate is the result? In a closed rigid container, the volume and the amount of gas do not change, so the pressure depends only on temperature. In a gas thermometer, a glass flask stands in a water bath. As the bath warms up, you read the bath temperature $\theta$ from a thermometer and the gas pressure $p$ from a pressure gauge.
 
 <svg data-fig="thermometer" viewBox="0 0 600 372" role="img" aria-label="Gas thermometer: a sealed glass flask containing air stands in a water bath that is being heated. The volume of the gas in the flask does not change. The temperature of the water bath is read from a thermometer and the pressure of the gas from a pressure gauge. The picture is a diagram, not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-13-thermometer.webp" x="0" y="0" width="600" height="378.8" preserveAspectRatio="none"/>
@@ -34,7 +34,7 @@ You extend the line beyond the measurement range towards colder temperatures unt
 ```pysahdy
 Why is the temperature where the line meets zero pressure only an estimate of absolute zero?
 ---
-It comes from extrapolation, a region where nothing has been measured, and a real gas liquefies before that point. The extension is a model.
+It comes from extrapolation into a region where nothing has been measured, and a real gas liquefies before that point. The extension is a model.
 ```
 
 ## Formula: Temperature at zero pressure
@@ -42,7 +42,7 @@ Within the measurement range, the pressure of a gas is a linear function of temp
 ```latex
 p = p_0 + k\theta
 ```
-where $p$ is the pressure (kPa), $p_0$ is the pressure of the line at $0\,{}^\circ\text{C}$ (kPa), $k$ is the slope of the line (kPa/°C) and $\theta$ is the temperature in degrees Celsius. You calculate the slope from two points read far apart from the drawn line:
+where $p$ is the pressure (kPa), $p_0$ is the pressure of the line at $0\,{}^\circ\text{C}$ (kPa), $k$ is the slope of the line (kPa/°C) and $\theta$ is the temperature in degrees Celsius. You calculate the slope from two points read from the drawn line far apart from each other:
 ```latex
 k = \frac{p_2 - p_1}{\theta_2 - \theta_1}
 ```
@@ -58,11 +58,11 @@ You get the same result from any point $(\theta_1, p_1)$ on the line by substitu
 \theta_0 = \theta_1 - \frac{p_1}{k}
 ```
 
-You estimate the uncertainty by drawing two limit lines that still pass through all the uncertainty bars: the steepest and the shallowest. For each you calculate the temperature at zero pressure, and the smaller and larger values give an interval. You give the result using the midpoint and half of the interval:
+You estimate the uncertainty by drawing two limit lines that still pass through all the uncertainty bars: the steepest and the shallowest. For each you calculate the temperature at zero pressure, and the smaller and larger values give an interval. As the result you give the value from the best-fit line, and as the uncertainty half the length of the interval:
 ```latex
 \Delta\theta_0 = \frac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2}
 ```
-where $\theta_{0,\text{max}}$ is the larger (less negative) and $\theta_{0,\text{min}}$ the smaller temperature at zero pressure. The result has the form $\theta_0 \pm \Delta\theta_0$. The interval is an estimate, not a guaranteed limit: it takes into account the uncertainty of the points but not whether the dependence stays linear outside the measurement range.
+where $\theta_{0,\text{max}}$ is the larger (less negative) and $\theta_{0,\text{min}}$ the smaller temperature at zero pressure. The result has the form $\theta_0 \pm \Delta\theta_0$. This fits when the value of the best-fit line is close to the middle of the interval; otherwise use the larger deviation from it as the uncertainty. The interval is an estimate, not a guaranteed limit: it takes into account the uncertainty of the points but not whether the dependence stays linear outside the measurement range.
 
 <svg viewBox="0 0 600 368" role="img" aria-label="Gas pressure as a function of temperature over the whole range from −300 °C to 100 °C. The measurement points are only in the range 10–100 °C. The best-fit line and its dashed extension extrapolate to zero pressure at a temperature θ₀ ≈ −276 °C. The steepest and shallowest limit lines meet the p = 0 axis at about −259 °C and −295 °C, which gives the uncertainty interval. The picture is to scale; the ±1 kPa error bars are about the size of the points." style="max-width:100%;font-size:24px">
 <line x1="78.0" y1="270.0" x2="78.0" y2="30.0" stroke="#e3dccb" stroke-width="1.5"/>

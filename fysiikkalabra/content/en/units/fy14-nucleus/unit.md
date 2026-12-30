@@ -4,7 +4,7 @@
 
 <!-- The Isotope Builder in inquiry.json reads data-src="units/fy14/data/nuclides.json" (named here so that build.py embeds it and the content hash covers it). -->
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dark background. On the left, a large, faint blue cloud stands for the electrons of an atom; at its centre is a tiny bright dot, the nucleus. Two thin lines lead from the dot to a large magnifying circle on the right. Inside the circle the nucleus is shown enlarged: a tight cluster of red protons, each marked with a plus sign, and grey neutrons, all touching each other." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dark background. On the left, a large, faint blue cloud stands for the electrons of an atom; at its centre is a tiny bright dot, the nucleus. Two thin lines lead from the dot to a large magnifying circle on the right. Inside the circle the nucleus is shown enlarged: a tight cluster of red protons and grey neutrons, all touching each other." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-nucleus-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -18,7 +18,7 @@ An atom has a tiny **nucleus** with **electrons** around it (Rutherford, 1911). 
 | neutron | $0$ | $1.00866$ | nucleus |
 | electron | $-e$ | $0.00055$ | around it |
 
-Here $e = 1.602 \cdot 10^{-19}\ \text{C}$ is the elementary charge and $1\ \text{u} = 1.661 \cdot 10^{-27}\ \text{kg}$ the **atomic mass unit**. A proton is $1836$ times as heavy as an electron, so almost all the mass of an atom is in the nucleus, although its diameter is only $1/60\,000$ (hydrogen) to $1/27\,000$ (uranium) of the atom's.
+Here $e = 1.602 \cdot 10^{-19}\ \text{C}$ is the elementary charge and $1\ \text{u} = 1.661 \cdot 10^{-27}\ \text{kg}$ the **atomic mass unit**. A proton is $1836$ times as heavy as an electron, so almost all the mass of an atom is in the nucleus, although its diameter is only about $1/60\,000$ to $1/20\,000$ of the atom's.
 
 ```pysahdy
 Why is almost all the mass of an atom in the nucleus, although the nucleus is tiny?
@@ -59,7 +59,7 @@ Isotopes have practically the same chemistry but different masses. Some are **st
   <line x1="400" y1="30" x2="400" y2="280" stroke="#e3dccb" stroke-width="2" stroke-linecap="butt"/>
 </svg>
 
-About one hydrogen atom in $6400$ on Earth is deuterium, so every litre of water contains some. Tritium is radioactive, with a **half-life** of $12.3$ years, so there is almost none in nature.
+About one hydrogen atom in $6400$ on Earth is deuterium, so every litre of water contains some. Tritium is radioactive, with a **half-life** of $12.3$ years: in that time half of the nuclei decay. So there is almost none in nature.
 
 ```pysahdy
 Why is there almost no tritium in nature?

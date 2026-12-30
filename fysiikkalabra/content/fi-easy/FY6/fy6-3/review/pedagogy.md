@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: dda1fc1a2d37acfa
+CONTENT-HASH: ed62a63495a9d5b6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json siirto, mallivastaus — "Silloin jännite jää laitteelle eikä johtoon" tulee ennen jännitehäviön selitystä ($U = RI$); järjestys kääntäen (ensin jännitehäviö, sitten seuraus laitteelle) olisi helpompi seurata.
-- Edellisen kierroksen Polish-kohdat (säätimet vastus/lamppu-tilassa, kriteeri 4, lesson.md:233, koe-1 vihje 3, siirron valinnaisuus) ovat edelleen voimassa, mutta eivät estä.
 
 ## Checked
-- Diff: kriteeri 3 ja mallivastaus korvaavat virheellisen väitteen ("johdin lämpenee vaarallisesti") jännitehäviöperustelulla; molemmat sanovat saman asian, joten itsearviointi vastaa malliin.
-- Uusi kriteeri on havaittava ja vastaa siirtotehtävän kysymystä pitkästä jatkojohdosta.
-- Malliesimerkki käyttää samaa $U = RI$ -kaavaa kuin teoria; termit vastaavat sanastoa; suomi kieliopillisesti kunnossa.
-- Muu oppitunti ennallaan, kuten edellisellä kierroksella hyväksytty.
+batch delta review: read the diff; the added short sentence "Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia" matches the model answer and the existing criterion and is easy to follow; viewed the listed captures as one montage; simulation not operated.

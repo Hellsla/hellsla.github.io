@@ -204,7 +204,7 @@ Kysytään, onko interferenssi kuulijan kohdalla vahvistava vai heikentävä.
 
 <!-- vaihe -->
 
-**Järkevyys.** Aallonpituus on $0{,}500\,\text{m}$, joten vahvistavan interferenssin matkaerot ovat $1{,}00\,\text{m}$ ja $1{,}50\,\text{m}$. Matkaero $1{,}25\,\text{m}$ on täsmälleen niiden puolivälissä, missä heikentävän interferenssin pitää olla. Ääni ei käytännössä katoa kokonaan, koska kauempaa tuleva ääni on hieman heikompi ja ääntä heijastuu myös seinistä ja maasta.
+**Järkevyys.** Aallonpituus on $0{,}500\,\text{m}$, joten lähimmät vahvistavan interferenssin matkaerot ovat $1{,}00\,\text{m}$ ja $1{,}50\,\text{m}$. Matkaero $1{,}25\,\text{m}$ on täsmälleen niiden puolivälissä, missä heikentävän interferenssin pitää olla. Ääni ei käytännössä katoa kokonaan, koska kauempaa tuleva ääni on hieman heikompi ja ääntä heijastuu myös seinistä ja maasta.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että kohtaavat aallot törmäävät toisiinsa ja kimpoavat takaisin tai tuhoavat toisensa. Aallot kuitenkin kulkevat toistensa läpi: kohtaamisen aikana poikkeamat lasketaan yhteen, ja sen jälkeen kumpikin aalto jatkaa muuttumattomana. Kun vastakkaiset pulssit kumoavat toisensa, naru on hetken suora, mutta se liikkuu, ja pulssit ilmestyvät uudelleen.

@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 5eaaa7b1d9de5db9
+CONTENT-HASH: 1c6627f7d48ab7cd
 
 ## Blocking
-(none)
 
 ## Polish
-- The round 1 Polish items still stand and none was made worse: unused sliders and the wall caption stay visible in the slit and rope situations; ennuste-1 option 3 is a weak distractor; exit ticket question 2 repeats prediction 1; tarkistus-3 (the only Huygens check) is optional.
+- content/en/FY5/fy5-11/lesson.md:93 — the Huygens proof does not say where point $D$ is, or that $AD$ is the radius of A's wavelet, so the congruence is hard to follow. — Add before the triangles: "D is the point where the line from C touches the wavelet of A, so AD is its radius and meets the front at a right angle."
+- content/en/FY5/fy5-11/inquiry.json:208 (koe-3) — the slit experiment, which answers the opening question, and the conclusion sit inside the closed "More to investigate" box. — Mark koe-3 "core": true.
+- content/en/FY5/fy5-11/inquiry.json:44 (ennuste-1, koe-1) — the option "depends on the wavelength" cannot be tested because koe-1 locks λ, although its feedback claims "at any wavelength". — Unlock λ or ask the student to try a second wavelength.
+- assets/sims/fy5/fy5-11/sim.js — the rope situations show wavelength, angle and slit sliders that do nothing; on a phone this is confusing. — Hide unused controls.
+- content/en/FY5/fy5-11/lesson.md:56 — the diffraction paragraph is about 150 words. — Start a new paragraph at "The width of the slit".
 
 ## Checked
-- Delta only: two wording changes. The rest is as passed in round 1.
-- koe-3 intro: "strong far from the slit" states what the dashed θ lines mean. Near the slit the wave is spread over the whole opening, so the angle only makes sense at a distance. This makes the measurement clearer. The intro gives away no result, and the experiment can still refute prediction 3 (θ against slit width).
-- Ripple-tank caption: "weaker and fades towards the sides" states the model picture's limit more honestly and does not contradict the picture or the text. It also fits the "within θ the wave is strong" idea of koe-3. The alt text is unchanged and still gives the same data without the answer.
-- The two sentences agree with each other and do not disclose an answer before the student commits.
-- The wording is clear English with no wrong terms.
+- Full packet text read; captures: contact sheet 1, Investigate 390 and 1280 px, koe-1 and koe-3 at 390 px, theory at 1280 px.
+- Path builds on fy5-10; the opening question is answered; slot goals covered, no extras.
+- Three committed predictions; the model can refute the main misconceptions.
+- Feedback repairs surface/normal, fixed-end inversion and transmitted amount/spreading.
+- Worked example staged, one step per stage; transfer task is new and fully solved.
+- Figures sit by their text and are legible at 390 px; exit ticket tests the core ideas.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e593275471730a17
+CONTENT-HASH: f7c63846cfcdb811
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Simulation canvas: the glow and shading are subtle at 390 px; fine as is.
+- [Minor] lesson.md "Elektronia kuvaa aaltofunktio $\psi$." — the term is not explained for S2 readers — add "Aaltofunktio on matemaattinen lauseke, joka kuvaa elektronin tilaa." (for science: wording of the definition).
 
 ## Checked
-- Delta (photo caption in lesson.md; sim.js drawing). Opened theory-1280-2 (photo with the new caption and credit line), sim-1280 and sim-t100-390 at full size. The caption is fluent Finnish, the claim "erottaa paljon pienempiä yksityiskohtia kuin valomikroskooppi" is neutral, and the figure and credit sit beside the text without clipping. The alt text describes the picture. The canvas labels are LaTeX, nothing overlaps, and the controls and readout are not clipped.
+- batch delta review: theory-1280-1, -2, sim-390, fig-7-390, fig-8-390, open-ennusta-1280-2; changed paragraphs render cleanly, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

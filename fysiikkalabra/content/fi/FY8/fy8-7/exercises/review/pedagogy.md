@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 173a60e96e09d058
+CONTENT-HASH: d6c1572642956270
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Task texts begin naturally without the prefix (capital letter correct, sentence grammatical); the task still states what the table or data is and no task now names its method; levels and answers unchanged.
-- Delta limited to removing the prefix "Esimerkkiaineisto: "; no number, symbol, data or question changed.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- Correct-option feedback now compares the upper and lower laser levels, matching the option text and the lesson condition N2 > N1; it repairs the earlier "ground state" wording, which is wrong for a four-level laser.
+- No answer disclosed early and the task demand is unchanged.

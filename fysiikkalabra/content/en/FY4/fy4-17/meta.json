@@ -17,5 +17,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-tiheys": "Mass follows from density and volume: $m = \\rho V$.",
+    "card:fy4-tasapainoehto": "When floating, buoyancy and weight cancel: $\\Sigma\\overline{F} = \\overline{0}$.",
+    "card:fy4-paino": "Buoyancy is compared with the weight $G = mg$.",
+    "card:fy3-hydrostaattinen-paine": "Buoyancy arises because pressure in a liquid increases with depth.",
+    "card:fy4-newtonin-toinen-laki": "The acceleration of a released object follows from the equation of motion."
+  }
 }

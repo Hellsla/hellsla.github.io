@@ -1,20 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 2275d00242a35d74
+CONTENT-HASH: a2686df7d4229bd3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- exp-1, exp-2 and exp-3 vary only m2, but each prediction concerns the equal-mass case (exp-3: m2 = 0.20 kg). `min` 2 does not force that row to be recorded. Say in the intro "record the row m2 = 0.40 kg first" so the experiment can refute the prediction as written.
-- The prompt of Prediction 2 already says the kinetic energy is conserved. The option "stops, other moves on at 0.60" is then reachable from the equal-mass momentum argument alone. That is acceptable, but the distractors are the real test, so keep them.
-- The hook names the stopping cue ball before the question. That is the phenomenon, not the answer; the derivation only comes in "The answer to the opening question". No change needed, but the "heavy bowling ball" sentence could be one line shorter.
-- Exp-3 (explosion) and its prediction are optional. The conclusion `explain` does not cover the explosion, so the explosion goal is carried only by the theory text, the boat task and the exit ticket. Fine for an hour's lesson; consider one sentence on the explosion in the reflect prompt.
+- content/en/FY4/fy4-10/figures.json:17 — The option figure descriptions (lines 17–24) say "glider 1" and "glider 2", but the tasks say "cart", so a screen-reader user meets two names for one object — use "cart".
+- content/en/FY4/fy4-10/lesson.md:119 — In the three-events figure the purple arrows have no symbol or key, and at 390 px only "p_tot = 0" hints that they are momenta — label one arrow p or add "momentum" to the header.
+- lang/en.json:436 — The box "Assumptions of the model and explanation" holds only the arrow colour key and sits beside "Assumptions of the model", so a student is unlikely to look there for it — rename it (shared component).
+- content/en/FY4/fy4-10/inquiry.json:148 — The visible simulation lead is about 40 words (limit 30), and at 1280 px the bars are no longer only "at the bottom" of one column — "Two carts collide on a horizontal air track. The bars show the carts' momenta and energies before and during the collision."
+- content/en/FY4/fy4-10/inquiry.json:103 — "The spring buffer" (Prediction 2 feedback), elsewhere "spring bumper" — write "bumper".
 
 ## Checked
-- Path: hook, optional impulse review, Predict 1 and 2 (justified, revealed only after 2 rows), sim, experiments with locked parameters (only m2 varied), conclusion `after` exp-1 and 2, theory, example, error-spotting, transfer with 3 hints and mistake feedback, exercises, 3 checks, exit ticket. It matches the slot's goals (conservation, 1D collisions, conservation laws; no 2D).
-- Predictions can be refuted: the measured rows (0.30 m/s; 0.20/0.80 and -0.12/0.48 m/s) contradict each wrong option. Each distractor is a real misconception (KE conserved, momentum doubled, spring reverses momentum), and its feedback repairs it. I verified the numbers: 0.42 m/s, 0.20 and 0.80 m/s, -0.12 and 0.48 m/s, 0.706 m/s.
-- The simulation's momentum conservation emerges from bumper forces, as the sim-spec says. The model values are named as such, and the assumptions (no friction, horizontal track) are stated.
-- Figures: the figure options of Prediction 2 and 3 are needed to answer and legible at 390 px. The theory figures show the types without giving away the prediction results. Colour is not alone (labels, arrows with text).
-- Worked example in 7 stages with the principle and the reasonableness check. The solutions are symbolic first, with an unambiguous sign convention. The error item targets the sign mistake. The "Earth" and "heat" distractors in check-1 are misconception-based.
-- Explain criteria are observable and match the prompts. The exit ticket asks for the condition and for the explosion.
-- Page: one column on a phone, the sim and experiments side by side at 1280 px, long text broken into short paragraphs, the sim text behind closed boxes. Workload about an hour with the optional parts skipped.
+- Path from system and Newton III to collision types, explosion and formula is followable; the opening question is answered in Theory.
+- Predictions 1–3 are committed before evidence; exp-1 to exp-3 can refute each wrong option.
+- Simulation run for elastic unequal masses, explosion and soft bumper: results match the feedback numbers and make sense.
+- One variable changes per experiment; the conclusion asks for readings plus a Newton III justification with observable criteria.
+- Key-idea figures sit beside their paragraphs and read at 390 px; the worked example has seven stages and does not repeat in the transfer task.
+- Transfer and checks: mistake feedback names the actual error (signs, mass in the denominator, relative velocity); solutions can be followed.
+- Exit ticket tests the conservation condition and the explosion case.
+- Workload fits one lesson, with extras marked optional.
+- Exercises were not judged (separate review).
+- Outside this lesson's files: the matriculation exam links show Finnish task titles on the English page (yo/tehtavat.json).

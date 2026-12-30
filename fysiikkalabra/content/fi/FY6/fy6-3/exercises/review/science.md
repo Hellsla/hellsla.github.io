@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f534f162374df703
+CONTENT-HASH: fdfdbca2ba0b956b
 
 ## Blocking
 
 ## Polish
-- solutions.md:290 — (carried over) the voltage drop $1{,}12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$ is right for one conductor, but "noin 5 %" of 230 V suggests a whole cord. A cord has a conductor out and a conductor back, so the real loss is about 22 V (about 10 %). — Fix: add "yhdessä johtimessa" or drop the percentage.
 
 ## Checked
-- Delta only: solutions.md fy6-3-L2-09 **Vastaus** line, reworded from "; perustelu" to ". Perustelu:". No number, symbol or claim changed.
-- Recomputed: $R = 1{,}678\cdot10^{-8}\cdot100 : 1{,}5\cdot10^{-6} = 1{,}12\,\Omega$, which is $10^{0}$. The answer still matches the reworded line.
-- answers.py runs.
-- Hash read at the start and at the end: the same.
+- Delta: only the changed answer line of L3-05 was judged, in the context of the whole task and solution.
+- Recomputed: R = 2,000; 2,262; 2,513; 2,762 ohm; increase 38,12 %; key 38 with tolerance 0.05 fits.
+- The new reason is right: the relative uncertainty of a difference of two measured resistances is larger than that of one resistance. The false "lähes yhtä suuren" is gone.
+- Hash fdfdbca2ba0b956b at the start and the end.

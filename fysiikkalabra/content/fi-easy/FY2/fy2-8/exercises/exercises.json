@@ -7,7 +7,10 @@
       "text": "Esimerkkitalous käyttää sähköä $3000\\,\\text{kWh}$ vuodessa. Sähkö tuotetaan vesivoimalla. Vesivoiman elinkaaren päästökerroin on $24\\,\\text{g/kWh}$. Kuinka paljon hiilidioksidiekvivalenttia talouden sähkönkäytöstä syntyy vuodessa? Anna vastaus kilogrammoina.",
       "answer": 72,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 125, "feedback": "Jaoit väärin. Tarkista yksiköt."}
+      ]
     },
     {
       "id": "fy2-8-L1-02",
@@ -23,7 +26,10 @@
       "text": "Sähköauto kuluttaa $100\\,\\text{km}$:n matkalla sähköä $18\\,\\text{kWh}$. Auton lataamiseen käytetty sähkö on tuotettu tuulivoimalla. Tuulivoiman elinkaaren päästökerroin on $12\\,\\text{g/kWh}$. Kuinka paljon hiilidioksidiekvivalenttia $100\\,\\text{km}$:n matkaa kohti syntyy? Anna vastaus grammoina.",
       "answer": 220,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Jaoit väärin. kWh:n pitää supistua."}
+      ]
     },
     {
       "id": "fy2-8-L1-04",
@@ -31,7 +37,10 @@
       "text": "Kattopaneelien elinkaaren päästökerroin on $41\\,\\text{g/kWh}$ ja maakaasusähkön $490\\,\\text{g/kWh}$. Molemmilla tuotetaan sama määrä sähköä. Kuinka moninkertainen on maakaasusähkön päästö kattopaneelien päästöön verrattuna?",
       "answer": 12,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.0836735, "feedback": "Jaoit väärin päin. Kummalla on suurempi päästö?"}
+      ]
     },
     {
       "id": "fy2-8-L1-05",
@@ -40,7 +49,10 @@
       "figure": "fy2-8/emissions",
       "answer": 1.2,
       "unit": "kg",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1.968, "feedback": "Luit väärän pylvään. Sähkö tehdään maakaasulla."}
+      ]
     },
     {
       "id": "fy2-8-L1-06",
@@ -55,24 +67,24 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Ilmakehän kaasut heijastavat suurimman osan Auringon säteilystä takaisin avaruuteen ennen maanpintaa.",
+          "text": "Kasvihuonekaasut heijastavat suurimman osan Auringon säteilystä takaisin avaruuteen.",
           "figure": "fy2-8/pick-reflect",
           "feedback": "Ei näin. Suuri osa Auringon säteilystä kulkee ilmakehän läpi maanpinnalle ja lämmittää sen. Kasvihuonekaasut vaikuttavat etenkin lämpösäteilyyn, jonka maanpinta lähettää."
         },
         {
-          "text": "Ilmakehä imee kaiken Auringon säteilyn itseensä ja lämmittää sillä maanpintaa alhaalta päin.",
+          "text": "Kasvihuonekaasut imevät kaiken Auringon säteilyn ja lämmittävät sillä maanpintaa.",
           "figure": "fy2-8/pick-absorb",
           "feedback": "Ilmakehä ei imekään kaikkea säteilyä. Suuri osa Auringon säteilystä pääsee suoraan maanpinnalle ja lämmittää sen."
         },
         {
-          "text": "Ilmakehä tuottaa itse lämpöenergiaa ja lämmittää sillä maanpintaa sekä päivällä että yöllä.",
+          "text": "Kasvihuonekaasut tuottavat itse lämpöenergiaa ja lämmittävät sillä maanpintaa.",
           "figure": "fy2-8/pick-source",
-          "feedback": "Ilmakehä ei ole energianlähde. Maanpinnan lämmittävä energia tulee Auringosta. Ilmakehä vain hidastaa energian poistumista."
+          "feedback": "Ilmakehä ei ole energianlähde. Maanpintaa lämmittävä energia tulee Auringosta. Ilmakehä vain hidastaa energian poistumista."
         },
         {
           "text": "Kasvihuonekaasut päästävät Auringon säteilyn läpi mutta hidastavat maanpinnan lämpösäteilyn poistumista.",
           "figure": "fy2-8/pick-pass",
-          "feedback": "Oikein: Auringon säteily lämmittää maanpinnan, ja maanpinta lähettää lämpösäteilyä. Kasvihuonekaasut hidastavat sen poistumista. Siksi maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$. Yksinkertainen säteilytasapainomalli antaa Maan efektiiviseksi säteilylämpötilaksi noin $-18\\,{}^\\circ\\text{C}$.",
+          "feedback": "Oikein: Auringon säteily lämmittää maanpinnan, ja maanpinta lähettää lämpösäteilyä. Kasvihuonekaasut hidastavat sen poistumista. Lasketaan lämpötila, jossa Maa säteilisi avaruuteen yhtä paljon energiaa kuin se saa Auringosta. Lisäksi oletetaan, ettei ilmakehä pidätä lämpösäteilyä. Silloin saadaan noin $-18\\,{}^\\circ\\text{C}$. Maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$.",
           "correct": true
         }
       ]
@@ -94,7 +106,7 @@
           "correct": true
         },
         {
-          "text": "Oulussa oli tiistaina aamulla pakkasta $-10\\,{}^\\circ\\text{C}$ ja iltapäivällä tuli räntää.",
+          "text": "Oulussa oli tiistaina aamulla pakkasta $10\\,{}^\\circ\\text{C}$ ja iltapäivällä tuli räntää.",
           "feedback": "Tämä kertoo yhden päivän tilanteesta tietyssä paikassa, joten se on säätä. Sää vaihtelee tunnista ja päivästä toiseen."
         },
         {
@@ -110,9 +122,9 @@
     {
       "id": "fy2-8-L1-08",
       "level": 1,
-      "text": "Esimerkkikoulu käyttää sähköä $40\\,000\\,\\text{kWh}$ vuodessa. Sähkö tuotetaan ydinvoimalla, jonka elinkaaren päästökerroin on $12\\,\\text{g/kWh}$. Kuinka paljon hiilidioksidiekvivalenttia koulun sähkönkäytöstä syntyy vuodessa? Anna vastaus kilogrammoina.",
-      "answer": 480,
-      "unit": "kg",
+      "text": "Tuulisähkön päästökerroin on $12\\,\\text{g/kWh}$ ja kivihiilisähkön $820\\,\\text{g/kWh}$. Kuinka monta kilowattituntia tuulisähköä voi tuottaa, ennen kuin päästö on sama kuin yhdestä kilowattitunnista kivihiilisähköä? Anna vastaus kilowattitunteina.",
+      "answer": 68,
+      "unit": "kWh",
       "tolerance": 0.02
     },
     {
@@ -125,6 +137,9 @@
       "tolerance": 0.04,
       "hints": [
         "Arvo löytyy MAFY-taulukosta, taulukon nimi on *Polttoaineiden LHV-lämpöarvoja*."
+      ],
+      "mistakes": [
+        {"value": 94, "feedback": "Tämä on energia. Kysytään päästön massaa."}
       ]
     }
   ],
@@ -141,8 +156,8 @@
       "id": "fy2-8-L2-02",
       "level": 2,
       "core": true,
-      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan tuulisähköä ($12\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
-      "answer": 2.9,
+      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan kattopaneeleilla tuotettua sähköä ($41\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
+      "answer": 2.8044,
       "unit": "t",
       "tolerance": 0.02
     },
@@ -152,7 +167,10 @@
       "text": "Pieni tehdas tuotti sähköä. Vuoden aikana siitä syntyi hiilidioksidiekvivalenttia $12\\,\\text{t}$. Sähkö tuotettiin maakaasulla. Maakaasun päästökerroin on $490\\,\\text{g/kWh}$. Kuinka paljon sähköä tehdas tuotti? Anna vastaus kilowattitunteina.",
       "answer": 24000,
       "unit": "kWh",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5880, "feedback": "Kerroit. Ratkaise energia kaavasta $m = eE$."}
+      ]
     },
     {
       "id": "fy2-8-L2-04",
@@ -160,7 +178,10 @@
       "text": "Bensiinin palamisen päästökerroin on $69\\,\\text{g/MJ}$. Ilmoita päästökerroin yksikössä $\\text{g/kWh}$, kun $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Lasketaan vain polttaminen, ei koko elinkaarta.",
       "answer": 250,
       "unit": "g/kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 19.1667, "feedback": "Muunsit väärään suuntaan. kWh on suurempi kuin MJ."}
+      ]
     },
     {
       "id": "fy2-8-L2-05",
@@ -197,12 +218,15 @@
             "414"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 34, "feedback": "Tämä on koko muutos. Kysytään muutosta vuodessa."}
+      ]
     },
     {
       "id": "fy2-8-L2-06",
       "level": 2,
-      "text": "Taulukossa on esimerkkimaan kasvihuonekaasupäästöt aloittain vuosina $2010$ ja $2020$. Päästöt on annettu miljoonina tonneina hiilidioksidiekvivalenttia (esimerkkiaineisto, ei tilasto).\n\na) Laske kokonaispäästöt kumpanakin vuonna.\n\nb) Kuinka monta prosenttia kokonaispäästöt pienenivät vuodesta $2010$ vuoteen $2020$? Anna vastaus prosentteina.",
+      "text": "Taulukossa on esimerkkimaan kasvihuonekaasupäästöt eri aloilla vuosina $2010$ ja $2020$. Päästöt on annettu miljoonina tonneina hiilidioksidiekvivalenttia (esimerkkiaineisto, ei tilasto).\n\na) Laske kokonaispäästöt kumpanakin vuonna.\n\nb) Kuinka monta prosenttia kokonaispäästöt pienenivät vuodesta $2010$ vuoteen $2020$? Anna vastaus prosentteina.",
       "kind": [
         "data"
       ],
@@ -210,7 +234,7 @@
       "unit": "%",
       "tolerance": 0.03,
       "data": {
-        "caption": "Päästöt aloittain",
+        "caption": "Eri alojen päästöt",
         "columns": [
           "Ala",
           "$m_{2010}\\,(\\text{Mt})$",
@@ -243,7 +267,11 @@
             "2"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 16, "feedback": "Tämä on muutos miljoonina tonneina. Kysytään prosentteja."},
+        {"value": 35.5556, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."}
+      ]
     },
     {
       "id": "fy2-8-L2-07",
@@ -278,7 +306,7 @@
     {
       "id": "fy2-8-L2-08",
       "level": 2,
-      "text": "Taulukossa on esimerkkivoimalan vuosittainen sähköntuotanto $E$ ja sen vuosittainen elinkaaripäästö $m$ hiilidioksidiekvivalentteina (esimerkkiaineisto, ei tilasto). Elinkaaripäästö sisältää kaikki päästöt polttoaineen hankinnasta sähköntuotantoon asti. Jokaisen vuoden päästöarvon epävarmuus on $\\Delta m = 10\\,\\text{kt}$. Minkä seuraavista päätelmistä taulukon aineisto tukee? Aineisto tukee päätelmää, kun taulukon luvut riittävät sen perusteluksi.",
+      "text": "Taulukossa on esimerkkivoimalan vuosittainen sähköntuotanto $E$ ja sen vuosittainen elinkaaripäästö $m$ hiilidioksidiekvivalentteina (esimerkkiaineisto, ei tilasto). Elinkaaripäästö sisältää kaikkien vaiheiden päästöt voimalan rakentamisesta ja polttoaineen hankinnasta voimalan purkamiseen. Jokaisen vuoden päästöarvon epävarmuus on $\\Delta m = 10\\,\\text{kt}$. Minkä seuraavista päätelmistä taulukon aineisto tukee? Aineisto tukee päätelmää, kun taulukon luvut riittävät sen perusteluksi.",
       "kind": [
         "data",
         "reasoning"
@@ -348,11 +376,15 @@
     {
       "id": "fy2-8-L2-09",
       "level": 2,
-      "text": "Esimerkkikoulu käyttää sähköä $20{,}0\\,\\text{MWh}$ vuodessa. Sähkö tuotetaan nyt kivihiilellä. Lue kuvan pylväskaaviosta kivihiilen ja maakaasun elinkaaren päästökertoimet. Elinkaaren päästö tarkoittaa kaikkia päästöjä rakentamisesta polttoon asti. Kuinka paljon vuotuinen päästö pienenisi, jos sähkö tuotettaisiin maakaasulla? Anna vastaus tonneina.",
+      "text": "Esimerkkikoulu käyttää sähköä $20{,}0\\,\\text{MWh}$ vuodessa. Sähkö tuotetaan nyt kivihiilellä. Lue kuvan pylväskaaviosta kivihiilen ja maakaasun elinkaaren päästökertoimet. Elinkaaren päästö tarkoittaa kaikkia päästöjä voimalan rakentamisesta sen purkamiseen asti. Kuinka paljon vuotuinen päästö pienenisi, jos sähkö tuotettaisiin maakaasulla? Anna vastaus tonneina.",
       "figure": "fy2-8/emissions",
       "answer": 6.6,
       "unit": "t",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 16.4, "feedback": "Tämä on kivihiilen päästö. Kysytään pienenemistä."},
+        {"value": 9.8, "feedback": "Tämä on kaasun päästö. Vertaa nykyiseen."}
+      ]
     },
     {
       "id": "fy2-8-L2-10",
@@ -429,7 +461,10 @@
             "4.9"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.1763, "feedback": "Käytit väärää maata. Kysytään Puolaa."}
+      ]
     },
     {
       "id": "fy2-8-L2-11",
@@ -475,7 +510,7 @@
     {
       "id": "fy2-8-L2-12",
       "level": 2,
-      "text": "Omakotitalo lämmitetään maakaasukattilalla. Talo tarvitsee vuodessa tyypillisesti lämpöä $15\\,000\\ldots25\\,000\\,\\text{kWh}$. Käytä keskimmäistä arvoa $20\\,000\\,\\text{kWh}$. Kattilan hyötysuhde on $90\\,\\%$. Se tarkoittaa, että $90\\,\\%$ polttoaineen energiasta menee lämmitykseen. Maakaasun lämpöarvo on $H = 47\\,\\text{MJ/kg}$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Polttoaineesta vapautuva energia on $E = Hm$. Arvioi ensin päässä, minkä suuruusluokan massan maakaasua talo polttaa vuodessa. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Omakotitalo lämmitetään maakaasukattilalla. Talo tarvitsee vuodessa tyypillisesti lämpöä $15\\,000\\ldots25\\,000\\,\\text{kWh}$. Käytä keskimmäistä arvoa $20\\,000\\,\\text{kWh}$. Kattilan hyötysuhde on $90\\,\\%$. Se tarkoittaa, että $90\\,\\%$ polttoaineen energiasta menee lämmitykseen. Maakaasun lämpöarvo on $H = 47\\,\\text{MJ/kg}$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Polttoaineesta vapautuva energia on $E = Hm$. Arvioi ensin päässä, minkä suuruusluokan massan maakaasua talo polttaa vuodessa. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -505,20 +540,20 @@
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
       "reasons": [
         {
-          "text": "Massa on energian ja lämpöarvon tulo, $m = HE$.",
+          "text": "Massa saadaan kertomalla polttoaineen energia lämpöarvolla, $m = HE$.",
           "feedback": "Yksiköt näyttävät virheen: $80\\,000 \\cdot 47 = 3{,}8\\cdot10^{6}$, jonka yksikkö on $\\text{MJ}^2/\\text{kg}$. Se ei ole massa. Massa saadaan jakamalla: $m = \\tfrac{E}{H}$."
         },
         {
-          "text": "Polttoaineen energia on lämpö jaettuna hyötysuhteella. Massa on tämä energia jaettuna lämpöarvolla.",
+          "text": "Lämpö jaetaan hyötysuhteella ja lämpöarvolla, $m = \\tfrac{E_\\text{hyöty}}{\\eta H}$.",
           "feedback": "Oikein. Kattila hukkaa osan polttoaineen energiasta. Siksi polttoaineen energia on suurempi kuin tarvittava lämpö, $E = \\tfrac{E_\\text{hyöty}}{\\eta}$, ja $m = \\tfrac{E}{H}$.",
           "correct": true
         },
         {
-          "text": "Kattila hukkaa energiaa, joten hyötysuhteella kerrotaan: $m = \\tfrac{\\eta E_\\text{hyöty}}{H}$.",
+          "text": "Lämpö kerrotaan hyötysuhteella ja jaetaan lämpöarvolla, $m = \\tfrac{\\eta E_\\text{hyöty}}{H}$.",
           "feedback": "Näin saadaan $m = \\tfrac{0{,}90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1{,}4\\cdot10^{3}\\,\\text{kg}$. Se on liian vähän. Kaasun energia on $64\\,800\\,\\text{MJ}$ ($1379\\,\\text{kg}$ kerrottuna lämpöarvolla). Siitä hyötyyn menee $90\\,\\%$ eli $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$. Se on vähemmän kuin tarvittavat $20\\,000\\,\\text{kWh}$."
         },
         {
-          "text": "Kaasu on kevyttä, joten talo polttaa vuodessa vain kymmeniä kiloja.",
+          "text": "Kaasu on kevyttä, joten talo polttaa sitä vuodessa vain kymmeniä kiloja.",
           "feedback": "Esimerkiksi $50\\,\\text{kg}$ kaasua antaa energiaa $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$. Hyötyyn menee $2115\\,\\text{MJ}$ eli $588\\,\\text{kWh}$. Se on vain noin $3\\,\\%$ tarvittavasta $20\\,000\\,\\text{kWh}$:sta. Polttoaineessa on paljon energiaa kilogrammaa kohti, mutta talo tarvitsee silti paljon energiaa."
         }
       ]
@@ -539,7 +574,10 @@
       "text": "Esimerkkikaupunki tarvitsee sähköä $100\\,\\text{GWh}$ vuodessa ja vertailee kahta tapaa. Aurinkopuisto tuottaa sähköä noin $0{,}50\\,\\text{GWh}$ vuodessa hehtaaria kohti. Energiaksi kasvatetusta pellosta saadaan voimalassa sähköä noin $0{,}010\\,\\text{GWh}$ vuodessa hehtaaria kohti. (Luvut ovat pyöristettyjä esimerkkiarvoja; $1\\,\\text{ha} = 0{,}01\\,\\text{km}^2$.)\n\nBiomassasähkö tarvitsee peltoa. Kuinka moninkertainen peltoala tarvittaisiin aurinkopuiston alaan verrattuna? Mitä maankäyttö kertoo tuotantotavoista sellaista, mitä päästökerroin ei kerro?",
       "answer": 50,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.02, "feedback": "Jaoit väärin päin. Kumpi vie enemmän maata?"}
+      ]
     },
     {
       "id": "fy2-8-L3-03",
@@ -547,20 +585,23 @@
       "text": "Esimerkkitilanne: kaupunkibussi kuluttaa $30$ litraa dieseliä $100\\,\\text{km}$:llä, ja siinä on $25$ matkustajaa. Dieselin energiasisältö on $36\\,\\text{MJ/}\\textsf{l}$ ja palamisen päästökerroin $74\\,\\text{g/MJ}$. Yksin ajava bensiiniauto kuluttaa $6{,}0$ litraa $100\\,\\text{km}$:llä ($32\\,\\text{MJ/}\\textsf{l}$ ja $69\\,\\text{g/MJ}$). Tarkastellaan vain polttamisesta syntyvää päästöä matkustajaa kohti. Kuinka moninkertainen auton päästö on bussin päästöön verrattuna?",
       "answer": 4.1,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.165766, "feedback": "Vertasit koko bussiin. Laske yhtä matkustajaa kohti."}
+      ]
     },
     {
       "id": "fy2-8-L3-04",
       "level": 3,
-      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla. Suora jatkuu pisteestä $2020$ viimeisen jakson ($2000$–$2020$) kasvunopeudella. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, jonka saisit koko aineiston kasvunopeudella ($1960$–$2020$). Perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.",
+      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla. Suora jatkuu pisteestä $2020$ viimeisen jakson ($2000$–$2020$) kasvunopeudella. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, jonka saisit koko aineiston kasvunopeudella ($1960$–$2020$). Perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.\n\nKirjoita vastauskenttään, kuinka paljon pitoisuus kasvaa kohdan b) ennusteessa vuodesta $2020$ vuoteen $2040$. Käytä yksikköä ppm.",
       "kind": [
         "data",
         "model",
         "reasoning"
       ],
-      "answer": 458,
+      "answer": 44,
       "unit": "ppm",
-      "tolerance": 0.01,
+      "tolerance": 0.02,
       "data": {
         "caption": "Ilmakehän hiilidioksidipitoisuus, Mauna Loa (NOAA)",
         "columns": [
@@ -623,12 +664,15 @@
             "10"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 47.2616, "feedback": "Tämä on jäljelle jäävä osuus. Kysytään vähennystä."}
+      ]
     },
     {
       "id": "fy2-8-L3-06",
       "level": 3,
-      "text": "Sähköntuotannon elinkaaren päästökerroin $e$ kertoo, kuinka paljon hiilidioksidiekvivalenttia (kaikki kasvihuonekaasut yhdessä, hiilidioksidiksi muutettuina) syntyy yhtä tuotettua kilowattituntia kohti. Mukaan lasketaan polttoaineen hankinta ja voimaloiden rakentaminen. Sivu <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (luettu 16. marraskuuta 2026) näyttää luvun eri maille vuosilta $1990$–$2025$ (lähde Ember). Taulukossa on sivulta luetut arvot kolmelle Euroopan maalle vuosilta $2000$ ja $2025$. Siinä on myös kolmen tuotantomuodon osuus sähköstä. Kaasu, öljy, vesi, aurinko ja bio puuttuvat, joten osuudet eivät summaudu sataan prosenttiin. Voit verrata taulukkoa sivun nykyiseen näkymään ja valita muita maita, mutta vastaukset eivät riipu siitä.\n\na) Laske kunkin maan päästökertoimen muutos $\\Delta e$ vuodesta $2000$ vuoteen $2025$ yksikössä $\\text{g/kWh}$. Missä maassa muutos oli suurin?\n\nb) Laske kunkin maan päästökertoimen suhteellinen muutos prosentteina. Suhteellinen muutos kertoo, kuinka suuri muutos on alkuarvoon verrattuna. Missä maassa se on suurin?\n\nc) Selitä taulukon tuotantoosuuksien avulla, miksi maiden päästökertoimet ja niiden muutokset eroavat. Miksi Puolan päästökerroin on edelleen selvästi suurin?\n\nd) Selitä, mitä elinkaaren päästöillä tarkoitetaan. Arvioi, miksi voi johtaa harhaan, jos tuotantomuotoja vertaillaan vain voimalaitoksella syntyvien päästöjen perusteella.\n\ne) Arvioi väite: ”Taulukon mukaan päästökerroin on pienentynyt Suomessa, Puolassa ja Tanskassa tasaisesti joka vuosi vuodesta $2000$ vuoteen $2025$.”\n\nVastauskenttään tulee kohdan b) Suomen suhteellinen muutos prosentteina. Pieneneminen on negatiivinen luku.",
+      "text": "Sähköntuotannon elinkaaren päästökerroin $e$ kertoo, kuinka paljon hiilidioksidiekvivalenttia (kaikkien kasvihuonekaasujen yhteisvaikutus hiilidioksidin määränä) syntyy yhtä tuotettua kilowattituntia kohti. Mukaan lasketaan myös polttoaineen hankinta ja voimaloiden rakentaminen. Sivu <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (luettu 16. marraskuuta 2026) näyttää luvun eri maille vuosilta $1990$–$2025$ (lähde Ember). Taulukossa on sivulta luetut arvot kolmelle Euroopan maalle vuosilta $2000$ ja $2025$. Siinä on myös kolmen tuotantomuodon osuus sähköstä. Kaasu, öljy, vesi, aurinko ja bio puuttuvat, joten osuudet eivät summaudu sataan prosenttiin. Voit verrata taulukkoa sivun nykyiseen näkymään ja valita muita maita, mutta vastaukset eivät riipu siitä.\n\na) Laske kunkin maan päästökertoimen muutos $\\Delta e$ vuodesta $2000$ vuoteen $2025$ yksikössä $\\text{g/kWh}$. Missä maassa muutos yksikössä $\\text{g/kWh}$ oli suurin?\n\nb) Laske kunkin maan päästökertoimen suhteellinen muutos prosentteina. Suhteellinen muutos kertoo, kuinka suuri muutos on alkuarvoon verrattuna. Missä maassa se on suurin?\n\nc) Selitä taulukon tuotanto-osuuksien avulla, miksi maiden päästökertoimet ja niiden muutokset eroavat. Miksi Puolan päästökerroin on edelleen selvästi suurin?\n\nd) Selitä, mitä elinkaaren päästöillä tarkoitetaan. Arvioi, miksi voi johtaa harhaan, jos tuotantomuotoja vertaillaan vain voimalaitoksella syntyvien päästöjen perusteella.\n\ne) Arvioi väite: ”Taulukon mukaan päästökerroin on pienentynyt Suomessa, Puolassa ja Tanskassa tasaisesti joka vuosi vuodesta $2000$ vuoteen $2025$.”\n\nVastauskenttään tulee kohdan b) Suomen suhteellinen muutos prosentteina. Pieneneminen on negatiivinen luku.",
       "kind": [
         "data",
         "reasoning"
@@ -689,7 +733,11 @@
             "57.7"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": -329.476, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."},
+        {"value": -189.35, "feedback": "Tämä on muutos yksikössä g/kWh. Kysytään prosentteja."}
+      ]
     }
   ]
 }

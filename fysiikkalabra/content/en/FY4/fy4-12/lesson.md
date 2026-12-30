@@ -17,7 +17,7 @@ Two cyclists ride in the same direction, one ahead of the other. How do you know
 Their positions are equal at the same moment: $x_\text{A} = x_\text{B}$. After that, the one who came from behind is ahead.
 ```
 
-<svg data-fig="tilanne" viewBox="0 0 600 420" role="img" aria-label="Formula figure, to scale, with two bodies on the same x-axis. At the top, at t = 0, body A is at 0 m and moves to the right at 3.0 m/s, and body B is at 60 m and moves to the left at 2.0 m/s. At the bottom, at t = 12 s, both are at 36 m: the bodies have met. The velocity arrows are blue and of different lengths." style="max-width:100%;font-size:24px">
+<svg data-fig="tilanne" viewBox="0 0 600 420" role="img" aria-label="Schematic figure, to scale, with two bodies on the same x-axis. At the top, at t = 0, body A is at 0 m and moves to the right at 3.0 m/s, and body B is at 60 m and moves to the left at 2.0 m/s. At the bottom, at t = 12 s, both are at 36 m: the bodies have met. The velocity arrows are blue and of different lengths." style="max-width:100%;font-size:24px">
   <line x1="32" y1="168" x2="516" y2="168" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M528,168 L515,174 L515,162 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="50" y1="164" x2="50" y2="175" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -208,7 +208,7 @@ The solution $t = 0$ is the start: the bodies are at the same place then. The ov
   <foreignObject x="476" y="65" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$x_\text{A}$</div></foreignObject>
   <foreignObject x="476" y="120" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#8a5f22">$x_\text{B}$</div></foreignObject>
   <foreignObject x="388" y="206.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{overtaking}$</div></foreignObject>
-  <foreignObject x="110" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{start}$</div></foreignObject>
+  <foreignObject x="104" y="223.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{start}$</div></foreignObject>
 </svg>
 
 Why must the car reach twice the velocity? The reason can be seen in the $(t,v)$ graph. The displacement is the area between the velocity graph and the time axis, and the area between two graphs tells how much the lead changes. As long as the car is slower than the cyclist, the cyclist's lead grows. When the one behind starts slower, the lead is greatest when the velocities are equal, and that is not the moment of meeting. Only after that is the car faster and does it reduce the lead. The overtaking happens when the decrease of the lead equals the earlier growth: in the figure each area corresponds to $9\,\text{m}$. This is why the overtaking comes only far away: the car must first make up the growth of the lead, and in this example the overtaking place is $36\,\text{m}$ from the start, although the lead grew by only $9\,\text{m}$ at most.
@@ -259,7 +259,7 @@ Why must the car reach twice the velocity? The reason can be seen in the $(t,v)$
   <foreignObject x="312" y="168.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-9\,\text{m}$</div></foreignObject>
 </svg>
 
-If the cyclist is a distance $x_{0\text{B}}$ ahead at the start, the equation is $\tfrac12 a t^2 = x_{0\text{B}} + v\,t$. It is solved with the quadratic formula, and the time of the meeting is the positive root. A negative root would describe a moment before the start and does not belong to the situation; two positive roots would mean two meetings. If there is no positive root, the bodies do not meet.
+If the cyclist is a distance $x_{0\text{B}}$ ahead at the start, the equation is $\tfrac12 a t^2 = x_{0\text{B}} + v\,t$. It is solved with the quadratic formula, and the time of the meeting is the positive root. A negative root would describe a moment before the start and does not belong to the situation; two positive roots can mean two meetings. Even a positive root counts only if both position functions still apply at that moment. If, for example, a braking car has already stopped, it stays where it is, and the equation is written again with the car's stopping position. If no root qualifies, the bodies do not meet.
 
 <figure class="unit-photo"><img src="pics/fy4/helsinki-trams.webp" alt="Two white trams side by side on a street, with old stone buildings behind them."><figcaption>Two trams in Helsinki in July 2026.</figcaption></figure>
 
@@ -371,11 +371,11 @@ The most common mistake is to think that the bodies have the same velocity at th
 
 A second mistake is to solve the time of the meeting by setting the velocities equal. That finds the moment when the lead is greatest or smallest, not the moment when the bodies are at the same place. In a meeting, the positions are equal.
 
-A third mistake is to read the intersection of a $(t,v)$ graph as a meeting. There the lines intersect when the velocities are equal. A meeting can be seen only in the $(t,x)$ graph.
+A third mistake is to read the intersection of a $(t,v)$ graph as a meeting. There the lines intersect when the velocities are equal. A meeting shows as the intersection in a $(t,x)$ graph; from a $(t,v)$ graph it can only be deduced from the areas and the starting positions.
 
 ## Summary
 - The positions of two bodies are measured in the same coordinate system: the same origin, the same positive direction and the same clock.
 - The bodies meet when $x_\text{A}(t) = x_\text{B}(t)$. The equation gives the time of the meeting, and substituting it into a position function gives the place.
 - In a $(t,x)$ graph the meeting is the intersection of the lines. At a meeting the velocities are usually different.
-- When one motion is uniformly accelerated, the equation is quadratic. Every positive root is a meeting (there can be two), and a negative root is before the start and does not belong to the situation.
-- When the one behind starts slower, the lead is greatest when the velocities are equal, and that is not the moment of meeting.
+- When one motion is uniformly accelerated, the equation is quadratic. A positive root is a meeting if both position functions still apply then (there can be two roots); a negative root is before the start and does not belong to the situation.
+- When the one behind starts slower and eventually becomes faster, the lead is greatest when the velocities are equal, and that is not the moment of meeting.

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Tukivoimat momenttien avulla",
+ "variantit": {
+  "tuki1": {
+   "tilanne": {
+    "*": "Lankku on samanlaista ainetta joka kohdasta. Sen massa on ${{m}}\\,\\text{kg}$. Lankku lepää kahden tuen päällä. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$ ja tuki 2 ${{r2}}\\,\\text{m}$ päässä painopisteestä (kohta, johon paino vaikuttaa)."
+   },
+   "kysymys": "Kuinka suuri on tuen 1 tukivoima (voima, jolla tuki kannattaa lankkua)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: tukivoima $N_1$",
+    "**Periaate.** Lankku ei liiku eikä kierry. Siksi momenttien (voiman kiertovaikutusten) summa on nolla. Kun momentit lasketaan tuen 2 kohdalta, sen voimaa ei tarvita.",
+    "**Kaava.** $N_1(r_1+r_2)=mg\\,r_2$, $N_1=\\dfrac{mg\\,r_2}{r_1+r_2}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $N_1=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r2}}\\,\\text{m} }{ {{r1}}\\,\\text{m}+{{r2}}\\,\\text{m} }$",
+    "**Vastaus.** $N_1={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tukivoima on pienempi kuin lankun paino $mg$. Lähempänä painopistettä oleva tuki kantaa enemmän."
+   ],
+   "kuva_alt": "Kuvassa on lankku kahden tuen päällä. Paino on keskellä ja tukivoimat tukien kohdalla. Etäisyydet ovat r1 ja r2."
+  },
+  "tuki2": {
+   "tilanne": {
+    "*": "Lankku on samanlaista ainetta joka kohdasta. Sen massa on ${{m}}\\,\\text{kg}$. Lankku lepää kahden tuen päällä. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$ ja tuki 2 ${{r2}}\\,\\text{m}$ päässä painopisteestä (kohta, johon paino vaikuttaa)."
+   },
+   "kysymys": "Kuinka suuri on tuen 2 tukivoima (voima, jolla tuki kannattaa lankkua)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: tukivoima $N_2$",
+    "**Periaate.** Lankku ei liiku eikä kierry. Siksi momenttien (voiman kiertovaikutusten) summa on nolla. Kun momentit lasketaan tuen 1 kohdalta, sen voimaa ei tarvita.",
+    "**Kaava.** $N_2(r_1+r_2)=mg\\,r_1$, $N_2=\\dfrac{mg\\,r_1}{r_1+r_2}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $N_2=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r1}}\\,\\text{m} }{ {{r1}}\\,\\text{m}+{{r2}}\\,\\text{m} }$",
+    "**Vastaus.** $N_2={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tukivoima on pienempi kuin lankun paino $mg$. Lähempänä painopistettä oleva tuki kantaa enemmän."
+   ],
+   "kuva_alt": "Kuvassa on lankku kahden tuen päällä. Paino on keskellä ja tukivoimat tukien kohdalla. Etäisyydet ovat r1 ja r2."
+  }
+ },
+ "virheet": {
+  "ristiin": "Käytit väärää etäisyyttä. Painon varsi on etäisyys siitä tuesta, jonka kohdalta momentit lasketaan.",
+  "massa": "Massa ei ole voima. Laske ensin paino $G=mg$."
+ }
+}

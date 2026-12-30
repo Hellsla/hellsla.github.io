@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0f8604ec10211f03
+CONTENT-HASH: 669e068422fb8e9c
 
 ## Blocking
 
 ## Polish
-- inquiry.json hook — the hook already states the 4x result and the opening question ("Mikä kasvaa niin paljon...") is open, so it works; but the lesson heading "Miksi" repeats it. Optional: leave as is.
-- inquiry.json exp-1 question solution — "0,459 m" against "0,46 m" elsewhere: both are consistent (table vs. rounded); a note "pyöristettynä 0,46 m" would help a student who compares.
-- sim at 360 px (koko-360.png) — the fullscreen button is clipped at the top edge of the picture in both before and after; not a regression, but worth checking in a later graphics pass.
+- inquiry.json:19 — "nopeutensa ... kaksinkertaistuu" can be read as the speed growing during one ride. — "Kun hän ajaa rampin juurelle kaksinkertaisella nopeudella ($6{,}0\,\text{m/s}$ eikä $3{,}0\,\text{m/s}$), hän nousee neljä kertaa korkeammalle."
+- inquiry.json:394 — Johtopäätös requires exp-1–3 but sits with exp-3 in the closed "Lisää tutkittavaa" box, so the core conclusion reads as extra. — Add `"core": true` to `johtopaatos`, or conclude from the core experiments only.
+- lesson.md:78 — The E_k derivation is one dense paragraph: throw, ramp distance, energy. — Split into three, with the ramp chain in display form.
+- lesson.md:250 — Tiivistelmä's "tee työtä" uses work, which the lesson never introduces. — "Kun kitkaa, ilmanvastusta tai muita ulkoisia työntöjä ja vetoja ei ole, mekaaninen energia pysyy samana."
+- lesson.md:188 — The roller-coaster caption "... aurinkoisena päivänä" teaches nothing. — "Silmukan huipulla vaunun potentiaalienergia on suurempi ja liike-energia pienempi kuin silmukan alaosassa."
 
 ## Checked
-- Read the whole packet: course goals, slot, glossary, checks, lesson.md (all stages and the example), the whole inquiry.json (hook, retrieval, both predictions, sim, experiments 1-4, conclusion, reflect, error-spotting, transfer, three checks, exit), exit-ticket.json, sim-spec.md.
-- Learning path: derivation of E_k from the ramp height builds on fy4-4/kinematics prerequisites; opening question is answered in the reflect and check-3; the goals (E_k, E_p, E_mek, conservative force beyond gravity) are all covered, no more.
-- Predictions: both are argued before evidence, with justify and reveal after the experiments; each wrong option's feedback repairs a misconception; the experiments can refute them (1:4:9, equal heights, friction lowers E_mek).
-- Experiments: variables locked and varied correctly; the sim result emerges from stepwise motion; exp-4 optional; workload is one lesson.
-- Simulation: compared before/after images (ennen-jalkeen at 360, 390, 1280 px; koko-360). Texts, controls and boxes are unchanged. The bars now have fixed scale, readable values and colour plus label (E_k, E_p, E_mek), so colour is not alone; the cart, the arrow v and h_max are clear. The numbers match the packet's model values (2,00 J at v0 = 2 m/s, 1 kg).
-- lab-1280.png: sim beside the experiments, controls and readout legible.
-- Finnish and the exit ticket (negative E_p, mass and speed change, choice of zero level) are correct and test the core idea.
-- Not opened: the figure captures of the lesson itself and the exercise captures (exercises reviewed apart; figures not changed in this round).
+- Delta: hook (inquiry.json) no longer states 0,46 m and 1,8 m, so the retrieval item's answer is no longer disclosed before the student commits.
+- Hook still gives the phenomenon (2× speed, 4× height) that the opening question, reflection and final explain task refer back to; none of them needs the removed heights.
+- Finnish of the new sentence is grammatical; unit markup correct.
+- 390 px capture of Pohdinta: text, question and retrieval card legible, nothing clipped.
+- Rest of the lesson as approved earlier; exercise set not judged.

@@ -70,7 +70,7 @@
 **Kaava:** $$\begin{aligned} \Delta s &= 2nd \\ \frac{\Delta s}{\lambda} &= \frac{2nd}{\lambda} \end{aligned}$$
 **Muunnokset:** Ei tarvita: paksuus ja aallonpituus ovat kumpikin nanometreinä.
 **Sijoitus:** $\Delta s = 2 \cdot 1{,}33 \cdot 300\,\text{nm} = 798\,\text{nm}$, joten $\dfrac{\Delta s}{\lambda} = \dfrac{798\,\text{nm}}{532\,\text{nm}} = 1{,}5$
-**Vastaus:** $1{,}5$ aallonpituutta, kaksi merkitsevää numeroa kuten paksuus $300\,\text{nm}$.
+**Vastaus:** $1{,}50$ aallonpituutta, kolme merkitsevää numeroa kuten paksuus $300\,\text{nm}$.
 **Järkevyys:** Matkaero on suurempi kuin kalvon kaksinkertainen paksuus $600\,\text{nm}$, koska aallonpituus kalvossa on lyhyempi. Tulos $1{,}5 = 1 + \tfrac{1}{2}$ on muotoa $k + \tfrac{1}{2}$ arvolla $k = 1$, joten saippuakalvo heijastaa tässä kohdassa vihreää laservaloa voimakkaasti.
 
 ## fy7-14-L1-09
@@ -130,12 +130,12 @@ Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on ensimmä
 ## fy7-14-L2-05
 **Annettu:** taulukon mittauspisteet $(d;\ \lambda)$: $(90\,\text{nm};\ 483\,\text{nm})$, $(100\,\text{nm};\ 534\,\text{nm})$, $(110\,\text{nm};\ 584\,\text{nm})$, $(120\,\text{nm};\ 640\,\text{nm})$ ja $(130\,\text{nm};\ 693\,\text{nm})$; saippuakalvo ilmassa, kohtisuora tulo
 **Kysytty:** kalvon taitekerroin $n$
-**Periaate:** Saippuakalvossa on yksi kääntävä heijastus, joten voimakkaimmin heijastuu aallonpituus, jolle $2nd = (k + \tfrac{1}{2})\lambda$, eli $\lambda = \dfrac{2n}{k + \frac{1}{2}} \cdot d$. Aallonpituus on suoraan verrannollinen paksuuteen, joten kuvaajan suora kulkee likimain origon kautta ja sen kulmakerroin on $\dfrac{2n}{k + \frac{1}{2}}$. Kertaluku päätellään kulmakertoimesta: arvolla $k = 0$ saadaan $n = \tfrac{1}{4} \cdot$ kulmakerroin ja arvolla $k = 1$ saadaan $n = 0{,}75 \cdot$ kulmakerroin. Taitekerroin pitää olla saippuavedelle sopiva, noin $1{,}3$.
+**Periaate:** Saippuakalvossa on yksi kääntävä heijastus, joten voimakkaimmin heijastuu aallonpituus, jolle $2nd = (k + \tfrac{1}{2})\lambda$, eli $\lambda = \dfrac{2n}{k + \frac{1}{2}} \cdot d$. Aallonpituus on suoraan verrannollinen paksuuteen, joten kuvaajan suora kulkee likimain origon kautta ja sen kulmakerroin on $\dfrac{2n}{k + \frac{1}{2}}$. Kertaluku päätellään kulmakertoimesta: arvolla $k = 0$ saadaan $n = \tfrac{1}{4} \cdot$ kulmakerroin ja arvolla $k = 1$ saadaan $n = 0{,}75 \cdot$ kulmakerroin. Taitekertoimen pitää olla saippuavedelle sopiva, noin $1{,}3$.
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä ja joka kulkee lähellä origoa. Sovitettu suora kulkee likimain pisteiden $(90\,\text{nm};\ 482\,\text{nm})$ ja $(130\,\text{nm};\ 692\,\text{nm})$ kautta. Ne luetaan suoralta ja valitaan kaukana toisistaan.
 **Kaava:** $$\begin{aligned} a &= \frac{\Delta\lambda}{\Delta d} \\ \lambda &= \frac{2n}{k + \frac{1}{2}}\,d \\ a &= \frac{2n}{k + \frac{1}{2}} \\ k = 0:\ a &= 4n \\ n &= \frac{a}{4} \end{aligned}$$
 **Muunnokset:** Ei tarvita: paksuus ja aallonpituus ovat kumpikin nanometreinä, ja kulmakerroin on yksikötön.
 **Sijoitus:** $a = \dfrac{692\,\text{nm} - 482\,\text{nm}}{130\,\text{nm} - 90\,\text{nm}} = \dfrac{210\,\text{nm}}{40\,\text{nm}} = 5{,}25$. Arvolla $k = 1$ saataisiin $n = 0{,}75 \cdot 5{,}25 = 3{,}9$, mikä on kaukana saippuaveden taitekertoimesta. Arvolla $k = 0$ saadaan $n = \dfrac{5{,}25}{4} = 1{,}31$.
-**Vastaus:** $1{,}3$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti. Silmämääräinen sovitus vaihtelee, joten noin $1{,}26$–$1{,}37$ on hyvä vastaus.
+**Vastaus:** $1{,}3$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti. Silmämääräinen sovitus vaihtelee, joten noin $1{,}27$–$1{,}36$ on hyvä vastaus.
 **Järkevyys:** Kertaluku on $k = 0$, koska vain se antaa saippuavedelle sopivan taitekertoimen. Tarkistus: rivillä $d = 110\,\text{nm}$ kaava $\lambda = 4nd$ antaa $4 \cdot 1{,}3 \cdot 110\,\text{nm} = 572\,\text{nm}$, ja taulukossa on $584\,\text{nm}$; ero on alle $3\,\%$. Kaikki aallonpituudet ovat näkyvän valon alueella $400$–$700\,\text{nm}$, kuten pitääkin.
 
 ## fy7-14-L2-06
@@ -170,7 +170,7 @@ Purppura väri syntyy, koska heijastus on suurimmillaan kuvaajan molemmissa päi
 **Muunnokset:** Ei tarvita: molemmat osuudet luetaan prosentteina, ja suhde on yksikötön.
 **Sijoitus:** $\text{poistuva osuus} = 1 - \dfrac{R_\text{pinn}}{R_0} = 1 - \dfrac{1{,}3\,\%}{4{,}3\,\%} = 1 - 0{,}302 = 0{,}698 = 69{,}8\,\%$
 **Vastaus:** noin $70\,\%$, kaksi merkitsevää numeroa kuten kuvaajasta luetut arvot. Kuvaajasta lukemisen epätarkkuus vaikuttaa kolmanteen numeroon.
-**Järkevyys:** Pinnoite vähentää heijastusta yli puoleen, kuten luvussa: heijastus pienenee noin $4{,}3\,\%$:sta noin $1{,}3\,\%$:iin. Tulos on alle $100\,\%$, joten pinnoite ei kumoa heijastusta kokonaan edes aallonpituudella, jolla se toimii parhaiten. Se on odotettua: $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{1{,}52} \approx 1{,}23$, joten pinnoitteen kahdesta pinnasta heijastuneet aallot eivät ole yhtä voimakkaat eivätkä kumoa toisiaan täysin.
+**Järkevyys:** Pinnoite vähentää heijastusta yli puolella, kuten luvussa: heijastus pienenee noin $4{,}3\,\%$:sta noin $1{,}3\,\%$:iin. Tulos on alle $100\,\%$, joten pinnoite ei kumoa heijastusta kokonaan edes aallonpituudella, jolla se toimii parhaiten. Se on odotettua: $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{1{,}52} \approx 1{,}23$, joten pinnoitteen kahdesta pinnasta heijastuneet aallot eivät ole yhtä voimakkaat eivätkä kumoa toisiaan täysin.
 
 ## fy7-14-L2-09
 **Annettu:** pinnoitteen taitekerroin $n = 1{,}38$, mitoitusaallonpituus $\lambda = 550\,\text{nm}$, kohtisuora tulo
@@ -201,14 +201,14 @@ Purppura väri syntyy, koska heijastus on suurimmillaan kuvaajan molemmissa päi
 **Järkevyys:** Ensimmäinen tumma raita on paksuudella $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1{,}33) \\ &= 221\,\text{nm} \end{aligned}$$, ja toinen on sen kaksinkertainen, koska peräkkäisten tummien raitojen välillä paksuus kasvaa aina saman verran, $\lambda : (2n)$. Paksuus on alle mikrometrin, kuten ohuelle kalvolle sopii.
 
 ## fy7-14-L3-02
-**Annettu:** kahdeksan pintaa, joista kukin heijastaa $1{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
+**Annettu:** kahdeksan pintaa, joista kukin heijastaa $4{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
 **Kysytty:** objektiivin läpi pääsevän valon osuus prosentteina
-**Periaate:** Valo ei katoa pinnoitteessa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $98{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 1{,}3\,\% = 98{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
+**Periaate:** Valo ei katoa pinnassa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $95{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 4{,}3\,\% = 95{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
 **Kaava:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{läpi}}{I_0} &= (1 - R)^8 \end{aligned}$$
-**Muunnokset:** $R = 1{,}3\,\% = 0{,}013$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
-**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}013)^8 = 0{,}987^8 = 0{,}9006 = 90{,}06\,\%$
-**Vastaus:** $90\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $1{,}3\,\%$.
-**Järkevyys:** Arvio: kahdeksan pintaa heijastaa yhteensä noin $8 \cdot 1{,}3\,\% \approx 10\,\%$, joten läpi pääsee noin $90\,\%$. Ilman pinnoitteita jokainen pinta heijastaisi noin $4{,}26\,\%$, ja läpi pääsisi vain $(1 - 0{,}0426)^8 \approx 70{,}6\,\%$. Pinnoitteet lisäävät siis kennolle pääsevää valoa noin $19$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}6 \approx 1{,}28$) ja vähentävät haamukuvia.
+**Muunnokset:** $R = 4{,}3\,\% = 0{,}043$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
+**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}043)^8 = 0{,}957^8 = 0{,}7036 = 70{,}36\,\%$
+**Vastaus:** $70\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $4{,}3\,\%$.
+**Järkevyys:** Jos kahdeksan pinnan häviöt vain laskettaisiin yhteen, läpi pääsisi $100\,\% - 8 \cdot 4{,}3\,\% \approx 66\,\%$. Oikea tulos on hieman suurempi, koska jokaiseen pintaan tulee vähemmän valoa kuin edelliseen. Jos pinnat olisi pinnoitettu niin, että jokainen heijastaisi vain $1{,}3\,\%$, läpi pääsisi $(1 - 0{,}013)^8 \approx 90\,\%$. Pinnoitteet lisäisivät siis kennolle pääsevää valoa noin $20$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}36 \approx 1{,}28$) ja vähentäisivät haamukuvia.
 
 ## fy7-14-L3-03
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä
@@ -241,7 +241,7 @@ b) Vihreän aallonpituuden $529{,}2\,\text{nm}$ matkaero oli $1323\,\text{nm} = 
 
 c) Kun kalvon paksuus on paljon pienempi kuin aallonpituus, matkaero $2nd$ on lähes nolla kaikilla näkyvän valon aallonpituuksilla. Yläpinnan heijastus on kääntynyt ja alapinnan ei, joten heijastuneet aallot ovat vastakkaisessa vaiheessa kaikilla aallonpituuksilla ja heikentävät toisiaan.
 
-Kaikkia näkyvän valon aallonpituuksia heijastuu yhtä paljon, joten kalvo näyttää värittömältä, ja heijastus on vähäinen: noin $2{,}0\,\%$, yhtä paljon kuin pelkästä vedestä, kun paksummassa kohdassa voimakkaimmin heijastuva väri heijastuu noin $5{,}8\,\%$.
+Kaikkia näkyvän valon aallonpituuksia heijastuu yhtä paljon, joten kalvo näyttää värittömältä, ja heijastus on vähäinen: noin $2{,}0\,\%$, yhtä paljon kuin pelkästä vedestä, kun paksummassa kohdassa voimakkaimmin heijastuva väri heijastuu noin $5{,}7\,\%$.
 
 Kalvo on siis tummempi kuin paksumpi, värikäs kohta, jossa vihreä heijastuu lähes kolminkertaisesti. Täydellinen heikentyminen ei toteudu, koska ilma–öljy-rajapinnan heijastus (amplitudi noin $0{,}19$) on paljon voimakkaampi kuin öljy–vesi-rajapinnan (noin $0{,}05$).
 **Järkevyys:** Tarkistus: $2 \cdot 1{,}47 \cdot 360\,\text{nm} = 1058{,}4\,\text{nm} = 2 \cdot 529{,}2\,\text{nm}$. Paksuus on pienentynyt $450\,\text{nm} - 360\,\text{nm} = 90\,\text{nm}$, ja tämä on neljäsosa aallonpituudesta öljyssä, $\dfrac{529{,}2\,\text{nm}}{4 \cdot 1{,}47} = 90{,}0\,\text{nm}$, koska matkaero pieneni puoli aallonpituutta ($2{,}5\lambda \to 2\lambda$). Kalvon ohentuessa edelleen seuraava tumma kohta olisi arvolla $k = 1$ paksuudella $180\,\text{nm}$.
@@ -262,7 +262,7 @@ c) Raitoja mahtuu matkalle $L$ yhteensä $\dfrac{L}{\Delta x}$, ja jokaista koht
 **Kaava:** $$\begin{aligned} \Delta x &= \frac{x_2 - x_1}{k_2 - k_1} \\ 2d &= k\lambda \\ \Delta d &= \frac{\lambda}{2} \\ D &= \frac{L}{\Delta x} \cdot \Delta d \\ &= \frac{L}{\Delta x} \cdot \frac{\lambda}{2} \end{aligned}$$
 **Muunnokset:** $\dfrac{\lambda}{2} = \dfrac{589\,\text{nm}}{2} = 294{,}5\,\text{nm} = 0{,}2945\,\mu\text{m}$, koska $1\,\mu\text{m} = 1000\,\text{nm}$. Etäisyydet $L$ ja $\Delta x$ ovat kumpikin millimetreinä, joten niiden suhde on yksikötön.
 **Sijoitus:** $\Delta x = \dfrac{15{,}2\,\text{mm} - 0{,}05\,\text{mm}}{8 - 0} = 1{,}894\,\text{mm}$. Paksuus kasvaa raidasta seuraavaan $294{,}5\,\text{nm}$. Raitoja on matkalla $L$ yhteensä $\dfrac{80\,\text{mm}}{1{,}894\,\text{mm}} = 42{,}24$, joten $D = 42{,}24 \cdot 0{,}2945\,\mu\text{m} = 12{,}44\,\mu\text{m} \approx 12\,\mu\text{m}$.
-**Vastaus:** $12\,\mu\text{m}$, kaksi merkitsevää numeroa, koska etäisyys $L = 80\,\text{mm}$ on annettu kahdella numerolla ja suora sovitetaan silmämääräisesti. Silmämääräinen sovitus vaihtelee, joten noin $11{,}9$–$12{,}9\,\mu\text{m}$ on hyvä vastaus.
+**Vastaus:** $12\,\mu\text{m}$, kaksi merkitsevää numeroa, koska etäisyys $L = 80\,\text{mm}$ on annettu kahdella numerolla ja suora sovitetaan silmämääräisesti. Silmämääräinen sovitus vaihtelee, joten noin $12{,}0$–$12{,}9\,\mu\text{m}$ on hyvä vastaus.
 **Järkevyys:** Tarkistus kahdeksannella raidalla: ilmakerroksen paksuus on $8 \cdot 294{,}5\,\text{nm} = 2{,}36\,\mu\text{m}$, ja $\dfrac{2{,}36\,\mu\text{m}}{12{,}44\,\mu\text{m}} = 0{,}19 = \dfrac{15{,}2\,\text{mm}}{80\,\text{mm}}$, joten kiilan paksuus kasvaa suoraan etäisyyden mukana. Folion paksuus on kymmenen mikrometrin luokkaa kuten ohuella alumiinifoliolla.
 
 ## fy7-14-L3-06

@@ -11,7 +11,7 @@
 ## fy6-16-L1-02
 **Given:** voltage $U = 230\,\text{V}$, charging current $I = 8.0\,\text{A}$
 **Find:** charging power $P$ taken from the grid in kilowatts
-**Principle:** A socket uses one phase, so the power is voltage times current, like the power of any single-phase device. The mains voltage $230\,\text{V}$ is the effective value of an alternating voltage. The power factor of the charging equipment is assumed to be approximately one, so the power is calculated as with a direct voltage.
+**Principle:** A socket uses one phase, so the power is voltage times current, like the power of any single-phase device. The mains voltage $230\,\text{V}$ is an alternating voltage, and the power of the charging equipment is calculated with it as with a direct voltage.
 **Formula:** $P = UI$
 **Conversions:** The result in watts is converted to kilowatts: $1\,\text{W} = 0.001\,\text{kW}$.
 **Substitution:** $P = 230\,\text{V} \cdot 8.0\,\text{A} = 1840\,\text{W} \approx 1.8\,\text{kW}$
@@ -64,7 +64,7 @@ From an ordinary socket, charging is done with a current of at most $8\,\text{A}
 ## fy6-16-L2-02
 **Given:** $U = 230\,\text{V}$, $I = 16\,\text{A}$, one phase, energy of the battery $60\,\text{kWh}$, charge level $20\,\% \to 80\,\%$, $\eta = 90\,\%$
 **Find:** charging time $t$ in hours
-**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and the fraction given by the efficiency of it is stored in the battery. The power of a single-phase station is voltage times current.
+**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and a fraction of it, given by the efficiency, is stored in the battery. The power of a single-phase station is voltage times current.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{W_\text{battery}}{W_\text{grid}} \\ W_\text{grid} &= Pt \\ P &= UI \\ W_\text{battery} &= \eta U I t \\ t &= \dfrac{W_\text{battery}}{\eta U I} \end{aligned}$$
 **Conversions:** $W_\text{battery} = (0.80 - 0.20) \cdot 60\,\text{kWh} = 36\,\text{kWh}$; $UI = 230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W} = 3.68\,\text{kW}$; $\eta = 0.90$
 **Substitution:** $t = \dfrac{36\,\text{kWh}}{0.90 \cdot 3.68\,\text{kW}} = \dfrac{36\,\text{kWh}}{3.312\,\text{kW}} = 10.87\,\text{h}$
@@ -122,7 +122,7 @@ The saving is small compared with the price of a charging station; a more import
 
 The power of a three-phase station is $P = 3UI$ when every phase carries the same current.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{W_\text{battery}}{W_\text{grid}} \\ W_\text{grid} &= Pt \\ P &= 3UI \\ W_\text{battery} &= 3\eta U I t \\ I &= \dfrac{W_\text{battery}}{3 \eta U t} \end{aligned}$$
-**Conversions:** $t = 7.00 - 22.00 = 9.0\,\text{h}$; $W_\text{battery} = 40\,\text{kWh} = 40\,000\,\text{Wh}$ so that the result comes out in amperes; $\eta = 0.90$
+**Conversions:** the time $22.00\text{–}7.00$ is $t = 2.0\,\text{h} + 7.0\,\text{h} = 9.0\,\text{h}$; $W_\text{battery} = 40\,\text{kWh} = 40\,000\,\text{Wh}$ so that the result comes out in amperes; $\eta = 0.90$
 **Substitution:** $I = \dfrac{40\,000\,\text{Wh}}{3 \cdot 0.90 \cdot 230\,\text{V} \cdot 9.0\,\text{h}} = \dfrac{40\,000\,\text{Wh}}{5589\,\text{Vh}} = 7.157\,\text{A}$
 **Answer:** $7.2\,\text{A}$, two significant figures like the energy $40\,\text{kWh}$ and the efficiency $90\,\%$. The current must be at least the calculated value, so the limit is rounded up.
 **Reasonableness:** $40\,\text{kWh} : 0.90 \approx 44\,\text{kWh}$ is taken from the grid, which in nine hours requires about $4.9\,\text{kW}$; $4900\,\text{W} : 690\,\text{V} \approx 7\,\text{A}$. The current is less than half of the $16\,\text{A}$ of the station, so slow overnight charging leaves room for the sauna and other loads.
@@ -162,11 +162,11 @@ For example, a station of $11\,\text{kW}$ transfers $11\,\text{kWh}$ in an hour.
 **Given:** power of the house hour by hour from the table, main fuses $3 \cdot 25\,\text{A}$, $U = 230\,\text{V}$, three-phase station
 **Find:** a) the peak power and its time, b) the largest charging power of the station $P_\text{s}$ during the peak in kilowatts, c) when $11\,\text{kW}$ is allowed
 **Principle:** The main fuse limits the current of each phase conductor, and the loads are divided equally between the phases, so the power of the whole house can be at most $3UI_\text{f}$. The powers of the house and the station are added, and what the house does not use is left for the station.
-**Reading the graph:** From the table the largest power is $6.8\,\text{kW}$ at $19\text{–}20$.
+**Reading the table:** From the table the largest power is $6.8\,\text{kW}$ at $19\text{–}20$.
 **Formula:** $$\begin{aligned} P_\text{max} &= 3UI_\text{f} \\ P_\text{house} + P_\text{s} &\le P_\text{max} \\ P_\text{s} &= 3UI_\text{f} - P_\text{house} \end{aligned}$$, where $I_\text{f} = 25\,\text{A}$
 **Conversions:** $3UI_\text{f}$ is calculated in watts and converted to kilowatts: $17\,250\,\text{W} = 17.25\,\text{kW}$.
 **Substitution:** $P_\text{max} = 3 \cdot 230\,\text{V} \cdot 25\,\text{A} = 17\,250\,\text{W} = 17.25\,\text{kW}$, so $P_\text{s} = 17.25\,\text{kW} - 6.8\,\text{kW} = 10.45\,\text{kW}$
-**Answer:** In the answer box $10.4\,\text{kW}$, one decimal like the powers in the table. The power may be at most $10.45\,\text{kW}$, so the limit is rounded down. a) The peak power is at $19\text{–}20$.
+**Answer:** In the answer box $10.4\,\text{kW}$, one decimal like the powers in the table. The power may be at most $10.45\,\text{kW}$, so the limit is rounded down. a) The peak power is $6.8\,\text{kW}$ at $19\text{–}20$.
 
 b) The power of the station may be at most $10.4\,\text{kW}$ during the peak.
 
@@ -203,7 +203,7 @@ b) The correct charging time is $5.3\,\text{h}$.
 **Formula:** $$\begin{aligned} W_i &= \Delta t \cdot \dfrac{P_i + P_{i+1}}{2} \\ W_\text{grid} &= \sum W_i \\ W_\text{grid} &= \Delta t \Bigl(\dfrac{P_\text{first} + P_\text{last}}{2} \\ &\qquad + \sum P_\text{mid}\Bigr) \\ P_\text{avg} &= \dfrac{W_\text{grid}}{t} \end{aligned}$$, where $P_\text{first}$ and $P_\text{last}$ are the first and last power and $P_\text{mid}$ the powers in between
 **Conversions:** Not needed: kilowatts times hours gives kilowatt-hours.
 **Substitution:** The sum of the intermediate powers is $$\begin{aligned} &11.0 + 10.8 + 8.7 + 5.9 + 3.1 \\ &= 39.5\,\text{kW} \end{aligned}$$ and the mean of the end points $(11.0 + 1.4) : 2 = 6.2\,\text{kW}$, so $$\begin{aligned} W_\text{grid} &= 0.5\,\text{h} \\ &\cdot (6.2\,\text{kW} + 39.5\,\text{kW}) \\ &= 22.85\,\text{kWh} \end{aligned}$$ and $P_\text{avg} = \dfrac{22.85\,\text{kWh}}{3.0\,\text{h}} = 7.617\,\text{kW}$
-**Answer:** In the answer box $23\,\text{kWh}$, two significant figures like the powers. a) The energy taken from the grid is $23\,\text{kWh}$.
+**Answer:** In the answer box $23\,\text{kWh}$, two significant figures, because some of the powers, such as $8.7\,\text{kW}$ and $1.4\,\text{kW}$, are given with two figures and the trapezoids give an approximation. a) The energy taken from the grid is $23\,\text{kWh}$.
 
 b) The average power is $7.6\,\text{kW}$.
 **Reasonableness:** If the power had stayed at $11\,\text{kW}$ for the whole $3.0\,\text{h}$, the energy taken would have been $33\,\text{kWh}$. The result is smaller because the power falls towards the end of charging, and the average power $7.6\,\text{kW}$ is between the peak power $11\,\text{kW}$ and the final value $1.4\,\text{kW}$.
@@ -259,7 +259,7 @@ b) The petrol car costs about $1.37 \cdot 10^{3}\,\text{€}$ more in a year.
 c) With public charging $$\begin{aligned} K_\text{e} &= 0.45\,\text{€/kWh} \cdot 2602.7\,\text{kWh} \\ &= 1171.2\,\text{€} \end{aligned}$$, which is still less than the $1760.5\,\text{€}$ of the petrol car.
 
 The saving decreases to $1760.5\,\text{€} - 1171.2\,\text{€} = 589.3\,\text{€}$, that is, by about $780\,\text{€}$, but the electric car is still cheaper, because its energy consumption is small and its cost is about two thirds of the cost of the petrol car.
-**Reasonableness:** Estimate: $15\,000\,\text{km}$ is $150$ times $100\,\text{km}$. The electric car costs about $150 \cdot 2.7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ costs $17.8\,\text{kWh} \cdot 0.15\,\text{€/kWh} \approx 2.7\,\text{€}$) and the petrol car $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ costs $6.5\,\textsf{l} \cdot 1.85\,\text{€/}\textsf{l} \approx 12\,\text{€}$), so the difference is about $1400\,\text{€}$.
+**Reasonableness:** Estimate: $15\,000\,\text{km}$ is $150$ times $100\,\text{km}$. The electric car costs about $150 \cdot 2.7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ costs $17.8\,\text{kWh} \cdot 0.15\,\text{€/kWh}$ $\approx 2.7\,\text{€}$) and the petrol car $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ costs $6.5\,\textsf{l} \cdot 1.85\,\text{€/}\textsf{l} \approx 12\,\text{€}$), so the difference is about $1400\,\text{€}$.
 
 The energy taken from the grid, $17.8\,\text{kWh}$ per hundred kilometres, is larger than the $16.0\,\text{kWh}$ consumed from the battery, as it should be because of the losses.
 
@@ -291,5 +291,5 @@ The power of the station would be only $230\,\text{V} \cdot 7.609\,\text{A} \app
 **Formula:** $$\begin{aligned} W_i &= P_i \Delta t \\ W &= W_1 + W_2 + W_3 + W_4 \\ W &= (P_1 + P_2 + P_3 + P_4) \Delta t \\ K &= a W \end{aligned}$$
 **Conversions:** $a = 16\,\text{c/kWh} = 0.16\,\text{€/kWh}$
 **Substitution:** $$\begin{aligned} W &= (2\,\text{kW} + 5\,\text{kW} + 7\,\text{kW} \\ &+ 3\,\text{kW}) \\ &\cdot 1.0\,\text{h} \\ &= 17\,\text{kWh} \end{aligned}$$ and $K = 0.16\,\text{€/kWh} \cdot 17\,\text{kWh} = 2.72\,\text{€}$
-**Answer:** $2.7\,\text{€}$, two significant figures like the values read from the graph.
+**Answer:** $2.7\,\text{€}$, two significant figures like the energy $17\,\text{kWh}$ and the price $16\,\text{c/kWh}$.
 **Reasonableness:** The mean power is $17\,\text{kWh} : 4.0\,\text{h} \approx 4.3\,\text{kW}$, which lies between the smallest and the largest power of the graph. Four hours at about $4\,\text{kW}$ is about $17\,\text{kWh}$, and it costs about $17 \cdot 0.16\,\text{€} \approx 2.7\,\text{€}$.

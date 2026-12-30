@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9e535817176ebc85
+CONTENT-HASH: f1c838d2817fc864
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim scene, B-ball with the velocity arrow — the arrow is velocity blue (FY convention) and ball B is also blue, so on B the arrow and ball share a hue; the white edge keeps them apart, but a note in the legend or a different B colour is a project-wide choice, so only the implication is named.
-- [Minor] en-fy1-6-extra-1280-run.png — near 80 m the long arrow tip reaches the ground strip and the canvas edge; still legible, but a cap on the arrow length near the ground would be tidier.
-- [Minor] speed streaks above falling balls are very faint (white on pale sky); they add little in air.
-- [Minor] sim at 390 px — scale and graph tick labels are small (about 9 px); fullscreen helps.
 
 ## Checked
-- en-fy1-6-extra-1280-air3, -vac2, -run; en-fy1-6-extra-390-air3, -run (air with A 0.3 kg and B 5.0 kg at t = 3 s, vacuum at t = 2.5 s, running air). The sky, sun, clouds and hills sit behind the scale and balls without hiding the balls, trail dots, labels or scale. The arrows are sharp and blue. The graph glow keeps A and B and the whole-second markers distinct, and the pulsing ring and halo mark the present moment clearly. Nothing is clipped.
-- fy1-6-sim-1280, fy1-6-sim-390, fy1-6-lab-1280 (vacuum initial state): tube, end caps and controls fine.
-- The diff (drawing only) was read; no text or formula changed.
+Delta (en): only change is the darker colour of ball A's canvas caption in sim.js. Captures opened (as montages): sim, sim-t25, -t50, -t100 at 390 and 1280; exp-exp-1-, -2-, -3-390-1; lab-1280; enlarged crops of the captions.
+Caption "A" is darker, clearly tied to the orange ball, legible in vacuum and air views (about 4.8:1 on the canvas, on a par with "B"). Ball, trail, curve and legend colours unchanged; no clipping or layout shift seen.
+Figures, theory and exercises are unaffected by the diff and were not reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

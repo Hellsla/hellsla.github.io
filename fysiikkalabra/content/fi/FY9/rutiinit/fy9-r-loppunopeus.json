@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Loppunopeus tasaisesti kiihtyvässä liikkeessä",
+ "variantit": {
+  "ln-ms": {
+   "tilanne": {
+    "auto": "Auton nopeus on ${{v0}}\\,\\text{m/s}$. Se kiihtyy suoralla tiellä kiihtyvyydellä ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$.",
+    "juna": "Junan nopeus on ${{v0}}\\,\\text{m/s}$. Se kiihtyy suoralla radalla kiihtyvyydellä ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$.",
+    "moottoripyora": "Moottoripyörän nopeus on ${{v0}}\\,\\text{m/s}$. Se kiihtyy suoralla tiellä kiihtyvyydellä ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske nopeus kiihdytyksen lopussa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v_0={{v0}}\\,\\text{m/s}$, $a={{kiih}}\\,\\text{m/s}^{2}$, $t={{t}}\\,\\text{s}$. Kysytty: loppunopeus $v$.",
+    "**Periaate.** Kiihtyvyys on vakio, joten nopeus muuttuu joka sekunti yhtä paljon.",
+    "**Kaava.** $v=v_0+a\\,t$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m/s}$, $\\text{m/s}^{2}$ ja $\\text{s}$.",
+    "**Sijoitus.** $v={{v0}}\\,\\text{m/s}+{{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{m/s}-{{v0}}\\,\\text{m/s}\\approx a\\,t$. Nopeus on suurempi kuin alussa, koska kappale kiihtyy."
+   ]
+  },
+  "ln-levosta": {
+   "tilanne": {
+    "keskusta": "Raitiovaunu lähtee levosta keskustan pysäkiltä ja kiihtyy kiihtyvyydellä ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$.",
+    "kampus": "Raitiovaunu lähtee levosta yliopiston pysäkiltä ja kiihtyy kiihtyvyydellä ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$.",
+    "asema": "Raitiovaunu lähtee levosta rautatieaseman pysäkiltä ja kiihtyy kiihtyvyydellä ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske raitiovaunun nopeus kiihdytyksen lopussa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $a={{kiih}}\\,\\text{m/s}^{2}$, $t={{t}}\\,\\text{s}$. Kysytty: loppunopeus $v$.",
+    "**Periaate.** Kiihtyvyys on vakio, joten nopeus muuttuu joka sekunti yhtä paljon.",
+    "**Kaava.** $v=v_0+a\\,t=a\\,t$, koska $v_0=0$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m/s}$, $\\text{m/s}^{2}$ ja $\\text{s}$.",
+    "**Sijoitus.** $v={{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{m/s} }{{{kiih}}\\,\\text{m/s}^{2}}\\approx{{t}}\\,\\text{s}$."
+   ],
+   "kuva_alt": "Raitiovaunu kulkee kaupungin kadulla kahden pysäkin välillä."
+  },
+  "ln-jarrutus": {
+   "tilanne": {
+    "auto": "Auton nopeus on ${{v0}}\\,\\text{m/s}$. Se jarruttaa suoralla tiellä hidastuvuudella ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$.",
+    "moottoripyora": "Moottoripyörän nopeus on ${{v0}}\\,\\text{m/s}$. Se jarruttaa suoralla tiellä hidastuvuudella ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$.",
+    "juna": "Junan nopeus on ${{v0}}\\,\\text{m/s}$. Se jarruttaa suoralla radalla hidastuvuudella ${{kiih}}\\,\\text{m/s}^{2}$ ajan ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske nopeus jarrutuksen lopussa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v_0={{v0}}\\,\\text{m/s}$, $a={{kiih}}\\,\\text{m/s}^{2}$, $t={{t}}\\,\\text{s}$. Kysytty: loppunopeus $v$.",
+    "**Periaate.** Kiihtyvyys on vakio, joten nopeus muuttuu joka sekunti yhtä paljon. Jarrutuksessa kiihtyvyys on liikettä vastaan, joten nopeus pienenee.",
+    "**Kaava.** $v=v_0-a\\,t$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m/s}$, $\\text{m/s}^{2}$ ja $\\text{s}$.",
+    "**Sijoitus.** $v={{v0}}\\,\\text{m/s}-{{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{m/s}+{{kiih}}\\,\\text{m/s}^{2}\\cdot{{t}}\\,\\text{s}\\approx{{v0}}\\,\\text{m/s}$. Nopeus on pienempi kuin alussa."
+   ]
+  }
+ },
+ "virheet": {
+  "ln-ms-ilman-v0": "Alkunopeus puuttuu. Kiihtyvyys kertoo vain nopeuden muutoksen, joten se pitää yhdistää alkunopeuteen.",
+  "ln-ms-ilman-t": "Aika puuttuu kiihtyvyyden kertoimena. Nopeuden muutos on kiihtyvyys kertaa aika.",
+  "ln-levosta-jako": "Kiihtyvyyttä ei jaeta ajalla. Nopeuden muutos on kiihtyvyys kertaa aika.",
+  "ln-levosta-puolet": "Kerroin $\\tfrac12$ kuuluu kuljetun matkan kaavaan, ei nopeuden kaavaan.",
+  "ln-jarrutus-etumerkki": "Jarrutuksessa nopeus pienenee. Nopeuden muutos vähennetään alkunopeudesta, ei lisätä siihen.",
+  "ln-jarrutus-ilman-v0": "Alkunopeus puuttuu. Kiihtyvyys kertoo vain nopeuden muutoksen, joten se pitää yhdistää alkunopeuteen."
+ }
+}

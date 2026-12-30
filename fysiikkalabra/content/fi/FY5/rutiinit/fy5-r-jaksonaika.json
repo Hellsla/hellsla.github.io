@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Jaksonaika",
+ "variantit": {
+  "jousi": {
+   "tilanne": {
+    "*": "Punnus, jonka massa on ${{m}}\\,\\text{kg}$, värähtelee jousen päässä. Jousivakio on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on värähtelyn jaksonaika?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $k={{k}}\\,\\text{N/m}$. Kysytty: jaksonaika $T$",
+    "**Periaate.** Jousivärähtelijän jaksonaika riippuu massasta ja jousivakiosta, ei amplitudista.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $T=2\\pi\\sqrt{\\dfrac{ {{m}}\\,\\text{kg} }{ {{k}}\\,\\text{N/m} }}$",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Suurempi massa hidastaa ja jäykempi jousi nopeuttaa värähtelyä."
+   ],
+   "kuva_alt": "Seinään kiinnitetyn jousen päässä on punnus vaakasuoralla alustalla."
+  },
+  "heiluri": {
+   "tilanne": {
+    "*": "Heilurin pituus on ${{l}}\\,\\text{m}$. Heiluri heilahtelee pienin kulmin."
+   },
+   "kysymys": "Mikä on värähtelyn jaksonaika?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{m}$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: jaksonaika $T$",
+    "**Periaate.** Pienillä kulmilla heilurin jaksonaika riippuu langan pituudesta ja putoamiskiihtyvyydestä, ei massasta.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{l}{g}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $T=2\\pi\\sqrt{\\dfrac{ {{l}}\\,\\text{m} }{ 9{,}81\\,\\text{m/s}^2 }}$",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Metrin mittaisen heilurin jaksonaika on noin $2\\,\\text{s}$, ja pidempi heiluri on hitaampi."
+   ],
+   "kuva_alt": "Heiluri: punnus roikkuu langan päässä. Langan pituus on l."
+  }
+ },
+ "virheet": {
+  "nurin": "Juuren alla olevat suureet ovat väärin päin.",
+  "ilman-juurta": "Kaavassa on neliöjuuri.",
+  "ilman-kaksipii": "Kaavassa on kerroin $2\\pi$."
+ }
+}

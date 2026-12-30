@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c6571058d8294089
+CONTENT-HASH: ebfaad34b6741974
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- The earlier polish items (a stop-and-think item after the derivation of t, the ln inverse clause, a sharper linear-halving distractor in ennuste-1, hint 3 giving C in the fit task, workload at the upper edge of one lesson) are unchanged and remain optional.
+- content/en/FY8/fy8-9/inquiry.json:268 — the series table no longer says what its cells are (the old header had $N$) — add before it "The table gives the number $N$ of nuclei left in each series."
+- content/en/FY8/fy8-9/inquiry.json:378 — the answer no longer says why three figures — "$68.4\,\text{s}$, three significant figures, as in the pulse counts. The last figures are not certain: …".
 
 ## Checked
-- Delta: only the simulation's "calc" text in inquiry.json changed. It now says that every nucleus that has not yet decayed decays in the next interval with probability lambda*dt, however long it has survived. This repairs the memoryless idea, agrees with the model box ("regardless of its age"), adds no number, and gives no answer to any prediction before the student acts.
-- Wording is natural English, and the terms are unchanged. The experiments, the figures and the exit ticket are untouched, so the earlier judgement stands.
-- Hash checked at start and end.
+- Delta only: decay sentence now separates alpha/beta from gamma decay; unpredictability and probability follow as before.
+- Model answer: the series table and the summary table agree with the former single table (all 20 counts).
+- Sovitus solution: "several per cent" uncertainty agrees with the 1.6 % difference from the literature value.

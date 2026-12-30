@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b8ddb2da9bed5014
-none
+CONTENT-HASH: 0f15c47d7aeac2c2
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-9 L3-1280-6 (9-18, spring-constant regression) — the Formula block is nine rows tall, mostly one short equation per row, so it is the longest block in the set — acceptable as a derivation (each row is a step); optional: nothing needed.
+- [Minor] 9-23 reasonableness (not changed now) — "predicts the same (" , a display box, then "), because …" leaves loose parentheses — write the check as its own sentence without parentheses.
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains; no figure changed). Opened fy5-9 open-exercises-L3-1280-2 (9-20 end, 9-21 start), L3-1280-6 (nine-row regression block), L3-1280-9 (pendulum, seven-row block end and substitution).
-- Equals signs align, one step per row, symbolic order then substitution intact; no clipping or overflow. The shorter two- to four-row blocks and the ⇒ row of 9-25 not opened individually.
+- Delta: open-exercises-1280, -L2, -L3-1280 (sheets 3–6, the parts holding the changed tasks). Captures viewed five to a sheet at 60 % scale.
+- 9-15, 9-16 (new graph points and chains), 9-21 (new car task and solution), 9-24 (answer a): clean, nothing clipped.
+- 9-17 is a core task whose solution is closed in every capture: the "about 7 %" answer and reasonableness sentences were judged from the source diff. figures.json change is description text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

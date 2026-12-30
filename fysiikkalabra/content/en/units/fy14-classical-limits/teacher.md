@@ -4,7 +4,7 @@
 - **8–13 min, Predict.** Both predictions individually, committed with a short reason. Do not comment on them yet.
 - **13–28 min, Investigate.** Pairs read the black-body curves, find the pattern in the peak table ($\lambda_\text{max} T$ is constant) and predict the blue star's peak. Then the written description of the graph with the word bank.
 - **28–40 min, Theory summary.** Key idea, the ultraviolet catastrophe and the formula section together. The reflection: back to the predictions.
-- **40–60 min, Apply.** The worked example (filament lamp) step by step; the thermal-camera task. Then the timeline: pairs explore it, order the six steps, and do the one-minute biography talk and the short written text.
+- **40–60 min, Apply.** The worked example (filament lamp) step by step; the infrared task. Then the timeline: pairs explore it, order the six steps, and do the one-minute biography talk and the short written text.
 - **60–75 min, Check your understanding.** Three checks individually, the explanation task, the summary and the French corner in pairs.
 
 ## Plan for fast pairs and for running short of time

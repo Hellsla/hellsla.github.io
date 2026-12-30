@@ -9,7 +9,7 @@
 ## Ydinajatus
 Liikkeen kuvaaminen alkaa sopimuksesta. Valitaan suora, jota pitkin kappale liikkuu, ja sille origo ja positiivinen suunta: tämä on $x$-akseli. **Paikka** $x$ kertoo, missä kappale on origoon nähden. Etumerkki kertoo puolen: paikka $x = -3\,\text{m}$ on kolme metriä origosta negatiiviseen suuntaan. Aika $t$ mitataan kellolla, ja liike kuvataan kertomalla paikka jokaisella hetkellä.
 
-Kun kappale siirtyy paikasta $x_1$ paikkaan $x_2$, sen **siirtymä** on paikan muutos $\Delta x = x_2 - x_1$. Siirtymä on vektorisuure: sillä on suuruus ja suunta, ja suoralla suunta ilmoitetaan etumerkillä. Plus tarkoittaa positiivista suuntaa ja miinus vastakkaista. Siirtymä ei ole sama asia kuin kuljettu matka $s$. Matka on reitin pituus eikä se voi olla negatiivinen. Jos pyöräilijä ajaa kaupalle ja takaisin, matka on neljä kilometriä, mutta siirtymä on nolla, koska loppupaikka on sama kuin alkupaikka.
+Kun kappale siirtyy paikasta $x_1$ paikkaan $x_2$, sen **siirtymä** on paikan muutos $\Delta x = x_2 - x_1$. Siirtymä on vektorisuure: sillä on suuruus ja suunta, ja suoralla suunta ilmoitetaan etumerkillä. Plus tarkoittaa positiivista suuntaa ja miinus vastakkaista. Siirtymä ei ole sama asia kuin kuljettu matka $s$. Matka on reitin pituus eikä se voi olla negatiivinen. Jos pyöräilijä ajaa kaupalle ja takaisin, matka on neljä kilometriä, mutta siirtymä on nolla, koska loppupaikka on sama kuin alkupaikka. FY1:n luvussa *Tasainen liike – nopeus, paikka ja kuvaajat* paikkaa merkittiin kirjaimella $s$ ja yhtälö oli $s = s_0 + vt$. Tästä eteenpäin paikka on $x$ ja kirjain $s$ varataan kuljetulle matkalle. Yhtälö on sama: $x = x_0 + vt$.
 
 <svg data-fig="displacement" viewBox="0 0 600 392" role="img" aria-label="Kaavakuva kahdesta siirtymästä x-akselilla, akseli piirretty mittakaavassa. Ylhäällä kappale siirtyy paikasta x1 = 2 m paikkaan x2 = 8 m, joten siirtymä on +6 m ja osoittaa oikealle. Alhaalla kappale siirtyy paikasta x1 = 8 m paikkaan x2 = 3 m, joten siirtymä on −5 m ja osoittaa vasemmalle." style="max-width:100%;font-size:24px">
   <line x1="50" y1="104" x2="482" y2="104" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -215,7 +215,7 @@ x &= x_1 + v\,t
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 v &= \frac{x_2 - x_1}{t_2 - t_1} \\
@@ -238,7 +238,7 @@ x &= x_1 + v\,t \\
 **Järkevyys.** Ensimmäisten $40\,\text{s}$:n aikana paikka kasvoi $100\,\text{m}$, joten seuraavien $20\,\text{s}$:n aikana se kasvaa puolet siitä, $50\,\text{m}$. Paikka on $120\,\text{m} + 50\,\text{m} = 170\,\text{m}$, eli sama tulos. Nopeus $2{,}5\,\text{m/s}$ on noin $9\,\text{km/h}$, joka on hölkän vauhti. Nopeus on positiivinen, koska kuvaaja nousee.
 
 ## Yleinen virhekäsitys
-$(t,x)$-kuvaaja ei ole kuva kappaleen radasta: nouseva viiva ei tarkoita ylämäkeä, vaan sitä, että paikka kasvaa. Toinen virhe on pitää negatiivista nopeutta hitaana nopeutena. Etumerkki kertoo vain suunnan: nopeus $-3\,\text{m/s}$ on suuruudeltaan suurempi kuin $+2\,\text{m/s}$. Kolmas virhe on päätellä paikasta nopeus: kappale voi olla edellä ja liikkua silti hitaammin.
+$(t,x)$-kuvaaja ei ole kuva kappaleen radasta: nouseva viiva ei tarkoita ylämäkeä, vaan sitä, että paikka kasvaa. Toinen virhe on pitää negatiivista nopeutta hitaana nopeutena. Etumerkki kertoo vain suunnan: nopeus $-3\,\text{m/s}$ on suuruudeltaan suurempi kuin $+2\,\text{m/s}$. Kolmas virhe on päätellä paikasta nopeus: kappale voi olla toista edellä ja liikkua silti hitaammin.
 
 ## Tiivistelmä
 - Paikka $x$ kertoo, missä kappale on origoon nähden. Siirtymä $\Delta x = x_2 - x_1$ on paikan muutos, ja sen etumerkki kertoo suunnan. Matka on reitin pituus eikä ole negatiivinen.

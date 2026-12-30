@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 928cd137429d842f
+CONTENT-HASH: f34a3c0a528e51cf
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim-390 / sim-t100-390 — the paper-coloured velocity panel under the ice has only a faint shadow edge and a lot of empty lower space at rest; harmless, optional to tighten.
-- [Minor] sim-1280 — the new shadow strip at the panel edge reads as a slight dark seam beside the boards; fine, but keep it no stronger.
+- [Minor] inquiry.json, "How the calculation works", last sentence — "$\overline{v}_1$ is at the earliest the velocity at the moment of the break" is a literal, hard-to-parse phrasing — write "After the break, $\overline{v}_1$ is never taken from before the moment of the break, so the change is zero straight away."
+- [Minor] sim.js, smallest speed ($r = 0.5$ m, $T = 10$ s) — the to-scale velocity arrow is only a few pixels long and hardly reads at 390 px — consider a larger common arrow scale.
 
 ## Checked
-- docs/audits/2026-12-20-sim-grafiikka-fy5/fy5-3-ennen-jalkeen.png (before/after at 360, 390, 1280 px; start, running with earlier velocities, string cut).
-- fy5-3-sim-390, fy5-3-sim-t100-390, fy5-3-sim-1280, fy5-3-sim-t25-1280: puck and stake shading, string, rimmed blue arrows, the common start dot of the vectors, the panel, readout, controls.
-- Delta covers sim.js drawing only; figures.json unchanged (teacher-approved). The shading and shadows are soft. Labels, the vector colours (blue velocity, black change) and the geometry are unchanged, and the text stays legible. No clipping, no overlap and no change to the layout.
+- Delta: contact-1 (top, sim-390 and motion, fig-1 to fig-7), contact-5 (sim-1280, lab, theory, predict, tests), open-ennusta-1280-1.
+- Own 390 px render of the current preview simulation at the smallest speed: arrow and labels checked.
+- Changed English sentences read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

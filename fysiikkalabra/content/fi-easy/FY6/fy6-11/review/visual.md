@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 753940f7b6b3bd4f
+CONTENT-HASH: c249cd838cb0dbd3
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] Simulation canvas — the paper-toned background gradient makes the canvas slightly warmer than the page card; purely aesthetic, fine as is.
+- [Minor] lesson.md Kenttäviivat (outside this diff) — “vaikka äärettömän kauas” reads oddly — “jopa äärettömän kauas”.
 
 ## Checked
-- Delta (sim.js, canvas drawing only): fy6-11-sim-390, fy6-11-sim-1280, and the before/after sheet fy6-11-ennen-jalkeen.png (360, 390, 1280 px; field lines, vectors at edge, d = 2 cm).
-- Gradient background, plate shading, terminal knobs, ball highlight and field-line glow do not hide or change any label, sign, field line or the red force arrow; the colours (field green, force red) stay as before; labels stay LaTeX and legible, nothing clipped, no overflow.
-- The dense d = 2 cm state still reads clearly; the glow does not blur neighbouring lines.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: the diff; fy6-11-sim-390, fig-1–11, 17–21-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.

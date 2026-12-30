@@ -1,0 +1,342 @@
+{
+ "v": 1,
+ "id": "fy9-r-liikemaara",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-sailymislait"
+ ],
+ "taito": "liikemaara",
+ "siemen": 20261404,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "lm-kg",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "juoksija",
+     "alue": {
+      "m": [
+       "50.0",
+       "90.0"
+      ],
+      "v": [
+       "3.00",
+       "7.00"
+      ]
+     }
+    },
+    {
+     "id": "luistelija",
+     "alue": {
+      "m": [
+       "55.0",
+       "90.0"
+      ],
+      "v": [
+       "5.00",
+       "11.0"
+      ]
+     }
+    },
+    {
+     "id": "curling",
+     "alue": {
+      "m": [
+       "17.0",
+       "20.0"
+      ],
+      "v": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * v",
+    "yksikko": "kg*m/s",
+    "sn": [
+     "m",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "lm-kg-jako",
+     "kaava": "m / v"
+    },
+    {
+     "id": "lm-kg-nelio",
+     "kaava": "m * v^2"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus < 1000"
+   ]
+  },
+  {
+   "id": "lm-g",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tennis",
+     "alue": {
+      "m": [
+       "56.0",
+       "59.0"
+      ],
+      "v": [
+       "20.0",
+       "55.0"
+      ]
+     }
+    },
+    {
+     "id": "salibandy",
+     "alue": {
+      "m": [
+       "22.0",
+       "24.0"
+      ],
+      "v": [
+       "10.0",
+       "40.0"
+      ]
+     }
+    },
+    {
+     "id": "kiekko",
+     "alue": {
+      "m": [
+       "160",
+       "170"
+      ],
+      "v": [
+       "15.0",
+       "40.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * v",
+    "yksikko": "kg*m/s",
+    "sn": [
+     "m",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "lm-g-ei-kg",
+     "kaava": "m * v"
+    },
+    {
+     "id": "lm-g-jako",
+     "kaava": "m / v"
+    }
+   ]
+  },
+  {
+   "id": "lm-kmh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "km/h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pyorailija",
+     "alue": {
+      "m": [
+       "60.0",
+       "100"
+      ],
+      "v": [
+       "15.0",
+       "35.0"
+      ]
+     }
+    },
+    {
+     "id": "kelkkailija",
+     "alue": {
+      "m": [
+       "40.0",
+       "80.0"
+      ],
+      "v": [
+       "20.0",
+       "40.0"
+      ]
+     }
+    },
+    {
+     "id": "lautailija",
+     "alue": {
+      "m": [
+       "60.0",
+       "90.0"
+      ],
+      "v": [
+       "20.0",
+       "40.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * v",
+    "yksikko": "kg*m/s",
+    "sn": [
+     "m",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "lm-kmh-ei-ms",
+     "kaava": "m * v"
+    },
+    {
+     "id": "lm-kmh-kerroin",
+     "kaava": "m * v * 3.6"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus < 1000"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "lm-kg",
+   "syote": {
+    "m": "60.0",
+    "v": "5.00"
+   },
+   "vastaus": "300"
+  },
+  {
+   "variantti": "lm-kg",
+   "syote": {
+    "m": "50.0",
+    "v": "3.00"
+   },
+   "vastaus": "150"
+  },
+  {
+   "variantti": "lm-kg",
+   "syote": {
+    "m": "90.0",
+    "v": "7.00"
+   },
+   "vastaus": "630"
+  },
+  {
+   "variantti": "lm-kg",
+   "syote": {
+    "m": "72.5",
+    "v": "4.30"
+   },
+   "vastaus": "312"
+  },
+  {
+   "variantti": "lm-g",
+   "syote": {
+    "m": "57.0",
+    "v": "30.0"
+   },
+   "vastaus": "1.71"
+  },
+  {
+   "variantti": "lm-g",
+   "syote": {
+    "m": "22.0",
+    "v": "10.0"
+   },
+   "vastaus": "0.220"
+  },
+  {
+   "variantti": "lm-g",
+   "syote": {
+    "m": "170",
+    "v": "40.0"
+   },
+   "vastaus": "6.80"
+  },
+  {
+   "variantti": "lm-g",
+   "syote": {
+    "m": "58.5",
+    "v": "43.0"
+   },
+   "vastaus": "2.52"
+  },
+  {
+   "variantti": "lm-kmh",
+   "syote": {
+    "m": "72.0",
+    "v": "36.0"
+   },
+   "vastaus": "720"
+  },
+  {
+   "variantti": "lm-kmh",
+   "syote": {
+    "m": "60.0",
+    "v": "15.0"
+   },
+   "vastaus": "250"
+  },
+  {
+   "variantti": "lm-kmh",
+   "syote": {
+    "m": "90.0",
+    "v": "35.0"
+   },
+   "vastaus": "875"
+  },
+  {
+   "variantti": "lm-kmh",
+   "syote": {
+    "m": "65.0",
+    "v": "23.0"
+   },
+   "vastaus": "415"
+  }
+ ]
+}

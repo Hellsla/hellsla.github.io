@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 73f2450c89293d0b
+CONTENT-HASH: 8bca069fb3aadb39
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json Reasonableness: "fits a power-plant chain" is fine; the earlier tidy-up of repeated wording in the lesson Result step is still optional.
 
 ## Checked
-- Delta: opened intro-1280 (opening layout intact), theory-1280-1 (shortened Joule paragraph reads complete, "0.1 kg" in LaTeX, photo and figures unchanged), open-ennusta-1280 (cards and layout intact).
-- Other changes are wording only (solution Reasonableness sentence, feedback sentence); no figure, formula or layout change. Units remain LaTeX.
+- Delta (simulation buttons step relative to the view): fy2-2-sim-390, fy2-2-sim-1280, contact-3.
+- Own 390 px captures of the built preview after ▲, ▲, ▼: labels apart and unclipped, "below the view" message correct, no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

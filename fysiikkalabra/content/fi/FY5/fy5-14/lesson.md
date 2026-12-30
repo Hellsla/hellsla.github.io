@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Ääni on pitkittäinen paineaalto
-Kaiuttimen kalvo tai kitaran kieli värähtelee ja työntää ilman hiukkasia vuorotellen eteen ja taakse. Hiukkaset eivät kulje äänen mukana, vaan ne värähtelevät paikoillaan aallon etenemissuunnassa: ääni ilmassa on pitkittäinen aalto (luku *Aaltojen synty ja eteneminen*). Kohtaan, johon hiukkaset tiivistyvät, syntyy tihentymä, jossa paine on hieman suurempi kuin normaali ilmanpaine $p_0$. Tihentymien väliin jää harventuma, jossa paine on pienempi. Paineen vaihtelu on pientä: tavallisessa puheessa se on noin $0{,}02\,\text{Pa}$, kun ilmanpaine on noin $101\,\text{kPa}$. Ääni tarvitsee väliaineen, kuten kaasun, nesteen tai kiinteän aineen. Tyhjiössä ääni ei etene.
+Kaiuttimen kalvo tai kitaran kieli värähtelee ja työntää ilman hiukkasia vuorotellen eteen ja taakse. Hiukkaset eivät kulje äänen mukana, vaan ne värähtelevät paikoillaan aallon etenemissuunnassa: ääni ilmassa on pitkittäinen aalto (luku *Aaltojen synty ja eteneminen*). Kohtaan, johon hiukkaset tiivistyvät, syntyy tihentymä, jossa paine on hieman suurempi kuin normaali ilmanpaine $p_0$. Tihentymien väliin jää harventuma, jossa paine on pienempi. Paineen vaihtelu on pientä: tavallisessa puheessa se on noin $0{,}02\,\text{Pa}$, kun ilmanpaine on noin $101\,\text{kPa}$. Ääni tarvitsee väliaineen, kuten kaasun, nesteen tai kiinteän aineen. Tyhjiössä ääni ei etene. Kiinteässä aineessa voi edetä myös poikittaisia aaltoja.
 
 <svg data-fig="pitkittainen" viewBox="0 0 600 356" role="img" aria-label="Kaavakuva, ei mittakaavassa. Ylhäällä vasemmalla kaiutin, jonka edessä on ilmaa putkessa. Ilman hiukkaset on piirretty sinisinä pisteinä, ja ne ovat paikoin tiheässä ja paikoin harvassa: tiheät kohdat ovat tihentymiä ja harvat harventumia. Hiukkaset värähtelevät edestakaisin aallon etenemissuunnassa, mitä esittää pieni kaksipäinen nuoli, ja aalto etenee oikealle, mitä esittää sininen nuoli. Alhaalla on saman hetken paine paikan funktiona: käyrä vaihtelee normaalin ilmanpaineen p0 molemmin puolin, ja sen huiput ovat tihentymien kohdalla. Kahden vierekkäisen tihentymän etäisyys on aallonpituus lambda." style="max-width:100%;font-size:24px">
   <rect x="86" y="70" width="470" height="68" fill="#eef5f9"/>
@@ -289,9 +289,9 @@ Kahden peräkkäisen tihentymän etäisyys on aallonpituus $\lambda$. Kuten kaik
   <foreignObject x="155.5" y="241.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kuuloalue}$</div></foreignObject>
   <foreignObject x="337.5" y="241.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ultraääni}$</div></foreignObject>
   <line x1="119.5" y1="166" x2="119.5" y2="152" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="84.5" y="125.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{Hz}$</div></foreignObject>
+  <foreignObject x="123.5" y="125.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$20\,\text{Hz}$</div></foreignObject>
   <line x1="311.5" y1="166" x2="311.5" y2="152" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="270" y="125.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{kHz}$</div></foreignObject>
+  <foreignObject x="224.5" y="125.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$20\,\text{kHz}$</div></foreignObject>
   <line x1="36" y1="48" x2="36" y2="164" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <circle cx="36" cy="181" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
   <foreignObject x="30" y="19.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{maanjäristys}$</div></foreignObject>
@@ -316,9 +316,9 @@ Huilu, viulu ja laulaja voivat tuottaa saman sävelen, ja silti ne kuulostavat e
 ```latex
 f_n = n f_1, \quad n = 1, 2, 3, \ldots
 ```
-missä $f_n$ on sarjan $n$:s taajuus (Hz) ja $f_1$ perustaajuus (Hz). Äänenkorkeuden kuulemme perustaajuudesta. Sointiväri riippuu siitä, kuinka voimakkaita yläsävelet ovat perustaajuuteen verrattuna. Äänirauta tuottaa lähes puhtaan siniaallon, jossa on vain perustaajuus.
+missä $f_n$ on sarjan $n$:s taajuus (Hz) ja $f_1$ perustaajuus (Hz). Sarjan jäseniä kutsutaan osasäveliksi eli ääneksiksi tai harmonisiksi: ensimmäinen osasävel on perustaajuus $f_1$, ja toinen osasävel $2f_1$ on ensimmäinen yläsävel. Äänenkorkeuden kuulemme perustaajuudesta. Sointiväri riippuu siitä, kuinka voimakkaita yläsävelet ovat perustaajuuteen verrattuna. Äänirauta tuottaa lähes puhtaan siniaallon, jossa on vain perustaajuus. Joidenkin soittimien, kuten monien lyömäsoittimien, yläsävelet eivät ole harmonisia.
 
-<svg data-fig="sointi" viewBox="0 0 600 372" role="img" aria-label="Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: äänirauralla on yksi piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden monikerroilla, ja piikit pienenevät taajuuden kasvaessa." style="max-width:100%;font-size:24px">
+<svg data-fig="sointi" viewBox="0 0 600 372" role="img" aria-label="Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: ääniraudalla on yksi piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden monikerroilla, ja piikit pienenevät taajuuden kasvaessa." style="max-width:100%;font-size:24px">
   <foreignObject x="171" y="7.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$p(t)$</div></foreignObject>
   <foreignObject x="377.5" y="7.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{spektri}$</div></foreignObject>
   <foreignObject x="16" y="31.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{äänirauta}$</div></foreignObject>
@@ -381,7 +381,7 @@ Perustaajuus on alin huippu, $250\,\text{Hz}$. Muut huiput ovat sen monikertoja 
 ```
 
 ### FFT-spektri
-Mikrofoni mittaa ilmanpaineen vaihtelua ajan funktiona. Mittausohjelma laskee tästä mittaussarjasta äänen spektrin eli FFT-kuvaajan (*Fast Fourier Transform*, nopea Fourier-muunnos). Spektri näyttää, mitä taajuuksia äänessä on ja kuinka voimakkaina. Jokainen äänen siniaaltoinen osa näkyy piikkinä omalla taajuudellaan, samaan tapaan kuin luvussa *Aaltojen yhteisvaikutus: superpositio ja interferenssi* monimutkainen aalto koottiin siniaaltojen summana. Soittimen spektrissä piikit ovat harmonisen sarjan taajuuksilla, joten vierekkäisten piikkien väli on perustaajuus. Perustaajuus on yleensä myös alimman piikin taajuus, mutta korkein piikki ei aina ole perustaajuuden kohdalla.
+Mikrofoni mittaa ilmanpaineen vaihtelua ajan funktiona. Mittausohjelma laskee tästä mittaussarjasta äänen spektrin eli FFT-kuvaajan (*Fast Fourier Transform*, nopea Fourier-muunnos). Spektri näyttää, mitä taajuuksia äänessä on ja kuinka voimakkaina. Jokainen äänen siniaaltoinen osa näkyy piikkinä omalla taajuudellaan, samaan tapaan kuin luvussa *Aaltojen yhteisvaikutus: superpositio ja interferenssi* monimutkainen aalto koottiin siniaaltojen summana. Kielisoittimen ja puhaltimen spektrissä piikit ovat likimain harmonisen sarjan taajuuksilla. Kielessä ja molemmista päistä avoimessa putkessa vierekkäisten piikkien väli on perustaajuus; toisesta päästä suljetussa putkessa väli on kaksi kertaa perustaajuus. Perustaajuus on yleensä myös alimman piikin taajuus, mutta korkein piikki ei aina ole perustaajuuden kohdalla.
 
 ## Kaava: Huojunta ja Dopplerin ilmiö
 
@@ -410,7 +410,7 @@ missä $f_\text{H}$ on huojuntataajuus (Hz) ja $f_1$ ja $f_2$ äänten taajuudet
   <line x1="124" y1="184" x2="124" y2="286" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <line x1="342" y1="184" x2="342" y2="286" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <path d="M124,282 V290 H342 V282" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
-  <foreignObject x="216.5" y="301.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$T_\text{H}$</span></div></foreignObject>
+  <foreignObject x="216.5" y="305.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_\text{H}$</div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -428,7 +428,7 @@ Kun äänilähde liikkuu, jokainen aaltorintama lähtee siitä kohdasta, jossa l
 
 <svg data-fig="doppler" viewBox="0 0 600 424" role="img" aria-label="Kaavakuva ylhäältä katsottuna, kaksi tilannetta allekkain. Ylhäällä lähde liikkuu oikealle nopeudella, joka on 0,4 kertaa äänen nopeus, mitä esittää sininen nopeusnuoli. Aaltorintamat ovat ympyröitä, jotka ovat lähteneet lähteen aiemmista paikoista, joten ne ovat lähteen edessä tiheässä ja sen takana harvassa. Oikealla olevan kuulijan A suunnassa aallonpituus lambda A on lyhyt ja vasemmalla olevan kuulijan B suunnassa aallonpituus lambda B pitkä. Alhaalla lähde on paikallaan ja aaltorintamat ovat samankeskisiä ympyröitä yhtä suurin välein. Kuulija liikkuu vasemmalle kohti lähdettä, mitä esittää sininen nopeusnuoli; aallonpituus lambda on sama kaikkiin suuntiin." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-14-doppler.webp" x="0" y="0" width="600" height="432.5" preserveAspectRatio="none"/>
-  <foreignObject x="384" y="65.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_\text{L}$</div></foreignObject>
+  <foreignObject x="384" y="65.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}_\text{L}$</span></div></foreignObject>
   <foreignObject x="556" y="169.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
   <foreignObject x="24" y="169.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
   <foreignObject x="352.5" y="189.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\lambda_\text{A}$</div></foreignObject>
@@ -468,6 +468,39 @@ missä $v_\text{H}$ on kuulijan eli havaitsijan nopeus (m/s) ja muut suureet kut
 Oikean kaavan voi tarkistaa säännöllä: lähestyminen nostaa kuultua taajuutta ja loittoneminen laskee sitä. Valitse siis kaava, joka antaa lähestyttäessä $f > f_0$ ja loitottaessa $f < f_0$. Nopeudet mitataan ilman suhteen, kun ilma on paikallaan eli tuulta ei ole. Kaavat koskevat liikettä lähteen ja kuulijan välisellä suoralla, ja ne pätevät, kun vain toinen liikkuu ja lähteen nopeus on pienempi kuin äänen nopeus. Kun nopeus on paljon pienempi kuin äänen nopeus, molemmat kaavat antavat lähes saman muutoksen, noin $f_0 \cdot \tfrac{v_\text{L}}{v}$ tai $f_0 \cdot \tfrac{v_\text{H}}{v}$.
 
 ## Esimerkki
+Viulun A-kieltä viritetään ääniraudalla, jonka taajuus on $440\,\text{Hz}$. Kun kieli ja äänirauta soivat yhtä aikaa, kuuluu $3$ voimakasta hetkeä sekunnissa. Kun kieltä kiristetään hieman, huojunta hidastuu. Mikä oli kielen taajuus ennen kiristämistä?
+
+<!-- vaihe -->
+
+**Tunnetut ja kysytty.** Ääniraudan taajuus $f_\text{rauta} = 440\,\text{Hz}$ ja huojuntataajuus $f_\text{H} = 3\,\text{Hz}$. Kiristäminen hidastaa huojuntaa.
+
+Kysytään kielen taajuutta $f_\text{kieli}$ ennen kiristämistä.
+
+<!-- vaihe -->
+
+**Periaate.** Huojuntataajuus on taajuuksien erotuksen suuruus, $f_\text{H} = |f_1 - f_2|$. Se ei kerro, kumpi taajuus on suurempi, joten tarvitaan toinen havainto.
+
+<!-- vaihe -->
+
+**Kaava ratkaistuna.** $f_\text{kieli} = f_\text{rauta} - f_\text{H}$ tai $f_\text{kieli} = f_\text{rauta} + f_\text{H}$.
+
+<!-- vaihe -->
+
+**Yksikkömuunnokset.** Molemmat taajuudet ovat hertseinä, joten muunnoksia ei tarvita.
+
+<!-- vaihe -->
+
+**Sijoitus.** $440\,\text{Hz} - 3\,\text{Hz} = 437\,\text{Hz}$ tai $440\,\text{Hz} + 3\,\text{Hz} = 443\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Tulos.** Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa taajuutta (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*). Huojunta hidastui, joten ero pieneni, eli kieli oli ääniraudan alapuolella: $437\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Järkevyys.** Jos kieli olisi ollut $443\,\text{Hz}$, kiristäminen olisi kasvattanut eroa ja huojunta olisi nopeutunut.
+
+## Syventävä esimerkki
 Juna ajaa suoraa rataa tasaisella nopeudella $108\,\text{km/h}$ ja soittaa äänimerkkiä, jonka taajuus on $311\,\text{Hz}$. Matkustaja seisoo laiturilla aivan radan vieressä, joten juna tulee suoraan häntä kohti ja loittonee suoraan hänestä poispäin. Minkä taajuuden matkustaja kuulee junan lähestyessä ja minkä sen loitotessa, ja kuinka paljon taajuus laskee ohitushetkellä? Ilma on tyyntä, ja äänen nopeus on $340\,\text{m/s}$.
 
 <!-- vaihe -->
@@ -525,11 +558,11 @@ Todellisuudessa matkustaja on hieman radan sivussa, joten taajuus ei laske hetke
 ## Yleinen virhekäsitys
 Moni ajattelee, että lähestyvän sireenin ääni nousee koko ajan sitä mukaa kuin auto tulee lähemmäs. Kuultu taajuus riippuu kuitenkin nopeudesta, ei etäisyydestä. Kun ambulanssi ajaa tasaisella nopeudella suoraan kohti kuulijaa, kuultu taajuus on koko lähestymisen ajan sama ja suurempi kuin $f_0$, ja ohitushetkellä se laskee. Lähestyessä kasvaa äänen voimakkuus, ei sen korkeus. Jos kuulija seisoo tien sivussa, muutos tapahtuu ohituksen aikana liukuvasti, koska kuultuun taajuuteen vaikuttaa vain se osa nopeudesta, joka osoittaa kohti kuulijaa tai hänestä poispäin.
 
-Toinen virhe on luulla, että lähteen liike muuttaa äänen nopeutta tai lähteen omaa taajuutta. Ääni etenee ilman suhteen nopeudella $v$, liikkui lähde tai ei, ja sireeni värähtelee koko ajan taajuudella $f_0$. Liikkuva lähde muuttaa aallonpituutta, ja liikkuva kuulija muuttaa sitä, kuinka usein hän kohtaa aaltorintamia. Kolmas virhe on lukea spektristä äänenkorkeudeksi korkeimman piikin taajuus: perustaajuus on harmonisen sarjan alin taajuus ja piikkien väli, vaikka jokin yläsävel olisi sitä voimakkaampi.
+Toinen virhe on luulla, että lähteen liike muuttaa äänen nopeutta tai lähteen omaa taajuutta. Ääni etenee ilman suhteen nopeudella $v$, liikkui lähde tai ei, ja sireeni värähtelee koko ajan taajuudella $f_0$. Liikkuva lähde muuttaa aallonpituutta, ja liikkuva kuulija muuttaa sitä, kuinka usein hän kohtaa aaltorintamia. Kolmas virhe on lukea spektristä äänenkorkeudeksi korkeimman piikin taajuus: perustaajuus on harmonisen sarjan alin taajuus, vaikka jokin yläsävel olisi sitä voimakkaampi.
 
 ## Tiivistelmä
-- Ääni on pitkittäinen paineaalto, jossa tihentymät ja harventumat etenevät väliaineessa. Äänen nopeus riippuu väliaineesta ja kaasussa lämpötilasta; ilmassa se on noin $340\,\text{m/s}$. Nopeus määritetään mittaamalla äänen kulkuaika tunnetulla matkalla.
+- Ääni on ilmassa ja nesteissä pitkittäinen paineaalto, jossa tihentymät ja harventumat etenevät väliaineessa. Äänen nopeus riippuu väliaineesta ja kaasussa lämpötilasta; ilmassa se on noin $340\,\text{m/s}$. Nopeus määritetään mittaamalla äänen kulkuaika tunnetulla matkalla.
 - Äänenkorkeus määräytyy taajuudesta. Ihmisen kuuloalue on noin $20\,\text{Hz}$–$20\,\text{kHz}$; matalampi ääni on infraääntä ja korkeampi ultraääntä.
-- Sointiväri riippuu yläsävelten voimakkuuksista. Soittimen osasävelet muodostavat harmonisen sarjan $f_n = n f_1$, ja FFT-spektri näyttää ne piikkeinä.
+- Sointiväri riippuu yläsävelten voimakkuuksista. Kieli- ja puhallinsoittimien osasävelet muodostavat likimain harmonisen sarjan $f_n = n f_1$, ja FFT-spektri näyttää ne piikkeinä.
 - Kun kaksi lähes samantaajuista ääntä soi yhtä aikaa, kuuluu huojunta, jonka taajuus on $f_\text{H} = |f_1 - f_2|$.
 - Dopplerin ilmiö: lähestyminen nostaa ja loittoneminen laskee kuultua taajuutta. Lisätiedoksi: liikkuvalle lähteelle $f = f_0 \cdot \tfrac{v}{v - v_\text{L}}$ lähestyttäessä ja $f = f_0 \cdot \tfrac{v}{v + v_\text{L}}$ loitottaessa, liikkuvalle kuulijalle $f = f_0 \cdot \tfrac{v + v_\text{H}}{v}$ lähestyttäessä ja $f = f_0 \cdot \tfrac{v - v_\text{H}}{v}$ loitottaessa.

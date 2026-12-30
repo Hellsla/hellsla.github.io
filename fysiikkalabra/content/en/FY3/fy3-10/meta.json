@@ -21,5 +21,12 @@
     "combined gas law"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-boylen-laki": "When the amount and temperature of a gas stay the same, $pV$ is constant.",
+    "card:fy3-isobaarinen-muutos": "When pressure and amount are constant, $V$ is proportional to the kelvin temperature.",
+    "card:fy3-kaasun-paine": "Gas pressure comes from particles colliding with the walls.",
+    "card:fy3-kelvinasteikko": "The temperature in kelvins is $T = \\theta + 273{,}15\\,\\text{K}$ ($\\theta$ in degrees Celsius).",
+    "math:potenssit": "When dividing powers of ten, subtract the exponents: $10^{23} : 10^{21} = 10^{2}$."
+  }
 }

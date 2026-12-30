@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 37ae6d8a6964846e
+CONTENT-HASH: 0ab49834e99cbe52
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-10/exercises/exercises.json:353 — L2-10 ei sano, mitä lopuksi tehdään — lisää loppuun "Valitse suuruusluokka."
+- content/fi-easy/FY3/fy3-10/exercises/solutions.md:199 — "ainemäärä pieneni enemmän kuin paine" vertaa eri suureita — "Siksi ainemäärä pieneni suhteessa enemmän kuin paine."
+
 ## Checked
-- Diff: the feedback of the distractor "n = p/(RT)" in L2-10 no longer quotes a number (41 mol), so it cannot clash with the key.
-- It still repairs the misconception: V belongs in the equation, and the result would be the same for a closet.
-- The other distractor feedbacks (floor area, °C, R = 0,0831) are unchanged and their numbers hold.
-- Judged from the packet diff and context; captures not opened. Hash unchanged at start and end.
+- Delta: välituloksiin lisätyt numerot ovat johdonmukaisia; vastaukset ennallaan.
+- Uusi lämpötilaperustelu nimeää syyn. Kuvakaappauksia ei avattu.

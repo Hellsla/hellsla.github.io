@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3d77db712e00ae54
+CONTENT-HASH: 9fc864161e712278
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: L1-06 answer and correct option changed from "pitää vuon ennallaan" to "yrittää pitää vuon ennallaan"; hash identical at start and end.
-- New wording is right physics and matches fi ("pyrkii pitämään"): the induced field opposes the decrease of flux but does not keep the flux constant; the overstatement is removed.
-- `answer` equals the `correct: true` option text word for word; exactly one option of L1-06 is correct.
-- Distractor feedback (exercises.json:57) and solutions.md:47–48 already say "yrittää pitää vuon ennallaan": answer, options, feedback and solution now agree.
-- Correct option's feedback: induced field in the ring's centre along the magnet's field, S pole facing the receding N pole, attraction opposes the motion: correct.
-- No number, unit, tolerance or answers.py line changed.
+- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
+- L3-06: "an aluminium tube" fits, the graph alone gives the force; 0.4415 N : 1.6 N·s/m = 0.276 m/s.
+- L2 power: 0.40 N · 0.25 m/s = 0.10 W; $1.0 \cdot 10^2$ mW now shows two figures.
+- Tangent and secant: for an exponential approach the symmetric secant is about 7 % steeper, so "slightly greater" is right.
+- Sheet task: sum of the ratios 4.8055, k = 1.201 W/mm², 0.147 W; the induced electric field is proportional to the thickness, right.

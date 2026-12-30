@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Radiation dose",
+ "variantit": {
+  "annos": {
+   "tilanne": {
+    "kilpirauhanen": "A thyroid gland has a mass of ${{m}}\\,\\text{kg}$ and absorbs the energy $E={{E}}\\,\\text{mJ}$ from radiation.",
+    "keuhkot": "A pair of lungs have a mass of ${{m}}\\,\\text{kg}$ and absorb the energy $E={{E}}\\,\\text{mJ}$ from radiation.",
+    "maksa": "A liver has a mass of ${{m}}\\,\\text{kg}$ and absorbs the energy $E={{E}}\\,\\text{mJ}$ from radiation."
+   },
+   "kysymys": "Calculate the absorbed dose in $\\text{mGy}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$. Asked: the absorbed dose $D$ in $\\text{mGy}$.",
+    "**Principle.** The absorbed dose is the energy left in the tissue per unit mass.",
+    "**Formula.** $D=\\dfrac{E}{m}$",
+    "**Conversions.** $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$ and $1\\,\\text{Gy}=1\\,\\text{J/kg}$, so $1\\,\\text{mJ/kg}=1\\,\\text{mGy}$.",
+    "**Substitution.** $D=\\dfrac{ {{E}}\\cdot10^{-3}\\,\\text{J} }{ {{m}}\\,\\text{kg} }$",
+    "**Answer.** $D={{a}}\\,\\text{mGy}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $Dm={{a}}\\,\\text{mGy}\\cdot{{m}}\\,\\text{kg}\\approx{{E}}\\,\\text{mJ}$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "kilpirauhanen": "A thyroid gland has a mass of ${{m}}\\,\\text{kg}$. The absorbed dose is $D={{D}}\\,\\text{mGy}$.",
+    "keuhkot": "A pair of lungs have a mass of ${{m}}\\,\\text{kg}$. The absorbed dose is $D={{D}}\\,\\text{mGy}$.",
+    "maksa": "A liver has a mass of ${{m}}\\,\\text{kg}$. The absorbed dose is $D={{D}}\\,\\text{mGy}$."
+   },
+   "kysymys": "Calculate the absorbed energy in $\\text{mJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $D={{D}}\\,\\text{mGy}$, $m={{m}}\\,\\text{kg}$. Asked: the energy $E$ in $\\text{mJ}$.",
+    "**Principle.** The absorbed dose is the energy left in the tissue per unit mass.",
+    "**Formula.** $D=\\dfrac{E}{m}$, so $E=Dm$",
+    "**Conversions.** $1\\,\\text{mGy}=10^{-3}\\,\\text{J/kg}$.",
+    "**Substitution.** $E={{D}}\\cdot10^{-3}\\,\\text{J/kg}\\cdot{{m}}\\,\\text{kg}$",
+    "**Answer.** $E={{a}}\\,\\text{mJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{E}{m}=\\dfrac{ {{a}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }\\approx{{D}}\\,\\text{mGy}$."
+   ]
+  },
+  "ekvivalentti": {
+   "tilanne": {
+    "keuhkot": "Alpha radiation from radon decay products gives the lungs an absorbed dose of $D={{D}}\\,\\text{mGy}$. The dose is the average over the whole tissue. The radiation weighting factor of alpha radiation is $w_\\text{R}={{w}}$.",
+    "maksa": "An alpha emitter inside the body gives the liver an absorbed dose of $D={{D}}\\,\\text{mGy}$. The dose is the average over the whole tissue. The radiation weighting factor of alpha radiation is $w_\\text{R}={{w}}$.",
+    "luuydin": "An alpha emitter collected in the bones gives the bone marrow an absorbed dose of $D={{D}}\\,\\text{mGy}$. The dose is the average over the whole tissue. The radiation weighting factor of alpha radiation is $w_\\text{R}={{w}}$."
+   },
+   "kysymys": "Calculate the equivalent dose in $\\text{mSv}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $D={{D}}\\,\\text{mGy}$, $w_\\text{R}={{w}}$. Asked: the equivalent dose $H$ in $\\text{mSv}$.",
+    "**Principle.** The same absorbed dose does different harm for different kinds of radiation. The weighting factor takes this into account.",
+    "**Formula.** $H=w_\\text{R}D$",
+    "**Conversions.** $w_\\text{R}$ is a pure number and $1\\,\\text{Sv}=1\\,\\text{J/kg}$, so $\\text{mGy}$ times $w_\\text{R}$ gives $\\text{mSv}$.",
+    "**Substitution.** $H={{w}}\\cdot{{D}}\\,\\text{mGy}$",
+    "**Answer.** $H={{a}}\\,\\text{mSv}$. The dose has {{sn}} significant figures and $w_\\text{R}$ is an agreed exact factor, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{H}{w_\\text{R}}=\\dfrac{ {{a}}\\,\\text{mSv} }{ {{w}} }\\approx{{D}}\\,\\text{mGy}$."
+   ]
+  }
+ },
+ "virheet": {
+  "annos-kerrottu": "The energy and the mass have been multiplied. The absorbed dose is energy per unit mass: $D=\\dfrac{E}{m}$.",
+  "annos-muunnos": "The unit conversion went wrong: $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$ and $1\\,\\text{mJ/kg}=1\\,\\text{mGy}$, so the number does not need to be multiplied by 1000.",
+  "energia-jaettu": "The dose has been divided by the mass. Since $D=\\dfrac{E}{m}$, the energy is $E=Dm$.",
+  "energia-nurin": "The mass has been divided by the dose. Solve $D=\\dfrac{E}{m}$ for the energy: $E=Dm$.",
+  "ekv-ei-painotusta": "The radiation weighting factor is missing. The equivalent dose is $H=w_\\text{R}D$.",
+  "ekv-nurin": "The weighting factor has been divided by the dose. The equivalent dose is the product $H=w_\\text{R}D$."
+ }
+}

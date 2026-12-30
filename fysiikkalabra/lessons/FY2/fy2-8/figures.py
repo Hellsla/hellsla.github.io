@@ -40,8 +40,8 @@ def greenhouse():
     f = Fig("fy28-gh", 440, "Periaatekuva, ei mittakaavassa: kasvihuoneilmiö. Auringon säteily (oranssi nuoli), näkyvä valo ja "
             "lähi-infrapuna, kulkee suurelta osin ilmakehän läpi ja lämmittää maanpinnan. Lämmin maanpinta lähettää "
             "lämpösäteilyä ylöspäin (punaiset nuolet), ja ilmakehän kasvihuonekaasut imevät sen. Kaasut säteilevät energian "
-            "uudelleen: osa palaa takaisin alas maanpinnalle ja osa karkaa avaruuteen. Nuolten paksuus havainnollistaa suuntaa, "
-            "ei tarkkoja energioita.")
+            "uudelleen: osa palaa takaisin alas maanpinnalle ja osa karkaa avaruuteen. Nuolten paksuudet "
+            "eivät ole mittakaavassa.")
     f.defs_add(f'<linearGradient id="fy28-heat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HEAT_LIGHT}"/><stop offset="1" stop-color="{HEAT}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy28-ir" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HOT_LIGHT}"/><stop offset="1" stop-color="{HOT}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy28-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{SAND_LIGHT}"/><stop offset="1" stop-color="{SAND}"/></linearGradient>')
@@ -74,12 +74,12 @@ def greenhouse():
 
 
 def emissions():
-    f = Fig("fy28-em", 450, "Vaakapylväskaavio sähköntuotannon elinkaaren päästökertoimista yksikössä g hiilidioksidiekvivalenttia "
+    f = Fig("fy28-em", 480, "Vaakapylväskaavio sähköntuotannon elinkaaren päästökertoimista yksikössä g hiilidioksidiekvivalenttia "
             "kilowattituntia kohti (IPCC AR5, työryhmä III, liite III, pyöristetyt mediaanit): kivihiili 820, maakaasu 490, "
             "biomassa 230, aurinkosähkö 41–48, vesivoima 24, ydinvoima 12 ja tuulivoima 11–12. Pylväiden pituudet ovat "
             "mittakaavassa: kivihiilen pylväs on noin 70 kertaa ydinvoiman pylvään pituinen. Fossiilisten polttoaineiden "
             "pylväät ovat tummanharmaita, muiden tuotantotapojen vaaleanharmaita; selite on kuvan alla.")
-    f.tex(150, 24, r"e\ \left(\text{g}\ \text{CO}_2\text{-ekv.}/\text{kWh}\right)", "start", w=360)
+    f.tex(542, 414, r"e\ \left(\text{g}\ \text{CO}_2\text{-ekv.}/\text{kWh}\right)", "end", w=360)     # the quantity of the horizontal axis
     x0, per = 150, 0.44
     for t in (200, 400, 600, 800):
         f.line(x0 + t * per, 52, x0 + t * per, 352, RULE_LIGHT, 1.5)
@@ -99,10 +99,10 @@ def emissions():
         if t: f.line(x0 + t * per, 352, x0 + t * per, 359, INK, 2)
         f.tex(x0 + t * per, 380, str(t), "middle", MUTED, w=60)
     # legend: what the two shades mean
-    f.rect(150, 413, 28, 22, IRON, None, 1.5, 2)
-    f.tex(186, 424, r"\text{fossiilinen}", "start", w=140)
-    f.rect(350, 413, 28, 22, ALUMINIUM, METAL_EDGE, 1.5, 2)
-    f.tex(386, 424, r"\text{muu}", "start", w=60)
+    f.rect(150, 443, 28, 22, IRON, None, 1.5, 2)
+    f.tex(186, 454, r"\text{fossiilinen}", "start", w=140)
+    f.rect(350, 443, 28, 22, ALUMINIUM, METAL_EDGE, 1.5, 2)
+    f.tex(386, 454, r"\text{muu}", "start", w=60)
     return f.svg()
 
 
@@ -144,8 +144,31 @@ def pick_pass():
     return _gh_option("fy28-pp", _GH + "Auringon säteily kulkee ilmakehän läpi maanpinnalle. Maanpinnalta nousee paksu punainen nuoli ilmakehään; sieltä osa palaa paksuna nuolena alas ja osa jatkaa ohuena nuolena avaruuteen.",
                       [(110, 82, 216, 284, HEAT, 20), (330, 286, 330, 212, HOT, 22), (470, 210, 470, 286, HOT, 16), (470, 146, 470, 56, HOT, 8)])
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import HOT, INK
 
-FIGURES = {"hero": hero, "greenhouse": greenhouse, "emissions": emissions,
+
+CO2 = [(1960, 317), (1965, 320), (1970, 326), (1975, 331), (1980, 339), (1985, 346), (1990, 354), (1995, 361),
+       (2000, 370), (2005, 380), (2010, 390), (2015, 401), (2020, 414)]
+def co2():
+    f = _fl.Fig("d2-co2", 440, "Kuvaaja: ilmakehän hiilidioksidipitoisuus Mauna Loan mittausasemalla vuosina 1960–2020 "
+            "viiden vuoden välein. Pitoisuus kasvaa 317 ppm:stä 414 ppm:ään. Katkoviiva näyttää "
+            "esiteollisen tason 280 ppm. Pystyakseli alkaa arvosta 260 ppm eikä nollasta.")
+    ax = _fl.Axes(f, (96, 340), (500, 50), x=(1955, 2025), y=(260, 440), xticks=[1960, 1980, 2000, 2020],
+              yticks=[280, 320, 360, 400, 440], xlabel="", ylabel=r"c\ (\text{ppm})", origin_label=False)
+    f.line(ax.x0, ax.Y(280), ax.x1, ax.Y(280), HOT, 3, "10 7")
+    f.tex(ax.X(2023), ax.Y(280) - 20, r"\text{esiteollinen taso } 280\,\text{ppm}", "end", HOT)
+    ax.line(CO2, INK, 3.5)
+    for y, c in CO2: ax.point(y, c, INK, 5)
+    f.tex(ax.X(1960), ax.Y(317) - 24, r"317", "middle")
+    f.tex(ax.X(2020) - 14, ax.Y(414) - 16, r"414", "end")
+    f.tex(300, 396, r"\text{vuosi}", "middle")
+    return f.svg()
+
+
+FIGURES = {"co2": co2, "hero": hero, "greenhouse": greenhouse, "emissions": emissions,
            "pick-reflect": pick_reflect, "pick-absorb": pick_absorb, "pick-source": pick_source, "pick-pass": pick_pass}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {

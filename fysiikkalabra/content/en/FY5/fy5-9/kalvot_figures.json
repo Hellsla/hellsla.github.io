@@ -1,0 +1,17 @@
+{
+ "Kaksi värähtelijää: ylhäällä jousen päässä oleva kappale vaakasuoralla alustalla, alhaalla heiluri.": "Two oscillators: at the top a body on the end of a spring on a horizontal surface, at the bottom a pendulum.",
+ "Kolme hetkeä allekkain: ääriasennoissa x = A ja x = −A voima ja kiihtyvyys osoittavat kohti tasapainoasemaa ja nopeus on nolla; tasapainoasemassa x = 0 voima on nolla ja nopeus suurin.": "Three moments one below the other: at the extreme positions x = A and x = −A the force and the acceleration point towards the equilibrium position and the velocity is zero; at the equilibrium position x = 0 the force is zero and the speed is greatest.",
+ "Kuvaaja: suorista janoista koostuva sahalaita, joka alkaa arvosta A.": "Graph: a sawtooth of straight segments that starts at the value A.",
+ "Kuvaaja: pehmeä aaltokäyrä, joka alkaa arvosta A.": "Graph: a smooth wave curve that starts at the value A.",
+ "Kuvaaja: pehmeä aaltokäyrä, joka alkaa nollasta.": "Graph: a smooth wave curve that starts at zero.",
+ "Kuvaaja: kaaria, jotka alkavat arvosta A ja pysyvät nollan yläpuolella.": "Graph: arches that start at the value A and stay above zero.",
+ "Paikka ajan funktiona: siniaallon muotoinen käyrä, johon on merkitty amplitudi A ja jaksonaika T.": "Position as a function of time: a sine-shaped curve with the amplitude A and the period T marked.",
+ "Jousi, jonka jousivakio on k, ja kappale, jonka massa on m, vedettynä amplitudin A päähän tasapainoasemasta.": "A spring with spring constant k and a body of mass m, pulled to the distance A from the equilibrium position.",
+ "Tilannekuva: heiluri, jonka pituus on l, on poikkeutettu kulmaan alfa pystysuorasta.": "A pendulum of length l has been displaced to an angle alpha from the vertical.",
+ "Kaksi keinua: vasemmalla lapsi istuu, oikealla seisoo. Kummankin painopiste on merkitty pisteellä, ja sen etäisyys kiinnityksestä mittajanalla l1 tai l2.": "Two swings: on the left the child sits, on the right the child stands. Each centre of mass is marked with a dot, and its distance from the support with a dimension line l1 or l2.",
+ "istuu": "sitting",
+ "seisoo": "standing",
+ "Kappale 0,400 kilogrammaa jousen päässä kitkattomalla alustalla ja sekuntikello, joka näyttää 8,00 sekuntia.": "A body of 0.400 kilograms on the end of a spring on a frictionless surface and a stopwatch showing 8.00 seconds.",
+ "Porraskäytävän katosta riippuva 12 metriä pitkä heiluri. Ei mittakaavassa: heilahdus on piirretty suureksi.": "A pendulum 12 metres long hanging from the ceiling of a stairwell. Not to scale: the swing is drawn large.",
+  "Kolme hetkeä allekkain: kappale kohdissa x = A, x = 0 ja x = −A jousen päässä.": "Three moments one below the other: the body on the end of a spring at x = A, x = 0 and x = −A."
+}

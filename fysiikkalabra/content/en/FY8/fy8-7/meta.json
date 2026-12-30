@@ -19,5 +19,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-emissio": "An atom emits or absorbs a photon whose energy is the difference of two levels.",
+    "card:fy8-fotonin-energia": "The energy of a photon is $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy2-teho": "Power is energy per unit time, $P = \\tfrac{E}{t}$.",
+    "card:fy8-puolijohde": "The band gap of a semiconductor sets the photon energy and colour of an LED.",
+    "card:fy8-seisova-aalto": "An electron confined to a small space can only have certain energies."
+  }
 }

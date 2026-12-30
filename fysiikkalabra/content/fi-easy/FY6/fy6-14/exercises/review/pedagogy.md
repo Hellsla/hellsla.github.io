@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 89d7d344021e07ad
-SCOPE: delta md-paragraphs,numbers,paragraphs,reflow,typography from 3f48bc8fead4207e base e238aa9
+CONTENT-HASH: 09582d5fb1105b73
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- (none new; earlier polish notes stand)
+None.
 
 ## Checked
-- The Kaava/Formula step now starts from the basic principle equations (C=Q/U, W=1/2 QU, Q=CU, U=U_R+U_D, U_R=RI, P=UI) and derives the working form line by line; a student can follow each step.
-- Every changed block ends in the same expression the Sijoitus step uses; no jump or missing step.
-- Principle, Reading the graph and Model answer additions explain the reasoning and are observable, answering what each part asks.
-- Set size, levels, order and variety unchanged.
+- Delta: reverse-direction check and the load-line explanation state the physics clearly.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

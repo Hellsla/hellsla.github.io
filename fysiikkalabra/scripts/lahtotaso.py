@@ -57,5 +57,5 @@ def wrap(T, esc, intro_html, cards):
     body = "".join(f'<details class="lt-mod" data-mod="{esc(m)}"><summary><span class="lt-name">{esc(m)}</span> <span class="lt-count" aria-hidden="true"></span></summary>'
                    + "".join(h) + '<div class="lt-sum" hidden></div></details>' for m, h in mods)
     return (f'<section class="lt" id="lahtotasotesti" data-revise="{esc(T("inquiry.lt_revise"))}" data-next="{esc(T("inquiry.lt_next"))}" '
-            f'data-review="{esc(T("inquiry.lt_review"))}" data-coach="FY9-valmentaja.html" data-coach-t="{esc(T("coach.title"))}">'
+            f'data-review="{esc(T("inquiry.lt_review"))}" data-coach="FY9-valmentaja.html" data-coach-t="{esc(T("coach.title"))}" data-right="{esc(T("coach.right_n"))}">'
             f'<h3 class="lt-h">{esc(T("inquiry.lt_title"))}</h3>{intro_html}{body}</section>')

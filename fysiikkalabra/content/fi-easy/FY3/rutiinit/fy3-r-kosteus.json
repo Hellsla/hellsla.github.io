@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Suhteellinen kosteus",
+ "variantit": {
+  "phi": {
+   "tilanne": {
+    "t10": "Viileässä varastossa lämpötila on ${{tl}}\\,{}^\\circ\\text{C}$. Ilmassa olevan vesihöyryn paine on $p={{p}}\\,\\text{kPa}$. Suurin mahdollinen höyryn paine tässä lämpötilassa on $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "t20": "Luokassa lämpötila on ${{tl}}\\,{}^\\circ\\text{C}$. Ilmassa olevan vesihöyryn paine on $p={{p}}\\,\\text{kPa}$. Suurin mahdollinen höyryn paine tässä lämpötilassa on $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "t30": "Kasvihuoneessa lämpötila on ${{tl}}\\,{}^\\circ\\text{C}$. Ilmassa olevan vesihöyryn paine on $p={{p}}\\,\\text{kPa}$. Suurin mahdollinen höyryn paine tässä lämpötilassa on $p_\\text{k}={{pk}}\\,\\text{kPa}$."
+   },
+   "kysymys": "Mikä on ilman suhteellinen kosteus? Anna vastaus prosentteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään suhteellinen kosteus $\\varphi$. Annettu: $p={{p}}\\,\\text{kPa}$ ja $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "**Periaate.** Suhteellinen kosteus kertoo, kuinka suuri osa suurimmasta höyryn paineesta ilmassa on.",
+    "**Kaava.** $\\varphi=\\dfrac{p}{p_\\text{k}}$",
+    "**Muunnokset.** Et tarvitse muunnoksia. Molemmat paineet ovat kilopascaleina.",
+    "**Sijoitus.** $\\varphi=\\dfrac{{{p}}\\,\\text{kPa}}{{{pk}}\\,\\text{kPa}}$",
+    "**Vastaus.** $\\varphi\\approx {{a}}\\,\\%$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Kosteus on alle sata prosenttia."
+   ]
+  }
+ },
+ "virheet": {
+  "vaarinpain": "Jakolasku on väärin päin. Jaa höyryn paine suurimmalla paineella."
+ }
+}

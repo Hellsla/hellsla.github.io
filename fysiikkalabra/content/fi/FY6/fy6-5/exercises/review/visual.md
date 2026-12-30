@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5dc0b31be3d8ead4
+CONTENT-HASH: 7c1461617d1e5b57
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta only: prefix "Esimerkkiaineisto: " removed, first letter capitalised. Opened fy6-5-open-exercises-L2-1280-5 (L2-05 three resistors); text reads naturally, layout (cards, tables, formulas, answer fields) intact, no clipping or overflow.
-- Source diff read for the changed tasks; no numbers, units or formulas changed.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-01, L1-04, L2-07, L3-04; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

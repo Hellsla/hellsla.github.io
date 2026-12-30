@@ -423,7 +423,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Concept",
-      "prompt": "In an insulated container, ice at $0\\,{}^\\circ\\text{C}$ melts into water at $0\\,{}^\\circ\\text{C}$. Which statement is correct?",
+      "prompt": "Heat is supplied to ice at $0\\,{}^\\circ\\text{C}$ in a container, and the ice melts into water at $0\\,{}^\\circ\\text{C}$. Which statement is correct?",
       "choices": [
         {
           "text": "The average kinetic energy of the particles grows, because more energy comes in.",

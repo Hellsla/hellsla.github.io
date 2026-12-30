@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "About $45\\,\\text{dB}$, because at twice the distance the sound is half as strong.",
-          "feedback": "The model's values refute this: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$. The intensity does decrease, all the way to a quarter ($0.995 \\to 0.249\\,\\text{mW/m}^2$), but the decibel scale is logarithmic: a change in intensity by a factor shows in the level as only a few decibels."
+          "feedback": "In the model, something different happens: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$. The intensity does decrease, all the way to a quarter ($0.995 \\to 0.249\\,\\text{mW/m}^2$), but the decibel scale is logarithmic: a change in intensity by a factor shows in the level as only a few decibels."
         },
         {
           "text": "About $22\\,\\text{dB}$, because the same power is spread over four times the area.",
@@ -69,11 +69,11 @@
         {
           "text": "About $84\\,\\text{dB}$, because a fourfold difference in intensity shows in the level as only a few decibels.",
           "correct": true,
-          "feedback": "The model's values support this: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$ and at $8.0\\,\\text{m}$ it is $77.9\\,\\text{dB}$. The intensity falls to a quarter every time, but the level decreases by only about $6\\,\\text{dB}$, because the scale is logarithmic."
+          "feedback": "This is exactly what happens in the model: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$ and at $8.0\\,\\text{m}$ it is $77.9\\,\\text{dB}$. The intensity falls to a quarter every time, but the level decreases by only about $6\\,\\text{dB}$, because the scale is logarithmic."
         },
         {
           "text": "Still $90\\,\\text{dB}$, because the power of the loudspeaker does not change.",
-          "feedback": "The model's values refute this: the level drops to $84.0\\,\\text{dB}$. The power of the loudspeaker stays the same, but farther away it is spread over a larger spherical surface, so less power reaches the surface of the meter."
+          "feedback": "In the model, something different happens: the level drops to $84.0\\,\\text{dB}$. The power of the loudspeaker stays the same, but farther away it is spread over a larger spherical surface, so less power reaches the surface of the meter."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "$180\\,\\text{dB}$, because two loudspeakers produce twice the sound.",
-          "feedback": "The model's values refute this: with two loudspeakers the level is $93.0\\,\\text{dB}$. It is the power, and therefore the intensity, that doubles, not the decibel reading. A level of $180\\,\\text{dB}$ would have an intensity a billion times that of a single loudspeaker at $90\\,\\text{dB}$ and thousands of times that of a jet aircraft at close range."
+          "feedback": "In the model, something different happens: with two loudspeakers the level is $93.0\\,\\text{dB}$. It is the power, and therefore the intensity, that doubles, not the decibel reading. A level of $180\\,\\text{dB}$ would have an intensity a billion times that of a single loudspeaker at $90\\,\\text{dB}$ and thousands of times that of a jet aircraft at close range."
         },
         {
           "text": "About $93\\,\\text{dB}$, because doubling the intensity raises the level by only a few decibels.",
           "correct": true,
-          "feedback": "The model's values support this: with two loudspeakers the level is $93.0\\,\\text{dB}$, with four $96.0\\,\\text{dB}$ and with ten $100.0\\,\\text{dB}$. The intensity grows in the same proportion as the number of loudspeakers, and every doubling raises the level by about $3\\,\\text{dB}$."
+          "feedback": "This is exactly what happens in the model: with two loudspeakers the level is $93.0\\,\\text{dB}$, with four $96.0\\,\\text{dB}$ and with ten $100.0\\,\\text{dB}$. The intensity grows in the same proportion as the number of loudspeakers, and every doubling raises the level by about $3\\,\\text{dB}$."
         },
         {
           "text": "Still $90\\,\\text{dB}$, because the loudspeakers are equally loud.",
-          "feedback": "The model's values refute this: the level rises to $93.0\\,\\text{dB}$. The powers of the two loudspeakers add up, so the meter receives twice the intensity, and this shows in the level as a small but clear rise."
+          "feedback": "In the model, something different happens: the level rises to $93.0\\,\\text{dB}$. The powers of the two loudspeakers add up, so the meter receives twice the intensity, and this shows in the level as a small but clear rise."
         },
         {
           "text": "About $100\\,\\text{dB}$, because every extra loudspeaker raises the level by ten decibels.",
-          "feedback": "The model's values refute this: with two loudspeakers the level is $93.0\\,\\text{dB}$. A level of $100.0\\,\\text{dB}$ is reached only with ten loudspeakers, because a rise of $10\\,\\text{dB}$ requires ten times the intensity."
+          "feedback": "In the model, something different happens: with two loudspeakers the level is $93.0\\,\\text{dB}$. A level of $100.0\\,\\text{dB}$ is reached only with ten loudspeakers, because a rise of $10\\,\\text{dB}$ requires ten times the intensity."
         }
       ]
     },
@@ -216,7 +216,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Based on your tables, write: by what factor did the intensity change and by how many decibels did the level change when the distance doubled? What about when the number of loudspeakers doubled or increased tenfold? Why does the level not change in the same proportion as the intensity?",
+      "prompt": "Based on your tables, write: by what factor did the intensity change and by how many decibels did the level change when the distance doubled? What about when the number of loudspeakers doubled or increased tenfold? Why does the level not change in the same proportion as the intensity? Also name one assumption of the model.",
       "model": "When the distance doubled, the intensity fell to a quarter, for example from $0.995\\,\\text{mW/m}^2$ to $0.249\\,\\text{mW/m}^2$, because the same power was spread over a spherical surface four times as large. Even so, the level decreased by only about $6\\,\\text{dB}$, from $90.0\\,\\text{dB}$ to $84.0\\,\\text{dB}$. With two loudspeakers the intensity doubled and the level rose by about $3\\,\\text{dB}$, to $93.0\\,\\text{dB}$; with ten loudspeakers the intensity increased tenfold and the level rose by $10\\,\\text{dB}$, to $100.0\\,\\text{dB}$. The decibel scale is logarithmic: the same ratio of intensities always changes the level by the same number of decibels. The values are calculated by the model: in the model the sound is not reflected or absorbed.",
       "criteria": [
         "I stated the ratios of the intensities: a quarter at twice the distance, and double and tenfold when adding loudspeakers.",
@@ -363,7 +363,7 @@
           "feedback": "$20\\,\\text{dB}$ is the difference in levels, not the ratio of the intensities. Every $10\\,\\text{dB}$ means ten times the intensity, so $20\\,\\text{dB}$ means the factor $10 \\cdot 10$."
         }
       ],
-      "solution": "**Given:** level in the office $L_1 = 50\\,\\text{dB}$, level beside the street $L_2 = 70\\,\\text{dB}$\n\n**Find:** the ratio of the intensities $\\tfrac{I_2}{I_1}$ as a plain number\n\n**Principle:** The difference in levels of two sounds depends only on the ratio of their intensities, because the threshold of hearing $I_0$ cancels. The ratio is obtained by undoing the logarithm as a power.\n\n**Formula:** $L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg \\dfrac{I_2}{I_1}$, so $\\lg \\dfrac{I_2}{I_1} = \\dfrac{L_2 - L_1}{10\\,\\text{dB}}$ and\n\n$$\\frac{I_2}{I_1} = 10^{\\,(L_2 - L_1)/(10\\,\\text{dB})}$$\n\n**Conversions:** Not needed: the decibels cancel in the quotient.\n\n**Substitution:** $\\dfrac{I_2}{I_1} = 10^{\\,(70\\,\\text{dB} - 50\\,\\text{dB})/(10\\,\\text{dB})} = 10^{2} = 100$\n\n**Answer:** $100$; the difference in levels $20\\,\\text{dB}$ is a whole number, and the ratio is given accordingly.\n\n**Reasonableness:** The intensity in the office is $10^{-7}\\,\\text{W/m}^2$ and beside the street $10^{-5}\\,\\text{W/m}^2$, and their ratio is $100$. The sound of the street does not seem a hundred times as loud but about four times as loud, because the ear senses loudness roughly logarithmically."
+      "solution": "**Given:** level in the office $L_1 = 50\\,\\text{dB}$, level beside the street $L_2 = 70\\,\\text{dB}$\n\n**Find:** the ratio of the intensities $\\tfrac{I_2}{I_1}$ as a plain number\n\n**Principle:** The difference in levels of two sounds depends only on the ratio of their intensities, because the threshold of hearing $I_0$ cancels. The ratio is obtained by undoing the logarithm as a power.\n\n**Formula:** $L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg \\dfrac{I_2}{I_1}$, so $\\lg \\dfrac{I_2}{I_1} = \\dfrac{L_2 - L_1}{10\\,\\text{dB}}$ and\n\n$$\\frac{I_2}{I_1} = 10^{\\,(L_2 - L_1)/(10\\,\\text{dB})}$$\n\n**Conversions:** Not needed: the decibels cancel in the quotient.\n\n**Substitution:** $\\dfrac{I_2}{I_1} = 10^{\\,(70\\,\\text{dB} - 50\\,\\text{dB})/(10\\,\\text{dB})} = 10^{2} = 100$\n\n**Answer:** $100$. The difference in levels $20\\,\\text{dB}$ is a whole number, and the ratio is given accordingly.\n\n**Reasonableness:** The intensity in the office is $10^{-7}\\,\\text{W/m}^2$ and beside the street $10^{-5}\\,\\text{W/m}^2$, and their ratio is $100$. The sound of the street does not seem a hundred times as loud but about four times as loud, because an increase of about $10\\,\\text{dB}$ sounds roughly twice as loud and the difference is $20\\,\\text{dB}$."
     },
     {
       "id": "tarkistus-3",

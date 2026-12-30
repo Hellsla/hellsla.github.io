@@ -1,0 +1,38 @@
+suhde	paikka	oikea vaihtoehto (alku)
+2.28	FY1/fy1-2/inq/voyager-malli:choices	Arvot on laskettu lähtötiedoista olettamalla vakionopeus. Todellinen etäisyys voi poiketa 
+2.21	FY1/fy1-3/inq/exp-1:choices	Keskiarvon ero oikeaan aikaan pienenee, mutta vaihteluvälin puolikas ei pienene kohti noll
+2.08	FY1/fy1-3/inq/virhe:choices	Keskiarvo vaimentaa vain satunnaisvirhettä. Kulunut nollakohta on systemaattinen virhe, jo
+2.03	FY2/koe/tasks.json/fy2-k1/j:opt	Kasvihuonekaasut päästävät Auringon säteilyn lähes esteettä läpi, mutta hidastavat Maan lä
+1.93	FY1/fy1-1/inq/menetelmat:choices	Kokeissa on ammuttu hiukkasia protoneihin ja mitattu, miten ne siroavat. Mallista lasketaa
+1.89	FY1/fy1-3/inq/karkea:choices	Tarkistaa tuloksen $4{,}31\,\text{s}$ ja mitata tarvittaessa uudelleen. Tulos jätetään poi
+1.88	FY1/fy1-5/inq/kertaus:choices	Kuinka paljon kulkuaika kasvaa etäisyyden yhtä yksikköä kohti.
+1.86	FY1/fy1-7/inq/neste:choices	Kokonaismassa ei ole suoraan verrannollinen tilavuuteen. Massa kasvaa kuitenkin joka $20\,
+1.81	FY1/fy1-8/inq/virhe:choices	Prosenttia ei muutettu desimaaliluvuksi: $5\,\% = 0{,}050$, joten oikea matka on $$\begin{
+1.79	FY1/fy1-8/inq/reilu-koe:choices	Useampi asia muuttuu yhtä aikaa: paristot, auto ja alusta. Nopeuden muutoksen syytä ei voi
+1.72	FY1/fy1-8/ex/fy1-8-L1-07:choices	Miten heilurin langan pituus vaikuttaa heilahdusaikaan?
+1.71	FY1/fy1-8/inq/tarkistus-1:choices	Jos auton akselit öljytään, auto kulkee saman matkan lyhyemmässä ajassa kuin ennen öljyämi
+1.67	FY1/fy1-4/inq/ennuste-2:choices	Tyhjän mittalasin massan kohdalle, koska kun nestettä on nolla, jäljelle jää vain lasi.
+1.55	FY1/fy1-7/inq/virhe:choices	Tilavuus on kuutiosenttimetreinä, vaikka tiheys on yksikössä $\text{kg/m}^3$. Oikein: $250
+1.55	FY1/fy1-7/inq/alumiini:choices	Suhde $m : V$ on joka rivillä lähes sama, noin $2{,}7\,\text{g/cm}^3$, joten massa on suor
+1.55	FY1/fy1-5/inq/virhe:choices	Paikka ei ole suoraan verrannollinen aikaan, koska alkupaikka ei ole nolla. Oikea tulos on
+1.54	FY2/koe/tasks.json/fy2-k1/b:opt	Energia muuttuu vähitellen pallon ja lattian lämpöenergiaksi ja ääneksi, eikä kokonaisener
+1.46	FY2/koe/tasks.json/fy2-k1/a:opt	ravinnon kemiallinen energia → liike-energia → sähköenergia → säteilyenergia
+1.44	FY2/fy2-8/ex/fy2-8-L2-12:reasons	Polttoaineen energia on lämpö jaettuna hyötysuhteella, ja massa on tämä energia jaettuna l
+1.43	FY1/fy1-2/inq/virhe:choices	Hän kertoi vain yhdellä tuhannella. Neliökilometri on $(1000\,\text{m})^2 = 10^{6}\,\text{
+1.42	FY2/fy2-7/inq/check-c2:choices	Se muuttuu johtimissa sisäenergiaksi, joka siirtyy lämpönä ympäröivään ilmaan.
+1.42	FY1/fy1-3/inq/check-1:choices	Toistettavuus on hyvä, mutta mittauksessa on systemaattinen virhe, joten tulos ei ole oike
+1.41	FY1/fy1-4/inq/check-c2:choices	Suora piirretään pisteiden joukon keskeltä niin, että pisteitä on sen molemmin puolin suun
+1.41	FY1/fy1-1/inq/check-c2:choices	Noin $10^{5}$ eli satatuhatta kertaa suurempi
+1.39	FY2/fy2-4/ex/fy2-4-L2-07:choices	Moottorin B hyötysuhde on suurempi: se muuttaa $80\,\%$ otetusta tehosta hyödyksi, moottor
+1.39	FY1/fy1-6/ex/fy1-6-L2-08:reasons	Putoamiskiihtyvyys $g$ on sama kaikille kappaleille ilman ilmanvastusta, joten nopeus $v =
+1.38	FY1/fy1-7/inq/tarkistus-1:choices	Ruokaöljy, koska sen tiheys on pienempi ja sama massa vie siksi suuremman tilavuuden: $V =
+1.38	FY1/fy1-4/inq/tarkistus-1:choices	Kaksinkertainen $x$ ei anna kaksinkertaista $y$:tä, koska $y = kx + b$ ja $b$ ei ole nolla
+1.37	FY1/fy1-3/inq/check-c2:choices	Sekunnin kymmenesosien luokkaa, esimerkiksi noin $0{,}2\,\text{s}$, koska kello käynnistet
+1.35	FY1/fy1-6/inq/virhe:choices	Hän pitää kiihtyvyyttä nopeutena. Nopeus on $$\begin{aligned} v &= g\,t \\ &= 9{,}81\,\tex
+1.33	FY1/fy1-5/inq/koe-1:choices	Ne ovat kaikki samat, ja ne ovat yhtä suuria kuin nopeus.
+1.31	FY1/fy1-3/ex/fy1-3-L2-08:choices	Aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan, koska keskiarvojen ero on pi
+1.3	FY2/fy2-7/ex/fy2-7-L2-11:reasons	Teho on $0{,}5\,\text{kW}$ ja aika $8760\,\text{h}$, joten $E = Pt$ antaa kilowattitunteja
+1.29	FY2/fy2-4/inq/ennuste-2:choices	Noin $5\,\%$, koska hehkulanka kuumenee ja suurin osa energiasta muuttuu lämpöenergiaksi.
+1.29	FY1/fy1-5/ex/fy1-5-L2-09:reasons	Aika on matka jaettuna vauhdilla, $t = s/v$, ja tulos muunnetaan tunneista sekunneiksi.
+1.27	FY2/fy2-3/ex/fy2-3-L2-09:reasons	Teho on energia jaettuna ajalla, $P = \Delta E/\Delta t$, ja vuorokausi on muunnettu sekun
+1.27	FY1/fy1-6/inq/exp-3:choices	Ilmassa samankokoisista palloista raskaampi on nopeampi, mutta kumpikin jää alle arvon $g\

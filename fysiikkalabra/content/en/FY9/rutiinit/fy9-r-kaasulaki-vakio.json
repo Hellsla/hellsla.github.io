@@ -1,0 +1,82 @@
+{
+ "v": 1,
+ "nimi": "Combined gas law",
+ "variantit": {
+  "kl-isobaari-v": {
+   "tilanne": {
+    "ilmapallo": "A balloon is brought from the cold into a warm room. Its volume is at first $ {{va}}\\,\\text{L}$ and its temperature $ {{ta}}\\,\\text{K}$. In the warm room the temperature of the air is $ {{tb}}\\,\\text{K}$. The pressure and the amount of air stay constant.",
+    "manta": "A cylinder contains a gas with a volume of $ {{va}}\\,\\text{L}$ and a temperature of $ {{ta}}\\,\\text{K}$. The gas is heated with the piston free to move until the temperature is $ {{tb}}\\,\\text{K}$. The pressure stays constant.",
+    "astia": "A vessel closed by a flexible lid contains air with a volume of $ {{va}}\\,\\text{L}$ and a temperature of $ {{ta}}\\,\\text{K}$. The vessel is heated to a temperature of $ {{tb}}\\,\\text{K}$ with the lid free to move. The pressure stays constant."
+   },
+   "kysymys": "Calculate the volume of the gas after heating in $\\text{L}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $V_1={{va}}\\,\\text{L}$, $T_1={{ta}}\\,\\text{K}$, $T_2={{tb}}\\,\\text{K}$. Asked: the volume $V_2$ in $\\text{L}$.",
+    "**Principle.** For a closed amount of gas the quantity $\\dfrac{pV}{T}$ stays constant. When the pressure stays constant, $\\dfrac{V}{T}$ is constant.",
+    "**Formula.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; when $p_1=p_2$, we get $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$, so $V_2=V_1\\dfrac{T_2}{T_1}$.",
+    "**Conversions.** Not needed: the temperatures are already in kelvins, and in a ratio the same units cancel.",
+    "**Substitution.** $V_2={{va}}\\,\\text{L}\\cdot\\dfrac{ {{tb}}\\,\\text{K} }{ {{ta}}\\,\\text{K} }$",
+    "**Answer.** $V_2={{a}}\\,\\text{L}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{V_2}{T_2}=\\dfrac{ {{a}}\\,\\text{L} }{ {{tb}}\\,\\text{K} }\\approx\\dfrac{ {{va}}\\,\\text{L} }{ {{ta}}\\,\\text{K} }$. The temperature rose, so the volume must grow: $V_2>V_1$."
+   ]
+  },
+  "kl-isobaari-t": {
+   "tilanne": {
+    "ilmapallo": "The volume of a balloon is at first $ {{va}}\\,\\text{L}$ and its temperature $ {{ta}}\\,\\text{K}$. The balloon warms up and its volume grows to $ {{vb}}\\,\\text{L}$. The pressure and the amount of air stay constant.",
+    "manta": "A cylinder contains a gas with a volume of $ {{va}}\\,\\text{L}$ and a temperature of $ {{ta}}\\,\\text{K}$. The gas is heated with the piston free to move until the volume is $ {{vb}}\\,\\text{L}$. The pressure stays constant.",
+    "sylinteri": "The volume of a gas is $ {{va}}\\,\\text{L}$ and its temperature $ {{ta}}\\,\\text{K}$. The gas warms up at constant pressure and expands to a volume of $ {{vb}}\\,\\text{L}$."
+   },
+   "kysymys": "Calculate the temperature of the gas after heating in $\\text{K}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $V_1={{va}}\\,\\text{L}$, $V_2={{vb}}\\,\\text{L}$, $T_1={{ta}}\\,\\text{K}$. Asked: the temperature $T_2$ in $\\text{K}$.",
+    "**Principle.** For a closed amount of gas the quantity $\\dfrac{pV}{T}$ stays constant. When the pressure stays constant, $\\dfrac{V}{T}$ is constant.",
+    "**Formula.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; when $p_1=p_2$, we get $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$, so $T_2=T_1\\dfrac{V_2}{V_1}$.",
+    "**Conversions.** Not needed: the temperatures are already in kelvins, and in a ratio the same units cancel.",
+    "**Substitution.** $T_2={{ta}}\\,\\text{K}\\cdot\\dfrac{ {{vb}}\\,\\text{L} }{ {{va}}\\,\\text{L} }$",
+    "**Answer.** $T_2={{a}}\\,\\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{V_2}{T_2}=\\dfrac{ {{vb}}\\,\\text{L} }{ {{a}}\\,\\text{K} }\\approx\\dfrac{ {{va}}\\,\\text{L} }{ {{ta}}\\,\\text{K} }$. The volume grew, so the temperature must rise: $T_2>T_1$."
+   ]
+  },
+  "kl-isokoori-p": {
+   "tilanne": {
+    "pullo": "A rigid gas cylinder contains a gas with a pressure of $ {{pa}}\\,\\text{kPa}$ and a temperature of $ {{ta}}\\,\\text{K}$. The cylinder warms up to $ {{tb}}\\,\\text{K}$. The volume of the cylinder and the amount of gas stay constant.",
+    "rengas": "A car tyre contains air with a total pressure (atmospheric pressure included) of $ {{pa}}\\,\\text{kPa}$ and a temperature of $ {{ta}}\\,\\text{K}$. During driving the air warms up to $ {{tb}}\\,\\text{K}$. The volume of the tyre is assumed to stay constant.",
+    "astia": "A closed rigid vessel contains a gas with a pressure of $ {{pa}}\\,\\text{kPa}$ and a temperature of $ {{ta}}\\,\\text{K}$. The vessel is heated until the temperature of the gas is $ {{tb}}\\,\\text{K}$. The volume and the amount of gas stay constant."
+   },
+   "kysymys": "Calculate the pressure of the gas after warming up in $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $p_1={{pa}}\\,\\text{kPa}$, $T_1={{ta}}\\,\\text{K}$, $T_2={{tb}}\\,\\text{K}$. Asked: the pressure $p_2$ in $\\text{kPa}$.",
+    "**Principle.** For a closed amount of gas the quantity $\\dfrac{pV}{T}$ stays constant. When the volume stays constant, $\\dfrac{p}{T}$ is constant.",
+    "**Formula.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; when $V_1=V_2$, we get $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, so $p_2=p_1\\dfrac{T_2}{T_1}$.",
+    "**Conversions.** Not needed: the temperatures are already in kelvins, and in a ratio the same units cancel.",
+    "**Substitution.** $p_2={{pa}}\\,\\text{kPa}\\cdot\\dfrac{ {{tb}}\\,\\text{K} }{ {{ta}}\\,\\text{K} }$",
+    "**Answer.** $p_2={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{p_2}{T_2}=\\dfrac{ {{a}}\\,\\text{kPa} }{ {{tb}}\\,\\text{K} }\\approx\\dfrac{ {{pa}}\\,\\text{kPa} }{ {{ta}}\\,\\text{K} }$. The temperature rose, so the pressure must grow: $p_2>p_1$."
+   ]
+  },
+  "kl-isoterminen-p": {
+   "tilanne": {
+    "pumppu": "The cylinder of a bicycle pump contains air with a pressure of $ {{pa}}\\,\\text{kPa}$ and a volume of $ {{va}}\\,\\text{L}$. The piston is pushed so slowly that the temperature stays constant until the volume is $ {{vb}}\\,\\text{L}$.",
+    "astia": "A vessel closed by a piston contains air with a pressure of $ {{pa}}\\,\\text{kPa}$ and a volume of $ {{va}}\\,\\text{L}$. The piston is pushed slowly with the temperature constant until the volume is $ {{vb}}\\,\\text{L}$.",
+    "manta": "A gas in a cylinder, with a pressure of $ {{pa}}\\,\\text{kPa}$ and a volume of $ {{va}}\\,\\text{L}$, expands slowly at constant temperature to a volume of $ {{vb}}\\,\\text{L}$."
+   },
+   "kysymys": "Calculate the final pressure of the gas in $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $p_1={{pa}}\\,\\text{kPa}$, $V_1={{va}}\\,\\text{L}$, $V_2={{vb}}\\,\\text{L}$. Asked: the pressure $p_2$ in $\\text{kPa}$.",
+    "**Principle.** For a closed amount of gas the quantity $\\dfrac{pV}{T}$ stays constant. When the temperature stays constant, $pV$ is constant.",
+    "**Formula.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; when $T_1=T_2$, we get $p_1V_1=p_2V_2$, so $p_2=p_1\\dfrac{V_1}{V_2}$.",
+    "**Conversions.** Not needed: the pressures are in the same unit and the volumes are in the same unit, so they cancel in the ratio. The temperature is not needed because it stays constant.",
+    "**Substitution.** $p_2={{pa}}\\,\\text{kPa}\\cdot\\dfrac{ {{va}}\\,\\text{L} }{ {{vb}}\\,\\text{L} }$",
+    "**Answer.** $p_2={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $p_2V_2={{a}}\\,\\text{kPa}\\cdot{{vb}}\\,\\text{L}\\approx{{pa}}\\,\\text{kPa}\\cdot{{va}}\\,\\text{L}$. When the volume decreases the pressure must grow, and when the volume grows the pressure must fall."
+   ]
+  }
+ },
+ "virheet": {
+  "kl-isobaari-v-kaanteinen": "The ratio is upside down. At constant pressure the volume is directly proportional to the temperature, so $V_2=V_1\\cdot\\dfrac{T_2}{T_1}$.",
+  "kl-isobaari-v-erotus": "The change in temperature is not added to the volume. The volume is multiplied by the ratio of the temperatures: $V_2=V_1\\cdot\\dfrac{T_2}{T_1}$.",
+  "kl-isobaari-t-kaanteinen": "The ratio is upside down. At constant pressure the temperature is directly proportional to the volume, so $T_2=T_1\\cdot\\dfrac{V_2}{V_1}$.",
+  "kl-isobaari-t-erotus": "The change in volume is not added to the temperature. The temperature is multiplied by the ratio of the volumes: $T_2=T_1\\cdot\\dfrac{V_2}{V_1}$.",
+  "kl-isokoori-p-kaanteinen": "The ratio is upside down. At constant volume the pressure is directly proportional to the temperature, so $p_2=p_1\\cdot\\dfrac{T_2}{T_1}$.",
+  "kl-isoterminen-p-suora": "The ratio is upside down. At constant temperature the pressure is inversely proportional to the volume: when the volume decreases, the pressure grows. So $p_2=p_1\\cdot\\dfrac{V_1}{V_2}$."
+ }
+}

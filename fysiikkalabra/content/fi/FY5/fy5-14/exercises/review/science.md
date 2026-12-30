@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ad8ce9f8b98855f1
-SCOPE: delta added-exercise from 4ddc19b2fcb1d05d base 16be6589b711
+CONTENT-HASH: 80c08b2ad674983a
 
 ## Blocking
 
 ## Polish
+- exercises/solutions.md:118 (L3-02) — the figure still has no sentence of its own — add before it: "Kuvassa taajuus nousee kummassakin vaihtoehdossa 2 Hz." (carried over)
 
 ## Checked
-- Hash ad8ce9f8b98855f1 at the start and the end. I judged only L1-11.
-- Physics: $v = f\lambda$, so $\lambda = v/f$, solved symbolically before the numbers. The kHz→Hz conversion is shown. The speed of sound 343,4 m/s at 20 °C is given in the task and is MAFY's value. The colder-air remark (331 m/s at 0 °C) is right.
-- Recomputed in one script:
-  - $\lambda = 0{,}1717\,\text{m}$ (decade $10^{-1}$)
-  - at 331 m/s: 0,166 m, the same decade
-  - 20 kHz gives a tenth of this, as the reasonableness check says
-- Distractors recomputed:
-  - $T = 5\cdot10^{-4}\,\text{s}$ ($10^{-3}$, period taken as wavelength)
-  - $f = 2\cdot10^4$: 0,0172 m ($10^{-2}$)
-  - $f = 2\,\text{Hz}$: 172 m ($10^{2}$)
-  - Each feedback names its error correctly.
-- Exactly one option is correct.
-- Scope: the wave equation is a prerequisite from the chapter on wave propagation, and it fits level 1.
-- answers.py uses the task's 343,4 m/s rather than the file's default V = 340. This is right for this task, and the asserts match the reference and the extremes.
+- Delta review: only the packet's diff was judged (korkeus → voimakkuus in the L2-06 task text, table caption and solution), in the context of the task, table and solution.
+- The word is right: the table gives the peaks' relative strengths, and timbre depends on the strengths of the overtones; it is no longer mixed up with pitch.
+- Task text, table caption and solution of L2-06 now use the same word. The figure spektri-tehtava names its axis voimakkuus as well.
+- The third peak (785 Hz) is 0.08 for the flute and 0.80 for the violin in the table, as the answer says; "the violin is brighter" follows.
+- Recomputed: 524/2 = 262.0, 785/3 = 261.7, 1047/4 = 261.75, 1309/5 = 261.8 Hz, so 262 Hz; answers.py, answer and unit agree.
+- No number, unit, formula or answer changed in the diff.
+- Hash 80c08b2ad674983a at the start and the end.

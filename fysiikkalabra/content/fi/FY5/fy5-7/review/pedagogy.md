@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d5dfa77c807d160e
+CONTENT-HASH: 15bbabb5cff93a2f
 
 ## Blocking
 
 ## Polish
-- inquiry.json hook — tunnistin mittaa "kaksikymmentä kertaa sekunnissa", mutta simulaation ja kuvan pisteet ovat 0,1 s välein (10 kertaa sekunnissa) — vaihda "kymmenen kertaa sekunnissa".
-- inquiry.json ennuste-1 — kysymys antaa jo luvun 12 cm ja "tasapainoasema puolivälissä", joten oikea valinta on lähes luettavissa tekstistä; ennuste on silti kumottavissa kokeella (d 0,13 / 1,85 / 3,70 cm), mutta ennuste voisi kysyä ensin ääriasemien välin ja antaa A:n valita sieltä.
-- inquiry.json tarkistus-2 solution — "Noin 0,8 m:n mittainen heiluri heilahtaa tällä tahdilla" käyttää heilurin kaavaa, jota ei ole vielä opetettu; poista lause tai merkitse se tulevaksi asiaksi.
-- Työmäärä: kaksi ennustetta, kolme koetta (koe 3 vaatii kuvaajan lukemista ja hienosäätöä), esimerkki, siirto ja 20 tehtävää on tunnin yläraja; koe 3:n voisi merkitä valinnaiseksi, jos tunti on tiukka.
-- lesson.md:176 — radiaani otetaan käyttöön yhdellä lauseella ("Koko kierros on 2π radiaania"); lisää esim. "kulman yksikkö, jossa koko kierros on 2π", koska esitietoja ei ole.
+- content/fi/FY5/fy5-7/lesson.md:206 — while the circle figure animates (the default view), the radius A, angle 2πt/T, height x and the dashed link to the graph are all hidden; only the reduced-motion/print still shows what "Miksi juuri 2πt/T" explains — keep the dashed link, x and the angle visible in motion (teacher-approved figure: needs new approval).
+- content/fi/FY5/fy5-7/inquiry.json:411 — "ääriasennosta", "ääriasentojen vaakasuora etäisyys toisistaan" differ from the glossary's "ääriasema" — "Keinun istuin heilahtaa ääriasemasta toiseen, ja ääriasemien vaakasuora etäisyys on $1{,}6\,\text{m}$." (same word in the four feedbacks).
+- content/fi/FY5/fy5-7/inquiry.json:461 — the reasonableness check of tarkistus-2 relies on a pendulum length-period relation not yet taught — drop that sentence.
 
 ## Checked
-- Polku: Pohdinta (jousi + käyrä) -> ennuste -> sovitus -> teoria -> esimerkki; alun kysymys vastataan reflect-tehtävässä ja johtopäätöksessä. Tavoitteet (jaksonaika, taajuus, amplitudi, sinisovitus) katetaan, ei enempää.
-- Ennusteet ovat kumottavissa: koe 1 (d eri A:lla) ja koe 2 (N, f, d) mittaavat juuri ennustetut suureet; lukitukset (aineisto, T / A) sopivat muuttujaan.
-- Simulaatio (390 ja 1280 px): jousi, käyrä, pisteet, malli-kolmio ja d-lukema ovat luettavia; d ei ole nolla, mikä opettaa mittausvirheen. Ei leikkautumista.
-- Kuvat: osat, kuvaaja (huippu/ohitus-nuolet), ympyrä-sini, sovitus ja ennuste 2:n vaihtoehtokuvat ovat selkeitä, värin lisäksi nuolet ja merkinnät; kuvaus ei paljasta vastausta.
-- Esimerkki on porrastettu seitsemään vaiheeseen, laskettu oikein (T = 0,60 s, x = 2,0 cm) ja sisältää järkevyystarkistuksen.
-- Yleiset virhekäsitykset (A vs 2A, T vs T/2, f vs T, asteet vs radiaanit) toistuvat esimerkissä, pysähdy-tehtävissä, Etsi virhe -tehtävässä ja virhepalautteissa.
-- Siirto (silta) ja Tarkista 1–3: houkuttimet perustuvat virhekäsityksiin, kriteerit havaittavia; poistumislippu testaa ydinideaa ja jaksollinen/värähtely-eron.
-- Suomi: termit sanaston mukaiset, sijamuodot kunnossa.
+- Full packet read; own captures at 390/1280: theory figures (moving and still), simulation, Tutki, prediction options, tarkistus graph. Exercise set not judged.
+- Opening and hook questions answered; slot goals covered, including sine fitting.
+- Predictions precede evidence; d, N and f values can refute each wrong option.
+- Experiments vary one parameter with the others locked; koe 3 is an open fit.
+- Simulation readable at both widths; controls and readouts understandable.
+- Worked example staged; degree-mode pitfall repaired in feedback.
+- Distractor feedback names the misconception; explain criteria observable; exit ticket tests the core idea.

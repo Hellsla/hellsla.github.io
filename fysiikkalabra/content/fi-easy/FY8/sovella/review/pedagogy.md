@@ -1,17 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 6da4ab8119e65683
+CONTENT-HASH: 0dc23fcf654f8d40
+
+Full review. Change since the previous PASS: three lines of solutions.md (s2 b significant-figures reason, s2 d electrical power 98.48 W).
 
 ## Blocking
-None. The round-1 blocking finding is closed: the fy8-s3 "Yleisiä virheitä" example now uses r = 5,0 and 6,0 cm. Check: 1/sqrt(R) = 3,61 and 4,10 (x10^-2), slope 0,49 per cm, intercept at r = -2,3 cm, so d is about 2,3 cm. The easy-Finnish version carries the same numbers and adds short glossary sentences (virittää, fotoni, valenssivyö).
+None.
 
 ## Polish
-- Workload: five tasks, 24 parts, about 84 points is heavy for 2 op; fine as a pool the teacher picks from. The intro could say so.
-- fy8-s3 b: the rubric accepts 1,0-1,6 cm while the answer tolerance is 0,25 (1,05-1,55 cm); align them.
-- Experimental reasoning rests on one part (s3 c); the coverage gap line ("no gaps at this precision") does not test that.
+- content/fi-easy/FY8/sovella/solutions.md, fy8-s2 b, Vastaus: "koska lämpöteho on likiarvo" does not say why the figures are two, and d reads the same 2000 W as giving three (1790 W). Say how 2000 W is read, the same way in both parts.
+- content/fi-easy/FY8/sovella/solutions.md, fy8-s3 c, Kysytty: still "epävarmempi piste ja parannukset", but the question asks for a second source of uncertainty and its effect; write "toinen epävarmuuden syy, sen vaikutus ja parannukset".
+- fy8-s3 a/b: the stem of b (sensitive volume behind the window) is visible while a is open and gives away the probable cause in a's conclusion. The finding itself still needs the student's graph; consider dropping the cause from a's criterion detail.
+- fy8-s5 c: the reasonableness tick restates the equation (power ratio equals time ratio), so it tests nothing independent; compare with something else, e.g. the energy or the uranium used.
+- fy8-s1 a: the units tick requires conversion to joules, although the accepted hc = 1240 eV nm method needs none.
+- fy8-s3 a: with the accepted Rr^2-against-r graph, the graph details (1/r^2 axis, line through the origin) do not fit.
+- fy8-s3 b, tick 4: the detail describes only the reading from the fitted line, not the accepted count-rate ratio.
+- fy8-s3 b and s4 c: some tick details are in third person ("Piirtää suoran", "Lukee tai laskee", "Ratkaisee ajan"); use the noun phrasing of the Finnish set.
+- solutions.md, s4 c and d: "D-kohdassa", "C-kohdan" begin with a capital; write "d-kohdassa", "c-kohdan" or reword.
 
 ## Checked
-- Each task demands independent application: an authentic unfamiliar situation (aurora, MMRTG, GM-tube data, early nucleosynthesis, Oklo), source material to interpret, 4-5 connected parts of rising demand. No title or prompt names the model or formula; s3 b gives the r+d model but leaves the linearisation and the reading to the student.
-- Rubrics are fair and observable; points match the demand; the graph_read criterion (ends of the range) is specific. s1 d, s3 d, s4 d and s5 d test real misconceptions (intensity vs photon energy; no signal means no radiation; sensitivity of a model; one example as proof).
-- Worked solutions follow the seven steps with the diagram or graph reading shown; Hyväksytään myös lines are sensible; common mistakes are real.
-- Variety: quantisation, decay and energy, dose, data and graph, particles and cosmology, fission and waste; laser and LED chapters are not covered, which is acceptable.
-- docs/coverage/FY8.md: no gaps claimed, and the tasks fill every competence row.
+- All five tasks: unfamiliar authentic contexts with data to interpret, parts of rising demand, no heading or prompt that names the model where the student must choose it, specific rubrics, worked solutions and plausible common mistakes.
+- Variety and workload suit a module-end set; levels figure and GM-tube figure are needed, legible at 390 px and do not show the answers.
+- coverage.py FY8: no gaps; graph drawing from data is met by s3 a and b.
+- New lines: 98.48 W now rounds consistently to the stated 98 W; the figures reason no longer rests on the fuel mass, which the plutonium-238 mass does not depend on. Nothing is disclosed before the attempt.

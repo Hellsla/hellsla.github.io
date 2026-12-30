@@ -110,6 +110,7 @@
     const box = e.target;
     if (!unit || !box || !box.matches || !box.open || box.querySelector('.hardstep')) return;
     if (!box.matches('details.solution') && !box.matches('.practice-task > details.reveal')) return;
+    if (box.matches('.johda-sol')) return;   // a theory derivation is not a task (76.5-G)
     const task = box.closest(TASK); if (!task || !task.id || !read()) return;
     const k = taskKey(task.id), row = document.createElement('div'), q = document.createElement('p'), chips = document.createElement('div');
     row.className = 'hardstep'; row.setAttribute('role', 'group'); q.className = 'hardstep-q'; q.id = 'hs-' + task.id; q.textContent = UI.q;
@@ -150,6 +151,7 @@
   const str = (n) => new Date(n * DAY).toISOString().slice(0, 10);
   const dayOf = (iso) => { const d = new Date(iso); return isNaN(d) ? null : ymd(d); };
   const today = () => ymd(new Date());
+  const nowAt = () => new Date().toISOString().slice(0, 16) + 'Z';   // minutes, UTC, as the log's own rows
   const COMPS = ['concept', 'math', 'graph', 'experiment', 'communication', 'transfer'];
   const compsOf = (t) => (Array.isArray(t.comp) ? t.comp : Object.keys(t.comp || {})).filter((c) => COMPS.includes(c));
 
@@ -213,7 +215,7 @@
       const M = R ? S / R : 0, days = new Set(last.map((e) => e.day)).size, auto = last.some((e) => e.auto);
       const sch = schedule(perDay(mine[k] || []), old.length ? sum : null);   // a summary already holds its own days' steps
       const due = !!(sch.next && num(sch.next) <= num(todayStr));
-      let state = W === 0 ? 'none' : W < 2 ? 'few' : M < 0.5 ? 'practise' : M < 0.8 ? 'growing' : (W >= 3 && days >= 2 && auto) ? (due ? 'strongdue' : 'strong') : 'growing';
+      let state = W === 0 ? 'none' : W < 2 ? (M < 0.5 ? 'practise' : 'few') : M < 0.5 ? 'practise' : M < 0.8 ? 'growing' : (W >= 3 && days >= 2 && auto) ? (due ? 'strongdue' : 'strong') : 'growing';
       out[k] = { state, M, W, n: new Set(last.map((e) => e.task || e.day)).size, days, own: all.length > 0 && !auto, next: sch.next, step: sch.step, due, last: all.length ? all[all.length - 1] : null };
     }
     return out;
@@ -270,6 +272,59 @@
       return { id: c.task.id, task: c.task, cell: c.key, reason: { key, days }, score: Math.round(c.score * 100) / 100 };
     });
     return { diag: false, recs, cells: cs };
+  };
+
+  // "Kolme tärkeintä ensin" (work queue 110, teacher 2026-12-25 "Toteuta A"; docs/audits/2026-12-25-valmentaja-kolme/LUONNOS.md): the skills (unit x competency)
+  // the revision should start from, at most three and one per unit. A skill is listed when its state is Harjoittele, or Kehittyy and the goal does not take that
+  // as enough, AND there is evidence of it: two or more misses among its last six first attempts (an automatic result under 1, an own assessment under 0.8), or
+  // the same mistake hit twice. The reason is the first that the log supports: the same mistake, the step the student marked hardest, first attempts wrong,
+  // own points under half, not yet right without help. The log holds no automatic mistake kind, so no reason names one. Links: the skill's tasks not touched in
+  // 7 days (no task of the diagnostic test), follow-ups of the misses first, then the easiest tier and the checked ones; the third only within 12 minutes.
+  // A skill with nothing to link is left out. Pure; nothing is stored.
+  const focus = (index, d, todayStr, opts) => {
+    opts = opts || {};
+    const log = d.log || [], goal = GOALS.includes(opts.goal) ? opts.goal : null, t0 = num(todayStr);
+    const view = within(index, opts.courses), cs = cells(log, view, todayStr, d.cells), ev = evidence(log, view), rep = repeated(log, view);
+    const byId = new Map(view.tasks.map((t) => [t.id, t])), order = new Map(view.units.map((u, i) => [u.id, i]));
+    const touched = new Map();
+    for (const r of log) { const day = dayOf(r[0]); if (day && (!touched.has(r[1]) || touched.get(r[1]) < day)) touched.set(r[1], day); }
+    const links = (unit, comp, missed) => {
+      const follow = new Set(missed.flatMap((e) => (byId.get(e.task) || {}).followups || []));
+      let pool = view.tasks.filter((t) => t.unit === unit && compsOf(t).includes(comp) && !t.id.startsWith(DIAG + '#testi-') && !(touched.has(t.id) && t0 - num(touched.get(t.id)) < 7));
+      if (goal === 'BA' && pool.some((t) => t.kind !== 'long')) pool = pool.filter((t) => t.kind !== 'long');
+      pool.sort((a, b) => follow.has(b.id) - follow.has(a.id) || tierOf(a) - tierOf(b) || (b.check === 'auto') - (a.check === 'auto'));
+      const tasks = []; let min = 0;
+      for (const t of pool) { if (tasks.length >= 3 || (tasks.length === 2 && min + t.min > 12)) break; tasks.push(t); min += t.min; }
+      return { tasks, min };
+    };
+    const cand = [];
+    for (const [cell, c] of Object.entries(cs)) {
+      const [unit, comp] = cell.split('|');
+      if (!(c.state === 'practise' || (c.state === 'growing' && !(goal && sufficient(goal, comp))))) continue;
+      const mine = ev.filter((e) => e.cell === cell).slice(-LAST), missed = mine.filter((e) => e.r < (e.auto ? 1 : 0.8));
+      const same = rep.find((h) => mine.some((e) => e.task === h.task));
+      if (missed.length < 2 && !same) continue;
+      cand.push({ cell, unit, comp, c, mine, missed, same });
+    }
+    cand.sort((a, b) => (b.c.state === 'practise') - (a.c.state === 'practise') || b.missed.length - a.missed.length || a.c.M - b.c.M || b.c.due - a.c.due || order.get(a.unit) - order.get(b.unit));
+    const reason = (x) => {
+      if (x.same) return { key: 'same', n: x.same.n, task: x.same.task };
+      const marked = hardSteps(d, view).map(([step, ids]) => [step, ids.filter((i) => byId.get(i).unit === x.unit).length]).find((s) => s[1] >= 2);
+      if (marked) return { key: 'step', step: marked[0], n: marked[1] };
+      const wrong = x.mine.filter((e) => e.r === 0).length;
+      if (wrong >= 2) return { key: 'wrong', n: wrong, m: x.mine.length };
+      const low = x.mine.filter((e) => !e.auto && e.r < 0.5).length;
+      if (low >= 2) return { key: 'low', n: low };
+      return { key: 'help', n: x.missed.length, m: x.mine.length };
+    };
+    const top = [];
+    for (const x of cand) {
+      if (top.length >= 3) break;
+      if (top.some((y) => y.unit === x.unit)) continue;
+      const L = links(x.unit, x.comp, x.missed);
+      if (L.tasks.length) top.push({ cell: x.cell, unit: x.unit, comp: x.comp, reason: reason(x), tasks: L.tasks, min: L.min });
+    }
+    return { top };
   };
 
   // (69.3) difficulty ladders and one task at a time. Both are pure functions of the log, the index and a day; nothing here is stored and no key is new.
@@ -388,20 +443,23 @@
   // on the date, never on hours), so a leap day and the change of the clock to summer or winter time cannot move a day.
   const PATH_KEY = 'ruukkilabra:fy9-polku', PER = [3, 4, 5, 6, 7], MINS = [20, 40, 60], LENGTHS = [14, 28], DIAG = 'fy9-koe', DIAG_MIN = 30, NOT_LESSON = ['fy9-koe', 'fy9-harjoituskoe'], EXAM_MIN = 7, EXAM_MAX = 120;
   const isDay = (x) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x) && str(num(x)) === x;
-  const validPath = (o) => !!o && o.v === 1 && isDay(o.start) && PER.includes(o.per) && MINS.includes(o.min)
+  const isAt = (x) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}Z$/.test(x);   // when the plan was made (minutes, UTC; optional): what was done before it counts for the plan of the same day (76.5-A)
+  const validPath = (o) => !!o && o.v === 1 && isDay(o.start) && (o.at == null || isAt(o.at)) && PER.includes(o.per) && MINS.includes(o.min)
     && (o.exam ? (o.days == null && isDay(o.exam) && num(o.exam) - num(o.start) >= EXAM_MIN && num(o.exam) - num(o.start) <= EXAM_MAX) : LENGTHS.includes(o.days));
   const readPath = () => {
-    try { const o = JSON.parse(localStorage.getItem(PATH_KEY)); if (validPath(o)) return { v: 1, start: o.start, days: o.exam ? null : o.days, exam: o.exam || null, per: o.per, min: o.min }; } catch (e) { /* none or damaged: no path */ }
+    try { const o = JSON.parse(localStorage.getItem(PATH_KEY)); if (validPath(o)) return Object.assign({ v: 1, start: o.start, days: o.exam ? null : o.days, exam: o.exam || null, per: o.per, min: o.min }, o.at ? { at: o.at } : {}); } catch (e) { /* none or damaged: no path */ }
     return null;
   };
   const writePath = (o) => {
     try { if (!o) localStorage.removeItem(PATH_KEY); else if (validPath(o)) localStorage.setItem(PATH_KEY, JSON.stringify(o)); else return false; return true; } catch (e) { return false; }
   };
   const pathEnd = (p) => (p.exam ? num(p.exam) - 1 : num(p.start) + p.days - 1);   // the last day of the path (an exam path ends the day before the exam)
-  // the practice days as day numbers: in each week of seven days from the start, `per` days spread evenly (3: day 1, 3, 5; 5: 1, 2, 3, 5, 6; 7: all)
+  // the practice days as day numbers: weekdays (76.5-A, B 375): 3 a week Mon, Wed, Fri; 4 Mon, Tue, Thu, Fri; 5 Mon-Fri; 6 Mon-Sat; 7 every day. A path that starts on another
+  // day has its first practice day on the next of those weekdays.
+  const WEEKDAYS = { 3: [1, 3, 5], 4: [1, 2, 4, 5], 5: [1, 2, 3, 4, 5], 6: [1, 2, 3, 4, 5, 6], 7: [0, 1, 2, 3, 4, 5, 6] };
   const trainDays = (p) => {
-    const s = num(p.start), e = pathEnd(p), off = Array.from({ length: p.per }, (_, i) => Math.floor(i * 7 / p.per)), out = [];
-    for (let n = s; n <= e; n++) if (off.includes((n - s) % 7)) out.push(n);
+    const s = num(p.start), e = pathEnd(p), out = [];
+    for (let n = s; n <= e; n++) if (WEEKDAYS[p.per].includes(new Date(n * DAY).getUTCDay())) out.push(n);
     return out;
   };
   // the minikokeet that suit the day (not longer than the minutes, and of a course taken when courses are ticked), in the order the goal suggests
@@ -416,9 +474,12 @@
   const path = (index, d, p, todayStr, opts) => {
     opts = opts || {};
     const goal = GOALS.includes(opts.goal) ? opts.goal : null, t0 = num(todayStr), B = p.min, e = pathEnd(p), lastWeek = e - 6;
-    const idx = within(index, opts.courses), none = { days: [], ended: t0 > e, end: str(e), start: p.start };
-    // what the path knows is the log up to the end of yesterday: today's own list stays as it was when the day began
-    const past = (d.log || []).filter((r) => { const x = dayOf(r[0]); return x && num(x) < t0; });
+    const idx0 = within(index, opts.courses), none = { days: [], ended: t0 > e, end: str(e), start: p.start };
+    const idx = Object.assign({}, idx0, { tasks: idx0.tasks.filter((t) => t.unit !== 'fy9-harjoituskoe') });   // the practice exam is in the minikokeet box only, never a row of the path (76.5-A)
+    // what the path knows is the log up to the end of yesterday: today's own list stays as it was when the day began. A plan made today also knows what was done today before it was made
+    // (the diagnostic done in the morning is not given again); what is done after that never changes today's list
+    const made = p.at && p.start === todayStr && dayOf(p.at) === todayStr ? p.at : null;
+    const past = (d.log || []).filter((r) => { const x = dayOf(r[0]); return x && (num(x) < t0 || (made && x === todayStr && r[0] <= made)); });
     const touched = new Set(past.map((r) => r[1])), synth = past.slice();
     const planned = new Map();
     const mark = (n, t) => { planned.set(t.id, n); synth.push([str(n) + 'T10:00Z', t.id, 'a', 'ok', 0, 0, null, 'p']); };   // a planned task counts as touched for the days after it, never as evidence
@@ -496,7 +557,7 @@
     }
     return { days: out, ended: false, end: str(e), start: p.start };
   };
-  window.flCoach = { cells, recommend, ladder, nextOne, tierOf, RUNG, compact, evidence, today, COMPS, readSet, writeSet, within, SET_KEY, GOALS, repeated, hardSteps, miniOrder, path, readPath, writePath, trainDays, pathEnd, PATH_KEY, validPath };
+  window.flCoach = { cells, recommend, focus, ladder, nextOne, tierOf, RUNG, compact, evidence, today, COMPS, readSet, writeSet, within, SET_KEY, GOALS, repeated, hardSteps, miniOrder, path, readPath, writePath, trainDays, pathEnd, PATH_KEY, validPath };
 
   // ---- (d) the views ----
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -526,7 +587,8 @@
     try { const o = JSON.parse(localStorage.getItem('ruukkilabra:fy9-koetila')); if (o && o.exams) live = miniOrder(index, st.goal).find((m) => o.exams[m.id] && o.exams[m.id].state === 'run') || null; } catch (e) { /* none */ }
     const res = recommend(index, d, today(), { goal: st.goal, courses: st.courses });
     const items = mine ? mine.items : [], pick = items.find((x) => x.task);
-    const first = pick ? pick.task : !res.diag && res.recs.length ? res.recs[0].task : null;
+    const lead = focus(index, d, today(), { goal: st.goal, courses: st.courses }).top[0];   // work queue 110: when the coach shows the three skills, the button goes to the first task of the first one
+    const first = lead ? lead.tasks[0] : pick ? pick.task : !res.diag && res.recs.length ? res.recs[0].task : null;
     if (!live && !first) return;   // a first visit: the diagnostic stays the main button
     let n = 0, m = 0;
     if (items.length) { n = items.length; m = mine.minutes; } else if (!res.diag && res.recs.length) { n = res.recs.length; m = Math.round(minutes(res.recs) / 5) * 5 || minutes(res.recs); }
@@ -592,12 +654,17 @@
   const showOne = () => {   // 78.2: the one recommendation of the Harjoittele view (nextOne): the topic and level, the minutes, the reason, one main button, Ohita as a quiet one
     if (!one) return;
     const body = one.querySelector('.coach-one-body'), res = nextOne(index, d, t, { goal: st.goal, courses: st.courses, skip: skipped });
+    const top = res.diag ? [] : focus(index, d, t, { goal: st.goal, courses: st.courses }).top;
+    const listed = res.diag || top.length > 0, plain = document.getElementById('coach-one-h');
+    one.classList.toggle('is-focus', top.length > 0); plain.hidden = listed; one.setAttribute('aria-labelledby', listed ? 'coach-focus-h' : 'coach-one-h');
+    if (top.length) { showFocus(body, top); one.hidden = false; return; }
     if (res.diag) {   // no evidence yet: the diagnostic is the one thing to do
       const card = el('div', 'coach-one-card'), go = el('a', 'coach-go', T.diag); go.href = page.dataset.diag || 'fy9-koe.html#testi-ohje';
-      const acts = el('div', 'coach-one-acts'); acts.append(go); card.append(acts);
+      const acts = el('div', 'coach-one-acts'); acts.append(go);
+      const h = el('h2', 'coach-focus-h', T.focus_h3); h.id = 'coach-focus-h'; card.append(h, el('p', 'coach-focus-goal', T.focus_empty), acts);
       body.replaceChildren(card); one.hidden = false; return;
     }
-    if (!res.rec) { one.hidden = true; body.replaceChildren(); return; }
+    if (!res.rec) { plain.hidden = false; one.hidden = true; body.replaceChildren(); return; }
     const r = res.rec, tk = r.task;
     const head = el('p', 'coach-one-head'), lab = el('span', 'coach-one-label', unitLabel(tk.unit) + ' · ' + T['tier_' + tierOf(tk)]);
     head.append(lab, el('span', 'coach-min', fmt(T.min, { n: tk.min })));
@@ -611,6 +678,37 @@
     body.replaceChildren(card);
     one.hidden = false;
   };
+  // work queue 110: the list of the skills to start from, in place of the one card; the first row is open and holds the one main button
+  const shown = (x) => {   // in this list only, a starting-level task is named by what it is about: "Lähtötaso 3: hissi pysähtyy" -> "Hissi pysähtyy"
+    if (!/#lt-\d+$/.test(x.id)) return named(x);
+    const s = x.title.replace(/^[^:]{0,40}?\d+\s*:\s*/, '');
+    return s ? s[0].toUpperCase() + s.slice(1) : x.title;
+  };
+  const skillName = (s) => ((T.heat_unit || {})[s.unit] || unitLabel(s.unit)) + ': ' + String((T.heat_comp || {})[s.comp] || s.comp).toLowerCase();
+  const why = (r) => fmt(T['focus_' + (r.key === 'same' && r.n === 2 ? 'same2' : r.key)], { n: r.n, m: r.m, step: (T.steps || {})[r.step] || r.step, task: r.task ? shown(taskById(r.task)) : '' });
+  const taskById = (id) => index.tasks.find((x) => x.id === id);
+  const showFocus = (body, top) => {
+    const card = el('div', 'coach-one-card coach-focus'), h = el('h2', 'coach-focus-h', T['focus_h' + top.length]); h.id = 'coach-focus-h';
+    const goal = el('p', 'coach-focus-goal', st.goal ? T['focus_goal_' + st.goal] + ' ' : ''), set_ = el('a', '', st.goal ? T.path_change : T.focus_set_goal);
+    set_.href = '#asetukset'; goal.append(set_);
+    const rows = el('ol', 'coach-focus-rows');
+    top.forEach((s, i) => {
+      const li = el('li'), det = el('details'), sum = el('summary'), u = index.units.find((x) => x.id === s.unit), tasks = el('ol', 'coach-focus-tasks');
+      det.open = i === 0;
+      sum.append(el('span', 'coach-focus-name', (i + 1) + '. ' + skillName(s)), el('span', 'coach-focus-why', why(s.reason)),
+        el('span', 'coach-focus-meta', (u && u.n ? fmt(T.chapter, { n: u.n }) + ' · ' : '') + fmt(T.min, { n: s.min })));
+      for (const x of s.tasks) { const q = el('li'), a = el('a', '', shown(x)); a.href = x.href; q.append(a, el('span', 'coach-min', fmt(T.min, { n: x.min }))); tasks.append(q); }
+      det.append(sum, tasks);
+      if (i === 0) { const go = el('a', 'coach-go', T.one_start); go.href = s.tasks[0].href; det.append(go); }
+      li.append(det); rows.append(li);
+    });
+    card.append(h, goal, rows);
+    if (top.length < 3) {   // fewer than three: the coach's one recommendation stays as a quiet row
+      const rec = nextOne(index, d, t, { goal: st.goal, courses: st.courses, skip: top.flatMap((s) => s.tasks.map((x) => x.id)) }).rec;
+      if (rec) { const p = el('p', 'coach-focus-next', T.focus_next + ' '), a = el('a', '', shown(rec.task)); a.href = rec.task.href; p.append(a, document.createTextNode(' · ' + fmt(T.min, { n: rec.task.min }))); card.append(p); }
+    }
+    body.replaceChildren(card);
+  };
   // (69.3) the difficulty ladder of one topic: three tiers, a rung is five right at the first attempt; every tier can be opened at any time
   let ladderUnit = null;
   const showLadder = (view, holder) => {
@@ -623,7 +721,7 @@
     const draw = () => {
       const lad = ladder(d.log, index, ladderUnit), rows = [];
       for (const x of lad.tiers) {
-        const li = el('li', 'coach-rung' + (x.tier === lad.cur ? ' cur' : '')), h = el('h4', '', T['tier_' + x.tier]);
+        const li = el('li', 'coach-rung' + (x.tier === lad.cur ? ' cur' : '')), h = el('h3', '', T['tier_' + x.tier]);
         const dots = el('span', 'coach-dots'); dots.setAttribute('aria-hidden', 'true');
         for (let i = 0; i < RUNG; i++) dots.append(el('b', i < x.dots ? 'f' : ''));
         const txt = fmt(T.right_n, { n: x.dots, m: RUNG }), cnt = el('span', 'coach-rung-n', txt);
@@ -635,7 +733,8 @@
       list.replaceChildren(...rows);
     };
     sel2.addEventListener('change', () => { ladderUnit = sel2.value; draw(); });
-    draw(); box.append(sel2, list); holder.append(box);
+    const h2 = el('div', 'visually-hidden'); h2.append(el('h2', '', T.ladder_h));   // the view's summary is no heading: the rungs' h3 need an h2 (76.5-G)
+    draw(); box.append(h2, sel2, list); holder.append(box);
   };
   // (69.2) the heat map: the units (rows) by the six competencies (columns), the cells' states of flCoach.cells as a mark, a word and a colour; a cell opens its pack
   // (the tasks with that unit and competency, by tier) beside no new state: nothing here is stored, the open cell is only on the page
@@ -884,7 +983,8 @@
         e.preventDefault();
         const v = (n) => (f.querySelector('input[name="' + n + '"]:checked') || {}).value, mode = v('path-len');
         const next = { v: 1, start: t0, days: mode === 'exam' ? null : Number(mode), exam: mode === 'exam' ? date.value || null : null, per: Number(v('path-per')), min: Number(v('path-min')) };
-        if (p && p.days === next.days && p.exam === next.exam) next.start = p.start;   // a change of the days or the minutes keeps the start; a new length starts today
+        if (p && p.days === next.days && p.exam === next.exam) { next.start = p.start; if (p.at) next.at = p.at; }   // a change of the days or the minutes keeps the start (and the moment the plan was made); a new length starts today
+        if (!next.at && next.start === t0) next.at = nowAt();
         if (!validPath(next)) { date.setCustomValidity(' '); date.reportValidity(); date.setCustomValidity(''); return; }
         if (!writePath(next)) { warn.hidden = false; return; }
         formOpen = false; showPath();
@@ -936,7 +1036,7 @@
         parts.push(el('p', 'coach-pathsum', fmt(T.path_sum, { days: DEFAULT.days, per: DEFAULT.per, min: DEFAULT.min })));
         const acts = el('div', 'coach-pathacts'), go = el('button', 'coach-go coach-create', T.path_create); go.type = 'button';
         const warn = el('p', 'notice', T.nostore); warn.hidden = true;
-        go.addEventListener('click', () => { if (!writePath({ v: 1, start: t0, days: DEFAULT.days, exam: null, per: DEFAULT.per, min: DEFAULT.min })) { warn.hidden = false; return; } formOpen = false; showPath(); render(); });
+        go.addEventListener('click', () => { if (!writePath({ v: 1, start: t0, days: DEFAULT.days, exam: null, per: DEFAULT.per, min: DEFAULT.min, at: nowAt() })) { warn.hidden = false; return; } formOpen = false; showPath(); render(); });
         acts.append(go, toggle(T.path_change, 'coach-pathform'));
         parts.push(acts, warn);
         if (formOpen) { const f = form(null); f.id = 'coach-pathform'; parts.push(f); }
@@ -1101,7 +1201,7 @@
   const refresh = () => {
     for (const m of mods) {
       const mine = [...m.querySelectorAll(SEL)], done = mine.filter(state);
-      m.querySelector('.lt-count').textContent = done.length + '/' + mine.length;
+      m.querySelector('.lt-count').textContent = (sec.dataset.right || '{n}/{m}').replace('{n}', mine.filter((c) => state(c) === 'ok').length).replace('{m}', mine.length);   // how many were right (the existing text n/m oikein), not how many were answered (76.5-B)
       const sum = m.querySelector('.lt-sum'), last = mine[mine.length - 1];
       for (const c of mine) {
         const st = state(c); let act = c.querySelector(':scope > .lt-actions');
@@ -1127,7 +1227,8 @@
       const nextMod = mods[mods.indexOf(m) + 1], tgt = nextMod && unanswered(nextMod);
       const row = mk('p', 'lt-actions');
       if (tgt) { const b = mk('button', 'lt-next', sec.dataset.next); b.type = 'button'; b.addEventListener('click', () => go(tgt)); row.append(b); }
-      else { const a = mk('a', 'lt-revise', sec.dataset.coachT); a.href = sec.dataset.coach; row.append(a); }
+      else if (cards.every(state)) { const a = mk('a', 'lt-revise', sec.dataset.coachT); a.href = sec.dataset.coach; row.append(a); }   // the whole test answered: on to the coach
+      else { const left = cards.find((c) => !state(c)), b = mk('button', 'lt-next', sec.dataset.next); b.type = 'button'; b.addEventListener('click', () => go(left)); row.append(b); }
       sum.append(row);
     }
   };

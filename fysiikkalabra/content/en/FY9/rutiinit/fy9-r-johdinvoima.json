@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Force on a current-carrying wire",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "koe": "A straight wire is in a uniform magnetic field, perpendicular to the field. The magnetic flux density is ${{B}}\\,\\text{mT}$, the current ${{I}}\\,\\text{A}$ and the length of the part in the field ${{l}}\\,\\text{cm}$.",
+    "tanko": "A horizontal metal rod is perpendicular to a uniform magnetic field, and a current flows in the rod. The magnetic flux density is ${{B}}\\,\\text{mT}$, the current ${{I}}\\,\\text{A}$ and the length of the part in the field ${{l}}\\,\\text{cm}$.",
+    "moottori": "A straight part of a motor coil is perpendicular to a uniform magnetic field. The magnetic flux density is ${{B}}\\,\\text{mT}$, the current ${{I}}\\,\\text{A}$ and the length of the part in the field ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Calculate the magnetic force on the wire in $\\text{mN}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $B={{B}}\\,\\text{mT}$, $I={{I}}\\,\\text{A}$, $\\ell={{l}}\\,\\text{cm}$. Asked: the force $F_\\text{M}$ in $\\text{mN}$.",
+    "**Principle.** A magnetic field exerts a force on a current-carrying wire. When the wire is perpendicular to the field, the force is $F_\\text{M}=I\\ell B$, and it is perpendicular to both the current and the field.",
+    "**Formula.** $F_\\text{M}=I\\ell B$",
+    "**Conversions.** $B={{B}}\\cdot10^{-3}\\,\\text{T}$ and $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Substitution.** $F_\\text{M}={ {{I}}\\,\\text{A} }\\cdot{ {{l}}\\cdot10^{-2}\\,\\text{m} }\\cdot{ {{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Answer.** $F_\\text{M}={{a}}\\,\\text{mN}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\text{A}\\cdot\\text{m}\\cdot\\text{T}=\\text{N}$. In a school laboratory field the force on a wire is small, under $1\\,\\text{N}$."
+   ]
+  },
+  "virta": {
+   "tilanne": {
+    "koe": "A straight wire is in a uniform magnetic field, perpendicular to the field. The magnetic force on the part of the wire in the field is ${{F}}\\,\\text{mN}$. The magnetic flux density is ${{B}}\\,\\text{mT}$ and the length of the part in the field ${{l}}\\,\\text{cm}$.",
+    "tanko": "A horizontal metal rod is perpendicular to a uniform magnetic field, and a current flows in the rod. The magnetic force on the part of the wire in the field is ${{F}}\\,\\text{mN}$. The magnetic flux density is ${{B}}\\,\\text{mT}$ and the length of the part in the field ${{l}}\\,\\text{cm}$.",
+    "moottori": "A straight part of a motor coil is perpendicular to a uniform magnetic field. The magnetic force on the part of the wire in the field is ${{F}}\\,\\text{mN}$. The magnetic flux density is ${{B}}\\,\\text{mT}$ and the length of the part in the field ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Calculate the current in the wire in $\\text{A}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_\\text{M}={{F}}\\,\\text{mN}$, $B={{B}}\\,\\text{mT}$, $\\ell={{l}}\\,\\text{cm}$. Asked: the current $I$ in $\\text{A}$.",
+    "**Principle.** A magnetic field exerts a force on a current-carrying wire. When the wire is perpendicular to the field, the force is $F_\\text{M}=I\\ell B$, and it is perpendicular to both the current and the field.",
+    "**Formula.** $F_\\text{M}=I\\ell B\\ \\Rightarrow\\ I=\\dfrac{F_\\text{M}}{\\ell B}$",
+    "**Conversions.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$, $B={{B}}\\cdot10^{-3}\\,\\text{T}$ and $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Substitution.** $I=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{A}$ is a usual current for a wire like this, and the force is directly proportional to the current."
+   ]
+  },
+  "pituus": {
+   "tilanne": {
+    "koe": "A straight wire is in a uniform magnetic field, perpendicular to the field. The magnetic force on the part of the wire in the field is ${{F}}\\,\\text{mN}$. The magnetic flux density is ${{B}}\\,\\text{mT}$ and the current ${{I}}\\,\\text{A}$.",
+    "tanko": "A horizontal metal rod is perpendicular to a uniform magnetic field, and a current flows in the rod. The magnetic force on the part of the wire in the field is ${{F}}\\,\\text{mN}$. The magnetic flux density is ${{B}}\\,\\text{mT}$ and the current ${{I}}\\,\\text{A}$.",
+    "moottori": "A straight part of a motor coil is perpendicular to a uniform magnetic field. The magnetic force on the part of the wire in the field is ${{F}}\\,\\text{mN}$. The magnetic flux density is ${{B}}\\,\\text{mT}$ and the current ${{I}}\\,\\text{A}$."
+   },
+   "kysymys": "Calculate the length of the wire in the field in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_\\text{M}={{F}}\\,\\text{mN}$, $B={{B}}\\,\\text{mT}$, $I={{I}}\\,\\text{A}$. Asked: the length $\\ell$ in $\\text{cm}$.",
+    "**Principle.** A magnetic field exerts a force on a current-carrying wire. When the wire is perpendicular to the field, the force is $F_\\text{M}=I\\ell B$, and it is perpendicular to both the current and the field.",
+    "**Formula.** $F_\\text{M}=I\\ell B\\ \\Rightarrow\\ \\ell=\\dfrac{F_\\text{M}}{IB}$",
+    "**Conversions.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$ and $B={{B}}\\cdot10^{-3}\\,\\text{T}$. The result comes out in metres and is converted to centimetres.",
+    "**Substitution.** $\\ell=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{I}}\\,\\text{A}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Answer.** $\\ell={{a}}\\,\\text{cm}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{cm}$ is a sensible length for a wire like this, and $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "voima-cm": "The length is still in centimetres. In $F_\\text{M}=I\\ell B$ the length must be in metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+  "voima-mt": "The flux density is still the millitesla number. Convert it to teslas: $1\\,\\text{mT}=0.001\\,\\text{T}$.",
+  "virta-cm": "The length is still in centimetres. Convert it to metres before substituting: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+  "virta-mn": "The force is still in millinewtons. Convert it to newtons: $1\\,\\text{mN}=0.001\\,\\text{N}$.",
+  "pituus-m": "The result is still in metres. The asked unit is the centimetre: $1\\,\\text{m}=100\\,\\text{cm}$.",
+  "pituus-mn": "The force is still in millinewtons. Convert it to newtons: $1\\,\\text{mN}=0.001\\,\\text{N}$."
+ }
+}

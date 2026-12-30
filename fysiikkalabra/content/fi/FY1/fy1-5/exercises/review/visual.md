@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0c10337e9c99bdd1
-SCOPE: delta added-exercise from 6add220260fdab98 base a8afc1694213
+CONTENT-HASH: b4d3c6a8c729d05c
 
 ## Blocking
-- none (round-2 Major fixed: the 5 m/s reason now says the answer is right by chance and the reasoning wrong: 18 km/h, about 10 h)
+- none
 
 ## Polish
-- [Minor] fy1-5-L2-09 reasons — the correct reason is listed second and the longest; consider varying the position (answers.py may already shuffle).
-- [Minor] fy1-5-L2-09 option 10^4 feedback — "Tämä vaatisi vauhdin noin 50 km/h" is loose (10^4 s spans about 18 to 200 km/h at the 3-rule); say "esimerkiksi".
+- [Minor] exercises.json fy1-5-L2-03 feedback — "(m/s)" is plain text while other feedback sets units as maths — write "nopeuden ($\text{m/s}$)".
+- [Minor] exercises.json fy1-5-L1-08 feedback — "Nopeutesi yksikkö" reads as the student's own speed — "Vastauksesi yksikkö on kilometri minuutissa."
+- [Minor] figure fy1-5/two-friends — the text says the second friend runs, but both figures are drawn walking — draw the one behind running.
 
 ## Checked
-- fy1-5-open-exercises-L2-1280-8 and -9: task, options, reasons, feedback, solution and Järkevyys read; layout fine, no clipping; 360 px from the deterministic layout check.
+- Previous Major fixed: the L1-03 feedback shows $s = vt$ as maths (triggered with 375).
+- contact-1 sheet; own 390 px renders with solutions open: L1-03, L1-04, L1-08, L2-01, L2-03, L2-09, L3-03, L3-04, the mistake feedback triggered on all but L2-09: no clipping.
+- Other new feedback strings scanned in source for plain formulas: none found.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

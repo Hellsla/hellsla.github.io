@@ -1,0 +1,395 @@
+{
+ "v": 1,
+ "id": "fy9-r-puoliintumispaksuus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-moderni"
+ ],
+ "taito": "puoliintumispaksuus",
+ "siemen": 20261492,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "neljasosa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dp": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lyijy",
+     "alue": {
+      "dp": [
+       "0.50",
+       "1.3"
+      ]
+     }
+    },
+    {
+     "id": "betoni",
+     "alue": {
+      "dp": [
+       "4.0",
+       "7.0"
+      ]
+     }
+    },
+    {
+     "id": "vesi",
+     "alue": {
+      "dp": [
+       "7.0",
+       "12"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * dp",
+    "yksikko": "cm",
+    "sn": "dp",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "neljasosa-nimittaja",
+     "kaava": "4 * dp"
+    },
+    {
+     "id": "neljasosa-jaettu",
+     "kaava": "dp / 2"
+    },
+    {
+     "id": "neljasosa-yksi-liikaa",
+     "kaava": "3 * dp"
+    }
+   ]
+  },
+  {
+   "id": "kahdeksasosa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dp": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lyijy",
+     "alue": {
+      "dp": [
+       "0.50",
+       "1.3"
+      ]
+     }
+    },
+    {
+     "id": "betoni",
+     "alue": {
+      "dp": [
+       "4.0",
+       "7.0"
+      ]
+     }
+    },
+    {
+     "id": "vesi",
+     "alue": {
+      "dp": [
+       "7.0",
+       "12"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "3 * dp",
+    "yksikko": "cm",
+    "sn": "dp",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kahdeksasosa-nimittaja",
+     "kaava": "8 * dp"
+    },
+    {
+     "id": "kahdeksasosa-jaettu",
+     "kaava": "dp / 3"
+    },
+    {
+     "id": "kahdeksasosa-yksi-liikaa",
+     "kaava": "4 * dp"
+    }
+   ]
+  },
+  {
+   "id": "kuudestoistaosa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dp": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lyijy",
+     "alue": {
+      "dp": [
+       "0.50",
+       "1.3"
+      ]
+     }
+    },
+    {
+     "id": "betoni",
+     "alue": {
+      "dp": [
+       "4.0",
+       "7.0"
+      ]
+     }
+    },
+    {
+     "id": "vesi",
+     "alue": {
+      "dp": [
+       "7.0",
+       "12"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "4 * dp",
+    "yksikko": "cm",
+    "sn": "dp",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kuudestoistaosa-nimittaja",
+     "kaava": "16 * dp"
+    },
+    {
+     "id": "kuudestoistaosa-jaettu",
+     "kaava": "dp / 4"
+    },
+    {
+     "id": "kuudestoistaosa-yksi-liikaa",
+     "kaava": "5 * dp"
+    }
+   ]
+  },
+  {
+   "id": "puoliintumispaksuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "d": {
+     "yksikko": "cm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lyijy",
+     "alue": {
+      "d": [
+       "1.50",
+       "3.90"
+      ]
+     }
+    },
+    {
+     "id": "betoni",
+     "alue": {
+      "d": [
+       "12.0",
+       "21.0"
+      ]
+     }
+    },
+    {
+     "id": "vesi",
+     "alue": {
+      "d": [
+       "21.0",
+       "36.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "d / 3",
+    "yksikko": "cm",
+    "sn": "d",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "d-kerrottu",
+     "kaava": "3 * d"
+    },
+    {
+     "id": "d-nimittaja",
+     "kaava": "d / 8"
+    },
+    {
+     "id": "d-yksi-liikaa",
+     "kaava": "d / 4"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "dp": "0.65"
+   },
+   "vastaus": "1.3"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "dp": "0.50"
+   },
+   "vastaus": "1.0"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "dp": "12"
+   },
+   "vastaus": "24"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "dp": "6.2"
+   },
+   "vastaus": "12"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "dp": "4.8"
+   },
+   "vastaus": "9.6"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "dp": "0.50"
+   },
+   "vastaus": "1.5"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "dp": "12"
+   },
+   "vastaus": "36"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "dp": "4.8"
+   },
+   "vastaus": "14"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "dp": "6.2"
+   },
+   "vastaus": "19"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "dp": "9.4"
+   },
+   "vastaus": "28"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "dp": "0.50"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "dp": "12"
+   },
+   "vastaus": "48"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "dp": "4.8"
+   },
+   "vastaus": "19"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "dp": "8.7"
+   },
+   "vastaus": "35"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "dp": "1.3"
+   },
+   "vastaus": "5.2"
+  },
+  {
+   "variantti": "puoliintumispaksuus",
+   "syote": {
+    "d": "1.50"
+   },
+   "vastaus": "0.500"
+  },
+  {
+   "variantti": "puoliintumispaksuus",
+   "syote": {
+    "d": "36.0"
+   },
+   "vastaus": "12.0"
+  },
+  {
+   "variantti": "puoliintumispaksuus",
+   "syote": {
+    "d": "15.0"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "puoliintumispaksuus",
+   "syote": {
+    "d": "20.0"
+   },
+   "vastaus": "6.67"
+  },
+  {
+   "variantti": "puoliintumispaksuus",
+   "syote": {
+    "d": "2.50"
+   },
+   "vastaus": "0.833"
+  }
+ ]
+}

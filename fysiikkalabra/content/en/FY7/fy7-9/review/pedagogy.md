@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ad7ac269f57b13c7
+CONTENT-HASH: 212a03bc4c82fdb7
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- lessons/FY7/fy7-9/figures.py `_opt_peak` — the lone stem in each option figure can read as a spectral line, and only the dashed 3000 K has a curve — label the stem "peak".
+- lessons/FY7/fy7-9/figures.py `_opt_peak` — y axis $I$, while the simulation and theory graph use $M_\lambda$ — use $M_\lambda$.
 
 ## Checked
-- Read the whole packet (en) line by line: lesson text, every inquiry.json title, prompt, option, feedback, hint, model answer and criterion, exit ticket, sim-spec; no mistranslation, term slip or answer disclosed before commitment.
-- Learning path: hook (forge iron, thermal camera) is answered by Wien's law, the room-temperature infrared experiment and the Sun/skin comparison; goals of the slot (source, spectrum, black body) covered, nothing extra.
-- Predictions can be refuted: koe-1 (3 rows, lambda_max T) and koe-2 (300 K plus 600-900 K, visible share) test them; each wrong option's feedback repairs its misconception.
-- Simulation drawing change (sim.js graphics only): after captures at 300, 1000, 3000, 5800, 10000 K (390 and 1280 px) show readable axes, units, peak marker, visible band and glow colour with a text label, so colour is not the only carrier; no change to controls, text or values.
-- English sim capture at 390 px: readout, slider and select fit, labels translated.
-- Worked example staged one step per stage; Find-the-error and transfer task have progressive hints and mistake feedback; workload fits one lesson (two optional items marked).
-- Exit ticket tests the two core ideas (ordering by wavelength, 1/T scaling).
-- Language: reading level, case after number+unit, glossary terms consistent.
-- Exercise set not judged here (reviewed apart).
+- Path from induction to electromagnetic waves, spectrum and Wien's law has no jump; both opening questions are answered.
+- Predictions come before evidence; experiments 1 and 2 can refute every wrong option, each with its own feedback; option figures favour none.
+- Experiments lock the wavelength range and vary only temperature; conclusion covers both.
+- Simulation usable at 390 and 1280 px; wave, antenna, spectrum and curve figures legible and beside or after their text.
+- Worked example staged in seven steps; checks, error item and transfer target real misconceptions; exit ticket tests the core; one-lesson workload.

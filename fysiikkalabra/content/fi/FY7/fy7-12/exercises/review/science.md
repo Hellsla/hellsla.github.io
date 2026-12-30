@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7a87d9ecb4c08
-SCOPE: delta added-exercise from 8f2ecbbabde652e0 base 80871a5bf658
+CONTENT-HASH: 7261a0d6adb11a49
 
 ## Blocking
 
 ## Polish
-- solutions.md:75 (L2-07): the Kaava ends in $v = c\sin\alpha_\text{r} : n_2$, but the Sijoitus goes through $n$ (carried).
-- solutions.md:183 (L3, acceptance angle): $n_0 = 1{,}00$ is dropped silently (carried).
 
 ## Checked
-- Added fy7-12-L2-10: $v = c : n$ and $t = nL : c$, as the lesson teaches. The task states the axial-ray assumption that the lesson's formula needs (no zigzag).
-- Recomputed: $t = 4{,}90\cdot10^{-4}\,\text{s}$, giving $10^{-3}\,\text{s}$ (both conventions). R2: $n = 1{,}45\ldots1{,}50$ gives $4{,}83\ldots5{,}00\cdot10^{-4}\,\text{s}$, the same decade. R1: the mantissa 4,9 is outside 2,5…3,5.
-- Distractors: L in m gives $4{,}9\cdot10^{-7}$, so $10^{-6}$. $L/(nc)$ gives $2{,}3\cdot10^{-4}$, so $10^{-4}$. $3{,}00\cdot10^{5}$ with metres gives $0{,}49\,\text{s}$, so $10^{0}$. The feedback is right, and exactly one option is correct.
-- Reasons: $L/c = 3{,}3\cdot10^{-4}\,\text{s}$ (a factor of 1,47 short) is right. $nc = 4{,}4\cdot10^{8}\,\text{m/s} > c$ is right. Exactly one correct reason.
-- The vacuum comparison ($3{,}3\cdot10^{-4}\,\text{s}$, ratio $n$) is a real check.
-- answers.py asserts run and pass. The hash was the same at the start and the end.
+- Scope: the diff only, judged with the task texts it belongs to; values recomputed with my own formulas.
+- L2-09: v = 1.724 · 10⁵ km/s from the read 1.74. The reading range 1.72–1.76 gives 1.70–1.74 · 10⁵ km/s, so two figures are justified; tolerance 3 % accepts 1.7 · 10⁵ (key 172 073).
+- L2-10: t = 4.9 · 10⁻⁴ s; 4.9 is over √10 ≈ 3.16, so the order of magnitude is 10⁻³ s. The feedback and the solution now give the same limit. The vacuum time 3.3 · 10⁻⁴ s is right.
+- L3-04: 17.37° (A 14.03°, C 9.82°); the task now says to round the maximum down, and 17.3° passes while 17.4° does not. Delay numbers 0.0137, 0.0204 and 0.0069 are right after the line breaks. The new wording about the small difference n₁ − n₂ is right.
+- L3-05: R_min = 16.056 mm; as a minimum it is rounded up to 16.1 mm, and the reason is stated. The sensitivity remark is right.
+- answers.py runs and agrees with every numeric key. Hash the same at the start and the end.

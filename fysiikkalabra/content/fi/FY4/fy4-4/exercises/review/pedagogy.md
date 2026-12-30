@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 559ee81fb7194da8
-SCOPE: delta added-exercise from 4412137b13cd28c7 base 7c23a78e2fbb
+CONTENT-HASH: d32e99fb7d77d896
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY4/fy4-4/exercises/exercises.json:214 — L2-06: vajaa lause — "Vastauslaatikkoon tulee vetävän voiman suuruus."
+- content/fi/FY4/fy4-4/exercises/solutions.md:319 — L2-10: rajasääntö sanotaan kahdesti, ja luvun nimi on ilman kursiivia — "Raja on noin $3$, koska $\sqrt{10} \approx 3{,}2$ (ks. FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)."
+- content/fi/FY4/fy4-4/exercises/exercises.json:310 — L2-10: suuruusluokan rajasääntö on vain ratkaisussa ja palautteessa (aiempi) — lisää se tehtävänantoon ennen kysymystä.
 
 ## Checked
-- L2-10: estimate with unit conversion (t, km/h) suits level 2; no repeat of L2-01 (car, exact value) or the example.
-- Answer 10^5 N (1,5·10^5 N, factor 1,5 < 3) correct; all four choice feedbacks check numerically (150 N, 1,5·10^4 N, 5,3·10^5 N).
-- Reasons test real misconceptions (km/h not converted, F = mv, F = mg) and each feedback repairs rather than restates.
-- Solution staged and the net force is named as net (pull minus resistance); the weight comparison (26 times) is correct.
-- Finnish correct; answers are not disclosed in the task text.
+- L1-02 reasonableness sentence is clearer.
+- L1-07 three-figure values are consistent through solution and check.
+- L2-06 'vertailukelpoisia' is correct Finnish and asks the same thing.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

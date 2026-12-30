@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 40335a70ce72a5eb
+CONTENT-HASH: 64b3d8b7bad3df71
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:236 and :215 — after $\Sigma F = 0$ the next row is $F = m g$ directly, while :194 and :208 show $F - m g = 0$ between them — add the force-balance row for the same chain everywhere.
-- solutions.md (L3-06) — "Kevyempi 20 g:n magneetti putoaisi hitaammin" with the same k holds only for a magnet of the same strength and size (carried) — add "yhtä voimakas".
+- lessons/FY7/fy7-6/figures.py `brake_task` (L3-06 and the power task) — unchanged by this diff: the description gives no point values, so a reader who cannot see the graph cannot solve the tasks — name one or two points of the line, for example (0,25 m/s; 0,40 N).
 
 ## Checked
-- Delta: only the Kaava steps rewritten as aligned chains from the basic law; no number, answer, Muunnokset or Sijoitus changed; hash identical at start and end.
-- Constant-speed tasks: $\Sigma F = 0$, $F - mg = 0$ (brake up, weight down) gives $F = mg$; $P = Fv = mgv$: correct signs and algebra.
-- Terminal-speed tasks: $mg - kv_\text{t} = 0 \Rightarrow v_\text{t} = mg/k$; graph task $m a = m g - k v$, $a = g - kv/m$, $P = F v_\text{r} = m g v_\text{r}$: correct.
-- Horizontal brake: $E_{k,1} = E_{k,2} + Q \Rightarrow Q = m(v_1^2 - v_2^2)/2$: correct energy balance.
-- Coil current: $e = N\Delta\Phi/\Delta t$ (magnitude, sign handled by Lenz as the Periaate says), $I = e/R = N\Delta\Phi/(R\Delta t)$: correct.
-- Data task: $e\,\Delta t = N\Delta\Phi \Rightarrow \Delta\Phi = (e\Delta t)_\text{ka}/N$: correct rearrangement.
-- Heating task: $mgh = mv^2/2 + Q_1$, $Q = nQ_1 = c m_\text{p}\Delta T$; final form equals the old one; no change of state stated in Periaate.
-- Rod on rails: $F = IlB = (vBl/R)\,lB = (Bl)^2 v/R$: correct.
-- Every chain's last symbolic form is the one the unchanged Sijoitus substitutes into.
+- Delta review: only the diff and the tasks it touches were judged; the rest stands as approved earlier.
+- L3-06: at constant speed F = mg = 0.441 N; the line F = 1.6 N·s/m · v gives 0.276 m/s ≈ 0.28 m/s. "Siihen kohdistuvan jarruttavan voiman" names the body the force acts on, and the task stands alone.
+- L2-05: the means of the falling times are 7.32 s and 4.0 s, difference 3.3 s; the new wording is right.
+- L3-04: the slope between the two points is 2.8 m/s², calculated 2.65 m/s². For a curve approaching the terminal speed the slope over a symmetric interval is larger than the tangent's, so the stated reason is right.
+- L3-05: ratios 1.21, 1.1875, 1.24 and 1.168 add up to 4.8055, k = 1.201 W/mm², P = 0.147 W; the corrected sum 4,806 is right.
+- L3-05: "Tämä sähkökenttä" removes the confusion with the magnetic field; the induced electric field is proportional to the sheet thickness.
+- Power from the graph: 0.40 N · 0.25 m/s = 0.100 W; 1,0 · 10² mW shows the two figures that the reason names.
+- answers.py runs. Hash identical at the start and the end.

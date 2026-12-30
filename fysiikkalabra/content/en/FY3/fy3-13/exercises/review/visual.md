@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 00a825e2f438db3a
+CONTENT-HASH: e2ff8c035f29020e
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] Formula blocks (all chapters) — the aligned Formula rows put the left sides right-aligned at "=", so short and long left sides sit in a stepped column; this is readable and consistent with the other aligned blocks, no action needed.
+- [Minor] solutions.md fy3-13-L2-10, Conversions — "θ = 200 − 273.15 = −73.15 °C" puts a unit only at the end, unlike the new formula line above — "θ/°C = 200 − 273.15 = −73.15, so θ = −73.15 °C".
+- [Minor] solutions.md fy3-13-L3-04 — "Reading the graph" stands over data given as a table — "Reading the table".
 
 ## Checked
-- Delta: only the Formula step of the model solutions changed to aligned multi-row blocks (solutions.md).
-- 1280 px, solutions open: fy3-13-open-exercises-L3-1280-4 (the n = |theta_0 - theta_acc| / Delta theta formula block at the capture edge, and the extrapolation example above it).
-- Rows align at "=", fractions are in display style, subscripts and units upright, nothing clipped or overflowing, order principle then symbolic steps then asked quantity is kept, spacing to the Conversions block intact.
-- No 360/390 px capture of an opened solution; judged from 1280 px captures.
-- Hash run at start and end: unchanged.
+- Delta: the changed tasks and solutions L1-07, L2-10 (with its graph), L3-04.
+- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L3-04 also at 1280 px.
+- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4

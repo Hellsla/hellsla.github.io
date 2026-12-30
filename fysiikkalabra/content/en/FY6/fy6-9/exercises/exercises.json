@@ -14,7 +14,11 @@
       "text": "The capacity of a battery is $3000\\,\\text{mAh}$. How large a charge passes through the battery when it discharges from full to empty? Answer in coulombs.",
       "answer": 10800,
       "unit": "C",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3000, "feedback": "The battery rating is a charge in another unit. How many coulombs is one ampere-hour?"},
+        {"value": 3, "feedback": "The battery rating is a charge in another unit. How many coulombs is one ampere-hour?"}
+      ]
     },
     {
       "id": "fy6-9-L1-03",
@@ -40,7 +44,11 @@
       "figure": "fy6-9/ex-current",
       "answer": 4.0,
       "unit": "Ah",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "You used one current value for the whole time. Read from the graph how long each current lasts and work out the parts separately."},
+        {"value": 5.5, "feedback": "You used the time readings on the axis as the durations of the stages. How long does each stage last?"}
+      ]
     },
     {
       "id": "fy6-9-L1-06",
@@ -151,7 +159,11 @@
       "text": "The source voltage of a motorcycle battery is $12.4\\,\\text{V}$ and its internal resistance is $40\\,\\text{m}\\Omega$. The battery is charged with a charger whose voltage is $14.4\\,\\text{V}$, and the resistance of the charger and wires is $0.36\\,\\Omega$. How large is the charging current?",
       "answer": 5.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 36, "feedback": "The battery has its own source voltage that opposes the charger. What voltage is left across the resistances?"},
+        {"value": 5.556, "feedback": "The battery's internal resistance also limits the current."}
+      ]
     },
     {
       "id": "fy6-9-L2-02",
@@ -159,7 +171,11 @@
       "text": "A battery cell is charged with a charger whose voltage is $5.0\\,\\text{V}$. The source voltage of the cell is $3.8\\,\\text{V}$, the resistance of the charger and the wire is $0.80\\,\\Omega$, and an ammeter shows a charging current of $1.2\\,\\text{A}$. What is the internal resistance of the cell?",
       "answer": 0.2,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "This is the resistance of the whole current path. Which part of it belongs to the other components?"},
+        {"value": 3.367, "feedback": "The battery has its own source voltage that opposes the charger. What voltage is left across the resistances?"}
+      ]
     },
     {
       "id": "fy6-9-L2-03",
@@ -167,7 +183,11 @@
       "text": "The capacity of a phone battery is $4500\\,\\text{mAh}$. The battery is charged from a charge level of $15\\,\\%$ to a charge level of $80\\,\\%$, and the charging current is on average $1.8\\,\\text{A}$. How long does charging take? Answer in minutes.",
       "answer": 97.5,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 150, "feedback": "Check how much of the capacity has to be charged. At which state of charge do you start and stop?"},
+        {"value": 120, "feedback": "Check how much of the capacity has to be charged. At which state of charge do you start and stop?"}
+      ]
     },
     {
       "id": "fy6-9-L2-04",
@@ -175,7 +195,10 @@
       "text": "The nominal voltage of an electric-bike battery is $36\\,\\text{V}$ and its capacity is $14\\,\\text{Ah}$. Charging the empty battery full takes $600\\,\\text{Wh}$ of energy from the mains. Assume that the energy stored in the battery is the nominal voltage times the capacity. What is the efficiency of charging? Answer in percent.",
       "answer": 84,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 119, "feedback": "An efficiency cannot exceed $100\\,\\%$. Which energy is the useful one and which the one taken in?"}
+      ]
     },
     {
       "id": "fy6-9-L2-05",
@@ -231,7 +254,11 @@
       "text": "A battery is charged for $1.5$ hours with a constant current of $2.0\\,\\text{A}$. The voltage of the charger is $4.2\\,\\text{V}$ and the source voltage of the battery is $3.7\\,\\text{V}$, and both stay constant in this model.\n\nA student calculates: “The power of the charger is $4.2\\,\\text{V} \\cdot 2.0\\,\\text{A} = 8.4\\,\\text{W}$ and the energy is $8.4\\,\\text{W} \\cdot 1.5\\,\\text{h} = 12.6\\,\\text{Wh}$. All of this energy is stored in the battery, so nothing is lost.”\n\na) What is wrong in the student's reasoning?\n\nb) How much of the energy given by the charger becomes internal energy of the resistances? Answer in watt-hours.\n\nThe answer field takes the result of part b).",
       "answer": 1.5,
       "unit": "Wh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.6, "feedback": "You got the same result as the student. Find the step in their reasoning that does not hold and redo it."},
+        {"value": 11.1, "feedback": "This is the energy that goes with the battery's source voltage. The question asks for the part that becomes internal energy of the resistances."}
+      ]
     },
     {
       "id": "fy6-9-L2-07",
@@ -282,7 +309,11 @@
       "figure": "fy6-9/ex-current2",
       "answer": 61.05,
       "unit": "Wh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.5, "feedback": "You worked out the charge. What does the voltage tell you about the energy per coulomb?"},
+        {"value": 94.35, "feedback": "You used the time readings on the axis as the durations of the stages. How long does each stage last?"}
+      ]
     },
     {
       "id": "fy6-9-L2-09",
@@ -305,7 +336,10 @@
       "text": "A car starter battery has a nominal voltage of $12\\,\\text{V}$ and a capacity of $60\\,\\text{Ah}$, but only half of its capacity can be drawn from a lead-acid battery without damaging it.\n\nAn electric-scooter battery has a nominal voltage of $36\\,\\text{V}$ and a capacity of $7.8\\,\\text{Ah}$, and it can be used completely. The ratio of the ampere-hours is almost eight.\n\nHow many times as much usable energy can be drawn from the car battery as from the scooter battery?",
       "answer": 1.28,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.564, "feedback": "Read the condition about the usable capacity of the lead-acid battery."}
+      ]
     },
     {
       "id": "fy6-9-L3-02",
@@ -313,7 +347,10 @@
       "text": "The voltage of a charger stays at $13.8\\,\\text{V}$ during charging. The source voltage of a battery is $12.0\\,\\text{V}$ at the start of charging and $12.6\\,\\text{V}$ at the end. The resistances of the charger, wires and battery are together $0.30\\,\\Omega$ and stay constant. By how many percent does the charging current decrease during charging?",
       "answer": 33.3,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 50, "feedback": "When something decreases, is the percentage taken of the starting value or the end value?"}
+      ]
     },
     {
       "id": "fy6-9-L3-03",
@@ -321,7 +358,10 @@
       "text": "A phone battery is charged for $1.5$ hours with a constant current of $2.0\\,\\text{A}$. The internal resistance of the battery is $0.15\\,\\Omega$. How much energy becomes internal energy in the internal resistance of the battery during charging? Answer in kilojoules.",
       "answer": 3.24,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.62, "feedback": "The current is squared in the power formula. Check that you included the square. What unit would your result have without it?"}
+      ]
     },
     {
       "id": "fy6-9-L3-04",

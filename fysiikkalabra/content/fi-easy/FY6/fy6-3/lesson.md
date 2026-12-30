@@ -84,7 +84,7 @@ Jännite kolminkertaistuu, joten Ohmin lain mukaan virtakin kolminkertaistuu. Re
 ```
 
 ### Ominaiskäyrä
-Komponentin **ominaiskäyrä** on kuvaaja, joka näyttää, miten komponentin jännite ja virta riippuvat toisistaan. Virta $I$ on vaaka-akselilla ja jännite $U$ pystyakselilla. Silloin vastuksen ominaiskäyrä on suora, joka kulkee origon kautta. Vastuksen pitää noudattaa Ohmin lakia. Suoran kulmakerroin on resistanssi $R$. Hehkulampun ominaiskäyrä on kaareva. Lampun volframilanka kuumenee sitä enemmän, mitä suurempi virta sen läpi kulkee. Kuuman langan resistanssi on suurempi. Käyrän jokaisessa pisteessä resistanssi on silti suhde $U : I$. Se on origosta pisteeseen piirretyn suoran kulmakerroin. Se ei ole käyrän jyrkkyys siinä kohdassa.
+Komponentin **ominaiskäyrä** on kuvaaja, joka näyttää, miten komponentin jännite ja virta riippuvat toisistaan. Virta $I$ on vaaka-akselilla ja jännite $U$ pystyakselilla. Jos vastus noudattaa Ohmin lakia, sen ominaiskäyrä on suora, joka kulkee origon kautta. Suoran kulmakerroin on resistanssi $R$. Hehkulampun ominaiskäyrä on kaareva. Lampun volframilanka kuumenee sitä enemmän, mitä suurempi virta sen läpi kulkee. Kuuman langan resistanssi on suurempi. Käyrän jokaisessa pisteessä resistanssi on silti suhde $U : I$. Se on origosta pisteeseen piirretyn suoran kulmakerroin. Se ei ole käyrän jyrkkyys siinä kohdassa.
 
 <svg data-fig="curves" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: jännite U voltteina virran I funktiona ampeereina. Vastuksen ominaiskäyrä on suora, joka kulkee origon ja pisteen (0,30 A; 3,0 V) kautta. Sen resistanssi on siis 10 ohmia joka kohdassa. Hehkulampun ominaiskäyrä on kaareva. Pienillä jännitteillä se nousee loivasti ja suurilla jyrkästi. Jännitteellä 3,0 V lampun virta on 0,25 A. Katkoviiva origosta lampun pisteeseen kuvaa lampun resistanssia U : I = 12 ohmia tällä jännitteellä. Ruudukon väli on 0,05 A ja 0,5 V." style="max-width:100%;font-size:24px">
   <line x1="148.5" y1="306" x2="148.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -201,7 +201,7 @@ Resistiivisyys on aineen ominaisuus. Se kertoo, kuinka huonosti aine johtaa säh
 | konstantaani | $5{,}0 \cdot 10^{-7}$ |
 | kromnikkeli | $1{,}1 \cdot 10^{-6}$ |
 
-Kuparin resistiivisyys on pieni. Siksi paksut kuparijohtimet päästävät virran läpi lähes ilman jännitehäviötä. Jännitehäviö tarkoittaa, että jännitettä jää johtoon eikä se ehdi laitteelle. Leivänpaahtimen lanka on kromnikkeliä, ja sen resistiivisyys on yli 60-kertainen kupariin verrattuna. Lisäksi lanka on ohut. Siksi sen resistanssi on suuri, ja juuri lanka lämpenee.
+Kuparin resistiivisyys on pieni. Siksi paksut kuparijohtimet päästävät virran läpi lähes ilman jännitehäviötä. Jännitehäviö tarkoittaa, että osa jännitteestä jää johtoon, joten laitteelle jää vähemmän jännitettä. Leivänpaahtimen lanka on kromnikkeliä, ja sen resistiivisyys on yli 60-kertainen kupariin verrattuna. Lisäksi lanka on ohut. Siksi sen resistanssi on suuri, ja juuri lanka lämpenee.
 
 ```pysahdy
 Lanka korvataan samaa ainetta olevalla langalla. Uuden langan pituus ja poikkipinta-ala ovat kumpikin kaksinkertaiset. Miten resistanssi muuttuu?
@@ -258,7 +258,7 @@ l &= \frac{R A}{\rho} \\
 ## Yleinen virhekäsitys
 Moni päättelee kaavasta $R = U : I$, että resistanssi kasvaa, kun jännite kasvaa. Ohmin lakia noudattavan vastuksen resistanssi pysyy kuitenkin melkein samana, kun lämpötila ja muut olosuhteet pysyvät samoina. Silloin virta on suoraan verrannollinen jännitteeseen. Kun jännite kaksinkertaistuu, myös virta kaksinkertaistuu. Suhde pysyy samana. Resistanssi riippuu johtimen aineesta, pituudesta, paksuudesta ja lämpötilasta. Hehkulampun resistanssi kasvaa jännitteen mukana vain siksi, että suurempi virta kuumentaa lankaa.
 
-Toinen virhekäsitys on, että virta kuluu vastuksessa. Vastuksen jälkeen virta on yhtä suuri kuin ennen vastusta, koska varaus ei katoa matkalla. Vastuksessa sähköenergiaa muuttuu sisäenergiaksi. Virta ei muutu miksikään.
+Toinen virhekäsitys on, että virta kuluu vastuksessa. Vastuksen jälkeen virta on yhtä suuri kuin ennen vastusta, koska varaus ei katoa matkalla. Vastuksessa sähköenergiaa muuttuu sisäenergiaksi. Virtaa ei muutu sisäenergiaksi.
 
 ## Tiivistelmä
 - Resistanssi $R = U : I$ kertoo, kuinka paljon komponentti vastustaa sähkövirtaa. Yksikkö on ohmi, $1\,\Omega = 1\,\text{V/A}$.

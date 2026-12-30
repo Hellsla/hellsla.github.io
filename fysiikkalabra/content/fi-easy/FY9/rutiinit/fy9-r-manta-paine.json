@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Paine männän alla",
+ "variantit": {
+  "mp-kok": {
+   "tilanne": {
+    "sylinteri": "Sylinteri on pystyssä. Männän päällä on punnus, massa ${{m}}\\,\\text{kg}$. Männän pinta-ala on ${{A}}\\,\\text{cm}^{2}$. Ulkoilman paine on ${{p0}}\\,\\text{kPa}$.",
+    "ruisku": "Ruisku on pystyssä. Männän päällä on punnus, massa ${{m}}\\,\\text{kg}$. Männän pinta-ala on ${{A}}\\,\\text{cm}^{2}$. Ulkoilman paine on ${{p0}}\\,\\text{kPa}$."
+   },
+   "kysymys": "Laske kaasun paine männän alla yksikössä $\\text{kPa}$. Männän massaa ei lasketa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $A={{A}}\\,\\text{cm}^{2}$, $p_0={{p0}}\\,\\text{kPa}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: kaasun paine $p$.",
+    "**Periaate.** Mäntä on paikallaan. Kaasun paine kannattaa sekä ilmanpaineen että punnuksen painon.",
+    "**Kaava.** $p=p_0+\\dfrac{mg}{A}$",
+    "**Muunnokset.** $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Laskeminen.** $p={{p0}}\\,\\text{kPa}+\\dfrac{ {{m}}\\cdot{{g}} }{ {{A}}\\cdot0{,}0001 }\\cdot0{,}001\\,\\text{kPa}$",
+    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Punnuksen massassa ja männän pinta-alassa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Paine on suurempi kuin ${{p0}}\\,\\text{kPa}$, koska punnus puristaa kaasua."
+   ],
+   "kuva_alt": "Sylinterissä on kaasua männän alla. Männän päällä on punnus, massa m. Männän pinta-ala on A. Ulkoilman paine on p alaindeksillä 0 ja kaasun paine p."
+  },
+  "mp-lisa": {
+   "tilanne": {
+    "sylinteri": "Sylinterin männän päälle pannaan punnus, massa ${{m}}\\,\\text{kg}$. Männän pinta-ala on ${{A}}\\,\\text{cm}^{2}$.",
+    "ruisku": "Ruiskun männän päälle pannaan punnus, massa ${{m}}\\,\\text{kg}$. Männän pinta-ala on ${{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Kuinka paljon punnus lisää kaasun painetta? Laske yksikössä $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $A={{A}}\\,\\text{cm}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: lisäpaine $\\Delta p$.",
+    "**Periaate.** Punnuksen paino jakautuu männän pinnalle.",
+    "**Kaava.** $\\Delta p=\\dfrac{mg}{A}$",
+    "**Muunnokset.** $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Laskeminen.** $\\Delta p=\\dfrac{ {{m}}\\cdot{{g}} }{ {{A}}\\cdot0{,}0001 }\\cdot0{,}001\\,\\text{kPa}$",
+    "**Vastaus.** $\\Delta p={{a}}\\,\\text{kPa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Lisäys on pieni verrattuna ilmanpaineeseen, joka on noin $101\\,\\text{kPa}$, tai samaa suuruusluokkaa."
+   ],
+   "kuva_alt": "Sylinterissä on kaasua männän alla. Männän päällä on punnus, massa m. Männän pinta-ala on A. Ulkoilman paine on p alaindeksillä 0 ja kaasun paine p."
+  },
+  "mp-m": {
+   "tilanne": {
+    "sylinteri": "Sylinterin männän päälle pannaan punnus. Silloin kaasun paine kasvaa ${{dp}}\\,\\text{kPa}$. Männän pinta-ala on ${{A}}\\,\\text{cm}^{2}$.",
+    "ruisku": "Ruiskun männän päälle pannaan punnus. Silloin kaasun paine kasvaa ${{dp}}\\,\\text{kPa}$. Männän pinta-ala on ${{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Laske punnuksen massa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta p={{dp}}\\,\\text{kPa}$, $A={{A}}\\,\\text{cm}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: massa $m$.",
+    "**Periaate.** Lisäpaine on punnuksen paino jaettuna pinta-alalla.",
+    "**Kaava.** $\\Delta p=\\dfrac{mg}{A}\\;\\Rightarrow\\;m=\\dfrac{\\Delta p\\,A}{g}$",
+    "**Muunnokset.** ${{dp}}\\,\\text{kPa}={{dp}}\\cdot1000\\,\\text{Pa}$ ja $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$.",
+    "**Laskeminen.** $m=\\dfrac{ {{dp}}\\cdot1000\\cdot{{A}}\\cdot0{,}0001 }{ {{g}} }\\,\\text{kg}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kun lasket $mg/A$ tällä massalla, saat annetun lisäpaineen."
+   ],
+   "kuva_alt": "Sylinterissä on kaasua männän alla. Männän päällä on punnus, massa m. Männän pinta-ala on A. Ulkoilman paine on p alaindeksillä 0 ja kaasun paine p."
+  }
+ },
+ "virheet": {
+  "mp-kok-ei-ilmanpainetta": "Tämä on vain punnuksen paine. Lisää ilmanpaine $p_0$.",
+  "mp-kok-ei-muunnosta": "Muunna pinta-ala neliömetreiksi ja paine kilopascaleiksi.",
+  "mp-lisa-ei-muunnosta": "Muunna pinta-ala neliömetreiksi ja paine kilopascaleiksi.",
+  "mp-lisa-kerroin-vaarin": "Muunsit pinta-alan väärin: $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$. Paine kysytään kilopascaleina.",
+  "mp-m-ei-muunnosta": "Muunna $\\text{kPa}$ pascaleiksi ja $\\text{cm}^{2}$ neliömetreiksi.",
+  "mp-m-ei-g": "Tarkista yksiköt ja jako $g$:llä: $m=\\Delta p\\,A/g$, jossa $\\Delta p$ on pascaleina ja $A$ neliömetreinä."
+ }
+}

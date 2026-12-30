@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 884d8aef8218d1b3
+CONTENT-HASH: a230fb5950eedede
+
 ## Blocking
 
 ## Polish
+- (carried) exercises.json:354 (L2-10, reason F = mg): the weight is said to be about 26 times the force, but the ratio is 26.5 (3.924·10⁶ / 1.481·10⁵). — Write 27.
+- (carried) exercises.json, L2-10 text: the rule stands only in the solution, while the fi-easy task states it. — Add it to the task.
 
 ## Checked
-- Captures opened: none (text and formula changes only; judged from the files and the packet).
-- Every rewritten Formula step starts from Newton's second law $\Sigma F = ma$, writes the net force with signs along a stated positive direction, adds $G = mg$ or $a = \Delta v/\Delta t$ as a basic law, and solves for the unknown before substitution; the directions agree with each force diagram.
-- Lifts and crane: down positive $mg - T = ma \Rightarrow T = m(g - a) = 7479\,\text{N}$; up positive $T = m(g + a) = 1297.2\,\text{N}$ and $9028.2\,\text{N}$; scale $a = (N - mg)/m = -0.981\,\text{m/s}^2$; all unchanged.
-- Sled with friction only: $\Sigma F = -F_\mu$ with the direction of motion positive, $-F_\mu = m(v - v_0)/\Delta t \Rightarrow \Delta t = m(v_0 - v)/F_\mu = 6.67\,\text{s}$; signs consistent.
-- Trucks: $\Sigma F = m_1\Delta v/\Delta t_1 = 12\,500\,\text{N}$, $\Delta t_2 = m_2\Delta v/\Sigma F = 20\,\text{s}$.
-- $(F, a)$ with friction: $a = k(F - F_\mu)$ at $(F_1, a_1)$ gives $F_\mu = F_1 - a_1/k = 1.18\,\text{N}$, $m = 1/k = 2.01\,\text{kg}$; the new step is a correct derivation of the formula already used.
-- $(F, a)$ through the origin and $(1/m, a)$: $k = 1/m$ and $k = F$ follow from $\Sigma F = F$ without friction; $0.4975\,\text{kg}$ and $1.2\,\text{N}$ unchanged.
-- Elevator phases: $v_\text{max} = a_1\Delta t_1$, $a_3 = -0.75\,\text{m/s}^2$, $N = m(g + a_3) = 634.2\,\text{N}$, unchanged.
-- Paragraph splits in free-body diagrams, Principle and Model answer change no wording, number or claim.
-- answers.py run: every numeric answer agrees with exercises.json within rounding; answers, units and tolerances identical to content/fi; git diff origin/main touches no task text, answer, unit, tolerance, id or answers.py.
+- Delta only: the Principle of L2-10 in solutions.md.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L2-10 recomputed: 1.48·10⁵ N → 10⁵ N; at 50 and 70 s the same. Wrong options 148, 1.48·10⁴ and 5.33·10⁵ N go to 10², 10⁴ and 10⁶ by the same rule.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
+- Hash the same at the start and the end.

@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "nimi": "Mekaanisen energian häviö",
+ "variantit": {
+  "havio-j": {
+   "tilanne": {
+    "liukumaki": "Lapsen massa on ${{m}}\\,\\text{kg}$. Hän lähtee levosta liukumäen huipulta ja liukuu pystysuunnassa ${{h}}\\,\\text{m}$ alaspäin. Alhaalla hänen nopeutensa on ${{v}}\\,\\text{m/s}$. Käytä arvoa $g={{g}}\\,\\text{m/s}^2$.",
+    "kelkka": "Kelkkailijan ja kelkan yhteismassa on ${{m}}\\,\\text{kg}$. He lähtevät levosta ja laskevat rinnettä, jonka korkeusero on ${{h}}\\,\\text{m}$. Alhaalla nopeus on ${{v}}\\,\\text{m/s}$. Käytä arvoa $g={{g}}\\,\\text{m/s}^2$.",
+    "rullalauta": "Rullalautailijan ja laudan yhteismassa on ${{m}}\\,\\text{kg}$. Hän lähtee levosta rampin yläreunalta ja rullaa pystysuunnassa ${{h}}\\,\\text{m}$ alaspäin. Alhaalla hänen nopeutensa on ${{v}}\\,\\text{m/s}$. Käytä arvoa $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "Kuinka paljon mekaanista energiaa muuttuu laskun aikana muiksi energiamuodoiksi? Anna vastaus yksikössä $\\text{J}$.",
+   "kuva_alt": "Energiapylväät ilman lukuja: alussa vain potentiaalienergian pylväs, sitten vastusten tekemä negatiivinen työ W ja lopussa vain liike-energian pylväs, joka on alun pylvästä matalampi työn W verran.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^2$, alkunopeus nolla. Kysytty: mekaanisen energian häviö $|W|$ yksikössä $\\text{J}$.",
+    "**Periaate.** Valitaan nollataso alas. Alussa on vain potentiaalienergiaa ja lopussa vain liike-energiaa. Liikettä vastustavat voimat tekevät negatiivisen työn $W$, joten mekaaninen energia pienenee määrän $|W|$: se muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+    "**Kaava.** $mgh+W=\\tfrac12mv^2$, joten $|W|=mgh-\\tfrac12mv^2$",
+    "**Muunnokset.** Ei tarvita: kaikki arvot ovat SI-yksiköissä.",
+    "**Sijoitus.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ ja $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, joten $|W|=E_\\text{p}-E_\\text{k}$.",
+    "**Vastaus.** $|W|={{a}}\\,\\text{J}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
+   ]
+  },
+  "havio-kj": {
+   "tilanne": {
+    "laskija": "Laskettelijan massa varusteineen on ${{m}}\\,\\text{kg}$. Hän lähtee levosta ja laskee rinnettä, jonka korkeusero on ${{h}}\\,\\text{m}$. Alhaalla hänen nopeutensa on ${{v}}\\,\\text{m/s}$. Käytä arvoa $g={{g}}\\,\\text{m/s}^2$.",
+    "pulkka": "Pulkan ja laskijan yhteismassa on ${{m}}\\,\\text{kg}$. He lähtevät levosta ja laskevat lumista mäkeä, jonka korkeusero on ${{h}}\\,\\text{m}$. Alhaalla nopeus on ${{v}}\\,\\text{m/s}$. Käytä arvoa $g={{g}}\\,\\text{m/s}^2$.",
+    "pyora": "Pyöräilijän ja pyörän yhteismassa on ${{m}}\\,\\text{kg}$. Hän lähtee levosta ja rullaa alamäkeä polkematta. Korkeusero on ${{h}}\\,\\text{m}$ ja nopeus alhaalla ${{v}}\\,\\text{m/s}$. Käytä arvoa $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "Kuinka paljon mekaanista energiaa muuttuu laskun aikana muiksi energiamuodoiksi? Anna vastaus yksikössä $\\text{kJ}$.",
+   "kuva_alt": "Energiapylväät ilman lukuja: alussa vain potentiaalienergian pylväs, sitten vastusten tekemä negatiivinen työ W ja lopussa vain liike-energian pylväs, joka on alun pylvästä matalampi työn W verran.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^2$, alkunopeus nolla. Kysytty: mekaanisen energian häviö $|W|$ yksikössä $\\text{kJ}$.",
+    "**Periaate.** Valitaan nollataso alas. Alussa on vain potentiaalienergiaa ja lopussa vain liike-energiaa. Liikettä vastustavat voimat tekevät negatiivisen työn $W$, joten mekaaninen energia pienenee määrän $|W|$: se muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+    "**Kaava.** $mgh+W=\\tfrac12mv^2$, joten $|W|=mgh-\\tfrac12mv^2$",
+    "**Muunnokset.** Tulos muunnetaan kilojouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+    "**Sijoitus.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ ja $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, joten $|W|=E_\\text{p}-E_\\text{k}$.",
+    "**Vastaus.** $|W|={{a}}\\,\\text{kJ}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\\cdot1000\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "havio-j-potentiaali": "Tämä on alun potentiaalienergia. Osa siitä on alhaalla yhä jäljellä liike-energiana: häviö on alun potentiaalienergia vähennettynä lopun liike-energialla.",
+  "havio-j-liike": "Tämä on lopun liike-energia. Kysytty on matkalla hävinnyt energia: vertaa liike-energiaa alun potentiaalienergiaan $mgh$.",
+  "havio-j-summa": "Energiat on laskettu yhteen. Häviö on erotus: mekaaninen energia alussa vähennettynä mekaanisella energialla lopussa.",
+  "havio-j-ei-nelio": "Nopeutta ei ole korotettu toiseen potenssiin. Liike-energia on $E_\\text{k}=\\tfrac12mv^2$.",
+  "havio-kj-potentiaali": "Tämä on alun potentiaalienergia. Osa siitä on alhaalla yhä jäljellä liike-energiana: häviö on alun potentiaalienergia vähennettynä lopun liike-energialla.",
+  "havio-kj-liike": "Tämä on lopun liike-energia. Kysytty on matkalla hävinnyt energia: vertaa liike-energiaa alun potentiaalienergiaan $mgh$.",
+  "havio-kj-summa": "Energiat on laskettu yhteen. Häviö on erotus: mekaaninen energia alussa vähennettynä mekaanisella energialla lopussa.",
+  "havio-kj-ei-nelio": "Nopeutta ei ole korotettu toiseen potenssiin. Liike-energia on $E_\\text{k}=\\tfrac12mv^2$.",
+  "havio-kj-ei-kj": "Tulos on joulina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$."
+ }
+}

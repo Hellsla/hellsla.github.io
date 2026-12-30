@@ -21,5 +21,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voimakuvio": "From the diagram you write $\\Sigma F_x = m a_x$ and $\\Sigma F_y = m a_y$.",
+    "math:trigonometria-suorakulmainen": "On an incline the weight is split into components using the angle.",
+    "card:fy4-kiihtyvyys": "The acceleration of a sliding object follows from its change of velocity.",
+    "card:fy1-kulmakerroin": "The slope of the line through measured points shows how the forces depend on each other."
+  }
 }

@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9b8a703eee5722e7
+CONTENT-HASH: 08ffb8f6502ae499
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-Delta round 1. The diff only removes the prefix "Example data: " from the task texts and capitalises the first letter. Numbers, symbols, figures, answers and feedback are unchanged. Each sentence still reads naturally and states its situation. The tasks still give the data the student needs, and no answer is disclosed. The change removes a label that interrupted the problem statement, so it helps the exercise levels and keeps the workload unchanged. Nothing outside the changed text is touched.
+- Friction coefficient substitution: 36.713 − 13.005 = 23.708 is consistent and the result 0.137 is unchanged.
+- Lift task: a = 0.40 m/s² as data precision allows; 633 N unchanged.
+- "A sliding sled accelerates down the slope" states the condition more accurately than before.
+- L3-05 answer 2.2 kN with its reason is within the 2 % tolerance of 2.205 kN.
+- Delta only (diff, task texts, previous report); no captures opened.

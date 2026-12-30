@@ -1,13 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f4bd7953762fd9f4
+CONTENT-HASH: 270e7c3d8490c7c8
 
 ## Blocking
-- None.
 
 ## Polish
-- Koe 1 lukitsee massan, joten "rajakulma ei riipu massasta" jää mallivastauksessa maininnalla "ei mitattu". Se on rehellistä; koe 3 (eri massat rajakulmalla) voisi myöhemmin testata sen.
-- Voimakuvion nuolten kärkitunnukset ($\overline{N}$, $\overline{F}_\mu$) ovat pienet 360 px:llä; luettavissa, ei estä tehtävää.
+- lesson.md:12 — "Tasa-aineisella ja symmetrisellä" and "mallisuorakulmio" are unexplained. — "Jos kappale on joka kohdasta samaa ainetta ja säännöllisen muotoinen, painopiste on sen keskellä. Siksi paino piirretään suorakulmion keskeltä."
+- lesson.md:25, :267, :375 — "mukautuu" and "supistuu" are unexplained. — "Lepokitka mukautuu tilanteeseen eli muuttuu vedon mukana." / "Massa supistuu pois eli se ei vaikuta tulokseen."
+- lesson.md:200 — the truck figure follows the walking paragraph, and at 1280 px it sits beside walking and noste, not the truck text. — Move it directly after the truck paragraph.
+- lesson.md:232–236, :272 — $F_{\mu 0}$ stands for both any static friction and its maximum, which is hard for an S2 reader. — Say once: "$F_{\mu 0}$ on suurimmillaan $\mu_0 N$. Silloin sen nimi on lähtökitka."
 
 ## Checked
-Luin koko paketin: kurssin tavoitteet ja slotin, sanaston, lesson.md:n (kaikki osiot, esimerkin vaiheet, virhekäsitys, tiivistelmä), inquiry.json:n kokonaan (koukku, kertaus, ennusteet 1-2 perusteluineen ja palautteineen, simulaatio, koe 1 ja 2, johtopäätös, aineisto, reflektio, Etsi virhe, Valitse voimakuvio, siirto, Tarkista 1-3, lähtölippu), exit-ticket.json:n ja sim-spec.md:n. Katsoin simulaation kuvat 390 ja 1280 px sekä ennen/jälkeen-kuvan (360, 390, 1280). En avannut muita kuvakaappauksia (kontaktiarkit, tehtävät), koska vain simulaation piirto muuttui.
-Piirto: tilannekuva, kaltevuuskulma, voimakuvio mittakaavassa ja kuvaaja ovat selkeät ja tunnistettavat; komponentit katkoviivoin, nopeus (sininen) vain tilannekuvassa, väri ei yksin kanna merkitystä (nuolilla tunnukset). Tekstit, ohjaimet ja tehtävät ovat ennallaan. Ennusteet 1 ja 2 voidaan kumota kokeiden taulukoilla (Fmu kasvaa kulman mukana; a sama eri massoilla), vastaukset eivät paljastu ennen sitoutumista. Selitekriteerit ovat havaittavia, Tarkista kattaa käsite/laskenta/piirrä itse, lähtölippu sopii tavoitteisiin. Hash alussa ja lopussa f4bd7953762fd9f4.
+- Previous blocking fixed: the "Mittaus jousivaa'alla" solution has a force diagram with axes and named forces before the equations (rendered at 360 px, legible, no overflow).
+- Path: the opening question is answered through committed predictions, two experiments and Johtopäätös; theory and a staged example follow.
+- Predictions can be refuted by their experiments; option feedback repairs the misconceptions.
+- Simulation at 390 and 1280 px: picture, force diagram, graph and readout are clear.
+- Worked example: eight stages, diagram before equations.
+- Force diagrams: select, error, draw and equations present; each distractor has one error that its feedback names.
+- Theory figures stand beside their text at 1280 px and are legible at 390 px.
+- Exit ticket and checks test the core ideas; optional tasks keep the workload near one lesson.

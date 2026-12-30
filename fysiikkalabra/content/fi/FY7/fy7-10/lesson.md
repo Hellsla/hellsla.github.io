@@ -48,7 +48,7 @@ Taittuminen johtuu nopeuden muutoksesta. Kuvassa vinosti rajapintaan tulevan aal
 </svg>
 
 ### Kohti normaalia tai siitä poispäin
-Kun valo siirtyy optisesti tiheämpään aineeseen, esimerkiksi ilmasta veteen, se taittuu **kohti normaalia**: taitekulma on pienempi kuin tulokulma. Kun valo siirtyy optisesti harvempaan aineeseen, esimerkiksi vedestä ilmaan, se taittuu **normaalista poispäin**. Valon kulku on käännettävissä: jos säde kulkee ilmasta veteen tiettyä reittiä, vedestä ilmaan tuleva säde voi kulkea saman reitin takaisin. Mitä suurempi on taitekertoimien ero, sitä enemmän säde taittuu samalla tulokulmalla. Siksi timantti, jonka taitekerroin on $2{,}42$, taittaa valoa paljon enemmän kuin vesi.
+Kun valo siirtyy optisesti tiheämpään aineeseen, esimerkiksi ilmasta veteen, se taittuu **kohti normaalia**: taitekulma on pienempi kuin tulokulma. Kun valo siirtyy optisesti harvempaan aineeseen, esimerkiksi vedestä ilmaan, se taittuu **normaalista poispäin**. Valon kulku on käännettävissä: jos säde kulkee ilmasta veteen tiettyä reittiä, vedestä ilmaan tuleva säde voi kulkea saman reitin takaisin. Mitä enemmän taitekertoimien suhde poikkeaa ykkösestä, sitä enemmän säde taittuu samalla tulokulmalla. Siksi timantti, jonka taitekerroin on $2{,}42$, taittaa valoa paljon enemmän kuin vesi.
 
 ### Osittainen heijastuminen
 Tavallisesti kahden läpinäkyvän aineen rajapinnassa osa valosta heijastuu ja osa läpäisee rajapinnan. Tähän on kuitenkin poikkeuksia: kokonaisheijastumisessa toiseen aineeseen ei etene taittunutta valonsädettä (luku *Kokonaisheijastuminen ja valokuitu*), ja Brewsterin kulmassa tietty valon polarisaatiosuunta ei heijastu (luku *Valon polarisaatio*). Kun valo tulee kohtisuoraan ilmasta lasiin, lasin kummastakin pinnasta heijastuu noin $4\,\%$ valosta ja vedenpinnasta noin $2\,\%$. Mitä suurempi tulokulma on eli mitä enemmän valo tulee pintaa hipoen, sitä suurempi osa heijastuu. Siksi järven pinta peilaa iltaisin rannan puut, vaikka pohja näkyy, kun katsoo suoraan alas. Ikkunasta näkee illalla oman huoneensa heijasteen, koska ulkoa tulee vähän valoa ja huoneesta lasiin osuva valo heijastuu osittain takaisin. Heijastunut ja läpi mennyt osa ovat yhteensä yhtä paljon kuin tuleva valo, kun aine ei absorboi valoa.
@@ -64,7 +64,7 @@ Kun katsot uima-altaan pohjassa olevaa kolikkoa, kolikosta lähtevät säteet ta
   <foreignObject x="514" y="281.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/pencil-in-water.webp" alt="Sininen lyijykynä vinossa vesilasissa harmaata seinää vasten; vedenpinnan kohdalla kynä näyttää katkeavan ja siirtyvän sivuun."><figcaption>Lyijykynä vesilasissa näyttää katkenneelta. Veden alla olevasta kynän osasta lähtevä valo taittuu, kun se tulee vedestä lasin läpi ilmaan, joten näemme kynän eri paikassa kuin se on.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/pencil-in-water.webp" alt="Sininen lyijykynä vinossa vesilasissa harmaata seinää vasten; kynä näyttää katkeavan lasin reunan alla ja vääntyvän vedessä."><figcaption>Lyijykynä vesilasissa näyttää vääntyneeltä. Vedenpinnan yläpuolella kuvaa vääristää lasin seinämä. Veden alla olevasta osasta lähtevä valo taittuu lisäksi, kun se tulee vedestä lasin läpi ilmaan.</figcaption></figure>
 
 ## Kaava: Heijastuslaki ja taittumislaki
 Heijastuslaki: heijastuskulma on yhtä suuri kuin tulokulma,
@@ -77,7 +77,7 @@ Aineen taitekerroin on valon nopeuden suhde tyhjiössä ja aineessa:
 ```kaavat
 taitekerroin sähkömagneettiselle aaltoliikkeelle (valolle) :: n = \frac{c}{v}
 ```
-missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s). Taitekerroin on yksikötön, ja näkyvälle valolle läpinäkyvissä aineissa se on aina suurempi kuin $1$.
+missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s), tarkasti sanottuna aallon vaihenopeus. Taitekerroin on yksikötön, ja näkyvälle valolle läpinäkyvissä aineissa se on aina suurempi kuin $1$.
 
 ```pysahdy
 Valon nopeus tyhjiössä on $3{,}00 \cdot 10^{8}\,\text{m/s}$ ja timantin taitekerroin on $2{,}42$. Kuinka nopeasti valo etenee timantissa?

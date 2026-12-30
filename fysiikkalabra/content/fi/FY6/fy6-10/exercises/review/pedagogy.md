@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06f9a2c2f9c5f7dc
-SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
+CONTENT-HASH: ab4bc64898dc7337
 
 ## Blocking
-None. The previous blocker is fixed: reason 3 and Järkevyys now say only that gravity is negligible, with no 3,6e-47 N or 10^39; L3-02 keeps its answer.
+(none)
 
 ## Polish
-- Reason 1 feedback still ends "eikä se vastaa mitään vaihtoehtoa" (tells by elimination): drop it.
+- exercises.json:378 — carried over: "yli $3$" does not say why the limit is 3 — "Suuruusluokan raja on noin $3$ ($\sqrt{10} \approx 3{,}2$), ja $8{,}2$ ylittää sen."
+- solutions.md, same task — carried over: add that sentence where 8,2·10^-8 N becomes 10^-7 N.
+- exercises.json:390 — carried over: "eikä se vastaa mitään vaihtoehtoa" gives the answer away by elimination — delete the clause.
+- solutions.md fy6-10-L2-10 Periaate — "toinen varaus $q_\text{A}$ supistuu" is hard to parse — "yhteinen $20\,\text{nC}$:n varaus supistuu".
 
 ## Checked
-- F = 8,2e-8 N recomputed; wrong choices 8,2e-12 (r exponent -9), 8,2e-10 (-10), 8,2e-4 (cm) each name a real slip and the consequence; they round correctly to 10^-11, 10^-9, 10^-3.
-- Reasons: no square (4,4e-18 N), gravity, 1 C each (3,2e30 N) are genuine misconceptions, each repaired.
-- Question says "noin 5,3e-11 m" once (earlier polish done); question last; level 2 estimate, not a repeat of the other L2 tasks.
-- Solution staged: assumptions, symbolic formula, head estimate, exact value, factor 8,2 > 3 so 10^-7, a = 9e22 m/s² sanity check.
+- Delta: testivaraus matches the glossary; the graph reading and rounding in the two-sphere solution are now consistent and followable.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

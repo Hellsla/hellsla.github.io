@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 46da9858d8204a2b
+CONTENT-HASH: 73979df7dea921ed
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim canvas — the plank/support shadow and top highlight are subtle at 390 px; they neither help nor hurt, no change needed beyond keeping the contrast of the grey tick labels on the light wall (they read, but are the faintest text).
+- [Minor] inquiry.json, prediction 2, last option's feedback — "In the model, something different happens: the 40 kg box is always heavier than the plank" introduces a fact that is not the different outcome — write "The model shows otherwise: the $40\,\text{kg}$ box is always heavier …".
+- [Minor] figure 6 (ruler, "Key idea"; unchanged) — the right-hand $\overline{F}_2$ label of the left panel touches the dashed divider — move the divider or label a few units.
 
 ## Checked
-- delta review (simulation graphics only): opened fy5-2-sim-390.png, fy5-2-sim-1280.png and fy5-2-lab-1280.png. The new light wall gradient, shaded floor, supports, plank and box keep all LaTeX labels (x_cm, 1, 2, axis numbers, F_b, G, N1, N2) legible; the red force arrows stay clear on the light backdrop; nothing clipped; labels and positions unchanged; the readouts keep the decimal point in en. The 360 px width has no separate capture: the 390 px capture was used.
+- Delta: contact-1 (top, sim-390, fig-1 to fig-10), theory-1280-1 and -2, open-ennusta-1280-1, example-390-2.
+- Own 390 px renders of the current preview simulation: box near the end in equilibrium, and toppled; plumb line and red dot visible, message and readout legible.
+- Changed English sentences read in the diff; figure with label d intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

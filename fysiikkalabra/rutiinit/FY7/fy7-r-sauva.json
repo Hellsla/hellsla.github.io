@@ -1,0 +1,205 @@
+{
+ "v": 1,
+ "id": "fy7-r-sauva",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-5"
+ ],
+ "taito": "liikkuvan-johtimen-jannite",
+ "siemen": 20261707,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kisko",
+     "alue": {
+      "B": [
+       "0.100",
+       "1.20"
+      ],
+      "l": [
+       "10.0",
+       "80.0"
+      ],
+      "v": [
+       "0.500",
+       "15.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "B * l * v",
+    "yksikko": "V",
+    "sn": [
+     "B",
+     "l",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 10",
+    "vastaus > 0.05"
+   ],
+   "virheet": [
+    {
+     "id": "jannite-cm",
+     "kaava": "B * l * v"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-rutiini-sauva.png"
+  },
+  {
+   "id": "nopeus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "e": {
+     "yksikko": "V",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kisko",
+     "alue": {
+      "B": [
+       "0.100",
+       "1.20"
+      ],
+      "l": [
+       "10.0",
+       "80.0"
+      ],
+      "e": [
+       "0.100",
+       "2.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "e / (B * l)",
+    "yksikko": "m/s",
+    "sn": [
+     "B",
+     "l",
+     "e"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 30",
+    "vastaus > 0.3"
+   ],
+   "virheet": [
+    {
+     "id": "nopeus-cm",
+     "kaava": "e / (B * l)"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-rutiini-sauva.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "jannite",
+   "syote": {
+    "B": "0.223",
+    "l": "46.4",
+    "v": "5.51"
+   },
+   "vastaus": "0.570"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "B": "0.248",
+    "l": "16.6",
+    "v": "1.22"
+   },
+   "vastaus": "0.0502"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "B": "0.883",
+    "l": "77.3",
+    "v": "13.0"
+   },
+   "vastaus": "8.87"
+  },
+  {
+   "variantti": "jannite",
+   "syote": {
+    "B": "0.577",
+    "l": "63.4",
+    "v": "3.13"
+   },
+   "vastaus": "1.15"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "B": "0.281",
+    "l": "35.2",
+    "e": "0.263"
+   },
+   "vastaus": "2.66"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "B": "0.855",
+    "l": "61.4",
+    "e": "0.160"
+   },
+   "vastaus": "0.305"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "B": "0.176",
+    "l": "17.0",
+    "e": "0.895"
+   },
+   "vastaus": "29.9"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "B": "0.485",
+    "l": "25.9",
+    "e": "1.79"
+   },
+   "vastaus": "14.2"
+  }
+ ]
+}

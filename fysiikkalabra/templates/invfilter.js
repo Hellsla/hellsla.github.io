@@ -56,6 +56,8 @@
     for (const lab of labels) {
       const n = items.filter((li) => !li.hidden && li.dataset.topic === lab.dataset.topicLabel).length;
       lab.hidden = n === 0;
+      const jump = document.querySelector(`.kaava-nav a[href="#${lab.dataset.topicLabel}"]`);   // the gallery's module links (B 1035): none for a module without a match
+      if (jump) jump.parentElement.hidden = n === 0;
       const c = lab.querySelector('[data-topic-count]');
       if (c) c.textContent = (n === 1 ? c.dataset.one : c.dataset.other).replace('{{n}}', n);
     }

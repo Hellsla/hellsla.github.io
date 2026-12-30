@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["charging-time"], ["efficiency"], ["main-fuse"], ["own-circuit"]],
+    "ilta": [["charging-station"], ["extension-cord", "left2"]],
+    "latausaika": [["efficiency"], ["charging-time"]],
+    "kayra": [["power"], ["efficiency", "left4"]],
+    "ennuste-vaiheet": [["charging-station"], ["three-phase"], ["phase"]],
+    "kolmivaihe": [["neutral-conductor"], ["phase"]],
+    "tavat": [["efficiency"], ["three-phase", "right2"]],
+    "esim1": [["three-phase"], ["phase"], ["efficiency"]],
+    "ratk1": [["power"], ["efficiency", "left3"]],
+    "ennuste-sulake": [["main-fuse"], ["charging-station"]],
+    "vaiheet": [["phase"], ["load-management", "left3"]],
+    "ryhma": [["fuse"], ["own-circuit", "left2"], ["rcd", "left3"], ["leakage-current", "left3"]],
+    "ennuste-teho": [["heating-power"]],
+    "jatkojohto": [["extension-cord"], ["joint"], ["charging-station", "left5"]],
+    "suurempi": [["fuse"], ["own-circuit", "left4"]]
+  }
+}

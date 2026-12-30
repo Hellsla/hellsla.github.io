@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 43cd3baad13c0746
-SCOPE: delta numbers from f3db54128b103065 base e000744
+CONTENT-HASH: 3fe246a3d511fea8
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] 4-21 solution (L3-3) — the last Formula row still writes $R_1/2$ with a slash inside a fraction — write the nested fraction or a colon.
-- [Minor] Formula blocks with fractions in every row (4-21, 4-13) are tight vertically; shared mathlayout row spacing, not a per-lesson fix.
+- [Minor] figures fy6-4/task-parallel and task-mixed (cards 4-17, 4-18; also before this change) — the wires stop a few units short of both battery plates, so at zoom the circuit looks broken — end the wire at the plates (cy − 8 and cy + 8) in battery() and its callers; needs the teacher's figure approval.
 
 ## Checked
-- 1280 px with every solution open: L1 part 1 (4-1), L2 parts 1 (4-10, first row `U &= ...`), 4 and 7 (4-13), L3 parts 3 (4-21) and 6 (corrected circuit); L3-3 and L2-1 enlarged to check alignment.
-- Every changed Formula block: the bare $\Sigma U$/$\Sigma I$ labels are gone; rows read `X &= ...`, and the equals signs stand in one column in every block I opened (the first-row offset of the earlier report is fixed). Diff read for all 11 blocks; they are the same pattern.
-- Layout survived around the changed blocks; no clipping.
+- Delta. Cards 4-15 (new $24{,}14\,\Omega$, $0{,}02476$), 4-17 and 4-18 (changed circuit figures; 4-17 also zoomed): white box gone, plates, signs and labels legible, nothing overlaps.
+- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
+
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

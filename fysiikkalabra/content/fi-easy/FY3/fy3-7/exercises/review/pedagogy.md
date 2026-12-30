@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7170611c28d3b0b4
+CONTENT-HASH: c151351fbe47fb52
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-7/exercises/solutions.md:378 — "Yksi kilogramma höyryä luovuttaa jäähtyessään" jättää tiivistymisen pois — "... luovuttaa tiivistyessään ja jäähtyessään 65 °C:seen yhteensä ..."
+- content/fi-easy/FY3/fy3-7/exercises/solutions.md:342 — "Koko vapautuva energia kuluu ympäristön häviöihin." on epäselvä — "Kaikki vapautuva energia siirtyy lämpönä ympäristöön."
+
 ## Checked
-- Diff: the Järkevyys line of the L1 ice-bag solution now names c and m separately before c·m = 8,4 kJ/K; this is clearer and repairs the earlier skipped step.
-- Numbers hold: 2,0 kg ice needs 668 kJ, and 668 kJ / (8,4 kJ/K) ≈ 80 K. The text rounds the bag to 10^6 J as an order of magnitude, so the 80 K belongs to the 2,0 kg case.
-- The closing sentence now states the comparison (melting needs as much energy as warming the same water about 80 K), as in the lesson's misconception text.
-- Finnish and units are correct, with LaTeX units.
-- Judged from the packet diff and context; captures not opened. Hash unchanged at start and end.
+- Koko sarja: tasot ja määrät täyttyvät (10 + 10 + 5); mikään ei toista uppokuumenninesimerkkiä suoraan (L2-05 ja L3-03 käyttävät eri aineistoa ja päättelyä).
+- Lämpenemiskäyrä on luettava (1280), pisteet ovat ruudukossa; kuvaus antaa samat arvot eikä paljasta s:ää.
+- L1-06:n vaihtoehtokuvaajat (390) ovat selviä, kussakin yksi tunnistettava virhe ja sitä vastaava palaute.
+- Aineisto- ja perustelutehtävien ratkaisut ovat seurattavia vaihe vaiheelta.

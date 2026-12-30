@@ -1,0 +1,279 @@
+{
+ "v": 1,
+ "id": "fy4-r-kalteva-taso",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-6"
+ ],
+ "taito": "kalteva-taso",
+ "siemen": 20261410,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "komponentti",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-kalteva.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "alpha": {
+     "yksikko": "°",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kelkka",
+     "alue": {
+      "m": [
+       "5.00",
+       "40.0"
+      ],
+      "alpha": [
+       "13.0",
+       "25.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "karry",
+     "alue": {
+      "m": [
+       "1.00",
+       "3.00"
+      ],
+      "alpha": [
+       "13.0",
+       "30.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "laatikko",
+     "alue": {
+      "m": [
+       "5.00",
+       "50.0"
+      ],
+      "alpha": [
+       "15.0",
+       "40.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * sin(alpha)",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "alpha"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kt-vaihdettu",
+     "kaava": "m * g * cos(alpha)"
+    },
+    {
+     "id": "kt-massa",
+     "kaava": "m * sin(alpha)"
+    },
+    {
+     "id": "kt-paino",
+     "kaava": "m * g"
+    }
+   ]
+  },
+  {
+   "id": "tukivoima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-kalteva.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "alpha": {
+     "yksikko": "°",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kelkka",
+     "alue": {
+      "m": [
+       "5.00",
+       "40.0"
+      ],
+      "alpha": [
+       "20.0",
+       "30.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "karry",
+     "alue": {
+      "m": [
+       "1.00",
+       "3.00"
+      ],
+      "alpha": [
+       "20.0",
+       "35.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "laatikko",
+     "alue": {
+      "m": [
+       "5.00",
+       "50.0"
+      ],
+      "alpha": [
+       "20.0",
+       "40.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * cos(alpha)",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "alpha"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kn-vaihdettu",
+     "kaava": "m * g * sin(alpha)"
+    },
+    {
+     "id": "kn-paino",
+     "kaava": "m * g"
+    },
+    {
+     "id": "kn-massa",
+     "kaava": "m * cos(alpha)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "komponentti",
+   "syote": {
+    "m": "12.0",
+    "alpha": "25.0",
+    "g": "9.81"
+   },
+   "vastaus": "49.8"
+  },
+  {
+   "variantti": "komponentti",
+   "syote": {
+    "m": "1.00",
+    "alpha": "13.0",
+    "g": "9.81"
+   },
+   "vastaus": "2.21"
+  },
+  {
+   "variantti": "komponentti",
+   "syote": {
+    "m": "50.0",
+    "alpha": "40.0",
+    "g": "9.81"
+   },
+   "vastaus": "315"
+  },
+  {
+   "variantti": "komponentti",
+   "syote": {
+    "m": "38.4",
+    "alpha": "17.7",
+    "g": "9.81"
+   },
+   "vastaus": "115"
+  },
+  {
+   "variantti": "tukivoima",
+   "syote": {
+    "m": "12.0",
+    "alpha": "25.0",
+    "g": "9.81"
+   },
+   "vastaus": "107"
+  },
+  {
+   "variantti": "tukivoima",
+   "syote": {
+    "m": "1.00",
+    "alpha": "40.0",
+    "g": "9.81"
+   },
+   "vastaus": "7.51"
+  },
+  {
+   "variantti": "tukivoima",
+   "syote": {
+    "m": "50.0",
+    "alpha": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "461"
+  },
+  {
+   "variantti": "tukivoima",
+   "syote": {
+    "m": "6.92",
+    "alpha": "26.7",
+    "g": "9.81"
+   },
+   "vastaus": "60.6"
+  }
+ ]
+}

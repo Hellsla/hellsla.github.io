@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 498c8be01316ead9
+CONTENT-HASH: c6dc66f0cb7a0337
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 390 px — the caption "displacement at point P" sits close under the S1/S2 labels; a few pixels more space would help. No action needed.
+- [Minor] inquiry.json, loudspeaker model answer — "louder than the sum of the sounds of two loudspeakers when the sounds almost cancel each other" is roundabout — "louder than the almost cancelled sum of the two sounds".
+- [Minor] lesson.md, worked example, Reasonableness (older sentence) — "The sound does not practically vanish completely" is unidiomatic — "In practice the sound does not vanish completely".
 
 ## Checked
-- Delta: assets/sims/fy5/fy5-12/sim.js only (graphics: water rim shading, path lines with pale rim, source and P shadows, signal panel shadow, graph-paper plot area, pale rim under curves).
-- Opened fy5-12-sim-390 and fy5-12-sim-t50-1280. The rim shading, shadows and pale curve rims do not hide the ripples, paths, labels or curves. Labels and LaTeX units stay legible. The colours of y1 (blue), y2 (purple) and the sum (dark) are unchanged. Nothing is clipped, and the layout and controls are intact at both widths.
+- Captures: example-390-2 (changed reasonableness sentence, wraps cleanly), stage-selita-390-5, sim-390, contact-5.
+- The changed feedback, find-the-error prompt, model answer and the closed "How the calculation works" text were judged from the diff; no capture shows the calculation box open.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -77,7 +77,9 @@ def hero():
 
 def ladder():
     """Energy (and mass) of helium-4: the free nucleons above, the nucleus 28.3 MeV lower."""
-    b = B("He-4"); m_free = 2 * MH + 2 * MN; m_he = BY["He-4"]["mass_u"]
+    b = B("He-4")
+    # nuclear masses (not atomic): the proton of the data file and the helium-4 nucleus of CODATA
+    m_free = 2 * BY["p"]["mass_u"] + 2 * MN; m_he = 4.001506179
     f = Fig("fy14be-ladder", 380, size=26, label=f"Energy diagram of helium-4. An upper level: two protons and two neutrons far apart, with the total mass "
             f"{m_free:.6f} u. A lower level, {b:.1f} MeV below: the helium-4 nucleus, mass {m_he:.6f} u. An arrow up on the left is "
             f"the binding energy B = {b:.1f} MeV that must be added to separate the nucleons. An arrow down on the right is the "

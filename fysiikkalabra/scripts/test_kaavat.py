@@ -123,6 +123,10 @@ ok([(m["code"], m["tiles"]) for m in g] == [("FY3", [(3, "C", "fy3-3")]), ("FY4"
 ok(simulaatiogalleria.collect(mods_, set(), {"fy3-3"}) == [], "simulation gallery: nothing published, no page")
 b = simulaatiogalleria.body(lambda k, **kw: k, g)
 ok('href="fy3-3.html#tutki"' in b and '<h2 id="h-FY3">' in b, "simulation gallery: heading and a link to the Tutki stage")
+g = simulaatiogalleria.collect([("FY1", {"title": "Ensimmäinen", "lessons": [{"id": "fy1-6", "title": "Kiihtyvyys: $v = g\\,t$"}]})], {"fy1-6"}, {"fy1-6"})
+b = simulaatiogalleria.body(lambda k, **kw: f'{k} {kw.get("title", "")}', g, "../")
+ok('<img src="../sim-esikatselu/fy1-6.webp" alt="simulaatiot.kuva_alt Kiihtyvyys: v = gt" width="480" height="320" loading="lazy"' in b,
+   "simulation gallery: a lazy preview picture with a plain-text alt")
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

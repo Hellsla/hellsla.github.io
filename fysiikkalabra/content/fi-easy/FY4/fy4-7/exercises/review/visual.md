@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 018b46dc20a606e5
+CONTENT-HASH: 87257b89bcb3eb99
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md — a rewritten Kaava step runs several equations in one paragraph; it reads fine, splitting is optional.
+(none)
 
 ## Checked
-- Delta (solutions.md Kaava rewrite, energy balance first). Opened at 1280 px in content/fi-easy/FY4/fy4-7/review/shots/: fy4-7-open-exercises-L3-1280-1.png, fy4-7-open-exercises-L3-1280-6.png. Other hunks read from the diff.
-- Energy relations, then derived formula, then substitution; formulas render cleanly, nothing clipped, spacing even. Hash unchanged at the end.
+- Delta: own 390 px element capture from the built preview of 11-14 (fy4-7-L2-05), solution open.
+- 1,002 J agrees in the calculation and the table, sum 7,062 J renders; no KaTeX errors, page width 390 px.
+- 1280 px not re-opened (digits only).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

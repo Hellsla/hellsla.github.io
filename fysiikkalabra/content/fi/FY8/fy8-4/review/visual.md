@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1e59a6c2919099cf
+CONTENT-HASH: 9724b6ad9399a90b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Ennusta figure cards — neighbouring cards' graphs start at different heights (option text length) — align figures to card bottom in the shared component (carried over).
-- [Minor] theory-1280 — the photo floats beside the "Fotonin neljä mallia" heading, leaving blank space above the heading at 1280 px — acceptable, optional: clear the float before the heading.
+(none)
 
 ## Checked
-- Delta: opened theory-1280-1 and theory-1280-2 (photo, new caption "…ja se erottaa paljon pienempiä yksityiskohtia kuin valomikroskooppi." plus credit line) and sim-t50-1280 (new sim drawing: source, slits, screen, histogram, model line, labels legible, nothing clipped). Caption is fluent Finnish, glossary-consistent, and the photo has alt text. Layout intact around it. The 390 px photo and the 360 px captures were not opened separately.
+batch delta review: sim-390, fig-1…8, fig-row-1280, stage-selita-390, open-ennusta-1280; own 390 px shots of Yleinen virhekäsitys and Tiivistelmä. New sentences natural, ψ notation renders, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 78036c61f2dcfb14
+CONTENT-HASH: 023651175f452f08
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta (work queue 8g: Kaava step rewritten into aligned display blocks, fi-easy). Opened full-size at 1280 px with solutions open: fy7-15-open-exercises-L2-1280-3 (15-14 Brewster Kaava) and L3-1280-2 (15-22 Kaava and the Malus check block). Formulas render and align, the order principle, symbolic steps, then substitution holds, blocks sit inside the solution card with no clipping, overflow or red KaTeX. The neighbouring blocks are unaffected. No figures changed. No 390 px solution capture exists in this packet, so the phone wrap of the longest chains was not judged.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 15-17.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

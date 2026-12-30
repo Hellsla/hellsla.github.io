@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 36ff3a926783f09d
+CONTENT-HASH: a0b71205816b5348
 
 ## Blocking
 None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Diff (prior line and review prompt). The review question (packet size grows with f) is answerable without the optional chapter: the prompt now states the Planck idea itself. The prior line is self-contained, gives the year, and the chapter only as "go further". Sentences are short for CLIL; no new term. Hash read at start.
+Delta review of this change only: the answer field's unit label '· 10⁻³⁴ J·s', now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (the coefficient only; the prompt gives a typed example). The rest of the unit was not re-judged.

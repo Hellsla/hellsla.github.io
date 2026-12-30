@@ -12,7 +12,7 @@ so a failed build never leaves site/ incomplete. A lesson that is on the live si
 longer current is left out with a WARNING (an annotation on CI), never silently.
 
 Page anatomy (human decisions 2026-10-25 and 2026-10-26, CLAUDE.md "Lesson page"): the worked example is shown in
-stages split by `<!-- vaihe -->` lines (staged_example); the formula section `## Kaava: <law>` is headed by the
+stages split by `<!-- vaihe -->` lines (staged_example; also `## Syventävä esimerkki`); the formula section `## Kaava: <law>` is headed by the
 law's name (named_sections); a figure sits beside the paragraph it explains on a wide screen (fig_rows). Each
 exercise gets a browser-side answer check and, its complete worked solution from solutions.md behind its
 own "Näytä ratkaisu" button (teacher 2026-10-27: every exercise, meta.solutions "all"; scripts/check_solutions.py); the exercises close the page, after the exit ticket.
@@ -27,8 +27,9 @@ output folder, so every reference is relative and works on GitHub Pages under an
 stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
+import kemia
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import esitykset, rutiini_sivu, koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -47,7 +48,8 @@ if SITE.name == "site.tmp":
 else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
 TPL = ROOT / "templates"
-for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js"): shutil.copy(TPL / f, SITE / f)
+for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js"): shutil.copy(TPL / f, SITE / f)
+(SITE / "kortit.js").write_text((TPL / "kortit.js").read_text().replace("/*FL_JOINTS*/", ",".join(json.dumps(f"{t[:n]}|{t[n:]}", ensure_ascii=False) for t, n in tablefit.JOINTS)))   # the cards hyphenate as tablefit.py does
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
 # p5 + KaTeX, no CDN needed. The read-aloud model and onnxruntime-web are not part of the site (teacher 2026-11-04,
 # UI fix 3): they are in the repository Hellsla/ruukkilabra-models, copied into the published site's models/ folder
@@ -71,10 +73,13 @@ if (ROOT / "assets/shared/theme-icons").is_dir():             # the chapter icon
     shutil.copytree(ROOT / "assets/shared/theme-icons", SITE / "theme-icons", dirs_exist_ok=True)
 if (ROOT / "assets/shared/brand").is_dir():                   # the Ruukkilabra logos and favicon (scripts/brand_logos.py); test copies may leave them out
     shutil.copytree(ROOT / "assets/shared/brand", SITE / "brand", dirs_exist_ok=True)
+_kalvot = oppituntikalvot.write(SITE, only)                        # Finnish and English (B 879, B 914, B 928); the teacher's lesson slides, ruukkilab.fi/kalvot/<id> (work queue 87.20; scripts/oppituntikalvot.py): no link from any page, noindex, not in the sitemap
 if (ROOT / "assets/units").is_dir():                          # the local courses' unit components (scripts/units.py)
     shutil.copytree(ROOT / "assets/units", SITE / "units", dirs_exist_ok=True)
 if (ROOT / "assets/audio").is_dir():                          # recorded read-aloud (scripts/readaloud_audio.py): the manifests audio/fi/<page>.json, read by readaloud.js; the mp3 files are in Hellsla/ruukkilabra-audio and join the published site in the deploy
     shutil.copytree(ROOT / "assets/audio", SITE / "audio", dirs_exist_ok=True)
+if (ROOT / "assets/shared/sim-esikatselu").is_dir():          # the simulations' preview pictures (scripts/sim_esikatselu.py, work queue 86.6); the gallery (86.7) shows them
+    shutil.copytree(ROOT / "assets/shared/sim-esikatselu", SITE / "sim-esikatselu", dirs_exist_ok=True, ignore=shutil.ignore_patterns("manifest.json"))
 if module_icons.DIR.is_dir():                                 # one icon per module (scripts/module_icons.py), front page and module pages
     shutil.copytree(module_icons.DIR, SITE / module_icons.PUBLISHED, dirs_exist_ok=True)
 tpl = (TPL / "lesson.html").read_text()
@@ -211,7 +216,7 @@ def progress_view(themes, given, block, always=False):
     return (top +
             f'<details class="my-wrap" id="omat-tiedot"{" open" if always else ""} hidden><summary>{T("js.progress_show")}</summary><div class="my-row">' + prog + mine + '</div></details>'
             '<script id="fl-strings" type="application/json">' + json.dumps({"js": strings}, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-            + block + ("" if given else '<script src="tehty.js"></script>') + '<script src="omaarvio.js"></script><script src="siirto.js"></script><script src="edistyminen.js"></script>')
+            + block + ("" if given else '<script src="tehty.js"></script>') + '<script src="omaarvio.js"></script><script src="siirto.js"></script><script src="qr-siirto.js"></script><script src="edistyminen.js"></script>')
 
 
 def progress_section(course, lang, mod=None):
@@ -228,10 +233,10 @@ def progress_section(course, lang, mod=None):
 def kaikki_block():
     """Whole-work file (work queue 17b PR 1): the texts and scripts of Tallenna kaikki työni tiedostoon / Avaa kaikki
     työni tiedostosta on Tietosuoja (templates/kaikki.js; its place is <div id="kaikki-tyo"> in tietosuoja.md)."""
-    strings = {k: v for k, v in T("js").items() if k.startswith("kaikki_") or k.startswith("siirto_") or k in ("palautus_busy", "palautus_failed", "palautus_no_storage", "palautus_opened", "palautus_nothing",
+    strings = {k: v for k, v in T("js").items() if k.startswith("kaikki_") or k.startswith("siirto_") or k.startswith("poista_") or k in ("palautus_busy", "palautus_failed", "palautus_no_storage", "palautus_opened", "palautus_nothing",
                                                                                      "palautus_broken", "palautus_newer", "palautus_conflict", "palautus_open_failed")}
     return ('<script id="fl-kaikki" type="application/json">' + json.dumps(strings, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-            '<script src="padstore.js"></script><script src="kaikki.js"></script><script src="siirto.js"></script><script src="edistyminen.js"></script>')
+            '<script src="padstore.js"></script><script src="kaikki.js"></script><script src="siirto.js"></script><script src="qr-siirto.js"></script><script src="edistyminen.js"></script><script src="poista.js"></script>')
 
 
 FY9_THEME_ICONS = ("koe", "energia-lampo", "liike", "aallot", "sahko-magnetismi", "moderni", "harjoituskoe")   # the course's seven chapters in order (assets/shared/theme-icons/)
@@ -278,8 +283,6 @@ def teacher_page_body(name):
     pal = f'<a href="{FORMS_PAGE}">{esc(forms_title())}</a>' if FORMS else esc(T("teacher.returns_page"))
     return (f'<h1>{esc(T("teacher.title"))}</h1>'
             f'<p class="lead">{esc(T("teacher.lead"))}</p>'
-            + teacher_video()
-            + teacher_pedagogy()
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.luokka_h"))}</h2><p>{esc(T("teacher.luokka_p"))}</p>'
             f'<p><a class="pad-btn" href="tyokalut/luokka/{"en/" if URL.endswith("/en/") else ""}index.html">{esc(T("teacher.luokka_open"))}</a></p></section>'   # Luokkahuonetyökalut (work queue 79.1b, named B 400; the separate classroom-screen card was removed in 79.4, B 422: Ruukkitaulu is one of the tools); the English page links the English start page
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.grading_h"))}</h2>'
@@ -288,6 +291,8 @@ def teacher_page_body(name):
             f'<p>{esc(T("teacher.update_p"))}</p></section>'
             f'<section class="teacher-steps"><h2>{esc(T("teacher.steps_h"))}</h2><ol>'
             + "".join(f'<li>{T(f"teacher.step_{i}", returns=pal)}</li>' for i in range(1, 6)) + '</ol></section>'   # the steps keep their <i> and <b>
+            + teacher_video()
+            + teacher_pedagogy()
             + teacher_examples())
 
 
@@ -424,25 +429,32 @@ def nbsp_units(text):
 
 
 STEP = "<!-- vaihe -->"
+DEEPER = "Syventävä esimerkki"   # a second worked example in an optional box (fy5-14), staged like the first (teacher B 719)
+
+
+def example_heading():
+    """Regex of the <h2> of a staged section, before the page is split into activities: `## Esimerkki`, or the second
+    example `## Syventävä esimerkki` (in English `## Extension example {Syventävä esimerkki}`, kept in data-section)."""
+    return rf'<h2[^>]*>{re.escape(T("sections.Esimerkki"))}</h2>|<h2>{DEEPER}</h2>|<h2 data-section="{DEEPER}">[^<]*</h2>'
 
 
 def staged_example(lesson_html):
-    """Worked example in stages. In lesson.md the solution of `## Esimerkki` is split by lines `<!-- vaihe -->`:
-    the part before the first marker is the problem, each later part one stage of the solution. The page shows
-    the problem and stage 1, and a button reveals the next stage (lesson.js). Without JavaScript, and in print,
-    every stage is visible. The problem sits in its own framed box (.example-task), the steps under it in the reading
-    column at every width (site.css .example, teacher 2026-11-03)."""
-    m = re.search(rf"(<h2[^>]*>{re.escape(T('sections.Esimerkki'))}</h2>)(.*?)(?=<h2|<section|\Z)", lesson_html, flags=re.S)
-    if not m or STEP not in m.group(2): return lesson_html
-    parts = [p.strip() for p in m.group(2).split(STEP)]
-    n = len(parts) - 1
-    steps = "".join(f'<div class="step" data-step="{i}"><p class="step-label">{T("lesson.example_step", i=i, n=n)}</p>{p}</div>'
-                    for i, p in enumerate(parts[1:], 1))
-    body = (f'<div class="example"><div class="example-task"><p class="example-label">{T("lesson.example_task")}</p>{parts[0]}</div>'
-            f'<div class="worked" data-steps="{n}">{steps}'
-            f'<p class="step-controls"><button type="button" class="next-step">{T("lesson.example_next")}</button> '
-            f'<button type="button" class="all-steps">{T("lesson.example_all")}</button></p></div></div>')
-    return lesson_html[:m.start(2)] + body + lesson_html[m.end(2):]
+    """Worked example in stages. In lesson.md the solution of `## Esimerkki` (and of `## Syventävä esimerkki`) is split by
+    lines `<!-- vaihe -->`: the part before the first marker is the problem, each later part one stage of the solution.
+    The page shows the problem and stage 1, and a button reveals the next stage (lesson.js). Without JavaScript, and in
+    print, every stage is visible. The problem sits in its own framed box (.example-task), the steps under it in the
+    reading column at every width (site.css .example, teacher 2026-11-03)."""
+    def stage(m):
+        if STEP not in m.group(2): return m.group(0)
+        parts = [p.strip() for p in m.group(2).split(STEP)]
+        n = len(parts) - 1
+        steps = "".join(f'<div class="step" data-step="{i}"><p class="step-label">{T("lesson.example_step", i=i, n=n)}</p>{p}</div>'
+                        for i, p in enumerate(parts[1:], 1))
+        return (m.group(1) + f'<div class="example"><div class="example-task"><p class="example-label">{T("lesson.example_task")}</p>{parts[0]}</div>'
+                f'<div class="worked" data-steps="{n}">{steps}'
+                f'<p class="step-controls"><button type="button" class="next-step">{T("lesson.example_next")}</button> '
+                f'<button type="button" class="all-steps">{T("lesson.example_all")}</button></p></div></div>')
+    return re.sub(rf"({example_heading()})(.*?)(?=<h2|<section|\Z)", stage, lesson_html, flags=re.S)
 
 
 BOX_SECTIONS = ("Yleinen virhekäsitys", "Tiivistelmä")
@@ -488,8 +500,8 @@ def fig_rows(html):
     A figure clearly taller than its text takes the paragraphs that follow it into the text column (up to three)
     until the two are about as tall; if the text is still far shorter, the figure stands under it. A figure under a
     long text stands under it too. A photograph with its caption stands in the right column the same way (teacher
-    2026-11-13 and 2026-11-14, work queue 8e and 11 U3). After the unit the text runs on in the reading column.
-    On a phone and in print the figure is always under its text."""
+    2026-11-13 and 2026-11-14, work queue 8e and 11 U3). The text that follows runs on beside what is left of the
+    figure (fig_flow). On a phone and in print the figure is always under its text."""
     html = table_pairs(html)
     out, pos = [], 0
     while True:
@@ -502,7 +514,7 @@ def fig_rows(html):
         before = "".join(out)
         in_box = before.count("<details") > before.count("</details>")
         # the steps of the worked example run in a narrower column under their problem (site.css .example; a grid there gave 298 px to the text): the unit stands stacked
-        in_box = in_box or re.search(rf"<h2[^>]*>{re.escape(T('sections.Esimerkki'))}</h2>(?:(?!<h2).)*\Z", before, flags=re.S) is not None
+        in_box = in_box or re.search(rf"(?:{example_heading()})(?:(?!<h2).)*\Z", before, flags=re.S) is not None
         side = False
         if not in_box:
             h, more = fig_height(fig), ""
@@ -519,6 +531,82 @@ def fig_rows(html):
         out.append(f'<div class="fig-row {"side" if side else "stack"}"><div class="fig-text">{text}</div><div class="fig">{fig}</div>'
                    + (f'<div class="fig-more">{more}</div>' if more else "") + '</div>')
         pos = end
+    out.append(html[pos:])
+    return fig_flow("".join(out))
+
+
+FLOW_OPEN = re.compile(r'\s*<(p|ul|ol|h3|table|dl|div|aside|figure)\b([^>]*)>')
+
+
+def block_at(html, pos):
+    """(end, tag, attributes, html) of the element that starts at pos, or None."""
+    m = FLOW_OPEN.match(html, pos)
+    if not m: return None
+    depth = 1
+    for t in re.compile(rf"<(/?){m.group(1)}\b[^>]*?(/?)>").finditer(html, m.end()):
+        depth += -1 if t.group(1) else 0 if t.group(2) else 1
+        if not depth: return t.end(), m.group(1), m.group(2), html[pos:t.end()]
+    return None
+
+
+def flows(tag, attrs, chunk):
+    """A block that may run on beside a taller figure (test_fig_row.py PULLABLE): text, lists, a subheading (### in
+    lesson.md), tables, formulas, "Pysähdy ja mieti", a photograph, a figure that stands under its text. A new section
+    (h2), a figure that stands side by side, a wide picture and anything else waits under the figure."""
+    cls = (re.search(r'class="([^"]*)"', attrs) or [0, ""])[1]
+    if tag in ("ul", "ol", "h3", "table"): return True
+    if tag == "p": return "<svg" not in chunk
+    if tag == "dl": return cls == "kaavat"
+    if tag == "aside": return cls == "stop-think"
+    if tag == "figure": return cls == "unit-photo"
+    return cls.split()[:1] in (["johda"], ["eq-chain"], ["tbl-pair"]) or cls == "fig-row stack" and not re.search(r'class="fig-(cols|rows)[23]"', chunk)
+
+
+def flow_height(chunk):
+    """About how tall a flowed block is (text_height, plus the drawing or photograph it carries)."""
+    figs = re.findall(r'<svg\b.*?</svg>|<figure class="unit-photo">.*?</figure>', chunk, flags=re.S)
+    return text_height(re.sub(r'<svg\b.*?</svg>|<figure\b.*?</figure>', "", chunk, flags=re.S)) + sum(fig_height(f) for f in figs)
+
+
+PHOTO_SHORT = 150   # px of the estimate the text may end above a figure and its photograph (check_layout figgap: 190)
+
+
+def flow_after(html, pos, have, want):
+    """(the blocks from pos that run beside a figure, the column's estimated height with them, where they end): as many
+    as it takes for the column to reach want; a photograph never, it stands at the right of the text (fig_flow)."""
+    flow = ""
+    while have < want:
+        nxt = block_at(html, pos)
+        if not nxt or nxt[1] == "figure" or not flows(*nxt[1:]): break
+        flow, have, pos = flow + nxt[3], have + flow_height(nxt[3]), nxt[0]
+    return flow, have, pos
+
+
+def fig_flow(html):
+    """The text runs on beside a figure that is taller than it (teacher 2026-12-25, "pääseekö näistä ylimääräisistä
+    rivivaihdoista eroon"): the blocks that follow a side-by-side unit move into its .fig-flow, under the text in the
+    text column, until they are clearly taller than the figure. The column is as wide as the reading column, so a
+    block too many looks as it did; the source order (text, figure, what follows) does not change, and outside the
+    side-by-side layout .fig-flow is a plain block that changes nothing (site.css)."""
+    out, pos = [], 0
+    for m in re.finditer(r'<div class="fig-row side">', html):
+        if m.start() < pos: continue
+        end, _, _, row = block_at(html, m.start())
+        fig = re.search(r'<div class="fig">(<p><svg\b.*?</svg></p>|<figure\b.*?</figure>)</div>', row, flags=re.S).group(1)
+        have, tall = flow_height(row.replace(fig, "")), fig_height(fig)
+        out.append(html[pos:m.start()])
+        pos = end
+        # a photograph that comes next in the source, while the text is still shorter than its figure, stands in the figure's
+        # column under it: the reading order (text, figure, photograph, what follows) is the source's. Only when enough text
+        # follows to run beside the two, and no .fig-more (it stands after .fig in the source and would be read after the photograph)
+        nxt = block_at(html, pos)
+        if nxt and nxt[1] == "figure" and flows(*nxt[1:]) and have < tall and 'class="fig-more"' not in row:
+            both = tall + flow_height(nxt[3])
+            if flow_after(html, nxt[0], have, both)[1] >= both - PHOTO_SHORT:
+                row = row.replace(fig + "</div>", fig + nxt[3].strip() + "</div>", 1)
+                pos, tall = nxt[0], both
+        flow, _, pos = flow_after(html, pos, have, 1.6 * tall)
+        out.append(row[:-len("</div>")] + f'<div class="fig-flow">{flow}</div></div>' if flow else row)
     out.append(html[pos:])
     return "".join(out)
 
@@ -602,27 +690,15 @@ def fi(x):
 def esc(s): return _h.escape(str(s), quote=True)
 
 
-def plain_tex(s):
-    """A title with LaTeX ("Teho: $P = \\Delta E/\\Delta t$") as plain text for the browser tab and link previews,
-    which cannot render maths: "Teho: P = ΔE/Δt"."""
-    def one(m):
-        f = re.sub(r"\\frac\{([^{}]*)\}\{([^{}]*)\}", r"\1/\2", m.group(1))
-        for tex, uni in (("\\Delta", "Δ"), ("\\rho", "ρ"), ("\\mu", "µ"), ("\\cdot", "·")): f = f.replace(tex + " ", uni).replace(tex, uni)
-        f = re.sub(r"\\[,;:!]", "", f)   # a thin space between factors is no comma in the tab: "v = g\\,t" -> "v = gt"
-        return f.replace("\\", "")
-    return re.sub(r"\$([^$]+)\$", one, s)
+plain_tex = courses.plain_tex   # titles with LaTeX as plain text (tab, link previews)
 
 
 def texts(html):
     """{{t:site.footer}} in a template -> the text in the language being built (lang/<lang>.json)."""
     html = re.sub(r"\{\{t:([\w.]+)\}\}", lambda m: esc(T(m.group(1))), html)
-    if grading_file():   # Työkalut in every language's footers (teacher 2026-11-08)
-        html = html.replace('<a href="tietosuoja.html">', f'<a href="{TEACHER_PAGE}">{esc(T("site.tools"))}</a><a href="tietosuoja.html">', 1)
-        # Opettajalle in every page's header and phone menu (UI audit 2026-11-10, finding 15; teacher 2026-11-11): the classroom
-        # screen and the grading page were only behind the footer's small Työkalut link. The footer link stays.
-        link = f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a>'
-        html = re.sub(r'(<a class="nav-booklets" [^>]*>[^<]*</a>)', lambda m: m.group(1) + link.replace("<a ", '<a class="nav-teacher" ', 1), html, count=1)
-        html = re.sub(r'(<li><a href="vihkot\.html">[^<]*</a></li>)', lambda m: m.group(1) + f"<li>{link}</li>", html, count=1)
+    if grading_file():   # Opettajalle in every language's footers, before Sivustosta (menu plan 2026-12-23: the header and the menu hold
+        # only Moduulit, Näin opiskelet and Materiaalit; the footer's Työkalut link of 2026-11-08 led to the same page and is this one link now, teacher 2026-12-23)
+        html = html.replace(f'<a href="{ABOUT}">', f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a><a href="{ABOUT}">', 1)
     return html
 
 
@@ -675,6 +751,28 @@ def start_tile(href, num, title):
             f'<a class="button" href="{href}" aria-describedby="jatka-title">{esc(T("site.home_start"))}</a></div>')
 
 
+def search_box(lang, autofocus=False):
+    """The site search's field and empty result grid (work queue 86.2, templates/haku.js); hidden until the script runs."""
+    t = {k: T("haku." + k) for k in ("none", "one", "other", "fail")}
+    t["index"] = f"{haku.DIR}/{lang}.json"
+    t["types"] = {"m": T("haku.modules"), "l": T("haku.chapters"), "k": T("haku.concepts"), "f": T("kaavat.title"), "s": T("simulaatiot.title"), "p": T("haku.pages")}
+    n = "haku-q"
+    return (f'<div class="haku" data-haku="{esc(json.dumps(t, ensure_ascii=False))}"{" data-focus" if autofocus else ""} hidden>'
+            f'<label class="visually-hidden" for="{n}">{esc(T("haku.title"))}</label>'
+            f'<input id="{n}" type="search" role="combobox" aria-haspopup="grid" aria-expanded="false" aria-controls="haku-r" aria-autocomplete="list" '
+            f'autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="{esc(T("haku.placeholder"))}">'
+            f'<p class="visually-hidden" role="status"></p>'
+            f'<div id="haku-r" class="haku-results" role="grid" aria-label="{esc(T("haku.results"))}" hidden></div></div>')
+
+
+def shortcuts(out):
+    """Pikalinkit (work queue 86.3): Simulaatiot and YO-kertaus, each when the language really has the page. Kaavat and
+    Käsitetakomo are in the menu's Materiaalit (teacher 2026-12-23, templates/page.html and lesson.html)."""
+    links = [(SIM_PAGE, T("simulaatiot.title")), ("FY9.html", T("haku.yo"))]
+    items = "".join(f'<li><a href="{h}">{esc(n)}</a></li>' for h, n in links if h and (out / h).is_file())
+    return f'<nav aria-label="{esc(T("haku.shortcuts"))}"><ul class="shortcuts">{items}</ul></nav>' if items else ""
+
+
 ABOUT = "tietoa.html"
 TEACHER_PAGE = "tyokalut.html"   # Työkalut (teacher 2026-11-08): the newest local grading page and the classroom screen, in every language
 TOOLS = ROOT / "tyokalut"        # the classroom screen and its libraries (luokkanaytto.html, lib/), copied to site/tyokalut/
@@ -682,11 +780,9 @@ PRIVACY = "tietosuoja.html"   # Tietosuoja (teacher 2026-11-04): no student data
 
 
 def front_chrome(html):
-    """The front page's own header and footer (teacher 2026-11-03): no Moduulit link in its header, as the front page is
-    the module list (teacher 2026-11-04), and Sivustosta after Vihkot (2026-11-04); its footer is only Ruukkilabra and
-    Tietosuoja like every page's (2026-11-04). Näin opiskelet is in every page's header (templates, teacher 2026-11-08)."""
+    """The front page's own header (teacher 2026-11-03): no Moduulit link in its header, as the front page is the module
+    list (teacher 2026-11-04). Sivustosta is in every page's footer (menu plan 2026-12-23; it was in this header 2026-11-04)."""
     html = re.sub(r'<a class="nav-modules" [^>]*>[^<]*</a>', "", html, count=1)
-    html = html.replace(f'{esc(T("site.booklets"))}</a>', f'{esc(T("site.booklets"))}</a><a class="nav-about" href="{ABOUT}">{esc(T("site.about"))}</a>', 1)   # Sivustosta in the header too (teacher 2026-11-04)
     return html
 
 
@@ -801,9 +897,9 @@ def page(title, body, crumbs, name, description, main_class="reading", full_titl
 
 def description_of(meta, lesson_md):
     """The motivating question makes the best one-line description; fall back to the first goal."""
-    why = T("lesson.why_marker")
-    m = re.search(rf"^> \*\*{re.escape(why)}\*\*\s*(.+)$", lesson_md, re.M)
-    if m: return why + " " + re.sub(r"[*_`]", "", m.group(1)).strip()
+    words = "|".join(re.escape(T(k)) for k in ("lesson.why_marker", "lesson.what_marker"))
+    m = re.search(rf"^> \*\*({words})\*\*\s*(.+)$", lesson_md, re.M)
+    if m: return m.group(1) + " " + re.sub(r"[*_`]", "", m.group(2)).strip()
     goals = [re.sub(rf"^(LOPS \w+:|{re.escape(T('lesson.goal_note'))}:)\s*", "", g) for g in meta.get("goals", [])]
     return (meta["title"] + ". " + (goals[0] if goals else "")).strip()
 
@@ -817,15 +913,17 @@ def solution_html(text):
 
 
 def example_md(lesson_md):
-    """The worked example's stages with their long chains in display rows, as in a solution (mathlayout)."""
-    m = re.search(rf"^## {re.escape(T('sections.Esimerkki'))}\n(.*?)(?=^## |\Z)", lesson_md, flags=re.S | re.M)
-    if not m or STEP not in m.group(1): return lesson_md
+    """The worked examples' stages with their long chains in display rows, as in a solution (mathlayout)."""
     def stage(part):
         h = re.match(r"\s*\*\*([^*\n]+?)[:.]\*\*", part)
         if not h or h.group(1).strip() not in T("lesson.solution_display_steps"): return part
         body = mathlayout.display_chains(part[h.end():])
         return part[:h.end()] + ("\n\n" if body.startswith("<div") else " ") + body + "\n\n"   # a block is not set inside the label's paragraph
-    return lesson_md[:m.start(1)] + STEP.join(stage(p) for p in m.group(1).split(STEP)) + lesson_md[m.end(1):]
+    def section(m):
+        if STEP not in m.group(2): return m.group(0)
+        return m.group(1) + STEP.join(stage(p) for p in m.group(2).split(STEP))
+    heads = rf"{re.escape(T('sections.Esimerkki'))}|{DEEPER}|[^\n]*\{{{DEEPER}\}}"
+    return re.sub(rf"^(## (?:{heads})\n)(.*?)(?=^## |\Z)", section, lesson_md, flags=re.S | re.M)
 
 
 def solutions_of(text):
@@ -876,6 +974,15 @@ def data_table(d):
     return f'<table class="exp-table ex-data">{cap}<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>'
 
 
+def exercise_reason(e):
+    """The second stage of a two-stage task (teacher 2026-11-05): the reason for the answer, chosen from options; after
+    a multiple choice or after a number ("reasons" with its optional "reason_prompt")."""
+    if not e.get("reasons"): return ""
+    md = lambda t: nbsp_units(render_md(t))
+    return inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]},
+                               md, e["id"].rsplit("-L", 1)[0], e["id"] + "-why")
+
+
 def exercise_choice(e):
     """A conceptual multiple-choice exercise ("choices", teacher 2026-11-04): the same component as an inquiry choice
     (inquiry.choice_html, inquiry.js: feedback for the chosen option, one change, then the correct one), in an
@@ -888,15 +995,13 @@ def exercise_choice(e):
         return inquiry.order_html({"prompt": e.get("prompt") or T("lesson.choose_order"), "order": e["order"]}, md, lid, e["id"])
     layout = "figures" if any(c.get("figure") for c in e["choices"]) else "list"   # options drawn as graphs or force diagrams
     html = inquiry.choice_html({"prompt": e.get("prompt") or T("lesson.choose"), "choices": e["choices"], "layout": layout}, md, lid, e["id"])
-    if e.get("reasons"):                                       # two-stage: the answer, then the reason for it (teacher 2026-11-05)
-        html += inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]}, md, lid, e["id"] + "-why")
-    return html
+    return html + exercise_reason(e)
 
 
 
 def chapter_no(course, lid):
     """The chapter's number in its module: its place in curriculum.json's slots, the "Luku N" of the module page."""
-    ids = [l["id"] for l in curriculum.get(course, {}).get("lessons", [])]
+    ids = [l["id"] for l in (courses.entry(course) or {}).get("lessons", [])]
     return ids.index(lid) + 1 if lid in ids else None
 
 
@@ -918,14 +1023,15 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     if numeric and solution_html:                                                  # the solution's own rounded answer
         label = T("lesson.solution_answer_step")
         step = re.search(rf'<p class="sol-label">{re.escape(label)}</p>(.*?)</div>', solution_html, re.S)
-        tex = answers_shown.shown(f"**{label}:** " + step.group(1).replace("\n", " "), label, e["answer"], e.get("tolerance", 0.02)) if step else None
+        tex = answers_shown.shown(f"**{label}:** " + step.group(1).replace("\n", " "), label, e["answer"], e.get("tolerance", 0.02), subpart.asked(e["text"])) if step else None
         if tex: ans = f"${tex}$"
     check = ""
     if numeric:
         unit = esc(e.get("unit", ""))
         st = answers_shown.step(ans.strip("$"), e["answer"]) if ans.startswith("$") else None   # one unit in the shown answer's last digit; the check allows half of it
         check = (f'<form class="check" data-answer="{e["answer"]}" data-tol="{e.get("tolerance", 0.02)}" data-unit="{unit}"' + (f' data-step="{st:g}"' if st else "") + (' data-exact="1"' if e.get("exact") else "") + subpart.attrs(e["text"])
-                 + (f" data-mistakes='{esc(json.dumps(e['mistakes'], ensure_ascii=False))}'" if e.get("mistakes") else "") + ' novalidate>'
+                 + (f" data-mistakes='{esc(json.dumps(e['mistakes'], ensure_ascii=False))}'" if e.get("mistakes") else "")
+                 + (f" data-wrong='{esc(wrong)}'" if (wrong := virhe_saannot.page_data(e["id"], e.get("unit", ""))) else "") + ' novalidate>'
                  f'<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-label="{esc(inquiry.answer_label(e.get("unit", "")))}" aria-describedby="{esc(e["id"])}-q" placeholder="?">'
                  + (f'<span class="unit">{unit}</span>' if unit else "")
                  + f'<button type="submit">{T("lesson.check")}</button><output aria-live="polite"></output></form>')
@@ -934,7 +1040,8 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     fig = figcat.figure_html(e["figure"], T.lang, read) if e.get("figure") else ""   # a figure by its id (scripts/figcat.py)
     if e.get("data") and fig: fig = f'<div class="data-fig">{data_table(e["data"])}{fig}</div>'   # a small table and a figure in a row: side by side where both fit, stacked on a phone (work queue 22, teacher 2026-11-19)
     else: fig = (data_table(e["data"]) if e.get("data") else "") + fig
-    fig = fig + (exercise_choice(e) if e.get("choices") or e.get("statements") or e.get("order") else "")
+    if e.get("choices") or e.get("statements") or e.get("order"): fig += exercise_choice(e)
+    else: check += exercise_reason(e)   # the answer first, then its reason
     # an exercise's own hints (teacher 2026-11-12, e.g. a MAFY table task: the table's name): closed boxes under the
     # task, opened by a tap, a click or the keyboard, never by hovering (a phone has no pointer to hover with)
     hints = e.get("hints") or []
@@ -999,8 +1106,9 @@ def rebase(html):
     """A page of another language lives in site/<lang>/ and shares the assets of site/ (style, scripts, vendor/, the
     simulations and pictures): every relative src, href, poster and data-base that is not a page gets the prefix ../ .
     Every page passes here, so here a figure shown twice gets its own definition ids (svgids.py, teacher 2026-10-29)
-    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12)."""
-    html = figsize.natural(svgids.namespace(html))
+    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12),
+    and its number fields get a keyboard with a minus sign when an answer is negative (inquiry.minus_keys)."""
+    html = inquiry.minus_keys(figsize.natural(svgids.namespace(html)))
     if svgids.duplicates(html): sys.exit(f"ERROR: repeated ids on a page: {', '.join(svgids.duplicates(html))} (scripts/svgids.py)")
     if not UP: return html
     keep = lambda v: re.match(r"[a-z]+:|#|/|\.\./", v) or re.match(r"[\w.-]+\.html([#?]|$)", v) or v == "manifest.webmanifest"   # the manifest is each language's own
@@ -1022,16 +1130,18 @@ def link_languages():
     if len(LANGS) < 2: return
     for lang in LANGS:
         here = i18n.T(lang)
-        for f in OUTS[lang].glob("*.html"):
+        for f, sub in [(f, sub) for sub in ("", kemia.FOLDER) for f in (OUTS[lang] / sub).glob("*.html")]:
+            dirs = {l: OUTS[l] / sub for l in LANGS}
             def control(m):
                 items = []
                 for other in LANGS:
                     if other == lang: continue
                     there = i18n.T(other); name = m.group(1); note = ""
-                    if (OUTS[other] / name).is_file(): target = name
+                    if sub and not (dirs[other] / "index.html").is_file(): continue   # no chemistry in that language: not offered
+                    if (dirs[other] / name).is_file(): target = name
                     else:
                         module = name.split("-")[0].upper() + ".html"; key = "site.lang_unavailable"
-                        if (OUTS[other] / module).is_file(): target = f"{module}#unavailable-{name[:-5]}"
+                        if (dirs[other] / module).is_file(): target = f"{module}#unavailable-{name[:-5]}"
                         else:                    # a local course (or its investigation) this language lacks: the course's front page note
                             home = (OUTS[other] / "index.html").read_text()
                             guide = (("FY10",) if name.startswith("tvt-") else ())   # a TVT-ohje: its course's note (the guides are FY10's, as below)
@@ -1039,18 +1149,19 @@ def link_languages():
                             target = "index.html" + (f"#unavailable-{ids[0]}" if ids else "")
                             key = "site.lang_unavailable_home"
                         note = f'<span class="lang-note" id="lang-note-{other}">{esc(here(key))}</span>'
-                    href = os.path.relpath(OUTS[other] / target.split("#")[0], OUTS[lang]).replace(os.sep, "/") + ("#" + target.split("#")[1] if "#" in target else "")
+                    href = os.path.relpath(dirs[other] / target.split("#")[0], dirs[lang]).replace(os.sep, "/") + ("#" + target.split("#")[1] if "#" in target else "")
                     described = f' aria-describedby="lang-note-{other}"' if note else ""
                     items.append(f'<li><a class="lang" href="{href}" hreflang="{there("format.html_lang")}" lang="{there("format.html_lang")}"{described}>'
                                  f'{esc(there("format.language_name"))}</a>{note}</li>')
+                if not items: return ""
                 return (f'<details class="lang-menu"><summary><span class="visually-hidden">{esc(here("site.language"))}: </span>'
-                        f'<span class="lang-current">{esc(here("format.language_name"))}</span></summary>'
+                        f'<span class="lang-current"{" data-long" if len(here("format.language_name")) > 6 else ""}>{esc(here("format.language_name"))}</span></summary>'
                         f'<ul class="lang-list" aria-label="{esc(here("site.language_choose"))}">{"".join(items)}</ul></details>')
             html = re.sub(r"<!--fl-languages:([\w.-]+)-->", control, f.read_text())
             if lang != i18n.SOURCE:   # a link in the text to a page only the source language has (FY10's investigations from FY9): that page
-                src = OUTS[i18n.SOURCE]
-                html = re.sub(r'\bhref="([\w.-]+\.html)([#?][^"]*)?"', lambda m: m.group(0) if (OUTS[lang] / m.group(1)).is_file() or not (src / m.group(1)).is_file()
-                              else f'href="{os.path.relpath(src / m.group(1), OUTS[lang]).replace(os.sep, "/")}{m.group(2) or ""}"', html)
+                src = dirs[i18n.SOURCE]
+                html = re.sub(r'\bhref="([\w.-]+\.html)([#?][^"]*)?"', lambda m: m.group(0) if (dirs[lang] / m.group(1)).is_file() or not (src / m.group(1)).is_file()
+                              else f'href="{os.path.relpath(src / m.group(1), dirs[lang]).replace(os.sep, "/")}{m.group(2) or ""}"', html)
             f.write_text(html)
 
 
@@ -1091,7 +1202,7 @@ def chapter_cards(code, mod, slots, built_ids, legacy_ids, cards):
 
 def chapter_titles(code, built=None):
     """{chapter id: title in the page's language} of a module (the card components name chapters by title, never by id)."""
-    return {l["id"]: l["title"] for l in course_text(code, curriculum[code]).get("lessons", []) if built is None or l["id"] in built}
+    return {l["id"]: l["title"] for l in course_text(code, courses.entry(code)).get("lessons", []) if built is None or l["id"] in built}
 
 
 def course_text(code, mod):
@@ -1247,6 +1358,7 @@ def build_units(lang, out, unit_pub):
         if errs: sys.exit("\n".join(errs))
         d = units.load(uid, lang); st = units.status(uid, lang); f = units.folder(uid, lang); code = d["course"]
         md_text = (f / "unit.md").read_text()
+        fbdspec.SYMBOLS = fbd_symbols(f)                  # as on a lesson page, for unit.md and the unit's task set
         copy_pics(uid, [units.texts_of(uid, lang)])   # the base pictures of figures (scripts/figimage.py, work queue 24)
         inq = json.loads((f / "inquiry.json").read_text())
         intro, sections = unit_sections(md_text)
@@ -1309,6 +1421,13 @@ def build_units(lang, out, unit_pub):
         UNIT_PAGES[(lang, uid)] = html                   # before rebase: the minikoe pages cut their cards out of it (scripts/koetila.py)
         (out / f"{uid}.html").write_text(rebase(html))
         print("built", uid, f"({st['state']})")
+    fbdspec.SYMBOLS = {}                                  # the pages after the units: specs as written
+
+
+def fbd_symbols(folder):
+    """A language's own force-diagram symbols, from the "F_v" keys of the folder's figures.json (fbdspec.SYMBOLS)."""
+    tr = folder / "figures.json"
+    return {k: v for k, v in json.loads(tr.read_text()).items() if re.fullmatch(r"[A-Z]_\w+", k)} if tr.exists() else {}
 
 
 def pankki_card(t, md):
@@ -1327,7 +1446,7 @@ def pankki_card(t, md):
                          solution="\n\n".join(t["ratkaisu"])), md, t["id"]), count=1, flags=re.S)   # the solution is read for the shown answer's precision (answers_shown), and shown in the bank's own layout
     meta = f'{T("coach.tier_" + str(t["tier"]))} · {T("coach.min", n="{n}").replace("{n}", str(t["min"]))}'
     return (f'<div class="activity act-{"choice" if t["kind"] == "choice" else "numeric"} task-card{" bank-choice" if t["kind"] == "choice" else ""}" id="{esc(t["id"])}" data-type="{t["kind"] if t["kind"] == "choice" else "numeric"}" data-tier="{t["tier"]}">'
-            f'<h3>{md(t["nimi"]).replace("<p>", "").replace("</p>", "").strip()} <span class="pts">{meta}</span></h3>{content}</div>')
+            f'<h2 class="bank-h">{md(t["nimi"]).replace("<p>", "").replace("</p>", "").strip()} <span class="pts">{meta}</span></h2>{content}</div>')
 
 
 def build_pankki(lang, out, unit_pub):
@@ -1348,8 +1467,8 @@ def build_pankki(lang, out, unit_pub):
             if t.get("figure"): copy_pics(uid, [json.dumps({"figure": t["figure"]})])
         name = f"{uid}-pankki.html"; code = d["course"]
         body = (f'<header class="practice-head"><span class="eyebrow ch-no">{esc(code)} · {T("site.chapter_n", n=units.number(uid))}</span><h1>{esc(d["title"])}</h1>'
-                f'<p class="kt-abitti"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
-                f'<section class="stage bank-stage" id="pankki">{"".join(cards)}</section>')
+                f'<p class="kt-abitti bank-back"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
+                f'<section class="stage bank-stage" id="pankki"><div class="visually-hidden"><h2>{T("lesson.exercises")}</h2></div>{"".join(cards)}</section>')
         html = (texts(tpl).replace("{{title}}", esc(f'{d["title"]} · {T("coach.heat_h")}')).replace("{{course}}", code).replace("{{notice}}", "")
                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
                 .replace("{{toc}}", "").replace("{{main}}", f'<article id="teoria" class="inquiry practice bank-page" data-course="{code.lower()}">{body}</article>')
@@ -1371,14 +1490,17 @@ def build_language(lang):
     built = {}   # course -> [meta, ...]
     cards = {}   # lesson id -> (opening illustration, Miksi question): the module page's chapter cards
     states = {}  # lesson id -> review state of every lesson seen, also the ones left out
+    ke_built = {}   # KE module -> [meta, ...]: the chemistry chapters, apart from `built` so no physics list or index sees them
+    path_pages = {}   # lesson id -> the chapter page before rebase(): the theme paths cut their cards out of it (scripts/polku.py)
     for folder in courses.lessons(lang=lang):
         meta = json.loads((folder / "meta.json").read_text())
         if only and meta["id"] != only: continue
+        ke = courses.is_chemistry(meta["id"])            # a chemistry chapter: its page in site/ke/, site/<lang>/ke/ (scripts/kemia.py)
+        if ke and not kemia.translated(COURSES, lang): continue   # no chemistry pages in this language yet (content/<lang>/courses.json)
         try: rs = review_status(folder)
         except ValueError as e: sys.exit(str(e))
         meta["state"] = rs["state"]; states[meta["id"]] = rs
-        tr = folder / "figures.json"                                               # force-diagram symbols in this language
-        fbdspec.SYMBOLS = {k: v for k, v in json.loads(tr.read_text()).items() if re.fullmatch(r"[A-Z]_\w+", k)} if tr.exists() else {}
+        fbdspec.SYMBOLS = fbd_symbols(folder)                                      # force-diagram symbols in this language
         if rs["state"] == "draft" and not (only or build_all): continue   # publish only lessons whose reviews are current
         missing = [f for f in ("lesson.md", "exit-ticket.json") if not (folder / f).exists()]
         if (only or build_all): missing += [f"exercises/{f}" for f in courses.EXERCISE_FILES if not courses.lesson_file(folder, f).exists()]
@@ -1488,12 +1610,32 @@ def build_language(lang):
                 .replace("{{scripts}}", ('<script src="inquiry.js"></script>' if inq else "") + (course_block(meta["course"], lang) if submits(lang, meta["id"]) else "") + submission_script(lang, meta["id"]))
                 .replace("{{description}}", esc(description_of(meta, lesson_md))).replace("{{url}}", URL + name)
                 .replace("{{languages}}", languages_nav(name)))
-        (out / name).write_text(rebase(html))
-        built.setdefault(meta["course"], []).append(meta)
+        if ke: kemia.write_lesson(sys.modules[__name__], SITE, name, html)
+        else: (out / name).write_text(rebase(html))
+        if meta["id"] in polku.lesson_ids(): path_pages[meta["id"]] = html
+        (ke_built if ke else built).setdefault(meta["course"], []).append(meta)
         cards[meta["id"]] = chapter_card(html)
         print("built", meta["id"], f"({meta['state']})")
 
     fbdspec.SYMBOLS = {}                                                           # the pages after the lessons: specs as written
+    # Theme paths (scripts/polku.py, work queue 88.6): cards of the chapter pages above and a transfer question; published when
+    # the path's own three reviews pass, linked from its course's page. A one-lesson preview builds none (its chapters are not built).
+    path_built = {}   # course -> [(page, texts)]
+    for p in polku.paths():
+        if only: break
+        state = polku.status(p["id"])["state"]
+        if state != "reviewed" and not build_all: continue
+        md = lambda t: nbsp_units(render_md(mathlayout.display_chains(t)))
+        body = polku.page_body(p, lang, T, md, lambda t: inquiry.inline(md, t), path_pages)
+        if not body: continue
+        t, pname, code = polku.texts(p["id"], lang), polku.page_name(p), p["course"]
+        html = (texts(tpl).replace("{{title}}", esc(t["title"])).replace("{{course}}", code).replace("{{notice}}", "" if state == "reviewed" else notice("draft"))
+                .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
+                .replace("{{toc}}", "").replace("{{main}}", body).replace("{{scripts}}", '<script src="inquiry.js"></script>')
+                .replace("{{description}}", esc(t["description"])).replace("{{url}}", URL + pname).replace("{{languages}}", languages_nav(pname)))
+        (out / pname).write_text(rebase(html))
+        path_built.setdefault(code, []).append((pname, t))
+        print("built", pname, f"({state})")
     # Sovella itsenäisesti: one page per course with module-end tasks (scripts/practice.py, teacher 2026-10-28), published
     # like a lesson only when both its reviews pass; a preview builds it with `build.py <COURSE>-sovella` or --all.
     practice_built = {}
@@ -1547,6 +1689,7 @@ def build_language(lang):
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
     rutiini_built = set(); rutiini_links = {}
+    rutiini_sivu.prewarm([c for c in [*curriculum, *local_courses.load()] if not c.startswith("_")])   # the tables in parallel; data() below reads them
     for code in [*curriculum, *local_courses.load()]:   # the local review course FY9 too (46.9; its link is in the start block, valmentaja.row_html)
         if code.startswith("_"): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
@@ -1691,8 +1834,9 @@ def build_language(lang):
         uch = [(os.path.basename(h), None, units.load(u, ul)["title"]) for u, ul, h in cu if ul == lang and "/" not in h] if c.get("chapters") else []
         order = [u["id"] if isinstance(u, dict) else u for ch in c.get("chapters", []) for u in ch["units"]]
         uch.sort(key=lambda x: order.index(x[0][:-5]) if x[0][:-5] in order else len(order))
-        local_rows += (home_tile(f"{code}.html", code, c["title"], c["front_title"], c.get("front_line") or c["subtitle"]) if c.get("front_title")
-                       else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"], uch))
+        if local_courses.tiled(c):
+            local_rows += (home_tile(f"{code}.html", code, c["title"], c["front_title"], c.get("front_line") or c["subtitle"]) if c.get("front_title")
+                           else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"], uch))
         kr = kilparobo.load(lang) if code == kilparobo.CODE else None   # Kilparobotiikka's team pages (teacher 2026-11-09, scripts/kilparobo.py)
         lt = lumatutor.load(lang) if code == lumatutor.CODE else None   # LUMA-tutor's pages (teacher 2026-11-09, scripts/lumatutor.py)
         ju = None if kr or lt else jaksot.course_unit(code)             # any other unit of jaksot/ that is this course's pages (71.1 PR 2.2, TSC)
@@ -1710,13 +1854,13 @@ def build_language(lang):
             body = local_courses.page_body(code, c, T, chapters, {f"{i}.html" for i in built_ids}, [(i, d) for i, d in inv_built.items() if code in d["courses"]],
                                            guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T, rutiini_sivu.page_name(code) if code in rutiini_built else ""))
         prog = local_progress(code, c, lang)                 # Näytä edistyminen before the course's first section (FY9)
-        if "<!--fy9-progress-->" in body: body = body.replace("<!--fy9-progress-->", prog)   # FY9 (68.1): after the topics
+        if "<!--fy9-progress-->" in body: body = body.replace("<!--fy9-progress-->", polku.row_html(path_built.get(code)) + prog)   # FY9 (68.1): after the topics
         elif prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)
         for ph in c.get("photos", []):                  # the course's photos (local_courses.py), shared by every language like a lesson's
             (SITE / ph["src"]).parent.mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / "assets" / ph["src"], SITE / ph["src"]); assets.append(ph["src"])
         name = f"{local_courses.label(code)} {c['title']}".strip()
         html = page(name, body + '<script src="invfilter.js"></script>', f'<a href="index.html">{T("site.name")}</a> › {local_courses.label(code) or esc(c["title"])}',
-                    f"{code}.html", c["description"], main_class="reading module-page local-course" + (" kr-theme" if c.get("theme") == "kiviruukki" else "") + (" kr-team" if kr or lt or jd else "") + (" lt-course" if lt else ""))
+                    f"{code}.html", c["description"], main_class="reading module-page local-course" + (" kr-theme" if c.get("theme") == "kiviruukki" else " csi-theme" if c.get("theme") == "csi" else "") + (" kr-team" if kr or lt or jd else "") + (" lt-course" if lt else ""))
         (out / f"{code}.html").write_text(ahjo.kiviruukki_mark(html) if c.get("theme") == "kiviruukki" else html)
         if kr:                                           # its four other pages, under the course page in the breadcrumb
             ref = lambda rid: (chapters[rid][1], f"{rid}.html") if rid in chapters and rid in built_ids else None
@@ -1813,14 +1957,13 @@ def build_language(lang):
     home = (local_notes +
         f'<section class="home-intro" aria-labelledby="h-intro"><h1 id="h-intro">{T("site.home_h1")}</h1>'
         f'<p class="lead">{T("site.home_sub")}</p></section>'
+        + "<!--haku-->" +
         f'<section class="catalogue" id="moduulit" aria-labelledby="h-modules"><h2 id="h-modules" class="visually-hidden">{T("site.modules")}</h2>'
         f'{big_tile}<ul class="tiles">{catalogue}</ul>'
         # the school's own courses under the school's logo (teacher 2026-11-04: its emblem and name; B 287 K5: the logo is the heading, no new text)
         + (f'<h3 class="mod-school"><img src="brand/kiviruukin-lukio-rivi-musta.svg" alt="{esc(school)}" width="293" height="32"></h3>'
            f'<ul class="tiles local-tiles">{local_rows}</ul>' if local_rows else "")
         + '</section><script src="jatka.js"></script>')
-    (out / "index.html").write_text(front_chrome(page(T("site.home_title"), home, "", "index.html", T("site.home_description"), main_class="home",
-                                         full_title=f'{T("site.name")} — {T("site.subtitle")}')))
     # Kaavahakemisto (work queue 17f PR 1, scripts/kaavahakemisto.py): the MAFY-named formulas of docs/*/kaavanimet.tsv, linked to
     # the chapters and units this language publishes; linked from Käsitteet and Näin opiskelet (K9), not from the menu
     kaava_pub = {}
@@ -1843,13 +1986,27 @@ def build_language(lang):
     global SIM_PAGE
     SIM_PAGE = simulaatiogalleria.PAGE if sim_mods else None
     if sim_mods:
-        (out / simulaatiogalleria.PAGE).write_text(page(T("simulaatiot.title"), simulaatiogalleria.body(T, sim_mods), f'<a href="index.html">{T("site.name")}</a> › {esc(T("simulaatiot.title"))}',
+        (out / simulaatiogalleria.PAGE).write_text(page(T("simulaatiot.title"), simulaatiogalleria.body(T, sim_mods, UP), f'<a href="index.html">{T("site.name")}</a> › {esc(T("simulaatiot.title"))}',
                                                         simulaatiogalleria.PAGE, T("simulaatiot.lead"), main_class="reading kaava-page sim-page"))
     # Käsitetakomo (teacher 2026-11-03, scripts/concept_cards.py): every module's cards, topics and the student's own deck
     if concept_cards.modules(concept_cards.data_lang(lang)):
         names = {c: course_text(c, curriculum[c])["title"] for c in concept_cards.modules(concept_cards.data_lang(lang))}
         (out / concept_cards.APP).write_text(page(T("cards.app_title"), concept_cards.app_page_body(T, lang, names, {k: v for c in names for k, v in chapter_titles(c).items()}, FORMULA_PAGE, SIM_PAGE),
                                              f'<a href="index.html">{T("site.name")}</a> › {T("cards.app_title")}', concept_cards.APP, T("cards.app_description"), main_class="reading kc-app-page"))
+    home = home.replace("<!--haku-->", f'<div class="home-search">{search_box(lang)}{shortcuts(out)}</div>')
+    (out / "index.html").write_text(front_chrome(page(T("site.home_title"), home, "", "index.html", T("site.home_description"), main_class="home",
+                                         full_title=f'{T("site.name")} — {T("site.subtitle")}')))
+    (out / "haku.html").write_text(page(T("haku.title"), f'<h1>{esc(T("haku.title"))}</h1>{search_box(lang, autofocus=True)}{shortcuts(out)}',
+                                        f'<a href="index.html">{T("site.name")}</a> › {esc(T("haku.title"))}', "haku.html", T("haku.placeholder"), main_class="reading haku-page"))
+    expected.append((out.relative_to(SITE) / "haku.html").as_posix())
+    # Hakuindeksi (work queue 86.1, scripts/haku.py): haku/<lang>.json, generated from the pages and sources above; haku.html and the front page read it (templates/haku.js)
+    hk_units = [(u, v[0], v[1]) for u, v in kaava_pub.items() if u in unit_pub]
+    hk_pages = [(title, f) for title, f in ((T("simulaatiot.title"), SIM_PAGE), (T("kaavat.title"), FORMULA_PAGE), (T("cards.app_title"), concept_cards.APP),
+                                            (T("mixer.title"), mixer.PAGE), (T("coach.title"), valmentaja.PAGE)) if f and (out / f).is_file()]
+    expected.append((out.relative_to(SITE) / haku.write(
+        lang, out, modules=modules, built=built_ids, kaava_mods=kaava_mods, sim_mods=sim_mods, local={c: v["title"] for c, v in local.items()}, units=hk_units, pages=hk_pages,
+        labels={**dict(inquiry.stages()), "exercises": inquiry.exercises_title()},
+        type_words={"s": T("simulaatiot.title"), "f": T("kaavat.title"), "k": T("cards.app_title")})).as_posix())
     # Lukuvinkit (teacher 2026-11-03, scripts/reading_tips.py): a reading list of physics books, linked from every header (not the footer, teacher 2026-11-04)
     rt = reading_tips.load(lang) if reading_tips.SOURCE.is_file() else None
     if rt: (out / reading_tips.PAGE).write_text(page(rt["title"], reading_tips.body(T, lang), f'<a href="index.html">{T("site.name")}</a> › {esc(rt["title"])}',
@@ -1963,6 +2120,10 @@ def build_language(lang):
                 why = ", ".join(f"{n}={v}" for n, v in states[lid]["reports"].items() if v != "missing") or "no reports"
                 removed.append(lid if lang == i18n.SOURCE else f"{lang}/{lid}")
                 print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} {old_page.relative_to(LIVE)} is on the live site but its reviews are not current ({why}); this build removes it")
+    # Kemia (teacher 2026-12-28, scripts/kemia.py, docs/KEMIA_PLAN.md): the chemistry front page and the module pages KE1-KE7 from
+    # kemia/curriculum.json with the physics pages' template and parts; a chapter is linked once it is published and "tulossa"
+    # until then; a preview has the pages too. Another language has them once its courses.json has "_chemistry".
+    expected.extend(kemia.build(sys.modules[__name__], SITE, lang, ke_built, cards))
     pre = out.relative_to(SITE).as_posix() + "/" if out != SITE else ""
     expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built + pankki_built
                     + [f"{u}.html" for u, ls in unit_pub.items() if lang in ls and not only])
@@ -1994,7 +2155,7 @@ link_languages()
 i18n.set_lang(i18n.SOURCE)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
-SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js")
+SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js")
 _ver = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest()[:8] for f in SHARED if (SITE / f).is_file()}
 # Service worker (work queue 17a PR 1): site/sw.js at the root covers the language folders too. Its text carries the hash of the shared
 # files, so a new release is a new worker. FL_SW_KILL=1 publishes the self-removing worker instead (docs/audits/2026-11-15-kehitys-ilman-kirjautumista.md).
@@ -2036,12 +2197,14 @@ for _page in SITE.rglob("*.html"):
     if 'class="prior-link"' in _new or 'class="prior-row"' in _new:   # check 12: a prior-knowledge link must lead to a built page
         _new, _w, _e = needs.fix_links(_new, _page.parent)
         for _m in _w: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
+        for _m in _e: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
+        _e = needs.fatal_errors(_e, _page.stem, only)
         if _e: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
     if tablefit.EN_ONLY in _new and "\u00ad" in _new:   # 71.5: a unit written in English never carries Finnish soft hyphens, in any site language
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
     if _new != _old: _page.write_text(_new)
 if SITE.name == "site.tmp":                      # check the render, then swap it in; the old site comes back if the swap fails
-    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
+    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets + _kalvot
     broken = [n for n in expected if not (SITE / n).is_file() or (SITE / n).stat().st_size == 0]
     if broken or not (SITE / "vendor").is_dir(): sys.exit(f"build check failed, site/ left unchanged: missing or empty {broken or ['vendor/']}")
     old = ROOT / "site.old"

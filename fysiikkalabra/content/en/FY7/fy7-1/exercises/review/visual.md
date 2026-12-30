@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f08a4401ce1280bb
+CONTENT-HASH: 4fe4ffc3ee151323
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta (changed Formula/Kaava blocks, numbers/formulas): opened current full-size captures at 1280 px in the lesson folder review/shots: open-exercises-1280-2, open-exercises-L2-1280-8, open-exercises-L3-1280-5. Formula blocks render as aligned display blocks, with equals signs in one column, readable fractions and subscripts, no clipping or overflow, no red KaTeX; the card, the Conversions block and the following Substitution blocks keep their layout. Not every capture was opened; the unopened ones show the same component with other formulas.
-- Hash identical at start and end.
+- Delta: own 390 px renders of the current preview, solutions open: 1-11 (L2-02), 1-14 (L2-05), 1-15 (L2-06).
+- New values (53 µT, ratio 7.346, 75 µT) read consistently; chains aligned, table intact, nothing clipped, no KaTeX errors.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish (English) 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

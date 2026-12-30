@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 829f31cefa9fbbe4
+CONTENT-HASH: a8198f179090f88d
 
 ## Blocking
-None. Round 1 items fixed: fi-easy heading; en pot and spring sentences now grammatical (checked in en text)
+None.
 
 ## Polish
-- [Minor] Round 1 Polish items remain as noted in the earlier report; none blocks.
+None.
 
 ## Checked
-- Round 2 delta: grep of fi-easy text (heading "Onko järkevä?" without the stray period), en pot/spring lines. Not rendered (FY9 page not built). Hash at start and end the same.
+- Word diff of the answer sentences (fi, en, fi-easy): natural wording, LaTeX renders as written in source; generator diff (significant figures, tests, jousi ranges) changes numbers only. Source only: routine pages not screenshotted.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

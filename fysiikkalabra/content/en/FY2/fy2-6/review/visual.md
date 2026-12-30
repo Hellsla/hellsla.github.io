@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f4ddba5be7b08810
+CONTENT-HASH: 3a8a33da493135b4
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] ennuste-1 and tarkistus-1 at 1280 px — in the two-column option grid an opened feedback box makes its card taller than the neighbour, leaving an empty area under the neighbouring figure (e.g. the wind turbine card) — shared component, not per lesson; no layout check failed.
+- [Minor] figure "wind" legend (carried) — the surplus/shortfall swatches are paler than the areas they name — give the swatches the area fill and opacity.
 
 ## Checked
-- en: fy2-6-stage-ennusta-390 (ennuste-1, four option pictures: hydro, wind, nuclear, fossil), fy2-6-open-ennusta-1280 (feedback open), fy2-6-stage-tarkista-390-1 and fy2-6-open-tarkista-1280-1 (tarkistus-1: hydro, wind, solar, nuclear; solution and feedback open).
-- Pictures sit under their option text, nothing clipped or overlapping, captions legible, radio buttons and text readable at 390 px; picture-to-option pairing matches the text. Figures themselves approved by the teacher (B 360), judged for presentation only. The changed numbers (8784 h, 2,30 GW) are in solutions outside the captures; not typographically judged here beyond the diff reading.
+- Delta. Fresh captures (--lang en): contact-1 and -2; stage-selita-390-1 (flow figure), -4 (capacity factor), -5; open-exit-1280.
+- Own 390 px captures of the built page: data-viikko hints and solution principle with week chart. Wind options without ground colour are clean.
+- Grid paragraph seen in contact-2 (#23). No overflow or KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

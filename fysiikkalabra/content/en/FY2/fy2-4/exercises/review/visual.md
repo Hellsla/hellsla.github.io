@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 82eecf4a59175fb2
+CONTENT-HASH: 9313b045c23a4bc1
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] 4-19 solution heading "Reading the graph" refers to a table; "Reading the table".
-- [Minor] 4-19 expand button touches the end of the first text line (shared card).
+- [Minor] exercises/solutions.md:210 (card 4-22) — the two stacked fractions nearly touch on a phone — put the comparison $\dfrac{E_\text{p}}{E_\text{e}}$ on its own line.
+- [Minor] exercises/solutions.md:217 — "$6.0 \text{ litres}$" differs from the task's $6.0\,\textsf{l}$ (unchanged text) — use $6.0\,\textsf{l}$.
 
 ## Checked
-- review/shots contact-4, contact-5, contact-6 (every level 1-3 capture at 1280 px with solutions open, #41-#69); the figure tasks 4-18 and 4-21 (grid figure, English labels "electric motor", "kinetic energy", "heat (losses)", the lamp/motor tables of 4-14, 4-23); the figure's English aria-label in preview/en/fy2-4.html.
-- KaTeX renders, units upright with thin spaces, decimal point, \cdot, colon division, aligned chains, tables fit the cards, no clipping; capture #59 is only a 26 px tail.
-- Language: natural, consistent with the glossary (efficiency, useful energy, losses); instructions clear (situation, then question).
+- Delta: cards 4-1, 4-7, 4-9, 4-14, 4-22 with solutions open; new mistake hints.
+- Own 390 px captures of the built preview page, details opened; page script: no KaTeX errors, page overflow or leaked markup.
+- All number-task mistake hints of the page submitted; each shows its own text, no overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

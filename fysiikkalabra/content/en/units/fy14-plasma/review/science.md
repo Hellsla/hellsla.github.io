@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 828f14b73a8d0998
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: e562d46cd20bac8b
 
-1. Blocking: none
-2. Checked: Two boxes. (1) Quasi-neutral yet conducting: free ions and electrons can move and carry current; correct. (2) $\tau_\text{E} = 60\,\text{MJ} / 30\,\text{MW} = 2\,\text{s}$; recomputed, correct, follows directly from the definition just given. Units in LaTeX ($:$ as division is a notation choice, not blocking).
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
+
+- τ_E = 3·10^21/(1.0·10^20 · 15) s = 2.0 s; answer 2.0 with "s" is right.
+- Built page: 2.0, 2 s and 2000 ms are accepted.

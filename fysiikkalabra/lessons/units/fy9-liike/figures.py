@@ -197,7 +197,7 @@ def kartta(cols=1):
         (r"\text{kiihtyvyys nopeuskuvaajasta}", r"\to\ \text{kulmakerroin}", r"a = \Delta v/\Delta t", 124, _li_vt),
         (r"\text{matka nopeuskuvaajasta}", r"\to\ \text{kuvaajan alla}", r"\text{pinta-ala}", 84, _li_ala),
     ]
-    return K.rivit("fy9li-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{kuvaaja vai kaava? katso, mitä tiedät}", rows, cols)
+    return K.rivit("fy9li-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{kuvaaja vai kaava? katso, mitä tiedät}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. '

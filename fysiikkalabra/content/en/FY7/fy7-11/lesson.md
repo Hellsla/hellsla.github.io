@@ -23,7 +23,7 @@ Refractive indices of water at $20\,{}^\circ\text{C}$: M. Daimon and A. Masumura
 <figure class="unit-photo"><img src="pics/fy7/prism-dispersion.webp" alt="A vertical band of light on a grey wall, its colours changing from left to right from red through yellow and green to blue."><figcaption>White light that has passed through a prism, falling on a wall. The prism refracts violet and blue light more than red, so the colours spread out into a spectrum.</figcaption></figure>
 
 ```pysahdy
-White light arrives from air in crown glass. Which colour is slowed down more in the glass, red or violet, and why?
+White light enters crown glass from air. Which colour is slowed down more in the glass, red or violet, and why?
 ---
 Violet is slowed down more, because its refractive index ($1.5302$) is greater than that of red ($1.5143$).
 ```
@@ -84,7 +84,7 @@ The top is at a height of $42^\circ - 30^\circ = 12^\circ$, because the antisola
 Outside the primary bow a fainter **secondary bow** is sometimes seen. In it the light is reflected twice inside the droplet, and the order of the colours is reversed: red is on the inner edge at about $50^\circ$ and violet on the outer edge at about $54^\circ$ from the direction of the antisolar point. At each reflection some of the light escapes from the droplet, so the secondary bow is fainter. The sky between the arcs is darker, because the droplets of the primary bow light only the inside of the arc and those of the secondary bow only the outside.
 
 ## Formula: Law of refraction for different wavelengths
-When light arrives from air in a material, each wavelength is refracted according to its own refractive index:
+When light enters a material from air, each wavelength is refracted according to its own refractive index:
 ```latex
 \sin \alpha_1 = n(\lambda) \sin \alpha_2
 ```
@@ -176,7 +176,7 @@ In the droplet the ray turns by $\alpha - \beta$ at the point of entry, by $180^
 ```
 where $\alpha$ is the angle of incidence at the surface of the droplet, $\beta$ the angle of refraction, $\sin\alpha = n \sin\beta$, and $\theta$ is the angle at which the light is seen from the direction of the antisolar point. The graph shows that $\theta$ depends on the angle of incidence but does not exceed $42.3^\circ$ when $n = 1.3315$. Near the peak the curve is almost horizontal, so over a wide range of angles of incidence the rays leave in almost the same direction, and a bright arc is seen in that direction. The rest of the light leaves at smaller angles, so the sky inside the arc is brighter. For violet ($n = 1.3431$) the greatest angle is $40.6^\circ$.
 
-<svg data-fig="theta-graph" viewBox="0 0 600 350" role="img" aria-label="Graph to scale: a ray of red light (n = 1.332) leaves a water droplet at an angle theta from the direction of the antisolar point. The horizontal axis shows the angle of incidence alpha from 0 to 90 degrees and the vertical axis theta from 0 to 45 degrees. The curve rises from the origin, reaches its greatest value of 42.3 degrees when the angle of incidence is about 59.5 degrees, and then falls to about 15 degrees. Near the peak the curve is almost horizontal: over a wide range of angles of incidence the rays leave in almost the same direction." style="max-width:100%;font-size:24px">
+<svg data-fig="theta-graph" viewBox="0 0 600 350" role="img" aria-label="Graph to scale: a ray of red light (n = 1.3315) leaves a water droplet at an angle theta from the direction of the antisolar point. The horizontal axis shows the angle of incidence alpha from 0 to 90 degrees and the vertical axis theta from 0 to 45 degrees. The curve rises from the origin, reaches its greatest value of 42.3 degrees when the angle of incidence is about 59.5 degrees, and then falls to about 15 degrees. Near the peak the curve is almost horizontal: over a wide range of angles of incidence the rays leave in almost the same direction." style="max-width:100%;font-size:24px">
   <line x1="137.5" y1="290" x2="137.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="179" y1="290" x2="179" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="220.5" y1="290" x2="220.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -292,8 +292,8 @@ Many people think that a prism colours light or that the colours are created in 
 - The refractive index depends on wavelength. This is called dispersion. In water and glass violet has the greatest refractive index and red the smallest, so violet is refracted the most.
 - In a prism white light is refracted twice at slanted surfaces, and the colours separate into a spectrum. The angle of deviation is $\delta = \alpha_1 + \alpha_4 - A$, and violet is deviated the most.
 - In a rainbow light is refracted into a droplet, reflected from its back surface and refracted out. Red is seen at about $42^\circ$ and violet at about $40.6^\circ$ from the antisolar point, so red is on the outer edge.
-- A rainbow is seen when the sun is behind you and lower than $42^\circ$. In the secondary bow the light is reflected twice, and the colours are in the opposite order.
+- On level ground the primary rainbow is seen above the horizon when the sun is behind you and lower than $42^\circ$. In the secondary bow the light is reflected twice, and the colours are in the opposite order.
 
-<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: in a garden a lawn is being watered with a hose. A small rainbow is visible in the droplets of the water jet when the sun shines from behind the person watering." style="max-width:100%;font-size:24px">
+<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: in a garden a lawn is being watered with a hose. The person watering stands with their back to the viewer, and the sun shines from behind them. In front of them a small rainbow is visible in the droplets of the water jet." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-11-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
 </svg>

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 09de08280b31d094
+CONTENT-HASH: e622831803b46481
 
 ## Blocking
+(none)
 
 ## Polish
-- lessons/FY1/fy1-8/figures.py:271 (fy1-8/two-balls-ramp) — The task now says that, in the picture, the balls also differ in size. The figure's description names the material (a plastic ball and a steel ball) but not the size, so a reader who cannot see the picture misses one of the differences. Also, the figure draws the 200 g steel ball as the larger one (r 18 vs 14 px). A solid 200 g steel ball has a radius of about 1,8 cm, and a solid 50 g plastic ball about 2,3 cm, so the steel ball would be the smaller one. — Fix: add a size word to the description (for example "pienempi/suurempi"), or leave the drawing as it is: a hollow plastic ball is possible, and the task only says the balls differ.
+- solutions.md:177 (L3-04) — the field now accepts 4, but the answer gives only about 3,8 — add that 4 is also accepted, because the difference 0,04 s has one significant figure.
 
 ## Checked
-- The diff has three changes: the L2-05 task text, the L2-05 Vastaus, and one word in L3-03 ("mittauskerta" instead of "mittaustoisto").
-- L2-05 no longer claims "muuttaa vain massaa". The task and the figure now agree that the material and the size are not controlled, and the new question (name one uncontrolled variable) is answered in the Vastaus (size, material). The fairness argument is correct: a real difference could not be attributed to mass alone.
-- I recomputed L2-05 in my own script: means 3,12 s and 3,08 s, half-ranges 0,04 s, difference 0,04 s, 100 %; the intervals overlap. The answers.py value and the Järkevyys ("cannot be shown, not proof of no effect") are unchanged and right, as the guardrail requires.
-- L3-03: $(60-12)/(6\cdot 2{,}0) = 4{,}0$, unchanged. "Mittauskerta" (one run) is clearer than "toisto" for the 2,0 min unit, and the solution's $t_\text{toisto}$ is still consistent with it.
-- No other text in the exercise set still says that only the mass changes. L3-04, which builds on the same data, makes no fairness claim that contradicts this.
-- The hash was 09de08280b31d094 at the start and at the end.
+- Delta review of the Finnish diff: the tolerances of L2-07 and L3-04.
+- L2-07: tolerance 4 % accepts 0,288–0,312 m/s. My least-squares slope is 0,2995 m/s, and through the origin 0,3005 m/s; a line read by eye can give 0,29 or 0,31, so the width suits a graph reading. The inverse 3,3 stays outside.
+- L3-04: 0,15 : 0,04 = 3,75; tolerance 7 % accepts 3,49–4,01, so 3,8 and the one-figure 4 pass. The difference 0,04 s has one figure and the solution calls the ratio rough, so the width is justified.
+- L3-04: the inverted ratio 0,267 stays far outside.
+- answers.py still gives 0,3 and 3,75; answers, units, data and solutions are unchanged.
+- Hash the same at the start and the end.

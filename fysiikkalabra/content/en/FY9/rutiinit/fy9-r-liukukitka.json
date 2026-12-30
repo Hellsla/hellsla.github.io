@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Sliding friction on a level floor",
+ "variantit": {
+  "lk-f": {
+   "tilanne": {
+    "laatikko": "A box is pulled by a horizontal force along a level floor at a constant velocity. The box has a mass of ${{m}}\\,\\text{kg}$ and the coefficient of sliding friction is ${{mu}}$.",
+    "kelkka": "A sled is pulled by a horizontal force along level snow at a constant velocity. The sled has a mass of ${{m}}\\,\\text{kg}$ and the coefficient of sliding friction is ${{mu}}$."
+   },
+   "kysymys": "Calculate the magnitude of the sliding friction.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $\\mu={{mu}}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the sliding friction $F_\\mu$.",
+    "**Principle.** There is no vertical acceleration, so the normal force $N$ equals the weight $G=mg$.",
+    "**Formula.** $F_\\mu=\\mu N=\\mu mg$",
+    "**Conversions.** No conversions are needed.",
+    "**Substitution.** $F_\\mu={{mu}}\\cdot{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
+    "**Answer.** $F_\\mu={{a}}\\,\\text{N}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The friction is smaller than the weight, because $\\mu<1$."
+   ],
+   "kuva_alt": "A box on a level floor: the pulling force F forwards, sliding friction F mu backwards, the normal force N up and the weight G down."
+  },
+  "lk-m": {
+   "tilanne": {
+    "laatikko": "A box is pulled along a level floor at a constant velocity by a horizontal force of ${{F}}\\,\\text{N}$. The coefficient of sliding friction is ${{mu}}$.",
+    "kelkka": "A sled is pulled along level snow at a constant velocity by a horizontal force of ${{F}}\\,\\text{N}$. The coefficient of sliding friction is ${{mu}}$."
+   },
+   "kysymys": "Calculate the mass of the object.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $\\mu={{mu}}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the mass $m$.",
+    "**Principle.** The velocity is constant, so the pulling force and the sliding friction are equal.",
+    "**Formula.** $F=F_\\mu=\\mu mg\\;\\Rightarrow\\;m=\\dfrac{F}{\\mu g}$",
+    "**Conversions.** $\\text{N}=\\text{kg}\\cdot\\text{m/s}^{2}$, so the result is in kilograms.",
+    "**Substitution.** $m=\\dfrac{ {{F}}\\,\\text{N} }{ {{mu}}\\cdot{{g}}\\,\\text{m/s}^{2} }$",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Working backwards, $\\mu mg$ gives approximately the stated force."
+   ],
+   "kuva_alt": "A box on a level floor: the pulling force F forwards, sliding friction F mu backwards, the normal force N up and the weight G down."
+  },
+  "lk-veto": {
+   "tilanne": {
+    "laatikko": "A box is pulled along a level floor. Its mass is ${{m}}\\,\\text{kg}$, the coefficient of sliding friction is ${{mu}}$ and its acceleration is ${{k}}\\,\\text{m/s}^{2}$.",
+    "kelkka": "A sled is pulled along level snow. Its mass is ${{m}}\\,\\text{kg}$, the coefficient of sliding friction is ${{mu}}$ and its acceleration is ${{k}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the magnitude of the horizontal pulling force.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $\\mu={{mu}}$, $a={{k}}\\,\\text{m/s}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the pulling force $F$.",
+    "**Principle.** By Newton's second law the net horizontal force is $ma$. The net force is the pulling force minus the sliding friction.",
+    "**Formula.** $F-F_\\mu=ma\\;\\Rightarrow\\;F=\\mu mg+ma$",
+    "**Conversions.** No conversions are needed.",
+    "**Substitution.** $F={{mu}}\\cdot{{m}}\\cdot{{g}}\\,\\text{N}+{{m}}\\cdot{{k}}\\,\\text{N}$",
+    "**Answer.** $F={{a}}\\,\\text{N}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The pulling force is larger than the friction, because the object accelerates."
+   ],
+   "kuva_alt": "A box on a level floor: the pulling force F forwards, sliding friction F mu backwards, the normal force N up and the weight G down."
+  }
+ },
+ "virheet": {
+  "lk-f-ei-g": "Mass is not a force. The normal force is $N=mg$, so $g$ is missing.",
+  "lk-f-paino": "You calculated the weight. The friction is only $\\mu$ times the normal force: $F_\\mu=\\mu N$.",
+  "lk-m-ei-g": "$F/\\mu$ is a force, not a mass. Divide by $g$ as well.",
+  "lk-m-kertolasku": "The coefficient of friction is in the denominator: $m=F/(\\mu g)$.",
+  "lk-veto-ei-kiihtyvyytta": "You calculated only the friction. Accelerating needs an extra force $ma$.",
+  "lk-veto-ei-kitkaa": "You calculated only $ma$. The pulling force must also overcome the friction $\\mu mg$."
+ }
+}

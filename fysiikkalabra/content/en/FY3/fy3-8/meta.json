@@ -15,5 +15,10 @@
     "coefficient of volume expansion"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampoliike": "When the temperature rises, the thermal motion of particles gets stronger.",
+    "card:fy3-kelvinasteikko": "A change in temperature is the same in kelvins and in degrees Celsius.",
+    "card:fy1-tiheys": "Density is $\\rho = m/V$: the same mass in a larger volume is less dense."
+  }
 }

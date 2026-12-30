@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a6a1e38a7bcef212
+CONTENT-HASH: 67e16873ba693e0d
 
 ## Blocking
 
@@ -9,6 +9,6 @@ None.
 
 None.
 
-## Checked (delta, 2026-11-23)
+## Checked (delta, 2026-12-23)
 
-Diff since the earlier PASS (43e1c4e36cbb8f96): only the aria-label of the forces figure, now starting "Kaaviokuva, voimakuvio: ...". The description still gives a screen-reader user the same data (weights, directions, v and a) and discloses nothing beyond what the figure shows. No change to tasks, feedback, workload or phone usability. The earlier pedagogy findings stand.
+- Diff; "vaunun paikka, josta pysähtymismatka alkaa" matches x_0 in reading hint and table.

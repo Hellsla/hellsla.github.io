@@ -24,7 +24,7 @@ RELS = ("\\approx", "\\neq", "=", "<", ">", "\\le", "\\ge")
 ALIGN_FIT = 28       # visible characters an aligned block may have, even when aligning makes it wider than as written (equals signs aligned, teacher 2026-11-13; fy4-2 overflowed a 360 px phone at 33)
 HINT_LONG = 40      # a hint box is narrower than the text (its padding and left rule): a formula with a relation sign this long is shown as rows there too, not as one line that scrolls (fy9-lampo, 2026-11-28)
 LONG = 38            # raw LaTeX characters: a chain at least this long is shown as rows of its own
-DISPLAY_STEPS = ("Kaava", "Muunnokset", "Sijoitus", "Järkevyys", "Kuvaajan lukeminen",   # solutions.md labels
+DISPLAY_STEPS = ("Kaava", "Muunnokset", "Sijoitus", "Järkevyys", "Kuvaajan lukeminen", "Taulukon lukeminen",   # solutions.md labels
                  "Yksikkömuunnokset", "Tulos", "Kaava ratkaistuna")                          # worked example stages
 
 

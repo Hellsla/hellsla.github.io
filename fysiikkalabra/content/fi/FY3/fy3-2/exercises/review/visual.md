@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6142c4376e8e3b18
+CONTENT-HASH: 0d4d0604b2e4484c
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (Kaava step re-set as aligned rows, one quad continuation in fy3-2-L2-05). Captures in content/fi/FY3/fy3-2/review/shots; exercise captures at 1280 px only.
-- fy3-2-open-exercises-L2-1280-5 (the W_1…W_4 chain and the following task: rows aligned, nothing clipped), fy3-2-open-exercises-1280-4 (Sijoitus rows, Kaava start of 2-5).
-- Surrounding layout intact; boxed Vastaus and Järkevyys unaffected.
+- Delta: cards 2-20, 2-22, 2-23 at 390 px, solutions open; 2-23 also at 1280 px.
+- "punnus" consistent; new ≈ rows in the crane chain aligned, nothing clipped.
+- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

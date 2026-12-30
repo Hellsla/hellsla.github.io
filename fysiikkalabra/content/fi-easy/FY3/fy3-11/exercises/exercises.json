@@ -64,7 +64,7 @@
         },
         {
           "text": "Työ on janan ja tilavuusakselin väliin jäävän suorakulmion ala, koska korkeus on paine ja leveys tilavuuden muutos.",
-          "feedback": "Oikein: $W = p\\,\\Delta V$ on korkeuden $p$ ja leveyden $\\Delta V$ tulo. Siksi työ on suorakulmion pinta-ala. Yksikkö $\\text{Pa}\\cdot\\text{m}^3$ on joule.",
+          "feedback": "Oikein: $W_\\text{k} = p\\,\\Delta V$ on korkeuden $p$ ja leveyden $\\Delta V$ tulo. Siksi työ on suorakulmion pinta-ala. Yksikkö $\\text{Pa}\\cdot\\text{m}^3$ on joule.",
           "correct": true
         },
         {
@@ -426,7 +426,7 @@
     {
       "id": "fy3-11-L3-05",
       "level": 3,
-      "text": "Pystysuorassa sylinterissä on ilmaa. Kevyesti liikkuva mäntä sulkee sylinterin. Sylinterin poikkipinta-ala on $A = 200\\,\\text{cm}^2$. Mittausten mukaan ilman paine pysyy vakiona, $p = 125\\,\\text{kPa}$. Ilmaa lämmitetään sähkövastuksella, jonka teho on $260\\,\\text{W}$. Oletetaan, että kaikki vastuksen luovuttama energia siirtyy ilmaan lämpönä. Taulukossa on männän korkeus $h$ sylinterin pohjasta mitattuna lämmityksen aikana.\n\na) Laske ilmaan neljässä sekunnissa siirtynyt lämpö $Q$ ja ilman tekemä työ $W$. Käytä taulukon alku- ja loppuarvoa.\n\nb) Laske ilman sisäenergian muutos $\\Delta U$.\n\nc) Laske, kuinka suuri osa lämmöstä muuttui työksi. Perustele, miksi tällainen yksittäinen laajeneminen ei vielä ole lämpövoimakone.\n\nKirjoita vastauslaatikkoon kohdan b) tulos kilojouleina.",
+      "text": "Pystysuorassa sylinterissä on ilmaa. Kevyesti liikkuva mäntä sulkee sylinterin. Sylinterin poikkipinta-ala on $A = 200\\,\\text{cm}^2$. Mittausten mukaan ilman paine pysyy vakiona, $p = 125\\,\\text{kPa}$. Ilmaa lämmitetään sähkövastuksella, jonka teho on $260\\,\\text{W}$. Oletetaan, että kaikki vastuksen luovuttama energia siirtyy ilmaan lämpönä. Taulukossa on männän korkeus $h$ sylinterin pohjasta mitattuna lämmityksen aikana.\n\na) Laske ilmaan neljässä sekunnissa siirtynyt lämpö $Q$ ja ilman tekemä työ $W_\\text{k}$. Käytä taulukon alku- ja loppuarvoa.\n\nb) Laske ilman sisäenergian muutos $\\Delta U$.\n\nc) Laske, kuinka suuri osa lämmöstä muuttui työksi. Perustele, miksi tällainen yksittäinen laajeneminen ei vielä ole lämpövoimakone.\n\nKirjoita vastauslaatikkoon kohdan b) tulos kilojouleina.",
       "kind": [
         "data",
         "model"

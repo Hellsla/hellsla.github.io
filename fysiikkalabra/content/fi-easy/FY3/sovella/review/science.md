@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7930c68349d99fde
+CONTENT-HASH: 670327df0dfafa55
 
 ## Blocking
+None.
 
 ## Polish
+- tasks.json, s2 d: the answer `value` is still 0.031; 0.03152 rounds to 0.032, as the solution now says. It is not wrong for marking (10 % tolerance, 0.0279–0.0341, and no answer field is shown for so wide a tolerance), but 0.032 would make the two agree. The same in all three languages.
+- s3 c, tick 2 (as in the Finnish): the reason why gauge and absolute differences agree is not asked in the part. Accept the correct 150 bar difference, or ask for the reason.
 
 ## Checked
-- One script recomputed every number: s1 237 W (0,85 K/min), η 0,594, late slope 0,425 K/min, loss 118,7 W, 5-min check 229 W, mean slope 0,58 K/min, levelling ≈81 °C; s2 181 kPa → 117,0 °C, 0,127 kg, 3,15 %, 43 g, 73 l steam; s3 248,15 kPa, 10,32 cm³, 14,7 l, 725 l, 36,3 min, 89 min at the surface, 37 °C/6 °C volume ratio 1,11.
-- answers.py implements the same models; tasks.json keys agree; every part's points equal its criteria (15 + 15 + 15).
-- s3 a tolerance 0,03 (relative): the key 10,3 accepts answers.py 10,32 and the solution's two-figure answer 10 cm³ (|10 − 10,3| = 0,30 ≤ 0,309); not a long-check unit, so no field depends on it.
-- s3 d: the descent-time bullet now says the time at 15,0 m is shorter than calculated (air is used on the way down), with the whole dive possibly longer: correct direction. The temperature bullet (tank at water temperature, consumption at 37 °C → about 10 % longer) is consistent with c's stated assumption.
-- Models and their conditions stated in the tasks: total pressure under the valve (air expelled), potatoes already at cooker temperature, bubble at water temperature, lung air at body temperature, same temperature in tank and lungs.
-- Diving safety sentence in the guardrail wording; pressure cooker opened only after the pressure has dropped.
-- Rounding reasons right (graph readings two figures, 6,0 l and 4,0 cm³ two figures, 20 l/min two figures; 3 % one figure with the stated bias).
-- Hyväksytään myös: r at 117 °C, a-part read 116–118 °C carried into d; b's accepted range 220–250 W covers the 5–10 min secants (223–229 W).
-- Scope: FY3 only (Q = cmΔT, Q = rm, η, pV = nRT, p = p0 + ρgh); no FY4 physics. Data source notes honest (s1 model-generated, s2 table values).
-- Content hash at the start and at the end: 7930c68349d99fde.
+- Delta since the last PASS (6867d82480287705, which is the hash of the committed version): one line, solutions.md s2 d, Substitution, result 0.031 → 0.032. Diff read in full; tasks.json, answers.py and figures.py are unchanged.
+- Recomputed: 4190 · 17 / 2.26·10^6 = 0.03152, which rounds to 0.032. The new value is right and the old one was a rounding error. answers.py gives 0.0315.
+- What the line touches in s2 d still agrees: "about 3 %", the tick's 0.03, about 40 g (43 g), 2.4 mol and about 70 l of steam (74 l). With r = 2.21·10^6 J/kg the fraction is 0.0322, so "the results do not change" holds.
+- With 116–118 °C, which the solution accepts, the fraction is 0.030–0.033, inside the tolerance.
+- s2 a and c, the inputs of d, recomputed: 117.0 °C and 0.127 kg.
+- The other tasks are unchanged and were not reviewed again; the other Polish items are carried over from the previous report.

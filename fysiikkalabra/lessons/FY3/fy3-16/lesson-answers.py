@@ -12,5 +12,5 @@ a["tutki-loyly"] = r * 0.25 / (0.25 * (c_vesi * 90 + r)) * 100   # löyly 0,25 k
 a["siirto"] = 0.15 * (c_vesi * 80 + r) / 6000             # 0,15 kg löyly, 6,0 kW: t = 0,15 (335 200 + 2 260 000) / 6000 = 64,9 s -> 65 s
 a["siirto-virhe-ei-hoyrystysta"] = 0.15 * c_vesi * 80 / 6000   # 8,4 s: vaporization forgotten
 a["siirto-virhe-ei-lammitysta"] = 0.15 * r / 6000          # 56,5 s: warming 20 -> 100 °C forgotten
-a["check-2"] = (c_jaa * 0.60 * 10 + s * 0.60) / 1e3       # ice pack -10 °C -> water 0 °C: 12 600 + 200 400 = 213 000 J -> 210 kJ
+a["check-2"] = (c_jaa * 0.60 * 18 + s * 0.60) / 1e3       # ice pack -18 °C -> water 0 °C: 22 680 + 200 400 = 223 080 J -> 220 kJ (melting alone 200 kJ is over 5 % off)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

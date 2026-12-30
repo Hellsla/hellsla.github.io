@@ -1,0 +1,599 @@
+sivu	kieli	ikkuna	kuva_px	kuvan_osuus	sim_stick	pienin_teksti_px	ongelmat
+fy1-1	en	360×740	196	0.29	1	11.8	
+fy1-1	en	390×844	216	0.27	1	12.7	
+fy1-1	fi	360×740	196	0.29	1	13.2	
+fy1-1	fi	390×844	216	0.27	1	13.0	
+fy1-1	fi-easy	360×740	196	0.29	1	13.2	
+fy1-1	fi-easy	390×844	216	0.27	1	13.0	
+fy1-2	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{Gm}$")
+fy1-2	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{Gm}$")
+fy1-2	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{Gm}$")
+fy1-2	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{Gm}$")
+fy1-2	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{Gm}$")
+fy1-2	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{Gm}$")
+fy1-3	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$t_{1}$")
+fy1-3	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$t_{1}$")
+fy1-3	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$t_{1}$")
+fy1-3	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$t_{1}$")
+fy1-3	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$t_{1}$")
+fy1-3	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$t_{1}$")
+fy1-4	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$1$")
+fy1-4	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$1$")
+fy1-4	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$1$")
+fy1-4	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$1$")
+fy1-4	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$1$")
+fy1-4	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$1$")
+fy1-5	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-5	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-5	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-5	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-5	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-5	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-6	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-6	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-6	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-6	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-6	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy1-6	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy2-1	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$h_0 = 2{,}0\,\text{m}$")
+fy2-1	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$h_0 = 2{,}0\,\text{m}$")
+fy2-1	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$h_0 = 2{,}0\,\text{m}$")
+fy2-1	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$h_0 = 2{,}0\,\text{m}$")
+fy2-1	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$h_0 = 2{,}0\,\text{m}$")
+fy2-1	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$h_0 = 2{,}0\,\text{m}$")
+fy2-2	en	360×740	196	0.29	1	17.1	
+fy2-2	en	390×844	216	0.27	1	16.7	
+fy2-2	fi	360×740	196	0.29	1	17.1	
+fy2-2	fi	390×844	216	0.27	1	16.7	
+fy2-2	fi-easy	360×740	196	0.29	1	17.1	
+fy2-2	fi-easy	390×844	216	0.27	1	16.7	
+fy2-3	en	360×740	196	0.29	1	14.2	
+fy2-3	en	390×844	216	0.27	1	14.0	
+fy2-3	fi	360×740	196	0.29	1	14.2	
+fy2-3	fi	390×844	216	0.27	1	14.0	
+fy2-3	fi-easy	360×740	196	0.29	1	14.2	
+fy2-3	fi-easy	390×844	216	0.27	1	14.0	
+fy2-4	en	360×740	196	0.29	1	14.2	
+fy2-4	en	390×844	216	0.27	1	14.0	
+fy2-4	fi	360×740	196	0.29	1	14.2	
+fy2-4	fi	390×844	216	0.27	1	14.0	
+fy2-4	fi-easy	360×740	196	0.29	1	14.2	
+fy2-4	fi-easy	390×844	216	0.27	1	14.0	
+fy2-8	en	360×740	196	0.29	1	14.2	
+fy2-8	en	390×844	216	0.27	1	14.0	
+fy2-8	fi	360×740	196	0.29	1	14.2	
+fy2-8	fi	390×844	216	0.27	1	14.0	
+fy2-8	fi-easy	360×740	196	0.29	1	14.2	
+fy2-8	fi-easy	390×844	216	0.27	1	14.0	
+fy3-1	en	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$0$")
+fy3-1	en	390×844	216	0.27	1	10.0	M3: kuvan teksti 10.0 px ("$0$")
+fy3-1	fi	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$0$")
+fy3-1	fi	390×844	216	0.27	1	10.0	M3: kuvan teksti 10.0 px ("$0$")
+fy3-1	fi-easy	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$0$")
+fy3-1	fi-easy	390×844	216	0.27	1	10.0	M3: kuvan teksti 10.0 px ("$0$")
+fy3-2	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-2	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-2	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-2	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-2	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-2	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-3	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$600\,\text{K}$")
+fy3-3	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$600\,\text{K}$")
+fy3-3	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$600\,\text{K}$")
+fy3-3	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$600\,\text{K}$")
+fy3-3	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$600\,\text{K}$")
+fy3-3	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$600\,\text{K}$")
+fy3-4	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-4	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-4	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-4	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-4	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-4	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0\,\text{m}$")
+fy3-5	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-50$")
+fy3-5	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-50$")
+fy3-5	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-50$")
+fy3-5	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-50$")
+fy3-5	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-50$")
+fy3-5	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-50$")
+fy3-6	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$20$")
+fy3-6	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$20$")
+fy3-6	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$20$")
+fy3-6	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$20$")
+fy3-6	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$20$")
+fy3-6	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$20$")
+fy3-7	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-7	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-7	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-7	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-7	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-7	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-8	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-8	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-8	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-8	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-8	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-8	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$-20$")
+fy3-9	en	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$-50\,{}^\circ\text{C}$")
+fy3-9	en	390×844	216	0.27	1	10.0	M3: kuvan teksti 10.0 px ("$-50\,{}^\circ\text{C}$")
+fy3-9	fi	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$-50\,{}^\circ\text{C}$")
+fy3-9	fi	390×844	216	0.27	1	10.0	M3: kuvan teksti 10.0 px ("$-50\,{}^\circ\text{C}$")
+fy3-9	fi-easy	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$-50\,{}^\circ\text{C}$")
+fy3-9	fi-easy	390×844	216	0.27	1	10.0	M3: kuvan teksti 10.0 px ("$-50\,{}^\circ\text{C}$")
+fy3-10	en	360×740	196	0.29	1	10.8	M2: lukemarivi ja säädin eivät mahdu samaan näkymään kuvan alle (kokeen säädin: Number of particles $N = 100$) | M3: kuvan teksti 10.8 px ("$p$")
+fy3-10	en	390×844	216	0.27	1	10.8	M2: lukemarivi ja säädin eivät mahdu samaan näkymään kuvan alle (kokeen säädin: Number of particles $N = 100$) | M3: kuvan teksti 10.8 px ("$p$")
+fy3-10	fi	360×740	196	0.29	1	10.8	M2: lukemarivi ja säädin eivät mahdu samaan näkymään kuvan alle (kokeen säädin: Hiukkasmäärä $N = 100$) | M3: kuvan teksti 10.8 px ("$p$")
+fy3-10	fi	390×844	216	0.27	1	10.8	M2: lukemarivi ja säädin eivät mahdu samaan näkymään kuvan alle (kokeen säädin: Hiukkasmäärä $N = 100$) | M3: kuvan teksti 10.8 px ("$p$")
+fy3-10	fi-easy	360×740	196	0.29	1	10.8	M2: lukemarivi ja säädin eivät mahdu samaan näkymään kuvan alle (kokeen säädin: Hiukkasmäärä $N = 100$) | M3: kuvan teksti 10.8 px ("$p$")
+fy3-10	fi-easy	390×844	216	0.27	1	10.8	M2: lukemarivi ja säädin eivät mahdu samaan näkymään kuvan alle (kokeen säädin: Hiukkasmäärä $N = 100$) | M3: kuvan teksti 10.8 px ("$p$")
+fy3-11	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy3-11	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy3-11	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy3-11	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy3-11	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy3-11	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$0$")
+fy3-14	en	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$\text{releases}$")
+fy3-14	en	390×844	216	0.27	1	10.3	M3: kuvan teksti 10.3 px ("$\text{releases}$")
+fy3-14	fi	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$\text{luovuttaa}$")
+fy3-14	fi	390×844	216	0.27	1	10.3	M3: kuvan teksti 10.3 px ("$\text{luovuttaa}$")
+fy3-14	fi-easy	360×740	196	0.29	1	10.0	M3: kuvan teksti 10.0 px ("$\text{luovuttaa}$")
+fy3-14	fi-easy	390×844	216	0.27	1	10.3	M3: kuvan teksti 10.3 px ("$\text{luovuttaa}$")
+fy4-1	en	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$\text{A}$")
+fy4-1	en	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$\text{A}$")
+fy4-1	fi	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$\text{A}$")
+fy4-1	fi	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$\text{A}$")
+fy4-1	fi-easy	360×740	196	0.29	1	10.8	M3: kuvan teksti 10.8 px ("$\text{A}$")
+fy4-1	fi-easy	390×844	216	0.27	1	10.8	M3: kuvan teksti 10.8 px ("$\text{A}$")
+fy4-2	en	360×740	385	0.56	1	13.2	M1: kuva 385 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Time $t = 0.0\,\text{s}$)
+fy4-2	en	390×844	424	0.54	1	13.0	M1: kuva 424 px, 54 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Time $t = 0.0\,\text{s}$)
+fy4-2	fi	360×740	385	0.56	1	13.2	M1: kuva 385 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Hetki $t = 0{,}0\,\text{s}$)
+fy4-2	fi	390×844	424	0.54	1	13.0	M1: kuva 424 px, 54 % ikkunasta vaihepalkin alla
+fy4-2	fi-easy	360×740	385	0.56	1	13.2	M1: kuva 385 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Hetki $t = 0{,}0\,\text{s}$)
+fy4-2	fi-easy	390×844	424	0.54	1	13.0	M1: kuva 424 px, 54 % ikkunasta vaihepalkin alla
+fy4-3	en	360×740	363	0.53	1	14.2	M1: kuva 363 px, 53 % ikkunasta vaihepalkin alla
+fy4-3	en	390×844	400	0.51	1	14.0	M1: kuva 400 px, 51 % ikkunasta vaihepalkin alla
+fy4-3	fi	360×740	363	0.53	1	14.2	M1: kuva 363 px, 53 % ikkunasta vaihepalkin alla
+fy4-3	fi	390×844	400	0.51	1	14.0	M1: kuva 400 px, 51 % ikkunasta vaihepalkin alla
+fy4-3	fi-easy	360×740	363	0.53	1	14.2	M1: kuva 363 px, 53 % ikkunasta vaihepalkin alla
+fy4-3	fi-easy	390×844	400	0.51	1	14.0	M1: kuva 400 px, 51 % ikkunasta vaihepalkin alla
+fy4-4	en	360×740	391	0.57	1	14.2	M1: kuva 391 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pulling force $F = 1.0\,\text{ +2)
+fy4-4	en	390×844	431	0.55	1	14.0	M1: kuva 431 px, 55 % ikkunasta vaihepalkin alla
+fy4-4	fi	360×740	391	0.57	1	14.2	M1: kuva 391 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vetävä voima $F = 1{,}0\,\text +2)
+fy4-4	fi	390×844	431	0.55	1	14.0	M1: kuva 431 px, 55 % ikkunasta vaihepalkin alla
+fy4-4	fi-easy	360×740	391	0.57	1	14.2	M1: kuva 391 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vetävä voima $F = 1{,}0\,\text +2)
+fy4-4	fi-easy	390×844	431	0.55	1	14.0	M1: kuva 431 px, 55 % ikkunasta vaihepalkin alla
+fy4-5	en	360×740	196	0.29	1	14.2	
+fy4-5	en	390×844	216	0.27	1	14.0	
+fy4-5	fi	360×740	196	0.29	1	14.2	
+fy4-5	fi	390×844	216	0.27	1	14.0	
+fy4-5	fi-easy	360×740	196	0.29	1	14.2	
+fy4-5	fi-easy	390×844	216	0.27	1	14.0	
+fy4-6	en	360×740	431	0.63	1	14.2	M1: kuva 431 px, 63 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Angle $\alpha = 10^\circ$ +1)
+fy4-6	en	390×844	475	0.60	1	14.0	M1: kuva 475 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Angle $\alpha = 10^\circ$ +1)
+fy4-6	fi	360×740	431	0.63	1	14.2	M1: kuva 431 px, 63 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kulma $\alpha = 10^\circ$ +1)
+fy4-6	fi	390×844	475	0.60	1	14.0	M1: kuva 475 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kulma $\alpha = 10^\circ$ +1)
+fy4-6	fi-easy	360×740	431	0.63	1	14.2	M1: kuva 431 px, 63 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kulma $\alpha = 10^\circ$ +1)
+fy4-6	fi-easy	390×844	475	0.60	1	14.0	M1: kuva 475 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kulma $\alpha = 10^\circ$ +1)
+fy4-7	en	360×740	250	0.37	1	12.8	
+fy4-7	en	390×844	275	0.35	1	12.6	
+fy4-7	fi	360×740	250	0.37	1	12.8	
+fy4-7	fi	390×844	275	0.35	1	12.6	
+fy4-7	fi-easy	360×740	250	0.37	1	12.8	
+fy4-7	fi-easy	390×844	275	0.35	1	12.6	
+fy4-8	en	360×740	338	0.50	1	14.2	M1: kuva 338 px, 50 % ikkunasta vaihepalkin alla
+fy4-8	en	390×844	373	0.47	1	14.0	M1: kuva 373 px, 47 % ikkunasta vaihepalkin alla
+fy4-8	fi	360×740	338	0.50	1	14.2	M1: kuva 338 px, 50 % ikkunasta vaihepalkin alla
+fy4-8	fi	390×844	373	0.47	1	14.0	M1: kuva 373 px, 47 % ikkunasta vaihepalkin alla
+fy4-8	fi-easy	360×740	338	0.50	1	14.2	M1: kuva 338 px, 50 % ikkunasta vaihepalkin alla
+fy4-8	fi-easy	390×844	373	0.47	1	14.0	M1: kuva 373 px, 47 % ikkunasta vaihepalkin alla
+fy4-9	en	360×740	328	0.48	1	14.2	M1: kuva 328 px, 48 % ikkunasta vaihepalkin alla
+fy4-9	en	390×844	362	0.46	1	14.0	M1: kuva 362 px, 46 % ikkunasta vaihepalkin alla
+fy4-9	fi	360×740	328	0.48	1	14.2	M1: kuva 328 px, 48 % ikkunasta vaihepalkin alla
+fy4-9	fi	390×844	362	0.46	1	14.0	M1: kuva 362 px, 46 % ikkunasta vaihepalkin alla
+fy4-9	fi-easy	360×740	328	0.48	1	14.2	M1: kuva 328 px, 48 % ikkunasta vaihepalkin alla
+fy4-9	fi-easy	390×844	362	0.46	1	14.0	M1: kuva 362 px, 46 % ikkunasta vaihepalkin alla
+fy4-10	en	360×740	407	0.60	1	14.2	M1: kuva 407 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mass of cart 20.20 kg0.40 kg0.)
+fy4-10	en	390×844	448	0.57	1	14.0	M1: kuva 448 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mass of cart 20.20 kg0.40 kg0.)
+fy4-10	fi	360×740	407	0.60	1	14.2	M1: kuva 407 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vaunun 2 massa0,20 kg0,40 kg0,)
+fy4-10	fi	390×844	448	0.57	1	14.0	M1: kuva 448 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vaunun 2 massa0,20 kg0,40 kg0,)
+fy4-10	fi-easy	360×740	407	0.60	1	14.2	M1: kuva 407 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vaunun 2 massa0,20 kg0,40 kg0,)
+fy4-10	fi-easy	390×844	448	0.57	1	14.0	M1: kuva 448 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vaunun 2 massa0,20 kg0,40 kg0,)
+fy4-11	en	360×740	383	0.56	1	16.2	M1: kuva 383 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Driving speed30 km/h40 km/h50  +1)
+fy4-11	en	390×844	384	0.49	1	16.2	M1: kuva 384 px, 49 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Driving speed30 km/h40 km/h50  +1)
+fy4-11	fi	360×740	383	0.56	1	16.2	M1: kuva 383 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ajonopeus30 km/h40 km/h50 km/h +1)
+fy4-11	fi	390×844	384	0.49	1	16.2	M1: kuva 384 px, 49 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ajonopeus30 km/h40 km/h50 km/h +1)
+fy4-11	fi-easy	360×740	383	0.56	1	16.2	M1: kuva 383 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Auton nopeus30 km/h40 km/h50 k +1)
+fy4-11	fi-easy	390×844	384	0.49	1	16.2	M1: kuva 384 px, 49 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Auton nopeus30 km/h40 km/h50 k +1)
+fy4-12	en	360×740	282	0.41	1	14.2	
+fy4-12	en	390×844	311	0.40	1	14.0	
+fy4-12	fi	360×740	282	0.41	1	14.2	
+fy4-12	fi	390×844	311	0.40	1	14.0	
+fy4-12	fi-easy	360×740	282	0.41	1	14.2	
+fy4-12	fi-easy	390×844	311	0.40	1	14.0	
+fy4-13	en	360×740	657	0.96	1	14.2	M1: kuva 657 px, 96 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mass $m_1$0.30 kg0.50 kg1.0 kg)
+fy4-13	en	390×844	724	0.92	1	14.0	M1: kuva 724 px, 92 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mass $m_1$0.30 kg0.50 kg1.0 kg)
+fy4-13	fi	360×740	657	0.96	1	14.2	M1: kuva 657 px, 96 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Massa $m_1$0,30 kg0,50 kg1,0 k)
+fy4-13	fi	390×844	724	0.92	1	14.0	M1: kuva 724 px, 92 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Massa $m_1$0,30 kg0,50 kg1,0 k)
+fy4-13	fi-easy	360×740	657	0.96	1	14.2	M1: kuva 657 px, 96 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Massa $m_1$0,30 kg0,50 kg1,0 k)
+fy4-13	fi-easy	390×844	724	0.92	1	14.0	M1: kuva 724 px, 92 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Massa $m_1$0,30 kg0,50 kg1,0 k)
+fy4-14	en	360×740	456	0.67	1	16.2	M1: kuva 456 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mass with equipment60 kg80 kg1 +2)
+fy4-14	en	390×844	502	0.64	1	16.2	M1: kuva 502 px, 64 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mass with equipment60 kg80 kg1 +2)
+fy4-14	fi	360×740	456	0.67	1	16.2	M1: kuva 456 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Massa varusteineen60 kg80 kg10 +2)
+fy4-14	fi	390×844	502	0.64	1	16.2	M1: kuva 502 px, 64 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Massa varusteineen60 kg80 kg10 +2)
+fy4-14	fi-easy	360×740	456	0.67	1	16.2	M1: kuva 456 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Hyppääjän massa varusteineen60 +2)
+fy4-14	fi-easy	390×844	502	0.64	1	16.2	M1: kuva 502 px, 64 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Hyppääjän massa varusteineen60 +2)
+fy4-17	en	360×740	353	0.52	1	16.2	M1: kuva 353 px, 52 % ikkunasta vaihepalkin alla
+fy4-17	en	390×844	389	0.49	1	16.2	M1: kuva 389 px, 49 % ikkunasta vaihepalkin alla
+fy4-17	fi	360×740	353	0.52	1	16.2	M1: kuva 353 px, 52 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kappaleen ainemäntykoivujääalu +2)
+fy4-17	fi	390×844	389	0.49	1	16.2	M1: kuva 389 px, 49 % ikkunasta vaihepalkin alla
+fy4-17	fi-easy	360×740	353	0.52	1	16.2	M1: kuva 353 px, 52 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kappaleen ainemäntykoivujääalu +2)
+fy4-17	fi-easy	390×844	389	0.49	1	16.2	M1: kuva 389 px, 49 % ikkunasta vaihepalkin alla
+fy5-1	en	360×740	309	0.45	1	14.2	M1: kuva 309 px, 45 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Point of application $d = 0.30 +1)
+fy5-1	en	390×844	340	0.43	1	14.0	
+fy5-1	fi	360×740	309	0.45	1	14.2	M1: kuva 309 px, 45 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Otekohta $d = 0{,}30\,\text{m} +1)
+fy5-1	fi	390×844	340	0.43	1	14.0	
+fy5-1	fi-easy	360×740	309	0.45	1	14.2	M1: kuva 309 px, 45 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Otekohta $d = 0{,}30\,\text{m} +1)
+fy5-1	fi-easy	390×844	340	0.43	1	14.0	
+fy5-2	en	360×740	304	0.45	1	14.2	
+fy5-2	en	390×844	335	0.43	1	14.0	
+fy5-2	fi	360×740	304	0.45	1	14.2	
+fy5-2	fi	390×844	335	0.43	1	14.0	
+fy5-2	fi-easy	360×740	304	0.45	1	14.2	
+fy5-2	fi-easy	390×844	335	0.43	1	14.0	
+fy5-3	en	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Radius $r = 2.0\,\text{m}$ +1)
+fy5-3	en	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Radius $r = 2.0\,\text{m}$ +1)
+fy5-3	fi	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säde $r = 2{,}0\,\text{m}$ +1)
+fy5-3	fi	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säde $r = 2{,}0\,\text{m}$ +1)
+fy5-3	fi-easy	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säde $r = 2{,}0\,\text{m}$ +1)
+fy5-3	fi-easy	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säde $r = 2{,}0\,\text{m}$ +1)
+fy5-4	en	360×740	387	0.57	1	15.2	M1: kuva 387 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Speed $v = 15\,\text{m/s}$ ($5 +1)
+fy5-4	en	390×844	427	0.54	1	15.1	M1: kuva 427 px, 54 % ikkunasta vaihepalkin alla
+fy5-4	fi	360×740	387	0.57	1	15.2	M1: kuva 387 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ratanopeus $v = 15\,\text{m/s} +1)
+fy5-4	fi	390×844	427	0.54	1	15.1	M1: kuva 427 px, 54 % ikkunasta vaihepalkin alla
+fy5-4	fi-easy	360×740	387	0.57	1	15.2	M1: kuva 387 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ratanopeus $v = 15\,\text{m/s} +1)
+fy5-4	fi-easy	390×844	427	0.54	1	15.1	M1: kuva 427 px, 54 % ikkunasta vaihepalkin alla
+fy5-5	en	360×740	343	0.50	1	15.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla
+fy5-5	en	390×844	378	0.48	1	15.1	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-5	fi	360×740	343	0.50	1	15.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla
+fy5-5	fi	390×844	378	0.48	1	15.1	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-5	fi-easy	360×740	343	0.50	1	15.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla
+fy5-5	fi-easy	390×844	378	0.48	1	15.1	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-6	en	360×740	343	0.50	1	13.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla
+fy5-6	en	390×844	378	0.48	1	13.0	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-6	fi	360×740	343	0.50	1	13.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla
+fy5-6	fi	390×844	378	0.48	1	13.0	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-6	fi-easy	360×740	343	0.50	1	13.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla
+fy5-6	fi-easy	390×844	378	0.48	1	13.0	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-7	en	360×740	480	0.70	1	14.2	M1: kuva 480 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Model amplitude $A = 2.0\,\tex +1)
+fy5-7	en	390×844	529	0.67	1	14.0	M1: kuva 529 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Model amplitude $A = 2.0\,\tex +1)
+fy5-7	fi	360×740	480	0.70	1	14.2	M1: kuva 480 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mallin amplitudi $A = 2{,}0\,\ +1)
+fy5-7	fi	390×844	529	0.67	1	14.0	M1: kuva 529 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mallin amplitudi $A = 2{,}0\,\ +1)
+fy5-7	fi-easy	360×740	480	0.70	1	14.2	M1: kuva 480 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mallin amplitudi $A = 2{,}0\,\ +1)
+fy5-7	fi-easy	390×844	529	0.67	1	14.0	M1: kuva 529 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mallin amplitudi $A = 2{,}0\,\ +1)
+fy5-8	en	360×740	284	0.42	1	15.2	
+fy5-8	en	390×844	313	0.40	1	15.1	
+fy5-8	fi	360×740	284	0.42	1	15.2	
+fy5-8	fi	390×844	313	0.40	1	15.1	
+fy5-8	fi-easy	360×740	284	0.42	1	15.2	
+fy5-8	fi-easy	390×844	313	0.40	1	15.1	
+fy5-9	en	360×740	475	0.70	1	15.2	M1: kuva 475 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Amplitude $A = 0.10\,\text{m}$ +1)
+fy5-9	en	390×844	524	0.67	1	15.1	M1: kuva 524 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Amplitude $A = 0.10\,\text{m}$ +1)
+fy5-9	fi	360×740	475	0.70	1	15.2	M1: kuva 475 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Amplitudi $A = 0{,}10\,\text{m +1)
+fy5-9	fi	390×844	524	0.67	1	15.1	M1: kuva 524 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Amplitudi $A = 0{,}10\,\text{m +1)
+fy5-9	fi-easy	360×740	475	0.70	1	15.2	M1: kuva 475 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Amplitudi $A = 0{,}10\,\text{m +1)
+fy5-9	fi-easy	390×844	524	0.67	1	15.1	M1: kuva 524 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Amplitudi $A = 0{,}10\,\text{m +1)
+fy5-10	en	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla
+fy5-10	en	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla
+fy5-10	fi	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla
+fy5-10	fi	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla
+fy5-10	fi-easy	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla
+fy5-10	fi-easy	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla
+fy5-11	en	360×740	196	0.29	1	14.2	
+fy5-11	en	390×844	216	0.27	1	14.0	
+fy5-11	fi	360×740	196	0.29	1	14.2	
+fy5-11	fi	390×844	216	0.27	1	14.0	
+fy5-11	fi-easy	360×740	196	0.29	1	14.2	
+fy5-11	fi-easy	390×844	216	0.27	1	14.0	
+fy5-12	en	360×740	387	0.57	1	14.2	M1: kuva 387 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Point P at $x = 0.0\,\text{cm} +1)
+fy5-12	en	390×844	427	0.54	1	14.0	M1: kuva 427 px, 54 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Point P at $x = 0.0\,\text{cm} +1)
+fy5-12	fi	360×740	387	0.57	1	14.2	M1: kuva 387 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pisteen P paikka $x = 0{,}0\,\ +1)
+fy5-12	fi	390×844	427	0.54	1	14.0	M1: kuva 427 px, 54 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pisteen P paikka $x = 0{,}0\,\ +1)
+fy5-12	fi-easy	360×740	387	0.57	1	14.2	M1: kuva 387 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pisteen P paikka $x = 0{,}0\,\ +1)
+fy5-12	fi-easy	390×844	427	0.54	1	14.0	M1: kuva 427 px, 54 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pisteen P paikka $x = 0{,}0\,\ +1)
+fy5-13	en	360×740	343	0.50	1	14.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Frequency $f = 50\,\text{Hz}$)
+fy5-13	en	390×844	378	0.48	1	14.0	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-13	fi	360×740	343	0.50	1	14.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Taajuus $f = 50\,\text{Hz}$)
+fy5-13	fi	390×844	378	0.48	1	14.0	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-13	fi-easy	360×740	343	0.50	1	14.2	M1: kuva 343 px, 50 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Taajuus $f = 50\,\text{Hz}$)
+fy5-13	fi-easy	390×844	378	0.48	1	14.0	M1: kuva 378 px, 48 % ikkunasta vaihepalkin alla
+fy5-14	en	360×740	294	0.43	1	14.2	
+fy5-14	en	390×844	324	0.41	1	14.0	
+fy5-14	fi	360×740	294	0.43	1	14.2	
+fy5-14	fi	390×844	324	0.41	1	14.0	
+fy5-14	fi-easy	360×740	294	0.43	1	14.2	
+fy5-14	fi-easy	390×844	324	0.41	1	14.0	
+fy5-15	en	360×740	353	0.52	1	14.2	M1: kuva 353 px, 52 % ikkunasta vaihepalkin alla
+fy5-15	en	390×844	389	0.49	1	14.0	M1: kuva 389 px, 49 % ikkunasta vaihepalkin alla
+fy5-15	fi	360×740	353	0.52	1	14.2	M1: kuva 353 px, 52 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Etäisyys $r = 2{,}0\,\text{m}$ +1)
+fy5-15	fi	390×844	389	0.49	1	14.0	M1: kuva 389 px, 49 % ikkunasta vaihepalkin alla
+fy5-15	fi-easy	360×740	353	0.52	1	14.2	M1: kuva 353 px, 52 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Etäisyys $r = 2{,}0\,\text{m}$ +1)
+fy5-15	fi-easy	390×844	389	0.49	1	14.0	M1: kuva 389 px, 49 % ikkunasta vaihepalkin alla
+fy6-1	en	360×740	196	0.29	1	14.2	
+fy6-1	en	390×844	216	0.27	1	14.0	
+fy6-1	fi	360×740	196	0.29	1	14.2	
+fy6-1	fi	390×844	216	0.27	1	14.0	
+fy6-1	fi-easy	360×740	196	0.29	1	14.2	
+fy6-1	fi-easy	390×844	216	0.27	1	14.0	
+fy6-2	en	360×740	392	0.57	1	14.2	M1: kuva 392 px, 57 % ikkunasta vaihepalkin alla
+fy6-2	en	390×844	432	0.55	1	14.0	M1: kuva 432 px, 55 % ikkunasta vaihepalkin alla
+fy6-2	fi	360×740	392	0.57	1	14.2	M1: kuva 392 px, 57 % ikkunasta vaihepalkin alla
+fy6-2	fi	390×844	432	0.55	1	14.0	M1: kuva 432 px, 55 % ikkunasta vaihepalkin alla
+fy6-2	fi-easy	360×740	392	0.57	1	14.2	M1: kuva 392 px, 57 % ikkunasta vaihepalkin alla
+fy6-2	fi-easy	390×844	432	0.55	1	14.0	M1: kuva 432 px, 55 % ikkunasta vaihepalkin alla
+fy6-3	en	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Voltage $U = 1.5\,\text{V}$ +2)
+fy6-3	en	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Voltage $U = 1.5\,\text{V}$ +2)
+fy6-3	fi	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Jännite $U = 1{,}5\,\text{V}$ +2)
+fy6-3	fi	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Jännite $U = 1{,}5\,\text{V}$ +2)
+fy6-3	fi-easy	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Jännite $U = 1{,}5\,\text{V}$ +2)
+fy6-3	fi-easy	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Jännite $U = 1{,}5\,\text{V}$ +2)
+fy6-4	en	360×740	294	0.43	1	14.2	
+fy6-4	en	390×844	324	0.41	1	14.0	
+fy6-4	fi	360×740	294	0.43	1	14.2	
+fy6-4	fi	390×844	324	0.41	1	14.0	
+fy6-4	fi-easy	360×740	294	0.43	1	14.2	
+fy6-4	fi-easy	390×844	324	0.41	1	14.0	
+fy6-5	en	360×740	473	0.69	1	14.2	M1: kuva 473 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Resistor $R_3 = 60\,\Omega$ +2)
+fy6-5	en	390×844	522	0.66	1	14.0	M1: kuva 522 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Resistor $R_3 = 60\,\Omega$ +2)
+fy6-5	fi	360×740	473	0.69	1	14.2	M1: kuva 473 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_3 = 60\,\Omega$ +2)
+fy6-5	fi	390×844	522	0.66	1	14.0	M1: kuva 522 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_3 = 60\,\Omega$ +2)
+fy6-5	fi-easy	360×740	473	0.69	1	14.2	M1: kuva 473 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_3 = 60\,\Omega$ +2)
+fy6-5	fi-easy	390×844	522	0.66	1	14.0	M1: kuva 522 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_3 = 60\,\Omega$ +2)
+fy6-6	en	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Resistor $R_2 = 8\,\Omega$)
+fy6-6	en	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Resistor $R_2 = 8\,\Omega$)
+fy6-6	fi	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_2 = 8\,\Omega$)
+fy6-6	fi	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_2 = 8\,\Omega$)
+fy6-6	fi-easy	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_2 = 8\,\Omega$)
+fy6-6	fi-easy	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Vastus $R_2 = 8\,\Omega$)
+fy6-8	en	360×740	510	0.75	1	14.2	M1: kuva 510 px, 75 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Load resistor $R = 2.0\,\Omega +1)
+fy6-8	en	390×844	562	0.71	1	14.0	M1: kuva 562 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Load resistor $R = 2.0\,\Omega +1)
+fy6-8	fi	360×740	510	0.75	1	14.2	M1: kuva 510 px, 75 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kuormitusvastus $R = 2{,}0\,\O +1)
+fy6-8	fi	390×844	562	0.71	1	14.0	M1: kuva 562 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kuormitusvastus $R = 2{,}0\,\O +1)
+fy6-8	fi-easy	360×740	510	0.75	1	14.2	M1: kuva 510 px, 75 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kuormitusvastus $R = 2{,}0\,\O +1)
+fy6-8	fi-easy	390×844	562	0.71	1	14.0	M1: kuva 562 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kuormitusvastus $R = 2{,}0\,\O +1)
+fy6-9	en	360×740	529	0.78	1	14.2	M1: kuva 529 px, 78 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Duration of charging $t = 0.0\ +1)
+fy6-9	en	390×844	583	0.74	1	14.0	M1: kuva 583 px, 74 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Duration of charging $t = 0.0\ +1)
+fy6-9	fi	360×740	529	0.78	1	14.2	M1: kuva 529 px, 78 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Latauksen kesto $t = 0{,}0\,\t +1)
+fy6-9	fi	390×844	583	0.74	1	14.0	M1: kuva 583 px, 74 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Latauksen kesto $t = 0{,}0\,\t +1)
+fy6-9	fi-easy	360×740	529	0.78	1	14.2	M1: kuva 529 px, 78 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Latauksen kesto $t = 0{,}0\,\t +1)
+fy6-9	fi-easy	390×844	583	0.74	1	14.0	M1: kuva 583 px, 74 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Latauksen kesto $t = 0{,}0\,\t +1)
+fy6-10	en	360×740	402	0.59	1	14.2	M1: kuva 402 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Distance $r = 6.0\,\text{cm}$ +1)
+fy6-10	en	390×844	443	0.56	1	14.0	M1: kuva 443 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Distance $r = 6.0\,\text{cm}$ +1)
+fy6-10	fi	360×740	402	0.59	1	14.2	M1: kuva 402 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Etäisyys $r = 6{,}0\,\text{cm} +1)
+fy6-10	fi	390×844	443	0.56	1	14.0	M1: kuva 443 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Etäisyys $r = 6{,}0\,\text{cm} +1)
+fy6-10	fi-easy	360×740	402	0.59	1	14.2	M1: kuva 402 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Etäisyys $r = 6{,}0\,\text{cm} +1)
+fy6-10	fi-easy	390×844	443	0.56	1	14.0	M1: kuva 443 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Etäisyys $r = 6{,}0\,\text{cm} +1)
+fy6-11	en	360×740	196	0.29	1	14.2	
+fy6-11	en	390×844	216	0.27	1	14.0	
+fy6-11	fi	360×740	196	0.29	1	14.2	
+fy6-11	fi	390×844	216	0.27	1	14.0	
+fy6-11	fi-easy	360×740	196	0.29	1	14.2	
+fy6-11	fi-easy	390×844	216	0.27	1	14.0	
+fy6-12	en	360×740	475	0.70	1	14.2	M1: kuva 475 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Plate separation $d = 5.0\,\te +1)
+fy6-12	en	390×844	524	0.67	1	14.0	M1: kuva 524 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Plate separation $d = 5.0\,\te +1)
+fy6-12	fi	360×740	475	0.70	1	14.2	M1: kuva 475 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Levyjen väli $d = 5{,}0\,\text +1)
+fy6-12	fi	390×844	524	0.67	1	14.0	M1: kuva 524 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Levyjen väli $d = 5{,}0\,\text +1)
+fy6-12	fi-easy	360×740	475	0.70	1	14.2	M1: kuva 475 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Levyjen väli $d = 5{,}0\,\text +1)
+fy6-12	fi-easy	390×844	524	0.67	1	14.0	M1: kuva 524 px, 67 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Levyjen väli $d = 5{,}0\,\text +1)
+fy6-13	en	360×740	510	0.75	1	14.2	M1: kuva 510 px, 75 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Voltage of the source $U_0 = 1 +2)
+fy6-13	en	390×844	562	0.71	1	14.0	M1: kuva 562 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Voltage of the source $U_0 = 1 +2)
+fy6-13	fi	360×740	510	0.75	1	14.2	M1: kuva 510 px, 75 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U_0 = 1{,}0\, +2)
+fy6-13	fi	390×844	562	0.71	1	14.0	M1: kuva 562 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U_0 = 1{,}0\, +2)
+fy6-13	fi-easy	360×740	510	0.75	1	14.2	M1: kuva 510 px, 75 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U_0 = 1{,}0\, +2)
+fy6-13	fi-easy	390×844	562	0.71	1	14.0	M1: kuva 562 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U_0 = 1{,}0\, +2)
+fy6-14	en	360×740	539	0.79	1	14.2	M1: kuva 539 px, 79 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Voltage of the source $U = 5.0 +2)
+fy6-14	en	390×844	594	0.76	1	14.0	M1: kuva 594 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Voltage of the source $U = 5.0 +2)
+fy6-14	fi	360×740	539	0.79	1	14.2	M1: kuva 539 px, 79 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U = 5{,}0\,\t +2)
+fy6-14	fi	390×844	594	0.76	1	14.0	M1: kuva 594 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U = 5{,}0\,\t +2)
+fy6-14	fi-easy	360×740	539	0.79	1	14.2	M1: kuva 539 px, 79 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U = 5{,}0\,\t +2)
+fy6-14	fi-easy	390×844	594	0.76	1	14.0	M1: kuva 594 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Lähteen jännite $U = 5{,}0\,\t +2)
+fy7-1	en	360×740	196	0.29	1	13.2	
+fy7-1	en	390×844	216	0.27	1	13.0	
+fy7-1	fi	360×740	196	0.29	1	13.2	
+fy7-1	fi	390×844	216	0.27	1	13.0	
+fy7-1	fi-easy	360×740	196	0.29	1	13.2	
+fy7-1	fi-easy	390×844	216	0.27	1	13.0	
+fy7-2	en	360×740	196	0.29	1	13.2	
+fy7-2	en	390×844	216	0.27	1	13.0	
+fy7-2	fi	360×740	196	0.29	1	13.2	
+fy7-2	fi	390×844	216	0.27	1	13.0	
+fy7-2	fi-easy	360×740	196	0.29	1	13.2	
+fy7-2	fi-easy	390×844	216	0.27	1	13.0	
+fy7-3	en	360×740	382	0.56	1	14.2	M1: kuva 382 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Length of coil $l = 20\,\text{ +1)
+fy7-3	en	390×844	421	0.54	1	14.0	M1: kuva 421 px, 54 % ikkunasta vaihepalkin alla
+fy7-3	fi	360×740	382	0.56	1	14.2	M1: kuva 382 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Käämin pituus $l = 20\,\text{c +1)
+fy7-3	fi	390×844	421	0.54	1	14.0	M1: kuva 421 px, 54 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Käämin pituus $l = 20\,\text{c +1)
+fy7-3	fi-easy	360×740	382	0.56	1	14.2	M1: kuva 382 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Käämin pituus $l = 20\,\text{c +1)
+fy7-3	fi-easy	390×844	421	0.54	1	14.0	M1: kuva 421 px, 54 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Käämin pituus $l = 20\,\text{c +1)
+fy7-4	en	360×740	500	0.73	1	14.2	M1: kuva 500 px, 73 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Current $I = 0.0\,\text{A}$ +1)
+fy7-4	en	390×844	551	0.70	1	14.0	M1: kuva 551 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Current $I = 0.0\,\text{A}$ +1)
+fy7-4	fi	360×740	500	0.73	1	14.2	M1: kuva 500 px, 73 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Virta $I = 0{,}0\,\text{A}$ +1)
+fy7-4	fi	390×844	551	0.70	1	14.0	M1: kuva 551 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Virta $I = 0{,}0\,\text{A}$ +1)
+fy7-4	fi-easy	360×740	500	0.73	1	14.2	M1: kuva 500 px, 73 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Virta $I = 0{,}0\,\text{A}$ +1)
+fy7-4	fi-easy	390×844	551	0.70	1	14.0	M1: kuva 551 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Virta $I = 0{,}0\,\text{A}$ +1)
+fy7-5	en	360×740	372	0.55	1	14.2	M1: kuva 372 px, 55 % ikkunasta vaihepalkin alla
+fy7-5	en	390×844	410	0.52	1	14.0	M1: kuva 410 px, 52 % ikkunasta vaihepalkin alla
+fy7-5	fi	360×740	372	0.55	1	14.2	M1: kuva 372 px, 55 % ikkunasta vaihepalkin alla
+fy7-5	fi	390×844	410	0.52	1	14.0	M1: kuva 410 px, 52 % ikkunasta vaihepalkin alla
+fy7-5	fi-easy	360×740	372	0.55	1	14.2	M1: kuva 372 px, 55 % ikkunasta vaihepalkin alla
+fy7-5	fi-easy	390×844	410	0.52	1	14.0	M1: kuva 410 px, 52 % ikkunasta vaihepalkin alla
+fy7-6	en	360×740	593	0.87	1	12.1	M1: kuva 593 px, 87 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Tubeplasticaluminiumcoppercopp)
+fy7-6	en	390×844	653	0.83	1	11.9	M1: kuva 653 px, 83 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Tubeplasticaluminiumcoppercopp)
+fy7-6	fi	360×740	593	0.87	1	12.1	M1: kuva 593 px, 87 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Putkimuovialumiinikuparikupari)
+fy7-6	fi	390×844	653	0.83	1	11.9	M1: kuva 653 px, 83 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Putkimuovialumiinikuparikupari)
+fy7-6	fi-easy	360×740	593	0.87	1	12.1	M1: kuva 593 px, 87 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Putkimuovialumiinikuparikupari)
+fy7-6	fi-easy	390×844	653	0.83	1	11.9	M1: kuva 653 px, 83 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Putkimuovialumiinikuparikupari)
+fy7-7	en	360×740	583	0.85	1	12.8	M1: kuva 583 px, 85 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Rotation frequency $f = 2.0\,\ +1)
+fy7-7	en	390×844	643	0.82	1	12.6	M1: kuva 643 px, 82 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Rotation frequency $f = 2.0\,\ +1)
+fy7-7	fi	360×740	583	0.85	1	12.8	M1: kuva 583 px, 85 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pyörimistaajuus $f = 2{,}0\,\t +1)
+fy7-7	fi	390×844	643	0.82	1	12.6	M1: kuva 643 px, 82 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pyörimistaajuus $f = 2{,}0\,\t +1)
+fy7-7	fi-easy	360×740	583	0.85	1	12.8	M1: kuva 583 px, 85 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pyörimistaajuus $f = 2{,}0\,\t +1)
+fy7-7	fi-easy	390×844	643	0.82	1	12.6	M1: kuva 643 px, 82 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pyörimistaajuus $f = 2{,}0\,\t +1)
+fy7-8	en	360×740	294	0.43	1	14.2	
+fy7-8	en	390×844	324	0.41	1	14.0	
+fy7-8	fi	360×740	294	0.43	1	14.2	
+fy7-8	fi	390×844	324	0.41	1	14.0	
+fy7-8	fi-easy	360×740	294	0.43	1	14.2	
+fy7-8	fi-easy	390×844	324	0.41	1	14.0	
+fy7-9	en	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla
+fy7-9	en	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla
+fy7-9	fi	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla
+fy7-9	fi	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla
+fy7-9	fi-easy	360×740	323	0.47	1	14.2	M1: kuva 323 px, 47 % ikkunasta vaihepalkin alla
+fy7-9	fi-easy	390×844	356	0.45	1	14.0	M1: kuva 356 px, 45 % ikkunasta vaihepalkin alla
+fy7-10	en	360×740	196	0.29	1	14.2	
+fy7-10	en	390×844	216	0.27	1	14.0	
+fy7-10	fi	360×740	196	0.29	1	14.2	
+fy7-10	fi	390×844	216	0.27	1	14.0	
+fy7-10	fi-easy	360×740	196	0.29	1	14.2	
+fy7-10	fi-easy	390×844	216	0.27	1	14.0	
+fy7-11	en	360×740	196	0.29	1	11.8	
+fy7-11	en	390×844	216	0.27	1	13.0	
+fy7-11	fi	360×740	196	0.29	1	11.8	
+fy7-11	fi	390×844	216	0.27	1	13.0	
+fy7-11	fi-easy	360×740	196	0.29	1	11.8	
+fy7-11	fi-easy	390×844	216	0.27	1	13.0	
+fy7-12	en	360×740	230	0.34	1	14.2	
+fy7-12	en	390×844	254	0.32	1	14.0	
+fy7-12	fi	360×740	230	0.34	1	14.2	
+fy7-12	fi	390×844	254	0.32	1	14.0	
+fy7-12	fi-easy	360×740	230	0.34	1	14.2	
+fy7-12	fi-easy	390×844	254	0.32	1	14.0	
+fy7-13	en	360×740	221	0.32	1	14.2	
+fy7-13	en	390×844	243	0.31	1	14.0	
+fy7-13	fi	360×740	221	0.32	1	14.2	
+fy7-13	fi	390×844	243	0.31	1	14.0	
+fy7-13	fi-easy	360×740	221	0.32	1	14.2	
+fy7-13	fi-easy	390×844	243	0.31	1	14.0	
+fy7-14	en	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Film thickness $d = 200\,\text +1)
+fy7-14	en	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Film thickness $d = 200\,\text +1)
+fy7-14	fi	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kalvon paksuus $d = 200\,\text +1)
+fy7-14	fi	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kalvon paksuus $d = 200\,\text +1)
+fy7-14	fi-easy	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kalvon paksuus $d = 200\,\text +1)
+fy7-14	fi-easy	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Kalvon paksuus $d = 200\,\text +1)
+fy7-15	en	360×740	216	0.32	1	14.2	
+fy7-15	en	390×844	238	0.30	1	14.0	
+fy7-15	fi	360×740	216	0.32	1	14.2	
+fy7-15	fi	390×844	238	0.30	1	14.0	
+fy7-15	fi-easy	360×740	216	0.32	1	14.2	
+fy7-15	fi-easy	390×844	238	0.30	1	14.0	
+fy7-16	en	360×740	196	0.29	1	14.2	
+fy7-16	en	390×844	216	0.27	1	14.0	
+fy7-16	fi	360×740	196	0.29	1	14.2	
+fy7-16	fi	390×844	216	0.27	1	14.0	
+fy7-16	fi-easy	360×740	196	0.29	1	14.2	
+fy7-16	fi-easy	390×844	216	0.27	1	14.0	
+fy8-1	en	360×740	417	0.61	1	14.2	M1: kuva 417 px, 61 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Intensity $50\,\%$ +1)
+fy8-1	en	390×844	459	0.58	1	14.0	M1: kuva 459 px, 58 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Intensity $50\,\%$ +1)
+fy8-1	fi	360×740	417	0.61	1	14.2	M1: kuva 417 px, 61 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Intensiteetti $50\,\%$ +1)
+fy8-1	fi	390×844	459	0.58	1	14.0	M1: kuva 459 px, 58 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Intensiteetti $50\,\%$ +1)
+fy8-1	fi-easy	360×740	417	0.61	1	14.2	M1: kuva 417 px, 61 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Intensiteetti $50\,\%$ +1)
+fy8-1	fi-easy	390×844	459	0.58	1	14.0	M1: kuva 459 px, 58 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Intensiteetti $50\,\%$ +1)
+fy8-2	en	360×740	421	0.62	1	14.2	M1: kuva 421 px, 62 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Upper level $n_\text{u}$23456)
+fy8-2	en	390×844	464	0.59	1	14.0	M1: kuva 464 px, 59 % ikkunasta vaihepalkin alla
+fy8-2	fi	360×740	421	0.62	1	14.2	M1: kuva 421 px, 62 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ylempi taso $n_\text{y}$23456)
+fy8-2	fi	390×844	464	0.59	1	14.0	M1: kuva 464 px, 59 % ikkunasta vaihepalkin alla
+fy8-2	fi-easy	360×740	421	0.62	1	14.2	M1: kuva 421 px, 62 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ylempi taso $n_\text{y}$23456)
+fy8-2	fi-easy	390×844	464	0.59	1	14.0	M1: kuva 464 px, 59 % ikkunasta vaihepalkin alla
+fy8-3	en	360×740	517	0.76	1	14.2	M1: kuva 517 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Upper level $n_\text{u} = 3$)
+fy8-3	en	390×844	570	0.72	1	14.0	M1: kuva 570 px, 72 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Upper level $n_\text{u} = 3$)
+fy8-3	fi	360×740	517	0.76	1	14.2	M1: kuva 517 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ylempi taso $n_\text{y} = 3$)
+fy8-3	fi	390×844	570	0.72	1	14.0	M1: kuva 570 px, 72 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ylempi taso $n_\text{y} = 3$)
+fy8-3	fi-easy	360×740	517	0.76	1	14.2	M1: kuva 517 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ylempi taso $n_\text{y} = 3$)
+fy8-3	fi-easy	390×844	570	0.72	1	14.0	M1: kuva 570 px, 72 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ylempi taso $n_\text{y} = 3$)
+fy8-4	en	360×740	294	0.43	1	14.2	
+fy8-4	en	390×844	324	0.41	1	14.0	
+fy8-4	fi	360×740	294	0.43	1	14.2	
+fy8-4	fi	390×844	324	0.41	1	14.0	
+fy8-4	fi-easy	360×740	294	0.43	1	14.2	
+fy8-4	fi-easy	390×844	324	0.41	1	14.0	
+fy8-5	en	360×740	392	0.57	1	14.2	M1: kuva 392 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Measurements11010010005000 +1)
+fy8-5	en	390×844	432	0.55	1	14.0	M1: kuva 432 px, 55 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Measurements11010010005000 +1)
+fy8-5	fi	360×740	392	0.57	1	14.2	M1: kuva 392 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mittauksia11010010005000 +1)
+fy8-5	fi	390×844	432	0.55	1	14.0	M1: kuva 432 px, 55 % ikkunasta vaihepalkin alla
+fy8-5	fi-easy	360×740	392	0.57	1	14.2	M1: kuva 392 px, 57 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Mittauksia11010010005000 +1)
+fy8-5	fi-easy	390×844	432	0.55	1	14.0	M1: kuva 432 px, 55 % ikkunasta vaihepalkin alla
+fy8-6	en	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla
+fy8-6	en	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla
+fy8-6	fi	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: LEDpunainenoranssikeltainenvih +1)
+fy8-6	fi	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla
+fy8-6	fi-easy	360×740	470	0.69	1	14.2	M1: kuva 470 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: LEDpunainenoranssikeltainenvih +1)
+fy8-6	fi-easy	390×844	518	0.66	1	14.0	M1: kuva 518 px, 66 % ikkunasta vaihepalkin alla
+fy8-7	en	360×740	490	0.72	1	14.2	M1: kuva 490 px, 72 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pump power $P_\text{p} = 0.5\,)
+fy8-7	en	390×844	540	0.69	1	14.0	M1: kuva 540 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pump power $P_\text{p} = 0.5\,)
+fy8-7	fi	360×740	490	0.72	1	14.2	M1: kuva 490 px, 72 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pumppausteho $P_\text{p} = 0{,)
+fy8-7	fi	390×844	540	0.69	1	14.0	M1: kuva 540 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pumppausteho $P_\text{p} = 0{,)
+fy8-7	fi-easy	360×740	490	0.72	1	14.2	M1: kuva 490 px, 72 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pumppausteho $P_\text{p} = 0{,)
+fy8-7	fi-easy	390×844	540	0.69	1	14.0	M1: kuva 540 px, 69 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Pumppausteho $P_\text{p} = 0{,)
+fy8-8	en	360×740	480	0.70	1	14.2	M1: kuva 480 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Series step $k = 0$)
+fy8-8	en	390×844	529	0.67	1	14.0	M1: kuva 529 px, 67 % ikkunasta vaihepalkin alla
+fy8-8	fi	360×740	480	0.70	1	14.2	M1: kuva 480 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Sarjan vaihe $k = 0$)
+fy8-8	fi	390×844	529	0.67	1	14.0	M1: kuva 529 px, 67 % ikkunasta vaihepalkin alla
+fy8-8	fi-easy	360×740	480	0.70	1	14.2	M1: kuva 480 px, 70 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Sarjan vaihe $k = 0$)
+fy8-8	fi-easy	390×844	529	0.67	1	14.0	M1: kuva 529 px, 67 % ikkunasta vaihepalkin alla
+fy8-9	en	360×740	402	0.59	1	14.2	M1: kuva 402 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Time $t = 0\,\text{s}$ +1)
+fy8-9	en	390×844	443	0.56	1	14.0	M1: kuva 443 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Time $t = 0\,\text{s}$ +1)
+fy8-9	fi	360×740	402	0.59	1	14.2	M1: kuva 402 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Aika $t = 0\,\text{s}$ +1)
+fy8-9	fi	390×844	443	0.56	1	14.0	M1: kuva 443 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Aika $t = 0\,\text{s}$ +1)
+fy8-9	fi-easy	360×740	402	0.59	1	14.2	M1: kuva 402 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Aika $t = 0\,\text{s}$ +1)
+fy8-9	fi-easy	390×844	443	0.56	1	14.0	M1: kuva 443 px, 56 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Aika $t = 0\,\text{s}$ +1)
+fy8-10	en	360×740	412	0.60	1	14.2	M1: kuva 412 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Nucleushydrogen-2hydrogen-3hel)
+fy8-10	en	390×844	454	0.58	1	14.0	M1: kuva 454 px, 58 % ikkunasta vaihepalkin alla
+fy8-10	fi	360×740	412	0.60	1	14.2	M1: kuva 412 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ydinvety-2vety-3helium-3helium)
+fy8-10	fi	390×844	454	0.58	1	14.0	M1: kuva 454 px, 58 % ikkunasta vaihepalkin alla
+fy8-10	fi-easy	360×740	412	0.60	1	14.2	M1: kuva 412 px, 60 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Ydinvety-2vety-3helium-3helium)
+fy8-10	fi-easy	390×844	454	0.58	1	14.0	M1: kuva 454 px, 58 % ikkunasta vaihepalkin alla
+fy8-11	en	360×740	421	0.62	1	14.2	M1: kuva 421 px, 62 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Control rods in $s = 30\,\%$ +1)
+fy8-11	en	390×844	464	0.59	1	14.0	M1: kuva 464 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Control rods in $s = 30\,\%$ +1)
+fy8-11	fi	360×740	421	0.62	1	14.2	M1: kuva 421 px, 62 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säätösauvat sisällä $s = 30\,\ +1)
+fy8-11	fi	390×844	464	0.59	1	14.0	M1: kuva 464 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säätösauvat sisällä $s = 30\,\ +1)
+fy8-11	fi-easy	360×740	421	0.62	1	14.2	M1: kuva 421 px, 62 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säätösauvat sisällä $s = 30\,\ +1)
+fy8-11	fi-easy	390×844	464	0.59	1	14.0	M1: kuva 464 px, 59 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Säätösauvat sisällä $s = 30\,\ +1)
+fy8-12	en	360×740	196	0.29	1	14.2	
+fy8-12	en	390×844	216	0.27	1	14.0	
+fy8-12	fi	360×740	196	0.29	1	14.2	
+fy8-12	fi	390×844	216	0.27	1	14.0	
+fy8-12	fi-easy	360×740	196	0.29	1	14.2	
+fy8-12	fi-easy	390×844	216	0.27	1	14.0	
+fy8-13	en	360×740	196	0.29	1	14.2	
+fy8-13	en	390×844	216	0.27	1	14.0	
+fy8-13	fi	360×740	196	0.29	1	14.2	
+fy8-13	fi	390×844	216	0.27	1	14.0	
+fy8-13	fi-easy	360×740	196	0.29	1	14.2	
+fy8-13	fi-easy	390×844	216	0.27	1	14.0	
+fy8-14	en	360×740	196	0.29	1	14.2	
+fy8-14	en	390×844	216	0.27	1	14.0	
+fy8-14	fi	360×740	196	0.29	1	14.2	
+fy8-14	fi	390×844	216	0.27	1	14.0	
+fy8-14	fi-easy	360×740	196	0.29	1	14.2	
+fy8-14	fi-easy	390×844	216	0.27	1	14.0	
+fy8-16	en	360×740	539	0.79	1	14.2	M1: kuva 539 px, 79 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Galaxygalaxy 1galaxy 2galaxy 3)
+fy8-16	en	390×844	594	0.76	1	14.0	M1: kuva 594 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Galaxygalaxy 1galaxy 2galaxy 3)
+fy8-16	fi	360×740	539	0.79	1	14.2	M1: kuva 539 px, 79 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Galaksigalaksi 1galaksi 2galak)
+fy8-16	fi	390×844	594	0.76	1	14.0	M1: kuva 594 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Galaksigalaksi 1galaksi 2galak)
+fy8-16	fi-easy	360×740	539	0.79	1	14.2	M1: kuva 539 px, 79 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Galaksigalaksi 1galaksi 2galak)
+fy8-16	fi-easy	390×844	594	0.76	1	14.0	M1: kuva 594 px, 76 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (kokeen säädin: Galaksigalaksi 1galaksi 2galak)
+fy14-magnetic-confinement	en	360×740	196	0.29	1	14.2	M2: säädin jää kuvan alle (säädin: Pause +1)
+fy14-magnetic-confinement	en	390×844	216	0.27	1	14.0	
+fy14-photoelectric	en	360×740	196	0.29	1	14.2	
+fy14-photoelectric	en	390×844	216	0.27	1	14.0	
+transatlantic-lesson-1	en	360×740	0	0.00	0		
+transatlantic-lesson-1	en	390×844	0	0.00	0		
+transatlantic-lesson-1	fi	360×740	0	0.00	0		
+transatlantic-lesson-1	fi	390×844	0	0.00	0		
+transatlantic-lesson-1	fi-easy	360×740	0	0.00	0		
+transatlantic-lesson-1	fi-easy	390×844	0	0.00	0		
+transatlantic-lesson-2	en	360×740	544	0.74	0	14.2	M1: kuva 544 px, 74 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (säädin: SurroundingsRoomFreezerLunar n +1)
+transatlantic-lesson-2	en	390×844	599	0.71	0	14.0	M1: kuva 599 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (säädin: SurroundingsRoomFreezerLunar n +1)
+transatlantic-lesson-2	fi	360×740	544	0.74	0	14.2	M1: kuva 544 px, 74 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (säädin: SurroundingsRoomFreezerLunar n +1)
+transatlantic-lesson-2	fi	390×844	599	0.71	0	14.0	M1: kuva 599 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (säädin: SurroundingsRoomFreezerLunar n +1)
+transatlantic-lesson-2	fi-easy	360×740	544	0.74	0	14.2	M1: kuva 544 px, 74 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (säädin: SurroundingsRoomFreezerLunar n +1)
+transatlantic-lesson-2	fi-easy	390×844	599	0.71	0	14.0	M1: kuva 599 px, 71 % ikkunasta vaihepalkin alla | M2: kuva ei näy kokonaan (säädin: SurroundingsRoomFreezerLunar n +1)

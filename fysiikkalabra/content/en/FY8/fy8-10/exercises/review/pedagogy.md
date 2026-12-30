@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d20e7fbb1260c802
+CONTENT-HASH: 8dde6d2dbf280334
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-10-L2-10 — carried from the passed version: the task partly overlaps L2-04 (P = E/t, m = E/c^2); its distinct value is the everyday scale and the estimate. Acceptable.
+- content/en/FY8/fy8-10/exercises/solutions.md:796 — the 35 % appears without its step (carried over) — add: "The core holds only a tenth of the hydrogen supply, so the share used up is ten times as large."
 
 ## Checked
-- Diff judged: 3.16 to 3.15·10^7 s is right (365·24·3600 = 3.1536·10^7 s) and consistent with E = 1.9·10^9 J.
-- "2,1" to "2.1" fixes the English decimal point.
-- "Dust particle" to "small grain of sand": 20 µg is about a 0.25 mm sand grain (2650 kg/m^3), so the comparison is more accurate.
-- The changes do not alter the answer, the distractors or the level; the solution stays staged and followable.
+- Delta: one phrase added to L3-05's reasonableness paragraph ("per year" on the radiative mass loss 3.5e18 kg); no captures opened.
+- It agrees with part a) (mass decrease in one year), so the annual figure is no longer read as the billion-year total in the surrounding text.
+- 3.5e18 kg / 2.0e31 kg = 1.8e-13 holds for one year; the sentence reads naturally.

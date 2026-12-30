@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9d5769fca08bd111
+CONTENT-HASH: 51475b17e2647ff4
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas at 1280 px — chart labels (ennen/nyt, p_1, E_k) stay small (about 8–9 px) while the track grew; unchanged by this diff — enlarge in a later pass.
-- [Minor] sim 390 px, short vectors (v_2 in the inelastic stage) — the arrow is mostly head; this is intended (tip marks length), only noting it reads as a marker.
+- [Minor] content/fi-easy/FY4/fy4-10/lesson.md, new paragraph after the vector law — "Siksi tarvitaan toinen ehto. Vaunut tarttuvat yhteen, törmäys on kimmoisa tai toinen loppunopeus mitataan." The second sentence reads as statements of fact, not alternatives, which is hard for an S2 reader. Write: "Toiseksi ehdoksi käy yksi näistä tiedoista: vaunut tarttuvat yhteen, törmäys on kimmoisa tai toinen loppunopeus on mitattu."
+- [Minor] exp-exp-3-390-1 (explosion, t = 0; drawing not changed by this diff) — the carts overlap and the force arrows run across the numbers "1" and "2". Draw the numbers above the arrows or lower the arrows.
 
 ## Checked
-- delta (simulation drawing only): fy4-10-ennen-jalkeen, pari-390, en-390 (audit folder); captures sim-390, lab-1280-1.
-- Track, gliders, bumpers (spring/pad/velcro), F, v and p arrows (red/blue/purple convention kept), p and E charts with gradients: no clipping or overlap, all labels still LaTeX, legible at 360/390/1280; white arrow edge reads over the lit wall; layout around the sim unchanged.
+- Delta: contact-1, -2, -4; sim-390, sim-t50-390, sim-1280: E_k orange, E_p green, legend matches the bars, axis title in ink, no clipping.
+- stage-herata-390: new Pohdinta text and question. contact-2 #21: new Johtopäätös prompt.
+- theory-1280-2 and -3, stage-selita-390-3 and -4: new paragraph sets cleanly, quantities in LaTeX.
+- exp-exp-3-390-1. Model-answer criteria read in source only for wording.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

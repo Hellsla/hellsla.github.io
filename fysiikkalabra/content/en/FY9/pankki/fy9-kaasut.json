@@ -125,6 +125,14 @@
         {
           "value": 245.25,
           "feedback": "This is the hydrostatic pressure alone. The total pressure also includes the pressure at the surface."
+        },
+        {
+          "value": 346250,
+          "feedback": "You gave the pressure in pascals. The answer was asked for in kilopascals."
+        },
+        {
+          "value": 126,
+          "feedback": "Check the expression $\\rho g h$ for hydrostatic pressure. One factor is missing."
         }
       ],
       "ratkaisu": [
@@ -152,11 +160,11 @@
         {
           "text": "$281\\,\\text{kPa}$",
           "correct": true,
-          "feedback": "Correct. The gauge shows the overpressure, so the total pressure is $180\\,\\text{kPa} + 101\\,\\text{kPa} = 281\\,\\text{kPa}$."
+          "feedback": "Correct. The gauge shows the gauge pressure, so the total pressure is $180\\,\\text{kPa} + 101\\,\\text{kPa} = 281\\,\\text{kPa}$."
         },
         {
           "text": "$180\\,\\text{kPa}$",
-          "feedback": "The gauge reading is the overpressure, the difference from atmospheric pressure. The total also includes atmospheric pressure."
+          "feedback": "The gauge reading is the gauge pressure, the difference from atmospheric pressure. The total also includes atmospheric pressure."
         },
         {
           "text": "$79\\,\\text{kPa}$",
@@ -164,7 +172,7 @@
         }
       ],
       "ratkaisu": [
-        "**Given:** overpressure $180\\,\\text{kPa}$, atmospheric pressure $101\\,\\text{kPa}$.",
+        "**Given:** gauge pressure $180\\,\\text{kPa}$, atmospheric pressure $101\\,\\text{kPa}$.",
         "**Principle:** The gauge shows the difference between the gas pressure and atmospheric pressure, so $p = p_\\text{over} + p_0$.",
         "**Conclusion:** $p = 180\\,\\text{kPa} + 101\\,\\text{kPa} = 281\\,\\text{kPa}$. This total pressure goes into the gas laws."
       ]
@@ -261,6 +269,10 @@
         {
           "value": 100,
           "feedback": "This is the pressure in the figure at $20\\,\\text{ml}$. Here the volume is $50\\,\\text{ml}$, and the pressure decreases as the volume grows."
+        },
+        {
+          "value": 250,
+          "feedback": "You calculated as if pressure increased with volume. Check in the figure which way the pressure changes."
         }
       ],
       "ratkaisu": [
@@ -292,6 +304,14 @@
         {
           "value": 140,
           "feedback": "This is the last point in the figure, at $350\\,\\text{K}$. The temperature is now $400\\,\\text{K}$, so the pressure is even higher."
+        },
+        {
+          "value": 90,
+          "feedback": "You calculated as if pressure fell on heating. In a rigid container pressure is directly proportional to kelvin temperature."
+        },
+        {
+          "value": 122.5,
+          "feedback": "You calculated as if pressure fell on heating. In a rigid container pressure is directly proportional to kelvin temperature."
         }
       ],
       "ratkaisu": [
@@ -387,7 +407,7 @@
       "kysymys": "A vessel holds $0.50\\,\\text{mol}$ of an ideal gas at a temperature of $300\\,\\text{K}$. The volume of the vessel is $10.0\\,\\text{l}$. Calculate the pressure of the gas in kilopascals.",
       "answer": 124.65,
       "unit": "kPa",
-      "tolerance": 0.02,
+      "tolerance": 0.045,
       "mistakes": [
         {
           "value": 124650,
@@ -627,7 +647,7 @@
         "fy3-4"
       ],
       "nimi": "Pressure in a syringe",
-      "kysymys": "The plunger of a syringe has a diameter of $1.8\\,\\text{cm}$. It is pushed with a force of $40\\,\\text{N}$. Calculate the pressure of the liquid in kilopascals.",
+      "kysymys": "The plunger of a syringe has a diameter of $1.8\\,\\text{cm}$. It is pushed with a force of $40\\,\\text{N}$. Calculate the pressure that the plunger causes in the liquid (the gauge pressure) in kilopascals.",
       "answer": 157.0,
       "unit": "kPa",
       "tolerance": 0.02,

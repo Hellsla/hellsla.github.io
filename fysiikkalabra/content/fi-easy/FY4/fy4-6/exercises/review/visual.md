@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fe51434a3782f7fb
-SCOPE: delta added-exercise from b44adea7e92680f5 base 86e9f24666d2
+CONTENT-HASH: 00892161441ad5f2
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] solutions.md, order-of-magnitude task (8-10), added sentence "Rajana on noin $3$ … ks. FY1:n luku …" — the chapter name runs into the sentence unmarked, unlike chapter references elsewhere in the set — write it in italics: *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*.
 
 ## Checked
-- Delta: added order-of-magnitude exercise fy4-6-L1-10. Opened in content/fi-easy/FY4/fy4-6/review/shots/: fy4-6-open-exercises-1280-10 (task choices, reasons, feedback, opened solution at 1280 px).
-- Formulas render cleanly, aligned chains, answer box and Järkevyys block set apart, unit LaTeX with thin spaces, decimal comma, no clipping. Hash unchanged at the end.
+- Own 390 px element capture from the built preview: 8-11 (fy4-6-L2-01), hint/solution open: new values, force diagram at 20°, calculation rows.
+- Packet captures (1280 px): contact-4, -5, -6 (8-10), -7, -8 (8-16 graph reading), open-exercises-L3-1280-7 (8-23 sign convention, Järkevyys).
+- No KaTeX errors or overflow at 390 px. The lesson figure behind the other figures.json change was not judged here.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

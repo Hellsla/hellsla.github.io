@@ -106,7 +106,7 @@ def graph1():
     f.line(ax.X(0.10), ax.Y(ua), ax.X(0.60), ax.Y(ua), MUTED, 1.5, "6 5")
     f.line(ax.X(0.60), ax.Y(ua), ax.X(0.60), ax.Y(ub), MUTED, 1.5, "6 5")
     for i, u in ((0.10, ua), (0.60, ub)): f.circle(ax.X(i), ax.Y(u), 11, "none", INK, 1.5)
-    f.tex((ax.X(0.10) + ax.X(0.60)) / 2, ax.Y(ua) + 24, r"\Delta I = 0{,}50\,\text{A}", "middle", w=150, bg=True)
+    f.tex(ax.X(0.42), ax.Y(ua) - 18, r"\Delta I = 0{,}50\,\text{A}", "middle", w=150, bg=True)
     f.tex(ax.X(0.60) + 12, (ax.Y(ua) + ax.Y(ub)) / 2, r"\Delta U = -0{,}60\,\text{V}", "start", w=170, bg=True)
     f.circle(ax.X(0), ax.Y(E), 6.5, WHITE, INK, 2.5)
     f.tex(ax.X(0) + 16, ax.Y(E) - 22, r"E = 4{,}60\,\text{V}", "start", w=130)

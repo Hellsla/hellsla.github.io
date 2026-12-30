@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "nimi": "Puoliintumisaika",
+ "variantit": {
+  "neljasosa": {
+   "tilanne": {
+    "varasto": "Jätevarastossa on radioaktiivinen näyte. Sen puoliintumisaika on ${{T}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa.",
+    "tutkimus": "Laboratoriossa tutkitaan radioaktiivista näytettä. Sen puoliintumisaika on ${{T}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
+   },
+   "kysymys": "Kuinka pitkän ajan päästä aktiivisuus on pienentynyt neljäsosaan? Vertaa alkuun. Anna vastaus yksikössä $\\text{d}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $T_{1/2}={{T}}\\,\\text{d}$. Kysytty: aika $t$.",
+    "**Periaate.** Yhdessä puoliintumisajassa aktiivisuus puolittuu. Kun puoliintumisaikoja on $n$, jäljellä on $\\left(\\tfrac12\\right)^n$ aktiivisuudesta.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$, joten $n=2$. Aika on $t=nT_{1/2}$.",
+    "**Muunnokset.** Ei tarvita. Vastaus on samassa aikayksikössä kuin annettu aika.",
+    "**Laskeminen.** $t=2\\cdot{{T}}\\,\\text{d}$",
+    "**Vastaus.** $t={{a}}\\,\\text{d}$. Annetussa ajassa on 3 merkitsevää numeroa, joten vastauksessa on 3. Puoliintumisaikojen määrä on tarkka luku.",
+    "**Onko järkevä?** Aktiivisuus puolittuu monta kertaa: $\\tfrac1{2}, \\tfrac1{4}$. Aika on pidempi kuin yksi puoliintumisaika ${{T}}\\,\\text{d}$."
+   ]
+  },
+  "kahdeksasosa": {
+   "tilanne": {
+    "sairaala": "Potilas saa sairaalassa radioaktiivista merkkiainetta. Merkkiaine näkyy kuvauslaitteessa. Sen puoliintumisaika on ${{T}}\\,\\text{h}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa. Tässä lasketaan vain radioaktiivinen hajoaminen.",
+    "naytteenotto": "Radioaktiivisen näytteen puoliintumisaika on ${{T}}\\,\\text{h}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
+   },
+   "kysymys": "Kuinka pitkän ajan päästä aktiivisuus on pienentynyt kahdeksasosaan? Vertaa alkuun. Anna vastaus yksikössä $\\text{h}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $T_{1/2}={{T}}\\,\\text{h}$. Kysytty: aika $t$.",
+    "**Periaate.** Yhdessä puoliintumisajassa aktiivisuus puolittuu. Kun puoliintumisaikoja on $n$, jäljellä on $\\left(\\tfrac12\\right)^n$ aktiivisuudesta.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$, joten $n=3$. Aika on $t=nT_{1/2}$.",
+    "**Muunnokset.** Ei tarvita. Vastaus on samassa aikayksikössä kuin annettu aika.",
+    "**Laskeminen.** $t=3\\cdot{{T}}\\,\\text{h}$",
+    "**Vastaus.** $t={{a}}\\,\\text{h}$. Annetussa ajassa on 3 merkitsevää numeroa, joten vastauksessa on 3. Puoliintumisaikojen määrä on tarkka luku.",
+    "**Onko järkevä?** Aktiivisuus puolittuu monta kertaa: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}$. Aika on pidempi kuin yksi puoliintumisaika ${{T}}\\,\\text{h}$."
+   ]
+  },
+  "kuudestoistaosa": {
+   "tilanne": {
+    "kuvantaminen": "Sairaalan kuvauksessa käytetään radioaktiivista ainetta. Aine hajoaa nopeasti. Sen puoliintumisaika on ${{T}}\\,\\text{min}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa.",
+    "laboratorio": "Laboratoriossa tehdään radioaktiivinen näyte. Sen puoliintumisaika on ${{T}}\\,\\text{min}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
+   },
+   "kysymys": "Kuinka pitkän ajan päästä aktiivisuus on pienentynyt kuudestoistaosaan? Vertaa alkuun. Anna vastaus yksikössä $\\text{min}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $T_{1/2}={{T}}\\,\\text{min}$. Kysytty: aika $t$.",
+    "**Periaate.** Yhdessä puoliintumisajassa aktiivisuus puolittuu. Kun puoliintumisaikoja on $n$, jäljellä on $\\left(\\tfrac12\\right)^n$ aktiivisuudesta.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$, joten $n=4$. Aika on $t=nT_{1/2}$.",
+    "**Muunnokset.** Ei tarvita. Vastaus on samassa aikayksikössä kuin annettu aika.",
+    "**Laskeminen.** $t=4\\cdot{{T}}\\,\\text{min}$",
+    "**Vastaus.** $t={{a}}\\,\\text{min}$. Annetussa ajassa on 3 merkitsevää numeroa, joten vastauksessa on 3. Puoliintumisaikojen määrä on tarkka luku.",
+    "**Onko järkevä?** Aktiivisuus puolittuu monta kertaa: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}, \\tfrac1{16}$. Aika on pidempi kuin yksi puoliintumisaika ${{T}}\\,\\text{min}$."
+   ]
+  },
+  "puoliintumisaika": {
+   "tilanne": {
+    "varasto": "Jätevarastossa on radioaktiivinen näyte. Sen aktiivisuus pienenee kahdeksasosaan ajassa ${{t}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa.",
+    "tutkimus": "Tutkija mittaa näytteen aktiivisuutta. Aktiivisuus pienenee kahdeksasosaan ajassa ${{t}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
+   },
+   "kysymys": "Kuinka pitkä näytteen puoliintumisaika on? Anna vastaus yksikössä $\\text{d}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{d}$. Kysytty: puoliintumisaika $T_{1/2}$.",
+    "**Periaate.** Yhdessä puoliintumisajassa aktiivisuus puolittuu. Kun puoliintumisaikoja on $n$, jäljellä on $\\left(\\tfrac12\\right)^n$ aktiivisuudesta.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac18$, joten $n=3$. Kaava on $t=nT_{1/2}$. Siitä saadaan $T_{1/2}=\\dfrac{t}{n}$.",
+    "**Muunnokset.** Ei tarvita. Vastaus on samassa aikayksikössä kuin annettu aika.",
+    "**Laskeminen.** $T_{1/2}=\\dfrac{ {{t}}\\,\\text{d} }{3}$",
+    "**Vastaus.** $T_{1/2}={{a}}\\,\\text{d}$. Annetussa ajassa on 3 merkitsevää numeroa, joten vastauksessa on 3. Puoliintumisaikojen määrä on tarkka luku.",
+    "**Onko järkevä?** Kolme puoliintumisaikaa on yhteensä $3\\cdot{{a}}\\,\\text{d}\\approx{{t}}\\,\\text{d}$."
+   ]
+  }
+ },
+ "virheet": {
+  "neljasosa-nimittaja": "Kerroit puoliintumisajan murtoluvun alaluvulla (nimittäjällä). Puoliintumisaikojen määrä on luku $n$ kaavassa $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$.",
+  "neljasosa-jaettu": "Jaoit puoliintumisajan. Jokainen puolitus kestää yhden puoliintumisajan. Siksi ajat lasketaan yhteen: $t=nT_{1/2}$.",
+  "neljasosa-yksi-liikaa": "Laskit yhden puoliintumisajan liikaa. Alku ei ole puolitus. Laske vain puolitukset: $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kahdeksasosa-nimittaja": "Kerroit puoliintumisajan murtoluvun alaluvulla (nimittäjällä). Puoliintumisaikojen määrä on luku $n$ kaavassa $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$.",
+  "kahdeksasosa-jaettu": "Jaoit puoliintumisajan. Jokainen puolitus kestää yhden puoliintumisajan. Siksi ajat lasketaan yhteen: $t=nT_{1/2}$.",
+  "kahdeksasosa-yksi-liikaa": "Laskit yhden puoliintumisajan liikaa. Alku ei ole puolitus. Laske vain puolitukset: $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kuudestoistaosa-nimittaja": "Kerroit puoliintumisajan murtoluvun alaluvulla (nimittäjällä). Puoliintumisaikojen määrä on luku $n$ kaavassa $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$.",
+  "kuudestoistaosa-jaettu": "Jaoit puoliintumisajan. Jokainen puolitus kestää yhden puoliintumisajan. Siksi ajat lasketaan yhteen: $t=nT_{1/2}$.",
+  "kuudestoistaosa-yksi-liikaa": "Laskit yhden puoliintumisajan liikaa. Alku ei ole puolitus. Laske vain puolitukset: $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "t-kerrottu": "Kerroit ajan. Annetussa ajassa on monta puoliintumisaikaa. Yksi puoliintumisaika on siis lyhyempi: $T_{1/2}=t/n$.",
+  "t-nimittaja": "Jaoit ajan murtoluvun alaluvulla (nimittäjällä). Jaa puoliintumisaikojen määrällä $n$. Se saadaan kaavasta $\\left(\\tfrac12\\right)^n=\\tfrac18$.",
+  "t-yksi-liikaa": "Laskit yhden puoliintumisajan liikaa. Alku ei ole puolitus. Laske vain puolitukset: $1\\to\\tfrac12\\to\\dots$"
+ }
+}

@@ -203,7 +203,7 @@ $$\begin{aligned}
 ## fy8-12-L3-01
 **Annettu:** alfahiukkasen energia $E_\alpha = 5{,}49\,\text{MeV}$ ja matka $s_\alpha = 4{,}1\,\text{cm}$; beetahiukkasen energia $E_\beta = 1{,}0\,\text{MeV}$ ja matka $s_\beta = 3{,}6\,\text{m}$; ioniparin energia $W = 34\,\text{eV}$
 
-**Kysytty:** kuinka monta kertaa enemmän ioniparia senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
+**Kysytty:** kuinka monta kertaa enemmän ionipareja senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
 
 **Periaate:** Kumpikin hiukkanen luovuttaa koko energiansa ionisoimalla, joten ioniparien määrä on $n_\text{i} = \tfrac{E}{W}$. Kun ionipareja syntyy tasaisesti, niiden määrä senttimetrillä on kokonaismäärä jaettuna radan pituudella. Tämä ionisaatiotiheys kertoo, kuinka keskittyneesti hiukkanen vaurioittaa ainetta.
 
@@ -261,7 +261,7 @@ $$\begin{aligned}
 
 **Kysytty:** suhde $\tfrac{E_\text{i}}{E}$, missä $E$ on yhden fotonin energia, yksikössä $10^{6}$, ja miksi säteily ei ole ionisoivaa
 
-**Periaate:** Sähkömagneettinen säteily vuorovaikuttaa aineen kanssa fotoneina, ja yksi fotoni voi ionisoida molekyylin vain, jos sen oma energia $E = hf$ on vähintään ionisaatioenergia. Fotonien määrä eli säteilyn teho ei auta, koska yksittäiset fotonit eivät yhdistä energioitaan yhdeksi ionisaatioksi.
+**Periaate:** Sähkömagneettinen säteily vuorovaikuttaa aineen kanssa fotoneina, ja yksi fotoni voi ionisoida molekyylin vain, jos sen oma energia $E = hf$ on vähintään ionisaatioenergia. Tässä mallissa fotonien määrä eli säteilyn teho ei auta, koska yksittäiset fotonit eivät yhdistä energioitaan yhdeksi ionisaatioksi.
 
 **Kaava:** $E = hf$, joten $\dfrac{E_\text{i}}{E} = \dfrac{E_\text{i}}{hf}$
 
@@ -269,7 +269,7 @@ $$\begin{aligned}
 
 **Sijoitus:** $E = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}45 \cdot 10^{9}\,\tfrac{1}{\text{s}} = 1{,}6234 \cdot 10^{-24}\,\text{J} = \dfrac{1{,}6234 \cdot 10^{-24}\,\text{J}}{1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 1{,}0134 \cdot 10^{-5}\,\text{eV}$ ja $\dfrac{E_\text{i}}{E} = \dfrac{12{,}6\,\text{eV}}{1{,}0134 \cdot 10^{-5}\,\text{eV}} = 1{,}2434 \cdot 10^{6}$
 
-**Vastaus:** $1{,}24 \cdot 10^{6}$ kertaa, kolme merkitsevää numeroa kuten taajuudessa ja ionisaatioenergiassa. Yhden mikroaaltofotonin energia on yli miljoona kertaa liian pieni ionisoimaan vesimolekyyliä, joten tehokaskaan mikroaaltosäteily ei ionisoi: se vain lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
+**Vastaus:** $1{,}24 \cdot 10^{6}$ kertaa, kolme merkitsevää numeroa kuten taajuudessa ja ionisaatioenergiassa. Yhden mikroaaltofotonin energia on yli miljoona kertaa liian pieni ionisoimaan vesimolekyyliä, joten mikroaaltofotoni ei ionisoi sitä, vaikka säteily olisi tehokasta: säteily lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
 
 **Järkevyys:** Näkyvän valon fotonin energia on noin $2\,\text{eV}$ ja taajuus noin $5 \cdot 10^{14}\,\text{Hz}$; mikroaaltojen taajuus on noin $2 \cdot 10^{5}$ kertaa pienempi, joten fotonin energia on noin $2\,\text{eV} : (2 \cdot 10^{5}) = 10^{-5}\,\text{eV}$, kuten laskettiin.
 
@@ -298,7 +298,7 @@ R &= R_\text{kok} - R_\text{t} \\
 
 **Sijoitus:** $R = \dfrac{1215}{0{,}75\,\text{min}} - 90\,\text{min}^{-1} = 1620\,\text{min}^{-1} - 90\,\text{min}^{-1} = 1530\,\text{min}^{-1}$
 
-**Vastaus:** $1530\,\text{min}^{-1}$, kolme merkitsevää numeroa kuten pulssimäärässä $1215$ ja taustassa $90$.
+**Vastaus:** $1530\,\text{min}^{-1}$, kolme merkitsevää numeroa. Useampaa ei voi ilmoittaa, koska pulssimäärän satunnaisvaihtelu, noin $\sqrt{1215} \approx 35$ pulssia eli noin $50\,\text{min}^{-1}$, näkyy jo kolmannessa numerossa.
 
 **Järkevyys:** Kokonaispulssitaajuus $1620\,\text{min}^{-1}$ on noin $27\,\tfrac{1}{\text{s}}$, ja tausta $90\,\text{min}^{-1}$ on vain noin $1{,}5\,\tfrac{1}{\text{s}}$. Tausta on siis pieni osa kokonaisluvusta, ja lähteen osuus $1530$ on hieman kokonaisluvun $1620$ alapuolella.
 
@@ -345,7 +345,7 @@ Järkevyys: rautasuojassa on vain kaksi ja puoli puoliintumispaksuutta, ja $18\,
 
 **Vastaus:** $4{,}5\,\%$, kaksi merkitsevää numeroa. Kokonaispulssimäärän $484$ epävarmuus on noin $\pm 22$ pulssia. Yksittäisen jakson epävarmuus on suhteellisesti paljon suurempi: $\dfrac{7{,}0}{48{,}4} = 14\,\%$.
 
-**Järkevyys:** Pulsseja on kymmenkertaisesti yhden jakson verran, joten suhteellinen epävarmuus pienenee tekijällä $\sqrt{10} = 3{,}16$: $14{,}4\,\% : 3{,}16 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
+**Järkevyys:** Pulsseja on kymmenkertaisesti yhden jakson verran, joten suhteellinen epävarmuus pienenee tekijällä $\sqrt{10} = 3{,}16$: $14{,}37\,\% : 3{,}162 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
 
 ## fy8-12-L2-06
 **Annettu:** lyijyn paksuudet $d = 0$, $3$, $6$, $9$, $12$ ja $15\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $1850$, $1290$, $890$, $640$, $440$ ja $315$; taustasäteilyn pulssimäärä $N_\text{t} = 50$
@@ -431,7 +431,7 @@ Riipus ei siis suojaa 5G:ltä, mutta se tuo ihon lähelle ionisoivaa säteilyä,
 
 **Vastaus:** $14\,\mu\text{eV}$, kaksi merkitsevää numeroa. Taajuudessa $3{,}5\,\text{GHz}$ on kaksi merkitsevää numeroa, ja laatikko hyväksyy myös arvon $14{,}5\,\mu\text{eV}$. Radioaaltofotonin energia on noin miljoona kertaa pienempi kuin elektronin irrottamiseen tarvittava energia, joten radioaallot eivät ionisoi, vaikka intensiteetti olisi suuri. Gammafotonit ionisoivat, koska niiden energia on yli $10^{5}\,\text{eV}$.
 
-**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, ja jakaminen luvulla $1{,}6 \cdot 10^{-19}$ antaa noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radiotaajuuden fotonin energia on miljoonasosia elektronivoltista, ja yksikään ionisaatioon tarvittava energia ($10\,\text{eV}$ tai enemmän) ei lähelläkään tätä.
+**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, ja jakaminen luvulla $1{,}6 \cdot 10^{-19}$ antaa noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radiotaajuuden fotonin energia on miljoonasosia elektronivoltista, ja ionisaatioon tarvittava energia (suuruusluokkaa $10\,\text{eV}$) on satojatuhansia kertoja suurempi.
 
 ## fy8-12-L3-04
 **Annettu:** lähde cesium-137 ($662\,\text{keV}$), paksuudet $d = 0$, $6$, $12$, $18$, $24$ ja $30\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $2640$, $1895$, $1330$, $950$, $685$ ja $495$; tausta $N_\text{t} = 40$; taulukon puoliintumispaksuudet lyijy $5{,}5\,\text{mm}$, rauta $12\,\text{mm}$, alumiini $34\,\text{mm}$, betoni $39\,\text{mm}$, vesi $81\,\text{mm}$
@@ -467,7 +467,7 @@ Pidempi mittausaika kasvattaa pulssien määrää, ja suhteellinen epävarmuus p
 
 **Kysytty:** lähteen aktiivisuus $A$ kilobecquereleinä
 
-**Periaate:** Tausta vähennetään ensin, ja nettopulssitaajuus kertoo, kuinka monta fotonia sekunnissa osuu putkeen. Näistä fotoneista vain osuus $\eta$ lähtee putken suuntaan, ja lyijyseinä vaimentaa fotonit vaimenemislain mukaan. Aktiivisuus on hajoamisten määrä sekunnissa, ja jokainen hajoaminen lähettää oletuksen mukaan yhden fotonin, joten lähteen fotonit sekunnissa saadaan jakamalla pulssitaajuus putkeen asti pääsevällä osuudella.
+**Periaate:** Tausta vähennetään ensin, ja nettopulssitaajuus kertoo, kuinka monta fotonia sekunnissa osuu putkeen. Lähteen fotoneista vain osuus $\eta$ lähtee putken suuntaan, ja lyijyseinä vaimentaa fotonit vaimenemislain mukaan. Aktiivisuus on hajoamisten määrä sekunnissa, ja jokainen hajoaminen lähettää oletuksen mukaan yhden fotonin, joten lähteen fotonit sekunnissa saadaan jakamalla pulssitaajuus putkeen asti pääsevällä osuudella.
 
 **Kaava:** $R = \dfrac{N_\text{l,ka} - N_\text{t,ka}}{t}$, josta:
 
@@ -502,7 +502,7 @@ $$, kuten mitattiin. Kohdan d) perustelu: GM-putki havaitsee gammafotoneista vai
 
 **Periaate:** Todennäköisin vuorovaikutus on se, jonka osuus on taulukossa suurin; välissä olevalla energialla katsotaan lähimpiä rivejä. Valosähköisen absorption todennäköisyys kasvaa voimakkaasti järjestysluvun mukana ja pienenee energian kasvaessa. Parinmuodostuksessa fotonin energia muuttuu kahden hiukkasen lepoenergiaksi ja liike-energiaksi, joten energian säilymisen mukaan fotonin energian on oltava vähintään kahden elektronin lepoenergia.
 
-**Kuvaajan lukeminen:** (1) Vesi, $0{,}05\,\text{MeV}$: Compton $84\,\%$. (2) Lyijy, $0{,}05\,\text{MeV}$: valosähköinen $99\,\%$. (3) $662\,\text{keV}$ on rivien $0{,}5$ ja $1{,}0\,\text{MeV}$ välissä, ja vedessä Comptonin osuus on molemmilla $100\,\%$. (4) Lyijy, $20\,\text{MeV}$: pari $88\,\%$.
+**Kuvaajan lukeminen:** (1) Vesi, $0{,}05\,\text{MeV}$: Compton $87\,\%$. (2) Lyijy, $0{,}05\,\text{MeV}$: valosähköinen $99\,\%$. (3) $662\,\text{keV}$ on rivien $0{,}5$ ja $1{,}0\,\text{MeV}$ välissä, ja vedessä Comptonin osuus on molemmilla $100\,\%$. (4) Lyijy, $20\,\text{MeV}$: pari $88\,\%$.
 
 **Kaava:** $E_\gamma = 2m_ec^2 + E_\text{k}$, josta $E_\text{k} = E_\gamma - 2m_ec^2$
 
@@ -538,7 +538,7 @@ Röntgenkuvauksen fotonit ovat juuri tällä energia-alueella, joten ohutkin lyi
 Puoliintumispaksuuksien lukumäärä on $\dfrac{30\,\text{mm}}{12\,\text{mm}} = 2{,}5$.
 
 **Sijoitus:** $R = 800\,\text{pulssia/min} \cdot \left(\tfrac{1}{2}\right)^{2{,}5} = 800\,\text{pulssia/min} \cdot 0{,}17678 = 141{,}42\,\text{pulssia/min}$
-**Vastaus:** $140\,\text{pulssia/min}$ ($141{,}4$ käy myös), kaksi merkitsevää numeroa kuten luetussa puoliintumispaksuudessa $12\,\text{mm}$.
+**Vastaus:** $140\,\text{min}^{-1}$ eli pulsseja minuutissa ($141{,}4$ käy myös), kaksi merkitsevää numeroa kuten luetussa puoliintumispaksuudessa $12\,\text{mm}$.
 **Järkevyys:** Paksuudessa $24\,\text{mm}$ on kaksi puoliintumispaksuutta ja pulssitaajuus $200\,\text{pulssia/min}$, paksuudessa $36\,\text{mm}$ kolme ja $100\,\text{pulssia/min}$. Paksuus $30\,\text{mm}$ on näiden puolivälissä, joten tulos $140\,\text{pulssia/min}$ on arvojen $200$ ja $100$ välissä.
 
 ## fy8-12-L3-07

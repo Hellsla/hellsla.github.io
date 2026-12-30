@@ -123,7 +123,10 @@ new p5((p) => {
     if (Math.abs(s.F) > 1e-6) {
       const L = s.F * SF;
       arrowV(201, 196, L, RED, 3.5);
-      lab('$\\overline{F}$', 214, 196 - L + (L > 0 ? fh * 0.4 : 0), 'l', fh, RED);
+      const fy = 196 - L + (L > 0 ? fh * 0.4 : 0);            // a light backing: the tag stays readable on the dark yoke
+      p.textSize(fh); const fw = p.textWidth('$\\overline{F}$');
+      p.noStroke(); p.fill(255, 255, 255, 235); p.rect(214 - 3, fy - fh * 1.05, fw + 6, fh * 1.45, 4);
+      lab('$\\overline{F}$', 214, fy, 'l', fh, RED);
     }
   }
 

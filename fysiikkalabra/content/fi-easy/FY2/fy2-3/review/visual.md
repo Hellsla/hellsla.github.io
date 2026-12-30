@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2ce2deed1bc1b212
+CONTENT-HASH: cd2707a933653088
 
 ## Blocking
-(none)
 
 ## Polish
-- (none)
 
 ## Checked
-batch delta review: the diff only adds Pysähdy ja mieti blocks; opened fy2-1 stage-selita-390-2 and theory-1280-1 and fy2-3 theory-1280-2 (block style, KaTeX maths, Vastaus details, spacing and placement are consistent and clean at both widths); the other lessons' blocks use the same component and the source holds no markdown or plain-quantity problems; figures unchanged and not re-opened.
+- Delta: fy2-3-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

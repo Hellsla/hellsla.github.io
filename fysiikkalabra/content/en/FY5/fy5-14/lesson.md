@@ -9,7 +9,7 @@
 ## Key idea
 
 ### Sound is a longitudinal pressure wave
-The cone of a loudspeaker or the string of a guitar vibrates and pushes the air particles alternately forward and backward. The particles do not travel along with the sound. They vibrate in place along the direction in which the wave travels, so sound in air is a longitudinal wave (chapter *How waves form and travel*). Where the particles bunch together, a compression forms, where the pressure is slightly higher than the normal air pressure $p_0$. Between the compressions lie rarefactions, where the pressure is lower. The pressure variation is small: in ordinary speech it is about $0.02\,\text{Pa}$, while the air pressure is about $101\,\text{kPa}$. Sound needs a medium such as a gas, a liquid or a solid. In a vacuum, sound does not travel.
+The cone of a loudspeaker or the string of a guitar vibrates and pushes the air particles alternately forward and backward. The particles do not travel along with the sound. They vibrate in place along the direction in which the wave travels, so sound in air is a longitudinal wave (chapter *How waves form and travel*). Where the particles bunch together, a compression forms, where the pressure is slightly higher than the normal air pressure $p_0$. Between the compressions lie rarefactions, where the pressure is lower. The pressure variation is small: in ordinary speech it is about $0.02\,\text{Pa}$, while the air pressure is about $101\,\text{kPa}$. Sound needs a medium such as a gas, a liquid or a solid. In a vacuum, sound does not travel. In a solid, transverse waves can travel as well.
 
 <svg data-fig="pitkittainen" viewBox="0 0 600 356" role="img" aria-label="Schematic figure, not to scale. At the top left is a loudspeaker with air in a tube in front of it. The air particles are drawn as blue dots, in places close together and in places far apart: the dense places are compressions and the sparse ones rarefactions. The particles vibrate back and forth along the direction in which the wave travels, shown by a small double-headed arrow, and the wave travels to the right, shown by a blue arrow. Below is the pressure at the same moment as a function of position: the curve varies on both sides of the normal air pressure p0, and its peaks are at the compressions. The distance between two neighbouring compressions is the wavelength lambda." style="max-width:100%;font-size:24px">
   <rect x="86" y="70" width="470" height="68" fill="#eef5f9"/>
@@ -289,9 +289,9 @@ Pitch is determined by frequency: the higher the frequency, the higher the sound
   <foreignObject x="168" y="241.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{hearing}$</div></foreignObject>
   <foreignObject x="331" y="241.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ultrasound}$</div></foreignObject>
   <line x1="119.5" y1="166" x2="119.5" y2="152" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="84.5" y="125.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{Hz}$</div></foreignObject>
+  <foreignObject x="123.5" y="125.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$20\,\text{Hz}$</div></foreignObject>
   <line x1="311.5" y1="166" x2="311.5" y2="152" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="270" y="125.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{kHz}$</div></foreignObject>
+  <foreignObject x="224.5" y="125.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$20\,\text{kHz}$</div></foreignObject>
   <line x1="36" y1="48" x2="36" y2="164" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <circle cx="36" cy="181" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
   <foreignObject x="30" y="19.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{earthquake}$</div></foreignObject>
@@ -316,7 +316,7 @@ A flute, a violin and a singer can produce the same note, and yet they sound dif
 ```latex
 f_n = n f_1, \quad n = 1, 2, 3, \ldots
 ```
-where $f_n$ is the $n$th frequency of the series (Hz) and $f_1$ is the fundamental frequency (Hz). We hear the pitch from the fundamental frequency. The timbre depends on how strong the overtones are compared with the fundamental frequency. A tuning fork produces an almost pure sine wave that contains only the fundamental frequency.
+where $f_n$ is the $n$th frequency of the series (Hz) and $f_1$ is the fundamental frequency (Hz). The members of the series are called partials or harmonics: the first partial is the fundamental frequency $f_1$, and the second partial $2f_1$ is the first overtone. We hear the pitch from the fundamental frequency. The timbre depends on how strong the overtones are compared with the fundamental frequency. A tuning fork produces an almost pure sine wave that contains only the fundamental frequency. Not all instruments have harmonic overtones: percussion instruments, for example, do not.
 
 <svg data-fig="sointi" viewBox="0 0 600 372" role="img" aria-label="Schematic figure of two sounds with the same fundamental frequency of 220 hertz. At the top a tuning fork, at the bottom a guitar. On the left is pressure as a function of time: the curve of the tuning fork is a sine wave, the curve of the guitar is more complicated, but the period T of both curves is the same. On the right is the spectrum, that is, the FFT graph, of each sound: the tuning fork has one peak at 220 hertz, the guitar has peaks at 220, 440, 660, 880 and 1100 hertz, that is, at multiples of the fundamental frequency, and the peaks get smaller as the frequency increases." style="max-width:100%;font-size:24px">
   <foreignObject x="171" y="7.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$p(t)$</div></foreignObject>
@@ -381,7 +381,7 @@ The fundamental frequency is the lowest peak, $250\,\text{Hz}$. The other peaks 
 ```
 
 ### The FFT spectrum
-A microphone measures the variation of air pressure as a function of time. From this series of measurements the measuring program calculates the spectrum of the sound, that is, the FFT graph (*Fast Fourier Transform*). The spectrum shows which frequencies are in the sound and how strong they are. Each sinusoidal component of the sound appears as a peak at its own frequency, in the same way as in the chapter *When waves combine: superposition and interference* a complicated wave was built as a sum of sine waves. In the spectrum of an instrument the peaks are at the frequencies of the harmonic series, so the spacing of neighbouring peaks is the fundamental frequency. The fundamental frequency is usually also the frequency of the lowest peak, but the highest peak is not always at the fundamental frequency.
+A microphone measures the variation of air pressure as a function of time. From this series of measurements the measuring program calculates the spectrum of the sound, that is, the FFT graph (*Fast Fourier Transform*). The spectrum shows which frequencies are in the sound and how strong they are. Each sinusoidal component of the sound appears as a peak at its own frequency, in the same way as in the chapter *When waves combine: superposition and interference* a complicated wave was built as a sum of sine waves. In the spectrum of a string or wind instrument the peaks are approximately at the frequencies of the harmonic series. For a string and for a pipe open at both ends, the spacing of neighbouring peaks is the fundamental frequency; for a pipe closed at one end, the spacing is twice the fundamental frequency. The fundamental frequency is usually also the frequency of the lowest peak, but the highest peak is not always at the fundamental frequency.
 
 ## Formula: Beats and the Doppler effect
 
@@ -410,7 +410,7 @@ where $f_\text{H}$ is the beat frequency (Hz) and $f_1$ and $f_2$ are the freque
   <line x1="124" y1="184" x2="124" y2="286" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <line x1="342" y1="184" x2="342" y2="286" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <path d="M124,282 V290 H342 V282" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
-  <foreignObject x="216.5" y="301.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$T_\text{H}$</span></div></foreignObject>
+  <foreignObject x="216.5" y="305.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_\text{H}$</div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -424,11 +424,11 @@ Beats are used for tuning instruments. When a string is tightened towards the fr
 <figure class="unit-photo"><img src="pics/fy5/ambulance-panning.webp" alt="A white ambulance drives along a street. The ambulance is sharp, but the background and the high-rise buildings are blurred horizontally."><figcaption>An ambulance on the move in Toronto. The camera turned with the vehicle, so the background is blurred. As the ambulance approaches, the siren sounds higher, and as it moves away, lower.</figcaption></figure>
 
 ### The Doppler effect when the source moves
-When a sound source moves, each wavefront starts from the point where the source is at that moment and spreads through the air at speed $v$ in every direction. The period of the source is $T_0 = \tfrac{1}{f_0}$. During that time the previous wavefront travels a distance $v T_0$, but the source travels after it a distance $v_\text{L} T_0$. In front of the source the spacing of the wavefronts, that is, the wavelength, is therefore $(v - v_\text{L}) T_0$, and behind the source it is $(v + v_\text{L}) T_0$. A listener at rest hears the frequency $f = \tfrac{v}{\lambda}$, so an approaching source sounds higher and a receding source lower.
+When a sound source moves, each wavefront starts from the point where the source is at that moment and spreads through the air at speed $v$ in every direction. The period of the source is $T_0 = \tfrac{1}{f_0}$. During that time the previous wavefront travels a distance $v T_0$, but the source follows it and travels a distance $v_\text{L} T_0$. In front of the source the spacing of the wavefronts, that is, the wavelength, is therefore $(v - v_\text{L}) T_0$, and behind the source it is $(v + v_\text{L}) T_0$. A listener at rest hears the frequency $f = \tfrac{v}{\lambda}$, so an approaching source sounds higher and a receding source lower.
 
 <svg data-fig="doppler" viewBox="0 0 600 424" role="img" aria-label="Schematic figure seen from above, two situations one below the other. At the top the source moves to the right at 0.4 times the speed of sound, shown by a blue velocity arrow. The wavefronts are circles that have started from earlier positions of the source, so they are close together in front of the source and far apart behind it. In the direction of listener A on the right the wavelength lambda A is short, and in the direction of listener B on the left the wavelength lambda B is long. At the bottom the source is at rest and the wavefronts are concentric circles at equal intervals. The listener moves to the left towards the source, shown by a blue velocity arrow; the wavelength lambda is the same in all directions." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-14-doppler.webp" x="0" y="0" width="600" height="432.5" preserveAspectRatio="none"/>
-  <foreignObject x="384" y="65.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_\text{L}$</div></foreignObject>
+  <foreignObject x="384" y="65.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}_\text{L}$</span></div></foreignObject>
   <foreignObject x="556" y="169.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
   <foreignObject x="24" y="169.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
   <foreignObject x="352.5" y="189.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\lambda_\text{A}$</div></foreignObject>
@@ -442,7 +442,7 @@ When a sound source moves, each wavefront starts from the point where the source
 ```pysahdy
 Why is the wavelength shorter in front of a moving sound source than behind it?
 ---
-The source keeps moving forward after the previous wavefront. In front, the wavefronts are therefore closer together, and behind the source they are farther apart.
+The source keeps moving forward behind the previous wavefront. In front, the wavefronts are therefore closer together, and behind the source they are farther apart.
 ```
 
 ### The Doppler effect when the listener moves
@@ -468,6 +468,39 @@ where $v_\text{H}$ is the speed of the listener, or observer (m/s), and the othe
 The right formula can be checked with a rule: approaching raises the frequency heard and moving away lowers it. So choose the formula that gives $f > f_0$ when approaching and $f < f_0$ when moving away. The speeds are measured relative to the air, which is at rest, that is, there is no wind. The formulas apply to motion along the straight line between the source and the listener, and they hold when only one of them moves and the speed of the source is less than the speed of sound. When the speed is much smaller than the speed of sound, both formulas give almost the same change, about $f_0 \cdot \tfrac{v_\text{L}}{v}$ or $f_0 \cdot \tfrac{v_\text{H}}{v}$.
 
 ## Worked example
+The A string of a violin is tuned with a tuning fork whose frequency is $440\,\text{Hz}$. When the string and the tuning fork sound at the same time, $3$ loud moments are heard every second. When the string is tightened slightly, the beating slows down. What was the frequency of the string before it was tightened?
+
+<!-- vaihe -->
+
+**Given and asked.** The frequency of the tuning fork is $f_\text{fork} = 440\,\text{Hz}$ and the beat frequency is $f_\text{H} = 3\,\text{Hz}$. Tightening slows the beating.
+
+We are asked for the frequency of the string $f_\text{string}$ before it was tightened.
+
+<!-- vaihe -->
+
+**Principle.** The beat frequency is the magnitude of the difference of the frequencies, $f_\text{H} = |f_1 - f_2|$. It does not tell which frequency is higher, so a second observation is needed.
+
+<!-- vaihe -->
+
+**Formula solved.** $f_\text{string} = f_\text{fork} - f_\text{H}$ or $f_\text{string} = f_\text{fork} + f_\text{H}$.
+
+<!-- vaihe -->
+
+**Unit conversions.** Both frequencies are in hertz, so no conversions are needed.
+
+<!-- vaihe -->
+
+**Substitution.** $440\,\text{Hz} - 3\,\text{Hz} = 437\,\text{Hz}$ or $440\,\text{Hz} + 3\,\text{Hz} = 443\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Answer.** Tightening increases the speed of the wave in the string and raises the frequency (chapter *Standing waves: nodes, antinodes and natural frequencies*). The beating slowed down, so the difference became smaller, which means that the string was below the tuning fork: $437\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Reasonableness.** If the string had been at $443\,\text{Hz}$, tightening would have increased the difference and the beating would have sped up.
+
+## Extension example {Syventävä esimerkki}
 A train runs along a straight track at a steady speed of $108\,\text{km/h}$ and sounds a horn whose frequency is $311\,\text{Hz}$. A passenger stands on the platform right next to the track, so the train comes straight towards them and then moves straight away from them. What frequency does the passenger hear as the train approaches and what frequency as it moves away, and by how much does the frequency drop at the moment the train passes? The air is calm, and the speed of sound is $340\,\text{m/s}$.
 
 <!-- vaihe -->
@@ -521,11 +554,11 @@ f_2 &= f_0 \cdot \frac{v}{v + v_\text{L}} \\
 ## Common misconception
 Many people think that the sound of an approaching siren keeps rising as the car gets closer. The frequency heard, however, depends on the speed, not on the distance. When an ambulance drives at a steady speed straight towards the listener, the frequency heard is the same throughout the approach and higher than $f_0$, and at the moment of passing it drops. As the car approaches, the loudness grows, not the pitch. If the listener stands at the side of the road, the change happens gradually during the passing, because only the part of the velocity that points towards the listener or away from them affects the frequency heard.
 
-Another mistake is to think that the motion of the source changes the speed of sound or the frequency of the source itself. Sound travels relative to the air at speed $v$ whether the source moves or not, and the siren vibrates at the frequency $f_0$ all the time. A moving source changes the wavelength, and a moving listener changes how often they meet wavefronts. A third mistake is to read the pitch from a spectrum as the frequency of the highest peak: the fundamental frequency is the lowest frequency of the harmonic series and the spacing of the peaks, even if some overtone is stronger than it.
+Another mistake is to think that the motion of the source changes the speed of sound or the frequency of the source itself. Sound travels relative to the air at speed $v$ whether the source moves or not, and the siren vibrates at the frequency $f_0$ all the time. A moving source changes the wavelength, and a moving listener changes how often they meet wavefronts. A third mistake is to read the pitch from a spectrum as the frequency of the highest peak: the fundamental frequency is the lowest frequency of the harmonic series, even if some overtone is stronger than it.
 
 ## Summary
-- Sound is a longitudinal pressure wave in which compressions and rarefactions travel through a medium. The speed of sound depends on the medium and, in a gas, on the temperature; in air it is about $340\,\text{m/s}$. The speed is determined by measuring the travel time of sound over a known distance.
+- Sound in air and in liquids is a longitudinal pressure wave in which compressions and rarefactions travel through a medium. The speed of sound depends on the medium and, in a gas, on the temperature; in air it is about $340\,\text{m/s}$. The speed is determined by measuring the travel time of sound over a known distance.
 - Pitch is determined by frequency. The human range of hearing is about $20\,\text{Hz}$–$20\,\text{kHz}$; lower sound is infrasound and higher is ultrasound.
-- Timbre depends on the strengths of the overtones. The partials of an instrument form the harmonic series $f_n = n f_1$, and the FFT spectrum shows them as peaks.
+- Timbre depends on the strengths of the overtones. The partials of string and wind instruments form approximately the harmonic series $f_n = n f_1$, and the FFT spectrum shows them as peaks.
 - When two sounds of almost the same frequency sound together, beats are heard with the frequency $f_\text{H} = |f_1 - f_2|$.
 - The Doppler effect: approaching raises and moving away lowers the frequency heard. Further information: for a moving source $f = f_0 \cdot \tfrac{v}{v - v_\text{L}}$ when approaching and $f = f_0 \cdot \tfrac{v}{v + v_\text{L}}$ when moving away, for a moving listener $f = f_0 \cdot \tfrac{v + v_\text{H}}{v}$ when approaching and $f = f_0 \cdot \tfrac{v - v_\text{H}}{v}$ when moving away.

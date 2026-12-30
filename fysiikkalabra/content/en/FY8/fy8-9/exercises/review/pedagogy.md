@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 98d0abefe74ca1fe
-SCOPE: delta added-exercise from 6208a74f43bed2d5 base 267855b7335a
+CONTENT-HASH: 9c5c9efe25200dc9
 
 ## Blocking
 
 ## Polish
-- fy8-9-L2-11 — five steps (isotope share, mole count, lambda, year-to-second, A) are heavy for "in your head" at level 2; consider giving N_A and the share as a hint or moving it to level 3.
-- solutions.md — the quantity of substance n = m/M is not in the brief; name it in the Principle.
+- content/en/FY8/fy8-9/exercises/solutions.md:444 — the reading note says the 2 % tolerance separates the result from 73.7 s, while the new answer line gives an uncertainty of about ±5 s, which covers 73.7 s; a student may find this contradictory — add that the ±5 s is the random variation of a repeated measurement, whereas the 2 % check applies to these given readings.
 
 ## Checked
-- Authentic context (K-40 in the body) that links to dose chapters; real data; distractors reflect real slips (percent, all atoms, years); numbers verified.
-- Uses A = lambda N and lambda = ln2/T from the lesson; not a repeat.
-- Solution stages and reasonableness are clear.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- L2-09: about 71 s (70.9 also accepted) lies inside the task tolerance of 2 %.
+- The uncertainty estimate (√58 ≈ 8 counts, about ±5 s) is stated in words a student can follow and is of the right size.

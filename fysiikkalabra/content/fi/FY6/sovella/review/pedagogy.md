@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8bc437a6bc72e9
+CONTENT-HASH: 27b428eedd0ad15c
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-s2 b: the criterion says "17 W" while the stored answer is 16,7 W; state once which to give.
-- fy6-s4 a: the answer is 14,85 J (about 14,9 J); the rubric detail could say so.
-- fy6-s4 rubric: check that punctuation after the aligned blocks does not sit alone on a line.
+- s1-b asks what E and R_s say about the battery, but no rubric criterion covers that interpretation.
+- s2-d solution says twice that a small overload need not blow the fuse soon.
+- s1 stem: the ryömiminen / ajautumisnopeus aside is not needed in the task.
+- s4-c: "kaksi merkitsevää numeroa kuten keston 1,0 ms tarkkuus" is clumsy.
 
 ## Checked
-- Round 4 change: the fy6-s4 rubric step ΔE = 14,85 J - 7,99 J = 6,86 J is now a two-row aligned block; numbers unchanged (14,85 J, 7,99 J, 6,86 J, 46,2 %). Nothing else differs from the PASS of round 3.
-- Independent application: four tasks differ in situation and competency, each with four connected parts of rising demand. No heading or prompt names the model or formula.
-- Source material is interpreted; rubrics are specific and observable; solutions show symbolic work before numbers; common mistakes are real.
-- Workload fits a 2 op module-end set; variety and course-goal coverage are good. Coverage gaps not re-opened.
-- Hash verified: 2d8bc437a6bc72e9.
+Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. The removed intro sentence drops a general instruction; the reasonableness criterion remains visible in the rubric itself. Demand, rubrics and solutions are unchanged.

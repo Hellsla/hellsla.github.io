@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 10e193e3b10fca9c
-SCOPE: delta wording from e905c2c9ca243e0d base 29052af
+CONTENT-HASH: 8d75fd03af7e8250
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: en. Hash 10e193e3b10fca9c at start and end.
+- Delta: answer 37.841 MeV matches the data (1115.683 − 938.272 − 139.570); the solution reads well and 37.84 stays within tolerance. Hash unchanged.

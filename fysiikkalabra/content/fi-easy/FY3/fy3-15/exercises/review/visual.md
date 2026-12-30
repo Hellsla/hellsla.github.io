@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8b4adce2afe51ab5
-SCOPE: delta added-exercise from a14dcf70d249d4ff base 59cea5741c08
+CONTENT-HASH: 1f644a74d145f514
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] solutions.md fy3-15-L2-10 — P_o is shown once as a lone display line and again in the aligned block; keep one.
-- [Minor] solutions.md fy3-15-L2-10 — "Kerroin 1,7 on selvästi alle puolen välin" differs from the set's rule (factor over 3 rounds up); write "alle 3".
+- [Minor] solutions.md fy3-15-L1-03 — Annettu says "säteilyn teho pinta-alaa kohti", Periaate and Vastaus say "intensiteetti" without linking them — write "intensiteetti (teho pinta-alaa kohti) $I$" in Annettu, as fy3-12-L3-04 does.
 
 ## Checked
-- Delta: fy3-15-L2-10 (open-exercises-L2-1280-11, -12): feedback, Annettu, two-step chain, Järkevyys. Nothing clipped.
+- Delta at 390 px: L1-03, L1-05, L2-04, L3-05; at 1280 px: L1-05.
+- Captures current for this hash (stamp); own element captures from preview/fi-easy with solutions open.
+- Changed text, maths and surrounding layout: no clipping or overflow seen. Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

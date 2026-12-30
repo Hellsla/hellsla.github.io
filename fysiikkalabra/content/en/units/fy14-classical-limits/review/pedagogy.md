@@ -1,7 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 89245a96de8c6c60
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 7bd00af19bed00b8
 
-1. Blocking: none
-   Polish: box 3 (after the catastrophe figure) answers with 'the measured curve falls to zero', which the next sentence states; consider dropping that clause from the answer. Box 4 nearly repeats the paragraph above it, so it is recall, not reasoning.
-2. Checked: each added box for answerability from the preceding paragraph, one idea, short, question last, answer teaches the reason, position (not inside derivation, worked example or list; not pre-empting the next paragraph), duplication with inquiry.json, reading level.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of commit 7cf42db1bc, not a full review. The only change for this unit is the shared timeline card "Two-thirds of ITER's core in place", which now adds that the seventh module followed in late November 2026. The card reads consistently with its July 2026 title and date, and a text search of the unit found nothing that depends on the module count.

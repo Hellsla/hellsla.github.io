@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 309dda9004ec4ead
+CONTENT-HASH: 11668faeda99d164
+
 ## Blocking
 (none)
+
 ## Polish
 (none)
+
 ## Checked
-- Delta: Kaava rows start from the basic definitions (W = Fs, eta = W/Q1, Q1 = Q2 + W) and combine them last; aligned one step per row.
-- Single-equation Kaava rows left as they were are fine.
-- The packet diff shows the aligned blocks collapsed to one line; the file on disk has them on separate rows and balanced `$$`.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta: kaasun tekemä työ W_k vastaa oppitunnin merkintää ja erottuu kaasuun tehdystä työstä W = −W_k.
+- L3-05:n tehtävä nimeää W_k:n; "Taulukon lukeminen" vastaa aineistoa.
+- Kierroksen nettotyö on nyt sanottu erikseen. Kuvakaappauksia ei avattu.

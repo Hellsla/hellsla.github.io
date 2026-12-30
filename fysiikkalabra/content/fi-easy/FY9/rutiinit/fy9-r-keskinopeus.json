@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Keskinopeus",
+ "variantit": {
+  "kv-ms": {
+   "tilanne": {
+    "keskusta": "Raitiovaunu ajaa keskustassa pysäkiltä seuraavalle. Pysäkkien väli on ${{dx}}\\,\\text{m}$. Matkan aika on ${{dt}}\\,\\text{s}$.",
+    "kampus": "Raitiovaunu ajaa yliopiston alueen ohi pysäkiltä seuraavalle. Pysäkkien väli on ${{dx}}\\,\\text{m}$. Matkan aika on ${{dt}}\\,\\text{s}$.",
+    "esikaupunki": "Raitiovaunu ajaa kaupungin laidalla pysäkiltä seuraavalle. Pysäkkien väli on ${{dx}}\\,\\text{m}$. Matkan aika on ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske raitiovaunun keskinopeus. Anna vastaus yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta x={{dx}}\\,\\text{m}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: keskinopeus $v_\\text{k}$ yksikössä $\\text{m/s}$.",
+    "**Periaate.** Keskinopeus kertoo, kuinka paljon paikka muuttuu yhdessä sekunnissa. Raitiovaunu kulkee koko ajan samaan suuntaan.",
+    "**Kaava.** $v_\\text{k}=\\dfrac{\\Delta x}{\\Delta t}$",
+    "**Muunnokset.** Ei tarvita: matka on metreinä ja aika sekunteina.",
+    "**Laskeminen.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}$",
+    "**Vastaus.** $v_\\text{k}={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: ${{a}}\\,\\text{m/s}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. Kaupungissa raitiovaunun keskinopeus on alle $10\\,\\text{m/s}$."
+   ],
+   "kuva_alt": "Raitiovaunu ajaa kaupungin kadulla kahden pysäkin välillä."
+  },
+  "kv-kmh": {
+   "tilanne": {
+    "keskusta": "Raitiovaunu ajaa keskustassa pysäkiltä seuraavalle. Pysäkkien väli on ${{dx}}\\,\\text{m}$. Matkan aika on ${{dt}}\\,\\text{s}$.",
+    "kampus": "Raitiovaunu ajaa yliopiston alueen ohi pysäkiltä seuraavalle. Pysäkkien väli on ${{dx}}\\,\\text{m}$. Matkan aika on ${{dt}}\\,\\text{s}$.",
+    "esikaupunki": "Raitiovaunu ajaa kaupungin laidalla pysäkiltä seuraavalle. Pysäkkien väli on ${{dx}}\\,\\text{m}$. Matkan aika on ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske raitiovaunun keskinopeus. Anna vastaus yksikössä $\\text{km/h}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta x={{dx}}\\,\\text{m}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: keskinopeus $v_\\text{k}$ yksikössä $\\text{km/h}$.",
+    "**Periaate.** Keskinopeus kertoo, kuinka paljon paikka muuttuu yhdessä sekunnissa. Raitiovaunu kulkee koko ajan samaan suuntaan.",
+    "**Kaava.** $v_\\text{k}=\\dfrac{\\Delta x}{\\Delta t}$",
+    "**Muunnokset.** Jakolasku antaa tuloksen yksikössä $\\text{m/s}$. Muunnos: $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$.",
+    "**Laskeminen.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}\\cdot\\dfrac{3{,}6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
+    "**Vastaus.** $v_\\text{k}={{a}}\\,\\text{km/h}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\,\\text{km/h} }{3{,}6}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. Kaupungissa raitiovaunun keskinopeus on yleensä alle $35\\,\\text{km/h}$."
+   ],
+   "kuva_alt": "Raitiovaunu ajaa kaupungin kadulla kahden pysäkin välillä."
+  },
+  "kv-km-min": {
+   "tilanne": {
+    "juoksija": "Juoksija juoksee suoraa tietä. Matka on ${{dx}}\\,\\text{km}$ ja aika ${{dt}}\\,\\text{min}$.",
+    "pyoraily": "Pyöräilijä ajaa suoraa pyörätietä. Matka on ${{dx}}\\,\\text{km}$ ja aika ${{dt}}\\,\\text{min}$.",
+    "bussi": "Bussi ajaa suoraa maantietä. Matka on ${{dx}}\\,\\text{km}$ ja aika ${{dt}}\\,\\text{min}$."
+   },
+   "kysymys": "Laske keskinopeus. Anna vastaus yksikössä $\\text{km/h}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta x={{dx}}\\,\\text{km}$, $\\Delta t={{dt}}\\,\\text{min}$. Kysytty: keskinopeus $v_\\text{k}$ yksikössä $\\text{km/h}$.",
+    "**Periaate.** Keskinopeus on matka jaettuna ajalla. Liike kulkee koko ajan samaan suuntaan.",
+    "**Kaava.** $v_\\text{k}=\\dfrac{\\Delta x}{\\Delta t}$",
+    "**Muunnokset.** Aika on minuutteina ja vastaus halutaan yksikössä $\\text{km/h}$. Muunnos: $1\\,\\text{h}=60\\,\\text{min}$.",
+    "**Laskeminen.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{km}}{{{dt}}\\,\\text{min}}\\cdot\\dfrac{60\\,\\text{min}}{1\\,\\text{h}}$",
+    "**Vastaus.** $v_\\text{k}={{a}}\\,\\text{km/h}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: aika tunneina on $\\dfrac{ {{dt}} }{60}\\,\\text{h}$, ja $v_\\text{k}\\,\\Delta t\\approx{{dx}}\\,\\text{km}$."
+   ]
+  }
+ },
+ "virheet": {
+  "kv-ms-kaanteinen": "Jakolasku on väärin päin. Jaa matka ajalla, älä aikaa matkalla.",
+  "kv-ms-kertolasku": "Älä kerro matkaa ajalla. Keskinopeus on matka jaettuna ajalla.",
+  "kv-kmh-ei-kmh": "Tulos on vielä yksikössä $\\text{m/s}$. Kysytty yksikkö on $\\text{km/h}$: $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$.",
+  "kv-kmh-jako36": "Muunnos meni väärin päin. Kun muutat $\\text{m/s}$ yksiköksi $\\text{km/h}$, kerro luvulla $3{,}6$.",
+  "kv-km-min-ei-h": "Aika on vielä minuutteina. Vastaus on yksikössä $\\text{km/h}$, joten muunna aika tunneiksi: $1\\,\\text{h}=60\\,\\text{min}$.",
+  "kv-km-min-kerto-h": "Älä kerro matkaa ajalla. Keskinopeus on matka jaettuna ajalla."
+ }
+}

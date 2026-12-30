@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5e4db0f7a7bebc33
+CONTENT-HASH: b5a8d1d7a3c374af
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Ennuste 2 option thumbnails — tick numbers and axis labels are small (about 7 px at 1280 px in two columns); acceptable as option sketches.
+- none
 
 ## Checked
-- stage-ennusta-390-2: three option figures inside clickable rows, no clipping or overflow; graphs match their option texts (shallower, steeper, offset).
-- open-ennusta-1280-2: two-column option grid, feedback opens inside the card, layout intact.
-- Changed feedback texts read in the diff: short sentences, units in LaTeX ($2{,}70\,\text{g/cm}^3$), clear for S2 readers.
+- batch delta review: all fig-390, fig-row-1280, open-tarkista-1280 (new precision justification in the pine-cube solution renders cleanly, 4,00 kg in the chain and 4,0 kg as answer explained), stage-herata-390. Other changed feedback judged from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

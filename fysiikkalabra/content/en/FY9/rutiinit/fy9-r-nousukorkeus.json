@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Rise height from energy",
+ "variantit": {
+  "nk-ms": {
+   "tilanne": {
+    "pallo": "A ball is thrown straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "suihkulahde": "The water of a fountain shoots straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "trampoliini": "A jumper leaves a trampoline straight upwards. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Ignore air resistance and friction. What is the rise height above the starting point? Give the answer in metres.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the rise height $h$.",
+    "**Principle.** Air resistance and friction are ignored, so mechanical energy is conserved. At the highest point the kinetic energy has become potential energy.",
+    "**Formula.** $\\tfrac12 mv^2=mgh$, so $h=\\dfrac{v^2}{2g}$",
+    "**Conversions.** Not needed: the speed is in $\\text{m/s}$.",
+    "**Substitution.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
+    "**Answer.** $h={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the reverse calculation $v=\\sqrt{2gh}$ gives back the initial speed ${{v}}\\,\\text{m/s}$. The mass cancels, so the height does not depend on the mass."
+   ]
+  },
+  "nk-kmh": {
+   "tilanne": {
+    "pyora": "A cyclist coasts up a hill without pedalling. The initial speed is ${{v}}\\,\\text{km/h}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pallo": "A ball is kicked straight up. The initial speed is ${{v}}\\,\\text{km/h}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "skeitti": "A skateboarder rolls up a ramp. The initial speed is ${{v}}\\,\\text{km/h}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Ignore air resistance and friction. What is the rise height above the starting point? Give the answer in metres.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{km/h}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the rise height $h$.",
+    "**Principle.** Air resistance and friction are ignored, so mechanical energy is conserved. At the highest point the kinetic energy has become potential energy.",
+    "**Formula.** $\\tfrac12 mv^2=mgh$, so $h=\\dfrac{v^2}{2g}$",
+    "**Conversions.** Convert the speed to $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3.6}\\,\\text{m/s}$.",
+    "**Substitution.** $h=\\dfrac{(\\frac{ {{v}} }{3.6}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
+    "**Answer.** $h={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the reverse calculation $v=\\sqrt{2gh}$ gives back the initial speed ${{v}}\\,\\text{km/h}$. The mass cancels, so the height does not depend on the mass."
+   ]
+  },
+  "nk-cm": {
+   "tilanne": {
+    "sammakko": "A frog jumps straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "koripallo": "A basketball player jumps straight up. Consider the motion of the centre of mass. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "heinasirkka": "A grasshopper leaps straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Ignore air resistance. How many centimetres does the centre of mass rise from the starting point?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the rise height $h$.",
+    "**Principle.** Air resistance and friction are ignored, so mechanical energy is conserved. At the highest point the kinetic energy has become potential energy.",
+    "**Formula.** $\\tfrac12 mv^2=mgh$, so $h=\\dfrac{v^2}{2g}$",
+    "**Conversions.** Convert the result to centimetres: $1\\,\\text{m}=100\\,\\text{cm}$.",
+    "**Substitution.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}\\cdot\\dfrac{100\\,\\text{cm}}{1\\,\\text{m}}$",
+    "**Answer.** $h={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the reverse calculation $v=\\sqrt{2gh}$ gives back the initial speed ${{v}}\\,\\text{m/s}$. The mass cancels, so the height does not depend on the mass."
+   ]
+  }
+ },
+ "virheet": {
+  "nk-ms-ilman-puolikasta": "The factor $\\tfrac12$ of the kinetic energy is missing. From $\\tfrac12 mv^2=mgh$ you get $h=\\dfrac{v^2}{2g}$.",
+  "nk-ms-ei-neliota": "The speed has to be squared, because kinetic energy is proportional to the square of the speed.",
+  "nk-kmh-ei-ms": "The speed is still in $\\text{km/h}$. Convert it to $\\text{m/s}$ by dividing by $3.6$.",
+  "nk-kmh-ilman-puolikasta": "The factor $\\tfrac12$ of the kinetic energy is missing. From $\\tfrac12 mv^2=mgh$ you get $h=\\dfrac{v^2}{2g}$.",
+  "nk-cm-ei-cm": "The result is still in metres. The asked unit is the centimetre: $1\\,\\text{m}=100\\,\\text{cm}$.",
+  "nk-cm-ei-neliota": "The speed has to be squared, because kinetic energy is proportional to the square of the speed."
+ }
+}

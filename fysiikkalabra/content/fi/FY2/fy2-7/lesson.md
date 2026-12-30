@@ -14,7 +14,7 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään: voimalaitos 
 
 **Sähköverkko** vie sähköenergian voimalaitokselta kotiin. Pitkät matkat kulkevat kantaverkon voimalinjoissa, joiden jännite on $110\text{–}400\,\text{kV}$. Lähempänä käyttäjää jännite lasketaan ensin $20\,\text{kV}$:iin ja lopuksi pienjänniteverkon $0{,}4\,\text{kV}$:iin, josta kodin pistorasiat saavat $230\,\text{V}$. Jännitteen muuttaminen tapahtuu muuntajissa.
 
-<svg data-fig="grid" viewBox="0 0 600 332" role="img" aria-label="Kaavakuva sähköverkon reitistä voimalaitokselta kotiin. Vasemmalta oikealle: voimalaitos ja sen muuntaja, kantaverkon voimalinja (jännite 110 kV:sta 400 kV:iin), sähköasema, jakeluverkon pylväät (20 kV) ja koti (0,4 kV, pistorasiassa 230 V). Alla oranssi nuoli kuvaa energian kulkua voimalaitokselta kotiin. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="grid" viewBox="0 0 600 332" role="img" aria-label="Kaavakuva sähköverkon reitistä voimalaitokselta kotiin. Vasemmalta oikealle: voimalaitos ja muuntaja, joka nostaa jännitteen; kantaverkon voimalinja (110–400 kV); sähköasema, jonka muuntaja laskee jännitteen 20 kV:iin; jakeluverkon pylväät (20 kV); pylväsmuuntaja, joka laskee jännitteen 0,4 kV:iin; ja koti (pistorasiassa 230 V). Alla oranssi nuoli kuvaa energian kulkua voimalaitokselta kotiin. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-7-grid.webp" x="0" y="-1.2" width="600" height="338.8" preserveAspectRatio="none"/>
   <foreignObject x="160" y="47.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$110\text{–}400\,\text{kV}$</div></foreignObject>
   <foreignObject x="426" y="101.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{kV}$</div></foreignObject>
@@ -28,7 +28,44 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään: voimalaitos 
 
 ### Miksi pitkä matka siirretään korkealla jännitteellä
 
-Saman tehon voi siirtää kahdella tavalla: pienellä jännitteellä ja suurella sähkövirralla tai suurella jännitteellä ja pienellä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta siinä kulkee, ja lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä, jolloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
+Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa; sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa siirtyy sähkövarauksen yksikköä kohti; sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista: mitä enemmän energiaa siirtyy varausyksikköä kohti, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla: pienellä jännitteellä ja suurella sähkövirralla tai suurella jännitteellä ja pienellä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta siinä kulkee, ja lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä, jolloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
+
+Kuva on kaaviokuva eikä mittakaavassa: johdin on kummassakin samanlainen.
+
+<svg data-fig="lines" viewBox="0 0 600 620" role="img" aria-label="Kaaviokuva, ei mittakaavassa: kaksi voimalinjaa, joissa on samanlainen johdin, siirtää saman tehon P. Ylemmässä jännite on pieni ja sähkövirta suuri (leveä nuoli), ja johdin lämpenee paljon (monta lämpönuolta). Alemmassa jännite on suuri ja sähkövirta pieni (kapea nuoli), ja johdin lämpenee vähän (yksi lämpönuoli)." style="max-width:100%;font-size:24px">
+  <foreignObject x="165" y="7" width="270" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{sama siirretty teho } P$</div></foreignObject>
+  <foreignObject x="152.5" y="55.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{pieni jännite, suuri virta}$</div></foreignObject>
+  <rect x="20" y="145" width="100" height="90" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="35" y="175.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lähde}$</div></foreignObject>
+  <rect x="480" y="145" width="100" height="90" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="488.5" y="175.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{käyttö}$</div></foreignObject>
+  <line x1="120" y1="190" x2="480" y2="190" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M150,243.5 L420,243.5 L420,256 L450,230 L420,204 L420,216.5 L150,216.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="258.5" y="264.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virta } I$</div></foreignObject>
+  <path d="M170,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M170,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M235,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M235,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M300,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M300,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M365,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M365,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M430,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M430,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="171" y="298.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{johdin lämpenee paljon}$</div></foreignObject>
+  <foreignObject x="152.5" y="355.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{suuri jännite, pieni virta}$</div></foreignObject>
+  <rect x="20" y="445" width="100" height="90" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="35" y="475.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lähde}$</div></foreignObject>
+  <rect x="480" y="445" width="100" height="90" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="488.5" y="475.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{käyttö}$</div></foreignObject>
+  <line x1="120" y1="490" x2="480" y2="490" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M150,535 L420,535 L420,539 L450,530 L420,521 L420,525 L150,525 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="258.5" y="547.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virta } I$</div></foreignObject>
+  <path d="M300,478 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M300,416 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="177.5" y="581.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{johdin lämpenee vähän}$</div></foreignObject>
+  <line x1="20" y1="340" x2="580" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+</svg>
 
 Muuntaja nostaa jännitteen voimalaitoksella ja laskee sen takaisin käyttäjän lähellä. Hyvässä muuntajassa häviö on hyvin pieni.
 
@@ -44,7 +81,7 @@ Pienemmän jännitteen linjassa. Siellä virta on suurempi, ja suuri virta lämm
 
 **Kaukolämpö** siirtää energian kuumana vetenä. Lämpölaitoksessa lämmitetty vesi virtaa menoputkessa rakennuksiin ja luovuttaa lämpöä rakennuksen lämmitysjärjestelmälle. Jäähtynyt vesi palaa paluuputkessa takaisin lämmitettäväksi. Putket ovat maan alla paksussa eristeessä, jotta lämpöä menisi ympäröivään maahan mahdollisimman vähän.
 
-<svg data-fig="district" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva kaukolämmön kierrosta. Vasemmalla lämpölaitos, oikealla koti. Punainen menoputki vie kuumaa vettä kotiin ja sininen paluuputki tuo jäähtyneen veden takaisin. Putket ovat yhteisen eristeen sisällä maan alla. Oranssit nuolet osoittavat, että eristeestäkin pääsee vähän lämpöä maahan. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="district" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva kaukolämmön kierrosta. Vasemmalla lämpölaitos, oikealla koti. Punainen menoputki vie kuumaa vettä kotiin ja sininen paluuputki tuo jäähtyneen veden takaisin. Putket ovat yhteisen eristeen sisällä. Oranssit nuolet osoittavat, että eristeestäkin pääsee vähän lämpöä maahan. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-7-district.webp" x="2.5" y="5" width="597" height="325.9" preserveAspectRatio="none"/>
   <foreignObject x="444" y="209.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{häviö}$</div></foreignObject>
   <foreignObject x="170" y="79.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{menovesi}$</div></foreignObject>
@@ -56,9 +93,9 @@ Pienemmän jännitteen linjassa. Siellä virta on suurempi, ja suuri virta lämm
 
 ### Siirtohäviö
 
-Sähköverkossa osa sähköenergiasta muuttuu johtimissa ja muissa laitteissa sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Kaukolämpöverkossa puolestaan kuumasta vedestä siirtyy energiaa lämpönä putkiston ja eristeiden läpi ympäristöön. Molemmissa tapauksissa käyttäjälle saadaan vähemmän energiaa kuin verkkoon syötetään. Tätä kutsutaan **siirtohäviöksi**. Energia ei katoa (luku *Energialajit ja energian säilyminen*), mutta häviö on käyttäjälle hyödytöntä.
+Sähköverkossa osa sähköenergiasta muuttuu johtimissa ja muissa laitteissa lämmöksi, joka siirtyy ympäristöön. Kaukolämpöverkossa puolestaan kuumasta vedestä siirtyy energiaa lämpönä putkiston ja eristeiden läpi ympäristöön. Molemmissa tapauksissa käyttäjälle saadaan vähemmän energiaa kuin verkkoon syötetään. Tätä kutsutaan **siirtohäviöksi**. Energia ei katoa (luku *Energialajit ja energian säilyminen*), mutta häviö on käyttäjälle hyödytöntä.
 
-Suomessa sähköverkon häviöt olivat vuonna 2024 noin $4\,\%$ sähkön kulutuksesta, kun kulutus oli noin $83\,\text{TWh}$ (Energiateollisuus, Sähkövuosi 2024). Tässä luvussa kulutusta käytetään sähköverkon lähtevänä energiana, joten $4\,\%$ on osuus siitä. Kaukolämmön verkkoon hankittiin vuonna 2024 noin $36\,\text{TWh}$ ja asiakkaille käytettiin noin $32{,}7\,\text{TWh}$, joten noin $9\,\%$ jäi matkalle (Energiateollisuus, Kaukolämpötilasto 2024; osuus on laskettu erotuksesta, joten se on arvio). Kaukolämmön häviö on suhteessa suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää: mitä suurempi lämpötilaero ympäristöön on, sitä enemmän lämpöä karkaa, ja lämpöä pääsee eristeen läpi koko putkiston pituudella.
+Suomessa sähköverkon häviöt olivat vuonna 2024 noin $4\,\%$ sähkön kulutuksesta, kun kulutus oli noin $83\,\text{TWh}$ (Energiateollisuus, Sähkövuosi 2024). Tilaston kulutukseen kuuluvat myös verkon häviöt, joten tässä luvussa kulutusta käytetään sähköverkon lähtevänä energiana ja $4\,\%$ on osuus siitä. Käyttäjille toimitetaan häviöiden verran vähemmän. Kaukolämpöverkkoon hankittiin vuonna 2024 noin $36\,\text{TWh}$ lämpöä, ja asiakkaat käyttivät noin $32{,}7\,\text{TWh}$, joten noin $9\,\%$ verkkoon hankitusta energiasta jäi matkalle (Energiateollisuus, Kaukolämpötilasto 2024; osuus on laskettu erotuksesta, joten se on arvio). Kaukolämmön häviö on suhteessa suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää: mitä suurempi lämpötilaero ympäristöön on, sitä enemmän lämpöä karkaa, ja lämpöä pääsee eristeen läpi koko putkiston pituudella.
 
 ```pysahdy
 Verkkoon syötetään $100\,\text{GWh}$ ja käyttäjille tulee $91\,\text{GWh}$. Paljonko on siirtohäviö, ja katosiko häviöön mennyt energia?
@@ -70,7 +107,7 @@ Häviö on $9\,\text{GWh}$, eli $9\,\%$ syötetystä energiasta. Energia ei kado
 
 Energiaa siirretään myös ajassa. Tuulivoimaa ja aurinkosähköä syntyy silloin, kun tuulee tai paistaa, mutta sähköä tarvitaan muulloinkin. Varasto ottaa energiaa vastaan silloin, kun sitä on liikaa, ja luovuttaa sen myöhemmin.
 
-<svg data-fig="storage" viewBox="0 0 600 300" role="img" aria-label="Kaavakuva kolmesta energiavarastosta. Vasemmalla akku, jossa energia on kemiallista. Keskellä pumppuvoimala: ylempi allas, alempi allas ja putki, jossa vesi virtaa alas. Oikealla lämpövarasto, eristetty säiliö täynnä kuumaa vettä. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="storage" viewBox="0 0 600 300" role="img" aria-label="Kaavakuva kolmesta energiavarastosta. Vasemmalla akku, jossa energia on kemiallista. Keskellä pumppuvoimala: ylempi allas, alempi allas ja niitä yhdistävä putki, jossa on kone (ympyrä). Oikealla lämpövarasto, eristetty säiliö täynnä kuumaa vettä. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-7-storage.webp" x="6" y="0" width="579.7" height="298.3" preserveAspectRatio="none"/>
   <foreignObject x="55" y="252.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{akku}$</div></foreignObject>
   <foreignObject x="192" y="252.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{pumppuvoimala}$</div></foreignObject>
@@ -83,12 +120,12 @@ Energiaa siirretään myös ajassa. Tuulivoimaa ja aurinkosähköä syntyy sillo
   <foreignObject x="176" y="210" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alaallas}$</div></foreignObject>
 </svg>
 
-Akkuun energia varastoituu kemialliseksi energiaksi. Pumppuvoimalassa vettä pumpataan ylempään altaaseen, ja alas valuva vesi pyörittää voimalaitoksen koneita. Lämpövarastossa kuuma vesi säilyy eristetyssä säiliössä, ja sitä käytetään esimerkiksi kaukolämpöverkossa. Sähköä ei varastoida suuria määriä sellaisenaan vaan muuttamalla se toiseksi energialajiksi ja takaisin, ja jokaisessa muunnoksessa osa energiasta muuttuu lämmöksi.
+Akkuun energia varastoituu kemialliseksi energiaksi. Pumppuvoimalassa vettä pumpataan ylempään altaaseen, ja alas valuva vesi pyörittää voimalaitoksen koneita. Lämpövarastossa kuuma vesi säilyy eristetyssä säiliössä, ja sitä käytetään esimerkiksi kaukolämpöverkossa. Sähköä ei varastoida suuria määriä sellaisenaan vaan muuttamalla se toiseksi energialajiksi ja takaisin, ja todellisissa muunnoksissa osa energiasta muuttuu lämpöenergiaksi.
 
 ```pysahdy
 Pumppuvoimalassa vesi pumpataan ylemmäs altaaseen ja päästetään myöhemmin virtaamaan alas. Missä muodossa energia on varastossa, ja saadaanko se kaikki takaisin sähköksi?
 ---
-Energia on varastossa ylemmän altaan veden potentiaalienergiana. Kaikkea ei saada takaisin, koska jokaisessa muunnoksessa osa energiasta muuttuu lämmöksi.
+Energia on varastossa ylemmän altaan veden potentiaalienergiana. Kaikkea ei saada takaisin, koska todellisissa muunnoksissa osa energiasta muuttuu lämpöenergiaksi.
 ```
 
 ## Kaava: Siirtohäviö
@@ -186,15 +223,15 @@ $$, eli energia säilyy.
 
 ## Yleinen virhekäsitys
 
-Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähköverkossa osa sähköenergiasta muuttuu johtimissa sisäenergiaksi, ja kaukolämpöverkossa kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin tapauksessa energia siirtyy lopulta lämpönä ympäristöön, eikä käyttäjä saa sitä hyötyyn.
+Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähköverkossa osa sähköenergiasta muuttuu johtimissa lämmöksi, ja kaukolämpöverkossa kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin tapauksessa energia siirtyy lopulta lämpönä ympäristöön, eikä käyttäjä saa sitä hyötyyn.
 
 Toinen virhe on laskea häviöprosentti perille tulevasta energiasta. Prosentti kuuluu laskea lähtevästä energiasta: jos häviö on $9{,}0\,\%$ ja perille tulee $245\,\text{MWh}$, lähtevä energia ei ole $245\,\text{MWh} + 0{,}090 \cdot 245\,\text{MWh}$ vaan $245\,\text{MWh} : 0{,}910$.
 
-Kolmas virhe on ajatella, että häviö vähennetään yksikkönä prosentista: häviö $4\,\%$ ei tarkoita $4\,\text{MWh}$ vaan neljää sadasosaa lähtevästä energiasta.
+Kolmas virhe on vähentää häviöprosentti energiasta kuin se olisi energiamäärä: häviö $4\,\%$ ei tarkoita $4\,\text{MWh}$ vaan neljää sadasosaa lähtevästä energiasta.
 
 ## Tiivistelmä
 
 - Sähköenergia siirretään sähköverkossa, pitkät matkat korkealla jännitteellä, koska silloin virta on pieni ja johtimien lämpenemisestä aiheutuva häviö vähäinen. Muuntajat nostavat ja laskevat jännitettä.
-- Lämpöenergia siirretään kaukolämpöverkossa kuumana vetenä eristetyissä putkissa. Siirtohäviössä sähköenergiaa muuttuu johtimissa sisäenergiaksi, ja kuumasta vedestä siirtyy energiaa putkien läpi; molemmissa energia siirtyy lämpönä ympäristöön. Suomessa sähköverkon häviöt olivat noin $4\,\%$ ja kaukolämpöverkon noin $9\,\%$ (Energiateollisuus, 2024).
+- Lämpöenergia siirretään kaukolämpöverkossa kuumana vetenä eristetyissä putkissa. Siirtohäviössä sähköenergiaa muuttuu johtimissa lämmöksi, ja kuumasta vedestä siirtyy energiaa putkien läpi; molemmissa energia siirtyy lämpönä ympäristöön. Suomessa sähköverkon häviöt olivat noin $4\,\%$ ja kaukolämpöverkon noin $9\,\%$ (Energiateollisuus, 2024).
 - Siirtohäviö $E_\text{häviö} = E_\text{lähtö} - E_\text{perille}$ ja siirron hyötysuhde $\eta = E_\text{perille} : E_\text{lähtö}$. Häviöprosentti lasketaan lähtevästä energiasta.
 - Varastot (akku, pumppuvoimala, lämpövarasto) siirtävät energiaa ajassa, mutta niissäkin osa energiasta muuttuu lämmöksi.

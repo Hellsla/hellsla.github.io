@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d6eb36c4a11d687c
+CONTENT-HASH: 8d3daeda1bfcd7bc
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md "Konservatiivinen voima palauttaa energian" — "Lisäksi kappale lähtee levosta korkeudelta $h$..." — the "Lisäksi" connects badly to the previous sentence; write "Jos kappale lähtee levosta korkeudelta $h$ ja liikkuu ilman kitkaa, se saa alas tullessaan saman nopeuden...".
-- sim (390 px capture, paused state) — the E_k bar is almost invisible when E_k is about 0.0 J and the label "0,00 J" carries the information; acceptable, but the exp-3 hint "Katso harmaata pylvästä" works only while the run is moving; consider "Katso harmaan pylvään pituutta ajon alussa ja lopussa".
+- content/fi-easy/FY4/fy4-7/inquiry.json:19 (hook) — "neljä kertaa korkeammalle" now has no stated point of comparison for an S2 reader — "Kun nopeus on kaksinkertainen, hän nousee neljä kertaa niin korkealle."
+- content/fi-easy/FY4/fy4-7/inquiry.json:193 (exp-2) — the test of Ennuste 2 is not marked core, so at 390 px it sits in the closed box "Lisää tutkittavaa" — add `"core": true`.
+- content/fi-easy/FY4/fy4-7/meta.json:33 — "työ" is not used or explained in the lesson — "Voima, joka palauttaa energian liike-energiaksi. Energia riippuu vain paikasta, ei reitistä. Painovoima on tällainen voima, kitka ei ole."
+- content/fi-easy/FY4/fy4-7/lesson.md:78 — "Korkeutta siitä kertyy osuus sin α" is hard for an S2 reader — "Korkeus on matka kertaa $\sin\alpha$."
+- content/fi-easy/FY4/fy4-7/lesson.md:20 — the reference reads "Kaava: …" but the page heading does not — drop "Kaava:".
 
 ## Checked
-- Read the whole packet: slot goals, glossary, lesson.md, the whole inquiry.json (hook, retrieval, both predictions, sim, experiments 1-4, conclusion, theory, reflect, example, error-spotting, transfer, checks 1-3, exit), exit-ticket.json, sim-spec.md. Exercises are reviewed apart and were not judged.
-- Learning path: the opening question (why 2x speed gives 4x height) is answered by the experiments and the conclusion; predictions can be refuted by the model values (1:4:9, equal heights on both ramps). Feedback on every wrong option repairs its misconception.
-- Spot-checked model values in exp-3 (h_max 0.38 m, v_paluu 2.4 m/s for mu = 0.10, 25 deg): they match the stated model.
-- Exit ticket tests the core ideas (negative Ep, v^2 and mass, choice of zero level) and the answers are correct.
-- Sim drawing: viewed docs/audits/.../fy4-7-ennen-jalkeen.png (360, 390 and 1280 px, five states). After the change the bars, labels, ramp, cart and velocity arrow stay legible; the E_p, E_mek and E_k colours are tied to the letters and the numbers, never colour alone; the h_max line and its label are readable; texts, controls and tasks are unchanged.
-- Captures opened: fy4-7-sim-t25-390.png (controls and readout fit, nothing clipped) and fy4-7-lab-1280.png (wide layout: experiments beside the simulation, locked/varied table clear).
-- Did not open the other captures (figures, example stages, exercise captures); judged lesson text and figure descriptions from the packet.
-- Finnish read in the packet text: no errors found beyond the Polish item.
+- Diff: the hook no longer gives 0,46 m, which was the answer to the retrieval item directly below it; this is an improvement.
+- Hook still states the phenomenon (double speed, fourfold height) and the open question follows from it.
+- Capture of Pohdinta at 390 px: legible, nothing clipped; hook, question, retrieval in order.
+- Check 3 explanation and its model answer (0,46 m, 1,8 m) still follow: 0,46 m comes from the retrieval, 1,8 m is four times that.
+- Rest of the lesson as approved; exercises not judged.

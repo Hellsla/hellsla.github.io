@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 79f7a88fba3b45f4
+CONTENT-HASH: c37b18ed38d6f493
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md L2-09 Periaate — "(ilma < pinnoite < lasi)" is still a bare comparison; write "(taitekerroin kasvaa: ilma < pinnoite < lasi)".
+- [Minor] solutions.md 14-14, Vastaus — the range "1,27–1,36" breaks before the dash at 390 px — keep it in one formula, $1{,}27\ldots1{,}36$.
 
 ## Checked
-- Delta (round 2): fy7-14-open-exercises-L2-1280-10 and -11 at full size. New option $10^{2}\,\text{m}$ with its feedback, the revised Järkevyys ($99{,}6 : 550 \approx 0{,}18$) and the "Tulos on sama suuruusluokka" wording read correctly. KaTeX renders, units upright, powers of ten correct, feedback and solution inside the card, nothing clipped.
-- Language: natural Selkeä suomi, glossary terms consistent. Only 1280 px captures exist for exercises.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 14-14, 14-17, 14-20, 14-23.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

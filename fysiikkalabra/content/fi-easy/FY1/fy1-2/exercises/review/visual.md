@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cef270eb1f050028
+CONTENT-HASH: 90f6c71dc591cbe9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-2-L2-09 Mallivastaus — states only that the distance is estimated, repeats Periaate — give the mental estimate or drop.
-- [Minor] solutions.md fy1-2-L2-09 Muunnos — $3{,}2\cdot10^{9}\,1/s$ reads awkwardly; write $\text{Hz}$ or $\text{s}^{-1}$ consistently.
+- [Minor] solutions.md 2-19 Järkevyys — "Siksi alkaa näkyä, että kellosignaalin nopeudella on raja." is vague — "Siksi jo piirilevyllä täytyy ottaa huomioon, että signaali kulkee äärellisellä nopeudella."
 
 ## Checked
-- fy1-2-open-exercises-L2-1280-10 and -11 (task 2-09: reasons, feedback, whole solution). Units in LaTeX, fractions and chain readable, no clipping; options and reasons are short enough for 360 px. Captures made by me; rest of the set not reopened (unchanged since round 1).
+- Delta, 390 px: own element captures of tasks 2-5, 2-10, 2-18, 2-19, 2-21, 2-24 from the current preview/fi-easy page, every solution and choice feedback open; new figure text and layout judged there.
+- 1280 px: fy1-2-open-exercises-L2-1280-9 (layout survived).
+- New typed-answer mistake feedback (hidden until a wrong answer) judged from the diff only.
+- No KaTeX errors or horizontal overflow on the captured cards.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

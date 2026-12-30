@@ -9,23 +9,23 @@
 ## Key idea
 
 ### A battery is a source and a resistor together
-In a battery, chemical reactions separate charges from each other and maintain a voltage between the terminals. The **source voltage** $E$ of a battery (also called its electromotive force, or emf) tells how much energy the battery gives to each unit of charge passing through it: a source voltage of $1.5\,\text{V}$ means an energy of $1.5\,\text{J}$ for every coulomb. However, the current also passes inside the battery, through the electrolyte and the electrodes, and they have resistance too. This is called the **internal resistance** $R_\text{s}$ of the battery. A battery can therefore be described by a model in which an ideal voltage source $E$ is in series with a resistor $R_\text{s}$. In the chapter *Kirchhoff's laws and potential in a circuit* the source was ideal; now its own resistance is taken into account.
+In a battery, chemical reactions separate charges from each other and maintain a voltage between the terminals. The **source voltage** $E$ of a battery (also called its electromotive force, or emf) tells how much energy the battery gives to each unit of charge passing through it: a source voltage of $1.5\,\text{V}$ means an energy of $1.5\,\text{J}$ for every coulomb. In this chapter the symbol $E$ is the electromotive force, not energy as in the chapters *Electric power and the heating of a resistor* and *Electrical energy at home*. The unit tells them apart: electromotive force is in volts, energy in joules. However, the current also passes inside the battery, through the electrolyte and the electrodes, and they have resistance too. This is called the **internal resistance** $R_\text{s}$ of the battery. A battery can therefore be described by a model in which an ideal voltage source $E$ is in series with a resistor $R_\text{s}$. In the chapter *Kirchhoff's laws and potential in a circuit* the source was ideal; now its own resistance is taken into account. The order of the source and the internal resistance does not matter: the terminal voltage is the same.
 
 <svg data-fig="model" viewBox="0 0 600 344" role="img" aria-label="Circuit diagram, not to scale: the model of a battery. Inside the battery, bounded by a dashed line, is an ideal voltage source with source voltage E, and in series with it the internal resistance Rs. The positive terminal of the battery is at the top right and the negative terminal at the bottom right. Wires from the terminals lead to an external load resistor R. A voltmeter is connected between the terminals and measures the terminal voltage U. Purple arrows show the current I: in the external circuit from the positive terminal through the load to the negative terminal, and inside the battery from the negative terminal to the positive terminal." style="max-width:100%;font-size:24px">
   <rect x="30" y="58" width="192" height="256" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
   <foreignObject x="71" y="17.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{battery}$</div></foreignObject>
-  <polyline points="222,88 106,88 106,134" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="82" y1="134" x2="130" y2="134" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <line x1="94" y1="148" x2="118" y2="148" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
-  <polyline points="106,148 106,196" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="94" y="196" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
-  <polyline points="106,256 106,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <foreignObject x="62" y="113.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
-  <foreignObject x="62" y="141.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
-  <foreignObject x="140" y="126.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
-  <foreignObject x="128" y="211.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
-  <path d="M106,168 L98,188 L114,188 Z" fill="#7048e8" stroke-linejoin="round"/>
-  <foreignObject x="120" y="163.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <polyline points="222,88 106,88 106,116" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="116" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="106,176 106,224" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="82" y1="224" x2="130" y2="224" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="94" y1="238" x2="118" y2="238" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="106,238 106,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="62" y="203.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="62" y="231.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="140" y="216.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="128" y="131.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <path d="M106,190 L98,210 L114,210 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="120" y="185.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
   <polyline points="222,88 530,88 530,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="222" cy="88" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
   <circle cx="222" cy="284" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
@@ -47,7 +47,7 @@ In a battery, chemical reactions separate charges from each other and maintain a
 </svg>
 
 ### The terminal voltage decreases as the current grows
-The voltage between the terminals of a battery is called the **terminal voltage** $U$. When a current $I$ is drawn from the battery, the potential rises in the ideal source by the source voltage $E$, but it drops in the internal resistance by the voltage $R_\text{s} I$, as in any resistor. The potential of the positive terminal relative to the negative terminal is therefore $E - R_\text{s} I$. In terms of energy, of each coulomb to which the source gives an energy $E$, a part $R_\text{s} I$ is changed into internal energy of the battery itself, and only the rest, $U$, is transferred to the external circuit. That is why a battery warms up when a large current is drawn from it.
+The voltage between the terminals of a battery is called the **terminal voltage** $U$. When a current $I$ is drawn from the battery, the potential rises in the ideal source by the source voltage $E$, but it drops in the internal resistance by the voltage $R_\text{s} I$, as in any resistor. The potential of the positive terminal relative to the negative terminal is therefore $E - R_\text{s} I$. In terms of energy, the source gives each coulomb $E$ joules. Of these, $R_\text{s} I$ joules are changed into internal energy of the battery itself, and only the remaining $U$ joules are transferred to the external circuit. That is why a battery warms up when a large current is drawn from it.
 
 <svg data-fig="potential" viewBox="0 0 600 360" role="img" aria-label="Potential graph, schematic: the potential V as a loop is traced from the negative terminal of the battery through the inside of the battery and the external load resistor R back to the negative terminal. At the negative terminal the potential is zero. In the ideal source it rises by the source voltage E, and in the internal resistance Rs of the battery it drops by the voltage Rs times I. At the positive terminal the potential is therefore the terminal voltage U, which is smaller than E. In the load resistor the potential drops by U back to zero." style="max-width:100%;font-size:24px">
   <line x1="95" y1="280" x2="490" y2="280" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -56,11 +56,11 @@ The voltage between the terminals of a battery is called the **terminal voltage*
   <path d="M96,38 L102,51 L90,51 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="508" y="265.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{place}$</div></foreignObject>
   <foreignObject x="86" y="7.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V$</div></foreignObject>
-  <rect x="139.5" y="64" width="21.5" height="216" fill="#eef5f9"/>
+  <rect x="139.5" y="64" width="21.5" height="214.5" fill="#eef5f9"/>
   <foreignObject x="128.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E$</div></foreignObject>
-  <rect x="204.5" y="64" width="54.5" height="216" fill="#eef5f9"/>
+  <rect x="204.5" y="64" width="54.5" height="214.5" fill="#eef5f9"/>
   <foreignObject x="209.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
-  <rect x="367.5" y="64" width="54.5" height="216" fill="#eef5f9"/>
+  <rect x="367.5" y="64" width="54.5" height="214.5" fill="#eef5f9"/>
   <foreignObject x="372.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R$</div></foreignObject>
   <foreignObject x="64" y="259.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <line x1="96" y1="100" x2="150.5" y2="100" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
@@ -95,7 +95,7 @@ The voltage is $R_\text{s} I$. So $0.10\,\Omega \cdot 2.0\,\text{A} = 0.20\,\tex
 When no current is drawn from the battery, the voltage $R_\text{s} I$ across the internal resistance is zero, and the terminal voltage is equal to the source voltage. The source voltage can therefore be measured by connecting just a voltmeter to the terminals of the battery, because a good voltmeter draws only a vanishingly small current. A new AA battery gives about $1.6\,\text{V}$ this way. The source voltage of a used battery can be almost as large, but its internal resistance has grown many times over. A voltmeter alone therefore does not reveal whether a battery is still usable: only under load does its terminal voltage drop clearly.
 
 ### A car battery at starting
-The internal resistance of a car battery is very small, only hundredths of an ohm. However, the starter motor draws a current of hundreds of amperes for a moment, so the voltage $R_\text{s} I$ across the internal resistance of the battery is volts, and the terminal voltage drops clearly. The headlights are connected to the same terminals, so their voltage and power decrease for the same moment, and they dim. In the cold the chemical reactions of the battery slow down and the internal resistance grows, so the effect is stronger in frost.
+The internal resistance of a car battery is very small, only hundredths of an ohm. However, the starter motor draws a current of hundreds of amperes for a moment, so the voltage $R_\text{s} I$ across the internal resistance of the battery is several volts, and the terminal voltage drops clearly. The headlights are connected to the same terminals, so their voltage and power decrease for the same moment, and they dim. In the cold the chemical reactions of the battery slow down and the internal resistance grows, so the effect is stronger in frost.
 
 ### Short circuit
 In a **short circuit** the terminals of a battery are connected by a conductor whose resistance is almost zero. Then the terminal voltage is almost zero, and only the internal resistance limits the current. The short-circuit current is the largest current that can be obtained from a battery: for a new AA battery it is about $1.60\,\text{V} : 0.20\,\Omega = 8.0\,\text{A}$, and for a car battery over a thousand amperes. The whole power of the source is then changed into internal energy of the battery and the conductor. The conductor may become red hot, and the battery may leak or heat up dangerously; a lithium battery may even catch fire. The terminals of a battery must therefore never be connected directly with a conductor, and loose batteries are not carried in a pocket with keys or coins.
@@ -250,7 +250,7 @@ Just a voltmeter is connected to the terminals of a new AA battery, and it shows
 
 <!-- vaihe -->
 
-**Conversions.** Not needed: all the quantities are in base units, and $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
+**Conversions.** Not needed: all the quantities are in SI units, and $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 
 <!-- vaihe -->
 
@@ -285,4 +285,4 @@ Another misconception is that the voltage of a battery is always the $1.5\,\text
 - The terminal voltage is $U = E - R_\text{s} I$: it decreases as the current grows. Without a current the terminal voltage is the source voltage.
 - With a load resistor the current is $I = E : (R + R_\text{s})$. The short-circuit current $I_\text{k} = E : R_\text{s}$ is the largest possible current, and a short circuit is dangerous.
 - The $(I, U)$ graph of a battery is a descending straight line: it meets the vertical axis at the source voltage, and its slope is $-R_\text{s}$.
-- The source voltages and the internal resistances of batteries in series are added. The source voltage of identical batteries in parallel is the same as for one, and the internal resistance is $R_{\text{s}1} : n$.
+- When batteries in series are all the same way round, their source voltages are added; the source voltage of a reversed battery is subtracted. The internal resistances are always added. The source voltage of identical batteries in parallel is the same as for one, and the internal resistance is $R_{\text{s}1} : n$.

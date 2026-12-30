@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0e7961781cc75498
+CONTENT-HASH: 7c81b63062cab381
+
 ## Blocking
 
 ## Polish
-- solutions.md (bus not reached, $s_\text{min} = 4{,}0\,\text{m}$) Kaava — "Sijoitetaan tämä välimatkaan ja sievennetään" jumps straight to $s_\text{min} = -x_{0\text{R}} - \dfrac{v^2}{2a}$. Fix: show the one middle row $\tfrac12 a (v/a)^2 - x_{0\text{R}} - v^2/a$ so the student can follow the simplification.
-- solutions.md (graph task, $t = 5{,}0\,\text{s}$) Kaava — ends without a full stop after "leikkauspisteen vaakakoordinaattina"; several other Kaava rows lack it as well.
+- content/fi/FY4/fy4-12/exercises/exercises.json:65 (L1-06, feedback) — (carried, still there) "Kohtaamisen näkee vain (t,x)-kuvaajasta", while the lesson says a meeting can also be deduced from areas and starting positions — "Kohtaaminen näkyy (t,x)-kuvaajan leikkauspisteenä".
+- content/fi/FY4/fy4-12/exercises/solutions.md:242 and 246 (L3-05) — (carried, still there) the place is shown as 52,5 m and answered as 52 m; the unrounded value is 52.46 m — show 52,46 m.
 
 ## Checked
-- Captures: none opened (judged from text; the diff is text-only).
-- Every rewritten Kaava now starts from $x = x_0 + v\,t$ or $x = x_0 + v_0 t + \tfrac12 a t^2$ (the brief's MAFY forms), writes each body's position, sets $x_\text{A} = x_\text{B}$ and solves symbolically; each solved form is right and is the one substituted.
-- Sign handling: where $v_\text{B}$ is negative the substitution now reads $v_\text{A} - (-v)$, consistent with the general form ($t = 4{,}0$, $5{,}0$, $3{,}75$, $9{,}0$, $7{,}0\,\text{s}$ unchanged).
-- Trains and scooter: $v_2$, $v$ named as speeds with $x = D - v\,t$; correct.
-- Bus: first meeting the smaller root $(v - \sqrt{v^2 + 2 a x_{0\text{R}}})/a = 2{,}0\,\text{s}$; no-meeting case: $s_\text{min} = -x_{0\text{R}} - v^2/(2a) = 20 - 16 = 4{,}0\,\text{m}$, recomputed.
-- Gap of $10\,\text{m}$: $(v_\text{A} - v_\text{B})t = x_{0\text{B}} - s$ gives $3{,}75\,\text{s}$; right.
-- Largest gap: $t = v_\text{A}/a_\text{B} = 6{,}0\,\text{s}$, $\tfrac12 a_\text{B} t^2 = \tfrac12 v_\text{A} t$, so $36\,\text{m}$; right.
-- Overtaking and delayed-start car: $x_\text{h} - x_\text{k} = \tfrac12 a t^2$; $\tau$ substitution right.
-- exercises.json: only the "esimerkkiaineisto" marker removed from captions (teacher 2026-11-15/16); no value, answer, tolerance or id changed.
-- Hash 0e7961781cc75498 at the start and at the end.
+- Mode: delta. Judged: L2-08 whole (new option labels, key, feedback, solution, the four figures). The other tasks stand on the earlier PASS.
+- Each label matches its figure, feedback and solution text: 1 = pick-alku (starts at 12 m/s), 2 = pick-kaari (curve), 3 = pick-kohtaus (crossing at 8 s), 4 = pick-oikea.
+- Recomputed: the car stops at 20/2.0 = 10 s; equal speeds at 4.0 s; positions at 8.0 s are 160 − 64 = 96 m and 12 · 8.0 = 96 m. Only graph 4 fits.
+- Distractor figures: the curve 20 − 0.2t² crosses 12 m/s at 6.3 s, as its description says; the line of graph 3 loses 1.0 m/s each second, as its feedback says.
+- Capture of L2-08 opened: the graphs stand in the order 1–4 on the page, and graphs 3 and 4 show the lines described.
+- Hash the same at the start and the end.

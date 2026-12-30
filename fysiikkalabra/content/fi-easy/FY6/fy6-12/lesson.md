@@ -27,7 +27,7 @@ Homogeenisessa sähkökentässä varattuun hiukkaseen vaikuttaa kaikkialla levyj
 <figure class="unit-photo"><img src="pics/fy6/lightning-dallas.webp" alt="Yötaivas ja ukkospilvi. Salama kulkee pilvestä alas maassa olevaan mastoon."><figcaption>Salama iskee mastoon. Pilven ja maan välillä on hyvin suuri potentiaaliero, jopa satoja miljoonia voltteja. Kun varaus purkautuu, sähköinen potentiaalienergia muuttuu valoksi ja ääneksi. Lisäksi ilman sisäenergia kasvaa, ja tämä energia siirtyy lämpönä ympäristöön.</figcaption></figure>
 
 ### Sähköinen potentiaalienergia
-Sähköinen voima on konservatiivinen kuten painovoima. Se tarkoittaa, että voiman tekemä työ riippuu vain alkukohdasta ja loppukohdasta, ei reitistä. Siksi varauksella on kentässä **potentiaalienergiaa** $E_\text{p}$, joka riippuu varauksen paikasta. Kun kenttä tekee positiivista työtä, potentiaalienergia pienenee saman verran. Kun varausta siirretään kentän voimaa vastaan, potentiaalienergia kasvaa. Potentiaalienergian nollatason saa valita vapaasti, kuten korkeuden nollatason. Usein nollataso on negatiivinen levy tai maadoitettu kohta. Tärkeitä ovat vain potentiaalienergian muutokset, eivätkä ne riipu nollatason valinnasta.
+Kun kenttää aiheuttavat varaukset ovat paikallaan, sähköinen voima on konservatiivinen kuten painovoima. Se tarkoittaa, että voiman tekemä työ riippuu vain alkukohdasta ja loppukohdasta, ei reitistä. Siksi varauksella on kentässä **potentiaalienergiaa** $E_\text{p}$, joka riippuu varauksen paikasta. Kun kenttä tekee positiivista työtä, potentiaalienergia pienenee saman verran. Kun varausta siirretään kentän voimaa vastaan, potentiaalienergia kasvaa. Potentiaalienergian nollatason saa valita vapaasti, kuten korkeuden nollatason. Usein nollataso on negatiivinen levy tai maadoitettu kohta. Tärkeitä ovat vain potentiaalienergian muutokset, eivätkä ne riipu nollatason valinnasta.
 
 ```pysahdy
 Vaikuttaako nollatason valinta siihen, kuinka paljon työtä kenttä tekee, kun varaus siirtyy kohdasta toiseen?
@@ -47,18 +47,18 @@ Levyjen välissä potentiaali kasvaa tasaisesti negatiivisesta levystä positiiv
   <foreignObject x="70" y="210.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$50\,\text{V}$</div></foreignObject>
   <foreignObject x="70" y="45.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$200\,\text{V}$</div></foreignObject>
   <foreignObject x="70" y="265.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0\,\text{V}$</div></foreignObject>
-  <foreignObject x="242" y="128" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
+  <foreignObject x="232" y="128" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{E}$</div></foreignObject>
   <foreignObject x="512" y="238" width="78" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$1{,}0\,\text{cm}$</div></foreignObject>
   <foreignObject x="512" y="73" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$50\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy6/lightning-strikes.webp" alt="Sininen iltataivas tasaisen maan yllä. Kaukana on monta salamaa."><figcaption>Salamoita illalla. Pilven alaosassa on yleensä negatiivinen varaus. Sen potentiaali on pienempi kuin maan. Salamassa elektronit liikkuvat kohti suurempaa potentiaalia. Silloin niiden potentiaalienergia pienenee.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy6/lightning-strikes.webp" alt="Sininen iltataivas tasaisen maan yllä. Kaukana on monta salamaa."><figcaption>Salamoita illalla. Pilven alaosassa on yleensä negatiivinen varaus. Siksi pilven alaosan potentiaali on pienempi kuin maan potentiaali. Salamassa elektronit liikkuvat kohti suurempaa potentiaalia. Silloin niiden potentiaalienergia pienenee.</figcaption></figure>
 
 ### Positiivinen ja negatiivinen varaus
 Positiivinen varaus lähtee levosta liikkeelle kentän suuntaan eli kohti pienempää potentiaalia. Sen potentiaalienergia pienenee. Elektronin varaus on negatiivinen, $q = -e$, joten siihen vaikuttava voima osoittaa kenttää vastaan. Elektroni lähtee siis kohti suurempaa potentiaalia. Silloinkin sen potentiaalienergia pienenee, koska negatiivisen varauksen potentiaalienergia on sitä pienempi, mitä suurempi potentiaali on. Samassa $150\,\text{V}$:n kohdassa protonin potentiaalienergia on positiivinen ja elektronin negatiivinen. **Kumpikin varaus lähtee levosta liikkeelle suuntaan, jossa sen potentiaalienergia pienenee**, kuten pallo putoaa alaspäin.
 
 ### Elektronivoltti
-Hiukkasen varauksen suuruus on alkeisvaraus $e$. Kun hiukkanen kulkee potentiaalieron $U$ läpi, kenttä tekee työn $eU$. Jos vain sähköinen voima tekee työtä, hiukkasen liike-energia kasvaa saman verran. Hiukkasten energiat ilmoitetaan siksi usein **elektronivoltteina** ($\text{eV}$). Yksi elektronivoltti on energia, jonka alkeisvarauksen suuruinen varaus saa, kun se kulkee $1\,\text{V}$:n potentiaalieron läpi. Protoni ja elektroni kulkevat levosta $200\,\text{V}$:n potentiaalieron läpi. Kumpikin saa liike-energiaa $200\,\text{eV}$, vaikka ne liikkuvat vastakkaisiin suuntiin. Kummallakin liike-energian ja potentiaalienergian summa pysyy samana koko matkan.
+Oletetaan, että hiukkasen varauksen suuruus on alkeisvaraus $e$. Kun tällainen hiukkanen kulkee potentiaalieron $U$ läpi, kenttä tekee työn $eU$. Jos vain sähköinen voima tekee työtä, hiukkasen liike-energia kasvaa saman verran. Hiukkasten energiat ilmoitetaan siksi usein **elektronivoltteina** ($\text{eV}$). Yksi elektronivoltti on energia, jonka alkeisvarauksen suuruinen varaus saa, kun se kulkee $1\,\text{V}$:n potentiaalieron läpi. Protoni ja elektroni kulkevat levosta $200\,\text{V}$:n potentiaalieron läpi. Kumpikin saa liike-energiaa $200\,\text{eV}$, vaikka ne liikkuvat vastakkaisiin suuntiin. Kummallakin liike-energian ja potentiaalienergian summa pysyy samana koko matkan.
 
 ```pysahdy
 Alkeisvarauksen suuruinen varaus lähtee levosta ja kulkee $45\,\text{V}$:n potentiaalieron läpi. Kuinka suuri liike-energia sillä on elektronivoltteina?
@@ -119,7 +119,7 @@ Kun varaus siirtyy kohdasta $A$ kohtaan $B$, sähköinen voima tekee työn
 ```kaavat
 sähkökentän tekemä työ :: W_{AB} = q(V_A - V_B) = qU_{AB}
 ```
-Kaavassa $W_{AB}$ on työ ($\text{J}$) ja $U_{AB} = V_A - V_B$ on kohtien potentiaaliero eli jännite ($\text{V}$). Työ on yhtä suuri kuin potentiaalienergian väheneminen $E_{\text{p},A} - E_{\text{p},B}$, eikä se riipu reitistä. Homogeenisessa kentässä levyjen välinen jännite on $U = Ed$ (luku *Homogeeninen sähkökenttä*). Siksi kentän suuntaan levystä toiseen kulkevaan varaukseen kenttä tekee työn $qU = qEd$.
+Kaavassa $W_{AB}$ on työ ($\text{J}$) ja $U_{AB} = V_A - V_B$ on kohtien potentiaaliero eli jännite ($\text{V}$). Työ on yhtä suuri kuin potentiaalienergian väheneminen $E_{\text{p},A} - E_{\text{p},B}$, eikä se riipu reitistä. Potentiaalienergian muutos on siis $\Delta E_\text{p} = -W_{AB}$. Homogeenisessa kentässä levyjen välinen jännite on $U = Ed$ (luku *Homogeeninen sähkökenttä*). Siksi kentän suuntaan levystä toiseen kulkevaan varaukseen kenttä tekee työn $qU = qEd$.
 
 ```pysahdy
 Varaus $2{,}0\,\text{nC}$ siirtyy kohdasta, jonka potentiaali on $90\,\text{V}$, kohtaan, jonka potentiaali on $40\,\text{V}$. Kuinka suuren työn sähköinen voima tekee?
@@ -178,7 +178,7 @@ Kun vain sähköinen voima tekee työtä, liike-energian ja potentiaalienergian 
 ```latex
 \frac{1}{2}mv^2 = |q|U
 ```
-Kaavassa $m$ on hiukkasen massa ($\text{kg}$), $v$ on sen nopeus ($\text{m/s}$) ja $|q|$ on varauksen suuruus ($\text{C}$). Painovoima jätetään huomiotta. Esimerkiksi protonin paino on kuvan kentässä kymmeniä miljardeja kertoja pienempi kuin sähköinen voima. Hiukkasen energian yksikkö elektronivoltti on
+Kaavassa $m$ on hiukkasen massa ($\text{kg}$), $v$ on sen nopeus ($\text{m/s}$) ja $|q|$ on varauksen suuruus ($\text{C}$). Tässä $U$ on potentiaalieron suuruus, siis positiivinen luku. Potentiaaliero $U_{AB}$ voi sen sijaan olla myös negatiivinen. Lauseke $\tfrac{1}{2}mv^2$ pätee, kun nopeus on paljon pienempi kuin valon nopeus. Painovoima jätetään huomiotta. Esimerkiksi protonin paino on kuvan kentässä kymmeniä miljardeja kertoja pienempi kuin sähköinen voima. Hiukkasen energian yksikkö elektronivoltti on
 ```latex
 1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}
 ```
@@ -240,9 +240,10 @@ Potentiaali ja potentiaalienergia eivät ole sama asia. Potentiaali on kentän k
 Moni ajattelee myös, että pidempi kiihdytysmatka antaa hiukkaselle enemmän energiaa. Oletetaan, että levyjen välinen jännite pysyy samana. Jos levyjen välimatka kasvaa, kenttä on heikompi, $E = U : d$, ja työ $qEd = qU$ on sama. Ratkaisevaa on potentiaaliero, ei matka. Matka vaikuttaa vain siihen, kuinka kauan kiihdytys kestää.
 
 ## Tiivistelmä
-- Sähköinen voima on konservatiivinen, joten varauksella on kentässä potentiaalienergiaa $E_\text{p} = qV$. Kentän tekemä työ on potentiaalienergian väheneminen.
+- Paikallaan olevien varausten kentässä sähköinen voima on konservatiivinen, joten varauksella on kentässä potentiaalienergiaa $E_\text{p} = qV$. Kentän tekemä työ on potentiaalienergian väheneminen.
 - Potentiaali $V$ on potentiaalienergia varausyksikköä kohti, $1\,\text{V} = 1\,\text{J/C}$. Se on kentän kohdan ominaisuus. Kahden kohdan potentiaaliero on niiden välinen jännite.
 - Homogeenisessa kentässä potentiaali muuttuu tasaisesti, $V = Ex$, kun negatiivinen levy on potentiaalin nollakohta ja $x$ on etäisyys siitä. Kenttä osoittaa suuremmasta potentiaalista pienempään. Tasapotentiaalipinnat ovat levyjen suuntaisia, ja kenttäviivat ovat niitä vastaan kohtisuorassa.
-- Kun varaus kulkee potentiaalieron $U$ läpi, kenttä tekee työn $qU$ matkasta ja reitistä riippumatta. Levosta lähtenyt hiukkanen saa liike-energian $\tfrac{1}{2}mv^2 = |q|U$.
+- Kun varaus siirtyy kohdasta $A$ kohtaan $B$, kenttä tekee työn $W_{AB} = qU_{AB}$, missä $U_{AB} = V_A - V_B$. Työ ei riipu reitistä. Potentiaalienergian muutos on $\Delta E_\text{p} = -W_{AB}$.
+- Hiukkanen lähtee levosta ja kulkee kiihdyttävän potentiaalieron läpi, eikä muu voima tee työtä. Silloin sen liike-energia on $\tfrac{1}{2}mv^2 = |q|U$. Tässä $U$ on potentiaalieron suuruus, ja nopeus $v$ on paljon pienempi kuin valon nopeus.
 - Positiivinen varaus lähtee liikkeelle kohti pienempää potentiaalia ja negatiivinen kohti suurempaa. Kummankin potentiaalienergia pienenee.
 - Elektronivoltti on hiukkasten energian yksikkö: $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.

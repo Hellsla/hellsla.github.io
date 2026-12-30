@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: abc0f07034e445e8
+CONTENT-HASH: 1d0786386b67f3ca
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of s1 c (limiting angle rounded up, answer key, hint, rubric line) and the tolerance of s7 c (plain Finnish); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s7a: the sf rule in the calculation criterion (two sf) matches the model answer, but the read value 18,6 m/s has three sf; the same holds in the unchanged model solution, so it is not a new defect.
-- s7d (unchanged part): the criterion shows k ≈ 0,31 and then uses 0,315; rounding only.
+- s7 c starts from the air resistance 623.25 N of part b, but its "Annettu" line does not say so, so it still shows an answer field; a correct method from a wrong b is marked wrong. Proposal: add ("fy9-voimat-s7", "c") to LONG_CHECK_SKIP in scripts/practice.py (outside this unit's hash).
 
 ## Checked
-Recomputed s7 (a: 9,3 and 1,5 m/s²; b: 623 N, 85 %; sums 3+4+4+4=15) and s8 (d: 12,25 m, 17,6 m; sums 5+3+4+5+3=20); criteria match the model solutions.
-New calculation criteria (s7a, s7b) and the new reasonableness criterion (s8d) are physically correct; sf statements consistent with the data.
+- s1 c recomputed: mg sin 14° = 664.5 N < 0.35 · mg cos 14° = 932.8 N; arctan 0.35 = 19.29°. tan 19° = 0.344 < 0.35, so at 19° the boat does stay and rounding up to 20° is right. Answer, hint and rubric line agree; no "about 19°" is left as an answer.
+- s1 c field (key 19.65, the shown 20° gives ±0.5°): 19.29, 19.3 and 20 accepted; 19 "close", 21 wrong. 19.2 is still accepted, which is harmless.
+- s7 c recomputed: F_v = 75 · 9.81 − 75 · 1.5 = 623.25 N, v = 44.5 · √(735.75/623.25) = 48.35 m/s. 48, 48.35, 48.4 and 49 accepted; 47.3 (the graph's speed at 12 s, not the terminal speed) and 50 "close".
+- Every changed plain Finnish sentence was read against the Finnish: same claims, conditions and numbers (numbers of solutions and tasks also compared by script).

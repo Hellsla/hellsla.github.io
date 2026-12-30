@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Heating time, power and temperature",
+ "variantit": {
+  "la-t": {
+   "tilanne": {
+    "vedenkeitin": "A kettle has a power of ${{P}}\\,\\text{kW}$. It heats water with a mass of ${{m}}\\,\\text{kg}$ so that its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "liesi": "A hotplate has a power of ${{P}}\\,\\text{kW}$. It heats water with a mass of ${{m}}\\,\\text{kg}$ so that its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Calculate the heating time in $\\text{s}$ when all the energy goes into the water.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{kW}$, $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$. Asked: the time $t$.",
+    "**Principle.** The energy delivered by the device equals the heat received by the water.",
+    "**Formula.** $Pt=cm\\Delta T\\;\\Rightarrow\\;t=\\dfrac{cm\\Delta T}{P}$",
+    "**Conversions.** $c$ is in kilojoules and $P$ in kilowatts, so the kilos cancel.",
+    "**Substitution.** $t=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{ {{P}} }\\,\\text{s}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Heating at most a few litres of water with a household device usually takes from under a minute to about a quarter of an hour, so the result is plausible."
+   ],
+   "kuva_alt": "A vessel of water on a heater: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
+  },
+  "la-p": {
+   "tilanne": {
+    "vedenkeitin": "A kettle heats water with a mass of ${{m}}\\,\\text{kg}$ so that its temperature rises by ${{dT}}\\,\\text{K}$ in ${{tm}}\\,\\text{min}$. The specific heat capacity of water is ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "liesi": "A hotplate heats water with a mass of ${{m}}\\,\\text{kg}$ so that its temperature rises by ${{dT}}\\,\\text{K}$ in ${{tm}}\\,\\text{min}$. The specific heat capacity of water is ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Calculate the power used to heat the water, in $\\text{W}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$, $t={{tm}}\\,\\text{min}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$. Asked: the power $P$.",
+    "**Principle.** Power is the heat received by the water divided by the time.",
+    "**Formula.** $P=\\dfrac{cm\\Delta T}{t}$",
+    "**Conversions.** ${{c}}\\,\\text{kJ}={{c}}\\cdot1000\\,\\text{J}$ and ${{tm}}\\,\\text{min}={{tm}}\\cdot60\\,\\text{s}$.",
+    "**Substitution.** $P=\\dfrac{ {{c}}\\cdot1000\\cdot{{m}}\\cdot{{dT}} }{ {{tm}}\\cdot60 }\\,\\text{W}$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A household heating device typically has a power of hundreds of watts or a few kilowatts."
+   ],
+   "kuva_alt": "A vessel of water on a heater: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
+  },
+  "la-dt": {
+   "tilanne": {
+    "vedenkeitin": "A kettle has a power of ${{P}}\\,\\text{kW}$. It heats water with a mass of ${{m}}\\,\\text{kg}$ for ${{ts}}\\,\\text{s}$. The specific heat capacity of water is ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "liesi": "A hotplate has a power of ${{P}}\\,\\text{kW}$. It heats water with a mass of ${{m}}\\,\\text{kg}$ for ${{ts}}\\,\\text{s}$. The specific heat capacity of water is ${{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Calculate the temperature change of the water when all the energy goes into it.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{kW}$, $t={{ts}}\\,\\text{s}$, $m={{m}}\\,\\text{kg}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$. Asked: the temperature change $\\Delta T$.",
+    "**Principle.** The energy delivered by the device, $Pt$, equals the heat received by the water, $cm\\Delta T$.",
+    "**Formula.** $Pt=cm\\Delta T\\;\\Rightarrow\\;\\Delta T=\\dfrac{Pt}{cm}$",
+    "**Conversions.** $P$ is in kilowatts and $c$ in kilojoules, so the kilos cancel.",
+    "**Substitution.** $\\Delta T=\\dfrac{ {{P}}\\cdot{{ts}} }{ {{c}}\\cdot{{m}} }\\,\\text{K}$",
+    "**Answer.** $\\Delta T={{a}}\\,\\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** At normal air pressure water does not warm past one hundred degrees, and the temperature change is below $100\\,\\text{K}$."
+   ],
+   "kuva_alt": "A vessel of water on a heater: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
+  }
+ },
+ "virheet": {
+  "la-t-ei-muunnosta": "The prefixes kilo cancel each other. Do not multiply by a thousand.",
+  "la-t-kertolasku": "You multiplied by the power. The time is the energy divided by the power: $t=cm\\Delta T/P$.",
+  "la-p-ei-sekunteja": "The time is in minutes. Power comes out in watts when the time is in seconds: $1\\,\\text{min}=60\\,\\text{s}$.",
+  "la-p-ei-muunnosta": "Convert both kilojoules to joules and minutes to seconds.",
+  "la-dt-kerroin": "The kilos cancel: $P$ in kilowatts and $c$ in kilojoules. Do not multiply by a thousand.",
+  "la-dt-ei-massaa": "The mass of the water is missing from the denominator: $\\Delta T=Pt/(cm)$."
+ }
+}

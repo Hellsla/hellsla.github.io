@@ -28,7 +28,7 @@ Iho jäähtyy, ja siksi metalli tuntuu kylmältä. Kylmä ei ole aine, joka siir
 Massa ei muutu sulaessa. Veden suurempi ominaislämpökapasiteetti selittää, miksi vesi lämpenee loivemmin kuin jää. Se ei kuitenkaan selitä vaakasuorien osien pituuksia, koska niiden aikana lämpötila ei muutu.
 
 ### h)
-**Perustelu:** Kun levy lämpenee, kaikki sen mitat kasvavat samassa suhteessa. Tilanne on sama kuin jos levystä otettaisiin suurennettu kuva. Myös reiän reunan pituus kasvaa, joten reikä suurenee. Ajatus, että metalli laajenee reiän sisään, on yleinen virhekäsitys. Reiän reunalla atomien väliset etäisyydet kasvavat reunan suunnassa, joten reunan ympyrä pitenee.
+**Perustelu:** Levy lämpenee tasaisesti, se saa laajeta vapaasti, ja sen aine on samanlaista joka suuntaan. Silloin kaikki levyn mitat kasvavat samassa suhteessa. Tilanne on sama kuin jos levystä otettaisiin suurennettu kuva. Myös reiän reunan pituus kasvaa, joten reikä suurenee. Ajatus, että metalli laajenee reiän sisään, on yleinen virhekäsitys. Reiän reunalla atomien väliset etäisyydet kasvavat reunan suunnassa, joten reunan ympyrä pitenee.
 
 ### i)
 **Perustelu:** Jäykässä säiliössä tilavuus ja ainemäärä ovat vakiot, joten $\dfrac{p}{T}$ on vakio, kun lämpötila on kelvineinä. Paineiden suhde on $\dfrac{p_2}{p_1} = \dfrac{313{,}15\,\text{K}}{293{,}15\,\text{K}} \approx 1{,}07$, eli paine kasvaa noin $7\,\%$. Kaksinkertaistuminen syntyy, jos celsiusasteita $40 : 20$ käytetään kuin absoluuttisia lämpötiloja. Vastaus $20\,\%$ syntyy, jos $20$ asteen nousu tulkitaan prosenteiksi.
@@ -136,8 +136,8 @@ Putken poikkipinta-ala $A$ on vakio, joten tilavuus $V = AL$ on verrannollinen p
 - Kohdassa d ajatellaan, että myös kulmakerroin muuttuu, tai virhettä pidetään satunnaisena.
 
 ### Hyväksytään myös
-- Nollapisteen lukeminen suoraan jatketun suoran ja vaaka-akselin leikkauskohdasta, kun suora on piirretty huolellisesti.
-- Kohtien b ja d tulos $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ mistä tahansa suoran pisteestä $(\theta_1, L_1)$.
+- Nollapisteen lukeminen suoraan jatketun suoran ja vaaka-akselin leikkauskohdasta, kun suora on piirretty huolellisesti. Tällä saa b-kohdan rastit *Luin suoralta kulmakertoimen …* ja *Käytin ehtoa, että absoluuttisessa nollapisteessä …*.
+- Kohtien b ja d tulos $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ mistä tahansa suoran pisteestä $(\theta_1, L_1)$. Tällä saa b-kohdan rastin *Käytin ehtoa, että absoluuttisessa nollapisteessä …*.
 
 ## fy3-k3
 
@@ -171,23 +171,23 @@ $\Delta h = 30{,}12\,\text{cm} - 25{,}0\,\text{cm} \approx 5{,}1\,\text{cm}$
 
 ### c)
 **Annettu:** $p = 130{,}4\,\text{kPa}$, $A = 4{,}00 \cdot 10^{-3}\,\text{m}^2$ ja $\Delta h = 5{,}12\,\text{cm}$
-**Kysytty:** ilman tekemä työ $W$
+**Kysytty:** ilman tekemä työ $W_\text{k}$
 **Periaate:** Ilma painaa mäntää vakiovoimalla $F = pA$, ja mäntä liikkuu voiman suuntaan matkan $\Delta h$. Työ on voiman ja matkan tulo.
-**Kaava:** $$\begin{aligned} W &= Fs \\ F &= pA \\ s &= \Delta h \\ W &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
+**Kaava:** $$\begin{aligned} W_\text{k} &= Fs \\ F &= pA \\ s &= \Delta h \\ W_\text{k} &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
 **Muunnokset:** $\Delta h = 0{,}0512\,\text{m}$
 **Sijoitus:** $F = 130\,400\,\text{Pa} \cdot 4{,}00 \cdot 10^{-3}\,\text{m}^2 \approx 521{,}7\,\text{N}$
 
-$W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
-**Vastaus:** Ilma tekee työn $W \approx 27\,\text{J}$. Vastaukseen otetaan kaksi merkitsevää numeroa, kuten männän nousussa.
+$W_\text{k} = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
+**Vastaus:** Ilma tekee työn $W_\text{k} \approx 27\,\text{J}$. Vastaukseen otetaan kaksi merkitsevää numeroa, kuten männän nousussa.
 **Järkevyys:** Työstä noin $6\,\text{J}$ nostaa mäntää ja punnusta ($117{,}7\,\text{N} \cdot 0{,}0512\,\text{m}$) ja noin $21\,\text{J}$ työntää ulkoilmaa pois tieltä. Pieni sylinteri tekee pienen työn.
 
 ### d)
-**Annettu:** $Q = 93\,\text{J}$ ja $W = 26{,}7\,\text{J}$
+**Annettu:** $Q = 93\,\text{J}$ ja ilman tekemä työ $26{,}7\,\text{J}$ (kohta c)
 **Kysytty:** sisäenergian muutos $\Delta U$ ja selitys
 **Periaate:** Energia säilyy. Ilman saama lämpö kuluu osaksi ilman tekemään työhön, ja loppu kasvattaa ilman sisäenergiaa.
-**Kaava:** $\Delta U = Q - W$, kun $W$ on ilman tekemä työ.
+**Kaava:** $\Delta U = Q + W$. Tässä $W$ on ilmaan tehty työ. Ilma tekee c-kohdan työn, joten ilmaan tehty työ on $W = -W_\text{k} = -26{,}7\,\text{J}$.
 **Muunnokset:** Ei tarvita.
-**Sijoitus:** $\Delta U = 93\,\text{J} - 26{,}7\,\text{J} \approx 66\,\text{J}$
+**Sijoitus:** $\Delta U = 93\,\text{J} + (-26{,}7\,\text{J}) \approx 66\,\text{J}$
 **Vastaus:** Sisäenergia kasvoi noin $66\,\text{J}$. Ilma sai lämpöä $93\,\text{J}$, mutta laajetessaan se siirsi osan energiasta työnä ympäristöön. Se nosti mäntää ja punnusta ja työnsi ulkoilmaa. Vain loput energiasta jäi ilmaan ja nosti sen lämpötilaa.
 **Järkevyys:** $\Delta U > 0$, koska ilman lämpötila nousi. Lisäksi $\Delta U < Q$, koska osa energiasta siirtyi työnä ympäristöön. Molemmat ehdot täyttyvät.
 
@@ -195,7 +195,7 @@ $W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 - Ulkoilman paine unohdetaan, jolloin ilman paineeksi tulee vain noin $29\,\text{kPa}$.
 - Neliösenttimetrit muunnetaan neliömetreiksi kertoimella $10^{-2}$.
 - Lämpötiloja käytetään celsiusasteina, jolloin korkeus kasvaisi nelinkertaiseksi.
-- Kohdassa d työ lisätään lämpöön, vaikka ilma tekee työn ympäristöön.
+- Kohdassa d ilman tekemä työ lisätään lämpöön, vaikka ilmaan tehty työ on negatiivinen.
 
 ## fy3-k4
 
@@ -205,14 +205,14 @@ $W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 **Periaate:** Lumi lämpenee ensin sulamispisteeseen $0\,{}^\circ\text{C}$. Sitten lumi sulaa vakiolämpötilassa. Lopuksi vesi lämpenee kiehumispisteeseen. Kunkin vaiheen lämpömäärät lasketaan yhteen.
 **Kaava:** $$\begin{aligned} Q_1 &= c_\text{j}m\,\Delta T_1 \\ Q_2 &= sm \\ Q_3 &= c_\text{v}m\,\Delta T_2 \\ Q &= Q_1 + Q_2 + Q_3 \\ &= c_\text{j}m\,\Delta T_1 + sm + c_\text{v}m\,\Delta T_2 \end{aligned}$$
 **Muunnokset:** $\Delta T_1 = 8{,}0\,\text{K}$ ja $\Delta T_2 = 100\,\text{K}$
-**Sijoitus:** $Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 8{,}0\,\text{K} \approx 20\,\text{kJ}$
+**Sijoitus:** $Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 8{,}0\,\text{K} \approx 20{,}06\,\text{kJ}$
 
-$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1{,}20\,\text{kg} \approx 400\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1{,}20\,\text{kg} \approx 399{,}6\,\text{kJ}$
 
-$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 100\,\text{K} \approx 503\,\text{kJ}$
+$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 100\,\text{K} \approx 502{,}8\,\text{kJ}$
 
-$Q = 20\,\text{kJ} + 400\,\text{kJ} + 503\,\text{kJ} \approx 922\,\text{kJ}$
-**Vastaus:** Lumi ja vesi saavat energiaa noin $920\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
+$Q = 20{,}06\,\text{kJ} + 399{,}6\,\text{kJ} + 502{,}8\,\text{kJ} \approx 922\,\text{kJ}$
+**Vastaus:** Lumi ja vesi saavat energiaa $922\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
 **Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi. Tämä sopii siihen, että $333\,\tfrac{\text{kJ}}{\text{kg}}$ on lähes yhtä suuri kuin $419\,\tfrac{\text{kJ}}{\text{kg}}$, jota sadan asteen lämpeneminen vaatii.
 
 ### b)
@@ -244,11 +244,11 @@ $\eta_\text{min} = \dfrac{922\,\text{kJ}}{0{,}044\,\text{kg} \cdot 46\,000\,\tfr
 **Periaate:** Syöty lumi lämpenee ja sulaa elimistön lämmöllä samalla tavalla kuin kattilassa. Suurin osa energiasta kuluu sulamiseen.
 **Mallivastaus:** Kun lunta syödään, elimistön pitää antaa energiaa. Energia lämmittää lumen nollaan asteeseen, sulattaa sen ja lämmittää syntyneen veden ruumiinlämpöön $37\,{}^\circ\text{C}$. Sulaminen vaatii näistä vaiheista eniten energiaa, vaikka lumen lämpötila ei muutu sulamisen aikana. Puolen kilogramman lumimäärään kuluu energiaa kolmessa vaiheessa (jään ominaislämpökapasiteetti $2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, ominaissulamislämpö $333\,\tfrac{\text{kJ}}{\text{kg}}$, veden ominaislämpökapasiteetti $4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$):
 
-$$\begin{aligned} Q_1 &= 2{,}09 \cdot 0{,}50 \cdot 8{,}0\,\text{kJ} \\ &\approx 8\,\text{kJ} \end{aligned}$$
+$$\begin{aligned} Q_1 &= c_\text{j}m\,\Delta T_1 \\ &= 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 8{,}0\,\text{K} \\ &\approx 8\,\text{kJ} \end{aligned}$$
 
-$Q_2 = 333 \cdot 0{,}50\,\text{kJ} \approx 167\,\text{kJ}$
+$$\begin{aligned} Q_2 &= 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}50\,\text{kg} \\ &\approx 167\,\text{kJ} \end{aligned}$$
 
-$$\begin{aligned} Q_3 &= 4{,}19 \cdot 0{,}50 \cdot 37\,\text{kJ} \\ &\approx 78\,\text{kJ} \end{aligned}$$
+$$\begin{aligned} Q_3 &= c_\text{v}m\,\Delta T_2 \\ &= 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 37\,\text{K} \\ &\approx 78\,\text{kJ} \end{aligned}$$
 
 Yhteensä energiaa kuluu noin $250\,\text{kJ}$, eli noin puolet banaanin ravintoenergiasta. Pakkasessa keho tarvitsee energiansa pysyäkseen lämpimänä. Siksi lumen syöminen jäähdyttää kehoa ja altistaa paleltumiselle. Tämän vuoksi lumi sulatetaan keittimellä.
 
@@ -278,16 +278,16 @@ Yhteensä energiaa kuluu noin $250\,\text{kJ}$, eli noin puolet banaanin ravinto
 U:n muotoinen mutka joustaa: sen sakarat taipuvat hieman. Siksi pituuden muutos ei siirry putken kiinnityksiin ja laitteisiin. Jos putki olisi kiinnitetty jäykästi suoraksi, lämpölaajeneminen synnyttäisi niin suuret voimat, että putki voisi taipua mutkalle tai sen kiinnitykset ja liitokset voisivat rikkoutua.
 
 ### c)
-**Annettu:** kokonaispaine $p_1 = 650\,\text{kPa}$, $h = 35\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ ja $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** kokonaispaine $p_1 = 650\,\text{kPa}$, $h = 35{,}0\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ ja $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** veden paine $p_2$ mäen kohdalla
 **Periaate:** Levossa olevassa nesteessä paine kasvaa alaspäin ja pienenee ylöspäin hydrostaattisen paineen $\rho g h$ verran. Putken muodolla ei ole merkitystä, vain korkeuserolla.
 **Kaava:** $$\begin{aligned} p_\text{h} &= \rho g h \\ p_1 &= p_2 + p_\text{h} \\ p_2 &= p_1 - p_\text{h} \\ &= p_1 - \rho g h \end{aligned}$$
 **Muunnokset:** $p_1 = 650\,000\,\text{Pa}$
-**Sijoitus:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35\,\text{m} \approx 325\,000\,\text{Pa}$
+**Sijoitus:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35{,}0\,\text{m} \approx 325\,000\,\text{Pa}$
 
 $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
-**Vastaus:** Paine mäen kohdalla on noin $325\,\text{kPa}$ eli noin puolet pumppaamon paineesta. Tulos ilmoitetaan kolmella merkitsevällä numerolla, koska paineet on annettu kolmella.
-**Järkevyys:** Jokainen $10\,\text{m}$ korkeutta pienentää painetta noin $93\,\text{kPa}$, joten $35\,\text{m}$ vastaa noin $325\,\text{kPa}$. Paine on yhä selvästi suurempi kuin $169\,\text{kPa}$, joten vesi ei kiehu.
+**Vastaus:** Paine mäen kohdalla on noin $325\,\text{kPa}$ eli noin puolet pumppaamon paineesta. Tulos ilmoitetaan kolmella merkitsevällä numerolla, koska paineet, tiheys ja korkeus on annettu kolmella.
+**Järkevyys:** Jokainen $10\,\text{m}$ korkeutta pienentää painetta noin $93\,\text{kPa}$, joten $35{,}0\,\text{m}$ vastaa noin $325\,\text{kPa}$. Paine on yhä selvästi suurempi kuin $169\,\text{kPa}$, joten vesi ei kiehu.
 
 ### d)
 **Annettu:** $p_1 = 650\,\text{kPa}$, kiehumispaine $p_\text{k} = 169\,\text{kPa}$, $\rho = 947\,\text{kg/m}^3$
@@ -297,7 +297,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 **Muunnokset:** $p_1 - p_\text{k} = 650\,000\,\text{Pa} - 169\,000\,\text{Pa} = 481\,000\,\text{Pa}$
 **Sijoitus:** $h_\text{max} = \dfrac{481\,000\,\text{Pa}}{947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \approx 51{,}8\,\text{m}$
 **Vastaus:** Levossa olevan veden mallin mukaan putki voi kulkea enintään noin $51\,\text{m}$ pumppaamoa ylempänä. Todellinen raja on matalampi. Virtaavan veden paine pienenee putken kitkan vuoksi matkan varrella, joten mäellä paine on pienempi kuin c-kohdan mallissa. Siksi verkossa pidetään varmuusmarginaali, esimerkiksi lisäpumppaamolla tai suuremmalla paineella.
-**Järkevyys:** Tulos on suurempi kuin c-kohdan $35\,\text{m}$, jossa paine oli vielä $325\,\text{kPa}$. Jäljellä oleva $156\,\text{kPa}$ vastaa noin $17\,\text{m}$ lisää korkeutta.
+**Järkevyys:** Tulos on suurempi kuin c-kohdan $35{,}0\,\text{m}$, jossa paine oli vielä $325\,\text{kPa}$. Jäljellä oleva $156\,\text{kPa}$ vastaa noin $17\,\text{m}$ lisää korkeutta.
 
 ### Yleisiä virheitä
 - Lämpötilan muutoksena käytetään loppulämpötilaa $115\,\text{K}$.
@@ -305,16 +305,16 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 - Veden tiheytenä käytetään arvoa $1000\,\text{kg/m}^3$. Tulos muuttuu vain noin $5\,\%$, mutta annettu tieto jää käyttämättä.
 
 ### Hyväksytään myös
-- Kohdassa b myös paisuntasaumojen tai -palkeiden kuvaus, kun selitys perustuu lämpölaajenemiseen.
+- Kohdassa b myös paisuntasaumojen tai -palkeiden kuvaus, kun selitys perustuu lämpölaajenemiseen. Tällä saa b-kohdan rastin *Kirjoitin, että mutka joustaa …*.
 
 ## fy3-k6
 
 ### a)
 **Kysytty:** miksi lämpötila pysyy alussa vakiona ja alkaa sitten nousta
-**Periaate:** Olomuodon muutoksen aikana aineen saama energia muuttaa olomuotoa eikä nosta lämpötilaa.
+**Periaate:** Kun puhtaan aineen olomuoto muuttuu vakiopaineessa, aineen saama energia muuttaa olomuotoa eikä nosta lämpötilaa.
 **Mallivastaus:** Astiassa on jään ja veden seos, joka on sulamispisteessä $0\,{}^\circ\text{C}$. Vastuksen antama energia kuluu jään sulamiseen. Energia irrottaa vesimolekyylejä jään säännöllisestä rakenteesta ja kasvattaa molekyylien välistä vuorovaikutusenergiaa.
 
-Lämpötila kuvaa hiukkasten keskimääräistä liike-energiaa, eikä se muutu. Niin kauan kuin jäätä on jäljellä ja seosta sekoitetaan, lämpötila pysyy lähes nollassa. Kun kaikki jää on sulanut, vastuksen energia lämmittää vettä, ja lämpötila alkaa nousta tasaisesti.
+Hiukkasten keskimääräinen liike-energia ja siksi lämpötila eivät muutu. Niin kauan kuin jäätä on jäljellä ja seosta sekoitetaan, lämpötila pysyy lähes nollassa. Kun kaikki jää on sulanut, vastuksen energia lämmittää vettä, ja lämpötila alkaa nousta tasaisesti.
 
 ### b)
 **Kysytty:** $(t, T)$-kuvaaja ja hetki, jolloin jää on sulanut
@@ -410,12 +410,12 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0{,}500\,\text{kg} \
 **Kysytty:** jään ominaissulamislämpö $s$
 **Periaate:** Sulamisen aikana vastuksen koko energia kului jään sulattamiseen. Vastuksen teho oli sama kuin lämpenemisvaiheessa.
 **Kaava:** $$\begin{aligned} Q &= P\,\Delta t \\ Q &= sm_\text{jää} \\ s &= \dfrac{Q}{m_\text{jää}} \\ &= \dfrac{P\,\Delta t}{m_\text{jää}} \end{aligned}$$
-**Muunnokset:** $\Delta t = 7{,}6 \cdot 60\,\text{s} \approx 457\,\text{s}$
-**Sijoitus:** $Q = 277\,\text{W} \cdot 457\,\text{s} \approx 126\,000\,\text{J}$
+**Muunnokset:** $\Delta t = 7{,}6 \cdot 60\,\text{s} = 456\,\text{s}$
+**Sijoitus:** $Q = 277\,\text{W} \cdot 456\,\text{s} \approx 126\,300\,\text{J}$
 
-$s = \dfrac{126\,000\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
+$s = \dfrac{126\,300\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
 **Vastaus:** Jään ominaissulamislämpö on mittauksen mukaan noin $320\,\tfrac{\text{kJ}}{\text{kg}}$. Vastaukseen otetaan kaksi merkitsevää numeroa, kuten tehossa ja kuvaajalta luetussa ajassa.
-**Järkevyys:** Tulos on samaa suuruusluokkaa kuin taulukkokirjan arvo. Sulaminen vaatii noin $75$ kertaa niin paljon energiaa kuin kilogramman veden lämmittäminen yhdellä asteella.
+**Järkevyys:** Tulos on samaa suuruusluokkaa kuin taulukkokirjan arvo. Kilogramman sulattaminen vaatii noin $75$ kertaa niin paljon energiaa kuin vesikilogramman lämmittäminen yhdellä asteella.
 
 ### e)
 **Kysytty:** mittauksen luotettavuus, eron selitykset ja niiden vaikutussuunnat
@@ -424,7 +424,7 @@ $s = \dfrac{126\,000\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\te
 
 - Sulamisen aikana $0\,{}^\circ\text{C}$:n seos sai lämpöä myös $21\,{}^\circ\text{C}$:n huoneilmasta. Sulamiseen kului siis enemmän energiaa kuin $P\,\Delta t$, joten sulaminen loppui aiemmin ja tulos jää liian pieneksi.
 - Lämpenemisvaiheessa osa vastuksen energiasta lämmitti astiaa ja vastusta. Lisäksi yli $21\,{}^\circ\text{C}$:n vesi luovutti lämpöä huoneeseen. Vesi lämpeni siksi hitaammin kuin vastuksen teho edellyttäisi, ja kulmakertoimesta saatu teho on todellista pienempi.
-- Jos murskatussa jäässä oli sulamisvettä, jäätä oli vähemmän kuin punnittiin, ja tulos jää liian pieneksi. Koska virhelähteet vaikuttavat samaan suuntaan, ne sopivat havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Tulosta parantaisivat esimerkiksi astian kansi, jään kuivaaminen ennen punnitusta ja mittaus, jossa lämpötila vaihtelee yhtä paljon huoneen lämpötilan ala- ja yläpuolella.
+- Jos murskatussa jäässä oli sulamisvettä, jäätä oli vähemmän kuin punnittiin, ja tulos jää liian pieneksi. Koska virhelähteet vaikuttavat samaan suuntaan, ne sopivat havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Tulosta parantaisivat esimerkiksi astian kansi, astian parempi eristäminen ja jään kuivaaminen ennen punnitusta.
 
 ### Yleisiä virheitä
 - Kohdassa c käytetään vain jään tai vain alkuperäisen veden massaa, vaikka lämpenemisvaiheessa lämpenee koko $0{,}500\,\text{kg}$ vettä.
@@ -433,8 +433,8 @@ $s = \dfrac{126\,000\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\te
 - Kohdassa e virhelähteet luetellaan kertomatta, mihin suuntaan ne vaikuttavat.
 
 ### Hyväksytään myös
-- Kohdassa b nouseva suora pisteiden $8$–$13\,\text{min}$ tai $9$–$13\,\text{min}$ kautta.
-- Kohdissa b ja d sulamisaika $7$–$8\,\text{min}$. Tulos on silloin noin $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$.
+- Kohdassa b nouseva suora pisteiden $8$–$13\,\text{min}$ tai $9$–$13\,\text{min}$ kautta. Tällä saa b-kohdan rastin *Sovitin pelkän veden lämpenemisen pisteisiin …*.
+- Kohdissa b ja d sulamisaika $7$–$8\,\text{min}$. Tulos on silloin noin $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$. Tällä saa b-kohdan rastin *Luin suorien leikkauskohdasta …*.
 
 ## fy3-k7
 
@@ -444,7 +444,7 @@ $s = \dfrac{126\,000\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\te
 **Periaate:** Rakennusosan läpi johtuva lämpöteho on verrannollinen U-arvoon, pinta-alaan ja lämpötilaeroon. Rakennusosat johtavat lämpöä rinnakkain, joten tehot lasketaan yhteen.
 **Kaava:** $$\begin{aligned} P_i &= U_iA_i\,\Delta T \\ P &= P_1 + P_2 + P_3 \\ &= (U_1A_1 + U_2A_2 + U_3A_3)\,\Delta T \end{aligned}$$
 **Muunnokset:** $\Delta T = 21\,{}^\circ\text{C} - 1{,}0\,{}^\circ\text{C} = 20\,\text{K}$
-**Sijoitus:** Ulkoseinät $0{,}40 \cdot 140\,\tfrac{\text{W}}{\text{K}} = 56\,\tfrac{\text{W}}{\text{K}}$, yläpohja $0{,}25 \cdot 100\,\tfrac{\text{W}}{\text{K}} = 25\,\tfrac{\text{W}}{\text{K}}$ ja ikkunat $2{,}0 \cdot 20\,\tfrac{\text{W}}{\text{K}} = 40\,\tfrac{\text{W}}{\text{K}}$.
+**Sijoitus:** Ulkoseinät $0{,}40\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 140\,\text{m}^2 = 56\,\tfrac{\text{W}}{\text{K}}$, yläpohja $0{,}25\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 100\,\text{m}^2 = 25\,\tfrac{\text{W}}{\text{K}}$ ja ikkunat $2{,}0\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 20\,\text{m}^2 = 40\,\tfrac{\text{W}}{\text{K}}$.
 
 $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} \approx 2400\,\text{W}$
 **Vastaus:** Rakennusosien läpi johtuu lämpöteho, joka on noin $2{,}4\,\text{kW}$. Vastaukseen otetaan kaksi merkitsevää numeroa, kuten U-arvoissa. Eniten lämpöä johtuu ulkoseinien kautta. Ikkunoiden kautta johtuu lähes yhtä paljon, vaikka ikkunoiden pinta-ala on vain seitsemäsosa seinien alasta. Syy on se, että ikkunoiden U-arvo on viisinkertainen.
@@ -459,7 +459,7 @@ $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac
 **Sijoitus:** $Q_1 = 12{,}3\,\text{MWh} + 8{,}0\,\text{MWh} \approx 20{,}3\,\text{MWh}$
 
 $W = \dfrac{20{,}3\,\text{MWh}}{3{,}0} \approx 6{,}8\,\text{MWh}$
-**Vastaus:** Talo tarvitsee lämpöä noin $20\,\text{MWh}$ vuodessa. Maalämpöpumpulla lämmitykseen kuluu sähköä noin $6{,}8\,\text{MWh}$. Suoralla sähkölämmityksellä sähköä kuluu noin $20\,\text{MWh}$, eli lähes kolme kertaa niin paljon.
+**Vastaus:** Talo tarvitsee lämpöä noin $20\,\text{MWh}$ vuodessa. Maalämpöpumpulla lämmitykseen kuluu sähköä noin $6{,}8\,\text{MWh}$. Suoralla sähkölämmityksellä sähköä kuluu noin $20\,\text{MWh}$, eli kolme kertaa niin paljon.
 **Järkevyys:** Noin $20\,\text{MWh}$ vuodessa on vanhan omakotitalon tavallinen lämmitysenergian tarve.
 
 ### c)
@@ -504,5 +504,5 @@ $m_\text{öljy} = 4000\,\text{MJ} \cdot 74{,}1\,\tfrac{\text{g}}{\text{MJ}} \app
 - Kohdassa e lauhdevoimalaitoksen hyötysuhde unohdetaan, jolloin lämpöpumpun päästöt näyttävät liian pieniltä.
 
 ### Hyväksytään myös
-- Kohdassa a lämpötilaero kelvineinä tai celsiusasteina, kun se on laskettu oikein ($20\,\text{K}$).
-- Kohdassa d takaisinmaksuaika $70$–$90$ vuotta pyöristysten mukaan.
+- Kohdassa a lämpötilaero kelvineinä tai celsiusasteina, kun se on laskettu oikein ($20\,\text{K}$). Tällä saa a-kohdan rastin *Sijoitin lukuarvot yksikköineen …*.
+- Kohdassa d takaisinmaksuaika $70$–$90$ vuotta pyöristysten mukaan. Tällä saa d-kohdan rastin *Laskin takaisinmaksuajaksi …*.

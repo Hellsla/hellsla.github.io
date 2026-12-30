@@ -2,5 +2,9 @@
   {
     "q": "Kuinka paljon energiaa vapautuu, kun poltetaan $5{,}0\\,\\text{kg}$ ilmakuivaa polttopuuta ($H = 15\\,\\text{MJ/kg}$)?",
     "a": "$E = Hm = 15\\,\\text{MJ/kg} \\cdot 5{,}0\\,\\text{kg} = 75\\,\\text{MJ}$."
+  },
+  {
+    "q": "Kattilan hyötysuhde on $85\\,\\%$. Kuinka paljon hyötyenergiaa saadaan $10\\,\\text{kg}$:sta pellettejä ($17\\,\\text{MJ/kg}$)? Miksi se on vähemmän kuin vapautuva energia?",
+    "a": "Vapautuva energia on $E = Hm = 17\\,\\text{MJ/kg} \\cdot 10\\,\\text{kg} = 170\\,\\text{MJ}$. Hyötyenergia on $170\\,\\text{MJ} \\cdot 0{,}85 \\approx 1{,}4 \\cdot 10^{2}\\,\\text{MJ}$. Loppu siirtyy savukaasujen mukana ympäristöön."
   }
 ]

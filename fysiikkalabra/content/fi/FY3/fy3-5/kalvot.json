@@ -1,0 +1,442 @@
+{
+ "title": "Sisäenergia, lämpömäärä ja energian säilyminen",
+ "calc": {
+  "dU_exp": "0+(-30)",
+  "dU_ex": "-40+150",
+  "Q_slow": "-150"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Sisäenergia** on systeemin ominaisuus",
+    "**Lämpö** ja **työ** siirtävät energiaa",
+    "Miksi pyörän pumppu kuumenee?"
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Miksi pumpun ilma kuumenee?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Pumpun suu on tukittu, ja mäntä painetaan **nopeasti** alas.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** työ siirtää ilmaan energiaa."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Perusteluun palataan ensimmäisen pääsäännön jälkeen."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sisaenergia",
+   "title": "Sisäenergia",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Systeemin **sisäenergia** $U$ on",
+     "f": false
+    },
+    {
+     "list": [
+      "sen hiukkasten liike-energian ja",
+      "hiukkasten välisten vuorovaikutusten energian summa."
+     ]
+    },
+    {
+     "p": "Riippuu myös **aineen määrästä**."
+    },
+    {
+     "p": "Lämpötila **ei** ole sama asia kuin sisäenergia."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "jaa",
+   "title": "Jää sulaa",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Puhdas jää sulaa normaalipaineessa.",
+     "f": false
+    },
+    {
+     "p": "Mitä tapahtuu sisäenergialle ja lämpötilalle?",
+     "f": false
+    },
+    {
+     "p": "Sisäenergia **kasvaa**.",
+     "f": "vastaus"
+    },
+    {
+     "p": "Lämpötila **pysyy** $0\\,{}^\\circ\\text{C}$:ssa.",
+     "f": "vastaus"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ice",
+     "f": false
+    }
+   ],
+   "notes": "Äänestys ennen paljastusta. Sisäenergia ja lämpötila eivät aina muutu yhdessä."
+  },
+  {
+   "type": "pohdi",
+   "id": "kipina",
+   "title": "Kumpi on kuumempi, kummassa enemmän energiaa?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kummassa on **korkeampi lämpötila**?",
+     "f": false
+    },
+    {
+     "p": "Kummassa on **enemmän sisäenergiaa**?",
+     "f": false
+    },
+    {
+     "p": "Kipinä on **kuumempi**.",
+     "f": "vastaus"
+    },
+    {
+     "p": "Järvessä on **paljon enemmän** sisäenergiaa: ainetta on valtavasti enemmän.",
+     "f": "vastaus"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spark-lake",
+     "f": false
+    }
+   ],
+   "notes": "Kysy perustelu: mikä tekee sisäenergiasta suuren?"
+  },
+  {
+   "type": "tilanne",
+   "id": "kaksi-tapaa",
+   "title": "Sisäenergiaa muutetaan kahdella tavalla",
+   "box": "Selitys",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Työ:** puristava mäntä osuu hiukkasiin, ja ne kimpoavat nopeampina."
+    },
+    {
+     "p": "**Lämpö:** energiaa siirtyy itsestään kuumemmasta kylmempään."
+    },
+    {
+     "p": "**Lämpönä** siirtyneen energian määrä on **lämpömäärä** $Q$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-5/two-ways",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "teekuppi",
+   "title": "”Kuumassa teessä on paljon lämpöä”",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Onko väite fysiikan kannalta oikein?",
+     "f": false
+    },
+    {
+     "p": "**Ei ole.** Kupissa on **sisäenergiaa**."
+    },
+    {
+     "p": "Lämpö on energian **siirtymistä**, ei aineen ominaisuus."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/teacup",
+     "f": false
+    }
+   ],
+   "notes": "Pyydä sama väite korjattuna omin sanoin."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paasaanto",
+   "title": "Termodynamiikan 1. pääsääntö",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun systeemin liike- ja potentiaalienergia eivät muutu:",
+     "f": false
+    },
+    {
+     "math": "\\Delta U = Q + W",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$\\Delta U$",
+       "sisäenergian muutos (J)"
+      ],
+      [
+       "$Q$",
+       "systeemiin siirtynyt lämpömäärä (J)"
+      ],
+      [
+       "$W$",
+       "ympäristön systeemiin tekemä työ (J)"
+      ]
+     ]
+    },
+    {
+     "p": "Se on **energian säilyminen** lämmölle ja työlle."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "merkit",
+   "title": "Etumerkit kertovat suunnan",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Systeemiin** siirtyvä energia on **positiivista**:",
+     "f": false
+    },
+    {
+     "list": [
+      "$Q > 0$: lämpöä tulee sisään",
+      "$W > 0$: ympäristö tekee työtä (puristus)"
+     ]
+    },
+    {
+     "p": "**Pois** siirtyvä energia on **negatiivista**:"
+    },
+    {
+     "list": [
+      "$Q < 0$: lämpöä lähtee",
+      "$W < 0$: systeemi tekee työtä (laajeneminen)"
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/signs",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "laajenee",
+   "title": "Kaasu laajenee",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kaasu työntää mäntää ja tekee työn $30\\,\\text{J}$. Lämpöä ei siirry.",
+     "f": false
+    },
+    {
+     "p": "Paljonko sisäenergia muuttuu?",
+     "f": false
+    },
+    {
+     "math": "Q = 0,\\quad W = -30\\,\\text{J}"
+    },
+    {
+     "math": "\\Delta U = Q + W = {n:dU_exp:2}\\,\\text{J}",
+     "main": true
+    },
+    {
+     "p": "Sisäenergia **pienenee** $30\\,\\text{J}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/expand",
+     "f": false
+    }
+   ],
+   "notes": "Yleinen virhe: etumerkki. Kuka tekee työtä kehen?"
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
+  },
+  {
+   "type": "tilanne",
+   "id": "eristetty",
+   "title": "Eristetty systeemi",
+   "box": "Selitys",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Suljettu systeemi, johon tai josta ei siirry energiaa **lämpönä** eikä **työnä**.",
+     "f": false
+    },
+    {
+     "p": "Sen kokonaisenergia **pysyy vakiona**."
+    },
+    {
+     "p": "Sisällä energia voi silti siirtyä ja vaihtaa muotoa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/isolated",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: onko mikään oikea astia täysin eristetty?"
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "Pumpun ilma",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pumpun mäntää painetaan alas, ja ympäristö tekee ilmaan työn $150\\,\\text{J}$. Samalla ilmasta siirtyy sylinterin seinien kautta ympäristöön lämpömäärä $40\\,\\text{J}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Paljonko ilman sisäenergia muuttuu?",
+     "f": false
+    },
+    {
+     "p": "**b)** Pumppaus tehdään niin hitaasti, että sisäenergia ei muutu. Työ on yhä $150\\,\\text{J}$. Mikä on $Q$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pump-example",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu: pumpun ilma",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Systeemi: ilma. $W = +150\\,\\text{J}$, $\\ Q = -40\\,\\text{J}$",
+     "f": false
+    },
+    {
+     "h": "a) Ensimmäinen pääsääntö"
+    },
+    {
+     "math": "\\Delta U = Q + W",
+     "main": true
+    },
+    {
+     "math": "\\Delta U = -40\\,\\text{J} + 150\\,\\text{J} = {n:dU_ex:3}\\,\\text{J}"
+    },
+    {
+     "h": "b) Nyt $\\Delta U = 0$"
+    },
+    {
+     "math": "0 = Q + W \\;\\Rightarrow\\; Q = -W = {n:Q_slow:3}\\,\\text{J}"
+    },
+    {
+     "p": "Ilmasta siirtyy lämpönä pois $150\\,\\text{J}$."
+    },
+    {
+     "answer": "a) ${n:dU_ex:3}\\,\\text{J}$, b) ${n:Q_slow:3}\\,\\text{J}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pump-example-a",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: työ toi enemmän kuin lämpönä lähti, joten sisäenergia kasvaa ja lämpötila nousee."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Mukaan tästä tunnista",
+   "box": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Sisäenergia** $U$: hiukkasten liike-energian ja vuorovaikutusten energian summa.",
+      "**Lämpö:** energian siirtymistä lämpötilaeron vuoksi; siirtynyt määrä on lämpömäärä $Q$.",
+      "$\\Delta U = Q + W$, etumerkit suunnan mukaan.",
+      "Eristetyssä systeemissä kokonaisenergia säilyy."
+     ]
+    },
+    {
+     "p": "Mistä pumpun ilman lisäenergia tulee?"
+    },
+    {
+     "p": "**Männän tekemästä työstä.**"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/glowing-metal-furnace.webp",
+     "alt": "Teollisuusuunin aukosta näkyy oranssina hehkuva metallikappale.",
+     "f": false
+    }
+   ],
+   "notes": "Vastaus: männän tekemästä työstä. Kun pumppu jäähtyy, energia siirtyy lämpönä ympäristöön."
+  }
+ ]
+}

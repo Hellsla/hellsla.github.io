@@ -2,7 +2,7 @@
 
 > **Miksi** romuttamon nosturin magneetti nostaa tonnin painoisen autonromun ilmaan ja päästää sen irti napin painalluksella, vaikka jääkaappimagneetti ei päästä irti koskaan?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä, harmaa sähkömagneetti, joka pitää ruosteista autonromua kiinni pohjassaan ja nostaa sen irti romukasan päältä. Taustalla on romukasoja ja taivas." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä, harmaa sähkömagneetti, joka pitää vaaleanpunaista henkilöautoa kiinni pohjassaan ja nostaa sen ilmaan hiekkamaan yläpuolelle. Taustalla on romukasoja ja taivas." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -38,10 +38,10 @@ Peukalo osoittaa virran suuntaan eli alas, joten sormet kiertävät ylhäältä 
 Kun johdin kierretään kierukaksi eli **käämiksi**, jokaisen kierroksen kenttä osoittaa käämin sisällä samaan suuntaan, ja kentät vahvistavat toisiaan. Pitkän käämin sisällä kenttäviivat ovat lähes suoria ja tasavälisiä: kenttä on lähes homogeeninen ja käämin akselin suuntainen. Käämin päissä kenttäviivat levenevät, ja käämin ulkopuolella kenttä on samanlainen kuin sauvamagneetin kenttä luvussa *Magneetit, magneettinen dipoli ja magneettikenttä*. Pää, josta kenttäviivat tulevat ulos, on pohjoisnapa N. Oikean käden sääntö toimii käämille näin: kun sormet kiertävät kierroksia pitkin virran suuntaan, peukalo osoittaa käämin sisällä kentän suuntaan eli kohti pohjoisnapaa.
 
 <svg data-fig="coil-field" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa: pitkä käämi pituussuunnassa leikattuna. Ylärivin johdinpoikkileikkauksissa on piste (virta kohti katsojaa) ja alarivin poikkileikkauksissa risti (virta poispäin katsojasta). Käämin sisällä vihreät kenttäviivat ovat suoria, tasavälisiä ja oikealle osoittavia, eli kenttä on lähes homogeeninen. Ulkona kenttäviivat kaartuvat oikeasta päästä takaisin vasempaan. Oikea pää on pohjoisnapa N ja vasen eteläpää S, kuten sauvamagneetissa." style="max-width:100%;font-size:24px">
-  <image href="pics/fy7/fy7-3-coil-field.webp" x="0" y="0" width="600" height="370" preserveAspectRatio="none"/>
-  <foreignObject x="492" y="165.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
-  <foreignObject x="89" y="165.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
-  <foreignObject x="372" y="147.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{B}$</span></div></foreignObject>
+  <image href="pics/fy7/fy7-3-coil-field.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
+  <foreignObject x="498" y="161.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
+  <foreignObject x="82" y="161.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+  <foreignObject x="372" y="53.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
   <foreignObject x="90" y="9.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virta: } \odot \text{ kohti katsojaa, } \otimes \text{ poispäin}$</div></foreignObject>
   <foreignObject x="100" y="321.5" width="400" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sisällä lähes homogeeninen kenttä}$</div></foreignObject>
 </svg>
@@ -143,7 +143,7 @@ Kaavan mukaan $B = \mu_0 \tfrac{N I}{l} = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{
 ```
 
 ### Magneettivuon tiheyden määrittäminen käämin sisällä
-Kenttää mitataan magneettikenttäanturilla, jonka kärki asetetaan käämin keskelle akselin suuntaiseksi. Virtaa muutetaan virtalähteellä, ja jokaisella virralla kirjataan virta ja anturin lukema $B$. Kun mittauspisteet piirretään $(I, B)$-koordinaatistoon esimerkiksi Vernier Graphical Analysis -ohjelmalla, niihin sovitetaan suora $B = A I + B_0$. Kaavan mukaan kulmakerroin on $A = \mu_0 \tfrac{N}{l}$, joten mittauksesta saadaan tyhjiön permeabiliteetille arvio $\mu_0 = A l : N$. Kun kulmakertoimen epävarmuus on $\Delta A$ ja pituuden $\Delta l$, tuloksen suhteellinen epävarmuus arvioidaan laskemalla tekijöiden suhteelliset epävarmuudet yhteen: $\Delta \mu_0 : \mu_0 = \Delta A : A + \Delta l : l$. Vakiotermi $B_0$ on yleensä pieni: siihen vaikuttavat anturin nollakohta ja Maan magneettikenttä.
+Kenttää mitataan magneettikenttäanturilla, jonka kärki asetetaan käämin keskelle akselin suuntaiseksi. Virtaa muutetaan virtalähteellä, ja jokaisella virralla kirjataan virta ja anturin lukema $B$. Kun mittauspisteet piirretään $(I, B)$-koordinaatistoon esimerkiksi Vernier Graphical Analysis -ohjelmalla, niihin sovitetaan suora $B = k I + B_0$. Kaavan mukaan kulmakerroin on $k = \mu_0 \tfrac{N}{l}$, joten mittauksesta saadaan tyhjiön permeabiliteetille arvio $\mu_0 = k l : N$. Kun kulmakertoimen epävarmuus on $\Delta k$ ja pituuden $\Delta l$, tuloksen suhteellinen epävarmuus arvioidaan laskemalla tekijöiden suhteelliset epävarmuudet yhteen: $\Delta \mu_0 : \mu_0 = \Delta k : k + \Delta l : l$. Vakiotermi $B_0$ on yleensä pieni: siihen vaikuttavat anturin nollakohta ja Maan magneettikenttä.
 
 ## Esimerkki
 Koulun käämissä on $600$ kierrosta, ja sen pituus on $15{,}0\,\text{cm}$. Käämissä kulkee virta $2{,}50\,\text{A}$. Kuinka suuri on magneettivuon tiheys käämin keskellä? Kuinka moninkertainen se on Maan magneettikenttään $50\,\mu\text{T}$ verrattuna? Käämi on pitkä paksuuteensa verrattuna, ja sen sisällä on ilmaa.
@@ -164,7 +164,7 @@ Kysytään magneettivuon tiheyttä $B$ käämin keskellä ja sen suhdetta Maan k
 ```latex
 \begin{aligned}
 &B = \mu_0 \frac{N I}{l} \\
-&k = \frac{B}{B_\text{Maa}}
+&\frac{B}{B_\text{Maa}}
 \end{aligned}
 ```
 
@@ -181,7 +181,7 @@ Kysytään magneettivuon tiheyttä $B$ käämin keskellä ja sen suhdetta Maan k
 &= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \\
 &\quad \cdot \frac{600 \cdot 2{,}50\,\text{A}}{0{,}150\,\text{m}} \\
 &= 0{,}012566\,\text{T} \\[6pt]
-&k = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
+&\frac{B}{B_\text{Maa}} = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
 &= 251{,}3
 \end{aligned}
 ```
@@ -204,4 +204,4 @@ Toinen virhe on luulla, että käämin kenttä riippuu kierrosten kokonaismäär
 - Pitkän suoran johtimen kenttä on $B = \tfrac{\mu_0 I}{2\pi r}$: se kasvaa virran mukana ja heikkenee etäisyyden kasvaessa.
 - Pitkän käämin sisällä kenttä on lähes homogeeninen, $B = \mu_0 \tfrac{N I}{l}$. Se riippuu kierrostiheydestä $N : l$ ja virrasta. Ulkona käämin kenttä on kuin sauvamagneetin.
 - Rautasydän tekee käämistä sähkömagneetin, jonka kenttä on moninkertainen ja jonka voi kytkeä päälle ja pois.
-- Mittaamalla $B$ virran funktiona ja sovittamalla suoran saadaan kulmakertoimesta $\mu_0 = A l : N$.
+- Mittaamalla $B$ virran funktiona ja sovittamalla suoran saadaan kulmakertoimesta $\mu_0 = k l : N$.

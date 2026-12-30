@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9a55099de436c29c
+CONTENT-HASH: e9e46a4d3eb1bbb6
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md, every new Kaava opener ("Newton's second law ... $\Sigma F = ma$. $T = ma$, ...") — a sentence ends on a bare formula and the next sentence begins with another formula, so in the capture "$\Sigma F = 0$. $T - mg = 0$" reads as "0.T"; a connective ("so", "and for this body") between them would remove the ambiguity.
-- [Minor] solutions.md, wheel task (Kaava) — "For the wheel $\Sigma F = 0$, so, $F_\text{axle} - 2T = 0$" has a stray comma after "so".
-- [Minor] solutions.md — the same opener sentence ("Newton's second law for each body separately ... with the positive direction along the motion") is repeated word for word in about fifteen tasks; correct, but mechanical when read in a row.
+- [Minor] 7-18 free-body diagram: the text lists the forces on the wheel, but only the cabin and counterweight are drawn — add the wheel or drop that sentence.
+- [Minor] 7-18 Substitution, 390 px: $T$ stands alone on the first row and $\cdot\,9.81\,\text{m/s}^2$ on its own row — keep $T =$ with the fraction.
+- [Minor] 7-13 task, 390 px: the data table caption wraps to two or three words per line (shared table style).
 
 ## Checked
-- Opened (en, 1280 px, solutions open) fy4-13-open-exercises-1280-5 (body at rest, Kaava with the new law) and fy4-13-open-exercises-L2-1280-4 (two sleds, free-body diagrams and Kaava region); read every changed Kaava line in the diff.
-- Layout survived: short Kaava paragraphs sit well above the 120-word limit, substitution rows stay aligned, free-body diagrams unchanged and readable, no clipped text or red KaTeX. Hash rechecked at end.
+- Delta, own 390 px element captures of preview/en/fy4-13.html with solutions open: 7-13, 7-17 and 7-18 cards in full or in the changed parts.
+- New motor-and-brake sentence in 7-18 and both "lie almost on a straight line" readings read well and fit the graph.
+- Changed figure description translation judged from the packet only. No .katex-error, no horizontal overflow.
+- 1280 px not re-captured: the change is wording only.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

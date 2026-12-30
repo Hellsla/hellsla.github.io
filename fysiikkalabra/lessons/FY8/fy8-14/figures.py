@@ -70,7 +70,7 @@ def rontgen():
     f.line(536, 206, 470, 210, INK, 1.5); f.tex(542, 206, r"\text{luu}", "start")
     f.tex(238, yd + 11, r"\text{ilmaisin}", "end")
     f.tex(400, 352, r"\text{luiden varjo}", "middle")
-    f.line(400, 336, 400, 330, INK, 1.5)
+    f.line(344, 340, 328, 330, INK, 1.5); f.line(456, 340, 474, 330, INK, 1.5)
     return f.svg()
 
 
@@ -130,7 +130,7 @@ def sadehoito():
             "kautta kehon läpi. Keilat leikkaavat vain kasvaimen kohdalla, joten kasvain saa viiden keilan annoksen, "
             "5 kertaa 0,40 graytä eli 2,0 graytä. Terve kudos keilan varrella saa vain yhden keilan annoksen, noin 0,40 graytä.")
     T = (252, 180)
-    f.add(f'<ellipse cx="250" cy="184" rx="168" ry="112" fill="{TISSUE}" stroke="{INK}" stroke-width="2.5"/>')
+    f.add(f'<ellipse cx="250" cy="184" rx="130" ry="112" fill="{TISSUE}" stroke="{INK}" stroke-width="2.5"/>')
     for k in range(5):
         a = math.radians(-90 + 72 * k); ux, uy = math.cos(a), math.sin(a); px, py = -uy, ux
         L1, L2, wb = 146, 140, 17

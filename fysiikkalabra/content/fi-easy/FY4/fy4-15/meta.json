@@ -44,5 +44,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-teho": "Voimalan teho lasketaan energiasta ja ajasta: $P = \\tfrac{E}{t}$.",
+    "card:fy4-painon-potentiaalienergia": "Vesivoimassa putoavalla vedellä on potentiaalienergiaa $mgh$.",
+    "card:fy4-liike-energia": "Tuulivoimassa tuulen liike-energia on $\\tfrac12 mv^2$.",
+    "card:fy1-tiheys": "Virtaavan veden tai ilman massa saadaan tiheydestä: $m = \\rho V$.",
+    "math:potenssit": "Potenssilla lasketaan, miten suure muuttuu, kun nopeus kaksinkertaistuu."
+  }
 }

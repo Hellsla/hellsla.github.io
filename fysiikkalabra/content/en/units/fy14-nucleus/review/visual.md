@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 19e123140c32d90d
+CONTENT-HASH: eb2e1371cbb6d018
 
 ## Blocking
 - none
 
 ## Polish
-- none. Reworded prior lines and retrieval prompts read naturally in English; $...$ formulas and units are LaTeX ($E = hf$, $E = \Delta m \cdot c^2$, $Q = 17.6\ \text{MeV}$ style) and nothing can break the layout.
+- none
 
 ## Checked
-- No captures could be made (scripts/screenshot.py needs playwright, not installed). Judged from git diff origin/main and the source files only. Only the inquiry.json text changes of this unit were read.
+- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
+- Viewed: builder intro (half-life), half-life sentence in the theory, the hero figure at 390 (no plus signs, matching its new description).
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

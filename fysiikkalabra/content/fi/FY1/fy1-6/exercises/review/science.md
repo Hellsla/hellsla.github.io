@@ -1,27 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4f0c198c0f70befe
+CONTENT-HASH: 122add4cbec5997c
 
 ## Blocking
+(none)
 
 ## Polish
-- content/fi/FY1/fy1-6/exercises/exercises.json:156 (fy1-6-L1-10, option $10^{3}\,\text{m/s}$) — The feedback's own numbers are right: $1962\,\text{cm/s}$, and $10^{3}\,\text{m/s} = 3600\,\text{km/h}$ is above the speed of sound. But "computed in cm/s" is not a likely student error. Something like $v = g\,t^2\cdot\ldots$, or a mix-up of km/h, would be closer to how students go wrong.
-- solutions.md:221 (L1-10, Oletukset) — "$g = 9{,}81\ldots10\,\text{m/s}^2$" is a rounding, not a range of physical values. Since $t$ is given, R2 holds trivially. It would be clearer to give only the time range.
-- solutions.md (L2-07) — $v_2$ is rounded to $4{,}50$ before subtracting (9,80 against 9,82 in answers.py); within tolerance.
+- solutions.md:188 (L3-04) — the deviation at 0,10 s is written "≈ 5 %", but the criterion is "more than 5 %" and the answer says it is exceeded — write 5,2 % (0,981 and 0,93 m/s; with the rounded 0,98 it is 5,1 %), so that the reader sees the limit crossed.
+- exercises.json:497 (L3-04), from the earlier report — the mistake values 37,9135 and 163,758 use the ball's 3,93 m/s; the model's 3,924 m/s gives 37,97 and 163,4. The tolerance covers both.
 
 ## Checked
-- Recomputed all 23 answers in one script with my own formulas, and every one agrees with answers.py:
-  - L1-01…L1-05, L1-08 and L1-09: $v = g t$, $g = \Delta v/\Delta t$ and unit conversions.
-  - L2-05 (least-squares slope 9,74, intercept 0,01 m/s) and L2-06 ($b/k = 0{,}20\,\text{s}$).
-  - L2-07 (9,82) and L3-04 (62,0 %).
-  - L3-05 ($t_0 = 0{,}15\,\text{s}$; ratios 7,5, 8,9 and 9,2).
-- New L1-10: $v = 19{,}6\,\text{m/s}$ gives $10^{1}$, and R1 holds (mantissa 1,96). The extremes 19,1 and 20,5 m/s both give $10^{1}$ (R2).
-- L1-10 distractors are each tied to a named error, and the numbers in their feedback are right:
-  - $t/g = 0{,}20\,\text{m/s}$ gives $10^{-1}$.
-  - $v \approx t$ (g left out) gives $10^{0}$.
-  - The correct option's 71 km/h is right.
-  - A 2 s fall is about 20 m, so a high balcony fits.
-- The model's conditions are stated everywhere: from rest, no air resistance or a vacuum, and $\Delta v = g\Delta t$ for a body not starting from rest (L2-03, L2-07, L3-05).
-- Multiple choice (L1-06, L1-07, L2-08 options and reasons): exactly one option is correct each time, and every distractor's feedback names the physics correctly.
-- Figures: in two-planets, A passes (5 s; 20 m/s) and B passes (5 s; 40 m/s), as the solution reads. light-gates shows the 5,0 cm body. The mid-occlusion time equals the mean speed under constant acceleration, which is right.
-- L3-04: the paper data are plausible, and the 5 % criterion is consistent with 0,10 s.
-- 360 px layout passed in the deterministic checks.
+- Delta review of the Finnish diff (L1-07 option, L2-01 and L3-05 typesetting, L3-04 criterion).
+- L3-04: the 5 % criterion is now in the task, so the question has one answer. Deviations from 9,81 m/s² · t: paper 0,1 % at 0,05 s, 5,2 % at 0,10 s, 17,8 % at 0,15 s and growing; ball at most 0,6 % in every row.
+- L3-04: (3,924 − 1,49) : 3,924 = 62,0 %.
+- L1-07: the old option (9,8 m farther each second) was a true statement about the distances of successive seconds; the new one (9,8 m every second) is plainly wrong, and its feedback fits. One correct option.
+- L2-01: 12,0 : 9,81 = 1,22 s; the product is 117,72.
+- L3-05: 7,5, 8,9, 9,2 and 9,8 m/s², t₀ = 0,15 s, unchanged.
+- Hash the same at the start and the end.

@@ -22,9 +22,11 @@ for vv in (5, 10, 15, 20):                               # Koe 1: r = 50 m, m = 
     a[f"sim-an-{vv}"] = vv ** 2 / 50                    # 0,5 · 2,0 · 4,5 · 8,0 m/s²
     a[f"sim-F-{vv}"] = 1500 * vv ** 2 / 50              # 750 · 3000 · 6750 · 12 000 N
 a["sim-Fmax-1500"] = mu0 * 1500 * g                     # 11 772 N
-a["exp1-vmax"] = math.sqrt(mu0 * g * 50)                # m v²/r = mu0 m g → v = sqrt(mu0 g r) = 19,81 m/s
-a["exp1-vmax-nomu"] = math.sqrt(g * 50)                 # mistake: without mu0, 22,1 m/s
-a["exp1-vmax-nosqrt"] = mu0 * g * 50                    # mistake: no square root, 392,4
+mu_wet = 0.50                                           # Koe 1 question: wet asphalt
+a["exp1-vmax"] = math.sqrt(mu_wet * g * 50)             # m v²/r = mu0 m g → v = sqrt(mu0 g r) = 15,66 m/s
+a["exp1-Fmax-wet"] = mu_wet * 1500 * g                  # 7357,5 N (force diagram)
+a["exp1-vmax-nomu"] = math.sqrt(g * 50)                 # mistake: without mu0, 22,15 m/s
+a["exp1-vmax-nosqrt"] = mu_wet * g * 50                 # mistake: no square root, 245,25
 for vv in (25, 30):                                      # Koe 1, the slide: the car turns on a radius v²/(mu0 g), well over 50 m
     a[f"exp1-slide-r-{vv}"] = vv ** 2 / (mu0 * g)       # 79,6 m and 114,7 m: gentler than the track, straighter at 30 m/s
 for mm in (1000, 1500, 2000):                            # Koe 2: v = 19 m/s, r = 50 m

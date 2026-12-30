@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Energian yksiköt",
+ "variantit": {
+  "kwh-mj": {
+   "tilanne": {
+    "sauna": "Sähkösaunan lämmitys kuluttaa ${{E}}\\,\\text{kWh}$ sähköenergiaa.",
+    "varaaja": "Lämminvesivaraaja kuluttaa vuorokaudessa ${{E}}\\,\\text{kWh}$ sähköenergiaa.",
+    "sahkoauto": "Sähköauton akkuun ladataan ${{E}}\\,\\text{kWh}$ energiaa."
+   },
+   "kysymys": "Kuinka monta megajoulea se on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{kWh}$. Kysytty: energia $E$ yksikössä $\\text{MJ}$.",
+    "**Periaate.** Energian määrä ei muutu, vain yksikkö vaihtuu. Kilowattitunti on energia, jonka $1\\,\\text{kW}$:n laite muuntaa tunnissa ($E=P\\,t$).",
+    "**Kaava.** $1\\,\\text{kWh}=1000\\,\\text{W}\\cdot3600\\,\\text{s}=3{,}6\\,\\text{MJ}$",
+    "**Muunnokset.** Jokainen kilowattitunti on $3{,}6\\,\\text{MJ}$, joten lukuarvo kerrotaan luvulla $3{,}6$.",
+    "**Sijoitus.** $E={{E}}\\cdot3{,}6\\,\\text{MJ}$",
+    "**Vastaus.** $E={{a}}\\,\\text{MJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kilowattitunti on suurempi yksikkö kuin megajoule, joten megajouleja on enemmän kuin kilowattitunteja. Takaisin: ${{a}}\\,\\text{MJ}:3{,}6\\,\\text{MJ/kWh}\\approx{{E}}\\,\\text{kWh}$."
+   ]
+  },
+  "mj-kwh": {
+   "tilanne": {
+    "ruoka": "Aikuisen päivän ruoassa on ${{E}}\\,\\text{MJ}$ kemiallista energiaa.",
+    "takka": "Takassa poltetuista puista vapautuu ${{E}}\\,\\text{MJ}$ energiaa.",
+    "auto": "Automatkalla kuluneen bensiinin kemiallinen energia on ${{E}}\\,\\text{MJ}$."
+   },
+   "kysymys": "Kuinka monta kilowattituntia se on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{MJ}$. Kysytty: energia $E$ yksikössä $\\text{kWh}$.",
+    "**Periaate.** Energian määrä ei muutu, vain yksikkö vaihtuu. Kilowattitunti on energia, jonka $1\\,\\text{kW}$:n laite muuntaa tunnissa ($E=P\\,t$).",
+    "**Kaava.** $1\\,\\text{kWh}=1000\\,\\text{W}\\cdot3600\\,\\text{s}=3{,}6\\,\\text{MJ}$",
+    "**Muunnokset.** Yhteen kilowattituntiin tarvitaan $3{,}6\\,\\text{MJ}$, joten lukuarvo jaetaan luvulla $3{,}6$.",
+    "**Sijoitus.** $E=\\dfrac{ {{E}} }{3{,}6}\\,\\text{kWh}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kWh}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kilowattitunti on suurempi yksikkö kuin megajoule, joten kilowattitunteja on vähemmän kuin megajouleja. Takaisin: ${{a}}\\,\\text{kWh}\\cdot3{,}6\\,\\text{MJ/kWh}\\approx{{E}}\\,\\text{MJ}$."
+   ]
+  },
+  "kj-kwh": {
+   "tilanne": {
+    "keitin": "Vedenkeitin muuntaa veden lämmityksessä ${{E}}\\,\\text{kJ}$ sähköenergiaa.",
+    "paahdin": "Leivänpaahdin muuntaa leivän paahtamisessa ${{E}}\\,\\text{kJ}$ sähköenergiaa.",
+    "kuivain": "Hiustenkuivain muuntaa hiusten kuivaamisessa ${{E}}\\,\\text{kJ}$ sähköenergiaa."
+   },
+   "kysymys": "Kuinka monta kilowattituntia se on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{kJ}$. Kysytty: energia $E$ yksikössä $\\text{kWh}$.",
+    "**Periaate.** Energian määrä ei muutu, vain yksikkö vaihtuu. Kilowattitunti on energia, jonka $1\\,\\text{kW}$:n laite muuntaa tunnissa ($E=P\\,t$).",
+    "**Kaava.** $1\\,\\text{kWh}=1\\,\\text{kW}\\cdot3600\\,\\text{s}=3600\\,\\text{kJ}$",
+    "**Muunnokset.** Yhteen kilowattituntiin tarvitaan $3600\\,\\text{kJ}$, joten lukuarvo jaetaan luvulla $3600$.",
+    "**Sijoitus.** $E=\\dfrac{ {{E}} }{3600}\\,\\text{kWh}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kWh}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Energiaa on alle $3600\\,\\text{kJ}$, joten tuloksen pitää olla alle $1\\,\\text{kWh}$. Takaisin: ${{a}}\\,\\text{kWh}\\cdot3600\\,\\text{kJ/kWh}\\approx{{E}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "kwh-mj-jaettu": "Muunnos meni väärin päin. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$, joten megajouleiksi muunnettaessa kerrotaan.",
+  "kwh-mj-kilojoule": "Käytit kerrointa $3600$, jolla saadaan kilojouleja. Megajouleina $1\\,\\text{kWh}=3{,}6\\,\\text{MJ}$.",
+  "mj-kwh-kerrottu": "Muunnos meni väärin päin. Yhteen kilowattituntiin tarvitaan $3{,}6\\,\\text{MJ}$, joten kilowattitunteja saadaan jakamalla.",
+  "mj-kwh-3600": "Luku $3600$ on kilowattitunnin energia kilojouleina. Energia on megajouleina, joten käytä $1\\,\\text{kWh}=3{,}6\\,\\text{MJ}$.",
+  "kj-kwh-kerrottu": "Muunnos meni väärin päin. Yhteen kilowattituntiin tarvitaan $3600\\,\\text{kJ}$, joten kilowattitunteja saadaan jakamalla.",
+  "kj-kwh-36": "Luku $3{,}6$ on kilowattitunnin energia megajouleina. Energia on kilojouleina, joten käytä $1\\,\\text{kWh}=3600\\,\\text{kJ}$."
+ }
+}

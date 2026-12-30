@@ -7,7 +7,10 @@
       "text": "Vedenkeitin muuntaa $90{,}0\\,\\text{s}$:ssa sähköenergiaa $1{,}80 \\cdot 10^{5}\\,\\text{J}$. Laske keittimen teho.",
       "answer": 2000,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 16200000, "feedback": "Kerroit energian ajalla. Teho kertoo, kuinka paljon energiaa muuntuu sekunnissa."}
+      ]
     },
     {
       "id": "fy2-3-L1-02",
@@ -15,7 +18,10 @@
       "text": "LED-lampun teho on $8{,}0\\,\\text{W}$. Kuinka paljon energiaa lamppu muuntaa $5{,}0\\,\\text{s}$:ssa?",
       "answer": 40,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.6, "feedback": "Jaoit tehon ajalla. Ratkaise energia tehon määritelmästä."}
+      ]
     },
     {
       "id": "fy2-3-L1-03",
@@ -32,7 +38,10 @@
       "figure": "fy2-3/graph-ab",
       "answer": 1500,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 500, "feedback": "Luit loivempaa suoraa. Kysytään laitetta, jonka suora nousee jyrkemmin."}
+      ]
     },
     {
       "id": "fy2-3-L1-05",
@@ -40,7 +49,10 @@
       "text": "Lämmittimen teho on $1{,}5\\,\\text{kW}$, ja se on päällä $2{,}0\\,\\text{h}$. Kuinka paljon energiaa se kuluttaa kilowattitunteina?",
       "answer": 3.0,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.75, "feedback": "Jaoit tehon ajalla. Kilowattitunti on kilowatti kertaa tunti."}
+      ]
     },
     {
       "id": "fy2-3-L1-06",
@@ -111,12 +123,15 @@
       ],
       "answer": 30,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.8, "feedback": "Jaoit megajoulet minuuteilla. Muunna aika ja energia SI-yksiköihin."}
+      ]
     },
     {
       "id": "fy2-3-L1-09",
       "level": 1,
-      "text": "Pienveneen perämoottorin antama mekaaninen teho on $5{,}0\\,\\text{hp}$ eli $5{,}0$ metristä hevosvoimaa. Moottori toimii täydellä teholla tasaisesti $30\\,\\text{min}$. Teho on $P = \\Delta E/\\Delta t$. Hae hevosvoiman ($1\\,\\text{hp}$) muunnos watteiksi MAFY-taulukosta (mafytaulukot.fi). Kuinka paljon mekaanista energiaa moottori tuottaa tässä ajassa? Anna vastaus megajouleina.",
+      "text": "Pienveneen perämoottorin antama mekaaninen teho on $5{,}0\\,\\text{hv}$ (metristä hevosvoimaa). Moottori toimii täydellä teholla tasaisesti $30\\,\\text{min}$. Teho on $P = \\Delta E/\\Delta t$. Hae hevosvoiman ($1\\,\\text{hv}$) muunnos watteiksi MAFY-taulukosta (mafytaulukot.fi). Kuinka paljon mekaanista energiaa moottori tuottaa tässä ajassa? Anna vastaus megajouleina.",
       "lookup": "MAFY",
       "answer": 6.6195,
       "unit": "MJ",
@@ -132,7 +147,10 @@
       "figure": "fy2-3/graph-ab",
       "answer": 3,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.333333, "feedback": "Laskit suhteen väärin päin. Kumman laitteen suora on jyrkempi?"}
+      ]
     }
   ],
   "level2": [
@@ -143,7 +161,11 @@
       "text": "Sähkökiukaan teho on $6{,}0\\,\\text{kW}$, ja se on päällä $150\\,\\text{min}$. Sähkön hinta on $20\\,\\text{snt/kWh}$ eli $0{,}20\\,\\text{€/kWh}$. Mitä kiukaan lämmitys maksaa? Vastaa euroina.",
       "answer": 3.0,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 180, "feedback": "Käytit aikaa minuutteina. Kilowattitunnissa aika on tunteina."},
+        {"value": 15, "feedback": "Tämä on kulutettu energia kilowattitunteina. Kysyttiin hintaa."}
+      ]
     },
     {
       "id": "fy2-3-L2-02",
@@ -151,7 +173,10 @@
       "text": "Puhelimen akkuun mahtuu energiaa $15\\,\\text{Wh}$. Ilmoita energia jouleina.",
       "answer": 54000,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 900, "feedback": "Kerroit minuuttien määrällä. Kuinka monta sekuntia tunnissa on?"}
+      ]
     },
     {
       "id": "fy2-3-L2-03",
@@ -159,7 +184,10 @@
       "text": "Laite kuluttaa $20\\,\\text{min}$:ssa energiaa $0{,}40\\,\\text{kWh}$. Laske laitteen keskiteho watteina.",
       "answer": 1200,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "Kerroit energian ajalla. Tarkista, mikä yksikkö tulolle tulee. Onko se tehon yksikkö?"}
+      ]
     },
     {
       "id": "fy2-3-L2-04",
@@ -167,7 +195,10 @@
       "text": "Kaupassa palaa kuusi poistumistievaloa, kukin teholla $1{,}5\\,\\text{W}$ koko vuoden. Vuodessa on $8760\\,\\text{h}$. Kuinka paljon energiaa valot kuluttavat yhteensä vuodessa? Vastaa kilowattitunteina.",
       "answer": 79,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.14, "feedback": "Tämä on yhden valon kulutus. Montako valoa kaupassa on?"}
+      ]
     },
     {
       "id": "fy2-3-L2-05",
@@ -180,7 +211,7 @@
       ],
       "answer": 1.96,
       "unit": "kWh",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "data": {
         "caption": "Laitteiden teho ja käyttöaika vuorokaudessa",
         "columns": [
@@ -309,7 +340,7 @@
     {
       "id": "fy2-3-L2-09",
       "level": 2,
-      "text": "Aikuinen saa ravinnosta energiaa noin $10\\,\\text{MJ}$ vuorokaudessa, ja keho muuntaa sen tasaisesti koko vuorokauden aikana. Teho on muunnettu energia jaettuna ajalla, $P = \\Delta E/\\Delta t$. Arvioi ensin päässä, minkä suuruusluokan keskimääräinen teho kehossa on. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Aikuinen saa ravinnosta energiaa noin $10\\,\\text{MJ}$ vuorokaudessa, ja keho muuntaa sen tasaisesti koko vuorokauden aikana. Teho on muunnettu energia jaettuna ajalla, $P = \\Delta E/\\Delta t$. Arvioi ensin päässä, minkä suuruusluokan keskimääräinen teho kehossa on. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -339,20 +370,20 @@
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
       "reasons": [
         {
-          "text": "Teho on energiaa, joten teho on $10\\,\\text{MJ} = 10^{7}\\,\\text{W}$.",
+          "text": "Teho on energiaa, joten $10\\,\\text{MJ}$ energiaa on teho $10^{7}\\,\\text{W}$.",
           "feedback": "Energian yksikkö on joule ja tehon watti, joten ne eivät voi olla yhtä suuret. Teho $10^{7}\\,\\text{W}$ eli $10\\,\\text{MW}$ olisi sata tuhatta $100\\,\\text{W}$:n lamppua yhtä aikaa."
         },
         {
-          "text": "Teho on energia jaettuna ajalla, $P = \\Delta E/\\Delta t$, ja vuorokausi on muunnettu sekunneiksi: $86\\,400\\,\\text{s}$.",
+          "text": "Energia jaetaan vuorokauden sekunneilla, $P = \\Delta E/\\Delta t$.",
           "feedback": "Oikein: watti on joule sekunnissa, joten aika on sekunteina, ja keho muuntaa energiaa koko vuorokauden.",
           "correct": true
         },
         {
-          "text": "Energia muuntuu vain syödessä, esimerkiksi $30\\,\\text{min}$:ssa, joten $\\Delta t = 1800\\,\\text{s}$.",
+          "text": "Energia muuntuu vain syödessä, joten aika on $\\Delta t = 1800\\,\\text{s}$.",
           "feedback": "Keho muuntaa energiaa koko vuorokauden eikä vain syödessä. Ajalla $1800\\,\\text{s}$ tehoksi tulisi $\\tfrac{10^{7}\\,\\text{J}}{1800\\,\\text{s}} = 5{,}6\\cdot10^{3}\\,\\text{W}$, mikä on ihmiselle aivan liikaa."
         },
         {
-          "text": "Teho on energian ja ajan tulo, $P = \\Delta E \\cdot \\Delta t$.",
+          "text": "Energia kerrotaan vuorokauden sekunneilla, $P = \\Delta E \\cdot \\Delta t$.",
           "feedback": "Yksikkö paljastaa virheen: $\\text{J}\\cdot\\text{s}$ ei ole watti. Tulo olisi $10^{7}\\,\\text{J}\\cdot 86\\,400\\,\\text{s} = 8{,}6\\cdot10^{11}\\,\\text{J s}$, joka ei ole teho."
         }
       ]
@@ -365,7 +396,11 @@
       "text": "Valo on päällä $4{,}0\\,\\text{h}$ vuorokaudessa koko vuoden, $365\\,\\text{vrk}$. Vanha hehkulamppu ($60\\,\\text{W}$) vaihdetaan LED-lamppuun ($8{,}0\\,\\text{W}$). Sähkön hinta on $20\\,\\text{snt/kWh}$ eli $0{,}20\\,\\text{€/kWh}$. Kuinka monta euroa vuodessa säästyy?",
       "answer": 15,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.52, "feedback": "Tämä on vanhan lampun sähkölasku. Kysyttiin säästöä."},
+        {"value": 2.336, "feedback": "Tämä on LED-lampun sähkölasku. Kysyttiin säästöä vanhaan verrattuna."}
+      ]
     },
     {
       "id": "fy2-3-L3-02",
@@ -381,7 +416,10 @@
       "text": "Sähköauto kuluttaa ajettaessa $18\\,\\text{kWh}$ sadalla kilometrillä. Auto ladataan pistorasiasta teholla $2{,}3\\,\\text{kW}$ ajan $8{,}0\\,\\text{h}$. Kuinka pitkän matkan latausenergia riittää, kun lataushäviöt jätetään huomiotta?",
       "answer": 100,
       "unit": "km",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 18.4, "feedback": "Tämä on ladattu energia kilowattitunteina. Kysyttiin matkaa."}
+      ]
     },
     {
       "id": "fy2-3-L3-04",
@@ -443,7 +481,10 @@
             "9800"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2, "feedback": "Otit mukaan myös tunnit, joina tuotanto ylittää kulutuksen. Laske vain vaje."}
+      ]
     },
     {
       "id": "fy2-3-L3-05",
@@ -486,7 +527,11 @@
             "18.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 149.2, "feedback": "Oletit, että kompressori käy koko ajan. Määritä taulukosta, kuinka suuren osan ajasta se käy."},
+        {"value": 69.1966, "feedback": "Tämä on vanhan jääkaapin sähkölasku. Kysyttiin säästöä."}
+      ]
     },
     {
       "id": "fy2-3-L3-06",
@@ -498,7 +543,10 @@
       ],
       "answer": -40,
       "unit": "snt",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "Käytit positiivista hintaa. Kohdassa b) markkinahinta on negatiivinen."}
+      ]
     }
   ]
 }

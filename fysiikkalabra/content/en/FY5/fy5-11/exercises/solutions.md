@@ -98,7 +98,7 @@ The front is perpendicular to the ray, so the distance $s$ is a leg of a right t
 **Formula:** $$\begin{aligned} s &= vt \\ s &= 2d \\ d &= \dfrac{vt}{2} \\ D &= d_1 + d_2 \\ &= \dfrac{v(t_1 + t_2)}{2} \end{aligned}$$
 **Conversions:** Not needed: the speed is in m/s and the times in seconds.
 **Substitution:** $D = \dfrac{343\,\text{m/s} \cdot (0.40\,\text{s} + 0.70\,\text{s})}{2} = \dfrac{343\,\text{m/s} \cdot 1.10\,\text{s}}{2} = 188.65\,\text{m}$
-**Answer:** $190\,\text{m}$ or $1.9 \cdot 10^2\,\text{m}$, two significant figures like the delays $0.40\,\text{s}$ and $0.70\,\text{s}$.
+**Answer:** $190\,\text{m}$ or $1.9 \cdot 10^2\,\text{m}$, two significant figures like the delays $0.40\,\text{s}$ and $0.70\,\text{s}$. By the addition rule, the sum of the delays, $1.10\,\text{s}$, would allow a third figure ($189\,\text{m}$), but the moment an echo is heard cannot be detected that precisely.
 **Reasonableness:** The walls are $68.6\,\text{m}$ and $120\,\text{m}$ away; the farther one gives the later echo, as it should. Without halving the result would be about $380\,\text{m}$, which would be the whole round trip of the sound and not the distance between the walls.
 
 ## fy5-11-L2-04
@@ -130,7 +130,7 @@ $$
 **Answer:** $343\,\text{m/s}$, three significant figures like the times.
 **Reasonableness:** The constant delay is $t_0 = 0.157\,\text{s} - \tfrac{40.0\,\text{m}}{342.86\,\text{m/s}} \approx 0.040\,\text{s}$, which is a believable delay of sound playback for a phone. If the speed were calculated from a single measurement with the formula $\tfrac{2d}{t}$, the last one would give $\tfrac{160\,\text{m}}{0.507\,\text{s}} \approx 316\,\text{m/s}$, too small, because the time contains the constant delay.
 
-The intermediate measurement fits the model: $\tfrac{80.0\,\text{m}}{342.86\,\text{m/s}} + 0.040\,\text{s} = 0.273\,\text{s}$, when the measured time is $0.274\,\text{s}$.
+The intermediate measurement fits the model: $\tfrac{80.0\,\text{m}}{342.86\,\text{m/s}} + 0.040\,\text{s} = 0.273\,\text{s}$, when the measured time is $0.274\,\text{s}$. A line fitted to all four points gives the same speed, $343\,\text{m/s}$, so the first and the last measurement are enough here.
 
 ## fy5-11-L2-06
 **Given:** frequency $f = 12\,\text{Hz}$, speed $v = 0.216\,\text{m/s}$; gap widths in the table, an almost straight beam at the gap $b = 14.4\,\text{cm}$
@@ -146,10 +146,10 @@ $$
 \frac{b}{\lambda} &= \frac{14.4\,\text{cm}}{1.8\,\text{cm}} = 8.0
 \end{aligned}
 $$
-**Answer:** a) $\lambda = 1.8\,\text{cm}$. b) the gap is $8.0$ times as wide as the wavelength, two significant figures like the frequency and the speed. c) The wave bends strongly when $\tfrac{b}{\lambda}$ is at most about $2$, and only a little when the ratio is clearly greater.
+**Answer:** a) $\lambda = 1.8\,\text{cm}$. b) the gap is $8.0$ times as wide as the wavelength, two significant figures like the frequency $12\,\text{Hz}$. c) The wave bends strongly when $\tfrac{b}{\lambda}$ is at most about $2$, and only a little when the ratio is clearly greater.
 **Reasonableness:** The ratios of the other gaps are $\tfrac{b}{\lambda} = 0.5$; $1.0$; $2.0$ and $4.0$.
 
-The wave spreads in every direction when $\tfrac{b}{\lambda} \leq 1$, bends clearly when the ratio is $2.0$, and bends only a little when the ratio is $4.0$ or greater. c) The ratios $0.5$; $1.0$; $2.0$; $4.0$ and $8.0$ correspond to the observations “in every direction”, “in every direction”, “spreads clearly”, “little bending” and “almost a straight beam”.
+The wave spreads in every direction when $\tfrac{b}{\lambda} = 0.5$, spreads widely but weakens to the sides when $\tfrac{b}{\lambda} = 1.0$, bends clearly when the ratio is $2.0$, and bends only a little when the ratio is $4.0$ or greater. c) The ratios $0.5$; $1.0$; $2.0$; $4.0$ and $8.0$ correspond to the observations “in every direction”, “spreads widely, weakens to the sides”, “spreads clearly”, “little bending” and “almost a straight beam”.
 
 The observations of the table thus follow the rule: the wider the gap is compared with the wavelength, the less the wave bends.
 
@@ -207,18 +207,20 @@ The steepest interval is the one where the change of depth is the greatest, beca
 **Substitution:** a) The depth is $d = \tfrac{1480\,\text{m/s} \cdot t}{2} = 740\,\text{m/s} \cdot t$. The depths are
 $$
 \begin{aligned}
-d_{0} &= 740\,\text{m/s} \cdot 0.054\,\text{s} = 40.0\,\text{m} \\
-d_{20} &= 740\,\text{m/s} \cdot 0.060\,\text{s} = 44.4\,\text{m} \\
-d_{40} &= 740\,\text{m/s} \cdot 0.071\,\text{s} = 52.5\,\text{m} \\
-d_{60} &= 740\,\text{m/s} \cdot 0.090\,\text{s} = 66.6\,\text{m} \\
-d_{80} &= 740\,\text{m/s} \cdot 0.097\,\text{s} = 71.8\,\text{m} \\
-d_{100} &= 740\,\text{m/s} \cdot 0.085\,\text{s} = 62.9\,\text{m}
+d_{0} &= 740\,\text{m/s} \cdot 0.054\,\text{s} = 39.96\,\text{m} \\
+d_{20} &= 740\,\text{m/s} \cdot 0.060\,\text{s} = 44.40\,\text{m} \\
+d_{40} &= 740\,\text{m/s} \cdot 0.071\,\text{s} = 52.54\,\text{m} \\
+d_{60} &= 740\,\text{m/s} \cdot 0.090\,\text{s} = 66.60\,\text{m} \\
+d_{80} &= 740\,\text{m/s} \cdot 0.097\,\text{s} = 71.78\,\text{m} \\
+d_{100} &= 740\,\text{m/s} \cdot 0.085\,\text{s} = 62.90\,\text{m}
 \end{aligned}
 $$
+To two significant figures, like the delays, the depths are $40$, $44$, $53$, $67$, $72$ and $63\,\text{m}$.
+
 b) The changes of depth between the points are $4.4\,\text{m}$; $8.1\,\text{m}$; $14.1\,\text{m}$; $5.2\,\text{m}$ and $-8.9\,\text{m}$. The greatest change is between the points $x = 40\,\text{m}$ and $x = 60\,\text{m}$:
 $$
 \begin{aligned}
-\Delta d &= 66.6\,\text{m} - 52.5\,\text{m} \\
+\Delta d &= 66.60\,\text{m} - 52.54\,\text{m} \\
 &= 14.06\,\text{m} \\
 \theta &= \tan^{-1}\frac{14.06\,\text{m}}{20.0\,\text{m}} \\
 &= \tan^{-1} 0.703 = 35.1^\circ

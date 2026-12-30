@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0a5de7e2a45b7e24
+CONTENT-HASH: 72abe1dbfec9aa78
 
 ## Blocking
-None. The drawing change leaves the model, positions, labels and texts alone, and the free-body diagram is untouched.
 
 ## Polish
-1. The velocity arrow of the sinking steel cube has no visible head. At 390 px and 1280 px it runs off the canvas bottom, so the head and part of the v label are clipped. The new open head on a white edge cannot be seen in this state. The "before" capture has the same fault, so it is not a regression. Clamp the length to the canvas.
-2. On the English page the diagram labels read F_noste and F_p, while the readout and the text say F_buoyancy and F_rod. Take the labels from the page language.
-3. The Volume dropdown shows "1,0 dm³" (decimal comma) on the English page, while the readout shows "1.00 dm³". Also check the `G 3,139` lines in the voimakuvio fences of check-2 and siirto.
-4. The held ice cube is pale blue on blue water. Its outline and glints carry it, but a darker edge would help.
-5. check-1 is a select task but carries the `identify` tag.
+- content/en/FY4/fy4-17/inquiry.json (check-2) — repeats the worked example's density and fraction (640 kg/m³, 64.0 %) — use e.g. a mass of $0.360\,\text{kg}$ and update the answer, mistakes and solution.
+- content/en/FY4/fy4-17/inquiry.json (pred-3 prompt) — "pushed deeper and deeper until it is completely under water ... pushed still deeper" is muddled — "An aluminium cube on a rod is lowered into water until it is completely under water. How does the buoyant force change when it is pushed still deeper?"
+- lang/en.json (sims.fy4-17.tilannekuva) — "Snapshot" for the situation picture differs from "Situation" in fy4-14 — use "Situation".
 
 ## Checked
-- I read the whole packet: course goals and slot, lesson text, figure descriptions, the full inquiry sequence (hook, retrieval, three predictions, four experiments, conclusion, reflection, transfer task), checks 1–3, the exit ticket and the force-diagram standard.
-- I viewed the after captures at 1280 px (birch floating, steel sinking, ice held, steel in mercury), the 390 px steel-sinking capture, the 360 px whole-simulation capture and the before steel-sinking capture.
-- The learning path fits the slot. The predictions are arguable before the evidence. Experiments 1 and 2 control one variable and can refute their predictions. The feedback repairs the misconceptions. The optional parts keep the workload to about an hour. The worked example has seven stages, and the diagram comes before the equations in every solution. A draw task is present.
-- The redrawn simulation reads better. Water and mercury differ by shading and texture, the submerged tint shows V_disp, and the rod is clear. At 360 px the controls fit and the text sits behind the closed boxes.
+- Buoyant force is F_b and liquid resistance F_d in the text, inquiry, figures, simulation canvas and readout, and solutions viewed.
+- Predictions 1 and 2 can be refuted by experiments 1 and 2; the ship question is answered.
+- Worked example is staged and draws the diagram before the equations.
+- Check 1 distractors each have one error with matching feedback; a draw task is present.
+- Captures viewed show no clipping at 390 px or 1280 px.
+- Exercise set not judged (separate review).

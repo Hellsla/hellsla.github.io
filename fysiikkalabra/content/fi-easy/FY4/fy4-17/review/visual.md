@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: cc9767f41f9e549c
+CONTENT-HASH: 019aa76aff672f98
 
 ## Blocking
-(none)
+None. The last finding (F_v reading as "G F_v") is resolved: the upward F_v has its own column, to the side like N, and its arrow lies between the two labels. No frame at 360, 390 or 1280 px merges them.
 
 ## Polish
-- [Minor] extra-...-jalkeen-teras-uppoaa-390 (and koko-360) — in the unchanged force diagram the labels $\overline{G}$ and $\overline{F}_\text{v}$ touch at 390 px; the same was true before the change — move the labels apart in a later pass (not caused by this delta).
-- [Minor] extra-...-jalkeen-teras-uppoaa-1280 — the velocity arrow of a fast-sinking cube runs through the bench and off the canvas, so its head is not seen (as before) — optional: clamp the arrow length to the canvas.
+- [Minor] sim.js, force diagram at 360/390 px: when F_v is only a few pixels long (start of birch or pine runs) it shows as a dot with a label, sometimes on G's line. Draw it only once it has a shaft and head; the readout keeps the value.
+- [Minor] inquiry.json experiments: "Kirjaa mittaus" sits above a table headed "Simulaation lukemat". Write "Kirjaa lukemat".
+- [Minor] figure ydin, left panel (fig-3-390, theory-1280-1): the F_noste label nearly touches the G arrow. Move it a few units left.
+- [Minor] lesson.md Ydinajatus: "Sitä sanotaan nimellä noste" is stilted. Write "Sitä sanotaan nosteeksi".
 
 ## Checked
-- Opened after-captures: koivu-kelluu-1280, teras-elohopea-1280, jaa-pidetty-1280, teras-uppoaa-390 and -1280, koko-360; before-captures koivu-kelluu-1280 and teras-uppoaa-390; sim-t50-390 (motion frame).
-- The new drawing (wall and bench, glass tank, depth shading, light bands, submerged tint, mercury sheen, rod, white-edged velocity arrow) reads clearly; the waterline stays visible across the cube, the cube position and force diagram are unchanged; the colours still follow the convention (force red, velocity blue); no clipping or overflow at 360/390 px; the labels and texts did not move.
+- sim-390, sim-t25-390, sim-t50-1280, lab-1280, contact-1 (opening, sim states, fig-1 to fig-4, fig-25 to fig-27).
+- theory-1280-1/2, example-390-1, open-tarkista-1280-3.
+- Own captures of the existing preview (sim.js identical) at 360, 390 and 1280 px, six instants: birch and aluminium in water, pine in water, aluminium in mercury.
+- Other changed aria-label and solution wording judged from the diff.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -9,9 +9,9 @@
 ## Key idea
 
 ### Heavy nuclei split, light nuclei join
-In the chapter *Mass defect and nuclear binding energy*, the binding energy of a nucleus was calculated from the mass defect. When the binding energy is divided by the number of nucleons, the result is the **binding energy per nucleon** $\tfrac{E_\text{B}}{A}$. It tells how tightly the protons and neutrons of a nucleus are bound on average. The peak of the graph is at iron and nickel, about $8.8\,\text{MeV}$. Energy is released whenever the nucleons in the products of a nuclear reaction are bound more tightly than those in the starting materials. So a heavy nucleus can release energy by splitting into two medium-heavy nuclei, and light nuclei can release energy by joining into a heavier nucleus. In both reactions, the graph is climbed upwards, and this shows up as a decrease in mass.
+In the chapter *Mass defect and nuclear binding energy*, the binding energy of a nucleus was calculated from the mass defect. When the binding energy is divided by the number of nucleons, the result is the **binding energy per nucleon** $\tfrac{E_\text{B}}{A}$. It tells how tightly the protons and neutrons of a nucleus are bound on average. The peak of the graph is at iron and nickel, about $8.8\,\text{MeV}$. When protons and neutrons do not change into one another, energy is released if the nucleons in the products of a nuclear reaction are bound more tightly than those in the starting materials. So a heavy nucleus can release energy by splitting into two medium-heavy nuclei, and light nuclei can release energy by joining into a heavier nucleus. In both reactions, the graph is climbed upwards, and this shows up as a decrease in mass.
 
-<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Graph to scale: the binding energy per nucleon of a nucleus in megaelectronvolts as a function of the mass number, from zero to 240. The points have been calculated from atomic masses: deuterium 1.1, helium-4 7.1, carbon-12 7.7, iron-56 8.8, krypton-92 8.5, barium-141 8.3 and uranium-235 7.6 megaelectronvolts. The curve rises steeply for light nuclei, is highest at iron and falls gently towards heavy nuclei. On the left, an arrow from the light nuclei obliquely up and to the right towards the peak: fusion. On the right, an arrow from uranium obliquely up and to the left to the medium-heavy nuclei: fission." style="max-width:100%;font-size:24px">
+<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Graph to scale: the binding energy per nucleon of a nucleus in megaelectronvolts as a function of the mass number, from zero to 240. The points have been calculated from atomic masses: deuterium 1.1, helium-4 7.1, carbon-12 7.7, iron-56 8.8, krypton-92 8.5, barium-141 8.3 and uranium-235 7.6 megaelectronvolts. The curve rises steeply for light nuclei, is highest around iron and nickel and falls gently towards heavy nuclei. On the left, an arrow from the light nuclei obliquely up and to the right towards the peak: fusion. On the right, an arrow from uranium obliquely up and to the left to the medium-heavy nuclei: fission." style="max-width:100%;font-size:24px">
   <line x1="163.5" y1="318" x2="163.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="230.5" y1="318" x2="230.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="298" y1="318" x2="298" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -58,7 +58,7 @@ In the chapter *Mass defect and nuclear binding energy*, the binding energy of a
   <circle cx="102.5" cy="144" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="112.5" y="157.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{4}\text{He}$</div></foreignObject>
   <circle cx="116" cy="129" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="126" y="90.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{12}\text{C}$</div></foreignObject>
+  <foreignObject x="134" y="126.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{12}\text{C}$</div></foreignObject>
   <circle cx="190.5" cy="102" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="161.5" y="59.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{56}\text{Fe}$</div></foreignObject>
   <circle cx="251" cy="108.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
@@ -76,7 +76,7 @@ In the chapter *Mass defect and nuclear binding energy*, the binding energy of a
 ```pysahdy
 Why does neither splitting an iron-56 nucleus nor joining two iron-56 nuclei release energy?
 ---
-Iron-56 is at the peak of the graph, so the products of splitting it or of joining it with another iron nucleus lie lower: their nucleons are bound less tightly. Such a reaction needs energy instead of releasing it.
+Iron-56 is very close to the peak of the graph, so the products of splitting it or of joining it with another iron nucleus lie lower: their nucleons are bound less tightly. Such a reaction needs energy instead of releasing it.
 ```
 
 ### Fission
@@ -134,7 +134,7 @@ A reactor can be controlled because a small share of the neutrons, about $0.65\,
   <foreignObject x="173.5" y="315.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{steam generator}$</div></foreignObject>
   <foreignObject x="442" y="113.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{turbine}$</div></foreignObject>
   <foreignObject x="440" y="235.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{generator}$</div></foreignObject>
-  <foreignObject x="452" y="321.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{sea water}$</div></foreignObject>
+  <foreignObject x="452" y="335.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{sea water}$</div></foreignObject>
 </svg>
 
 ### Fusion
@@ -149,6 +149,8 @@ The nuclei are positively charged and repel each other, so they reach the range 
   <foreignObject x="53.5" y="201.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{2}\text{H}$</div></foreignObject>
   <foreignObject x="213.5" y="201.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{3}\text{H}$</div></foreignObject>
   <foreignObject x="115" y="71.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{repel}$</div></foreignObject>
+  <foreignObject x="110.5" y="111.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="161.5" y="111.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="377.5" y="201.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{4}\text{He}$</div></foreignObject>
   <foreignObject x="530" y="63.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$n$</div></foreignObject>
   <foreignObject x="233.5" y="281.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$Q = 17.6\,\text{MeV}$</div></foreignObject>
@@ -297,7 +299,7 @@ $$.
 
 <!-- vaihe -->
 
-**Reasonableness.** With rounded numbers the mass difference is about $0.19\,\text{u}$, and $0.19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. The result is also of the same order of magnitude as the estimate from the binding energy graph: the binding energy of $236$ nucleons rises by about $0.9\,\text{MeV}$ per nucleon, that is, by about $210\,\text{MeV}$.
+**Reasonableness.** With rounded numbers the mass difference is about $0.19\,\text{u}$, and $0.19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. The binding energies give the same: $1174\,\text{MeV} + 783\,\text{MeV}$ for the products minus $1784\,\text{MeV}$ for uranium is about $173\,\text{MeV}$. Free neutrons have no binding energy.
 
 ## Common misconception
 Many people think that in fission or fusion some part of the nucleus "turns into energy", for example that some of the nucleons disappear. The number of nucleons, however, is conserved: in fission there are $236$ nucleons before the reaction and the same $236$ after it. The mass decreases because the nucleons of the products are bound more tightly, and a greater binding energy means a smaller total mass. The energy released is the kinetic energy of the products and radiation.

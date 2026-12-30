@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Ohmin laki",
+ "variantit": {
+  "ol-virta": {
+   "tilanne": {
+    "lohko": "Talvella auton lohkolämmitin on kytketty verkkojännitteeseen ${{u}}\\,\\text{V}$. Lämmittimessä on vastus. Sen resistanssi on ${{rv}}\\,\\Omega$.",
+    "talli": "Autotallissa on lämmitin. Sen vastuksen resistanssi on ${{rv}}\\,\\Omega$. Lämmitin on kytketty verkkojännitteeseen ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske, kuinka suuri virta vastuksen läpi kulkee.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$. Kysytty: virta $I$.",
+    "**Periaate.** Vastuksen jännite on resistanssi kertaa virta. Tätä kutsutaan Ohmin laiksi.",
+    "**Kaava.** $U=RI$, joten $I=\\dfrac{U}{R}$",
+    "**Muunnokset.** Ei tarvita: voltti jaettuna ohmilla on ampeeri, $\\dfrac{\\text{V}}{\\Omega}=\\text{A}$.",
+    "**Laskeminen.** $I=\\dfrac{ {{u}}\\,\\text{V} }{ {{rv}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $RI={{rv}}\\,\\Omega\\cdot{{a}}\\,\\text{A}\\approx{{u}}\\,\\text{V}$."
+   ],
+   "kuva_alt": "Kuvassa on talvinen piha. Autotallissa on lämmintä ja ovi on auki. Auto on huurteinen."
+  },
+  "ol-jannite": {
+   "tilanne": {
+    "led": "LEDin kanssa sarjaan on kytketty vastus. Sen resistanssi on ${{rv}}\\,\\Omega$. Vastuksen läpi kulkee virta ${{i}}\\,\\text{mA}$.",
+    "anturi": "Anturin piirissä on vastus. Sen resistanssi on ${{rv}}\\,\\Omega$ ja virta ${{i}}\\,\\text{mA}$."
+   },
+   "kysymys": "Laske vastuksen jännite.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $R={{rv}}\\,\\Omega$, $I={{i}}\\,\\text{mA}$. Kysytty: jännite $U$.",
+    "**Periaate.** Vastuksen jännite on resistanssi kertaa virta. Tätä kutsutaan Ohmin laiksi.",
+    "**Kaava.** $U=RI$",
+    "**Muunnokset.** Muunnos: $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+    "**Laskeminen.** $U={{rv}}\\,\\Omega\\cdot{{i}}\\cdot10^{-3}\\,\\text{A}$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{U}{R}=\\dfrac{ {{a}}\\,\\text{V} }{ {{rv}}\\,\\Omega }\\approx{{i}}\\,\\text{mA}$."
+   ]
+  },
+  "ol-milliampeeri": {
+   "tilanne": {
+    "paristo": "Vastus on kytketty paristoon. Sen jännite on ${{u}}\\,\\text{V}$ ja resistanssi ${{rv}}\\,\\Omega$.",
+    "mittaus": "Mittauksessa vastuksen jännite on ${{u}}\\,\\text{V}$ ja resistanssi ${{rv}}\\,\\Omega$."
+   },
+   "kysymys": "Laske virta milliampeereina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$. Kysytty: virta $I$ milliampeereina.",
+    "**Periaate.** Vastuksen jännite on resistanssi kertaa virta. Tätä kutsutaan Ohmin laiksi.",
+    "**Kaava.** $U=RI$, joten $I=\\dfrac{U}{R}$",
+    "**Muunnokset.** Tulos tulee ampeereina. Muunnos: $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Laskeminen.** $I=\\dfrac{ {{u}}\\,\\text{V} }{ {{rv}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $RI={{rv}}\\,\\Omega\\cdot{{a}}\\,\\text{mA}\\approx{{u}}\\,\\text{V}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ol-tulo": "Virta saadaan jakamalla jännite resistanssilla.",
+  "ol-tulo-m": "Virta saadaan jakamalla jännite resistanssilla.",
+  "ol-kaant": "Jakolasku on väärin päin. Jaa jännite resistanssilla.",
+  "ol-milli": "Muunna virta ampeereiksi. $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+  "ol-jako": "Jännite saadaan kertolaskulla: resistanssi kertaa virta.",
+  "ol-ampeeri": "Tuo on ampeereina. Kysyttiin milliampeereja: $1\\,\\text{A}=1000\\,\\text{mA}$."
+ }
+}

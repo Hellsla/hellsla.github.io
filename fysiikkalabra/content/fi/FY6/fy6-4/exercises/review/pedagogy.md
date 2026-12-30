@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 43cd3baad13c0746
-SCOPE: delta numbers from f3db54128b103065 base e000744
+CONTENT-HASH: 3fe246a3d511fea8
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- L3 E12 Kaava: `R_sarja = R_a + R_b` is now stated without the `U = RI` step; add `U = (R_a + R_b) I` and `U = R I` (carried over, not blocking).
-- Heater task (I_rinnan / I_sarja): the step from `I = U/R` to `R_sarja / R_rinnan` is still not written out (carried over).
+- content/fi/FY6/fy6-4/exercises/exercises.json:339 (L3-01) — same circuit type and method as the worked example, only new values — ask for something the example does not (e.g. the value of $R_1$ from a measured $I_3$).
+- content/fi/FY6/fy6-4/exercises/exercises.json:177 (L2-05) — the tolerance also accepts the table's measured $101{,}4\,\Omega$ without any calculation — put the sarja value in the answer box, or ask for the difference.
+- content/fi/FY6/fy6-4/exercises/exercises.json:149 (L2-02) — feedback names "LEDillä tai diodilla", which the task and lesson do not have — "Mikä osa jännitteestä on jo lampulla?"
+- content/fi/FY6/fy6-4/exercises/solutions.md:116,119 (L3-03) — $R_2 = R_\text{s} - R_1$ is substituted without saying, and "data otetaan tarkkoina" is unclear — add that step; "Annettuja arvoja pidetään tässä tarkkoina, koska ..."
+- content/fi/FY6/fy6-4/exercises/solutions.md:109,119 — the boxed answer leaves a fragment on the next line ("Kertaa.", "; toinen vastus ...") — start the explanation with a full sentence ("Virta on nelinkertainen.", "Toinen vastus on $100\,\Omega$.").
 
 ## Checked
-- Diff only removes the bare $\Sigma U = 0$ / $\Sigma I = 0$ labels from Kaava rows (all solutions); each row now starts at the plain statement ($I = I_1 + I_2$, $U = U_1 + U_2$, $R_\text{sarja} = R_a + R_b$), so the chapter no longer uses Kirchhoff notation before it is taught: the earlier Polish on this is resolved.
-- Aligned rows (`&=`) stay consistent: every step still follows from the previous one, and the Periaate lines state the same rule in words.
-- No answer, number or figure value changed; the figure tasks (task-parallel, task-mixed) are untouched and still give all values.
-- Levels, task wording, Finnish and phone captures are unchanged from the passed version.
+- 8 + 9 + 5 tasks; levels fit; goal "vastusten kytkennät" is practised with calculation, concepts, data and fault finding.
+- Level 2 and 3 captures at 1280 px with solutions open: nothing clipped.
+- Stage captures at 390 px (parts 1, 2): tasks and data table readable.
+- Both task circuit figures give the needed values, descriptions match, no answer shown.
+- Solutions read step by step; a student can follow each.

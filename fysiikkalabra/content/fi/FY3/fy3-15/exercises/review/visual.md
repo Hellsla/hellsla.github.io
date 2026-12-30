@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dc18938471607f39
-SCOPE: delta added-exercise from b8da362cb104dafe base 7c23a78e2fbb
+CONTENT-HASH: 6444f277a4bc65a7
 
 ## Blocking
 
 ## Polish
-- [Minor] fy3-15-L2-10 Järkevyys — the inline fraction \tfrac{5·10^8}{2,5·10^7} is set tiny and the numbers carry no unit (W, J/kg); write the quantity with units, e.g. $\dfrac{5\cdot10^{8}\,\text{W}}{2{,}5\cdot10^{7}\,\text{J/kg}} = 20\,\text{kg/s}$, and "2 · 10^6 kg" has an extra space before the exponent via a bare dot — check the thin spaces.
-- [Minor] fy3-15-L2-10 solution — the model answer is one long Mallivastaus block with Annettu/Kysytty only; the other sets use Kaava symbolein / Tarkempi lasku labels, so it looks different from its neighbours; split under the same labels if easy.
-- [Minor] fy3-15-L2-10 — the correct-choice feedback carries the whole calculation (four sentences); a shorter pointer to the solution would match the neighbours.
+- [Minor] exercises/solutions.md and task 14-16 — "Oppilaan ratkaisu" here, while the FY3 energy chapter's set now says "Opiskelijan" — use "opiskelija" when next edited.
 
 ## Checked
-- Delta, added exercise only: fy3-15-open-exercises-L2-1280-11 (reasons, feedback, solution start) and -12 (substitution chain as aligned block, Järkevyys).
-- Judged typography (aligned chains, order principle > symbols > substitution > result), Finnish, no figure involved, the set reading as one; layout checks by the packet.
+- Delta; own element captures of the preview page at 390 px, everything opened: 14-3, 14-5, 14-13, 14-16, 14-24: task texts and open solutions (intensiteetti, precision sentence, Taulukon lukeminen).
+- 1280: 14-5.
+- Changed text and maths render; no clipping or overflow seen.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

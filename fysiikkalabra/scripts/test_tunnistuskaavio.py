@@ -9,7 +9,8 @@ Without a browser:
   - figsize.py gives each layout its own width; svgids.py gives the second layout its own definition ids;
   - the catalog lists a figure with LAYOUTS once (figcat.py);
   - every converted unit holds both layouts in every language, drawn from figures.py, with the same labels.
-With a browser (the built page of the pilot, site/ or preview/; skipped with a note when there is none):
+With a browser (the built pages of every unit that still draws cards, site/ or preview/; skipped with a note when there is none;
+when no unit draws cards, no unit's text may hold a fig-cols drawing):
   - from 1024 px the two-column layout shows and may be wider than the reading column, under it the one-column layout;
     the other is display:none (read aloud once, and check_layout.py skips it: no box); the text over the figure stays
     in the column; the page never scrolls sideways; one zoom button shows; in print one column.
@@ -93,7 +94,11 @@ converted = sorted(p.parent.name for p in (ROOT / "lessons/units").glob("*/figur
 compact = sorted(p.parent.name for p in (ROOT / "lessons/units").glob("*/figures.py") if "K.rivit(" in p.read_text())
 check("every unit that uses the shared chart is in one of the two layouts' lists", all(u in converted + compact for u in
       (p.parent.name for p in (ROOT / "lessons/units").glob("*/figures.py") if "import tunnistuskaavio" in p.read_text())))
-check("fy9-lampo keeps the cards until it is redrawn (work queue 67.3), or has moved to the rows", "fy9-lampo" in converted + compact, converted)
+check("fy9-lampo, the pilot of the cards, is still a unit with the chart (work queue 67.3 moved it to the rows)", "fy9-lampo" in converted + compact, converted)
+if not converted:   # no unit draws cards any more: then no unit's text may hold an old drawing either
+    stale = sorted(str(p.relative_to(ROOT)) for p in [*(ROOT / "content").rglob("*.md"), *(ROOT / "jaksot").rglob("*.md")]
+                   if re.search(r'<svg\b[^>]*class="fig-cols[12]"', p.read_text()))
+    check("no unit uses the card layouts: no svg.fig-cols1 or fig-cols2 in any unit's text", not stale, stale)
 for uid in converted:
     mod = figcat.module(str(ROOT / "lessons/units" / uid))
     check(f"{uid}: LAYOUTS names the wide layout", getattr(mod, "LAYOUTS", {}) == {"kartta-2": "kartta"} and "kartta-2" in mod.FIGURES)
@@ -127,7 +132,7 @@ try:
     check("reviews: a figures.py without LAYOUTS has none", reviews._approved_layouts('FIGURES = {"kartta": 1}\n', "x") == set() and reviews._approved_layouts(None, "x") == set())
 finally:
     reviews.approved = real
-for uid in converted:
+for uid in converted + compact:
     for lang in units.holders(uid):
         check(f"{uid} {lang}: the reviews hold (teacher-approved figures, B 282)", units.status(uid, lang)["state"] == "reviewed", units.status(uid, lang))
 
@@ -186,36 +191,47 @@ for uid in compact:
         check(f"{uid} {lang}: the four colours, the hairline, white on the pill and the page's two text colours only", used <= PALETTE | {figlib.MUTED}, sorted(used - PALETTE))
         check(f"{uid} {lang}: drawn from figures.py", units.figures(uid, lang, write=False))
 
-# ---- the built page ----
-built = next((p for p in (ROOT / "site" / "fy9-lampo.html", ROOT / "preview" / "fy9-lampo.html") if p.is_file()), None)
-if not built:
-    print("note: no built fy9-lampo page (python scripts/build.py fy9-lampo): the browser part was not run")
-else:
-    from playwright.sync_api import sync_playwright
-    from _browser import launch
-    STATE = """() => { const q = (c) => document.querySelector('main svg.' + c), box = (e) => { const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.width), Math.round(r.height)]; };
+# ---- the built pages of the card layouts: every unit that still draws cards (none once 67.3 is in) ----
+def built_pages(uids):
+    found = [p for uid in uids for lang in units.holders(uid) for root in (ROOT / "site", ROOT / "preview")
+             for p in [root / ("" if lang == "fi" else lang) / f"{uid}.html"] if p.is_file()]
+    return sorted({(p.parent.name, p.name): p for p in reversed(found)}.values())       # site/ before preview/
+
+
+STATE = """() => { const q = (c) => document.querySelector('main svg.' + c), box = (e) => { const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.width), Math.round(r.height)]; };
       const a = q('fig-cols1'), b = q('fig-cols2'), row = a.closest('.fig-row'); let d = a; while (d) { if (d.tagName === 'DETAILS') d.open = true; d = d.parentElement; }
       const text = row.querySelector('.fig-text').getBoundingClientRect(), rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
       return {one: a.checkVisibility(), two: b.checkVisibility(), a: box(a), b: box(b), sameHost: a.parentElement === b.parentElement, textLeft: Math.round(text.left), textRem: text.width / rem,
               scroll: document.documentElement.scrollWidth - innerWidth, right: Math.round(Math.max(a.getBoundingClientRect().right, b.getBoundingClientRect().right)),
               zoom: [...row.querySelectorAll('.zoom-btn')].filter((z) => z.checkVisibility()).length, zooms: row.querySelectorAll('.zoom-btn').length}; }"""
+cards = built_pages(converted)
+if not converted:
+    print("note: no unit draws the card layouts, so there is no page of theirs to open")
+elif not cards:
+    print("note: no built page of a unit with the card layouts (python scripts/build.py <unit>): the browser part was not run")
+else:
+    from playwright.sync_api import sync_playwright
+    from _browser import launch
     with sync_playwright() as p:
         b = launch(p)
-        for w, wide in ((360, False), (390, False), (768, False), (1023, False), (1024, True), (1280, True), (1920, True)):
-            pg = b.new_page(viewport={"width": w, "height": 900}); pg.goto(built.as_uri()); pg.wait_for_timeout(900)
+        for built in cards:
+            name = f"{built.parent.name}/{built.name}" if built.parent.name in ("en", "fi-easy") else built.name
+            for w, wide in ((360, False), (390, False), (768, False), (1023, False), (1024, True), (1280, True), (1920, True)):
+                pg = b.new_page(viewport={"width": w, "height": 900}); pg.goto(built.as_uri()); pg.wait_for_timeout(900)
+                s = pg.evaluate(STATE)
+                check(f"{name} {w} px: {'two columns' if wide else 'one column'} shows, the other has no box", s["one"] != wide and s["two"] == wide and (s["a"] if wide else s["b"])[1:] == [0, 0], s)
+                check(f"{name} {w} px: the page does not scroll sideways and the figure ends inside the window", s["scroll"] <= 0 and s["right"] <= w, s)
+                check(f"{name} {w} px: one zoom button shows of the two", s["zoom"] == 1 and s["zooms"] == 2 and s["sameHost"], s)
+                if wide:
+                    check(f"{name} {w} px: the figure is 716 px, starts at the column's left edge, and the text stays in the column", s["b"][1] == 716 and s["b"][0] == s["textLeft"] and s["textRem"] <= 38.01, s)
+                elif w >= 390:
+                    check(f"{name} {w} px: the figure is 358 px wide", s["a"][1] == 358, s)
+                pg.close()
+            pg = b.new_page(viewport={"width": 1280, "height": 900}); pg.goto(built.as_uri()); pg.wait_for_timeout(900); pg.emulate_media(media="print")
             s = pg.evaluate(STATE)
-            check(f"{w} px: {'two columns' if wide else 'one column'} shows, the other has no box", s["one"] != wide and s["two"] == wide and (s["a"] if wide else s["b"])[1:] == [0, 0], s)
-            check(f"{w} px: the page does not scroll sideways and the figure ends inside the window", s["scroll"] <= 0 and s["right"] <= w, s)
-            check(f"{w} px: one zoom button shows of the two", s["zoom"] == 1 and s["zooms"] == 2 and s["sameHost"], s)
-            if wide:
-                check(f"{w} px: the figure is 716 px, starts at the column's left edge, and the text stays in the column", s["b"][1] == 716 and s["b"][0] == s["textLeft"] and s["textRem"] <= 38.01, s)
-            elif w >= 390:
-                check(f"{w} px: the figure is 358 px wide", s["a"][1] == 358, s)
+            check(f"{name} print (also on a wide page): one column", s["one"] and not s["two"], s)
             pg.close()
-        pg = b.new_page(viewport={"width": 1280, "height": 900}); pg.goto(built.as_uri()); pg.wait_for_timeout(900); pg.emulate_media(media="print")
-        s = pg.evaluate(STATE)
-        check("print (also on a wide page): one column", s["one"] and not s["two"], s)
-        pg.close(); b.close()
+        b.close()
 
 # ---- the built pages of the compact chart ----
 RSTATE = """() => { const q = (k) => document.querySelector('main svg.fig-rows' + k), S = [1, 2, 3].map(q), row = S[0].closest('.fig-row') || S[0].parentElement; let d = S[0]; while (d) { if (d.tagName === 'DETAILS') d.open = true; d = d.parentElement; }

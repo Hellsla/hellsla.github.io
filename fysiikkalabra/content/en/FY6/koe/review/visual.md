@@ -1,23 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a8cd92824eb0a28b
+CONTENT-HASH: 05b64e4fe49d9bc7
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] tasks.json fy6-k6 — "read the reading $m$ of the balance" is clumsy. Fix: "read the balance reading $m$".
-- [Minor] tasks.json fy6-k5 and solutions.md — the standlight "burns" and has a "burning time". For an LED, "stays lit" and "lighting time" read more naturally. Optional wording.
-- [Minor] solutions.md — four-digit values lack a thin-space separator ("$6400\,\text{A}$", "$1100\,\text{V}$") while "$10\,240\,\text{Wh}$" and "$86\,400\,\text{s}$" have one. Make them uniform, or leave it, since the Finnish text does the same.
-- [Minor] solutions.md — the source headings `### Yleisiä virheitä` and `### Hyväksytään myös` are Finnish. The built English page shows "Common mistakes" and nothing in Finnish. Source hygiene only.
-- [Minor] solutions.md fy6-k1 e) and f) — an inline `$$aligned$$` sits mid-sentence with a full stop after it. The Finnish text lays it out the same way, so this is not an English-only problem.
+- [Minor] solutions.md fy6-k3 'Also accepted' line — two stacked inline fractions (2,945 V / 231 Ω, 3,015 V / 209 Ω) collide at 390 px — write them as colon divisions.
+- [Minor] koe k7 rubric e — 'battery bank' where the tasks say 'battery pack' — use one term.
+- [Minor] solutions.md fy6-k7 d — 'short-circuit circuit' — write 'short-circuit path'.
+- [Minor] solutions.md fy6-k5 d — '1.6-fold' breaks as '1.6 / -fold' at 390 px — write 'larger by a factor of about 1.6'.
+- [Minor] koe fy6-k6 figure — the label 'balance' touches the balance outline — move it a few units clear.
 
 ## Checked
-- Layout, from the Finnish captures only (the English page cannot be captured): contact-1.png, plus fig-1 to fig-7 at 390 px (k1 switch circuit, battery U–I graph, charging graphs A–D, k2 graph, k3 circuits, k6 set-up, k6 graph). All are legible and nothing is clipped.
-- English figure text, read from preview/en/FY6-koe.html: all 7 figures have English LaTeX labels and no Finnish words. The decimal point is used throughout ($0.2$, $5.0\,\text{V}$, $(400;\ 2.24)$, $3.0\,\text{cm}$). The aria-labels are English.
-- Label length against figure space. "insulating rod" is a 143 px box starting at x=296 in a 600 px viewBox. "resistor" is 108 px wide. "connection 1" and "connection 2" are about as long as the Finnish "kytkentä". Nothing overflows or overlaps.
-- tasks.json and solutions.md read in full. I found no `\times` or ÷, no plain quantity with a unit, and no decimal comma left in the English text. Written divisions use a colon, `\Delta` and `\pm` are set correctly, and multiplication is `\cdot`.
-- Built English page: `lang="en"`, no Finnish text. The headings map to English ("Model answer", "Common mistakes").
-- I did not open English-specific screenshots, because none exist. The packet's screenshot table was empty and I judged layout from the Finnish captures and the Finnish `shots.md`.
-- The hash was a8cd92824eb0a28b at the start and again at the end.
+- Full review, own captures of the built preview page (review/shots not opened): whole page at 390 px in four-column montages with every hint, solution and box open; layout overview at 1280 px.
+- All 7 figures: lamp circuit, U–I graph, I(t) graphs A–D, characteristic graph, LED circuits, Coulomb set-up, F–r⁻² graph.
+- Capture run: no horizontal overflow at 390 or 1280 px, no KaTeX errors.
+- Text diff since the previous report read and seen rendered; figures unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 (n/a: scored for the English) · accessibility 4

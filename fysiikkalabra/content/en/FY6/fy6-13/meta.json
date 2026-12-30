@@ -20,5 +20,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sahkokentta": "The strength of the uniform field between plates is $E = \\tfrac{U}{d}$.",
+    "card:fy6-potentiaaliero": "When charge $Q$ moves across a constant voltage $U$, its energy changes by $QU$.",
+    "card:fy2-teho": "Average power is energy divided by time.",
+    "card:fy4-kuvaajan-pinta-ala": "If one factor of a product varies, the product is the area under its graph."
+  }
 }

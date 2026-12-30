@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c56eb155b4b6ae6a
-SCOPE: delta wording from 175ddc1c40cd3bf8 base 29052af
+CONTENT-HASH: ca83e0a25062c262
 
 ## Blocking
 
 ## Polish
+- exercises/solutions.md (L3 Balmer, Järkevyys) — "Sama luku on kuorelta n = 2 irrottavan fotonin suurin aallonpituus." is terse — "Sama luku saadaan suurimmaksi aallonpituudeksi, jolla fotoni vielä irrottaa elektronin kuorelta n = 2."
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: fi-easy. Hash c56eb155b4b6ae6a at start and end.
+- Delta: the 365 nm remark explains rounding the limit down; 364 nm now reads the same in both solutions.
+- String task values 1,6 m and 0,53 m agree through sijoitus, answer and part c.

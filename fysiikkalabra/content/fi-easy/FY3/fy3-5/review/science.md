@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 26f1402948dd94df
+CONTENT-HASH: 6c72988fef398fe8
 
 ## Blocking
 
 ## Polish
-- inquiry.json check-c2 (option "siirtyy lämpötilaa") — the feedback says temperature "mittaa keskimääräistä liike-energiaa" for a stone and water; the lesson says this only for a gas — fix: "kuvaa hiukkasten lämpöliikkeen voimakkuutta", as in Ydinajatus.
-- lesson.md Kaava ("voima kertaa matka") — the gas's force grows during a compression — fix: "(keskimääräinen) voima kertaa matka", as in siirto.
-- inquiry.json kokeile `model` ("työ vaihtelisi noin 11–15 J") — not shown; for an almost quasi-static push the spread should be smaller — fix: check it with other seeds or drop the range.
-- inquiry.json check-2 solution ("kaksi merkitsevää numeroa") — the data are whole joules — fix: "kokonaisina jouleina".
+- inquiry.json:117 — calc says the fast piston is 'noin $3{,}5$ kertaa hitaammin', the conclusion's model answer (line 228) 'noin neljäsosalla' of the particle speed. Both are fair roundings (measured ratio 3.6 at the start, 4.0 averaged over the stroke), but they read as two values — 'noin $4$ kertaa hitaammin' in calc.
+- inquiry.json:117 — calc: C in ΔT = W/C is still not named — name it (0.359 J/K).
 
 ## Checked
-- One script recomputed: kertaus 9,0 J; siirto 5,4 J (mistakes 6,6 and 599,4); check-2 30 J (230, 10); virhe 160 J; exit 180 J; example 110 J; adiabatic 329 K; C = 0,359 J/K.
-- Playwright run of the sim. Slow, insulated: W = ΔU = 13,14 J, T = 329,7 K. Fast: 19,06 J, 346,2 K. ΔT/W = 1/C. Conducting: W = 12,37 J, Q → −12,37 J, then 293,15 K and p = 1,333 p₀. All of these match the inquiry and sim-spec.
-- The sim.js diff since 014a595 only draws and switches the decimal sign; step(), the laws and simState are unchanged.
-- Wall re-emission (cosine law, translational share drawn from Beta(3/2, 3/2)) and the seeding keep a gas with 5 degrees of freedom in equilibrium.
-- Each experiment isolates its parameter: koe-1 locks the walls, koe-2 locks push. Every measured key is in get().
-- ΔU = Q + W is stated with its condition (kinetic and potential energy unchanged), and the sign convention is the same everywhere, sim bars included.
-- Exactly one correct option in each choice task, and every distractor's feedback is right.
-- The isothermal limit in the example (ΔU = 0, T unchanged) holds for air as an ideal gas.
-- The model box limits the effect of piston speed to the model; check-3 agrees.
-- No "lämmöksi" phrasing, terms as in the glossary, everything inside FY3 scope.
+- Delta judged: pred-2 option now names the hits; its feedback (more hits, smaller gain per hit) is right.
+- Fire piston: the outside air's work is now excluded in both the task and the solution's given data; 75 N · 0.080 m − 0.60 J = 5.4 J, mistakes 6.6 and 599.4 unchanged.
+- check-c2 feedback: temperature as mean kinetic energy is now limited to a gas, as in the theory.
+- koe-2 question: only the wording about the conducting walls changed; the described state (293 K) is right.
+- sim.js run in Node (p5 stubbed): insulated slow W 13.1 J, ΔT 36.6 K; fast 19.1 J, 53.1 K; conducting slow after settling W 12.4 J, Q −12.4 J, 293 K, 1.33 p0. Quoted values agree.
+- Mean particle speed / piston speed: slow 54.5 at the start, 56.2 over the stroke; fast 3.63 and 3.98; rms at the start 60 and 4.0.
+- Every number in inquiry.json and exit-ticket.json equals the Finnish one (script).
+- Hash the same at the start and the end.

@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Battery capacity and running time",
+ "variantit": {
+  "ak-kesto": {
+   "tilanne": {
+    "valot": "The cabin battery has a capacity of ${{q}}\\,\\text{Ah}$. The LED lights draw ${{i}}\\,\\text{A}$.",
+    "kylma": "The cabin battery has a capacity of ${{q}}\\,\\text{Ah}$. The cool box draws ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Calculate for how many hours the battery lasts.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{q}}\\,\\text{Ah}$, $I={{i}}\\,\\text{A}$. Asked: the running time $t$.",
+    "**Principle.** The capacity of a battery is the charge it can deliver: $Q=It$.",
+    "**Formula.** $Q=It$, so $t=\\dfrac{Q}{I}$",
+    "**Conversions.** $\\dfrac{\\text{Ah}}{\\text{A}}=\\text{h}$.",
+    "**Substitution.** $t=\\dfrac{ {{q}}\\,\\text{Ah} }{ {{i}}\\,\\text{A} }$",
+    "**Answer.** $t={{a}}\\,\\text{h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $It={{i}}\\,\\text{A}\\cdot{{a}}\\,\\text{h}\\approx{{q}}\\,\\text{Ah}$."
+   ],
+   "kuva_alt": "A cabin by a lake in the evening: a solar panel and a battery beside it, lights in the windows."
+  },
+  "ak-virta": {
+   "tilanne": {
+    "puhelin": "A phone battery with a capacity of ${{q}}\\,\\text{Ah}$ runs flat in ${{t}}\\,\\text{h}$.",
+    "kuuloke": "The battery of a pair of headphones has a capacity of ${{q}}\\,\\text{Ah}$, and they run for ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "Calculate the average current of the device in milliamperes.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{q}}\\,\\text{Ah}$, $t={{t}}\\,\\text{h}$. Asked: the average current $I$.",
+    "**Principle.** The capacity of a battery is the charge it can deliver: $Q=It$.",
+    "**Formula.** $Q=It$, so $I=\\dfrac{Q}{t}$",
+    "**Conversions.** $\\dfrac{\\text{Ah}}{\\text{h}}=\\text{A}$ and $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Substitution.** $I=\\dfrac{ {{q}}\\,\\text{Ah} }{ {{t}}\\,\\text{h} }$",
+    "**Answer.** $I={{a}}\\,\\text{mA}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $It={{a}}\\,\\text{mA}\\cdot{{t}}\\,\\text{h}\\approx{{q}}\\,\\text{Ah}$."
+   ]
+  },
+  "ak-kapasiteetti": {
+   "tilanne": {
+    "anturi": "A sensor draws ${{i}}\\,\\text{mA}$ from its battery and runs for ${{t}}\\,\\text{h}$.",
+    "lamppu": "The LED of a torch draws ${{i}}\\,\\text{mA}$, and the torch stays on for ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "Calculate the capacity needed in ampere-hours.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I={{i}}\\,\\text{mA}$, $t={{t}}\\,\\text{h}$. Asked: the required capacity $Q$.",
+    "**Principle.** The capacity of a battery is the charge it can deliver: $Q=It$.",
+    "**Formula.** $Q=It$",
+    "**Conversions.** $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+    "**Substitution.** $Q={{i}}\\cdot10^{-3}\\,\\text{A}\\cdot{{t}}\\,\\text{h}$",
+    "**Answer.** $Q={{a}}\\,\\text{Ah}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{Q}{t}=\\dfrac{ {{a}}\\,\\text{Ah} }{ {{t}}\\,\\text{h} }\\approx{{i}}\\,\\text{mA}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ak-tulo": "The running time is the capacity divided by the current: a larger current empties the battery sooner.",
+  "ak-kaant": "The division is the wrong way round. The capacity is divided by the current.",
+  "ak-tulo-v": "The current is the capacity divided by the time, not their product.",
+  "ak-ampeeri": "That is in amperes. Milliamperes were asked: $1\\,\\text{A}=1000\\,\\text{mA}$.",
+  "ak-milli": "Convert the current to amperes: $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+  "ak-jako": "The capacity is the product of current and time, not a quotient."
+ }
+}

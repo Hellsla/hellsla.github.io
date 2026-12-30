@@ -112,7 +112,7 @@ akselit 0
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien lepokitka. Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Lepokitka on enintään $\mu_0 N$. Suurimmalla nopeudella kitka on suurimmillaan.
 **Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös.
 
-Se on yhtä pitkä kuin paino. Täysin kehittynyt lepokitka eli lähtökitka (lepokitkan suurin arvo) $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on kymmenesosa painon pituudesta. Kiihtyvyys piirretään erikseen kohti keskipistettä.
+Se on yhtä pitkä kuin paino. Täysin kehittynyt lepokitka eli lähtökitka (lepokitkan suurin arvo) $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on suuruudeltaan kymmenesosa painosta. Kuvassa vaakasuunnalla on oma mittakaava. Kiihtyvyys piirretään erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -150,7 +150,7 @@ akselit 0
 **Annettu:** mitoitusnopeus $v = 80\,\text{km/h}$, sivuttainen kitka enintään $0{,}25\,mg$, tie vaakasuora; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** pienin kaarteen säde $r$ yksikössä $\text{m}$
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien kitka. Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Mitä pienempi säde, sitä suurempi kitka tarvitaan. Pienin sallittu säde saadaan siis silloin, kun kitka on suurin sallittu.
-**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Kitka $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on neljäsosa painon pituudesta. Kiihtyvyys piirretään erikseen kohti keskipistettä.
+**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Kitka $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on suuruudeltaan neljäsosa painosta. Kuvassa vaakasuunnalla on oma mittakaava. Kiihtyvyys piirretään erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -163,12 +163,12 @@ akselit 0
 **Muunnokset:** $v = 80\,\text{km/h} = \dfrac{80\cdot 1000\,\text{m}}{3600\,\text{s}} = 22{,}22\,\text{m/s}$
 **Sijoitus:** $r = \dfrac{(22{,}22\,\text{m/s})^2}{0{,}25\cdot 9{,}81\,\text{m/s}^2} = \dfrac{493{,}8\,\text{m}^2/\text{s}^2}{2{,}4525\,\text{m/s}^2} = 201{,}4\,\text{m}$
 **Vastaus:** $210\,\text{m}$ eli $2{,}1 \cdot 10^{2}\,\text{m}$. Tarkka arvo on $201{,}4\,\text{m}$, ja vastauksessa on kaksi merkitsevää numeroa, kuten nopeudessa $80\,\text{km/h}$ ja kertoimessa $0{,}25$. Kysytty säde on pienin sallittu, joten raja pyöristetään ylöspäin: $200\,\text{m}$ jäisi rajan alle.
-**Järkevyys:** Maantien kaarteiden säteet ovat satoja metrejä, joten tulos on uskottava. Säde kasvaa nopeuden neliön mukana. Nopeudelle $120\,\text{km/h}$ tarvittaisiin $2{,}25$-kertainen säde, noin $450\,\text{m}$. Massa supistui, joten sama säde riittää kaikille autoille.
+**Järkevyys:** Maantien kaarteiden säteet ovat satoja metrejä, joten tulos on uskottava. Säde kasvaa nopeuden neliön mukana. Nopeudelle $120\,\text{km/h}$ tarvittaisiin $2{,}25$-kertainen säde, vähintään $460\,\text{m}$ ($453\,\text{m}$ ylöspäin pyöristettynä). Massa supistui, joten sama säde riittää kaikille autoille.
 
 ## fy5-4-L1-06
 **Kysytty:** mikä selittää, miksi matkustaja painautuu kaarteessa ovea vasten.
 **Periaate:** Tasaisessa ympyräliikkeessä nopeuden suunta muuttuu. Siksi kiihtyvyys ja kokonaisvoima osoittavat kohti kaarteen keskipistettä. Voima tarvitaan, jotta matkustaja kääntyy auton mukana. Ulospäin osoittavaa voimaa ei tarvita, eikä sellaista ole.
-**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Tämä voima tuntuu siltä, että matkustaja painuu ulospäin ovea vasten.
+**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Matkustajasta tämä voima tuntuu siltä kuin hän painautuisi ulospäin ovea vasten.
 
 Väite keskipakoisvoimasta on väärä, koska mikään kappale ei vedä matkustajaa ulospäin. Väite, ettei sivuttaista voimaa ole, on väärä. Vauhti pysyy samana, mutta nopeuden suunta muuttuu. Kitka istuimen ja matkustajan välillä vastustaa liukumista ulospäin, joten se osoittaa sisäänpäin.
 
@@ -185,7 +185,7 @@ Väite keskipakoisvoimasta on väärä, koska mikään kappale ei vedä matkusta
 **Muunnokset:** Muunnoksia ei tarvita. Kiihtyvyys on jo yksikössä $\text{m/s}^2$, ja nopeus esiintyy vain suhteena.
 **Sijoitus:** $a_2 = 9\cdot 1{,}0\,\text{m/s}^2 = 9{,}0\,\text{m/s}^2$
 **Vastaus:** $9{,}0\,\text{m/s}^2$. Vastauksessa on kaksi merkitsevää numeroa, kuten alkuperäisessä kiihtyvyydessä $1{,}0\,\text{m/s}^2$.
-**Järkevyys:** Kolminkertainen nopeus tarkoittaa $3^2 = 9$-kertaista kiihtyvyyttä. Tulos $9{,}0\,\text{m/s}^2$ on noin $0{,}92$-kertainen putoamiskiihtyvyyteen $9{,}81\,\text{m/s}^2$ verrattuna. Se vaatii jo hyvin hyvän pidon, mutta kuivalla asfaltilla se on mahdollinen. Kaksinkertaisella nopeudella kiihtyvyys olisi vain $4\cdot 1{,}0\,\text{m/s}^2 = 4{,}0\,\text{m/s}^2$.
+**Järkevyys:** Kolminkertainen nopeus tarkoittaa $3^2 = 9$-kertaista kiihtyvyyttä. Tulos $9{,}0\,\text{m/s}^2$ on noin $0{,}92$-kertainen putoamiskiihtyvyyteen $9{,}81\,\text{m/s}^2$ verrattuna. Siksi lepokitkakertoimen on oltava vähintään $0{,}92$. Se on enemmän kuin tavallisella kuivalla asfaltilla (noin $0{,}8$). Se onnistuu vain erittäin hyvällä pidolla. Kaksinkertaisella nopeudella kiihtyvyys olisi vain $4\cdot 1{,}0\,\text{m/s}^2 = 4{,}0\,\text{m/s}^2$.
 
 ## fy5-4-L2-05
 **Annettu:** säde $r = 0{,}80\,\text{m}$; taulukosta $(v, F)$-parit väliltä $v = 3{,}0\ldots 7{,}0\,\text{m/s}$ ja $F = 0{,}28\ldots 1{,}53\,\text{N}$; esimerkkiaineisto
@@ -243,7 +243,7 @@ $G + N = m \cdot 1{,}5\,g$
 
 $N = 1{,}5\,mg - mg$, eli $N = 0{,}5\,mg$
 
-Tukivoima osoittaa alas ja on puolet painosta, kuten kuviossa C. Kuviossa A tukivoima on piirretty ylöspäin kuin lattian tukivoima. Silloin kokonaisvoima olisi $G - N = 0{,}5\,G$ eikä $1{,}5\,G$. Kuviossa B ylöspäin osoittava keskipakoisvoima $\overline{F}_\text{kp}$ kumoaa kokonaisvoiman, vaikka vaunu kiihtyy. Mikään kappale ei myöskään vaikuta tällä voimalla. Kuviossa D nopeus on piirretty voimaksi, vaikka vaunuun ei vaikuta liikkeen suuntaista voimaa.
+Tukivoima osoittaa alas ja on puolet painosta, kuten kuviossa C. Kuviossa A tukivoima on piirretty ylöspäin kuin lattian tukivoima. Silloin kokonaisvoima olisi $G - N = 0{,}5\,G$ eikä $1{,}5\,G$. Kuviossa B ylöspäin osoittava keskipakoisvoima $\overline{F}_\text{kp}$ kumoaa kokonaisvoiman, vaikka vaunu kiihtyy. Mikään kappale ei myöskään vaikuta tällä voimalla. Kuviossa D on nopeuden suuntainen voima $\overline{F}$. Mikään kappale ei kuitenkaan työnnä vaunua liikkeen suuntaan. Nopeus ei ole voima.
 
 ## fy5-4-L2-09
 **Annettu:** kuvaajan piste $v = 15\,\text{m/s}$, $a_\text{n} = 3{,}0\,\text{m/s}^2$; auto on tasaisessa ympyräliikkeessä vaakasuorassa kaarteessa
@@ -259,7 +259,7 @@ Tukivoima osoittaa alas ja on puolet painosta, kuten kuviossa C. Kuviossa A tuki
 ## fy5-4-L3-04
 **Annettu:** $m = 60{,}0\,\text{kg}$; alhaalla $v_1 = 27{,}2\,\text{m/s}$ ja $a_1 = 53{,}2\,\text{m/s}^2$; ylhäällä $v_2 = 14{,}0\,\text{m/s}$ ja $a_2 = 14{,}1\,\text{m/s}^2$; $g = 9{,}81\,\text{m/s}^2$; esimerkkiaineisto; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** a) silmukan säde $r$; b) vaunun tukivoima $N$ matkustajaan ylhäällä ja alhaalla; c) pienin nopeus $v_\text{min}$ ylhäällä, yksikössä $\text{m/s}$. Vastauslaatikkoon tukivoima ylhäällä, yksikössä $\text{N}$.
-**Periaate:** Silmukassa matkustaja on hetkittäin tasaisessa ympyräliikkeessä. Kokonaisvoima osoittaa kohti silmukan keskipistettä ja on $ma_\text{n}$. Säde saadaan ratanopeudesta ja normaalikiihtyvyydestä kaavalla $a_\text{n} = \tfrac{v^2}{r}$. Matkustajaan vaikuttavat vain paino $\overline{G}$ ja vaunun tukivoima $\overline{N}$. Ne ratkaistaan liikeyhtälöstä keskipisteen suunnassa. Ylhäällä keskipiste on alapuolella ja alhaalla yläpuolella.
+**Periaate:** Silmukan alimmassa ja ylimmässä kohdassa vauhti ei juuri sillä hetkellä muutu. Siellä matkustajan kiihtyvyys osoittaa keskipisteeseen. Kokonaisvoima osoittaa kohti silmukan keskipistettä ja on $ma_\text{n}$. Säde saadaan ratanopeudesta ja normaalikiihtyvyydestä kaavalla $a_\text{n} = \tfrac{v^2}{r}$. Matkustajaan vaikuttavat vain paino $\overline{G}$ ja vaunun tukivoima $\overline{N}$. Ne ratkaistaan liikeyhtälöstä keskipisteen suunnassa. Ylhäällä keskipiste on alapuolella ja alhaalla yläpuolella.
 **Voimakuvio:** Alhaalla matkustaja piirretään suorakulmioksi, ja $y$-akseli osoittaa ylös kohti keskipistettä.
 
 Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on selvästi painoa pidempi.
@@ -290,7 +290,7 @@ c) $v_\text{min} = \sqrt{9{,}81\,\text{m/s}^2\cdot 13{,}90\,\text{m}} = \sqrt{13
 **Vastaus:** Tukivoima ylhäällä on noin $260\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska erotus $14{,}1 - 9{,}81$ on tarkka vain noin kahden numeron tarkkuudella. Alhaalla tukivoima on $3{,}8\,\text{kN}$ eli noin $6{,}4$-kertainen painoon verrattuna. Silmukan säde on noin $13{,}9\,\text{m}$. Pienin nopeus ylhäällä on $11{,}7\,\text{m/s}$.
 **Järkevyys:** Taulukon nopeus ylhäällä, $14{,}0\,\text{m/s}$, on suurempi kuin $11{,}7\,\text{m/s}$. Mitattu kiihtyvyys $14{,}1\,\text{m/s}^2$ on suurempi kuin $g$. Siksi tukivoima on positiivinen: matkustaja pysyy kosketuksessa vaunuun. Ylhäällä hän tuntee itsensä kevyeksi, vain noin $0{,}44$-kertaiseksi painoonsa verrattuna ($257{,}4 : 588{,}6$).
 
-Alhaalla hän painuu istuinta vasten, mikä sopii kokemukseen vuoristoradasta. Säteen kaksi arvoa ovat lähellä toisiaan ($13{,}91\,\text{m}$ ja $13{,}90\,\text{m}$), joten aineisto sopii ympyrärataan. Energiatarkistus (ilman kitkaa): $v_1^2 - v_2^2 = 543{,}8\,\text{m}^2/\text{s}^2$ ja $4\,g\,r = 545{,}6\,\text{m}^2/\text{s}^2$. Aineisto on siis energian säilymisen mukainen. Alhaalla tukivoima on yli $6\,mg$, kuten kitkattomassa silmukassa kuuluukin.
+Alhaalla hän painuu istuinta vasten, mikä sopii kokemukseen vuoristoradasta. Säteen kaksi arvoa ovat lähellä toisiaan ($13{,}91\,\text{m}$ ja $13{,}90\,\text{m}$), joten aineisto sopii ympyrärataan. Energiatarkistus (ilman kitkaa): $v_1^2 - v_2^2 = 543{,}8\,\text{m}^2/\text{s}^2$ ja $4\,g\,r = 545{,}4\,\text{m}^2/\text{s}^2$. Aineisto on siis energian säilymisen mukainen. Alhaalla tukivoima on yli $6\,mg$, kuten kitkattomassa silmukassa kuuluukin.
 
 ## fy5-4-L3-05
 **Annettu:** säde $r = 130\,\text{m}$, kallistuskulma $\alpha = 8{,}0\,{}^\circ$ (tie laskee kohti sisäreunaa), lepokitkakerroin $\mu_0 = 0{,}40$; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta

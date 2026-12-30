@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fe78ef8661ba0d10
+CONTENT-HASH: b01201d461065eff
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] fig-7-390 (kaasulämpömittari) — the figure's labels use a slightly smaller type than the page's other figures at 390 px; acceptable, optional check when the picture is next redrawn.
+- [Minor] lesson.md, after the $\Delta\theta_0$ formula — "Tämä sopii" follows the sentence on the result's form, and "suurempaa poikkeamaa siitä" is terse — "Puolet välin pituudesta sopii epävarmuudeksi, kun parhaan suoran arvo on lähellä välin keskikohtaa. Muuten käytä epävarmuutena parhaan suoran arvon suurempaa etäisyyttä välin päistä."
 
 ## Checked
-- Delta round 2: fy3-13-fig-7-390 (the replaced thermometer picture: pullo, vesihaude, painemittari, lämpömittari and Q arrows all clear, no clipping), top-390 and intro-1280 (new hero: ice beaker, flask with gauge, boiling beaker; subject in the middle, no text, readable at 390 and 1280 px).
-- Sovella 390 capture (stage-sovella-390-4): the optional example boxes lay out fine. The changed prompt and solution wording in inquiry.json read from the source: fluent Selkeä suomi, units in LaTeX, formulas unchanged.
+- batch delta review: fig-1..4, 6..8-390, fig-row-1280, theory-1280-1..3, stage-tarkista-390-1..3 (changed choice); the reworded feedback is hidden until answered, read from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 984d2533e07df3e8
+CONTENT-HASH: e8b80c8fe87009f8
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim at 1280 px, t = 1,00 s — the end of the data points covers the "t" of the axis label "t (s)" in the graph (the same in the before picture) — move the label a little above the axis or to the right of the arrow tip.
-- [Minor] force diagram — the arrows $\overline{N}$ and $\overline{G}$ run through the box at different x positions (also before the change); acceptable as a schematic, optionally shift both to the box's centre line.
+- [Minor] inquiry.json howto: "näkyy $2{,}5\,\text{s}$:ssa" is unidiomatic. Write "($1{,}0\,\text{s}$:n ajo kestää ruudulla $2{,}5\,\text{s}$)".
+- [Minor] inquiry.json criterion: "omia simulaation lukemia" is awkward. Write "itse simulaatiosta luettuja arvoja".
+- [Minor] sim-t100-390 graph (carried over): $t\ (\text{s})$ sits on the last data points when $v_x$ is small. Move the title below the axis.
 
 ## Checked
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-4-ennen-jalkeen.png (360, 390, 1280 px; before/after in all states, also while running)
-- review/shots/fy4-4-sim-1280.png, fy4-4-sim-t50-390.png, fy4-4-sim-t100-1280.png
-- The diff only changes the drawing: positions, labels and texts are unchanged; the arrow colours (force red, velocity blue, acceleration orange) are kept; the labels and the readout are legible, nothing is clipped; the graph points are distinct from the model line.
+- batch delta review: sim-390, sim-t100-390, own 390 px run with 0,5 N (short acceleration arrow reads), figs 1–4 and 6–9, fig-row-1280, example-390-1/2 (new result text and 1,0 m/s²), exp-exp-1-390-1.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

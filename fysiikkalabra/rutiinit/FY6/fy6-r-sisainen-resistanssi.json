@@ -1,0 +1,271 @@
+{
+ "v": 1,
+ "id": "fy6-r-sisainen-resistanssi",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-8"
+ ],
+ "taito": "sisainen-resistanssi",
+ "siemen": 20262309,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "resistanssi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u1": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "i1": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "u2": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "i2": {
+     "yksikko": "A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "aa",
+     "alue": {
+      "u1": [
+       "1.40",
+       "1.50"
+      ],
+      "u2": [
+       "1.00",
+       "1.39"
+      ],
+      "i1": [
+       "0.100",
+       "0.500"
+      ],
+      "i2": [
+       "0.600",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "yhdeksan",
+     "alue": {
+      "u1": [
+       "8.80",
+       "9.20"
+      ],
+      "u2": [
+       "8.00",
+       "8.79"
+      ],
+      "i1": [
+       "0.100",
+       "0.300"
+      ],
+      "i2": [
+       "0.500",
+       "0.999"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(u1-u2)/(i2-i1)",
+    "yksikko": "Ω",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "resistanssi-osamaara",
+     "kaava": "u1/i1"
+    },
+    {
+     "id": "resistanssi-kaanteis",
+     "kaava": "(i2-i1)/(u1-u2)"
+    }
+   ],
+   "rajoitteet": [
+    "u1 - u2 >= 0.10",
+    "(u1-u2)/(i2-i1) >= 0.20",
+    "(u1-u2)/(i2-i1) <= 2.0",
+    "u1 - u2 <= 0.99",
+    "(u1-u2)/(i2-i1)*i1 <= 0.08*u1"
+   ]
+  },
+  {
+   "id": "lahdejannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u1": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "i1": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "u2": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "i2": {
+     "yksikko": "A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "aa",
+     "alue": {
+      "u1": [
+       "1.40",
+       "1.50"
+      ],
+      "u2": [
+       "1.00",
+       "1.39"
+      ],
+      "i1": [
+       "0.100",
+       "0.500"
+      ],
+      "i2": [
+       "0.600",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "yhdeksan",
+     "alue": {
+      "u1": [
+       "8.80",
+       "9.20"
+      ],
+      "u2": [
+       "8.00",
+       "8.79"
+      ],
+      "i1": [
+       "0.100",
+       "0.300"
+      ],
+      "i2": [
+       "0.500",
+       "0.999"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u1 + (u1-u2)/(i2-i1)*i1",
+    "yksikko": "V",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "lahdejannite-etumerkki",
+     "kaava": "u1 - (u1-u2)/(i2-i1)*i1"
+    }
+   ],
+   "rajoitteet": [
+    "u1 - u2 >= 0.10",
+    "(u1-u2)/(i2-i1) >= 0.20",
+    "(u1-u2)/(i2-i1) <= 2.0",
+    "u1 - u2 <= 0.99",
+    "(u1-u2)/(i2-i1)*i1 <= 0.08*u1"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "u1": "1.48",
+    "i1": "0.200",
+    "u2": "1.24",
+    "i2": "0.800"
+   },
+   "vastaus": "0.40"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "u1": "1.40",
+    "i1": "0.100",
+    "u2": "1.00",
+    "i2": "0.600"
+   },
+   "vastaus": "0.80"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "u1": "9.00",
+    "i1": "0.200",
+    "u2": "8.40",
+    "i2": "0.600"
+   },
+   "vastaus": "1.5"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "u1": "8.90",
+    "i1": "0.250",
+    "u2": "8.20",
+    "i2": "0.750"
+   },
+   "vastaus": "1.4"
+  },
+  {
+   "variantti": "lahdejannite",
+   "syote": {
+    "u1": "1.48",
+    "i1": "0.200",
+    "u2": "1.24",
+    "i2": "0.800"
+   },
+   "vastaus": "1.56"
+  },
+  {
+   "variantti": "lahdejannite",
+   "syote": {
+    "u1": "1.40",
+    "i1": "0.100",
+    "u2": "1.00",
+    "i2": "0.600"
+   },
+   "vastaus": "1.48"
+  },
+  {
+   "variantti": "lahdejannite",
+   "syote": {
+    "u1": "9.00",
+    "i1": "0.200",
+    "u2": "8.40",
+    "i2": "0.600"
+   },
+   "vastaus": "9.30"
+  },
+  {
+   "variantti": "lahdejannite",
+   "syote": {
+    "u1": "8.90",
+    "i1": "0.250",
+    "u2": "8.20",
+    "i2": "0.750"
+   },
+   "vastaus": "9.25"
+  }
+ ]
+}

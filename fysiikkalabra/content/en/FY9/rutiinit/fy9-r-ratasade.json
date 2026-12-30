@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Radius of a charged particle's path",
+ "variantit": {
+  "kentta": {
+   "tilanne": {
+    "protoni": "A proton moves in a vacuum in a uniform magnetic field, perpendicular to the field. The field points into the plane of the picture, and the path of the particle is a circle. When the magnetic flux density is ${{b1}}\\,\\text{mT}$, the radius of the path is ${{r1}}\\,\\text{cm}$. The same particle is sent at the same speed into a field with a flux density of ${{b2}}\\,\\text{mT}$.",
+    "ioni": "A positive ion moves in a vacuum in a uniform magnetic field, perpendicular to the field. The field points into the plane of the picture, and the path of the particle is a circle. When the magnetic flux density is ${{b1}}\\,\\text{mT}$, the radius of the path is ${{r1}}\\,\\text{cm}$. The same particle is sent at the same speed into a field with a flux density of ${{b2}}\\,\\text{mT}$.",
+    "alfa": "An alpha particle moves in a vacuum in a uniform magnetic field, perpendicular to the field. The field points into the plane of the picture, and the path of the particle is a circle. When the magnetic flux density is ${{b1}}\\,\\text{mT}$, the radius of the path is ${{r1}}\\,\\text{cm}$. The same particle is sent at the same speed into a field with a flux density of ${{b2}}\\,\\text{mT}$."
+   },
+   "kysymys": "Calculate the radius of the new path in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r_1={{r1}}\\,\\text{cm}$, $B_1={{b1}}\\,\\text{mT}$, $B_2={{b2}}\\,\\text{mT}$. Asked: the new radius $r_2$.",
+    "**Principle.** The magnetic force $F_\\text{M}=QvB$ is perpendicular to the velocity, so it gives the particle its centripetal acceleration: $QvB=\\dfrac{mv^2}{r}$. Hence $r=\\dfrac{mv}{QB}$.",
+    "**Formula.** Mass, charge and speed stay the same, so the product $rB$ is constant: $r_2B_2=r_1B_1\\ \\Rightarrow\\ r_2=r_1\\dfrac{B_1}{B_2}$",
+    "**Conversions.** None needed: the units of the fields cancel, and the radius comes out in centimetres.",
+    "**Substitution.** $r_2={{r1}}\\,\\text{cm}\\cdot\\dfrac{ {{b1}}\\,\\text{mT} }{ {{b2}}\\,\\text{mT} }$",
+    "**Answer.** $r_2={{a}}\\,\\text{cm}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: a stronger field bends the path more, so the radius decreases when $B$ increases."
+   ],
+   "kuva_alt": "A positive particle at four points of a circular path. The magnetic field points into the plane of the picture, the velocity is tangent to the path and the force points to the centre."
+  },
+  "nopeus": {
+   "tilanne": {
+    "protoni": "A proton moves in a vacuum in a uniform magnetic field, perpendicular to the field. The field points into the plane of the picture, and the path of the particle is a circle. When the speed of the particle is ${{v1}}\\,\\text{km/s}$, the radius of the path is ${{r1}}\\,\\text{cm}$. The same particle is sent into the same field at the speed ${{v2}}\\,\\text{km/s}$.",
+    "ioni": "A positive ion moves in a vacuum in a uniform magnetic field, perpendicular to the field. The field points into the plane of the picture, and the path of the particle is a circle. When the speed of the particle is ${{v1}}\\,\\text{km/s}$, the radius of the path is ${{r1}}\\,\\text{cm}$. The same particle is sent into the same field at the speed ${{v2}}\\,\\text{km/s}$.",
+    "alfa": "An alpha particle moves in a vacuum in a uniform magnetic field, perpendicular to the field. The field points into the plane of the picture, and the path of the particle is a circle. When the speed of the particle is ${{v1}}\\,\\text{km/s}$, the radius of the path is ${{r1}}\\,\\text{cm}$. The same particle is sent into the same field at the speed ${{v2}}\\,\\text{km/s}$."
+   },
+   "kysymys": "Calculate the radius of the new path in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r_1={{r1}}\\,\\text{cm}$, $v_1={{v1}}\\,\\text{km/s}$, $v_2={{v2}}\\,\\text{km/s}$. Asked: the new radius $r_2$.",
+    "**Principle.** The magnetic force $F_\\text{M}=QvB$ is perpendicular to the velocity, so it gives the particle its centripetal acceleration: $QvB=\\dfrac{mv^2}{r}$. Hence $r=\\dfrac{mv}{QB}$.",
+    "**Formula.** Mass, charge and field stay the same, so the radius is directly proportional to the speed: $\\dfrac{r_2}{r_1}=\\dfrac{v_2}{v_1}\\ \\Rightarrow\\ r_2=r_1\\dfrac{v_2}{v_1}$",
+    "**Conversions.** None needed: the units of the speeds cancel, and the radius comes out in centimetres.",
+    "**Substitution.** $r_2={{r1}}\\,\\text{cm}\\cdot\\dfrac{ {{v2}}\\,\\text{km/s} }{ {{v1}}\\,\\text{km/s} }$",
+    "**Answer.** $r_2={{a}}\\,\\text{cm}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: a faster particle is harder to turn, so the radius grows when the speed grows."
+   ],
+   "kuva_alt": "A positive particle at four points of a circular path. The magnetic field points into the plane of the picture, the velocity is tangent to the path and the force points to the centre."
+  }
+ },
+ "virheet": {
+  "kentta-kaanteinen": "The ratio is the wrong way round. With the same particle and speed, the radius is inversely proportional to the flux density: $r=\\dfrac{mv}{QB}$.",
+  "kentta-ennallaan": "The radius does not stay the same. The field strength changes the magnetic force and so the radius: $r=\\dfrac{mv}{QB}$.",
+  "nopeus-kaanteinen": "The ratio is the wrong way round. The radius is directly proportional to the speed: $r=\\dfrac{mv}{QB}$.",
+  "nopeus-ennallaan": "The radius does not stay the same when the speed changes: $r=\\dfrac{mv}{QB}$."
+ }
+}

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d9bf88cc467f4846
+CONTENT-HASH: 587e332674934274
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta round 2: fy7-11-L1-05 Kaava first row split into two lines (&+ continuation); no maths, numbers or answers changed.
-- Derivation order (basic law, derived formula, Sijoitus) and the formula used in Sijoitus unchanged.
-- Layout-only change; layout checks green. Hash identical at start and end.
+- Delta: "Do not round intermediate results" is clear; 0.97° follows, and the tolerance also accepts 0.98°.
+- Three-decimal substitution chains recomputed for L3-01.
+- Red edge 42.2° for n = 1.332 is explained beside the value.
+- $\delta_\text{t}$ rename is consistent.
+- Language checked: en. Hash unchanged at start and end.

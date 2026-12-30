@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d4743ff8db0e733b
+CONTENT-HASH: 61641859034fa442
 
 ## Blocking
 - none
 
 ## Polish
-- L1-07 Kaava: the ratio row $e_2/e_1 = N_2/N_1$ is a clear step; no change needed. Earlier polish items (L3-03 'keskimäärin', L3-05 hint) still open, not blocking.
+- content/fi-easy/FY7/fy7-5/exercises/exercises.json:92 — "Kasvaako jännite, kun kierroksia on enemmän?" is a yes/no question that gives the direction away; write "Kasvaako vai pieneneekö jännite, kun kierroksia on enemmän?"
 
 ## Checked
-- Delta judged: the Kaava step now runs basic law, derived formula, symbolic simplification, then the final form; the substitution row still uses the last symbolic form. Matches the work queue 8g rule.
-- Chains are aligned blocks on the real files (the packet's diff shows them flattened); no step skipped, each row follows from the previous.
-- Split paragraphs in model answers and checks read in the same order; no sentence lost or reworded in a way that changes the physics.
-- Levels, counts, task wording and figures untouched; the earlier PASS holds.
-- Selkeä suomi unchanged and acceptable.
+- Delta: common-mistake feedback added to 11 numeric tasks (solutions.md wording is teacher-approved).
+- Each trigger value matches a realistic error: side length as area (42), one turn only (0.0075, 3.75), N forgotten (54, 18), inverted ratio (0.36), a single area (16, 64), voltage given as current (0.6), km/h unconverted (15.24), one flux instead of the reversal (100), rectangular pulse (0.12).
+- Each message names the error and points to the repair without stating the answer.
+- No trigger value falls within the accepted tolerance of its correct answer.

@@ -16,5 +16,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "The impulse–momentum principle is derived from $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-kiihtyvyys": "Acceleration $a = \\tfrac{\\Delta v}{\\Delta t}$ links force and change in velocity.",
+    "card:fy4-kuvaajan-pinta-ala": "Impulse is the signed area under the $(t, F)$ graph.",
+    "math:vektorit": "Momentum and impulse have a direction, shown by the sign."
+  }
 }

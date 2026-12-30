@@ -35,8 +35,8 @@ a["fy7-14-L2-06"] = 2 * 1.33 * 250 / 1.5            # one shift: constructive 2n
 a["fy7-14-L2-07"] = 540 / (4 * 1.38)                # R minimal at 540 nm in the table, k = 0: d = λ / (4n) = 97,83 nm
 # Level 3: reasoning, two ideas or an unfamiliar context
 a["fy7-14-L3-01"] = 2 * 589 / (2 * 1.33)            # second dark band below the black top (k = 2; black top k = 0, first band k = 1): 2nd = 2λ, d = λ / n = 442,9 nm
-a["fy7-14-L3-02"] = (1 - 0.013) ** 8 * 100          # 8 coated surfaces, each reflects 1,3 %: transmitted 90,06 %
-# check in its solution: 8 bare surfaces reflecting 4,258 % each (lesson-answers R-bare) pass (1 - 0.04258) ** 8 = 70,6 %
+a["fy7-14-L3-02"] = (1 - 0.043) ** 8 * 100          # 8 bare surfaces, each reflects 4,3 %: transmitted 70,36 % (losses added: 65,6 %)
+# check in its solution: 8 coated surfaces reflecting 1,3 % each pass (1 - 0.013) ** 8 = 90,06 %
 kk = (1.5 * 450 - 0.5 * 630) / (630 - 450)           # consecutive maxima (k + 1/2)·630 = (k + 3/2)·450 -> k = 2
 a["fy7-14-L3-03"] = (kk + 0.5) * 630 / (2 * 1.33)    # 2nd = 2,5 · 630 nm = 1575 nm, d = 592,1 nm
 

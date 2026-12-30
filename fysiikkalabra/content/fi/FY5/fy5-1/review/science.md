@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 641e3722fe15f3af
+CONTENT-HASH: 8f6304fbae49cbf9
 
 ## Blocking
 
 ## Polish
-- inquiry.json simulaatio.model — "Kaikki kulmat $0^\circ$–$180^\circ$ kiertävät mutteria aukeamissuuntaan" also covers $0^\circ$ and $180^\circ$, where $r = 0$ and nothing turns — write "Kulmat $0^\circ$–$180^\circ$ kiertävät mutteria vastapäivään tai eivät lainkaan (kulmilla $0^\circ$ ja $180^\circ$ $M = 0$)" or similar.
-- inquiry.json virhe, cos option feedback — "Lauseke $Fd\cos\alpha$ vastaisi voiman varren suuntaista komponenttia" sounds as if the expression were the component. Better: "$F\cos\alpha$ on voiman varren suuntainen komponentti, joka ei kierrä mutteria".
+- inquiry.json:36 (kertaus, feedback "60 N") — "Massa 60 kg kertoo aineen määrän" can be read as the quantity ainemäärä — e.g. "Massa on kappaleen ominaisuus, jonka yksikkö on kilogramma".
+- inquiry.json:180 (exp-1, solution, Järkevyys) — "Muiltakin riveiltä saadaan sama tulo" is exact only for d = 0,10–0,30 m; the 10 N slider steps give 31,5 Nm at 0,35 m (90 N) and 32 Nm at 0,40 m (80 N) — write "likimain sama tulo", as the conclusion's criterion already does ("noin 30 Nm").
+- inquiry.json:379 (check-1, feedback "5 cm") — "Nolla se on vain, kun vaikutussuora kulkee saranoiden kautta": a force parallel to the hinge axis also has zero moment about it; harmless here, as every option's force is perpendicular to the axis — drop "vain".
 
 ## Checked
-- One script recomputed every number (worked example 76,1 Nm < 80 Nm, 84 Nm at 90°; kertaus 588,6 N; virhe 20/10/17,3 Nm; siirto 135,3 Nm and its mistakes 176,6/113,5/270,5; check-2 1,9/7,6/−1,9; exit 20/25 Nm; exp-1 F = 30 Nm/d; exp-2 r and M at each angle). All agree with lesson-answers.py and the text.
-- Sim model: r = d sin α, M = F r, thresholds 30/60 Nm hidden. On the slider grids (F 10 N, d 0,05 m, α 15°) the smallest opening forces are 300/200/150/100 N, so exp-1's model answer holds. In exp-2 the rusty nut opens at 90° and 60° and stays shut at 45°, 30° and 150°, as the feedback and model answer say.
-- Experiments: exp-1 locks the nut and α = 90° and varies d; exp-2 locks the nut, F and d and varies α. simState gives F, d, alpha, r, M and tulos. Changing the nut clears the chart, so data from the two nuts is never mixed.
-- Sim directions: the force turns α counterclockwise from the handle, so 0 < α < 180° gives counterclockwise (opening) rotation. The moment arc and the opening animation are counterclockwise too. No rotational dynamics, so FY5 scope is respected.
-- Hero: pushing down on a handle that points left gives a counterclockwise moment, which loosens the nut. Exit ticket 3 (right end pushed down: clockwise, negative) is correct.
-- Figures: the door forces (F₃ has its line of action through the hinge), the arm r ⊥ line of action with r < d at α ≈ 60°, the sign figure, and the triangle where r is the side opposite α so r = d sin α. All are correct.
-- Definitions (momentti, voiman varsi, vaikutussuora, kiertoakseli) match the glossary. Nm is kept apart from J. "Levossa, kiinteä akseli, kokonaismomentti ≠ 0 → alkaa kiertyä" states its conditions.
-- The worked example solves symbolically first (M = Fr → M = Fd sin α). It rounds to 2 sig. figs because of 0,35 m, and the check at 90° is a real check.
-- Predictions: exactly one correct option in each. Every distractor's feedback gives the right mechanism (the parallel component's line of action passes through the axis; the locked door still has a moment).
-- The explain criteria and model answers match the theory and the sim's model values.
+- Definitions: moment, arm, line of action, sign rule and ΣM agree in theory, summary, goals, feedback, sim boxes and exit ticket.
+- All numbers recomputed with my own formulas; lesson-answers.py agrees on every one compared.
+- Worked example: 76,1 Nm < 80 Nm, perpendicular 84 Nm; symbolic first, rounding justified.
+- Transfer 135,3 Nm (mistakes 176,6; 113,5; 270,5) and check 2 1,9 Nm (7,6; −1,9) right.
+- Simulation run in the browser, tight nut: opens at 300, 200, 150, 120, 100 N for d = 0,10–0,30 m, and stays shut 10 N below each.
+- Rusty nut, 200 N at 0,40 m: M = 0, 40, 56,6, 69,3, 80, 40, 0 Nm at 0, 30, 45, 60, 90, 150, 180°; opens only at 60° and 90°.
+- Experiments isolate d and α; experiment 1 hides M in the readout; the model box states the limits (axis fixed, wrench's weight ignored, turning is only a picture).
+- Sim picture at 150°: arm perpendicular to the line of action, push drawn towards the grip, moment counterclockwise.
+- Figures: hero turns the nut counterclockwise (opening), F3 passes through the hinge, arm, angle and sign figures right.
+- Choice items: exactly one right option each; the distractors are wrong and their feedback is right, apart from the wording under Polish.

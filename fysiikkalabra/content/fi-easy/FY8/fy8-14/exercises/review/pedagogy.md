@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6cc9799097272169
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 3ffb6533c2f17e18 base 64d4935
+CONTENT-HASH: f9f59f5d3e436539
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-
-- Delta (work queue 8g): only the Kaava step of the model solutions changed; numbers, answers and tolerances are untouched.
-- Each Kaava now starts from the basic law (or the stated starting equation) and moves to the derived formula in symbols; the step is followable by a student who could not solve the task.
-- Symbolic simplification ends before the Sijoitus step; the Sijoitus rows use the last symbolic form.
-- Spot-checked the derived chains on disk (aligned blocks, one equation per row, each row following from the previous): no algebra or sign error found.
-- The remaining solution parts (Annettu, Kysytty, Periaate, Muunnokset, Vastaus, Järkevyys) and exercise levels are unchanged and still pass.
-- Hash matches the packet at start and end.
+- Delta, L2-08 and L2-09: the wider tolerances (±0,18 cm; ±16 min) fit the stated reading precision of the graphs and do not admit a listed mistake value.
+- Delta, mammography count-rate solution: the recalculated intermediate values lead to the same 12,11 mm.
+- Delta, FDG answer: two significant figures, justified by the reading precision, can be followed.
+- Hash identical at start and end.

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6cc8cc119510fdc1
+CONTENT-HASH: 3630c8b4c405c6b3
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md 4-19 — askeleen otsikko "Kuvaajan lukeminen" koskee taulukkoa; "Taulukon lukeminen".
-- [Minor] 4-19 expand button touches the end of the first text line (shared card, as before).
+- [Minor] exercises/solutions.md:283 — "on MAFY-taulukosta (...); tehtävässä käytetään tätä MAFY-arvoa" now says the same thing twice — delete the clause after the semicolon.
 
 ## Checked
-- Delta (solutions.md 4-19 Kysytty line): opened review/shots/fy2-4-open-exercises-L3-1280-1.png of the lesson folder. The new wording "perustelu pumppujen saamilla hyötyenergioilla kilojouleina" matches the task text; fluent, glossary terms intact.
-- Layout survived: table fits the card, KaTeX intact, units upright with thin spaces, no clipping.
+- Own 390 px element captures of the built preview page, every solution open, no KaTeX errors, width 390: tasks 4-1, 4-7, 4-9, 4-14, 4-18, 4-22 (changed wording and rounding reasons).
+- The new mistake feedbacks in exercises.json are hidden until that value is typed; language judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

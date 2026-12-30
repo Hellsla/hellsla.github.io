@@ -101,7 +101,7 @@ fy6-8	402	= 0{,}3586\,\Omega	= 0.3586\,\Omega
 fy6-8	402	I_\text{k} = \frac{E}{R_\text{s}}	I_\text{k} = \frac{E}{R_\text{s}}					
 fy6-8	402	= \frac{1{,}58\,\text{V}}{0{,}3586\,\Omega} = 4{,}406\,\text{A}	= \frac{1.58\,\text{V}}{0.3586\,\Omega} = 4.406\,\text{A}					
 fy6-9	152	Q = I t	Q = I t					
-fy6-9	158	W = U Q	W = U Q	sähkökentän tekemä työ	work done by an electric field	MAFY	Sähköstatiikan kaavoja	MAFY: W = QU; tunnin merkintä W = UQ (akkuun varastoituva energia)
+fy6-9	158	W = U Q	W = U Q	akun energia	battery energy			tunnin nimi (B 624 kohta 39); MAFY: sähkökentän tekemä työ W = QU
 fy6-9	207	I = \frac{U_\text{lat} - E}{R + R_\text{s}}	I = \frac{U_\text{ch} - E}{R + R_\text{s}}					
 fy6-9	213	U = E + R_\text{s} I	U = E + R_\text{s} I					
 fy6-9	278	\eta = \frac{W_\text{akku}}{W_\text{lat}}	\eta = \frac{W_\text{batt}}{W_\text{ch}}	hyötysuhde	efficiency	MAFY	Mekaniikan kaavoja	MAFY: η = W_a/W_o = P_a/P_o; tunnin merkintä W_akku/W_lat

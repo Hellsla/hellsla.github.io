@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Jännitteen antama energia",
+ "variantit": {
+  "ioni": {
+   "tilanne": {
+    "alfa": "Alfahiukkanen (varaus $2e$) kiihdytetään levosta jännitteellä ${{U}}\\,\\text{kV}$.",
+    "ioni": "Ioni, jonka varaus on $3e$, kiihdytetään levosta jännitteellä ${{U}}\\,\\text{kV}$."
+   },
+   "kysymys": "Kuinka suuren liike-energian se saa kiloelektronivoltteina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{kV}$ ja varaus $q={{q}}e$. Kysytty: liike-energia.",
+    "**Periaate.** Sähkökentän tekemä työ muuttuu hiukkasen liike-energiaksi.",
+    "**Kaava.** $\\Delta E=qU$",
+    "**Muunnos.** $1\\,\\text{keV}$ on energia, jonka varaus $e$ saa jännitteestä $1\\,\\text{kV}$.",
+    "**Sijoitus.** $\\Delta E={{q}}e\\cdot {{U}}\\,\\text{kV}$",
+    "**Vastaus.** $\\Delta E={{a}}\\,\\text{keV}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Energia on verrannollinen sekä varaukseen että jännitteeseen."
+   ],
+   "kuva_alt": "Piirros: kaksi vastakkaisesti varattua levyä, niiden välissä kenttäviivat ja positiivinen hiukkanen."
+  },
+  "pallo": {
+   "tilanne": "Pieni pallo, jonka varaus on $+{{Q}}\\,\\text{nC}$, siirtyy levyltä toiselle, kun levyjen jännite on ${{U}}\\,\\text{kV}$.",
+   "kysymys": "Kuinka suuren työn sähkökenttä tekee palloon? Vastaa mikrojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $q={{Q}}\\,\\text{nC}$ ja $U={{U}}\\,\\text{kV}$. Kysytty: työ $W$.",
+    "**Periaate.** Sähkökentän tekemä työ on varauksen ja jännitteen tulo.",
+    "**Kaava.** $W=qU$",
+    "**Muunnos.** $1\\,\\text{nC}\\cdot 1\\,\\text{kV}=10^{-9}\\,\\text{C}\\cdot 10^{3}\\,\\text{V}=1\\,\\mu\\text{J}$",
+    "**Sijoitus.** $W={{Q}}\\,\\text{nC}\\cdot {{U}}\\,\\text{kV}$",
+    "**Vastaus.** $W={{a}}\\,\\mu\\text{J}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Pieni varaus antaa pienen työn, vaikka jännite on suuri."
+   ],
+   "kuva_alt": "Piirros: kaksi vastakkaisesti varattua levyä, niiden välissä kenttäviivat ja positiivinen hiukkanen."
+  }
+ },
+ "virheet": {
+  "ioni-yksi-e": "Hiukkasen varaus on useita alkeisvarauksia, ei yksi.",
+  "ioni-kv": "Tämä on elektronivoltteina. Kysytään kiloelektronivoltteja.",
+  "pallo-jako": "Varaus on jaettu jännitteellä. Työ on $W=qU$."
+ }
+}

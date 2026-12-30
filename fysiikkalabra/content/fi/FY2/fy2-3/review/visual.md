@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bdade215d89493f1
+CONTENT-HASH: 44a2afa608776b3b
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: diff adds pysahdy blocks only; checked the rendered block style in fy2-2 theory-1280-2 (maths, units, openable Vastaus fine) and fig-row-1280 for fy2-5 and fy2-8; the other lessons' own captures not individually opened, no literal markup in their block sources.
+- Delta: fy2-3-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

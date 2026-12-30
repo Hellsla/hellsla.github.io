@@ -141,13 +141,13 @@ We assume that each atom receives energy from one collision while in the ground 
 **Formula:** excitation energy $E_n - E_1 = 13.6\,\text{eV} - \dfrac{13.6\,\text{eV}}{n^2}$; a level can be reached if $E_n - E_1 \leq 12.5\,\text{eV}$
 **Conversions:** Not needed, because all energies are in electron volts.
 **Substitution:** $E_2 - E_1 = 13.6\,\text{eV} - 3.40\,\text{eV} = 10.2\,\text{eV}$, $E_3 - E_1 = 13.6\,\text{eV} - 1.511\,\text{eV} = 12.09\,\text{eV}$ and $E_4 - E_1 = 13.6\,\text{eV} - 0.850\,\text{eV} = 12.75\,\text{eV}$. Levels $2$ and $3$ can be reached, level $4$ cannot, because $12.75\,\text{eV} > 12.5\,\text{eV}$. The possible transitions are $3 \to 1$, $3 \to 2$ and $2 \to 1$.
-**Answer:** $3$ different wavelengths: $3 \to 1$ ($102\,\text{nm}$), $2 \to 1$ ($122\,\text{nm}$) and $3 \to 2$ ($656\,\text{nm}$).
+**Answer:** $3$ different wavelengths: $3 \to 1$ ($103\,\text{nm}$), $2 \to 1$ ($122\,\text{nm}$) and $3 \to 2$ ($656\,\text{nm}$).
 **Reasonableness:** The gas would glow in visible light only red, because only the transition $3 \to 2$ ends on level $2$; the other two are ultraviolet. If the energy of the electrons were at least $12.75\,\text{eV}$, level $4$ and the cyan line would also come in.
 
 ## fy8-3-L3-02
 **Given:** energy levels of the helium ion $E_n = -\tfrac{54.4\,\text{eV}}{n^2}$, transition from level $n = 4$ to level $n = 3$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Asked:** the wavelength $\lambda$ of the line in nanometres
-**Principle:** The ion has one electron, so its energy is quantised in the same way as in hydrogen, only the energies are greater. Energy is conserved: the energy of the photon is the difference between the levels.
+**Principle:** The ion has one electron, so its energy is quantised in the same way as in hydrogen, but the absolute values of the energies are four times as large. Energy is conserved: the energy of the photon is the difference between the levels.
 **Formula:** $$\begin{aligned} hf &= E_4 - E_3 \\ c &= f\lambda \\ \frac{hc}{\lambda} &= E_4 - E_3 \\ \lambda &= \frac{hc}{E_4 - E_3} \end{aligned}$$
 **Conversions:** The energy difference is converted to joules by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$, and finally $1\,\text{m} = 10^{9}\,\text{nm}$.
 **Substitution:** The product $$
@@ -260,7 +260,7 @@ $$, photon $413\,\text{nm}$: $3.00\,\text{eV}$, photon $500\,\text{nm}$: $2.48\,
 **Asked:** a) the student's error, b) the energy $hf$ of the photon in electron volts
 **Principle:** The student's error is twofold. The claim about the size of the orbit may be true in the Bohr model, where the radius grows as $n^2$, but the energy of the photon does not depend on the size of the orbit but on the difference between the energies of the levels, $hf = E_\text{u} - E_\text{l}$.
 
-In addition, the energy of a level does not grow as $n^2$ but decreases: $E_n = -\tfrac{13.6\,\text{eV}}{n^2}$ approaches zero as $n$ grows. The student's result $340\,\text{eV}$ would be greater than the ionisation energy of the atom, $13.6\,\text{eV}$, which is impossible for a transition from a bound level.
+In addition, the absolute value of the energy of a level does not grow as $n^2$ but decreases: $E_n = -\tfrac{13.6\,\text{eV}}{n^2}$ is negative and rises towards zero as $n$ grows. The student's result $340\,\text{eV}$ would be greater than the ionisation energy of the atom, $13.6\,\text{eV}$, which is impossible for a transition from a bound level.
 **Formula:** $hf = E_5 - E_1$
 **Conversions:** Not needed, because the energies and the answer are in electron volts.
 **Substitution:** $hf = -\dfrac{13.6\,\text{eV}}{25} - \left(-13.6\,\text{eV}\right) = -0.544\,\text{eV} + 13.6\,\text{eV} = 13.056\,\text{eV}$
@@ -354,7 +354,7 @@ Ionisation from state $m$ requires the energy $0 - E_m$, and the energy of the p
 - Final level $m = 3$: $E_\text{u} = -1.5111\,\text{eV} + 0.6610\,\text{eV} = -0.8501\,\text{eV}$, $n_\text{u} = 4.00$, then $n_\text{u} = 5.00$ and $n_\text{u} = 6.00$. The lines are the transitions $4 \to 3$, $5 \to 3$ and $6 \to 3$.
 
 Ionisation from state $3$ requires $1.5111\,\text{eV} = 1.5111 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 2.4209 \cdot 10^{-19}\,\text{J}$ and $f_\text{ion} = \dfrac{2.4209 \cdot 10^{-19}\,\text{J}}{6.626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 3.653 \cdot 10^{14}\,\text{Hz} = 365.3\,\text{THz}$
-**Answer:** $365\,\text{THz}$, that is $3.65 \cdot 10^{14}\,\text{Hz}$, three significant figures, as in the value $13.6\,\text{eV}$; the uncertainty of the wavelengths, $\pm 1\,\text{nm}$, is less than $0.1\,\%$. The limit corresponds to the wavelength $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, which is near infrared.
+**Answer:** $366\,\text{THz}$, that is $3.66 \cdot 10^{14}\,\text{Hz}$. The question is the smallest sufficient frequency, so $365.3\,\text{THz}$ is rounded up: $365\,\text{THz}$ would not yet be enough. Three significant figures, as in the value $13.6\,\text{eV}$; the uncertainty of the wavelengths, $\pm 1\,\text{nm}$, is less than $0.1\,\%$. The limit corresponds to the wavelength $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, which is near infrared.
 **Reasonableness:** The threshold wavelength $821\,\text{nm}$ is shorter than any of the observed lines ($1094$–$1876\,\text{nm}$), as it should be for a series: the shortest possible wavelength of a series corresponds to a transition from an infinitely high level.
 
 The line $4 \to 3$ is the longest of the series and has the smallest energy, $0.661\,\text{eV}$, so this also agrees.

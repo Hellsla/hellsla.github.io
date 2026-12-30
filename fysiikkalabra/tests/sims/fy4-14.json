@@ -107,5 +107,12 @@
     "expected": 1,
     "tol": 0,
     "note": "changing a control resets the jump and clears the recorded values"
+  },
+  {
+    "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.m.input.value='80'; a.asento.input.value='vatsa'; a.varjo.input.value='auki'; for (const k of ['m', 'asento', 'varjo']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); }  const s=document.querySelectorAll('#sim-root select')[3]; s.value='10'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.t>18) s.value='1'; if (S.a< -35 || S.done) { document.querySelector('#sim-root button').click(); requestAnimationFrame(()=>requestAnimationFrame(res)); } else requestAnimationFrame(f); }; f(); }); })()",
+    "expr": "(() => { const S=window.simState; return Math.abs(S.aArrow-Math.abs(S.a))<1e-9 ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "the acceleration arrow of the opening parachute is not cut: its length stays proportional"
   }
 ]

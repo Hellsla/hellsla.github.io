@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 4eb3f017e13b48cd
+CONTENT-HASH: d44a29ecac8ed927
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi-easy/FY6/fy6-3/exercises/solutions.md:211 — the new reason for two figures is one long sentence for an S2 reader — "Kasvu lasketaan kahden mitatun resistanssin erotuksesta. Erotuksessa mittausepävarmuuden osuus on suurempi kuin yksittäisessä resistanssissa. Siksi vastaus annetaan kahdella merkitsevällä numerolla."
 
 ## Checked
-- Diff is punctuation only ("Vastaus. Perustelu:"); numbers and reasoning unchanged.
-- Same numbers as the fi set; short sentences kept in Järkevyys; wrong-choice feedbacks still recompute R correctly.
+- Delta: the new justification (uncertainty weighs more in a difference) is sound and replaces the unclear earlier wording.
+- Diff and previous report only; no captures opened.

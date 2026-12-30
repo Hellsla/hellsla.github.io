@@ -3,7 +3,7 @@ FY7 light chapters (course brief): rays #e64980, normals dashed grey; glass #eef
 import math
 from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, SAND,
                     SAND_DARK, GRAIN, HEAT_LIGHT, HEAT, COLD, COLD_LIGHT, ALUMINIUM, METAL_EDGE, IRON, ICE, GOOD,
-                    GOOD_LIGHT, PAPER, n)
+                    GOOD_LIGHT, PAPER, HOT, n)
 import herolib as H
 
 RAY = "#e64980"          # light rays in FY7 (chapters 10–13)
@@ -313,13 +313,197 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "water": water_rays, "fibre": fibre, "diamond": diamond, "graph": critical_graph, "scene": scene,
-           "graph-curve": critical_curve}
+
+# --- Kuvavaihtoehdot (työjono 61.7) ---
+# Ennuste 2 (ennuste-kuori): the same glass-fibre core (n1 = 1,48) twice, with air (n2 = 1,00) and with cladding glass
+# (n2 = 1,46) around it. A ray hits the end face at 30° to the axis and goes on in the core at 19,75° to the axis
+# (sin r = sin 30° / 1,48), so it meets the wall at 70,25°. In a panel the ray either stays (a zigzag by total
+# reflection) or leaks at its first wall hit (no reflected ray): the option's claim, drawn. The cladding leak is
+# bent by Snell (n1 sin 70,25° = n2 sin r: r = 72,5° from the normal); the air leak has no Snell angle (sin r > 1),
+# so it is drawn schematically away from the normal, as the option claims.
+def _fibre_panel(f, y0, label, leaks, clad):
+    H_, W, xe, xr = 140, 56, 70, 392
+    yc = y0 + 70; wt, wb = yc - W / 2, yc + W / 2
+    f.rect(8, y0, 384, H_, WHITE, RULE, 2)
+    if clad:
+        f.rect(xe, wb, xr - xe - 1, y0 + H_ - wb - 1, RULE_LIGHT)
+        f.rect(xe, y0 + 1, xr - xe - 1, wt - y0 - 1, RULE_LIGHT)
+    f.rect(xe, wt, xr - xe - 1, W, CORE)
+    f.line(xe, wt, xr - 1, wt, INK, 2.5); f.line(xe, wb, xr - 1, wb, INK, 2.5); f.line(xe, wt, xe, wb, INK, 2.5)
+    f.tex(xr - 4, y0 + 17, label, "end")
+    r = math.asin(math.sin(math.radians(30)) / 1.48)              # 19,75° to the axis in the core
+    slope = math.tan(r)
+    ray(f, [(xe - 52, yc - 30), (xe, yc)], arrow_at=0)
+    x1 = xe + (W / 2) / slope                                      # first hit, on the lower wall
+    pts = [(xe, yc), (x1, wb)]
+    if leaks:
+        a = math.radians(72.5 if clad else 80.0)                  # from the wall's normal (vertical)
+        dy = y0 + H_ - wb - 2
+        pts.append((x1 + dy * math.tan(a), wb + dy))
+    else:
+        x2 = x1 + W / slope; pts.append((x2, wt))
+        pts.append((xr - 2, wt + (xr - 2 - x2) * slope))
+    ray(f, pts, arrow_at=[0, 1] if not leaks else [0, 1])
+
+
+def _opt_kuori(fid, label, air_leaks, clad_leaks):
+    f = Fig(fid, 340, label, width=400, size=26)
+    _fibre_panel(f, 8, r"n_2 = 1{,}00\ (\text{ilma})", air_leaks, False)
+    _fibre_panel(f, 188, r"n_2 = 1{,}46\ (\text{kuorilasi})", clad_leaks, True)
+    return f.svg()
+
+
+_KUORI = "Kuva: sama lasikuidun ydin kahdesti, ylhäällä ilmassa ja alhaalla kuorilasin ympäröimänä. Valonsäde tulee kuitua kohti 30 asteen kulmassa akseliin nähden ja menee ytimeen. Vaihtoehto: "
+
+
+def opt_kuori_air():
+    return _opt_kuori("fy712-opt-air", _KUORI + "ilmassa säde heijastuu seinästä ja pysyy ytimessä, kuorilasin ympäröimänä säde menee ensimmäisessä osumakohdassa seinän läpi ulos.", False, True)
+
+
+def opt_kuori_clad():
+    return _opt_kuori("fy712-opt-clad", _KUORI + "ilmassa säde menee ensimmäisessä osumakohdassa seinän läpi ulos, kuorilasin ympäröimänä säde heijastuu seinästä ja pysyy ytimessä.", True, False)
+
+
+def opt_kuori_both():
+    return _opt_kuori("fy712-opt-both", _KUORI + "molemmissa säde heijastuu seinistä ja pysyy ytimessä.", False, False)
+
+
+def opt_kuori_none():
+    return _opt_kuori("fy712-opt-none", _KUORI + "molemmissa säde menee ensimmäisessä osumakohdassa seinän läpi ulos.", True, True)
+
+
+# Bank task fy7-12-L2-08: a laser at the bottom of an aquarium hits the surface from below at 40,0° to the surface,
+# 50,0° to the normal (critical angle 48,8°). Same base in every option (water below, air above, dashed normal, the
+# blue incident ray); the options differ only in the outcome rays drawn: reflected 50,0° from the normal, refracted
+# into the air at about 75° (schematic, thinner), along the surface (90°).
+def _pick_vesi(fid, label, refl, refr, along=False):
+    f = Fig(fid, 300, label, width=400, size=26)
+    ys, hx, L = 150, 200, 120
+    f.rect(8, ys, 384, 142, WATER_LIGHT)
+    f.line(8, ys, 392, ys, INK, 2.5)
+    f.line(hx, 40, hx, 270, MUTED, 1.5, "6 5")
+    f.tex(20, 28, r"\text{ilma}", "start"); f.tex(20, 276, r"\text{vesi}", "start")
+    s, c = math.sin(math.radians(50)), math.cos(math.radians(50))
+    f.line(hx - L * s, ys + L * c, hx, ys, COLD, 4)
+    f.path(f"M{n(hx)},{n(ys)} L{n(hx - 14 * s - 6 * c)},{n(ys + 14 * c - 6 * s)} L{n(hx - 14 * s + 6 * c)},{n(ys + 14 * c + 6 * s)} Z", COLD)
+    ax_ = (hx - L * s * 0.5, ys + L * c * 0.5)
+    if refl:
+        ray(f, [(hx, ys), (hx + L * s, ys + L * c)], w=4, arrow_at=0)
+    if refr:
+        a = math.radians(75)
+        ray(f, [(hx, ys), (hx + L * math.sin(a), ys - L * math.cos(a))], w=2.5, arrow_at=0)
+    if along:
+        ray(f, [(hx, ys), (hx + L, ys)], w=4, arrow_at=0)
+    return f.svg()
+
+
+_VESI = "Kuva: akvaarion vedenpinta ja pinnan normaali katkoviivana; ilma on pinnan yläpuolella ja vesi alapuolella. Sininen säde tulee alhaalta vasemmalta pintaan 50 asteen kulmassa normaaliin nähden. Vaihtoehto: "
+
+
+def pick_vesi_part():
+    return _pick_vesi("fy712-pick-part", _VESI + "pinnasta lähtee sekä heijastunut säde veteen että taittunut säde ilmaan.", True, True)
+
+
+def pick_vesi_all():
+    return _pick_vesi("fy712-pick-all", _VESI + "pinnasta lähtee vain heijastunut säde takaisin veteen.", True, False)
+
+
+def pick_vesi_refr():
+    return _pick_vesi("fy712-pick-refr", _VESI + "pinnasta lähtee vain taittunut säde ilmaan, heijastunutta sädettä ei ole.", False, True)
+
+
+def pick_vesi_along():
+    return _pick_vesi("fy712-pick-along", _VESI + "pinnasta lähtee vain yksi säde pitkin vedenpintaa.", False, False, True)
+
+
+# --- teoriakuvat (docs/audits/2026-12-23-teoriakuvat/FY7) ---
+def head(f, x, y, ang, color, s=12):
+    """Nuolenpää kulmaan ang (asteina, 0 = oikealle, 90 = ylös)."""
+    a = math.radians(ang); u = (math.cos(a), -math.sin(a)); p = (-u[1], u[0])
+    tip = (x + u[0] * s, y + u[1] * s)
+    b1 = (x - u[0] * s + p[0] * s * .8, y - u[1] * s + p[1] * s * .8)
+    b2 = (x - u[0] * s - p[0] * s * .8, y - u[1] * s - p[1] * s * .8)
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in (tip, b1, b2)) + " Z", color)
+
+
+ANGLE = "#7048e8"        # the angle of incidence in the bend
+
+
+def kuitu():
+    """fy7-12-L3-05: sinα = (R − a)/(R + a). Kuvassa ydin on suurennettu (R = 6a), joten kulma on kaaviomainen."""
+    a, R = 34.0, 6 * 34.0
+    Ro, Ri, cl = R + a, R - a, 14
+    O = (230.0, 390.0)
+    f = Fig("fy712-kuitu", 470, "Periaatekuva, ei mittakaavassa: ydin on suurennettu. Suora optinen kuitu tulee vasemmalta ja "
+            "kääntyy alaspäin ympyränkaarena, jonka keskipiste on O ja akselin säde R; ytimen säde on a. Sisäreunaa pitkin "
+            "akselin suuntaisesti tuleva säde jatkaa mutkan alussa suoraan ja osuu ulkoreunaan pisteessä P. Keskipisteestä "
+            "O säteen alkukohtaan T piirretty jana R − a on kohtisuorassa sädettä vastaan, ja jana OP on R + a. Kulma α "
+            "pisteessä P säteen ja janan PO välissä on tulokulma.")
+
+    def pt(r, deg): t = math.radians(deg); return (O[0] + r * math.sin(t), O[1] - r * math.cos(t))
+
+    def band(r_out, r_in, fill, stroke=None):
+        d = (f"M20,{n(O[1] - r_out)} L{n(O[0])},{n(O[1] - r_out)} A{n(r_out)},{n(r_out)} 0 0 1 {n(O[0] + r_out)},{n(O[1])} "
+             f"L{n(O[0] + r_in)},{n(O[1])} A{n(r_in)},{n(r_in)} 0 0 0 {n(O[0])},{n(O[1] - r_in)} L20,{n(O[1] - r_in)} Z")
+        f.path(d, fill, stroke, 2)
+
+    band(Ro + cl, Ri - cl, "#d9dde2", IRON)
+    band(Ro, Ri, "#e3f1fc", COLD)
+    T = (O[0], O[1] - Ri - 2)
+    px = math.sqrt(Ro ** 2 - (Ri + 2) ** 2)
+    P = (O[0] + px, T[1])
+    nrm = ((P[0] - O[0]) / Ro, (P[1] - O[1]) / Ro)
+    d = (1.0, 0.0); dn = d[0] * nrm[0] + d[1] * nrm[1]
+    r2 = (d[0] - 2 * dn * nrm[0], d[1] - 2 * dn * nrm[1])
+    Q = (P[0] + r2[0] * 62, P[1] + r2[1] * 62)
+    assert Ri <= math.dist(Q, O) <= Ro + 1e-6, "heijastunut säde pysyy ytimessä"
+    # kolmio O T P
+    f.line(O[0], O[1], T[0], T[1], INK, 2.5, "8 5")
+    f.line(O[0], O[1], P[0], P[1], INK, 2.5, "8 5")
+    f.line(24, T[1], P[0], P[1], HOT, 4)
+    head(f, 120, T[1], 0, HOT, 13)
+    f.line(P[0], P[1], Q[0], Q[1], HOT, 4)
+    head(f, P[0] + r2[0] * 40, P[1] + r2[1] * 40, math.degrees(math.atan2(-r2[1], r2[0])), HOT, 12)
+    f.path(f"M{n(T[0])},{n(T[1] + 20)} L{n(T[0] + 20)},{n(T[1] + 20)} L{n(T[0] + 20)},{n(T[1])}", "none", INK, 2.5)
+    a0 = 180.0; a1 = math.degrees(math.atan2(-(O[1] - P[1]), -(P[0] - O[0])))     # P:stä T:hen ja O:hon (näytön kulmat)
+    r = 46
+    u1 = (-1.0, 0.0); u2 = (-nrm[0], -nrm[1])
+    s = (P[0] + u1[0] * r, P[1] + u1[1] * r); e = (P[0] + u2[0] * r, P[1] + u2[1] * r)
+    f.path(f"M{n(s[0])},{n(s[1])} A{r},{r} 0 0 0 {n(e[0])},{n(e[1])}", "none", ANGLE, 3)
+    mid = (u1[0] + u2[0], u1[1] + u2[1]); L = math.hypot(*mid)
+    f.tex(P[0] + mid[0] / L * 66, P[1] + mid[1] / L * 66, r"\alpha", "middle", ANGLE)
+    for p in (O, T, P): f.circle(p[0], p[1], 5, INK)
+    f.tex(O[0] - 14, O[1] + 4, "O", "end")
+    f.tex(T[0] - 12, T[1] - 22, "T", "end"); f.tex(P[0] + 12, P[1] - 16, "P", "start")
+    f.tex(T[0] - 12, (O[1] + T[1]) / 2 + 10, r"R - a", "end")
+    f.tex((O[0] + P[0]) / 2 - 12, (O[1] + P[1]) / 2 - 12, r"R + a", "end")
+    # ytimen halkaisija ja kuori
+    xa = 56
+    f.arrow(xa, O[1] - R, xa, O[1] - Ro, INK, 2.5, 11); f.arrow(xa, O[1] - R, xa, O[1] - Ri, INK, 2.5, 11)
+    f.tex(xa + 10, O[1] - R + 6, r"2a", "start", bg=True)
+    f.tex(24, O[1] - Ro - cl - 24, r"\text{ydin}\ n_1", "start", COLD)
+    f.tex(24, O[1] - Ri + cl + 24, r"\text{kuori}\ n_2", "start", IRON)
+    f.tex(590, 446, r"\text{ydin suurennettu, kulma ei mittakaavassa}", "end", MUTED)
+    return f.svg()
+
+
+FIGURES = {"opt-kuori-air": opt_kuori_air, "opt-kuori-clad": opt_kuori_clad, "opt-kuori-both": opt_kuori_both, "opt-kuori-none": opt_kuori_none, "pick-vesi-part": pick_vesi_part, "pick-vesi-all": pick_vesi_all, "pick-vesi-refr": pick_vesi_refr, "pick-vesi-along": pick_vesi_along, "hero": hero, "water": water_rays, "fibre": fibre, "diamond": diamond, "graph": critical_graph, "scene": scene,
+           "graph-curve": critical_curve,
+           "kuitu": kuitu}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-kuori-air": "safe: one option of ennuste-kuori (air: stays, cladding: leaks), no verdict",
+    "opt-kuori-clad": "safe: one option of ennuste-kuori (air: leaks, cladding: stays), no verdict",
+    "opt-kuori-both": "safe: one option of ennuste-kuori (both stay), no verdict",
+    "opt-kuori-none": "safe: one option of ennuste-kuori (both leak), no verdict",
+    "pick-vesi-part": "safe: one option of task fy7-12-L2-08 (part refracts, part reflects), no verdict",
+    "pick-vesi-all": "safe: one option of task fy7-12-L2-08 (all reflects back into the water), no verdict",
+    "pick-vesi-refr": "safe: one option of task fy7-12-L2-08 (all refracts, none reflects), no verdict",
+    "pick-vesi-along": "safe: one option of task fy7-12-L2-08 (runs along the surface), no verdict",
     "water": "reveals: below α_r light refracts out, at α_r it grazes the surface, above α_r it reflects totally (water 48,8°)",
     "fibre": "reveals: the ray stays in the core by total reflection at the core–cladding boundary (n1 > n2)",
     "diamond": "reveals: at 38° a diamond (α_r 24,4°) reflects totally and a glass stone (α_r 41,8°) leaks",
     "graph": "reveals: the critical angle against air for water 48,8°, glass 41,8°, diamond 24,4°",
     "graph-curve": "safe: the curve and a fine grid only, no marked points; REUSE of graph for reading α_r from n1 or n1 from α_r",
+    "kuitu": "reveals: in a bend sin α = (R − a) / (R + a) (task fy7-12-L3-05), solution only",
 }

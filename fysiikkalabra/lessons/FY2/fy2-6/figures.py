@@ -52,10 +52,10 @@ def hero():
 
 
 def plants():
-    f = Fig("fy26-pl", 366, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
+    f = Fig("fy26-pl", 376, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
             "akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. "
             "Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää "
-            "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, tummat nuolet sähköä, ja jokaisesta laitoksesta "
+            "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta "
             "lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa.")
     rows = [("vesi", "vesiturbiini", True), ("tuuli", "roottori", True), ("säteily", "aurinkopaneeli", False),
             ("uraani", "reaktori, turbiini", True), ("polttoaine", "kattila, turbiini", True)]
@@ -73,9 +73,9 @@ def plants():
         f.block_arrow(150, cy, 174, cy, MUTED, 12, 24, 14)
         f.rect(176, y, 236, bh, GLASS, INK, 2.5, 10)
         f.tex(294, cy, r"\text{" + dev + "}", "middle", size=24, w=228)
-        f.block_arrow(390, y + bh + 1, 390, y + bh + 19, HEAT, 8, 18, 10)
+        f.block_arrow(390, y + bh + 1, 390, y + bh + 14, HEAT, 8, 18, 8)
         if gen:
-            f.arrow(414, cy, 438, cy, INK, 3, 12)
+            f.line(413, cy, 440, cy, IRON, 8)          # the shaft: it turns, it carries no electricity yet
             f.circle(456, cy, 16, WHITE, INK, 2.5)
             f.tex(456, cy, "G", "middle", size=24, w=26)
             f.arrow(474, cy, 494, cy, INK, 3, 12)
@@ -83,7 +83,7 @@ def plants():
             f.arrow(414, cy, 494, cy, INK, 3, 12)
     yb = top + step * 4 + bh + 16
     f.tex(16, yb, r"G\text{: generaattori}", "start", size=24, w=200)
-    f.tex(380, yb, r"\text{lämpö}", "end", size=24, w=80)
+    f.tex(390, yb + 14, r"\text{lämpö ympäristöön}", "middle", size=24, w=260)
     return f.svg()
 
 
@@ -91,7 +91,7 @@ def fi_bars():
     f = Fig("fy26-fi", 330, "Vaakapylväskaavio Suomen sähköntuotannosta vuonna 2024 energialähteittäin teravattitunteina (Tilastokeskus), "
             "mittakaavassa: ydinvoima 31, tuulivoima 20,2, vesivoima 14,1, bioperäiset polttoaineet 9,5, fossiiliset polttoaineet ja "
             "turve 3,4 ja aurinkosähkö 0,9. Ydinvoiman pylväs on noin kaksi viidesosaa kokonaistuotannosta 79,9.")
-    f.tex(168, 20, r"E\ (\text{TWh})", "start", w=120)
+    f.tex(545, 316, r"E\ (\text{TWh})", "end", w=120)           # the quantity of the horizontal axis
     x0, per = 170, 10.5                 # 10 TWh = 105 units
     rows = [("ydinvoima", 31), ("tuulivoima", 20.2), ("vesivoima", 14.1), ("bioperäiset", 9.5), ("fossiiliset", 3.4), ("aurinko", 0.9)]
     for t in (10, 20, 30):
@@ -172,7 +172,7 @@ def _plant_frame(fid, label, name):
 
 
 def opt_wind():
-    f = _plant_frame("fy26-o-wind", "Vaihtoehto: tuulivoimala. Kaksi tuulivoimalaa, joiden roottorit pyörivät, vihreällä maalla.", "tuulivoimala")
+    f = _plant_frame("fy26-o-wind", "Vaihtoehto: tuulivoimala. Kaksi tuulivoimalaa, joiden roottorit pyörivät.", "tuulivoimala")
     H.wind_turbine(f, 220, 232, 150, 0.5, 1.35)
     H.wind_turbine(f, 410, 232, 120, 1.7, 1.1)
     return f.svg()
@@ -186,20 +186,25 @@ def opt_hydro():
     f.rect(376, 172, 110, 60, SAND_LIGHT, INK, 3)
     f.path("M366,172 L431,138 L496,172 Z", IRON, INK, 3)
     f.rect(408, 194, 46, 38, GLASS, INK, 2)
-    f.path("M338,186 H376", stroke=WATER, w=8)
+    f.path("M280,186 H376", stroke=WATER, w=8)
     f.path("M486,222 q16,-6 32,0 t32,0", stroke=WATER, w=3)
     return f.svg()
 
 
 def opt_nuclear():
-    f = _plant_frame("fy26-o-nuclear", "Vaihtoehto: ydinvoimala. Vasemmalla jäähdytystorni, josta nousee vesihöyryä, ja oikealla reaktorirakennus kupolikattoineen.", "ydinvoimala")
-    f.path("M110,232 Q146,160 132,92 H232 Q218,160 254,232 Z", WHITE, INK, 3)
-    for cx, cy, r in ((182, 74, 24), (214, 50, 28), (252, 34, 24)):
-        f.circle(cx, cy, r, WHITE, MUTED, 2)
-    f.rect(300, 150, 150, 82, ALUMINIUM, INK, 3)
-    f.path("M312,150 V132 Q375,76 438,132 V150 Z", WHITE, INK, 3)
-    f.rect(450, 176, 80, 56, SAND_LIGHT, INK, 3)
-    f.line(468, 176, 468, 156, INK, 3); f.line(512, 176, 512, 156, INK, 3)
+    f = _plant_frame("fy26-o-nuclear", "Vaihtoehto: ydinvoimala meren rannalla. Pyöreä suojarakennus kupolikattoineen, sen vieressä turbiinirakennus ja kapea piippu.", "ydinvoimala")
+    f.rect(40, 214, 150, 18, WATER_LIGHT)                                              # the sea the plant is cooled with
+    f.path("M40,214 q12,-6 25,0 t25,0 t25,0 t25,0 t25,0 t25,0", stroke=WATER, w=3)
+    f.line(190, 204, 190, 232, INK, 3)                                                  # the shore
+    f.rect(428, 34, 14, 198, ALUMINIUM, INK, 3)                                        # the slim ventilation chimney
+    f.rect(428, 52, 14, 10, HOT_LIGHT, INK, 1.5)
+    f.rect(222, 116, 134, 116, ALUMINIUM, INK, 3)                                      # the round containment
+    f.path("M222,116 C222,62 356,62 356,116 Z", WHITE, INK, 3)
+    f.line(222, 134, 356, 134, INK, 2)
+    f.path("M246,118 V220", stroke=WHITE, w=8)
+    f.rect(356, 172, 170, 60, SAND_LIGHT, INK, 3)                                      # the turbine hall
+    f.rect(350, 162, 182, 10, IRON, INK, 3)
+    for k in range(5): f.rect(372 + k * 30, 188, 18, 20, GLASS, INK, 2)
     return f.svg()
 
 
@@ -211,7 +216,7 @@ def opt_fossil():
     for x in (400, 450):
         f.rect(x, 108, 24, 124, HOT_LIGHT, INK, 3)
         f.rect(x, 128, 24, 12, WHITE, INK, 1.5); f.rect(x, 166, 24, 12, WHITE, INK, 1.5)
-    H.smoke(f, 432, 108, 0.62, INK, 0.55)
+    for x in (412, 462): H.smoke(f, x, 96, 0.45, INK, 0.55)          # one plume from each chimney
     return f.svg()
 
 
@@ -225,8 +230,73 @@ def opt_solar():
         f.line(x + 41, 218, x + 41, 232, INK, 4)
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, INK, IRON, WATER_LIGHT, fi
 
-FIGURES = {"hero": hero, "plants": plants, "fi-bars": fi_bars, "unit-power": unit_power,
+
+P_NOM, P_AVE = 5.0, 1.5                                  # MW; 1,5 MW is given in the Pysähdy after the paragraph (1,6 would be the later example's answer)
+def _raw(t): return math.sin(7.3 * t + 1) + 0.7 * math.sin(17 * t + 2) + 0.5 * math.sin(31 * t) + 0.6 * math.sin(67 * t + 4)
+N = 240
+def series():
+    """An invented wind-turbine power series 0…5 MW whose mean is exactly 1,5 MW (bisection on the offset)."""
+    lo, hi = -5.0, 8.0
+    for _ in range(60):
+        off = (lo + hi) / 2
+        v = [min(P_NOM, max(0.0, off + 1.9 * _raw(i / (N - 1)))) for i in range(N)]
+        m = (sum(v) - (v[0] + v[-1]) / 2) / (N - 1)          # trapezium mean = area under the drawn line
+        lo, hi = (off, hi) if m < P_AVE else (lo, off)
+    return v, m
+V, MEAN = series()
+def wind():
+    f = _fl.Fig("d2-wind", 480, "Kaavakuva keksitystä tuulivoimalan vuodesta: teho ajan funktiona vaihtelee nollan ja "
+            "nimellistehon 5 MW (katkoviiva) välillä. Vaakaviiva näyttää keskitehon 1,5 MW. Keskitehon yläpuolelle "
+            "jäävät alueet (oranssi) ovat pinta-alaltaan yhtä suuret kuin alapuolelle jäävät aukot (sininen), joten "
+            "käyrän alle ja keskitehon viivan alle jää yhtä suuri pinta-ala, sama energia.")
+    ax = _fl.Axes(f, (80, 300), (520, 40), x=(0, 1), y=(0, 5), xticks=[], yticks=[1, 2, 3, 4, 5], xlabel="", ylabel=r"P\ (\text{MW})")
+    pts = [(i / (N - 1), v) for i, v in enumerate(V)]
+    fine = []                                            # split the segments where the curve crosses the mean
+    for (a, va), (b, vb) in zip(pts, pts[1:]):
+        fine.append((a, va))
+        if (va - P_AVE) * (vb - P_AVE) < 0: fine.append((a + (b - a) * (P_AVE - va) / (vb - va), P_AVE))
+    fine.append(pts[-1])
+    ax.area([(0, P_AVE)] + [(t, max(v, P_AVE)) for t, v in fine] + [(1, P_AVE)], HEAT, 0.55)
+    ax.area([(0, P_AVE)] + [(t, min(v, P_AVE)) for t, v in fine] + [(1, P_AVE)], COLD, 0.3)
+    ax.line(pts, INK, 2.5)
+    f.line(ax.x0, ax.Y(5), ax.x1, ax.Y(5), INK, 2.5, "10 7")
+    ax.line([(0, P_AVE), (1, P_AVE)], HOT, 4)
+    f.tex(300, 322, r"\text{aika (yksi vuosi), keksitty esimerkki} \rightarrow", "middle")
+    f.line(90, 364, 150, 364, INK, 2.5, "10 7"); f.tex(164, 364, r"\text{nimellisteho } 5\,\text{MW}", "start")
+    f.line(90, 400, 150, 400, HOT, 4); f.tex(164, 400, r"\text{keskiteho } 1{,}5\,\text{MW}", "start", HOT)
+    f.rect(90, 424, 26, 22, HEAT_LIGHT, HEAT, 2); f.tex(126, 436, r"\text{ylitykset}", "start")
+    f.rect(280, 424, 26, 22, COLD_LIGHT, COLD, 2); f.tex(316, 436, r"\text{vajeet}", "start")
+    f.tex(90, 466, r"\text{ylitykset ja vajeet: yhtä suuri ala}", "start", size=24)
+    return f.svg()
+KUL = [11.3, 11.9, 12.6, 13.1, 12.7, 11.4, 10.8]; YDIN = 4.3; TUULI = [6.4, 5.1, 2.2, 0.4, 1.1, 3.6, 5.8]
+KUL = [11.3, 11.9, 12.6, 13.1, 12.7, 11.4, 10.8]; YDIN = 4.3; TUULI = [6.4, 5.1, 2.2, 0.4, 1.1, 3.6, 5.8]
+KUL = [11.3, 11.9, 12.6, 13.1, 12.7, 11.4, 10.8]; YDIN = 4.3; TUULI = [6.4, 5.1, 2.2, 0.4, 1.1, 3.6, 5.8]
+MUU = [round(k - YDIN - t, 1) for k, t in zip(KUL, TUULI)]
+def week():
+    f = _fl.Fig("d2-week", 528, "Pinottu pylväskuva mittakaavassa: keksitty tammikuinen esimerkkiviikko, vuorokauden keskitehot gigawatteina. Jokaisen "
+            "päivän pylvään korkeus on kulutus, ja se jakautuu ydinvoimaan (4,3 GW joka päivä), tuulivoimaan ja muulla "
+            "tuotannolla katettavaan osaan. Muu tuotanto: ma 0,6, ti 2,5, ke 6,1, to 8,4, pe 7,3, la 3,5 ja su 0,7 GW. "
+            "Torstaina tuulta on vähän ja muun tuotannon osuus suurin.")
+    ax = _fl.Axes(f, (70, 390), (550, 60), x=(0, 7), y=(0, 14), xticks=[], yticks=[2, 4, 6, 8, 10, 12, 14],
+              xlabel="", ylabel=r"P\ (\text{GW})")
+    for i, day in enumerate(["ma", "ti", "ke", "to", "pe", "la", "su"]):
+        x = ax.X(i + 0.5) - 24
+        for lo, hi, col in ((0, YDIN, IRON), (YDIN, YDIN + TUULI[i], WATER_LIGHT), (YDIN + TUULI[i], KUL[i], HEAT_LIGHT)):
+            f.rect(x, ax.Y(hi), 48, ax.Y(lo) - ax.Y(hi), col, INK, 2)
+        f.tex(x + 24, ax.Y(KUL[i]) - 16, fi(MUU[i], 1), "middle", HOT, size=24)
+        f.tex(x + 24, 414, r"\text{%s}" % day, "middle")
+    for i, (col, lab) in enumerate(((HEAT_LIGHT, r"\text{muu tuotanto (luku pylvään päällä)}"), (WATER_LIGHT, r"\text{tuulivoima}"), (IRON, r"\text{ydinvoima}"))):
+        y = 448 + i * 30
+        f.rect(100, y - 11, 26, 22, col, INK, 2); f.tex(138, y, lab, "start", size=24)
+    return f.svg()
+
+
+FIGURES = {"wind": wind, "week": week, "hero": hero, "plants": plants, "fi-bars": fi_bars, "unit-power": unit_power,
            "opt-wind": opt_wind, "opt-hydro": opt_hydro, "opt-nuclear": opt_nuclear, "opt-fossil": opt_fossil, "opt-solar": opt_solar}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {

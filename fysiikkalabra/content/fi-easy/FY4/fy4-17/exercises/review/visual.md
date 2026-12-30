@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 18b89eda82dcde2f
+CONTENT-HASH: ada9803b0d506db6
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions 9-1 and 9-12 — an intermediate value runs to many digits ($4901{,}96\,\text{m}^3$, $0{,}0632745\,\text{N}$) before the rounded answer — carry fewer digits in the substitution chain.
-- [Minor] solution diagrams (9-2, 9-5, 9-17) — small at the reading width, with tiny labels — enlarge the solution diagram slightly.
+- [Minor] 9-16 Vastaus — "tunnetaan kymmenien tarkkuudella" is unclear, especially for S2 — "kymmenen kg/m³:n tarkkuudella" (quantity in LaTeX).
+- [Minor] 9-1, 9-20 Voimakuvio — two statements are joined by a comma — "… alapintaan asti. Nosteen nuoli on lyhyempi (pidempi) kuin painon nuoli."
+- [Minor] 9-3, 9-14 options (unchanged) — only the correct option lacks the final period, which can give it away — add it.
 
 ## Checked
-- open-exercises-1280-3, open-exercises-L2-1280-3 (graph 9-12: axes with units and ticks, points only, no curve, task description matches), open-exercises-L3-1280-3; contact-5 (#53–#60).
-- Task figures fig-24…27 (diagram options, as in the lesson): force and weight arrows coherent with the options' descriptions.
-- Not opened one by one: the other level 1–3 parts (contact sheets only).
+- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
+- 390 px: all 20 cards, 9-1 to 9-20. 1280 px: 9-6.
+- Buoyancy arrows end at the bottom surface as the new text says; arrow lengths agree with each description; the longer 9-6 chain and the new rounding in 9-11, 9-15, 9-16 render cleanly.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

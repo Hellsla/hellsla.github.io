@@ -6,7 +6,8 @@
       "text": "Baryoni $\\Delta^{++}$ koostuu kolmesta $u$-kvarkista. Laske sen varaus alkeisvarauksen $e$ monikertana. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$). Antikvarkin varaus on vastakkainen kuin kvarkin varaus.",
       "answer": 2,
       "unit": "e",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-02",
@@ -15,7 +16,8 @@
       "text": "Antiprotoni $\\bar{p}$ koostuu antikvarkeista $\\bar{u}\\,\\bar{u}\\,\\bar{d}$. Laske sen varaus alkeisvarauksen $e$ monikertana. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$). Antikvarkin varaus on vastakkainen kuin kvarkin varaus.",
       "answer": -1,
       "unit": "e",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-03",
@@ -23,7 +25,8 @@
       "text": "Antineutroni koostuu kolmesta antikvarkista $\\bar{u}\\,\\bar{d}\\,\\bar{d}$. Mikä on sen baryoniluku $B$?",
       "answer": -1,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-04",
@@ -114,7 +117,8 @@
       ],
       "answer": 1,
       "unit": "e",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-09",
@@ -141,7 +145,7 @@
         {
           "text": "Protonin massa on likimain sen kolmen kvarkin massojen summa.",
           "true": false,
-          "feedback": "Epätosi: tässä protonia ajatellaan kuin taloa, jonka massa on tiilten massojen summa. Kvarkkien massat ovat vain noin $1\\,\\%$ protonin massasta. Loput on energiaa, jonka vahva vuorovaikutus tuo kvarkkeja yhteen sitoessaan."
+          "feedback": "Epätosi: tässä protonia ajatellaan kuin taloa, jonka massa on tiilten massojen summa. Kvarkkien massat ovat vain noin $1\\,\\%$ protonin massasta. Loppu on energiaa, jonka vahva vuorovaikutus tuo kvarkkeja yhteen sitoessaan."
         },
         {
           "text": "Vahva vuorovaikutus ei vaikuta elektroneihin eikä neutriinoihin.",
@@ -165,7 +169,8 @@
       "text": "Kuvassa ovat standardimallin perushiukkaset. Jokainen ruutu on yksi hiukkanen, ja ruudussa on hiukkasen varaus. Antihiukkasia ei lasketa mukaan. Sähköisesti neutraalin hiukkasen varaus on $0$.\n\na) Lue kuvasta, kuinka monta ruutua on neutraaleja hiukkasia.\n\nb) Kuinka moni näistä neutraaleista hiukkasista on leptoni?\n\nVastauslaatikkoon tulee a-kohdan tulos.",
       "answer": 7,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     }
   ],
   "level2": [
@@ -182,9 +187,12 @@
       "id": "fy8-15-L2-02",
       "level": 2,
       "text": "Lambdabaryoni $\\Lambda^0$ hajoaa reaktiolla $\\Lambda^0 \\to p + \\pi^-$. Kuinka paljon energiaa hajoamisessa vapautuu? Massat ovat $m_\\Lambda = 1115{,}683\\,\\tfrac{\\text{MeV}}{c^2}$, $m_p = 938{,}272\\,\\tfrac{\\text{MeV}}{c^2}$ ja $m_\\pi = 139{,}570\\,\\tfrac{\\text{MeV}}{c^2}$ (Particle Data Group 2024). Vastaa megaelektronivoltteina.",
-      "answer": 37.84,
+      "answer": 37.841,
       "unit": "MeV",
-      "tolerance": 0.005
+      "tolerance": 0.005,
+      "mistakes": [
+        {"value": 177.4, "feedback": "Montako hiukkasta syntyy? Kaikkien massat lasketaan."}
+      ]
     },
     {
       "id": "fy8-15-L2-03",
@@ -192,7 +200,10 @@
       "text": "Gammafotoni voi muuttua atomiytimen lähellä elektroniksi ja positroniksi, jos fotonin energia on vähintään elektronin ja positronin lepoenergioiden summa $2 \\cdot 0{,}511\\,\\text{MeV}$. Mikä on tällaisen fotonin suurin mahdollinen aallonpituus? Vastaa pikometreinä.\n\nVakiot: $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{MeV} = 10^{6}\\,\\text{eV}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$ ja $1\\,\\text{pm} = 10^{-12}\\,\\text{m}$.",
       "answer": 1.21,
       "unit": "pm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.427, "feedback": "Fotonista syntyy kaksi hiukkasta. Paljonko energiaa tarvitaan vähintään?"}
+      ]
     },
     {
       "id": "fy8-15-L2-04",
@@ -209,10 +220,11 @@
         "data",
         "reasoning"
       ],
-      "text": "Tutkija kokeilee, mitkä kvarkkien ja antikvarkkien yhdistelmät voisivat olla hadroni. Hadronin varaus ja baryoniluku $B$ ovat kumpikin kokonaislukuja.\n\nTaulukossa on seitsemän yhdistelmää (esimerkkiaineisto). Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$). Antikvarkin varaus on vastakkainen kuin kvarkin varaus. Baryoniluku on $B = \\tfrac{n_\\text{q} - n_{\\bar{\\text{q}}}}{3}$.\n\nKuinka monta yhdistelmää voi olla hadroni?",
+      "text": "Tutkija kokeilee, mitkä kvarkkien ja antikvarkkien yhdistelmät voisivat olla hadroneja. Hadronin varaus ja baryoniluku $B$ ovat kumpikin kokonaislukuja.\n\nTaulukossa on seitsemän yhdistelmää (esimerkkiaineisto). Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$). Antikvarkin varaus on vastakkainen kuin kvarkin varaus. Baryoniluku on $B = \\tfrac{n_\\text{q} - n_{\\bar{\\text{q}}}}{3}$.\n\nKuinka monta yhdistelmää voi olla hadroni?",
       "answer": 5,
       "unit": "",
       "tolerance": 0.02,
+      "exact": true,
       "data": {
         "caption": "Kvarkkiyhdistelmiä",
         "columns": [
@@ -263,6 +275,7 @@
       "answer": 3,
       "unit": "",
       "tolerance": 0.02,
+      "exact": true,
       "data": {
         "caption": "Reaktioita",
         "columns": [
@@ -352,7 +365,7 @@
       "id": "fy8-15-L3-01",
       "level": 3,
       "core": false,
-      "text": "Syventävä tehtävä.\n\nOmega-baryoni $\\Omega^-$ koostuu kolmesta $s$-kvarkista, ja sen massa on $1672{,}45\\,\\tfrac{\\text{MeV}}{c^2}$. Sen hajoamiseksi ehdotetaan kolmea reaktiota: (1) $\\Omega^- \\to K^- + \\pi^0$, (2) $\\Omega^- \\to \\Sigma^0 + K^-$ ja (3) $\\Omega^- \\to \\Lambda^0 + K^-$.\n\nHiukkaset: $\\Lambda^0 = u\\,d\\,s$ ($1115{,}683\\,\\tfrac{\\text{MeV}}{c^2}$), $\\Sigma^0 = u\\,d\\,s$ ($1192{,}642\\,\\tfrac{\\text{MeV}}{c^2}$), mesoni $K^- = s\\,\\bar{u}$ ($493{,}677\\,\\tfrac{\\text{MeV}}{c^2}$) ja varaukseton mesoni $\\pi^0$ ($134{,}977\\,\\tfrac{\\text{MeV}}{c^2}$) (Particle Data Group 2024).\n\nPäättele varauksen, baryoniluvun ja energian avulla, mikä reaktioista on mahdollinen. Laske siinä vapautuva energia megaelektronivoltteina. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$).",
+      "text": "Syventävä tehtävä.\n\nOmegabaryoni $\\Omega^-$ koostuu kolmesta $s$-kvarkista, ja sen massa on $1672{,}45\\,\\tfrac{\\text{MeV}}{c^2}$. Sen hajoamiseksi ehdotetaan kolmea reaktiota: (1) $\\Omega^- \\to K^- + \\pi^0$, (2) $\\Omega^- \\to \\Sigma^0 + K^-$ ja (3) $\\Omega^- \\to \\Lambda^0 + K^-$.\n\nHiukkaset: $\\Lambda^0 = u\\,d\\,s$ ($1115{,}683\\,\\tfrac{\\text{MeV}}{c^2}$), $\\Sigma^0 = u\\,d\\,s$ ($1192{,}642\\,\\tfrac{\\text{MeV}}{c^2}$), mesoni $K^- = s\\,\\bar{u}$ ($493{,}677\\,\\tfrac{\\text{MeV}}{c^2}$) ja varaukseton mesoni $\\pi^0$ ($134{,}977\\,\\tfrac{\\text{MeV}}{c^2}$) (Particle Data Group 2024).\n\nPäättele varauksen, baryoniluvun ja energian avulla, mikä reaktioista on mahdollinen. Laske siinä vapautuva energia megaelektronivoltteina. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$).",
       "answer": 63.09,
       "unit": "MeV",
       "tolerance": 0.005
@@ -363,7 +376,10 @@
       "text": "Tieteiskirjallisuudessa avaruusalukset kulkevat antiaineella. Kuinka paljon energiaa vapautuisi, kun $1{,}0\\,\\text{g}$ antiainetta annihiloituu $1{,}0\\,\\text{g}$:n kanssa tavallista ainetta ja kaikki massa muuttuu säteilyn energiaksi ($c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$)?",
       "answer": 1.8,
       "unit": "10¹⁴ J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8988, "feedback": "Antiaine ja aine häviävät molemmat. Paljonko massaa muuttuu yhteensä?"}
+      ]
     },
     {
       "id": "fy8-15-L3-03",
@@ -372,7 +388,8 @@
       "text": "Syventävä tehtävä.\n\nAntineutriinot havaittiin ensimmäisen kerran vuonna 1956 ydinreaktorin vieressä reaktiolla $\\bar{\\nu}_e + p \\to n + X$. Päättele varauksen, baryoniluvun ja leptoniluvun säilymisestä, mikä hiukkanen $X$ on. Mikä on hiukkasen $X$ leptoniluku $L$?",
       "answer": -1,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L3-04",
@@ -413,7 +430,11 @@
             "2.615"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 1.593, "feedback": "Tämä on liike-energia yhteensä. Montako hiukkasta jakaa sen?"},
+        {"value": 1.308, "feedback": "Osa energiasta kuluu hiukkasten syntymiseen. Paljonko?"}
+      ]
     },
     {
       "id": "fy8-15-L3-05",
@@ -424,7 +445,7 @@
         "experiment",
         "model"
       ],
-      "text": "Syventävä tehtävä.\n\nKuplakammiokuvassa (kuvitteellinen mittaus, kuvaus tekstinä) negatiivinen pioni $\\pi^-$ osuu vetyytimeen eli protoniin $p$. Törmäyspisteestä ei lähde yhtään jälkeä.\n\nHieman kauempana kahdessa eri kohdassa alkaa V:n muotoinen jälkipari. Kohdassa 1 pari on protoni ja negatiivinen pioni. Kohdassa 2 pari on positiivinen ja negatiivinen pioni. Kummassakin parissa jäljet kaareutuvat kammion magneettikentässä vastakkaisiin suuntiin.\n\nTutkija päättelee, että törmäyksessä syntyi kaksi varauksetonta hiukkasta, $\\Lambda^0$ ja $K^0$. Ne hajosivat V-kohdissa.\n\nHiukkasten kvarkit ja massat ovat taulukossa.\n\na) Näytä, että reaktio $\\pi^- + p \\to \\Lambda^0 + K^0$ säilyttää varauksen ja baryoniluvun. Näytä myös, että $u$-, $d$- ja $s$-kvarkkien nettomäärät ovat reaktion kummallakin puolella samat. Antikvarkki vähentää nettomäärää yhdellä.\n\nb) Laske energia, joka vapautuu, kun $K^0$ hajoaa reaktiolla $K^0 \\to \\pi^+ + \\pi^-$. Vastaa megaelektronivoltteina.\n\nc) Selitä, miksi törmäyspisteestä ei lähde jälkeä ja miksi V:n haarat kaareutuvat vastakkaisiin suuntiin.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Syventävä tehtävä.\n\nKuplakammiokuvassa (kuvitteellinen mittaus, kuvaus tekstinä) negatiivinen pioni $\\pi^-$ osuu vety-ytimeen eli protoniin $p$. Törmäyspisteestä ei lähde yhtään jälkeä.\n\nHieman kauempana kahdessa eri kohdassa alkaa V:n muotoinen jälkipari. Kohdassa 1 pari on protoni ja negatiivinen pioni. Kohdassa 2 pari on positiivinen ja negatiivinen pioni. Kummassakin parissa jäljet kaareutuvat kammion magneettikentässä vastakkaisiin suuntiin.\n\nTutkija päättelee, että törmäyksessä syntyi kaksi varauksetonta hiukkasta, $\\Lambda^0$ ja $K^0$. Ne hajosivat V-kohdissa.\n\nHiukkasten kvarkit ja massat ovat taulukossa.\n\na) Näytä, että reaktio $\\pi^- + p \\to \\Lambda^0 + K^0$ säilyttää varauksen ja baryoniluvun. Näytä myös, että $u$-, $d$- ja $s$-kvarkkien nettomäärät ovat reaktion kummallakin puolella samat. Antikvarkki vähentää nettomäärää yhdellä.\n\nb) Laske energia, joka vapautuu, kun $K^0$ hajoaa reaktiolla $K^0 \\to \\pi^+ + \\pi^-$. Vastaa megaelektronivoltteina.\n\nc) Selitä, miksi törmäyspisteestä ei lähde jälkeä ja miksi V:n haarat kaareutuvat vastakkaisiin suuntiin.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "answer": 218.5,
       "unit": "MeV",
       "tolerance": 0.005,

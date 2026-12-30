@@ -13,7 +13,7 @@ import figstyle as S
 def hero():
     """The chapter's opening illustration: one distance from the Sun to Voyager 2, measured against three rulers of different steps."""
     f = S.hero("fy12-hero", "Kuvitus: avaruudessa Aurinko vasemmalla ja Voyager 2 -luotain oikealla, välissä katkoviiva ja planeettoja. "
-               "Viivan alla kolme samanpituista viivainta, joiden jakoviivat ovat eri tiheässä: sama matka kolmella eri yksiköllä.")
+               "Viivan alla kolme samanpituista viivainta, joiden jakoviivat ovat eri tiheässä: sama matka kolmella eri tavalla.")
     H.space(f, seed=3, count=110)
     f.add(f'<path d="M0,120 Q600,40 1200,160 L1200,230 Q600,120 0,200 Z" fill="{COLD_LIGHT}" fill-opacity="0.08"/>')   # the Milky Way's faint band
     f.circle(60, 190, 210, H.glow(f, "fy12h-glow"))
@@ -47,7 +47,7 @@ def bracket(f, x0, x1, y, up=True, color=INK, w=2.5):
 def quantity():
     f = Fig("fy12-q", 322, "Kaavakuva: suureen arvo on lukuarvo kertaa yksikkö. Kynän pituutta mitataan viivaimella: kynän kärki on nollakohdassa "
             "ja päätyreuna 12,0 cm:n kohdalla, joten pituuden arvo on $l = 12{,}0\\,\\text{cm}$. Alla arvo on jaettu osiin: $l$ on suure, "
-            "$12{,}0$ lukuarvo ja $\\text{cm}$ yksikkö. Viivain ja kynä on piirretty mittakaavassa, vaakasuunnassa 1 cm on 40 yksikköä.")
+            "$12{,}0$ lukuarvo ja $\\text{cm}$ yksikkö. Viivain ja kynä on piirretty mittakaavassa, vaakasuunnassa 1 cm on noin 39 yksikköä.")
     f.defs_add(f'<linearGradient id="fy12-wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{SAND_LIGHT}"/><stop offset="1" stop-color="{SAND}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy12-pencil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HEAT_LIGHT}"/><stop offset="1" stop-color="{HEAT}"/></linearGradient>')
     # pencil, 12,0 cm long: tip at the 0 mark, eraser end at 12 cm (40 units per cm)
@@ -157,13 +157,13 @@ def tap_bucket():
     f.rect(136, 52, 22, 50, metal, S.dark(metal, 0.4), S.W_OBJ, 4)
     f.path("M290,62 h40 a12,12 0 0 1 12,12 v34 h-26 v-20 h-26 Z", metal, S.dark(metal, 0.4), S.W_OBJ)            # spout
     f.rect(296, 40, 30, 12, "#c92a2a", S.dark("#c92a2a", 0.4), S.W_OBJ, 4); f.line(311, 52, 311, 62, S.dark(metal, 0.4), 4)
-    f.add(f'<path d="M318,108 C318,170 322,210 324,236 h10 C332,210 334,170 336,108 Z" fill="{WATER_LIGHT}" opacity="0.85"/>')
-    f.add(f'<path d="M322,120 C322,170 325,206 327,230" stroke="#ffffff" stroke-width="2" opacity="0.7" fill="none"/>')
     bx, by, bw, bh = 330, 196, 150, 100                                                                        # bucket
     f.path(f"M{bx - bw / 2},{by} L{bx - bw / 2 + 16},{by + bh} H{bx + bw / 2 - 16} L{bx + bw / 2},{by} Z", "#c8d0d8", S.dark("#c8d0d8", 0.4), S.W_OBJ)
     f.path(f"M{bx - bw / 2 + 8},{by + 34} L{bx - bw / 2 + 16},{by + bh - 2} H{bx + bw / 2 - 16} L{bx + bw / 2 - 8},{by + 34} Z", S.light(WATER, 0.3), None)
     f.add(f'<ellipse cx="{bx}" cy="{by + 34}" rx="{bw / 2 - 8}" ry="9" fill="{S.light(WATER, 0.5)}"/>')
     f.add(f'<ellipse cx="{bx}" cy="{by}" rx="{bw / 2}" ry="12" fill="none" stroke="{S.dark("#c8d0d8", 0.4)}" stroke-width="{S.W_OBJ}"/>')
+    f.add(f'<path d="M318,108 C318,170 322,210 324,236 h10 C332,210 334,170 336,108 Z" fill="{WATER_LIGHT}" opacity="0.85"/>')     # the stream down to the surface
+    f.add(f'<path d="M322,120 C322,170 325,206 327,230" stroke="#ffffff" stroke-width="2" opacity="0.7" fill="none"/>')
     f.path(f"M{bx + bw / 2 - 30},{by + 6} L{bx + bw / 2 - 22},{by + bh - 4}", stroke="#ffffff", w=5, extra='opacity="0.5" stroke-linecap="round"')
     f.path(f"M{bx - bw / 2},{by} C{bx - bw / 2 + 10},{by - 70} {bx + bw / 2 - 10},{by - 70} {bx + bw / 2},{by}", stroke="#7b8591", w=3)
     for dx in (-12, 0, 12): f.add(f'<circle cx="{bx + dx + 5}" cy="{by + 30}" r="3" fill="#ffffff" opacity="0.8"/>')
@@ -183,8 +183,40 @@ def cyclist():
     for y in (214, 236, 258): f.add(f'<line x1="{140}" y1="{y}" x2="{192}" y2="{y}" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>')
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD_LIGHT, HEAT_LIGHT, INK, MUTED
 
-FIGURES = {"hero": hero, "quantity": quantity, "prefixes": prefixes, "conversion": conversion, "ruler-read": ruler_read,
+
+def km2():
+    f = _fl.Fig("d1-km2", 600, "Kaavakuva: neliö, jonka sivu on 1 km eli 1000 m, on jaettu ruutuihin, joiden sivu on 1 m. "
+            "Yhdessä rivissä on 1000 ruutua ja rivejä on 1000, joten ruutuja on 1000 · 1000 = 1 000 000 = 10^6 eli "
+            "1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama.")
+    x0, y0, s = 120, 80, 400
+    xs = [x0, x0 + 56, x0 + 112, x0 + 168, x0 + s - 56, x0 + s]
+    ys = [y0, y0 + 56, y0 + 112, y0 + 168, y0 + s - 56, y0 + s]
+    f.rect(x0, y0, s, s, "#eef5f9")
+    f.rect(x0, y0, s, 56, COLD_LIGHT)                       # one row
+    f.rect(x0, y0, 56, 56, HEAT_LIGHT)                      # one square metre
+    for x in xs[1:-1]: f.line(x, y0, x, y0 + s, MUTED, 1.5)
+    for y in ys[1:-1]: f.line(x0, y, x0 + s, y, MUTED, 1.5)
+    f.rect(x0, y0, s, s, "none", INK, 3)
+    for x, y in ((x0 + 256, y0 + 28), (x0 + 256, y0 + 140)): f.tex(x, y, r"\cdots", "middle")
+    for x in (x0 + 28, x0 + 140): f.tex(x, y0 + 256, r"\vdots", "middle")
+    f.tex(x0 + 256, y0 + 256, r"\ddots", "middle")
+    f.tex(x0 + 28, y0 + 28, r"1\,\text{m}^2", "middle", size=24)
+    # sides
+    f.arrow(x0 + 160, 50, x0 + 1, 50, INK, 2, 13); f.arrow(x0 + 240, 50, x0 + s - 1, 50, INK, 2, 13)
+    f.tex(x0 + 200, 50, r"1000\,\text{m}", "middle")
+    f.arrow(80, 232, 80, y0 + 1, INK, 2, 13); f.arrow(80, 328, 80, y0 + s - 1, INK, 2, 13)
+    f.tex(80, 280, r"1000\,\text{m}", "middle")
+    f.tex(x0 + s / 2, 510, r"1000\ \text{ruutua rivissä},\ 1000\ \text{riviä}", "middle")
+    f.tex(x0 + s / 2, 558, r"1000 \cdot 1000 = 10^{6}\ \text{ruutua}", "middle", size=30)
+    return f.svg()
+
+
+FIGURES = {"km2": km2, "hero": hero, "quantity": quantity, "prefixes": prefixes, "conversion": conversion, "ruler-read": ruler_read,
            "tap-bucket": tap_bucket, "cyclist": cyclist}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {

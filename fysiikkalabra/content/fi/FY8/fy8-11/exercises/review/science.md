@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c3c134567554661f
-SCOPE: delta md-paragraphs,numbers,reflow,typography from d47b4a3baee11581 base 64d4935
+CONTENT-HASH: 5f0f07bc1d5ae624
 
 ## Blocking
 
 ## Polish
-- solutions.md (L2-02) — "$E = Q$" is a terse way of saying that the energy of one reaction is $Q$. Writing "$E = Q$ (yhden reaktion energia)" would be clearer. This is wording, not physics.
 
 ## Checked
-- `git diff a7ec649ae6`: only solutions.md changed. exercises.json and answers.py are unchanged.
-- I compared every field with whitespace normalised. Only the Kaava fields of L1-01, L1-02, L1-04, L2-02, L2-03, L3-01 and L3-02 changed.
-- Each block starts from $Q = \Delta m\,c^2$ with $\Delta m = m_\text{alku} - m_\text{loppu}$, lists both sides, and then gives the reaction-specific form. This is the lesson's *Kaava: Reaktioenergia*.
-- L1-01 Li + n → He + T: correct. L1-04 2D → He + n: correct. L2-02 D + T: correct, with energy per mass $Q/(m_\text{D} + m_\text{T})$. L2-03: the neutron balance $x = 2$ and $m_\text{U} + m_\text{n} - m_\text{Xe} - m_\text{Sr} - 2m_\text{n}$ are correct. L1-02: the given $\Delta m$ is used directly.
-- L3-01: $E = Pt = NQ$ and $m = Nm_\text{U} = Pt\,m_\text{U}/Q$ are correct.
-- L3-02: $\Delta m = 4m_\text{H} - m_\text{He}$ (atomic masses, so the annihilation of the positrons is included) and $N/t = P/Q$ are correct.
-- The substitutions and answers are unchanged.
-- The hash was c3c134567554661f at the start and at the end.
+- Delta review: one changed sentence in the reasonableness check of L2-09; unchanged tasks stand on the earlier PASS.
+- Right: hundreds of MeV is the scale of heavy-nucleus fission, not of nuclear reactions in general (D–T fusion 17,6 MeV in the lesson), so the new wording removes an over-general claim.
+- Recomputed in the same paragraph: 0,9 MeV · 236 = 212 MeV, about 210 MeV; the result 200 · 0,8 MeV = 160 MeV is of the same scale.
+- Agrees with the lesson's 200 MeV per fission.
+- Hash the same at start and end.

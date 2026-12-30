@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "On a billiard table a red ball is at rest. A player hits the white cue ball straight towards it. The balls click, and in an instant the situation has changed: the cue ball has stopped almost where the red ball was, and the red ball speeds ahead at almost the same velocity as the cue ball had a moment ago. If the red ball were a heavy bowling ball, the cue ball would bounce back.",
-      "question": "What determines how the motion is shared between colliding objects, and why does the cue ball stop exactly when it hits a similar ball?"
+      "text": "On a billiard table a red ball is at rest. A player hits the white cue ball straight towards it. The balls click, and in an instant the motion of both has changed. If there were a heavy bowling ball in place of the red ball, the outcome would be quite different.",
+      "question": "What determines how the velocities of the balls change in a collision, and why do the masses of the balls matter?"
     },
     {
       "id": "kertaus",
@@ -222,7 +222,7 @@
           },
           {
             "text": "Both the total momentum and the kinetic energy are conserved on every row.",
-            "feedback": "Look at the kinetic energy columns: in the model's values $E_\\text{k}$ is $0.072\\,\\text{J}$, but $E_\\text{k}'$ is only $0.029$–$0.048\\,\\text{J}$. Momentum is conserved, kinetic energy is not."
+            "feedback": "Compare the kinetic energy column with the initial value: in the model's values, before the collision $E_\\text{k}$ was $0.072\\,\\text{J}$, but $E_\\text{k}'$ is only $0.029$–$0.048\\,\\text{J}$. Momentum is conserved, kinetic energy is not."
           },
           {
             "text": "The total momentum decreases, because the heavier cart 2 slows down cart 1.",
@@ -303,7 +303,7 @@
           {
             "text": "Both momentum and kinetic energy are conserved, and the masses determine the velocities of the carts.",
             "correct": true,
-            "feedback": "Correct. In the model's values $p_\\text{tot}' = 0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k}' = 0.072\\,\\text{J}$ on every row. The lighter cart 2 leaves faster than cart 1 came ($0.80\\,\\text{m/s}$), a cart of equal mass exchanges velocity, and a heavier one makes cart 1 bounce back ($v_1' = -0.12\\,\\text{m/s}$)."
+            "feedback": "Correct. In the model's values $p_\\text{tot}' = 0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k}' = 0.072\\,\\text{J}$ on every row. The lighter cart 2 leaves faster than cart 1 came ($0.80\\,\\text{m/s}$), carts of equal mass exchange velocities with each other, and a heavier cart 2 makes cart 1 bounce back ($v_1' = -0.12\\,\\text{m/s}$)."
           },
           {
             "text": "Cart 1 always stops, and all the momentum passes to cart 2 regardless of the mass.",
@@ -380,9 +380,9 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use your measurements to explain what is conserved in all collisions and what only in an elastic collision. Then use Newton's third law to explain why the momentum that cart 1 loses is equal to the momentum that cart 2 gains.",
+      "prompt": "Use your simulation readings to explain what is conserved in all collisions and what only in an elastic collision. Then use Newton's third law to explain why the momentum that cart 1 loses is equal to the momentum that cart 2 gains.",
       "criteria": [
-        "Using the rows of their own measurements, the answer says that the total momentum was the same before and after in both experiments.",
+        "Using the simulation readings, the answer says that the total momentum was the same before and after in both experiments.",
         "The answer says that kinetic energy was conserved in the elastic collision but decreased in the perfectly inelastic one, and says where the energy went.",
         "The answer justifies the conservation by the bumpers pushing the carts with equally large forces in opposite directions for the same time, so the impulses and the changes in momentum are equally large and opposite.",
         "The answer mentions the condition: the external forces do not change the momentum, because the weight and the normal force cancel each other and friction is neglected."
@@ -425,7 +425,7 @@
       "type": "choice",
       "title": "Find the error",
       "optional": true,
-      "prompt": "On an air track a $0.50\\,\\text{kg}$ cart moves to the right at $0.40\\,\\text{m/s}$ and a $0.30\\,\\text{kg}$ cart to the left at $0.60\\,\\text{m/s}$. The carts collide and stick together. A student calculates: $v' = \\dfrac{0.50 \\cdot 0.40 + 0.30 \\cdot 0.60}{0.80}\\,\\text{m/s} \\approx 0.48\\,\\text{m/s}$ to the right. Where is the error?",
+      "prompt": "On an air track a $0.50\\,\\text{kg}$ cart moves to the right at $0.40\\,\\text{m/s}$ and a $0.30\\,\\text{kg}$ cart to the left at $0.60\\,\\text{m/s}$. The carts collide and stick together. A student calculates: $v' = \\dfrac{0.50 \\cdot 0.40 + 0.30 \\cdot 0.60}{0.80}\\,\\text{m/s}$ $\\approx 0.48\\,\\text{m/s}$ to the right. Where is the error?",
       "choices": [
         {
           "text": "The velocity and momentum of the cart moving to the left are negative: $0.30 \\cdot (-0.60)$.",

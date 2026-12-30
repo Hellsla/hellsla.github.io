@@ -1,6 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d3964a37af5430ed
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 1464df504f0e2025
 
-1. Blocking: none
-2. Checked: Both questions are answerable from the cards just read; answers teach the reasoning (a fact can point both ways; Q is not electricity). Polish: box 2 states Q ~ 1.5 (3.15/2.05 = 1.54) correctly; check it does not pre-empt a later card G task. Reading level, length, question-last order and position (not inside a derivation or list) judged from the diff only.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review. The sorting feedback for card H and the model position were read against cards G and H in unit.md: the 45 % by 2030 and STEP 2040 are both on card H, and the unsupported claim about public programmes is gone. The model paragraph stays within the asked 120 to 150 words. The embedded JSON of the unit's four components parses. Earlier delta changes (card G 110 to 620 MW) stand. Not rendered in a browser.

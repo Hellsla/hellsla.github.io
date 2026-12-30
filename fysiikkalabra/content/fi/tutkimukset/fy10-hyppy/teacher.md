@@ -2,9 +2,9 @@
 
 **Tavallisia virhekäsityksiä ja ongelmia.**
 
-- Massaa ei tarvita: $v_0 = g\cdot\dfrac{I}{G}$, joten ryhmä voi ilmoittaa voimat painon monikertoina eikä hyppääjän painoa tarvitse kirjata raporttiin.
+- Luullaan, että hyppääjän massa on ilmoitettava. Sitä ei tarvita: $v_0 = g\cdot\dfrac{I}{G}$, joten ryhmä voi ilmoittaa voimat painon monikertoina eikä hyppääjän painoa tarvitse kirjata raporttiin.
 - Impulssiksi lasketaan koko käyrän ja aika-akselin välinen pinta-ala, eli tukivoiman impulssi, eikä painoa vähennetä. Lähtönopeudesta tulee silloin aivan liian suuri.
-- Painon alapuolelle jäävä pinta-ala (kyykistymisen alku) jätetään pois tai lasketaan positiiviseksi.
+- Painon alapuolelle jäävä pinta-ala (kyykistymisen alku ja ponnistuksen loppu) jätetään pois tai lasketaan positiiviseksi.
 - Pinta-alan laskeminen aloitetaan kaukaa ennen liikkeen alkua. Pienikin virhe painon lukemisessa kertautuu silloin koko ajalla, ja tulos voi muuttua selvästi.
 - Hyppääjä liikkuu jo mittauksen alussa, jolloin paino luetaan väärin tai alkunopeus ei ole nolla.
 - Ajatellaan, että levy mittaa painon koko hypyn ajan, tai että tukivoima on lennon aikana yhtä suuri kuin paino.
@@ -14,4 +14,4 @@
 
 **Eriyttäminen.** Ohjatussa työtavassa sivu antaa hyppytavan, mallin, taulukon ja lentoajan toiseksi menetelmäksi; opiskelija tulkitsee kuvaajan vaiheet ja arvioi epävarmuuden. Osittain ohjatussa opiskelija valitsee hyppytavan, toistot ja toisen menetelmän ja tarkistaa mallinsa sivulta vasta kirjattuaan oman ehdotuksensa. Itsenäisessä työtavassa sivu antaa vain periaatteet (Newtonin lait, impulssiperiaate ja energian säilyminen): opiskelija johtaa mallin, valitsee toisen menetelmän ja perustelee sen riippumattomuuden itse. Laajennus sopii nopeille ryhmille kaikissa työtavoissa.
 
-**Turvallisuus.** Riskit ovat kaatuminen, nilkan nyrjähdys alastulossa, liukastuminen tai kompastuminen johtoon sekä kädet osumassa yläpuolisiin rakenteisiin. Hyppääjänä toimii vapaaehtoinen ilman jalkojen tai selän vammaa, ja hän lämmittelee ennen täysiä hyppyjä. Hyppääjän massa on henkilökohtainen tieto: kukaan ei ole velvollinen hyppäämään, ryhmä voi käyttää yhtä vapaaehtoista hyppääjää, eikä massaa tarvitse kertoa muille kuin omalle ryhmälle.
+**Turvallisuus.** Riskit ovat kaatuminen, nilkan nyrjähdys alastulossa, liukastuminen tai kompastuminen johtoon sekä kädet osumassa yläpuolisiin rakenteisiin. Hyppääjänä toimii vapaaehtoinen ilman jalkojen tai selän vammaa, ja hän lämmittelee ennen täysiä hyppyjä. Hyppääjän massa on henkilökohtainen tieto: kukaan ei ole velvollinen hyppäämään, ryhmä voi käyttää yhtä vapaaehtoista hyppääjää, eikä massaa tarvitse kertoa muille eikä kirjata raporttiin.

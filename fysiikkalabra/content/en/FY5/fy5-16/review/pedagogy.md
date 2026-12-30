@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8bdf79b54402e34b
+CONTENT-HASH: 533b6772be00f9b6
 
 ## Blocking
+None.
 
 ## Polish
-- Block 3 (canteen): the answer largely restates the jälkikaiunta paragraph just above, so it is a recall check, not a reasoning one. Acceptable for a stop-and-think; if wanted, ask what happens to the level at the far end of the room.
-
-## Vanhan sisällön löydökset
-- inquiry.json ennuste-1/ennuste-2 `pending`: "Teoriatiivistelmän" instead of the house stage name "Teoria" (CLAUDE.md Lesson page 5).
+- content/en/FY5/fy5-16/inquiry.json:90 (carried over): "even though they have no thick cups" sits uneasily with the theory's damping by the cups; write "even without thick cups".
+- content/en/FY5/fy5-16/lesson.md:66 (carried over): the paragraph on noise law is over 200 words; split before "The exposure limit value".
 
 ## Checked
-Scope: only the three pysahdy blocks (teacher 2026-11-20). English text matches the Finnish blocks.
-- Block 1 (pain, after the hearing-damage paragraph and scale figure): answerable from the paragraph (pain only at about 120 dB, hair cells do not regenerate); does not give away the hook's answer (level and time).
-- Block 2 (115 dB, after the formula and exposure figure): n = 30/3 = 10, 8 h / 1024 = 28,1 s correct; uses the just-taught formula; differs from the 94 dB of the prediction and the 100 dB of the worked example, so nothing later is given away.
-- Block 3 (canteen, after the decay figure): physics correct (reflections fill the room, slow decay, raised voices); consistent with the text; sits in Teoria, after the Tutki stage, so it does not pre-empt the investigation.
-- Rendering at 360 px with answers opened: no overflow (page width 360), 17 px text, summary 40 px high, formulas intact (checked block 2 visually).
-- Hash at start and end equal.
+- Delta: the lower action value duties are clearly split (reached: information and training; exceeded: also protectors made available), parallel to the upper value.
+- "If the upper value is exceeded" names the value unambiguously.
+- The English reads well at the student's level.
+- Grep of the lesson: line 140's mention of the lower action value is consistent with the change.

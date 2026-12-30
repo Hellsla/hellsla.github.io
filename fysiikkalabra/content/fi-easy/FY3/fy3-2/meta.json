@@ -35,5 +35,10 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-voima": "Voima kertoo vuorovaikutuksen voimakkuuden. Sen yksikkö on newton.",
+    "card:fy3-paino": "Kappaleen paino on $G = mg$. Siinä $g = 9{,}81\\,\\text{m/s}^2$.",
+    "card:fy1-tasainen-liike": "Tasaisessa liikkeessä nopeus on $v = s/t$."
+  }
 }

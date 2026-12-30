@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5119e5e8210a619b
+CONTENT-HASH: 1fe253a02bd45eae
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY2/fy2-7/exercises/solutions.md (fy2-7-L2-11, Reasonableness) — "so a year takes tens of gigajoules": the result is 16 GJ (range 7.9–28 GJ). — "about ten gigajoules" or "ten to thirty gigajoules" (C; carried over from the previous report).
+- exercises.json, L2-11, correct reason — "When the time is in hours, E = Pt gives kilowatt-hours" also needs the power in kilowatts; the task gives it so (C, repeated).
 
 ## Checked
-- Hash 5119e5e8210a619b at the start and the end. Delta judged: the diff of fy2-7-L2-11 only.
-- Task text: "for example" added before the mean power 0.5 kW; marks the value as an example, as the FY2 data rule asks. Physics unchanged.
-- Correct reason option now says 0.5 kW instead of 500 W: same power, and kW × h gives kWh directly, so the option is now consistent with "gives kilowatt-hours". Its feedback still right; exactly one correct reason.
-- Solution labels now English (previous Polish fixed); content unchanged except the joined "Closer calculation" paragraph and the wording of the extremes and joule sentences.
-- Recomputed E = Pt: 0.5 kW × 8760 h = 4380 kWh = 1.58·10^10 J → 10^10 J; extremes 0.25 and 0.9 kW give 7.9·10^9 and 2.84·10^10 J, same decade; agrees with the key.
+- Delta judged: L2-06 and L2-11 solution lines and the mistake hints in exercises.json.
+- L2-06: ratio 4.0 at every doubling; 0.25 : 4.0 = 0.0625 MW; 16 : 0.0625 = 256 = 16². The new wording "divided by k" is right.
+- L2-11: 4380 kWh = 15.8 GJ, about 16 GJ; extremes 7.9 and 28 GJ. The earlier remark is corrected.
+- Hint values recomputed: 20; 14.4; 104.17; 5; 95.2; 120; 960; 960 and 768; 10.65; 22.5 and 10; 18; 1314; 6; 3.675. Each comes from the mistake its hint describes.
+- No hint value lies inside its answer's tolerance.
+- The rest of the set was not judged again.
+- Hash the same at the start and at the end.

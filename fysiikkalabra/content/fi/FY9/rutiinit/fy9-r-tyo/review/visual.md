@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b9019660db0b94f1
+CONTENT-HASH: 57f7e9c2a6c255f6
+Round: 1
 
 ## Blocking
-- (none) Kierroksen 1 Blocking-kohdat korjattu: Kauppakärry-lause (fi, fi-easy) korjattu ("matkan"), "Onko järkevä?" -otsikko korjattu.
+None.
 
 ## Polish
-- [Minor] Kierroksen 1 Polish-kohdat (kehätarkistukset Järkevyys-osissa, pienet sanamuotovaihtelut) harkittavissa; eivät estä.
+None.
 
 ## Checked
-- Delta: aiemmat Blocking-kohdat varmistettu grepillä fi/en/fi-easy-teksteistä (ei jäljellä `järkevä?.`, `wateissa`, vanhoja virhelauseita). Muutetut tekstialueet luettu; uusia ongelmia ei. Sivua ei ole rakennettu (46.9), joten ei renderöintiä.
-- Hash alussa ja lopussa sama.
+- Captures fi, en, fi-easy for fy9-r-tyo (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- Only a distance range changed. 475 J, 23.3 J and 6,59 J are right; centimetre conversion reads clearly.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 5 · accessibility 5

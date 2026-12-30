@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cad095f844334ca5
-none
+CONTENT-HASH: 19cbec3c10c924ad
 
 ## Blocking
-(none)
+none
 
 ## Polish
-1. solutions.md:151 (mitan tehtävä) — the Kaava now starts at $m g\, r_1 = M g\, r_2$ and drops the line $\Sigma M = 0$, so the step from the basic condition to the equation is only in Periaate. Optional: put "ΣM = 0" back as the first row, as the other Kaava steps do. The g cancels between the equation and the next row without being said; the Muunnokset row says it, which is enough.
+- content/fi/FY5/fy5-2/exercises/solutions.md:4 — L1-01 takes clockwise as positive although the chapter says counterclockwise is positive; a student has to switch convention for no gain — keep counterclockwise positive: $F_\text{n} r_\text{n} - F_\text{k} r_\text{k} = 0$.
+- content/fi/FY5/fy5-2/exercises/solutions.md:146 — L2-06 check prints 137,3 Nm + 1130,1 Nm as 1267,5 Nm, which by the shown numbers is 1267,4 — write 137,34 Nm and 1130,11 Nm.
 
 ## Checked
-- The diff changes one Kaava in the measuring-stick task: the row $\Sigma M = 0$ and the row $m g r_1 - M g r_2 = 0$ were replaced by one equality of the two moments. The form matches the $M_1 = M_2$ derivations in the other tasks.
-- r_1 and r_2 are defined first, then the moment balance, then M is solved symbolically to the end before Sijoitus.
-- Sijoitus, the answers (108,5 g … 110,2 g) and the Muunnokset are unchanged. The Muunnokset row still explains why g cancels.
-- No new terms, symbols or numbers, so tasks, levels and the other solutions are untouched by this diff. My earlier PASS stands.
+- Delta only: L1-01 direction sentence agrees with the figure description (hand clockwise, nail counterclockwise) and the equation.
+- L1 seesaw principle now says the moments of the forces on the board sum to zero, which is correct and followable.
+- L2-05 (656,3 N) and L2-06 (633,73 N) check values agree.
+- Finnish fixes (kahdestoistaosa, sorkkaraudan) are correct.

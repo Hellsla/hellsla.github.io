@@ -5,7 +5,7 @@
    IndexedDB) and nothing is sent; closing the page clears everything. */
 (() => {
   'use strict';
-  const { LANG, el, esc, say, big } = window.LuokkaUI;
+  const { LANG, el, esc, say, big, keepWork } = window.LuokkaUI;
   const T = {
     fi: { h1: 'Joukkueiden pisteet', teams: 'Joukkueita', add: 'Lisää joukkue', del: 'Poista viimeinen joukkue', step: 'Askel', undo: 'Kumoa', reset: 'Nollaa pisteet',
       bigOpen: 'Koko näyttö', bigClose: 'Sulje', name: 'Joukkueen {n} nimi', colour: 'Väri', team: 'Joukkue {n}', plus: '+{s}: {t}', minus: '−{s}: {t}',
@@ -101,6 +101,7 @@
     step = +b.dataset.step; $('steps').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', +x.dataset.step === step)); render(false); b.focus();
   });
   big(mount, $('bigOpen'), $('bigClose'));
+  keepWork(() => teams.length !== 4 || teams.some((t, i) => t.score !== 0 || t.name !== f(T.team, { n: i + 1 })));
   render();
   window.LuokkaTeams = { state: () => ({ teams: teams.map((t) => ({ name: t.name, score: t.score, colour: t.colour })), history: history.length, step }) };
 })();

@@ -49,7 +49,7 @@ def types():
     # --- transverse ---
     f.tex(24, 24, r"\text{poikittainen aalto}", "start")
     f.arrow(440, 24, 560, 24, COLD, 3.5, 16)
-    f.tex(432, 24, r"v", "end", COLD)
+    f.tex(432, 24, r"\overline{v}", "end", COLD)
     y0, A, lam, xs = 112, 40, 200, 60
     yf = lambda x: y0 - A * math.sin(2 * math.pi * (x - xs) / lam)
     f.line(xs, y0, 580, y0, RULE, 1.5, "6 5")
@@ -66,7 +66,7 @@ def types():
     # --- longitudinal ---
     f.tex(24, 226, r"\text{pitkittäinen aalto}", "start")
     f.arrow(440, 226, 560, 226, COLD, 3.5, 16)
-    f.tex(432, 226, r"v", "end", COLD)
+    f.tex(432, 226, r"\overline{v}", "end", COLD)
     yc, a, lamL, step = 304, 16, 200, 15
     xsL = 60
     f.line(xsL - 6, yc, 572, yc, IRON, 1.5)
@@ -79,7 +79,7 @@ def types():
         f.end()
     # compressions where the coils crowd (x0 − xs = λ/2 + nλ), rarefactions between; coil 4 sits at x0 = 120
     xm = 120 + a * math.sin(2 * math.pi * 60 / lamL)
-    double_arrow(f, xm - a - 6, 262, xm + a + 6, 262)
+    double_arrow(f, 120 - a - 6, 262, 120 + a + 6, 262)            # about the equilibrium place, not the coil at the still
     f.tex(xm + a + 14, 262, r"\text{kierroksen liike}", "start")
     f.motion([(0, 0, 0, 0, 0), (1, 0, 0, 0, 0)], P)                    # the labels name places of the still: gone while the crowding travels
     f.tex(160, 354, r"\text{tihentymä}", "middle")
@@ -96,7 +96,7 @@ def birth():
             "neljäsosa jaksonajasta, puolet, kolme neljäsosaa ja koko jaksonaika. Katkoviiva näyttää, mihin asti aalto on "
             "kunakin hetkenä edennyt: neljäsosan aallonpituudesta, puolet, kolme neljäsosaa ja koko aallonpituuden. "
             "Alimman kuvan alla mittajana näyttää, että yhden jaksonajan aikana aalto on edennyt yhden aallonpituuden. "
-            "Rintaman takana naru on levossa.", anim=True)
+            "Rintaman edellä naru on levossa.", anim=True)
     xs, lam, A = 120, 320, 24
     P = WAVE_PERIOD
     rows = [(r"t = \tfrac{1}{4}T", 0.25, 58), (r"t = \tfrac{1}{2}T", 0.5, 140), (r"t = \tfrac{3}{4}T", 0.75, 222), (r"t = T", 1.0, 304)]
@@ -131,7 +131,7 @@ def birth():
         f.path(rope_path(yf, xs, 576), stroke=ROPE, w=5, extra='stroke-linecap="round"')
         f.rect(xs - 16, yf(xs) - 9, 16, 18, SAND_DARK, INK, 2, 3)        # the hand's handle
     f.arrow(470, 360, 560, 360, COLD, 3.5, 16)
-    f.tex(462, 360, r"v", "end", COLD)
+    f.tex(462, 360, r"\overline{v}", "end", COLD)
     dimension(f, xs, xs + lam, 364, r"\lambda", INK, above=False)
     return f.svg()
 
@@ -287,8 +287,8 @@ from fbd import FORCE, VELOCITY, NET
 # orange path or arrow drawn at P: along with the wave, up and down in place, up and down while drifting along, back and forth along the string.
 def _opt_p(fid, label, kind):
     f = Fig(fid, 200, label, width=400, size=26)
-    cy, px = 100, 240
-    pts = [(30 + i * 2, cy - 28 * math.sin(2 * math.pi * (30 + i * 2 - 30) / 140)) for i in range(0, 166)]
+    cy, px = 100, 228                                              # 132: the rope's end at the pole (x = 360) stays at rest
+    pts = [(30 + i * 2, cy - 28 * math.sin(2 * math.pi * (30 + i * 2 - 30) / 132)) for i in range(0, 166)]
     f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts), stroke=INK, w=4)
     f.rect(358, 62, 14, 76, RULE_LIGHT, MUTED, 2.5)
     f.arrow(60, 176, 130, 176, MUTED, 3.5, 14)

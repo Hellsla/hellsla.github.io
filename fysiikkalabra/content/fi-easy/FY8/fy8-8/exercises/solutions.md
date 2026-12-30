@@ -174,7 +174,7 @@ $$. Lopussa ydin on taas torium, mutta neutroneja on neljä vähemmän kuin alus
 **Muunnokset:** Ei tarvita, koska luvut ovat kappalemääriä.
 **Sijoitus:** Ra-226: $88 \to 86$ ja $138 \to 136$, alfahajoaminen. Pb-210: $82 \to 83$ ja $128 \to 127$, beeta miinus. Na-22: $11 \to 10$ ja $11 \to 12$, beeta plus. I-131: $53 \to 54$ ja $78 \to 77$, beeta miinus. Ba-137 (viritetty): $56 \to 56$ ja $81 \to 81$, gammahajoaminen. Sr-90: $38 \to 39$ ja $52 \to 51$, beeta miinus.
 **Vastaus:** $3$. Beeta miinus -hajoamisia ovat lyijy-210, jodi-131 ja strontium-90. Tulos on rivien tarkka lukumäärä.
-**Vapaaehtoinen c:** Pelkät luvut $Z$, $N$, $Z'$ ja $N'$ eivät riitä. Myös elektronisieppaus antaa saman tytärytimen: kummassakin protoniluku pienenee yhdellä ja massaluku pysyy samana. Pitäisi havaita hajoamisessa lähtenyt positroni.
+**Vapaaehtoinen c:** Pelkät luvut $Z$, $N$, $Z'$ ja $N'$ eivät riitä. Myös elektroninsieppaus antaa saman tytärytimen: kummassakin protoniluku pienenee yhdellä ja massaluku pysyy samana. Pitäisi havaita hajoamisessa lähtenyt positroni.
 **Järkevyys:** Jokaisella rivillä nukleonien määrä pysyy samana tai pienenee neljällä. Alfahajoamisessa $Z + N = 226 \to 222$. Muissa riveissä summa ei muutu ($$
 \begin{aligned}
 82 + 128 &= 83 + 127 \\
@@ -343,7 +343,7 @@ $$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}8427 \c
 **Kaava:** $E_\gamma = E_\text{ylempi} - E_\text{alempi}$, josta $E_\text{X} = E_1 + E_\gamma$
 **Muunnokset:** Ei tarvita, koska kaikki energiat ovat kiloelektronivoltteina.
 **Sijoitus:** $E_\text{X} = E_1 + E_\gamma = 1332{,}5\,\text{keV} + 826{,}1\,\text{keV} = 2158{,}6\,\text{keV}$. Tasokaaviossa perustila on alhaalla, sen yläpuolella taso $1332{,}5\,\text{keV}$ ja ylimpänä taso X $2158{,}6\,\text{keV}$. Nuolet: X $\to$ alin viritystaso ($826{,}1\,\text{keV}$) ja alin viritystaso $\to$ perustila ($1332{,}5\,\text{keV}$).
-**Vastaus:** $2159\,\text{keV}$ eli $2{,}159\,\text{MeV}$ perustilan yläpuolella, neljä merkitsevää numeroa. Annetuissa energioissa $1332{,}5$ ja $826{,}1\,\text{keV}$ on viisi ja neljä numeroa, joten tarkempi $2158{,}6\,\text{keV}$ on yhtä oikein.
+**Vastaus:** $2158{,}6\,\text{keV}$ eli noin $2{,}159\,\text{MeV}$ perustilan yläpuolella. Yhteenlaskun tulos ilmoitetaan yhden desimaalin tarkkuudella, kuten annetut energiat.
 **Järkevyys:** Taso X on alinta viritystasoa ylempänä, kuten pitää. Se on myös alempana kuin ylin taso, jolta vahvat piikit lähtevät: $$
 \begin{aligned}
 1332{,}5\,\text{keV} \\
@@ -402,6 +402,6 @@ $$ ja $$
 \end{aligned}
 $$
 
-**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa, koska se on lopputuloksen oletustarkkuus. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
+**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa. Energiatasot on annettu vähintään neljällä numerolla. Siksi kolme numeroa on luotettava. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
 
 **Järkevyys:** Suoran siirtymän energia on suurempi kuin kumpikaan vahvoista piikeistä ($1332{,}5\,\text{keV}$ ja $1173{,}2\,\text{keV}$), joten aallonpituuden pitää olla lyhyempi kuin niiden aallonpituudet $0{,}93\,\text{pm}$ ja $1{,}06\,\text{pm}$. Tulos $0{,}495\,\text{pm}$ on lyhyempi. Lisäksi $347{,}1 + 826{,}1 = 1173{,}2$, joten kaksi reittiä tasolta C tasolle A antavat saman energian.

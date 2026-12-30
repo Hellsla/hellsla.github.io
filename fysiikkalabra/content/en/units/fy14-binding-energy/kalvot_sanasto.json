@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["mass-defect"], ["binding-energy"], ["fusion"], ["fission"]],
+  "why": [["nucleus"]],
+  "mass-predict": [["proton"], ["neutron"], ["mass"]],
+  "emc": [["energy"], ["mass", "g2"]],
+  "units": [["atomic-mass-unit"], ["megaelectronvolt"]],
+  "defect": [["nucleon"], ["mass-defect"], ["binding-energy", "g1"]],
+  "example": [["mass-defect"], ["binding-energy"], ["hydrogen", "g1"]],
+  "solution": [["mass-defect"], ["binding-energy"]],
+  "iron-predict": [["fusion"], ["energy"]],
+  "curve": [["binding-energy-per-nucleon"], ["nucleus", "left3"]],
+  "q": [["q-value"], ["proton", "g2"], ["neutron", "g2"]],
+  "two-ways": [["fusion"], ["fission"], ["nucleon"]],
+  "meitner": [["fission", "g1"]],
+  "find-error": [["proton", "left3"]],
+  "star": [["fusion"], ["energy", "left3"]],
+  "back": [["mass", "g2"]]
+}}

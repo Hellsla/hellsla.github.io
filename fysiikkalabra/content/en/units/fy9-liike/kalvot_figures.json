@@ -1,0 +1,22 @@
+{
+ "Kahden kärryn nopeuskuvaajat samassa koordinaatistossa: kärry A kulkee vakionopeudella, kärry B lähtee levosta ja nopeus kasvaa tasaisesti. Suorat leikkaavat.": "Velocity graphs of two carts in the same axes: cart A moves at constant velocity, cart B starts from rest and its velocity increases uniformly. The lines cross.",
+ "Kaksi paikan kuvaajaa: tasaisessa liikkeessä suora, tasaisesti kiihtyvässä liikkeessä ylöspäin kaartuva käyrä. Kummankin kulmakerroin on nopeus.": "Two position graphs: a straight line for uniform motion and an upward-curving line for uniformly accelerated motion. The slope of each is the velocity.",
+ "kiihtyvä": "accelerating",
+ "Tunnistuskaavio: mitä tehtävä kertoo ja mitä käytetään.": "Recognition chart: what the task tells you and what to use.",
+ "nopeus pysyy samana": "velocity stays the same",
+ "kiihtyvyys pysyy samana": "acceleration stays the same",
+ "paikan kuvaaja, kysytään nopeutta": "position graph, velocity asked",
+ "kulmakerroin (tangentti)": "slope (tangent)",
+ "nopeuskuvaaja, kysytään siirtymää": "velocity graph, displacement asked",
+ "kuvaajan alle jäävä pinta-ala": "area under the graph",
+ "kaksi kappaletta kohtaa": "two objects meet",
+ "Vasemmalla paikan kuvaaja ajan funktiona, joka nousee ja pysyy sitten vaakasuorana. Oikealla sama liike tiellä: auto ajaa suoraan eteenpäin ja pysähtyy.": "On the left a position graph as a function of time that rises and then stays horizontal. On the right the same motion on a road: the car drives straight ahead and stops.",
+ "suora tie, ei mäkeä": "straight road, no hill",
+ "Kaksi autoa suoralla tiellä, positiivinen suunta oikealle. Molempien kiihtyvyys osoittaa vasemmalle. Yläauton nopeus osoittaa oikealle, joten se hidastuu; ala-auton nopeus vasemmalle, joten se kiihtyy.": "Two cars on a straight road, positive direction to the right. The acceleration of both points to the left. The upper car's velocity points right, so it slows down; the lower car's velocity points left, so it speeds up.",
+ "hidastuu": "slows down",
+ "vauhti kasvaa": "speed increases",
+ "Vinoon heitetty pallo radan korkeimmalla kohdalla: nopeus on vaakasuora. Vastauksessa kiihtyvyys g osoittaa alaspäin.": "A ball thrown at an angle at the highest point of its path: the velocity is horizontal. In the answer the acceleration g points downwards.",
+ "Bussin nopeuskuvaaja: nopeus kasvaa nollasta tasaisesti 25 sekunnin ajan ja pysyy sen jälkeen vakiona hetkeen 75 sekuntia.": "Velocity graph of a bus: the velocity rises uniformly from zero for 25 seconds and then stays constant until 75 seconds.",
+ "Bussin nopeuskuvaaja, jonka alle jäävä alue on jaettu kolmioon ja suorakulmioon.": "Velocity graph of a bus with the area under it split into a triangle and a rectangle.",
+ "Kahden pyöräilijän paikan kuvaajat: A:n suora on koko ajan B:n suoran yläpuolella, ja molemmat laskevat.": "Position graphs of two cyclists: A's line is above B's line all the time, and both slope downwards."
+}

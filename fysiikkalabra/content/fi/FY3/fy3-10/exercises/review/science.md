@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fcef4760da7dd749
+CONTENT-HASH: 8aba3a2ce1fe1411
 
 ## Blocking
+None.
 
 ## Polish
+- exercises/solutions.md:188 (fy3-10-L2-07) — 'paineen pieneneminen tilavuuden kasvaessa ei kerro lämpötilasta' sits loosely beside the new feedback, which says that from the same volume the pressure falls faster in the warmer gas — write 'pelkkä paineen pieneneminen ei kerro lämpötilasta'.
 
 ## Checked
-- Diff (exercises.json:384, fy3-10-L2-10, feedback on the reason "$n = p/(RT)$"): the wrong "$n = 41\,\text{mol}$" is gone. My previous Polish item asked for this, because $p/(RT) = 41\,\text{mol/m}^3$ is an amount per volume, not an amount.
-- The new wording ("ilman sitä tulos olisi sama mille tahansa huoneelle, vaikka komerolle") is physically right: without $V$ the result does not depend on the room's size. The reason stays wrong, and its feedback says why.
-- Recomputed: $10^{5}\cdot168/(8{,}31\cdot293{,}15) = 6{,}90\cdot10^{3}\,\text{mol}$, order of magnitude $10^{4}\,\text{mol}$. Nothing else changed, so exactly one option and one reason are still correct.
-- The hash was the same at the start and the end.
+- Delta review: the changed feedbacks of L2-07 and L2-10, read with their tasks and data; other tasks not re-read.
+- L2-07: pV is 243–244 kPa·l in series A and 304,5–306 kPa·l in series B. At constant T the slope is −pV/V², so from the same volume the pressure falls faster where pV is larger; the new feedback is right and states its condition. One option is correct.
+- L2-10: 56 m³ gives 2,3·10³ mol and 168 m³ gives 6,9·10³ mol; the added sentence follows the task's own rule (factor over 3, next power), so 10⁴ mol stays the only right option.
+- L2-10: 293/20 = 14,65, so 'noin 15-kertainen' is right.
+- Hash the same at the start and the end.

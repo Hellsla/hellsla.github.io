@@ -94,9 +94,9 @@
  {
   "setup": "const S=document.querySelector('#sim-root select'); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'2'); I(R[0],170); I(R[1],45); I(R[2],10);",
   "expr": "window.simState.d",
-  "expected": 160,
+  "expected": 20,
   "tol": 0.01,
-  "note": "angle between the axes 160°"
+  "note": "acute angle between the axes: 160° apart is 20°"
  },
  {
   "setup": "const S=document.querySelector('#sim-root select'); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'2'); I(R[0],90); I(R[1],45); I(R[2],90);",

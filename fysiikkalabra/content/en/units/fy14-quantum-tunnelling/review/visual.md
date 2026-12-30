@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a0f3206874d2d73a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: e16394144eabd27d
 
-1. Blocking: none. No stray asterisks, raw $ or \n in the built HTML (the only \n are LaTeX \nu and \neq); no horizontal overflow at 390 or 1280 px; answers open cleanly and math renders.
-2. Checked: box after the barrier figure (390 and 1280) and the de Broglie box after its formula paragraph, 390/1280.
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review of commits up to 3e5e98dda5, not a full review. Built English preview served locally, changed places captured at 360 and 1280 px; no KaTeX error, horizontal overflow or raw markup.
+- Explanation task: the sentence starter "two protons with … would …" and the opened model answer and criteria (360 px read).
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

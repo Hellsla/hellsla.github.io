@@ -2,7 +2,7 @@
 
 > **Miksi** Voyager 2 -luotaimen etäisyys kerrotaan välillä kilometreinä, välillä astronomisina yksikköinä ja välillä valotunteina, vaikka matka on aina sama?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: avaruus. Vasemmalla on Aurinko ja oikealla Voyager 2 -luotain. Niiden välissä on katkoviiva ja planeettoja. Viivan alla on kolme yhtä pitkää viivainta. Viivainten jakoviivat ovat eri tiheässä. Sama matka on mitattu kolmella eri yksiköllä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: avaruus. Vasemmalla on Aurinko ja oikealla Voyager 2 -luotain. Niiden välissä on katkoviiva ja planeettoja. Viivan alla on kolme yhtä pitkää viivainta. Viivainten jakoviivat ovat eri tiheässä. Sama matka on esitetty kolmella eri tavalla." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -11,7 +11,7 @@
 ### Suure, lukuarvo ja yksikkö
 Fysiikka kuvaa maailmaa ominaisuuksilla, joita voi mitata. Näitä ominaisuuksia sanotaan **suureiksi**. Pituus, massa, aika ja nopeus ovat suureita. Suureen arvon saa vertaamalla sitä sovittuun mittaan eli **yksikköön**. Arvo kirjoitetaan lukuarvon ja yksikön tulona eli lukuarvo kerrottuna yksiköllä, esimerkiksi kynän pituus $l = 12{,}0\,\text{cm}$. Lukuarvo ilman yksikköä ei kerro mitään. Luku 12 voisi tarkoittaa senttimetrejä, tunteja tai kilogrammoja. Suureen symboli kirjoitetaan kursiivilla ($l$, $m$, $t$). Yksikkö kirjoitetaan pystykirjaimilla ($\text{m}$, $\text{kg}$, $\text{s}$).
 
-<svg data-fig="quantity" data-style="house" viewBox="0 0 600 322" role="img" aria-label="Kaavakuva: suureen arvo on lukuarvo kertaa yksikkö. Viivaimella mitataan kynän pituus. Kynän kärki on nollakohdassa ja toinen pää 12,0 cm:n kohdalla, joten pituuden arvo on $l = 12{,}0\,\text{cm}$. Alla arvo on jaettu osiin: $l$ on suure, $12{,}0$ on lukuarvo ja $\text{cm}$ on yksikkö. Viivain ja kynä on piirretty mittakaavassa. Vaakasuunnassa 1 cm on 40 yksikköä." style="max-width:100%;font-size:24px">
+<svg data-fig="quantity" data-style="house" viewBox="0 0 600 322" role="img" aria-label="Kaavakuva: suureen arvo on lukuarvo kertaa yksikkö. Viivaimella mitataan kynän pituus. Kynän kärki on nollakohdassa ja toinen pää 12,0 cm:n kohdalla, joten pituuden arvo on $l = 12{,}0\,\text{cm}$. Alla arvo on jaettu osiin: $l$ on suure, $12{,}0$ on lukuarvo ja $\text{cm}$ on yksikkö. Viivain ja kynä on piirretty mittakaavassa. Vaakasuunnassa 1 cm on noin 39 yksikköä." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-quantity.webp" x="0" y="0" width="600" height="332.5" preserveAspectRatio="none"/>
   <foreignObject x="50.2" y="101.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="127.6" y="101.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
@@ -37,7 +37,7 @@ Lukuarvo ilman yksikköä ei kerro mitään. Luku 12 voisi tarkoittaa senttimetr
 ```
 
 ### SI-järjestelmä
-Metrin pitää olla sama kaikkialla maailmassa. Siksi tiedeyhteisö on sopinut yhteisestä yksikköjärjestelmästä, **SI-järjestelmästä**. Siinä on seitsemän perussuuretta, ja jokaisella on oma perusyksikkönsä. Kaikki muut suureet johdetaan perussuureista eli saadaan niistä kertomalla ja jakamalla. Nopeus on pituus jaettuna ajalla, joten nopeuden yksikkö on $\text{m/s}$. Pinta-alan yksikkö on $\text{m}^2$.
+Metrin pitää olla sama kaikkialla maailmassa. Siksi tiedeyhteisö on sopinut yhteisestä yksikköjärjestelmästä, **SI-järjestelmästä**. Siinä on seitsemän perussuuretta, ja jokaisella on oma perusyksikkönsä. Kaikki muut suureet johdetaan perussuureista eli saadaan niistä kertomalla ja jakamalla. Niitä sanotaan **johdannaissuureiksi**, ja niiden yksikkö on **johdannaisyksikkö**. Nopeus on pituus jaettuna ajalla, joten nopeuden yksikkö on $\text{m/s}$. Pinta-alan yksikkö on $\text{m}^2$.
 
 | Perussuure | Symboli | SI-yksikkö |
 |---|---|---|
@@ -54,7 +54,7 @@ Tällä kurssilla tarvitset eniten kolmea ensimmäistä. Muut perussuureet tulev
 <figure class="unit-photo"><img src="pics/fy1/nist-4-kibble-balance.webp" alt="Monimutkainen metallinen laite tummaa taustaa vasten."><figcaption>NIST-4-Kibble-vaaka Yhdysvalloissa. Kilogramma määritellään nykyään luonnonvakion avulla. Tällaisella vaa'alla massa voidaan mitata tämän määritelmän mukaan.</figcaption></figure>
 
 ### Etuliitteet ja kymmenpotenssit
-Metri sopii huoneen mittaamiseen. Se ei sovi atomille eikä Neptunukselle. Siksi yksikön eteen liitetään **etuliite**. Etuliite on kymmenpotenssin lyhenne: $1\,\text{km} = 10^{3}\,\text{m}$ ja $1\,\text{mm} = 10^{-3}\,\text{m}$. Yleisimmät etuliitteet etenevät tuhannen kertoimen portain. Poikkeuksia ovat esimerkiksi senti $10^{-2}$ ja desi $10^{-1}$. Suuret ja pienet luvut kirjoitetaan kymmenpotenssimuodossa $a\cdot10^{n}$. Siinä $1 \le a < 10$ ja $n$ on kokonaisluku. Esimerkiksi Maan ja Auringon etäisyys on $1{,}5\cdot10^{11}\,\text{m} = 1{,}5\cdot10^{8}\,\text{km}$.
+Metri sopii huoneen mittaamiseen. Se ei sovi atomille eikä Neptunukselle. Siksi yksikön eteen liitetään **etuliite**. Etuliite on kymmenpotenssin lyhenne: $1\,\text{km} = 10^{3}\,\text{m}$ ja $1\,\text{mm} = 10^{-3}\,\text{m}$. Näin syntyy **kerrannaisyksikkö** eli isompi tai pienempi yksikkö. Yleisimmät etuliitteet etenevät tuhannen kertoimen portain. Poikkeuksia ovat esimerkiksi senti $10^{-2}$ ja desi $10^{-1}$. Suuret ja pienet luvut kirjoitetaan kymmenpotenssimuodossa $a\cdot10^{n}$. Siinä $1 \le a < 10$ ja $n$ on kokonaisluku. Esimerkiksi Maan ja Auringon etäisyys on $1{,}5\cdot10^{11}\,\text{m} = 1{,}5\cdot10^{8}\,\text{km}$.
 
 <svg data-fig="prefixes" data-style="house" viewBox="0 0 600 290" role="img" aria-label="Etuliitteet ovat kymmenpotenssien lyhenteitä. Kahdeksan laatikkoa kuvaa kertoimet nano $10^{-9}$, mikro $10^{-6}$, milli $10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Nuolten välillä kerroin kasvaa joka askeleella tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin." style="max-width:100%;font-size:24px">
   <rect x="22" y="54" width="52" height="58" rx="8" fill="#d0e6fb" stroke="#727e8a" stroke-width="1.75"/>
@@ -134,7 +134,7 @@ Yksikkö valitaan niin, että lukuarvo on helppo lukea. Luvussa *Fysiikka tietee
 
 | Rakenne | Koko tai etäisyys | Yksikkö | Yksikön arvo |
 |---|---|---|---|
-| **Atomiydin** | noin $10^{-15}\,\text{m}$ | femtometri | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
+| **Atomiydin** | $10^{-15}$–$10^{-14}\,\text{m}$ | femtometri | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
 | **Atomi** | noin $10^{-10}\,\text{m}$ | nanometri | $1\,\text{nm} = 10^{-9}\,\text{m}$ |
 | **Punasolu** | noin $10^{-5}\,\text{m}$ | mikrometri | $1\,\mu\text{m} = 10^{-6}\,\text{m}$ |
 | **Maa** | noin $10^{7}\,\text{m}$ | kilometri | $1\,\text{km} = 10^{3}\,\text{m}$ |
@@ -144,9 +144,9 @@ Yksikkö valitaan niin, että lukuarvo on helppo lukea. Luvussa *Fysiikka tietee
 Esimerkiksi vetyatomin halkaisija on $0{,}11\,\text{nm}$ ja protonin halkaisija $1{,}7\,\text{fm}$. Yksikkö ei muuta kokoa. Se muuttaa vain kirjoitustapaa. Astronominen yksikkö ja valovuosi eivät ole SI-yksiköitä. Ne on kuitenkin määritelty metreinä, joten ne voi aina muuntaa metreiksi.
 
 ### Merkitsevät numerot
-Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Laske mukaan kaikki numerot ensimmäisestä nollasta eroavasta numerosta alkaen. Myös desimaaliluvun loppunollat ovat merkitseviä. Luvussa $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja luvussa $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto näyttää tarkkuuden: luvussa $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja luvussa $3\cdot10^{8}$ yksi. Pelkässä kokonaisluvussa loppunollat voivat olla merkitseviä tai vain paikanvaraajia. Luvusta $384\,400\,\text{km}$ ei näe, onko tarkkuus sata, kymmenen vai yksi kilometri. Kirjoita siksi tarkkuus näkyviin kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa).
+Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Aloita ensimmäisestä numerosta, joka ei ole nolla, ja laske siitä alkaen kaikki numerot. Myös desimaaliluvun loppunollat ovat merkitseviä. Luvussa $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja luvussa $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto näyttää tarkkuuden: luvussa $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja luvussa $3\cdot10^{8}$ yksi. Kokonaisluvun loppunollat eivät yleensä ole merkitseviä: teho $1500\,\text{W}$ luetaan tavallisesti kahden merkitsevän numeron arvoksi. Asiayhteys voi kuitenkin tehdä niistä merkitseviä. Esimerkiksi mittarin lukemassa $230\,\text{V}$ on kolme merkitsevää numeroa. Sen voi päätellä tilanteesta. Tehtävän asettama aikaväli tai lukumäärä, kuten $10\,\text{min}$, on tarkka. Se ei rajoita tuloksen merkitseviä numeroita.
 
-Tämän kirjan tehtävissä mitatun tai nimellisarvon loppunollat luetaan merkitseviksi, ellei tehtävä toisin sano. Luvussa $230\,\text{V}$ on kolme merkitsevää numeroa. Tehtävän asettama aikaväli tai lukumäärä, kuten $10\,\text{min}$, on sen sijaan tarkka. Se ei rajoita tuloksen merkitseviä numeroita.
+Joskus tarkkuuden pitää näkyä itse luvusta. Kirjoita luku silloin kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa).
 
 Kerto- ja jakolaskun tulos annetaan niin monella merkitsevällä numerolla kuin epätarkimmassa tekijässä on. Pyöristä vasta lopuksi. Tarkoilla luvuilla, kuten muunnoskertoimella $1000$, ei ole rajoittavaa vaikutusta. Esimerkiksi $1{,}85\,\text{m}\cdot0{,}92\,\text{m} = 1{,}702\,\text{m}^2$ pyöristetään arvoon $1{,}7\,\text{m}^2$.
 
@@ -158,6 +158,41 @@ Kun vaihdat yksikköä, suure ei muutu. Vain sen kirjoitustapa muuttuu. Muunnos 
 ```
 
 Toiseen suuntaan $1\,\text{m} = 0{,}001\,\text{km}$, joten $350\,\text{m} = 350\cdot0{,}001\,\text{km} = 0{,}35\,\text{km}$. Tarkista tulos aina päättelemällä. Pienemmässä yksikössä lukuarvo on suurempi, koska pieniä yksiköitä tarvitaan enemmän. Pinta-alan yksikkö on kahden pituuden tulo, joten $$\begin{aligned} 1\,\text{km}^2 &= 1000\,\text{m}\cdot1000\,\text{m} \\ &= 10^{6}\,\text{m}^2 \end{aligned}$$.
+
+Kun sivu on $1000$ kertaa pidempi, pinta-ala on $1000 \cdot 1000$ kertaa suurempi.
+
+<svg data-fig="km2" viewBox="0 0 600 600" role="img" aria-label="Kaavakuva: neliön sivu on 1 km eli 1000 m. Neliö on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000. Ruutuja on siis 1000 · 1000 = 1 000 000 = 10^6, eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama." style="max-width:100%;font-size:24px">
+  <rect x="120" y="80" width="400" height="400" fill="#eef5f9"/>
+  <rect x="120" y="80" width="400" height="56" fill="#d0e6fb"/>
+  <rect x="120" y="80" width="56" height="56" fill="#ffc078"/>
+  <line x1="176" y1="80" x2="176" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="232" y1="80" x2="232" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="288" y1="80" x2="288" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="464" y1="80" x2="464" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="136" x2="520" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="192" x2="520" y2="192" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="248" x2="520" y2="248" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="424" x2="520" y2="424" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="120" y="80" width="400" height="400" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="366" y="93.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\cdots$</div></foreignObject>
+  <foreignObject x="366" y="205.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\cdots$</div></foreignObject>
+  <foreignObject x="138" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\vdots$</div></foreignObject>
+  <foreignObject x="250" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\vdots$</div></foreignObject>
+  <foreignObject x="366" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\ddots$</div></foreignObject>
+  <foreignObject x="119" y="93.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1\,\text{m}^2$</div></foreignObject>
+  <line x1="280" y1="50" x2="133" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M121,50 L134,44 L134,56 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="360" y1="50" x2="507" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M519,50 L506,56 L506,44 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="278.5" y="35.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\,\text{m}$</div></foreignObject>
+  <line x1="80" y1="232" x2="80" y2="93" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M80,81 L86,94 L74,94 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="328" x2="80" y2="467" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M80,479 L74,466 L86,466 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="38.5" y="265.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\,\text{m}$</div></foreignObject>
+  <foreignObject x="142" y="495.5" width="356" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\ \text{ruutua rivissä},\ 1000\ \text{riviä}$</div></foreignObject>
+  <foreignObject x="165.5" y="540" width="309" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$1000 \cdot 1000 = 10^{6}\ \text{ruutua}$</div></foreignObject>
+</svg>
 
 Tähtitieteessä kilometri on liian pieni yksikkö. **Astronominen yksikkö** $\text{AU}$ on sovittu pituusyksikkö. Se on suunnilleen yhtä suuri kuin Maan ja Auringon keskimääräinen etäisyys: $$\begin{aligned} 1\,\text{AU} &= 149\,597\,870{,}7\,\text{km} \\ &\approx 1{,}496\cdot10^{8}\,\text{km} \end{aligned}$$. Myös valovuosi on pituusyksikkö eikä aikayksikkö. Se on matka, jonka valo kulkee tyhjiössä vuodessa, noin $9{,}46\cdot10^{12}\,\text{km}$.
 

@@ -129,7 +129,7 @@ Vastaa:
 3. Oletetaan, että jokaisessa mittauksessa matkaan tai aikaan on tullut sama vakiovirhe, esimerkiksi koska matka on mitattu mikrofonin väärästä kohdasta. Miten se vaikuttaa tulokseesi valitsemallasi käsittelytavalla?
 
 ::: tuki OO
-**Kuvaaja ja sen akselit.** Valitse pystyakselille matka $d$ ja vaaka-akselille kulkuajan keskiarvo $t_2 - t_1$. Mallin $d = v \cdot (t_2 - t_1)$ mukaan kuvaaja on origon kautta kulkeva suora, jonka kulmakerroin on äänen nopeus $v$.
+**Kuvaaja ja sen akselit.** Valitse pystyakselille matka $d$ ja vaaka-akselille kulkuajan keskiarvo $t_2 - t_1$. Mallin $d = v \cdot (t_2 - t_1)$ mukaan kuvaaja on origon kautta kulkeva suora, jonka kulmakerroin on äänen nopeus $v$. Muunna ajat ennen sovitusta sekunneiksi ($1\,\text{ms} = 0{,}001\,\text{s}$), niin kulmakertoimen yksikkö on $\text{m/s}$.
 
 <svg data-fig="model" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja: mikrofonien välinen matka d kulkuajan t kaksi miinus t yksi funktiona mallin mukaan. Kuvaaja on origon kautta kulkeva suora, jonka kulmakerroin on äänen nopeus v. Katkoviivalla on sen kanssa yhdensuuntainen suora, joka ei kulje origon kautta: näin käy, jos jokaisessa matkassa on sama vakiovirhe. Kulmakerroin ei silloin muutu. Kuvaajassa ei ole mittauspisteitä." style="max-width:100%;font-size:24px">
   <line x1="89" y1="310" x2="484" y2="310" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

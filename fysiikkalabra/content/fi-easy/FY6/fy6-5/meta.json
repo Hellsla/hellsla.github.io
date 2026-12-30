@@ -41,5 +41,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sarjaankytkenta": "Sarjaankytkennässä sama virta kulkee kaikkien osien läpi.",
+    "card:fy6-rinnankytkenta": "Rinnankytkennän jokaisessa haarassa on sama jännite.",
+    "card:fy6-ohmin-laki": "Vastuksen jännite on $U = RI$.",
+    "card:fy6-jannite": "Jännite kertoo, kuinka paljon energiaa muuttuu yhtä varausyksikköä kohti."
+  }
 }

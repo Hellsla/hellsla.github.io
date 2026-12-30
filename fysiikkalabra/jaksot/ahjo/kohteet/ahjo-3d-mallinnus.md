@@ -29,7 +29,7 @@ Työ kestää yhden noin 75 minuutin kerran. Malli tulostetaan [3D-tulostuksen a
 
 Työn jälkeen osaat
 
-- mitata kappaleen työntömitalla ja kirjata mitat yksiköineen
+- mitata kappaleen työntömitalla ja kirjata mitat yksikköineen
 - rakentaa mallin perusmuodoista lisäämällä ja poistamalla kappaleita
 - selittää, mitä välys tarkoittaa ja miksi tulostettavan osan mitat eivät voi olla täsmälleen samat kuin vastakappaleen
 - tallentaa mallin tulostettavaan muotoon (STL tai 3MF)

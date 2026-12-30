@@ -31,5 +31,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "Liikeyhtälössä suunta alaspäin valitaan positiiviseksi.",
+    "card:fy4-newtonin-ensimmainen-laki": "Kun voimat kumoavat toisensa, nopeus ei muutu.",
+    "card:fy4-tangentin-kulmakerroin": "$(t, v)$-kuvaajan tangentin kulmakerroin on putoajan kiihtyvyys.",
+    "card:fy4-paino": "Paino $G = mg$ on voima, joka vetää putoajaa alaspäin."
+  }
 }

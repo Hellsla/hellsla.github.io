@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 10e7420d7c2eb986
-SCOPE: delta added-exercise from e9e7e93f13bca666 base 7c23a78e2fbb
+CONTENT-HASH: 783755680084d258
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy6-13-L1-11 solution, Assumptions — straight quotation marks "about"/"noin" in the Assumptions row — use typographic quotes (English “about”, Finnish ”noin”).
+- [Minor] 13-25 dielectric table at 390 px (not changed now) — the columns εr and Emax are so close that "2.1 60" nearly reads as one entry — add column spacing in the shared table style.
+- [Minor] figures.json, constant-current graph description — "at mid-height" but the line is drawn at about a third of the axis height — write "at a constant low level" (and in the Finnish source) at the next figure change.
 
 ## Checked
-- Delta: added exercise fy6-13-L1-11 (level 1); opened the last open-exercises captures of level 1 at 1280 px (single 664 px reading column: question, options with feedback, answer, full solution, reasonableness) in lesson review/shots, current for this hash.
-- The packet has no 360 px capture of the new exercise; check_layout.py at 360 px on the page (all three languages, every solution open) passed, so I judged the 664 px column captures for typography and language.
-- Formulas (powers of ten, units upright with thin space, fractions, aligned rows, : for division), order principle, estimate, exact calculation, answer, reasonableness: render cleanly. The set still reads as one.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 13-16 (L2-05), 13-25 (L3-05), whole cards; the four current–time option graphs of the check task with their new English aria-labels read from the page.
+- Re-set chains (2.67, (60/14)², 18.4/2.67) render cleanly; descriptions are in English and match the four shapes. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 (English text) · accessibility 4

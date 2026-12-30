@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 10dcc37622894418
+CONTENT-HASH: 185cf9813598353f
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the tolerance of s3 c (2 % to 2.5 %); the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-s7 c: the equation criterion partly repeats the `own` criterion (half-wavelength comparison); acceptable.
+- s3 c: the common mistake the solution names, a line forced through the origin, gives 9.58 m/s², and the field accepts it (9.6 was accepted before too). No tolerance that accepts correct readings can separate it; the criteria for the graph do. No change needed.
+
 ## Checked
-Part points sum to 15 in s7 (4+3+4+4) and s8 (4+3+5+3). Recomputed: lambda=343.4/343=1.001 m (3 s.f. 1.00), f=343.4/0.50=686.8 -> 690 Hz, lambda=2*1.20/4=0.600 m, f3=37.5 -> 38 Hz, 0.80 m > 0.600 m.
-New units_precision, equation and reasonableness criteria match the model solutions and the data's significant figures.
+- Least squares of (l, T²): slope 4.040 s²/m, g = 9.77 m/s²; from the read points 4.0375 s²/m, 9.78 m/s².
+- Band 9.54–10.02 m/s²: 9.8, 9.9, 9.6 and 10 accepted on the page; 10.1 is "close"; the slope 4.04 given as g is rejected.
+- The plain Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).

@@ -1,0 +1,10 @@
+{
+ "Käämi pyörii N- ja S-napojen välissä, ja sen jännite vaihtelee sinimuotoisesti.": "A coil rotates between N and S poles, and its voltage varies sinusoidally.",
+ "Käämi akselin suunnasta katsottuna homogeenisessa magneettikentässä, joka osoittaa oikealle.": "A coil seen along its axis of rotation in a uniform magnetic field that points to the right.",
+ "Käämi on kääntynyt kulman fii asennosta, jossa sen taso oli kohtisuorassa kenttää vastaan. Kentän suunnasta katsottuna pinta-alasta näkyy vain A kertaa kosini fii.": "The coil has turned through an angle phi from the position in which its plane was perpendicular to the field. Seen from the direction of the field, only A times cosine phi of the area is visible.",
+ "Periaatekuva: kestomagneetti pyörii paikallaan olevan käämin sisällä. Käämi on piirretty halkileikkauksena, sen akseli on vaakasuorassa, ja se on kytketty lamppuun.": "Schematic figure: a permanent magnet rotates inside a stationary coil. The coil is drawn in section, its axis is horizontal, and it is connected to a lamp.",
+ "käämi paikallaan": "fixed coil",
+ "Suorakulmainen käämi, sivut 4,0 cm ja 5,0 cm, pyörii N- ja S-napojen välissä.": "A rectangular coil, sides 4.0 cm and 5.0 cm, rotates between N and S poles.",
+ "kierrosta": "turns",
+ "Kytkentä: generaattori, jonka huippujännite on 18 V, ja 12 ohmin vastus.": "Circuit: a generator with a peak voltage of 18 V and a resistor of 12 ohms."
+}

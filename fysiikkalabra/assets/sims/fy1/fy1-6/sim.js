@@ -23,6 +23,8 @@ new p5((p) => {
   const GX = (t) => G.x0 + t / T * (G.x1 - G.x0), GY = (v) => G.y0 - v / 40 * (G.y0 - G.y1);
 
   const restart = () => { tau = 0; tmax = 0; running = false; sl.value(0); };
+  let stop = null;                                                          // an investigation's locked clock: Pudota replays the fall up to it, not past it
+  const end = () => (stop === null ? T : stop);
   const toTime = (t) => { tau = Math.min(T, Math.max(0, Number(t))); tmax = Math.max(tmax, tau); };
 
   p.setup = () => {
@@ -32,7 +34,7 @@ new p5((p) => {
     btn = p.createButton(__('pudota')).parent(controls);
     btn.elt.addEventListener('click', () => {
       if (running) { running = false; return; }
-      if (tau >= T) { tau = 0; tmax = 0; }                                 // replay from the start
+      if (tau >= end()) { tau = 0; tmax = 0; }                             // replay from the start
       running = true;
     });
     const bR = p.createButton(__('alusta')).parent(controls); bR.elt.addEventListener('click', restart);
@@ -46,7 +48,7 @@ new p5((p) => {
     const lv = p.createElement('label').parent(controls); p.createSpan(__('nopeus_toisto')).parent(lv); selSp = p.createSelect().parent(lv);
     for (const [txt, v] of [[__('hidas'), 0.5], [__('normaali'), 1], [__('nopea'), 2]]) selSp.option(txt, v);
     selSp.selected('1');                                                  // pace only; every quantity follows simulated time
-    const scrub = () => { running = false; toTime(sl.value()); };         // the student drags the clock: playback stops
+    const scrub = () => { running = false; stop = sl.elt.disabled ? Number(sl.value()) : null; toTime(sl.value()); };         // the student drags the clock: playback stops
     sl.elt.addEventListener('input', scrub); sl.elt.addEventListener('change', scrub);
     p.textFont('Arial');
     restart();
@@ -60,7 +62,8 @@ new p5((p) => {
 
   p.draw = () => {
     const sp = Number(selSp.value()), air = selEnv.value() === '1', mA = Number(slA.value()), mB = Number(slB.value());
-    if (running) { toTime(tau + Math.min(p.deltaTime, 100) / 1000 * sp); sl.value(tau); if (tau >= T) running = false; }
+    if (!sl.elt.disabled) stop = null; else if (stop === null) stop = Number(sl.value());
+    if (running) { toTime(Math.min(end(), tau + Math.min(p.deltaTime, 100) / 1000 * sp)); sl.value(Math.floor(tau * 2) / 2); if (tau >= end()) running = false; }
     const vA = speed(mA, tau, air), vB = speed(mB, tau, air), yA = fallen(mA, tau, air), yB = fallen(mB, tau, air);
     const qA = tau > 0 ? vA / tau : null, qB = tau > 0 ? vB / tau : null;      // v/t: the speed gained per second (starting from rest)
     lSl.html(__('hetki', { tau: tx(tau, 1) }));
@@ -166,21 +169,21 @@ new p5((p) => {
     for (let v = 10; v <= 40; v += 10) p.line(G.x0, GY(v), G.x1, GY(v));
     // the law v = g t, faint and dashed
     p.stroke(120); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 6]); p.line(GX(0), GY(0), GX(T), GY(g * T)); p.drawingContext.setLineDash([]);
-    for (const [c, m, sq] of [[COL.A, mA, true], [COL.B, mB, false]]) {
-      p.noFill(); p.strokeJoin(p.ROUND);
-      for (const [w, al] of [[9, 46], [3.2, 255]]) {                      // a soft glow under the line, then the line
-      p.stroke(...c, al); p.strokeWeight(w);
-      if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.05) p.vertex(GX(s), GY(speed(m, s, air))); p.vertex(GX(tmax), GY(speed(m, tmax, air))); p.endShape(); }
-      }
+    // A is drawn wider and with larger dots underneath B, so both stay visible when the curves coincide (vacuum)
+    p.noFill(); p.strokeJoin(p.ROUND);
+    const curve = (m) => { if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.05) p.vertex(GX(s), GY(speed(m, s, air))); p.vertex(GX(tmax), GY(speed(m, tmax, air))); p.endShape(); } };
+    for (const [c, m, w] of [[COL.A, mA, 13], [COL.B, mB, 9]]) { p.stroke(...c, 46); p.strokeWeight(w); curve(m); }   // soft glows under both lines
+    for (const [c, m, w, circle] of [[COL.A, mA, 7, true], [COL.B, mB, 3.2, false]]) {
+      p.noFill(); p.stroke(...c); p.strokeWeight(w); curve(m);
       p.stroke(255); p.strokeWeight(1.5); p.fill(...c);
-      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (sq) p.circle(GX(s), GY(speed(m, s, air)), 8); else p.rect(GX(s) - 4, GY(speed(m, s, air)) - 4, 8, 8, 1.5); }
+      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (circle) p.circle(GX(s), GY(speed(m, s, air)), 14); else p.rect(GX(s) - 4, GY(speed(m, s, air)) - 4, 8, 8, 1.5); }
     }
     // the present moment: a dashed vertical line and a ring on each line
     p.stroke(90); p.strokeWeight(1.2); p.drawingContext.setLineDash([5, 5]); p.line(GX(tau), G.y0, GX(tau), G.y1); p.drawingContext.setLineDash([]);
-    for (const [c, m] of [[COL.A, mA], [COL.B, mB]]) { const px = GX(tau), py = GY(speed(m, tau, air));
+    for (const [c, m, d] of [[COL.A, mA, 20], [COL.B, mB, 12]]) { const px = GX(tau), py = GY(speed(m, tau, air));
       p.noStroke(); p.fill(...c, 50); p.circle(px, py, 24);                                                // halo: this is now
       if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(...c, 150 * (1 - q)); p.strokeWeight(2); p.circle(px, py, 14 + 26 * q); }   // a ring spreads from it while the clock runs
-      p.fill(255); p.stroke(...c); p.strokeWeight(3); p.circle(px, py, 12); }
+      p.fill(255); p.stroke(...c); p.strokeWeight(3); p.circle(px, py, d); }
     // axes
     p.stroke(60); p.strokeWeight(1.5); p.noFill(); p.line(G.x0, G.y0, G.x1 + 8, G.y0); p.line(G.x0, G.y0, G.x0, G.y1 - 8);
     p.noStroke(); p.fill(60);
@@ -191,7 +194,7 @@ new p5((p) => {
     lab('$v\\ (\\text{m/s})$', G.x0 - 8, G.y1 - 24, 'r', fh);
     // legend: the same colours and markers as in the scene and the graph
     const lx = G.x0 + 14, ly = G.y1 + 18;
-    p.stroke(...COL.A); p.strokeWeight(3.2); p.line(lx, ly, lx + 26, ly); p.fill(...COL.A); p.stroke(255); p.strokeWeight(1.5); p.circle(lx + 13, ly, 8);
+    p.stroke(...COL.A); p.strokeWeight(7); p.line(lx, ly, lx + 26, ly); p.fill(...COL.A); p.stroke(255); p.strokeWeight(1.5); p.circle(lx + 13, ly, 14);
     p.stroke(...COL.B); p.strokeWeight(3.2); p.line(lx, ly + ts(24), lx + 26, ly + ts(24)); p.fill(...COL.B); p.stroke(255); p.strokeWeight(1.5); p.rect(lx + 9, ly + ts(24) - 4, 8, 8, 1.5);
     lab('$\\text{A}$', lx + 34, ly + fh * 0.36, 'l', fh);
     lab('$\\text{B}$', lx + 34, ly + ts(24) + fh * 0.36, 'l', fh);
@@ -201,7 +204,7 @@ new p5((p) => {
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || [35, 35, 35])); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === COL.A ? [179, 84, 0] : col || [35, 35, 35])); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
   // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline
@@ -210,5 +213,6 @@ new p5((p) => {
     stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.map((v) => Math.min(255, Math.round(v))).join(',')})`));
     c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                         // Finnish decimal comma inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);   // page language's decimal sign inside LaTeX
 });

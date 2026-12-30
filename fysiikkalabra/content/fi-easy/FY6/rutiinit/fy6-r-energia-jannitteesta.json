@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Energia jännitteestä",
+ "variantit": {
+  "ioni": {
+   "tilanne": {
+    "alfa": "Alfahiukkanen (sen varaus on $2e$) on aluksi paikallaan. Jännite ${{U}}\\,\\text{kV}$ saa sen liikkeelle.",
+    "ioni": "Ioni (sen varaus on $3e$) on aluksi paikallaan. Jännite ${{U}}\\,\\text{kV}$ saa sen liikkeelle."
+   },
+   "kysymys": "Kuinka suuri liike-energia sille tulee? Vastaa kiloelektronivoltteina (keV).",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{kV}$ ja varaus $q={{q}}e$. Kysytään: liike-energia.",
+    "**Idea.** Sähkökenttä tekee työtä, ja hiukkanen saa liike-energiaa.",
+    "**Kaava.** $\\Delta E=qU$",
+    "**Yksiköt.** Kun varaus $e$ kulkee jännitteen $1\\,\\text{kV}$, se saa energian $1\\,\\text{keV}$.",
+    "**Sijoita.** $\\Delta E={{q}}e\\cdot {{U}}\\,\\text{kV}$",
+    "**Vastaus.** $\\Delta E={{a}}\\,\\text{keV}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Suurempi jännite antaa enemmän energiaa."
+   ],
+   "kuva_alt": "Kuvassa on kaksi varattua levyä. Niiden välissä on positiivinen hiukkanen."
+  },
+  "pallo": {
+   "tilanne": "Pienen pallon varaus on $+{{Q}}\\,\\text{nC}$. Se siirtyy levyltä toiselle. Levyjen jännite on ${{U}}\\,\\text{kV}$.",
+   "kysymys": "Kuinka suuren työn sähkökenttä tekee? Vastaa mikrojouleina.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $q={{Q}}\\,\\text{nC}$ ja $U={{U}}\\,\\text{kV}$. Kysytään: työ $W$.",
+    "**Idea.** Työ on varaus kertaa jännite.",
+    "**Kaava.** $W=qU$",
+    "**Yksiköt.** $1\\,\\text{nC}\\cdot 1\\,\\text{kV}=10^{-9}\\,\\text{C}\\cdot 10^{3}\\,\\text{V}=1\\,\\mu\\text{J}$",
+    "**Sijoita.** $W={{Q}}\\,\\text{nC}\\cdot {{U}}\\,\\text{kV}$",
+    "**Vastaus.** $W={{a}}\\,\\mu\\text{J}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Vastauksen yksikkö on mikrojoule."
+   ],
+   "kuva_alt": "Kuvassa on kaksi varattua levyä. Niiden välissä on positiivinen hiukkanen."
+  }
+ },
+ "virheet": {
+  "ioni-yksi-e": "Varaus on monta kertaa $e$, ei yksi.",
+  "ioni-kv": "Tämä on eV. Vastaa keV.",
+  "pallo-jako": "Kerro: $W=qU$."
+ }
+}

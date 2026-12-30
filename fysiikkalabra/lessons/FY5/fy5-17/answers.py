@@ -24,7 +24,7 @@ a["fy5-17-L2-04"] = d_quake / 6.0                     # P travel time t_P = d / 
 a["fy5-17-L3-01"] = (343 + 10) * 40e-3 / 2            # bat flying at 10 m/s to a wall, echo after 40 ms: 2d − v_b t = v t -> d = (v + v_b) t / 2 = 7,06 m (stationary bat 6,86 m)
 t_fat = 2 * 0.040 / 1450                              # two layers: 4,0 cm of fat at 1450 m/s, there and back: 55,17 µs
 d_muscle = 1580 * (80.0e-6 - t_fat) / 2               # the rest of 80,0 µs in muscle at 1580 m/s: 0,01962 m
-a["fy5-17-L3-02"] = (0.040 + d_muscle) * 100          # depth below the skin 5,96 cm (one speed 1540 m/s would give 6,16 cm)
+a["fy5-17-L3-02"] = d_muscle * 100                       # thickness of the muscle layer 1,96 cm (one speed 1540 m/s would give 2,16 cm, all muscle speed 2,32 cm)
 a["fy5-17-L3-03"] = 200 * math.sqrt(10 / 4000)        # tsunami period constant: λ = vT ∝ √h, 200 km at 4000 m -> 10,0 km at 10 m
 # Added exercises (bank): level 1 (L1-06..08 are multiple choice, no number)
 # Level 2
@@ -42,7 +42,7 @@ _seg = [(300e3, 4000), (100e3, 1000), (20e3, 50)]     # tsunami over three stret
 a["fy5-17-L3-05"] = sum(s_ / math.sqrt(g * h_) for s_, h_ in _seg) / 60   # 3427 s = 57,1 min -> 57 min
 # Added: MAFY lookup (water 0 °C, 1402,4 m/s) and A-scan figure task (echoes B 50 µs, C 90 µs)
 a["fy5-17-L1-09"] = 1402.4 * 0.020 / 2                  # echo sounder under ice, 20 ms: d = 14,024 m -> 14,0 m
-a["fy5-17-L2-09"] = 1540 * 90e-6 / 2 * 100    # depth of the bone boundary C from the skin: echo at 90 µs -> 6,93 cm
+a["fy5-17-L2-09"] = 1540 * (90 - 20) * 1e-6 / 2 * 100   # gap in depth between boundaries A and C: echoes at 20 and 90 µs -> 5,39 cm
 # Added: source task on the Institute of Seismology's earthquake pages (teacher's FY5-A4), part c)
 _tS, _tP = 100 / 3.5, 100 / 6.0                         # 100 km at vS = 3,5 and vP = 6,0 km/s: 28,571 s and 16,667 s
 a["fy5-17-L2-10"] = _tS - _tP                           # Δt = 11,905 s -> 12 s (two figures, the speeds)

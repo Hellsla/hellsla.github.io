@@ -1,18 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 6a18abcd9e48b83e
+CONTENT-HASH: 081b9961c12e51d6
 
 ## Blocking
 
 ## Polish
-- inquiry.json tarkistus-3 model — "joten kela ei liikkuisi": a uniform field gives the closed coil no net force, but a field across its axis would still give a torque — "joten kelaan ei kohdistuisi kokonaisvoimaa eikä se liikkuisi akselin suuntaan" (the lesson's "kelaa ei työntäisi mikään" is already right).
-- inquiry.json check-1 correct feedback — "puolen kierroksen jälkeen takaisin" does not match the theory and the pysähdy, where the forces turn the loop back once it passes the position perpendicular to the field — "kun silmukka on ohittanut asennon, jossa se on kohtisuorassa kenttää vastaan, voimat kääntäisivät sitä takaisin".
-- lesson.md "Kahden virtajohtimen välinen voima" — B₁ = μ₀I₁ : (2πr) holds for a long straight wire, and that condition is not said here — "Kahden pitkän rinnakkaisen virtajohtimen …".
-- lesson.md Kaiutin, last sentence — "muuttuu … sisäenergiaksi": the guardrail wording goes on "joka siirtyy lämpönä ympäristöön". Optional.
+- lesson.md:114 — the former ampere definition gives "virta on 1 A" without saying that both wires carry the same current — "kun kummassakin johtimessa kulkee sama virta".
+- lesson.md:187 — the summary gives B₁ = μ₀I₁ : (2πr) without its condition, which the theory now states — add "pitkien suorien johtimien".
+- inquiry.json:104 — "Vain johtimen vaakasuora alaosa on kentässä", but the side view draws the leads' lower ends between the poles — say that forces on the leads are horizontal wherever they are in the field.
+- inquiry.json:18 — a mains table fan usually has an AC motor whose field comes from coils — "magneetti tai sähkömagneetti" would be exact.
 
 ## Checked
-- The diff since main (`git diff origin/main`) changes only how sim.js draws: background gradient, table and shadows, shaded stand, scale and pole pieces, layered copper wire, white edges on field lines and arrows. `state()`, the force sign, simState, the adapter, the controls, the label positions and the texts are unchanged.
-- Before and after captures (alku, a0, I4-a90, I-neg-a45; 390 and 1280 px): the readings, arrow directions, ⊙/⊗ symbols and α arc are identical. The new shading hides no label or arrow. At α = 0 the reading is 245,30 g and no force is drawn. The I4-a90 state (247,75 g) is 4 A with magnet B, and I-neg-a45 (242,71 g) is −6 A, 45°, magnet B. Both match my numbers.
-- One script recomputed every number with my own formulas: pysähdy 0,25 N; the example 4,90 m and 6,98 ≈ 7,0 N, about 70 × a 10 g weight; kertaus 10 / 5,0 µT; the sim's 247,75 / 242,85 g and Δm 2,45 / 1,22 / 1,22 / 2,12 g; F = 0,0240 N and B = 0,080 T; virhe 0,15 (cos 0,26, IlB 0,30); siirto 2,0·10⁻³ T and 0,60 N, mistakes 0,0060 / 3,77 / 0,30, about 60 g and 40 × Earth's field; tarkistus-2 0,20 (0,346, 0,40); exit 0,30 N; the ampere 2·10⁻⁷ N/m. All agree with the text and with lesson-answers.py.
-- Directions checked by cross products: swing figure and hand rule, motor (counterclockwise), speaker (both gaps toward the cone), wires (attract/repel), angle figure (into the page), exit ticket 2 (up), and the sim's F > 0 for I > 0 with B from N to S.
-- Experiments: koe-1 locks α, magnet and l and varies I. Koe-2 locks I, magnet and l and varies α. The slider steps reach the asked values, and simState gives `lukema`.
-- Every prediction and check has exactly one correct option, and every distractor's feedback is right. Scope matches the slot. The model box states the sim's limits.
+- Last round's Blocking item is fixed: long, straight, parallel wires, r much smaller than the length, and "hyvin pitkien suorien johtimien" in the ampere sentence.
+- Worked example with own formulas: l = 4,90 m, F = 6,98 N ≈ 7,0 N, 71 times the weight of a 10 g cone.
+- Simulation run in the browser at 8 settings: 245,30; 246,52; 247,75; 244,08; 242,85 g, and at 60°, 30°, 0° 247,42; 246,52; 245,30 g. Every feedback and the conclusion (B = 0,080 T) agree.
+- Simulation code: F = IlB sin α, force direction the same in both views, reading rises when the wire is pushed up (third law).
+- Experiments 1 and 2 vary only I and only α.
+- Jumper cables 2,0 mT, 0,60 N; mistake values 0,006, 3,77 and 0,30 N; check 2 0,20 N (0,346, 0,40).
+- Figures viewed: forces in swing, hand rule, motor, loudspeaker, angle and both wire cases follow the direction of I × B.
+- Motor: dead position, commutator timing, oscillation without it; loudspeaker: radial against homogeneous field.
+- Choice tasks: one correct option each, feedback right; exit ticket 0,30 N, and east with north gives up.
+- Hash the same at the start and the end.

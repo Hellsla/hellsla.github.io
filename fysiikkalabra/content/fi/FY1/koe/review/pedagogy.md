@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 23c2983a3073bdec
+CONTENT-HASH: d386fecc2e724977
 
 ## Blocking
 None.
 
 ## Polish
-- Earlier Polish points stand unchanged: k5 c rubric 7,1-8,3 versus 8,35 in the solution; k3 c heavy for Osa 2; k6 and k7 are both lab-data tasks in Osa 3.
+- k5 b: the aluminium tick has the copper alternative only in the detail, so a student who justified copper must infer that the tick counts.
+- k5 d (bubbles and weighed dry) holds two acts; a student with only one has to guess.
+- k2 b: the coordinates tick overlaps the graph_read tick, which already requires the points to be written or marked: one act earns 2 points.
+- k4 b: a student who in a keeps 16.8 s until the cause is confirmed has no follow-through and cannot tick the leave-out item.
+- k7 a (ticks 1 and 3) and the last tick of k7 b hold several acts; a student with only part has to guess.
 
 ## Checked
-- Round 1 delta (wording): k5 c Vastaus says the density is "todennäköisesti" between 7,1 and 8,3 g/cm³ and brass (8,5) is "epätodennäköinen, mutta vain niukasti". This is more honest about the range being a likely interval, and it keeps the cautious conclusion that a more accurate measurement is needed. No regression.
-- k7 d Vastaus now says the 80 g/m² areal mass is assumed exact (manufacturer tolerance ignored), so the thickness (about 2 %) limits the precision. This states the assumption the task needs, and the result 784 rounded to 780 kg/m³ with about 20 kg/m³ uncertainty is consistent. It matches the "assumptions" criterion. A student can follow it.
-- Sijoitus, Järkevyys, rubric points and numbers are unchanged; answers.py gives 784. practice.py check is OK.
+- Round 2, change since the last PASS (git diff): two sentences of task 7's solutions (b model answer, c answer); "lukeman epävarmuus" is now "mitatun paksuuden epävarmuus". They now match statement b, the tick of c and the sentence defining $\Delta d$, so the earlier Polish item on mixed terms is resolved. Data, numbers, points and method unchanged; no new jump.
+- Rest of the exam not re-reviewed; the other Polish items carry over.
+- practice.py hash d386fecc2e724977 at start and end.

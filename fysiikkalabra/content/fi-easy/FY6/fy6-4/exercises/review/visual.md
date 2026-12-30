@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e3dadaa5c7980891
-SCOPE: delta numbers,teacher-figure from 2666420603837f86 base 9102119
+CONTENT-HASH: 37e6b63df61c81ee
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md, Kaava rows — a row ending in a quantity then a row with `\Rightarrow` align at `=` cleanly; no change needed. Optional: the Kaava display is set apart as one card, good.
+- [Minor] figures fy6-4/task-parallel (fy6-4-L2-09) and task-mixed (fy6-4-L3-01) — the wires stop a little short of the battery plates (more at the + plate), visible as a small break in the circuit; the earlier white patch left the same gap — in lessons/FY6/fy6-4/figures.py end the wires at the plates (cy − 8 and cy + 8 instead of ∓14); this needs the teacher's figure approval.
 
 ## Checked
-- fy6-4-open-exercises-1280-1 (task 4-1 card), L2-1280-4 (4-12/4-13 Sijoitus and Vastaus layout), L3-1280-1 (task 4-18, teacher-approved figure picture and the new Kaava block), L3-1280-2 (long six-row Kaava, Sijoitus rows, 4-19). Final render re-captured at hash e3dadaa5c7980891; the other new Kaava blocks judged from the diff text.
-- The two changed pictures (task-mixed, task-parallel) are teacher-approved; 4-18's circuit reads clearly, labels LaTeX, no clipping.
+- Delta review of the packet's diff.
+- Own 390 px element captures of the current preview/fi-easy (card's answer and solution open): fy6-4-L2-07, whole card ($24{,}14\,\Omega$, $0{,}02476$ chain).
+- Changed figures in fy6-4-L2-09 and fy6-4-L3-01, at 390 px and the battery enlarged: white box gone, plates, signs and labels clear.
+- No KaTeX error, no horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

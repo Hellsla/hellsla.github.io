@@ -9,7 +9,7 @@
 ## Key idea
 The Sun warms the ground by radiating energy to it, as visible light and near-infrared radiation. The atmosphere lets most of this radiation through. The warm ground sends energy back into space as thermal radiation, and the **greenhouse gases** in the atmosphere absorb it. The most important ones are water vapour, carbon dioxide $\text{CO}_2$ and methane $\text{CH}_4$. They radiate the energy out again in all directions, so part of it returns to the ground.
 
-So greenhouse gases let sunlight through but slow down the escape of thermal radiation. The ground stays warmer than it would be without them. A simple radiative balance model of the Earth gives an effective radiating temperature of about $-18\,{}^\circ\text{C}$, but the mean surface temperature is about $+15\,{}^\circ\text{C}$. The difference shows how much the **greenhouse effect** matters. The value $-18\,{}^\circ\text{C}$ should not, however, be read as an exact prediction of the surface temperature if the greenhouse gases were removed, because clouds and ice cover, for example, would change too. The natural greenhouse effect keeps the Earth habitable, because without it the water in the oceans would be frozen.
+So greenhouse gases let sunlight through but slow down the escape of thermal radiation. The ground stays warmer than it would be without them. If we calculate the temperature at which the Earth would radiate into space as much energy as it receives from the Sun, with no thermal radiation held back by the atmosphere, we get about $-18\,{}^\circ\text{C}$. This calculation is called a simple radiative balance model, and the temperature it gives is the effective radiating temperature. The mean temperature of the ground is about $+15\,{}^\circ\text{C}$. The difference shows how much the **greenhouse effect** matters. The value $-18\,{}^\circ\text{C}$ should not, however, be read as an exact prediction of the surface temperature if the greenhouse gases were removed, because clouds and ice cover, for example, would change too. The natural greenhouse effect keeps the Earth habitable, because without it the water in the oceans would be frozen.
 
 ```pysahdy
 What lets greenhouse gases keep the ground warm even though they let sunlight pass through?
@@ -17,7 +17,7 @@ What lets greenhouse gases keep the ground warm even though they let sunlight pa
 They slow down the escape of the thermal radiation the ground emits, and they radiate part of the energy back down to the ground.
 ```
 
-<svg data-fig="greenhouse" viewBox="0 0 600 440" role="img" aria-label="Schematic diagram, not to scale: the greenhouse effect. The Sun&#x27;s radiation (orange arrow), visible light and near-infrared, passes mostly through the atmosphere and warms the ground. The warm ground sends thermal radiation upwards (red arrows), and the greenhouse gases of the atmosphere absorb it. The gases radiate the energy out again: part returns down to the ground and part escapes into space. The thickness of the arrows illustrates direction, not exact energies." style="max-width:100%;font-size:24px">
+<svg data-fig="greenhouse" viewBox="0 0 600 440" role="img" aria-label="Schematic diagram, not to scale: the greenhouse effect. The Sun&#x27;s radiation (orange arrow), visible light and near-infrared, passes mostly through the atmosphere and warms the ground. The warm ground sends thermal radiation upwards (red arrows), and the greenhouse gases of the atmosphere absorb it. The gases radiate the energy out again: part returns down to the ground and part escapes into space. The thicknesses of the arrows are not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-8-greenhouse.webp" x="-1.3" y="-1.3" width="603" height="449.7" preserveAspectRatio="none"/>
   <foreignObject x="173" y="175.5" width="290" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{atmosphere (greenhouse gases)}$</div></foreignObject>
   <foreignObject x="230" y="389.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ground}$</div></foreignObject>
@@ -32,17 +32,75 @@ They slow down the escape of the thermal radiation the ground emits, and they ra
 
 The problem is that the effect is getting stronger. When people add carbon dioxide and methane to the atmosphere, thermal radiation escapes more slowly and the mean temperature of the Earth rises. This long-term change is called **climate change**. Weather is the state of the atmosphere at a given moment and place; climate is the long-term average and variation of weather in an area, usually over at least thirty years. The concentration of carbon dioxide in the atmosphere has grown from about $280\,\text{ppm}$ (before industrialisation) to about $424\,\text{ppm}$ (global mean in 2024, WMO Greenhouse Gas Bulletin 2025). Even so, carbon dioxide is less than half a part per thousand of the air. A small share is enough, because nitrogen and oxygen, the main gases of the air, hardly absorb thermal radiation: it is the few greenhouse gas molecules that decide how easily thermal radiation escapes.
 
+The graph shows annual means from the Mauna Loa measuring station at five-year intervals (NOAA); the dashed line is the pre-industrial level.
+
+<svg data-fig="co2" viewBox="0 0 600 440" role="img" aria-label="Graph: the carbon dioxide concentration of the atmosphere at the Mauna Loa measuring station from 1960 to 2020 at five-year intervals. The concentration rises from 317 ppm to 414 ppm. A dashed line shows the pre-industrial level of 280 ppm. The vertical axis starts at 260 ppm, not at zero." style="max-width:100%;font-size:24px">
+  <line x1="125" y1="340" x2="125" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240.5" y1="340" x2="240.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="355.5" y1="340" x2="355.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="471" y1="340" x2="471" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="308" x2="500" y2="308" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="243.5" x2="500" y2="243.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="179" x2="500" y2="179" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="114.5" x2="500" y2="114.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="50" x2="500" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="340" x2="514" y2="340" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,340 L513,346 L513,334 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="341" x2="96" y2="36" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,24 L102,37 L90,37 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="125" y1="340" x2="125" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="96" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1960$</div></foreignObject>
+  <line x1="240.5" y1="340" x2="240.5" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="211.5" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1980$</div></foreignObject>
+  <line x1="355.5" y1="340" x2="355.5" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="326.5" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2000$</div></foreignObject>
+  <line x1="471" y1="340" x2="471" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="442" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2020$</div></foreignObject>
+  <line x1="89" y1="308" x2="96" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="293.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$280$</div></foreignObject>
+  <line x1="89" y1="243.5" x2="96" y2="243.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="229" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$320$</div></foreignObject>
+  <line x1="89" y1="179" x2="96" y2="179" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="164.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$360$</div></foreignObject>
+  <line x1="89" y1="114.5" x2="96" y2="114.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="100" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$400$</div></foreignObject>
+  <line x1="89" y1="50" x2="96" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="35.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$440$</div></foreignObject>
+  <foreignObject x="110" y="15.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$c\ (\text{ppm})$</span></div></foreignObject>
+  <line x1="96" y1="308" x2="500" y2="308" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="156.5" y="273.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{pre-industrial level } 280\,\text{ppm}$</div></foreignObject>
+  <polyline points="125,248 153.5,243.5 182.5,233.5 211.5,225.5 240.5,212.5 269,201.5 298,188.5 327,177.5 355.5,163 384.5,146.5 413.5,130.5 442.5,113 471,92" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="125" cy="248" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="153.5" cy="243.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="182.5" cy="233.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="211.5" cy="225.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="240.5" cy="212.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="269" cy="201.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="298" cy="188.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="327" cy="177.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="355.5" cy="163" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="384.5" cy="146.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="413.5" cy="130.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="442.5" cy="113" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="471" cy="92" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="102.5" y="209.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$317$</div></foreignObject>
+  <foreignObject x="412" y="61.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$414$</div></foreignObject>
+  <foreignObject x="271" y="381.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{year}$</div></foreignObject>
+</svg>
+
+Source: NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography, annual means from the Mauna Loa measuring station (gml.noaa.gov/ccgg/trends)
+
 The greenhouse effect is treated with calculations on the FY3 course in the chapter *Heat transfer, energy balance and climate change*. Here it is enough to understand what the gases do to radiation and where the extra gases come from.
 
 <figure class="unit-photo wide"><img src="pics/fy2/gistemp-2025-anomaly-map.webp" alt="A world map with colours from pale to dark red. The darkest red is in the northern regions. Below the map there is a colour scale from blue to red."><figcaption>The mean temperature of 2025 compared with the 1951–1980 average, according to NASA's GISTEMP data. Red means warmer than the reference period and blue colder. Grey (“no data” in the key) marks places with no measurements. The map is a visualisation of measured data, not a photograph.</figcaption></figure>
 
 ### Fuels link energy and climate
-A fossil fuel, such as coal, oil or natural gas, is chemical energy from ancient living things: coal formed mostly from plants, oil and natural gas from marine plankton. When such a carbon-containing fuel burns completely, its carbon combines with oxygen: $\text{C} + \text{O}_2 \rightarrow \text{CO}_2$. The chemical energy is released as heat (chapter *Fuels and heat of combustion $E = Hm$*), and the carbon dioxide leaves with the flue gases into the atmosphere. The more energy we get by burning carbon-containing fuels, the more carbon dioxide is released. Not every fuel contains carbon: when hydrogen burns, only water is formed.
+A fossil fuel, such as coal, oil or natural gas, is chemical energy from ancient living things: coal formed mostly from plants, oil and natural gas from marine plankton. When such a carbon-containing fuel burns completely, its carbon combines with oxygen: $\text{C} + \text{O}_2 \rightarrow \text{CO}_2$. The chemical energy is released as heat (chapter *Fuels and heat of combustion $E = Hm$*), and the carbon dioxide leaves with the flue gases into the atmosphere. The more energy we get by burning carbon-containing fuels, the more carbon dioxide is released. Not every fuel contains carbon: when hydrogen burns in oxygen, only water is formed. When hydrogen is burned in air, nitrogen oxides can also form at high temperature.
 
 ```pysahdy
 Why does burning hydrogen not add carbon dioxide to the atmosphere?
 ---
-Hydrogen contains no carbon, so burning it produces water, not $\text{CO}_2$.
+Hydrogen contains no carbon, so burning it produces no $\text{CO}_2$. Hydrogen and oxygen react to form water.
 ```
 
 The carbon of a fossil fuel has been underground for millions of years, so burning it adds carbon dioxide to the atmosphere. The carbon of biomass, for example wood, was bound into plants only during the last few decades. Even so, burning biomass is not emission-free: the carbon dioxide from burning stays in the atmosphere until new growth binds it back, which takes decades and requires that the plants really grow back. In addition, growing, harvesting and transport cause their own emissions.
@@ -63,7 +121,7 @@ For comparison, methane and other greenhouse gases are converted into carbon dio
 ### Emissions are not the only criterion
 Besides the effect on the climate, ways of producing energy are weighed by land use, transport, waste and safety:
 
-- **Coal and natural gas:** the largest emissions. The fuels are mined and transported by ship, train or pipeline, and the flue gases also contain other pollutants.
+- **Coal and natural gas:** the largest emissions. Coal is mined and natural gas is extracted by drilling. The fuels are transported by ship, train or pipeline, and the flue gases also contain other pollutants.
 - **Biomass:** takes up forest and field area. Biomass is bulky and its energy content per unit mass is small, so it is not worth transporting far.
 - **Solar and wind power:** need a lot of area per unit of energy produced, and wind power affects the landscape and birds. Production depends on the weather, so regulating power or storage is needed.
 - **Hydropower:** dams and reservoirs change the river environment and block the passage of fish, but production can be regulated.
@@ -95,8 +153,8 @@ The source of the table is the IPCC Fifth Assessment Report (AR5, 2014), Working
 
 This is an accounting assumption used in the emission comparison, not a claim that burning biomass releases no carbon dioxide. The real climate impact also depends on where the biomass comes from, on changes in carbon stocks and on how quickly the carbon is bound back into vegetation. So the figure does not show that the binding takes decades.
 
-<svg data-fig="emissions" viewBox="0 0 600 450" role="img" aria-label="Horizontal bar chart of the life-cycle emission factors of electricity production in the unit g of carbon dioxide equivalent per kilowatt-hour (IPCC AR5, Working Group III, Annex III, rounded medians): coal 820, natural gas 490, biomass 230, solar power 41–48, hydropower 24, nuclear power 12 and wind power 11–12. The lengths of the bars are to scale: the bar for coal is about 70 times as long as the bar for nuclear power. The bars of fossil fuels are dark grey and those of the other ways of producing energy light grey; the legend is below the figure." style="max-width:100%;font-size:24px">
-  <foreignObject x="150" y="9.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$e\ \left(\text{g}\ \text{CO}_2\text{-eq.}/\text{kWh}\right)$</div></foreignObject>
+<svg data-fig="emissions" viewBox="0 0 600 480" role="img" aria-label="Horizontal bar chart of the life-cycle emission factors of electricity production in the unit g of carbon dioxide equivalent per kilowatt-hour (IPCC AR5, Working Group III, Annex III, rounded medians): coal 820, natural gas 490, biomass 230, solar power 41–48, hydropower 24, nuclear power 12 and wind power 11–12. The lengths of the bars are to scale: the bar for coal is about 70 times as long as the bar for nuclear power. The bars of fossil fuels are dark grey and those of the other ways of producing energy light grey; the legend is below the figure." style="max-width:100%;font-size:24px">
+  <foreignObject x="182" y="399.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$e\ \left(\text{g}\ \text{CO}_2\text{-eq.}/\text{kWh}\right)$</div></foreignObject>
   <line x1="238" y1="52" x2="238" y2="352" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="326" y1="52" x2="326" y2="352" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="414" y1="52" x2="414" y2="352" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -134,13 +192,13 @@ This is an accounting assumption used in the emission comparison, not a claim th
   <foreignObject x="384" y="365.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$600$</div></foreignObject>
   <line x1="502" y1="352" x2="502" y2="359" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="472" y="365.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$800$</div></foreignObject>
-  <rect x="150" y="413" width="28" height="22" rx="2" fill="#6c757d"/>
-  <foreignObject x="186" y="409.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{fossil}$</div></foreignObject>
-  <rect x="350" y="413" width="28" height="22" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="1.5"/>
-  <foreignObject x="386" y="409.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{other}$</div></foreignObject>
+  <rect x="150" y="443" width="28" height="22" rx="2" fill="#6c757d"/>
+  <foreignObject x="186" y="439.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{fossil}$</div></foreignObject>
+  <rect x="350" y="443" width="28" height="22" rx="2" fill="#c4ccd4" stroke="#8a96a3" stroke-width="1.5"/>
+  <foreignObject x="386" y="439.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{other}$</div></foreignObject>
 </svg>
 
-In the figure all the bars are drawn to the same scale. The dark bars are fossil fuels and the light bars are other ways of producing energy. The emission factor of coal is about $70$ times that of nuclear and wind power ($820 : 12 \approx 68$). The bars of nuclear and wind power are narrow but not zero: their life cycles also include building and transport.
+In the figure all the bars are drawn to the same scale. The dark bars are fossil fuels and the light bars are other ways of producing energy. The emission factor of coal is about $70$ times that of nuclear and wind power ($820 : 12 \approx 68$). The bars of nuclear and wind power are short but not zero: their life cycles also include building and transport.
 
 ## Worked example
 An example family uses $4800\,\text{kWh}$ of electricity a year. The electricity is produced with natural gas, whose life-cycle emission factor is $490\,\text{g/kWh}$. How many tonnes of carbon dioxide equivalent are produced per year by the family's electricity use? (The family is an invented example, not statistics.)

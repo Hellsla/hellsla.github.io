@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9fa139dd20159877
+CONTENT-HASH: 0cb1603e1d0bd689
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] fy1-s1 b) c. — grey model values sit on their own line between the tick text and "1 p", so the point label looks detached (same in all languages; shared layout).
 
 ## Checked
-- Delta review of one wording fix in content/en/FY1/sovella/solutions.md, fy1-s2 part a, point 3 (hand-timed uncertainty).
-- The English is natural and unambiguous; observation, conclusion and fix are kept apart; the quantity is inline LaTeX with a thin space and an upright unit; points 1, 2 and 4 are consistent in form.
-- No screenshots opened: a one-sentence text change with no figure, table or layout effect, judged from source.
+- Delta: rubric point criteria turned into yes/no tick rows (diff against origin/main).
+- No stored captures; own 390 px rubric capture from preview/en/FY1-sovella.html: en-sovella-1 (fy1-s1). Other rubrics: DOM checks only, texts read from tasks.json.
+- All rubrics of this page at 390 px: scroll width 390, no KaTeX errors, no formula outside its row, no page errors.
+- Ticks and points align; not reopened: unchanged tasks, solutions, figures.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

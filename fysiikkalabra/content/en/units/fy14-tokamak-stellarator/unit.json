@@ -13,6 +13,7 @@
   "french"
  ],
  "sources": [
+  {"title": "CEA: WEST tokamak sets a new world record (4.6 GJ injected; 2,322 s plasma, 10 December 2026)", "url": "https://www.cea.fr/english/Pages/News/nuclear-fusion-CEA-WEST-tokamak-sets-new-world-record.aspx", "checked": "2026-12-22"},
   {
    "title": "Tokamak (Wikipedia): Tamm and Sakharov, toroidal and poloidal fields, drifts in a purely toroidal field, plasma current and the transformer, disruptions",
    "url": "https://en.wikipedia.org/wiki/Tokamak",
@@ -49,7 +50,7 @@
    "checked": "2026-11-01"
   },
   {
-   "title": "ITER Organization: magnets (central solenoid drives 15 MA for 300 to 500 s; peak toroidal field 11.8 T)",
+   "title": "ITER Organization: magnets (central solenoid drives 15 MA; peak toroidal field 11.8 T)",
    "url": "https://www.iter.org/machine/magnets",
    "checked": "2026-11-01"
   },

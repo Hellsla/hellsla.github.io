@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 19e123140c32d90d
+CONTENT-HASH: eb2e1371cbb6d018
 
 ## Blocking
 None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Diff (one prior line). "tiny positive nucleus with electrons around it, as Rutherford found in 1911" is self-contained, one idea, plain English; the chapter is only "go further". No new term; no other change.
+Delta review only (diff origin/main..HEAD of this unit since its previous PASS, not the whole unit). Half-life definition in the builder intro and theory; hero alt text against the picture itself (no plus signs; matches); figures.py edit matches unit.md. No browser rendering: the Python here lacks the markdown and playwright modules.

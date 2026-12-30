@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0d80635ba1c09d7c
+CONTENT-HASH: 60bf1923ef2f011a
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json graafi-kysymys, vihje 3 — "toinen piste on $(0,\ 0)$" ja heti perään "lue toisen pisteen matka" ovat keskenään ristiriitaiset: toinen piste on sekä origo että luettava piste. Korjaus: "Suora kulkee origon kautta, joten yksi piste on $(0,\ 0)$. Lue toisen pisteen matka suoralta aikaa $5{,}0\,\text{s}$ vastaavalta kohdalta ..."
-- [Minor] Kuvaajaan on edelleen merkitty luettu piste $(5{,}0\,\text{s};\ 2{,}1\,\text{m})$, joten "lue suoralta" on jo tehty; harkitse merkinnän jättämistä pois, kun tehtävä pyytää lukemaan.
+- none
 
 ## Checked
-- Delta (prompt rewording and hint 3 of graafi-kysymys). Opened fy1-8-stage-tutki-390-2 (the Tutki stage, graph card and Lisää tutkittavaa) and fy1-8-stage-tarkista-390-2 for the surrounding layout. Units and $t = 5{,}0\,\text{s}$ in LaTeX, colon in the slope, decimal comma, no clipping. The task question is now last and its own sentence.
+- batch delta review: changed Järkevyys step of the worked example at 360 px (own element render), fy1-8-fig-row-1280; text natural, maths typeset, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

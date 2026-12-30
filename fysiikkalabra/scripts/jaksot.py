@@ -10,7 +10,8 @@ one is the same work as updating another.
                                    a planned unit also has "front": {"icon", "title", "text"}: its greyed row on the
                                    front page (the icon is a code of module_icons.ICONS). The rest of the file is the
                                    unit's own content. Ahjo, Kilparobotiikka and LUMA-tutor have a page module
-                                   each (ahjo.py, kilparobo.py, lumatutor.py) for what only they have. A unit
+                                   each (ahjo.py, kilparobo.py, lumatutor.py) for what only they have; Ahjo's and
+                                   LUMA-tutor's compose their pages as lists of blocks (lohko, draw). A unit
                                    without one is written as "pages" (below) and needs no code; a planned unit
                                    has neither.
   jaksot/<id>/lessons/lesson-NN.json  optional (work queue 71.10a): one page object per file, the same as an entry of
@@ -46,6 +47,7 @@ import json, re, sys, pathlib, html as _h
 from urllib.parse import quote
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
+from inquiry import plain_label   # a phone shows a table's head as a card label (site.css td::before): text, never LaTeX
 import i18n
 
 DIR = ROOT / "jaksot"
@@ -80,6 +82,7 @@ def translations(jid):
 
 
 LESSONS = "lessons"
+SLIDES = "kalvot"       # the teacher's lesson slides of the unit (scripts/oppituntikalvot.py, work queue 120): no page is built from them
 LESSON_RE = re.compile(r"lesson-(\d{2})\.json")
 
 
@@ -249,8 +252,8 @@ def validate(icons=()):
             if h.get("status") == "planned" and isinstance(front, dict) and (set(t.get("front", {})) != set(front) or t["front"].get("icon") != front.get("icon")):
                 errs.append(f"{name}: front has the same keys and icon as {where}")
         for p in (DIR / jid).iterdir():
-            if p.is_dir() and p.name not in (ITEMS, PICS, LESSONS) and p.name not in i18n.languages():
-                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/, {PICS}/, {LESSONS}/ and a language's code")
+            if p.is_dir() and p.name not in (ITEMS, PICS, LESSONS, SLIDES) and p.name not in i18n.languages():
+                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/, {PICS}/, {LESSONS}/, {SLIDES}/ and a language's code")
         errs += validate_pages(jid)
     return errs
 
@@ -399,13 +402,49 @@ def block(d, kind):
     return found[0][1] if found else None
 
 
-def _ul(items, cls=""):
-    return f'<ul{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{esc(x)}</li>" for x in items) + "</ul>"
+def _ul(items, cls="", text=esc):
+    return f'<ul{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{text(x)}</li>" for x in items) + "</ul>"
 
 
-def _sec(id_, title, inner, lead="", cls="", attrs=""):
-    return (f'<section class="ahjo-sec kr-sec{" " + cls if cls else ""}" id="{id_}"{attrs} aria-labelledby="h-{id_}"><h2 id="h-{id_}">{esc(title)}</h2>'
-            + (f'<p class="ahjo-sec-lead">{esc(lead)}</p>' if lead else "") + inner + '</section>')
+def _sec(id_, title, inner, lead="", cls="", attrs="", base="ahjo-sec kr-sec", text=esc):
+    return (f'<section class="{base}{" " + cls if cls else ""}" id="{id_}"{attrs} aria-labelledby="h-{id_}"><h2 id="h-{id_}">{esc(title)}</h2>'
+            + (f'<p class="ahjo-sec-lead">{text(lead)}</p>' if lead else "") + inner + '</section>')
+
+
+def _nav(cls, label, items, current, here="page"):
+    """A unit's menu: [(href, title)], the entry of `current` marked aria-current="`here`"."""
+    return (f'<nav class="{cls}" aria-label="{esc(label)}"><ul>'
+            + "".join(f'<li><a href="{h}"{" aria-current=" + chr(34) + here + chr(34) if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
+            + '</ul></nav>')
+
+
+# --- blocks a page module composes (work queue 14): Ahjo's and LUMA-tutor's pages are lists of blocks built from their
+# data; the block types are registered by the library's files lohkot_ahjo.py and lohkot_lumatutor.py, and the shared ones
+# are here. A block is {"type": <registered type>, ...its values}; draw() joins them.
+LIB = {}
+
+
+def lohko(kind):
+    def register(fn):
+        assert kind not in LIB and kind not in BLOCKS, kind
+        LIB[kind] = fn
+        return fn
+    return register
+
+
+def draw(blocks):
+    """The HTML of a list of composed blocks, in order; None and "" blocks are left out."""
+    return "".join(LIB[b["type"]](b) for b in blocks if b)
+
+
+@lohko("osio")
+def _composed_section(b):
+    """A section of a composed page: its title, lead and the blocks in it."""
+    return _sec(b["id"], b["title"], draw(b["inner"]), b.get("lead", ""), b.get("cls", ""), text=b.get("text", esc))
+
+
+@lohko("skripti")
+def _script_block(b): return f'<script src="{b["src"]}"></script>'
 
 
 def _ext(u, l):
@@ -418,7 +457,7 @@ def _ext(u, l):
 def _table_html(b, caption):
     """A table of a taulukko block: a head, the first cell of a row its head, the caption read aloud only; used by the
     block itself and by an avattava."""
-    rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
+    rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(plain_label(h))}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
     return (f'<table class="kr-table"><caption class="visually-hidden">{esc(caption)}</caption><thead><tr>'
             + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
             + (f'<p class="kr-note">{esc(b["note"])}</p>' if b.get("note") else ""))
@@ -508,8 +547,8 @@ def _projects(d, b):
     head = "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"])
     extra = ("duration", "level", "result") if len(b["head"]) == 6 else ()
     rows = "".join(f'<tr data-mission="{m}"><th scope="row"><a href="#{_card_id(c)}">{esc(c["title"])}</a></th>'
-                   f'<td data-label="{esc(b["head"][1])}">{esc(label[m])}</td><td data-label="{esc(b["head"][2])}">{esc(_first_sentence(c["text"]))}</td>'
-                   + "".join(f'<td data-label="{esc(h)}">{esc(c[k])}</td>' for h, k in zip(b["head"][3:], extra)) + "</tr>" for m, c in cards)
+                   f'<td data-label="{esc(plain_label(b["head"][1]))}">{esc(label[m])}</td><td data-label="{esc(plain_label(b["head"][2]))}">{esc(_first_sentence(c["text"]))}</td>'
+                   + "".join(f'<td data-label="{esc(plain_label(h))}">{esc(c[k])}</td>' for h, k in zip(b["head"][3:], extra)) + "</tr>" for m, c in cards)
     note = f'<p class="kr-table-note">{esc(b["note"])}</p>' if b.get("note") else ""
     table = (f'<details class="kr-open kr-compare"><summary>{esc(b["summary"])}</summary><div class="kr-open-body">'
              f'<table class="kr-table"><caption class="visually-hidden">{esc(b["summary"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>{note}</div></details>')
@@ -729,7 +768,7 @@ def _block(jid, d, b, lang, ctx=None):
         def cell(c, h):
             c = c if isinstance(c, dict) else {"t": c}
             bar = f'<span class="kr-cmp-bar" aria-hidden="true" style="--rel:{float(c["rel"]):.4g}"></span>' if "rel" in c else ""
-            return f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c["t"])}</span>{bar}</td>'
+            return f'<td data-label="{esc(plain_label(h))}"><span class="kr-cell">{esc(c["t"])}</span>{bar}</td>'
         rows = "".join(f'<tr><th scope="row">{esc(r["label"])}</th>' + "".join(cell(c, h) for h, c in zip(b["head"], r["cells"])) + "</tr>" for r in b["rows"])
         inner = (f'<table class="kr-table kr-cmp" data-cmp="{esc(b["title"])}"><caption class="visually-hidden">{esc(b["title"])}</caption><thead><tr><td></td>'
                  + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
@@ -870,9 +909,7 @@ def menu(d, current):
     here = "page"
     if lesson_number(current) is not None: current, here = track_file(d), "true"   # on a lesson page the Flight Plan is the page it belongs to
     label = d.get("ui", {}).get("nav_label") or d.get("_course_title") or d.get("title", "")
-    return (f'<nav class="ahjo-nav kr-nav" aria-label="{esc(label)}"><ul>'
-            + "".join(f'<li><a href="{h}"{" aria-current=" + chr(34) + here + chr(34) if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
-            + '</ul></nav>')
+    return _nav("ahjo-nav kr-nav", label, items, current, here)
 
 
 STAGE_MIN, STAGE_MAX = 2, 7

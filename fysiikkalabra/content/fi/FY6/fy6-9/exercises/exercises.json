@@ -14,7 +14,11 @@
       "text": "Akun kapasiteetti on $3000\\,\\text{mAh}$. Kuinka suuri varaus akun läpi kulkee, kun se purkautuu täydestä tyhjäksi? Vastaa coulombeina.",
       "answer": 10800,
       "unit": "C",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3000, "feedback": "Akun merkintä on varaus muussa yksikössä. Kuinka monta coulombia on yksi ampeeritunti?"},
+        {"value": 3, "feedback": "Akun merkintä on varaus muussa yksikössä. Kuinka monta coulombia on yksi ampeeritunti?"}
+      ]
     },
     {
       "id": "fy6-9-L1-03",
@@ -40,7 +44,11 @@
       "figure": "fy6-9/ex-current",
       "answer": 4.0,
       "unit": "Ah",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Käytit yhtä virran arvoa koko ajalle. Lue kuvaajasta, kuinka kauan kukin virta kestää, ja laske osat erikseen."},
+        {"value": 5.5, "feedback": "Käytit kuvaajan aika-akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
+      ]
     },
     {
       "id": "fy6-9-L1-06",
@@ -151,7 +159,11 @@
       "text": "Moottoripyörän akun lähdejännite on $12{,}4\\,\\text{V}$ ja sisäinen resistanssi $40\\,\\text{m}\\Omega$. Akkua ladataan laturilla, jonka jännite on $14{,}4\\,\\text{V}$, ja laturin ja johtojen resistanssi on $0{,}36\\,\\Omega$. Kuinka suuri on latausvirta?",
       "answer": 5.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 36, "feedback": "Akulla on oma lähdejännite, joka vastustaa laturia. Mikä jännite jää resistanssien yli?"},
+        {"value": 5.556, "feedback": "Virtaa rajoittaa myös akun sisäinen resistanssi."}
+      ]
     },
     {
       "id": "fy6-9-L2-02",
@@ -159,7 +171,11 @@
       "text": "Akkukennoa ladataan laturilla, jonka jännite on $5{,}0\\,\\text{V}$. Kennon lähdejännite on $3{,}8\\,\\text{V}$, laturin ja johdon resistanssi on $0{,}80\\,\\Omega$, ja virtamittari näyttää latausvirraksi $1{,}2\\,\\text{A}$. Mikä on kennon sisäinen resistanssi?",
       "answer": 0.2,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "Tämä on koko virtatien resistanssi. Mikä osa siitä kuuluu muille osille?"},
+        {"value": 3.367, "feedback": "Akulla on oma lähdejännite, joka vastustaa laturia. Mikä jännite jää resistanssien yli?"}
+      ]
     },
     {
       "id": "fy6-9-L2-03",
@@ -167,7 +183,11 @@
       "text": "Puhelimen akun kapasiteetti on $4500\\,\\text{mAh}$. Akku ladataan varaustasosta $15\\,\\%$ varaustasoon $80\\,\\%$, ja latausvirta on keskimäärin $1{,}8\\,\\text{A}$. Kuinka kauan lataus kestää? Vastaa minuutteina.",
       "answer": 97.5,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 150, "feedback": "Tarkista, kuinka suuri osa akun kapasiteetista pitää ladata. Mistä varaustasosta aloitetaan ja mihin lopetetaan?"},
+        {"value": 120, "feedback": "Tarkista, kuinka suuri osa akun kapasiteetista pitää ladata. Mistä varaustasosta aloitetaan ja mihin lopetetaan?"}
+      ]
     },
     {
       "id": "fy6-9-L2-04",
@@ -175,7 +195,10 @@
       "text": "Sähköpyörän akun nimellisjännite on $36\\,\\text{V}$ ja kapasiteetti $14\\,\\text{Ah}$. Tyhjän akun lataaminen täyteen vie sähköverkosta energiaa $600\\,\\text{Wh}$. Oleta, että akkuun varastoituu energia nimellisjännite kertaa kapasiteetti. Mikä on latauksen hyötysuhde? Vastaa prosentteina.",
       "answer": 84,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 119, "feedback": "Hyötysuhde ei voi olla yli $100\\,\\%$. Kumpi energia on saatu hyöty ja kumpi otettu energia?"}
+      ]
     },
     {
       "id": "fy6-9-L2-05",
@@ -231,7 +254,11 @@
       "text": "Akkua ladataan $1{,}5$ tuntia vakiovirralla $2{,}0\\,\\text{A}$. Laturin jännite on $4{,}2\\,\\text{V}$ ja akun lähdejännite $3{,}7\\,\\text{V}$, ja molemmat pysyvät tässä mallissa vakioina.\n\nOppilas laskee: ”Laturin teho on $4{,}2\\,\\text{V} \\cdot 2{,}0\\,\\text{A} = 8{,}4\\,\\text{W}$ ja energia $8{,}4\\,\\text{W} \\cdot 1{,}5\\,\\text{h} = 12{,}6\\,\\text{Wh}$. Kaikki tämä energia varastoituu akkuun, joten mitään ei häviä.”\n\na) Mikä oppilaan päättelyssä on väärin?\n\nb) Kuinka paljon laturin antamasta energiasta muuttuu resistanssien sisäenergiaksi? Vastaa wattitunteina.\n\nVastauskenttään tulee b-kohdan tulos.",
       "answer": 1.5,
       "unit": "Wh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.6, "feedback": "Sait saman tuloksen kuin oppilas. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."},
+        {"value": 11.1, "feedback": "Tämä on akun lähdejännitettä vastaava energia. Kysyttiin resistanssien sisäenergiaksi muuttuvaa osaa."}
+      ]
     },
     {
       "id": "fy6-9-L2-07",
@@ -282,7 +309,11 @@
       "figure": "fy6-9/ex-current2",
       "answer": 61.05,
       "unit": "Wh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.5, "feedback": "Laskit varauksen. Mitä jännite kertoo energiasta jokaista coulombia kohti?"},
+        {"value": 94.35, "feedback": "Käytit kuvaajan aika-akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
+      ]
     },
     {
       "id": "fy6-9-L2-09",
@@ -305,7 +336,10 @@
       "text": "Auton käynnistysakun nimellisjännite on $12\\,\\text{V}$ ja kapasiteetti $60\\,\\text{Ah}$, mutta lyijyakusta voi ottaa vain puolet sen kapasiteetista vahingoittamatta sitä.\n\nSähköpotkulaudan akun nimellisjännite on $36\\,\\text{V}$ ja kapasiteetti $7{,}8\\,\\text{Ah}$, ja sen voi käyttää kokonaan. Ampeerituntien suhde on lähes kahdeksan.\n\nKuinka monta kertaa niin paljon energiaa auton akusta voi käyttää kuin potkulaudan akusta?",
       "answer": 1.28,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.564, "feedback": "Lue ehto lyijyakun käytettävissä olevasta kapasiteetista."}
+      ]
     },
     {
       "id": "fy6-9-L3-02",
@@ -313,7 +347,10 @@
       "text": "Laturin jännite pysyy latauksen ajan $13{,}8\\,\\text{V}$:ssa. Akun lähdejännite on latauksen alussa $12{,}0\\,\\text{V}$ ja lopussa $12{,}6\\,\\text{V}$. Laturin, johtojen ja akun resistanssit ovat yhteensä $0{,}30\\,\\Omega$, ja ne pysyvät vakioina. Kuinka monta prosenttia latausvirta pienenee latauksen aikana?",
       "answer": 33.3,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 50, "feedback": "Mistä arvosta prosentit lasketaan, kun jokin pienenee: alkuarvosta vai loppuarvosta?"}
+      ]
     },
     {
       "id": "fy6-9-L3-03",
@@ -321,7 +358,10 @@
       "text": "Puhelimen akkua ladataan $1{,}5$ tuntia vakiovirralla $2{,}0\\,\\text{A}$. Akun sisäinen resistanssi on $0{,}15\\,\\Omega$. Kuinka paljon energiaa muuttuu akun sisäisessä resistanssissa sisäenergiaksi latauksen aikana? Vastaa kilojouleina.",
       "answer": 3.24,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.62, "feedback": "Tehon kaavassa virta on toisessa potenssissa. Tarkista, että huomioit neliön. Mikä yksikkö tuloksellesi tulisi ilman neliötä?"}
+      ]
     },
     {
       "id": "fy6-9-L3-04",

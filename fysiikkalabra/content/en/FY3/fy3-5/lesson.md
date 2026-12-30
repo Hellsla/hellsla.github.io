@@ -44,7 +44,7 @@ Energy is conserved. When energy is transferred into a system as heat or work an
 <figure class="unit-photo"><img src="pics/fy3/glowing-metal-furnace.webp" alt="A piece of metal glowing orange seen through the opening of an industrial furnace."><figcaption>Heated metal glows in a furnace. When the metal is heated, its internal energy increases.</figcaption></figure>
 
 ## Formula: First law of thermodynamics
-The change in internal energy is the sum of the quantity of heat transferred into the system and the work done on the system:
+When the kinetic and potential energy of the system do not change, the change in internal energy is the sum of the quantity of heat transferred into the system and the work done on the system:
 ```kaavat
 first law of thermodynamics :: \Delta U = Q + W
 ```

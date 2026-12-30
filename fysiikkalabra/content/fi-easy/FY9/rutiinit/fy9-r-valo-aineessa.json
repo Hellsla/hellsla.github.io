@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Valo aineessa",
+ "variantit": {
+  "vedessa": {
+   "tilanne": {
+    "allas": "Punainen lamppu on uima-altaan pohjassa. Lampun valon aallonpituus tyhjiössä on ${{lam0}}\\,\\text{nm}$. Veden taitekerroin on ${{n}}$. Taitekerroin kertoo, kuinka paljon hitaammin valo kulkee aineessa.",
+    "jarvi": "Punainen lamppu on järven pohjassa. Lampun valon aallonpituus tyhjiössä on ${{lam0}}\\,\\text{nm}$. Veden taitekerroin on ${{n}}$. Taitekerroin kertoo, kuinka paljon hitaammin valo kulkee aineessa.",
+    "meri": "Punainen lamppu on meressä veden alla. Lampun valon aallonpituus tyhjiössä on ${{lam0}}\\,\\text{nm}$. Veden taitekerroin on ${{n}}$. Taitekerroin kertoo, kuinka paljon hitaammin valo kulkee aineessa."
+   },
+   "kysymys": "Laske valon aallonpituus vedessä yksikössä $\\text{nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda_0={{lam0}}\\,\\text{nm}$, $n={{n}}$. Kysytty: aallonpituus $\\lambda$ vedessä yksikössä $\\text{nm}$.",
+    "**Periaate.** Aineessa valo kulkee hitaammin, $v=c/n$, mutta taajuus ei muutu. Siksi aallonpituus lyhenee.",
+    "**Kaava.** $\\lambda=\\dfrac{v}{f}=\\dfrac{c}{nf}$. Taajuus $f$ on sama kuin tyhjiössä. Tyhjiössä $\\lambda_0=\\dfrac{c}{f}$. Siksi $\\lambda=\\dfrac{\\lambda_0}{n}$",
+    "**Muunnokset.** Ei tarvita: aallonpituus pysyy nanometreinä, ja taitekertoimella ei ole yksikköä.",
+    "**Laskeminen.** $\\lambda=\\dfrac{ {{lam0}}\\,\\text{nm} }{ {{n}} }$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Taitekerroin on suurempi kuin yksi, joten aallonpituus vedessä on lyhyempi kuin tyhjiössä."
+   ],
+   "kuva_alt": "Vedessä oleva lamppu lähettää punaista valoa kohti veden pintaa. Yksi säde taittuu pintaa pitkin ja toinen heijastuu kokonaan takaisin veteen."
+  },
+  "kuituaika": {
+   "tilanne": {
+    "kaupunki": "Valosignaali kulkee valokuidussa kahden rakennuksen välillä kaupungissa. Kuidun pituus on ${{L}}\\,\\text{km}$. Kuidun ytimen (keskiosan) taitekerroin on ${{n}}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "seutu": "Valosignaali kulkee valokuidussa kahden paikkakunnan välillä. Kuidun pituus on ${{L}}\\,\\text{km}$. Kuidun ytimen (keskiosan) taitekerroin on ${{n}}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "runko": "Valosignaali kulkee valokuidussa kaukoverkossa. Kuidun pituus on ${{L}}\\,\\text{km}$. Kuidun ytimen (keskiosan) taitekerroin on ${{n}}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske, kuinka kauan signaali kulkee kuidussa. Anna aika yksikössä $\\text{µs}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{km}$, $n={{n}}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$. Kysytty: aika $t$ yksikössä $\\text{µs}$.",
+    "**Periaate.** Valo kulkee kuidussa nopeudella $v=c/n$. Kun nopeus on vakio, aika on matka jaettuna nopeudella. Säde heijastuu kuidun seinistä, joten todellinen matka on hieman pidempi. Sitä ei oteta huomioon.",
+    "**Kaava.** $t=\\dfrac{L}{v}=\\dfrac{nL}{c}$",
+    "**Muunnokset.** $1\\,\\text{km}=1000\\,\\text{m}$ ja $1\\,\\text{s}=10^{6}\\,\\text{µs}$.",
+    "**Laskeminen.** $t=\\dfrac{ {{n}}\\cdot{{L}}\\cdot1000\\,\\text{m} }{2{,}998\\cdot10^{8}\\,\\text{m/s}}$",
+    "**Vastaus.** $t={{a}}\\,\\text{µs}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Valo kulkee yhden kilometrin kuitua noin $5\\,\\text{µs}$:ssa. Pituudella ${{L}}\\,\\text{km}$ aika on siis noin ${{L}}\\cdot5\\,\\text{µs}$, mikä sopii vastaukseen."
+   ]
+  }
+ },
+ "virheet": {
+  "v-kerrottu": "Aallonpituus on kerrottu taitekertoimella. Vedessä valo on hitaampaa, joten aallonpituus lyhenee: $\\lambda=\\lambda_0/n$.",
+  "v-ei-muutu": "Tämä on aallonpituus tyhjiössä. Vedessä nopeus muuttuu ja samoin aallonpituus: $\\lambda=\\lambda_0/n$.",
+  "k-ei-n": "Käytit valon nopeutta tyhjiössä. Kuidussa nopeus on $v=c/n$.",
+  "k-jaettu-n": "Nopeus kuidussa on $v=c/n$, pienempi kuin $c$. Käytit nopeutta $v=cn$, joka on suurempi.",
+  "k-ei-km": "Pituus on kilometreinä. Muunna se metreiksi: $1\\,\\text{km}=1000\\,\\text{m}$."
+ }
+}

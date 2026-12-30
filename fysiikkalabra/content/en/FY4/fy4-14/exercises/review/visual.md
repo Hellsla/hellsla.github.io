@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f1b54f3657d64f1b
+CONTENT-HASH: f908599bd4bd551d
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md, the up-and-down task (Kaava, "positive direction down") — the paragraph packs four equations and two directions; a break between "On the way up" and "On the way down" would give one idea per paragraph.
-- [Minor] solutions.md, the free-fall-with-air-resistance task (Kaava, parts a and b) — a) and b) and the closing "Without air resistance ..." sentence share one paragraph of about 80 words; the last sentence arrives after the result $v = \sqrt{2gh}$ and could come before it.
-- [Minor] solutions.md — "$G$" is introduced in the new chains (the free-body-diagram label) while the Given lines use $m$ and $g$ only; consistent with the figures, so only a note for the reader who has not met $G$ yet in this chapter.
+- [Minor] solutions.md, 10-17 (L2-08) Principle: the new sentence about the points $6.0\,\text{s}$ and $10.0\,\text{s}$ and the next paragraph say the same thing twice; "that moment" also has no antecedent — merge them: "The points $6.0\,\text{s}$ and $10.0\,\text{s}$ are equally far on either side of the moment $8.0\,\text{s}$, so the average acceleration between them is a good estimate of the acceleration then, because the curve is almost straight there."
+- [Minor] 10-14 (foam ball) Reasonableness: the answer is now $0.11\,\text{N}$, but the check still says $0.106\,\text{N}$ — write "about $0.11\,\text{N}$".
+- [Minor] 10-4 free-body description: the diagram also shows the acceleration down, but only the velocity is named — add it.
+- [Minor] 10-21 Answer, 390 px: parts a), b) and c) run as one long block — start each part on its own paragraph.
 
 ## Checked
-- Opened (en, 1280 px, solutions open) fy4-14-open-exercises-1280-3 (stone with air resistance, Substitution and Reasonableness), fy4-14-open-exercises-1280-4 (basketball 9-3, new Kaava display with the $\Sigma F$ chain and substitution), and fy4-14-open-exercises-L2-1280-8 (paper cones 9-15, layout around the new text); read every changed Kaava line in the diff.
-- The principle, then $\Sigma F$ in terms of $G$ and $F_\text{v}$, then the solved form is clear; the $\Sigma F$ chain stacks at the equals signs, no clipping, no red KaTeX, free-body diagrams unchanged. Hash rechecked at end.
+- Delta, own 390 px element captures of preview/en/fy4-14.html with solutions open: 10-4, 10-8, 10-14, 10-16, 10-17, 10-19, 10-21, 10-22.
+- New parachute sentence, rounded answers and their justifications, velocity arrows in the diagrams: legible and consistent with the text.
+- New English figure descriptions judged from the packet. No .katex-error, no horizontal overflow.
+- 1280 px not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

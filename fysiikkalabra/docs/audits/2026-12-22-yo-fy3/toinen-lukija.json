@@ -1,0 +1,1796 @@
+[
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 2,
+  "osa": "2.1",
+  "pisteet": 5,
+  "aihe": "Jäähtyvän juoman lämpötilahavaintojen käsittely",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "kuvaaja",
+  "epavarma": true,
+  "peruste": "Osan sisältö ei näy tekstistä"
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 2,
+  "osa": "2.2",
+  "pisteet": 5,
+  "aihe": "Juoman luovuttama lämpömäärä jäähtyessä",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 2,
+  "osa": "2.3",
+  "pisteet": 5,
+  "aihe": "Teho juoman pitämiseksi vakiolämpötilassa",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 5,
+  "aihe": "Vesivoimalan energiamuunnokset",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 3,
+  "aihe": "Generaattorin toimintaperiaate",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 7,
+  "aihe": "Vaihtojännitteen ominaisuudet",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "osa": "9.4",
+  "pisteet": 5,
+  "aihe": "Vesivoimalan tehon arviointi",
+  "luvut": [
+   "fy3-15",
+   "fy3-2"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 7,
+  "aihe": "Rakennuksen koneellisen jäähdytyksen toimintaperiaate",
+  "luvut": [
+   "fy3-11",
+   "fy3-7",
+   "fy3-12"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": true,
+  "peruste": "Kylmäkone sijoitettu lämpövoimakoneen lukuun"
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 2,
+  "aihe": "Jäähdytyslaitteen kylmäkerroin",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 2,
+  "aihe": "Hyötysuhteen ja kylmäkertoimen yhteys",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 11,
+  "osa": "11.4",
+  "pisteet": 2,
+  "aihe": "Jäähdytyksen häviöt ja lämpötila",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": true,
+  "peruste": "Vaatii lähinnä aineiston tulkintaa"
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 11,
+  "osa": "11.5",
+  "pisteet": 2,
+  "aihe": "Kosteuden tiivistyminen ja jäähdytyksen tehokkuus",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 11,
+  "osa": "11.6",
+  "pisteet": 5,
+  "aihe": "Jäähdytyksen vuotuinen sähköenergian kulutus",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Teho ja energia aineiston kertoimilla"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 2,
+  "osa": "2.1",
+  "pisteet": 5,
+  "aihe": "Lämmön johtuminen lämpökamerakuvassa",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 2,
+  "osa": "2.2",
+  "pisteet": 5,
+  "aihe": "Lämmön kulkeutuminen nesteessä",
+  "luvut": [
+   "fy3-12",
+   "fy3-8"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 2,
+  "osa": "2.3",
+  "pisteet": 5,
+  "aihe": "Lämpösäteily ja sen heijastuminen",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 7,
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": "Fissioreaktion yhtälö",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 7,
+  "osa": "7.2",
+  "pisteet": 6,
+  "aihe": "Fissiossa vapautuva energia",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 7,
+  "osa": "7.3",
+  "pisteet": 5,
+  "aihe": "Ydinvoimalan polttoaineen kulutus",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Pääosin ydinfysiikkaa; vain hyötysuhde"
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 2,
+  "osa": "2.1",
+  "pisteet": 5,
+  "aihe": "Kaasulämpömittarin mittausaineiston kuvaaja",
+  "luvut": [
+   "fy3-13",
+   "fy3-10"
+  ],
+  "paaluku": "fy3-13",
+  "tyyppi": "kuvaaja",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 2,
+  "osa": "2.2",
+  "pisteet": 5,
+  "aihe": "Lämpötilan määritys kaasun paineesta",
+  "luvut": [
+   "fy3-13",
+   "fy3-10"
+  ],
+  "paaluku": "fy3-13",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 2,
+  "osa": "2.3",
+  "pisteet": 5,
+  "aihe": "Absoluuttisen nollapisteen määritys ekstrapoloimalla",
+  "luvut": [
+   "fy3-13",
+   "fy3-3"
+  ],
+  "paaluku": "fy3-13",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 5,
+  "aihe": "Tuulivoimalan energiamuunnokset",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 4,
+  "aihe": "Ilmavirran teho",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Lähinnä liike-energiaa"
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 3,
+  "aihe": "Tuulivoimalan suurin teoreettinen hyötysuhde",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 9,
+  "osa": "9.4",
+  "pisteet": 8,
+  "aihe": "Tuulivoimalan todellinen hyötysuhde aineistosta",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-03-26",
+  "tehtava": 3,
+  "osa": "-",
+  "pisteet": 15,
+  "aihe": "Meriveden lämpeneminen ja merenpinnan nousu",
+  "luvut": [
+   "fy3-6",
+   "fy3-8"
+  ],
+  "paaluku": "fy3-8",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-03-26",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 8,
+  "aihe": "Veden lämpötila höyrypuhdistimen säiliössä",
+  "luvut": [
+   "fy3-7",
+   "fy3-4"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-03-26",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 8,
+  "aihe": "Höyrypuhdistimen lämmitysaika",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-03-26",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 4,
+  "aihe": "Lämmitysvastuksen sähkövirta",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 2,
+  "osa": "2.1",
+  "pisteet": 7,
+  "aihe": "Löylyveden lämpötilan vaikutus kiukaan energiaan",
+  "luvut": [
+   "fy3-6",
+   "fy3-7",
+   "fy3-16"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 2,
+  "osa": "2.2",
+  "pisteet": 4,
+  "aihe": "Kiuaskivien jäähtyminen löylynheitossa",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 2,
+  "osa": "2.3",
+  "pisteet": 4,
+  "aihe": "Löylyn lämmittävä vaikutus iholla",
+  "luvut": [
+   "fy3-7",
+   "fy3-12",
+   "fy3-16"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 4,
+  "osa": "4.1",
+  "pisteet": 7,
+  "aihe": "Jousen jännittämisen työ kuvaajasta",
+  "luvut": [
+   "fy3-2"
+  ],
+  "paaluku": "fy3-2",
+  "tyyppi": "aineisto",
+  "epavarma": true,
+  "peruste": "Mekaniikan tehtävä, työ pinta-alana"
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 4,
+  "osa": "4.2",
+  "pisteet": 8,
+  "aihe": "Nuolen suurin lähtönopeus",
+  "luvut": [
+   "fy3-2"
+  ],
+  "paaluku": "fy3-2",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Työ-energiaperiaate, lähellä mekaniikkaa"
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 3,
+  "osa": "-",
+  "pisteet": 15,
+  "aihe": "Kaasupullon sisältämän kaasun massa",
+  "luvut": [
+   "fy3-10"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 5,
+  "aihe": "Lämpövaraston veden lämpötilan muutos",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 10,
+  "osa": "10.2",
+  "pisteet": 5,
+  "aihe": "Lämpövaraston veden tilavuuden muutos",
+  "luvut": [
+   "fy3-8"
+  ],
+  "paaluku": "fy3-8",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 10,
+  "osa": "10.3",
+  "pisteet": 4,
+  "aihe": "Energiavarastot ja uusiutuva energia",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 10,
+  "osa": "10.4",
+  "pisteet": 6,
+  "aihe": "Lämpövaraston ja sähköakun vertailu",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 3,
+  "osa": "-",
+  "pisteet": 15,
+  "aihe": "Pesukoneen lämmitysvastuksen teho aineistosta",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 10,
+  "aihe": "Keittolevyjen energiatehokkuuden vertailukokeen suunnittelu",
+  "luvut": [
+   "fy3-6",
+   "fy3-15"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "suunnittelu",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 6,
+  "aihe": "Ennakoidut mittaustulokset keittolevyjen vertailussa",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "kuvaaja",
+  "epavarma": false
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 4,
+  "aihe": "Keittolevyjen energiatehokkuuseron syyt",
+  "luvut": [
+   "fy3-12",
+   "fy3-6"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 8,
+  "aihe": "Puristetun kaasun paine",
+  "luvut": [
+   "fy3-10"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 7,
+  "aihe": "Kaasun sisäenergia puristuksessa ja jäähtyessä",
+  "luvut": [
+   "fy3-5",
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 6,
+  "aihe": "Bioetanolin energiantuotannon hyötysuhde",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 5,
+  "aihe": "Bioetanolin nettotuotto prosessienergiaan verrattuna",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 4,
+  "aihe": "Bioenergian ja aurinkosähkön vertailu",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 9,
+  "osa": "9.4",
+  "pisteet": 5,
+  "aihe": "Etanoliauton ja sähköauton energiasisällön vertailu",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Hyötysuhde ja lämpöarvo liikenteessä"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 6,
+  "aihe": "Ilmakehän absorptio Maan säteilyspektrissä",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 8,
+  "aihe": "Maan pintalämpötila säteilyspektristä",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Wienin laki voi kuulua aaltoihin tai kvanttifysiikkaan"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 6,
+  "aihe": "Lämpösäteilyn alueellinen vaihtelu maapallolla",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 4,
+  "osa": "4.1",
+  "pisteet": 7,
+  "aihe": "Kudosnesteen lämmitys ja höyrystyminen",
+  "luvut": [
+   "fy3-6",
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 4,
+  "osa": "4.2",
+  "pisteet": 5,
+  "aihe": "Vaihtojännitteen huippuarvo",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 4,
+  "osa": "4.3",
+  "pisteet": 3,
+  "aihe": "Kudoksen resistanssi",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 5,
+  "aihe": "Värit saippuakalvossa",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "osa": "10.2",
+  "pisteet": 3,
+  "aihe": "Kalvon värien häviäminen",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "osa": "10.3",
+  "pisteet": 4,
+  "aihe": "Saippuakuplan puhkeaminen",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": true,
+  "peruste": "Vain haihtuminen liittyy moduuliin"
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "osa": "10.4",
+  "pisteet": 8,
+  "aihe": "Leijuvan saippuakuplan kalvon paksuus",
+  "luvut": [
+   "fy3-10"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 4,
+  "aihe": "Juomien jäähtymisnopeuden erot",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 4,
+  "aihe": "Haihtumisjäähdytys märällä kääreellä",
+  "luvut": [
+   "fy3-7",
+   "fy3-12"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 4,
+  "aihe": "Jääkylpy ja suolan vaikutus",
+  "luvut": [
+   "fy3-14",
+   "fy3-12"
+  ],
+  "paaluku": "fy3-14",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 11,
+  "osa": "11.4",
+  "pisteet": 8,
+  "aihe": "Juoman jäähdyttäminen haihduttamalla",
+  "luvut": [
+   "fy3-10",
+   "fy3-7",
+   "fy3-6"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 1,
+  "aihe": "Energian siirtyminen ulkoyksikössä",
+  "luvut": [
+   "fy3-5",
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 2,
+  "aihe": "Kylmäaineen höyrystyminen",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.3",
+  "pisteet": 2,
+  "aihe": "Lämpöpumpun lämmitystehon suuruusluokka",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.4",
+  "pisteet": 2,
+  "aihe": "Jääkaapin sähkönkulutus ja huoneen lämpötila",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.5",
+  "pisteet": 2,
+  "aihe": "Avoin jääkaappi ja huoneen lämpötila",
+  "luvut": [
+   "fy3-5",
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.6",
+  "pisteet": 2,
+  "aihe": "Lämmönsiirtokoneen energiavirtakaavio",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.7",
+  "pisteet": 2,
+  "aihe": "Lämmönsiirtokoneen kiertoprosessin kuvaaja",
+  "luvut": [
+   "fy3-11",
+   "fy3-10"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 3,
+  "osa": "3.8",
+  "pisteet": 2,
+  "aihe": "Kaasun puristus ilman lämmönsiirtoa",
+  "luvut": [
+   "fy3-11",
+   "fy3-5"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 14,
+  "aihe": "Ominaissulamislämmön mittauksen suunnittelu",
+  "luvut": [
+   "fy3-14",
+   "fy3-7",
+   "fy3-6"
+  ],
+  "paaluku": "fy3-14",
+  "tyyppi": "suunnittelu",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 10,
+  "osa": "10.2",
+  "pisteet": 6,
+  "aihe": "Sulamislämpömittauksen virhelähteet",
+  "luvut": [
+   "fy3-14"
+  ],
+  "paaluku": "fy3-14",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 3,
+  "aihe": "Infrapunateleskoopin jäähdyttämisen tarve",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 4,
+  "aihe": "Teleskoopin monikerroksisen lämpösuojan toiminta",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 4,
+  "aihe": "Avaruusteleskoopin voimakuvio",
+  "luvut": [],
+  "tyyppi": "kuvaaja",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "osa": "11.4",
+  "pisteet": 9,
+  "aihe": "Teleskoopin etäisyys Maasta",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 2,
+  "osa": "2.1",
+  "pisteet": 5,
+  "aihe": "Vuorokausivirtaamien kuvaaja",
+  "luvut": [],
+  "tyyppi": "kuvaaja",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 2,
+  "osa": "2.2",
+  "pisteet": 5,
+  "aihe": "Kuukauden kokonaisvirtaama",
+  "luvut": [],
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 2,
+  "osa": "2.3",
+  "pisteet": 5,
+  "aihe": "Vesivoimalan suurin mahdollinen energiantuotanto",
+  "luvut": [
+   "fy3-15",
+   "fy3-2"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Vesivoima-aineisto; vain energiaosa selvästi moduulia"
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 3,
+  "osa": "-",
+  "pisteet": 15,
+  "aihe": "Jääpala vedessä ja lämpötasapaino",
+  "luvut": [
+   "fy3-14",
+   "fy3-6",
+   "fy3-7"
+  ],
+  "paaluku": "fy3-14",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 9,
+  "aihe": "Polttoaineen kulutusero mäkisellä reitillä",
+  "luvut": [
+   "fy3-15",
+   "fy3-2"
+  ],
+  "paaluku": "fy3-2",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Ajoneuvon energiatarkastelu, lähellä mekaniikkaa"
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 6,
+  "aihe": "Ajonopeuden vaikutus kulutuseroon",
+  "luvut": [
+   "fy3-2"
+  ],
+  "paaluku": "fy3-2",
+  "tyyppi": "selitys",
+  "epavarma": true,
+  "peruste": "Ajoneuvon energiatarkastelu, lähellä mekaniikkaa"
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 3,
+  "aihe": "Paine sukellussyvyydessä",
+  "luvut": [
+   "fy3-4"
+  ],
+  "paaluku": "fy3-4",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 10,
+  "osa": "10.2",
+  "pisteet": 7,
+  "aihe": "Vereen liuenneen kaasun tilavuus",
+  "luvut": [
+   "fy3-4",
+   "fy3-10"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 10,
+  "osa": "10.3",
+  "pisteet": 4,
+  "aihe": "Sukellusajan määritys sovituksella",
+  "luvut": [],
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 10,
+  "osa": "10.4",
+  "pisteet": 6,
+  "aihe": "Kaasun poistumisen puoliintumisaika",
+  "luvut": [],
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 4,
+  "aihe": "Akun riittävyys kylmälaukulle",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 10,
+  "aihe": "Kylmälaukun keskimääräinen tehonkulutus",
+  "luvut": [],
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 6,
+  "aihe": "Peltier-jäähdytyksen rajoitukset",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "aineisto",
+  "epavarma": true,
+  "peruste": "Lämmön johtuminen ja hukkalämpö aineistosta"
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 7,
+  "aihe": "Sokerin lämmittämiseen ja sulattamiseen tarvittava energia",
+  "luvut": [
+   "fy3-6",
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 4,
+  "aihe": "Sulatuksen hyötysuhde liedellä",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 3,
+  "osa": "3.3",
+  "pisteet": 4,
+  "aihe": "Kahden aineen sulamisnopeuden ero",
+  "luvut": [
+   "fy3-12",
+   "fy3-7"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "osa": "8.1",
+  "pisteet": 4,
+  "aihe": "Fissioiden määrä ydinvoimalassa",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Pääosin ydinfysiikkaa; hyötysuhde ja voimalavertailu"
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "osa": "8.2",
+  "pisteet": 4,
+  "aihe": "Polttoaineen massakato vuodessa",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Pääosin ydinfysiikkaa; hyötysuhde ja voimalavertailu"
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "osa": "8.3",
+  "pisteet": 4,
+  "aihe": "Palamisen ja fission energiaero",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "osa": "8.4",
+  "pisteet": 3,
+  "aihe": "Hiili- ja ydinvoiman haittojen vertailu",
+  "luvut": [
+   "fy3-15"
+  ],
+  "paaluku": "fy3-15",
+  "tyyppi": "selitys",
+  "epavarma": true,
+  "peruste": "Pääosin ydinfysiikkaa; hyötysuhde ja voimalavertailu"
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 5,
+  "aihe": "Jäähdytyksessä talosta siirtyvä lämpö",
+  "luvut": [
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 5,
+  "aihe": "Ulkoilmaan siirtyvä lämpö",
+  "luvut": [
+   "fy3-11",
+   "fy3-5"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 3,
+  "osa": "3.3",
+  "pisteet": 5,
+  "aihe": "Sähkötehon tarve ulkolämpötilan noustessa",
+  "luvut": [
+   "fy3-12",
+   "fy3-11"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 7,
+  "aihe": "Vesipullon lämpeneminen huoneessa",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "kuvaaja",
+  "epavarma": true,
+  "peruste": "Lähinnä sovitus ja ekstrapolointi"
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 10,
+  "osa": "10.2",
+  "pisteet": 5,
+  "aihe": "Jääkaapin sähköenergian kulutus",
+  "luvut": [
+   "fy3-6",
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 10,
+  "osa": "10.3",
+  "pisteet": 8,
+  "aihe": "Jäähtyvän pullon rutistuminen ja työ",
+  "luvut": [
+   "fy3-10",
+   "fy3-11",
+   "fy3-5"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 4,
+  "aihe": "Lämmitettävän veden lämpötilakuvaaja",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "kuvaaja",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 4,
+  "aihe": "Veteen siirtyvä lämmitysteho",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 3,
+  "osa": "3.3",
+  "pisteet": 4,
+  "aihe": "Uppokuumentimen hyötysuhde",
+  "luvut": [
+   "fy3-6"
+  ],
+  "paaluku": "fy3-6",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 3,
+  "osa": "3.4",
+  "pisteet": 3,
+  "aihe": "Lämpöhäviöiden syyt",
+  "luvut": [
+   "fy3-12",
+   "fy3-5"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 6,
+  "aihe": "Kaasun nopea puristus",
+  "luvut": [
+   "fy3-10",
+   "fy3-5",
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 6,
+  "aihe": "Puristetun kaasun jäähtyminen",
+  "luvut": [
+   "fy3-5",
+   "fy3-3"
+  ],
+  "paaluku": "fy3-5",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 5,
+  "aihe": "Kaasun nopea laajeneminen",
+  "luvut": [
+   "fy3-11",
+   "fy3-5"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 9,
+  "osa": "9.4",
+  "pisteet": 3,
+  "aihe": "Kaasun paineen palautuminen",
+  "luvut": [
+   "fy3-10"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 3,
+  "aihe": "Maaperään varastoituneen lämmön alkuperä",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": true,
+  "peruste": "Geoenergia, luku tulkinnanvarainen"
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 7,
+  "aihe": "Veden lämmitys lämpöpumpulla ja lämpökerroin",
+  "luvut": [
+   "fy3-6",
+   "fy3-11"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 3,
+  "osa": "3.3",
+  "pisteet": 5,
+  "aihe": "Lämpöpumpun energiavirrat",
+  "luvut": [
+   "fy3-11",
+   "fy3-5"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "kuvaaja",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 8,
+  "aihe": "Uimarakon puristuminen ja kalaan kohdistuva voima",
+  "luvut": [
+   "fy3-4",
+   "fy3-9",
+   "fy3-1"
+  ],
+  "paaluku": "fy3-9",
+  "tyyppi": "laskenta",
+  "epavarma": true,
+  "peruste": "Noste ei ole lukujen tavoitteissa"
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 6,
+  "aihe": "Uimarakkoon tarvittava lisäilma",
+  "luvut": [
+   "fy3-10",
+   "fy3-4"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 6,
+  "aihe": "Uimarakon resonanssi ja kaikuluotaus",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 3,
+  "aihe": "Kylläisen höyryn paine faasikaaviosta",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 2,
+  "aihe": "Paine nesteen ja höyryn tasapainossa",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 3,
+  "osa": "3.3",
+  "pisteet": 3,
+  "aihe": "Nesteen höyrystyminen paineen laskiessa",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 3,
+  "osa": "3.4",
+  "pisteet": 3,
+  "aihe": "Kapselin jäähtyminen höyrystymisessä",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 3,
+  "osa": "3.5",
+  "pisteet": 4,
+  "aihe": "Purkautuneen kaasun tilavuus",
+  "luvut": [
+   "fy3-10"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 4,
+  "osa": "4.1",
+  "pisteet": 8,
+  "aihe": "Lentokoneen kiitomatkan yhtälö",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 4,
+  "osa": "4.2",
+  "pisteet": 2,
+  "aihe": "Kiitomatka merenpinnan tasolla",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 4,
+  "osa": "4.3",
+  "pisteet": 5,
+  "aihe": "Ilman tiheys vuoristokentällä ja kiitomatka",
+  "luvut": [
+   "fy3-10"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 7,
+  "aihe": "Laavan jäähtyminen ja jähmettyminen",
+  "luvut": [
+   "fy3-6",
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 6,
+  "aihe": "Lämmönsiirtymistapojen tunnistaminen kuvaajasta",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 4,
+  "aihe": "Johtumisen osuus laavan lämmönsiirrosta",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "aineisto",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 9,
+  "osa": "9.4",
+  "pisteet": 3,
+  "aihe": "Hitaasti virtaavan laavan jäähtyminen",
+  "luvut": [
+   "fy3-12"
+  ],
+  "paaluku": "fy3-12",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 3,
+  "osa": "3.1",
+  "pisteet": 5,
+  "aihe": "Tilanmuuttujien tunnistaminen",
+  "luvut": [
+   "fy3-3"
+  ],
+  "paaluku": "fy3-3",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 3,
+  "osa": "3.2",
+  "pisteet": 6,
+  "aihe": "Kiertoprosessin ensimmäinen vaihe",
+  "luvut": [
+   "fy3-11",
+   "fy3-10",
+   "fy3-5"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 3,
+  "osa": "3.3",
+  "pisteet": 4,
+  "aihe": "Kiertoprosessin isoterminen vaihe",
+  "luvut": [
+   "fy3-11",
+   "fy3-10"
+  ],
+  "paaluku": "fy3-11",
+  "tyyppi": "selitys",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 4,
+  "aihe": "Kylläisen höyryn painekäyrä ja kastepiste",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "kuvaaja",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 4,
+  "aihe": "Vesihöyryn massa ulkoilmassa",
+  "luvut": [
+   "fy3-10",
+   "fy3-7"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 8,
+  "aihe": "Jäähdytyksessä tiivistyvän veden määrä",
+  "luvut": [
+   "fy3-10",
+   "fy3-7"
+  ],
+  "paaluku": "fy3-10",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 9,
+  "osa": "9.4",
+  "pisteet": 4,
+  "aihe": "Tiivistymisessä vapautuva teho",
+  "luvut": [
+   "fy3-7"
+  ],
+  "paaluku": "fy3-7",
+  "tyyppi": "laskenta",
+  "epavarma": false
+ }
+]

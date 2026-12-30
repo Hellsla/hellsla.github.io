@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0eb7a990c204a076
+CONTENT-HASH: f740dec34e9c48d5
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- none
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-15, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
+- batch delta review: fig-1..8-390, fig-11..13-390, fig-row-1280, own 390 px capture of the changed reasonableness check.

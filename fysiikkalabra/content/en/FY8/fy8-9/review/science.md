@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c6571058d8294089
+CONTENT-HASH: ebfaad34b6741974
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy8/fy8-9/sim.js:40 — Still open from round 1: in koe-2 and koe-3 the time $t$ is locked, but Start still runs it (the click handler ignores the lock), so $N$ can be recorded at $t \ne T_{1/2}$ while the box says "time t (fixed)". — Ignore Start while `t` is locked.
-- inquiry.json tarkistus-2 — $720$ and $360\,\text{kBq}$ fall between gridlines. Reading 700 gives about $5.2\,\text{h}$, still inside the tolerance. — Optional: put $A_0$ on a gridline.
-- inquiry.json sovitus, Reasonableness — the net half (188) is compared with gross counts (about 193 gross), which still gives about $70\,\text{s}$. — Optional: compare $188 + 5$.
+- lesson.md:285 (Result) — the reason for three figures does not mention 550 MBq, whose trailing zero is ambiguous — say that it is read with three figures.
 
 ## Checked
-- Delta (inquiry.json, the sim's `calc` box): the new wording "every nucleus that has not yet decayed decays in the next short interval $\Delta t$ with the probability $\lambda \Delta t$, however long it has survived" is correct. For $\tau = -\tfrac{T_{1/2}}{\ln 2}\ln u$ the lifetime is exponential, so $P(\tau \le t+\Delta t \mid \tau > t) = 1 - e^{-\lambda\Delta t} \approx \lambda\Delta t$ for short $\Delta t$, whatever $t$ is. This conditional form fixes the old unconditional wording, which was loose.
-- It agrees with the `model` box (same probability per unit time regardless of age), with the glossary's hajoamisvakio ("does not depend on the age of the nucleus") and with sim.js line 70 (the inverse-CDF draw, $N$ = count of $\tau > t$).
-- The rest is unchanged since the round-1 full review (all numbers recomputed then; see the previous report).
-- Hash `c6571058d8294089` unchanged from start to end.
+- Round: 2, full review of the packet; both round 1 topics (decay sentence, scatter of the fit) are corrected.
+- Decay sentence: alpha and beta change the nuclide, gamma only the energy state: right for Tc-99m and Ba-137m.
+- Scatter claim "several per cent": my 1000 simulated series give a standard deviation of 6,8 % in the half-life, 21 % within 2 %. Right.
+- Own fit of the table: A 376,6, C 0,01013 1/s, B 5,54, half-life 68,4 s, 1/C 98,7 s, difference 1,6 %.
+- avoin-1, both tables: all 20 counts, ranges and largest deviations match my own run of the generator.
+- koe-1–3 values from the same run: 1600/792/399/208; 7, 12, 13, 7, 10; 792–815. Locks isolate the varied parameter.
+- Recomputed: 97,6 MBq, 19,7 d, 3,20e-5 1/s, 6,2e10 and 31 %, 15,5 h (10,8; 36,1; 10,0), 44 000, 1460, 97,7 %, 1,0e22.
+- sim.js read: age-independent lifetimes, N(t) and the dashed law right; assumptions stated.
+- One correct option in every choice; feedback, model answers and exit ticket agree with the theory.
+- Hash the same at the start and at the end.

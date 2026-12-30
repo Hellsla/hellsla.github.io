@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5693bba3c03cd8c5
+CONTENT-HASH: 35d97df422f0a77f
 
 ## Blocking
-(none)
 
 ## Polish
-1. solutions.md fy5-10-L2-09 Järkevyys: "Pitkä aalto kiertää esteet" is true (diffraction) but the diffraction idea is taught later in the course. Keep it as an everyday remark; do not build on it in other tasks.
+- content/fi/FY5/fy5-10/exercises/solutions.md:301 — the reasonableness check now only shows that the result is robust, not that it is plausible — add: "Tulos on järkevä: matalimman kuultavan äänen aallonpituus on noin viisikerroksisen talon korkeuden luokkaa."
 
 ## Checked
-- The diff changes only the Järkevyys sentence of the order-of-magnitude task; the numbers (17 m to 21 m, factor 1,7 under 3 so 10^1 m) are unchanged.
-- The new sentence is physically right: a long wavelength diffracts around obstacles, so the bass is heard behind a door while high sounds fade.
-- It replaces "ei kulkeudu ovenraosta", which wrongly implied bass cannot pass a gap. The change repairs a misleading claim.
-- The sentence is a short everyday explanation a 17-year-old recognises, and it does not disclose the answer earlier.
-- Text only; no captures opened.
+- Delta only: L2-02 quotation mark, L2-07 rename to t and (t, d) slope, solution edits.
+- L2-07: text, table heading, Annettu, reading points and check use the same symbol t; slope direction is stated, and the steps can be followed.
+- Shortened justification and graph-reading sentences leave no gap in the solutions.

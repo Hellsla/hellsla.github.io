@@ -5,7 +5,7 @@
 **Kaava:** $I_1 = \tfrac{1}{2} I_0$
 **Muunnokset:** Niitä ei tarvita: intensiteetti pysyy yksikössä $\text{W/m}^2$.
 **Sijoitus:** $I_1 = \tfrac{1}{2} \cdot 640\,\text{W/m}^2 = 320\,\text{W/m}^2$
-**Vastaus:** $320\,\text{W/m}^2$. Vastauksessa on kaksi tai kolme merkitsevää numeroa, kuten intensiteetissä $640\,\text{W/m}^2$.
+**Vastaus:** $320\,\text{W/m}^2$. Vastauksessa on kolme merkitsevää numeroa, kuten intensiteetissä $640\,\text{W/m}^2$.
 **Järkevyys:** Läpi tullut valo on polarisoitunutta, ja sen intensiteetti on pienempi kuin tulevan valon. Todellinen kalvo päästäisi läpi hieman vähemmän, koska se absorboi eli imee itseensä vähän myös läpäisysuuntaista valoa.
 
 ## fy7-15-L1-02
@@ -122,7 +122,7 @@ Tässä se on veden taitekerroin. Luku $n_2$ on sen aineen taitekerroin, johon v
 
 ## fy7-15-L1-06
 **Kysytty:** miksi polaroidut aurinkolasit vähentävät erityisesti vedenpinnasta heijastuvaa häikäisyä.
-**Periaate:** Eristeen, kuten veden, pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan. Vedenpinnan häikäisy on siis polarisoitunutta vaakasuuntaan. Polarisaattori päästää läpi vain sähkökentän läpäisysuuntaisen osan. Se absorboi eli imee itseensä osan, joka on kohtisuorassa siihen nähden. Läpäisysuunta tarkoittaa sähkökentän värähtelysuuntaa. Se ei tarkoita valon etenemissuuntaa.
+**Periaate:** Veden pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan. Vedenpinnan häikäisy on siis polarisoitunutta vaakasuuntaan. Polarisaattori päästää läpi vain sähkökentän läpäisysuuntaisen osan. Se absorboi eli imee itseensä osan, joka on kohtisuorassa siihen nähden. Läpäisysuunta tarkoittaa sähkökentän värähtelysuuntaa. Se ei tarkoita valon etenemissuuntaa.
 **Mallivastaus:** Vedenpinnasta heijastunut valo on osittain polarisoitunutta vaakasuuntaan. Lasien kalvon läpäisysuunta on pystysuora. Kalvo absorboi siksi vaakasuuntaisen värähtelyn ja päästää läpi vain pystysuuntaisen. Näin häikäisy vaimenee paljon enemmän kuin muu valo. Jos kalvo olisi kallistettu, se päästäisi vaakasuuntaista valoa läpi. Siksi lasien suuntaus on tärkeä. Pelkkä tummennus ei erottaisi häikäisyä muusta valosta. Läpäisysuunta ei myöskään rajoita valon etenemissuuntaa.
 
 ## fy7-15-L1-07
@@ -188,8 +188,8 @@ Jos kerroin $\cos\theta$ otettaisiin ilman neliötä, tilanteen A intensiteetiks
 **Kaava:** $$\begin{aligned} I &= I_0 \cos^2\theta \\ \cos^2\theta &= \frac{I}{I_0} \\ \theta &= \cos^{-1}\sqrt{\frac{I}{I_0}} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: osuus $40\,\% = 0{,}40$ on suhdeluku, ja kulma saadaan asteina.
 **Sijoitus:** $\theta = \cos^{-1}\sqrt{0{,}40} = \cos^{-1} 0{,}6325 = 50{,}77^\circ$
-**Vastaus:** $50{,}8^\circ$. Vastauksessa on kolme merkitsevää numeroa, kuten mittauspisteiden kulmissa. Käyrältä luettu noin $51^\circ$ on hyvä vastaus.
-**Järkevyys:** Kulmalla $45^\circ$ osuus on $0{,}50$ ja kulmalla $60^\circ$ se on $0{,}25$. Osuuden $0{,}40$ pitää siis olla näiden kulmien välissä, lähempänä kulmaa $45^\circ$. Tulos $50{,}8^\circ$ on näiden välissä. Tarkistus: $\cos^2 50{,}8^\circ = 0{,}40$.
+**Vastaus:** $51^\circ$. Vastauksessa on kaksi merkitsevää numeroa, kuten mittausarvoissa ja osuudessa $40\,\%$. Malusin lain tarkistus antaa $50{,}8^\circ$.
+**Järkevyys:** Kulmalla $45^\circ$ osuus on $0{,}50$ ja kulmalla $60^\circ$ se on $0{,}25$. Osuuden $0{,}40$ pitää siis olla näiden kulmien välissä, lähempänä kulmaa $45^\circ$. Tulos $51^\circ$ on näiden välissä. Tarkistus: $\cos^2 50{,}8^\circ = 0{,}40$.
 
 ## fy7-15-L2-07
 **Annettu:** ilman taitekerroin $1{,}00$ ja etanolin taitekerroin $1{,}36$, valo tulee ilmasta; opiskelijan tulos $36{,}3^\circ$
@@ -213,6 +213,9 @@ Opiskelijan kulma on $90^\circ - 53{,}67^\circ = 36{,}33^\circ$ eli taitekulma e
 **Muunnokset:** Niitä ei tarvita: kulmat ovat asteina. Osuus muunnetaan prosenteiksi kertomalla luvulla $100$.
 **Sijoitus:** $$\begin{aligned} &I_3 \\ &= \tfrac{1}{2} \cdot 960\,\text{W/m}^2 \cdot \cos^2 45^\circ \cdot \sin^2 45^\circ \\ &= 480\,\text{W/m}^2 \cdot 0{,}500 \cdot 0{,}500 \\ &= 120\,\text{W/m}^2 \end{aligned}$$ ja $\dfrac{I_3}{I_0} = \dfrac{120\,\text{W/m}^2}{960\,\text{W/m}^2} = 0{,}125 = 12{,}5\,\%$
 **Vastaus:** $12{,}5\,\%$ eli $120\,\text{W/m}^2$. Tulos on tarkka, koska ihanteellisesta mallista seuraa täsmälleen $\tfrac{1}{8} = 0{,}125$. Intensiteetti on suurin kulmalla $45^\circ$. Kulmilla $15^\circ$ ja $75^\circ$ lauseke antaa saman arvon $30\,\text{W/m}^2$, koska $\sin 2\theta$ on sama kulmilla $\theta$ ja $90^\circ - \theta$.
+
+<svg data-fig="fy7-15/polarisaattorit-ratkaisu"></svg>
+
 **Järkevyys:** Taulukon suurin lukema $114\,\text{W/m}^2$ on lähellä laskettua arvoa $120\,\text{W/m}^2$. Kulmalla $15^\circ$ laskettu arvo $30\,\text{W/m}^2$ vastaa taulukon lukemaa $32\,\text{W/m}^2$. Lukemat poikkeavat lasketuista muutaman $\text{W/m}^2$ molempiin suuntiin. Esimerkiksi kulmalla $60^\circ$ lukema $93\,\text{W/m}^2$ on yli lasketun arvon $90\,\text{W/m}^2$. Se johtuu mittausepävarmuudesta. Osuus $12{,}5\,\%$ on alle $50\,\%$, jotka ensimmäinen polarisaattori päästää läpi, kuten pitääkin.
 **Mallivastaus (kohta c):** Ensimmäisen jälkeen valo on polarisoitunutta kohtisuoraan viimeisen läpäisysuuntaan nähden. Viimeinen sulkisi sen. Keskimmäinen päästää läpi vain oman läpäisysuuntansa suuntaisen osan. Sen jälkeen valo on polarisoitunutta keskimmäisen läpäisysuuntaan. Silloin valolla on osa myös viimeisen läpäisysuunnassa, ja osa valosta pääsee läpi. Polarisaattori ei vain himmennä valoa. Läpi tulleen valon polarisaatiosuunta on aina polarisaattorin läpäisysuunta, ja osa valosta absorboituu.
 
@@ -237,7 +240,7 @@ Brewsterin kulmassa heijastunut valo on täysin polarisoitunutta pinnan suuntaan
 **Kaava:** $$\begin{aligned} \frac{I}{I_0} &= \cos^2\theta \\ I &= I_0 \cdot \frac{I}{I_0} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: intensiteetti pysyy yksikössä $\text{W/m}^2$, ja osuudella ei ole yksikköä.
 **Sijoitus:** $I = 400\,\text{W/m}^2 \cdot 0{,}67 = 268\,\text{W/m}^2$
-**Vastaus:** $270\,\text{W/m}^2$ (kuvaajalta luettuna $268\,\text{W/m}^2$). Hyvä vastaus on $260\text{–}280\,\text{W/m}^2$.
+**Vastaus:** $270\,\text{W/m}^2$ (kuvaajalta luettuna $268\,\text{W/m}^2$). Vastauksessa on kaksi tai kolme merkitsevää numeroa lukematarkkuuden mukaan. Hyvä vastaus on $260\text{–}280\,\text{W/m}^2$.
 **Järkevyys:** Kulmalla $30^\circ$ osuus on $0{,}75$ ja kulmalla $45^\circ$ se on $0{,}50$. Tulos $268\,\text{W/m}^2$ on siis välillä $300\,\text{W/m}^2$ ja $200\,\text{W/m}^2$. Tarkistus laskemalla: $$\begin{aligned} &400\,\text{W/m}^2 \cdot \cos^2 35^\circ \\ &= 268{,}4\,\text{W/m}^2 \end{aligned}$$.
 
 ## fy7-15-L1-11
@@ -258,7 +261,7 @@ Brewsterin kulmassa heijastunut valo on täysin polarisoitunutta pinnan suuntaan
 **Kaava:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: kaikki lukemat ovat luksiyksikössä, ja $\cos^2\theta$:lla ei ole yksikköä.
 **Sijoitus:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0{,}514$ ja $\theta = \cos^{-1}\sqrt{0{,}514} = \cos^{-1} 0{,}717 = 44{,}2^\circ$
-**Vastaus:** $44^\circ$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan lukutarkkuus on rajallinen. Hyvä vastaus on $43\text{–}46^\circ$.
+**Vastaus:** $44^\circ$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan lukutarkkuus on rajallinen. Hyvä vastaus on $43\text{–}45^\circ$.
 **Järkevyys:** Lukema $195\,\text{lx}$ vastaa kulmaa $45^\circ$ ($\cos^2 45^\circ = 0{,}50$). Lukema $200\,\text{lx}$ on vähän suurempi, joten kulman pitää olla vähän alle $45^\circ$. Tarkistus: $360\,\text{lx} \cdot \cos^2 44{,}2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0{,}514 + 15\,\text{lx} = 200\,\text{lx}$.
 
 ## fy7-15-L2-09

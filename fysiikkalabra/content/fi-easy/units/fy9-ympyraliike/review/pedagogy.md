@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: caaa97e3630ee7bd
+CONTENT-HASH: be1f17ccfd07b7c8
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+
 ## Blocking
-None.
+Ei ole.
+
 ## Polish
-- s9 b: the units_precision criterion bundles magnitude, direction and sig figs in 1 p; accept partial wording (magnitude alone) so a student knows what earns it.
-- Merging sig-fig precision into the calculation criterion (s7 a/b, s9 a) is fine, but state in the criterion that the unrounded value is credited if the answer is rounded to two figures.
+Ei ole.
+
 ## Checked
-- Changed points sum to task totals; weights follow demand (a/b with 3-5 criteria 3-5 p, reasoning parts not over-weighted).
-- Criteria observable and non-duplicating; the new reasonableness (s8 d) and units_precision (s9 b) criteria are distinct from the neighbouring ones. No new mandatory tasks.
+- sovella/tasks.json: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) yhdessä pisteytysrivissä; muu rivi ennallaan.

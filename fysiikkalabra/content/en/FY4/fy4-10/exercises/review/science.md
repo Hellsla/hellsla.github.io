@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7c93a5461c9c4696
+CONTENT-HASH: cf0e7028a4fd0b99
+
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-10/exercises/solutions.md:71 (L2-02 hockey) — "; The decrease of kinetic energy" still starts with a capital after a semicolon, and English says "decrease in" — e.g. ". The decrease in kinetic energy, which changes into other forms, is".
+- exercises/solutions.md:287, 290 (L3-05) — the graph reading gives the deceleration as 1.96 m/s², the substitution now uses 1.958 m/s² without having shown it — write 1.958 m/s² where the slope is calculated.
 
 ## Checked
-- Captures opened: none (one inline formula split with "equals"; judged from the diff in context).
-- "so $\Delta E$ equals $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1 + m_2)\,v'^2$" is the same equation as before; no claim changed.
-- $v' = 85 \cdot 6.0/160 = 3.1875\,\text{m/s}$; $\tfrac12 \cdot 85 \cdot 36 = 1530\,\text{J}$, $\tfrac12 \cdot 160 \cdot 3.1875^2 = 812.8\,\text{J}$, $\Delta E = 717.2\,\text{J}$ unchanged and right.
-- No answer, unit or tolerance changed.
-- Hash identical at start and end.
+- Mode: delta. Read the diff, the whole tasks and solutions of L3-01, L3-04 and L3-05, and answers.py; the other tasks rest on the previous PASS.
+- L3-01 recomputed: v' = 1.990 m/s; h = 20.185 cm unrounded, 20.18 cm from the shown 1.990 m/s, so 0.2018 m is right; answer 20 cm and the key 20.185 (2 %) unchanged.
+- The answers.py change is in a comment only; the printed value is the same.
+- L3-05 recomputed: (0.88 − 0.41)/0.24 = 1.958 m/s²; F = 0.60 · 1.958 = 1.175 N; the old 1.96 would have given 1.176 N.
+- L3-04: only the heading "Model answer" changed. Recomputed 72.5, 79.4 and 85.8 km/h for μ = 0.50, 0.60 and 0.70; the conclusion holds.
+- Captures not opened (the change is text and numbers). Hash the same at the start and the end.

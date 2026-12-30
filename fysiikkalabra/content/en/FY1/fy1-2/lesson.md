@@ -2,7 +2,7 @@
 
 > **Why** is the distance to the Voyager 2 probe sometimes given in kilometres, sometimes in astronomical units and sometimes in light-hours, even though it is one and the same distance?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in space, the Sun on the left and the Voyager 2 probe on the right, with a dashed line and planets between them. Under the line are three rulers of the same length whose marks are spaced differently: the same distance in three different units." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in space, the Sun on the left and the Voyager 2 probe on the right, with a dashed line and planets between them. Under the line are three rulers of the same length whose marks are spaced differently: the same distance in three different ways." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -11,7 +11,7 @@
 ### Quantity, numerical value and unit
 Physics describes the world with measurable properties called **quantities**: length, mass, time and speed are quantities. The value of a quantity is measured by comparing it with an agreed measure, a **unit**, and the value is written as the product of a numerical value and a unit, for example the length of a pencil $l = 12.0\,\text{cm}$. A numerical value without a unit tells you nothing: the number 12 could mean centimetres, hours or kilograms. The symbol of a quantity is written in italics ($l$, $m$, $t$) and the unit in upright letters ($\text{m}$, $\text{kg}$, $\text{s}$).
 
-<svg data-fig="quantity" data-style="house" viewBox="0 0 600 322" role="img" aria-label="Diagram: the value of a quantity is a numerical value times a unit. A pencil is measured with a ruler: the tip of the pencil is at the zero mark and the end edge at 12.0 cm, so the value of the length is $l = 12.0\,\text{cm}$. Below, the value is split into parts: $l$ is the quantity, $12.0$ the numerical value and $\text{cm}$ the unit. The ruler and the pencil are drawn to scale, horizontally 1 cm is 40 units." style="max-width:100%;font-size:24px">
+<svg data-fig="quantity" data-style="house" viewBox="0 0 600 322" role="img" aria-label="Diagram: the value of a quantity is a numerical value times a unit. A pencil is measured with a ruler: the tip of the pencil is at the zero mark and the end edge at 12.0 cm, so the value of the length is $l = 12.0\,\text{cm}$. Below, the value is split into parts: $l$ is the quantity, $12.0$ the numerical value and $\text{cm}$ the unit. The ruler and the pencil are drawn to scale, horizontally 1 cm is about 39 units." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-quantity.webp" x="0" y="0" width="600" height="332.5" preserveAspectRatio="none"/>
   <foreignObject x="50.2" y="101.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="127.6" y="101.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
@@ -37,7 +37,7 @@ A numerical value without a unit tells you nothing: 12 could mean centimetres, h
 ```
 
 ### The SI system
-So that a metre is the same metre everywhere in the world, the scientific community has agreed on a common system of units, the **SI system**. It has seven base quantities, and each has its own base unit. All other quantities are derived from them: speed is length divided by time, so its unit is $\text{m/s}$, and the unit of area is $\text{m}^2$.
+So that a metre is the same metre everywhere in the world, the scientific community has agreed on a common system of units, the **SI system**. It has seven base quantities, and each has its own base unit. All other quantities, the **derived quantities**, are derived from them, and their unit is a **derived unit**: speed is length divided by time, so its unit is $\text{m/s}$, and the unit of area is $\text{m}^2$.
 
 | Base quantity | Symbol | SI unit |
 |---|---|---|
@@ -54,7 +54,7 @@ In this course you need the first three most. You will meet the other base quant
 <figure class="unit-photo"><img src="pics/fy1/nist-4-kibble-balance.webp" alt="A complex metal apparatus with frames, coils, wires and parts of a vacuum chamber against a dark background."><figcaption>The NIST-4 Kibble balance at the US National Institute of Standards and Technology. Today the kilogram is defined using a constant of nature, the Planck constant, and a balance like this can measure mass according to that definition.</figcaption></figure>
 
 ### Prefixes and powers of ten
-The metre is good for measuring a room but not an atom or Neptune. That is why a **prefix**, an abbreviation for a power of ten, is attached in front of the unit: $1\,\text{km} = 10^{3}\,\text{m}$ and $1\,\text{mm} = 10^{-3}\,\text{m}$. The most common prefixes go up in steps of a factor of a thousand (exceptions are, for example, centi $10^{-2}$ and deci $10^{-1}$), and large and small numbers are written in scientific notation $a\cdot10^{n}$, where $1 \le a < 10$ and $n$ is an integer. For example, the distance between the Earth and the Sun is $1.5\cdot10^{11}\,\text{m} = 1.5\cdot10^{8}\,\text{km}$.
+The metre is good for measuring a room but not an atom or Neptune. That is why a **prefix**, an abbreviation for a power of ten, is attached in front of the unit. The result is a **prefixed unit**: $1\,\text{km} = 10^{3}\,\text{m}$ and $1\,\text{mm} = 10^{-3}\,\text{m}$. The most common prefixes go up in steps of a factor of a thousand (exceptions are, for example, centi $10^{-2}$ and deci $10^{-1}$), and large and small numbers are written in scientific notation $a\cdot10^{n}$, where $1 \le a < 10$ and $n$ is an integer. For example, the distance between the Earth and the Sun is $1.5\cdot10^{11}\,\text{m} = 1.5\cdot10^{8}\,\text{km}$.
 
 <svg data-fig="prefixes" data-style="house" viewBox="0 0 600 290" role="img" aria-label="Prefixes are abbreviations for powers of ten. The eight boxes show the factors nano $10^{-9}$, micro $10^{-6}$, milli $10^{-3}$, no prefix $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ and tera $10^{12}$. Between the arrows the factor grows a thousandfold at every step. In the bottom row the prefix is combined with the metre." style="max-width:100%;font-size:24px">
   <rect x="22" y="54" width="52" height="58" rx="8" fill="#d0e6fb" stroke="#727e8a" stroke-width="1.75"/>
@@ -134,7 +134,7 @@ A unit is chosen so that the numerical value is easy to read. In the chapter *Ph
 
 | Structure | Size or distance | Unit | Value of the unit |
 |---|---|---|---|
-| **Atomic nucleus** | about $10^{-15}\,\text{m}$ | femtometre | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
+| **Atomic nucleus** | $10^{-15}$–$10^{-14}\,\text{m}$ | femtometre | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
 | **Atom** | about $10^{-10}\,\text{m}$ | nanometre | $1\,\text{nm} = 10^{-9}\,\text{m}$ |
 | **Red blood cell** | about $10^{-5}\,\text{m}$ | micrometre | $1\,\mu\text{m} = 10^{-6}\,\text{m}$ |
 | **Earth** | about $10^{7}\,\text{m}$ | kilometre | $1\,\text{km} = 10^{3}\,\text{m}$ |
@@ -144,9 +144,9 @@ A unit is chosen so that the numerical value is easy to read. In the chapter *Ph
 For example, the diameter of a hydrogen atom is $0.11\,\text{nm}$ and that of a proton $1.7\,\text{fm}$. A unit does not change the size, only the way of writing it. The astronomical unit and the light-year are not SI units, but they are defined in metres, so you can always convert them to metres.
 
 ### Significant figures
-The **significant figures** of a numerical value tell how precisely the quantity is known. Starting from the first digit that is not zero, all digits, including the trailing zeros of a decimal number, are significant: $0.0250\,\text{m}$ has three significant figures and $3.0\,\text{m}$ has two. Scientific notation makes the precision visible: $3.00\cdot10^{8}$ has three significant figures and $3\cdot10^{8}$ has one. In a bare whole number the trailing zeros may be significant or only placeholders: from $384\,400\,\text{km}$ you cannot see whether the precision is a hundred, ten or one kilometre. So show the precision in scientific notation, for example $3.844\cdot10^{5}\,\text{km}$ (four significant figures).
+The **significant figures** of a numerical value tell how precisely the quantity is known. Starting from the first digit that is not zero, all digits, including the trailing zeros of a decimal number, are significant: $0.0250\,\text{m}$ has three significant figures and $3.0\,\text{m}$ has two. Scientific notation makes the precision visible: $3.00\cdot10^{8}$ has three significant figures and $3\cdot10^{8}$ has one. A whole number's trailing zeros are usually not significant: a power of $1500\,\text{W}$ is normally read as a two-figure value. The context can still make them significant: a meter reading of $230\,\text{V}$ has three significant figures. You can infer this from the situation. A time span or count that the task sets, such as $10\,\text{min}$, is exact and does not limit the significant figures of the result.
 
-In the tasks of this book the trailing zeros of a measured or rated value are read as significant unless the task says otherwise: $230\,\text{V}$ has three significant figures. A time span or count that the task sets, such as $10\,\text{min}$, is instead exact and does not limit the significant figures of the result.
+If the precision has to show in the number itself, write it in scientific notation, for example $3.844\cdot10^{5}\,\text{km}$ (four significant figures).
 
 The result of a multiplication or division is given with as many significant figures as the least precise factor has. Rounding is done only at the end, and exact numbers such as the conversion factor $1000$ have no limiting effect. For example, $1.85\,\text{m}\cdot0.92\,\text{m} = 1.702\,\text{m}^2$ is rounded to $1.7\,\text{m}^2$.
 
@@ -158,6 +158,41 @@ When you change a unit, the quantity does not change, only the way of writing it
 ```
 
 In the other direction $1\,\text{m} = 0.001\,\text{km}$, so $350\,\text{m} = 350\cdot0.001\,\text{km} = 0.35\,\text{km}$. Always check the result by reasoning: in a smaller unit the numerical value is greater, because more of the small units are needed. For area, the unit is a product of two lengths, so $$\begin{aligned} 1\,\text{km}^2 &= 1000\,\text{m}\cdot1000\,\text{m} \\ &= 10^{6}\,\text{m}^2 \end{aligned}$$.
+
+When the side is $1000$ times longer, the area is $1000 \cdot 1000$ times larger.
+
+<svg data-fig="km2" viewBox="0 0 600 600" role="img" aria-label="Schematic diagram: a square with a side of 1 km, that is 1000 m, is divided into squares with a side of 1 m. There are 1000 squares in one row and 1000 rows, so there are 1000 · 1000 = 1 000 000 = 10^6 squares, that is 1 km² = 10^6 m². The figure is not to scale: only a few squares are shown." style="max-width:100%;font-size:24px">
+  <rect x="120" y="80" width="400" height="400" fill="#eef5f9"/>
+  <rect x="120" y="80" width="400" height="56" fill="#d0e6fb"/>
+  <rect x="120" y="80" width="56" height="56" fill="#ffc078"/>
+  <line x1="176" y1="80" x2="176" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="232" y1="80" x2="232" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="288" y1="80" x2="288" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="464" y1="80" x2="464" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="136" x2="520" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="192" x2="520" y2="192" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="248" x2="520" y2="248" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="424" x2="520" y2="424" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="120" y="80" width="400" height="400" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="366" y="93.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\cdots$</div></foreignObject>
+  <foreignObject x="366" y="205.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\cdots$</div></foreignObject>
+  <foreignObject x="138" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\vdots$</div></foreignObject>
+  <foreignObject x="250" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\vdots$</div></foreignObject>
+  <foreignObject x="366" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\ddots$</div></foreignObject>
+  <foreignObject x="119" y="93.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1\,\text{m}^2$</div></foreignObject>
+  <line x1="280" y1="50" x2="133" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M121,50 L134,44 L134,56 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="360" y1="50" x2="507" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M519,50 L506,56 L506,44 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="278.5" y="35.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\,\text{m}$</div></foreignObject>
+  <line x1="80" y1="232" x2="80" y2="93" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M80,81 L86,94 L74,94 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="328" x2="80" y2="467" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M80,479 L74,466 L86,466 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="38.5" y="265.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\,\text{m}$</div></foreignObject>
+  <foreignObject x="148" y="495.5" width="344" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\ \text{squares in a row},\ 1000\ \text{rows}$</div></foreignObject>
+  <foreignObject x="157.5" y="540" width="325" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$1000 \cdot 1000 = 10^{6}\ \text{squares}$</div></foreignObject>
+</svg>
 
 In astronomy the kilometre is too small a unit. The **astronomical unit** $\text{AU}$ is an agreed unit of length that is close to the mean distance between the Earth and the Sun: $$\begin{aligned} 1\,\text{AU} &= 149\,597\,870.7\,\text{km} \\ &\approx 1.496\cdot10^{8}\,\text{km} \end{aligned}$$. The light-year is also a unit of length, not of time: it is the distance light travels in a vacuum in a year, about $9.46\cdot10^{12}\,\text{km}$.
 

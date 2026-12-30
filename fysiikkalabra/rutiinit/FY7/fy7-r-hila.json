@@ -1,0 +1,208 @@
+{
+ "v": 1,
+ "id": "fy7-r-hila",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-13"
+ ],
+ "taito": "aallonpituus-hilasta",
+ "siemen": 20261710,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ensimmainen",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "d": {
+     "yksikko": "µm",
+     "sn": 3
+    },
+    "x": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "L": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "labra",
+     "alue": {
+      "d": [
+       "1.67",
+       "5.00"
+      ],
+      "x": [
+       "0.100",
+       "2.00"
+      ],
+      "L": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "d * x / sqrt(x^2 + L^2)",
+    "yksikko": "nm",
+    "sn": [
+     "d",
+     "x",
+     "L"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 750",
+    "vastaus > 400"
+   ],
+   "virheet": [
+    {
+     "id": "ensimmainen-tan",
+     "kaava": "d * x / L * 1000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-13-setup.webp"
+  },
+  {
+   "id": "toinen",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "d": {
+     "yksikko": "µm",
+     "sn": 3
+    },
+    "x": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "L": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "labra",
+     "alue": {
+      "d": [
+       "1.67",
+       "5.00"
+      ],
+      "x": [
+       "0.100",
+       "2.00"
+      ],
+      "L": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "d * x / (2 * sqrt(x^2 + L^2))",
+    "yksikko": "nm",
+    "sn": [
+     "d",
+     "x",
+     "L"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 750",
+    "vastaus > 400"
+   ],
+   "virheet": [
+    {
+     "id": "toinen-tan",
+     "kaava": "d * x / (2 * L) * 1000"
+    },
+    {
+     "id": "toinen-kertaluku",
+     "kaava": "d * x / sqrt(x^2 + L^2) * 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ensimmainen",
+   "syote": {
+    "d": "1.92",
+    "x": "0.826",
+    "L": "2.20"
+   },
+   "vastaus": "675"
+  },
+  {
+   "variantti": "ensimmainen",
+   "syote": {
+    "d": "1.67",
+    "x": "0.578",
+    "L": "1.75"
+   },
+   "vastaus": "524"
+  },
+  {
+   "variantti": "ensimmainen",
+   "syote": {
+    "d": "1.93",
+    "x": "0.661",
+    "L": "1.57"
+   },
+   "vastaus": "749"
+  },
+  {
+   "variantti": "ensimmainen",
+   "syote": {
+    "d": "1.75",
+    "x": "0.582",
+    "L": "1.36"
+   },
+   "vastaus": "689"
+  },
+  {
+   "variantti": "toinen",
+   "syote": {
+    "d": "1.82",
+    "x": "1.86",
+    "L": "2.19"
+   },
+   "vastaus": "589"
+  },
+  {
+   "variantti": "toinen",
+   "syote": {
+    "d": "1.94",
+    "x": "0.812",
+    "L": "1.79"
+   },
+   "vastaus": "401"
+  },
+  {
+   "variantti": "toinen",
+   "syote": {
+    "d": "4.42",
+    "x": "0.775",
+    "L": "2.15"
+   },
+   "vastaus": "749"
+  },
+  {
+   "variantti": "toinen",
+   "syote": {
+    "d": "3.48",
+    "x": "0.851",
+    "L": "2.40"
+   },
+   "vastaus": "582"
+  }
+ ]
+}

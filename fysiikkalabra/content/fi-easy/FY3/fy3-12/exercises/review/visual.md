@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9513edc0c5bdaae2
+CONTENT-HASH: 1f28a48406bc3eb6
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta: only the Kaava step of the solutions changed to aligned multi-row blocks. Opened fy3-12-open-exercises-1280-1.png (level 1, solution open, two-row Kaava block) from the lesson's review/shots.
-- No 360/390 px capture of an open Kaava block was available; judged at 1280 px.
-- Rows align at the equals sign, no clipping or overflow, block order and layout intact.
+- Delta at 390 px: L3-01, L3-04; at 1280 px: L3-04.
+- Captures current for this hash (stamp); own element captures from preview/fi-easy with solutions open.
+- Changed text, maths and surrounding layout: no clipping or overflow seen. Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

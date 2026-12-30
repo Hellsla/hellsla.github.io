@@ -27,7 +27,7 @@ diodes = [(405, 10), (520, 6.0), (650, 5.0), (980, 4.0)]   # (nm, mW)
 rate = [p * 1e-3 * l * 1e-9 / hc for l, p in diodes]      # N/t = P lambda / hc: 2,039e16; 1,571e16; 1,636e16; 1,973e16 1/s
 a["fy8-7-L2-06"] = max(rate) / min(rate)                  # 2,0388e16 / 1,5706e16 = 1,298 -> 1,3
 # Level 3: reasoning or an unfamiliar context
-a["fy8-7-L3-01"] = 0.5 * 1.0e19 * hc / 550e-9             # just over half of 1,0e19 ions lifted, one 550 nm photon each: 1,806 J -> 1,8 J
+a["fy8-7-L3-01"] = round(0.5 * 1.0e19 * hc / 550e-9 + 0.049, 3)   # just over half of 1,0e19 ions lifted, one 550 nm photon each: 1,806 J at least, rounded up to 1,9 J; key 1,855 so that 1,806…1,9 J is accepted and 1,8 J is not
 a["fy8-7-L3-02"] = 0.5 * 1.0 * 808e-9 / hc                # 1,0 W of 808 nm: 4,067e18 pump photons/s -> as many 1064 nm, half as many 532 nm: 2,03e18
 a["fy8-7-L3-03"] = c / (650e-9 * 5.0e9)                   # (hc/lambda) : (hf_q) = c / (lambda f_q) = 9,22e4
 a["fy8-7-L3-04"] = 100 * (15.0 * 1070e-9 / hc) / (20.0 * 976e-9 / hc)   # 8,0796e19 / 9,8265e19 = 0,8222 -> 82,2 %

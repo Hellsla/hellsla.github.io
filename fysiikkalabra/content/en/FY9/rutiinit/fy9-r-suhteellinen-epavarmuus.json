@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Relative uncertainty",
+ "variantit": {
+  "se-pros": {
+   "tilanne": {
+    "poyta": "The length of a table top was measured as ${{x}}\\,\\text{cm}$, and the absolute uncertainty of the measurement is ${{dx}}\\,\\text{mm}$.",
+    "putki": "The length of a glass tube was measured as ${{x}}\\,\\text{cm}$, and the absolute uncertainty of the measurement is ${{dx}}\\,\\text{mm}$."
+   },
+   "kysymys": "Calculate the relative uncertainty of the length as a percentage.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $x={{x}}\\,\\text{cm}$, $\\Delta x={{dx}}\\,\\text{mm}$. Asked: the relative uncertainty $\\varepsilon$.",
+    "**Principle.** The relative uncertainty tells how large the absolute uncertainty is compared with the measured value.",
+    "**Formula.** $\\varepsilon=\\dfrac{\\Delta x}{x}$",
+    "**Conversions.** The units must be the same: ${{dx}}\\,\\text{mm}=\\dfrac{ {{dx}} }{10}\\,\\text{cm}$.",
+    "**Substitution.** $\\varepsilon=\\dfrac{ {{dx}}/10\\,\\text{cm} }{ {{x}}\\,\\text{cm} }\\cdot100\\,\\%$",
+    "**Answer.** $\\varepsilon={{a}}\\,\\%$. A relative uncertainty is usually given to two significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A length measured with a good ruler has a small relative uncertainty, a few per cent or less."
+   ],
+   "kuva_alt": "A ruler and a rod being measured. The length of the rod is x and the uncertainty of reading its end is delta x."
+  },
+  "se-abs": {
+   "tilanne": {
+    "poyta": "The length of a table top is ${{x}}\\,\\text{cm}$, and its relative uncertainty is ${{eps}}\\,\\%$.",
+    "putki": "The length of a glass tube is ${{x}}\\,\\text{cm}$, and its relative uncertainty is ${{eps}}\\,\\%$."
+   },
+   "kysymys": "Calculate the absolute uncertainty of the length in $\\text{mm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $x={{x}}\\,\\text{cm}$, $\\varepsilon={{eps}}\\,\\%$. Asked: the absolute uncertainty $\\Delta x$.",
+    "**Principle.** The absolute uncertainty is the share of the measured value given by the relative uncertainty.",
+    "**Formula.** $\\varepsilon=\\dfrac{\\Delta x}{x}\\;\\Rightarrow\\;\\Delta x=\\varepsilon x$",
+    "**Conversions.** $\\varepsilon=\\dfrac{ {{eps}} }{100}$ and ${{x}}\\,\\text{cm}={{x}}\\cdot10\\,\\text{mm}$.",
+    "**Substitution.** $\\Delta x=\\dfrac{ {{eps}} }{100}\\cdot{{x}}\\cdot10\\,\\text{mm}$",
+    "**Answer.** $\\Delta x={{a}}\\,\\text{mm}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The absolute uncertainty is small compared with the length."
+   ],
+   "kuva_alt": "A ruler and a rod being measured. The length of the rod is x and the uncertainty of reading its end is delta x."
+  },
+  "se-x": {
+   "tilanne": {
+    "poyta": "A measurement has an absolute uncertainty of ${{dx}}\\,\\text{mm}$ and a relative uncertainty of ${{eps}}\\,\\%$. The measured quantity is the length of a metal rod.",
+    "putki": "A measurement has an absolute uncertainty of ${{dx}}\\,\\text{mm}$ and a relative uncertainty of ${{eps}}\\,\\%$. The measured quantity is the length of a glass tube."
+   },
+   "kysymys": "Calculate the length in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta x={{dx}}\\,\\text{mm}$, $\\varepsilon={{eps}}\\,\\%$. Asked: the length $x$.",
+    "**Principle.** The relative uncertainty is the absolute uncertainty as a share of the length, so the length can be solved.",
+    "**Formula.** $\\varepsilon=\\dfrac{\\Delta x}{x}\\;\\Rightarrow\\;x=\\dfrac{\\Delta x}{\\varepsilon}$",
+    "**Conversions.** $\\varepsilon=\\dfrac{ {{eps}} }{100}$ and ${{dx}}\\,\\text{mm}=\\dfrac{ {{dx}} }{10}\\,\\text{cm}$.",
+    "**Substitution.** $x=\\dfrac{ {{dx}}/10 }{ {{eps}}/100 }\\,\\text{cm}$",
+    "**Answer.** $x={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Working backwards, $\\Delta x/x$ gives the stated relative uncertainty."
+   ],
+   "kuva_alt": "A ruler and a rod being measured. The length of the rod is x and the uncertainty of reading its end is delta x."
+  }
+ },
+ "virheet": {
+  "se-pros-ei-muunnosta": "The units differ: $\\Delta x$ is in millimetres and $x$ in centimetres. Convert to the same unit before dividing.",
+  "se-pros-kaanteinen": "The division is the wrong way round. The uncertainty $\\Delta x$ is divided by the measured value $x$.",
+  "se-abs-ei-prosentteja": "The per cent is missing: ${{eps}}\\,\\%$ means hundredths, so divide by $100$.",
+  "se-abs-ei-muunnosta": "The result is in centimetres. Convert it to millimetres.",
+  "se-x-ei-muunnosta": "The units and the per cent were not converted. Change the per cent to hundredths and millimetres to centimetres.",
+  "se-x-kertolasku": "You multiplied the uncertainties together. The length is $x=\\Delta x/\\varepsilon$."
+ }
+}

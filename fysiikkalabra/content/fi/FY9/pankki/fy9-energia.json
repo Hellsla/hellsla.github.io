@@ -13,7 +13,7 @@
         "fy3-2"
       ],
       "nimi": "Tekeekö kannatteleva voima työtä",
-      "kysymys": "Opiskelija kantaa reppua vaakasuoraan tasaisella nopeudella. Repun painon suuntainen kannatteleva voima on ylöspäin ja liike vaakasuoraan. Tekeekö kannatteleva voima työtä?",
+      "kysymys": "Opiskelija kantaa reppua vaakasuoraan tasaisella nopeudella. Kannatteleva voima on repun painon suuruinen ja osoittaa ylöspäin, ja liike on vaakasuoraa. Tekeekö kannatteleva voima työtä?",
       "choices": [
         {
           "text": "Tekee, koska reppu on painava ja opiskelija väsyy.",
@@ -261,6 +261,10 @@
         {
           "value": 3000,
           "feedback": "Tässä energia on kerrottu ajalla. Teho on energia jaettuna ajalla."
+        },
+        {
+          "value": 0.008333,
+          "feedback": "Jako on väärin päin. Teho kertoo, kuinka paljon energiaa muuntuu yhdessä sekunnissa."
         }
       ],
       "ratkaisu": [
@@ -427,7 +431,7 @@
       ],
       "min": 1,
       "review": [
-        "fy2-2"
+        "fy2-3"
       ],
       "nimi": "Kilowattitunnit megajouleiksi",
       "kysymys": "Sähkömittari näyttää, että kodinkone on käyttänyt sähköä $2{,}5\\,\\text{kWh}$. Muuta energia megajouleiksi.",
@@ -438,6 +442,10 @@
         {
           "value": 0.69,
           "feedback": "Tässä on jaettu kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$, joten $\\text{kWh}$-luku kerrotaan luvulla $3{,}6$."
+        },
+        {
+          "value": 9000000,
+          "feedback": "Annoit energian jouleina. Vastaus pyydettiin megajouleina."
         }
       ],
       "ratkaisu": [
@@ -751,7 +759,15 @@
       "mistakes": [
         {
           "value": 0.03,
-          "feedback": "Tässä aikaa $15$ ei ole muutettu sekunneiksi ja tehoa watteiksi. Käytä $E = Pt$ yksiköissä $\\text{W}$ ja $\\text{s}$."
+          "feedback": "Tässä aikaa $15\\,\\text{min}$ ei ole muutettu sekunneiksi. Käytä $E = Pt$ yksiköissä $\\text{W}$ ja $\\text{s}$."
+        },
+        {
+          "value": 0.5,
+          "feedback": "Laskit energian kilowattitunteina. Muunna se vielä megajouleiksi."
+        },
+        {
+          "value": 1800000,
+          "feedback": "Annoit energian jouleina. Vastaus pyydettiin megajouleina."
         }
       ],
       "ratkaisu": [
@@ -771,7 +787,7 @@
       ],
       "min": 2,
       "review": [
-        "fy2-2",
+        "fy2-3",
         "fy6-7"
       ],
       "nimi": "Jääkaapin vuorokausienergia",
@@ -783,6 +799,10 @@
         {
           "value": 0.21,
           "feedback": "Tässä on jaettu kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$, joten luku kerrotaan luvulla $3{,}6$."
+        },
+        {
+          "value": 2700000,
+          "feedback": "Annoit energian jouleina. Vastaus pyydettiin megajouleina."
         }
       ],
       "ratkaisu": [
@@ -954,6 +974,14 @@
         {
           "value": 29.4,
           "feedback": "Tämä on nostotyö kilojouleina. Teho saadaan jakamalla työ ajalla."
+        },
+        {
+          "value": 1472,
+          "feedback": "Annoit tehon watteina. Vastaus pyydettiin kilowatteina."
+        },
+        {
+          "value": 0.15,
+          "feedback": "Nostovoima on kuorman paino, ei sen massa. Mikä puuttuu työn lausekkeesta?"
         }
       ],
       "ratkaisu": [

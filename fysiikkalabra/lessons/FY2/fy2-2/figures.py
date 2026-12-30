@@ -83,12 +83,12 @@ def thermo(f, cx, cy):
 
 def ketju():
     f = Fig("fy22-ketju", 370, "Kaavakuva: energiaketju Auringosta pyöräilyyn. Aurinko lähettää säteilyenergiaa, kasvi (kaura) sitoo sen kemialliseksi "
-            "energiaksi ruokaan, lihakset muuttavat osan siitä pyörän liikkeeksi ja loppu muuttuu lämpöenergiaksi. Joka vaiheessa osa energiasta "
+            "energiaksi ruokaan, lihakset muuttavat osan siitä pyörän liikkeeksi ja loppu muuttuu lämpöenergiaksi. Puurosta ja pyöräilystä osa energiasta "
             "siirtyy lämpönä ympäristöön (oranssit nuolet alas), ja lopuksi myös liike-energia muuttuu lämpöenergiaksi. Nuolten pituus ei ole mittakaavassa.")
     xs = [75, 225, 375, 525]
     sun(f, xs[0], 100); porridge(f, xs[1] + 4, 108); bike(f, xs[2], 98); thermo(f, xs[3], 96)
     for x in (130, 280, 430):
-        f.block_arrow(x, 100, x + 50, 100, HEAT_LIGHT, shaft=14, head=30, headlen=22)
+        f.block_arrow(x, 100, x + 40, 100, HEAT_LIGHT, shaft=14, head=30, headlen=22)
     names = [r"\text{Aurinko}", r"\text{Puuro}", r"\text{Pyöräily}", r"\text{Ympäristö}"]
     forms = [r"\text{säteily}", r"\text{kemiallinen}", r"\text{liike}", r"\text{lämpö}"]
     f.tex(xs[1] - 44, 44, r"\text{kasvi}", "middle", w=90)
@@ -99,12 +99,11 @@ def ketju():
     f.tex(300, 322, r"\text{lämpöä ympäristöön}", "middle", w=300)
     for x in xs[1:3]:
         f.block_arrow(x, 232, x, 296, HEAT, shaft=14, head=30, headlen=22)
-    f.block_arrow(xs[3], 232, xs[3], 296, HEAT, shaft=14, head=30, headlen=22)
     return f.svg()
 
 
 def tikapuut():
-    f = Fig("fy22-tikapuut", 372, "Kuvaaja mittakaavassa: energia jouleina kymmenpotenssiasteikolla 1 J:sta 10 TJ:iin ja yli. Jokainen pieni väli on "
+    f = Fig("fy22-tikapuut", 372, "Kuvaaja mittakaavassa: energia jouleina kymmenpotenssiasteikolla 1 J:sta 100 TJ:iin ja vähän yli. Jokainen pieni väli on "
             "kymmenkertainen ja jokainen merkitty väli tuhatkertainen. Omena metrin ylös on noin 1 J, palava tulitikku noin 1 kJ, päivän ruoka noin 10 MJ, 50 litran bensiinitankki "
             "noin 1,6 GJ ja ydinvoimala Olkiluoto 3 tuottaa vuorokaudessa noin 140 TJ sähköä.")
     x0, dx, y0 = 96, 33.2, 292
@@ -177,7 +176,7 @@ def sailyminen():
 
 def tikapuut_kohteet():
     """A task figure: the same power-of-ten scale, other things placed on whole decades, no values printed."""
-    f = Fig("fy22-tikapuut-k", 330, "Kuvaaja mittakaavassa: energia jouleina kymmenpotenssiasteikolla 1 J:sta 10 TJ:iin. Asteikolla on "
+    f = Fig("fy22-tikapuut-k", 330, "Kuvaaja mittakaavassa: energia jouleina kymmenpotenssiasteikolla 1 J:sta 100 TJ:iin. Asteikolla on "
             "merkitty 1 J, 1 kJ, 1 MJ, 1 GJ ja 1 TJ, ja jokainen pieni väli on kymmenkertainen. Kolme pistettä on merkitty suuruusluokan "
             "kohdalle: AA-paristo on yhden pienen välin verran 1 kJ:n oikealla puolella, kupillisen teevettä kiehauttaminen (teeveden kiehautus) kaksi pientä väliä "
             "1 kJ:n oikealla puolella ja salama kohdassa 1 GJ.")
@@ -190,7 +189,7 @@ def tikapuut_kohteet():
     for k, lab in ((0, r"1\,\text{J}"), (3, r"1\,\text{kJ}"), (6, r"1\,\text{MJ}"), (9, r"1\,\text{GJ}"), (12, r"1\,\text{TJ}")):
         f.tex(X(k), y0 + 30, lab, "middle", w=90)
     f.tex(300, 313, r"\text{jokainen väli on 10-kertainen}", "middle", MUTED, w=340)
-    items = [(4, 196, r"\text{AA-paristo}", "end", 170), (5, 138, r"\text{teeveden kiehautus}", "start", 250),
+    items = [(4, 196, r"\text{AA-paristo}", "end", 170), (5, 138, r"\text{teeveden kiehautus}", "end", 250),
              (9, 80, r"\text{salama}", "start", 110)]
     for k, y, lab, anc, wd in items:
         f.line(X(k), y + 12, X(k), y0, MUTED, 1.5, "5 4")

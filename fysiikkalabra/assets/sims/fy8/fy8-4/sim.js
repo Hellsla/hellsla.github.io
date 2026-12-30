@@ -101,7 +101,7 @@ new p5((p) => {
     if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     btnAdd.elt.disabled = N >= NMAX;
     readout.html(__('lukemat', { N: String(N), n: String(n), o: tx(osuus, 1), x: tx(x0, 1) }));
-    window.simState = { hiukkanen: selP.value(), raot: selS.value(), reitti: selR.value(), x0, N, n, osuus, pw, running,
+    window.simState = { hiukkanen: selP.value(), raot: selS.value(), reitti: selR.value(), x0, N, n, osuus, pw, running, pending: N ? [] : ['N', 'n', 'osuus'],
       phase: q ? q.ph : 0, slit: q ? q.h.slit : 0, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;

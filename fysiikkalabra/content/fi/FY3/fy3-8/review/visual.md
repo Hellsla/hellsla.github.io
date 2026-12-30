@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2f99e1922f4160a3
+CONTENT-HASH: 1b1fb52c63f92435
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 390 px — axis ticks and the "Δl (mm)" label are small after the canvas is scaled down; legible but near the limit (unchanged by this diff).
-- [Minor] inquiry.json, opt-hole-oval feedback — "samassa suhteessa" twice in one sentence (carried over from the earlier report; optional).
 
 ## Checked
-- Delta (sim.js drawing only: shaded particles, rod shadow and highlight, white plot card, line glow, point halo). Opened fy3-8-sim-390, fy3-8-sim-t50-1280, fy3-8-exp-exp-1-390-1 and fy3-8-lab-1280.
-- Particles stay distinct and readable against the dashed reference square; the rod and its fixed support, the dashed reference outline, the five material lines (chosen one thicker with a soft glow) and the red present-point marker are clear. All labels are still LaTeX, nothing is clipped or overlapping, and the page layout around the sim is unchanged. The shading adds no new meaning or colour conflict.
+- batch delta review: sim-390, figures 1-4, 8-11 at 390 px, fig-row-1280, stage-tutki-390 (1-3); re-shot after the mid-review merge (sim, figures 2-4, fig-row, tutki-2 reopened; the model-answer chain split and the Tiivistelmä line judged from the diff); other changed text judged from the diff (captures match the hash).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "nimi": "Virta, varaus ja aika",
+ "variantit": {
+  "varaus": {
+   "tilanne": {
+    "lamppu": "Lampun läpi kulkee ${{I}}\\,\\text{A}$ virta ${{t}}\\,\\text{min}$ ajan.",
+    "laturi": "Laturi antaa akkuun ${{I}}\\,\\text{A}$ virran ${{t}}\\,\\text{min}$ ajan."
+   },
+   "kysymys": "Kuinka suuri sähkövaraus siirtyy tässä ajassa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I={{I}}\\,\\text{A}$ ja $t={{t}}\\,\\text{min}$. Kysytty: varaus $Q$.",
+    "**Periaate.** Sähkövirta kertoo, kuinka paljon varausta kulkee sekunnissa.",
+    "**Kaava.** $I=\\dfrac{Q}{t}$, josta $Q=It$.",
+    "**Muunnos.** Aika muunnetaan sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$.",
+    "**Sijoitus.** $Q={{I}}\\,\\text{A}\\cdot {{t}}\\cdot 60\\,\\text{s}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{C}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Ampeeri on coulombi sekunnissa, joten tulon yksikkö on $\\text{C}$."
+   ]
+  },
+  "aika": {
+   "tilanne": "Lampun läpi kulkee ${{I}}\\,\\text{A}$ virta, kunnes siirtynyt varaus on ${{Q}}\\,\\text{C}$.",
+   "kysymys": "Kuinka monta minuuttia tämä kestää?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{Q}}\\,\\text{C}$ ja $I={{I}}\\,\\text{A}$. Kysytty: aika $t$.",
+    "**Periaate.** Sähkövirta on varaus jaettuna ajalla.",
+    "**Kaava.** $I=\\dfrac{Q}{t}$, josta $t=\\dfrac{Q}{I}$.",
+    "**Muunnos.** Tulos saadaan sekunteina ja jaetaan lopuksi luvulla $60$.",
+    "**Sijoitus.** $t=\\dfrac{ {{Q}}\\,\\text{C} }{ {{I}}\\,\\text{A} }$, ja minuutteina jaetaan vielä luvulla $60$.",
+    "**Vastaus.** $t={{a}}\\,\\text{min}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** $\\text{C}:\\text{A}=\\text{s}$, joten yksikkö on aika."
+   ]
+  }
+ },
+ "virheet": {
+  "varaus-min": "Aika on vielä minuutteina. Muunna se sekunneiksi ennen kertomista.",
+  "varaus-jako": "Aika on jaettu virralla. Ratkaise yhtälöstä $I=Q:t$ varaus kertomalla $t$:llä.",
+  "aika-s": "Tulos on sekunteina. Kysymys pyytää ajan minuutteina.",
+  "aika-kerto": "Varaus on kerrottu virralla. Ajassa varaus jaetaan virralla."
+ }
+}

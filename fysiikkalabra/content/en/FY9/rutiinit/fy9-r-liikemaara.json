@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Momentum",
+ "variantit": {
+  "lm-kg": {
+   "tilanne": {
+    "juoksija": "A runner has a mass of ${{m}}\\,\\text{kg}$ and a speed of ${{v}}\\,\\text{m/s}$.",
+    "luistelija": "A skater has a mass of ${{m}}\\,\\text{kg}$ and a speed of ${{v}}\\,\\text{m/s}$.",
+    "curling": "A curling stone sliding on ice has a mass of ${{m}}\\,\\text{kg}$ and a speed of ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the magnitude of the momentum.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $v={{v}}\\,\\text{m/s}$. Asked: the momentum $p$.",
+    "**Principle.** A moving body has momentum, the product of its mass and velocity.",
+    "**Formula.** $p=mv$",
+    "**Conversions.** Not needed: the mass is in kilograms and the speed in $\\text{m/s}$.",
+    "**Substitution.** $p={{m}}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
+    "**Answer.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "lm-g": {
+   "tilanne": {
+    "tennis": "A tennis ball after a hit has a mass of ${{m}}\\,\\text{g}$ and a speed of ${{v}}\\,\\text{m/s}$.",
+    "salibandy": "A floorball has a mass of ${{m}}\\,\\text{g}$ and a speed of ${{v}}\\,\\text{m/s}$.",
+    "kiekko": "An ice hockey puck has a mass of ${{m}}\\,\\text{g}$ and a speed of ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the magnitude of the momentum in $\\text{kg}\\cdot\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{g}$, $v={{v}}\\,\\text{m/s}$. Asked: the momentum $p$.",
+    "**Principle.** A moving body has momentum, the product of its mass and velocity.",
+    "**Formula.** $p=mv$",
+    "**Conversions.** Convert the mass to kilograms: $m={{m}}\\cdot0.001\\,\\text{kg}$.",
+    "**Substitution.** $p={{m}}\\cdot0.001\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
+    "**Answer.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0.001\\,\\text{kg}$. A small ball or puck has a momentum of a few $\\text{kg}\\cdot\\text{m/s}$ or less."
+   ]
+  },
+  "lm-kmh": {
+   "tilanne": {
+    "pyorailija": "A cyclist with the bike has a mass of ${{m}}\\,\\text{kg}$ and a speed of ${{v}}\\,\\text{km/h}$.",
+    "kelkkailija": "A child with a sledge has a mass of ${{m}}\\,\\text{kg}$ and a speed of ${{v}}\\,\\text{km/h}$.",
+    "lautailija": "A snowboarder has a mass of ${{m}}\\,\\text{kg}$ and a speed of ${{v}}\\,\\text{km/h}$."
+   },
+   "kysymys": "Calculate the magnitude of the momentum.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $v={{v}}\\,\\text{km/h}$. Asked: the momentum $p$.",
+    "**Principle.** A moving body has momentum, the product of its mass and velocity.",
+    "**Formula.** $p=mv$",
+    "**Conversions.** Convert the speed to $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3.6}\\,\\text{m/s}$.",
+    "**Substitution.** $p={{m}}\\,\\text{kg}\\cdot\\dfrac{ {{v}} }{3.6}\\,\\text{m/s}$",
+    "**Answer.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{p}{m}\\cdot3.6\\approx{{v}}\\,\\text{km/h}$."
+   ]
+  }
+ },
+ "virheet": {
+  "lm-kg-jako": "Do not divide the mass by the speed. Momentum is mass times velocity.",
+  "lm-kg-nelio": "The speed is not squared. The square belongs to kinetic energy, not to momentum.",
+  "lm-g-ei-kg": "The mass is still in grams. Convert it to kilograms: $1\\,\\text{g}=0.001\\,\\text{kg}$.",
+  "lm-g-jako": "Do not divide the mass by the speed. Momentum is mass times velocity.",
+  "lm-kmh-ei-ms": "The speed is still in $\\text{km/h}$. Convert it to $\\text{m/s}$ by dividing by $3.6$.",
+  "lm-kmh-kerroin": "The conversion factor is the wrong way round. From $\\text{km/h}$ to $\\text{m/s}$, divide by $3.6$."
+ }
+}

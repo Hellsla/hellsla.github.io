@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 20afa8fd994ce257
+CONTENT-HASH: 645cc889fd4affe4
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] ennuste-1 and tarkistus-1 at 1280 px — in the two-column option grid an opened feedback box makes its card taller than the neighbour, leaving an empty area under the neighbouring figure (e.g. the wind turbine card) — shared component, not per lesson; no layout check failed.
+- [Minor] lesson.md:81 — the paragraph mixes grid balance (with 50 Hz) and the three plant properties and is a long block at 390 px — split before "Voimaloita kuvataan sen mukaan".
+- [Minor] figure "wind" (carried) — the legend swatches are paler than the areas they name — use the same fill and opacity.
 
 ## Checked
-- fi-easy: fy2-6-stage-ennusta-390 (ennuste-1, four option pictures: hydro, wind, nuclear, fossil), fy2-6-open-ennusta-1280 (feedback open), fy2-6-stage-tarkista-390-1 and fy2-6-open-tarkista-1280-1 (tarkistus-1: hydro, wind, solar, nuclear; solution and feedback open).
-- Pictures sit under their option text, nothing clipped or overlapping, captions legible, radio buttons and text readable at 390 px; picture-to-option pairing matches the text. Figures themselves approved by the teacher (B 360), judged for presentation only. The changed numbers (8784 h, 2,30 GW) are in solutions outside the captures; not typographically judged here beyond the diff reading.
+- Delta, captures current: contact-1, theory-1280-1/-3, stage-selita-390-2/-3/-5, stage-tutki-390-2/-3, open-exit-1280.
+- Own 390 px captures of the fi-easy build: data-viikko solution (bar chart, chain), summary and misconception boxes.
+- New sentences, "kapasiteettikerroin" and option alt text correct; no clipping.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

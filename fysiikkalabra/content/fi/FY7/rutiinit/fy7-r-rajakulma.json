@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "nimi": "Rajakulma",
+ "variantit": {
+  "kulma": {
+   "tilanne": {
+    "ilma": "Valo kulkee läpinäkyvässä aineessa ($n_1={{n1}}$) kohti aineen ja ilman rajapintaa ($n_2={{n2}}$).",
+    "kerros": "Valo kulkee nesteessä ($n_1={{n1}}$) kohti rajapintaa, jonka toisella puolella on toinen neste ($n_2={{n2}}$)."
+   },
+   "kysymys": "Kuinka suuri on rajakulma? Vastaa asteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $n_1={{n1}}$, $n_2={{n2}}$. Kysytty: rajakulma $\\alpha_\\text{r}$.",
+    "**Periaate.** Rajakulmassa taitekulma on $90^\\circ$: taittunut säde kulkee rajapintaa pitkin. Sitä suuremmilla tulokulmilla valo heijastuu kokonaan takaisin.",
+    "**Kaava.** $n_1\\sin\\alpha_\\text{r}=n_2\\sin90^\\circ\\;\\Rightarrow\\;\\sin\\alpha_\\text{r}=\\dfrac{n_2}{n_1}$",
+    "**Muunnokset.** Ei tarvita: taitekerroin on yksikötön.",
+    "**Sijoitus.** $\\alpha_\\text{r}=\\arcsin\\dfrac{ {{n2}}}{ {{n1}}}$",
+    "**Vastaus.** $\\alpha_\\text{r}={{a}}^\\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Rajakulma on olemassa, koska $n_1>n_2$. Mitä pienempi suhde $n_2/n_1$ on, sitä pienempi on rajakulma."
+   ],
+   "kuva_alt": "Sinisen aineen pohjalla on lamppu, josta lähtee kolme sädettä kohti aineen yläpintaa. Jyrkin säde taittuu ylös, keskimmäinen jatkaa pitkin pintaa ja loivin heijastuu kokonaan takaisin alas. Katkoviivat ovat pinnan normaaleja."
+  },
+  "kerroin": {
+   "tilanne": {
+    "*": "Läpinäkyvän aineen ja ilman ($n_2=1{,}00$) rajapinnassa rajakulma on ${{al}}^\\circ$."
+   },
+   "kysymys": "Mikä on aineen taitekerroin?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\alpha_\\text{r}={{al}}^\\circ$, $n_2=1{,}00$. Kysytty: taitekerroin $n_1$.",
+    "**Periaate.** Rajakulmassa taitekulma on $90^\\circ$: taittunut säde kulkee rajapintaa pitkin. Sitä suuremmilla tulokulmilla valo heijastuu kokonaan takaisin.",
+    "**Kaava.** $n_1\\sin\\alpha_\\text{r}=n_2\\sin90^\\circ\\;\\Rightarrow\\; n_1=\\dfrac{n_2}{\\sin\\alpha_\\text{r}}$",
+    "**Muunnokset.** Ei tarvita: taitekerroin on yksikötön.",
+    "**Sijoitus.** $n_1=\\dfrac{1{,}00}{\\sin {{al}}^\\circ}$",
+    "**Vastaus.** $n_1={{a}}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Taitekerroin on suurempi kuin ilman, joten kokonaisheijastuminen on mahdollista."
+   ],
+   "kuva_alt": "Sinisen aineen pohjalla on lamppu, josta lähtee kolme sädettä kohti aineen yläpintaa. Jyrkin säde taittuu ylös, keskimmäinen jatkaa pitkin pintaa ja loivin heijastuu kokonaan takaisin alas. Katkoviivat ovat pinnan normaaleja."
+  }
+ },
+ "virheet": {
+  "kulma-suhde": "Suhde $n_2:n_1$ on rajakulman sini, ei kulma. Ota siitä vielä käänteisfunktio $\\arcsin$.",
+  "kulma-tan": "Rajakulmassa tarvitaan sini: $\\sin\\alpha_\\text{r}=n_2:n_1$. Tangentti kuuluu Brewsterin lakiin.",
+  "kerroin-sin": "Tämä on $\\sin\\alpha_\\text{r}$. Taitekerroin on sen käänteisluku, koska $n_1>1$.",
+  "kerroin-tan": "Rajakulman kaavassa on sini, ei tangentti."
+ }
+}

@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6cc8cc119510fdc1
+CONTENT-HASH: 3630c8b4c405c6b3
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
+None.
 
 ## Checked
-- Hash 6cc8cc119510fdc1 at the start and the end; delta judged against the current L3-01 task, table, solution and answers.py.
-- Recomputed in one script: halving gives 150, 40, 10 (A) and 20, 100 kJ (B), greatest 150 kJ = answer (unit kJ, tolerance 2 %, unchanged in answers.py and exercises.json); η_A 50 % → 68,75 % ≈ 69 %, η_B 40 % → 65 %; rises 18,75 ≈ 19 and 25 percentage points, as the new Vastaus says; A after the change 550 + 150 + 80 + 20 = 800 kJ.
-- The added condition {'fi': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"', 'en': '"The values of both pumps cover the same running time"', 'fi-easy': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"'} is exactly the one the cross-pump comparison of kilojoules needs (my earlier Polish item, now closed, B fixed).
-- The new justification (gain in kJ per pump) matches the question the task now asks; the Kysytty line in solutions.md was changed to match, so task, solution and answer agree.
-- "Efficiency tells the useful share, not the size of a loss in joules" is right; the contrast "B gains more percentage points, A gains more useful energy because it takes in more energy" is correct physics and a fair distractor-explaining point.
-- The table data and the assumptions (input energy unchanged, the halved loss becomes useful) are unchanged; scope stays at one device's efficiency.
+- Delta judged: the L3-04 task text and solutions L1-01, L1-07, L2-05 and L1-09.
+- L1-01: 340 : 400 = 85 %; the reading of the zeros is stated.
+- L1-07: 36 − 27 = 9 kJ, one figure by the subtraction rule; 9 : 36 = 25 %, and the answer key's 9 agrees.
+- L2-05: the fluorescent lamp has the largest valoteho (3,6 W); the old "eniten valoa" mixed it with luminous flux. 0,30 : 0,070 = 4,3.
+- L3-04: 192 MJ = 53,3 kWh, 3,1 times 17 kWh; useful 15,3 and 13,3 kWh. "Kokonaishyötysuhde" is given, so no chain product is needed.
+- L1-09: 80 : 101,5 = 78,8 %, about 79 %.
+- Figure `grid`: 8 = 2 + 6 squares, 240 J given, no answer shown.
+- The built page was not opened.

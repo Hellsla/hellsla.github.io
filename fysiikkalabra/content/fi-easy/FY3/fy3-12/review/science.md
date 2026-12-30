@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 00e043a8d9066372
+CONTENT-HASH: 8b742a9b0996ca48
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: layout figures and four option figures (teacher-approved, descriptions match the options); new option "radiation heats the air, the air heats the face" is wrong and its feedback right (room air absorbs little thermal radiation over a few metres; a screen stops the sensation at once); exactly one correct option (radiation absorbed by the skin).
+- batch delta review: one added sentence asks whether the numbers are model values or measurements; the model answer says they are example values of a simple model. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
+- Hash the same at the start and the end.

@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["position"], ["displacement-work"], ["velocity"]],
+    "ennuste": [["uniform-motion"], ["position"]],
+    "karryt": [["tx-graph"]],
+    "paikka": [["position"], ["displacement-work", "left2"], ["distance", "left5"]],
+    "kauppa": [["displacement-work"], ["distance", "left3"]],
+    "nopeus": [["velocity"], ["average-velocity"], ["displacement-work", "left3"], ["uniform-motion", "left4"], ["speed-magnitude", "left5"]],
+    "etumerkki": [["speed-magnitude"], ["velocity", "left2"]],
+    "kuvaaja": [["tx-graph"], ["uniform-motion"], ["slope", "left2"], ["initial-position", "left3"]],
+    "edestakaisin": [["displacement-work"], ["distance"]],
+    "koira": [["velocity"], ["displacement-work", "left5"], ["distance", "left5"]],
+    "alamaki": [["position"], ["tx-graph", "left2"]],
+    "esim1": [["uniform-motion"], ["position"], ["velocity"]],
+    "ratk1": [["uniform-motion"], ["tx-graph"], ["slope"], ["position", "left5"]],
+    "edella": [["position", "left2"], ["slope", "left3"]],
+    "kertaus": [["distance"], ["displacement-work"], ["average-velocity"]]
+  }
+}

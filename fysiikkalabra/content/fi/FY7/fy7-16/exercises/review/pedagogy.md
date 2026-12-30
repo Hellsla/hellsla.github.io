@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 828149724ec250da
+CONTENT-HASH: 6dc5b911b9f6a087
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Last Kaava row labelled with words instead of a bare N; the quantity is named (house rule).
-- Chain l_max, k, number of amplifiers still followable; answer unchanged.
-- Language checked: fi. Hash 828149724ec250da at start and end.
+- Delta: '3 mm:n ja 6 mm:n päässä' oikea sijamuoto.
+- Delta only; language checked: fi. Hash unchanged at start and end.

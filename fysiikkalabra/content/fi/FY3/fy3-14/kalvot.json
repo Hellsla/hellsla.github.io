@@ -1,0 +1,428 @@
+{
+ "title": "Lämpö­tasapaino olomuodon muuttuessa",
+ "calc": {
+  "qv_J": "4190*0.250*24.0",
+  "qv": "qv_J/1000",
+  "qjl": "2100*0.040*8.0/1000",
+  "qjs": "334000*0.040/1000",
+  "qj": "qjl+qjs",
+  "qj_J": "qj*1000",
+  "T": "(qv_J-qj_J)/(4190*(0.250+0.040))",
+  "qv2": "4190*0.30*20/1000",
+  "qj2": "334000*0.10/1000",
+  "ms": "qv2/334*1000",
+  "mr": "100-ms"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 14",
+   "fig": "kalvo/title",
+   "keys": [
+    "Lämpötasapaino ja **energian säilyminen**",
+    "Jään **ominaissulamislämpö**",
+    "Sulaako **kaikki** jää?"
+   ],
+   "notes": "Kysy: miksi jääpala viilentää mehua niin tehokkaasti?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Sulaako kaikki jää?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Eristettyyn astiaan, jossa on $0{,}30\\,\\text{kg}$ vettä ($20\\,{}^\\circ\\text{C}$), pudotetaan $0{,}10\\,\\text{kg}$ jäätä ($0\\,{}^\\circ\\text{C}$). Mikä on lopputila?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b"
+      },
+      {
+       "fig": "kalvo/opt-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** jäätä jää jäljelle. Perustellaan kohta laskemalla."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palataan lukuarvoihin myöhemmin."
+  },
+  {
+   "type": "pohdi",
+   "id": "jaa-vai-vesi",
+   "title": "Kumpi viilentää mehua enemmän?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Jäätä vai yhtä paljon $0$-asteista vettä? Miksi?",
+     "f": false
+    },
+    {
+     "p": "**Jää.** Sulaminen ottaa energiaa $334\\,\\text{kJ}$ kilogrammaa kohti, eikä lämpötila muutu."
+    },
+    {
+     "p": "Sama energia nostaisi kilogramman vettä lähes $80\\,\\text{K}$."
+    },
+    {
+     "p": "$0$-asteinen vesi ottaa lämpöä vain lämmetessään."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two",
+     "f": false
+    }
+   ],
+   "notes": "Kertaus luvusta Olomuodon muutokset: mihin energia menee sulamisessa?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tasapaino",
+   "title": "Lämpötasapaino",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Lämpötasapaino:** lämpötilat ovat samat, eikä lämpöä enää siirry.",
+     "f": false
+    },
+    {
+     "p": "Energia säilyy. **Eristetyssä astiassa:**"
+    },
+    {
+     "math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}",
+     "main": true
+    },
+    {
+     "p": "**Ominaissulamislämpö** $s$: sulattamiseen tarvittava energia massaa kohti, $Q = sm$. Vedellä $s = 334\\,\\text{kJ/kg}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "vaiheet",
+   "title": "Mihin jään saama lämpö kuluu?",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** Jää lämpenee $0\\,{}^\\circ\\text{C}$:seen.",
+     "f": false
+    },
+    {
+     "p": "**2.** Jää sulaa. Lämpötila pysyy vakiona.",
+     "f": "melt"
+    },
+    {
+     "p": "**3.** Sulamisvesi lämpenee lopputilan lämpötilaan $T$.",
+     "f": "warm"
+    },
+    {
+     "p": "Vaihe 3 tapahtuu vain, jos **kaikki** jää sulaa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/path",
+     "f": false
+    }
+   ],
+   "notes": "Kaavakuva: janojen pituudet eivät ole mittakaavassa. Kysy jokaisesta vaiheesta: mikä kaava?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Lämpötasapaino ja sulaminen",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Eristetty astia**, jää alussa $T_\\text{j} \\le 0\\,{}^\\circ\\text{C}$:",
+     "f": false
+    },
+    {
+     "p": "Vesi jäähtyy $0\\,{}^\\circ\\text{C}$:seen; jää lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulaa:",
+     "f": false
+    },
+    {
+     "math": "Q_\\text{v} = c_\\text{v} m_\\text{v} \\Delta T_\\text{v}",
+     "f": false
+    },
+    {
+     "math": "Q_\\text{j} = c_\\text{j} m_\\text{j} \\Delta T_\\text{j} + s m_\\text{j}",
+     "f": false
+    },
+    {
+     "p": "Jos kaikki jää sulaa:",
+     "f": "T"
+    },
+    {
+     "math": "T = \\frac{Q_\\text{v} - Q_\\text{j}}{c_\\text{v} (m_\\text{v} + m_\\text{j})}",
+     "main": true,
+     "f": "T"
+    },
+    {
+     "p": "$c_\\text{v} = 4190$ ja $c_\\text{j} = 2100\\,\\text{J/(kg}\\cdot\\text{K)}$; v = vesi, j = jää"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ],
+   "notes": "$\\Delta T_\\text{v}$ on veden lämpötilan lasku $0$ asteeseen ja $\\Delta T_\\text{j}$ jään lämpötilan nousu $0$ asteeseen. Kuvan $Q_\\text{j,läm} = c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$ on jään lämmittämiseen tarvittava lämpö. Kirjaimet: $m$ massa, $c$ ominaislämpökapasiteetti, $s$ ominaissulamislämpö."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Vertaa ensin lämpömääriä",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$Q_\\text{j,läm} = c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$ on jään lämmittäminen $0\\,{}^\\circ\\text{C}$:seen.",
+     "f": false
+    },
+    {
+     "p": "$Q_\\text{v} > Q_\\text{j}$: **kaikki jää sulaa**, $T > 0\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "p": "$Q_\\text{j,läm} \\le Q_\\text{v} \\le Q_\\text{j}$: $T = 0\\,{}^\\circ\\text{C}$. Jäätä voi jäädä (ylärajalla se juuri sulaa)."
+    },
+    {
+     "p": "$Q_\\text{v} < Q_\\text{j,läm}$: vettä **jäätyy**. Jos vettä jää, $T = 0\\,{}^\\circ\\text{C}$; jos kaikki jäätyy, $T < 0\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "p": "Jos jäätä ja vettä on **tasapainossa** yhtä aikaa (normaalipaineessa), $T = 0\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cases",
+     "f": false
+    }
+   ],
+   "notes": "Jos koko vesimäärä jäätyy, lopussa on pelkkää jäätä, jonka lämpötila on alle nollan."
+  },
+  {
+   "type": "pohdi",
+   "id": "keskiarvo",
+   "title": "Miksi vastaus $15\\,{}^\\circ\\text{C}$ on väärin?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ennustetilanteesta joku laskee:",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{0{,}30 \\cdot 20\\,{}^\\circ\\text{C}}{0{,}40} = 15\\,{}^\\circ\\text{C}",
+     "f": false
+    },
+    {
+     "p": "Laskussa jää on käsitelty kuin kylmä vesi: **sulamislämpö unohtui**."
+    },
+    {
+     "p": "Sulatus vaatisi enemmän kuin vesi voi luovuttaa, joten $T = 0\\,{}^\\circ\\text{C}$.",
+     "f": "c"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/compare",
+     "f": "c"
+    }
+   ],
+   "notes": "Kysy ensin: mitä laskussa on oletettu jäästä?"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Sulaako kaikki jää?",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "pen": false,
+   "left": [
+    {
+     "p": "Kalorimetrissä on $0{,}250\\,\\text{kg}$ vettä, jonka lämpötila on $24{,}0\\,{}^\\circ\\text{C}$. Veteen pudotetaan $0{,}040\\,\\text{kg}$ jäätä, jonka lämpötila on $-8{,}0\\,{}^\\circ\\text{C}$. Kalorimetri ja ympäristö eivät ota lämpöä.",
+     "f": false
+    },
+    {
+     "p": "**a)** Sulaako kaikki jää?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on lämpötila lämpötasapainossa?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Ratkaisu: sulaako kaikki jää?",
+   "box": "Ratkaisu",
+   "cols": "c73",
+   "pen": true,
+   "left": [
+    {
+     "h": "a) Verrataan lämpömääriä"
+    },
+    {
+     "math": "Q_\\text{v} = c_\\text{v} m_\\text{v} \\Delta T_\\text{v} = 4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}250\\,\\text{kg} \\cdot 24{,}0\\,\\text{K} \\approx {n:qv:3}\\,\\text{kJ}",
+     "f": "a1"
+    },
+    {
+     "math": "\\begin{aligned} Q_\\text{j} &= c_\\text{j} m_\\text{j} \\Delta T_\\text{j} + s m_\\text{j} \\\\ &= 2{,}10\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}040\\,\\text{kg} \\cdot 8{,}0\\,\\text{K} + 334\\,\\tfrac{\\text{kJ}}{\\text{kg}} \\cdot 0{,}040\\,\\text{kg} \\\\ &\\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:4}\\,\\text{kJ} = {n:qj:4}\\,\\text{kJ} \\end{aligned}",
+     "f": "a2"
+    },
+    {
+     "p": "$Q_\\text{v} > Q_\\text{j}$: kaikki jää sulaa.",
+     "f": "a2"
+    },
+    {
+     "h": "b) Energia säilyy",
+     "f": "b1"
+    },
+    {
+     "math": "c_\\text{v} m_\\text{v} (T_\\text{v} - T) = Q_\\text{j} + c_\\text{v} m_\\text{j} T",
+     "f": "b1"
+    },
+    {
+     "math": "T = \\frac{Q_\\text{v} - Q_\\text{j}}{c_\\text{v} (m_\\text{v} + m_\\text{j})} = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}290\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
+     "f": "b3"
+    },
+    {
+     "answer": "Kaikki jää sulaa, ja $T \\approx {n:T:2}\\,{}^\\circ\\text{C}$.",
+     "f": "b3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal2",
+     "f": false
+    }
+   ],
+   "notes": "Sijoitus: $Q_\\text{j} = 2{,}10 \\cdot 0{,}040 \\cdot 8{,}0\\,\\text{kJ} + 334 \\cdot 0{,}040\\,\\text{kJ}$. Järkevyys: tulos on alkulämpötilojen välissä ja selvästi veden alkulämpötilan alapuolella, koska osa lämmöstä kuluu sulattamiseen. Kaksi merkitsevää numeroa jään massan mukaan."
+  },
+  {
+   "type": "tilanne",
+   "id": "sovellus",
+   "title": "Paljonko jäätä ennustetilanteessa sulaa?",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vesi voi luovuttaa $Q_\\text{v} \\approx {n:qv2:3}\\,\\text{kJ}$ ja kaiken jään sulatus vaatisi ${n:qj2:3}\\,\\text{kJ}$.",
+     "f": false
+    },
+    {
+     "p": "Kaikki lämpö kuluu sulattamiseen:",
+     "f": "end"
+    },
+    {
+     "math": "m_\\text{s} = \\frac{Q_\\text{v}}{s} \\approx {n:ms:3}\\,\\text{g}",
+     "f": "end"
+    },
+    {
+     "p": "Jäätä jää ${n:mr:3}\\,\\text{g}$, ja $T = 0\\,{}^\\circ\\text{C}$.",
+     "f": "end"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/melt",
+     "f": false
+    }
+   ],
+   "notes": "Jään lämpötila on jo $0$ astetta, joten lämmitystä ei tarvita. Jos jää olisi kylmempää, siitä kuluisi ensin $Q_\\text{j,läm}$."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
+  },
+  {
+   "type": "pohdi",
+   "id": "jaatyy",
+   "title": "Voiko lasissa oleva vesi jäätyä, kun siihen lisätään jäätä?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ajattele hyvin kylmää jäätä ja vain vähän vettä.",
+     "f": false
+    },
+    {
+     "p": "**Voi.** Jos vesi ei jäähtyessään riitä lämmittämään jäätä $0\\,{}^\\circ\\text{C}$:seen, vettä jäätyy."
+    },
+    {
+     "p": "Jäätyessään vesi luovuttaa energiaa jäälle."
+    },
+    {
+     "p": "Jos **kaikki** vesi jäätyy, lopputila on alle $0\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/freeze",
+     "f": false
+    }
+   ],
+   "notes": "Kysy jatkoksi: mikä lämpötila on niin kauan kuin molempia olomuotoja on? Nolla astetta."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Takaisin mehulasiin",
+   "box": "Kooste",
+   "cols": "c64",
+   "left": [
+    {
+     "list": [
+      "Eristetyssä astiassa luovutettu lämpö = vastaanotettu lämpö.",
+      "Jää ensin lämpenee, sitten sulaa; sulaessa lämpötila ei muutu.",
+      "**Vertaa lämpömääriä** ennen kuin lasket lämpötilaa.",
+      "Lopputilan lämpötila ei yleensä ole alkulämpötilojen keskiarvo."
+     ]
+    },
+    {
+     "p": "Miksi lasissa voi olla vielä jäätä, vaikka mehu oli huoneenlämpöistä?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/drink",
+     "f": false
+    }
+   ],
+   "notes": "Vastaus: mehun luovuttama lämpö ei riittänyt sulattamaan kaikkea jäätä. Silloin lasin sisältö on nollassa asteessa."
+  }
+ ]
+}

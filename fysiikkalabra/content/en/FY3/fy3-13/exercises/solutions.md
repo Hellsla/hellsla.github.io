@@ -56,7 +56,7 @@
 **Conversions:** Both pressures are in bar. In the quotient $p_1/k$ the unit bar cancels, so there is no need to convert to pascals. The temperature difference $95.0\,{}^\circ\text{C} - 15.0\,{}^\circ\text{C} = 80.0\,{}^\circ\text{C}$ is the same in kelvins.
 **Substitution:** $k = \dfrac{(1.360 - 1.050)\,\text{bar}}{(95.0 - 15.0)\,{}^\circ\text{C}} = \dfrac{0.310\,\text{bar}}{80.0\,{}^\circ\text{C}} = 0.003875\,\tfrac{\text{bar}}{{}^\circ\text{C}}$ and $\theta_0 = 15.0\,{}^\circ\text{C} - \dfrac{1.050\,\text{bar}}{0.003875\,\tfrac{\text{bar}}{{}^\circ\text{C}}} = 15.0\,{}^\circ\text{C} - 270.97\,{}^\circ\text{C} = -255.97\,{}^\circ\text{C}$
 **Answer:** $-256\,{}^\circ\text{C}$, three significant figures, because the pressure difference $0.310\,\text{bar}$ and the temperature difference $80.0\,{}^\circ\text{C}$ are known to three figures; finally the subtraction $15.0 - 271$ gives the result in whole degrees.
-**Reasonableness:** The pressure rises by about $0.310\,\text{bar}$ in eighty degrees, so one bar corresponds to about $270\,{}^\circ\text{C}$. A second check with kelvins: the ratio $$\begin{aligned} p_1/p_2 &= 1.050/1.360 \\ &= 0.772 \end{aligned}$$ is close to the ratio $$\begin{aligned} T_1/T_2 &= 288.15/368.15 \\ &= 0.783 \end{aligned}$$. So the result is close to $-273.15\,{}^\circ\text{C}$, and the difference comes from the measurement error of the two points, which grows in a long extrapolation.
+**Reasonableness:** The pressure rises by about $0.310\,\text{bar}$ in eighty degrees, so one bar corresponds to about $260\,{}^\circ\text{C}$, and $1.05\,\text{bar}$ to about $270\,{}^\circ\text{C}$. A second check with kelvins: the ratio $$\begin{aligned} p_1/p_2 &= 1.050/1.360 \\ &= 0.772 \end{aligned}$$ is close to the ratio $$\begin{aligned} T_1/T_2 &= 288.15/368.15 \\ &= 0.783 \end{aligned}$$. So the result is close to $-273.15\,{}^\circ\text{C}$, and the difference comes from the measurement error of the two points, which grows in a long extrapolation.
 
 ## fy3-13-L2-02
 **Given:** two limit lines $p = 100\,\text{kPa} + 0.380\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$ (steeper) and $p = 102\,\text{kPa} + 0.350\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$ (shallower)
@@ -93,11 +93,11 @@ Limiting case: the proportion would be $100\,\%$ if the temperature error were $
 ## fy3-13-L3-01
 **Given:** the end points $106.0 \pm 1.0\,\text{kPa}$ at the temperature $20.0\,{}^\circ\text{C}$ and $137.0 \pm 1.0\,\text{kPa}$ at the temperature $100.0\,{}^\circ\text{C}$. The steepest limit line passes through the points $(20.0\,{}^\circ\text{C};\ 105.0\,\text{kPa})$ and $(100.0\,{}^\circ\text{C};\ 138.0\,\text{kPa})$, the shallowest through the points $(20.0\,{}^\circ\text{C};\ 107.0\,\text{kPa})$ and $(100.0\,{}^\circ\text{C};\ 136.0\,\text{kPa})$
 **Find:** the uncertainty $\Delta\theta_0$ in degrees Celsius and the reason why the result is larger than with the seven-point data
-**Principle:** The steeper or shallower a line you allow, the wider the interval of zero points. The zero-pressure point of each limit line is calculated from two points of the line, and the uncertainty is half of the interval between these two values.
+**Principle:** The steeper or shallower a line you allow, the wider the interval of zero points. The temperature of the zero-pressure point of each limit line is calculated from two points of the line, and the uncertainty is half of the interval between these two values.
 **Formula:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \\ \Delta\theta_0 &= \dfrac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2} \end{aligned}$$
 **Conversions:** No conversions are needed: the pressures are in kilopascals and the temperatures in degrees Celsius, and the temperature difference $100.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 80.0\,{}^\circ\text{C}$ is the same in kelvins.
 **Substitution:** Steepest: $k = \dfrac{(138.0 - 105.0)\,\text{kPa}}{80.0\,{}^\circ\text{C}} = 0.4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ and $\theta_0 = 20.0\,{}^\circ\text{C} - \dfrac{105.0\,\text{kPa}}{0.4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -234.55\,{}^\circ\text{C}$. Shallowest: $k = \dfrac{(136.0 - 107.0)\,\text{kPa}}{80.0\,{}^\circ\text{C}} = 0.3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ and $\theta_0 = 20.0\,{}^\circ\text{C} - \dfrac{107.0\,\text{kPa}}{0.3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -275.17\,{}^\circ\text{C}$. So $\Delta\theta_0 = \dfrac{-234.55 - (-275.17)}{2}\,{}^\circ\text{C} = 20.31\,{}^\circ\text{C}$
-**Answer:** $20\,{}^\circ\text{C}$ (exactly $20.3\,{}^\circ\text{C}$), two significant figures, because the zero points $-235\,{}^\circ\text{C}$ and $-275\,{}^\circ\text{C}$ are known to three figures, that is, in whole degrees, and their difference $$40\,{}^\circ\text{C}$$ is a two-figure number. A third figure would require initial values to the hundredth, which does not fit the uncertainty $\pm 1.0\,\text{kPa}$.
+**Answer:** $20\,{}^\circ\text{C}$ (more precisely $20.3\,{}^\circ\text{C}$), two significant figures, because the zero points $-235\,{}^\circ\text{C}$ and $-275\,{}^\circ\text{C}$ are known to three figures, that is, in whole degrees, and their difference $$40\,{}^\circ\text{C}$$ is a two-figure number. A third figure would require initial values to the hundredth, which does not fit the uncertainty $\pm 1.0\,\text{kPa}$.
 **Reasonableness:** The interval $-275.2\ldots -234.5\,{}^\circ\text{C}$ contains the accepted value $-273.15\,{}^\circ\text{C}$.
 
 The result is larger than the $18\,{}^\circ\text{C}$ of the seven-point data, as it should be: a line through two points has no other constraints, so the steepest line may rise at one end and fall at the other to the edge of an uncertainty bar.
@@ -147,11 +147,11 @@ It is not the freezing point of water ($273.15\,\text{K}$), and it should not be
 **Given:** the boiling point of nitrogen $\theta = -195.8\,{}^\circ\text{C}$
 **Find:** the same temperature in kelvins, $T$
 **Principle:** The size of a degree is the same on the Celsius and kelvin scales, but the zero points differ: the zero of the kelvin scale is absolute zero. So the conversion is only a shift.
-**Formula:** $T = \theta + 273.15$
+**Formula:** $T/\text{K} = \theta/{}^\circ\text{C} + 273.15$
 **Conversions:** The temperature $0\,{}^\circ\text{C}$ is $273.15\,\text{K}$, so $273.15$ is added to the Celsius value and the unit becomes kelvin.
 **Substitution:** $T = (-195.8 + 273.15)\,\text{K} = 77.35\,\text{K} \approx 77.4\,\text{K}$
 **Answer:** $77.4\,\text{K}$, to the tenth, like $-195.8\,{}^\circ\text{C}$; the exact $273.15$ does not limit.
-**Reasonableness:** The result is positive, as a kelvin temperature should be, and clearly below the freezing point of water, $273.15\,\text{K}$. Check back: $77.4\,\text{K} - 273.15\,\text{K} = -195.75\,{}^\circ\text{C} \approx -195.8\,{}^\circ\text{C}$.
+**Reasonableness:** The result is positive, as a kelvin temperature should be, and clearly below the freezing point of water, $273.15\,\text{K}$. Check back: $77.4 - 273.15 = -195.75$, that is $\theta = -195.75\,{}^\circ\text{C} \approx -195.8\,{}^\circ\text{C}$.
 
 ## fy3-13-L1-08
 **Find:** what extrapolation means when a line fitted to the measurement points is extended to $p = 0$.
@@ -207,7 +207,7 @@ $$\begin{aligned} k &= \dfrac{(120.0 - 104.0)\,\text{kPa}}{(80 - 20)\,{}^\circ\t
 **Answer:** $-370\,{}^\circ\text{C}$, three significant figures, like the pressures; the result is clearly below $-273.15\,{}^\circ\text{C}$.
 **Model answer (b):** The table supports the suspicion. The pressure rises less over each $20\,{}^\circ\text{C}$ interval: $6.6\,\text{kPa}$, $5.4\,\text{kPa}$ and $4.0\,\text{kPa}$, so the slope decreases from $0.33$ and $0.27$ to $0.20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 
-The differences are much larger than the uncertainty $\pm 0.5\,\text{kPa}$, so this is not scatter but a breakdown of the model: the points do not lie on a line.
+The increase becomes smaller by $2.6\,\text{kPa}$ in total. The uncertainty of the difference of two pressures is at most $1.0\,\text{kPa}$, so the uncertainty of the difference of two increases is at most $2.0\,\text{kPa}$. The first and last increases differ by even more than this: this is not scatter but a breakdown of the model: the points do not lie on a line.
 
 In a leak, gas escapes from the hot flask, so the amount of substance decreases and the pressure rises less than in a flask with no leak. The slope $0.267\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ of the end-point line is too small, and a small slope takes the zero-pressure point too far away, to $-370\,{}^\circ\text{C}$.
 **Reasonableness:** The slope $0.33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ of the first two points would give $20\,{}^\circ\text{C} - 104.0\,\text{kPa} : 0.33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} = -295\,{}^\circ\text{C}$, which is closer to the correct value, because less of a leak has had time to occur. The result $-370\,{}^\circ\text{C}$ differs from the accepted value $-273.15\,{}^\circ\text{C}$ by almost a hundred degrees, which is too much to be mere measurement uncertainty.
@@ -245,13 +245,14 @@ $$\begin{aligned} k &= \dfrac{(180.5 - 109.0)\,\text{kPa}}{(225 - 25)\,{}^\circ\
 
 $$\begin{aligned} \Delta\theta_{0,\text{B}} &= \dfrac{(-258.44 + 279.90)\,{}^\circ\text{C}}{2} \\ &= 10.73\,{}^\circ\text{C} \end{aligned}$$
 
-**Answer:** The uncertainty of series B is $10.7\,{}^\circ\text{C}$; three significant figures, because the pressures are given to four figures and the difference of the extreme values, $21.46\,{}^\circ\text{C}$, is known to three. The uncertainty of series A is about $30\,{}^\circ\text{C}$. The results are $\theta_{0,\text{A}} = -272 \pm 30\,{}^\circ\text{C}$ and $\theta_{0,\text{B}} = -269 \pm 11\,{}^\circ\text{C}$.
+The reported value is the one given by the best-fit line. With two points the best line passes through the measured pressures: in series A $\theta_0 = 25\,{}^\circ\text{C} - \dfrac{108.0\,\text{kPa}}{22.0\,\text{kPa}/60\,{}^\circ\text{C}} = -269.5\,{}^\circ\text{C}$ and in series B $\theta_0 = 25\,{}^\circ\text{C} - \dfrac{108.0\,\text{kPa}}{73.5\,\text{kPa}/200\,{}^\circ\text{C}} = -268.9\,{}^\circ\text{C}$.
+**Answer:** The uncertainty of series B is $11\,{}^\circ\text{C}$ (more precisely $10.73\,{}^\circ\text{C}$), since an uncertainty is given with two significant figures. The uncertainty of series A is about $30\,{}^\circ\text{C}$. The results are $\theta_{0,\text{A}} = -270 \pm 30\,{}^\circ\text{C}$ and $\theta_{0,\text{B}} = -269 \pm 11\,{}^\circ\text{C}$.
 **Model answer (b):** The measurement range of series B is $200\,{}^\circ\text{C}$ wide and that of series A $60\,{}^\circ\text{C}$, and the uncertainty of B is only about a third of the uncertainty of A.
 
 The same pressure uncertainty $\pm 1.0\,\text{kPa}$ affects the slope less the longer the interval from which it is calculated, and a small error in the slope grows in extrapolation. So a wider measurement range reduces the uncertainty.
 
 The interval of each series contains the value $-273.15\,{}^\circ\text{C}$ (A: $-302\ldots -243\,{}^\circ\text{C}$, B: $-280\ldots -258\,{}^\circ\text{C}$), so the results are consistent with the accepted value. The interval is an estimate, and it assumes that the pressure stays linear also outside the measured range.
-**Reasonableness:** The ratio of the widths of the ranges is $200:60 \approx 3.3$ and the ratio of the uncertainties $29.75:10.73 \approx 2.8$, so the uncertainty decreases roughly in step with the increase in width. The midpoints of the intervals of the series, $-272\,{}^\circ\text{C}$ and $-269\,{}^\circ\text{C}$, are close to each other and close to the value $-273.15\,{}^\circ\text{C}$.
+**Reasonableness:** The ratio of the widths of the ranges is $200:60 \approx 3.3$ and the ratio of the uncertainties $29.75:10.73 \approx 2.8$, so the uncertainty decreases roughly in step with the increase in width. The values of the best-fit lines, $-269.5\,{}^\circ\text{C}$ and $-268.9\,{}^\circ\text{C}$, are close to each other and close to the value $-273.15\,{}^\circ\text{C}$.
 
 ## fy3-13-L3-05
 **Given:** the calibration points from the table, the first $(\theta_1, p_1) = (0\,{}^\circ\text{C};\ 100.4\,\text{kPa})$ and the last $(\theta_2, p_2) = (100\,{}^\circ\text{C};\ 137.0\,\text{kPa})$; the pressure read in the freezer $p = 94.0\,\text{kPa}$ and its uncertainty $\Delta p = 1.0\,\text{kPa}$
@@ -274,10 +275,10 @@ b)
 
 $$\begin{aligned} \Delta\theta &= \dfrac{1.0\,\text{kPa}}{0.3660\,\text{kPa}/{}^\circ\text{C}} \\ &= 2.73\,{}^\circ\text{C} \end{aligned}$$
 
-**Answer:** $-17.5\,{}^\circ\text{C}$ with an uncertainty of about $2.7\,{}^\circ\text{C}$, so the result is $-17.5 \pm 2.7\,{}^\circ\text{C}$. The limiting piece of data is the pressure difference $94.0 - 100.4 = -6.4\,\text{kPa}$ (two figures), so in its simplest form the result is $-17 \pm 3\,{}^\circ\text{C}$; the decimal is given so that the result matches the value in the answer field.
+**Answer:** $-17.5\,{}^\circ\text{C}$ with an uncertainty of about $2.7\,{}^\circ\text{C}$, so the result is $-17.5 \pm 2.7\,{}^\circ\text{C}$. The limiting piece of data is the pressure difference $94.0 - 100.4 = -6.4\,\text{kPa}$ (two figures), so in its simplest form the result is $-17 \pm 3\,{}^\circ\text{C}$; the decimal is given when the uncertainty is also stated to a tenth of a degree ($2.7\,{}^\circ\text{C}$).
 **Model answer (c):** The temperature of the freezer is outside the calibrated range $0\ldots 100\,{}^\circ\text{C}$, so the line is extended beyond the measured range and the result is extrapolation, which assumes that the pressure stays linear.
 
-The extension is, however, only about $17.5\,{}^\circ\text{C}$ long, whereas in determining absolute zero the line is extended over $270\,{}^\circ\text{C}$. The uncertainty of the slope of the calibration line affects the result only over the length of the extension, so its effect is a few degrees.
+The extension is, however, only about $17.5\,{}^\circ\text{C}$ long, whereas in determining absolute zero the line is extended over $270\,{}^\circ\text{C}$. The uncertainty of the slope of the calibration line affects the result only over the length of the extension, so its effect is only a fraction of a degree.
 
 In addition, the temperature $-17.5\,{}^\circ\text{C}$ is far from the temperature at which air would begin to condense, so the linear model is reasonable.
 **Reasonableness:** The result is a typical freezer temperature. The intermediate point checks the line: $$\begin{aligned} &100.4\,\text{kPa} + 0.3660\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot 50\,{}^\circ\text{C} \\ &= 118.7\,\text{kPa} \end{aligned}$$, when the measured value is $118.6\,\text{kPa}$. In kelvins the temperature is $T = 273.15\,\text{K} - 17.49\,\text{K} = 255.66\,\text{K}$, and the ratio of the pressures $94.0:100.4 = 0.936$ is the same as the ratio of the temperatures $255.66:273.15 = 0.936$.
@@ -309,7 +310,7 @@ The result is reasonable: an increase of pressure with temperature suits a seale
 **Conversions:** No conversions are needed: $T_0$ is already in the table, and a temperature change is equal in kelvins and in degrees Celsius.
 **Substitution:** $\theta_0 = -273.15\,{}^\circ\text{C}$
 **Answer:** $$\begin{aligned} \theta_0 &= -273.15\,{}^\circ\text{C} \\ &\approx -273\,{}^\circ\text{C} \end{aligned}$$. The value $T_0 = 273.15\,\text{K}$ is from the MAFY table (unit conversions); the table value is defined to be exact, and an answer within about $\pm 4\,\%$ is accepted.
-**Reasonableness:** The result is of the same order as the values extrapolated from gas pressure measurements, about $-270\,{}^\circ\text{C}$. It is also far below the boiling point of liquid nitrogen, $-195.8\,{}^\circ\text{C}$: which fits, since liquid nitrogen can be cooled further.
+**Reasonableness:** The result is of the same order as the values extrapolated from gas pressure measurements, about $-270\,{}^\circ\text{C}$. It is also far below the boiling point of liquid nitrogen, $-195.8\,{}^\circ\text{C}$, which fits, since liquid nitrogen can be cooled further.
 
 The kelvin scale starts at absolute zero, so there is no negative kelvin temperature and no temperature colder than this.
 
@@ -319,7 +320,7 @@ The kelvin scale starts at absolute zero, so there is no negative kelvin tempera
 **Principle:** In a rigid closed container the amount of gas and the volume stay the same, so the pressure depends only on the temperature. The points are almost on a straight line, so the line can be continued outside the measured range, that is, extrapolated, until the pressure is zero.
 **Reading the graph:** The first point is at a crossing of the grid, $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$. The last point is slightly above the $100\,\text{kPa}$ line, at $102.5\,\text{kPa}$, at the temperature $100\,{}^\circ\text{C}$. From these two points the slope of the line is calculated.
 
-The horizontal axis of the graph does not reach the zero-pressure point, so the zero point cannot be read from the graph but is calculated from the slope. The calculated value is accepted within a $5\,\%$ tolerance.
+The horizontal axis of the graph does not reach the zero-pressure point, so the zero point cannot be read from the graph but is calculated from the slope. The calculated value is accepted within an $8\,\%$ tolerance.
 **Formula:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \end{aligned}$$
 **Conversions:** No conversions are needed: the pressures are in kilopascals and the temperatures in degrees Celsius.
 **Substitution:** $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, and $\theta_0 = 0\,{}^\circ\text{C} - \dfrac{75\,\text{kPa}}{0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -272.7\,{}^\circ\text{C}$
@@ -333,7 +334,7 @@ The horizontal axis of the graph does not reach the zero-pressure point, so the 
 
 The temperature of the graph is in degrees Celsius, so the kelvin temperature must first be converted to degrees Celsius.
 **Reading the graph:** The first point is at a crossing of the grid, $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$, and the last is slightly above the $100\,\text{kPa}$ line, $(100\,{}^\circ\text{C};\ 102.5\,\text{kPa})$. From these the slope of the line is calculated, and the line is continued to the left. Drawing the line by eye gives a value of $53$–$57\,\text{kPa}$, which is accepted.
-**Formula:** $$\begin{aligned} \theta &= T - 273.15\,\text{K} \\ k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ p &= p_1 + k(\theta - \theta_1) \end{aligned}$$
+**Formula:** $$\begin{aligned} \theta/{}^\circ\text{C} &= T/\text{K} - 273.15 \\ k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ p &= p_1 + k(\theta - \theta_1) \end{aligned}$$
 **Conversions:** $\theta = 200 - 273.15 = -73.15\,{}^\circ\text{C}$
 **Substitution:** $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, and $$\begin{aligned} p &= 75\,\text{kPa} \\ &+ 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-73.15 - 0)\,{}^\circ\text{C} \\ &= 75\,\text{kPa} - 20.1\,\text{kPa} \\ &= 54.9\,\text{kPa} \end{aligned}$$
 **Answer:** $p \approx 55\,\text{kPa}$, two significant figures, because the pressure read from the graph is accurate to about $1\,\text{kPa}$.

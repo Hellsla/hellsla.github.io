@@ -128,6 +128,12 @@ body.has-big{overflow:hidden}
 .tseats{list-style:none;margin:0;padding:.6rem;display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
 .tseats li{min-height:2.75rem;display:grid;place-items:center;border-radius:10px;background:var(--pink-soft);color:var(--navy);font:900 1.0625rem/1 var(--head);padding:0 .3rem;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .tseats li.empty{background:#fff;border:2px dashed var(--line-strong);color:var(--ink-2)}
+/* own list: names are wider than numbers, so the table is wider and a long name wraps instead of being cut */
+.tbl.names{width:17rem}
+.maparea.names{width:max(100%,calc(var(--cols,3) * 18.5rem));height:calc(var(--rows,2) * 14rem)}
+.tbl.names .tseats li{white-space:normal;overflow-wrap:anywhere;text-align:center;line-height:1.15;padding:.2rem .3rem}
+.big .tbl.names{width:23rem}
+.big .maparea.names{min-width:calc(var(--cols,3) * 24rem);height:max(100%,calc(var(--rows,2) * 16rem))}
 .tlock{margin:0;padding:0 .6rem .5rem;text-align:center;font-size:.875rem;font-weight:700;color:var(--ink-2)}
 .big .mapwrap{max-height:none;height:calc(100vh - 6rem)}
 .big .maparea{min-width:0;height:max(100%,calc(var(--rows,2) * 13rem));width:100%}

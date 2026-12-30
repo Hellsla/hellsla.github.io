@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 43cd3baad13c0746
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,teacher-figure,typography from b76783ab2894e5cb base b5600a6
+CONTENT-HASH: 3fe246a3d511fea8
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi/FY6/fy6-4/exercises/solutions.md:106 — L3-02 still writes $\tfrac{1}{R_\text{rinnan}} = \tfrac{2}{R_1}$ without the row $\tfrac{1}{R_\text{rinnan}} = \tfrac{1}{R_1} + \tfrac{1}{R_1}$. That row would match the series row above it (C, not blocking).
-- content/fi/FY6/fy6-4/exercises/solutions.md:147 — L2-05 lists $U = U_1 + U_2 + U_3$ and $I = I_1 + I_2 + I_3$ next to the resistance formulas but does not show the $U = RI$ step that links them. L1-02 shows that step (C).
+- lessons/FY6/fy6-4/figures.py (task-parallel, task-mixed) — a small gap shows between the wire ends (±14 px) and the battery plates (±8 px), so the circuit looks broken at the battery — end the wires at the plates.
+- exercises.json L2-05, L2-07, L3-05 — the answer box shows 102,1; 40,4; 1,32 while the solutions round to 102; 40; 1,3 — use the rounded values as keys (the tolerances suffice).
+- solutions.md L1-05 — "kolme merkitsevää numeroa kuten resistanssissa 330 Ω": a trailing zero of an integer is usually not significant — say that the component value is taken to the nearest ohm, as in L1-01.
 
 ## Checked
-- Hash 43cd3baad13c0746 at the start and at the end.
-- My previous blocking item is fixed. No $\Sigma I = 0$ or $\Sigma U = 0$ is left in any Kaava block. Every block now opens with the lesson's own principle rows: $I = I_1 + I_2$, $U = U_1 + U_2$ and $U = R_1 I + R_{23} I$. This matches the brief, and the chapter does not need Kirchhoff's laws.
-- I derived every aligned chain again (L1-02, L1-05, L2-01…L2-04, L2-06, L2-07, L1-08, L2-05, L2-09, L3-01…L3-05). Each row follows from the one before it, and the last symbolic form is the one that is substituted.
-- The closed forms are right: $I_3 = R_{23}U/(R_3(R_1+R_{23}))$ gives 50 mA, $I_3 = R_{23}U/(R_3R)$ gives 36 mA, and the quadratic gives the roots 150 Ω and 100 Ω.
-- One script recomputed all 19 numeric answers with my own formulas: 670, 24, 1,5, 2,7, 110, 4,787, 35, 20, 1,32, 50, 4, 150, 60, 102,1, 198, 40,37, 36, 1,318 and 500. All agree with answers.py and exercises.json, and the tolerances fit.
-- L3-05 and L2-08: the paragraph splits only re-cut the text. No number or claim changed.
-- The teacher-approved figures task-parallel (9,0 V, 30 Ω ∥ 45 Ω) and task-mixed (12 V, 40 Ω in series with 60 Ω ∥ 120 Ω) match the Kuvan lukeminen rows and give no answer away.
+- Full review: all 22 tasks, their options, mistakes, solutions and answers.py.
+- All 19 numeric keys recomputed with my own formulas; all agree within the tolerance.
+- Correction L2-07: ratios sum to 120,7 ohm, mean 24,14 ohm, 1/24,14 − 1/60 = 0,02476, Rx = 40,4 ohm. Unrounded ratios give 24,13 and 40,37 ohm; same answer.
+- L1-06, L1-07: exactly one right option; 33, 67, 150 and 300 ohm are right, and every feedback is right.
+- L2-08: 110, 132, 150, 265, 550 ohm; the order is unique, and the remark on forgetting to invert is right.
+- L2-06, L3-04: the readings fit one open branch (30 mA; 50 mA) and not the intact circuit.
+- L3-05: every pair in series and parallel tried; best 560 || 2700 = 463,8 ohm, 1,32 %.
+- Mistake values are the results of the errors their feedback names.
+- Figures: values, nodes, polarity and descriptions match the tasks; neither gives an answer.
+- Hash 3fe246a3d511fea8 at the start and the end.

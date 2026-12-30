@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dc339fa4c0521c5c
+CONTENT-HASH: 213c75bd6d542b02
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md L2-08 Formula/Substitution — e_ka is Finnish keskiarvo; use e_avg (carried).
-- Carried: 'effective value' vs 'rms value' in L1-09 graph explanation (graph C paragraph).
+- none
 
 ## Checked
-- Delta: L2-01 Reasonableness now writes the rotation rate as $1200\,\text{r/min}$, so the unit mistake it warns about (r/min used as hertz, 60 times too large) is explicit and consistent with the 20 Hz in the Substitution row.
-- The change touches only that sentence; the numbers (0.19 Wb, 125 1/s, 23 V) are unchanged and still agree.
-- Language checked: en.
+- Delta: the new $2\pi$ feedback names the formula and what $f$ is; it gives no numeric answer.
+- "Reading the table" matches the data form.
+- L2-01 reasonableness (about 24 V against 23 V) and the significant-figure sentences are followable.
+- Language checked: en. Hash unchanged at start and end.

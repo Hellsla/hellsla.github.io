@@ -84,7 +84,7 @@
         {
           "text": "The car still turns, but less than the path does, and drifts over the outer edge of the path.",
           "correct": true,
-          "feedback": "Correct. The friction still points towards the centre but is not enough to turn the car at the rate of the path. In the simulation the car turns less than the path, and goes straighter the greater the speed, and drifts over the outer edge. No force pushes it outwards."
+          "feedback": "Correct. In the model the friction is still perpendicular to the velocity, towards the inside of the bend, but is not enough to turn the car at the rate of the path. In the simulation the car turns less than the path, and goes straighter the greater the speed, and drifts over the outer edge. No force pushes it outwards."
         },
         {
           "text": "The car slides straight away from the centre, along the radius.",
@@ -131,7 +131,7 @@
       "text": "A car goes round a horizontal circular path. On the left is the path seen from above, on the right the free-body diagram of the car seen from behind and a comparison of the friction needed with the maximum static friction.",
       "howto": "Choose the tangential speed $v$ and the radius $r$ of the path with the sliders, and the *Mass* of the car and the *Surface* of the road. Press *Start* and the car starts to go round the path. If the friction needed is greater than the maximum static friction, the car starts to slide. *Reset* puts the car back on the path. The readings update at once, also when the car is standing still. *Animation speed* slows down or speeds up the animation without changing the readings.",
       "model": "The values are model values calculated by the simulation. The road is horizontal, air resistance and rolling resistance are neglected, and the forces on the tyres are added together into one support force and one friction force. The coefficients of static friction are model values: dry asphalt $\\mu_0 = 0.80$, wet asphalt $0.50$ and ice $0.10$. When the grip fails, in the model the road still gives its maximum friction $\\mu_0 mg$ perpendicular to the velocity of the car, so the car turns less than the path. The sliding car is a simplified illustration: in a real skid the sliding friction is usually smaller than the maximum static friction, and the rolling of the tyres and the steering also affect the motion. For clarity the car and the arrows are drawn larger than to scale, and the path is always the same size in the picture.",
-      "calc": "The centripetal acceleration is $a_\\text{n} = \\tfrac{v^2}{r}$, and the car stays on the path if the friction of the road gives the net force $m\\tfrac{v^2}{r}$ towards the centre. In the vertical direction $N = mg$, and $g = 9.81\\,\\text{m/s}^2$. The greatest value of static friction, the maximum (fully developed) static friction, is $\\mu_0 N = \\mu_0 mg$. If $m\\tfrac{v^2}{r} \\le \\mu_0 mg$, the friction is $F_\\mu = m\\tfrac{v^2}{r}$; otherwise $F_\\mu = \\mu_0 mg$, and the car slides off the path."
+      "calc": "The centripetal acceleration is $a_\\text{n} = \\tfrac{v^2}{r}$, and the car stays on the path if the friction of the road gives the net force $m\\tfrac{v^2}{r}$ towards the centre. In the vertical direction $N = mg$, and $g = 9.81\\,\\text{m/s}^2$. The greatest value of static friction, the maximum (fully developed) static friction, is $\\mu_0 N = \\mu_0 mg$. If $m\\tfrac{v^2}{r} \\le \\mu_0 mg$, the friction is $F_\\mu = m\\tfrac{v^2}{r}$; otherwise $F_\\mu = \\mu_0 mg$, and the car turns more gently than the path. Just above the limit, for example at $20\\,\\text{m/s}$, the difference is so small that the car still stays on the asphalt. The acceleration of the sliding car is $\\tfrac{F_\\mu}{m} = \\mu_0 g$."
     },
     {
       "id": "exp-1",
@@ -170,7 +170,7 @@
       "measure": [
         {
           "key": "an",
-          "label": "$a_\\text{n}$ (m/s²)"
+          "label": "$a_\\text{n}$ needed to follow the path (m/s²)"
         },
         {
           "key": "Ftarve",
@@ -189,14 +189,14 @@
       "question": {
         "type": "numeric",
         "fbd": "equations",
-        "prompt": "According to the table, the grip is enough at a speed of $15\\,\\text{m/s}$ but not at $20\\,\\text{m/s}$. Calculate the greatest tangential speed at which the car can still stay on this path on dry asphalt.",
-        "answer": 19.81,
+        "prompt": "On wet asphalt the coefficient of static friction is $0.50$. Calculate the greatest tangential speed at which the car can still stay on this path.",
+        "answer": 15.6,
         "unit": "m/s",
         "tolerance": 0.02,
         "hints": [
           "At the limit speed the friction needed is exactly equal to the maximum static friction. Which forces act on the car in the horizontal and the vertical direction?",
           "In the vertical direction $N = mg$. In the horizontal direction $\\mu_0 mg = m\\dfrac{v^2}{r}$.",
-          "The mass cancels: $v = \\sqrt{\\mu_0 g r}$, where $\\mu_0 = 0.80$ and $r = 50\\,\\text{m}$."
+          "The mass cancels: $v = \\sqrt{\\mu_0 g r}$, where $\\mu_0 = 0.50$ and $r = 50\\,\\text{m}$."
         ],
         "mistakes": [
           {
@@ -204,11 +204,11 @@
             "feedback": "You forgot the coefficient of static friction. The maximum static friction is $\\mu_0 mg$, not $mg$, so $v = \\sqrt{\\mu_0 g r}$."
           },
           {
-            "value": 392.4,
+            "value": 245.25,
             "feedback": "This is $v^2$. Take the square root as well: $v = \\sqrt{\\mu_0 g r}$."
           }
         ],
-        "solution": "**Given:** radius $r = 50\\,\\text{m}$, mass $m = 1500\\,\\text{kg}$, coefficient of static friction of dry asphalt $\\mu_0 = 0.80$ (model value); $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest tangential speed $v$ in $\\text{m/s}$\n\n**Principle:** The car is in uniform circular motion, so by Newton's second law the net force is $m\\tfrac{v^2}{r}$ towards the centre. The only horizontal force is the static friction of the road, which can be at most $\\mu_0 N$. At the limit speed the friction is at its maximum.\n\n**Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up. The weight $\\overline{G}$ from the centre downwards, the support force $\\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\\overline{F}_\\mu$ from the corner of the bottom face towards the centre. The acceleration separately towards the centre.\n```voimakuvio\npinta 0\nG 14715\nN 14715\nF_mu 11772 oikea\na oikea\nakselit 0\n```\n\n**Formula:** $y$: $N - mg = 0$ and $x$: $\\mu_0 N = m\\dfrac{v^2}{r}$, so $\\mu_0 mg = m\\dfrac{v^2}{r}$ and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The quantities are in SI units, so no conversions are needed, and the mass cancels.\n\n**Substitution:** $v = \\sqrt{0.80\\cdot 9.81\\,\\text{m/s}^2\\cdot 50\\,\\text{m}} = \\sqrt{392.4\\,\\text{m}^2/\\text{s}^2} = 19.81\\,\\text{m/s}$\n\n**Answer:** $19.8\\,\\text{m/s}$ or about $71\\,\\text{km/h}$. The third figure is included because the limit is just below $20\\,\\text{m/s}$: the speed $20\\,\\text{m/s}$ in the table exceeds it.\n\n**Reasonableness:** The result agrees with the table: at a speed of $15\\,\\text{m/s}$ the grip is enough and at $20\\,\\text{m/s}$ it is not. Check: at a speed of $19.8\\,\\text{m/s}$ the friction needed is $1500\\,\\text{kg}\\cdot\\tfrac{(19.8\\,\\text{m/s})^2}{50\\,\\text{m}} \\approx 11.8\\,\\text{kN}$, the same as the maximum static friction."
+        "solution": "**Given:** radius $r = 50\\,\\text{m}$, mass $m = 1500\\,\\text{kg}$, coefficient of static friction of wet asphalt $\\mu_0 = 0.50$ (model value); $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest tangential speed $v$ in $\\text{m/s}$\n\n**Principle:** The car is in uniform circular motion, so by Newton's second law the net force is $m\\tfrac{v^2}{r}$ towards the centre. The only horizontal force is the static friction of the road, which can be at most $\\mu_0 N$. At the limit speed the friction is at its maximum.\n\n**Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up. The weight $\\overline{G}$ from the centre downwards, the support force $\\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\\overline{F}_\\mu$ from the corner of the bottom face towards the centre. The acceleration separately towards the centre.\n```voimakuvio\npinta 0\nG 14715\nN 14715\nF_mu 7357.5 oikea\na oikea\nakselit 0\n```\n\n**Formula:** $y$: $N - mg = 0$ and $x$: $\\mu_0 N = m\\dfrac{v^2}{r}$, so $\\mu_0 mg = m\\dfrac{v^2}{r}$ and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The quantities are in SI units, so no conversions are needed, and the mass cancels.\n\n**Substitution:** $v = \\sqrt{0.50\\cdot 9.81\\,\\text{m/s}^2\\cdot 50\\,\\text{m}} = \\sqrt{245.25\\,\\text{m}^2/\\text{s}^2} = 15.66\\,\\text{m/s}$\n\n**Answer:** $15.6\\,\\text{m/s}$ or about $56\\,\\text{km/h}$. The greatest speed is an upper limit, so it is rounded down: $15.7\\,\\text{m/s}$ would already be too much.\n\n**Reasonableness:** A wet road gives less grip than a dry one, so the limit speed must be lower than on dry asphalt, where $15\\,\\text{m/s}$ still works but $20\\,\\text{m/s}$ does not. Check: at a speed of $15.6\\,\\text{m/s}$ the friction needed is $1500\\,\\text{kg}\\cdot\\tfrac{(15.6\\,\\text{m/s})^2}{50\\,\\text{m}} \\approx 7.3\\,\\text{kN}$, a little less than the maximum static friction $7.36\\,\\text{kN}$."
       }
     },
     {
@@ -270,7 +270,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Using your measurements, explain how the friction needed depends on the speed, and why the car drifts over the outer edge of the path when the grip fails.",
+      "prompt": "Using the readings of the simulation, explain how the friction needed depends on the speed, and why the car drifts over the outer edge of the path when the grip fails.",
       "criteria": [
         "The answer says that double the speed requires four times the friction, and uses the numbers of the table.",
         "The answer says that the car stays on the path only when the friction needed is at most the maximum static friction $\\mu_0 mg$.",
@@ -293,7 +293,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements and the theory. Also return to the passenger at the beginning: what force really acted on him in the bend, and in which direction did it point?",
+      "prompt": "Compare your predictions with the readings of the simulation and the theory. Also return to the passenger at the beginning: what force really acted on him in the bend, and in which direction did it point?",
       "predictions": [
         "pred-1",
         "pred-2"

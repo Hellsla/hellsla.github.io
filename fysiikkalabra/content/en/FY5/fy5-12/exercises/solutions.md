@@ -54,7 +54,7 @@ The size of the path difference alone does not decide: the larger path differenc
 **Formula:** $$\begin{aligned} s_\text{A} &= \sqrt{d^2 + s_\text{B}^2} \\ \Delta s &= s_\text{A} - s_\text{B} \\ \Delta s &= \tfrac{1}{2}\lambda \\ \lambda &= 2\Delta s \\ \lambda &= 2\left(\sqrt{d^2 + s_\text{B}^2} - s_\text{B}\right) \end{aligned}$$
 **Conversions:** None needed: all distances are in metres.
 **Substitution:** $s_\text{A} = \sqrt{(1.20\,\text{m})^2 + (1.60\,\text{m})^2} = \sqrt{4.00\,\text{m}^2} = 2.00\,\text{m}$, $\lambda = 2 \cdot (2.00\,\text{m} - 1.60\,\text{m}) = 2 \cdot 0.40\,\text{m} = 0.80\,\text{m}$
-**Answer:** $0.80\,\text{m}$, two significant figures, because the path difference $0.40\,\text{m}$ is the difference of the distances to a centimetre.
+**Answer:** $0.80\,\text{m}$, two significant figures, because the path difference $0.40\,\text{m}$ is a difference of distances known to the nearest centimetre.
 **Reasonableness:** Check: at the wavelength $0.80\,\text{m}$ the path difference $0.40\,\text{m}$ is exactly half a wavelength, so a crest meets a trough. With a greater wavelength the path difference would be less than a half, and there would be no destructive interference. The wavelength corresponds to a sound of about $\tfrac{340\,\text{m/s}}{0.80\,\text{m}} \approx 430\,\text{Hz}$, an ordinary sound in the audible range.
 
 ## fy5-12-L2-02
@@ -96,7 +96,12 @@ The pulses approach each other, each at the speed $v$, so the distance between t
 **Find:** the number $N$ of quiet spots along the whole path
 **Principle:** It is quiet in destructive interference, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. One side of a triangle is shorter than the sum of the other two, so in the triangle formed by the listener and the loudspeakers $s_1 < s_2 + d$, that is, the path difference is always smaller than the distance $d$ between the loudspeakers; it approaches $d$ only very far to the side.
 
-As the listener walks from left to right, the path difference grows from zero towards $d$ on each side of the perpendicular bisector, so every destructive path difference smaller than $d$ occurs once on each side.
+As the listener moves away from the perpendicular bisector to either side, the path difference grows from zero towards $d$, so every destructive path difference smaller than $d$ occurs once on each side.
+
+In the figure the path is $4.0\,\text{m}$ in front of the loudspeakers; the number of quiet points does not depend on the distance.
+
+<svg data-fig="fy5-12/matkaero-ratkaisu"></svg>
+
 **Formula:** $\lambda = \dfrac{v}{f}$ and the condition $\left(n + \tfrac{1}{2}\right)\lambda < d$; when there are $k$ numbers $n$ that meet the condition, $N = 2k$
 **Conversions:** None needed: the speed is in $\text{m/s}$ and the frequency in hertz, so the wavelength comes out in metres like $d$.
 **Substitution:** $\lambda = \dfrac{340\,\text{m/s}}{340\,\text{Hz}} = 1.0\,\text{m}$; the destructive path differences are $0.5\,\text{m}$, $1.5\,\text{m}$, $2.5\,\text{m}$, $3.5\,\text{m}$, …, of which $n = 0, 1, 2$ meet the condition $\Delta s < 3.0\,\text{m}$, that is, $k = 3$; $N = 2 \cdot 3 = 6$
@@ -106,16 +111,16 @@ As the listener walks from left to right, the path difference grows from zero to
 A path difference of $3.5\,\text{m}$ would be greater than the distance between the loudspeakers, $3.0\,\text{m}$, which is impossible, so there cannot be a fourth quiet spot on either side.
 
 ## fy5-12-L3-02
-**Given:** wave speed $v = 24\,\text{cm/s}$, point T is at rest at the frequency $f_1 = 10\,\text{Hz}$ and next at the frequency $f_2 = 14\,\text{Hz}$
+**Given:** wave speed $v = 24\,\text{cm/s}$, point T is at rest at the frequency $f_1 = 10.0\,\text{Hz}$ and next at the frequency $f_2 = 14.0\,\text{Hz}$
 **Find:** the path difference $\Delta s$ at point T in centimetres
 **Principle:** The water is at rest when the interference is destructive, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. The point does not move, so the path difference is the same at both frequencies. When the frequency grows, the wavelength gets smaller and more wavelengths fit into the path difference.
 
-Since $14\,\text{Hz}$ is the next destructive frequency, exactly one more wavelength then fits into the path difference: $n$ grows by one.
+Since $14.0\,\text{Hz}$ is the next destructive frequency, exactly one more wavelength then fits into the path difference: $n$ grows by one.
 **Formula:** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ \dfrac{\Delta s}{\lambda_1} &= n + \tfrac{1}{2} \\ \dfrac{\Delta s}{\lambda_2} &= n + \tfrac{3}{2} \\ \dfrac{\Delta s}{\lambda_2} - \dfrac{\Delta s}{\lambda_1} &= 1 \\ \dfrac{\Delta s\,f_2}{v} - \dfrac{\Delta s\,f_1}{v} &= 1 \\ \Delta s &= \dfrac{v}{f_2 - f_1} \end{aligned}$$
 **Conversions:** None needed: the speed is in $\text{cm/s}$, so the wavelengths and the path difference come out in centimetres.
-**Substitution:** $\Delta s = \dfrac{24\,\text{cm/s}}{14\,\text{Hz} - 10\,\text{Hz}} = \dfrac{24\,\text{cm/s}}{4\,\text{Hz}} = 6.0\,\text{cm}$. For the check, the wavelengths: $\lambda_1 = \dfrac{24\,\text{cm/s}}{10\,\text{Hz}} = 2.4\,\text{cm}$ and $\lambda_2 = \dfrac{24\,\text{cm/s}}{14\,\text{Hz}} = 1.714\,\text{cm}$
-**Answer:** $6.0\,\text{cm}$, two significant figures like the frequencies $10\,\text{Hz}$ and $14\,\text{Hz}$ and the speed $24\,\text{cm/s}$.
-**Reasonableness:** Check at both frequencies: $\tfrac{6.0\,\text{cm}}{2.4\,\text{cm}} = 2.5$ and $\tfrac{6.0\,\text{cm}}{1.714\,\text{cm}} = 3.5$, each a half, so the water is at rest. In between, for example at the frequency $12\,\text{Hz}$, the wavelength is $2.0\,\text{cm}$ and the ratio $3.0$, so the point vibrates strongly, as the task says.
+**Substitution:** $\Delta s = \dfrac{24\,\text{cm/s}}{14.0\,\text{Hz} - 10.0\,\text{Hz}} = \dfrac{24\,\text{cm/s}}{4.0\,\text{Hz}} = 6.0\,\text{cm}$. For the check, the wavelengths: $\lambda_1 = \dfrac{24\,\text{cm/s}}{10.0\,\text{Hz}} = 2.4\,\text{cm}$ and $\lambda_2 = \dfrac{24\,\text{cm/s}}{14.0\,\text{Hz}} = 1.714\,\text{cm}$
+**Answer:** $6.0\,\text{cm}$, two significant figures like the speed $24\,\text{cm/s}$ and the difference of the frequencies $4.0\,\text{Hz}$.
+**Reasonableness:** Check at both frequencies: $\tfrac{6.0\,\text{cm}}{2.4\,\text{cm}} = 2.5$ and $\tfrac{6.0\,\text{cm}}{1.714\,\text{cm}} = 3.5$, each a half, so the water is at rest. In between, for example at the frequency $12\,\text{Hz}$, the wavelength is $2.0\,\text{cm}$ and the ratio $3.0$, so the point vibrates strongly and is not at rest, as the word *next* requires: there is no other rest frequency in between.
 
 ## fy5-12-L3-03
 **Given:** distance between the gaps $d = 16.0\,\text{m}$, distance of the boat from the nearer gap $s_2 = 30.0\,\text{m}$ perpendicular to the breakwater, the boat on the nodal line nearest to the perpendicular bisector of the gaps
@@ -158,7 +163,7 @@ The condition $\Delta s = n\lambda$ is satisfied with $n = 0$ whatever the wavel
 ## fy5-12-L2-05
 **Given:** distance between the loudspeakers $d = 2.00\,\text{m}$, speed of sound $v = 340\,\text{m/s}$, positions of the points of weakest sound from the table (the microphone moved over the range $0.30\,\text{m}$ … $1.70\,\text{m}$): first $x_1 = 0.38\,\text{m}$ and sixth $x_6 = 1.63\,\text{m}$
 **Find:** the frequency $f$ of the sound in hertz
-**Principle:** Between the loudspeakers the distances of a point are $x$ and $d - x$, so the path difference is $\Delta s = |d - 2x|$. At a point of weakest sound the interference is destructive, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$, and the path differences of adjacent points differ by one wavelength.
+**Principle:** Between the loudspeakers the distances of a point are $x$ and $d - x$, so the path difference is $\Delta s = |d - 2x|$. At a point of weakest sound the interference is destructive, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$, and the signed path difference $d - 2x$ changes by one wavelength from one such point to the next.
 
 Since a change $\Delta x$ in $x$ changes the path difference by $2\Delta x$, the spacing of adjacent points is $\Delta x = \tfrac{\lambda}{2}$. This is the same $\lambda/2$ spacing as between the nodes of a standing wave (chapter Standing wave).
 
@@ -166,7 +171,7 @@ The points are sound minima and not complete silence, because near one loudspeak
 **Formula:** $$\begin{aligned} \Delta x &= \dfrac{x_6 - x_1}{5} \\ \Delta x &= \dfrac{\lambda}{2} \\ \lambda &= 2\Delta x \\ f &= \dfrac{v}{\lambda} \\ f &= \dfrac{v}{2\Delta x} \end{aligned}$$
 **Conversions:** None needed: the positions are in metres and the speed in $\text{m/s}$.
 **Substitution:** The table lists all the points in the chosen range in order, so there are five intervals between the first and the sixth point, and $\Delta x = \dfrac{1.63\,\text{m} - 0.38\,\text{m}}{5} = 0.250\,\text{m}$ and $f = \dfrac{340\,\text{m/s}}{2 \cdot 0.250\,\text{m}} = 680\,\text{Hz}$
-**Answer:** $680\,\text{Hz}$, three significant figures like the positions and the speed of sound; the average over five intervals reduces the scatter of the individual readings.
+**Answer:** $680\,\text{Hz}$, three significant figures, because the difference $1.25\,\text{m}$ and the speed of sound are given to three figures; the average over five intervals reduces the scatter of the individual readings.
 **Reasonableness:** The wavelength is $\tfrac{340\,\text{m/s}}{680\,\text{Hz}} = 0.500\,\text{m}$. At $x = 0.38\,\text{m}$ the path difference is $2.00\,\text{m} - 0.76\,\text{m} = 1.24\,\text{m}$, which is $2.48$ wavelengths, almost $2.5\lambda$, as in destructive interference. The points are also symmetric about the midpoint $1.00\,\text{m}$ of the segment: $0.38\,\text{m} + 1.63\,\text{m} \approx 2.00\,\text{m}$.
 
 ## fy5-12-L2-06
@@ -196,7 +201,7 @@ So the greatest amplitudes in the table, at $\Delta s = 0.0\,\text{cm}$, $2.0\,\
 **Conversions:** None needed: the distances are in metres and the speed in $\text{m/s}$.
 **Substitution:** a) $\lambda = \dfrac{340\,\text{m/s}}{170\,\text{Hz}} = 2.00\,\text{m}$, $\Delta s = \dfrac{2.00\,\text{m}}{2} = 1.00\,\text{m}$ and $s_\text{N} = 3.00\,\text{m} + 1.00\,\text{m} = 4.00\,\text{m}$. b) A loud sound first results when $\Delta s = \lambda_2$, so $f_2 = \dfrac{340\,\text{m/s}}{1.00\,\text{m}} = 340\,\text{Hz}$.
 **Answer:** b) $340\,\text{Hz}$, three significant figures like the speed of sound; a) loudspeaker N is $4.00\,\text{m}$ from the listener.
-**Model answer:** c) The path difference $1.00\,\text{m}$ is half a wavelength only at the frequency $170\,\text{Hz}$ and at frequencies corresponding to odd multiples of it, such as $510\,\text{Hz}$. At the frequency $340\,\text{Hz}$ the sound is loud, so the arrangement damps only certain frequencies and only at a certain place, whereas noise contains many frequencies and the listener moves.
+**Model answer:** c) The path difference $1.00\,\text{m}$ is half a wavelength only at the frequency $170\,\text{Hz}$. The sound is also weakened at the odd multiples of $170\,\text{Hz}$, such as $510\,\text{Hz}$, where the path difference is one and a half wavelengths. At the frequency $340\,\text{Hz}$ the sound is loud, so the arrangement damps only certain frequencies and only at a certain place, whereas noise contains many frequencies and the listener moves.
 
 In noise-cancelling headphones a microphone measures the noise, and a loudspeaker produces next to the ear a wave that has been inverted to the opposite phase. The path difference is then almost zero and the phase difference is half a period at all frequencies, so the waves weaken each other at the listener's ear.
 **Reasonableness:** Check: at the frequency $340\,\text{Hz}$ the wavelength is $1.00\,\text{m}$ and $\tfrac{\Delta s}{\lambda} = \tfrac{1.00\,\text{m}}{1.00\,\text{m}} = 1$, so the sound is loud. At the frequency $170\,\text{Hz}$ the ratio is $0.5$ and the sound is quiet; the ratio in between grows steadily from a half to one.
@@ -206,17 +211,17 @@ In noise-cancelling headphones a microphone measures the noise, and a loudspeake
 **Find:** the frequency $f$ of the sound in hertz
 **Principle:** The distances of the listener from the loudspeakers follow from the Pythagorean theorem, and their difference is the path difference. At quiet points the interference is destructive, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$.
 
-On the perpendicular bisector $y = 0$ the path difference is zero and the sound is loud, and the path difference grows steadily as $y$ increases. So the first quiet point corresponds to $n = 0$ and the next to $n = 1$.
+On the perpendicular bisector $y = 0$ the path difference is zero and the sound is loud, and the path difference keeps increasing as $y$ increases. So the first quiet point corresponds to $n = 0$ and the next to $n = 1$.
 **Formula:** $$\begin{aligned} s_1 &= \sqrt{L^2 + (y + 0.50\,\text{m})^2} \\ s_2 &= \sqrt{L^2 + (y - 0.50\,\text{m})^2} \\ \Delta s &= s_1 - s_2 \\ \lambda &= 2\Delta s \\ f &= \dfrac{v}{\lambda} \\ f &= \dfrac{v}{2\Delta s} \end{aligned}$$
 **Conversions:** None needed: all lengths are in metres.
-**Substitution:** At the point $y_1 = 0.82\,\text{m}$: $s_1 = \sqrt{(4.00\,\text{m})^2 + (1.32\,\text{m})^2} = 4.212\,\text{m}$ and $s_2 = \sqrt{(4.00\,\text{m})^2 + (0.32\,\text{m})^2} = 4.013\,\text{m}$, so $\Delta s = 4.212\,\text{m} - 4.013\,\text{m} = 0.199\,\text{m}$, $\lambda = 2 \cdot 0.199\,\text{m} = 0.399\,\text{m}$ and $f = \dfrac{340\,\text{m/s}}{0.399\,\text{m}} = 852.6\,\text{Hz}$. Check at the point $y_2 = 3.01\,\text{m}$: $s_1 = 5.322\,\text{m}$, $s_2 = 4.722\,\text{m}$ and $\Delta s = 0.599\,\text{m} = \tfrac{3}{2}\lambda$, so $\lambda = 0.400\,\text{m}$ and $f = \dfrac{340\,\text{m/s}}{0.400\,\text{m}} = 850.9\,\text{Hz}$.
+**Substitution:** At the point $y_1 = 0.82\,\text{m}$: $s_1 = \sqrt{(4.00\,\text{m})^2 + (1.32\,\text{m})^2} = 4.2122\,\text{m}$ and $s_2 = \sqrt{(4.00\,\text{m})^2 + (0.32\,\text{m})^2} = 4.0128\,\text{m}$, so $\Delta s = 4.2122\,\text{m} - 4.0128\,\text{m} = 0.1994\,\text{m}$, $\lambda = 2 \cdot 0.1994\,\text{m} = 0.3988\,\text{m}$ and $f = \dfrac{340\,\text{m/s}}{0.3988\,\text{m}} = 852.6\,\text{Hz}$. Check at the point $y_2 = 3.01\,\text{m}$: $s_1 = 5.3217\,\text{m}$, $s_2 = 4.7223\,\text{m}$ and $\Delta s = 0.5994\,\text{m} = \tfrac{3}{2}\lambda$, so $\lambda = 0.3996\,\text{m}$ and $f = \dfrac{340\,\text{m/s}}{0.3996\,\text{m}} = 850.9\,\text{Hz}$.
 **Answer:** $8.5 \cdot 10^{2}\,\text{Hz}$ or $850\,\text{Hz}$, two significant figures: the two estimates $853\,\text{Hz}$ and $851\,\text{Hz}$ differ by less than a percent, and the path difference is a difference of two almost equal distances, so its accuracy is poorer than that of the distances.
 **Model answer:** b) On the perpendicular bisector $y = 0$ the path difference is zero and the sound is loud. As $y$ increases, the path difference grows from zero, and the first condition of destructive interference that it reaches is $\Delta s = \tfrac{1}{2}\lambda$, that is $n = 0$.
 
 The next quiet point requires the path difference $\tfrac{3}{2}\lambda$, that is $n = 1$, and between them there is a point of loud sound at $\Delta s = \lambda$.
 
-The second point gives the path difference $0.599\,\text{m}$, which is three times the first, $0.199\,\text{m}$ ($\tfrac{0.599}{0.199} = 3.0$), as it should be for $\tfrac{3}{2}\lambda$ and $\tfrac{1}{2}\lambda$; if the point $y_1$ had been $n = 1$, the ratio would have been $\tfrac{5}{3}$ and not $3$.
-**Reasonableness:** The wavelength $0.400\,\text{m}$ is considerably smaller than the distance between the loudspeakers, $1.00\,\text{m}$, so the path difference can reach the value $\tfrac{3}{2}\lambda = 0.60\,\text{m} < d$ and there are at least two quiet points. The estimate $\Delta s \approx \dfrac{dy}{L} = \dfrac{1.00\,\text{m} \cdot 0.82\,\text{m}}{4.00\,\text{m}} = 0.205\,\text{m}$ is close to the exact value $0.199\,\text{m}$.
+The second point gives the path difference $0.5994\,\text{m}$, which is three times the first, $0.1994\,\text{m}$ ($\tfrac{0.5994}{0.1994} = 3.0$), as it should be for $\tfrac{3}{2}\lambda$ and $\tfrac{1}{2}\lambda$; if the point $y_1$ had been $n = 1$, the ratio would have been $\tfrac{5}{3}$ and not $3$.
+**Reasonableness:** The wavelength $0.400\,\text{m}$ is considerably smaller than the distance between the loudspeakers, $1.00\,\text{m}$, so the path difference can reach the value $\tfrac{3}{2}\lambda = 0.60\,\text{m} < d$ and there are at least two quiet points. The estimate $\Delta s \approx \dfrac{dy}{L} = \dfrac{1.00\,\text{m} \cdot 0.82\,\text{m}}{4.00\,\text{m}} = 0.205\,\text{m}$ is close to the exact value $0.1994\,\text{m}$.
 
 ## fy5-12-L2-08
 **Find:** which line of the student's reasoning is wrong when finding out whether the interference at point P is constructive or destructive.

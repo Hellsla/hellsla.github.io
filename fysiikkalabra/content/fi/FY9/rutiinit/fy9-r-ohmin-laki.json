@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Ohmin laki",
+ "variantit": {
+  "ol-virta": {
+   "tilanne": {
+    "lohko": "Talvipakkasella auton lohkolämmitin on kytketty verkkojännitteeseen ${{u}}\\,\\text{V}$. Lämmittimen vastuksen resistanssi on ${{rv}}\\,\\Omega$.",
+    "talli": "Autotallin lämmittimen vastuksen resistanssi on ${{rv}}\\,\\Omega$, ja se on kytketty verkkojännitteeseen ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske vastuksen läpi kulkeva virta.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$. Kysytty: virta $I$.",
+    "**Periaate.** Metallijohtimen ja vastuksen jännite on resistanssi kertaa virta (Ohmin laki).",
+    "**Kaava.** $U=RI$, joten $I=\\dfrac{U}{R}$",
+    "**Muunnokset.** Ei tarvita: $\\dfrac{\\text{V}}{\\Omega}=\\text{A}$.",
+    "**Sijoitus.** $I=\\dfrac{ {{u}}\\,\\text{V} }{ {{rv}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $RI={{rv}}\\,\\Omega\\cdot{{a}}\\,\\text{A}\\approx{{u}}\\,\\text{V}$."
+   ],
+   "kuva_alt": "Talvinen piha: lämmin autotalli, jonka ovi on auki, ja huurteinen auto pakkasessa."
+  },
+  "ol-jannite": {
+   "tilanne": {
+    "led": "LEDin etuvastuksen resistanssi on ${{rv}}\\,\\Omega$, ja sen läpi kulkee virta ${{i}}\\,\\text{mA}$.",
+    "anturi": "Anturipiirin vastuksen resistanssi on ${{rv}}\\,\\Omega$, ja virta on ${{i}}\\,\\text{mA}$."
+   },
+   "kysymys": "Laske vastuksen jännite.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $R={{rv}}\\,\\Omega$, $I={{i}}\\,\\text{mA}$. Kysytty: jännite $U$.",
+    "**Periaate.** Metallijohtimen ja vastuksen jännite on resistanssi kertaa virta (Ohmin laki).",
+    "**Kaava.** $U=RI$",
+    "**Muunnokset.** $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+    "**Sijoitus.** $U={{rv}}\\,\\Omega\\cdot{{i}}\\cdot10^{-3}\\,\\text{A}$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{U}{R}=\\dfrac{ {{a}}\\,\\text{V} }{ {{rv}}\\,\\Omega }\\approx{{i}}\\,\\text{mA}$."
+   ]
+  },
+  "ol-milliampeeri": {
+   "tilanne": {
+    "paristo": "Paristoon kytketyn vastuksen jännite on ${{u}}\\,\\text{V}$ ja resistanssi ${{rv}}\\,\\Omega$.",
+    "mittaus": "Mittauksessa vastuksen jännite on ${{u}}\\,\\text{V}$ ja resistanssi ${{rv}}\\,\\Omega$."
+   },
+   "kysymys": "Laske virta milliampeereina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{u}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$. Kysytty: virta $I$ milliampeereina.",
+    "**Periaate.** Metallijohtimen ja vastuksen jännite on resistanssi kertaa virta (Ohmin laki).",
+    "**Kaava.** $U=RI$, joten $I=\\dfrac{U}{R}$",
+    "**Muunnokset.** Tulos on ampeereina; $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Sijoitus.** $I=\\dfrac{ {{u}}\\,\\text{V} }{ {{rv}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $RI={{rv}}\\,\\Omega\\cdot{{a}}\\,\\text{mA}\\approx{{u}}\\,\\text{V}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ol-tulo": "Virta saadaan jakamalla jännite resistanssilla, ei kertomalla.",
+  "ol-tulo-m": "Virta saadaan jakamalla jännite resistanssilla, ei kertomalla.",
+  "ol-kaant": "Jakolasku on väärin päin. Jännite jaetaan resistanssilla.",
+  "ol-milli": "Muunna virta ampeereiksi: $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+  "ol-jako": "Jännite on resistanssin ja virran tulo, ei osamäärä.",
+  "ol-ampeeri": "Tulos on ampeereina. Kysyttiin milliampeereja: $1\\,\\text{A}=1000\\,\\text{mA}$."
+ }
+}

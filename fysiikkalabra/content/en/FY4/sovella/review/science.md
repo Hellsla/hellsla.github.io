@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2ef567fe6edbae93
+CONTENT-HASH: 58040b1d8acc938f
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (fy4-s3 d, Principle) — "The velocity of an object changes only when a force acts on it (Newton's first law)" — "only when the net force on it is not zero".
-- solutions.md (fy4-s3 c, Reasonableness) — "It is large but typical for a rear-end collision, and … the body can withstand it" has no basis in the task or a source — "it is large; the force is spread over the whole seat back, and the peak force is larger than the average", without the claims of typicality and tolerance.
-- solutions.md (fy4-s2 c, Formula) — the step opens with the combined equation "as in part b"; one clause "$E_{\text{p}0} + W = E_\text{k}$ with $W = -F_\text{res}s$, the same work as in b" would keep the basic-equation order of part b.
+- solutions.md, s2 a, Substitution: "17.2 · 3.6 km/h = 61.8 km/h" gives 61.9 with the rounded speed; 61.8 comes from the unrounded 17.16 m/s. The answer, 62 km/h, is right.
+- solutions.md, s3 e: the calculated value is called a lower limit; true for this assumption alone, since the next two bullets can lower it. Stands from the previous report.
+- solutions.md, s3 d, Principle: "only when a force acts" would be more exact as "only when the net force is not zero". Stands from the previous report.
+- solutions.md, s3 b: say that the kinetic energy used in crumpling becomes mainly internal energy. Stands from the previous report.
 
 ## Checked
-- Hash 2ef567fe6edbae93 at start and end. Captures: none opened (en judged from the text and the packet).
-- Recomputed in one script: line fits pass through $(0; 2.105)$–$(8; 5.221)$ and $(0; 1.899)$–$(8; 3.856)$, so the read points are on the lines; $\mu_\text{A} = 0.0301$, $\mu_\text{B} = 0.0449$; the accepted slope ranges give $0.028$–$0.032$ and $0.043$–$0.046$, inside the tolerances; $a_0 = 0.449$, $\mu_\text{A0} = 0.0241$, accepted $a_0$ range inside its tolerance.
-- s1: the drag constant $k = 0.00432\,\text{s}^{-2}\text{m}^{-1}$ matches $\tfrac12\rho C_\text{d}A/m$ ($0.5\,\text{m}^2$, $72\,\text{kg}$); air resistance overestimates $\mu_\text{A}$ more (faster run), so the conclusion holds; the angle uncertainty $\pm 0.1^\circ$ gives $0.0017$; the FBD fence agrees with the data.
-- s1 Kaava: $\Sigma F = ma$, $F_\mu = \mu N$, $N = mg\cos\alpha$, then $\mu = (g\sin\alpha - a)/(g\cos\alpha)$; symbolic to the end.
-- s2: $v = 17.16\,\text{m/s} = 61.8\,\text{km/h}$; $F_\text{res} = 29.08\,\text{N}$ (4.8 % of the weight, 57 % of $E_\text{p}$ lost); $13.57\,\text{m/s}$; energy principle written with signed $W = -F_\text{res}s$; the cable force does no work (perpendicular); part d's separation of wheel friction and air resistance is right.
-- s3: $v' = 7.86\,\text{m/s}$ from $W = -\mu mgs$; $v_\text{B} = 13.64\,\text{m/s} = 49.1\,\text{km/h}$; kinetic energy lost $42\,\%$ $= m_\text{A}/(m_\text{A} + m_\text{B})$; $F_\text{avg} = 4455\,\text{N} = 6.7\,mg$; friction impulse at most 11 % of $p_\text{B}$, $v_\text{B} \le 15.2\,\text{m/s}$; directions of the assumptions in e right.
-- Tolerances and rounding: every answer inside its tolerance with the data's figures; "Hyväksytään myös" ranges stay inside.
+- Whole English set read: tasks, criteria, solutions, accepted methods and common mistakes.
+- Change since the last full review (git): the G_x label position and the air-resistance symbol F_v → F_d in the accepted methods of s1. No F_v is left in the English texts of the set.
+- Own script from the task data: all 10 answers inside their tolerances. s1 μ 0.0301 and 0.0449 (least squares), a₀ 0.449 m/s² (fit in v²), μ 0.0241; s2 17.2 m/s, 29.1 N, 13.6 m/s; s3 7.86 m/s, 13.6 m/s, 4455 N; kinetic energy 158 → 91 kJ. Criteria sum to each part, 19 + 14 + 16 = 49.
+- s1 free-body diagram: opened as a drawing, with the label formulas untypeset. Only the G_x label moved, to the tip side of its dashed arrow; G, N, sliding friction up the slope, the components and a keep their directions and starting points. Label clearance on the built page was not checked (visual reviewer).
+- Scope: FY4 only; simulated and made-up data are marked as such.
+- practice.py check OK. Hash the same at the start and the end.

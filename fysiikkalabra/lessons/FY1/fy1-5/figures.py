@@ -88,6 +88,21 @@ def graph():
     return f.svg()
 
 
+def directions():
+    f = Fig("fy15-directions", 360, "Kaavakuva, ei lukuarvoja: kolme suoraa samassa (t, s)-koordinaatistossa lähtee samasta alkupaikasta. "
+            "Nouseva suora kuvaa positiivista nopeutta v > 0, vaakasuora suora nopeutta v = 0 ja laskeva suora negatiivista nopeutta v < 0.")
+    ax = Axes(f, (96, 300), (440, 60), x=(0, 5), y=(0, 20), xticks=[], yticks=[], xlabel=r"t", ylabel=r"s", origin_label=False)
+    ax.line([(0, 10), (5, 16)], COLD, 3)
+    ax.line([(0, 10), (5, 10)], INK, 3)
+    ax.line([(0, 10), (5, 4)], HEAT, 3)
+    ax.point(0, 10, INK)
+    f.tex(ax.X(0) - 12, ax.Y(10), r"s_0", "end")
+    f.tex(ax.X(5) + 12, ax.Y(16), r"v > 0", "start", COLD, w=90)
+    f.tex(ax.X(5) + 12, ax.Y(10), r"v = 0", "start", INK, w=90)
+    f.tex(ax.X(5) + 12, ax.Y(4), r"v < 0", "start", HEAT, w=90)
+    return f.svg()
+
+
 def line_read():
     """A task-only variant of `graph`: one uniform motion as a straight line through the origin, no slope triangle, no
     values written on it; the student reads two grid crossings (scripts/figcat.py variant)."""
@@ -291,11 +306,12 @@ def opt_curve():
                    [(x / 10, 0.4 * (x / 10) ** 2) for x in range(0, 71)])
 
 
-FIGURES = {"hero": hero, "lightning": lightning, "two-friends": two_friends, "motion": motion, "graph": graph, "line-read": line_read,
+FIGURES = {"hero": hero, "lightning": lightning, "two-friends": two_friends, "motion": motion, "graph": graph, "directions": directions, "line-read": line_read,
            "pick-back": pick_back, "pick-away": pick_away, "pick-distance": pick_distance, "pick-vt": pick_vt,
            "opt-offset": opt_offset, "opt-origin": opt_origin, "opt-scatter": opt_scatter, "opt-curve": opt_curve}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "directions": "reveals: the sign of the slope for v > 0, v = 0 and v < 0",
     "lightning": "safe: the situation only, lightning seen across a lake; no numbers",
     "two-friends": "safe: the situation only, two friends leaving the school door; no numbers",
     "motion": "safe: equal spacing at equal times, no distances",

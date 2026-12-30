@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "nimi": "Brewster's angle",
+ "variantit": {
+  "kulma": {
+   "tilanne": {
+    "ilma": "Light travels from air ($n_1={{n1}}$) to the surface of a transparent material ($n_2={{n2}}$).",
+    "neste": "Light travels from a liquid ($n_1={{n1}}$) to the surface of glass ($n_2={{n2}}$)."
+   },
+   "kysymys": "At what angle of incidence is the reflected light completely polarised? Answer in degrees.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $n_1={{n1}}$, $n_2={{n2}}$. Asked: Brewster's angle $\\alpha_\\text{B}$.",
+    "**Principle.** At Brewster's angle the reflected and refracted rays are perpendicular to each other, and the law of refraction gives Brewster's law.",
+    "**Formula.** $\\tan\\alpha_\\text{B}=\\dfrac{n_2}{n_1}$",
+    "**Conversions.** None needed: a refractive index has no unit.",
+    "**Substitution.** $\\alpha_\\text{B}=\\arctan\\dfrac{ {{n2}}}{ {{n1}}}$",
+    "**Answer.** $\\alpha_\\text{B}={{a}}^\\circ$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Because $n_2>n_1$, the angle is over $45^\\circ$."
+   ],
+   "kuva_alt": "A ray comes from above to the surface of a blue material. The incoming ray has dots and double arrows, the reflected ray only dots and the refracted ray mostly double arrows. There is a right angle between the reflected and refracted rays, and the dashed line is the normal."
+  },
+  "kerroin": {
+   "tilanne": {
+    "*": "When light from air ($n_1=1.00$) hits the surface of a material at an angle of incidence of ${{al}}^\\circ$, the reflected light is completely polarised."
+   },
+   "kysymys": "What is the refractive index of the material?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\alpha_\\text{B}={{al}}^\\circ$, $n_1=1.00$. Asked: the refractive index $n_2$.",
+    "**Principle.** At Brewster's angle the reflected and refracted rays are perpendicular to each other, and the law of refraction gives Brewster's law.",
+    "**Formula.** $\\tan\\alpha_\\text{B}=\\dfrac{n_2}{n_1}\\;\\Rightarrow\\; n_2=n_1\\tan\\alpha_\\text{B}$",
+    "**Conversions.** None needed: a refractive index has no unit.",
+    "**Substitution.** $n_2=1.00\\cdot\\tan {{al}}^\\circ$",
+    "**Answer.** $n_2={{a}}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The angle is over $45^\\circ$, so the index of the material is larger than that of air."
+   ],
+   "kuva_alt": "A ray comes from above to the surface of a blue material. The incoming ray has dots and double arrows, the reflected ray only dots and the refracted ray mostly double arrows. There is a right angle between the reflected and refracted rays, and the dashed line is the normal."
+  }
+ },
+ "virheet": {
+  "kulma-kaanteinen": "The ratio is upside down: $\\tan\\alpha_\\text{B}=n_2:n_1$, where $n_2$ is the material the light refracts into.",
+  "kulma-rajakulma": "This is how a critical angle is calculated. Brewster's law uses the tangent.",
+  "kerroin-sin": "Brewster's law has the tangent, not the sine.",
+  "kerroin-kaanteinen": "The ratio is upside down: $n_2=n_1\\tan\\alpha_\\text{B}$."
+ }
+}

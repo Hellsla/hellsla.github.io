@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d3964a37af5430ed
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 1464df504f0e2025
 
-1. Blocking: none
-2. Checked: Box 1 (Card E, USD 4.48 billion): matches the Key idea paragraph that the same evidence can support both sides; answer gives both readings and names reasoning as decisive. Box 2: Q = 3.15 MJ / 2.05 MJ = 1.537, about 1.5, correct; 300 MJ of electricity is on Card G; conclusion 'gain is not electricity' agrees with the paragraph and the guardrails (Q is not electrical gain). Units in LaTeX. Polish (not blocking): the currency amount is plain text, as in the surrounding card text. Hash recomputed at start and end (identical). Rest of the unit not re-judged (covered by the previous report).
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review only (diff against origin/main and against 4d202cbb, and the text around it); the rest of the unit was not judged again.
+- My blocking finding on 1d8fb097b1d630d7 (inquiry.json:140 and :357, "no public programme plans fusion electricity" by 2030) is fixed: the claim is gone from both places.
+- :140 now says that no fusion plant has delivered electricity yet and STEP targets 2040: agrees with cards G and H (unit.md:153, :157).
+- :357 now says about 45 % by 2030 and STEP 2040, "card H": both numbers are on that card. The card adds the condition (1.5 °C, from 2010 levels); a student's answer that cites it may leave it out.
+- ITER's electricity, 110 to 620 MW (unit.md:153): agrees with fy14-inside-iter; iter.org was not opened.

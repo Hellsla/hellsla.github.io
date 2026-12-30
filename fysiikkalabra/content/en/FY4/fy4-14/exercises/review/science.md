@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f1b54f3657d64f1b
+CONTENT-HASH: 17176a4905971031
 
 ## Blocking
 
 ## Polish
-- solutions.md (L2-08, Reasonableness, last paragraph) — "because this skydiver falls in a wider position (a larger cross-sectional area, for example a loose suit)" states as the cause one of several possible ones for invented data, and a loose suit raises the drag constant rather than the cross-section — "the drag constant is larger, $k = mg/v^2 \approx 0.32\,\text{kg/m}$ instead of $0.26\,\text{kg/m}$, for example because of a wider posture or a loose suit".
-- solutions.md (L1-03, Reasonableness) — the estimate changed from $3.5$ to $3.3\,\text{m/s}^2$; $2\,\text{N} : 0.6\,\text{kg} = 3.3$ is right, but "about $2.1\,\text{N}$" would make the check meet the answer $3.52\,\text{m/s}^2$.
+- solutions.md:251 and :315 — the air resistance now ends at the bottom surface, but the lesson's worked example (same situation, canopy opening) still says it "starts from the top surface" because it acts mainly on the parachute. Force, direction, size and equation are the same, so the physics is not wrong, but the student sees two drawings of one case — align the lesson example (text and figure) with the drawing rule; no change here.
+- solutions.md:251 and :315 — "from the bottom surface up" reads as an arrow that starts at the bottom surface; the drawn arrow comes from below and ends there — "from below up to the bottom surface" (the set's other drag diagrams use the same wording).
 
 ## Checked
-- Hash f1b54f3657d64f1b at start and end; answers, tolerances, tasks and ids unchanged; answers.py run: L2-08 still 623.25 N; the added line `vT_model_75` is a comment value only, not an answer.
-- Captures: none opened; judged from the text and the packet's diff.
-- `vT_model_75` recomputed: $\sqrt{75.0 \cdot 9.81 / 0.26} = 53.2\,\text{m/s}$; $k = 0.26\,\text{kg/m}$ belly down agrees with lesson-answers.py (the simulation's model); $mg/48^2 = 0.319\,\text{kg/m}$.
-- Every Kaava step now starts from $\Sigma F = ma$ (with $a = 0$ at terminal or constant speed), writes $\Sigma F$ from the forces with the stated positive direction, then solves; final forms unchanged.
-- L2-03 ball moving up: $\Sigma F = -G - F_\text{v}$ with up positive, $a = -(g + F_\text{v}/m)$ right.
-- L3-02 up and down (positive down): $a_1 = g + F_\text{v}/m$, $a_2 = g - F_\text{v}/m$, $\Delta a = 2F_\text{v}/m = 6.00\,\text{m/s}^2$ right.
-- L2-04 car coasting: $\Sigma F = -F_\text{v} - F_\text{r}$, $a = -0.525\,\text{m/s}^2$ right.
-- L3-05 raindrop b: $v^2 = v_0^2 + 2as$ with $a = g$ justified by $\Sigma F = mg$ without air resistance; $171.55\,\text{m/s}$ unchanged.
-- L1-08: $\Sigma F = G - F_\text{v}$, $-911.4\,\text{N}$, direction up; the student's error explanation kept.
-- exercises.json: only "(example data)" removed from captions and paragraphs reflowed; no value changed. Paragraph splits move no claim.
+- Delta only: the free-body step text and the drag line of the spec in L1-08 and L3-04; no number or equation changed.
+- Both specs rendered with fbdspec.draw and viewed (labels not typeset): the drag arrow comes from below, its tip on the bottom edge (y = 109); G starts at the centre.
+- The two arrows stand side by side, 18 units apart, not on one line.
+- L1-08 recomputed: G = 588.6 N, net force 911.4 N up, the student's wrong sum 2089 N; drawn lengths 178.5 : 70 = 2.55, forces 2.55.
+- L3-04 recomputed: a = -17.5 m/s², drag 2239 N, G = 804.4 N, ratio 2.78, net force 1435 N up; drawn lengths 195 : 70 = 2.79.
+- Two forces only, no third-law pair; the acceleration (up) and the velocity (down) are beside the body in their own colours.
+- The drag is against the velocity and longer than the weight, which agrees with the upward acceleration.
+- All falling-body diagrams of the set now draw the drag the same way.
+- The rendered diagrams are identical in fi, en and fi-easy.
+- Hash the same at the start and the end.

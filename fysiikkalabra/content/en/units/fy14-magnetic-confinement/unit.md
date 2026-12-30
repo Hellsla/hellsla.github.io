@@ -114,7 +114,7 @@ The force is always **perpendicular** both to $\overline{v}$ and to $\overline{B
   <foreignObject x="411" y="188" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px;color:#ffffff">$+$</div></foreignObject>
   <path d="M251.5,66.5 A142,142 0 0 0 166.5,151.5" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M157.5,139.5 L166.5,155.5 L175.5,141.5 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <rect x="6" y="8" width="190" height="88" rx="8" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="6" y="8" width="190" height="88" rx="8" fill="none" stroke="#c9c2b2" stroke-width="2"/>
   <circle cx="28" cy="32" r="9" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.2"/>
   <line x1="22" y1="26" x2="34" y2="38" stroke="#2b8a3e" stroke-width="2.2" stroke-linecap="butt"/>
   <line x1="22" y1="38" x2="34" y2="26" stroke="#2b8a3e" stroke-width="2.2" stroke-linecap="butt"/>
@@ -144,24 +144,25 @@ The radius $r$ is called the **gyroradius**. A stronger field gives a smaller ci
 
 Usually the velocity has a part along the field, $v_{\parallel} = v\cos\theta$, and a part across it, $v_{\perp} = v\sin\theta$. The angle $\theta$ is the **pitch angle**. The field does not affect $v_{\parallel}$, so the particle circles *around* a field line and slides *along* it: its path is a **helix**. The particle is tied to its field line, but it can run freely along it.
 
-In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling and $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. The condition for this is below: $B_0$ is the field in the middle and $B_{\max}$ the field at the ends.
+In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling and $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. (In the figure below, the velocity is drawn turned into the plane of the page, so that both of its parts can be seen.) The condition for turning back is below: $\theta$ is the pitch angle in the middle, where the field is $B_0$, and $B_{\max}$ is the field at the ends.
 
 ```latex
 \sin^2\theta \geq \frac{B_0}{B_{\max}}
 ```
 Particles with smaller pitch angles, inside the **loss cone**, escape through the ends.
 
-<svg data-fig="mirror" viewBox="0 0 600 440" role="img" aria-label="Side view of a magnetic mirror. Green field lines run from left to right; they are spread out in the middle and squeezed together at both ends, where two coils make the field four times stronger. A particle path spirals around the axis, moving to the right, and turns back before the right-hand coil. In the middle, the particle&#x27;s velocity arrow, blue, is split into a part along the field, v parallel, and a part across it, v perpendicular; the angle between the velocity and the field is the pitch angle theta." style="max-width:100%;font-size:24px">
+<svg data-fig="mirror" viewBox="0 0 600 440" role="img" aria-label="Side view of a magnetic mirror. Green field lines run from left to right; they are spread out in the middle and squeezed together at both ends, where two coils make the field four times stronger. A particle path spirals around the axis between two turning points, one before each coil. In the middle, the particle&#x27;s velocity arrow, blue, is split into a part along the field, v parallel, and a part across it, v perpendicular; the angle between the velocity and the field is the pitch angle theta." style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-magnetic-confinement-mirror.webp" x="0" y="-1.2" width="600" height="445" preserveAspectRatio="none"/>
   <foreignObject x="527" y="191.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
   <foreignObject x="33.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_{\max}$</div></foreignObject>
   <foreignObject x="533.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_{\max}$</div></foreignObject>
   <foreignObject x="283.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_0$</div></foreignObject>
   <foreignObject x="327" y="119.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{turns back}$</div></foreignObject>
-  <foreignObject x="310.5" y="317" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
-  <foreignObject x="261" y="345" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$v_{\parallel}$</div></foreignObject>
-  <foreignObject x="211.5" y="296" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$v_{\perp}$</div></foreignObject>
-  <foreignObject x="293" y="278.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta$</div></foreignObject>
+  <foreignObject x="153" y="119.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{turns back}$</span></div></foreignObject>
+  <foreignObject x="356" y="319" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="306.5" y="347" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$v_{\parallel}$</div></foreignObject>
+  <foreignObject x="257" y="298.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$v_{\perp}$</div></foreignObject>
+  <foreignObject x="338.5" y="280.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta$</div></foreignObject>
   <foreignObject x="127.5" y="401.5" width="345" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_{\max} = 4B_0\text{: reflected if } \sin^2\theta \geq B_0 / B_{\max}$</div></foreignObject>
 </svg>
 
@@ -238,7 +239,7 @@ T &= \frac{2 \pi \cdot 3.344 \cdot 10^{-27}\ \text{kg}}{1.602 \cdot 10^{-19}\ \t
 
 ## Common misconception
 
-"The magnetic field pushes the particles towards the centre of the machine." It does not. The force on each particle points to the centre of its own small circle, not to the centre of the plasma. A magnetic field cannot stop motion *along* the field lines at all, and it holds particles *across* the field lines only because they circle around them. That is why the shape of the field lines matters so much: closed (a torus), twisted, and without ends.
+"The magnetic field pushes the particles towards the centre of the machine." For a single particle it does not. The force on each particle points to the centre of its own small circle, not to the centre of the plasma. (A large current in the plasma can give the plasma as a whole a net inward force: this is the *pinch*, met later in the course.) A magnetic field cannot stop motion *along* the field lines at all, and it holds particles *across* the field lines only because they circle around them. That is why the shape of the field lines matters so much: closed (a torus), twisted, and without ends.
 
 A second mistake is to think that the magnetic force speeds the particles up or heats them. It does no work, because it is always perpendicular to the velocity. A plasma is heated in other ways, for example by its own current, by beams of fast atoms or by radio waves.
 

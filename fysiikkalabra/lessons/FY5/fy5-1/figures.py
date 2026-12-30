@@ -63,9 +63,9 @@ def wrench(f, o, L, ang=0, w=20, gid=None):
 
 def door_hinge_view():
     """Ydinajatus: a door seen from above; three equal forces at the handle, near the hinge, and along the door."""
-    f = Fig("fy51-ovi", 330, "Ovi ylhäältä katsottuna. Vasemmalla seinä ja sarana, josta ovi lähtee vaakasuorana lautana oikealle. "
+    f = Fig("fy51-ovi", 390, "Ovi ylhäältä katsottuna. Vasemmalla seinä ja sarana, josta ovi lähtee vaakasuorana lautana oikealle. "
             "Kolme yhtä pitkää punaista voimanuolta: F1 kahvan kohdalla kohtisuoraan ovea vastaan, F2 lähellä saranaa samoin kohtisuoraan "
-            "ja F3 oven päässä oven suuntaisesti kohti saranaa. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kaavakuva, ei mittakaavassa.")
+            "ja F3 oven päässä oven suuntaisesti kohti saranaa. Jokainen voima työntää ovea, ja nuolen kärki koskettaa ovea. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kaavakuva, ei mittakaavassa.")
     f.rect(24, 200, 40, 110, grad(f, "fy51-ovi-wall", RULE_LIGHT, RULE), INK, 2)
     for k in range(5): f.line(26, 214 + k * 20, 62, 204 + k * 20, MUTED, 1.2)
     f.tex(44, 182, r"\text{seinä}", "middle", MUTED)
@@ -76,13 +76,13 @@ def door_hinge_view():
     f.rect(hinge[0], 242, D, 16, grad(f, "fy51-ovi-wood", SAND_LIGHT, SAND), GRAIN, 2.5, rx=2)
     dashed(f, (hinge[0], 250), (hinge[0] + D + 6, 250))               # F3's line of action: it runs through the hinge
     f.circle(hinge[0], hinge[1], 11, IRON, INK, 2.5)
-    f.tex(hinge[0] + 26, 290, r"\text{sarana}", "middle", MUTED)
+    f.tex(hinge[0] - 8, 336, r"\text{sarana}", "middle", MUTED); f.line(hinge[0], 320, hinge[0], 266, MUTED, 1.5)
     f.rect(399, 258, 26, 12, IRON, INK, 2, rx=3)
-    f.tex(412, 290, r"\text{kahva}", "middle", MUTED)
+    f.tex(438, 290, r"\text{kahva}", "start", MUTED)
     L = 92
-    force(f, (412, 242), (412, 242 - L)); f.tex(395, 156, r"\overline{F}_1", "end", FORCE)
-    force(f, (150, 242), (150, 242 - L)); f.tex(167, 156, r"\overline{F}_2", "start", FORCE)
-    force(f, (hinge[0] + D + 6 + L, 250), (hinge[0] + D + 6, 250)); f.tex(hinge[0] + D + 6 + L / 2, 222, r"\overline{F}_3", "middle", FORCE)
+    force(f, (412, 270 + L), (412, 270)); f.tex(395, 346, r"\overline{F}_1", "end", FORCE)      # pushes: the tips touch the door
+    force(f, (150, 258 + L), (150, 258)); f.tex(167, 334, r"\overline{F}_2", "start", FORCE)
+    force(f, (hinge[0] + D + L, 250), (hinge[0] + D, 250)); f.tex(hinge[0] + D + L / 2, 222, r"\overline{F}_3", "middle", FORCE)
     f.tex(300, 30, r"\text{ylhäältä katsottuna}", "middle", MUTED)
     return f.svg()
 
@@ -326,9 +326,39 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "ovi": door_hinge_view, "varsi": varsi, "suunta": suunta, "kulma": kulma, "ruutu": ruutu}
+def ex_mutteri():
+    """Exercise L1-09: the wrench on the nut, the distance d to the grip and the angle alpha between the hand's force and the
+    extension of the handle (the data of the task, symbols only). No arm, no line of action."""
+    f = Fig("fy51-ex-mutteri", 340, "Mutteriavain on mutterin ympärillä, ja sen varsi osoittaa vaakasuoraan oikealle. Käsi vetää vartta "
+            "otekohdasta, jonka etäisyys mutterin keskeltä on d. Voiman F nuoli lähtee otekohdasta vinosti ylös oikealle. Varren "
+            "jatke on piirretty katkoviivalla, ja voiman ja jatkeen välinen kulma on alfa.")
+    o, L, al = (110, 214), 290, 55
+    wrench(f, o, L, 0, 24, "fy51-ex-wr")
+    e = (o[0] + L, o[1])
+    dashed(f, (e[0] + 14, e[1]), (e[0] + 170, e[1]))
+    tip = P(e, al, 150)
+    force(f, e, tip)
+    f.circle(e[0], e[1], 6, INK)
+    f.path(f"M{n(e[0] + 68)},{n(e[1])} A68,68 0 0 0 {n(P(e, al, 68)[0])},{n(P(e, al, 68)[1])}", "none", INK, 2)
+    lp = P(e, al / 2, 92); f.tex(lp[0], lp[1], r"\alpha", "middle")
+    f.tex(tip[0] + 22, tip[1] + 4, r"\overline{F}", "start", FORCE)
+    y = 290
+    for x in (o[0], e[0]):
+        f.line(x, o[1] + 36, x, y + 10, MUTED, 1.5, "5 5")
+    f.line(o[0], y, e[0], y, INK, 2)
+    for x, s in ((o[0], 1), (e[0], -1)):
+        f.path(f"M{n(x)},{y} L{n(x + s * 14)},{y - 6} L{n(x + s * 14)},{y + 6} Z", INK)
+    f.tex((o[0] + e[0]) / 2, y + 26, r"d", "middle")
+    f.tex(o[0], o[1] - 62, r"\text{mutteri}", "middle")
+    f.tex(e[0] - 14, o[1] - 44, r"\text{otekohta}", "end")
+    f.line(e[0] - 40, o[1] - 30, e[0] - 6, o[1] - 7, MUTED, 1.5)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "ovi": door_hinge_view, "varsi": varsi, "suunta": suunta, "kulma": kulma, "ruutu": ruutu, "ex-mutteri": ex_mutteri}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-mutteri": "safe: situation picture of task fy5-1-L1-09 with d, alpha and F as symbols; no arm drawn",
     "hero": "decorative",
     "ovi": "safe: three equal forces on a door seen from above (at the handle, near the hinge, along the door), no moments given",
     "varsi": "reveals: the arm r of a force at 60° to a wrench's handle (a theory figure)",

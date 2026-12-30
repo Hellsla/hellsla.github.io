@@ -13,7 +13,7 @@ Jos kulma kasvaa niin suureksi, ettei mittaus onnistu, käytän vetomenetelmää
 
 *Toistot.* Mittaan kummallakin kengällä viisi kertaa vuorotellen, jotta mahdollinen pinnan muuttuminen vaikuttaa molempiin yhtä paljon. Kirjaan jokaisen lukeman taulukkoon.
 
-Valitsee välineen, jonka resoluutio riittää eron havaitsemiseen, ja mainitsee sen: jousivaa'an asteikkoväli $0{,}2\,\text{N}$ ja keittiövaa'an resoluutio $1\,\text{g}$.
+Valitsee välineen, jonka resoluutio riittää eron havaitsemiseen, ja mainitsee sen: kallistuksessa kaltevuusmittarin resoluutio $0{,}1^\circ$, vedossa jousivaa'an asteikkoväli $0{,}2\,\text{N}$ ja keittiövaa'an resoluutio $1\,\text{g}$.
 
 ### b)
 **Kysytty:** miten lepokitkakerroin lasketaan mittauksista ja miten kenkien ero osoitetaan
@@ -285,7 +285,7 @@ Suhteellinen epävarmuus on $\tfrac{80}{2680} \approx 3\,\%$.
 
 Tiheys yksin ei kuitenkaan todista kivilajia: taulukon arvot ovat tyypillisiä, eivät ehdottomia rajoja, ja monella muullakin kivilajilla on tiheys $2{,}6\text{–}2{,}8\,\text{g/cm}^3$. Varmuuden saa vasta, kun tiheyttä verrataan esimerkiksi kiven väriin, rakeisiin ja kovuuteen.
 
-Suhteellinen epävarmuus $\tfrac{80}{2680} \approx 3\,\%$: alueita voi erottaa vain, jos ne ovat yli $3\,\%$:n päässä toisistaan.
+Suhteellinen epävarmuus $\tfrac{80}{2680} \approx 3\,\%$: tulosvälin yläraja $2760\,\text{kg/m}^3$ jää vain $40\,\text{kg/m}^3$ basaltin alarajan alle, joten yli $120\,\text{kg/m}^3$:n epävarmuus (noin $4{,}5\,\%$) veisi välin myös basaltin alueelle.
 
 ### d)
 **Kysytty:** kumpi mittaus rajoittaa tarkkuutta enemmän ja miten tulosta tarkennetaan
@@ -383,7 +383,7 @@ Oletuksen voi testata piirtämällä $(v^2, s)$-kuvaajan. Jos oletus pitää, pi
   <foreignObject x="97.5" y="80.5" width="308" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k = \tfrac{7{,}2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0{,}12\,\tfrac{\text{s}^2}{\text{m}}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet ovat lähellä origon kautta kulkevaa suoraa, joten vakiohidastuvuuden oletus saa tukea. Suora piirretään origon kautta, koska nollanopeudella jarrutusmatka on nolla. Suoralta luetaan kaukainen piste $(60\,\text{m}^2/\text{s}^2;\ 7{,}2\,\text{m})$, joten kulmakerroin on $k = \tfrac{7{,}2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0{,}12\,\text{s}^2/\text{m}$. Koska $s = \tfrac{1}{2a}\, v^2$, kulmakerroin on $k = \tfrac{1}{2a}$ ja hidastuvuus
+**Mallivastaus:** Pisteet ovat lähellä origon kautta kulkevaa suoraa, joten vakiohidastuvuuden oletus saa tukea. Suora sovitetaan pisteisiin, ja se kulkee origon kautta mittaustarkkuuden rajoissa, kuten malli ennustaa. Suoralta luetaan kaukainen piste $(60\,\text{m}^2/\text{s}^2;\ 7{,}2\,\text{m})$, joten kulmakerroin on $k = \tfrac{7{,}2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0{,}12\,\text{s}^2/\text{m}$. Koska $s = \tfrac{1}{2a}\, v^2$, kulmakerroin on $k = \tfrac{1}{2a}$ ja hidastuvuus
 
 $$
 \begin{aligned}
@@ -435,7 +435,7 @@ kaksi merkitsevää numeroa kuten jarrutusmatkoissa ja kulmakertoimessa.
 **Periaate:** Liukukitkavoima on suoraan verrannollinen tukivoimaan, $F_\mu = \mu N$, joten pisteiden pitäisi olla origon kautta kulkevalla suoralla. Systemaattinen virhe siirtää kaikkia pisteitä samaan suuntaan, satunnainen virhe hajottaa niitä molempiin suuntiin (luku *Mittaaminen ja mittauksen luotettavuus*).
 **Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta. Pisteiden poikkeamat suorasta ovat enintään noin $0{,}1\,\text{N}$, ja poikkeamat ovat välillä ylös ja välillä alas.
 **Mallivastaus:** Systemaattista virhettä ei näy: jos jousivaaka olisi nollattu väärin, suora leikkaisi pystyakselin origon yläpuolella tai alapuolella, ja kaikki pisteet olisivat saman matkan päässä oikeasta paikastaan. Tässä suora kulkee origosta, joten mittaus on vähintään nollakohdan osalta kunnossa. Asteikkovirhe eli väärä jousivaa'an kalibrointi antaisi silti origon kautta kulkevan suoran, joten tämä ei sulje pois kaikkia systemaattisia virheitä. Pisteiden hajonta suoran molemmin puolin on satunnaista vaihtelua, esimerkiksi vaa'an lukeman heilumista vetäessä ja lukemistarkkuutta. Sen suuruus on samaa luokkaa kuin asteikkoväli $0{,}1\,\text{N}$.
-**Järkevyys:** Kun tukivoima on $0\,\text{N}$, kitkavoima on nolla, joten suoran täytyy kulkea origon kautta. Poikkeamat ovat noin $2\,\%$ suurimmasta kitkavoimasta, joten vaihtelu on pientä.
+**Järkevyys:** Kun tukivoima on $0\,\text{N}$, kitkavoima on mallin mukaan nolla. Pisteisiin sovitettu suora kulkee origon kautta, joten aineisto sopii malliin. Poikkeamat ovat noin $2\,\%$ suurimmasta kitkavoimasta, joten vaihtelu on pientä.
 
 ### b)
 **Annettu:** pisteet $(5\,\text{N};\ 1{,}1\,\text{N})$, $(10\,\text{N};\ 2{,}1\,\text{N})$, $(15\,\text{N};\ 3{,}3\,\text{N})$, $(20\,\text{N};\ 4{,}2\,\text{N})$ ja $(25\,\text{N};\ 5{,}4\,\text{N})$
@@ -595,7 +595,7 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
 **Kysytty:** kytkentäkaavio mittauksesta
 **Kuvaaja:** Piirrosmerkit ovat standardin mukaiset: paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa, mittarit ovat ympyröitä ja muuttuvassa vastuksessa on vino nuoli. Ampeerimittari mittaa virtaa, joten se kytketään sarjaan pariston ja muuttuvan vastuksen kanssa. Volttimittari mittaa jännitettä, joten se kytketään rinnalle muuttuvan vastuksen kanssa (luku *Mittaukset virtapiirissä*).
 
-<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis pariston ja muuttuvan vastuksen välissä sarjassa, eikä se ole volttimittarin ja pariston välissä." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis sarjassa pariston ja volttimittarin liitoskohdan välissä." style="max-width:100%;font-size:24px">
   <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <polyline points="380,80 380,270" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <circle cx="380" cy="80" r="6" fill="#1f2933"/>
@@ -621,7 +621,7 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
 ### b)
 **Annettu:** $(I, U)$-taulukko; malli $U = E - R I$; ensimmäinen rivi $(0{,}10\,\text{A};\ 4{,}29\,\text{V})$ ja viimeinen rivi $(0{,}50\,\text{A};\ 3{,}37\,\text{V})$
 **Kysytty:** lähdejännite $E$ ja vastus $R$, joka pienentää jännitettä
-**Periaate:** Malli $U = E - R I$ on suoran yhtälö: kun $U$ esitetään virran $I$ funktiona, kulmakerroin on $-R$ ja suoran arvo virralla nolla on $E$. Kulmakerroin luetaan kahdesta kaukana toisistaan olevasta rivistä (luku *Lähdejännite ja sisäinen resistanssi*).
+**Periaate:** Malli $U = E - R I$ on suoran yhtälö: kun $U$ esitetään virran $I$ funktiona, kulmakerroin on $-R$ ja suoran arvo virralla nolla on $E$. Pisteisiin sovitetaan suora. Se kulkee tässä ensimmäisen ja viimeisen pisteen kautta, joten kulmakerroin luetaan niistä (luku *Lähdejännite ja sisäinen resistanssi*).
 **Kaava:** $R = -\dfrac{\Delta U}{\Delta I}$ ja $E = U + R I$
 **Muunnokset:** Ei tarvita: suureet ovat jo voltteina ja ampeereina.
 **Sijoitus:** $$
@@ -683,7 +683,7 @@ Parannus näkyisi aineistossa. Virralla $0{,}50\,\text{A}$ pariston oma jännite
 ### a)
 **Annettu:** $\alpha_1 = 22^\circ \ldots 72^\circ$ ja $\alpha_2 = 15^\circ \ldots 41^\circ$
 **Kysytty:** taitekerroin $n$
-**Periaate:** Taittumislaki $\sin\alpha_1 = n \sin\alpha_2$ on suoran yhtälö: kun $\sin\alpha_1$ esitetään $\sin\alpha_2$:n funktiona, kulmakerroin on $n$. Kulmakerroin lasketaan kahdesta kaukana toisistaan olevasta rivistä (luku *Valon heijastuminen ja taittuminen*).
+**Periaate:** Taittumislaki $\sin\alpha_1 = n \sin\alpha_2$ on suoran yhtälö: kun $\sin\alpha_1$ esitetään $\sin\alpha_2$:n funktiona, kulmakerroin on $n$. Pisteisiin sovitetaan suora. Sen kulmakerroin on tässä lähes sama kuin ensimmäisen ja viimeisen rivin välillä, joten se lasketaan niistä (luku *Valon heijastuminen ja taittuminen*).
 **Kaava:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{\sin\alpha_{1,6} - \sin\alpha_{1,1}}{\sin\alpha_{2,6} - \sin\alpha_{2,1}}$
 **Muunnokset:** Ei tarvita: kulmat ovat asteina ja laskin käyttää asteita.
 **Sijoitus:** $$

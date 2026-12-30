@@ -1,0 +1,250 @@
+{
+ "v": 1,
+ "id": "fy7-r-vuokuvaaja",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-5"
+ ],
+ "taito": "induktio-kuvaajasta",
+ "siemen": 20261701,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "nouseva",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "dF": {
+     "yksikko": "mV*s",
+     "sn": 2,
+     "alue": [
+      "12",
+      "12"
+     ]
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 2,
+     "alue": [
+      "0.40",
+      "0.40"
+     ]
+    },
+    "dtk": {
+     "yksikko": "s",
+     "sn": 2,
+     "alue": [
+      "0.80",
+      "0.80"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kela",
+     "alue": {
+      "N": [
+       "100",
+       "900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N * dF / dt",
+    "yksikko": "V",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nouseva-N-puuttuu",
+     "kaava": "dF / dt / 1000"
+    },
+    {
+     "id": "nouseva-koko-aika",
+     "kaava": "N * dF / dtk / 1000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-rutiini-vuo.png"
+  },
+  {
+   "id": "laskeva",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "dF": {
+     "yksikko": "mV*s",
+     "sn": 2,
+     "alue": [
+      "12",
+      "12"
+     ]
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 2,
+     "alue": [
+      "0.20",
+      "0.20"
+     ]
+    },
+    "dtk": {
+     "yksikko": "s",
+     "sn": 2,
+     "alue": [
+      "0.80",
+      "0.80"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kela",
+     "alue": {
+      "N": [
+       "100",
+       "900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N * dF / dt",
+    "yksikko": "V",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "laskeva-N-puuttuu",
+     "kaava": "dF / dt / 1000"
+    },
+    {
+     "id": "laskeva-koko-aika",
+     "kaava": "N * dF / dtk / 1000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-rutiini-vuo.png"
+  },
+  {
+   "id": "tasainen",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "kela"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "nolla"
+    },
+    {
+     "id": "suuri"
+    },
+    {
+     "id": "sama"
+    }
+   ],
+   "oikea": "nolla",
+   "kuva": "pics/fy7/fy7-rutiini-vuo.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "nouseva",
+   "syote": {
+    "N": "532",
+    "dF": "12",
+    "dt": "0.40",
+    "dtk": "0.80"
+   },
+   "vastaus": "16"
+  },
+  {
+   "variantti": "nouseva",
+   "syote": {
+    "N": "100",
+    "dF": "12",
+    "dt": "0.40",
+    "dtk": "0.80"
+   },
+   "vastaus": "3.0"
+  },
+  {
+   "variantti": "nouseva",
+   "syote": {
+    "N": "900",
+    "dF": "12",
+    "dt": "0.40",
+    "dtk": "0.80"
+   },
+   "vastaus": "27"
+  },
+  {
+   "variantti": "nouseva",
+   "syote": {
+    "N": "383",
+    "dF": "12",
+    "dt": "0.40",
+    "dtk": "0.80"
+   },
+   "vastaus": "11"
+  },
+  {
+   "variantti": "laskeva",
+   "syote": {
+    "N": "508",
+    "dF": "12",
+    "dt": "0.20",
+    "dtk": "0.80"
+   },
+   "vastaus": "30"
+  },
+  {
+   "variantti": "laskeva",
+   "syote": {
+    "N": "100",
+    "dF": "12",
+    "dt": "0.20",
+    "dtk": "0.80"
+   },
+   "vastaus": "6.0"
+  },
+  {
+   "variantti": "laskeva",
+   "syote": {
+    "N": "900",
+    "dF": "12",
+    "dt": "0.20",
+    "dtk": "0.80"
+   },
+   "vastaus": "54"
+  },
+  {
+   "variantti": "laskeva",
+   "syote": {
+    "N": "242",
+    "dF": "12",
+    "dt": "0.20",
+    "dtk": "0.80"
+   },
+   "vastaus": "15"
+  },
+  {
+   "variantti": "tasainen",
+   "syote": {},
+   "vastaus": "nolla"
+  }
+ ]
+}

@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Kaksi heijastusta
-Luvussa *Valon interferenssi ja diffraktio* nähtiin, että valo on aaltoliikettä. Kaksi valoaaltoa voi vahvistaa tai heikentää toisiaan. Tätä sanotaan interferenssiksi. **Ohut kalvo** on läpinäkyvä kerros, joka on yhtä ohut kuin valon aallonpituus, noin $100$–$1000\,\text{nm}$. Esimerkkejä ovat saippuakuplan seinämä, öljykalvo vedessä ja linssin pinnoite. Kun valo osuu kalvoon, pieni osa heijastuu kalvon yläpinnasta. Toinen pieni osa menee kalvon sisään ja heijastuu alapinnasta. Nämä kaksi heijastunutta aaltoa etenevät samaan suuntaan ja **interferoivat**. Tässä luvussa valo tulee kalvoon aina kohtisuoraan.
+Luvussa *Valon interferenssi ja diffraktio* nähtiin, että valo on aaltoliikettä. Kaksi valoaaltoa voi vahvistaa tai heikentää toisiaan. Tätä sanotaan interferenssiksi. **Ohut kalvo** on läpinäkyvä kerros, jonka paksuus on samaa suuruusluokkaa kuin valon aallonpituus, noin $100$–$1000\,\text{nm}$. Esimerkkejä ovat saippuakuplan seinämä, öljykalvo vedessä ja linssin pinnoite. Kun valo osuu kalvoon, pieni osa heijastuu kalvon yläpinnasta. Toinen pieni osa menee kalvon sisään ja heijastuu alapinnasta. Nämä kaksi heijastunutta aaltoa etenevät samaan suuntaan ja **interferoivat**. Tässä luvussa valo tulee kalvoon aina kohtisuoraan.
 
 <svg data-fig="reflections" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva, ei mittakaavassa: saippuakalvo poikkileikkauksena, ilmaa molemmin puolin. Kalvon paksuus d on kuvassa suurennettu. Säteet on piirretty vinoon, jotta ne erottuvat. Luvussa valo tulee kuitenkin kohtisuoraan. Ylhäältä tuleva säde heijastuu osittain kalvon yläpinnasta. Tämä on säde 1. Siinä heijastunut aalto saa puolen aallonpituuden siirtymän, koska valo heijastuu aineeseen, jolla on suurempi taitekerroin. Osa valosta menee kalvoon ja heijastuu alapinnasta ilmaa vasten. Siinä ei ole siirtymää. Heijastunut valo palaa yläpinnan läpi ilmaan. Tämä on säde 2. Säde 2 kulkee kalvossa lisämatkan, joka on kaksi kertaa kalvon paksuus. Heikko osa valosta jatkaa alapinnan läpi alas." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-14-reflections.webp" x="-1.3" y="0" width="603" height="370.6" preserveAspectRatio="none"/>
@@ -23,7 +23,7 @@ Luvussa *Valon interferenssi ja diffraktio* nähtiin, että valo on aaltoliikett
   <foreignObject x="435" y="285.5" width="149" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{ilma},\ n = 1{,}00$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/soap-bubble-reflection.webp" alt="Saippuakupla ilmassa. Kuplassa näkyy heijastunut kuva puista ja taivaasta."><figcaption>Saippuakupla heijastaa ympäristöä. Kuplan reunoilla on värejä. Valo heijastuu kalvon ulkopinnasta ja sisäpinnasta. Heijastuneet aallot interferoivat.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/soap-bubble-reflection.webp" alt="Saippuakupla ilmassa. Kuplassa näkyy ylösalaisin heijastunut kuva puista ja taivaasta. Reunoilla on violetteja ja sinisiä värejä."><figcaption>Saippuakupla heijastaa ympäristöä kuin kupera peili. Kuplan reunoilla on värejä. Valo heijastuu kalvon ulkopinnasta ja sisäpinnasta. Heijastuneet aallot interferoivat.</figcaption></figure>
 
 ### Matkaero kalvossa
 Alapinnasta heijastunut aalto 2 kulkee kalvon läpi alas ja takaisin ylös. Se kulkee siksi lisämatkan $2d$, kun $d$ on kalvon paksuus. Kalvossa valo etenee hitaammin, nopeudella $c : n$. Valon taajuus ei kuitenkaan muutu. Siksi aallonpituus on kalvossa $n$ kertaa lyhyempi kuin ilmassa. Esimerkiksi saippuakalvossa ($n = 1{,}33$) aallonpituus $550\,\text{nm}$ lyhenee arvoon $413{,}5\,\text{nm}$, koska $550\,\text{nm} : 1{,}33 = 413{,}5\,\text{nm}$. Lisämatkaan $2d$ mahtuu siksi yhtä monta aallonpituutta kuin ilmassa matkaan $2nd$. Alapinnasta heijastunut säde kulkee siis kalvossa geometrisesti ylimääräisen matkan $2d$. Valo etenee kalvossa hitaammin kuin ilmassa. Siksi vastaava **optinen matkaero** on $2nd$. Sitä verrataan aallonpituuteen ilmassa.
@@ -220,7 +220,7 @@ Paksussa kalvossa, kuten ikkunalasissa, värejä ei näy. Jo $5\,\mu\text{m}$:n 
   <foreignObject x="40" y="19.5" width="249" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{saippuakalvo},\ n = 1{,}33$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/soap-bubble-colours.webp" alt="Saippuakalvo läheltä. Siinä on oransseja, sinisiä ja violetteja pyörteitä."><figcaption>Saippuakalvon värit. Kalvo on eri kohdista eri paksu. Siksi eri kohdissa vahvistuu eri väri.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/soap-bubble-colours.webp" alt="Saippuakalvo läheltä. Siinä on oransseja, sinisiä ja violetteja pyörteitä."><figcaption>Saippuakalvon interferenssivärejä. Kalvo on eri kohdista eri paksu. Jokaisessa kohdassa vahvistuu se väri, jolle kahden heijastuksen matkaero sopii.</figcaption></figure>
 
 ```pysahdy
 Miksi ikkunalasissa ei näy värejä, vaikka sekin heijastaa valoa kahdesta pinnasta?

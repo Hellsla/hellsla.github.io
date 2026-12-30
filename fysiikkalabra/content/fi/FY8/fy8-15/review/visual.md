@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+CONTENT-HASH: b68d03f31daa4a66
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
+- [Minor] lesson.md, gravity bullet — "gravitonia ei ole havaittu (hypoteettinen)" says the same twice — drop "(hypoteettinen)".
+- [Minor] lesson.md, hadrons — "sisällä on lisäksi" lacks its referent — "niiden sisällä on lisäksi".
 
 ## Checked
-batch delta review: the changed box opened in capture fy8-15-theory-1280-2.png (closed state: question text, inline $u\bar{d}$, $uud$, $ud$, $\tfrac{2}{3}e$ render cleanly, "Vastaus" folded, layout intact next to the figure above). The new answer text (hadroneja, mesoni ja baryoni, $e$:n monikertana) read in source: natural Finnish, maths inline, case ending after maths correct. Opened answer not in a capture.
+- batch delta review: figs 1–7 at 390, fig-row-1280, theory-1280-1..3 (Q formula block judged from the diff: no KaTeX errors on the built page).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

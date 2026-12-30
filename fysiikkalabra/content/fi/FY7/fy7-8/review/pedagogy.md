@@ -1,15 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 481fdfaaae3ca241
+CONTENT-HASH: b9dcc351edbe2fcc
 
 ## Blocking
-(none)
 
 ## Polish
-1. lesson.md "Todellinen kantaverkko on kolmivaiheinen" — sqrt(3)UIcosφ, pätöteho and tehokerroin are extension beyond the slot and not defined for a first-time reader — keep it short or mark it as syventävä.
-2. inquiry.json siirto mistakes (value 2.4) — "johdon jännitehäviö volteissa jaettuna tuhannella" is a roundabout repair — say "R I = 2400 V; tulos 2,4 on sen kilovoltteina, ei teho".
+- content/fi/FY7/fy7-8/inquiry.json (ennuste-dc, ennuste-jannite order) — the prediction that Koe 1 tests waits in the closed "Lisää ennusteita" box, so it is easy to miss — put ennuste-jannite first.
+- content/fi/FY7/fy7-8/inquiry.json (ennuste-jannite, correct choice) — only the correct option has no reason, which gives it away — "Se pienenee neljäsosaan, koska häviöteho riippuu virran neliöstä."
+- content/fi/FY7/fy7-8/inquiry.json (tarkistus-2 title) — renders as "Laskutehtävä: Laske: valaisinmuuntaja" — title "2. Valaisinmuuntaja".
+- content/fi/FY7/fy7-8/inquiry.json (simulaatio; muuntaja view) — no activity uses the new Muuntaja view, so students may never open it — add one optional sentence-length task (change N2, then the load R; observe which of U2, I2, I1 change).
+- content/fi/FY7/fy7-8/lesson.md (Esimerkki, Yksikkömuunnokset) — the second sentence repeats the first — "Ei tarvita: kummankin jännitteen yksikkö on kilovoltti, joten yksiköt supistuvat jännitteiden suhteessa."
 
 ## Checked
-- Finnish read line by line (hook, options, feedback, hints, criteria, exit ticket): grammar, case endings after number+unit and glossary terms (muuntaja, muuntosuhde, suurjännite, siirtohäviö) correct.
-- Sim redraw (sim.js diff, all 8 before/after captures at 390 and 1280 px): only graphics changed; the loss share is still shown by the redder line, the number of heat waves, the window glow and the labelled green/orange bars, so colour is never alone; the "ei onnistu" state reads clearly (P_h > P).
-- Learning path: hook, retrieval, two predictions (the DC one is revealed by theory, the voltage one by koe-1 min 3; the experiment can refute the wrong options), locked P and l, conclusion; theory, staged 7-step example, error-spotting, transfer with 3 hints and mistake feedback, 3 checks, exit ticket; goals of the slot met, one lesson of work.
-- Option feedback repairs the U^2/R and "transformer adds power" misconceptions rather than restating the answer; no answer disclosed before commitment.
+- Opening question (why 400 kV, how voltage is changed) is answered; goals match the slot.
+- Both predictions precede evidence; Koe 1 varies only U and can refute Ennuste 2.
+- Ennuste 1 (DC) is resolved by theory with per-option feedback; the simulation has no DC case.
+- Conclusion explain and check criteria are observable; distractors are real misconceptions.
+- Transfer task: hints progress, common-mistake feedback repairs, solution complete.
+- Worked example staged and followable; exit ticket tests ratio and I squared.
+- Figures sit beside their paragraphs and are legible at 390 and 1280 px.
+- Siirtolinja view and Muuntaja view are understandable at 390 px.
+- Workload fits one lesson; secondary activities are optional.

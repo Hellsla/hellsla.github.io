@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1d4695db40bc2abe
+CONTENT-HASH: d44dfb0480f17a0b
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim at 390 px — the sheet $y_1+y_2$ label and the pale plot band are faint against the white panel; optional slightly stronger band tint.
+- [Minor] inquiry.json sim `calc` — ”amplitudi voi olla eri kohdissa $x$ ja $-x$” can read as ”in different places” — ”amplitudi voi olla kohdissa $x$ ja $-x$ erisuuri, vaikka $\Delta s$ on sama.”
 
 ## Checked
-- Delta only (sim.js graphics: tank rim shading, rimmed paths, shaded sources and P, signal panel shadow, plot-area band, rimmed curves).
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-12-ennen-jalkeen.png: all four states at 360, 390 and 1280 px, before and after.
-- fy5-12-sim-390 and fy5-12-sim-1280: labels, readout, controls, no clipping; paths S1-P and S2-P read on both dark and light water; curves and dots distinct; labels still LaTeX; colours unchanged.
+- batch delta review: fig-1–5, fig-row, sim-390, example-390-1/2 (Järkevyys), open-ennusta-1280-1; feedback and task texts read from diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,13 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 7d416a5888fda94e
+CONTENT-HASH: 8a05cdfa8e26268e
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json:153 (L1-10) — the feedback compares 6,7 with 3, the solution (solutions.md:401) with √10 ≈ 3,2. Same result; use one limit.
+- exercises.json:39 and 340 (L1-05, L2-09) — 'jään lämpötila' covers also the part after 220 kJ, where the substance is water; the figure's description was already corrected to 'lämpötila'.
 
 ## Checked
-- Diff (solutions.md, fy3-7-L1-10 Järkevyys): $c$ is now given with its unit, $c = 4{,}19\,\text{kJ/(kg}\cdot\text{K)}$, and $m = 2{,}0\,\text{kg}$ is given separately. This fixes the old $4{,}19\,\text{kJ/K}\cdot2{,}0$ unit slip.
-- Recomputed: $cm = 8{,}38\,\text{kJ/K} \approx 8{,}4\,\text{kJ/K}$ and $\Delta T = Q/(cm) = 666\,\text{kJ}/8{,}38\,\text{kJ/K} = 79{,}5\,\text{K} \approx 80\,\text{K}$.
-- The new closing sentence says melting takes as much energy as warming the same water by about $80\,\text{K}$. It agrees with the lesson's Yleinen virhekäsitys (0 → 80 °C) and with the numbers above.
-- The mass range sentence did not change ($5{,}0\cdot10^{5}\ldots1{,}0\cdot10^{6}\,\text{J}$, the same decade).
-- The hash was the same at the start and the end.
+- Full review of the set (exercises.json, solutions.md, answers.py, figure code).
+- All 21 numeric answers recomputed from the task texts, among them 278,9 kJ, 938,3 kJ, 333,6 kJ/kg, 14,35 K, 2083 J/(kg·K), 9,68 °C, 27,0 K, 2,264 MJ/kg, 19,9 kJ, 23,5 g; all inside tolerance.
+- L2-05 and L3-04: plateau ends extrapolated from the slopes (18 and 157 s; 3,2 and 30,9 min) agree with the tables.
+- L3-03: subtracting the two runs removes the equal loss power; single runs give 2,45 and 2,67 MJ/kg, too large, for the stated reason.
+- Ordering task: 84, 167, 201 and 226 kJ.
+- Melting energy is explained by the interaction energy between particles, constant temperature by constant pressure and a pure substance; no broken chemical bonds.
+- Multiple choice: one correct option each; the wrong values in L1-10 follow from the named errors.
+- L1-10: 333 (MAFY) against 334 kJ/kg is now explained; 6,7 · 10⁵ J gives 10⁶ J under either limit.
+- Melting-curve figure: points (0; −16), (20; 0), (220; 0) and the gentler water slope are right for 0,60 kg.
+- Hash the same at the start and the end.

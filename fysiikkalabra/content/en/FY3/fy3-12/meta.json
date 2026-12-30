@@ -19,5 +19,12 @@
     "U-value"
   ],
   "sim": false,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampo": "Heat is energy moving from hotter to colder because of a temperature difference.",
+    "card:fy3-lampoliike": "Temperature describes how vigorous the thermal motion of particles is.",
+    "card:fy3-kelvinasteikko": "A temperature difference is the same in kelvins and in degrees Celsius.",
+    "card:fy2-teho": "With constant power the transferred energy is $E = P\\,t$.",
+    "card:fy2-kilowattitunti": "$1\\,\\text{kWh}$ is the energy that $1\\,\\text{kW}$ transfers in one hour."
+  }
 }

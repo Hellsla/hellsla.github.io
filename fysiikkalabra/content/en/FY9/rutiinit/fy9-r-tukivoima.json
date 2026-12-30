@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Normal force when accelerating",
+ "variantit": {
+  "tv-ylos": {
+   "tilanne": {
+    "hissi": "A box with a mass of ${{m}}\\,\\text{kg}$ is in a lift. The lift accelerates upwards at ${{k}}\\,\\text{m/s}^{2}$.",
+    "nostin": "A box with a mass of ${{m}}\\,\\text{kg}$ is on a lifting platform. The platform accelerates upwards at ${{k}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the normal force on the box.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $a={{k}}\\,\\text{m/s}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the normal force $N$.",
+    "**Principle.** By Newton's second law the net force $N-G$ equals $ma$ upwards.",
+    "**Formula.** $N-G=ma\\;\\Rightarrow\\;N=m(g+a)$",
+    "**Conversions.** No conversions are needed.",
+    "**Substitution.** $N={{m}}\\,\\text{kg}\\cdot({{g}}+{{k}})\\,\\text{m/s}^{2}$",
+    "**Answer.** $N={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The normal force is larger than the weight, because the acceleration is upwards."
+   ],
+   "kuva_alt": "A box on the floor of a lift: the normal force N up, the weight G down and the lift's acceleration a upwards."
+  },
+  "tv-alas": {
+   "tilanne": {
+    "hissi": "A box with a mass of ${{m}}\\,\\text{kg}$ is in a lift. The lift accelerates downwards at ${{k}}\\,\\text{m/s}^{2}$.",
+    "nostin": "A box with a mass of ${{m}}\\,\\text{kg}$ is on a lifting platform. The platform accelerates downwards at ${{k}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the normal force on the box.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $a={{k}}\\,\\text{m/s}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the normal force $N$.",
+    "**Principle.** By Newton's second law the net force $G-N$ equals $ma$ downwards.",
+    "**Formula.** $G-N=ma\\;\\Rightarrow\\;N=m(g-a)$",
+    "**Conversions.** No conversions are needed.",
+    "**Substitution.** $N={{m}}\\,\\text{kg}\\cdot({{g}}-{{k}})\\,\\text{m/s}^{2}$",
+    "**Answer.** $N={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The normal force is smaller than the weight, because the acceleration is downwards."
+   ],
+   "kuva_alt": "A box on the floor of a lift: the normal force N up, the weight G down and the lift's acceleration a downwards."
+  },
+  "tv-k": {
+   "tilanne": {
+    "hissi": "The box in a lift has a mass of ${{m}}\\,\\text{kg}$. The normal force on it is ${{N}}\\,\\text{N}$.",
+    "nostin": "The box on a lifting platform has a mass of ${{m}}\\,\\text{kg}$. The normal force on it is ${{N}}\\,\\text{N}$."
+   },
+   "kysymys": "Calculate the magnitude of the acceleration.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}\\,\\text{N}$, $m={{m}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the acceleration $a$.",
+    "**Principle.** The normal force is larger than the weight, so the acceleration is upwards and $N-G=ma$.",
+    "**Formula.** $N-mg=ma\\;\\Rightarrow\\;a=\\dfrac{N}{m}-g$",
+    "**Conversions.** No conversions are needed.",
+    "**Substitution.** $a=\\dfrac{ {{N}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }-{{g}}\\,\\text{m/s}^{2}$",
+    "**Answer.** $a={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The accelerations of lifts are small compared with $g$."
+   ],
+   "kuva_alt": "A box on the floor of a lift: the normal force N up, the weight G down and the lift's acceleration a upwards."
+  }
+ },
+ "virheet": {
+  "tv-ylos-ei-kiihtyvyytta": "You calculated the weight. In an accelerating lift the normal force is not equal to the weight: $N=m(g+a)$.",
+  "tv-ylos-merkki": "When accelerating upwards the normal force grows, so the acceleration is added: $N=m(g+a)$.",
+  "tv-alas-ei-kiihtyvyytta": "You calculated the weight. In a lift accelerating downwards the normal force is smaller than the weight: $N=m(g-a)$.",
+  "tv-alas-merkki": "When accelerating downwards the normal force decreases, so the acceleration is subtracted: $N=m(g-a)$.",
+  "tv-k-ei-g": "You forgot the weight. Subtract $g$: $a=N/m-g$.",
+  "tv-k-summa": "You added $g$. It is subtracted, because the weight acts downwards."
+ }
+}

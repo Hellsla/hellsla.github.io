@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: faeffbb420f09ff3
+CONTENT-HASH: 594b44c5fafcd719
 
 ## Blocking
 
 ## Polish
-- lesson.md "A changing force" — "greatest magnitude … always larger than the average force" holds for any non-constant force (C); "larger than or equal to" would be exact.
-- assets/sims/fy4/fy4-9/sim.js scene() — velocity (34 px per m/s) and momentum (22 px per kg·m/s) arrows use different scales; correct, but their lengths are not comparable, and the howto could say so.
+- lesson.md, Worked example, "Formula solved" — $F_\text{avg}$ is defined in "A changing force" as a magnitude, $|\Delta p|/\Delta t$, but here it is the signed component $m(v - v_0)/\Delta t$ ("The force is positive"). The number is right in both readings — write $F_{\text{avg},x}$ here, as the formula section does for the signed component.
 
 ## Checked
-- Full packet read: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, model.js, sim.js; the sim.js diff against origin/main changes only the drawing; the model calls and simState keys are unchanged.
-- One script runs model.js in node beside my own formulas: exp-1 Δt 0.0393/0.0785/0.157 s, F_max 80.0/40.0/20.0 N, I −2.00 N·s; exp-2 I −2.00/−4.00, v −2.00, Δp = I; exp-3 I −1/−2/−4, F_max 28.3/40.0/56.6 N. These match every feedback and the model answer.
-- Half-sine pulse: impulse (2/π)F_max·T = m v1; v(τ) and c(τ) are its integrals; mean force 0.64 F_max as stated.
-- Limits: longest contact 0.444 s < 0.5 s axis; F_max ≤ 113 N fits the scale; compression 0.283 m and crush 0.222 m < 0.32 m bumper.
-- New drawing: the arrows use the signed v_x, p_x and F_x (they turn left after a rebound, and the force arrow appears only when F_x < 0); wheels roll without slipping; the bumper plate sits at XB + compression; the mass options show 0.50/1.0/2.0 kg with a decimal point and map to 0.5/1/2.
-- Figures recomputed: liikemaara drawn to scale (9.0, 9.0, −4.5); pysaytys −80/−20 N, 0.0394/0.157 s; keskivoima rectangle height 0.636 of the peak.
-- Worked example 3.48 kg·m/s, 870 N, weight 0.569 N (1/1500), sign-error value 145 N.
-- Retrieval 6.0 m/s (20, 360); find-the-error −4.0; transfer 80 N (4.0, 0.2, 800; 400 N, 8 kg); check-2 12 m/s (24, 5.4, 12 000; 43 km/h, 450 N); check-1 ±120.
-- Each choice item has exactly one correct option and right distractor feedback; each experiment varies only its own parameter, and simState gives every key it measures.
-- Opening answer, check-3 and the exit ticket agree: the net-force impulse is the same in both landings, and the surface force equals the net force plus the weight.
+- The packet was older than the lesson (packet hash 6393e2ffaf305f36). The physics-relevant difference is one sentence in the simulation's `model` text (kinetic energy into permanent deformation and internal energy); the current sentence was judged and is correct.
+- Every number in lesson.md and inquiry.json recomputed with own formulas: 870 N, 145 N, 1500 times, 6.0 m/s, −4.0 kg·m/s, 80 N, 400 N, 12 m/s, 450 N, 120 kg·m/s all agree.
+- model.js run in node for the settings of experiments 1–3 against $\tfrac{\pi}{2}\sqrt{m/k}$, $v_0\sqrt{km}$ and $\Delta p$: $\Delta t$, $F_\text{max}$, $I$ and $v$ agree; tests/models/fy4-9.test.js passes (652 checks).
+- Experiments: one varied parameter each, the others locked; the measured keys exist in simState; predictions are revealed after the right experiment.
+- Predictions, retrieval, error-spotting and checks: exactly one correct option each; distractor feedback is right.
+- Impulse principle: net force named, constant force stated for $F\,\Delta t$, signed area for a changing force.
+- Opening answer and check-3: net force and surface force kept apart (weight); equal impact velocity stated as the assumption in check-3.
+- Figures to scale: velocity and momentum arrows, bumper curves (0.039 s, 0.157 s, −80 N, −20 N), average-force rectangle 0.636 of the peak ($2/\pi$), rebound arrows, kick triangle.
+- Simulation limits said: no friction, bumper force is the net force, sine pulse, average $0.64\,F_\text{max}$.
+- Scope: one-dimensional momentum and impulse only; exit ticket agrees with the theory.

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7b61c71e80ac95f1
+CONTENT-HASH: a71d048e2d916a0b
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md several Kaava — the 'Σ F = ma ja a = 0, joten ...' opening is repeated verbatim in about six solutions and 'Lisäksi' starts three Kaava; acceptable, optional variation.
+- [Minor] 10-14 — Vastaus says 0,11 N, but Järkevyys uses 0,106 N — write "noin 0,11 N" there.
+- [Minor] 10-17 Periaate — "Pisteet 6,0 s ja 10,0 s" names points by times only — "Hetket 6,0 s ja 10,0 s ovat yhtä kaukana hetkestä 8,0 s, toinen sitä ennen ja toinen sen jälkeen."
 
 ## Checked
-- Opened fy4-14-open-exercises-L2-1280-6 (end of a car-braking solution with Vastaus, Järkevyys, then task 9-14 with table: layout intact, no clipping).
-- Read all 16 changed lines: Σ F = ma, G = mg, F_v and signs shown before the combined form in each.
-- Delta only (Kaava lines of solutions.md rewritten as basic equation, derived formula, symbolic simplification; numbers, answers and ids untouched). Hash rechecked at the end, unchanged.
+- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
+- 390 px: 10-4, 10-5, 10-8, 10-10, 10-12 to 10-14, 10-16 to 10-21. 1280 px: 10-21.
+- Air-resistance arrows match the new wording (from the top surface); velocity arrows are present in the two-case diagrams; rounded answers agree in the Vastaus boxes.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

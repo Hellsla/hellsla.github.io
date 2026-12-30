@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Average velocity",
+ "variantit": {
+  "kv-ms": {
+   "tilanne": {
+    "keskusta": "A tram travels in the city centre from one stop to the next. The distance between the stops is ${{dx}}\\,\\text{m}$ and the trip takes ${{dt}}\\,\\text{s}$.",
+    "kampus": "A tram travels past a university campus from one stop to the next. The distance between the stops is ${{dx}}\\,\\text{m}$ and the trip takes ${{dt}}\\,\\text{s}$.",
+    "esikaupunki": "A tram travels in a suburb from one stop to the next. The distance between the stops is ${{dx}}\\,\\text{m}$ and the trip takes ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the average velocity of the tram in $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta x={{dx}}\\,\\text{m}$, $\\Delta t={{dt}}\\,\\text{s}$. Asked: the average velocity $v_\\text{k}$ in $\\text{m/s}$.",
+    "**Principle.** Average velocity is the displacement divided by the time taken. The tram moves in one direction all the time.",
+    "**Formula.** $v_\\text{k}=\\dfrac{\\Delta x}{\\Delta t}$",
+    "**Conversions.** Not needed: the distance is in metres and the time in seconds.",
+    "**Substitution.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}$",
+    "**Answer.** $v_\\text{k}={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{m/s}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. In city traffic the average speed of a tram stays below $10\\,\\text{m/s}$."
+   ],
+   "kuva_alt": "A tram travels along a city street between two stops."
+  },
+  "kv-kmh": {
+   "tilanne": {
+    "keskusta": "A tram travels in the city centre from one stop to the next. The distance between the stops is ${{dx}}\\,\\text{m}$ and the trip takes ${{dt}}\\,\\text{s}$.",
+    "kampus": "A tram travels past a university campus from one stop to the next. The distance between the stops is ${{dx}}\\,\\text{m}$ and the trip takes ${{dt}}\\,\\text{s}$.",
+    "esikaupunki": "A tram travels in a suburb from one stop to the next. The distance between the stops is ${{dx}}\\,\\text{m}$ and the trip takes ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the average velocity of the tram in $\\text{km/h}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta x={{dx}}\\,\\text{m}$, $\\Delta t={{dt}}\\,\\text{s}$. Asked: the average velocity $v_\\text{k}$ in $\\text{km/h}$.",
+    "**Principle.** Average velocity is the displacement divided by the time taken. The tram moves in one direction all the time.",
+    "**Formula.** $v_\\text{k}=\\dfrac{\\Delta x}{\\Delta t}$",
+    "**Conversions.** The quotient is in $\\text{m/s}$, and $1\\,\\text{m/s}=3.6\\,\\text{km/h}$.",
+    "**Substitution.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}\\cdot\\dfrac{3.6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
+    "**Answer.** $v_\\text{k}={{a}}\\,\\text{km/h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{km/h} }{3.6}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. In a city the average speed of a tram usually stays below $35\\,\\text{km/h}$."
+   ],
+   "kuva_alt": "A tram travels along a city street between two stops."
+  },
+  "kv-km-min": {
+   "tilanne": {
+    "juoksija": "A runner covers ${{dx}}\\,\\text{km}$ along a straight road in ${{dt}}\\,\\text{min}$.",
+    "pyoraily": "A cyclist rides ${{dx}}\\,\\text{km}$ along a straight cycle path in ${{dt}}\\,\\text{min}$.",
+    "bussi": "A bus drives ${{dx}}\\,\\text{km}$ along a straight road in ${{dt}}\\,\\text{min}$."
+   },
+   "kysymys": "Calculate the average velocity in $\\text{km/h}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta x={{dx}}\\,\\text{km}$, $\\Delta t={{dt}}\\,\\text{min}$. Asked: the average velocity $v_\\text{k}$ in $\\text{km/h}$.",
+    "**Principle.** Average velocity is the displacement divided by the time taken. The motion is in one direction all the time.",
+    "**Formula.** $v_\\text{k}=\\dfrac{\\Delta x}{\\Delta t}$",
+    "**Conversions.** The time is in minutes and the answer is wanted in $\\text{km/h}$: $1\\,\\text{h}=60\\,\\text{min}$.",
+    "**Substitution.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{km}}{{{dt}}\\,\\text{min}}\\cdot\\dfrac{60\\,\\text{min}}{1\\,\\text{h}}$",
+    "**Answer.** $v_\\text{k}={{a}}\\,\\text{km/h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the time in hours is $\\dfrac{ {{dt}} }{60}\\,\\text{h}$, and $v_\\text{k}\\,\\Delta t\\approx{{dx}}\\,\\text{km}$."
+   ]
+  }
+ },
+ "virheet": {
+  "kv-ms-kaanteinen": "The division is the wrong way round. Average velocity is displacement divided by time, not time divided by displacement.",
+  "kv-ms-kertolasku": "Do not multiply the displacement by the time. Average velocity is displacement divided by time.",
+  "kv-kmh-ei-kmh": "The result is still in $\\text{m/s}$. The asked unit is $\\text{km/h}$: $1\\,\\text{m/s}=3.6\\,\\text{km/h}$.",
+  "kv-kmh-jako36": "The conversion factor is the wrong way round. Going from $\\text{m/s}$ to $\\text{km/h}$, the number is multiplied by $3.6$.",
+  "kv-km-min-ei-h": "The time is still in minutes. For an answer in $\\text{km/h}$ the time must be in hours: $1\\,\\text{h}=60\\,\\text{min}$.",
+  "kv-km-min-kerto-h": "Do not multiply the displacement by the time. Average velocity is displacement divided by time."
+ }
+}

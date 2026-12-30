@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "nimi": "Pituuden lämpölaajeneminen",
+ "variantit": {
+  "pidentyma": {
+   "tilanne": {
+    "teras": "Teräskiskon pituus on talvella $l_0={{l}}\\,\\text{m}$. Lämpötila on silloin $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "alumiini": "Alumiiniprofiilin pituus on talvella $l_0={{l}}\\,\\text{m}$. Lämpötila on silloin $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "kupari": "Kupariputken pituus on talvella $l_0={{l}}\\,\\text{m}$. Lämpötila on silloin $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "Kuinka paljon pidempi se on kesällä? Anna vastaus millimetreinä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään $\\Delta l$. Annettu: lämpötilan muutos $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$, kerroin $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja pituus $l_0={{l}}\\,\\text{m}$.",
+    "**Periaate.** Kun lämpötila nousee, pituus kasvaa.",
+    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$.",
+    "**Muunnokset.** Talvella on pakkasta. Lopuksi tulos on millimetreinä. Lämpötila muuttuu: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",
+    "**Sijoitus.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$",
+    "**Vastaus.** $\\Delta l\\approx {{a}}\\,\\text{mm}$ (kaksi merkitsevää numeroa).",
+    "**Tarkistus.** Siksi rakenteissa on liikuntasaumoja."
+   ]
+  }
+ },
+ "virheet": {
+  "miinus": "Talvella on pakkasta. Muutos on loppulämpötila miinus alkulämpötila. Siksi pakkasasteiden luku lisätään.",
+  "vain-kesa": "Laske muutos talven lämpötilasta."
+ }
+}

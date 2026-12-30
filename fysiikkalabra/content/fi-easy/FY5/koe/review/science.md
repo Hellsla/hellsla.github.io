@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 6205727bd15bf943
+CONTENT-HASH: 28736f5134816233
 
 ## Blocking
 None.
 
 ## Polish
-None. Both polish items of the previous report are fixed.
+- `tasks.json: fy5-k6 e` — the solution and a criterion speak of a round post ("kapea, pyöreä pylväs"), but the task gives only its width, 0,30 m — add "pyöreä" to the task.
+- `tasks.json: fy5-k4 b` — the criteria graph_fit and "Piirsin suoran niin, että se kulkee pisteiden joukon keskeltä" reward nearly the same thing — optional.
+- `solutions.md: fy5-k4 c` — the principle uses L in T² = (4π²/g)L and then the slope of the (l, T²) graph; that L − l is constant is justified only in d — one clause.
 
 ## Checked
-- Delta review from hash 829b3e4227dd843e. Undoing exactly the two edits in memory gives that hash again, so nothing else in the hashed files (tasks.json, solutions.md, answers.py, figures.py) has changed.
-- fy5-k2 c, criterion 1: "Varsi on voiman etäisyys kiertopisteestä, mitattuna kohtisuoraan voiman suuntaa vastaan" is the correct definition of the lever arm and agrees with the solution of k1 a. The Finnish criterion has no definition; the added sentence explains the term and asks nothing more of the student. The claim itself (the bolt force decreases because the arm about B shortens, and the board's weight still needs a bolt force at the support) matches the Finnish.
-- fy5-k4 c, Järkevyys: the least-squares line minimises the sum of the squares of the points' vertical distances from the line, as the text now says. The Finnish names the method without explaining it; the explanation contradicts nothing there.
-- k4 c recomputed from the task's table: the least-squares slope is $4{,}02\,\text{s}^2/\text{m}$ and the intercept $0{,}09\,\text{s}^2$, both as stated. The slope between the points read from the line gives $g \approx 9{,}83\,\text{m/s}^2$, the stated answer.
-- tasks.json against the Finnish original by script: same structure, and no point value, `correct` index, answer value or tolerance differs. `practice.py check` passes (7 tasks, 120 points).
-- The rest was judged in the earlier reviews and is not re-judged here. Rendered figures were not inspected.
+- Read: the whole packet, lines 1–2303 (guidelines, tasks.json, solutions.md, answers.py, figures.py); all eight rendered figures viewed.
+- Every number recomputed with my own formulas: k2 1635 N, 2616 N, 0.667 m, 6540 N/m, 0.602 s; k3 33.6 N, 85.5 %, 7604 m/s, 94.9 min, 7671 m/s; k4 slope 4.016, g 9.83 m/s², radius 2.2 cm; k5 215.6 m/s, 1.75 m, 43.9 dB; k6 336 m/s, 2.9 %, 0.67 %, 12.7 dB; k7 0.020 W/m², 63, 7.5 min, 2.0 h, 95.0 dB, 150 %, 9.9 %.
+- Multiple choice a–j: exactly one right option each, distractors wrong; order-of-magnitude rule in d stated and applied.
+- Board force diagram: bolt force down, support up at B, weight at the centre, diver's push at the tip; lengths to scale, sums zero.
+- Camera diagram: gravity only; velocity and acceleration drawn apart from the force; free fall explained without a centrifugal force.
+- Rubric points equal each part's points; the alternative methods listed are valid.
+- Data marked invented; timing uncertainty divided by ten correctly; line through the origin justified for the echo, not for the pendulum.
+- Noise: action values are not called safe limits; the 87 dB(A) limit is applied at the ear; the dose sum is right.
+- Scope: no angular quantities, no later-course physics; units and figures suitable.
+- Hash rechecked after reading: unchanged.

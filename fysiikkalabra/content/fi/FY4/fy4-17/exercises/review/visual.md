@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 37c0d2a9eb9abc3a
+CONTENT-HASH: 253476bc78800112
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] L2 ship task solution, Sijoitus row: "\approx 4901,96" still carries six figures before the answer; "\approx 4{,}90 \cdot 10^3" would match the Vastaus row.
+- [Minor] 9-10, 9-16, 9-17 diagrams: the Voimakuvio text says the arrow lengths are "ei mitoitettu", but the figure description begins "nuolet mittakaavassa". Drop that phrase from these descriptions.
+- [Minor] Buoyancy diagrams, 390 px (e.g. 9-2, 9-13): the box and labels, especially the subscript "noste", are small. A larger scale in the shared generator would help.
 
 ## Checked
-- Delta: the changed Sijoitus row (= to \approx) in open-exercises-L2-1280-3. The \approx aligns under the = of the chain, no clipping, and the surrounding solution and the graph task 9-12 are intact.
+- Delta: own 390 px element captures of the built preview, every solution open, all 20 task cards (9-1 to 9-20), with every force diagram.
+- 1280 px: 9-10 and 9-20 cards.
+- New "alhaalta ylös alapintaan asti" wording matches the arrows; changed values (9-11, 9-15, 9-16) and reasons render.
+- No .katex-error, no horizontal overflow. Packet's page-level captures and contact sheets not opened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

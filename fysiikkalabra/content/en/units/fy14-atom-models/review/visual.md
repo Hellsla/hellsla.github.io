@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 07defef9cd1d0a2a
+CONTENT-HASH: a2b0efc94908058d
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] inquiry.json (error-spotting feedback on hc) at 1280: the span opening with `= 1240` sits tighter on the left of "=" ("m/s= 1240"); unchanged by this diff — `${}= 1240\ ...$`.
 
 ## Checked
-- Delta round 5: the `absorb` correct-option feedback, rendered from preview/en/fy14-atom-models.html with the correct answer submitted at 360, 390 and 1280 px (viewed all three).
-- Inline formulas fit with no clipping or horizontal overflow (scrollWidth equals viewport at every width). Both paragraphs read cleanly, and the units are upright with a thin space.
-- `check_layout.py --width 360` was too slow to finish in this session, so the manual 360 px render stands in for it.
+- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
+- Viewed: the two feedbacks and the solution with `{}\cdot` (spacing now correct), theory point 3, the fixed `13.6 eV` formula (renders).
 
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+## Scores (delta; unchanged content not re-judged)
+illustrations 5 · typography 5 · English 4 · accessibility 5

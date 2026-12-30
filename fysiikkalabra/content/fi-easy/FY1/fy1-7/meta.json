@@ -30,5 +30,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-lineaarinen-malli": "Jos suora kulkee origon kautta, suureet ovat suoraan verrannollisia.",
+    "card:fy1-kulmakerroin": "Pisteisiin sovitetun suoran kulmakerroin lasketaan kahdesta suoran pisteestä.",
+    "card:fy1-kymmenpotenssi": "Yksiköt muunnetaan SI-yksiköiksi kymmenpotenssien avulla.",
+    "card:fy1-merkitsevat-numerot": "Anna tiheys yhtä tarkasti kuin lähtöarvot, merkitsevien numeroiden mukaan."
+  }
 }

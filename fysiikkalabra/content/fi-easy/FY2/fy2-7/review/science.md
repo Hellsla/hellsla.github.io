@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2f7540c135beade0
+CONTENT-HASH: 60b3dee857e1a841
 
 ## Blocking
+None.
 
 ## Polish
+- inquiry.json:215 — the second sentence states a fact instead of something the student ticks as done — "Mainitsin myös, että häviöt 4 % ja 9 % ovat tilastotietoa." (wording).
+- inquiry.json:312 — equal length and water temperature are only implied — add "Putket ovat muuten samanlaiset." (C, repeated).
 
 ## Checked
-- Recomputed in one script: loss arrow widths 0,1 / 4 / 25 / 50 px of a 100 px input, delivered + loss = input in each (lamp_flow: Ta = eta H, Th = (1 - eta) H); captions' fractions 1/1000, 1/25, 1/4, 1/2 match.
-- Screenshots fig-2 to fig-5: each option's loss arrow matches its option text; the correct option (about 4 %) shows a thin but visible loss arrow, consistent with the lesson's to-scale Sankey figure (96 / 4 %).
-- The 0,1 % arrow renders as an outline plus a fixed-size arrowhead; the caption says it is almost invisibly thin, so no wrong picture (C).
-- Pipe options (fig-12 to fig-15): thin-insulation pipe has the long arrows in the correct option, the reverse, equal and none in the distractors; arrows point outward from hot water through steel and insulation, matching every option text and feedback.
-- No option text, correct flag or feedback changed; exactly one correct option in each task; figures add no verdict.
-- Grid loss 4 % of about 80 TWh is about 3 TWh; district loss 100 - 91 = 9 %, as in the feedback.
+- Previous Blocking item fixed: the prompt (inquiry.json:209) now asks which numbers are model values and which are statistics; the criterion (:215) covers both kinds.
+- The prompt, model answer and criterion agree with the data blocks: the 10 MW table is `source: model`, the network losses are `source: statistics` with a named source and year.
+- Recomputed: loss proportional to 1/U² from 0.80 MW at 20 kV gives 0.026 MW (110 kV) and 0.0020 MW (400 kV), so 8.0 % and 0.020 % of 10 MW.
+- Recomputed: 3 of 83 TWh is 3.6 %, about 4 %; 3.3 of 36.0 TWh is 9.2 %, about 9 %.
+- Every criterion asks only what the prompt and the data give.
+- Delta judged only: the rest of the lesson was not judged again, and the statistics were not compared with the source.
+- Hash the same at the start and at the end.

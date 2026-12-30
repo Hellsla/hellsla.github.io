@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Fotonin energia",
+ "variantit": {
+  "taajuus": {
+   "tilanne": {
+    "infrapuna": "Kaukosäädin lähettää infrapunasäteilyä (näkymätöntä säteilyä). Sen taajuus on $f={{f}}\\,\\text{THz}$. Käytä arvoa $h={{h}}\\,\\text{J}\\cdot\\text{s}$.",
+    "nakyva": "Näkyvän valon taajuus on $f={{f}}\\,\\text{THz}$. Käytä arvoa $h={{h}}\\,\\text{J}\\cdot\\text{s}$.",
+    "uv": "Ultraviolettisäteilyn (UV-säteilyn) taajuus on $f={{f}}\\,\\text{THz}$. Käytä arvoa $h={{h}}\\,\\text{J}\\cdot\\text{s}$."
+   },
+   "kysymys": "Laske yhden fotonin energia yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f={{f}}\\,\\text{THz}$, $h={{h}}\\,\\text{J}\\cdot\\text{s}$. Kysytty: fotonin energia $E$ yksikössä $\\text{J}$.",
+    "**Periaate.** Valo ja muu sähkömagneettinen säteily koostuu fotoneista (pienistä energiapaketeista). Fotonin energia on verrannollinen (kasvaa samassa suhteessa) taajuuteen.",
+    "**Kaava.** $E=hf$",
+    "**Muunnokset.** $1\\,\\text{THz}=10^{12}\\,\\text{Hz}=10^{12}\\,\\text{1/s}$.",
+    "**Laskeminen.** $E={{h}}\\,\\text{J}\\cdot\\text{s}\\cdot{ {{f}}\\cdot10^{12} }\\,\\text{1/s}$",
+    "**Vastaus.** $E={{a}}\\,\\text{J}$. Taajuudessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita). Vakio $h$ on tarkempi, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{E}{h}=\\dfrac{ {{a}}\\,\\text{J} }{ {{h}}\\,\\text{J}\\cdot\\text{s} }\\approx{{f}}\\cdot10^{12}\\,\\text{1/s}$."
+   ]
+  },
+  "aallonpituus": {
+   "tilanne": {
+    "infrapuna": "Infrapunasäteilyn (näkymättömän säteilyn) aallonpituus tyhjiössä on $\\lambda={{lam}}\\,\\text{nm}$. Käytä arvoja $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+    "nakyva": "Näkyvän valon aallonpituus tyhjiössä on $\\lambda={{lam}}\\,\\text{nm}$. Käytä arvoja $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+    "uv": "Ultraviolettisäteilyn (UV-säteilyn) aallonpituus tyhjiössä on $\\lambda={{lam}}\\,\\text{nm}$. Käytä arvoja $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$."
+   },
+   "kysymys": "Laske yhden fotonin energia yksikössä $\\text{eV}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{nm}$. Kysytty: fotonin energia $E$ yksikössä $\\text{eV}$.",
+    "**Periaate.** Fotonin (valon pienen energiapaketin) energia on $E=hf$. Tyhjiössä $c=f\\lambda$.",
+    "**Kaava.** $E=hf$ ja $f=\\dfrac{c}{\\lambda}$, joten $E=\\dfrac{hc}{\\lambda}$",
+    "**Muunnokset.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+    "**Laskeminen.** $E=\\dfrac{\\begin{gathered} {{h}}\\,\\text{J}\\cdot\\text{s}\\\\ \\cdot\\,{{c}}\\,\\text{m/s} \\end{gathered} }{ {{lam}}\\cdot10^{-9}\\,\\text{m} }$, ja tulos jaetaan luvulla $1{,}602\\cdot10^{-19}\\,\\text{J/eV}$.",
+    "**Vastaus.** $E={{a}}\\,\\text{eV}$. Aallonpituudessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita). Vakiot ovat tarkempia, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $E\\lambda={{a}}\\,\\text{eV}\\cdot{{lam}}\\,\\text{nm}$ on noin $1240\\,\\text{eV}\\cdot\\text{nm}$."
+   ]
+  },
+  "energiasta-aallonpituus": {
+   "tilanne": {
+    "infrapuna": "Infrapunafotonin (näkymättömän säteilyn fotonin) energia on $E={{E}}\\,\\text{eV}$. Käytä arvoja $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+    "nakyva": "Näkyvän valon fotonin energia on $E={{E}}\\,\\text{eV}$. Käytä arvoja $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+    "uv": "Ultraviolettifotonin (UV-säteilyn fotonin) energia on $E={{E}}\\,\\text{eV}$. Käytä arvoja $h={{h}}\\,\\text{J}\\cdot\\text{s}$, $c={{c}}\\,\\text{m/s}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$."
+   },
+   "kysymys": "Laske säteilyn aallonpituus yksikössä $\\text{nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{eV}$. Kysytty: aallonpituus $\\lambda$ yksikössä $\\text{nm}$.",
+    "**Periaate.** Fotonin (valon pienen energiapaketin) energia on $E=hf$. Tyhjiössä $c=f\\lambda$.",
+    "**Kaava.** $E=\\dfrac{hc}{\\lambda}$, joten $\\lambda=\\dfrac{hc}{E}$",
+    "**Muunnokset.** $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+    "**Laskeminen.** $\\lambda=\\dfrac{\\begin{gathered} {{h}}\\,\\text{J}\\cdot\\text{s}\\\\ \\cdot\\,{{c}}\\,\\text{m/s} \\end{gathered} }{ {{E}}\\cdot1{,}602\\cdot10^{-19}\\,\\text{J} }$, ja tulos muunnetaan nanometreiksi.",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Energiassa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita). Vakiot ovat tarkempia, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $E\\lambda={{E}}\\,\\text{eV}\\cdot{{a}}\\,\\text{nm}$ on noin $1240\\,\\text{eV}\\cdot\\text{nm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "taajuus-ei-thz": "Taajuus on vielä terahertseinä. Muunna se: $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+  "taajuus-nurin": "Taajuus on jaettu Planckin vakiolla. Fotonin energia on tulo $E=hf$.",
+  "aallon-jouleina": "Tulos on jouleina. Muunna se elektronivolteiksi jakamalla: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "aallon-nurin": "Yhtälö on väärin päin. Fotonin energia on $E=\\dfrac{hc}{\\lambda}$: aallonpituus on nimittäjässä (viivan alla).",
+  "energiasta-ei-ev": "Energia on vielä elektronivoltteina. Muunna se jouleiksi: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "energiasta-nurin": "Yhtälö on väärin päin. Ratkaise $E=\\dfrac{hc}{\\lambda}$ aallonpituuden suhteen: $\\lambda=\\dfrac{hc}{E}$."
+ }
+}

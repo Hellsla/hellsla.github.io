@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-valon-nopeus": "Light is an electromagnetic wave; in vacuum $c = 3.00\\cdot10^8\\,\\text{m/s}$.",
+    "card:fy5-heijastuminen": "The angle of reflection equals the angle of incidence; angles are measured from the normal.",
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Wave speed obeys $v = f\\lambda$.",
+    "math:trigonometria-suorakulmainen": "In a right triangle $\\sin\\alpha$ is the opposite side divided by the hypotenuse."
+  }
 }

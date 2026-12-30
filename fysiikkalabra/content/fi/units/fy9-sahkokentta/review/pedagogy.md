@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 48cae6bb815d65a9
+CONTENT-HASH: 9fb5511562730f67
 
-Ladders (30 parts, three hints each, same physics in all three languages) follow question, relation, intermediate step, and agree with rubrics and model solutions. No hint states a final answer.
+Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), fi fy9-sahkokentta: Sovella s1, s3, s4, s5, s6, s8, the common mistake of s7 and the s3 figure description; the rest not re-judged.
 
-Blocking
-none
+## Blocking
+None.
 
-Polish
-1. s3 b, hint 2 (fi): Vihje 2 antaa $C = \varepsilon_0 A\cdot\frac1d$ ja siis suureen $1/d$ (rubriikin linearisointipiste). Korvaa: "Ilmalle $C = \varepsilon_0\varepsilon_\text{r}\frac{A}{d}$. Suora on muotoa $y = kx + b$. Kirjoita malli niin, että $d$ on nimittäjässä, ja tunnista $x$." 
-2. s5 b, hint 1 (fi): "Mitataanko nämä kaksi lukemaa yhtä aikaa" and "Vertaa taulukon tehoihin" hand over the main error_sources point (2 p). Let the student find it: ask only what the product of open-circuit voltage and short-circuit current describes. Hint 3's significant-figure question is acceptable.
-3. s8 a, hint 3: "käyrä on lähes pystysuora" gives the graph_read point; ask what the curve does between 5 and 30 mA.
-4. s2 d, hint 3: it names discharging as the safety step; ask first, keep as is if the teacher prefers.
-5. s1 d, hint 3: dividing the equations is the whole method; acceptable as a last rung.
+## Polish
+- s1 d: the solution accepts 6,4 cm for the exact solution, but the rubric line says only r ≈ 6,3 cm (tasks.json, unchanged line).
+- s4 b: the question asks for the effective value, and 'Hyväksytään myös' also accepts the peak value (d ≈ 6 mm); the rubric names only 4 mm.
+- s4 b, s4 c, s8 d 'Kysytty'/'Find' lines now chain the added part after a second 'ja'/'and' ("..., ja ..., ja ..."), slightly clumsy to read.
+- s6 c rubric still asks for 'työntövoima on radan suuntainen', which the question does not ask for (unchanged line).
 
-Checked: ladder order and length, evaluation and design parts (s4, s5 b-c, s8 d) guide without dictating; fi-easy sentences short (longest 16 words), physics intact; en matches fi.
+## Checked
+- Every changed question now asks for what its rubric scores (s3 d uncertainty, s4 a calculation, s4 b safety judgement, s4 c reporting, s6 c constant mass, s8 d series resistor); hints and model answers agree with them.
+- s3 a: the hint and rubric now rest on the product C·d, and the figure description no longer states the limit; same data without the answer it asks for beyond the previous version.
+- s5 b conclusion and s6 c 'thrust alone' wording are clear in fi, en and fi-easy (diff).
+- s8 c: 127 and 130 ohm both accepted, rubric and answer require rounding up to 130 ohm.
+- Captures: parts of s3, s4, s8 at 360 px (fi); other captures not opened.
+
+Round 2: judged only the changed 'Kysytty'/'Find' lines of s4 b, s4 c and s8 d (diff) against the question, model answer and rubric. Each now names everything the question asks (safe distance, reporting the damage, series resistor), and model answer and rubric cover it. The earlier finding that s4 c and s8 d omitted these is resolved. No new captures; the rest not re-judged.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 29d577a00a4f375b
+CONTENT-HASH: 97697cfee2d20008
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- L1-10: the changed feedback of 10^2 m now shows 35 m/s · 25 s ≈ 875 m, which checks and repairs the slip (speed read as distance) instead of a loose "350 m in 10 s".
-- Järkevyys: the unclear "lähin mahdollinen alaraja" is removed, as polished; the sentence now reads correctly.
-- Answer 10^3 m, choices and tolerance unchanged and consistent.
+- L-diff: the fit value 2,73 m/s matches the line point used in Sijoitus, so the check reads straight from the graph.
+- The added note on the limit 3 explains the order-of-magnitude rule and names the chapter, not an id.
+- Delta only (diff, brief, previous report); no captures opened; unchanged content rests on the previous PASS.

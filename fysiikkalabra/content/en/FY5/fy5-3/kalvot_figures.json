@@ -1,0 +1,15 @@
+{
+ "Kappale ympyräradalla: nopeus tangentin suuntaan, kokonaisvoima ja kiihtyvyys kohti keskipistettä.": "A body on a circular path: velocity along the tangent, net force and acceleration towards the centre.",
+ "Tilannekuva ylhäältä: jäällä naruun sidottu kiekko kiertää tappia, ja nopeus on radan tangentin suuntainen.": "Seen from above: a puck tied to a string circles a peg on ice, and its velocity is along the tangent of the path.",
+ "naru": "string",
+ "Voimakuvio: kiekkoon vaikuttaa vaakasuunnassa vain narun jännitysvoima kohti tappia.": "Force diagram: horizontally only the tension of the string acts on the puck, towards the peg.",
+ "voimakuvio (ylhäältä)": "forces (from above)",
+ "Tilannekuva ylhäältä: auto ajaa liikenneympyrää vastapäivään, ja nopeus on tangentin suuntainen.": "Seen from above: a car drives anticlockwise round a roundabout, and its velocity is along the tangent.",
+ "Voimakuvio: auton renkaisiin vaikuttava lepokitka osoittaa kohti liikenneympyrän keskipistettä.": "Force diagram: the static friction on the tyres of the car points towards the centre of the roundabout.",
+ "Tilannekuva: satelliitti kiertää Maata ympyrärataa, ja nopeus on radan tangentin suuntainen.": "A satellite circles the Earth, and its velocity is along the tangent of the orbit.",
+ "Maa": "Earth",
+ "Voimakuvio: satelliittiin vaikuttaa vain Maan vetovoima kohti Maan keskipistettä.": "Force diagram: only the gravitational force of the Earth acts on the satellite, towards the centre of the Earth.",
+ "Pesukoneen rumpu edestä: halkaisija 46 senttimetriä ja sukka rummun seinää vasten.": "The drum of a washing machine from the front: diameter 46 centimetres and a sock against the wall.",
+ "Pesukoneen rumpu edestä: säde r ja sukan nopeus tangentin suuntaan.": "The drum from the front: radius r and the velocity of the sock along the tangent.",
+ "Maailmanpyörä, halkaisija 30 metriä, gondolin nopeus radan tangentin suuntaan.": "A Ferris wheel, diameter 30 metres, the velocity of a gondola along the tangent."
+}

@@ -16,5 +16,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-joule": "Energy is measured in joules: $1\\,\\text{MJ} = 1000\\,\\text{kJ}$.",
+    "card:fy1-kulmakerroin": "The steepness of a line is the ratio of the changes between two points.",
+    "card:fy2-etuliite": "Convert by replacing the prefix with its value, for example $1\\,\\text{kW} = 1000\\,\\text{W}$."
+  }
 }

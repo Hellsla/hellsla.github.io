@@ -1,0 +1,275 @@
+{
+ "v": 1,
+ "id": "fy4-r-kelluminen",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-17"
+ ],
+ "taito": "kelluminen",
+ "siemen": 20261408,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kelluminen-upos",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-kelluminen.webp",
+   "muuttujat": {
+    "V": {
+     "yksikko": "dm^3",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "kg/m^3",
+     "sn": 3
+    },
+    "rv": {
+     "yksikko": "kg/m^3",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "puupalikka",
+     "alue": {
+      "V": [
+       "0.500",
+       "4.00"
+      ],
+      "r": [
+       "401",
+       "749"
+      ],
+      "rv": [
+       "1000",
+       "1000"
+      ]
+     }
+    },
+    {
+     "id": "muovi",
+     "alue": {
+      "V": [
+       "0.500",
+       "3.00"
+      ],
+      "r": [
+       "851",
+       "899"
+      ],
+      "rv": [
+       "1000",
+       "1000"
+      ]
+     }
+    },
+    {
+     "id": "polli",
+     "alue": {
+      "V": [
+       "4.00",
+       "8.00"
+      ],
+      "r": [
+       "451",
+       "699"
+      ],
+      "rv": [
+       "1000",
+       "1000"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "V * r / rv",
+    "yksikko": "dm^3",
+    "sn": [
+     "V",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "kelluminen-upos-pinnan-yla",
+     "kaava": "V * (rv - r) / rv"
+    },
+    {
+     "id": "kelluminen-upos-kaanteinen",
+     "kaava": "V * rv / r"
+    }
+   ]
+  },
+  {
+   "id": "kelluminen-koko",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-kelluminen.webp",
+   "muuttujat": {
+    "vu": {
+     "yksikko": "dm^3",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "kg/m^3",
+     "sn": 3
+    },
+    "rv": {
+     "yksikko": "kg/m^3",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "puupalikka",
+     "alue": {
+      "vu": [
+       "0.300",
+       "2.50"
+      ],
+      "r": [
+       "401",
+       "749"
+      ],
+      "rv": [
+       "1000",
+       "1000"
+      ]
+     }
+    },
+    {
+     "id": "muovi",
+     "alue": {
+      "vu": [
+       "0.500",
+       "2.50"
+      ],
+      "r": [
+       "851",
+       "899"
+      ],
+      "rv": [
+       "1000",
+       "1000"
+      ]
+     }
+    },
+    {
+     "id": "polli",
+     "alue": {
+      "vu": [
+       "2.00",
+       "5.00"
+      ],
+      "r": [
+       "451",
+       "699"
+      ],
+      "rv": [
+       "1000",
+       "1000"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "vu * rv / r",
+    "yksikko": "dm^3",
+    "sn": [
+     "vu",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus <= 8.00"
+   ],
+   "virheet": [
+    {
+     "id": "kelluminen-koko-kaanteinen",
+     "kaava": "vu * r / rv"
+    },
+    {
+     "id": "kelluminen-koko-pinnan-yla",
+     "kaava": "vu * rv / (rv - r)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kelluminen-upos",
+   "syote": {
+    "V": "2.40",
+    "r": "650",
+    "rv": "1000"
+   },
+   "vastaus": "1.56"
+  },
+  {
+   "variantti": "kelluminen-upos",
+   "syote": {
+    "V": "0.510",
+    "r": "401",
+    "rv": "1000"
+   },
+   "vastaus": "0.205"
+  },
+  {
+   "variantti": "kelluminen-upos",
+   "syote": {
+    "V": "8.00",
+    "r": "699",
+    "rv": "1000"
+   },
+   "vastaus": "5.59"
+  },
+  {
+   "variantti": "kelluminen-upos",
+   "syote": {
+    "V": "1.31",
+    "r": "473",
+    "rv": "1000"
+   },
+   "vastaus": "0.620"
+  },
+  {
+   "variantti": "kelluminen-koko",
+   "syote": {
+    "vu": "1.56",
+    "r": "650",
+    "rv": "1000"
+   },
+   "vastaus": "2.40"
+  },
+  {
+   "variantti": "kelluminen-koko",
+   "syote": {
+    "vu": "0.300",
+    "r": "401",
+    "rv": "1000"
+   },
+   "vastaus": "0.748"
+  },
+  {
+   "variantti": "kelluminen-koko",
+   "syote": {
+    "vu": "5.00",
+    "r": "699",
+    "rv": "1000"
+   },
+   "vastaus": "7.15"
+  },
+  {
+   "variantti": "kelluminen-koko",
+   "syote": {
+    "vu": "1.23",
+    "r": "517",
+    "rv": "1000"
+   },
+   "vastaus": "2.38"
+  }
+ ]
+}

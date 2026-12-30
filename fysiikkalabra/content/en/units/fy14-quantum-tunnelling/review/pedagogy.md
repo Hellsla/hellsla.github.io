@@ -1,6 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a0f3206874d2d73a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: e16394144eabd27d
 
-1. Blocking: none. Polish: box 1 restates the paragraph just above it and overlaps pred-tunnel and check-explain in theme, but it gives no answer to a task. Consider keeping it as a one-line recall.
-2. Checked: Box 1 follows the 'barrier' figure and its paragraph. Box 2 follows the formula paragraph, which gives p=sqrt(2mE_k), so it is answerable by one idea. No inquiry.json prediction or check duplicates either box. The first box was deleted as intended, 2 remain.
+## Blocking
+None.
+
+## Polish
+- (carried over) unit.md, aria-label of figure sunbarrier still says "the closest a proton with this energy could come"; say two protons with this much kinetic energy between them.
+
+## Checked
+Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the check-explain prompt, starters, model and criteria: the changed starter "two protons with …" now matches the model; the old starter item is closed.

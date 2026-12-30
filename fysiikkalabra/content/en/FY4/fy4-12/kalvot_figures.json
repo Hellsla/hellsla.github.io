@@ -1,0 +1,12 @@
+{
+ "Auto A ja pyöräilijä B samalla tiellä sekä niiden (t,x)-kuvaajat, jotka leikkaavat kohtaamisessa.": "Car A and cyclist B on the same road, and their (t,x) graphs, which intersect at the meeting.",
+ "Hetki t = 0: kappale A on paikassa 10 m ja liikkuu nopeudella 4,0 m/s oikealle, kappale B on paikassa 70 m ja liikkuu nopeudella 2,0 m/s vasemmalle.": "Time t = 0: body A is at 10 m and moves to the right at 4.0 m/s, body B is at 70 m and moves to the left at 2.0 m/s.",
+ "(t,x)-kuvaaja: tasaisen liikkeen kuvaaja on suora ja tasaisesti kiihtyvän liikkeen kuvaaja paraabeli.": "(t,x) graph: the graph of uniform motion is a straight line and that of uniformly accelerated motion a parabola.",
+ "tasainen": "uniform",
+ "kiihtyvä": "accelerated",
+ "Hetki t = 0: levossa oleva auto A ja tasaisesti ajava pyöräilijä B ovat samassa kohdassa. Vain pyöräilijällä on nopeus.": "Time t = 0: car A, at rest, and cyclist B, riding steadily, are at the same place. Only the cyclist has a velocity.",
+ "Kaksi autoa 50 metrin päässä toisistaan ajaa samalla nopeudella. Niiden (t,x)-kuvaajat ovat yhdensuuntaiset suorat.": "Two cars 50 metres apart drive at the same velocity. Their (t,x) graphs are parallel lines.",
+ "Hetki t = 0: auto A seisoo pysäytysviivalla paikassa 0, pyöräilijä B on 16 m edellä ja ajaa nopeudella 6,0 m/s.": "Time t = 0: car A stands at the stop line at position 0, cyclist B is 16 m ahead and rides at 6.0 m/s.",
+ "(t,x)-kuvaaja: auton paraabeli ja pyöräilijän suora, joka alkaa paikasta 16 m, leikkaavat hetkellä 8,0 s paikassa 64 m.": "(t,x) graph: the parabola of the car and the line of the cyclist, which starts at position 16 m, intersect at 8.0 s at position 64 m.",
+ "(t,x)-kuvaaja: levosta lähtevän bussin A paraabeli ja juoksijan B suora leikkaavat kaksi kertaa, noin hetkillä 1,6 s ja 6,4 s.": "(t,x) graph: the parabola of bus A, starting from rest, and the line of runner B intersect twice, at about 1.6 s and 6.4 s."
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Kosmologia kvanttifysiikan ja ydinfysiikan sovelluksena. Galaksin punasiirtymä $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ saadaan vedyn tutuista spektriviivoista. Pienellä punasiirtymällä nopeus on $v = cz$. Hubblen ja Lemaîtren laki on $v = H_0\\,d$, ja opiskelija sovittaa sen itse simulaation galakseihin. Maailmankaikkeuden iän arvio on $\\tfrac{1}{H_0}$. Kosminen taustasäteily syntyi, kun atomit syntyivät. Alkuräjähdyksen fuusio tuotti ytimiä ja heliumin osuuden, ja tähtien alkuaineet selitetään sidosenergiakäyrällä. Pimeä aine ja pimeä energia ovat avoimia kysymyksiä.",
+  "contribution": "Kosmologia kvanttifysiikan ja ydinfysiikan sovelluksena. Galaksin punasiirtymä $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ saadaan vedyn tutuista spektriviivoista. Pienellä punasiirtymällä nopeus on $v = cz$. Hubblen ja Lemaîtren laki on $v = H_0\\,d$, ja opiskelija sovittaa sen itse simulaation galakseihin. Syventävänä asiana arvioidaan maailmankaikkeuden ikä: $\\tfrac{1}{H_0}$. Kosminen taustasäteily syntyi, kun atomit syntyivät. Alkuräjähdyksen fuusio tuotti ytimiä ja heliumin osuuden, ja tähtien alkuaineet selitetään sidosenergiakäyrällä. Pimeä aine ja pimeä energia ovat avoimia kysymyksiä.",
   "learn": [
     "laskemaan galaksin punasiirtymän, etääntymisnopeuden ja etäisyyden Hubblen ja Lemaîtren lailla.",
     "selittämään, mitä galaksien punasiirtymä ja kosminen taustasäteily kertovat varhaisesta maailmankaikkeudesta.",
@@ -37,7 +37,7 @@
         },
         {
           "text": "Vetyatomin elektroni absorboi fotonin aina, kun fotonin energia riittää ionisointiin.",
-          "feedback": "Ionisoiva fotoni voi olla minkä energinen tahansa. Siksi se ei tuottaisi kapeita viivoja. Viivat syntyvät siirtymistä energiatasolta toiselle. Fotonin energian on oltava täsmälleen tasojen energioiden erotus (luku *Spektrit paljastavat atomin energiatasot*)."
+          "feedback": "Ionisoivalla fotonilla voi olla mikä tahansa riittävän suuri energia. Siksi se ei tuottaisi kapeita viivoja. Viivat syntyvät siirtymistä energiatasolta toiselle. Fotonin energian on oltava täsmälleen tasojen energioiden erotus (luku *Spektrit paljastavat atomin energiatasot*)."
         },
         {
           "text": "Vetykaasun väri määrää, mitkä aallonpituudet jäävät pois valon spektristä.",
@@ -62,22 +62,22 @@
           "text": "Ne kasvavat suoraan verrannollisesti etäisyyteen: kun etäisyys on kaksi kertaa suurempi, nopeus on kaksi kertaa suurempi.",
           "figure": "fy8-16/opt-suora",
           "correct": true,
-          "feedback": "Oikein. Mallin arvot tukevat tätä. Galaksi 2 on $45\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $2840\\,\\text{km/s}$. Galaksi 4 on $110\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $7560\\,\\text{km/s}$. Galaksi 8 on $275\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa, joka kulkee origon kautta."
+          "feedback": "Oikein. Mallissa käy juuri näin. Galaksi 2 on $45\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $2840\\,\\text{km/s}$. Galaksi 4 on $110\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $7560\\,\\text{km/s}$. Galaksi 8 on $275\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa, joka kulkee origon kautta."
         },
         {
           "text": "Kaikilla galakseilla on suunnilleen sama punasiirtymä, koska ne loittonevat yhtä nopeasti.",
           "figure": "fy8-16/opt-vaakasuora",
-          "feedback": "Mallin arvot osoittavat, että tämä ei pidä paikkaansa. Galaksin 1 punasiirtymä on $0{,}0060$ ja galaksin 8 punasiirtymä $0{,}0635$, eli yli kymmenkertainen. Kaukaisempi galaksi loittonee nopeammin, koska avaruuden laajeneminen kasvattaa suurta etäisyyttä enemmän kuin pientä."
+          "feedback": "Mallissa käy toisin. Galaksin 1 punasiirtymä on $0{,}0060$ ja galaksin 8 punasiirtymä $0{,}0635$, eli yli kymmenkertainen. Kaukaisempi galaksi loittonee nopeammin, koska avaruuden laajeneminen kasvattaa suurta etäisyyttä enemmän kuin pientä."
         },
         {
           "text": "Lähimmillä galakseilla on suurin punasiirtymä, ja kaukaiset galaksit loittonevat hitaammin.",
           "figure": "fy8-16/opt-laskeva",
-          "feedback": "Mallin arvot osoittavat, että tämä ei pidä paikkaansa. Lähin galaksi 1 loittonee nopeudella $1800\\,\\text{km/s}$ ja kaukaisin galaksi 8 nopeudella $19\\,030\\,\\text{km/s}$. Nopeus kasvaa etäisyyden mukana eikä pienene."
+          "feedback": "Mallissa käy toisin. Lähin galaksi 1 loittonee nopeudella $1800\\,\\text{km/s}$ ja kaukaisin galaksi 8 nopeudella $19\\,030\\,\\text{km/s}$. Nopeus kasvaa etäisyyden mukana eikä pienene."
         },
         {
           "text": "Punasiirtymällä ja etäisyydellä ei ole yhteyttä, koska galaksit liikkuvat satunnaisesti.",
           "figure": "fy8-16/opt-hajonta",
-          "feedback": "Mallin arvot osoittavat, että tämä ei pidä paikkaansa. Pisteet nousevat selvästi etäisyyden mukana. Galakseilla on myös omaa liikettä, muutamia satoja kilometrejä sekunnissa. Se hajottaa pisteitä hieman suoran ympärille. Kaukaisilla galakseilla laajeneminen on kuitenkin paljon suurempi."
+          "feedback": "Mallissa käy toisin. Pisteet nousevat selvästi etäisyyden mukana. Galakseilla on myös omaa liikettä, muutamia satoja kilometrejä sekunnissa. Se hajottaa pisteitä hieman suoran ympärille. Kaukaisilla galakseilla laajeneminen on kuitenkin paljon suurempi."
         }
       ]
     },
@@ -105,7 +105,7 @@
         },
         {
           "text": "Linnunradan painovoima hylkii muita galakseja, ja hylkiminen on sitä suurempi, mitä kauempana ne ovat.",
-          "feedback": "Painovoima vetää kappaleita toisiaan kohti eikä hylkii niitä. Lisäksi se heikkenee etäisyyden kasvaessa. Galaksit loittonevat, koska avaruus itse laajenee. Painovoima pitää galaksit ja galaksijoukot koossa."
+          "feedback": "Painovoima vetää kappaleita toisiaan kohti eikä hylji niitä. Lisäksi se heikkenee etäisyyden kasvaessa. Galaksit loittonevat, koska avaruus itse laajenee. Painovoima pitää galaksit ja galaksijoukot koossa."
         }
       ]
     },
@@ -201,7 +201,7 @@
         "koe-1"
       ],
       "prompt": "Kirjoita taulukkosi ja kuvaajan perusteella vastaus kolmeen kysymykseen. Miten galaksin nopeus riippuu sen etäisyydestä? Miksi pisteet eivät ole täsmälleen suoralla? Mitä sovittamasi suoran kulmakerroin $H_0$ kertoo maailmankaikkeudesta?",
-      "model": "Mallin arvoissa nopeus kasvaa suoraan verrannollisesti etäisyyteen. Galaksi 2 ($45\\,\\text{Mpc}$) loittonee nopeudella $2840\\,\\text{km/s}$, galaksi 4 ($110\\,\\text{Mpc}$) nopeudella $7560\\,\\text{km/s}$ ja galaksi 8 ($275\\,\\text{Mpc}$) nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa $v = H_0\\,d$, joka kulkee origon kautta. Suoran kulmakerroin on noin $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Pisteet poikkeavat suorasta muutamia satoja kilometrejä sekunnissa, koska galakseilla on myös omaa liikettä. Kaukaisilla galakseilla oma liike on pieni verrattuna laajenemisnopeuteen. Suoraan verrannollisuus tarkoittaa, että kaikki etäisyydet kasvavat samassa suhteessa eli avaruus laajenee. Syventävä lisähuomio: jos laajenemisnopeus olisi pysynyt samana, kaikki galaksit olisivat olleet samassa paikassa ajan $\\tfrac{1}{H_0} \\approx 14$ miljardia vuotta sitten.",
+      "model": "Mallin arvoissa nopeus kasvaa suoraan verrannollisesti etäisyyteen. Galaksi 2 ($45\\,\\text{Mpc}$) loittonee nopeudella $2840\\,\\text{km/s}$, galaksi 4 ($110\\,\\text{Mpc}$) nopeudella $7560\\,\\text{km/s}$ ja galaksi 8 ($275\\,\\text{Mpc}$) nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa $v = H_0\\,d$, joka kulkee origon kautta. Suoran kulmakerroin on noin $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Pisteet poikkeavat suorasta muutamia satoja kilometrejä sekunnissa, koska galakseilla on myös omaa liikettä. Kaukaisilla galakseilla oma liike on pieni verrattuna laajenemisnopeuteen. Suora verrannollisuus tarkoittaa, että kaikki etäisyydet kasvavat samassa suhteessa eli avaruus laajenee. Syventävä lisähuomio: jos laajenemisnopeus olisi pysynyt samana, kaikki galaksit olisivat olleet samassa paikassa ajan $\\tfrac{1}{H_0} \\approx 14$ miljardia vuotta sitten.",
       "criteria": [
         "Kuvaan mallin arvoilla, että nopeus on suoraan verrannollinen etäisyyteen ja pisteet ovat lähellä suoraa, joka kulkee origon kautta.",
         "Selitän pisteiden hajonnan galaksien omalla liikkeellä.",
@@ -257,7 +257,7 @@
         },
         {
           "text": "Sekunnit on muutettu vuosiksi väärin, sillä vuodessa on $3{,}156 \\cdot 10^{4}\\,\\text{s}$.",
-          "feedback": "Vuodessa on $$\n\\begin{aligned}\n&365 \\cdot 24 \\cdot 3600\\,\\text{s} \\\\\n&\\approx 3{,}156 \\cdot 10^{7}\\,\\text{s}\n\\end{aligned}\n$$, joten muunnos vuosiksi on oikein. Virhe tulee ennen sitä: megaparsek on muutettu metreiksi, vaikka nopeus on kilometreinä sekunnissa."
+          "feedback": "Vuodessa on $$\n\\begin{aligned}\n&365{,}25 \\cdot 24 \\cdot 3600\\,\\text{s} \\\\\n&\\approx 3{,}156 \\cdot 10^{7}\\,\\text{s}\n\\end{aligned}\n$$, joten muunnos vuosiksi on oikein. Virhe tulee ennen sitä: megaparsek on muutettu metreiksi, vaikka nopeus on kilometreinä sekunnissa."
         },
         {
           "text": "Hubblen vakio olisi pitänyt ensin kertoa valon nopeudella $c$.",
@@ -270,30 +270,30 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Siirrä: kalsiumin viiva",
-      "prompt": "Galaksien spektreissä näkyy vedyn lisäksi myös muiden alkuaineiden viivoja. Kalsiumionin violetin K-viivan aallonpituus laboratoriossa on $393{,}4\\,\\text{nm}$. Galaksijoukon galaksien valossa viiva näkyy aallonpituudella $401{,}3\\,\\text{nm}$. Kuinka kaukana galaksijoukko on, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$? Anna vastaus megaparsekeina.",
-      "answer": 86.0,
+      "prompt": "Galaksien spektreissä näkyy vedyn lisäksi myös muiden alkuaineiden viivoja. Kalsiumionin violetin K-viivan aallonpituus laboratoriossa on $393{,}4\\,\\text{nm}$. Galaksijoukon galaksien valossa viiva näkyy aallonpituudella $417{,}0\\,\\text{nm}$. Kuinka kaukana galaksijoukko on, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$? Anna vastaus megaparsekeina.",
+      "answer": 256.9,
       "unit": "Mpc",
       "tolerance": 0.01,
       "hints": [
         "Mikä suure kertoo, kuinka paljon viiva on siirtynyt verrattuna omaan aallonpituuteensa? Tarvitset siihen laboratorion aallonpituuden.",
         "Punasiirtymästä saat nopeuden $v = cz$. Hubblen ja Lemaîtren laista $v = H_0\\,d$ saat etäisyyden.",
-        "Siirtymä on $\\Delta\\lambda = 7{,}9\\,\\text{nm}$, joten $z = \\tfrac{7{,}9\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}020081$."
+        "Siirtymä on $\\Delta\\lambda = 23{,}6\\,\\text{nm}$, joten $z = \\tfrac{23{,}6\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}059990$."
       ],
       "mistakes": [
         {
-          "value": 84.3,
-          "feedback": "Jaoit siirtymän galaksin valosta mitatulla aallonpituudella $401{,}3\\,\\text{nm}$. Punasiirtymä lasketaan suhteessa laboratorion aallonpituuteen: $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$, missä $\\lambda_0 = 393{,}4\\,\\text{nm}$."
+          "value": 242.4,
+          "feedback": "Jaoit siirtymän galaksin valosta mitatulla aallonpituudella $417{,}0\\,\\text{nm}$. Punasiirtymä lasketaan suhteessa laboratorion aallonpituuteen: $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$, missä $\\lambda_0 = 393{,}4\\,\\text{nm}$."
         },
         {
-          "value": 86000,
+          "value": 256900,
           "feedback": "Käytit valon nopeutta metreinä sekunnissa. Hubblen vakio on yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$, joten nopeuden pitää olla kilometreinä sekunnissa: $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$."
         },
         {
-          "value": 6020,
+          "value": 17985,
           "feedback": "Tämä on galaksijoukon etääntymisnopeus kilometreinä sekunnissa. Etäisyys saadaan jakamalla nopeus Hubblen vakiolla: $d = \\tfrac{v}{H_0}$."
         }
       ],
-      "solution": "**Annettu:** kalsiumin K-viiva laboratoriossa $\\lambda_0 = 393{,}4\\,\\text{nm}$ ja galaksijoukon valossa $\\lambda = 401{,}3\\,\\text{nm}$, $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$, $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$\n\n**Kysytty:** galaksijoukon etäisyys $d$ megaparsekeina\n\n**Periaate:** Punasiirtymä on sama alkuaineen jokaiselle viivalle. Siksi myös kalsiumin viivasta saadaan $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$. Punasiirtymä on pieni, joten nopeus on $v = cz$. Hubblen ja Lemaîtren lain mukaan etäisyys on nopeus jaettuna Hubblen vakiolla.\n\n**Kaava:** $z = \\dfrac{\\lambda - \\lambda_0}{\\lambda_0}$, $v = cz$ ja $v = H_0\\,d$, joten $d = \\dfrac{c\\,(\\lambda - \\lambda_0)}{H_0\\,\\lambda_0}$\n\n**Muunnokset:** Niitä ei tarvita. Nanometrit supistuvat punasiirtymästä. Valon nopeus on kilometreinä sekunnissa, joten kilometrit sekunnissa supistuvat ja etäisyys saadaan megaparsekeina.\n\n**Sijoitus:** $z = \\dfrac{401{,}3\\,\\text{nm} - 393{,}4\\,\\text{nm}}{393{,}4\\,\\text{nm}} = \\dfrac{7{,}9\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}020081$, $v = 2{,}998 \\cdot 10^{5}\\,\\text{km/s} \\cdot 0{,}020081 = 6020\\,\\text{km/s}$ ja $d = \\dfrac{6020\\,\\text{km/s}}{70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}} = 86{,}0\\,\\text{Mpc}$\n\n**Vastaus:** $86\\,\\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska siirtymä $7{,}9\\,\\text{nm}$ ja Hubblen vakio $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla.\n\n**Järkevyys:** Siirtymä on noin $2\\,\\%$ aallonpituudesta. Nopeus on siis noin $2\\,\\%$ valon nopeudesta eli $6000\\,\\text{km/s}$, ja $6000 : 70 \\approx 86$. Etäisyys on samaa suuruusluokkaa kuin esimerkiksi Coma-galaksijoukon etäisyys. Se on noin $100\\,\\text{Mpc}$."
+      "solution": "**Annettu:** kalsiumin K-viiva laboratoriossa $\\lambda_0 = 393{,}4\\,\\text{nm}$ ja galaksijoukon valossa $\\lambda = 417{,}0\\,\\text{nm}$, $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$, $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$\n\n**Kysytty:** galaksijoukon etäisyys $d$ megaparsekeina\n\n**Periaate:** Punasiirtymä on sama alkuaineen jokaiselle viivalle. Siksi myös kalsiumin viivasta saadaan $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$. Punasiirtymä on pieni, joten nopeus on $v = cz$. Hubblen ja Lemaîtren lain mukaan etäisyys on nopeus jaettuna Hubblen vakiolla.\n\n**Kaava:** $z = \\dfrac{\\lambda - \\lambda_0}{\\lambda_0}$, $v = cz$ ja $v = H_0\\,d$, joten $d = \\dfrac{c\\,(\\lambda - \\lambda_0)}{H_0\\,\\lambda_0}$\n\n**Muunnokset:** Niitä ei tarvita. Nanometrit supistuvat punasiirtymästä. Valon nopeus on kilometreinä sekunnissa, joten kilometrit sekunnissa supistuvat ja etäisyys saadaan megaparsekeina.\n\n**Sijoitus:** $z = \\dfrac{417{,}0\\,\\text{nm} - 393{,}4\\,\\text{nm}}{393{,}4\\,\\text{nm}} = \\dfrac{23{,}6\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}059990$, $v = 2{,}998 \\cdot 10^{5}\\,\\text{km/s} \\cdot 0{,}059990 = 17\\,985\\,\\text{km/s}$ ja $d = \\dfrac{17\\,985\\,\\text{km/s}}{70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}} = 256{,}9\\,\\text{Mpc}$\n\n**Vastaus:** $260\\,\\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska Hubblen vakio $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla.\n\n**Järkevyys:** Siirtymä on noin $6\\,\\%$ aallonpituudesta. Nopeus on siis noin $6\\,\\%$ valon nopeudesta eli $18\\,000\\,\\text{km/s}$, ja $18\\,000 : 70 \\approx 260$. Coma-galaksijoukko on noin $100\\,\\text{Mpc}$:n päässä. Tämä galaksijoukko on noin kaksi ja puoli kertaa niin kaukana."
     },
     {
       "id": "harjoitukset",
@@ -349,7 +349,7 @@
         }
       ],
       "practice": "Harjoittele tason 1 tehtävissä, joissa käytetään Hubblen ja Lemaîtren lakia.",
-      "solution": "**Annettu:** kuvaaja galaksien nopeudesta $v$ etäisyyden $d$ funktiona ja pisteisiin sovitettu suora, joka kulkee origon kautta\n\n**Kysytty:** Hubblen vakio $H_0$ yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Periaate:** Hubblen ja Lemaîtren lain $v = H_0\\,d$ mukaan Hubblen vakio on $(d, v)$-kuvaajan suoran kulmakerroin. Suora kulkee origon kautta. Galaksien oma liike hajottaa pisteitä. Siksi kulmakerroin luetaan sovitetulta suoralta eikä yksittäisestä pisteestä.\n\n**Kuvaajan lukeminen:** Suora kulkee origon ja ruudukon pisteen $d = 250\\,\\text{Mpc}$, $v = 18\\,000\\,\\text{km/s}$ kautta. Origossa $v = 0$, joten kulmakerroin on näiden lukemien suhde.\n\n**Kaava:** $v = H_0\\,d$, joten $H_0 = \\dfrac{v}{d}$\n\n**Muunnokset:** Niitä ei tarvita. Nopeus on kilometreinä sekunnissa ja etäisyys megaparsekeina, kuten kysytyssä yksikössä.\n\n**Sijoitus:** $H_0 = \\dfrac{18\\,000\\,\\text{km/s}}{250\\,\\text{Mpc}} = 72\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Vastaus:** $72\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea vain niin tarkasti.\n\n**Järkevyys:** Suoran toinen piste, $d = 125\\,\\text{Mpc}$ ja $v = 9000\\,\\text{km/s}$, antaa saman kulmakertoimen. Arvo on lähellä tunnettua arvoa $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Sitä vastaava ikäarvio $\\tfrac{1}{H_0}$ on noin $13{,}6$ miljardia vuotta."
+      "solution": "**Annettu:** kuvaaja galaksien nopeudesta $v$ etäisyyden $d$ funktiona ja pisteisiin sovitettu suora, joka kulkee origon kautta\n\n**Kysytty:** Hubblen vakio $H_0$ yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Periaate:** Hubblen ja Lemaîtren lain $v = H_0\\,d$ mukaan Hubblen vakio on $(d, v)$-kuvaajan suoran kulmakerroin. Suora kulkee origon kautta. Galaksien oma liike hajottaa pisteitä. Siksi kulmakerroin luetaan sovitetulta suoralta eikä yksittäisestä pisteestä.\n\n**Kuvaajan lukeminen:** Suora kulkee origon ja ruudukon pisteen $d = 250\\,\\text{Mpc}$, $v = 18\\,000\\,\\text{km/s}$ kautta. Origossa $v = 0$, joten kulmakerroin on näiden lukemien suhde.\n\n**Kaava:** $v = H_0\\,d$, joten $H_0 = \\dfrac{v}{d}$\n\n**Muunnokset:** Niitä ei tarvita. Nopeus on kilometreinä sekunnissa ja etäisyys megaparsekeina, kuten kysytyssä yksikössä.\n\n**Sijoitus:** $H_0 = \\dfrac{18\\,000\\,\\text{km/s}}{250\\,\\text{Mpc}} = 72{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Vastaus:** $72{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Vastauksessa on kolme merkitsevää numeroa, koska suora kulkee ruudukon pisteen $(250\\,\\text{Mpc};\\ 18\\,000\\,\\text{km/s})$ kautta.\n\n**Järkevyys:** Suoran toinen piste, $d = 125\\,\\text{Mpc}$ ja $v = 9000\\,\\text{km/s}$, antaa saman kulmakertoimen. Arvo on lähellä tunnettua arvoa $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Sitä vastaava ikäarvio $\\tfrac{1}{H_0}$ on noin $13{,}6$ miljardia vuotta."
     },
     {
       "id": "tarkistus-3",

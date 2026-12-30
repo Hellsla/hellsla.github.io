@@ -21,7 +21,7 @@
 ## fy7-5-L1-03
 **Annettu:** tangon pituus $l = 0{,}25\,\text{m}$, vauhti $v = 2{,}0\,\text{m/s}$, magneettivuon tiheys $B = 0{,}40\,\text{T}$. Tanko, nopeus ja kenttä ovat keskenään kohtisuorassa.
 **Kysytty:** tangon päiden välinen induktiojännite $e$ voltteina
-**Periaate:** Tangon mukana liikkuviin elektroneihin kohdistuu magneettinen voima $evB$ tangon suuntaan. Siksi elektroneja kertyy tangon toiseen päähän. Siirtyminen loppuu, kun syntyvä sähkökenttä $E = vB$ kumoaa magneettisen voiman. Päiden välinen jännite on $El$.
+**Periaate:** Tangon mukana liikkuviin elektroneihin kohdistuu magneettinen voima $|q|vB$ tangon suuntaan. Siksi elektroneja kertyy tangon toiseen päähän. Siirtyminen loppuu, kun syntyvä sähkökenttä $E = vB$ kumoaa magneettisen voiman. Päiden välinen jännite on $El$.
 **Kaava:** $$\begin{aligned} F_\text{m} &= |q|vB \\ F_\text{s} &= |q|E \\ F_\text{s} &= F_\text{m} \Rightarrow E = vB \\ e &= El \\ e &= vBl \end{aligned}$$
 **Muunnokset:** Ei tarvita. Kaikki suureet ovat SI-yksiköissä, ja $\tfrac{\text{m}}{\text{s}} \cdot \text{T} \cdot \text{m} = \text{V}$.
 **Sijoitus:** $e = 2{,}0\,\text{m/s} \cdot 0{,}40\,\text{T} \cdot 0{,}25\,\text{m} = 0{,}20\,\text{V}$
@@ -132,7 +132,7 @@ $$
 **Järkevyys:** Oletetaan, että käämin poikkipinta-ala on noin $2\,\text{cm}^2 = 2 \cdot 10^{-4}\,\text{m}^2$. Silloin keskimääräinen kenttä kierroksen läpi on $$\begin{aligned} &6{,}0 \cdot 10^{-5}\,\text{Wb} : 2 \cdot 10^{-4}\,\text{m}^2 \\ &= 0{,}3\,\text{T} \end{aligned}$$. Se sopii pienelle voimakkaalle magneetille. Kun magneetti lähtee käämistä, syntyy vastakkaismerkkinen pulssi, jonka pinta-ala on yhtä suuri.
 
 ## fy7-5-L1-06
-**Kysytty:** miksi levossa olevan magneetin ja käämin välille ei synny induktiojännitettä, vaikka vuo on suuri
+**Kysytty:** miksi käämin päiden välille ei synny induktiojännitettä, kun magneetti on levossa käämissä, vaikka vuo on suuri
 **Periaate:** Induktiolain mukaan käämiin syntyvä jännite on $e = -N\dfrac{\Delta\Phi}{\Delta t}$. Jännite riippuu siis siitä, kuinka nopeasti vuo muuttuu. Vuon suuruus ei ratkaise. Kun magneetti on levossa käämin suhteen, vuo pysyy vakiona. Silloin $\Delta\Phi = 0$.
 **Mallivastaus:** Käämin läpi kulkeva vuo on suuri, mutta se ei muutu. Magneetti ja käämi ovat levossa toistensa suhteen. Jännite syntyy vain silloin, kun vuo muuttuu. Siksi volttimittari näyttää nollaa.
 

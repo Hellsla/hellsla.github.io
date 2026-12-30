@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9225593630da67d3
+CONTENT-HASH: aa5029d0537dcf91
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json avoin-1, first table at 360 px: in the card layout the row labels are bare "100", "400", "1600" under "$N_0 = 20$"; make the headers "$N_0 = 100$", "$N_0 = 400$", "$N_0 = 1600$" if the 390 px table still fits.
+- [Minor] avoin-1, second table: the ranges wrap after the dash at 360 and 390 px; a narrower last header would let them stay on one line.
 
 ## Checked
-- Delta: one sentence in inquiry.json simulaatio.calc (Laskennan selitys). Read it in the diff: the maths ($\lambda \Delta t$, $\tau$, $N : N_0$) is unchanged and set as before, with a colon for division.
-- Opened fy8-9-lab-1280: the simulation panel and the closed "Laskennan selitys" disclosure sit beside the experiments with no clipping or overflow. The captures show the box closed, so the new sentence is judged from source.
-- Finnish: "jokainen vielä hajoamaton ydin hajoaa seuraavassa lyhyessä aikavälissä $\Delta t$ todennäköisyydellä $\lambda \Delta t$, oli se säilynyt kuinka kauan tahansa" is fluent, and the term use is consistent with the glossary.
+- Own captures of the opened avoin-1 model answer at 360 and 390 px (no KaTeX errors, no horizontal overflow, tables inside their box; at 360 the first table becomes five cards).
+- Own captures of the decay paragraph and the opened fit solution at 390 px; existing theory-1280-1 and -2.
+- Previous Blocking (stacked values in the model-answer table) is fixed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

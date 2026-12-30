@@ -1,16 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 4bc50d9bbec5e718
+CONTENT-HASH: 719070669d587c4b
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- Levossa olevan laatikon voimakuviossa (360 px) tukivoiman N nuoli ja painon G nuoli ovat vierekkäin ja N:n kärki ylittää laatikon yläreunan. Piirros on luettava, mutta 360 px:ssä nuolet ovat lähellä toisiaan; hieman suurempi väli painon ja tukivoiman välillä auttaisi.
-- Muutos on vain piirrossa. Tekstit, ohjaimet ja tehtävät eivät muuttuneet, eikä tämän vuoksi löytynyt uutta pedagogista ongelmaa.
+- lesson.md:262 — declaring $48\,\text{kN}$ an exact value contradicts the significant-figure habit students are learning. — "Ilmanvastus on $96\,\text{kN}$ (kaksi merkitsevää numeroa kuten moottorin voimassa $48\,\text{kN}$) ja osoittaa taaksepäin."
+- lesson.md:66 — "kun systeeminä ovat A ja B yhdessä" is said twice in a row. — "Siksi niitä ei piirretä systeemin voimakuvioon, jossa on vain ulkopuoliset voimat."
+- inquiry.json:206 (`tormays`) — the only evidence for Ennuste 2 sits in the closed "Lisää tutkittavaa" box (shared template), and the prediction is revealed after theory, so a student can skip the data. — keep the key third-law investigation visible (shared change, not this lesson's text).
+- inquiry.json:18 — the hook also asks what happens to both stones in a collision, but only the optional reflect returns to it, with no answer. — add one theory sentence: "Kun kivi osuu toiseen, kumpikin vaikuttaa toiseen yhtä suurella, vastakkaissuuntaisella voimalla, joten kummankin liike muuttuu."
+- figures.py (`opt-crate-*`, fy4-3-fig-31-390) — at 360–390 px the friction labels sit on the dark belt and are faint. — move the labels clear of the belt.
 
 ## Checked
-Luin koko paketin: kurssin LOPS-tavoitteet ja paikan, koko lesson.md:n (ydinajatus, esimerkki, yleinen virhekäsitys, tiivistelmä), koko inquiry.json:n (koukku, kertaus, ennusteet 1 ja 2 perusteluineen, simulaatio, Koe 1 ja sen numeerinen kysymys vihjeineen ja virheineen, Johtopäätös, törmäystehtävä, reflektio, Etsi virhe, siirtotehtävä, tarkistukset 1–3 ja lähtölippu), exit-ticket.json:n ja sim-spec.md:n sekä voimakuvioiden vaatimukset.
-- Polku: koukku, ennuste, koe, teoria, esimerkki ja tarkistus pysyvät eheinä. Ennuste 1 on kiistettävissä ennen näyttöä ja Koe 1 voi kumota sen, sillä kitkaton pinta on mukana ja kaikki neljä pintaa on kirjattava. Muuttuja on yksi, pinta, ja v0 on lukittu. Palautteet korjaavat virhekäsitystä eivätkä vain toista vastausta.
-- Vastaukset eivät paljastu ennen sitoutumista. Koe 1:n numeerinen kysymys (9,0 m) vaatii säännön päättelyn taulukosta. Tehtävä 3 on piirtotehtävä ("draw") ja sen kriteerit ovat havaittavia.
-- Simulaatio, kuvat: katsoin ennen/jälkeen-kuvat (360, 390 ja 1280 px), koko simulaation 360 px:ssä sekä Tutki-näkymän 1280 px:ssä. Voimakuvio ja kuvaaja ovat selkeämmät kuin ennen. Tilannekuvan pinnat erottuvat toisistaan muullakin kuin värillä, ja nopeus on sininen nuoli tilannekuvassa, ei voimakuviossa. Teksti on käyttöohje-, malli- ja laskentalaatikoiden takana, ja leveä asettelu toimii.
-- En avannut kontaktilevyjä enkä harjoitustehtävien kuvia. Tehtävät on katselmoitu erikseen (PASS), eikä niihin koskettu.
+- Path from the prerequisite: first law, third law, system choice; slot goals only; the curling question is answered.
+- Both predictions precede their evidence; all four surfaces can refute Ennuste 1; the cart graph can refute Ennuste 2.
+- Simulation driven at 390 px (frictionless, $3\,\text{m/s}$): runs to $12\,\text{m}$ in $4{,}0\,\text{s}$, speed unchanged, matching the feedback; only $G$ and $N$ remain.
+- Koe 1 asks for a real extrapolation (slide distance against friction); its mistake feedback names each error.
+- Distractor diagrams (carts, belt crate) each carry one recognisable error that the feedback addresses.
+- `draw` task present (lamp); `identify` practised; example and trailer solution show the diagram before the equations.
+- Worked example has seven stages, one step each.
+- Checks and exit ticket test the core ideas with misconception-based options.
+- Phone captures: nothing clipped; simulation controls and readout understandable.
+- Workload fits one lesson, with secondary items optional or closed.

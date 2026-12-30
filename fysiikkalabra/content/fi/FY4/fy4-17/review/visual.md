@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9cb0de34f923201f
+CONTENT-HASH: c0a96dcc358ff4c1
 
 ## Blocking
 
 ## Polish
-- [Minor] sim, teräs uppoaa (extra-...-jalkeen-teras-uppoaa-390) — carried from before the change: the blue velocity arrow's head is not visible on the canvas because the arrow runs down past the tank floor and the bench, and its start is beside the cube, not at it. The new bench makes this more noticeable. Draw the arrow from the cube's centre and keep its head inside the tank.
-- [Minor] sim, force diagram (carried) — the labels $\overline{G}$ and $\overline{F}_\text{v}$ touch when sinking. The force diagram was not changed, so this was already there.
-- [Minor] fig-2 (carried) — the description could say that the arrow shows the coming direction.
+- [Minor] sim.js, pieni F_v (sim-t25-390, sim-t50-390, leveä näyttö: jää nousemassa) — näkyy vain pisteenä ja tunnuksena — piirrä lyhyt nuoli, jonka kärki erottuu, tai jätä tunnus pois.
 
 ## Checked
-- Delta: only the drawing code of the simulation changed. Opened the "after" captures at 1280 px (koivu-kelluu, teras-elohopea) and at 390 px (jaa-pidetty, teras-uppoaa, teras-elohopea), the "before" capture teras-uppoaa-390 for comparison, koko-360 (the whole simulation with its controls) and sim-t50-390 (motion frame).
-- The tank, cube, rod, labels, force diagram and readout are where they were. The tint over the submerged part of the cube, the water bands and the mercury sheen all read clearly and show the water level and the submerged part better than before. The mercury looks metallic and clearly different from water. The labels stay readable (contrast is fine) and nothing is clipped at 360, 390 or 1280 px.
-- Not opened: the other captures. The diff touches no text, formula or figure, and the layout and accessibility checks are clean.
+- Delta (vastusnuoli sivummalle, simulaation johdanto): contact-1 (#1–#12), sim-390, sim-t25-390, sim-t50-390, sim-1280, lab-1280.
+- Omat kaappaukset valmiista preview-sivusta 360, 390 ja 1280 px: alumiini, jää, teräs ja koivu vajoamassa tai nousemassa, teräs pohjassa, mänty ja teräs elohopeassa.
+- Vajotessa F_v- ja G-tunnukset eivät osu toisiinsa; N ja F_noste erottuvat; mikään ei leikkaannu.
+- "Näkyvillä ovat astia ja kuution voimakuvio." on sujuva ja pitää paikkansa molemmissa asetteluissa.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

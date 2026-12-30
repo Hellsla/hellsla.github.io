@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: da3734c72ae89336
+CONTENT-HASH: 2f796916930ff28d
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json Käsitetehtävä (puhelin lämpenee), väärän vaihtoehdon palaute — "yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)" on kankea — ehdotus: "…pienenee yhtä paljon kuin valon, äänen ja lämpöenergian energia yhteensä kasvaa; lopulta se kaikki on lämpöenergiaa." (ei muuttunut tässä diffissä)
 
 ## Checked
-- delta: yksi muuttunut Pysähdy-kysymys ("Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?"); luettu lähteestä ja diffistä, korjattu muoto on sujuvampi ja kieliopillisesti oikea, luvut ja yksiköt ennallaan LaTeXissa.
-- Avattu fy2-2-theory-1280-2 (yksikkö- ja kerrannaisyksikköosio kuvineen): asettelu ehjä, kuvaa ei muutettu.
+- Delta (simulation buttons step relative to the view): fy2-2-sim-390, fy2-2-lab-1280, contact-1.
+- Own 390 px captures of the built preview after ▲, ▲, ▼: labels apart and unclipped, "below the view" message correct, no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

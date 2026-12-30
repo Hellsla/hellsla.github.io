@@ -44,7 +44,7 @@ $$
 **Conversions:** The units go along with the numbers: $\tfrac{\text{kW}}{\text{m}^2} \cdot \text{m}^2 = \text{kW}$, so the result comes directly in kilowatts and no conversions are needed.
 
 **Substitution:** $P = 0.210 \cdot 1.00\,\tfrac{\text{kW}}{\text{m}^2} \cdot 20.0\,\text{m}^2 = 0.210 \cdot 20.0\,\text{kW} = 4.20\,\text{kW}$
-**Answer:** $4.20\,\text{kW}$, three significant figures, because the area $20.0\,\text{m}^2$, the radiation power $1.00\,\tfrac{\text{kW}}{\text{m}^2}$ and the efficiency $0.210$ all have three figures.
+**Answer:** $4.20\,\text{kW}$, three significant figures, because the area $20.0\,\text{m}^2$, the intensity $1.00\,\tfrac{\text{kW}}{\text{m}^2}$ and the efficiency $0.210$ all have three figures.
 **Reasonableness:** Radiation of $20.0\,\text{kW}$ hits the panel, and about a fifth of it ($0.210 \approx 0.2$) is $\approx 4\,\text{kW}$. The rest, $$\begin{aligned} &20.0\,\text{kW} - 4.20\,\text{kW} \\ &= 15.8\,\text{kW} \end{aligned}$$, heats the panel or is reflected away. On the roof of a detached house $4\,\text{kW}$ is a usual peak power in clear weather.
 
 ## fy3-15-L1-04
@@ -64,7 +64,7 @@ $$ Here $P_\text{o}$ is the input power coming into the step and $P_\text{a}$ th
 **Conversions:** Not needed: all powers are in megawatts.
 
 **Substitution:** $P_\text{h} = 350\,\text{MW} - 150\,\text{MW} = 200\,\text{MW}$
-**Answer:** The power decreases the most in the steam cycle, where $200\,\text{MW}$ is transferred to the surroundings as heat. The ends of the bars $P_1$ and $P_2$ lie exactly on gridlines, so the readings $350\,\text{MW}$ and $150\,\text{MW}$ are whole megawatts with three figures, and the result $200\,\text{MW}$ has three significant figures.
+**Answer:** The power decreases the most in the steam cycle, where $200\,\text{MW}$ is transferred to the surroundings as heat. The ends of the bars $P_1$ and $P_2$ lie exactly on gridlines, so the readings are $350\,\text{MW}$ and $150\,\text{MW}$. The result $200\,\text{MW}$, read from a graph, is accurate to about two significant figures.
 **Reasonableness:** The losses of the steps add up to $$\begin{aligned} &50 + 200 + 10 \\ &= 260\,\text{MW} \\ &= P_\text{o} - P_3 \\ &= 400\,\text{MW} - 140\,\text{MW} \end{aligned}$$, so the balance works out. The efficiency of the steam cycle is $150 / 350 \approx 0.43$, which suits a steam cycle, and its loss is over $75\,\%$ of the waste heat of the whole plant.
 
 ## fy3-15-L1-05
@@ -74,7 +74,7 @@ $$ Here $P_\text{o}$ is the input power coming into the step and $P_\text{a}$ th
 **Formula:** $\eta_\text{tot} = \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}$
 **Conversions:** All powers are in megawatts and the units cancel. The result is multiplied by a hundred to give a percentage.
 **Substitution:** $\eta_\text{tot} = \dfrac{75.0\,\text{MW} + 150\,\text{MW}}{250\,\text{MW}} = \dfrac{225\,\text{MW}}{250\,\text{MW}} = 0.900 = 90.0\,\%$
-**Answer:** $90.0\,\%$, three significant figures, because all powers are given to the nearest megawatt and the sum $75.0 + 150 = 225\,\text{MW}$ keeps the same precision; so the quotient $225/250$ has three figures.
+**Answer:** $90.0\,\%$, three significant figures, because the electric power is given to $0.1\,\text{MW}$ and the others to the nearest megawatt, and the sum $75.0 + 150 = 225\,\text{MW}$ keeps the same precision; so the quotient $225/250$ has three figures.
 **Reasonableness:** The result is in the usual range of 85–$90\,\%$ for combined production. The power of waste heat is $$\begin{aligned} &250\,\text{MW} - 225\,\text{MW} \\ &= 25\,\text{MW} \end{aligned}$$, and $225 + 25 = 250$, so the balance works out. The share of electricity is only $\dfrac{75.0\,\text{MW}}{250\,\text{MW}} = 30\,\%$, so the electrical efficiency is lower than in a condensing power plant.
 
 ## fy3-15-L1-06
@@ -164,7 +164,7 @@ $$
 **Conversions:** $270\,\text{MW} = 270 \cdot 10^6\,\text{W}$ and $1\,\text{W} = 1\,\tfrac{\text{J}}{\text{s}}$. The change in temperature $9.00\,\text{K}$ is the same in kelvins and in degrees Celsius. At the end $1\,\text{t} = 1000\,\text{kg}$.
 **Substitution:** $q_m = \dfrac{270 \cdot 10^6\,\text{W}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 9.00\,\text{K}} = 7159.9\,\tfrac{\text{kg}}{\text{s}} = 7.1599\,\tfrac{\text{t}}{\text{s}}$
 **Answer:** $7.16\,\tfrac{\text{t}}{\text{s}}$, three significant figures, because the change in temperature $9.00\,\text{K}$ and the specific heat capacity $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ have three figures and the power $270\,\text{MW}$ is given to the nearest megawatt.
-**Reasonableness:** Check: $$\begin{aligned} &4190 \cdot 7160 \cdot 9.00\,\text{W} \\ &= 2.70 \cdot 10^8\,\text{W} \end{aligned}$$. The water flow corresponds to about $7\,\tfrac{\text{m}^3}{\text{s}}$, which is the discharge of a small river. A condensing power plant needs a large amount of cooling water on the shore, and that is why they are built on the coast or by a river.
+**Reasonableness:** Check: $$\begin{aligned} &4190 \cdot 7160 \cdot 9.00\,\text{W} \\ &= 2.70 \cdot 10^8\,\text{W} \end{aligned}$$. The water flow corresponds to about $7\,\tfrac{\text{m}^3}{\text{s}}$, which is the discharge of a small river. Condensing power plants need a large amount of cooling water, and that is why they are built on the coast or by a river.
 
 ## fy3-15-L2-05
 **Given:** from the table, in 2023 the energy of the fuel $E_\text{o} = 2450\,\text{GWh}$, electricity $E_\text{s} = 735\,\text{GWh}$ and district heating $E_\text{k} = 1470\,\text{GWh}$; the values for 2021 and 2022 are in the table
@@ -172,7 +172,7 @@ $$
 **Principle:** In a combined heat and power plant both electricity and district heating are put to use, so both are counted in the overall efficiency. The ratio is the same for energies as for powers, because the plant runs for the same time.
 **Formula:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ and $\eta_\text{tot} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
 **Conversions:** All energies are in gigawatt-hours, so the units cancel and no conversions are needed. The results are multiplied by one hundred to get percentages.
-**Substitution:** In 2023 the sum of electricity and district heating is $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, so $\eta_\text{tot} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0.900 = 90.0\,\%$. The electrical efficiencies are $\eta_\text{s} = \tfrac{840}{2400} = 35.0\,\%$ (2021), $\tfrac{800}{2500} = 32.0\,\%$ (2022) and $\tfrac{735}{2450} = 30.0\,\%$ (2023). The overall efficiencies are $\tfrac{2030}{2400} = 84.6\,\%$ (2021) and $\tfrac{2210}{2500} = 88.4\,\%$ (2022).
+**Substitution:** In 2023 the sum of electricity and district heating is $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, so $\eta_\text{tot} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0.900 = 90.0\,\%$. The electrical efficiencies are $\eta_\text{s} = \tfrac{840}{2400} = 35.0\,\%$ (2021), $\tfrac{800}{2550} = 31.4\,\%$ (2022) and $\tfrac{735}{2450} = 30.0\,\%$ (2023). The overall efficiencies are $\tfrac{2030}{2400} = 84.6\,\%$ (2021) and $\tfrac{2210}{2550} = 86.7\,\%$ (2022).
 **Answer:** $90.0\,\%$, three significant figures like the energies in the table.
 **Reasonableness:** The overall efficiency is at most $100\,\%$ and greater than the electrical efficiency, as it should be. In 2023 the waste heat is $$\begin{aligned} &2450\,\text{GWh} - 2205\,\text{GWh} \\ &= 245\,\text{GWh} \end{aligned}$$, about a tenth.
 
@@ -325,7 +325,7 @@ The boiler has to produce $$\begin{aligned} &200\,\text{MW} - 175.0\,\text{MW} \
 **Given:** $P_\text{o} = 2700\,\text{MW}$, $P_\text{s} = 900\,\text{MW}$, water flow $q_m = 38.0\,\text{t/s}$ and $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; from the table the temperatures in and out in January $1.2\,{}^\circ\text{C}$ and $12.1\,{}^\circ\text{C}$, in April $3.5\,{}^\circ\text{C}$ and $14.2\,{}^\circ\text{C}$, in July $17.8\,{}^\circ\text{C}$ and $28.4\,{}^\circ\text{C}$ and in September $12.3\,{}^\circ\text{C}$ and $23.2\,{}^\circ\text{C}$
 **Find:** the heat power $P_\text{L}$ transferred to the condenser in megawatts
 **Principle:** The heat of the condenser warms the cooling water, and the quantity of heat is $Q = cm\,\Delta T$ as long as the water stays liquid. Power is the quantity of heat per unit of time, so $P_\text{L} = c\,q_m\,\Delta T$. The rise in temperature varies slightly from month to month, so the average is used.
-**Reading the graph:** From the table the rise $\Delta T = T_\text{out} - T_\text{in}$ is calculated for each month: January $10.9\,\text{K}$, April $10.7\,\text{K}$, July $10.6\,\text{K}$ and September $10.9\,\text{K}$. A temperature difference is the same on the Celsius and Kelvin scales.
+**Reading the table:** From the table the rise $\Delta T = T_\text{out} - T_\text{in}$ is calculated for each month: January $10.9\,\text{K}$, April $10.7\,\text{K}$, July $10.6\,\text{K}$ and September $10.9\,\text{K}$. A temperature difference is the same on the Celsius and Kelvin scales.
 **Formula:** $$\begin{aligned} \Delta T_\text{avg} &= \dfrac{\Sigma\,\Delta T}{4} \\
 Q &= c m \Delta T_\text{avg} \\
 P_\text{L} &= \dfrac{Q}{t} \\
@@ -365,13 +365,13 @@ $$
 **Formula:** $P_2 = \eta_2 P_1$, so $\eta_2 = \dfrac{P_2}{P_1}$
 **Conversions:** Both powers are in $\text{MW}$, so the unit cancels; the efficiency as a percentage is obtained by multiplying by one hundred.
 **Substitution:** $\eta_2 = \dfrac{150\,\text{MW}}{350\,\text{MW}} = 0.4286 = 42.86\,\%$
-**Answer:** $\eta_2 \approx 42.9\,\%$, three significant figures: the ends of the bars $P_1$ and $P_2$ lie exactly on gridlines, so the readings $350\,\text{MW}$ and $150\,\text{MW}$ are whole megawatts with three figures.
+**Answer:** $\eta_2 \approx 43\,\%$, two significant figures, because the powers are read from a graph with a grid spacing of $50\,\text{MW}$.
 **Reasonableness:** The efficiency is below $100\,\%$ and typical of a steam cycle. An independent check: the efficiency of the boiler is $350/400 = 0.875$ and that of the generator and transformer $140/150 = 0.933$, so the efficiency of the whole chain is $0.875 \cdot 0.4286 \cdot 0.933 = 0.350 = 140/400$, which matches.
 
 ## fy3-15-L2-10
 **Given:** electric power $P_\text{s} = 200\,\text{MW}$, efficiency $\eta = 0.400$, heating value $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, time $t = 1\,\text{day}$
 **Find:** the order of magnitude of the mass $m$ of coal burned in a day
-**Principle:** Efficiency links the electric power to the fuel power, $\eta = P_\text{s}/P_\text{o}$. The energy released by the fuel is $E = Hm$, and it equals fuel power times time, $E = P_\text{o}t$. An order of magnitude is enough, so the result is rounded to the nearest power of ten.
+**Principle:** Efficiency links the electric power to the fuel power, $\eta = P_\text{s}/P_\text{o}$. The energy released by the fuel is $E = Hm$, and it equals fuel power times time, $E = P_\text{o}t$. An order of magnitude is enough. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.
 **Model answer:** Fuel power:
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$
@@ -384,5 +384,5 @@ $m = \dfrac{P_\text{o}\,t}{H}$
 
 $$\begin{aligned} m &= \dfrac{5.00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text{s}}{2.5 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}} \\ &= 1.728 \cdot 10^{6}\,\text{kg} = 1728\,\text{t} \end{aligned}$$
 
-The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$, so the order of magnitude is $10^{3}\,\text{t}$. The factor $1.7$ is well below the midpoint, so the nearest power of ten is $10^{3}\,\text{t}$ both linearly and on a power-of-ten scale. The other options come from errors: $10^{2}\,\text{t}$ from using an hour instead of a day, $10^{4}\,\text{t}$ from reading the heating value a tenth too small and $10^{6}\,\text{t}$ from reading it a thousand times too small.
+The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{t}$. The other options come from errors: $10^{2}\,\text{t}$ from using an hour instead of a day, $10^{4}\,\text{t}$ from reading the heating value as a tenth of its actual value and $10^{6}\,\text{t}$ from reading it a thousand times too small.
 **Reasonableness:** Rough estimate: coal is burned at $\tfrac{5 \cdot 10^{8}}{2.5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}}$, that is $20\,\tfrac{\text{kg}}{\text{s}}$, and a day has about $10^{5}\,\text{s}$, so the consumption is about $2 \cdot 10^{6}\,\text{kg}$, which matches the result. It is about $35$ train wagons ($50\,\text{t}$ each), a believable amount for a large power plant.

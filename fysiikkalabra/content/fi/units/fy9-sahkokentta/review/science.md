@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 48cae6bb815d65a9
+CONTENT-HASH: 9fb5511562730f67
 
-Delta review: the hints on the 30 written parts of sovella/tasks.json (s1–s8), against each part's criteria, model solution and answer.
+Delta review of the changed texts, rubric lines and hints of the Sovella tasks s1, s3, s4, s5, s6, s7 and s8, the answer key of s8 c and the description of the s3 graph (Finnish); round 2: the "Kysytty"/"Find" lines of s4 b, s4 c and s8 d; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. s7 b, hint 2 (fi): the hint writes $F_E = QE$, the rubric $F = qE$. Same physics; optional replacement for one symbol set: "Sähköinen voima on $F = qE$ ja Newtonin toinen laki $F = ma$. Alfahiukkasen varaus on $q = 2e$."
+None.
 
 ## Checked
-- Every hint's model, symbols and sign conventions agree with the rubric: s1 ($\tan\alpha = F_\text{s}/mg$, $\sin\alpha = \tfrac{r/2}{L}$, small-angle $r^3 = \tfrac12 r_0^3$ route), s2 (charge conserved after disconnection, $C' = \varepsilon_\text{r}C$), s3 ($C$ vs $1/d$, intercept = stray capacitance), s4 (step voltage, $12\,\text{kV}$ to earth, not $20\,\text{kV}$), s5 ($P = UI$ at one load, $\eta = P/GA$), s6 ($eU = \tfrac12 mv^2$, $I = Ne$, $F = \dot m v$, $F = 2P/v$), s7 (field toward decreasing $V$, zero-level shift), s8 (series, $U_\text{D} \approx 2{,}2\,\text{V}$, round $R_\text{min}$ up).
-- Recomputed every number a hint states: $0{,}50\,\text{g} = 5{,}0\cdot10^{-4}\,\text{kg}$; $1\,\text{pF·mm} = 10^{-15}\,\text{F·m}$; $A = 0{,}0400\,\text{m}^2$; $5\,\text{cm} = 5\cdot10^{-5}\,\text{km}$; $60\,\text{cm}^2 = 0{,}0060\,\text{m}^2$; $30\cdot24\cdot3600\,\text{s}$; xenon $5{,}64\,\text{kg}$ < 1 % of $650\,\text{kg}$ (supports s6 c hint 3); $\tfrac12\dot m v^2 = UI = 1{,}76\,\text{kW}$ (s6 d); $0{,}030\,\text{A}$. All correct.
-- No hint states a part's final answer.
-- LaTeX for numbers with units, decimal commas.
+- s1: point-charge model now stated as given. Own values: 0.493 mN, 18.74 nC, 1.17 · 10¹¹ electrons per ball; exact d = 6.354 cm, so 6.4 cm is right beside the approximation 6.3 cm.
+- s3 a: C · d = 375, 390, 398, 420, 436, 465, 492 pF·mm, growing throughout; ratios 0.531, 0.548, 0.586. Hint, rubric, solution and graph description agree; no limit value is claimed.
+- s3 c: 354.0 pF·mm / 0.0400 m² = 8.85 · 10⁻¹² F/m, rounded 8.9; own least-squares line 353.7 pF·mm gives 8.84, so 8.8 is rightly accepted. Field: 8.8, 8.85, 8.9 and 8.9e-12 F/m accepted, 9.3 not. No ±0.3 left.
+- s4 b: 20 kV/√3 = 11.5 kV ≈ 12 kV, d = 4.0 mm; peak 17.0 kV gives 5.7 ≈ 6 mm. "Certain" is gone; model and effective value are named. s4 a: 1.5 mV.
+- s5 b: 0.989 W, 16.5 %; report 21.35 %. The light intensity was assumed, so "not sufficiently justified" is the right conclusion.
+- s6 c: 349.1 m/s, 5.64 kg, 0.87 % of the mass, 76 kg for the chemical engine. A slow spiral outwards does lower the orbital speed.
+- s7 a common error: 250/5.0 = 50 V/cm = 5.0 kV/m.
+- s8 c: 3.8 V / 0.030 A = 126.7 Ω. Field (key 128.3 ± 2.8 %): 125 (curve read as 2.25 V), 126.7, 127 and 130 accepted; 122 and 124 "close", 200 wrong. s8 d: the series-resistor question matches the rubric.
+- The Finnish text is the source; all numbers of its solutions and tasks were compared with the other two languages by script.
+- Round 2: only these three lines changed since round 1. They now name the safe-distance question (s4 b), where to report the damage (s4 c; resolves the round 1 polish item) and why the LED needs a series resistor (s8 d). Each is asked, answered in the model answer and scored in the rubric. Same in all three languages.

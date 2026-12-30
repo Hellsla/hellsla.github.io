@@ -471,7 +471,7 @@ $$. Tulos on sama. Kiihtyvyys on valtava, koska protonin massa on hyvin pieni. V
 ## fy9-magnetismi-valo-s7
 
 ### a)
-**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $\ell = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
+**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $l = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
 **Kysytty:** protonien vauhti $v$ ja sen vertailu valon nopeuteen
 **Periaate:** Kiihdytyksen jälkeen protonit kiertävät rengasta vakiovauhdilla. Siksi vauhti on kuljettu matka jaettuna ajalla, joka matkaan kului (luku *Ympyrärata: jaksonaika ja ratanopeus*). Yhdellä kierroksella protoni kulkee kehän pituuden. Sekunnissa se kulkee siis matkan $s = Nl$.
 **Kaava:** $v = \dfrac{s}{t} = \dfrac{Nl}{t}$
@@ -981,7 +981,7 @@ $$
 Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkaissuuntaiset. Vain nopeudella $v = E/B_1$ voimien summa on nolla, ja ioni jatkaa suoraan aukkoon. Nopeampi ioni taipuu magneettisen voiman suuntaan ja hitaampi sähköisen voiman suuntaan. Kumpikaan ei pääse aukosta. Kaikilla läpi päässeillä ioneilla on siis sama nopeus, ja säde riippuu vain massasta.
 
 ### Yleisiä virheitä
-- a-kohdassa etäisyys jää muuntamatta senttimetreistä metreiksi. Silloin sähkökenttä on tuhat kertaa liian pieni.
+- a-kohdassa etäisyys jää muuntamatta senttimetreistä metreiksi. Silloin sähkökenttä on sata kertaa liian pieni.
 - b-kohdassa massana käytetään kilogrammoina lukua $20$. Tai atomimassayksikköä ei muunneta kilogrammoiksi.
 - c-kohdassa lasketaan erotus $r_{22} - r_{20}$ eikä läpimittojen erotusta. Osumakohdat ovat läpimitan päässä tulokohdasta.
 - d-kohdassa sanotaan, että valitsin "hidastaa" ioneja. Valitsin ei muuta läpi pääsevien ionien nopeutta. Se päästää läpi vain yhden nopeuden.
@@ -1153,7 +1153,7 @@ $$
 **Järkevyys:** Aika $2{,}0\,\text{ms}$ on kymmenesosa jaksosta ($20\,\text{ms}$). Siksi kulma on $36^\circ$ ja jännite on huippuarvon osassa $\sin 36^\circ = 0{,}59$. Jännite on huippuarvoa pienempi ($191\,\text{V} < 325\,\text{V}$). Se on vielä nousussa, koska kulma $36^\circ$ on pienempi kuin $90^\circ$.
 
 ### Yleisiä virheitä
-- a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona. Silloin tehollinen arvo on $\sqrt{2}$ kertaa liian suuri ($24{,}0\,\text{V}$).
+- a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona. Silloin tehollinen arvo on kaksi kertaa liian suuri ($24{,}0\,\text{V}$).
 - b-kohdassa keskiteho lasketaan huippuarvolla tai suurin teho tehollisella arvolla. Keskiteho kuuluu laskea tehollisen arvon neliöllä.
 - c-kohdassa sanotaan, että keskiarvo on nolla, ja päätellään tästä, ettei vastus lämpene. Teho riippuu kuitenkin jännitteen neliöstä.
 - d-kohdassa laskin on asteissa, vaikka kulma on annettu radiaaneina, tai päinvastoin. Silloin saadaan $$
@@ -1294,7 +1294,7 @@ P &= 0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
 \end{aligned}
 $$
 **Vastaus:** Nopeus on $v \approx 0{,}15\,\text{m/s}$ ja teho on $P \approx 17\,\text{mW}$. Tuloksissa on kaksi merkitsevää numeroa, kuten massassa ja ajassa.
-**Järkevyys:** Nopeus on noin $3\,\%$ vapaan pudotuksen loppunopeudesta ($4{,}4\,\text{m/s}$). Tämä vastaa aikojen suhdetta $0{,}45/6{,}8$. Teho on pieni, koska magneetti on kevyt ja liike on hidasta. Yksikkö: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{W}$.
+**Järkevyys:** Nopeus on noin $7\,\%$ vapaan pudotuksen keskinopeudesta ($2{,}2\,\text{m/s}$). Tämä vastaa aikojen suhdetta $0{,}45/6{,}8$. Teho on pieni, koska magneetti on kevyt ja liike on hidasta. Yksikkö: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{W}$.
 
 ### c)
 **Kysytty:** miksi magneetti putoaa hitaasti kuparisessa putkessa ja mihin sen potentiaalienergia muuttuu
@@ -1308,11 +1308,11 @@ Potentiaalienergia ei katoa. Pyörrevirrat kulkevat kuparin resistanssin läpi, 
 ### d)
 **Kysytty:** putoamisaika rakoputkessa ja magneetin kääntämisen vaikutus
 **Periaate:** Pyörrevirta tarvitsee suljetun reitin (luku *Lenzin laki ja pyörrevirrat*). Lenzin laki vastustaa vuon muutosta riippumatta kentän suunnasta.
-**Mallivastaus:** Pitkittäinen rako katkaisee kuparirenkaat, joten virta ei voi kiertää putken ympäri. Pyörrevirrat heikkenevät ja kulkevat vain pieninä silmukoina raon vierellä. Vastusvoima on pieni, ja magneetti putoaa lähes vapaasti. Putoamisaika on lähellä aikaa $0{,}45\,\text{s}$, vähän sitä pidempi.
+**Mallivastaus:** Pitkittäinen rako estää virtaa kiertämästä koko putken ympäri. Pyörrevirrat eivät silti häviä. Magneetin yläpuolella virta kiertää yhteen suuntaan ja alapuolella toiseen suuntaan. Siksi virta pääsee sulkeutumaan raon reunoja pitkin. Vastusvoima pienenee vähän. Magneetti putoaa nopeammin kuin ehjässä putkessa, mutta selvästi hitaammin kuin vapaassa pudotuksessa.
 
 Jos magneetti käännetään toisin päin, vuo muuttuu samalla nopeudella. Vain kentän suunta on toinen. Induktiovirran kiertosuunta vaihtuu. Lenzin lain mukaan virran kenttä vastustaa silti vuon muutosta, joten vastusvoima ja putoamisaika pysyvät samoina.
 
-Ennusteen voi testata mittaamalla putoamisajan rakoputkessa ja vertaamalla sitä ehjän putken aikaan.
+Ennusteen voi testata mittaamalla putoamisajan rakoputkessa ja vertaamalla sitä ehjän putken ja muoviputken aikoihin.
 
 ### Yleisiä virheitä
 - a-kohdassa putoamisaika lasketaan kaavalla $t = \sqrt{s/g}$ tai $t = s/g$.

@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5d77f8e0c894b7d4
-SCOPE: delta added-exercise from a87d1199dc24605e base 16be6589b711
+CONTENT-HASH: ecba366f62d5c474
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy5-3-L1-12 solution, "Arvio päässä": the rough estimate ends at v ≈ 4,4·10^2 m/s while the correct-choice feedback and "Tarkempi lasku" say 4,6·10^2 m/s; say "noin 4,4·10^2 m/s" in the feedback for consistency.
+- [Minor] solutions.md satellite task (3-18) Järkevyys — the substitution gives $3074{,}5\,\text{m/s}$ but the check multiplies $3075\,\text{m/s}$ — use one value (for science: confirm the rounding).
+- [Minor] figure fy5-3/karuselli (3-10, 3-20; unchanged) — the label $r_\text{B} = 1{,}80\,\text{m}$ crosses the circle outline, and the outline is slightly cut at top and bottom — widen the viewBox margin and keep the label inside.
+- [Minor] exercises.json 3-12, feedback of $10^{2}$ — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
+- [Minor] exercises.json 3-19 task text (unchanged) — straight quotes around the student's solution — use ”…”.
 
 ## Checked
-- Opened fy5-3-open-exercises-1280-11.png and -12.png: KaTeX clean, chains aligned at "=", nothing clipped, order principle → formula → substitution → result → check holds.
-- The `{D}` defect of round 1 is fixed (exercises.json line 170 reads $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$).
-- The other exercises were not re-reviewed (delta).
+- Delta; standard captures current for this hash.
+- open-exercises L1 -7…-12, L2 -4…-8, L3 -1…-9 (satellite, Kourou, CD, 3-12 estimate, 3-20 wording): layout and maths intact, nothing clipped in changed rows.
+- Core card with solutions open (own element screenshot from preview/, 1280 window): 3-1, 3-6, 3-17 and the record-player task.
+- The corrected pick-in feedback (shown only after a wrong answer) judged from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
-
-(Written by the coordinator from the visual reviewer's returned report; the reviewer had no write step in its instructions.)
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e2a89e3d7bac1044
+CONTENT-HASH: 0edbb43d7e504139
 
 ## Blocking
-
-(none)
+None.
 
 ## Polish
-
-(none)
+None.
 
 ## Checked
-
-- L1-02: the 222 hint is now a question ("how many nucleons leave with the alpha particle?"). It names the misconception (A unchanged), points to the principle and does not give 218. Protected teacher wording, not contested.
-- Removing the 220 distractor leaves L1-02 with one real mistake; the other tasks' mistakes are unchanged and still match answers.py.
-- The change touches nothing else (levels, solutions, language, phone layout); the previous pass stands.
+- Delta: "Fotonin energia on vähän pienempi …" now names its subject; "elektroninsieppaus" spelled as in the lesson.
+- L2-09: the answer sentence gives 2158,6 keV, matching the answer field, with the addition rule as reason.
+- The L3 significant-figures sentence now justifies three figures from the given levels; clear.
+- exercises.json change is teacher-approved text; levels and figure unchanged.
+- Round: 1.

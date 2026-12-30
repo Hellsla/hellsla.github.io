@@ -1,6 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d5e62f5155f5e995
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 814b2fedf0a01acb
 
-1. Blocking: none
-2. Checked: 2018 baseline and the 17.6 MeV mass defect: both answerable, one idea each, answers teach reasons. Polish: the mass-defect box repeats a basic idea; confirm no identical check in inquiry.json. Reading level, length, question-last order and position (not inside a derivation or list) judged from the diff only.
+## Blocking
+None.
+
+## Polish
+- (carried over) check-2, first option: "the 2016 baseline, with 2025, had not yet been replaced" is terse; write "with first plasma in 2025".
+- (carried over, not re-checked) the Stop and think box on the mass defect repeats a basic idea.
+
+## Checked
+Delta review of commit 7cf42db1bc, not a full review. Read the changed table row (7 of 9, November 2026) with the table and its heading, the source row, check 1 ("In July 2026 a sixth vessel module was installed" is dated and still a correct result) and the tasks that compare an article with November 2026. None contradicts the new figure.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6ff1dcd6c1f24b76
+CONTENT-HASH: cab573295e8d8721
 
 ## Blocking
 None.
@@ -7,5 +7,7 @@ None.
 ## Polish
 None.
 
-## Checked (delta 2026-11-18)
-Table headers only: $(t_2 - t_1)_k$ with the subscript explained in the sentence before the table, $\overline{t_2 - t_1}$ for the mean (overline is not used for another quantity in this investigation). Units and meaning unchanged.
+## Checked (delta, 2026-12-23)
+- Time in seconds before the fit: with $d$ in metres the slope of $d$ against $t_2 - t_1$ is in m/s. Correct, and it agrees with the ms columns of the table.
+- `fy5-14` teaches what affects the speed of sound (medium, temperature) and the two-microphone method; `fy5-16` teaches hearing damage. Both `why` texts hold.
+- Read investigation.md and teacher.md through: model conditions, constant-error argument and uncertainty rules agree with the change.

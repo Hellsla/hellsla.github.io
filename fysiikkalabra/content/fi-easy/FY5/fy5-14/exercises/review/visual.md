@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e30e1c2845449ab0
-SCOPE: delta added-exercise from 089bb944e1a97cda base 16be6589b711
+CONTENT-HASH: efb08087c0e156a0
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md fy5-14-L2-06 Aineiston käsittely at 390 px — stacked inline fractions make the lines crowded (unchanged text) — set the four ratios in display.
 
 ## Checked
-- Delta: fy5-14-L1-11 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- Delta: element captures of task 14-17 (fy5-14-L2-06) with answer and solution open, at 390 and 1280 px, taken from the current preview page (capture stamp matches this hash).
+- New wording "kolmannen piikin voimakkuus on 0,80" (Vastaus) renders, is consistent with the task text and table caption; layout intact (the stage bar over the element capture is the sticky header).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

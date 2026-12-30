@@ -64,14 +64,13 @@
         {
           "text": "The work doubles.",
           "correct": true,
-          "feedback": "The model values support this: over $10\\,\\text{m}$ $W = 600\\,\\text{J}$ and over $20\\,\\text{m}$ $W = 1200\\,\\text{J}$. The same force over twice the distance does twice the work, $W = Fs$."
+          "feedback": "This is exactly what happens in the model: over $10\\,\\text{m}$ $W = 600\\,\\text{J}$ and over $20\\,\\text{m}$ $W = 1200\\,\\text{J}$. The same force over twice the distance does twice the work, $W = Fs$."
         },
         {
           "text": "The work becomes four times as large.",
           "feedback": "The model values show a doubling, not a fourfold increase. Four times the work would need both the force and the distance to double; now only the distance changed."
         }
-      ],
-      "optional": true
+      ]
     },
     {
       "id": "pred-2",
@@ -92,7 +91,7 @@
         {
           "text": "The work is the same, but the power falls to a quarter.",
           "correct": true,
-          "feedback": "The model values support this: $W = 600\\,\\text{J}$ in both, and the power $P = W/t$ drops from $120\\,\\text{W}$ to $30\\,\\text{W}$ when the time becomes four times as long."
+          "feedback": "This is exactly what happens in the model: $W = 600\\,\\text{J}$ in both, and the power $P = W/t$ drops from $120\\,\\text{W}$ to $30\\,\\text{W}$ when the time becomes four times as long."
         },
         {
           "text": "The work and the power stay the same.",
@@ -110,17 +109,17 @@
       "type": "choice",
       "layout": "models",
       "title": "Prediction 3: the backpack in the corridor",
-      "prompt": "You carry a backpack that weighs $98\\,\\text{N}$ for $20\\,\\text{m}$ along a level corridor at a steady speed. Three students explain how much work your supporting force does on the backpack. Who is right? The simulation does not test this, because in it the force is always in the direction of motion; compare your prediction with the model and the figure in the Theory summary.",
+      "prompt": "You carry a backpack that weighs $98\\,\\text{N}$ for $20\\,\\text{m}$ along a level corridor at a steady speed. Three students explain how much work your supporting force does on the backpack. Who is right? The simulation does not test this, because in it the force is always in the direction of motion; compare your prediction with the model and the figure in the Theory section.",
       "justify": true,
       "choices": [
         {
-          "text": "Aino: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2.0\\,\\text{kJ} \\end{aligned}$$, because the force acts over the whole distance.",
-          "feedback": "The formula $W = Fs$ holds only when the force is in the direction of motion. The supporting force points up, but the backpack moves sideways. Come back to this in the Theory summary."
+          "text": "Bea: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2.0\\,\\text{kJ} \\end{aligned}$$, because the force acts over the whole distance.",
+          "feedback": "The formula $W = Fs$ holds only when the force is in the direction of motion. The supporting force points up, but the backpack moves sideways. Come back to this in the Theory section."
         },
         {
-          "text": "Bea: $W = 0$, because the force is perpendicular to the motion and no energy is transferred to the backpack.",
+          "text": "Aino: $W = 0$, because the force is perpendicular to the motion and no energy is transferred to the backpack.",
           "correct": true,
-          "feedback": "Exactly: a force perpendicular to the motion does no work. Your muscles still use energy to maintain the force, but that is not work done on the backpack. The evidence is in the figure and the model in the Theory summary: work is calculated only from the force in the direction of motion, and the supporting force has none."
+          "feedback": "Exactly: a force perpendicular to the motion does no work. Your muscles still use energy to maintain the force, but that is not work done on the backpack. The evidence is in the figure and the model in the Theory section: work is calculated only from the force in the direction of motion, and the supporting force has none."
         },
         {
           "text": "Cem: The work is something between zero and $2.0\\,\\text{kJ}$, because part of the force is in the direction of motion.",
@@ -169,6 +168,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Experiment 2: only the time changes",
       "intro": "Test prediction 2. Now the force and distance are constant and only the time changes. Record the work and power for at least two times, for example $5\\,\\text{s}$, $10\\,\\text{s}$ and $20\\,\\text{s}$. What happens to the work? And to the power?",
       "initial": {
@@ -207,7 +207,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "In two or three sentences, write what you can conclude from your tables: how did the work depend on distance and on time, and how did the power depend on time? Did the results support your prediction 2? Finally, think about why the simulation readings alone do not prove the formula $W = Fs$ correct.",
+      "prompt": "In two or three sentences, write what you can conclude from your tables: how did the work depend on distance and on time, and how did the power depend on time? Did the results support your prediction 2? Finally, think about why the simulation readings alone do not prove the formula $W = Fs$ correct. Also say whether the numbers are model values or measured results.",
       "model": "When only the distance doubled, the work also doubled (for example $600\\,\\text{J} \\to 1200\\,\\text{J}$): work is directly proportional to distance. When only the time changed, the work stayed at $600\\,\\text{J}$, but the power decreased ($5\\,\\text{s}$: $120\\,\\text{W}$, $20\\,\\text{s}$: $30\\,\\text{W}$): work does not depend on time, power does. The simulation calculates its readings from the formula $W = Fs$, so it shows what the model predicts but does not prove the model. Experimental justification comes from real measurements, such as Joule's experiment below.",
       "criteria": [
         "I described how the work changed when the distance changed and that it stayed the same when the time changed.",
@@ -262,7 +262,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Return to your predictions",
-      "prompt": "Compare your predictions with your measurements and with the model $W = Fs$. Also return to the opening question: why is carrying a backpack along a level corridor not work in the physics sense, even though your shoulders get tired?",
+      "prompt": "Compare your predictions with the simulation readings and with the model $W = Fs$. Also return to the opening question: why is carrying a backpack along a level corridor not work in the physics sense, even though your shoulders get tired?",
       "predictions": [
         "pred-1",
         "pred-2",
@@ -290,17 +290,13 @@
           "feedback": "The joule is the unit of work, and $1\\,\\text{J} = 1\\,\\text{N}\\cdot\\text{m}$. The unit is correct; the error is elsewhere."
         },
         {
-          "text": "The force is not $40\\,\\text{N}$ over the whole distance. The work is the area of the triangle under the $(s, F)$ graph, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0.20\\,\\text{m} = 4.0\\,\\text{J}$.",
+          "text": "The force is not $40\\,\\text{N}$ over the whole distance.",
           "correct": true,
-          "feedback": "Correct. $W = Fs$ holds for a constant force. When the force increases steadily from zero, the average force is half of the peak value, and the work is half of the student's result."
+          "feedback": "Correct. $W = Fs$ holds for a constant force. When the force increases steadily from zero, the average force is half of the peak value, and the work is half of the student's result. Here the work is the area of the triangle under the $(s, F)$ graph, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0.20\\,\\text{m} = 4.0\\,\\text{J}$."
         },
         {
           "text": "The distance should be $20\\,\\text{m}$, not $0.20\\,\\text{m}$.",
           "feedback": "The spring was stretched $20\\,\\text{cm}$, and $20\\,\\text{cm} = 0.20\\,\\text{m}$. The unit conversion is correct."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "The formula $W = Fs$ applies to a constant force. Here the force increases from zero to $40\\,\\text{N}$, so it is $40\\,\\text{N}$ only at the end of the distance."
         }
       ],
       "optional": true
@@ -370,7 +366,7 @@
         {
           "text": "About $98\\,\\text{J}$.",
           "correct": true,
-          "feedback": "Correct. In the lift the force is upwards and the motion is upwards, so $$\\begin{aligned} W &= G h \\\\ &= 98.1\\,\\text{N} \\cdot 1.0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. When carrying horizontally, the supporting force is vertical and the motion is horizontal, so the force is perpendicular to the motion and does no work."
+          "feedback": "Correct. While lifting, the force is upwards and the motion is upwards, so $$\\begin{aligned} W &= G h \\\\ &= 98.1\\,\\text{N} \\cdot 1.0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. When carrying horizontally, the supporting force is vertical and the motion is horizontal, so the force is perpendicular to the motion and does no work."
         },
         {
           "text": "About $590\\,\\text{J}$.",
@@ -382,7 +378,7 @@
         },
         {
           "text": "$0\\,\\text{J}$, because the speed of the crate does not change.",
-          "feedback": "The work done by a force does not depend on whether the speed changes. In the lift the supporting force and the displacement point in the same direction, so the force does positive work, $98\\,\\text{J}$. Only over the horizontal part is the work zero."
+          "feedback": "The work done by a force does not depend on whether the speed changes. While lifting, the supporting force and the displacement point in the same direction, so the force does positive work, $98\\,\\text{J}$. Only over the horizontal part is the work zero."
         }
       ]
     },

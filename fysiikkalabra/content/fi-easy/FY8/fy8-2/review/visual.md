@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dc87c18276f02dd9
+CONTENT-HASH: 8af5f16d829c073d
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim 1280 capture — the controls sit below the readout, in a different order than at 390 px; only a layout note, not blocking.
+(none)
 
 ## Checked
-- delta review (sim.js background gradient, teacher figure): opened fy8-2-sim-390, fy8-2-sim-1280 and fig-1-390.
-- The paper background gradient and the soft shadow under the picture are smooth. The level lines, the labels with LaTeX, the tube, the spectroscope and the spectrum bar keep their contrast and are not clipped, at either width.
-- fig-1 (slit, prism, spectrum) is clear and uncluttered at 390 px.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: round 1; contact-1, sim-390, fig-7, fig-8, fig-row-1280, intro-1280, theory-1280-1, open-ennusta-1280-1, opened Pohjatiedot at 390 px (own capture).

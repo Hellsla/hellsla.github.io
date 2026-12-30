@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Voima virtajohtimeen",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "koe": "Suora johdin on homogeenisessa magneettikentässä kohtisuorassa kenttää vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$, virta ${{I}}\\,\\text{A}$ ja kentässä olevan osan pituus ${{l}}\\,\\text{cm}$.",
+    "tanko": "Vaakasuora metallitanko on kohtisuorassa homogeenista magneettikenttää vastaan, ja tangossa kulkee sähkövirta. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$, virta ${{I}}\\,\\text{A}$ ja kentässä olevan osan pituus ${{l}}\\,\\text{cm}$.",
+    "moottori": "Sähkömoottorin käämin suora osa on kohtisuorassa homogeenista magneettikenttää vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$, virta ${{I}}\\,\\text{A}$ ja kentässä olevan osan pituus ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske johtimeen kohdistuva magneettinen voima yksikössä $\\text{mN}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\text{mT}$, $I={{I}}\\,\\text{A}$, $\\ell={{l}}\\,\\text{cm}$. Kysytty: voima $F_\\text{M}$ yksikössä $\\text{mN}$.",
+    "**Periaate.** Magneettikenttä kohdistaa virtajohtimeen voiman. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$, ja sen suunta on kohtisuorassa sekä virtaa että kenttää vastaan.",
+    "**Kaava.** $F_\\text{M}=I\\ell B$",
+    "**Muunnokset.** $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Sijoitus.** $F_\\text{M}={ {{I}}\\,\\text{A} }\\cdot{ {{l}}\\cdot10^{-2}\\,\\text{m} }\\cdot{ {{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Vastaus.** $F_\\text{M}={{a}}\\,\\text{mN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\text{A}\\cdot\\text{m}\\cdot\\text{T}=\\text{N}$. Koululaboratorion kentässä johtimeen kohdistuva voima on pieni, alle $1\\,\\text{N}$."
+   ]
+  },
+  "virta": {
+   "tilanne": {
+    "koe": "Suora johdin on homogeenisessa magneettikentässä kohtisuorassa kenttää vastaan. Johtimen kentässä olevaan osaan kohdistuva magneettinen voima on ${{F}}\\,\\text{mN}$. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$ ja kentässä olevan osan pituus ${{l}}\\,\\text{cm}$.",
+    "tanko": "Vaakasuora metallitanko on kohtisuorassa homogeenista magneettikenttää vastaan, ja tangossa kulkee sähkövirta. Johtimen kentässä olevaan osaan kohdistuva magneettinen voima on ${{F}}\\,\\text{mN}$. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$ ja kentässä olevan osan pituus ${{l}}\\,\\text{cm}$.",
+    "moottori": "Sähkömoottorin käämin suora osa on kohtisuorassa homogeenista magneettikenttää vastaan. Johtimen kentässä olevaan osaan kohdistuva magneettinen voima on ${{F}}\\,\\text{mN}$. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$ ja kentässä olevan osan pituus ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske johtimessa kulkeva virta yksikössä $\\text{A}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_\\text{M}={{F}}\\,\\text{mN}$, $B={{B}}\\,\\text{mT}$, $\\ell={{l}}\\,\\text{cm}$. Kysytty: virta $I$ yksikössä $\\text{A}$.",
+    "**Periaate.** Magneettikenttä kohdistaa virtajohtimeen voiman. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$, ja sen suunta on kohtisuorassa sekä virtaa että kenttää vastaan.",
+    "**Kaava.** $F_\\text{M}=I\\ell B\\ \\Rightarrow\\ I=\\dfrac{F_\\text{M}}{\\ell B}$",
+    "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$, $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Sijoitus.** $I=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{A}$ on tällaiselle johtimelle tavallinen virta, ja voima kasvaa suoraan verrannollisena virtaan."
+   ]
+  },
+  "pituus": {
+   "tilanne": {
+    "koe": "Suora johdin on homogeenisessa magneettikentässä kohtisuorassa kenttää vastaan. Johtimen kentässä olevaan osaan kohdistuva magneettinen voima on ${{F}}\\,\\text{mN}$. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$ ja virta ${{I}}\\,\\text{A}$.",
+    "tanko": "Vaakasuora metallitanko on kohtisuorassa homogeenista magneettikenttää vastaan, ja tangossa kulkee sähkövirta. Johtimen kentässä olevaan osaan kohdistuva magneettinen voima on ${{F}}\\,\\text{mN}$. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$ ja virta ${{I}}\\,\\text{A}$.",
+    "moottori": "Sähkömoottorin käämin suora osa on kohtisuorassa homogeenista magneettikenttää vastaan. Johtimen kentässä olevaan osaan kohdistuva magneettinen voima on ${{F}}\\,\\text{mN}$. Magneettivuon tiheys on ${{B}}\\,\\text{mT}$ ja virta ${{I}}\\,\\text{A}$."
+   },
+   "kysymys": "Laske kentässä olevan johtimen osan pituus yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_\\text{M}={{F}}\\,\\text{mN}$, $B={{B}}\\,\\text{mT}$, $I={{I}}\\,\\text{A}$. Kysytty: pituus $\\ell$ yksikössä $\\text{cm}$.",
+    "**Periaate.** Magneettikenttä kohdistaa virtajohtimeen voiman. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$, ja sen suunta on kohtisuorassa sekä virtaa että kenttää vastaan.",
+    "**Kaava.** $F_\\text{M}=I\\ell B\\ \\Rightarrow\\ \\ell=\\dfrac{F_\\text{M}}{IB}$",
+    "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$ ja $B={{B}}\\cdot10^{-3}\\,\\text{T}$. Tulos saadaan metreinä ja muunnetaan senttimetreiksi.",
+    "**Sijoitus.** $\\ell=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{I}}\\,\\text{A}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
+    "**Vastaus.** $\\ell={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{cm}$ on tällaiselle johtimelle sopiva pituus, ja $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "voima-cm": "Pituus on vielä senttimetreinä. Kaavassa $F_\\text{M}=I\\ell B$ pituuden pitää olla metreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "voima-mt": "Magneettivuon tiheys on vielä milliteslalukuna. Muunna se tesloiksi: $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
+  "virta-cm": "Pituus on vielä senttimetreinä. Muunna se metreiksi ennen sijoitusta: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "virta-mn": "Voima on vielä millinewtoneina. Muunna se newtoneiksi: $1\\,\\text{mN}=0{,}001\\,\\text{N}$.",
+  "pituus-m": "Tulos on vielä metreinä. Kysytty yksikkö on senttimetri: $1\\,\\text{m}=100\\,\\text{cm}$.",
+  "pituus-mn": "Voima on vielä millinewtoneina. Muunna se newtoneiksi: $1\\,\\text{mN}=0{,}001\\,\\text{N}$."
+ }
+}

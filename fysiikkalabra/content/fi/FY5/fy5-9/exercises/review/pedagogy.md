@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 816ae1ca53cd493c
+CONTENT-HASH: 089621fbb33fcc37
 
 ## Blocking
+none
 
 ## Polish
+none
 
 ## Checked
-- Delta review: the only change is the Periaate of the L2 clock task (solutions.md:120), the polish item I raised before.
-- The garbled "jokaisesta kevään jaksonajan T" is now "jokaisesta jaksosta ajan T, jonka jakso kesti keväällä": grammatical and clear that T is the spring period and T' the summer one.
-- The reasoning chain (clock adds T per counted period, N = t/T' periods fit, shown time (t/T')T) stays consistent with the unchanged Kaava; numbers and answers are unchanged.
+- Delta only: L2-05 and L2-06 read points (0,750 m; 3,03 s²) and (0,250 kg; 0,49 s²) on the fitted line give the same slopes 4,04 and 1,96 and are not measured points.
+- L2-07 answer 7 % with tolerance 0.05 accepts 7,2 %; the solution justifies one figure by the timing uncertainty.
+- L3 pendulum answer now notes the exact quarter period 0,550 s at 10°, consistent with the lesson's ratio 1,002.

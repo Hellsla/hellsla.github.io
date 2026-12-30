@@ -1,12 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 490134ab5599396c
+CONTENT-HASH: 383c94116f576a00
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- solutions.md fy3-16 ice-box task, Formula — $E_\text{tot}$ is the sum of the heat through the wall and the heat of the drinks, but the row "$E_\text{tot} = UA\,\Delta T\,t$" ends with a "+ c m_j ΔT_j" continuation. Fine, but add "(the total energy the ice must absorb)" so the name is explained.
+- content/en/FY3/fy3-16/exercises/exercises.json:308 — no task ends with ice left over, although the lesson stresses checking whether the energy is enough; L3-02 always melts completely — when tasks are next added, include a mixing case whose answer is 0 °C.
+- content/en/FY3/fy3-16/exercises/solutions.md:260 — part a) asks for a graph with a fitted line, but the model solution shows none, so the student cannot compare — add the drawn graph, or describe its axes and line.
+
 ## Checked
-- The round 1 array numerator is gone: $E_\text{tot}$ is a named quantity and the last row is $m = E_\text{tot}/(c_\text{ice}\Delta T_\text{ice} + s)$.
-- Chain is right: $Q_\text{released} = E + c\,m_\text{j}\Delta T_\text{j}$, $E = Pt$, $P = UA\Delta T$, then $m(c_\text{ice}\Delta T_\text{ice}+s) = E_\text{tot}$; the repeated rows of the old version are removed.
-- It starts from the balance $Q_\text{absorbed} = Q_\text{released}$ and is symbolic to the end.
-- No number, unit or data changed.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- Levels 9, 10 and 5 tasks, above the minimums; L3-03 reverses the worked example and adds a warming stage, so it is no repeat.
+- Contexts (sauna, cool bag, coolant, cottage, ice rink) fit the applied slot.
+- Main numeric answers spot-checked, including L2-06 fit, L3-03 rounding and L3-05 power.
+- Data and assumptions sufficient; the lesson prepares the L2-07 error task.
+- Choice distractors are misconception-based with repairing feedback.
+- L2-09/L2-10 figures legible, readings on grid, no answer shown.
+- Captures sampled: 390 px exercise stage, 1280 px Level 2 pages; nothing clipped there.

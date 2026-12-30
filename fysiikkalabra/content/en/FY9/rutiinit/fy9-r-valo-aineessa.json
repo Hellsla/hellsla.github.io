@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Light in a material",
+ "variantit": {
+  "vedessa": {
+   "tilanne": {
+    "allas": "A red lamp is at the bottom of a swimming pool. The wavelength of its light in vacuum is ${{lam0}}\\,\\text{nm}$, and the refractive index of the water is ${{n}}$.",
+    "jarvi": "A red lamp is on the bed of a lake. The wavelength of its light in vacuum is ${{lam0}}\\,\\text{nm}$, and the refractive index of the water is ${{n}}$.",
+    "meri": "A red lamp is under water in the sea. The wavelength of its light in vacuum is ${{lam0}}\\,\\text{nm}$, and the refractive index of the water is ${{n}}$."
+   },
+   "kysymys": "Calculate the wavelength of the light in water in $\\text{nm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda_0={{lam0}}\\,\\text{nm}$, $n={{n}}$. Asked: the wavelength $\\lambda$ in water in $\\text{nm}$.",
+    "**Principle.** In a material light travels more slowly, $v=c/n$, while the frequency stays the same. Therefore the wavelength becomes shorter.",
+    "**Formula.** $\\lambda=\\dfrac{v}{f}=\\dfrac{c}{nf}$, and the frequency $f$ is the same as in vacuum, where $\\lambda_0=\\dfrac{c}{f}$. Therefore $\\lambda=\\dfrac{\\lambda_0}{n}$",
+    "**Conversions.** None needed: the wavelength stays in nanometres and the refractive index has no unit.",
+    "**Substitution.** $\\lambda=\\dfrac{ {{lam0}}\\,\\text{nm} }{ {{n}} }$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have at least {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The refractive index is greater than one, so the wavelength in water is shorter than in vacuum."
+   ],
+   "kuva_alt": "An underwater lamp sends red rays towards the water surface. One ray refracts to run along the surface and another is reflected entirely back into the water."
+  },
+  "kuituaika": {
+   "tilanne": {
+    "kaupunki": "A light signal travels between two buildings in a city along an optical fibre that is ${{L}}\\,\\text{km}$ long. The refractive index of the fibre core is ${{n}}$. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "seutu": "A light signal travels between two towns along an optical fibre that is ${{L}}\\,\\text{km}$ long. The refractive index of the fibre core is ${{n}}$. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "runko": "A light signal travels in a long-distance network along an optical fibre that is ${{L}}\\,\\text{km}$ long. The refractive index of the fibre core is ${{n}}$. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the travel time of the signal in $\\text{µs}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $L={{L}}\\,\\text{km}$, $n={{n}}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$. Asked: the time $t$ in $\\text{µs}$.",
+    "**Principle.** Light travels in the fibre at the speed $v=c/n$. At a constant speed the time is the distance divided by the speed. The ray bouncing from the walls makes the real path a little longer; this is ignored.",
+    "**Formula.** $t=\\dfrac{L}{v}=\\dfrac{nL}{c}$",
+    "**Conversions.** $1\\,\\text{km}=1000\\,\\text{m}$ and $1\\,\\text{s}=10^{6}\\,\\text{µs}$.",
+    "**Substitution.** $t=\\dfrac{ {{n}}\\cdot{{L}}\\cdot1000\\,\\text{m} }{2.998\\cdot10^{8}\\,\\text{m/s}}$",
+    "**Answer.** $t={{a}}\\,\\text{µs}$. The given values have at least {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Light covers one kilometre of fibre in about $5\\,\\text{µs}$. For ${{L}}\\,\\text{km}$ the time is therefore about ${{L}}\\cdot5\\,\\text{µs}$, which agrees with the answer."
+   ]
+  }
+ },
+ "virheet": {
+  "v-kerrottu": "The wavelength was multiplied by the refractive index. In water light is slower, so the wavelength becomes shorter: $\\lambda=\\lambda_0/n$.",
+  "v-ei-muutu": "This is the wavelength in vacuum. In water the speed changes and so does the wavelength: $\\lambda=\\lambda_0/n$.",
+  "k-ei-n": "You used the speed of light in vacuum. In the fibre the speed is $v=c/n$.",
+  "k-jaettu-n": "The speed in the fibre is $v=c/n$, smaller than $c$. You used $v=cn$, which is larger.",
+  "k-ei-km": "The length is in kilometres. Convert it to metres: $1\\,\\text{km}=1000\\,\\text{m}$."
+ }
+}

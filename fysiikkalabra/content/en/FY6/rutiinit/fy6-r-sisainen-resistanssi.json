@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Internal resistance",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": {
+    "aa": "The terminal voltage of an AA cell is ${{u1}}\\,\\text{V}$ at a current of ${{i1}}\\,\\text{A}$ and ${{u2}}\\,\\text{V}$ at ${{i2}}\\,\\text{A}$.",
+    "yhdeksan": "The terminal voltage of a nine-volt battery is ${{u1}}\\,\\text{V}$ at a current of ${{i1}}\\,\\text{A}$ and ${{u2}}\\,\\text{V}$ at ${{i2}}\\,\\text{A}$."
+   },
+   "kysymys": "What is the internal resistance?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U_1={{u1}}\\,\\text{V}$, $I_1={{i1}}\\,\\text{A}$, $U_2={{u2}}\\,\\text{V}$ and $I_2={{i2}}\\,\\text{A}$. Asked: $R_\\text{s}$.",
+    "**Principle.** The terminal voltage falls as the current grows, because of the voltage drop in the internal resistance.",
+    "**Formula.** $R_\\text{s}=-\\dfrac{\\Delta U}{\\Delta I}=\\dfrac{U_1-U_2}{I_2-I_1}$",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $R_\\text{s}=\\dfrac{ {{u1}}\\,\\text{V}-{{u2}}\\,\\text{V} }{ {{i2}}\\,\\text{A}-{{i1}}\\,\\text{A} }$",
+    "**Answer.** $R_\\text{s}={{a}}\\,\\Omega$. The voltage difference has two significant figures, so the answer has two.",
+    "**Check.** A cell's internal resistance is typically a fraction of an ohm to a few ohms, and the emf is a little above the terminal voltage."
+   ]
+  },
+  "lahdejannite": {
+   "tilanne": {
+    "aa": "The terminal voltage of an AA cell is ${{u1}}\\,\\text{V}$ at a current of ${{i1}}\\,\\text{A}$ and ${{u2}}\\,\\text{V}$ at ${{i2}}\\,\\text{A}$.",
+    "yhdeksan": "The terminal voltage of a nine-volt battery is ${{u1}}\\,\\text{V}$ at a current of ${{i1}}\\,\\text{A}$ and ${{u2}}\\,\\text{V}$ at ${{i2}}\\,\\text{A}$."
+   },
+   "kysymys": "What is the source voltage (emf)?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U_1={{u1}}\\,\\text{V}$, $I_1={{i1}}\\,\\text{A}$, $U_2={{u2}}\\,\\text{V}$ and $I_2={{i2}}\\,\\text{A}$. Asked: $E$.",
+    "**Principle.** The terminal voltage falls as the current grows, because of the voltage drop in the internal resistance.",
+    "**Formula.** $E=U_1+R_\\text{s}I_1=U_1+\\dfrac{U_1-U_2}{I_2-I_1}\\,I_1$",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $E={{u1}}\\,\\text{V}+\\dfrac{({{u1}}-{{u2}})\\,\\text{V}}{({{i2}}-{{i1}})\\,\\text{A}}\\cdot {{i1}}\\,\\text{A}$",
+    "**Answer.** $E={{a}}\\,\\text{V}$.",
+    "**Check.** A cell's internal resistance is typically a fraction of an ohm to a few ohms, and the emf is a little above the terminal voltage."
+   ]
+  }
+ },
+ "virheet": {
+  "resistanssi-osamaara": "$U:I$ of one reading is the resistance of the load. Use the changes of voltage and current.",
+  "resistanssi-kaanteis": "The fraction is upside down: divide the change of voltage by the change of current.",
+  "lahdejannite-etumerkki": "The emf is larger than the terminal voltage: $E=U+R_\\text{s}I$."
+ }
+}

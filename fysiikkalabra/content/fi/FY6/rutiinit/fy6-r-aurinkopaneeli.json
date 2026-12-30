@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "Aurinkopaneelin teho",
+ "variantit": {
+  "teho": {
+   "tilanne": "Aurinkopaneelin jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{mA}$, kun se syöttää vastusta.",
+   "kysymys": "Kuinka suuren sähkötehon paneeli antaa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$ ja $I={{I}}\\,\\text{mA}$. Kysytty: teho $P$.",
+    "**Periaate.** Sähköteho on jännite kertaa virta.",
+    "**Kaava.** $P=UI$",
+    "**Muunnos.** $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Sijoitus.** $P={{U}}\\,\\text{V}\\cdot {{I}}\\cdot 10^{-3}\\,\\text{A}$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Pienen paneelin teho on noin yhden watin luokkaa."
+   ],
+   "kuva_alt": "Kytkentäkaavio: valaistu aurinkopaneeli, johon on kytketty vastus. Jännitemittari V on paneelin napojen välissä ja virtamittari A sarjassa."
+  },
+  "kuorma": {
+   "tilanne": "Aurinkopaneelin jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{mA}$, kun se syöttää vastusta.",
+   "kysymys": "Kuinka suuri paneelin syöttämän vastuksen resistanssi on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$ ja $I={{I}}\\,\\text{mA}$. Kysytty: resistanssi $R$.",
+    "**Periaate.** Vastuksen jännite on sama kuin paneelin, ja Ohmin laki antaa resistanssin.",
+    "**Kaava.** $R=\\dfrac{U}{I}$",
+    "**Muunnos.** $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Sijoitus.** $R=\\dfrac{ {{U}}\\,\\text{V} }{ {{I}}\\cdot 10^{-3}\\,\\text{A} }$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Resistanssi on kymmeniä ohmeja."
+   ],
+   "kuva_alt": "Kytkentäkaavio: valaistu aurinkopaneeli, johon on kytketty vastus. Jännitemittari V on paneelin napojen välissä ja virtamittari A sarjassa."
+  }
+ },
+ "virheet": {
+  "teho-mA": "Virta jäi milliampeereiksi. Muunna ampeereiksi: $1\\,\\text{A}=1000\\,\\text{mA}$.",
+  "teho-jako": "Jännite on jaettu virralla, mikä antaa resistanssin. Teho on $P=UI$.",
+  "kuorma-mA": "Virta jäi milliampeereiksi. Muunna ampeereiksi ennen jakoa."
+ }
+}

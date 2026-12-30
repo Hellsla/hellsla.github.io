@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6a3d9aac2c78af03
+CONTENT-HASH: 7e493ab6ae348aeb
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-batch delta review: new stop-and-think blocks checked in the shared rendering (fy2-4 theory-1280-3, fy2-3 stage-selita-390-3 opened at 1280 and 390 px): closed card, formulas with units in LaTeX, no clipping, layout intact; diff text read for plain quantities and notation (none).
+- Delta: fy2-3-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

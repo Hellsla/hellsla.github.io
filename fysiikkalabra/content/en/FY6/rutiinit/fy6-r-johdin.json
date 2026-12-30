@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Resistance of a wire",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": {
+    "kupari": "The length of a copper wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "The length of an aluminium wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "The length of a constantan wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
+   },
+   "kysymys": "What is the resistance of the wire?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $l={{l}}\\,\\text{m}$, $A={{A}}\\,\\text{mm}^2$ and $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Asked: the resistance $R$.",
+    "**Principle.** Resistance grows with length and falls when the wire is thicker.",
+    "**Formula.** $R=\\rho\\dfrac{l}{A}$",
+    "**Conversion.** $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$ and $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$. The factors cancel.",
+    "**Substitution.** $R={{rho}}\\cdot 10^{-6}\\,\\Omega\\cdot\\text{m}\\cdot\\dfrac{ {{l}}\\,\\text{m} }{ {{A}}\\cdot 10^{-6}\\,\\text{m}^2 }$",
+    "**Answer.** $R={{a}}\\,\\Omega$. The resistivity has two significant figures, so the answer has two.",
+    "**Check.** A short, thick wire of a good conductor has a small resistance."
+   ]
+  },
+  "pituus": {
+   "tilanne": {
+    "kupari": "The cross-sectional area of a copper wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "The cross-sectional area of an aluminium wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "The cross-sectional area of a constantan wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
+   },
+   "kysymys": "How long is the wire?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $R={{R}}\\,\\Omega$, $A={{A}}\\,\\text{mm}^2$ and $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Asked: the length $l$.",
+    "**Principle.** Resistance is directly proportional to the length of the wire.",
+    "**Formula.** $R=\\rho\\dfrac{l}{A}$, so $l=\\dfrac{RA}{\\rho}$.",
+    "**Conversion.** $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$ and $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$. The factors cancel.",
+    "**Substitution.** $l=\\dfrac{ {{R}}\\,\\Omega\\cdot {{A}}\\cdot 10^{-6}\\,\\text{m}^2 }{ {{rho}}\\cdot 10^{-6}\\,\\Omega\\cdot\\text{m} }$",
+    "**Answer.** $l={{a}}\\,\\text{m}$. The answer has two significant figures.",
+    "**Check.** $\\Omega\\cdot\\text{m}^2:(\\Omega\\cdot\\text{m})=\\text{m}$, so the unit is a length."
+   ]
+  }
+ },
+ "virheet": {
+  "resistanssi-ei-mm2": "The area was not converted. $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$.",
+  "resistanssi-vaihto": "Length and area have changed places: $R=\\rho l:A$.",
+  "pituus-vaarin": "The formula was solved wrongly. The length is $l=RA:\\rho$.",
+  "pituus-kertoimet": "Check the conversions: both have the factor $10^{-6}$, and they cancel."
+ }
+}

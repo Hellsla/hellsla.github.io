@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0b9d6df17a7cb3e9
+CONTENT-HASH: 9e0285592151136f
+
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei huomautettavaa.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
-## Checked (delta 2026-11-16)
-- Diff read in context: Finnish quotes in the table, caption and reference examples; step 4 reworded ("Esimerkiksi keksityssä aineistossa … m = 4.05 ja b = 0.02 … Kirjoita yhtälö silloin muotoon $T^2 = 4{,}05\,\text{s}^2/\text{m} \cdot l + 0{,}02\,\text{s}^2$") with the same numbers and units; step 8 sentence split. No physics changed.
+## Checked
+- Yksi sana (yksikköineen). Esimerkki g = 4π²/k on oikein, kun T² piirretään langan pituuden funktiona (k = 4π²/g).

@@ -1,0 +1,19 @@
+{
+ "Pystysuora virtajohdin levyn läpi: virta ylöspäin ja sitä kiertävät magneettikentän kenttäviivat.": "A vertical current-carrying wire through a board: current upwards and the magnetic field lines circling it.",
+ "Johdin, jossa virta tulee kohti katsojaa, ja neljä kompassia, joiden pohjoispäät osoittavat johtimesta poispäin.": "A wire whose current comes towards the viewer, and four compasses whose north ends point away from the wire.",
+ "Johdin, jossa virta tulee kohti katsojaa, ja neljä kompassia, joiden pohjoispäät kiertävät myötäpäivään.": "A wire whose current comes towards the viewer, and four compasses whose north ends go round clockwise.",
+ "Johdin, jossa virta tulee kohti katsojaa, ja neljä kompassia, joiden pohjoispäät kiertävät vastapäivään.": "A wire whose current comes towards the viewer, and four compasses whose north ends go round anticlockwise.",
+ "Johdin, jossa virta tulee kohti katsojaa, ja neljä kompassia, joiden pohjoispäät osoittavat kaikki ylös.": "A wire whose current comes towards the viewer, and four compasses whose north ends all point up.",
+ "Kaksi johdinta päästä katsottuna. Vasemmalla virta kohti katsojaa (piste) ja kenttä kiertää vastapäivään; oikealla virta poispäin (risti) ja kenttä kiertää myötäpäivään.": "Two wires seen end-on. On the left the current is towards the viewer (dot) and the field circles anticlockwise; on the right the current is away (cross) and the field circles clockwise.",
+ "kohti sinua": "towards you",
+ "sinusta pois": "away from you",
+ "Pystysuora johdin, jossa virta kulkee alaspäin. Johtimen ympärillä on kenttäviiva ilman suuntaa, ja sitä katsotaan ylhäältä.": "A vertical wire in which the current flows downwards. Around the wire there is a field line without a direction, and it is viewed from above.",
+ "katse": "view",
+ "Pystysuora johdin, virta ylöspäin, ja piste P johtimen oikealla puolella etäisyydellä r.": "A vertical wire, current upwards, and a point P to the right of the wire at a distance r.",
+ "Pystysuora johdin, virta ylöspäin, ja piste P johtimen oikealla puolella etäisyydellä r. Pisteessä P magneettikenttä osoittaa paperiin sisään; kenttäviiva kiertää johdinta.": "A vertical wire, current upwards, and a point P to the right of the wire at a distance r. At the point P the magnetic field points into the page; a field line circles the wire.",
+ "Pitkä käämi leikattuna: ylhäällä virta kohti katsojaa, alhaalla poispäin. Sisällä kenttä osoittaa oikealle, ulkona viivat kiertävät oikeasta päästä (N) vasempaan (S) eivätkä leikkaa toisiaan.": "A long coil in section: at the top the current is towards the viewer, at the bottom away. Inside, the field points to the right; outside, the lines curve from the right end (N) to the left (S) and do not cross.",
+ " kohti sinua, ": " towards you, ",
+ "Käämi sivulta: 600 kierrosta, pituus 15,0 senttimetriä ja virta 2,50 ampeeria.": "A coil from the side: 600 turns, length 15.0 centimetres and current 2.50 amperes.",
+ "Käämi sivulta: 600 kierrosta, pituus 15,0 senttimetriä ja virta 2,50 ampeeria. Käämin sisällä magneettikenttä on akselin suuntainen ja osoittaa oikealle.": "A coil from the side: 600 turns, length 15.0 centimetres and current 2.50 amperes. Inside the coil the magnetic field is along the axis and points to the right.",
+  "Pystysuora virtajohdin levyn läpi, virta ylöspäin, ja kysymysmerkki: millainen magneettikenttä johdinta ympäröi?": "A vertical current-carrying wire through a board, current upwards, and a question mark: what kind of magnetic field surrounds the wire?"
+}

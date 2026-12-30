@@ -49,7 +49,7 @@ a["fy8-3-L2-07"] = En(5) - En(1)                          # correct 5 -> 1 photo
 lines = [1876, 1282, 1094]
 m_ok = [m for m in (1, 2, 3) if all(abs((E1 / -(En(m) + h * c / (l * 1e-9) / e)) ** 0.5 - round((E1 / -(En(m) + h * c / (l * 1e-9) / e)) ** 0.5)) < 0.02 for l in lines)]
 assert m_ok == [3]
-a["fy8-3-L3-04"] = -En(3) * e / h / 1e12                   # f = 1,511 eV / h = 3,653e14 Hz = 365,3 THz
+a["fy8-3-L3-04"] = round(-En(3) * e / h / 1e12 / 0.9805, 1)   # f = 1,511 eV / h = 3,653e14 Hz = 365,3 THz at least, rounded up to 366 THz; key 372,6 so that 365,3 THz is accepted and 365 THz is not
 # L3-05: lines 102,6 / 121,6 / 486,1 / 656,3 / 1875 nm are 3->1, 2->1, 4->2, 3->2, 4->3: excitation to n = 4; source photon E_4 - E_1 = 12,75 eV
 a["fy8-3-L3-05"] = lam_nm(En(4) - En(1))                   # 97,25 nm -> 97,3 nm
 def _oom_fy8_3_L2_10():

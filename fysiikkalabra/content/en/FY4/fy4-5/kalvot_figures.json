@@ -1,0 +1,23 @@
+{
+ "veto narusta": "pull by a rope",
+ "työntö kahvasta": "push by a handle",
+ "naru": "rope",
+ "lumi": "snow",
+ "Maa": "the Earth",
+ "kahva": "handle",
+ "levossa": "at rest",
+ "veto ylöspäin": "upward pull",
+ "työntö alaspäin": "downward push",
+ "Pulkan voimakuvio: pulkka suorakulmiona, paino alas, tukivoima ylös, narun voima vaakasuoraan eteenpäin ja kitka taaksepäin.": "Free-body diagram of the sled as a rectangle: weight down, normal force up, the force of the rope horizontally forwards and friction backwards.",
+ "Kaksi tilannekuvaa: pulkkaa vedetään narusta vinosti ylöspäin, ja pulkkaa työnnetään kahvasta vinosti alaspäin.": "Two situation diagrams: a sled is pulled obliquely upward by a rope, and a sled is pushed obliquely downward by a handle.",
+ "Tilannekuva: pulkkaa vedetään lumella narusta vinosti ylöspäin, ja pulkka liikkuu oikealle.": "Situation diagram: a sled is pulled obliquely upward by a rope on snow, and the sled moves to the right.",
+ "Tilannekuva: jääkiekko liukuu jäällä tasaisella nopeudella oikealle.": "Situation diagram: a puck glides to the right on ice at constant velocity.",
+ "Kiekon voimakuvio: paino alas ja tukivoima ylös, yhtä pitkät.": "Free-body diagram of the puck: weight down and normal force up, equally long.",
+ "Tilannekuva: pulkkaa työnnetään jäällä kahvasta vinosti alaspäin, ja pulkka liikkuu oikealle.": "Situation diagram: a sled is pushed obliquely downward by its handle on ice, and the sled moves to the right.",
+ "Pulkan voimakuvio työnnössä: paino alas, tukivoima ylös ja painoa pidempi, kahvan voima vinosti alas eteenpäin takayläkulmaan.": "Free-body diagram of the pushed sled: weight down, normal force up and longer than the weight, the force of the handle obliquely down and forward, ending at the upper back corner.",
+ "Virheellinen voimakuvio: narun voiman T lisäksi sen komponentit on piirretty erillisinä voimina yhtenäisillä nuolilla.": "Incorrect free-body diagram: in addition to the force T of the rope, its components are drawn as separate forces with solid arrows.",
+ "Oikein piirretty: narun voima T yhtenäisellä nuolella ja sen komponentit katkoviivoilla.": "Drawn correctly: the force T of the rope with a solid arrow and its components with dashed lines.",
+ "Tilannekuva: 12 kilogramman pulkkaa vedetään lumella narulla, joka on 35 asteen kulmassa vaakatasoon nähden.": "Situation diagram: a 12 kilogram sled is pulled on snow by a rope at an angle of 35 degrees to the horizontal.",
+ "Pulkan voimakuvio: paino alas, tukivoima ylös ja painoa lyhyempi, narun voima T vinosti ylös eteenpäin katkoviivakomponentteineen ja kitka taaksepäin. Akselit: x oikealle, y ylös.": "Free-body diagram of the sled: weight down, normal force up and shorter than the weight, the tension T of the rope obliquely up and forward with its dashed components, and friction backward. Axes: x to the right, y up.",
+ "Kolme tilannetta jäällä: pulkka lepää, sitä vedetään vinosti ylöspäin ja työnnetään vinosti alaspäin. Alla kunkin voimakuvio.": "Three situations on ice: a sled at rest, pulled obliquely upward and pushed obliquely downward. Below each is its free-body diagram."
+}

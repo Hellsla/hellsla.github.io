@@ -41,5 +41,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-jaksonaika": "Jaksonaika $T$ on yhden värähdyksen aika. Taajuus on $f = \\tfrac{1}{T}$.",
+    "card:fy5-amplitudi": "Amplitudi $A$ on suurin poikkeama tasapainoasemasta.",
+    "card:fy4-nopeus": "Kun nopeus ei muutu, se on matka jaettuna ajalla, $v = \\tfrac{s}{t}$."
+  }
 }

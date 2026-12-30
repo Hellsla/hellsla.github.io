@@ -1,0 +1,18 @@
+{
+ "slides": {
+  "kaava": {
+   "class": "tight",
+   "split": "Vaporising:"
+  },
+  "saanto": {
+   "cols": ""
+  },
+  "kooste": {
+   "class": "tight",
+   "cols": "c64"
+  },
+  "osat": {
+   "class": "tight"
+  }
+ }
+}

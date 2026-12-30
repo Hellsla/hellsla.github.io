@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 023020a6576f84ce
+CONTENT-HASH: 933ecd3fda426b86
 
 ## Blocking
 
 ## Polish
-- lesson.md:323 and exit-ticket.json q1 — "Ne vaikuttavat eri kappaleisiin mutta kuuluvat eri vuorovaikutuksiin": the "mutta" joins two facts that do not contrast. The physics is right; "ja kuuluvat" (or "eivätkä kuulu samaan vuorovaikutukseen") reads more logically.
-- inquiry.json exp-2 solution "Vastaus" — the rounding sentence ("kolme merkitsevää numeroa ... mutta erotuksella on vain kaksi") is muddled. The deciding rule is that a difference keeps the readings' decimals (hundredths), which gives 0,74 N. Say only that.
-- assets/sims/fy4/fy4-13/sim.js situation() — after the run ends (done), the frozen frame still shows the v and a arrows at the bodies' final position. This is the same as before the redraw and is acceptable as "the moment the run stopped". If it ever confuses students, a short "pysäytetty" mark would make the frozen frame clear.
+- lesson.md:14, pics/fy4/fy4-13-tilanne.webp — G₂ is drawn too long: G₁ : T₁ : T₂ : G₂ = 155 : 56 : 51 : 106 px, so the cart's diagram gives a ≈ 0,35g and the weight's a ≈ 0,5g. The order of lengths and the text are right and no scale is claimed — shorten G₂ to about 80 px.
+- inquiry.json:113 (sim howto) — the diagrams and readings are shown before the start with T < m₂g, but the lesson says a cart held still has T = m₂g — say that they describe the motion after release.
+- inquiry.json:428 (check-1, option g) — "kokonaisvoima on paino miinus jännitysvoima" describes the heavier body; the lighter one's net force is T − G₁, upwards — name both.
+- inquiry.json:379, 438 (siirto, check-2) — the prompts call the string only light, while the solutions also use "venymätön" — add it to the prompts.
 
 ## Checked
-- Read the whole packet: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, the guardrails and the force-diagram standard. Hash taken at the start and the end: unchanged.
-- `git diff origin/main -- sim.js`: only the drawing changed (wall, floor, table, clamp rod, pulley with spokes, string, wheels, weights, open arrow heads). `physics()`, `tEnd`, the `simState` keys, the option lists, the adapter and the force diagrams are untouched.
-- The new drawing is consistent with the motion. The pulley spokes turn by s/r, clockwise when the cart moves right or when m2 falls (dir > 0). The wheels roll by s/r without slipping. At s = 0,60 m the bodies stay above the floor and the cart stays clear of the pulley.
-- v (blue) and a (orange) use open heads beside the bodies and never sit in a force diagram. Forces stay red with filled heads, every force diagram uses one scale and every body is a rectangle. I checked this in the 1280 px and exp-2 390 px screenshots.
-- One Python script recomputed every number against the text: the worked example (2,80 m/s², 4,20 N, 1,68 N), pred-1/2, exp-1/2 answers and mistakes, aineisto (3,265 N, 1,63), siirto (0,3073, 0,2446, 0,2032), check-1/2/3 (3,3, 3,363, 5,61, 4,48, 5,2). All agree.
-- Experiments: tapa and m2 are locked and only m1 varies. All their values are among the sim's options, and simState gives T, a and G1. At exp-2 m1 = 1,0 kg the sim's dir = −1 branch gives a = 3,27 m/s² and T = 6,54 N, which is correct.
-- Every prediction has exactly one correct option, and each distractor's feedback names the right physics. In the Etsi virhe item, G2 drawn on the cart is the one error.
-- The exit ticket (doubling m1 lowers a and raises T toward m2g) matches the theory, and so do the conclusion's model answer and check-3's model answer.
-- The model's conditions (light inextensible string, light frictionless pulley, no friction or air resistance) are stated in the theory, the sim box and the tasks. T1 and T2 are correctly not a third-law pair.
+- Full review of 15a6f4dcd532f172; inquiry.json was edited meanwhile: the only change, three "virhe" feedbacks (lines 361–369), judged too and right.
+- All numbers recomputed by solving both equations of motion: example 2,80 m/s², 4,20 N; exp-1 T 2,45 / 3,27 / 3,68 N, net 1,635 N; exp-2 3,68 N, net 0,736 N; data 3,27 N; siirto 0,307 kg; check-2 3,36 N; check-3 3,27 m/s², 5,23 N; mistake values agree.
+- Simulation run in the preview: all 32 combinations give my a, T and net forces; both situations end at 0,60 m with v² = 2as.
+- Experiments lock the situation and m₂ and vary only m₁; simState gives the measured keys.
+- Changed picture virhe.webp measured: N 171 px, G₁ 172 px: G₂ on the cart is now the only error.
+- Atwood picture: T₁ = T₂ within 2 px, G₂ = 2G₁, T between the weights; pulkat and esimerkki are to scale from their coordinates.
+- Force diagrams: right body, no third-law pair on one diagram, v and a never drawn as forces; equations and signs match.
+- Conditions stated: light inextensible string, light frictionless fixed pulley, no friction or air resistance; equal tensions follow from these, not from the third law.
+- Each choice has exactly one right option; exit ticket and model answers agree with the theory.
+- Rounding and reasonableness checks sound; scope inside FY4.

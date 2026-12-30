@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e0a80b8f3a0b757f
+CONTENT-HASH: 92566eec07f51be2
 
 ## Blocking
+(none)
 
 ## Polish
-- content/en/FY1/fy1-8/exercises/solutions.md:155 — the **Find** line still lists only the percentage and the conclusion; the task now also asks for one uncontrolled variable — add it to Find.
+- solutions.md:204 (L3-04) — the field now accepts 4, but the answer gives only about 3,8 — add that 4 is also accepted, because the difference 0,04 s has one significant figure.
 
 ## Checked
-- Delta L2-05: the task no longer claims "he changes only the mass"; it states that the balls also differ in size and material, which matches the figure `fy1-8/two-balls-ramp` (orange plastic ball r 14, steel ball r 18) and its description.
-- The new answer sentence is right physics: with size and material also changed the test is not fair, so even a real difference could not be attributed to mass alone (a hollow plastic ball and a solid steel ball need not roll alike).
-- Recomputed: means 3.12 s and 3.08 s, half-ranges 0.04 s each, ratio 100 %, intervals overlap in 3.08–3.12 s; answers.py gives 100.0; answer, unit, tolerance unchanged.
-- L3-04 still uses the same data; its claims (overlap, no proof of no effect) unaffected by the change.
-- Hash e0a80b8f3a0b757f at the start and the end.
+- Delta review of the English diff: the tolerances of L2-07 and L3-04.
+- L2-07: tolerance 4 % accepts 0,288–0,312 m/s. My least-squares slope is 0,2995 m/s, and through the origin 0,3005 m/s; a line read by eye can give 0,29 or 0,31, so the width suits a graph reading. The inverse 3,3 stays outside.
+- L3-04: 0,15 : 0,04 = 3,75; tolerance 7 % accepts 3,49–4,01, so 3,8 and the one-figure 4 pass. The difference 0,04 s has one figure and the solution calls the ratio rough, so the width is justified.
+- L3-04: the inverted ratio 0,267 stays far outside.
+- answers.py still gives 0,3 and 3,75; answers, units, data and solutions are unchanged.
+- Hash the same at the start and the end.

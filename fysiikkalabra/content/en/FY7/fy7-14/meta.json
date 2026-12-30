@@ -16,5 +16,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-vahvistava-interferenssi": "In-phase waves: a path difference $k\\lambda$ reinforces, $(k+\\tfrac12)\\lambda$ cancels.",
+    "card:fy5-heijastuminen": "A pulse returns inverted from a fixed end of a rope and upright from a free end.",
+    "card:fy7-taitekerroin": "In a material light has speed $v = \\tfrac cn$, but its frequency does not change."
+  }
 }

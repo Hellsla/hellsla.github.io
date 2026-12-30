@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Varatun hiukkasen ratasäde",
+ "variantit": {
+  "kentta": {
+   "tilanne": {
+    "protoni": "Protoni liikkuu tyhjiössä tasaisessa (homogeenisessa) magneettikentässä. Se liikkuu kohtisuoraan kenttää vastaan, eli kulma on $90^\\circ$. Kenttä osoittaa kuvan sisään. Hiukkanen kiertää ympyrää. Kentän magneettivuon tiheys on ${{b1}}\\,\\text{mT}$. Silloin radan säde on ${{r1}}\\,\\text{cm}$. Sama hiukkanen lähetetään samalla nopeudella toiseen kenttään. Sen magneettivuon tiheys on ${{b2}}\\,\\text{mT}$.",
+    "ioni": "Positiivinen ioni liikkuu tyhjiössä tasaisessa (homogeenisessa) magneettikentässä. Se liikkuu kohtisuoraan kenttää vastaan, eli kulma on $90^\\circ$. Kenttä osoittaa kuvan sisään. Hiukkanen kiertää ympyrää. Kentän magneettivuon tiheys on ${{b1}}\\,\\text{mT}$. Silloin radan säde on ${{r1}}\\,\\text{cm}$. Sama hiukkanen lähetetään samalla nopeudella toiseen kenttään. Sen magneettivuon tiheys on ${{b2}}\\,\\text{mT}$.",
+    "alfa": "Alfahiukkanen liikkuu tyhjiössä tasaisessa (homogeenisessa) magneettikentässä. Se liikkuu kohtisuoraan kenttää vastaan, eli kulma on $90^\\circ$. Kenttä osoittaa kuvan sisään. Hiukkanen kiertää ympyrää. Kentän magneettivuon tiheys on ${{b1}}\\,\\text{mT}$. Silloin radan säde on ${{r1}}\\,\\text{cm}$. Sama hiukkanen lähetetään samalla nopeudella toiseen kenttään. Sen magneettivuon tiheys on ${{b2}}\\,\\text{mT}$."
+   },
+   "kysymys": "Laske uuden radan säde yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r_1={{r1}}\\,\\text{cm}$, $B_1={{b1}}\\,\\text{mT}$, $B_2={{b2}}\\,\\text{mT}$. Kysytty: uusi säde $r_2$.",
+    "**Periaate.** Magneettinen voima $F_\\text{M}=QvB$ on kohtisuorassa nopeutta vastaan. Siksi se saa hiukkasen kääntymään ympyräradalle (normaalikiihtyvyys): $QvB=\\dfrac{mv^2}{r}$. Tästä saadaan $r=\\dfrac{mv}{QB}$.",
+    "**Kaava.** Massa, varaus ja nopeus ovat samat. Siksi tulo $rB$ pysyy samana: $r_2B_2=r_1B_1\\ \\Rightarrow\\ r_2=r_1\\dfrac{B_1}{B_2}$",
+    "**Muunnokset.** Ei tarvita: kenttien yksiköt supistuvat pois. Säde saadaan senttimetreinä.",
+    "**Laskeminen.** $r_2={{r1}}\\,\\text{cm}\\cdot\\dfrac{ {{b1}}\\,\\text{mT} }{ {{b2}}\\,\\text{mT} }$",
+    "**Vastaus.** $r_2={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Vahvempi kenttä kääntää rataa enemmän. Siksi säde pienenee, kun $B$ kasvaa."
+   ],
+   "kuva_alt": "Positiivinen hiukkanen neljässä kohdassa ympyrärataa. Magneettikenttä osoittaa kuvan sisään. Nopeus on radan suuntainen ja voima osoittaa kohti keskipistettä."
+  },
+  "nopeus": {
+   "tilanne": {
+    "protoni": "Protoni liikkuu tyhjiössä tasaisessa (homogeenisessa) magneettikentässä. Se liikkuu kohtisuoraan kenttää vastaan, eli kulma on $90^\\circ$. Kenttä osoittaa kuvan sisään. Hiukkanen kiertää ympyrää. Hiukkasen nopeus on ${{v1}}\\,\\text{km/s}$. Silloin radan säde on ${{r1}}\\,\\text{cm}$. Sama hiukkanen lähetetään samaan kenttään nopeudella ${{v2}}\\,\\text{km/s}$.",
+    "ioni": "Positiivinen ioni liikkuu tyhjiössä tasaisessa (homogeenisessa) magneettikentässä. Se liikkuu kohtisuoraan kenttää vastaan, eli kulma on $90^\\circ$. Kenttä osoittaa kuvan sisään. Hiukkanen kiertää ympyrää. Hiukkasen nopeus on ${{v1}}\\,\\text{km/s}$. Silloin radan säde on ${{r1}}\\,\\text{cm}$. Sama hiukkanen lähetetään samaan kenttään nopeudella ${{v2}}\\,\\text{km/s}$.",
+    "alfa": "Alfahiukkanen liikkuu tyhjiössä tasaisessa (homogeenisessa) magneettikentässä. Se liikkuu kohtisuoraan kenttää vastaan, eli kulma on $90^\\circ$. Kenttä osoittaa kuvan sisään. Hiukkanen kiertää ympyrää. Hiukkasen nopeus on ${{v1}}\\,\\text{km/s}$. Silloin radan säde on ${{r1}}\\,\\text{cm}$. Sama hiukkanen lähetetään samaan kenttään nopeudella ${{v2}}\\,\\text{km/s}$."
+   },
+   "kysymys": "Laske uuden radan säde yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r_1={{r1}}\\,\\text{cm}$, $v_1={{v1}}\\,\\text{km/s}$, $v_2={{v2}}\\,\\text{km/s}$. Kysytty: uusi säde $r_2$.",
+    "**Periaate.** Magneettinen voima $F_\\text{M}=QvB$ on kohtisuorassa nopeutta vastaan. Siksi se saa hiukkasen kääntymään ympyräradalle (normaalikiihtyvyys): $QvB=\\dfrac{mv^2}{r}$. Tästä saadaan $r=\\dfrac{mv}{QB}$.",
+    "**Kaava.** Massa, varaus ja kenttä ovat samat. Siksi säde kasvaa samassa suhteessa kuin nopeus: $\\dfrac{r_2}{r_1}=\\dfrac{v_2}{v_1}\\ \\Rightarrow\\ r_2=r_1\\dfrac{v_2}{v_1}$",
+    "**Muunnokset.** Ei tarvita: nopeuksien yksiköt supistuvat pois. Säde saadaan senttimetreinä.",
+    "**Laskeminen.** $r_2={{r1}}\\,\\text{cm}\\cdot\\dfrac{ {{v2}}\\,\\text{km/s} }{ {{v1}}\\,\\text{km/s} }$",
+    "**Vastaus.** $r_2={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Nopeaa hiukkasta on vaikeampi kääntää. Siksi säde kasvaa, kun nopeus kasvaa."
+   ],
+   "kuva_alt": "Positiivinen hiukkanen neljässä kohdassa ympyrärataa. Magneettikenttä osoittaa kuvan sisään. Nopeus on radan suuntainen ja voima osoittaa kohti keskipistettä."
+  }
+ },
+ "virheet": {
+  "kentta-kaanteinen": "Suhde on väärin päin. Kun magneettivuon tiheys kasvaa, säde pienenee: $r=\\dfrac{mv}{QB}$.",
+  "kentta-ennallaan": "Säde ei pysy samana. Kentän voimakkuus muuttaa voimaa ja siksi myös sädettä: $r=\\dfrac{mv}{QB}$.",
+  "nopeus-kaanteinen": "Suhde on väärin päin. Kun nopeus kasvaa, säde kasvaa: $r=\\dfrac{mv}{QB}$.",
+  "nopeus-ennallaan": "Säde ei pysy samana, kun nopeus muuttuu: $r=\\dfrac{mv}{QB}$."
+ }
+}

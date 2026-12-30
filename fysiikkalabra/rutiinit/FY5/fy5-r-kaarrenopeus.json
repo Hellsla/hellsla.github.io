@@ -1,0 +1,203 @@
+{
+ "v": 1,
+ "id": "fy5-r-kaarrenopeus",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-4"
+ ],
+ "taito": "suurin-kaarrenopeus",
+ "siemen": 20261722,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ms",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kaarre.png",
+   "muuttujat": {
+    "mu": {
+     "yksikko": "1",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tie",
+     "alue": {
+      "mu": [
+       "0.250",
+       "0.900"
+      ],
+      "r": [
+       "25.0",
+       "95.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "sqrt(mu * g * r)",
+    "yksikko": "m/s",
+    "sn": [
+     "mu",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ilman-juurta",
+     "kaava": "mu * g * r"
+    },
+    {
+     "id": "ilman-g",
+     "kaava": "sqrt(mu * r)"
+    }
+   ]
+  },
+  {
+   "id": "kmh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-kaarre.png",
+   "muuttujat": {
+    "mu": {
+     "yksikko": "1",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tie",
+     "alue": {
+      "mu": [
+       "0.250",
+       "0.900"
+      ],
+      "r": [
+       "25.0",
+       "95.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "sqrt(mu * g * r)",
+    "yksikko": "km/h",
+    "sn": [
+     "mu",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ei-muunnosta",
+     "kaava": "sqrt(mu * g * r)"
+    },
+    {
+     "id": "ilman-juurta-kmh",
+     "kaava": "mu * g * r * 3.6"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ms",
+   "syote": {
+    "mu": "0.450",
+    "r": "65.0",
+    "g": "9.81"
+   },
+   "vastaus": "16.9"
+  },
+  {
+   "variantti": "ms",
+   "syote": {
+    "mu": "0.250",
+    "r": "25.0",
+    "g": "9.81"
+   },
+   "vastaus": "7.83"
+  },
+  {
+   "variantti": "ms",
+   "syote": {
+    "mu": "0.900",
+    "r": "95.0",
+    "g": "9.81"
+   },
+   "vastaus": "29.0"
+  },
+  {
+   "variantti": "ms",
+   "syote": {
+    "mu": "0.615",
+    "r": "48.5",
+    "g": "9.81"
+   },
+   "vastaus": "17.1"
+  },
+  {
+   "variantti": "kmh",
+   "syote": {
+    "mu": "0.450",
+    "r": "65.0",
+    "g": "9.81"
+   },
+   "vastaus": "61.0"
+  },
+  {
+   "variantti": "kmh",
+   "syote": {
+    "mu": "0.250",
+    "r": "25.0",
+    "g": "9.81"
+   },
+   "vastaus": "28.2"
+  },
+  {
+   "variantti": "kmh",
+   "syote": {
+    "mu": "0.900",
+    "r": "95.0",
+    "g": "9.81"
+   },
+   "vastaus": "104"
+  },
+  {
+   "variantti": "kmh",
+   "syote": {
+    "mu": "0.615",
+    "r": "48.5",
+    "g": "9.81"
+   },
+   "vastaus": "61.6"
+  }
+ ]
+}

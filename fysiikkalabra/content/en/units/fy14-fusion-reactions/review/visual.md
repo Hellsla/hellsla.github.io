@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 93871b9616c903f2
+CONTENT-HASH: 9f13828f6cdd5142
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- No browser was available, so rendering was not viewed; judged from source only.
+- none
 
 ## Checked
-- Source check: the formulas are written ${\Delta m = B/c^2}$ and ${Q = \Delta m \cdot c^2}$, the same display-brace style other unit.md files use (e.g. ${q_1 = 2e}$, ${E = hf}$).
-- No doubled backslashes in unit.md (grep for two consecutive backslashes: 0 hits).
-- Inline $B$ and $Q$ are normal inline math; bold and italics are balanced.
-- Layout: three short paragraphs before the pp-chain figure; no lists or tables added, so no layout risk from source.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Figure `barrier` at both widths: the new arrow ties "strong force" to the green well; "tunnelling" and "fast nucleus" sit above the dashed and solid lines, legible, clear of the curve.
+- Coal solution answer line, and the momentum option with its feedback.
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

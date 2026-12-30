@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: be3eba8288924158
-SCOPE: delta added-exercise from c0d54568b62232f7 base 267855b7335a
+CONTENT-HASH: da6c71cbf3ef8f1d
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md fy8-9-L2-11 — three chained steps (moles, lambda, A) make this the longest level-2 estimate; acceptable, but fy8-9-L2-04 (mass of Co-60 to activity) uses the same N-from-mass step, so the set has two such tasks.
+- content/fi-easy/FY8/fy8-9/exercises/solutions.md:434 — the reading note says the 2 % tolerance separates the result from 73.7 s, while the new answer line gives an uncertainty of about ±5 s, which covers 73.7 s; a student may find this contradictory — add that the ±5 s is the random variation of a repeated measurement, whereas the 2 % check applies to these given readings.
 
 ## Checked
-- Level 2: percentage to fraction, mass to nuclei count, years to seconds, A = lambda N; two ideas, no new theory; authentic context (K-40 in the body, about 4 kBq).
-- Recomputed N = 2,52e20, lambda = 1,76e-17 1/s, A = 4,4e3 Bq; all four distractors (0,0117 as factor, all atoms, years, 10^6 route) match their feedbacks. Percent handled in 1,17e-4.
-- Solution: Kaava symbolein, head estimate, exact calculation in aligned rows, factor 4,4 above 3 so 10^4, range check; followable.
-- Finnish and units correct; the question is last.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- L2-09: about 71 s (70.9 also accepted) lies inside the task tolerance of 2 %.
+- The uncertainty estimate (√58 ≈ 8 counts, about ±5 s) is stated in words a student can follow and is of the right size.

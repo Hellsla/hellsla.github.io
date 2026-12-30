@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "nimi": "Olomuodon muutoksen lämpö",
+ "variantit": {
+  "olomuoto-sulaminen-q": {
+   "tilanne": {
+    "jaapala": "Jääpalat, joiden massa on yhteensä ${{m}}\\,\\text{g}$, sulavat sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaalohkare": "Jäälohkareen massa on ${{m}}\\,\\text{g}$, ja se sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "lumi": "Jääpallo, jonka massa on ${{m}}\\,\\text{g}$, sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Laske jäähän siirtyvä lämpömäärä yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$, $m={{m}}\\,\\text{g}$. Kysytty: lämpömäärä $Q$ yksikössä $\\text{kJ}$.",
+    "**Periaate.** Kun aine sulaa, siihen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on. Ominaissulamislämpö $s$ kertoo, paljonko lämpömäärää tarvitaan yhden kilogramman sulattamiseen. Sulamisen aikana lämpötila ei muutu.",
+    "**Kaava.** $Q=sm$",
+    "**Muunnokset.** $s$ on yksikössä $\\text{kJ/kg}$, joten massa muunnetaan kilogrammoiksi: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, joten $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$.",
+    "**Laskeminen.** $Q={{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Massan luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: alle kilogramma jäätä vaatii alle $ {{s}}\\,\\text{kJ}$, koska kilogramman sulattamiseen kuluu $ {{s}}\\,\\text{kJ}$. Vastaus ${{a}}\\,\\text{kJ}$ on tätä pienempi."
+   ]
+  },
+  "olomuoto-hoyrystyminen-q": {
+   "tilanne": {
+    "kiuas": "Kiukaalle heitetty vesi, jonka massa on ${{m}}\\,\\text{g}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "keitto": "Kattilassa kiehuvaa vettä, jonka massa on ${{m}}\\,\\text{g}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "kuivuu": "Kuumalla levyllä vettä, jonka massa on ${{m}}\\,\\text{g}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Laske veteen siirtyvä lämpömäärä yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$, $m={{m}}\\,\\text{g}$. Kysytty: lämpömäärä $Q$ yksikössä $\\text{kJ}$.",
+    "**Periaate.** Kun neste höyrystyy, siihen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on. Ominaishöyrystymislämpö $r$ kertoo, paljonko lämpömäärää tarvitaan yhden kilogramman höyrystämiseen. Höyrystymisen aikana lämpötila ei muutu.",
+    "**Kaava.** $Q=rm$",
+    "**Muunnokset.** $r$ on yksikössä $\\text{kJ/kg}$, joten massa muunnetaan kilogrammoiksi: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, joten $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$.",
+    "**Laskeminen.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Massan luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: alle kilogramma vettä vaatii alle $ {{r}}\\,\\text{kJ}$. Höyrystäminen vaatii paljon enemmän lämpömäärää kuin sulattaminen: vastaus ${{a}}\\,\\text{kJ}$ on noin $6{,}8$ kertaa saman massan sulattamiseen tarvittava lämpömäärä."
+   ]
+  },
+  "olomuoto-hoyrystyminen-mj": {
+   "tilanne": {
+    "kattila": "Höyrykattilassa vettä, jonka massa on ${{m}}\\,\\text{kg}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "teollisuus": "Teollisuuden haihduttimessa vettä, jonka massa on ${{m}}\\,\\text{kg}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "pyykki": "Pyykinkuivaajassa pyykistä haihtuu vettä, jonka massa on ${{m}}\\,\\text{kg}$. Oletetaan, että se höyrystyy kiehumispisteessä. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Laske veteen siirtyvä lämpömäärä yksikössä $\\text{MJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$, $m={{m}}\\,\\text{kg}$. Kysytty: lämpömäärä $Q$ yksikössä $\\text{MJ}$.",
+    "**Periaate.** Kun neste höyrystyy, siihen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on. Ominaishöyrystymislämpö $r$ kertoo, paljonko lämpömäärää tarvitaan yhden kilogramman höyrystämiseen. Höyrystymisen aikana lämpötila ei muutu.",
+    "**Kaava.** $Q=rm$",
+    "**Muunnokset.** Tulos tulee kilojouleina. Vastaus kysytään megajouleina: $1\\,\\text{MJ}=1000\\,\\text{kJ}$, joten kilojoulet jaetaan luvulla $1000$.",
+    "**Laskeminen.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot{{m}}\\,\\text{kg}={{r}}\\cdot{{m}}\\,\\text{kJ}=\\dfrac{ {{r}}\\cdot{{m}} }{1000}\\,\\text{MJ}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{MJ}$. Massan luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: jokaista kilogrammaa kohti tarvitaan noin $2{,}26\\,\\text{MJ}$, joten ${{m}}\\,\\text{kg}$ vaatii noin ${{m}}\\cdot2{,}26\\,\\text{MJ}$, eli ${{a}}\\,\\text{MJ}$."
+   ]
+  },
+  "olomuoto-sulaminen-m": {
+   "tilanne": {
+    "jaahdytys": "Jäähän siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaatikko": "Jäälohkareeseen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaakaappi": "Jääpaloihin siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Laske sulaneen jään massa yksikössä $\\text{g}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{Q}}\\,\\text{kJ}$, $s={{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$. Kysytty: massa $m$ yksikössä $\\text{g}$.",
+    "**Periaate.** Kun aine sulaa, siihen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on. Ominaissulamislämpö $s$ kertoo, paljonko lämpömäärää tarvitaan yhden kilogramman sulattamiseen. Sulamisen aikana lämpötila ei muutu.",
+    "**Kaava.** $Q=sm\\;\\Rightarrow\\;m=\\dfrac{Q}{s}$",
+    "**Muunnokset.** Lämpömäärä ja $s$ ovat kilojouleina, joten massa tulee kilogrammoina. Vastaus kysytään grammoina: $1\\,\\text{kg}=1000\\,\\text{g}$.",
+    "**Laskeminen.** $m=\\dfrac{ {{Q}}\\,\\text{kJ} }{ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}} }=\\dfrac{ {{Q}} }{ {{s}} }\\,\\text{kg}=\\dfrac{ {{Q}} }{ {{s}} }\\cdot1000\\,\\text{g}$",
+    "**Vastaus.** $m={{a}}\\,\\text{g}$. Lämpömäärän luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: jokaista kilogrammaa kohti tarvitaan $ {{s}}\\,\\text{kJ}$, joten lämpömäärä ${{Q}}\\,\\text{kJ}$ riittää alle kilogramman sulattamiseen. Takaisin laskettuna $sm=\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{s}}\\,\\text{kJ/kg}\\approx{{Q}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "olomuoto-sulaminen-q-ei-kilo": "Massa on vielä grammoina. Kun $s$ on yksikössä $\\text{kJ/kg}$, massa muunnetaan kilogrammoiksi jakamalla luvulla $1000$.",
+  "olomuoto-sulaminen-q-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Grammat muutetaan kilogrammoiksi jakamalla luvulla $1000$, ei kertomalla.",
+  "olomuoto-hoyrystyminen-q-ei-kilo": "Massa on vielä grammoina. Kun $r$ on yksikössä $\\text{kJ/kg}$, massa muunnetaan kilogrammoiksi jakamalla luvulla $1000$.",
+  "olomuoto-hoyrystyminen-q-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Grammat muutetaan kilogrammoiksi jakamalla luvulla $1000$, ei kertomalla.",
+  "olomuoto-hoyrystyminen-mj-ei-mega": "Tulos on kilojouleina. Vastaus kysytään megajouleina, joten luku jaetaan luvulla $1000$: $1\\,\\text{MJ}=1000\\,\\text{kJ}$.",
+  "olomuoto-hoyrystyminen-mj-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Kilojoulet muutetaan megajouleiksi jakamalla luvulla $1000$, ei kertomalla.",
+  "olomuoto-sulaminen-m-ei-grammoja": "Tulos on kilogrammoina. Vastaus kysytään grammoina, joten luku kerrotaan luvulla $1000$: $1\\,\\text{kg}=1000\\,\\text{g}$.",
+  "olomuoto-sulaminen-m-kaanteinen": "Suhde on väärin päin. Massa on lämpömäärä jaettuna ominaissulamislämmöllä, ei päinvastoin: $m=Q/s$."
+ }
+}

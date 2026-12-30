@@ -12,7 +12,7 @@ Voima voi muuttaa kappaleen liikettä. Voima voi myös kiertää kappaletta. Jos
 ### Ovi ja voiman vaikutuskohta
 Ovi aukeaa helposti, kun työnnät kahvasta, joka on kaukana saranoista. Jos työnnät samalla voimalla läheltä saranaa, ovi kääntyy paljon huonommin. Jos työnnät oven päästä oven suuntaisesti kohti saranaa, ovi ei käänny lainkaan. Voima on silloinkin yhtä suuri. Kuvan kolme voimaa $\overline{F}_1$, $\overline{F}_2$ ja $\overline{F}_3$ ovat siis yhtä suuria. Niiden vääntövaikutukset saranan suhteen ovat kuitenkin aivan erilaiset.
 
-<svg data-fig="ovi" viewBox="0 0 600 330" role="img" aria-label="Ovi ylhäältä katsottuna. Vasemmalla on seinä ja sarana. Ovi lähtee saranasta oikealle vaakasuorana lautana. Kuvassa on kolme yhtä pitkää punaista voimanuolta. Voima F1 vaikuttaa kahvassa kohtisuoraan ovea vastaan. Voima F2 vaikuttaa lähellä saranaa, myös kohtisuoraan. Voima F3 vaikuttaa oven päässä oven suuntaisesti kohti saranaa. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kuva on kaavakuva, eikä se ole mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="ovi" viewBox="0 0 600 390" role="img" aria-label="Ovi ylhäältä katsottuna. Vasemmalla on seinä ja sarana. Ovi lähtee saranasta oikealle vaakasuorana lautana. Kuvassa on kolme yhtä pitkää punaista voimanuolta. Voima F1 vaikuttaa kahvassa kohtisuoraan ovea vastaan. Voima F2 vaikuttaa lähellä saranaa, myös kohtisuoraan. Voima F3 vaikuttaa oven päässä oven suuntaisesti kohti saranaa. Kaikki voimat työntävät ovea. Nuolten kärjet koskettavat ovea. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kuva on kaavakuva, eikä se ole mittakaavassa." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="fy51-ovi-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3dccb"/><stop offset="1" stop-color="#c9c2b2"/></linearGradient><linearGradient id="fy51-ovi-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient></defs>
   <rect x="24" y="200" width="40" height="110" fill="url(#fy51-ovi-wall)" stroke="#1f2933" stroke-width="2"/>
   <line x1="26" y1="214" x2="62" y2="204" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
@@ -25,23 +25,24 @@ Ovi aukeaa helposti, kun työnnät kahvasta, joka on kaukana saranoista. Jos ty�
   <rect x="84" y="242" width="400" height="16" rx="2" fill="url(#fy51-ovi-wood)" stroke="#a97a35" stroke-width="2.5"/>
   <line x1="84" y1="250" x2="490" y2="250" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="7 6"/>
   <circle cx="84" cy="250" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="68.5" y="275.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{sarana}$</div></foreignObject>
+  <foreignObject x="34.5" y="321.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{sarana}$</div></foreignObject>
+  <line x1="84" y1="320" x2="84" y2="266" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <rect x="399" y="258" width="26" height="12" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="377" y="275.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{kahva}$</div></foreignObject>
-  <line x1="412" y1="242" x2="412" y2="167" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M412,150 L420,168 L404,168 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="350" y="141.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_1$</div></foreignObject>
-  <line x1="150" y1="242" x2="150" y2="167" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M150,150 L158,168 L142,168 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="167" y="141.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_2$</div></foreignObject>
-  <line x1="582" y1="250" x2="507" y2="250" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M490,250 L508,242 L508,258 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="513.5" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_3$</div></foreignObject>
+  <foreignObject x="438" y="275.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{kahva}$</div></foreignObject>
+  <line x1="412" y1="362" x2="412" y2="287" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M412,270 L420,288 L404,288 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="350" y="331.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_1$</div></foreignObject>
+  <line x1="150" y1="350" x2="150" y2="275" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,258 L158,276 L142,276 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="167" y="319.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_2$</div></foreignObject>
+  <line x1="576" y1="250" x2="501" y2="250" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M484,250 L502,242 L502,258 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="507.5" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_3$</div></foreignObject>
   <foreignObject x="183.5" y="15.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ylhäältä katsottuna}$</div></foreignObject>
 </svg>
 
 ### Voiman varsi
-Vääntövaikutuksen ratkaisee voiman **vaikutussuora**. Vaikutussuora on suora, joka kulkee voiman vaikutuskohdan kautta voiman suuntaan. Avaimessa vaikutuskohta on kohta, josta käsi pitää avaimesta kiinni. Sitä sanotaan myös otekohdaksi. **Voiman varsi** $r$ on kiertoakselin lyhin etäisyys voiman vaikutussuorasta. Lyhin etäisyys mitataan kohtisuoraan vaikutussuoraa vastaan. Jos voima on kohtisuorassa avaimen vartta vastaan, varsi on yhtä pitkä kuin vaikutuskohdan etäisyys $d$ akselista. Jos voima on vinossa, varsi on lyhyempi kuin $d$. Jos vaikutussuora kulkee kiertoakselin kautta, varsi on nolla. Silloin voima ei kierrä kappaletta lainkaan. Siksi oven suuntainen voima $\overline{F}_3$ ei avaa ovea.
+Voiman varren ratkaisee voiman **vaikutussuora**. Vaikutussuora on suora, joka kulkee voiman vaikutuskohdan kautta voiman suuntaan. Avaimessa vaikutuskohta on kohta, josta käsi pitää avaimesta kiinni. Sitä sanotaan myös otekohdaksi. **Voiman varsi** $r$ on kiertoakselin lyhin etäisyys voiman vaikutussuorasta. Lyhin etäisyys mitataan kohtisuoraan vaikutussuoraa vastaan. Jos voima on kohtisuorassa avaimen vartta vastaan, varsi on yhtä pitkä kuin vaikutuskohdan etäisyys $d$ akselista. Jos voima on vinossa, varsi on lyhyempi kuin $d$. Jos vaikutussuora kulkee kiertoakselin kautta, varsi on nolla. Silloin voima ei kierrä kappaletta lainkaan. Siksi oven suuntainen voima $\overline{F}_3$ ei avaa ovea.
 
 <svg data-fig="varsi" viewBox="0 0 600 340" role="img" aria-label="Kiintoavain mutterin ympärillä. Mutterin keskellä on kiertoakseli O. Avaimen varsi osoittaa vaakasuoraan oikealle. Käsi vetää vartta kohdasta, joka on etäisyyden d päässä akselista. Voima F osoittaa vinosti ylös oikealle. Se on 60 asteen kulmassa varren jatkeeseen nähden. Voiman vaikutussuora on piirretty katkoviivalla molempiin suuntiin. Akselista vaikutussuoralle piirretty kohtisuora jana on voiman varsi r. Se on lyhyempi kuin d. Kuva on kaavakuva." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-1-varsi.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -168,5 +169,5 @@ Momenttia ei saada kertomalla voima etäisyydellä vaikutuskohtaan. Se saadaan k
 - Voiman vääntövaikutusta kiertoakselin suhteen mitataan momentilla $M = Fr$. Sen yksikkö on newtonmetri $\text{Nm}$.
 - Voiman varsi $r$ on kiertoakselin kohtisuora etäisyys voiman vaikutussuorasta. Se ei ole etäisyys vaikutuskohtaan.
 - Vinon voiman varsi on $r = d\sin\alpha$. Voima, jonka vaikutussuora kulkee akselin kautta, ei kierrä kappaletta.
-- Vastapäivään kiertävä momentti on positiivinen ja myötäpäivään kiertävä negatiivinen. Kokonaismomentti on momenttien summa etumerkkeineen.
+- Sopimuksen mukaan vastapäivään kiertävä momentti on positiivinen ja myötäpäivään kiertävä negatiivinen. Kokonaismomentti on momenttien summa etumerkkeineen.
 - Oletetaan, että kappale on levossa ja se voi kiertyä akselin ympäri. Jos kokonaismomentti ei ole nolla, kappale alkaa kiertyä.

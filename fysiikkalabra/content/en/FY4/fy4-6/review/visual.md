@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f48adac10687c616
+CONTENT-HASH: dd4b3f09103cd8d8
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] sim 1280 / 390 — the faint shadow strip on the panel edges is barely visible at 390 px; harmless, no change needed beyond taste.
-- [Minor] sim 1280 — the graph's x-axis label $\alpha\ (^\circ)$ sits just above the axis at the far right, close to the tick "45"; unchanged by the diff, optional nudge.
+- [Minor] friction graph (fig-8-390, fig-row-1280): the red line strikes through the label "static friction"; move the label below or right of the line.
+- [Minor] simulation graph at 390 px, alpha = 40 degrees: the data point touches the axis title; move the title past the last gridline.
+- [Minor] simulation note "dashed lines components; ring: sliding" is telegraphic; write "dashed lines are components; a ring in the graph means the box slides".
 
 ## Checked
-- review/shots/fy4-6-sim-390.png and fy4-6-sim-1280.png (opened at readable size): wall and floor, plank, post, hinge, box, arrows, panel edges, graph points; all labels, readout and controls where they were, nothing clipped.
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-6-ennen-jalkeen.png (360/390/1280 px, five states, before/after): positions, labels and colours unchanged; force red, velocity blue kept; arrows with white edge and sharp heads read better; graph points and current-angle halo distinct.
-- Not opened: fy4-6-pari-390.png, fy4-6-en-390.png, the other captures (the diff touches only sim.js drawing, no text).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: contacts 1-2, sim-390, a 40 degree run, fig-10-390, fig-row-1280, stage-tutki-390-2/3, stage-selita-390-1, open-tarkista-1280-2, own captures of the new experiment model answer and spring-balance force diagram; "kinetic friction" is gone. inquiry.json changed mid-review (table header, "Free-body diagram" label): rebuilt and re-captured the spring-balance task, reads well.

@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Ominaislämpökapasiteetti kuvaajasta",
+ "variantit": {
+  "c": {
+   "tilanne": "Metallikappaletta, jonka massa on $m={{m}}\\,\\text{kg}$, lämmitetään tasaisella teholla $P={{p}}\\,\\text{W}$. Lämpötila muuttuu kuvan mukaisesti. Lämpöhäviöitä ei oteta huomioon.",
+   "kysymys": "Mikä on metallin ominaislämpökapasiteetti? Anna vastaus yksikössä $\\text{J/(kg}\\cdot\\text{K)}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $m={{m}}\\,\\text{kg}$, $P={{p}}\\,\\text{W}$. Kuvasta $\\Delta T=40{,}0\\,\\text{K}$ ajassa $\\Delta t=180\\,\\text{s}$. Kysytty: $c$.",
+    "**Periaate.** Lämmitin siirtää energian $Q=P\\Delta t$, joka lämmittää kappaletta: $Q=cm\\Delta T$.",
+    "**Kaava.** $P\\Delta t=cm\\Delta T$, josta $c=\\dfrac{P\\Delta t}{m\\Delta T}$.",
+    "**Muunnokset.** Lämpötilan muutos on sama kelvineinä ja celsiusasteina: $60\\,{}^\\circ\\text{C}-20\\,{}^\\circ\\text{C}=40{,}0\\,\\text{K}$",
+    "**Sijoitus.** $c=\\dfrac{{{p}}\\,\\text{W}\\cdot 180\\,\\text{s}}{{{m}}\\,\\text{kg}\\cdot 40{,}0\\,\\text{K}}$",
+    "**Vastaus.** $c\\approx {{a}}\\,\\text{J/(kg}\\cdot\\text{K)}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Metalleilla ominaislämpökapasiteetti on tyypillisesti $100$–$1000\\,\\text{J/(kg}\\cdot\\text{K)}$, ja veden arvo on paljon suurempi."
+   ],
+   "kuva_alt": "Kuvaaja: metallikappaleen lämpötila T ajan t funktiona. Lämpötila nousee suoraviivaisesti pisteestä (0 sekuntia, 20 celsiusastetta) pisteeseen (180 sekuntia, 60 celsiusastetta)."
+  },
+  "teho": {
+   "tilanne": "Kappaletta, jonka massa on $m={{m}}\\,\\text{kg}$ ja ominaislämpökapasiteetti $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$, lämmitetään tasaisella teholla. Lämpötila muuttuu kuvan mukaisesti. Lämpöhäviöitä ei oteta huomioon.",
+   "kysymys": "Mikä on lämmittimen teho? Anna vastaus watteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytty: $P$. Annettu: $m={{m}}\\,\\text{kg}$ ja kuvasta $\\Delta T=40{,}0\\,\\text{K}$ ajassa $\\Delta t=180\\,\\text{s}$. Ominaislämpökapasiteetti on $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$",
+    "**Periaate.** Lämmittimen siirtämä energia $Q=P\\Delta t$ lämmittää kappaletta: $Q=cm\\Delta T$.",
+    "**Kaava.** $P\\Delta t=cm\\Delta T$, josta $P=\\dfrac{cm\\Delta T}{\\Delta t}$.",
+    "**Muunnokset.** $\\Delta T=60\\,{}^\\circ\\text{C}-20\\,{}^\\circ\\text{C}=40{,}0\\,\\text{K}$",
+    "**Sijoitus.** $P=\\dfrac{{{c}}\\,\\text{J/(kg}\\cdot\\text{K)}\\cdot {{m}}\\,\\text{kg}}{180\\,\\text{s}}\\cdot 40{,}0\\,\\text{K}$",
+    "**Vastaus.** $P\\approx {{a}}\\,\\text{W}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Teho on pienen sähkölämmittimen suuruusluokkaa."
+   ],
+   "kuva_alt": "Kuvaaja: metallikappaleen lämpötila T ajan t funktiona. Lämpötila nousee suoraviivaisesti pisteestä (0 sekuntia, 20 celsiusastetta) pisteeseen (180 sekuntia, 60 celsiusastetta)."
+  }
+ },
+ "virheet": {
+  "loppu": "Käytit loppulämpötilaa $60\\,{}^\\circ\\text{C}$. Kaavaan tarvitaan lämpötilan muutos eli loppu- ja alkulämpötilan erotus.",
+  "aika": "Aika puuttuu laskusta. Energia on teho kertaa aika."
+ }
+}

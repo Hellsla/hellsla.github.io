@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f7c887067ef7229c
-SCOPE: delta added-exercise from 5c5e2726a63ff9d8 base 7c23a78e2fbb
+CONTENT-HASH: a48cb260a2d80516
 
 ## Blocking
-
+(none)
 
 ## Polish
+- [Minor] 14-19 (L2-10) Tarkempi lasku — unmarked chapter name after "ks. FY1:n luku" — italicise it.
 
 ## Checked
-- Delta (answers, comments, numbers): fy4-9-L2-10 vaihtoehdon palaute lähteestä ja avoin ratkaisu kuvasta fy4-9-open-exercises-L2-1280-13 (1280 px): Vastaus, Perustelu ja Järkevyys (yhdeksänkertainen paino, 620 N) ehjät, yksiköt LaTeXina, ei leikkautumista; ei kuvia.
+- Delta: own 390 px captures from preview/ of 14-21 (L3-02), 14-14 (L2-05), 14-16 (L2-07), 14-19 (L2-10), solutions open; 14-16 partly also at 1280 px.
+- $57\,\text{km/h}$ answer and rounding reason, $v_\text{ka}$ used consistently, shortened precision sentence and estimate render; no .katex-error, no overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

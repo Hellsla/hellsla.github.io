@@ -1,0 +1,211 @@
+{
+ "v": 1,
+ "id": "fy3-r-voimalaitos",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-15"
+ ],
+ "taito": "energiaketju",
+ "siemen": 10313,
+ "varianttia": [
+  {
+   "id": "polttoaine",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-energiaketju.png",
+   "muuttujat": {
+    "e": {
+     "yksikko": "MWh",
+     "sn": 3,
+     "alue": [
+      "10.0",
+      "99.0"
+     ]
+    },
+    "po": {
+     "yksikko": "MW",
+     "sn": 3,
+     "alue": [
+      "400",
+      "400"
+     ]
+    },
+    "pe": {
+     "yksikko": "MW",
+     "sn": 3,
+     "alue": [
+      "140",
+      "140"
+     ]
+    },
+    "p2": {
+     "yksikko": "MW",
+     "sn": 3,
+     "alue": [
+      "150",
+      "150"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laitos"
+    }
+   ],
+   "vastaus": {
+    "kaava": "e*po/pe",
+    "yksikko": "MWh",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kertoi",
+     "kaava": "e*pe/po"
+    },
+    {
+     "id": "pylvas",
+     "kaava": "e*po/p2"
+    }
+   ]
+  },
+  {
+   "id": "sahkoteho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "MW",
+     "sn": 3,
+     "alue": [
+      "100",
+      "900"
+     ]
+    },
+    "e1": {
+     "yksikko": "%",
+     "sn": 3,
+     "alue": [
+      "85.0",
+      "92.0"
+     ]
+    },
+    "e2": {
+     "yksikko": "%",
+     "sn": 3,
+     "alue": [
+      "35.0",
+      "48.0"
+     ]
+    },
+    "e3": {
+     "yksikko": "%",
+     "sn": 3,
+     "alue": [
+      "95.0",
+      "99.0"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laitos"
+    }
+   ],
+   "vastaus": {
+    "kaava": "p*e1*e2*e3",
+    "yksikko": "MW",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "yksi",
+     "kaava": "p*e2/100"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "polttoaine",
+   "syote": {
+    "e": "70.0",
+    "po": "400",
+    "pe": "140",
+    "p2": "150"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "polttoaine",
+   "syote": {
+    "e": "10.0",
+    "po": "400",
+    "pe": "140",
+    "p2": "150"
+   },
+   "vastaus": "28.6"
+  },
+  {
+   "variantti": "polttoaine",
+   "syote": {
+    "e": "99.0",
+    "po": "400",
+    "pe": "140",
+    "p2": "150"
+   },
+   "vastaus": "283"
+  },
+  {
+   "variantti": "polttoaine",
+   "syote": {
+    "e": "45.5",
+    "po": "400",
+    "pe": "140",
+    "p2": "150"
+   },
+   "vastaus": "130"
+  },
+  {
+   "variantti": "sahkoteho",
+   "syote": {
+    "p": "750",
+    "e1": "88.0",
+    "e2": "42.0",
+    "e3": "96.0"
+   },
+   "vastaus": "266"
+  },
+  {
+   "variantti": "sahkoteho",
+   "syote": {
+    "p": "100",
+    "e1": "85.0",
+    "e2": "35.0",
+    "e3": "95.0"
+   },
+   "vastaus": "28.3"
+  },
+  {
+   "variantti": "sahkoteho",
+   "syote": {
+    "p": "900",
+    "e1": "92.0",
+    "e2": "48.0",
+    "e3": "99.0"
+   },
+   "vastaus": "393"
+  },
+  {
+   "variantti": "sahkoteho",
+   "syote": {
+    "p": "435",
+    "e1": "90.5",
+    "e2": "40.5",
+    "e3": "97.5"
+   },
+   "vastaus": "155"
+  }
+ ]
+}

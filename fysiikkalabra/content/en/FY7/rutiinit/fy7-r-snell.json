@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Law of refraction",
+ "variantit": {
+  "kulma": {
+   "tilanne": {
+    "vesi": "Light passes from air into water ($n_2={{n2}}$) at an angle of incidence of ${{a1}}^\\circ$.",
+    "lasi": "Light passes from air into glass ($n_2={{n2}}$) at an angle of incidence of ${{a1}}^\\circ$.",
+    "timantti": "Light passes from air into diamond ($n_2={{n2}}$) at an angle of incidence of ${{a1}}^\\circ$."
+   },
+   "kysymys": "What is the angle of refraction? The refractive index of air is $1.00$. Answer in degrees.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\alpha_1={{a1}}^\\circ$, $n_1=1.00$, $n_2={{n2}}$. Asked: angle of refraction $\\alpha_2$.",
+    "**Principle.** Light refracts at a boundary according to the law of refraction. The angles are measured from the normal of the surface.",
+    "**Formula.** $n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\;\\Rightarrow\\;\\sin\\alpha_2=\\dfrac{n_1}{n_2}\\sin\\alpha_1$",
+    "**Conversions.** None needed.",
+    "**Substitution.** $\\alpha_2=\\arcsin\\left(\\dfrac{1.00}{ {{n2}}}\\sin {{a1}}^\\circ\\right)$",
+    "**Answer.** $\\alpha_2={{a}}^\\circ$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The light enters an optically denser material, so it bends towards the normal: the angle of refraction is smaller than the angle of incidence."
+   ]
+  },
+  "kerroin": {
+   "tilanne": {
+    "koe": "A light ray passes from air ($n_1=1.00$) into a transparent material. The angle of incidence is ${{a1}}^\\circ$ and the angle of refraction ${{a2}}^\\circ$."
+   },
+   "kysymys": "What is the refractive index of the material?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\alpha_1={{a1}}^\\circ$, $\\alpha_2={{a2}}^\\circ$, $n_1=1.00$. Asked: refractive index $n_2$.",
+    "**Principle.** Light refracts at a boundary according to the law of refraction. The angles are measured from the normal of the surface.",
+    "**Formula.** $n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\;\\Rightarrow\\; n_2=n_1\\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$",
+    "**Conversions.** None needed.",
+    "**Substitution.** $n_2=1.00\\cdot\\dfrac{\\sin {{a1}}^\\circ}{\\sin {{a2}}^\\circ}$",
+    "**Answer.** $n_2={{a}}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The material has a larger refractive index than air, so the angle of refraction is smaller than the angle of incidence and $n_2>1$."
+   ]
+  }
+ },
+ "virheet": {
+  "kulma-jako": "Do not divide the angles: in the law of refraction it is the sines of the angles that are proportional.",
+  "kerroin-jako": "The index is not the ratio of the angles: in the law of refraction it is the sines of the angles that are proportional."
+ }
+}

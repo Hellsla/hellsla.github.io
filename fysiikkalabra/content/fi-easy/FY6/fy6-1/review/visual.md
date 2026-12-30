@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 00a1db0759d36c47
+CONTENT-HASH: 9c31ca8a32fa3a56
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-(none)
+- [Minor] inquiry.json Johtopäätös — two sentences in a row start “Kerro myös” — write the new one as “Kerro lisäksi, ovatko luvut mallin arvoja vai mittaustuloksia.”
 
 ## Checked
-- Delta (sim.js drawing restyle, nine teacher-approved figure pictures, lesson.md): contact sheet 1 (opening, sim at 390 px in t0/t25/t50/t100, figures 1-7), sim-t50-1280, lab-1280 (sim beside experiments), fig-2-390.
-- Sim: A/B rings, cells, lamp glow, switch, electrons and violet current arrows are readable on the new shading; LaTeX labels intact (U, t, Q_A, Q_B); no clipping at 390 or 1280 px. Layout survived.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: the diff; fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Esimerkki 3 with the 12000 feedback, hints and solution open.

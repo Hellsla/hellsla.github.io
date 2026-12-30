@@ -15,7 +15,7 @@ def expect(name, cond, detail=""):
 
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-practice-"))
 for f in ("curriculum.json", "competencies.json", "glossary.json", "NOTES.md"): shutil.copy(SRC / f, T / f)
-for d in ("scripts", "templates", "content", "lessons", "lang"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots*"))
+for d in ("scripts", "templates", "content", "lessons", "lang", "kemia"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots*"))
 for p in [*(T / "lang").glob("*.json"), *(T / "content").iterdir()]:     # Finnish only: the test adds its own "en"
     if p.stem not in ("fi", "_gold"): shutil.rmtree(p) if p.is_dir() else p.unlink()
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T)}
@@ -61,8 +61,26 @@ broken("a missing worked solution", lambda: SOL.write_text(ORIG[SOL].replace("##
 broken("an incomplete calculation", lambda: SOL.write_text(ORIG[SOL].replace("**Järkevyys:** Pallo kulkee", "Pallo kulkee", 1)), "no '**Järkevyys:**' step")
 broken("no common mistakes", lambda: SOL.write_text(ORIG[SOL].replace("### Yleisiä virheitä", "### Virheitä", 1)), "no `### Yleisiä virheitä`")
 broken("a shared criterion without its text", lambda: LANG.write_text(json.dumps({k: v for k, v in json.loads(ORIG[LANG]).items() if k != "criteria"}, ensure_ascii=False)), "has no criteria.graph_axes")
-broken("a rasti task's criterion is worth one point (work queue 50.1)", tasks_edit(lambda d: d["tasks"][2].update(rasti=True)), "worth 1 point")
+broken("a rasti task's criterion is worth one point (work queue 50.1)", tasks_edit(lambda d: (d["tasks"][2].update(rasti=True), d["tasks"][2]["parts"][0]["criteria"][0].update(points=2))), "worth 1 point")
 broken("rasti is only true", tasks_edit(lambda d: d["tasks"][0].update(rasti=False)), "rasti: only `true`")
+
+
+def one_tick(c):
+    """tasks[0] as a rasti task whose first part has the one criterion c (the other parts keep theirs)."""
+    def fn(d):
+        t = d["tasks"][0]; t["rasti"] = True; t["parts"][0].update(criteria=[c], points=1)
+    return tasks_edit(fn)
+
+
+free = lambda text, **more: dict(text=text, tag="graph", points=1, **more)
+broken("a rasti criterion is a first-person past act (work queue 50.2)", one_tick(free("Akseleilla on suureet.")), 'starts with "Akseleilla"')
+broken("a rasti criterion does not judge understanding", one_tick(free("Kirjoitin, että perustelen nopeuden.")), "judges understanding")
+broken("a rasti criterion's own \"oikea\" needs a detail", one_tick(free("Merkitsin pisteet oikeaan kohtaan.")), "without a `detail`")
+broken("a rasti criterion writes a number with its unit as LaTeX", one_tick(free("Merkitsin pisteen 5 m kohdalle.")), "in plain text")
+for p, t in ORIG.items(): p.write_text(t)
+one_tick({"key": "graph_points", "points": 1})()
+code, out = check()
+expect("a shared tick needs no detail for \"oikea\": its part passes, and unflagged tasks only warn", "fy1-s1-a criterion" not in "".join(l for l in out.splitlines(True) if l.startswith("  ")) and "with a tick-check warning" in out, out[-900:])
 for p, t in ORIG.items(): p.write_text(t)
 
 # a trial English translation: the same tasks with translated texts pass; a changed point or formula fails
@@ -80,8 +98,21 @@ shutil.rmtree(T / "content/en"); (T / "lang/en.json").unlink()
 # the components as rendered
 sys.path.insert(0, str(T / "scripts")); os.environ["FYSIIKKALABRA_ROOT"] = str(T)
 import practice, i18n
+i18n.T("fi")
+shared = json.loads(ORIG[LANG])["criteria"]
+bad = {k: practice.rasti_problems(v, shared=True) for k, v in shared.items()}
+expect("every shared Finnish criterion is a tick", not any(bad.values()), {k: v for k, v in bad.items() if v})
+ok = "Piirsin suoran, joka alkaa pisteestä $(0\\,\\text{s}, 0\\,\\text{m})$, ja merkitsin sen oikealle puolelle selitteen."
+expect("a formula is one word, \"oikealle\" is a direction and two \"ja\" are fine", not practice.rasti_problems(ok), practice.rasti_problems(ok))
+for text in ("Luin arvon kymmenesosan tarkkuudella ja pyöristin sen kymmenesosaan.", "Sijoitin arvon yhtälön oikealle puolelle ja tarkistin osaan b saadun tuloksen."):
+    expect("part words are not judgements: " + text[:40], not practice.rasti_problems(text), practice.rasti_problems(text))
+expect("\"osaan laskea / osaan ratkaisemaan\" style judgements are caught", any("judges" in m for m in practice.rasti_problems("Kirjoitin, että osaan ratkaisemaan tehtävän.")) and any("judges" in m for m in practice.rasti_problems("Kirjoitin, mitä ymmärsin.")))
+expect("thirty words at most", any("words" in m for m in practice.rasti_problems("Kirjoitin " + "sana " * 30)))
+three = "Luin arvon ja laskin sen ja pyöristin sen ja merkitsin sen."
+expect("three \"ja\" only warn", not practice.rasti_problems(three) and practice.rasti_warning(three), practice.rasti_problems(three))
+expect("four \"ja\" are several acts", any('"ja"' in m for m in practice.rasti_problems(three[:-1] + " ja tarkistin sen.")))
 md = lambda s: f"<p>{s}</p>"
-task = practice.load("FY1")["tasks"][0]
+task = {k: v for k, v in practice.load("FY1")["tasks"][0].items() if k != "rasti"}   # the old form, whatever the course has moved to
 h = practice.rubric_html(task, md)
 expect("the rubric has one point group per criterion, 0..max each", h.count('class="crit"') == sum(len(p["criteria"]) for p in task["parts"]) and h.count('type="radio"') == sum(c["points"] + 1 for p in task["parts"] for c in p["criteria"]), h[:300])
 expect("the rubric says the points are self-assessed and not YTL's", "oma arviosi" in h and "ei YTL:n virallinen" in h.replace("eikä se ole YTL:n virallinen", "ei YTL:n virallinen"), h[-600:])
@@ -96,6 +127,11 @@ task = dict(task, skills=["fy1-4"])
 body, _ = practice.render("FY1", "fi", md, md, "x", embedded=True)
 expect("an embedded task set has no page header, only task cards", "practice-head" not in body and body.count('class="activity task-card practice-task"') == len(practice.load("FY1")["tasks"]), body[:300])
 expect("skills name the chapters, never ids", '>Graafinen esitys ja suoran sovittaminen</a>' in practice.skills_html(task) and ">fy1-4<" not in practice.skills_html(task), practice.skills_html(task))
+
+link = f'<a href="{practice.TECHNIQUE}">Vastaustekniikka ylioppilaskokeessa</a>'     # work queue 88.10
+page, _ = practice.render("FY1", "fi", md, md, "x")
+expect("every Sovella rubric links to the answering technique", page.count(link) == page.count('class="rubric"') > 0, page[:300])
+expect("an embedded unit task set has no technique link", practice.TECHNIQUE not in body)
 
 # a unit's task set: key units/<id>, ids <id>-s<n>, found by unit_sets and checked like a course's
 U = T / "content/fi/units/fy9-test/sovella"; U.mkdir(parents=True); (T / "lessons/units/fy9-test/sovella").mkdir(parents=True)

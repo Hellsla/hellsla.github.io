@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c72f01073d73c864
+CONTENT-HASH: 86d1f1fd7d151d28
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] 15-22 and 15-23 solutions, open-exercises-L3-1280 (text not in this diff): after the boxed answer the explanation starts on its own line with a semicolon ("; vähennys …") — write the explanation as a sentence of its own: "**Vastaus:** $0{,}797\,\text{MeV}$. Vähennys …".
 
 ## Checked
-- Delta: the diff only adds `exact: true` to integer-answer tasks; no wording, figure or formula changed.
-- Opened fy8-15-open-exercises-L2-1280-1 (task 15-11, L2-01) (a changed task with its answer box, opened Vastaus and Näytä ratkaisu): layout, KaTeX, units and decimal commas intact, nothing clipped.
+- Delta: all L2 and L3 open-exercise captures at 1280 (37,841 MeV answer, Omegabaryoni, vety-ytimeen, antileptoni, particle table); figure description diff read.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -1,10 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8a9399d5d4ff35c4
+CONTENT-HASH: 6b4d83853421bd00
 
-Visuaalinen ja toimituksellinen katselmointi, yksikkö fy9-voimat (28 tehtävää, fi, en ja fi-easy). JSON jäsentyy kaikissa kolmessa kielessä, tehtävä-id:t ja figure-kentät vastaavat toisiaan tehtävä tehtävältä. Kaikki 11 kuviota (p-1, 5, 6, 7, 9, 10, 12, 13, 15, 16, 26; yhdeksän eri kuvaa) löytyvät kuvakatalogista ja ovat valmiina myös en- ja fi-easy-kielillä. Kuvaosuus 11/28 (39 %), yli 25 % (`valmentaja.py report`). Skriptillä tarkistettu: jokainen luku yksikköineen on LaTeXia (`\,\text{N}`, ohut väli), ei plain-yksiköitä tekstissä, ei merkkiä ×, desimaalipilkku fi ja fi-easy, desimaalipiste en, `$`-merkit pariton-tarkistuksella kunnossa, vektorit `\overline{F}`. Kuvien luvut sopivat tehtäviin kuvan lähdekoodin perusteella: kuvaaja 2 N / 4 m/s² / 0,50 kg ja 1,0 kg (p-5, p-6), lepokitka 50 N, liukukitka 35 N, N = 100 N (p-9, p-10), mittauspiste 20 N / 4,2 N, μ ≈ 0,21 (p-13), pisteet (2,0 s; 3,9 m/s), m = 0,50 kg, F ≈ 0,975 N (p-26). Rajoitus: SVG-kuvia ei voitu renderöidä kuviksi tässä ympäristössä (ei rsvg- eikä selainta), joten kuvien ulkoasu (leikkautuminen, päällekkäisyys) on arvioitu kuvien lähdekoodin, alt-kuvausten ja nimiöiden perusteella; kuvat ovat lisäksi jo hyväksyttyjä FY4-oppitunneissa.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- [Minor] Kuvien ulkoasua ei tarkistettu renderöitynä; jos kuvat näytetään pankkisivulla ensimmäistä kertaa, katso ne 390 px:n leveydellä.
+None.
+
+## Checked
+- Merge-order condition: this PASS holds only if the FY4 pull request (branch claude/korjaukset-fy3-4, commit 8318467e85: "v": "d", "F_v": "F_d" in content/en/FY4/fy4-14/figures.json, verified with git show) merges before this change. Without it p-15 shows F_v.
+- p15-360.png (figure built with that file): F_d on both arrows and in F_d = 0, F_d < G, F_d = G; nothing clipped.
+- Scratchpad worktree preview/en/fy9-voimat-pankki.html searched: no F_v left.
+- fy9-voimat-pankki-360.png (round 1): car diagram, F_d clear.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

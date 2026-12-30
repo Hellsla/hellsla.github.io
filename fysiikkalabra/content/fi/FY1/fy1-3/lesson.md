@@ -2,7 +2,7 @@
 
 > **Miksi** kymmenen oppilasta saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikki käyttävät samaa kelloa?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: luokan pöydällä kalteva alumiinikouru, jota pitkin teräskuula vierii. Etualalla kymmenen kättä pitää sekuntikelloja; niiden viisarit ovat pysähtyneet hieman eri kohtiin, vaikka ne mittasivat samaa vierimistä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: luokan pöydällä kalteva alumiinikouru, jonka alapäähän teräskuula on juuri vierinyt. Etualalla kymmenen kättä pitää sekuntikelloja; niiden viisarit ovat hieman eri kohdissa, vaikka ne mittasivat samaa vierimistä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -20,7 +20,7 @@ Virheet jaetaan kolmeen lajiin: karkeaan virheeseen, satunnaisvirheeseen ja syst
 **Satunnaisvirhe** vaihtelee mittauksesta toiseen sattumanvaraisesti ja voi olla kumpaan suuntaan tahansa. Käsikellolla kuulan vierimisaikaa mitattaessa se syntyy reaktioajasta: välillä kello käynnistyy hieman liian aikaisin ja välillä liian myöhään. Myös asteikon lukeminen kahden viivan väliltä tuo satunnaisvirhettä. Se näkyy hajontana: samasta suureesta saadaan joka kerta vähän eri luku. Kun mittaus toistetaan, hajonta tulee näkyviin, ja keskiarvossa satunnaisvirheen vaikutus vaimenee, vaikka yksittäisten tulosten hajonta ei pienene: liian suuret ja liian pienet tulokset kumoavat osin toisensa.
 
 ### Systemaattinen virhe
-**Systemaattinen virhe** on joka mittauksessa suunnaltaan ja suuruudeltaan lähes sama. Se syntyy esimerkiksi väärästä nollakohdasta (vaaka näyttää tyhjänä $1{,}2\,\text{g}$), huonosti säädetystä mittarista tai mittaustavasta, kuten asteikon katsomisesta vinosti. Kaikki tulokset siirtyvät samaan suuntaan, joten ne voivat olla tiiviisti ryhmässä mutta väärässä paikassa. Toistaminen ja keskiarvo eivät poista sitä. Se huomataan vertaamalla tulosta tunnettuun vertailuarvoon tai toiseen mittaustapaan, ja sitten se korjataan.
+**Systemaattinen virhe** vääristää jokaista mittausta samaan suuntaan. Usein se on kaikilla lukemilla yhtä suuri, mutta ei aina: venynyt mittanauha näyttää jokaisen pituuden samassa suhteessa liian lyhyeksi, joten virhe kasvaa pituuden mukana. Systemaattinen virhe syntyy esimerkiksi väärästä nollakohdasta (vaaka näyttää tyhjänä $1{,}2\,\text{g}$), huonosti säädetystä mittarista tai mittaustavasta, kuten asteikon katsomisesta vinosti. Kaikki tulokset siirtyvät samaan suuntaan, joten ne voivat olla tiiviisti ryhmässä mutta väärässä paikassa. Toistaminen ja keskiarvo eivät poista sitä. Se huomataan vertaamalla tulosta tunnettuun vertailuarvoon tai toiseen mittaustapaan, ja sitten se korjataan.
 
 <svg data-fig="error-types" data-style="house" viewBox="0 0 600 400" role="img" aria-label="Kaavakuva samasta mittauksesta kahdella tavalla, aika-akseli mittakaavassa. Ylhäällä on satunnaisvirhe: kymmenen tulosta hajaantuu oikean arvon 2,40 s molemmin puolin, ja keskiarvo 2,41 s on lähellä oikeaa arvoa. Alhaalla on systemaattinen virhe: kymmenen tulosta on tiiviissä ryhmässä, mutta ryhmä on kokonaan oikean arvon oikealla puolella ja keskiarvo 2,59 s on noin 0,19 s liian suuri." style="max-width:100%;font-size:24px">
   <foreignObject x="14" y="11.5" width="432" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Satunnaisvirhe: tulokset hajaantuvat}$</div></foreignObject>
@@ -87,9 +87,9 @@ Virheet jaetaan kolmeen lajiin: karkeaan virheeseen, satunnaisvirheeseen ja syst
   <foreignObject x="520" y="339.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
   <foreignObject x="74.5" y="239.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\text{oikea arvo}$</div></foreignObject>
   <foreignObject x="351.5" y="239.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{keskiarvo}$</div></foreignObject>
-  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#c92a2a" stroke-width="3.25" stroke-linecap="butt"/>
-  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\Delta t_\text{sys}$</div></foreignObject>
+  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#1f2933" stroke-width="3.25" stroke-linecap="butt"/>
+  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta t_\text{sys}$</div></foreignObject>
   <line x1="24" y1="206" x2="576" y2="206" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
 </svg>
 
@@ -124,7 +124,7 @@ Tässä kurssissa toistettujen tulosten hajontaa eli satunnaisvirheen suuruutta 
 ```
 missä $\Delta x$ on virhearvio, $x_\text{max}$ suurin ja $x_\text{min}$ pienin tulos. Virhearvio on tässä arvio **mittausepävarmuudesta**: se ei ole itse mittausvirhe, jota ei tunneta, vaan arvio siitä, kuinka suuri mittausvirhe voi olla; se on aina positiivinen. Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$.
 
-Virhearvio on karkea arvio, ei ehdoton raja: yksittäinen tulos voi joskus jäädä sen ulkopuolelle. Vaihteluvälin puolikas kuvaa yksittäisten tulosten hajontaa. Keskiarvon epävarmuus on yleensä sitä pienempi, ja sitä pienempi, mitä enemmän mittauksia on, joten keskiarvolle $\Delta x$ on varovainen arvio. Menetelmä sopii tämän kurssin muutaman toiston mittauksiin; tarkemmat menetelmät perustuvat tilastolliseen hajontaan.
+Virhearvio on karkea arvio, ei ehdoton raja: yksittäinen tulos jää usein juuri sen ulkopuolelle. Vaihteluvälin puolikas kuvaa yksittäisten tulosten hajontaa. Keskiarvon epävarmuus on yleensä tätä hajontaa pienempi, ja se pienenee, kun mittauksia on enemmän. Siksi $\Delta x$ on keskiarvolle varovainen arvio. Menetelmä sopii tämän kurssin muutaman toiston mittauksiin; tarkemmat menetelmät perustuvat tilastolliseen hajontaan.
 
 <svg data-fig="range-half" data-style="house" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, ei lukuarvoja: kuusi mittaustulosta aika-akselilla. Suurin tulos t_max ja pienin tulos t_min rajaavat vaihteluvälin, jonka pituus on t_max − t_min. Keskiarvo on merkitty pystyviivalla. Vaihteluvälin puolikas Δt on arvio satunnaisvirheestä, ja tulos ilmoitetaan muodossa keskiarvo plus miinus Δt." style="max-width:100%;font-size:24px">
   <circle cx="143.5" cy="158" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -162,8 +162,52 @@ Virhearvio on vaihteluvälin puolikas: $\Delta t = \frac{4{,}6\,\text{s} - 4{,}2
 
 Vaihteluvälin puolikas on yksinkertainen arvio tulosten hajonnasta, ei yleispätevä tapa määrittää mittausepävarmuutta. Se ei paljasta systemaattista virhettä, joka siirtää kaikkia tuloksia samaan suuntaan. Jos kaikki tulokset ovat samat, hajontaa ei näy, mutta epävarmuus ei silti ole nolla: silloin arvioidaan lukeman epävarmuus, kuten alla.
 
+### Kahden tuloksen vertaaminen
+Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Jos välit $x_1 \pm \Delta x_1$ ja $x_2 \pm \Delta x_2$ menevät päällekkäin, mittaukset eivät osoita eroa: tulokset sopivat yhteen. Jos välit eivät mene päällekkäin, ero näyttää suuremmalta kuin epävarmuusarviot selittävät. Tämä on yksinkertainen tarkistus eikä tilastollinen testi, joten se antaa vihjeen erosta mutta ei todista sitä. Esimerkiksi $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ ja $3{,}35\,\text{s} \pm 0{,}10\,\text{s}$ sopivat yhteen, koska välit $3{,}06$–$3{,}30\,\text{s}$ ja $3{,}25$–$3{,}45\,\text{s}$ menevät osittain päällekkäin.
+
+<svg data-fig="compare-intervals" data-style="house" viewBox="0 0 600 370" role="img" aria-label="Kaavakuva mittakaavassa: kaksi paria vaakasuoria epävarmuusjanoja samalla aika-akselilla 3,0 sekunnista 3,5 sekuntiin. Ylemmät janat 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin, joten tulokset sopivat yhteen. Alempien janojen väliin jää rako, joten ero on suurempi kuin epävarmuusarviot selittävät." style="max-width:100%;font-size:24px">
+  <foreignObject x="14" y="7.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{sopivat yhteen}$</div></foreignObject>
+  <rect x="280" y="62" width="48" height="82" fill="#b2f2bb"/>
+  <foreignObject x="128" y="37.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$3{,}18\,\text{s} \pm 0{,}12\,\text{s}$</div></foreignObject>
+  <line x1="97.5" y1="80" x2="328" y2="80" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="97.5" y1="70" x2="97.5" y2="90" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="328" y1="70" x2="328" y2="90" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="213" cy="80" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="280" y1="126" x2="472" y2="126" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="280" y1="116" x2="280" y2="136" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="472" y1="116" x2="472" y2="136" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="376" cy="126" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="291" y="141.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}35\,\text{s} \pm 0{,}10\,\text{s}$</div></foreignObject>
+  <line x1="24" y1="180" x2="576" y2="180" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="14" y="189.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ero on suurempi kuin}$</div></foreignObject>
+  <foreignObject x="14" y="217.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{epävarmuusarviot selittävät}$</div></foreignObject>
+  <line x1="78.5" y1="262" x2="193.5" y2="262" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78.5" y1="252" x2="78.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="193.5" y1="252" x2="193.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="136" cy="262" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="318.5" y1="292" x2="453" y2="292" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="318.5" y1="282" x2="318.5" y2="302" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="453" y1="282" x2="453" y2="302" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="385.5" cy="292" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="28" y1="322" x2="532" y2="322" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M540,322 L528.5,327 L532,322 L528.5,317 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="40" y1="322" x2="40" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="17.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}0$</div></foreignObject>
+  <line x1="136" y1="322" x2="136" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="113.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}1$</div></foreignObject>
+  <line x1="232" y1="322" x2="232" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="209.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}2$</div></foreignObject>
+  <line x1="328" y1="322" x2="328" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="305.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}3$</div></foreignObject>
+  <line x1="424" y1="322" x2="424" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="401.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}4$</div></foreignObject>
+  <line x1="520" y1="322" x2="520" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="497.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}5$</div></foreignObject>
+  <foreignObject x="546" y="307.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
+</svg>
+
 ### Pyöristys
-Virhearvio pyöristetään yhteen merkitsevään numeroon, tai kahteen, jos ensimmäinen numero on 1. Tulos pyöristetään samaan desimaaliin: $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ eikä $3{,}1817\,\text{s} \pm 0{,}12\,\text{s}$. Näin tuloksessa ei ole numeroita, joihin epävarmuuden vuoksi ei voi luottaa.
+Virhearvio pyöristetään yhteen merkitsevään numeroon, tai kahteen, jos ensimmäinen numero on 1. Tulos pyöristetään samaan desimaaliin: $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ eikä $3{,}1817\,\text{s} \pm 0{,}12\,\text{s}$. Näin tuloksessa ei ole numeroita, joihin epävarmuuden vuoksi ei voi luottaa. Jos virhearviota ei lasketa, keskiarvo ilmoitetaan mittaustulosten tarkkuudella.
 
 ### Lukeman epävarmuus
 Kun mittaus tehdään vain kerran ja arvo luetaan asteikolta, lukeman epävarmuutta voidaan yksinkertaisessa tilanteessa arvioida esimerkiksi puoleksi pienimmästä asteikkovälistä $d$:
@@ -184,7 +228,7 @@ Systemaattinen virhe arvioidaan mittaamalla suure, jonka oikea arvo tunnetaan, j
 ```latex
 \Delta x_\text{sys} = \bar{x}_\text{vertailu} - x_\text{oikea}
 ```
-missä $\bar{x}_\text{vertailu}$ on vertailumittausten keskiarvo ja $x_\text{oikea}$ vertailusuureen oikea arvo. Korjattu tulos saadaan vähentämällä virhe lukemasta:
+missä $\bar{x}_\text{vertailu}$ on vertailumittausten keskiarvo ja $x_\text{oikea}$ vertailusuureen oikea arvo. Kun virhe on kaikilla lukemilla sama, esimerkiksi väärän nollakohdan takia, korjattu tulos saadaan vähentämällä virhe lukemasta:
 ```latex
 x = x_\text{lukema} - \Delta x_\text{sys}
 ```
@@ -229,7 +273,7 @@ Kysytään keskiarvoa $\bar{t}$, virhearviota $\Delta t$ ja suhteellista epävar
 
 <!-- vaihe -->
 
-**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan se ja muut lukuarvot yksiköineen:
+**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan se ja muut lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 \bar{t} &= \frac{t_1 + t_2 + \dots + t_n}{n} \\
@@ -288,6 +332,7 @@ Moni ajattelee, että tarkka laite tai paljon toistoja takaavat oikean tuloksen.
 - Mittausvirhe on tuloksen ja oikean arvon erotus $x - x_\text{oikea}$. Jokaiseen mittaustulokseen liittyy epävarmuutta. Virhettä ei yleensä tunneta, mutta sen mahdollinen suuruus arvioidaan mittausepävarmuutena ja ilmoitetaan tuloksen mukana.
 - Karkea virhe on yksittäinen erehdys, kuten väärin luettu tai kirjattu lukema. Se näkyy usein selvästi muista poikkeavana tuloksena, joka tarkistetaan; tulos jätetään pois vain, jos virheen syy löytyy, ja syy kirjataan.
 - Satunnaisvirhe vaihtelee mittauksesta toiseen ja näkyy hajontana. Keskiarvossa $\bar{x}$ satunnaisvirheen vaikutus vaimenee, vaikka yksittäisten tulosten hajonta ei pienene. Tässä kurssissa hajontaa arvioidaan likimääräisesti vaihteluvälin puolikkaalla $\Delta x$, joka on keskiarvolle varovainen epävarmuusarvio.
-- Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan, eikä toistaminen poista sitä. Se huomataan vertailuarvolla ja korjataan: $x = x_\text{lukema} - \Delta x_\text{sys}$.
+- Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan, eikä toistaminen poista sitä. Se huomataan vertailuarvolla ja korjataan; jos virhe on kaikilla lukemilla sama, $x = x_\text{lukema} - \Delta x_\text{sys}$.
 - Toistettavuus kertoo satunnaisvirheestä ja oikeellisuus systemaattisesta virheestä. Luotettava mittaus on sekä toistettava että oikea.
 - Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$ yksikköineen. Virhearvio pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on 1), ja tulos samaan desimaaliin.
+- Kahta mittaustulosta verrataan niiden epävarmuusväleillä: jos välit menevät päällekkäin, mittaukset eivät osoita eroa. Tarkistus on karkea, ei tilastollinen testi.

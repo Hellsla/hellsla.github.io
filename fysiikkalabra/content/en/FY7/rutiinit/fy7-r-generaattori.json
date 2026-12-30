@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "nimi": "Voltage of a generator",
+ "variantit": {
+  "huippu": {
+   "tilanne": {
+    "voimala": "The coil of a generator has ${{N}}$ turns and an area of ${{A}}\\,\\text{cm}^2$. The coil rotates at the frequency ${{f}}\\,\\text{Hz}$ in a uniform magnetic field perpendicular to the axis of rotation. The flux density is ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "What is the peak value of the voltage?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, $A={{A}}\\,\\text{cm}^2$, $f={{f}}\\,\\text{Hz}$, $B={{B}}\\,\\text{T}$. Asked: the peak value $e_0$.",
+    "**Principle.** In a rotating coil the magnetic flux changes all the time, so a sinusoidal alternating voltage is induced.",
+    "**Formula.** $e_0=NBA\\cdot2\\pi f$",
+    "**Conversions.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
+    "**Substitution.** $e_0={{N}}\\cdot{{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot2\\pi\\cdot{{f}}\\,\\text{Hz}$",
+    "**Answer.** $e_0={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The peak value grows with more turns, a stronger field, a larger area or a higher frequency."
+   ],
+   "kuva_alt": "The principle of a generator: a rectangular loop rotates between the poles of a magnet. Slip rings and brushes lead the current to a lamp."
+  },
+  "tehollinen": {
+   "tilanne": {
+    "voimala": "The coil of a generator has ${{N}}$ turns and an area of ${{A}}\\,\\text{cm}^2$. The coil rotates at the frequency ${{f}}\\,\\text{Hz}$ in a uniform magnetic field perpendicular to the axis of rotation. The flux density is ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "What is the effective (rms) value of the voltage?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, $A={{A}}\\,\\text{cm}^2$, $f={{f}}\\,\\text{Hz}$, $B={{B}}\\,\\text{T}$. Asked: the effective value $U$.",
+    "**Principle.** First calculate the peak value. The effective value of a sinusoidal voltage is the peak value divided by $\\sqrt{2}$.",
+    "**Formula.** $U=\\dfrac{e_0}{\\sqrt2}=\\dfrac{NBA\\cdot2\\pi f}{\\sqrt2}$",
+    "**Conversions.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
+    "**Substitution.** $U=\\dfrac{1}{\\sqrt2}\\cdot{{N}}\\cdot{{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot2\\pi\\cdot{{f}}\\,\\text{Hz}$",
+    "**Answer.** $U={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The effective value is about $71\\,\\%$ of the peak value."
+   ],
+   "kuva_alt": "The principle of a generator: a rectangular loop rotates between the poles of a magnet. Slip rings and brushes lead the current to a lamp."
+  }
+ },
+ "virheet": {
+  "huippu-2pi": "The formula has the angular speed $2\\pi f$, not just the frequency.",
+  "huippu-cm2": "Convert the area to square metres before substituting.",
+  "tehollinen-huippu": "This is the peak value. Divide it by $\\sqrt2$.",
+  "tehollinen-kertaa": "The effective value is smaller than the peak value: divide, do not multiply."
+ }
+}

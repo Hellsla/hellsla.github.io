@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e7d492cb14a01a51
+CONTENT-HASH: 04ae71951e5d2ba6
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s7a: the sf rule in the calculation criterion (two sf) matches the model answer, but the read value 18,6 m/s has three sf; the same holds in the unchanged model solution, so it is not a new defect.
-- s7d (unchanged part): the criterion shows k ≈ 0,31 and then uses 0,315; rounding only.
+None.
 
 ## Checked
-Recomputed s7 (a: 9,3 and 1,5 m/s²; b: 623 N, 85 %; sums 3+4+4+4=15) and s8 (d: 12,25 m, 17,6 m; sums 5+3+4+5+3=20); criteria match the model solutions.
-New calculation criteria (s7a, s7b) and the new reasonableness criterion (s8d) are physically correct; sf statements consistent with the data.
+- Compared with origin/main by script: in the changed text lines only the force subscript differs; no number, sign, unit or formula changed.
+- Every replaced symbol is air resistance: skydiver (inquiry, s7 b and c, summary, recognition chart, slides), ball thrown up, accelerating car.
+- Built page: no F_v left; F_d has no second meaning. Rolling resistance F_r, friction F_μ and tension T are unchanged.
+- Force diagrams (fbd.png): the five with air resistance show F_d, against the velocity; the velocity label is still v. The specs keep F_v in the source and the page shows F_d.
+- Slides: the label map changes only the upright subscript; velocity is an italic v and is not touched (source read, slides not rendered).
+- Recomputed: 100.0 · 9.81 = 981 N; 9.81 + 0.60/0.270 = 12.0 m/s²; 75 · (9.81 − 1.5) = 623.25 N; 44.5 · √(735.75/623.25) = 48.3 m/s. The texts agree.

@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c1c4d31ab8d2e60a
+CONTENT-HASH: 485159f27e3d2ff0
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+None.
+
 ## Checked
-- Delta: L3-04 Kaava note "(c = x/F)" replaces "jousen vakio". Read in context at solutions.md: x = cF with F = mg gives x/m = c g, so the proportion is consistent and the term problem is fixed.
-- c is defined by the quantities the lesson teaches (venymä per voima, jousen kalibrointi), so no new term appears.
-- Kaava, Sijoitus (ratio of x/m values) and answer (Mars, 3,6 m/s²) unchanged and consistent.
-- Judged from the solutions text; captures not opened.
+- Delta: one solution sentence now says the weight of a 12 kg body is computed although the mass lies outside the graph; correct Finnish and clearer than before.
+- Consistent with the reading step and the accepted range; no answer or task text changed.
+- Judged from the packet diff; captures not opened.
