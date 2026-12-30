@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["claim"], ["peer-review"]],
+  "question": [["article"], ["claim", "g1"]],
+  "three": [["claim"], ["evidence"], ["limit"]],
+  "opinion": [["opinion", "g1"], ["observation", "g1"]],
+  "careful": [["claim"]],
+  "kinds": [["article"]],
+  "scaffold": [["reference"]],
+  "example": [["claim", "g1"], ["limit", "g1"]],
+  "graph": [["graph"]],
+  "limits": [["source-of-error"], ["limit"]],
+  "sources": [["plagiarism"], ["reference"]],
+  "write": [["article"]],
+  "predict": [["prediction", "g1"], ["peer-review", "g1"]],
+  "review": [["peer-review"], ["claim"]],
+  "bookclub": [["evidence", "g1"]],
+  "check": []
+}}

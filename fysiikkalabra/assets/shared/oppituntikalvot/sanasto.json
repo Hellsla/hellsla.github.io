@@ -1066,5 +1066,11 @@
   "iteration": {"en": "iteration", "fi": "iteraatio", "match": "iterations?"},
   "design-version": {"en": "version", "fi": "versio"},
   "feedback": {"en": "feedback", "fi": "palaute"},
-  "weakness": {"en": "weakness", "fi": "heikkous", "match": "weakness(?:es)?"}
+  "weakness": {"en": "weakness", "fi": "heikkous", "match": "weakness(?:es)?"},
+  "limit": {"en": "limit", "fi": "rajoitus", "match": "limits?(?! value)"},
+  "opinion": {"en": "opinion", "fi": "mielipide"},
+  "peer-review": {"en": "peer review", "fi": "vertaisarviointi"},
+  "reference": {"en": "reference", "fi": "lähdeviite"},
+  "plagiarism": {"en": "plagiarism", "fi": "plagiointi"},
+  "article": {"en": "article", "fi": "artikkeli"}
 }
