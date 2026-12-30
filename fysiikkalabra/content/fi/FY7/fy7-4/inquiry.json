@@ -289,7 +289,7 @@
       "mistakes": [
         {
           "value": 0.006,
-          "feedback": "Sijoitit etäisyyden $1{,}5$ ikään kuin se olisi metreinä. Etäisyys on $1{,}5\\,\\text{cm} = 1{,}5 \\cdot 0{,}01\\,\\text{m} = 0{,}015\\,\\text{m}$, joten voima on satakertainen."
+          "feedback": "Sijoitit etäisyyden $1{,}5$ ikään kuin se olisi metreinä. Etäisyys on $1{,}5\\,\\text{cm} = 1{,}5 \\cdot 0{,}01\\,\\text{m} = 0{,}015\\,\\text{m}$, joten oikea voima on sata kertaa niin suuri kuin saamasi."
         },
         {
           "value": 3.77,

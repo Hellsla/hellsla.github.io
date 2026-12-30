@@ -196,7 +196,7 @@
       "id": "fy7-2-L2-06",
       "level": 2,
       "core": true,
-      "text": "Massaspektrometrillä tutkitaan ioneja, joiden massat muistuttavat magnesiumin isotooppien massoja. Ionit osuvat ilmaisimella kolmeen kohtaan A, B ja C (esimerkkiaineisto). Kaikilla ioneilla on sama varaus $e$, ne ovat kulkeneet nopeusvalitsimen läpi samalla vauhdilla ja kulkevat samassa magneettikentässä puoliympyrän, joten osumakohdan etäisyys raosta on radan halkaisija $d = 2r$. Kohdan A ionin massa on tunnettu, $24{,}0\\,\\text{u}$. Taulukossa on osumakohtien etäisyys raosta ja ilmaisimeen kertynyt osumien lukumäärä $N$, joka on verrannollinen isotoopin osuuteen ionilähteessä.\n\na) Päättele osumakohtien B ja C ionien massat atomimassayksikköinä.\n\nb) Laske, kuinka monta prosenttia ioneista osui kohtaan A.\n\nAnna vastauskenttään kohdan b) tulos prosentteina.",
+      "text": "Massaspektrometrillä tutkitaan ioneja, joiden massat ovat lähellä magnesiumin isotooppien massoja. Ionit osuvat ilmaisimella kolmeen kohtaan A, B ja C (esimerkkiaineisto). Kaikilla ioneilla on sama varaus $e$, ne ovat kulkeneet nopeusvalitsimen läpi samalla vauhdilla ja kulkevat samassa magneettikentässä puoliympyrän, joten osumakohdan etäisyys raosta on radan halkaisija $d = 2r$. Kohdan A ionin massa on tunnettu, $24{,}0\\,\\text{u}$. Taulukossa on osumakohtien etäisyys raosta ja ilmaisimeen kertynyt osumien lukumäärä $N$, joka on verrannollinen isotoopin osuuteen ionilähteessä.\n\na) Päättele osumakohtien B ja C ionien massat atomimassayksikköinä.\n\nb) Laske, kuinka monta prosenttia ioneista osui kohtaan A.\n\nAnna vastauskenttään kohdan b) tulos prosentteina.",
       "kind": [
         "data",
         "reasoning"

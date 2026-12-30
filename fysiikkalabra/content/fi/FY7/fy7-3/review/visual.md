@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: aab42fceb4aabe6c
+CONTENT-HASH: 813ff11238730e0e
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: docs/audits/2026-12-30-117-5-kokeet-fy7-fy8/fy7-3-puhelin-390-mallivastaus.png (opened optional activity, model answer and self-assessment at 390 px); changed wording, numbers and criteria render correctly, natural language, nothing clipped.
+batch delta review of the 121.8 language corrections: contact sheet of slides fy7-3-01…15; fy7-3-open-tarkista-1280-2, stage-ennusta-390-2; changed sentences in the diff.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

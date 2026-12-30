@@ -62,7 +62,7 @@
       "choices": [
         {
           "text": "Pohjoiseen, koska magneettikenttä vetää virtajohdinta kenttäviivojen suuntaan kohti magneetin napaa, jossa kenttä on voimakkain.",
-          "feedback": "Voima ei ole kentän suuntainen. Se on kohtisuorassa kenttää vastaan: virran kentän suuntainen komponentti ei synnytä voimaa lainkaan, ja virtajohdin ei kulje kohti napaa kuin rautakappale."
+          "feedback": "Voima ei ole kentän suuntainen. Se on kohtisuorassa kenttää vastaan: virran kentän suuntainen komponentti ei synnytä voimaa lainkaan, eikä virtajohdin liiku kohti napaa rautakappaleen tavoin."
         },
         {
           "text": "Itään, koska voima kulkee virran suuntaan ja työntää johtimessa liikkuvia varauksia eteenpäin, kuten tuuli purjevenettä.",

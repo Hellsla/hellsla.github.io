@@ -1,16 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: f89b35b1b25b1f96
+VERDICT: FAIL
+CONTENT-HASH: f0a9f618a0990cd7
 
 ## Blocking
+- [Major] exercises/exercises.json ("Massaspektrometrillä tutkitaan ioneja…") — "ioneja, joiden massat muistuttavat magnesiumin isotooppien massoja": numbers do not "resemble" each other in Finnish; a new, clumsy sentence — "Massaspektrometrillä tutkitaan ioneja, joiden massat ovat lähellä magnesiumin isotooppien massoja."
 
 ## Polish
-- none
+- [Minor] exercises/solutions.md:131 — "arvo on protonin arvon mukainen" repeats — "tulos vastaa protonin arvoa".
+- [Minor] exercises/solutions.md:134 — "on kaksinkertainen" names no comparison — "on kaksinkertainen protonin arvoon verrattuna".
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-2.html with the solutions open (changed steps only).
-- Cards: 2-1, 2-3, 2-5 to 2-8, 2-10 to 2-12, 2-14 to 2-16, 2-20 to 2-25 (|q| notation, rounding); wrong-option feedback rendered in 2-6.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+batch delta review of the 121.8 language corrections: captures open-exercises-L2-1280-5 and -6; changed rows in the diff and on disk.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -271,7 +271,7 @@
         },
         {
           "value": 0.0048,
-          "feedback": "Sijoitit ajan $15$ ikään kuin se olisi sekunteina. Aika on $15\\,\\text{ms} = 15 \\cdot 0{,}001\\,\\text{s} = 0{,}015\\,\\text{s}$, joten jännite on tuhatkertainen."
+          "feedback": "Sijoitit ajan $15$ ikään kuin se olisi sekunteina. Aika on $15\\,\\text{ms} = 15 \\cdot 0{,}001\\,\\text{s} = 0{,}015\\,\\text{s}$, joten oikea jännite on tuhat kertaa niin suuri kuin saamasi."
         },
         {
           "value": 4800,
