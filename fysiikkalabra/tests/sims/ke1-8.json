@@ -1,0 +1,135 @@
+[
+ {
+  "expr": "(() => { const s=window.simState; return s.view==='massa' && s.aine==='sak' && s.m===10 && s.mv===90 && s.mliuos===100 && s.n===null && s.c===null ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "on load: mass view, 10 g sucrose in 90 g water, no n or c"
+ },
+ {
+  "expr": "window.simState.mp",
+  "expected": 10,
+  "tol": 1e-09,
+  "note": "mass percent 10/100"
+ },
+ {
+  "expr": "(() => { const q=[...document.querySelectorAll('#sim-root select')].map(x=>[...x.options].map(o=>o.value).join()); return q.join('|')==='massa,tilavuus|NaCl,sak,glu|100,250,500' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "three selects"
+ },
+ {
+  "expr": "(() => { const r=[...document.querySelectorAll('#sim-root input[type=range]')]; return r.length===2 && r[0].min==='1' && r[0].max==='30' && r[1].min==='90' && r[1].max==='500' && r[1].step==='5' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "mass 1–30 g, water 90–500 g"
+ },
+ {
+  "expr": "(() => { const P=window.simAdapter.params; return Object.keys(P).sort().join()==='V,aine,m,mv,view' && P.m.unit==='g' && P.V.unit==='ml' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "adapter params"
+ },
+ {
+  "expr": "(() => { const c=document.querySelector('#sim-root canvas'); return c.width===600 && c.height===400 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "canvas 600x400 on a wide screen"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],20);",
+  "expr": "window.simState.mp",
+  "expected": 18.181818,
+  "tol": 0.001,
+  "note": "20 g sucrose in 90 g water"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],475); I(R[0],25);",
+  "expr": "window.simState.mp",
+  "expected": 5,
+  "tol": 1e-09,
+  "note": "25 g in 475 g water"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],475); I(R[0],20);",
+  "expr": "window.simState.mliuos",
+  "expected": 495,
+  "tol": 0,
+  "note": "water slider sets the solution mass"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); ",
+  "expr": "(() => { const s=window.simState; return s.mp===null && s.mliuos===null && s.view==='tilavuus' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "volume view shows no mass percent"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); I(Q[1],'NaCl'); I(R[0],10); I(Q[2],'250');",
+  "expr": "window.simState.c",
+  "expected": 0.6844627,
+  "tol": 0.001,
+  "note": "10 g NaCl in 250 ml"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); I(Q[1],'NaCl'); I(R[0],12);",
+  "expr": "window.simState.n",
+  "expected": 0.2053388,
+  "tol": 0.001,
+  "note": "12 g NaCl = 0,2053 mol"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); I(Q[1],'NaCl'); I(R[0],12); I(Q[2],'500');",
+  "expr": "window.simState.c",
+  "expected": 0.4106776,
+  "tol": 0.001,
+  "note": "12 g NaCl in 500 ml"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); I(Q[1],'glu'); I(R[0],15); I(Q[2],'250');",
+  "expr": "window.simState.c",
+  "expected": 0.3330447,
+  "tol": 0.001,
+  "note": "15 g glucose in 250 ml"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); I(Q[1],'sak'); I(R[0],15); I(Q[2],'250');",
+  "expr": "window.simState.c",
+  "expected": 0.175288,
+  "tol": 0.001,
+  "note": "15 g sucrose in 250 ml"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); I(Q[1],'NaCl'); I(R[0],15);",
+  "expr": "window.simState.dots",
+  "expected": 26,
+  "tol": 0,
+  "note": "one dot = 0,01 mol: 15 g NaCl = 0,2567 mol"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[1],'sak'); I(R[0],1);",
+  "expr": "window.simState.dots",
+  "expected": 1,
+  "tol": 0,
+  "note": "at least one dot"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); ",
+  "expr": "window.getComputedStyle(document.querySelectorAll('#sim-root label')[3]).display==='none' && window.getComputedStyle(document.querySelectorAll('#sim-root label')[4]).display!=='none' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "the water slider hides and the flask select shows in the volume view"
+ },
+ {
+  "expr": "/massaprosentti/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "mass readout names the mass percent"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'tilavuus'); ",
+  "expr": "!/massaprosentti/.test(document.querySelector('#sim-root .readout').textContent) && /mol/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "volume readout has n and c, no mass percent"
+ }
+]

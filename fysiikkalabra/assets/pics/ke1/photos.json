@@ -64,5 +64,38 @@
     "checked": "2026-12-30",
     "width": 1440,
     "height": 360
+  },
+  "ke1-8-kupariliuos-laimennossarja.webp": {
+    "title": "Spectrophotometry1",
+    "creator": "Alina.Popova.26",
+    "source": "https://commons.wikimedia.org/wiki/File:Spectrophotometry1.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "edit": "Rajattu yläreunasta, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 1270
+  },
+  "ke1-8-mittapullo-kuparisulfaatti.webp": {
+    "title": "Solution of CuSO4 in a volumetric flask",
+    "creator": "Alessandro e Damiano",
+    "source": "https://commons.wikimedia.org/wiki/File:Solution_of_CuSO4_in_a_volumetric_flask.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "edit": "Rajattu ylä- ja alareunasta, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 960,
+    "height": 1428
+  },
+  "ke1-8-kuollutmeri-haihdutusaltaat.webp": {
+    "title": "Dead Sea Salt Evaporation Ponds (STS-102)",
+    "creator": "STS-102-miehistö (NASA)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dead-Sea---Salt-Evaporation-Ponds.jpg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alareunan pilviä rajattu pois, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 1347
   }
 }

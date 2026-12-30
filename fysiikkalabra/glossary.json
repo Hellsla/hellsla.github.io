@@ -5931,5 +5931,77 @@
       "elektronikuori"
     ],
     "locked": false
+  },
+  {
+    "term": "liuos",
+    "definition": "Kahden tai useamman aineen tasakoosteinen seos, jossa liuennut aine on jakautunut tasaisesti liuottimeen.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "liuotin",
+      "liuennut aine"
+    ],
+    "locked": false
+  },
+  {
+    "term": "liuotin",
+    "definition": "Liuoksen se osa, johon muut aineet liukenevat. Sokerivedessä liuotin on vesi.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "liuos",
+      "liuennut aine"
+    ],
+    "locked": false
+  },
+  {
+    "term": "liuennut aine",
+    "definition": "Aine, joka on liuennut liuottimeen. Sokerivedessä liuennut aine on sokeri.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "liuos",
+      "liuotin"
+    ],
+    "locked": false
+  },
+  {
+    "term": "pitoisuus",
+    "definition": "Kertoo, kuinka paljon liuennutta ainetta on suhteessa liuoksen määrään. Pitoisuus ei riipu näytteen koosta.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "massaprosentti",
+      "konsentraatio"
+    ],
+    "locked": false
+  },
+  {
+    "term": "massaprosentti",
+    "definition": "Liuenneen aineen massa jaettuna koko liuoksen massalla, prosentteina.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "pitoisuus",
+      "konsentraatio"
+    ],
+    "locked": false
+  },
+  {
+    "term": "konsentraatio",
+    "definition": "Liuenneen aineen ainemäärä liuoksen tilavuutta kohti, c = n/V. Yksikkö on mol/l. Tilavuus on liuoksen, ei liuottimen.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "pitoisuus",
+      "ainemäärä"
+    ],
+    "locked": false
   }
 ]

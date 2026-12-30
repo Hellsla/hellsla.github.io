@@ -2,10 +2,14 @@
   "id": "ke1-8",
   "course": "KE1",
   "title": "Pitoisuus: massaprosentti ja konsentraatio",
-  "goals": [],
-  "prerequisites": [],
-  "glossary": [],
-  "sim": false,
+  "goals": [
+    "LOPS KE1: ainemäärä ja konsentraatio",
+    "LOPS KE1: osaa tutkia kokeellisesti seoksen koostumusta ja pitoisuutta sekä ottaa huomioon työturvallisuusnäkökohdat",
+    "Täsmennys: massaprosentti sanoin, konsentraatio c = n/V, tilavuusprosentti ja ppm lyhyesti; laimennuslaskut KE3:ssa"
+  ],
+  "prerequisites": ["ke1-5", "ke1-7"],
+  "glossary": ["liuos", "liuotin", "liuennut aine", "pitoisuus", "massaprosentti", "konsentraatio"],
+  "sim": true,
   "solutions": "all",
   "image": false
 }

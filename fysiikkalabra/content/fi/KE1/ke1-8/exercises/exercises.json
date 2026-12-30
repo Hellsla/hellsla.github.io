@@ -1,0 +1,329 @@
+{
+ "level1": [
+  {
+   "id": "ke1-8-L1-01",
+   "level": 1,
+   "text": "Lasiin liuotetaan $12\\,\\text{g}$ sokeria $138\\,\\text{g}$:aan vettä. Mikä on sokeriliuoksen massaprosentti?",
+   "answer": 8.0,
+   "unit": "%",
+   "tolerance": 0.02,
+   "core": true
+  },
+  {
+   "id": "ke1-8-L1-02",
+   "level": 1,
+   "text": "Kasteluliuoksen massa on $350\\,\\text{g}$ ja ravinnesuolan massaprosentti $6{,}0\\,\\%$. Kuinka monta grammaa ravinnesuolaa liuoksessa on?",
+   "answer": 21,
+   "unit": "g",
+   "tolerance": 0.02,
+   "core": true
+  },
+  {
+   "id": "ke1-8-L1-03",
+   "level": 1,
+   "text": "Glukoosia on $0{,}60\\,\\text{mol}$, ja liuosta on $1{,}5\\,\\textsf{l}$. Mikä on glukoosin konsentraatio?",
+   "answer": 0.4,
+   "unit": "mol/l",
+   "tolerance": 0.02,
+   "core": true
+  },
+  {
+   "id": "ke1-8-L1-04",
+   "level": 1,
+   "text": "Suolaliuoksen konsentraatio on $0{,}15\\,\\text{mol/}\\textsf{l}$. Kuinka monta moolia suolaa on $3{,}0\\,\\textsf{l}$:ssa liuosta?",
+   "answer": 0.45,
+   "unit": "mol",
+   "tolerance": 0.02,
+   "core": true
+  },
+  {
+   "id": "ke1-8-L1-05",
+   "level": 1,
+   "text": "Sokeria on $0{,}060\\,\\text{mol}$, ja liuosta on $125\\,\\textsf{ml}$. Mikä on sokerin konsentraatio?",
+   "answer": 0.48,
+   "unit": "mol/l",
+   "tolerance": 0.02,
+   "core": true,
+   "hints": [
+    "Muunna tilavuus ensin litroiksi."
+   ]
+  },
+  {
+   "id": "ke1-8-L1-06",
+   "level": 1,
+   "text": "Mikä massa on massaprosentin laskukaavan nimittäjässä?",
+   "answer": "Koko liuoksen massa.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Koko liuoksen massa.",
+     "feedback": "Oikein: nimittäjässä on liuenneen aineen ja liuottimen massojen summa.",
+     "correct": true
+    },
+    {
+     "text": "Pelkän liuottimen massa.",
+     "feedback": "Jos nimittäjässä olisi vain liuotin, luku ei kertoisi aineen osuutta koko liuoksesta."
+    },
+    {
+     "text": "Pelkän liuenneen aineen massa.",
+     "feedback": "Liuenneen aineen massa on osoittajassa."
+    },
+    {
+     "text": "Astian ja liuoksen yhteinen massa.",
+     "feedback": "Astia ei ole osa liuosta, joten sen massa vähennetään."
+    }
+   ],
+   "core": true,
+   "kind": [
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-8-L1-07",
+   "level": 1,
+   "text": "Kuvassa on mallina kolme saman aineen liuosta. Yksi piste kuvaa samaa ainemäärää kaikissa. Missä astiassa konsentraatio on suurin?",
+   "answer": "Astiassa A.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Astiassa A.",
+     "feedback": "Oikein: A:ssa on 6 pistettä yhtä tilavuusyksikköä kohti, B:ssä 4 ja C:ssä 3.",
+     "correct": true
+    },
+    {
+     "text": "Astiassa B.",
+     "feedback": "B:ssä on 8 pistettä kahta tilavuusyksikköä kohti eli 4 yhtä kohti. A:ssa niitä on 6."
+    },
+    {
+     "text": "Astiassa C.",
+     "feedback": "C:ssä on eniten pisteitä, mutta myös eniten liuosta: 3 pistettä tilavuusyksikköä kohti."
+    },
+    {
+     "text": "Kaikissa sama.",
+     "feedback": "Laske pisteet yhtä tilavuusyksikköä kohti. Luvut eivät ole samat."
+    }
+   ],
+   "core": true,
+   "kind": [
+    "concept"
+   ],
+   "figure": "ke1-8/kolme"
+  },
+  {
+   "id": "ke1-8-L1-08",
+   "level": 1,
+   "text": "Mittapullo on täytetty viivaan asti, ja sen tiedot näkyvät kuvassa. Mikä on glukoosin konsentraatio liuoksessa?",
+   "answer": 0.3,
+   "unit": "mol/l",
+   "tolerance": 0.02,
+   "figure": "ke1-8/pullo-teht",
+   "hints": [
+    "Lue ainemäärä lapusta ja tilavuus pullon merkinnästä."
+   ]
+  }
+ ],
+ "level2": [
+  {
+   "id": "ke1-8-L2-01",
+   "level": 2,
+   "text": "Glukoosia $\\ce{C6H12O6}$ liuotetaan $18{,}0\\,\\text{g}$, ja liuosta tulee $400\\,\\textsf{ml}$. Mikä on glukoosin konsentraatio?",
+   "answer": 0.25,
+   "unit": "mol/l",
+   "tolerance": 0.02,
+   "core": true,
+   "hints": [
+    "Laske ensin glukoosin ainemäärä massasta."
+   ]
+  },
+  {
+   "id": "ke1-8-L2-02",
+   "level": 2,
+   "text": "Tarvitset $2{,}00\\,\\textsf{l}$ ruokasuolaliuosta, jonka konsentraatio on $0{,}150\\,\\text{mol/}\\textsf{l}$. Kuinka monta grammaa ruokasuolaa $\\ce{NaCl}$ punnitset?",
+   "answer": 17.5,
+   "unit": "g",
+   "tolerance": 0.02,
+   "core": true,
+   "hints": [
+    "Ratkaise ensin ainemäärä kaavasta $c = n/V$."
+   ]
+  },
+  {
+   "id": "ke1-8-L2-03",
+   "level": 2,
+   "text": "Kuvassa on kaksi sokeriliuosta. Kumpi on väkevämpi massaprosentin perusteella?",
+   "answer": "Liuos A.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Liuos A.",
+     "feedback": "Oikein. A:n massaprosentti on $20 : 200 = 10\\,\\%$ ja B:n $30 : 400 = 7{,}5\\,\\%$.",
+     "correct": true
+    },
+    {
+     "text": "Liuos B.",
+     "feedback": "B:ssä on enemmän sokeria, mutta myös paljon enemmän liuosta. Laske kummankin massaprosentti."
+    },
+    {
+     "text": "Ne ovat yhtä väkeviä.",
+     "feedback": "Laske sokerin massa jaettuna koko liuoksen massalla kummallekin."
+    }
+   ],
+   "core": true,
+   "figure": "ke1-8/kaksi",
+   "hints": [
+    "Koko liuoksen massa on sokerin ja veden massojen summa."
+   ]
+  },
+  {
+   "id": "ke1-8-L2-04",
+   "level": 2,
+   "text": "Ruokasuolaliuoksen konsentraatio on $0{,}50\\,\\text{mol/}\\textsf{l}$, ja sitä on $3{,}0\\,\\textsf{l}$. Siitä otetaan $200\\,\\textsf{ml}$:n näyte. Kuinka monta grammaa ruokasuolaa $\\ce{NaCl}$ näytteessä on?",
+   "answer": 5.8,
+   "unit": "g",
+   "tolerance": 0.02,
+   "core": true,
+   "hints": [
+    "Näytteen konsentraatio on sama kuin koko liuoksen. Koko liuoksen tilavuutta ei tarvita."
+   ]
+  },
+  {
+   "id": "ke1-8-L2-05",
+   "level": 2,
+   "text": "Säilöntäliemen etiketti näkyy kuvassa. Kuinka monta grammaa suolaa purkin liemessä on?",
+   "answer": 45,
+   "unit": "g",
+   "tolerance": 0.02,
+   "core": true,
+   "figure": "ke1-8/liemi",
+   "kind": [
+    "data"
+   ],
+   "hints": [
+    "Massaprosentti kertoo suolan osuuden liemen massasta."
+   ]
+  },
+  {
+   "id": "ke1-8-L2-06",
+   "level": 2,
+   "text": "Juomapullossa on $1{,}5\\,\\textsf{l}$ juomaa, jossa appelsiinitäysmehua on $30$ tilavuusprosenttia. Kuinka monta litraa täysmehua pullossa on?",
+   "answer": 0.45,
+   "unit": "l",
+   "tolerance": 0.02,
+   "core": true,
+   "hints": [
+    "Tilavuusprosentti on osuus liuoksen tilavuudesta."
+   ]
+  },
+  {
+   "id": "ke1-8-L2-07",
+   "level": 2,
+   "text": "Opiskelija liuotti $15\\,\\text{g}$ suolaa $135\\,\\text{g}$:aan vettä ja laski massaprosentiksi $15 : 135 \\cdot 100\\,\\% \\approx 11\\,\\%$. Etsi virhe ja laske oikea massaprosentti.",
+   "answer": 10,
+   "unit": "%",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "error"
+   ],
+   "hints": [
+    "Mikä massa kuuluu nimittäjään?"
+   ]
+  }
+ ],
+ "level3": [
+  {
+   "id": "ke1-8-L3-01",
+   "level": 3,
+   "text": "Kuvassa on saman väriaineen liuoksia, joiden pitoisuudet ovat 1, 2, 4 ja 8 mg/l, sekä tuntematon näyte X. Minkä kahden tunnetun liuoksen väliin näytteen X pitoisuus kuuluu silmämääräisesti?",
+   "answer": "2 ja 4 mg/l:n väliin.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "1 ja 2 mg/l:n väliin.",
+     "feedback": "X on selvästi voimakkaamman värinen kuin liuos, jonka pitoisuus on 2."
+    },
+    {
+     "text": "2 ja 4 mg/l:n väliin.",
+     "feedback": "Oikein: X on voimakkaamman värinen kuin 2 ja vaaleampi kuin 4. Tarkkaa lukuarvoa silmä ei anna.",
+     "correct": true
+    },
+    {
+     "text": "4 ja 8 mg/l:n väliin.",
+     "feedback": "X on vaaleampi kuin liuos, jonka pitoisuus on 4."
+    },
+    {
+     "text": "Ei mihinkään väliin, koska silmä ei voi verrata värejä.",
+     "feedback": "Silmä voi verrata saman väriaineen voimakkuutta samanlaisissa astioissa. Se ei vain anna lukuarvoa."
+    }
+   ],
+   "figure": "ke1-8/varisarja",
+   "kind": [
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-8-L3-02",
+   "level": 3,
+   "text": "Kuvaaja esittää yhdestä glukoosiliuoksesta otettujen näytteiden ainemäärää liuoksen tilavuuden funktiona. Määritä kuvaajasta liuoksen konsentraatio.",
+   "answer": 0.6,
+   "unit": "mol/l",
+   "tolerance": 0.02,
+   "figure": "ke1-8/nv",
+   "kind": [
+    "graph",
+    "data"
+   ],
+   "hints": [
+    "Suoran kulmakerroin $\\Delta n/\\Delta V$ on konsentraatio."
+   ]
+  },
+  {
+   "id": "ke1-8-L3-03",
+   "level": 3,
+   "text": "Sokeriliuoksen litrassa on $50\\,\\text{g}$ sokeria, ja yhden litran massa on $1{,}02\\,\\text{kg}$. Mikä on liuoksen massaprosentti?",
+   "answer": 4.9,
+   "unit": "%",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning"
+   ],
+   "hints": [
+    "Massaprosentin nimittäjä on liuoksen massa, ei tilavuus."
+   ]
+  },
+  {
+   "id": "ke1-8-L3-04",
+   "level": 3,
+   "text": "Haluat selvittää meriveden suolapitoisuuden massaprosentteina haihduttamalla vesi. a) Kerro, mitkä massat mittaat ja miten lasket niistä massaprosentin. b) Esimerkkiaineisto: $200{,}0\\,\\text{g}$:sta merivettä jää haihdutuksen jälkeen $6{,}8\\,\\text{g}$ kuivaa suolaa. Kirjoita kenttään massaprosentti.",
+   "answer": 3.4,
+   "unit": "%",
+   "tolerance": 0.02,
+   "kind": [
+    "experiment",
+    "data"
+   ],
+   "hints": [
+    "Mittaa näytteen massa ennen haihdutusta ja jäännöksen massa sen jälkeen."
+   ]
+  },
+  {
+   "id": "ke1-8-L3-05",
+   "level": 3,
+   "text": "Juoman etiketissä sokeria on $9{,}5\\,\\text{g}$ sadassa millilitrassa. Arvioi sokerin konsentraatio juomassa, kun oletat, että kaikki sokeri on sakkaroosia $\\ce{C12H22O11}$.",
+   "answer": 0.28,
+   "unit": "mol/l",
+   "tolerance": 0.02,
+   "kind": [
+    "data",
+    "model"
+   ],
+   "hints": [
+    "Laske ensin sokerin massa yhdessä litrassa."
+   ]
+  }
+ ]
+}
