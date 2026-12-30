@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6dc5b911b9f6a087
+CONTENT-HASH: 420740d76bb3eaea
 
 ## Blocking
 
 ## Polish
+- exercises/exercises.json:78 — comma missing: "kattilan pohja lämpenee, mutta lasi ei".
 
 ## Checked
-- Delta: '3 mm:n ja 6 mm:n päässä' oikea sijamuoto.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: eddy-current options and feedback, efficiency and induction-cooker stems, solutions.

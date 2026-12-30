@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 7ddb48710e22fa5c
+CONTENT-HASH: 94469b0a8e64f28a
 
 ## Blocking
 
 ## Polish
+- content/fi/FY7/fy7-10/exercises/solutions.md:19 — "tuloksen kertoimen" on epäselvä — "nopeuden pitää olla alle $1{,}5 \cdot 10^{8}\,\text{m/s}$".
 
 ## Checked
-- Delta: välitulosten tarkkuudet (34,73°; 35,17°) ja 'paksuuden' oikein.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: task, feedback and solution wording is consistent.

@@ -38,7 +38,7 @@
     {
       "id": "fy7-3-L1-04",
       "level": 1,
-      "text": "Pöytälampun johdossa on kaksi johdinta, ja niistä yhdessä kulkee virta $2{,}5\\,\\text{A}$. Kuinka suuri on tämän johtimen magneettivuon tiheys $5{,}0\\,\\text{mm}$:n etäisyydellä siitä, kun toisen johtimen vaikutusta ei oteta huomioon? Anna vastaus millitesloina.",
+      "text": "Pöytälampun johdossa on kaksi johdinta, ja kummassakin kulkee virta $2{,}5\\,\\text{A}$. Kuinka suuri on yhden johtimen magneettivuon tiheys $5{,}0\\,\\text{mm}$:n etäisyydellä johtimesta, kun toisen johtimen vaikutusta ei oteta huomioon? Anna vastaus millitesloina.",
       "answer": 0.1,
       "unit": "mT",
       "tolerance": 0.02,

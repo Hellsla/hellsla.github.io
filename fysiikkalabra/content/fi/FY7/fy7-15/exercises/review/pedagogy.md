@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 17878c660ef09ea0
+CONTENT-HASH: de07bbd6994269cd
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta: vastaus 51° (kaksi merkitsevää numeroa) hyväksytään: answer 50,8, toleranssi 0,03.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: intensity and measurement stems, feedback and solutions; the middle-polariser question still matches its model answer.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fd0faa1b04fcfd74
+CONTENT-HASH: 0186140b44b4e6a9
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta: 'tesloina'-kysymyslause ja yhdysmerkit kunnossa.
-- 1,88 mT · 2,5 = 4,7 mT; suuruusluokan rajan viittaus selkeä.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: field-line options, the ratio question, the coil-winding task and solutions remain clear; questions and solutions agree.

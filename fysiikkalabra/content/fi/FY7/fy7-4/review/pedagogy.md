@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 081b9961c12e51d6
+CONTENT-HASH: 012dc0e3e9874ebb
 
 ## Blocking
+(none)
 
 ## Polish
-
+(none)
 
 ## Checked
-- batch delta review: "pitkän, suoran ja rinnakkaisen", the validity condition for $r$ and the long-wire ampere definition are clear and consistent with the formula and the previous chapter.
+batch delta review of the 121.8 language corrections: "kentän johdinta vastaan kohtisuora komponentti" is used consistently across lesson, feedback and solutions; past-tense criteria match.

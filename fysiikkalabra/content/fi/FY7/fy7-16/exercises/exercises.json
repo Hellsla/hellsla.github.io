@@ -75,7 +75,7 @@
         {
           "text": "Lasi ei johda sähköä, joten siihen ei synny pyörrevirtoja, jotka lämmittäisivät sitä.",
           "correct": true,
-          "feedback": "Oikein: vaihtuva vuo indusoi lasiin jännitteen, mutta sähköä johtamattomassa aineessa se ei saa aikaan virtaa. Ilman pyörrevirtoja sähköenergiaa ei muutu lasissa sisäenergiaksi, joten kattilan pohja lämpenee mutta lasi ei."
+          "feedback": "Oikein: vaihtuva vuo indusoi lasiin jännitteen, mutta sähköä johtamattomassa aineessa se ei saa aikaan virtaa. Ilman pyörrevirtoja sähköenergiaa ei muutu lasissa sisäenergiaksi, joten kattilan pohja lämpenee, mutta lasi ei lämpene itsestään."
         },
         {
           "text": "Lasissa syntyvät pyörrevirrat kumoavat Lenzin lain mukaan toisensa, joten lasi ei lämpene.",

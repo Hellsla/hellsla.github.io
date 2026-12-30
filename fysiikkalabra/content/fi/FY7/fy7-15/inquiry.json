@@ -36,7 +36,7 @@
         },
         {
           "text": "Kaikkiin suuntiin, myös etenemissuuntaan.",
-          "feedback": "Etenemissuuntaista värähtelyä valossa ei ole. Sähkökenttä värähtelee aina kohtisuorassa etenemissuuntaa vastaan, mutta etenemissuuntaa vastaan kohtisuorassa tasossa sen suunta voi vaihdella (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*)."
+          "feedback": "Etenemissuuntaista värähtelyä valossa ei ole. Sähkökenttä värähtelee aina kohtisuorassa etenemissuuntaa vastaan, mutta tässä tasossa sen suunta voi vaihdella (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*)."
         }
       ],
       "optional": true

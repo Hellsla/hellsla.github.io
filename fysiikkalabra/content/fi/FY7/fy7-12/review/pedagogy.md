@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: e25ddd0891e2a6cc
+CONTENT-HASH: 8978cb8a95ac52ce
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY7/fy7-12/lesson.md (kulkuaika) — "ryhmänopeus" appears once, unexplained and unused later. — Drop the parenthesis: "todellisen pulssin nopeus on vain likimain $c : n$".
+
 
 ## Checked
-batch delta review: the reworded prediction feedback keeps its repairing reasons; the added sentence on the travel-time model states its limit in the right place and discloses no task answer.
+batch delta review of the 121.8 language corrections: prediction title and feedback, experiment intros, criteria against the model answer, theory wording.

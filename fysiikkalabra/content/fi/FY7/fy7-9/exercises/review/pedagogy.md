@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 74f25b111f73d9a0
+CONTENT-HASH: b5e9a98a5127dea1
 
 ## Blocking
 
 ## Polish
+- content/fi/FY7/fy7-9/exercises/solutions.md:216 — "hehku näkyy vielä ja hehku sammuu" toistaa sanan — "joten se sammuu vasta".
 
 ## Checked
-- Delta: mallivastaus vastaa nyt vaihtoehtoa 'Vain sähkökenttä värähtelee'.
-- 6,04·10³ K ja vakion b vertailun perustelu kunnossa.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: rewritten tasks, feedback and solutions agree; L2-04 and theory references match.

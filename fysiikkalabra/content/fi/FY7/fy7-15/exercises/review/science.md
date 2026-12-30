@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 17878c660ef09ea0
+CONTENT-HASH: de07bbd6994269cd
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json:380 — the task introduces "polarisaatiosuodatin" but goes on with "suodin"; the solution has "polarisaatiosuodin". Use one word.
 
 ## Checked
-- Scope: the diff only (L2-06 answer and check), judged with the task text and its data.
-- L2-06: arccos √0.40 = 50.77°, so 51° with two figures follows from the data (0.51, 0.26) and the share 40 %, and Malus's law gives 50.8°, as stated.
-- L2-06: a straight line between the points (45°; 0.51) and (60°; 0.26) gives 51.6°, so a reading of about 51° from the curve is realistic.
-- L2-06: tolerance 3 % accepts 49.3–52.3°, so 51°, 50.8° and 51.6° pass; the mistake value 66.42° does not.
-- L2-06: cos² 50.8° = 0.399 ≈ 0.40, and 51° lies between 45° (0.50) and 60° (0.25), nearer 45°.
-- answers.py runs and agrees with every numeric key. Hash the same at the start and the end.
+batch delta review of the 121.8 language corrections: every changed row read: angle definition in L1-09, glare feedback, background light, three-polariser and fisherman tasks with solutions. Recomputed: order D, E, A, B, C (100, 125, 150, 200, 240 W/m²), 50.8°, 53.67°, 117 lx, 12.5 %, 7.14 W/m², 36.9°, limit 33.2°. All agree.

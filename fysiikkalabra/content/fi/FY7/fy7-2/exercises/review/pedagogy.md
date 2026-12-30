@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f89b35b1b25b1f96
+CONTENT-HASH: f0a9f618a0990cd7
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta: |q| varauksen suuruutena merkitty johdonmukaisesti tehtävissä, palautteissa ja ratkaisuissa.
-- Lisätarkkuus välituloksissa (1,4215; 1,786; 1,915) ja suuruusluokan rajan perustelu seurattavia.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: reworded prompts (mass spectrometer, orbit estimate, northern lights task), feedback and solutions ask and answer the same things as before.

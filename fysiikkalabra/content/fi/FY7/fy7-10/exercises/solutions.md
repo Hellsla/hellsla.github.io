@@ -16,7 +16,7 @@
 **Muunnokset:** Ei tarvita: taitekerroin on yksikötön, joten $v$ saadaan samassa yksikössä kuin $c$.
 **Sijoitus:** $v = \dfrac{3{,}00 \cdot 10^{8}\,\text{m/s}}{2{,}42} = 1{,}2397 \cdot 10^{8}\,\text{m/s}$
 **Vastaus:** $v \approx 1{,}24 \cdot 10^{8}\,\text{m/s}$, vastaukseksi $1{,}24$; kolme merkitsevää numeroa kuten taitekertoimessa.
-**Järkevyys:** Taitekerroin on yli $2$, joten valon nopeus timantissa on alle puolet valon nopeudesta tyhjiössä. Koska $3{,}00 : 2 = 1{,}5$, tuloksen kertoimen pitää olla tätä pienempi, kuten se onkin.
+**Järkevyys:** Taitekerroin on yli $2$, joten valon nopeus timantissa on alle puolet valon nopeudesta tyhjiössä. Koska $3{,}00 : 2 = 1{,}5$, tuloksessa kymmenen potenssin kertoimen pitää olla tätä pienempi, kuten se onkin.
 
 ## fy7-10-L1-03
 **Annettu:** tulevan ja heijastuneen säteen välinen kulma $76^\circ$, tasopeili

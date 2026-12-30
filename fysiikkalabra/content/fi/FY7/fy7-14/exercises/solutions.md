@@ -95,7 +95,7 @@ Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on kalvon p
 **Muunnokset:** Ei tarvita: paksuus ja aallonpituus ovat kumpikin nanometreinä.
 **Sijoitus:** $k = 1$: $\lambda = \dfrac{2 \cdot 1{,}33 \cdot 240\,\text{nm}}{1} = 638{,}4\,\text{nm}$; arvolla $k = 2$ saadaan $319{,}2\,\text{nm}$, joka on ultraviolettia.
 **Vastaus:** $638\,\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}33$ ja paksuus $240\,\text{nm}$.
-**Järkevyys:** Puuttuva valo on punaista, joten kalvo näyttää tässä kohdassa sinivihreältä. Luvun $200\,\text{nm}$:n kalvosta puuttuu $532\,\text{nm}$. Tulos on sitä suurempi, kuten paksummassa kalvossa kuuluukin: puuttuva aallonpituus kasvaa samassa suhteessa kuin paksuus. Paksuus on $1{,}2$-kertainen, ja $1{,}2 \cdot 532\,\text{nm}$ on $638{,}4\,\text{nm}$.
+**Järkevyys:** Puuttuva valo on punaista, joten kalvo näyttää tässä kohdassa sinivihreältä. Luvun esimerkin kalvosta, jonka paksuus on $200\,\text{nm}$, puuttuu $532\,\text{nm}$. Tulos on sitä suurempi, kuten paksummassa kalvossa kuuluukin: puuttuva aallonpituus kasvaa samassa suhteessa kuin paksuus. Paksuus on $1{,}2$-kertainen, ja $1{,}2 \cdot 532\,\text{nm}$ on $638{,}4\,\text{nm}$.
 
 ## fy7-14-L2-02
 **Annettu:** pinnoitteen taitekerroin $n = 1{,}38$, paksuus $d = 110\,\text{nm}$, lasin taitekerroin $1{,}52$, näkyvä valo $400$–$700\,\text{nm}$

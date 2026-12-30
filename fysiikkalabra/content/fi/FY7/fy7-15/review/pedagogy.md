@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8927c9127f0417cc
+CONTENT-HASH: e315eaf9b113f881
 
 ## Blocking
 
 ## Polish
-- content/fi/FY7/fy7-15/inquiry.json:60 — "tasaisesti pienentyessä" is stiff — "Jos intensiteetti pienenisi tasaisesti, $30^\circ$:ssa ...".
+- inquiry.json:39 — "etenemissuuntaa vastaan, mutta etenemissuuntaa vastaan kohtisuorassa tasossa" repeats; "mutta tässä tasossa".
 
 ## Checked
-- batch delta review: the reworded feedback now says which light the two thirds refer to; $33{,}3\,\%$ of the lamp light is consistent.
+batch delta review of the 121.8 language corrections: feedback, experiment intros, model texts and criteria, one theory sentence.

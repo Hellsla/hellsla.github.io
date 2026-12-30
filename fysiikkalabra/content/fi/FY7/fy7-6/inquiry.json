@@ -36,7 +36,7 @@
         },
         {
           "text": "Tasaista jännitettä, joka pysyy niin kauan kuin magneetti on käämissä.",
-          "feedback": "Paikallaan oleva magneetti ei synnytä käämiin jännitettä. Jännite syntyy vain vuon muuttuessa: kun magneetti työnnetään sisään tai vedetään ulos. Levossa oleva magneetti ei muuta vuota, joten jännite on nolla (luku *Sähkömagneettinen induktio*)."
+          "feedback": "Paikallaan oleva magneetti ei synnytä käämiin jännitettä. Jännite syntyy vain vuon muuttuessa: kun magneetti työnnetään sisään tai vedetään ulos. Kun magneetti on levossa, vuo ei muutu ja jännite on nolla (luku *Sähkömagneettinen induktio*)."
         }
       ],
       "optional": true
