@@ -236,7 +236,7 @@ Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). L
 | fi/FY5/fy5-6/lesson.md | **Painottomuus on tuettomuutta ja yhteistä vapaata putoamista: | **Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa: |
 | fi/FY5/fy5-6/lesson.md | - Painottomuus on tuettomuutta ja yhteistä vapaata putoamista: | - Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa: |
 | fi/FY5/fy5-6/kalvot.json | **Painottomuus** on tuettomuutta ja yhteistä vapaata putoamista. | **Painottomuus** tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa. |
-| en/FY5/fy5-6/kalvot.json | **Weightlessness** means having no support and falling freely together. | **Weightlessness** means that nothing supports the body and it falls freely together with its surroundings. |
+| en/FY5/fy5-6/kalvot.json | **Weightlessness** means having no support and falling freely together. | **Weightlessness** means having no support and falling freely with the surroundings. |
 | fi/FY5/fy5-11/exercises/exercises.json | ei kulje vuoren ohi. | ei taivu vuoren taakse. |
 | fi-easy/FY5/fy5-11/exercises/exercises.json | ei kulje vuoren ohi. | ei taivu vuoren taakse. |
 | en/FY5/fy5-11/exercises/exercises.json | does not pass the mountain. | does not bend behind the mountain. |
