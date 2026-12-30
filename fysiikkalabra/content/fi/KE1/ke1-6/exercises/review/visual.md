@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 876c448836f66f5f
+CONTENT-HASH: 26f325286833985e
 
-Delta by the same reviewer of the old->new list and new captures. Both earlier Major findings are fixed: the L2-02 quantities now stand in separate left-aligned blocks at 390 px, and L3-03 reads naturally.
+Delta review. The new safety sentence in the L3-04 model answer and the reworded L3-03 short answer read naturally, and both cards keep their layout.
 
 ## Blocking
 
@@ -9,9 +9,8 @@ Delta by the same reviewer of the old->new list and new captures. Both earlier M
 - [Minor] solutions L2-01 (shared step label) — "Kuvaajan lukeminen" for a chromatogram — "Kuvan lukeminen".
 
 ## Checked
-- diff-vp.txt (exercises, solutions, chromatogram task description).
-- contact-6: opened level 1 and level 3 cards, including the new 6-16 options.
-- Own capture at 390 px with ?ratkaisut=1 of the L2-02 solution.
+- open-exercises-L2-1280-3 (L3-03 short answer, start of the L3-04 solution).
+- open-exercises-L2-1280-4 (end of the L3-04 solution with the new sentence, L3-05 after it).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

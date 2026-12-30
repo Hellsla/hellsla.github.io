@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b0308c9ade66329e
+CONTENT-HASH: 26f325286833985e
 
-Delta: L3-03:n vastauksen sanamuoto (edellinen PASS tiivisteelle 876c448836f66f5f).
+Delta: L3-04:n ratkaisuun lisätty turvallisuuslause (edellinen PASS tiivisteelle b0308c9ade66329e).
 
 ## Blocking
 
 ## Polish
 - solutions.md:109 (L3-02) — "tarvitaan vain painetta" voi antaa kuvan, ettei paine vaadi energiaa. Esim. "energiaa kuluu lähinnä paineen tuottamiseen".
-- solutions.md, L3-04 — maininta etanolin syttyvyydestä puuttuu yhä. Tehtävä on ajatuskoe, joten puute ei estä; opettaja päättää turvallisuustekstistä.
 
 ## Checked
-- L3-03: "Ensimmäisellä kerralla … Toisella kerralla …" vastaa tehtävän sanamuotoa ja mallivastausta. Syyt ovat oikein: hävikki pienentää summaa (19,70 g, −0,30 g), kosteus suurentaa sitä (20,40 g, +0,40 g).
-- Levyllä oleva muutos on sama kuin paketin diff: vain tämä vastausteksti muuttui. Luvut, yksiköt, answers.py, ratkaisut ja kuvat ovat ennallaan.
+- L3-04: "Etanoli syttyy helposti, joten sitä ei käsitellä avotulen lähellä." on kemiallisesti oikein ja sopii tehtävään. Aiempi huomautus on korjattu.
+- Turvallisuuslauseen hyväksyy opettaja, ei tämä raportti. Pyynnön mukaan hyväksyntä on rivi B 1220, kohta 90; riviä ei löytynyt tiedostosta docs/hyvaksynnat.md (main 2026-12-30, viimeinen rivi 1210), joten sitä ei voitu tarkistaa.
+- Muu ratkaisu ja muut tehtävät ovat ennallaan.
