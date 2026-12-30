@@ -236,13 +236,13 @@ def t_kolme():
 def t_pullo():
     f = Fig("ke18-pullo-teht", 420, "Mittapullo, jonka tilavuus on 500 ml ja jossa liuoksen pinta on kaulan viivalla. Pullon "
             "lapussa lukee: glukoosia 0,15 mol.")
-    flask(f, 220, 380, 100, level="mark")
+    mark_y = flask(f, 220, 380, 100, level="mark")
     f.rect(160, 270, 120, 80, WHITE, INK, 2.5, 8)
     f.tex(220, 294, r"\text{glukoosia}", "middle", w=120)
     f.tex(220, 326, r"0{,}15\,\text{mol}", "middle", w=120)
     f.rect(400, 60, 160, 60, SAND_LIGHT, INK, 2.5, 8)
     f.tex(480, 90, r"500\,\textsf{ml}", "middle", w=140)
-    f.line(400, 100, 239, 145, INK, 2)
+    f.line(400, 100, 245, mark_y, INK, 2)
     return f.svg()
 
 
