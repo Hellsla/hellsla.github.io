@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 70a9729e70933406
+CONTENT-HASH: bde5371d3d2b8752
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-compact delta review: item 14 level-recording sentence, item 15 settling sentence.
+compact delta review: koe-1 intro, end of the levels sentence.

@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe: kasvihuonekaasujen määrä",
-      "intro": "Vertaa ennustettasi 1 lähdearvoihin. Simulaatio ei laske lämpötiloja. Ne on annettu sille valmiina (lähteet: *Mallin oletukset*). Kuva näyttää, mitä lämpösäteilylle tapahtuu. Muuta kasvihuonekaasujen määrää ja kirjaa asettunut lämpötila neljällä tasolla: ei kasvihuonekaasuja, esiteollinen määrä, 2020-luvun alun määrä ja kaksinkertainen hiilidioksidin määrä. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittarin lukema on asettunut, ja kirjaa se vasta sitten.",
+      "intro": "Vertaa ennustettasi 1 lähdearvoihin. Simulaatio ei laske lämpötiloja. Ne on annettu sille valmiina (lähteet: *Mallin oletukset*). Kuva näyttää, mitä lämpösäteilylle tapahtuu. Muuta kasvihuonekaasujen määrää ja kirjaa asettunut lämpötila neljällä tasolla: ei kasvihuonekaasuja, esiteollinen määrä, 2020-luvun alun määrä ja kaksinkertainen hiilidioksidin määrä esiteolliseen verrattuna. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittarin lukema on asettunut, ja kirjaa se vasta sitten.",
       "initial": {
         "co2": "420"
       },

@@ -14,6 +14,7 @@ Työjonon kohta 121.8 (B 1190). Vaihe 1 teki luettelon ja vaihe 2 korjaukset; ri
 - **Englanti:** neljä muutosta, koska samassa kohdassa oli sama virhe tai epäselvyys: katselmoinnin jälkeen fy2-6:n luvun virke sähkön varastoinnista, fy2-6:n kuvan ”unit-power” vaihtoteksti, fy2-1-L3-04 c (”the replaced energy” → ”the replacement energy”) ja fy2-6-L2-07 b (kysymys siitä, mitä taulukosta puuttuu). Muissa painon 3 kohdissa englanti on selvä.
 - **Katselmoinnit:** kaikkien osien kolme katselmointia tehtiin; kaksi pakollista ja noin 30 selvää kielikorjausta tehtiin, loput ehdotukset ovat tiedostossa `katselmointi-ehdotukset.md`. Vastauskentän fy2-2 ”tarkistus-2” yksikkö ”kpl” vaihdettiin muotoon ”vrk” (koordinaattorin lupa, B 910).
 - **B 1220, mitä sen vuoksi muuttui muualla:** samat 11 kohtaa selkosuomessa ja englannissa sekä tehtävän fy2-5 ”tarkistus-3” kriteeri, joka kertoo nyt moninkertaisen määrän ($2{,}5$) kuten kysymys ja mallivastaus.
+- **B 1224:** fy2-8 koe-1, ”kaksinkertainen hiilidioksidin määrä esiteolliseen verrattuna” (kohdan 14 täsmennys, myös en ja fi-easy).
 - **Selkosuomi:** 164 muutosta kohtiin, joissa oli täsmälleen sama epäselvä tai virheellinen virke. Ne luetellaan lopussa.
 
 ## Yhteenveto
