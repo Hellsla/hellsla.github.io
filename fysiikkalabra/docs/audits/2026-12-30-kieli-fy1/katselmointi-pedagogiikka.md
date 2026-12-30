@@ -41,3 +41,35 @@ No pair changes a number, an answer or the physics in a way that would mislead o
     Replace with: "Käyrät piirretään samaan kuvaajaan, ja niiden alun kulmakertoimia eli laskunopeuksia verrataan yhtä suuren lämpötilan laskun $T_\text{lasku}$ ajalta, esimerkiksi ensimmäisten $20\,\text{K}$:n laskun ajalta. Epävarmuus otetaan vertailussa huomioon."
 15. **sovella/3**, `sovella/solutions.md:81`. "viimeinen numero ($0{,}1\,\text{mm}$)" suggests the digit is 0.1 mm.
     Replace the start of the sentence with: "Sovelluksen näyttämät millimetrin kymmenesosat syntyvät laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eivätkä ne kerro mitään mittauksen tarkkuudesta: …"
+
+## Second batch
+
+VERDICT: PASS
+
+### Read
+- `git diff 499d09f4 HEAD -- content lessons` (HEAD d1f0595d), as changed phrases (pure oppilas -> opiskelija swaps filtered out and checked separately; identical fi / fi-easy phrases read once), with source context where needed.
+- The before/after picture of the fy1-3 slide figure.
+
+No change misleads or blocks a learner. The 15 first-batch findings are fixed; the alternative wordings for fy1-3/47, fy1-5/9 and fy1-6/19 work, fy1-8/55 and sovella/3 need one more touch (3, 4). The past-tense inquiry criteria work as a list ticked after writing. The slide labels are parallel and clear. "Selitä ja sovella" fits. No oppilas -> opiskelija sentence became odd.
+
+### Findings (all Minor)
+
+1. `content/fi-easy/FY1/fy1-1/inquiry.json:489–505` (check-c2) and `:515` (check-2). "Kuinka moninkertainen … verrattuna", "-kertainen" and "satamiljardikertainen" are harder than the "kuinka monta kertaa niin suuri" used elsewhere in the Selkeä suomi chapter, including check-2's own hint and solution.
+   - :489 "Kuinka moninkertainen … tarkkuudella?" -> "Kuinka monta kertaa niin suuri kohteen $\text{B}$ koko on kuin kohteen $\text{A}$ koko suuruusluokan tarkkuudella?"
+   - options -> "Noin $5$ kertaa niin suuri"; "Noin $10^{5}$ eli satatuhatta kertaa niin suuri"; "Noin $10^{11}$ eli sata miljardia kertaa niin suuri"; "Noin $8/3 \approx 2{,}7$ eli lähes kolme kertaa niin suuri"
+   - :515 question -> "Kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija?"
+   - :531 feedback, "kuinka monta kertaa Aurinko on suurempi" -> "kuinka monta kertaa niin suuri Auringon halkaisija on"
+   If the teacher approved the fi-easy options word for word, leave them and tell the teacher.
+2. `content/fi/FY1/fy1-2/inquiry.json:124` and the fi-easy file, same line. "Vertaa lopuksi rivin $n = 9$ etäisyyden lukuarvoa kolmella esitystavalla: … valon kulkuaikana": a travel time is not a value of the distance.
+   "Vertaa lopuksi …" sentence -> "Vertaa lopuksi, millaisilla lukuarvoilla rivin $n = 9$ etäisyys ilmoitetaan kilometreinä, AU:na ja valon kulkuaikana sekunteina."
+3. `content/fi/FY1/fy1-8/exercises/solutions.md:194`. "ensimmäisen $20\,\text{K}$:n ajalta": a temperature is not a time.
+   -> "esimerkiksi ensimmäisten $20\,\text{K}$:n laskun ajalta" (same formula, so no new one).
+4. `content/fi/FY1/sovella/solutions.md:81`. "(tarkkuus $0{,}1\,\text{mm}$)" contradicts the rest of the sentence, which says the digit tells nothing about precision.
+   "viimeinen desimaali (tarkkuus $0{,}1\,\text{mm}$)" -> "viimeinen desimaali ($0{,}1\,\text{mm}$:n numero)"
+5. `content/fi/FY1/fy1-8/inquiry.json` (criteria of the planning task), optional. "Kysymys on mitattavissa" / "Kysymykseen voi vastata mittaamalla, …" is the one criterion not about what the student did.
+   -> "Muotoilin kysymyksen niin, että siihen voi vastata mittaamalla, ja hypoteesistani seuraa ennuste, joka voi osoittautua vääräksi."
+6. Outside this delta, for the coordinator: 18 self-assessment bullets per language under *Itsearviointi: Vastauksessani* are still in the present tense (fy1-2 `exercises/solutions.md` lines 164–166, 183–185, 245–247, 276–278; fy1-7 `exercises/solutions.md` lines 106–108, 124–126), while other lists in fy1-7 are in the past. Replacements (the rest of each bullet unchanged):
+   - fy1-2: vertaan -> vertasin; saan osuudeksi -> sain osuudeksi; "totean, että väite on väärä, ja selitän" -> "totesin, että väite on väärä, ja selitin"; "lasken … ja saan" -> "laskin … ja sain"; "totean, että väite alle" -> "totesin, että väite alle"; perustelen -> perustelin (lines 185, 247); kerron -> kerroin; selitän -> selitin; muunnan -> muunsin; saan muutokseksi -> sain muutokseksi; "vertaan … ja totean" -> "vertasin … ja totesin".
+   - fy1-7: sanon -> sanoin (106, 108, 124, 126); päättelen -> päättelin (107); perustelen -> perustelin (125).
+
+Note: `content/fi/FY1/fy1-7/review/checks.txt` is in the diff and now says the lesson's reviews are stale; check that the change is intended.

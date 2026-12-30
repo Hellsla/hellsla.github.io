@@ -379,7 +379,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Siirrä liukusäädintä, kunnes sen otsikossa oleva eksponentti on täsmälleen haluttu, esimerkiksi $n = 8{,}00$, ja paina *Kirjaa mittaus*. Tee samoin muilla kahdella arvolla.
 - **fy1-2/10** inquiry.json, koe-1 / intro
   - VANHA: Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.
-  - UUSI: Vertaa lopuksi rivin $n = 9$ etäisyyden lukuarvoa kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.
+  - UUSI: Vertaa lopuksi, millaisilla lukuarvoilla rivin $n = 9$ etäisyys ilmoitetaan kilometreinä, AU:na ja valon kulkuaikana sekunteina.
 - **fy1-2/11** inquiry.json, koe-1 / intro
   - VANHA: Liu'uta etäisyyttä $d = 10^{n}\,\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina.
   - UUSI: Muuta liukusäätimellä etäisyyttä $d = 10^{n}\,\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina.
@@ -1465,7 +1465,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Matkaan $1{,}6\,\text{m}$ kuluu aikaa $4\,\text{s}$.
 - **fy1-8/18** inquiry.json, suunnittele criteria[0]
   - VANHA: Kysymys on mitattavissa, ja hypoteesista seuraa ennuste, joka voi osoittautua vääräksi.
-  - UUSI: Kysymykseen voi vastata mittaamalla, ja hypoteesista seuraa ennuste, joka voi osoittautua vääräksi.
+  - UUSI: Muotoilin kysymyksen niin, että siihen voi vastata mittaamalla, ja hypoteesistani seuraa ennuste, joka voi osoittautua vääräksi.
 - **fy1-8/19** inquiry.json, harjoitukset text
   - VANHA: Tason 1 tehtävät käyttävät yhtä kaavaa tai taulukon lukemista, tason 2 tehtävissä on kaksi vaihetta tai muunnos, ja taso 3 vaatii päättelyä.
   - UUSI: Tason 1 tehtävissä käytetään yhtä kaavaa tai luetaan taulukkoa, tason 2 tehtävissä on kaksi vaihetta tai muunnos, ja taso 3 vaatii päättelyä.
@@ -1570,7 +1570,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Vakioitavia suureita: vesimäärä (muuten lämpökapasiteetti ja pinta-ala muuttuvat), veden alkulämpötila (jäähtymisnopeus riippuu lämpötilaerosta huoneeseen) ja ympäristö eli huoneen lämpötila ja ilmavirta. Lisäksi kansi on joko kaikissa astioissa tai ei missään niistä.
 - **fy1-8/55** solutions.md, ## fy1-8-L3-05
   - VANHA: Käyrät piirretään samaan kuvaajaan, ja niitä verrataan alun kulmakertoimilla (laskunopeus samalla lämpötilan laskulla $T_\text{lasku}$, esimerkiksi ensimmäisen $20\,\text{K}$ laskun aikana) epävarmuus huomioiden.
-  - UUSI: Käyrät piirretään samaan kuvaajaan, ja niiden alun kulmakertoimia eli laskunopeuksia verrataan yhtä suuren lämpötilan laskun $T_\text{lasku}$ ajalta, esimerkiksi ensimmäisen $20\,\text{K}$:n ajalta. Epävarmuus otetaan vertailussa huomioon.
+  - UUSI: Käyrät piirretään samaan kuvaajaan, ja niiden alun kulmakertoimia eli laskunopeuksia verrataan yhtä suuren lämpötilan laskun $T_\text{lasku}$ ajalta, esimerkiksi ajalta, jona lämpötila laskee ensimmäiset $20\,\text{K}$. Epävarmuus otetaan vertailussa huomioon.
 - **fy1-8/56** solutions.md, ## fy1-8-L1-10
   - VANHA: Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsin ajanotolla matkan täytyy olla pitkä.
   - UUSI: Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsiajanotolla mitattaessa matkan täytyy olla pitkä.
@@ -1663,7 +1663,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä ja voi antaa paikan kuvapistettä tarkemmin, mutta reuna on liikkuvassa pallossa hieman sumea.
 - **sovella/3** solutions.md, ## fy1-s1 ### c)
   - VANHA: Sovelluksen näyttämä $0{,}1\,\text{mm}$:n numero syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eikä se kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.
-  - UUSI: Sovelluksen näyttämän luvun viimeinen desimaali (tarkkuus $0{,}1\,\text{mm}$) syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eikä se kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.
+  - UUSI: Sovelluksen näyttämän luvun viimeinen desimaali (näytön askel $0{,}1\,\text{mm}$) syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eikä se kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.
 - **sovella/4** solutions.md, ## fy1-s1 ### d)
   - VANHA: Suora on testattu vain välillä $0{,}4\text{–}2{,}0\,\text{s}$ eli $1{,}6\,\text{s}$:n ajalta, ja päätelmä jatkaa sitä $8\,\text{s}$ eli viisi kertaa mittausvälin pituuden verran sen ulkopuolelle.
   - UUSI: Suora on testattu vain välillä $0{,}4\text{–}2{,}0\,\text{s}$ eli $1{,}6\,\text{s}$:n ajalta, mutta päätelmässä sitä jatketaan vielä $8\,\text{s}$ eli viisi kertaa mittausvälin pituuden verran.
@@ -1715,11 +1715,14 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - content/fi-easy/FY1/fy1-4/exercises/exercises.json
   - VANHA: Millä kuorman massan vaihteluvälillä
   - UUSI: Millä kuorman massan arvoilla
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: kuinka monta kertaa Aurinko on suurempi,
+  - UUSI: kuinka monta kertaa niin suuri Auringon halkaisija on,
 
 ## Koko kurssi, kaikki kohdat
 
 - oppilas → opiskelija kaikissa sijamuodoissa, 163 kohtaa (suomi 84, selkosuomi 79).
-- Itsearvioinnin kriteerit menneeseen muotoon (Sanon → Sanoin, Mainitsen → Mainitsin, Perustelen → Perustelin ja muut), 80 kohtaa.
+- Itsearvioinnin kriteerit menneeseen muotoon (Sanon → Sanoin, Mainitsen → Mainitsin, Perustelen → Perustelin ja muut), 116 kohtaa.
 - Selitä ja siirrä → Selitä ja sovella (fy1-2, suomi ja selkosuomi).
 
 ## Kaikki kurssit: reason_prompt
@@ -1933,22 +1936,22 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Matka kasvaa mittauspisteissä noin $0{,}6\,\text{m}$ joka kahden sekunnin aikana, joten nopeus on noin $0{,}3\,\text{m/s}$.
 - content/fi-easy/FY1/fy1-1/inquiry.json
   - VANHA: Kuinka monta kertaa suurempi $\text{B}$ on suuruusluokan tarkkuudella?
-  - UUSI: Kuinka moninkertainen kohteen $\text{B}$ koko on kohteeseen $\text{A}$ verrattuna suuruusluokan tarkkuudella?
+  - UUSI: Kuinka monta kertaa niin suuri kohteen $\text{B}$ koko on kuin kohteen $\text{A}$ koko suuruusluokan tarkkuudella?
 - content/fi-easy/FY1/fy1-1/inquiry.json
   - VANHA: Noin $5$ kertaa suurempi
-  - UUSI: Noin $5$-kertainen
+  - UUSI: Noin $5$ kertaa niin suuri
 - content/fi-easy/FY1/fy1-1/inquiry.json
   - VANHA: Noin $10^{5}$ eli satatuhatta kertaa suurempi
-  - UUSI: Noin $10^{5}$-kertainen eli satatuhatkertainen
+  - UUSI: Noin $10^{5}$ eli satatuhatta kertaa niin suuri
 - content/fi-easy/FY1/fy1-1/inquiry.json
   - VANHA: Noin $10^{11}$ eli sata miljardia kertaa suurempi
-  - UUSI: Noin $10^{11}$-kertainen eli satamiljardikertainen
+  - UUSI: Noin $10^{11}$ eli sata miljardia kertaa niin suuri
 - content/fi-easy/FY1/fy1-1/inquiry.json
   - VANHA: Noin $8/3 \approx 2{,}7$ eli lähes kolme kertaa suurempi
-  - UUSI: Noin $8/3 \approx 2{,}7$-kertainen eli lähes kolminkertainen
+  - UUSI: Noin $8/3 \approx 2{,}7$ eli lähes kolme kertaa niin suuri
 - content/fi-easy/FY1/fy1-2/inquiry.json
   - VANHA: Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.
-  - UUSI: Vertaa lopuksi rivin $n = 9$ etäisyyden lukuarvoa kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.
+  - UUSI: Vertaa lopuksi, millaisilla lukuarvoilla rivin $n = 9$ etäisyys ilmoitetaan kilometreinä, AU:na ja valon kulkuaikana sekunteina.
 - content/fi-easy/FY1/fy1-2/lesson.md
   - VANHA: ### Yksikkö kertoo kaavan oikeellisuuden
   - UUSI: ### Yksikkö kertoo, voiko kaava olla oikein
@@ -2008,7 +2011,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Messinki on epätodennäköinen, mutta ero välin ylärajaan on pieni. Varma erottelu vaatisi tarkemman mittauksen.
 - content/fi-easy/FY1/fy1-1/inquiry.json
   - VANHA: Kuinka monta kertaa Auringon halkaisija on neutronitähden halkaisijaa suurempi?
-  - UUSI: Kuinka moninkertainen Auringon halkaisija on neutronitähden halkaisijaan verrattuna?
+  - UUSI: Kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija?
 
 ## Englanti
 

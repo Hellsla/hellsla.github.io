@@ -20,3 +20,28 @@ None of class A or B.
 
 ## Not physics, for the author
 `content/fi/FY1/fy1-7/review/checks.txt` changed in this diff from `ok build`, `ok inquiry (59 passed, 0 failed)` to `FAIL build`, `FAIL inquiry`. I did not investigate the cause; rerun the checks before merging.
+
+## Second batch
+VERDICT: PASS
+
+Range `git diff 499d09f4 HEAD -- content lessons`, HEAD d1f0595d. A script listed 117 distinct changed passages (identical Finnish and easy Finnish ones merged); all read, with the source opened where needed.
+
+**Script**
+- oppilas to opiskelija: 163 replacements, every one the same word in the same case and number. On 134 changed lines this is the only change; every other changed line is in the passages read.
+- JSON: no id, `correct`, answer, tolerance, unit, mistake value, table datum, order or list length changed. The only key change is in `en/FY1/fy1-3/kalvot_figures.json` (7 old label words out, 6 new in; "neither" has no successor because D now uses "both" / "poor").
+- Numbers and formulas: only `$\text{A}$` added to the fy1-1 check-c2 prompt in three languages, and "250. osa" written "1/250" (500 % / 250 = 2 %, correct).
+
+**fy1-3 slide figure.** Mean offset and largest distance from the mean, computed from the drawn hits of `targets_row` (bull radius 46): A 1 and 12, B 67 and 12, C 6 and 63, D 50 and 63. So A both good, B accuracy poor, C repeatability poor, D both poor: all four labels are right in both languages. They agree with the slide's definitions, the notes (answer B) and lesson.md:103-108.
+
+**Content**
+- fy1-1 check-c2: 10^8 / 10^3 = 10^5; the same option is correct, the other three stay wrong, and the feedback fits the new option texts.
+- fy1-6 exit ticket: 9.81 : 1.62 = 6.06 times the speed on the Moon, correct.
+- fy1-2 heading "Yksikkö kertoo, voiko kaava olla oikein" is better physics than before: a unit check cannot prove a formula.
+- The 80 criteria changed tense only; none asks for more or less than before.
+
+**Findings:** none of class A or B.
+
+**Optional**
+1. `content/fi/FY1/sovella/solutions.md:81` (sovella/3): "viimeinen desimaali (tarkkuus $0{,}1\,\text{mm}$)" calls the display step "tarkkuus" in the sentence that says the digit tells nothing about "mittauksen tarkkuudesta". Not false, since the task also says the app reports to 0.1 mm, but it blurs the point of part c). Replace "Sovelluksen näyttämän luvun viimeinen desimaali (tarkkuus $0{,}1\,\text{mm}$) syntyy laskennasta" with "Sovelluksen näyttämän luvun viimeinen desimaali, joka kertoo millimetrin kymmenesosat, syntyy laskennasta".
+
+The fy1-7 `checks.txt` remark of the first batch is resolved: build and inquiry are `ok` again.
