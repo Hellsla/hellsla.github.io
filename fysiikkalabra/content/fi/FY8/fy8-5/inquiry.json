@@ -99,7 +99,7 @@
         {
           "text": "Yleisin etäisyys on lähes nolla, koska pilvi on tihein ytimen kohdalla.",
           "figure": "fy8-5/opt-laskeva",
-          "feedback": "Mallissa käy toisin: aivan ytimen lähellä osumia on vähän. Pilvi on tihein ytimen kohdalla, mutta pienen pallon tilavuus ytimen ympärillä on pieni. Kauempana olevien pallokuorten tilavuus on suurempi, joten yleisin etäisyys on noin $0{,}05\\,\\text{nm}$."
+          "feedback": "Mallissa käy toisin: aivan ytimen lähellä osumia on vähän. Pilvi on tihein ytimen kohdalla, mutta aivan ytimen ympärillä olevan alueen tilavuus on pieni. Kauempana olevien pallokuorten tilavuus on suurempi, joten yleisin etäisyys on noin $0{,}05\\,\\text{nm}$."
         },
         {
           "text": "Etäisyydet jakautuvat tasaisesti nollan ja suurimman mitatun etäisyyden välille.",

@@ -266,7 +266,7 @@ $$
 &= 3{,}138 \cdot 10^{-19}\,\text{J}
 \end{aligned}
 $$ ja $\dfrac{N}{t} = \dfrac{2{,}0 \cdot 10^{-3}\,\text{J/s}}{3{,}138 \cdot 10^{-19}\,\text{J}} = 6{,}37 \cdot 10^{15}\,\tfrac{1}{\text{s}}$
-**Vastaus:** a) Opiskelija sijoitti aallonpituuden nanometreinä metrien sijaan, joten nimittäjässä oli $633$ eikä $633 \cdot 10^{-9}$ ja fotonin energia jäi tekijän $10^{9}$ verran liian pieneksi ($3{,}14 \cdot 10^{-28}\,\text{J}$ oikean $3{,}14 \cdot 10^{-19}\,\text{J}$:n sijaan). Fotonivirta tuli siksi $10^{9}$-kertaisena. b) $6{,}4 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$.
+**Vastaus:** a) Opiskelija sijoitti aallonpituuden nanometreinä metrien sijaan, joten nimittäjässä oli $633$ eikä $633 \cdot 10^{-9}$ ja fotonin energiasta puuttui tekijä $10^{9}$ ($3{,}14 \cdot 10^{-28}\,\text{J}$ oikean $3{,}14 \cdot 10^{-19}\,\text{J}$:n sijaan). Fotonivirta tuli siksi $10^{9}$-kertaisena. b) $6{,}4 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$.
 **Järkevyys:** Luvun $1\,\text{mW}$:n laserosoitin lähettää noin $3 \cdot 10^{15}$ fotonia sekunnissa, joten $2{,}0\,\text{mW}$ antaa noin $2 \cdot 3 \cdot 10^{15}\,\tfrac{1}{\text{s}} = 6 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, mikä sopii tulokseen. Opiskelijan luku $6{,}4 \cdot 10^{24}\,\tfrac{1}{\text{s}}$ olisi miljardikertainen tähän verrattuna, ja jo näin voi päätellä sen virheelliseksi.
 
 ## fy8-4-L2-08

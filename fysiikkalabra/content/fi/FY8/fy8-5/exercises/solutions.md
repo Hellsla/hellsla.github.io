@@ -180,7 +180,7 @@ k &= PN \\
 $$
 **Muunnokset:** $p = 90\,\% = 0{,}90$ ja $p_\text{sisä} = 5{,}3\,\% = 0{,}053$
 **Sijoitus:** $k = (0{,}90 - 0{,}053) \cdot 5000 = 0{,}847 \cdot 5000 = 4235$
-**Vastaus:** noin $4240$ mittausta; luku on odotusarvo, josta todellisen mittaussarjan tulos poikkeaa hieman, ja se on tarkka noin kahden tai kolmen merkitsevän numeron tarkkuudella, koska sisäosan osuus on $5{,}3\,\%$.
+**Vastaus:** noin $4240$ mittausta; luku on odotusarvo, josta todellisen mittaussarjan tulos poikkeaa hieman, ja se tunnetaan noin kahden tai kolmen merkitsevän numeron tarkkuudella, koska sisäosan osuus on $5{,}3\,\%$.
 **Järkevyys:** Alueeseen osuu kaikkiaan noin $0{,}90 \cdot 5000 = 4500$ mittausta, ja solmupallon sisään niistä noin $0{,}053 \cdot 5000 = 265$; erotus $4235$ on selvästi suurin osa. Se sopii siihen, että $2\text{s}$-elektronin yleisin etäisyys on solmupallon ulkopuolella.
 
 ## fy8-5-L1-06

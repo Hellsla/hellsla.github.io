@@ -228,7 +228,7 @@ $6{,}0\,\text{cm}$ on kolme puoliintumispaksuutta: $\tfrac{I}{I_0} = \left(\tfra
 ```
 
 ### Puoliintumispaksuus riippuu aineesta ja energiasta
-Puoliintumispaksuus riippuu aineen tiheydestä, koostumuksesta ja säteilyn energiasta. Lyijy vaimentaa monilla energia-alueilla gammasäteilyä tehokkaasti suuren tiheytensä ja järjestyslukunsa vuoksi: samaan vaimennukseen tarvitaan betonikerros, joka on noin seitsemän kertaa niin paksu. Gammasäteilyn läpäisykyky riippuu fotonien energiasta ja väliaineesta. Energian kasvaessa eri vuorovaikutusmekanismien merkitys muuttuu, joten läpäisykyky ei kasva kaikilla energia-alueilla. Taulukon arvot koskevat cesium-137:n $662\,\text{keV}$:n gammasäteilyä.
+Puoliintumispaksuus riippuu aineen tiheydestä, koostumuksesta ja säteilyn energiasta. Lyijy vaimentaa monilla energia-alueilla gammasäteilyä tehokkaasti suuren tiheytensä ja järjestyslukunsa vuoksi: samaan vaimennukseen tarvitaan betonikerros, joka on noin seitsemän kertaa niin paksu kuin lyijykerros. Gammasäteilyn läpäisykyky riippuu fotonien energiasta ja väliaineesta. Energian kasvaessa eri vuorovaikutusmekanismien merkitys muuttuu, joten läpäisykyky ei kasva kaikilla energia-alueilla. Taulukon arvot koskevat cesium-137:n $662\,\text{keV}$:n gammasäteilyä.
 
 | Aine | $d_{1/2}$ |
 | --- | --- |

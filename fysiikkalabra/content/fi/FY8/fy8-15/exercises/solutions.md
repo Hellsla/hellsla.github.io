@@ -30,7 +30,7 @@
 
 **Vastaus:** $-1\,e$. Tulos on tarkka, koska kvarkkien varaukset ovat tarkkoja murtolukuja.
 
-**Järkevyys:** Antiprotonin varauksen on oltava vastakkainen kuin protonin varaus $+e$, koska antihiukkasella on sama massa mutta vastakkainen varaus. Tulos täsmää.
+**Järkevyys:** Antiprotonin varauksen on oltava vastakkainen protonin varaukseen $+e$ nähden, koska antihiukkasella on sama massa mutta vastakkainen varaus. Tulos täsmää.
 
 ## fy8-15-L1-03
 **Annettu:** antineutroni $\bar{n} = \bar{u}\,\bar{d}\,\bar{d}$: kvarkkeja $n_\text{q} = 0$, antikvarkkeja $n_{\bar{\text{q}}} = 3$

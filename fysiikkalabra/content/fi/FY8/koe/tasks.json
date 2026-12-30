@@ -153,7 +153,7 @@
      "points": 2,
      "text": "Kudokseen absorboituu sama energia kahdessa tapauksessa: gammasäteilynä ja alfasäteilynä. Absorboitunut annos on molemmissa $1{,}0\\,\\text{mGy}$. Säteilyn painotuskerroin on gammasäteilylle $1$ ja alfasäteilylle $20$. Mikä väite pitää paikkansa?",
      "options": [
-      "Alfasäteilyn absorboitunut annos on $20$-kertainen, koska alfahiukkanen on raskas ja hidas.",
+      "Alfasäteilyn absorboitunut annos on $20$-kertainen gammasäteilyyn verrattuna, koska alfahiukkanen on raskas ja hidas.",
       "Ekvivalenttiannokset ovat yhtä suuret, koska kudokseen absorboitui sama energia ja annos on sama.",
       "Gammasäteilyn ekvivalenttiannos on suurempi, koska gammasäteily tunkeutuu kudoksessa syvemmälle.",
       "Alfasäteilyn ekvivalenttiannos on $20\\,\\text{mSv}$ ja gammasäteilyn $1{,}0\\,\\text{mSv}$."

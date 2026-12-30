@@ -33,7 +33,7 @@
     "**Muunnokset.** Koska $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ ja $w_\\text{R}$ on paljas luku, tulos tulee yksikössä $\\text{mSv}$.",
     "**Sijoitus.** $H_\\text{T}={{wr}}\\cdot\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
     "**Vastaus.** $H_\\text{T}={{a}}\\,\\text{mSv}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Alfasäteily jättää tiheän ionisaatiojäljen, joten sen ekvivalenttiannoksen lukuarvo saadaan kertomalla absorboituneen annoksen lukuarvo painotuskertoimella $w_\\text{R}={{wr}}$."
+    "**Järkevyys.** Alfasäteily jättää tiheän ionisaatiojäljen, joten ekvivalenttiannoksen lukuarvon pitää olla suurempi kuin absorboituneen annoksen lukuarvon: painotuskerroin on $w_\\text{R}={{wr}}$."
    ]
   },
   "he": {
@@ -80,7 +80,7 @@
   "ht-ilman-massaa": "Energiaa ei ole jaettu massalla. Ensin lasketaan $D=\\dfrac{E}{m}$ ja sitten $H_\\text{T}=w_\\text{R}D$.",
   "he-ilman-wr": "Säteilyn painotuskerroin $w_\\text{R}$ puuttuu. Ensin $H_\\text{T}=w_\\text{R}D$, sitten $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
   "he-ilman-wt": "Kudoksen painotuskerroin $w_\\text{T}$ puuttuu, joten tulos on ekvivalenttiannos. Efektiivinen annos on $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
-  "he-jaettu-wt": "Ekvivalenttiannos on jaettu kudoksen painotuskertoimella. Se on alle yksi ja pienentää annosta: $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
+  "he-jaettu-wt": "Ekvivalenttiannos on jaettu kudoksen painotuskertoimella. Painotuskerroin on alle yksi ja pienentää annosta: $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
   "he-ilman-massaa": "Energiaa ei ole jaettu massalla. Annos on aina energiaa massaa kohti: $D=\\dfrac{E}{m}$.",
   "kuva-ilman-suojaa": "Annosnopeus on luettu kohdasta, jossa betonia ei ole. Lue kuvasta arvo seinän paksuuden kohdalta.",
   "kuva-jaettu": "Annosnopeus on jaettu ajalla. Annos kasvaa ajan mukana: $H=\\dot{H}t$."

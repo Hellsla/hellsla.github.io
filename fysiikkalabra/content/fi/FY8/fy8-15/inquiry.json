@@ -90,7 +90,7 @@
       "prompt": "Opiskelijat selittävät, miksi neutroni hajoaa mutta protoni ei. Kenen selitys on mielestäsi oikea?",
       "choices": [
         {
-          "text": "Aino: Protoni on kevyin baryoni eli kolmen kvarkin hiukkanen. Baryonien määrä ei muutu, joten protoni ei voi hajota miksikään kevyemmäksi baryoniksi.",
+          "text": "Aino: Protoni on kevyin baryoni eli kolmen kvarkin hiukkanen. Baryonien määrä ei muutu, joten hajoamistuotteissa pitäisi olla protonia kevyempi baryoni. Sellaista ei ole.",
           "correct": true,
           "feedback": "Teoria tukee tätä: standardimallin tavallisissa reaktioissa baryoniluku säilyy, joten protonin hajoamistuotteissa pitäisi olla baryoni. Protoni on kevyin baryoni, ja hajoaminen vaatii, että tuotteet ovat kevyempiä. Neutroni on protonia raskaampi, joten se voi hajota protoniksi."
         },

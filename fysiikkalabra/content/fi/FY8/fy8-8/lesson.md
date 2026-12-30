@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Ydin koostuu nukleoneista
-Atomin massasta lähes kaikki on sen keskellä olevassa ytimessä. Ytimen halkaisija on luokkaa $10^{-15}$–$10^{-14}\,\text{m}$, kun atomin halkaisija on noin $10^{-10}\,\text{m}$: se on kymmeniätuhansia kertoja niin suuri kuin ytimen halkaisija. Ydin koostuu protoneista ja neutroneista, joiden yhteinen nimi on **nukleoni**. Protonin varaus on $+e$, neutroni on sähköisesti neutraali.
+Atomin massasta lähes kaikki on sen keskellä olevassa ytimessä. Ytimen halkaisija on luokkaa $10^{-15}$–$10^{-14}\,\text{m}$, kun atomin halkaisija on noin $10^{-10}\,\text{m}$. Atomi on siis halkaisijaltaan kymmeniätuhansia kertoja niin suuri kuin ydin. Ydin koostuu protoneista ja neutroneista, joiden yhteinen nimi on **nukleoni**. Protonin varaus on $+e$, neutroni on sähköisesti neutraali.
 
 Ydintä kuvataan kahdella luvulla. **Järjestysluku** $Z$ on protonien määrä, ja se määrää alkuaineen. **Massaluku** $A$ on nukleonien määrä, joten neutroniluku on $N = A - Z$. Ydin merkitään ${}^{A}_{Z}\text{X}$, missä X on alkuaineen tunnus. Saman alkuaineen ytimiä, joissa on eri määrä neutroneja, sanotaan alkuaineen **isotoopeiksi**: hiili-12 ${}^{12}_{6}\text{C}$ ja hiili-14 ${}^{14}_{6}\text{C}$ ovat hiilen isotooppeja. Tietyn ydinlajin nimi on nuklidi.
 

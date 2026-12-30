@@ -132,7 +132,7 @@
 
 **Vastaus:** noin $570\,\text{d}$, kaksi merkitsevää numeroa kuten annoksissa $8{,}0\,\text{mSv}$ ja $5{,}1\,\text{mSv}$.
 
-**Järkevyys:** TT-tutkimuksen annos on suurempi kuin luonnon säteilyn vuosiannos, joten ajan pitää olla vähän yli vuoden: $572\,\text{d}$ on noin puolitoista vuotta. Annos on merkittävä, ja siksi TT-tutkimuksen on oltava oikeutettu.
+**Järkevyys:** TT-tutkimuksen annos on suurempi kuin luonnon säteilyn vuosiannos, joten ajan pitää olla yli vuoden: $572\,\text{d}$ on noin puolitoista vuotta. Annos on merkittävä, ja siksi TT-tutkimuksen on oltava oikeutettu.
 
 ## fy8-14-L2-04
 **Annettu:** annosnopeus $\dot{H}_1 = 30\,\mu\text{Sv/h}$ etäisyydellä $r_1 = 1{,}0\,\text{m}$, hoitajan etäisyys $r_2 = 0{,}50\,\text{m}$, aika $t = 5{,}0\,\text{min}$
