@@ -818,7 +818,7 @@ jobs:
       - name: the exercise bank's schema (multiple choice, data tables, kinds, minimum counts)
         run: python scripts/test_exercise_bank.py
       - name: every language has every text, and every translation keeps the Finnish lesson's numbers, formulas and structure
-        run: python scripts/check_i18n.py
+        run: python scripts/test_check_i18n.py && python scripts/check_i18n.py
       - name: a trial English lesson through the language check, the reviews and the build into site/en/ (nothing is published)
         run: python scripts/test_i18n.py
       - name: which lessons this pull request touches, and which review each needs

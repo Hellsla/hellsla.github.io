@@ -59,6 +59,8 @@ _rows = next(l for l in json.loads((T / "curriculum.json").read_text())["FY3"]["
 if _rows:
     _meta = json.loads((en_dir / "meta.json").read_text()); _meta["prior"] = {r["to"]: r["use"] for r in _rows}
     (en_dir / "meta.json").write_text(json.dumps(_meta, ensure_ascii=False, indent=2) + "\n")
+_ex = en_dir / "exercises/exercises.json"      # a translation writes a unit that is a word ("kertaa") in its language
+_ex.write_text(_ex.read_text().replace('"kertaa"', '"times"'))
 code, out = run("check_i18n.py")
 expect("a language without courses.json or figure texts is incomplete", code == 1 and "courses.json: no title for FY3" in out and "figures.json has no translation" in out and "not translated yet" in out, out)
 
