@@ -1,0 +1,353 @@
+{
+ "title": "Avaruusyrittäjyys",
+ "page": "../transatlantic-lesson-11.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "Löydä **käyttäjäsi**",
+    "Täytä **innovaatiokangas**",
+    "Pidä 60 sekunnin **esittelypuhe**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Kuka tarvitsee ratkaisuamme ja miksi?",
+   "left": [
+    {
+     "fig": "kalvo/who",
+     "f": false
+    },
+    {
+     "p": "Idea on hyödyllinen vain, jos joku tarvitsee sitä.",
+     "f": false
+    },
+    {
+     "p": "Insinöörit ja yrittäjät kysyvät sen ajoissa, kun suunnitelman muuttaminen on vielä halpaa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "spinoff",
+   "title": "Avaruustekniikkaa Maassa",
+   "left": [
+    {
+     "fig": "kalvo/spin",
+     "f": false
+    },
+    {
+     "p": "**Sivusovellus** on tekniikkaa, joka tehtiin yhteen työhön, usein avaruuteen, ja jota käytetään myöhemmin muuhun Maassa.",
+     "f": false
+    },
+    {
+     "p": "NASA kertoo esitelleensä yli $2\\,400$ sivusovellusta vuodesta 1976 alkaen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "two",
+   "title": "Kaksi sivusovellusta: kuka niitä käyttää?",
+   "left": [
+    {
+     "fig": "kalvo/two",
+     "f": false
+    },
+    {
+     "p": "Laite, joka tekee Marsissa vettä ja polttoainetta, ja menetelmä, joka selkeyttää satelliittikuvia. Kuka voisi käyttää niitä Maassa?",
+     "f": false
+    },
+    {
+     "p": "Panimot käyttävät hiilidioksidin uudelleen. Arkeologit näkevät haalistuneet maalaukset.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "user",
+   "title": "Käyttäjä, asiakas ja arvo",
+   "left": [
+    {
+     "p": "**Käyttäjä** käyttää ratkaisua. **Asiakas** maksaa siitä. He voivat olla eri ihmisiä.",
+     "f": false
+    },
+    {
+     "p": "**Arvolupaus** kertoo yhdellä virkkeellä, mitä käyttäjä saa.",
+     "f": false
+    },
+    {
+     "p": "”For [user] who [problem], our [solution] gives [benefit], because [evidence].”",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pay",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "who",
+   "title": "Kasvihuoneen lämpötilatallennin",
+   "left": [
+    {
+     "fig": "kalvo/greenhouse",
+     "f": false
+    },
+    {
+     "p": "Koulun kasvihuoneen kasvit paleltuvat kylminä öinä. Kuka on käyttäjä, kuka asiakas?",
+     "f": false
+    },
+    {
+     "p": "Käyttäjiä ovat kasveja hoitavat oppilaat, asiakas on koulu.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "claims",
+   "title": "Yrityksen väite vai varmistettu tieto?",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "Verkkosivu sanoo: ”Anturimme on kaikkein tarkin.” Millainen väite se on?",
+     "f": false
+    },
+    {
+     "p": "Näin yritys sanoo: se on **väite**, kunnes riippumaton lähde vahvistaa sen tai joku mittaa sen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "canvas",
+   "title": "Innovaatiokangas",
+   "left": [
+    {
+     "fig": "kalvo/canvas",
+     "f": false
+    },
+    {
+     "p": "Täytä seitsemän ruutua järjestyksessä. Jokainen väite tarvitsee **näyttöä**, muuten merkitse se arvaukseksi.",
+     "f": false
+    },
+    {
+     "p": "Yksi tai kaksi virkettä ruutua kohti. Projektista ei tarvitse tehdä yritystä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "”I think the user of our project is [who], and the biggest thing they need is [what].”",
+     "f": false
+    },
+    {
+     "p": "Jos vastaus lopussa muuttuu, se on hyvä merkki: opit jotain käyttäjästäsi.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "side",
+   "title": "Käyttäjän näkökulma",
+   "left": [
+    {
+     "list": [
+      "Kuka voisi käyttää sitä, ja kuinka vakava ongelma on?",
+      "Mikä ratkaisu on jo olemassa?",
+      "Mitä testinne näyttävät, ja mitä vain arvaatte?",
+      "Kysy kahdelta luokkatoverilta: ”Would you use this? What would stop you?”",
+      "Vastaukset ovat mielipiteitä, eivät mittaustuloksia. Älä kirjaa nimiä."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "impact",
+   "title": "Vaikutus: neljä kysymystä",
+   "left": [
+    {
+     "fig": "kalvo/impact",
+     "f": false
+    },
+    {
+     "p": "Mitä se tekee käyttäjälle? Keihin muihin se vaikuttaa? Mitä materiaalia ja energiaa se kuluttaa? Mitä sille tehdään lopuksi?",
+     "f": false
+    },
+    {
+     "p": "Kirjaa hyvät ja huonot vaikutukset. **Rajoitteen** nimeäminen on vahvuus eikä heikkous.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "cost",
+   "title": "Mitä tallennin maksaa?",
+   "left": [
+    {
+     "p": "Osien **kustannus**: määrä kertaa hinta, kaikki yhteen laskettuna.",
+     "f": false
+    },
+    {
+     "p": "$$C=\\sum_i n_i\\,p_i$$",
+     "f": false
+    },
+    {
+     "p": "Esimerkkihinnat, jokaista osaa yksi. Mikä on $C$?",
+     "f": false
+    },
+    {
+     "p": "$C=21{,}00\\,\\text{EUR}$. Aika ja apu ovat myös **resursseja**.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "pitch",
+   "title": "60 sekunnin esittelypuhe",
+   "left": [
+    {
+     "fig": "kalvo/five",
+     "f": false
+    },
+    {
+     "p": "$60\\,\\text{s}$:ssa ehtii sanoa noin $120$ sanaa. Ota yksi virke kustakin kankaan ruudusta.",
+     "f": false
+    },
+    {
+     "p": "Esittele parille. Kuulija kertoo yhden selkeän kohdan ja yhden parannettavan.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "listener",
+   "title": "Kriittinen kuulija",
+   "left": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    },
+    {
+     "p": "”Who needs this?” ”How do you know it works?” ”What does it cost?”",
+     "f": false
+    },
+    {
+     "p": "”We do not know yet, and this is how we find out” on parempi kuin keksitty vastaus.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "$4$ osaa à $2{,}50\\,\\text{EUR}$, $1$ à $6{,}00\\,\\text{EUR}$. Kustannus?",
+      "Miksi näytöksi mittaus eikä mielipide?",
+      "Yritys: ”kaikkein tarkin.” Onko se näyttöä?"
+     ],
+     "f": false
+    },
+    {
+     "p": "$16{,}00\\,\\text{EUR}$. Mittauksen voi toistaa. Ei ole: se on yrityksen väite.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/receipt",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "list": [
+      "Kuka on käyttäjäsi, ja minkä ongelman ratkaiset?",
+      "Näyttösi ja arvauksesi, luku ja yksikkö mukana.",
+      "Kustannus, seuraava askel ja mitä muutat palautteen jälkeen."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

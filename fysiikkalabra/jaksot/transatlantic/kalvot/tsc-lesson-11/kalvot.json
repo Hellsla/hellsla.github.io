@@ -1,0 +1,353 @@
+{
+ "title": "Space Entrepreneurship",
+ "page": "../transatlantic-lesson-11.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "Find your **user**",
+    "Fill in an **Innovation Canvas**",
+    "Give a 60-second **pitch**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Who needs our solution, and why?",
+   "left": [
+    {
+     "fig": "kalvo/who",
+     "f": false
+    },
+    {
+     "p": "An idea is useful only if someone needs it.",
+     "f": false
+    },
+    {
+     "p": "Engineers and entrepreneurs ask that early, while changing the design is still cheap.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "spinoff",
+   "title": "Space technology on Earth",
+   "left": [
+    {
+     "fig": "kalvo/spin",
+     "f": false
+    },
+    {
+     "p": "A **spin-off** is technology made for one job, often in space, and later used for another job on Earth.",
+     "f": false
+    },
+    {
+     "p": "NASA reports that it has profiled more than $2\\,400$ spin-offs since 1976.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "two",
+   "title": "Two spin-offs: who uses them?",
+   "left": [
+    {
+     "fig": "kalvo/two",
+     "f": false
+    },
+    {
+     "p": "A system that makes water and fuel on Mars, and a method that makes satellite pictures clearer. Who could use them on Earth?",
+     "f": false
+    },
+    {
+     "p": "Breweries reuse carbon dioxide. Archaeologists see faded paintings.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "user",
+   "title": "User, customer and value",
+   "left": [
+    {
+     "p": "The **user** uses the solution. The **customer** pays for it. They can be different people.",
+     "f": false
+    },
+    {
+     "p": "A **value proposition** says what the user gains, in one sentence.",
+     "f": false
+    },
+    {
+     "p": "“For [user] who [problem], our [solution] gives [benefit], because [evidence].”",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pay",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "who",
+   "title": "A greenhouse logger",
+   "left": [
+    {
+     "fig": "kalvo/greenhouse",
+     "f": false
+    },
+    {
+     "p": "Plants in a school greenhouse freeze on cold nights. Who is the user, and who is the customer?",
+     "f": false
+    },
+    {
+     "p": "User: the student gardeners. Customer: the school.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "claims",
+   "title": "Company claim or confirmed fact?",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "A website says: “Our sensor is the most accurate.” Which kind of statement is it?",
+     "f": false
+    },
+    {
+     "p": "Company says: a **claim**, until an independent source confirms it or someone measures it.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "canvas",
+   "title": "The Innovation Canvas",
+   "left": [
+    {
+     "fig": "kalvo/canvas",
+     "f": false
+    },
+    {
+     "p": "Fill the seven boxes in order. Every claim needs **evidence**, or mark it “guess”.",
+     "f": false
+    },
+    {
+     "p": "One or two sentences in each box. A project does not have to be a company.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "“I think the user of our project is [who], and the biggest thing they need is [what].”",
+     "f": false
+    },
+    {
+     "p": "A changed answer at the end is a good sign: you learned something about your user.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "side",
+   "title": "The user’s side",
+   "left": [
+    {
+     "list": [
+      "Who might use it, and how serious is the problem?",
+      "What solution already exists?",
+      "What do your tests show, and what do you only guess?",
+      "Ask two classmates: “Would you use this? What would stop you?”",
+      "Their answers are opinions, not data. Write no names."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "impact",
+   "title": "Impact: four questions",
+   "left": [
+    {
+     "fig": "kalvo/impact",
+     "f": false
+    },
+    {
+     "p": "What does it do for the user? Who else is affected? What material and energy does it use? What happens to it at the end?",
+     "f": false
+    },
+    {
+     "p": "Write good and bad effects. Naming a **limitation** is a strength, not a weakness.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "cost",
+   "title": "What does the logger cost?",
+   "left": [
+    {
+     "p": "The cost of the parts: quantity times price, added up.",
+     "f": false
+    },
+    {
+     "p": "$$C=\\sum_i n_i\\,p_i$$",
+     "f": false
+    },
+    {
+     "p": "Example prices, one of each. What is $C$?",
+     "f": false
+    },
+    {
+     "p": "$C=21.00\\,\\text{EUR}$. Time and help are **resources** too.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "pitch",
+   "title": "Your 60-second pitch",
+   "left": [
+    {
+     "fig": "kalvo/five",
+     "f": false
+    },
+    {
+     "p": "In $60\\,\\text{s}$ you can say about $120$ words. Take one sentence from each canvas box.",
+     "f": false
+    },
+    {
+     "p": "Pitch in pairs. The listener gives one thing that was clear and one to improve.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "listener",
+   "title": "A critical listener",
+   "left": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    },
+    {
+     "p": "“Who needs this?” “How do you know it works?” “What does it cost?”",
+     "f": false
+    },
+    {
+     "p": "“We do not know yet, and this is how we find out” is better than an invented answer.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "$4$ parts at $2.50\\,\\text{EUR}$, $1$ at $6.00\\,\\text{EUR}$. Cost?",
+      "Why measurement, not opinion, as evidence?",
+      "“The most accurate”, says a company. Evidence?"
+     ],
+     "f": false
+    },
+    {
+     "p": "$16.00\\,\\text{EUR}$. It can be repeated. No: it is a company claim.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/receipt",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "list": [
+      "Who is your user, and what problem do you solve?",
+      "Your evidence and your guess, with a number and a unit.",
+      "The cost, the next step, and what you change after feedback."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

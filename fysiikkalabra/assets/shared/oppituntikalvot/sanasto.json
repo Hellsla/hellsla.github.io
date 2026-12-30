@@ -1054,5 +1054,13 @@
   "energy-budget": {"en": "energy budget", "fi": "energiabudjetti"},
   "reserve": {"en": "reserve", "fi": "reservi"},
   "adapter": {"en": "adapter", "fi": "sovitin"},
-  "failure-analysis": {"en": "failure analysis", "fi": "vika-analyysi"}
+  "failure-analysis": {"en": "failure analysis", "fi": "vika-analyysi"},
+  "spin-off": {"en": "spin-off", "fi": "sivusovellus", "match": "spin-offs?"},
+  "customer": {"en": "customer", "fi": "asiakas"},
+  "value-proposition": {"en": "value proposition", "fi": "arvolupaus"},
+  "impact": {"en": "impact", "fi": "vaikutus"},
+  "cost": {"en": "cost", "fi": "kustannus", "match": "costs?"},
+  "resource": {"en": "resource", "fi": "resurssi"},
+  "pitch-talk": {"en": "60-second pitch", "fi": "esittelypuhe", "match": "(?:60-second )?pitch"},
+  "limitation": {"en": "limitation", "fi": "rajoite"}
 }
