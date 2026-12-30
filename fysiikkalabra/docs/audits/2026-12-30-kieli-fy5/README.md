@@ -13,7 +13,7 @@ Sama luettelo koneluettavana: `loydokset.json`.
 
 ## Vaihe 2: tehdyt muutokset
 
-Luokan A 650 rivistä on tehty 628 ja jätetty tekemättä 22 (makuasia). Luokan B 32 riviä odottavat opettajan lupaa, eikä niitä ole muutettu. Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
+Luokan A 650 rivistä on tehty 627 ja jätetty tekemättä 23 (makuasia; niistä 15/16 on kuvan näkymätön tekstivastine, jonka muutos vaatisi kaksi täyttä katselmointia). Luokan B 32 riviä odottavat opettajan lupaa, eikä niitä ole muutettu. Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
 
 `lang/fi.json`: läpiluvussa ei löytynyt korjattavaa, joten `jaetut.json` on tyhjä.
 
@@ -35,6 +35,7 @@ Luokan A 650 rivistä on tehty 628 ja jätetty tekemättä 22 (makuasia). Luokan
 | fy5-12/12 | kulkenut "pidemmän matkan". | kulkenut ”pidemmän matkan”. |
 | fy5-14/10 | Kaiutin lähettää lyhyen naksahduksen, ja mittausohjelman tallentamista signaaleista luetaan, että naksahdus saapuu | Kaiutin lähettää lyhyen naksahduksen. Mittausohjelman tallentamista signaaleista nähdään, että naksahdus saapuu |
 | fy5-14/39 | riittää, että taajuus ja nopeus ovat oikeaa kymmenpotenssia. | riittää, että taajuuden ja nopeuden kymmenpotenssit ovat oikein. |
+| fy5-15/16 | Joka 20 desibelin välein intensiteetti on sata kertaa suurempi | Aina kun taso kasvaa 20 desibeliä, intensiteetti kasvaa satakertaiseksi |
 | fy5-15/49 | riittää, että teho ja ala ovat oikeaa kymmenpotenssia. | riittää, että tehon ja alan kymmenpotenssit ovat oikein. |
 | fy5-15/50 | tiivistää välin noin lukemiin | tiivistää välin suunnilleen lukemiin |
 | fy5-16/19 | Sisällä, ikkunat kiinni, taso on $41\,\text{dB}$. | Sisällä taso on $41\,\text{dB}$, kun ikkunat ovat kiinni. |

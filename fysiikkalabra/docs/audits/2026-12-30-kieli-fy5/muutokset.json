@@ -3234,13 +3234,6 @@
   "uusi": "Keskustelun intensiteetti (taso noin $60\\,\\text{dB}$) ei siis ole puolet kipukynnyksen intensiteetistä vaan miljoonasosa siitä."
  },
  {
-  "id": "fy5-15/16",
-  "tiedosto": "content/fi/FY5/fy5-15/lesson.md",
-  "kohta": "Desibeliasteikko",
-  "vanha": "Joka 20 desibelin välein intensiteetti on sata kertaa suurempi",
-  "uusi": "Aina kun taso kasvaa 20 desibeliä, intensiteetti kasvaa satakertaiseksi"
- },
- {
   "id": "fy5-15/17",
   "tiedosto": "content/fi/FY5/fy5-15/lesson.md",
   "kohta": "Intensiteetti tunnetusta tasosta",
