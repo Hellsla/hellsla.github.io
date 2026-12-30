@@ -347,6 +347,9 @@ html:not(.js) .slide [data-until]{visibility:hidden}
 /* translation: each English line gives its place to its Finnish one; a line without one stays */
 .js .slide.sb.tr .en:has(+.fi){display:none}
 .js .slide.sb.tr .fi{display:contents}
+/* a display formula with decimals: the point when presenting, the comma in the translation */
+.fi-m,.js .slide.sb.tr .en-m{display:none}
+.js .slide.sb.tr .fi-m{display:block}
 .js .slide.sb.tr .gloss{display:block}
 .js .slide.sb.tr.k-title h1 .fi{display:block;font-size:1em;opacity:1}
 /* the bar: the slide's terms, English bold over the page's highlighter stroke, Finnish plain beside it */

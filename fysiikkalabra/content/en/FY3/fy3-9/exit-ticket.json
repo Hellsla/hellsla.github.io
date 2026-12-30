@@ -2,5 +2,9 @@
   {
     "q": "A syringe contains $40\\,\\text{ml}$ of air at a pressure of $100\\,\\text{kPa}$. The plunger is pressed until the volume is $25\\,\\text{ml}$, and the temperature does not change. What is the pressure?",
     "a": "By Boyle's law $p_2 = p_1V_1/V_2 = 100\\,\\text{kPa} \\cdot 40\\,\\text{ml} / 25\\,\\text{ml} = 160\\,\\text{kPa}$."
+  },
+  {
+    "q": "Air is enclosed in a cylinder under a light, freely moving piston. At a temperature of $7\\,{}^\\circ\\text{C}$ the volume of the air is $2.00\\,\\textsf{l}$. What is the volume when the air has been heated to a temperature of $35\\,{}^\\circ\\text{C}$?",
+    "a": "The pressure stays constant, so $V_1 : T_1 = V_2 : T_2$ with kelvin temperatures: $V_2 = 2.00\\,\\textsf{l} \\cdot \\dfrac{308.15\\,\\text{K}}{280.15\\,\\text{K}} \\approx 2.20\\,\\textsf{l}$. The value $10\\,\\textsf{l}$ calculated with degrees Celsius is wrong, because the volume is proportional to the kelvin temperature."
   }
 ]

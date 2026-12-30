@@ -227,7 +227,7 @@
       ],
       "title": "Johtopäätös",
       "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä massan, ainemäärän ja hiukkasten lukumäärän yhteydestä.",
-      "model": "Kun massa oli sama, ainemäärä ja hiukkasten lukumäärä riippuivat aineesta: mitä kevyempiä aineen hiukkaset olivat, sitä enemmän niitä oli. Kun ainemäärä oli sama, hiukkasia oli yhtä monta, mutta massat erosivat moolimassan mukaan. Massa ja lukumäärä liittyvät toisiinsa moolimassan kautta. Lukemat ovat simulaation laskemia mallin arvoja.",
+      "model": "Kun massa oli sama, ainemäärä ja hiukkasten lukumäärä riippuivat aineesta: mitä kevyempiä aineen hiukkaset olivat, sitä enemmän niitä oli. Kun ainemäärä oli sama, hiukkasia oli yhtä monta, mutta mitä suurempi moolimassa oli, sitä suurempi oli massa. Massa ja lukumäärä liittyvät toisiinsa moolimassan kautta. Lukemat ovat simulaation laskemia mallin arvoja.",
       "criteria": [
         "Vertasin ainemäärää tai lukumäärää, kun massa pysyi samana.",
         "Vertasin massoja, kun ainemäärä pysyi samana.",
@@ -322,7 +322,7 @@
       "optional": true,
       "title": "Kotitutkimus: vesi ja sokeri",
       "prompt": "Punnitse talousvaa'alla desilitra vettä ja desilitra sokeria erillisissä astioissa. Vähennä astian massa. Mitään ei kuumenneta, sekoiteta eikä maisteta. Laske kummankin ainemäärä ja molekyylien lukumäärä (sokeri on sakkaroosia $\\ce{C12H22O11}$). Vertaa massojen suhdetta molekyylien lukumäärien suhteeseen ja selitä ero.",
-      "model": "Esimerkkiarvoilla vettä on $100\\,\\text{g}$ ja sokeria $85\\,\\text{g}$. Veden ainemäärä (massa jaettuna moolimassalla) on noin $5{,}55\\,\\text{mol}$ eli noin $3{,}3 \\cdot 10^{24}$ molekyyliä. Sokerin ainemäärä on noin $0{,}25\\,\\text{mol}$ eli noin $1{,}5 \\cdot 10^{23}$ molekyyliä. Massojen suhde on vain noin $1{,}2$, mutta molekyylien suhde noin $22$, koska sakkaroosimolekyyli on paljon raskaampi kuin vesimolekyyli. Sokerirakeiden väliin jää ilmaa, mutta punnittu massa on silti oikea.",
+      "model": "Esimerkkiarvoilla vettä on $100\\,\\text{g}$ ja sokeria $85\\,\\text{g}$. Veden ainemäärä (massa jaettuna moolimassalla) on noin $5{,}55\\,\\text{mol}$ eli noin $3{,}3 \\cdot 10^{24}$ molekyyliä. Sokerin ainemäärä on noin $0{,}25\\,\\text{mol}$ eli noin $1{,}5 \\cdot 10^{23}$ molekyyliä. Veden massa on vain noin $1{,}2$-kertainen sokerin massaan verrattuna, mutta vesimolekyylejä on noin $22$-kertainen määrä, koska sakkaroosimolekyyli on paljon raskaampi kuin vesimolekyyli. Sokerirakeiden väliin jää ilmaa, mutta punnittu massa on silti oikea.",
       "criteria": [
         "Laskin kummankin ainemäärän punnitsemistani massoista ja moolimassoista.",
         "Vertasin massojen ja molekyylien lukumäärien suhteita.",

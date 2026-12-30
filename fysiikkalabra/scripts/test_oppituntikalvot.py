@@ -207,6 +207,20 @@ CHOICES = r"""() => { const s = document.querySelector('.slide.cur'), c = s.quer
   return out; }"""
 
 
+# the translation's display formulas are Finnish: a decimal comma; presenting keeps the English point
+POINTS = r"""() => { const s = document.querySelector('.slide.cur'); if (!s.classList.contains('sb')) return [];
+  const seen = () => [...s.querySelectorAll('.math .katex-html')].filter(e => e.getClientRects().length).map(e => e.textContent);
+  const en = seen(); s.classList.add('tr'); const fi = seen(); s.classList.remove('tr'); const out = [];
+  if (fi.length !== en.length) out.push('formulas while translating: ' + fi.length + ' of ' + en.length);
+  fi.forEach((t, i) => { if (/\d\.\d/.test(t)) out.push('decimal point while translating: ' + t);
+    else if (/\d\.\d/.test(en[i] || '') && !/\d,\d/.test(t)) out.push('no decimal comma: ' + t); });
+  /* read from the TeX: a list "n = 1, 2, 3" has a space after its comma, a decimal comma has none (fy5-13) */
+  const tex = [...s.querySelectorAll('.math annotation')].filter(e => !e.closest('.fi-m')).map(e => e.textContent);
+  if (tex.length < en.length) out.push('no TeX source for ' + (en.length - tex.length) + ' formulas');
+  if (tex.some(t => /\d(\{,\}|,)\d/.test(t) && !/\d(\{,\}|,)\d{3}/.test(t))) out.push('decimal comma in English');
+  return out; }"""
+
+
 def bar_checks(pg, where):
     """Every step of the shown slide, from the first."""
     k = pg.evaluate("[...document.querySelectorAll('.slide')].findIndex(s => s.classList.contains('cur'))")
@@ -216,6 +230,8 @@ def bar_checks(pg, where):
         if pg.evaluate("!document.querySelector('.slide.cur .f:not(.on)')"): break
         pg.evaluate("kalvot.next()")
     check(f"{where}: the bar fits, is at most 15 % high and shows no term early", not bad, bad[:3])
+    points = pg.evaluate(POINTS)
+    check(f"{where}: the translation's display formulas have the decimal comma", not points, points[:3])
     said = pg.evaluate(CHOICES)
     check(f"{where}: the pictures' choices stand in Finnish in the bar while translating", not said, said[:3])
     pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(260)
@@ -259,6 +275,19 @@ def vocabulary_exceptions():
     check("vocabulary: the same words under two ids are doubled too", "twice" in str(built({"a": [["mass"], ["m2"]]}, {**table, "m2": {"en": "Mass", "fi": "massa"}})))
     check("vocabulary: six terms stop the build", "more than 5" in str(built({"a": [[k] for k in "abcdef"]}, {k: {"en": k, "fi": k} for k in "abcdef"})))
     check("vocabulary: a term before the step that says it stops the build", "before the step" in str(built({"a": [["m3"]]}, {"m3": {"en": "doubles", "fi": "x"}})))
+    # a list revealed row by row (122.2): a term names one row and shares its step, the others stay steps of their own
+    def listed(rows, **block):
+        d = deck(); d["slides"][0]["left"] = [{"list": [parit.pair("The area is equal.", "Pinta-ala."), parit.pair("The mass doubles.", "Massa.")], **block}]
+        try: sanasto.apply(d, {"slides": {"a": rows}}, table); return d["slides"][0]
+        except ValueError as e: return str(e)
+    got = listed([["mass", "left1.2"]])
+    html_ = "" if isinstance(got, str) else ok.block(got["left"][0], {})
+    check("vocabulary: a term shares the step of one row of a list, the other rows keep their own", not isinstance(got, str) and got["vocab"][0]["step"] == "t-left1.2"
+          and re.findall(r"<li([^>]*)>", html_) == [' class="f"', ' class="f" data-f="t-left1.2"'] and html_.count("key-term") == 1 and html_.index("key-term") > html_.index("t-left1.2"), got if isinstance(got, str) else html_)
+    check("vocabulary: a row the list does not have stops the build", "no block" in str(listed([["mass", "left1.3"]])))
+    check("vocabulary: a row of a block that is no list stops the build", "no block" in str(built({"a": [["mass", "left2.1"]]})))
+    check("vocabulary: a row of a list that shows at once stops the build", "shows at once" in str(listed([["mass", "left1.2"]], f=False)))
+    check("vocabulary: a term before the row that says it stops the build", "before the step" in str(listed([["mass"]])))
     d = deck(); d["slides"][0]["left"][1]["p"] = parit.Pair("A line without Finnish.", "")
     check("vocabulary: an English line without Finnish is found", untranslated(d, set()) == ["A line without Finnish."], untranslated(d, set()))
     d = deck(); d["slides"][0]["vocab"] = [1]
@@ -550,6 +579,15 @@ def sim_ready(pg):
     except Exception: return False
     pg.wait_for_timeout(700)
     return True
+
+
+# a closed menu shows its chosen words whole: they never run under its arrow (117.14, fy9-kaasut)
+MENUS = r"""() => [...document.querySelectorAll('select')].filter(s => s.clientWidth && s.selectedIndex >= 0).map(s => {
+  const c = getComputedStyle(s), x = document.createElement('canvas').getContext('2d'); x.font = c.fontWeight + ' ' + c.fontSize + ' ' + c.fontFamily;
+  const t = s.options[s.selectedIndex].text, over = x.measureText(t).width - (s.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight) - parseFloat(c.fontSize));
+  const u = s.nextElementSibling;          // words too long for the smallest type stand whole under the menu (simu.js)
+  if (u && u.className === 'chosen' && u.textContent === t && u.getClientRects().length && u.scrollWidth <= u.clientWidth + 1) return '';
+  return over > 1 ? t + ' cut by ' + Math.round(over) + ' px' : ''; }).filter(Boolean)"""
 
 
 # a label that runs past its picture's edge is cut off (a translated word is often longer)
@@ -959,6 +997,9 @@ def browser(paths, shots, template=True):
                         check(f"{lid} slide {k + 1}: the simulation loads", ready)
                         start = slides[k].get("start")
                         if ready and start: started(pg, f"{lid} slide {k + 1}", start)
+                        if ready:
+                            menus = pg.query_selector(".slide.cur iframe").content_frame().evaluate(MENUS)
+                            check(f"{lid} slide {k + 1}: the simulation's menus show their words whole", not menus, menus)
                     else:
                         m = pg.evaluate(MEASURE)
                         check(f"{lid} slide {k + 1}: nothing outside or clipped", not m["out"], m["out"])

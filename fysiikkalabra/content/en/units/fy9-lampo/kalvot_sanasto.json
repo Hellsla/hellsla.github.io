@@ -6,12 +6,12 @@
   "simulaatio": [["change-of-state"], ["temperature"]],
   "tasapaino": [["energy-conservation"], ["insulated-container"], ["heat", "left2"]],
   "siirtyminen": [["heat"], ["conduction"], ["convection"], ["thermal-radiation"]],
-  "tunnista": [],
+  "tunnista": [["melting"], ["insulated-container"], ["internal-energy"]],
   "virhe-sulaminen": [["melting"], ["temperature", "left2"], ["interaction", "left3"]],
   "virhe-keskiarvo": [["temperature"], ["insulated-container"]],
   "virhe-reika": [["thermal-expansion-lampolaajeneminen", "left2"]],
   "esim": [["efficiency"], ["vaporisation"]],
   "ratk": [["efficiency"], ["heat", "left1"], ["vaporisation", "left4"]],
   "hiki": [["evaporation"], ["vaporisation", "left2"]],
-  "kooste": []
+  "kooste": [["internal-energy", "left1.1"], ["melting", "left1.3"], ["insulated-container", "left1.4"]]
 }}

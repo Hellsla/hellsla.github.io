@@ -1,0 +1,345 @@
+{
+ "title": "The Editorial Room",
+ "page": "../transatlantic-lesson-15.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Fact-check** every number and claim",
+    "Edit the headline and the caption",
+    "Publish only with **permission**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How do we create a publication worth reading?",
+   "left": [
+    {
+     "fig": "kalvo/magazine",
+     "f": false
+    },
+    {
+     "p": "Your team works today as an editorial team on the article from Lesson 13.",
+     "f": false
+    },
+    {
+     "p": "What would you check first before a stranger reads it?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "path",
+   "title": "The editorial path",
+   "left": [
+    {
+     "fig": "kalvo/path",
+     "f": false
+    },
+    {
+     "p": "A text is **publication-ready** only when it passes all three checks.",
+     "f": false
+    },
+    {
+     "p": "Is it true? Is it clear? May we publish it?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "roles",
+   "title": "Who does which job?",
+   "left": [
+    {
+     "list": [
+      "Editor-in-chief: time and decisions.",
+      "Section editor: does the section answer its question?",
+      "Fact-checker: ticks the fact-check list.",
+      "Illustrator and copy editor: figures, credits, language."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/team",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "“The most likely mistake in our article is … .”",
+     "f": false
+    },
+    {
+     "p": "A number, a unit, a claim that is too strong or a missing credit? Check after the fact-check.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "trace",
+   "title": "Can every statement be traced?",
+   "left": [
+    {
+     "fig": "kalvo/trace",
+     "f": false
+    },
+    {
+     "p": "Your own number: compare with the test record. A calculated number: calculate again.",
+     "f": false
+    },
+    {
+     "p": "A fact from outside: open the source and read it. Not found? Find it or remove it.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "compare",
+   "title": "Compare with what?",
+   "left": [
+    {
+     "list": [
+      "“The wrapped cup was at $37.2\\,{}^\\circ\\text{C}$.”",
+      "“It cooled by $42\\,\\%$ less.”",
+      "“A Moon base must keep its heat in the long night.”"
+     ],
+     "f": false
+    },
+    {
+     "p": "The test record; a new calculation; an outside source.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/check3",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "recalc",
+   "title": "About 50 % less?",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "From $45.0\\,{}^\\circ\\text{C}$ the bare cup cooled to $31.5\\,{}^\\circ\\text{C}$ and the wrapped cup to $37.2\\,{}^\\circ\\text{C}$. A draft says “about $50\\,\\%$ less”. Right?",
+     "f": false
+    },
+    {
+     "p": "No: $13.5-7.8=5.7\\,\\text{K}$ and $5.7/13.5=0.42$, so about $42\\,\\%$ less.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "headline",
+   "title": "Which headline is better?",
+   "left": [
+    {
+     "fig": "kalvo/headlines",
+     "f": false
+    },
+    {
+     "p": "A headline is accurate, specific and short. Which one would you print?",
+     "f": false
+    },
+    {
+     "p": "B. “Best” is an opinion, and one try cannot show it.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "caption",
+   "title": "A caption has four parts",
+   "left": [
+    {
+     "list": [
+      "Number and title.",
+      "What it shows, with units.",
+      "What the reader must know.",
+      "Credit: who made it."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/caption",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "perms",
+   "title": "Permission checklist",
+   "left": [
+    {
+     "list": [
+      "First names or initials, as your school says. No faces.",
+      "Own pictures, or a credit line and a link.",
+      "Authors agree; guardians where the school needs them.",
+      "AI help: say it. No personal data into an AI tool."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/checklist",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "photo",
+   "title": "May this go in?",
+   "left": [
+    {
+     "fig": "kalvo/photo",
+     "f": false
+    },
+    {
+     "p": "A photo of three teammates with full names, and a picture from a web search without a credit. What changes?",
+     "f": false
+    },
+    {
+     "p": "Take out the faces and full names. Use your own picture of the object, or one with a credit and permission.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "feedback",
+   "title": "Feedback on a text",
+   "left": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    },
+    {
+     "p": "One good point and one point to improve, about the text, never about the person.",
+     "f": false
+    },
+    {
+     "p": "“I like … because … .” “It would be clearer if … .”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "pitch",
+   "title": "Draft your final pitch",
+   "left": [
+    {
+     "fig": "kalvo/eight",
+     "f": false
+    },
+    {
+     "p": "Write one or two sentences for each of the eight parts from your canvas, article and table. Add one visual with a credit.",
+     "f": false
+    },
+    {
+     "p": "Write a guess as a guess. No claim stronger than the evidence.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "words",
+   "title": "Too many words?",
+   "left": [
+    {
+     "fig": "kalvo/words",
+     "f": false
+    },
+    {
+     "p": "An exercise with made-up numbers: a draft of $540$ words for a pitch of $3\\,\\text{min}$, at about $120$ words a minute. How many words must go?",
+     "f": false
+    },
+    {
+     "p": "$360$ fit, so cut $180$, which is about $33\\,\\%$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "“The test proves wrapping always works.” Which check catches it?",
+      "Bars of $7.5$ and $10\\,\\text{K}$: how much smaller is the first, in K and per cent of the second?",
+      "Name two things that need a permission or a credit."
+     ],
+     "f": false
+    },
+    {
+     "p": "The claim check. $2.5\\,\\text{K}$, $25\\,\\%$. A face and a picture that is not yours.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars2",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

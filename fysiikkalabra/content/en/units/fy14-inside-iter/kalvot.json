@@ -1,0 +1,427 @@
+{
+ "title": "Inside ITER: the machine and fusion gain",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "The parts of the **tokamak**",
+    "**Fusion gain** $Q$",
+    "Gain is not electricity"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "More out than in?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why is it so hard to get more energy out of a fusion plasma than you put into it?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "A gas thinner than air is heated to about 150 million degrees, ten times hotter than the Sun's centre. The magnets a few metres away are at about −269 °C."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "The hottest surface",
+   "left": [
+    {
+     "p": "Which part of ITER must survive the largest heat flow on each square metre?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "The divertor, targets at the bottom.",
+       "right": true
+      },
+      {
+       "text": "The central solenoid."
+      },
+      {
+       "text": "The toroidal field coils."
+      }
+     ]
+    },
+    {
+     "p": "**A.** The **divertor**: about $10\\text{–}20\\,\\text{MW/m}^2$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "magnets",
+   "title": "Magnets",
+   "left": [
+    {
+     "p": "$18$ toroidal field coils: up to $11.8\\,\\text{T}$. Six poloidal field coils shape the plasma.",
+     "f": false
+    },
+    {
+     "p": "The **central solenoid** drives up to $15\\,\\text{MA}$ in the plasma.",
+     "f": "g1"
+    },
+    {
+     "p": "All **superconducting**, cooled with helium to about $4\\,\\text{K}$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cross",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "vessel",
+   "title": "Around the plasma",
+   "left": [
+    {
+     "p": "**Vacuum vessel**: double-walled steel, $19.4\\,\\text{m}$ wide; first barrier for tritium.",
+     "f": false
+    },
+    {
+     "p": "**Blanket**: $440$ modules take the heat and the neutrons.",
+     "f": "g1"
+    },
+    {
+     "p": "**Divertor**: $54$ tungsten cassettes catch heat and helium ash.",
+     "f": "g2"
+    },
+    {
+     "p": "**Cryostat**: a vacuum chamber about $30\\,\\text{m}$ tall that insulates the cold magnets.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false,
+     "credit": "Photo: Lauri Hellsten"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Heating: beams of fast neutral atoms and two kinds of radio waves, planned 50 MW. One vacuum-vessel sector is about as tall as a four-storey building."
+  },
+  {
+   "type": "pohdi",
+   "id": "neutron",
+   "title": "Who stays?",
+   "left": [
+    {
+     "p": "D–T fusion gives a helium nucleus $3.5\\,\\text{MeV}$ and a **neutron** $14.1\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "**Why can the magnetic field hold the helium nucleus but not the neutron?**",
+     "f": false
+    },
+    {
+     "p": "The neutron has no charge, so no magnetic force acts on it.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coil",
+     "f": false,
+     "credit": "Photo: Johannes Reimer, CC BY 4.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "The photograph shows a poloidal field coil being built at the ITER site."
+  },
+  {
+   "type": "teoria",
+   "id": "leaks",
+   "title": "The plasma leaks heat",
+   "left": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    },
+    {
+     "p": "The hotter it is, the faster it leaks. **Energy confinement time**: how long it keeps its energy when heating stops.",
+     "f": "g1"
+    },
+    {
+     "p": "A larger plasma loses heat more slowly: that is why ITER is so big.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "gain",
+   "title": "Fusion gain",
+   "left": [
+    {
+     "math": "Q = \\frac{P_\\text{fusion}}{P_\\text{heating}}",
+     "f": false
+    },
+    {
+     "p": "$Q = 1$: **scientific breakeven**.",
+     "f": "g1"
+    },
+    {
+     "p": "JET 1997: $16\\,\\text{MW}$ from $24\\,\\text{MW}$, $Q \\approx 0.67$.",
+     "f": "g2"
+    },
+    {
+     "p": "ITER's goal: $Q = 10$, $500\\,\\text{MW}$ from $50\\,\\text{MW}$: a **burning plasma**.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/power",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "No magnetic fusion experiment has reached Q = 1 yet with real D–T fuel. This Q is not the 17.6 MeV of one reaction: it is a ratio of two powers of the whole plasma."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Power to the grid?",
+   "left": [
+    {
+     "p": "ITER had turbines turning one third of $500\\,\\text{MW}$ of heat into electricity. **Net electricity?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Yes, about $450\\,\\text{MW}$."
+      },
+      {
+       "text": "Yes, about $170\\,\\text{MW}$."
+      },
+      {
+       "text": "No: the plant would use more.",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** The plant needs $110$ to $620\\,\\text{MW}$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/power",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "According to ITER the plant needs 110 MW at the least and up to 620 MW in peaks of 30 s. ITER has no turbines and produces no electricity."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "ITER's planned pulse",
+   "left": [
+    {
+     "p": "$P_\\text{heating} = 50\\,\\text{MW}$, $P_\\text{fusion} = 500\\,\\text{MW}$. **Find $Q$ and the power of the helium nuclei.**",
+     "f": false
+    },
+    {
+     "p": "Do they heat the plasma more than the external heating?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Each D–T reaction releases 17.6 MeV and the helium nucleus carries 3.5 MeV."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Ratios of powers and energies",
+   "left": [
+    {
+     "math": "Q = \\frac{500\\,\\text{MW}}{50\\,\\text{MW}} = 10",
+     "f": "g1"
+    },
+    {
+     "math": "P_\\alpha = \\frac{3.5\\,\\text{MeV}}{17.6\\,\\text{MeV}} \\cdot 500\\,\\text{MW} = 99.4\\,\\text{MW}",
+     "f": "g2"
+    },
+    {
+     "answer": "$Q = 10$ and $P_\\alpha \\approx 99\\,\\text{MW}$, about twice the external heating",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "The helium nucleus is about four times heavier than the neutron, so by conservation of momentum it gets about one fifth of the energy."
+  },
+  {
+   "type": "oivalla",
+   "id": "electricity",
+   "title": "Gain is not electricity",
+   "left": [
+    {
+     "p": "$Q$ describes the plasma only. ITER produces **no electricity**.",
+     "f": false
+    },
+    {
+     "p": "A power plant also needs long operation, its own tritium, resistance to neutrons and a price people pay.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/power",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "ITER is built to test the physics and the technology, not to show that fusion electricity is cheap."
+  },
+  {
+   "type": "sovella",
+   "id": "smaller",
+   "title": "A smaller design",
+   "left": [
+    {
+     "p": "A design study: $80\\,\\text{MW}$ heating, $240\\,\\text{MW}$ fusion. **Find $Q$ and the helium power.**",
+     "f": false
+    },
+    {
+     "math": "Q = \\frac{240\\,\\text{MW}}{80\\,\\text{MW}} = 3.0",
+     "f": "g1"
+    },
+    {
+     "math": "P_\\alpha = \\frac{3.5}{17.6} \\cdot 240\\,\\text{MW}",
+     "f": "g2"
+    },
+    {
+     "answer": "$P_\\alpha \\approx 48\\,\\text{MW}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "The share is taken of the fusion power, not of the heating."
+  },
+  {
+   "type": "teoria",
+   "id": "fuel",
+   "title": "The fuel cycle",
+   "left": [
+    {
+     "fig": "kalvo/loop",
+     "f": false
+    },
+    {
+     "p": "The unburnt fuel is reused. **Tritium** is rare: a power plant must **breed** it from lithium.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Tritium is radioactive (half-life 12.3 years, weak beta emitter). Neutrons activate the vessel and blanket, so robots change parts; a concrete bioshield surrounds the machine. The reaction stops by itself if anything fails. ITER has a French nuclear licence (2012)."
+  },
+  {
+   "type": "sovella",
+   "id": "plant",
+   "title": "A future power plant",
+   "left": [
+    {
+     "p": "$Q = 20$, $100\\,\\text{MW}$ heating. Heating systems are $40\\,\\%$ efficient, turbines turn one third into electricity. **Electricity to the grid?**",
+     "f": false
+    },
+    {
+     "math": "P_\\text{el} = \\frac{20 \\cdot 100\\,\\text{MW}}{3} \\approx 670\\,\\text{MW}",
+     "f": "g1"
+    },
+    {
+     "math": "P_\\text{draw} = \\frac{100\\,\\text{MW}}{0.40} = 250\\,\\text{MW}",
+     "f": "g2"
+    },
+    {
+     "answer": "About $420\\,\\text{MW}$ left, before cooling and pumps",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plant",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "p": "**Why is it so hard to get more out of a fusion plasma than you put in?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/cross",
+     "f": false
+    },
+    {
+     "p": "The plasma leaks heat, so it must be hot, dense and held long enough; large machines help.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

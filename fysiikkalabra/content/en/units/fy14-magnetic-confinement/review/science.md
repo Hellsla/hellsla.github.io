@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5b39c9be51b00485
+CONTENT-HASH: e8fb7d13dd5a5906
 
 ## Blocking
 None.
@@ -8,7 +8,8 @@ None.
 None.
 
 ## Checked
-Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
+Delta review, not a full review: one label in assets/sims/fy14/magnetic/sim.js (magnetic force arrow with the electric field on, F_B -> F_m, subscript upright).
 
-- r = mv/(2eB) = 5.08 cm; answer 5.08 with "cm" is right and is the unit the prompt asks for.
-- Built page: 5.08, 5.1 cm and 0.0508 m are accepted; 0.0508 without a unit gets its own feedback (metres).
+- The label sits on the arrow computed from q v x B, so it names the right force; the electric force keeps its own label F_E. No calculation, arrow or `simState` value changed.
+- Captures with the field on (1280 and 390 px): proton, B into the page, v down to the left: v x B points down to the right, as drawn; F_E points up along E. F_m is readable in both.
+- F_B is used nowhere else in the unit's texts or the simulation, so no old symbol remains. With the field off the single force is still F, as in unit.md.

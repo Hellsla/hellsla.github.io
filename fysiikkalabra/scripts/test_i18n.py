@@ -101,6 +101,17 @@ expect("a chapter reference's title is a name, not a formula of the text",
        check_i18n.formulas("$E = Pt$ (luku *Teho*)") == check_i18n.formulas("$E = Pt$ (chapter *Power: $P = \\Delta E/\\Delta t$*)")
        == check_i18n.formulas("$E = Pt$ (chapter Power: $P = \\Delta E/\\Delta t$)") == ["E=Pt"])
 
+# 121.9: an experiment's one-word column name or option in lower case is a text, not an id
+import translate_kit
+data = {"names": {"tila": "vertailu", "m": "massa"}, "values": {"aine": {"al": "alumiini", "he": "helium"}}, "id": "koe", "x": {"var": "massa"}}
+got = sorted(v for _, v in translate_kit.walk(data, translate_kit.TEXT_KEYS))
+expect("translate_kit hands the one-word names and values to the translator", got == ["alumiini", "helium", "massa", "vertailu"], got)
+def left(lang, b):
+    errs = []; check_i18n.S2 = lang == "fi-easy"; check_i18n.same_data(data, b, "d", errs); check_i18n.S2 = False; return errs
+en = {**data, "names": {"tila": "comparison", "m": "massa"}, "values": {"aine": {"al": "aluminium", "he": "helium"}}}
+expect("check_i18n.py rejects a one-word name left in Finnish", len(left("en", en)) == 1 and "massa" in left("en", en)[0], left("en", en))
+expect("an easy-Finnish version keeps its words", left("fi-easy", data) == [], left("fi-easy", data))
+
 # reviews: the translation has its own hash and its own reports; the Finnish lesson is untouched
 en_hash = run("reviews.py", "hash", LESSON)[1].strip()
 expect("the Finnish hash does not change when a translation is added", en_hash == fi_hash, en_hash)

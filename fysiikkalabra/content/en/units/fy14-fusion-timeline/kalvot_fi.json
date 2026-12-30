@@ -1,0 +1,259 @@
+{
+ "title": "Fuusion historia: vuorovaikutteinen aikajana",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Neljä **aikakautta**, 1895–nyt",
+    "Väitteet ja **tarkistukset**",
+    "Miksi kaikki kestää niin kauan"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Pitkä tie",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi tie ensimmäisestä ideasta fuusiovoimalaan on kestänyt yli sata vuotta?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "howto",
+   "title": "Aikajanan käyttö",
+   "left": [
+    {
+     "p": "Noin sata tapahtumaa. Avaa **kortti**: siinä on teksti, henkilöt ja lähteet.",
+     "f": false
+    },
+    {
+     "p": "Valitse **aikakausi** tai teema, tai **hae** sanaa, kuten *Geneva*.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "Tapahtumat on tarkistettu 1.11.2026. Aikajana on valikoima, ei täydellinen luettelo."
+  },
+  {
+   "type": "teoria",
+   "id": "themes",
+   "title": "Väri ja muoto",
+   "left": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    },
+    {
+     "p": "Jokaisella tapahtumalla on yksi **teema**, joka näkyy värinä **ja** muotona.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "eras",
+   "title": "Neljä aikakautta",
+   "left": [
+    {
+     "fig": "kalvo/eras",
+     "f": false
+    },
+    {
+     "p": "Moderni fysiikka, **salaisuus**, tokamak-kilpa, yhteistyö Genevestä ITERiin.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Mikä hallitsee salaisia vuosia?",
+   "left": [
+    {
+     "p": "**Mikä teema on yleisin vuosina 1938–1958?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Tieteelliset löydöt"
+      },
+      {
+       "text": "Koneet ja kokeet"
+      },
+      {
+       "text": "Politiikka ja yhteiskunta",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Politiikka: pommit, salaiset ohjelmat ja väärät väitteet. Yhteistyön vuosina hallitsevat koneet.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "secret",
+   "title": "Avoimesta tieteestä takaisin",
+   "left": [
+    {
+     "p": "**Vuoteen 1938** asti fuusio oli avointa tiedettä tähdistä.",
+     "f": false
+    },
+    {
+     "p": "**1958**: aineistot avattiin Genevessä.",
+     "f": "g1"
+    },
+    {
+     "p": "**Vuodesta 1985**: yhteistyö, joka johti ITERiin.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eras",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "Vuonna 1958 Yhdysvaltain, Britannian ja Neuvostoliiton fuusiotutkimuksen salaus purettiin."
+  },
+  {
+   "type": "tulkitse",
+   "id": "world",
+   "title": "Laajeneva maailma",
+   "left": [
+    {
+     "fig": "kalvo/world",
+     "f": false
+    },
+    {
+     "p": "**Miten tutkimus levisi?**",
+     "f": false
+    },
+    {
+     "p": "Muutamasta kilpailevasta suurvallasta maailmanlaajuiseksi verkostoksi: Kiina, Ranska, Saksa, Japani, Etelä-Korea, Britannia ja Yhdysvallat.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "1950-luvulla on mukana myös Argentiinan väärä väite ja Sveitsin konferenssi. Karttayksikössä on paljon enemmän laitoksia."
+  },
+  {
+   "type": "pohdi",
+   "id": "checks",
+   "title": "Väitteet ja tarkistukset",
+   "left": [
+    {
+     "p": "**Miksi T-3:n tulos hyväksyttiin vuonna 1969 mutta kylmäfuusio hylättiin vuonna 1989?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/claims",
+     "f": true
+    },
+    {
+     "p": "Muut pystyivät tarkistamaan ne. Brittiryhmä mittasi T-3:n ja vahvisti tuloksen; kylmäfuusiota muut eivät pystyneet toistamaan.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Huemul (1951), ZETA (1958) ja kylmäfuusio (1989) julkistettiin ennen kuin muut pystyivät tarkistamaan niitä. Vain ZETAn ryhmä perui väitteensä; Huemul paljastui tarkastuksessa."
+  },
+  {
+   "type": "tulkitse",
+   "id": "slow",
+   "title": "Hitaat askeleet",
+   "left": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    },
+    {
+     "p": "**Miksi edistys vei vuosikymmeniä eikä vuosia?**",
+     "f": false
+    },
+    {
+     "p": "Jokainen askel vaati suuremman ja kalliimman koneen. Vuodesta 1920 suunnitelman vuoteen 2039 on noin $120$ vuotta.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vuonna 1997 JET tuotti 16 MW fuusiotehoa, silti vähemmän kuin kuumennusteho. ITERin 2039 on suunnitelma (marraskuu 2026)."
+  },
+  {
+   "type": "teoria",
+   "id": "myth",
+   "title": "Onko historia suora viiva?",
+   "left": [
+    {
+     "p": "”Historia on suoraa edistymistä.” **Mikä kumoaa tämän?**",
+     "f": false
+    },
+    {
+     "p": "**Umpikujat** (Huemul, ZETA, kylmäfuusio), paluun tehneet ratkaisut (stellaraattori) ja pitkät tauot.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dead",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "notes": "Stellaraattori jätettiin syrjään vuoden 1969 jälkeen ja heräsi henkiin Wendelstein 7-X:ssä."
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "Päivämäärä tulevaisuudessa",
+   "left": [
+    {
+     "p": "”ITER aloittaa deuterium–tritiumkäytön vuonna 2039.” **Tulos vai suunnitelma?**",
+     "f": false
+    },
+    {
+     "p": "ITER-järjestön **suunnitelma**. Vuoden 2026 jälkeiset ITER-päivämäärät ovat suunnitelmia, eivät tuloksia.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  }
+ ]
+}

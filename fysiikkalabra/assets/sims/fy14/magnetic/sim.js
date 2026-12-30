@@ -184,7 +184,7 @@ new p5((p) => {
       : [[__('c_r', { r: si(s.r, 'm') })]];
     panelBottom(br, W - 18, 'r', fh);
     tag('$\\overline{v}$', cur.x + ux * Lv, cur.y + uy * Lv, BLUE, fh);
-    tag(s.Eon ? '$\\overline{F}_{B}$' : '$\\overline{F}$', cur.x + gx2 * Lf, cur.y + gy2 * Lf, RED, fh);
+    tag(s.Eon ? '$\\overline{F}_{\\text{m}}$' : '$\\overline{F}$', cur.x + gx2 * Lf, cur.y + gy2 * Lf, RED, fh);
     if (s.Eon) tag('$\\overline{F}_{E}$', cur.x, cur.y - Math.sign(s.q) * Le, RED, fh);
     if (!s.Eon) tag('$r$', (cx + cur.x) / 2, (cy + cur.y) / 2, MUTED, fh);
     return { x: (cur.x - CX) / k, y: (CY - cur.y) / k };
