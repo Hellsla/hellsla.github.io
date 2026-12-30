@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ed95c2c36aaa3658
+CONTENT-HASH: aa983941bce99e75
 
 ## Blocking
 
@@ -8,7 +8,4 @@ CONTENT-HASH: ed95c2c36aaa3658
 
 ## Checked
 - Delta since the last PASS only.
-- check-3 now asks about cesium: a new element, same skill, clear model answer.
-- The theory sentence now points to Koe 4's observations, not a video.
-- Koe 3 safety wording (teacher-approved) is clear.
-- Hero figure: the zoom lines still lead from the framed cell to the shell model.
+- Koe 4 potassium row reads more naturally and keeps the same observation.
