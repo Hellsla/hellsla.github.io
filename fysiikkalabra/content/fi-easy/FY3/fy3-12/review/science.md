@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7cf5e67e00f72277
+CONTENT-HASH: 87b072376cd2e6ae
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Kriteerien aikamuoto ja otsikko; väitteet tasapainosta ja kasvihuoneilmiöstä oikein.
+Kierros 6: energiatasapainon virkkeet. Säteilytasapaino (1361 W/m², heijastus 30 %) antaa −18,6 °C, joten "noin −18 °C" pätee mallin arvona; efektiivinen säteilylämpötila nimetään oikein, ja mitattu +15 °C erotetaan mallista. Sama kuin suomeksi ja tehtävissä.

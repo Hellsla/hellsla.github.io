@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 902293e1bb7da33b
+CONTENT-HASH: 5691c6bb029dd964
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Kierros 2: siirto-ratkaisun viimeinen virke koskee nyt vain tehtävän 0,15 kg:n massaa (64,9 s), ja pr-teho-kysymyksen oikea vaihtoehto on yhä kaksinkertainen teho. Kierros 1: muuttuneet rivit, exit-ticket, kalvot ja lista 16.10–16.29, luvut laskettu.
+Kierros 6, kolme kohtaa. Kylmälaukun mallivastaus: raoista tuleva lämpö on todellinen lisä seinän läpi johtuvaan tehoon, ja kriteeri mallin arvoista sopii. Check-3:n kriteeri: 67,0 kJ / (67,0 + 452) kJ = 12,9 % ≈ 13 %, ja "nykyisestä" tarkoittaa lämmitystä ja höyrystymistä yhdessä; mallivastauksen 67 ja 452 kJ täsmäävät. Ydinajatus: jään sulaminen kylmälaukussa vastaa luvun energiakirjanpitoa.

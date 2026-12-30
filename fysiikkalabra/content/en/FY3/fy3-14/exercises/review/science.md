@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8eee7d0c3e253de2
+CONTENT-HASH: c9881ff0f30374f4
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-L1-04, L2-02 (68 g), L2-04 (333 kJ/kg), L3-04 (335 kJ/kg) ja L3-05 (29,2 °C) laskettu; merkitsevien numeroiden perustelut pätevät.
+Round 6: L2-03, reasonableness: 142 000 J / 800 W = 177.5 s, about three minutes; 800 W is the heater power given in the task, so the comparison now rests on the task. Same as the Finnish.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7e03c755f52d94f3
+CONTENT-HASH: e6ff50f3a2f76433
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta, kierros 2: pred-3 ja check-c2: tuhatkertainen pohjan ala; siirto: 13 600/1000 = 13,6 veteen verrattuna.
+Kierros 6: tiivistelmän kohta paineen suunnasta: ehto "levossa olevassa nesteessä" ja "yhtä suurena" ovat mukana, samoin kuin teoriassa (lesson.md:48) ja palautteessa (inquiry.json:411).

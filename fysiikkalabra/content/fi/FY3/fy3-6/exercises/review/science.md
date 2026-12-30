@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 88958d571b06bbcb
+CONTENT-HASH: 231716df527761a3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Kierros 2: rivien 2–4 palautteet kuvaavat yhä oikean virhekäsityksen, ja vain "Laskussa ei ole virhettä" on oikein (−243 kJ); ammeen 150 l ja 1 kg litraa kohti ennallaan.
+Kierros 6: L2-05 a: pisteiden piirtäminen ja suoran sovitus. Pienimmän neliösumman suora kuudesta pisteestä: 0,04724 K/s ja 20,01 °C, joten se kulkee likimain annettujen pisteiden kautta. c = 100/(0,50 · 0,04733) = 4225 ≈ 4200 J/(kg·K). Ratkaisun kuvaajan lukeminen, kohdat b ja c sekä vastaus vastaavat uutta ohjetta.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 65b951811baf8895
+CONTENT-HASH: 9e4214dd99929ba3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ennusteen 3 palaute ja siirtotehtävän tiheysvertailu.
+Yhteenvedon painevoimakohta (lesson.md): levossa olevan nesteen paine joka suuntaan yhtä suurena; sama kuin teoriatekstissä, selvä ja termit oikein.

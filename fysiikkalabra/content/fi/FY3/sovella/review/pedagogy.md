@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 91087e559378bc02
+CONTENT-HASH: 1dc8088aed55b151
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Sukellustehtävän c-kohdan muuttunut vertailulause; selvä.
+Aurinkokeräintehtävän aineistoteksti (tasks.json): intensiteetti ja keräimen suunta sanotaan erikseen; c-kohdan kriteeri ja mallivastaus (800 W/m² · 0,50 m²) vastaavat sitä.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bb909b7545cd3edb
+CONTENT-HASH: f1452c459ae0d7c5
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Muuttuneet rivit: hiekka 5,2-kertainen, rauta 9,3-kertainen, kylmää vettä kolminkertainen määrä ja 35 °C, kriteerien aikamuoto.
+Kierros 6: kokeen 2 ohje: esimerkkimassat antavat 40,0, 55,0 ja 63,1 °C, ja keskiarvo 55 °C saadaan massalla 0,50 kg. "Ainakin kahdella massalla" vastaa asetusta min = 2.

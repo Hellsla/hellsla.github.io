@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 479bcb2e263d79bf
+CONTENT-HASH: 6ffcc4b2353f77ae
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Tasetarkistus, metallien johtumisvirke ja esimerkin tulosvirke.
+Kasvihuoneilmiön teoriakappale (lesson.md): yksinkertaisen mallin lämpötila ja mitattu keskilämpötila ovat selvästi vastakkain; sama luku ja termi kuin kysymyksessä ja yhteenvedossa.

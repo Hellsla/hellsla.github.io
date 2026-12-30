@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8a3ffcadf2ff84df
+CONTENT-HASH: d3fd49f1c97c15b7
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-Muuttuneet rivit r119, r144 ja "Lukemavirheen takia"; ulkoasu suomen kuvakaappauksesta.
+- Delta (kierros6): Vastaus-rivi: vertailukohtana vain lasku 5,8 K; verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 2-kerta-fi-easy-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

@@ -188,7 +188,7 @@ Many people think that the pressure at the bottom depends on how much water the 
 ## Summary
 - Pressure is force per unit area: $p = F/A$. The unit is the pascal, $1\,\text{Pa} = 1\,\text{N/m}^2$, and $1\,\text{kPa} = 1000\,\text{Pa}$.
 - In a liquid the pressure grows with depth: $p = p_0 + \rho g h$. The term $\rho g h$ is the hydrostatic pressure, and it depends on the depth, the density and the acceleration of free fall, not on the shape of the container.
-- The force caused by pressure is perpendicular to the surface and acts in every direction in a liquid.
+- The force caused by pressure is perpendicular to the surface. In a liquid at rest the pressure acts equally in every direction.
 - Atmospheric pressure at sea level is about $101\,\text{kPa}$. In water the pressure grows by about one atmosphere for every ten metres.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: a diver deep in a lake. The water gets darker with depth, air bubbles rise to the surface, and the diver wears a depth and pressure gauge on the wrist." style="max-width:100%;font-size:24px">

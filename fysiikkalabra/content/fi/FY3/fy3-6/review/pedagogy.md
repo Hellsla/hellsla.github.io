@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5b0486fba12d7ecc
+CONTENT-HASH: 796aa415bd7a96d0
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Pysähdyskysymyksen uusi alkuvirke; ehdot (sama massa ja energia) ovat selvät.
+Ennusteen 2 testauksen johdanto (inquiry.json): massat annetaan kokeiltaviksi esimerkkeinä omassa virkkeessään; muuttujien hallinta ja kysymys ennallaan.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1670091cb9f07c0f
+CONTENT-HASH: b9a0668a09dc1368
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Neljä tilannetekstiä (veden pinnalla).
+Syvyysvariantin kolme tilannetekstiä kolmella kielellä (järvi, meri, säiliö): mittari on nimetty (sukeltajan, glyseroliin upotettu), joten kysymys mittarin syvyydestä on yksiselitteinen; ratkaisu ja virhepalautteet vastaavat sitä.

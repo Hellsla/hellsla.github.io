@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 333d0a28918faef7
+CONTENT-HASH: 5a3c6d0ebc7826ec
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] solutions.md fy3-6-L2-06, Reading the table — "ΔT_A = 38.1 °C − 20.0 °C that is 18.1 K" (and ΔT_B) reads as a broken sentence — write "…, that is, 18.1 K" with both commas.
-- [Minor] solutions.md fy3-6-L3-04, part b) — "heats almost entirely the water" is unidiomatic — "goes almost entirely into heating the water".
+- [Minor] content/en/FY3/fy3-6/exercises/solutions.md:175 Reading the table — "$\Delta T_\text{A} = …$ that is $18.1\,\text{K}$" (and B) reads as a broken sentence — "…, that is, $18.1\,\text{K}$".
+- [Minor] content/en/FY3/fy3-6/exercises/solutions.md:289 — "heats almost entirely the water" — "goes almost entirely into heating the water".
 
 ## Checked
-- Delta: the changed tasks and solutions L2-05, L2-06, L3-04 (task and solution), L1-10.
-- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L2-06 also at 1280 px.
-- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
-- Hash run at start and end, unchanged.
+- Delta (kierros6): tehtävän a-kohta (pisteet (t,T)-koordinaatistoon, suoran sovitus); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 4-task-en-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -194,7 +194,7 @@ Kolmas virhe on unohtaa ilmanpaine. Pelkkä $\rho g h$ antaa vain ylipaineen. Ko
 ## Tiivistelmä
 - Paine on voima pinta-alaa kohti: $p = F/A$. Yksikkö on pascal, $1\,\text{Pa} = 1\,\text{N/m}^2$, ja $1\,\text{kPa} = 1000\,\text{Pa}$.
 - Nesteessä paine kasvaa syvyyden mukana: $p = p_0 + \rho g h$. Termi $\rho g h$ on hydrostaattinen paine. Se riippuu syvyydestä, tiheydestä ja putoamiskiihtyvyydestä, ei astian muodosta.
-- Paineen aiheuttama voima on kohtisuorassa pintaa vastaan. Nesteessä paine vaikuttaa joka suuntaan.
+- Paineen aiheuttama voima on kohtisuorassa pintaa vastaan. Levossa olevassa nesteessä paine vaikuttaa joka suuntaan yhtä suurena.
 - Ilmanpaine on merenpinnan tasolla noin $101\,\text{kPa}$. Vedessä paine kasvaa noin yhden ilmanpaineen verran jokaista kymmentä metriä kohti.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: sukeltaja on syvällä järvessä. Vesi tummuu syvemmälle mentäessä. Ilmakuplat nousevat pintaan. Sukeltajan ranteessa on syvyys- ja painemittari." style="max-width:100%;font-size:24px">

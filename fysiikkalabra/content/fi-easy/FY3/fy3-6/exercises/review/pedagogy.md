@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ecf658d5090af55b
+CONTENT-HASH: baf71b71d4c74294
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Järkevyyslauseen viittaus on nyt selvä.
+L2-05 a: ohje piirtää mittauspisteet (t,T)-koordinaatistoon ja sovittaa suora on selvempi toimintaohje; taulukko, annetut suoran pisteet ja mallivastaus (kuvaajan lukeminen, kulmakerroin) vastaavat sitä.
