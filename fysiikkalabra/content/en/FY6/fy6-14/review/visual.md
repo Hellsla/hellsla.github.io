@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 99b13cc311a54af6
+CONTENT-HASH: e7c328d1c450f97e
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: worked-example question and answer in lesson; the slightly longer slide question (not rendered). No captures; judged from diff and text. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the inquiry feedback: power at which radiant energy is converted into electrical energy. The rest stands on the previous PASS.

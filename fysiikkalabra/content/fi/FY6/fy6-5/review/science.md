@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4a1be5f0f3319f18
+CONTENT-HASH: a92ebdfec847aabd
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: read all 7 changed rows of this item in their context, and the common term changes. Science: potential drops equal the rise in the source; bird: 0,12 Ω/km · 0,040 m = 4,8 · 10⁻⁶ Ω, 1,92 mV, and the mistake 192 is a hundred times it, so "sadasosa" is right; voltage ratio 20 Ω : 10 Ω = 2.
-- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.
+- Batch delta review of the FY6 language pass, second round: rows 6, 17-20, 23, criteria 8.0-8.4 and 17.0-17.3: potentials U, U - U1 and 0 at A, B/C, D/E/F; drops 3.0 V + 6.0 V = 9.0 V; the high-voltage warning (arc without contact) unchanged in meaning.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The rest stands on the previous PASS and was not read again.

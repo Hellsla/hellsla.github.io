@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bdba80fa13fc14e3
+CONTENT-HASH: 277ee3a888d3bcdb
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- [Minor] lesson.md, fy6-15/2 — comma missing where the subordinate clause ends: "niin, että jalat pysyvät vierekkäin, tai tasajalkaa hyppien" (teacher-approved words unchanged).
 
 ## Checked
-- batch delta review: fig-1..8-390, fig-11..13-390, fig-row-1280, own 390 px capture of the changed reasonableness check.
+Batch delta review of the FY6 language pass: the step-voltage and shoe safety sentences in lesson and inquiry. The rest stands on the previous PASS.

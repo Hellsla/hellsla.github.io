@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6857989d06290d01
+CONTENT-HASH: 8c927d3cd16787d3
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: read all 13 changed rows of this item in their context, and the common term changes. Science: recomputed the ratio 0,08 V : 0,02685 V = 2,98; question, answer form and solution agree; ammeter across the battery causes the short circuit; about 2 % of the battery voltage across the meter; ten-fold last-digit step.
-- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.
+- Batch delta review of the FY6 language pass, second round: rows 14, 22, 31-33, 35, 37, 39: on OL the current is cut first, then the lead and the selector are moved to the larger range, in agreement with the correct option; the voltmeter in series shows 9.0 V.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The rest stands on the previous PASS and was not read again.

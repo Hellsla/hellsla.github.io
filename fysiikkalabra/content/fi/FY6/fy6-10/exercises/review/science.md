@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e3aed2b91e37aad3
+CONTENT-HASH: fbee998d74477d50
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, second round: read all 12 changed rows of this item in their context. Exponent one too large gives 8,2·10⁻¹⁰ N; 6,4 nC is 4,0·10¹⁰ electrons; 1 µC = 1000 nC; the third charge lies between the two (8,0 cm); the wool's charge is positive and equal in size to the rod's.
-- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.
+- Batch delta review of the FY6 language pass, second round: Part A row 20: the feedback asks to recompute the force, which is the asked quantity.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The other rows of this item were judged in the first round of the batch; the rest stands on the previous PASS and was not read again.

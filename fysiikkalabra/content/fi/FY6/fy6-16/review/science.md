@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7d1a6cef9cb3adf5
+CONTENT-HASH: a48db515b930dbb4
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 19 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
-- 64 kWh against 60 kWh for the sauna stove; 37,7 : 25 = 1,5; about 12 h and 4 h for 40 kWh; threefold rate in 3UI; Joule heating wording; exactly one correct option remains.
+- Batch delta review of the FY6 language pass, second round: rows 2, 3, 22, 23, 38, 40-42, criteria 6.0-6.3 and 15.0-15.3: the mistake value 95.8 A is the total power on one 230 V phase; 230 V · 16 A = 3.7 kW, three phases 11 kW; 40 kWh at 10 kW = 4 h; own circuit and fuse size by cross-section are right.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.

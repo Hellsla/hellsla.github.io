@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: feb564b419557596
+CONTENT-HASH: db5a3be7b057ad2a
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: read every changed task, choice, feedback and solution line in context; task, solution and feedback still agree, no answer disclosed. No captures opened; unchanged tasks stand on the previous PASS.
+Batch delta review of the FY6 language pass: changed lines read in context (kapasitanssin ja energian palautteet, ratkaisujen suhteet); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

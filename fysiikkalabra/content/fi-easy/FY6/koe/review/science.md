@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 62392b9630b8f500
+CONTENT-HASH: f487ac88b49fbcf3
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: the one changed task text (k7 e) read with its criteria. "Kuinka suurella teholla energiaa muuttuu sisäenergiaksi" is right for both the cable and the battery pack: 391 A, 610 W and 76 W. No number changed.
+- Batch delta review of the FY6 language pass, second round: both changed sentences of the battery-pack task: the power RI^2 is the rate at which electrical energy becomes internal energy; same meaning as the Finnish source.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.

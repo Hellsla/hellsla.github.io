@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bdba80fa13fc14e3
+CONTENT-HASH: 277ee3a888d3bcdb
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the estimate 22,5 A with an equals sign is correct and still supports the comparison with 19,6 A.
+Batch delta review of the FY6 language pass: changed lines read in context (askeljännitteen ja kenkien virkkeet); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

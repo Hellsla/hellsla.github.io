@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: feb564b419557596
+CONTENT-HASH: db5a3be7b057ad2a
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 17 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
-- 5,6 : 2,1 = 2,67; 60 : 14 = 4,3; (60/14)² : 2,67 = 6,9; flash energy 3,3–6,0 J against 1 J per apple lifted 1 m; charge at constant Q and U = Q : C; mean power of the pulse; polyethylene 2,3-fold.
+- Batch delta review of the FY6 language pass, second round: rows 5, 20, 37-39, 43, 44, 46, 48: U = It/C is proportional to time; energy proportional to U^2; the dielectric multiplies C by the relative permittivity; 0.5 · 15 uF · (7.0 V)^2 = 367.5 uJ; the reason not to touch the capacitor is answered in the solution.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.

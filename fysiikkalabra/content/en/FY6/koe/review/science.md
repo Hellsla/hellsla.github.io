@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 18cd656e4ba79607
+CONTENT-HASH: 675102e4a916e156
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: the one changed task text (k7 e) read with its criteria. Power is given first, then the current from the nominal voltage and the two powers at which energy is converted: 391 A, 610 W and 76 W, as in the criteria. No number changed.
+- Batch delta review of the FY6 language pass, second round: both changed sentences of the battery-pack task: the power RI^2 is the rate at which electrical energy becomes internal energy; same meaning as the Finnish source.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.

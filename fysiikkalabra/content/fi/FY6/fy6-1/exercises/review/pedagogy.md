@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2f4e5ce680d38483
+CONTENT-HASH: 0cc39083dfad7dc1
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-Full review: all 23 tasks, feedback and solutions; changed wording clear and task and solution agree.
-Levels fit, none repeats the example, solutions are followable. Figure captures were not available.
+Batch delta review of the FY6 language pass: changed lines read in context (lamppu napa/kanta, oikosulun selitys, tehtävätekstit ja palautteet); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

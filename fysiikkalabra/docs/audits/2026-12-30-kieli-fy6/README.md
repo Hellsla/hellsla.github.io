@@ -45,7 +45,7 @@ Teksti on luettu lähteestä. Sivuja ei ole avattu selaimessa, joten ehdotusten 
 - Rivi fy6-13/20 tehtiin ilman kaavaa ($7{,}0\,\text{V}$), jotta kaavat ovat samat kuin käännöksissä.
 - Ei tehty, koska ”ideaalinen” jää termiksi: 10. Vastaavasti ”ihanteellinen” on vaihdettu muotoon ”ideaalinen”.
 - Siirtyvät ruudunlukijan tekstit: fy6-3/27, fy6-5/26, fy6-5/27, fy6-7/47, fy6-8/21, fy6-15/44 ja luvun 12 kuvan ”kentänvoimakkuus” ja ”volteissa”. Näkyvä kuva ei muutu, mutta muutos vaatisi täyden katselmoinnin.
-- Kuvaehdotus, ei tehty: fy6-16:n kalvo ”Yksi vaihe vai kolme?”, ”1,7 kertaa nopeammin” -> ”nopeus on 1,7-kertainen” ja ”3 kertaa nopeammin” -> ”nopeus on 3-kertainen”: `kuvat/fy6-16-latausnopeus-ennen.png` ja `-jalkeen.png`.
+- Kuvateksti (valtuutus B 910): fy6-16:n kalvo ”Yksi vaihe vai kolme?”, ”1,7 kertaa nopeammin” -> ”nopeus on 1,7-kertainen” ja ”3 kertaa nopeammin” -> ”nopeus on 3-kertainen”: `kuvat/fy6-16-latausnopeus-ennen.png` ja `-jalkeen.png`.
 - Jaettu tiedosto `lang/fi.json`: 1 kohta (fy6-4/22), tiedostossa `jaetut.json`.
 - Kuvien tekstit ennen ja jälkeen: `kuvat/`.
 - Sarake ”Tila” taulukoissa kertoo jokaisen kohdan tilan.

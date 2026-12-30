@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 600f805af57875bb
+CONTENT-HASH: 6bd4b79b7296c949
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 13 changed rows and the term changes read in context. The line meets the vertical axis at I = 0, where U = E; the smallest current was measured first; the voltage in kilovolts gives a field a thousandth of the right one; three lamps give 12,0 V : 2,8 Ω = 4,3 A, over 3,15 A and 4,0 A, and the criteria answer the reworded question. No answer or number changed.
+- Batch delta review of the FY6 language pass, second round: rows 10, 11, 13, 16-21: 0.5 · 330e-6 F · (300 V)^2 = 14.85 J, which lifts 1.0 kg by 1.5 m; 0.0264 C : 1.0 ms = 26 A; the voltage of the capacitor, not of the battery, is the danger, and the stored energy is removed before touching.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.

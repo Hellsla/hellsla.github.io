@@ -160,7 +160,7 @@ missä $I$ on kehon läpi kulkeva virta ($\text{A}$), $U$ kosketusjännite eli j
 
 Kehon resistanssi ei ole vakio. Suurin osa siitä on ihossa, ja se riippuu ihon kosteudesta, kosketuspinnan koosta, virran reitistä ja jännitteestä. Kuivalla iholla ja eristävillä kengillä virtatien resistanssi voi olla satoja kilo-ohmeja. Märkä tai hikinen iho, suuri kosketuspinta ja paljaat jalat märällä lattialla pienentävät sen noin kilo-ohmiin. Silloin $230\,\text{V}$:n kosketusjännite antaa virran $230\,\text{V} : 1\,\text{k}\Omega \approx 230\,\text{mA}$. Kehon sisäosien resistanssi on vain satojen ohmien luokkaa.
 
-Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla mihinkään maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen. Muuten virta kulkee kenkien ohi. Kenkiä ei saa pitää sähköiskulta suojaavana varusteena.
+Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla mihinkään maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen. Jos hän koskee, virta kulkee kenkien ohi. Kenkiä ei saa pitää sähköiskulta suojaavana varusteena.
 
 | $I$ (noin) | vaikutus |
 | --- | --- |

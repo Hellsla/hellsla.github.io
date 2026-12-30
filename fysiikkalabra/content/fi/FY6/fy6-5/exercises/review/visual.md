@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a77c25f837817d91
+CONTENT-HASH: 3b8b02d85992b362
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the potential divider feedback and solutions. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

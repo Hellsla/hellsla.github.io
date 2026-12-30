@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 99b13cc311a54af6
+CONTENT-HASH: e7c328d1c450f97e
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: energy is converted, not power; three rows ask at what power, and the answer is the power of the resistor: 4.0 V · 0.020 A = 0.080 W, right. Shorter curve labels (silicon, red, blue) name the same curves; the slide note that U_oc and I_sc do not occur together is right.
+- Batch delta review of the FY6 language pass, second round: the changed feedback on the solar cell: UI is the rate at which radiant energy becomes electrical energy, same meaning as the Finnish source.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 896bf75568509f04
+CONTENT-HASH: b558603d3b7f1b50
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-6/+26, +28: "teho $P$ watteina, jolla" separates the relative clause from "teho". Suggest "teho $P$, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi, watteina".
+None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the changed feedback, task texts and solutions in context; values and keys unchanged. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: changed lines read in context (ratkaisun tehon ilmaus ja järkevyystarkastelu (+26, fy6-6/47)); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

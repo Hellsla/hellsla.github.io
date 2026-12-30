@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f740dec34e9c48d5
+CONTENT-HASH: e99a4f8a96254fda
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: fig-1..8-390, fig-11..13-390, fig-row-1280, own 390 px capture of the changed reasonableness check.
+Batch delta review of the FY6 language pass: the step-voltage and shoe safety sentences in lesson, inquiry and slides. The rest stands on the previous PASS.

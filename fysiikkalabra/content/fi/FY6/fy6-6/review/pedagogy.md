@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a44d6fcb282f9a0d
+CONTENT-HASH: a0bee2e4188df15b
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the reworded power sentences, simulation instruction, criteria, slide title and lesson sentences; clear and consistent with the solutions. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: changed lines read in context (johdon tehon ratkaisu inquiry.jsonissa); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

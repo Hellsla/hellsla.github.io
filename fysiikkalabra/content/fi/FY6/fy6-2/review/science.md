@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a686c0f210b39cb5
+CONTENT-HASH: 020df1993d3b3145
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: read all 8 changed rows of this item in their context, and the common term changes. Science: the range change (n·r falls to a tenth when the range does), the meter's own resistances (same values, now beside their ranges), resolution as the smallest step of the reading.
-- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.
+- Batch delta review of the FY6 language pass, second round: rows 10, 23, 25-30: the warning that an ammeter is not connected between the terminals of a source is right; 1.500 V on the 2 V range and the 0.02 A on 10 A argument (three last-digit steps = 0.03 A) hold.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The rest stands on the previous PASS and was not read again.

@@ -343,7 +343,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-9/30 | Laturin, johtojen ja akun resistanssit ovat yhteensä $R_\text{kok}$, ja ne ja akun lähdejännite pysyvät vakioina. | Laturin, johtojen ja akun resistanssit ovat yhteensä $R_\text{kok}$. Resistanssit ja akun lähdejännite pysyvät vakioina. | ”ja ne ja” kömpelö |
 | fy6-9/28 (×2) | koska laturi ajaa virran akun läpi purkautumiselle vastakkaiseen suuntaan. | koska laturi ajaa virran akun läpi päinvastaiseen suuntaan kuin purkautuessa. | ”purkautumiselle vastakkaiseen” kömpelö |
 | fy6-9/10 | Tämä on koko virtatien resistanssi. Mikä osa siitä kuuluu muille osille? | Tämä on koko silmukan resistanssi. Mikä osa siitä on laturin ja johdon resistanssia? | ”osa kuuluu osille”; termi virtatie |
-| fy6-9/12 | Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen. | Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske se uudelleen. | vajaa sanonta |
+| fy6-9/12 | Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen. | Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske energia uudelleen. | vajaa sanonta |
 | fy6-9/27 (×2) | Akun merkintä on varaus muussa yksikössä. | Akkuun merkitty kapasiteetti on varaus, mutta eri yksikössä. | ”muussa yksikössä” kömpelö |
 
 ## content/fi/FY6/fy6-9/exercises/solutions.md
@@ -868,3 +868,4 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fi-easy/FY6/fy6-15/inquiry.json | lyhyin askelin jalat yhdessä | hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin |
 | fi-easy/FY6/fy6-15/lesson.md | mihinkään muuhun maadoitettuun, kuten | mihinkään maadoitettuun, kuten |
 | fi-easy/FY6/fy6-14/inquiry.json | mutta sähköksi muuttuva teho $UI$ riippuu toimintapisteestä. | mutta teho $UI$, jolla säteilyenergiaa muuttuu sähköenergiaksi, riippuu toimintapisteestä. |
+| fi-easy/FY6/fy6-15/lesson.md | Muuten virta kulkee kenkien ohi. | Jos hän koskee, virta kulkee kenkien ohi. |

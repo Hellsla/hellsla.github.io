@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 96d1852e1d293591
+CONTENT-HASH: bc305c219f8d491e
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- `solutions.md` fy6-15-L1-04, Järkevyys: "muuten virta ohittaa kengät" can be read to cover wet floor and shoes too; the lesson now says "Jos hän koskee, virta kulkee kenkien ohi." (older wording, not a changed row).
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 20 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
-- 55 : 0,90 = 61,1; 20,5 : 16 = 1,28 and 1,64; 90 kV : 3,0 MV/m = 3,0 cm; foot distances on one line; L3-05 leakage path in series; L2-07: 16 A : 0,115 A = 139.
+- Batch delta review of the FY6 language pass, second round: rows 29, 31-35, 40, 49, 51-58: 230 V : 2300 ohm = 0.1 A; a tenth of the resistance or less gives at least tenfold current; 7.67 - 1.5 = 6.17 kohm; 22.7 W : 2000 W = 1 %; 55 : 0.90 = 61; the fuse carries only the current from the board. The shoe and wet-hand warnings are right.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.
-- Re-check after the correction (only that diff read): the row that failed now says "enintään muutama sadasosa siitä": 115 mA : 16 A = 0,7 % and 230 mA : 10 A = 2,3 %, right. The Blocking item is closed.

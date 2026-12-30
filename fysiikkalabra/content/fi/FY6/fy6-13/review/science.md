@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e4a5a1240d524421
+CONTENT-HASH: 664940d220927bdf
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 7 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
-- 1,0 kV : 5,6 = 0,18 kV; 3,4 s against about 1 ms is over three thousand times as long; half of QU is stored, limited to this charging model; microfarad feedback.
+- Batch delta review of the FY6 language pass, second round: rows 13, 28-33, 35, 36, criteria 10.0-10.4 and 19.0-19.2: 0.5 · 470e-6 F · (12 V)^2 = 0.034 J, so the student result 33 840 J is a million times the right one; polarisation weakens the field; the "charged capacitor stays dangerous" warnings are right.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
 - The rest stands on the previous PASS and was not read again.
