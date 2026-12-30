@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 27dfd8534896421b
+CONTENT-HASH: aebae655ade52b0c
 
-Round: 2
+Round: 1
+Mode: delta
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-11/lesson.md:12 — the new condition "kun protonit ja neutronit eivät muutu toisikseen" comes without an example — add "(kuten fissiossa)", as the chapter *Massavaje ja ytimen sidosenergia* does.
 
 ## Checked
-- batch delta review: the key-idea sentence now states its condition, is clear and fits the previous chapter and the summary; figures unchanged since round 1.
+- batch delta review: the chain-reaction prompt word order ("on suunnilleen") is now natural; numbers, choices and feedback unaffected.

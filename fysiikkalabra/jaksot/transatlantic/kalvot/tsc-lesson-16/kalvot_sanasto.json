@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["final-pitch"], ["feedback"]],
+  "question": [["prototype"], ["audience", "g1"]],
+  "parts": [["final-pitch"], ["next-step"]],
+  "time": [["final-pitch"]],
+  "demo": [["demo"], ["evidence", "g1"]],
+  "faster": [["mean"], ["evidence", "g1"]],
+  "change": [["mean"], ["range"]],
+  "speed": [],
+  "answer": [["limit", "g1"]],
+  "card": [["claim"], ["evidence"]],
+  "kinds": [["feedback"], ["observation", "g1"]],
+  "safe": [["prototype"]],
+  "window": [["recorded-route", "g1"]],
+  "careers": [["career"], ["next-step"]],
+  "thirty": [["claim", "g1"], ["evidence", "g1"]],
+  "check": []
+}}

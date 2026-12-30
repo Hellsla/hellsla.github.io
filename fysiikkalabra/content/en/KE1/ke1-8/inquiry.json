@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "contribution": "Concentration as a ratio: mass percentage from masses and molar concentration from the amount of substance and the volume of the solution.",
+  "learn": [
+    "calculate the mass percentage of a solution.",
+    "calculate the molar concentration from the amount of substance and the volume of the solution.",
+    "compare the concentrations of solutions."
+  ],
+  "prior": [
+    "Solution, solvent and solute (chapter *Pure substances and mixtures*)",
+    "Amount of substance and molar mass (chapter *Amount of substance and molar mass*)",
+    "Percentage calculations and the units of volume $\\textsf{ml}$ and $\\textsf{l}$ (lower secondary school)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "A bottle of juice concentrate says: mix $1 + 4$. Every glassful tastes the same, whether the glass is small or large.",
+      "question": "How can you say how concentrated a solution is so that someone else understands it without tasting it?"
+    },
+    {
+      "id": "pr-mehu",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Revision from lower secondary school: mixing ratio",
+      "prompt": "What does the instruction $1 + 4$ on the juice concentrate mean?",
+      "choices": [
+        {
+          "text": "One part concentrate and four parts water.",
+          "feedback": "Exactly. There are five parts in total, so the concentrate makes up one fifth of the drink.",
+          "correct": true
+        },
+        {
+          "text": "The concentrate makes up one quarter of the whole drink.",
+          "feedback": "There are $1 + 4 = 5$ parts in total, so the concentrate is one fifth. One quarter would be the instruction $1 + 3$."
+        },
+        {
+          "text": "One part water and four parts concentrate.",
+          "feedback": "The first number is the part of concentrate, and there is more water. Otherwise the drink would be very concentrated."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: two glasses",
+      "justify": true,
+      "prompt": "In glass A, $10\\,\\text{g}$ of sugar is dissolved in $90\\,\\text{g}$ of water, and in glass B, $20\\,\\text{g}$ of sugar is dissolved in $90\\,\\text{g}$ of water. Is the mass percentage of the solution in glass B twice that of glass A?",
+      "reveal": {
+        "after": "exp-1",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Yes, because there is twice as much sugar.",
+          "feedback": "Compare the mass percentages in the table: $10.0\\,\\%$ and $18.2\\,\\%$. Adding sugar also increases the mass of the solution, which is in the denominator."
+        },
+        {
+          "text": "No, it is less than twice the mass percentage of A.",
+          "feedback": "The table shows $10.0\\,\\%$ and $18.2\\,\\%$. When sugar is added, the mass of the solution also increases, so the proportion does not double.",
+          "correct": true
+        },
+        {
+          "text": "No, they are equal, because there is the same amount of water.",
+          "feedback": "In the table, the mass percentages are $10.0\\,\\%$ and $18.2\\,\\%$. The amount of water is the same, but the amount of solute is not."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: a larger volumetric flask",
+      "prompt": "You dissolve $12\\,\\text{g}$ of table salt first so that there is $100\\,\\textsf{ml}$ of solution, and then so that there is $500\\,\\textsf{ml}$ of solution. How does the molar concentration change?",
+      "reveal": {
+        "after": "exp-2",
+        "min": 3
+      },
+      "choices": [
+        {
+          "text": "It decreases to one fifth.",
+          "feedback": "In the table, the molar concentration is $2.05\\,\\text{mol/}\\textsf{l}$ and $0.411\\,\\text{mol/}\\textsf{l}$. The amount of substance is the same, but there is five times as much solution.",
+          "correct": true
+        },
+        {
+          "text": "It stays the same, because there is the same amount of salt.",
+          "feedback": "The amount of substance stays the same, but the molar concentration is the amount of substance per volume of solution. In the table it decreases as the volume increases."
+        },
+        {
+          "text": "It becomes five times as large.",
+          "feedback": "When there is more solution, the same amount of substance is spread over a larger volume. The molar concentration decreases."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Two views: mass percentage from masses and molar concentration in a volumetric flask.",
+      "howto": "Choose the view and the substance. Adjust the mass of the substance. In the mass view you also adjust the mass of water, and in the volume view you choose the volumetric flask.",
+      "model": "The particles are drawn as a model. In solution, the sodium and chloride ions of table salt are separate: one $\\ce{Na+}$ circle and one $\\ce{Cl-}$ circle together stand for $0.01\\,\\text{mol}$ of table salt. For sucrose and glucose, one circle stands for $0.01\\,\\text{mol}$ of the substance. There is at least one circle of each kind. The sizes are not to scale, and the height of the liquid in the mass view is drawn only approximately. The amounts of substances stay below the solubility. The simulation does not convert mass percentage into molar concentration or the other way round, because that would require the density of the solution.",
+      "calc": "In the mass view, $m(\\text{solution}) = m(\\text{substance}) + m(\\text{water})$ and the mass percentage is $\\tfrac{m(\\text{substance})}{m(\\text{solution})} \\cdot 100\\,\\%$. In the volume view, $n = \\tfrac{m}{M}$ and $c = \\tfrac{n}{V}$."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 1: more sugar",
+      "intro": "Press *Set up*: $10\\,\\text{g}$ of sucrose is dissolved in $90\\,\\text{g}$ of water in the glass. Record the mass of the solution and the mass percentage. Then change the mass of the substance to $20\\,\\text{g}$ and record them again.",
+      "initial": {
+        "view": "massa",
+        "aine": "sak",
+        "m": 10,
+        "mv": 90
+      },
+      "locked": [
+        "view",
+        "aine",
+        "mv"
+      ],
+      "vary": "m",
+      "vary_decimals": 0,
+      "units": {
+        "m": "g",
+        "mv": "g"
+      },
+      "names": {
+        "view": "view",
+        "aine": "substance",
+        "mv": "mass of water",
+        "m": "mass of substance"
+      },
+      "values": {
+        "view": {
+          "massa": "mass"
+        },
+        "aine": {
+          "sak": "sucrose"
+        }
+      },
+      "measure": [
+        {
+          "key": "mliuos",
+          "label": "mass of solution (g)",
+          "decimals": 0
+        },
+        {
+          "key": "mp",
+          "label": "mass percentage (%)",
+          "decimals": 1
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 2: same amount of salt, different flasks",
+      "intro": "Press *Set up*: $12\\,\\text{g}$ of table salt is dissolved in a volumetric flask. Record the amount of substance and the molar concentration in three flasks ($100$, $250$ and $500\\,\\textsf{ml}$). What stays the same and what changes?",
+      "initial": {
+        "view": "tilavuus",
+        "aine": "NaCl",
+        "m": 12,
+        "V": 100
+      },
+      "locked": [
+        "view",
+        "aine",
+        "m"
+      ],
+      "vary": "V",
+      "vary_decimals": 0,
+      "units": {
+        "m": "g",
+        "V": "ml"
+      },
+      "names": {
+        "view": "view",
+        "aine": "substance",
+        "m": "mass of substance",
+        "V": "volume of solution"
+      },
+      "values": {
+        "view": {
+          "tilavuus": "volume"
+        },
+        "aine": {
+          "NaCl": "table salt"
+        }
+      },
+      "measure": [
+        {
+          "key": "n",
+          "label": "n (mol)",
+          "decimals": 3
+        },
+        {
+          "key": "c",
+          "label": "c (mol/l)",
+          "decimals": 3
+        }
+      ],
+      "min": 3
+    },
+    {
+      "id": "exp-3",
+      "stage": "tutki",
+      "type": "experiment",
+      "optional": true,
+      "title": "Same mass, different substances",
+      "intro": "Press *Set up*: $15\\,\\text{g}$ of a substance is dissolved in the flask and $250\\,\\textsf{ml}$ of solution is made. Record the molar concentration for each substance. Why are the values different?",
+      "initial": {
+        "view": "tilavuus",
+        "aine": "NaCl",
+        "m": 15,
+        "V": 250
+      },
+      "locked": [
+        "view",
+        "m",
+        "V"
+      ],
+      "vary": "aine",
+      "units": {
+        "m": "g",
+        "V": "ml"
+      },
+      "names": {
+        "view": "view",
+        "aine": "substance",
+        "m": "mass of substance",
+        "V": "volume of solution"
+      },
+      "values": {
+        "view": {
+          "tilavuus": "volume"
+        },
+        "aine": {
+          "NaCl": "table salt",
+          "sak": "sucrose",
+          "glu": "glucose"
+        }
+      },
+      "measure": [
+        {
+          "key": "n",
+          "label": "n (mol)",
+          "decimals": 3
+        },
+        {
+          "key": "c",
+          "label": "c (mol/l)",
+          "decimals": 3
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "title": "Conclusion",
+      "prompt": "Based on your tables, write how the mass percentage changes when more solute is added, and how the molar concentration changes when the volume of the solution increases.",
+      "model": "When sucrose was added and the amount of water was kept the same, the mass percentage increased but did not double, because the mass of the solution also increased. When the amount of substance of salt was kept the same and the volume of the solution was increased, the molar concentration decreased. The readings are model values calculated by the simulation.",
+      "criteria": [
+        "I explained that the mass percentage increased but did not double, because the mass of the solution also increased.",
+        "I explained that the molar concentration decreased when the same amount of substance was in a larger volume."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your predictions",
+      "prompt": "Compare your predictions with the tables and the theory. How do you explain them now?",
+      "predictions": [
+        "pred-1",
+        "pred-2"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Preparing a solution",
+      "prompt": "You want $150\\,\\textsf{ml}$ of a glucose solution with a molar concentration of $0.20\\,\\text{mol/}\\textsf{l}$. How many grams of glucose $\\ce{C6H12O6}$ do you weigh out?",
+      "answer": 5.4,
+      "unit": "g",
+      "tolerance": 0.02,
+      "hints": [
+        "What is known and what is asked? You need the amount of substance.",
+        "First solve $n = cV$ and convert the volume into litres.",
+        "The mass is $m = nM$, and the molar mass of glucose is $180.156\\,\\text{g/mol}$."
+      ],
+      "mistakes": [
+        {
+          "value": 0.03,
+          "feedback": "This is the amount of substance of glucose in moles. The mass was asked: multiply the amount of substance by the molar mass."
+        },
+        {
+          "value": 5405,
+          "feedback": "The volume was left in millilitres. Convert it into litres first."
+        }
+      ],
+      "solution": "**Given:** $V = 150\\,\\textsf{ml}$, $c(\\ce{C6H12O6}) = 0.20\\,\\text{mol/}\\textsf{l}$; from the table $M(\\ce{C}) = 12.01\\,\\text{g/mol}$, $M(\\ce{H}) = 1.008\\,\\text{g/mol}$ and $M(\\ce{O}) = 16.00\\,\\text{g/mol}$\n\n**Asked:** mass $m(\\ce{C6H12O6})$ in grams\n\n**Principle:** The molar concentration and the volume of the solution determine the amount of substance, and the molar mass converts the amount of substance into mass.\n\n**Formula:** $$\\begin{aligned} &n(\\ce{C6H12O6}) \\\\ &= c(\\ce{C6H12O6}) \\cdot V \\\\ &m(\\ce{C6H12O6}) \\\\ &= n(\\ce{C6H12O6}) \\cdot M(\\ce{C6H12O6}) \\end{aligned}$$\n\n**Conversions:** $V = 150\\,\\textsf{ml} = 0.150\\,\\textsf{l}$\n\n**Substitution:** $$\\begin{aligned} &n(\\ce{C6H12O6}) \\\\ &= c(\\ce{C6H12O6}) \\cdot V \\\\ &= 0.20\\,\\text{mol/}\\textsf{l} \\cdot 0.150\\,\\textsf{l} \\\\ &= 0.030\\,\\text{mol} \\end{aligned}$$ $$\\begin{aligned} &M(\\ce{C6H12O6}) \\\\ &= 6 \\cdot M(\\ce{C}) + 12 \\cdot M(\\ce{H}) \\\\ &\\quad + 6 \\cdot M(\\ce{O}) \\\\ &= 6 \\cdot 12.01\\,\\text{g/mol} \\\\ &\\quad + 12 \\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 6 \\cdot 16.00\\,\\text{g/mol} \\\\ &= 180.156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} &m(\\ce{C6H12O6}) \\\\ &= n(\\ce{C6H12O6}) \\cdot M(\\ce{C6H12O6}) \\\\ &= 0.030\\,\\text{mol} \\cdot 180.156\\,\\text{g/mol} \\\\ &= 5.40468\\,\\text{g} \\end{aligned}$$\n\n**Answer:** $5.4\\,\\text{g}$, two significant figures as in the molar concentration $0.20\\,\\text{mol/}\\textsf{l}$.\n\n**Sense check:** A litre of solution with a molar concentration of $0.20\\,\\text{mol/}\\textsf{l}$ would need about $36\\,\\text{g}$ of glucose, so $0.15\\,\\textsf{l}$ needs about $5\\,\\text{g}$."
+    },
+    {
+      "id": "koti",
+      "stage": "sovella",
+      "type": "explain",
+      "optional": true,
+      "title": "Home experiment: sugar solution",
+      "prompt": "How much sugar and how much water are needed for a solution whose total mass is $500\\,\\text{g}$ and whose mass percentage is $5.0\\,\\%$? First calculate the mass of sugar and water. Then weigh them at home or in class and dissolve the sugar in the water. Record the mass of the sugar, the water and the solution and calculate the mass percentage. A kitchen scale usually shows the mass to an accuracy of $1\\,\\text{g}$. If you made only $100\\,\\text{g}$ of solution, there would be so little sugar that the weighing error would be large. So make a $500\\,\\text{g}$ batch.\n\n**Equipment:** kitchen scales, a bowl, a spoon, sugar and water.\n\n**Safety:** only sugar, water and kitchen scales are used in the experiment. Nothing is heated, and nothing is tasted from the experiment containers.\n\n**If something happens:** wipe up any spilled solution with a cloth. If a glass container breaks, do not touch the pieces with your bare hands. At home, sweep them up with a brush and dustpan. At school, tell the teacher at once and do not collect the pieces.\n\n**Waste:** at the end, pour the sugar solution down the drain. At home, wrap the glass pieces in paper and put them in mixed waste, because pieces of a drinking glass do not belong in glass recycling.",
+      "model": "The mass of the solution is $500\\,\\text{g}$, and $5.0\\,\\%$ of it is sugar, so $25\\,\\text{g}$ of sugar is needed. The rest, $475\\,\\text{g}$, is water. The mass of the solution is then $500\\,\\text{g}$ and the mass percentage is $25 : 500 \\cdot 100\\,\\% = 5.0\\,\\%$. In a large batch, the $1\\,\\text{g}$ accuracy of the scales has little effect on the result.",
+      "criteria": [
+        "I recorded the mass of the sugar, the water and the solution.",
+        "I calculated the mass percentage using the mass of the solution."
+      ]
+    },
+    {
+      "id": "vari",
+      "stage": "sovella",
+      "type": "explain",
+      "optional": true,
+      "title": "Class experiment: estimating from colour",
+      "prompt": "In this experiment you find out between which two known solutions an unknown sample belongs. You compare colours with a dilution series of food colouring.\n\n**Equipment:** five identical glass containers, four food colouring solutions of known concentrations, an unknown sample and white paper as a background. Pour the same amount of solution, about $50\\,\\textsf{ml}$, into each container.\n\nCompare the colour of the sample with the series. Record the concentrations of the known solutions and between which two known solutions the sample belongs. Explain what the eye can compare and what it does not tell.\n\n**Safety:** only food colouring and water are used. Wear safety glasses, because the containers are glass. The solutions are not tasted.\n\n**If something happens:** wipe up any spilled solution with a cloth. If a glass container breaks, tell the teacher at once and do not collect the pieces.\n\n**Waste:** the solutions can be poured down the drain. The teacher takes care of the glass pieces.",
+      "model": "The sample belongs between two solutions, one of which is paler and the other more strongly coloured than the sample. The eye only compares the strength of the colour in identical containers when the colouring is the same. The eye does not give a numerical value for the concentration.",
+      "criteria": [
+        "I recorded between which two known solutions the sample belongs.",
+        "I explained that the comparison requires the same colouring and identical containers.",
+        "I explained that the eye does not give a numerical value."
+      ]
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Concept",
+      "prompt": "From the same salt solution, $50\\,\\textsf{ml}$ is poured into a small glass and $200\\,\\textsf{ml}$ into a large glass. In which glass is the molar concentration higher?",
+      "choices": [
+        {
+          "text": "It is the same in both.",
+          "feedback": "Correct. The large glass contains four times as much salt but also four times as much solution, so the ratio of amount of substance to volume is the same.",
+          "correct": true
+        },
+        {
+          "text": "It is higher in the large glass.",
+          "feedback": "The large glass contains more salt, but also more solution. The molar concentration is their ratio."
+        },
+        {
+          "text": "It is higher in the small glass.",
+          "feedback": "The same solution was poured into both. The small glass holds a quarter of the solution and also a quarter of the salt."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Molar concentration",
+      "prompt": "A solution contains $0.040\\,\\text{mol}$ of sucrose, and there is $80\\,\\textsf{ml}$ of solution. What is the molar concentration of sucrose?",
+      "answer": 0.5,
+      "unit": "mol/l",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.0005,
+          "feedback": "The volume was left in millilitres. Convert it into litres before dividing."
+        },
+        {
+          "value": 2,
+          "feedback": "You divided the volume by the amount of substance. The molar concentration is $c = n/V$."
+        }
+      ],
+      "solution": "**Given:** $n(\\ce{C12H22O11}) = 0.040\\,\\text{mol}$, $V = 80\\,\\textsf{ml}$\n\n**Asked:** molar concentration $c(\\ce{C12H22O11})$ in $\\text{mol/}\\textsf{l}$\n\n**Principle:** The molar concentration is the amount of substance of the solute per volume of solution.\n\n**Formula:** $c(\\ce{C12H22O11}) = \\dfrac{n(\\ce{C12H22O11})}{V}$\n\n**Conversions:** $V = 80\\,\\textsf{ml} = 0.080\\,\\textsf{l}$\n\n**Substitution:** $$\\begin{aligned} c(\\ce{C12H22O11}) &= \\dfrac{n(\\ce{C12H22O11})}{V} \\\\ &= \\dfrac{0.040\\,\\text{mol}}{0.080\\,\\textsf{l}} \\\\ &= 0.50\\,\\text{mol/}\\textsf{l} \\end{aligned}$$\n\n**Answer:** $0.50\\,\\text{mol/}\\textsf{l}$, two significant figures as in the initial values.\n\n**Sense check:** A litre is $12.5$ times as much as $80\\,\\textsf{ml}$, so a litre would contain $12.5 \\cdot 0.040\\,\\text{mol} = 0.50\\,\\text{mol}$ of sucrose, which matches the result."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Seawater",
+      "prompt": "The mass percentage of salts in ocean water is about $3.5\\,\\%$. What does this mean?",
+      "model": "$100\\,\\text{g}$ of ocean water contains about $3.5\\,\\text{g}$ of dissolved salts, mostly table salt. The number is a proportion of masses in the whole solution, so it does not depend on the size of the sample. It does not tell directly how many grams of salt are in a litre of ocean water.",
+      "criteria": [
+        "I explained how many grams of salt are in $100\\,\\text{g}$ of ocean water.",
+        "I explained that the number is a proportion of the mass of the whole solution."
+      ]
+    }
+  ]
+}

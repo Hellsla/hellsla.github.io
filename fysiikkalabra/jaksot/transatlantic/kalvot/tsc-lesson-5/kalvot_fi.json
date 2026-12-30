@@ -1,0 +1,355 @@
+{
+ "title": "Insinöörin työkalupakki",
+ "page": "../transatlantic-lesson-5.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "Rakenna pieni **järjestelmä**",
+    "**Syöte, käsittely, ulostulo**",
+    "Etsi ja korjaa **vika**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten insinöörit tekevät ideoista toimivia järjestelmiä?",
+   "left": [
+    {
+     "fig": "kalvo/system",
+     "f": false
+    },
+    {
+     "p": "Termostaatti, auton pysäköintitutka ja satelliitin kamera: mitä yhteistä niillä on?",
+     "f": false
+    },
+    {
+     "p": "**Anturi mittaa, ohjelma päättää, ulostulo näyttää tuloksen.**",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "builds",
+   "title": "Valitse yksi rakennustyö",
+   "left": [
+    {
+     "fig": "kalvo/builds",
+     "f": false
+    },
+    {
+     "p": "Yksi toimiva rakennelma riittää. C opettaa samat asiat ilman elektroniikkaa.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/predict",
+     "f": false
+    },
+    {
+     "p": "Kirjoita: ”I predict that when [input], my system will [output], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "A: lämmin sormenpää. B: käsi valoanturin päällä. C: pilvi esimerkkiaineistossa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Turvallisuus ensin",
+   "left": [
+    {
+     "list": [
+      "Käytä vain opettajan antamaa virtalähdettä: USB tai paristot, enintään $5\\,\\text{V}$. Ei koskaan verkkovirtaa.",
+      "Irrota virta ennen kuin vaihdat johtoa. Pari tarkistaa kytkennän.",
+      "Tarkista nastojen järjestys. Jos osa tuntuu lämpimältä, irrota virta ja kerro opettajalle.",
+      "LEDin kanssa sarjassa on aina vastus."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "divider",
+   "title": "Anturista jännitteeksi",
+   "left": [
+    {
+     "fig": "kalvo/divider",
+     "f": false
+    },
+    {
+     "p": "Kortti ei voi mitata resistanssia, vain **jännitettä**. Sarjaan kytketyt anturi ja kiinteä vastus jakavat syöttöjännitteen.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "formula",
+   "title": "Jännitteenjakaja",
+   "left": [
+    {
+     "p": "$$U_\\text{out}=U\\,\\frac{R_2}{R_1+R_2}$$",
+     "f": false
+    },
+    {
+     "p": "$R_1$ on kytketty syöttöön, $R_2$ maahan.",
+     "f": false
+    },
+    {
+     "p": "Jos $R_2$ on paljon suurempi kuin $R_1$, ulostulo on lähellä jännitettä $U$. Jos paljon pienempi, lähellä $0\\,\\text{V}$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/divider",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "number",
+   "title": "Jännitteestä luvuksi",
+   "left": [
+    {
+     "fig": "kalvo/adc",
+     "f": false
+    },
+    {
+     "p": "$$\\text{lukema}=\\frac{U}{U_\\text{ref}}\\cdot 1023$$",
+     "f": false
+    },
+    {
+     "p": "Kun $U_\\text{ref}=5{,}00\\,\\text{V}$, yksi askel on $4{,}89\\,\\text{mV}$. Opettaja kertoo, toimiiko korttisi näin.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "example",
+   "title": "Valossa ja pimeässä",
+   "left": [
+    {
+     "p": "$U=5{,}0\\,\\text{V}$, $R_2=10\\,\\text{k}\\Omega$, LED syttyy alle $2{,}5\\,\\text{V}$:n jännitteellä. Määritä jännite nastassa A0 valossa ja pimeässä. Milloin LED palaa?",
+     "f": false
+    },
+    {
+     "p": "$$U_\\text{valo}=U\\,\\frac{R_2}{R_1+R_2}=4{,}2\\,\\text{V}$$",
+     "f": "g1"
+    },
+    {
+     "p": "$$U_\\text{pimeä}=U\\,\\frac{R_2}{R_1+R_2}=0{,}45\\,\\text{V}$$",
+     "f": "g1"
+    },
+    {
+     "p": "Vain $0{,}45\\,\\text{V}$ on alle $2{,}5\\,\\text{V}$: LED palaa **pimeässä**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/light",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "havainnoi",
+   "id": "wiring",
+   "title": "Kytke",
+   "left": [
+    {
+     "p": "**A:** anturi nastoihin $5\\,\\text{V}$, A0 ja GND.",
+     "f": false
+    },
+    {
+     "p": "**B:** valoanturi ja kiinteä vastus nastaan A0, LED ja sen etuvastus nastaan 9.",
+     "f": false
+    },
+    {
+     "p": "Kaaviot ovat periaatteellisia: tarkista oman anturisi nastojen järjestys.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wirea",
+     "f": false
+    },
+    {
+     "fig": "kalvo/wireb",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "threshold",
+   "title": "Mihin raja asetetaan?",
+   "left": [
+    {
+     "fig": "kalvo/log",
+     "f": false
+    },
+    {
+     "p": "Valo palaa, kun lukema on alle **kynnysarvon**. Montako kertaa se vaihtaa tilaa rajalla $400$ entä rajalla $300$?",
+     "f": false
+    },
+    {
+     "p": "$400$: **kolme** kertaa; klo 15 pilvi aiheuttaa kaksi ylimääräistä vaihtoa. $300$: **kerran**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "graph"
+  },
+  {
+   "type": "teoria",
+   "id": "fault",
+   "title": "Etsi vika",
+   "left": [
+    {
+     "fig": "kalvo/fault",
+     "f": false
+    },
+    {
+     "p": "Muuta **yhtä asiaa**, testaa uudelleen ja kirjaa se testilokiin.",
+     "f": false
+    },
+    {
+     "p": "”I expected [A] but I got [B]. I checked [C].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "stuck",
+   "title": "Lukema on jumissa",
+   "left": [
+    {
+     "fig": "kalvo/stuck",
+     "f": false
+    },
+    {
+     "p": "Rakennelma B näyttää $1023$ sekä valossa että pimeässä, eikä LED syty. Mitkä kaksi vikaa voisivat aiheuttaa tämän?",
+     "f": false
+    },
+    {
+     "p": "Kiinteää vastusta ei ole kytketty nastaan GND, tai A0 on kytketty suoraan $5\\,\\text{V}$:iin. Tarkista GND-johto ensin.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "pass",
+   "title": "Insinöörihaaste: läpäise testi",
+   "left": [
+    {
+     "fig": "kalvo/pass",
+     "f": false
+    },
+    {
+     "p": "Aja testi viisi kertaa ja kirjaa jokainen yritys. Sitten pari aiheuttaa yhden vian ja sinä etsit sen.",
+     "f": false
+    },
+    {
+     "p": "Irrota virta ennen kuin johto vedetään irti, ja uudelleen ennen kuin laitat sen takaisin.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Nimeä rakennelman B syöte, käsittely ja ulostulo.",
+      "$R_1=R_2=10\\,\\text{k}\\Omega$ jännitteellä $5{,}0\\,\\text{V}$. Mikä on jännite vastusten välissä?",
+      "Miksi muutetaan vain yhtä asiaa kerrallaan?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Valoanturi; ohjelma vertaa kynnysarvoon; LED. $2{,}5\\,\\text{V}$. Yksi muutos kertoo yhden selvän syyn.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/check",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "list": [
+      "Mitä rakensit, ja läpäisikö se testin? Kaksi virkettä lukuineen ja yksiköineen.",
+      "Vaikein vika: miten löysit sen? Käytä sanaa ”because”.",
+      "Mitä muuttaisit, ja missä tehtäväprojektisi voisi käyttää tällaista järjestelmää?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}

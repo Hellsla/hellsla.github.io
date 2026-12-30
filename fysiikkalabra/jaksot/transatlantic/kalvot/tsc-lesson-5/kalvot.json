@@ -1,0 +1,355 @@
+{
+ "title": "Engineering Toolkit",
+ "page": "../transatlantic-lesson-5.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "Build a small **system**",
+    "**Input, process, output**",
+    "Find and fix a **fault**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How do engineers turn ideas into working systems?",
+   "left": [
+    {
+     "fig": "kalvo/system",
+     "f": false
+    },
+    {
+     "p": "A thermostat, a car’s parking sensor and a satellite’s camera: what do they have in common?",
+     "f": false
+    },
+    {
+     "p": "**A sensor measures, a program decides, an output shows the result.**",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "builds",
+   "title": "Choose one build",
+   "left": [
+    {
+     "fig": "kalvo/builds",
+     "f": false
+    },
+    {
+     "p": "One working build is enough. C teaches the same ideas without hardware.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/predict",
+     "f": false
+    },
+    {
+     "p": "Write: “I predict that when [input], my system will [output], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "A: a warm fingertip. B: a hand over the light sensor. C: a cloud in the example data.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Safety first",
+   "left": [
+    {
+     "list": [
+      "Use only the supply your teacher gives: USB or batteries, at most $5\\,\\text{V}$. Never the mains.",
+      "Disconnect the power before you change a wire. Your partner checks the wiring.",
+      "Check the pin order. A part that feels warm: unplug and tell your teacher.",
+      "An LED always has a resistor in series."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "divider",
+   "title": "From a sensor to a voltage",
+   "left": [
+    {
+     "fig": "kalvo/divider",
+     "f": false
+    },
+    {
+     "p": "Your board cannot measure resistance, only **voltage**. A sensor and a fixed resistor in series divide the supply.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "formula",
+   "title": "The voltage divider",
+   "left": [
+    {
+     "p": "$$U_\\text{out}=U\\,\\frac{R_2}{R_1+R_2}$$",
+     "f": false
+    },
+    {
+     "p": "$R_1$ is connected to the supply, $R_2$ to ground.",
+     "f": false
+    },
+    {
+     "p": "$R_2$ much larger than $R_1$: output close to $U$. Much smaller: close to $0\\,\\text{V}$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/divider",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "number",
+   "title": "From a voltage to a number",
+   "left": [
+    {
+     "fig": "kalvo/adc",
+     "f": false
+    },
+    {
+     "p": "$$\\text{reading}=\\frac{U}{U_\\text{ref}}\\cdot 1023$$",
+     "f": false
+    },
+    {
+     "p": "With $U_\\text{ref}=5.00\\,\\text{V}$, one step is $4.89\\,\\text{mV}$. Your teacher tells you whether your board works this way.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "example",
+   "title": "Light and dark",
+   "left": [
+    {
+     "p": "$U=5.0\\,\\text{V}$, $R_2=10\\,\\text{k}\\Omega$, LED on below $2.5\\,\\text{V}$. Find the voltage at A0 in light and in the dark. When does the LED light?",
+     "f": false
+    },
+    {
+     "p": "$$U_\\text{light}=U\\,\\frac{R_2}{R_1+R_2}=4.2\\,\\text{V}$$",
+     "f": "g1"
+    },
+    {
+     "p": "$$U_\\text{dark}=U\\,\\frac{R_2}{R_1+R_2}=0.45\\,\\text{V}$$",
+     "f": "g1"
+    },
+    {
+     "p": "Only $0.45\\,\\text{V}$ is below $2.5\\,\\text{V}$: the LED lights **in the dark**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/light",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "havainnoi",
+   "id": "wiring",
+   "title": "Wire it",
+   "left": [
+    {
+     "p": "**A:** sensor to $5\\,\\text{V}$, A0 and GND.",
+     "f": false
+    },
+    {
+     "p": "**B:** light sensor and fixed resistor to A0; the LED and its resistor to pin 9.",
+     "f": false
+    },
+    {
+     "p": "Schematics: check the pin order of your own sensor.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wirea",
+     "f": false
+    },
+    {
+     "fig": "kalvo/wireb",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "threshold",
+   "title": "Where is the limit?",
+   "left": [
+    {
+     "fig": "kalvo/log",
+     "f": false
+    },
+    {
+     "p": "The light is on when the reading is below the **threshold**. How many times does it switch with $400$, and with $300$?",
+     "f": false
+    },
+    {
+     "p": "$400$: **three** times; the cloud at 15:00 causes two extra switches. $300$: **once**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "graph"
+  },
+  {
+   "type": "teoria",
+   "id": "fault",
+   "title": "Find the fault",
+   "left": [
+    {
+     "fig": "kalvo/fault",
+     "f": false
+    },
+    {
+     "p": "Change **one thing**, test again and write it in the test log.",
+     "f": false
+    },
+    {
+     "p": "“I expected [A] but I got [B]. I checked [C].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "stuck",
+   "title": "The reading is stuck",
+   "left": [
+    {
+     "fig": "kalvo/stuck",
+     "f": false
+    },
+    {
+     "p": "Build B reads $1023$ in light and in the dark, and the LED never lights. Name two faults that could cause this.",
+     "f": false
+    },
+    {
+     "p": "The fixed resistor is not connected to GND, or A0 is joined straight to $5\\,\\text{V}$. Check the GND wire first.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "pass",
+   "title": "Engineering challenge: pass the test",
+   "left": [
+    {
+     "fig": "kalvo/pass",
+     "f": false
+    },
+    {
+     "p": "Run the test five times and record every try. Then your partner causes one fault and you find it.",
+     "f": false
+    },
+    {
+     "p": "Disconnect the power before a wire is pulled out, and again before you put it back.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "Name the input, the process and the output of build B.",
+      "$R_1=R_2=10\\,\\text{k}\\Omega$ on $5.0\\,\\text{V}$. What is the voltage between them?",
+      "Why change only one thing at a time?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Light sensor; the program compares with the threshold; the LED. $2.5\\,\\text{V}$. One change gives one clear cause.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/check",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "list": [
+      "What did you build, and did it pass? Two sentences with numbers and units.",
+      "The hardest fault: how did you find it? Use “because”.",
+      "What would you change, and where could your Mission Project use this system?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}

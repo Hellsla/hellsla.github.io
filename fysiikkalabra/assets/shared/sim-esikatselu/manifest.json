@@ -587,16 +587,34 @@
   "bytes": 8532,
   "settled": true
  },
- "ke1-6": {
-  "hash": "a4367f5d46ccc501",
-  "title": "Erotusmenetelmät",
-  "bytes": 7580,
+ "ke1-4": {
+  "hash": "4b6e34238eaee3f0",
+  "title": "Jaksollinen järjestelmä kemiallisen päättelyn apuna",
+  "bytes": 11362,
+  "settled": true
+ },
+ "ke1-5": {
+  "hash": "5bd4789d1868dd8d",
+  "title": "Puhtaat aineet ja seokset",
+  "bytes": 5826,
   "settled": true
  },
  "ke1-7": {
   "hash": "9b02af8c01424ac7",
   "title": "Ainemäärä ja moolimassa",
   "bytes": 10010,
+  "settled": true
+ },
+ "ke1-8": {
+  "hash": "547aa06c15355b6e",
+  "title": "Pitoisuus: massaprosentti ja konsentraatio",
+  "bytes": 5788,
+  "settled": true
+ },
+ "ke1-6": {
+  "hash": "a4367f5d46ccc501",
+  "title": "Erotusmenetelmät",
+  "bytes": 7580,
   "settled": true
  }
 }

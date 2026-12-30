@@ -1,21 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0a4a70fbc51fb9df
+CONTENT-HASH: 3e4184c7e8652f25
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] figure ke1-3/spektri — ticks only every 100 nm, while the solution quotes 410, 434 and 486 nm — add minor ticks (identical in Finnish).
-
-## Follow-ups (identical in Finnish; not failures of the translation)
-- [Major in the Finnish] figure ke1-3/spektri (L3-04): the description gives only sample X's wavelengths, not the reference lines, so a non-seeing student cannot solve the task. Add: H 410, 434, 486, 656; He 447, 502, 588, 668; Na 589 nm, in all languages.
-- L1-05: "Formula" $N_\text{outer} = N_\text{M}$ restates in symbols what words would say (for science).
 
 ## Checked
-- Round 1: the Finnish subscript is now $N_\text{outer}$ (open-exercises-1280-1); the spectrum description is unchanged, as in Finnish.
-- contact-1…6 (task figures, stage-exercises, opened solutions)
-- fig-13 at 390; stage-exercises-390-1 and -6
-- open-exercises-1280-1; open-exercises-L2-1280-1, -2, -3
+- Delta only: task 3-19 (ke1-3-L3-04), the changed feedback of "hydrogen and helium" and the changed model answer.
+- Own render of the built preview at 390 and 360 px with the option answered and Answer and Solution open (the packet captures do not open level 3): text, numbers with units and spectrum figure read correctly; nothing clipped, card layout intact.
+- Both changed sentences are natural and unambiguous.
 
 ## Scores
-illustrations 4 · typography 5 · English 4 · accessibility 3
+illustrations 4 · typography 4 · English 4 · accessibility 4

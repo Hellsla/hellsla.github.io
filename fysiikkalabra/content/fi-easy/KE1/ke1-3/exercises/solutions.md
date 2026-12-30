@@ -24,9 +24,9 @@
 **Mallivastaus:** Ytimessä on $13$ protonia, joten järjestysluku on $13$. Tehtävän tietojen mukaan se on alumiinin järjestysluku. Elektroneja on $2 + 8 + 3 = 13$, joten atomi on neutraali.
 
 ## ke1-3-L1-04
-**Kysytty:** natriumatomin kuorimalli
+**Kysytty:** rikkiatomin kuorimalli
 **Periaate:** Elektronit täyttävät kuoret järjestyksessä K, L, M, ja K-kuorelle mahtuu kaksi ja L-kuorelle kahdeksan elektronia.
-**Mallivastaus:** Neutraalissa natriumatomissa on $11$ elektronia. Niistä $2$ on K-kuorella, $8$ L-kuorella ja $1$ M-kuorella.
+**Mallivastaus:** Neutraalissa rikkiatomissa on $16$ elektronia. Niistä $2$ on K-kuorella, $8$ L-kuorella ja $6$ M-kuorella.
 
 ## ke1-3-L1-05
 **Annettu:** kuvasta: kuorilla $2$, $8$ ja $5$ elektronia
@@ -106,12 +106,12 @@
 ## ke1-3-L3-03
 **Kysytty:** miksi boorin atomimassa ei ole kokonaisluku ja kuinka suuri osa atomeista on boori-11:tä
 **Periaate:** Atomimassa on alkuaineen luonnossa esiintyvien isotooppien painotettu keskiarvo, ja isotoopin atomimassa on lähellä sen massalukua.
-**Mallivastaus:** Luonnon boorissa on sekä boori-10- että boori-11-atomeja, joten atomimassa on näiden massojen painotettu keskiarvo eikä kokonaisluku. Lukujen $10$ ja $11$ väli on $1$, ja $10{,}81$ on $0{,}81$ yksikön päässä luvusta $10$. Siksi noin $0{,}81$ eli noin neljä viidesosaa atomeista on boori-11:tä. Tulos on järkevä, koska atomimassa on lähempänä lukua $11$.
+**Mallivastaus:** Luonnon boorissa on sekä boori-10- että boori-11-atomeja, joten atomimassa on näiden massojen painotettu keskiarvo eikä kokonaisluku. Merkitään boori-11:n osuutta kirjaimella $x$. Silloin $10(1 - x) + 11x = 10{,}81$, josta $10 + x = 10{,}81$ ja $x = 0{,}81$. Lukujen $10$ ja $11$ väli on $1$, ja $10{,}81$ on $0{,}81$ yksikön päässä luvusta $10$. Siksi noin $0{,}81$ eli noin neljä viidesosaa atomeista on boori-11:tä. Tulos on järkevä, koska atomimassa on lähempänä lukua $11$.
 
 ## ke1-3-L3-04
 **Kysytty:** näytteen X alkuaineet
 **Periaate:** Jokaisella alkuaineella on oma viivaspektrinsä, ja seoksen spektrissä näkyvät kaikkien aineiden viivat.
-**Mallivastaus:** X:ssä on viivat kohdissa $410$, $434$, $486$ ja $656\,\text{nm}$ kuten vedyllä sekä kohdassa $589\,\text{nm}$ kuten natriumilla. Heliumin viivoja ei näy. Keltainen viiva ei tule heliumista, koska heliumin viivat $447$, $502$ ja $668\,\text{nm}$ puuttuvat.
+**Mallivastaus:** X:ssä on viivat kohdissa $410$, $434$, $486$ ja $656\,\text{nm}$ kuten vedyllä sekä kohdassa $589\,\text{nm}$ kuten natriumilla. Keltainen viiva ei tule heliumista, koska heliumin muut viivat $447$, $502$ ja $668\,\text{nm}$ puuttuvat.
 
 ## ke1-3-L3-05
 **Kysytty:** näytteiden metallit ja viivojen syy

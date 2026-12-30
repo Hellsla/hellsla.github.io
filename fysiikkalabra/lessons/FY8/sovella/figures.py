@@ -89,7 +89,7 @@ def gm_distance():
     """fy8-s3 b: etäisyys r lähteestä ikkunaan, d ikkunasta teholliseen havaintokohtaan. d:n arvoa ei näytetä."""
     f = Fig("fy8-s3-gm", 368, "Periaatekuva, ei mittakaavassa. Vasemmalla pieni cesium-137-lähde, oikealla GM-putki, jonka "
             "vasemmassa päässä on ikkuna. Säteily leviää lähteestä ja osuu ikkunaan. Havaitseminen tapahtuu keskimäärin "
-            "putken sisällä, tehollisessa havaintokohdassa ikkunan takana. Mittanauha näyttää etäisyyden r lähteestä ikkunaan, "
+            "putken sisällä, tehollisessa havaintokohdassa ikkunan takana. Mittaviivat näyttävät etäisyyden r lähteestä ikkunaan, "
             "etäisyyden d ikkunasta havaintokohtaan ja niiden summan r + d.")
     sx, wx, ex, y = 80.0, 320.0, 420.0, 130.0
     for dy in (-60, -30, 0, 30, 60):

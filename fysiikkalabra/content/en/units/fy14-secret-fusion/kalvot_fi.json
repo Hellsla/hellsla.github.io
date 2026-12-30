@@ -1,0 +1,369 @@
+{
+ "title": "Salaiset alut: fuusiotutkimus 1950-luvulle",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Miksi se oli **salaista**?",
+    "**Pinch**, stellaraattori, tokamak",
+    "Väite ja sen **testaus**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Piilotettu energianlähde",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi hallitukset salasivat rauhanomaisen energianlähteen tutkimuksen?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "stars",
+   "title": "Tähdistä laboratorioon",
+   "left": [
+    {
+     "p": "**1920** Eddington: Aurinko rakentaa vedystä heliumia; puuttuva massa muuttuu energiaksi.",
+     "f": false
+    },
+    {
+     "math": "E = mc^2",
+     "f": false
+    },
+    {
+     "p": "**1934** ensimmäinen ihmisen aikaansaama fuusio kiihdyttimellä, mutta vain pieni osa ytimistä fuusioitui.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/beam",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Gamow (1928): tunneloituminen. Atkinson ja Houtermans (1929): tähtien fuusionopeudet. Bethe (1938–1939): Auringon reaktioketjut. Oliphant, Harteck ja Rutherford ampuivat deuteriumia deuteriumiin."
+  },
+  {
+   "type": "teoria",
+   "id": "war",
+   "title": "Sota ja salaisuus",
+   "left": [
+    {
+     "p": "**1938** fissio löydetään. **1945** atomipommi: ydinfysiikasta tulee turvallisuuskysymys.",
+     "f": false
+    },
+    {
+     "p": "**1952** ensimmäinen vetypommi: fissiopommi kuumentaa vedyn niin, että se fuusioituu.",
+     "f": "g1"
+    },
+    {
+     "p": "Hallittu fuusio on hidasta ja tasaista, mutta **sama ydinfysiikka**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/years",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Klaus Fuchs myönsi pian vuoden 1950 jälkeen antaneensa atomisalaisuuksia Neuvostoliitolle; brittien fuusiotyö salattiin. Neuvostoliitossa Stalin allekirjoitti 5.5.1951 päätöksen fuusiolaboratoriosta Artsimovitšin johdolla."
+  },
+  {
+   "type": "ennusta",
+   "id": "p-secret",
+   "title": "Miksi salaista?",
+   "left": [
+    {
+     "p": "Noin 1950 Britannia, Yhdysvallat ja Neuvostoliitto salasivat **hallitun** fuusion tutkimuksen. **Mikä oli tärkein syy?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Reaktori voisi räjähtää kuin vetypommi"
+      },
+      {
+       "text": "Hallitukset piilottivat hinnan"
+      },
+      {
+       "text": "Liian lähellä aseita",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Fysiikka ja neutronit kytkevät sen aseisiin.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Sitoudu ja perustele; syyt näkyvät seuraavalla kalvolla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "reasons",
+   "title": "Salaisuuden syyt",
+   "left": [
+    {
+     "fig": "kalvo/reasons",
+     "f": false
+    },
+    {
+     "p": "**Ei** siksi, että reaktori voisi räjähtää: siinä on vain hyvin vähän polttoainetta.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Fuusiolaite tuottaa myös neutroneja, jotka voivat muuttaa uraanin plutoniumiksi, pommien polttoaineeksi."
+  },
+  {
+   "type": "pohdi",
+   "id": "huemul",
+   "title": "Saari Patagoniassa",
+   "left": [
+    {
+     "p": "**1951**: Argentiinan presidentti Perón sanoo Richterin saaneen aikaan hallittua fuusiota. **Mistä voisi tietää, onko tämä totta?**",
+     "f": false
+    },
+    {
+     "p": "Richter ei antanut tarkistettavia mittauksia. Vuonna 1952 Balseiron ryhmä tarkasti laboratorion: ydinreaktiota ei ollut.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/richter",
+     "f": false,
+     "credit": "Kuva: tuntematon tekijä, public domain, Wikimedia Commons"
+    }
+   ],
+   "cols": "c55",
+   "notes": "Richter oli luultavasti nähnyt kuumaa kaasua valokaaressa, aivan liian kylmää fuusioon. Väärä väite auttoi silti käynnistämään fuusio-ohjelmia muualla. Kuva: tuntematon tekijä, public domain."
+  },
+  {
+   "type": "teoria",
+   "id": "pinch",
+   "title": "Plasman puristaminen",
+   "left": [
+    {
+     "p": "Miljoonien asteiden polttoaine on **plasmaa**: seinä ei saa koskea siihen, mutta **magneettikenttä** voi työntää sitä.",
+     "f": false
+    },
+    {
+     "p": "**Z-pinch**: virta kulkee plasmapylvästä pitkin. **Theta-pinch**: virta kulkee pylvään ympäri kelassa.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pinch",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "squeeze",
+   "title": "Miksi se puristaa?",
+   "left": [
+    {
+     "p": "Z-pinchissa virta kulkee pylvästä pitkin. **Miksi tämä puristaa plasmaa kohti akselia?**",
+     "f": false
+    },
+    {
+     "p": "Virta synnyttää pylvästä kiertävän kentän; liikkuviin varauksiin kohdistuva voima suuntautuu akselille.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pinch",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "havainnoi",
+   "id": "unstable",
+   "title": "Se ei pysynyt paikallaan",
+   "left": [
+    {
+     "fig": "kalvo/bend",
+     "f": false
+    },
+    {
+     "p": "Puristettu pylväs taipui sivuun (**mutkaepävakaus**) tai kuroutui makkaraketjuksi (**makkaraepävakaus**) ja osui heti seinään.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Tämä tapahtui sekunnin murto-osassa."
+  },
+  {
+   "type": "teoria",
+   "id": "others",
+   "title": "Stellaraattori ja tokamak",
+   "left": [
+    {
+     "p": "**1951** Spitzerin **stellaraattori**: kahdeksikoksi taivutettu putki, jossa sivuttaisliikkeet kumoutuvat.",
+     "f": false
+    },
+    {
+     "p": "Moskovassa Tammin ja Saharovin renkaasta tuli **tokamak**; T-1 käynnistyi vuoden 1958 lopussa.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eight",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Richterin väite sai Spitzerin epäilemään ja suunnittelemaan. Atomienergiakomissio antoi hänelle 50 000 dollaria; Project Matterhornista tuli Princetonin plasmafysiikan laboratorio."
+  },
+  {
+   "type": "tilanne",
+   "id": "zeta",
+   "title": "ZETA: otsikko",
+   "left": [
+    {
+     "p": "**ZETA** (Harwell, 1957): noin miljoona neutronia pulssissa. Tammikuussa 1958 johtaja oli ”90-prosenttisen varma” niiden tulevan fuusiosta.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zeta",
+     "f": false,
+     "credit": "Kuva: UKAEA (tuntematon kuvaaja), public domain, Wikimedia Commons"
+    }
+   ],
+   "cols": "c55",
+   "notes": "Lehdistötilaisuuden 24.1.1958 piti John Cockcroft. Kuva: UKAEA, public domain."
+  },
+  {
+   "type": "ennusta",
+   "id": "p-zeta",
+   "title": "Väitteen testaaminen",
+   "left": [
+    {
+     "p": "Fuusioituva deuterium tuottaa neutroneja, mutta niin voivat muutamat hyvin nopeat ionitkin. **Mikä osoittaisi parhaiten, että plasma oli kuumaa?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Sama neutronienergia joka suuntaan",
+       "right": true
+      },
+      {
+       "text": "Hyvin suuri neutronien määrä"
+      },
+      {
+       "text": "Neutroneja vain virran kulkiessa"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Kuumassa plasmassa ionit liikkuvat satunnaisesti kaikkiin suuntiin.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zeta",
+     "f": false,
+     "credit": "Kuva: UKAEA (tuntematon kuvaaja), public domain, Wikimedia Commons"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "rose",
+   "title": "Neutronit puhuvat",
+   "left": [
+    {
+     "fig": "kalvo/neutrons",
+     "f": false
+    },
+    {
+     "p": "Vuonna 1958 Rose mittasi: nopeampia toiseen suuntaan, ja ero kääntyi virran mukana. Cockcroft julkaisi oikaisun.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Kuumassa plasmassa ionit liikkuvat satunnaisesti, joten neutronien keskienergia on sama kaikkiin suuntiin. Oikaisu julkaistiin 16.5.1958."
+  },
+  {
+   "type": "teoria",
+   "id": "geneva",
+   "title": "Geneve 1958: ovet avautuvat",
+   "left": [
+    {
+     "p": "Vuoteen 1958 mennessä kaikilla salaisilla ohjelmilla oli sama ongelma: epävakaa plasma. **Syyskuussa 1958** Yhdysvallat, Neuvostoliitto ja Britannia **purkivat** fuusiotutkimuksensa **salauksen**.",
+     "f": false
+    },
+    {
+     "p": "Salaisuudella oli hintansa: samoja kokeita toistettiin, ja tuloksia oli vaikea tarkistaa.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/years",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Toinen YK:n konferenssi atomienergian rauhanomaisesta käytöstä, 1.–13.9.1958."
+  },
+  {
+   "type": "sovella",
+   "id": "myth",
+   "title": "Mikä todistaa fuusion?",
+   "left": [
+    {
+     "p": "”Mittasimme neutroneja, siis plasma fuusioituu.” **Mitä puuttuu?**",
+     "f": false
+    },
+    {
+     "p": "Testi, joka erottaa syyt: neutronien energiat vastakkaisiin suuntiin tai lämpötilan suora mittaus.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/neutrons",
+     "f": true
+    }
+   ],
+   "cols": "c55"
+  }
+ ]
+}
