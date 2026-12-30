@@ -1043,5 +1043,7 @@
  "failure": {"en": "failure", "fi": "epäonnistuminen", "match": "failures?"},
  "pass-criterion": {"en": "pass criterion", "fi": "hyväksymisraja"},
  "margin": {"en": "margin", "fi": "turvamarginaali"},
- "parachute-nasa": {"en": "parachute", "fi": "laskuvarjo"}
+ "parachute-nasa": {"en": "parachute", "fi": "laskuvarjo"},
+ "claim": {"en": "claim", "fi": "väite"},
+ "outlier": {"en": "outlier", "fi": "poikkeava tulos"}
 }

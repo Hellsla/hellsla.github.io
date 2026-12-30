@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["graph"], ["mean"], ["range"], ["uncertainty"]],
+  "question": [],
+  "table": [["unit"]],
+  "graph": [["horizontal-axis"], ["vertical-axis"], ["axis-scale", "g1"], ["data-point", "g1"]],
+  "groups": [["mean", "g1"], ["range", "g1"]],
+  "uncertainty": [["uncertainty"], ["range"]],
+  "foil": [["significant-figure", "g2"], ["uncertainty", "g1"]],
+  "differ": [],
+  "errors": [["random-error"], ["systematic-error"], ["outlier", "g1"]],
+  "thermometer": [],
+  "predict": [["graph", "g1"]],
+  "claim": [["evidence"], ["conclusion"]],
+  "paragraph": [["source-of-error"], ["claim"]],
+  "alone": [["graph"]],
+  "check": [],
+  "log": [["mean"], ["uncertainty"], ["source-of-error"]]
+}}
