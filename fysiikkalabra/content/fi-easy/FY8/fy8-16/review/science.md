@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9f02ec56156dffbf
+CONTENT-HASH: 1cc2df0dcba44fa3
 
 ## Blocking
 
 ## Polish
+- inquiry.json (Prediction 2, prompt) — the bare observation "almost all galaxies recede" does not by itself rule out the centre option, which its feedback rejects because the Big Bang was not an explosion at one point; the old prompt had the same limit — asking which explanation agrees with the present understanding of the universe would make the choice exact.
 
 ## Checked
-- batch delta review: feedback, model answer, tarkistus solution and the two helium sentences. Recomputed: 0,0635/0,0060 = 10,6 ("yli kymmenkertainen"); c·z gives 1800 and 19 030 km/s; H₀d = 3150, 7700 and 19 250 km/s, so the galaxies lie 140–310 km/s off the 70 line ("muutamia satoja"); 18 000/250 = 72,0; 1/H₀ = 13,6 and 14,0 billion years. Three figures fit a line through a grid point and match exercise L3-05/L3-06. "Tavallisen aineen massasta" is the right condition for 25 % helium (n:p = 1:7), the same in theory and summary. One correct option, the other feedbacks right. Hash the same at the start and the end.
+- batch delta review: Prediction 2 prompt and gravity option; both claims right (almost all, not all, galaxies recede; repulsion by gravity is wrong at any distance), one option marked correct, every feedback still answers its option, and it agrees with the Theory part on expansion. The model answer on gold changed by a comma only; its physics is untouched.

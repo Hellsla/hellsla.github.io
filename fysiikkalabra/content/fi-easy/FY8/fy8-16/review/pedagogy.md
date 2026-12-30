@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9f02ec56156dffbf
+CONTENT-HASH: 1cc2df0dcba44fa3
+
+Round: 1
+Mode: delta
 
 ## Blocking
 
 ## Polish
-- inquiry.json, transfer/graph task "Lue Hubblen vakio kuvaajasta", solution: "Vastauksessa on kolme merkitsevää numeroa, koska suora kulkee ruudukon pisteen $(250\,\text{Mpc};\ 18\,000\,\text{km/s})$ kautta." A grid point does not by itself give three figures; say that the grid point is taken as exact to three figures when the graph is read.
-- inquiry.json, Ennuste 2 prompt (older than this change): "Lähes kaikki galaksit loittonevat meistä, ja sitä nopeammin, mitä kauempana ne ovat." answers Ennuste 1 if the closed box is opened first. Fix: "Lähes kaikki galaksit loittonevat meistä. Mikä selitys sopii havaintoon?"
+- content/fi-easy/FY8/fy8-16/lesson.md:139 — comma in "niin kauan, kuin" (the same phrase was corrected in inquiry.json) — "Fuusio vapauttaa energiaa vain niin kauan kuin syntyvä ydin on tiiviimmin sidottu kuin lähtöytimet."
 
 ## Checked
-- batch delta review: feedback wording, "Suora verrannollisuus", 72,0 solution against answer and tolerance, "tavallisen aineen massasta" (text and summary), captures of figures 6 and 12; all clear and consistent.
+- batch delta review: Ennuste 2 no longer gives away Ennuste 1 (distance–speed relation) in its prompt or distractor; the shortened distractor stays a plausible misconception and its feedback still answers it. "niin kauan kuin" in the model answer is correct.

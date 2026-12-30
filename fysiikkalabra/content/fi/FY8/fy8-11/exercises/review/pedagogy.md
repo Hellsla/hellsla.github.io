@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5f0f07bc1d5ae624
+CONTENT-HASH: 0d684157159cd45e
 
 Round: 1
+Mode: delta
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, L3 binding-energy Järkevyys: "as in the fission of heavy nuclei" gives a precise comparison in place of the vague "nuclear reactions"; consistent with the lesson.
+- Delta: "vain yhtä radionuklidia" makes the single-nuclide assumption unambiguous.
+- Delta: "Kaksi ... pistettä ... antavat" fixes the agreement.
 - Hash identical at start and end.

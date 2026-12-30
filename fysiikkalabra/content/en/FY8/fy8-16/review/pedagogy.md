@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f1c1fbf63d6ce24c
+CONTENT-HASH: f7e1133143ca289f
+
+Round: 1
+Mode: delta
 
 ## Blocking
 
 ## Polish
-- Simulation at 390 px (older than this change): two boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge them, or name the first after what only it holds.
 
 ## Checked
-- batch delta review: prediction feedback, "Direct proportionality", ordinary-matter 25 %, graph solution 72.0 and recoloured figures (captures) are clear and consistent.
+- batch delta review: Ennuste 2 no longer gives away Ennuste 1 (distance–speed relation) in its prompt or distractor; the shortened distractor stays a plausible misconception and its feedback still answers it.

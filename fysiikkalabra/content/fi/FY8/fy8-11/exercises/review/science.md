@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5f0f07bc1d5ae624
+CONTENT-HASH: 0d684157159cd45e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: one changed sentence in the reasonableness check of L2-09; unchanged tasks stand on the earlier PASS.
-- Right: hundreds of MeV is the scale of heavy-nucleus fission, not of nuclear reactions in general (D–T fusion 17,6 MeV in the lesson), so the new wording removes an over-general claim.
-- Recomputed in the same paragraph: 0,9 MeV · 236 = 212 MeV, about 210 MeV; the result 200 · 0,8 MeV = 160 MeV is of the same scale.
-- Agrees with the lesson's 200 MeV per fission.
+- Delta review: only the changed lines and what they touch were judged.
+- Activity task: "vain yhtä radionuklidia" states the condition for one half-life exactly; from the figure's 5,0 h, 5 h · log₂(1000) = 49,8 h, so 50 h agrees.
+- L3-04, reading the graph: "antavat" is grammar only. Recomputed fit: slope −0,02285 1/a, A₀ = 30 060 TBq/t, half-life 30,3 a, 249,7 a; the two end points give 30,6 a and 251 a, so "suunnilleen saman suoran" holds.
 - Hash the same at start and end.
