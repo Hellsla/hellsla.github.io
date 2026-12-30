@@ -111,16 +111,16 @@
       "choices": [
         {
           "text": "Bea: altaassa, koska siinä on enemmän vettä ja vesi painaa enemmän.",
-          "feedback": "Altaan vesi painaa kokonaisuutena enemmän, mutta paino jakautuu myös tuhat kertaa suuremmalle pohjalle. Paine on voima jaettuna alalla, $p = F/A$. Teoriatiivistelmässä vesipatsaan paino jaetaan sen pohjan alalla; katso, mitä alalle käy."
+          "feedback": "Altaan vesi painaa kokonaisuutena enemmän, mutta paino jakautuu myös tuhat kertaa suuremmalle pohjalle. Paine on voima jaettuna alalla, $p = F/A$. Teoria-osassa vesipatsaan paino jaetaan sen pohjan alalla; katso, mitä alalle käy."
         },
         {
           "text": "Aino: paine on sama, koska jokaisen pohjan kohdan yläpuolella on yhtä korkea vesipatsas.",
           "correct": true,
-          "feedback": "Juuri näin: paine riippuu siitä, kuinka korkea ja kuinka tiheä nestepatsas kohdan yläpuolella on, ei astian leveydestä. Teoriatiivistelmä johtaa tämän vesipatsaan painosta: pinta-ala supistuu pois."
+          "feedback": "Juuri näin: paine riippuu siitä, kuinka korkea ja kuinka tiheä nestepatsas kohdan yläpuolella on, ei astian leveydestä. Teoria-osassa tämä johdetaan vesipatsaan painosta: pinta-ala supistuu pois."
         },
         {
           "text": "Cem: putkessa, koska kapea putki keskittää veden painon pienelle alalle.",
-          "feedback": "Putken vesi painaa vähemmän, ja se jakautuu pienemmälle alalle. Pienempi paino ja pienempi ala kumoavat toisensa täsmälleen, kun vesi on yhtä korkealla. Teoriatiivistelmässä näet, miksi pinta-ala supistuu pois."
+          "feedback": "Putken vesi painaa vähemmän, ja se jakautuu pienemmälle alalle. Pienempi paino ja pienempi ala kumoavat toisensa täsmälleen, kun vesi on yhtä korkealla. Teoria-osassa näet, miksi pinta-ala supistuu pois."
         }
       ]
     },

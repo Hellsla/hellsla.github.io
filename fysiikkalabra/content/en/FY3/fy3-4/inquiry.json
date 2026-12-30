@@ -115,16 +115,16 @@
       "choices": [
         {
           "text": "Bea: in the pool, because it has more water and the water weighs more.",
-          "feedback": "The water in the pool does weigh more in total, but the weight is also spread over a bottom that is a thousand times larger. Pressure is force divided by area, $p = F/A$. In the theory summary the weight of the column of water is divided by the area of its base; see what happens to the area."
+          "feedback": "The water in the pool does weigh more in total, but the weight is also spread over a bottom that is a thousand times larger. Pressure is force divided by area, $p = F/A$. In the Theory section the weight of the column of water is divided by the area of its base; see what happens to the area."
         },
         {
           "text": "Aino: the pressure is the same, because above every point of the bottom there is a column of water of the same height.",
           "correct": true,
-          "feedback": "Exactly: the pressure depends on how tall and how dense the column of liquid above the point is, not on the width of the container. The theory summary derives this from the weight of the column of water: the area cancels."
+          "feedback": "Exactly: the pressure depends on how tall and how dense the column of liquid above the point is, not on the width of the container. The Theory section derives this from the weight of the column of water: the area cancels."
         },
         {
           "text": "Cem: in the tube, because the narrow tube concentrates the weight of the water on a small area.",
-          "feedback": "The water in the tube weighs less, and it is spread over a smaller area. When the water is at the same height, the smaller weight and the smaller area cancel each other exactly. In the theory summary you can see why the area cancels."
+          "feedback": "The water in the tube weighs less, and it is spread over a smaller area. When the water is at the same height, the smaller weight and the smaller area cancel each other exactly. In the Theory section you can see why the area cancels."
         }
       ]
     },
