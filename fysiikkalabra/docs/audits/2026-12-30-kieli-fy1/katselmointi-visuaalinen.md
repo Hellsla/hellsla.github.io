@@ -1,4 +1,6 @@
-VERDICT: FAIL
+VERDICT: PASS
+
+First batch: FAIL (findings below), all four fixed and confirmed in the second batch. Overall verdict: PASS.
 
 Visual and editorial delta review of the FY1 language edit (`git diff f127a512 HEAD`), from the built preview pages.
 
@@ -20,3 +22,25 @@ No other findings in the changed regions: no clipped or overlapping text, no ove
 - Samples of changed text at 390 px: fi-easy fy1-1, 2, 3, 4, 6, 7; English fy1-2, 3, 8.
 - The Finnish changed strings were also read in `vanha-uusi.md` (new side, changed words with context). Matching by text missed a few blocks per page (formula-split sentences, slide and figure strings); those were read in the source.
 - Not judged: B rows and fy1-1 `check-c2` (waiting for the teacher), the old 390 px reading-mode errors of the slides, text alternatives (not visible). Layout check at four widths not repeated.
+
+## Second batch
+
+VERDICT: PASS
+
+Range `git diff 499d09f4 HEAD -- content lessons`, pages rebuilt from HEAD.
+
+**First-batch findings, all fixed and confirmed**
+1. fy1-1 feedback now reads "ilmoitetuista luvuista" (confirmed on the page's text).
+2. The fy1-1 worked example asks "Kuinka moninkertainen …" (390 px).
+3. The fy1-6 criterion has the new wording (confirmed in `inquiry.json:562`; no separate capture of that row).
+4. The fy1-4 prediction 2 feedback has no parentheses and wraps cleanly at 390 px.
+
+**New text looked at** (own captures, one at a time)
+- fy1-3 slide `toistettavuus`, fi, en and en-fi, at 1920x1080 and in 390 px reading mode: all four labels fit under their targets, no overlap or clipping.
+- fy1-1 check-c2 options (fi, fi-easy), fy1-6 exit ticket and fy1-3 self-assessment list (past tense, fi) at 390 px.
+- fy1-3 Teoria "Toistettavuus ja oikeellisuus", its "Pysähdy ja mieti" and Tiivistelmä at 390 px; opening question and learning goals at 390 and 1280 px.
+- fy1-2 "Selitä ja sovella": it shows as "5. Selitystehtävä: Selitä ja sovella" (the data title "4. Selitä ja sovella" is not what the page prints) and wraps to two lines without trouble.
+- Samples of "Opiskelija / Opiskelijat" task texts in fy1-2, 3, 7 and 8 at 390 px.
+- The added Finnish and fi-easy text of the diff was read once as changed segments (word diff): no spelling or typing errors seen.
+
+No new findings. Layout checks over the pages were not repeated.
