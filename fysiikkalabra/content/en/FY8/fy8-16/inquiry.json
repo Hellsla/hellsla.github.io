@@ -92,7 +92,7 @@
         "after": "teoria-osa",
         "pending": "The feedback opens when you have read the part “The universe is expanding” of the Theory summary."
       },
-      "prompt": "Almost all galaxies recede from us, and the faster the farther away they are. Which explanation fits the observation?",
+      "prompt": "Almost all galaxies recede from us. Which explanation fits the observation?",
       "choices": [
         {
           "text": "The Milky Way is at the centre from which the Big Bang started, and the other galaxies are flying away from it.",
@@ -104,7 +104,7 @@
           "feedback": "Correct. When all distances grow in the same proportion, a galaxy that is twice as far away moves twice as far in the same time, whichever galaxy the observer is in. The expansion has no centre."
         },
         {
-          "text": "The gravity of the Milky Way repels the other galaxies, and the repulsion is greater the farther away they are.",
+          "text": "The gravity of the Milky Way repels the other galaxies, pushing them away.",
           "feedback": "Gravity pulls objects towards each other and does not repel them, and it weakens as the distance grows. Galaxies recede because space itself expands; gravity, on the contrary, holds galaxies and galaxy clusters together."
         }
       ]

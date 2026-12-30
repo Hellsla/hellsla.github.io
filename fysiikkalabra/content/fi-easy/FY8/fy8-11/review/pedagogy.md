@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 254445a9b862e024
+CONTENT-HASH: 47371ecc3a026e50
+
+Round: 1
+Mode: delta
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the round 2 Blocking sentence now states the condition correctly ("Jos protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissiossa), ...") and reads on into the next sentences; listed figures at 390 px legible.
+- batch delta review: the chain-reaction prompt word order ("on suunnilleen") is now natural; numbers, choices and feedback unaffected.
