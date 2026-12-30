@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5ae2cc26696d5390
+CONTENT-HASH: 4c7c27a37bbdc77b
 
 ## Blocking
 
-None.
-
 ## Polish
 
-None.
-
 ## Checked
-
-batch delta review: feedback openings, the two-thirds clarification, the horizontal-oscillation note in the how-to and the "transparent substance" Brewster wording are consistent across theory and summary.
+batch delta review of the 121.8 language corrections: one polarising film (instead of two) for testing polarisation is correct and clear in its paragraph.
