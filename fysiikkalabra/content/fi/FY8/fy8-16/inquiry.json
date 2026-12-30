@@ -114,7 +114,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse galaksi. Vertaa sen vedyn viivoja laboratorion viivoihin, ja kokoa kuvaajaan galaksien nopeudet etäisyyden funktiona. Sovita lopuksi pisteisiin origon kautta kulkeva suora.",
-      "howto": "Valitse *Galaksi*-valikosta galaksi $1$–$8$. Kartalla valittu galaksi on ympyröity, ja siitä kulkee Linnunrataan valoaalto, jonka aallonpituus venyy matkalla. Spektrikuvassa ylempänä ovat vedyn absorptioviivat laboratoriossa ja alempana samat viivat galaksin valossa; katkoviiva näyttää punaisen $\\text{H}\\alpha$-viivan siirtymän. Lukemissa ovat galaksin etäisyys $d$, $\\text{H}\\alpha$-viivan aallonpituus ja siirtymä $\\Delta\\lambda$, punasiirtymä $z$ ja nopeus $v$. Jokainen valitsemasi galaksi jättää kuvaajaan pisteen $(d, v)$. Liukusäätimellä *Suoran kulmakerroin $H_0$* käännät origon kautta kulkevaa suoraa $v = H_0\\,d$. Säädä suora kulkemaan pisteiden keskeltä. *Nopeus* muuttaa vain valoaallon liikettä, ja *Tyhjennä kuvaaja* poistaa pisteet.",
+      "howto": "Valitse *Galaksi*-valikosta galaksi $1$–$8$. Kartalla valittu galaksi on ympyröity, ja siitä kulkee Linnunrataan valoaalto, jonka aallonpituus venyy matkalla. Spektrikuvassa ylempänä ovat vedyn absorptioviivat laboratoriossa ja alempana samat viivat galaksin valossa; katkoviiva näyttää punaisen $\\text{H}\\alpha$-viivan siirtymän. Lukemista näet galaksin etäisyyden $d$, $\\text{H}\\alpha$-viivan aallonpituuden ja siirtymän $\\Delta\\lambda$, punasiirtymän $z$ ja nopeuden $v$. Jokainen valitsemasi galaksi jättää kuvaajaan pisteen $(d, v)$. Liukusäätimellä *Suoran kulmakerroin $H_0$* käännät origon kautta kulkevaa suoraa $v = H_0\\,d$. Säädä suora kulkemaan pisteiden keskeltä. *Nopeus* muuttaa vain valoaallon liikettä, ja *Tyhjennä kuvaaja* poistaa pisteet.",
       "model": "Galaksit ja niiden etäisyydet ovat keksittyjä, mutta niiden nopeudet noudattavat Hubblen ja Lemaîtren lakia, johon on lisätty jokaisen galaksin oma liike, muutamia satoja kilometrejä sekunnissa. Etäisyydet oletetaan tarkasti tunnetuiksi, ikään kuin ne olisi mitattu esimerkiksi supernovien kirkkauden avulla. Punasiirtymät ovat pieniä, alle $0{,}1$, joten nopeus on $v = cz$. Kartta näyttää galaksien suunnat ja etäisyydet suunnilleen oikeassa suhteessa, ja valoaallon venyminen on liioiteltu kahdeksankertaiseksi. Lukemat ovat mallin arvoja eivätkä mittauksia.",
       "calc": "Jokainen vedyn viiva näkyy aallonpituudella $\\lambda = \\lambda_0\\,(1 + z)$, joten punasiirtymä on $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ ja nopeus $v = cz$, missä $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Laboratorion aallonpituudet ovat $\\text{H}\\alpha$ $656{,}3\\,\\text{nm}$, $\\text{H}\\beta$ $486{,}1\\,\\text{nm}$, $\\text{H}\\gamma$ $434{,}0\\,\\text{nm}$ ja $\\text{H}\\delta$ $410{,}2\\,\\text{nm}$. Suoran kulmakertoimesta lasketaan aika $\\tfrac{1}{H_0}$ sijoittamalla $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$ ja $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$; se näytetään miljardeina vuosina."
     },
@@ -170,7 +170,7 @@
       ],
       "question": {
         "type": "numeric",
-        "prompt": "Säädä liukusäädintä $H_0$, kunnes suora kulkee pisteiden keskeltä niin, että pisteitä jää suunnilleen yhtä paljon suoran kummallekin puolelle. Mikä on sovituksesi antama Hubblen vakio yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$?",
+        "prompt": "Säädä liukusäädintä $H_0$, kunnes suora kulkee pisteiden keskeltä niin, että pisteitä jää suunnilleen yhtä paljon suoran kummallekin puolelle. Minkä arvon saat sovituksestasi Hubblen vakiolle yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$?",
         "answer": 70,
         "unit": "km/s/Mpc",
         "tolerance": 0.07,
@@ -224,7 +224,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeen mallin arvoihin ja teoriaan. Palaa sitten alun kysymykseen: mitä galaksien punasiirtymä kertoo maailmankaikkeuden menneisyydestä, ja miksi se ei tarkoita, että olisimme keskipisteessä?",
+      "prompt": "Vertaa ennusteitasi simulaatiosta saamiisi arvoihin ja teoriaan. Palaa sitten alun kysymykseen: mitä galaksien punasiirtymä kertoo maailmankaikkeuden menneisyydestä, ja miksi se ei tarkoita, että olisimme keskipisteessä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -253,7 +253,7 @@
         },
         {
           "text": "Iän arvio on $\\tfrac{1}{2H_0}$ eikä $\\tfrac{1}{H_0}$, joten tulos pitää puolittaa.",
-          "feedback": "Arvio $t = \\tfrac{d}{v} = \\tfrac{1}{H_0}$ olettaa vakionopeuden, ja se on tässä tarkoitus. Puolittaminen ei korjaisi tuhatkertaista virhettä. Virhe on yksiköissä: megaparsek on metreinä mutta nopeus kilometreinä sekunnissa."
+          "feedback": "Arviossa $t = \\tfrac{d}{v} = \\tfrac{1}{H_0}$ nopeus oletetaan vakioksi, ja se on tässä tarkoitus. Puolittaminen ei korjaisi tuhatkertaista virhettä. Virhe on yksiköissä: megaparsek on metreinä mutta nopeus kilometreinä sekunnissa."
         },
         {
           "text": "Sekunnit on muutettu vuosiksi väärin, sillä vuodessa on $3{,}156 \\cdot 10^{4}\\,\\text{s}$.",
@@ -315,7 +315,7 @@
         },
         {
           "text": "Säteily menettää energiaa törmäillessään matkalla galaksien välisiin kaasupilviin.",
-          "feedback": "Kun atomit syntyivät, vapaita elektroneja, joista fotonit olivat sironneet, jäi hyvin vähän. Siksi säteily on kulkenut sen jälkeen lähes törmäilemättä. Aallonpituudet ovat kasvaneet, koska avaruus laajenee ja venyttää niitä."
+          "feedback": "Fotonit olivat sironneet vapaista elektroneista, mutta kun atomit syntyivät, vapaita elektroneja jäi hyvin vähän. Siksi säteily on kulkenut sen jälkeen lähes törmäilemättä. Aallonpituudet ovat kasvaneet, koska avaruus laajenee ja venyttää niitä."
         },
         {
           "text": "Säteilyä lähettää nyt kylmä pöly, joka on jäähtynyt lähelle absoluuttista nollapistettä.",

@@ -243,7 +243,7 @@ Lähde: laskettu NIST XCOM -tietokannan vaimennuskertoimista kapealle säteelle,
 Yhtälö koskee vain fotonisäteilyä. Alfa- ja beetahiukkaset menettävät energiaansa vähitellen jokaisessa ionisaatiossa, joten niillä on kantama: tietyn paksuuden jälkeen yksikään ei pääse läpi.
 
 ### Fotonin kolme vuorovaikutusta aineessa
-Gamma- tai röntgenfotoni ei menetä energiaansa vähitellen, vaan se poistuu säteestä yksittäisessä vuorovaikutuksessa. Tärkeimpiä vuorovaikutuksia on kolme. Kaksi ensimmäistä on kohdattu FY8:n aiemmissa luvuissa, ja parinmuodostukseen palataan luvussa *Standardimalli: perushiukkaset ja vuorovaikutukset*. Kussakin syntyy nopea elektroni, parinmuodostuksessa myös positroni, ja vasta nämä varatut hiukkaset ionisoivat ympäristöään.
+Gamma- tai röntgenfotoni ei menetä energiaansa vähitellen, vaan se poistuu säteestä yksittäisessä vuorovaikutuksessa. Tärkeimpiä vuorovaikutuksia on kolme. Kahteen ensimmäiseen on tutustuttu FY8:n aiemmissa luvuissa, ja parinmuodostukseen palataan luvussa *Standardimalli: perushiukkaset ja vuorovaikutukset*. Kussakin syntyy nopea elektroni, parinmuodostuksessa myös positroni, ja vasta nämä varatut hiukkaset ionisoivat ympäristöään.
 
 | Vuorovaikutus | Mitä tapahtuu | Milloin todennäköisin |
 | --- | --- | --- |

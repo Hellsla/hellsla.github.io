@@ -4,14 +4,14 @@
 **Perustelu:** Valosähköisessä ilmiössä yksi fotoni irrottaa yhden elektronin. Elektronin suurin liike-energia on $E_\text{k,max} = hf - W$, joka riippuu vain taajuudesta ja irrotustyöstä, ei intensiteetistä. Kun intensiteetti kaksinkertaistetaan, metalliin osuu sekunnissa kaksi kertaa niin monta fotonia, joten myös irtoavia elektroneja on sekunnissa kaksi kertaa niin paljon. Vaihtoehto, jossa liike-energia kaksinkertaistuu, perustuu virheelliseen käsitykseen, että kirkkaampi valo antaa jokaiselle elektronille enemmän energiaa; energia kasvaisi vain taajuuden kasvaessa.
 
 ### b)
-**Perustelu:** Pysäytysjännitteelle $eU_\text{s} = hf - W$, joten kuvaajan suora leikkaa vaaka-akselin kynnystaajuudella $f_0$, jolla $hf_0 = W$. Jatkamalla suoraa kohti jännitettä $0$ saadaan $f_0 \approx 5{,}6 \cdot 10^{14}\,\text{Hz}$, joten $W = hf_0$. Sijoitus:
+**Perustelu:** Pysäytysjännitteelle $eU_\text{s} = hf - W$, joten kuvaajan suora leikkaa vaaka-akselin kynnystaajuudella $f_0$, jolla $hf_0 = W$. Kun suoraa jatketaan vaaka-akselille eli jännitteeseen $0$, saadaan $f_0 \approx 5{,}6 \cdot 10^{14}\,\text{Hz}$, joten $W = hf_0$. Sijoitus:
 
 $$\begin{aligned} W &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 5{,}6 \cdot 10^{14}\,\text{Hz} \\ &\approx 3{,}7 \cdot 10^{-19}\,\text{J} \\ &\approx 2{,}3\,\text{eV} \end{aligned}$$.
 
 Vaihtoehto $2{,}3 \cdot 10^{-19}\,\text{J}$ syntyy, kun elektronivoltteina saatu luku $2{,}3$ tulkitaan jouleiksi, ja vaihtoehto $3{,}7\,\text{eV}$, kun jouleina saatu luku tulkitaan elektronivolteiksi. Kynnystaajuus $5{,}6 \cdot 10^{14}$ on taajuus, ei energia.
 
 ### c)
-**Perustelu:** Kun jatkuvan spektrin valo kulkee kaasun läpi, kaasun atomit absorboivat vain fotoneja, joiden energia on täsmälleen jonkin atomin kahden energiatason erotus. Näiden aallonpituuksien kohdalla spektriin jää tummia viivoja, ja viivojen paikat ovat alkuaineelle ominaiset.
+**Perustelu:** Kun jatkuvan spektrin valo kulkee kaasun läpi, kaasun atomit absorboivat vain fotoneja, joiden energia on täsmälleen atomin kahden energiatason erotus. Näiden aallonpituuksien kohdalla spektriin jää tummia viivoja, ja viivojen paikat ovat alkuaineelle ominaiset.
 
 Uudelleen emittoitu valo lähtee kaikkiin suuntiin, joten suoraan kulkevassa valossa viivat ovat tummia; ne eivät siis ole kaasun emissioviivoja.
 
@@ -43,7 +43,7 @@ Vaihtoehto $16\,\text{h}$ on neljä puoliintumisaikaa, jolloin aktiivisuus on vi
 **Perustelu:** Energioiden suhde on $\tfrac{200 \cdot 10^{6}\,\text{eV}}{4\,\text{eV}} = 5 \cdot 10^{7}$. Ydinreaktiossa energia tulee ytimen sidosenergioiden muutoksesta, joka on miljoonia kertoja niin suuri kuin kemiallisten sidosten energian muutos kemiallisessa reaktiossa. Vaihtoehto $50$ syntyy, kun etuliite mega ($10^{6}$) unohdetaan ($200 : 4$); $5 \cdot 10^{4}$ syntyy, kun $200\,\text{MeV}$ tulkitaan kiloelektronivolteiksi; $5 \cdot 10^{10}$ syntyy, kun $200\,\text{MeV}$ luetaan gigaelektronivolteiksi ($200 \cdot 10^{9} : 4$).
 
 ### i)
-**Perustelu:** Ekvivalenttiannos on $H = w_\text{R} D$: alfasäteilylle $20 \cdot 1{,}0\,\text{mGy} = 20\,\text{mSv}$ ja gammasäteilylle $1{,}0\,\text{mSv}$. Painotuskerroin kuvaa sitä, että alfahiukkanen ionisoi lyhyellä matkalla tiheästi ja vaurioittaa soluja enemmän samalla absorboituneella energialla. Absorboitunut annos ei muutu, koska se mittaa vain kudokseen jäänyttä energiaa massayksikköä kohti. Väite yhtä suurista ekvivalenttiannoksista unohtaa painotuksen, ja gammasäteilyn läpäisykyky ei kasvata ekvivalenttiannosta.
+**Perustelu:** Ekvivalenttiannos on $H = w_\text{R} D$: alfasäteilylle $20 \cdot 1{,}0\,\text{mGy} = 20\,\text{mSv}$ ja gammasäteilylle $1{,}0\,\text{mSv}$. Painotuskerroin kuvaa sitä, että alfahiukkanen ionisoi lyhyellä matkalla tiheästi ja vaurioittaa soluja enemmän samalla absorboituneella energialla. Absorboitunut annos ei muutu, koska se mittaa vain kudokseen jäänyttä energiaa massayksikköä kohti. Yhtä suuria ekvivalenttiannoksia koskevassa väitteessä painotuskerrointa ei ole otettu huomioon. Gammasäteilyn läpäisykyky ei kasvata ekvivalenttiannosta.
 
 ### j)
 **Perustelu:** Beeta miinus -hajoamisessa heikko vuorovaikutus muuttaa neutronin $\text{udd}$ yhden kvarkin $\text{d}$ kvarkiksi $\text{u}$, jolloin neutronista tulee protoni $\text{uud}$; samalla syntyy W-bosoni, joka muuttuu elektroniksi ja antineutriinoksi. Varaus ja leptoniluku säilyvät. Vahva vuorovaikutus ei muuta kvarkin lajia, ja suunta $\text{u} \to \text{d}$ olisi protonin muuttuminen neutroniksi. Sähkömagneettinen vuorovaikutus ei muuta kvarkkia leptoniksi.
@@ -284,7 +284,7 @@ Yksi syy on, että LEDin valon spektri on leveä ja LED alkaa tuottaa valoa liki
 - Kohdassa d muu perusteltu virhelähde (esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö), kunhan sen vaikutuksen suunta on perusteltu oikein. Täyttää rastit *Nimesin virhelähteen ja kirjoitin, siirtääkö se …* ja *Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen …*.
 - Kohdassa b pienimmän neliösumman suoran kulmakerroin; tulos $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Luin kulmakertoimen tai muun suureen kuvaajalta …*.
 - Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}0{,}8 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Laskin epävarmuudeksi ääriarvojen eron puolikkaan*.
-- Kohdassa d perusteltu huomio, että poikkeama mahtuu mittausepävarmuuteen: c-kohdan jyrkin ja loivin suora leikkaavat pystyakselin origon eri puolilla, joten myös origon kautta kulkeva suora sopii virhepalkkeihin. Se ansaitsee samat pisteet. Täyttää rastit *Nimesin virhelähteen ja kirjoitin, siirtääkö se …* ja *Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen …*.
+- Kohdassa d perusteltu huomio, että poikkeama mahtuu mittausepävarmuuteen: c-kohdan jyrkin ja loivin suora leikkaavat pystyakselin origon eri puolilla, joten myös origon kautta kulkeva suora sopii virhepalkkeihin. Siitä saa samat pisteet. Täyttää rastit *Nimesin virhelähteen ja kirjoitin, siirtääkö se …* ja *Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen …*.
 
 ## fy8-k3
 
@@ -388,7 +388,7 @@ Yksi syy on, että LEDin valon spektri on leveä ja LED alkaa tuottaa valoa liki
 ### c)
 **Annettu:** $T_{1/2} = 3{,}2\,\text{min}$, $N_0 = 800$, $t = 15\,\text{min}$
 **Kysytty:** hajoamisvakio $\lambda$ ja pulssien lukumäärä $N$ hetkellä $t = 15\,\text{min}$ alkavassa $30\,\text{s}$:n ikkunassa
-**Periaate:** Puoliintumisaika ja hajoamisvakio liittyvät toisiinsa, ja hajoamislaki antaa lukumäärän ajan funktiona. Ikkunan pituus on sama kuin mittauksissa, joten alkuarvo $N_0$ on mittausikkunan lukumäärä.
+**Periaate:** Puoliintumisaika ja hajoamisvakio liittyvät toisiinsa, ja hajoamislaki antaa lukumäärän ajan funktiona. Laskenta-aika on sama kuin mittauksissa, joten alkuarvona $N_0$ voi käyttää samassa ajassa laskettua lukumäärää.
 **Kaava:** Hajoamislaki $N = N_0 e^{-\lambda t}$. Puoliintumisajan kuluttua $N = \tfrac{N_0}{2}$, joten $$\begin{aligned} \tfrac{N_0}{2} &= N_0 e^{-\lambda T_{1/2}} \\ \tfrac{1}{2} &= e^{-\lambda T_{1/2}} \\ \ln 2 &= \lambda T_{1/2} \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \end{aligned}$$ ja ennuste lasketaan laista $N = N_0 e^{-\lambda t}$.
 **Muunnokset:** Aika pysyy minuutteina, koska $\lambda$ ja $t$ ovat samassa yksikössä.
 **Sijoitus:** $\lambda = \dfrac{0{,}693}{3{,}2\,\text{min}} \approx 0{,}217\,\text{min}^{-1}$. Eksponentti on $\lambda t = 0{,}217\,\text{min}^{-1} \cdot 15\,\text{min} = 3{,}25$, joten $N = 800 \cdot e^{-3{,}25} \approx 800 \cdot 0{,}0386 \approx 31$
@@ -479,7 +479,7 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 ### b)
 **Annettu:** vetykaasu perustilassa $n = 1$
 **Kysytty:** miksi näkyvän valon alueella ei ole absorptioviivoja ja pisin absorboituva aallonpituus
-**Periaate:** Ellei fotoni ionisoi atomia, atomi absorboi sen vain, jos fotonin energia on täsmälleen jonkin sallitun tasoparin energiaero. Perustilassa olevan atomin pienin mahdollinen energianotto on siirtymä $1 \to 2$.
+**Periaate:** Ellei fotoni ionisoi atomia, atomi absorboi sen vain, jos fotonin energia on täsmälleen jonkin sallitun tasoparin energiaero. Perustilassa oleva atomi ottaa vastaan pienimmän mahdollisen energian siirtymässä $1 \to 2$.
 **Kaava:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Muunnokset:** $E_2 - E_1 = -3{,}4\,\text{eV} + 13{,}6\,\text{eV} = 10{,}2\,\text{eV} = 1{,}634 \cdot 10^{-18}\,\text{J}$
 **Sijoitus:** Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}634 \cdot 10^{-18}\,\text{J}} \approx 1{,}216 \cdot 10^{-7}\,\text{m}$
@@ -498,7 +498,7 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 
 ### d)
 **Kysytty:** orbitaalin merkitys ja energioiden kvantittuminen
-**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltofunktiolla, jonka itseisarvon neliö kertoo löytymisen todennäköisyystiheyden. Atomissa rajoitettu aalto on seisova aalto.
+**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltofunktiolla, jonka itseisarvon neliö kertoo löytymisen todennäköisyystiheyden. Atomiin sidotun elektronin aalto on seisova aalto.
 **Mallivastaus:** Orbitaali on ytimen ympärillä oleva alue, jossa elektroni löytyy suurella todennäköisyydellä, esimerkiksi $90\,\%$. Se ei ole rata, eikä elektronilla ole tarkkaa paikkaa ja nopeutta samaan aikaan, toisin kuin Bohrin mallissa.
 
 Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt seisovat aallot mahtuvat atomiin. Jokaista sallittua seisovaa aaltoa vastaa tietty energia, ja siksi atomin energiat ovat erillisiä eli kvantittuneita eivätkä jatkuvia.
@@ -596,7 +596,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 ### c)
 **Annettu:** b-kohdan suora
 **Kysytty:** vaimennuskerroin $\mu$ ja puoliintumispaksuus $d_{1/2}$
-**Periaate:** Suoran $\ln R = \ln R_0 - \mu d$ kulmakerroin on $-\mu$. Puoliintumispaksuus on paksuus, joka puolittaa pulssinopeuden: $e^{-\mu d_{1/2}} = \tfrac{1}{2}$.
+**Periaate:** Suoran $\ln R = \ln R_0 - \mu d$ kulmakerroin on $-\mu$. Puoliintumispaksuus on kerroksen paksuus, joka puolittaa pulssinopeuden: $e^{-\mu d_{1/2}} = \tfrac{1}{2}$.
 **Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0;\ 4{,}78)$ ja $(24\,\text{mm};\ 2{,}05)$.
 **Kaava:** $$\begin{aligned} R &= R_0 e^{-\mu d} \\ \ln R &= \ln R_0 - \mu d \\ \mu &= -\dfrac{\Delta(\ln R)}{\Delta d} \\ \tfrac{R_0}{2} &= R_0 e^{-\mu d_{1/2}} \\ d_{1/2} &= \dfrac{\ln 2}{\mu} \end{aligned}$$
 **Muunnokset:** Ei tarvita; paksuus pysyy millimetreinä.
@@ -635,7 +635,7 @@ Mallissa säteilykimppu oletetaan kapeaksi ja fotonien energiat yhtä suuriksi. 
 ### Hyväksytään myös
 - Kohdassa b nettopulssinopeus paksuuden funktiona (suoraan, ei logaritmia) ja siihen sovitettu eksponenttikäyrä (esimerkiksi taulukkolaskennalla); tällöin $\mu$ saadaan sovitteen eksponentista. Täyttää rastit *Valitsin esitystavan, jolla eksponentiaalinen riippuvuus näkyy …* ja *Piirsin pisteisiin sopivan suoran tai käyrän …*.
 - Kohdassa d laskettu tulos $30\text{–}33\,\text{mm}$, kun se seuraa omasta $\mu$:n arvosta. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
-- Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu. Täyttää rastit *Laskin nettopulssien hajonnan pulssimäärien neliöjuuren avulla* ja *Laskin suhteellisen epävarmuuden prosentteina*.
+- Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) hyväksytään täysin pistein, kun se on perusteltu. Täyttää rastit *Laskin nettopulssien hajonnan pulssimäärien neliöjuuren avulla* ja *Laskin suhteellisen epävarmuuden prosentteina*.
 
 ## fy8-k7
 

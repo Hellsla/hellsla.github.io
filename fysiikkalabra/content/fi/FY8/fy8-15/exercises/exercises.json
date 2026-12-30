@@ -94,7 +94,7 @@
         },
         {
           "text": "Varaus on sama kuin elektronilla, koska vain leptoniluku on vastakkainen",
-          "feedback": "Antihiukkasella on vastakkainen varaus: positronin varaus on $+e$, elektronin $-e$. Pelkkä leptoniluvun merkki ei erota antihiukkasta, vaan kaikki varaukset kääntyvät."
+          "feedback": "Antihiukkasella on vastakkainen varaus: positronin varaus on $+e$, elektronin $-e$. Leptoniluvun lisäksi myös sähkövaraus on vastakkainen."
         },
         {
           "text": "Varaus on nolla, koska positroni kumoaa elektronin varauksen",
@@ -398,7 +398,7 @@
         "data",
         "model"
       ],
-      "text": "Lyijysuojassa gammafotoni voi ytimen lähellä muuttua elektroniksi ja positroniksi, jos sen energia on vähintään elektronin ja positronin lepoenergioiden summa.\n\nLepoenergia on kummallakin $m_e c^2 = 0{,}511\\,\\text{MeV}$. Taulukossa on suojaan osuvien gammafotonien energioita (tilanne on kuvitteellinen, energiat ovat gammaviivoista pyöristettyinä).\n\na) Mitkä taulukon fotoneista voivat synnyttää elektroni-positroniparin?\n\nb) Suurienergisin fotoni synnyttää parin. Fotonin energiasta lepoenergioiden jälkeen jäävä osa muuttuu liike-energiaksi, ja se jakautuu elektronin ja positronin kesken tasan. Ytimen liike-energia jätetään huomiotta. Laske elektronin liike-energia megaelektronivoltteina.\n\nc) Positroni hidastuu ja annihiloituu levossa olevaan elektroniin kahdeksi fotoniksi. Mikä on kunkin fotonin energia, ja miksi se ei riipu alkuperäisen fotonin energiasta?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Lyijysuojassa gammafotoni voi ytimen lähellä muuttua elektroniksi ja positroniksi, jos sen energia on vähintään elektronin ja positronin lepoenergioiden summa.\n\nLepoenergia on kummallakin $m_e c^2 = 0{,}511\\,\\text{MeV}$. Taulukossa on suojaan osuvien gammafotonien energioita (tilanne on kuvitteellinen, energiat ovat gammaviivoista pyöristettyinä).\n\na) Mitkä taulukon fotoneista voivat synnyttää elektroni-positroniparin?\n\nb) Suurienergisin fotoni synnyttää parin. Kun fotonin energiasta vähennetään lepoenergiat, loppuosa muuttuu liike-energiaksi, joka jakautuu elektronin ja positronin kesken tasan. Ytimen liike-energia jätetään huomiotta. Laske elektronin liike-energia megaelektronivoltteina.\n\nc) Positroni hidastuu ja annihiloituu levossa olevaan elektroniin kahdeksi fotoniksi. Mikä on kunkin fotonin energia, ja miksi se ei riipu alkuperäisen fotonin energiasta?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "answer": 0.797,
       "unit": "MeV",
       "tolerance": 0.02,

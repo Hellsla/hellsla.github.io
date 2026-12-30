@@ -215,7 +215,7 @@
     {
       "id": "fy8-4-L2-05",
       "level": 2,
-      "text": "Kaksoisrakokokeessa yksittäiset fotonit rekisteröidään varjostimella, joka on jaettu seitsemään yhtä leveään kaistaan. Taulukossa on kunkin kaistan osumamäärä, kun osumia on kertynyt yhteensä $N = 50$, $N = 500$ ja $N = 5000$. Kaista 4 on varjostimen keskellä.\n\na) Laske kaistan 4 osumien osuus kaikista osumista prosentteina kullakin kolmella $N$:n arvolla.\n\nb) Kuinka moninkertainen osumamäärä kaistalla 4 on kaistaan 3 verrattuna, kun $N = 5000$?\n\nc) Mikä pienin taulukon $N$:n arvo riittää siihen, että kirkkaat ja tummat kaistat erottuvat selvästi toisistaan? Perustele osumamäärillä.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kaksoisrakokokeessa yksittäiset fotonit rekisteröidään varjostimella, joka on jaettu seitsemään yhtä leveään kaistaan. Taulukossa on kunkin kaistan osumamäärä, kun osumia on kertynyt yhteensä $N = 50$, $N = 500$ ja $N = 5000$. Kaista 4 on varjostimen keskellä.\n\na) Laske kaistan 4 osumien osuus kaikista osumista prosentteina kullakin kolmella $N$:n arvolla.\n\nb) Kuinka moninkertainen osumamäärä kaistalla 4 on kaistaan 3 verrattuna, kun $N = 5000$?\n\nc) Mikä on pienin taulukon $N$:n arvo, jolla kirkkaat ja tummat kaistat erottuvat selvästi toisistaan? Perustele osumamäärillä.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"

@@ -277,7 +277,7 @@
           "feedback": "Kemiallinen pysyvyys koskee elektroneja ja atomien välisiä sidoksia, ei ytimiä. Raudan ytimiä voidaan muuttaa ydinreaktioissa. Rautaydinten yhdistäminen toisiinsa tai halkaiseminen vaatisi kuitenkin energiaa."
         },
         {
-          "text": "Raudan ytimessä on yhtä monta protonia ja neutronia, joten nukleonit eivät voi järjestyä uudelleen vapauttaen energiaa.",
+          "text": "Raudan ytimessä on yhtä monta protonia ja neutronia, joten energiaa ei voi vapautua, kun nukleonit järjestyvät uudelleen.",
           "feedback": "Rauta-56:ssa on $26$ protonia ja $30$ neutronia, joten väite ei pidä paikkaansa. Energian vapautuminen ei myöskään riipu protonien ja neutronien lukumäärien yhtäsuuruudesta vaan siitä, kasvaako sidosenergia reaktiossa."
         },
         {
@@ -353,7 +353,7 @@
         },
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Tässä $c$ on jäänyt ilman neliötä: $m = E/c = 6{,}3$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{kg}$. Massan ja energian ekvivalenssi on $E = mc^2$, joten $m = E/c^2$."
+          "feedback": "Tässä $c$ on jäänyt korottamatta toiseen potenssiin: $m = E/c = 6{,}3$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{kg}$. Massan ja energian ekvivalenssi on $E = mc^2$, joten $m = E/c^2$."
         },
         {
           "text": "$10^{26}\\,\\text{kg}$",

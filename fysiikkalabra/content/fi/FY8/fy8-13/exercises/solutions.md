@@ -214,7 +214,7 @@ $$
 
 **Kysytty:** efektiivinen annos $H_\text{E}$ molemmista lähteistä yhteensä millisieverteinä
 
-**Periaate:** Alfasäteily säteilyttää vain keuhkot, joten sen efektiivinen annos on keuhkojen ekvivalenttiannos kerrottuna keuhkojen painotuskertoimella. Gammasäteily säteilyttää koko kehon tasaisesti, ja kudosten painotuskertoimien summa on $1$, joten sen efektiivinen annos on sama kuin kehon ekvivalenttiannos. Efektiiviset annokset lasketaan yhteen.
+**Periaate:** Alfasäteily osuu vain keuhkoihin, joten sen efektiivinen annos on keuhkojen ekvivalenttiannos kerrottuna keuhkojen painotuskertoimella. Gammasäteily kohdistuu tasaisesti koko kehoon, ja kudosten painotuskertoimien summa on $1$, joten sen efektiivinen annos on sama kuin kehon ekvivalenttiannos. Efektiiviset annokset lasketaan yhteen.
 
 **Kaava:** $$\begin{aligned} H_\text{T} &= w_{\text{R},\alpha} D_\text{keuhkot} \\
 H_{\text{E},\alpha} &= w_\text{T} H_\text{T} \\
@@ -478,7 +478,7 @@ $$
 
 **Mallivastaus d):** Annosnopeudesta laskettu vuosiannos $0{,}88\,\text{mSv}$ on vain noin $15\,\%$ annoksesta $5{,}9\,\text{mSv}$, joten $5{,}9\,\text{mSv} - 0{,}88\,\text{mSv}$ $= 5{,}0\,\text{mSv}$ jää selittämättä. Säteilymittari mittaa ulkoista säteilyä, kuten gammasäteilyä maaperästä ja rakennusaineista sekä kosmista säteilyä. Raportin mukaan nämä ovat keskimäärin $0{,}45\,\text{mSv}$ ja $0{,}33\,\text{mSv}$ eli yhteensä $0{,}78\,\text{mSv}$, mikä on samaa suuruusluokkaa kuin arviomme.
 
-Suurin osa annoksesta tulee muualta: radonia hengitetään, ja sen alfasäteilyä lähettävät hajoamistuotteet säteilyttävät keuhkoja sisältä käsin, joten ulkoinen annosnopeusmittari ei näe sitä. Lisäksi kehon omat radioaktiiviset aineet, kuten kalium-40, ja lääketieteellinen käyttö kasvattavat annosta. Oma lisänsä tulee siitä, että ihmiset viettävät suuren osan ajasta sisällä, jossa annosnopeus poikkeaa ulkoilman arvosta, ja annosnopeus vaihtelee paikasta toiseen.
+Suurin osa annoksesta tulee muualta: radonia hengitetään, ja sen alfasäteilyä lähettävät hajoamistuotteet säteilyttävät keuhkoja sisältä käsin, joten kehon ulkopuolella oleva annosnopeusmittari ei havaitse tätä säteilyä. Lisäksi kehon omat radioaktiiviset aineet, kuten kalium-40, ja lääketieteellinen käyttö kasvattavat annosta. Oma lisänsä tulee siitä, että ihmiset viettävät suuren osan ajasta sisällä, jossa annosnopeus poikkeaa ulkoilman arvosta, ja annosnopeus vaihtelee paikasta toiseen.
 
 **Vastaus:** $0{,}88\,\text{mSv}$, kaksi merkitsevää numeroa kuten annosnopeudessa $0{,}10\,\mu\text{Sv/h}$. Tunnit $8760\,\text{h}$ ovat tarkka vuoden tuntimäärä. Kohdan b) osuus on $68\,\%$.
 

@@ -130,7 +130,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$ ja sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
 **Vastaus:** $364\,\text{nm}$. Kysytään suurinta kelpaavaa aallonpituutta, joten $364{,}70\,\text{nm}$ pyöristetään alaspäin: esimerkiksi $365\,\text{nm}$:n fotonin energia ei enää riittäisi. Kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
-**Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian, joten aallonpituus on juuri näkyvän alueen ulkopuolella, ultraviolettialueella (UVA). Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
+**Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman suurempi kuin violetin valon fotonin energia, joten aallonpituus on juuri näkyvän alueen ulkopuolella, ultraviolettialueella (UVA). Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
 
 ## fy8-5-L3-01
 **Annettu:** fotonin aallonpituus $\lambda = 97{,}3\,\text{nm}$; atomi perustilassa, $n = 1$; $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
@@ -222,7 +222,7 @@ $E_5 = -\tfrac{13{,}6\,\text{eV}}{5^2} = -0{,}544\,\text{eV}$ (tila E)
 
 Energian mukaan pienimmästä suurimpaan järjestys on B, D, A, C, E.
 
-Kirjaimen perusteella ei voi järjestää: $3\text{d}$-tila on alempana kuin $4\text{s}$-tila, koska sen pääkvanttiluku on pienempi. Samoin $5\text{p}$-tila on ylempänä kuin $4\text{s}$-tila, koska sen pääkvanttiluku on suurempi. Jos tilat järjestää energian itseisarvon mukaan, järjestys kääntyy väärin päin: $1\text{s}$-tila on sidotuin, ja sen energia on pienin.
+Tiloja ei voi järjestää kirjaimen perusteella: $3\text{d}$-tila on alempana kuin $4\text{s}$-tila, koska sen pääkvanttiluku on pienempi. Samoin $5\text{p}$-tila on ylempänä kuin $4\text{s}$-tila, koska sen pääkvanttiluku on suurempi. Jos tilat järjestää energian itseisarvon mukaan, järjestys kääntyy väärin päin: $1\text{s}$-tila on sidotuin, ja sen energia on pienin.
 
 ## fy8-5-L2-05
 **Annettu:** mittauksia $N = 400$; luokan leveys $0{,}05\,\text{nm}$; luokkien lukumäärät $k$: $118$, $171$, $79$, $23$, $7$ ja $2$; $90\,\%$:n rajan säde $0{,}14\,\text{nm}$
@@ -256,7 +256,7 @@ $$, kuten pitää.
 **Annettu:** kielen pituus $L = 0{,}80\,\text{m}$; aallon nopeus $v = 64\,\text{m/s}$; kielen päät kiinnitetty
 **Kysytty:** a) aallonpituus $\lambda$ kussakin tilassa, b) taajuus $f$ kussakin tilassa, c) selitys solmujen ja taajuuden yhteydestä
 **Periaate:** Kielen päät pysyvät paikallaan, joten päät ovat solmuja ja kieleen mahtuu kokonainen määrä kupuja. Kun kupuja on $m$, kunkin kuvun pituus on puoli aallonpituutta, joten $L = m \cdot \tfrac{\lambda}{2}$. Aallolle pätee $v = f\lambda$.
-**Kuvaajan lukeminen:** Kuvassa ylimmässä tilassa on yksi kupu eikä päiden välissä ole solmua, keskimmäisessä kaksi kupua ja yksi solmu ja alimmassa kolme kupua ja kaksi solmua. Kupuja on siis aina yksi enemmän kuin solmuja: $m = 1, 2, 3$. Kuvan aallonpituudet eivät ole luettavissa, joten ne lasketaan kielen pituudesta.
+**Kuvaajan lukeminen:** Kuvassa ylimmässä tilassa on yksi kupu eikä päiden välissä ole solmua, keskimmäisessä kaksi kupua ja yksi solmu ja alimmassa kolme kupua ja kaksi solmua. Kupuja on siis aina yksi enemmän kuin solmuja: $m = 1, 2, 3$. Aallonpituuksia ei voi lukea kuvasta, joten ne lasketaan kielen pituudesta.
 **Kaava:** $$\begin{aligned} L &= m\,\frac{\lambda}{2} \\
 \lambda &= \frac{2L}{m} \\
 v &= f\lambda \\

@@ -133,7 +133,7 @@
     {
       "id": "fy8-13-L2-01",
       "level": 2,
-      "text": "Kilpirauhasen radiojoditutkimuksessa, jossa käytetään beetasäteilyä lähettävää jodi-131:tä, potilaan kilpirauhanen, jonka massa on $20\\,\\text{g}$, absorboi beetasäteilystä energiaa $0{,}60\\,\\text{mJ}$. Beetasäteilyn painotuskerroin on $1$ ja kilpirauhasen kudoksen painotuskerroin $0{,}04$. Muut kudokset eivät saa annosta. Kuinka suuri on potilaan efektiivinen annos? Anna vastaus millisieverteinä.",
+      "text": "Kilpirauhasen radiojoditutkimuksessa käytetään beetasäteilyä lähettävää jodi-131:tä. Potilaan kilpirauhasen massa on $20\\,\\text{g}$, ja se absorboi beetasäteilystä energiaa $0{,}60\\,\\text{mJ}$. Beetasäteilyn painotuskerroin on $1$ ja kilpirauhasen kudoksen painotuskerroin $0{,}04$. Muut kudokset eivät saa annosta. Kuinka suuri on potilaan efektiivinen annos? Anna vastaus millisieverteinä.",
       "answer": 1.2,
       "unit": "mSv",
       "tolerance": 0.02,

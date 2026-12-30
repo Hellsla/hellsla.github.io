@@ -29,7 +29,7 @@
         {
           "text": "${}^{206}_{82}\\text{Pb}$ eli lyijy-206",
           "correct": true,
-          "feedback": "Oikein. Alfahiukkanen ${}^{4}_{2}\\text{He}$ vie kaksi protonia ja kaksi neutronia, joten massaluku pienenee neljällä ja järjestysluku kahdella (luku *Atomiydin ja radioaktiivinen hajoaminen*). Tänään lasketaan, paljonko energiaa tässä hajoamisessa vapautuu."
+          "feedback": "Oikein. Alfahiukkanen ${}^{4}_{2}\\text{He}$ vie kaksi protonia ja kaksi neutronia, joten massaluku pienenee neljällä ja järjestysluku kahdella (luku *Atomiydin ja radioaktiivinen hajoaminen*). Tässä luvussa lasketaan, paljonko energiaa tässä hajoamisessa vapautuu."
         },
         {
           "text": "${}^{206}_{84}\\text{Po}$ eli polonium-206",
@@ -103,7 +103,7 @@
           "feedback": "Mallissa käy toisin: litium-7:llä $\\tfrac{E_\\text{B}}{A} = 5{,}607\\,\\text{MeV}$ ja helium-4:llä $7{,}074\\,\\text{MeV}$. Kevyillä ytimillä arvo ei kasva tasaisesti: helium-4 on poikkeuksellisen tiivis, ja kuvaajassa se on piikki naapureidensa yläpuolella."
         },
         {
-          "text": "Yhtä suuri, koska kummassakin on vain muutama nukleoni.",
+          "text": "Arvot ovat yhtä suuret, koska kummassakin on vain muutama nukleoni.",
           "feedback": "Mallissa käy toisin: helium-4:llä $7{,}074\\,\\text{MeV}$ ja litium-7:llä $5{,}607\\,\\text{MeV}$, joten eroa on noin $1{,}5\\,\\text{MeV}$ nukleonia kohti. Kevyiden ytimien arvot vaihtelevat paljon ytimestä toiseen."
         }
       ]
@@ -166,7 +166,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: keskiraskaat ja raskaat ytimet",
-      "intro": "Testaa ennuste 1. Kirjaa samat suureet ytimistä rauta-56, nikkeli-62, hopea-107, lyijy-208 ja uraani-238, ainakin kolmesta. Paina lopuksi *Näytä kaikki ytimet* ja katso koko kuvaajaa.",
+      "intro": "Testaa ennuste 1. Kirjaa samat suureet ainakin kolmesta näistä ytimistä: rauta-56, nikkeli-62, hopea-107, lyijy-208 ja uraani-238. Paina lopuksi *Näytä kaikki ytimet* ja katso koko kuvaajaa.",
       "initial": {
         "ydin": "Fe56"
       },

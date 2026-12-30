@@ -20,7 +20,7 @@
 
 **Kysytty:** aktiivisuus $A$ hetkellä $t$ megabecquereleinä
 
-**Periaate:** Aktiivisuus on verrannollinen hajoamattomien ytimien määrään, joten se pienenee hajoamislain mukaan: jokainen puoliintumisaika puolittaa sen. Tehtävä olettaa, ettei ainetta poistu elimistöstä, joten vain hajoaminen pienentää aktiivisuutta.
+**Periaate:** Aktiivisuus on verrannollinen hajoamattomien ytimien määrään, joten se pienenee hajoamislain mukaan: jokainen puoliintumisaika puolittaa sen. Tehtävässä oletetaan, ettei ainetta poistu elimistöstä, joten vain hajoaminen pienentää aktiivisuutta.
 
 **Kaava:** $A = A_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$
 
@@ -88,7 +88,7 @@
 
 **Kysytty:** puuhiilen ikä $t$ vuosina
 
-**Periaate:** Elävä puu pitää hiili-14:n osuuden hiilestään samana kuin ilmakehässä. Kun puu kuolee, uutta hiili-14:ää ei tule, ja aktiivisuus grammaa kohti pienenee hajoamislain mukaan. Iän ratkaisemiseksi eksponentissa oleva aika ratkaistaan logaritmilla.
+**Periaate:** Elävä puu pitää hiili-14:n osuuden hiilestään samana kuin ilmakehässä. Kun puu kuolee, uutta hiili-14:ää ei tule, ja aktiivisuus grammaa kohti pienenee hajoamislain mukaan. Aika on eksponentissa, joten se ratkaistaan logaritmin avulla.
 
 **Kaava:** $A = A_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$, josta $\dfrac{A_0}{A} = 2^{t/T_{1/2}}$. Otetaan molemmilta puolilta luonnollinen logaritmi ja käytetään sääntöä $\ln 2^{x} = x \ln 2$: $\ln \dfrac{A_0}{A} = \dfrac{t}{T_{1/2}} \cdot \ln 2$, josta $t = T_{1/2} \cdot \dfrac{\ln (A_0 : A)}{\ln 2}$
 
@@ -340,7 +340,7 @@ b) $A_\text{hajoaminen} = 500\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{12{,}
 
 **Sijoitus:** $n = \dfrac{\ln 100}{\ln 2} = \dfrac{4{,}6052}{0{,}69315} = 6{,}644$ ja $d = 6{,}644 \cdot 3{,}9\,\text{mm} = 25{,}91\,\text{mm}$
 
-**Vastaus:** oikea paksuus on $26\,\text{mm}$, kaksi merkitsevää numeroa kuten puoliintumispaksuudessa $3{,}9\,\text{mm}$. Opiskelijan tulos $1{,}7\,\text{mm}$ on väärä, koska se perustuu energian $140\,\text{keV}$ arvoon.
+**Vastaus:** oikea paksuus on $26\,\text{mm}$, kaksi merkitsevää numeroa kuten puoliintumispaksuudessa $3{,}9\,\text{mm}$. Opiskelijan tulos $1{,}7\,\text{mm}$ on väärä, koska se perustuu $140\,\text{keV}$:n fotonien puoliintumispaksuuteen.
 
 **Järkevyys:** Seitsemän puoliintumispaksuutta päästäisi läpi $\left(\tfrac{1}{2}\right)^{7} = \tfrac{1}{128} \approx 0{,}78\,\%$ ja kuusi $\tfrac{1}{64} \approx 1{,}6\,\%$, joten paksuuden on oltava $6 \cdot 3{,}9\,\text{mm} = 23{,}4\,\text{mm}$:n ja $7 \cdot 3{,}9\,\text{mm} = 27{,}3\,\text{mm}$:n välissä. Opiskelijan $1{,}7\,\text{mm}$ on $511\,\text{keV}$:n fotoneille vain $1{,}7 : 3{,}9 \approx 0{,}44$ puoliintumispaksuutta, eli läpi pääsisi noin $74\,\%$ eikä $1{,}0\,\%$.
 
@@ -389,7 +389,7 @@ Annos optimoidaan käyttämällä pienintä aktiivisuutta, jolla kuva onnistuu.
 
 **Taulukon lukeminen:** Taulukosta luetaan kaikkien levyjen laskentataajuudet. Kohdassa a) lasketaan suhteet $689 : 1006 = 0{,}685$, $468 : 689 = 0{,}679$, $327 : 468 = 0{,}699$ ja $221 : 327 = 0{,}676$. Ne ovat lähes samat, noin $0{,}68$, vaikka mittauksessa on pientä satunnaisvaihtelua. Jokainen $5{,}0\,\text{mm}$ levyä pienentää siis laskentataajuuden samaan murto-osaan, mikä sopii eksponentiaaliseen vaimenemiseen. Kohdassa b) lasketaan puoliintumispaksuus taulukon ensimmäisestä ja viimeisestä rivistä.
 
-Tarkistuksena kaikkiin viiteen pisteeseen sovitettu suora $\ln R$:n ja $d$:n välillä antaa $d_{1/2} = 9{,}18\,\text{mm}$ ja $d_x = 12{,}1\,\text{mm}$, eli saman vastauksen.
+Tarkistus: kun $\ln R$ esitetään $d$:n funktiona ja kaikkiin viiteen pisteeseen sovitetaan suora, saadaan $d_{1/2} = 9{,}18\,\text{mm}$ ja $d_x = 12{,}1\,\text{mm}$ eli sama vastaus.
 
 **Kaava:** Laskentataajuus noudattaa vaimenemislakia. Se ratkaistaan paksuudelle samoin kuin intensiteetti, käyttäen sääntöä $\ln 2^{x} = x \ln 2$:
 

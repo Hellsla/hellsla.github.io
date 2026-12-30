@@ -41,7 +41,7 @@
  },
  "virheet": {
   "taa-jako": "Puolittuminen toistuu: jokainen puoliintumispaksuus puolittaa säteilyn uudelleen. Siksi määrä $d/d_{1/2}$ on eksponenttina eikä jakajana.",
-  "taa-e": "Käytit potenssissa lukua $e$ ja eksponenttina $-d/d_{1/2}$. Puoliintumispaksuudella kantaluku on $\\tfrac{1}{2}$. Jos käytät lukua $e$, eksponentissa on myös $\\ln 2$.",
+  "taa-e": "Käytit potenssissa lukua $e$ ja eksponenttina $-d/d_{1/2}$. Kun käytät puoliintumispaksuutta, kantaluku on $\\tfrac{1}{2}$. Jos käytät lukua $e$, eksponentissa on myös $\\ln 2$.",
   "pak-lineaarinen": "Oletit, että jokainen millimetri poistaa saman määrän säteilyä. Jokainen yhtä paksu kerros poistaa saman osuuden, joten tarvitaan logaritmi.",
   "pak-ln2": "Unohdit jakaa luvulla $\\ln 2$. Yhtälöstä $\\ln(I_0/I)=(d/d_{1/2})\\ln 2$ saadaan $d=d_{1/2}\\ln(I_0/I)/\\ln 2$."
  }

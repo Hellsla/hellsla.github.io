@@ -26,7 +26,7 @@
     "vihrea": "Vihreän LEDin valon aallonpituus on $\\lambda={{lam}}\\,\\text{nm}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, valon nopeus $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja alkeisvaraus $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
     "sininen": "Sinisen tai violetin LEDin valon aallonpituus on $\\lambda={{lam}}\\,\\text{nm}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, valon nopeus $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja alkeisvaraus $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
    },
-   "kysymys": "Kuinka suuri on LEDin kynnysjännite arvion $eU_\\text{k}=hc/\\lambda$ mukaan yksikössä $\\text{V}$?",
+   "kysymys": "Kuinka suuri on LEDin kynnysjännite arvion $eU_\\text{k}=hc/\\lambda$ mukaan? Anna vastaus yksikössä $\\text{V}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{nm}$, $h$, $c$ ja $e$. Kysytty: kynnysjännite $U_\\text{k}$ yksikössä $\\text{V}$.",
     "**Periaate.** Elektroni saa jännitelähteeltä energian $eU_\\text{k}$, ja energia vapautuu likimain yhtenä fotonina, jonka energia on $hc/\\lambda$.",

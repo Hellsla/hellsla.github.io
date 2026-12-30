@@ -192,7 +192,7 @@
     {
       "id": "fy8-8-L2-05",
       "level": 2,
-      "text": "Taulukossa on kuuden radioaktiivisen ytimen protoniluku $Z$ ja neutroniluku $N$ ennen hajoamista sekä tytärytimen luvut $Z'$ ja $N'$ hajoamisen jälkeen. Luvut ovat ytimien pääasiallisista hajoamistavoista (NNDC NuDat 3).\n\na) Päättele jokaisen rivin hajoamistapa: alfa-, beeta miinus -, beeta plus - tai gammahajoaminen.\n\nb) Laske, kuinka monella rivillä ydin hajoaa beeta miinus -hajoamisella.\n\nc) (vapaaehtoinen) Mitä pitäisi lisäksi havaita, jotta voisit päätellä Na-22:n rivin hajoamisen olleen juuri $\\beta^{+}$-hajoaminen?\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
+      "text": "Taulukossa on kuuden radioaktiivisen ytimen protoniluku $Z$ ja neutroniluku $N$ ennen hajoamista sekä tytärytimen luvut $Z'$ ja $N'$ hajoamisen jälkeen. Luvut vastaavat ytimien pääasiallisia hajoamistapoja (NNDC NuDat 3).\n\na) Päättele jokaisen rivin hajoamistapa: alfa-, beeta miinus -, beeta plus - tai gammahajoaminen.\n\nb) Laske, kuinka monella rivillä ydin hajoaa beeta miinus -hajoamisella.\n\nc) (vapaaehtoinen) Mitä pitäisi lisäksi havaita, jotta voisit päätellä Na-22:n rivin hajoamisen olleen juuri $\\beta^{+}$-hajoaminen?\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
       "kind": [
         "data",
         "reasoning"
@@ -273,7 +273,7 @@
       "id": "fy8-8-L2-07",
       "level": 2,
       "core": true,
-      "text": "Gammaspektrometri jakaa ilmaisimen pulssit kanaviin pulssin korkeuden mukaan, joten sen kanavanumero riippuu lineaarisesti fotonin energiasta. Energia-asteikko saadaan kalibroimalla laite lähteillä, joiden gammaviivojen energiat tunnetaan. Taulukossa on neljän tunnetun gammaviivan energia ja sen kanavan numero, johon viivan piikki osuu (esimerkkiaineisto, energiat NNDC NuDat 3). Tuntemattoman lähteen piikki osuu kanavalle $1531$.\n\na) Piirrä kuvaaja, jossa $E_\\gamma$ on kanavanumeron funktiona, ja sovita pisteisiin suora.\n\nb) Lue suoralta tuntemattoman piikin energia $E_\\gamma$ kiloelektronivoltteina.\n\nc) Selitä, miksi suoran sovittaminen on parempi kuin kahden pisteen yhdistäminen.\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
+      "text": "Gammaspektrometri jakaa ilmaisimen pulssit kanaviin pulssin korkeuden mukaan, joten pulssin kanavanumero riippuu lineaarisesti fotonin energiasta. Energia-asteikko saadaan kalibroimalla laite lähteillä, joiden gammaviivojen energiat tunnetaan. Taulukossa on neljän tunnetun gammaviivan energia ja sen kanavan numero, johon viivan piikki osuu (esimerkkiaineisto, energiat NNDC NuDat 3). Tuntemattoman lähteen piikki osuu kanavalle $1531$.\n\na) Piirrä kuvaaja, jossa $E_\\gamma$ on kanavanumeron funktiona, ja sovita pisteisiin suora.\n\nb) Lue suoralta tuntemattoman piikin energia $E_\\gamma$ kiloelektronivoltteina.\n\nc) Selitä, miksi suoran sovittaminen on parempi kuin kahden pisteen yhdistäminen.\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
       "kind": [
         "experiment",
         "data",

@@ -104,7 +104,7 @@ Hiili-14 ${}^{14}_{6}\text{C}$ hajoaa beeta miinus -hajoamisella. Mikä on tytä
 Neutroni muuttuu protoniksi, joten $Z = 6 + 1 = 7$, ja nukleonien määrä pysyy samana: $A = 14$. Tytärydin on typpi-14, ${}^{14}_{7}\text{N}$.
 ```
 
-Beetahajoamisen kaltainen on **elektroninsieppaus**: ydin sieppaa atomin sisimmältä elektronikuorelta elektronin, protoni muuttuu neutroniksi ja ytimestä lähtee elektronineutriino ${}^{0}_{0}\nu_\text{e}$. Yleisesti
+**Elektroninsieppaus** muistuttaa beetahajoamista: ydin sieppaa atomin sisimmältä elektronikuorelta elektronin, protoni muuttuu neutroniksi ja ytimestä lähtee elektronineutriino ${}^{0}_{0}\nu_\text{e}$. Yleisesti
 ```kaavat
 elektroninsieppaus :: {}^{A}_{Z}\text{X} + {}^{0}_{-1}\text{e} \to {}^{A}_{Z-1}\text{Y} + {}^{0}_{0}\nu_\text{e}
 ```

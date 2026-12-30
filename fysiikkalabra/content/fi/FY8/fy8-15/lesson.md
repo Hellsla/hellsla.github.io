@@ -99,7 +99,7 @@ Hiukkaset jakautuvat kolmeen **sukupolveen**. Kaikki tavallinen aine koostuu ens
 </svg>
 
 ### Hadronit koostuvat kvarkeista
-Kvarkeista koostuvia hiukkasia sanotaan **hadroneiksi**. Kolmen kvarkin hadroni on **baryoni**: protoni on $uud$ ja neutroni $udd$. Nämä ovat niiden niin sanotut valenssikvarkit; sisällä on lisäksi gluoneja ja lyhytikäisiä kvarkki–antikvarkki-pareja (merikvarkkeja). Hadronin varaus on sen kvarkkien varausten summa. Protonin varaus on $+\tfrac{2}{3}e + \tfrac{2}{3}e - \tfrac{1}{3}e = +e$ ja neutronin $+\tfrac{2}{3}e - \tfrac{1}{3}e - \tfrac{1}{3}e = 0$. Kvarkin ja antikvarkin muodostama hadroni on **mesoni**, esimerkiksi pioni $\pi^+ = u\bar{d}$. Kvarkkien murtolukuvaraukset sopivat aina yhteen niin, että hadronin varaus on alkeisvarauksen kokonaislukumonikerta.
+Kvarkeista koostuvia hiukkasia sanotaan **hadroneiksi**. Kolmen kvarkin hadroni on **baryoni**: protoni on $uud$ ja neutroni $udd$. Näitä kvarkkeja sanotaan valenssikvarkeiksi. Protonin ja neutronin sisällä on lisäksi gluoneja ja lyhytikäisiä kvarkki–antikvarkki-pareja (merikvarkkeja). Hadronin varaus on sen kvarkkien varausten summa. Protonin varaus on $+\tfrac{2}{3}e + \tfrac{2}{3}e - \tfrac{1}{3}e = +e$ ja neutronin $+\tfrac{2}{3}e - \tfrac{1}{3}e - \tfrac{1}{3}e = 0$. Kvarkin ja antikvarkin muodostama hadroni on **mesoni**, esimerkiksi pioni $\pi^+ = u\bar{d}$. Kvarkkien murtolukuvaraukset sopivat aina yhteen niin, että hadronin varaus on alkeisvarauksen kokonaislukumonikerta.
 
 Vapaata kvarkkia ei ole koskaan havaittu. Vahva vuorovaikutus pitää kvarkit hadronin sisällä: kun kvarkkia yritetään repiä irti, työhön kuluva energia synnyttää uusia kvarkki–antikvarkki-pareja, ja törmäyksestä lähtee hadroneja eikä yksittäisiä kvarkkeja.
 
@@ -145,7 +145,7 @@ Käänteinen ilmiö on **parinmuodostus**: atomiytimen lähellä fotoni voi muut
 </svg>
 
 ### Neljä perusvuorovaikutusta
-Kaikki tunnetut voimat palautuvat neljään **perusvuorovaikutukseen**. Standardimalli kuvaa niistä kolme: vahvan, sähkömagneettisen ja heikon. Sen mukaan vuorovaikutus välittyy **välittäjähiukkasten** avulla: hiukkaset lähettävät ja absorboivat välittäjähiukkasia, ja tämä muuttaa niiden liiketilaa.
+Kaikki tunnetut voimat voidaan selittää neljän **perusvuorovaikutuksen** avulla. Standardimalli kuvaa niistä kolme: vahvan, sähkömagneettisen ja heikon. Sen mukaan vuorovaikutus välittyy **välittäjähiukkasten** avulla: hiukkaset lähettävät ja absorboivat välittäjähiukkasia, ja tämä muuttaa niiden liiketilaa.
 
 - **vahva**: välittäjä gluoni $g$, vaikuttaa kvarkkeihin
 - **sähkömagneettinen**: välittäjä fotoni $\gamma$, vaikuttaa varattuihin hiukkasiin
@@ -191,7 +191,7 @@ missä $q$ on hiukkasten varausten summa alkeisvarauksen $e$ monikertoina. Hiukk
 ```latex
 B = \frac{n_\text{q} - n_{\bar{\text{q}}}}{3}
 ```
-missä $n_\text{q}$ on kvarkkien ja $n_{\bar{\text{q}}}$ antikvarkkien määrä. Baryonin $B$ on siis $1$, antibaryonin $-1$ ja mesonin $0$. Standardimallin tavallisissa reaktioissa baryoniluku säilyy:
+missä $n_\text{q}$ on kvarkkien ja $n_{\bar{\text{q}}}$ antikvarkkien määrä. Baryonin baryoniluku $B$ on siis $1$, antibaryonin $-1$ ja mesonin $0$. Standardimallin tavallisissa reaktioissa baryoniluku säilyy:
 ```latex
 B_\text{alku} = B_\text{loppu}
 ```
@@ -199,7 +199,7 @@ B_\text{alku} = B_\text{loppu}
 ```latex
 L_\text{alku} = L_\text{loppu}
 ```
-Tässä luvussa tarkasteltavissa tavanomaisissa hiukkasreaktioissa käytetään kokonaisleptoniluvun säilymistä. Elektroni-, myoni- ja tauleptoniluku eivät kuitenkaan säily kaikissa ilmiöissä erikseen: neutriino-oskillaatioissa neutriinon laji voi muuttua, esimerkiksi myonineutriinosta tauneutriinoksi. Baryoniluvun ja kokonaisleptoniluvun säilyminen ovat kokeissa erittäin hyvin toteutuvia sääntöjä, joita tämän luvun tehtävissä käytetään mallina. Toisin kuin varauksen säilymistä, niitä ei pidetä ehdottomina luonnonlakeina: joissakin standardimallia laajentavissa teorioissa ne voisivat rikkoutua.
+Tässä luvussa tarkastellaan tavanomaisia hiukkasreaktioita, ja niissä kokonaisleptoniluku säilyy. Elektroni-, myoni- ja tauleptoniluku eivät kuitenkaan säily kaikissa ilmiöissä erikseen: neutriino-oskillaatioissa neutriinon laji voi muuttua, esimerkiksi myonineutriinosta tauneutriinoksi. Baryoniluvun ja kokonaisleptoniluvun säilyminen ovat kokeissa erittäin hyvin toteutuvia sääntöjä, joita tämän luvun tehtävissä käytetään mallina. Toisin kuin varauksen säilymistä, niitä ei pidetä ehdottomina luonnonlakeina: joissakin standardimallia laajentavissa teorioissa ne voisivat rikkoutua.
 
 Taulukossa on tässä luvussa tarvittavien hiukkasten varaus, baryoniluku ja leptoniluku. Hiukkaset ovat protoni $p$, neutroni $n$, antiprotoni $\bar{p}$, elektroni $e^-$, myoni $\mu^-$, positroni $e^+$, neutriino $\nu$, antineutriino $\bar{\nu}$, pionit ja fotoni $\gamma$.
 
@@ -320,7 +320,7 @@ Toinen virhe on ajatella, että antiaineella on negatiivinen massa tai että se 
 
 ## Tiivistelmä
 - Standardimallin perushiukkaset ovat kuusi kvarkkia, kuusi leptonia, välittäjähiukkaset ja Higgsin bosoni. Tavallinen aine koostuu kvarkeista $u$ ja $d$ sekä elektroneista.
-- Kvarkin varaus on $+\tfrac{2}{3}e$ tai $-\tfrac{1}{3}e$. Baryoni on kolme kvarkkia (protoni $uud$, neutroni $udd$), mesoni kvarkki ja antikvarkki. Vapaita kvarkkeja ei havaita.
+- Kvarkin varaus on $+\tfrac{2}{3}e$ tai $-\tfrac{1}{3}e$. Baryoni koostuu kolmesta kvarkista (protoni $uud$, neutroni $udd$), mesoni kvarkista ja antikvarkista. Vapaita kvarkkeja ei havaita.
 - Perusvuorovaikutukset ja niiden välittäjät: vahva (gluoni), sähkömagneettinen (fotoni), heikko ($W^\pm$, $Z^0$) ja gravitaatio, joka ei kuulu standardimalliin (gravitoni on hypoteettinen).
 - Higgsin kenttä antaa massan $W$- ja $Z$-bosoneille, kvarkeille ja varatuille leptoneille. Sen kvantti Higgsin bosoni löydettiin CERNissä vuonna 2012.
 - Antihiukkasella on sama massa ja vastakkainen varaus. Hiukkanen ja antihiukkanen voivat annihiloitua säteilyksi.

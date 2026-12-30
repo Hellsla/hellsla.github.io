@@ -198,7 +198,7 @@ $$\begin{aligned}
 
 **Vastaus:** $71\,\text{mm}$, kaksi merkitsevää numeroa kuten puoliintumispaksuuksissa.
 
-**Järkevyys:** Betonin puoliintumispaksuus on noin seitsemän kertaa niin suuri kuin lyijyn, joten betonikerroksen on oltava noin seitsemän kertaa niin paksu kuin lyijykerroksen: $7 \cdot 10\,\text{mm} = 70\,\text{mm}$. Lyijy on siis tehokkaampi suoja samalla paksuudella, mutta betonia tarvitaan paksumpi kerros, ja se on usein käytännöllisempi rakennusmateriaali.
+**Järkevyys:** Betonin puoliintumispaksuus on noin seitsemän kertaa niin suuri kuin lyijyn, joten betonikerroksen on oltava noin seitsemän kertaa niin paksu kuin lyijykerroksen: $7 \cdot 10\,\text{mm} = 70\,\text{mm}$. Lyijy on siis samanpaksuisena tehokkaampi suoja, mutta betoni on usein käytännöllisempi rakennusmateriaali, vaikka sitä tarvitaan paksumpi kerros.
 
 ## fy8-12-L3-01
 **Annettu:** alfahiukkasen energia $E_\alpha = 5{,}49\,\text{MeV}$ ja matka $s_\alpha = 4{,}1\,\text{cm}$; beetahiukkasen energia $E_\beta = 1{,}0\,\text{MeV}$ ja matka $s_\beta = 3{,}6\,\text{m}$; ioniparin energia $W = 34\,\text{eV}$
@@ -354,7 +354,7 @@ Järkevyys: rautasuojassa on vain kaksi ja puoli puoliintumispaksuutta, ja $18\,
 
 **Periaate:** Lyijy vaimentaa vain lähteen säteilyä, joten vaimenemislakiin sijoitetaan nettopulssimäärät eli pulssimäärät, joista tausta on vähennetty. Ne ovat verrannollisia intensiteettiin. Jokainen mittaus antaa oman arvion puoliintumispaksuudelle, ja keskiarvo tasoittaa pulssien satunnaisvaihtelua.
 
-**Kuvaajan lukeminen:** Nettopulssimäärät ovat $1800$, $1240$, $840$, $590$, $390$ ja $265$. Pisteet muodostavat laskevan, kaareutuvan käyrän, joka ei leikkaa akselia. Alkuperäisen nettopulssimäärän puolikas on $900$. Käyrä kulkee arvon $900$ kohdalla paksuuksien $3\,\text{mm}$ ($1240$) ja $6\,\text{mm}$ ($840$) välissä: lineaarinen väli antaa $3\,\text{mm} + \dfrac{1240 - 900}{1240 - 840} \cdot 3\,\text{mm} = 5{,}6\,\text{mm}$. Kuvaajasta luettu puoliintumispaksuus on siis noin $5{,}6\,\text{mm}$.
+**Kuvaajan lukeminen:** Nettopulssimäärät ovat $1800$, $1240$, $840$, $590$, $390$ ja $265$. Pisteet muodostavat laskevan, kaareutuvan käyrän, joka ei leikkaa akselia. Alkuperäisen nettopulssimäärän puolikas on $900$. Käyrä kulkee arvon $900$ kohdalla paksuuksien $3\,\text{mm}$ ($1240$) ja $6\,\text{mm}$ ($840$) välissä: kun väli oletetaan suoraksi, saadaan $3\,\text{mm} + \dfrac{1240 - 900}{1240 - 840} \cdot 3\,\text{mm} = 5{,}6\,\text{mm}$. Kuvaajasta luettu puoliintumispaksuus on siis noin $5{,}6\,\text{mm}$.
 
 **Kaava:** $N - N_\text{t} = (N_0 - N_\text{t}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, josta:
 
@@ -567,7 +567,7 @@ $d = 12\,\text{mm} \cdot \dfrac{3{,}9120}{0{,}69315}$
 
 $d = 12\,\text{mm} \cdot 5{,}6439 = 67{,}73\,\text{mm}$
 
-**Vastaus:** $68\,\text{mm}$. Raja on "enintään", joten paksuus pyöristetään turvallisen puolen vuoksi ylöspäin ($67{,}73 \to 68$); kaksi merkitsevää numeroa kuten luetussa arvossa $12\,\text{mm}$. Päätelmä: kuvaajan suurin paksuus $48\,\text{mm}$ ei riitä, koska sen takana pulssitaajuus on $R = 50\,\text{pulssia/min}$ (neljä puolittumista), yli sallitun $16\,\text{pulssia/min}$. Tarvitaan vähintään $68\,\text{mm}$ levyjä.
+**Vastaus:** $68\,\text{mm}$. Raja on "enintään", joten paksuus pyöristetään varmuuden vuoksi ylöspäin ($67{,}73 \to 68$); kaksi merkitsevää numeroa kuten luetussa arvossa $12\,\text{mm}$. Päätelmä: kuvaajan suurin paksuus $48\,\text{mm}$ ei riitä, koska sen takana pulssitaajuus on $R = 50\,\text{pulssia/min}$ (neljä puolittumista), yli sallitun $16\,\text{pulssia/min}$. Tarvitaan vähintään $68\,\text{mm}$ levyjä.
 
 **Järkevyys:** Viisi puoliintumispaksuutta ($60\,\text{mm}$) antaa osuuden $\tfrac{1}{32}$ ja kuusi ($72\,\text{mm}$) osuuden $\tfrac{1}{64}$. Osuus $\tfrac{1}{50}$ on näiden välissä, joten paksuuden on oltava välillä $60\,\text{mm}$ ja $72\,\text{mm}$; tulos $68\,\text{mm}$ sopii siihen.
 

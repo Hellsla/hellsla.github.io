@@ -30,7 +30,7 @@
     "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$, $w_\\text{R}={{wr}}$. Kysytty: ekvivalenttiannos $H_\\text{T}$.",
     "**Periaate.** Ensin lasketaan absorboitunut annos. Ekvivalenttiannos ottaa lisäksi huomioon säteilylajin painotuskertoimella $w_\\text{R}$.",
     "**Kaava.** $H_\\text{T}=w_\\text{R}D=w_\\text{R}\\dfrac{E}{m}$",
-    "**Muunnokset.** Koska $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ ja $w_\\text{R}$ on paljas luku, tulos tulee yksikössä $\\text{mSv}$.",
+    "**Muunnokset.** Koska $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ ja $w_\\text{R}$ on paljas luku, tulos on yksikössä $\\text{mSv}$.",
     "**Sijoitus.** $H_\\text{T}={{wr}}\\cdot\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
     "**Vastaus.** $H_\\text{T}={{a}}\\,\\text{mSv}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Alfasäteily jättää tiheän ionisaatiojäljen, joten ekvivalenttiannoksen lukuarvon pitää olla suurempi kuin absorboituneen annoksen lukuarvon: painotuskerroin on $w_\\text{R}={{wr}}$."
@@ -45,9 +45,9 @@
    "kysymys": "Kuinka suuri on efektiivinen annos yksikössä $\\text{mSv}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$, $w_\\text{R}={{wr}}$, $w_\\text{T}={{wt}}$. Kysytty: efektiivinen annos $H_\\text{E}$.",
-    "**Periaate.** Efektiivinen annos painottaa ekvivalenttiannosta kudoksen herkkyydellä. Vain yksi kudos säteilytetään, joten summassa on yksi termi.",
+    "**Periaate.** Efektiivinen annos painottaa ekvivalenttiannosta kudoksen herkkyydellä. Vain yksi kudos saa säteilyä, joten summassa on yksi termi.",
     "**Kaava.** $H_\\text{E}=w_\\text{T}H_\\text{T}=w_\\text{T}w_\\text{R}\\dfrac{E}{m}$",
-    "**Muunnokset.** Koska $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ ja kertoimet ovat paljaita lukuja, tulos tulee yksikössä $\\text{mSv}$.",
+    "**Muunnokset.** Koska $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ ja kertoimet ovat paljaita lukuja, tulos on yksikössä $\\text{mSv}$.",
     "**Sijoitus.** $H_\\text{E}={{wt}}\\cdot{{wr}}\\cdot\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
     "**Vastaus.** $H_\\text{E}={{a}}\\,\\text{mSv}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Efektiivinen annos on pienempi kuin kudoksen ekvivalenttiannos, koska $w_\\text{T}={{wt}}<1$."

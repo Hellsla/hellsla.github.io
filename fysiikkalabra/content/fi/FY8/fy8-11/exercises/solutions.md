@@ -69,7 +69,7 @@ $$. Tulos on pienempi kuin deuteriumin ja tritiumin fuusiossa ($17{,}6\,\text{Me
 
 **Vastaus:** $349$ neutronia, ja määrä on keskiarvo, koska yksittäisten neutronien kohtalo on satunnainen.
 
-**Järkevyys:** Joka sukupolvessa katoaa $10\,\%$ neutroneista. Jos vähennys olisi aina $100$ neutronia, määrä olisi nolla, mutta $10\,\%$ lasketaan yhä pienemmästä määrästä, joten jäljellä on vielä noin kolmannes.
+**Järkevyys:** Joka sukupolvessa katoaa $10\,\%$ neutroneista. Jos vähennys olisi aina $100$ neutronia, määrä olisi kymmenennen sukupolven jälkeen nolla, mutta $10\,\%$ lasketaan yhä pienemmästä määrästä, joten jäljellä on vielä noin kolmannes.
 
 ## fy8-11-L1-04
 **Annettu:** atomimassat $m_\text{D} = 2{,}0141018\,\text{u}$, $m_\text{He} = 3{,}0160293\,\text{u}$ ja $m_\text{n} = 1{,}0086649\,\text{u}$
@@ -488,7 +488,7 @@ $$, ja $90\,\%$ siitä on noin $34{,}6\,\text{TWh}$. Pyöreillä luvuilla $$
 $$.
 
 ## fy8-11-L2-07
-**Kysytty:** mikä opiskelijan päättelyssä on virhe, kun hän päättelee, ettei fissiossa vapaudu energiaa.
+**Kysytty:** mikä virhe opiskelijan päättelyssä on, kun hän päättelee, ettei fissiossa vapaudu energiaa.
 
 **Periaate:** Nukleonien lukumäärä säilyy ($236 = 236$), joten opiskelijan lähtökohta on oikea. Massa ei kuitenkaan ole pelkästään nukleonien lukumäärä kertaa vakio, vaan siihen vaikuttaa sidosenergia. Tuotteissa sidosenergia nukleonia kohti on suurempi kuin uraanissa, joten tuotteiden kokonaismassa on pienempi. Massan ja energian ekvivalenssin mukaan massaero vapautuu energiana, $Q = \Delta m\,c^2$.
 

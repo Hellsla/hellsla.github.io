@@ -142,8 +142,8 @@ Lampun B fotonin energia $2{,}25\,\text{eV}$ on pienempi kuin irrotustyö $2{,}5
 
 ## fy8-1-L2-01
 **Annettu:** cesiumin irrotustyö $W = 2{,}14\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** pisin irrottava aallonpituus eli raja-aallonpituus $\lambda_0$ nanometreinä
-**Periaate:** Elektroni irtoaa vain, jos yhden fotonin energia on vähintään irrotustyön suuruinen. Fotonin energia pienenee, kun aallonpituus kasvaa, joten pisin irrottava aallonpituus on se, jolla fotonin energia on täsmälleen $W$ ja liike-energia nolla.
+**Kysytty:** pisin aallonpituus, jolla elektroneja irtoaa, eli raja-aallonpituus $\lambda_0$ nanometreinä
+**Periaate:** Elektroni irtoaa vain, jos yhden fotonin energia on vähintään irrotustyön suuruinen. Fotonin energia pienenee, kun aallonpituus kasvaa, joten pisimmällä aallonpituudella, jolla elektroneja vielä irtoaa, fotonin energia on täsmälleen $W$ ja liike-energia nolla.
 **Kaava:** $$\begin{aligned} E &= hf_0 \\
 c &= f_0\lambda_0 \\
 E &= W \\
@@ -474,7 +474,7 @@ $$
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 3{,}20\,\text{eV} &\approx 388\,\text{nm}
 \end{aligned}
-$$. Raja-aallonpituus on juuri violetin näkyvän valon rajan, noin $400\,\text{nm}$, alapuolella eli ultraviolettialueella: tavallinen näkyvä valo ei irrota kalsiumista elektroneja, mutta UV-A:n lyhytaaltoinen pää irrottaa.
+$$. Raja-aallonpituus on hieman lyhyempi kuin näkyvän valon lyhin aallonpituus, noin $400\,\text{nm}$, eli se on ultraviolettialueella: tavallinen näkyvä valo ei irrota kalsiumista elektroneja, mutta UV-A:n lyhytaaltoinen pää irrottaa.
 
 ## fy8-1-L2-08
 **Annettu:** kuvaaja, jossa on metalleista A ja B irtoavien elektronien suurin liike-energia $E_\text{k,max}$ taajuuden $f$ funktiona; valon taajuus $f = 12 \cdot 10^{14}\,\text{Hz}$

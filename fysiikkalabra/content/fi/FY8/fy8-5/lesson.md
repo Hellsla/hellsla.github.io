@@ -40,9 +40,9 @@ Atomissa aalto on kolmiulotteinen, joten sen solmut ovat pintoja, ja solmupinnal
 </svg>
 
 ```pysahdy
-Vetyatomin tilan aallossa on yhteensä kaksi solmua. Mikä on tilan pääkvanttiluku, ja onko tilan energia suurempi kuin tilassa $n = 2$?
+Vetyatomin tilan aallossa on yhteensä kaksi solmua. Mikä on tilan pääkvanttiluku, ja onko tilan energia suurempi kuin kuoren $n = 2$ tilojen energia?
 ---
-Solmuja on $n - 1$, joten $n = 3$. Solmuja on enemmän kuin tilassa $n = 2$, joten energia on suurempi.
+Solmuja on $n - 1$, joten $n = 3$. Solmuja on enemmän kuin kuoren $n = 2$ tiloissa, joten energia on suurempi.
 ```
 
 ### Todennäköisyystulkinta
@@ -1111,7 +1111,7 @@ Vetyatomissa tilan energia riippuu vain pääkvanttiluvusta $n$, ja aaltomalli a
 ```kaavat
 elektronin energia vetyatomissa :: E_n = -\frac{13{,}6\,\text{eV}}{n^2}
 ```
-missä $E_n$ on elektronin energia (eV) kuorella $n = 1, 2, 3, \ldots$ Samaan pääkvanttilukuun kuuluvat tilat muodostavat elektronikuoren. Kuorella, jonka pääkvanttiluku on $n$, on $n$ alikuorta. Ensimmäiset alikuoret merkitään kirjaimilla s, p, d ja f, ja niissä on vastaavasti $1$, $3$, $5$ ja $7$ orbitaalia. Kun pääkvanttiluku kasvaa yli neljän, mahdollisia alikuoria on lisää. Kuoren kaikkien orbitaalien lukumäärä on $n^2$.
+missä $E_n$ on elektronin energia (eV) kuorella $n = 1, 2, 3, \ldots$ Samaan pääkvanttilukuun kuuluvat tilat muodostavat elektronikuoren. Kuorella, jonka pääkvanttiluku on $n$, on $n$ alikuorta. Ensimmäiset alikuoret merkitään kirjaimilla s, p, d ja f, ja niissä on vastaavasti $1$, $3$, $5$ ja $7$ orbitaalia. Kun pääkvanttiluku on suurempi kuin neljä, alikuoria on vielä enemmän. Kuoren kaikkien orbitaalien lukumäärä on $n^2$.
 
 Alikuoren orbitaalien määrä riippuu aallon muodosta. s-orbitaali on pallo, joten sitä voi olla vain yksi. p-orbitaalin lohkopari voi osoittaa kolmeen toisiaan vastaan kohtisuoraan suuntaan ($x$, $y$ ja $z$), joten p-orbitaaleja on kolme; tämän luvun kuvissa näkyy niistä yksi, jonka lohkot ovat pystysuunnassa. d- ja f-alikuorilla erilaisia orbitaaleja on vastaavasti viisi ja seitsemän. Elektronilla on lisäksi spin, sen oma ominaisuus, jolla on vain kaksi mahdollista arvoa. Kullakin orbitaalilla voi siksi olla enintään kaksi elektronia, ja niillä on vastakkainen spin (Paulin kieltosääntö). Kuorelle mahtuu siksi enintään
 ```latex

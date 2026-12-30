@@ -17,7 +17,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Punainen, vihreä ja sininen LED kytketään rinnan samaan säädettävään jännitelähteeseen, ja jännitettä nostetaan hitaasti nollasta. LEDit eivät syty yhtä aikaa, vaikka jännitelähteen jännite on kaikille sama (suojavastukset on jätetty pois kuvasta).",
-      "question": "Mikä ratkaisee, millä jännitteellä LED syttyy, ja miten tästä voi mitata Planckin vakion?"
+      "question": "Mikä ratkaisee, millä jännitteellä LED syttyy, ja miten tämän avulla voi mitata Planckin vakion?"
     },
     {
       "id": "kertaus",
@@ -307,7 +307,7 @@
         },
         {
           "text": "Suora pitää pakottaa kulkemaan origon kautta, jolloin sen kulmakerroin antaa oikean Planckin vakion.",
-          "feedback": "Origon kautta kulkeva suora tarvitsee fysikaalisen perusteen, ja tässä mitatut kynnysjännitteet eivät ole tarkalleen $\\tfrac{hf}{e}$. Jos suora pakotetaan origoon, se kääntyy pisteiden poikkeaman mukaan, ja kulmakerroin vääristyy. Vapaasti sovitetun suoran kulmakerroin on luotettavampi."
+          "feedback": "Origon kautta kulkeva suora tarvitsee fysikaalisen perusteen, ja tässä mitatut kynnysjännitteet eivät ole tarkalleen $\\tfrac{hf}{e}$. Jos suora pakotetaan kulkemaan origon kautta, pisteiden poikkeama muuttaa sen kaltevuutta, ja kulmakerroin vääristyy. Vapaasti sovitetun suoran kulmakerroin on luotettavampi."
         },
         {
           "text": "Päättely on oikein: jos suora ei kulje origon kautta, pisteissä on karkea virhe, ja mittaus on toistettava.",

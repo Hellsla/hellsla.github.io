@@ -224,7 +224,7 @@ $$ ja $E_\text{UV} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{365 \cd
 Koska erotukset ovat eri alkuaineilla erilaiset, myös fotonien aallonpituudet ja siis spektriviivat ovat erilaiset. Siksi alkuaineen voi tunnistaa spektristä kuin sormenjäljestä.
 
 ## fy8-2-L1-08
-**Kysytty:** mikä opiskelijan päättelyssä on virhe, kun hän päättelee siirtymän $n = 2 \to n = 3$ lähettävän fotonin.
+**Kysytty:** mikä virhe opiskelijan päättelyssä on, kun hän päättelee siirtymän $n = 2 \to n = 3$ lähettävän fotonin.
 **Periaate:** Tilan $n = 3$ energia $-1{,}51\,\text{eV}$ on suurempi kuin tilan $n = 2$ energia $-3{,}40\,\text{eV}$, joten siirtymässä atomin energia kasvaa. Energia säilyy, joten kasvun täytyy tulla jostakin: atomi ottaa sen vastaan absorboimalla fotonin. Fotoni lähtee atomista vain siirtymässä ylemmästä tilasta alempaan.
 **Mallivastaus:** Erotuksen lukuarvo $1{,}89\,\text{eV}$ on oikein, mutta siirtymässä alemmasta tilasta ylempään atomi absorboi fotonin eikä lähetä sitä. Fotonin energian täytyy olla täsmälleen tämä erotus. Fotonin energia on tilojen erotus eikä summa, ja erotusta ei jaeta Planckin vakiolla, koska erotus on jo fotonin energia. Energia $1{,}89\,\text{eV}$ on näkyvää punaista valoa eikä liian pieni valoksi.
 
@@ -430,4 +430,4 @@ E_\text{vihr} &= \\
 **Järkevyys:** Erotus on pienempi kuin kumpikaan fotonin energia. Elohopean alempien tilojen taulukkoarvoilla $5{,}461\,\text{eV} - 4{,}667\,\text{eV}$ on $0{,}794\,\text{eV}$, joka on sama kuin tulos kahden numeron tarkkuudella. Jos atomi voisi siirtyä näiden tilojen välillä, fotonin aallonpituus olisi noin $\lambda = \dfrac{1240\,\text{eV}\,\text{nm}}{0{,}79\,\text{eV}}$ eli $1570\,\text{nm}$, infrapunaa, joten sellaista viivaa ei näkyvällä alueella ole.
 **Mallivastaus:** Violetti ja vihreä fotoni syntyvät vaihtoehtoisissa siirtymissä samasta ylemmästä tilasta: yksittäinen atomi lähettää niistä jommankumman, ei molempia peräkkäin. Fotonin energia on oman siirtymänsä lähtö- ja päätetilan erotus, joten kahden fotonin erotuksesta ylemmän tilan energia supistuu pois ja jäljelle jää alempien tilojen erotus.
 
-Summaa ei saa käyttää, koska energiat eivät ole peräkkäisiä askelia: summa olisi kahden peräkkäisen siirtymän kokonaisenergia, ja tässä ylempi tila $E_\text{y}$ olisi siinä mukana kahdesti.
+Summaa ei saa käyttää, koska siirtymät eivät tapahdu peräkkäin: summa olisi kahden peräkkäisen siirtymän kokonaisenergia, ja tässä ylempi tila $E_\text{y}$ olisi siinä mukana kahdesti.

@@ -114,7 +114,7 @@ hf &= E_\text{y} - E_\text{a} \\
 \lambda &= \frac{hc}{E_\text{y} - E_\text{a}}
 \end{aligned}
 ```
-missä $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio, $f$ fotonin taajuus, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ valon nopeus ja $\lambda$ aallonpituus. Absorptiossa samat kaavat antavat fotonin, joka nostaa elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$. Energiat lasketaan ensin elektronivoltteina, ja erotus muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
+missä $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio, $f$ fotonin taajuus, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ valon nopeus ja $\lambda$ aallonpituus. Absorptiossa samoista kaavoista saadaan sen fotonin energia ja aallonpituus, joka nostaa elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$. Energiat lasketaan ensin elektronivoltteina, ja erotus muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 
 Yhdistelmälle $hc$ saadaan elektronivoltteina:
 ```latex
@@ -247,6 +247,6 @@ Toinen virhe on pitää Bohrin ratoja todellisina kiertoratoina, joilla elektron
 ## Tiivistelmä
 - Vetyatomin energia on kvantittunut: $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$. Perustila on $n = 1$, viritystilat $n \geq 2$, ja ionisaatioenergia perustilasta on $13{,}6\,\text{eV}$.
 - Siirtymässä ylemmältä tasolta alemmalle syntyy fotoni, jonka energia on tasojen erotus: $hf = E_\text{y} - E_\text{a}$ ja $\lambda = \tfrac{hc}{E_\text{y} - E_\text{a}}$.
-- Atomi absorboi vain fotonin, jonka energia on tasojen erotus, tai ionisoituu fotonista, jonka energia on vähintään ionisaatioenergia.
+- Atomi absorboi fotonin vain, jos fotonin energia on tasojen erotus. Lisäksi fotoni, jonka energia on vähintään ionisaatioenergia, voi ionisoida atomin.
 - Tasolle $n = 2$ päättyvät siirtymät (Balmerin sarja) antavat vedyn näkyvät viivat $656\,\text{nm}$, $486\,\text{nm}$, $434\,\text{nm}$ ja $410\,\text{nm}$; tasolle $n = 1$ päättyvät ovat ultraviolettia.
 - Bohrin malli (1913) selitti vedyn spektrin sallituilla radoilla, mutta se toimii vain yhden elektronin atomeille. Aaltomekaaninen malli säilyttää energiatasot ja hylkää radat.

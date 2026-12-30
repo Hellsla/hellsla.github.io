@@ -106,7 +106,7 @@ $$
 
 **Vastaus:** $8{,}99 \cdot 10^{13}\,\text{J}$, kolme merkitsevää numeroa kuten massassa $1{,}00\,\text{g}$.
 
-**Järkevyys:** Arviolla $10^{-3} \cdot (3 \cdot 10^{8})^2 = 9 \cdot 10^{13}$. Energia on valtava: koska $1\,\text{GWh} = 10^{9}\,\text{W} \cdot 3600\,\text{s} = 3{,}6 \cdot 10^{12}\,\text{J}$, se on noin $25\,\text{GWh}$, eli ydinvoimalaitosyksikkö, jonka sähköteho on $1600\,\text{MW}$, tuottaa sen sähkönä noin $16\,\text{h}$:ssa.
+**Järkevyys:** Arviolla $10^{-3} \cdot (3 \cdot 10^{8})^2 = 9 \cdot 10^{13}$. Energia on valtava: koska $1\,\text{GWh} = 10^{9}\,\text{W} \cdot 3600\,\text{s} = 3{,}6 \cdot 10^{12}\,\text{J}$, se on noin $25\,\text{GWh}$, eli ydinvoimalaitosyksikkö, jonka sähköteho on $1600\,\text{MW}$, tuottaa saman energian sähkönä noin $16\,\text{h}$:ssa.
 
 ## fy8-10-L1-05
 **Annettu:** deuteriumytimen sidosenergia $E_\text{B} = 2{,}225\,\text{MeV}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$

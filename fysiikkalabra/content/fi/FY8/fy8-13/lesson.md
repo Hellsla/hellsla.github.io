@@ -11,16 +11,16 @@
 ### Annos mittaa kudokseen jäänyttä energiaa
 Ionisoiva säteily vahingoittaa soluja, koska se luovuttaa energiaansa irrottamalla elektroneja atomeista ja molekyyleistä (luku *Ionisoiva säteily ja elimistö*). Säteilyn haitan arvioinnin lähtökohta on siksi se, kuinka paljon energiaa kudokseen jää. **Absorboitunut annos** $D$ on kudoksen tai muun aineen absorboima säteilyenergia jaettuna sen massalla. Sen yksikkö on gray: $1\,\text{Gy} = 1\,\tfrac{\text{J}}{\text{kg}}$. Massalla jakaminen on tarpeen, koska sama energia pieneen kudosmäärään keskittyneenä vaurioittaa jokaista solua enemmän kuin suureen määrään levinneenä.
 
-Energiat ovat lämmön mittakaavassa pieniä. Annos $1\,\text{Gy}$ lämmittäisi vettä vain noin $0{,}0002\,\text{K}$, mutta noin $1\,\text{Gy}$:n annos kerralla koko keholle voi jo aiheuttaa säteilysairauden oireita. Haitta ei siis johdu lämpenemisestä, vaan siitä, että energia tulee suurina paloina, jotka rikkovat yksittäisiä molekyylejä, kuten DNA:ta.
+Säteilyn luovuttamat energiat ovat pieniä verrattuna lämmittämiseen tarvittaviin energioihin. Annos $1\,\text{Gy}$ lämmittäisi vettä vain noin $0{,}0002\,\text{K}$, mutta noin $1\,\text{Gy}$:n annos kerralla koko keholle voi jo aiheuttaa säteilysairauden oireita. Haitta ei siis johdu lämpenemisestä, vaan siitä, että energia tulee suurina paloina, jotka rikkovat yksittäisiä molekyylejä, kuten DNA:ta.
 
 ```pysahdy
 Kaksi kudospalaa absorboi saman säteilyenergian, mutta toisen massa on kaksinkertainen. Kummalla on suurempi absorboitunut annos?
 ---
-Kevyemmällä, kaksinkertainen. Annos on energia jaettuna massalla, joten kevyemmän palan jokainen kilogramma saa kaksinkertaisen energian.
+Kevyemmällä: sen annos on kaksinkertainen. Annos on energia jaettuna massalla, joten kevyemmän palan jokainen kilogramma saa kaksinkertaisen energian.
 ```
 
 ### Sama energia, eri haitta: painotetut annokset
-Alfahiukkanen jättää lyhyelle matkalle tiheän ionisaatiojäljen, kun taas gammafotoni ionisoi harvakseltaan pitkällä matkalla. Siksi sama absorboitunut annos alfasäteilystä vaurioittaa solujen DNA:ta enemmän kuin gammasäteilystä. Myös kudokset ovat eriarvoisia: punainen luuydin ja keuhkot ovat herkempiä säteilyn aiheuttamalle syövälle kuin iho. Säteilysuojelussa nämä erot otetaan huomioon painotuskertoimilla, ja painotetun annoksen yksikkö on sievert $\text{Sv}$. Koko kehon **efektiivisen annoksen** avulla arvioidaan pienten annosten aiheuttamaa pitkän aikavälin syöpäriskiä keskimääräiselle ihmiselle, ei kenenkään yksilöllistä riskiä, ja sen avulla voidaan verrata hyvin erilaisia altistuksia, kuten radonia, röntgenkuvausta ja lentomatkaa.
+Alfahiukkanen jättää lyhyelle matkalle tiheän ionisaatiojäljen, kun taas gammafotoni ionisoi harvakseltaan pitkällä matkalla. Siksi sama absorboitunut annos alfasäteilystä vaurioittaa solujen DNA:ta enemmän kuin gammasäteilystä. Myös kudokset ovat eriarvoisia: punainen luuydin ja keuhkot ovat herkempiä säteilyn aiheuttamalle syövälle kuin iho. Säteilysuojelussa nämä erot otetaan huomioon painotuskertoimilla, ja painotetun annoksen yksikkö on sievert $\text{Sv}$. Koko kehon **efektiivisen annoksen** avulla arvioidaan pienten annosten aiheuttamaa pitkän aikavälin syöpäriskiä keskimääräiselle ihmiselle, ei kenenkään yksilöllistä riskiä. Sen avulla voidaan myös verrata hyvin erilaisia altistuksia, kuten radonia, röntgenkuvausta ja lentomatkaa.
 
 <figure class="unit-photo"><img src="pics/fy8/radiacode-dosimeter.webp" alt="Musta taskukokoinen säteilymittari vihreällä pohjalla; näytöllä on lukema ja yksikkö CPS."><figcaption>Taskukokoinen säteilymittari, jonka näytöllä on pulssitaajuus $4{,}45$ pulssia sekunnissa. Taustasäteily antaa mittariin pulsseja jatkuvasti, vaikka lähellä ei olisi mitään säteilylähdettä.</figcaption></figure>
 

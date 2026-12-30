@@ -239,7 +239,7 @@
       "id": "fy8-5-L2-06",
       "level": 2,
       "core": true,
-      "text": "Kuvassa on molemmista päistä kiinnitetyn kielen kolme ensimmäistä seisovaa aaltoa. Kielen pituus on $L = 0{,}80\\,\\text{m}$ ja aallon nopeus kielessä $v = 64\\,\\text{m/s}$.\n\na) Mikä on kunkin kuvan tilan aallonpituus $\\lambda$?\n\nb) Laske kunkin tilan taajuus $f$.\n\nc) Perustele laskemiesi taajuuksien avulla, miksi tila, jossa on enemmän solmuja, vastaa suurempaa taajuutta, ja kerro, mitä tämä kertoo atomin elektronin tiloista.\n\nAnna vastauslaatikkoon b)-kohdasta sen tilan taajuus, jossa on kaksi solmua.",
+      "text": "Kuvassa on molemmista päistä kiinnitetyn kielen kolme ensimmäistä seisovaa aaltoa. Kielen pituus on $L = 0{,}80\\,\\text{m}$ ja aallon nopeus kielessä $v = 64\\,\\text{m/s}$.\n\na) Mikä on kunkin kuvassa olevan tilan aallonpituus $\\lambda$?\n\nb) Laske kunkin tilan taajuus $f$.\n\nc) Perustele laskemiesi taajuuksien avulla, miksi taajuus on sitä suurempi, mitä enemmän tilassa on solmuja, ja kerro, mitä tämä kertoo atomin elektronin tiloista.\n\nAnna vastauslaatikkoon b)-kohdasta sen tilan taajuus, jossa on kaksi solmua.",
       "kind": [
         "graph",
         "concept"
@@ -273,7 +273,7 @@
         },
         {
           "text": "Elektroni kiitää niin nopeasti, että se ehtii välillä rajan ulkopuolelle, vaikka se pysyy suurimman osan ajasta rajan sisällä.",
-          "feedback": "Osumat eivät johdu elektronin nopeasta kiitämisestä. Jokainen mittaus antaa yhden pisteen, ja ulkopuolen osumat kuuluvat aaltomallin todennäköisyysjakaumaan."
+          "feedback": "Osumat eivät johdu siitä, että elektroni kiitäisi nopeasti. Jokainen mittaus antaa yhden pisteen, ja ulkopuolen osumat kuuluvat aaltomallin todennäköisyysjakaumaan."
         },
         {
           "text": "Ulkopuolen osumat ovat mittausvirheitä, jotka katoaisivat, jos mittauslaite olisi riittävän tarkka, joten raja olisi silloin seinä.",

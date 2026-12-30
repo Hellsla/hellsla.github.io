@@ -44,11 +44,11 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 **Muunnokset:** $E = 1{,}12 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 1{,}794 \cdot 10^{-19}\,\text{J}$
 **Sijoitus:** $$\begin{aligned} \lambda_\text{max} &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{1{,}794 \cdot 10^{-19}\,\text{J}} \\ &= 1{,}107 \cdot 10^{-6}\,\text{m} \end{aligned}$$. Väitteen säteilylle $$\begin{aligned} E &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{1500 \cdot 10^{-9}\,\text{m}} \\ &= 1{,}324 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{1{,}324 \cdot 10^{-19}}{1{,}602 \cdot 10^{-19}}\,\text{eV} \\ &= 0{,}83\,\text{eV} \end{aligned}$$
 **Vastaus:** Kenno havaitsee aallonpituudet $\lambda_\text{max} \approx 1110\,\text{nm}$:iin asti, joten se havaitsee revontulten vihreän ja punaisen valon. Väite on väärä: $1500\,\text{nm}$:n fotonin energia $0{,}83\,\text{eV}$ on pienempi kuin $1{,}12\,\text{eV}$. Voimakkaampi säteily tuo kennolle enemmän fotoneja, mutta yksikään niistä ei nosta elektronia johtavuusvyölle, joten pikseli ei havaitse mitään. Näin on, kun säteilyn voimakkuus on tavanomainen ja elektroni saa energiaa vain yhdeltä fotonilta kerrallaan.
-**Järkevyys:** Raja $1{,}1\,\mu\text{m}$ on lähi-infrapunassa, ja piikennoilla kuvataankin myös lähi-infrapunaa. Kynnys on sama ajatus kuin valosähköisessä ilmiössä: ratkaisevaa on yhden fotonin energia, ei valon voimakkuus.
+**Järkevyys:** Raja $1{,}1\,\mu\text{m}$ on lähi-infrapunassa, ja piikennoilla kuvataankin myös lähi-infrapunaa. Kynnys toimii samoin kuin valosähköisessä ilmiössä: ratkaisevaa on yhden fotonin energia, ei valon voimakkuus.
 
 ### Hyväksytään myös
 - a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$ ja vertaamalla niitä annettuihin aallonpituuksiin. Täyttää rastin *Laskin kummankin värin fotonin energian …*.
-- Energiat voi laskea elektronivoltteina vakiolla $hc = 1240\,\text{eV}\cdot\text{nm}$, kun se on johdettu annetuista vakioista. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
+- Energiat voi laskea elektronivoltteina vakion $hc = 1240\,\text{eV}\cdot\text{nm}$ avulla, kun vakion arvo on laskettu annetuista vakioista. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 - b-kohdan vastaukseksi hyväksytään $1190$ ja $1200$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
@@ -87,7 +87,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 
 *Uraani-238.* Puoliintumisaika on $4{,}47 \cdot 10^{9}\,\text{a} : 87{,}7\,\text{a} \approx 5 \cdot 10^{7}$ kertaa niin pitkä kuin plutonium-238:lla, joten aktiivisuus ytimien määrää kohti on samassa suhteessa pienempi. Saman tehon tuottamiseen tarvittaisiin satoja miljoonia kilogrammoja uraania.
 
-*Koboltti-60.* Puoliintumisaika on lyhyehkö, ja voimakas gammasäteily läpäisee ainetta: se vaatisi tonneittain lyijysuojaa ja vaurioittaisi mönkijän elektroniikkaa ja mittalaitteita. Plutonium-238:n alfahiukkaset taas pysähtyvät jo polttoaineeseen, jolloin niiden energia muuttuu sisäenergiaksi siellä, missä lämpöä tarvitaan. Plutonium-238 on siis riittävän pitkäikäinen ja silti riittävän aktiivinen.
+*Koboltti-60.* Puoliintumisaika on lyhyehkö, ja voimakas gammasäteily läpäisee hyvin ainetta. Sen vaimentamiseen tarvittaisiin tonneittain lyijyä, ja se vaurioittaisi mönkijän elektroniikkaa ja mittalaitteita. Plutonium-238:n alfahiukkaset taas pysähtyvät jo polttoaineeseen, jolloin niiden energia muuttuu sisäenergiaksi siellä, missä lämpöä tarvitaan. Plutonium-238 on siis riittävän pitkäikäinen ja silti riittävän aktiivinen.
 
 *Säteilyturvallisuus.* Alfasäteily ei läpäise generaattorin kuorta, joten ulkoinen säteily on pientä. Plutonium on kuitenkin hyvin vaarallista, jos sitä joutuu elimistöön esimerkiksi hengitettynä pölynä: alfahiukkaset luovuttavat koko energiansa lähisoluihin. Siksi polttoaine on kestävänä keraamisena plutoniumdioksidina tiiviissä kapseleissa, jotka on suunniteltu kestämään räjähdys ja putoaminen laukaisuonnettomuudessa.
 
@@ -109,7 +109,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 **Muunnokset:** $t = 365{,}25 \cdot 24 \cdot 3600\,\text{s} = 3{,}156 \cdot 10^{7}\,\text{s}$
 **Sijoitus:** $$\begin{aligned} E &= 10\,\tfrac{1}{\text{s}} \cdot 3{,}156 \cdot 10^{7}\,\text{s} \\ &\cdot 8{,}961 \cdot 10^{-13}\,\text{J} \\ &= 2{,}83 \cdot 10^{-4}\,\text{J} \end{aligned}$$, $D = \dfrac{2{,}83 \cdot 10^{-4}\,\text{J}}{1{,}2\,\text{kg}} = 2{,}36 \cdot 10^{-4}\,\text{Gy}$, $H_\text{T} = 20 \cdot 2{,}36 \cdot 10^{-4}\,\text{Gy} = 4{,}71 \cdot 10^{-3}\,\text{Sv}$ ja $H_\text{E} = 0{,}12 \cdot 4{,}71 \cdot 10^{-3}\,\text{Sv} = 5{,}66 \cdot 10^{-4}\,\text{Sv}$
 **Vastaus:** Efektiivinen annos olisi noin $H_\text{E} \approx 0{,}57\,\text{mSv}$ vuodessa, kaksi merkitsevää numeroa kuten massassa $1{,}2\,\text{kg}$. Se on noin kymmenesosa suomalaisen keskimääräisestä vuosiannoksesta $5{,}9\,\text{mSv}$, vaikka $10\,\text{Bq}$ on hyvin pieni aktiivisuus. Siksi plutoniumin pääsy elimistöön estetään kestävällä keraamisella polttoaineella ja tiiviillä kapseleilla.
-**Järkevyys:** Kehon ulkopuolella sama $10\,\text{Bq}$:n alfasäteilijä olisi lähes vaaraton, koska alfahiukkaset pysähtyvät ihon kuolleeseen pintakerrokseen. Keuhkoissa kerroin $20$ kasvattaa annoksen, ja kerroin $0{,}12$ pienentää sen koko kehon riskiksi. Tulos on samaa suuruusluokkaa kuin väestön annosraja säteilyn käytöstä, $1\,\text{mSv}$ vuodessa.
+**Järkevyys:** Kehon ulkopuolella sama $10\,\text{Bq}$:n alfasäteilijä olisi lähes vaaraton, koska alfahiukkaset pysähtyvät ihon kuolleeseen pintakerrokseen. Keuhkoissa kerroin $20$ kasvattaa annoksen, ja kerroin $0{,}12$ suhteuttaa sen koko kehon riskiin. Tulos on samaa suuruusluokkaa kuin väestön annosraja säteilyn käytöstä, $1\,\text{mSv}$ vuodessa.
 
 ### Hyväksytään myös
 - b-kohdassa hajoamisvakion voi laskea niin, että ajan yksikkönä on vuosi, ja muuntaa vasta lopuksi vuodet sekunneiksi. Massan voi laskea ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$; vastaukseksi hyväksytään $3{,}5\,\text{kg}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
@@ -124,7 +124,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 - c-kohdassa pitkää puoliintumisaikaa pidetään aina parempana, vaikka se tarkoittaa pientä aktiivisuutta.
 - c-kohdassa alfasäteilyä pidetään vaarattomana, vaikka se on hyvin vaarallista elimistön sisällä.
 - d-kohdassa tehon oletetaan pienenevän lineaarisesti: vähennetään esimerkiksi osuus $\tfrac{14}{87{,}7}$ tehon puolikkaasta.
-- e-kohdassa absorboitunut annos annetaan sieverteinä ilman painotuskertoimia, tai energia jaetaan koko kehon massalla, vaikka vain keuhkot säteilytetään.
+- e-kohdassa absorboitunut annos annetaan sieverteinä ilman painotuskertoimia, tai energia jaetaan koko kehon massalla, vaikka vain keuhkot saavat säteilyä.
 
 ## fy8-s3
 
@@ -197,11 +197,11 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
   <circle cx="103" cy="363.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
 </svg>
 
-**Mallivastaus:** Pisteet eivät asetu origon kautta kulkevalle suoralle. Kaukaisimman pisteen kautta piirretty origosuora kulkee lähimpien pisteiden yläpuolella, ja pisteet muodostavat alaspäin kaartuvan käyrän.
+**Mallivastaus:** Pisteet eivät asetu origon kautta kulkevalle suoralle. Origon ja kaukaisimman pisteen kautta piirretty suora kulkee lähimpien pisteiden yläpuolella, ja pisteet muodostavat alaspäin kaartuvan käyrän.
 
 Saman näkee, kun tarkastelee taulukon tuloa $Rr^2$: oletuksen mukaan se olisi vakio, mutta satunnaisvaihtelua lukuun ottamatta se kasvaa etäisyyden kasvaessa noin $12\,000$:sta $29\,000$:een.
 
-Pulssitaajuus siis kasvaa lähdettä lähestyttäessä hitaammin kuin $\tfrac{1}{r^2}$. Oletus ei sellaisenaan päde ainakaan lähellä lähdettä, joten jokin sen osista on väärä: esimerkiksi etäisyys ei ole oikea etäisyys lähteestä siihen kohtaan, jossa säteily havaitaan.
+Pulssitaajuus siis kasvaa lähdettä lähestyttäessä hitaammin kuin $\tfrac{1}{r^2}$. Oletus ei sellaisenaan päde ainakaan lähellä lähdettä, joten jokin sen osista on väärä: esimerkiksi mitattu etäisyys ei ole etäisyys lähteestä siihen kohtaan, jossa säteily havaitaan.
 
 ### b)
 **Kysytty:** kuvaaja, jonka pisteiden pitäisi mallin $R = \dfrac{K}{(r + d)^2}$ mukaan olla suoralla, ja siitä matka $d$
@@ -310,7 +310,7 @@ Pulssitaajuus siis kasvaa lähdettä lähestyttäessä hitaammin kuin $\tfrac{1}
 
 **Mallivastaus:** Pisteet asettuvat hyvin suoralle, joten malli kuvaa mittausta koko välillä. Suoraa jatketaan katkoviivana $r$-akselille, jonka se leikkaa kohdassa $r = -1{,}3\,\text{cm}$.
 
-Leikkauskohdan voi myös laskea kahdesta suoralta mittausalueelta luetusta pisteestä $(2{,}0\,\text{cm};\ 1{,}86 \cdot 10^{-2}\,\sqrt{\text{min}})$ ja $(20{,}0\,\text{cm};\ 12{,}0 \cdot 10^{-2}\,\sqrt{\text{min}})$. Suoran kulmakerroin on $$\begin{aligned} k &= \dfrac{(12{,}0 - 1{,}86) \cdot 10^{-2}\,\sqrt{\text{min}}}{20{,}0\,\text{cm} - 2{,}0\,\text{cm}} \\ &= 5{,}63 \cdot 10^{-3}\,\tfrac{\sqrt{\text{min}}}{\text{cm}} \end{aligned}$$, joten suora leikkaa $r$-akselin kohdassa $$\begin{aligned} r &= 2{,}0\,\text{cm} - \dfrac{1{,}86 \cdot 10^{-2}\,\sqrt{\text{min}}}{k} \\ &= -1{,}3\,\text{cm} \end{aligned}$$.
+Leikkauskohdan voi myös laskea kahdesta pisteestä, jotka luetaan suoralta mittausalueen päistä: $(2{,}0\,\text{cm};\ 1{,}86 \cdot 10^{-2}\,\sqrt{\text{min}})$ ja $(20{,}0\,\text{cm};\ 12{,}0 \cdot 10^{-2}\,\sqrt{\text{min}})$. Suoran kulmakerroin on $$\begin{aligned} k &= \dfrac{(12{,}0 - 1{,}86) \cdot 10^{-2}\,\sqrt{\text{min}}}{20{,}0\,\text{cm} - 2{,}0\,\text{cm}} \\ &= 5{,}63 \cdot 10^{-3}\,\tfrac{\sqrt{\text{min}}}{\text{cm}} \end{aligned}$$, joten suora leikkaa $r$-akselin kohdassa $$\begin{aligned} r &= 2{,}0\,\text{cm} - \dfrac{1{,}86 \cdot 10^{-2}\,\sqrt{\text{min}}}{k} \\ &= -1{,}3\,\text{cm} \end{aligned}$$.
 
 Siten $d \approx 1{,}3\,\text{cm}$. Putken tehollinen havaintokohta on siis noin senttimetrin päässä ikkunan takana, mikä sopii GM-putken rakenteeseen. Silmämääräisesti sovitetuista suorista saadaan tyypillisesti $d = 1{,}0$–$1{,}6\,\text{cm}$.
 
@@ -342,7 +342,7 @@ Kulmakertoimesta saadaan $K = \dfrac{1}{k^2} = 3{,}15 \cdot 10^{4}\,\tfrac{\text
 
 ### Yleisiä virheitä
 - Taustaa ei vähennetä, tai taustan $112$ pulssia vähennetään sellaisenaan, vaikka ne on laskettu viidessä minuutissa.
-- a-kohdassa pisteet yhdistetään murtoviivaksi tai origosuora pakotetaan kaikkien pisteiden läpi.
+- a-kohdassa pisteet yhdistetään murtoviivaksi tai yritetään piirtää origon kautta suora, joka kulkisi kaikkien pisteiden läpi.
 - b-kohdassa $d$ luetaan pystyakselin leikkauskohdasta.
 - b-kohdassa $d$ luetaan kahdesta vierekkäisestä mittauspisteestä tai suoralta liian läheltä toisiaan: $d$ on tällöin epäluotettava (esimerkiksi pisteistä $r = 5{,}0\,\text{cm}$ ja $6{,}0\,\text{cm}$ tulee $d \approx 2{,}3\,\text{cm}$). Pisteet luetaan sovitetulta suoralta mittausalueen päistä.
 - c-kohdassa epävarmimmaksi nimetään lähin piste, koska sen pulssimäärä on suurin.
@@ -399,7 +399,7 @@ Suhteella $1 : 6$ neutroneista hajoaa vain noin $14\,\%$, suhteella $1 : 5$ noin
 ### Yleisiä virheitä
 - a-kohdassa protonin ja neutronin massoja verrataan ilman elektronia, tai hajoamisen syyksi sanotaan vahva vuorovaikutus.
 - b-kohdassa massaosuus tulkitaan heliumytimien osuudeksi ytimistä, jolloin heliumin $4$ nukleonia unohtuu.
-- b-kohdassa suhteeksi annetaan neutronien ja protonien suhde $0{,}14$, vaikka kysyttiin protoneja neutronia kohti.
+- b-kohdassa suhteeksi annetaan neutronien ja protonien suhde $0{,}14$, vaikka kysyttiin protonien määrää jokaista neutronia kohti.
 - c-kohdassa protonien määrä pidetään vakiona, vaikka hajoavista neutroneista tulee protoneja.
 - c-kohdassa vastaukseksi annetaan aika, jossa neutroneista hajoaa puolet, eli $609\,\text{s}$.
 
@@ -439,7 +439,7 @@ Suhteella $1 : 6$ neutroneista hajoaa vain noin $14\,\%$, suhteella $1 : 5$ noin
 **Periaate:** Luonnon esimerkki voi tukea mallia, jos olosuhteet ovat samankaltaiset, mutta se ei todista toisen paikan turvallisuutta. On myös tarkistettava, mitä Oklossa voidaan ylipäätään havaita: plutonium-239:n puoliintumisaika on $24\,100\,\text{a}$.
 **Mallivastaus:** *Mitä Oklossa nähdään.* Kahdessa miljardissa vuodessa on kulunut $2{,}0 \cdot 10^{9}\,\text{a} : 24\,100\,\text{a} \approx 83\,000$ plutonium-239:n puoliintumisaikaa, joten plutoniumia ei ole jäljellä yhtään. Sen pysyminen paikallaan päätellään sen hajoamistuotteesta: plutonium-239 hajoaa alfahajoamisella uraani-235:ksi, ja tätä uraania on löytynyt samoista kohdista. Monet fissiotuotteet ovat myös pysyneet lähellä syntypaikkaansa, mutta osa liikkuvammista aineista on kulkeutunut pois.
 
-*Arvio.* Oklo on hyvä luonnon esimerkki siitä, että kallio ja savi voivat pidättää monia raskaita alkuaineita hyvin pitkään. Väitteessä oletetaan kuitenkin, että Onkalon olot ovat samanlaiset kuin Oklon. Kallio, pohjaveden kemia ja jätteen muoto ovat erilaisia: Oklossa ei ollut käytettyä polttoainetta kapseleissa, vaan malmia. Yhden paikan havainto ei siksi siirry sellaisenaan toiseen, ja sana ”varmaa” on liian vahva.
+*Arvio.* Oklo on hyvä luonnon esimerkki siitä, että kallio ja savi voivat pidättää monia raskaita alkuaineita hyvin pitkään. Väitteessä oletetaan kuitenkin, että Onkalon olot ovat samanlaiset kuin Oklon. Kallio, pohjaveden kemia ja jätteen muoto ovat erilaisia: Oklossa ei ollut käytettyä polttoainetta kapseleissa, vaan malmia. Yhdestä paikasta tehtyä havaintoa ei siksi voi soveltaa sellaisenaan toiseen, ja sana ”varmaa” on liian vahva.
 
 *Mihin turvallisuus perustuu.* Onkalon turvallisuus perustuu useaan peräkkäiseen esteeseen: kuparikapseliin, sitä ympäröivään bentoniittisaveen ja noin $430\,\text{m}$:n syvyiseen peruskallioon. Niiden toimintaa tutkitaan kokein ja malleilla satojentuhansien vuosien ajalle, ja STUK arvioi laskelmat. Oklo tukee näitä malleja, mutta ei korvaa niitä.
 

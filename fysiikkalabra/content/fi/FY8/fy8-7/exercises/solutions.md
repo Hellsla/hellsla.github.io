@@ -453,7 +453,7 @@ $$
 **Annettu:** kuvasta luettu pisteen aallonpituus $\lambda = 520\,\text{nm}$ ja fotonien määrä sekunnissa $\tfrac{N}{t} = 3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
 **Kysytty:** laserin teho $P$ milliwatteina
 **Periaate:** Laserin fotonit ovat samanlaisia, joten teho on fotonien määrä sekunnissa kerrottuna yhden fotonin energialla $\tfrac{hc}{\lambda}$. Sekä aallonpituus että fotonien määrä tulevat kuvasta.
-**Kuvaajan lukeminen:** Vaaka-akselilla on aallonpituus ja ruudukon väli on $100\,\text{nm}$. Piste on viidennen ja kuudennen pystyviivan välissä, viidennen viivan jälkeen $20\,\text{nm}$:n verran, joten $\lambda = 520\,\text{nm}$. Pystyakselilla on fotonien määrä sekunnissa yksikössä $10^{15}\,\tfrac{1}{\text{s}}$ ja ruudukon väli on $0{,}5$. Piste on hieman vaakaviivan $4{,}0$ alapuolella, joten $\tfrac{N}{t} \approx 3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$.
+**Kuvaajan lukeminen:** Vaaka-akselilla on aallonpituus ja ruudukon väli on $100\,\text{nm}$. Piste on viidennen ja kuudennen pystyviivan välissä, $20\,\text{nm}$ viidennen viivan oikealla puolella, joten $\lambda = 520\,\text{nm}$. Pystyakselilla on fotonien määrä sekunnissa yksikössä $10^{15}\,\tfrac{1}{\text{s}}$ ja ruudukon väli on $0{,}5$. Piste on hieman vaakaviivan $4{,}0$ alapuolella, joten $\tfrac{N}{t} \approx 3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$.
 **Kaava:** $$\begin{aligned} P &= \dfrac{N}{t} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
 P &= \dfrac{N}{t} \cdot \dfrac{hc}{\lambda}
@@ -499,7 +499,7 @@ P &= \dfrac{N}{t} \cdot \dfrac{hc}{\lambda} \\
 &= \dfrac{N_\text{X} / t}{N_\text{Y} / t} \cdot \dfrac{\lambda_\text{Y}}{\lambda_\text{X}}
 \end{aligned}
 $$
-**Muunnokset:** Suhteessa aallonpituudet ja fotonimäärät supistuvat samassa yksikössä, joten nanometrejä ja yksikköä $10^{15}\,\tfrac{1}{\text{s}}$ ei tarvitse muuntaa. Vakio $hc$ supistuu.
+**Muunnokset:** Suhteita laskettaessa samat yksiköt supistuvat pois, joten nanometrejä ja yksikköä $10^{15}\,\tfrac{1}{\text{s}}$ ei tarvitse muuntaa. Vakio $hc$ supistuu.
 **Sijoitus:** Ensin fotonimäärien suhde:
 $$
 \begin{aligned}

@@ -236,7 +236,7 @@ missä $A$ on massaluku eli nukleonien määrä. Kuvaajassa se on laskettu atomi
 Kuvaajasta näkyy, milloin ydinreaktio vapauttaa energiaa: kun protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio) ja syntyvät ytimet ovat tiiviimmin sidottuja kuin alkuperäiset, sidosenergia kasvaa ja ero vapautuu. Kevyiden ytimien yhtyminen eli **fuusio** ja raskaan ytimen halkeaminen eli **fissio** siirtävät nukleoneja kohti kuvaajan huippua. Niitä tarkastellaan luvussa *Fissio, fuusio ja ydinvoima*.
 
 ```pysahdy
-Tarkastellaan ydinreaktiota, jossa protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio): nukleoneja on yhtä monta molemmin puolin. Lähtöytimien yhteenlaskettu sidosenergia on $1800\,\text{MeV}$ ja tuotteiden $1805\,\text{MeV}$. Vapautuuko energiaa vai tarvitaanko sitä, kuinka paljon, ja miten massa muuttuu?
+Tarkastellaan ydinreaktiota, jossa protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio): nukleoneja on yhtä monta molemmin puolin. Lähtöytimien yhteenlaskettu sidosenergia on $1800\,\text{MeV}$ ja tuotteiden $1805\,\text{MeV}$. Vapautuuko energiaa vai tarvitaanko sitä, ja kuinka paljon? Miten massa muuttuu?
 ---
 Energiaa vapautuu: tuotteet ovat tiiviimmin sidottuja, joten erotus $1805\,\text{MeV} - 1800\,\text{MeV} = 5\,\text{MeV}$ vapautuu tuotteiden liike-energiaksi ja kokonaismassa pienenee määrällä $\tfrac{5\,\text{MeV}}{c^2}$.
 ```
@@ -349,7 +349,7 @@ Kysytään sidosenergiaa $E_\text{B}$ ja sidosenergiaa nukleonia kohti $\tfrac{E
 
 <!-- vaihe -->
 
-**Järkevyys.** Pyöristetyillä luvuilla $\Delta m \approx 0{,}03\,\text{u}$ ja $0{,}03 \cdot 900\,\text{MeV} = 27\,\text{MeV}$, lähellä tulosta. Massavaje on noin $0{,}8\,\%$ atomin massasta, kuten ytimillä yleensä, ja arvo $7{,}07\,\text{MeV}$ nukleonia kohti on kuvaajan helium-4:n piste, selvästi naapureitaan suurempi.
+**Järkevyys.** Pyöristetyillä luvuilla $\Delta m \approx 0{,}03\,\text{u}$ ja $0{,}03 \cdot 900\,\text{MeV} = 27\,\text{MeV}$, lähellä tulosta. Massavaje on noin $0{,}8\,\%$ atomin massasta, kuten ytimillä yleensä, ja arvo $7{,}07\,\text{MeV}$ nukleonia kohti vastaa kuvaajan helium-4:n pistettä, joka on selvästi naapureitaan ylempänä.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että sidosenergia on ytimeen varastoitunutta energiaa, joka vapautuu, kun ydin hajotetaan osiin. Asia on päinvastoin. Sidosenergia *vapautui*, kun ydin muodostui, ja sama energia *tarvitaan*, jotta ydin saadaan hajotettua erillisiksi nukleoneiksi. Siksi ydin on kevyempi kuin sen osat. Suuri sidosenergia nukleonia kohti tarkoittaa tiiviisti sidottua, pysyvää ydintä, ei energiavarastoa. Jos protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio), ydinreaktiossa vapautuu energiaa, kun syntyvien ytimien sidosenergia on yhteensä *suurempi* kuin alkuperäisten.

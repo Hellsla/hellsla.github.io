@@ -247,7 +247,7 @@
    "id": "fy8-11-L2-07",
    "level": 2,
    "core": true,
-   "text": "Opiskelija kirjoittaa: ”Uraani-235-ydin kaappaa neutronin ja jakautuu. Ennen reaktiota nukleoneja on $236$ ja reaktion jälkeen $236$, joten tuotteiden massa on sama kuin lähtöaineiden massa. Siksi fissiossa ei vapaudu energiaa.” Fissio kuitenkin vapauttaa energiaa. Mikä opiskelijan päättelyssä on virhe?",
+   "text": "Opiskelija kirjoittaa: ”Uraani-235-ydin kaappaa neutronin ja jakautuu. Ennen reaktiota nukleoneja on $236$ ja reaktion jälkeen $236$, joten tuotteiden massa on sama kuin lähtöaineiden massa. Siksi fissiossa ei vapaudu energiaa.” Fissio kuitenkin vapauttaa energiaa. Mikä virhe opiskelijan päättelyssä on?",
    "kind": [
     "error",
     "concept"

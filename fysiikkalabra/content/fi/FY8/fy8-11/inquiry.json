@@ -29,7 +29,7 @@
         {
           "text": "Ytimen kokoaminen vapautti energiaa, joten sen hajottaminen osiin vaatii saman verran energiaa.",
           "correct": true,
-          "feedback": "Oikein. Massavajetta vastaava energia $E = \\Delta m\\,c^2$ on ytimen sidosenergia (luku *Massavaje ja ytimen sidosenergia*). Tänään selviää, miksi energiaa vapautuu sekä raskaan ytimen jakautuessa että kevyiden yhtyessä."
+          "feedback": "Oikein. Massavajetta vastaava energia $E = \\Delta m\\,c^2$ on ytimen sidosenergia (luku *Massavaje ja ytimen sidosenergia*). Tässä luvussa selviää, miksi energiaa vapautuu sekä raskaan ytimen jakautuessa että kevyiden yhtyessä."
         },
         {
           "text": "Osa nukleoneista on muuttunut energiaksi, joten ytimessä on vähemmän nukleoneja kuin luullaan.",
@@ -303,7 +303,7 @@
       "hints": [
         "Teho kertoo, kuinka monta joulea energiaa vapautuu sekunnissa. Kuinka monta joulea vapautuu yhdessä reaktiossa?",
         "Muunna reaktioenergia jouleiksi sijoittamalla $$\n\\begin{aligned}\n1\\,\\text{MeV} &= 10^{6} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}\n\\end{aligned}\n$$.",
-        "Yhdessä reaktiossa vapautuu $2{,}82 \\cdot 10^{-12}\\,\\text{J}$. Jaa teho $500 \\cdot 10^{6}\\,\\text{W}$ tällä."
+        "Yhdessä reaktiossa vapautuu $2{,}82 \\cdot 10^{-12}\\,\\text{J}$. Jaa teho $500 \\cdot 10^{6}\\,\\text{W}$ tällä energialla."
       ],
       "mistakes": [
         {

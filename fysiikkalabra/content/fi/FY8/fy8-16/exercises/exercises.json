@@ -74,7 +74,7 @@
     {
       "id": "fy8-16-L1-07",
       "level": 1,
-      "text": "Galaksi on etäisyydellä $185\\,\\text{Mpc}$, ja se etääntyy meistä nopeudella $12\\,800\\,\\text{km/s}$. Kuinka suuri Hubblen vakio $H_0$ on tämän galaksin mittauksen mukaan? Anna vastaus yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$.",
+      "text": "Galaksi on etäisyydellä $185\\,\\text{Mpc}$, ja se etääntyy meistä nopeudella $12\\,800\\,\\text{km/s}$. Kuinka suuri Hubblen vakio $H_0$ on tästä galaksista mitattujen arvojen perusteella? Anna vastaus yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$.",
       "kind": [
         "data"
       ],
@@ -225,7 +225,7 @@
     {
       "id": "fy8-16-L2-07",
       "level": 2,
-      "text": "Opiskelija päättelee: ”Galaksit loittonevat meistä joka suunnassa. Alkuräjähdys oli siis räjähdys Linnunradan kohdalla, ja galaksit lentävät siitä tyhjään avaruuteen.” Mikä korjaus opiskelijan päättelyyn on oikea?",
+      "text": "Opiskelija päättelee: ”Galaksit loittonevat meistä joka suunnassa. Alkuräjähdys oli siis räjähdys Linnunradan kohdalla, ja galaksit lentävät siitä tyhjään avaruuteen.” Mikä vaihtoehdoista korjaa opiskelijan päättelyn oikein?",
       "kind": [
         "error",
         "concept"
@@ -244,7 +244,7 @@
         },
         {
           "text": "Galaksit eivät oikeasti loitone, vaan punasiirtymän aiheuttaa se, että valo väsyy ja menettää energiaa matkalla.",
-          "feedback": "Havaintojen tulkinta on, että etäisyydet todella kasvavat avaruuden laajetessa. Punasiirtymä syntyy, kun laajeneminen venyttää valon aallonpituutta, eikä opiskelijan alkuperäinen havainto galaksien loittonemisesta ole väärä."
+          "feedback": "Havaintojen perusteella etäisyydet todella kasvavat avaruuden laajetessa. Punasiirtymä syntyy, kun laajeneminen venyttää valon aallonpituutta. Opiskelijan havainto galaksien loittonemisesta on siis oikea."
         },
         {
           "text": "Avaruus itse laajenee kaikkialla, joten jokaisesta galaksista katsoen kuva on sama eikä keskipistettä ole.",

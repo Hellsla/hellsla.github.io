@@ -13,7 +13,7 @@
 
 **Vastaus:** $+2\,e$. Tulos on tarkka, koska kvarkkien varaukset ovat tarkkoja murtolukuja.
 
-**Järkevyys:** Varaus on alkeisvarauksen kokonaislukumonikerta, kuten jokaisella hadronilla, ja se sopii merkintään $\Delta^{++}$, jossa kaksi plusmerkkiä tarkoittaa varausta $+2e$. Protonissa yksi $u$ on vaihtunut $d$:ksi, ja varaus on yhtä pienempi.
+**Järkevyys:** Varaus on alkeisvarauksen kokonaislukumonikerta, kuten jokaisella hadronilla, ja se sopii merkintään $\Delta^{++}$, jossa kaksi plusmerkkiä tarkoittaa varausta $+2e$. Protonissa yhden $u$-kvarkin tilalla on $d$-kvarkki, ja varaus on alkeisvarauksen verran pienempi.
 
 ## fy8-15-L1-02
 **Annettu:** $\bar{p} = \bar{u}\,\bar{u}\,\bar{d}$; $u$-kvarkin varaus $+\tfrac{2}{3}e$, $d$-kvarkin $-\tfrac{1}{3}e$
@@ -101,7 +101,7 @@ $$
 ## fy8-15-L1-07
 **Kysytty:** mitä positronin ominaisuuksista pätee, kun se on elektronin antihiukkanen.
 
-**Periaate:** Antihiukkasella on sama massa kuin hiukkasella, mutta varaus ja leptoniluku ovat vastakkaiset. Siksi elektronin ja positronin ero näkyy vain näissä luvuissa, ei massassa.
+**Periaate:** Antihiukkasella on sama massa kuin hiukkasella, mutta varaus ja leptoniluku ovat vastakkaiset. Siksi elektroni ja positroni eroavat toisistaan varaukseltaan ja leptoniluvultaan, eivät massaltaan.
 
 **Mallivastaus:** Positronin massa on sama kuin elektronin, mutta sen varaus on $+e$ ja leptoniluku $-1$, kun elektronilla ne ovat $-e$ ja $+1$. Positroni ei ole kevyempi, koska antihiukkasen massa on aina sama kuin hiukkasen. Sen varaus ei ole sama kuin elektronilla eikä nolla: yhden hiukkasen varaus ei kumoudu, vaan varaukset kumoavat toisensa vasta elektronin ja positronin yhteisessä systeemissä.
 
@@ -124,7 +124,7 @@ $$
 
 ## fy8-15-L1-09
 **Kysytty:** mitkä viidestä väitteestä kvarkeista, hadroneista ja vuorovaikutuksista ovat tosia.
-**Periaate:** Hadronin varaus on sen kvarkkien ja antikvarkkien varausten summa, ja antikvarkin varaus on vastakkainen kuin kvarkin. Kolmen kvarkin hadroni on baryoni, kvarkin ja antikvarkin hadroni mesoni. Vahva vuorovaikutus vaikuttaa vain kvarkkeihin, ja heikko vuorovaikutus voi muuttaa kvarkin lajin.
+**Periaate:** Hadronin varaus on sen kvarkkien ja antikvarkkien varausten summa, ja antikvarkin varaus on vastakkainen kuin kvarkin. Kolmesta kvarkista koostuva hadroni on baryoni, kvarkista ja antikvarkista koostuva mesoni. Vahva vuorovaikutus vaikuttaa vain kvarkkeihin, ja heikko vuorovaikutus voi muuttaa kvarkin lajin.
 **Mallivastaus:** Lasketaan ensin kahden hiukkasen varaukset. Hiukkanen $u\,u\,s$:
 
 $q = +\tfrac{2}{3}e + \tfrac{2}{3}e - \tfrac{1}{3}e = +e$
@@ -160,7 +160,7 @@ $q = -\tfrac{1}{3}e - \tfrac{2}{3}e = -e$
 
 **Vastaus:** a) $7$ ja b) $3$. Tulokset ovat tarkkoja kokonaislukuja, koska ne on laskettu ruuduista.
 
-**Järkevyys:** Varattuja ruutuja on $6$ kvarkkia, $3$ varattua leptonia ja $W^\pm$ eli $10$, ja $10 + 7 = 17$, kuten ruutuja on yhteensä. Neutriinoja on yksi kutakin varattua leptonia kohti, $3$, kuten pitääkin.
+**Järkevyys:** Varattuja ruutuja on $6$ kvarkkia, $3$ varattua leptonia ja $W^\pm$ eli $10$, ja $10 + 7 = 17$, kuten ruutuja on yhteensä. Neutriinoja on yksi kutakin varattua leptonia kohti eli yhteensä $3$, kuten pitääkin.
 
 ## fy8-15-L2-01
 **Annettu:** ydin ${}^{12}_{6}\text{C}$: järjestysluku $Z = 6$, massaluku $A = 12$; protoni $uud$, neutroni $udd$
@@ -274,7 +274,7 @@ Kyllä-rivejä on yhteensä $N = 5$ kappaletta.
 
 **Vastaus:** $5$ yhdistelmää (rivit 1, 3, 5, 6 ja 7). Tulos on tarkka kokonaisluku.
 
-**Järkevyys:** Kyllä-rivit ovat hiukkasia, jotka tunnetaan: protoni (1), kaoni $K^0$ (3), antiprotoni (5), omegabaryoni (6) ja kaoni $K^+$ (7). Rivit 2 ja 4 eivät ole hadroneja, koska niiden varaus ja baryoniluku ovat murtolukuja, ja $5 + 2 = 7$ riviä.
+**Järkevyys:** Kyllä-rivit ovat tunnettuja hiukkasia: protoni (1), kaoni $K^0$ (3), antiprotoni (5), omegabaryoni (6) ja kaoni $K^+$ (7). Rivit 2 ja 4 eivät ole hadroneja, koska niiden varaus ja baryoniluku ovat murtolukuja, ja $5 + 2 = 7$ riviä.
 
 ## fy8-15-L2-06
 **Annettu:** taulukosta seitsemän reaktiota; $\nu$: $L = +1$, $\bar{\nu}$: $L = -1$; muiden hiukkasten varaukset, baryoniluvut ja leptoniluvut luvun taulukosta
@@ -291,7 +291,7 @@ Kyllä-rivejä on yhteensä $N = 5$ kappaletta.
 
 **Vastaus:** $3$ reaktiota (3, 5 ja 7). Tulos on tarkka kokonaisluku.
 
-**Järkevyys:** Jokainen kielletty reaktio rikkoo eri lakia: reaktio 3 leptonilukua, reaktio 5 varausta ja reaktio 7 baryonilukua. Säilymislakien puolesta sallittuja on $7 - 3 = 4$; säilymislait ovat välttämättömiä ehtoja, ja reaktion pitää lisäksi olla energian puolesta mahdollinen. Reaktio 1 on neutronin beetahajoaminen ja reaktio 2 protonin ja antiprotonin annihilaatio, jotka tunnetaan.
+**Järkevyys:** Jokainen kielletty reaktio rikkoo eri lakia: reaktio 3 leptonilukua, reaktio 5 varausta ja reaktio 7 baryonilukua. Säilymislakien puolesta sallittuja on $7 - 3 = 4$; säilymislait ovat välttämättömiä ehtoja, ja reaktion pitää lisäksi olla energian puolesta mahdollinen. Reaktio 1 on neutronin beetahajoaminen ja reaktio 2 protonin ja antiprotonin annihilaatio. Molemmat on havaittu.
 
 ## fy8-15-L2-07
 **Kysytty:** mikä opiskelijan väitteessä ”vapaa neutroni on hajoamaton, koska se on perushiukkanen” on virheellistä.
@@ -321,7 +321,7 @@ $$. Osa perushiukkasista hajoaa (myoni). Hajoamisen ratkaisevat säilymislait ja
 
 **Sijoitus:** $q_X = \tfrac{2}{3}e - e = -\tfrac{1}{3}e = -0{,}3333\,e$
 
-**Vastaus:** b) $q_X = -0{,}333\,e$. Kuvan varaus $-\tfrac{1}{3}e$ on tarkka murtoluku, joten kolme merkitsevää numeroa riittää. c) $X$ voi olla $d$, $s$ tai $b$, koska ne kaikki ovat varaukseltaan $-\tfrac{1}{3}e$. Varaus ei yksin valitse niistä yhtä.
+**Vastaus:** b) $q_X = -0{,}333\,e$. Kuvan varaus $-\tfrac{1}{3}e$ on tarkka murtoluku, joten kolme merkitsevää numeroa riittää. c) $X$ voi olla $d$, $s$ tai $b$, koska ne kaikki ovat varaukseltaan $-\tfrac{1}{3}e$. Pelkän varauksen perusteella ei voi päätellä, mikä niistä on kyseessä.
 
 **Järkevyys:** Tarkistus: $q_W + q_X = e + \left(-\tfrac{1}{3}e\right) = +\tfrac{2}{3}e = q_t$. Arvio pyöreillä luvuilla: $0{,}7 - 1{,}0 = -0{,}3$. Antikvarkin varaus olisi $+\tfrac{1}{3}e$ tai $-\tfrac{2}{3}e$, mikä ei sovi, joten $X$ on kvarkki, kuten baryoniluku vaatii.
 
@@ -363,7 +363,7 @@ $$
 
 **Kysytty:** vapautuva energia $E$ yksikössä $10^{14}\,\text{J}$
 
-**Periaate:** Annihilaatiossa sekä antiaineen että tavallisen aineen massa muuttuu säteilyn energiaksi, joten mukana on koko massa $2{,}0\,\text{g}$. Massan ja energian ekvivalenssi antaa energian.
+**Periaate:** Annihilaatiossa sekä antiaineen että tavallisen aineen massa muuttuu säteilyn energiaksi, joten mukana on koko massa $2{,}0\,\text{g}$. Vapautuva energia lasketaan massan ja energian ekvivalenssin avulla.
 
 **Kaava:** $E = mc^2$, jossa $m = m_\text{anti} + m_\text{aine}$, josta $E = (m_\text{anti} + m_\text{aine})\,c^2$
 
@@ -386,7 +386,7 @@ $$
 &2 \cdot 10^{-3} \cdot (3 \cdot 10^{8})^2 \\
 &= 1{,}8 \cdot 10^{14}
 \end{aligned}
-$$. Tavallinen virhe olisi käyttää vain antiaineen massaa, jolloin tulos olisi puolet. Energia vastaa noin $50\,\text{GWh}$, sillä $1\,\text{GWh} = 3{,}6 \cdot 10^{12}\,\text{J}$.
+$$. Tavallinen virhe olisi käyttää vain antiaineen massaa, jolloin tulos olisi puolet oikeasta. Energia vastaa noin $50\,\text{GWh}$, sillä $1\,\text{GWh} = 3{,}6 \cdot 10^{12}\,\text{J}$.
 
 ## fy8-15-L3-03
 **Annettu:** reaktio $\bar{\nu}_e + p \to n + X$; taulukosta $\bar{\nu}_e$: $q = 0$, $B = 0$, $L = -1$; $p$: $q = +1$, $B = 1$, $L = 0$; $n$: $q = 0$, $B = 1$, $L = 0$

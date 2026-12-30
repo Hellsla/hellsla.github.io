@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Spektrit tulevat selitetyiksi atomin kvantittuneilla energiatiloilla: emissio- ja absorptioviivat ovat samoilla aallonpituuksilla, koska molemmat vastaavat samaa tilojen erotusta $hf = E_\\text{y} - E_\\text{a}$; lisäksi fluoresenssi energian säilymisenä ja valinnaisena kasvihuonekaasujen infrapuna-absorptio.",
+  "contribution": "Luvussa spektrit selitetään atomin kvantittuneilla energiatiloilla: emissio- ja absorptioviivat ovat samoilla aallonpituuksilla, koska molemmat vastaavat samaa tilojen erotusta $hf = E_\\text{y} - E_\\text{a}$; lisäksi fluoresenssi energian säilymisenä ja valinnaisena kasvihuonekaasujen infrapuna-absorptio.",
   "learn": [
     "selittämään, miksi kaasun emissio- ja absorptiospektrissä on viivoja samoilla aallonpituuksilla.",
     "laskemaan spektriviivan aallonpituuden energiatilojen erotuksesta ja erotuksen viivan aallonpituudesta.",
@@ -50,7 +50,7 @@
       "type": "choice",
       "layout": "figures",
       "title": "Ennuste 1: viivat tasolle 2",
-      "prompt": "Atomin elektroniverhon energia voi olla vain tietyillä arvoilla. Näitä tiloja sanotaan energiatiloiksi eli energiatasoiksi, ja alin niistä on perustila. Kuumassa vetykaasussa atomit siirtyvät tasolle $n = 2$ ylemmiltä tasoilta $n = 3$, $4$, $5$ ja $6$, ja jokainen siirtymä lähettää fotonin. Tilan $n$ energia on $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Miten syntyvien fotonien aallonpituudet muuttuvat, kun lähtötaso on yhä ylempänä?",
+      "prompt": "Atomin elektroniverhon energia voi olla vain tietyillä arvoilla. Näitä tiloja sanotaan energiatiloiksi eli energiatasoiksi, ja alin niistä on perustila. Kuumassa vetykaasussa atomit siirtyvät tasolle $n = 2$ ylemmiltä tasoilta $n = 3$, $4$, $5$ ja $6$, ja jokaisessa siirtymässä syntyy fotoni. Tilan $n$ energia on $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Miten syntyvien fotonien aallonpituudet muuttuvat, kun lähtötaso on yhä ylempänä?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -329,7 +329,7 @@
       "mistakes": [
         {
           "value": 9.92,
-          "feedback": "Vähensit ensin aallonpituudet ($530\\,\\text{nm} - 405\\,\\text{nm} = 125\\,\\text{nm}$) ja laskit sen jälkeen energian. Aallonpituuksien erotus ei ole minkään fotonin aallonpituus: laske kummankin fotonin energia erikseen ja vähennä energiat."
+          "feedback": "Vähensit ensin aallonpituudet ($530\\,\\text{nm} - 405\\,\\text{nm} = 125\\,\\text{nm}$) ja laskit sen jälkeen energian. Aallonpituuksien erotus ei ole minkään fotonin aallonpituus: laske kummankin fotonin energia erikseen ja vähennä sitten energiat toisistaan."
         },
         {
           "value": 3.06,

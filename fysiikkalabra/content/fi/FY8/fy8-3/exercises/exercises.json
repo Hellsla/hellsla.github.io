@@ -57,7 +57,7 @@
       "id": "fy8-3-L1-06",
       "level": 1,
       "core": true,
-      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$, joissa lukujen pari kertoo lähtötason ja päätetason. Mikä siirtymä lähettää fotonin, jonka aallonpituus on lyhin?",
+      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$, joissa lukujen pari kertoo lähtötason ja päätetason. Missä siirtymässä syntyvän fotonin aallonpituus on lyhin?",
       "kind": [
         "concept"
       ],
@@ -378,7 +378,7 @@
     {
       "id": "fy8-3-L3-04",
       "level": 3,
-      "text": "Kaukaisen kaasupilven spektristä mitattiin kolme emissioviivaa. Pilvessä on vain vetyatomeja, joiden energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Kaikki kolme viivaa syntyvät siirtymissä, jotka päättyvät samalle tasolle, mutta lähtötasot ovat eri tasoja. Aallonpituuksien epävarmuus on $\\pm 1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat ja päättele, mille tasolle $n$ siirtymät päättyvät, ja perustele, miksi muut tasot eivät käy. Selvitä myös jokaisen viivan lähtötaso.\n\nb) Kuinka suuri fotonin taajuuden on vähintään oltava, jotta fotoni ionisoi atomin, jonka elektroni on sillä tasolla, jolle siirtymät päättyvät? Missä spektrin osassa tätä taajuutta vastaava aallonpituus on?\n\nVastaa laatikkoon kohdan b) taajuus terahertseinä.",
+      "text": "Kaukaisen kaasupilven spektristä mitattiin kolme emissioviivaa. Pilvessä on vain vetyatomeja, joiden energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Kaikki kolme viivaa syntyvät siirtymissä, jotka päättyvät samalle tasolle, mutta alkavat eri tasoilta. Aallonpituuksien epävarmuus on $\\pm 1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat ja päättele, mille tasolle $n$ siirtymät päättyvät, ja perustele, miksi muut tasot eivät käy. Selvitä myös jokaisen viivan lähtötaso.\n\nb) Kuinka suuri fotonin taajuuden on vähintään oltava, jotta fotoni ionisoi atomin, jonka elektroni on sillä tasolla, jolle siirtymät päättyvät? Missä spektrin osassa tätä taajuutta vastaava aallonpituus on?\n\nVastaa laatikkoon kohdan b) taajuus terahertseinä.",
       "kind": [
         "data",
         "reasoning",

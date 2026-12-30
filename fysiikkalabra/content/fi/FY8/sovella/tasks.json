@@ -127,7 +127,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että väite on väärä: voimakkaampi säteily tuo lisää fotoneja, mutta yksittäisen fotonin energia ei kasva eikä riitä.",
+       "text": "Kirjoitin, että väite on väärä: voimakkaampi säteily tuo lisää fotoneja, mutta yksittäisen fotonin energia ei kasva, joten se ei riitä.",
        "tag": "concept",
        "points": 1
       }
@@ -153,7 +153,7 @@
      "id": "a",
      "kind": "calc",
      "points": 4,
-     "text": "Kirjoita hajoamisen reaktioyhtälö. Kuinka paljon energiaa yksi hajoaminen vapauttaa?",
+     "text": "Kirjoita hajoamisen reaktioyhtälö. Kuinka paljon energiaa yhdessä hajoamisessa vapautuu?",
      "answer": {
       "value": 5.59,
       "unit": "MeV",
@@ -547,7 +547,7 @@
        "text": "Pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
        "tag": "math",
        "points": 1,
-       "detail": "Noin $7{,}2$ (myös $7{,}16$) protonia neutronia kohti."
+       "detail": "Noin $7{,}2$ protonia jokaista neutronia kohti (myös $7{,}16$ hyväksytään)."
       },
       {
        "key": "assumptions",
@@ -608,7 +608,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "c-kohta olettaa, että hetken $1\\,\\text{s}$ jälkeen neutroneja muuttui protoneiksi vain vapaan neutronin hajoamisessa ja että ytimet syntyivät yhdellä hetkellä."
+       "detail": "c-kohdassa oletetaan, että hetken $1\\,\\text{s}$ jälkeen neutroneja muuttui protoneiksi vain vapaan neutronin hajoamisessa ja että ytimet syntyivät yhdellä hetkellä."
       },
       {
        "text": "Vertasin c-kohdan tulosta tarkempien mallien noin kolmeen minuuttiin ja kirjoitin, että suuruusluokka on minuutteja.",

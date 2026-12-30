@@ -213,7 +213,7 @@ $$
 
 **Kysytty:** heliumin osuus ytimien kokonaismassasta prosentteina
 
-**Periaate:** Koska protonin ja neutronin massat oletetaan yhtä suuriksi, massaosuus on sama kuin nukleonien osuus. Jokaista heliumytimen kahta neutronia kohti heliumytimeen tarvitaan kaksi protonia, joten heliumissa on kaksinkertainen määrä nukleoneja neutroneihin verrattuna. Nukleonien kokonaismäärä ei muutu fuusiossa.
+**Periaate:** Koska protonin ja neutronin massat oletetaan yhtä suuriksi, massaosuus on sama kuin nukleonien osuus. Heliumytimessä on kahden neutronin lisäksi kaksi protonia, joten heliumissa on kaksinkertainen määrä nukleoneja neutroneihin verrattuna. Nukleonien kokonaismäärä ei muutu fuusiossa.
 
 **Kaava:** Olkoon $m$ nukleonin massa. $m_\text{He} = 2n\,m$ ja $$
 \begin{aligned}
@@ -338,7 +338,7 @@ $$
 **Muunnokset:** Ei tarvita: etäisyys on megaparsekeina ja nopeus kilometreinä sekunnissa, joten kulmakerroin saadaan suoraan yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 **Sijoitus:** Summat ovat $\sum d\,v = 11\,439\,330\,\tfrac{\text{km}}{\text{s}}\,\text{Mpc}$ ja $\sum d^{2} = 167\,127\,\text{Mpc}^{2}$, joten $H_0 = \dfrac{11\,439\,330}{167\,127}\,\tfrac{\text{km/s}}{\text{Mpc}} = 68{,}45\,\tfrac{\text{km/s}}{\text{Mpc}}$.
-b) Suora antaa etäisyydellä $28\,\text{Mpc}$ nopeuden $68{,}45 \cdot 28\,\text{km/s} = 1917\,\text{km/s}$, mutta mitattu on $2260\,\text{km/s}$. Poikkeama on $343\,\text{km/s}$ eli $18\,\%$. Muiden pisteiden poikkeama on enintään $3\,\%$ suoran arvosta.
+b) Suoran mukaan nopeus etäisyydellä $28\,\text{Mpc}$ olisi $68{,}45 \cdot 28\,\text{km/s} = 1917\,\text{km/s}$, mutta mitattu nopeus on $2260\,\text{km/s}$. Poikkeama on $343\,\text{km/s}$ eli $18\,\%$. Muiden pisteiden poikkeama on enintään $3\,\%$ suoran arvosta.
 
 **Vastaus:** $68\,\tfrac{\text{km/s}}{\text{Mpc}}$ (tarkemmin $68{,}4\,\tfrac{\text{km/s}}{\text{Mpc}}$), kaksi merkitsevää numeroa. b) Eniten poikkeaa lähin galaksi $28\,\text{Mpc}$:n päässä. Poikkeama johtuu galaksin omasta liikkeestä, jonka nopeus on tyypillisesti muutamia satoja kilometrejä sekunnissa. Lähellä laajenemisnopeus on pieni, joten oma liike on suuri osa galaksin nopeudesta. Kaukana sen osuus on pieni.
 
@@ -372,7 +372,7 @@ $$
 
 **Periaate:** Alkuräjähdys ei ollut räjähdys avaruuden tietyssä kohdassa, vaan avaruus itse alkoi laajeta kaikkialla. Laajenemisessa kaukaisten galaksien väliset etäisyydet kasvavat keskimäärin samassa suhteessa, joten jokaisesta galaksista katsoen muut galaksit loittonevat samalla tavalla: nopeus on verrannollinen etäisyyteen, $v = H_0\,d$. Siksi laajenemisella ei ole keskipistettä eikä reunaa.
 
-**Mallivastaus:** Opiskelijan havainto on oikea, mutta johtopäätös on väärä: se, että galaksit loittonevat meistä joka suunnassa, ei tee Linnunradasta keskipistettä. Avaruus laajenee kaikkialla, joten jokaisesta galaksista katsoen muut loittonevat samalla tavalla eikä keskipistettä ole. Jos räjähdyksellä olisi paikka, loittoneminen näyttäisi eri galakseista erilaiselta, mutta havainnot eivät tue sitä.
+**Mallivastaus:** Opiskelijan havainto on oikea, mutta johtopäätös on väärä: se, että galaksit loittonevat meistä joka suunnassa, ei tee Linnunradasta keskipistettä. Avaruus laajenee kaikkialla, joten jokaisesta galaksista katsoen muut loittonevat samalla tavalla eikä keskipistettä ole. Jos räjähdys olisi tapahtunut tietyssä paikassa, loittoneminen näyttäisi eri galakseista katsottuna erilaiselta, mutta havainnot eivät tue sitä.
 
 Hubblen ja Lemaîtren lain mukaan kaukaiset galaksit loittonevat nopeammin, eivät hitaammin, joten väite hitaammasta loittonemisesta kaukana on virheellinen. Väite väsyvästä valosta on myös väärä, koska galaksien väliset etäisyydet todella kasvavat avaruuden laajetessa.
 
@@ -419,7 +419,7 @@ Järkevyys: galaksin B viiva on siirtynyt noin $3\,\%$ ja galaksin A viiva noin 
 
 **Sijoitus:** a) Havaittu: $\dfrac{213 - 207}{207} \cdot 100\,\% = +2{,}9\,\%$. Malli: $\dfrac{113 - 185}{185} \cdot 100\,\% = -38{,}9\,\%$. b) $\dfrac{v_\text{hav}}{v_\text{näk}} = \dfrac{213\,\text{km/s}}{113\,\text{km/s}} = 1{,}885$
 
-**Vastaus:** $1{,}88$, kolme merkitsevää numeroa kuten taulukon nopeuksissa. a) Havaittu nopeus kasvaa $2{,}9\,\%$, mallin nopeus laskee $38{,}9\,\%$. c) Reunalla tähdet kiertävät lähes kaksi kertaa niin nopeasti kuin näkyvä aine yksin sallisi, joten galaksissa on paljon ainetta, joka ei näy. Se on pimeää ainetta: se ei säteile eikä absorboi valoa, mutta vaikuttaa tähtiin painovoimallaan.
+**Vastaus:** $1{,}88$, kolme merkitsevää numeroa kuten taulukon nopeuksissa. a) Havaittu nopeus kasvaa $2{,}9\,\%$, mallin nopeus laskee $38{,}9\,\%$. c) Reunalla tähdet kiertävät lähes kaksi kertaa niin nopeasti kuin pelkän näkyvän aineen painovoiman perusteella kuuluisi, joten galaksissa on paljon ainetta, joka ei näy. Se on pimeää ainetta: se ei säteile eikä absorboi valoa, mutta vaikuttaa tähtiin painovoimallaan.
 
 **Järkevyys:** Ero ei ole satunnainen: suhde kasvaa tasaisesti ulospäin, $\tfrac{214}{160} = 1{,}34$ kohdassa $15\,\text{kpc}$, $\tfrac{211}{138} = 1{,}53$ kohdassa $20\,\text{kpc}$, $\tfrac{217}{124} = 1{,}75$ kohdassa $25\,\text{kpc}$ ja $1{,}88$ kohdassa $30\,\text{kpc}$. Mittausvirhe, joka on muutaman kilometrin sekunnissa, ei tuota lähes kaksinkertaista eroa neljässä peräkkäisessä pisteessä.
 
@@ -446,7 +446,7 @@ $$
 
 **Vastaus:** $10{,}9\,\text{K}$, kolme merkitsevää numeroa kuten punasiirtymässä $z = 3{,}00$. a) $z = 3{,}00$. b) Kaava $v = c\,z$ on pienen punasiirtymän likiarvo ($z < 0{,}1$), ja nyt $z = 3{,}00$ on paljon suurempi, joten tulosta ei voi pitää galaksin nopeutena.
 
-**Järkevyys:** Yleinen lipsahdus on käyttää venymiskertoimena $z = 3$ eikä $1 + z = 4$, jolloin lämpötilaksi tulisi väärin $8{,}2\,\text{K}$. Lämpötila $10{,}9\,\text{K}$ on suurempi kuin nykyinen $2{,}725\,\text{K}$ mutta paljon pienempi kuin $3000\,\text{K}$ taustasäteilyn vapautuessa, kuten pitää, koska kvasaarin valo lähti paljon myöhemmin kuin taustasäteily. Tyypillinen aallonpituus oli silloin $1{,}06\,\text{mm} : 4 = 0{,}265\,\text{mm}$, ja tulo $T \cdot \lambda$ on sama kuin nyt: $$
+**Järkevyys:** Yleinen virhe on käyttää venymiskertoimena lukua $z = 3$ eikä lukua $1 + z = 4$, jolloin lämpötilaksi saadaan virheellisesti $8{,}2\,\text{K}$. Lämpötila $10{,}9\,\text{K}$ on suurempi kuin nykyinen $2{,}725\,\text{K}$ mutta paljon pienempi kuin $3000\,\text{K}$ taustasäteilyn vapautuessa, kuten pitää, koska kvasaarin valo lähti paljon myöhemmin kuin taustasäteily. Tyypillinen aallonpituus oli silloin $1{,}06\,\text{mm} : 4 = 0{,}265\,\text{mm}$, ja tulo $T \cdot \lambda$ on sama kuin nyt: $$
 \begin{aligned}
 10{,}9\,\text{K} \cdot 0{,}265\,\text{mm} &= 2{,}89\,\text{K mm}
 \end{aligned}
@@ -513,6 +513,6 @@ $d = \dfrac{v}{H_0} = \dfrac{2{,}998 \cdot 10^{4}\,\text{km/s}}{72{,}0\,\tfrac{\
 **Vastaus:** b) $4{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $416\,\text{Mpc}$; a) $72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$. Kaksi merkitsevää numeroa b)-kohdassa, koska nopeus $0{,}10\,c$ on annettu kahdella numerolla; $H_0$ saadaan ruudukon pisteestä kolmella numerolla.
 c) Arvio on epävarma, koska pisteet ulottuvat vain noin $285\,\text{Mpc}$:iin ja arvio on noin $1{,}5$-kertainen siihen verrattuna. Kun suoraa jatketaan, oletetaan, että verrannollisuus pätee myös kuvan ulkopuolella. Kuvan pisteet eivät osoita sitä.
 
-Kaava $v = c\,z$ on vain pienen punasiirtymän ($z < 0{,}1$) likiarvo. Suurella punasiirtymällä tulosta ei voi pitää galaksin nopeutena: esimerkiksi $z = 3{,}00$ antaisi $v = 3{,}00\,c$, merkki siitä, että likiarvo ei enää päde.
+Kaava $v = c\,z$ on vain pienen punasiirtymän ($z < 0{,}1$) likiarvo. Suurella punasiirtymällä tulosta ei voi pitää galaksin nopeutena: esimerkiksi arvolla $z = 3{,}00$ saataisiin $v = 3{,}00\,c$, mikä osoittaa, ettei likiarvo enää päde.
 
 **Järkevyys:** Tarkistus kertomalla: $72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 416{,}4\,\text{Mpc} = 2{,}998 \cdot 10^{4}\,\text{km/s}$, sama kuin $0{,}10\,c$. Kuvan yläreunan nopeus $21\,000\,\text{km/s}$ vastaa $z = 0{,}070$, joten kuvan kaikki pisteet ovat rajan $0{,}10$ alapuolella ja $v = c\,z$ kelpaa niille. Tulos $416\,\text{Mpc}$ on suurempi kuin akselin $300\,\text{Mpc}$, kuten pitää, koska $21\,000\,\text{km/s}$ on pienempi kuin $29\,980\,\text{km/s}$.

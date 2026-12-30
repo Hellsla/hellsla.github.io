@@ -24,7 +24,7 @@
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaation histogrammiin."},
 
     {"type": "kokeile", "id": "raja", "start": {"Mittauksia": 10}, "title": "Osuuko aina 90 % mittauksista 90 %:n rajan sisään?", "poster": "fy8-5/cloud",
-     "notes": "Kysy otsikon ennuste ennen kuin avaat tämän kalvon. Aseta tila 1s ja raja 90 %. Sitten N = 10, muutama Uusi mittaussarja, ja sama arvolla N = 1000."},
+     "notes": "Kysy otsikon kysymys ja pyydä ennuste ennen kuin avaat tämän kalvon. Aseta tila 1s ja raja 90 %. Sitten N = 10, muutama Uusi mittaussarja, ja sama arvolla N = 1000."},
 
     {"type": "muistiinpano", "id": "orbitaali", "title": "Orbitaali ja todennäköisyys", "cols": "c64",
      "left": [

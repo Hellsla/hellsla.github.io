@@ -68,7 +68,7 @@
           "text": "Sädettä ei synny ennen kuin pumppaus ylittää tietyn rajan, ja sen jälkeen teho kasvaa tasaisesti.",
           "figure": "fy8-7/opt-kynnys",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: $1{,}0\\,\\text{W}$:lla $0\\,\\text{mW}$, $1{,}5\\,\\text{W}$:lla $12{,}5\\,\\text{mW}$, $2{,}0\\,\\text{W}$:lla $35\\,\\text{mW}$ ja $3{,}0\\,\\text{W}$:lla $80\\,\\text{mW}$. Kynnys on mallissa noin $1{,}22\\,\\text{W}$: vasta silloin vahvistuminen korvaa peilin läpi ja muualle menetetyn valon."
+          "feedback": "Mallissa käy juuri näin: $1{,}0\\,\\text{W}$:lla $0\\,\\text{mW}$, $1{,}5\\,\\text{W}$:lla $12{,}5\\,\\text{mW}$, $2{,}0\\,\\text{W}$:lla $35\\,\\text{mW}$ ja $3{,}0\\,\\text{W}$:lla $80\\,\\text{mW}$. Kynnys on mallissa noin $1{,}22\\,\\text{W}$: vasta silloin vahvistuminen korvaa valon, joka poistuu peilin läpi tai häviää muualle."
         },
         {
           "text": "Säteen teho kasvaa aluksi nopeasti ja tasaantuu, kun kaikki atomit ovat ylätilassa.",
@@ -119,7 +119,7 @@
       "type": "sim",
       "text": "Valitse laseraine ja peilit ja säädä pumppaustehoa. Seuraa atomien värejä sauvassa, tasojen palkkeja ja säteen tehoa kuvaajassa.",
       "howto": "*Laseraine* valitsee kolmitasoisen aineen, kuten rubiinin, tai kaksitasoisen aineen. *Peilit* asettaa resonaattorin peilit paikalleen tai poistaa ne. Liukusäädin muuttaa pumppaustehoa $P_\\text{p}$ välillä $0$–$5{,}0\\,\\text{W}$. Sauvassa oranssit atomit ovat ylemmällä lasertasolla ja siniset alemmalla. Vasemmalla alhaalla palkit näyttävät, kuinka suuri osa atomeista on kummallakin tasolla, ja katkoviiva merkitsee $50\\,\\%$:a. Oikealla kuvaaja näyttää säteen tehon $P_\\text{ulos}$ pumppaustehon funktiona: piste on nykyinen tila, ja haalea käyrä näyttää mallin arvot suurimpaan käyttämääsi pumppaustehoon asti. Käyrä alkaa alusta, kun vaihdat ainetta tai peilejä. *Tauko* pysäyttää animaation, ja *Nopeus* muuttaa vain sen tahtia.",
-      "model": "Malli laskee tasapainotilan, johon laser asettuu muutamassa millisekunnissa; animaatio vain havainnollistaa sitä. Ylemmän lasertason elinaika on $1{,}0\\,\\text{ms}$. Kolmitasoisessa aineessa pumppaus nostaa atomit lyhytikäiselle tasolle $E_3$, josta ne siirtyvät heti tasolle $E_2$, joten tasolla $E_3$ ei ole atomeja. Peilien kanssa laser käynnistyy, kun $N_2 - N_1$ ylittää $10\\,\\%$ atomien määrästä; tämä vastaa peilin läpi ja muualle menetettyä valoa. Ilman peilejä kynnystä ei saavuteta. Kaksitasoisessa aineessa pumppausvalo virittää ja stimuloi yhtä todennäköisesti. Aineen lämpeneminen jätetään huomiotta. Arvot ovat mallin laskemia, eivät mittauksia.",
+      "model": "Malli laskee tasapainotilan, johon laser asettuu muutamassa millisekunnissa; animaatio vain havainnollistaa sitä. Ylemmän lasertason elinaika on $1{,}0\\,\\text{ms}$. Kolmitasoisessa aineessa pumppaus nostaa atomit lyhytikäiselle tasolle $E_3$, josta ne siirtyvät heti tasolle $E_2$, joten tasolla $E_3$ ei ole atomeja. Peilien kanssa laser käynnistyy, kun $N_2 - N_1$ ylittää $10\\,\\%$ atomien määrästä; tämä vastaa valoa, joka poistuu peilin läpi tai häviää muualle. Ilman peilejä kynnystä ei saavuteta. Kaksitasoisessa aineessa pumppausvalo virittää ja stimuloi yhtä todennäköisesti. Aineen lämpeneminen jätetään huomiotta. Arvot ovat mallin laskemia, eivät mittauksia.",
       "calc": "Pumppausnopeus on $W = \\tfrac{P_\\text{p}}{1\\,\\text{W} \\cdot \\tau}$, missä $\\tau = 1{,}0\\,\\text{ms}$. Tasapainossa ylätasolle pumpataan atomeja yhtä paljon kuin sieltä purkautuu. Kolmella tasolla ennen kynnystä\n\n$$N_2 = \\frac{W\\tau}{1 + W\\tau},$$\n\nja kahdella tasolla $N_2 = \\tfrac{W\\tau}{1 + 2W\\tau}$, joka jää aina alle $50\\,\\%$:n. Kun laser toimii, $N_2$ pysyy kynnysarvossa $55\\,\\%$, ja sen yli pumpattu energia lähtee säteeseen: $P_\\text{ulos} = 100\\,\\text{mW} \\cdot (W\\tau N_1 - N_2)$, kun $N_1$ ja $N_2$ ovat osuuksia."
     },
     {
@@ -309,10 +309,10 @@
       "title": "Kvanttipisteiden värit",
       "source": "example",
       "source_note": "Keksitty esimerkkiaineisto, joka mukailee kadmiumselenidikvanttipisteiden tyypillisiä arvoja.",
-      "text": "Laboratoriossa on viisi pulloa, joissa on samaa ainetta, kadmiumselenidiä, kvanttipisteinä. Pullot eroavat toisistaan vain pisteiden koon osalta. Kun pulloja valaistaan ultraviolettilampulla, ne hohtavat eri väreinä:\n\n| Halkaisija $d$ (nm) | Aallonpituus $\\lambda$ (nm) |\n| --- | --- |\n| $2{,}0$ | $480$ |\n| $3{,}0$ | $530$ |\n| $4{,}0$ | $570$ |\n| $5{,}0$ | $600$ |\n| $6{,}0$ | $620$ |\n\nIson kadmiumselenidikiteen energia-aukko on $1{,}74\\,\\text{eV}$.",
+      "text": "Laboratoriossa on viisi pulloa, joissa on samaa ainetta, kadmiumselenidiä, kvanttipisteinä. Pullot eroavat toisistaan vain siinä, minkä kokoisia pisteet ovat. Kun pulloja valaistaan ultraviolettilampulla, ne hohtavat eri väreinä:\n\n| Halkaisija $d$ (nm) | Aallonpituus $\\lambda$ (nm) |\n| --- | --- |\n| $2{,}0$ | $480$ |\n| $3{,}0$ | $530$ |\n| $4{,}0$ | $570$ |\n| $5{,}0$ | $600$ |\n| $6{,}0$ | $620$ |\n\nIson kadmiumselenidikiteen energia-aukko on $1{,}74\\,\\text{eV}$.",
       "question": {
         "type": "choice",
-        "prompt": "Laske pienimmän ja suurimman pisteen fotonien energiat kaavalla $E = \\tfrac{hc}{\\lambda}$. Mikä päätelmä aineistosta seuraa?",
+        "prompt": "Laske pienimmän ja suurimman pisteen fotonien energiat kaavalla $E = \\tfrac{hc}{\\lambda}$. Minkä päätelmän aineistosta voi tehdä?",
         "choices": [
           {
             "text": "Pienemmän pisteen energia-aukko on suurempi, ja suurten pisteiden arvot lähestyvät ison kiteen arvoa.",

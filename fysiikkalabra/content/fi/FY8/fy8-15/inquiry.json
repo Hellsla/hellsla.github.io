@@ -104,7 +104,7 @@
         },
         {
           "text": "Kalle: Protoni hajoaa yhtä usein kuin neutroni, mutta sen hajoamistuotteet ovat niin kevyitä, ettei niitä havaita.",
-          "feedback": "Jos protonit hajoaisivat vartissa, ainetta ei olisi. Protonin hajoamista ei ole havaittu: esimerkiksi hajoamiselle $p \\to e^+ + \\pi^0$ kokeet antavat eliniän alarajaksi yli $10^{34}$ vuotta. Standardimallin tavallisissa reaktioissa hajoamisen estää baryoniluvun säilyminen."
+          "feedback": "Jos protonit hajoaisivat keskimäärin vartissa kuten vapaat neutronit, ainetta ei olisi. Protonin hajoamista ei ole havaittu: esimerkiksi hajoamiselle $p \\to e^+ + \\pi^0$ kokeet antavat eliniän alarajaksi yli $10^{34}$ vuotta. Standardimallin tavallisissa reaktioissa hajoamisen estää baryoniluvun säilyminen."
         }
       ]
     },
@@ -134,7 +134,7 @@
           },
           {
             "value": 1,
-            "feedback": "Protonin varaus $+e$ jakautuu kolmelle kvarkille, joista yksi on $d$. Katso hiukkasta, jossa on vain $u$-kvarkkeja."
+            "feedback": "Protonin varaus $+e$ on kolmen kvarkin varausten summa, ja yksi kvarkeista on $d$. Katso hiukkasta, jossa on vain $u$-kvarkkeja."
           }
         ],
         "solution": "**Annettu:** taulukosta $\\Delta^{++} = u\\,u\\,u$, varaus $q = +2\\,e$\n\n**Kysytty:** yhden $u$-kvarkin varaus $q_u$ alkeisvarauksen monikertana\n\n**Periaate:** Hadronin varaus on sen kvarkkien varausten summa, koska varaus on additiivinen suure. Hiukkasessa $\\Delta^{++}$ on kolme samanlaista $u$-kvarkkia, joten jokaisella on kolmasosa varauksesta.\n\n**Kaava:** $q = 3\\,q_u$, josta $q_u = \\dfrac{q}{3}$\n\n**Muunnokset:** Ei tarvita, koska varaukset ovat alkeisvarauksen $e$ monikertoja.\n\n**Sijoitus:** $q_u = \\dfrac{+2\\,e}{3} = +0{,}667\\,e$\n\n**Vastaus:** $+0{,}667\\,e$ eli tarkasti $+\\tfrac{2}{3}e$; murtoluku on tarkka, koska varaukset ovat kokonaislukuja, ja desimaaleja on kolme.\n\n**Järkevyys:** Hiukkasesta $\\Delta^- = d\\,d\\,d$ saadaan samoin $q_d = -\\tfrac{1}{3}e$. Protonille tulee silloin $\\tfrac{2}{3} + \\tfrac{2}{3} - \\tfrac{1}{3} = 1$ ja neutronille $\\tfrac{2}{3} - \\tfrac{1}{3} - \\tfrac{1}{3} = 0$, kuten taulukossa, ja pionille $\\pi^+ = u\\bar{d}$ tulee $\\tfrac{2}{3} + \\tfrac{1}{3} = 1$."
@@ -328,7 +328,7 @@
       "title": "3. Välittäjähiukkaset",
       "optional": true,
       "prompt": "Selitä kolmella tai neljällä virkkeellä, mitä tarkoittaa, että fotoni on sähkömagneettisen vuorovaikutuksen välittäjähiukkanen. Miksi gravitonia sanotaan hypoteettiseksi?",
-      "model": "Standardimallin mukaan varatut hiukkaset vuorovaikuttavat lähettämällä ja absorboimalla fotoneja, ja tämä fotonien vaihto muuttaa niiden liiketilaa: esimerkiksi kaksi elektronia hylkii toisiaan. Sama fotoni on valon ja muun sähkömagneettisen säteilyn kvantti. Muut perusvuorovaikutukset välittyvät samoin omilla välittäjillään: vahva gluoneilla ja heikko $W$- ja $Z$-bosoneilla. Gravitonia sanotaan hypoteettiseksi, koska sitä ei ole havaittu eikä gravitaatio kuulu standardimalliin.",
+      "model": "Standardimallin mukaan varatut hiukkaset vuorovaikuttavat lähettämällä ja absorboimalla fotoneja, ja tämä fotonien vaihto muuttaa niiden liiketilaa: esimerkiksi kaksi elektronia hylkii toisiaan. Sama fotoni on valon ja muun sähkömagneettisen säteilyn kvantti. Myös vahvalla ja heikolla vuorovaikutuksella on omat välittäjänsä: vahvalla gluonit ja heikolla $W$- ja $Z$-bosonit. Gravitonia sanotaan hypoteettiseksi, koska sitä ei ole havaittu eikä gravitaatio kuulu standardimalliin.",
       "criteria": [
         "Kerroin, että varatut hiukkaset vuorovaikuttavat lähettämällä ja absorboimalla fotoneja.",
         "Mainitsin, että fotoni on myös sähkömagneettisen säteilyn kvantti, tai nimesin toisen vuorovaikutuksen välittäjän.",

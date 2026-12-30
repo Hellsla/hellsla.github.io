@@ -59,7 +59,7 @@
       "choices": [
         {
           "text": "Osuus kasvaa, koska fotoneilla on nyt kaksi reittiä samaan kohtaan.",
-          "feedback": "Mallissa käy toisin: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa vain $3$ ($0{,}3\\,\\%$). Kuulamallissakaan osuus ei kasvaisi: kun fotoneja lähetetään yhtä monta, jakauma olisi kahden yhden raon kuvion summa, ja osuus pysyisi samana kuin yhden raon kanssa. Kohdassa $x_0 = 1{,}0\\,\\text{mm}$ kahdesta raosta tulevat aallot heikentävät toisiaan."
+          "feedback": "Mallissa käy toisin: kun yksi rako oli auki, laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), ja kun molemmat olivat auki, vain $3$ ($0{,}3\\,\\%$). Kuulamallissakaan osuus ei kasvaisi: kun fotoneja lähetetään yhtä monta, jakauma olisi kahden yhden raon kuvion summa, ja osuus pysyisi samana kuin silloin, kun vain yksi rako on auki. Kohdassa $x_0 = 1{,}0\\,\\text{mm}$ kahdesta raosta tulevat aallot heikentävät toisiaan."
         },
         {
           "text": "Osuus pysyy samana, koska kukin fotoni kulkee vain yhden raon kautta.",
@@ -68,7 +68,7 @@
         {
           "text": "Osuus pienenee lähes nollaan, koska kahden raon aallot heikentävät toisiaan.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa $3$ ($0{,}3\\,\\%$). Kohta $x_0 = 1{,}0\\,\\text{mm}$ on tumma raita: raoista tulevien aaltojen matkaero on siinä puolikas aallonpituus. Toisen raon avaaminen vähentää osumia, mitä kuulamalli ei selitä."
+          "feedback": "Mallissa käy juuri näin: kun yksi rako oli auki, laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), ja kun molemmat olivat auki, vain $3$ ($0{,}3\\,\\%$). Kohta $x_0 = 1{,}0\\,\\text{mm}$ on tumma raita: raoista tulevien aaltojen matkaero on siinä puolikas aallonpituus. Toisen raon avaaminen vähentää osumia, mitä kuulamalli ei selitä."
         }
       ]
     },
@@ -94,12 +94,12 @@
           "text": "Raidat häviävät, ja osumat jakautuvat kuin kahden yhden raon kuvion summa.",
           "figure": "fy8-4/opt-leveahuippu",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta ($4{,}3\\,\\%$), samoin kuin yhden raon kanssa, ja ilman mittausta $3$ ($0{,}3\\,\\%$). Kun tiedetään, kumman raon kautta elektroni kulki, interferenssiä ei ole."
+          "feedback": "Mallissa käy juuri näin: kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta ($4{,}3\\,\\%$), yhtä monta kuin silloin, kun vain yksi rako on auki, ja ilman mittausta $3$ ($0{,}3\\,\\%$). Kun tiedetään, kumman raon kautta elektroni kulki, interferenssiä ei ole."
         },
         {
           "text": "Osumat kasautuvat kahdeksi kapeaksi viivaksi rakojen kohdalle varjostimella.",
           "figure": "fy8-4/opt-kaksiviivaa",
-          "feedback": "Mallissa käy toisin: jakauma on leveä yksi huippu, kuten yhden raon kuviossa, ja laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta. Kapea rako levittää aallon laajalle alueelle, joten rakojen terävät varjot eivät synny."
+          "feedback": "Mallissa käy toisin: jakauma on leveä yksi huippu, kuten yhden raon kuviossa, ja laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta. Kapea rako levittää aallon laajalle alueelle, joten rakojen teräviä varjoja ei synny."
         },
         {
           "text": "Raidat himmenevät mutta jäävät näkyviin, koska ilmaisin häiritsee elektroneja vain vähän.",
@@ -243,10 +243,10 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: miten laskentavälin osuus muuttui, kun toinen rako avattiin, ja kun kulkureitti mitattiin? Miksi tulosta ei voi selittää sillä, että jokainen kvantti kulkee kuulan tavoin yhden raon kautta? Mikä on aallon ja yksittäisen osuman yhteys?",
-      "model": "Yhden raon kanssa laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ fotonia $1000$:sta, mutta kun molemmat raot olivat auki, vain $3$. Jos fotonit kulkisivat kuulina jommankumman raon kautta, jakauma olisi kahden yhden raon kuvion summa, ja osuus pysyisi samana kuin yhden raon kanssa. Kumpikin rako vaikuttaa jokaiseen kvanttiin: sen aalto kulkee molempien rakojen kautta, ja tässä kohdassa aallot heikentävät toisiaan. Elektronit käyttäytyivät samoin. Kun reitti mitattiin, tumma raita katosi ($43$ osumaa), koska tieto reitistä poistaa interferenssin. Yksittäinen osuma on satunnainen piste, mutta aallon intensiteetti kertoo, millä todennäköisyydellä osuma tulee kuhunkin kohtaan. Luvut ovat mallin arvoja.",
+      "model": "Kun yksi rako oli auki, laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ fotonia $1000$:sta, mutta kun molemmat raot olivat auki, vain $3$. Jos fotonit kulkisivat kuulina jommankumman raon kautta, jakauma olisi kahden yhden raon kuvion summa, ja osuus pysyisi samana kuin silloin, kun vain yksi rako on auki. Kumpikin rako vaikuttaa jokaiseen kvanttiin: sen aalto kulkee molempien rakojen kautta, ja tässä kohdassa aallot heikentävät toisiaan. Elektronit käyttäytyivät samoin. Kun reitti mitattiin, tumma raita katosi ($43$ osumaa), koska tieto reitistä poistaa interferenssin. Yksittäinen osuma on satunnainen piste, mutta aallon intensiteetti kertoo, millä todennäköisyydellä osuma tulee kuhunkin kohtaan. Luvut ovat mallin arvoja.",
       "criteria": [
-        "Vertasin osuuksia yhden ja kahden raon kanssa ja huomasin, että toinen rako vähensi osumia tummassa raidassa.",
-        "Perustelin, miksi kuulamalli ei selitä tätä: siinä osuus pysyisi samana kuin yhden raon kanssa.",
+        "Vertasin osuuksia yhden raon ja kahden raon ollessa auki ja huomasin, että toisen raon avaaminen vähensi osumia tummassa raidassa.",
+        "Perustelin, miksi kuulamalli ei selitä tätä: siinä osuus pysyisi samana kuin silloin, kun vain yksi rako on auki.",
         "Kerroin, että kulkureitin mittaus poisti raidat.",
         "Kerroin, että aalto antaa osumien todennäköisyyden, vaikka yksittäinen osuma on satunnainen."
       ]
@@ -413,7 +413,7 @@
         },
         {
           "value": 516700,
-          "feedback": "Laskit $\\tfrac{hc}{\\lambda' - \\lambda}$, mutta aallonpituuksien erotus ei ole minkään fotonin aallonpituus. Laske kummankin fotonin energia erikseen ja vähennä ne: $E_\\text{k} = \\tfrac{hc}{\\lambda} - \\tfrac{hc}{\\lambda'}$."
+          "feedback": "Laskit $\\tfrac{hc}{\\lambda' - \\lambda}$, mutta aallonpituuksien erotus ei ole minkään fotonin aallonpituus. Laske kummankin fotonin energia erikseen ja vähennä energiat toisistaan: $E_\\text{k} = \\tfrac{hc}{\\lambda} - \\tfrac{hc}{\\lambda'}$."
         }
       ],
       "solution": "**Annettu:** tulevan röntgenfotonin aallonpituus $\\lambda = 0{,}0600\\,\\text{nm}$, sironneen $\\lambda' = 0{,}0624\\,\\text{nm}$; $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$\n\n**Kysytty:** elektronin saama liike-energia $E_\\text{k}$ elektronivoltteina\n\n**Periaate:** Comptonin ilmiössä fotoni törmää lähes vapaaseen elektroniin. Energia säilyy, joten elektroni saa sen energian, jonka fotoni menettää: $hf = hf' + E_\\text{k}$. Kummankin fotonin energia saadaan aallonpituudesta.\n\n**Kaava:** $\\dfrac{hc}{\\lambda} = \\dfrac{hc}{\\lambda'} + E_\\text{k}$, josta $E_\\text{k} = \\dfrac{hc}{\\lambda} - \\dfrac{hc}{\\lambda'}$\n\n**Muunnokset:** $0{,}0600\\,\\text{nm} = 0{,}0600 \\cdot 10^{-9}\\,\\text{m}$ ja $0{,}0624\\,\\text{nm} = 0{,}0624 \\cdot 10^{-9}\\,\\text{m}$. Lopuksi joulet elektronivolteiksi: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\n**Sijoitus:** $$\n\\begin{aligned}\nhc &= 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\\\\n&\\cdot 2{,}998 \\cdot 10^8\\,\\text{m/s} \\\\\n&= 1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}\n\\end{aligned}\n$$. $$\n\\begin{aligned}\nE_\\text{k} &= \\dfrac{1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{0{,}0600 \\cdot 10^{-9}\\,\\text{m}} \\\\\n&- \\dfrac{1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{0{,}0624 \\cdot 10^{-9}\\,\\text{m}} \\\\\n&= 3{,}3108 \\cdot 10^{-15}\\,\\text{J} \\\\\n&- 3{,}1835 \\cdot 10^{-15}\\,\\text{J} \\\\\n&= 1{,}273 \\cdot 10^{-16}\\,\\text{J}\n\\end{aligned}\n$$. Elektronivolteiksi: $E_\\text{k} = \\dfrac{1{,}273 \\cdot 10^{-16}\\,\\text{J}}{1{,}602 \\cdot 10^{-19}\\,\\text{J}} \\cdot 1\\,\\text{eV} = 794{,}9\\,\\text{eV}$\n\n**Vastaus:** $7{,}9 \\cdot 10^2\\,\\text{eV}$, kaksi merkitsevää numeroa, koska aallonpituuksien ero $0{,}0024\\,\\text{nm}$ tunnetaan vain kahden numeron tarkkuudella.\n\n**Järkevyys:** Tulevan fotonin energia on $\\tfrac{3{,}31 \\cdot 10^{-15}\\,\\text{J}}{1{,}602 \\cdot 10^{-19}\\,\\text{J}} \\cdot 1\\,\\text{eV} \\approx 20{,}7\\,\\text{keV}$, ja aallonpituus kasvaa $4\\,\\%$, joten energiasta siirtyy elektronille noin $4\\,\\%$ eli noin $0{,}8\\,\\text{keV}$. Elektroni saa energiaa ja fotoni menettää, joten $E_\\text{k}$ on positiivinen."

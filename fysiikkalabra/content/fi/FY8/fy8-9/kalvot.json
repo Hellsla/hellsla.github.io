@@ -49,7 +49,7 @@
      "right": [{"fig": "kalvo/graph-plain", "f": false}],
      "notes": "Eksponentti $t/T_{1/2}$ on kuluneiden puoliintumisaikojen määrä. Sen ei tarvitse olla kokonaisluku."},
 
-    {"type": "pohdi", "id": "muisti", "title": "Onko vanha ydin jo vuorossa?", "cols": "c46",
+    {"type": "pohdi", "id": "muisti", "title": "Onko vanhan ytimen jo vuoro hajota?", "cols": "c46",
      "left": [
        {"p": "Näytteessä on aluksi $8000$ ydintä. Eräs ydin on säilynyt hajoamatta **kaksi puoliintumisaikaa**.", "f": false},
        {"p": "Millä todennäköisyydellä se hajoaa seuraavan puoliintumisajan aikana?", "f": false},
