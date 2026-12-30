@@ -1,0 +1,390 @@
+{
+ "title": "Fusion in the energy system",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "The world's **energy** need",
+    "D–T fuel and **tritium**",
+    "Results, plans and **claims**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Will fusion power our homes?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why is it so hard to say whether fusion will ever power our homes?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "No fusion device has yet delivered electricity to a grid (November 2026). The UK's public prototype plan STEP targets 2040."
+  },
+  {
+   "type": "tulkitse",
+   "id": "mix",
+   "title": "Electricity in 2025",
+   "left": [
+    {
+     "p": "**What share of the world's electricity did wind and solar give together?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    },
+    {
+     "p": "$8.5\\,\\% + 8.7\\,\\% = 17.2\\,\\%$. Coal and gas gave more than half.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Hydro is partly weather-dependent (rain); solar and wind are. Source of the shares: Ember."
+  },
+  {
+   "type": "teoria",
+   "id": "grid",
+   "title": "A grid must match",
+   "left": [
+    {
+     "p": "In 2024 the world used about $590\\,\\text{EJ}$ of **primary energy**, over four fifths of it from **fossil fuels**.",
+     "f": false
+    },
+    {
+     "p": "**Dispatchable** sources can be turned up or down; wind and solar are **variable**.",
+     "f": "g1"
+    },
+    {
+     "p": "Climate target: **net zero** around 2050.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/grid",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "IPCC 2018: to limit warming to 1.5 °C, net CO₂ emissions must fall about 45 % below the 2010 level by 2030. A system with much wind and solar also needs storage, flexible demand, strong grids or firm low-carbon power."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "How much fuel?",
+   "left": [
+    {
+     "p": "In 2023 JET released $69\\,\\text{MJ}$ of heat in one six-second pulse, like burning $1.5\\,\\text{kg}$ of petrol. **How much D+T did it use?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "About 0.2 mg",
+       "right": true
+      },
+      {
+       "text": "About 0.2 g"
+      },
+      {
+       "text": "About 20 g"
+      }
+     ]
+    },
+    {
+     "p": "**A.** $0.21\\,\\text{mg}$, millions of times less mass than petrol.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/petrol",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "fuel",
+   "title": "The fuel cycle",
+   "left": [
+    {
+     "math": "{}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\to {}^{4}_{2}\\text{He} + \\text{n}",
+     "f": false
+    },
+    {
+     "p": "The neutron takes $14.1\\,\\text{MeV}$, the helium $3.5\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "**Deuterium** is in all water. **Tritium** must be **bred** from lithium in a **blanket**.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cycle",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "stock",
+   "title": "Why breed it?",
+   "left": [
+    {
+     "p": "The world's civilian stock of tritium was about $25\\,\\text{kg}$ (2024). **Why must a power plant make its own?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/decay",
+     "f": false
+    },
+    {
+     "p": "Tritium decays, so almost none is in nature. The blanket must make slightly more than one nucleus per burned one; not yet shown at power-plant scale.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "The half-life is 12.3 years; tritium decays by beta decay to helium-3. The stock comes mostly from Canadian fission reactors. ITER will test small test blanket modules."
+  },
+  {
+   "type": "esimerkki",
+   "id": "perkg",
+   "title": "Energy per kilogram",
+   "left": [
+    {
+     "p": "One D–T reaction releases $17.6\\,\\text{MeV}$; $m_\\text{D} = 2.014\\,\\text{u}$, $m_\\text{T} = 3.016\\,\\text{u}$. Petrol gives $46.4\\,\\text{MJ/kg}$. **Energy from $1\\,\\text{kg}$ of fuel, and how many times petrol's?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "perkg-sol",
+   "title": "Energy per mass",
+   "left": [
+    {
+     "math": "m_1 = (2.014 + 3.016)\\,\\text{u} = 8.355 \\cdot 10^{-27}\\,\\text{kg}",
+     "f": "g1"
+    },
+    {
+     "math": "e = \\frac{E_1}{m_1} = \\frac{2.820 \\cdot 10^{-12}\\,\\text{J}}{8.355 \\cdot 10^{-27}\\,\\text{kg}} = 3.37 \\cdot 10^{14}\\,\\text{J/kg}",
+     "f": "g2"
+    },
+    {
+     "math": "\\frac{e}{e_\\text{petrol}} = \\frac{3.37 \\cdot 10^{14}}{4.64 \\cdot 10^{7}} = 7.27 \\cdot 10^{6}",
+     "f": "g3"
+    },
+    {
+     "answer": "about $7$ million times petrol",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "JET's record: 69.26 MJ / 0.21 mg ≈ 3.3·10¹⁴ J/kg, the same. ITER's website says nearly four million times, against coal, oil or gas: such comparisons depend on the fuel and the mass counted, but all give millions."
+  },
+  {
+   "type": "sovella",
+   "id": "year",
+   "title": "A year of a power plant",
+   "left": [
+    {
+     "p": "A plant gives $1.0\\,\\text{GW}$ of fusion power for a year, $3.156 \\cdot 10^{7}\\,\\text{s}$. **How much tritium does it burn?**",
+     "f": false
+    },
+    {
+     "math": "N = \\frac{Pt}{E_1} = \\frac{1.0 \\cdot 10^{9} \\cdot 3.156 \\cdot 10^{7}}{2.820 \\cdot 10^{-12}} = 1.119 \\cdot 10^{28}",
+     "f": "g1"
+    },
+    {
+     "math": "m = N m_\\text{T} = 1.119 \\cdot 10^{28} \\cdot 5.010 \\cdot 10^{-27}\\,\\text{kg}",
+     "f": "g1"
+    },
+    {
+     "answer": "$m \\approx 56\\,\\text{kg}$: over twice the civilian stock",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "Mass of a tritium atom: 3.016 u = 5.010·10⁻²⁷ kg. A power plant cannot buy its tritium; it must breed it."
+  },
+  {
+   "type": "teoria",
+   "id": "fission",
+   "title": "Fusion and fission",
+   "left": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    },
+    {
+     "p": "Fission gave $8.9\\,\\%$ of electricity in 2025; fusion none.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "What becomes radioactive?",
+   "left": [
+    {
+     "p": "**What is the main radioactive waste of a D–T fusion plant?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Steel and parts, activated by neutrons",
+       "right": true
+      },
+      {
+       "text": "Spent fuel radioactive for millennia"
+      },
+      {
+       "text": "The helium that fusion makes"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Low- and intermediate-level waste; most activity fades within about $100$ years.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "runaway",
+   "title": "Can it run away?",
+   "left": [
+    {
+     "fig": "kalvo/chain",
+     "f": false
+    },
+    {
+     "p": "A fission chain reaction must be controlled. **Why can a fusion plasma not run away?**",
+     "f": false
+    },
+    {
+     "p": "It holds only grams of fuel and cools in seconds if disturbed. Helium is not radioactive.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Fusion still has real hazards: tritium must be contained, neutrons activate the materials, and there are strong magnets, very cold helium and great heat."
+  },
+  {
+   "type": "teoria",
+   "id": "claims",
+   "title": "Results, plans, claims",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "**Result**: NIF, 5 December 2022, $3.15\\,\\text{MJ}$ from $2.05\\,\\text{MJ}$ of laser light. **Plan**: ITER's D–T in 2039 (plan of 2024). **Claim**: CFS: SPARC's first plasma in 2027 (said 2026).",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "A company's report of a result that nobody independent has checked is still a claim. Ask who says it, whether others can check it and when it was said."
+  },
+  {
+   "type": "sovella",
+   "id": "sort",
+   "title": "Which kind?",
+   "left": [
+    {
+     "fig": "kalvo/news",
+     "f": false
+    },
+    {
+     "p": "**Result, plan or claim? Why does the tense not decide it?**",
+     "f": false
+    },
+    {
+     "p": "A **claim**: \"Has reached\" sounds done, but nobody independent has checked it.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "nif-err",
+   "title": "Find the error",
+   "left": [
+    {
+     "p": "\"In December 2022 NIF got $3.15\\,\\text{MJ}$ out from $2.05\\,\\text{MJ}$ in. So laser fusion now makes more electricity than it uses.\"",
+     "f": false
+    },
+    {
+     "p": "**Where is the error?**",
+     "f": false
+    },
+    {
+     "p": "$2.05\\,\\text{MJ}$ was laser light, made with about $300\\,\\text{MJ}$ of electricity. No electricity was made.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nif",
+     "f": false,
+     "credit": "Photo: Lawrence Livermore National Security, CC BY-SA 3.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "The gain of about 1.5 compares fusion energy with the laser energy on the target; the whole facility used about a hundred times more energy than the target released. Economics: in 2006 ITER's construction was estimated at 5.9 billion euros; later estimates of construction and operation together are 18–22 billion euros."
+  }
+ ]
+}

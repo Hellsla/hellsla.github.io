@@ -5,7 +5,7 @@
   "simulaatio": [],
   "tasapaino": [["moment"], ["lever-arm", "left2"], ["line-of-action", "left2"], ["equilibrium"]],
   "gravitaatio": [["satellite"], ["gravitation", "left2"]],
-  "tunnista": [],
+  "tunnista": [["turning-effect"], ["period"], ["satellite"]],
   "virhe-keskipako": [["centripetal-force", "left2"]],
   "virhe-tuet": [["moment", "left2"], ["lever-arm", "left3"]],
   "virhe-paino": [["weightlessness"], ["gravitation"], ["free-fall", "left3"]],
@@ -13,5 +13,5 @@
   "ratk": [["normal-force", "left5"]],
   "satelliitit": [["satellite"], ["gravitation"]],
   "ampari": [["normal-force", "left2"], ["weight", "left2"]],
-  "kooste": []
+  "kooste": [["free-body", "left1.1"], ["equilibrium", "left1.2"], ["uniform-circular-motion", "left1.3"]]
 }}

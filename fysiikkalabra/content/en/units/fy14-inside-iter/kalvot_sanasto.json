@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["tokamak"], ["fusion-gain"]],
+  "why": [["plasma"]],
+  "p1": [["coil"], ["divertor", "left3"]],
+  "magnets": [["coil"], ["central-solenoid", "g1"], ["superconducting", "g2"]],
+  "vessel": [["vacuum-vessel"], ["blanket", "g1"], ["divertor", "g2"], ["cryostat", "g3"]],
+  "neutron": [["neutron"]],
+  "leaks": [["confinement-time", "g1"]],
+  "gain": [["scientific-breakeven", "g1"], ["burning-plasma", "g3"]],
+  "p2": [["turbine"]],
+  "example": [["plasma"]],
+  "solution": [["plasma"]],
+  "electricity": [["tritium", "g1"]],
+  "smaller": [["plasma"]],
+  "fuel": [["tritium", "g1"], ["tritium-breeding", "g1"]],
+  "plant": [["electrical-energy"]],
+  "back": [["plasma", "left3"]]
+}}

@@ -1,0 +1,338 @@
+{
+ "title": "Tieteellinen kirjoittaminen",
+ "page": "../transatlantic-lesson-13.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 13",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Väite** tarvitsee näytön ja rajoituksen",
+    "Esitä tulokset **rehellisesti**",
+    "Anna **vertaisarviointi**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten tieteestä kirjoitetaan rehellisesti?",
+   "left": [
+    {
+     "fig": "kalvo/page",
+     "f": false
+    },
+    {
+     "p": "Tiiminne tekee tuloksistaan yhden **tiedeartikkelin**. Jokainen kirjoittaa yhden nimetyn osan.",
+     "f": false
+    },
+    {
+     "p": "Päätä ensin: mikä on artikkelinne yksi väite?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "three",
+   "title": "Väite, näyttö ja rajoitus",
+   "left": [
+    {
+     "fig": "kalvo/cel",
+     "f": false
+    },
+    {
+     "p": "**Väite** on se, mitä **näyttö** tukee. **Rajoitus** kertoo, mitä koe ei voi osoittaa.",
+     "f": false
+    },
+    {
+     "p": "Esimerkkiarvot: lämpötila laski $20\\,\\text{min}$:ssa $13{,}5\\,\\text{K}$ ja $7{,}8\\,\\text{K}$, yksi koe kumpikin.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "opinion",
+   "title": "Voiko sen tarkistaa?",
+   "left": [
+    {
+     "fig": "kalvo/clever",
+     "f": false
+    },
+    {
+     "p": "”Wrapping is a clever idea.” Voiko lämpömittari tarkistaa sen?",
+     "f": false
+    },
+    {
+     "p": "Ei: se on **mielipide**. Sano se pohdinnassa, älä tuloksissa. Voitko näyttää luvun tai havainnon?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "careful",
+   "title": "Kuinka vahva väite saa olla?",
+   "left": [
+    {
+     "fig": "kalvo/careful",
+     "f": false
+    },
+    {
+     "p": "Yksi koe kahdella kupilla: todistaako se, että eriste toimii aina?",
+     "f": false
+    },
+    {
+     "p": "Ei. Kirjoita ”In our test, the wrapped cup cooled less” ja kerro, että toistaisitte kokeen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "kinds",
+   "title": "Raportti vai artikkeli?",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "Kummassakin on sama rakenne ja sama rehellisyys. Kenelle kumpikin on kirjoitettu?",
+     "f": false
+    },
+    {
+     "p": "Raportti: asiantuntijoille, kaikki yksityiskohdat. Artikkeli: yleisölle, päätulos ensin ja menetelmä lyhyesti.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "scaffold",
+   "title": "Kahdeksan osaa, kahdeksan kysymystä",
+   "left": [
+    {
+     "fig": "kalvo/scaffold",
+     "f": false
+    },
+    {
+     "p": "Jokainen osa vastaa yhteen kysymykseen, otsikosta lähdeviitteisiin.",
+     "f": false
+    },
+    {
+     "p": "Menetelmät: mitä teitte, jotta muut voivat toistaa sen?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "example",
+   "title": "Lue esimerkki",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "Harjoitusarvot, ei oikea koe: kaksi kuppia $45{,}0\\,{}^\\circ\\text{C}$:sta, $20\\,\\text{min}$ päästä $31{,}5\\,{}^\\circ\\text{C}$ ja $37{,}2\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "Etsi väite, näyttö ja rajoitus.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "Esitä tulokset rehellisesti",
+   "left": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    },
+    {
+     "p": "Mitkä neljä asiaa pylväskuvaajassa pitää olla?",
+     "f": false
+    },
+    {
+     "p": "Nimetty akseli yksikköineen, nimetyt pylväät, kuvateksti ja akseli, joka alkaa arvosta $0$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "limits",
+   "title": "Virhelähde vai rajoitus?",
+   "left": [
+    {
+     "fig": "kalvo/window",
+     "f": false
+    },
+    {
+     "p": "”We tried each cup only once.” Onko se **virhelähde** vai **rajoitus**?",
+     "f": false
+    },
+    {
+     "p": "Rajoitus: se kertoo, mitä koe ei voi osoittaa. Ikkunan vieressä oleva kuppi on virhelähde: se voi muuttaa lukemaa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sources",
+   "title": "Lähteet ja rehellisyys",
+   "left": [
+    {
+     "list": [
+      "Merkitse lähde jokaiseen tietoon ja kuvaan, joka ei ole omasi.",
+      "Kirjoita omin sanoin. Lainaus merkitään lainausmerkeillä.",
+      "Kopiointi ilman lähdettä on **plagiointia**.",
+      "**Lähdeviite**: organisaatio, otsikko, vuosi, linkki, lukupäivä."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "write",
+   "title": "Kirjoita oma osasi",
+   "left": [
+    {
+     "list": [
+      "$80$–$120$ sanaa rungon mukaan. Lyhyet virkkeet.",
+      "Selitä jokainen ammattisana kerran.",
+      "Jokaisella luvulla on yksikkö. Merkitse esimerkki- ja simulaatioarvot.",
+      "Ei sukunimeä eikä henkilötietoja artikkeliin."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "”The most likely problem in my section is [problem], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "Esimerkiksi luku ilman yksikköä. Tarkista ennusteesi vertaisarvioinnin jälkeen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "review",
+   "title": "Vertaisarviointi",
+   "left": [
+    {
+     "list": [
+      "Onko jokaisella luvulla yksikkö?",
+      "Tukeeko luku tai havainto jokaista väitettä?",
+      "Ei ”proves”- eikä ”always”-sanaa?",
+      "”I like … because … .” ”Could you add … so that the reader can … ?”"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/checklist",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "bookclub",
+   "title": "Kirjapiiri IV: tulevaisuus",
+   "left": [
+    {
+     "fig": "kalvo/book",
+     "f": false
+    },
+    {
+     "p": "Mitä kirjasi sanoo tekniikan tulevaisuudesta?",
+     "f": false
+    },
+    {
+     "p": "Mitkä sen väitteistä ovat näyttöä ja mitkä mielikuvitusta?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "”The wrapped cup is better.” Mitä kirjoittaisit sen sijaan?",
+      "Pudotukset $12\\,\\text{K}$ ja $9\\,\\text{K}$: paljonko ensimmäinen on suurempi, K:na ja prosentteina ensimmäisestä?",
+      "Nimeä kaksi asiaa, jotka tarvitsevat lähteen."
+     ],
+     "f": false
+    },
+    {
+     "p": "Luvut $7{,}8$ ja $13{,}5\\,\\text{K}$. $3\\,\\text{K}$, $25\\,\\%$. Tieto ja kuva.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two_bars",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

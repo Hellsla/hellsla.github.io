@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 17e49ae3837134f3
+CONTENT-HASH: f55cb73d03764d48
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 17e49ae3837134f3
 (none)
 
 ## Checked
-- Delta only, own 390 px element captures of the fi-easy preview, open solution: the changed Vastaus (difference of the wavelengths, 15,3 nm) with the boxed result wraps cleanly.
+- Delta only, own 390 px element captures of the current preview: the opened Järkevyys step with "niin kauan kuin".
 - No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores

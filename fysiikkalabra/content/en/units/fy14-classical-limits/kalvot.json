@@ -1,0 +1,418 @@
+{
+ "title": "When classical physics ran out of answers",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Thermal radiation** and the **black body**",
+    "**Wien's law**",
+    "Planck's **energy packets**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A glow that broke physics",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**How can a glowing piece of hot metal break the physics of 1900?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "In 1900 Lord Kelvin warned of two clouds over classical physics. One was about how energy is shared, also for the light inside a hot oven. Ask: what glows around you, and what colour?"
+  },
+  {
+   "type": "teoria",
+   "id": "thermal",
+   "title": "Thermal radiation",
+   "left": [
+    {
+     "p": "Every object sends out **thermal radiation**. A cold one sends mostly invisible **infrared**; a hot one also glows.",
+     "f": false
+    },
+    {
+     "p": "A **black body** absorbs all radiation that falls on it, so what leaves it is its own thermal radiation.",
+     "f": "g1"
+    },
+    {
+     "p": "A small hole in the wall of a hot oven is a very good black body.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/oven",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "The Sun and a lamp filament are often treated as black bodies, although for them this is a simplification."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "A hotter glow",
+   "left": [
+    {
+     "p": "A black body is heated from $4000\\,\\text{K}$ to $6000\\,\\text{K}$. **What happens to the wavelength $\\lambda_\\text{max}$ of its strongest radiation?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "It becomes shorter.",
+       "right": true
+      },
+      {
+       "text": "It becomes longer."
+      },
+      {
+       "text": "It stays; only the brightness grows."
+      }
+     ]
+    },
+    {
+     "p": "**A.** The peak moves to shorter waves, towards blue and violet.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "curves",
+   "title": "Reading the curves",
+   "left": [
+    {
+     "fig": "kalvo/curves",
+     "f": false
+    },
+    {
+     "p": "**What changes when the temperature rises?** Height and peak.",
+     "f": false
+    },
+    {
+     "p": "Higher at every wavelength; the peak moves from $724\\,\\text{nm}$ to $483\\,\\text{nm}$.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "The curves are model values from Planck's law, which fits the measurements made in Berlin around 1900. Iron glows first red, then orange, finally white: red is the colour of the coolest glow."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "wien",
+   "title": "Wien's law",
+   "left": [
+    {
+     "math": "\\lambda_\\text{max}\\, T = b",
+     "f": false
+    },
+    {
+     "p": "$b = 2.898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}$; $T$ must be in **kelvins**.",
+     "f": false
+    },
+    {
+     "p": "The Sun's surface, about $5800\\,\\text{K}$: peak near $500\\,\\text{nm}$, in the visible band.",
+     "f": "g1"
+    },
+    {
+     "p": "Your skin, about $300\\,\\text{K}$: peak near $10\\,\\mu\\text{m}$, in the infrared.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spectrum",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "waves",
+   "title": "Waves in an oven",
+   "left": [
+    {
+     "p": "Classical physics: the radiation in an oven forms **standing waves**, like a guitar string.",
+     "f": false
+    },
+    {
+     "p": "The shorter the wave, the **more patterns** fit in.",
+     "f": "g1"
+    },
+    {
+     "p": "At a temperature $T$, **every pattern** gets the same average energy.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/standing",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Sharing the energy",
+   "left": [
+    {
+     "p": "Every wave pattern gets the same share. **What does this predict for very short wavelengths?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "The power falls to zero."
+      },
+      {
+       "text": "The power keeps growing.",
+       "right": true
+      },
+      {
+       "text": "The power is the same everywhere."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Ever more patterns, each with the same share.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/standing",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "catastrophe",
+   "title": "The ultraviolet catastrophe",
+   "left": [
+    {
+     "fig": "kalvo/catastrophe",
+     "f": false
+    },
+    {
+     "p": "**Where do the curves disagree, and why is that a failure?**",
+     "f": false
+    },
+    {
+     "p": "At short waves the classical power grows without limit; the measured power falls to zero.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Rayleigh (1900) and Jeans (1905) completed the classical calculation; in 1911 Ehrenfest named the failure. The total energy would be infinite: every warm oven would flood the room with X-rays."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "planck",
+   "title": "Energy packets",
+   "left": [
+    {
+     "p": "Planck, 14 December 1900: the oven walls give and take energy only in **packets**.",
+     "f": false
+    },
+    {
+     "math": "E = hf",
+     "f": false
+    },
+    {
+     "p": "**Planck's constant** $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$",
+     "f": false
+    },
+    {
+     "p": "A short wave has a high frequency, so its packet is **large**.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/packets",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "On 19 October 1900 Planck had presented a formula that fitted the Berlin measurements at every wavelength. He called the packets an act of despair."
+  },
+  {
+   "type": "pohdi",
+   "id": "fix",
+   "title": "Why does it work?",
+   "left": [
+    {
+     "fig": "kalvo/packets",
+     "f": false
+    },
+    {
+     "p": "**Why do packets $E = hf$ remove the ultraviolet catastrophe?**",
+     "f": false
+    },
+    {
+     "p": "The heat energy available, about $k_\\text{B}T$, is small: short waves rarely get a whole packet.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Planck quantised the exchange of energy in the walls; Einstein took the packets seriously as particles of light in 1905."
+  },
+  {
+   "type": "esimerkki",
+   "id": "lamp",
+   "title": "A lamp filament",
+   "left": [
+    {
+     "p": "A tungsten filament is at about $2700\\,\\text{K}$. **Where is its peak, and how large is one packet there in eV? Is the peak visible?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bulb",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "lamp-sol",
+   "title": "Wien and Planck",
+   "left": [
+    {
+     "math": "\\lambda_\\text{max} = \\frac{b}{T} = \\frac{2.898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}}{2700\\,\\text{K}} = 1.073 \\cdot 10^{-6}\\,\\text{m}",
+     "f": "g1"
+    },
+    {
+     "math": "E = \\frac{hc}{\\lambda_\\text{max}} = \\frac{1.9865 \\cdot 10^{-25}\\,\\text{J}\\cdot\\text{m}}{1.073 \\cdot 10^{-6}\\,\\text{m}} = 1.851 \\cdot 10^{-19}\\,\\text{J}",
+     "f": "g2"
+    },
+    {
+     "p": "$1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$",
+     "f": "g2"
+    },
+    {
+     "answer": "$\\lambda_\\text{max} \\approx 1.07\\,\\mu\\text{m}$, **infrared**; $E \\approx 1.16\\,\\text{eV}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bulb",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "A visible photon has 1.7–3.3 eV. About half the Sun's surface temperature gives about twice the Sun's peak wavelength: 1070 nm fits."
+  },
+  {
+   "type": "sovella",
+   "id": "skin",
+   "title": "Infrared from skin",
+   "left": [
+    {
+     "p": "The radiation of a forehead peaks at $\\lambda_\\text{max} = 9.4\\,\\mu\\text{m}$. **Find the temperature in kelvins.**",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{b}{\\lambda_\\text{max}} = \\frac{2.898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}}{9.4 \\cdot 10^{-6}\\,\\text{m}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$T \\approx 308\\,\\text{K}$, about $35\\,{}^\\circ\\text{C}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/forehead",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "error",
+   "title": "Find the error",
+   "left": [
+    {
+     "p": "A student finds the peak of a pizza oven at $400\\,{}^\\circ\\text{C}$:",
+     "f": false
+    },
+    {
+     "math": "\\lambda_\\text{max} = \\frac{2.898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}}{400} = 7.2\\,\\mu\\text{m}",
+     "f": false
+    },
+    {
+     "p": "**What is wrong?**",
+     "f": false
+    },
+    {
+     "p": "Kelvins are needed: $673\\,\\text{K}$, so $\\lambda_\\text{max} \\approx 4.3\\,\\mu\\text{m}$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pizza",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "p": "**Why could the best physics of 1900 not explain the glow of hot metal? What did it explain well?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "It shared energy equally among all waves and predicted unlimited power at short waves. Planck: energy comes in packets.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Classical physics explained the motion of planets, electricity and light as a wave well, and even the long-wave end of the radiation. Name one hot glowing thing you listed at the start: which was hottest?"
+  }
+ ]
+}
