@@ -73,7 +73,7 @@ Ei ole. Kummassakin palassa on sekä pohjoisnapa että etelänapa, koska magneet
 ### Ferromagnetismi ja alkeisalueet
 Magneetti vetää puoleensa rautaa, nikkeliä, kobolttia ja monia niiden seoksia, kuten terästä. Näitä aineita sanotaan **ferromagneettisiksi**. Jokainen niiden atomi on pieni magneettinen dipoli. Ferromagneettisessa aineessa vierekkäisten atomien dipolit asettuvat samansuuntaisiksi, ja aine jakautuu tyypillisesti mikrometrien kokoisiin **alkeisalueisiin**, joissa kaikki atomidipolit osoittavat samaan suuntaan. Magnetoimattomassa raudassa alkeisalueiden suunnat vaihtelevat, joten niiden vaikutukset kumoavat toisensa eikä kappale ole magneetti.
 
-Kun rautakappale tuodaan magneetin lähelle, magneetin kenttä kääntää alkeisalueiden suuntia ja kasvattaa niitä alkeisalueita, joiden suunta on kentän suuntainen. Rauta **magnetoituu**: siitä tulee magneetti, jonka magneetin puoleinen pää on erinimisen navan kaltainen. Siksi magneetti vetää magnetoimatontakin rautanaulaa. Pehmeä rauta menettää magnetoitumansa lähes kokonaan, kun magneetti viedään pois, mutta kovassa teräksessä ja neodyymimagneetin seoksessa alkeisalueet jäävät järjestykseen. Niistä tehdään **kestomagneetteja**.
+Kun rautakappale tuodaan magneetin lähelle, magneetin kenttä kääntää alkeisalueiden suuntia ja kasvattaa niitä alkeisalueita, joiden suunta on kentän suuntainen. Rauta **magnetoituu**: siitä tulee magneetti, jonka lähempään päähän syntyy magneetin napaan nähden eriniminen napa. Siksi magneetti vetää magnetoimatontakin rautanaulaa. Pehmeä rauta menettää magnetoitumansa lähes kokonaan, kun magneetti viedään pois, mutta kovassa teräksessä ja neodyymimagneetin seoksessa alkeisalueet jäävät järjestykseen. Niistä tehdään **kestomagneetteja**.
 
 Kuumennus riittävän korkeaan lämpötilaan, raudalla noin $770\,{}^\circ\text{C}$:n lämpötilaan, sekoittaa järjestyksen, ja ferromagnetismi katoaa.
 
@@ -109,11 +109,11 @@ Pois magneetin pohjoisnavasta. Neulan pohjoispää osoittaa kentän suuntaan, ja
 ```
 
 ### Maan magneettikenttä
-Maapallolla on magneettikenttä, joka muistuttaa sauvamagneetin kenttää. Se syntyy Maan ulkoytimen sulan raudan liikkeistä ja niihin liittyvistä sähkövirroista. Kompassin neulan pohjoispää kääntyy kohti maantieteellistä pohjoista. Koska erinimiset navat vetävät toisiaan, Maan kentän suunta vastaa maantieteellisen pohjoisnavan lähellä sauvamagneetin **etelänavan** $\text{S}$ kenttää, ja maantieteellisen etelänavan lähellä sauvamagneetin pohjoisnavan $\text{N}$ kenttää.
+Maapallolla on magneettikenttä, joka muistuttaa sauvamagneetin kenttää. Se syntyy Maan ulkoytimen sulan raudan liikkeistä ja niihin liittyvistä sähkövirroista. Kompassin neulan pohjoispää kääntyy kohti maantieteellistä pohjoista. Koska erinimiset navat vetävät toisiaan, Maan kenttä vastaa maantieteellisen pohjoisnavan lähellä sauvamagneetin **etelänavan** $\text{S}$ kenttää, ja maantieteellisen etelänavan lähellä sauvamagneetin pohjoisnavan $\text{N}$ kenttää.
 
 Maan pohjoisella pallonpuoliskolla sijaitsevaa magneettista napaa kutsutaan kuitenkin geomagnetismissa ja navigoinnissa **magneettiseksi pohjoisnavaksi**. Nimitykset perustuvat eri tarkastelutapoihin: sauvamagneettimallissa napa nimetään sen kentän mukaan, navigoinnissa sijainnin mukaan. Neula osoittaa vain likimain maantieteelliseen pohjoiseen, koska magneettinen napa ei ole maantieteellisen navan kohdalla ja paikalliset häiriöt vaikuttavat suuntaan.
 
-Magneettiset navat eivät ole täsmälleen maantieteellisten napojen kohdalla, ja ne vaeltavat hitaasti. Siksi kompassi poikkeaa todellisesta pohjoisesta: Suomessa nykyään etelässä noin $10^\circ$ ja Lapissa noin $15^\circ$ itään. Suomessa kenttäviivat myös painuvat jyrkästi maata kohti, noin $73^\circ$–$79^\circ$ vaakatason alapuolelle. Tätä kulmaa sanotaan **inklinaatioksi**.
+Magneettiset navat eivät ole täsmälleen maantieteellisten napojen kohdalla, ja ne vaeltavat hitaasti. Siksi kompassin neula ei osoita tarkasti maantieteelliseen pohjoiseen: se poikkeaa itään nykyään Etelä-Suomessa noin $10^\circ$ ja Lapissa noin $15^\circ$. Suomessa kenttäviivat myös painuvat jyrkästi maata kohti, noin $73^\circ$–$79^\circ$ vaakatason alapuolelle. Tätä kulmaa sanotaan **inklinaatioksi**.
 
 <svg data-fig="earth-field" viewBox="0 0 600 380" role="img" aria-label="Periaatekuva, ei mittakaavassa: Maa ja sen magneettikenttä. Maan sisään on piirretty kuviteltu sauvamagneetti, joka on noin kymmenen astetta kallellaan pyörimisakseliin nähden. Sen etelänapa S on maantieteellisen pohjoisnavan lähellä ja pohjoisnapa N maantieteellisen etelänavan lähellä. Vihreät kenttäviivat lähtevät eteläiseltä pallonpuoliskolta ja kaartuvat avaruuden kautta pohjoiselle pallonpuoliskolle. Pohjoisella pallonpuoliskolla oleva kompassi osoittaa pohjoiseen ja viivat painuvat siellä jyrkästi maahan." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-1-earth-field.webp" x="1.2" y="0" width="597" height="384.3" preserveAspectRatio="none"/>
@@ -152,12 +152,12 @@ B &= \sqrt{B_1^2 + B_2^2} \\
 missä $\theta$ on kokonaiskentän ja kentän $\overline{B}_1$ välinen kulma.
 
 ```pysahdy
-Paikassa, jossa Maan magneettikentän vaakakomponentti on $30\,\mu\text{T}$, kompassin lähellä on magneetti. Sen vaakasuora kenttä on $40\,\mu\text{T}$ ja kohtisuorassa Maan kentän vaakakomponenttia vastaan. Kuinka suuri on vaakasuora kokonaiskenttä?
+Maan magneettikentän vaakakomponentti on $30\,\mu\text{T}$, ja kompassin lähellä on magneetti. Magneetin kenttä on kompassin kohdalla vaakasuora, suuruudeltaan $40\,\mu\text{T}$ ja kohtisuorassa Maan kentän vaakakomponenttia vastaan. Kuinka suuri on vaakasuora kokonaiskenttä?
 ---
 Vaakasuora kokonaiskenttä saadaan Pythagoraan lauseella $B = \sqrt{(30\,\mu\text{T})^2 + (40\,\mu\text{T})^2} = 50\,\mu\text{T}$.
 ```
 
-Tätä käytetään kompassimittauksessa. Kompassin kohdalla Maan kentän vaakakomponentti $\overline{B}_\text{h}$ osoittaa pohjoiseen. Kun magneetti asetetaan niin, että sen kenttä $\overline{B}_\text{m}$ on kompassin kohdalla itään, neula kääntyy pohjoisesta itään kulman $\theta$, jolle $\tan\theta = B_\text{m} : B_\text{h}$. Magneetin kentän voi siis mitata kompassilla, kun Maan kentän vaakakomponentti tunnetaan.
+Tätä käytetään kompassimittauksessa. Kompassin kohdalla Maan kentän vaakakomponentti $\overline{B}_\text{h}$ osoittaa pohjoiseen. Kun magneetti asetetaan niin, että sen kenttä $\overline{B}_\text{m}$ osoittaa kompassin kohdalla itään, neula kääntyy pohjoisesta itään kulman $\theta$, jolle $\tan\theta = B_\text{m} : B_\text{h}$. Magneetin kentän voi siis mitata kompassilla, kun Maan kentän vaakakomponentti tunnetaan.
 
 <svg data-fig="vector-sum" viewBox="0 0 600 350" role="img" aria-label="Kaavakuva mittakaavassa, ylhäältä nähtynä: kompassin kohdalla Maan magneettikentän vaakakomponentti B_h = 14 µT osoittaa pohjoiseen eli ylöspäin ja magneetin kenttä B_m = 20 µT itään eli oikealle, kohti oikealla olevan magneetin etelänapaa S. Kenttien summa B on suorakulmion lävistäjä, ja kompassin neula kääntyy sen suuntaiseksi kulman θ verran pohjoisesta itään." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-1-vector-sum.webp" x="0" y="0" width="600" height="357.5" preserveAspectRatio="none"/>

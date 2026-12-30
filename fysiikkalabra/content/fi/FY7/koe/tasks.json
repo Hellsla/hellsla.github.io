@@ -66,7 +66,7 @@
      "id": "c",
      "kind": "choice",
      "points": 2,
-     "text": "Kaksi pitkää suoraa johdinta on yhdensuuntaiset ja niissä kulkee samansuuntaiset virrat. Johtimet vetävät toisiaan puoleensa voimalla, jonka suuruus johdinpituutta kohti on $F$. Toisen johtimen virta kaksinkertaistetaan ja johtimien välinen etäisyys kaksinkertaistetaan. Mikä on voima johdinpituutta kohti nyt?",
+     "text": "Kaksi pitkää suoraa johdinta on yhdensuuntaisia, ja niissä kulkevat samansuuntaiset virrat. Johtimet vetävät toisiaan puoleensa voimalla, jonka suuruus johdinpituutta kohti on $F$. Toisen johtimen virta kaksinkertaistetaan ja johtimien välinen etäisyys kaksinkertaistetaan. Kuinka suuri voima johdinpituutta kohti on nyt?",
      "options": [
       "$F/2$",
       "$F$",
@@ -109,7 +109,7 @@
      "id": "f",
      "kind": "choice",
      "points": 2,
-     "text": "Kaksi lineaarista polarisaatiosuodinta on ristikkäin, eli niiden läpäisysuunnat ovat kohtisuorassa toisiaan vastaan, eikä valoa pääse läpi. Kolmas samanlainen suodin asetetaan niiden väliin niin, että sen läpäisysuunta on $45^\\circ$ kulmassa kumpaankin suuntaan nähden. Mitä tapahtuu?",
+     "text": "Kaksi lineaarista polarisaatiosuodinta on ristikkäin, eli niiden läpäisysuunnat ovat kohtisuorassa toisiaan vastaan, eikä valoa pääse läpi. Kolmas samanlainen suodin asetetaan niiden väliin niin, että sen läpäisysuunta on $45^\\circ$:n kulmassa kumpaankin suuntaan nähden. Mitä tapahtuu?",
      "options": [
       "Osa valosta pääsee läpi, koska keskimmäisen suotimen jälkeisellä valolla on komponentti viimeisen suotimen suunnassa.",
       "Valoa ei pääse läpi, koska kolmas suodin vain vaimentaa valoa lisää eikä voi päästää sitä, minkä kaksi ensimmäistä pysäyttivät.",
@@ -123,7 +123,7 @@
      "id": "g",
      "kind": "choice",
      "points": 2,
-     "text": "Sähkö siirretään voimajohtoa pitkin samalla teholla. Muuntaja nostaa johdon jännitteen kymmenkertaiseksi, ja johdon resistanssi pysyy samana. Miten johdon lämpenemiseen kuluva häviöteho muuttuu?",
+     "text": "Muuntajalla nostetaan voimajohdon jännite kymmenkertaiseksi. Johdossa siirrettävä teho ja johdon resistanssi pysyvät samoina. Miten johdon lämpenemiseen kuluva häviöteho muuttuu?",
      "options": [
       "Häviöteho kasvaa satakertaiseksi.",
       "Häviöteho pienenee kymmenesosaan.",
@@ -151,7 +151,7 @@
      "id": "i",
      "kind": "choice",
      "points": 2,
-     "text": "Valokuidun ydin on lasia, jonka taitekerroin on $1{,}50$, ja ydintä ympäröivän kuoren taitekerroin on $1{,}44$. Ytimessä kulkevan valon säde osuu ytimen ja kuoren rajapintaan ensin kulmassa $70^\\circ$ ja toisessa tapauksessa kulmassa $76^\\circ$ rajapinnan normaaliin nähden. Mikä väite pitää paikkansa?",
+     "text": "Valokuidun ydin on lasia, jonka taitekerroin on $1{,}50$, ja ydintä ympäröivän kuoren taitekerroin on $1{,}44$. Ytimessä kulkeva valonsäde osuu ytimen ja kuoren rajapintaan ensin kulmassa $70^\\circ$ ja toisessa tapauksessa kulmassa $76^\\circ$ rajapinnan normaaliin nähden. Mikä väite pitää paikkansa?",
      "options": [
       "Kulmassa $70^\\circ$ valo heijastuu kokonaan, koska kulma on pienempi, ja kulmassa $76^\\circ$ osa valosta kulkee kuoreen.",
       "Kummassakaan tapauksessa ei synny kokonaisheijastusta, koska kuoren taitekerroin on suurempi kuin ilman.",
@@ -199,8 +199,8 @@
    "rasti": true,
    "title": "Elektronisuihku magneettikentässä",
    "source": "example",
-   "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija tutki tyhjiöputkessa kulkevaa elektronisuihkua. Elektronit lähtevät levosta ja kiihtyvät jännitteellä $U$. Sen jälkeen ne tulevat homogeeniseen magneettikenttään, jonka magneettivuon tiheys on $B = 0{,}80\\,\\text{mT}$ ja suunta kohtisuoraan elektronien nopeuteen nähden.\n\nSuihku kiertää ympyrärataa, jonka säteen $r$ opiskelija mittasi suihkun jäljestä. Säteen mittauksen epävarmuus on $\\pm 1\\,\\text{mm}$, ja jännite tunnetaan tarkasti. Elektronin ominaisvaraus $e / m_\\text{e}$ on opiskelijalle tuntematon.\n\n| $U\\ (\\text{V})$ | $80$ | $120$ | $160$ | $200$ | $240$ |\n|---|---|---|---|---|---|\n| $r\\ (\\text{mm})$ | $38$ | $46$ | $54$ | $59$ | $66$ |",
+   "source_note": "Mittaustulokset on laadittu tehtävää varten, eivätkä ne ole oikean mittauksen tuloksia.",
+   "text": "Opiskelija tutki tyhjiöputkessa kulkevaa elektronisuihkua. Elektronit lähtevät levosta ja kiihtyvät jännitteellä $U$. Sen jälkeen ne tulevat homogeeniseen magneettikenttään, jonka magneettivuon tiheys on $B = 0{,}80\\,\\text{mT}$ ja joka on kohtisuorassa elektronien nopeutta vastaan.\n\nSuihku kiertää ympyrärataa, jonka säteen $r$ opiskelija mittasi suihkun jäljestä. Säteen mittauksen epävarmuus on $\\pm 1\\,\\text{mm}$, ja jännite tunnetaan tarkasti. Elektronin ominaisvaraus $e / m_\\text{e}$ on opiskelijalle tuntematon.\n\n| $U\\ (\\text{V})$ | $80$ | $120$ | $160$ | $200$ | $240$ |\n|---|---|---|---|---|---|\n| $r\\ (\\text{mm})$ | $38$ | $46$ | $54$ | $59$ | $66$ |",
    "parts": [
     {
      "id": "a",
@@ -337,8 +337,8 @@
    "rasti": true,
    "title": "Liukuva sauva kiskoilla",
    "source": "example",
-   "source_note": "Tilanne ja arvot on laadittu esimerkiksi.",
-   "text": "Kaksi yhdensuuntaista johdekiskoa on paperin tasossa $0{,}30\\,\\text{m}$:n päässä toisistaan, toinen ylempänä ja toinen alempana. Kiskot kulkevat sivusuunnassa, ja niiden vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva, joka liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$ ja pysyy koko ajan kohtisuorassa kiskoja vastaan. Homogeeninen magneettikenttä, jonka magneettivuon tiheys on $0{,}40\\,\\text{T}$, osoittaa kohtisuoraan paperin tasoon sisään. Kiskojen ja sauvan resistanssit ovat vastukseen verrattuna merkityksettömän pieniä.",
+   "source_note": "Tilanne ja arvot on laadittu tehtävää varten.",
+   "text": "Kaksi yhdensuuntaista johdekiskoa on paperin tasossa $0{,}30\\,\\text{m}$:n päässä toisistaan, toinen ylempänä ja toinen alempana. Kiskot kulkevat sivusuunnassa, ja niiden vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva, joka liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$ ja pysyy koko ajan kohtisuorassa kiskoja vastaan. Homogeeninen magneettikenttä, jonka magneettivuon tiheys on $0{,}40\\,\\text{T}$, on kohtisuorassa paperin tasoa vastaan ja osoittaa paperin sisään. Kiskojen ja sauvan resistanssit ovat vastukseen verrattuna merkityksettömän pieniä.",
    "parts": [
     {
      "id": "a",
@@ -440,7 +440,7 @@
      "id": "d",
      "kind": "word",
      "points": 4,
-     "text": "Selitä energiaperiaatteella, miksi induktiovirran suunta ei voi olla päinvastainen ja mihin sauvaa vetävä teho päätyy.",
+     "text": "Selitä energian säilymisen avulla, miksi induktiovirran suunta ei voi olla päinvastainen ja mihin sauvan vetämiseen käytetty energia päätyy.",
      "criteria": [
       {
        "text": "Kirjoitin, että päinvastaisessa suunnassa magneettinen voima työntäisi sauvaa eteenpäin, sauva kiihtyisi ja virta kasvaisi.",
@@ -481,14 +481,14 @@
    "rasti": true,
    "title": "Pyörivä käämi ja muuntaja",
    "source": "example",
-   "source_note": "Mittaus ja arvot on laadittu esimerkiksi.",
+   "source_note": "Mittaus ja arvot on laadittu tehtävää varten.",
    "text": "Pienen generaattorin käämissä on $90$ kierrosta ja sen pinta-ala on $0{,}0150\\,\\text{m}^2$. Käämi pyörii tasaisesti homogeenisessa magneettikentässä, akseli kohtisuorassa kenttää vastaan, ja sen jännitettä $e$ mitattiin oskilloskoopilla. Generaattori syöttää ideaalisen muuntajan ensiökäämiä, jossa on $150$ kierrosta. Muuntajan toisiojännite on $230\\,\\text{V}$ (tehollisarvo), ja toisioon on kytketty kuorma, jonka teho on $46\\,\\text{W}$. Käämin resistanssi jätetään huomiotta, joten käämin jännite on sama kuin muuntajan ensiöjännite.",
    "parts": [
     {
      "id": "a",
      "kind": "calc",
      "points": 4,
-     "text": "Lue kuvaajalta jännitteen huippuarvo ja jakso. Laske jännitteen taajuus ja tehollinen jännite.",
+     "text": "Lue kuvaajalta jännitteen huippuarvo ja jaksonaika. Laske jännitteen taajuus ja tehollinen jännite.",
      "figure": "fy7-koe/fy7-k4-sin",
      "answer": [
       {
@@ -509,7 +509,7 @@
        "text": "Luin kuvaajalta jännitteen huippuarvon ja jakson.",
        "tag": "graph",
        "points": 1,
-       "detail": "Huippuarvo $e_0 \\approx 17{,}5\\,\\text{V}$ ja jakso $T = 25\\,\\text{ms}$ (esimerkiksi joka toisen nollakohdan väli on $25\\,\\text{ms}$)."
+       "detail": "Huippuarvo $e_0 \\approx 17{,}5\\,\\text{V}$ ja jaksonaika $T = 25\\,\\text{ms}$ (esimerkiksi joka toisen nollakohdan väli on $25\\,\\text{ms}$)."
       },
       {
        "key": "equation",
@@ -640,14 +640,14 @@
    "rasti": true,
    "title": "Hila ja laserosoitin",
    "source": "example",
-   "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija valaisi tuntematonta hilaa vihreällä laserilla, jonka aallonpituus on $532\\,\\text{nm}$. Valo osui hilaan kohtisuoraan, ja hilan ja varjostimen etäisyys oli $L = 1{,}500\\,\\text{m}$.\n\nOpiskelija mittasi, kuinka kaukana keskimaksimista kertalukujen $k = 1$, $2$ ja $3$ maksimit ovat varjostimella. Etäisyys $x$ on keskimaksimin ja maksimin välinen, ja sen lukemaepävarmuus on $\\pm 2\\,\\text{mm}$.\n\n| $k$ | $1$ | $2$ | $3$ |\n|---|---|---|---|\n| $x\\ (\\text{m})$ | $0{,}243$ | $0{,}503$ | $0{,}822$ |",
+   "source_note": "Mittaustulokset on laadittu tehtävää varten, eivätkä ne ole oikean mittauksen tuloksia.",
+   "text": "Opiskelija valaisi tuntematonta hilaa vihreällä laserilla, jonka aallonpituus on $532\\,\\text{nm}$. Valo osui hilaan kohtisuoraan, ja hilan ja varjostimen etäisyys oli $L = 1{,}500\\,\\text{m}$.\n\nOpiskelija mittasi, kuinka kaukana keskimaksimista kertalukujen $k = 1$, $2$ ja $3$ maksimit ovat varjostimella. Etäisyys $x$ on keskimaksimin ja kyseisen maksimin välinen etäisyys, ja sen lukemaepävarmuus on $\\pm 2\\,\\text{mm}$.\n\n| $k$ | $1$ | $2$ | $3$ |\n|---|---|---|---|\n| $x\\ (\\text{m})$ | $0{,}243$ | $0{,}503$ | $0{,}822$ |",
    "parts": [
     {
      "id": "a",
      "kind": "calc",
      "points": 3,
-     "text": "Määritä hilavakio kertalukua $k = 1$ olevan maksimin avulla.",
+     "text": "Määritä hilavakio kertaluvun $k = 1$ maksimin avulla.",
      "answer": {
       "value": 3.33e-06,
       "unit": "m",
@@ -674,7 +674,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Laske hilavakio jokaisen kertaluvun maksimista ja arvioi lukemaepävarmuuden vaikutus kuhunkin tulokseen nanometreinä ja prosentteina. Anna hilavakio parhaana arviona ja päättele, mikä kertaluku antaa luotettavimman tuloksen.",
+     "text": "Laske hilavakio jokaisen kertaluvun maksimista ja arvioi lukemaepävarmuuden vaikutus kuhunkin tulokseen nanometreinä ja prosentteina. Ilmoita hilavakion paras arvio ja päättele, mikä kertaluku antaa luotettavimman tuloksen.",
      "answer": {
       "value": 3.33e-06,
       "unit": "m",
@@ -783,8 +783,8 @@
    "rasti": true,
    "title": "Tuulipuiston sähkön siirto",
    "source": "example",
-   "source_note": "Tilanne, kaapelin resistanssi ja hinnat on laadittu esimerkiksi.",
-   "text": "Rannikolle suunnitellaan tuulipuistoa, jonka generaattorit tuottavat tehon $12\\,\\text{MW}$ jännitteellä $20\\,\\text{kV}$. Teho siirretään $40\\,\\text{km}$:n päähän kaapelilla, jonka kokonaisresistanssi on $4{,}8\\,\\Omega$. Laskuissa kaapelin resistanssi oletetaan vakioksi ja siirto lasketaan kuin tasavirralla.\n\nLaskuissa oletetaan, että puisto toimii vuodessa $4000\\,\\text{h}$ teholla $12\\,\\text{MW}$ ja on muun ajan pysähdyksissä. Häviöenergian arvo on $50\\,\\text{€/MWh}$.\n\n| Vaihtoehto | Siirtojännite | Lisäkustannus |\n|---|---|---|\n| A: suora siirto | $20\\,\\text{kV}$ | $0$ |\n| B: muuntajat molemmissa päissä | $110\\,\\text{kV}$ | $3{,}0\\,\\text{M€}$ |",
+   "source_note": "Tilanne, kaapelin resistanssi ja hinnat on laadittu tehtävää varten.",
+   "text": "Rannikolle suunnitellaan tuulipuistoa, jonka generaattorit tuottavat tehon $12\\,\\text{MW}$ jännitteellä $20\\,\\text{kV}$. Teho siirretään $40\\,\\text{km}$:n päähän kaapelilla, jonka kokonaisresistanssi on $4{,}8\\,\\Omega$. Laskuissa kaapelin resistanssi oletetaan vakioksi, ja siirto lasketaan niin kuin virta olisi tasavirtaa.\n\nLaskuissa oletetaan, että puisto toimii vuodessa $4000\\,\\text{h}$ teholla $12\\,\\text{MW}$ ja on muun ajan pysähdyksissä. Häviöenergian arvo on $50\\,\\text{€/MWh}$.\n\n| Vaihtoehto | Siirtojännite | Lisäkustannus |\n|---|---|---|\n| A: suora siirto | $20\\,\\text{kV}$ | $0$ |\n| B: muuntajat molemmissa päissä | $110\\,\\text{kV}$ | $3{,}0\\,\\text{M€}$ |",
    "parts": [
     {
      "id": "a",
@@ -907,7 +907,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Laske, kuinka paljon rahaa vaihtoehto B säästää vuodessa häviöenergian arvossa vaihtoehtoon A verrattuna, ja kuinka monessa vuodessa muuntajien lisäkustannus maksaa itsensä takaisin.",
+     "text": "Laske, kuinka paljon pienempi häviöenergian vuotuinen arvo on vaihtoehdossa B kuin vaihtoehdossa A, ja kuinka monessa vuodessa muuntajien lisäkustannus maksaa itsensä takaisin.",
      "answer": [
       {
        "name": "sav",
@@ -995,7 +995,7 @@
    "rasti": true,
    "title": "Hehkulampun spektri",
    "source": "example",
-   "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia. Volframin sulamispiste $3695\\,\\text{K}$ on taulukkoarvo.",
+   "source_note": "Mittaustulokset on laadittu tehtävää varten, eivätkä ne ole oikean mittauksen tuloksia. Volframin sulamispiste $3695\\,\\text{K}$ on taulukkoarvo.",
    "text": "Opiskelija mittasi spektrometrillä hehkulampun langan säteilyn spektriä eri lämpötiloissa. Langan lämpötila $T$ arvioitiin sen resistanssin muutoksesta, ja arvion epävarmuus on noin $\\pm 50\\,\\text{K}$.\n\nSpektrin huipun aallonpituus $\\lambda_\\text{max}$ luettiin spektristä, ja sen epävarmuus on noin $\\pm 15\\,\\text{nm}$. Opiskelija oletti, että lanka säteilee likimain mustan kappaleen tavoin.\n\n| $T\\ (\\text{K})$ | $2200$ | $2400$ | $2600$ | $2800$ | $3000$ |\n|---|---|---|---|---|---|\n| $\\lambda_\\text{max}\\ (\\text{nm})$ | $1262$ | $1139$ | $1070$ | $975$ | $921$ |",
    "parts": [
     {
@@ -1064,7 +1064,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Vertaa tulosta kirjallisuuden arvoon $2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. Selitä, onko ero todennäköisesti satunnainen vai systemaattinen, ja nimeä yksi mahdollinen virhelähde.",
+     "text": "Vertaa tulosta kirjallisuuden arvoon $2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. Päättele perustellen, onko ero todennäköisesti satunnainen vai systemaattinen, ja nimeä yksi mahdollinen virhelähde.",
      "answer": {
       "value": 4.8,
       "unit": "%",
@@ -1098,7 +1098,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "Ihmisen ihon lämpötila on $33\\,{}^\\circ\\text{C}$. Laske ihon säteilyn spektrin huipun aallonpituus kirjallisuuden arvolla $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$ ja päättele, mihin sähkömagneettisen säteilyn lajiin säteily kuuluu. Miksi lämpökamera näkee ihon, vaikka pimeässä silmä ei näe?",
+     "text": "Ihmisen ihon lämpötila on $33\\,{}^\\circ\\text{C}$. Laske ihon säteilyn spektrin huipun aallonpituus kirjallisuuden arvolla $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$ ja päättele, mihin sähkömagneettisen säteilyn lajiin säteily kuuluu. Miksi ihon voi havaita pimeässä lämpökameralla, vaikka silmä ei näe sitä?",
      "answer": {
       "value": 9.47,
       "unit": "µm",

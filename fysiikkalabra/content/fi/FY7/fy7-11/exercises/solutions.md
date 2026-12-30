@@ -11,7 +11,7 @@
 ## fy7-11-L1-02
 **Annettu:** kruunulasin taitekerroin violetille valolle $n = 1{,}530$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
 **Kysytty:** violetin valon nopeus $v$ lasissa kilometreinä sekunnissa
-**Periaate:** Taitekerroin kertoo, kuinka monta kertaa hitaammin valo etenee aineessa kuin tyhjiössä. Violetille valolle käytetään violetin valon taitekerrointa.
+**Periaate:** Taitekerroin kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa. Violetille valolle käytetään violetin valon taitekerrointa.
 **Kaava:** $n = \dfrac{c}{v}$, josta $v = \dfrac{c}{n}$
 **Muunnokset:** $c = 3{,}00 \cdot 10^8\,\text{m/s} = 3{,}00 \cdot 10^5\,\text{km/s}$, koska $1\,\text{km} = 1000\,\text{m}$.
 **Sijoitus:** $v = \dfrac{3{,}00 \cdot 10^5\,\text{km/s}}{1{,}530} = 196\,078\,\text{km/s}$
@@ -117,7 +117,7 @@
 **Muunnokset:** Ei tarvita: kulmat ovat asteina.
 **Sijoitus:** Punainen: $\sin\beta_\text{p} = \dfrac{\sin 59{,}5^\circ}{1{,}3315} = 0{,}64711$, $\beta_\text{p} = 40{,}324^\circ$, $\theta_\text{p} = 4 \cdot 40{,}324^\circ - 2 \cdot 59{,}5^\circ = 42{,}296^\circ$. Violetti: $\sin\beta_\text{v} = \dfrac{\sin 58{,}8^\circ}{1{,}3431} = 0{,}63686$, $\beta_\text{v} = 39{,}558^\circ$, $\theta_\text{v} = 4 \cdot 39{,}558^\circ - 2 \cdot 58{,}8^\circ = 40{,}632^\circ$. $\Delta\theta = 42{,}296^\circ - 40{,}632^\circ = 1{,}664^\circ$
 **Vastaus:** noin $1{,}66^\circ$, eli pyöristettynä $1{,}7^\circ$: tulos on kahden lähes yhtä suuren kulman erotus, joten merkitseviä numeroita häviää.
-**Järkevyys:** Leveys on noin kolme kertaa auringon näennäinen halkaisija $0{,}5^\circ$, mikä sopii kokemukseen: sateenkaari on kapea nauha. Punainen kulma on suurempi, joten punainen on pääsateenkaaren ulkoreunalla.
+**Järkevyys:** Leveys on noin kolme kertaa auringon näennäinen halkaisija $0{,}5^\circ$, mikä sopii kokemukseen: sateenkaari on kapea nauha. Punaisen kulma on suurempi, joten punainen on pääsateenkaaren ulkoreunalla.
 
 ## fy7-11-L1-06
 **Kysytty:** miksi violetti valo taittuu lasissa enemmän kuin punainen
@@ -139,12 +139,12 @@ Väite lasin värjäävästä vaikutuksesta on väärä, koska värit ovat valmi
 ## fy7-11-L1-08
 **Annettu:** punaisen reunan kulma vastapisteestä $\theta = 42{,}3^\circ$, auringon korkeus $h = 30{,}0^\circ$, vastapiste $30{,}0^\circ$ horisontin alapuolella
 **Kysytty:** punaisen reunan huipun korkeus $h_\text{p}$ horisontin yläpuolella asteina
-**Periaate:** Kaari on ympyrä vastapisteen ympärillä. Sen huippu on kulman $\theta$ päässä vastapisteestä suoraan ylöspäin, ja vastapiste on horisontin alapuolella, joten huipun korkeudesta kuluu osa vastapisteen syvyyteen.
+**Periaate:** Kaari on ympyrä vastapisteen ympärillä. Sen huippu on kulman $\theta$ päässä vastapisteestä suoraan ylöspäin, ja vastapiste on horisontin alapuolella, joten huipun korkeus horisontista saadaan, kun kulmasta $\theta$ vähennetään vastapisteen syvyys.
 **Kaava:** $h_\text{p} = \theta - h$
 **Muunnokset:** Ei tarvita: kaikki kulmat ovat asteina.
 **Sijoitus:** $h_\text{p} = 42{,}3^\circ - 30{,}0^\circ = 12{,}3^\circ$
 **Vastaus:** $12{,}3^\circ$, yhden desimaalin tarkkuudella kuten kulmat $42{,}3^\circ$ ja $30{,}0^\circ$.
-**Järkevyys:** Tulos on positiivinen, koska aurinko on alle $42{,}3^\circ$:n korkeudella, joten kaari näkyy. Jos aurinko olisi $42{,}3^\circ$ korkealla, huippu olisi tasan horisontissa: $42{,}3^\circ - 42{,}3^\circ = 0^\circ$.
+**Järkevyys:** Tulos on positiivinen, koska aurinko on alle $42{,}3^\circ$:n korkeudella, joten kaari näkyy. Jos aurinko olisi $42{,}3^\circ$:n korkeudella, huippu olisi tasan horisontissa: $42{,}3^\circ - 42{,}3^\circ = 0^\circ$.
 
 ## fy7-11-L2-05
 **Annettu:** tulokulma $\alpha_1 = 60{,}0^\circ$, valo tulee ilmasta; taulukosta flinttilasille $n_\text{p} = 1{,}6150$ ja $n_\text{v} = 1{,}6498$, kruunulasille $1{,}5143$ ja $1{,}5302$, akryylilasille $1{,}4892$ ja $1{,}5062$
@@ -168,7 +168,7 @@ Väite lasin värjäävästä vaikutuksesta on väärä, koska värit ovat valmi
 **Mallivastaus:** Oikein on, että punainen taittuu vähiten ja kääntyy pisarassa vähiten: kääntymä on punaiselle $$\begin{aligned} &180^\circ + 2 \cdot 59{,}0^\circ - 4 \cdot 40{,}07^\circ \\ &= 137{,}7^\circ \end{aligned}$$ ja violetille $139{,}4^\circ$. Väärin on päätellä siitä, että punainen on sisäreunalla.
 
 Kulma vastapisteestä on $\theta = 180^\circ$ miinus kääntymä, joten pienempi kääntymä antaa suuremman kulman: punaisella $\theta$ on $42{,}3^\circ$ ja violetilla $40{,}6^\circ$. Kaari on ympyrä vastapisteen ympärillä, ja suurempi kulma on kauempana vastapisteestä eli ulompana. Punainen on siis ulkoreunalla ja violetti sisäreunalla.
-**Järkevyys:** Tulokset ovat lähellä sateenkaaren kulmia $42^\circ$ ja $40{,}6^\circ$, ja punainen kulma on suurempi kuin violetti. Taitekulmat ovat pienempiä kuin tulokulma $59{,}0^\circ$, kuten valon tullessa veteen pitää.
+**Järkevyys:** Tulokset ovat lähellä sateenkaaren kulmia $42^\circ$ ja $40{,}6^\circ$, ja punaisen kulma on suurempi kuin violetin. Taitekulmat ovat pienempiä kuin tulokulma $59{,}0^\circ$, kuten valon tullessa veteen pitää.
 
 ## fy7-11-L2-07
 **Annettu:** kuvaaja kruunulasin taitekertoimesta, tyhjiöaallonpituus $\lambda_0 = 600\,\text{nm}$, $c = 3{,}00 \cdot 10^8\,\text{m/s}$, taajuus ei muutu

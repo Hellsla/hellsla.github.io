@@ -24,7 +24,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa: interferenssi",
-      "prompt": "Laserin valo kulkee kalvon kahden viereisen raon kautta, ja raoista lähtevät aallot ovat samassa vaiheessa ja niillä on sama taajuus. Seinän pisteeseen P on toisesta raosta $1{,}5$ aallonpituutta pidempi matka kuin toisesta. Mitä pisteessä P näkyy?",
+      "prompt": "Laserin valo kulkee kalvon kahden viereisen raon kautta, ja raoista lähtevät aallot ovat samassa vaiheessa ja niillä on sama taajuus. Seinän pisteeseen P on toisesta raosta $1{,}5$ aallonpituutta pidempi matka kuin toisesta. Mitä aalloille tapahtuu pisteessä P?",
       "choices": [
         {
           "text": "Aallot vahvistavat toisiaan, koska matkaero on suurempi kuin yksi aallonpituus.",
@@ -110,7 +110,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: hilan viivatiheys",
-      "intro": "Testaa ennuste 1. Aallonpituus on $650\\,\\text{nm}$ ja varjostimen etäisyys $1{,}00\\,\\text{m}$; muuta vain viivatiheyttä $N$. Kirjaa ainakin arvot $300$, $600$ ja $1000$. Seuraa kulmaa $\\theta_1$ ja etäisyyttä $x_1$.",
+      "intro": "Testaa ennuste 1. Aallonpituus on $650\\,\\text{nm}$ ja varjostimen etäisyys $1{,}00\\,\\text{m}$; muuta vain viivatiheyttä $N$. Kirjaa mittaukset ainakin viivatiheyksillä $300$, $600$ ja $1000$. Seuraa kulmaa $\\theta_1$ ja etäisyyttä $x_1$.",
       "initial": {
         "raot": "hila",
         "N": 300,
@@ -170,7 +170,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: aallonpituus",
-      "intro": "Testaa ennuste 2. Hilassa on $600$ viivaa millimetrillä, ja varjostimen etäisyys on $1{,}00\\,\\text{m}$; muuta vain aallonpituutta $\\lambda$. Kirjaa ainakin sininen $450\\,\\text{nm}$, vihreä $532\\,\\text{nm}$ ja punainen $650\\,\\text{nm}$.",
+      "intro": "Testaa ennuste 2. Hilassa on $600$ viivaa millimetrillä, ja varjostimen etäisyys on $1{,}00\\,\\text{m}$; muuta vain aallonpituutta $\\lambda$. Kirjaa mittaukset ainakin sinisellä ($450\\,\\text{nm}$), vihreällä ($532\\,\\text{nm}$) ja punaisella ($650\\,\\text{nm}$) valolla.",
       "initial": {
         "raot": "hila",
         "N": 600,
@@ -226,7 +226,7 @@
             "feedback": "Tämä on kulman sini. Laske kulma käänteisellä sinillä: $\\theta_1 = \\sin^{-1} 0{,}3192$."
           }
         ],
-        "solution": "**Annettu:** viivatiheys $N = 600$ viivaa millimetrillä, aallonpituus $\\lambda = 532\\,\\text{nm}$, kertaluku $k = 1$\n\n**Kysytty:** ensimmäisen kertaluvun maksimin kulma $\\theta_1$ keskimaksimin suunnasta asteina\n\n**Periaate:** Valo tulee kohtisuoraan hilaan, joten maksimi on suunnassa, jossa vierekkäisten rakojen matkaero $d\\sin\\theta$ on kokonainen määrä aallonpituuksia. Ensimmäisessä kertaluvussa matkaero on yksi aallonpituus.\n\n**Kaava:** $d = \\dfrac{1\\,\\text{mm}}{N}$ ja $d\\sin\\theta_1 = k\\lambda$ (Teoria kutsuu tätä yhtälöä hilayhtälöksi), josta $\\theta_1 = \\sin^{-1}\\dfrac{k\\lambda}{d}$\n\n**Muunnokset:** $$\\begin{aligned} d &= 1 \\cdot 10^{-3}\\,\\text{m} : 600 \\\\ &= 1{,}667 \\cdot 10^{-6}\\,\\text{m} \\end{aligned}$$ ja $532\\,\\text{nm} = 532 \\cdot 10^{-9}\\,\\text{m}$.\n\n**Sijoitus:** $\\theta_1 = \\sin^{-1}\\dfrac{1 \\cdot 532 \\cdot 10^{-9}\\,\\text{m}}{1{,}667 \\cdot 10^{-6}\\,\\text{m}} = \\sin^{-1} 0{,}3192 = 18{,}61^\\circ$\n\n**Vastaus:** $18{,}6^\\circ$, kolme merkitsevää numeroa kuten aallonpituus $532\\,\\text{nm}$; sama kuin simulaation lukema $18{,}61^\\circ$.\n\n**Järkevyys:** Vihreän aallonpituus on sinisen $450\\,\\text{nm}$ ja punaisen $650\\,\\text{nm}$ välissä, ja niin on kulmakin: $15{,}66^\\circ < 18{,}61^\\circ < 22{,}95^\\circ$. Tarkistus: $$\\begin{aligned} &1{,}667\\,\\mu\\text{m} \\cdot \\sin 18{,}61^\\circ \\\\ &= 0{,}532\\,\\mu\\text{m} \\end{aligned}$$."
+        "solution": "**Annettu:** viivatiheys $N = 600$ viivaa millimetrillä, aallonpituus $\\lambda = 532\\,\\text{nm}$, kertaluku $k = 1$\n\n**Kysytty:** ensimmäisen kertaluvun maksimin kulma $\\theta_1$ keskimaksimin suunnasta asteina\n\n**Periaate:** Valo tulee kohtisuoraan hilaan, joten maksimi on suunnassa, jossa vierekkäisten rakojen matkaero $d\\sin\\theta$ on kokonainen määrä aallonpituuksia. Ensimmäisessä kertaluvussa matkaero on yksi aallonpituus.\n\n**Kaava:** $d = \\dfrac{1\\,\\text{mm}}{N}$ ja $d\\sin\\theta_1 = k\\lambda$ (teoriassa tätä yhtälöä sanotaan hilayhtälöksi), josta $\\theta_1 = \\sin^{-1}\\dfrac{k\\lambda}{d}$\n\n**Muunnokset:** $$\\begin{aligned} d &= 1 \\cdot 10^{-3}\\,\\text{m} : 600 \\\\ &= 1{,}667 \\cdot 10^{-6}\\,\\text{m} \\end{aligned}$$ ja $532\\,\\text{nm} = 532 \\cdot 10^{-9}\\,\\text{m}$.\n\n**Sijoitus:** $\\theta_1 = \\sin^{-1}\\dfrac{1 \\cdot 532 \\cdot 10^{-9}\\,\\text{m}}{1{,}667 \\cdot 10^{-6}\\,\\text{m}} = \\sin^{-1} 0{,}3192 = 18{,}61^\\circ$\n\n**Vastaus:** $18{,}6^\\circ$, kolme merkitsevää numeroa kuten aallonpituus $532\\,\\text{nm}$; sama kuin simulaation lukema $18{,}61^\\circ$.\n\n**Järkevyys:** Vihreän aallonpituus on sinisen $450\\,\\text{nm}$ ja punaisen $650\\,\\text{nm}$ välissä, ja niin on kulmakin: $15{,}66^\\circ < 18{,}61^\\circ < 22{,}95^\\circ$. Tarkistus: $$\\begin{aligned} &1{,}667\\,\\mu\\text{m} \\cdot \\sin 18{,}61^\\circ \\\\ &= 0{,}532\\,\\mu\\text{m} \\end{aligned}$$."
       }
     },
     {
@@ -234,7 +234,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Lisäkoe: varjostimen etäisyys",
-      "intro": "Hilassa on $300$ viivaa millimetrillä, ja aallonpituus on $650\\,\\text{nm}$; muuta vain varjostimen etäisyyttä $L$. Kirjaa ainakin arvot $0{,}50\\,\\text{m}$, $1{,}00\\,\\text{m}$ ja $2{,}00\\,\\text{m}$. Muuttuuko kulma $\\theta_1$, ja miten etäisyys $x_1$ muuttuu?",
+      "intro": "Hilassa on $300$ viivaa millimetrillä, ja aallonpituus on $650\\,\\text{nm}$; muuta vain varjostimen etäisyyttä $L$. Kirjaa mittaukset ainakin etäisyyksillä $0{,}50\\,\\text{m}$, $1{,}00\\,\\text{m}$ ja $2{,}00\\,\\text{m}$. Muuttuuko kulma $\\theta_1$, ja miten etäisyys $x_1$ muuttuu?",
       "initial": {
         "raot": "hila",
         "N": 300,
@@ -321,7 +321,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi teoriaan ja kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi läpinäkyvän kalvon läpi kulkenut laserin säde piirsi seinälle rivin pisteitä, ja mikä määräsi pisteiden välit?",
+      "prompt": "Vertaa ennusteitasi teoriaan ja kokeissa saamiisi mallin arvoihin. Palaa sitten alun kysymykseen: miksi läpinäkyvän kalvon läpi kulkenut laserin säde piirsi seinälle rivin pisteitä, ja mikä määräsi pisteiden välit?",
       "predictions": [
         "ennuste-tiheys",
         "ennuste-vari"
@@ -361,7 +361,7 @@
           },
           {
             "value": 932.14,
-            "feedback": "Käytit maksimien välin $101{,}2\\,\\text{cm}$ etäisyytenä $x_2$. Etäisyys mitataan keskimaksimista, joten $x_2$ on puolet välistä."
+            "feedback": "Käytit maksimien väliä $101{,}2\\,\\text{cm}$ etäisyytenä $x_2$. Etäisyys mitataan keskimaksimista, joten $x_2$ on puolet välistä."
           },
           {
             "value": 562.22,
@@ -482,9 +482,9 @@
       "prompt": "Selitä, miksi valkoisessa valossa CD-levyn pinnalla näkyy sateenkaaren värejä ja miksi värit vaihtuvat, kun levyä kallistetaan.",
       "model": "CD-levyn tietoraita kiertää pinnalla tasavälisenä spiraalina, ja vierekkäisten kierrosten etäisyys on $1{,}6\\,\\mu\\text{m}$. Levy toimii heijastushilana: tasavälisistä raidoista heijastuneet aallot interferoivat, ja aalto vahvistuu suunnassa, jossa vierekkäisistä raidoista heijastuneiden aaltojen matkaero on kokonainen määrä aallonpituuksia. Valkoisessa valossa on kaikkia näkyvän valon aallonpituuksia, ja kukin vahvistuu omassa suunnassaan: pidempi aallonpituus eli punainen suuremmassa kulmassa kuin sininen. Siksi silmään tulee eri kohdista ja eri kulmista eri värejä. Kun levyä kallistetaan, silmän suunta levyyn nähden muuttuu, ja silmään osuu toisen aallonpituuden maksimi.",
       "criteria": [
-        "Kerron, että CD-levyn tasaväliset raidat toimivat heijastushilana.",
-        "Selitän, että raidoista heijastuneet aallot interferoivat ja vahvistuvat, kun matkaero on kokonainen määrä aallonpituuksia.",
-        "Selitän, että eri aallonpituudet vahvistuvat eri suunnissa, joten katselukulma määrää näkyvän värin."
+        "Kerroin, että CD-levyn tasaväliset raidat toimivat heijastushilana.",
+        "Selitin, että raidoista heijastuneet aallot interferoivat ja vahvistuvat, kun matkaero on kokonainen määrä aallonpituuksia.",
+        "Selitin, että eri aallonpituudet vahvistuvat eri suunnissa, joten katselukulma määrää näkyvän värin."
       ],
       "optional": true
     },

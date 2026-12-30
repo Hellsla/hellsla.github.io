@@ -1,7 +1,7 @@
 ## fy7-1-L1-01
 **Annettu:** magneettikuvauslaitteen magneettivuon tiheys $B_1 = 3{,}0\,\text{T}$, Maan magneettikentän magneettivuon tiheys $B_2 = 50\,\mu\text{T}$
 **Kysytty:** kenttien suhde $k = B_1 : B_2$, paljas luku
-**Periaate:** Kysymys kuinka monta kertaa suurempi ratkaistaan jakamalla suurempi arvo pienemmällä. Suhteen voi laskea vain, kun kentät ovat samassa yksikössä, joten mikroteslat muunnetaan ensin tesloiksi.
+**Periaate:** Kenttien suhde saadaan jakamalla suurempi arvo pienemmällä. Suhteen voi laskea vain, kun kentät ovat samassa yksikössä, joten mikroteslat muunnetaan ensin tesloiksi.
 **Kaava:** $k = \dfrac{B_1}{B_2}$
 **Muunnokset:** $B_2 = 50\,\mu\text{T} = 50 \cdot 10^{-6}\,\text{T}$
 **Sijoitus:** $k = \dfrac{3{,}0\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} = 0{,}060 \cdot 10^{6} = 60\,000$
@@ -93,7 +93,7 @@
 **Periaate:** Teräs on ferromagneettinen. Sen atomidipolit muodostavat alkeisalueita, joiden suunnat vaihtelevat magnetoimattomassa kappaleessa. Ulkoinen kenttä järjestää alkeisalueet, ja teräksessä järjestys säilyy osittain myös kentän poistuttua. Riittävän korkeassa lämpötilassa atomien lämpöliike rikkoo atomidipolien järjestyksen.
 **Mallivastaus:** Aluksi liittimen alkeisalueet osoittavat eri suuntiin, ja niiden vaikutukset kumoavat toisensa. Kun magneetin napaa vedetään liitintä pitkin aina samaan suuntaan, magneetin kenttä kääntää alkeisalueita ja kasvattaa niitä, joiden suunta on kentän suuntainen. Teräksessä moni alkeisalue jää järjestykseen, kun magneetti viedään pois, joten liittimestä tulee kestomagneetti, jolla on oma pohjoisnapa ja etelänapa.
 
-Se magnetoi nastat ja vetää niitä. Kun liitin kuumennetaan riittävän kuumaksi (raudan Curie-lämpötila on noin $770\,{}^\circ\text{C}$), atomien lämpöliike sekoittaa atomidipolien järjestyksen ja alkeisalueet katoavat. Jäähtyessä alkeisalueet syntyvät uudelleen mutta satunnaisiin suuntiin, joten liitin ei enää ole magneetti.
+Liitin magnetoi nastat ja vetää niitä. Kun liitin kuumennetaan riittävän kuumaksi (raudan Curie-lämpötila on noin $770\,{}^\circ\text{C}$), atomien lämpöliike sekoittaa atomidipolien järjestyksen ja alkeisalueet katoavat. Jäähtyessä alkeisalueet syntyvät uudelleen mutta satunnaisiin suuntiin, joten liitin ei enää ole magneetti.
 
 ## fy7-1-L3-03
 **Annettu:** Helsinki $B_1 = 53\,\mu\text{T}$ ja $I_1 = 74^\circ$, Longyearbyen $B_2 = 55\,\mu\text{T}$ ja $I_2 = 82{,}5^\circ$ vaakatason alapuolelle
@@ -109,16 +109,16 @@ Se magnetoi nastat ja vetää niitä. Kun liitin kuumennetaan riittävän kuumak
 ## fy7-1-L1-06
 **Kysytty:** miksi magneetti vetää rautanaulaa mutta ei alumiinitölkkiä eikä kuparikolikkoa
 **Periaate:** Magneetti vetää puoleensa vain ferromagneettisia aineita. Ferromagneettisessa aineessa, kuten raudassa, atomien magneettiset dipolit muodostavat alkeisalueita, jotka järjestyvät magneetin kentässä, ja aine magnetoituu. Sähkönjohtavuus, massa tai tiheys ei ratkaise asiaa.
-**Mallivastaus:** Rauta on ferromagneettista: sen alkeisalueet järjestyvät magneetin kentässä samansuuntaisiksi, joten naula magnetoituu ja magneetti vetää sitä. Alumiini ja kupari eivät ole ferromagneettisia, niissä ei ole alkeisalueita, jotka magneetin kenttä voisi järjestää, joten magneetti ei vedä niitä.
+**Mallivastaus:** Rauta on ferromagneettista: sen alkeisalueet järjestyvät magneetin kentässä samansuuntaisiksi, joten naula magnetoituu ja magneetti vetää sitä. Alumiini ja kupari eivät ole ferromagneettisia: niissä ei ole alkeisalueita, jotka magneetin kenttä voisi järjestää, joten magneetti ei vedä niitä.
 
 Väite, että magneetti vetäisi kaikkia metalleja, on virhekäsitys. Oikea vaihtoehto on se, joka nimeää syyksi ferromagneettisuuden ja alkeisalueiden järjestymisen; sähkönjohtavuus, tiheys ja dipolien puuttuminen eivät selitä eroa.
 
 ## fy7-1-L1-07
 **Kysytty:** mitä kompassin neulan pohjoispään suunta kertoo Maan magneettisista navoista
 **Periaate:** Neulan pohjoispää on magneetin pohjoisnapa. Samannimiset navat hylkivät ja erinimiset vetävät toisiaan, joten neulan pohjoispäätä vetää puoleensa sauvamagneettimallin etelänapa.
-**Mallivastaus:** Neulan pohjoispää kääntyy kohti maantieteellistä pohjoista, joten sen vetää puoleensa siellä oleva napa. Koska neulan pohjoispää on pohjoisnapa ja erinimiset navat vetävät toisiaan, sauvamagneettimallissa maantieteellisen pohjoisnavan lähellä on etelänapa. Geomagnetismissa ja navigoinnissa tätä napaa kutsutaan kuitenkin magneettiseksi pohjoisnavaksi, koska nimitys perustuu sijaintiin.
+**Mallivastaus:** Neulan pohjoispää kääntyy kohti maantieteellistä pohjoista, joten sitä vetää puoleensa siellä oleva napa. Koska neulan pohjoispää on pohjoisnapa ja erinimiset navat vetävät toisiaan, sauvamagneettimallissa maantieteellisen pohjoisnavan lähellä on etelänapa. Geomagnetismissa ja navigoinnissa tätä napaa kutsutaan kuitenkin magneettiseksi pohjoisnavaksi, koska nimitys perustuu sijaintiin.
 
-Neula on magneetti ja sen kääntää Maan magneettikenttä, ei Maan pyöriminen, painovoima tai kitka. Oikea vaihtoehto on se, joka päättelee navan nimen erinimisten napojen vetovoimasta; samannimisen navan hakeutuminen, pyörimisakseli ja napojen puuttuminen eivät kuulu Maan kentän selitykseen.
+Neula on magneetti ja sen kääntää Maan magneettikenttä, ei Maan pyöriminen, painovoima tai kitka. Oikea vaihtoehto on se, jossa navan nimi päätellään erinimisten napojen vetovoimasta; samannimisen navan luo hakeutuminen, pyörimisakseli ja napojen puuttuminen eivät kuulu Maan kentän selitykseen.
 
 ## fy7-1-L1-08
 **Annettu:** Maan kentän magneettivuon tiheys $B = 53\,\mu\text{T}$, inklinaatio $I = 76^\circ$ vaakatason alapuolelle
@@ -137,8 +137,8 @@ Neula on magneetti ja sen kääntää Maan magneettikenttä, ei Maan pyöriminen
 **Kaava:** $$\begin{aligned} \tan\theta &= \frac{B_\text{m}}{B_\text{h}} \\ B_\text{m} &= B_\text{h}\tan\theta \end{aligned}$$
 **Muunnokset:** Ei tarvita: tulos saadaan mikrotesloina kuten $B_\text{h}$.
 **Sijoitus:** a) $B_\text{m}(12\,\text{cm}) = 14\,\mu\text{T} \cdot \tan 46^\circ = 14\,\mu\text{T} \cdot 1{,}036 = 14{,}5\,\mu\text{T}$. b) $B_\text{m}(8{,}0\,\text{cm}) = 14\,\mu\text{T} \cdot \tan 73^\circ = 14\,\mu\text{T} \cdot 3{,}271 = 45{,}8\,\mu\text{T}$ ja $B_\text{m}(16\,\text{cm}) = 14\,\mu\text{T} \cdot \tan 24^\circ = 14\,\mu\text{T} \cdot 0{,}4452 = 6{,}23\,\mu\text{T}$, joten suhde on $\dfrac{45{,}79\,\mu\text{T}}{6{,}233\,\mu\text{T}} = 7{,}346 \approx 7{,}3$
-**Vastaus:** a) $14{,}5\,\mu\text{T}$ eli kahdella merkitsevällä numerolla $15\,\mu\text{T}$, koska kulma $46^\circ$ tunnetaan kahden numeron tarkkuudella. b) Kenttä ei ole kääntäen verrannollinen etäisyyteen. Kun etäisyys kaksinkertaistuu $8{,}0\,\text{cm}$:stä $16\,\text{cm}$:iin, kenttä pienenee noin $7{,}3$-kertaisesti eikä vain puoleen. Kenttä heikkenee etäisyyden kasvaessa paljon nopeammin kuin $1/r$.
-**Järkevyys:** Kenttä $14{,}5\,\mu\text{T}$ on Maan kentän $14\,\mu\text{T}$ kokoinen, ja juuri silloin neula on kääntynyt noin $45^\circ$, kuten taulukossa $12\,\text{cm}$:n kohdalla. Kenttä pienenee etäisyyden kasvaessa: $45{,}8\,\mu\text{T}$, $14{,}5\,\mu\text{T}$ ja $6{,}23\,\mu\text{T}$ etäisyyksillä $8{,}0$, $12$ ja $16\,\text{cm}$, kuten magneetin kentän pitääkin. Suhde $7{,}3$ on lähellä arvoa $2^3 = 8$, kuten kentän, joka pienenee kuin $1/r^3$.
+**Vastaus:** a) $14{,}5\,\mu\text{T}$ eli kahdella merkitsevällä numerolla $15\,\mu\text{T}$, koska kulma $46^\circ$ tunnetaan kahden numeron tarkkuudella. b) Kenttä ei ole kääntäen verrannollinen etäisyyteen. Kun etäisyys kaksinkertaistuu $8{,}0\,\text{cm}$:stä $16\,\text{cm}$:iin, kenttä pienenee noin seitsemäsosaan (suhde noin $7{,}3$) eikä vain puoleen. Kenttä heikkenee etäisyyden kasvaessa paljon nopeammin kuin $1/r$.
+**Järkevyys:** Kenttä $14{,}5\,\mu\text{T}$ on Maan kentän $14\,\mu\text{T}$ kokoinen, ja juuri silloin neula on kääntynyt noin $45^\circ$, kuten taulukossa $12\,\text{cm}$:n kohdalla. Kenttä pienenee etäisyyden kasvaessa: $45{,}8\,\mu\text{T}$, $14{,}5\,\mu\text{T}$ ja $6{,}23\,\mu\text{T}$ etäisyyksillä $8{,}0$, $12$ ja $16\,\text{cm}$, kuten magneetin kentän pitääkin. Suhde $7{,}3$ on lähellä arvoa $2^3 = 8$, kuten kuuluukin, koska kenttä on kääntäen verrannollinen etäisyyden kuutioon.
 
 ## fy7-1-L2-06
 **Annettu:** magnetometrin komponentit $(B_x;\ B_y;\ B_z)$: ikkuna $(11;\ -5{,}0;\ -47)\,\mu\text{T}$, sohva $(12;\ -4{,}0;\ -49)\,\mu\text{T}$ ja työpöytä $(31;\ 28;\ -62)\,\mu\text{T}$; komponentit ovat kohtisuorassa toisiaan vastaan, Maan kenttä huoneessa noin $50\,\mu\text{T}$
@@ -148,7 +148,7 @@ Neula on magneetti ja sen kääntää Maan magneettikenttä, ei Maan pyöriminen
 **Muunnokset:** Ei tarvita: kaikki komponentit ovat mikrotesloina.
 **Sijoitus:** Ikkuna: $B = \sqrt{11^2 + (-5{,}0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48{,}5\,\mu\text{T}$. Sohva: $B = \sqrt{12^2 + (-4{,}0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50{,}6\,\mu\text{T}$. Työpöytä: $B = \sqrt{31^2 + 28^2 + (-62)^2}\,\mu\text{T} = \sqrt{5589}\,\mu\text{T} = 74{,}8\,\mu\text{T}$
 **Vastaus:** a) Työpöydän vieressä kokonaiskenttä on $75\,\mu\text{T}$, kaksi merkitsevää numeroa kuten komponenteissa; ikkunan luona se on $49\,\mu\text{T}$ ja sohvalla $51\,\mu\text{T}$. b) Rautaa tai terästä on todennäköisesti työpöydän lähellä, koska siellä kenttä on noin $25\,\mu\text{T}$ suurempi kuin Maan kenttä $50\,\mu\text{T}$ ja kaikki komponentit poikkeavat ikkunan ja sohvan arvoista. Ikkunan ja sohvan kentät ovat lähellä Maan kenttää.
-**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$, kuten rautaa vailla olevassa paikassa. Työpöydän $74{,}8\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$, kuten kokonaiskentän pitääkin olla.
+**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$, kuten kuuluukin paikassa, jonka lähellä ei ole rautaa. Työpöydän $74{,}8\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$, kuten kokonaiskentän pitääkin olla.
 
 ## fy7-1-L2-07
 **Annettu:** $B_\text{h} = 14\,\mu\text{T}$ pohjoiseen, $B_\text{m} = 30\,\mu\text{T}$ itään; opiskelijan tulos $\theta = 25^\circ$ laskulla $\tan\theta = B_\text{h} : B_\text{m}$
@@ -158,7 +158,7 @@ Neula on magneetti ja sen kääntää Maan magneettikenttä, ei Maan pyöriminen
 **Muunnokset:** Ei tarvita: molemmat kentät ovat mikrotesloina, ja yksikkö supistuu.
 **Sijoitus:** $\theta = \tan^{-1}\dfrac{30\,\mu\text{T}}{14\,\mu\text{T}} = \tan^{-1} 2{,}143 = 65{,}0^\circ$
 **Vastaus:** a) Opiskelija vaihtoi suhteen kateetit: hän jakoi Maan kentän magneetin kentällä, vaikka vastainen kateetti $B_\text{m}$ kuuluu osoittajaan. Tulos $25^\circ$ on epäuskottava, koska magneetin kenttä on Maan kenttää suurempi, jolloin neulan pitää kääntyä yli $45^\circ$. b) Oikea kulma on $65^\circ$ pohjoisesta itään, kaksi merkitsevää numeroa kuten kentissä.
-**Järkevyys:** Magneetin kenttä on yli kaksinkertainen Maan kenttään verrattuna, joten kulman pitää olla yli $45^\circ$ mutta alle $90^\circ$, ja $65^\circ$ on. Tarkistus toiseen suuntaan: $14\,\mu\text{T} \cdot \tan 65{,}0^\circ = 30\,\mu\text{T}$.
+**Järkevyys:** Magneetin kenttä on yli kaksinkertainen Maan kenttään verrattuna, joten kulman pitää olla yli $45^\circ$ mutta alle $90^\circ$, kuten $65^\circ$ onkin. Tarkistus toiseen suuntaan: $14\,\mu\text{T} \cdot \tan 65{,}0^\circ = 30\,\mu\text{T}$.
 
 ## fy7-1-L3-04
 **Annettu:** taulukon paikkakunnat $(B;\ I)$: Helsinki $(53\,\mu\text{T};\ 74^\circ)$, Oulu $(53\,\mu\text{T};\ 76^\circ)$ ja Utsjoki $(52\,\mu\text{T};\ 78^\circ)$; magneetin kenttä kompassin kohdalla $B_\text{m} = 20\,\mu\text{T}$ itään
@@ -168,18 +168,18 @@ Neula on magneetti ja sen kääntää Maan magneettikenttä, ei Maan pyöriminen
 **Muunnokset:** Ei tarvita: kaikki kentät ovat mikrotesloina.
 **Sijoitus:** Helsinki: $B_\text{h} = 53\,\mu\text{T} \cdot \cos 74^\circ = 14{,}6\,\mu\text{T}$ ja $\theta = \tan^{-1}\dfrac{20\,\mu\text{T}}{14{,}6\,\mu\text{T}} = 53{,}9^\circ$. Oulu: $B_\text{h} = 53\,\mu\text{T} \cdot \cos 76^\circ = 12{,}8\,\mu\text{T}$ ja $\theta = \tan^{-1}\dfrac{20\,\mu\text{T}}{12{,}8\,\mu\text{T}} = 57{,}3^\circ$. Utsjoki: $B_\text{h} = 52\,\mu\text{T} \cdot \cos 78^\circ = 10{,}8\,\mu\text{T}$ ja $\theta = \tan^{-1}\dfrac{20\,\mu\text{T}}{10{,}8\,\mu\text{T}} = 61{,}6^\circ$
 **Vastaus:** a) Vaakakomponentit ovat Helsingissä $15\,\mu\text{T}$, Oulussa $13\,\mu\text{T}$ ja Utsjoella $11\,\mu\text{T}$. b) Utsjoella neula kääntyy $62^\circ$ pohjoisesta itään; Helsingissä kulma on $54^\circ$ ja Oulussa $57^\circ$. c) Koko kenttä on kaikkialla noin $52\text{–}53\,\mu\text{T}$, mutta mitä pohjoisempana ollaan, sitä jyrkemmin kenttä osoittaa maahan ja sitä pienempi osa siitä on vaakasuoraa. Neulaa ohjaa vain vaakakomponentti, joten sama magneetti saa sen kääntymään pohjoisessa enemmän. Kompassi on siis pohjoisessa herkempi häiriöille, koska neulaa ohjaava kenttä on heikompi.
-**Järkevyys:** Vaakakomponentti pienenee pohjoiseen mentäessä, joten $\tan\theta = 20 : B_\text{h}$ kasvaa. Pystykomponentti on joka paikassa lähes sama, $53\,\mu\text{T} \cdot \sin 74^\circ \approx 51\,\mu\text{T}$ ja $52\,\mu\text{T} \cdot \sin 78^\circ \approx 51\,\mu\text{T}$, joten koko kenttä ei muutu mutta sen jakautuminen muuttuu. Utsjoen $B_\text{h} = 10{,}8\,\mu\text{T}$ on pienempi kuin magneetin $20\,\mu\text{T}$, joten kulman pitää olla yli $45^\circ$, kuten tuloksena.
+**Järkevyys:** Vaakakomponentti pienenee pohjoiseen mentäessä, joten $\tan\theta = 20 : B_\text{h}$ kasvaa. Pystykomponentti on joka paikassa lähes sama, $53\,\mu\text{T} \cdot \sin 74^\circ \approx 51\,\mu\text{T}$ ja $52\,\mu\text{T} \cdot \sin 78^\circ \approx 51\,\mu\text{T}$, joten koko kenttä ei muutu mutta sen jakautuminen muuttuu. Utsjoen $B_\text{h} = 10{,}8\,\mu\text{T}$ on pienempi kuin magneetin $20\,\mu\text{T}$, joten kulman pitää olla yli $45^\circ$, kuten se onkin.
 
 ## fy7-1-L3-05
 **Annettu:** $B_\text{h} = 14\,\mu\text{T}$ pohjoiseen; taulukon mittauspisteet $(r;\ \theta)$: $(12{,}0\,\text{cm};\ 69^\circ)$, $(14{,}0\,\text{cm};\ 56^\circ)$, $(16{,}0\,\text{cm};\ 47^\circ)$, $(20{,}0\,\text{cm};\ 27^\circ)$, $(24{,}0\,\text{cm};\ 18^\circ)$ ja $(30{,}0\,\text{cm};\ 8^\circ)$; magneetin kenttä akselilla on sama etäisyydellä $r$ kummallakin puolella
-**Kysytty:** kentät $B_\text{m}$ ja tulon $B_\text{m} r^3$ vakioisuus, etäisyys $r_0$, jolla vaakasuora kokonaiskenttä on nolla, sekä neulan suunta ennen ja jälkeen sen
+**Kysytty:** kentät $B_\text{m}$ ja tulon $B_\text{m} r^3$ vakioisuus, etäisyys $r_0$, jolla vaakasuora kokonaiskenttä on nolla, sekä neulan suunta sitä lyhyemmillä ja pidemmillä etäisyyksillä
 **Periaate:** Kokeessa magneetin kenttä itään on kohtisuorassa Maan kentän vaakakomponenttia vastaan, joten $\tan\theta = B_\text{m} : B_\text{h}$ ja $B_\text{m} = B_\text{h}\tan\theta$. Jos tulo $B_\text{m} r^3$ on likimain vakio $k$, kenttä noudattaa mallia $B_\text{m} = k : r^3$. Kun magneetti käännetään pohjois–etelä-suuntaiseksi ja sen pohjoisnapa on kompassia kohti, kenttä osoittaa navasta poispäin eli etelään, vastakkaiseen suuntaan kuin Maan kenttä. Pohjoiskomponentti on $B_\text{h} - B_\text{m}$, ja se on nolla, kun $B_\text{m} = B_\text{h}$.
 **Kaava:** $$\begin{aligned} \tan\theta &= \frac{B_\text{m}}{B_\text{h}} \\ B_\text{m} &= B_\text{h}\tan\theta \\ k &= B_\text{m} r^3 \\ B_\text{m}(r_0) &= B_\text{h} \\ \frac{k}{r_0^3} &= B_\text{h} \\ r_0 &= \sqrt[3]{\frac{k}{B_\text{h}}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kentät ovat mikrotesloina ja etäisyydet senttimetreinä, joten $k$ saadaan yksikössä $\mu\text{T}\cdot\text{cm}^3$ ja $r_0$ senttimetreinä.
 **Sijoitus:** Kentät: $B_\text{m} = 36{,}5$; $20{,}8$; $15{,}0$; $7{,}13$; $4{,}55$ ja $1{,}97\,\mu\text{T}$ etäisyyksillä $12$; $14$; $16$; $20$; $24$ ja $30\,\text{cm}$.
 
 Tulot $B_\text{m} r^3$ ovat $63{,}0$; $57{,}0$; $61{,}5$; $57{,}1$; $62{,}9$ ja $53{,}1$ yksikössä $10^3\,\mu\text{T}\cdot\text{cm}^3$. Näiden summa on $354{,}5 \cdot 10^3\,\mu\text{T}\cdot\text{cm}^3$. Kulmat on luettu asteen tarkkuudella, joten tulot vaihtelevat, ja keskiarvo tasoittaa lukemisvirheen: $k = 59{,}1 \cdot 10^3\,\mu\text{T}\cdot\text{cm}^3$. Tällöin $r_0 = \sqrt[3]{\dfrac{59\,100\,\mu\text{T}\cdot\text{cm}^3}{14\,\mu\text{T}}} = \sqrt[3]{4221\,\text{cm}^3} = 16{,}2\,\text{cm}$
-**Vastaus:** a) Tulo $B_\text{m} r^3$ on kaikissa pisteissä noin $5{,}3\ldots6{,}3 \cdot 10^4\,\mu\text{T}\cdot\text{cm}^3$, vaikka kenttä pienenee arvosta $36{,}5\,\mu\text{T}$ arvoon $1{,}97\,\mu\text{T}$, joten kenttä on likimain kääntäen verrannollinen etäisyyden kuutioon. b) $r_0 \approx 16\,\text{cm}$ (tarkemmin $16{,}2\,\text{cm}$), kaksi merkitsevää numeroa kuten kulmat; arvo on likimääräinen, koska $k$ on keskiarvo hajonneista tuloista. c) Kun $r < r_0$, magneetin kenttä (etelään) on suurempi kuin Maan kenttä (pohjoiseen), joten pohjoiskomponentti on negatiivinen ja neulan pohjoispää osoittaa etelään. Kun $r > r_0$, Maan kenttä on suurempi ja neulan pohjoispää osoittaa pohjoiseen. Etäisyydellä $r_0$ vaakasuora kokonaiskenttä on nolla, joten neula ei asetu mihinkään suuntaan.
+**Vastaus:** a) Tulo $B_\text{m} r^3$ on kaikissa pisteissä noin $5{,}3\ldots6{,}3 \cdot 10^4\,\mu\text{T}\cdot\text{cm}^3$, vaikka kenttä pienenee arvosta $36{,}5\,\mu\text{T}$ arvoon $1{,}97\,\mu\text{T}$, joten kenttä on likimain kääntäen verrannollinen etäisyyden kuutioon. b) $r_0 \approx 16\,\text{cm}$ (tarkemmin $16{,}2\,\text{cm}$), kaksi merkitsevää numeroa kuten kulmat; arvo on likimääräinen, koska $k$ on keskiarvo hieman vaihtelevista tuloista. c) Kun $r < r_0$, magneetin kenttä (etelään) on suurempi kuin Maan kenttä (pohjoiseen), joten pohjoiskomponentti on negatiivinen ja neulan pohjoispää osoittaa etelään. Kun $r > r_0$, Maan kenttä on suurempi ja neulan pohjoispää osoittaa pohjoiseen. Etäisyydellä $r_0$ vaakasuora kokonaiskenttä on nolla, joten neula ei asetu mihinkään suuntaan.
 **Järkevyys:** Taulukossa etäisyydellä $16\,\text{cm}$ kenttä on $15{,}0\,\mu\text{T}$ eli hieman Maan kenttää $14\,\mu\text{T}$ suurempi ja etäisyydellä $20\,\text{cm}$ vain $7{,}13\,\mu\text{T}$, joten nollakohdan pitää olla hieman yli $16\,\text{cm}$:n, kuten $16{,}2\,\text{cm}$. Tarkistus: $\dfrac{59\,100\,\mu\text{T}\cdot\text{cm}^3}{(16{,}2\,\text{cm})^3} = 13{,}9\,\mu\text{T}$.
 
 ## fy7-1-L1-09
@@ -206,7 +206,7 @@ Tulot $B_\text{m} r^3$ ovat $63{,}0$; $57{,}0$; $61{,}5$; $57{,}1$; $62{,}9$ ja 
 **Muunnokset:** Ei tarvita: molemmat kentät ovat mikrotesloina, ja yksikkö supistuu kulman laskussa.
 **Sijoitus:** $B = \sqrt{(15\,\mu\text{T})^2 + (20\,\mu\text{T})^2} = \sqrt{625}\,\mu\text{T} = 25\,\mu\text{T}$ ja $\theta = \tan^{-1}\dfrac{20\,\mu\text{T}}{15\,\mu\text{T}} = \tan^{-1} 1{,}333 = 53{,}13^\circ$
 **Vastaus:** Kokonaiskenttä on $25\,\mu\text{T}$ ja neula kääntyy $53^\circ$ pohjoisesta itään, kaksi merkitsevää numeroa kuten kuvasta luetuissa kentissä.
-**Järkevyys:** Magneetin kenttä on suurempi kuin Maan kenttä, joten kulman pitää olla yli $45^\circ$ mutta alle $90^\circ$. Kenttien suhde $15 : 20 : 25$ on suorakulmainen kolmio $3 : 4 : 5$, jonka kulma on noin $53^\circ$. Tarkistus: $$
+**Järkevyys:** Magneetin kenttä on suurempi kuin Maan kenttä, joten kulman pitää olla yli $45^\circ$ mutta alle $90^\circ$. Suhde $15 : 20 : 25$ on sama kuin suorakulmaisen kolmion sivujen suhde $3 : 4 : 5$, ja tämän kolmion vastaava kulma on noin $53^\circ$. Tarkistus: $$
 \begin{aligned}
 &15\,\mu\text{T} \cdot \tan 53{,}13^\circ \\
 &= 20\,\mu\text{T}

@@ -186,7 +186,7 @@ Jos kerroin $\cos\theta$ otettaisiin ilman neliötä, tilanteen A intensiteetiks
 **Kaava:** $$\begin{aligned} I &= I_0 \cos^2\theta \\ \cos^2\theta &= \frac{I}{I_0} \\ \theta &= \cos^{-1}\sqrt{\frac{I}{I_0}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: osuus $40\,\% = 0{,}40$ on suhdeluku ja kulma saadaan asteina.
 **Sijoitus:** $\theta = \cos^{-1}\sqrt{0{,}40} = \cos^{-1} 0{,}6325 = 50{,}77^\circ$
-**Vastaus:** $51^\circ$, kaksi merkitsevää numeroa kuten mittausarvoissa ja osuudessa $40\,\%$. Malusin lain tarkistus antaa $50{,}8^\circ$.
+**Vastaus:** $51^\circ$, kaksi merkitsevää numeroa kuten mittausarvoissa ja osuudessa $40\,\%$. Tarkistus Malusin lailla antaa $50{,}8^\circ$.
 **Järkevyys:** Kulmalla $45^\circ$ osuus on $0{,}50$ ja kulmalla $60^\circ$ se on $0{,}25$, joten osuus $0{,}40$ kuuluu näiden välille, lähemmäs $45^\circ$:ta. Tulos $51^\circ$ on näiden välissä. Tarkistus: $\cos^2 50{,}8^\circ = 0{,}40$.
 
 ## fy7-15-L2-07
@@ -200,7 +200,7 @@ Jos kerroin $\cos\theta$ otettaisiin ilman neliötä, tilanteen A intensiteetiks
 **Järkevyys:** Kun $n_2 > n_1$, on $\tan\alpha_\text{B} > 1$, joten Brewsterin kulman pitää olla yli $45^\circ$. Opiskelijan $36{,}3^\circ$ on alle $45^\circ$, joten se ei voi olla ilmasta tiheämpään aineeseen tulevan valon Brewsterin kulma.
 
 Opiskelijan kulma on $90^\circ - 53{,}67^\circ = 36{,}33^\circ$ eli taitekulma etanolissa: Brewsterin kulmassa heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan. Sama kulma on myös Brewsterin kulma valolle, joka tulee etanolin sisältä ilmaan, koska silloin $\tan\alpha_\text{B} = 1{,}00 : 1{,}36$.
-**Mallivastaus:** Virhe oli taitekertoimien järjestys Brewsterin laissa. Opiskelijan laskema kulma $36{,}3^\circ$ ei ole tulokulma vaan taitekulma etanolissa, kun tulokulma on oikea Brewsterin kulma $53{,}7^\circ$. Se olisi Brewsterin kulma vasta valolle, joka tulee etanolin sisältä ilmaan.
+**Mallivastaus:** Virhe oli taitekertoimien järjestys Brewsterin laissa. Opiskelijan laskema kulma $36{,}3^\circ$ ei ole tulokulma vaan taitekulma etanolissa, kun tulokulma on oikea Brewsterin kulma $53{,}7^\circ$. Se olisi Brewsterin kulma vain valolle, joka tulee etanolin sisältä ilmaan.
 
 ## fy7-15-L3-04
 **Annettu:** polarisoimattoman valon intensiteetti $I_0 = 960\,\text{W/m}^2$, kolme ihanteellista polarisaattoria, joista ensimmäisen ja viimeisen läpäisysuunnat ovat kohtisuorassa, keskimmäinen kulmassa $\theta$ ensimmäiseen nähden; taulukon mittauspisteet $(\theta;\ I_3)$
@@ -214,8 +214,8 @@ Opiskelijan kulma on $90^\circ - 53{,}67^\circ = 36{,}33^\circ$ eli taitekulma e
 
 <svg data-fig="fy7-15/polarisaattorit-ratkaisu"></svg>
 
-**Järkevyys:** Taulukon suurin lukema $114\,\text{W/m}^2$ on lähellä laskettua $120\,\text{W/m}^2$, ja kulmalla $15^\circ$ laskettu $30\,\text{W/m}^2$ vastaa taulukon lukemaa $32\,\text{W/m}^2$. Lukemat poikkeavat lasketuista muutaman $\text{W/m}^2$ molempiin suuntiin (kulmalla $60^\circ$ lukema $93\,\text{W/m}^2$ on yli lasketun $90\,\text{W/m}^2$), mikä on mittausepävarmuutta. Osuus $12{,}5\,\%$ on alle ensimmäisen polarisaattorin päästämän $50\,\%$, kuten pitää.
-**Mallivastaus (kohta c):** Ensimmäisen jälkeen valo on polarisoitunutta kohtisuoraan viimeisen läpäisysuuntaan nähden, joten viimeinen sulkisi sen. Keskimmäinen päästää läpi vain oman läpäisysuuntansa suuntaisen komponentin, joten sen jälkeen valo on polarisoitunutta sen suuntaan. Silloin valolla on komponentti myös viimeisen läpäisysuunnassa, ja osa pääsee läpi. Polarisaattori ei vain vaimenna valoa: läpi tulleen valon polarisaatiosuunta on aina polarisaattorin läpäisysuunta, ja osa valosta absorboituu.
+**Järkevyys:** Taulukon suurin lukema $114\,\text{W/m}^2$ on lähellä laskettua $120\,\text{W/m}^2$, ja kulmalla $15^\circ$ laskettu $30\,\text{W/m}^2$ vastaa taulukon lukemaa $32\,\text{W/m}^2$. Lukemat poikkeavat lasketuista muutaman $\text{W/m}^2$ molempiin suuntiin (kulmalla $60^\circ$ lukema $93\,\text{W/m}^2$ on yli lasketun $90\,\text{W/m}^2$), mikä on mittausepävarmuutta. Osuus $12{,}5\,\%$ on pienempi kuin ensimmäisen polarisaattorin läpi päästämä $50\,\%$, kuten pitää.
+**Mallivastaus (kohta c):** Ensimmäisen jälkeen valo on polarisoitunutta kohtisuoraan viimeisen läpäisysuuntaan nähden, joten viimeinen ei päästäisi sitä läpi. Keskimmäinen päästää läpi vain oman läpäisysuuntansa suuntaisen komponentin, joten sen jälkeen valo on polarisoitunutta sen suuntaan. Silloin valolla on komponentti myös viimeisen läpäisysuunnassa, ja osa pääsee läpi. Polarisaattori ei vain vaimenna valoa: läpi tulleen valon polarisaatiosuunta on aina polarisaattorin läpäisysuunta, ja osa valosta absorboituu.
 
 ## fy7-15-L3-05
 **Annettu:** häikäisyn intensiteetti $I_0 = 40\,\text{W/m}^2$, veden taitekerroin $n_2 = 1{,}33$, ilman taitekerroin $n_1 = 1{,}00$, tulokulma on Brewsterin kulma, lasien läpäisysuunta on $\varphi = 25{,}0^\circ$ pystysuunnasta, tavallisen lasin läpäisykerroin $30\,\%$
@@ -228,10 +228,10 @@ Opiskelijan kulma on $90^\circ - 53{,}67^\circ = 36{,}33^\circ$ eli taitekulma e
 **Järkevyys:** Jos pää olisi suorassa, kulma olisi $90^\circ$ ja häikäisy sammuisi kokonaan, joten pienikin kallistus päästää vähän valoa läpi, ja $7{,}1\,\text{W/m}^2$ on alle viidesosa alkuperäisestä $40\,\text{W/m}^2$. Polaroitu lasi on parempi, kun $\cos^2\theta < 0{,}30$ eli $\theta > 56{,}8^\circ$, ja tässä $\theta = 65{,}0^\circ$ täyttää ehdon.
 **Mallivastaus:** Polaroidut lasit vähentävät häikäisyä enemmän, koska häikäisy on täysin vaakasuuntaan polarisoitunutta ja kalvo absorboi sen, kun läpäisysuunta on lähes pystysuora. Tavallinen lasi vaimentaa häikäisyä ja muuta valoa yhtä paljon.
 
-Kun kallistus on yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoimattoman valon intensiteetin polaroidut lasit puolittavat, kun taas tavallinen lasi päästää läpi $30\,\%$, joten muun valon osalta tavallinen lasi himmentää enemmän.
+Jos kallistus olisi yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoimattoman valon intensiteetin polaroidut lasit puolittavat, kun taas tavallinen lasi päästää läpi $30\,\%$, joten muun valon osalta tavallinen lasi himmentää enemmän.
 
 ## fy7-15-L1-10
-**Annettu:** polarisoituneen valon intensiteetti $I_0 = 400\,\text{W/m}^2$, kulma polarisaatiosuunnan ja läpäisysuunnan välillä $\theta = 35^\circ$; kuvaaja osuudesta $I : I_0$ kulman funktiona
+**Annettu:** polarisoituneen valon intensiteetti $I_0 = 400\,\text{W/m}^2$, polarisaatiosuunnan ja läpäisysuunnan välinen kulma $\theta = 35^\circ$; kuvaaja osuudesta $I : I_0$ kulman funktiona
 **Kysytty:** polarisaattorin läpi tuleva intensiteetti $I$ yksikössä $\text{W/m}^2$
 **Periaate:** Valo on jo polarisoitunutta, joten Malusin laki $I = I_0 \cos^2\theta$ pätee suoraan. Kuvaaja esittää osuuden $I : I_0 = \cos^2\theta$ kulman funktiona, joten osuus luetaan kuvaajalta kulman $35^\circ$ kohdalta ja kerrotaan tulevalla intensiteetillä.
 **Kuvaajan lukeminen:** Kulma $35^\circ$ on $30^\circ$:n ja $45^\circ$:n välissä. Pystyviiva sen kohdalta leikkaa käyrän kohdassa, jossa osuus on välillä $0{,}75$ ja $0{,}50$ ja lähempänä arvoa $0{,}75$, noin $0{,}67$. Hyvä lukema on $0{,}65\text{–}0{,}69$.
@@ -242,7 +242,7 @@ Kun kallistus on yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoimat
 **Järkevyys:** Kulmalla $30^\circ$ osuus on $0{,}75$ ja kulmalla $45^\circ$ se on $0{,}50$, joten tulos $268\,\text{W/m}^2$ on välillä $300\,\text{W/m}^2$ ja $200\,\text{W/m}^2$. Tarkistus laskemalla: $$\begin{aligned} &400\,\text{W/m}^2 \cdot \cos^2 35^\circ \\ &= 268{,}4\,\text{W/m}^2 \end{aligned}$$.
 
 ## fy7-15-L1-11
-**Annettu:** ilman taitekerroin $n_1 = 1{,}00$; kruunulasin taitekerroin haetaan MAFY-taulukon taulukosta *Taitekertoimia*: $n_2 = 1{,}520$
+**Annettu:** ilman taitekerroin $n_1 = 1{,}00$; kruunulasin taitekerroin haetaan MAFY-taulukosta *Taitekertoimia*: $n_2 = 1{,}520$
 **Kysytty:** Brewsterin kulma $\alpha_\text{B}$ asteina
 **Periaate:** Eristeen pinnasta heijastunut valo on täysin polarisoitunutta, kun tulokulma on Brewsterin kulma. Silloin heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan, ja taittumislaista seuraa Brewsterin laki. Valo tulee ilmasta lasiin, joten $n_1$ on ilman taitekerroin ja $n_2$ lasin taitekerroin.
 **Kaava:** $\tan\alpha_\text{B} = \dfrac{n_2}{n_1}$, josta $\alpha_\text{B} = \tan^{-1}\dfrac{n_2}{n_1}$
@@ -255,7 +255,7 @@ Kun kallistus on yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoimat
 **Annettu:** kuvan suora, joka kulkee likimain pisteiden $(0;\ 15\,\text{lx})$ ja $(1;\ 375\,\text{lx})$ kautta, kun vaaka-akselilla on $\cos^2\theta$; anturin lukema $E = 200\,\text{lx}$
 **Kysytty:** kalvon kulma $\theta$ asteina
 **Periaate:** Näytön valo on polarisoitunutta, joten Malusin lain mukaan sen osuus lukemasta on $E_0 \cos^2\theta$. Taustavalo lisää lukemaan vakion $E_\text{t}$, joten $E = E_0 \cos^2\theta + E_\text{t}$. Suoran vakiotermi on $E_\text{t}$ ja kulmakerroin $E_0$. Kulma saadaan ratkaisemalla $\cos^2\theta$ ja ottamalla kosinin käänteisfunktio.
-**Kuvaajan lukeminen:** Suora alkaa vaaka-akselin arvosta $\cos^2\theta = 0$ lukemasta $E_\text{t} = 15\,\text{lx}$ ja nousee arvoon $\cos^2\theta = 1$ lukemassa $375\,\text{lx}$, joten kulmakerroin on $E_0 = 375\,\text{lx} - 15\,\text{lx} = 360\,\text{lx}$. Lukemaa $200\,\text{lx}$ vastaa suoralla kohta, joka on hieman puolivälin ($\cos^2\theta = 0{,}5$) oikealla puolella, noin $\cos^2\theta = 0{,}51$. Luku luetaan suoralta, ei yksittäisistä mittauspisteistä.
+**Kuvaajan lukeminen:** Suora alkaa kohdasta, jossa $\cos^2\theta = 0$ ja lukema on $E_\text{t} = 15\,\text{lx}$, ja nousee kohtaan, jossa $\cos^2\theta = 1$ ja lukema on $375\,\text{lx}$, joten kulmakerroin on $E_0 = 375\,\text{lx} - 15\,\text{lx} = 360\,\text{lx}$. Lukemaa $200\,\text{lx}$ vastaa suoralla kohta, joka on hieman puolivälin ($\cos^2\theta = 0{,}5$) oikealla puolella, noin $\cos^2\theta = 0{,}51$. Luku luetaan suoralta, ei yksittäisistä mittauspisteistä.
 **Kaava:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki lukemat ovat luksiyksikössä, ja $\cos^2\theta$ on yksikötön luku.
 **Sijoitus:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0{,}514$ ja $\theta = \cos^{-1}\sqrt{0{,}514} = \cos^{-1} 0{,}717 = 44{,}2^\circ$
@@ -265,6 +265,6 @@ Kun kallistus on yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoimat
 ## fy7-15-L2-09
 **Kysytty:** miksi polarisaatiosuotimen asento vaikuttaa ikkunalasin heijastukseen mutta ei juuri ikkunan takana oleviin tavaroihin, ja miksi heijastus kirkastuu neljänneskierroksen jälkeen
 **Periaate:** Polarisaattori päästää läpi vain läpäisysuuntansa suuntaisen värähtelyn ja absorboi sitä vastaan kohtisuoran. Eristeen, kuten lasin, pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaisesti, koska pinnan suuntainen värähtely heijastuu voimakkaammin kuin muut. Tavaroista ikkunan läpi tuleva valo on polarisoimatonta: siinä on värähtelyä kaikissa suunnissa yhtä paljon.
-**Mallivastaus:** Heijastuksessa on enemmän lasin pinnan suuntaista värähtelyä kuin muita suuntia. Kun suotimen läpäisysuunta on kohtisuorassa tätä suuntaa vastaan, suodin absorboi suurimman osan heijastuneesta valosta, ja heijastus himmenee. Tavaroista tuleva valo on polarisoimatonta, joten suodin päästää siitä aina noin puolet läpi, asennosta riippumatta; siksi tavaroiden kirkkaus ei juuri muutu.
+**Mallivastaus:** Heijastuksessa on enemmän lasin pinnan suuntaista värähtelyä kuin muunsuuntaista. Kun suotimen läpäisysuunta on kohtisuorassa tätä suuntaa vastaan, suodin absorboi suurimman osan heijastuneesta valosta, ja heijastus himmenee. Tavaroista tuleva valo on polarisoimatonta, joten suodin päästää siitä aina noin puolet läpi, asennosta riippumatta; siksi tavaroiden kirkkaus ei juuri muutu.
 
 Neljänneskierroksen ($90^\circ$) jälkeen läpäisysuunta on heijastuksen värähtelysuunnan suuntainen, ja heijastus pääsee taas läpi. Heijastus ei yleensä katoa kokonaan, koska heijastunut valo on vain osittain polarisoitunutta.

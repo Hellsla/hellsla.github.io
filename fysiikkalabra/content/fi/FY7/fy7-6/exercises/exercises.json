@@ -64,7 +64,7 @@
       "choices": [
         {
           "text": "Vuo pienenee, joten induktiovirran kenttä vastustaa magneetin kenttää ja rengas hylkii magneettia.",
-          "feedback": "Lenzin laki ei vastusta kenttää vaan vuon muutosta. Kun vuo pienenee, induktiovirran kenttä pyrkii pitämään sen ennallaan, eli se on samansuuntainen kuin magneetin kenttä. Hylkivä rengas kuuluisi tilanteeseen, jossa magneetti lähestyy."
+          "feedback": "Induktiovirta ei vastusta kenttää vaan vuon muutosta. Kun vuo pienenee, induktiovirran kenttä pyrkii pitämään sen ennallaan, eli se on samansuuntainen kuin magneetin kenttä. Hylkivä rengas kuuluisi tilanteeseen, jossa magneetti lähestyy."
         },
         {
           "text": "Vuo kasvaa, joten induktiovirran kenttä pienentää vuota ja rengas hylkii magneettia.",
@@ -85,7 +85,7 @@
       "id": "fy7-6-L1-07",
       "level": 1,
       "core": true,
-      "text": "Neodyymimagneetti pudotetaan pystysuorassa ensin alumiiniputkessa ja sitten samanlaisessa muoviputkessa. Magneetti putoaa alumiiniputkessa selvästi hitaammin kuin muoviputkessa. Mikä selittää eron?",
+      "text": "Neodyymimagneetti pudotetaan ensin pystysuoraan alumiiniputkeen ja sitten samanlaiseen muoviputkeen. Magneetti putoaa alumiiniputkessa selvästi hitaammin kuin muoviputkessa. Mikä selittää eron?",
       "kind": [
         "concept"
       ],
@@ -233,7 +233,7 @@
     {
       "id": "fy7-6-L2-07",
       "level": 2,
-      "text": "Opiskelija tutkii käämiä, jossa on $300$ kierrosta. Hän työntää sauvamagneetin käämiin aina saman matkan mutta eri nopeuksilla, jolloin yhden kierroksen läpi kulkeva magneettivuo kasvaa nollasta aina samaan arvoon $\\Delta\\Phi$, mutta eri ajassa $\\Delta t$.\n\nJännitemittari näyttää työnnön aikana keskimääräisen induktiojännitteen $e$. Taulukossa ovat neljän työnnön tulokset (esimerkkiaineisto).\n\na) Laske jokaisesta työnnöstä tulo $e \\cdot \\Delta t$ ja tulojen keskiarvo.\n\nb) Määritä keskiarvon avulla magneettivuon muutos $\\Delta\\Phi$ milliwebereinä.\n\nc) Miten tulojen lähes sama arvo osoittaa, että induktiojännite on kääntäen verrannollinen aikaan $\\Delta t$?\n\nKohdan b) tulos tulee vastauslaatikkoon.",
+      "text": "Opiskelija tutkii käämiä, jossa on $300$ kierrosta. Hän työntää sauvamagneetin käämiin aina saman matkan mutta eri nopeuksilla, jolloin yhden kierroksen läpi kulkeva magneettivuo kasvaa nollasta aina samaan arvoon $\\Delta\\Phi$, mutta eri ajassa $\\Delta t$.\n\nJännitemittari näyttää työnnön aikana keskimääräisen induktiojännitteen $e$. Taulukossa ovat neljän työnnön tulokset (esimerkkiaineisto).\n\na) Laske jokaisesta työnnöstä tulo $e \\cdot \\Delta t$ ja tulojen keskiarvo.\n\nb) Määritä keskiarvon avulla magneettivuon muutos $\\Delta\\Phi$ milliwebereinä.\n\nc) Tulot ovat lähes yhtä suuret. Miten tästä nähdään, että induktiojännite on kääntäen verrannollinen aikaan $\\Delta t$?\n\nKohdan b) tulos tulee vastauslaatikkoon.",
       "kind": [
         "data",
         "experiment"
@@ -359,7 +359,7 @@
     {
       "id": "fy7-6-L3-04",
       "level": 3,
-      "text": "Fysiikan kokeessa $50\\,\\text{g}$:n neodyymimagneetti pudotetaan pystysuorassa paksuseinäisessä kupariputkessa, ja sen vauhti mitataan videolta eri ajanhetkillä (esimerkkiaineisto).\n\nPyörrevirtojen jarruttavan voiman oletetaan olevan verrannollinen vauhtiin, $F_\\text{j} = k v$. Ilmanvastus ja kitka jätetään huomiotta.\n\na) Mikä on magneetin rajavauhti $v_\\text{r}$? Käytä kolmen viimeisen mittauksen keskiarvoa.\n\nb) Kuinka suuri on jarruttava voima rajavauhdilla, ja mikä on kerroin $k$? Perustele, miksi voima on tällöin juuri tämän suuruinen.\n\nc) Kuinka suuri on magneetin kiihtyvyys hetkellä $t = 0{,}10\\,\\text{s}$? Piirrä $(t, v)$-kuvaaja ja tarkista tulos sen kulmakertoimella hetkien $0{,}05\\,\\text{s}$ ja $0{,}15\\,\\text{s}$ välillä.\n\nd) Millä teholla putken sisäenergia kasvaa rajavauhdilla, ja mihin magneetin energia tällöin muuttuu?\n\nKohdan c) kiihtyvyys tulee vastauslaatikkoon.",
+      "text": "Fysiikan kokeessa $50\\,\\text{g}$:n neodyymimagneetti pudotetaan pystysuoraan paksuseinäiseen kupariputkeen, ja sen vauhti mitataan videolta eri ajanhetkillä (esimerkkiaineisto).\n\nPyörrevirtojen jarruttavan voiman oletetaan olevan verrannollinen vauhtiin, $F_\\text{j} = k v$. Ilmanvastus ja kitka jätetään huomiotta.\n\na) Mikä on magneetin rajavauhti $v_\\text{r}$ eli se tasainen vauhti, jonka magneetti lopulta saavuttaa? Käytä kolmen viimeisen mittauksen keskiarvoa.\n\nb) Kuinka suuri on jarruttava voima rajavauhdilla, ja mikä on kerroin $k$? Perustele, miksi voima on tällöin juuri tämän suuruinen.\n\nc) Kuinka suuri on magneetin kiihtyvyys hetkellä $t = 0{,}10\\,\\text{s}$? Piirrä $(t, v)$-kuvaaja ja tarkista tulos sen kulmakertoimella hetkien $0{,}05\\,\\text{s}$ ja $0{,}15\\,\\text{s}$ välillä.\n\nd) Millä teholla putken sisäenergia kasvaa rajavauhdilla, ja mihin magneetin energia tällöin muuttuu?\n\nKohdan c) kiihtyvyys tulee vastauslaatikkoon.",
       "kind": [
         "data",
         "graph",
@@ -414,7 +414,7 @@
     {
       "id": "fy7-6-L3-05",
       "level": 3,
-      "text": "Muuntajan rautasydämessä vaihtuva magneettikenttä synnyttää pyörrevirtoja, jotka lämmittävät sydäntä.\n\nKokeessa mitattiin saman kokoisen rautasydämen pyörrevirtahäviöiden teho $P$, kun sydän koottiin eri paksuisista eristetyistä levyistä. Sydämen tilavuus ja sen läpi kulkeva vaihtuva magneettikenttä olivat joka kerta samat, ja levyt olivat ohuita verrattuna siihen syvyyteen, jolle kenttä tunkeutuu rautaan (esimerkkiaineisto).\n\na) Laske jokaiselle mittaukselle suhde $P : d^2$. Mitä tulokset kertovat siitä, miten teho $P$ riippuu levyn paksuudesta $d$?\n\nb) Laske suhteiden keskiarvo $k$.\n\nc) Ennusta pyörrevirtahäviöiden teho, kun sydän koostuu $0{,}35\\,\\text{mm}$ paksuista levyistä. Anna vastaus watteina.\n\nd) Perustele Lenzin lain ja pyörrevirtojen avulla, miksi ohuet levyt pienentävät häviötä. Kuinka moninkertainen häviö olisi $1{,}0\\,\\text{mm}$ paksuilla levyillä kuin $0{,}35\\,\\text{mm}$:n levyillä?\n\nKohdan c) teho tulee vastauslaatikkoon.",
+      "text": "Muuntajan rautasydämessä vaihtuva magneettikenttä synnyttää pyörrevirtoja, jotka lämmittävät sydäntä.\n\nKokeessa mitattiin samankokoisen rautasydämen pyörrevirtahäviöiden teho $P$, kun sydän koottiin eri paksuisista eristetyistä levyistä. Sydämen tilavuus ja sen läpi kulkeva vaihtuva magneettikenttä olivat joka kerta samat, ja levyt olivat ohuita verrattuna siihen syvyyteen, jolle kenttä tunkeutuu rautaan (esimerkkiaineisto).\n\na) Laske jokaiselle mittaukselle suhde $P : d^2$. Mitä tulokset kertovat siitä, miten teho $P$ riippuu levyn paksuudesta $d$?\n\nb) Laske suhteiden keskiarvo $k$.\n\nc) Ennusta pyörrevirtahäviöiden teho, kun sydän koostuu $0{,}35\\,\\text{mm}$ paksuista levyistä. Anna vastaus watteina.\n\nd) Perustele Lenzin lain ja pyörrevirtojen avulla, miksi ohuet levyt pienentävät häviötä. Kuinka moninkertainen häviö olisi $1{,}0\\,\\text{mm}$:n levyillä verrattuna $0{,}35\\,\\text{mm}$:n levyihin?\n\nKohdan c) teho tulee vastauslaatikkoon.",
       "kind": [
         "data",
         "model",

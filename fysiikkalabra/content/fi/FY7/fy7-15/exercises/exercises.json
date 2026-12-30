@@ -74,7 +74,7 @@
       "choices": [
         {
           "text": "Heijastunut valo on osittain polarisoitunutta pystysuuntaan, ja kalvo absorboi pystysuuntaisen värähtelyn kokonaan.",
-          "feedback": "Suunta on väärin päin. Pinnasta heijastunut valo on polarisoitunut pinnan suuntaan eli vaakasuuntaan, ja pystysuora kalvo juuri absorboi vaakasuuntaisen värähtelyn. Jos heijastunut valo olisi pystysuuntaista, kalvo päästäisi sen kokonaan läpi."
+          "feedback": "Suunta on väärin päin. Pinnasta heijastunut valo on polarisoitunut pinnan suuntaan eli vaakasuuntaan, ja kalvo, jonka läpäisysuunta on pystysuora, absorboi juuri vaakasuuntaisen värähtelyn. Jos heijastunut valo olisi pystysuuntaista, kalvo päästäisi sen kokonaan läpi."
         },
         {
           "text": "Kalvo päästää läpi vain pystysuoraan etenevät säteet, ja vaakasuoraan etenevä häikäisy jää kokonaan pois.",
@@ -82,7 +82,7 @@
         },
         {
           "text": "Heijastunut valo on osittain polarisoitunutta vaakasuuntaan, ja kalvo absorboi vaakasuuntaisen värähtelyn.",
-          "feedback": "Oikein: heijastunut valo on osittain polarisoitunutta pinnan suuntaan eli vaakasuuntaan. Pystysuora kalvo päästää läpi vain pystysuuntaisen sähkökentän komponentin, joten häikäisyn vaakasuuntainen osa absorboituu. Siksi lasien suuntaus on tärkeä: kallistettu kalvo päästäisi häikäisyä läpi.",
+          "feedback": "Oikein: heijastunut valo on osittain polarisoitunutta pinnan suuntaan eli vaakasuuntaan. Kalvo, jonka läpäisysuunta on pystysuora, päästää läpi vain pystysuuntaisen sähkökentän komponentin, joten häikäisyn vaakasuuntainen osa absorboituu. Siksi lasien suuntaus on tärkeä: kallistettu kalvo päästäisi häikäisyä läpi.",
           "correct": true
         },
         {
@@ -122,7 +122,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Syventävä tehtävä.\n\nViidessä tilanteessa valo kulkee yhden tai kahden ihanteellisen polarisaattorin läpi. Intensiteetit ovat esimerkkiarvoja. Kulma on mitattu tulevan valon polarisaatiosuunnasta tai polarisaattorien läpäisysuuntien välistä.\n\nTilanne A: polarisoitunut valo $600\\,\\text{W/m}^2$, yksi polarisaattori kulmassa $60{,}0^\\circ$.\n\nTilanne B: polarisoimaton valo $400\\,\\text{W/m}^2$, yksi polarisaattori.\n\nTilanne C: polarisoitunut valo $320\\,\\text{W/m}^2$, yksi polarisaattori kulmassa $30{,}0^\\circ$.\n\nTilanne D: polarisoimaton valo $800\\,\\text{W/m}^2$, kaksi polarisaattoria, joiden läpäisysuuntien välinen kulma on $60{,}0^\\circ$.\n\nTilanne E: polarisoitunut valo $500\\,\\text{W/m}^2$, kaksi polarisaattoria. Ensimmäinen on kulmassa $45{,}0^\\circ$ ja toinen kulmassa $90{,}0^\\circ$ valon polarisaatiosuuntaan nähden.\n\nLaske, kuinka suuri intensiteetti tulee kussakin tilanteessa viimeisen polarisaattorin läpi, ja järjestä tilanteet.",
+      "text": "Syventävä tehtävä.\n\nViidessä tilanteessa valo kulkee yhden tai kahden ihanteellisen polarisaattorin läpi. Intensiteetit ovat esimerkkiarvoja. Kulma on tulevan valon polarisaatiosuunnan ja polarisaattorin läpäisysuunnan välinen kulma tai kahden polarisaattorin läpäisysuuntien välinen kulma.\n\nTilanne A: polarisoitunut valo $600\\,\\text{W/m}^2$, yksi polarisaattori kulmassa $60{,}0^\\circ$.\n\nTilanne B: polarisoimaton valo $400\\,\\text{W/m}^2$, yksi polarisaattori.\n\nTilanne C: polarisoitunut valo $320\\,\\text{W/m}^2$, yksi polarisaattori kulmassa $30{,}0^\\circ$.\n\nTilanne D: polarisoimaton valo $800\\,\\text{W/m}^2$, kaksi polarisaattoria, joiden läpäisysuuntien välinen kulma on $60{,}0^\\circ$.\n\nTilanne E: polarisoitunut valo $500\\,\\text{W/m}^2$, kaksi polarisaattoria. Ensimmäinen on kulmassa $45{,}0^\\circ$ ja toinen kulmassa $90{,}0^\\circ$ valon polarisaatiosuuntaan nähden.\n\nLaske, kuinka suuri on viimeisen polarisaattorin läpi tulevan valon intensiteetti kussakin tilanteessa, ja järjestä tilanteet.",
       "prompt": "Järjestä tilanteet viimeisen polarisaattorin läpi tulevan intensiteetin mukaan pienimmästä suurimpaan.",
       "order": [
         {
@@ -170,7 +170,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Taitekertoimia*."
+        "Arvo löytyy MAFY-taulukosta *Taitekertoimia*."
       ],
         "mistakes": [
           {"value": 33.34, "feedback": "Tämä kulma on mitattu pinnasta tai suhde on väärin päin. Kirjoita Brewsterin laki ja tarkista, mistä aineesta valo tulee."}
@@ -359,7 +359,7 @@
     {
       "id": "fy7-15-L2-08",
       "level": 2,
-      "text": "Syventävä tehtävä.\n\nKuvassa on puhelimen näytön valoa polarisaattorikalvon läpi mitattaessa saatu suora: valoanturin lukema $E$ kalvon kulman kosinin neliön $\\cos^2\\theta$ funktiona. Kulma $\\theta$ on kalvon läpäisysuunnan ja näytön polarisaatiosuunnan välinen kulma. Lukema sisältää huoneen taustavalon.\n\nLue suoralta, millä kulmalla $\\theta$ anturin lukema on $200\\,\\text{lx}$. Anna vastaus asteina.",
+      "text": "Syventävä tehtävä.\n\nPuhelimen näytön valoa mitattiin polarisaattorikalvon läpi, ja kuvassa on mittauksesta saatu suora: valoanturin lukema $E$ kalvon kulman kosinin neliön $\\cos^2\\theta$ funktiona. Kulma $\\theta$ on kalvon läpäisysuunnan ja näytön polarisaatiosuunnan välinen kulma. Lukema sisältää huoneen taustavalon.\n\nLue suoralta, millä kulmalla $\\theta$ anturin lukema on $200\\,\\text{lx}$. Anna vastaus asteina.",
       "kind": [
         "data",
         "graph"
@@ -377,7 +377,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Opiskelija valokuvaa näyteikkunaa kadulta. Ikkunalasista heijastuu katu ja taivas, ja heijastus peittää ikkunan takana olevat tavarat. Kameran objektiivin edessä on polarisaatiosuodin, jota voi kiertää. Kun suodin on tietyssä asennossa, heijastus himmenee selvästi ja tavarat näkyvät, mutta tavaroiden kirkkaus ei juuri muutu suodinta kierrettäessä. Kun suodinta kierretään vielä neljänneskierros ($90^\\circ$), heijastus on taas kirkas.\n\nSelitä valon polarisaation avulla, miksi suotimen asento vaikuttaa heijastukseen mutta ei juuri ikkunan takana oleviin tavaroihin, ja miksi heijastus kirkastuu neljänneskierroksen jälkeen.",
+      "text": "Opiskelija valokuvaa näyteikkunaa kadulta. Ikkunalasista heijastuu katu ja taivas, ja heijastus peittää ikkunan takana olevat tavarat. Kameran objektiivin edessä on polarisaatiosuodatin, jota voi kiertää. Kun suodin on tietyssä asennossa, heijastus himmenee selvästi ja tavarat näkyvät, mutta tavaroiden kirkkaus ei juuri muutu suodinta kierrettäessä. Kun suodinta kierretään vielä neljänneskierros ($90^\\circ$), heijastus on taas kirkas.\n\nSelitä valon polarisaation avulla, miksi suotimen asento vaikuttaa heijastukseen mutta ei juuri ikkunan takana oleviin tavaroihin, ja miksi heijastus kirkastuu neljänneskierroksen jälkeen.",
       "answer": "Lasista heijastunut valo on osittain polarisoitunutta lasin pinnan suuntaisesti. Kun suotimen läpäisysuunta on kohtisuorassa tätä värähtelysuuntaa vastaan, suodin absorboi suurimman osan heijastuksesta. Tavaroista tuleva valo on polarisoimatonta, joten suodin päästää siitä noin puolet läpi asennosta riippumatta. Neljänneskierroksen jälkeen läpäisysuunta on heijastuksen värähtelysuunnan suuntainen, ja heijastus pääsee taas läpi.",
       "unit": "",
       "tolerance": 0.02
@@ -423,7 +423,7 @@
     {
       "id": "fy7-15-L3-04",
       "level": 3,
-      "text": "Syventävä tehtävä.\n\nKolme ihanteellista polarisaattoria on peräkkäin. Ensimmäiseen tulee polarisoimatonta valoa, jonka intensiteetti on $960\\,\\text{W/m}^2$. Viimeisen läpäisysuunta on kohtisuorassa ensimmäisen läpäisysuuntaan nähden, ja keskimmäinen on kulmassa $\\theta$ ensimmäiseen nähden.\n\nOpiskelija mittasi viimeisen polarisaattorin jälkeen valon intensiteetin $I_3$ kulman $\\theta$ funktiona. Aineisto on esimerkkiaineisto.\n\na) Millä kulmalla $\\theta$ intensiteetti on suurin? Perustele, miksi kulmat $15^\\circ$ ja $75^\\circ$ antavat likimain saman lukeman.\n\nb) Johda intensiteetille $I_3$ lauseke kulman $\\theta$ funktiona ja laske, kuinka monta prosenttia polarisoimattoman valon intensiteetistä $I_0$ pääsee läpi suurimmillaan.\n\nc) Selitä, miksi kolmas polarisaattori päästää valoa läpi, vaikka ensimmäinen ja viimeinen ovat ristissä.\n\nKirjoita vastauslaatikkoon kohdan b) tulos prosentteina.",
+      "text": "Syventävä tehtävä.\n\nKolme ihanteellista polarisaattoria on peräkkäin. Ensimmäiseen tulee polarisoimatonta valoa, jonka intensiteetti on $960\\,\\text{W/m}^2$. Viimeisen läpäisysuunta on kohtisuorassa ensimmäisen läpäisysuuntaan nähden, ja keskimmäinen on kulmassa $\\theta$ ensimmäiseen nähden.\n\nOpiskelija mittasi viimeisen polarisaattorin jälkeen valon intensiteetin $I_3$ kulman $\\theta$ funktiona. Aineisto on esimerkkiaineisto.\n\na) Millä kulmalla $\\theta$ intensiteetti on suurin? Perustele, miksi kulmat $15^\\circ$ ja $75^\\circ$ antavat likimain saman lukeman.\n\nb) Johda intensiteetille $I_3$ lauseke kulman $\\theta$ funktiona ja laske, kuinka monta prosenttia polarisoimattoman valon intensiteetistä $I_0$ pääsee läpi suurimmillaan.\n\nc) Selitä, miksi valoa pääsee keskimmäisen polarisaattorin ansiosta läpi, vaikka ensimmäinen ja viimeinen ovat ristissä.\n\nKirjoita vastauslaatikkoon kohdan b) tulos prosentteina.",
       "kind": [
         "data",
         "model",
@@ -476,7 +476,7 @@
     {
       "id": "fy7-15-L3-05",
       "level": 3,
-      "text": "Syventävä tehtävä.\n\nKalastaja istuu järven rannalla, ja vedenpinnasta heijastuu häikäisevää auringonvaloa. Heijastuneen valon intensiteetti silmän kohdalla on $40\\,\\text{W/m}^2$. Auringon korkeus on sellainen, että valo heijastuu veden pinnasta Brewsterin kulmassa. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$.\n\nKalastaja käyttää polaroituja aurinkolaseja, joiden läpäisysuunta on pystysuora, ja kallistaa päätään niin, että läpäisysuunta on $25{,}0^\\circ$:n kulmassa pystysuunnasta.\n\na) Kuinka korkealla Aurinko on horisontin yläpuolella?\n\nb) Kuinka suuri on häikäisyn intensiteetti lasien jälkeen?\n\nc) Tavallinen tummennettu lasi päästäisi läpi $30\\,\\%$ valon intensiteetistä suunnasta riippumatta. Kumpi lasi vähentää häikäisyä enemmän, ja miksi? Vertaa lopuksi lasien vaikutusta polarisoimattomaan valoon.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Syventävä tehtävä.\n\nKalastaja istuu järven rannalla, ja vedenpinnasta heijastuu häikäisevää auringonvaloa. Heijastuneen valon intensiteetti silmän kohdalla on $40\\,\\text{W/m}^2$. Auringon korkeus on sellainen, että valo heijastuu veden pinnasta Brewsterin kulmassa. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$.\n\nKalastaja käyttää polaroituja aurinkolaseja, joiden läpäisysuunta on pystysuora, ja kallistaa päätään niin, että läpäisysuunta on $25{,}0^\\circ$:n kulmassa pystysuunnasta.\n\na) Kuinka monen asteen korkeudella Aurinko on horisontista?\n\nb) Kuinka suuri on häikäisyn intensiteetti lasien jälkeen?\n\nc) Tavallinen tummennettu lasi päästäisi läpi $30\\,\\%$ valon intensiteetistä suunnasta riippumatta. Kumpi lasi vähentää häikäisyä enemmän, ja miksi? Vertaa lopuksi lasien vaikutusta polarisoimattomaan valoon.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "model",
         "reasoning"

@@ -35,7 +35,7 @@ Ei pääse. Tulokulma $70^\circ$ on suurempi kuin rajakulma $48{,}8^\circ$, jote
 ```
 
 ### Vain suuremmasta taitekertoimesta pienempään
-Kokonaisheijastuminen voi tapahtua vain, kun valo tulee suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen. Kun valo tulee ilmasta veteen tai lasiin, se taittuu normaalia kohti, ja taittunut säde on olemassa jokaisella tulokulmalla. Silloin osa valosta pääsee aina toiseen aineeseen, vaikka heijastuva osuus kasvaa suurilla tulokulmilla. Kokonaisheijastumisessa valoa ei katoa: sileästä rajapinnasta heijastunut säde vie mukanaan koko tulevan säteen tehon, kun aine ei absorboi valoa. Siksi kokonaisheijastuminen on parempi peili kuin metallipinta, joka absorboi osan valosta.
+Kokonaisheijastuminen voi tapahtua vain, kun valo tulee suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen. Kun valo tulee ilmasta veteen tai lasiin, se taittuu normaalia kohti, ja taittunut säde on olemassa jokaisella tulokulmalla. Silloin osa valosta pääsee aina toiseen aineeseen, vaikka heijastuva osuus kasvaa suurilla tulokulmilla. Kokonaisheijastumisessa valoa ei katoa: sileästä rajapinnasta heijastunut säde vie mukanaan koko tulevan säteen tehon, kun aine ei absorboi valoa. Siksi kokonaisheijastava rajapinta on parempi peili kuin metallipinta, joka absorboi osan valosta.
 
 ### Valokuitu
 **Valokuitu** on hiuksen paksuinen lasikuitu, jonka keskellä on ydin ja sen ympärillä kuori. Ytimen taitekerroin on hieman suurempi kuin kuoren, esimerkiksi $1{,}48$ ja $1{,}46$. Kuidun päähän lähes akselin suuntaisesti tuleva valo osuu ytimen ja kuoren rajapintaan hyvin loivasti eli suurella tulokulmalla, joka on suurempi kuin rajakulma. Valo kokonaisheijastuu joka kerta takaisin ytimeen ja etenee kuitua pitkin siksakkia myös silloin, kun kuitu kaartuu loivasti. Jos valo tulee kuidun päähän liian jyrkässä kulmassa, se osuu rajapintaan rajakulmaa pienemmällä tulokulmalla, ja jokaisessa osumassa osa siitä taittuu kuoreen ja katoaa ytimestä. Jyrkkä mutka pienentää tulokulmaa samalla tavalla, joten kuitua ei saa taittaa terävälle mutkalle.
@@ -59,7 +59,7 @@ Ei voisi. Silloin $\sin\alpha_\text{r} = n_2 : n_1 = 1$ ja rajakulma olisi $90^\
 ```
 
 ### Miksi kuidussa on kuori
-Paljas lasisauva pitää valon sisällään ilmassakin, ja vieläpä jyrkemmin tulevan valon, koska lasin ja ilman taitekertoimien ero on suuri ja rajakulma siksi pieni. Lasin pintaan tarttuva vesi, rasva tai toinen kuitu kuitenkin muuttaa rajapintaa, ja kosketuskohdasta valoa vuotaa ulos. Kuori pitää heijastavan rajapinnan puhtaana kuidun sisällä, ja muovinen suojapäällyste suojaa lasia naarmuilta. Kun ytimen ja kuoren taitekertoimien ero on pieni, kuidussa pysyvät vain lähes akselin suuntaiset säteet. Niiden kulkumatkat ovat lähes yhtä pitkät, joten lyhyet valopulssit venyvät matkalla vain vähän.
+Paljas lasisauva pitää valon sisällään ilmassakin, jopa jyrkemmin tulevan valon kuin kuorellinen kuitu, koska lasin ja ilman taitekertoimien ero on suuri ja rajakulma siksi pieni. Lasin pintaan tarttuva vesi, rasva tai toinen kuitu kuitenkin muuttaa rajapintaa, ja kosketuskohdasta valoa vuotaa ulos. Kuori pitää heijastavan rajapinnan puhtaana kuidun sisällä, ja muovinen suojapäällyste suojaa lasia naarmuilta. Kun ytimen ja kuoren taitekertoimien ero on pieni, kuidussa pysyvät vain lähes akselin suuntaiset säteet. Niiden kulkumatkat ovat lähes yhtä pitkät, joten lyhyet valopulssit venyvät matkalla vain vähän.
 
 ### Tietoa valopulsseina
 Tietoliikenteessä tieto kulkee kuidussa lyhyinä valopulsseina. Valona käytetään yleensä infrapunavaloa, jonka aallonpituus on noin $1550\,\text{nm}$, koska kuidun kvartsilasi vaimentaa sitä vähiten. Valon teho pienenee kuidussa puoleen vasta noin $15\,\text{km}$:n matkalla, joten pitkillä yhteyksillä pulssit vahvistetaan vain noin $50$–$100\,\text{km}$:n välein. Esimerkiksi Cinian merikaapeli C-Lion1 kulkee Itämeren pohjassa Helsingistä Saksan Rostockiin, ja sen pituus on $1172\,\text{km}$ (Cinia, 2016). Valo etenee lasissa hitaammin kuin tyhjiössä, joten kuitu viivästyttää signaalia hieman enemmän kuin pelkkä matka antaisi odottaa.
@@ -166,7 +166,7 @@ Kysytään rajakulmaa $\alpha_\text{r}$ ja sitä, kokonaisheijastuuko säde.
 
 <!-- vaihe -->
 
-**Periaate.** Valo tulee ytimestä kuoreen eli suuremman taitekertoimen aineesta pienemmän, joten rajakulma on olemassa. Rajakulmassa taitekulma olisi $90^\circ$, joten rajakulman sini saadaan taittumislaista. Jos tulokulma on suurempi kuin rajakulma, säde kokonaisheijastuu.
+**Periaate.** Valo tulee ytimestä kuoreen eli suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen, joten rajakulma on olemassa. Rajakulmassa taitekulma olisi $90^\circ$, joten rajakulman sini saadaan taittumislaista. Jos tulokulma on suurempi kuin rajakulma, säde kokonaisheijastuu.
 
 <!-- vaihe -->
 

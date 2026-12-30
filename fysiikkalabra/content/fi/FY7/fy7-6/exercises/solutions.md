@@ -66,11 +66,11 @@ Vaihtoehto, jossa muovin keveys kasvattaa painovoimaa, on väärä, koska painov
 **Muunnokset:** $\Delta\Phi = 2{,}5\,\text{mWb} = 2{,}5 \cdot 0{,}001\,\text{Wb} = 0{,}0025\,\text{Wb}$
 **Sijoitus:** $e = 120 \cdot \dfrac{0{,}0025\,\text{Wb}}{0{,}050\,\text{s}} = 120 \cdot 0{,}050\,\dfrac{\text{Wb}}{\text{s}} = 6{,}0\,\text{V}$
 **Vastaus:** $6{,}0\,\text{V}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Yksikkö: $\tfrac{\text{Wb}}{\text{s}} = \tfrac{\text{V}\cdot\text{s}}{\text{s}} = \text{V}$. Vuo muuttuu $0{,}050\,\tfrac{\text{Wb}}{\text{s}}$ eli $50\,\tfrac{\text{mWb}}{\text{s}}$, ja $120$ kierrosta kertoo tämän luvulla $120$, mikä on $6{,}0\,\text{V}$.
+**Järkevyys:** Yksikkö: $\tfrac{\text{Wb}}{\text{s}} = \tfrac{\text{V}\cdot\text{s}}{\text{s}} = \text{V}$. Vuo muuttuu $0{,}050\,\tfrac{\text{Wb}}{\text{s}}$ eli $50\,\tfrac{\text{mWb}}{\text{s}}$, ja $120$ kierroksen käämissä jännite on $120$-kertainen yhden kierroksen jännitteeseen verrattuna eli $6{,}0\,\text{V}$.
 
 ## fy7-6-L2-01
 **Annettu:** magneetin massa $m = 20\,\text{g}$, putken pituus $h = 1{,}50\,\text{m}$, putoamisaika $t = 10\,\text{s}$, vauhti lähes tasainen, $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** putken sisäenergian keskimääräinen kasvuteho $P$ milliwatteina
+**Kysytty:** teho $P$, jolla putken sisäenergia keskimäärin kasvaa, milliwatteina
 **Periaate:** Vauhti on lähes koko matkan tasainen, joten se saadaan matkasta ja ajasta, ja jarruttava voima on yhtä suuri kuin paino. Liike-energia ei tasaisessa putoamisessa muutu, joten potentiaalienergia muuttuu pyörrevirtojen kautta putken sisäenergiaksi teholla $P = F v$.
 **Kaava:** $$\begin{aligned} v &= \frac{h}{t} \\ \Sigma F &= 0 \\ F &= m g \\ P &= F v \\ &= m g v \end{aligned}$$
 **Muunnokset:** $m = 20\,\text{g} = 20 \cdot 0{,}001\,\text{kg} = 0{,}020\,\text{kg}$. Lopuksi $1\,\text{W} = 1000\,\text{mW}$.
@@ -96,7 +96,7 @@ Vaihtoehto, jossa muovin keveys kasvattaa painovoimaa, on väärä, koska painov
 **Muunnokset:** $m = 20\,\text{g} = 20 \cdot 0{,}001\,\text{kg} = 0{,}020\,\text{kg}$
 **Sijoitus:** $v_\text{t} = \dfrac{0{,}020\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{1{,}3\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}} = \dfrac{0{,}1962\,\text{N}}{1{,}3\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}} = 0{,}1509\,\text{m/s}$
 **Vastaus:** $0{,}15\,\text{m/s}$, kaksi merkitsevää numeroa kuten kertoimessa $1{,}3\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$ ja massassa $20\,\text{g}$.
-**Järkevyys:** Yksikkö: $\tfrac{\text{N}}{\text{N}\cdot\text{s}/\text{m}} = \text{m/s}$. Vauhdilla $0{,}15\,\text{m/s}$ metrin putki kestää noin $7\,\text{s}$, mikä on tyypillinen kupariputken pudotuskokeen aika. Raskaampi magneetti putoaisi nopeammin.
+**Järkevyys:** Yksikkö: $\tfrac{\text{N}}{\text{N}\cdot\text{s}/\text{m}} = \text{m/s}$. Vauhdilla $0{,}15\,\text{m/s}$ putoaminen metrin pituisen putken läpi kestää noin $7\,\text{s}$, mikä on tyypillinen kupariputken pudotuskokeen aika. Raskaampi magneetti putoaisi nopeammin.
 
 ## fy7-6-L2-04
 **Annettu:** jarruttava voima $F = 60\,\text{kN}$, junan vauhti $v = 250\,\text{km/h}$
@@ -110,7 +110,7 @@ Vaihtoehto, jossa muovin keveys kasvattaa painovoimaa, on väärä, koska painov
 
 ## fy7-6-L2-05
 **Annettu:** magneetin massa $m = 20\,\text{g}$, putken pituus $h = 1{,}00\,\text{m}$, paksuseinäisen putken viisi putoamisaikaa taulukossa, ohutseinäisen putken keskiarvo $4{,}0\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$ (esimerkkiaineisto)
-**Kysytty:** paksuseinäisen putken sisäenergian kasvuteho $P$ milliwatteina sekä se, kummassa putkessa jarrutus on voimakkaampi
+**Kysytty:** teho $P$, jolla paksuseinäisen putken sisäenergia kasvaa, milliwatteina sekä se, kummassa putkessa jarrutus on voimakkaampi
 **Periaate:** Mittaussarjan paras arvio on keskiarvo. Vauhti on lähes tasainen, joten se saadaan matkasta ja ajasta, ja jarruttava voima on yhtä suuri kuin paino. Potentiaalienergia muuttuu pyörrevirtojen kautta sisäenergiaksi teholla $P = F v$.
 **Kaava:** $$\begin{aligned} t_{\text{ka}} &= \frac{\text{summa}}{5} \\ v &= \frac{h}{t_{\text{ka}}} \\ \Sigma F &= 0 \\ F &= m g \\ P &= F v \\ &= m g v \end{aligned}$$
 **Muunnokset:** $m = 20\,\text{g} = 20 \cdot 0{,}001\,\text{kg} = 0{,}020\,\text{kg}$. Lopuksi $1\,\text{W} = 1000\,\text{mW}$.
@@ -175,7 +175,7 @@ Pyörrevirrat muuttavat heilurin mekaanista energiaa levyn sisäenergiaksi, ja h
 **Järkevyys:** Kuvaajan muutosnopeus hetkien $0{,}05\,\text{s}$ ja $0{,}15\,\text{s}$ välillä on $\dfrac{0{,}64\,\text{m/s} - 0{,}36\,\text{m/s}}{0{,}10\,\text{s}} = 2{,}8\,\text{m/s}^2$, noin $6\,\%$ laskettua suurempi. Ero johtuu siitä, että kahden pisteen välinen kulmakerroin on vain likiarvo tangentin kulmakertoimelle: kuvaajan kaarevuus ja mittausarvojen pyöristys tekevät siitä hieman suuremman. Tulokset sopivat siis yhteen. Alussa $a = g = 9{,}81\,\text{m/s}^2$ ja rajavauhdilla $a = 0$, joten $2{,}7\,\text{m/s}^2$ on näiden välissä. Rajavauhdilla magneetin energia muuttuu kokonaan putken sisäenergiaksi.
 ## fy7-6-L3-05
 **Annettu:** levyn paksuus $d$ ja teho $P$: $(1{,}00\,\text{mm}, 1{,}21\,\text{W})$, $(0{,}80\,\text{mm}, 0{,}76\,\text{W})$, $(0{,}50\,\text{mm}, 0{,}31\,\text{W})$, $(0{,}25\,\text{mm}, 0{,}073\,\text{W})$; sydämen tilavuus ja kenttä samat, levyt ohuita verrattuna kentän tunkeutumissyvyyteen (esimerkkiaineisto)
-**Kysytty:** teho $P$ wateissa, kun $d = 0{,}35\,\text{mm}$ (lisäksi riippuvuus $P(d)$ ja vertailu paksumpaan levyyn)
+**Kysytty:** teho $P$ watteina, kun $d = 0{,}35\,\text{mm}$ (lisäksi riippuvuus $P(d)$ ja vertailu paksumpaan levyyn)
 **Periaate:** Jos teho on verrannollinen paksuuden neliöön, suhde $P : d^2$ on vakio $k$, ja uusi teho on $P = k d^2$. Fysikaalinen syy: muuttuva vuo synnyttää levyyn pyörrevirtoja, jotka Lenzin lain mukaan vastustavat muutosta ja muuttavat sähköenergiaa sisäenergiaksi.
 
 Levyn paksuus rajaa virtasilmukan kokoa: ohuessa levyssä silmukan pinta-ala on pieni, joten vuon muutos ja induktiojännite ovat pieniä. Sydämen tilavuus ja raudan resistiivisyys pysyvät samoina, joten teho on verrannollinen levyyn indusoituvan sähkökentän neliöön. Tämä sähkökenttä on verrannollinen levyn paksuuteen, joten teho on verrannollinen paksuuden neliöön. Ohut levy vähentää siksi häviötä paljon.
@@ -210,10 +210,10 @@ Jos induktiovirta vahvistaisi vuon kasvua, rengas ja käämi vetäisivät toisia
 ## fy7-6-L3-06
 **Annettu:** magneetin massa $m = 45\,\text{g}$, $g = 9{,}81\,\text{m/s}^2$; kuvaaja jarruttavasta voimasta $F$ vauhdin $v$ funktiona
 **Kysytty:** tasainen vauhti $v$, jolla magneetti putoaa, metreinä sekunnissa
-**Periaate:** Kun magneetti putoaa tasaisella vauhdilla, siihen kohdistuvien voimien summa on nolla, joten jarruttava voima on yhtä suuri kuin paino: $F = mg$. Kuvaajan suora kulkee origon kautta, joten $F$ on suoraan verrannollinen vauhtiin: $F = kv$. Vauhti on se, jolla suoran voima on yhtä suuri kuin paino.
+**Periaate:** Kun magneetti putoaa tasaisella vauhdilla, siihen kohdistuvien voimien summa on nolla, joten jarruttava voima on yhtä suuri kuin paino: $F = mg$. Kuvaajan suora kulkee origon kautta, joten $F$ on suoraan verrannollinen vauhtiin: $F = kv$. Kysytty vauhti on se, jolla kuvaajasta luettu voima on yhtä suuri kuin paino.
 **Kuvaajan lukeminen:** Suora kulkee origon kautta, joten kulmakerroin saadaan yhdestä pisteestä. Vauhdin $0{,}20\,\text{m/s}$ kohdalla voima on $0{,}32\,\text{N}$, joten $k = F : v = 0{,}32\,\text{N} : 0{,}20\,\text{m/s} = 1{,}6\,\text{N}\cdot\text{s/m}$. Toinen piste antaa saman: $$\begin{aligned} &0{,}48\,\text{N} : 0{,}30\,\text{m/s} \\ &= 1{,}6\,\text{N}\cdot\text{s/m} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} \Sigma F &= 0 \\ m g - k v &= 0 \\ v &= \frac{m g}{k} \end{aligned}$$
 **Muunnokset:** $m = 45\,\text{g} = 45 \cdot 0{,}001\,\text{kg} = 0{,}045\,\text{kg}$
 **Sijoitus:** $mg = 0{,}045\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 0{,}44145\,\text{N}$ ja $v = \dfrac{0{,}44145\,\text{N}}{1{,}6\,\text{N}\cdot\text{s/m}} = 0{,}2759\,\text{m/s}$
 **Vastaus:** $0{,}28\,\text{m/s}$, kaksi merkitsevää numeroa kuten massassa $45\,\text{g}$.
-**Järkevyys:** Tarkistus kuvaajasta: paino $0{,}44\,\text{N}$ on suoralla kohdassa, jossa vauhti on hieman alle $0{,}30\,\text{m/s}$, kuten pitääkin. Kevyempi $20\,\text{g}$:n magneetti putoaisi hitaammin: $v = 0{,}1962\,\text{N} : 1{,}6\,\text{N}\cdot\text{s/m} = 0{,}12\,\text{m/s}$. Painavampi magneetti putoaa nopeammin, koska se tarvitsee suuremman jarruvoiman.
+**Järkevyys:** Tarkistus kuvaajasta: paino $0{,}44\,\text{N}$ on suoralla kohdassa, jossa vauhti on hieman alle $0{,}30\,\text{m/s}$, kuten pitääkin. Kevyempi $20\,\text{g}$:n magneetti putoaisi hitaammin: $v = 0{,}1962\,\text{N} : 1{,}6\,\text{N}\cdot\text{s/m} = 0{,}12\,\text{m/s}$. Painavampi magneetti putoaa nopeammin, koska tasaiseen vauhtiin tarvitaan silloin suurempi jarruttava voima.

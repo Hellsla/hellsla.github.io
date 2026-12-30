@@ -88,7 +88,7 @@
       },
       "choices": [
         {
-          "text": "Säde puolittuu, koska suurempaan vauhtiin vaikuttaa suurempi voima.",
+          "text": "Säde puolittuu, koska nopeampaan protoniin vaikuttaa suurempi voima.",
           "figure": "fy7-2/opt-radius-half",
           "feedback": "Mallissa käy toisin: vauhdilla $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$ protoni osuu ilmaisimeen $10{,}4\\,\\text{cm}$:n päähän raosta, vauhdilla $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$ $20{,}9\\,\\text{cm}$:n päähän. Voima kyllä kaksinkertaistuu, mutta nopeamman hiukkasen kääntäminen samalle radalle vaatisi keskeisvoiman $mv^2 : r$, joka kasvaa vauhdin neliön mukana."
         },
@@ -106,7 +106,7 @@
         {
           "text": "Säde nelinkertaistuu, koska liike-energia nelinkertaistuu.",
           "figure": "fy7-2/opt-radius-quad",
-          "feedback": "Mallissa käy toisin: osumakohta vain kaksinkertaistuu, $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Säde riippuu tulosta $mv$ eikä liike-energiasta: $r = mv : (|q|B)$."
+          "feedback": "Mallissa käy toisin: osumakohdan etäisyys raosta vain kaksinkertaistuu, $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Säde riippuu tulosta $mv$ eikä liike-energiasta: $r = mv : (|q|B)$."
         }
       ]
     },
@@ -133,7 +133,7 @@
         },
         {
           "text": "Se kaartuu, koska kentät on säädetty protonin massan mukaan.",
-          "feedback": "Mallissa käy toisin: poikkeama on $0\\,\\text{cm}$ kaikilla hiukkasilla. Massa ei esiinny ehdossa $|q|E = |q|vB$ lainkaan. Kun voimat ovat yhtä suuret ja vastakkaiset, kokonaisvoima on nolla, eikä nollavoima taivuta raskastakaan hiukkasta."
+          "feedback": "Mallissa käy toisin: poikkeama on $0\\,\\text{cm}$ kaikilla hiukkasilla. Massa ei esiinny ehdossa $|q|E = |q|vB$ lainkaan. Kun voimat ovat yhtä suuret ja vastakkaiset, kokonaisvoima on nolla, eikä raskaankaan hiukkasen rata kaarru."
         }
       ]
     },
@@ -142,8 +142,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse hiukkanen ja kentät ja paina *Laukaise*. Seuraa, miten rata kaartuu, mihin hiukkanen osuu ja mitä sen vauhdille tapahtuu.",
-      "howto": "Hiukkanen tulee kammioon vasemman seinän raosta ja liikkuu aluksi oikealle. Valitse hiukkanen, sen vauhti $v$, magneettikentän $B$ suuruus ja suunta sekä levyjen välisen sähkökentän $E$ voimakkuus, ja paina *Laukaise*. Sininen nuoli on nopeus, punaiset nuolet ovat magneettinen voima $\\overline{F}_\\text{m}$ ja sähköinen voima $\\overline{F}_\\text{s}$; voimanuolista pidempi on aina yhtä pitkä, ja lyhyempi on piirretty samassa suhteessa. Vasen seinä on ilmaisin: lukema $d$ on osumakohdan etäisyys raosta. Jos hiukkanen tulee ulos oikeasta reunasta, lukemissa näkyy sen poikkeama $y$ raon korkeudesta. Ruudukon ruudun sivu on $5\\,\\text{cm}$. Kun muutat jotakin arvoa, hiukkanen palaa raolle. *Nopeus* muuttaa vain animaation tahtia.",
-      "model": "Kammio on tyhjiö, ja kentät ovat homogeenisia koko kammiossa. Magneettikenttä on kohtisuorassa paperia vastaan, ja sähkökenttä osoittaa alalevystä ($+$) ylälevyyn ($-$). Hiukkasten massat ja varaukset ovat todellisia: protoni $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, deuteroni $3{,}344 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, alfahiukkanen $6{,}645 \\cdot 10^{-27}\\,\\text{kg}$ ja $+2e$ sekä negatiivinen vetyioni $1{,}674 \\cdot 10^{-27}\\,\\text{kg}$ ja $-e$. Painovoima jätetään pois, koska se on noin $10^{12}$ kertaa magneettista voimaa pienempi. Vauhdit ovat enintään noin $1{,}4\\,\\%$ valon nopeudesta, joten klassinen mekaniikka riittää. Liike näytetään hidastettuna: normaalinopeudella yksi sekunti animaatiota vastaa $1{,}0 \\cdot 10^{-7}\\,\\text{s}$:a. Lukemat ovat mallin arvoja, eivät mittauksia.",
+      "howto": "Hiukkanen tulee kammioon vasemman seinän raosta ja liikkuu aluksi oikealle. Valitse hiukkanen, sen vauhti $v$, magneettikentän $B$ suuruus ja suunta sekä levyjen välisen sähkökentän $E$ voimakkuus, ja paina *Laukaise*. Sininen nuoli on nopeus, punaiset nuolet ovat magneettinen voima $\\overline{F}_\\text{m}$ ja sähköinen voima $\\overline{F}_\\text{s}$; pidempi voimanuoli piirretään aina samanpituisena, ja lyhyemmän nuolen pituus näyttää voimien suhteen. Vasen seinä on ilmaisin: lukema $d$ on osumakohdan etäisyys raosta. Jos hiukkanen tulee ulos oikeasta reunasta, lukemissa näkyy sen poikkeama $y$ raon korkeudesta. Ruudukon ruudun sivu on $5\\,\\text{cm}$. Kun muutat jotakin arvoa, hiukkanen palaa raolle. *Nopeus* muuttaa vain animaation tahtia.",
+      "model": "Kammio on tyhjiö, ja kentät ovat homogeenisia koko kammiossa. Magneettikenttä on kohtisuorassa paperia vastaan, ja sähkökenttä osoittaa alalevystä ($+$) ylälevyyn ($-$). Hiukkasten massat ja varaukset ovat todellisia: protoni $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, deuteroni $3{,}344 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, alfahiukkanen $6{,}645 \\cdot 10^{-27}\\,\\text{kg}$ ja $+2e$ sekä negatiivinen vetyioni $1{,}674 \\cdot 10^{-27}\\,\\text{kg}$ ja $-e$. Painovoima jätetään pois, koska se on vain noin $10^{-12}$ kertaa niin suuri kuin magneettinen voima. Vauhdit ovat enintään noin $1{,}4\\,\\%$ valon nopeudesta, joten klassinen mekaniikka riittää. Liike näytetään hidastettuna: normaalinopeudella yksi sekunti animaatiota vastaa $1{,}0 \\cdot 10^{-7}\\,\\text{s}$:a. Lukemat ovat mallin arvoja, eivät mittauksia.",
       "calc": "Simulaatio laskee radan pienin aika-askelin Newtonin toisesta laista. Hiukkaseen vaikuttavat sähköinen voima $q\\overline{E}$ ja magneettinen voima, jonka suuruus on $|q|vB$ ja suunta kohtisuorassa sekä nopeutta että kenttää vastaan; positiivisen varauksen voiman suunta saadaan oikean käden säännöllä. Osumakohta $d$, poikkeama $y$ ja vauhti saadaan lasketusta radasta, eikä niissä käytetä säteen kaavaa. Lukemien voimat $F_\\text{m} = |q|vB$ ja $F_\\text{s} = |q|E$ on laskettu lähtövauhdilla."
     },
     {
@@ -276,7 +276,7 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: muuttiko magneettikenttä protonin vauhtia? Miten osumakohta ja radan säde riippuivat vauhdista? Miksi nopeusvalitsimen läpi kulkivat suoraan kaikki hiukkaset, vaikka niiden massat ja varaukset olivat erilaiset? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
-      "model": "Vauhti oli lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$, vaikka protonin liike kääntyi vastakkaiseen suuntaan: magneettinen voima on kohtisuorassa nopeutta vastaan eikä tee työtä. Kun vauhti kaksinkertaistui $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$:sta $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$:iin, osumakohta siirtyi $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin, joten myös säde $r = d : 2$ kaksinkertaistui: säde on suoraan verrannollinen vauhtiin. Nopeusvalitsimessa poikkeama oli $0\\,\\text{cm}$ kaikilla hiukkasilla. Alfahiukkaseen vaikutti sekä sähköinen että magneettinen voima $48\\,\\text{fN}$, kaksinkertainen protonin $24\\,\\text{fN}$:iin verrattuna, mutta voimat olivat yhä yhtä suuret ja vastakkaiset, joten kokonaisvoima oli nolla. Ehdosta $|q|E = |q|vB$ varaus supistuu, ja suoraan kulkee vauhti $v = E : B = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$. Luvut ovat mallin arvoja.",
+      "model": "Vauhti oli lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$, vaikka protonin liike kääntyi vastakkaiseen suuntaan: magneettinen voima on kohtisuorassa nopeutta vastaan eikä tee työtä. Kun vauhti kaksinkertaistui $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$:sta $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$:iin, osumakohta siirtyi $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin, joten myös säde $r = d : 2$ kaksinkertaistui: säde on suoraan verrannollinen vauhtiin. Nopeusvalitsimessa poikkeama oli $0\\,\\text{cm}$ kaikilla hiukkasilla. Alfahiukkaseen vaikutti sekä sähköinen että magneettinen voima $48\\,\\text{fN}$, kaksinkertainen protonin $24\\,\\text{fN}$:iin verrattuna, mutta voimat olivat yhä yhtä suuret ja vastakkaiset, joten kokonaisvoima oli nolla. Ehdosta $|q|E = |q|vB$ varaus supistuu, ja suoraan kulkevat hiukkaset, joiden vauhti on $v = E : B = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$. Luvut ovat mallin arvoja.",
       "criteria": [
         "Totesin taulukon perusteella, että vauhti pysyi samana, ja perustelin sen sillä, että voima on kohtisuorassa nopeutta vastaan.",
         "Vertasin osumakohtia ja päättelin, että säde kaksinkertaistui, kun vauhti kaksinkertaistui.",
@@ -301,7 +301,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yhtälöön $r = mv : (|q|B)$. Palaa sitten alun kysymykseen: miksi hiili-14-ionit osuvat ilmaisimeen eri kohtaan kuin hiili-12-ionit, kun niillä on sama varaus ja ne tulevat magneettikenttään samalla vauhdilla (nopeusvalitsimen jälkeen)?",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja yhtälöön $r = mv : (|q|B)$. Palaa sitten alun kysymykseen: miksi hiili-14-ionit osuvat ilmaisimeen eri kohtaan kuin hiili-12-ionit, kun niillä on sama varaus ja ne tulevat magneettikenttään samalla vauhdilla (nopeusvalitsimen jälkeen)?",
       "predictions": [
         "ennuste-1",
         "ennuste-2",
@@ -329,7 +329,7 @@
           "feedback": "Oikein. Kentän tekemä työ $qU$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2qU : m}$. Kun kerroin $\\tfrac{1}{2}$ unohtuu, vauhti ja säde jäävät tekijällä $\\sqrt{2} \\approx 1{,}41$ liian pieniksi: $4{,}57\\,\\text{cm} \\cdot \\sqrt{2} = 6{,}46\\,\\text{cm}$."
         },
         {
-          "text": "Jännite olisi pitänyt sijoittaa kilovoltteina eli lukuna $2{,}0$ eikä volteissa.",
+          "text": "Jännite olisi pitänyt sijoittaa kilovoltteina eli lukuna $2{,}0$ eikä voltteina.",
           "feedback": "SI-yksikköinen jännite on volteissa ($2{,}0\\,\\text{kV} = 2000\\,\\text{V}$), ja opiskelija käytti sitä oikein. Virhe on energiayhtälössä."
         },
         {
@@ -454,10 +454,10 @@
       "prompt": "CERNin LHC-kiihdyttimessä protonit kiertävät $26{,}7\\,\\text{km}$:n pituista rengasta. Selitä, miksi protonien energiaa kasvatetaan sähkökentillä eikä magneeteilla ja miksi suuremman energian kiihdytin tarvitsee voimakkaammat magneetit tai suuremman renkaan.",
       "model": "Magneettinen voima on aina kohtisuorassa protonin nopeutta vastaan, joten se ei tee työtä eikä voi kasvattaa protonin liike-energiaa. Energiaa kasvattaa sähkökenttä: aina kun protoni kulkee kiihdytysvälin jännitteen $U$ yli, kenttä tekee siihen työn $qU$. Magneettien tehtävä on taivuttaa protonien rata renkaaksi. Radan säde on $r = mv : (|q|B)$, joten nopeampi protoni kaartuu loivemmin. Jotta se pysyisi samassa renkaassa, kenttää $B$ on vahvistettava. Kun magneettien kenttää ei voi enää kasvattaa, suurempi energia vaatii suuremman säteen eli suuremman renkaan. Lähellä valon nopeutta kaava muuttuu suhteellisuusteorian mukaiseksi, mutta periaate on sama.",
       "criteria": [
-        "Sanon, että magneettinen voima on kohtisuorassa nopeutta vastaan eikä siksi tee työtä tai muuta vauhtia.",
-        "Sanon, että sähkökenttä kasvattaa energiaa, koska se tekee protoniin työn $qU$.",
-        "Käytän säteen kaavaa $r = mv : (|q|B)$: suurempi vauhti vaatii voimakkaamman kentän tai suuremman säteen.",
-        "Erotan magneettien tehtävän (radan taivutus) sähkökenttien tehtävästä (kiihdytys)."
+        "Sanoin, että magneettinen voima on kohtisuorassa nopeutta vastaan eikä siksi tee työtä tai muuta vauhtia.",
+        "Sanoin, että sähkökenttä kasvattaa energiaa, koska se tekee protoniin työn $qU$.",
+        "Käytin säteen kaavaa $r = mv : (|q|B)$: suurempi vauhti vaatii voimakkaamman kentän tai suuremman säteen.",
+        "Erotin magneettien tehtävän (radan taivutus) sähkökenttien tehtävästä (kiihdytys)."
       ]
     },
     {

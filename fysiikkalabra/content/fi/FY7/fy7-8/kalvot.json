@@ -76,7 +76,7 @@
 
     {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: sähköaseman muuntaja", "box": "Ratkaisu 1", "cols": "c64", "pen": false,
      "left": [
-       {"h": "a) Jännitteet suhtautuvat kuten kierrokset"},
+       {"h": "a) Jännitteiden suhde = kierrosten suhde"},
        {"math": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2} \\;\\Rightarrow\\; N_1 = \\frac{N_2 U_1}{U_2}"},
        {"math": "N_1 = \\frac{360 \\cdot 110\\,\\text{kV}}{20\\,\\text{kV}} = {n:ex-N1:4}"},
        {"h": "b) Teho säilyy"},

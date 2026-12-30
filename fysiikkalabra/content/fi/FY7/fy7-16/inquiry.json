@@ -78,7 +78,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: käämin koko",
-      "prompt": "Vastaanotinkäämin säde on $20\\,\\text{mm}$, ja se on $20\\,\\text{mm}$:n päässä lähetinkäämistä. Lähetinkäämin säde voi olla $10\\,\\text{mm}$, $20\\,\\text{mm}$ tai $40\\,\\text{mm}$, ja kierrokset ja virta ovat samat. Millä lähetinkäämillä vastaanotinkäämin jännite on suurin?",
+      "prompt": "Vastaanotinkäämin säde on $20\\,\\text{mm}$, ja se on $20\\,\\text{mm}$:n päässä lähetinkäämistä. Lähetinkäämin säde voi olla $10\\,\\text{mm}$, $20\\,\\text{mm}$ tai $40\\,\\text{mm}$, ja kierrosten lukumäärä ja virta ovat samat. Millä lähetinkäämillä vastaanotinkäämin jännite on suurin?",
       "justify": true,
       "reveal": {
         "after": "koe-2",
@@ -87,7 +87,7 @@
       "choices": [
         {
           "text": "Pienellä käämillä, koska se keskittää kentän pienelle alueelle.",
-          "feedback": "Mallissa käy toisin: säteen $10\\,\\text{mm}$ käämillä jännite oli vain $0{,}285\\,\\text{V}$. Pienen käämin kenttäviivat kääntyvät takaisin hyvin lähellä käämiä, joten $20\\,\\text{mm}$:n päähän ulottuu vähän vuota."
+          "feedback": "Mallissa käy toisin: käämillä, jonka säde on $10\\,\\text{mm}$, jännite oli vain $0{,}285\\,\\text{V}$. Pienen käämin kenttäviivat kääntyvät takaisin hyvin lähellä käämiä, joten $20\\,\\text{mm}$:n päähän ulottuu vähän vuota."
         },
         {
           "text": "Vastaanottimen kokoisella käämillä, koska samankokoiset käämit sopivat parhaiten yhteen.",
@@ -96,10 +96,10 @@
         {
           "text": "Suurella käämillä, koska sen kenttä ulottuu kauemmas.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: säteen $40\\,\\text{mm}$ käämillä jännite oli $1{,}23\\,\\text{V}$, kun $20\\,\\text{mm}$:n käämillä se oli $0{,}869\\,\\text{V}$ ja $10\\,\\text{mm}$:n käämillä $0{,}285\\,\\text{V}$. Suuren käämin kenttäviivat kaartuvat laajemmin ja ulottuvat kauemmas. Kasvu ei kuitenkaan jatku loputtomiin: säteellä $35\\,\\text{mm}$ jännite on $1{,}25\\,\\text{V}$ ja säteellä $40\\,\\text{mm}$ jo hieman pienempi, joten kullakin etäisyydellä on oma paras käämin koko."
+          "feedback": "Mallissa käy juuri näin: käämillä, jonka säde on $40\\,\\text{mm}$, jännite oli $1{,}23\\,\\text{V}$, kun $20\\,\\text{mm}$:n käämillä se oli $0{,}869\\,\\text{V}$ ja $10\\,\\text{mm}$:n käämillä $0{,}285\\,\\text{V}$. Suuren käämin kenttäviivat kaartuvat laajemmin ja ulottuvat kauemmas. Kasvu ei kuitenkaan jatku loputtomiin: säteellä $35\\,\\text{mm}$ jännite on $1{,}25\\,\\text{V}$ ja säteellä $40\\,\\text{mm}$ jo hieman pienempi, joten kullakin etäisyydellä on oma paras käämin koko."
         },
         {
-          "text": "Kaikilla yhtä suuri, koska kierrokset ja virta ovat samat.",
+          "text": "Kaikilla yhtä suuri, koska kierrosten lukumäärä ja virta ovat samat.",
           "feedback": "Mallissa käy toisin: jännite vaihteli arvosta $0{,}285\\,\\text{V}$ arvoon $1{,}23\\,\\text{V}$. Vuo vastaanottimen läpi riippuu siitä, miten kenttä jakautuu tilaan, ja se riippuu käämin koosta."
         }
       ]
@@ -152,7 +152,7 @@
       "choices": [
         {
           "text": "Lähes kaikki, koska kokonaisheijastuminen ei hukkaa valoa.",
-          "feedback": "Kokonaisheijastuminen ei hukkaa valoa, mutta lasi itse vaimentaa sitä: osa valosta absorboituu ja osa siroaa. Vaimennus $0{,}18\\,\\text{dB/km}$ antaa $100\\,\\text{km}$:n matkalla $18\\,\\text{dB}$, joten perille saapuu noin $1{,}6\\,\\%$ tehosta."
+          "feedback": "Kokonaisheijastuminen ei hukkaa valoa, mutta lasi itse vaimentaa sitä: osa valosta absorboituu ja osa siroaa. Kun vaimennuskerroin on $0{,}18\\,\\text{dB/km}$, vaimennus $100\\,\\text{km}$:n matkalla on $18\\,\\text{dB}$, joten perille saapuu noin $1{,}6\\,\\%$ tehosta."
         },
         {
           "text": "Noin puolet, koska lasi on läpinäkyvää ja vaimentaa valoa vain vähän.",
@@ -174,7 +174,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Langattoman laturin lähetinkäämi ja puhelimen vastaanotinkäämi sivulta leikattuina. Muuta käämien etäisyyttä ja lähetinkäämin kokoa ja seuraa vastaanotinkäämin jännitettä.",
-      "howto": "Säädä käämien välistä etäisyyttä $z$ ja lähetinkäämin sädettä $R_1$. Vastaanotinkäämin säde on aina $20\\,\\text{mm}$. Vihreät viivat ovat lähetinkäämin magneettikentän kenttäviivoja hetkellä, jolloin virta on suurimmillaan. Viivat on piirretty niin, että jokaisen kahden viivan väliin jää yhtä suuri vuo, joten vastaanottimen läpi kulkevien viivojen määrä kertoo vuon suuruuden likimain. Jos yhtään viivaa ei kulje läpi, vuo on pieni mutta ei nolla. Ne viivat, jotka kulkevat vastaanottimen läpi, on piirretty tummemmin. Oikealla kuvaaja näyttää jännitteen huippuarvon $e_0$ etäisyyden funktiona valitulla lähetinkäämillä, ja piste on nykyinen etäisyys. Lukemissa näet vuon huippuarvon $\\Phi_0$ vastaanotinkäämin yhden kierroksen läpi, jännitteen huippuarvon $e_0$ ja sen, kuinka monta prosenttia $e_0$ on saman käämin arvosta $3\\,\\text{mm}$:n etäisyydellä.",
+      "howto": "Säädä käämien välistä etäisyyttä $z$ ja lähetinkäämin sädettä $R_1$. Vastaanotinkäämin säde on aina $20\\,\\text{mm}$. Vihreät viivat ovat lähetinkäämin magneettikentän kenttäviivoja hetkellä, jolloin virta on suurimmillaan. Viivat on piirretty niin, että vierekkäisten viivojen väliin jää aina yhtä suuri vuo, joten vastaanottimen läpi kulkevien viivojen määrä kertoo vuon suuruuden likimain. Jos yhtään viivaa ei kulje läpi, vuo on pieni mutta ei nolla. Ne viivat, jotka kulkevat vastaanottimen läpi, on piirretty tummemmin. Oikealla kuvaaja näyttää jännitteen huippuarvon $e_0$ etäisyyden funktiona valitulla lähetinkäämillä, ja piste on nykyinen etäisyys. Lukemissa näet vuon huippuarvon $\\Phi_0$ vastaanotinkäämin yhden kierroksen läpi, jännitteen huippuarvon $e_0$ ja sen, kuinka monta prosenttia $e_0$ on saman käämin arvosta $3\\,\\text{mm}$:n etäisyydellä.",
       "model": "Kummassakin käämissä on $10$ kierrosta, ja kierrokset ajatellaan ohuiksi ympyröiksi käämin säteellä. Käämit ovat samalla akselilla, eli vastaanotin on suoraan lähettimen yläpuolella. Lähetinkäämissä kulkee sinimuotoinen vaihtovirta, jonka huippuarvo on $1{,}0\\,\\text{A}$ ja taajuus $140\\,\\text{kHz}$, ja virta pysyy samana kaikilla etäisyyksillä. Vastaanotinkäämiä ei ole kytketty kuormaan, joten siinä ei kulje virtaa, eikä se muuta lähettimen kenttää. Käämien välissä on ilmaa: ferriittilevyjä ja puhelimen metalliosia ei ole mallissa. Kuva on mittakaavassa. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Malli laskee lähetinkäämin magneettikentän ja laskee yhteen sen vuon vastaanotinkäämin yhden kierroksen ympäröimän pinnan läpi. Tulos on vuon huippuarvo $\\Phi_0$, joka riippuu käämien säteistä ja etäisyydestä $z$. Koska virta vaihtelee sinimuotoisesti, myös vuo vaihtelee sinimuotoisesti samalla taajuudella. Vastaanotinkäämin jännitteen huippuarvo on siksi sama kuin generaattorissa:\n\n$$e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$$\n\nmissä $N_2 = 10$ on vastaanotinkäämin kierrosten lukumäärä ja $f = 140\\,\\text{kHz}$. Prosenttiluku on $e_0$ jaettuna saman lähetinkäämin jännitteellä etäisyydellä $3\\,\\text{mm}$."
     },
@@ -183,7 +183,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: etäisyys",
-      "intro": "Testaa ennuste 1. Lähetinkäämin säde on $20\\,\\text{mm}$; muuta vain etäisyyttä $z$. Kirjaa ainakin etäisyydet $3\\,\\text{mm}$, $10\\,\\text{mm}$, $20\\,\\text{mm}$ ja $30\\,\\text{mm}$. Seuraa myös, montako kenttäviivaa kulkee vastaanottimen läpi.",
+      "intro": "Testaa ennuste 1. Lähetinkäämin säde on $20\\,\\text{mm}$; muuta vain etäisyyttä $z$. Kirjaa mittaukset ainakin etäisyyksillä $3\\,\\text{mm}$, $10\\,\\text{mm}$, $20\\,\\text{mm}$ ja $30\\,\\text{mm}$. Seuraa myös, montako kenttäviivaa kulkee vastaanottimen läpi.",
       "initial": {
         "z": 3,
         "R1": 20
@@ -240,7 +240,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: lähetinkäämin koko",
-      "intro": "Testaa ennuste 2. Etäisyys on $20\\,\\text{mm}$; muuta vain lähetinkäämin sädettä $R_1$. Kirjaa ainakin säteet $10\\,\\text{mm}$, $20\\,\\text{mm}$, $30\\,\\text{mm}$, $35\\,\\text{mm}$ ja $40\\,\\text{mm}$. Katso, miltä kenttäviivat näyttävät suurella ja pienellä käämillä.",
+      "intro": "Testaa ennuste 2. Etäisyys on $20\\,\\text{mm}$; muuta vain lähetinkäämin sädettä $R_1$. Kirjaa mittaukset ainakin säteillä $10\\,\\text{mm}$, $20\\,\\text{mm}$, $30\\,\\text{mm}$, $35\\,\\text{mm}$ ja $40\\,\\text{mm}$. Katso, miltä kenttäviivat näyttävät suurella ja pienellä käämillä.",
       "initial": {
         "z": 20,
         "R1": 10
@@ -316,7 +316,7 @@
         "unit": "%",
         "tolerance": 0.02,
         "hints": [
-          "Vertaa rivien johtolaturi ja latausalusta, puhelin kohdallaan, energioita.",
+          "Vertaa energioita riveiltä ”johtolaturi” ja ”latausalusta, puhelin kohdallaan”.",
           "Lisäys prosentteina on erotus jaettuna johtolaturin energialla ja kerrottuna sadalla.",
           "$$\\begin{aligned} &(21{,}01\\,\\text{Wh} - 14{,}26\\,\\text{Wh}) \\\\ &: 14{,}26\\,\\text{Wh} \\end{aligned}$$."
         ],
@@ -376,7 +376,7 @@
       "prompt": "Opiskelija kirjoittaa: ”$10\\,\\text{dB}$:n vaimennus pienentää tehon kymmenesosaan. Kun vaimennus kaksinkertaistuu $20\\,\\text{dB}$:iin, tehosta jää kaksikymmenesosa eli $5\\,\\%$.” Missä on virhe?",
       "choices": [
         {
-          "text": "Jokainen $10\\,\\text{dB}$ jakaa tehon kymmenellä, joten $20\\,\\text{dB}$ jättää sadasosan eli $1\\,\\%$.",
+          "text": "Jokainen $10\\,\\text{dB}$ jakaa tehon kymmenellä, joten $20\\,\\text{dB}$:n jälkeen tehosta on jäljellä sadasosa eli $1\\,\\%$.",
           "correct": true,
           "feedback": "Oikein. Desibelit lasketaan yhteen, mutta tehojen suhteet kerrotaan: kaksi peräkkäistä $10\\,\\text{dB}$:n osaa pienentävät tehon ensin kymmenesosaan ja sitten siitä kymmenesosaan. $P : P_0 = 10^{-2} = 0{,}01$."
         },
@@ -488,10 +488,10 @@
       "prompt": "Selitä, miten langaton laturi siirtää energiaa puhelimeen, vaikka niiden välillä ei ole johtoa. Selitä myös, miksi lataus heikkenee, kun puhelin nostetaan alustalta.",
       "model": "Laturin lähetinkäämissä kulkee vaihtovirta, joka synnyttää vaihtuvan magneettikentän. Osa kentän vuosta kulkee puhelimen vastaanotinkäämin läpi. Koska vuo muuttuu jatkuvasti, vastaanotinkäämiin indusoituu induktiolain mukaan vaihtojännite, jolla puhelin lataa akkunsa. Laite on kuin muuntaja ilman rautasydäntä. Lähetinkäämin kenttäviivat kiertävät sen johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kun puhelin nostetaan, yhä pienempi osa vuosta kulkee vastaanottimen läpi, joten jännite pienenee jyrkästi. Silloin osa energiasta muuttuu vain käämien sisäenergiaksi, ja lataus heikkenee tai katkeaa.",
       "criteria": [
-        "Kerron, että lähetinkäämin vaihtovirta synnyttää vaihtuvan magneettikentän ja vuon.",
-        "Selitän, että muuttuva vuo vastaanotinkäämin läpi indusoi siihen jännitteen.",
-        "Selitän, että etäisyyden kasvaessa yhä pienempi osa vuosta kulkee vastaanottimen läpi.",
-        "Kerron, että jännite ja siirtyvä teho pienenevät siksi jyrkästi."
+        "Kerroin, että lähetinkäämin vaihtovirta synnyttää vaihtuvan magneettikentän ja vuon.",
+        "Selitin, että muuttuva vuo vastaanotinkäämin läpi indusoi siihen jännitteen.",
+        "Selitin, että etäisyyden kasvaessa yhä pienempi osa vuosta kulkee vastaanottimen läpi.",
+        "Kerroin, että jännite ja siirtyvä teho pienenevät siksi jyrkästi."
       ],
       "optional": true
     },

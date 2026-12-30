@@ -107,7 +107,7 @@
       "unit": "cm",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Hiukkasten ominaisuuksia*."
+        "Arvo löytyy MAFY-taulukosta *Hiukkasten ominaisuuksia*."
       ]
     }
   ],
@@ -158,7 +158,7 @@
     {
       "id": "fy7-2-L2-05",
       "level": 2,
-      "text": "Tyhjiökammiossa on homogeeninen magneettikenttä, jonka magneettivuon tiheys on $0{,}050\\,\\text{T}$ ja joka osoittaa paperiin sisään. Kolme ionia tulee kammioon vasemmalta oikealle samalla vauhdilla $2{,}0 \\cdot 10^{5}\\,\\text{m/s}$, ja jokaisen varauksen suuruus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Paikkaherkkä ilmaisin kirjaa ratojen kaartumissuunnan paperin tasossa ja ympyräradan säteen; tulokset ovat taulukossa (esimerkkiaineisto). Protonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$.\n\na) Päättele, onko kunkin ionin varaus positiivinen vai negatiivinen.\n\nb) Laske radan 1 ionin suhde $m : q$ ja vertaa sitä protonin arvoon. Mikä ioni se voi olla?\n\nc) Kuinka monta kertaa suurempi on radan 3 ionin suhde $m : q$ kuin radan 1 ionin? Lue säteet taulukosta.\n\nAnna vastauskenttään kohdan b) suhde $m : q$ muodossa $\\ldots \\cdot 10^{-8}\\,\\text{kg/C}$.",
+      "text": "Tyhjiökammiossa on homogeeninen magneettikenttä, jonka magneettivuon tiheys on $0{,}050\\,\\text{T}$ ja joka osoittaa paperiin sisään. Kolme ionia tulee kammioon vasemmalta oikealle samalla vauhdilla $2{,}0 \\cdot 10^{5}\\,\\text{m/s}$, ja jokaisen varauksen suuruus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Paikkaherkkä ilmaisin kirjaa ratojen kaartumissuunnan paperin tasossa ja ympyräradan säteen; tulokset ovat taulukossa (esimerkkiaineisto). Protonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$.\n\na) Päättele, onko kunkin ionin varaus positiivinen vai negatiivinen.\n\nb) Laske radan 1 ionin suhde $m : q$ ja vertaa sitä protonin arvoon. Mikä ioni se voi olla?\n\nc) Kuinka monta kertaa niin suuri on radan 3 ionin suhde $m : q$ kuin radan 1 ionin? Lue säteet taulukosta.\n\nAnna vastauskenttään kohdan b) suhde $m : q$ muodossa $\\ldots \\cdot 10^{-8}\\,\\text{kg/C}$.",
       "kind": [
         "data",
         "reasoning"
@@ -196,7 +196,7 @@
       "id": "fy7-2-L2-06",
       "level": 2,
       "core": true,
-      "text": "Massaspektrometrin ilmaisimelle osuu magnesiumia muistuttavan ionisuihkun ioneja kolmeen kohtaan A, B ja C (esimerkkiaineisto). Kaikilla ioneilla on sama varaus $e$, ne ovat kulkeneet nopeusvalitsimen läpi samalla vauhdilla ja kulkevat samassa magneettikentässä puoliympyrän, joten osumakohdan etäisyys raosta on radan halkaisija $d = 2r$. Kohdan A ionin massa on tunnettu, $24{,}0\\,\\text{u}$. Taulukossa on osumakohtien etäisyys raosta ja ilmaisimeen kertynyt osumien lukumäärä $N$, joka on verrannollinen isotoopin osuuteen ionilähteessä.\n\na) Päättele osumakohtien B ja C ionien massat atomimassayksikköinä.\n\nb) Laske, kuinka monta prosenttia ioneista osui kohtaan A.\n\nAnna vastauskenttään kohdan b) tulos prosentteina.",
+      "text": "Massaspektrometrillä tutkitaan ioneja, joiden massat muistuttavat magnesiumin isotooppien massoja. Ionit osuvat ilmaisimella kolmeen kohtaan A, B ja C (esimerkkiaineisto). Kaikilla ioneilla on sama varaus $e$, ne ovat kulkeneet nopeusvalitsimen läpi samalla vauhdilla ja kulkevat samassa magneettikentässä puoliympyrän, joten osumakohdan etäisyys raosta on radan halkaisija $d = 2r$. Kohdan A ionin massa on tunnettu, $24{,}0\\,\\text{u}$. Taulukossa on osumakohtien etäisyys raosta ja ilmaisimeen kertynyt osumien lukumäärä $N$, joka on verrannollinen isotoopin osuuteen ionilähteessä.\n\na) Päättele osumakohtien B ja C ionien massat atomimassayksikköinä.\n\nb) Laske, kuinka monta prosenttia ioneista osui kohtaan A.\n\nAnna vastauskenttään kohdan b) tulos prosentteina.",
       "kind": [
         "data",
         "reasoning"
@@ -233,7 +233,7 @@
     {
       "id": "fy7-2-L2-07",
       "level": 2,
-      "text": "Oppilas väittää: ”Magneettikentässä ympyrärataa kiertävä hiukkanen kiertää kierroksen nopeammin, kun sen vauhti kasvaa, koska kehä kuljetaan nopeammin.” Mikä on oppilaan päättelyn virhe?",
+      "text": "Opiskelija väittää: ”Magneettikentässä ympyrärataa kiertävä hiukkanen kiertää kierroksen nopeammin, kun sen vauhti kasvaa, koska kehä kuljetaan nopeammin.” Mikä on opiskelijan päättelyn virhe?",
       "kind": [
         "error",
         "concept"
@@ -248,11 +248,11 @@
         },
         {
           "text": "Säde pienenee vauhdin kasvaessa, koska suurempi voima kaartaa rataa tiukemmin ja kehä lyhenee.",
-          "feedback": "Voima $|q|vB$ kasvaa kyllä vauhdin mukana, mutta ympyräliike vaatisi keskeisvoimalta $mv^2 : r$, joka kasvaa vauhdin neliönä. Siksi nopeampi hiukkanen kaartuu loivemmin: säde $r = mv : (|q|B)$ kasvaa vauhdin mukana."
+          "feedback": "Voima $|q|vB$ kasvaa kyllä vauhdin mukana, mutta samalla säteellä ympyräliike vaatisi keskeisvoiman $mv^2 : r$, joka kasvaa vauhdin neliön mukana. Siksi nopeampi hiukkanen kaartuu loivemmin: säde $r = mv : (|q|B)$ kasvaa vauhdin mukana."
         },
         {
           "text": "Säde kasvaa vauhtia nopeammin, joten kehä pitenee enemmän ja kierrokseen kuluu enemmän aikaa.",
-          "feedback": "Säde on suoraan verrannollinen vauhtiin, $r \\propto v$, ei sitä jyrkempi. Kaksinkertainen vauhti antaa täsmälleen kaksinkertaisen säteen ja kehän, joten matkan pidentyminen kumoaa vauhdin kasvun täsmälleen."
+          "feedback": "Säde on suoraan verrannollinen vauhtiin, $r \\propto v$, eikä se kasva vauhtia jyrkemmin. Kaksinkertainen vauhti antaa täsmälleen kaksinkertaisen säteen ja kehän, joten matkan pidentyminen kumoaa vauhdin kasvun täsmälleen."
         },
         {
           "text": "Säde kasvaa samassa suhteessa kuin vauhti, joten kehä pitenee yhtä paljon ja kierrosaika pysyy samana.",
@@ -309,7 +309,7 @@
     {
       "id": "fy7-2-L2-10",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://www.ilmatieteenlaitos.fi/revontulet-ja-avaruussaa\" target=\"_blank\" rel=\"noopener\">Ilmatieteen laitos – Revontulet ja avaruussää</a> (luettu 16. marraskuuta 2026)\n\nMitä revontulet kertovat Maan magneettikentästä? Sivun pylväskaavio \"Magneettinen aktiivisuus kuluneen vuorokauden aikana\" näyttää R-luvun, joka kuvaa Maan magneettikentän vaihtelun nopeutta mittausasemalla. Sivulta avautuva <a href=\"https://www.ilmatieteenlaitos.fi/avaruussaatiedotuksen-tulkintaohje\" target=\"_blank\" rel=\"noopener\">Revontuliennusteen tulkintaohje</a> kertoo, miten R-lukua ja sen kahta kynnysarvoa tulkitaan. Aineisto päivittyy jatkuvasti, joten kirjaa havaintosi päivämäärä ja kellonaika. Jos et voi käyttää kaaviota, käytä alla olevaa taulukkoa. Se on keksitty esimerkkiaineisto yhden mittausaseman illasta, ja oletetaan, että tämän aseman alempi kynnysarvo on $200$ ja ylempi $400$.\n\na) Kuvaile R-luvun vaihtelua valitsemallasi mittausjaksolla: milloin magneettikenttä vaihteli nopeimmin, ja milloin R-luku ylitti kynnysarvot? Tulkintaohjeen mukaan R-luku muuttuu magneettikentän muutosnopeudeksi yksikössä $\\text{nT/s}$, kun se jaetaan luvulla $1350$. Laske jakson suurinta R-lukua vastaava muutosnopeus.\n\nb) Selitä, miten Auringosta saapuvat varatut hiukkaset ja Maan magneettikenttä liittyvät revontulten syntymiseen. Laske selityksen tueksi ympyräradan säde protonille, joka liikkuu aurinkotuulen tyypillisellä vauhdilla $4{,}0 \\cdot 10^{5}\\,\\text{m/s}$ kohtisuorassa magneettikenttää vastaan kohdassa, jossa magneettivuon tiheys on $50\\,\\mu\\text{T}$. Arvo on Maan kentän suuruus maanpinnan lähellä Suomessa. Protonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Vertaa sädettä Maan säteeseen, joka on noin $6370\\,\\text{km}$.\n\nc) Arvioi, mitä R-luvun mittaustuloksista voidaan päätellä revontulten esiintymisestä. Käytä kynnysarvoja ja tulkintaohjetta.\n\nd) Selitä, miksi voimakas geomagneettinen häiriö ei takaa, että revontulet näkyvät tietyllä havaintopaikalla. Anna vähintään kolme syytä.\n\nVastaa laatikkoon kohdan b) ympyräradan säde metreinä.",
+      "text": "Aineisto: <a href=\"https://www.ilmatieteenlaitos.fi/revontulet-ja-avaruussaa\" target=\"_blank\" rel=\"noopener\">Ilmatieteen laitos – Revontulet ja avaruussää</a> (luettu 16. marraskuuta 2026)\n\nMitä revontulet kertovat Maan magneettikentästä? Sivun pylväskaavio \"Magneettinen aktiivisuus kuluneen vuorokauden aikana\" näyttää R-luvun, joka kuvaa Maan magneettikentän vaihtelun nopeutta mittausasemalla. Sivulta avautuva <a href=\"https://www.ilmatieteenlaitos.fi/avaruussaatiedotuksen-tulkintaohje\" target=\"_blank\" rel=\"noopener\">Revontuliennusteen tulkintaohje</a> kertoo, miten R-lukua ja sen kahta kynnysarvoa tulkitaan. Aineisto päivittyy jatkuvasti, joten kirjaa havaintosi päivämäärä ja kellonaika. Jos et voi käyttää kaaviota, käytä tehtävän taulukkoa. Se on keksitty esimerkkiaineisto yhden mittausaseman illasta, ja oletetaan, että tämän aseman alempi kynnysarvo on $200$ ja ylempi $400$.\n\na) Kuvaile R-luvun vaihtelua valitsemallasi mittausjaksolla: milloin magneettikenttä vaihteli nopeimmin, ja milloin R-luku ylitti kynnysarvot? Tulkintaohjeen mukaan R-luku muuttuu magneettikentän muutosnopeudeksi yksikössä $\\text{nT/s}$, kun se jaetaan luvulla $1350$. Laske jakson suurinta R-lukua vastaava muutosnopeus.\n\nb) Selitä, miten Auringosta saapuvat varatut hiukkaset ja Maan magneettikenttä liittyvät revontulten syntymiseen. Laske selityksen tueksi ympyräradan säde protonille, joka liikkuu aurinkotuulen tyypillisellä vauhdilla $4{,}0 \\cdot 10^{5}\\,\\text{m/s}$ kohtisuorassa magneettikenttää vastaan kohdassa, jossa magneettivuon tiheys on $50\\,\\mu\\text{T}$. Arvo on Maan kentän suuruus maanpinnan lähellä Suomessa. Protonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Vertaa sädettä Maan säteeseen, joka on noin $6370\\,\\text{km}$.\n\nc) Arvioi, mitä R-luvun mittaustuloksista voidaan päätellä revontulten esiintymisestä. Käytä kynnysarvoja ja tulkintaohjetta.\n\nd) Selitä, miksi voimakas geomagneettinen häiriö ei takaa, että revontulet näkyvät tietyllä havaintopaikalla. Anna vähintään kolme syytä.\n\nKirjoita laatikkoon kohdan b) ympyräradan säde metreinä.",
       "kind": [
         "data",
         "reasoning",
@@ -363,7 +363,7 @@
     {
       "id": "fy7-2-L2-11",
       "level": 2,
-      "text": "Elektroni kiihdytetään levosta jännitteellä $300\\,\\text{V}$. Sitten se tulee kohtisuoraan homogeeniseen magneettikenttään, jonka magneettivuon tiheys on $1{,}0\\,\\text{mT}$. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Arvioi ensin päässä, minkä suuruusluokan säteisellä ympyräradalla elektroni kulkee. Vastaa metreinä.",
+      "text": "Elektroni kiihdytetään levosta jännitteellä $300\\,\\text{V}$. Sitten se tulee kohtisuoraan homogeeniseen magneettikenttään, jonka magneettivuon tiheys on $1{,}0\\,\\text{mT}$. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Arvioi ensin päässä, mitä suuruusluokkaa elektronin ympyräradan säde on. Vastaa metreinä.",
       "kind": [
         "model",
         "reasoning"
@@ -374,7 +374,7 @@
       "choices": [
         {
           "text": "$10^{-4}\\,\\text{m}$",
-          "feedback": "Tämä tulee, kun magneettivuon tiheys sijoitetaan lukuna $1{,}0$ eli tesloina: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 5{,}8\\cdot10^{-5}\\,\\text{m}$. Kentän suuruus on kuitenkin $1{,}0\\,\\text{mT} = 1{,}0\\cdot10^{-3}\\,\\text{T}$, ja se tekee säteestä tuhat kertaa suuremman."
+          "feedback": "Tämä tulee, kun magneettivuon tiheys sijoitetaan lukuna $1{,}0$ eli tesloina: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 5{,}8\\cdot10^{-5}\\,\\text{m}$. Kentän suuruus on kuitenkin $1{,}0\\,\\text{mT} = 1{,}0\\cdot10^{-3}\\,\\text{T}$, ja se tekee säteestä tuhatkertaisen."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
@@ -387,10 +387,10 @@
         },
         {
           "text": "$10^{0}\\,\\text{m}$",
-          "feedback": "Tämä tulee, kun massaksi otetaan protonin massa $1{,}673\\cdot10^{-27}\\,\\text{kg}$: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 2{,}5\\,\\text{m}$. Massa vaikuttaa tulokseen ($r \\propto \\sqrt{m}$), ja elektronin massa on noin $1840$ kertaa pienempi."
+          "feedback": "Tämä tulee, kun massaksi otetaan protonin massa $1{,}673\\cdot10^{-27}\\,\\text{kg}$: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 2{,}5\\,\\text{m}$. Massa vaikuttaa tulokseen ($r \\propto \\sqrt{m}$), ja elektronin massa on vain noin $\\tfrac{1}{1840}$ protonin massasta."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Jännite antaa elektronille liike-energian $eU = \\tfrac{1}{2}mv^2$, josta saadaan vauhti, ja sitten $r = mv : (eB)$.",
@@ -399,7 +399,7 @@
         },
         {
           "text": "Elektronin vauhti on $v = eU : m$, ja sitten $r = mv : (eB)$.",
-          "feedback": "Kaava ei ole oikea: energiasta $eU$ tulee $\\tfrac{1}{2}mv^2$, ei $mv$. Tulos olisi $v = 5{,}3\\cdot10^{13}\\,\\text{m/s}$, joka on moninkertainen valonnopeuteen verrattuna, ja $r = U : B = 3{,}0\\cdot10^{5}\\,\\text{m}$. Oikea vauhti on $1{,}0\\cdot10^{7}\\,\\text{m/s}$."
+          "feedback": "Kaava ei ole oikea: energiasta $eU$ tulee $\\tfrac{1}{2}mv^2$, ei $mv$. Tulos olisi $v = 5{,}3\\cdot10^{13}\\,\\text{m/s}$, joka on moninkertainen valon nopeuteen verrattuna, ja $r = U : B = 3{,}0\\cdot10^{5}\\,\\text{m}$. Oikea vauhti on $1{,}0\\cdot10^{7}\\,\\text{m/s}$."
         },
         {
           "text": "Massa ei vaikuta, joten käytetään tuttua protonin massaa $1{,}673\\cdot10^{-27}\\,\\text{kg}$.",
@@ -407,7 +407,7 @@
         },
         {
           "text": "Magneettivuon tiheys $1{,}0\\,\\text{mT}$ sijoitetaan kaavaan lukuna $1{,}0$.",
-          "feedback": "Yksiköt täytyy sovittaa yhteen: $1{,}0\\,\\text{mT} = 1{,}0\\cdot10^{-3}\\,\\text{T}$. Luvulla $1{,}0\\,\\text{T}$ säde olisi $5{,}8\\cdot10^{-5}\\,\\text{m}$, tuhat kertaa liian pieni."
+          "feedback": "Yksiköt täytyy sovittaa yhteen: $1{,}0\\,\\text{mT} = 1{,}0\\cdot10^{-3}\\,\\text{T}$. Luvulla $1{,}0\\,\\text{T}$ säde olisi $5{,}8\\cdot10^{-5}\\,\\text{m}$, vain tuhannesosa oikeasta."
         }
       ]
     }
@@ -439,7 +439,7 @@
     {
       "id": "fy7-2-L3-03",
       "level": 3,
-      "text": "Protoni ja alfahiukkanen kiihdytetään levosta samalla jännitteellä, ja sen jälkeen ne lentävät kohtisuoraan samaan magneettikenttään. Protonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $e$, alfahiukkasen massa $6{,}645 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $2e$. Kuinka monta kertaa suurempi on alfahiukkasen radan säde kuin protonin?",
+      "text": "Protoni ja alfahiukkanen kiihdytetään levosta samalla jännitteellä, ja sen jälkeen ne lentävät kohtisuoraan samaan magneettikenttään. Protonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $e$, alfahiukkasen massa $6{,}645 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $2e$. Kuinka monta kertaa niin suuri on alfahiukkasen radan säde kuin protonin?",
       "answer": 1.41,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -447,7 +447,7 @@
     {
       "id": "fy7-2-L3-04",
       "level": 3,
-      "text": "Massaspektrometrissä yksittäin positiivisesti varattuja ioneja ($q = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$) kiihdytetään levosta jännitteellä $U$. Sen jälkeen ne kulkevat kohtisuoraan homogeenista magneettikenttää vastaan, jonka magneettivuon tiheys on $0{,}200\\,\\text{T}$, puoliympyrän. Ionilähteessä on yhtä alkuainetta, joka on litium-7, natrium-23 tai kalium-39. Ionien ratasäde $r$ mitattiin eri kiihdytysjännitteillä (esimerkkiaineisto). Atomimassayksikkö on $1\\,\\text{u} = 1{,}661 \\cdot 10^{-27}\\,\\text{kg}$.\n\na) Johda yhtälö, joka kertoo, miten säteen neliö $r^2$ riippuu jännitteestä $U$.\n\nb) Piirrä mittauspisteistä kuvaaja, jossa vaaka-akselilla on $U$ ja pystyakselilla $r^2$, ja sovita pisteisiin suora (käsin sovitettu suora riittää). Määritä sen kulmakertoimesta ionin massa atomimassayksikköinä.\n\nc) Päättele, mikä ioni on kyseessä, ja perustele, miksi suoran pitää kulkea origon kautta.\n\nAnna vastauskenttään kohdan b) ionin massa yksikössä u.",
+      "text": "Massaspektrometrissä kerran ionisoituneita positiivisia ioneja ($q = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$) kiihdytetään levosta jännitteellä $U$. Sen jälkeen ne kulkevat puoliympyrän homogeenisessa magneettikentässä, joka on kohtisuorassa ionien nopeutta vastaan ja jonka magneettivuon tiheys on $0{,}200\\,\\text{T}$. Ionilähteessä on yhtä alkuainetta, joka on litium-7, natrium-23 tai kalium-39. Ionien ratasäde $r$ mitattiin eri kiihdytysjännitteillä (esimerkkiaineisto). Atomimassayksikkö on $1\\,\\text{u} = 1{,}661 \\cdot 10^{-27}\\,\\text{kg}$.\n\na) Johda yhtälö, joka kertoo, miten säteen neliö $r^2$ riippuu jännitteestä $U$.\n\nb) Piirrä mittauspisteistä kuvaaja, jossa vaaka-akselilla on $U$ ja pystyakselilla $r^2$, ja sovita pisteisiin suora (käsin sovitettu suora riittää). Määritä sen kulmakertoimesta ionin massa atomimassayksikköinä.\n\nc) Päättele, mikä ioni on kyseessä, ja perustele, miksi suoran pitää kulkea origon kautta.\n\nAnna vastauskenttään kohdan b) ionin massa yksikössä u.",
       "kind": [
         "data",
         "graph",

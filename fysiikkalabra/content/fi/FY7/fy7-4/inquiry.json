@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Kun kaiutin soittaa bassoa, sen kartion näkee liikkuvan edestakaisin. Pöytätuulettimen siivet lähtevät pyörimään heti, kun pistoke työnnetään seinään. Kumpaakaan ei kosketa, eikä kummassakaan ole palavaa polttoainetta. Molemmissa on kuitenkin magneetti ja johdin, jossa kulkee sähkövirta.",
+      "text": "Kun kaiutin soittaa bassoa, sen kartion näkee liikkuvan edestakaisin. Pöytätuulettimen siivet lähtevät pyörimään heti, kun pistoke työnnetään pistorasiaan. Kumpaakaan ei kosketa, eikä kummassakaan ole palavaa polttoainetta. Molemmissa on kuitenkin magneetti ja johdin, jossa kulkee sähkövirta.",
       "question": "Miten magneetti voi liikuttaa johdinta, jos johdin on kuparia, jota magneetti ei vedä puoleensa?"
     },
     {
@@ -82,7 +82,7 @@
       "choices": [
         {
           "text": "Se pysyy samana, koska virta, kenttä ja johtimen pituus ovat samat.",
-          "feedback": "Mallissa käy toisin: kohtisuorassa johtimessa muutos on $2{,}45\\,\\text{g}$, kulmassa $30^\\circ$ vain $1{,}22\\,\\text{g}$. Voimaa synnyttää vain kentän johtimeen kohtisuora komponentti $B \\sin\\alpha$, ja kentän suuntaiseen johtimeen voimaa ei synny lainkaan."
+          "feedback": "Mallissa käy toisin: kohtisuorassa johtimessa muutos on $2{,}45\\,\\text{g}$, kulmassa $30^\\circ$ vain $1{,}22\\,\\text{g}$. Voiman synnyttää vain kentän johdinta vastaan kohtisuora komponentti $B \\sin\\alpha$, ja kentän suuntaiseen johtimeen voimaa ei synny lainkaan."
         },
         {
           "text": "Se pienenee puoleen.",
@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain virta muuttuu",
-      "intro": "Testaa ennuste 1. Johdin on kohtisuorassa kenttää vastaan, magneetti ja johtimen pituus pysyvät samoina; muuta vain virtaa. Kirjaa ensin lukema ilman virtaa (nollalukema), sitten ainakin yksi positiivinen ja yksi negatiivinen virta (negatiivinen virta kulkee johtimessa vastakkaiseen suuntaan), esimerkiksi $3{,}0\\,\\text{A}$, $6{,}0\\,\\text{A}$, $-3{,}0\\,\\text{A}$ ja $-6{,}0\\,\\text{A}$. Laske jokaiselle riville lukeman muutos.",
+      "intro": "Testaa ennuste 1. Johdin on kohtisuorassa kenttää vastaan, ja magneetti ja johtimen pituus pysyvät samoina; muuta vain virtaa. Kirjaa ensin lukema ilman virtaa (nollalukema), sitten lukema ainakin yhdellä positiivisella ja yhdellä negatiivisella virralla (negatiivinen virta kulkee johtimessa vastakkaiseen suuntaan), esimerkiksi virroilla $3{,}0\\,\\text{A}$, $6{,}0\\,\\text{A}$, $-3{,}0\\,\\text{A}$ ja $-6{,}0\\,\\text{A}$. Laske jokaiselle riville lukeman muutos.",
       "initial": {
         "I": 0,
         "alpha": 90,
@@ -234,7 +234,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavaan $F = I l B \\sin\\alpha$. Palaa sitten alun kysymykseen: miten magneetti voi liikuttaa kuparijohdinta, jota se ei vedä puoleensa? Selitä samalla, miksi kaiuttimen kartio liikkuu edestakaisin eikä vain yhteen suuntaan.",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja kaavaan $F = I l B \\sin\\alpha$. Palaa sitten alun kysymykseen: miten magneetti voi liikuttaa kuparijohdinta, jota se ei vedä puoleensa? Selitä samalla, miksi kaiuttimen kartio liikkuu edestakaisin eikä vain yhteen suuntaan.",
       "predictions": [
         "ennuste-suunta",
         "ennuste-2"
@@ -257,9 +257,9 @@
       "prompt": "Homogeenisessa magneettikentässä $B = 0{,}30\\,\\text{T}$ on $20\\,\\text{cm}$ suoraa johdinta, jossa kulkee $5{,}0\\,\\text{A}$:n virta. Johtimen ja kentän välinen kulma on $30^\\circ$. Opiskelija laskee\n\n$$\\begin{aligned} F &= I l B \\cos 30^\\circ \\\\ &= 5{,}0\\,\\text{A} \\cdot 0{,}20\\,\\text{m} \\cdot 0{,}30\\,\\text{T} \\\\ &\\quad \\cdot 0{,}866 \\\\ &\\approx 0{,}26\\,\\text{N} \\end{aligned}$$\n\nMissä on virhe?",
       "choices": [
         {
-          "text": "Kaavassa pitää olla $\\sin\\alpha$, koska voimaa synnyttää kentän johtimeen kohtisuora komponentti. Oikea tulos on $0{,}15\\,\\text{N}$.",
+          "text": "Kaavassa pitää olla $\\sin\\alpha$, koska voiman synnyttää kentän johdinta vastaan kohtisuora komponentti. Oikea tulos on $0{,}15\\,\\text{N}$.",
           "correct": true,
-          "feedback": "Oikein. Kulma on johtimen ja kentän välinen, ja kentän johtimeen kohtisuora komponentti on $B \\sin\\alpha$. Siksi $$\\begin{aligned} F &= 5{,}0\\,\\text{A} \\cdot 0{,}20\\,\\text{m} \\cdot 0{,}30\\,\\text{T} \\cdot 0{,}5 \\\\ &= 0{,}15\\,\\text{N} \\end{aligned}$$. Tarkistus rajatapauksella: kentän suuntaisessa johtimessa ($\\alpha = 0^\\circ$) voiman on oltava nolla, mutta kosini antaisi suurimman voiman."
+          "feedback": "Oikein. Kulma on johtimen ja kentän välinen, ja kentän johdinta vastaan kohtisuora komponentti on $B \\sin\\alpha$. Siksi $$\\begin{aligned} F &= 5{,}0\\,\\text{A} \\cdot 0{,}20\\,\\text{m} \\cdot 0{,}30\\,\\text{T} \\cdot 0{,}5 \\\\ &= 0{,}15\\,\\text{N} \\end{aligned}$$. Tarkistus rajatapauksella: kentän suuntaisessa johtimessa ($\\alpha = 0^\\circ$) voiman on oltava nolla, mutta kosini antaisi suurimman voiman."
         },
         {
           "text": "Johtimen pituus olisi pitänyt sijoittaa senttimetreinä, $20\\,\\text{cm}$.",
@@ -289,7 +289,7 @@
       "mistakes": [
         {
           "value": 0.006,
-          "feedback": "Sijoitit etäisyyden $1{,}5$ ikään kuin se olisi metreinä. Etäisyys on $1{,}5\\,\\text{cm} = 1{,}5 \\cdot 0{,}01\\,\\text{m} = 0{,}015\\,\\text{m}$, joten voima on sata kertaa suurempi."
+          "feedback": "Sijoitit etäisyyden $1{,}5$ ikään kuin se olisi metreinä. Etäisyys on $1{,}5\\,\\text{cm} = 1{,}5 \\cdot 0{,}01\\,\\text{m} = 0{,}015\\,\\text{m}$, joten voima on satakertainen."
         },
         {
           "value": 3.77,
@@ -306,7 +306,7 @@
       "id": "harjoitukset",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävät käyttävät kaavaa $F = I l B \\sin\\alpha$ suoraan, tason 2 tehtävissä yhdistetään kaksi vaihetta, kuten johtimen kenttä ja voima, ja taso 3 vaatii päättelyä uudessa tilanteessa."
+      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävissä käytetään kaavaa $F = I l B \\sin\\alpha$ suoraan, tason 2 tehtävissä yhdistetään kaksi vaihetta, kuten johtimen kenttä ja voima, ja tason 3 tehtävissä tarvitaan päättelyä uudessa tilanteessa."
     },
     {
       "id": "check-1",
@@ -347,14 +347,14 @@
       "mistakes": [
         {
           "value": 0.346,
-          "feedback": "Käytit kosinia. Voimaa synnyttää kentän johtimeen kohtisuora komponentti $B \\sin\\alpha$; kentän suuntaiseen johtimeen ($\\alpha = 0^\\circ$) voimaa ei synny."
+          "feedback": "Käytit kosinia. Voiman synnyttää kentän johdinta vastaan kohtisuora komponentti $B \\sin\\alpha$; kentän suuntaiseen johtimeen ($\\alpha = 0^\\circ$) voimaa ei synny."
         },
         {
           "value": 0.4,
           "feedback": "Tämä on voima kohtisuorassa johtimessa. Kulmassa $30^\\circ$ voima on $\\sin 30^\\circ = 0{,}5$ kertaa tämä."
         }
       ],
-      "solution": "**Annettu:** $B = 0{,}20\\,\\text{T}$, $l = 0{,}50\\,\\text{m}$, $I = 4{,}0\\,\\text{A}$, johtimen ja kentän välinen kulma $\\alpha = 30^\\circ$\n\n**Kysytty:** johtimeen kohdistuva voima $F$ newtoneina\n\n**Periaate:** Kenttä on homogeeninen ja johdin suora, joten voima on $F = I l B \\sin\\alpha$. Johdin on vinossa, joten voimaa synnyttää vain kentän johtimeen kohtisuora komponentti $B \\sin\\alpha$.\n\n**Kaava:** $F = I l B \\sin\\alpha$\n\n**Muunnokset:** Ei tarvita: suureet ovat SI-yksiköissä, ja $\\text{A} \\cdot \\text{m} \\cdot \\text{T} = \\text{N}$.\n\n**Sijoitus:** $$\\begin{aligned} &F \\\\ &= 4{,}0\\,\\text{A} \\cdot 0{,}50\\,\\text{m} \\cdot 0{,}20\\,\\text{T} \\cdot \\sin 30^\\circ \\\\ &= 0{,}40\\,\\text{N} \\cdot 0{,}5 \\\\ &= 0{,}20\\,\\text{N} \\end{aligned}$$\n\n**Vastaus:** $0{,}20\\,\\text{N}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** Kohtisuorassa johtimessa voima olisi $0{,}40\\,\\text{N}$. Vinossa johtimessa sen on oltava pienempi, ja kulmassa $30^\\circ$ se on täsmälleen puolet, koska $\\sin 30^\\circ = 0{,}5$."
+      "solution": "**Annettu:** $B = 0{,}20\\,\\text{T}$, $l = 0{,}50\\,\\text{m}$, $I = 4{,}0\\,\\text{A}$, johtimen ja kentän välinen kulma $\\alpha = 30^\\circ$\n\n**Kysytty:** johtimeen kohdistuva voima $F$ newtoneina\n\n**Periaate:** Kenttä on homogeeninen ja johdin suora, joten voima on $F = I l B \\sin\\alpha$. Johdin on vinossa, joten voiman synnyttää vain kentän johdinta vastaan kohtisuora komponentti $B \\sin\\alpha$.\n\n**Kaava:** $F = I l B \\sin\\alpha$\n\n**Muunnokset:** Ei tarvita: suureet ovat SI-yksiköissä, ja $\\text{A} \\cdot \\text{m} \\cdot \\text{T} = \\text{N}$.\n\n**Sijoitus:** $$\\begin{aligned} &F \\\\ &= 4{,}0\\,\\text{A} \\cdot 0{,}50\\,\\text{m} \\cdot 0{,}20\\,\\text{T} \\cdot \\sin 30^\\circ \\\\ &= 0{,}40\\,\\text{N} \\cdot 0{,}5 \\\\ &= 0{,}20\\,\\text{N} \\end{aligned}$$\n\n**Vastaus:** $0{,}20\\,\\text{N}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** Kohtisuorassa johtimessa voima olisi $0{,}40\\,\\text{N}$. Vinossa johtimessa sen on oltava pienempi, ja kulmassa $30^\\circ$ se on täsmälleen puolet, koska $\\sin 30^\\circ = 0{,}5$."
     },
     {
       "id": "tarkistus-3",
@@ -364,10 +364,10 @@
       "prompt": "Selitä, miksi kaiuttimen kartio värähtelee samalla taajuudella kuin vahvistimen virta. Selitä myös, miksi kaiuttimen magneetin kenttä tehdään raossa säteittäiseksi.",
       "model": "Puhekela on magneetin raossa, ja kenttä kohdistaa kelan johtimeen voiman $F = I l B$ kelan akselin suuntaan. Voiman suunta riippuu virran suunnasta. Vahvistimen vaihtovirta vaihtaa suuntaansa signaalin tahdissa, joten voima työntää kelaa ja siihen kiinnitettyä kartiota vuorotellen eteen ja taakse samalla taajuudella. Kartio puristaa ja harventaa ilmaa, ja syntyy saman taajuuden ääniaalto. Homogeenisessa kentässä suljetun kelan vastakkaisiin puoliin kohdistuvat voimat olisivat vastakkaissuuntaiset ja kumoaisivat toisensa, joten kelaan ei kohdistuisi kokonaisvoimaa. Säteittäisessä kentässä kelan jokainen kohta on kohtisuorassa kenttää vastaan, joten jokaiseen kohtaan kohdistuu suurin mahdollinen voima ja kaikki voimat osoittavat samaan suuntaan, akselin suuntaan. Silloin kela liikkuu suoraan edestakaisin eikä kallistu.",
       "criteria": [
-        "Kerron, että kenttä kohdistaa virtaa kuljettavaan kelaan voiman ja että voiman suunta riippuu virran suunnasta.",
-        "Kytken vaihtovirran suunnan vaihtumisen kartion edestakaiseen liikkeeseen samalla taajuudella.",
-        "Selitän, että homogeenisessa kentässä kelan voimat kumoaisivat toisensa, mutta säteittäisessä kentässä kela on joka kohdassa kohtisuorassa kenttää vastaan, joten voimat ovat samansuuntaiset ja summautuvat.",
-        "Mainitsen, että kartion liike synnyttää ilmaan ääniaallon."
+        "Kerroin, että kenttä kohdistaa kelaan voiman, kun kelassa kulkee virta, ja että voiman suunta riippuu virran suunnasta.",
+        "Kytkin vaihtovirran suunnan vaihtumisen kartion edestakaiseen liikkeeseen samalla taajuudella.",
+        "Selitin, että homogeenisessa kentässä kelan voimat kumoaisivat toisensa, mutta säteittäisessä kentässä kela on joka kohdassa kohtisuorassa kenttää vastaan, joten voimat ovat samansuuntaiset ja summautuvat.",
+        "Mainitsin, että kartion liike synnyttää ilmaan ääniaallon."
       ],
       "optional": true
     },

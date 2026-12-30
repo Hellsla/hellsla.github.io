@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Luku aloittaa sähkömagnetismin: magneetin navat ja magneettinen dipoli, ferromagnetismi alkeisalueiden avulla, magneettikenttä ja kenttäviivat kompassin avulla, Maan magneettikenttä sekä magneettivuon tiheys $\\overline{B}$ teslan yksikkönä ja kenttien vektorisumma. Simulaatiossa opiskelija huomaa itse, että neula seuraa kenttäviivoja ja että magneetin kenttä heikkenee etäisyyden kasvaessa nopeasti.",
+  "contribution": "Luku aloittaa sähkömagnetismin: magneetin navat ja magneettinen dipoli, ferromagnetismi alkeisalueiden avulla, magneettikenttä ja kenttäviivat kompassin avulla, Maan magneettikenttä, magneettivuon tiheys $\\overline{B}$ ja sen yksikkö tesla sekä kenttien vektorisumma. Simulaatiossa opiskelija huomaa itse, että neula seuraa kenttäviivoja ja että magneetin kenttä heikkenee etäisyyden kasvaessa nopeasti.",
   "learn": [
     "selittämään magneetin napojen, alkeisalueiden ja magneettikentän avulla, miksi magneetti vetää rautaa ja kääntää kompassia.",
     "piirtämään ja tulkitsemaan sauvamagneetin ja Maan magneettikentän kenttäviivoja.",
@@ -15,7 +15,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Suunnistaja asettaa kompassin kartan päälle, ja neula kääntyy tottelevaisesti pohjoiseen. Kun hän laskee kompassin viereen taskulampun, jossa on pieni magneetti, neula kääntyy aivan toiseen suuntaan. Kun lamppu viedään pois, neula palaa pohjoiseen.",
-      "question": "Mikä kääntää kompassin neulaa, ja miksi magneetti voittaa sen kilpailun, kun se tuodaan lähelle?"
+      "question": "Mikä kääntää kompassin neulaa, ja miksi lähelle tuotu magneetti vaikuttaa neulaan enemmän kuin Maan magneettikenttä?"
     },
     {
       "id": "kertaus",
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kenttä heikkenee etäisyyden kasvaessa",
-      "intro": "Alkutila asettaa kompassin magneetin akselille itäpuolelle ($\\varphi = 0^\\circ$), magneetin pohjoisnavan itään ja Maan kentän mukaan. Muuta etäisyyttä $r$ ja kirjaa neulan suunta $\\theta$ ja magneetin kenttä $B_\\text{m}$. Kirjaa ainakin etäisyydet $10\\,\\text{cm}$, $12\\,\\text{cm}$, $14\\,\\text{cm}$ ja $20\\,\\text{cm}$.",
+      "intro": "Alkutilassa kompassi on magneetin akselilla itäpuolella ($\\varphi = 0^\\circ$), magneetin pohjoisnapa osoittaa itään ja Maan kenttä on mukana. Muuta etäisyyttä $r$ ja kirjaa neulan suunta $\\theta$ ja magneetin kenttä $B_\\text{m}$. Kirjaa ainakin etäisyydet $10\\,\\text{cm}$, $12\\,\\text{cm}$, $14\\,\\text{cm}$ ja $20\\,\\text{cm}$.",
       "initial": {
         "phi": 0,
         "magneetti": "ita",
@@ -165,13 +165,13 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "Laske taulukostasi, kuinka monta kertaa suurempi magneetin kenttä $B_\\text{m}$ on $10\\,\\text{cm}$:n etäisyydellä kuin $20\\,\\text{cm}$:n etäisyydellä.",
+        "prompt": "Laske taulukostasi, kuinka monta kertaa niin suuri magneetin kenttä $B_\\text{m}$ on $10\\,\\text{cm}$:n etäisyydellä kuin $20\\,\\text{cm}$:n etäisyydellä.",
         "answer": 10.4,
         "unit": "",
         "tolerance": 0.04,
         "hints": [
           "Etsi taulukosta rivit $r = 10\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$.",
-          "Kuinka monta kertaa suurempi -kysymykseen vastataan jakamalla: suurempi kenttä jaetaan pienemmällä.",
+          "Kun kysytään, kuinka monta kertaa niin suuri jokin on, suurempi kenttä jaetaan pienemmällä.",
           "$30{,}0\\,\\mu\\text{T} : 2{,}9\\,\\mu\\text{T}$"
         ],
         "mistakes": [
@@ -184,7 +184,7 @@
             "feedback": "Neljä olisi etäisyyden neliön mukainen heikkeneminen. Laske suhde taulukon arvoista $B_\\text{m}$: magneetin kenttä heikkenee vielä nopeammin."
           }
         ],
-        "solution": "**Annettu:** taulukosta mallin arvot $B_\\text{m} = 30{,}0\\,\\mu\\text{T}$, kun $r = 10\\,\\text{cm}$, ja $B_\\text{m} = 2{,}9\\,\\mu\\text{T}$, kun $r = 20\\,\\text{cm}$\n\n**Kysytty:** kenttien suhde $B_\\text{m}(10\\,\\text{cm}) : B_\\text{m}(20\\,\\text{cm})$, paljas luku\n\n**Periaate:** Kysymys kuinka monta kertaa suurempi ratkaistaan jakamalla suurempi arvo pienemmällä. Molemmat kentät ovat samalla suoralla magneetin akselilla, joten ne ovat samansuuntaisia ja niiden suuruuksia voi verrata suoraan.\n\n**Kaava:** $k = \\dfrac{B_1}{B_2}$, missä $B_1$ on kenttä $10\\,\\text{cm}$:n ja $B_2$ kenttä $20\\,\\text{cm}$:n päässä\n\n**Muunnokset:** Ei tarvita: molemmat kentät ovat mikrotesloina, ja yksikkö supistuu.\n\n**Sijoitus:** $k = \\dfrac{30{,}0\\,\\mu\\text{T}}{2{,}9\\,\\mu\\text{T}} = 10{,}3$\n\n**Vastaus:** noin $10$, kahdella merkitsevällä numerolla kuten lukema $2{,}9\\,\\mu\\text{T}$; tarkemmilla mallin arvoilla suhde on $10{,}4$.\n\n**Järkevyys:** Jos kenttä heikkenisi etäisyyden neliön mukaan, suhde olisi $2^2 = 4$, ja kääntäen verrannollisena etäisyyteen $2$. Saatu $10$ on lähellä lukua $2^3 = 8$ mutta hieman suurempi, koska $10\\,\\text{cm}$:n päässä magneetin lähempi napa vaikuttaa vielä selvästi enemmän kuin kauempi. Neulakin kertoo saman: kulma pieneni $65^\\circ$:sta noin $12^\\circ$:een."
+        "solution": "**Annettu:** taulukosta mallin arvot $B_\\text{m} = 30{,}0\\,\\mu\\text{T}$, kun $r = 10\\,\\text{cm}$, ja $B_\\text{m} = 2{,}9\\,\\mu\\text{T}$, kun $r = 20\\,\\text{cm}$\n\n**Kysytty:** kenttien suhde $B_\\text{m}(10\\,\\text{cm}) : B_\\text{m}(20\\,\\text{cm})$, paljas luku\n\n**Periaate:** Kenttien suhde saadaan jakamalla suurempi arvo pienemmällä. Molemmat kentät ovat samalla suoralla magneetin akselilla, joten ne ovat samansuuntaisia ja niiden suuruuksia voi verrata suoraan.\n\n**Kaava:** $k = \\dfrac{B_1}{B_2}$, missä $B_1$ on kenttä $10\\,\\text{cm}$:n ja $B_2$ kenttä $20\\,\\text{cm}$:n päässä\n\n**Muunnokset:** Ei tarvita: molemmat kentät ovat mikrotesloina, ja yksikkö supistuu.\n\n**Sijoitus:** $k = \\dfrac{30{,}0\\,\\mu\\text{T}}{2{,}9\\,\\mu\\text{T}} = 10{,}3$\n\n**Vastaus:** noin $10$, kahdella merkitsevällä numerolla kuten lukema $2{,}9\\,\\mu\\text{T}$; tarkemmilla mallin arvoilla suhde on $10{,}4$.\n\n**Järkevyys:** Jos kenttä heikkenisi etäisyyden neliön mukaan, suhde olisi $2^2 = 4$, ja kääntäen verrannollisena etäisyyteen $2$. Saatu $10$ on lähellä lukua $2^3 = 8$ mutta hieman suurempi, koska $10\\,\\text{cm}$:n päässä magneetin lähempi napa vaikuttaa vielä selvästi enemmän kuin kauempi. Neulakin kertoo saman: kulma pieneni $65^\\circ$:sta noin $12^\\circ$:een."
       }
     },
     {
@@ -265,9 +265,9 @@
       ],
       "prompt": "Selitä taulukoidesi avulla, mihin kompassin neula kääntyy magneetin lähellä ja miksi magneetin vaikutus neulaan heikkenee, kun kompassi viedään kauemmas. Käytä sanoja kenttäviiva, magneettikenttä ja Maan kenttä.",
       "criteria": [
-        "Vastaus kertoo, että neula kääntyy kokonaiskentän suuntaiseksi eli kenttäviivan suuntaiseksi ja että sen pohjoispää osoittaa kentän suuntaan.",
-        "Vastaus käyttää kokeen 2 tuloksia: magneetin ulkopuolella kenttä osoittaa pohjoisnavasta poispäin ja kohti etelänapaa, myös magneetin kyljessä magneetin suuntaisesti.",
-        "Vastaus käyttää kokeen 1 tuloksia: magneetin kenttä heikkenee $10\\,\\text{cm}$:stä $20\\,\\text{cm}$:iin noin kymmenesosaan, joten kauempana Maan kenttä määrää neulan suunnan."
+        "Kerroin, että neula kääntyy kokonaiskentän suuntaiseksi eli kenttäviivan suuntaiseksi ja että sen pohjoispää osoittaa kentän suuntaan.",
+        "Käytin kokeen 2 tuloksia: magneetin ulkopuolella kenttä osoittaa pohjoisnavasta poispäin ja kohti etelänapaa, myös magneetin kyljessä magneetin suuntaisesti.",
+        "Käytin kokeen 1 tuloksia: magneetin kenttä heikkenee noin kymmenesosaan, kun etäisyys kasvaa $10\\,\\text{cm}$:stä $20\\,\\text{cm}$:iin, joten kauempana Maan kenttä määrää neulan suunnan."
       ],
       "model": "Kompassin neula on pieni magneetti, joka kääntyy kokonaiskentän suuntaiseksi: sen pohjoispää osoittaa kentän suuntaan eli kenttäviivaa pitkin. Kokeessa 2 Maan kenttä oli poistettu. Akselilla magneetin itäpuolella neula osoitti itään, poispäin pohjoisnavasta, ja länsipuolella myös itään, kohti etelänapaa. Magneetin kyljessä neula osoitti länteen eli magneetin suuntaisesti kohti etelänapaa. Neula seurasi siis kenttäviivoja, jotka kulkevat magneetin ulkopuolella pohjoisnavasta etelänapaan. Kokeessa 1 magneetin kenttä oli mallin arvoissa $10\\,\\text{cm}$:n päässä $30{,}0\\,\\mu\\text{T}$, $14\\,\\text{cm}$:n päässä $9{,}1\\,\\mu\\text{T}$ ja $20\\,\\text{cm}$:n päässä vain $2{,}9\\,\\mu\\text{T}$. Neula kääntyi pohjoisesta $65^\\circ$, $33^\\circ$ ja $12^\\circ$. Lähellä magneetin kenttä on paljon Maan kentän vaakakomponenttia $14\\,\\mu\\text{T}$ suurempi ja määrää suunnan, kauempana Maan kenttä voittaa ja neula kääntyy takaisin kohti pohjoista."
     },
@@ -422,9 +422,9 @@
       "title": "3. Selitä",
       "prompt": "Selitä alkeisalueiden avulla, miksi magneetti vetää puoleensa magnetoimatonta rautanaulaa mutta ei alumiinista naulaa.",
       "criteria": [
-        "Vastaus kertoo, että raudassa on alkeisalueita, joissa atomien magneettiset dipolit osoittavat samaan suuntaan, ja että magnetoimattomassa raudassa alkeisalueiden suunnat vaihtelevat.",
-        "Vastaus kertoo, että magneetin kenttä järjestää alkeisalueet kentän suuntaisiksi, jolloin naula magnetoituu ja sen magneetin puoleiseen päähän tulee vastakkaisniminen napa.",
-        "Vastaus kertoo, että alumiini ei ole ferromagneettinen, joten siinä ei ole alkeisalueita eikä se magnetoidu huomattavasti."
+        "Kerroin, että raudassa on alkeisalueita, joissa atomien magneettiset dipolit osoittavat samaan suuntaan, ja että magnetoimattomassa raudassa alkeisalueiden suunnat vaihtelevat.",
+        "Kerroin, että magneetin kenttä järjestää alkeisalueet kentän suuntaisiksi, jolloin naula magnetoituu ja sen magneetin puoleiseen päähän tulee eriniminen napa.",
+        "Kerroin, että alumiini ei ole ferromagneettinen, joten siinä ei ole alkeisalueita eikä se magnetoidu huomattavasti."
       ],
       "model": "Rauta on ferromagneettinen aine. Sen atomit ovat pieniä magneettisia dipoleja, jotka asettuvat samansuuntaisiksi alkeisalueiksi. Magnetoimattomassa naulassa alkeisalueiden suunnat vaihtelevat, joten niiden vaikutukset kumoavat toisensa. Kun magneetti tuodaan lähelle, sen kenttä kääntää alkeisalueita ja kasvattaa niitä, joiden suunta on kentän suuntainen. Naula magnetoituu: jos magneetin pohjoisnapa on lähellä, naulan lähempään päähän tulee etelänapa. Erinimiset navat vetävät toisiaan, joten magneetti vetää naulaa. Alumiini ei ole ferromagneettinen. Siinä ei ole alkeisalueita, eikä se magnetoidu niin paljon, että vetovoiman huomaisi."
     },

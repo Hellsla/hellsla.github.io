@@ -63,7 +63,7 @@
 
 **Vastaus:** $10^{-5}\,\text{m}$.
 
-**Järkevyys:** Kun lämpötila on $303\ldots313\,\text{K}$, huippu on $9{,}3\ldots9{,}6\,\mu\text{m}$, aina sama suuruusluokka. Tulos on infrapuna-alueella, kuten lämpökamera tarvitsee: ihminen ei hehku näkyvää valoa.
+**Järkevyys:** Kun lämpötila on $303\ldots313\,\text{K}$, huippu on $9{,}3\ldots9{,}6\,\mu\text{m}$, aina sama suuruusluokka. Tulos on infrapuna-alueella. Siksi ihminen ei hehku näkyvää valoa mutta näkyy lämpökamerassa.
 
 ## fy7-9-L2-01
 **Annettu:** holvin lämpötila $t = 450\,{}^\circ\text{C}$, Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; holvi oletetaan mustaksi kappaleeksi
@@ -84,7 +84,7 @@
 **Muunnokset:** $\lambda_\text{max} = 1{,}2\,\mu\text{m} = 1{,}2 \cdot 10^{-6}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{1{,}2 \cdot 10^{-6}\,\text{m}} = 2415\,\text{K}$
 **Vastaus:** $2{,}4 \cdot 10^{3}\,\text{K}$, kaksi merkitsevää numeroa kuten kuvaajasta luetussa aallonpituudessa $1{,}2\,\mu\text{m}$.
-**Järkevyys:** Huippu on infrapuna-alueella mutta lähellä näkyvää valoa, ja käyrä nousee jo näkyvän valon kohdalla. Kappale hehkuu siis kirkkaasti, ja lämpötila on hehkulampun langan, noin $2700\,\text{K}$, suuruusluokkaa.
+**Järkevyys:** Huippu on infrapuna-alueella mutta lähellä näkyvää valoa, ja käyrä nousee jo näkyvän valon kohdalla. Kappale hehkuu siis kirkkaasti, ja lämpötila on samaa suuruusluokkaa kuin hehkulampun langan, noin $2700\,\text{K}$.
 
 ## fy7-9-L2-03
 **Annettu:** alkulämpötila $t_1 = 27\,{}^\circ\text{C}$, loppulämpötila $t_2 = 327\,{}^\circ\text{C}$, Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; levy oletetaan mustaksi kappaleeksi
@@ -97,7 +97,7 @@
 **Järkevyys:** Absoluuttinen lämpötila lähes kaksinkertaistuu, joten huipun aallonpituus lähes puolittuu, noin $9{,}7\,\mu\text{m}$:stä noin $4{,}8\,\mu\text{m}$:iin; siirtymä on siis noin puolet alkuperäisestä aallonpituudesta. Molemmat huiput ovat infrapuna-alueella, joten levy ei hehku.
 
 ## fy7-9-L2-04
-**Annettu:** spektrin huipun taajuus $f = 6{,}0 \cdot 10^{14}\,\text{Hz}$, valon nopeus $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$, Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; tähti oletetaan mustaksi kappaleeksi
+**Annettu:** spektrin huipun aallonpituutta vastaava taajuus $f = 6{,}0 \cdot 10^{14}\,\text{Hz}$, valon nopeus $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$, Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; tähti oletetaan mustaksi kappaleeksi
 **Kysytty:** tähden pintalämpötila $T$ kelvineinä
 **Periaate:** Wienin siirtymälaissa on huipun aallonpituus, joten ensin taajuus muutetaan aallonpituudeksi yhtälöllä $c = f\lambda$, joka pätee kaikelle sähkömagneettiselle säteilylle. Sitten lämpötila ratkaistaan Wienin siirtymälaista.
 **Kaava:** $$\begin{aligned} c &= f\lambda_\text{max} \\ \lambda_\text{max} &= \dfrac{c}{f} \\ \lambda_\text{max} T &= b \\ T &= \dfrac{b}{\lambda_\text{max}} \\ T &= \dfrac{b f}{c} \end{aligned}$$
@@ -114,7 +114,7 @@
 **Muunnokset:** Lämpötila on jo kelvineinä. Lopuksi $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:** $\lambda_\text{max} = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}7255\,\text{K}} = 1{,}0633 \cdot 10^{-3}\,\text{m} = 1{,}0633\,\text{mm}$
 **Vastaus:** $1{,}063\,\text{mm}$, neljä merkitsevää numeroa kuten vakiossa $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$. Aallonpituus on hieman yli $1\,\text{mm}$, joten säteily kuuluu mikroaaltoihin.
-**Järkevyys:** Lämpötila on noin sata kertaa pienempi kuin huoneenlämpö $300\,\text{K}$, joten huipun on oltava noin sata kertaa pidemmällä aallonpituudella kuin huoneenlämpöisen kappaleen $9{,}7\,\mu\text{m}$: $100 \cdot 9{,}7\,\mu\text{m} \approx 1\,\text{mm}$.
+**Järkevyys:** Lämpötila on noin sadasosa huoneenlämmöstä $300\,\text{K}$, joten huipun aallonpituuden on oltava noin satakertainen huoneenlämpöisen kappaleen huipun aallonpituuteen $9{,}7\,\mu\text{m}$ verrattuna: $100 \cdot 9{,}7\,\mu\text{m} \approx 1\,\text{mm}$.
 
 ## fy7-9-L3-02
 **Annettu:** kameran aallonpituusväli $8{,}0\,\mu\text{m}$–$14\,\mu\text{m}$, Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; kappale on musta kappale
@@ -172,7 +172,7 @@ Väite, että vain sähkökenttä värähtelee, on väärä, koska magneettikent
 **Sijoitus:** Hehkulanka: $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{1{,}08 \cdot 10^{-6}\,\text{m}} = 2683\,\text{K}$. Liekki: $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{1{,}62 \cdot 10^{-6}\,\text{m}} = 1789\,\text{K}$. Aurinko: $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{0{,}50 \cdot 10^{-6}\,\text{m}} = 5796\,\text{K}$.
 **Vastaus:** a) Hehkulangan lämpötila on $2{,}68 \cdot 10^{3}\,\text{K}$, liekin $1{,}79 \cdot 10^{3}\,\text{K}$ ja Auringon $5{,}8 \cdot 10^{3}\,\text{K}$; jokainen tulos on pyöristetty oman lähtöarvonsa mukaan (kolme, kolme ja kaksi merkitsevää numeroa).
 
-b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain Auringon huippu $500\,\text{nm}$ on näkyvän valon alueella $380\,\text{nm}$–$750\,\text{nm}$. Liekin huippu $1620\,\text{nm}$ ja hehkulangan huippu $1080\,\text{nm}$ ovat infrapunassa, mutta ne hehkuvat silti, koska spektri on leveä ja sen lyhytaaltoinen reuna ulottuu näkyvään valoon.
+b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain Auringon huippu $500\,\text{nm}$ on näkyvän valon alueella $380\,\text{nm}$–$750\,\text{nm}$. Liekin huippu $1620\,\text{nm}$ ja hehkulangan huippu $1080\,\text{nm}$ ovat infrapunassa, mutta liekki ja lanka hehkuvat silti, koska spektri on leveä ja sen lyhytaaltoinen reuna ulottuu näkyvään valoon.
 **Järkevyys:** Lyhyin huippu antaa korkeimman lämpötilan ja pisin huippu matalimman, kuten pitääkin. Auringon tulos on lähellä sen pintalämpötilaa $5772\,\text{K}$ ja hehkulangan tulos hehkulampun langan lämpötilaa, noin $2700\,\text{K}$. Lämpötilojen suhde $2683 : 1789 = 1{,}5$ on sama kuin huippujen suhde $1{,}62 : 1{,}08 = 1{,}5$.
 
 ## fy7-9-L2-06
@@ -202,7 +202,7 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Kaava:** $$\begin{aligned} \lambda_\text{max} T &= b \\ T &= \dfrac{b}{\lambda_\text{max}} \\ \dfrac{T_C}{T_A} &= \dfrac{b / \lambda_C}{b / \lambda_A} \\ \dfrac{T_C}{T_A} &= \dfrac{\lambda_A}{\lambda_C} \end{aligned}$$
 **Muunnokset:** $830\,\text{nm} = 830 \cdot 10^{-9}\,\text{m}$, $480\,\text{nm} = 480 \cdot 10^{-9}\,\text{m}$ ja $260\,\text{nm} = 260 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $T_A = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{830 \cdot 10^{-9}\,\text{m}} = 3492\,\text{K}$, $T_B = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{480 \cdot 10^{-9}\,\text{m}} = 6038\,\text{K}$ ja $T_C = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{260 \cdot 10^{-9}\,\text{m}} = 11\,146\,\text{K}$. Suhde on $\dfrac{T_C}{T_A} = \dfrac{11\,146\,\text{K}}{3492\,\text{K}} = 3{,}192$, ja sama saadaan suoraan huipuista: $\dfrac{830\,\text{nm}}{260\,\text{nm}} = 3{,}192$.
-**Vastaus:** a) $T_A = 3{,}49 \cdot 10^{3}\,\text{K}$, $T_B = 6{,}04 \cdot 10^{3}\,\text{K}$ ja $T_C = 1{,}11 \cdot 10^{4}\,\text{K}$. b) Tähti C on $3{,}19$ kertaa kuumempi kuin tähti A; kolme merkitsevää numeroa kuten aallonpituuksissa $830\,\text{nm}$ ja $260\,\text{nm}$. c) Spektri on leveä, ja silmä näkee vain sen näkyvän osan. Tähden C pitkäaaltoinen reuna kattaa koko näkyvän alueen ja sininen on siinä voimakkainta, joten tähti näyttää sinivalkoiselta, vaikka huippu on ultraviolettialueella. Tähden A lyhytaaltoinen reuna ulottuu näkyvään valoon, jossa punainen on voimakkainta, joten tähti näyttää punaiselta, vaikka huippu on infrapunassa. Väri riippuu siis koko spektristä eikä pelkästä huipusta.
+**Vastaus:** a) $T_A = 3{,}49 \cdot 10^{3}\,\text{K}$, $T_B = 6{,}04 \cdot 10^{3}\,\text{K}$ ja $T_C = 1{,}11 \cdot 10^{4}\,\text{K}$. b) Tähden C pintalämpötila on $3{,}19$-kertainen tähden A pintalämpötilaan verrattuna; kolme merkitsevää numeroa kuten aallonpituuksissa $830\,\text{nm}$ ja $260\,\text{nm}$. c) Spektri on leveä, ja silmä näkee vain sen näkyvän osan. Tähden C pitkäaaltoinen reuna kattaa koko näkyvän alueen ja sininen on siinä voimakkainta, joten tähti näyttää sinivalkoiselta, vaikka huippu on ultraviolettialueella. Tähden A lyhytaaltoinen reuna ulottuu näkyvään valoon, jossa punainen on voimakkainta, joten tähti näyttää punaiselta, vaikka huippu on infrapunassa. Väri riippuu siis koko spektristä eikä pelkästä huipusta.
 **Järkevyys:** Tähti B on lähes Auringon kaltainen: huippu $480\,\text{nm}$ ja lämpötila $6{,}04 \cdot 10^{3}\,\text{K}$ (Auringolla $502\,\text{nm}$ ja $5772\,\text{K}$). Tähti A on Aurinkoa kylmempi ja sen huippu pidempi, $830\,\text{nm} > 502\,\text{nm}$, ja tähti C on Aurinkoa kuumempi ja sen huippu lyhyempi, $260\,\text{nm} < 502\,\text{nm}$, kuten pitääkin.
 
 ## fy7-9-L3-05
@@ -213,7 +213,7 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Muunnokset:** $1\,\mu\text{m} = 10^{-6}\,\text{m}$, joten esimerkiksi $\lambda_\text{max} = 1{,}80\,\mu\text{m} = 1{,}80 \cdot 10^{-6}\,\text{m}$.
 **Sijoitus:** a) $T_0 = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{1{,}80 \cdot 10^{-6}\,\text{m}} = 1610\,\text{K}$, $T_4 = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}05 \cdot 10^{-6}\,\text{m}} = 1414\,\text{K}$, $T_8 = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}35 \cdot 10^{-6}\,\text{m}} = 1233\,\text{K}$ ja $T_{12} = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}75 \cdot 10^{-6}\,\text{m}} = 1054\,\text{K}$. b) $v_T = \dfrac{(1610 - 1054)\,\text{K}}{12\,\text{min}} = 46{,}3\,\text{K/min}$. c) $t_\text{s} = 12\,\text{min} + \dfrac{(1054 - 800)\,\text{K}}{46{,}3\,\text{K/min}} = 12\,\text{min} + 5{,}5\,\text{min} = 17{,}5\,\text{min}$
 **Vastaus:** c) Hehku sammuu arvion mukaan noin $17{,}5\,\text{min}$ kuluttua ensimmäisestä mittauksesta, kolme merkitsevää numeroa kuten aallonpituuksissa. Välitulokset: lämpötilat $1610\,\text{K}$, $1414\,\text{K}$, $1233\,\text{K}$ ja $1054\,\text{K}$ sekä keskimääräinen jäähtymisnopeus $46{,}3\,\text{K/min}$. Todellinen hehkuaika on arviota pidempi: taulukon välien jäähtymisnopeudet ovat $49{,}1\,\text{K/min}$, $45{,}1\,\text{K/min}$ ja $44{,}8\,\text{K/min}$, eli nopeus pienenee. Kun jäähtyminen on keskimääräistä hitaampaa, lämpötila saavuttaa arvon $800\,\text{K}$ arvioitua myöhemmin.
-**Järkevyys:** Lämpötila $1054\,\text{K}$ viimeisessä mittauksessa on yli $800\,\text{K}$, joten hehku näkyy vielä ja sammumisen on tapahduttava myöhemmin kuin $12\,\text{min}$. Vahvistus: lämpötila hetkellä $17{,}5\,\text{min}$ on $$\begin{aligned} &1610\,\text{K} \\ &- 46{,}3\,\text{K/min} \cdot 17{,}5\,\text{min} \\ &= 800\,\text{K} \end{aligned}$$. Samalla lämpötilaa $800\,\text{K}$ vastaava huippu on $\dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{800\,\text{K}} = 3{,}6\,\mu\text{m}$, kuten oppitunnin tummanpunaisella hehkulla.
+**Järkevyys:** Lämpötila $1054\,\text{K}$ viimeisessä mittauksessa on yli $800\,\text{K}$, joten hehku näkyy vielä ja hehku sammuu vasta, kun mittauksen alusta on kulunut yli $12\,\text{min}$. Tarkistus: lämpötila hetkellä $17{,}5\,\text{min}$ on $$\begin{aligned} &1610\,\text{K} \\ &- 46{,}3\,\text{K/min} \cdot 17{,}5\,\text{min} \\ &= 800\,\text{K} \end{aligned}$$. Samalla lämpötilaa $800\,\text{K}$ vastaava huippu on $\dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{800\,\text{K}} = 3{,}6\,\mu\text{m}$, kuten tummanpunaisena hehkuvalla kappaleella luvun teoriassa.
 
 ## fy7-9-L2-08
 **Kysytty:** mikä johtopäätös säteilylevyn lämpötilasta eri tehoasetuksilla on taulukon mittausten perusteella perusteltu.
@@ -240,7 +240,7 @@ $T_4 = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}90 \cdot 10^{-
 
 $T_4 \approx 999\,\text{K}$
 
-Celsiusasteina ne ovat $707\,\text{K} - 273{,}15\,\text{K} \approx 434\,{}^\circ\text{C}$ ja $999\,\text{K} - 273{,}15\,\text{K} \approx 726\,{}^\circ\text{C}$. Celsiuslämpötilojen suhde on $726 : 434 \approx 1{,}7$, joten väite celsiuslämpötilan $1{,}4$-kertaistumisesta ei pidä. Suhde $1{,}4$ koskee vain absoluuttista lämpötilaa, koska Wienin siirtymälaki vaatii kelvinit.
+Celsiusasteina ne ovat $707\,\text{K} - 273{,}15\,\text{K} \approx 434\,{}^\circ\text{C}$ ja $999\,\text{K} - 273{,}15\,\text{K} \approx 726\,{}^\circ\text{C}$. Celsiuslämpötilojen suhde on $726 : 434 \approx 1{,}7$, joten väite, että celsiuslämpötila olisi $1{,}4$-kertainen, ei pidä paikkaansa. Suhde $1{,}4$ koskee vain absoluuttista lämpötilaa, koska Wienin siirtymälaki vaatii kelvinit.
 
 Suhde $\lambda_4 : \lambda_1 = 2{,}90 : 4{,}10 \approx 0{,}7$ saadaan, jos lämpötilan luulee olevan verrannollinen huipun aallonpituuteen. Riippuvuus on kuitenkin käänteinen: lyhyempi huippu tarkoittaa kuumempaa levyä, joten lämpötila kasvaa asetuksesta 1 asetukseen 4.
 
@@ -251,7 +251,7 @@ Välit menevät suurelta osin päällekkäin, joten mittauksista ei voi päätel
 Perusteltu johtopäätös on siis, että asetuksella 4 levyn absoluuttinen lämpötila on noin $1{,}4$ kertaa niin suuri kuin asetuksella 1.
 
 ## fy7-9-L1-09
-**Annettu:** spektrin huipun aallonpituus $\lambda_\text{max} = 350\,\text{nm}$; Wienin siirtymälain vakio MAFY-taulukon taulukosta *Luonnonvakiot*: $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ (taulukossa $2{,}897\,772 \cdot 10^{-3}\,\text{m} \cdot \text{K}$); tähti säteilee kuin musta kappale
+**Annettu:** spektrin huipun aallonpituus $\lambda_\text{max} = 350\,\text{nm}$; Wienin siirtymälain vakio MAFY-taulukosta *Luonnonvakiot*: $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ (taulukossa $2{,}897\,772 \cdot 10^{-3}\,\text{m} \cdot \text{K}$); tähti säteilee kuin musta kappale
 **Kysytty:** tähden pintalämpötila $T$ kelvineinä
 **Periaate:** Mustan kappaleen spektrin huipun paikka riippuu vain pintalämpötilasta, joten lämpötila saadaan Wienin siirtymälaista huipun aallonpituudesta.
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$
@@ -269,7 +269,7 @@ Perusteltu johtopäätös on siis, että asetuksella 4 levyn absoluuttinen lämp
 **Muunnokset:** $\lambda_1 = 1{,}2\,\mu\text{m} = 1{,}2 \cdot 10^{-6}\,\text{m}$ ja lopuksi $1\,\mu\text{m} = 10^{-6}\,\text{m}$.
 **Sijoitus:** $\lambda_2 = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{1000\,\text{K}} = 2{,}898 \cdot 10^{-6}\,\text{m} = 2{,}898\,\mu\text{m}$ ja $\Delta\lambda = 2{,}898\,\mu\text{m} - 1{,}2\,\mu\text{m} = 1{,}698\,\mu\text{m}$
 **Vastaus:** huippu siirtyy $1{,}7\,\mu\text{m}$ pidemmälle aallonpituudelle, kaksi merkitsevää numeroa kuten kuvaajasta luetussa aallonpituudessa $1{,}2\,\mu\text{m}$.
-**Järkevyys:** Kappale jäähtyy ($2415\,\text{K}$:sta $1000\,\text{K}$:iin), joten huipun on siirryttävä pidemmille aallonpituuksille. Lämpötila putoaa noin $2{,}4$-kertaisesti, ja huipun aallonpituus kasvaa saman verran: $1{,}2\,\mu\text{m} \cdot 2{,}4 \approx 2{,}9\,\mu\text{m}$. Uusi huippu on kaukana infrapuna-alueella ja kappale ($1000\,\text{K}$, noin $730\,{}^\circ\text{C}$) hehkuu enää vain himmeän punaisena, sillä lähes kaikki säteily on infrapunaa.
+**Järkevyys:** Kappale jäähtyy ($2415\,\text{K}$:sta $1000\,\text{K}$:iin), joten huipun on siirryttävä pidemmille aallonpituuksille. Alkuperäinen lämpötila on noin $2{,}4$-kertainen uuteen verrattuna, joten huipun aallonpituus kasvaa noin $2{,}4$-kertaiseksi: $1{,}2\,\mu\text{m} \cdot 2{,}4 \approx 2{,}9\,\mu\text{m}$. Uusi huippu on kaukana infrapuna-alueella ja kappale ($1000\,\text{K}$, noin $730\,{}^\circ\text{C}$) hehkuu enää vain himmeän punaisena, sillä lähes kaikki säteily on infrapunaa.
 
 ## fy7-9-L2-10
 **Annettu:** aineiston ([Copernicus – Sentinel-2](https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html)) taulukosta *Spectral Bands* kohdasta *Sentinel-2 Level 3 Quarterly Mosaics* keskiaallonpituudet $\lambda_\text{B02} = 0{,}49\,\mu\text{m}$, $\lambda_\text{B04} = 0{,}665\,\mu\text{m}$ ja $\lambda_\text{B08} = 0{,}842\,\mu\text{m}$ (luettu 16. marraskuuta 2026); valon nopeus $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$; kohdassa d) $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ ja maanpinnan lämpötila $T = 300\,\text{K}$. Jos luet aineiston myöhemmin tai käytät sivun toista taulukkoa, arvot voivat poiketa hieman. Menetelmä on silti sama.
@@ -284,7 +284,7 @@ Perusteltu johtopäätös on siis, että asetuksella 4 levyn absoluuttinen lämp
 Satelliitti mittaa heijastuneen säteilyn erikseen jokaisella kanavallaan, ja aineiston mukaan kanavia on $13$ ja kuvat ovat heijastuskuvia (*reflectance*). Kanavalla B08 terve kasvillisuus on hyvin kirkas, koska se heijastaa lähi-infrapunaa voimakkaasti. Kanavalla B04 se on tumma, koska se heijastaa punaista valoa heikosti.
 
 Kuivunut tai sairas kasvusto, paljas maa ja vesi antavat näillä kahdella kanavalla aivan toisenlaisen parin lukemia. Esimerkiksi vesi on kanavalla B08 lähes musta. Kanavia vertaamalla voidaan siis erottaa kasvillisuuden kunto tai veden ja maan raja, vaikka ne näyttäisivät värikuvassa samalta.
-**Kohta d):** Väite on virheellinen. Lämpökamera mittaa säteilyä, jonka kohde itse lähettää lämpötilansa vuoksi. Wienin siirtymälain mukaan $300\,\text{K}$:n maanpinnan säteilyn huippu on noin $9{,}7\,\mu\text{m}$:n kohdalla, ja lämpökamera mittaakin aallonpituuksia noin $8$–$14\,\mu\text{m}$. Kanavan B08 aallonpituus $0{,}842\,\mu\text{m}$ on yli kymmenen kertaa lyhyempi kuin tämä huippu. Näin kaukana huipun lyhytaaltoisella puolella maanpinta ei säteile itse käytännössä lainkaan.
+**Kohta d):** Väite on virheellinen. Lämpökamera mittaa säteilyä, jonka kohde itse lähettää lämpötilansa vuoksi. Wienin siirtymälain mukaan $300\,\text{K}$:n maanpinnan säteilyn huippu on noin $9{,}7\,\mu\text{m}$:n kohdalla, ja lämpökamera mittaakin aallonpituuksia noin $8$–$14\,\mu\text{m}$. Kanavan B08 aallonpituus $0{,}842\,\mu\text{m}$ on alle kymmenesosa tämän huipun aallonpituudesta. Näin kaukana huipun lyhytaaltoisella puolella maanpinta ei säteile itse käytännössä lainkaan.
 
 Huippu olisi kanavan B08 kohdalla vasta, kun lämpötila olisi $T = b : \lambda = 3442\,\text{K} \approx 3400\,\text{K}$. Kanavalla B08 satelliitti mittaa siis maanpinnasta heijastunutta auringonvaloa. Aurinko on niin kuuma ($5772\,\text{K}$, huippu noin $500\,\text{nm}$), että se säteilee voimakkaasti myös aallonpituudella $0{,}842\,\mu\text{m}$.
 
@@ -298,7 +298,7 @@ Mitattu arvo kertoo, kuinka hyvin pinta heijastaa lähi-infrapunaa, ei pinnan l�
 **Periaate:** Radioaalto on sähkömagneettista säteilyä, joten sille pätee aaltoliikkeen perusyhtälö $c = f\lambda$. Fotonin energia saadaan tehtävässä annetusta yhtälöstä $E = hf$. Energia riippuu vain taajuudesta, ei säteilyn voimakkuudesta. Siksi juuri yhden fotonin energia ratkaisee, voiko säteily ionisoida.
 **Kohta a):** Hopea on johde, eli siinä on vapaasti liikkuvia elektroneja. Kun sähkömagneettinen aalto osuu johteeseen, aallon muuttuva sähkökenttä panee elektronit edestakaiseen, kiihtyvään liikkeeseen. Kiihtyvässä liikkeessä olevat varaukset lähettävät itse sähkömagneettista säteilyä. Tämä säteily kumoaa alkuperäisen aallon johteen takana ja muodostaa heijastuneen aallon. Suurin osa aallosta siis heijastuu, ja pieni osa sen energiasta muuttuu kankaan resistanssissa sisäenergiaksi.
 
-Artikkelin mukaan Faradayn häkki on sähköä johtavasta materiaalista valmistettu yhtenäinen kuori, jota säteily ei läpäise. Vaate ei ole yhtenäinen kuori: professorin mukaan suoja toimii vain kankaan peittämissä kohdissa, ja pää ja kädet jäävät ulos. Lisäksi suoja riippuu kankaan tiiviydestä. Kohdan b) aallonpituus on noin $9\,\text{cm}$, joten pään- ja hihansuut ovat aallonpituuden kokoisia tai suurempia aukkoja, joista aalto pääsee sisään.
+Artikkelin mukaan Faradayn häkki on sähköä johtavasta materiaalista valmistettu yhtenäinen kuori, jota säteily ei läpäise. Vaate ei ole yhtenäinen kuori: professorin mukaan suoja toimii vain kankaan peittämissä kohdissa, ja pää ja kädet jäävät ulos. Lisäksi suoja riippuu kankaan tiiviydestä. Kohdan b) aallonpituus on noin $9\,\text{cm}$, joten kaula-aukko ja hihansuut ovat aallonpituuden kokoisia tai suurempia aukkoja, joista aalto pääsee sisään.
 **Kaava:** $c = f\lambda$, josta $\lambda = \dfrac{c}{f}$, ja $E = hf$
 **Muunnokset:** $3{,}5\,\text{GHz} = 3{,}5 \cdot 10^{9}\,\text{Hz} = 3{,}5 \cdot 10^{9}\,\tfrac{1}{\text{s}}$. Energia jaetaan yhden elektronivoltin suuruudella $1{,}602 \cdot 10^{-19}\,\text{J}$, ja lopuksi $1{,}4476 \cdot 10^{-5}\,\text{eV} = 14{,}476 \cdot 10^{-6}\,\text{eV} = 14{,}476\,\mu\text{eV}$.
 **Sijoitus:** b) $\lambda = \dfrac{3{,}00 \cdot 10^{8}\,\text{m/s}}{3{,}5 \cdot 10^{9}\,\tfrac{1}{\text{s}}} = 0{,}08571\,\text{m}$ ja $E = 6{,}626 \cdot 10^{-34}\,\text{J} \cdot \text{s} \cdot 3{,}5 \cdot 10^{9}\,\tfrac{1}{\text{s}} = 2{,}3191 \cdot 10^{-24}\,\text{J}$ eli $E = \dfrac{2{,}3191 \cdot 10^{-24}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 1{,}4476 \cdot 10^{-5}\,\text{eV}$

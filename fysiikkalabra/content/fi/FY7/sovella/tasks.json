@@ -1,5 +1,5 @@
 {
-  "intro": "Viisi tehtävää kokoaa moduulin: varatun hiukkasen liikkeen sähkö- ja magneettikentässä, generaattorin ja induktion, sähköenergian siirron ja virtajohtimien välisen voiman, lämpösäteilyn, valon kulun valokuidussa, ohuen kalvon interferenssin sekä valon interferenssin hilassa. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
+  "intro": "Viisi tehtävää kokoaa moduulin: varatun hiukkasen liikkeen sähkö- ja magneettikentässä, generaattorin ja induktion, sähköenergian siirron ja virtajohtimien välisen voiman, lämpösäteilyn, valon kulun valokuidussa, ohuen kalvon interferenssin sekä valon interferenssin hilassa. Jokaisessa tehtävässä päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy7-s1",
@@ -7,7 +7,7 @@
       "title": "Ioni-istutin",
       "source": "example",
       "source_note": "Laitteen mitat ja jännitteet ovat keksittyjä mutta samaa suuruusluokkaa kuin pienessä ioni-istuttimessa. Booriatomien massat: AME2020-atomimassataulukko (Wang ym., 2021); boori-10:n osuus luonnon boorista: IUPAC (2013).",
-      "text": "Mikropiirien valmistuksessa piikiekkoon ammutaan boori-ioneja, jotta piin sähkönjohtavuus muuttuu halutulla tavalla. Ioni-istuttimessa ionilähteestä tulevat positiiviset ionit, joiden varaus on yksi alkeisvaraus, kiihdytetään jännitteellä, ne kulkevat nopeusvalitsimen läpi ja ohjataan analysointimagneetin kautta kiekkoon. Magneetin kentässä ionit kulkevat puoliympyrän, ja kiekkoon pääsevät vain ionit, joiden rata osuu kammion seinän rakoon.\n\nLuonnon boorista noin $19{,}9\\,\\%$ on isotooppia boori-10 ja loput boori-11:tä. Kiekkoon halutaan vain boori-11-ioneja.\n\nTiedot:\n\n- boori-11-ionin massa $m_{11} = 1{,}8281 \\cdot 10^{-26}\\,\\text{kg}$ ja boori-10-ionin massa $m_{10} = 1{,}6627 \\cdot 10^{-26}\\,\\text{kg}$\n- ionin varaus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$\n- kiihdytysjännite $U = 30{,}0\\,\\text{kV}$; ionien liike-energia ennen kiihdytystä on mitättömän pieni\n- nopeusvalitsimen levyjen etäisyys $d = 2{,}00\\,\\text{cm}$ ja magneettikenttä $B_\\text{s} = 0{,}200\\,\\text{T}$\n- boori-11-ionien radan säde analysointimagneetissa $r = 40{,}0\\,\\text{cm}$.\n\nKuvassa kummankin magneettikentän suunta on paperiin sisään. Painovoiman vaikutus ioneihin on mitättömän pieni.",
+      "text": "Mikropiirien valmistuksessa piikiekkoon ammutaan boori-ioneja, jotta piin sähkönjohtavuus muuttuu halutulla tavalla. Ioni-istuttimessa ionilähteestä tulevat positiiviset ionit, joiden varaus on yksi alkeisvaraus, kiihdytetään jännitteellä. Sen jälkeen ionit kulkevat nopeusvalitsimen läpi, ja ne ohjataan analysointimagneetin kautta kiekkoon. Magneetin kentässä ionit kulkevat puoliympyrän, ja kiekkoon pääsevät vain ionit, joiden rata osuu kammion seinän rakoon.\n\nLuonnon boorista noin $19{,}9\\,\\%$ on isotooppia boori-10 ja loput boori-11:tä. Kiekkoon halutaan vain boori-11-ioneja.\n\nTiedot:\n\n- boori-11-ionin massa $m_{11} = 1{,}8281 \\cdot 10^{-26}\\,\\text{kg}$ ja boori-10-ionin massa $m_{10} = 1{,}6627 \\cdot 10^{-26}\\,\\text{kg}$\n- ionin varaus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$\n- kiihdytysjännite $U = 30{,}0\\,\\text{kV}$; ionien liike-energia ennen kiihdytystä on mitättömän pieni\n- nopeusvalitsimen levyjen etäisyys $d = 2{,}00\\,\\text{cm}$ ja magneettikenttä $B_\\text{s} = 0{,}200\\,\\text{T}$\n- boori-11-ionien radan säde analysointimagneetissa $r = 40{,}0\\,\\text{cm}$.\n\nKuvassa kummankin magneettikentän suunta on paperiin sisään. Painovoiman vaikutus ioneihin on mitättömän pieni.",
       "figure": "fy7-sovella/fy7-s1-implanter",
       "parts": [
         {
@@ -170,7 +170,7 @@
       "title": "Napadynamo",
       "source": "example",
       "source_note": "Dynamon tiedot ja jännitteen kuvaaja ovat keksittyjä mutta tyypillisiä: polkupyörän dynamovalo on yleensä $6\\,\\text{V}$ ja $3\\,\\text{W}$, ja napadynamossa on usein $28$ magneettinapaa.",
-      "text": "Polkupyörän etupyörän napaan rakennetussa dynamossa pyörän mukana pyörii kestomagneettirengas, jossa on $28$ magneettinapaa vuorotellen pohjois- ja etelänapoina. Paikallaan pysyvässä käämissä on rautasydän, jonka läpi kulkeva magneettivuo vaihtaa suuntaansa aina, kun seuraava napa ohittaa sen. Siksi jännitteessä on $14$ jaksoa jokaista pyörän kierrosta kohti. Pyörän halkaisija renkaineen on $0{,}70\\,\\text{m}$.\n\nDynamoon voidaan kytkeä valo, jonka nimellisjännite on $6{,}0\\,\\text{V}$ ja teho $3{,}0\\,\\text{W}$.\n\nPyöräilijä mittasi dynamon jännitteen oskilloskoopilla, kun valo oli pois päältä ja hän ajoi tasaisella vauhdilla. Kuvaaja on alla.",
+      "text": "Polkupyörän etupyörän napaan rakennetussa dynamossa pyörän mukana pyörii kestomagneettirengas, jossa on $28$ magneettinapaa vuorotellen pohjois- ja etelänapoina. Paikallaan pysyvässä käämissä on rautasydän, jonka läpi kulkeva magneettivuo vaihtaa suuntaansa aina, kun seuraava napa ohittaa sen. Siksi jännitteessä on $14$ jaksoa jokaista pyörän kierrosta kohti. Pyörän halkaisija renkaineen on $0{,}70\\,\\text{m}$.\n\nDynamoon voidaan kytkeä valo, jonka nimellisjännite on $6{,}0\\,\\text{V}$ ja teho $3{,}0\\,\\text{W}$.\n\nPyöräilijä mittasi dynamon jännitteen oskilloskoopilla, kun valo oli pois päältä ja hän ajoi tasaisella vauhdilla. Mittaustulos on kuvaajassa.",
       "figure": "fy7-sovella/fy7-s2-signal",
       "parts": [
         {
@@ -271,7 +271,7 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Pyöräilijä väittää: ”Kun valo on päällä, polkeminen on raskaampaa, vaikka dynamossa mikään ei hankaa toisiinsa. Kun valo on pois päältä, dynamo ei jarruta pyörää lainkaan.” Arvioi väitteen kumpaakin osaa.",
+          "text": "Pyöräilijä väittää: ”Kun valo on päällä, polkeminen on raskaampaa, vaikka mitkään dynamon osat eivät hankaa toisiaan. Kun valo on pois päältä, dynamo ei jarruta pyörää lainkaan.” Arvioi väitteen kumpaakin osaa.",
           "criteria": [
             {
               "text": "Kirjoitin, että väitteen ensimmäinen osa pitää paikkansa, koska käämin induktiovirran magneettikenttä jarruttaa pyörivää magneettirengasta.",
@@ -579,7 +579,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Kuidun päähän osuva valo jatkaa kuidussa vain, jos se heijastuu kokonaan ytimen ja kuoren rajapinnasta. Kuinka suuri on tämän rajapinnan rajakulma? Kuinka suuri saa olla valon tulokulma ilmasta kuidun päätypinnalle?",
+          "text": "Kuidun päähän osuva valo jatkaa kuidussa vain, jos se heijastuu kokonaan ytimen ja kuoren rajapinnasta. Kuinka suuri on tämän rajapinnan rajakulma? Kuinka suuri valon tulokulma saa enintään olla kuidun päätypinnalla, kun valo tulee ilmasta?",
           "answer": [
             {
               "name": "ar",
@@ -697,7 +697,7 @@
           "id": "a",
           "kind": "graph",
           "points": 5,
-          "text": "Muodosta mittauksista kuvaaja, jonka kaikkiin kuuteen pisteeseen sopii mallin mukaan sama origon kautta kulkeva suora.",
+          "text": "Valitse akseleille suureet niin, että mallin mukaan kaikki kuusi mittauspistettä ovat samalla origon kautta kulkevalla suoralla, ja piirrä kuvaaja.",
           "criteria": [
             {
               "text": "Valitsin akseleiksi $k\\lambda$:n ja $\\sin\\theta$:n ja kirjoitin, että ehdon $d\\sin\\theta = k\\lambda$ mukaan suora kulkee origon kautta ja sen kulmakerroin on $\\tfrac{1}{d}$ (akselit toisin päin: $d$).",

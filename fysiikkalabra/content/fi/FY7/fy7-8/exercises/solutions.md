@@ -1,27 +1,27 @@
 ## fy7-8-L1-01
 **Annettu:** ensiökäämin kierrosten lukumäärä $N_1 = 1200$, toisiokäämin $N_2 = 60$, ensiöjännite $U_1 = 230\,\text{V}$, ideaalinen muuntaja
 **Kysytty:** toisiojännite $U_2$ voltteina
-**Periaate:** Muuntajan rautasydämessä sama muuttuva magneettivuo kulkee kummankin käämin jokaisen kierroksen läpi, joten jokaiseen kierrokseen indusoituu yhtä suuri jännite. Siksi ideaalisen muuntajan jännitteet suhtautuvat kuten kierrosten lukumäärät.
+**Periaate:** Muuntajan rautasydämessä sama muuttuva magneettivuo kulkee kummankin käämin jokaisen kierroksen läpi, joten jokaiseen kierrokseen indusoituu yhtä suuri jännite. Siksi ideaalisen muuntajan jännitteiden suhde on sama kuin kierrosten lukumäärien suhde.
 **Kaava:** $\dfrac{U_1}{U_2} = \dfrac{N_1}{N_2}$, josta $U_2 = \dfrac{U_1 N_2}{N_1}$
 **Muunnokset:** Ei tarvita: kierrosten lukumäärien suhde on yksikötön, ja jännite saadaan voltteina.
 **Sijoitus:** $U_2 = \dfrac{230\,\text{V} \cdot 60}{1200} = 11{,}5\,\text{V}$
 **Vastaus:** $11{,}5\,\text{V}$, kolme merkitsevää numeroa kuten jännitteessä $230\,\text{V}$; kierrosten lukumäärät ovat tarkkoja lukuja.
-**Järkevyys:** Toisiokäämissä on $20$ kertaa vähemmän kierroksia, joten jännitteen on oltava $20$ kertaa pienempi: $230\,\text{V} : 20 = 11{,}5\,\text{V}$. Ovikellolle sopiva pieni jännite on turvallinen koskea.
+**Järkevyys:** Ensiökäämissä on $20$ kertaa niin monta kierrosta kuin toisiokäämissä, joten toisiojännitteen on oltava kahdeskymmenesosa ensiöjännitteestä: $230\,\text{V} : 20 = 11{,}5\,\text{V}$. Ovikellolle sopiva pieni jännite on turvallinen koskea.
 
 ## fy7-8-L1-02
 **Annettu:** ensiöjännite $U_1 = 230\,\text{V}$, toisiojännite $U_2 = 8{,}00\,\text{V}$, toisiokäämin kierrosten lukumäärä $N_2 = 40$, ideaalinen muuntaja
 **Kysytty:** ensiökäämin kierrosten lukumäärä $N_1$
-**Periaate:** Ideaalisessa muuntajassa sama muuttuva magneettivuo kulkee molempien käämien läpi, joten jokaiseen kierrokseen indusoituu sama jännite ja käämien jännitteet suhtautuvat kuten kierrosten lukumäärät.
+**Periaate:** Ideaalisessa muuntajassa sama muuttuva magneettivuo kulkee molempien käämien läpi, joten jokaiseen kierrokseen indusoituu sama jännite ja käämien jännitteiden suhde on sama kuin kierrosten lukumäärien suhde.
 **Kaava:** $\dfrac{U_1}{U_2} = \dfrac{N_1}{N_2}$, josta $N_1 = \dfrac{N_2 U_1}{U_2}$
 **Muunnokset:** Ei tarvita: jännitteiden suhteessa voltit supistuvat.
 **Sijoitus:** $N_1 = \dfrac{40 \cdot 230\,\text{V}}{8{,}00\,\text{V}} = 1150$
 **Vastaus:** $1150$ kierrosta, kolme merkitsevää numeroa kuten jännitteissä $230\,\text{V}$ ja $8{,}00\,\text{V}$.
-**Järkevyys:** Jännite laskee noin $29$-kertaisesti ($230\,\text{V} : 8{,}00\,\text{V} \approx 29$), joten ensiökäämissä on oltava noin $29$ kertaa enemmän kierroksia kuin toisiokäämissä: $29 \cdot 40 = 1160$, mikä on lähellä tulosta $1150$.
+**Järkevyys:** Ensiöjännite on noin $29$-kertainen toisiojännitteeseen verrattuna ($230\,\text{V} : 8{,}00\,\text{V} \approx 29$), joten ensiökäämissä on oltava noin $29$ kertaa niin monta kierrosta kuin toisiokäämissä: $29 \cdot 40 = 1160$, mikä on lähellä tulosta $1150$.
 
 ## fy7-8-L1-03
 **Annettu:** ensiöjännite $U_1 = 20\,\text{kV}$, toisiojännite $U_2 = 400\,\text{V}$, toisiovirta $I_2 = 250\,\text{A}$, ideaalinen muuntaja
 **Kysytty:** ensiövirta $I_1$ ampeereina
-**Periaate:** Ideaalinen muuntaja ei kuluta energiaa, joten teho säilyy, $U_1 I_1 = U_2 I_2$. Siksi virrat suhtautuvat kääntäen kuten jännitteet.
+**Periaate:** Ideaalinen muuntaja ei kuluta energiaa, joten teho säilyy, $U_1 I_1 = U_2 I_2$. Siksi virtojen suhde on jännitteiden suhteen käänteisluku.
 **Kaava:** $$\begin{aligned} P_1 &= P_2 \\ U_1 I_1 &= U_2 I_2 \\ I_1 &= \frac{U_2 I_2}{U_1} \end{aligned}$$
 **Muunnokset:** $U_1 = 20\,\text{kV} = 20 \cdot 1000\,\text{V} = 20\,000\,\text{V}$, jotta jännitteet ovat samassa yksikössä.
 **Sijoitus:** $I_1 = \dfrac{250\,\text{A} \cdot 400\,\text{V}}{20\,000\,\text{V}} = 5{,}0\,\text{A}$
@@ -66,7 +66,7 @@
 **Muunnokset:** Lopuksi $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I_1 = \dfrac{5{,}0\,\text{V} \cdot 2{,}0\,\text{A}}{230\,\text{V}} = \dfrac{10\,\text{W}}{230\,\text{V}} = 0{,}04348\,\text{A} = 43{,}48\,\text{mA}$
 **Vastaus:** $43\,\text{mA}$, kaksi merkitsevää numeroa kuten jännitteessä $5{,}0\,\text{V}$ ja virrassa $2{,}0\,\text{A}$.
-**Järkevyys:** Jännite laskee $46$-kertaisesti, joten ensiövirran on oltava $46$ kertaa pienempi kuin latausvirta: $2{,}0\,\text{A} : 46 \approx 0{,}043\,\text{A}$. Todellinen laturi ottaa hieman enemmän, koska osa energiasta muuttuu laturissa sisäenergiaksi.
+**Järkevyys:** Ensiöjännite on $46$-kertainen toisiojännitteeseen verrattuna, joten latausvirran on oltava $46$-kertainen ensiövirtaan verrattuna. Ensiövirta on siis $2{,}0\,\text{A} : 46 \approx 0{,}043\,\text{A}$. Todellinen laturi ottaa hieman enemmän, koska osa energiasta muuttuu laturissa sisäenergiaksi.
 
 ## fy7-8-L2-03
 **Annettu:** teho $P = 100\,\text{MW}$, siirtojännite $U = 220\,\text{kV}$, johtimien resistanssi $R = 4{,}8\,\Omega$
@@ -122,12 +122,12 @@ $$, mikä sopii mittauspisteiden $3{,}1\,\text{W}$ ($2{,}0\,\text{A}$) ja $7{,}4
 **Muunnokset:** Ei tarvita: jännitteiden suhteessa kilovoltit supistuvat.
 **Sijoitus:** $\dfrac{P_2}{P_1} = \dfrac{(400\,\text{kV})^2}{(220\,\text{kV})^2} = (1{,}818)^2 = 3{,}306$
 **Vastaus:** noin $3{,}3$-kertainen teho, kaksi merkitsevää numeroa kuten jännitteessä $220\,\text{kV}$.
-**Järkevyys:** Jännite kasvaa vajaaseen kaksinkertaiseen, joten teho voi kasvaa vajaaseen nelinkertaiseen. Esimerkiksi tehot $100\,\text{MW}$ ja $330{,}6\,\text{MW}$ antavat virrat $455\,\text{A}$ ja $826\,\text{A}$, ja häviöiden osuus $R I : U$ on kummassakin sama. Sama suhde $(400 : 220)^2$ saadaan myös todellisessa kolmivaiheverkossa, koska siinäkin häviön osuus on verrannollinen tehoon ja kääntäen verrannollinen jännitteen neliöön.
+**Järkevyys:** Jännite kasvaa lähes kaksinkertaiseksi, joten teho voi kasvaa lähes nelinkertaiseksi. Esimerkiksi tehot $100\,\text{MW}$ ja $330{,}6\,\text{MW}$ antavat virrat $455\,\text{A}$ ja $826\,\text{A}$, ja häviöiden osuus $R I : U$ on kummassakin sama. Sama suhde $(400 : 220)^2$ saadaan myös todellisessa kolmivaiheverkossa, koska siinäkin häviön osuus on verrannollinen tehoon ja kääntäen verrannollinen jännitteen neliöön.
 
 ## fy7-8-L1-06
 **Kysytty:** miksi muuntaja ei anna toisiokäämiin jännitettä, kun ensiökäämi on kytketty tasajännitteeseen.
 **Periaate:** Toisiokäämiin indusoituu jännite vain, jos käämin läpi kulkeva magneettivuo muuttuu (induktiolaki). Tasavirta on vakio, joten sen rautasydämeen synnyttämä magneettivuo on vakio, vaikka virta kulkee ja kenttä on olemassa.
-**Mallivastaus:** Tasavirran synnyttämä magneettivuo ei muutu, joten toisiokäämiin ei indusoidu jännitettä. Virta kulkee ensiökäämissä ja rautasydän magnetoituu, mutta vain muuttuva vuo indusoi jännitteen. Vaihtovirta muuttaa vuota jatkuvasti, siksi muuntaja toimii vaihtojännitteellä. Muuntaja voi sekä nostaa että laskea jännitettä, ja se riippuu kierrosluvuista, ei virran lajista.
+**Mallivastaus:** Tasavirran synnyttämä magneettivuo ei muutu, joten toisiokäämiin ei indusoidu jännitettä. Virta kulkee ensiökäämissä ja rautasydän magnetoituu, mutta vain muuttuva vuo indusoi jännitteen. Vaihtovirta muuttaa vuota jatkuvasti, joten muuntaja toimii vaihtojännitteellä. Se, nostaako vai laskeeko muuntaja jännitettä, riippuu kierrosluvuista.
 
 ## fy7-8-L1-07
 **Annettu:** häviöteho ensin $P_\text{h,1} = 840\,\text{kW}$, siirtojännite kaksinkertaistuu, $U_2 = 2U_1$, teho $P$ ja resistanssi $R$ pysyvät samoina
@@ -158,7 +158,7 @@ $$, mikä sopii mittauspisteiden $3{,}1\,\text{W}$ ($2{,}0\,\text{A}$) ja $7{,}4
 **Muunnokset:** Ei tarvita: jännite on voltteina, ja $k$ on voltteina kierrosta kohti.
 **Sijoitus:** $N_1 = \dfrac{6{,}00\,\text{V}}{0{,}012354\,\text{V/kierros}} = 485{,}7$
 **Vastaus:** $486$ kierrosta, kolme merkitsevää numeroa kuten jännitteissä. Hajonnan takia vastaus $485$–$487$ on hyvä.
-**Järkevyys:** Suurimmasta kierrosluvusta saadaan $N_1 = 6{,}00\,\text{V} \cdot 800 : 9{,}88\,\text{V} = 485{,}8$, joten tulos on sama. Jännite $6{,}00\,\text{V}$ ja kierrosluku $N_2 = 486$ antaisivat $U_2 = 6{,}00\,\text{V}$, ja taulukon pienempi $N_2$ antaa pienemmän jännitteen, kuten pitää.
+**Järkevyys:** Suurimmasta kierrosluvusta saadaan $N_1 = 6{,}00\,\text{V} \cdot 800 : 9{,}88\,\text{V} = 485{,}8$, joten tulos on sama. Jos toisiokäämissäkin olisi $486$ kierrosta, toisiojännite olisi sama kuin ensiöjännite, $6{,}00\,\text{V}$. Taulukossa toisiojännite on tätä pienempi, kun kierroksia on vähemmän, ja suurempi, kun niitä on enemmän, kuten pitääkin.
 
 ## fy7-8-L2-06
 **Annettu:** $U_1 = 230\,\text{V}$ ja taulukon rivit $(I_2;\ U_2;\ I_1)$: $(0{,}20\,\text{A};\ 12{,}4\,\text{V};\ 0{,}020\,\text{A})$, $(0{,}60\,\text{A};\ 12{,}2\,\text{V};\ 0{,}042\,\text{A})$, $(1{,}00\,\text{A};\ 12{,}0\,\text{V};\ 0{,}063\,\text{A})$, $(1{,}50\,\text{A};\ 11{,}8\,\text{V};\ 0{,}089\,\text{A})$ ja $(2{,}00\,\text{A};\ 11{,}5\,\text{V};\ 0{,}114\,\text{A})$
@@ -174,8 +174,8 @@ Pienellä kuormalla lähes vakio häviö on suuri osa ensiötehosta, suurella ku
 
 ## fy7-8-L2-07
 **Annettu:** ensiöjännite $U_1 = 230\,\text{V}$, toisiojännite $U_2 = 2300\,\text{V}$, ensiövirta $I_1 = 2{,}0\,\text{A}$, ideaalinen muuntaja
-**Kysytty:** a) mikä oppilaan päättelyssä on virheellistä, b) toisiovirta $I_2$ ampeereina
-**Periaate:** Ideaalinen muuntaja ei kuluta eikä tuota energiaa, joten teho säilyy, $U_1 I_1 = U_2 I_2$. Oppilaan virhe on väittää, ettei muuntaja muuta virtaa: kun jännite kasvaa kymmenkertaiseksi, virran täytyy pienentyä kymmenesosaan, jotta teho pysyy samana. Oppilaan tulos $4600\,\text{W}$ on kymmenkertainen ensiötehoon $460\,\text{W}$ verrattuna, eli muuntaja olisi tuottanut energiaa tyhjästä.
+**Kysytty:** a) mikä opiskelijan päättelyssä on virheellistä, b) toisiovirta $I_2$ ampeereina
+**Periaate:** Ideaalinen muuntaja ei kuluta eikä tuota energiaa, joten teho säilyy, $U_1 I_1 = U_2 I_2$. Opiskelijan virhe on väittää, ettei muuntaja muuta virtaa: kun jännite kasvaa kymmenkertaiseksi, virran täytyy pienentyä kymmenesosaan, jotta teho pysyy samana. Opiskelijan tulos $4600\,\text{W}$ on kymmenkertainen ensiötehoon $460\,\text{W}$ verrattuna, eli muuntaja olisi tuottanut energiaa tyhjästä.
 **Kaava:** $U_1 I_1 = U_2 I_2$, josta $I_2 = \dfrac{U_1 I_1}{U_2}$
 **Muunnokset:** Ei tarvita: jännitteet ovat voltteina ja virta ampeereina.
 **Sijoitus:** $I_2 = \dfrac{230\,\text{V} \cdot 2{,}0\,\text{A}}{2300\,\text{V}} = \dfrac{460\,\text{W}}{2300\,\text{V}} = 0{,}20\,\text{A}$
@@ -194,10 +194,10 @@ Pienellä kuormalla lähes vakio häviö on suuri osa ensiötehosta, suurella ku
 
 ## fy7-8-L3-05
 **Annettu:** taulukon tehot $(P_\text{ulos};\ P_\text{sisään})$: $(0{,}0\,\text{kW};\ 0{,}6\,\text{kW})$, $(10{,}0\,\text{kW};\ 10{,}6\,\text{kW})$, $(20{,}0\,\text{kW};\ 20{,}7\,\text{kW})$, $(40{,}0\,\text{kW};\ 40{,}9\,\text{kW})$, $(60{,}0\,\text{kW};\ 61{,}3\,\text{kW})$ ja $(80{,}0\,\text{kW};\ 81{,}9\,\text{kW})$, malli $P_\text{h} = P_0 + a P_\text{ulos}^2$
-**Kysytty:** ulostehon $P_\text{ulos}$ arvo kilowatteina, jolla hyötysuhde on suurin
-**Periaate:** Häviöteho on sisääntulo- ja ulostehon erotus. Ilman kuormaa muuntaja ottaa silti tehon $P_0$ (rautasydämen lämpeneminen), ja kuormitettuna käämeissä muuttuu sisäenergiaksi lisäksi $R I^2$. Jännite on vakio, joten toisiovirta $I = P_\text{ulos} : U$ on verrannollinen ulostehoon ja $R I^2 = \dfrac{R}{U^2} P_\text{ulos}^2 = a P_\text{ulos}^2$.
+**Kysytty:** ulostuloteho $P_\text{ulos}$ kilowatteina, kun hyötysuhde on suurin
+**Periaate:** Häviöteho on sisääntulo- ja ulostulotehon erotus. Ilman kuormaa muuntaja ottaa silti tehon $P_0$ (rautasydämen lämpeneminen), ja kuormitettuna käämeissä muuttuu sisäenergiaksi lisäksi $R I^2$. Jännite on vakio, joten toisiovirta $I = P_\text{ulos} : U$ on verrannollinen ulostulotehoon ja $R I^2 = \dfrac{R}{U^2} P_\text{ulos}^2 = a P_\text{ulos}^2$.
 
-Hyötysuhde on suurin, kun häviön osuus ulostehosta on pienin. Tehtävässä annettu ehto (vakiohäviö ja kuormasta riippuva häviö ovat yhtä suuret) saadaan tästä derivoimalla, mutta sitä ei johdeta tässä.
+Hyötysuhde on suurin, kun häviön osuus ulostulotehosta on pienin. Tehtävässä annettu ehto (vakiohäviö ja kuormasta riippuva häviö ovat yhtä suuret) saadaan tästä derivoimalla, mutta sitä ei johdeta tässä.
 **Kaava:** $P_\text{h} = P_\text{sisään} - P_\text{ulos}$, $\eta = \dfrac{P_\text{ulos}}{P_\text{sisään}}$, $P_0 = P_\text{h}(0)$, $a = \dfrac{P_\text{h} - P_0}{P_\text{ulos}^2}$ ja ehdosta $P_0 = a P_\text{ulos}^2$ saadaan $P_\text{ulos} = \sqrt{\dfrac{P_0}{a}}$
 **Muunnokset:** Ei tarvita: kaikki tehot ovat kilowatteina, ja $a$ saa yksikön $\text{kW}^{-1}$.
 **Sijoitus:** a) Häviötehot ovat $0{,}6$; $0{,}6$; $0{,}7$; $0{,}9$; $1{,}3$ ja $1{,}9\,\text{kW}$ ja hyötysuhteet riveillä $10\text{–}80\,\text{kW}$ ovat $94{,}3$; $96{,}6$; $97{,}8$; $97{,}9$ ja $97{,}7\,\%$. b) Tyhjäkäynnillä $P_0 = 0{,}6\,\text{kW}$. Suurimmalla kuormalla on pienin suhteellinen lukuvirhe, joten $a = \dfrac{1{,}9\,\text{kW} - 0{,}6\,\text{kW}}{(80{,}0\,\text{kW})^2} = 2{,}031 \cdot 10^{-4}\,\text{kW}^{-1}$. c) $P_\text{ulos} = \sqrt{\dfrac{0{,}6\,\text{kW}}{2{,}031 \cdot 10^{-4}\,\text{kW}^{-1}}} = \sqrt{2954\,\text{kW}^2} = 54{,}35\,\text{kW}$
@@ -219,9 +219,9 @@ $P_\text{h} = 0{,}50\,\Omega \cdot (150\,\text{A})^2$
 
 $P_\text{h} = 11\,250\,\text{W} \approx 11\,\text{kW}$
 
-Häviöteho on noin $11\,\text{kW}$, eli suuruusluokka on $10\,\text{kW}$. Se on vain noin $0{,}4\,\%$ siirrettävästä tehosta. Väärät vaihtoehdot syntyvät tyypillisistä virheistä. Tulo $RI = 75\,\text{V}$ on kaapelin jännitehäviö, ei teho, ja se antaisi luvun $0{,}1\,\text{kW}$ suuruusluokan. Jos muuntajan unohtaa ja laskee virran jännitteellä $690\,\text{V}$, virraksi tulee noin $4\,350\,\text{A}$ ja häviötehoksi noin $9{,}5\,\text{MW}$, mikä on enemmän kuin voimala tuottaa.
+Häviöteho on noin $11\,\text{kW}$, eli suuruusluokka on $10\,\text{kW}$. Se on vain noin $0{,}4\,\%$ siirrettävästä tehosta. Väärät vaihtoehdot syntyvät tyypillisistä virheistä. Tulo $RI = 75\,\text{V}$ on kaapelin jännitehäviö, ei teho. Jos sen tulkitsee tehoksi, saa väärän suuruusluokan $0{,}1\,\text{kW}$. Jos muuntajan unohtaa ja laskee virran jännitteellä $690\,\text{V}$, virraksi tulee noin $4\,350\,\text{A}$ ja häviötehoksi noin $9{,}5\,\text{MW}$, mikä on enemmän kuin voimala tuottaa.
 
-Lauseke $U^2 : R$ siirtojännitteellä antaa $800\,\text{MW}$, eli suuruusluokka on $1000\,\text{MW}$, ja se on vielä mahdottomampi. Järkevyys: muuntaja pienentää virran noin $29$-osaan ja häviöt noin $840$-osaan siitä, mitä ne olisivat jännitteellä $690\,\text{V}$.
+Lauseke $U^2 : R$ siirtojännitteellä antaa $800\,\text{MW}$, eli suuruusluokka on $1000\,\text{MW}$. Sekin on mahdotonta, koska häviö olisi yli satakertainen voimalan tehoon verrattuna. Järkevyys: jännitteellä $690\,\text{V}$ virta olisi noin $29$-kertainen ja häviöteho noin $840$-kertainen.
 
 ## fy7-8-L2-09
 **Annettu:** siirrettävä teho $P = 200\,\text{MW}$ ja kuvaajan käyrä häviötehon osuudesta $P_\text{h} : P$ siirtojännitteen $U$ funktiona
@@ -266,9 +266,9 @@ Jakeluverkot toimivat aineiston mukaan jännitetasoilla $0{,}4$–$110\,\text{kV
 
 Selitys: Siirrettävä teho on sama, $P = \sqrt{3}\,UI$, joten suuremmalla jännitteellä riittää samassa suhteessa pienempi virta. Häviö syntyy johtimien resistanssissa, jonka läpi virta kulkee, ja häviöteho $P_\text{h} = 3RI^2$ riippuu virran neliöstä.
 
-Siksi häviöteho on kääntäen verrannollinen jännitteen neliöön, $P_\text{h} = RP^2 : U^2$. Johtimissa sisäenergiaksi muuttuva energia siirtyy lämpönä ympäristöön eikä tule käyttäjälle asti. Tämä selittää, miksi pitkät matkat siirretään kohdan a) satojen kilovolttien jännitteillä ja jännite lasketaan muuntajilla vasta lähempänä käyttäjää.
+Siksi häviöteho on kääntäen verrannollinen jännitteen neliöön, $P_\text{h} = RP^2 : U^2$. Johtimissa sisäenergiaksi muuttuva energia siirtyy lämpönä ympäristöön eikä tule käyttäjälle asti. Tämä selittää, miksi sähkö siirretään pitkät matkat kohdan a) satojen kilovolttien jännitteillä ja miksi jännite lasketaan muuntajilla vasta lähempänä käyttäjää.
 
-Mallin yksinkertaistuksia, joista kaksi riittää vastaukseen. Ensimmäinen: resistanssi oletettiin kummallakin jännitteellä samaksi. Todellisissa eri jännitetasojen johdoissa johtimet ja johtojen pituudet ovat erilaisia, joten resistanssikin on eri. Suhde $13{,}2$ pätee vain samalla resistanssilla. Häviöteho on verrannollinen resistanssiin, joten esimerkiksi kaksi kertaa pidempi johto kaksinkertaistaa sen.
+Mallin yksinkertaistuksia, joista kaksi riittää vastaukseen. Ensimmäinen: resistanssi oletettiin kummallakin jännitteellä samaksi. Todellisissa eri jännitetasojen johdoissa johtimet ja johtojen pituudet ovat erilaisia, joten resistanssikin on eri. Suhde $13{,}2$ pätee vain samalla resistanssilla. Häviöteho on verrannollinen resistanssiin, joten esimerkiksi kaksi kertaa niin pitkässä johdossa häviöteho on kaksinkertainen.
 
 Toinen: tehokertoimeksi oletettiin $1$. Pienemmällä tehokertoimella sama pätöteho vaatii suuremman virran, ja häviöt kasvavat kummallakin jännitteellä kertoimella $1 : \cos^2\varphi$. Esimerkiksi arvolla $\cos\varphi = 0{,}90$ kerroin on noin $1{,}23$. Häviöiden suhde ei muutu.
 
