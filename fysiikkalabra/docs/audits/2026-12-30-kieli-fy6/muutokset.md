@@ -19,7 +19,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-1/24 | Jos virta olisi ollut koko $50\,\text{s}$ suurempi arvo $0{,}40\,\text{A}$, varaus olisi $20\,\text{C}$, ja jos pienempi arvo $0{,}10\,\text{A}$, varaus olisi $5{,}0\,\text{C}$. | Jos virta olisi ollut koko $50\,\text{s}$:n ajan $0{,}40\,\text{A}$, varaus olisi $20\,\text{C}$, ja jos se olisi ollut $0{,}10\,\text{A}$, varaus olisi $5{,}0\,\text{C}$. | virta ei ole arvo; väärä sija |
 | fy6-1/29 | Sekunnissa kulkeva $2{,}5 \cdot 10^{18}$ elektronia on mitättömän pieni osa johdon $1{,}3 \cdot 10^{23}$ elektronista metriä kohti, mikä sopii hitaaseen etenemiseen. | Poikkileikkauksen läpi kulkee sekunnissa $2{,}5 \cdot 10^{18}$ elektronia. Se on mitättömän pieni osa niistä $1{,}3 \cdot 10^{23}$ vapaasta elektronista, jotka ovat metrin pituisessa johdossa, mikä sopii hitaaseen etenemiseen. | kongruenssi, raskas lause |
 | fy6-1/21 | energioiden suhde, eli kuinka monta kertaa suurempi on $9{,}0\,\text{V}$:n pariston energia $E_1$ kuin AA-pariston energia $E_2$ | energioiden suhde eli kuinka moninkertainen $9{,}0\,\text{V}$:n pariston energia $E_1$ on AA-pariston energiaan $E_2$ verrattuna | monta kertaa suurempi; turha pilkku |
-| fy6-1/27 | siksi virtaa ei mitata elektroneina vaan ampeereina, jossa yksi $\text{A}$ on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa. | siksi virtaa ei ilmoiteta elektroneina sekunnissa vaan ampeereina. Jo yksi ampeeri on noin $6{,}2\cdot10^{18}$ elektronia sekunnissa. | kongruenssi: ampeereina, jossa |
+| fy6-1/27 | siksi virtaa ei mitata elektroneina vaan ampeereina, jossa yksi $\text{A}$ on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa. | siksi virtaa ei ilmoiteta elektroneina sekunnissa vaan ampeereina ($\text{A}$). Jo yksi ampeeri on noin $6{,}2\cdot10^{18}$ elektronia sekunnissa. | kongruenssi: ampeereina, jossa |
 | fy6-1/25 | Jos virta olisi koko $100\,\text{s}$ suurin arvo $0{,}50\,\text{A}$, varaus | Jos virta olisi koko $100\,\text{s}$:n ajan $0{,}50\,\text{A}$, varaus | virta ei ole arvo; väärä sija |
 | fy6-1/22 | eli kuusi kertaa suurempi, mutta varaus on viisi kertaa pienempi. | eli kuusinkertainen, mutta varaus on vain viidesosa AA-pariston varauksesta. | kertaa suurempi/pienempi |
 | fy6-1/40 | $1{,}2$ kertaa, kaksi merkitsevää numeroa kuten lähtötiedoissa. | $1{,}2$-kertaisen, kaksi merkitsevää numeroa kuten lähtötiedoissa. | ei vastaa kysymykseen kieliopillisesti |
@@ -38,7 +38,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 |---|---|---|---|
 | fy6-1/5 | Laske taulukon rivin, jossa paristoja on kaksi, varauksesta $Q_A$ lampun läpi kulkeva sähkövirta. Mittaus kesti $10{,}0\,\text{s}$. | Katso taulukosta rivi, jossa paristoja on kaksi. Laske sen varauksesta $Q_A$, kuinka suuri sähkövirta lampun läpi kulkee. Mittaus kesti $10{,}0\,\text{s}$. | raskas määriteketju |
 | fy6-1/4 | Elektronien liike on kuvassa hyvin paljon suurennettu: todellisuudessa ne etenevät johdossa alle millimetrin sekunnissa. | Elektronit liikkuvat kuvassa paljon nopeammin kuin oikeassa johdossa: todellisuudessa ne etenevät alle millimetrin sekunnissa. | liikettä ei suurenneta vaan nopeutetaan |
-| fy6-1/6 | Joka sekunti kulkee $2\,\text{C}$, ja $45$ minuutissa on $2700$ sekuntia, joten varaus on kaksinkertainen sekuntimäärä. | Joka sekunti kulkee $2\,\text{C}$, ja $45$ minuutissa on $2700$ sekuntia, joten varaus on $2 \cdot 2700\,\text{C} = 5400\,\text{C}$. | varaus ei ole sekuntimäärä |
+| fy6-1/6 | Joka sekunti kulkee $2\,\text{C}$, ja $45$ minuutissa on $2700$ sekuntia, joten varaus on kaksinkertainen sekuntimäärä. | Joka sekunti kulkee $2\,\text{C}$, ja $45$ minuutissa on $2700$ sekuntia, joten varaus coulombeina on kaksi kertaa sekuntien määrä. | varaus ei ole sekuntimäärä |
 | fy6-1/3 | Verrataan varauksia, jotka kulkevat $10\,\text{s}$:ssa poikkileikkausten läpi. Mitä arvelet? | Kumman poikkileikkauksen läpi kulkee $10\,\text{s}$:ssa suurempi varaus, vai ovatko varaukset yhtä suuret? | kysymys ei kerro, mitä kysytään |
 | fy6-1/1 | Arkikielen kuluttaa tarkoittaa fysiikassa muuttamista toiseen muotoon. | Arkikielen sana *kuluttaa* tarkoittaa fysiikassa sitä, että energia muuttuu toiseen muotoon. | sana lauseessa ilman merkintää |
 | fy6-1/2 (×2) | ennen ja jälkeen lampun | ennen lamppua ja lampun jälkeen | ennen + partitiivi, jälkeen + genetiivi |
@@ -163,7 +163,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
-| fy6-4/15 | b) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\,\Omega$ prosentteina arvosta $470\,\Omega$. | b) Laske valitun kytkennän kokonaisresistanssi. Kuinka monta prosenttia se poikkeaa arvosta $470\,\Omega$? | sama arvo kahdesti, raskas ketju |
+| fy6-4/15 | b) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\,\Omega$ prosentteina arvosta $470\,\Omega$. | b) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\,\Omega$. Ilmoita poikkeama prosentteina arvosta $470\,\Omega$. | sama arvo kahdesti, raskas ketju |
 | fy6-4/14 | Kytkentävirhe voi olla vastuksen irtoaminen johtimesta, mutta mittarit ja vastusten arvot ovat kunnossa. | Kytkennässä voi olla virhe: jokin vastus on voinut irrota johtimesta. Mittarit toimivat oikein, ja vastusten arvot pitävät paikkansa. | kankea substantiivirakenne |
 | fy6-4/13 | vaikka piirikaavion mukaan sen pitäisi olla toinen. | vaikka kytkentäkaavion mukaan sen pitäisi olla toinen. | kurssin termi on kytkentäkaavio |
 
@@ -224,7 +224,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
 | fy6-5/13 | Kohdassa $B$ potentiaali on vaakasuoralla viivalla $7\,\text{V}$:n ruudukkoviivalla ja kohdassa $C$ $3\,\text{V}$:n ruudukkoviivalla. | Kuvaajan vaakasuora osa on kohdassa $B$ $7\,\text{V}$:n ruudukkoviivalla ja kohdassa $C$ $3\,\text{V}$:n ruudukkoviivalla. | kaksi paikallissijaa peräkkäin |
-| fy6-5/15 | Kysytty resistanssi saadaan kääntämällä jakajan kaava: ensin haaran resistanssi $R_\text{p}$, josta kuorma. | Kysytty resistanssi saadaan jännitteenjakajan kaavasta: siitä ratkaistaan ensin haaran resistanssi $R_\text{p}$ ja sitten kuorman resistanssi $R_\text{k}$. | vajaa lause, epäselvä |
+| fy6-5/15 | Kysytty resistanssi saadaan kääntämällä jakajan kaava: ensin haaran resistanssi $R_\text{p}$, josta kuorma. | Kysytty resistanssi saadaan jännitteenjakajan kaavasta: siitä ratkaistaan ensin haaran resistanssi $R_\text{p}$ ja sitten kuorman resistanssi. | vajaa lause, epäselvä |
 | fy6-5/14 | Muuttumattomia eivät siis ole potentiaalit vaan jännitteet ja virrat. | Samoina pysyvät siis jännitteet ja virrat, eivät potentiaalit. | kömpelö kieltorakenne |
 | +12 | lähteiden tuottama teho muuttuu täysin vastusten sisäenergiaksi | lähteiden tuottama energia muuttuu kokonaan vastusten sisäenergiaksi | teho ei muutu |
 | fy6-5/33 | rinnakkaisille haaroille kuten sarjakytkennässä. | rinnakkaisille haaroille kuten sarjaankytkennässä. | kurssin termi on sarjaankytkentä |
@@ -234,7 +234,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
-| fy6-5/4 | Pätkän resistanssi on $0{,}12\,\Omega$ jaettuna kilometrillä ja kerrottuna pätkän pituudella. Muunna sekä $1\,\text{km} = 1000\,\text{m}$ että $4{,}0\,\text{cm} = 0{,}040\,\text{m}$. | Laske ensin yhden metrin resistanssi ja kerro se pätkän pituudella metreinä. Muista, että $1\,\text{km} = 1000\,\text{m}$ ja $4{,}0\,\text{cm} = 0{,}040\,\text{m}$. | kaava sanoiksi luettuna, väärä sekä–että |
+| fy6-5/4 | Pätkän resistanssi on $0{,}12\,\Omega$ jaettuna kilometrillä ja kerrottuna pätkän pituudella. Muunna sekä $1\,\text{km} = 1000\,\text{m}$ että $4{,}0\,\text{cm} = 0{,}040\,\text{m}$. | Johdon resistanssi on $0{,}12\,\Omega$ kilometriä kohti. Laske ensin yhden metrin resistanssi ja kerro se pätkän pituudella metreinä. Muista, että $1\,\text{km} = 1000\,\text{m}$ ja $4{,}0\,\text{cm} = 0{,}040\,\text{m}$. | kaava sanoiksi luettuna, väärä sekä–että |
 | fy6-5/16 | Oletetaan, että linnun kehon yli olisi jännite $4{,}0\,\text{V}$ ja kehon resistanssi on $2{,}0\,\text{k}\Omega$. | Oletetaan, että linnun kehon yli on jännite $4{,}0\,\text{V}$ ja että kehon resistanssi on $2{,}0\,\text{k}\Omega$. | tapaluokka vaihtuu kesken lauseen |
 | fy6-5/3 | vastusten potentiaalin laskut ovat yhteensä yhtä suuret kuin lähteen nousu. | potentiaalin laskut vastuksissa ovat yhteensä yhtä suuret kuin potentiaalin nousu lähteessä. | lähde ei nouse |
 | fy6-5/2 | Koe 2: kierros potentiaalimittarin kanssa | Koe 2: potentiaalit piirin eri kohdissa | potentiaalimittaria ei ole; mittari on jännitemittari |
@@ -267,7 +267,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-6/25 | yhtä suuri kuin vastukseen tuleva sähköteho: vastus lämpenee, kunnes ympäristöön siirtyvä teho riittää viemään pois kaiken tulevan tehon. | yhtä suuri kuin vastukseen tuleva sähköteho. Siihen asti vastus lämpenee. | teho vie tehoa, toistoa |
 | fy6-6/27 | Kohtaan a) rinnankytkennän rivi $1780\,\text{W}$ ei ole tarpeen vaan toimii tarkistuksena: | Kohdassa a) rinnankytkennän riviä $1780\,\text{W}$ ei tarvita, mutta sitä voi käyttää tarkistukseen: | väärä sija, vaan-rakenne |
 | fy6-6/24 | Yhden asteen lämmittämiseen $0{,}80\,\text{kg}$ vettä tarvitaan noin $3{,}4\,\text{kJ}$, | Kun $0{,}80\,\text{kg}$ vettä lämpenee yhden asteen, energiaa tarvitaan noin $3{,}4\,\text{kJ}$, | lause ei jäsenny |
-| fy6-6/28 | kuten sarjakytkennän tehossa $420\,\text{W}$. Se ylittää sallitun tehon $750\,\text{W}$, | kuten sarjaankytkennän tehossa $420\,\text{W}$. Vastuksen $R_2$ teho ylittää sallitun tehon $750\,\text{W}$, | se viittaa väärään tehoon; termi |
+| fy6-6/28 | kuten sarjakytkennän tehossa $420\,\text{W}$. Se ylittää sallitun tehon $750\,\text{W}$, | kuten sarjaankytkennän tehossa $420\,\text{W}$. Laskettu teho ylittää sallitun tehon $750\,\text{W}$, | se viittaa väärään tehoon; termi |
 | fy6-6/22 | sen vastuksen teho jännitteellä $U'$, joka ylittää sallitun tehonsa | ylikuormittuvan vastuksen teho jännitteellä $U'$ | joka viittaa väärään sanaan |
 | fy6-6/26 | Vastus $R_1$ yksin ja sarjakytkentä antavat resistanssit: | Resistanssit saadaan vastuksen $R_1$ tehosta yksin kytkettynä ja sarjaankytkennän tehosta: | kytkentä ei anna resistanssia; termi |
 | fy6-6/23 | Luetaan piste, jossa virta on suurin ja tarkin luettava: | Luetaan piste, jossa virta on suurin, koska sen arvot voi lukea tarkimmin: | rikkinäinen rakenne |
@@ -315,7 +315,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-7/16 | Arvioi ensin päässä, minkä suuruusluokan energian kiuas tänä aikana käyttää jouleina. | Arvioi ensin päässä, mitä suuruusluokkaa on kiukaan tänä aikana käyttämä energia jouleina. | sanajärjestys: ”käyttää jouleina” |
 | fy6-7/12 | Hinta lasketaan kertomalla kulutettu energia hinnalla, joka on esimerkiksi | Kustannus lasketaan kertomalla kulutettu energia kilowattitunnin hinnalla, joka on esimerkiksi | hinta lasketaan hinnalla |
 | fy6-7/13 | Mikä on uunin lämmityksen aikana käyttämän sähköenergian suuruusluokka? | Mitä suuruusluokkaa on sähköenergia, jonka uuni käyttää lämmityksen aikana? | raskas määriteketju |
-| fy6-7/14 | Teho on laitteen teho käytön aikana ja aika käyttöaika vuorokaudessa. | Taulukossa $P$ on laitteen teho käytön aikana ja $t$ laitteen käyttöaika vuorokaudessa. | vaikeaselkoinen lause |
+| fy6-7/14 | Teho on laitteen teho käytön aikana ja aika käyttöaika vuorokaudessa. | Taulukon teho on laitteen teho käytön aikana, ja aika on laitteen käyttöaika vuorokaudessa. | vaikeaselkoinen lause |
 | fy6-7/37 | laskuttaa sähkön tunnin jaksoissa kerrallaan. | laskuttaa sähkön tunti kerrallaan. | kaksi rakennetta sekaisin |
 | fy6-7/41 | Kahdella sekunnilla energia olisi vain | Kahdessa sekunnissa energiaa kuluisi vain | väärä sija |
 | +14 | Arvo löytyy MAFY-taulukon taulukosta * | Arvo löytyy MAFY-taulukosta * | yhteinen sanamuoto (fy6-3/34) |
@@ -472,7 +472,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-10/30 | Missä kohdassa kolmanteen varaukseen ei vaikuta kokonaisvoimaa? Vastaa senttimetreinä kohdasta $x = 0$. | Missä kohdassa kolmanteen varaukseen vaikuttava kokonaisvoima on nolla? Ilmoita etäisyys kohdasta $x = 0$ senttimetreinä. | ”vastaa senttimetreinä kohdasta” epäselvä |
 | fy6-10/1 | Selitä, miksi kummankin langan kulma pystysuoraan nähden on edelleen yhtä suuri, vaikka kulma muuttuu. | Selitä, miksi langat ovat edelleen keskenään yhtä suuressa kulmassa pystysuoraan nähden, vaikka kulman suuruus muuttuu. | näyttää ristiriitaiselta |
 | fy6-10/2 | Kahden varausparin välistä voimaa mitattiin eri etäisyyksillä (esimerkkiaineisto). | Kahdessa varausparissa mitattiin varausten välinen sähköinen voima eri etäisyyksillä (esimerkkiaineisto). | luetaan: voima parien välillä |
-| fy6-10/33 | Etäisyys on sata kertaa liian suuri, joten voima on $10^{4}$ kertaa liian pieni. | Etäisyys on satakertainen oikeaan verrattuna, joten voima on vain $10^{-4}$ oikeasta voimasta. | ”kertaa liian pieni” epätarkka |
+| fy6-10/33 | Etäisyys on sata kertaa liian suuri, joten voima on $10^{4}$ kertaa liian pieni. | Etäisyys on satakertainen oikeaan verrattuna, joten oikea voima on $10^{4}$-kertainen tähän verrattuna. | ”kertaa liian pieni” epätarkka |
 | fy6-10/21 | Etäisyys on kymmenesosa tästä, joten voima on $10^{2}$ kertaa suurempi. | Oikea etäisyys on kymmenesosa tästä, joten oikea voima on $10^{2}$-kertainen. | kumpi etäisyys? ”kertaa suurempi” |
 | fy6-10/23 | Kuinka monta kertaa suurempi sähköinen voima on kuin gravitaatiovoima? | Kuinka moninkertainen sähköinen voima on gravitaatiovoimaan verrattuna? | ”n kertaa suurempi” kaksiselitteinen |
 | fy6-10/45 | Kummallekaan ei voi tulla elektroneja ilman, että ne tulevat jostain. | Kummallekaan ei voi tulla elektroneja, ilman että ne tulevat jostain. | pilkku: ”, ilman että” |
@@ -600,7 +600,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
 | fy6-12/4 | joten protoni voi nousta $470\,\text{V}$ potentiaalia ylöspäin. Se on alle $600\,\text{V}$, joten protoni kääntyy ennen positiivista levyä: $470 : 600 \approx 0{,}78$ matkasta eli noin $16\,\text{mm}$ negatiivisesta levystä | joten protoni pääsee kohtaan, jonka potentiaali on $470\,\text{V}$. Se on alle $600\,\text{V}$, joten protoni kääntyy ennen positiivista levyä. Kääntymiskohta on $470 : 600 \approx 0{,}78$ matkasta eli noin $16\,\text{mm}$ negatiivisesta levystä | 'nousta 470 V potentiaalia' virheellinen |
-| fy6-12/24 | kun taas protonin massa olisi noin $4$ kertaa pienempi ja deuteronin noin kaksi kertaa pienempi, joten vaihtoehto on selvä. | kun taas protonin massa on noin neljäsosa ja deuteronin noin puolet tuloksesta, joten vaihtoehto on selvä. | monitulkintainen 'kertaa pienempi' |
+| fy6-12/24 | kun taas protonin massa olisi noin $4$ kertaa pienempi ja deuteronin noin kaksi kertaa pienempi, joten vaihtoehto on selvä. | kun taas protonin massaan verrattuna tulos on noin $4$-kertainen ja deuteronin massaan verrattuna noin kaksinkertainen, joten vaihtoehto on selvä. | monitulkintainen 'kertaa pienempi' |
 | fy6-12/5 | a) Vähintään $40\,\text{eV}$ energian omistaa $71\,\%$ ja vähintään $60\,\text{eV}$ energian $22\,\%$, joten väliin kuuluu | a) Liike-energia on vähintään $40\,\text{eV}$ elektroneista $71\,\%$:lla ja vähintään $60\,\text{eV}$ elektroneista $22\,\%$:lla, joten väliin kuuluu | prosentti ei omista energiaa |
 | fy6-12/22 | Väite, jonka mukaan positiivisen energia kasvaa, kääntää potentiaalin suunnan. | Väitteessä, jonka mukaan positiivisen varauksen energia kasvaa, potentiaalin muutoksen suunta on väärin päin. | väite ei käännä; vajaa 'positiivisen' |
 | fy6-12/23 | kaksi merkitsevää numeroa kuten levyjen välissä $6{,}0\,\text{cm}$. | kaksi merkitsevää numeroa kuten levyjen etäisyydessä $6{,}0\,\text{cm}$. | 'levyjen välissä' luetaan paikaksi |
@@ -750,7 +750,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-15/36 | kenttä on paljon tasaista voimakkaampi, kosteus ja lika heikentävät ilmaa ja | kenttä on paljon voimakkaampi kuin tasainen kenttä, kosteus ja lika heikentävät eristystä ja | 'heikentävät ilmaa' epäselvä |
 | fy6-15/41 | on mitatun suurimman virran $16\,\text{A}$ ulkopuolella, joten | on suurempi kuin suurin mitattu virta $16\,\text{A}$, joten | virran ulkopuolella: epälooginen |
 | fy6-15/38 | Opiskelijan virhe on, että sulake suojaisi ihmistä: | Opiskelija luulee virheellisesti, että sulake suojaa ihmistä: | virhe on, että suojaisi: epälooginen |
-| fy6-15/39 | ja $1\,\text{K/W}$ on suoraan taulukon yksiköistä. | ja yksikkö $\text{K/W}$ saadaan suoraan taulukon yksiköistä. | vajaa lause |
+| fy6-15/39 | ja $1\,\text{K/W}$ on suoraan taulukon yksiköistä. | ja tuloksen yksikkö $1\,\text{K/W}$ saadaan suoraan taulukon yksiköistä. | vajaa lause |
 | fy6-15/26 | jolla vikavirtasuoja laukeaa, kiloohmeina | jolla vikavirtasuoja laukeaa, kilo-ohmeina | yhdysmerkki puuttuu |
 | fy6-15/18 | Luokan II suoja on siis eristyksessä: | Luokan II suojaus perustuu siis eristykseen: | 'suoja on eristyksessä' käännöstä |
 | fy6-15/37 | eli satoja kertoja pienempi, joten | eli alle sadasosa siitä, joten | n kertaa pienempi |
@@ -764,7 +764,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 |---|---|---|---|
 | fy6-15/7 | Vastaus perustelee märän ihon vaaran Ohmin lailla: pienempi resistanssi, suurempi virta, ja vertaa virtaa vaikutusrajoihin. | Vastaus kertoo, että märän ihon pienempi resistanssi antaa Ohmin lain mukaan suuremman virran, ja vertaa virtaa vaikutusrajoihin. | vastaus ei vertaa; katkonainen |
 | fy6-15/4 | ja $0{,}1\,\text{A} = 100\,\text{mA}$ on yli kolminkertainen. | ja $0{,}1\,\text{A} = 100\,\text{mA}$ on siihen verrattuna yli kolminkertainen. | kolminkertainen mihin verrattuna? |
-| fy6-15/5 | resistanssi pienenee märissä oloissa $200$-osaan, joten | resistanssi pienenee märissä oloissa kahdessadasosaan, joten | '200-osaan' väärä muoto |
+| fy6-15/5 | resistanssi pienenee märissä oloissa $200$-osaan, joten virta kasvaa $200$-kertaiseksi. | kumikengillä resistanssi on $200$ kertaa niin suuri kuin märissä oloissa, joten märissä oloissa virta kasvaa $200$-kertaiseksi. | '200-osaan' väärä muoto |
 | fy6-15/8 | sulake kantaa molempien laitteiden virran, | sulakkeen läpi kulkee molempien laitteiden virta, | 'kantaa virran' käännöstä |
 
 ## content/fi/FY6/fy6-15/lesson.md
@@ -809,7 +809,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-16/10 | Sama $40\,\text{kWh}$ vie noin $12\,\text{h}$ tai noin $4\,\text{h}$. | Saman $40\,\text{kWh}$:n lataus kestää yksivaiheisella asemalla noin $12\,\text{h}$ ja kolmivaiheisella noin $4\,\text{h}$. | kumpi aika kummalle? |
 | +11 | tulee teho $RI^2$, ja se muuttuu niiden sisäenergiaksi | tulee teho $RI^2$, ja sähköenergia muuttuu niiden sisäenergiaksi | teho ei muutu |
 | +10 | teho on $RI^2$, ja se muuttuu kaapelin sisäenergiaksi | teho on $RI^2$, ja sähköenergia muuttuu kaapelin sisäenergiaksi | teho ei muutu |
-| fy6-16/11 | Vain vaiheen $\text{L}_1$ virta ylittyy, koska | Virta ylittää $25\,\text{A}$ vain vaiheessa $\text{L}_1$, koska | virta ei ylity, raja ylittyy |
+| fy6-16/11 | Vain vaiheen $\text{L}_1$ virta ylittyy, koska | Virta ylittää pääsulakkeen nimellisvirran vain vaiheessa $\text{L}_1$, koska | virta ei ylity, raja ylittyy |
 | fy6-16/7 | Noin $1{,}7$ kertaa nopeammin, koska | Noin $1{,}7$-kertaisella nopeudella, koska | n kertaa nopeammin |
 | fy6-16/6 | Noin kolme kertaa nopeammin, koska | Noin kolminkertaisella nopeudella, koska | n kertaa nopeammin |
 | fy6-16/15 | Kuinka suuri teho kaapeliin tulee? | Kuinka suurella teholla kaapeli lämpenee? | 'teho tulee kaapeliin' epäselvä |

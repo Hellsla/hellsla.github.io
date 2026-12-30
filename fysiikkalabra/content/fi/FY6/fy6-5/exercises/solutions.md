@@ -198,7 +198,7 @@ Kuormitettaessa virtalain mukaan vastuksen $R_1$ virta jakautuu vastuksen $R_2$ 
 
 Kuorma pienentää haaran resistanssia, kokonaisvirta kasvaa, vastuksen $R_1$ jännite kasvaa ja jännitelain mukaan $V_P = U - R_1 I$ pienenee.
 
-Kysytty resistanssi saadaan jännitteenjakajan kaavasta: siitä ratkaistaan ensin haaran resistanssi $R_\text{p}$ ja sitten kuorman resistanssi $R_\text{k}$.
+Kysytty resistanssi saadaan jännitteenjakajan kaavasta: siitä ratkaistaan ensin haaran resistanssi $R_\text{p}$ ja sitten kuorman resistanssi.
 **Kaava:** Kuormittamaton: $$\begin{aligned} I &= \dfrac{U}{R_1 + R_2} \\ V_P &= R_2 I \\ V_P &= \dfrac{R_2}{R_1 + R_2}\, U \end{aligned}$$
 
 Kuormitettu: $$\begin{aligned} \dfrac{1}{R_\text{p}} &= \dfrac{1}{R_2} + \dfrac{1}{R_\text{k}} \\ I &= \dfrac{U}{R_1 + R_\text{p}} \\ V_P &= R_\text{p} I \\ V_P &= \dfrac{R_\text{p}}{R_1 + R_\text{p}}\, U \end{aligned}$$

@@ -190,7 +190,7 @@ Voima vaikuttaa varaukseen joka kohdassa, ei vasta nollakohdassa.
 **Muunnokset:** Taulukon nopeus $6{,}88$ yksikössä $10^{4}\,\text{m/s}$ on $6{,}88 \cdot 10^{4}\,\text{m/s}$; muuten suureet ovat perusyksiköissä.
 **Sijoitus:** Rivin $U = 100\,\text{V}$ massa on $m_1 = \dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 100\,\text{V}}{(6{,}88 \cdot 10^{4}\,\text{m/s})^2} = 6{,}77 \cdot 10^{-27}\,\text{kg}$. Muut rivit antavat $m_2 = 6{,}47 \cdot 10^{-27}\,\text{kg}$, $m_3 = 6{,}68 \cdot 10^{-27}\,\text{kg}$, $m_4 = 6{,}63 \cdot 10^{-27}\,\text{kg}$ ja $m_5 = 6{,}75 \cdot 10^{-27}\,\text{kg}$. Massojen summa on $33{,}30 \cdot 10^{-27}\,\text{kg}$, joten $m = 33{,}30 \cdot 10^{-27}\,\text{kg} : 5 = 6{,}66 \cdot 10^{-27}\,\text{kg}$
 **Vastaus:** a) $6{,}66 \cdot 10^{-27}\,\text{kg}$, kolme merkitsevää numeroa kuten nopeuksissa; b) ioni on yksinkertaisesti varautunut heliumioni (He$^+$), jonka massa on $6{,}646 \cdot 10^{-27}\,\text{kg}$.
-**Järkevyys:** Tulos poikkeaa heliumionin massasta alle $1\,\%$, kun taas protonin massa on noin neljäsosa ja deuteronin noin puolet tuloksesta, joten vaihtoehto on selvä. Rivien massat vaihtelevat noin $\pm 3\,\%$, mikä sopii nopeuksien kolmen numeron hajontaan.
+**Järkevyys:** Tulos poikkeaa heliumionin massasta alle $1\,\%$, kun taas protonin massaan verrattuna tulos on noin $4$-kertainen ja deuteronin massaan verrattuna noin kaksinkertainen, joten vaihtoehto on selvä. Rivien massat vaihtelevat noin $\pm 3\,\%$, mikä sopii nopeuksien kolmen numeron hajontaan.
 
 ## fy6-12-L2-08
 **Kysytty:** onko opiskelijan laskussa virhe ja millä rivillä, kun lasketaan levosta lähteneen elektronin liike-energia kohdassa B.

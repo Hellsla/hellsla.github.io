@@ -186,7 +186,7 @@
       "id": "fy6-7-L2-05",
       "level": 2,
       "core": true,
-      "text": "Kotitalouden laitteiden käyttö on koottu taulukkoon (esimerkkiaineisto). Taulukossa $P$ on laitteen teho käytön aikana ja $t$ laitteen käyttöaika vuorokaudessa.\n\na) Laske kunkin laitteen energia vuorokaudessa kilowattitunteina ja selvitä, mikä laite käyttää eniten energiaa.\n\nb) Laske laitteiden yhteinen energia vuodessa ($365$ vuorokautta) kilowattitunteina.\n\nc) Valitse yksi laite, jonka energiaa kannattaa pienentää, ja perustele valinta.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Kotitalouden laitteiden käyttö on koottu taulukkoon (esimerkkiaineisto). Taulukon teho on laitteen teho käytön aikana, ja aika on laitteen käyttöaika vuorokaudessa.\n\na) Laske kunkin laitteen energia vuorokaudessa kilowattitunteina ja selvitä, mikä laite käyttää eniten energiaa.\n\nb) Laske laitteiden yhteinen energia vuodessa ($365$ vuorokautta) kilowattitunteina.\n\nc) Valitse yksi laite, jonka energiaa kannattaa pienentää, ja perustele valinta.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"

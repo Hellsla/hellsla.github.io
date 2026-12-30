@@ -95,7 +95,7 @@
           "feedback": "Taulukon laskut tukevat tätä: kiuas ottaa jokaisesta vaiheesta $13{,}0\\,\\text{A}$ ja asema $16\\,\\text{A}$, joten vaiheissa $\\text{L}_2$ ja $\\text{L}_3$ kulkee $29{,}0\\,\\text{A}$ ja vaiheessa $\\text{L}_1$ keittimen kanssa $37{,}7\\,\\text{A}$. Kuormanhallinta pienentää latausvirtaa, ettei näin käy."
         },
         {
-          "text": "Virta ylittää $25\\,\\text{A}$ vain vaiheessa $\\text{L}_1$, koska vedenkeitin on vain siinä vaiheessa.",
+          "text": "Virta ylittää pääsulakkeen nimellisvirran vain vaiheessa $\\text{L}_1$, koska vedenkeitin on vain siinä vaiheessa.",
           "feedback": "Keitin kasvattaa vaiheen $\\text{L}_1$ virtaa eniten, mutta jo kiuas ja asema yhdessä ottavat jokaisesta vaiheesta $13{,}0\\,\\text{A} + 16\\,\\text{A} = 29{,}0\\,\\text{A}$, mikä on yli $25\\,\\text{A}$:n kaikissa kolmessa vaiheessa."
         },
         {

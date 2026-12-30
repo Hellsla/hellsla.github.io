@@ -393,7 +393,7 @@
       "tolerance": 0.02,
       "hints": [
         "Linnun jalkojen välinen jännite on sama kuin jalkojen välisen johtimen pätkän jännite. Kuinka pitkä tuo pätkä on, ja mikä on sen resistanssi?",
-        "Laske ensin yhden metrin resistanssi ja kerro se pätkän pituudella metreinä. Muista, että $1\\,\\text{km} = 1000\\,\\text{m}$ ja $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$.",
+        "Johdon resistanssi on $0{,}12\\,\\Omega$ kilometriä kohti. Laske ensin yhden metrin resistanssi ja kerro se pätkän pituudella metreinä. Muista, että $1\\,\\text{km} = 1000\\,\\text{m}$ ja $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$.",
         "$R = \\dfrac{0{,}12\\,\\Omega}{1000\\,\\text{m}} \\cdot 0{,}040\\,\\text{m} = 4{,}8 \\cdot 10^{-6}\\,\\Omega$, ja jännite on $U = RI$."
       ],
       "mistakes": [
