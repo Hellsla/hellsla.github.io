@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9843235ae7066c73
+CONTENT-HASH: 1073ad7a08e7a924
 
-Delta review (24.12.2026, d92d32ba7 against origin/main): the closing angle 13° to 12.5° in one solution (three languages), now equal to the substitution line; decimal comma in fi and fi-easy, point in en; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] tehtavat/p-27/ratkaisu/1 (fi) — "Vaatteet ja vesi tarvitsevat voiman, jolla rummun seinä työntää niitä." — "Vaatteiden ja veden pitämiseen ympyräradalla tarvitaan voima, jolla rummun seinä työntää niitä."
 
 ## Checked
-- Source diff (pankki-ympyraliike.diff), fi, en, fi-easy.
-- No capture of this bank was supplied or opened; no layout risk from the change.
+- Read 29 changed task-bank rows (fi, fi-easy) in tasks p-3, p-4, p-6, p-7, p-9, p-10, p-14, p-16, p-17, p-19, p-26, p-27, p-28: questions, choices, feedback and solutions for language and LaTeX.
+- Task-bank pages have no captures: judged from the old/new list, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 440e89cd78fed6cb
+CONTENT-HASH: 5937c01281dc52a8
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Kuva steps 390 ja 1280 px: levennetyt selitteet ”suureet yksikköineen” ja ”luvut yksikköineen” mahtuvat kortteihin, oikea reuna linjassa muiden kanssa.
-- Ympyräkaavion osuudet 3+6+15+16+17+14+15+16 = 102, sama kuin uusi lause; yksikköineen-kohdat renderöity 390 px (teksti, pisteytysohje); ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.
+- Read all 18 changed fi-easy rows outside the task bank in the old/new list (inquiry 12, Sovella 2, teacher guide 2, unit.md 2): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No fi-easy capture of this unit opened: judged from the list only, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

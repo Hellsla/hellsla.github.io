@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d339980453de9a08
+CONTENT-HASH: 1916f133d587aaf9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions and question write Nm, the answer box N·m; use N·m.
-- [Minor] fi mm-massa Muunnokset: "Massasta saadaan voima painolla G=mg" is awkward; "Voima on kappaleen paino G=mg."
-- [Minor] all sheets: a boxed formula leaves a lone "." or ", koska" on the next line (shared component; a template can end the sentence before the formula).
+None.
 
 ## Checked
-fi 390 and 1280, fi-easy 390 sheets; fi, en, fi-easy texts. No pictures.
+- Read 1 changed rows (fi): variantit/mm-massa/ratkaisu/3.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

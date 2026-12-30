@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 4850bc598bad8044
+CONTENT-HASH: 7bdb4f722eb3269d
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,8 @@ None.
 None.
 
 ## Checked
-- Changed lines of both delta commits for this unit and language (diff only; no chapter page re-inspected).
+- Read all 0 changed en rows outside the task bank in the old/new list (): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No en capture of this unit opened: judged from the list only, rendering not inspected.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

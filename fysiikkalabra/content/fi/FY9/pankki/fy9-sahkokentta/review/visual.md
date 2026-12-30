@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 8c41d8dc13bd2a13
+CONTENT-HASH: 67e673d9c45f16d7
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,9 +10,8 @@ None.
 None.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Pankki, kolme kieltä.
-- Tarkistettu ”jouleina/jouleiksi”, ”verrannollinen lukuun $1/d$” ja ”välin täyttää” (fi; fi-easy:n kaksi vastaavaa korjausta); en ei muuttunut.
-- Katselmointi lähdetekstistä (sivua ei renderöity, kuvia ei muutettu); desimaalierotin, merkinnät, oikeinkirjoitus ja JSON kunnossa.
+- Read 16 changed task-bank rows (en, fi, fi-easy) in tasks p-5, p-6, p-10, p-12, p-15, p-20, p-22, p-24, p-25, p-27: questions, choices, feedback and solutions for language and LaTeX.
+- Task-bank pages have no captures: judged from the old/new list, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4
