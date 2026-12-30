@@ -123,7 +123,7 @@ Tässä $k$ on kokojen suhde eli se, kuinka moninkertainen suurempi koko on pien
 
 Kymmenpotenssien avulla suhteen voi arvioida myös päässä. Jokainen askel kymmenpotenssista seuraavaan kymmenkertaistaa koon. Vetyatomi on suuruusluokkaa $10^{-10}\,\text{m}$ ja protoni $10^{-15}\,\text{m}$. Niiden välissä on viisi askelta, joten atomi on noin $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$ eli satatuhatta kertaa niin suuri kuin protoni. Askelten määrä on eksponenttien erotus: $-10-(-15) = 5$.
 
-<svg data-fig="ladder" data-style="house" viewBox="0 0 600 372" role="img" aria-label="Kaaviokuva, ei mittakaavassa: kuusi pylvästä, joissa koko kymmenkertaistuu jokaisella askeleella. Ensimmäinen on 10 potenssiin −15 metriä, protoni, ja viimeinen 10 potenssiin −10 metriä, vetyatomi. Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa protonia suurempi." style="max-width:100%;font-size:24px">
+<svg data-fig="ladder" data-style="house" viewBox="0 0 600 372" role="img" aria-label="Kaaviokuva, ei mittakaavassa: kuusi pylvästä, joissa koko kymmenkertaistuu jokaisella askeleella. Ensimmäinen on 10 potenssiin −15 metriä, protoni, ja viimeinen 10 potenssiin −10 metriä, vetyatomi. Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa niin suuri kuin protoni." style="max-width:100%;font-size:24px">
   <rect x="24" y="206" width="48" height="30" rx="3" fill="#d0e6fb" stroke="#1971c2" stroke-width="2.5"/>
   <foreignObject x="0" y="169.5" width="96" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10^{-15}\,\text{m}$</div></foreignObject>
   <rect x="124" y="178" width="48" height="58" rx="3" fill="#d0e6fb" stroke="#1971c2" stroke-width="2.5"/>
@@ -154,7 +154,7 @@ Kymmenpotenssien avulla suhteen voi arvioida myös päässä. Jokainen askel kym
   <line x1="24" y1="236" x2="572" y2="236" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
   <foreignObject x="24" y="285.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{protoni}$</div></foreignObject>
   <foreignObject x="452" y="285.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vetyatomi}$</div></foreignObject>
-  <foreignObject x="80" y="333.5" width="440" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa suurempi}$</div></foreignObject>
+  <foreignObject x="74" y="333.5" width="452" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa niin suuri}$</div></foreignObject>
   <foreignObject x="16" y="15.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{ei mittakaavassa}$</div></foreignObject>
 </svg>
 

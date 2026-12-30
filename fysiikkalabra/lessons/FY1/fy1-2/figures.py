@@ -83,8 +83,8 @@ def quantity():
 
 def prefixes():
     f = Fig("fy12-p", 290, "Etuliitteet ovat kymmenpotenssien lyhenteitä. Kahdeksan laatikkoa kuvaa kerrointa nano $10^{-9}$, mikro $10^{-6}$, milli "
-            "$10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Nuolten välillä kerroin "
-            "kasvaa joka askeleella tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin.")
+            "$10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Jokaisen nuolen kohdalla kerroin "
+            "kasvaa tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin.")
     cols = [(r"\text{n}", -9, "nano", r"\text{nm}"), (r"\text{µ}", -6, "mikro", r"\text{µm}"), (r"\text{m}", -3, "milli", r"\text{mm}"), ("1", 0, "", r"\text{m}"),
             (r"\text{k}", 3, "kilo", r"\text{km}"), (r"\text{M}", 6, "mega", r"\text{Mm}"), (r"\text{G}", 9, "giga", r"\text{Gm}"), (r"\text{T}", 12, "tera", r"\text{Tm}")]
     xs = [48 + 72 * i for i in range(8)]
@@ -100,7 +100,7 @@ def prefixes():
             f.arrow(x + 28, 83, xs[i + 1] - 28, 83, INK, 2.5, 9)
             f.tex((x + xs[i + 1]) / 2, 28, r"\cdot 10^{3}", "middle", MUTED, w=70)
     f.line(12, 208, 588, 208, RULE_LIGHT, 1.5)
-    f.tex(300, 268, r"\text{yksi askel oikealle = tuhat kertaa suurempi}", "middle", w=560)
+    f.tex(300, 268, r"\text{yksi askel oikealle = tuhatkertainen kerroin}", "middle", w=560)
     return f.svg()
 
 

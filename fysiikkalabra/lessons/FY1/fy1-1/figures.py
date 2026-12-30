@@ -107,7 +107,7 @@ def scale_axis():
 def ladder():
     f = Fig("fy11-ladder", 372, "Kaaviokuva, ei mittakaavassa: kuusi pylvästä, joissa koko kymmenkertaistuu jokaisella askeleella. "
             "Ensimmäinen on 10 potenssiin −15 metriä, protoni, ja viimeinen 10 potenssiin −10 metriä, vetyatomi. "
-            "Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa protonia suurempi.")
+            "Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa niin suuri kuin protoni.")
     bw, xs = 48, [24 + 100 * i for i in range(6)]
     hs = [30, 58, 86, 114, 142, 170]
     base = 236
@@ -120,7 +120,7 @@ def ladder():
     f.line(xs[0], base, xs[5] + bw, base, INK, 2)
     f.tex(xs[0], base + 64, r"\text{protoni}", "start")
     f.tex(xs[5] + bw, base + 64, r"\text{vetyatomi}", "end")
-    f.tex(300, base + 112, r"5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa suurempi}", "middle")
+    f.tex(300, base + 112, r"5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa niin suuri}", "middle")
     f.tex(16, 30, r"\text{ei mittakaavassa}", "start", MUTED)
     return f.svg()
 
