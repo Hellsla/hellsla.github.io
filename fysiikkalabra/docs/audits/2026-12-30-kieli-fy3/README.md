@@ -54,7 +54,7 @@ Suuri osa toistuu: "n kertaa enemmän/suurempi/pienempi" ja vajaat kertaa-vertai
 | 12.7 | `exercises.json` level2[fy3-12-L2-05].text | b) Mitä kansi estää avoimessa kupissa, ja miksi kupin B vesi silti jäähtyy? | b) Minkä ilmiön kansi estää kupissa B, ja miksi kupin B vesi silti jäähtyy? | avoimessa kupissa ei ole kantta | A | tehty |
 | 14.25 | `inquiry.json` activities[koe-1].question.prompt | Rajaa liukusäätimellä (askel $0{,}5\,{}^\circ\text{C}$) kaksi peräkkäistä veden alkulämpötilaa, joiden välissä jää loppuu kokonaan. | Etsi liukusäätimellä (askel $0{,}5\,{}^\circ\text{C}$) kaksi peräkkäistä veden alkulämpötilaa: alemmassa jäätä jää vielä jäljelle, ylemmässä kaikki jää sulaa. | epäselvä, mitä etsitään | A | tehty |
 | 15.1 | `inquiry.json` activities[tyypit].question.prompt | Vesivoimalan hyötysuhde on yli kaksi kertaa lauhdevoimalaitoksen. | Vesivoimalan hyötysuhde on yli kaksinkertainen lauhdevoimalaitoksen hyötysuhteeseen verrattuna. | rikkinäinen vertailu | A | tehty |
-| 16.11 | `inquiry.json` activities[pr-teho].prompt | Kuinka paljon enemmän tehoa seinien läpi johtuu suuremmassa laukussa, kun $P = UA\Delta T$? | Kuinka suuri teho suuremman laukun seinien läpi johtuu pienempään laukkuun verrattuna, kun $P = UA\Delta T$? | vaihtoehdot eivät sovi kysymykseen | A | tehty |
+| 16.11 | `inquiry.json` activities[pr-teho].prompt | Kuinka paljon enemmän tehoa seinien läpi johtuu suuremmassa laukussa, kun $P = UA\Delta T$? | Kuinka suuri teho johtuu suuremman laukun seinien läpi verrattuna pienempään laukkuun, kun $P = UA\Delta T$? | vaihtoehdot eivät sovi kysymykseen | A | tehty |
 
 ## Luokan B kohdat ryhmittäin
 
@@ -68,6 +68,20 @@ Suuri osa toistuu: "n kertaa enemmän/suurempi/pienempi" ja vajaat kertaa-vertai
 - **6.3** (fy3-6 L2-05): ehdotus "Piirrä mittauspisteet $(t,T)$-koordinaatistoon ja sovita niihin suora." sopii ratkaisuun. Ratkaisussa on jo kohta *Kuvaajan lukeminen*, joka vertaa pisteitä suoraan ja laskee kulmakertoimen tehtävässä annetuista suoran pisteistä. Vastaus 4200 J/(kg·K) ei muutu. Ratkaisussa ei ole mallikuvaajaa, johon omaa piirrosta voisi verrata.
 - **6.23** (fy3-6, koe 2): ehdotus vaatii kolme massaa, nyt riittää kaksi. Johtopäätöksen mallivastaus käyttää vain massaa 0,50 kg (loppulämpötila 55 °C), joten se sopii kumpaankin. Simulaatio avaa kuitenkin jatkon jo kahden kirjauksen jälkeen (`min: 2`). Jos kolme massaa vaaditaan, myös `min` muuttuu arvoon 3. Kevyempi vaihtoehto ilman asetuksen muutosta: "Kirjaa tasapainolämpötila ainakin kahdella massalla. Kokeile esimerkiksi massoja 0,20 kg, 0,50 kg ja 0,80 kg."
 
+## Katselmoinnit
+
+Kaikki osat katselmoitiin deltana: fysiikka, pedagogiikka ja ulkoasu, luvut 1–16, koe, Sovella ja rutiinit kaikilla muuttuneilla kielillä. Fysiikan katselmoijat tarkistivat lisäksi koko vanha → uusi -luettelon rivi riviltä (673 riviä).
+
+| Rooli | Kierros 1 | Kierrokset 2 ja 3 (vain korjatut osat) |
+| --- | --- | --- |
+| Fysiikka | läpi muut paitsi fy3-2 luku (suomi), fy3-8 tehtävät (suomi) ja fy3-12 tehtävät (kaikki kielet, vanha virhe) | kaikki läpi |
+| Pedagogiikka | läpi muut paitsi fy3-14 luku (suomi) | kaikki läpi |
+| Ulkoasu | läpi muut paitsi fy3-3 tehtävät (suomi ja selkosuomi) | kaikki läpi |
+
+- Kuvien piirroksia ei muutettu, vain vaihtotekstejä. Siksi ennen/jälkeen-kuvia ei ole.
+- Työkalu merkitsi osan luvuista täyteen katselmointiin, koska kuvan vaihtoteksti muuttui. Ne katselmoitiin deltana, koska piirros on sama.
+- Kalvot mitattiin 1920×1080- ja 390 px -kokoisina: 99 huomautusta sekä mainissa että tässä haarassa, eikä yhtään uutta.
+- Tekemättä jätetty: "oppitunnin taulukko" → "luvun taulukko" (sama nimitys yli kymmenessä kohdassa), kuvan "astia" → "lasi" luvussa 14, luvun 5 pyöristykset 3,5-kertainen ja neljäsosa sekä luvun 8 englannin kaksi vanhaa pyöristystä (`solutions.md` 258 ja 395).
 
 
 ## Koko kurssia koskevat valinnat
@@ -108,14 +122,11 @@ Katselmoijien löydökset, korjattu ensimmäisen kierroksen jälkeen. Lukuarvot 
 | fi | `fy3-1/exercises/solutions.md` | \approx \dfrac{1}{6}$ Maan painosta | \approx \dfrac{1}{6}$ siitä, mitä se on Maassa |
 | fi | `fy3-1/exercises/solutions.md` | Kuussa paino on noin kuudesosa Maan painosta | Kuussa paino on noin kuudesosa siitä, mitä se on Maassa |
 | fi | `fy3-1/exercises/solutions.md` | Erotus saadaan vähentämällä Kuun paino Maan painosta. | Erotus on paino Maassa miinus paino Kuussa. |
-| fi | `fy3-3/exercises/solutions.md` | **Vastaus:** $1{,}7$ kertaa | **Vastaus:** $1{,}7$-kertainen |
 | fi-easy | `fy3-1/exercises/solutions.md` | \approx \dfrac{1}{6}$ Maan painosta | \approx \dfrac{1}{6}$ siitä, mitä se on Maassa |
 | fi-easy | `fy3-1/exercises/solutions.md` | Kuussa paino on noin kuudesosa Maan painosta | Kuussa paino on noin kuudesosa siitä, mitä se on Maassa |
 | fi-easy | `fy3-1/exercises/solutions.md` | Erotus saadaan vähentämällä Kuun paino Maan painosta. | Erotus on paino Maassa miinus paino Kuussa. |
-| fi-easy | `fy3-3/exercises/solutions.md` | **Vastaus:** $1{,}7$ kertaa | **Vastaus:** $1{,}7$-kertainen |
 | fi-easy | `fy3-1/exercises/solutions.md` | Opiskelijan arvo $4{,}9\,\text{kg}$ painaisi Maassa noin $48\,\text{N}$ | Jos kappaleen massa olisi $4{,}9\,\text{kg}$, sen paino Maassa olisi noin $48\,\text{N}$ |
 | fi | `fy3-1/kalvot.json` | Miksi astronautti painaa Kuussa vain kuudesosan? | Miksi astronautin paino Kuussa on vain kuudesosa painosta Maassa? |
-| fi-easy | `fy3-3/exercises/solutions.md` | **Vastaus:** $4{,}00$ kertaa | **Vastaus:** $4{,}00$-kertainen |
 | fi | `fy3-3/exercises/solutions.md` | eli noin $7\,\%$:n poikkeama. | (poikkeama enintään noin $7\,\%$). |
 | fi-easy | `fy3-3/inquiry.json` | monikertaiseksi | moninkertaiseksi |
 | fi | `fy3-4/inquiry.json` | mutta paino jakautuu myös pohjalle, jonka ala on tuhatkertainen. | mutta se jakautuu myös tuhatkertaiselle pohjan alalle. |
@@ -168,6 +179,17 @@ Katselmoijien löydökset, korjattu ensimmäisen kierroksen jälkeen. Lukuarvot 
 | fi | `fy3-11/inquiry.json` | luovuttamalla osan lämmöstä kylmempään." | luovuttamalla osan lämmöstä kylmempään ympäristöön." |
 | fi | `fy3-11/inquiry.json` | osa lämmöstä siirtyy kylmempään." | osa lämmöstä siirtyy kylmempään ympäristöön." |
 | fi | `koe/solutions.md` | veden lämmittäminen nollasta kiehuvaksi, mikä sopii siihen, että kilogrammaa kohti sulamiseen tarvitaan $333\,\text{kJ}$ ja sadan asteen lämpenemiseen $419\,\text{kJ}$. | veden lämmittäminen nollasta kiehuvaksi: sulamiseen tarvitaan $333\,\tfrac{\text{kJ}}{\text{kg}}$ ja sadan asteen lämpenemiseen $419\,\tfrac{\text{kJ}}{\text{kg}}$. |
+| fi | `fy3-3/exercises/solutions.md` | **Vastaus:** $4{,}00$ kertaa. | **Vastaus:** $4{,}00$. |
+| fi | `fy3-3/exercises/solutions.md` | **Vastaus:** $1{,}7$ kertaa | **Vastaus:** $1{,}7$ |
+| fi-easy | `fy3-3/exercises/solutions.md` | **Vastaus:** $4{,}00$ kertaa. | **Vastaus:** $4{,}00$. |
+| fi-easy | `fy3-3/exercises/solutions.md` | **Vastaus:** $1{,}7$ kertaa | **Vastaus:** $1{,}7$ |
+| fi-easy | `fy3-3/exercises/solutions.md` | Luentavirheen takia | Lukemavirheen takia |
+| fi | `fy3-16/inquiry.json` | Kuinka suuri teho suuremman laukun seinien läpi johtuu pienempään laukkuun verrattuna, kun | Kuinka suuri teho johtuu suuremman laukun seinien läpi verrattuna pienempään laukkuun, kun |
+| fi | `fy3-4/inquiry.json` | elohopean tiheys on 13,6-kertainen, joten | elohopean tiheys on 13,6-kertainen veteen verrattuna, joten |
+| fi-easy | `fy3-4/inquiry.json` | Elohopean tiheys on 13,6-kertainen, joten | Elohopean tiheys on 13,6-kertainen veteen verrattuna, joten |
+| fi | `fy3-6/lesson.md` | nostaa sen lämpötilaa moninkertaisesti veteen verrattuna. | nostaa sen lämpötilaa monta kertaa niin paljon kuin veden. |
+| fi-easy | `fy3-8/exercises/solutions.md` | Millimetrin murto-osa metriä kohti on tyypillistä metalleille. | Metalleille on tyypillistä, että metri pitenee noin millimetrin. |
+| en | `fy3-8/exercises/solutions.md` | A fraction of a millimetre per metre of length is typical of metals. | About a millimetre per metre of length is typical of metals. |
 
 ## Selkosuomen ja englannin muutokset
 
@@ -384,7 +406,7 @@ Vain sama epäselvyys tai asiavirhe. Kuvien vaihtotekstit seuraavat suomea.
 | 4.24 | `lang/fi.json` sims.fy3-4.jokainen_syvyysmetri_lisaa | Jokainen syvyysmetri lisää painetta $\rho g \cdot 1\,\text{m}$ verran. | Jokainen syvyysmetri lisää painetta määrällä $\rho g \cdot 1\,\text{m}$. | "verran" vaatisi genetiivin | A | jaettu tiedosto: `jaetut.json` |
 | 4.25 | `inquiry.json` activities[exp-1].question.prompt | Lue se simulaation lukemista. | Laske se simulaation lukemista. | lukemista lasketaan erotus, kasvua ei näytetä | A | tehty |
 | 4.26 | `inquiry.json` activities[exp-1].question.solution | Paine kasvaa samassa suhteessa syvyyden kanssa vain ylipaineella: $5\,\text{m}$ antaa $49\,\text{kPa}$ ja $10\,\text{m}$ antaa $98\,\text{kPa}$, eli kaksinkertaisen. | Vain ylipaine kasvaa samassa suhteessa kuin syvyys: $5\,\text{m}$:n syvyydessä se on $49\,\text{kPa}$ ja $10\,\text{m}$:n syvyydessä $98\,\text{kPa}$ eli kaksinkertainen. | "paine kasvaa ylipaineella" on käsittämätön | A | tehty |
-| 4.27 | `inquiry.json` activities[siirto].mistakes[0].feedback | Vesipatsas olisikin noin $10\,\text{m}$ korkea, mutta elohopea on 13,6 kertaa tiheämpää, joten patsas on vastaavasti matalampi. | Vesipatsas olisikin noin $10\,\text{m}$ korkea, mutta elohopean tiheys on 13,6-kertainen, joten patsas on vastaavasti matalampi. | "kertaa tiheämpää" on monitulkintainen | A | tehty |
+| 4.27 | `inquiry.json` activities[siirto].mistakes[0].feedback | Vesipatsas olisikin noin $10\,\text{m}$ korkea, mutta elohopea on 13,6 kertaa tiheämpää, joten patsas on vastaavasti matalampi. | Vesipatsas olisikin noin $10\,\text{m}$ korkea, mutta elohopean tiheys on 13,6-kertainen veteen verrattuna, joten patsas on vastaavasti matalampi. | "kertaa tiheämpää" on monitulkintainen | A | tehty |
 | 4.28 | `inquiry.json` activities[siirto].solution | korkea, ja elohopea on $13{,}6$ kertaa tiheämpää, joten patsas on $10{,}3\,\text{m} / 13{,}6 \approx 0{,}757\,\text{m}$. | korkea, ja elohopean tiheys on $13{,}6$-kertainen veden tiheyteen verrattuna, joten patsas on $10{,}3\,\text{m} / 13{,}6 \approx 0{,}757\,\text{m}$. | "kertaa tiheämpää" on monitulkintainen | A | tehty |
 | 4.29 | `kalvot.json` slides[kooste].title | Kolme asiaa mukaan | Muista nämä kolme asiaa | käännöslaina, vaillinainen otsikko | A | tehty |
 | 4.30 | `lesson.md` rivi 18; (kuvan vaihtoteksti) | Oikealla tiili on kyljellään ja koskettaa alustaa kolme kertaa suuremmalla alalla A2 = 3 A1, jolloin paine p2 = F/A2 on kolmasosa vasemman paineesta. | Oikealla tiili on kyljellään ja koskettaa alustaa kolminkertaisella alalla A2 = 3 A1, jolloin paine p2 = F/A2 on kolmasosa vasemmanpuoleisen tiilen paineesta. | "kertaa suurempi"; "vasemman paineesta" vaillinainen | A | tehty (kuvan vaihtoteksti) |
@@ -468,7 +490,7 @@ Vain sama epäselvyys tai asiavirhe. Kuvien vaihtotekstit seuraavat suomea.
 | 6.32 | `kalvot.json` slides[verrannollisuus].left[0].p | Montako kertaa enemmän energiaa veteen pitää siirtää? | Kuinka moninkertainen energia veteen pitää siirtää? | "kertaa enemmän" on monitulkintainen | A | tehty |
 | 6.33 | `kalvot.json` slides[sekoitus].left[2].p | Kylmää vettä on kolme kertaa enemmän, joten sen lämpötila muuttuu vähemmän. | Kylmää vettä on kolminkertainen määrä, joten sen lämpötila muuttuu vähemmän. | "kertaa enemmän" on monitulkintainen | A | tehty |
 | 6.34 | `lesson.md` rivi 10 | kaksi kertaa suurempi lämpötilan nousu vaatii kaksinkertaisen lämpömäärän, ja kaksinkertainen vesimäärä vaatii kaksinkertaisen lämpömäärän. | kaksinkertainen lämpötilan nousu vaatii kaksinkertaisen lämpömäärän, ja samoin kaksinkertainen vesimäärä. | "kertaa suurempi"; turha toisto | A | tehty |
-| 6.35 | `lesson.md` rivi 14 | vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti, kun taas hiekka, jonka $c$ on noin viidesosa veden arvosta, kuumenee samalla energialla moninkertaisesti enemmän. | vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta, joten sama energia nostaa sen lämpötilaa moninkertaisesti veteen verrattuna. | ylipitkä virke, "moninkertaisesti enemmän" | A | tehty |
+| 6.35 | `lesson.md` rivi 14 | vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti, kun taas hiekka, jonka $c$ on noin viidesosa veden arvosta, kuumenee samalla energialla moninkertaisesti enemmän. | vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta, joten sama energia nostaa sen lämpötilaa monta kertaa niin paljon kuin veden. | ylipitkä virke, "moninkertaisesti enemmän" | A | tehty |
 | 6.36 | `lesson.md` rivi 16; (kuvan vaihtoteksti) | Veden lämpömittarin lukema nousee vähän, hiekan noin viisi kertaa enemmän, koska | Veden lämpömittarin lukema nousee vähän, ja hiekan lämpötilan nousu on noin viisinkertainen, koska | "kertaa enemmän" on monitulkintainen | A | tehty (kuvan vaihtoteksti) |
 | 6.37 | `lesson.md` rivi 30 | Samaan määrään vettä ja hiekkaa siirtyy yhtä paljon energiaa, ja massat ovat yhtä suuret. | Vettä ja hiekkaa on yhtä suuret massat, ja kumpaankin siirtyy yhtä paljon energiaa. | sama asia sanottu kahdesti | A | ei tehdä: makuasia |
 | 6.38 | `lesson.md` rivi 32 | joten sama energia nostaa sen lämpötilaa noin viisi kertaa enemmän. | joten sen lämpötilan nousu on noin viisinkertainen veteen verrattuna. | "kertaa enemmän" on monitulkintainen | A | tehty |
@@ -916,7 +938,7 @@ Vain sama epäselvyys tai asiavirhe. Kuvien vaihtotekstit seuraavat suomea.
 | 16.8 | `solutions.md` rivi 244 (fy3-16-L2-06 c) | Sen yläpuolella ulkona lämmitystä ei tarvita, joten suora kertoo sisälämpötilan, ei sattumanvaraista lukua. | Kun ulkona on tätä lämpimämpää, lämmitystä ei tarvita. Leikkauspiste kertoo siis talon sisälämpötilan. | sekava paikanilmaus | A | tehty |
 | 16.9 | `solutions.md` rivi 249 (fy3-16-L2-07) | koska asteikoilla on sama aste: | koska celsiusaste ja kelvin ovat yhtä suuret: | "sama aste" ei selitä | A | tehty |
 | 16.10 | `exit-ticket.json` [1].a | Se on moninkertainen veden lämmittämiseen verrattuna: $1\,\text{kg}$ vettä $20\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen vaatii vain $335\,\text{kJ}$. | Se on moninkertainen veden lämmittämiseen verrattuna: $1\,\text{kg}$:n vesimäärän lämmittäminen $20\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen vaatii vain $335\,\text{kJ}$. | "lämmittäminen" puuttuu | A | tehty |
-| 16.11 | `inquiry.json` activities[pr-teho].prompt | Kuinka paljon enemmän tehoa seinien läpi johtuu suuremmassa laukussa, kun $P = UA\Delta T$? | Kuinka suuri teho suuremman laukun seinien läpi johtuu pienempään laukkuun verrattuna, kun $P = UA\Delta T$? | vaihtoehdot eivät sovi kysymykseen | A | tehty |
+| 16.11 | `inquiry.json` activities[pr-teho].prompt | Kuinka paljon enemmän tehoa seinien läpi johtuu suuremmassa laukussa, kun $P = UA\Delta T$? | Kuinka suuri teho johtuu suuremman laukun seinien läpi verrattuna pienempään laukkuun, kun $P = UA\Delta T$? | vaihtoehdot eivät sovi kysymykseen | A | tehty |
 | 16.12 | `inquiry.json` activities[pred-1].choices[0].feedback | Jos jää vain hidastaisi nousua, jäillä täytetty laukku lämpenisi samaan tapaan kuin tyhjä. | Jos jää vain hidastaisi nousua, jäällä täytetty laukku lämpenisi samaan tapaan kuin tyhjä. | väärä luku "jäillä" | A | tehty |
 | 16.13 | `inquiry.json` activities[pred-1].choices[2].feedback | Tutki-vaiheen kuvaaja ja taulukko testaavat tätä: katso, mitä lämpötilalle tapahtuu, | Testaa tätä Tutki-vaiheen kuvaajan ja taulukon avulla: katso, mitä lämpötilalle tapahtuu, | kuvaaja ei testaa | A | tehty |
 | 16.14 | `inquiry.json` activities[pred-2].prompt | Kuinka kauan jää kestää, kun ulkona on $36\,{}^\circ\text{C}$ eli 1,5-kertaisesti niin suuri lämpötilaero? | Kuinka kauan jää kestää, kun ulkona on $36\,{}^\circ\text{C}$ eli lämpötilaero on 1,5-kertainen? | rikkinäinen vertailu | A | tehty |
