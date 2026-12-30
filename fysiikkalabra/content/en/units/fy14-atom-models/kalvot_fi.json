@@ -1,0 +1,441 @@
+{
+ "title": "Rutherfordin ytimestä Bohrin atomiin",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Pieni, raskas **ydin**",
+    "Vedyn **viivaspektri**",
+    "Bohrin **energiatasot**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Vain muutama väri",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi hehkuva vety säteilee vain muutamaa väriä, vaikka kuuma metalli hehkuu kaikissa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Näytä, jos sinulla on, vedyn purkausputki ja hehkulamppu hilan läpi. Vain opettaja käsittelee suurjännitelähdettä."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Ammutaan kultaa",
+   "left": [
+    {
+     "p": "Marsden ja Geiger ampuivat nopeita **alfahiukkasia** hyvin ohueen metallikalvoon. **Mitä he näkivät?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Kaikki menevät läpi, kääntyen korkeintaan vähän."
+      },
+      {
+       "text": "Useimmat menevät suoraan; harvat kimpoavat takaisin.",
+       "right": true
+      },
+      {
+       "text": "Useimmat kimpoavat takaisin."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Noin yksi 8000:sta kääntyi yli $90^\\circ$ (platinaheijastin).",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/setup",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Manchester 1909. Thomsonin mallissa positiivinen varaus on levinnyt tasaisesti ja elektronit ovat sisällä kuin rusinat vanukkaassa. Alfahiukkasten nopeus on noin 2 · 10⁷ m/s."
+  },
+  {
+   "type": "tulkitse",
+   "id": "paths",
+   "title": "Lue radat",
+   "left": [
+    {
+     "fig": "kalvo/scatter",
+     "f": false
+    },
+    {
+     "p": "**Miksi lähes jokainen alfahiukkanen meni melkein suoraan läpi?**",
+     "f": false
+    },
+    {
+     "p": "Useimmat ohittavat jokaisen **ytimen** kaukaa; vain hyvin lähelle tulevat työntyvät takaisin.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Radat mittakaavassa yhden kultaytimen lähellä; jokainen alkaa eri etäisyydeltä b. Mitta on 50 fm, koko kulta-atomin läpimitta noin 290 000 fm."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "nucleus",
+   "title": "Ydin",
+   "left": [
+    {
+     "p": "**Rutherford 1911**: lähes kaikki massa ja kaikki + varaus ovat pienessä **ytimessä**.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/nucleus",
+     "f": false
+    },
+    {
+     "p": "Kulta: ytimen säde noin $7\\,\\text{fm}$, **atomin** säde noin $144\\,\\text{pm}$, $20\\,000$ kertaa suurempi.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rutherford",
+     "f": false,
+     "credit": "Photo: Bain News Service, publisher, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c66",
+   "pen": true,
+   "notes": "1 fm = 10⁻¹⁵ m. Atomi on lähes tyhjää tilaa; kevyet elektronit liikkuvat ytimen ympärillä."
+  },
+  {
+   "type": "pohdi",
+   "id": "problem",
+   "title": "Uusi ongelma",
+   "left": [
+    {
+     "p": "Klassinen fysiikka: kiertävä **elektroni** on kiihtyvässä liikkeessä, ja kiihtyvä varaus säteilee.",
+     "f": false
+    },
+    {
+     "p": "**Mitä atomille silloin pitäisi käydä?**",
+     "f": false
+    },
+    {
+     "p": "Elektronin pitäisi menettää energiaa, kiertyä ytimeen ja säteillä **jatkuvaa spektriä**. Oikeat atomit ovat pysyviä.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spiral",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "vertaa",
+   "id": "spectra",
+   "title": "Kaksi spektriä",
+   "left": [
+    {
+     "fig": "kalvo/spectra",
+     "f": false
+    },
+    {
+     "p": "**Hilan läpi: miten lähteet eroavat?**",
+     "f": false
+    },
+    {
+     "p": "Hehkulanka antaa jatkuvan spektrin; harva vetykaasu antaa **viivaspektrin**.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vedyn näkyvät viivat: 656, 486, 434 ja 410 nm. Alle 400 nm:n heikompia viivoja ei ole piirretty. Balmer löysi niille kaavan 1885, mutta ei syytä."
+  },
+  {
+   "type": "esimerkki",
+   "id": "red",
+   "title": "Punainen viiva",
+   "left": [
+    {
+     "p": "**Mikä on punaisen viivan, $656{,}3\\,\\text{nm}$, yhden fotonin energia?** Käytä $hc = 1240\\,\\text{eV}\\cdot\\text{nm}$.",
+     "f": false
+    },
+    {
+     "math": "E = \\frac{hc}{\\lambda} = \\frac{1240\\,\\text{eV}\\cdot\\text{nm}}{656{,}3\\,\\text{nm}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$E \\approx 1{,}89\\,\\text{eV}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lines",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Säilytä vastaus: sitä verrataan Bohrin malliin. Näkyvän valon fotoneilla on 1,7–3,3 eV."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "bohr",
+   "title": "Bohrin atomi 1913",
+   "left": [
+    {
+     "p": "1. Vain tietyt radat, **stationaariset tilat**, joilla on **energiatasot** $E_n$. Niillä ei säteillä.",
+     "f": false
+    },
+    {
+     "p": "2. Hyppy alas lähettää yhden **fotonin**, joka vie energiaeron.",
+     "f": "g1"
+    },
+    {
+     "p": "3. Fotoni nostaa elektronin vain, jos sen energia on täsmälleen energiaero (tai irrottaa elektronin).",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bohr",
+     "f": false,
+     "credit": "Photo: AB Lagrelius & Westphal, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c66",
+   "pen": true,
+   "notes": "Bohrin ympyräradat ovat silta: elektronit eivät liiku kuin planeetat. Kvanttimekaniikka korvasi radat aalloilla ja todennäköisyyksillä (seuraava tunti)."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Suurempi hyppy",
+   "left": [
+    {
+     "p": "Eräs hyppy antaa punaista valoa, $656\\,\\text{nm}$. **Suurempi hyppy vapauttaa enemmän energiaa. Millaista valoa syntyy?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Lyhyempää aallonpituutta, kohti sinistä.",
+       "right": true
+      },
+      {
+       "text": "Pidempää aallonpituutta, kohti infrapunaa."
+      },
+      {
+       "text": "Samaa punaista, mutta kirkkaampana."
+      }
+     ]
+    },
+    {
+     "p": "**A.** $E = hc/\\lambda$: enemmän energiaa tarkoittaa lyhyempää **aallonpituutta**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jumps",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "levels",
+   "title": "Vedyn energiatasot",
+   "left": [
+    {
+     "math": "E_n = -\\frac{13{,}6\\,\\text{eV}}{n^2}",
+     "f": false
+    },
+    {
+     "math": "hf = \\frac{hc}{\\lambda} = E_{n_\\text{u}} - E_{n_\\text{l}}",
+     "f": false
+    },
+    {
+     "p": "$13{,}6\\,\\text{eV}$ irrottaa elektronin **perustilasta** $n = 1$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Energia on negatiivinen, koska elektroni on sidottu. Neljä näkyvää viivaa ovat hyppyjä tasolle n = 2; hypyt tasolle n = 1 antavat ultraviolettivaloa."
+  },
+  {
+   "type": "sovella",
+   "id": "jump52",
+   "title": "Mikä viiva se on?",
+   "left": [
+    {
+     "p": "Elektroni hyppää tasolta $n = 5$ tasolle $n = 2$. **Mikä mitattu viiva se on?**",
+     "f": false
+    },
+    {
+     "math": "E_5 = -0{,}544\\,\\text{eV}, \\quad E_2 = -3{,}40\\,\\text{eV}",
+     "f": "g1"
+    },
+    {
+     "math": "E_5 - E_2 = 2{,}856\\,\\text{eV}",
+     "f": "g1"
+    },
+    {
+     "math": "\\lambda = \\frac{1240\\,\\text{eV}\\cdot\\text{nm}}{2{,}856\\,\\text{eV}} = 434{,}2\\,\\text{nm}",
+     "f": "g2"
+    },
+    {
+     "answer": "$\\lambda \\approx 434\\,\\text{nm}$, sininen viiva",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "absorb",
+   "title": "Mitä se voi absorboida?",
+   "left": [
+    {
+     "p": "Vety **perustilassa**. **Minkä fotonin se voi absorboida hypätessään ylöspäin?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "$10{,}2\\,\\text{eV}$",
+       "right": true
+      },
+      {
+       "text": "$2{,}0\\,\\text{eV}$"
+      },
+      {
+       "text": "$12{,}5\\,\\text{eV}$"
+      }
+     ]
+    },
+    {
+     "p": "**A.** $E_2 - E_1 = 10{,}2\\,\\text{eV}$: vain täsmälleen energiaeron suuruinen fotoni absorboituu.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/absorb",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Viileä kaasu kuuman lähteen edessä poistaa juuri ne aallonpituudet, jotka se itse lähettäisi: tummat viivat, kuten Auringon spektrissä."
+  },
+  {
+   "type": "esimerkki",
+   "id": "closest",
+   "title": "Kuinka lähelle se pääsee?",
+   "left": [
+    {
+     "p": "Alfahiukkanen, $2{,}0 \\cdot 10^{7}\\,\\text{m/s}$, suuntaa suoraan kultaydintä kohti. **Kuinka lähelle se pääsee ennen kuin kääntyy?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/closest",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "m = 6,64 · 10⁻²⁷ kg, e = 1,602 · 10⁻¹⁹ C, k = 8,988 · 10⁹ N·m²/C². Raskaan ytimen oletetaan pysyvän paikallaan."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Kaikki liike-energia",
+   "left": [
+    {
+     "p": "Kääntymiskohdassa **liike-energia** on muuttunut **potentiaalienergiaksi**.",
+     "f": false
+    },
+    {
+     "math": "\\tfrac{1}{2}mv^2 = \\frac{kq_1q_2}{d} \\;\\Rightarrow\\; d = \\frac{kq_1q_2}{\\tfrac{1}{2}mv^2}",
+     "f": "g1"
+    },
+    {
+     "math": "d = \\frac{3{,}645 \\cdot 10^{-26}\\,\\text{J}\\cdot\\text{m}}{1{,}328 \\cdot 10^{-12}\\,\\text{J}} = 2{,}74 \\cdot 10^{-14}\\,\\text{m}",
+     "f": "g2"
+    },
+    {
+     "answer": "$d \\approx 27\\,\\text{fm}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/closest",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Kulta-atomi (1,44 · 10⁻¹⁰ m) on noin 5000 kertaa suurempi. Ytimen säde on noin 7 fm, joten alfahiukkanen ei koske siihen. E_k ≈ 8,3 MeV."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin kysymykseen ja fuusioon",
+   "left": [
+    {
+     "p": "**Miksi vain muutama väri?** Atomilla on vain tietyt **energiatasot**, joten vain tietyt fotonien energiat.",
+     "f": true
+    },
+    {
+     "fig": "kalvo/fusion",
+     "f": false
+    },
+    {
+     "p": "**Fuusiossa kahden kevyen ytimen pitää päästä muutaman femtometrin päähän. Miksi se on vaikeaa?**",
+     "f": false
+    },
+    {
+     "p": "Molemmat ovat positiivisia ja hylkivät toisiaan. Ne tarvitsevat hyvin suuren liike-energian (lämpötilan) tai muun tien läpi.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Kevyet ytimet hylkivät vähemmän kuin kulta, joten esimerkin 8,3 MeV ei ole fuusion vaatima energia."
+  }
+ ]
+}

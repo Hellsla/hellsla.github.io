@@ -164,4 +164,4 @@ Arthur Stanley Eddington was an English astronomer, born in Kendal, and from 191
 - Chemical burning could power the Sun for only about $5000$ years, and gravitational contraction (Helmholtz 1854, Kelvin) for a few tens of millions of years: both far too short for geology and evolution.
 - In 1920 Eddington used Aston's measurement that helium is lighter than four hydrogen atoms: fusing hydrogen into helium releases $0.71\ \%$ of the mass as energy.
 - With clearly stated assumptions, hydrogen fusion gives the Sun a lifetime of about $10^{10}$ years; it is now about $4.6 \cdot 10^{9}$ years old.
-- How protons can fuse in a core of "only" $15$ million kelvin needed quantum physics: tunnelling.
+- How protons can fuse in a core of "only" $15.7$ million kelvin needed quantum physics: tunnelling.

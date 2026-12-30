@@ -6,12 +6,12 @@
   "seisova": [["standing-wave"], ["node"], ["frequency"]],
   "simulaatio": [["node"], ["antinode"]],
   "aani": [["longitudinal-wave"], ["doppler-effect", "left4"]],
-  "tunnista": [],
+  "tunnista": [["path-difference"], ["standing-wave"], ["doppler-effect"]],
   "virhe-kuvaaja": [["period", "left2"], ["wavelength", "left3"]],
   "virhe-taajuus": [["frequency", "left2"], ["wavelength", "left2"], ["medium", "left2"]],
   "virhe-kaiku": [["echo"]],
   "esim": [["period"], ["equilibrium-position"]],
   "ratk": [["period", "left1"], ["kinetic-energy", "left3"], ["energy-conservation", "left3"]],
   "putki": [["frequency", "left3"], ["air-column", "left2"], ["wavelength", "left2"]],
-  "kooste": []
+  "kooste": [["frequency", "left1.1"], ["path-difference", "left1.3"], ["standing-wave", "left1.4"]]
 }}

@@ -1,0 +1,441 @@
+{
+ "title": "From Rutherford's nucleus to Bohr's atom",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "A tiny, heavy **nucleus**",
+    "Hydrogen's **line spectrum**",
+    "Bohr's **energy levels**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Only a few colours",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why does glowing hydrogen give light of only a few colours, while a hot metal glows in all of them?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "If you have them, show a hydrogen discharge tube and a filament lamp through a diffraction grating. Only the teacher handles the high-voltage supply."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Shooting at gold",
+   "left": [
+    {
+     "p": "Marsden and Geiger shot fast **alpha particles** at a very thin metal foil. **What did they see?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "All pass, turned a little at most."
+      },
+      {
+       "text": "Most go straight; a few bounce back.",
+       "right": true
+      },
+      {
+       "text": "Most bounce back."
+      }
+     ]
+    },
+    {
+     "p": "**B.** About 1 in 8000 turned more than $90^\\circ$ (platinum reflector).",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/setup",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "1909, Manchester. Thomson's model: positive charge spread evenly, electrons inside like raisins in a pudding. The alpha particles move at about 2 · 10⁷ m/s."
+  },
+  {
+   "type": "tulkitse",
+   "id": "paths",
+   "title": "Read the paths",
+   "left": [
+    {
+     "fig": "kalvo/scatter",
+     "f": false
+    },
+    {
+     "p": "**Why did almost every alpha particle go nearly straight through?**",
+     "f": false
+    },
+    {
+     "p": "Most pass far from every **nucleus**; only those that come very close are pushed back.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Paths to scale near one gold nucleus; each starts at a different distance b. The bar is 50 fm, a whole gold atom about 290 000 fm across."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "nucleus",
+   "title": "The nucleus",
+   "left": [
+    {
+     "p": "**Rutherford 1911**: almost all mass and all + charge sit in a tiny **nucleus**.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/nucleus",
+     "f": false
+    },
+    {
+     "p": "Gold: nucleus radius about $7\\,\\text{fm}$, **atom** radius about $144\\,\\text{pm}$, $20\\,000$ times larger.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rutherford",
+     "f": false,
+     "credit": "Photo: Bain News Service, publisher, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c66",
+   "pen": true,
+   "notes": "1 fm = 10⁻¹⁵ m. The atom is almost empty space; the light electrons move around the nucleus."
+  },
+  {
+   "type": "pohdi",
+   "id": "problem",
+   "title": "A new problem",
+   "left": [
+    {
+     "p": "Classical physics: a circling **electron** accelerates, and an accelerating charge radiates.",
+     "f": false
+    },
+    {
+     "p": "**What should then happen to the atom?**",
+     "f": false
+    },
+    {
+     "p": "The electron should lose energy, spiral into the nucleus and give a **continuous spectrum**. Real atoms are stable.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spiral",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "vertaa",
+   "id": "spectra",
+   "title": "Two spectra",
+   "left": [
+    {
+     "fig": "kalvo/spectra",
+     "f": false
+    },
+    {
+     "p": "**Through a grating: what differs between the two sources?**",
+     "f": false
+    },
+    {
+     "p": "The filament gives a continuous spectrum; thin hydrogen gas gives a **line spectrum**.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "The visible lines of hydrogen: 656, 486, 434 and 410 nm. Weaker lines below 400 nm are not drawn. Balmer found a formula for them in 1885 but not the reason."
+  },
+  {
+   "type": "esimerkki",
+   "id": "red",
+   "title": "The red line",
+   "left": [
+    {
+     "p": "**What is the energy of one photon of the red line, $656.3\\,\\text{nm}$?** Use $hc = 1240\\,\\text{eV}\\cdot\\text{nm}$.",
+     "f": false
+    },
+    {
+     "math": "E = \\frac{hc}{\\lambda} = \\frac{1240\\,\\text{eV}\\cdot\\text{nm}}{656.3\\,\\text{nm}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$E \\approx 1.89\\,\\text{eV}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lines",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Keep the answer: it is compared with Bohr's model. Visible photons have 1.7–3.3 eV."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "bohr",
+   "title": "Bohr's atom, 1913",
+   "left": [
+    {
+     "p": "1. Only certain orbits, **stationary states**, with **energy levels** $E_n$. No radiation there.",
+     "f": false
+    },
+    {
+     "p": "2. A jump down sends out one **photon** that carries the energy difference.",
+     "f": "g1"
+    },
+    {
+     "p": "3. A photon lifts the electron only if its energy equals a difference (or frees it).",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bohr",
+     "f": false,
+     "credit": "Photo: AB Lagrelius & Westphal, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c66",
+   "pen": true,
+   "notes": "Bohr's circular orbits are a bridge: electrons do not move like planets. Quantum mechanics replaced orbits with waves and probabilities (next lesson)."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "A bigger jump",
+   "left": [
+    {
+     "p": "A jump gives red light, $656\\,\\text{nm}$. **A bigger jump releases more energy. What light comes out?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Shorter wavelength, towards blue.",
+       "right": true
+      },
+      {
+       "text": "Longer wavelength, towards infrared."
+      },
+      {
+       "text": "The same red, but brighter."
+      }
+     ]
+    },
+    {
+     "p": "**A.** $E = hc/\\lambda$: more energy means a shorter **wavelength**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jumps",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "levels",
+   "title": "Energy levels of hydrogen",
+   "left": [
+    {
+     "math": "E_n = -\\frac{13.6\\,\\text{eV}}{n^2}",
+     "f": false
+    },
+    {
+     "math": "hf = \\frac{hc}{\\lambda} = E_{n_\\text{u}} - E_{n_\\text{l}}",
+     "f": false
+    },
+    {
+     "p": "$13.6\\,\\text{eV}$ frees the electron from the **ground state** $n = 1$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "The energy is negative because the electron is bound. The four visible lines are jumps to n = 2; jumps to n = 1 give ultraviolet light."
+  },
+  {
+   "type": "sovella",
+   "id": "jump52",
+   "title": "Which line is it?",
+   "left": [
+    {
+     "p": "An electron jumps from $n = 5$ to $n = 2$. **Which measured line is it?**",
+     "f": false
+    },
+    {
+     "math": "E_5 = -0.544\\,\\text{eV}, \\quad E_2 = -3.40\\,\\text{eV}",
+     "f": "g1"
+    },
+    {
+     "math": "E_5 - E_2 = 2.856\\,\\text{eV}",
+     "f": "g1"
+    },
+    {
+     "math": "\\lambda = \\frac{1240\\,\\text{eV}\\cdot\\text{nm}}{2.856\\,\\text{eV}} = 434.2\\,\\text{nm}",
+     "f": "g2"
+    },
+    {
+     "answer": "$\\lambda \\approx 434\\,\\text{nm}$, the blue line",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "absorb",
+   "title": "What can it absorb?",
+   "left": [
+    {
+     "p": "Hydrogen in the **ground state**. **Which photon can it absorb in a jump up?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "$10.2\\,\\text{eV}$",
+       "right": true
+      },
+      {
+       "text": "$2.0\\,\\text{eV}$"
+      },
+      {
+       "text": "$12.5\\,\\text{eV}$"
+      }
+     ]
+    },
+    {
+     "p": "**A.** $E_2 - E_1 = 10.2\\,\\text{eV}$: only an exact difference is absorbed.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/absorb",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "A cool gas in front of a hot source takes out exactly the wavelengths it would send out: dark lines, as in the Sun's spectrum."
+  },
+  {
+   "type": "esimerkki",
+   "id": "closest",
+   "title": "How close does it get?",
+   "left": [
+    {
+     "p": "An alpha particle, $2.0 \\cdot 10^{7}\\,\\text{m/s}$, heads straight at a gold nucleus. **How close does it come before it turns back?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/closest",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "m = 6.64 · 10⁻²⁷ kg, e = 1.602 · 10⁻¹⁹ C, k = 8.988 · 10⁹ N·m²/C². The heavy nucleus is assumed not to move."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "All kinetic energy",
+   "left": [
+    {
+     "p": "At the turning point the **kinetic energy** has become **potential energy**.",
+     "f": false
+    },
+    {
+     "math": "\\tfrac{1}{2}mv^2 = \\frac{kq_1q_2}{d} \\;\\Rightarrow\\; d = \\frac{kq_1q_2}{\\tfrac{1}{2}mv^2}",
+     "f": "g1"
+    },
+    {
+     "math": "d = \\frac{3.645 \\cdot 10^{-26}\\,\\text{J}\\cdot\\text{m}}{1.328 \\cdot 10^{-12}\\,\\text{J}} = 2.74 \\cdot 10^{-14}\\,\\text{m}",
+     "f": "g2"
+    },
+    {
+     "answer": "$d \\approx 27\\,\\text{fm}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/closest",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Gold atom (1.44 · 10⁻¹⁰ m) is about 5000 times larger. The nucleus radius is about 7 fm, so the alpha never touches it. E_k ≈ 8.3 MeV."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question, and to fusion",
+   "left": [
+    {
+     "p": "**Why only a few colours?** The atom has only certain **energy levels**, so only certain photon energies.",
+     "f": true
+    },
+    {
+     "fig": "kalvo/fusion",
+     "f": false
+    },
+    {
+     "p": "**Fusion needs two light nuclei a few femtometres apart. Why is that hard?**",
+     "f": false
+    },
+    {
+     "p": "Both are positive and repel. They need a very high kinetic energy (temperature), or another way through.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Light nuclei repel less than gold, so the 8.3 MeV of the example is not what fusion needs."
+  }
+ ]
+}

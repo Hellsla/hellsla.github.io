@@ -5,12 +5,12 @@
   "voimat": [["weight"], ["normal-force"], ["sliding-friction", "left2"], ["static-friction", "left4"]],
   "rinne": [["inclined-plane-kalteva-taso"], ["component"], ["weight"]],
   "simulaatio": [["inclined-plane-kalteva-taso"]],
-  "tunnista": [],
+  "tunnista": [["constant-velocity"], ["terminal-velocity"]],
   "virhe-liike": [["air-resistance"], ["velocity", "left3"]],
   "virhe-vastavoima": [["reaction-force"]],
   "virhe-tuki": [["normal-force"], ["weight"], ["net-force", "left2"]],
   "esim": [["friction-coefficient"], ["acceleration"]],
   "ratk": [["equation-of-motion", "left1"], ["uniformly-accelerated", "left5"]],
   "rajanopeus": [["air-resistance"], ["acceleration"], ["terminal-velocity", "left3"]],
-  "kooste": []
+  "kooste": [["object", "left1.1"], ["friction", "left1.3"]]
 }}

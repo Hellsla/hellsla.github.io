@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["photon"]],
+  "why": [],
+  "stations": [["planck-constant"]],
+  "p-current": [["stopping-voltage"], ["photon", "left3"], ["photoelectric-effect", "left3"]],
+  "p-radius": [["electron"]],
+  "p-photons": [["photon"], ["slit"]],
+  "p-peak": [["wavelength", "left3"], ["infrared", "left3"]],
+  "variables": [["research-question"], ["independent-variable", "g1"], ["dependent-variable", "g1"], ["controlled-variable", "g1"]],
+  "reading": [["uncertainty", "left2"]],
+  "safety": [],
+  "planck": [["fitted-line", "g2"], ["slope", "g2"]],
+  "q": [["planck-constant"], ["uncertainty"]],
+  "sol": [],
+  "sol2": [],
+  "mistake": [["uncertainty", "left2"]],
+  "report": [["lab-report"]]
+}}

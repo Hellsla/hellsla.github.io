@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["fact-check"], ["permission"]],
+  "question": [["editorial-team"]],
+  "path": [["publication-ready"], ["fact-check"], ["permission"]],
+  "roles": [["editorial-team"]],
+  "predict": [["fact-check", "g1"], ["claim", "g1"]],
+  "trace": [["fact-check"]],
+  "compare": [["fact-check"]],
+  "recalc": [["fact-check"]],
+  "headline": [["headline"], ["opinion", "g1"]],
+  "caption": [["caption"], ["credit-line"]],
+  "perms": [["permission"], ["credit-line"]],
+  "photo": [["permission", "g1"], ["credit-line", "g1"]],
+  "feedback": [["feedback"]],
+  "pitch": [["credit-line"]],
+  "words": [],
+  "check": []
+}}

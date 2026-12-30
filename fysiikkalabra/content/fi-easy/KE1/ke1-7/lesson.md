@@ -234,7 +234,7 @@ n = \frac{N}{N_\mathrm{A}}
 
 Tästä saadaan $N = n \cdot N_\mathrm{A}$. Yhtälössä $N_\mathrm{A}$ on Avogadron vakio (1/mol) ja $N$ pelkkä lukumäärä.
 
-### Moolimassa muuntaa massan ainemääräksi
+### Moolimassan avulla massasta saadaan ainemäärä
 
 **Moolimassa** $M$ on yhden moolin massa, yksikkönä $\text{g/mol}$. Kun näytteen massa on $m$, ainemäärä on
 
@@ -851,11 +851,11 @@ M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\
 &= 18{,}016\,\text{g/mol} \\
 n(\ce{H2O}) &= \frac{m(\ce{H2O})}{M(\ce{H2O})} \\
 &= \frac{250\,\text{g}}{18{,}016\,\text{g/mol}} \\
-&= 13{,}877\,\text{mol} \\
+&= 13{,}8766\,\text{mol} \\
 N(\ce{H2O}) &= n(\ce{H2O}) \cdot N_\mathrm{A} \\
-&= 13{,}877\,\text{mol} \\
+&= 13{,}8766\,\text{mol} \\
 &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\
-&= 8{,}357 \cdot 10^{24}
+&= 8{,}356 \cdot 10^{24}
 \end{aligned}
 ```
 
@@ -873,11 +873,11 @@ Mooli ei ole molekyyli. Se ei ole myöskään massan yksikkö. Mooli on ainemä�
 
 Vaikka kahden eri aineen näytteet painavat saman verran, niissä on yleensä eri määrä hiukkasia. Syy on, että eri aineiden hiukkaset painavat yleensä eri verran.
 
-Ruokasuola on ioniyhdiste. Siksi $\ce{NaCl}$-molekyylejä ei ole. Yhdessä moolissa happimolekyylejä $\ce{O2}$ on kaksi moolia happiatomeja, ei yhtä moolia.
+Ruokasuola on ioniyhdiste. Siksi $\ce{NaCl}$-molekyylejä ei ole. Kun happimolekyylejä $\ce{O2}$ on $1\,\text{mol}$, happiatomeja on $2\,\text{mol}$, ei $1\,\text{mol}$.
 
 ## Tiivistelmä
 
-- Ainemäärä $n$ kertoo hiukkasten lukumäärän mooleina, ja $1\,\text{mol}$ on $6{,}022 \cdot 10^{23}$ hiukkasta.
+- Ainemäärä $n$ kertoo, kuinka monta moolia hiukkasia on. $1\,\text{mol}$ on $6{,}022 \cdot 10^{23}$ hiukkasta.
 - $n = \tfrac{N}{N_\mathrm{A}}$ ja $n = \tfrac{m}{M}$.
 - Yhdisteen moolimassa on kaavan atomien moolimassojen summa. Alaindeksit ja sulut huomioidaan.
 - Kerro aina, mitä hiukkasia lasket: atomeja, molekyylejä, ioneja vai kaavayksiköitä.

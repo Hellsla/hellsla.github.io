@@ -18,7 +18,7 @@
    "id": "fig-graph",
    "file": "l09-graph-parts.svg",
    "size": "small",
-   "alt": "A line graph. The horizontal axis is time in minutes from 0 to 10. The vertical axis is temperature in degrees Celsius from 40 to 65. Six pink dots fall from 60.0 degrees at 0 minutes to 44.5 degrees at 10 minutes. A smooth blue curve runs close to the dots and bends, falling faster at the start than at the end. Two notes say that each dot is one reading and that the curve follows the trend.",
+   "alt": "A line graph. The horizontal axis is time in minutes from 0 to 10. The vertical axis is temperature in degrees Celsius from 30 to 55. Six pink dots fall from 50.0 degrees at 0 minutes to 34.5 degrees at 10 minutes. A smooth blue curve runs close to the dots and bends, falling faster at the start than at the end. Two notes say that each dot is one reading and that the curve follows the trend.",
    "caption": "Figure 1. A graph that can be read alone: each axis has a quantity and a unit, the dots are the readings and the curve follows the trend. The readings are example values for a cooling cup, made up for this course."
   },
   {
@@ -738,7 +738,7 @@
    "id": "ex3",
    "title": "Exercise 3 · Level 2",
    "text": [
-    "A team measures the temperature of warm water in the foil cup at the start and after $10\\,\\text{min}$. Their thermometer reads $1.5\\,\\text{K}$ too high at every temperature. The true temperatures are $60.0\\,{}^\\circ\\text{C}$ and $50.3\\,{}^\\circ\\text{C}$. (a) What does the thermometer show at the start and at the end? (b) What is the drop in temperature from the readings, and from the true values? (c) Is this a random or a systematic error? Does repeating the test remove it?"
+    "A team measures the temperature of warm water in the foil cup at the start and after $10\\,\\text{min}$. Their thermometer reads $1.5\\,\\text{K}$ too high at every temperature. The true temperatures are $50.0\\,{}^\\circ\\text{C}$ and $40.3\\,{}^\\circ\\text{C}$. (a) What does the thermometer show at the start and at the end? (b) What is the drop in temperature from the readings, and from the true values? (c) Is this a random or a systematic error? Does repeating the test remove it?"
    ]
   },
   {
@@ -749,22 +749,22 @@
     {
      "type": "teksti",
      "text": [
-      "Given: the true temperatures $\\vartheta_1=60.0\\,{}^\\circ\\text{C}$ and $\\vartheta_2=50.3\\,{}^\\circ\\text{C}$, and a reading that is $1.5\\,\\text{K}$ too high. Asked: the readings, the two drops and the kind of error.",
+      "Given: the true temperatures $\\vartheta_1=50.0\\,{}^\\circ\\text{C}$ and $\\vartheta_2=40.3\\,{}^\\circ\\text{C}$, and a reading that is $1.5\\,\\text{K}$ too high. Asked: the readings, the two drops and the kind of error.",
       "Principle: a constant offset is added to every reading, so it cancels when you take a difference. The temperature steps are in kelvin, and a difference in degrees Celsius is the same size in kelvin."
      ]
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\vartheta_{1,\\text{read}}&=60.0\\,{}^\\circ\\text{C}+1.5\\,\\text{K}=61.5\\,{}^\\circ\\text{C}\\\\\\vartheta_{2,\\text{read}}&=50.3\\,{}^\\circ\\text{C}+1.5\\,\\text{K}=51.8\\,{}^\\circ\\text{C}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}\\vartheta_{1,\\text{read}}&=50.0\\,{}^\\circ\\text{C}+1.5\\,\\text{K}=51.5\\,{}^\\circ\\text{C}\\\\\\vartheta_{2,\\text{read}}&=40.3\\,{}^\\circ\\text{C}+1.5\\,\\text{K}=41.8\\,{}^\\circ\\text{C}\\end{aligned}$$"
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\Delta\\vartheta_\\text{read}&=61.5\\,{}^\\circ\\text{C}-51.8\\,{}^\\circ\\text{C}=9.7\\,\\text{K}\\\\\\Delta\\vartheta_\\text{true}&=60.0\\,{}^\\circ\\text{C}-50.3\\,{}^\\circ\\text{C}=9.7\\,\\text{K}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}\\Delta\\vartheta_\\text{read}&=51.5\\,{}^\\circ\\text{C}-41.8\\,{}^\\circ\\text{C}=9.7\\,\\text{K}\\\\\\Delta\\vartheta_\\text{true}&=50.0\\,{}^\\circ\\text{C}-40.3\\,{}^\\circ\\text{C}=9.7\\,\\text{K}\\end{aligned}$$"
     },
     {
      "type": "teksti",
      "text": [
-      "Answer: (a) $61.5\\,{}^\\circ\\text{C}$ and $51.8\\,{}^\\circ\\text{C}$. (b) Both drops are $9.7\\,\\text{K}$: the offset cancels in the difference. (c) It is a systematic error, because it moves every reading the same way. Repeating the test gives the same wrong readings again, so it does not remove it. A second thermometer in the same water would show it. Check: $1.5\\,\\text{K}$ was added to both readings, so it must cancel in the difference."
+      "Answer: (a) $51.5\\,{}^\\circ\\text{C}$ and $41.8\\,{}^\\circ\\text{C}$. (b) Both drops are $9.7\\,\\text{K}$: the offset cancels in the difference. (c) It is a systematic error, because it moves every reading the same way. Repeating the test gives the same wrong readings again, so it does not remove it. A second thermometer in the same water would show it. Check: $1.5\\,\\text{K}$ was added to both readings, so it must cancel in the difference."
      ]
     }
    ]
@@ -835,7 +835,7 @@
    "id": "ex6",
    "title": "Exercise 6 · Level 3",
    "text": [
-    "Example readings of a cooling cup: at $0$, $2$, $4$, $6$, $8$ and $10\\,\\text{min}$ the temperature is $60.0$, $56.0$, $53.0$, $50.0$, $47.0$ and $44.5\\,{}^\\circ\\text{C}$ (Figure 1). (a) Say how you draw the graph. (b) Find the rate of cooling between $0$ and $2\\,\\text{min}$ and between $8$ and $10\\,\\text{min}$. Is a straight line a good model? (c) Estimate the temperature at $5\\,\\text{min}$. Why is it not sensible to read the graph at $20\\,\\text{min}$?"
+    "Example readings of a cooling cup: at $0$, $2$, $4$, $6$, $8$ and $10\\,\\text{min}$ the temperature is $50.0$, $46.0$, $43.0$, $40.0$, $37.0$ and $34.5\\,{}^\\circ\\text{C}$ (Figure 1). (a) Say how you draw the graph. (b) Find the rate of cooling between $0$ and $2\\,\\text{min}$ and between $8$ and $10\\,\\text{min}$. Is a straight line a good model? (c) Estimate the temperature at $5\\,\\text{min}$. Why is it not sensible to read the graph at $20\\,\\text{min}$?"
    ]
   },
   {
@@ -846,24 +846,24 @@
     {
      "type": "teksti",
      "text": [
-      "(a) Time is the quantity that is changed, so it goes on the horizontal axis, with a scale $0$ to $10\\,\\text{min}$ in steps of $2\\,\\text{min}$. Temperature goes on the vertical axis, from $40$ to $65\\,{}^\\circ\\text{C}$ in steps of $5\\,{}^\\circ\\text{C}$. Each axis has its quantity and unit. Mark the six readings with dots, then draw one smooth curve close to them.",
+      "(a) Time is the quantity that is changed, so it goes on the horizontal axis, with a scale $0$ to $10\\,\\text{min}$ in steps of $2\\,\\text{min}$. Temperature goes on the vertical axis, from $30$ to $55\\,{}^\\circ\\text{C}$ in steps of $5\\,{}^\\circ\\text{C}$. Each axis has its quantity and unit. Mark the six readings with dots, then draw one smooth curve close to them.",
       "(b) Principle: the rate of cooling is the change in temperature divided by the time."
      ]
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\left(\\frac{\\Delta\\vartheta}{\\Delta t}\\right)_{0\\text{ to }2}&=\\frac{60.0-56.0}{2}\\,\\text{K/min}\\\\&=2.0\\,\\text{K/min}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}\\left(\\frac{\\Delta\\vartheta}{\\Delta t}\\right)_{0\\text{ to }2}&=\\frac{50.0-46.0}{2}\\,\\text{K/min}\\\\&=2.0\\,\\text{K/min}\\end{aligned}$$"
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\left(\\frac{\\Delta\\vartheta}{\\Delta t}\\right)_{8\\text{ to }10}&=\\frac{47.0-44.5}{2}\\,\\text{K/min}\\\\&=1.3\\,\\text{K/min}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}\\left(\\frac{\\Delta\\vartheta}{\\Delta t}\\right)_{8\\text{ to }10}&=\\frac{37.0-34.5}{2}\\,\\text{K/min}\\\\&=1.3\\,\\text{K/min}\\end{aligned}$$"
     },
     {
      "type": "teksti",
      "text": [
       "The cup cools slower later, so the graph bends and a straight line is not a good model. The hotter the cup is above its surroundings, the faster it loses heat.",
-      "(c) The curve at $5\\,\\text{min}$ lies between $53.0$ and $50.0\\,{}^\\circ\\text{C}$, close to $51.5\\,{}^\\circ\\text{C}$. Because the curve bends, a reading of about $51\\,{}^\\circ\\text{C}$ to $52\\,{}^\\circ\\text{C}$ is fine.",
-      "Answer: $2.0$ and $1.3\\,\\text{K/min}$ (two significant figures, as the $2.5\\,\\text{K}$ difference has); the straight line is not a good model; about $51.5\\,{}^\\circ\\text{C}$ at $5\\,\\text{min}$. At $20\\,\\text{min}$ the graph has no data, and the curve outside the data is a guess. Check: the estimate at $5\\,\\text{min}$ lies between the readings on each side."
+      "(c) The curve at $5\\,\\text{min}$ lies between $43.0$ and $40.0\\,{}^\\circ\\text{C}$, close to $41.5\\,{}^\\circ\\text{C}$. Because the curve bends, a reading of about $41\\,{}^\\circ\\text{C}$ to $42\\,{}^\\circ\\text{C}$ is fine.",
+      "Answer: $2.0$ and $1.3\\,\\text{K/min}$ (two significant figures, as the $2.5\\,\\text{K}$ difference has); the straight line is not a good model; about $41.5\\,{}^\\circ\\text{C}$ at $5\\,\\text{min}$. At $20\\,\\text{min}$ the graph has no data, and the curve outside the data is a guess. Check: the estimate at $5\\,\\text{min}$ lies between the readings on each side."
      ]
     }
    ]

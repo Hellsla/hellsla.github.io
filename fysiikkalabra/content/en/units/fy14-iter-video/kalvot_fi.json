@@ -1,0 +1,342 @@
+{
+ "title": "Suurimman fuusioreaktorin sisällä: videotutkimus",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Video **lähteenä**",
+    "Väitteet ja **faktat**",
+    "Kuka, milloin, **miksi**?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Hyödyllinen ja vanhentunut",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi suosittu ITER-video voi olla yhtä aikaa hyödyllinen ja vanhentunut?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-date",
+   "title": "Videon päivämäärä",
+   "left": [
+    {
+     "p": "Rakentamisesta kertova B1M-kanava julkaisi videon huhtikuussa 2022. **Minkä vuoden se arvelee ITERin ensimmäiselle plasmalle?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "2025",
+       "right": true
+      },
+      {
+       "text": "2034"
+      },
+      {
+       "text": "2039"
+      }
+     ]
+    },
+    {
+     "p": "**A.** 2025: vuoden 2016 perussuunnitelmaa ei ollut vielä korvattu. Vuonna 2024 tutkimuskäyttö siirtyi vuoteen 2034.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/play",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-focus",
+   "title": "Mihin se keskittyy?",
+   "left": [
+    {
+     "p": "Videossa on kaupallinen yhteistyö sopimuksia hallinnoivan yrityksen kanssa. **Mihin se käyttää eniten aikaa?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Plasmafysiikka ja yhtälöt"
+      },
+      {
+       "text": "Kylmän sodan historia"
+      },
+      {
+       "text": "Koko, kuljetukset ja yhteistyö",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Kanavan oma teksti käsittelee eniten rakentamista, kuljetuksia ja yhteistyötä.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tilanne",
+   "id": "watch",
+   "title": "Katsoessa",
+   "left": [
+    {
+     "p": "Katso ensin pysäyttämättä, sitten uudelleen ja tee muistiinpanot **neljään ruutuun**.",
+     "f": false
+    },
+    {
+     "list": [
+      "Pääajatukset",
+      "Tekniset käsitteet",
+      "Kansainvälinen yhteistyö",
+      "Rakentamisen haasteet"
+     ],
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/play",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Lyhyitä muistiinpanoja: avainsanat, luvut, nimet."
+  },
+  {
+   "type": "vertaa",
+   "id": "ok",
+   "title": "Väitteet, jotka pätevät",
+   "left": [
+    {
+     "fig": "kalvo/ok",
+     "f": false
+    },
+    {
+     "p": "Kokoa koskevat luvut sopivat ITERin omiin tietoihin.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "old",
+   "title": "Vanhentuneet väitteet",
+   "left": [
+    {
+     "p": "**Mitkä videon väitteet ovat vanhentuneet?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/old",
+     "f": true
+    },
+    {
+     "p": "”35” laski silloiset EU-maat, Sveitsin ja kuusi muuta; Britannia on lähtenyt.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "ctx",
+   "title": "Väitteet, jotka vaativat taustaa",
+   "left": [
+    {
+     "fig": "kalvo/ctx",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Yhdysvaltalainen 65 miljardin dollarin arvio laskee paljon enemmän, ja ITER kiistää sen; vuoden 2024 korjaukset toivat noin 5 miljardia euroa lisää. NIF:n kohtio vapautti enemmän kuin laser toimitti, muttei enemmän kuin laitos käytti. Tritium saadaan nykyään pääosin fissioreaktoreista."
+  },
+  {
+   "type": "pohdi",
+   "id": "hot",
+   "title": "Kymmenen kertaa kuumempi?",
+   "left": [
+    {
+     "p": "Videon mukaan ITER on kymmenen kertaa kuumempi kuin Auringon ydin. **Miksi väite on puutteellinen?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/thermo",
+     "f": true
+    },
+    {
+     "p": "Vertailu koskee vain lämpötilaa. Auringon ydin on paljon tiheämpi, joten lämpötila yksin ei kerro, kuinka paljon fuusiota tapahtuu.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "net",
+   "title": "”Nettoenergia”",
+   "left": [
+    {
+     "p": "”Nettoenergia” voi tarkoittaa plasman vahvistusta tai sähköä verkkoon. **Kumpaa ITER tavoittelee?**",
+     "f": false
+    },
+    {
+     "math": "Q = \\frac{500\\,\\text{MW}}{50\\,\\text{MW}} = 10",
+     "f": true
+    },
+    {
+     "p": "Plasman vahvistus $Q = 10$. ITER ei tuota **lainkaan sähköä**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c64"
+  },
+  {
+   "type": "pohdi",
+   "id": "sponsor",
+   "title": "Kaupallinen yhteistyö",
+   "left": [
+    {
+     "p": "**Miten katsojan on parasta suhtautua siihen?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Tarkista faktat muualta",
+       "right": true
+      },
+      {
+       "text": "Sivuuta koko video"
+      },
+      {
+       "text": "Luota siihen enemmän"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Sponsori ei tee faktoista vääriä, mutta voi päättää, mitkä aiheet saavat aikaa.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/play",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ask",
+   "title": "Kysymyksiä lähteelle",
+   "left": [
+    {
+     "fig": "kalvo/ask",
+     "f": false
+    },
+    {
+     "p": "Erota **tulokset** (23 000 tonnia), **suunnitelmat** (tutkimuskäyttö 2034) ja **toiveet** (”fuusio voi muuttaa kaiken”).",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "up",
+   "title": "Onko tieto ajan tasalla?",
+   "left": [
+    {
+     "p": "Videon mukaan ensimmäinen käynnistys on suunniteltu vuodelle 2025. **Miten se pitäisi kertoa marraskuussa 2026?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "”ITER käynnistyi 2025”"
+      },
+      {
+       "text": "Vanha ja uusi vuosi",
+       "right": true
+      },
+      {
+       "text": "”Video valehteli”"
+      }
+     ]
+    },
+    {
+     "p": "**B.** Vanha ja uusi suunnitelma, molemmat päivättyinä.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/old",
+     "f": true
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "write",
+   "title": "Mitä ITER tekee?",
+   "left": [
+    {
+     "p": "Luokkatoveri on katsonut vain tämän videon. Kirjoita 80–100 sanaa: mitä ITER tekee ja mitä se **ei** tee? Korjaa yksi väite päivätyllä tiedolla.",
+     "f": false
+    },
+    {
+     "p": "Mainitse plasman vahvistus $Q = 10$, ei turbiineja eikä sähköä, tutkimuskäyttö 2034.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}

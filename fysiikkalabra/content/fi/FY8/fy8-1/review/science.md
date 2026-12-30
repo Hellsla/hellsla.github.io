@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1486840e08b74023
+CONTENT-HASH: 513354a1a6c7edb9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the diff only names the symbols of I = P/A (P power, A area); right for intensity in W/m² and consistent with the sentence that defines it (energy per second through a unit area perpendicular to the direction of travel); no number, choice or feedback changed; hash the same at start and end.
+- Delta review: only the changed lines and what they touch were judged.
+- New third exit-ticket question, recomputed with my own formulas: photon energy at 350 nm 3.542 eV; E_k,max = 3.542 − 3.20 = 0.342 eV, so 0.34 eV; λ₀ = hc/W = 387.45 nm with exact constants and 387.499 nm with the lesson's rounded ones, both 387 nm.
+- Model and conditions: hf = W + E_k,max with hf > W (350 nm < 387 nm, so electrons are released); "maximum" kinetic energy is asked, as the equation requires.
+- Consistent with the Formula section (λ₀ = hc/W) and the term threshold wavelength used in inquiry.json; the lesson-answers.py lines compute the same quantities.
+- Work function 3.20 eV: the same value as in the Finnish exercise L1-10, which names the MAFY table as its source; the table itself was not opened.
+- Hash the same at start and end.

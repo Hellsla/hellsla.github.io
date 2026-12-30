@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1486840e08b74023
+CONTENT-HASH: 513354a1a6c7edb9
+
+Round: 2
+Mode: delta
 
 ## Blocking
 
 ## Polish
+- content/fi/FY8/fy8-1/exit-ticket.json:12 — the new model answer starts from numbers without naming the principle or the photoelectric equation — Lisää lähtöyhtälö: "Yksi fotoni luovuttaa energiansa yhdelle elektronille, joten $E_\text{k,max} = hf - W = hc : \lambda - W$."
 
 ## Checked
-- batch delta review: the added definitions of $P$ and $A$ in the intensity sentence are clear and fit the text; figures 1–5 at 390 px read well, labels and symbols carry the meaning beside colour.
+- New third exit-ticket question: tests the core relation and threshold wavelength, both taught in the lesson; calcium is a new case, not a repeat of the two earlier questions.
+- Model answer is followable and answers both parts; it is shown only as the answer.
+- Hash identical at start and end.
