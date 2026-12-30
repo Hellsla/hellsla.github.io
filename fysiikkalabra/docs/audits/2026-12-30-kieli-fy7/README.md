@@ -1,6 +1,7 @@
 # FY7: suomen kielen läpiluku (työjono 121.8, vaihe 1)
 
-Pelkkä luettelo: yhtään sisältötiedostoa ei ole muutettu. Luettu 30.12.2026 `main`in versiosta `f2297868`:
+Pelkkä luettelo: yhtään sisältötiedostoa ei ole muutettu. Luettu 30.12.2026 haaran `claude/117-5-fy5-fy6` versiosta `5fa8a71b`
+(sisältää `main`iin vielä yhdistämättömät FY7-muutokset, pull requestit #2223 ja #2238):
 `content/fi/FY7/` (luvut fy7-1…fy7-16, `koe/`, `sovella/`, `rutiinit/`) ja `lang/fi.json`:n `sims.fy7-*`.
 Simulaatioiden käyttöliittymäteksteistä (`lang/fi.json`) ei löytynyt korjattavaa.
 
