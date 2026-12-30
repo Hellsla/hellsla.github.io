@@ -42,7 +42,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 10, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista, mitä kaava tekee näillä kahdella luvulla."}
+        {"value": 10, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista kaavasta, kumpi luku jaetaan kummalla."}
       ]
     },
     {
@@ -138,7 +138,7 @@
       "unit": "m",
       "tolerance": 0.04,
       "hints": [
-        "Äänen nopeus löytyy MAFY-taulukoiden kohdasta *Äänen nopeuksia eri väliaineissa: Kiinteät aineet*."
+        "Äänen nopeus löytyy MAFY-taulukosta *Äänen nopeuksia eri väliaineissa: Kiinteät aineet*."
       ]
     }
   ],
@@ -153,7 +153,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.4, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista, mitä kaava tekee näillä kahdella luvulla."},
+        {"value": 0.4, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista kaavasta, kumpi luku jaetaan kummalla."},
         {"value": 5, "feedback": "Yksi jakso on koko värähdys. Tarkista kuvaajasta, onko käyrä ehtinyt palata samaan vaiheeseen."}
       ]
     },
@@ -177,7 +177,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.75, "feedback": "Kun aine vaihtuu, jokin suureista pysyy samana ja jokin muuttuu. Kumpi?"},
+        {"value": 0.75, "feedback": "Mikä aallon suureista pysyy samana, kun aine vaihtuu, ja mitkä muuttuvat?"},
         {"value": 0.1738, "feedback": "Nopeus kasvaa vedessä. Kasvaako vai pieneneekö aallonpituus, kun taajuus pysyy samana?"}
       ]
     },
@@ -335,7 +335,7 @@
       "reasons": [
         {
           "text": "Aallonpituus on nopeus jaettuna taajuudella, joten pieni taajuus antaa pitkän aallonpituuden.",
-          "feedback": "Oikein: $\\lambda = v/f$, joten kun taajuus on pieni, aallonpituus on suuri, ja matalan äänen aallonpituus on suuri.",
+          "feedback": "Oikein: $\\lambda = v/f$, joten kun taajuus on pieni, aallonpituus on suuri. Siksi matalan äänen aallonpituus on suurempi kuin korkean.",
           "correct": true
         },
         {

@@ -8,7 +8,7 @@
       "unit": "µN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3212, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 0.3212, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -20,7 +20,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 500.5, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 500.5, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -31,7 +31,7 @@
       "unit": "m/s²",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 9026311, "feedback": "Tarkista kaavasta, missä potenssissa säde on. Yksi neliö näyttää jääneen pois."}
+        {"value": 9026311, "feedback": "Tarkista kaavasta, missä potenssissa säde on. Säteen korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -53,7 +53,7 @@
       "unit": "µN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."},
+        {"value": 12, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."},
         {"value": 324, "feedback": "Mieti, kasvaako vai pieneneekö voima, kun alukset loittonevat."}
       ]
     },
@@ -176,7 +176,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 59.97, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 59.97, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -210,7 +210,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.1722, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 0.1722, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -384,7 +384,7 @@
       "figure": "fy5-5/planeetat",
       "mistakes": [
         {"value": 21.08, "feedback": "Luotain ei ole Jupiterin pinnalla. Miten kentän voimakkuus muuttuu, kun etäisyys keskipisteestä kasvaa?"},
-        {"value": 10.54, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 10.54, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -472,7 +472,7 @@
       "unit": "",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 69312, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 69312, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {

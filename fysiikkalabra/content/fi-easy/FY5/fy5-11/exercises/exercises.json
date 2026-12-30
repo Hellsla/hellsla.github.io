@@ -172,7 +172,7 @@
         "data",
         "experiment"
       ],
-      "text": "Oppilas seisoo koulun pitkän seinän edessä. Puhelimen sovellus soittaa lyhyen äänimerkin. Se mittaa ajan $t$ soittokäskystä siihen hetkeen, jolloin se havaitsee seinältä palaavan kaiun. Oppilas toistaa mittauksen eri etäisyyksillä $d$ seinästä.\n\nPuhelimen äänentoistolla on tuntematon mutta aina yhtä suuri viive $t_0$ soittokäskyn ja äänen lähdön välillä. Siksi jokainen mitattu aika $t$ on liian pitkä saman verran (esimerkkiaineisto).\n\nMääritä äänen nopeus käyttämällä taulukon ensimmäistä ja viimeistä mittausta. Anna vastaus yksikössä $\\text{m/s}$.",
+      "text": "Opiskelija seisoo koulun pitkän seinän edessä. Puhelimen sovellus soittaa lyhyen äänimerkin. Se mittaa ajan $t$ soittokäskystä siihen hetkeen, jolloin se havaitsee seinältä palaavan kaiun. Opiskelija toistaa mittauksen eri etäisyyksillä $d$ seinästä.\n\nPuhelimen äänentoistolla on tuntematon mutta aina yhtä suuri viive $t_0$ soittokäskyn ja äänen lähdön välillä. Siksi jokainen mitattu aika $t$ on liian pitkä saman verran (esimerkkiaineisto).\n\nMääritä äänen nopeus käyttämällä taulukon ensimmäistä ja viimeistä mittausta. Anna vastaus yksikössä $\\text{m/s}$.",
       "answer": 343,
       "unit": "m/s",
       "tolerance": 0.02,

@@ -96,14 +96,14 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 64, "feedback": "Taajuus kertoo värähdysten määrän sekunnissa. Mitä laskutoimitus tarkoittaa yksiköinä?"}
+        {"value": 64, "feedback": "Taajuus kertoo värähdysten määrän sekunnissa. Minkä yksikön laskusi antaa tulokselle?"}
       ]
     },
     {
       "id": "fy5-7-L1-08",
       "level": 1,
       "core": true,
-      "text": "Oppilas väittää: ”Kun värähtelijän taajuus kaksinkertaistuu, myös jaksonaika kaksinkertaistuu, koska molemmat kertovat värähtelyn nopeudesta.” Mikä seuraavista korjaa väitteen oikein?",
+      "text": "Opiskelija väittää: ”Kun värähtelijän taajuus kaksinkertaistuu, myös jaksonaika kaksinkertaistuu, koska molemmat kertovat värähtelyn nopeudesta.” Mikä seuraavista korjaa väitteen oikein?",
       "kind": [
         "error",
         "concept"
@@ -123,7 +123,7 @@
         {
           "text": "Jaksonaika puolittuu, koska yhteen värähdykseen jää silloin vain puolet entisestä ajasta.",
           "correct": true,
-          "feedback": "Oikein: kun $f$ kaksinkertaistuu, $T = \\tfrac{1}{f}$ puolittuu. Oppilas sekoitti suureet: nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa."
+          "feedback": "Oikein: kun $f$ kaksinkertaistuu, $T = \\tfrac{1}{f}$ puolittuu. Opiskelija sekoitti suureet: nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa."
         },
         {
           "text": "Jaksonaika kasvaa hieman, koska värähdyksiä on enemmän ja ne vievät yhteensä enemmän aikaa.",
@@ -260,7 +260,7 @@
     {
       "id": "fy5-7-L2-06",
       "level": 2,
-      "text": "Oppilas mittasi heilurin jaksonajan ottamalla käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa: ota puolet mittaustulosten vaihteluvälistä ja jaa se kymmenellä. Perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+      "text": "Opiskelija mittasi heilurin jaksonajan ottamalla käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa: ota puolet mittaustulosten vaihteluvälistä ja jaa se kymmenellä. Perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
       "kind": [
         "data",
         "experiment"
@@ -301,7 +301,7 @@
     {
       "id": "fy5-7-L2-07",
       "level": 2,
-      "text": "Liiketunnistimen kuvaajasta luettiin hetket, jolloin jousen varassa värähtelevä punnus ohittaa tasapainoaseman (esimerkkiaineisto).\n\nOppilas laski: ”Peräkkäiset ohitukset ovat $0{,}37\\,\\text{s}$:n päässä toisistaan, joten jaksonaika on $0{,}37\\,\\text{s}$ ja taajuus $2{,}7\\,\\text{Hz}$.”\n\nSelitä oppilaan virhe ja laske oikea taajuus. Kirjoita vastauslaatikkoon oikea taajuus.",
+      "text": "Liiketunnistimen kuvaajasta luettiin hetket, jolloin jousen varassa värähtelevä punnus ohittaa tasapainoaseman (esimerkkiaineisto).\n\nOpiskelija laski: ”Peräkkäiset ohitukset ovat $0{,}37\\,\\text{s}$:n päässä toisistaan, joten jaksonaika on $0{,}37\\,\\text{s}$ ja taajuus $2{,}7\\,\\text{Hz}$.”\n\nSelitä opiskelijan virhe ja laske oikea taajuus. Kirjoita vastauslaatikkoon oikea taajuus.",
       "kind": [
         "error",
         "data"
@@ -339,7 +339,7 @@
         ]
       },
       "mistakes": [
-        {"value": 2.7, "feedback": "Tämä on oppilaan tulos. Kuinka monta tasapainoaseman ohitusta yhteen jaksoon kuuluu?"}
+        {"value": 2.7, "feedback": "Tämä on opiskelijan tulos. Kuinka monta tasapainoaseman ohitusta yhteen jaksoon kuuluu?"}
       ]
     }
   ],
@@ -363,7 +363,7 @@
       "unit": "cm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.2467, "feedback": "Tarkista laskimen kulmayksikkö: vaihekulma on radiaaneina."}
+        {"value": 0.2467, "feedback": "Tarkista laskimen kulmayksikkö: sinin argumentti on radiaaneina."}
       ]
     },
     {
@@ -491,7 +491,7 @@
   {
    "id": "fy5-7-L3-06",
    "level": 3,
-   "text": "Jousen varassa riippuva punnus vedetään $4{,}0\\,\\text{cm}$ tasapainoasemansa alapuolelle ja päästetään irti hetkellä $t = 0$. Värähtelyn jaksonaika on $1{,}2\\,\\text{s}$. Valitse positiivinen suunta alaspäin. Kuinka suuri on punnuksen poikkeama hetkellä $t = 0{,}50\\,\\text{s}$? Anna vastaus senttimetreinä etumerkin kanssa.",
+   "text": "Jousen varassa riippuva punnus vedetään $4{,}0\\,\\text{cm}$ tasapainoasemansa alapuolelle ja päästetään irti hetkellä $t = 0$. Värähtelyn jaksonaika on $1{,}2\\,\\text{s}$. Valitse suunta alaspäin positiiviseksi. Kuinka suuri on punnuksen poikkeama hetkellä $t = 0{,}50\\,\\text{s}$? Anna vastaus senttimetreinä etumerkin kanssa.",
    "kind": [
     "model"
    ],

@@ -269,7 +269,7 @@
         "Kerroin, että vinon voiman varsi $r = d\\sin\\alpha$ on lyhyempi kuin $d$, joten momentti pienenee.",
         "Käytin kokeen 2 tulosta, esimerkiksi momenttia kulmilla $90^\\circ$ ja $30^\\circ$."
       ],
-      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$: mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina, mutta kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa sama rajakäyrä erottaa onnistuneet ja epäonnistuneet yritykset, koska aukeaminen riippuu vain tulosta $Fr$."
+      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$: mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina, mutta kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa saman mutterin onnistuneet ja epäonnistuneet yritykset erottaa sama momentin raja-arvo, koska aukeaminen riippuu vain tulosta $Fr$."
     },
     {
       "id": "theory",
@@ -422,9 +422,9 @@
       "title": "3. Selitä",
       "prompt": "Selitä momentin avulla, miksi oven kahva sijoitetaan oven reunaan kauas saranoista. Kerro myös, miksi ovi ei aukea, jos sitä työnnetään reunasta oven tasossa kohti saranoita.",
       "criteria": [
-        "Kerron, että ovi kiertyy saranoiden kautta kulkevan kiertoakselin ympäri ja että kiertymisen ratkaisee voiman momentti $M = Fr$.",
-        "Kerron, että kaukana saranoista olevasta kahvasta työnnettäessä voiman varsi on pitkä, joten pienikin voima riittää avaamaan oven.",
-        "Kerron, että oven tasossa kohti saranoita osoittavan voiman vaikutussuora kulkee akselin kautta, joten varsi ja momentti ovat nolla."
+        "Kerroin, että ovi kiertyy saranoiden kautta kulkevan kiertoakselin ympäri ja että kiertymisen ratkaisee voiman momentti $M = Fr$.",
+        "Kerroin, että kaukana saranoista olevasta kahvasta työnnettäessä voiman varsi on pitkä, joten pienikin voima riittää avaamaan oven.",
+        "Kerroin, että oven tasossa kohti saranoita osoittavan voiman vaikutussuora kulkee akselin kautta, joten varsi ja momentti ovat nolla."
       ],
       "model": "Ovi voi vain kiertyä saranoiden kautta kulkevan kiertoakselin ympäri, joten sen kääntymisen ratkaisee voiman momentti $M = Fr$, jossa $r$ on akselin kohtisuora etäisyys voiman vaikutussuorasta. Kun kahva on oven reunassa, kohtisuoran työnnön varsi on lähes koko oven leveys, esimerkiksi $0{,}8\\,\\text{m}$. Silloin pienikin voima antaa riittävän momentin, ja ovi kääntyy helposti. Lähellä saranoita varsi on lyhyt, joten sama voima antaa paljon pienemmän momentin. Jos ovea työnnetään reunasta oven tasossa kohti saranoita, voiman vaikutussuora kulkee kiertoakselin kautta. Varsi on nolla, joten momenttikin on nolla, eikä ovi käänny, vaikka voima olisi suuri."
     },

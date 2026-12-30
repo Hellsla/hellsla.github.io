@@ -220,15 +220,15 @@ akselit 0
 **Järkevyys:** Märän asfaltin lepokitkakerroin on noin $0{,}5$, joten arvo sopii märälle radalle. Yksittäiset arvot vaihtelevat välillä $0{,}539\ldots 0{,}558$. Ne poikkeavat keskiarvosta alle $\pm 2\,\%$. Kerroin ei siis riipu säteestä, kuten malli ennustaa. Yksikkö: $\tfrac{\text{m}^2/\text{s}^2}{(\text{m/s}^2)\cdot\text{m}} = 1$.
 
 ## fy5-4-L2-07
-**Annettu:** $m = 850\,\text{kg}$, $v = 18\,\text{m/s}$, $r = 75\,\text{m}$, tie vaakasuora; oppilaan tulos $7344\,\text{N}$
-**Kysytty:** a) oppilaan virhe, b) kitkavoima $F_\mu$ yksikössä $\text{kN}$
+**Annettu:** $m = 850\,\text{kg}$, $v = 18\,\text{m/s}$, $r = 75\,\text{m}$, tie vaakasuora; opiskelijan tulos $7344\,\text{N}$
+**Kysytty:** a) opiskelijan virhe, b) kitkavoima $F_\mu$ yksikössä $\text{kN}$
 **Periaate:** Auto on tasaisessa ympyräliikkeessä. Newtonin toisen lain mukaan autoon vaikuttavien todellisten voimien summa osoittaa kohti keskipistettä ja on $m\tfrac{v^2}{r}$. Vaakasuunnassa ainoa todellinen voima on tien kitka, joten kitka on tämä summa. Todellista keskipakoisvoimaa ei ole. Siksi sitä ei piirretä voimakuvioon eikä lasketa mukaan.
 **Kaava:** $$\begin{aligned} \Sigma F_x &= F_\mu \\ \Sigma F_x &= m a_\text{n} \\ a_\text{n} &= \dfrac{v^2}{r} \\ F_\mu &= m\dfrac{v^2}{r} \end{aligned}$$
 **Muunnokset:** Suureet ovat SI-yksiköissä. Tulos muutetaan lopuksi kilonewtoneiksi, $1\,\text{kN} = 1000\,\text{N}$.
 **Sijoitus:** $F_\mu = 850\,\text{kg}\cdot\dfrac{(18\,\text{m/s})^2}{75\,\text{m}} = 850\,\text{kg}\cdot 4{,}32\,\text{m/s}^2 = 3672\,\text{N} = 3{,}672\,\text{kN}$
 **Vastaus:** $3{,}7\,\text{kN}$ kohti kaarteen keskipistettä. Vastauksessa on kaksi merkitsevää numeroa, kuten nopeudessa $18\,\text{m/s}$ ja säteessä $75\,\text{m}$.
-**Järkevyys:** Normaalikiihtyvyys on $4{,}32\,\text{m/s}^2$ eli noin $0{,}44\,g$. Auton paino on noin $8{,}3\,\text{kN}$. Kitkan on siis oltava noin $0{,}44$-kertainen painoon verrattuna. Se on mahdollista märällä asfaltilla. Oppilaan tulos vaatisi kitkan, joka on noin $0{,}88$-kertainen painoon verrattuna. Se vaatisi jo erittäin hyvän pidon.
-**Mallivastaus virheestä:** Oppilas piirsi autoon ulospäin osoittavan keskipakoisvoiman ja lisäsi sen kitkaan. Sellaista todellista voimaa ei ole, koska mikään kappale ei vedä autoa ulospäin. Lauseke $m\tfrac{v^2}{r}$ on kokonaisvoiman suuruus eikä oma voimansa. Kokonaisvoima syntyy pelkästä kitkasta. Siksi kitka on $m\tfrac{v^2}{r} = 3672\,\text{N}$. Oppilaan laskema kaksinkertainen arvo $7344\,\text{N}$ on kaksi kertaa liian suuri.
+**Järkevyys:** Normaalikiihtyvyys on $4{,}32\,\text{m/s}^2$ eli noin $0{,}44\,g$. Auton paino on noin $8{,}3\,\text{kN}$. Kitkan on siis oltava noin $0{,}44$-kertainen painoon verrattuna. Se on mahdollista märällä asfaltilla. Opiskelijan tulos vaatisi kitkan, joka on noin $0{,}88$-kertainen painoon verrattuna. Se vaatisi jo erittäin hyvän pidon.
+**Mallivastaus virheestä:** Opiskelija piirsi autoon ulospäin osoittavan keskipakoisvoiman ja lisäsi sen kitkaan. Sellaista todellista voimaa ei ole, koska mikään kappale ei vedä autoa ulospäin. Lauseke $m\tfrac{v^2}{r}$ on kokonaisvoiman suuruus eikä oma voimansa. Kokonaisvoima syntyy pelkästä kitkasta. Siksi kitka on $m\tfrac{v^2}{r} = 3672\,\text{N}$. Opiskelijan laskema kaksinkertainen arvo $7344\,\text{N}$ on kaksi kertaa liian suuri.
 
 ## fy5-4-L2-08
 **Kysytty:** mikä neljästä voimakuviosta esittää oikein vaunuun vaikuttavat voimat silmukan ylimmässä kohdassa.

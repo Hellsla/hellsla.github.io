@@ -146,7 +146,7 @@
 **Muunnokset:** $R = 6371\,\text{km} = 6{,}371 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5{,}97 \cdot 10^{24}\,\text{kg} \\ &= 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $T = 2\pi\sqrt{\dfrac{(6{,}371 \cdot 10^{6}\,\text{m})^3}{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}} = 5062\,\text{s} = 5062 : 60\,\text{min} = 84{,}36\,\text{min}$
 **Vastaus:** noin $84{,}4\,\text{min}$, kolme merkitsevää numeroa kuten Maan massassa.
-**Järkevyys:** Tämä on maanpinnan tasolla kiertävän satelliitin kiertoaika, ja ISS kiertää vain vähän ylempänä $92{,}8\,\text{min}$:ssa, joten tulos on oikeaa suuruusluokkaa ja hieman lyhyempi kuten pitää. Todellinen pyörähdysaika, noin $24\,\text{h}$, on noin $17$-kertainen, joten painottomuudesta ollaan kaukana.
+**Järkevyys:** Tämä on maanpinnan tasolla kiertävän satelliitin kiertoaika, ja ISS kiertää vain vähän ylempänä $92{,}8\,\text{min}$:ssa, joten tulos on oikeaa suuruusluokkaa ja hieman lyhyempi kuten pitää. Todellinen pyörähdysaika, noin $24\,\text{h}$, on noin $17$-kertainen tähän verrattuna, joten painottomuudesta ollaan kaukana.
 
 ## fy5-6-L1-06
 **Kysytty:** miksi astronautti leijuu avaruusasemalla, vaikka Maan gravitaatio vaikuttaa häneen.
@@ -206,7 +206,7 @@ Keskipakoisvoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaat
 
 ## fy5-6-L2-07
 **Annettu:** massat $m_1 = 500\,\text{kg}$ ja $m_2 = 2000\,\text{kg}$, korkeus $h = 800\,\text{km}$, Maan massa $M = 5{,}97 \cdot 10^{24}\,\text{kg}$ ja säde $R = 6371\,\text{km}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
-**Kysytty:** a) gravitaatiovoimat $F_1$ ja $F_2$, b) raskaamman satelliitin ratanopeus $v$ kilometreinä sekunnissa, c) virhe oppilaan päättelyssä
+**Kysytty:** a) gravitaatiovoimat $F_1$ ja $F_2$, b) raskaamman satelliitin ratanopeus $v$ kilometreinä sekunnissa, c) virhe opiskelijan päättelyssä
 **Periaate:** Satelliittiin vaikuttaa vain Maan gravitaatiovoima, ja se on ympyräliikkeen kokonaisvoima: $\gamma \tfrac{Mm}{r^2} = \tfrac{mv^2}{r}$. Raskaampaan satelliittiin vaikuttaa todella suurempi voima, mutta myös sen massa on suurempi, joten sen tarvitsema voima $\tfrac{mv^2}{r}$ kasvaa samassa suhteessa. Massa supistuu pois, ja ratanopeus riippuu vain radan säteestä ja Maan massasta.
 
 <svg data-fig="fy5-6/voima-massat"></svg>
@@ -214,7 +214,7 @@ Keskipakoisvoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaat
 **Kaava:** $$\begin{aligned} r &= R + h \\ F &= \gamma\dfrac{Mm}{r^2} \\ F &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \end{aligned}$$
 **Muunnokset:** $r = 6371\,\text{km} + 800\,\text{km} = 7171\,\text{km} = 7{,}171 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ ja $F_2 = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7{,}454\,\text{km/s}$
-**Vastaus:** raskaamman satelliitin ratanopeus on $7{,}45\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa. Voimat ovat $3{,}87\,\text{kN}$ ja $15{,}5\,\text{kN}$, ja raskaampaan satelliittiin vaikuttava voima on nelinkertainen. Virhe: oppilas ottaa huomioon vain voiman kasvun mutta ei sitä, että myös kiihdytettävä massa kasvaa nelinkertaiseksi. Kevyen satelliitin ratanopeus on sama $7{,}45\,\text{km/s}$.
+**Vastaus:** raskaamman satelliitin ratanopeus on $7{,}45\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa. Voimat ovat $3{,}87\,\text{kN}$ ja $15{,}5\,\text{kN}$, ja raskaampaan satelliittiin vaikuttava voima on nelinkertainen. Virhe: opiskelija ottaa huomioon vain voiman kasvun mutta ei sitä, että myös kiihdytettävä massa kasvaa nelinkertaiseksi. Kevyen satelliitin ratanopeus on sama $7{,}45\,\text{km/s}$.
 **Järkevyys:** Voima ja ympyräliike täsmäävät: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7{,}171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, sama kuin $F_2$. ISS kiertää $400\,\text{km}$:n korkeudella nopeudella $7{,}67\,\text{km/s}$, ja $800\,\text{km}$:n korkeudella nopeuden pitääkin olla hieman pienempi.
 
 ## fy5-6-L3-04

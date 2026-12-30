@@ -369,14 +369,14 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "optional": true,
       "prompt": "Ulkoilmakonsertissa olet $5\\,\\text{m}$:n päässä kaiuttimesta, ja taso on liian kova. Kaveri sanoo: ”Jos siirrymme kaksi kertaa kauemmas, ääni on vain puolet nykyisestä.” Arvioi väite. Selitä, miten intensiteetti ja intensiteettitaso muuttuvat, kun etäisyys kaksinkertaistuu, ja miksi.",
       "criteria": [
         "Sanon, että sama teho jakautuu pallopinnalle $4\\pi r^2$, jonka pinta-ala nelinkertaistuu, kun etäisyys kaksinkertaistuu.",
-        "Päättelen, että intensiteetti putoaa neljäsosaan, ei puoleen.",
-        "Lasken, että taso pienenee noin $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$, eli desibelilukema ei puolitu.",
-        "Mainitsen oletuksen, ettei ääni heijastu eikä vaimene."
+        "Päättelin, että intensiteetti putoaa neljäsosaan, ei puoleen.",
+        "Laskin, että taso pienenee noin $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$, eli desibelilukema ei puolitu.",
+        "Mainitsin oletuksen, ettei ääni heijastu eikä vaimene."
       ],
       "model": "Väite ei pidä paikkaansa. Kun ääni leviää tasaisesti joka suuntaan eikä heijastu, kaiuttimen teho jakautuu pallopinnalle, jonka pinta-ala on $4\\pi r^2$. Kaksinkertaisella etäisyydellä pinta-ala on nelinkertainen, joten intensiteetti putoaa neljäsosaan eikä puoleen. Desibelilukema ei kuitenkaan puolitu eikä putoa neljäsosaan: taso pienenee $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$, esimerkiksi $100\\,\\text{dB}$:sta noin $94\\,\\text{dB}$:iin. Korvalle tämä on selvä mutta ei suuri hiljeneminen. Huomaa, että \"puolet\" voi tarkoittaa myös koettua voimakkuutta: noin $10\\,\\text{dB}$:n pudotus kuulostaa suunnilleen puolta hiljaisemmalta, vaikka intensiteetti pienenee silloin kymmenesosaan. Intensiteetti ja koettu voimakkuus eivät ole sama asia, eikä kumpikaan tulkinta täsmää: intensiteetti putoaa neljäsosaan, ja noin $6\\,\\text{dB}$:n pudotus kuulostaa vain noin kolmanneksen hiljaisemmalta, ei puolta. Todellisuudessa maa ja rakenteet heijastavat ääntä, joten taso pienenee usein vielä vähemmän."
     },

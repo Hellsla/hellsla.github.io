@@ -333,10 +333,10 @@
       "prompt": "Sydän kuvataan tavallisesti noin $3\\,\\text{MHz}$:n anturilla, mutta ranteen jänne noin $12\\,\\text{MHz}$:n anturilla. Selitä, miksi taajuudet valitaan näin. Käytä käsitteitä aallonpituus ja vaimeneminen.",
       "model": "Aallonpituus on $\\lambda = \\tfrac{v}{f}$, joten $12\\,\\text{MHz}$:n ultraäänen aallonpituus kudoksessa on noin $0{,}13\\,\\text{mm}$ ja $3\\,\\text{MHz}$:n noin $0{,}5\\,\\text{mm}$. Pienimmät erottuvat yksityiskohdat ovat muutaman aallonpituuden kokoisia, joten suurempi taajuus antaa tarkemman kuvan. Vaimeneminen kasvaa kuitenkin likimain suoraan verrannollisesti taajuuteen, joten $12\\,\\text{MHz}$:n pulssi heikkenee nopeasti eikä sen kaiku palaa muutamaa senttimetriä syvemmältä. Jänne on aivan ihon alla, joten sen kuvaamiseen riittää pieni syvyys ja voidaan käyttää suurta taajuutta. Sydän ulottuu yli $10\\,\\text{cm}$:n syvyyteen, joten käytetään pientä taajuutta, joka ulottuu sinne asti, ja tarkkuudesta joudutaan tinkimään.",
       "criteria": [
-        "Kerron, että suurempi taajuus tarkoittaa lyhyempää aallonpituutta ($\\lambda = \\tfrac{v}{f}$) ja siksi tarkempaa kuvaa.",
-        "Kerron, että vaimeneminen kasvaa taajuuden kasvaessa, joten suurtaajuinen ultraääni ei ulotu syvälle.",
+        "Kerroin, että suurempi taajuus tarkoittaa lyhyempää aallonpituutta ($\\lambda = \\tfrac{v}{f}$) ja siksi tarkempaa kuvaa.",
+        "Kerroin, että vaimeneminen kasvaa taajuuden kasvaessa, joten suurtaajuinen ultraääni ei ulotu syvälle.",
         "Kytken valinnat kohteiden syvyyteen: jänne on pinnan lähellä, sydän syvällä.",
-        "Totean, että valinta on kompromissi tarkkuuden ja kuvaussyvyyden välillä."
+        "Totesin, että valinta on kompromissi tarkkuuden ja kuvaussyvyyden välillä."
       ]
     },
     {

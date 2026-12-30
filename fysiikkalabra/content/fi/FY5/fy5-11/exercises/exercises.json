@@ -154,7 +154,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 377.3, "feedback": "Tarkista, minkä matkan ääni kulkee mitatussa ajassa: vain menomatkan vai myös paluun?"},
-        {"value": 51.45, "feedback": "Seinät ovat eri puolilla sinua. Miten etäisyydet lasketaan yhteen?"}
+        {"value": 51.45, "feedback": "Seinät ovat eri puolilla sinua. Miten seinien välinen etäisyys saadaan niiden etäisyyksistä sinuun?"}
       ]
     },
     {
@@ -172,7 +172,7 @@
         "data",
         "experiment"
       ],
-      "text": "Oppilas seisoo koulun pitkän seinän edessä. Puhelimen sovellus soittaa lyhyen äänimerkin ja mittaa ajan $t$ soittokäskystä siihen hetkeen, jolloin se havaitsee seinältä palaavan kaiun. Oppilas toistaa mittauksen eri etäisyyksillä $d$ seinästä.\n\nPuhelimen äänentoistolla on tuntematon mutta aina yhtä suuri viive $t_0$ soittokäskyn ja äänen lähdön välillä, joten jokainen mitattu aika $t$ on yhtä paljon liian pitkä (esimerkkiaineisto).\n\nMääritä äänen nopeus käyttämällä taulukon ensimmäistä ja viimeistä mittausta. Anna vastaus yksikössä $\\text{m/s}$.",
+      "text": "Opiskelija seisoo koulun pitkän seinän edessä. Puhelimen sovellus soittaa lyhyen äänimerkin ja mittaa ajan $t$ soittokäskystä siihen hetkeen, jolloin se havaitsee seinältä palaavan kaiun. Opiskelija toistaa mittauksen eri etäisyyksillä $d$ seinästä.\n\nPuhelimen äänentoistolla on tuntematon mutta aina yhtä suuri viive $t_0$ soittokäskyn ja äänen lähdön välillä, joten jokainen mitattu aika $t$ on yhtä paljon liian pitkä (esimerkkiaineisto).\n\nMääritä äänen nopeus käyttämällä taulukon ensimmäistä ja viimeistä mittausta. Anna vastaus yksikössä $\\text{m/s}$.",
       "answer": 343,
       "unit": "m/s",
       "tolerance": 0.02,
@@ -256,7 +256,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 64, "feedback": "Kulma on kahden säteen välillä. Tulokulma mitataan normaalista."},
+        {"value": 64, "feedback": "Mitattu kulma on kahden säteen välinen kulma. Tulokulma mitataan normaalista."},
         {"value": 58, "feedback": "Tulokulma mitataan normaalista, ei pinnasta."}
       ]
     },
@@ -309,7 +309,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 67.98, "feedback": "Tarkista, mistä suunnasta tulokulma mitataan. Piirrä rintama, säde ja normaali."}
+        {"value": 67.98, "feedback": "Tarkista, mistä suorasta tulokulma mitataan. Piirrä rintama, säde ja normaali."}
       ]
     },
     {

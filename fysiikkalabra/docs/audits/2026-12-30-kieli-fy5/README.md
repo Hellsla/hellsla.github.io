@@ -13,7 +13,7 @@ Sama luettelo koneluettavana: `loydokset.json`.
 
 ## Vaihe 2: tehdyt muutokset
 
-Luokan A 650 rivistä on tehty 627 ja jätetty tekemättä 23 (makuasia; niistä 15/16 on kuvan näkymätön tekstivastine, jonka muutos vaatisi kaksi täyttä katselmointia). Luokan B 32 riviä odottavat opettajan lupaa, eikä niitä ole muutettu. Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
+Luokan A 650 rivistä on tehty 627 ja jätetty tekemättä 23 (makuasia; niistä 15/16 on kuvan näkymätön tekstivastine, jonka muutos vaatisi kaksi täyttä katselmointia). Luokan B 32 rivistä on tehty 20 (pelkkä kieli, lupa B 1192), ja 12 odottaa opettajan päätöstä (`asia.md`). Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
 
 `lang/fi.json`: läpiluvussa ei löytynyt korjattavaa, joten `jaetut.json` on tyhjä.
 
@@ -165,6 +165,43 @@ Luokan A 650 rivistä on tehty 627 ja jätetty tekemättä 23 (makuasia; niistä
 | fi-easy/FY5/koe/tasks.json | Puolittuminen pätee jatkuvasti myös askelten osille. Samaa | Sääntöä voi käyttää myös silloin, kun nousu ei ole $3\\,\\text{dB}$:n monikerta. Samaa |
 | en/FY5/koe/tasks.json | The halving holds continuously also for parts of a step, and in the task the same rule | The rule can also be used when the increase is not a multiple of $3\\,\\text{dB}$, and in the task the same rule |
 | en/FY5/koe/solutions.md | the measured $l$ differs from it by an addition. | the measured $l$ is shorter than it by the radius of the ball. |
+
+### Yhtenäistykset ja katselmoijien parannukset
+
+"Oppilas" -> "opiskelija" 111 kohdassa (suomi ja selkosuomi). Kriteerit ovat menneessä muodossa (49 riviä, luettelo tiedostossa `muutokset.json`). Muut:
+
+| Tiedosto | Vanha | Uusi |
+| --- | --- | --- |
+| fi/FY5/fy5-8/exercises/exercises.json | missä potenssissa venymä on. Yksi neliö näyttää jääneen pois. | missä potenssissa venymä on. Venymän korotus toiseen potenssiin näyttää jääneen pois. |
+| fi/FY5/fy5-9/exercises/exercises.json | onko siinä kaikki kertoimet mukana? | ovatko siinä kaikki kertoimet mukana? |
+| fi/FY5/fy5-1/inquiry.json | Kuvaajassa sama rajakäyrä erottaa onnistuneet ja epäonnistuneet yritykset, koska aukeaminen riippuu vain tulosta $Fr$. | Kuvaajassa saman mutterin onnistuneet ja epäonnistuneet yritykset erottaa sama momentin raja-arvo, koska aukeaminen riippuu vain tulosta $Fr$. |
+| fi/FY5/fy5-2/inquiry.json | Yläreunan paikka ei ratkaise. | Yläosan paikka ei ratkaise. |
+| fi/FY5/fy5-2/lesson.md | että kaksi tukea kantaa aina kumpikin puolet painosta tai | että kumpikin kahdesta tuesta kantaa aina puolet painosta tai |
+| fi/FY5/fy5-7/inquiry.json | käyrän huiput ja pohjat ovat kaksi kertaa niin kaukana tasapainoasemasta kuin pisteiden. | käyrän huiput ja pohjat ovat kaksi kertaa niin kaukana tasapainoasemasta kuin mittauspisteiden huiput ja pohjat. |
+| fi/FY5/fy5-13/inquiry.json | joka on kaksinkertainen kuten kielellä. | eli kaksinkertainen perustaajuus kuten kielellä. |
+| fi/FY5/fy5-6/exercises/solutions.md | on noin $17$-kertainen, joten | on noin $17$-kertainen tähän verrattuna, joten |
+| fi/FY5/fy5-10/exercises/exercises.json | joten kun taajuus on pieni, aallonpituus on suuri, ja matalan äänen aallonpituus on suuri. | joten kun taajuus on pieni, aallonpituus on suuri. Siksi matalan äänen aallonpituus on suurempi kuin korkean. |
+| fi/FY5/fy5-15/exercises/exercises.json | 12{,}6$-kertainen, noin | 12{,}6$-kertainen siihen verrattuna, noin |
+| fi/FY5/fy5-16/exercises/exercises.json | kummallakin kerralla yhtä pitkän ajan kuluttua taputuksesta. | kummallakin kerralla samoina hetkinä taputuksen jälkeen. |
+| fi-easy/FY5/fy5-16/exercises/solutions.md | Se kertoo, kuinka moninkertainen | Luku ilmoittaa, kuinka moninkertainen |
+| fi-easy/FY5/fy5-14/exercises/solutions.md | Näpäytys solmussa ei saa niitä värähtelemään | Kun kieltä näpätään solmukohdasta, ne eivät ala värähdellä |
+| fi/FY5/fy5-3/inquiry.json | Selitä ja siirrä | Selitä ja sovella |
+| fi/FY5/fy5-15/inquiry.json | Selitä ja siirrä | Selitä ja sovella |
+| fi/FY5/fy5-15/exercises/solutions.md | ihanteellisen | ideaalisen |
+| fi-easy/FY5/fy5-3/inquiry.json | Selitä ja siirrä | Selitä ja sovella |
+| fi-easy/FY5/fy5-15/inquiry.json | Selitä ja siirrä | Selitä ja sovella |
+| fi-easy/FY5/fy5-15/exercises/solutions.md | ihanteellisen | ideaalisen |
+| fi/FY5/fy5-3/exercises/exercises.json | Arvo löytyy MAFY-taulukon kohdasta *Aurinkokunta*. | Arvo löytyy MAFY-taulukosta *Aurinkokunta*. |
+| fi/FY5/fy5-6/exercises/exercises.json | Arvo löytyy MAFY-taulukon kohdasta *Aurinkokunta*. | Arvo löytyy MAFY-taulukosta *Aurinkokunta*. |
+| fi/FY5/fy5-9/exercises/exercises.json | Arvo löytyy MAFY-taulukon kohdasta *Aurinkokunta*. | Arvo löytyy MAFY-taulukosta *Aurinkokunta*. |
+| fi/FY5/fy5-17/exercises/exercises.json | Arvo löytyy MAFY-taulukon kohdasta *Aaltoliike*, taulukosta *Äänen nopeuksia eri väliaineissa*. | Arvo löytyy MAFY-taulukosta *Äänen nopeuksia eri väliaineissa* (kohta *Aaltoliike*). |
+| fi/FY5/fy5-13/exercises/exercises.json | Arvot löytyvät MAFY-taulukon kohdasta *Aaltoliike*, taulukosta *Äänen nopeuksia eri väliaineissa*. | Arvot löytyvät MAFY-taulukosta *Äänen nopeuksia eri väliaineissa* (kohta *Aaltoliike*). |
+| fi/FY5/fy5-10/exercises/exercises.json | Äänen nopeus löytyy MAFY-taulukoiden kohdasta *Äänen nopeuksia | Äänen nopeus löytyy MAFY-taulukosta *Äänen nopeuksia |
+| fi-easy/FY5/fy5-3/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
+| fi-easy/FY5/fy5-6/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
+| fi-easy/FY5/fy5-9/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
+| fi-easy/FY5/fy5-13/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
+| fi-easy/FY5/fy5-17/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
 
 ## Kymmenen tärkeintä
 

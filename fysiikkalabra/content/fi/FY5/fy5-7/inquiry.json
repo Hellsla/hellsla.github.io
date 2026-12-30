@@ -60,7 +60,7 @@
         },
         {
           "text": "$A = 12\\,\\text{cm}$, ääriasemasta toiseen.",
-          "feedback": "Mallissa käy toisin: arvolla $A = 12\\,\\text{cm}$ sovitusvirhe on $d = 3{,}70\\,\\text{cm}$, ja käyrän huiput ja pohjat ovat kaksi kertaa niin kaukana tasapainoasemasta kuin pisteiden. Koska sinin arvot ovat $-1$:n ja $1$:n välillä, käyrä $A \\sin(\\ldots)$ ulottuu $A$:n verran kumpaankin suuntaan, yhteensä $2A$. Ääriasemien väli $12\\,\\text{cm}$ on siis $2A$, ja $A = 6{,}0\\,\\text{cm}$ antaa pienimmän sovitusvirheen $0{,}13\\,\\text{cm}$."
+          "feedback": "Mallissa käy toisin: arvolla $A = 12\\,\\text{cm}$ sovitusvirhe on $d = 3{,}70\\,\\text{cm}$, ja käyrän huiput ja pohjat ovat kaksi kertaa niin kaukana tasapainoasemasta kuin mittauspisteiden huiput ja pohjat. Koska sinin arvot ovat $-1$:n ja $1$:n välillä, käyrä $A \\sin(\\ldots)$ ulottuu $A$:n verran kumpaankin suuntaan, yhteensä $2A$. Ääriasemien väli $12\\,\\text{cm}$ on siis $2A$, ja $A = 6{,}0\\,\\text{cm}$ antaa pienimmän sovitusvirheen $0{,}13\\,\\text{cm}$."
         },
         {
           "text": "$A = 3{,}0\\,\\text{cm}$, puolet tasapainoaseman ja ääriaseman välistä.",
@@ -468,8 +468,8 @@
       "prompt": "Liiketunnistin mittaa etäisyyden jousen varassa värähtelevään punnukseen. Oletetaan, että Graphical Analysis Pron sinisovitus $y = A \\sin(Bt + C) + D$ antaa arvot $A = 0{,}052\\,\\text{m}$, $B = 7{,}85\\,\\tfrac{1}{\\text{s}}$, $C = 0{,}01$ ja $D = 0{,}430\\,\\text{m}$. Mitä kukin luku kertoo punnuksen liikkeestä, ja mikä on värähtelyn jaksonaika ja taajuus?",
       "criteria": [
         "Sanon, että $A = 0{,}052\\,\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\,\\text{m}$ tasapainoaseman etäisyys tunnistimesta.",
-        "Lasken jaksonajan $T = \\tfrac{2\\pi}{B} = 0{,}800\\,\\text{s}$ ja taajuuden $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$ yksiköineen.",
-        "Selitän, että $C \\approx 0$ tarkoittaa, että ajanotto alkoi, kun punnus ohitti tasapainoaseman positiiviseen suuntaan."
+        "Laskin jaksonajan $T = \\tfrac{2\\pi}{B} = 0{,}800\\,\\text{s}$ ja taajuuden $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$ yksiköineen.",
+        "Selitin, että $C \\approx 0$ tarkoittaa, että ajanotto alkoi, kun punnus ohitti tasapainoaseman positiiviseen suuntaan."
       ],
       "model": "Amplitudi $A = 0{,}052\\,\\text{m} = 5{,}2\\,\\text{cm}$ on punnuksen suurin poikkeama tasapainoasemasta. Vakio $D = 0{,}430\\,\\text{m}$ on etäisyys tunnistimesta tasapainoasemaan, joten punnus liikkuu etäisyyksien $0{,}378\\,\\text{m}$ ja $0{,}482\\,\\text{m}$ välillä. Vakiosta $B = \\tfrac{2\\pi}{T}$ saadaan jaksonaika $T = \\tfrac{2\\pi}{7{,}85\\,\\tfrac{1}{\\text{s}}} = 0{,}800\\,\\text{s}$ ja taajuus $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$. Vakio $C \\approx 0$ kertoo vaiheen: hetkellä $t = 0$ punnus oli tasapainoasemassa ja liikkui positiiviseen suuntaan eli poispäin tunnistimesta, koska etäisyys alkoi kasvaa.",
       "optional": true

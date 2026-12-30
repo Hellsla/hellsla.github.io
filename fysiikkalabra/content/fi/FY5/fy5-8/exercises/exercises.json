@@ -24,8 +24,8 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4.05, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"},
-        {"value": 13.5, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Yksi neliö näyttää jääneen pois."}
+        {"value": 4.05, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"},
+        {"value": 13.5, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Venymän korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -147,8 +147,8 @@
       "unit": "N/m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 250, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"},
-        {"value": 30, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Yksi neliö näyttää jääneen pois."}
+        {"value": 250, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"},
+        {"value": 30, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Venymän korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -173,15 +173,15 @@
       "tolerance": 0.03,
       "mistakes": [
         {"value": 0.08, "feedback": "Tarkista, kumman jousen suoraa luit."},
-        {"value": 0.384, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"},
-        {"value": 2.4, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Yksi neliö näyttää jääneen pois."}
+        {"value": 0.384, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"},
+        {"value": 2.4, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Venymän korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
       "id": "fy5-8-L2-05",
       "level": 2,
       "core": true,
-      "text": "Oppilaat määrittivät jousen jousivakion ripustamalla jouseen punnuksia ja mittaamalla jousen venymän. Taulukossa on esimerkkiaineisto mittauksesta; $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Mitkä mittauspisteet ovat lineaarisella alueella, jolla jousta venyttävä voima on suoraan verrannollinen venymään?\n\nb) Piirrä $(x, F_\\text{v})$-kuvaaja ja sovita lineaarisen alueen pisteisiin origon kautta kulkeva suora. Kuinka suuri on jousen jousivakio?\n\nAnna kohdan b) tulos vastauslaatikkoon.",
+      "text": "Opiskelijat määrittivät jousen jousivakion ripustamalla jouseen punnuksia ja mittaamalla jousen venymän. Taulukossa on esimerkkiaineisto mittauksesta; $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Mitkä mittauspisteet ovat lineaarisella alueella, jolla jousta venyttävä voima on suoraan verrannollinen venymään?\n\nb) Piirrä $(x, F_\\text{v})$-kuvaaja ja sovita lineaarisen alueen pisteisiin origon kautta kulkeva suora. Kuinka suuri on jousen jousivakio?\n\nAnna kohdan b) tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "graph",
@@ -253,7 +253,7 @@
     {
       "id": "fy5-8-L2-08",
       "level": 2,
-      "text": "Oppilaat venyttivät jousta voimamittarilla ja mittasivat jousen venymän $x$ ja jousta venyttävän voiman $F_\\text{v}$. Taulukossa on esimerkkiaineisto. Voimamittarin lukeman epävarmuus on $\\pm 0{,}05\\,\\text{N}$, ja venymän epävarmuus on niin pieni, ettei sitä tarvitse ottaa huomioon.\n\nMikä johtopäätös aineistosta on perusteltu?",
+      "text": "Opiskelijat venyttivät jousta voimamittarilla ja mittasivat jousen venymän $x$ ja jousta venyttävän voiman $F_\\text{v}$. Taulukossa on esimerkkiaineisto. Voimamittarin lukeman epävarmuus on $\\pm 0{,}05\\,\\text{N}$, ja venymän epävarmuus on niin pieni, ettei sitä tarvitse ottaa huomioon.\n\nMikä johtopäätös aineistosta on perusteltu?",
       "kind": [
         "data",
         "experiment"
@@ -332,7 +332,7 @@
       "unit": "m",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 0.367, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"}
+        {"value": 0.367, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"}
       ]
     },
     {

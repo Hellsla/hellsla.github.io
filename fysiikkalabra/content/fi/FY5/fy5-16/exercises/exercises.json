@@ -143,7 +143,7 @@
       "unit": "h",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 8, "feedback": "Kaksi konetta on yhdessä yksittäistä voimakkaampi. Mikä on yhteistaso?"}
+        {"value": 8, "feedback": "Kaksi konetta tuottaa yhdessä voimakkaamman äänen kuin yksi. Mikä on yhteistaso?"}
       ]
     },
     {
@@ -186,7 +186,7 @@
       "kind": [
         "data"
       ],
-      "text": "Luokan kattoon asennettiin akustiikkalevyt. Taputuksen jälkeinen äänitaso mitattiin puhelimella ennen levyjen asentamista ja sen jälkeen, kummallakin kerralla yhtä pitkän ajan kuluttua taputuksesta. Oleta, että taso laskee kummassakin mittauksessa tasaisesti.\n\nJälkikaiunta-aika on aika, jossa taso laskee $60\\,\\text{dB}$. Määritä kummankin mittauksen jälkikaiunta-aika taulukon ensimmäisestä ja viimeisestä rivistä.\n\nKuinka monta prosenttia levyt lyhensivät jälkikaiunta-aikaa?",
+      "text": "Luokan kattoon asennettiin akustiikkalevyt. Taputuksen jälkeinen äänitaso mitattiin puhelimella ennen levyjen asentamista ja sen jälkeen, kummallakin kerralla samoina hetkinä taputuksen jälkeen. Oleta, että taso laskee kummassakin mittauksessa tasaisesti.\n\nJälkikaiunta-aika on aika, jossa taso laskee $60\\,\\text{dB}$. Määritä kummankin mittauksen jälkikaiunta-aika taulukon ensimmäisestä ja viimeisestä rivistä.\n\nKuinka monta prosenttia levyt lyhensivät jälkikaiunta-aikaa?",
       "answer": 60.3,
       "unit": "%",
       "tolerance": 0.02,

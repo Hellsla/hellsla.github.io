@@ -160,11 +160,11 @@ Lisäksi tulosten vertailu on tarkistus: tulokset $108{,}5\text{–}111{,}4\,\te
 **Järkevyys:** Tulos $110\,\text{g}$ on tavallisen metrimitan massan suuruusluokkaa. Tarkistus: $110{,}2\,\text{g}$:n mitalla ja $100{,}0\,\text{g}$:n punnuksella tukikohta on massojen ja paikkojen tulojen summan $$\begin{aligned} &110{,}2 \cdot 50{,}0 + 100{,}0 \cdot 5{,}0 \\ &= 6010 \end{aligned}$$ jaettuna massojen summalla $110{,}2 + 100{,}0 = 210{,}2$, eli $x = 28{,}6\,\text{cm}$, kun mitattu oli $28{,}7\,\text{cm}$.
 
 ## fy5-2-L2-08
-**Kysytty:** onko oppilaan laskussa virhe ja millä rivillä, kun lasketaan lankun tukivoimat $N_\text{A}$ ja $N_\text{B}$.
+**Kysytty:** onko opiskelijan laskussa virhe ja millä rivillä, kun lasketaan lankun tukivoimat $N_\text{A}$ ja $N_\text{B}$.
 **Periaate:** Lankku on levossa, joten momenttien summa minkä tahansa pisteen suhteen on nolla ja voimien summa on nolla. Kun momenttipisteeksi valitaan tuki A, jokaisen voiman varsi mitataan pisteestä A: pystysuoran voiman varsi on vaakasuoran lankun suuntainen etäisyys A:sta voiman vaikutuskohtaan. Tukivoima $N_\text{B}$ kiertää lankkua vastapäivään, lankun ja purkin painot myötäpäivään.
 **Mallivastaus:** Rivi 1 on oikein: momenttiehto pätee jokaisen pisteen suhteen, ja tuen A valinta poistaa tuntemattoman $N_\text{A}$:n.
 
-Rivi 2 on väärin. Varret $r_\text{B} = 2{,}0\,\text{m}$ ja $r_G = 1{,}5\,\text{m}$ ovat oikein, koska lankun painopiste on keskellä. Purkki on kuitenkin lankun oikeassa päässä, joten sen varsi A:n suhteen on $r_\text{p} = 3{,}0\,\text{m}$. Oppilaan arvo $1{,}0\,\text{m}$ on purkin etäisyys tuesta B.
+Rivi 2 on väärin. Varret $r_\text{B} = 2{,}0\,\text{m}$ ja $r_G = 1{,}5\,\text{m}$ ovat oikein, koska lankun painopiste on keskellä. Purkki on kuitenkin lankun oikeassa päässä, joten sen varsi A:n suhteen on $r_\text{p} = 3{,}0\,\text{m}$. Opiskelijan arvo $1{,}0\,\text{m}$ on purkin etäisyys tuesta B.
 
 Rivit 3 ja 4 on laskettu oikein rivin 2 arvoilla, mutta väärä varsi muuttaa tuloksia. Oikea lasku:
 

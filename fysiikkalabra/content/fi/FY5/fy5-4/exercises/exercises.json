@@ -9,7 +9,7 @@
    "unit": "m/s²",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 0.25, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+    {"value": 0.25, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."}
    ]
   },
   {
@@ -20,7 +20,7 @@
    "unit": "m/s²",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 0.2192, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+    {"value": 0.2192, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."}
    ]
   },
   {
@@ -31,7 +31,7 @@
    "unit": "N",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 1.667, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."},
+    {"value": 1.667, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."},
     {"value": 13.33, "feedback": "Tämä on kiihtyvyys. Kysytään voimaa."}
    ]
   },
@@ -54,7 +54,7 @@
    "unit": "m/s²",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 60, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+    {"value": 60, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."}
    ]
   },
   {
@@ -157,7 +157,7 @@
    "unit": "m/s²",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 1.257, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."},
+    {"value": 1.257, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."},
     {"value": 3.77, "feedback": "Tämä on ratanopeus. Kysytään kiihtyvyyttä."}
    ]
   },
@@ -182,7 +182,7 @@
    "unit": "kN",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 0.09123, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+    {"value": 0.09123, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."}
    ]
   },
   {
@@ -267,7 +267,7 @@
    "id": "fy5-4-L2-07",
    "level": 2,
    "core": true,
-   "text": "Oppilas ratkaisi tehtävän: \"Auto, jonka massa on $850\\,\\text{kg}$, ajaa vaakasuoran kaarteen läpi tasaisella nopeudella $18\\,\\text{m/s}$. Kaarteen säde on $75\\,\\text{m}$. Kuinka suuri kitkavoima tien on kohdistettava autoon?\"\n\nOppilaan ratkaisu: \"Autoon vaikuttavat kitka kohti kaarteen keskipistettä ja keskipakoisvoima ulospäin. Keskipakoisvoima on $m\\tfrac{v^2}{r} = 3672\\,\\text{N}$. Kokonaisvoiman pitää osoittaa kohti keskipistettä ja olla $m\\tfrac{v^2}{r}$, joten kitkan on oltava kokonaisvoima lisättynä keskipakoisvoimalla: $F_\\mu = 3672\\,\\text{N} + 3672\\,\\text{N} = 7344\\,\\text{N}$.\"\n\na) Selitä, mikä virhe oppilaan ratkaisussa on.\n\nb) Laske oikea kitkavoima.\n\nVastauslaatikkoon tulee osan b) tulos kilonewtoneina.",
+   "text": "Opiskelija ratkaisi tehtävän: \"Auto, jonka massa on $850\\,\\text{kg}$, ajaa vaakasuoran kaarteen läpi tasaisella nopeudella $18\\,\\text{m/s}$. Kaarteen säde on $75\\,\\text{m}$. Kuinka suuri kitkavoima tien on kohdistettava autoon?\"\n\nOpiskelijan ratkaisu: \"Autoon vaikuttavat kitka kohti kaarteen keskipistettä ja keskipakoisvoima ulospäin. Keskipakoisvoima on $m\\tfrac{v^2}{r} = 3672\\,\\text{N}$. Kokonaisvoiman pitää osoittaa kohti keskipistettä ja olla $m\\tfrac{v^2}{r}$, joten kitkan on oltava kokonaisvoima lisättynä keskipakoisvoimalla: $F_\\mu = 3672\\,\\text{N} + 3672\\,\\text{N} = 7344\\,\\text{N}$.\"\n\na) Selitä, mikä virhe opiskelijan ratkaisussa on.\n\nb) Laske oikea kitkavoima.\n\nVastauslaatikkoon tulee osan b) tulos kilonewtoneina.",
    "kind": [
     "error"
    ],
@@ -276,7 +276,7 @@
    "tolerance": 0.02,
    "fbd": "error",
    "mistakes": [
-    {"value": 7.344, "feedback": "Tämä on oppilaan tulos. Mitkä todelliset voimat autoon vaikuttavat vaakasuunnassa?"}
+    {"value": 7.344, "feedback": "Tämä on opiskelijan tulos. Mitkä todelliset voimat autoon vaikuttavat vaakasuunnassa?"}
    ]
   },
   {
@@ -324,7 +324,7 @@
    "unit": "m",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 5, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+    {"value": 5, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."}
    ]
   }
  ],
@@ -365,7 +365,7 @@
    "fbd": "equations",
    "mistakes": [
     {"value": 2610, "feedback": "Tarkista nopeuden yksikkö ennen sijoitusta."},
-    {"value": 9.061, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+    {"value": 9.061, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."}
    ]
   },
   {

@@ -172,7 +172,7 @@ Kysytään kantajien voimia $N_\text{A}$ ja $N_\text{B}$.
 **Järkevyys.** Voimien summa on $196{,}2\,\text{N} + 392{,}4\,\text{N} = 588{,}6\,\text{N}$ eli hirren paino. B on painopisteestä $1{,}00\,\text{m}$:n ja A $2{,}00\,\text{m}$:n päässä, joten B kantaa kaksi kertaa niin paljon kuin A, kuten painopisteen suhteen laskettu momenttiehto vaatii: $196{,}2\,\text{N} \cdot 2{,}00\,\text{m} = 392{,}4\,\text{N} \cdot 1{,}00\,\text{m}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että kaksi tukea kantaa aina kumpikin puolet painosta tai että kauempana oleva tuki kantaa enemmän, koska sen ”vipuvarsi” on pidempi. Momenttiehto painopisteen suhteen näyttää, että asia on päinvastoin: $N_1 r_1 = N_2 r_2$, joten painopistettä *lähempänä* oleva tuki kantaa enemmän. Puolet painosta kumpikin tuki kantaa vain, kun tuet ovat yhtä kaukana painopisteestä.
+Moni ajattelee, että kumpikin kahdesta tuesta kantaa aina puolet painosta tai että kauempana oleva tuki kantaa enemmän, koska sen ”vipuvarsi” on pidempi. Momenttiehto painopisteen suhteen näyttää, että asia on päinvastoin: $N_1 r_1 = N_2 r_2$, joten painopistettä *lähempänä* oleva tuki kantaa enemmän. Puolet painosta kumpikin tuki kantaa vain, kun tuet ovat yhtä kaukana painopisteestä.
 
 Toinen virhe on luulla, että kuormitettu lankku kaatuu heti, kun kuorma on tuen ohi. Lankku kaatuu vasta, kun lankun ja kuorman *yhteinen* painopiste on tuen ohi: siihen asti lankun oma paino tukien välissä kumoaa kuorman momentin.
 

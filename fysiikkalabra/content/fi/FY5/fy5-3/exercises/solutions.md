@@ -203,9 +203,9 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m}}{86\,160\,\tex
 **Järkevyys:** Geostationaarisen satelliitin kierrosaika $1436\,\text{min} = 23{,}9\,\text{h}$ on lähes vuorokausi, kuten pitääkin, kun satelliitti pysyy Maan pyörimisen mukana paikallaan taivaalla. Kehä on $$\begin{aligned} &2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$, ja $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$. Aineistossa kehä kasvaa kauempana, mutta kierrosaika kasvaa vielä enemmän: geostationaarisen radan kierrosaika on noin $15$-kertainen matalaan rataan verrattuna, kun taas kehä on vain noin $6$-kertainen.
 
 ## fy5-3-L2-07
-**Annettu:** renkaan halkaisija $d = 64\,\text{cm}$, pyörimistaajuus $f = 8{,}0\,\tfrac{1}{\text{s}}$; oppilaan tulos $32\,\text{m/s}$
-**Kysytty:** oppilaan virhe ja renkaan reunan oikea ratanopeus $v$ yksikössä $\text{m/s}$
-**Periaate:** Kaavassa $v = 2\pi r f$ tarvitaan radan säde $r$. Renkaan reunan rata on ympyrä, jonka säde on puolet halkaisijasta, $r = \tfrac{d}{2}$. Oppilas sijoitti kaavaan halkaisijan säteen paikalle.
+**Annettu:** renkaan halkaisija $d = 64\,\text{cm}$, pyörimistaajuus $f = 8{,}0\,\tfrac{1}{\text{s}}$; opiskelijan tulos $32\,\text{m/s}$
+**Kysytty:** opiskelijan virhe ja renkaan reunan oikea ratanopeus $v$ yksikössä $\text{m/s}$
+**Periaate:** Kaavassa $v = 2\pi r f$ tarvitaan radan säde $r$. Renkaan reunan rata on ympyrä, jonka säde on puolet halkaisijasta, $r = \tfrac{d}{2}$. Opiskelija sijoitti kaavaan halkaisijan säteen paikalle.
 **Kaava:** $$\begin{aligned} v &= \dfrac{2\pi r}{T} \\ T &= \dfrac{1}{f} \\ v &= 2\pi r f \\ r &= \dfrac{d}{2} \end{aligned}$$
 **Muunnokset:** $d = 64\,\text{cm} = 0{,}64\,\text{m}$, joten $r = \dfrac{0{,}64\,\text{m}}{2} = 0{,}32\,\text{m}$
 **Sijoitus:** Kaavaan $v = 2\pi r f$ sijoittamalla
@@ -215,8 +215,8 @@ v &= 2\pi \cdot 0{,}32\,\text{m} \cdot 8{,}0\,\tfrac{1}{\text{s}} \\
 &= 16{,}08\,\text{m/s}
 \end{aligned}
 ```
-**Vastaus:** a) Oppilas käytti halkaisijaa $0{,}64\,\text{m}$ säteenä, joten kehän pituus ja ratanopeus tulivat kaksinkertaisiksi. b) Oikea ratanopeus on $16\,\text{m/s}$, kaksi merkitsevää numeroa kuten halkaisijassa $64\,\text{cm}$ ja pyörimistaajuudessa $8{,}0\,\tfrac{1}{\text{s}}$.
-**Järkevyys:** Renkaan kehä on $\pi d = \pi \cdot 0{,}64\,\text{m} = 2{,}01\,\text{m}$, ja kierroksia on $8{,}0$ sekunnissa, joten reuna kulkee sekunnissa $8{,}0 \cdot 2{,}01\,\text{m} = 16{,}1\,\text{m}$. Se on noin $58\,\text{km/h}$ eli tavallisen autoilun vauhtia. Oppilaan tulos $32\,\text{m/s}$ olisi noin $116\,\text{km/h}$, mikä ei sovi tämän kokoiselle renkaalle ja pyörimistaajuudelle.
+**Vastaus:** a) Opiskelija käytti halkaisijaa $0{,}64\,\text{m}$ säteenä, joten kehän pituus ja ratanopeus tulivat kaksinkertaisiksi. b) Oikea ratanopeus on $16\,\text{m/s}$, kaksi merkitsevää numeroa kuten halkaisijassa $64\,\text{cm}$ ja pyörimistaajuudessa $8{,}0\,\tfrac{1}{\text{s}}$.
+**Järkevyys:** Renkaan kehä on $\pi d = \pi \cdot 0{,}64\,\text{m} = 2{,}01\,\text{m}$, ja kierroksia on $8{,}0$ sekunnissa, joten reuna kulkee sekunnissa $8{,}0 \cdot 2{,}01\,\text{m} = 16{,}1\,\text{m}$. Se on noin $58\,\text{km/h}$ eli tavallisen autoilun vauhtia. Opiskelijan tulos $32\,\text{m/s}$ olisi noin $116\,\text{km/h}$, mikä ei sovi tämän kokoiselle renkaalle ja pyörimistaajuudelle.
 
 ## fy5-3-L3-04
 **Annettu:** leveysasteet $\varphi_{\text{Kourou}} = 5{,}2\,{}^\circ$, $\varphi_{\text{Canaveral}} = 28{,}5\,{}^\circ$ ja $\varphi_{\text{Plesetsk}} = 62{,}7\,{}^\circ$; Maan säde $R = 6371\,\text{km}$, kierrosaika $T = 86\,164\,\text{s}$, matalan radan vauhti $7{,}7\,\text{km/s}$

@@ -392,7 +392,7 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "prompt": "Moukarinheittäjä pyörittää moukaria kahvasta ja päästää siitä irti. Ylhäältä katsottuna moukari kiertää ennen irrotusta lähes ympyrärataa. Mihin suuntaan moukari lähtee irrotushetkellä? Miksi heittäjän on ajoitettava irrotus oikein, jotta moukari lentää sektoriin?",
       "criteria": [
         "Sanon, että moukari lähtee irrotushetkellä radan tangentin suuntaan eli kohtisuoraan vaijeria vastaan. Se ei lähde suoraan ulospäin.",

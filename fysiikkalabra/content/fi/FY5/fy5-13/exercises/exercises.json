@@ -143,7 +143,7 @@
       "unit": "Hz",
       "tolerance": 0.04,
       "hints": [
-        "Arvot löytyvät MAFY-taulukon kohdasta *Aaltoliike*, taulukosta *Äänen nopeuksia eri väliaineissa*."
+        "Arvot löytyvät MAFY-taulukosta *Äänen nopeuksia eri väliaineissa* (kohta *Aaltoliike*)."
       ]
     }
   ],

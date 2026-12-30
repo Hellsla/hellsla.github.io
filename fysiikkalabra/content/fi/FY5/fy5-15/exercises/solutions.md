@@ -125,7 +125,7 @@ Kadun intensiteetti on siis noin $10\,000$-kertainen. Suhde $2$ syntyy, kun desi
 **Muunnokset:** Ei tarvita: etäisyys on metreinä, ja desibelit supistuvat.
 **Sijoitus:** $r_2 = 0{,}50\,\text{m} \cdot \sqrt{10^{\,(30\,\text{dB} - 0\,\text{dB})/(10\,\text{dB})}} = 0{,}50\,\text{m} \cdot \sqrt{1000} = 0{,}50\,\text{m} \cdot 31{,}6 = 15{,}8\,\text{m}$
 **Vastaus:** $16\,\text{m}$, kaksi merkitsevää numeroa kuten etäisyys $0{,}50\,\text{m}$.
-**Järkevyys:** Kun taso laskee $30\,\text{dB}$, intensiteetti pienenee tuhannesosaan, ja siihen tarvitaan $\sqrt{1000} \approx 32$-kertainen etäisyys. Todellisuudessa ininää ei kuule näin kaukaa, koska taustaäänet peittävät sen ja oma kuulokynnys voi olla korkeampi; tulos on ihanteellisen tilanteen yläraja.
+**Järkevyys:** Kun taso laskee $30\,\text{dB}$, intensiteetti pienenee tuhannesosaan, ja siihen tarvitaan $\sqrt{1000} \approx 32$-kertainen etäisyys. Todellisuudessa ininää ei kuule näin kaukaa, koska taustaäänet peittävät sen ja oma kuulokynnys voi olla korkeampi; tulos on ideaalisen tilanteen yläraja.
 
 ## fy5-15-L3-03
 **Kysytty:** onko negatiivinen intensiteettitaso mahdoton, mitä se tarkoittaa ja voiko tuulettimen kuulla

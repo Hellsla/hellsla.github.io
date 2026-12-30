@@ -212,10 +212,10 @@
       "prompt": "Kirjoita taulukoidesi perusteella: miten lähestyminen ja loittoneminen muuttavat kuultua taajuutta? Muuttuuko taajuus, kun lähde tulee lähemmäs tasaisella nopeudella? Miksi liikkuva lähde ja liikkuva kuulija eivät anna samalla nopeudella täsmälleen samaa taajuutta? Käytä sanoja aallonpituus ja aaltorintama.",
       "model": "Kun lähde ja kuulija lähestyvät toisiaan, kuultu taajuus on suurempi kuin $400\\,\\text{Hz}$, ja kun ne loittonevat, pienempi. Tasaisella nopeudella taajuus pysyy samana koko matkan, vaikka etäisyys muuttuu: nopeudella $34\\,\\text{m/s}$ kuulija A kuuli liikkuvasta lähteestä koko ajan $444\\,\\text{Hz}$. Liikkuvan lähteen edessä aaltorintamat ovat tiheämmässä, koska lähde kulkee edellisen rintaman perässä: aallonpituus lyheni $0{,}85\\,\\text{m}$:stä $0{,}765\\,\\text{m}$:iin. Kun kuulija liikkuu, aallonpituus pysyy $0{,}85\\,\\text{m}$:nä, mutta kuulija kohtaa rintamia useammin, ja hän kuuli $440\\,\\text{Hz}$. Ero kasvaa nopeuden mukana: nopeudella $102\\,\\text{m/s}$ taajuudet olivat $571\\,\\text{Hz}$ ja $520\\,\\text{Hz}$. Arvot ovat mallin laskemia, ja mallissa ilma on paikallaan.",
       "criteria": [
-        "Kerron, että lähestyminen nostaa ja loittoneminen laskee kuultua taajuutta, ja perustelen sen taulukon luvuilla.",
-        "Kerron, että tasaisella nopeudella taajuus ei riipu etäisyydestä.",
-        "Selitän liikkuvan lähteen vaikutuksen aallonpituudella: rintamat tihenevät lähteen edessä.",
-        "Selitän, että liikkuva kuulija ei muuta aallonpituutta vaan kohtaa rintamat useammin, ja vertaan taulukoiden lukuja."
+        "Kerroin, että lähestyminen nostaa ja loittoneminen laskee kuultua taajuutta, ja perustelin sen taulukon luvuilla.",
+        "Kerroin, että tasaisella nopeudella taajuus ei riipu etäisyydestä.",
+        "Selitin liikkuvan lähteen vaikutuksen aallonpituudella: rintamat tihenevät lähteen edessä.",
+        "Selitin, että liikkuva kuulija ei muuta aallonpituutta vaan kohtaa rintamat useammin, ja vertasin taulukoiden lukuja."
       ]
     },
     {
@@ -469,10 +469,10 @@
       "optional": true,
       "prompt": "Viulu ja huilu soittavat saman sävelen, jonka perustaajuus on $440\\,\\text{Hz}$, ja silti ne kuulostavat erilaisilta. Selitä, mikä äänissä on samaa ja mikä erilaista, ja miten ero näkyisi niiden FFT-kuvaajissa. Käytä käsitteitä perustaajuus, yläsävel ja harmoninen sarja.",
       "criteria": [
-        "Kerron, että äänenkorkeus on sama, koska perustaajuus on sama.",
-        "Kerron, että kummankin äänessä on yläsäveliä, joiden taajuudet muodostavat harmonisen sarjan $f_n = n f_1$.",
-        "Selitän, että sointiväri riippuu yläsävelten voimakkuuksista, joten soittimien spektrit ovat erilaisia.",
-        "Kuvaan FFT-kuvaajia: piikit samoilla taajuuksilla mutta eri korkuisina."
+        "Kerroin, että äänenkorkeus on sama, koska perustaajuus on sama.",
+        "Kerroin, että kummankin äänessä on yläsäveliä, joiden taajuudet muodostavat harmonisen sarjan $f_n = n f_1$.",
+        "Selitin, että sointiväri riippuu yläsävelten voimakkuuksista, joten soittimien spektrit ovat erilaisia.",
+        "Kuvasin FFT-kuvaajia: piikit samoilla taajuuksilla mutta eri korkuisina."
       ],
       "model": "Molempien äänten perustaajuus on $440\\,\\text{Hz}$, joten korva kuulee saman äänenkorkeuden. Kumpikin soitin värähtelee kuitenkin yhtä aikaa myös yläsävelillään, jotka ovat perustaajuuden monikertoja $880\\,\\text{Hz}$, $1320\\,\\text{Hz}$ ja niin edelleen ja muodostavat harmonisen sarjan $f_n = n f_1$. Sointiväri riippuu siitä, kuinka voimakkaita yläsävelet ovat perustaajuuteen verrattuna, ja se on soittimille erilainen. FFT-kuvaajissa kummallakin on piikit samoilla taajuuksilla, mutta piikkien korkeudet ovat erilaiset: viulun äänessä on voimakkaita yläsäveliä pitkälle, huilun äänessä perustaajuus hallitsee ja yläsävelet ovat heikompia."
     },

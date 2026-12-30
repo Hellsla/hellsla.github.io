@@ -179,9 +179,9 @@
       "model": "Kun taso nousee $3\\,\\text{dB}$, intensiteetti likimain kaksinkertaistuu ja aika puolittuu, joten intensiteetin ja ajan tulo eli korvaan tuleva energia pysyy samana. Siksi jo tasolla $94\\,\\text{dB}$ sama annos kertyy tunnissa. Luokassa taso pieneni $8\\,\\text{m}$:n matkalla vain $7\\,\\text{dB}$, kun kentällä se pieneni $18\\,\\text{dB}$. Kovat pinnat heijastavat ääntä, ja heijastunut ääni täyttää huoneen, joten kaukanakaan lähteestä ei ole hiljaista. Luvut ovat nyrkkisäännön laskemia arvoja ja keksittyä esimerkkiaineistoa, eivät todellisia mittauksia.",
       "criteria": [
         "Sanon, että $3\\,\\text{dB}$:n nousu kaksinkertaistaa intensiteetin ja puolittaa ajan.",
-        "Perustelen sen annoksella: intensiteetin ja ajan tulo pysyy samana.",
-        "Vertaan kentän ja luokan tason pienenemistä lukuina.",
-        "Selitän luokan pienen pudotuksen heijastuneella äänellä."
+        "Perustelin sen annoksella: intensiteetin ja ajan tulo pysyy samana.",
+        "Vertasin kentän ja luokan tason pienenemistä lukuina.",
+        "Selitin luokan pienen pudotuksen heijastuneella äänellä."
       ]
     },
     {
@@ -360,10 +360,10 @@
       "prompt": "Selitä, miten kaiutin muuttaa vahvistimen sähköisen signaalin ääneksi ja miten mikrofoni toimii päinvastoin. Kerro, mitkä energian muodot kummassakin esiintyvät ja mihin suurin osa kaiuttimen saamasta sähköenergiasta päätyy.",
       "model": "Kaiuttimessa vahvistimen vaihtovirta kulkee kelassa, joka on kestomagneetin navan ympärillä ja kiinni kartiossa. Magneetti vaikuttaa kelaan voimalla, jonka suunta vaihtuu virran mukana, joten kartio värähtelee virran taajuudella ja tiivistää ja harventaa ilmaa: syntyy ääni. Energia muuttuu sähköenergiasta liike-energiaksi ja ääneksi, mutta suurin osa, usein noin $99\\,\\%$, muuttuu kelan sisäenergiaksi. Mikrofonissa äänen paineenvaihtelut liikuttavat kalvoa, ja dynaamisessa mikrofonissa kalvoon kiinnitetty kela liikkuu magneetin navan ympärillä, jolloin kelaan syntyy ääntä seuraava vaihtojännite. Energia muuttuu äänestä liike-energiaksi ja sähköiseksi signaaliksi.",
       "criteria": [
-        "Kerron, että kaiuttimessa vaihtovirta kulkee magneetin navan ympärillä olevassa kelassa ja kelaan vaikuttaa suuntaa vaihtava voima.",
-        "Kerron, että kartio värähtelee virran taajuudella ja tiivistää ja harventaa ilmaa.",
-        "Kerron, että mikrofonissa ääni liikuttaa kalvoa ja liike muuttuu sähköiseksi signaaliksi.",
-        "Nimeän energian muuttumisen suunnat ja sanon, että suurin osa kaiuttimen sähköenergiasta muuttuu sisäenergiaksi."
+        "Kerroin, että kaiuttimessa vaihtovirta kulkee magneetin navan ympärillä olevassa kelassa ja kelaan vaikuttaa suuntaa vaihtava voima.",
+        "Kerroin, että kartio värähtelee virran taajuudella ja tiivistää ja harventaa ilmaa.",
+        "Kerroin, että mikrofonissa ääni liikuttaa kalvoa ja liike muuttuu sähköiseksi signaaliksi.",
+        "Nimesin energian muuttumisen suunnat ja sanoin, että suurin osa kaiuttimen sähköenergiasta muuttuu sisäenergiaksi."
       ]
     },
     {

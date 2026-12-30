@@ -390,10 +390,10 @@
       "prompt": "Tutki, mistä jousivärähtelijän jaksonaika riippuu. Valitse itse yksi suure, jota muutat, ja kirjoita ensin ennusteesi. Päätä, mitkä suureet pidät samoina ja mitkä kolme arvoa kokeilet. Kirjaa jaksonajat taulukkoon. Vastaako tulos ennustettasi, ja miten tarkistaisit tuloksen oikealla jousella?",
       "model": "Ennustan, että jäykempi jousi vetää kappaletta voimakkaammin, joten jaksonaika lyhenee. Pidän samoina massan ($0{,}50\\,\\text{kg}$) ja amplitudin ($0{,}10\\,\\text{m}$).\n\n| $k$ | $20\\,\\text{N/m}$ | $40\\,\\text{N/m}$ | $80\\,\\text{N/m}$ |\n|---|---|---|---|\n| $T$ | $0{,}993\\,\\text{s}$ | $0{,}702\\,\\text{s}$ | $0{,}497\\,\\text{s}$ |\n\nJaksonaika lyhenee, kun jousivakio kasvaa. Se ei kuitenkaan ole kääntäen verrannollinen jousivakioon: kun $k$ nelinkertaistuu, $T$ puolittuu ($0{,}993\\,\\text{s} : 0{,}497\\,\\text{s} \\approx 2{,}0$). Tulos sopii kaavaan $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$.\n\nLuvut ovat mallin arvoja, eivät mittauksia. Oikealla jousella mittaisin kymmenen jakson ajan ja jakaisin sen kymmenellä, jotta käynnistyksen ja pysäytyksen virhe jakautuu kymmenelle jaksolle. Toistaisin mittauksen kolmella jousella, joiden jousivakiot olen määrittänyt punnuksilla. Kitka ja jousen oma massa voivat muuttaa tulosta, koska malli ei ota niitä huomioon.",
       "criteria": [
-        "Vastaus sisältää ennusteen, yhden muutettavan suureen ja ne suureet, jotka pidetään samoina.",
-        "Vastauksessa on jaksonajat kolmella eri arvolla.",
-        "Vastaus vertaa tulosta ennusteeseen ja kertoo, miten jaksonaika riippuu valitusta suureesta.",
-        "Vastaus ehdottaa, miten tuloksen voisi tarkistaa oikealla jousella."
+        "Kirjoitin ennusteen ja kerroin, mitä yhtä suuretta muutin ja mitkä suureet pidin samoina.",
+        "Kirjoitin jaksonajat kolmella eri arvolla.",
+        "Vertasin tulosta ennusteeseen ja kerroin, miten jaksonaika riippuu valitsemastani suureesta.",
+        "Ehdotin, miten tuloksen voisi tarkistaa oikealla jousella."
       ]
     },
     {
@@ -664,9 +664,9 @@
       "prompt": "Jousen päässä oleva kappale värähtelee kitkattomasti. Selitä energian säilymisen avulla, missä kohdassa kappaleen nopeus on suurin, miksi amplitudin kaksinkertaistaminen kaksinkertaistaa suurimman nopeuden ja mitä tämä kertoo jaksonajasta.",
       "model": "Kitkattomassa värähtelyssä mekaaninen energia säilyy: $\\tfrac{1}{2}mv^2 + \\tfrac{1}{2}kx^2 = \\tfrac{1}{2}kA^2$. Jousen potentiaalienergia on nolla tasapainoasemassa $x = 0$, joten siellä kaikki energia on liike-energiaa ja nopeus on suurin. Ääriasennoissa nopeus on nolla. Suurimmasta nopeudesta saadaan $\\tfrac{1}{2}mv_\\text{max}^2 = \\tfrac{1}{2}kA^2$ eli $v_\\text{max} = A\\sqrt{\\tfrac{k}{m}}$, joten se on suoraan verrannollinen amplitudiin. Kaksinkertainen amplitudi nelinkertaistaa energian, ja koska liike-energia on verrannollinen nopeuden neliöön, nopeus kaksinkertaistuu. Siksi kaksinkertainen matka kuljetaan samassa jaksonajassa.",
       "criteria": [
-        "Nimeän tasapainoaseman kohdaksi, jossa nopeus on suurin, ja perustelen sen sillä, että jousen potentiaalienergia on siellä nolla.",
-        "Kirjoitan energian säilymisen yhtälön tai sanallisen vastineen.",
-        "Päättelen, että energia nelinkertaistuu mutta nopeus vain kaksinkertaistuu, koska liike-energia on verrannollinen nopeuden neliöön.",
+        "Nimesin tasapainoaseman kohdaksi, jossa nopeus on suurin, ja perustelin sen sillä, että jousen potentiaalienergia on siellä nolla.",
+        "Kirjoitin energian säilymisen yhtälön tai sanallisen vastineen.",
+        "Päättelin, että energia nelinkertaistuu mutta nopeus vain kaksinkertaistuu, koska liike-energia on verrannollinen nopeuden neliöön.",
         "Kytken tuloksen siihen, ettei jaksonaika riipu amplitudista."
       ]
     },

@@ -153,7 +153,7 @@
       "unit": "m",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon kohdasta *Aaltoliike*, taulukosta *Äänen nopeuksia eri väliaineissa*."
+        "Arvo löytyy MAFY-taulukosta *Äänen nopeuksia eri väliaineissa* (kohta *Aaltoliike*)."
       ],
       "mistakes": [
         {"value": 28.04, "feedback": "Tarkista, minkä matkan ääni kulkee mitatussa ajassa: vain menomatkan vai myös paluun?"}

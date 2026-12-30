@@ -232,7 +232,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/19",
@@ -791,7 +791,7 @@
   "paino": 3,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-3/7",
@@ -856,7 +856,7 @@
   "paino": 2,
   "k": 1,
   "myos": "inquiry.json tarkistus-1.choices[2].feedback: 'Kiihtyvyys tarkoittaa nopeuden muutosta, ja nopeus muuttuu myös silloin'",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-3/12",
@@ -975,7 +975,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/21",
@@ -1262,7 +1262,7 @@
   "paino": 2,
   "k": 8,
   "myos": "sama palaute: fy5-4-L1-02, L1-03, L1-05, L2-02, L2-04, L2-09, L3-03",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/14",
@@ -1496,7 +1496,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-5/4",
@@ -1576,7 +1576,7 @@
   "paino": 2,
   "k": 8,
   "myos": "sama palaute: fy5-5-L1-02, L1-05, L2-01, L2-04, L2-09, L3-03; L1-03:ssa 'Säteen korotus …'",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/10",
@@ -2058,7 +2058,7 @@
   "paino": 2,
   "k": 1,
   "myos": "lesson.md Tiivistelmä; kalvot.json slides[12]<painottomuus>.left[0].p",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-6/12",
@@ -2631,7 +2631,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/17",
@@ -2670,7 +2670,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/20",
@@ -2683,7 +2683,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/21",
@@ -2995,7 +2995,7 @@
   "paino": 2,
   "k": 4,
   "myos": "exercises.json L2-02, L2-04 ja L3-02 (sama palaute)",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/17",
@@ -3307,7 +3307,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/9",
@@ -3320,7 +3320,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/10",
@@ -3333,7 +3333,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/11",
@@ -4036,7 +4036,7 @@
   "paino": 2,
   "k": 2,
   "myos": "exercises.json L2-01.mistakes[0].feedback",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/21",
@@ -4101,7 +4101,7 @@
   "paino": 3,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/26",
@@ -4558,7 +4558,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/14",
@@ -4623,7 +4623,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/19",
@@ -4688,7 +4688,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/24",
@@ -4753,7 +4753,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-11/29",
@@ -4948,7 +4948,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/2",
@@ -5159,7 +5159,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/18",
@@ -5172,7 +5172,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/19",
@@ -7209,7 +7209,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-16/18",
@@ -7274,7 +7274,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/23",
@@ -7287,7 +7287,7 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-16/24",
@@ -7354,7 +7354,7 @@
   "paino": 3,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-16/29",
@@ -7523,7 +7523,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "fy5-16/42",
@@ -8179,7 +8179,7 @@
   "paino": 3,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "koe/9",
@@ -8495,7 +8495,7 @@
   "paino": 3,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "sovella/4",
@@ -8847,7 +8847,7 @@
   "paino": 3,
   "k": 1,
   "myos": "",
-  "tila": "B: odottaa"
+  "tila": "odottaa opettajan päätöstä (asia.md)"
  },
  {
   "id": "rutiinit/13",

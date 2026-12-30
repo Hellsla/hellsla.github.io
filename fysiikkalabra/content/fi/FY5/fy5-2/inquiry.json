@@ -369,7 +369,7 @@
     },
     {
      "text": "Kun hyllyn yläosan etureuna on siirtynyt pohjan etureunan ulkopuolelle.",
-     "feedback": "Yläreunan paikka ei ratkaise. Hyllyn yläosa voi olla pohjan ulkopuolella, mutta hylly pysyy pystyssä, kunnes painopisteen kautta kulkeva pystysuora ohittaa pohjan reunan."
+     "feedback": "Yläosan paikka ei ratkaise. Hyllyn yläosa voi olla pohjan ulkopuolella, mutta hylly pysyy pystyssä, kunnes painopisteen kautta kulkeva pystysuora ohittaa pohjan reunan."
     },
     {
      "text": "Heti kun hyllyä kallistetaan, jos sen painopiste on korkealla, koska korkea painopiste on epävakaa.",

@@ -206,7 +206,7 @@ $\begin{aligned} v_\text{v} &= \dfrac{1540\,\text{m/s} \cdot 2470\,\text{Hz}}{8\
 ## fy5-14-L3-05
 **Annettu:** kielen pituus $L = 0{,}650\,\text{m}$, spektrien piikit taajuuksilla $196\,\text{Hz}$, $392\,\text{Hz}$, $588\,\text{Hz}$, $784\,\text{Hz}$, $980\,\text{Hz}$ ja $1176\,\text{Hz}$ sekä niiden suhteelliset amplitudit taulukossa
 **Kysytty:** perustaajuus $f_1$, puuttuvat harmoniset, aallon nopeus kielessä $v$ ja sointivärin ero
-**Periaate:** Molemmista päistä kiinnitetyn kielen ominaistaajuudet ovat $f_n = n f_1$. Perustaajuudella kielessä on yksi kupu, joten $L = \tfrac{\lambda_1}{2}$ ja $v = \lambda_1 f_1$. Parillisilla harmonisilla on kielen keskellä solmu. Näpäytys solmussa ei saa niitä värähtelemään.
+**Periaate:** Molemmista päistä kiinnitetyn kielen ominaistaajuudet ovat $f_n = n f_1$. Perustaajuudella kielessä on yksi kupu, joten $L = \tfrac{\lambda_1}{2}$ ja $v = \lambda_1 f_1$. Parillisilla harmonisilla on kielen keskellä solmu. Kun kieltä näpätään solmukohdasta, ne eivät ala värähdellä.
 **Aineiston käsittely:** Alin piikki on $196\,\text{Hz}$. Muut piikit ovat sen monikertoja: $\dfrac{392}{196} = 2$, $\dfrac{588}{196} = 3$, $\dfrac{784}{196} = 4$, $\dfrac{980}{196} = 5$ ja $\dfrac{1176}{196} = 6$. Keskeltä näpätyssä spektrissä parillisten harmonisten ($n = 2$, $4$, $6$) amplitudit ovat enintään $0{,}02$.
 **Kaava:** $$\begin{aligned} L &= \dfrac{\lambda_1}{2} \\ \lambda_1 &= 2L \\ v &= \lambda_1 f_1 \\ v &= 2 L f_1 \end{aligned}$$
 **Muunnokset:** Ei tarvita. Pituus on metreinä ja taajuus hertseinä.
