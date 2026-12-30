@@ -838,6 +838,14 @@ def presenter(pg, where):
     check(f"{where}: a blocked window gets a short line and no note", pg.locator(".kv-hint").is_visible() and not pg.evaluate(NOTE_ON_SCREEN))
 
 
+def moved(pg, before):
+    """Has the deck moved? Waits up to 5 s: on a loaded machine a key takes longer than a fixed 300 ms (#2256)."""
+    for _ in range(50):
+        if pg.evaluate("location.hash") != before: return True
+        pg.wait_for_timeout(100)
+    return False
+
+
 def keys(pg, lid, k):
     """Whatever the simulation has (a button, a select, a slider, or only its picture), it does not keep the next key."""
     pg.evaluate(f"kalvot.show({k})")
@@ -846,14 +854,14 @@ def keys(pg, lid, k):
     ctl = fr.locator("#sim-root .controls :is(button, input[type=checkbox], input[type=range], select)")
     before = pg.evaluate("location.hash")
     (ctl.first if ctl.count() else fr.locator("#sim-root :is(canvas, svg)").first).click(); pg.wait_for_timeout(200)
-    pg.keyboard.press("PageDown"); pg.wait_for_timeout(300)
-    check(f"{lid}: after a click in the simulation Page Down moves the deck", pg.evaluate("location.hash") != before, before)
+    pg.keyboard.press("PageDown")
+    check(f"{lid}: after a click in the simulation Page Down moves the deck", moved(pg, before), before)
     field = fr.locator("#sim-root .controls :is(input[type=range], select)")
     if field.count():
         pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)
         field.first.focus(); before = pg.evaluate("location.hash")
-        pg.keyboard.press("PageDown"); pg.wait_for_timeout(300)
-        check(f"{lid}: Page Down from a focused control moves the deck", pg.evaluate("location.hash") != before, before)
+        pg.keyboard.press("PageDown")
+        check(f"{lid}: Page Down from a focused control moves the deck", moved(pg, before), before)
 
 
 def extras(b, tmp, url, shots):
