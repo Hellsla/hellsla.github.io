@@ -80,7 +80,7 @@
       if (ctx.busy()) return; close();
       const mine = session;
       try {
-        const scope = getScope(), data = X.collect(scope);
+        const scope = getScope(), data = X.collect(scope, true);
         if (!data) { say(S('siirto_empty'), 'no'); return; }
         await load('qrcode.js');
         const fr = await frames({ schema: X.SCHEMA, created: new Date().toISOString(), scope: scope ? [...scope] : 'all', data });

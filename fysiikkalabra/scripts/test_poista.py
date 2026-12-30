@@ -38,6 +38,7 @@ def classed(area, key):
 
 # Expressions that are not a literal or a constant of the same file: what they can hold. A new one must be added here.
 DYNAMIC = {
+    ("templates/ohjaus.js", "k"): ["ruukkilabra:harjoittelu", "ruukkilabra:itsearvio:fy4-1"],   # read(k): both calls
     ("templates/inquiry.js", "key(id)"): ["fl:fy1-1.html:q1"],
     ("templates/inquiry.js", "skey"): ["ruukkilabra:fy1-1:koe1"],
     ("templates/inquiry.js", "saKey(ch)"): ["ruukkilabra:itsearvio:fy1-1"],
