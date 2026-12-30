@@ -126,7 +126,7 @@ def mixed_steps():
 
 
 def replace():
-    f = Fig("kal64-repl", 520, "Ylhäällä paristo ja kaksi vastusta sarjassa, alhaalla sama paristo ja yksi vastus R, josta paristo antaa saman virran.", size=34)
+    f = Fig("kal64-repl", 520, "Ylhäällä paristo ja kaksi vastusta sarjassa, alhaalla sama paristo ja yksi vastus R, jolla pariston virta pysyy samana.", size=34)
     _series(f, 80, 220, L=110, R=510)
     P.current(f, 340, 240, 290, 240, "I", 315, 266)
     mid, T, B, L, R = 420, 350, 490, 110, 510

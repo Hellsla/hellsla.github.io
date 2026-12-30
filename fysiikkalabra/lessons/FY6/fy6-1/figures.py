@@ -175,7 +175,7 @@ def symbolit():
     """Ydinajatus, Kytkentäkaavio: the IEC symbols of the chapter, each with its name."""
     f = Fig("fy61-symbolit", 390, "Kytkentäkaavion piirrosmerkit kahdessa sarakkeessa. Vasemmalla ylhäältä alas: paristo, jossa pitkä ohut "
             "viiva on plusnapa ja lyhyt paksu viiva miinusnapa; lamppu, ympyrä jonka sisällä on risti; vastus, suorakulmio; "
-            "ampeerimittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja volttimittari, ympyrä "
+            "virtamittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja jännitemittari, ympyrä "
             "jonka sisällä on V.")
     f.line(306, 22, 306, 378, RULE, 1.5, "6 6")
     rows = [62, 140, 218, 296, 356]
@@ -186,13 +186,13 @@ def symbolit():
     f.tex(120, y, r"\text{paristo}", "start")
     y = rows[1]; wire(f, [(c1 - 44, y), (c1 + 44, y)]); lamp(f, c1, y); f.tex(120, y, r"\text{lamppu}", "start")
     y = rows[2]; wire(f, [(c1 - 44, y), (c1 + 44, y)]); resistor(f, c1, y); f.tex(120, y, r"\text{vastus}", "start")
-    y = rows[3]; wire(f, [(c1 - 44, y), (c1 + 44, y)]); meter(f, c1, y, r"\text{A}"); f.tex(120, y, r"\text{ampeerimittari}", "start")
+    y = rows[3]; wire(f, [(c1 - 44, y), (c1 + 44, y)]); meter(f, c1, y, r"\text{A}"); f.tex(120, y, r"\text{virtamittari}", "start")
     # column 2
     y = rows[0]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y); f.tex(416, y, r"\text{avoin kytkin}", "start")
     y = rows[1]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y, closed=True); f.tex(416, y, r"\text{suljettu kytkin}", "start")
     y = rows[2]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); f.tex(416, y, r"\text{johdin}", "start")
     y = rows[3]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); wire(f, [(c2, y), (c2, y + 22)]); node(f, c2, y); f.tex(416, y, r"\text{liitoskohta}", "start")
-    y = rows[4]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); meter(f, c2, y, r"\text{V}"); f.tex(416, y, r"\text{volttimittari}", "start")
+    y = rows[4]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); meter(f, c2, y, r"\text{V}"); f.tex(416, y, r"\text{jännitemittari}", "start")
     return f.svg()
 
 
@@ -288,7 +288,7 @@ def virta_kuvaaja():
 def kaavio_malli():
     """Exercise L3-03 model: two cells in series, a switch, a lamp and an ammeter in one loop; current from + round to −."""
     f = Fig("fy61-malli", 320, "Mallikaavio. Suorakulmion muotoinen silmukka. Vasemmassa reunassa kaksi paristokennoa peräkkäin pystyssä, "
-            "plusnavat ylöspäin. Yläreunassa kytkin ja lamppu, oikeassa reunassa ampeerimittari, ympyrä jossa on A. Violetti nuoli "
+            "plusnavat ylöspäin. Yläreunassa kytkin ja lamppu, oikeassa reunassa virtamittari, ympyrä jossa on A. Violetti nuoli "
             "yläreunan yläpuolella osoittaa oikealle ja on merkitty I.")
     L, R, T, B = 110, 480, 80, 270
     wire(f, [(L, T), (R, T), (R, B), (L, B), (L, T)])
