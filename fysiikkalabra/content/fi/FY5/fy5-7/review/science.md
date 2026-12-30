@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: cdd5230d528022fe
+CONTENT-HASH: 815d76acb3ea2b62
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:470 — "Sanon, …" is still in the present tense while the other criteria are in the past — "Sanoin, …"
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json: doubled amplitude and period, time cursor against the simulation's code, period from successive upward crossings, wrong option with 2A and T/2, T = 1.8 s crossings, positive direction.
+- Batch delta review: inquiry.json:63, with A = 12 cm the curve's extremes are twice as far as the points' (6.0 cm); criteria 471-472, T = 0.800 s.

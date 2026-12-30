@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: db8f20b971743059
+CONTENT-HASH: e547d4e8b3bfb5fb
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: db8f20b971743059
 - none
 
 ## Checked
-- Batch delta review: centre-of-mass and torque-condition wording, painter and chair tasks against their solutions, 'Jos pidit riviä virheellisenä' feedback.
+- Batch delta review: Judged the 3 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

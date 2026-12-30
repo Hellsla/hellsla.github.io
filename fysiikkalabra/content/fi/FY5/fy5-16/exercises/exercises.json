@@ -88,7 +88,7 @@
     {
       "id": "fy5-16-L1-07",
       "level": 1,
-      "text": "Asuinrakennuksen ulkoseinän vieressä liikenteen melutaso on $68\\,\\text{dB}$. Sisällä, ikkunat kiinni, taso on $41\\,\\text{dB}$. Kuinka monta desibeliä seinä ja ikkunat yhdessä vaimentavat melua?",
+      "text": "Asuinrakennuksen ulkoseinän vieressä liikenteen melutaso on $68\\,\\text{dB}$. Sisällä taso on $41\\,\\text{dB}$, kun ikkunat ovat kiinni. Kuinka monta desibeliä seinä ja ikkunat yhdessä vaimentavat melua?",
       "answer": 27,
       "unit": "dB",
       "tolerance": 0.02

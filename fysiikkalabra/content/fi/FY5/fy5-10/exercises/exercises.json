@@ -147,7 +147,7 @@
       "id": "fy5-10-L2-01",
       "level": 2,
       "core": true,
-      "text": "Kuvaajassa on kireän narun yhden kohdan poikkeama ajan funktiona, kun narun päätä heilutetaan tasaisesti. Narun valokuvasta on mitattu, että peräkkäisten harjojen väli on $1{,}0\\,\\text{m}$. Lue tarvittava arvo kuvaajasta. Kuinka suuri on aallon nopeus?",
+      "text": "Kuvaaja esittää kireän narun yhden kohdan poikkeamaa ajan funktiona, kun narun päätä heilutetaan tasaisesti. Narun valokuvasta on mitattu, että peräkkäisten harjojen väli on $1{,}0\\,\\text{m}$. Lue tarvittava arvo kuvaajasta. Kuinka suuri on aallon nopeus?",
       "figure": "fy5-10/yt-kuvaaja",
       "answer": 2.5,
       "unit": "m/s",

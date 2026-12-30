@@ -5166,6 +5166,237 @@
   "uusi": "the measured $l$ is shorter than it by the radius of the ball."
  },
  {
+  "id": "fy5-5/32",
+  "tiedosto": "content/fi/FY5/fy5-5/exercises/solutions.md",
+  "kohta": "fy5-5-L2-10",
+  "vanha": "Kerroin $1{,}6$ on alle noin $3$ (raja $\\sqrt{10} \\approx 3{,}2$; luku",
+  "uusi": "Kerroin $1{,}6$ on pienempi kuin raja, joka on noin $3$ ($\\sqrt{10} \\approx 3{,}2$; luku"
+ },
+ {
+  "id": "fy5-6/38",
+  "tiedosto": "content/fi/FY5/fy5-6/exercises/solutions.md",
+  "kohta": "fy5-6-L1-12",
+  "vanha": "Kerroin $1{,}98$ on alle noin $3$ (raja $\\sqrt{10} \\approx 3{,}2$; luku",
+  "uusi": "Kerroin $1{,}98$ on pienempi kuin raja, joka on noin $3$ ($\\sqrt{10} \\approx 3{,}2$; luku"
+ },
+ {
+  "id": "fy5-8/17",
+  "tiedosto": "content/fi/FY5/fy5-8/exercises/exercises.json",
+  "kohta": "fy5-8-L1-04.text",
+  "vanha": "Kuvaajassa on jousta venyttävä voima $F_\\\\text{v}$ jousen venymän $x$ funktiona.",
+  "uusi": "Kuvaaja esittää jousta venyttävää voimaa $F_\\\\text{v}$ jousen venymän $x$ funktiona."
+ },
+ {
+  "id": "fy5-9/16",
+  "tiedosto": "content/fi/FY5/fy5-9/inquiry.json",
+  "kohta": "tarkistus-3.criteria[1]",
+  "vanha": "Kirjoitin energian säilymisen yhtälön tai sanallisen vastineen.",
+  "uusi": "Kirjoitin energian säilymisen yhtälönä tai sanoin."
+ },
+ {
+  "id": "fy5-9/41",
+  "tiedosto": "content/fi/FY5/fy5-9/exercises/solutions.md",
+  "kohta": "fy5-9-L2-07",
+  "vanha": "Oppitunnin taulukon mukaan",
+  "uusi": "Luvun taulukon mukaan"
+ },
+ {
+  "id": "fy5-10/6",
+  "tiedosto": "content/fi/FY5/fy5-10/inquiry.json",
+  "kohta": "koe-1.intro",
+  "vanha": "anna aallon edetä ainakin kolme sekuntia, niin että se on ohittanut kohdan $P$ ja kulkenut kuvan oikeaan reunaan.",
+  "uusi": "anna aallon edetä ainakin kolme sekuntia, kunnes se on ohittanut kohdan $P$ ja saavuttanut kuvan oikean reunan."
+ },
+ {
+  "id": "fy5-10/18",
+  "tiedosto": "content/fi/FY5/fy5-10/lesson.md",
+  "kohta": "Aalto on etenevä häiriö",
+  "vanha": "vaikka kohta liikahtaa myöhemmin.",
+  "uusi": "vaikka se lähtee liikkeelle myöhemmin."
+ },
+ {
+  "id": "fy5-10/24",
+  "tiedosto": "content/fi/FY5/fy5-10/exercises/exercises.json",
+  "kohta": "fy5-10-L2-01.text",
+  "vanha": "Kuvaajassa on kireän narun yhden kohdan poikkeama ajan funktiona",
+  "uusi": "Kuvaaja esittää kireän narun yhden kohdan poikkeamaa ajan funktiona"
+ },
+ {
+  "id": "fy5-10/45",
+  "tiedosto": "content/fi/FY5/fy5-10/kalvot.json",
+  "kohta": "ennuste.left[0].p",
+  "vanha": "Kättä heilutetaan tasaisesti ylös ja alas.",
+  "uusi": "Narun päätä heilutetaan tasaisesti ylös ja alas."
+ },
+ {
+  "id": "fy5-12/12",
+  "tiedosto": "content/fi/FY5/fy5-12/lesson.md",
+  "kohta": "Yleinen virhekäsitys",
+  "vanha": "kulkenut \"pidemmän matkan\".",
+  "uusi": "kulkenut ”pidemmän matkan”."
+ },
+ {
+  "id": "fy5-14/10",
+  "tiedosto": "content/fi/FY5/fy5-14/inquiry.json",
+  "kohta": "tarkistus-2.prompt",
+  "vanha": "Kaiutin lähettää lyhyen naksahduksen, ja mittausohjelman tallentamista signaaleista luetaan, että naksahdus saapuu",
+  "uusi": "Kaiutin lähettää lyhyen naksahduksen. Mittausohjelman tallentamista signaaleista nähdään, että naksahdus saapuu"
+ },
+ {
+  "id": "fy5-14/39",
+  "tiedosto": "content/fi/FY5/fy5-14/exercises/solutions.md",
+  "kohta": "fy5-14-L1-11",
+  "vanha": "riittää, että taajuus ja nopeus ovat oikeaa kymmenpotenssia.",
+  "uusi": "riittää, että taajuuden ja nopeuden kymmenpotenssit ovat oikein."
+ },
+ {
+  "id": "fy5-15/49",
+  "tiedosto": "content/fi/FY5/fy5-15/exercises/solutions.md",
+  "kohta": "fy5-15-L2-10",
+  "vanha": "riittää, että teho ja ala ovat oikeaa kymmenpotenssia.",
+  "uusi": "riittää, että tehon ja alan kymmenpotenssit ovat oikein."
+ },
+ {
+  "id": "fy5-15/50",
+  "tiedosto": "content/fi/FY5/fy5-15/kalvot.json",
+  "kohta": "loppu.left[2].p",
+  "vanha": "tiivistää välin noin lukemiin",
+  "uusi": "tiivistää välin suunnilleen lukemiin"
+ },
+ {
+  "id": "fy5-16/19",
+  "tiedosto": "content/fi/FY5/fy5-16/exercises/exercises.json",
+  "kohta": "fy5-16-L1-07.text",
+  "vanha": "Sisällä, ikkunat kiinni, taso on $41\\\\,\\\\text{dB}$.",
+  "uusi": "Sisällä taso on $41\\\\,\\\\text{dB}$, kun ikkunat ovat kiinni."
+ },
+ {
+  "id": "koe/9",
+  "tiedosto": "content/fi/FY5/koe/tasks.json",
+  "kohta": "fy5-k6.e.text",
+  "vanha": "miksi pylväs ei antanut kaikua.",
+  "uusi": "miksi pylväästä ei kuulunut kaikua."
+ },
+ {
+  "id": "koe/12",
+  "tiedosto": "content/fi/FY5/koe/tasks.json",
+  "kohta": "fy5-k7.b.text",
+  "vanha": "Kuinka pitkässä ajassa järjestyksenvalvojalle kertyisi lavan edessä ilman kuulonsuojaimia vertailuannos?",
+  "uusi": "Kuinka pitkässä ajassa vertailuannos kertyisi järjestyksenvalvojalle lavan edessä ilman kuulonsuojaimia?"
+ },
+ {
+  "id": "sovella/13",
+  "tiedosto": "content/fi/FY5/sovella/solutions.md",
+  "kohta": "fy5-s1 d",
+  "vanha": "vain sen verran, että vaijeri voi kääntää sitä.",
+  "uusi": "vain sen verran, että vaijeri voi kääntää sen liikesuuntaa."
+ },
+ {
+  "id": "rutiinit/9",
+  "tiedosto": "content/fi/FY5/rutiinit/fy5-r-jarjistys.json",
+  "kohta": "variantit.asema.ratkaisu[1]",
+  "vanha": "ja hitaampi S-aalto myöhästyy.",
+  "uusi": "ja hitaampi S-aalto saapuu myöhemmin."
+ },
+ {
+  "id": "sama/r3-1",
+  "tiedosto": "content/fi/FY5/fy5-14/exercises/solutions.md",
+  "kohta": "sama virke",
+  "vanha": "on alle noin $3$ (raja on $\\sqrt{10} \\approx 3{,}2$, luku",
+  "uusi": "on pienempi kuin raja, joka on noin $3$ ($\\sqrt{10} \\approx 3{,}2$; luku"
+ },
+ {
+  "id": "sama/r3-2",
+  "tiedosto": "content/fi/FY5/fy5-9/exercises/solutions.md",
+  "kohta": "sama virke",
+  "vanha": "oppitunnin taulukossa",
+  "uusi": "luvun taulukossa"
+ },
+ {
+  "id": "sama/r3-3",
+  "tiedosto": "content/fi/FY5/koe/solutions.md",
+  "kohta": "sama virke",
+  "vanha": "miksi kapea pylväs ei antanut kaikua",
+  "uusi": "miksi kapeasta pylväästä ei kuulunut kaikua"
+ },
+ {
+  "id": "katselmointi/r2-1",
+  "tiedosto": "content/fi/FY5/fy5-1/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 2",
+  "vanha": "Kuvaajassa saman mutterin onnistuneet ja epäonnistuneet yritykset erottaa sama momentin raja-arvo, koska",
+  "uusi": "Kuvaajassa yksi momentin raja-arvo erottaa mutterin onnistuneet ja epäonnistuneet yritykset, koska"
+ },
+ {
+  "id": "katselmointi/r2-2",
+  "tiedosto": "content/fi/FY5/fy5-9/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 2",
+  "vanha": "kerroin, mitä yhtä suuretta muutin ja",
+  "uusi": "kerroin, minkä yhden suureen arvoa muutin ja"
+ },
+ {
+  "id": "katselmointi/r2-3",
+  "tiedosto": "content/fi/FY5/fy5-6/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 2",
+  "vanha": "Kirjoitin omista lukemistani ympyräradan nopeuden, noin",
+  "uusi": "Kirjoitin omien lukemieni perusteella ympyräradan nopeuden, noin"
+ },
+ {
+  "id": "sama/r3-4",
+  "tiedosto": "content/fi/FY5/fy5-9/exercises/exercises.json",
+  "kohta": "sama virke",
+  "vanha": "Yksi neliö näyttää jääneen pois",
+  "uusi": "Amplitudin korotus toiseen potenssiin näyttää jääneen pois"
+ },
+ {
+  "id": "kriteeri/r3-1",
+  "tiedosto": "content/fi/FY5/fy5-13/inquiry.json",
+  "kohta": "criteria",
+  "vanha": "Sanon, että kielen kiinnitetyt päät ovat solmuja ja perustaajuudella kielen pituus on puoli aallonpituutta.",
+  "uusi": "Sanoin, että kielen kiinnitetyt päät ovat solmuja ja perustaajuudella kielen pituus on puoli aallonpituutta."
+ },
+ {
+  "id": "kriteeri/r3-2",
+  "tiedosto": "content/fi/FY5/fy5-15/inquiry.json",
+  "kohta": "criteria",
+  "vanha": "Sanon, että sama teho jakautuu pallopinnalle $4\\\\pi r^2$, jonka pinta-ala nelinkertaistuu, kun etäisyys kaksinkertaistuu.",
+  "uusi": "Sanoin, että sama teho jakautuu pallopinnalle $4\\\\pi r^2$, jonka pinta-ala nelinkertaistuu, kun etäisyys kaksinkertaistuu."
+ },
+ {
+  "id": "kriteeri/r3-3",
+  "tiedosto": "content/fi/FY5/fy5-16/inquiry.json",
+  "kohta": "criteria",
+  "vanha": "Sanon, että $3\\\\,\\\\text{dB}$:n nousu kaksinkertaistaa intensiteetin ja puolittaa ajan.",
+  "uusi": "Sanoin, että $3\\\\,\\\\text{dB}$:n nousu kaksinkertaistaa intensiteetin ja puolittaa ajan."
+ },
+ {
+  "id": "kriteeri/r3-4",
+  "tiedosto": "content/fi/FY5/fy5-17/inquiry.json",
+  "kohta": "criteria",
+  "vanha": "Kytken valinnat kohteiden syvyyteen: jänne on pinnan lähellä, sydän syvällä.",
+  "uusi": "Kytkin valinnat kohteiden syvyyteen: jänne on pinnan lähellä, sydän syvällä."
+ },
+ {
+  "id": "kriteeri/r3-5",
+  "tiedosto": "content/fi/FY5/fy5-3/inquiry.json",
+  "kohta": "criteria",
+  "vanha": "Sanon, että moukari lähtee irrotushetkellä radan tangentin suuntaan eli kohtisuoraan vaijeria vastaan, ei suoraan ulospäin.",
+  "uusi": "Sanoin, että moukari lähtee irrotushetkellä radan tangentin suuntaan eli kohtisuoraan vaijeria vastaan, ei suoraan ulospäin."
+ },
+ {
+  "id": "kriteeri/r3-6",
+  "tiedosto": "content/fi/FY5/fy5-7/inquiry.json",
+  "kohta": "criteria",
+  "vanha": "Sanon, että $A = 0{,}052\\\\,\\\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\\\,\\\\text{m}$ tasapainoaseman etäisyys tunnistimesta.",
+  "uusi": "Sanoin, että $A = 0{,}052\\\\,\\\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\\\,\\\\text{m}$ tasapainoaseman etäisyys tunnistimesta."
+ },
+ {
+  "id": "kriteeri/r3-7",
+  "tiedosto": "content/fi/FY5/fy5-9/inquiry.json",
+  "kohta": "criteria",
+  "vanha": "Kytken tuloksen siihen, ettei jaksonaika riipu amplitudista.",
+  "uusi": "Kytkin tuloksen siihen, ettei jaksonaika riipu amplitudista."
+ },
+ {
   "id": "fy5-1/18",
   "tiedosto": "content/fi/FY5/fy5-1/exercises/exercises.json",
   "kohta": "fy5-1-L3-01.mistakes[0].feedback",

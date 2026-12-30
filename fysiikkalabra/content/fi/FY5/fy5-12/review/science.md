@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f24eef5cd3648e82
+CONTENT-HASH: acb3b2b302d28288
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f24eef5cd3648e82
 - none
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md, exit-ticket.json and kalvot.json: path difference as the difference of the distances travelled, half-wavelength condition, n = 0 lines, readings named in both experiments match their measured keys, node-line question with one correct option.
+- Batch delta review: inquiry.json:111 control name; criteria 426-429 in the past tense, conditions nλ and (n+½)λ unchanged.

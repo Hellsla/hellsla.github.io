@@ -383,7 +383,7 @@ Lisäksi laki tässä muodossa olettaa, että planeetan massa on mitätön Aurin
 
 $$\begin{aligned} F &= mg \\ &= 7{,}346 \cdot 10^{22}\,\text{kg} \cdot 2{,}696 \cdot 10^{-3}\,\text{m/s}^2 \\ &= 1{,}98 \cdot 10^{20}\,\text{N} \end{aligned}$$
 
-Kerroin $1{,}98$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{20}\,\text{N}$.
+Kerroin $1{,}98$ on pienempi kuin raja, joka on noin $3$ ($\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{20}\,\text{N}$.
 
 **Vastaus:** $10^{20}\,\text{N}$.
 

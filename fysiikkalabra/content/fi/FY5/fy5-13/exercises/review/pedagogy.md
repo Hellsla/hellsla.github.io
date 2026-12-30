@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 57bc45ed99c71aee
+CONTENT-HASH: c2d782fd89ed75c4
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 57bc45ed99c71aee
 - none
 
 ## Checked
-- Batch delta review: pipe harmonics feedback, resonance captions, string and pipe solutions including the extrapolation sense check.
+- Batch delta review: Judged exercises.json L146 table source: MAFY-taulukko, table name and section remain findable.

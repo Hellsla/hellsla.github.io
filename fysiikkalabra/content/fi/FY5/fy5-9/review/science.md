@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a09e7a724efbc177
+CONTENT-HASH: 6fbd1ee9555fad5d
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:670 — "Kytken …" is still in the present tense while the other criteria are in the past — "Kytkin …"
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json: period independent of amplitude and of pendulum mass, T marker against the simulation's code, small-angle error (0.19 % at 10°), timing uncertainty 0.2 s against 0.02 s with one correct option, weighing without weight, clock energy.
+- Batch delta review: criteria 393-396 and 667-669 in the past tense; controlled variables still asked for, energy ×4 with speed ×2 correct; "opiskelija" for "oppilas" (1 segments): the same person throughout the set, errors attributed as before, no number changed.

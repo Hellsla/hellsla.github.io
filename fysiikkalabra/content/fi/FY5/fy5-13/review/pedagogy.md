@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6b2a34f794f9151e
+CONTENT-HASH: 0c5832128864f1be
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:98 — "joka on kaksinkertainen kuten kielellä" leaves unsaid what is doubled — "$200\,\text{Hz}$ eli kaksinkertainen perustaajuus, kuten kielellä."
+- none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-13: the resonance feedback and instructions, node and antinode question, the tube solution's reasonableness check and the changed figure description.
+- Batch delta review: Judged inquiry.json L98 choice text ("eli kaksinkertainen perustaajuus") and the past-tense criteria L459-461.

@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1f62679d49eff8d0
+CONTENT-HASH: f585ab8331f65df8
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: suuruusluokan rajan $\sqrt{10}$ selitys on selkeä ja viittaa luvun nimeen; ei kuvakaappauksia.
+- Batch delta review: Judged solutions.md L128 "ideaalisen tilanteen yläraja": same meaning.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f85c0d25a394f208
+CONTENT-HASH: f2e85392ae500e42
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f85c0d25a394f208
 - none
 
 ## Checked
-- Batch delta review: all changed segments and the hero-figure description. No condition was lost: 'ei kuulonsuojaimia', 8 h and 85 dB all remain. Recomputed 2.0 h at 91 dB, 4.0 h at 88 dB, 76 min at 8 dB over; festival task 92 dB, 1.6 h, 189 % and 47 % at 16 m.
+- Batch delta review: exercises.json:146, two machines give 88 dB, so 4 h and not 8 h; line 189, same instants after the clap agree with the table; recomputed T = 1.51 s and 0.599 s, reduction 60.3 %.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5e533db2f6e5f156
+CONTENT-HASH: d39f29c5af3601a6
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 5e533db2f6e5f156
 - none
 
 ## Checked
-- Batch delta review: all 11 changed segments (door-handle item and its option, solutions). Arm, line of action and sign convention unchanged; the 0.030 m from wrench edge to axis is still excluded from the arm. Recomputed 150/4 = 37.5, 85/3 = 28, 78.75 · 0.90 = 70.9 Nm.
+- Batch delta review: exercises.json:314, lever arm defined as the perpendicular distance from the axis to the line of action; "opiskelija" for "oppilas" (8 segments): the same person throughout the set, errors attributed as before, no number changed.

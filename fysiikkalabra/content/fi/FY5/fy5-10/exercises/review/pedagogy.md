@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 86067cc16699bfa0
+CONTENT-HASH: 659c552c3b7f66ea
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:338 — "aallonpituus on suuri, ja matalan äänen aallonpituus on suuri" repeats itself — "..., joten matalan äänen aallonpituus on suuri".
+- none
 
 ## Checked
-- Batch delta review: wave speed, wavelength and string tasks, rope question, solutions' ratio wording.
+- Batch delta review: Judged L45 and L156 feedback (which number is divided by which: does not state the answer), L141 table source, L180 guiding question, L338 wavelength feedback.

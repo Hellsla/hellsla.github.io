@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d2e01bda3a4b2bc0
+CONTENT-HASH: 75c36ec8cdf05bb3
 
 ## Blocking
-none
+- none
 
 ## Polish
-none
+- none
 
 ## Checked
-- Delta only.
-- The √10 rounding rule is consistent in the L1-12 feedback and solution, and the solution names its chapter.
-- L2-08 now asks for a difference in m/s; the question is unambiguous.
-- "ratanopeudella" uses the glossary term.
-- The satellite, Kourou and CD figure and rounding sentences are followable.
-- Changed figure descriptions are split into short sentences with the same information.
+- Batch delta review: Judged solutions.md L300 "$\pm 4\,\%$:n tarkkuudella": correct inflection, same instruction. Also the 10 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

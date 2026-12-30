@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 022e80cbd6aabea8
+CONTENT-HASH: 4f89a3d82b943e81
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 022e80cbd6aabea8
 - none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-14: the Doppler scenario, the required-rows instructions, the microphone task, beat prompts and solutions, and the lesson and slide sentences.
+- Batch delta review: Judged the past-tense criteria L215-218 and L472-475, and the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

@@ -581,7 +581,7 @@ Sopiva etäisyys on siis pisin etäisyys, jolla kaiku vielä erottuu selvästi t
 **Järkevyys:** Lyhimmän mittauksen nopeus $333\,\text{m/s}$ poikkeaa suoran arvosta $336\,\text{m/s}$ noin $1\,\%$, mikä on sen epävarmuuden $3\,\%$ rajoissa.
 
 ### e)
-**Kysytty:** miksi kapea pylväs ei antanut kaikua, sekä ryhmän tuloksen luotettavuus ja parannusehdotus
+**Kysytty:** miksi kapeasta pylväästä ei kuulunut kaikua, sekä ryhmän tuloksen luotettavuus ja parannusehdotus
 **Periaate:** Aallonpituus on $\lambda = \tfrac{v}{f}$. Kun aalto kohtaa esteen, joka ei ole aallonpituuteen verrattuna suuri, aalto taipuu esteen ympäri eli diffraktoituu. Suuri tasainen pinta heijastaa aallon heijastuslain mukaisesti, kapea kaareva pinta hajottaa heijastuneen aallon moneen suuntaan.
 **Mallivastaus:** Kapuloiden äänen aallonpituudet ovat arvojen $\tfrac{336\,\text{m/s}}{3000\,\text{Hz}} \approx 0{,}11\,\text{m}$ ja $\tfrac{336\,\text{m/s}}{300\,\text{Hz}} \approx 1{,}1\,\text{m}$ välillä.
 

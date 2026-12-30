@@ -1,7 +1,7 @@
 ok   lint
 ok   latex
 ok   i18n (en 0 error(s); fi-easy 0 error(s))
-ok   build
+FAIL build
 ok   sims
 ok   inquiry (130 passed, 0 failed)
 ok   answer positions

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ba0fcf7b9d44974d
+CONTENT-HASH: ac2a129edf069da6
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:372 — the option now says "yläosan etureuna" but its feedback still opens "Yläreunan paikka ei ratkaise" — "Yläosan paikka ei ratkaise."
+- none
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md, exit-ticket.json and kalvot.json: force scale against the simulation's code, support shares 3/4 and 1/4, component and lever-arm methods, error-diagram choice (N1 = 78.5 N, N2 = 117.7 N), tipping option still wrong, log bearers 1 : 2.
+- Batch delta review: inquiry.json:372 agrees with its option (upper part) and with the centre-of-gravity condition; lesson.md:175, the misconception is still refuted by N1·r1 = N2·r2.

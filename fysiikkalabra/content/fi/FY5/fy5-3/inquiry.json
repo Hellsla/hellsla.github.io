@@ -395,7 +395,7 @@
       "title": "3. Selitä ja sovella",
       "prompt": "Moukarinheittäjä pyörittää moukaria kahvasta ja päästää siitä irti. Ylhäältä katsottuna moukari kiertää ennen irrotusta lähes ympyrärataa. Mihin suuntaan moukari lähtee irrotushetkellä, ja miksi heittäjän on osattava ajoittaa irrotus oikein, jotta moukari lentää sektoriin?",
       "criteria": [
-        "Sanon, että moukari lähtee irrotushetkellä radan tangentin suuntaan eli kohtisuoraan vaijeria vastaan, ei suoraan ulospäin.",
+        "Sanoin, että moukari lähtee irrotushetkellä radan tangentin suuntaan eli kohtisuoraan vaijeria vastaan, ei suoraan ulospäin.",
         "Perustelin sen sillä, että irrotuksen jälkeen vaijeri ei enää vedä moukaria, joten vaakasuunnassa ei vaikuta voimaa ja moukari jatkaa irrotushetken nopeudella.",
         "Selitin, että nopeuden suunta kääntyy ympyräradalla koko ajan, joten lähtösuunta riippuu siitä, missä kohdassa rataa irrotus tapahtuu."
       ],

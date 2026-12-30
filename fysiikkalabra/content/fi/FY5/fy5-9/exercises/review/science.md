@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3a00cecd5243434d
+CONTENT-HASH: 388563fff3828211
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises.json:6 — mistake 3 still says "Yksi neliö näyttää jääneen pois", unlike the other chapters — "Amplitudin korotus toiseen potenssiin näyttää jääneen pois."
 
 ## Checked
-- Batch delta review: all changed segments. Doubling the bob's mass doubles the restoring force and the force needed, so the period is unchanged. Period divided by √2 when k doubles. Recomputed work 0.15 J and added mass 0.90 kg. Correct options, feedback and model answers agree; answer-box instructions name the right part.
+- Batch delta review: missing ½ (0.3 J and 0.108 J against 0.15 J and 0.054 J) recomputed; table reference.

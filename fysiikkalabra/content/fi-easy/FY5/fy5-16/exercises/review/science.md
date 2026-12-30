@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ed02ac721c0e71c
+CONTENT-HASH: 0331166ceecbb1fc
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 2ed02ac721c0e71c
 - none
 
 ## Checked
-- Batch delta review: the reworded principle of the reverberation task. Measured time multiplied by (60 dB / measured fall) is right for a steady fall and matches the solution's calculation.
+- Batch delta review: solutions.md:81, the multiplier is still 60 dB over the measured drop.

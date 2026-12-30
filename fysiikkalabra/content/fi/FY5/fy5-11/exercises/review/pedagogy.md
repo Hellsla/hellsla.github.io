@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b159178e318a70f1
+CONTENT-HASH: 1481d9b73ad29174
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: b159178e318a70f1
 - none
 
 ## Checked
-- Batch delta review: echo, diffraction ordering and ripple-tank questions against solutions; instructions state what to answer.
+- Batch delta review: Judged L157, L259 and L312 feedback against their tasks (hints guide without giving the value) and the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

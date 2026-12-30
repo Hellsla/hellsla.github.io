@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dd020523ec3aba1b
+CONTENT-HASH: b2e80950c7b65be1
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:272 — "sama rajakäyrä" is not drawn in the simulation's chart or introduced, and "saman mutterin" was dropped (the rusty nut has another limit) — "Kuvaajassa saman mutterin onnistuneet ja epäonnistuneet yritykset erottaa sama raja $Fr = 30\,\text{Nm}$, koska …"
+- none
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json and kalvot.json: lever arm and force ratios, moment read from the experiment 1 table (30 Nm), the boom's arm with cos 40° (135 Nm; sine mistake 113.5 Nm), criteria, door answers. Limit Fr = 30 Nm checked against the simulation's code.
+- Batch delta review: inquiry.json:272, one mutteri has one torque limit (30 Nm = Fr at all three grips), successes and failures separated by it; criteria 425-427 in the past tense, content unchanged.

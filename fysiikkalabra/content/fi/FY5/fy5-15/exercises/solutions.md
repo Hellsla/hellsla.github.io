@@ -312,7 +312,7 @@ $$, mikä poikkeaa alle $1\,\%$ ensimmäisestä (lukemistarkkuus). Teho on pieni
 
 ## fy5-15-L2-10
 **Kysytty:** intensiteetin $I$ suuruusluokka kuuntelijan kohdalla, yksikkö $\text{W/m}^2$.
-**Periaate:** Pistemäisen lähteen ääniteho leviää tasaisesti pallopinnalle, jonka säde on etäisyys lähteestä. Intensiteetti on teho pinta-alaa kohti, joten $I = \dfrac{P}{4\pi r^2}$. Suuruusluokan arvioimiseen riittää, että teho ja ala ovat oikeaa kymmenpotenssia.
+**Periaate:** Pistemäisen lähteen ääniteho leviää tasaisesti pallopinnalle, jonka säde on etäisyys lähteestä. Intensiteetti on teho pinta-alaa kohti, joten $I = \dfrac{P}{4\pi r^2}$. Suuruusluokan arvioimiseen riittää, että tehon ja alan kymmenpotenssit ovat oikein.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Ääniteho $P = 1{,}0\,\text{mW} = 1{,}0\cdot10^{-3}\,\text{W}$ (annettu). Etäisyys $r \approx 10\,\text{m}$ (annettu; järkevä väli $8\ldots12\,\text{m}$). Ääni ei heijastu eikä vaimene (annettu).

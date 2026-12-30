@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90705ccb3cf5b727
+CONTENT-HASH: acdd05a3f76fdd0e
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 90705ccb3cf5b727
 - none
 
 ## Checked
-- Batch delta review: all changed segments. Recomputed gondola period 126/0.35 = 360 s, period ratio 15.5 and circumference ratio 6.2 of the two orbits, point B three times as far and as fast. The number of turns is still radius growth over track spacing.
+- Batch delta review: exercises.json:384, 3.076 km/h comes from the inverted ratio 4/10 (right: the rear sprocket turns 2.5 times as often, 19 km/h); line 167 table reference; "opiskelija" for "oppilas" (10 segments): the same person throughout the set, errors attributed as before, no number changed.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5e533db2f6e5f156
+CONTENT-HASH: d39f29c5af3601a6
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 5e533db2f6e5f156
 - none
 
 ## Checked
-- Batch delta review: handle and door-force wording, moment-arm sense checks, key and sprocket explanations; tasks, options and solutions still agree.
+- Batch delta review: Judged exercises.json L314 "voiman varsi eli ..." and the 8 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

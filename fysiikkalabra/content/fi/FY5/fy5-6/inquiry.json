@@ -315,7 +315,7 @@
       "model": "Kun lähtönopeus oli $7{,}00\\,\\text{km/s}$, satelliitti törmäsi Maahan, ja nopeudella $7{,}60\\,\\text{km/s}$ se laskeutui noin $155\\,\\text{km}$:n korkeudelle ja palasi lähtökorkeudelle. Nopeudella $8{,}00\\,\\text{km/s}$ se nousi noin $1700\\,\\text{km}$:n korkeudelle. Ympyrärata syntyi noin nopeudella $7{,}67\\,\\text{km/s}$, jolloin alin ja ylin korkeus olivat lähes samat. Kokeessa 2 kaikki massat kiersivät saman radan noin $92{,}4\\,\\text{min}$:ssa, vaikka gravitaatiovoima kasvoi massan mukana (noin $8{,}7\\,\\text{N}$, $8{,}7\\,\\text{kN}$ ja $3{,}65\\,\\text{MN}$). Satelliittia pitää radallaan Maan gravitaatiovoima, joka on ainoa voima ja siis kokonaisvoima: ympyräradalla se on juuri ympyräliikkeen vaatima voima $\\tfrac{mv^2}{r}$. Koska sekä gravitaatiovoima että ympyräliikkeen vaatima voima ovat verrannollisia massaan, massa ei vaikuta ratanopeuteen. Arvot ovat mallin arvoja.",
       "criteria": [
         "Kerroin, että liian pienellä nopeudella satelliitti laskeutui tai törmäsi Maahan ja liian suurella nousi kauemmas.",
-        "Kirjoitin omista lukemistani ympyräradan nopeuden, noin $7{,}7\\,\\text{km/s}$ $400\\,\\text{km}$:n korkeudella.",
+        "Kirjoitin omien lukemieni perusteella ympyräradan nopeuden, noin $7{,}7\\,\\text{km/s}$ $400\\,\\text{km}$:n korkeudella.",
         "Kerroin, että massa ei muuttanut rataa eikä kiertoaikaa, vaikka voima muuttui.",
         "Nimesin gravitaatiovoiman ainoaksi voimaksi, joka toimii ympyräliikkeen kokonaisvoimana kohti Maan keskipistettä."
       ]

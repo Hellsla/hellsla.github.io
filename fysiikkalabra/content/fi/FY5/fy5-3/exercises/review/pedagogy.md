@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90705ccb3cf5b727
+CONTENT-HASH: acdd05a3f76fdd0e
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 90705ccb3cf5b727
 - none
 
 ## Checked
-- Batch delta review: reworded circular-motion questions (arc speed, launch sites, disc track, satellite table) against solutions; no answer disclosed.
+- Batch delta review: Judged L167 table source, L384 feedback (revolutions per second: concrete, answer not stated) and the 10 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d9a1ceac8bb57130
+CONTENT-HASH: b53793e3100be832
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d9a1ceac8bb57130
 - none
 
 ## Checked
-- Batch delta review: all changed segments. The bend-design task states the friction limit 0.25 mg and the solution uses the same one (201.4 m). Recomputed 27.6 and 78 km/h (ratio 2.8), frictionless banked bend 48 km/h. Option figure text names the false force along the velocity correctly.
+- Batch delta review: all eight "square of the speed missing" mistakes recomputed from v/r, mv/r, v/a or v/(0.25g) and each matches (0.25; 0.2192; 1.667; 60; 1.257; 0.09123; 5; 9.061); "opiskelija" for "oppilas" (9 segments): the same person throughout the set, errors attributed as before, no number changed.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1179d1699ab02a3e
+CONTENT-HASH: ba2bb9904ecba0e7
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1179d1699ab02a3e
 - none
 
 ## Checked
-- Batch delta review: frequency and period explanations, timing method, pin-shadow model; hints add no answer.
+- Batch delta review: Judged L99, L366 and L494 (unit question, sine argument, positive direction downward) and the 14 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

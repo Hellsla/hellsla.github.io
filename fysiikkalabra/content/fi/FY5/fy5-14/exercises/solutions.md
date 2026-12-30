@@ -290,7 +290,7 @@ Koehenkilöitä on niin paljon, että ero erottuu satunnaisvaihtelusta tilastoll
 
 ## fy5-14-L1-11
 **Kysytty:** äänen aallonpituuden $\lambda$ suuruusluokka.
-**Periaate:** Aalto etenee yhdessä jaksossa yhden aallonpituuden, joten aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\lambda$. Suuruusluokan arvioimiseen riittää, että taajuus ja nopeus ovat oikeaa kymmenpotenssia.
+**Periaate:** Aalto etenee yhdessä jaksossa yhden aallonpituuden, joten aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\lambda$. Suuruusluokan arvioimiseen riittää, että taajuuden ja nopeuden kymmenpotenssit ovat oikein.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Taajuus $f = 2{,}0\,\text{kHz} = 2000\,\text{Hz}$ ja äänen nopeus ilmassa $v = 343{,}4\,\text{m/s}$ (molemmat annettu; MAFY, $20\,{}^\circ\text{C}$). Kylmemmässä ilmassa nopeus on pienempi, esimerkiksi $331\,\text{m/s}$ lämpötilassa $0\,{}^\circ\text{C}$.
@@ -303,7 +303,7 @@ Koehenkilöitä on niin paljon, että ero erottuu satunnaisvaihtelusta tilastoll
 
 **Tarkempi lasku.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343{,}4\,\text{m/s}}{2{,}0\cdot10^{3}\,\text{Hz}} \\ &= 0{,}1717\,\text{m} \\ &= 1{,}7\cdot10^{-1}\,\text{m} \end{aligned}$$
 
- Kerroin $1{,}7$ on alle noin $3$ (raja on $\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{-1}\,\text{m}$.
+ Kerroin $1{,}7$ on pienempi kuin raja, joka on noin $3$ ($\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 

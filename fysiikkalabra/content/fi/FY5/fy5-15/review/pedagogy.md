@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 755c3669b9d4ad3f
+CONTENT-HASH: 8e57d90bd9a54b2d
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 755c3669b9d4ad3f
 - none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-15: the doubling and factor phrasing, decibel feedback, the ratio task's answer instruction and solution, and the lesson sentences.
+- Batch delta review: Judged the title "Selitä ja sovella" (L372) and the past-tense criteria L377-379.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 86067cc16699bfa0
+CONTENT-HASH: 659c552c3b7f66ea
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 86067cc16699bfa0
 - none
 
 ## Checked
-- Batch delta review: all changed segments. Recomputed 1480/343 = 4.3, rail difference 0.50 s with 170 m in air, iron–air ratio 15. The unit remark on v · f, the wavelength in metres and the 'nopeus kulmakertoimesta' task match the solutions; the true/false item keeps its key.
+- Batch delta review: mistakes recomputed: 10 = 2.5·4.0 and 0.4 = T/λ are wrong operations on the two numbers (right: 1.6 and 2.5 m/s); 0.75 m keeps λ although f is what stays constant; λ = v/f gives the low sound the longer wavelength; MAFY reference.

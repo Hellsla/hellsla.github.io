@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 99240b7049432ad2
+CONTENT-HASH: 41c25e175f3932cd
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 99240b7049432ad2
 - none
 
 ## Checked
-- Batch delta review: all changed segments. The two-satellite question and solution agree: A gains one full turn on B, recomputed 12.9 h. Recomputed 57, 17, 9.4, 1.118 and comet speed ratio 7.7. The comet task now compares two circular orbits, as the solution does.
+- Batch delta review: solutions.md:149, 24 h : 84.4 min ≈ 17, now said compared with what; exercises.json:145 table reference; "opiskelija" for "oppilas" (4 segments): the same person throughout the set, errors attributed as before, no number changed.

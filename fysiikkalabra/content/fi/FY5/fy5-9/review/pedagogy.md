@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a09e7a724efbc177
+CONTENT-HASH: 6fbd1ee9555fad5d
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:393 — "mitä yhtä suuretta muutin" is awkward — "minkä yhden suureen muutin"
 
 ## Checked
-- Batch delta review: every changed segment of fy5-9: the period feedback, the simulation description and measuring instruction, the timing and uncertainty task, the weightlessness hint and the lesson sentences.
+- Batch delta review: Judged the past-tense criteria inquiry.json L393-396 and L667-669, and the 1 "oppilas" -> "opiskelija" segment; the sense is unchanged and tasks, feedback and solutions still agree.

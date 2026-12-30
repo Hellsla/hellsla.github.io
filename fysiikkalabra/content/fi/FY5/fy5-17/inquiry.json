@@ -335,7 +335,7 @@
       "criteria": [
         "Kerroin, että suurempi taajuus tarkoittaa lyhyempää aallonpituutta ($\\lambda = \\tfrac{v}{f}$) ja siksi tarkempaa kuvaa.",
         "Kerroin, että vaimeneminen kasvaa taajuuden kasvaessa, joten suurtaajuinen ultraääni ei ulotu syvälle.",
-        "Kytken valinnat kohteiden syvyyteen: jänne on pinnan lähellä, sydän syvällä.",
+        "Kytkin valinnat kohteiden syvyyteen: jänne on pinnan lähellä, sydän syvällä.",
         "Totesin, että valinta on kompromissi tarkkuuden ja kuvaussyvyyden välillä."
       ]
     },

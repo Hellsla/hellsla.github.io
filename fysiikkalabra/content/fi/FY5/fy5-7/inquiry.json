@@ -467,7 +467,7 @@
       "title": "3. Tulkitse sovitus",
       "prompt": "Liiketunnistin mittaa etäisyyden jousen varassa värähtelevään punnukseen. Oletetaan, että Graphical Analysis Pron sinisovitus $y = A \\sin(Bt + C) + D$ antaa arvot $A = 0{,}052\\,\\text{m}$, $B = 7{,}85\\,\\tfrac{1}{\\text{s}}$, $C = 0{,}01$ ja $D = 0{,}430\\,\\text{m}$. Mitä kukin luku kertoo punnuksen liikkeestä, ja mikä on värähtelyn jaksonaika ja taajuus?",
       "criteria": [
-        "Sanon, että $A = 0{,}052\\,\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\,\\text{m}$ tasapainoaseman etäisyys tunnistimesta.",
+        "Sanoin, että $A = 0{,}052\\,\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\,\\text{m}$ tasapainoaseman etäisyys tunnistimesta.",
         "Laskin jaksonajan $T = \\tfrac{2\\pi}{B} = 0{,}800\\,\\text{s}$ ja taajuuden $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$ yksiköineen.",
         "Selitin, että $C \\approx 0$ tarkoittaa, että ajanotto alkoi, kun punnus ohitti tasapainoaseman positiiviseen suuntaan."
       ],

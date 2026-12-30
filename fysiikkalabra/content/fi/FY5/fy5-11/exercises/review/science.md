@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b159178e318a70f1
+CONTENT-HASH: 1481d9b73ad29174
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: b159178e318a70f1
 - none
 
 ## Checked
-- Batch delta review: all changed segments. Recomputed λ = 1.8 cm, echo time ratio 4.4, 4.5 s for three rope lengths. The grid feedback (16 = wavelength in squares times 4.0 Hz) is right. Diffraction is still decided by b/λ, the ranking starts from the weakest, and depth is half the sound path.
+- Batch delta review: mistakes recomputed: 51.45 m is the difference of the wall distances (right: sum, 190 m); 64° is the angle between the rays (right: 32°); 67.98° is measured from the wall (right: 22°); "opiskelija" for "oppilas" (2 segments): the same person throughout the set, errors attributed as before, no number changed.

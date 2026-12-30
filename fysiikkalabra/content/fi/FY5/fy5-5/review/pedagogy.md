@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2371e4718c0e8431
+CONTENT-HASH: 49de8b9dee2cec34
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 2371e4718c0e8431
 - none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-5: the ratio wording, the half-force altitude question, the combined-effect solution and the lesson and slide sentences about Earth and Moon.
+- Batch delta review: Judged the past-tense criteria inquiry.json L262-265 and L418-421.

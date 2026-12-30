@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 99240b7049432ad2
+CONTENT-HASH: 41c25e175f3932cd
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:149 — "on noin $17$-kertainen" has no object of comparison — "noin $17$-kertainen tähän verrattuna".
+- none
 
 ## Checked
-- Batch delta review: comet two-orbit question (longer but clearer), alignment-time task and solution, ratio phrasings.
+- Batch delta review: Judged L145 table source, solutions.md L149 comparison wording and the 4 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

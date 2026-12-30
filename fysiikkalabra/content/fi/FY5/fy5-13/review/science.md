@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6b2a34f794f9151e
+CONTENT-HASH: 0c5832128864f1be
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:458 — "Sanon, …" is still in the present tense while the other criteria are in the past — "Sanoin, …"
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json, and the guitar figure's aria-label: odd multiples in a closed tube (300 Hz the one correct option), node and antinode ends, 0.40 m + 0.20 m = 0.60 m, λ = 0.80 m and 2.4 m, 500 Hz slide.
+- Batch delta review: inquiry.json:98, the 200 Hz option is still wrong (closed pipe 100, 300, 500 Hz) and 300 Hz the only correct one; criteria 459-461 unchanged in physics.

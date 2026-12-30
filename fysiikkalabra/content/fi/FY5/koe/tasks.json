@@ -982,7 +982,7 @@
      "id": "e",
      "kind": "word",
      "points": 4,
-     "text": "Toinen ryhmä yritti mittausta $0{,}30\\,\\text{m}$ leveän lyhtypylvään edessä, mutta tallenteesta ei erottunut kaikua. Kapuloiden äänessä on taajuuksia noin $300$–$3000\\,\\text{Hz}$. Selitä aaltoliikkeen avulla, miksi pylväs ei antanut kaikua. Arvioi lopuksi, kuinka luotettava ensimmäisen ryhmän tulos on ja mikä sitä parantaisi.",
+     "text": "Toinen ryhmä yritti mittausta $0{,}30\\,\\text{m}$ leveän lyhtypylvään edessä, mutta tallenteesta ei erottunut kaikua. Kapuloiden äänessä on taajuuksia noin $300$–$3000\\,\\text{Hz}$. Selitä aaltoliikkeen avulla, miksi pylväästä ei kuulunut kaikua. Arvioi lopuksi, kuinka luotettava ensimmäisen ryhmän tulos on ja mikä sitä parantaisi.",
      "criteria": [
       {
        "text": "Laskin aallonpituudet, noin $0{,}11$–$1{,}1\\,\\text{m}$, ja vertasin niitä pylvään leveyteen $0{,}30\\,\\text{m}$.",
@@ -1073,7 +1073,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka pitkässä ajassa järjestyksenvalvojalle kertyisi lavan edessä ilman kuulonsuojaimia vertailuannos? Jääkö neljän tunnin vuoron annos tulppien kanssa vertailuannoksen alle, kun otetaan huomioon niiden todellinen vaimennus?",
+     "text": "Kuinka pitkässä ajassa vertailuannos kertyisi järjestyksenvalvojalle lavan edessä ilman kuulonsuojaimia? Jääkö neljän tunnin vuoron annos tulppien kanssa vertailuannoksen alle, kun otetaan huomioon niiden todellinen vaimennus?",
      "answer": [
       {
        "name": "ilman",

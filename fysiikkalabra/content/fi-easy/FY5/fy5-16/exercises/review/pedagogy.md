@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2ed02ac721c0e71c
+CONTENT-HASH: 0331166ceecbb1fc
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:81 — "kerrotaan luvulla. Se kertoo" uses kerto- in two senses (S2 readers) — "Luku ilmoittaa, kuinka moninkertainen ...".
+- none
 
 ## Checked
-- Batch delta review: reverberation-time explanation split into short sentences.
+- Batch delta review: Judged solutions.md L81 "Luku ilmoittaa, kuinka moninkertainen...": the antecedent is clear and the method unchanged.

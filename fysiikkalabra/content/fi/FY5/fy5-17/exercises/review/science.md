@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2a1f4ca091201212
+CONTENT-HASH: ff6f513abf48d946
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 2a1f4ca091201212
 - none
 
 ## Checked
-- Batch delta review: all changed segments. The echo path is twice the depth. Recomputed 198.1 and 22.15 m/s, 1514 s and 903 s (0.60), distance 168 km exactly. The tsunami task still states constant depth, v = √(gh) and the long wavelength that justifies it.
+- Batch delta review: exercises.json:156, table reference only.

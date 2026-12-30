@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 814222303461bf53
+CONTENT-HASH: 5fe975830c55a6e8
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:338 — "Kytken …" is still in the present tense while the other criteria are in the past — "Kytkin …"
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md, exit-ticket.json and kalvot.json: echo depth as half the path (5.0 cm; 2.0 cm), perpendicular-incidence condition kept, 8.4 km/s, 168 km in 28 s and 48 s, eye length, S-wave shadow from about 103°, 34 cm at 1 kHz.
+- Batch delta review: criteria 336, 337, 339 in the past tense; λ = v/f and attenuation against frequency unchanged.

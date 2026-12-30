@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 022e80cbd6aabea8
+CONTENT-HASH: 4f89a3d82b943e81
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 022e80cbd6aabea8
 - none
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json: listener on the line of travel against the roadside, required speeds, example spectra and 10 Hz resolution, beats (4 Hz; 437 Hz string), speed of sound at 20 °C, ultrasound echoes, Doppler uses.
+- Batch delta review: criteria 215-218 and 472-475 in the past tense; Doppler (moving source changes λ, moving listener does not) and timbre claims unchanged; "opiskelija" for "oppilas" (2 segments): the same person throughout the set, errors attributed as before, no number changed.

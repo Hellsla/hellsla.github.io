@@ -209,7 +209,7 @@ Kysytään, onko interferenssi kuulijan kohdalla vahvistava vai heikentävä.
 ## Yleinen virhekäsitys
 Moni ajattelee, että kohtaavat aallot törmäävät toisiinsa ja kimpoavat takaisin tai tuhoavat toisensa. Aallot kuitenkin kulkevat toistensa läpi: kohtaamisen aikana poikkeamat lasketaan yhteen, ja sen jälkeen kumpikin aalto jatkaa muuttumattomana. Kun vastakkaiset pulssit kumoavat toisensa, naru on hetken suora, mutta se liikkuu, ja pulssit ilmestyvät uudelleen.
 
-Toinen yleinen virhe on pitää matkaeroa $\Delta s = \lambda$ heikentävänä, koska toinen aalto on kulkenut "pidemmän matkan". Kokonaisen aallonpituuden jälkeen aalto on kuitenkin taas samassa vaiheessa, joten interferenssi on vahvistava. Heikentävä interferenssi vaatii puolikkaan aallonpituuden lisäyksen: $\tfrac{1}{2}\lambda$, $\tfrac{3}{2}\lambda$, $\tfrac{5}{2}\lambda$ ja niin edelleen.
+Toinen yleinen virhe on pitää matkaeroa $\Delta s = \lambda$ heikentävänä, koska toinen aalto on kulkenut ”pidemmän matkan”. Kokonaisen aallonpituuden jälkeen aalto on kuitenkin taas samassa vaiheessa, joten interferenssi on vahvistava. Heikentävä interferenssi vaatii puolikkaan aallonpituuden lisäyksen: $\tfrac{1}{2}\lambda$, $\tfrac{3}{2}\lambda$, $\tfrac{5}{2}\lambda$ ja niin edelleen.
 
 ## Tiivistelmä
 - Superpositioperiaate: samassa kohdassa olevien aaltojen poikkeamat lasketaan yhteen etumerkkeineen, $y = y_1 + y_2$. Aallot kulkevat toistensa läpi ja jatkavat muuttumattomina.

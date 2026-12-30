@@ -16,7 +16,7 @@ Mekaaninen aalto tarvitsee väliaineen, kuten narun, jousen, veden tai ilman. Yk
 ```pysahdy
 Käsi heiluttaa narun päätä taajuudella $2{,}0\,\text{Hz}$. Millä taajuudella värähtelee narun kohta, joka on metrin päässä kädestä?
 ---
-Se värähtelee samalla taajuudella $2{,}0\,\text{Hz}$. Jokainen narun kohta värähtelee samalla taajuudella kuin käsi, vaikka kohta liikahtaa myöhemmin.
+Se värähtelee samalla taajuudella $2{,}0\,\text{Hz}$. Jokainen narun kohta värähtelee samalla taajuudella kuin käsi, vaikka se lähtee liikkeelle myöhemmin.
 ```
 
 ### Poikittainen ja pitkittäinen aalto

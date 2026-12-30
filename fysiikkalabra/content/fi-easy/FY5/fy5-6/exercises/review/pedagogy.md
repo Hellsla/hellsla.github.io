@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ca281ae51397ccc
+CONTENT-HASH: 9d3f90f8178528a2
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 2ca281ae51397ccc
 - none
 
 ## Checked
-- Batch delta review: keskipakoisvoima term in option and solution.
+- Batch delta review: Judged solutions.md L297 "$\pm 4\,\%$:n tarkkuudella": correct inflection, same instruction. Also the 4 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

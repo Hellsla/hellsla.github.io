@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 02cd3dbccf2fd4f3
+CONTENT-HASH: 508a960b0cdb1af4
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:295 — "vain $16$. osa" reads badly — "vain kuudestoistaosa".
+- none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-16: the dose and factor wording, measurement-data description, feedback, solutions, the hearing-protection paragraphs and the changed figure description.
+- Batch delta review: Judged the past-tense criteria inquiry.json L182-184 and L363-366.

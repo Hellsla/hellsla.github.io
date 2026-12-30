@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6aead57a1b379dbb
+CONTENT-HASH: e40472359283a92f
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY5/fy5-14/exercises/solutions.md:209 — still says "Näpäytys solmussa", while the task and the rest of the solution now use "näpätä" — "Kun kieltä näpätään solmukohdasta, ne eivät ala värähdellä."
+- none
 
 ## Checked
-- Batch delta review: the guitar task L3: verb and tallan in task, caption and solution. Even harmonics missing when plucked at the middle; 196 Hz, 255 m/s and the 1/n² values unchanged and right.
+- Batch delta review: solutions.md:209, the even harmonics have a node at the string's midpoint, so plucking there does not excite them; correct, and "ne" refers to the even harmonics.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d76651c97c00a82b
+CONTENT-HASH: 4aa8c295671fb956
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d76651c97c00a82b
 - none
 
 ## Checked
-- Batch delta review: spring graph questions, two-spring task, energy and slope explanations; consistent with solutions.
+- Batch delta review: Judged "ovatko ... kertoimet" and "Venymän korotus toiseen potenssiin" feedback; the listed wrong values do omit the square of x. Also the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

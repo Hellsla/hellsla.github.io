@@ -13,37 +13,18 @@ Sama luettelo koneluettavana: `loydokset.json`.
 
 ## Vaihe 2: tehdyt muutokset
 
-Luokan A 650 rivistä on tehty 627 ja jätetty tekemättä 23 (makuasia; niistä 15/16 on kuvan näkymätön tekstivastine, jonka muutos vaatisi kaksi täyttä katselmointia). Luokan B 32 rivistä on tehty 20 (pelkkä kieli, lupa B 1192), ja 12 odottaa opettajan päätöstä (`asia.md`). Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
+Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). Luokan B 32 rivistä on tehty 20 (pelkkä kieli, lupa B 1192), ja 12 odottaa opettajan päätöstä (`asia.md`). Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
 
 `lang/fi.json`: läpiluvussa ei löytynyt korjattavaa, joten `jaetut.json` on tyhjä.
 
 ### Ei tehdä: makuasia
 
-| Id | Nyt | Ehdotus, jota ei tehdä |
-| --- | --- | --- |
-| fy5-4/11 | Kun aikaväliä pienennetään, | Kun aikaväliä lyhennetään, |
-| fy5-5/32 | Kerroin $1{,}6$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku | Kerroin $1{,}6$ on pienempi kuin raja $\sqrt{10} \approx 3{,}2$ (luku |
-| fy5-6/38 | Kerroin $1{,}98$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku | Kerroin $1{,}98$ on pienempi kuin raja $\sqrt{10} \approx 3{,}2$ (luku |
-| fy5-8/17 | Kuvaajassa on jousta venyttävä voima $F_\text{v}$ jousen venymän $x$ funktiona. | Kuvaaja esittää jousta venyttävää voimaa $F_\text{v}$ jousen venymän $x$ funktiona. |
-| fy5-8/24 | jouset puristuvat lisää $3{,}0\,\text{cm}$. | jouset puristuvat $3{,}0\,\text{cm}$ lisää. |
-| fy5-9/16 | Kirjoitan energian säilymisen yhtälön tai sanallisen vastineen. | Kirjoitan energian säilymisen yhtälönä tai sanoin. |
-| fy5-9/41 | Oppitunnin taulukon mukaan | Luvun taulukon mukaan |
-| fy5-10/6 | anna aallon edetä ainakin kolme sekuntia, niin että se on ohittanut kohdan $P$ ja kulkenut kuvan oikeaan reunaan. | anna aallon edetä ainakin kolme sekuntia, kunnes se on ohittanut kohdan $P$ ja saavuttanut kuvan oikean reunan. |
-| fy5-10/18 | vaikka kohta liikahtaa myöhemmin. | vaikka se lähtee liikkeelle myöhemmin. |
-| fy5-10/24 | Kuvaajassa on kireän narun yhden kohdan poikkeama ajan funktiona | Kuvaaja esittää kireän narun yhden kohdan poikkeamaa ajan funktiona |
-| fy5-10/45 | Kättä heilutetaan tasaisesti ylös ja alas. | Narun päätä heilutetaan tasaisesti ylös ja alas. |
-| fy5-12/12 | kulkenut "pidemmän matkan". | kulkenut ”pidemmän matkan”. |
-| fy5-14/10 | Kaiutin lähettää lyhyen naksahduksen, ja mittausohjelman tallentamista signaaleista luetaan, että naksahdus saapuu | Kaiutin lähettää lyhyen naksahduksen. Mittausohjelman tallentamista signaaleista nähdään, että naksahdus saapuu |
-| fy5-14/39 | riittää, että taajuus ja nopeus ovat oikeaa kymmenpotenssia. | riittää, että taajuuden ja nopeuden kymmenpotenssit ovat oikein. |
-| fy5-15/16 | Joka 20 desibelin välein intensiteetti on sata kertaa suurempi | Aina kun taso kasvaa 20 desibeliä, intensiteetti kasvaa satakertaiseksi |
-| fy5-15/49 | riittää, että teho ja ala ovat oikeaa kymmenpotenssia. | riittää, että tehon ja alan kymmenpotenssit ovat oikein. |
-| fy5-15/50 | tiivistää välin noin lukemiin | tiivistää välin suunnilleen lukemiin |
-| fy5-16/19 | Sisällä, ikkunat kiinni, taso on $41\,\text{dB}$. | Sisällä taso on $41\,\text{dB}$, kun ikkunat ovat kiinni. |
-| koe/1 | Oikea vastaus on $2$ p, väärä tai puuttuva $0$ p. | Oikeasta vastauksesta saa $2$ p, väärästä tai puuttuvasta $0$ p. |
-| koe/9 | miksi pylväs ei antanut kaikua. | miksi pylväästä ei kuulunut kaikua. |
-| koe/12 | Kuinka pitkässä ajassa järjestyksenvalvojalle kertyisi lavan edessä ilman kuulonsuojaimia vertailuannos? | Kuinka pitkässä ajassa vertailuannos kertyisi järjestyksenvalvojalle lavan edessä ilman kuulonsuojaimia? |
-| sovella/13 | vain sen verran, että vaijeri voi kääntää sitä. | vain sen verran, että vaijeri voi kääntää sen liikesuuntaa. |
-| rutiinit/9 | ja hitaampi S-aalto myöhästyy. | ja hitaampi S-aalto saapuu myöhemmin. |
+| Id | Nyt | Ehdotus, jota ei tehdä | Peruste |
+| --- | --- | --- | --- |
+| fy5-4/11 | Kun aikaväliä pienennetään, | Kun aikaväliä lyhennetään, | yhtä hyvä: "aikaväliä pienennetään" on matematiikan vakiintunut sanonta |
+| fy5-8/24 | jouset puristuvat lisää $3{,}0\,\text{cm}$. | jouset puristuvat $3{,}0\,\text{cm}$ lisää. | yhtä hyvä: molemmat sanajärjestykset ovat luonnollisia |
+| fy5-15/16 | Joka 20 desibelin välein intensiteetti on sata kertaa suurempi | Aina kun taso kasvaa 20 desibeliä, intensiteetti kasvaa satakertaiseksi | kuvan näkymätön tekstivastine (aria-label); muutos vaatisi fysiikan ja pedagogiikan täydet katselmoinnit |
+| koe/1 | Oikea vastaus on $2$ p, väärä tai puuttuva $0$ p. | Oikeasta vastauksesta saa $2$ p, väärästä tai puuttuvasta $0$ p. | yhtä hyvä: sama virke on kaikkien kurssien kokeissa, joten se vaihdettaisiin kaikissa samalla kertaa |
 
 ### Sama virke tai ilmaus muualla (korjattu samalla sanamuodolla)
 
@@ -168,7 +149,7 @@ Luokan A 650 rivistä on tehty 627 ja jätetty tekemättä 23 (makuasia; niistä
 
 ### Yhtenäistykset ja katselmoijien parannukset
 
-"Oppilas" -> "opiskelija" 111 kohdassa (suomi ja selkosuomi). Kriteerit ovat menneessä muodossa (49 riviä, luettelo tiedostossa `muutokset.json`). Muut:
+"Oppilas" -> "opiskelija" 111 kohdassa (suomi ja selkosuomi). Kriteerit ovat menneessä muodossa (56 riviä, luettelo tiedostossa `muutokset.json`). Muut:
 
 | Tiedosto | Vanha | Uusi |
 | --- | --- | --- |
@@ -202,6 +183,17 @@ Luokan A 650 rivistä on tehty 627 ja jätetty tekemättä 23 (makuasia; niistä
 | fi-easy/FY5/fy5-9/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
 | fi-easy/FY5/fy5-13/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
 | fi-easy/FY5/fy5-17/exercises/solutions.md | $\pm 4\,\%$ tarkkuudella | $\pm 4\,\%$:n tarkkuudella |
+| fi/FY5/koe/tasks.json | miksi pylväs ei antanut kaikua. | miksi pylväästä ei kuulunut kaikua. |
+| fi/FY5/koe/tasks.json | Kuinka pitkässä ajassa järjestyksenvalvojalle kertyisi lavan edessä ilman kuulonsuojaimia vertailuannos? | Kuinka pitkässä ajassa vertailuannos kertyisi järjestyksenvalvojalle lavan edessä ilman kuulonsuojaimia? |
+| fi/FY5/sovella/solutions.md | vain sen verran, että vaijeri voi kääntää sitä. | vain sen verran, että vaijeri voi kääntää sen liikesuuntaa. |
+| fi/FY5/rutiinit/fy5-r-jarjistys.json | ja hitaampi S-aalto myöhästyy. | ja hitaampi S-aalto saapuu myöhemmin. |
+| fi/FY5/fy5-14/exercises/solutions.md | on alle noin $3$ (raja on $\sqrt{10} \approx 3{,}2$, luku | on pienempi kuin raja, joka on noin $3$ ($\sqrt{10} \approx 3{,}2$; luku |
+| fi/FY5/fy5-9/exercises/solutions.md | oppitunnin taulukossa | luvun taulukossa |
+| fi/FY5/koe/solutions.md | miksi kapea pylväs ei antanut kaikua | miksi kapeasta pylväästä ei kuulunut kaikua |
+| fi/FY5/fy5-1/inquiry.json | Kuvaajassa saman mutterin onnistuneet ja epäonnistuneet yritykset erottaa sama momentin raja-arvo, koska | Kuvaajassa yksi momentin raja-arvo erottaa mutterin onnistuneet ja epäonnistuneet yritykset, koska |
+| fi/FY5/fy5-9/inquiry.json | kerroin, mitä yhtä suuretta muutin ja | kerroin, minkä yhden suureen arvoa muutin ja |
+| fi/FY5/fy5-6/inquiry.json | Kirjoitin omista lukemistani ympyräradan nopeuden, noin | Kirjoitin omien lukemieni perusteella ympyräradan nopeuden, noin |
+| fi/FY5/fy5-9/exercises/exercises.json | Yksi neliö näyttää jääneen pois | Amplitudin korotus toiseen potenssiin näyttää jääneen pois |
 
 ## Kymmenen tärkeintä
 

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f44ef2f76ca8528d
+CONTENT-HASH: 8406b137142efc40
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:192 — "$81$. osa Maan massasta" reads poorly — "massa on noin $\tfrac{1}{81}$ Maan massasta".
+- none
 
 ## Checked
-- Batch delta review: gravity-field task instructions, graph wording, ratio questions, vaaka task, solutions' ratio phrasings; bold labels render with a space.
+- Batch delta review: Judged the "Etäisyyden/Säteen korotus toiseen potenssiin" feedback (L11-L475), each checked against its task: the listed wrong value does omit that square.

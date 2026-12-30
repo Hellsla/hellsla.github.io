@@ -1236,7 +1236,8 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "ei tehdä: makuasia",
+  "peruste": "yhtä hyvä: \"aikaväliä pienennetään\" on matematiikan vakiintunut sanonta"
  },
  {
   "id": "fy5-4/12",
@@ -1876,7 +1877,8 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty",
+  "tehty_muodossa": "Kerroin $1{,}6$ on pienempi kuin raja, joka on noin $3$ ($\\sqrt{10} \\approx 3{,}2$; luku"
  },
  {
   "id": "fy5-5/33",
@@ -2409,7 +2411,8 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty",
+  "tehty_muodossa": "Kerroin $1{,}98$ on pienempi kuin raja, joka on noin $3$ ($\\sqrt{10} \\approx 3{,}2$; luku"
  },
  {
   "id": "fy5-6/39",
@@ -3008,7 +3011,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/18",
@@ -3099,7 +3102,8 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "ei tehdä: makuasia",
+  "peruste": "yhtä hyvä: molemmat sanajärjestykset ovat luonnollisia"
  },
  {
   "id": "fy5-8/25",
@@ -3411,7 +3415,8 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty",
+  "tehty_muodossa": "Kirjoitin energian säilymisen yhtälönä tai sanoin."
  },
  {
   "id": "fy5-9/17",
@@ -3737,7 +3742,7 @@
   "paino": 1,
   "k": 1,
   "myos": "solutions.md L3-05 \"oppitunnin taulukossa\"",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/42",
@@ -3854,7 +3859,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/7",
@@ -4010,7 +4015,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/19",
@@ -4088,7 +4093,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/25",
@@ -4362,7 +4367,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/46",
@@ -5093,7 +5098,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/13",
@@ -5913,7 +5918,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/11",
@@ -6304,7 +6309,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/40",
@@ -6543,7 +6548,8 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "ei tehdä: makuasia",
+  "peruste": "kuvan näkymätön tekstivastine (aria-label); muutos vaatisi fysiikan ja pedagogiikan täydet katselmoinnit"
  },
  {
   "id": "fy5-15/17",
@@ -6974,7 +6980,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/50",
@@ -6987,7 +6993,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/1",
@@ -7235,7 +7241,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/20",
@@ -8084,7 +8090,8 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "ei tehdä: makuasia",
+  "peruste": "yhtä hyvä: sama virke on kaikkien kurssien kokeissa, joten se vaihdettaisiin kaikissa samalla kertaa"
  },
  {
   "id": "koe/2",
@@ -8194,7 +8201,7 @@
   "myos": [
    "solutions.md fy5-k6 e Kysytty"
   ],
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "koe/10",
@@ -8233,7 +8240,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "koe/13",
@@ -8625,7 +8632,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "sovella/14",
@@ -8808,7 +8815,7 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "ei tehdä: makuasia"
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/10",

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: cdd5230d528022fe
+CONTENT-HASH: 815d76acb3ea2b62
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:63 — "kuin pisteiden" is a hard ellipsis — "... kaksi kertaa niin kaukana tasapainoasemasta kuin mittauspisteiden huiput ja pohjat".
+- none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-7: the fitting instructions (N and d are both measured columns), the graph-reading hint, amplitude and period feedback, the criteria and slide titles.
+- Batch delta review: Judged inquiry.json L63 feedback (measured peaks named explicitly) and the past-tense criteria L471-472.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ba0fcf7b9d44974d
+CONTENT-HASH: ac2a129edf069da6
 
 ## Blocking
 - none
 
 ## Polish
-- lesson.md:175 — "kaksi tukea kantaa aina kumpikin" is awkward — "että kumpikin kahdesta tuesta kantaa aina puolet painosta".
+- none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-2: the scale sentence, the arrow wording, the tipping and moment-arm sentences, the support-force ratio and the slide line; meanings are unchanged.
+- Batch delta review: Judged inquiry.json L372 "Yläosan paikka" and lesson.md L175 "kumpikin kahdesta tuesta": both clearer.

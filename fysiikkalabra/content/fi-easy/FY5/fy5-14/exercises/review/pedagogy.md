@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6aead57a1b379dbb
+CONTENT-HASH: e40472359283a92f
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 6aead57a1b379dbb
 - none
 
 ## Checked
-- Batch delta review: näpätä and talla terms in task, table and solution, consistent.
+- Batch delta review: Judged solutions.md L209 (plucking at a node): "ne" refers to the even harmonics; shorter clauses are clearer than the old noun form.

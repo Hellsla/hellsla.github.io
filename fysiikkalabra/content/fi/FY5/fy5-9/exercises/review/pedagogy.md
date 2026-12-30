@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3a00cecd5243434d
+CONTENT-HASH: 388563fff3828211
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 3a00cecd5243434d
 - none
 
 ## Checked
-- Batch delta review: pendulum and spring tasks, 'Kirjoita vastauslaatikkoon' instructions, mass-independence feedback matching its model answer.
+- Batch delta review: Judged "ovatko ... kertoimet" feedback L6 and L35 and the table source L20.

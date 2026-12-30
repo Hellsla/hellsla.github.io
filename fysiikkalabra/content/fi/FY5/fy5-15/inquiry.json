@@ -373,7 +373,7 @@
       "optional": true,
       "prompt": "Ulkoilmakonsertissa olet $5\\,\\text{m}$:n päässä kaiuttimesta, ja taso on liian kova. Kaveri sanoo: ”Jos siirrymme kaksi kertaa kauemmas, ääni on vain puolet nykyisestä.” Arvioi väite. Selitä, miten intensiteetti ja intensiteettitaso muuttuvat, kun etäisyys kaksinkertaistuu, ja miksi.",
       "criteria": [
-        "Sanon, että sama teho jakautuu pallopinnalle $4\\pi r^2$, jonka pinta-ala nelinkertaistuu, kun etäisyys kaksinkertaistuu.",
+        "Sanoin, että sama teho jakautuu pallopinnalle $4\\pi r^2$, jonka pinta-ala nelinkertaistuu, kun etäisyys kaksinkertaistuu.",
         "Päättelin, että intensiteetti putoaa neljäsosaan, ei puoleen.",
         "Laskin, että taso pienenee noin $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$, eli desibelilukema ei puolitu.",
         "Mainitsin oletuksen, ettei ääni heijastu eikä vaimene."

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f85c0d25a394f208
+CONTENT-HASH: f2e85392ae500e42
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:189 — "kummallakin kerralla yhtä pitkän ajan kuluttua" suggests a single instant, the table has several — "kummallakin kerralla samoina hetkinä taputuksen jälkeen".
+- none
 
 ## Checked
-- Batch delta review: dose-time questions with the no-hearing-protection condition stated first, reverberation task and solution.
+- Batch delta review: Judged L146 feedback (two machines louder than one, hint only) and L189 task text (same instants after the clap: clearer measuring condition).

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 425aa7e4c9cb5f74
+CONTENT-HASH: d463ccde5cce9a07
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:318 — "omista lukemistani" can be misread as "my own reading" — "Kirjoitin ympyräradan nopeuden omien lukemieni perusteella, ..."
 
 ## Checked
-- Batch delta review: every changed segment of fy5-6: the mass-proportion feedback, the speed-ratio question with its feedback, criteria, the satellite-dish and orbit-speed sentences and the exit ticket.
+- Batch delta review: Judged the past-tense criteria inquiry.json L318 and L499.

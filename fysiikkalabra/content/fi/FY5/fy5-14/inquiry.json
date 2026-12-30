@@ -440,7 +440,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Äänen nopeuden mittaus",
-      "prompt": "Kaksi mikrofonia on asetettu $1{,}20\\,\\text{m}$:n etäisyydelle toisistaan samalle suoralle kaiuttimen kanssa. Kaiutin lähettää lyhyen naksahduksen, ja mittausohjelman tallentamista signaaleista luetaan, että naksahdus saapuu kauempaan mikrofoniin $3{,}50\\,\\text{ms}$ myöhemmin kuin lähempään. Mikä on mittauksen mukaan äänen nopeus? Vastaa yksikössä m/s.",
+      "prompt": "Kaksi mikrofonia on asetettu $1{,}20\\,\\text{m}$:n etäisyydelle toisistaan samalle suoralle kaiuttimen kanssa. Kaiutin lähettää lyhyen naksahduksen. Mittausohjelman tallentamista signaaleista nähdään, että naksahdus saapuu kauempaan mikrofoniin $3{,}50\\,\\text{ms}$ myöhemmin kuin lähempään. Mikä on mittauksen mukaan äänen nopeus? Vastaa yksikössä m/s.",
       "answer": 343,
       "unit": "m/s",
       "tolerance": 0.02,

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d9a1ceac8bb57130
+CONTENT-HASH: b53793e3100be832
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d9a1ceac8bb57130
 - none
 
 ## Checked
-- Batch delta review: tension, friction, curve-design, loop and banked-road instructions and their solutions; what to compute stays clear.
+- Batch delta review: Judged the "Nopeuden korotus toiseen potenssiin" feedback (L12-L368), each checked against its task: the listed wrong value does omit the square of v. Also the 9 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

@@ -31,7 +31,7 @@
     {
       "id": "fy5-8-L1-04",
       "level": 1,
-      "text": "Kuvaajassa on jousta venyttävä voima $F_\\text{v}$ jousen venymän $x$ funktiona. Lue kuvaajasta kaksi suoran pistettä. Kuinka suuri on jousen jousivakio?",
+      "text": "Kuvaaja esittää jousta venyttävää voimaa $F_\\text{v}$ jousen venymän $x$ funktiona. Lue kuvaajasta kaksi suoran pistettä. Kuinka suuri on jousen jousivakio?",
       "figure": "fy5-8/ex-suora",
       "answer": 60.0,
       "unit": "N/m",

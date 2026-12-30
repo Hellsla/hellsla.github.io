@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d76651c97c00a82b
+CONTENT-HASH: 4aa8c295671fb956
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d76651c97c00a82b
 - none
 
 ## Checked
-- Batch delta review: all changed segments. Force is plotted against extension, so the slope is k; line B gives 25 N/m from both named points. Energy is the area of the triangle under the line. Doubled force and doubled extension still explain the fourfold energy; two springs at 12 N each are unambiguous.
+- Batch delta review: missing ½ (4.05; 250; 0.384; 0.367) and missing square of the extension (13.5; 30; 2.4) recomputed, each matches its feedback; "opiskelija" for "oppilas" (2 segments): the same person throughout the set, errors attributed as before, no number changed.
