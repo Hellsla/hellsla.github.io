@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 79a29c48d4d84b6a
+CONTENT-HASH: 21720c9dd863b052
 
 ## Blocking
 - none
 
 ## Polish
-- lesson.md:117 and kalvot.json:14 — singular "sekä rintamaa että seinää kuvaavaa suoraa" followed by "niiden" — "Kun rintamaa kuvaavaa ja seinää kuvaavaa suoraa käännetään 90°"
+- none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson, kalvot); experiment 1 at 390 px (italics render).
+- Batch delta review: kalvot.json L14 and lesson.md L117, "rintamaa ja seinää kuvaavia suoria": correct agreement, same wording in both.

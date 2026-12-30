@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c2072a5bc715b21e
+CONTENT-HASH: 8f0a9caa1a0d1b31
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:330 — 'Toisen radan … ja toisen radan' is heavy when read aloud — 'Yhden radan säde on komeetan pienin etäisyys Auringosta ja toisen suurin.'
+- none
 
 ## Checked
-- Batch delta review: every changed segment judged from the diff (orbit questions, comet comparison task, satellite meeting task and ratio solutions); wording only, no capture opened.
+- Batch delta review: exercises.json L330, comet orbit radii wording: unambiguous.

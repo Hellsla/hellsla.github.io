@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 58cbb50585aa926b
+CONTENT-HASH: c6696bcf97cf577d
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 58cbb50585aa926b
 - none
 
 ## Checked
-- Batch delta review: Doppler options now grammatical answers to 'Millaisena', talla and näpätä terms consistent in the exercise files.
+- Batch delta review: solutions.md L293, L306: order-of-magnitude reasoning states the condition and the limit clearly.

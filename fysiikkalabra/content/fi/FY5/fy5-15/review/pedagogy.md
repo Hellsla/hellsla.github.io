@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8e57d90bd9a54b2d
+CONTENT-HASH: f402abe2bcf749a4
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 8e57d90bd9a54b2d
 - none
 
 ## Checked
-- Batch delta review: Judged the title "Selitä ja sovella" (L372) and the past-tense criteria L377-379.
+- Batch delta review: inquiry.json L376 past-tense criterion; kalvot L19 wording on the logarithmic scale.

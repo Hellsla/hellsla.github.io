@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1481d9b73ad29174
+CONTENT-HASH: 75bd23257a4e680a
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1481d9b73ad29174
 - none
 
 ## Checked
-- Batch delta review: Judged L157, L259 and L312 feedback against their tasks (hints guide without giving the value) and the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.
+- Batch delta review: solutions.md L130: unit conversion split into two sentences with its purpose kept.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8b2eafe3d0c4397b
+CONTENT-HASH: edfe8a2c6b865855
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 8b2eafe3d0c4397b
 - none
 
 ## Checked
-- Batch delta review: crane, Jupiter moons, spring graph, organ dose wording and solutions; tasks do not name the model.
+- Batch delta review: solutions.md L90: the cable turns the direction of motion; more precise.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b2e80950c7b65be1
+CONTENT-HASH: a313dcf3de6207f6
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: b2e80950c7b65be1
 - none
 
 ## Checked
-- Batch delta review: inquiry.json:272, one mutteri has one torque limit (30 Nm = Fr at all three grips), successes and failures separated by it; criteria 425-427 in the past tense, content unchanged.
+- Batch delta review: inquiry.json L272: one limiting moment separates the successful and failed attempts on the same nut; agrees with the model values 30 Nm and 80 to 40 Nm (recomputed).

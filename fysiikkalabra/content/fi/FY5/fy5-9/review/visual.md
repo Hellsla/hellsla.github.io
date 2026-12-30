@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0db6fdf72cd29652
+CONTENT-HASH: 5d19466570aa596f
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:494 — "epävarmuus, kun sitä verrataan kymmenen jakson mittaukseen" compares an uncertainty with a measurement — "Millainen hänen mittaamansa jaksonajan epävarmuus on, jos sitä verrataan kymmenen jakson mittauksesta saatavan jaksonajan epävarmuuteen?"
+- none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson, kalvot); theory-1280-1.
+- Batch delta review: inquiry.json prompt L494, comparison of the two period uncertainties: clear.

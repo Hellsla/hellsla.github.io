@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6059a5cb7b471929
+CONTENT-HASH: 910884b5c4526936
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:295 — "vain 16. osa" is awkward in running text — "vain kuudestoistaosa"
+- none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson and figure description, exit ticket, kalvot); Tutki 390 px part 1 (changed sentences, table).
+- Batch delta review: inquiry.json solution L295, the Järkevyys comparison "16-kertainen avustajan kohtaan verrattuna": clear.

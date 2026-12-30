@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1adae9487f191968
+CONTENT-HASH: e2befca0bbffc37e
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1adae9487f191968
 - none
 
 ## Checked
-- Batch delta review: 'the speed the circular orbit requires' sentences in theory and exit ticket; clearer.
+- Batch delta review: lesson.md L172: split sentence on the speed required by the circular orbit; "Silloin" keeps the link to constant distance.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3d0502897f5c86fb
+CONTENT-HASH: a313dcf3de6207f6
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:272 — "mutterin onnistuneet ja epäonnistuneet yritykset" sounds like attempts made by the nut — "onnistuneet ja epäonnistuneet avausyritykset"
+- none
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json and kalvot.json; captures regenerated for this hash, contact-1.
+- Batch delta review: inquiry.json L272, "saman mutterin ... avausyritykset": precise and idiomatic.

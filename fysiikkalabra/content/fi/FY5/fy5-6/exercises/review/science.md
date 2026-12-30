@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 41c25e175f3932cd
+CONTENT-HASH: 8f0a9caa1a0d1b31
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 41c25e175f3932cd
 - none
 
 ## Checked
-- Batch delta review: solutions.md:149, 24 h : 84.4 min ≈ 17, now said compared with what; exercises.json:145 table reference; "opiskelija" for "oppilas" (4 segments): the same person throughout the set, errors attributed as before, no number changed.
+- Batch delta review: exercises.json L330 (radii are the smallest and largest distance from the Sun; the ratio inner to outer 7.7 is unchanged) and solutions.md L386 (recomputed 1.98e20 N, below the limit 3.2, so 10^20 N).

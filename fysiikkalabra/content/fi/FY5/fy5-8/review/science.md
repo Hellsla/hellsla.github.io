@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: df201a092b6e4e0d
+CONTENT-HASH: 137319501fc5b081
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: df201a092b6e4e0d
 - none
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json: restoring direction, F ∝ x and E ∝ x² (factors 4 and 9), spring constant hint (80 N/m), hanging spring's resultant force, friction on the box, validity condition of the spring law.
+- Batch delta review: lesson.md L117: spring constants in a car suspension (tens of kN/m) and a toy (a few N/m) keep their magnitudes.

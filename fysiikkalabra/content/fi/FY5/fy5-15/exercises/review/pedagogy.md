@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6a23fa34f9153e14
+CONTENT-HASH: 7df871230bc9834f
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:379 — "siihen verrattuna" has a distant antecedent — "Pallon ala on $4\pi \approx 12{,}6$ kertaa $r^2$, noin $1260\,\text{m}^2$."
+- none
 
 ## Checked
-- Batch delta review: Judged exercises.json L379 area-factor feedback and solutions.md L128 "ideaalisen".
+- Batch delta review: exercises.json L108, L379 feedback (each still names the error) and solutions.md L315.

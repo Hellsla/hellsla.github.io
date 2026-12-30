@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 659c552c3b7f66ea
+CONTENT-HASH: ad2b6453aa28a6cb
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 659c552c3b7f66ea
 - none
 
 ## Checked
-- Batch delta review: Judged L45 and L156 feedback (which number is divided by which: does not state the answer), L141 table source, L180 guiding question, L338 wavelength feedback.
+- Batch delta review: exercises.json L150: graph of one string point's displacement; wording clearer.

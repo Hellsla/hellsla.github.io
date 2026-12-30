@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4aa8c295671fb956
+CONTENT-HASH: 6223710bf6a71888
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 4aa8c295671fb956
 - none
 
 ## Checked
-- Batch delta review: Judged "ovatko ... kertoimet" and "Venymän korotus toiseen potenssiin" feedback; the listed wrong values do omit the square of x. Also the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.
+- Batch delta review: exercises.json L34 graph task; solutions.md L149 grid-point choice.

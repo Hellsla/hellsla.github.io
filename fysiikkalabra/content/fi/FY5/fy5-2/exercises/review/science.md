@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e547d4e8b3bfb5fb
+CONTENT-HASH: 9180c231ecf0f7b1
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: e547d4e8b3bfb5fb
 - none
 
 ## Checked
-- Batch delta review: "opiskelija" for "oppilas" (3 segments): the same person throughout the set, errors attributed as before, no number changed.
+- Batch delta review: exercises.json L228: x is the position of the support on the ruler, as the table and the moment equation in the solution use it; mean mass 110 g unchanged.

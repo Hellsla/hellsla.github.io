@@ -46,7 +46,7 @@
 **Muunnokset:** Syvyys on metreinä ja $g$ yksikössä $\text{m/s}^2$, joten muunnoksia ei tarvita: $\sqrt{\text{m/s}^2 \cdot \text{m}} = \text{m/s}$.
 **Sijoitus:** $v = \sqrt{9{,}81\,\text{m/s}^2 \cdot 50\,\text{m}} = \sqrt{490{,}5\,\text{m}^2/\text{s}^2} = 22{,}15\,\text{m/s}$
 **Vastaus:** $22\,\text{m/s}$, kaksi merkitsevää numeroa kuten syvyydessä $50\,\text{m}$.
-**Järkevyys:** Nopeus on noin $80\,\text{km/h}$, paljon vähemmän kuin valtamerellä, jossa tsunami etenee neljän kilometrin syvyydessä noin $198\,\text{m/s}$. Valtameren syvyys on tähän verrattuna $80$-kertainen, joten aallon nopeus on valtamerellä noin $\sqrt{80} \approx 9$-kertainen: $198\,\text{m/s} : 9 \approx 22\,\text{m/s}$.
+**Järkevyys:** Nopeus on noin $80\,\text{km/h}$, paljon vähemmän kuin valtamerellä, jossa tsunami etenee neljän kilometrin syvyydessä noin $198\,\text{m/s}$. Valtameren syvyys on $80$-kertainen tämän kohdan syvyyteen verrattuna, joten aallon nopeus on valtamerellä noin $\sqrt{80} \approx 9$-kertainen: $198\,\text{m/s} : 9 \approx 22\,\text{m/s}$.
 
 ## fy5-17-L2-01
 **Annettu:** seismogrammi kuvaajana, $v_\text{P} = 7{,}0\,\text{km/s}$, $v_\text{S} = 4{,}0\,\text{km/s}$
@@ -213,7 +213,7 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Sijoitus:** Nopeudet ovat $v_1 = \sqrt{9{,}81 \cdot 4000}\,\text{m/s} = 198{,}1\,\text{m/s}$, $v_2 = 99{,}05\,\text{m/s}$ ja $v_3 = 22{,}15\,\text{m/s}$. Kulkuajat ovat $t_1 = 300\,000\,\text{m} : 198{,}1\,\text{m/s} = 1514\,\text{s}$, $t_2 = 1010\,\text{s}$ ja $t_3 = 903\,\text{s}$. Summa on $3427\,\text{s}$, joten $t = 3427\,\text{s} : 60\,\text{s/min} = 57{,}1\,\text{min}$.
 **Vastaus:** $57\,\text{min}$, kaksi merkitsevää numeroa kuten syvyyksissä ja osuuksien pituuksissa.
 **Järkevyys:** Koko matka on $420\,\text{km}$, joten keskinopeus on $$420\,000\,\text{m} : 3427\,\text{s} = 123\,\text{m/s}$$. Se on pienimmän ($22\,\text{m/s}$) ja suurimman ($198\,\text{m/s}$) nopeuden välissä ja lähempänä suuria nopeuksia, koska pisin osuus on syvää vettä.
-**Perustelu b-kohtaan:** Osuus 1 on $15$-kertainen osuuden 3 pituuteen verrattuna, mutta osuudella 3 nopeus on vain $22{,}15\,\text{m/s}$, ja osuuden 1 nopeus $198{,}1\,\text{m/s}$ on noin $9$-kertainen siihen verrattuna. Kulkuaika $903\,\text{s}$ on siksi $903\,\text{s} : 1514\,\text{s} = 0{,}60$ eli yli puolet osuuden 1 ajasta. Kaava käy viimeisellä osuudella, koska aallonpituus on yli $10\,\text{km}$ eli paljon suurempi kuin syvyys $50\,\text{m}$.
+**Perustelu b-kohtaan:** Osuuden 1 pituus on $15$-kertainen osuuden 3 pituuteen verrattuna, mutta nopeus vain noin $9$-kertainen ($198{,}1\,\text{m/s}$ ja $22{,}15\,\text{m/s}$). Kulkuaika $903\,\text{s}$ on siksi $903\,\text{s} : 1514\,\text{s} = 0{,}60$ eli yli puolet osuuden 1 ajasta. Kaava käy viimeisellä osuudella, koska aallonpituus on yli $10\,\text{km}$ eli paljon suurempi kuin syvyys $50\,\text{m}$.
 
 ## fy5-17-L1-09
 **Annettu:** taulukosta (MAFY-taulukko, Aaltoliike, Äänen nopeuksia eri väliaineissa, nesteet, vesi $0\,{}^\circ\text{C}$) äänen nopeus vedessä $v = 1402{,}4\,\text{m/s}$; kaiun kulkuaika $t = 20\,\text{ms}$

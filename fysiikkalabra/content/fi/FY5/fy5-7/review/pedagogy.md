@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 815d76acb3ea2b62
+CONTENT-HASH: e19cbfda72d7dd15
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 815d76acb3ea2b62
 - none
 
 ## Checked
-- Batch delta review: Judged inquiry.json L63 feedback (measured peaks named explicitly) and the past-tense criteria L471-472.
+- Batch delta review: inquiry.json L470: past-tense criterion, consistent with its list.

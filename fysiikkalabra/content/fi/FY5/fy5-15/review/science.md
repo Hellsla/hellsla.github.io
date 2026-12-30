@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8e57d90bd9a54b2d
+CONTENT-HASH: f402abe2bcf749a4
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:376 — "Sanon, …" is still in the present tense while the other criteria are in the past — "Sanoin, …"
+- none
 
 ## Checked
-- Batch delta review: inquiry.json:372 heading; criteria 377-379, a quarter of the intensity is 10 dB·lg 4 ≈ 6 dB.
+- Batch delta review: inquiry.json L376 (tense only; area grows fourfold) and kalvot.json L19 (10^-12 to 1 W/m2 is 0 to 120 dB).

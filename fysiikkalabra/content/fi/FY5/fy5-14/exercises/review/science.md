@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 58cbb50585aa926b
+CONTENT-HASH: c6696bcf97cf577d
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 58cbb50585aa926b
 - none
 
 ## Checked
-- Batch delta review: all changed segments. Ambulance item: stem and four options fit together, answer equals the one correct option, feedback right. Even harmonics have a node at the plucking point and are not excited. Beat reasoning (wax lowers f_x) right. Factor-1000 and 2.0·10⁴ Hz feedback recomputed.
+- Batch delta review: solutions.md L293 and L306: powers of ten of f and v suffice for the estimate; recomputed 0.172 m, 1.7 is below the limit 3.2, so 10^-1 m.

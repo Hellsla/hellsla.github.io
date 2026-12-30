@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4f89a3d82b943e81
+CONTENT-HASH: 724c866c3479384f
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 4f89a3d82b943e81
 - none
 
 ## Checked
-- Batch delta review: Judged the past-tense criteria L215-218 and L472-475, and the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.
+- Batch delta review: inquiry.json L443: microphone delay prompt split into sentences; given data unchanged, answer not disclosed.

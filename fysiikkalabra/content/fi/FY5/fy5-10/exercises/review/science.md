@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 659c552c3b7f66ea
+CONTENT-HASH: ad2b6453aa28a6cb
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 659c552c3b7f66ea
 - none
 
 ## Checked
-- Batch delta review: mistakes recomputed: 10 = 2.5·4.0 and 0.4 = T/λ are wrong operations on the two numbers (right: 1.6 and 2.5 m/s); 0.75 m keeps λ although f is what stays constant; λ = v/f gives the low sound the longer wavelength; MAFY reference.
+- Batch delta review: exercises.json L150: the graph shows the displacement of one point against time; the quantity read, the answer 2.5 m/s and the feedback stay valid.

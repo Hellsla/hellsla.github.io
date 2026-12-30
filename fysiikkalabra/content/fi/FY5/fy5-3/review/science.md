@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5123eb834c17a920
+CONTENT-HASH: 1018639847497455
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:398 — "Sanon, …" is still in the present tense while the other criteria are in the past — "Sanoin, …"
+- none
 
 ## Checked
-- Batch delta review: inquiry.json:395 heading; criteria 399-400, tangential release unchanged.
+- Batch delta review: inquiry.json L398: tense only; release along the tangent, perpendicular to the wire.

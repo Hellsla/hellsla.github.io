@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 388563fff3828211
+CONTENT-HASH: 01bfbee186957ee3
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 388563fff3828211
 - none
 
 ## Checked
-- Batch delta review: Judged "ovatko ... kertoimet" feedback L6 and L35 and the table source L20.
+- Batch delta review: exercises.json L6 mistake feedback (names the missing square without giving the value); solutions.md L172, L200 chapter table references.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: df201a092b6e4e0d
+CONTENT-HASH: 137319501fc5b081
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: df201a092b6e4e0d
 - none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-8: the energy-factor question, the force-comparison instruction, the reworded hint against its task and solution, the criteria and the spring-constant sentences.
+- Batch delta review: lesson.md L117: spring-constant scale examples (car suspension, toy spring).

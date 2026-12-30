@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff6f513abf48d946
+CONTENT-HASH: a5966ab7f11b9929
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: ff6f513abf48d946
 - none
 
 ## Checked
-- Batch delta review: Judged exercises.json L156 table source wording.
+- Batch delta review: solutions.md L49 (depth ratio 80 and speed ratio 9 now have a named comparison) and L216 (length and speed ratios of sections 1 and 3 lead to the time ratio 0,60).

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8406b137142efc40
+CONTENT-HASH: 88e9bc4ea2156dff
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 8406b137142efc40
 - none
 
 ## Checked
-- Batch delta review: Judged the "Etäisyyden/Säteen korotus toiseen potenssiin" feedback (L11-L475), each checked against its task: the listed wrong value does omit that square.
+- Batch delta review: solutions.md L192, L409: acceleration ratio and order-of-magnitude limit still follow.

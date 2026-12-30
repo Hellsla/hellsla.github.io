@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f2e85392ae500e42
+CONTENT-HASH: df007cae2a6808b6
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f2e85392ae500e42
 - none
 
 ## Checked
-- Batch delta review: Judged L146 feedback (two machines louder than one, hint only) and L189 task text (same instants after the clap: clearer measuring condition).
+- Batch delta review: exercises.json L91: question on wall attenuation, data and task unchanged and clearer.

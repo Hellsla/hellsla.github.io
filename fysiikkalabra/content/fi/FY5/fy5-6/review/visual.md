@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e4b99d6d0028fb72
+CONTENT-HASH: 1cfec839ff2832f0
 
 ## Blocking
 - none
 
 ## Polish
-- lesson.md:144 — "lautasantenni tarvitsee suunnata" can read as the antenna needing to aim — "ja lautasantenni riittää suunnata siihen kerran"
+- none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson, exit ticket, kalvot); theory-1280-2.
+- Batch delta review: lesson.md L144, "riittää, että lautasantenni suunnataan siihen kerran": natural.

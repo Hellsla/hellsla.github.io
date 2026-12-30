@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4a4b378973d733df
+CONTENT-HASH: 5f83a0090b695593
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 4a4b378973d733df
 - none
 
 ## Checked
-- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json: direction of Δv (mid-interval radius), skidding path wider than the road with no outward force, centripetal force as a resultant, sources of the force, dip task with N = 3mg (15.3 m/s).
+- Batch delta review: inquiry.json L133: the enlarged car and arrows are still stated as a limit of the simulation picture.

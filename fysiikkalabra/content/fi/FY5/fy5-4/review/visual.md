@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 4a4b378973d733df
+VERDICT: PASS
+CONTENT-HASH: 5f83a0090b695593
 
 ## Blocking
-- [Major] inquiry.json:133 (Mallin oletukset) — "Auto ja nuolet on piirretty selvyyden vuoksi liian suuriksi rataan verrattuna" reads as "drawn too big", i.e. as a mistake — the student cannot tell that the enlargement is deliberate and the sentence is clumsy — write "Auto ja nuolet on selvyyden vuoksi piirretty rataan nähden suurennettuina, ja rata näkyy kuvassa aina samankokoisena."
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson, kalvot); theory-1280-1; inquiry.json:133 checked in source.
+- Batch delta review: inquiry.json model note L133, "piirretty suurennettuina rataan nähden": correct and clear.

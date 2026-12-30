@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e547d4e8b3bfb5fb
+CONTENT-HASH: 9180c231ecf0f7b1
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: e547d4e8b3bfb5fb
 - none
 
 ## Checked
-- Batch delta review: Judged the 3 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.
+- Batch delta review: exercises.json L228: finding the support position on the metre rule; data and question unchanged.

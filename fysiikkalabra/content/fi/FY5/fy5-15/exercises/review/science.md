@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6a23fa34f9153e14
+CONTENT-HASH: 7df871230bc9834f
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 6a23fa34f9153e14
 - none
 
 ## Checked
-- Batch delta review: exercises.json:379, 4π ≈ 12.6 times r² = 100 m² is about 1260 m², now said compared with what; solutions.md:128 wording.
+- Batch delta review: exercises.json L108 (two equal sources add 3 dB once) and L379 (recomputed area 1257 m2, 12.6 times the wrong 100 m2; the distractor value 10^-5 is right for that mistake); solutions.md L315. One correct option in each.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8406b137142efc40
+CONTENT-HASH: 88e9bc4ea2156dff
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 8406b137142efc40
 - none
 
 ## Checked
-- Batch delta review: all eight "square of the distance or radius missing" mistakes recomputed and each matches (0.3212; 500.5; 9026311; 12; 59.97; 0.1722; 10.54; 69312).
+- Batch delta review: solutions.md L192 (same force, Moon much lighter, acceleration ratio 81; recomputed 81.3) and L409 (recomputed 1.62 m/s2, below the limit 3.2, so 10^0 m/s2).

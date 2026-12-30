@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6fbd1ee9555fad5d
+CONTENT-HASH: 5d19466570aa596f
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:670 — "Kytken …" is still in the present tense while the other criteria are in the past — "Kytkin …"
+- none
 
 ## Checked
-- Batch delta review: criteria 393-396 and 667-669 in the past tense; controlled variables still asked for, energy ×4 with speed ×2 correct; "opiskelija" for "oppilas" (1 segments): the same person throughout the set, errors attributed as before, no number changed.
+- Batch delta review: inquiry.json L393, L494 (0.2 s against 0.02 s, tenfold; the comparison is now between the two period uncertainties, exactly one correct option), L668 and L670 (period independent of amplitude).

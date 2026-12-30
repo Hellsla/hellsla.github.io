@@ -6170,14 +6170,14 @@
   "tiedosto": "content/fi/FY5/fy5-17/exercises/solutions.md",
   "kohta": "katselmoijan parannus, kierros 3",
   "vanha": "Syvyys on $80$. osa syvän meren syvyydestä, joten syvän meren nopeus pitäisi jakaa noin luvulla $\\sqrt{80} \\approx 9$:",
-  "uusi": "Valtameren syvyys on tähän verrattuna $80$-kertainen, joten aallon nopeus on valtamerellä noin $\\sqrt{80} \\approx 9$-kertainen:"
+  "uusi": "Valtameren syvyys on $80$-kertainen tämän kohdan syvyyteen verrattuna, joten aallon nopeus on valtamerellä noin $\\sqrt{80} \\approx 9$-kertainen:"
  },
  {
   "id": "katselmointi/r3-11",
   "tiedosto": "content/fi/FY5/fy5-17/exercises/solutions.md",
   "kohta": "katselmoijan parannus, kierros 3",
   "vanha": "Osuuden 3 pituus on $15$. osa osuuden 1 pituudesta, mutta nopeus osuudella 3 on vain $22{,}15\\,\\text{m/s}$ eli noin $9$. osa nopeudesta $198{,}1\\,\\text{m/s}$.",
-  "uusi": "Osuus 1 on $15$-kertainen osuuden 3 pituuteen verrattuna, mutta osuudella 3 nopeus on vain $22{,}15\\,\\text{m/s}$, ja osuuden 1 nopeus $198{,}1\\,\\text{m/s}$ on noin $9$-kertainen siihen verrattuna."
+  "uusi": "Osuuden 1 pituus on $15$-kertainen osuuden 3 pituuteen verrattuna, mutta nopeus vain noin $9$-kertainen ($198{,}1\\,\\text{m/s}$ ja $22{,}15\\,\\text{m/s}$)."
  },
  {
   "id": "katselmointi/r3-12",

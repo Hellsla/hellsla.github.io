@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4aa8c295671fb956
+CONTENT-HASH: 6223710bf6a71888
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 4aa8c295671fb956
 - none
 
 ## Checked
-- Batch delta review: missing ½ (4.05; 250; 0.384; 0.367) and missing square of the extension (13.5; 30; 2.4) recomputed, each matches its feedback; "opiskelija" for "oppilas" (2 segments): the same person throughout the set, errors attributed as before, no number changed.
+- Batch delta review: exercises.json L34 (stretching force against extension, axes unchanged) and solutions.md L149 (both points are read at grid crossings; recomputed slope 25 N/m).

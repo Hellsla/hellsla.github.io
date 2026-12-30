@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0c5832128864f1be
+CONTENT-HASH: 1c60b5673611e5c3
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 0c5832128864f1be
 - none
 
 ## Checked
-- Batch delta review: Judged inquiry.json L98 choice text ("eli kaksinkertainen perustaajuus") and the past-tense criteria L459-461.
+- Batch delta review: inquiry.json L458: self-assessment criterion in past tense, consistent with its list.

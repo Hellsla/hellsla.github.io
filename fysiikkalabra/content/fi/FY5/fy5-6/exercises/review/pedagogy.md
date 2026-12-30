@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 41c25e175f3932cd
+CONTENT-HASH: 8f0a9caa1a0d1b31
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 41c25e175f3932cd
 - none
 
 ## Checked
-- Batch delta review: Judged L145 table source, solutions.md L149 comparison wording and the 4 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.
+- Batch delta review: exercises.json L330 hint-free description of the two circular orbits; solutions.md L386.

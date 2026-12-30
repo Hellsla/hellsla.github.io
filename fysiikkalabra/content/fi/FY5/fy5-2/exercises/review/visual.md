@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e547d4e8b3bfb5fb
+CONTENT-HASH: 9180c231ecf0f7b1
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:228 — 'Tuelle etsittiin kohta $x$' is slightly odd — 'Mitalta etsittiin tuen kohta $x$, jossa mitta pysyi vaakasuorassa.'
+- none
 
 ## Checked
-- Batch delta review: every changed segment judged from the diff (momenttiehto feedback, mitta experiment wording, tipping and ladder tasks, lever-ruler and centre-of-mass solutions); wording only, no capture opened.
+- Batch delta review: exercises.json L228, "Mitalta etsittiin tuen kohta": clear.

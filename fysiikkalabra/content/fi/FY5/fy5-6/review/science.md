@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d463ccde5cce9a07
+CONTENT-HASH: 1cfec839ff2832f0
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d463ccde5cce9a07
 - none
 
 ## Checked
-- Batch delta review: criteria 318 and 499, about 7.7 km/s at 400 km recomputed.
+- Batch delta review: inquiry.json L318 (recomputed 7.67 km/s at 400 km) and lesson.md L144 (one aiming of the dish suffices; recomputed altitude about 35 800 km for 23 h 56 min).

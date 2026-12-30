@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: df201a092b6e4e0d
+CONTENT-HASH: 137319501fc5b081
 
 ## Blocking
 - none
 
 ## Polish
-- lesson.md:117 — "jousituksen jousella jousivakio" is a tongue-twister — "Auton jousituksessa jousivakio voi olla ..., lelun jousessa vain ..."
+- none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson, kalvot); theory-1280-2.
+- Batch delta review: lesson.md L117, "jousituksessa ... jousessa": natural, parallel forms.

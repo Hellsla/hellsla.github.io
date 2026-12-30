@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 79a29c48d4d84b6a
+CONTENT-HASH: 21720c9dd863b052
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 79a29c48d4d84b6a
 - none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-11: the simulation instructions, the reflection and diffraction feedback, the wavefront definitions and the radius question.
+- Batch delta review: kalvot L14 and lesson L117: rotation argument for ray and normal reads correctly.

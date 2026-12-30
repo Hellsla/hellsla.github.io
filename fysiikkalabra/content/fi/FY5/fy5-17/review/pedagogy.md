@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5fe975830c55a6e8
+CONTENT-HASH: ced8f29969241bd6
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 5fe975830c55a6e8
 - none
 
 ## Checked
-- Batch delta review: Judged the past-tense criteria inquiry.json L336-339.
+- Batch delta review: inquiry.json L338: past-tense criterion, consistent with its list.

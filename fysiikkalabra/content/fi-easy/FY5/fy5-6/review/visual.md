@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1adae9487f191968
+CONTENT-HASH: e2befca0bbffc37e
 
 ## Blocking
 - none
 
 ## Polish
-- lesson.md:172 — two stacked relative clauses are heavy for selkosuomi — 'Satelliitin nopeus on juuri se, jonka ympyrärata tällä etäisyydellä vaatii. Silloin etäisyys keskipisteestä pysyy vakiona.'
+- none
 
 ## Checked
-- Batch delta review: every changed segment judged from the diff (orbit-speed sentence in lesson.md and exit ticket); wording only, no capture opened.
+- Batch delta review: lesson.md L172, the split into two sentences ("Silloin etäisyys...") reads clearly as the end of the condition list.

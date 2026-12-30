@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6e0f5c0007f91d85
+CONTENT-HASH: b6d4a87be0578552
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:185 — "joten aallonpituuden lukema riittää" is unclear — "joten riittää, että luet aallonpituuden lukeman"
+- none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson, exit ticket, kalvot); theory-1280-1.
+- Batch delta review: inquiry.json L185, "riittää, että luet aallonpituuden lukeman": correct, consistent second-person instruction.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d463ccde5cce9a07
+CONTENT-HASH: 1cfec839ff2832f0
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:318 — "omista lukemistani" can be misread as "my own reading" — "Kirjoitin ympyräradan nopeuden omien lukemieni perusteella, ..."
+- none
 
 ## Checked
-- Batch delta review: Judged the past-tense criteria inquiry.json L318 and L499.
+- Batch delta review: inquiry.json L318 criterion ("own readings"); lesson L144 geostationary dish sentence.

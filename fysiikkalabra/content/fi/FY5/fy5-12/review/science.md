@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: acb3b2b302d28288
+CONTENT-HASH: 19aa08d361913701
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: acb3b2b302d28288
 - none
 
 ## Checked
-- Batch delta review: inquiry.json:111 control name; criteria 426-429 in the past tense, conditions nλ and (n+½)λ unchanged.
+- Batch delta review: lesson.md L212: quotation marks only; path difference of one wavelength is constructive, odd halves destructive.

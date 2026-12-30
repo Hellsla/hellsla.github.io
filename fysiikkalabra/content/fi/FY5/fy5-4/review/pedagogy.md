@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4a4b378973d733df
+CONTENT-HASH: 5f83a0090b695593
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 4a4b378973d733df
 - none
 
 ## Checked
-- Batch delta review: every changed segment of fy5-4: the "loivemmin" wording (consistent across four places), the velocity-change direction paragraph, the centripetal-force sentences, the criteria and the seat-force task.
+- Batch delta review: inquiry.json L133: simulation description on enlarged car and arrows; clear.

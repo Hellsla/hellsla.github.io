@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1481d9b73ad29174
+CONTENT-HASH: 75bd23257a4e680a
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:130 — '$1\,\text{m} = 100\,\text{cm}$, jotta' gives an identity a purpose — '$\lambda$ muunnetaan senttimetreiksi, jotta sitä voi verrata rakojen leveyksiin.'
+- none
 
 ## Checked
-- Batch delta review: every changed segment judged from the diff (echo tasks, ripple-tank stems, diffraction ordering, sounding-depth and FM solutions); wording only, no capture opened.
+- Batch delta review: solutions.md L130, unit conversion in two sentences: clear, unit typography intact.

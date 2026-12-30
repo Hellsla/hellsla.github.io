@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5123eb834c17a920
+CONTENT-HASH: 1018639847497455
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 5123eb834c17a920
 - none
 
 ## Checked
-- Batch delta review: Judged the title "Selitä ja sovella" (L395) and the past-tense criteria L399-400.
+- Batch delta review: inquiry.json L398: past-tense criterion, consistent with its list.
