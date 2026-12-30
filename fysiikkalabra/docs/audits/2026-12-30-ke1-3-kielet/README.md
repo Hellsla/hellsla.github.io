@@ -1,8 +1,7 @@
 # ke1-3: kolme lausekorjausta ja käännökset (B 1183), 390 ja 1280 px
 
-- `fi-*`: kolme korjattua suomenkielistä kohtaa. Simulaation johdannosta on vain 390 px:n kuva.
-- `en-*`, `fi-easy-*`: liekkikokeen ja ionien kohdat. **Käännöksiä ei ole vielä katselmoitu loppuun**: englannin kemian katselmus on FAIL
-  (suomeksi jääneitä sanoja ja väärä painikkeen nimi), eikä korjauksia ole tehty (budjettiraja).
+- `fi-*`: kolme korjattua suomenkielistä kohtaa. Simulaation johdanto näkyy vain kapealla näytöllä (leveällä sivu piilottaa sen), joten siitä on vain 390 px:n kuva.
+- `en-*`, `fi-easy-*`: liekkikokeen ja ionien kohdat. Kaikkien kolmen kielen luku ja tehtävät ovat saaneet kemian, pedagogiikan ja ulkoasun PASSin.
 
 ## Jatkotyö suomenkieliseen lukuun (yksi pieni korjaus, odottaa opettajaa)
 
@@ -23,3 +22,12 @@ erikseen. Kukin ehdotus koskee kaikkia kolmea kieltä.
 6. **Tehtävän L3-04 kuvan kuvausteksti (ruudunlukija) kertoo vain näytteen X viivat.** Lisäys kuvaukseen: "Vedyn viivat ovat kohdissa 410, 434, 486 ja
    656 nanometriä, heliumin kohdissa 447, 502, 588 ja 668 nanometriä ja natriumin kohdassa 589 nanometriä." Kuvan kuvaus on osa suomenkielisen luvun
    sisältötiivistettä, joten muutos vaatisi uudet katselmukset kaikissa kielissä.
+7. **"Seuraavassa kuvassa" ei pidä paikkaansa leveällä näytöllä, ja kuorimallikuva käyttää oranssia ennen selitystä.** Ehdotus: lause "Uloimman kuoren
+   elektronit ovat kuvissa oransseja." ennen kuorimallikuvaa, ja ionikohdan lause pois.
+8. **"Massaluku kertoo protonit ja neutronit yhteensä"** (tehtävän vihje ja virhepalaute). Ehdotus: "Massaluku kertoo, montako protonia ja neutronia on yhteensä."
+9. **Liekkikokeen itsearviointi "Vertasin tuntematonta näytettä…"** ei koske opiskelijaa, joka ei nähnyt näytöstä (koordinaattori: jätetään nyt).
+10. **Pienempiä:** L2-07 on lähinnä muistamista (ehdotus: kysy K:n ja Ca:n kuorimallit ja miksi M-kuorelle jää kahdeksan); teorian "energiataso eli
+    tietty energian määrä" ja pohdintatehtävän vastauksen "energiatasolla" (ehdotus: "kuorella"); L1-05:n kaava vain toistaa periaatteen.
+
+Yhteinen käyttöliittymä (ei tämän luvun tiedosto): kokeen tilarivi sanoo "anna simulaation pyöriä", vaikka tämä simulaatio ei liiku.
+`content/en/courses.json` kutsuu lukua nimellä "The structure of the atom and the electron shell model", sivun otsikko on "Atomic structure and the electron shell model".
