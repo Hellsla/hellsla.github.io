@@ -140,7 +140,7 @@ def spring_graph():
     (not forced through the origin, meeting the T² axis a little above it) and the two points the slope is read from."""
     T2 = [(t / 10) ** 2 for t in T10]
     k, b = _fit(M_S, T2)
-    f = Fig("fy9-harjoituskoe-s10-graph", 430, "Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona "
+    f = Fig("fy9-harjoituskoe-s10-graph", 430, "Kuvaaja: jaksonajan neliö T² neliösekunteina punnuksen massan m funktiona "
             "kilogrammoina. Kuusi mittauspistettä massoilla 0,100–0,600 kg nousee suoraan. Sovitettu suora leikkaa "
             "pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja "
             "(0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg.")

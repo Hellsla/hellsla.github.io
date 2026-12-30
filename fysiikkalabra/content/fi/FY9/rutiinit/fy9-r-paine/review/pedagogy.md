@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 56337aaf03026271
+CONTENT-HASH: d61f1853d9eebf86
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Round 1 had no Blocking. Edits since (patja: floor supports mattress, rengas: 'osaan', ei-muunnoksia feedback now names kPa·cm² and no longer gives the multiplier 0,1) are correct in fi, en and fi-easy.
-- fi-easy still only slightly easier than fi.
+None.
 
 ## Checked
-- Packet regenerated; error values match feedback, seven steps, situation first, question last; en/fi-easy cut like fi.
+- 4 changed template rows read.
+- suction-cup tilanne and sanity range read.

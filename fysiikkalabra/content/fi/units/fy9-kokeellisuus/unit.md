@@ -152,7 +152,7 @@
 ## Ydinajatus
 
 ### Suunnitelma vastaa kuuteen kysymykseen
-Ylioppilaskokeen tehtävä ”suunnittele koe” arvostelee sen, voisiko toinen tehdä kokeen vastauksesi perusteella. Hyvä suunnitelma kertoo, **mitä muutetaan**, **mitä mitataan ja millä välineellä**, **mitä pidetään vakiona**, **montako mittausta ja toistoa tehdään**, **miten tulos lasketaan kuvaajasta** ja **mitkä virhelähteet ovat suurimmat ja miten niitä pienennetään**. Kokeessa muutetaan yhtä muuttujaa kerrallaan, koska muuten tuloksen muutoksen syytä ei voi päätellä.
+Ylioppilaskokeen tehtävässä ”suunnittele koe” arvioidaan, voisiko toinen tehdä kokeen vastauksesi perusteella. Hyvä suunnitelma kertoo, **mitä muutetaan**, **mitä mitataan ja millä välineellä**, **mitä pidetään vakiona**, **montako mittausta ja toistoa tehdään**, **miten tulos lasketaan kuvaajasta** ja **mitkä virhelähteet ovat suurimmat ja miten niitä pienennetään**. Kokeessa muutetaan yhtä muuttujaa kerrallaan, koska muuten tuloksen muutoksen syytä ei voi päätellä.
 
 ```pysahdy
 Miksi kokeessa muutetaan vain yhtä muuttujaa kerrallaan?
@@ -548,7 +548,7 @@ Jos muuttuisi kaksi muuttujaa yhtä aikaa, tuloksen muutoksen syytä ei voisi p�
 Satunnaisvirhe näkyy toistettujen tulosten hajontana, ja keskiarvossa sen vaikutus vaimenee. **Systemaattinen virhe** siirtää kaikkia tuloksia samaan suuntaan, eikä toistaminen poista sitä. Se paljastuu vertaamalla tunnettuun arvoon tai kuvaajasta: suora ei kulje origon kautta, vaikka mallin mukaan sen pitäisi.
 
 ```pysahdy
-Käsin otetun ajan kello näyttää sadasosasekunnit. Onko mittausepävarmuus siksi sadasosasekunnin luokkaa?
+Aika otetaan käsin kellolla, joka näyttää sadasosasekunnit. Onko mittausepävarmuus siksi sadasosasekunnin luokkaa?
 ---
 Ei ole. Resoluutio ei yksin kerro epävarmuutta, ja reaktioaika tekee käsin otetun ajan epävarmuudesta sekunnin kymmenesosien luokkaa.
 ```
@@ -642,7 +642,7 @@ Jos mallin mukaan suoran pitäisi kulkea origon kautta mutta $b$ poikkeaa selvä
 
 Tutkimuksen ketju on *tutkimuskysymys → koejärjestely ja mittausvälineen valinta → mitattavat ja vakioitavat suureet → tulosten käsittely → johtopäätös → luotettavuuden arviointi → menetelmän kehittäminen*. Taulukon ja kuvaajan taidot kerrataan yksikössä [*Mittaaminen, epävarmuus ja kuvaajat*](fy9-mittaaminen.html). Tässä harjoitellaan ketjun muita osia. Tehtävissä tuki vähenee: ensin ohjattu tehtävä, sitten tehtävä, jossa tunnistat itse tarvittavan taidon, ja lopuksi tehtävä toisesta moduulista.
 
-**Mittausvälineen valinta.** Valitse väline ja mittausalue niin, että suhteellinen epävarmuus $\varepsilon = \tfrac{\Delta x}{\bar{x}}$ jää pieneksi. Pieni suure mitataan tarkalla välineellä tai niin, että mitattava suure on suuri: lämpötilan muutos on kymmeniä kelvinejä eikä muutama. Erotuksen $T_2 - T_1$ epävarmuus on kahden lukeman epävarmuuden luokkaa.
+**Mittausvälineen valinta.** Valitse väline ja mittausalue niin, että suhteellinen epävarmuus $\varepsilon = \tfrac{\Delta x}{\bar{x}}$ jää pieneksi. Pieni suure mitataan tarkalla välineellä tai koe järjestetään niin, että mitattava suure on suuri: esimerkiksi lämpötilan annetaan nousta kymmeniä kelvinejä eikä vain muutama kelvin. Erotuksen $T_2 - T_1$ epävarmuus on kahden lukeman epävarmuuden luokkaa.
 
 **Johtopäätös.** Vertaa tulosta hypoteesiin epävarmuuden rajoissa. Jos vertailuarvo jää välin $\bar{x} \pm \Delta x$ sisään, mittaus tukee hypoteesia, mutta ei todista sitä. Jos arvo jää välin ulkopuolelle, hajonta ei selitä eroa, ja syynä on todennäköisesti systemaattinen virhe.
 
@@ -751,13 +751,13 @@ Keskiarvo on $\bar{c} = 4750\,\text{J/(kg}\cdot\text{K)}$ ja virhearvio $\Delta 
 
 | Virhelähde ja laji | Suunta ja suuruus |
 |---|---|
-| lämpöä siirtyy kupin seinästä ja pinnasta ympäristöön (systemaattinen) | $\Delta T$ jää liian pieneksi, joten $c$ tulee liian suureksi; veden saama energia on noin $15{,}8\,\text{kJ}$, joten noin $2{,}2\,\text{kJ}$ eli $12\,\%$ vastuksen $18{,}0\,\text{kJ}$:sta jää tulematta |
+| lämpöä siirtyy kupin seinästä ja pinnasta ympäristöön (systemaattinen) | $\Delta T$ jää liian pieneksi, joten $c$ tulee liian suureksi; veden saama energia on noin $15{,}8\,\text{kJ}$, joten noin $2{,}2\,\text{kJ}$ eli $12\,\%$ vastuksen $18{,}0\,\text{kJ}$:sta jää siirtymättä veteen |
 | lämpömittarin resoluutio (satunnainen) | molempiin suuntiin; $\varepsilon \approx 1{,}1\,\%$, ja keskiarvo vaimentaa |
 | ajanotto käsin (satunnainen) | $\tfrac{0{,}2\,\text{s}}{300\,\text{s}} \approx 0{,}07\,\%$, vähäinen |
 
 Lämpöhäviö on selvästi suurin. Sen näkee myös lämpötilan nousussa: minuutin välein vesi lämpeni $4{,}19$, $3{,}97$, $3{,}77$, $3{,}58$ ja $3{,}40\,\text{K}$, joten nousu hidastuu veden lämmetessä huoneenlämmön yli.
 
-**Menetelmän kehittäminen.** Kohdistetaan muutos lämpöhäviöön: laitetaan kuppiin kansi ja eristekerros ja aloitetaan lämpötilasta noin $10\,\text{K}$ huoneenlämpöä alempaa, jolloin vesi lämpenee huoneenlämmön molemmin puolin ja häviö pienenee. Aineistossa $\Delta T$ kasvaisi, kuvaajan kulmakerroin pysyisi lähes vakiona ja tulos lähestyisi taulukkoarvoa: keksityn mallin mukaan $\Delta T \approx 21{,}4\,\text{K}$, jolloin $c = \tfrac{18{,}0\,\text{kJ}}{0{,}200\,\text{kg} \cdot 21{,}4\,\text{K}} \approx 4200\,\text{J/(kg}\cdot\text{K)}$.
+**Menetelmän kehittäminen.** Kohdistetaan muutos lämpöhäviöön: laitetaan kuppiin kansi ja eristekerros ja aloitetaan lämpötilasta, joka on noin $10\,\text{K}$ huoneenlämpöä alempi, jolloin vesi lämpenee huoneenlämmön molemmin puolin ja häviö pienenee. Aineistossa $\Delta T$ kasvaisi, kuvaajan kulmakerroin pysyisi lähes vakiona ja tulos lähestyisi taulukkoarvoa: keksityn mallin mukaan $\Delta T \approx 21{,}4\,\text{K}$, jolloin $c = \tfrac{18{,}0\,\text{kJ}}{0{,}200\,\text{kg} \cdot 21{,}4\,\text{K}} \approx 4200\,\text{J/(kg}\cdot\text{K)}$.
 
 ## Taitopolku: fysikaaliset piirrokset
 
@@ -766,7 +766,7 @@ Piirros arvostellaan sen mukaan, mitä siinä pitää näkyä. Luettelo kertoo, 
 **voimakuvio**
 
 - Näkyviin: vain kappale suorakulmiona; jokainen voima nuolena otekohdastaan, nimettynä ja oikeaan suuntaan; tasaisessa liikkeessä nuolet kumoavat toisensa
-- Yleinen puute: paino tai tukivoima puuttuu, kitka väärään suuntaan, ”liikevoima”, tukivoima yhtä pitkä kuin paino aina
+- Yleinen puute: paino tai tukivoima puuttuu, kitka väärään suuntaan, ”liikevoima”, tukivoima piirretty aina yhtä pitkäksi kuin paino
 - Harjoittele luvussa: [*Voimakuvio ja voimien yhteisvaikutus*](fy4-5.html), [*Kappaleen tasapaino: voimat ja momentit*](fy5-2.html)
 
 **kytkentäkaavio**

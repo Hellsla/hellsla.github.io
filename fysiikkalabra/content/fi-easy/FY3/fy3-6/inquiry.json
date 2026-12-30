@@ -330,7 +330,7 @@
       "choices": [
         {
           "text": "$50\\,{}^\\circ\\text{C}$, koska lämpötila asettuu alkulämpötilojen keskiarvoon.",
-          "feedback": "Keskiarvo toimisi vain, jos vettä olisi yhtä paljon. Kylmässä vedessä on kolme kertaa enemmän massaa. Siksi sen lämpötila muuttuu vähemmän. Lämpötila asettuu siihen, missä kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama."
+          "feedback": "Keskiarvo toimisi vain, jos vettä olisi yhtä paljon. Kylmää vettä on kolminkertainen määrä. Siksi sen lämpötila muuttuu vähemmän. Lämpötila asettuu siihen, missä kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama."
         },
         {
           "text": "$35\\,{}^\\circ\\text{C}$, koska luovutettu ja vastaanotettu lämpömäärä ovat yhtä suuret ja kylmää vettä on enemmän.",
@@ -373,13 +373,13 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Suuren järven rannalla syksyn yöt ovat usein lauhempia ja kevään päivät viileämpiä kuin kaukana sisämaassa. Selitä ilmiö. Käytä käsitteitä ominaislämpökapasiteetti ja lämpömäärä.",
       "criteria": [
-        "Sanon, että veden ominaislämpökapasiteetti on suuri, noin viisinkertainen hiekkaan tai maahan verrattuna.",
-        "Käytän yhtälöä $Q = cm\\Delta T$: sama lämpömäärä muuttaa veden lämpötilaa vähän, ja jäähtyessään vesi luovuttaa paljon lämpöä jokaista kelviniä kohti.",
-        "Kytken järven ympäristöön: syksyllä järvi luovuttaa lämpöä ilmaan, keväällä se sitoo lämpöä ja lämpenee hitaasti.",
-        "Mainitsen, että järvessä on myös paljon vettä, joten sen lämpökapasiteetti $C = cm$ on suuri."
+        "Kerroin, että veden ominaislämpökapasiteetti on suuri, noin viisinkertainen hiekkaan tai maahan verrattuna.",
+        "Käytin yhtälöä $Q = cm\\Delta T$: sama lämpömäärä muuttaa veden lämpötilaa vähän, ja jäähtyessään vesi luovuttaa paljon lämpöä jokaista kelviniä kohti.",
+        "Yhdistin järven ympäristöön: syksyllä järvi luovuttaa lämpöä ilmaan, keväällä se sitoo lämpöä ja lämpenee hitaasti.",
+        "Mainitsin, että järvessä on myös paljon vettä, joten sen lämpökapasiteetti $C = cm$ on suuri."
       ],
       "model": "Veden ominaislämpökapasiteetti, $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, on noin viisinkertainen hiekkaan verrattuna. Lisäksi järvessä on valtava määrä vettä. Siksi järven lämpökapasiteetti $C = cm$ on hyvin suuri. Yhtälön $Q = cm\\Delta T$ mukaan suuri lämpömäärä muuttaa sen lämpötilaa vain vähän. Kesällä järvi varastoi paljon energiaa. Syksyllä se jäähtyy hitaasti ja luovuttaa lämpöä rannan ilmaan, joten yöt ovat lauhempia. Keväällä järvi on vielä kylmä ja lämpenee hitaasti, joten se jäähdyttää rannan ilmaa. Maa sen sijaan lämpenee ja jäähtyy nopeasti.",
       "optional": true

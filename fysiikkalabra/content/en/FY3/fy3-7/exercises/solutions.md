@@ -344,7 +344,7 @@ s &= \dfrac{19\,910\,\text{J}}{0.100\,\text{kg}} \\
 
 **Reasonableness:** Solidification lasts $27.7\,\text{min}$, much longer than the $3\,\text{min}$ in which the liquid cools by $9.8\,\text{K}$.
 
-Comparison: if the same energy $19.9\,\text{kJ}$ cooled the liquid, the temperature would fall by $\dfrac{19\,910\,\text{J}}{2200\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.100\,\text{kg}} \approx 90\,\text{K}$, so a lot of energy is released in solidification. On the plateau the temperature does not fall, because solidification releases exactly the energy that the substance gives out to the surroundings: all the energy released goes to cover the losses to the surroundings.
+Comparison: if the same energy $19.9\,\text{kJ}$ cooled the liquid, the temperature would fall by $\dfrac{19\,910\,\text{J}}{2200\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.100\,\text{kg}} \approx 90\,\text{K}$, so a lot of energy is released in solidification. On the plateau the temperature does not fall, because solidification releases exactly the energy that the substance gives out to the surroundings: all the energy released is transferred to the surroundings.
 
 ## fy3-7-L3-05
 **Given:** milk $M = 0.300\,\text{kg}$, $T_0 = 20.0\,{}^\circ\text{C}$, final temperature $T = 65.0\,{}^\circ\text{C}$; steam at $100\,{}^\circ\text{C}$; no heat losses; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$

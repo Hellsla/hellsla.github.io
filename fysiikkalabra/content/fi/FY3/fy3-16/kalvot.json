@@ -91,7 +91,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "$1\\,\\text{kg}$:n $0$-asteisen jään sulattaminen vie yhtä paljon energiaa kuin $1\\,\\text{kg}$:n veden lämmittäminen kuinka monella kelvinillä?",
+     "p": "Kuinka monella kelvinillä $1\\,\\text{kg}$ vettä lämpenee samalla energialla, joka tarvitaan $1\\,\\text{kg}$:n $0$-asteisen jäämäärän sulattamiseen?",
      "f": false
     },
     {
@@ -404,7 +404,7 @@
   {
    "type": "ennusta",
    "id": "jaahdytys",
-   "title": "Glykoliseos veden tilalle: massavirta?",
+   "title": "Miten massavirta muuttuu, kun vesi vaihdetaan glykoliseokseen?",
    "box": "Ennusta",
    "cols": "c46",
    "left": [

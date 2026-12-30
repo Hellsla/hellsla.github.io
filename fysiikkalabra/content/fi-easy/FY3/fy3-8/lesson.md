@@ -34,12 +34,12 @@ Lämmetessä hiukkasten värähtely voimistuu. Silloin niiden keskimääräinen 
 ### Lämpölaajeneminen arjessa
 Muutos on pieni mutta voimakas. Teräksinen sauva pitenee vain noin sadastuhannesosan pituudestaan jokaista kelviniä kohti. Jos sauvan päät on kiinnitetty, laajeneva teräs työntää niitä valtavalla voimalla. Siksi pitkissä rakenteissa on liikuntasaumoja eli rakoja, jotka antavat rakenteen laajeta. Sillan teräskansi on talvipakkasella lyhyempi kuin kesähelteellä. Kampamainen liitos sillan päässä antaa kannen liikkua vapaasti. Samasta syystä sähkölinjat roikkuvat helteellä alempana kuin pakkasella.
 
-Ajatellaan kappaletta, joka lämpenee tasaisesti, saa laajentua vapaasti ja jonka aine on samanlaista joka suuntaan. Se laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa. Myös reikä levyssä suurenee, kun levy lämpenee. Tätä käytetään kutistusliitoksessa. Kuumennettu teräsrengas pujotetaan akselille. Kun se jäähtyy, se puristuu tiukasti kiinni.
+Ajatellaan kappaletta, joka lämpenee tasaisesti, saa laajentua vapaasti ja jonka aine on samanlaista joka suuntaan. Se laajenee kaikkiin suuntiin samassa suhteessa, aivan kuin valokuvaa suurennettaisiin. Myös reikä levyssä suurenee, kun levy lämpenee. Tätä käytetään kutistusliitoksessa. Kuumennettu teräsrengas pujotetaan akselille. Kun se jäähtyy, se puristuu tiukasti kiinni.
 
 ```pysahdy
 Teräslevyssä on pyöreä reikä. Levy lämpenee. Pieneneekö vai suureneeko reikä?
 ---
-Reikä suurenee. Tasaisesti lämpenevä teräslevy laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa.
+Reikä suurenee. Tasaisesti lämpenevä teräslevy laajenee kaikkiin suuntiin samassa suhteessa, aivan kuin valokuvaa suurennettaisiin.
 ```
 
 ### Eri aineiden lämpölaajeneminen
@@ -66,7 +66,7 @@ Pituuden muutos saadaan, kun uudesta pituudesta vähennetään alkuperäinen pit
 ```latex
 \Delta l = l - l_0 = \alpha l_0 \Delta T
 ```
-Kaavasta näkyy, että muutos on verrannollinen alkuperäiseen pituuteen. Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä, joten se pitenee kaksi kertaa enemmän. Jäähtyessä $\Delta T$ on negatiivinen, joten myös $\Delta l$ on negatiivinen eli kappale lyhenee.
+Kaavasta näkyy, että muutos on verrannollinen alkuperäiseen pituuteen. Kaksi kertaa niin pitkässä sauvassa on kaksi kertaa niin paljon hiukkasvälejä, joten se pitenee kaksi kertaa niin paljon. Jäähtyessä $\Delta T$ on negatiivinen, joten myös $\Delta l$ on negatiivinen eli kappale lyhenee.
 
 Nesteiden (ja vakiopaineessa kaasujen) tilavuus lasketaan samalla tavalla:
 ```kaavat

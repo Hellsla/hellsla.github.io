@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bd448ce48335f77b
+CONTENT-HASH: f6b09fb4f733e095
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] exit-ticket.json, question 2 answer — "… $V_2 : T_2$ kelvinlämpötiloilla" is slightly compressed — "…, kun lämpötilat ilmaistaan kelvineinä".
+None.
 
 ## Checked
-- batch delta review: open-exit-1280 (new question and opened answer; layout, typography and calculation rows fine).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+Diff; kuvat: teoria 1280.

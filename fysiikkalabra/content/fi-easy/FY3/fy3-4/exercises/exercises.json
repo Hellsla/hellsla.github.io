@@ -83,7 +83,7 @@
     {
       "id": "fy3-4-L1-08",
       "level": 1,
-      "text": "Oppilas väittää: ”Järvessä $10\\,\\text{m}$:n syvyydessä kokonaispaine on kaksi kertaa niin suuri kuin $5\\,\\text{m}$:n syvyydessä, koska syvyys on kaksinkertainen.” Mikä virhe päättelyssä on?",
+      "text": "Opiskelija väittää: ”Järvessä $10\\,\\text{m}$:n syvyydessä kokonaispaine on kaksi kertaa niin suuri kuin $5\\,\\text{m}$:n syvyydessä, koska syvyys on kaksinkertainen.” Mikä virhe päättelyssä on?",
       "kind": [
         "error",
         "concept"
@@ -125,11 +125,11 @@
       "choices": [
         {
           "text": "$10^{5}\\,\\text{Pa}$",
-          "feedback": "Tämä on ilmanpaineen suuruusluokka. Se vastaa vain noin $10\\,\\text{m}$:n vesipatsasta. Paine kasvaa syvyyden mukana, ja $1{,}0\\,\\text{km}$ on sata kertaa syvempi kuin $10\\,\\text{m}$."
+          "feedback": "Tämä on ilmanpaineen suuruusluokka. Se vastaa vain noin $10\\,\\text{m}$:n vesipatsasta. Paine kasvaa syvyyden mukana, ja $1{,}0\\,\\text{km}$ on satakertainen syvyys $10\\,\\text{m}$:iin verrattuna."
         },
         {
           "text": "$10^{6}\\,\\text{Pa}$",
-          "feedback": "Tämä vastaa noin $100\\,\\text{m}$:n syvyyttä. Kilometri on siis muunnettu metreiksi kymmenen kertaa liian pieneksi. Syvyys $1{,}0\\,\\text{km}$ on $1000\\,\\text{m}$, joten paine on kymmenen kertaa suurempi."
+          "feedback": "Tämä vastaa noin $100\\,\\text{m}$:n syvyyttä. Kilometri on siis muunnettu metreiksi kymmenen kertaa liian pieneksi. Syvyys $1{,}0\\,\\text{km}$ on $1000\\,\\text{m}$, joten paine on kymmenkertainen."
         },
         {
           "text": "$10^{7}\\,\\text{Pa}$",

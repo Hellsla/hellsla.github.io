@@ -10,7 +10,7 @@
    "kysymys": "Laske aallon nopeus.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $f={{f}}\\,\\text{Hz}$, $\\lambda={{lam}}\\,\\text{m}$. Kysytty: aallon nopeus $v$.",
-    "**Periaate.** Yhden jakson aikana aalto etenee yhden aallonpituuden, ja jaksoja on sekunnissa taajuuden ilmaisema määrä.",
+    "**Periaate.** Yhden jakson aikana aalto etenee yhden aallonpituuden, ja taajuus kertoo, montako jaksoa sekunnissa on.",
     "**Kaava.** $v=f\\lambda$",
     "**Muunnokset.** Ei tarvita: $\\text{Hz}=1/\\text{s}$, joten tulo on suoraan $\\text{m/s}$.",
     "**Sijoitus.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",

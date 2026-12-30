@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 18f3b93ced67f3e7
+CONTENT-HASH: 6deb7970cc4cf637
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- Kaikki muutokset (`inquiry.json`, `sovella/solutions.md`, `sovella/tasks.json`, `figures.json`) ovat yksikköineen-sanan kirjoitusasuja; kulmakertoimen ja vakiotermin merkitys, kaava m = ρV + m₀ ja yksikötön kulmakerroin (g/g) pitävät yhä yhtä tekstin kanssa.
+- Rows 8, 13, 25: (0.948 + 0.892)/2 = 0.920 exactly; area as the sum of products with the interval, right.
+- All changed easy-Finnish sentences read old against new. No statement became false and no condition was lost.

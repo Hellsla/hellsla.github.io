@@ -105,11 +105,11 @@
    ],
    "right": [
     {
-     "p": "Kaistan leveys on mittakaavassa teho.",
+     "p": "Kaistan leveys kuvaa tehoa mittakaavassa.",
      "f": false
     },
     {
-     "p": "Eniten menee **turbiinissa ja lauhduttimessa** (vastaus B).",
+     "p": "Eniten energiaa menee hukkaan **turbiinissa ja lauhduttimessa** (vastaus B).",
      "f": "h"
     },
     {
@@ -311,7 +311,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Yhden vaiheen hyötysuhdetta saadaan paremmaksi $0{,}02$. Mikä valinta lisää sähköä eniten?",
+     "p": "Yhden vaiheen hyötysuhdetta parannetaan $0{,}02$:lla. Mikä valinta lisää sähköä eniten?",
      "f": false
     },
     {

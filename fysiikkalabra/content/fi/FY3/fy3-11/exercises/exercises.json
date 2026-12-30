@@ -60,7 +60,7 @@
         },
         {
           "text": "Työ on janan pituus, koska työ riippuu vain tilavuuden muutoksesta eikä paineella ole merkitystä.",
-          "feedback": "Pituus on tilavuuden muutos $\\Delta V$, ei työ. Sama tilavuuden muutos tekee sitä suuremman työn, mitä suurempi paine on."
+          "feedback": "Pituus on tilavuuden muutos $\\Delta V$, ei työ. Kun tilavuuden muutos on sama, kaasu tekee sitä suuremman työn, mitä suurempi paine on."
         },
         {
           "text": "Työ on janan ja tilavuusakselin väliin jäävän suorakulmion ala, koska korkeus on paine ja leveys tilavuuden muutos.",
@@ -86,7 +86,7 @@
       "choices": [
         {
           "text": "Pumppu muuttaa sähköenergian monikertaiseksi lämmöksi, koska lämpökerroin kertoo, kuinka paljon uutta energiaa se tuottaa.",
-          "feedback": "Lämpökerroin kertoo vain, kuinka monta kertaa suuremman lämmön pumppu luovuttaa sisälle sähköön verrattuna. Energiaa ei synny, vaan lisälämpö tulee ulkoa."
+          "feedback": "Lämpökerroin kertoo vain, kuinka moninkertaisen lämmön pumppu luovuttaa sisälle käyttämäänsä sähköenergiaan verrattuna. Energiaa ei synny, vaan lisälämpö tulee ulkoa."
         },
         {
           "text": "Lämpöpumpun hyötysuhde on yli $100\\,\\%$, koska se on tehokkaampi kone kuin mikään lämpövoimakone.",
@@ -94,7 +94,7 @@
         },
         {
           "text": "Sähköenergia ja lämpö ovat eri asioita, joten niiden suuruuksia ei voi verrata keskenään energian säilymisen kannalta.",
-          "feedback": "Sekä sähköenergia että lämpö ovat energiaa ja mitataan jouleina tai kilowattitunteina, joten ne voi verrata. Säilyminen koskee niiden summaa."
+          "feedback": "Sekä sähköenergia että lämpö ovat energiaa ja mitataan jouleina tai kilowattitunteina, joten niitä voi verrata keskenään. Säilyminen koskee niiden summaa."
         },
         {
           "text": "Pumppu siirtää lämpöä ulkoilmasta sisälle, joten sisälle luovutettu energia on ulkoa otetun lämmön ja sähkön summa.",
@@ -123,7 +123,7 @@
       "unit": "J",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     }
   ],
@@ -201,7 +201,7 @@
       "id": "fy3-11-L2-06",
       "level": 2,
       "core": true,
-      "text": "Oppilas väittää: ”Kun lämpövoimakoneen kitka ja muut häviöt saadaan poistettua, kone voi muuttaa kaiken saamansa lämmön työksi, koska energia säilyy.” Mikä väitteessä on virheellistä?",
+      "text": "Opiskelija väittää: ”Kun lämpövoimakoneen kitka ja muut häviöt saadaan poistettua, kone voi muuttaa kaiken saamansa lämmön työksi, koska energia säilyy.” Mikä väitteessä on virheellistä?",
       "kind": [
         "error",
         "concept"
@@ -216,12 +216,12 @@
         },
         {
           "text": "Kone toistaa työnsä vain jäähdyttämällä kaasun, joten osa lämmöstä on aina luovutettava kylmempään ympäristöön.",
-          "feedback": "Oikein: kun mäntä palautetaan, kaasu on jäähdytettävä, ja jäähdytyksessä lämpöä siirtyy kylmempään. Siksi $Q_2 > 0$ ja hyötysuhde $\\eta = W/Q_1$ jää alle $100\\,\\%$:n.",
+          "feedback": "Oikein: kun mäntä palautetaan, kaasu on jäähdytettävä, ja jäähdytyksessä lämpöä siirtyy kylmempään ympäristöön. Siksi $Q_2 > 0$ ja hyötysuhde $\\eta = W/Q_1$ jää alle $100\\,\\%$:n.",
           "correct": true
         },
         {
           "text": "Väite on oikein, jos kone on riittävän suuri, koska suuressa koneessa kitkan osuus jää mitättömäksi.",
-          "feedback": "Koneen koko ei poista rajaa. Vaikka kitka olisi nolla, lämpöä on luovutettava kylmempään, joten hyötysuhde jää alle $100\\,\\%$:n."
+          "feedback": "Koneen koko ei poista rajaa. Vaikka kitka olisi nolla, lämpöä on luovutettava kylmempään ympäristöön, joten hyötysuhde jää alle $100\\,\\%$:n."
         },
         {
           "text": "Väite on oikein, jos polttoaineen lämpöarvo on riittävän suuri, koska silloin lämpöä on aina yli tarpeen.",
@@ -289,7 +289,7 @@
       "choices": [
         {
           "text": "Koneen A",
-          "feedback": "Tämä pitää suurempaa otettua lämpöä parempana. Hyötysuhde ei mittaa sitä, kuinka paljon lämpöä kone ottaa, vaan kuinka suuri osa otetusta lämmöstä muuttuu työksi."
+          "feedback": "Tässä vastauksessa ajatellaan, että suurempi otettu lämpö on parempi. Hyötysuhde ei mittaa sitä, kuinka paljon lämpöä kone ottaa, vaan kuinka suuri osa otetusta lämmöstä muuttuu työksi."
         },
         {
           "text": "Koneen B",
@@ -298,7 +298,7 @@
         },
         {
           "text": "Hyötysuhteet ovat yhtä suuret",
-          "feedback": "Tämä olettaa, että sama työ tarkoittaa samaa hyötysuhdetta. Hyötysuhteeseen vaikuttaa myös otettu lämpö: koneella A $\\eta = 0{,}30$ ja koneella B $\\eta = 0{,}40$."
+          "feedback": "Tässä vastauksessa oletetaan, että sama työ tarkoittaa samaa hyötysuhdetta. Hyötysuhteeseen vaikuttaa myös otettu lämpö: koneella A $\\eta = 0{,}30$ ja koneella B $\\eta = 0{,}40$."
         }
       ],
       "reason_prompt": "Mikä perustelu selittää vastauksesi?",

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: f7b78295d4155fb1
+CONTENT-HASH: 11183ebd5853bef1
 
-Delta review, round 3: changes of claude/fy9-vastausrajat against #2039 (8255b78357), fi-easy fy9-moderni: Sovella s5 a and s8 d tolerances, the accepted range of s5 a, and the Hubble sentence in unit.md. Other content was not re-assessed.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,6 @@ None.
 None.
 
 ## Checked
-- s5 a: rubric and solution give 150-156 s, which matches tolerance 0.02 on 153 s; 151 s (two-point method) is accepted and 157 s (background not subtracted) is rejected.
-- s8 d: tolerance 0.02 accepts 23,6 and 24 cm and rejects 23 cm, as the round-up rule in the rubric requires.
-- unit.md now says that d in Hubble's law is the distance of the galaxy; this closes the earlier polish point.
-- Captures opened: the fi Hubble paragraph at 360 px; others not opened.
+- 19 changed fi-easy rows in the list read.
+- Criteria, s1, s2, s8, s9 rows and the dose wording read.
+- Round 2 change: cyan line, s7 d ratio wording read; easier than before.

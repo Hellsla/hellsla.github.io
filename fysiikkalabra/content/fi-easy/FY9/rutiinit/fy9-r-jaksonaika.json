@@ -56,7 +56,7 @@
  },
  "virheet": {
   "jakso10-ei-jaettu": "Tulos on koko mittausaika. Jaksonaika on yhden heilahduksen kesto. Jaa kokonaisaika heilahdusten määrällä: $T=t/N$.",
-  "jakso10-jaettu-9": "Jakajana on $N-1$. Jakajan pitää olla mitattujen heilahdusten määrä $N=10$, ei sitä yhtä pienempi luku.",
+  "jakso10-jaettu-9": "Jakajana on $N-1$. Jakajan pitää olla mitattujen heilahdusten määrä $N=10$, ei yhtä pienempi luku.",
   "jakso10-kerrottu": "Aika on kerrottu heilahdusten määrällä. Yhden heilahduksen aika on lyhyempi kuin kokonaisaika. Tulos pienenee: $T=t/N$.",
   "jakso20-ei-jaettu": "Tulos on koko mittausaika. Jaksonaika on yhden heilahduksen kesto. Jaa kokonaisaika heilahdusten määrällä: $T=t/N$.",
   "jakso20-jaettu-10": "Jakajana on 10, mutta heilahduksia mitattiin 20. Jaa kokonaisaika mitattujen heilahdusten määrällä $N=20$.",

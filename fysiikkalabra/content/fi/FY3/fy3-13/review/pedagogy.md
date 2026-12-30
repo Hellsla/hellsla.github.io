@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bba40c308eef4ff7
+CONTENT-HASH: ab5ff47c0c132bf7
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md, uncertainty paragraph: "suurempaa poikkeamaa siitä" is hard to parse; write "suurempaa välin päätepisteen poikkeamaa parhaan suoran arvosta".
+None.
 
 ## Checked
-batch delta review: "noin" in the check option, its distractor feedback (now agrees with the lesson's best-line rule) and the new condition on half-width uncertainty against the worked example and solutions.
+Epävarmuusselitys, ennusteet, palautteet, siirtotehtävä, kriteerit ja kuvaa ympäröivä ratkaisuteksti.

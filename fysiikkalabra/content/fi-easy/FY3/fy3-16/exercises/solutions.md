@@ -6,7 +6,7 @@
 **Muunnokset:** Lämpötilan muutos on sama celsiusasteina ja kelvineinä: $\Delta T = 300\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 280\,\text{K}$. Lopuksi $1\,\text{MJ} = 10^6\,\text{J}$.
 **Sijoitus:** $Q = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 20\,\text{kg} \cdot 280\,\text{K} = 4\,480\,000\,\text{J} = 4{,}48\,\text{MJ}$
 **Vastaus:** $4{,}5\,\text{MJ}$. Vastaus on annettu kahdella merkitsevällä numerolla, koska massa $20\,\text{kg}$ tunnetaan kahden numeron tarkkuudella.
-**Järkevyys:** Arvio: $800 \cdot 20 \cdot 300\,\text{J} \approx 4{,}8\,\text{MJ}$. Tulos on siis oikeaa kokoluokkaa. $Q$ on positiivinen, koska kivet lämpenevät. Saman massan veden lämmittäminen yhtä paljon vaatisi noin viisinkertaisen energian. Veden $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ on nimittäin noin viisi kertaa suurempi.
+**Järkevyys:** Arvio: $800 \cdot 20 \cdot 300\,\text{J} \approx 4{,}8\,\text{MJ}$. Tulos on siis oikeaa kokoluokkaa. $Q$ on positiivinen, koska kivet lämpenevät. Saman massan veden lämmittäminen yhtä paljon vaatisi noin viisinkertaisen energian. Veden $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ on nimittäin noin viisinkertainen kivien ominaislämpökapasiteettiin verrattuna.
 
 ## fy3-16-L1-02
 **Annettu:** vesi $m = 0{,}20\,\text{kg}$, jo kiehumispisteessä $100\,{}^\circ\text{C}$. Taulukosta $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$.
@@ -332,7 +332,7 @@ Yhteensä $Q = 21{,}32 \cdot 10^{9}\,\text{J}$, ja teho $P = \dfrac{21{,}32 \cdo
 **Muunnokset:** Ei tarvita. Luku $r$ on yksikössä $\text{kJ/kg}$ ja massa on kilogrammoina. Tulos tulee suoraan kilojouleina.
 **Sijoitus:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}30\,\text{kg} = 678\,\text{kJ}$
 **Vastaus:** $Q \approx 680\,\text{kJ}$. Vastaus annetaan kahdella merkitsevällä numerolla, kuten massa $0{,}30\,\text{kg}$. Arvo $r = 2260\,\text{kJ/kg}$ on MAFY-taulukosta (aineiden olomuodon muutokset, vesi). Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Karkea arvio: $$\begin{aligned} &2300\,\text{kJ/kg} \cdot 0{,}3\,\text{kg} \\ &\approx 690\,\text{kJ} \end{aligned}$$. Höyrystyminen sitoo yli viisi kertaa enemmän lämpöä kuin saman veden lämmittäminen $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen. Lämmittämiseen kuluisi $$\begin{aligned} &0{,}30\,\text{kg} \cdot 4{,}19\,\text{kJ/(kg}\cdot\text{K)} \cdot 100\,\text{K} \\ &\approx 126\,\text{kJ} \end{aligned}$$. Siksi veden höyrystäminen vaatii paljon enemmän energiaa kuin sen lämmittäminen.
+**Järkevyys:** Karkea arvio: $$\begin{aligned} &2300\,\text{kJ/kg} \cdot 0{,}3\,\text{kg} \\ &\approx 690\,\text{kJ} \end{aligned}$$. Höyrystyminen sitoo yli viisi kertaa niin paljon lämpöä kuin saman veden lämmittäminen $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen. Lämmittämiseen kuluisi $$\begin{aligned} &0{,}30\,\text{kg} \cdot 4{,}19\,\text{kJ/(kg}\cdot\text{K)} \cdot 100\,\text{K} \\ &\approx 126\,\text{kJ} \end{aligned}$$. Siksi veden höyrystäminen vaatii paljon enemmän energiaa kuin sen lämmittäminen.
 
 ## fy3-16-L2-09
 **Annettu:** kuvaajasta luettuna lämpötila nousee pisteestä $(0\,\text{s};\ 20\,{}^\circ\text{C})$ pisteeseen $(180\,\text{s};\ 60\,{}^\circ\text{C})$. Lisäksi $m = 2{,}0\,\text{kg}$ ja $P = 400\,\text{W}$.

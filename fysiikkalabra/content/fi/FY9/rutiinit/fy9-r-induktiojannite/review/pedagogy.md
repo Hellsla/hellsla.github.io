@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 54e3e61d32be65d4
+CONTENT-HASH: 6eb49ab386663228
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Järkevyys steps check units and trend only, not the size of the value.
+None.
 
 ## Checked
-Round 2 delta (diff from 923a5309, fi, fi-easy, en); one skill per card, feedback unchanged; rebuilt 360 px captures sampled. Round 1 Blocking withdrawn: `kentta` fits at 360 px in all three languages (it was seen on stale captures). fi-easy now says 'kierrosten tasoa' and explains magnetic flux; narrower flux range in the template builds (check ok, 900 rows).
+- 2 changed template rows read.
+- millitesla feedback read.

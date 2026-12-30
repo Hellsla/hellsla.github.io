@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 553d021587d0ef4b
+CONTENT-HASH: 0edeef67ee6867b1
 
-Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Shares recomputed: the pie counts 4, 9, 24, 25, 27, 22, 24, 25 (160 in all) round to 3, 6, 15, 16, 17, 14, 15, 16 %, which add up to 102 %. The new sentence and its reason are right and agree with the figure and its aria-label.
-- `figures.json`: only the Finnish keys changed, the English texts are the same.
+- Round 5, testi-16 (small lamp on a battery): ammeter in series and voltmeter in parallel is still the only correct option; the feedback on the other three (meter resistances, short circuit) holds for this circuit.

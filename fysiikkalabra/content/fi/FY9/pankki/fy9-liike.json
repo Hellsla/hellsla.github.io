@@ -33,7 +33,7 @@
         "**Kuvaajan lukeminen:** suora kulkee pisteen $(4\\,\\text{s};\\,10\\,\\text{m})$ kautta ja lähtee origosta, joten $\\Delta s = 10\\,\\text{m}$ ja $\\Delta t = 4\\,\\text{s}$.",
         "**Periaate:** tasaisessa liikkeessä nopeus on (t,s)-kuvaajan suoran kulmakerroin: $v = \\dfrac{\\Delta s}{\\Delta t}$.",
         "**Sijoitus:** $v = \\dfrac{10\\,\\text{m}}{4\\,\\text{s}} = 2{,}5\\,\\text{m/s}$.",
-        "**Järkevyys:** $2{,}5\\,\\text{m/s}$ on $9\\,\\text{km/h}$, mikä on reipas kävelyvauhti."
+        "**Järkevyys:** $2{,}5\\,\\text{m/s}$ on $9\\,\\text{km/h}$, mikä on kävelijälle hyvin nopea vauhti."
       ]
     },
     {
@@ -261,7 +261,7 @@
       "mistakes": [
         {
           "value": 2.0,
-          "feedback": "Nopeus on negatiivinen: paikka pienenee, joten kärry liikkuu valitun suunnan vastaan."
+          "feedback": "Nopeus on negatiivinen: paikka pienenee, joten kärry liikkuu valittua suuntaa vastaan."
         },
         {
           "value": -8.0,
@@ -346,7 +346,7 @@
         "**Annettu ja kysytty:** $v_0 = 0$, $v = 90\\,\\text{km/h}$, $\\Delta t = 10\\,\\text{s}$; kysytään $a$.",
         "**Periaate:** $a = \\dfrac{\\Delta v}{\\Delta t}$. Muunnos: $90\\,\\text{km/h} = \\dfrac{90}{3{,}6}\\,\\text{m/s} = 25\\,\\text{m/s}$.",
         "**Sijoitus:** $a = \\dfrac{25\\,\\text{m/s} - 0}{10\\,\\text{s}} = 2{,}5\\,\\text{m/s}^2$.",
-        "**Järkevyys:** henkilöauto kiihtyy tyypillisesti muutaman $\\text{m/s}^2$, joten arvo on järkevä."
+        "**Järkevyys:** henkilöauton kiihtyvyys on tyypillisesti muutama $\\text{m/s}^2$, joten arvo on järkevä."
       ]
     },
     {
@@ -360,15 +360,15 @@
       "review": [
         "fy4-2"
       ],
-      "nimi": "Jarruttava pyöräilijä",
-      "kysymys": "Pyöräilijän nopeus on $20\\,\\text{m/s}$ ja hän jarruttaa kiihtyvyydellä $-4{,}0\\,\\text{m/s}^2$ ajan $3{,}0\\,\\text{s}$. Laske nopeus jarrutuksen jälkeen.",
+      "nimi": "Jarruttava moottoripyöräilijä",
+      "kysymys": "Moottoripyöräilijän nopeus on $20\\,\\text{m/s}$ ja hän jarruttaa kiihtyvyydellä $-4{,}0\\,\\text{m/s}^2$ ajan $3{,}0\\,\\text{s}$. Laske nopeus jarrutuksen jälkeen.",
       "answer": 8.0,
       "unit": "m/s",
       "tolerance": 0.01,
       "mistakes": [
         {
           "value": 32,
-          "feedback": "Vähensit negatiivisen kiihtyvyyden, eli laskit sen nopeuteen positiivisena. Hidastuvassa liikkeessä $a<0$ ja nopeus pienenee."
+          "feedback": "Käytit kiihtyvyyttä positiivisena, joten nopeus kasvoi. Hidastuvassa liikkeessä $a<0$ ja nopeus pienenee."
         },
         {
           "value": 17,
@@ -379,7 +379,7 @@
         "**Annettu ja kysytty:** $v_0 = 20\\,\\text{m/s}$, $a = -4{,}0\\,\\text{m/s}^2$, $t = 3{,}0\\,\\text{s}$; kysytään $v$.",
         "**Periaate:** vakiokiihtyvyydellä $v = v_0 + at$.",
         "**Sijoitus:** $v = 20\\,\\text{m/s} + (-4{,}0\\,\\text{m/s}^2)\\cdot 3{,}0\\,\\text{s} = 8{,}0\\,\\text{m/s}$.",
-        "**Järkevyys:** nopeus pienenee, koska kiihtyvyys on liikettä vastaan, ja on yhä positiivinen eli pyöräilijä liikkuu vielä."
+        "**Järkevyys:** nopeus pienenee, koska kiihtyvyys on liikettä vastaan, ja on yhä positiivinen eli moottoripyöräilijä liikkuu vielä."
       ]
     },
     {
@@ -399,7 +399,7 @@
         {
           "text": "Länteen, koska kiihtyvyys osoittaa nopeuden muutoksen suuntaan.",
           "correct": true,
-          "feedback": "Oikein. Nopeus pienenee itään, joten nopeuden muutos osoittaa länteen."
+          "feedback": "Oikein. Itään suuntautuva nopeus pienenee, joten nopeuden muutos osoittaa länteen."
         },
         {
           "text": "Itään, koska auto liikkuu itään.",
@@ -413,7 +413,7 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** auto liikkuu itään ja hidastuu; kysytään kiihtyvyyden suunta.",
         "**Periaate:** $\\overline{a} = \\dfrac{\\Delta\\overline{v}}{\\Delta t}$, joten $\\overline{a}$ osoittaa nopeuden muutoksen suuntaan.",
-        "**Päätelmä:** nopeus itään pienenee, joten $\\Delta\\overline{v}$ ja $\\overline{a}$ osoittavat länteen."
+        "**Päätelmä:** itään suuntautuva nopeus pienenee, joten $\\Delta\\overline{v}$ ja $\\overline{a}$ osoittavat länteen."
       ]
     },
     {
@@ -507,7 +507,7 @@
         },
         {
           "text": "Nopeus pienenee, koska pisteet ovat tiheässä.",
-          "feedback": "Pisteet ovat yhtä pitkin ajoin. Matka kasvaa joka välillä enemmän, joten nopeus ei pienene."
+          "feedback": "Pisteiden aikavälit ovat yhtä pitkät. Matka kasvaa joka välillä enemmän, joten nopeus ei pienene."
         },
         {
           "text": "Nopeus kasvaa, koska matka kasvaa joka aikavälillä enemmän.",
@@ -588,7 +588,7 @@
       ],
       "ratkaisu": [
         "**Kuvaajan lukeminen:** akselit ovat aika $\\text{s}$ ja nopeus $\\text{m/s}$, joten pinta-alan yksikkö on $\\text{m/s}\\cdot\\text{s} = \\text{m}$.",
-        "**Periaate:** tasaisessa liikkeessä $s = vt$ on suorakulmion ala; muuttuvassa nopeudessa pinta-ala summaa pienet matkat.",
+        "**Periaate:** tasaisessa liikkeessä $s = vt$ on suorakulmion ala; kun nopeus muuttuu, pinta-ala on lyhyiden aikavälien matkojen summa.",
         "**Päätelmä:** pinta-ala kertoo kuljetun matkan eli siirtymän."
       ]
     },
@@ -613,7 +613,7 @@
         },
         {
           "text": "Muovipallo, koska se on kevyempi.",
-          "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Tyhjiössä molemmat kiihtyvät arvolla $g$."
+          "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Tyhjiössä molempien kiihtyvyys on $g$."
         },
         {
           "text": "Ne osuvat yhtä aikaa, koska kiihtyvyys on molemmilla $g$.",
@@ -622,7 +622,7 @@
         }
       ],
       "ratkaisu": [
-        "**Annettu ja kysytty:** kaksi eri massaista palloa putoaa tyhjiössä; kysytään, kumpi osuu ensin.",
+        "**Annettu ja kysytty:** kaksi erimassaista palloa putoaa tyhjiössä; kysytään, kumpi osuu ensin.",
         "**Periaate:** $\\Sigma F = mg$ ja $\\Sigma F = ma$, joten $a = g$ riippumatta massasta.",
         "**Päätelmä:** kummankin kiihtyvyys on $9{,}81\\,\\text{m/s}^2$ ja korkeus sama, joten ne osuvat yhtä aikaa."
       ]
@@ -691,7 +691,7 @@
         }
       ],
       "ratkaisu": [
-        "**Kuvaajan lukeminen:** nopeus kasvaa suoraan $2{,}0\\,\\text{m/s}$:sta $7{,}0\\,\\text{m/s}$:iin ajassa $5{,}0\\,\\text{s}$.",
+        "**Kuvaajan lukeminen:** nopeus kasvaa tasaisesti $2{,}0\\,\\text{m/s}$:sta $7{,}0\\,\\text{m/s}$:iin ajassa $5{,}0\\,\\text{s}$.",
         "**Periaate:** matka on (t,v)-kuvaajan alle jäävä pinta-ala. Kun nopeus kasvaa tasaisesti, $s = \\dfrac{v_0 + v}{2}\\,t$.",
         "**Sijoitus:** $s = \\dfrac{2{,}0\\,\\text{m/s} + 7{,}0\\,\\text{m/s}}{2}\\cdot 5{,}0\\,\\text{s} = 22{,}5\\,\\text{m}$.",
         "**Järkevyys:** matka on alku- ja loppunopeudella laskettujen $10\\,\\text{m}$:n ja $35\\,\\text{m}$:n välissä."
@@ -801,7 +801,7 @@
         "**Kuvaajan lukeminen:** hetkellä $0{,}15\\,\\text{s}$ matka on $0{,}128\\,\\text{m}$ ja hetkellä $0{,}35\\,\\text{s}$ matka on $0{,}646\\,\\text{m}$.",
         "**Periaate:** keskinopeus on matkan muutos jaettuna ajalla: $\\bar{v} = \\dfrac{\\Delta s}{\\Delta t}$.",
         "**Sijoitus:** $\\bar{v} = \\dfrac{0{,}646\\,\\text{m} - 0{,}128\\,\\text{m}}{0{,}35\\,\\text{s} - 0{,}15\\,\\text{s}} = \\dfrac{0{,}518\\,\\text{m}}{0{,}20\\,\\text{s}} = 2{,}59\\,\\text{m/s}$.",
-        "**Järkevyys:** vapaassa pudotuksessa $v = gt$, ja keskiajan $0{,}25\\,\\text{s}$ nopeus on $9{,}81\\,\\text{m/s}^2\\cdot 0{,}25\\,\\text{s} \\approx 2{,}5\\,\\text{m/s}$, mikä täsmää."
+        "**Järkevyys:** vapaassa pudotuksessa $v = gt$, ja aikavälin keskihetkellä $0{,}25\\,\\text{s}$ nopeus on $9{,}81\\,\\text{m/s}^2\\cdot 0{,}25\\,\\text{s} \\approx 2{,}5\\,\\text{m/s}$, mikä täsmää."
       ]
     },
     {
@@ -818,7 +818,7 @@
       ],
       "figure": "fy4-12/ei-kohtaa",
       "nimi": "Auto ja pyöräilijä",
-      "kysymys": "Kuvaajassa on auton A ja pyöräilijän B paikka ajan funktiona. Kohtaavatko ne jossakin hetkessä $t \\ge 0$?",
+      "kysymys": "Kuvaajassa on auton A ja pyöräilijän B paikka ajan funktiona. Kohtaavatko ne jollakin hetkellä $t \\ge 0$?",
       "choices": [
         {
           "text": "Eivät, koska B on edellä ja liikkuu nopeammin, joten etumatka vain kasvaa.",
@@ -887,7 +887,7 @@
         "fy4-2"
       ],
       "nimi": "Kaivon syvyys",
-      "kysymys": "Kivi pudotetaan levosta kaivoon ja se osuu veteen $1{,}8\\,\\text{s}$ kuluttua. Ääneen kuluvaa aikaa ja ilmanvastusta ei oteta huomioon. Laske vedenpinnan etäisyys kaivon suulta.",
+      "kysymys": "Kivi pudotetaan levosta kaivoon ja se osuu veteen $1{,}8\\,\\text{s}$:n kuluttua. Aikaa, joka kuluu äänen matkaan ylös, ja ilmanvastusta ei oteta huomioon. Laske vedenpinnan etäisyys kaivon suulta.",
       "answer": 15.8922,
       "unit": "m",
       "tolerance": 0.02,
@@ -961,7 +961,7 @@
       "choices": [
         {
           "text": "Nolla, koska nopeus on silloin nolla.",
-          "feedback": "Nopeus on nolla vain sillä hetkellä, mutta se muuttuu koko ajan. Kiihtyvyys on nopeuden muutos, ja se on $g$."
+          "feedback": "Nopeus on nolla vain sillä hetkellä, mutta se muuttuu koko ajan. Kiihtyvyys on nopeuden muutos aikaa kohti, ja se on $g$."
         },
         {
           "text": "$9{,}81\\,\\text{m/s}^2$ alaspäin, koska vain painovoima vaikuttaa.",
@@ -976,7 +976,7 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** pallo huipulla, $v = 0$; kysytään kiihtyvyys.",
         "**Periaate:** vain painovoima vaikuttaa, joten $\\Sigma\\overline{F} = m\\overline{g}$ ja $\\overline{a} = \\overline{g}$ koko lennon ajan.",
-        "**Päätelmä:** $a = 9{,}81\\,\\text{m/s}^2$ alaspäin. Nopeus kääntyy ylöspäin-suunnasta alaspäin, koska kiihtyvyys ei ole nolla."
+        "**Päätelmä:** $a = 9{,}81\\,\\text{m/s}^2$ alaspäin. Nopeuden suunta vaihtuu ylöspäin osoittavasta alaspäin osoittavaksi, koska kiihtyvyys ei ole nolla."
       ]
     }
   ]

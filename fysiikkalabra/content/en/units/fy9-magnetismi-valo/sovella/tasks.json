@@ -1401,7 +1401,7 @@
           "id": "c",
           "kind": "word",
           "points": 5,
-          "text": "Explain the direction of the induced current in the different intervals. How does the value zero of the flux, at the moment when the flux changes its sign, affect the current?",
+          "text": "Explain the direction of the induced current in the different intervals. What happens to the current at the moment when the flux is zero and changes its sign?",
           "hints": [
             "What does Lenz's law say about the effect of the induced current on the change of the flux? In which interval is there no current at all?",
             "By Lenz's law the magnetic field of the induced current opposes the change of the flux. In each interval work out whether the flux increases or decreases and in which direction it points.",
@@ -2119,7 +2119,7 @@
           "kind": "calc",
           "check": false,
           "points": 3,
-          "text": "The magnetic field is uniform only over a length of $4.6\\,\\text{cm}$ of the conductor. Calculate the magnetic flux density using this and estimate how much the result changes compared with part b.",
+          "text": "A more careful measurement shows that only a $4.6\\,\\text{cm}$ length of the conductor is in the magnetic field. Calculate the magnetic flux density using this and estimate how much the result changes compared with part b.",
           "hints": [
             "What length of the conductor belongs in the calculation of the force?",
             "Only the part of the conductor that is in the field experiences the magnetic force, so $l = 0.046\\,\\text{m}$."

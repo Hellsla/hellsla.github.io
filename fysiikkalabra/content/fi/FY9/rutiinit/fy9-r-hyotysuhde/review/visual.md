@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 936fd942be63a3ec
+CONTENT-HASH: 517196f8a592e894
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] assets/pics/fy9/fy9-rutiini-hyotysuhde.webp: the arrowheads are barely wider than the thick shafts, so W_o and W_a read as bars with a small tip. Make the heads clearly wider.
+None.
 
 ## Checked
-- Delta review (error-value formulas, two range limits, hand tests, generated rows); only the fi 360 px capture was looked at (card after one wrong check, solution open). The supplied capture lacked the picture (stale `pics/fy9` in the capture folder), so the card was re-rendered with the repository picture. Numbers, units and picture correct; nothing clipped.
-- Other languages unchanged, not re-checked.
+- Read 3 changed rows (fi): virheet/hy-eta-ei-prosentteja; virheet/hy-hyoty-ei-prosentteja; virheet/hy-otto-ei-prosentteja.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

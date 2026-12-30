@@ -141,7 +141,7 @@ $$
 **Muunnokset:** Kaikki energiat ovat megawattitunteina, ja lämpökerroin on yksikötön. Muunnoksia ei siis tarvita.
 **Sijoitus:** $W = \dfrac{16{,}0\,\text{MWh}}{2{,}50} = 6{,}40\,\text{MWh}$, joten $\Delta E = Q_2 = 16{,}0\,\text{MWh} - 6{,}40\,\text{MWh} = 9{,}60\,\text{MWh}$, eli suoraan $\Delta E = Q_1\left(1 - \dfrac{1}{\varepsilon}\right) = 16{,}0\,\text{MWh} \cdot 0{,}600 = 9{,}60\,\text{MWh}$
 **Vastaus:** $9{,}60\,\text{MWh}$ sekä säästettyä sähköä että ulkoilmasta otettua lämpöä, kolme merkitsevää numeroa. Pumpun sähkö $6{,}40\,\text{MWh}$ on laskettu lämmöntarpeesta $16{,}0\,\text{MWh}$. Se ei ole erillinen mittaus, joten erotussääntöä ei käytetä. Tulos on tulo $Q_1\left(1 - \tfrac{1}{\varepsilon}\right)$. Sen numerot rajoittavat lämmöntarve $16{,}0\,\text{MWh}$ ja lämpökerroin $2{,}50$ (kumpikin kolme numeroa).
-**Järkevyys:** Säästetty sähkö on täsmälleen ulkoilmasta tuotu lämpö. Pumppu käyttää vain $\tfrac{1}{2{,}50} = 40\,\%$ sähköstä. Taseen tarkistus: taloon tulee $$\begin{aligned} &9{,}60\,\text{MWh} + 6{,}40\,\text{MWh} \\ &= 16{,}0\,\text{MWh} \end{aligned}$$. Pumppu ei ole ikiliikkuja. Se ei luo energiaa vaan siirtää lämpöä sähkön avulla kylmästä lämpimään.
+**Järkevyys:** Säästetty sähkö on täsmälleen ulkoilmasta tuotu lämpö. Pumppu käyttää vain $\tfrac{1}{2{,}50} = 40\,\%$ siitä sähköstä, jonka suora sähkölämmitys kuluttaisi. Taseen tarkistus: taloon tulee $$\begin{aligned} &9{,}60\,\text{MWh} + 6{,}40\,\text{MWh} \\ &= 16{,}0\,\text{MWh} \end{aligned}$$. Pumppu ei ole ikiliikkuja. Se ei luo energiaa vaan siirtää lämpöä sähkön avulla kylmästä lämpimään.
 
 ## fy3-11-L3-03
 **Annettu:** polttoaineen tilavuus $V = 6{,}00\,\textsf{l}$ matkalla $s = 100\,\text{km}$ (kulutuksen vertailumatka), nopeus $v = 80{,}0\,\tfrac{\text{km}}{\text{h}}$; bensiinin tiheys $\rho = 0{,}750\,\tfrac{\text{kg}}{\textsf{l}}$ ja lämpöarvo $H = 43{,}0\,\tfrac{\text{MJ}}{\text{kg}}$; hyötysuhde $\eta = 28{,}0\,\% = 0{,}280$
@@ -213,7 +213,7 @@ Muilla kuormilla lasketaan samalla tavalla: $20{,}0\,\text{kW}$ antaa $21{,}2\,\
 **Järkevyys:** Hyötysuhde on alle $100\,\%$ ja dieselmoottoreille tyypillisellä alueella $20$–$40\,\%$. Se kasvaa kuorman mukana ja pienenee taas suurimmalla kuormalla. Siksi maksimi on keskellä. Arvio: $\tfrac{60}{16 \cdot 43 / 3{,}6} = \tfrac{60}{191} \approx 0{,}31$.
 
 ## fy3-11-L2-06
-**Kysytty:** mikä oppilaan väitteessä lämpövoimakoneen hyötysuhteesta on virheellistä.
+**Kysytty:** mikä opiskelijan väitteessä lämpövoimakoneen hyötysuhteesta on virheellistä.
 **Periaate:** Lämpövoimakone ottaa lämmön $Q_1$ kuumasta lähteestä. Se tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$. Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan. Jäähdytyksessä lämpöä siirtyy kylmempään. Siksi $Q_2 > 0$ ja $\eta = W/Q_1 < 100\,\%$.
 **Mallivastaus:** Väite on virheellinen. Kone voi toistaa työnsä vain jäähdyttämällä kaasun. Siksi osa lämmöstä on aina luovutettava kylmempään ympäristöön. Energia kyllä säilyy, mutta se ei tarkoita, että kaikki lämpö voisi muuttua työksi. Osa lämmöstä siirtyy jäähdytyksessä ympäristöön. Kitkan poistaminen parantaa hyötysuhdetta, mutta raja ei poistu. Koneen koko tai polttoaineen lämpöarvo ei muuta tätä rajaa.
 

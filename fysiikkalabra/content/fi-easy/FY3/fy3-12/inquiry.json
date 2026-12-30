@@ -368,13 +368,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Ystäväsi väittää: ”Maapallo säteilee avaruuteen yhtä paljon energiaa kuin imee Auringosta, joten lisähiilidioksidi ei voi muuttaa sen lämpötilaa. Sitä paitsi kasvihuoneilmiö on kokonaan haitallinen.” Selitä energiatasapainon ja lämpösäteilyn avulla, mikä väitteessä on oikein ja mikä väärin.",
       "criteria": [
-        "Sanon, että tasapainossa tuleva ja lähtevä teho ovat yhtä suuret ja lämpötila pysyy vakiona.",
-        "Selitän, että lisähiilidioksidi imee enemmän maanpinnan lämpösäteilyä. Siksi avaruuteen lähtee hetkellisesti vähemmän kuin imeytyy.",
-        "Selitän, että maapallo lämpenee, kunnes se säteilee taas yhtä paljon kuin imee. Uusi tasapaino asettuu siis korkeampaan lämpötilaan.",
-        "Totean, että luonnollinen kasvihuoneilmiö pitää maanpinnan noin $+15\\,{}^\\circ\\text{C}$:ssa noin $-18\\,{}^\\circ\\text{C}$:n sijaan. Ongelma on sen voimistuminen."
+        "Kerroin, että tasapainossa tuleva ja lähtevä teho ovat yhtä suuret ja lämpötila pysyy vakiona.",
+        "Selitin, että lisähiilidioksidi imee enemmän maanpinnan lämpösäteilyä. Siksi avaruuteen lähtee hetkellisesti vähemmän kuin imeytyy.",
+        "Selitin, että maapallo lämpenee, kunnes se säteilee taas yhtä paljon kuin imee. Uusi tasapaino asettuu siis korkeampaan lämpötilaan.",
+        "Totesin, että luonnollinen kasvihuoneilmiö pitää maanpinnan noin $+15\\,{}^\\circ\\text{C}$:ssa noin $-18\\,{}^\\circ\\text{C}$:n sijaan. Ongelma on sen voimistuminen."
       ],
       "model": "Väitteen alkuosa pitää paikkansa tasapainotilassa. Kun maapallo säteilee avaruuteen yhtä suuren tehon kuin imee Auringosta, sen lämpötila pysyy vakiona. Tasapaino ei kuitenkaan ole pysyvä. Kun hiilidioksidia lisätään, ilmakehä imee enemmän maanpinnan lämpösäteilyä. Se säteilee osan siitä takaisin alas. Avaruuteen pääsee hetkellisesti vähemmän tehoa kuin maapallo imee. Ylimääräinen teho lämmittää meriä, maata ja ilmaa. Lämpimämpi maapallo säteilee enemmän. Lämpeneminen jatkuu, kunnes lähtevä teho on taas yhtä suuri kuin imeytyvä. Uusi tasapaino asettuu siis korkeampaan lämpötilaan. Kasvihuoneilmiö ei myöskään ole kokonaan haitallinen. Luonnollinen kasvihuoneilmiö nostaa maanpinnan keskilämpötilan noin $-18\\,{}^\\circ\\text{C}$:sta noin $+15\\,{}^\\circ\\text{C}$:een. Ongelma on sen voimistuminen ihmisen päästöjen vuoksi."
     },

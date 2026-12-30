@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 720f6a03ad4f3e79
+CONTENT-HASH: 1a471070efcd0e16
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-Rajakulmakuva renderöity (suomenkielinen lähde, 360 px; sama koordinaattimuutos kaikissa kielissä): merkintä α₁ > α_r on oman kaarensa vieressä tiheämmässä aineessa eikä peitä säteitä; α_r erillään. Ideaalinen muuntaja ja uusi vihje: termi sama kuin jakson muissa kohdissa.
+- 70 changed fi rows in the list read.
+- Hints s10-s15 still ask for the quantity without naming the result; s9 c question matches its new wording; criteria tickable.
+- Round 2 change: s15 d peak-to-rms sentence grammar corrected.

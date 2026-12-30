@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: a8198f179090f88d
+CONTENT-HASH: e309272d016989ec
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,7 +10,8 @@ None.
 None.
 
 ## Checked
-- Word diff of the answer sentences (fi, en, fi-easy): natural wording, LaTeX renders as written in source; generator diff (significant figures, tests, jousi ranges) changes numbers only. Source only: routine pages not screenshotted.
+- Read 9 changed rows (fi, fi-easy): variantit/jousi/ratkaisu/1; variantit/lampotila/ratkaisu/1; variantit/nopeus/ratkaisu/1; virheet/jousi-kaanteinen; virheet/jousi-origo and others.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4
