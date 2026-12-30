@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 27b428eedd0ad15c
+CONTENT-HASH: 98940367760e83eb
 
 ## Blocking
-None.
+(none)
 
 ## Polish
 - s1-b asks what E and R_s say about the battery, but no rubric criterion covers that interpretation.
 - s2-d solution says twice that a small overload need not blow the fuse soon.
 - s1 stem: the ryömiminen / ajautumisnopeus aside is not needed in the task.
 - s4-c: "kaksi merkitsevää numeroa kuten keston 1,0 ms tarkkuus" is clumsy.
+- s3-a solution — F = qE and G = mg are written in Periaate just before the model diagram — put the diagram first when the text is next edited.
 
 ## Checked
-Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. The removed intro sentence drops a general instruction; the reasonableness criterion remains visible in the rubric itself. Demand, rubrics and solutions are unchanged.
+Delta review of work item 117.4 only: task s3-a, its rubric (4 points), solution and model free-body diagram: the student draws alone, the diagram appears only in the solution, the task figure shows no forces; capture 3. Unchanged content carries the earlier reading.

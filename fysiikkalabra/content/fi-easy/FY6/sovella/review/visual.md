@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 468c81a63fedd000
+CONTENT-HASH: 3f9516bc9c75ab23
 
 ## Blocking
 None.
@@ -11,10 +11,7 @@ None.
 - [Minor] solutions.md s1 b Vastaus — only the first value is boxed, then a separate 'Ja …' sentence — give both values in one sentence.
 
 ## Checked
-- Full review, own captures of the built preview page (review/shots not opened): whole page at 390 px in four-column montages with every hint, solution and box open; layout overview at 1280 px.
-- All 4 figures: source circuit, U–I fit graph, lamp circuit, nozzle-plate field sketch.
-- Capture run: no horizontal overflow at 390 or 1280 px, no KaTeX errors.
-- Text diff since the previous report read and seen rendered; figures unchanged.
+- delta review of 117.4 (Sovella 3a, new free-body diagram): the diff; captures 3-fy6-sovella-3a task at 390 px and solution at 390 px (fi, en, fi-easy) and 1280 px. Earlier figures not re-opened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

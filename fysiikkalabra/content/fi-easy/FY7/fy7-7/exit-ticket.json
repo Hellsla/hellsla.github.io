@@ -9,6 +9,6 @@
   },
   {
     "q": "Generaattorin käämissä on $100$ kierrosta. Käämin pinta-ala on $0{,}020\\,\\text{m}^2$. Käämi pyörii $0{,}25\\,\\text{T}$:n magneettikentässä $12$ kierrosta sekunnissa. Pyörimisakseli on kohtisuorassa kenttää vastaan. Kuinka suuri on jännitteen huippuarvo eli suurin arvo? Mikä on jaksonaika?",
-    "a": "$e_0 = NBA \\cdot 2\\pi f = 100 \\cdot 0{,}25\\,\\text{T} \\cdot 0{,}020\\,\\text{m}^2 \\cdot 2\\pi \\cdot 12\\,\\text{Hz} \\approx 38\\,\\text{V}$ ja $T = 1 : f \\approx 83\\,\\text{ms}$. Jos saat noin $6\\,\\text{V}$, tekijä $2\\pi$ on unohtunut."
+    "a": "$$\\begin{aligned} e_0 &= NBA \\cdot 2\\pi f \\\\ &= 100 \\cdot 0{,}25\\,\\text{T} \\cdot 0{,}020\\,\\text{m}^2 \\\\ &\\cdot 2\\pi \\cdot 12\\,\\text{Hz} \\\\ &\\approx 38\\,\\text{V} \\end{aligned}$$ ja $T = 1 : f \\approx 83\\,\\text{ms}$. Jos saat noin $6\\,\\text{V}$, tekijä $2\\pi$ on unohtunut."
   }
 ]

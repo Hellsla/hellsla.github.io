@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 20909a0cc3734ea0
+CONTENT-HASH: 197b977e8320954d
 
 ## Blocking
-- None.
+None.
 
 ## Polish
 - None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-4-sim-390, fig-1–7-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+- delta review of 117.4 (new exit question): the diff; captures 4-fy6-4-pohdinta at 390 and 1280 px (fi, en, fi-easy), answer open. Earlier figures unchanged, not re-opened.

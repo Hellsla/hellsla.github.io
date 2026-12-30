@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 27b428eedd0ad15c
+CONTENT-HASH: 98940367760e83eb
 
 ## Blocking
 None.
 
 ## Polish
 - solutions.md, fy6-s4 d — "kondensaattorin varattu energia": energy is stored, charge is what a body is charged with — write "varastoitunut energia".
+- solutions.md, fy6-s3 a: the electric force is F in the text and F_s in the diagram; one symbol, or one sentence that they are the same force, would be clearer.
 
 ## Checked
-- Change since the last PASS: only the intro sentence asking for a reasonableness check is gone. The two remaining `reasonableness` criteria (s2 b, s4 c) are still earned by what the parts ask: compare with the rated power, compare with what a small battery can give.
-- All answers recomputed from the task data with my own formulas: s1 fit −1.194 V/A and 4.598 V, 4.6 V, 1.2 Ω, 2.0 W, 13 %, ±0.08 Ω, drift 0.06 Ω; s2 2.5 A, 16.7 W, 1.76 A, 18.7 W, 4.29 A, 8.6 V; s3 1.8e-7 N, 13.4 m/s, 14 %, 3.2e-9 N; s4 14.85 J, 6.86 J, 46.2 %, 26.4 A, 0.30 A. All agree.
-- s1: discharge while the current rises makes the slope too steep, so R_s is too large: right direction and size. Charge-carrier drift 0.07 mm/s recomputed.
-- s3: the measured 5 m/s fits air drag balancing the electric force for a drop of this mass.
-- s2 d: 1.36 times the fuse rating does not blow the fuse at once; stated correctly. s4 d: the body current is marked as an idealised estimate; the safety text is right.
-- Criteria add up to the parts' points; alternative methods are accepted; data marked as invented. Figures: code unchanged since the last PASS, captures not opened.
-- Hash the same at the start and at the end.
+- Delta review of 117.4: only the changed lines were judged, in context. The rest stands on the PASS of version 27b428eedd0ad15c.
+- s3 a recomputed: E = 3.0e5 V/m, F = 1.8e-7 N, weight 3.92e-9 N (2.2 %), field 0.10 of the dielectric strength. All agree.
+- Free-body diagram, from its SVG coordinates: electric force and weight down, air resistance up, against the motion; object is the droplet; no velocity drawn as a force. Electric force longer than air resistance fits a droplet still speeding up; the text says the arrows are not to scale.
+- Air resistance zero at the start and significant later agrees with part c (5.0 m/s against 13.4 m/s).
+- Criteria add up to 4 points, and each asks what the task asks. The accepted alternatives still fit.
+- Not done: the figure was not viewed as rendered.
+- Numbers of the changed files compared across fi, en and fi-easy by script: no difference.
