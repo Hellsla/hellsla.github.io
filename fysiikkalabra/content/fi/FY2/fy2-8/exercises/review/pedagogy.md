@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 938452c4e77d6402
+CONTENT-HASH: f7a90ac3612b6d15
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- "pakkasta 10 °C" corrects the double negative.
-- "Kuinka moninkertainen" forms agree with unit "kertaa" and the solutions.
-- Option feedback in L2-08 and L2-12 still names the error.
-- Reworded solutions are clearer; numbers unchanged.
-- Emissions chart legible; colour backed by legend and values.
+compact delta review: items 16 and 17, rounding reason and part e answer match the question.

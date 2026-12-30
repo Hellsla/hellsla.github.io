@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f2ff6fd3d20ba663
+CONTENT-HASH: 53846f541886cd9f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-compact delta review: 0.90 : 0.33 = 2.727, so 2.7-fold for equal nominal power and time, as the task asks; life-cycle emissions of the annual output is the right quantity in c).
+compact delta review: item 13: Sunday 8.4 - 3.5 - 5.4 = -0.5 GW is a surplus, as the model answer c says.

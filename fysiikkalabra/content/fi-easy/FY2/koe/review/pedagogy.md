@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4fe2680cba359dc1
+CONTENT-HASH: 390c82c2dfa0b316
 
 ## Blocking
 
 ## Polish
-- "saadaan polkemisessa hyödyksi" olisi luontevampi.
+
 
 ## Checked
-compact delta review: kaksi virkettä selkeitä.
+compact delta review: item 18, task 6d names the quantities to calculate.

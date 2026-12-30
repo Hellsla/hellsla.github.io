@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d612d9af06c7fa72
+CONTENT-HASH: 9f2198062ae1699e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-compact delta review: fuel is storable and water can be collected in a reservoir, wind and solar radiation cannot be stored; the transportability and order-of-magnitude sentences are correct.
+compact delta review: item 12: P = E : t = 1.6 MW; energy times time is not a power.

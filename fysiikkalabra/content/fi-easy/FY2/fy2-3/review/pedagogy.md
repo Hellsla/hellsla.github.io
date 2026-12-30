@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6879788bcf7dda5b
+CONTENT-HASH: d2fa9253c436e1d0
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 6879788bcf7dda5b
 
 
 ## Checked
-compact delta review: "$30\,\text{vrk}$:n ajan" oikein.
+compact delta review: item 10, experiment now says which usage time to find; consistent with the question and hint.

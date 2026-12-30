@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 10dac7fb3d22f855
+CONTENT-HASH: 893a3238be3383aa
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 10dac7fb3d22f855
 
 
 ## Checked
-compact delta review: kaksi virkettä selkeitä.
+compact delta review: item 19, common mistake about source independence.

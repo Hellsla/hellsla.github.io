@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 10dac7fb3d22f855
+CONTENT-HASH: 893a3238be3383aa
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-compact delta review: the added condition for full points and the "ero" subject keep the meaning; the conclusion on wind and coal emissions holds.
+compact delta review: item 19: same publisher or a repeated figure means the sources are not independent.

@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 84737261351a8625
+CONTENT-HASH: 70a9729e70933406
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
+compact delta review: item 14 level-recording sentence, item 15 settling sentence.

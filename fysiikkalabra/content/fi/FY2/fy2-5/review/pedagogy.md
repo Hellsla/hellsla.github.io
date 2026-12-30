@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 3c03daf94b603343
+CONTENT-HASH: 68b3b178dd088ac9
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- batch delta review: comparative wording, hints, feedback, criteria, pysähdy questions and figure captures are clear and match their answers.
+compact delta review: items 11 and 11k, new question and criterion match the model answer (about 2.5 times).

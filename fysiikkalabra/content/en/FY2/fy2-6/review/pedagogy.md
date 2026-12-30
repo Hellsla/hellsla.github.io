@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c6ef523ada58d461
+CONTENT-HASH: 86f76ce89e0b17c8
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: c6ef523ada58d461
 
 
 ## Checked
-compact delta review: storability sentence clear.
+compact delta review: item 12, option feedback names the error and the repair.

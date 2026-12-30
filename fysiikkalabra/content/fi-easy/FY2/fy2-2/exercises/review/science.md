@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 45c76a4738c125ca
+CONTENT-HASH: 159c183f23f6f333
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-compact delta review: MJ and kJ values cannot be added directly; the old sentence said the opposite, the new one is correct.
+compact delta review: item 9: energy per kilogram is the right comparison of nuclear reactions and burning (370 TJ from 4.5 kg).

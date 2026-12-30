@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d612d9af06c7fa72
+CONTENT-HASH: 9f2198062ae1699e
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: d612d9af06c7fa72
 
 
 ## Checked
-compact delta review: kolme virkettä selkeitä selkokielellä.
+compact delta review: item 12, option feedback names the error and the repair.

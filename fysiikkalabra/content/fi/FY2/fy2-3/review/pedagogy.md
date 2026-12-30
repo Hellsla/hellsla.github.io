@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 1d8660601b309aa8
+CONTENT-HASH: 670406d7f6883650
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi/FY2/fy2-3/lesson.md:183 — "Taulukossa oleva jääkaapin teho on teho kompressorin käydessä" repeats "teho" — "Taulukon jääkaapin teho on voimassa, kun kompressori käy."
+
 
 ## Checked
-- batch delta review: hook, sim instructions (the *Nopeus* control exists), feedback, solutions, criteria and theory wording clear and consistent; figure and simulation captures read well.
+compact delta review: item 10, experiment now says which usage time to find; consistent with the question and hint.

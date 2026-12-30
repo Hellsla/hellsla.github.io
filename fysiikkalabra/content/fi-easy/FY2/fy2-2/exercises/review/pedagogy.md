@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 45c76a4738c125ca
+CONTENT-HASH: 159c183f23f6f333
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 45c76a4738c125ca
 
 
 ## Checked
-compact delta review: kaksi lyhyttä virkettä, selkeä.
+compact delta review: item 9, per kilogram comparison in L3-03 solution.

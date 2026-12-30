@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0713c150f68c96d1
+CONTENT-HASH: 3d574c9dcbee6ce8
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 0713c150f68c96d1
 
 
 ## Checked
-compact delta review: palautevirke selkeä.
+compact delta review: items 14 and 15, recording instruction for the four levels is clear.

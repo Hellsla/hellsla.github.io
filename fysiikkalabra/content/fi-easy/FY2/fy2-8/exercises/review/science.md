@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: be35ac181bde9074
+CONTENT-HASH: 903561b40d527a1b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-compact delta review: 13 248 g : 3196.8 g = 4.14 and 490 : 41 = 11.95, so 4.1-fold and 12-fold answer "Kuinka moninkertainen".
+compact delta review: item 16: (820 - 490) g/kWh x 20.0 MWh = 6.6 t; two significant figures follow from the read factors; item 17: two years cannot show a steady fall; the claim is unproven, not disproved.

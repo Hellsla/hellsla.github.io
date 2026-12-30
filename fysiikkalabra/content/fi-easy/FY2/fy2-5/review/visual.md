@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 1812d0c62765979b
+CONTENT-HASH: 096d5d2710cf15f8
 
 ## Blocking
 
 ## Polish
-
+- [Minor] inquiry.json criterion: the comparison term is left implicit; as in "noin $2{,}5$ kertaa niin paljon energiaa kuin pelleteistä".
 
 ## Checked
-compact delta review: 2 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
+compact delta review: item 11 comparison question, item 11k self-assessment criterion.

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: f2ff6fd3d20ba663
+CONTENT-HASH: 53846f541886cd9f
 
 ## Blocking
 
 ## Polish
-- fy2-6-L3-02 Vastaus: voimala jää nimeämättä; esim. "Ydinvoimalan vuosienergia on $2{,}7$-kertainen tuulipuistoon verrattuna".
+
 
 ## Checked
-compact delta review: vastausrivi vastaa kysymystä, muunnosrivi selkeä.
+compact delta review: item 13, part c instruction about Sunday matches part b and the model answer.

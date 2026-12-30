@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d612d9af06c7fa72
+CONTENT-HASH: 9f2198062ae1699e
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-compact delta review: 3 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
+compact delta review: item 12 option feedback.

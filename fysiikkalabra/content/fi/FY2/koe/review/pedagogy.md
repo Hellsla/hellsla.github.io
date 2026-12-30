@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 04447c5d09088cc0
+CONTENT-HASH: 61665e7b1257c8a4
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- delta review: reworded solutions, task texts and self-assessment criteria are clear, natural and still match their questions.
+compact delta review: item 18, task 6d names the quantities to calculate.

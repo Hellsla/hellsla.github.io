@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 84737261351a8625
+CONTENT-HASH: 70a9729e70933406
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 84737261351a8625
 
 
 ## Checked
-compact delta review: kysymys vastaa mallivastausta (noin 70-kertaiset).
+compact delta review: items 14 and 15, recording instruction for the four levels is clear.

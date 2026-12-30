@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: be35ac181bde9074
+CONTENT-HASH: 903561b40d527a1b
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: be35ac181bde9074
 
 
 ## Checked
-compact delta review: "-kertainen" vastaa kysymystä "kuinka moninkertainen".
+compact delta review: items 16 and 17, rounding reason and part e answer match the question.

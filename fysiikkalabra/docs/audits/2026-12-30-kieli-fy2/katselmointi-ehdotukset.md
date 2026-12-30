@@ -43,3 +43,6 @@ Katselmoinnit 2026-12-30. Pakolliset korjaukset (2) ja selvät kielivirheet teht
 | fi-easy fy2-5/exercises | ”Poltin paloi” → ”Pelletit paloivat” | uusintakatselmointi, vanha |
 | fi-easy fy2-1/exercises, L3-04 | pitkä määriteketju → ”Siksi toisella energialähteellä on tuotettava yhtä paljon energiaa, kuin fossiilisista polttoaineista jätetään saamatta.” | uusintakatselmointi, tyyli |
 | fi-easy koe | ”saadaan polkemisessa hyödyksi” | uusintakatselmointi, tyyli |
+| fi, fi-easy, en fy2-8/inquiry.json, koe-1 | ”kaksinkertainen hiilidioksidin määrä” → ”kaksinkertainen hiilidioksidin määrä esiteolliseen verrattuna” | B 1220 -katselmointi; opettajan hyväksymä teksti, vaatii uuden luvan |
+| fi-easy fy2-5/inquiry.json, tarkistus-3 | ”kuinka moninkertainen määrä?” → ”Kuinka monta kertaa niin paljon?” | B 1220 -katselmointi, tyyli |
+| fi, fi-easy, en fy2-5/inquiry.json, tarkistus-3, kriteeri | ”noin $2{,}5$ kertaa niin paljon energiaa” + ”kuin pelleteistä” | B 1220 -katselmointi, tyyli |

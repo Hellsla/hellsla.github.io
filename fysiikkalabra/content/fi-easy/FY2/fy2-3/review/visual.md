@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6879788bcf7dda5b
+CONTENT-HASH: d2fa9253c436e1d0
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
+compact delta review: item 10 experiment instruction.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

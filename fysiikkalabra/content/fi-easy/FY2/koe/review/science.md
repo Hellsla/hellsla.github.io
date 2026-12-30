@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4fe2680cba359dc1
+CONTENT-HASH: 390c82c2dfa0b316
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-compact delta review: 25 % efficiency means about a quarter of food energy becomes useful output in pedalling; 112 : 74 = 1.51 and the rest of the 1.6 comes from the lower efficiency of the pellet boiler.
+compact delta review: item 18: 9000 MW x 0.30 x 8760 h = 23.7 TWh and 4400 MW x 0.90 x 8760 h = 34.7 TWh match the quantities named.

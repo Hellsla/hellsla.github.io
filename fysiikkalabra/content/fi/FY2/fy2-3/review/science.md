@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 1d8660601b309aa8
+CONTENT-HASH: 670406d7f6883650
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- batch delta review: every changed sentence judged, also in kalvot.json; recomputed 15 h (factor 180), 44 and 37 kWh, 22 kWh, 800 W, 12,5 h per kWh for the television and 1,92 €; the *Nopeus* text agrees with sim-spec.md (only the discs change); one correct option in each changed question. The simulation was not run.
+compact delta review: item 10: 2000 W x 30 min = 1 kWh, so the goal matches the numeric answer 30 min and only the usage time varies.
