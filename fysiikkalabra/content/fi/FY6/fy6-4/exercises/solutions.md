@@ -116,7 +116,7 @@
 **Kaava:** $$\begin{aligned} R_\text{s} &= R_1 + R_2 \\ \dfrac{1}{R_\text{r}} &= \dfrac{R_1 + R_2}{R_1 R_2} \\ R_1 R_2 &= R_\text{r} R_\text{s} \\ R_1 (R_\text{s} - R_1) &= R_\text{r} R_\text{s} \\ R_1^2 - R_\text{s} R_1 &= -R_\text{r} R_\text{s} \\ R_1 &= \dfrac{R_\text{s} \pm \sqrt{R_\text{s}^2 - 4 R_\text{r} R_\text{s}}}{2} \end{aligned}$$
 **Muunnokset:** Ei tarvita, molemmat resistanssit ovat ohmeina.
 **Sijoitus:** $R_\text{r} R_\text{s} = 60\,\Omega \cdot 250\,\Omega = 15\,000\,\Omega^2$ ja $$\begin{aligned} &R_\text{s}^2 - 4 R_\text{r} R_\text{s} \\ &= 62\,500\,\Omega^2 - 60\,000\,\Omega^2 \\ &= 2500\,\Omega^2 \end{aligned}$$, jonka neliöjuuri on $50\,\Omega$. Siis $R_1 = \dfrac{250\,\Omega \pm 50\,\Omega}{2}$, joten $R_1 = 150\,\Omega$ tai $R_1 = 100\,\Omega$
-**Vastaus:** $150\,\Omega$; toinen vastus on $100\,\Omega$. Kaksi merkitsevää numeroa kuten arvossa $60\,\Omega$; annettuja arvoja pidetään tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja pienikin muutos annetuissa arvoissa muuttaisi tulosta paljon.
+**Vastaus:** $150\,\Omega$; toinen vastus on $100\,\Omega$. Kaksi merkitsevää numeroa kuten arvossa $60\,\Omega$; annettuja arvoja pidetään tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja jo pieni muutos annetuissa arvoissa näkyisi tuloksessa selvästi.
 **Järkevyys:** Tarkistus: $150\,\Omega + 100\,\Omega = 250\,\Omega$ ja $\dfrac{150\,\Omega \cdot 100\,\Omega}{250\,\Omega} = 60\,\Omega$. Rinnankytkennän tulos on pienempi kuin pienempi vastus $100\,\Omega$, kuten pitää.
 
 ## fy6-4-L1-06

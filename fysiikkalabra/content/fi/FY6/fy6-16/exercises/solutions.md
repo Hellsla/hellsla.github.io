@@ -250,7 +250,7 @@ c) Julkisella latauksella $$\begin{aligned} K_\text{s} &= 0{,}45\,\text{€/kWh}
 
 b) Asema saa ottaa enintään $7{,}6\,\text{A}$.
 
-c) Kaapelin lämpenemisteho on $24\,\text{W}$ virralla $7{,}6\,\text{A}$ ja $104\,\text{W}$ virralla $16\,\text{A}$. Virta kasvaa kertoimella $16 : 7{,}609 \approx 2{,}1$, mutta teho kasvaa sen neliöllä eli noin $4{,}4$-kertaiseksi. Illalla pääsulakkeen läpi kulkee jo suuri virta, ja $16\,\text{A}$ ylittäisi sen ($17{,}4\,\text{A} + 16\,\text{A} = 33{,}4\,\text{A}$), joten kuormanhallinnan pitää rajoittaa latausvirtaa ruuhka-aikana; pienempi virta pitää myös kaapelin viileämpänä.
+c) Kaapelin lämpenemisteho on $24\,\text{W}$ virralla $7{,}6\,\text{A}$ ja $104\,\text{W}$ virralla $16\,\text{A}$. Virta kasvaa kertoimella $16 : 7{,}609 \approx 2{,}1$, mutta teho kasvaa sen neliöllä eli noin $4{,}4$-kertaiseksi. Illalla talon laitteet käyttävät jo suuren osan virrasta, jonka pääsulake sallii. Jos siihen lisätään $16\,\text{A}$:n latausvirta, sulakkeen nimellisvirta ylittyy ($17{,}4\,\text{A} + 16\,\text{A} = 33{,}4\,\text{A}$), joten kuormanhallinnan pitää rajoittaa latausvirtaa ruuhka-aikana; pienempi virta pitää myös kaapelin viileämpänä.
 **Järkevyys:** Talon virta ja aseman virta ovat yhteensä $$17{,}39\,\text{A} + 7{,}609\,\text{A} = 25{,}0\,\text{A}$$ eli täsmälleen pääsulakkeen raja. Aseman teho olisi vain $230\,\text{V} \cdot 7{,}609\,\text{A} \approx 1{,}75\,\text{kW}$, joten hidas lataus on fysikaalisesti järkevä ruuhka-aikaan: yöllä, kun kiuas ja liesi ovat pois, virtaa voi taas lisätä.
 
 ## fy6-16-L2-09

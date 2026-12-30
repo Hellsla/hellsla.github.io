@@ -111,7 +111,7 @@
 
 ## fy6-14-L3-03
 **Annettu:** nauhan jännite $U = 12\,\text{V}$, ryhmässä kolme LEDiä sarjassa, jokaisen jännite $U_\text{D} = 3{,}0\,\text{V}$, ryhmän virta $I = 20\,\text{mA}$
-**Kysytty:** etuvastusten osuus nauhan tehosta prosentteina
+**Kysytty:** etuvastusten osuus nauhan käyttämästä sähköenergiasta (sama kuin osuus tehosta) prosentteina
 **Periaate:** Ryhmät ovat rinnan, joten jokaisen ryhmän yli on $12\,\text{V}$, ja ryhmät ovat samanlaisia, joten riittää tarkastella yhtä ryhmää. Ryhmässä LEDit ja vastus ovat sarjassa, joten sama virta kulkee kaikkien läpi, ja jännite jakautuu: $U = U_R + 3U_\text{D}$. Vastuksen teho on $U_R I$ ja koko ryhmän teho $UI$.
 **Kaava:** $$\begin{aligned} U &= U_R + 3U_\text{D} \\ P_R &= U_R I \\ P &= UI \\ \text{osuus} &= \dfrac{P_R}{P} = \dfrac{U_R I}{UI} \\ &= \dfrac{U - 3U_\text{D}}{U} \end{aligned}$$
 **Muunnokset:** Ei tarvita: virta supistuu, ja jännitteiden suhde on suhdeluku. Lopuksi kerrotaan sadalla.

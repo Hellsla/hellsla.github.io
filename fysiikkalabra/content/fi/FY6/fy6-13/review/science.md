@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 49ed4b07a071b53a
+CONTENT-HASH: e4a5a1240d524421
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:85 — "lataa kondensaattorin hitaasti …, joten lataaminen kestää sekunteja" gives slowness as the reason for the time, while the reason is the small power of the sentence before; the paragraph as a whole is right — e.g. "pienellä teholla" for "hitaasti".
+None.
 
 ## Checked
-- batch delta review: the camera electronics sentence is right (two AA cells cannot charge to 300 V without a voltage raise) and agrees with the worked example: 150 µF, 300 V, 6,75 J, about 3,4 s at 2 W against 1,0 ms, so "tuhansia kertoja" holds. The prompt's new last sentence agrees with the criterion and the model answer. Glass values 0,18 kV and 7,9 µJ consistent. Simulation not rerun.
+- Batch delta review of the FY6 language pass: all 7 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- 1,0 kV : 5,6 = 0,18 kV; 3,4 s against about 1 ms is over three thousand times as long; half of QU is stored, limited to this charging model; microfarad feedback.
+- The rest stands on the previous PASS and was not read again.

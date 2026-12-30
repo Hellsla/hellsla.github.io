@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ea4a322c08f2b35c
+CONTENT-HASH: 4fe7a161951a3d1d
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json, conclusion's model answer (not in this diff, still open from the last report) — "$P_2$ ei kasvanut koko ajan" suggests a rise first, but at the suggested values P₂ only falls: 9,0 → 8,0 → 5,76 W (R₂ = 4, 8, 16 Ω) — say that P₂ decreased.
+None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new; it agrees with the criterion on model values and with the model answer's last sentence. Series 4,0 and 8,0 W and parallel 36 and 18 W recomputed, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass: read all 16 changed rows of this item in their context, and the common term changes. Science: resistance ratio 59 Ω : 0,050 Ω = 1180, so the cord's power is under a thousandth of the wire's and the wire's over a thousand-fold (direction right in lesson, slide and feedback); 40 W → 1300 Ω, 100 W → 530 Ω; heating twice as fast in both circuits; energy, not power, is converted.
+- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a1404d2fcbb53940
+CONTENT-HASH: 2b7bb84ad860d02a
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
-- 3,0 kV/mm · 5 mm = 15 kV, order of magnitude 10⁴ V; 4–6 mm gives 12–18 kV: agree, and exactly one option is right.
-- The upper-estimate remark (stronger field near sharp points) is kept and right.
-- Cell membrane: opposite charges on its two surfaces, near-uniform field: right.
-- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).
+- Batch delta review of the FY6 language pass: all 19 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- 0,020 : 3,0 = 1/150 (under a hundredth); negative particle is pushed left, against the field; student's 0,48 mN is fourfold (6,0 : 1,5 cm); deviations 0,7–45,2 % and the 3 % limit; 1,67 mm < 2,5 mm; force ratio 20,4.
+- The rest stands on the previous PASS and was not read again.

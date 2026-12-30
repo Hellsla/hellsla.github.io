@@ -47,7 +47,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
-| fy6-1/9 | Kuinka monta kertaa enemmän? | Kuinka moninkertaisen energian se siirtää? | monta kertaa enemmän on monitulkintainen |
+| fy6-1/9 | Kuinka monta kertaa enemmän? | Kuinka moninkertaisen energian $3{,}0\,\text{V}$:n paristo siirtää? | monta kertaa enemmän on monitulkintainen |
 
 ## content/fi/FY6/fy6-1/lesson.md
 
@@ -171,7 +171,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
-| fy6-4/16 | data otetaan tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja tulos herkkä datan viimeiselle numerolle. | annettuja arvoja pidetään tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja pienikin muutos annetuissa arvoissa muuttaisi tulosta paljon. | data-sana, kongruenssi, vaikeaselkoinen |
+| fy6-4/16 | data otetaan tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja tulos herkkä datan viimeiselle numerolle. | annettuja arvoja pidetään tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja jo pieni muutos annetuissa arvoissa näkyisi tuloksessa selvästi. | data-sana, kongruenssi, vaikeaselkoinen |
 | fy6-4/19 | Ehdokkaiden kokonaisresistanssit lasketaan ja poikkeama $\dfrac{\|R - R_\text{tav}\|}{R_\text{tav}}$ vertaillaan. | Ehdokkaiden kokonaisresistanssit lasketaan ja niiden poikkeamia $\dfrac{\|R - R_\text{tav}\|}{R_\text{tav}}$ vertaillaan. | väärä sija ja luku |
 | fy6-4/20 | Muissa pareissa on pienempi vastus vähintään $1200\,\Omega$, | Muissa pareissa pienempi vastus on vähintään $1200\,\Omega$, | väärä sanajärjestys |
 | fy6-4/18 | verrataan oikean kytkennän arvoon ja vian ehdokkaan arvoon. | verrataan oikean kytkennän arvoon ja arvoon, joka saadaan, kun toinen haara on irti. | vian ehdokas on käsittämätön |
@@ -382,7 +382,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | +7 | Silloin puolet kehitetystä tehosta muuttuu pariston sisäenergiaksi | Silloin puolet pariston kehittämästä sähköenergiasta muuttuu pariston sisäenergiaksi | sama kuin +4 |
 | fy6-8/14 | Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä: | Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä paikkaansa: | vajaa sanonta |
 | +6 | pariston kehittämästä tehosta muuttuu pariston sisäenergiaksi | pariston kehittämästä sähköenergiasta muuttuu pariston sisäenergiaksi | sama kuin +4 |
-| fy6-8/13 | mikä on tavallinen suuruus uudelle pariston kennolle. | mikä on uudelle paristolle tavallinen arvo. | väärä sanajärjestys |
+| fy6-8/13 | mikä on tavallinen suuruus uudelle pariston kennolle. | mikä on uudelle paristolle mahdollinen arvo. | väärä sanajärjestys |
 | fy6-8/24 | pariston ryhmältä odottaa noin $6\,\text{V}$, | pariston ryhmältä voi odottaa noin $6\,\text{V}$, | apuverbi puuttuu |
 
 ## content/fi/FY6/fy6-8/exit-ticket.json
@@ -753,7 +753,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-15/39 | ja $1\,\text{K/W}$ on suoraan taulukon yksiköistä. | ja tuloksen yksikkö $1\,\text{K/W}$ saadaan suoraan taulukon yksiköistä. | vajaa lause |
 | fy6-15/26 | jolla vikavirtasuoja laukeaa, kiloohmeina | jolla vikavirtasuoja laukeaa, kilo-ohmeina | yhdysmerkki puuttuu |
 | fy6-15/18 | Luokan II suoja on siis eristyksessä: | Luokan II suojaus perustuu siis eristykseen: | 'suoja on eristyksessä' käännöstä |
-| fy6-15/37 | eli satoja kertoja pienempi, joten | eli alle sadasosa siitä, joten | n kertaa pienempi |
+| fy6-15/37 | eli satoja kertoja pienempi, joten | eli enintään muutama sadasosa siitä, joten | n kertaa pienempi |
 | fy6-15/25 | Suhteessa kiloohmit supistuvat. | Suhteessa kilo-ohmit supistuvat. | yhdysmerkki puuttuu |
 | fy6-15/27 | tulos ohmeista kiloohmeiksi: | tulos ohmeista kilo-ohmeiksi: | yhdysmerkki puuttuu |
 | fy6-15/30 | Vuoto kulkee vaihejohtimesta | Vuotovirta kulkee vaihejohtimesta | vuoto ei kulje |
@@ -796,7 +796,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | fy6-16/32 | Kuvaajassa teho on kahdessa vakiotehoisessa jaksossa, joten | Kuvaajassa on kaksi jaksoa, joissa teho on vakio, joten | teho ei ole jaksossa |
 | fy6-16/35 | eli noin $780\,\text{€}$ pienemmäksi, mutta | eli on noin $780\,\text{€}$ pienempi kuin kotilatauksella, mutta | 'pienenee pienemmäksi' |
 | fy6-16/4 | mutta kaapeliin se riittää lämmittämään. | mutta se riittää lämmittämään kaapelia. | rikkinäinen lauserakenne |
-| fy6-16/36 | Illalla pääsulake on jo lähes täynnä, ja | Illalla pääsulakkeen läpi kulkee jo suuri virta, ja | sulake ei täyty |
+| fy6-16/36 | Illalla pääsulake on jo lähes täynnä, ja $16\,\text{A}$ ylittäisi sen ($17{,}4\,\text{A} + 16\,\text{A} = 33{,}4\,\text{A}$), joten | Illalla talon laitteet käyttävät jo suuren osan virrasta, jonka pääsulake sallii. Jos siihen lisätään $16\,\text{A}$:n latausvirta, sulakkeen nimellisvirta ylittyy ($17{,}4\,\text{A} + 16\,\text{A} = 33{,}4\,\text{A}$), joten | sulake ei täyty |
 
 ## content/fi/FY6/fy6-16/inquiry.json
 

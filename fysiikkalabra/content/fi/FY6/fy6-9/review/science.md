@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 126f4a71d647fcb4
+CONTENT-HASH: 3c02bec7a6924806
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new; the criterion on model values and the model answer (simplified model, compared with a real Li-ion cell's charging) agree with it. The model answer's currents 0,66 A and −0,88 A recomputed with the 0,50 Ω that its starting values give, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass: all 10 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- 16,8 A : 2,0 A = 8,4 (over eightfold); only the part EIt of the charger's energy is stored, the rest heats the resistances; current directions; potential rise 4,5 V = 0,88 + 0,22 + 3,40 V.
+- The rest stands on the previous PASS and was not read again.

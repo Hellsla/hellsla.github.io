@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ea552bdda2603ec
+CONTENT-HASH: 4a1be5f0f3319f18
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new. The criterion on model values and the model answer's last sentence (no resistance in wires or source) agree with it. The model answer's currents 0,30 / 0,20 / 0,10 A recomputed from its potentials and resistances, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass: read all 7 changed rows of this item in their context, and the common term changes. Science: potential drops equal the rise in the source; bird: 0,12 Ω/km · 0,040 m = 4,8 · 10⁻⁶ Ω, 1,92 mV, and the mistake 192 is a hundred times it, so "sadasosa" is right; voltage ratio 20 Ω : 10 Ω = 2.
+- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.

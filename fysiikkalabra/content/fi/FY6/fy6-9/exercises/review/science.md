@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 00d3e2187ad37930
+CONTENT-HASH: 5609f7f834c9bcf3
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: only the changed reasonableness line of L3-03 was judged, in the context of the whole task and solution.
-- Loss 0,15 · 2,0² · 5400 = 3240 J; energy to the battery 4 V · 3,0 Ah = 12 Wh = 43,2 kJ; the ratio is 7,5 %, so "alle kymmenesosa siitä" is right.
-- Key 3,24 kJ with tolerance 0.02 accepts the rounded 3,2 kJ.
-- Hash 00d3e2187ad37930 at the start and the end.
+- Batch delta review of the FY6 language pass: all 9 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- L2-04: 36 V · 14 Ah = 504 Wh, 504 : 600 = 84 %. L3-05 b: the constant current is the one at 20 %, 5,0 A, giving 6,0 h, as in the solution. Internal power R_s I² is 16-fold at fourfold current.
+- The rest stands on the previous PASS and was not read again.

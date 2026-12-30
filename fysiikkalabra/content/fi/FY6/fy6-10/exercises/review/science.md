@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ab4bc64898dc7337
+CONTENT-HASH: 41c087cbe03834fc
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:106 — still "kaikki suureet ovat perusyksiköissä" — "SI-yksiköissä", as corrected in fy6-5, fy6-6 and fy6-8.
+None.
 
 ## Checked
-- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
-- L2-09: 5,1 mN at 4,0 cm gives 30,1 nC, answer 30 nC; back-check 5,06 mN. The reading now claims no more than the graph gives.
-- L2-10: q_A/r_A² = q_B/r_B² after k and one q_A cancel: right.
-- L3-04: 33,85 cm; testivaraus is the lesson's word and replaces koevaraus everywhere in the task and its solution.
-- L1-03: one coulomb is a large charge; 5,0 C in 0,20 ms is 25 kA: right, the earlier sentence was not.
-- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).
+- Batch delta review of the FY6 language pass: all 30 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- Order-of-magnitude feedback: r 100-fold gives 8,2·10⁻¹² N, right force 10⁴-fold; r tenfold gives 10²-fold. Dividing by r = 0,030 instead of r² gives three hundredths. 20 nC pairs: 3,99 mN at 3,0 cm, 1,0 mN at 6,0 cm. 2,5² = 6,25.
+- The rest stands on the previous PASS and was not read again.

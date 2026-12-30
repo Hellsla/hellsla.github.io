@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5cad4b43d9bfb016
+CONTENT-HASH: 24a03f24e131c537
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new; it agrees with the criterion on model values and the model answer's end. The model answer's maximum is consistent: 5,0 V · 184 mA = 0,92 W and 5,0 V : 184 mA = 27 Ω. Simulation not rerun.
+- Batch delta review of the FY6 language pass: all 14 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- 2,5 A : 20 mA = 125 (over hundredfold); resistor 4,0 V · 20 mA = 0,080 W; reverse voltage is across the diode; semiconductor conductivity between insulators and metals; Isc against Uoc question.
+- The rest stands on the previous PASS and was not read again.

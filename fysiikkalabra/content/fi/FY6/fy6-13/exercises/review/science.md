@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c713f0d3eb00eecf
+CONTENT-HASH: feb564b419557596
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: only the changed lines of L2-05 and L3-05 were judged, in the context of their tasks and solutions.
-- L2-05: least squares through the origin gives 47,21 µF and 3,40 mJ. The slope has three figures, so the voltage 12 V is the limiting datum, as now said. The range 3,3–3,5 mJ is inside the tolerance.
-- L3-05: 1500 V, 3,72 nF, 4,18 mJ; 350 V, 9,92 nF, 0,607 mJ; ratio 6,888.
-- L3-05 c): 5,6/2,1 = 2,667; (60/14)² = 18,37; the shown 18,4/2,67 = 6,89, so the printed steps now give 6,9 (18,4/2,7 gave 6,8).
-- Hash c713f0d3eb00eecf at the start and the end.
+- Batch delta review of the FY6 language pass: all 17 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- 5,6 : 2,1 = 2,67; 60 : 14 = 4,3; (60/14)² : 2,67 = 6,9; flash energy 3,3–6,0 J against 1 J per apple lifted 1 m; charge at constant Q and U = Q : C; mean power of the pulse; polyethylene 2,3-fold.
+- The rest stands on the previous PASS and was not read again.

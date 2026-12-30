@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5eb3cb28184e121c
+CONTENT-HASH: 5519201eb299edca
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- lesson.md line 136, alt text of the (x, V) graph: `kentänvoimakkuus` is the only old term left; use `sähkökentän voimakkuus`.
 
 ## Checked
-- batch delta review: the prompt's new last sentence agrees with the criterion on model values and the model answer's end. Experiment 2 is now core: the criteria on particle, speed and double charge rest on it; U and d are locked and only the particle varies, so it isolates the charge and mass. Recomputed 309 and 13 262 km/s, 500 and 1000 eV, 20 000 and 5000 V/m, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass: all 10 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- Proton at 5000 V/m: qE : mg = 4,9·10¹⁰ (over ten-milliard-fold). Simulation's weakest field 1 kV/m: weight at most 2·10⁻¹⁰ of the electric force. Xenon to electron mass 2,39·10⁵. Reaction force on the satellite; experiment steps isolate d.
+- The rest stands on the previous PASS and was not read again.

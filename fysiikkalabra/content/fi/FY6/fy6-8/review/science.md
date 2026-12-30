@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d1ccd7e10d2327ae
+CONTENT-HASH: 34498975da922070
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new; it agrees with the criterion on model values and the model answer's last sentence (constant source voltage and internal resistance). Recomputed with 1,60 V and 0,20 Ω: 1,561, 1,333, 2,286 and 1,455 V, all right. Simulation not rerun.
+- Batch delta review of the FY6 language pass: read all 14 changed rows of this item in their context, and the common term changes. Science: one reversed battery lowers the source voltage by twice its own; short circuit: all energy becomes internal energy of battery and wire, the whole source voltage stays over the internal resistance; experiments still hold the same quantities constant.
+- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.

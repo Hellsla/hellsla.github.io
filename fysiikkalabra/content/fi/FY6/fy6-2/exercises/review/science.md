@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff2de421c4b5ba65
+CONTENT-HASH: 6857989d06290d01
 
 ## Blocking
 None.
@@ -8,9 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta review: the diff and the tasks it touches read; hash the same at the start and the end.
-- Changed answers recomputed with my own formulas: L2-03 ratio 3.20, L3-02 sum 0.1522 V, L3-05 difference 2.90 ohm, range limits 11.2 / 29.25 / 209 mV. All agree.
-- 0.15 A lies on a grid line of the figure (0.05 A grid); the battery-voltage explanation is taught in the lesson's text.
-- Mistake values are the results of the errors their feedback names (percent part alone, rounded limits).
-- Answers, tolerances, units and mistake values compared by script in fi, fi-easy and en: identical.
-- answers.py run; answers of tasks outside the diff were printed, not recomputed.
+- Batch delta review of the FY6 language pass: read all 13 changed rows of this item in their context, and the common term changes. Science: recomputed the ratio 0,08 V : 0,02685 V = 2,98; question, answer form and solution agree; ammeter across the battery causes the short circuit; about 2 % of the battery voltage across the meter; ten-fold last-digit step.
+- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.

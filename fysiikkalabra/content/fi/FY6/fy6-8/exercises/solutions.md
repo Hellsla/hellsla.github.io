@@ -143,7 +143,7 @@ Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä paikkaansa: l�
 **Muunnokset:** Ei tarvita: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 **Sijoitus:** $R_\text{s} = \dfrac{1{,}50\,\text{V} - 1{,}31\,\text{V}}{0{,}50\,\text{A}} = \dfrac{0{,}19\,\text{V}}{0{,}50\,\text{A}} = 0{,}38\,\Omega$
 **Vastaus:** $0{,}38\,\Omega$, kaksi merkitsevää numeroa kuten virrassa $0{,}50\,\text{A}$.
-**Järkevyys:** Jännitehäviö on $0{,}38\,\Omega \cdot 0{,}50\,\text{A} = 0{,}19\,\text{V}$, ja $1{,}50\,\text{V} - 0{,}19\,\text{V} = 1{,}31\,\text{V}$ on annettu napajännite. Oikosulkuvirta olisi $1{,}50\,\text{V} : 0{,}38\,\Omega \approx 3{,}9\,\text{A}$, mikä on uudelle paristolle tavallinen arvo.
+**Järkevyys:** Jännitehäviö on $0{,}38\,\Omega \cdot 0{,}50\,\text{A} = 0{,}19\,\text{V}$, ja $1{,}50\,\text{V} - 0{,}19\,\text{V} = 1{,}31\,\text{V}$ on annettu napajännite. Oikosulkuvirta olisi $1{,}50\,\text{V} : 0{,}38\,\Omega \approx 3{,}9\,\text{A}$, mikä on uudelle paristolle mahdollinen arvo.
 
 ## fy6-8-L2-05
 **Annettu:** taulukon mittauspisteet $(I;\ U)$: $(0{,}20\,\text{A};\ 1{,}43\,\text{V})$, $(0{,}40\,\text{A};\ 1{,}31\,\text{V})$, $(0{,}60\,\text{A};\ 1{,}20\,\text{V})$, $(0{,}80\,\text{A};\ 1{,}10\,\text{V})$, $(1{,}00\,\text{A};\ 0{,}99\,\text{V})$ ja $(1{,}20\,\text{A};\ 0{,}86\,\text{V})$ (esimerkkiaineisto)

@@ -1,15 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: b34de39a9f4a9fef
+VERDICT: FAIL
+CONTENT-HASH: 56c21c0204c4f15b
 
 ## Blocking
+- **A** solutions.md, fy6-15-L2-07, Periaate (row fy6-15/37): `kymmeniä tai satoja milliampeereita eli alle sadasosa siitä` is false. The reference is `kymmenen ampeerin suuruusluokkaa`; a hundredth of 10 A is 100 mA, so hundreds of milliamperes are more than that (L2-05 has 256 mA, 1/62 of 16 A). Fix: `eli enintään muutama sadasosa siitä`.
 
 ## Polish
-- solutions.md, L2-09 — "kuten muissakin luvun laitteiden tehoista lasketuissa virroissa" names a habit, not the limiting datum — "kuten tehossa 800 W, joka luetaan tässä kahden numeron arvoksi".
+None.
 
 ## Checked
-- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
-- L2-09: 800 W : 230 V = 3,478 A ≈ 3,5 A; 16 + 3,5 = 19,5 A.
-- L2-08: 4000 W : 230 V = 17,4 A ≈ 17 A; the read power is now the named limit.
-- L1-08: 6,0 kV over 2,0 mm; lightning and high-voltage lines are above it: right, and the unsupported "tuhansia kertoja" is gone.
-- L3-05: 230 V : 30 mA − 1,5 kΩ = 6,17 kΩ, unchanged.
-- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).
+- Batch delta review of the FY6 language pass: all 20 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
+- 55 : 0,90 = 61,1; 20,5 : 16 = 1,28 and 1,64; 90 kV : 3,0 MV/m = 3,0 cm; foot distances on one line; L3-05 leakage path in series; L2-07: 16 A : 0,115 A = 139.
+- The rest stands on the previous PASS and was not read again.
