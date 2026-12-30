@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bdcd233feb93fea9
+CONTENT-HASH: e6439e57a95180e2
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-Delta review of two changed sentences in unit.md (nasal vowels, liaison) on top of the previous PASS, not a full review: only these sentences, the paragraph around them and the page's other statements on the same rules were judged.
+Delta review of one changed sentence in unit.md (silent final letters) on top of the previous PASS, not a full review: only this sentence, its paragraph and the page's other statements on the same rule were judged.
 
-- Nasal vowels: "before another consonant (not n or m)" is right. Before a doubled n or m the vowel is normally oral (bonne, année); the old wording wrongly included these. All five examples (bonjour, bien, Finlande, enchanté, un peu) fit the rule and agree with the listening tips.
-- Liaison: "often linked" is right, since liaison is compulsory, optional or forbidden depending on the words; the old wording implied it always happens. The next sentence still says it is compulsory after vous before a verb, with s sounding like z.
-- Consistency: the liaison feedbacks in inquiry.json (always made after vous before a verb, s as z, vu-ZÈT), the rubric in teacher.md and the slide text in kalvot.json ("often linked") say the same.
+- Rule: "in longer words neither is a final -e" is right for standard French (Finlande, parle, habite, finlandaise). In one-syllable words such as je and le the vowel is heard; the old wording wrongly made it silent there too.
+- Examples: salut, vous, français and appelles have the silent endings the hints show, and the finlandais / finlandaise contrast still follows from the rule (the final -e is silent, the s before it is heard as z).
+- Consistency: the listening tips in inquiry.json give je as žö with a short, weak vowel and de as dö, and Finlande as fẽ-LÃD, J'habite as ža-BIT and elle as el without the final -e. The slide text in kalvot.json states the same limit (not in je or le). No contradiction found.

@@ -40,7 +40,7 @@ most at the start. The pronunciation hints in italics are written with Finnish l
 syllable (in French usually the last one), *õ*, *ã* and *ẽ* are nasal vowels, *è* is an open *e* and *ž* is the *s* of
 English *pleasure*.
 
-1. **Silent final letters.** Most consonants at the end of a word are not pronounced, and neither is a final *<span lang="fr">-e</span>*:
+1. **Silent final letters.** Most consonants at the end of a word are not pronounced, and in longer words neither is a final *<span lang="fr">-e</span>* (in *<span lang="fr">je</span>* and *<span lang="fr">le</span>* you do hear it):
    <span lang="fr">salut</span> is *sa-LY*, <span lang="fr">vous</span> is *VU*, <span lang="fr">français</span> is *frã-SÈ*, <span lang="fr">appelles</span> is *a-PEL*. A final *c*, *r*, *f*
    or *l* is often heard, like the *r* of <span lang="fr">bonsoir</span>. This is why
    <span lang="fr">finlandais</span> (boy) and <span lang="fr">finlandaise</span> (girl) sound different: in *<span lang="fr">finlandaise</span>* the *s* is no longer at the
