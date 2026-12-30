@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a8879cf47bc00b07
+CONTENT-HASH: 43e2fc14dadbbeed
 
 ## Blocking
 
 ## Polish
-- exercises.json:406 (L3-02) — lähde "alkuainetietokanta mendeleev" on ilman linkkiä ja versiota — lisää linkki paketin sivulle ja versio.
-- solutions.md:118 (L3-04) — keskiarvot sijoitetaan suoraan luvuilla — kirjoita ensin $m = \dfrac{m_1 + m_2}{2}$ ja nimeä suureet (talon sääntö: ensin symbolein).
+- solutions.md:119 ja 122 (L3-04) — $m_1$ ja $m_2$ ovat nimeämättä — lisää "missä $m_1$ ja $m_2$ ovat naapurien atomimassat".
+- solutions.md:111 (L3-03) — "joten sen voisi … ennustaa": viittaus on epäselvä — "joten jodin voisi".
 
 ## Checked
-- Kierroksen 1 kolme Blocking-kohtaa korjattu: germanium ja vuosi 1869, puuttuvat elektronit "kahdeksasta", porrasviiva ja puolimetallit (L1-05).
-- Kierroksen 1 Polish-kohdat korjattu: 73,4; yksikkö u; kalium 64 °C; telluurin neutronit.
-- L1-04: antimoni on ryhmässä 15, 5 ulkoelektronia.
-- L2-03: rikki, S²⁻; harhauttajat vääriä.
-- L2-05: kalsium luovuttaa elektronit helpommin ja reagoi veden kanssa rajummin kuin magnesium; perustelu tasoon sopiva.
-- L2-07: uudet harhauttajat vääriä, yksi oikea vaihtoehto.
-- L3-01: Z = 34, 6 ulkoelektronia, X²⁻, epämetalli; raja-alueen varaus sanottu.
-- L3-02: 181, 98, 64 ja 39 °C sekä Cs noin 29 °C vastaavat nimettyä `mendeleev`-tietokantaa (180,5; 97,8; 63,5; 39,3; 28,5).
-- L3-03: Te 127,6 u ja I 126,9 u; atomimassan mukaan jodi joutuisi ryhmään 16.
-- L3-04: Ga 69,72 u ja As 74,92 u oikein; keskiarvot 73,395 ja 72,32 u, poikkeamat 0,8 ja 0,3 u (laskettu uudelleen).
+- L3-02: lähde nimetään nyt Python-kirjastoksi mendeleev; arvot vastaavat sitä (tarkistettu kierroksella 2).
+- L3-03: uusi sanamuoto, vastaus ja ratkaisu yhtäpitävät; ryhmä 16 ja I²⁻ seuraavat atomimassajärjestyksestä.
+- L3-04: symbolinen keskiarvo lisätty; 73,4 u ja 72,32 u oikein.
+- L2-05: periaate oikein ryhmän 2 metalleille.
+- L3-01: "porrasviivan oikealla puolella" oikein seleenille.
+- Muut tehtävät ja `answers.py` eivät ole muuttuneet kierroksen 2 jälkeen.
