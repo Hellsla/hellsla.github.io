@@ -55,8 +55,8 @@ def kartio():
 def asteikko():
     """Ydinajatus: the decibel scale beside the intensities, ten-fold steps."""
     f = Fig("fy515-asteikko", 396, "Kaavakuva: intensiteettitason asteikko pystysuorana palkkina, joka tummuu alhaalta ylös. "
-            "Alhaalla 0 dB eli intensiteetti 10 potenssiin miinus 12 wattia neliömetrille, kuulokynnys. Joka 20 desibelin "
-            "välein intensiteetti on sata kertaa suurempi: 20 dB kuiskaus, 40 dB hiljainen huone, 60 dB keskustelu, "
+            "Alhaalla 0 dB eli intensiteetti 10 potenssiin miinus 12 wattia neliömetrille, kuulokynnys. Aina kun taso kasvaa "
+            "20 desibeliä, intensiteetti kasvaa satakertaiseksi: 20 dB kuiskaus, 40 dB hiljainen huone, 60 dB keskustelu, "
             "80 dB vilkas katu, 100 dB moottorisaha ja ylhäällä 120 dB eli 1 watti neliömetrille, kipukynnys. "
             "Esimerkkiäänet ovat tyypillisiä suuruusluokkia.")
     f.defs_add(f'<linearGradient id="fy515-bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="{HEAT_LIGHT}" stop-opacity="0.35"/><stop offset="1" stop-color="{HEAT}"/></linearGradient>')

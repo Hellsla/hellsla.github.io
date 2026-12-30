@@ -2,7 +2,7 @@
 
 > **Miksi** muutaman tunnin konsertti voi vaurioittaa kuuloa pysyvästi, vaikka ääni ei tunnu kivuliaalta?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: ulkoilmakonsertti iltahämärissä. Lavan molemmin puolin on korkeat kaiutintornit, joista lähtee ääniaaltojen kaaria yleisöä kohti. Lavalla esiintyjä nostaa kädet ylös valokeilojen alla. Etualalla yleisöä selin katsojaan, ja keskellä yhdellä kuulijalla on punaiset kuulosuojaimet." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: ulkoilmakonsertti iltahämärissä. Lavan molemmin puolin on korkeat kaiutintornit, joista lähtee ääniaaltojen kaaria yleisöä kohti. Lavalla esiintyjä nostaa kädet ylös valokeilojen alla. Etualalla yleisöä selin katsojaan, ja keskellä yhdellä kuulijalla on punaiset kuulonsuojaimet." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
