@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 0d684157159cd45e
+CONTENT-HASH: 69656b95548c1985
 
-Round: 1
+Round: 2
 Mode: delta
 
 ## Blocking
@@ -9,6 +9,5 @@ Mode: delta
 ## Polish
 
 ## Checked
-- Delta: "vain yhtä radionuklidia" makes the single-nuclide assumption unambiguous.
-- Delta: "Kaksi ... pistettä ... antavat" fixes the agreement.
+- Delta: "Kaksi ... pistettä ... antaa" is the correct singular agreement with a numeral subject.
 - Hash identical at start and end.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1cc2df0dcba44fa3
+CONTENT-HASH: 7ce904aae3de600a
 
 ## Blocking
 (none)
@@ -8,4 +8,8 @@ CONTENT-HASH: 1cc2df0dcba44fa3
 (none)
 
 ## Checked
-- batch delta review: own 390 px element captures of the current preview page: Ennuste 2 prompt and options, the opened "mistä kulta tulee" model answer; natural wording, maths renders, no clipping, no KaTeX errors, page width 390 px.
+- Delta only: own 390 px element capture of the rebuilt preview, theory paragraph "Tähdet valmistavat raskaammat alkuaineet" (comma removed): correct, no clipping.
+- No KaTeX or page errors, page width 390 px.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

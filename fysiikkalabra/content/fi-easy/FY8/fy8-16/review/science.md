@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1cc2df0dcba44fa3
+CONTENT-HASH: 7ce904aae3de600a
 
 ## Blocking
 
 ## Polish
-- inquiry.json (Prediction 2, prompt) — the bare observation "almost all galaxies recede" does not by itself rule out the centre option, which its feedback rejects because the Big Bang was not an explosion at one point; the old prompt had the same limit — asking which explanation agrees with the present understanding of the universe would make the choice exact.
+- inquiry.json (Prediction 2, prompt), carried over, not re-examined — the bare observation "almost all galaxies recede" does not alone rule out the centre option — ask which explanation agrees with the present understanding of the universe.
 
 ## Checked
-- batch delta review: Prediction 2 prompt and gravity option; both claims right (almost all, not all, galaxies recede; repulsion by gravity is wrong at any distance), one option marked correct, every feedback still answers its option, and it agrees with the Theory part on expansion. The model answer on gold changed by a comma only; its physics is untouched.
+- Delta review: only the changed lines and what they touch were judged.
+- lesson.md, section on heavier elements: one comma removed; the condition is unchanged and right (fusion releases energy only as long as the product nucleus is more tightly bound than the starting nuclei), and it agrees with the maximum near iron and nickel.
+- Hash the same at start and end.

@@ -1,15 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 0d684157159cd45e
+VERDICT: PASS
+CONTENT-HASH: 69656b95548c1985
 
 ## Blocking
-- [Major] exercises/solutions.md, "Kuvaajan lukeminen" (opened solution) — "Kaksi kaukana toisistaan olevaa pistettä, … antavat suunnilleen saman suoran" is ungrammatical: an indefinite subject that begins with a numeral takes a singular verb. The change replaced a correct form with a wrong one in a solution students read. — Restore "…, antaa suunnilleen saman suoran."
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- Delta only, own 390 px element captures of the current preview: exercise text "vain yhtä radionuklidia" and the opened "Kuvaajan lukeminen" step.
-- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
+- Delta, round 2: own 390 px element captures of the rebuilt preview: exercise text "vain yhtä radionuklidia" and the opened "Kuvaajan lukeminen" step.
+- Earlier Major fixed: the solution reads "antaa suunnilleen saman suoran".
+- No KaTeX or page errors, page width 390 px; unchanged cards not opened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
