@@ -180,8 +180,8 @@ def pulse():
     """fy4-k7 task figure: the measured acceleration of the head form, a half sine 950 m/s² peak over 9,0 ms."""
     f = Fig("fy4-k7-pulse", 420, "Kuvaaja: päämallin kiihtyvyyden suuruus a metreinä sekunnin neliössä ajan t funktiona millisekunteina "
             "iskun alusta. Kiihtyvyys kasvaa nollasta tasaisesti kaartuen huippuarvoon 950 metriä sekunnin neliössä hetkellä 4,5 ms "
-            "ja pienenee samalla tavalla nollaan hetkeen 9,0 ms, minkä jälkeen se pysyy nollana. Ruudukko on millisekunnin ja "
-            "sadan metrin sekunnin neliössä välein.")
+            "ja pienenee samalla tavalla nollaan hetkeen 9,0 ms, minkä jälkeen se pysyy nollana. Ruudukon viivat ovat yhden "
+            "millisekunnin ja sadan metrin sekunnin neliössä välein.")
     lab3 = lambda v: fi(v) if v % 3 == 0 else ""
     lab200 = lambda v: fi(v) if v % 200 == 0 else ""
     ax = Axes(f, (100, 370), (480, 70), x=(0, 12), y=(0, 1000), xticks=list(range(0, 13)), yticks=list(range(0, 1001, 100)),

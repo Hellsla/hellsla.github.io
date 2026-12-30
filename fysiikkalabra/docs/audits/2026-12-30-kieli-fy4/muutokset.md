@@ -1,6 +1,6 @@
 # FY4: kaikki tehdyt muutokset, vanha → uusi (työjono 121.8, vaihe 2)
 
-Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 605 riviä, 103 tiedostoa. Kaavat ovat LaTeX-muodossa kuten tiedostossa.
+Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 606 riviä, 106 tiedostoa. Kaavat ovat LaTeX-muodossa kuten tiedostossa.
 
 ## fi/FY4/fy4-1/exercises/exercises.json
 
@@ -1064,6 +1064,11 @@ Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 605 
 | 586 | The initial state chooses an aluminium cube, water and a rod. | Press *Set up*: an aluminium cube, water and the rod are selected. |
 | 587 | The initial state chooses a steel cube and release from the surface of the water. | Press *Set up*: a steel cube is selected, and it is released from the surface of the water. |
 
+## en/FY4/koe/figures.json
+
+| # | Vanha | Uusi |
+| --- | --- | --- |
+
 ## fi-easy/FY4/fy4-6/inquiry.json
 
 | # | Vanha | Uusi |
@@ -1121,3 +1126,14 @@ Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 605 
 | --- | --- | --- |
 | 604 | Alkutila valitsee kärryn ja riippuvan punnuksen. | Paina *Alkutila*: näet kärryn ja riippuvan punnuksen. |
 | 605 | Alkutila valitsee kaksi riippuvaa kappaletta. | Paina *Alkutila*: näet kaksi riippuvaa kappaletta. |
+
+## fi-easy/FY4/koe/figures.json
+
+| # | Vanha | Uusi |
+| --- | --- | --- |
+
+## lessons/FY4/koe/figures.py
+
+| # | Vanha | Uusi |
+| --- | --- | --- |
+| 606 | Ruudukko on millisekunnin ja " "sadan metrin sekunnin neliössä välein.") | Ruudukon viivat ovat yhden " "millisekunnin ja sadan metrin sekunnin neliössä välein.") |

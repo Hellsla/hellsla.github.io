@@ -9,7 +9,7 @@ Kaikki muutokset sanatarkasti: [`muutokset.md`](muutokset.md) (tehty `git diff`i
 | Tila | Rivejä |
 | --- | --- |
 | Tehty | 652 |
-| Tehty, kuvan tekstivastine (`koe/figures.py`, omassa commitissaan) | 1 |
+| Tehty, kuvan tekstivastine ruudunlukijalle (`koe/figures.py`, omassa commitissaan; kuvissa näkyvä teksti ei muutu) | 1 |
 | Jaettu tiedosto `lang/fi.json`, ei muutettu: [`jaetut.json`](jaetut.json) | 1 |
 | Ei tehdä: makuasia (nykyinen virke on oikein ja luonnollinen) | 15 |
 | Luokka B, odottaa opettajaa | 28 |
@@ -20,7 +20,8 @@ Kaikki muutokset sanatarkasti: [`muutokset.md`](muutokset.md) (tehty `git diff`i
 - **Itsearviointi:** tutkimusosien arviointikohdat ovat menneessä muodossa ("Kerroin …", "Laskin …"). Myös 24 luettelon ulkopuolista kohtaa muutettiin samaan muotoon. Kitkakokeen `koe-oikea` kohtiin (B 1180) ei koskettu.
 - **Yhteiset sanamuodot:** "Miten päättelit vastauksesi?" (fy4-4, fy4-9 ja fy4-15), "vastaus hyväksytään noin ±4 %:n tarkkuudella", "Arvo 0,014 löytyy MAFY-taulukosta *Kitkakertoimia*".
 - **Murtolukua ei lisätty lauseisiin**, joissa sitä ei ole selkosuomessa ja englannissa (kaavojen on oltava samat kaikissa kielissä): "noin 1500 kertaa niin suuri" eikä "noin 1/1500".
-- **Luettelon ulkopuolelta** korjattiin samalla sanamuodolla: fy4-8 (raskas vaunu), fy4-9-L2-10 (painon vertailu), fy4-13 (voimakuviot), fy4-15 (ratkaisu) sekä kuvien tekstivastineet luvuissa fy4-7 ja fy4-11.
+- **Luettelon ulkopuolelta** korjattiin samalla sanamuodolla: fy4-8 (raskas vaunu), fy4-9-L2-10 (painon vertailu), fy4-13 (voimakuviot) ja fy4-15 (ratkaisu).
+- **Jätetty:** kuvien tekstivastineissa luvuissa fy4-7 ja fy4-11 on yhä "kaksi kertaa pidempi". Ne eivät olleet luettelossa, ja muutos vaatisi kahden luvun täydet katselmoinnit kaikilla kielillä.
 - **Ei tehty, kysytään:** FY4:ssä on noin 65 kohdassa "oppilas" ("Oppilaan ratkaisu"). Yhteinen termi on "opiskelija". Muutos koskee koko kurssia eikä ollut luettelossa.
 
 ### Englanti ja selkosuomi
