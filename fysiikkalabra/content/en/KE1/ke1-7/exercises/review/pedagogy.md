@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4eb604c6ac3ac218
+CONTENT-HASH: 80226b5dfe13b434
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: hydrated copper(II) sulfate task and sense check are clearer and still leave the calculation to the student.
-- Solutions: added n = m/M step, a)/b) split and product A/B labels make the worked steps easier to follow.
-- Sense checks in mol instead of 'thousandths of a mole' are understandable.
+- Delta only: the subscript 2 is now set in math; the explanation of two O atoms per formula unit is unchanged.

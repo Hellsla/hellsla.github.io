@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4b56b2f52ce34cf0
+CONTENT-HASH: 76c0a71be85e2df7
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 4b56b2f52ce34cf0
 - none
 
 ## Checked
-- Delta (diff read). Own captures at 390 px from the built preview: worked-example calculation (N = 8.356e24 renders, aligned).
-- The other changed sentences (oxygen atoms, summary bullet, inquiry models, exit ticket where changed) judged from the diff only.
+- Delta (diff read). Opened en review/shots/ke1-7-example-390-1.png: 13.8766 mol renders, chain aligned, no clipping.
+- The inquiry option ('volume') judged from the diff.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -97,7 +97,7 @@
 ## ke1-7-L2-04
 **Given:** from the picture the formula unit $\ce{Ca(OH)2}$ (one $\ce{Ca^2+}$ and two $\ce{OH-}$); $m(\ce{Ca(OH)2}) = 14.8\,\text{g}$; $M(\ce{Ca}) = 40.08\,\text{g/mol}$, $M(\ce{O}) = 16.00\,\text{g/mol}$, $M(\ce{H}) = 1.008\,\text{g/mol}$, $N_\mathrm{A} = 6.022 \cdot 10^{23}\,\text{1/mol}$
 **Asked:** number of oxygen atoms $N(\ce{O})$
-**Principle:** First the amount of substance of formula units. Each $\ce{Ca(OH)2}$ formula unit has two oxygen atoms because of the subscript after the brackets.
+**Principle:** First the amount of substance of formula units. Each $\ce{Ca(OH)2}$ formula unit has two oxygen atoms because of the subscript $2$ after the brackets.
 **Formula:** $$\begin{aligned} &n(\ce{Ca(OH)2}) \\ &= \dfrac{m(\ce{Ca(OH)2})}{M(\ce{Ca(OH)2})} \\ N(\ce{O}) &= 2 \cdot n(\ce{Ca(OH)2}) \cdot N_\mathrm{A} \end{aligned}$$
 **Conversions:** None needed: the mass is in grams and the molar mass in $\text{g/mol}$.
 **Substitution:** $$\begin{aligned} &M(\ce{Ca(OH)2}) \\ &= M(\ce{Ca}) \\ &\quad + 2 \cdot M(\ce{O}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &= 40.08\,\text{g/mol} \\ &\quad + 2 \cdot 16.00\,\text{g/mol} \\ &\quad + 2 \cdot 1.008\,\text{g/mol} \\ &= 74.096\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} N(\ce{O}) &= \dfrac{2 \cdot m(\ce{Ca(OH)2}) \cdot N_\mathrm{A}}{M(\ce{Ca(OH)2})} \\ &= \dfrac{2 \cdot 14.8\,\text{g}}{74.096\,\text{g/mol}} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 2.406 \cdot 10^{23} \end{aligned}$$

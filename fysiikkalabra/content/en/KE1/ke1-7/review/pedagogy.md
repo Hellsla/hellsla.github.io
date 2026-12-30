@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4b56b2f52ce34cf0
+CONTENT-HASH: 76c0a71be85e2df7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: reworded sentences read clearly for a 16-19-year-old; no answer is disclosed earlier.
-- 8.356e24 correction and the 1 mol O2 to 2 mol O atoms sentence are clear.
+- Delta only: intermediate value 13.8766 mol agrees with 250/18.016 and the final 8.356e24.
+- Inquiry option 'volume' replaces 'size': still a plausible misconception, clearer term.

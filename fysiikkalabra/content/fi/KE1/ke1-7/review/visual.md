@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 04bb5268b4af7225
+CONTENT-HASH: 91b89c130f0bfc80
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 04bb5268b4af7225
 - none
 
 ## Checked
-- Delta (diff read). Own captures at 390 px from the built preview: worked-example calculation (N = 8.356e24 renders, aligned) and the new subheading with the paragraph and formula under it (wraps cleanly).
-- The other changed sentences (oxygen atoms, summary bullet, inquiry models, exit ticket where changed) judged from the diff only.
+- Delta (diff read). Opened fi review/shots/ke1-7-example-390-1.png: 13,8766 mol renders, chain aligned, no clipping.
+- The sentence 'moolimassa taas yhden moolin massa' judged from the diff: natural and correct.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -851,9 +851,9 @@ M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\
 &= 18{,}016\,\text{g/mol} \\
 n(\ce{H2O}) &= \frac{m(\ce{H2O})}{M(\ce{H2O})} \\
 &= \frac{250\,\text{g}}{18{,}016\,\text{g/mol}} \\
-&= 13{,}877\,\text{mol} \\
+&= 13{,}8766\,\text{mol} \\
 N(\ce{H2O}) &= n(\ce{H2O}) \cdot N_\mathrm{A} \\
-&= 13{,}877\,\text{mol} \\
+&= 13{,}8766\,\text{mol} \\
 &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\
 &= 8{,}356 \cdot 10^{24}
 \end{aligned}

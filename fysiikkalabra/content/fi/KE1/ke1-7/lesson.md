@@ -293,7 +293,7 @@ missä $n$ on ainemäärä (mol), $m$ massa (g) ja $M$ moolimassa (g/mol).
 
 ### Moolimassa jaksollisesta järjestelmästä
 
-Alkuaineen atomien moolimassa on lukuarvoltaan käytännössä sama kuin jaksollisen järjestelmän atomimassa, mutta yksikkö on $\text{g/mol}$. Atomimassa (yksikkö u) on yhden atomin massa, moolimassa yhden moolin. Jaksollisen järjestelmän arvo on alkuaineen isotooppien massojen painotettu keskiarvo.
+Alkuaineen atomien moolimassa on lukuarvoltaan käytännössä sama kuin jaksollisen järjestelmän atomimassa, mutta yksikkö on $\text{g/mol}$. Atomimassa (yksikkö u) on yhden atomin massa, moolimassa taas yhden moolin massa. Jaksollisen järjestelmän arvo on alkuaineen isotooppien massojen painotettu keskiarvo.
 
 Happikaasu koostuu $\ce{O2}$-molekyyleistä, ja jokaisessa molekyylissä on kaksi happiatomia:
 
@@ -851,9 +851,9 @@ M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\
 &= 18{,}016\,\text{g/mol} \\
 n(\ce{H2O}) &= \frac{m(\ce{H2O})}{M(\ce{H2O})} \\
 &= \frac{250\,\text{g}}{18{,}016\,\text{g/mol}} \\
-&= 13{,}877\,\text{mol} \\
+&= 13{,}8766\,\text{mol} \\
 N(\ce{H2O}) &= n(\ce{H2O}) \cdot N_\mathrm{A} \\
-&= 13{,}877\,\text{mol} \\
+&= 13{,}8766\,\text{mol} \\
 &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\
 &= 8{,}356 \cdot 10^{24}
 \end{aligned}

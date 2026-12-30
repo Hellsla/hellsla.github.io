@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4eb604c6ac3ac218
+CONTENT-HASH: 80226b5dfe13b434
 
 ## Blocking
 - none
@@ -8,10 +8,7 @@ CONTENT-HASH: 4eb604c6ac3ac218
 - none
 
 ## Checked
-- Delta (diff read). Own element captures at 390 px of 7-13 (L2-05), 7-18 (L3-03), 7-20 (L3-05), every solution open, from the built preview.
-- Earlier Major (L2-05 sense check) resolved: the exact molar mass is inline, the sentence is whole, the comma is in place; no overflow (page width 390).
-- L3-03 a) and b) are separate paragraphs; L3-05 product A and B labels head their own calculations; nothing clipped.
-- Other changed exercise text judged from the diff only.
+- Delta (diff read): one sentence in solutions.md (subscript 2 and its wording/LaTeX). No captures opened for this file; judged from the diff; layout check reported passed at 360-1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

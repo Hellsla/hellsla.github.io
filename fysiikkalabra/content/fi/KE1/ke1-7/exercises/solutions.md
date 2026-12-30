@@ -97,7 +97,7 @@
 ## ke1-7-L2-04
 **Annettu:** kuvasta kaavayksikkö $\ce{Ca(OH)2}$ (yksi $\ce{Ca^2+}$ ja kaksi $\ce{OH-}$); $m(\ce{Ca(OH)2}) = 14{,}8\,\text{g}$; $M(\ce{Ca}) = 40{,}08\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** happiatomien lukumäärä $N(\ce{O})$
-**Periaate:** Ensin kaavayksiköiden ainemäärä. Jokaisessa $\ce{Ca(OH)2}$-kaavayksikössä on kaksi happiatomia, koska sulkujen alaindeksi 2 koskee myös happea.
+**Periaate:** Ensin kaavayksiköiden ainemäärä. Jokaisessa $\ce{Ca(OH)2}$-kaavayksikössä on kaksi happiatomia, koska sulkujen alaindeksi $2$ koskee myös happea.
 **Kaava:** $$\begin{aligned} &n(\ce{Ca(OH)2}) \\ &= \dfrac{m(\ce{Ca(OH)2})}{M(\ce{Ca(OH)2})} \\ N(\ce{O}) &= 2 \cdot n(\ce{Ca(OH)2}) \cdot N_\mathrm{A} \end{aligned}$$
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{Ca(OH)2}) \\ &= M(\ce{Ca}) \\ &\quad + 2 \cdot M(\ce{O}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &= 40{,}08\,\text{g/mol} \\ &\quad + 2 \cdot 16{,}00\,\text{g/mol} \\ &\quad + 2 \cdot 1{,}008\,\text{g/mol} \\ &= 74{,}096\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} N(\ce{O}) &= \dfrac{2 \cdot m(\ce{Ca(OH)2}) \cdot N_\mathrm{A}}{M(\ce{Ca(OH)2})} \\ &= \dfrac{2 \cdot 14{,}8\,\text{g}}{74{,}096\,\text{g/mol}} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 2{,}406 \cdot 10^{23} \end{aligned}$$
