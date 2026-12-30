@@ -28,7 +28,7 @@ kalvojen kuvat englanniksi ja suomeksi.
 
 ## Avoimet asiat
 1. **Epävarmat suomennokset:** elossapitojärjestelmä (life support), rajoitus (limit, sama sana kuin constraint),
-   tekninen mahdollisuus (technological possibility), tallennereitti (recorded route); ks. `termit.md`.
+   tekninen mahdollisuus (technological possibility); ks. `termit.md`.
 2. **T-näkymä:** kuvien tekstit ja puhekehykset jäävät englanniksi kuten erissä 1 ja 2.
 3. Oppituntien 10–16 väliltä en löytänyt ristiriitoja. Oppituntien 13 ja 15 jäähtymisarvot ovat oppitunnin 2
    harjoitusarvot; oppitunnin 16 viittaukset oppitunteihin 8 ja 12 pitävät. Erän 2 oppitunnin 9 lämpötilat korjataan

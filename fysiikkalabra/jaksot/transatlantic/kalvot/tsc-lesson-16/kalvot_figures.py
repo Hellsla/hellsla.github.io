@@ -139,7 +139,7 @@ def warn():
 
 
 def clocks():
-    out = [circle(300, 150, 120, PAPER, NAVY, 9), line(300, 150, 362, 191, NAVY, 12), line(300, 150, 300, 245, NAVY, 7), t(480, 150, "A", 90, 90, True, NAVY),
+    out = [circle(300, 150, 120, PAPER, NAVY, 9), line(300, 150, 362, 133, NAVY, 12), line(300, 150, 300, 245, NAVY, 7), t(480, 150, "A", 90, 90, True, NAVY),
            circle(800, 150, 120, PAPER, NAVY, 9), t(800, 150, "?", 140, 140, True, NAVY), t(980, 150, "B", 90, 90, True, NAVY)]
     return svg(1100, 300, "The clock of school A shows 14:30 and the clock of school B has a question mark.", *out)
 

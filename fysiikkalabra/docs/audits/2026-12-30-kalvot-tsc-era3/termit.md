@@ -51,6 +51,6 @@ Kalvot merkitty muodossa oppitunti:kalvo.
 | final-pitch | final pitch | loppuesittely | 16:1, 16:3, 16:4 | sivun pitch on noin 4 min, ei hissipuhe |
 | audience | audience | yleisö | 16:2 |  |
 | demo | demo | demo | 16:5 |  |
-| recorded-route | recorded route | tallennereitti | 16:13 | epävarma suomennos |
+| recorded-route | recorded route | tallennevaihtoehto | 16:13 |  |
 | next-step | next step | seuraava askel | 16:3, 16:14 |  |
 | career | career | ura | 16:14 |  |

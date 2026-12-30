@@ -72,10 +72,10 @@ def planner():
     names = ("World", "Technology", "Problem", "Plot", "Consequences")
     out = []
     for i, n in enumerate(names):
-        x = 10 + i * 290
-        out += [box(x, 40, 240, 180, (PALE, LEMON, PINK, MINT, SAND)[i], NAVY, 18, 6), t(x + 120, 100, str(i + 1), 56, 60, True, NAVY), t(x + 120, 170, n, 27, 220, True, NAVY)]
-        if i < 4: out.append(arrow(x + 244, 130, x + 286, 130))
-    return svg(1420, 250, "Five numbered boxes joined by arrows: world, technology, problem, plot and consequences.", *out)
+        x, y = (40 + i * 380, 20) if i < 3 else (230 + (i - 3) * 380, 200)
+        out += [box(x, y, 320, 140, (PALE, LEMON, PINK, MINT, SAND)[i], NAVY, 18, 6), t(x + 160, y + 45, str(i + 1), 48, 60, True, NAVY), t(x + 160, y + 103, n, 36, 310, True, NAVY)]
+    out += [arrow(368, 90, 412, 90), arrow(748, 90, 792, 90), arrow(558, 270, 602, 270)]
+    return svg(1160, 360, "Five numbered boxes in order: world, technology, problem, plot and consequences.", *out)
 
 
 def labels():

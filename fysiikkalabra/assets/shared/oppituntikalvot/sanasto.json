@@ -1092,7 +1092,7 @@
   "final-pitch": {"en": "final pitch", "fi": "loppuesittely", "match": "(?:final )?pitch"},
   "audience": {"en": "audience", "fi": "yleisö"},
   "demo": {"en": "demo", "fi": "demo"},
-  "recorded-route": {"en": "recorded route", "fi": "tallennereitti"},
+  "recorded-route": {"en": "recorded route", "fi": "tallennevaihtoehto"},
   "next-step": {"en": "next step", "fi": "seuraava askel"},
   "career": {"en": "career", "fi": "ura", "match": "careers?"}
 }

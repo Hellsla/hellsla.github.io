@@ -377,7 +377,7 @@
 | 14 | Write one or two sentences for each of the eight parts from your canvas, article and table. Add one visual with a credit. | Kirjoita yksi tai kaksi virkettä jokaiseen kahdeksaan osaan kankaan, artikkelin ja taulukon pohjalta. Lisää yksi kuva lähdemerkintöineen. |
 | 14 | Write a guess as a guess. No claim stronger than the evidence. | Arvaus kirjoitetaan arvaukseksi. Ei näyttöä vahvempia väitteitä. |
 | 15 | Too many words? | Liikaa sanoja? |
-| 15 | A draft has $540$ words. The pitch takes $3\,\text{min}$ at about $120$ words a minute. How many words must go? | Luonnoksessa on $540$ sanaa. Puhe kestää $3\,\text{min}$, noin $120$ sanaa minuutissa. Kuinka monta sanaa pitää poistaa? |
+| 15 | An exercise with made-up numbers: a draft of $540$ words for a pitch of $3\,\text{min}$, at about $120$ words a minute. How many words must go? | Harjoitus keksityillä luvuilla: $540$ sanan luonnos $3\,\text{min}$:n esittelyyn, noin $120$ sanaa minuutissa. Kuinka monta sanaa pitää poistaa? |
 | 15 | $360$ fit, so cut $180$, which is about $33\,\%$. | Sanoja mahtuu $360$, joten poista $180$ eli noin $33\,\%$. |
 | 16 | Check yourself | Testaa itsesi |
 | 16 | “The test proves wrapping always works.” Which check catches it? | ”The test proves wrapping always works.” Mikä tarkistus huomaa sen? |
@@ -437,7 +437,7 @@
 | 12 | Talk about the work, not the people. | Puhu työstä, älä ihmisistä. |
 | 13 | A live window? | Onko yhteistä aikaa? |
 | 13 | School A is $7\,\text{h}$ ahead of B. A’s lesson is 14:30–15:45, B’s day is 08:00–15:00. Is there $40\,\text{min}$ for a live call? | Koulu A on $7\,\text{h}$ B:tä edellä. A:n tunti on 14.30–15.45, B:n koulupäivä 8.00–15.00. Onko suoraan puheluun $40\,\text{min}$? |
-| 13 | Yes, $45\,\text{min}$: 08:00–08:45 at B. Otherwise use the **recorded route**. | On, $45\,\text{min}$: B:ssä 8.00–8.45. Muuten käytetään **tallennereittiä**. |
+| 13 | Yes, $45\,\text{min}$: 08:00–08:45 at B. Otherwise use the **recorded route**. | On, $45\,\text{min}$: B:ssä 8.00–8.45. Muuten käytetään **tallennevaihtoehtoa**. |
 | 14 | Careers: your next step | Ura: seuraava askel |
 | 14 | Which skill did you use most? | Mitä taitoa käytit eniten? |
 | 14 | Where could someone use it in a study or job? | Missä opinnossa tai työssä sitä voisi käyttää? |
