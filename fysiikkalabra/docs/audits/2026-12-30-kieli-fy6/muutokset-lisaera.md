@@ -612,6 +612,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-14/kriteeri 19.0 | Vastaus kertoo, että LEDin jännite pysyy lähes vakiona ja pieni jännitteen lisäys kasvattaa virtaa paljon. | Kerroin, että LEDin jännite pysyy lähes vakiona ja pieni jännitteen lisäys kasvattaa virtaa paljon. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-14/kriteeri 19.1 | Vastaus kertoo, että ilman etuvastusta virtaa rajoittivat vain pariston sisäinen resistanssi ja johdot, joten virta kasvoi liian suureksi ja LED kuumeni. | Kerroin, että ilman etuvastusta virtaa rajoittivat vain pariston sisäinen resistanssi ja johdot, joten virta kasvoi liian suureksi ja LED kuumeni. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-14/kriteeri 19.2 | Vastaus kertoo, että hehkulampun resistanssi rajoittaa virtaa, ja päättelee, että LEDin virtaa on rajoitettava, tässä piirissä sarjaan kytketyllä etuvastuksella. | Kerroin, että hehkulampun resistanssi rajoittaa virtaa, ja päättelin, että LEDin virtaa on rajoitettava, tässä piirissä sarjaan kytketyllä etuvastuksella. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
+| +36 | mutta sähköksi muuttuva teho $UI$ riippuu toimintapisteestä. | mutta teho $UI$, jolla säteilyenergiaa muuttuu sähköenergiaksi, riippuu toimintapisteestä. | energia muuttuu, ei teho |
 
 ## content/fi/FY6/fy6-14/lesson.md
 
@@ -788,6 +789,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | en/FY6/fy6-15/inquiry.json | with short steps, feet together | with very short steps, keeping your feet side by side |
 | en/FY6/fy6-15/kalvot.json | with short steps, feet together | with very short steps, keeping your feet side by side |
 | en/FY6/fy6-15/lesson.md | does not touch anything else earthed at the same time, such as a tap or an earthed device: then the current flows past the shoes. | does not touch anything earthed at the same time, such as a tap or an earthed device. If they do, the current flows past the shoes. |
+| en/FY6/fy6-14/inquiry.json | but the power $UI$ that becomes electricity depends on the operating point. | but the power $UI$ at which radiant energy is converted into electrical energy depends on the operating point. |
 
 ## Selkosuomi
 
@@ -807,3 +809,4 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fi-easy/FY6/fy6-15/lesson.md | lyhyin askelin jalat yhdessä | hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin |
 | fi-easy/FY6/fy6-15/inquiry.json | lyhyin askelin jalat yhdessä | hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin |
 | fi-easy/FY6/fy6-15/lesson.md | mihinkään muuhun maadoitettuun, kuten | mihinkään maadoitettuun, kuten |
+| fi-easy/FY6/fy6-14/inquiry.json | mutta sähköksi muuttuva teho $UI$ riippuu toimintapisteestä. | mutta teho $UI$, jolla säteilyenergiaa muuttuu sähköenergiaksi, riippuu toimintapisteestä. |

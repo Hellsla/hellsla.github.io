@@ -588,7 +588,7 @@
         },
         {
           "text": "Kaikilla jännitteillä yhtä suuri, koska valo pysyy samana.",
-          "feedback": "Valo tuo saman tehon, mutta sähköksi muuttuva teho $UI$ riippuu toimintapisteestä. Kuvaajasta näkee, että suorakulmion $U \\cdot I$ pinta-ala vaihtelee nollasta suurimpaan arvoonsa noin $5\\,\\text{V}$:ssa."
+          "feedback": "Valo tuo saman tehon, mutta teho $UI$, jolla säteilyenergiaa muuttuu sähköenergiaksi, riippuu toimintapisteestä. Kuvaajasta näkee, että suorakulmion $U \\cdot I$ pinta-ala vaihtelee nollasta suurimpaan arvoonsa noin $5\\,\\text{V}$:ssa."
         }
       ]
     },
