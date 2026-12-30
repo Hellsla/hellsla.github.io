@@ -1,7 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 20909a0cc3734ea0
+CONTENT-HASH: 197b977e8320954d
 
 ## Blocking
+(none)
 
 ## Polish
 - lang/fi-easy.json, sims.fy6-4.samavirta — the canvas says "sama virta", giving Koe 1's finding before the student compares $I_1$ and $I_2$ — remove the label.
@@ -11,8 +12,4 @@ CONTENT-HASH: 20909a0cc3734ea0
 - inquiry.json Johtopäätös prompt — six sentences with several questions in one paragraph — make a numbered list of three.
 
 ## Checked
-- Selkeä packet read in full; it says check_lesson.py has not been run for this language, and I did not run it.
-- This language's contact sheets 1–4 at three-quarter size, 5–7 (exercise solutions) at half size only.
-- Full size: simulation 390, Tutki 1280.
-- Predictions, locked variables, feedback and checks carry the same structure as the Finnish lesson.
-- Not checked: simulation in a browser; exercises; theory 1280 at full size; key_concepts.
+Delta review of work item 117.4 only: the new second exit question and its model answer (values recomputed; mixed circuit is taught under Sekakytkentä; names the usual error). Changed fi-easy text read in the diff; captures of this language not viewed except where noted. Unchanged content carries the earlier reading.

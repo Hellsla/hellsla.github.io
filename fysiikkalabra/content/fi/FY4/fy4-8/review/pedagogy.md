@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 73c909c685321706
+CONTENT-HASH: c7e7bb57e2ab36e4
 
 ## Blocking
 None.
@@ -8,4 +8,7 @@ None.
 None.
 
 ## Checked
-batch delta review: the "Levosta lähteneen" condition and "keskimäärin" in the pred-3 feedback are clear and accurate; the added explain sentence matches the fourth criterion and the model answer; the viewed theory figure reads well.
+- Delta review: one added exit-ticket item (sledder, friction work); lesson.md changes are approved figures only.
+- The item applies the work-energy principle, the lesson's core idea, with signed work; data are sufficient.
+- Model answer shows the equation, both energies, the result and why the sign is negative; 1280 J - 1962 J gives -0.68 kJ.
+- It adds a calculation beside the conceptual item without repeating it.

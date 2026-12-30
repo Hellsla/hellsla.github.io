@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8cabdac7309570b8
+CONTENT-HASH: 96cefe84db9e3538
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review, not a full review: the Sun's core temperature in two places of unit.md (15 -> 15.7 million °C: the notes under the claim table and the answer on "ten times hotter").
 
-- ITER's press summary of 3 July 2024 (PDF opened): "Since October 2020, it has been made clear, publicly and to our stakeholders, that First Plasma in 2025 was no longer achievable." Both changed feedbacks (pred-date, check-2) agree with it.
-- pred-date: 2025 is still the only correct option; the feedback of the other options ("the plan valid then, the 2016 baseline") does not conflict with the new text. Research operation 2034 and D–T 2039 are right.
-- check-2: exactly one correct option; the feedback on "lied" is fair and agrees with the video table.
+- 15.7 million K is 15.7 million °C at this precision (the difference is 273 degrees), so the value is right in °C too and agrees with the other FY14 pages.
+- 150 / 15.7 = 9.6: "ten times hotter than the Sun's core" stays "true for the temperature only" in the table, inquiry.json and teacher.md.
+- Both sentences still say that the Sun's core is far denser. No other value of the core temperature is in the unit.

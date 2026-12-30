@@ -229,3 +229,13 @@ In graph A the passes through the equilibrium position are $0.50\,\text{s}$ apar
 In graph C the distance between the peaks and the troughs is $3.0\,\text{cm}$, so the amplitude is only $1.5\,\text{cm}$: there the amplitude has been mixed up with the distance between the extreme positions, $2A$. In graph D the period is $2.0\,\text{s}$: there the numerical value of the frequency has been taken as the period.
 
 **Reading the graph:** From each graph, read the time between two successive peaks and the height of the peak from the dashed line of the equilibrium position. Graphs B and C oscillate in step, so they can be told apart only by the height of the peaks.
+
+## fy5-7-L3-06
+**Given:** $A = 4.0\,\text{cm}$, $T = 1.2\,\text{s}$, $t = 0.50\,\text{s}$
+**Find:** the displacement $x$
+**Principle:** At the time $t = 0$ the weight is at the extreme position $x = +A$, so the sine model, according to which $x(0) = 0$, does not fit. The model is $x = A \cos\left(\tfrac{2\pi t}{T}\right)$.
+**Formula:** $$x = A \cos\left(\dfrac{2\pi t}{T}\right)$$
+**Conversions:** No unit conversions are needed, and the angle is calculated in radians.
+**Substitution:** $$\begin{aligned} x &= 4.0\,\text{cm} \cdot \cos\left(\tfrac{2\pi \cdot 0.50\,\text{s}}{1.2\,\text{s}}\right) \\ &= 4.0\,\text{cm} \cdot \cos\left(\tfrac{5\pi}{6}\right) \\ &\approx -3.5\,\text{cm} \end{aligned}$$
+**Answer:** $-3.5\,\text{cm}$. The minus sign means that the weight is above the equilibrium position. The answer has two significant figures, like the given values.
+**Reasonableness:** After a quarter of a period ($0.30\,\text{s}$) the weight has passed the equilibrium position, but half a period ($0.60\,\text{s}$) has not yet gone by, so it is above, close to the highest point.

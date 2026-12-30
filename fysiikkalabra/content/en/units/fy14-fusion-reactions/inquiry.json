@@ -16,7 +16,7 @@
    "id": "hook",
    "stage": "herata",
    "type": "hook",
-   "text": "The centre of the Sun has a temperature of about $15$ million kelvin. ITER, the international fusion experiment under construction in the south of France (as of November 2026), plans to heat its fuel to about $150$ million kelvin, ten times hotter. That sounds strange: the Sun has been fusing hydrogen for $4.6$ billion years at a much lower temperature. And in 1920, when Eddington proposed fusion in the Sun, his critics said that even the Sun was far too cold for it.",
+   "text": "The centre of the Sun has a temperature of about $15.7$ million kelvin. ITER, the international fusion experiment under construction in the south of France (as of November 2026), plans to heat its fuel to about $150$ million kelvin, ten times hotter. That sounds strange: the Sun has been fusing hydrogen for $4.6$ billion years at a much lower temperature. And in 1920, when Eddington proposed fusion in the Sun, his critics said that even the Sun was far too cold for it.",
    "question": "How can fusion happen at all, and why does a machine on Earth need so much more heat than the Sun?"
   },
   {
@@ -371,7 +371,7 @@
     },
     {
      "text": "The plasma will be cooler; the Sun's core is $150$ million kelvin.",
-     "feedback": "The Sun's core is about $15$ million kelvin; ITER plans about $150$ million kelvin. The temperature claim is right, but the density is far lower."
+     "feedback": "The Sun's core is about $15.7$ million kelvin; ITER plans about $150$ million kelvin. The temperature claim is right, but the density is far lower."
     },
     {
      "text": "There is nothing to correct: ITER's plasma is more extreme.",

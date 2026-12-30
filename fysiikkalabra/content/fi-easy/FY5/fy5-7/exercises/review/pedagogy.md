@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c8e54008eedd2746
+CONTENT-HASH: 316fcd84293cf65d
+SCOPE: delta added-exercise from c8e54008eedd2746 base 57fb159093e1
 
 ## Blocking
-none
+None.
 
 ## Polish
-- content/fi-easy/FY5/fy5-7/exercises/solutions.md:74 — after the rewrite, "Se ei myöskään kasva" has no clear subject — "Jaksonaika ei myöskään kasva sen takia, että värähdyksiä on enemmän."
-- content/fi-easy/FY5/fy5-7/exercises/solutions.md:189 — p changes from the frequency formula to a time ratio without a reason — add "Koska $f = \tfrac{6}{t_6}$, taajuuksien suhde on $\tfrac{4{,}96\,\text{s}}{2{,}77\,\text{s}}$."
+- `content/fi-easy/FY5/fy5-7/exercises/solutions.md`, fy5-7-L3-06, kosinin valintaa ei perustella; lisää 'Kosini saa arvon 1, kun t = 0, joten käyrä alkaa huipusta.'
 
 ## Checked
-- Delta only.
-- The new option feedback repairs the misconception (T and f change together).
-- (4,96 : 2,77 − 1) gives 79,06 %.
-- "$0{,}37\,\text{s}$:n päässä" has the correct case ending.
+- Delta review: only fy5-7-L3-06.
+- Level 3 is acceptable: the student must reject the sine model, choose the cosine form the lesson teaches and interpret the sign; no other task or the example repeats this.
+- Solution steps are complete: -3.46 cm, position above equilibrium, reasonableness by quarter and half period.
+- Mistake feedback matches real errors: sine model 2.0 cm, sign 3.46 cm, degree mode 4.0 cm.

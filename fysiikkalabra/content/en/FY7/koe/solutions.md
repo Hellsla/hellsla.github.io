@@ -6,9 +6,9 @@
 The option in which the pieces are just poles comes from the idea that the poles are the two ends of the body and can be separated; the magnetism does not disappear either, because it is not in the boundary between the poles but in the alignment of the domains.
 
 ### b)
-**Justification:** The magnetic force acts as a centripetal force: $|q|vB = \tfrac{m v^2}{r}$, so $r = \tfrac{mv}{|q|B}$, and when the speed doubles the radius doubles. The period is $T = \tfrac{2\pi r}{v} = \tfrac{2\pi m}{|q|B}$, which does not depend on the speed: a higher speed means a longer path but also a faster motion, in the same proportion.
+**Justification:** Inside a long coil $$\begin{aligned} B &= \mu_0 \dfrac{N}{l} I \\ &= 4\pi \cdot 10^{-7}\,\text{Tm/A} \\ &\cdot \dfrac{500}{0.250\,\text{m}} \cdot 1.20\,\text{A} \\ &\approx 3.02\,\text{mT} \end{aligned}$$.
 
-The option in which the period doubles forgets that the speed increases in the same proportion as the path. The option in which the radius becomes four times as large comes from the square of the speed in the formula for kinetic energy, but the radius depends directly on the speed.
+The answer $0.754\,\text{mT}$ leaves out the length, $30.2\,\mu\text{T}$ uses the length in centimetres, and $6.03\,\mu\text{T}$ leaves out the number of turns.
 
 ### c)
 **Justification:** A conductor carrying the current $I_1$ causes, at the location of the other conductor (current $I_2$) at the distance $r$, the field $B = \tfrac{\mu_0 I_1}{2\pi r}$, and the force per unit length is $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. The force is directly proportional to the current $I_1$ and inversely proportional to the distance $r$ (not to its square), so a doubled current and a doubled distance cancel each other: the force stays $F$.
@@ -34,9 +34,9 @@ The option in which the light gets through completely forgets that each filter s
 One tenth is obtained if the square dependence on the current is not taken into account. The power loss cannot increase, because raising the voltage decreases the current; an increase would result if the formula $P_\text{h} = U^2/R$ were wrongly used with the whole voltage across the line.
 
 ### h)
-**Justification:** The wavelength is obtained from $\lambda = c/f$: for microwaves $\tfrac{3.0 \cdot 10^{8}\,\text{m/s}}{2.45 \cdot 10^{9}\,\text{Hz}} \approx 0.12\,\text{m}$ and for FM radio $\tfrac{3.0 \cdot 10^{8}\,\text{m/s}}{1.00 \cdot 10^{8}\,\text{Hz}} \approx 3.0\,\text{m}$. The order from shortest to longest is X-rays ($0.1\,\text{nm}$), red light ($700\,\text{nm}$), microwaves ($12\,\text{cm}$) and FM radio ($3\,\text{m}$).
+**Justification:** By Snell's law $n_1 \sin\alpha_1 = n_2 \sin\alpha_2$, so $$\begin{aligned} \sin\alpha_2 &= \dfrac{n_1}{n_2}\sin\alpha_1 \\ &= \dfrac{1.000}{1.333} \cdot \sin 45.0^\circ \approx 0.5305 \end{aligned}$$ and $\alpha_2 \approx 32.0^\circ$. Light travels more slowly in water, so the ray bends towards the normal.
 
-The order in which microwaves and FM radio are swapped compares the frequencies the wrong way round: a lower frequency means a longer wavelength. The option in which FM radio is first lists the radiations in order of increasing frequency and not of wavelength: as the frequency increases, the wavelength decreases.
+The answer $33.8^\circ$ divides the angle instead of its sine, $45.0^\circ$ assumes that the ray does not bend, and $70.5^\circ$ is calculated with the refractive indices the wrong way round.
 
 ### i)
 **Justification:** Total internal reflection at the boundary between the core and the cladding begins at the critical angle $\alpha_\text{r}$, for which $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, so $\sin\alpha_\text{r} = \tfrac{1.44}{1.50} = 0.96$ and $\alpha_\text{r} \approx 73.7^\circ$. At $76^\circ$ the angle is greater than the critical angle, and the light is totally reflected; at $70^\circ$ it is smaller, and some of the light is refracted into the cladding.
@@ -50,10 +50,11 @@ The film does not absorb light; the light passes through it and cancels only in 
 
 ### Yleisiä virheitä
 - It is thought that the poles of a magnet can be separated by sawing (a).
-- The period is confused with the speed, or the distance with its square (b, c).
+- The distance is confused with its square (c).
 - The number of turns or the time interval of the change of flux is forgotten in calculating the induced voltage (d).
 - It is thought that a filter only attenuates light and does not change the direction of polarisation (f), or it is forgotten that the power loss depends on the square of the current (g).
-- Frequencies are compared as wavelengths the wrong way round (h) or the direction of the critical angle is confused (i).
+- In part h the angle, not its sine, is divided by the refractive index.
+- The direction of the critical angle is confused (i).
 
 ## fy7-k2
 
