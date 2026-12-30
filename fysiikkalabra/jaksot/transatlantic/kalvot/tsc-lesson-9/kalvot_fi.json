@@ -1,0 +1,349 @@
+{
+ "title": "Datalabra",
+ "page": "../transatlantic-lesson-9.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 9",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Taulukko** ja **kuvaaja**",
+    "**Keskiarvo**, **vaihteluväli**, **epävarmuus**",
+    "Väitä vain se, minkä **näyttö** osoittaa"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Mitä näyttömme oikeasti kertoo?",
+   "left": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    },
+    {
+     "p": "Aineisto ei yksinään ole vastaus. Mitä se näyttää, kuinka varma olet, ja mitä se ei näytä?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "table",
+   "title": "Ensin taulukko",
+   "left": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    },
+    {
+     "p": "Yksi rivi yritystä kohti, yksi sarake suuretta kohti, yksikkö otsikossa. Säilytä jokainen lukema, outokin.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "Kuvaaja, jonka voi lukea yksinään",
+   "left": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    },
+    {
+     "p": "Muutettava suure on vaaka-akselilla, mitattava pystyakselilla. Mitä kummallakin akselilla pitää olla?",
+     "f": false
+    },
+    {
+     "p": "Suure ja yksikkö sekä tasavälinen asteikko. Merkitse jokainen lukema pisteellä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "graph"
+  },
+  {
+   "type": "vertaa",
+   "id": "groups",
+   "title": "Kaksi kuppia, kaksi koetta",
+   "left": [
+    {
+     "fig": "kalvo/groups",
+     "f": false
+    },
+    {
+     "p": "Lämpötilan lasku $10\\,\\text{min}$:ssa, viisi yritystä kummallakin. Miksei pisteitä yhdistetä viivalla?",
+     "f": false
+    },
+    {
+     "p": "”Folion” ja ”villan” välillä ei ole mitään. Näytä keskiarvo ja vaihteluväli.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "uncertainty",
+   "title": "Keskiarvo, vaihteluväli ja epävarmuus",
+   "left": [
+    {
+     "p": "Puolet vaihteluvälistä on yksinkertainen **epävarmuus**.",
+     "f": false
+    },
+    {
+     "p": "$$\\Delta x\\approx\\frac{x_\\text{max}-x_\\text{min}}{2}$$",
+     "f": false
+    },
+    {
+     "p": "$$x=x_\\text{ka}\\pm\\Delta x$$",
+     "f": false
+    },
+    {
+     "p": "Tämän kurssin yksinkertainen sääntö, noin viidelle lukemalle.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "foil",
+   "title": "Folioon kääritty kuppi",
+   "left": [
+    {
+     "p": "Lukemat $9{,}5$, $10{,}0$, $9{,}0$, $10{,}5$, $9{,}5\\,\\text{K}$. Ilmoita tulos.",
+     "f": false
+    },
+    {
+     "p": "$$x_\\text{ka}=\\frac{48{,}5\\,\\text{K}}{5}=9{,}7\\,\\text{K}$$",
+     "f": "g1"
+    },
+    {
+     "p": "$$\\Delta x\\approx\\frac{1{,}5\\,\\text{K}}{2}=0{,}75\\,\\text{K}$$",
+     "f": "g1"
+    },
+    {
+     "p": "Tulos: $9{,}7\\pm0{,}8\\,\\text{K}$. Epävarmuus yhdellä merkitsevällä numerolla.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "differ",
+   "title": "Eroavatko tulokset?",
+   "left": [
+    {
+     "fig": "kalvo/intervals",
+     "f": false
+    },
+    {
+     "p": "Folio $9{,}7\\pm0{,}8\\,\\text{K}$, villa $7{,}2\\pm0{,}8\\,\\text{K}$. Menevätkö välit päällekkäin?",
+     "f": false
+    },
+    {
+     "p": "Eivät: $8{,}9$–$10{,}5$ ja $6{,}4$–$8{,}0\\,\\text{K}$. Aineisto **viittaa** todelliseen eroon. Se ei ole todistus.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "errors",
+   "title": "Virhelähteet",
+   "left": [
+    {
+     "fig": "kalvo/errors",
+     "f": false
+    },
+    {
+     "p": "**Satunnaisvirhe** hajottaa lukemia: toista. **Systemaattinen virhe** siirtää kaikkia samaan suuntaan: tarkista mittari.",
+     "f": false
+    },
+    {
+     "p": "Huolimattomuusvirhe on lipsahdus: tarkista kirjatessasi. Älä poista poikkeavaa tulosta: etsi syy.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "thermometer",
+   "title": "Lämpömittari, joka näyttää liikaa",
+   "left": [
+    {
+     "fig": "kalvo/offset",
+     "f": false
+    },
+    {
+     "p": "Se näyttää $1{,}5\\,\\text{K}$ liikaa alussa ja lopussa. Onko lämpötilan lasku väärä?",
+     "f": false
+    },
+    {
+     "p": "Ei: sama virhe on kummassakin lukemassa ja kumoutuu erotuksessa. Vain toiseen kuppiin osuva veto ei kumoutuisi.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ennen laskemista",
+   "left": [
+    {
+     "fig": "kalvo/expect",
+     "f": false
+    },
+    {
+     "p": "”I expect that the ranges of our results will [overlap / not overlap], so we [can / cannot] tell whether …”",
+     "f": false
+    },
+    {
+     "p": "Tarkista ennusteesi, kun kuvaaja on valmis.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "claim",
+   "title": "Viittaa, ei todista",
+   "left": [
+    {
+     "fig": "kalvo/claim",
+     "f": false
+    },
+    {
+     "p": "”Our results suggest that …” ”The evidence supports … because …”",
+     "f": false
+    },
+    {
+     "p": "”What we cannot conclude: … , because …”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paragraph",
+   "title": "Tuloskappaleesi",
+   "left": [
+    {
+     "list": [
+      "Kysymys: mitä testasitte ja miksi?",
+      "Aineisto: keskiarvo, vaihteluväli tai epävarmuus, yksikkö ja kuva.",
+      "Väite: mihin näyttö viittaa.",
+      "Yksi virhelähde ja mihin suuntaan se vaikuttaa.",
+      "Mitä emme voi päätellä, miksi ja mitä testataan seuraavaksi."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paragraph",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "alone",
+   "title": "Kuvaaja, joka puhuu puolestaan",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Toinen ryhmä näkee vain kuvaajanne ja kirjoittaa: ”Our results suggest that …”",
+     "f": false
+    },
+    {
+     "p": "Jos heidän virkkeensä eroaa omastasi, mitä kuvaajasta puuttuu?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Lukemat $3{,}1$, $3{,}3$, $3{,}2$, $3{,}2\\,\\text{s}$: mikä on tulos?",
+      "$12{,}1\\pm0{,}5\\,\\text{s}$ ja $12{,}4\\pm0{,}5\\,\\text{s}$: eroavatko ne?",
+      "”Todistaa” vai ”viittaa”?"
+     ],
+     "f": false
+    },
+    {
+     "p": "$3{,}2\\pm0{,}1\\,\\text{s}$. Eivät, välit menevät päällekkäin. ”Viittaa”: muutama yritys ei todista.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "list": [
+      "Mitä aineistonne näyttää? Keskiarvo $\\pm$ epävarmuus yksiköineen ja sitten ”What we cannot conclude”.",
+      "Suurin virhelähde ja mihin suuntaan se vaikuttaa tulokseen.",
+      "Mitä testaatte seuraavaksi, ja mitä kysytte kumppaneilta?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

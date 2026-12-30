@@ -1,0 +1,345 @@
+{
+ "title": "Toimituksessa",
+ "page": "../transatlantic-lesson-15.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Faktantarkista** jokainen luku ja väite",
+    "Toimita otsikko ja kuvateksti",
+    "Julkaise vain **luvalla**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten teemme lukemisen arvoisen julkaisun?",
+   "left": [
+    {
+     "fig": "kalvo/magazine",
+     "f": false
+    },
+    {
+     "p": "Tiimi toimii tänään toimituksena ja työstää oppitunnin 13 artikkelia.",
+     "f": false
+    },
+    {
+     "p": "Mitä tarkistaisit ensin, ennen kuin tuntematon lukee sen?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "path",
+   "title": "Toimituksen polku",
+   "left": [
+    {
+     "fig": "kalvo/path",
+     "f": false
+    },
+    {
+     "p": "Teksti on **julkaisuvalmis** vasta, kun se läpäisee kaikki kolme tarkistusta.",
+     "f": false
+    },
+    {
+     "p": "Onko se totta? Onko se selkeä? Saammeko julkaista sen?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "roles",
+   "title": "Kuka tekee mitäkin?",
+   "left": [
+    {
+     "list": [
+      "Päätoimittaja: aika ja päätökset.",
+      "Osastotoimittaja: vastaako osa kysymykseensä?",
+      "Faktantarkistaja: käy tarkistuslistan läpi.",
+      "Kuvittaja ja kielentarkastaja: kuvat, lähdemerkinnät ja kieli."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/team",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "”The most likely mistake in our article is … .”",
+     "f": false
+    },
+    {
+     "p": "Luku, yksikkö, liian vahva väite vai puuttuva lähdemerkintä? Tarkista faktantarkistuksen jälkeen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "trace",
+   "title": "Voiko jokaisen väitteen jäljittää?",
+   "left": [
+    {
+     "fig": "kalvo/trace",
+     "f": false
+    },
+    {
+     "p": "Oma luku: vertaa koepöytäkirjaan. Laskettu luku: laske uudelleen.",
+     "f": false
+    },
+    {
+     "p": "Ulkopuolinen tieto: avaa lähde ja lue. Jos et löydä, etsi lähde tai poista tieto.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "compare",
+   "title": "Mihin verrataan?",
+   "left": [
+    {
+     "list": [
+      "”The wrapped cup was at $37.2\\,{}^\\circ\\text{C}$.”",
+      "”It cooled by $42\\,\\%$ less.”",
+      "”A Moon base must keep its heat in the long night.”"
+     ],
+     "f": false
+    },
+    {
+     "p": "Koepöytäkirja; uusi lasku; ulkopuolinen lähde.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/check3",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "recalc",
+   "title": "Noin 50 % vähemmän?",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "Paljas kuppi jäähtyi $45{,}0\\,{}^\\circ\\text{C}$:sta $31{,}5\\,{}^\\circ\\text{C}$:seen ja eristetty $37{,}2\\,{}^\\circ\\text{C}$:seen. Luonnoksessa lukee ”about $50\\,\\%$ less”. Pitääkö paikkansa?",
+     "f": false
+    },
+    {
+     "p": "Ei: $13{,}5-7{,}8=5{,}7\\,\\text{K}$ ja $5{,}7/13{,}5=0{,}42$, eli noin $42\\,\\%$ vähemmän.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "headline",
+   "title": "Kumpi otsikko on parempi?",
+   "left": [
+    {
+     "fig": "kalvo/headlines",
+     "f": false
+    },
+    {
+     "p": "Otsikko on tarkka, yksilöivä ja lyhyt. Kumman painaisit?",
+     "f": false
+    },
+    {
+     "p": "B. ”Best” on mielipide, eikä yksi koe voi osoittaa sitä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "caption",
+   "title": "Kuvatekstissä on neljä osaa",
+   "left": [
+    {
+     "list": [
+      "Numero ja otsikko.",
+      "Mitä kuva näyttää, yksiköineen.",
+      "Mitä lukijan pitää tietää.",
+      "Lähdemerkintä: kuka teki sen."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/caption",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "perms",
+   "title": "Lupien tarkistuslista",
+   "left": [
+    {
+     "list": [
+      "Etunimet tai nimikirjaimet koulun ohjeen mukaan. Ei kasvoja.",
+      "Omat kuvat tai lähdemerkintä ja linkki.",
+      "Kirjoittajat suostuvat; huoltajat, jos koulu vaatii.",
+      "Tekoälyapu mainitaan. Ei henkilötietoja tekoälyyn."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/checklist",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "photo",
+   "title": "Saako tämän julkaista?",
+   "left": [
+    {
+     "fig": "kalvo/photo",
+     "f": false
+    },
+    {
+     "p": "Kuva kolmesta tiimin jäsenestä koko nimineen sekä verkkohaun kuva ilman lähdemerkintää. Mitä muutetaan?",
+     "f": false
+    },
+    {
+     "p": "Poista kasvot ja koko nimet. Käytä omaa kuvaa esineestä tai kuvaa, jolla on lähdemerkintä ja lupa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "feedback",
+   "title": "Palaute tekstistä",
+   "left": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    },
+    {
+     "p": "Yksi hyvä kohta ja yksi parannettava, tekstistä, ei koskaan ihmisestä.",
+     "f": false
+    },
+    {
+     "p": "”I like … because … .” ”It would be clearer if … .”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "pitch",
+   "title": "Luonnostele loppuesittely",
+   "left": [
+    {
+     "fig": "kalvo/eight",
+     "f": false
+    },
+    {
+     "p": "Kirjoita yksi tai kaksi virkettä jokaiseen kahdeksaan osaan kankaan, artikkelin ja taulukon pohjalta. Lisää yksi kuva lähdemerkintöineen.",
+     "f": false
+    },
+    {
+     "p": "Arvaus kirjoitetaan arvaukseksi. Ei näyttöä vahvempia väitteitä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "words",
+   "title": "Liikaa sanoja?",
+   "left": [
+    {
+     "fig": "kalvo/words",
+     "f": false
+    },
+    {
+     "p": "Harjoitus keksityillä luvuilla: $540$ sanan luonnos $3\\,\\text{min}$:n esittelyyn, noin $120$ sanaa minuutissa. Kuinka monta sanaa pitää poistaa?",
+     "f": false
+    },
+    {
+     "p": "Sanoja mahtuu $360$, joten poista $180$ eli noin $33\\,\\%$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "”The test proves wrapping always works.” Mikä tarkistus huomaa sen?",
+      "Pylväät $7{,}5$ ja $10\\,\\text{K}$: paljonko ensimmäinen on pienempi, K:na ja prosentteina toisesta?",
+      "Nimeä kaksi asiaa, jotka tarvitsevat luvan tai lähdemerkinnän."
+     ],
+     "f": false
+    },
+    {
+     "p": "Väitteiden tarkistus. $2{,}5\\,\\text{K}$, $25\\,\\%$. Kasvot ja kuva, joka ei ole omasi.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars2",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}
