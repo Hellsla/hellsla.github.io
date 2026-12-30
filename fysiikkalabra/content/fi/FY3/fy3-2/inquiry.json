@@ -409,13 +409,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Selitä omin sanoin, miksi hissin moottori tekee saman työn riippumatta nostonopeudesta, mutta tarvitsee nopeammassa nostossa suuremman tehon. Käytä käsitteitä työ ja teho sekä niiden yksiköitä.",
       "criteria": [
-        "Sanon, että työ $W = Fs$ riippuu nostovoimasta ja nostokorkeudesta, ei ajasta.",
-        "Sanon, että teho on työ jaettuna ajalla, $P = W/t$, tai voima kertaa nopeus, $P = Fv$.",
-        "Käytän yksiköitä oikein: työ jouleina, teho watteina.",
-        "Yhdistän päättelyn hissiin: sama kuorma ja korkeus, lyhyempi aika."
+        "Kerroin, että työ $W = Fs$ riippuu nostovoimasta ja nostokorkeudesta, ei ajasta.",
+        "Kerroin, että teho on työ jaettuna ajalla, $P = W/t$, tai voima kertaa nopeus, $P = Fv$.",
+        "Käytin yksiköitä oikein: työ jouleina, teho watteina.",
+        "Yhdistin päättelyn hissiin: sama kuorma ja korkeus, lyhyempi aika."
       ],
       "model": "Kun hissi nousee tasaisella nopeudella, sen nostovoima on kuorman painon suuruinen ja matka on nostokorkeus. Työ $W = Fs = Gh$ riippuu vain näistä, ei siitä, kuinka kauan nosto kestää. Nopeampi hissi tekee saman työn lyhyemmässä ajassa, joten sen teho $P = W/t$ on suurempi. Jos nopeus on esimerkiksi kaksinkertainen, hissi tarvitsee kaksinkertaisen tehon. Työ mitataan jouleina ja teho watteina, $1\\,\\text{W} = 1\\,\\text{J/s}$.",
       "optional": true

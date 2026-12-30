@@ -91,7 +91,7 @@
       "kind": [
         "concept"
       ],
-      "text": "Oppilas mittaa suljetun ilmamäärän paineen $p$ eri tilavuuksilla $V$. Lämpötila on koko ajan sama. Hän piirtää pisteet $(1/V,\\,p)$-koordinaatistoon. Pisteet ovat mittausepävarmuuden rajoissa suoralla, joka kulkee origon kautta. Mitä tämä osoittaa?",
+      "text": "Opiskelija mittaa suljetun ilmamäärän paineen $p$ eri tilavuuksilla $V$. Lämpötila on koko ajan sama. Hän piirtää pisteet $(1/V,\\,p)$-koordinaatistoon. Pisteet ovat mittausepävarmuuden rajoissa suoralla, joka kulkee origon kautta. Mitä tämä osoittaa?",
       "answer": "Paine on kääntäen verrannollinen tilavuuteen, joten tulo $pV$ on vakio.",
       "unit": "",
       "tolerance": 0.02,
@@ -211,7 +211,7 @@
         "data",
         "error"
       ],
-      "text": "Oppilas tarkistaa Boylen lakia. Hän liittää kertakäyttöruiskun ohuella letkulla painemittariin. Hän liikuttaa mäntää hitaasti, jotta lämpötila pysyy samana. Hän lukee ilman tilavuuden $V$ ruiskun asteikolta ja paineen $p$ mittarista (taulukko, esimerkkiaineisto). Oppilas laskee tulon $pV$ jokaiselle riville. Hän huomaa, ettei tulo ole vakio, vaikka lämpötila pysyi samana. Letkussa ja mittarissa on kuitenkin myös ilmaa. Sen tilavuus $V_\\text{h}$ on sama kaikissa mittauksissa. Oppilas ei ottanut sitä huomioon.\n\na) Laske tulo $pV$ jokaiselle riville. Selitä, miksi tulo kasvaa tilavuuden mukana. Onko kyse satunnaisesta vai systemaattisesta virheestä? Perustele.\n\nb) Suljettua ilmaa on yhteensä tilavuus $V + V_\\text{h}$, ja sille pätee Boylen laki. Määritä letkun ja mittarin ilman tilavuus $V_\\text{h}$ taulukon ensimmäisen ja viimeisen rivin avulla.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Opiskelija tarkistaa Boylen lakia. Hän liittää kertakäyttöruiskun ohuella letkulla painemittariin. Hän liikuttaa mäntää hitaasti, jotta lämpötila pysyy samana. Hän lukee ilman tilavuuden $V$ ruiskun asteikolta ja paineen $p$ mittarista (taulukko, esimerkkiaineisto). Opiskelija laskee tulon $pV$ jokaiselle riville. Hän huomaa, ettei tulo ole vakio, vaikka lämpötila pysyi samana. Letkussa ja mittarissa on kuitenkin myös ilmaa. Sen tilavuus $V_\\text{h}$ on sama kaikissa mittauksissa. Opiskelija ei ottanut sitä huomioon.\n\na) Laske tulo $pV$ jokaiselle riville. Selitä, miksi tulo kasvaa tilavuuden mukana. Onko kyse satunnaisesta vai systemaattisesta virheestä? Perustele.\n\nb) Suljettua ilmaa on yhteensä tilavuus $V + V_\\text{h}$, ja sille pätee Boylen laki. Määritä letkun ja mittarin ilman tilavuus $V_\\text{h}$ taulukon ensimmäisen ja viimeisen rivin avulla.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "answer": 2.0,
       "unit": "ml",
       "tolerance": 0.1,
@@ -378,7 +378,7 @@
         "reasoning",
         "model"
       ],
-      "text": "Oppilas tutkii kertakäyttöruiskuun suljettua ilmaa. Aluksi ilmaa on $40{,}0\\,\\text{ml}$, paine on $101\\,\\text{kPa}$ ja lämpötila on $20{,}0\\,{}^\\circ\\text{C}$. Hän puristaa ilman kokoon kahdella tavalla. Hitaassa puristuksessa lämpötila pysyy samana. Nopeassa puristuksessa mäntä painetaan kasaan sekunnin murto-osassa. Paine luetaan heti, kun mäntä on pysähtynyt. Ilma on silloin ehtinyt luovuttaa ympäristöön vain osan energiasta (taulukko, esimerkkiaineisto).\n\na) Laske tulo $pV$ jokaiselle riville kummassakin sarjassa. Päättele, kummassa puristuksessa Boylen laki pätee.\n\nb) Selitä, miksi nopeassa puristuksessa paine on suurempi kuin Boylen laki ennustaa. Mitä paineelle tapahtuu, kun mäntä pidetään paikallaan ja ilma jäähtyy takaisin lämpötilaan $20{,}0\\,{}^\\circ\\text{C}$?\n\nc) Ajattele nopea puristus kahtena vaiheena. Ensin on isoterminen puristus tilavuuteen $10{,}0\\,\\text{ml}$. Sitten ilma lämpenee vakiotilavuudessa taulukon paineeseen. Laske tämän avulla ilman lämpötila celsiusasteina heti nopean puristuksen jälkeen, kun tilavuus on $10{,}0\\,\\text{ml}$.\n\nKirjoita vastauslaatikkoon kohdan c) tulos.",
+      "text": "Opiskelija tutkii kertakäyttöruiskuun suljettua ilmaa. Aluksi ilmaa on $40{,}0\\,\\text{ml}$, paine on $101\\,\\text{kPa}$ ja lämpötila on $20{,}0\\,{}^\\circ\\text{C}$. Hän puristaa ilman kokoon kahdella tavalla. Hitaassa puristuksessa lämpötila pysyy samana. Nopeassa puristuksessa mäntä painetaan kasaan sekunnin murto-osassa. Paine luetaan heti, kun mäntä on pysähtynyt. Ilma on silloin ehtinyt luovuttaa ympäristöön vain osan energiasta (taulukko, esimerkkiaineisto).\n\na) Laske tulo $pV$ jokaiselle riville kummassakin sarjassa. Päättele, kummassa puristuksessa Boylen laki pätee.\n\nb) Selitä, miksi nopeassa puristuksessa paine on suurempi kuin Boylen laki ennustaa. Mitä paineelle tapahtuu, kun mäntä pidetään paikallaan ja ilma jäähtyy takaisin lämpötilaan $20{,}0\\,{}^\\circ\\text{C}$?\n\nc) Ajattele nopea puristus kahtena vaiheena. Ensin on isoterminen puristus tilavuuteen $10{,}0\\,\\text{ml}$. Sitten ilma lämpenee vakiotilavuudessa taulukon paineeseen. Laske tämän avulla ilman lämpötila celsiusasteina heti nopean puristuksen jälkeen, kun tilavuus on $10{,}0\\,\\text{ml}$.\n\nKirjoita vastauslaatikkoon kohdan c) tulos.",
       "answer": 76,
       "unit": "°C",
       "tolerance": 0.03,

@@ -20,7 +20,7 @@
     {
       "id": "fy3-13-L1-03",
       "level": 1,
-      "text": "Oppilasryhmä sai ekstrapoloimalla absoluuttisen nollapisteen arvoksi $-267{,}90\\,{}^\\circ\\text{C}$. Kuinka monta celsiusastetta tulos poikkeaa hyväksytystä arvosta $-273{,}15\\,{}^\\circ\\text{C}$?",
+      "text": "Opiskelijaryhmä sai ekstrapoloimalla absoluuttisen nollapisteen arvoksi $-267{,}90\\,{}^\\circ\\text{C}$. Kuinka monta celsiusastetta tulos poikkeaa hyväksytystä arvosta $-273{,}15\\,{}^\\circ\\text{C}$?",
       "answer": 5.25,
       "unit": "°C",
       "tolerance": 0.02

@@ -204,9 +204,9 @@ $$
 
 ## fy3-1-L2-07
 **Annettu:** voimamittarin lukema $4{,}9\,\text{N}$ Maassa; taulukosta $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** a) virhe oppilaan päättelyssä; b) kappaleen massa $m$ kilogrammoina
+**Kysytty:** a) virhe opiskelijan päättelyssä; b) kappaleen massa $m$ kilogrammoina
 **Periaate:** Voimamittari mittaa voimaa: jousen venymä kertoo, kuinka voimakas on Maan ja kappaleen välinen vuorovaikutus. Lukema newtoneina on siis paino $G$, ei massa. Massa saadaan painosta vasta, kun tunnetaan paikan $g$: $G = m g$.
-**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima, ja sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$, joten se on noin kymmenesosa lukemasta $4{,}9$, eli paljon pienempi kuin $4{,}9\,\text{kg}$.
+**Mallivastaus a):** Opiskelija on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima, ja sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$, joten se on noin kymmenesosa lukemasta $4{,}9$, eli paljon pienempi kuin $4{,}9\,\text{kg}$.
 **Kaava:** $$\begin{aligned} G &= m g \\
 m &= \dfrac{G}{g}
 \end{aligned}

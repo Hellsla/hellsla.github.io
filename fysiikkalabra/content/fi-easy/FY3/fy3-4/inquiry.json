@@ -473,13 +473,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Sukeltaja on $3{,}0\\,\\text{m}$:n syvyydessä, ja korvassa tuntuu painetta. Hän tasaa paineen päästämällä ilmaa nielusta välikorvaan. Sen jälkeen tunne katoaa. Selitä paineen avulla, miksi tärykalvoon kohdistuu aluksi voima ja miksi voima häviää tasauksessa. Käytä käsitteitä paine, ylipaine ja voima.",
       "criteria": [
-        "Sanon, että ulkopuolinen paine on $3{,}0\\,\\text{m}$:ssä ilmanpainetta suurempi hydrostaattisen paineen $\\rho g h$ verran (noin $29\\,\\text{kPa}$).",
-        "Sanon, että välikorvan ilma on aluksi ilmanpaineessa, joten tärykalvon eri puolilla on eri paine.",
-        "Perustelen voiman paine-erolla ja pinta-alalla, $F = \\Delta p \\cdot A$, ja sanon voiman olevan kohtisuorassa kalvoa vastaan.",
-        "Selitän, että tasauksen jälkeen paine on kalvon molemmilla puolilla sama, joten voimat kumoavat toisensa."
+        "Kerroin, että ulkopuolinen paine on $3{,}0\\,\\text{m}$:ssä ilmanpainetta suurempi hydrostaattisen paineen $\\rho g h$ verran (noin $29\\,\\text{kPa}$).",
+        "Kerroin, että välikorvan ilma on aluksi ilmanpaineessa, joten tärykalvon eri puolilla on eri paine.",
+        "Perustelin voiman paine-erolla ja pinta-alalla, $F = \\Delta p \\cdot A$, ja kerroin voiman olevan kohtisuorassa kalvoa vastaan.",
+        "Selitin, että tasauksen jälkeen paine on kalvon molemmilla puolilla sama, joten voimat kumoavat toisensa."
       ],
       "model": "Pinnalla tärykalvon molemmilla puolilla on ilmanpaine, joten voimat kumoavat toisensa. Kolmen metrin syvyydessä ulkopuolinen paine on ilmanpainetta suurempi. Ero on ylipaine $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 3{,}0\\,\\text{m} \\\\ &\\approx 29\\,\\text{kPa} \\end{aligned}$$. Välikorvan ilma on kuitenkin yhä ilmanpaineessa. Paine-ero työntää kalvoa sisäänpäin, kohtisuoraan sen pintaa vastaan. Voima on $F = \\Delta p \\cdot A$. Jos kalvon ala on noin $0{,}6\\,\\text{cm}^2$ (likiarvo), voima on noin $1{,}8\\,\\text{N}$. Sitten sukeltaja päästää välikorvaan lisää ilmaa. Silloin välikorvan paine nousee yhtä suureksi kuin ulkopuolinen paine. Kalvon molemmilla puolilla on sama paine, voimat kumoavat toisensa ja tunne katoaa.",
       "optional": true

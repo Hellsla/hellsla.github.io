@@ -185,8 +185,8 @@ $$
 
 ## fy3-6-L2-07
 **Annettu:** vesi $m_\text{v} = 0{,}50\,\text{kg}$, $T_\text{v} = 20\,{}^\circ\text{C}$; kupari $m_\text{k} = 0{,}20\,\text{kg}$, $T_\text{k} = 100\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $c_\text{k} = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; ei lämpöhäviöitä
-**Kysytty:** a) oppilaan virhe; b) tasapainolämpötila $T$
-**Periaate:** Eristetyssä astiassa kuparin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Oppilaan keskiarvo olisi oikein vain, jos kappaleiden lämpökapasiteetit $c m$ olisivat yhtä suuret. Nyt veden lämpökapasiteetti on moninkertainen kuparin kapasiteettiin verrattuna, joten tasapainolämpötila on lähellä veden alkulämpötilaa, ei puolivälissä.
+**Kysytty:** a) opiskelijan virhe; b) tasapainolämpötila $T$
+**Periaate:** Eristetyssä astiassa kuparin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Opiskelijan keskiarvo olisi oikein vain, jos kappaleiden lämpökapasiteetit $c m$ olisivat yhtä suuret. Nyt veden lämpökapasiteetti on moninkertainen kuparin kapasiteettiin verrattuna, joten tasapainolämpötila on lähellä veden alkulämpötilaa, ei puolivälissä.
 **Kaava:** $$\begin{aligned} Q_\text{luov} &= Q_\text{vast} \\
 Q &= c m \Delta T \\
 c_\text{k} m_\text{k} (T_\text{k} - T) &= c_\text{v} m_\text{v} (T - T_\text{v}) \\
@@ -199,10 +199,10 @@ $$
 **Muunnokset:** Lämpökapasiteetit ovat $c_\text{k} m_\text{k} = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}20\,\text{kg} = 77\,\tfrac{\text{J}}{\text{K}}$ ja $c_\text{v} m_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}50\,\text{kg} = 2095\,\tfrac{\text{J}}{\text{K}}$. Lämpötilat voi sijoittaa celsiusasteina, koska tulos on painotettu keskiarvo.
 **Sijoitus:** Osoittaja on $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}$ ja nimittäjä $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, joten $T = \dfrac{49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22{,}84\,{}^\circ\text{C}$
 **Vastaus:** $23\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten massassa $0{,}20\,\text{kg}$ ja lämpötilassa $20\,{}^\circ\text{C}$.
-**Järkevyys:** Tulos on alkulämpötilojen välissä ja vain noin $2{,}8\,\text{K}$ veden alkulämpötilan yläpuolella. Energiatase: kupari luovuttaa $77\,\tfrac{\text{J}}{\text{K}} \cdot 77{,}2\,\text{K} \approx 5{,}9\,\text{kJ}$ ja vesi vastaanottaa $2095\,\tfrac{\text{J}}{\text{K}} \cdot 2{,}84\,\text{K} \approx 5{,}9\,\text{kJ}$. Jos loppulämpötila olisi oppilaan laskema $60\,{}^\circ\text{C}$, veden pitäisi vastaanottaa $2095\,\tfrac{\text{J}}{\text{K}} \cdot 40\,\text{K} = 84\,\text{kJ}$, mutta kupari voi luovuttaa enintään $77\,\tfrac{\text{J}}{\text{K}} \cdot 80\,\text{K} \approx 6\,\text{kJ}$.
+**Järkevyys:** Tulos on alkulämpötilojen välissä ja vain noin $2{,}8\,\text{K}$ veden alkulämpötilan yläpuolella. Energiatase: kupari luovuttaa $77\,\tfrac{\text{J}}{\text{K}} \cdot 77{,}2\,\text{K} \approx 5{,}9\,\text{kJ}$ ja vesi vastaanottaa $2095\,\tfrac{\text{J}}{\text{K}} \cdot 2{,}84\,\text{K} \approx 5{,}9\,\text{kJ}$. Jos loppulämpötila olisi opiskelijan laskema $60\,{}^\circ\text{C}$, veden pitäisi vastaanottaa $2095\,\tfrac{\text{J}}{\text{K}} \cdot 40\,\text{K} = 84\,\text{kJ}$, mutta kupari voi luovuttaa enintään $77\,\tfrac{\text{J}}{\text{K}} \cdot 80\,\text{K} \approx 6\,\text{kJ}$.
 
 ## fy3-6-L2-08
-**Kysytty:** mikä oppilaan laskun riveistä on väärin.
+**Kysytty:** mikä opiskelijan laskun riveistä on väärin.
 **Periaate:** Lämpömäärä on $Q = c m \Delta T$, missä $\Delta T$ on loppulämpötila miinus alkulämpötila. Jäähtyessä $\Delta T$ ja $Q$ ovat negatiivisia, ja miinusmerkki kertoo, että kappale luovuttaa energiaa ympäristöön. Laskun voi tarkistaa rivi riviltä: lämpötilan muutos, kaava, sijoitus ja tuloksen tulkinta.
 **Mallivastaus:** Rivi 1: $$\begin{aligned} \Delta T &= 40\,{}^\circ\text{C} - 220\,{}^\circ\text{C} \\ &= -180\,\text{K} \end{aligned}$$ on oikein, koska lämpötilan muutos on sama kelvineinä ja celsiusasteina.
 

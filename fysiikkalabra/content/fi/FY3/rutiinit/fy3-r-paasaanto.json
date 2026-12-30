@@ -20,7 +20,7 @@
    "tilanne": {
     "moottori": "Moottorin sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
     "sylinteri": "Männällä suljetussa sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
-    "hoyrykone": "Höyrykoneen sylinterissä olevaan höyryyn siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$."
+    "hoyrykone": "Höyrykoneen sylinterissä olevaan höyryyn siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla höyry laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$."
    },
    "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
    "ratkaisu": [

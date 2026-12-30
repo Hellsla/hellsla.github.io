@@ -247,7 +247,7 @@
      },
      "criteria": [
       {
-       "text": "Luin suoralta kulmakertoimen kahdesta kaukana olevasta pisteestä tai suoran ja vaaka-akselin leikkauskohdan jatketulta suoralta.",
+       "text": "Luin suoralta kulmakertoimen kahdesta kaukana toisistaan olevasta pisteestä tai suoran ja vaaka-akselin leikkauskohdan jatketulta suoralta.",
        "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, tai suoran ja vaaka-akselin leikkauskohta luetaan jatketulta suoralta."
@@ -772,7 +772,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Virtaus menettää painetta putken kitkaan, joten paine on mäellä vielä pienempi ja todellinen raja on matalampi; siksi verkossa pidetään varmuusmarginaali."
+       "detail": "Virtaavan veden paine pienenee putken kitkan vuoksi, joten paine on mäellä vielä pienempi ja todellinen raja on matalampi; siksi verkossa pidetään varmuusmarginaali."
       }
      ]
     }

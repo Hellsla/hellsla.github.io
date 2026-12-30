@@ -86,7 +86,7 @@
     {
       "id": "fy3-10-L1-08",
       "level": 1,
-      "text": "Oppilas laskee kaasun ainemäärän, kun tiedetään paine $150\\,\\text{kPa}$, tilavuus $0{,}0020\\,\\text{m}^3$ ja lämpötila $300\\,\\text{K}$. Hän kirjoittaa\n\n$$\\begin{aligned} n &= \\dfrac{150 \\cdot 0{,}0020}{8{,}31 \\cdot 300} \\\\ &= 1{,}2 \\cdot 10^{-4}\\,\\text{mol} \\end{aligned}$$\n\nTulos tuntuu oppilaasta pieneltä, koska kahden litran kaasumäärässä on varmasti enemmän kuin tuhannesosa moolista. Mikä virhe laskussa on?",
+      "text": "Opiskelija laskee kaasun ainemäärän, kun tiedetään paine $150\\,\\text{kPa}$, tilavuus $0{,}0020\\,\\text{m}^3$ ja lämpötila $300\\,\\text{K}$. Hän kirjoittaa\n\n$$\\begin{aligned} n &= \\dfrac{150 \\cdot 0{,}0020}{8{,}31 \\cdot 300} \\\\ &= 1{,}2 \\cdot 10^{-4}\\,\\text{mol} \\end{aligned}$$\n\nTulos tuntuu opiskelijasta pieneltä, koska kahden litran kaasumäärässä on varmasti enemmän kuin tuhannesosa moolista. Mikä virhe laskussa on?",
       "kind": [
         "error",
         "concept"
@@ -98,11 +98,11 @@
         {
           "text": "Paine on sijoitettu kilopascaleina eikä pascaleina, joten osoittaja on liian pieni.",
           "correct": true,
-          "feedback": "Oikein: $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$. Kun paine on pascaleina, tulos on $0{,}12\\,\\text{mol}$ eli tuhatkertainen oppilaan tulokseen verrattuna."
+          "feedback": "Oikein: $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$. Kun paine on pascaleina, tulos on $0{,}12\\,\\text{mol}$ eli tuhatkertainen opiskelijan tulokseen verrattuna."
         },
         {
           "text": "Lämpötila on sijoitettu celsiusasteina eikä kelvineinä, joten nimittäjä on liian pieni.",
-          "feedback": "Väärin: oppilas sijoitti $T = 300\\,\\text{K}$, joka on jo kelvineinä. Jos lämpötila olisi celsiusasteina, tulos olisi päinvastoin liian suuri."
+          "feedback": "Väärin: opiskelija sijoitti $T = 300\\,\\text{K}$, joka on jo kelvineinä. Jos lämpötila olisi celsiusasteina, tulos olisi päinvastoin liian suuri."
         },
         {
           "text": "Kaasun moolimassa puuttuu laskusta, joten ainemäärää ei voi laskea tilanyhtälöstä.",
@@ -110,7 +110,7 @@
         },
         {
           "text": "Tilavuus on sijoitettu kuutiometreinä, vaikka tilanyhtälö vaatii sen litroina.",
-          "feedback": "Väärin: tilavuus kuuluu sijoittaa kuutiometreinä, kun paine on pascaleina. Oppilaan tilavuus $0{,}0020\\,\\text{m}^3$ on juuri oikeassa yksikössä."
+          "feedback": "Väärin: tilavuus kuuluu sijoittaa kuutiometreinä, kun paine on pascaleina. Opiskelijan tilavuus $0{,}0020\\,\\text{m}^3$ on juuri oikeassa yksikössä."
         }
       ]
     },
@@ -198,7 +198,7 @@
     {
       "id": "fy3-10-L2-06",
       "level": 2,
-      "text": "Oppilaat tutkivat ilman tilavuuden riippuvuutta lämpötilasta. Ilma on lämmitettävässä ruiskussa, jonka mäntä liikkuu vapaasti. Paine pysyy ilmanpaineena $101\\,\\text{kPa}$ ja ilmamäärä vakiona. Mittaustulokset ovat taulukossa (esimerkkiaineisto). Piirrä $(T, V)$-kuvaaja ja sovita pisteisiin suora. Pisteet eivät yleensä ole täsmälleen suoralla mittausepävarmuuden vuoksi.\n\na) Määritä suoran kulmakerroin $\\Delta V / \\Delta T$ kahdesta suoralta valitusta pisteestä, ei kahdesta mittauspisteestä.\n\nb) Laske kulmakertoimesta ruiskun ilman ainemäärä $n$ millimooleina. Käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Perustele lyhyesti, miksi suoran pitäisi kulkea origon kautta, kun lämpötila on kelvineinä.\n\nVastauslaatikkoon tulee b-kohdan tulos.",
+      "text": "Opiskelijat tutkivat ilman tilavuuden riippuvuutta lämpötilasta. Ilma on lämmitettävässä ruiskussa, jonka mäntä liikkuu vapaasti. Paine pysyy ilmanpaineena $101\\,\\text{kPa}$ ja ilmamäärä vakiona. Mittaustulokset ovat taulukossa (esimerkkiaineisto). Piirrä $(T, V)$-kuvaaja ja sovita pisteisiin suora. Pisteet eivät yleensä ole täsmälleen suoralla mittausepävarmuuden vuoksi.\n\na) Määritä suoran kulmakerroin $\\Delta V / \\Delta T$ kahdesta suoralta valitusta pisteestä, ei kahdesta mittauspisteestä.\n\nb) Laske kulmakertoimesta ruiskun ilman ainemäärä $n$ millimooleina. Käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Perustele lyhyesti, miksi suoran pitäisi kulkea origon kautta, kun lämpötila on kelvineinä.\n\nVastauslaatikkoon tulee b-kohdan tulos.",
       "kind": [
         "data",
         "graph",
@@ -306,7 +306,7 @@
     {
       "id": "fy3-10-L2-08",
       "level": 2,
-      "text": "Jäykässä, suljetussa $2{,}00\\,\\textsf{l}$:n pullossa on $0{,}0800\\,\\text{mol}$ ilmaa, ja kaasun paine on $100\\,\\text{kPa}$. Oppilas laskee kaasun lämpötilan celsiusasteina.\n\nRivi 1: $p = 100\\,000\\,\\text{Pa}$ ja $V = 0{,}00200\\,\\text{m}^3$.\n\nRivi 2: $pV = nRT$, joten $T = \\dfrac{pV}{nR}$.\n\nRivi 3: $T = \\dfrac{100\\,000 \\cdot 0{,}00200}{0{,}0800 \\cdot 8{,}31}\\,\\text{K}$, eli $T \\approx 301\\,\\text{K}$.\n\nRivi 4: $\\theta = 301 + 273 = 574\\,{}^\\circ\\text{C}$.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.",
+      "text": "Jäykässä, suljetussa $2{,}00\\,\\textsf{l}$:n pullossa on $0{,}0800\\,\\text{mol}$ ilmaa, ja kaasun paine on $100\\,\\text{kPa}$. Opiskelija laskee kaasun lämpötilan celsiusasteina.\n\nRivi 1: $p = 100\\,000\\,\\text{Pa}$ ja $V = 0{,}00200\\,\\text{m}^3$.\n\nRivi 2: $pV = nRT$, joten $T = \\dfrac{pV}{nR}$.\n\nRivi 3: $T = \\dfrac{100\\,000 \\cdot 0{,}00200}{0{,}0800 \\cdot 8{,}31}\\,\\text{K}$, eli $T \\approx 301\\,\\text{K}$.\n\nRivi 4: $\\theta = 301 + 273 = 574\\,{}^\\circ\\text{C}$.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.",
       "kind": [
         "error",
         "reasoning"

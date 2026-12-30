@@ -427,13 +427,13 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Juoman viilentämiseen käytetään jääkuutioita. Selitä, miksi 0-asteinen jää viilentää juomaa paljon tehokkaammin kuin sama massa 0-asteista vettä. Selitä myös, miksi jäätä voi jäädä lasiin, vaikka juoma on huoneenlämpöistä.",
       "criteria": [
-        "Sanon, että jään sulaminen ottaa energiaa $334\\,\\text{kJ}$ kilogrammaa kohti ja että lämpötila pysyy sulamisen aikana $0\\,{}^\\circ\\text{C}$:ssa.",
-        "Vertaan lukuja: sama energia nostaisi kilogramman vettä lähes $80\\,\\text{K}$. Siksi 0-asteinen vesi viilentäisi vain sen verran kuin se itse lämpenee.",
-        "Käytän energian säilymistä: juoman luovuttama lämpö on yhtä suuri kuin jään sulamiseen ja sulamisveden lämpenemiseen kulunut lämpö.",
-        "Selitän, että jos juoman luovuttama lämpö ei riitä sulattamaan kaikkea jäätä, jäätä jää. Silloin lopputilan lämpötila on $0\\,{}^\\circ\\text{C}$."
+        "Kerroin, että jään sulaminen ottaa energiaa $334\\,\\text{kJ}$ kilogrammaa kohti ja että lämpötila pysyy sulamisen aikana $0\\,{}^\\circ\\text{C}$:ssa.",
+        "Vertasin lukuja: sama energia nostaisi kilogramman vettä lähes $80\\,\\text{K}$. Siksi 0-asteinen vesi viilentäisi vain sen verran kuin se itse lämpenee.",
+        "Käytin energian säilymistä: juoman luovuttama lämpö on yhtä suuri kuin jään sulamiseen ja sulamisveden lämpenemiseen kulunut lämpö.",
+        "Selitin, että jos juoman luovuttama lämpö ei riitä sulattamaan kaikkea jäätä, jäätä jää. Silloin lopputilan lämpötila on $0\\,{}^\\circ\\text{C}$."
       ],
       "model": "Jään sulaminen ottaa energiaa $334\\,\\text{kJ}$ kilogrammaa kohti, vaikka lämpötila ei muutu. Sama energia nostaisi kilogramman vettä lähes $80\\,\\text{K}$. Jää ottaa sulaessaan siis paljon enemmän lämpöä kuin sama massa 0-asteista vettä. Vesi ottaisi lämpöä vain lämmetessään. Energian säilymisen mukaan juoma luovuttaa täsmälleen sen lämmön, jonka jää ottaa sulaessaan ja sulamisveden lämmetessä. Jos juoman luovuttama lämpö ei riitä sulattamaan kaikkea jäätä, jäätä jää jäljelle. Silloin lasin sisältö on tasan $0\\,{}^\\circ\\text{C}$:ssa.",
       "optional": true

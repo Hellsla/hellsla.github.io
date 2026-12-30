@@ -154,15 +154,15 @@ Lämpöä ei siirry yhtä paljon molempiin suuntiin, sillä silloin sisälämpö
 Se jäähtyy silti, koska lämpöä johtuu kupin seinän ja kannen läpi ympäröivään ilmaan ja kuppi säteilee lämpöä, eikä kansi estä niitä. Taulukon mukaan kupin B lämpötila laskee ajassa $20\,\text{min}$ arvosta $80{,}0\,{}^\circ\text{C}$ arvoon $67{,}4\,{}^\circ\text{C}$.
 
 ## fy3-12-L2-06
-**Annettu:** $A = 1{,}6\,\text{m}^2$, $U = 1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, $T_\text{sisä} = 21\,{}^\circ\text{C}$, $T_\text{ulko} = -15\,{}^\circ\text{C}$; oppilaan tulos $\Delta T = 6\,\text{K}$ ja $P = 9{,}6\,\text{W}$
-**Kysytty:** oppilaan virhe ja oikea lämpöteho $P$ watteina
+**Annettu:** $A = 1{,}6\,\text{m}^2$, $U = 1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, $T_\text{sisä} = 21\,{}^\circ\text{C}$, $T_\text{ulko} = -15\,{}^\circ\text{C}$; opiskelijan tulos $\Delta T = 6\,\text{K}$ ja $P = 9{,}6\,\text{W}$
+**Kysytty:** opiskelijan virhe ja oikea lämpöteho $P$ watteina
 **Periaate:** Ikkunan läpi johtuva teho on $P = UA\Delta T$, ja $\Delta T$ on sisä- ja ulkolämpötilan erotus. Kun ulkona on pakkasta, ulkolämpötila on negatiivinen, ja sen vähentäminen kasvattaa eroa, koska luvun $-15$ vähennys on sama kuin luvun $15$ lisäys.
 **Kaava:** $$\begin{aligned} \Delta T &= T_\text{sisä} - T_\text{ulko} \\ P &= UA\Delta T \\ &= UA\,(T_\text{sisä} - T_\text{ulko}) \end{aligned}$$
 **Muunnokset:** Lämpötilaero on sama celsiusasteina ja kelvineinä, joten muunnoksia ei tarvita: $\Delta T = 21\,{}^\circ\text{C} - (-15\,{}^\circ\text{C}) = 36\,\text{K}$. Muut yksiköt ovat valmiiksi $\text{m}^2$ ja $\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$.
 **Sijoitus:** $P = 1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 1{,}6\,\text{m}^2 \cdot 36\,\text{K} = 57{,}6\,\text{W}$
 **Vastaus:** $58\,\text{W}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat $U = 1{,}0$, $A = 1{,}6\,\text{m}^2$ ja kokonaisasteiden erotus $\Delta T = 36\,\text{K}$.
-**Järkevyys:** Oppilas laski $21 - 15 = 6$, eli hän käsitteli ulkolämpötilan pakkaslukemaa positiivisena lukuna. Oikea ero on $21 + 15 = 36\,\text{K}$. Virheen huomaa pyöristetyillä luvuilla: lämpötilaero on huoneen ja pakkasen välillä noin $20 + 15 = 35\,\text{K}$, joten teho on noin $1{,}0 \cdot 1{,}6 \cdot 35 \approx 56\,\text{W}$, ei $9{,}6\,\text{W}$. Oikea teho on $36 / 6 = 6$ kertaa niin suuri kuin oppilaan luku. Takaisinlasku: $57{,}6 / (1{,}0 \cdot 1{,}6) = 36\,\text{K}$.
-**Mallivastaus a):** Oppilas laski lämpötilaeron väärin: hän vähensi $15$ luvusta $21$ eikä vähentänyt lukua $-15$. Pyöristetyillä luvuilla virheen huomaa, koska sisä- ja ulkolämpötilan ero on selvästi yli $30\,\text{K}$, joten tulos $9{,}6\,\text{W}$ on vain noin kuudesosa oikeasta.
+**Järkevyys:** Opiskelija laski $21 - 15 = 6$, eli hän käsitteli ulkolämpötilan pakkaslukemaa positiivisena lukuna. Oikea ero on $21 + 15 = 36\,\text{K}$. Virheen huomaa pyöristetyillä luvuilla: lämpötilaero on huoneen ja pakkasen välillä noin $20 + 15 = 35\,\text{K}$, joten teho on noin $1{,}0 \cdot 1{,}6 \cdot 35 \approx 56\,\text{W}$, ei $9{,}6\,\text{W}$. Oikea teho on $36 / 6 = 6$ kertaa niin suuri kuin opiskelijan luku. Takaisinlasku: $57{,}6 / (1{,}0 \cdot 1{,}6) = 36\,\text{K}$.
+**Mallivastaus a):** Opiskelija laski lämpötilaeron väärin: hän vähensi $15$ luvusta $21$ eikä vähentänyt lukua $-15$. Pyöristetyillä luvuilla virheen huomaa, koska sisä- ja ulkolämpötilan ero on selvästi yli $30\,\text{K}$, joten tulos $9{,}6\,\text{W}$ on vain noin kuudesosa oikeasta.
 
 ## fy3-12-L2-07
 **Annettu:** $A = 0{,}50\,\text{m}^2$; taulukon pisteet $(\Delta T, P)$; suora kulkee likimain pisteiden $(0\,\text{K};\ 0\,\text{W})$ ja $(50{,}0\,\text{K};\ 8{,}75\,\text{W})$ kautta

@@ -478,10 +478,10 @@
       "title": "4. Selitä koe",
       "prompt": "Boylen lakia todennetaan ruiskulla ja painemittarilla. Selitä, miksi mäntää liikutetaan hitaasti. Selitä myös, miksi tulokset piirretään $(1/V, p)$-koordinaatistoon eikä pelkästään $(V, p)$-koordinaatistoon. Mitä muuta koejärjestelyssä on varmistettava?",
       "criteria": [
-        "Sanon, että Boylen laki koskee isotermistä tilanmuutosta. Nopea puristus lämmittää ilmaa, jolloin paine on liian suuri.",
-        "Sanon, että $(V, p)$-pisteet asettuvat kaarelle. Kaarelta on vaikea nähdä, onko kyse juuri kääntäen verrannollisuudesta.",
-        "Sanon, että jos $pV$ on vakio, $(1/V, p)$-pisteet ovat origon kautta kulkevalla suoralla. Suoran kulmakerroin on $pV$.",
-        "Mainitsen, että kaasun määrän on pysyttävä samana. Ruisku ei siis saa vuotaa."
+        "Kerroin, että Boylen laki koskee isotermistä tilanmuutosta. Nopea puristus lämmittää ilmaa, jolloin paine on liian suuri.",
+        "Kerroin, että $(V, p)$-pisteet asettuvat kaarelle. Kaarelta on vaikea nähdä, onko kyse juuri kääntäen verrannollisuudesta.",
+        "Kerroin, että jos $pV$ on vakio, $(1/V, p)$-pisteet ovat origon kautta kulkevalla suoralla. Suoran kulmakerroin on $pV$.",
+        "Mainitsin, että kaasun määrän on pysyttävä samana. Ruisku ei siis saa vuotaa."
       ],
       "model": "Boylen laki $pV = \\text{vakio}$ pätee vain, kun lämpötila pysyy samana. Kun mäntää painetaan nopeasti, puristus lämmittää ilmaa. Lämpimän ilman paine on suurempi kuin isotermisessä muutoksessa. Kun mäntää liikutetaan hitaasti, ilman lämpötila ehtii palata huoneenlämpöön. Lisäksi ruiskun täytyy olla tiivis, jotta kaasun määrä pysyy samana. $(V, p)$-koordinaatistossa pisteet asettuvat laskevalle kaarelle. Silmällä ei voi erottaa kääntäen verrannollisuutta muista laskevista kaarista. Taulukkoon lasketaan sarake $1/V$, ja $p$ piirretään $1/V$:n funktiona. Silloin kääntäen verrannollisuus näkyy origon kautta kulkevana suorana, jonka kulmakerroin on $pV$. Suoran voi tarkistaa viivoittimella."
     },

@@ -224,7 +224,7 @@
     {
       "id": "fy3-15-L2-07",
       "level": 2,
-      "text": "Lauhdevoimalaitoksen kattilan hyötysuhde on 0,920, höyrykierron 0,410 ja generaattorin 0,970.\n\nOppilaan ratkaisu: ”Hyötysuhteet lasketaan yhteen, koska kaikki vaiheet vaikuttavat tulokseen: $0{,}920 + 0{,}410 + 0{,}970 = 2{,}30$. Laitoksen hyötysuhde on siis $230\\,\\%$.”\n\na) Selitä, miksi oppilaan ratkaisu on väärä.\n\nb) Laske laitoksen oikea hyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon prosentteina.",
+      "text": "Lauhdevoimalaitoksen kattilan hyötysuhde on 0,920, höyrykierron 0,410 ja generaattorin 0,970.\n\nOpiskelijan ratkaisu: ”Hyötysuhteet lasketaan yhteen, koska kaikki vaiheet vaikuttavat tulokseen: $0{,}920 + 0{,}410 + 0{,}970 = 2{,}30$. Laitoksen hyötysuhde on siis $230\\,\\%$.”\n\na) Selitä, miksi opiskelijan ratkaisu on väärä.\n\nb) Laske laitoksen oikea hyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon prosentteina.",
       "kind": [
         "error"
       ],

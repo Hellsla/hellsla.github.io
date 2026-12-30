@@ -509,10 +509,10 @@
       "title": "4. Selitä punnituksen avulla",
       "prompt": "Selitä punnituksen ja tilanyhtälön avulla, miksi kahdessa yhtä suuressa astiassa on samassa paineessa ja lämpötilassa yhtä monta moolia kaasua, olipa kaasu mikä tahansa. Miksi kaasut silti painavat eri verran?",
       "criteria": [
-        "Sanon, että punnituksessa $m/M$ eli ainemäärä oli kaikilla kaasuilla lähes sama.",
-        "Sanon, että tilanyhtälöstä $n = pV/(RT)$, eikä siinä ole kaasun laatuun liittyvää suuretta: $R$ on sama kaikille kaasuille.",
-        "Sanon, että mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta.",
-        "Selitän massojen eron moolimassalla: $m = nM$, ja raskaamman kaasun hiukkaset ovat raskaampia."
+        "Kerroin, että punnituksessa $m/M$ eli ainemäärä oli kaikilla kaasuilla lähes sama.",
+        "Kerroin, että tilanyhtälöstä saadaan $n = pV/(RT)$, eikä siinä ole kaasun laatuun liittyvää suuretta: $R$ on sama kaikille kaasuille.",
+        "Kerroin, että mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta.",
+        "Selitin massojen eron moolimassalla: $m = nM$, ja raskaamman kaasun hiukkaset ovat raskaampia."
       ],
       "model": "Punnituksessa jokaisella neljällä kaasulla oli sama paine, tilavuus ja lämpötila, ja osamäärä $m/M$ oli kaikilla lähes sama, heliumilla $0{,}2075\\,\\text{mol}$ ja hiilidioksidilla $0{,}2068\\,\\text{mol}$. Tilanyhtälö selittää tämän: $n = pV/(RT)$, ja moolinen kaasuvakio $R$ on sama kaikille kaasuille, joten samat $p$, $V$ ja $T$ antavat saman ainemäärän kaasun laadusta riippumatta. Mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta. Massat eroavat, koska $m = nM$: hiilidioksidihiukkanen on paljon raskaampi kuin heliumhiukkanen, joten sama ainemäärä hiilidioksidia painaa noin 11 kertaa niin paljon.",
       "optional": true

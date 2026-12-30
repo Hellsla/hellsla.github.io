@@ -50,7 +50,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: mitä paineelle tapahtuu kylmemmässä",
-      "prompt": "Suljetun astian kaasun paine mitataan lämpötila-alueella 10–$100\\,{}^\\circ\\text{C}$. Kolme oppilasta ennustaa, miten paine käyttäytyisi, jos kaasua voitaisiin jäähdyttää yhä kylmemmäksi. Mikä ennuste on perusteltu?",
+      "prompt": "Suljetun astian kaasun paine mitataan lämpötila-alueella 10–$100\\,{}^\\circ\\text{C}$. Kolme opiskelijaa ennustaa, miten paine käyttäytyisi, jos kaasua voitaisiin jäähdyttää yhä kylmemmäksi. Mikä ennuste on perusteltu?",
       "justify": true,
       "layout": "models",
       "choices": [
@@ -263,7 +263,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Etsi virhe",
-      "prompt": "Oppilas ratkaisee nollapaineen lämpötilan. Hän lukee suoralta pisteen $(40\\,{}^\\circ\\text{C};\\ 116\\,\\text{kPa})$ ja laskee kulmakertoimeksi $0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}$. Sitten hän kirjoittaa: $$\\begin{aligned} \\theta_0 &= -\\dfrac{116\\,\\text{kPa}}{0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -316\\,{}^\\circ\\text{C} \\end{aligned}$$. Missä virhe on?",
+      "prompt": "Opiskelija ratkaisee nollapaineen lämpötilan. Hän lukee suoralta pisteen $(40\\,{}^\\circ\\text{C};\\ 116\\,\\text{kPa})$ ja laskee kulmakertoimeksi $0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}$. Sitten hän kirjoittaa: $$\\begin{aligned} \\theta_0 &= -\\dfrac{116\\,\\text{kPa}}{0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -316\\,{}^\\circ\\text{C} \\end{aligned}$$. Missä virhe on?",
       "choices": [
         {
           "text": "Kaavaan $\\theta_0 = -p_0/k$ pitää sijoittaa paine lämpötilassa $0\\,{}^\\circ\\text{C}$. Pisteen $40\\,{}^\\circ\\text{C}$ paine ei kelpaa.",
@@ -400,10 +400,10 @@
       "title": "4. Selitä ja arvioi",
       "prompt": "Miksi ekstrapoloinnilla saatu absoluuttisen nollapisteen arvo on epävarmempi kuin mitkään mittausalueella luetut paineet? Miten epävarmuutta voitaisiin pienentää?",
       "criteria": [
-        "Sanon, että tulos saadaan suoran jatkeesta alueelta, jolla ei ole mitattu mitään. Sanon myös, että pienikin virhe suoran kulmakertoimessa kasvaa pitkällä matkalla.",
-        "Sanon, että epävarmuus arvioidaan piirtämällä jyrkin ja loivin suora, jotka kulkevat vielä epävarmuusjanojen kautta.",
-        "Esitän vähintään kaksi keinoa pienentää epävarmuutta: tarkempi painemittari, useampi mittauspiste tai leveämpi mittausalue.",
-        "Mainitsen, että ekstrapolointi olettaa suoran pysyvän suorana, vaikka todellinen kaasu nesteytyy jo ennen nollapistettä."
+        "Kerroin, että tulos saadaan suoran jatkeesta alueelta, jolla ei ole mitattu mitään. Kerroin myös, että pienikin virhe suoran kulmakertoimessa kasvaa pitkällä matkalla.",
+        "Kerroin, että epävarmuus arvioidaan piirtämällä jyrkin ja loivin suora, jotka kulkevat vielä epävarmuusjanojen kautta.",
+        "Esitin vähintään kaksi keinoa pienentää epävarmuutta: tarkempi painemittari, useampi mittauspiste tai leveämpi mittausalue.",
+        "Mainitsin, että ekstrapolointi olettaa suoran pysyvän suorana, vaikka todellinen kaasu nesteytyy jo ennen nollapistettä."
       ],
       "model": "Mitattu paine tunnetaan vain alueella 10–$100\\,{}^\\circ\\text{C}$. Absoluuttinen nollapiste on yli $270\\,{}^\\circ\\text{C}$:n päässä siitä. Suoran kulmakertoimessa on pieni epävarmuus, koska pisteissä on mittausepävarmuus. Kun suoraa jatketaan kauas, pieni kulmakertoimen virhe kasvaa suureksi virheeksi nollakohdassa. Epävarmuus arvioidaan piirtämällä jyrkin ja loivin suora, jotka kulkevat vielä epävarmuusjanojen kautta. Niiden nollakohtien väli antaa epävarmuuden. Epävarmuutta voi pienentää tarkemmalla painemittarilla, useammalla pisteellä ja leveämmällä mittausalueella. Silloin suoran suunta tunnetaan paremmin. Lisäksi menetelmä olettaa, että suora pysyy suorana, vaikka todellinen kaasu nesteytyy ennen nollapistettä.",
       "optional": true

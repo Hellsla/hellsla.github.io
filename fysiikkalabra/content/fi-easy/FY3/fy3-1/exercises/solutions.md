@@ -204,9 +204,9 @@ $$
 
 ## fy3-1-L2-07
 **Annettu:** voimamittarin lukema $4{,}9\,\text{N}$ Maassa; taulukosta $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** a) virhe oppilaan päättelyssä; b) kappaleen massa $m$ kilogrammoina
+**Kysytty:** a) virhe opiskelijan päättelyssä; b) kappaleen massa $m$ kilogrammoina
 **Periaate:** Voimamittari mittaa voimaa. Jousen venymä kertoo, kuinka voimakas on Maan ja kappaleen välinen vuorovaikutus. Newtoneina oleva lukema on siis paino $G$, ei massa. Massan saa painosta vasta, kun tietää paikan $g$:n: $G = m g$.
-**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Siksi massan lukuarvo on noin kymmenesosa lukemasta $4{,}9$. Massa on siis paljon pienempi kuin $4{,}9\,\text{kg}$.
+**Mallivastaus a):** Opiskelija on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Siksi massan lukuarvo on noin kymmenesosa lukemasta $4{,}9$. Massa on siis paljon pienempi kuin $4{,}9\,\text{kg}$.
 **Kaava:** $$\begin{aligned} G &= m g \\
 m &= \dfrac{G}{g}
 \end{aligned}
@@ -214,7 +214,7 @@ $$
 **Muunnokset:** Muunnoksia ei tarvita: $1\,\text{N} = 1\,\text{kg} \cdot \text{m/s}^2$, joten $\dfrac{\text{N}}{\text{m/s}^2}$ on kilogramma.
 **Sijoitus:** $m = \dfrac{4{,}9\,\text{N}}{9{,}81\,\text{m/s}^2} = 0{,}4995\,\text{kg}$
 **Vastaus:** $0{,}50\,\text{kg}$, kaksi merkitsevää numeroa kuten painossa $4{,}9\,\text{N}$.
-**Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$. Siksi $4{,}9\,\text{N}$ vastaa noin $0{,}5\,\text{kg}$:n massaa. Palautuslasku: $$\begin{aligned} &0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 4{,}9\,\text{N} \end{aligned}$$. Oppilaan arvo $4{,}9\,\text{kg}$ painaisi Maassa noin $48\,\text{N}$. Se ei vastaa lukemaa.
+**Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$. Siksi $4{,}9\,\text{N}$ vastaa noin $0{,}5\,\text{kg}$:n massaa. Palautuslasku: $$\begin{aligned} &0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 4{,}9\,\text{N} \end{aligned}$$. Opiskelijan arvo $4{,}9\,\text{kg}$ painaisi Maassa noin $48\,\text{N}$. Se ei vastaa lukemaa.
 
 ## fy3-1-L3-04
 **Annettu:** Maassa $(m;\ x)$: $(0{,}10\,\text{kg};\ 1{,}1\,\text{cm})$, $(0{,}20;\ 2{,}1)$, $(0{,}30;\ 3{,}2)$, $(0{,}40;\ 4{,}1)$, $(0{,}50;\ 5{,}2)$, $(0{,}60\,\text{kg};\ 6{,}1\,\text{cm})$; tuntemattomalla taivaankappaleella $m_\text{X} = 0{,}50\,\text{kg}$ ja $x_\text{X} = 1{,}9\,\text{cm}$; $g_\text{Maa} = 9{,}81\,\text{m/s}^2$

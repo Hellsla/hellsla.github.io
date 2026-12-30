@@ -393,10 +393,10 @@
       "title": "4. Selitä",
       "prompt": "Selitä mikromallin avulla, miksi lämpötilojen suhde lasketaan kelvineinä eikä celsiusasteina ja miksi kelvinlämpötila ei voi olla negatiivinen.",
       "criteria": [
-        "Sanon, että kaasun lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta.",
-        "Sanon, että kelvinasteikon nollakohta on absoluuttinen nollapiste, jossa liike-energia on pienimmillään, mutta celsiusasteikon nollakohta on vain veden jäätymispiste.",
-        "Perustelen, miksi suhde lasketaan kelvineinä: liike-energia ja paine ovat verrannollisia kelvinlämpötilaan.",
-        "Käytän esimerkkiä tai lukuja oikein, esimerkiksi $10\\,{}^\\circ\\text{C}$ → $20\\,{}^\\circ\\text{C}$ on kelvineinä $283\\,\\text{K}$ → $293\\,\\text{K}$."
+        "Selitin, että kaasun lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta.",
+        "Kerroin, että kelvinasteikon nollakohta on absoluuttinen nollapiste, jossa liike-energia on pienimmillään, mutta celsiusasteikon nollakohta on vain veden jäätymispiste.",
+        "Perustelin, miksi suhde lasketaan kelvineinä: liike-energia ja paine ovat verrannollisia kelvinlämpötilaan.",
+        "Käytin esimerkkiä tai lukuja oikein, esimerkiksi $10\\,{}^\\circ\\text{C}$ → $20\\,{}^\\circ\\text{C}$ on kelvineinä $283\\,\\text{K}$ → $293\\,\\text{K}$."
       ],
       "model": "Kaasun mikromallissa lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja harvassa kaasussa liike-energia on suoraan verrannollinen kelvinlämpötilaan. Kelvinasteikon nolla on absoluuttinen nollapiste, jossa hiukkasten liike-energia on pienimmillään; kylmempää ei voi olla, joten negatiivisia kelvinlämpötiloja ei ole. Celsiusasteikon nolla on vain veden jäätymispiste, eivätkä hiukkaset ole siinä lähelläkään levossa. Siksi suhde lasketaan kelvineinä: kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:seen, se nousee $283\\,\\text{K}$:stä $293\\,\\text{K}$:iin, eli vain noin $3{,}5\\,\\%$, eikä hiukkasten keskimääräinen liike-energia kaksinkertaistu.",
       "optional": true

@@ -178,7 +178,7 @@ $$
 Suurin hukkalämmön teho on ydinvoimalalla, vaikka sen hyötysuhde ($35{,}0\,\%$) on lähes yhtä suuri kuin kivihiilivoimalan ($36{,}0\,\%$). Hyötysuhde ja hukkalämmön teho eivät siis järjesty samaan järjestykseen.
 
 ## fy3-15-L2-07
-**Annettu:** $\eta_1 = 0{,}920$ (kattila), $\eta_2 = 0{,}410$ (höyrykierto) ja $\eta_3 = 0{,}970$ (generaattori); oppilaan tulos $230\,\%$
+**Annettu:** $\eta_1 = 0{,}920$ (kattila), $\eta_2 = 0{,}410$ (höyrykierto) ja $\eta_3 = 0{,}970$ (generaattori); opiskelijan tulos $230\,\%$
 **Kysytty:** laitoksen oikea hyötysuhde $\eta$ prosentteina ja virheen selitys
 **Periaate:** Vaiheet ovat peräkkäin, ja kukin vaihe päästää läpi vain hyötysuhteensa verran siihen tulevasta tehosta. Kun $P_1 = \eta_1 P_\text{o}$, $P_2 = \eta_2 P_1$ ja $P_3 = \eta_3 P_2$, ketjun hyötysuhde on $\eta = \dfrac{P_3}{P_\text{o}} = \eta_1\,\eta_2\,\eta_3$ eli hyötysuhteet kerrotaan.
 **Kaava:** $$\begin{aligned} P_1 &= \eta_1 P_\text{o} \\
@@ -192,7 +192,7 @@ $$
 **Muunnokset:** Hyötysuhteet ovat dimensiottomia lukuja, joten muunnoksia ei tarvita. Lopuksi tulos kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\eta = 0{,}920 \cdot 0{,}410 \cdot 0{,}970 = 0{,}3659 = 36{,}6\,\%$
 **Vastaus:** $36{,}6\,\%$, kolme merkitsevää numeroa kuten annetuissa hyötysuhteissa.
-**Järkevyys:** Oppilaan virhe: hyötysuhteiden summa $230\,\%$ olisi yli $100\,\%$, mikä on mahdotonta, koska laitos ei voi tuottaa enemmän sähköä kuin polttoaineessa on energiaa. Jokainen vaihe pienentää jäljellä olevaa tehoa, joten hyötysuhteet kerrotaan eikä lasketa yhteen. Tulo $0{,}366$ on pienempi kuin heikoin vaihe $0{,}410$, kuten pitääkin, kun kaikki tekijät ovat alle 1. Arvio: $0{,}9 \cdot 0{,}4 \cdot 1{,}0 = 0{,}36$. Hukkalämpöä on $100\,\% - 36{,}6\,\% = 63{,}4\,\%$ polttoainetehosta.
+**Järkevyys:** Opiskelijan virhe: hyötysuhteiden summa $230\,\%$ olisi yli $100\,\%$, mikä on mahdotonta, koska laitos ei voi tuottaa enemmän sähköä kuin polttoaineessa on energiaa. Jokainen vaihe pienentää jäljellä olevaa tehoa, joten hyötysuhteet kerrotaan eikä lasketa yhteen. Tulo $0{,}366$ on pienempi kuin heikoin vaihe $0{,}410$, kuten pitääkin, kun kaikki tekijät ovat alle 1. Arvio: $0{,}9 \cdot 0{,}4 \cdot 1{,}0 = 0{,}36$. Hukkalämpöä on $100\,\% - 36{,}6\,\% = 63{,}4\,\%$ polttoainetehosta.
 
 ## fy3-15-L2-08
 **Annettu:** polttoaineteho $P_\text{o} = 1200\,\text{MW}$, vesivirta $12\,\tfrac{\text{m}^3}{\text{s}}$, veden lämpötila $8\,{}^\circ\text{C} \to 18\,{}^\circ\text{C}$, $\rho = 1000\,\tfrac{\text{kg}}{\text{m}^3}$ ja $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$

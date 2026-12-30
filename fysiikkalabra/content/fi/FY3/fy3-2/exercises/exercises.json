@@ -46,7 +46,7 @@
       "id": "fy3-2-L1-06",
       "level": 1,
       "core": true,
-      "text": "Oppilas kantaa repun vaakasuoraan käytävää pitkin tasaisella vauhdilla. Repun painoa kannatteleva voima osoittaa ylöspäin. Miksi tämä voima ei tee työtä?",
+      "text": "Opiskelija kantaa repun vaakasuoraan käytävää pitkin tasaisella vauhdilla. Repun painoa kannatteleva voima osoittaa ylöspäin. Miksi tämä voima ei tee työtä?",
       "kind": [
         "concept"
       ],
@@ -202,7 +202,7 @@
       "id": "fy3-2-L2-06",
       "level": 2,
       "core": true,
-      "text": "Oppilas mittaa portaissa tekemäänsä työtä ja tehoa. Hänen massansa on $62\\,\\text{kg}$. Portaissa on 18 askelmaa, joista kunkin korkeus on $0{,}17\\,\\text{m}$. Oppilas nousee portaat kolme kertaa mahdollisimman tasaisella vauhdilla. Mitatut nousuajat ovat taulukossa (esimerkkiaineisto).\n\nOletetaan, että vain oppilaan painon nostaminen portaiden korkeudelle vaatii työtä. Laske oppilaan keskimääräinen teho nousun aikana käyttäen nousuaikojen keskiarvoa.",
+      "text": "Opiskelija mittaa portaissa tekemäänsä työtä ja tehoa. Hänen massansa on $62\\,\\text{kg}$. Portaissa on 18 askelmaa, joista kunkin korkeus on $0{,}17\\,\\text{m}$. Opiskelija nousee portaat kolme kertaa mahdollisimman tasaisella vauhdilla. Mitatut nousuajat ovat taulukossa (esimerkkiaineisto).\n\nOletetaan, että vain opiskelijan painon nostaminen portaiden korkeudelle vaatii työtä. Laske opiskelijan keskimääräinen teho nousun aikana käyttäen nousuaikojen keskiarvoa.",
       "kind": [
         "experiment",
         "data"
@@ -235,7 +235,7 @@
     {
       "id": "fy3-2-L2-07",
       "level": 2,
-      "text": "Tehtävässä nostetaan $40\\,\\text{kg}$:n laatikko hitaasti $1{,}5\\,\\text{m}$:n korkeuteen ja kysytään nostovoiman tekemä työ. Oppilas ratkaisi: ”$W = F s = 40 \\cdot 1{,}5\\,\\text{J} = 60\\,\\text{J}$.”\n\nOppilaan tulos on väärä. Etsi virhe ja laske oikea työ jouleina.",
+      "text": "Tehtävässä nostetaan $40\\,\\text{kg}$:n laatikko hitaasti $1{,}5\\,\\text{m}$:n korkeuteen ja kysytään nostovoiman tekemä työ. Opiskelija ratkaisi: ”$W = F s = 40 \\cdot 1{,}5\\,\\text{J} = 60\\,\\text{J}$.”\n\nOpiskelijan tulos on väärä. Etsi virhe ja laske oikea työ jouleina.",
       "kind": [
         "error"
       ],

@@ -83,7 +83,7 @@
     {
       "id": "fy3-4-L1-08",
       "level": 1,
-      "text": "Oppilas väittää: ”Järvessä $10\\,\\text{m}$:n syvyydessä kokonaispaine on kaksi kertaa niin suuri kuin $5\\,\\text{m}$:n syvyydessä, koska syvyys on kaksinkertainen.” Mikä virhe päättelyssä on?",
+      "text": "Opiskelija väittää: ”Järvessä $10\\,\\text{m}$:n syvyydessä kokonaispaine on kaksi kertaa niin suuri kuin $5\\,\\text{m}$:n syvyydessä, koska syvyys on kaksinkertainen.” Mikä virhe päättelyssä on?",
       "kind": [
         "error",
         "concept"

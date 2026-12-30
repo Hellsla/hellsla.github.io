@@ -213,7 +213,7 @@ Muilla kuormilla samalla tavalla: $20{,}0\,\text{kW}$ antaa $21{,}2\,\%$, $40{,}
 **Järkevyys:** Hyötysuhde on alle $100\,\%$ ja dieselmoottoreille tyypillisellä alueella $20$–$40\,\%$. Se kasvaa kuorman mukana ja pienenee jälleen suurimmalla kuormalla, joten maksimi on keskellä. Arvio: $\tfrac{60}{16 \cdot 43 / 3{,}6} = \tfrac{60}{191} \approx 0{,}31$.
 
 ## fy3-11-L2-06
-**Kysytty:** mikä oppilaan väitteessä lämpövoimakoneen hyötysuhteesta on virheellistä.
+**Kysytty:** mikä opiskelijan väitteessä lämpövoimakoneen hyötysuhteesta on virheellistä.
 **Periaate:** Lämpövoimakone ottaa lämmön $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$. Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan, ja jäähdytyksessä lämpöä siirtyy kylmempään. Siksi $Q_2 > 0$ ja $\eta = W/Q_1 < 100\,\%$.
 **Mallivastaus:** Väite on virheellinen, koska kone voi toistaa työnsä vain jäähdyttämällä kaasun, ja siksi osa lämmöstä on aina luovutettava kylmempään ympäristöön. Energia kyllä säilyy, mutta se ei tarkoita, että kaikki lämpö voisi muuttua työksi: osa lämmöstä siirtyy jäähdytyksessä ympäristöön. Kitkan poistaminen parantaa hyötysuhdetta, mutta raja ei poistu. Koneen koko tai polttoaineen lämpöarvo ei muuta tätä rajaa.
 

@@ -150,14 +150,14 @@
 **Järkevyys:** Kierrossa kaasuun tulee lämpöä yhteensä $130\,\text{J}$, joten sen täytyy tehdä ympäristöön työtä yhteensä $130\,\text{J}$: $$\begin{aligned} &-250\,\text{J} + 0 + 210\,\text{J} - 90\,\text{J} \\ &= -130\,\text{J} \end{aligned}$$, ja $130\,\text{J} - 130\,\text{J} = 0$. Vaiheessa 4 lämpöä ei siirry, joten työn tekeminen pienentää kaasun sisäenergiaa: $\Delta U_4 = 0 + (-90\,\text{J}) = -90\,\text{J}$, ja kaasu jäähtyy.
 
 ## fy3-5-L2-06
-**Annettu:** systeemi on pumpun ilma; $W = +30\,\text{J}$ (mäntä tekee työtä ilmaan), ilmasta siirtyy pois lämpömäärä $10\,\text{J}$; oppilaan tulos $\Delta U = 40\,\text{J}$
-**Kysytty:** a) oppilaan virhe, b) oikea $\Delta U$ etumerkkeineen
+**Annettu:** systeemi on pumpun ilma; $W = +30\,\text{J}$ (mäntä tekee työtä ilmaan), ilmasta siirtyy pois lämpömäärä $10\,\text{J}$; opiskelijan tulos $\Delta U = 40\,\text{J}$
+**Kysytty:** a) opiskelijan virhe, b) oikea $\Delta U$ etumerkkeineen
 **Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Merkit kertovat suunnan: energia systeemiin on positiivista ja systeemistä pois negatiivista. Ilmasta lähtevä lämpö vähentää sisäenergiaa, joten $Q$ on negatiivinen.
 **Kaava:** $\Delta U = Q + W$, ja kysytty $\Delta U$ on jo yhtälön vasemmalla puolella
 **Muunnokset:** Ei tarvita: kumpikin siirto on annettu jouleina.
-**Sijoitus:** a) Oppilas antoi lämmölle etumerkin plus, vaikka lämpöä siirtyy ilmasta pois ja oikea arvo on $Q = -10\,\text{J}$. Työn etumerkki $W = +30\,\text{J}$ on oikein. b) $\Delta U = -10\,\text{J} + 30\,\text{J} = 20\,\text{J}$
+**Sijoitus:** a) Opiskelija antoi lämmölle etumerkin plus, vaikka lämpöä siirtyy ilmasta pois ja oikea arvo on $Q = -10\,\text{J}$. Työn etumerkki $W = +30\,\text{J}$ on oikein. b) $\Delta U = -10\,\text{J} + 30\,\text{J} = 20\,\text{J}$
 **Vastaus:** $20\,\text{J}$, kokonaisina jouleina, koska siirrot on annettu kokonaisina jouleina.
-**Järkevyys:** Työ toi ilmaan $30\,\text{J}$ ja lämpönä lähti $10\,\text{J}$, joten sisäenergian on kasvettava vähemmän kuin työn verran: $20\,\text{J} < 30\,\text{J}$. Oppilaan tulos oli suurempi kuin työ, vaikka ilmasta lähti energiaa, mikä ei voi pitää paikkaansa.
+**Järkevyys:** Työ toi ilmaan $30\,\text{J}$ ja lämpönä lähti $10\,\text{J}$, joten sisäenergian on kasvettava vähemmän kuin työn verran: $20\,\text{J} < 30\,\text{J}$. Opiskelijan tulos oli suurempi kuin työ, vaikka ilmasta lähti energiaa, mikä ei voi pitää paikkaansa.
 
 ## fy3-5-L2-07
 **Annettu:** systeemi on palikka ja pöytä; vetoja $n = 20$, matka vedolla $s = 0{,}600\,\text{m}$, voimat $4{,}1\,\text{N}$, $4{,}3\,\text{N}$, $4{,}2\,\text{N}$, $4{,}0\,\text{N}$ ja $4{,}4\,\text{N}$; $Q = 0$

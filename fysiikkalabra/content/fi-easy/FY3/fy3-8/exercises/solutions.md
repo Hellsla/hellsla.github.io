@@ -176,14 +176,14 @@ $$
 
 ## fy3-8-L1-08
 **Annettu:** alumiinitanko, $l_0 = 2{,}0\,\text{m}$, $T_0 = 15\,{}^\circ\text{C}$, $T = 65\,{}^\circ\text{C}$, $\alpha = 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
-**Kysytty:** tangon pituuden muutos $\Delta l$ millimetreinä (oppilaan laskun virhe)
-**Periaate:** Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan **muutokseen**. Se ei ole verrannollinen loppulämpötilaan. Oppilas sijoitti kaavaan loppulämpötilan $65$ lämpötilan muutoksen sijaan.
+**Kysytty:** tangon pituuden muutos $\Delta l$ millimetreinä (opiskelijan laskun virhe)
+**Periaate:** Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan **muutokseen**. Se ei ole verrannollinen loppulämpötilaan. Opiskelija sijoitti kaavaan loppulämpötilan $65$ lämpötilan muutoksen sijaan.
 **Kaava:** $\Delta l = \alpha l_0 \Delta T$, missä $\Delta T = T - T_0$. Kysytty $\Delta l$ on jo yksin vasemmalla puolella.
 **Muunnokset:** Lämpötilan muutos on sama celsiusasteina ja kelvineinä: $\Delta T = 65\,{}^\circ\text{C} - 15\,{}^\circ\text{C} = 50\,\text{K}$. Pituus on metreinä, joten $\Delta l$ tulee metreinä. Lopuksi $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:**
 $$\begin{aligned} \Delta l &= 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 2{,}0\,\text{m} \cdot 50\,\text{K} \\ &= 0{,}0023\,\text{m} \\ &= 2{,}3\,\text{mm} \end{aligned}$$
 **Vastaus:** $\Delta l = 2{,}3\,\text{mm}$, kaksi merkitsevää numeroa kuten annetuissa tiedoissa.
-**Järkevyys:** Oppilaan tulos $3{,}0\,\text{mm}$ syntyi kertoimella $65$ eikä $50$. Se on siis $\tfrac{65}{50} = 1{,}3$-kertainen eli $30\,\%$ liian suuri. Jos tanko olisi lämmitetty $0\,{}^\circ\text{C}$:sta $65\,{}^\circ\text{C}$:seen, oppilaan luku olisi ollut oikein. Tangon suhteellinen pituuden muutos $\alpha \Delta T = 0{,}12\,\%$ on metallille tyypillinen.
+**Järkevyys:** Opiskelijan tulos $3{,}0\,\text{mm}$ syntyi kertoimella $65$ eikä $50$. Se on siis $\tfrac{65}{50} = 1{,}3$-kertainen eli $30\,\%$ liian suuri. Jos tanko olisi lämmitetty $0\,{}^\circ\text{C}$:sta $65\,{}^\circ\text{C}$:seen, opiskelijan luku olisi ollut oikein. Tangon suhteellinen pituuden muutos $\alpha \Delta T = 0{,}12\,\%$ on metallille tyypillinen.
 
 ## fy3-8-L2-05
 **Annettu:** $1{,}000\,\text{kg}$ vettä: tilavuus lämpötilassa $4\,{}^\circ\text{C}$ on $V_4 = 1{,}00003\,\text{dm}^3$ ja lämpötilassa $10\,{}^\circ\text{C}$ $V_{10} = 1{,}00030\,\text{dm}^3$. Taulukon pienin tilavuus on $1{,}00003\,\text{dm}^3$.

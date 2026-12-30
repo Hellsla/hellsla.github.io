@@ -251,9 +251,9 @@ s &= \dfrac{600\,\text{W} \cdot 139\,\text{s}}{0{,}250\,\text{kg}} \\
 
 ## fy3-7-L2-06
 **Annettu:** teho $P = 3{,}0\,\text{kW}$, aika $t = 5{,}0\,\text{min}$, kaikki hellan energia siirtyy veteen; taulukosta $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
-**Kysytty:** a) virhe oppilaan päättelyssä; b) pois kiehuvan veden massa $m$ kilogrammoina
+**Kysytty:** a) virhe opiskelijan päättelyssä; b) pois kiehuvan veden massa $m$ kilogrammoina
 **Periaate:** Avoimessa kattilassa paine on vakio ilmanpaine, ja kiehuvan veden lämpötila pysyy kiehumispisteessä, normaalipaineessa noin $100\,{}^\circ\text{C}$:ssa. Kaikki hellan antama energia $Pt$ kuluu höyrystämiseen, $Q = rm$, joten $Pt = rm$.
-**Mallivastaus a):** Oppilas olettaa, että lisätty energia nostaa kiehuvan veden lämpötilaa. Vakiopaineessa lämpötila ei nouse olomuodon muutoksen aikana: lisäenergia kuluu veden höyrystämiseen. Teho vaikuttaa siihen, kuinka nopeasti vesi höyrystyy, mutta ei veden lämpötilaan. Kaksinkertaisella teholla vettä höyrystyy samassa ajassa kaksi kertaa niin paljon, ja vesi pysyy koko ajan $100\,{}^\circ\text{C}$:ssa.
+**Mallivastaus a):** Opiskelija olettaa, että lisätty energia nostaa kiehuvan veden lämpötilaa. Vakiopaineessa lämpötila ei nouse olomuodon muutoksen aikana: lisäenergia kuluu veden höyrystämiseen. Teho vaikuttaa siihen, kuinka nopeasti vesi höyrystyy, mutta ei veden lämpötilaan. Kaksinkertaisella teholla vettä höyrystyy samassa ajassa kaksi kertaa niin paljon, ja vesi pysyy koko ajan $100\,{}^\circ\text{C}$:ssa.
 **Kaava:** $$\begin{aligned} E &= Pt \\
 Q &= rm \\
 E &= Q \\

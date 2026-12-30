@@ -175,7 +175,7 @@ p &= kT \\
 ## fy3-9-L2-06
 **Annettu:** taulukosta $V = 10{,}0$; $20{,}0$; $30{,}0$; $40{,}0\,\text{ml}$ ja $p = 200$; $109$; $75{,}0$; $57{,}1\,\text{kPa}$, lämpötila vakio; letkun ja mittarin ilman tilavuus $V_\text{h}$ on vakio mutta tuntematon
 **Kysytty:** a) tulon $pV$ käyttäytyminen ja virheen laji; b) tilavuus $V_\text{h}$ millilitroina
-**Periaate:** Ruiskussa ja letkussa on suljettua ilmaa yhteensä tilavuus $V + V_\text{h}$. Lämpötila ja ilman määrä pysyvät samoina. Siksi Boylen laki pätee koko ilmalle: $p\,(V + V_\text{h})$ on vakio. Oppilas laski tulon vain ruiskun tilavuudella.
+**Periaate:** Ruiskussa ja letkussa on suljettua ilmaa yhteensä tilavuus $V + V_\text{h}$. Lämpötila ja ilman määrä pysyvät samoina. Siksi Boylen laki pätee koko ilmalle: $p\,(V + V_\text{h})$ on vakio. Opiskelija laski tulon vain ruiskun tilavuudella.
 **Kuvaajan lukeminen:** Taulukosta lasketaan jokaisen rivin tulo $pV$. Kohtaan b) valitaan ensimmäinen rivi $(10{,}0\,\text{ml};\ 200\,\text{kPa})$ ja viimeinen rivi $(40{,}0\,\text{ml};\ 57{,}1\,\text{kPa})$.
 **Mallivastaus a):** Tulot ovat $pV = 2000$; $2180$; $2250$; $2284\,\text{kPa}\cdot\text{ml}$. Ne kasvavat tilavuuden mukana. Ilmaa on nimittäin aina $V_\text{h}$ enemmän kuin asteikolta luetaan. Kun $V$ on pieni, tämä lisätilavuus on suuri osa kokonaistilavuudesta. Silloin tulo $pV$ jää todellista pienemmäksi.
 

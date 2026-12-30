@@ -165,7 +165,7 @@ $$\begin{aligned} W_1 &= 0{,}5 \cdot (18{,}0 + 17{,}2)\,\text{N} \\ &\quad \cdot
 ## fy3-2-L2-06
 **Annettu:** massa $m = 62\,\text{kg}$, askelmia 18 kappaletta, askelman korkeus $0{,}17\,\text{m}$, nousuajat $8{,}1\,\text{s}$, $7{,}8\,\text{s}$ ja $8{,}4\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** keskimääräinen teho $P$ watteina
-**Periaate:** Tasaisella vauhdilla nostovoima on yhtä suuri kuin oppilaan paino, ja työ lasketaan vain painon nostamisesta portaiden korkeudelle: $W = m g h$. Teho on tämä työ jaettuna nousuajalla. Toistetuista ajoista käytetään keskiarvoa, koska yksittäisen ajanoton satunnaisvirhe pienenee keskiarvossa.
+**Periaate:** Tasaisella vauhdilla nostovoima on yhtä suuri kuin opiskelijan paino, ja työ lasketaan vain painon nostamisesta portaiden korkeudelle: $W = m g h$. Teho on tämä työ jaettuna nousuajalla. Toistetuista ajoista käytetään keskiarvoa, koska yksittäisen ajanoton satunnaisvirhe pienenee keskiarvossa.
 **Kaava:** $$\begin{aligned} P &= \dfrac{W}{t_\text{ka}} \\ W &= m g h \\ h &= n\, h_1 \\ P &= \dfrac{m g h}{t_\text{ka}} \\ &= \dfrac{m g\, n\, h_1}{t_\text{ka}} \end{aligned}$$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:**
@@ -175,17 +175,17 @@ $$\begin{aligned} \textstyle\sum t &= 8{,}1\,\text{s} + 7{,}8\,\text{s} + 8{,}4\
 **Järkevyys:** Karkea arvio: paino on noin $600\,\text{N}$ ja korkeus noin $3\,\text{m}$, joten työ on noin $1800\,\text{J}$ ja teho $\tfrac{1800\,\text{J}}{8\,\text{s}} \approx 225\,\text{W}$. Kolmen aikamittauksen vaihteluväli $7{,}8\ldots 8{,}4\,\text{s}$ vastaa tehoa $222\ldots 239\,\text{W}$, joten tulos $230\,\text{W}$ on tämän välin sisällä. Portaita nopeasti nousevan ihmisen teho on satoja watteja.
 
 ## fy3-2-L2-07
-**Annettu:** massa $m = 40\,\text{kg}$, nostokorkeus $h = 1{,}5\,\text{m}$, nosto hidas, $g = 9{,}81\,\text{m/s}^2$; oppilaan tulos $60\,\text{J}$
-**Mallivastaus:** Virhe: oppilas käytti kaavassa $W = F s$ voimana massan lukuarvoa $40$, vaikka massa ei ole voima. Nostovoima on painon suuruinen, $F = m g$, ja se on laskettava newtoneina. Oikea työ on $W = m g h \approx 590\,\text{J}$.
-**Kysytty:** oppilaan virhe ja nostovoiman tekemä oikea työ $W$ jouleina
-**Periaate:** Oppilas sijoitti kaavaan $W = F s$ voiman paikalle massan luvun $40$. Massa ei ole voima: hitaassa nostossa nostovoima on yhtä suuri kuin paino $G = m g$, ja se on tuotava laskuun newtoneina. Työ on tämän voiman ja nostokorkeuden tulo.
+**Annettu:** massa $m = 40\,\text{kg}$, nostokorkeus $h = 1{,}5\,\text{m}$, nosto hidas, $g = 9{,}81\,\text{m/s}^2$; opiskelijan tulos $60\,\text{J}$
+**Mallivastaus:** Virhe: opiskelija käytti kaavassa $W = F s$ voimana massan lukuarvoa $40$, vaikka massa ei ole voima. Nostovoima on painon suuruinen, $F = m g$, ja se on laskettava newtoneina. Oikea työ on $W = m g h \approx 590\,\text{J}$.
+**Kysytty:** opiskelijan virhe ja nostovoiman tekemä oikea työ $W$ jouleina
+**Periaate:** Opiskelija sijoitti kaavaan $W = F s$ voiman paikalle massan luvun $40$. Massa ei ole voima: hitaassa nostossa nostovoima on yhtä suuri kuin paino $G = m g$, ja se on tuotava laskuun newtoneina. Työ on tämän voiman ja nostokorkeuden tulo.
 **Kaava:** $$\begin{aligned} W &= F h \\ F &= G \\ G &= m g \\ W &= m g h \end{aligned}$$
 **Muunnokset:** Massa on kilogrammoina ja korkeus metreinä, joten muunnoksia ei tarvita. Painon yksikkö on newton: $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$.
 **Sijoitus:**
 
 $$\begin{aligned} G &= 40\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2} = 392{,}4\,\text{N} \\ W &= 392{,}4\,\text{N} \cdot 1{,}5\,\text{m} = 588{,}6\,\text{J} \end{aligned}$$
 **Vastaus:** $590\,\text{J}$, kaksi merkitsevää numeroa kuten massassa $40\,\text{kg}$ ja korkeudessa $1{,}5\,\text{m}$.
-**Järkevyys:** Oppilaan tulos on noin kymmenesosa oikeasta, koska laskusta jäi pois tekijä $g \approx 9{,}81\,\text{m/s}^2$. Karkea arvio: paino on noin $400\,\text{N}$, joten $400\,\text{N} \cdot 1{,}5\,\text{m} = 600\,\text{J}$. Yksiköt: oppilaan luku $40$ oli massa kilogrammoina eikä newtoneina, joten tulo ei voinut olla jouleja.
+**Järkevyys:** Opiskelijan tulos on noin kymmenesosa oikeasta, koska laskusta jäi pois tekijä $g \approx 9{,}81\,\text{m/s}^2$. Karkea arvio: paino on noin $400\,\text{N}$, joten $400\,\text{N} \cdot 1{,}5\,\text{m} = 600\,\text{J}$. Yksiköt: opiskelijan luku $40$ oli massa kilogrammoina eikä newtoneina, joten tulo ei voinut olla jouleja.
 
 ## fy3-2-L3-04
 **Annettu:** taulukosta $(s, F)$: $(2{,}0\,\text{cm};\ 1{,}9\,\text{N})$, $(4{,}0\,\text{cm};\ 4{,}2\,\text{N})$, $(6{,}0\,\text{cm};\ 5{,}8\,\text{N})$, $(8{,}0\,\text{cm};\ 8{,}1\,\text{N})$, $(10{,}0\,\text{cm};\ 10{,}0\,\text{N})$; venymä $s_\text{max} = 10{,}0\,\text{cm}$; nostettava massa $m = 0{,}20\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$

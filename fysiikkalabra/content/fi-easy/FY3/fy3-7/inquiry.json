@@ -403,13 +403,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Miksi 100-asteinen höyry polttaa ihoa pahemmin kuin sama massa 100-asteista vettä? Käytä selityksessä olomuodon muutosta ja energiaa.",
       "criteria": [
-        "Sanon, että höyry tiivistyy iholla vedeksi. Sanon, että höyry luovuttaa silloin lämpömäärän $Q = rm$.",
-        "Sanon, että vesi luovuttaa vain jäähtyessään $Q = cm\\Delta T$. Höyry luovuttaa tämän lisäksi tiivistymislämmön.",
-        "Vertaan suuruuksia: tiivistymislämpö on moninkertainen jäähtymisessä vapautuvaan lämpöön nähden.",
-        "Käytän mikromallia: tiivistyessä molekyylit vetäytyvät lähelle toisiaan. Niiden välinen vuorovaikutusenergia pienenee, ja energia siirtyy iholle."
+        "Kerroin, että höyry tiivistyy iholla vedeksi. Kerroin myös, että höyry luovuttaa silloin lämpömäärän $Q = rm$.",
+        "Kerroin, että vesi luovuttaa vain jäähtyessään $Q = cm\\Delta T$. Höyry luovuttaa tämän lisäksi tiivistymislämmön.",
+        "Vertasin suuruuksia: tiivistymislämpö on moninkertainen jäähtymisessä vapautuvaan lämpöön nähden.",
+        "Käytin mikromallia: tiivistyessä molekyylit vetäytyvät lähelle toisiaan. Niiden välinen vuorovaikutusenergia pienenee, ja energia siirtyy iholle."
       ],
       "model": "Kun höyry osuu iholle, se tiivistyy vedeksi. Tiivistyessä molekyylit sitoutuvat toisiinsa. Höyrystämiseen sitoutunut energia vapautuu: $Q = rm$. Sen jälkeen syntynyt vesi jäähtyy ihon lämpötilaan kuten tavallinen kuuma vesi. Yksi gramma höyryä luovuttaa tiivistyessään $2260\\,\\text{J}$. Se luovuttaa jäähtyessään $100\\,{}^\\circ\\text{C}$:sta $37\\,{}^\\circ\\text{C}$:seen vielä noin $264\\,\\text{J}$. Yhteensä se luovuttaa noin $2{,}5\\,\\text{kJ}$. Sama gramma 100-asteista vettä luovuttaa vain jäähtymisen osuuden, noin $264\\,\\text{J}$. Se on vain noin kymmenesosa höyryn luovuttamasta energiasta.",
       "optional": true

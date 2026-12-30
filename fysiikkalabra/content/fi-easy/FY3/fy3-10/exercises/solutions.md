@@ -90,7 +90,7 @@
 **Järkevyys:** Suoran A kulmakerroin on suurempi. Siksi A:ssa on enemmän kaasua, ja erotus on positiivinen. Paineiden suhde $100 : 60$ on myös ainemäärien suhde: $0{,}060 / 0{,}036 \approx 1{,}7$.
 
 ## fy3-10-L2-08
-**Kysytty:** mikä oppilaan laskun riveistä on väärin.
+**Kysytty:** mikä opiskelijan laskun riveistä on väärin.
 **Periaate:** Tilanyhtälössä $pV = nRT$ yksiköiden pitää sopia yhteen $R$:n yksikön kanssa. Paine on pascaleina ja tilavuus kuutiometreinä (tai kilopascaleina ja litroina). Lämpötila on aina kelvineinä. Kun tulos on kelvineinä, celsiusasteet saadaan vähentämällä $273$. Celsiuslämpötilaan lisätään $273$, kun se muutetaan kelvineiksi. Laskun voi tarkistaa rivi riviltä: yksikkömuunnokset, yhtälön ratkaisu, sijoitus ja lopuksi muunnos celsiusasteiksi.
 **Mallivastaus:** Rivi 1: $100\,\text{kPa} = 100\,000\,\text{Pa}$ ja $2{,}00\,\textsf{l} = 0{,}00200\,\text{m}^3$ ovat oikein.
 Rivi 2: $T = \dfrac{pV}{nR}$ on oikein.
@@ -152,9 +152,9 @@ $$\begin{aligned} d &= \dfrac{1328{,}9\,\text{J}}{121\,200\,\text{N}} \\ &= 0{,}
 **Järkevyys:** Lämpötila laskee suhteessa $264{,}15 : 294{,}15 \approx 0{,}90$. Se pienentää tilavuutta kymmenyksellä. Paine laskee suhteessa $98 : 101 \approx 0{,}97$. Se kasvattaa tilavuutta kolmella prosentilla. Tilavuuden suhde on $0{,}90 : 0{,}97 \approx 0{,}93$ ja $0{,}93 \cdot 2{,}50\,\textsf{l} \approx 2{,}3\,\textsf{l}$. Se vastaa tulosta.
 
 ## fy3-10-L1-08
-**Kysytty:** mikä virhe oppilaan laskussa on.
+**Kysytty:** mikä virhe opiskelijan laskussa on.
 **Periaate:** Tilanyhtälössä yksiköiden pitää sopia yhteen $R$:n yksikön kanssa. Paine on pascaleina ja tilavuus kuutiometreinä (tai kilopascaleina ja litroina). Lämpötila on aina kelvineinä. Muuten tulokseen jää yksikön kerroin.
-**Mallivastaus:** Oppilas sijoitti paineen $150\,\text{kPa}$ lukuna $150$ pascaleiden sijaan. Oikea paine on $150\,000\,\text{Pa}$. Silloin $$\begin{aligned} n &= \dfrac{150\,000 \cdot 0{,}0020}{8{,}31 \cdot 300} \\ &\approx 0{,}12\,\text{mol} \end{aligned}$$. Oppilaan tulos on siis vain tuhannesosa oikeasta. Oppilaan oma arvio vihjasi siitä. Lämpötila ja tilavuus oli sijoitettu oikeissa yksiköissä. Moolimassaa ei tarvita.
+**Mallivastaus:** Opiskelija sijoitti paineen $150\,\text{kPa}$ lukuna $150$ pascaleiden sijaan. Oikea paine on $150\,000\,\text{Pa}$. Silloin $$\begin{aligned} n &= \dfrac{150\,000 \cdot 0{,}0020}{8{,}31 \cdot 300} \\ &\approx 0{,}12\,\text{mol} \end{aligned}$$. Opiskelijan tulos on siis vain tuhannesosa oikeasta. Opiskelijan oma arvio vihjasi siitä. Lämpötila ja tilavuus oli sijoitettu oikeissa yksiköissä. Moolimassaa ei tarvita.
 
 ## fy3-10-L2-05
 **Annettu:** rengas, $\theta_1 = 5{,}0\,{}^\circ\text{C}$, $p_1 = 300\,\text{kPa}$ ennen ajoa; $\theta_2 = 26{,}0\,{}^\circ\text{C}$, $p_2 = 305\,\text{kPa}$ ajon jälkeen; tilavuus $V$ vakio

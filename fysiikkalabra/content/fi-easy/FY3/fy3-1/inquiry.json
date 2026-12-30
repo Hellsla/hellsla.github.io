@@ -415,12 +415,12 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Selitä omin sanoin, miksi astronautti painaa Kuussa vain noin kuudesosan siitä, mitä hän painaa Maassa, vaikka hänestä ei ole kadonnut mitään. Käytä käsitteitä massa, paino ja vuorovaikutus. Käytä myös yksiköitä.",
       "criteria": [
-        "Sanon, että massa kertoo, kuinka paljon ainetta kappaleessa on, että sen yksikkö on kilogramma ja että se pysyy samana Kuussa ja Maassa.",
-        "Sanon, että paino on voima, newtoneina, ja kertoo astronautin ja taivaankappaleen välisen vuorovaikutuksen voimakkuuden.",
-        "Käytän kaavaa $G = mg$ ja sanon, että Kuun $g$ on noin kuudesosa Maan arvosta."
+        "Selitin, että massa kertoo, kuinka paljon ainetta kappaleessa on, että sen yksikkö on kilogramma ja että se pysyy samana Kuussa ja Maassa.",
+        "Kerroin, että paino on voima, newtoneina, ja kertoo astronautin ja taivaankappaleen välisen vuorovaikutuksen voimakkuuden.",
+        "Käytin kaavaa $G = mg$ ja kerroin, että Kuun $g$ on noin kuudesosa Maan arvosta."
       ],
       "model": "Astronautin massa, esimerkiksi $80\\,\\text{kg}$, kertoo, kuinka paljon ainetta hänessä on, ja se pysyy samana kaikkialla. Paino on voima, ja sen yksikkö on newton. Paino kertoo, kuinka voimakkaasti astronautti ja taivaankappale vuorovaikuttavat. Paino lasketaan kaavasta $G = mg$. Kuun ja astronautin välinen vuorovaikutus on heikompi kuin Maan ja astronautin. Kuun $g = 1{,}62\\,\\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\\,\\text{m/s}^2$. Siksi sama massa painaa Kuussa noin kuudesosan Maan painosta. Myös voimamittarin jousi venyy vain kuudesosan.",
       "optional": true
