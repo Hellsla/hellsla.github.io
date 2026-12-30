@@ -169,7 +169,47 @@
    "title": "Ask: tu or vous",
    "left": [
     {
-     "fig": "kalvo/ask",
+     "p": "**tu** · **vous**",
+     "f": false
+    },
+    {
+     "p": "**Comment tu t’appelles ? · Comment vous appelez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "What is your name?",
+     "f": false
+    },
+    {
+     "p": "**Comment ça va ? · Comment allez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "How are you?",
+     "f": false
+    },
+    {
+     "p": "**Tu viens d’où ? · D’où venez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Where do you come from?",
+     "f": false
+    },
+    {
+     "p": "**Tu habites où ? · Où habitez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Where do you live?",
+     "f": false
+    },
+    {
+     "p": "**Tu parles anglais ? · Parlez-vous anglais ?**",
+     "f": false
+    },
+    {
+     "p": "Do you speak English?",
      "f": false
     }
    ]
@@ -200,7 +240,7 @@
      "f": false
     },
     {
-     "p": "The same with vous.",
+     "p": "The answer to Comment allez-vous ?",
      "f": false
     },
     {
@@ -246,7 +286,7 @@
    "title": "Silent final letters",
    "left": [
     {
-     "p": "Most consonants at the end of a word are silent, and so is a final -e.",
+     "p": "Most consonants at the end of a word are silent, and so is a final -e in longer words (not in je or le).",
      "f": false
     },
     {
@@ -280,7 +320,7 @@
      "f": true
     },
     {
-     "p": "In finlandaise the s is no longer at the end of the word, so it is heard, as a z.",
+     "p": "In finlandais the s is silent. In finlandaise it is no longer at the end of the word, so it is heard, as a z.",
      "f": true
     }
    ],
@@ -296,7 +336,7 @@
      "f": false
     },
     {
-     "p": "In **an, en, on, in, un** at the end of a word or before a consonant, the air goes through the nose and you do not say the n: bonjour, bien, Finlande, un peu.",
+     "p": "In **an, en, on, in, un** at the end of a word or before another consonant (not n or m), the air goes through the nose and you do not say the n: bonjour, bien, Finlande, un peu.",
      "f": "g1"
     }
    ],
@@ -314,7 +354,7 @@
    "title": "Liaison",
    "left": [
     {
-     "p": "A silent final consonant is **linked** to the next word when that word starts with a vowel or a silent h.",
+     "p": "A silent final consonant is often **linked** to the next word when that word starts with a vowel or a silent h.",
      "f": false
     },
     {

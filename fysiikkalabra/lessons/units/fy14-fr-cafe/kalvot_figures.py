@@ -33,21 +33,21 @@ def steps():
     return f.svg()
 
 
-def cups():
-    f = canvas(1200, 420, "Four coffees: a small cup of black coffee, a coffee with milk, a coffee with a little milk foam and a longer, weaker coffee.")
-    names = ("un café", "un café crème", "un café noisette", "un café allongé")
-    for i, name in enumerate(names):
-        cx = 150 + 300 * i
-        tall = 180 if i in (1, 3) else 110
-        top = 290 - tall
+def cup(i, name, label):
+    def draw():
+        f = canvas(360, 270, label)
+        cx = 180
+        tall = 160 if i in (1, 3) else 100
+        top = 200 - tall
         fill = ("#5c3a21", "#c49a6c", "#7b5233", "#8a5a34")[i]
-        f.path(f"M{cx - 80},{top} H{cx + 80} L{cx + 62},290 H{cx - 62} Z", WHITE, INK, 6)
-        f.path(f"M{cx - 70},{top + 24} H{cx + 70} L{cx + 57},280 H{cx - 57} Z", fill)
-        if i == 2: f.path(f"M{cx - 70},{top + 24} q70,-30 140,0 z", "#f1dfb5", INK, 3)
-        f.path(f"M{cx + 76},{top + 30} q56,10 0,70", "none", INK, 8)
-        f.line(cx - 110, 300, cx + 110, 300, INK, 8)
-        word(f, cx, 370, name, 36, INK, 300, 70)
-    return f.svg()
+        f.path(f"M{cx - 70},{top + 10} H{cx + 70} L{cx + 54},200 H{cx - 54} Z", WHITE, INK, 5)
+        f.path(f"M{cx - 61},{top + 30} H{cx + 61} L{cx + 50},191 H{cx - 50} Z", fill)
+        if i == 2: f.path(f"M{cx - 61},{top + 30} q61,-26 122,0 z", "#f1dfb5", INK, 3)
+        f.path(f"M{cx + 66},{top + 34} q48,8 0,58", "none", INK, 7)
+        f.line(cx - 96, 208, cx + 96, 208, INK, 7)
+        word(f, cx, 242, name, 34, INK, 340, 54, True)
+        return f.svg()
+    return draw
 
 
 def talk():
@@ -74,5 +74,6 @@ def waiter():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "steps": steps, "cups": cups, "talk": talk, "waiter": waiter,
+FIGURES = {"hero": hero, "steps": steps, "cup1": cup(0, "un café", "A small cup of black coffee."), "cup2": cup(1, "un café crème", "A tall cup of coffee with milk."),
+           "cup3": cup(2, "un café noisette", "A small cup of coffee with a little milk foam."), "cup4": cup(3, "un café allongé", "A tall cup of weaker coffee."), "talk": talk, "waiter": waiter,
            "terrace": photo("paris-cafe", "People sitting at tables on a café terrace on a Paris street.", 1600, 1093)}

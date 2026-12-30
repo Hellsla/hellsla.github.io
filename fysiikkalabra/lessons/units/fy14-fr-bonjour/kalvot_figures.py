@@ -126,12 +126,10 @@ def silent_words():
 
 
 def finland():
-    f = canvas(1200, 300, "finlandais with a grey silent s, and finlandaise with a coloured s that sounds like z and a grey silent e.")
+    f = canvas(1200, 210, "finlandais with a grey silent s, and finlandaise with a coloured s that sounds like z and a grey silent e.")
     tex(f, 300, 100, r"\text{finlandai}\textcolor{" + FADE + r"}{\text{s}}", 90, INK, 560, 140)
     tex(f, 900, 100, r"\text{finlandai}\textcolor{#e03131}{\textbf{s}}\textcolor{" + FADE + r"}{\text{e}}", 90, INK, 560, 140)
-    word(f, 300, 230, "s is silent", 52, MUTED, 560)
-    word(f, 900, 230, "s is heard: z", 52, "#e03131", 560)
-    f.line(600, 40, 600, 270, METAL_EDGE, 3)
+    f.line(600, 30, 600, 180, METAL_EDGE, 3)
     return f.svg()
 
 
@@ -152,14 +150,9 @@ def liaison():
     return f.svg()
 
 
-ask = table("The questions with tu and with vous side by side.",
-            [["Comment tu t'appelles ?", "Comment vous appelez-vous ?"], ["Comment ça va ?", "Comment allez-vous ?"], ["Tu viens d'où ?", "D'où venez-vous ?"],
-             ["Tu habites où ?", "Où habitez-vous ?"], ["Tu parles anglais ?", "Parlez-vous anglais ?"]],
-            [560, 640], head=["tu", "vous"], size=44, rh=82, colours=[COLD, HOT])
-
 finnish = table("French letters and the Finnish sounds they are close to: u is the Finnish y, ou the Finnish u, eu close to ö, é a clear e.",
                 [["u", "salut", "y"], ["ou", "vous", "u"], ["eu", "un peu", "ö"], ["é", "enchanté", "e"]], [200, 320, 180], size=64, rh=120, colours=[HOT, INK, COLD])
 
 
 FIGURES = {"hero": hero, "who": who, "greetings": greetings, "change": change, "silent": silent_words, "finland": finland,
-           "nasal": nasal, "liaison": liaison, "ask": ask, "finnish": finnish}
+           "nasal": nasal, "liaison": liaison, "finnish": finnish}

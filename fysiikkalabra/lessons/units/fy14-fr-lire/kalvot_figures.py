@@ -23,7 +23,7 @@ def photo(name, label, w, h):
 chain = table("The word engineer from French through Swedish to Finnish: ingénieur, ingenjör, insinööri.",
               [["ingénieur", "ingenjör", "insinööri"]], [420, 380, 380], head=["français", "svenska", "suomi"], size=60, rh=120, colours=[COLD, HOT, GOOD])
 endings = table("French word endings and their English partners: -ité is -ity, -ique is -ic, -eur is -or, -ment is -ly.",
-                [["électri-cité", "-ité", "-ity"], ["scientif-ique", "-ique", "-ic"], ["réact-eur", "-eur", "-or"], ["seule-ment", "-ment", "-ly"]],
+                [["électric-ité", "-ité", "-ity"], ["scientif-ique", "-ique", "-ic"], ["réact-eur", "-eur", "-or"], ["seule-ment", "-ment", "-ly"]],
                 [460, 260, 220], size=58, rh=118, colours=[INK, COLD, HOT])
 
 

@@ -34,7 +34,7 @@
    "title": "A newspaper on the table",
    "left": [
     {
-     "p": "On the last morning of your (imagined) visit, you have breakfast in a café in Manosque. The regional newspaper has the words tokamak, Cadarache and ITER on its science page. You have no dictionary.",
+     "p": "Imagine: it is the last morning of your visit, and you are having breakfast in a café in Manosque. The regional newspaper has the words tokamak, Cadarache and ITER on its science page. You have no dictionary.",
      "f": false
     },
     {
@@ -134,7 +134,7 @@
      "f": false
     },
     {
-     "p": "**Read only the names and numbers. What is the text about?** A fusion record and ITER's progress.",
+     "p": "**Read only the names and numbers. What is the text about?** A fusion record: a plasma held for a very long time.",
      "f": true
     }
    ]

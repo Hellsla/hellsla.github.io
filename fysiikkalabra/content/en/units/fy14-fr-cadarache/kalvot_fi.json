@@ -34,11 +34,11 @@
    "title": "Tiede Ranskassa",
    "left": [
     {
-     "p": "**CEA** perustettiin vuonna 1945 Charles de Gaullen aikana, aluksi atomienergiaa varten. Vuodesta 2010 nimeen ovat kuuluneet vaihtoehtoiset energiat. Yhdeksän keskusta Ranskassa (cea.fr, 2026).",
+     "p": "**CEA** perustettiin vuonna 1945 Charles de Gaullen aikana, aluksi atomienergiaa varten. Vuodesta 2010 nimeen ovat kuuluneet vaihtoehtoiset energiat. Yhdeksän keskusta Ranskassa (cea.fr, 2026), noin 21 000 työntekijää.",
      "f": false
     },
     {
-     "p": "**CNRS** perustettiin vuonna 1939. Se on Euroopan suurin julkinen tutkimusorganisaatio (henkilömäärä vuodelta 2021) ja tekee perustutkimusta kaikilla aloilla.",
+     "p": "**CNRS** perustettiin vuonna 1939. Se on Euroopan suurin julkinen tutkimusorganisaatio (noin 33 000 työntekijää, luku vuodelta 2021) ja tekee perustutkimusta kaikilla aloilla.",
      "f": true
     }
    ],
@@ -60,7 +60,7 @@
      "f": false
     },
     {
-     "p": "Fissioreaktorit ja niiden polttoaine, ydinjäte, aurinkoenergia ja fuusio.",
+     "p": "Tutkimusaiheita ovat fissioreaktorit ja niiden polttoaine, ydinjäte, aurinkoenergia ja fuusio.",
      "f": true
     }
    ],
@@ -79,7 +79,7 @@
    "title": "WEST pitää plasmaa koossa",
    "left": [
     {
-     "p": "Tokamak Tore Supra (1988–2010) rakennettiin uudelleen **WEST**-laitteeksi. Sen plasmaennätykset:",
+     "p": "Tokamak Tore Supra (1988–2010) rakennettiin uudelleen **WEST**-laitteeksi. Sen plasmaennätykset 12.2.2025 ja 10.12.2026:",
      "f": false
     },
     {
@@ -129,7 +129,7 @@
    "title": "ITER ei kuulu CEA:han",
    "left": [
     {
-     "p": "**ITER** on erillinen kansainvälinen organisaatio, jota rakennetaan Cadarachen keskuksen viereen.",
+     "p": "**ITER** on erillinen kansainvälinen organisaatio. Sen koelaitosta rakennetaan Cadarachen keskuksen viereen.",
      "f": false
     },
     {
@@ -236,7 +236,7 @@
      "f": false
     },
     {
-     "p": "Tavallinen vastaus: ole hyvä.",
+     "p": "Tavallinen vastaus: olkaa hyvä.",
      "f": false
     }
    ]
@@ -351,8 +351,12 @@
      "f": true
     },
     {
+     "p": "**Entä missä laboratorio on?**",
+     "f": "g1"
+    },
+    {
      "p": "**Le laboratoire est au premier étage.**",
-     "f": true
+     "f": "g2"
     }
    ],
    "cols": "c46",
@@ -369,7 +373,11 @@
    "title": "Esittele ja kysy",
    "left": [
     {
-     "p": "**Je m’appelle … Je suis lycéen / lycéenne.** (lukiolainen)",
+     "p": "**Je m’appelle … Je suis lycéen / lycéenne.**",
+     "f": false
+    },
+    {
+     "p": "Nimeni on … Olen lukiolainen.",
      "f": false
     },
     {
@@ -377,15 +385,34 @@
      "f": false
     },
     {
+     "p": "Olen Suomesta, Espoosta, Helsingin läheltä.",
+     "f": false
+    },
+    {
      "p": "**Nous visitons ITER avec notre classe. J’ai rendez-vous avec …**",
      "f": false
     },
+    {
+     "p": "Vierailemme luokkamme kanssa ITERissä. Minulla on tapaaminen, tapaan: …",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
     {
      "p": "**Qu’est-ce que vous faites ici ? Vous venez d’où ?**",
      "f": false
     },
     {
+     "p": "Mitä teette täällä? Mistä olette kotoisin?",
+     "f": false
+    },
+    {
      "p": "**Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?**",
+     "f": false
+    },
+    {
+     "p": "Voitteko auttaa minua? Voitteko toistaa hitaammin?",
      "f": false
     }
    ]

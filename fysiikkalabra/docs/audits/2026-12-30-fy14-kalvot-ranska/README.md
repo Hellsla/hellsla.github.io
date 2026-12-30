@@ -17,13 +17,31 @@ jaettuja skriptejä ei muutettu. Joillakin tekstikalvoilla testi varoittaa tyhj�
 
 Kontaktiarkit: `<sivu>-kaikki.jpg` (EN) ja `<sivu>-fi.jpg` (suomi näkyvissä). `bonjour-1920/`: ensimmäisen sarjan kalvot 1920×1080.
 
-Riippumatonta tiede-, ulkoasu- tai pedagogiikkatarkastusta ei ole tehty.
+Ranskan kielelle on tehty yksi riippumaton tarkistus (ks. alla). Tiede-, ulkoasu- tai pedagogiikkatarkastusta ei ole tehty.
 
 ## Koordinaattorin pyytämät korjaukset
 
 - Fraasilistoissa ranskankielinen fraasi on omalla rivillään ja merkitys sen alla; näillä kalvoilla ei ole sanastopalkkia.
 - Ranskankielisessä tekstissä on typografinen heittomerkki (’), eikä välimerkki ? ! : putoa yksin seuraavalle riville.
 - bonjour: kalvon 3 kuvateksti on heti kuvan alla; tu/vous-henkilöt eivät mene päällekkäin. Kahvilan tarjoilija on piirretty kuten sivun kuvassa.
+
+### Toinen kierros
+
+- Englanninkieliset sanat poistettiin kuvista (finlandais: selitys tekstissä; WEST-pylväissä vuodet, päivämäärät tekstissä; kerrostalossa ”1. kerros / 2. kerros”).
+- bonjourin tu/vous-kysymyksille, cadarachen ja café’n omille lauseille lisättiin merkitykset.
+- cadarache: henkilökuvake työntekijämäärissä (yksikkö sanana tekstissä), kokonaiset virkkeet, kartassa N-nuoli ja Toulon siirretty vain kalvon kopiossa (sivun kartassa on sama päällekkäisyys), laboratorio omana kysymyksenään.
+- café: otsikkonumerot 1–5 kuten kuvassa, selitys kunkin kupin alla, ”roolipeli”. lire ja nombres: koordinaattorin sanamuodot.
+- Poikkeama pyydetystä: ”Konsonantin edellä loppukonsonantti on mykkä” rajattiin sanoihin six ja dix, koska se ei päde esimerkiksi sanaan sept.
+
+## Riippumaton ranskan tarkistus
+
+Yksi erillinen tarkastaja luki kaikki viisi sarjaa (noin 149 k). Oikeinkirjoituksessa, aksenteissa, artikkeleissa, typografiassa, ääntämisohjeissa ja sidontaesimerkeissä ei virheitä. Korjattu:
+
+- nombres: ”paino kertoo ykköset” ei päde, kun lauseen lopussa on euros; lisätty 71 = soixante et onze.
+- bonjour: sidonta on ”usein”, ei aina; nasaalivokaalisääntö (ei ennen n:ää tai m:ää); loppu-e (ei je, le); ”sinun nimesi”.
+- lire: päätetaulukon jako electric-ité. Lisäksi ”olkaa hyvä” (cadarache) ja ”Je vais bien, merci” -selitys.
+
+Sivun `fy14-fr-bonjour/unit.md` riveillä 50 ja 53 on sama liian yleinen nasaali- ja sidontasääntö; sivua ei muutettu.
 
 ## Mikä ei ole sanasta sanaan sivulta
 
@@ -35,12 +53,12 @@ Riippumatonta tiede-, ulkoasu- tai pedagogiikkatarkastusta ei ole tehty.
 - Uudet piirrokset: tu/vous-henkilöt, tervehdyskortit (aurinko, kuu), puhekuplat, mykät kirjaimet, finlandais(e),
   ääntämisohje bõ-ŽUR, sidontakaaret, taulukot, CEA- ja CNRS-laatikot, WEST-pylväät, kerrostalo, kahvilakeskustelun
   viisi vaihetta, kahvikupit, tarjoilija ja asiakas, 50 → 500 MW, hintalappu, deux euros / croissants (dö krwa-SÃ).
-- Kerrostalokuvan ”FI: 1. kerros” (rez-de-chaussée) on oma päätelmäni; ”toinen kerros” (premier étage) samoin suomennos.
+- Kerrostalokuvan ”1. kerros” (rez-de-chaussée) ja ”2. kerros” (premier étage) ovat omia suomennoksiani.
 - Sivujen omat kuvat (kartta, asemapiirros) on käytetty uudelleen; l':n heittomerkki on muutettu piirtoteknisesti.
 - Valokuvat ovat sivuilta, tekijätiedot kuvan alla: Johannes Reimer (CC BY 4.0), zoetnet (CC BY 2.0),
   Lauri Hellsten (© kaikki oikeudet pidätetään).
 - WEST-ennätys (2 322 s, 10.12.2026) ja ”marraskuussa 2026” ovat sivun omia tietoja sellaisinaan.
-- Muutama kuvan sana jää englanniksi myös suomeksi katsottaessa (esim. ”s is silent”, ”s is heard: z”, ”12 Feb 2025”).
+- Ranskan tarkistuksen tarkennukset (yllä) poikkeavat paikoin sivun sanamuodosta.
 - Cadarachen asemapiirroksen vastaus ”toinen ovi” perustuu sivun ilmaukseen.
 
 ## Uudet sanaston termit (`assets/shared/oppituntikalvot/sanasto.json`, lisätty loppuun)

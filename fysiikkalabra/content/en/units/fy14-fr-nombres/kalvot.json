@@ -123,7 +123,7 @@
      "f": false
     },
     {
-     "p": "From 70 and 90 count on with 10–19. Quatre-vingts has an s only when no number follows. 100 is cent.",
+     "p": "From 70 and 90 count on with 10–19: 71 is soixante et onze. Quatre-vingts has an s only when no number follows. 100 is cent.",
      "f": false
     }
    ],
@@ -249,7 +249,7 @@
      "f": false
     },
     {
-     "p": "Before a consonant the s is silent: six croissants, si krwa-SÃ.",
+     "p": "Before a consonant the final consonant of six and dix is silent: six croissants, si krwa-SÃ.",
      "f": true
     },
     {
@@ -331,7 +331,7 @@
      ]
     },
     {
-     "p": "$4 \\cdot 20 + 17 = 97$. Listen for the end: the stress is on the last syllable, and it tells you the units.",
+     "p": "$4 \\cdot 20 + 17 = 97$. Listen to the end of the number, just before euros: it tells you the units (here dix-sept).",
      "f": true
     }
    ]

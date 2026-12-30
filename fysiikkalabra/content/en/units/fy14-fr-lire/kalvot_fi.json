@@ -34,7 +34,7 @@
    "title": "Lehti pöydällä",
    "left": [
     {
-     "p": "(Kuvitellun) vierailusi viimeisenä aamuna syöt aamiaista kahvilassa Manosquessa. Paikallislehden tiedesivulla on sanat tokamak, Cadarache ja ITER. Sinulla ei ole sanakirjaa.",
+     "p": "Kuvittele: on vierailusi viimeinen aamu, ja syöt aamiaista kahvilassa Manosquessa. Paikallislehden tiedesivulla on sanat tokamak, Cadarache ja ITER. Sinulla ei ole sanakirjaa.",
      "f": false
     },
     {
@@ -134,7 +134,7 @@
      "f": false
     },
     {
-     "p": "**Lue vain nimet ja luvut. Mistä teksti kertoo?** Fuusioennätyksestä ja ITERin etenemisestä.",
+     "p": "**Lue vain nimet ja luvut. Mistä teksti kertoo?** Fuusioennätyksestä: plasmaa pidettiin koossa ennätyksellisen kauan.",
      "f": true
     }
    ]

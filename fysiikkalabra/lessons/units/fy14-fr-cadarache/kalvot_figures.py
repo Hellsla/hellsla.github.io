@@ -26,13 +26,15 @@ def two_labs():
         box(f, 10, y, 620, 300, "none", colour, 6)
         word(f, 320, y + 72, name, 90, colour, 600, 130, True)
         word(f, 320, y + 170, year, 66, INK, 600, 90)
-        word(f, 320, y + 248, staff, 60, INK, 600, 80)
+        f.circle(150, y + 232, 18, INK)                      # a person: the number counts staff
+        f.path(f"M118,{y + 282} q0,-30 32,-30 q32,0 32,30 Z", INK)
+        word(f, 350, y + 248, staff, 60, INK, 360, 80)
     return f.svg()
 
 
 def west():
     f = canvas(1200, 420, "Two bars of plasma duration in the WEST tokamak: 1,337 seconds on 12 February 2025 and 2,322 seconds on 10 December 2026.")
-    for y, date, s, val, colour in ((40, "12 Feb 2025", 1337, "1 337 s", COLD), (230, "10 Dec 2026", 2322, "2 322 s", HOT)):
+    for y, date, s, val, colour in ((40, "2025", 1337, "1 337 s", COLD), (230, "2026", 2322, "2 322 s", HOT)):
         word(f, 160, y + 60, date, 50, INK, 320, 90)
         w = s * .32
         box(f, 340, y + 10, w, 100, colour, colour, 0, 8)
@@ -42,17 +44,26 @@ def west():
 
 
 def floors():
-    f = canvas(640, 620, "A building with two floors: the ground floor is le rez-de-chaussée, in Finnish 1. kerros, and above it le premier étage, in Finnish toinen kerros.")
+    f = canvas(640, 620, "A building with two floors: the ground floor is le rez-de-chaussée, in Finnish 1. kerros, and above it le premier étage, in Finnish 2. kerros.")
     f.path("M40,180 L320,30 L600,180 Z", "none", INK, 6)
-    for y, fr_, fi_, colour in ((180, "le premier étage", "FI: toinen kerros", HOT), (390, "le rez-de-chaussée", "FI: 1. kerros", COLD)):
+    for y, fr_, fi_, colour in ((180, "le premier étage", "2. kerros", HOT), (390, "le rez-de-chaussée", "1. kerros", COLD)):
         box(f, 60, y, 520, 210, "none", INK, 6, 4)
         word(f, 320, y + 70, fr_, 52, colour, 500, 80, True)
         word(f, 320, y + 150, fi_, 44, MUTED, 500, 70)
     return f.svg()
 
 
+def map_clear():
+    """The page's map with the north arrow and the Toulon label moved clear of the other words and the coast."""
+    m = fr.page_of("fy14-fr-cadarache")
+    at = m.P
+    m.P = lambda lon, lat: at(5.90, 43.27) if (lon, lat) == (5.93, 43.34) else at(lon, lat)
+    m.PLACES = [p if p[0] != "Toulon" else ("Toulon", p[1], p[2], "end", 0, 62) for p in m.PLACES]
+    return m.FIGURES["map"]().replace("l'", "l{'}")
+
+
 countries = table("Countries with de, du and des: de Finlande, d'Inde, d'Italie, du Japon, du Canada, des États-Unis.",
                   [["de Finlande", "du Japon"], ["d'Inde", "du Canada"], ["d'Italie", "des États-Unis"]], [440, 500], size=58, rh=130, colours=[COLD, HOT])
 
-FIGURES = {"hero": hero, "labs": two_labs, "west": west, "floors": floors, "countries": countries, "map": lambda: page.FIGURES["map"]().replace("l'", "l{'}"), "plan": lambda: page.FIGURES["plan"]().replace("l'", "l{'}").replace(r"\text{la bibliothèque}", r"\small\text{la bibliothèque}"),
+FIGURES = {"hero": hero, "labs": two_labs, "west": west, "floors": floors, "countries": countries, "map": map_clear, "plan": lambda: page.FIGURES["plan"]().replace("l'", "l{'}").replace(r"\text{la bibliothèque}", r"\small\text{la bibliothèque}"),
            "site": photo("iter-site-aerial-2", "The ITER buildings seen from a distance in 2022, near the CEA Cadarache research centre.", 1600, 1067)}

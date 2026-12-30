@@ -218,7 +218,7 @@
   {
    "type": "ennusta",
    "id": "bill",
-   "title": "No bill yet",
+   "title": "4. No bill yet",
    "left": [
     {
      "p": "You have finished your coffee and the waiter has not brought the bill. **What do you say?**",
@@ -237,7 +237,7 @@
   {
    "type": "teoria",
    "id": "pay",
-   "title": "4. Pay and thank",
+   "title": "5. Pay and thank",
    "left": [
     {
      "p": "**Je peux payer par carte ?**",
@@ -298,15 +298,41 @@
    "title": "Coffee words",
    "left": [
     {
-     "fig": "kalvo/cups",
+     "fig": "kalvo/cup1",
      "f": false
     },
     {
-     "p": "A small cup of strong black coffee; with milk or cream; with a little milk foam; longer and weaker.",
-     "f": true
+     "p": "a small cup of strong black coffee",
+     "f": false
+    },
+    {
+     "fig": "kalvo/cup2",
+     "f": false
+    },
+    {
+     "p": "with milk or cream",
+     "f": false
     }
    ],
-   "layout": "hero"
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/cup3",
+     "f": false
+    },
+    {
+     "p": "with a little milk foam",
+     "f": false
+    },
+    {
+     "fig": "kalvo/cup4",
+     "f": false
+    },
+    {
+     "p": "longer and weaker",
+     "f": false
+    }
+   ]
   },
   {
    "type": "sovella",
@@ -374,7 +400,15 @@
      "f": false
     },
     {
+     "p": "Hello, madam / sir. Excuse me!",
+     "f": false
+    },
+    {
      "p": "**Je voudrais un thé, s’il vous plaît.**",
+     "f": false
+    },
+    {
+     "p": "I would like a tea, please.",
      "f": false
     },
     {
@@ -382,7 +416,19 @@
      "f": false
     },
     {
+     "p": "I'll have a croissant.",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "right": [
+    {
      "p": "**C’est combien, la tarte ?**",
+     "f": false
+    },
+    {
+     "p": "How much is the tart?",
      "f": false
     },
     {
@@ -390,11 +436,18 @@
      "f": false
     },
     {
+     "p": "The bill, please. Here you are.",
+     "f": false
+    },
+    {
      "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
      "f": false
+    },
+    {
+     "p": "Thank you very much. Have a nice day! Goodbye!",
+     "f": false
     }
-   ],
-   "pen": true
+   ]
   },
   {
    "type": "teoria",

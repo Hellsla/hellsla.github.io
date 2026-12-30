@@ -86,7 +86,7 @@
   {
    "type": "ennusta",
    "id": "build",
-   "title": "Laske kahdellakymmenellä",
+   "title": "Kahdenkymmenen avulla",
    "left": [
     {
      "p": "70:stä 99:ään Ranskassa lasketaan kahdenkymmenen avulla. **Miten 80 muodostetaan?**",
@@ -108,7 +108,7 @@
      ]
     },
     {
-     "p": "Quatre-vingts on $4 \\cdot 20$, vähän kuin vanhan englannin four score.",
+     "p": "Quatre-vingts on $4 \\cdot 20$, vähän kuin vanhahtavan englannin four score.",
      "f": true
     }
    ]
@@ -123,7 +123,7 @@
      "f": false
     },
     {
-     "p": "70:stä ja 90:stä jatketaan luvuilla 10–19. Quatre-vingts saa s:n vain, kun sen perään ei tule lukua. 100 on cent.",
+     "p": "70:stä ja 90:stä jatketaan luvuilla 10–19: 71 on soixante et onze. Quatre-vingts saa s:n vain, kun sen perään ei tule lukua. 100 on cent.",
      "f": false
     }
    ],
@@ -249,7 +249,7 @@
      "f": false
     },
     {
-     "p": "Konsonantin edellä s on mykkä: six croissants, si krwa-SÃ.",
+     "p": "Konsonantin edellä six- ja dix-sanojen loppukonsonantti on mykkä: six croissants, si krwa-SÃ.",
      "f": true
     },
     {
@@ -331,7 +331,7 @@
      ]
     },
     {
-     "p": "$4 \\cdot 20 + 17 = 97$. Kuuntele loppua: paino on viimeisellä tavulla, ja se kertoo ykköset.",
+     "p": "$4 \\cdot 20 + 17 = 97$. Kuuntele luvun loppua juuri ennen euros-sanaa: se kertoo ykköset (tässä dix-sept).",
      "f": true
     }
    ]

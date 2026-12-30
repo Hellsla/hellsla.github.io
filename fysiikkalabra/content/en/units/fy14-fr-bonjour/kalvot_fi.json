@@ -169,7 +169,47 @@
    "title": "Kysy: tu vai vous",
    "left": [
     {
-     "fig": "kalvo/ask",
+     "p": "**tu** · **vous**",
+     "f": false
+    },
+    {
+     "p": "**Comment tu t’appelles ? · Comment vous appelez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Mikä sinun nimesi / teidän nimenne on?",
+     "f": false
+    },
+    {
+     "p": "**Comment ça va ? · Comment allez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Mitä kuuluu?",
+     "f": false
+    },
+    {
+     "p": "**Tu viens d’où ? · D’où venez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Mistä olet / olette kotoisin?",
+     "f": false
+    },
+    {
+     "p": "**Tu habites où ? · Où habitez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Missä asut / asutte?",
+     "f": false
+    },
+    {
+     "p": "**Tu parles anglais ? · Parlez-vous anglais ?**",
+     "f": false
+    },
+    {
+     "p": "Puhutko / puhutteko englantia?",
      "f": false
     }
    ]
@@ -200,7 +240,7 @@
      "f": false
     },
     {
-     "p": "Sama vous-muodolla.",
+     "p": "Vastaus kysymykseen Comment allez-vous ?",
      "f": false
     },
     {
@@ -246,7 +286,7 @@
    "title": "Mykät loppukirjaimet",
    "left": [
     {
-     "p": "Useimmat sanan lopun konsonantit ovat mykkiä, samoin loppu-e.",
+     "p": "Useimmat sanan lopun konsonantit ovat mykkiä, samoin pidempien sanojen loppu-e (ei sanoissa je tai le).",
      "f": false
     },
     {
@@ -280,7 +320,7 @@
      "f": true
     },
     {
-     "p": "Sanassa finlandaise s ei ole enää sanan lopussa, joten se kuuluu z-äänenä.",
+     "p": "Sanassa finlandais s on mykkä. Sanassa finlandaise s ei ole enää sanan lopussa, joten se kuuluu z-äänenä.",
      "f": true
     }
    ],
@@ -296,7 +336,7 @@
      "f": false
     },
     {
-     "p": "Kun **an, en, on, in, un** on sanan lopussa tai konsonantin edellä, ilma kulkee nenän kautta eikä n:ää äännetä: bonjour, bien, Finlande, un peu.",
+     "p": "Kun **an, en, on, in, un** on sanan lopussa tai muun konsonantin kuin n:n tai m:n edellä, ilma kulkee nenän kautta eikä n:ää äännetä: bonjour, bien, Finlande, un peu.",
      "f": "g1"
     }
    ],
@@ -314,7 +354,7 @@
    "title": "Liaison eli sidonta",
    "left": [
     {
-     "p": "Mykkä loppukonsonantti **sidotaan** seuraavaan sanaan, kun se alkaa vokaalilla tai mykällä h:lla.",
+     "p": "Mykkä loppukonsonantti **sidotaan** usein seuraavaan sanaan, kun se alkaa vokaalilla tai mykällä h:lla.",
      "f": false
     },
     {

@@ -34,11 +34,11 @@
    "title": "Science in France",
    "left": [
     {
-     "p": "The **CEA** was created in 1945 under Charles de Gaulle, first for atomic energy. Since 2010 its name has included alternative energies. Nine centres in France (cea.fr, 2026).",
+     "p": "The **CEA** was created in 1945 under Charles de Gaulle, first for atomic energy. Since 2010 its name has included alternative energies. Nine centres in France (cea.fr, 2026), about 21,000 staff.",
      "f": false
     },
     {
-     "p": "The **CNRS** was founded in 1939. It is the largest public research body in Europe (staff figure from 2021) and does fundamental research in every field.",
+     "p": "The **CNRS** was founded in 1939. It is the largest public research body in Europe (about 33,000 staff, figure from 2021) and does fundamental research in every field.",
      "f": true
     }
    ],
@@ -60,7 +60,7 @@
      "f": false
     },
     {
-     "p": "Fission reactors and their fuel, nuclear waste, solar energy and fusion.",
+     "p": "Research topics include fission reactors and their fuel, nuclear waste, solar energy and fusion.",
      "f": true
     }
    ],
@@ -79,7 +79,7 @@
    "title": "WEST holds a plasma",
    "left": [
     {
-     "p": "The tokamak Tore Supra (1988–2010) was rebuilt as **WEST**. Its plasma records:",
+     "p": "The tokamak Tore Supra (1988–2010) was rebuilt as **WEST**. Its plasma records of 12 February 2025 and 10 December 2026:",
      "f": false
     },
     {
@@ -129,7 +129,7 @@
    "title": "ITER is not part of the CEA",
    "left": [
     {
-     "p": "**ITER** is a separate international organisation, built next to the Cadarache centre.",
+     "p": "**ITER** is a separate international organisation. Its experimental facility is being built next to the Cadarache centre.",
      "f": false
     },
     {
@@ -351,8 +351,12 @@
      "f": true
     },
     {
+     "p": "**And where is the laboratory?**",
+     "f": "g1"
+    },
+    {
      "p": "**Le laboratoire est au premier étage.**",
-     "f": true
+     "f": "g2"
     }
    ],
    "cols": "c46",
@@ -369,7 +373,11 @@
    "title": "Introduce and ask",
    "left": [
     {
-     "p": "**Je m’appelle … Je suis lycéen / lycéenne.** (lukiolainen)",
+     "p": "**Je m’appelle … Je suis lycéen / lycéenne.**",
+     "f": false
+    },
+    {
+     "p": "My name is … I am an upper secondary student.",
      "f": false
     },
     {
@@ -377,15 +385,34 @@
      "f": false
     },
     {
+     "p": "I come from Finland, from Espoo, near Helsinki.",
+     "f": false
+    },
+    {
      "p": "**Nous visitons ITER avec notre classe. J’ai rendez-vous avec …**",
      "f": false
     },
+    {
+     "p": "We are visiting ITER with our class. I have an appointment with …",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
     {
      "p": "**Qu’est-ce que vous faites ici ? Vous venez d’où ?**",
      "f": false
     },
     {
+     "p": "What do you do here? Where do you come from?",
+     "f": false
+    },
+    {
      "p": "**Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?**",
+     "f": false
+    },
+    {
+     "p": "Can you help me, please? Can you repeat more slowly?",
      "f": false
     }
    ]
