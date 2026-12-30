@@ -34,11 +34,13 @@ expect("the exam page holds one hidden link per item", len(re.findall(r'<p class
        re.findall(r'<p class="mc-more"[^>]*>.{0,80}', body)[:3])
 
 from playwright.sync_api import sync_playwright
+from _browser import launch
 strings = json.dumps({"js": json.loads((ROOT / "lang/fi.json").read_text())["js"]}, ensure_ascii=False)
 page_html = (f'<!doctype html><meta charset="utf-8"><body>{body}<script type="application/json" id="fl-strings">{strings}</script>'
              f'<script>{(ROOT / "templates/selfassess.js").read_text()}</script></body>')
+page_html = f'<style>{(ROOT / "templates/site.css").read_text()}</style>' + page_html
 with sync_playwright() as pw:
-    browser = pw.chromium.launch(); page = browser.new_page()
+    browser = launch(pw); page = browser.new_page()
     page.route("**/*", lambda r: r.fulfill(status=200, content_type="text/html", body=page_html))
     page.goto("http://koe.test/FY1-koe.html")
     card = page.locator("#fy1-k1"); more = card.locator(".mc-more")
@@ -49,6 +51,10 @@ with sync_playwright() as pw:
     expect("nothing shows before the solution is opened", shown() == [False] * 10, shown())
     card.locator("details.reveal > summary").click(); page.wait_for_timeout(100)
     expect("only the wrong item shows its link (right and unanswered items none)", shown() == [False, True] + [False] * 8, shown())
+    for w in (360, 1280):   # the line stands in the part's text column, not in the narrow letter column of the grid
+        page.set_viewport_size({"width": w, "height": 800})
+        got_w, list_w = more.nth(1).bounding_box()["width"], card.locator('ul.mc[data-id="fy1-k1-b"]').bounding_box()["width"]
+        expect(f"the link line is as wide as the options at {w} px", got_w >= list_w - 2, (got_w, list_w))
     pick("fy1-k1-b", right("fy1-k1-b")); page.wait_for_timeout(100)
     expect("correcting the answer takes the link away", shown() == [False] * 10, shown())
     pick("fy1-k1-c", (right("fy1-k1-c") + 1) % 4); page.reload(); card.locator("details.reveal > summary").click(); page.wait_for_timeout(100)

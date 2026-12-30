@@ -29,7 +29,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 import kemia
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, simload, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -40,6 +40,7 @@ COURSES = {}                                   # content/<lang>/courses.json of 
 arg = sys.argv[1] if len(sys.argv) > 1 else None
 build_all = arg == "--all"; only = None if build_all else arg
 LIVE = ROOT / (os.environ.get("BUILD_SITE_DIR") or "site")   # the plain build swaps its render in here; BUILD_SITE_DIR (a folder under the root, git-ignored, e.g. site-local) keeps site/ untouched (work queue 0g PR 2)
+SIM_LIBS = ["vendor/p5.min.js", "sim-embed.js"]   # a lesson's simulation loads these later (scripts/simload.py)
 SITE = ROOT / ("preview" if (only or build_all) else "site.tmp")   # the plain build renders here and swaps it in at the end
 if SITE.name == "site.tmp":
     if SITE.exists(): shutil.rmtree(SITE)             # leftover of an interrupted build
@@ -1152,7 +1153,7 @@ removed = []   # lessons on the live site that this build leaves out
 
 def rebase(html):
     """A page of another language lives in site/<lang>/ and shares the assets of site/ (style, scripts, vendor/, the
-    simulations and pictures): every relative src, href, poster and data-base that is not a page gets the prefix ../ .
+    simulations and pictures): every relative src, href, poster, data-base and data-sim that is not a page gets the prefix ../ .
     Every page passes here, so here a figure shown twice gets its own definition ids (svgids.py, teacher 2026-10-29)
     and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12),
     and its number fields get a keyboard with a minus sign when an answer is negative (inquiry.minus_keys)."""
@@ -1160,7 +1161,7 @@ def rebase(html):
     if svgids.duplicates(html): sys.exit(f"ERROR: repeated ids on a page: {', '.join(svgids.duplicates(html))} (scripts/svgids.py)")
     if not UP: return html
     keep = lambda v: re.match(r"[a-z]+:|#|/|\.\./", v) or re.match(r"[\w.-]+\.html([#?]|$)", v) or v == "manifest.webmanifest"   # the manifest is each language's own
-    return re.sub(r'\b(src|href|data-base|poster)="([^"]*)"', lambda m: m.group(0) if keep(m.group(2)) else f'{m.group(1)}="{UP}{m.group(2)}"', html)
+    return simload.rebase(re.sub(r'\b(src|href|data-base|poster)="([^"]*)"', lambda m: m.group(0) if keep(m.group(2)) else f'{m.group(1)}="{UP}{m.group(2)}"', html), UP)
 
 
 def languages_nav(name):
@@ -1415,9 +1416,9 @@ def build_units(lang, out, unit_pub):
             pub = "sims/" + d["sim"]
             shutil.copytree(sf, SITE / pub, dirs_exist_ok=True); assets.append(f"{pub}/sim.js")
             css = f'<link rel="stylesheet" href="{pub}/sim.css">' if (sf / "sim.css").is_file() else ""
-            model = f'<script src="{pub}/model.js"></script>' if (sf / "model.js").is_file() else ""
-            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>'
-                   f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script>{model}<script src="{pub}/sim.js"></script><!--sim-info--></section>')
+            model = (sf / "model.js").is_file()
+            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>' +
+                   simload.tag(SIM_LIBS + ([f"{pub}/model.js"] if model else []) + [f"{pub}/sim.js"]) + '<!--sim-info--></section>')
         exit_html = ""
         if (f / "exit-ticket.json").is_file():
             exit_q = json.loads((f / "exit-ticket.json").read_text())
@@ -1599,18 +1600,18 @@ def build_language(lang):
         where = courses.sim_dir(folder, meta)
         if where and where[0] == "lesson":                # FY3: sim.js in the lesson folder, published as <id>-sim.js
             shutil.copy(courses.lesson_file(folder, "sim.js"), SITE / f"{meta['id']}-sim.js"); assets.append(f"{meta['id']}-sim.js")
-            sim = (f'<section id="sim">{sim_head(inq)}<div id="sim-root"></div>'
-                   f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script><script src="{meta["id"]}-sim.js"></script><!--sim-info--></section>')
+            sim = (f'<section id="sim">{sim_head(inq)}<div id="sim-root"></div>' +
+                   simload.tag(SIM_LIBS + [f"{meta['id']}-sim.js"]) + '<!--sim-info--></section>')
         elif where:                                       # a simulation folder of the course (or shared): published whole
             src, pub = where[1], where[2]
             if not (src / "sim.js").is_file(): sys.exit(f"{meta['id']}: simulation folder {src.relative_to(ROOT)} has no sim.js")
             shutil.copytree(src, SITE / pub, dirs_exist_ok=True); assets.append(f"{pub}/sim.js")
             css = f'<link rel="stylesheet" href="{pub}/sim.css">' if (src / "sim.css").is_file() else ""
             # model.js: the physics without drawing (README "Simulation models"), loaded first and tested by test_models.py
-            model = f'<script src="{pub}/model.js"></script>' if (src / "model.js").is_file() else ""
+            model = (src / "model.js").is_file()
             if model: assets.append(f"{pub}/model.js")
-            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>'
-                   f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script>{model}<script src="{pub}/sim.js"></script><!--sim-info--></section>')
+            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>' +
+                   simload.tag(SIM_LIBS + ([f"{pub}/model.js"] if model else []) + [f"{pub}/sim.js"]) + '<!--sim-info--></section>')
         copy_pics(meta["id"], [(courses.lesson_file(folder, n).read_text() if courses.lesson_file(folder, n).exists() else "") for n in courses.LESSON_TEXTS] + [ex_text, sol_text])   # pictures the text refers to, at the same relative path
         name = f"{meta['id']}.html"
         titles = chapter_titles(meta["course"])
