@@ -73,7 +73,7 @@ def cross(labels):
         for x, y in ((cx + side * 148, 160), (cx + side * 148, 430), (cx + side * 70, 55)):
             f.rect(x - 17, y - 17, 34, 34, "#f08c00", INK, 3, 5)
     if labels:
-        for x0, y0, y1, s in ((450, 130, 60, "central solenoid"), (740, 215, 135, "toroidal field coil"), (783, 160, 205, "poloidal field coil"),
+        for x0, y0, y1, s in ((450, 130, 60, "central solenoid"), (783, 160, 135, "poloidal field coil"), (740, 215, 205, "toroidal field coil"),
                               (715, 295, 275, "vacuum vessel"), (700, 330, 345, "blanket"), (663, 405, 415, "divertor"), (770, 520, 495, "cryostat")):
             f.line(x0, y0, 850, y1, MUTED, 2)
             word(f, 1030, y1, s, 46, w=360)
@@ -88,7 +88,7 @@ def leak():
         arrow(f, x1, y1, x2, y2, SUN, 12, 34)
     arrow(f, 130, 210, 360, 210, RED, 14, 38)
     word(f, 500, 210, "plasma", 40, w=240)
-    word(f, 840, 40, "conduction", 36, w=260); word(f, 885, 165, "turbulence", 36, w=240); word(f, 840, 390, "radiation", 36, w=260)
+    word(f, 875, 30, "conduction", 36, w=260); word(f, 885, 165, "turbulence", 36, w=240); word(f, 875, 392, "radiation", 36, w=260)
     word(f, 170, 150, "heating", 38, RED, w=240)
     word(f, 500, 440, "helium nuclei heat it from inside", 36, VIOLET, w=700)
     for x, y in ((470, 150), (560, 250), (440, 270)):
@@ -111,6 +111,15 @@ def loop():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "cross": lambda: cross(True), "parts": lambda: cross(False), "power": lambda: own("power")().replace(r"\text{n: }", r"\text{n}{:}\ "), "leak": leak, "loop": loop,
+def plant():
+    f = Fig("fy14ii-kv-pl", 640, "Power flow of a future plant: electricity goes to the heating systems, which are 40 per cent efficient and give 100 megawatts to the plasma; the plasma has Q = 20; turbines turn one third of the fusion heat into electricity.", width=760)
+    for y, a, b in ((20, "heating systems", r"40\,\% \text{ efficient}"), (270, "plasma", "Q = 20"), (520, "turbines", r"\text{one third to electricity}")):
+        f.rect(130, y, 500, 100, "none", INK, 5, 16); word(f, 380, y + 32, a, 40, w=480); tex(f, 380, y + 74, b, 36, w=480)
+    arrow(f, 380, 120, 380, 262, RED, 12, 34); tex(f, 530, 195, r"100\,\text{MW}", 40, RED, w=240)
+    arrow(f, 380, 370, 380, 512, SUN, 12, 34); word(f, 540, 445, "fusion heat", 40, w=260)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "cross": lambda: cross(True), "parts": lambda: cross(False), "power": lambda: own("power")().replace(r"\text{n: }", r"\text{n}{:}\ "), "leak": leak, "loop": loop, "plant": plant,
            "coil": photo("iter-magnet-coil", "Photograph of a very large ring-shaped magnet coil in a factory hall.", 1600, 1067),
            "vessel": photo("iter-vacuum-vessel-hellsten", "Photograph of a vacuum-vessel sector in the ITER assembly hall.", 1200, 1600)}
