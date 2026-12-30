@@ -2914,6 +2914,25 @@
       "yksikkoa": "kaavayksikköä",
       "piste": "$\\text{1 piste} = 10^{22}\\,\\text{hiukkasta (malli)}$",
       "lukemat": "<strong>{{aine}}</strong>: $M = {{M}}\\,\\text{g/mol}$, $m = {{m}}\\,\\text{g}$, $n = {{n}}\\,\\text{mol}$, $N = {{N}}$ {{lajit}}"
+    },
+    "ke1-6": {
+      "hiekka": "hiekka",
+      "suola": "ruokasuola",
+      "rauta": "rautajauhe",
+      "vesi": "vesi",
+      "tyhja": "ei mitään",
+      "ei": "ei mitään",
+      "magneetti": "magneettierotus",
+      "suodatus": "suodatus",
+      "haihdutus": "haihdutus",
+      "tislaus": "tislaus",
+      "menetelma": "Menetelmä {{n}}",
+      "alusta": "Alusta",
+      "astiassa": "Astiassa",
+      "paikka_magneetti": "Magneetissa",
+      "paikka_suodatin": "Suodattimella",
+      "paikka_vastaanotin": "Vastaanottimessa",
+      "paikka_ilma": "Ilmassa"
     }
   },
   "practice": {

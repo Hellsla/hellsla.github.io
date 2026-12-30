@@ -2914,6 +2914,25 @@
       "yksikkoa": "formula units",
       "piste": "$\\text{1 dot} = 10^{22}\\,\\text{particles (model)}$",
       "lukemat": "<strong>{{aine}}</strong>: $M = {{M}}\\,\\text{g/mol}$, $m = {{m}}\\,\\text{g}$, $n = {{n}}\\,\\text{mol}$, $N = {{N}}$ {{lajit}}"
+    },
+    "ke1-6": {
+      "hiekka": "sand",
+      "suola": "table salt",
+      "rauta": "iron powder",
+      "vesi": "water",
+      "tyhja": "nothing",
+      "ei": "nothing",
+      "magneetti": "magnetic separation",
+      "suodatus": "filtration",
+      "haihdutus": "evaporation",
+      "tislaus": "distillation",
+      "menetelma": "Method {{n}}",
+      "alusta": "Restart",
+      "astiassa": "In the vessel",
+      "paikka_magneetti": "On the magnet",
+      "paikka_suodatin": "On the filter",
+      "paikka_vastaanotin": "In the receiver",
+      "paikka_ilma": "In the air"
     }
   },
   "practice": {

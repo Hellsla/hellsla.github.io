@@ -1,0 +1,523 @@
+{
+  "level1": [
+    {
+      "id": "ke1-6-L1-01",
+      "level": 1,
+      "text": "Which difference in the properties of substances is filtration based on?",
+      "answer": "particle size",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "particle size",
+          "feedback": "Correct: only small enough parts pass through the pores of the paper.",
+          "correct": true
+        },
+        {
+          "text": "density",
+          "feedback": "Sedimentation and centrifugation are based on density."
+        },
+        {
+          "text": "boiling point",
+          "feedback": "Evaporation and distillation are based on boiling point."
+        },
+        {
+          "text": "magnetism",
+          "feedback": "Magnetic separation is based on magnetism."
+        }
+      ],
+      "core": true,
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-6-L1-02",
+      "level": 1,
+      "text": "What is the piece of laboratory equipment in the picture?",
+      "answer": "separating funnel",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-6/t-suppilo",
+      "core": true,
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "separating funnel",
+          "feedback": "Correct: the layers of liquid are run out of the tap one at a time.",
+          "correct": true
+        },
+        {
+          "text": "funnel",
+          "feedback": "An ordinary funnel has no tap. This piece of equipment is used to separate two layers of liquid."
+        },
+        {
+          "text": "centrifuge tube",
+          "feedback": "A centrifuge tube has no tap. In it the solid is pressed to the bottom by spinning."
+        },
+        {
+          "text": "condenser",
+          "feedback": "A condenser is a part of the distillation apparatus in which vapour condenses."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L1-03",
+      "level": 1,
+      "text": "Which separation method is used in the picture?",
+      "answer": "decanting",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-6/t-dekantointi",
+      "core": true,
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "decanting",
+          "feedback": "Correct: the liquid is poured off from above the residue.",
+          "correct": true
+        },
+        {
+          "text": "filtration",
+          "feedback": "In filtration the liquid goes through filter paper. There is no paper in the picture."
+        },
+        {
+          "text": "distillation",
+          "feedback": "In distillation the liquid is vaporised and condensed. There is no heating in the picture."
+        },
+        {
+          "text": "extraction",
+          "feedback": "In extraction a solvent takes substances from a mixture. In the picture the liquid is only poured off."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L1-04",
+      "level": 1,
+      "text": "In the picture a mixture is being filtered. Which number points to the filtrate?",
+      "answer": "Number $2$",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-6/t-suodos",
+      "core": true,
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "Number $2$",
+          "feedback": "Correct: the liquid that has run through is the filtrate.",
+          "correct": true
+        },
+        {
+          "text": "Number $1$",
+          "feedback": "Number $1$ is the substance left on the paper, that is, the residue."
+        },
+        {
+          "text": "Neither",
+          "feedback": "One of the numbers points to liquid that has run through the filter."
+        },
+        {
+          "text": "Both",
+          "feedback": "Only the liquid that has run through is called the filtrate."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L1-05",
+      "level": 1,
+      "text": "Pure water is to be collected from salt water. Which method is suitable?",
+      "answer": "distillation",
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "distillation",
+          "feedback": "Correct: the vapour is condensed back into water.",
+          "correct": true
+        },
+        {
+          "text": "evaporation",
+          "feedback": "In evaporation the salt is collected, but the water is lost into the air."
+        },
+        {
+          "text": "filtration",
+          "feedback": "The dissolved salt goes through the filter paper with the water."
+        },
+        {
+          "text": "sedimentation",
+          "feedback": "Dissolved salt does not settle to the bottom."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L1-06",
+      "level": 1,
+      "text": "The picture shows the chromatogram of a sample. At least how many different dyes does the sample contain according to it?",
+      "answer": 3,
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-6/t-kolme",
+      "core": true,
+      "kind": [
+        "concept"
+      ],
+      "hints": [
+        "Each separate spot is a different dye."
+      ]
+    },
+    {
+      "id": "ke1-6-L1-07",
+      "level": 1,
+      "text": "The substances in a mixture are separated by filtration and evaporation. What happens to the substances in the separation?",
+      "answer": "The substances do not turn into other substances.",
+      "unit": "",
+      "tolerance": 0.02,
+      "core": false,
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "The substances do not turn into other substances.",
+          "feedback": "Correct: separation is physical.",
+          "correct": true
+        },
+        {
+          "text": "New compounds are formed from the substances.",
+          "feedback": "New substances are formed in a chemical reaction, not in separation."
+        },
+        {
+          "text": "The dissolved substance disappears when the water evaporates.",
+          "feedback": "The dissolved solid stays in the vessel when the water evaporates."
+        },
+        {
+          "text": "The solids first turn into solutions and then into new substances.",
+          "feedback": "Dissolved salt is still salt, and it is recovered by evaporation."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L1-08",
+      "level": 1,
+      "text": "A mixture of sand and salt weighed $5.00\\,\\text{g}$. After separation, $1.85\\,\\text{g}$ of dry sand was obtained. What is the mass percentage of sand in the mixture?",
+      "answer": 37.0,
+      "unit": "%",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "data"
+      ]
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-6-L2-01",
+      "level": 2,
+      "text": "The picture shows a chromatogram and a centimetre ruler. What is the $R_\\mathrm{f}$ value of the green spot?",
+      "answer": 0.375,
+      "unit": "",
+      "tolerance": 0.03,
+      "figure": "ke1-6/t-rf",
+      "core": true,
+      "kind": [
+        "data"
+      ],
+      "hints": [
+        "Read the value of each distance from the ruler. Both are measured from the baseline."
+      ]
+    },
+    {
+      "id": "ke1-6-L2-02",
+      "level": 2,
+      "text": "A mixture of sand and salt weighed $8.00\\,\\text{g}$. The salt was dissolved in water and the sand was filtered, rinsed and dried. The dry sand was weighed in a vessel: the vessel and sand together $50.50\\,\\text{g}$, the empty vessel $45.30\\,\\text{g}$. What is the mass percentage of sand in the mixture?",
+      "answer": 65.0,
+      "unit": "%",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "data"
+      ],
+      "hints": [
+        "First calculate the mass of the sand as the difference of the weighings."
+      ]
+    },
+    {
+      "id": "ke1-6-L2-03",
+      "level": 2,
+      "text": "A mixture contains gravel, that is, small stones, sand and table salt. You want to collect all three. Which plan works?",
+      "answer": "Sieve out the gravel, dissolve the salt in water, filter out the sand and evaporate the water.",
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "experiment",
+        "reasoning"
+      ],
+      "choices": [
+        {
+          "text": "Sieve out the gravel, dissolve the salt in water, filter out the sand and evaporate the water.",
+          "feedback": "Correct: each stage uses a different difference in properties.",
+          "correct": true
+        },
+        {
+          "text": "Dissolve the salt in water, evaporate the water and finally sieve out the gravel.",
+          "feedback": "If the water is evaporated first, the salt and sand are left mixed together again."
+        },
+        {
+          "text": "Filter the dry mixture and then evaporate the sand.",
+          "feedback": "Filtration needs a liquid, and sand does not evaporate."
+        },
+        {
+          "text": "Use a magnet on the gravel and sand and filter out the salt.",
+          "feedback": "Gravel and sand are not magnetic, and solid salt cannot be filtered without a liquid."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L2-04",
+      "level": 2,
+      "text": "There is one mistake in the distillation apparatus in the picture. What is it?",
+      "answer": "The bulb of the thermometer is in the liquid and not level with the side arm.",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-6/t-tislausvirhe",
+      "core": true,
+      "kind": [
+        "error",
+        "experiment"
+      ],
+      "choices": [
+        {
+          "text": "The bulb of the thermometer is in the liquid and not level with the side arm.",
+          "feedback": "Correct: the thermometer should measure the temperature of the vapour.",
+          "correct": true
+        },
+        {
+          "text": "The cooling water comes into the condenser at the lower end.",
+          "feedback": "That is how it should be: then the jacket fills completely with water."
+        },
+        {
+          "text": "The receiver is open.",
+          "feedback": "That is how it should be: the apparatus must not be closed."
+        },
+        {
+          "text": "The condenser is sloping.",
+          "feedback": "The sloping position is correct, because the condensed liquid runs into the receiver."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L2-05",
+      "level": 2,
+      "text": "A student is determining the mass percentage of sand in a mixture. The student weighs the filtered sand while it is still damp. How does this affect the result?",
+      "answer": "The mass percentage of sand comes out too large.",
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "error",
+        "experiment"
+      ],
+      "choices": [
+        {
+          "text": "The mass percentage of sand comes out too large.",
+          "feedback": "Correct: the water increases the weighed mass.",
+          "correct": true
+        },
+        {
+          "text": "The mass percentage of sand comes out too small.",
+          "feedback": "The water increases the weighed mass, so the ratio grows."
+        },
+        {
+          "text": "The dampness has no effect, because water is not part of the mixture.",
+          "feedback": "A balance does not tell water from sand. The water increases the weighed mass."
+        },
+        {
+          "text": "The effect depends only on the mass of the mixture, not on how damp the sand is.",
+          "feedback": "The numerator is the weighed mass of the sand, which includes the water."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L2-06",
+      "level": 2,
+      "text": "The picture shows the chromatogram of three samples. Samples 1, 2 and 3 were studied on the same paper in the same experiment. In which samples can there be the same dye?",
+      "answer": "In samples 1 and 3",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-6/t-naytteet",
+      "core": true,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "choices": [
+        {
+          "text": "In samples 1 and 3",
+          "feedback": "Correct: the red spots are at the same height in the same experiment, so the dye may be the same.",
+          "correct": true
+        },
+        {
+          "text": "In samples 1 and 2",
+          "feedback": "The red spot of sample 2 is at a different height from that of sample 1. Colour alone is not enough."
+        },
+        {
+          "text": "In samples 2 and 3",
+          "feedback": "The red spot of sample 2 is lower than that of sample 3."
+        },
+        {
+          "text": "In all three",
+          "feedback": "The spot of sample 2 is at a different height, so it is a different dye."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L2-07",
+      "level": 2,
+      "text": "A herbal infusion is made by pouring hot water over herbs. When the herbs have steeped, the drink is poured through a sieve into a cup. Which separation methods are used here?",
+      "answer": "extraction and sieving",
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "choices": [
+        {
+          "text": "extraction and sieving",
+          "feedback": "Correct: the water extracts substances from the herbs, and the sieve holds back the herbs.",
+          "correct": true
+        },
+        {
+          "text": "distillation and decanting",
+          "feedback": "No vapour is condensed and collected, and no liquid is poured off from above a settled residue."
+        },
+        {
+          "text": "evaporation and magnetic separation",
+          "feedback": "The infusion is not evaporated, and herbs are not magnetic."
+        },
+        {
+          "text": "centrifugation and extraction",
+          "feedback": "The infusion is not spun. The herbs are separated with a sieve."
+        }
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-6-L3-01",
+      "level": 3,
+      "text": "A dry mixture contains iron powder, crushed cork, sand and table salt. The flow chart in the picture tells which substance is collected at each stage. At stage 2 water is added to the mixture. Which methods are suitable for stages 1–4?",
+      "answer": "1 magnetic separation, 2 collecting the crushed cork from the surface, 3 filtration, 4 evaporation",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-6/t-kaavio",
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "choices": [
+        {
+          "text": "1 magnetic separation, 2 collecting the crushed cork from the surface, 3 filtration, 4 evaporation",
+          "feedback": "Correct: each stage uses a different difference in properties.",
+          "correct": true
+        },
+        {
+          "text": "1 magnetic separation, 2 filtration, 3 collecting the crushed cork from the surface, 4 evaporation",
+          "feedback": "If the mixture is filtered before the cork is collected, the cork stays on the filter paper among the sand."
+        },
+        {
+          "text": "1 magnetic separation, 2 collecting the crushed cork from the surface, 3 evaporation, 4 filtration",
+          "feedback": "If the water is evaporated before filtration, the salt is left among the sand again."
+        },
+        {
+          "text": "1 magnetic separation, 2 collecting the crushed cork from the surface, 3 filtration, 4 decanting",
+          "feedback": "Decanting separates a substance settled at the bottom from a liquid. It does not separate salt dissolved in water."
+        }
+      ]
+    },
+    {
+      "id": "ke1-6-L3-02",
+      "level": 3,
+      "text": "Drinking water is wanted on an island from seawater. Compare distillation and reverse osmosis: what do they have in common and how do they differ? Which would you recommend if there is little energy? Justify.",
+      "answer": "Both remove the salt. Reverse osmosis usually uses less energy.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-6-L3-03",
+      "level": 3,
+      "text": "A student separated sand and salt, of which the mixture contained a total of $20.00\\,\\text{g}$. The dry sand obtained was $7.10\\,\\text{g}$ and the dry salt $12.60\\,\\text{g}$. The second time the student took the same amount of mixture, and the masses added up to $20.40\\,\\text{g}$. Why can the sum of the masses be smaller than the mass of the mixture the first time and larger than it the second time?",
+      "answer": "The first time some of the material was left in the vessels or on the filter. The second time the sample was left damp.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "error"
+      ]
+    },
+    {
+      "id": "ke1-6-L3-04",
+      "level": 3,
+      "text": "Grated orange peel contains fragrance substances, sugar and insoluble fibre. The table shows how the substances dissolve in water and ethanol. You want a solution that contains fragrance substances but as little sugar as possible. Which solvent do you choose, and how do you separate the grated peel from the solution? Justify.",
+      "answer": "Ethanol. The grated peel is filtered off.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "data"
+      ],
+      "data": {
+        "caption": "Solubility of the substances",
+        "columns": [
+          "Substance",
+          "In water",
+          "In ethanol"
+        ],
+        "rows": [
+          [
+            "fragrance substances",
+            "poorly",
+            "well"
+          ],
+          [
+            "sugar",
+            "well",
+            "poorly"
+          ],
+          [
+            "fibre",
+            "does not dissolve",
+            "does not dissolve"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ke1-6-L3-05",
+      "level": 3,
+      "text": "Plan an experiment to find out whether the coloured shell of a sweet contains one dye or several. You do not need to do the experiment. Say what you do, what you record and how you draw your conclusion.",
+      "answer": "The colour of the shell is dissolved in water, paper chromatography is carried out and the spots are counted.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "experiment",
+        "model"
+      ]
+    }
+  ]
+}

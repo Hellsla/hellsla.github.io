@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "contribution": "Kemian luku erotusmenetelmistä. Menetelmä valitaan sen mukaan, millaisia ominaisuuksia aineilla on. Seoksen osien osuudet selvitetään punnitsemalla. Kromatogrammia eli paperille syntynyttä väritäplien kuviota tulkitaan.",
+  "learn": [
+    "valitsemaan seokselle erotusmenetelmän aineiden ominaisuuksien perusteella.",
+    "määrittämään seoksen osien osuudet punnitsemalla.",
+    "tulkitsemaan kromatogrammia."
+  ],
+  "prior": [
+    "Puhdas aine, seos ja liuos (luku *Puhtaat aineet ja seokset*)",
+    "Tiheys ja olomuodon muutokset (yläkoulu)",
+    "Prosenttilaskenta (yläkoulu)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "Kun keität suodatinkahvia, kuuma vesi valuu kahvijauheen läpi suodattimessa. Kannuun tulee ruskeaa juomaa. Purut eli jauhettu kahvi jäävät suodattimeen.",
+      "question": "Miksi suodatin päästää läpi juoman mutta ei puruja?"
+    },
+    {
+      "id": "pr-kahvi",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Kertaa: puhdas aine vai seos",
+      "prompt": "Mitä kannussa oleva valmis kahvi on?",
+      "choices": [
+        {
+          "text": "Seos, jossa veteen on liuennut aineita kahvista.",
+          "correct": true,
+          "feedback": "Juuri näin. Kahvissa on vettä ja siihen kahvista liuenneita aineita."
+        },
+        {
+          "text": "Puhdas aine, koska suodatin on poistanut muut aineet.",
+          "feedback": "Suodatin pidättää eli pysäyttää vain purut, jotka eivät liukene. Kahvin väri ja maku kertovat, että vedessä on yhä liuenneita aineita."
+        },
+        {
+          "text": "Puhdas aine, koska sitä ei voi enää erottaa osiin.",
+          "feedback": "Kahvin voi erottaa osiin. Kun kahvi haihdutetaan, astiaan jää siihen liuenneita aineita. Kahvi on siis seos."
+        },
+        {
+          "text": "Yhdiste, joka on syntynyt, kun vesi ja purut ovat reagoineet.",
+          "feedback": "Vesi ei muutu kahvipuruissa uudeksi aineeksi. Se liuottaa puruista aineita, ja tulos on seos."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: musta tussi ja vesi",
+      "prompt": "Piirrät paperille pisteen mustalla tussilla, joka liukenee veteen (vesiliukoinen). Sitten kastat paperin alareunan veteen. Mitä arvelet näkeväsi, kun vesi kulkee paperia pitkin?",
+      "justify": true,
+      "reveal": {
+        "after": "theory",
+        "pending": "Palaute avautuu, kun olet lukenut teoriasta kromatografiasta. Voit testata ennusteen myös itse Tutki-vaiheen kokeessa ”Mitä tussissa on?”."
+      },
+      "choices": [
+        {
+          "text": "Väri jakautuu eri värisiksi täpliksi, jotka nousevat eri korkeuksille.",
+          "correct": true,
+          "feedback": "Näin käy usein. Mustassa tussissa on yleensä monta väriainetta. Ne kulkevat paperia pitkin eri nopeuksilla. Tulos riippuu tussista."
+        },
+        {
+          "text": "Koko piste nousee veden mukana yhtenä mustana täplänä.",
+          "feedback": "Näin kävisi vain, jos musta väri olisi vain yksi aine, joka kulkee veden mukana. Monessa mustassa tussissa on useita väriaineita, ja ne erottuvat toisistaan."
+        },
+        {
+          "text": "Piste pysyy paikallaan, ja vesi kulkee sen ohi.",
+          "feedback": "Vesiliukoisen tussin väri liukenee veteen, joten vesi vie sitä mukanaan."
+        },
+        {
+          "text": "Väri muuttuu veden kanssa uudeksi aineeksi.",
+          "feedback": "Erottamisessa aineet eivät muutu. Eri väriset täplät ovat väriaineita, jotka olivat jo tussissa."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: suodatus ensin",
+      "prompt": "Astiassa on hiekkaa, ruokasuolaa, rautajauhetta ja vettä. Suola on liuennut veteen. Suodatat koko seoksen heti. Mitä jää suodatinpaperille?",
+      "reveal": {
+        "after": "exp-1",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Hiekka ja rautajauhe.",
+          "correct": true,
+          "feedback": "Kyllä: simulaatiossa suodattimelle jäävät hiekka ja rautajauhe. Ne eivät liukene veteen."
+        },
+        {
+          "text": "Vain hiekka.",
+          "feedback": "Myös rautajauhe on liukenematonta, joten se jää suodattimelle. Katso simulaatiosta, mitä Suodattimella-kohtaan päätyy."
+        },
+        {
+          "text": "Hiekka, rautajauhe ja suola.",
+          "feedback": "Suola on liuennut veteen ja menee suodatinpaperin läpi veden mukana."
+        },
+        {
+          "text": "Kaikki neljä ainetta.",
+          "feedback": "Vesi ja siihen liuennut suola valuvat paperin läpi. Vain liukenemattomat aineet jäävät."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Valitse menetelmät järjestyksessä ja katso, minne kukin aine päätyy.",
+      "howto": "Valitse korkeintaan kolme menetelmää. Astiaan jäänyt seos muuttuu jokaisen menetelmän jälkeen. *Alusta* palauttaa alkuperäisen eli ensimmäisen seoksen.",
+      "model": "Mallissa eli simulaatiossa erottuminen on täydellistä. Suodatin pidättää kaiken hiekan ja rautajauheen, ja liuennut suola menee läpi veden mukana. Oikeasti osa aineista jää astioihin ja suodattimeen. Magneettierotus ei vaadi vettä. Suodatus, haihdutus ja tislaus vaativat, että astiassa on vettä.",
+      "calc": "Simulaatio ei laske massoja. Se seuraa, mihin paikkaan kukin aine menee niiden menetelmien mukaan, jotka valitset."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 1: mitä kukin menetelmä erottaa",
+      "intro": "Paina *Alkutila*. Astiassa on koko seos, eikä mitään ole vielä erotettu. Valitse ensin *menetelmä 1* -kohtaan suodatus ja kirjaa tulos. Vaihda sitten sen tilalle magneettierotus ja kirjaa uudelleen. Mitä kumpikin menetelmä ottaa seoksesta?",
+      "initial": {
+        "m1": "none",
+        "m2": "none",
+        "m3": "none"
+      },
+      "locked": [
+        "m2",
+        "m3"
+      ],
+      "vary": "m1",
+      "names": {
+        "m1": "menetelmä 1",
+        "m2": "menetelmä 2",
+        "m3": "menetelmä 3"
+      },
+      "values": {
+        "m1": {
+          "none": "ei mitään",
+          "magnet": "magneettierotus",
+          "filter": "suodatus",
+          "evap": "haihdutus",
+          "distil": "tislaus"
+        },
+        "m2": {
+          "none": "ei mitään",
+          "magnet": "magneettierotus",
+          "filter": "suodatus",
+          "evap": "haihdutus",
+          "distil": "tislaus"
+        },
+        "m3": {
+          "none": "ei mitään",
+          "magnet": "magneettierotus",
+          "filter": "suodatus",
+          "evap": "haihdutus",
+          "distil": "tislaus"
+        }
+      },
+      "measure": [
+        {
+          "key": "astia",
+          "label": "astiassa"
+        },
+        {
+          "key": "suodatin",
+          "label": "suodattimella"
+        },
+        {
+          "key": "magneetti",
+          "label": "magneetissa"
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 2: minne vesi menee",
+      "intro": "Paina *Alkutila*. Menetelmät 1 ja 2 ovat magneettierotus ja suodatus. Valitse *menetelmä 3* -kohtaan haihdutus ja kirjaa tulos. Valitse sitten tislaus ja kirjaa uudelleen. Mitä eroa näet?",
+      "initial": {
+        "m1": "magnet",
+        "m2": "filter",
+        "m3": "none"
+      },
+      "locked": [
+        "m1",
+        "m2"
+      ],
+      "vary": "m3",
+      "names": {
+        "m1": "menetelmä 1",
+        "m2": "menetelmä 2",
+        "m3": "menetelmä 3"
+      },
+      "values": {
+        "m1": {
+          "none": "ei mitään",
+          "magnet": "magneettierotus",
+          "filter": "suodatus",
+          "evap": "haihdutus",
+          "distil": "tislaus"
+        },
+        "m2": {
+          "none": "ei mitään",
+          "magnet": "magneettierotus",
+          "filter": "suodatus",
+          "evap": "haihdutus",
+          "distil": "tislaus"
+        },
+        "m3": {
+          "none": "ei mitään",
+          "magnet": "magneettierotus",
+          "filter": "suodatus",
+          "evap": "haihdutus",
+          "distil": "tislaus"
+        }
+      },
+      "measure": [
+        {
+          "key": "astia",
+          "label": "astiassa"
+        },
+        {
+          "key": "vastaanotin",
+          "label": "vastaanottimessa"
+        },
+        {
+          "key": "ilma",
+          "label": "ilmassa"
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "core": true,
+      "title": "Johtopäätös",
+      "prompt": "Käytä kirjaamiasi tuloksia. Selitä, mitä menetelmiä käyttäisit ja missä järjestyksessä, kun haluat saada talteen rautajauheen, hiekan, suolan ja veden. Perustele järjestys. Kerro, mihin ominaisuuseroon kukin menetelmä perustuu.",
+      "model": "Ensin rautajauhe otetaan magneetilla, koska se on magneettista. Sitten seos suodatetaan. Liukenematon hiekka jää suodattimelle, ja suolaliuos menee läpi. Lopuksi suolaliuos tislataan. Vesi saadaan talteen vastaanottimeen, ja suola jää astiaan. Haihduttamalla vesi häviäisi ilmaan. Tulokset ovat simulaation mallin mukaisia. Oikeasti osa aineista jää astioihin.",
+      "criteria": [
+        "Nimesin jokaisen menetelmän ja sen hyödyntämän ominaisuuden.",
+        "Perustelin, miksi järjestys toimii.",
+        "Kerroin, miksi vesi saadaan talteen tislaamalla mutta ei haihduttamalla."
+      ]
+    },
+    {
+      "id": "tussikoe",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Koe: mitä tussissa on?",
+      "prompt": "Tee koe kotona tai luokassa. Voit tehdä kokeen myös myöhemmin.\n\nTarvitset vesiliukoisen mustan tussin, suodatinpaperiliuskan eli kapean suodatinpaperin palan, juomalasin, vettä, viivaimen ja lyijykynän. Kaada lasiin vettä noin $1\\,\\text{cm}$:n korkeudelle.\n\nPiirrä lyijykynällä lähtöviiva noin $2\\,\\text{cm}$:n päähän paperin alareunasta. Tee tussilla piste viivalle. Kasta paperin alareuna veteen niin, että piste jää veden pinnan yläpuolelle. Nosta paperi vedestä, ennen kuin vesi ehtii yläreunaan. Merkitse heti lyijykynällä, mihin asti vesi ehti.\n\nKirjoita muistiin värit. Mittaa viivaimella värien matkat ja liuottimen matka. Mittaa molemmat matkat lähtöviivasta. Aineen matka mitataan täplän keskelle. Liuottimen matka mitataan liuotinrintamaan eli kohtaan, johon vesi ehti.\n\nKäytä liuottimena vain vettä. Älä käytä kotona muita liuottimia. Jos tussia tai vettä joutuu silmään, huuhtele silmää runsaalla vedellä. Kaada vesi lopuksi viemäriin ja laita paperi sekajätteeseen.\n\nKirjoita, mitä havaitsit ja onko tussin väri yksi aine.",
+      "model": "Tulos riippuu tussista, paperista ja olosuhteista. Jos väri jakautuu usean värisiksi täpliksi, tussissa on useita väriaineita. Jos näkyy vain yksi täplä, et voi olla varma, että väriaineita on vain yksi. Kaksi väriainetta voi nimittäin kulkea yhtä pitkälle.\n\nJokaiselle täplälle lasketaan $R_\\mathrm{f} = \\dfrac{s_\\text{aine}}{s_\\text{liuotin}}$. Arvoja verrataan vain saman kokeen sisällä.",
+      "criteria": [
+        "Kirjasin värit ja niiden matkat sekä liuottimen matkan.",
+        "Mittasin kummatkin matkat lähtöviivasta.",
+        "Perustelin havainnolla, onko väri yksi aine."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Palaa ennusteisiisi",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Miten merivedestä saadaan suola ja juomavesi?",
+      "predictions": [
+        "pred-1",
+        "pred-2"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Etsi virhe",
+      "prompt": "Opiskelija punnitsee hiekan ja suolan seoksen. Sen massa on $10{,}0\\,\\text{g}$. Kuivan hiekan massa on $2{,}0\\,\\text{g}$ ja suolan massa $8{,}0\\,\\text{g}$. Opiskelija kirjoittaa: hiekan massaprosentti on $\\dfrac{2{,}0\\,\\text{g}}{8{,}0\\,\\text{g}} \\cdot 100\\,\\% = 25\\,\\%$. Missä virhe on?",
+      "choices": [
+        {
+          "text": "Nimittäjässä pitää olla koko seoksen massa.",
+          "correct": true,
+          "feedback": "Oikein. Massaprosentti on osan massa jaettuna koko seoksen massalla: $\\dfrac{2{,}0\\,\\text{g}}{10{,}0\\,\\text{g}} \\cdot 100\\,\\% = 20\\,\\%$."
+        },
+        {
+          "text": "Osoittajassa pitää olla suolan massa.",
+          "feedback": "Kysytään hiekan osuutta, joten osoittajaan kuuluu hiekan massa. Tarkista, millä jaetaan."
+        },
+        {
+          "text": "Tulosta ei saa kertoa sadalla prosentilla.",
+          "feedback": "Kertominen $100\\,\\%$:lla vain ilmaisee suhteen prosentteina. Virhe on siinä, millä jaetaan."
+        },
+        {
+          "text": "Massat pitää ensin muuntaa kilogrammoiksi.",
+          "feedback": "Yksiköt supistuvat, kun molemmat massat ovat grammoina. Virhe on nimittäjässä."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Kromatogrammin tulkinta",
+      "figure": "ke1-6/t-esimerkki",
+      "prompt": "Mikä on sinisen täplän $R_\\mathrm{f}$-arvo?",
+      "answer": 0.6,
+      "unit": "",
+      "tolerance": 0.03,
+      "hints": [
+        "Mitkä kaksi matkaa tarvitset? Mistä kohdasta ne mitataan?",
+        "Lue viivaimelta sinisen täplän keskikohta ja liuotinrintama. Lähtöviiva on kohdassa $0$.",
+        "Sijoita matkat kaavaan $R_\\mathrm{f} = \\dfrac{s_\\text{aine}}{s_\\text{liuotin}}$."
+      ],
+      "mistakes": [
+        {
+          "value": 1.67,
+          "feedback": "Laskit suhteen väärin päin. $R_\\mathrm{f}$ on aineen matka jaettuna liuottimen matkalla."
+        },
+        {
+          "value": 0.27,
+          "feedback": "Tämä on punaisen täplän arvo. Kysytään sinistä."
+        }
+      ],
+      "solution": "**Annettu:** kromatogrammi ja viivain, jonka nollakohta on lähtöviivalla\n\n**Kysytty:** sinisen täplän $R_\\mathrm{f}$-arvo (ei yksikköä)\n\n**Periaate:** $R_\\mathrm{f}$ vertaa aineen kulkemaa matkaa liuottimen kulkemaan matkaan samassa kokeessa.\n\n**Kuvaajan lukeminen:** Sinisen täplän keskikohta on viivaimella kohdassa $4{,}5\\,\\text{cm}$ ja liuotinrintama kohdassa $7{,}5\\,\\text{cm}$.\n\n**Kaava:** $$\\begin{aligned} R_\\mathrm{f} &= \\dfrac{s_\\text{aine}}{s_\\text{liuotin}} \\end{aligned}$$\n\n**Muunnokset:** Niitä ei tarvita. Molemmat matkat ovat senttimetreinä, joten yksikkö supistuu eli katoaa laskusta.\n\n**Sijoitus:** $$\\begin{aligned} R_\\mathrm{f} &= \\dfrac{s_\\text{aine}}{s_\\text{liuotin}} \\\\ &= \\dfrac{4{,}5\\,\\text{cm}}{7{,}5\\,\\text{cm}} \\\\ &= 0{,}60 \\end{aligned}$$\n\n**Vastaus:** $R_\\mathrm{f} = 0{,}60$, kaksi merkitsevää numeroa kuten lukemissa.\n\n**Järkevyys:** Täplä on kulkenut yli puolet liuottimen matkasta. Arvo on välillä $0$–$1$."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Suodatus",
+      "prompt": "Miksi suodatus ei erota ruokasuolaa vedestä, johon suola on liuennut?",
+      "choices": [
+        {
+          "text": "Liuennut suola on niin pieninä osina, että se menee suodatinpaperin läpi.",
+          "correct": true,
+          "feedback": "Oikein. Liuennut suola on jakautunut veteen ioneina, ja ne mahtuvat paperin huokosista."
+        },
+        {
+          "text": "Suola on niin tiheää, ettei se jää paperille.",
+          "feedback": "Tiheys ratkaisee laskeutuksessa, ei suodatuksessa. Suodatus perustuu hiukkaskokoon."
+        },
+        {
+          "text": "Suola on muuttunut veden kanssa uudeksi aineeksi.",
+          "feedback": "Liukeneminen ei tee suolasta uutta ainetta. Suola saadaan takaisin haihduttamalla."
+        },
+        {
+          "text": "Suodatinpaperi liukenee suolaveteen.",
+          "feedback": "Paperi ei liukene. Suola menee läpi, koska se on liuennut."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Suolan osuus",
+      "prompt": "Hiekan ja suolan seosta punnittiin $6{,}40\\,\\text{g}$. Erottamisen jälkeen kuivaa suolaa saatiin $1{,}44\\,\\text{g}$. Mikä on suolan massaprosentti seoksessa?",
+      "answer": 22.5,
+      "unit": "%",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 77.5,
+          "feedback": "Laskit hiekan osuuden. Kysytään suolan massaprosenttia."
+        },
+        {
+          "value": 29.0,
+          "feedback": "Jaoit suolan massan hiekan massalla. Jaa suolan massa koko seoksen massalla."
+        }
+      ],
+      "solution": "**Annettu:** seoksen massa $m(\\text{seos}) = 6{,}40\\,\\text{g}$ ja kuivan suolan massa $m(\\ce{NaCl}) = 1{,}44\\,\\text{g}$\n\n**Kysytty:** suolan massaprosentti, yksikkö $\\%$\n\n**Periaate:** Massaprosentti on aineen massan osuus koko seoksen massasta.\n\n**Kaava:** $$\\begin{aligned} &\\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{seos})} \\cdot 100\\,\\% \\end{aligned}$$\n\n**Muunnokset:** Niitä ei tarvita. Molemmat massat ovat grammoina, joten yksikkö supistuu eli katoaa laskusta.\n\n**Sijoitus:** $$\\begin{aligned} &\\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{seos})} \\cdot 100\\,\\% \\\\ &= \\dfrac{1{,}44\\,\\text{g}}{6{,}40\\,\\text{g}} \\cdot 100\\,\\% \\\\ &= 22{,}5\\,\\% \\end{aligned}$$\n\n**Vastaus:** $22{,}5\\,\\%$, kolme merkitsevää numeroa kuten massoissa.\n\n**Järkevyys:** $1{,}44\\,\\text{g}$ on vajaa neljäsosa $6{,}40\\,\\text{g}$:sta, joten tulos on vajaa $25\\,\\%$."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Mitä kromatografiassa verrataan?",
+      "prompt": "Kaksi musteen täplää nousee paperilla eri korkeuksille. Selitä, mitä $R_\\mathrm{f}$-arvo kertoo ja miksi täplät päätyvät eri korkeuksille. Milloin kahta arvoa saa verrata?",
+      "model": "$R_\\mathrm{f}$ on aineen kulkema matka jaettuna liuottimen kulkemalla matkalla. Molemmat matkat mitataan lähtöviivasta. Aineet kulkevat eripituisen matkan, koska ne kulkevat liuottimen mukana eri tavoin ja tarttuvat paperiin eri tavoin. Kahta $R_\\mathrm{f}$-arvoa voi verrata, kun näytteet ovat olleet samassa kokeessa.",
+      "criteria": [
+        "Kerroin, että $R_\\mathrm{f}$ on aineen matka jaettuna liuottimen matkalla.",
+        "Kerroin, että aineet kulkevat liuottimen mukana eri tavoin.",
+        "Sanoin, että arvoja verrataan vain saman kokeen sisällä."
+      ]
+    }
+  ]
+}
