@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4a98a1966626f3d0
+CONTENT-HASH: dfc4ceaf4b44622a
 ## Blocking
 
 ## Polish
-- `inquiry.json` johtopäätöksen mallivastaus: "Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja" kannattaisi koskea kaikkia kolmea koetta, koska kysymys kysyy nyt luvuista yleisesti.
+- `inquiry.json:562` — kömpelö kriteeri: "mitä pienempi massa on samanmuotoisista ja samankokoisista kappaleista" — "Sanon, että kun kappaleet ovat samanmuotoisia ja samankokoisia ja niillä on sama nopeus, ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi kappaleen massa on, ja että höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.""
 
 ## Checked
-Full review asked because sim.js changed. `git diff 9f879606ef` (previous PASS) shows one line in `assets/sims/fy1/fy1-6/sim.js`: the caption of ball A is drawn in [179, 84, 0] instead of [232, 118, 28]; no lesson file changed. Contrast on white rises from 3.0 to 5.0, level with ball B (4.9). In the 390 px capture (fi) the A stays orange, matches the ball and legend, and is told apart by its letter, not by colour alone. No effect on the learning path, activities or disclosure. The rest carries over from the previous report.
+- Simulaatio (kuvat 390 ja 1280 px): säätimet ja lukemat mahtuvat ja ovat ymmärrettäviä; A ja B erottuvat myös kirjaimista.
+- Tauko pysähtyy nyt näytettyyn kymmenykseen; tämä tukee v : t = g -lukemaa eikä muuta kokeiden kulkua.
+- Kokeiden 1 ja 2 ohjeet, lukitut suureet ja mitattavat sopivat simulaatioon; ennusteet voivat kumoutua.
+- Pudotuskuvassa (ainoa muutos tekstitiedostossa: kuvan sijoitus) pallot, asteikko ja selitteet ovat luettavia.
+- Oppimispolku ja tehtäväsarjan ulkopuoliset tarkistustehtävät: ei uutta huomautettavaa.

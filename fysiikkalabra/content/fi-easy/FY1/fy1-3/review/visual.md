@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9d46706f8523b2d9
+CONTENT-HASH: db056ed73f5ee35c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json, feedback on the worn zero point — "simulaation 40 mittausta eivät poistaneet": a number with the partitive takes a singular verb — write "simulaation 40 mittausta ei poistanut".
+- [Minor] sim.js, sim-1280 — a small gap remains between the label T and the top of the dashed T line — start the line just under the label.
 
 ## Checked
-- batch delta review: sim-390, fig-1–5-390, fig-row-1280; the captured tables are empty, so the three-decimal column is judged from the diff and templates/inquiry.js.
+- Delta: simulation captures contact-1 (triage), sim-t100-390, sim-1280.
+- Long ticks now sit under the labels 1,6–3,2 (decimal point in en); readouts wrap without clipping.
+- The unsigned zero case appears in no opened capture; judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
