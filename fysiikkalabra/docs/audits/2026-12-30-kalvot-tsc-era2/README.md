@@ -2,8 +2,7 @@
 
 Sama tyyli ja rakenne kuin erässä 1: englanti + suomalainen sanastopalkki, T näyttää suomeksi, ”Vihko”-tyyli.
 Verkkosivuista muutettiin vain oppitunnin 9 esimerkkilämpötilat. Faktat, luvut ja tehtävät ovat oppitunnin omasta sisällöstä, eikä koulun
-pajan laitteita tai määriä nimetä. **Mitään ei julkaista ennen kuin olet katsonut kuvat ja termit;** PR pidetään
-luonnoksena.
+pajan laitteita tai määriä nimetä. Julkaisu: hyväksyntärivi B 1174.
 
 Kuvat: `<id>-kaikki.jpg` (kaikki vaiheet näkyvissä) ja `<id>-T.jpg` (suomeksi); uudet termit `termit.md`,
 suomennokset `suomennokset.md`.
