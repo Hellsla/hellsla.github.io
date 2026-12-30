@@ -68,6 +68,7 @@ I_e = [0.50, 1.00, 1.50, 2.00]; th = [20, 34, 46, 54]
 kt = sum(i * math.tan(math.radians(t)) for i, t in zip(I_e, th)) / sum(i * i for i in I_e)
 a["koe-maa-k"] = kt                                       # 0,688 1/A
 a["koe-maa-Bh"] = mu0 / (2 * math.pi * 0.020 * kt) * 1e6  # 14,5 µT -> about 15 µT
+for i, t in zip(I_e, th): a[f"koe-maa-Bh-{i}"] = mu0 * i / (2 * math.pi * 0.020 * math.tan(math.radians(t))) * 1e6   # 13,7 / 14,8 / 14,5 / 14,5 µT
 a["koe-maa-mm"] = 1 / 20 * 100                            # 1 mm of 2,0 cm: 5 %
 a["koe-maa-return"] = 2.0 / 50 * 100                      # return wire at 50 cm against the wire at 2,0 cm: 4 %
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
