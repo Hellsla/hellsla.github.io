@@ -1,0 +1,14 @@
+{"slides": {
+  "title": [["fusion"]],
+  "why": [["fusion"]],
+  "howto": [],
+  "themes": [],
+  "eras": [["declassification"], ["tokamak"], ["collaboration"]],
+  "p1": [],
+  "secret": [["declassification", "g1"], ["collaboration", "g2"]],
+  "world": [["collaboration"]],
+  "checks": [["independent-verification", "left3"], ["claim"]],
+  "slow": [["tokamak"]],
+  "myth": [["stellarator", "left2"]],
+  "plan": [["deuterium"], ["tritium"]]
+}}

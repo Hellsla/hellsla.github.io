@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["failure"], ["adapter"]],
+  "question": [],
+  "facts": [["oxygen"], ["fuel-cell"], ["lunar-module"]],
+  "story": [["claim"]],
+  "mistake": [["cause", "g1"], ["cause-chain", "g1"]],
+  "chain": [["voltage"], ["cause-chain"]],
+  "air": [["carbon-dioxide"], ["life-support"], ["oxygen"]],
+  "power": [["power"], ["energy"]],
+  "predict": [["technical-system"]],
+  "budget": [["energy-budget"], ["reserve"]],
+  "table": [["energy-budget"], ["power"]],
+  "adapter": [["adapter"], ["sketch"]],
+  "safety": [],
+  "analysis": [["failure-analysis"]],
+  "check": [["carbon-dioxide"], ["reserve"]],
+  "log": [["failure"]]
+}}

@@ -1,0 +1,368 @@
+{
+ "title": "Global Fusion Explorer",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Facilities** on a map",
+    "From secrecy to **collaboration**",
+    "Read the data critically"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A map of politics",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why does a map of fusion machines tell a story about politics as well as about physics?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "In 1955 a fusion physicist in Princeton could not tell a colleague in Moscow what she was working on. Today physicists from many countries build one machine together."
+  },
+  {
+   "type": "teoria",
+   "id": "read",
+   "title": "Reading the explorer",
+   "left": [
+    {
+     "p": "$63$ fusion **facilities**; each marker is a site. Filters: country, type, status and year.",
+     "f": false
+    },
+    {
+     "p": "It is a **selection**, and *country* means today's country.",
+     "f": "g1"
+    },
+    {
+     "p": "Unknown end years, company reports and planned dates need care.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/panel",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "The early map",
+   "left": [
+    {
+     "p": "**In how many countries does the explorer show machines that started before 1970?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "3 countries",
+       "right": true
+      },
+      {
+       "text": "7 countries"
+      },
+      {
+       "text": "12 countries"
+      }
+     ]
+    },
+    {
+     "p": "**A.** The USA, the UK and the Soviet Union, the three nuclear powers.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "The selection leaves out, for example, West Germany's first Wendelstein stellarators of 1960."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "secrecy",
+   "title": "Secrecy ends",
+   "left": [
+    {
+     "fig": "kalvo/secret",
+     "f": false
+    },
+    {
+     "p": "In the early 1950s each worked alone. In September 1958 in Geneva the three **declassified** their research.",
+     "f": false
+    },
+    {
+     "p": "All of them had met the same unstable, leaky plasmas.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "In the explorer the year filter for 1958 shows six machines in these three countries."
+  },
+  {
+   "type": "pohdi",
+   "id": "t3",
+   "title": "Checking a surprise",
+   "left": [
+    {
+     "fig": "kalvo/laser",
+     "f": false
+    },
+    {
+     "p": "1968: Soviet scientists reported about ten million degrees in T-3. **Why did the British laser measurement of 1969 matter?**",
+     "f": false
+    },
+    {
+     "p": "It was an **independent** check, so others believed it and started building tokamaks.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "A team from Culham took a laser to Moscow. In the explorer, France's TFR and West Germany's Pulsator both started in 1973."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sharing",
+   "title": "Sharing machines",
+   "left": [
+    {
+     "fig": "kalvo/share",
+     "f": false
+    },
+    {
+     "p": "**JET**: a European Joint Undertaking at Culham. ITER: seven members signed in 2006.",
+     "f": false
+    },
+    {
+     "p": "Machines cross borders: ASDEX became China's HL-2A; COMPASS moved to Prague; Japan and Europe built JT-60SA.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "The map today",
+   "left": [
+    {
+     "p": "**In how many countries, on how many continents, are facilities operating in 2026?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "4 countries, 2 continents"
+      },
+      {
+       "text": "12 countries, 3 continents",
+       "right": true
+      },
+      {
+       "text": "25 countries, 5 continents"
+      }
+     ]
+    },
+    {
+     "p": "**B.** From Canada to South Korea, many linked to ITER.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "The countries: USA, Canada, UK, France, Germany, Switzerland, Spain, Russia, China, Japan, South Korea and India. Private companies have added new sites since the 2010s."
+  },
+  {
+   "type": "tulkitse",
+   "id": "count",
+   "title": "Counting the network",
+   "left": [
+    {
+     "fig": "kalvo/years",
+     "f": false
+    },
+    {
+     "p": "**How did the number of countries change from 1958 to 2026?**",
+     "f": false
+    },
+    {
+     "p": "From $3$ to $12$: four times as many.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "In 1985 the list shows eight machines in six countries; JET in the UK was shared by European countries."
+  },
+  {
+   "type": "pohdi",
+   "id": "drivers",
+   "title": "What drove the change?",
+   "left": [
+    {
+     "fig": "kalvo/network",
+     "f": false
+    },
+    {
+     "p": "**Which three things turned rival secret programmes into a network?**",
+     "f": false
+    },
+    {
+     "p": "Declassification (1958), independent checks of surprising results, and machines too costly for one country.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Competition did not disappear: countries and companies still race for records. But they share data, people and parts."
+  },
+  {
+   "type": "sovella",
+   "id": "unknown",
+   "title": "What does ? mean?",
+   "left": [
+    {
+     "fig": "kalvo/panel",
+     "f": false
+    },
+    {
+     "p": "The list shows \"Model A, 1953–?\". **What does the question mark mean, and how does the year filter treat it?**",
+     "f": false
+    },
+    {
+     "p": "No source gives the end year, so it is counted only up to 1963. A guess, not a fact.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "company",
+   "title": "Company-reported",
+   "left": [
+    {
+     "fig": "kalvo/claim",
+     "f": false
+    },
+    {
+     "p": "**A private company reports a record. Why is it labelled company-reported, not simply a result?**",
+     "f": false
+    },
+    {
+     "p": "Only the company has checked it: until independent experts see the data, it is a **claim**.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "error",
+   "title": "Find the error",
+   "left": [
+    {
+     "p": "\"In 1965 only three countries in the world did fusion research: the list shows only American, British and Soviet machines.\"",
+     "f": false
+    },
+    {
+     "p": "**What is wrong with this conclusion?**",
+     "f": false
+    },
+    {
+     "p": "The explorer is a selection: IPP in Germany was founded in 1960, and its first stellarators ran from 1960.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "mission",
+   "title": "Explore the map",
+   "left": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    },
+    {
+     "p": "In pairs, set the year to **1958**, then **1985**, then **2026**. Count facilities and countries. Which is shared?",
+     "f": false
+    },
+    {
+     "p": "The list gives the same answer without the map. Record what you find.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Untick any year before moving the slider. The map background comes from OpenStreetMap and needs an internet connection; the list and panels work without it. Open ZETA and T-1 for 1958."
+  },
+  {
+   "type": "sovella",
+   "id": "best",
+   "title": "Which shows collaboration?",
+   "left": [
+    {
+     "fig": "kalvo/pick",
+     "f": false
+    },
+    {
+     "p": "**Which is the best example of countries building one machine together?**",
+     "f": false
+    },
+    {
+     "p": "JT-60SA at Naka, built and run by Japan and the EU. ITER, JET and HL-2A too.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "write",
+   "title": "From competition to collaboration",
+   "left": [
+    {
+     "p": "**Compare the map before 1970 with today. Give two pieces of evidence, one reason for the change and one limit of the data.**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Three countries then, twelve now; shared machines such as ITER; the explorer is only a selection.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

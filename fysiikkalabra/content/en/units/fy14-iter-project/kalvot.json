@@ -1,0 +1,381 @@
+{
+ "title": "ITER: why, where and who",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Why one **shared** machine",
+    "The site and seven **Members**",
+    "**Plans** and their dates"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "One machine, many rivals",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why would countries that often disagree build one fusion machine together?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "On a hill in southern France about 5,000 people work on it (2026). Some parts weigh hundreds of tonnes; the machine has not yet made its first plasma."
+  },
+  {
+   "type": "teoria",
+   "id": "tokamak",
+   "title": "ITER is a tokamak",
+   "left": [
+    {
+     "p": "A ring-shaped vacuum chamber; coils make a field round the ring that guides the charged particles.",
+     "f": false
+    },
+    {
+     "p": "A **central coil** drives a **plasma current**, like a transformer. Its field twists the lines into spirals.",
+     "f": "g1"
+    },
+    {
+     "p": "A **stellarator** gets the twist from its outside coils instead.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tokamak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Why share one machine?",
+   "left": [
+    {
+     "p": "The partners built one shared machine instead of several national ones. **What was the main reason?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Too costly and risky for one country.",
+       "right": true
+      },
+      {
+       "text": "Law forbids one country to build it."
+      },
+      {
+       "text": "Only one place suited it."
+      }
+     ]
+    },
+    {
+     "p": "**A.** More power out than in needs a huge machine with new technology.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/size",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Sharing also combines the knowledge of many laboratories, and it had a political value after the Cold War. Every Member receives all the scientific results and the intellectual property."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "story",
+   "title": "From Geneva to ITER",
+   "left": [
+    {
+     "fig": "kalvo/story",
+     "f": false
+    },
+    {
+     "p": "Gorbachev proposed it to Reagan at Geneva. The EC, Japan, the USSR and the USA designed it together.",
+     "f": false
+    },
+    {
+     "p": "*ITER* is also Latin for \"the way\".",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "members",
+   "title": "Seven Members",
+   "left": [
+    {
+     "p": "China, EU, India, Japan, Korea, Russia, USA. The EU, as host, pays $45.6\\,\\%$; each other $9.1\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "Mostly **in kind**: about nine-tenths is finished parts, not money.",
+     "f": "g1"
+    },
+    {
+     "p": "The **ITER Organization** assembles the machine and will run it.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/share",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Each Member has a Domestic Agency that signs contracts with its own industry; Europe's is Fusion for Energy. The Director-General since October 2022 is Pietro Barabaschi; the ITER Council takes the major decisions."
+  },
+  {
+   "type": "pohdi",
+   "id": "france",
+   "title": "Who pays?",
+   "left": [
+    {
+     "p": "\"ITER is a French project, so France pays for it.\" **What is wrong?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/aerial",
+     "f": false,
+     "credit": "Photo: Oak Ridge National Laboratory, CC BY 2.0, via Wikimedia Commons (2017)"
+    },
+    {
+     "p": "It belongs to seven Members. The EU pays the largest share, mostly as parts from its own factories.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "site",
+   "title": "Choosing the site",
+   "left": [
+    {
+     "fig": "kalvo/offers",
+     "f": false
+    },
+    {
+     "p": "In December 2003 the ministers were split: Cadarache or Rokkasho.",
+     "f": false
+    },
+    {
+     "p": "Moscow, **28 June 2005**: Cadarache. Japan got compensation: the Broader Approach projects, such as JT-60SA.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "The EU chose Cadarache as its one candidate in November 2003; the Canadian offer was withdrawn in December 2003. The first Director-General, Kaname Ikeda, was Japanese. The site met the geological, hydrological and seismic requirements."
+  },
+  {
+   "type": "pohdi",
+   "id": "host",
+   "title": "What does the host gain?",
+   "left": [
+    {
+     "p": "**What do France and the EU gain and pay as host? What do the others gain?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pit",
+     "f": false,
+     "credit": "Photo: Oak Ridge National Laboratory, CC BY 2.0, via Wikimedia Commons (2018)"
+    },
+    {
+     "p": "Jobs and contracts, but the EU pays most and France built roads and a school. The others pay less and get all results.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "France prepared the 180-hectare site with its 42-hectare platform, opened an international school in Manosque and adapted 104 km of roads for the heaviest parts."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "The new plan",
+   "left": [
+    {
+     "p": "In 2016 ITER planned its first plasma for 2025. In 2024 it made a new plan. **When do the first experiments start in it?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "2027"
+      },
+      {
+       "text": "2030"
+      },
+      {
+       "text": "2034",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Research operation in 2034, D–T in 2039. These are plans, not results.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "The 2024 baseline skips the early test plasma and starts with a more complete machine."
+  },
+  {
+   "type": "tulkitse",
+   "id": "schedule",
+   "title": "Two baselines",
+   "left": [
+    {
+     "fig": "kalvo/schedule",
+     "f": false
+    },
+    {
+     "p": "**How many years later is D–T operation in the 2024 plan?**",
+     "f": false
+    },
+    {
+     "p": "$2039 - 2035 = 4$ years.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "delay",
+   "title": "Why the delay?",
+   "left": [
+    {
+     "p": "The pandemic slowed factories; first-of-a-kind parts were hard; schedules were optimistic.",
+     "f": false
+    },
+    {
+     "p": "In 2022 vessel sectors had the wrong shape at the welding edges and cooling pipes had cracks.",
+     "f": "g1"
+    },
+    {
+     "p": "The repairs and changes: about five billion euros more.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coil",
+     "f": false,
+     "credit": "Photo: Johannes Reimer, CC BY 4.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Sharing also brings organisational challenges: thousands of interfaces between parts from different countries, and decisions by seven Members with their own budgets. The United States left in 1998 and returned in 2003."
+  },
+  {
+   "type": "teoria",
+   "id": "progress",
+   "title": "Assembly in 2026",
+   "left": [
+    {
+     "p": "July 2026: the sixth of nine **vacuum vessel** modules went into the pit, about six months ahead of the new schedule.",
+     "f": false
+    },
+    {
+     "p": "November 2026: the seventh followed.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/solenoid",
+     "f": false,
+     "credit": "Photo: Oak Ridge National Laboratory, CC BY 2.0, via Wikimedia Commons (2016): central solenoid module"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "date",
+   "title": "Reading a date",
+   "left": [
+    {
+     "fig": "kalvo/news18",
+     "f": false
+    },
+    {
+     "p": "**Was the newspaper wrong?**",
+     "f": false
+    },
+    {
+     "p": "No: it reported the plan of its time. That plan was replaced in 2024, so always give the date of the plan.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "errors",
+   "title": "Find the errors",
+   "left": [
+    {
+     "fig": "kalvo/news26",
+     "f": false
+    },
+    {
+     "p": "**What needs to be corrected?**",
+     "f": false
+    },
+    {
+     "p": "Seven Members build it; $500\\,\\text{MW}$ is fusion power, not electricity; 2025 was the 2016 plan.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "back",
+   "title": "Can it succeed?",
+   "left": [
+    {
+     "p": "**Give one reason ITER can succeed, one why it may not, and your conclusion. Which facts are plans?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "For: assembly moves faster. Against: many delays. The dates 2034 and 2039 are plans.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

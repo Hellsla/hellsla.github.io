@@ -1,0 +1,349 @@
+{
+ "title": "Data Lab",
+ "page": "../transatlantic-lesson-9.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 9",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Table** and **graph**",
+    "**Mean**, **range**, **uncertainty**",
+    "Claim only what the **evidence** shows"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "What does our evidence actually tell us?",
+   "left": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    },
+    {
+     "p": "Data is not the answer by itself. What does it show, how sure are you, and what does it not show?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "table",
+   "title": "Table first",
+   "left": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    },
+    {
+     "p": "One row for each try, one column for each quantity, the unit in the heading. Keep every reading, even a strange one.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "A graph that can be read alone",
+   "left": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    },
+    {
+     "p": "The changed quantity goes on the horizontal axis, the measured one on the vertical axis. What must each axis have?",
+     "f": false
+    },
+    {
+     "p": "A quantity and a unit, and an even scale. Mark every reading with a dot.",
+     "f": "g1"
+    }
+   ],
+   "layout": "graph"
+  },
+  {
+   "type": "vertaa",
+   "id": "groups",
+   "title": "Two cups, two conditions",
+   "left": [
+    {
+     "fig": "kalvo/groups",
+     "f": false
+    },
+    {
+     "p": "The drop in temperature after $10\\,\\text{min}$, five tries each. Why are the dots not joined by a line?",
+     "f": false
+    },
+    {
+     "p": "There is nothing between “foil” and “wool”. Show the mean and the range.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "uncertainty",
+   "title": "Mean, range and uncertainty",
+   "left": [
+    {
+     "p": "Half the range is a simple **uncertainty**.",
+     "f": false
+    },
+    {
+     "p": "$$\\Delta x\\approx\\frac{x_\\text{max}-x_\\text{min}}{2}$$",
+     "f": false
+    },
+    {
+     "p": "$$x=x_\\text{mean}\\pm\\Delta x$$",
+     "f": false
+    },
+    {
+     "p": "A simple rule of this course, for about five readings.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "foil",
+   "title": "The foil cup",
+   "left": [
+    {
+     "p": "Readings $9.5$, $10.0$, $9.0$, $10.5$, $9.5\\,\\text{K}$. Give the result.",
+     "f": false
+    },
+    {
+     "p": "$$x_\\text{mean}=\\frac{48.5\\,\\text{K}}{5}=9.7\\,\\text{K}$$",
+     "f": "g1"
+    },
+    {
+     "p": "$$\\Delta x\\approx\\frac{1.5\\,\\text{K}}{2}=0.75\\,\\text{K}$$",
+     "f": "g1"
+    },
+    {
+     "p": "Result: $9.7\\pm0.8\\,\\text{K}$. Uncertainty to one significant figure.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "differ",
+   "title": "Do the two results differ?",
+   "left": [
+    {
+     "fig": "kalvo/intervals",
+     "f": false
+    },
+    {
+     "p": "Foil $9.7\\pm0.8\\,\\text{K}$, wool $7.2\\pm0.8\\,\\text{K}$. Do the intervals overlap?",
+     "f": false
+    },
+    {
+     "p": "No: $8.9$–$10.5$ and $6.4$–$8.0\\,\\text{K}$. The data **suggests** a real difference. It is not a proof.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "errors",
+   "title": "Sources of error",
+   "left": [
+    {
+     "fig": "kalvo/errors",
+     "f": false
+    },
+    {
+     "p": "**Random error** spreads the readings: repeat. **Systematic error** moves them all the same way: check the tool.",
+     "f": false
+    },
+    {
+     "p": "A mistake is a slip: check as you write. Do not delete an outlier: find its cause.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "thermometer",
+   "title": "A thermometer that reads too high",
+   "left": [
+    {
+     "fig": "kalvo/offset",
+     "f": false
+    },
+    {
+     "p": "It reads $1.5\\,\\text{K}$ too high at the start and at the end. Is the drop in temperature wrong?",
+     "f": false
+    },
+    {
+     "p": "No: the same error acts on both readings and cancels in the drop. A draught on one cup would not.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict before you calculate",
+   "left": [
+    {
+     "fig": "kalvo/expect",
+     "f": false
+    },
+    {
+     "p": "“I expect that the ranges of our results will [overlap / not overlap], so we [can / cannot] tell whether …”",
+     "f": false
+    },
+    {
+     "p": "Check your sentence when the graph is done.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "claim",
+   "title": "Suggests, not proves",
+   "left": [
+    {
+     "fig": "kalvo/claim",
+     "f": false
+    },
+    {
+     "p": "“Our results suggest that …” “The evidence supports … because …”",
+     "f": false
+    },
+    {
+     "p": "“What we cannot conclude: … , because …”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paragraph",
+   "title": "Your results paragraph",
+   "left": [
+    {
+     "list": [
+      "The question: what did you test and why?",
+      "The data: mean, range or uncertainty, unit, figure.",
+      "The claim: what the evidence suggests.",
+      "One source of error and which way it pushes the result.",
+      "What we cannot conclude, why, and what to test next."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paragraph",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "alone",
+   "title": "A graph that says it alone",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Another team sees only your graph. They write: “Our results suggest that …”",
+     "f": false
+    },
+    {
+     "p": "If their sentence differs from yours, what is missing from the graph?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "Readings $3.1$, $3.3$, $3.2$, $3.2\\,\\text{s}$: the result?",
+      "$12.1\\pm0.5\\,\\text{s}$ and $12.4\\pm0.5\\,\\text{s}$: do they differ?",
+      "“Proves” or “suggests”?"
+     ],
+     "f": false
+    },
+    {
+     "p": "$3.2\\pm0.1\\,\\text{s}$. No, they overlap. “Suggests”: a few tries cannot prove.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "list": [
+      "What does your data show? Mean $\\pm$ uncertainty with units, then “What we cannot conclude”.",
+      "Your biggest source of error, and which way it pushes the result.",
+      "What will you test next, and what do you ask your partners?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

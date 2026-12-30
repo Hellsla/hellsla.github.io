@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["technical-system"], ["fault"]],
+  "question": [["sensor"], ["program", "g1"], ["output-part", "g1"]],
+  "builds": [],
+  "predict": [["input-part"], ["technical-system"], ["output-part"]],
+  "safety": [["supply-source"], ["resistor"]],
+  "divider": [["voltage"], ["sensor"], ["resistor"], ["board"]],
+  "formula": [["voltage-divider"]],
+  "number": [["voltage"], ["board", "g1"]],
+  "example": [["voltage"], ["sensor"]],
+  "wiring": [["sensor"], ["resistor"]],
+  "threshold": [["threshold"], ["reading"]],
+  "fault": [["test-log"]],
+  "stuck": [["reading"], ["fault"], ["resistor", "g1"]],
+  "pass": [["fault"]],
+  "check": [["input-part"], ["process-part"], ["output-part"], ["voltage"]],
+  "log": [["technical-system"], ["fault"]]
+}}
