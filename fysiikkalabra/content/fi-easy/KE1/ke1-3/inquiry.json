@@ -23,7 +23,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa yläkoulusta: ydin",
-      "prompt": "Ilotulitteen aineet koostuvat atomeista eli niissä on atomeja. Mitä atomin ytimessä (keskiosassa) on?",
+      "prompt": "Ilotulitteen aineet koostuvat atomeista eli pienistä rakenneosista. Mitä atomin ytimessä (keskiosassa) on?",
       "choices": [
         {
           "text": "Protoneja ja neutroneja.",
@@ -73,7 +73,7 @@
       "type": "sim",
       "text": "Rakenna atomi protoneista, neutroneista ja elektroneista. Katso, miten atomin merkintä muuttuu.",
       "howto": "Säädä protonien, neutronien ja elektronien lukumäärää liukusäätimillä. Lukemista näet alkuaineen merkin, järjestysluvun, massaluvun, varauksen ja kuorten elektronit.",
-      "model": "Kuva ei ole mittakaavassa. Kuoret ovat energiatasoja eivätkä elektronien ratoja. Kaikki rakennettavat ytimet eivät ole luonnossa pysyviä (ne hajoavat). Säätimillä voi koota myös ioneja, joita ei ole olemassa, esimerkiksi vedyn, jolla on $20$ elektronia. Malli kattaa järjestysluvut $1$–$20$ ja näyttää elektronit, jotka mahtuvat kuorille $2 + 8 + 8 + 2$.",
+      "model": "Kuva ei ole mittakaavassa. Kuoret ovat energiatasoja eivätkä elektronien ratoja. Osa rakennettavista ytimistä ei ole luonnossa pysyviä (ne hajoavat). Säätimillä voi koota myös ioneja, joita ei ole olemassa, esimerkiksi vedyn, jolla on $20$ elektronia. Malli kattaa järjestysluvut $1$–$20$ ja näyttää elektronit, jotka mahtuvat kuorille $2 + 8 + 8 + 2$.",
       "calc": "Massaluku on $A = Z + N$ ja varaus alkeisvarauksina $q = Z - N_\\mathrm{e}$. Elektronit täyttävät kuoret järjestyksessä K, L, M, N."
     },
     {
@@ -225,7 +225,7 @@
       "type": "explain",
       "core": true,
       "title": "Koe 3: liekkikoe",
-      "prompt": "Minkä värin eri metallisuolat antavat liekille? Voiko aineen tunnistaa väristä? Liekkikoe tehdään vain opettajan näytöksenä, tai se katsotaan videolta. Seuraa näytöstä. Älä käsittele aineita itse.\n\n1. Kirjaa jokaisen suolan nimi ja liekin väri.\n2. Kirjaa tuntemattoman näytteen väri. Kirjaa myös, mikä suola näyte voisi olla.\n3. Kirjoita lopuksi, millä perusteella tunnistit tuntemattoman näytteen.\n\nSilmällä näkee vain liekin värin, eikä värin arviointi silmällä ole tarkka mittaus. Jos et nähnyt näytöstä, tee vain kohta 1: katso värit teorian liekkikoekuvasta.\n\n*Turvallisuus (opettajan näytös):* opettajalla ja katsojilla on suojalasit. Hiukset ovat kiinni. Näytös tehdään vetokaapissa tai hyvin ilmastoidussa tilassa. Katsojat ovat riittävän kaukana, ja sammutusväline on lähellä. Liekkiin ei kaadeta eikä suihkuteta alkoholia eikä muuta palavaa nestettä. Metanolia ei käytetä. Aineiden vaaratiedot ja pitoisuudet katsotaan käyttöturvallisuustiedotteista. Toimintaohjeet vahingon varalle tarkistetaan käyttöturvallisuustiedotteista ja koulun ohjeista. Kupari- ja litiumsuolat hävitetään koulun jäteohjeen mukaan. Liekkikoetta ei tehdä kotona.",
+      "prompt": "Minkä värin eri metallisuolat antavat liekille? Voiko aineen tunnistaa väristä? Liekkikoe tehdään vain opettajan näytöksenä, tai se katsotaan videolta. Seuraa näytöstä. Älä käsittele aineita itse.\n\n1. Kirjaa jokaisen suolan nimi ja liekin väri.\n2. Kirjaa tuntemattoman näytteen väri. Kirjaa myös, mikä suola näyte voisi olla.\n3. Kirjoita lopuksi, millä perusteella tunnistit tuntemattoman näytteen.\n\nSilmällä näkee vain liekin värin, eikä värin arviointi ole tarkka mittaus. Jos et nähnyt näytöstä, tee vain kohta 1: katso värit teorian liekkikoekuvasta.\n\n*Turvallisuus (opettajan näytös):* opettajalla ja katsojilla on suojalasit. Hiukset ovat kiinni. Näytös tehdään vetokaapissa tai hyvin ilmastoidussa tilassa. Katsojat ovat riittävän kaukana, ja sammutusväline on lähellä. Liekkiin ei kaadeta eikä suihkuteta alkoholia eikä muuta palavaa nestettä. Metanolia ei käytetä. Aineiden vaaratiedot ja pitoisuudet katsotaan käyttöturvallisuustiedotteista. Toimintaohjeet vahingon varalle tarkistetaan käyttöturvallisuustiedotteista ja koulun ohjeista. Kupari- ja litiumsuolat hävitetään koulun jäteohjeen mukaan. Liekkikoetta ei tehdä kotona.",
       "model": "Liekkikokeessa litiumsuola värjää liekin yleensä karmiininpunaiseksi, natriumsuola keltaiseksi, kaliumsuola vaaleanvioletiksi, kalsiumsuola oranssinpunaiseksi ja kuparisuola vihreäksi tai sinivihreäksi. Tuntematon näyte tunnistetaan näin: sen väriä verrataan tunnettujen suolojen väreihin. Natrium voi haitata. Jo pieni määrä natriumia epäpuhtautena (ylimääräisenä aineena) peittää muut värit keltaisella. Kaliumin väri näkyy paremmin kobolttilasin läpi, koska lasi suodattaa eli poistaa keltaisen valon.",
       "criteria": [
         "Kirjasin jokaisen suolan ja sen liekin värin.",
