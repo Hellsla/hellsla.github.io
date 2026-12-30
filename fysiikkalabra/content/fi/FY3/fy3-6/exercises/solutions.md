@@ -149,7 +149,7 @@ $$
 **Annettu:** $m = 0{,}50\,\text{kg}$, $P = 100\,\text{W}$; suoran päät $(0\,\text{s};\ 20{,}0\,{}^\circ\text{C})$ ja $(300\,\text{s};\ 34{,}2\,{}^\circ\text{C})$; kaikki vastuksen energia siirtyy nesteeseen
 **Kysytty:** nesteen ominaislämpökapasiteetti $c$ yksikössä $\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Periaate:** Vakioteholla nesteeseen siirtyvä lämpömäärä on $Q = P t$. Kun olomuoto ei muutu, $Q = c m \Delta T$, joten $P t = c m \Delta T$.
-**Kuvaajan lukeminen:** Pisteet ovat lähellä suoraa: suoralta luettu lämpötila on hetkellä $120\,\text{s}$ $25{,}7\,{}^\circ\text{C}$ ja hetkellä $240\,\text{s}$ $31{,}4\,{}^\circ\text{C}$, ja taulukon arvot ovat $25{,}6\,{}^\circ\text{C}$ ja $31{,}3\,{}^\circ\text{C}$. Suoran päät antavat lämpötilan muutoksen $\Delta T = 34{,}2\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 14{,}2\,\text{K}$ ajassa $\Delta t = 300\,\text{s}$, joten kulmakerroin on $\dfrac{\Delta T}{\Delta t} = \dfrac{14{,}2\,\text{K}}{300\,\text{s}} = 0{,}04733\,\tfrac{\text{K}}{\text{s}}$.
+**Kuvaajan lukeminen:** Pisteet ovat lähellä suoraa: suoralta luettu lämpötila on $25{,}7\,{}^\circ\text{C}$ hetkellä $120\,\text{s}$ ja $31{,}4\,{}^\circ\text{C}$ hetkellä $240\,\text{s}$, ja taulukon arvot ovat $25{,}6\,{}^\circ\text{C}$ ja $31{,}3\,{}^\circ\text{C}$. Suoran päät antavat lämpötilan muutoksen $\Delta T = 34{,}2\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 14{,}2\,\text{K}$ ajassa $\Delta t = 300\,\text{s}$, joten kulmakerroin on $\dfrac{\Delta T}{\Delta t} = \dfrac{14{,}2\,\text{K}}{300\,\text{s}} = 0{,}04733\,\tfrac{\text{K}}{\text{s}}$.
 **Kaava:** $$\begin{aligned} E &= P \Delta t \\
 Q &= c m \Delta T \\
 Q &= E \\
