@@ -285,5 +285,12 @@
   "expected": 1,
   "tol": 0,
   "note": "n = 40, no systematic error (mean on T): the green T dashes are drawn over the black mean line, both stay visible"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], S=(i,v)=>{R[i].value=v; R[i].dispatchEvent(new Event('input',{bubbles:true}));}; S(1,0.15); S(2,0); S(0,40);",
+  "expr": "(() => { const t=simText(document.querySelector('#sim-root .readout')); return t.includes('\\\\bar{t} - T = 0{,}000') ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "n = 40, mean − T = −0,0005 s: the shown zero has no sign (never −0,000 s)"
  }
 ]

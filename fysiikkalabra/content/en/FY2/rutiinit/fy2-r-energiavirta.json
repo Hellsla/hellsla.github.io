@@ -4,9 +4,9 @@
  "variantit": {
   "hyoty": {
    "tilanne": {
-    "leluauto": "The small electric motor of a toy car takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
-    "tuuletin": "The electric motor of a small desk fan takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
-    "pumppu": "The electric motor of a small aquarium pump takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy."
+    "leluauto": "The small electric motor of a toy car takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy.",
+    "tuuletin": "The electric motor of a small desk fan takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy.",
+    "pumppu": "The electric motor of a small aquarium pump takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy."
    },
    "kysymys": "How much useful energy does the motor give? Give the answer in joules.",
    "kuva_alt": "Energy-flow diagram on squared paper. The arrow E o entering the motor from the left is 8 squares thick. The green arrow E a leaving to the right is 2 squares thick and the orange arrow E h bending down is 6 squares thick.",
@@ -22,9 +22,9 @@
   },
   "havio": {
    "tilanne": {
-    "leluauto": "The small electric motor of a toy car takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
-    "tuuletin": "The electric motor of a small desk fan takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
-    "pumppu": "The electric motor of a small aquarium pump takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy."
+    "leluauto": "The small electric motor of a toy car takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy.",
+    "tuuletin": "The electric motor of a small desk fan takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy.",
+    "pumppu": "The electric motor of a small aquarium pump takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy."
    },
    "kysymys": "How much energy goes into losses? Give the answer in joules.",
    "kuva_alt": "Energy-flow diagram on squared paper. The arrow E o entering the motor from the left is 8 squares thick. The green arrow E a leaving to the right is 2 squares thick and the orange arrow E h bending down is 6 squares thick.",
@@ -40,9 +40,9 @@
   },
   "otto": {
    "tilanne": {
-    "leluauto": "The small electric motor of a toy car gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
-    "tuuletin": "The electric motor of a small desk fan gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
-    "pumppu": "The electric motor of a small aquarium pump gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy."
+    "leluauto": "The small electric motor of a toy car gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy.",
+    "tuuletin": "The electric motor of a small desk fan gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy.",
+    "pumppu": "The electric motor of a small aquarium pump gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the energy $E_\\text{o}$ taken in by the motor, the useful energy $E_\\text{a}$ and the losses $E_\\text{h}$: the thickness of an arrow is directly proportional to the energy."
    },
    "kysymys": "How much electrical energy does the motor take in? Give the answer in joules.",
    "kuva_alt": "Energy-flow diagram on squared paper. The arrow E o entering the motor from the left is 8 squares thick. The green arrow E a leaving to the right is 2 squares thick and the orange arrow E h bending down is 6 squares thick.",

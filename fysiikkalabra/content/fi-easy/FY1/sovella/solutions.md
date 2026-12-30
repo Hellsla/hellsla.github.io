@@ -72,7 +72,7 @@ Pisteitä ei yhdistetä murtoviivaksi, koska jokaisessa mittauksessa on pieni vi
 **Annettu:** a-kohdan kuvaaja ja lattialla otetut pisteet $t = 0{,}4\text{–}2{,}0\,\text{s}$
 **Kysytty:** pallon nopeus $v$ lattialla
 **Periaate:** Lattialla pisteet ovat suoralla, joten pallo liikkuu tasaisesti. Sen paikka on $s = s_0 + vt$. Nopeus on sovitetun suoran kulmakerroin. Rampin pisteet jätetään pois, koska niissä nopeus vasta kasvaa.
-**Kuvaajan lukeminen:** Lue suoralta kaksi pistettä, jotka ovat kaukana toisistaan: $(0{,}6\,\text{s};\ 0{,}32\,\text{m})$ ja $(2{,}0\,\text{s};\ 1{,}44\,\text{m})$. Ne ovat suoran pisteitä, eivät mittauspisteitä.
+**Kuvaajan lukeminen:** Lue suoralta kaksi pistettä, jotka ovat kaukana toisistaan: $(0{,}6\,\text{s};\ 0{,}32\,\text{m})$ ja $(2{,}0\,\text{s};\ 1{,}44\,\text{m})$. Ota arvot suoralta, älä taulukosta. Tee näin, vaikka mittauspisteet ovat tässä melkein samoissa kohdissa kuin suoralta luetut pisteet.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Paikat on jo luettu metreinä: $320\,\text{mm} = 0{,}32\,\text{m}$ ja $1440\,\text{mm} = 1{,}44\,\text{m}$.
 **Sijoitus:** $v = \dfrac{1{,}44\,\text{m} - 0{,}32\,\text{m}}{2{,}0\,\text{s} - 0{,}6\,\text{s}} = \dfrac{1{,}12\,\text{m}}{1{,}4\,\text{s}} = 0{,}80\,\text{m/s}$
@@ -106,7 +106,7 @@ Sovitetun suoran vakiotermi on noin $s_0 = -0{,}16\,\text{m}$. Se ei ole pallon 
 ### Yleisiä virheitä
 - Pisteet yhdistetään murtoviivaksi. Tai yksi suora sovitetaan kaikkiin pisteisiin, myös rampin pisteisiin. Silloin kulmakerroin on liian pieni.
 - Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä. Silloin yksittäisen pisteen virhe vaikuttaa tulokseen paljon.
-- Nopeus ilmoitetaan sovelluksen kaikilla numeroilla, esimerkiksi $0{,}7993\,\text{m/s}$.
+- Nopeus ilmoitetaan sovelluksen kaikilla numeroilla, esimerkiksi $0{,}7998\,\text{m/s}$.
 - Suoran vakiotermi tulkitaan pallon alkupaikaksi, vaikka pallo lähti origosta.
 
 ## fy1-s2
