@@ -92,16 +92,20 @@ def suodatus():
     grains(f, 266, 306, 178, 212, 2)
     f.line(285, 250, 285, 300, COLD, 4, cap="round")
     f.circle(285, 318, 5, WATER)
-    f.path("M62,44 L68,116 Q70,124 78,124 L140,124 Q148,124 148,116 L156,52", GLASS, INK, 3)
-    f.path("M72,82 L149,82 L144,118 Q142,120 138,120 L80,120 Q74,120 74,116 Z", SAND_LIGHT)
-    grains(f, 78, 142, 92, 118, 3)
-    f.path("M62,44 L68,116 Q70,124 78,124 L140,124 Q148,124 148,116 L156,52", stroke=INK, w=3)
-    f.path("M154,58 Q200,70 252,148", stroke=GRAIN, w=7, extra='stroke-linecap="round"')
+    # a beaker tilted over the funnel: the stream leaves its lip, the liquid surface is level
+    lx, ly = 250, 105
+    pour = "M205,27 L140,65 Q133,69 137,76 L172,137 Q176,144 183,141 L250,105"
+    f.path(pour + " Z", GLASS)
+    f.path("M248,106 L182,140 Q177,141 174,136 L157,106 Z", SAND_LIGHT)
+    for x, y in ((178, 132), (190, 128), (172, 121), (184, 117), (201, 122), (169, 112)):
+        f.circle(x, y, 5, SAND, GRAIN, 1.5)
+    f.path(pour, stroke=INK, w=3)
+    f.path(f"M{lx},{ly} Q{lx + 30},{ly + 6} 280,172", stroke=GRAIN, w=7, extra='stroke-linecap="round"')
     label_line(f, 415, 85, 340, 133); f.tex(420, 80, r"\text{suppilo}", "start", w=120)
     label_line(f, 388, 140, 315, 158); f.tex(392, 135, r"\text{suodatinpaperi}", "start", w=205)
     label_line(f, 415, 205, 296, 200); f.tex(420, 205, r"\text{sakka}", "start", w=100)
     label_line(f, 415, 385, 345, 385); f.tex(420, 385, r"\text{suodos}", "start", w=100)
-    f.tex(105, 24, r"\text{seos}", "middle", w=100)
+    f.tex(105, 34, r"\text{seos}", "middle", w=100)
     return f.svg()
 
 
@@ -119,12 +123,15 @@ def dekantointi_draw(f, x0, y0):
     lip = rot(x0 + 140, y0)
     # liquid: the part of the tilted beaker below the lip level
     lvl = lip[1]
-    lo = [rot(x0 + 3, y0 + 128), rot(x0 + 12, y0 + 137), rot(x0 + 128, y0 + 137), rot(x0 + 137, y0 + 128)]
-    f.path(f"M{lip[0]:.0f},{lvl:.0f} L{lo[3][0]:.0f},{lo[3][1]:.0f} L{lo[2][0]:.0f},{lo[2][1]:.0f} L{lo[1][0]:.0f},{lo[1][1]:.0f} "
-           f"L{lo[0][0]:.0f},{lo[0][1]:.0f} Z", WATER_LIGHT)
-    for i in range(34):
-        u, v = H.rnd(i, 4), H.rnd(i + 60, 4)
-        px, py = rot(x0 + 8 + 56 * u, y0 + 133 - 26 * v)
+    lo = [rot(x0 + 12, y0 + 137), rot(x0 + 128, y0 + 137), rot(x0 + 137, y0 + 128)]
+    t = (lvl - lo[0][1]) / (lo[1][1] - lo[0][1])
+    left = lo[0][0] + t * (lo[1][0] - lo[0][0])
+    f.path(f"M{lip[0]:.0f},{lvl:.0f} L{lo[2][0]:.0f},{lo[2][1]:.0f} L{lo[1][0]:.0f},{lo[1][1]:.0f} L{left:.0f},{lvl:.0f} Z", WATER_LIGHT)
+    # sediment in the lowest corner: (a, b) = distance from that corner along the bottom and the wall
+    cos, sin = math.cos(math.radians(52)), math.sin(math.radians(52))
+    spots = [(a_, b_) for b_ in (8, 17, 26, 35, 44) for a_ in (8, 17, 26, 35) if a_ * sin + b_ * cos <= 44]
+    for i, (a_, b_) in enumerate(spots):
+        px, py = rot(x0 + 140 - a_ + 3 * (H.rnd(i, 4) - 0.5), y0 + 140 - b_ + 3 * (H.rnd(i + 60, 4) - 0.5))
         f.circle(px, py, 5, SAND, GRAIN, 1.5)
     f.add(f'<g transform="rotate(52 {ax} {ay})">')
     d = f"M{x0},{y0} L{x0},{y0 + 128} Q{x0},{y0 + 140} {x0 + 12},{y0 + 140} L{x0 + 128},{y0 + 140} Q{x0 + 140},{y0 + 140} {x0 + 140},{y0 + 128} L{x0 + 140},{y0}"
@@ -158,15 +165,15 @@ def magneetti():
     beaker(f, 100, 190, 330, 100, None)
     grains(f, 110, 420, 248, 288, 6, 13, r=6)
     filings(f, 120, 410, 242, 262, 22, 7)
-    f.path("M220,40 H280 V112 A30,30 0 0 0 340,112 V40 H400 V112 A90,90 0 0 1 220,112 Z", HOT, INK, 3)
-    f.rect(220, 40, 60, 32, ALUMINIUM, INK, 3)
-    f.rect(340, 40, 60, 32, ALUMINIUM, INK, 3)
+    f.path("M220,165 V110 A90,90 0 0 1 400,110 V165 H340 V110 A30,30 0 0 0 280,110 V165 Z", HOT, INK, 3)
+    f.rect(220, 133, 60, 32, ALUMINIUM, INK, 3)
+    f.rect(340, 133, 60, 32, ALUMINIUM, INK, 3)
     for cx in (250, 370):
-        filings(f, cx - 30, cx + 30, 22, 40, 16, int(cx))
+        filings(f, cx - 28, cx + 28, 168, 184, 16, int(cx))
     for x in (250, 370):
-        f.arrow(x, 224, x, 172, INK, 3, 14)
+        f.arrow(x, 240, x, 194, INK, 3, 14)
     label_line(f, 468, 100, 402, 100); f.tex(475, 100, r"\text{magneetti}", "start", w=120)
-    label_line(f, 440, 28, 392, 30); f.tex(445, 28, r"\text{rautajauhe}", "start", w=150)
+    label_line(f, 440, 178, 400, 176); f.tex(445, 178, r"\text{rautajauhe}", "start", w=150)
     f.tex(515, 275, r"\text{hiekka}", "middle", w=110)
     label_line(f, 478, 275, 415, 275)
     return f.svg()
@@ -201,12 +208,12 @@ def uutto():
     f.rect(246, 100, 26, 18, WHITE, INK, 2)
     for x, y in ((118, 270), (196, 232), (110, 222), (200, 286), (160, 284)):
         f.circle(x, y, 6, GRAIN)
-    f.tex(155, 354, r"\text{uutto: teevesi}", "middle", w=220)
+    f.tex(145, 354, r"\text{uutto: teen haudutus}", "middle", w=270)
     f.line(300, 30, 300, 360, RULE, 2, "6 6")
-    funnel_sep(f, 415, 40)
-    label_line(f, 494, 130, 462, 140); f.tex(500, 128, r"\text{ylempi}", "start", w=95)
-    label_line(f, 494, 200, 446, 196); f.tex(500, 202, r"\text{alempi}", "start", w=95)
-    f.tex(415, 354, r"\text{erotussuppilo}", "middle", w=220)
+    funnel_sep(f, 375, 40)
+    label_line(f, 452, 130, 422, 140); f.tex(456, 128, r"\text{ylempi neste}", "start", w=144)
+    label_line(f, 452, 200, 406, 196); f.tex(456, 202, r"\text{alempi neste}", "start", w=144)
+    f.tex(405, 354, r"\text{erotussuppilo}", "middle", w=190)
     return f.svg()
 
 
@@ -273,8 +280,7 @@ def apparatus(f, thermometer_low=False, labels=True):
     beaker(f, 415, 305, 90, 90, 30)
     # heater
     f.rect(54, 332, 152, 42, METAL_EDGE, INK, 3, 10)
-    for x in (80, 115, 150, 185):
-        f.path(f"M{x - 8},330 q6,-10 0,-18", stroke=HEAT, w=4, extra='stroke-linecap="round"')
+    f.rect(70, 332, 120, 10, HEAT, INK, 2)
     if labels:
         f.tex(12, 405, r"\text{lämmitin}", "start", w=120)
         label_line(f, 148, 80, 134, 85); f.tex(152, 62, r"\text{lämpömittari}", "start", w=170)

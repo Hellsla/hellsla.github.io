@@ -28,6 +28,13 @@ new p5((p) => {
   p.setup = () => {
     p.createCanvas(600, 400).parent('sim-root');
     const controls = p.createDiv('').parent('sim-root').class('controls');
+    const mark = (css) => '<span aria-hidden="true" style="display:inline-block;margin-right:6px;box-sizing:border-box;' + css + '"></span>';
+    p.createDiv([['hiekka', 'width:12px;height:12px;border-radius:50%;background:#d9b26a;border:1.5px solid #a97a35'],
+      ['suola', 'width:12px;height:12px;border-radius:50%;background:#ffffff;border:1.5px solid #1f2933'],
+      ['rauta', 'width:14px;height:4px;vertical-align:middle;background:#6c757d;transform:rotate(-30deg)'],
+      ['vesi', 'width:12px;height:12px;background:#a9d1f0;border:1.5px solid #2f74b5']]
+      .map(([key, css]) => '<span style="white-space:nowrap">' + mark(css) + __(key) + '</span>').join(' '))
+      .parent('sim-root').class('legend').style('display', 'flex').style('flex-wrap', 'wrap').style('gap', '4px 16px').style('justify-content', 'center');
     readout = p.createDiv('').parent('sim-root').class('readout');
     const field = (text) => { const l = p.createElement('label').parent(controls); p.createSpan(text).parent(l); return l; };
     const opts = [['none', __('ei')], ['magnet', __('magneetti')], ['filter', __('suodatus')], ['evap', __('haihdutus')], ['distil', __('tislaus')]];
@@ -126,16 +133,18 @@ new p5((p) => {
     const cx = x + w / 2, keys = list(where, q), top = y + 2.6 * fh, pw = Math.min(w * 0.62, 150), ph = h - 3.8 * fh;
     lab('$\\text{' + __('paikka_' + q) + '}$', cx, y + 1.5 * fh, INK);
     if (q === 'magneetti') {
-      const bw = pw * 0.7, bt = top + 20;
-      p.noFill(); p.stroke(...INK); p.strokeWeight(3); p.fill(...HOT);
-      p.beginShape(); p.vertex(cx - bw / 2, bt); p.vertex(cx - bw / 6, bt); p.vertex(cx - bw / 6, bt + ph * 0.35);
-      p.bezierVertex(cx - bw / 6, bt + ph * 0.55, cx + bw / 6, bt + ph * 0.55, cx + bw / 6, bt + ph * 0.35);
-      p.vertex(cx + bw / 6, bt); p.vertex(cx + bw / 2, bt); p.vertex(cx + bw / 2, bt + ph * 0.35);
-      p.bezierVertex(cx + bw / 2, bt + ph * 1.0, cx - bw / 2, bt + ph * 1.0, cx - bw / 2, bt + ph * 0.35); p.endShape(p.CLOSE);
-      p.fill(...ALU); p.rect(cx - bw / 2, bt, bw / 3, 14); p.rect(cx + bw / 6, bt, bw / 3, 14);
+      // a horseshoe magnet with the poles down; the iron hangs from the pole ends
+      const bw = pw * 0.7, pb = top + 20 + ph * 0.7, mid = pb - ph * 0.35;
+      p.stroke(...INK); p.strokeWeight(3); p.fill(...HOT);
+      p.beginShape(); p.vertex(cx - bw / 2, pb); p.vertex(cx - bw / 2, mid);
+      p.bezierVertex(cx - bw / 2, pb - ph * 1.0, cx + bw / 2, pb - ph * 1.0, cx + bw / 2, mid);
+      p.vertex(cx + bw / 2, pb); p.vertex(cx + bw / 6, pb); p.vertex(cx + bw / 6, mid);
+      p.bezierVertex(cx + bw / 6, pb - ph * 0.55, cx - bw / 6, pb - ph * 0.55, cx - bw / 6, mid);
+      p.vertex(cx - bw / 6, pb); p.endShape(p.CLOSE);
+      p.fill(...ALU); p.rect(cx - bw / 2, pb - 14, bw / 3, 14); p.rect(cx + bw / 6, pb - 14, bw / 3, 14);
       if (keys.includes('rauta')) {
         p.stroke(...IRON); p.strokeWeight(3.5);
-        for (let i = 0; i < 18; i++) { const px = cx - bw / 2 + 6 + rnd(i, 10) * bw / 3 - 6 + (i % 2 ? bw * 2 / 3 : 0), py = bt - 3 - rnd(i, 11) * 12; p.line(px, py, px + 6, py - 4); }
+        for (let i = 0; i < 18; i++) { const px = cx - bw / 2 + rnd(i, 10) * (bw / 3 - 6) + (i % 2 ? bw * 2 / 3 : 0), py = pb + 6 + rnd(i, 11) * 10; p.line(px, py, px + 6, py - 4); }
       }
     } else if (q === 'suodatin') {
       p.fill(...GLASS); p.stroke(...INK); p.strokeWeight(3);

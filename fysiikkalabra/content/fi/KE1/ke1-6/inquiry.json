@@ -37,7 +37,7 @@
     },
     {
      "text": "Puhdas aine, koska sitä ei voi enää erottaa osiin.",
-     "feedback": "Kahvia voi erottaa: kun se haihdutetaan, astiaan jää liuenneita aineita. Kahvi on siis seos."
+     "feedback": "Kahvin voi erottaa osiin: kun se haihdutetaan, astiaan jää siihen liuenneita aineita. Kahvi on siis seos."
     },
     {
      "text": "Yhdiste, joka on syntynyt, kun vesi ja purut ovat reagoineet.",
@@ -54,7 +54,7 @@
    "justify": true,
    "reveal": {
     "after": "theory",
-    "pending": "Palaute avautuu, kun olet lukenut kromatografiasta teoriassa."
+    "pending": "Palaute avautuu, kun olet lukenut kromatografiasta teoriassa. Voit testata ennusteen myös itse Tutki-vaiheen kokeessa ”Mitä tussissa on?”."
    },
    "choices": [
     {
@@ -260,7 +260,7 @@
    "stage": "tutki",
    "type": "explain",
    "title": "Koe: mitä tussissa on?",
-   "prompt": "Tee koe kotona tai luokassa. Piirrä vesiliukoisella mustalla tussilla piste suodatinpaperille. Kasta paperin alareuna veteen niin, että piste jää vedenpinnan yläpuolelle. Kirjaa värit, niiden matkat ja liuottimen matka viivaimella.\n\nMittaa molemmat matkat lähtöviivasta (pisteestä): aineen matka täplän keskelle ja liuottimen matka liuotinrintamaan. Kromatografiassa liuottimena käytetään vain vettä; kotona ei muita liuottimia.\n\nKirjoita, mitä havaitsit ja onko tussin väri yksi aine.",
+   "prompt": "Tee koe kotona tai luokassa. Voit tehdä sen myös myöhemmin. Piirrä vesiliukoisella mustalla tussilla piste suodatinpaperille. Kasta paperin alareuna veteen niin, että piste jää vedenpinnan yläpuolelle. Kirjaa värit, niiden matkat ja liuottimen matka viivaimella.\n\nMittaa molemmat matkat lähtöviivasta (pisteestä): aineen matka täplän keskelle ja liuottimen matka liuotinrintamaan (kohtaan, johon vesi on ehtinyt). Käytä liuottimena vain vettä. Älä käytä kotona muita liuottimia.\n\nKirjoita, mitä havaitsit ja onko tussin väri yksi aine.",
    "model": "Tulos riippuu tussista, paperista ja olosuhteista. Jos väri jakautuu usean värisiksi täpliksi, tussissa on useita väriaineita. Jos näkyy vain yksi täplä, et voi varmuudella sanoa, että väriaineita on vain yksi: kaksi väriainetta voi kulkea yhtä pitkälle.\n\nKunkin täplän kohdalla lasketaan $R_\\mathrm{f} = \\dfrac{s_\\text{aine}}{s_\\text{liuotin}}$. Arvoja verrataan vain saman kokeen sisällä.",
    "criteria": [
     "Kirjasin värit ja niiden matkat sekä liuottimen matkan.",

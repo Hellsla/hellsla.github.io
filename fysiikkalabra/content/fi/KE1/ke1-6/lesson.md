@@ -42,7 +42,7 @@
 
 ## Ydinajatus
 
-### Erottaminen käyttää aineiden eroja
+### Erottaminen perustuu aineiden eroihin
 
 Seoksessa aineet ovat sekaisin, mutta jokainen on yhä oma aineensa. Hiekka pysyy hiekkana ja suola suolana. Siksi seoksen osat voidaan erottaa toisistaan, kun niillä on jokin **ominaisuusero**.
 
@@ -85,20 +85,16 @@ Erottamisessa aineet eivät muutu toisiksi aineiksi. Menetelmä valitaan sen muk
   <circle cx="293.5" cy="189" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
   <line x1="285" y1="250" x2="285" y2="300" stroke="#1971c2" stroke-width="4" stroke-linecap="round"/>
   <circle cx="285" cy="318" r="5" fill="#2f74b5"/>
-  <path d="M62,44 L68,116 Q70,124 78,124 L140,124 Q148,124 148,116 L156,52" fill="#eef5f9" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M72,82 L149,82 L144,118 Q142,120 138,120 L80,120 Q74,120 74,116 Z" fill="#f1dfb5" stroke-linejoin="round"/>
-  <circle cx="84" cy="114.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="95.5" cy="114.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="105" cy="112.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="117" cy="113.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="127.5" cy="112.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="88.5" cy="104.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="100.5" cy="104" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="109.5" cy="104" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="123" cy="105" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="133" cy="105" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <path d="M62,44 L68,116 Q70,124 78,124 L140,124 Q148,124 148,116 L156,52" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M154,58 Q200,70 252,148" fill="none" stroke="#a97a35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M205,27 L140,65 Q133,69 137,76 L172,137 Q176,144 183,141 L250,105 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M248,106 L182,140 Q177,141 174,136 L157,106 Z" fill="#f1dfb5" stroke-linejoin="round"/>
+  <circle cx="178" cy="132" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="190" cy="128" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="172" cy="121" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="184" cy="117" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="201" cy="122" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="169" cy="112" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <path d="M205,27 L140,65 Q133,69 137,76 L172,137 Q176,144 183,141 L250,105" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M250,105 Q280,111 280,172" fill="none" stroke="#a97a35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="415" y1="85" x2="340" y2="133" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <circle cx="340" cy="133" r="4" fill="#6b7480"/>
   <foreignObject x="420" y="65.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{suppilo}$</div></foreignObject>
@@ -111,7 +107,7 @@ Erottamisessa aineet eivät muutu toisiksi aineiksi. Menetelmä valitaan sen muk
   <line x1="415" y1="385" x2="345" y2="385" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <circle cx="345" cy="385" r="4" fill="#6b7480"/>
   <foreignObject x="420" y="370.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{suodos}$</div></foreignObject>
-  <foreignObject x="55" y="9.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{seos}$</div></foreignObject>
+  <foreignObject x="55" y="19.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{seos}$</div></foreignObject>
 </svg>
 
 Suodatus erottaa vain liukenemattomat hiukkaset. Veteen liuennut suola kulkee paperin läpi veden mukana.
@@ -125,41 +121,24 @@ Kun sameaa vettä seisotetaan, vettä tiheämpi liukenematon aine vajoaa vähite
   <path d="M60,60 L60,188 Q60,200 72,200 L188,200 Q200,200 200,188 L200,60 Z" fill="#eef5f9" stroke-linejoin="round"/>
   <path d="M60,60 L60,188 Q60,200 72,200 L188,200 Q200,200 200,188 L200,60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   </g>
-  <path d="M228,142 L126,219 L113,217 L41,126 L43,113 Z" fill="#a9d1f0" stroke-linejoin="round"/>
-  <circle cx="58.5" cy="122.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="88.5" cy="142.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="61.5" cy="143" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="55" cy="112" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="63.5" cy="111" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="62.5" cy="123" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="81" cy="158.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="74.5" cy="125" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="46.5" cy="117" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="77" cy="128.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="75" cy="135.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="70.5" cy="150" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="75.5" cy="138.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="58.5" cy="108.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="71.5" cy="127" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="59.5" cy="131.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="55" cy="127" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="62.5" cy="137.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="64.5" cy="126" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="76.5" cy="157" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="88" cy="142" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="57.5" cy="138.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="80" cy="158.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="67.5" cy="130.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="72" cy="153" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="74" cy="126.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="93" cy="149.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="62" cy="133.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="77.5" cy="131.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="69.5" cy="138.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="69" cy="116" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="66.5" cy="129.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="83" cy="157.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="44" cy="118.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <path d="M228,142 L126,219 L113,217 L54,142 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <circle cx="119" cy="216" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="113.5" cy="211.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="109.5" cy="202" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="101.5" cy="195" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="125" cy="211" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="120.5" cy="204" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="117" cy="198" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="109" cy="190.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="133.5" cy="204" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="127" cy="199.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="122.5" cy="192" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="118" cy="184.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="140.5" cy="201" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="133.5" cy="192.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="129" cy="186.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="148" cy="194" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="142.5" cy="186.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
   <g transform="rotate(52 130 130)">
   <path d="M60,60 L60,188 Q60,200 72,200 L188,200 Q200,200 200,188 L200,60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   </g>
@@ -209,7 +188,7 @@ Kun sameaa vettä seisotetaan, vettä tiheämpi liukenematon aine vajoaa vähite
 
 Jätevedenpuhdistuksessa kiintoainetta erotetaan muun muassa laskeutuksella.
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-puhdistamon-altaat.webp" alt="Ilmakuva jätevedenpuhdistamosta, jossa on useita pyöreitä altaita."><figcaption>Jätevedenpuhdistamo Massachusettsissa ilmasta. Kuvan lähde ei kerro, mihin pyöreitä altaita käytetään.</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-puhdistamon-altaat.webp" alt="Ilmakuva jätevedenpuhdistamosta, jossa on useita pyöreitä altaita."><figcaption>Jätevedenpuhdistamo Massachusettsissa ilmasta.</figcaption></figure>
 
 ### Magneettisuus
 
@@ -311,51 +290,51 @@ Magneetti vetää puoleensa rautaa mutta ei hiekkaa eikä suolaa. Rautajauhe voi
   <line x1="410" y1="261" x2="400" y2="262" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
   <line x1="186" y1="250.5" x2="180" y2="259" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
   <line x1="311" y1="259.5" x2="320.5" y2="260.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M220,40 H280 V112 A30,30 0 0 0 340,112 V40 H400 V112 A90,90 0 0 1 220,112 Z" fill="#c92a2a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
-  <rect x="220" y="40" width="60" height="32" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
-  <rect x="340" y="40" width="60" height="32" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
-  <line x1="228" y1="25.5" x2="237.5" y2="29.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="277" y1="33.5" x2="269" y2="39.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="251" y1="35.5" x2="261" y2="37.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="262" y1="20" x2="262" y2="30" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="257" y1="22.5" x2="266" y2="26.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="246.5" y1="24.5" x2="255.5" y2="29.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="249" y1="27.5" x2="244" y2="36.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="268" y1="28.5" x2="258" y2="28.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="240" y1="31" x2="249" y2="35.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="256" y1="20.5" x2="249.5" y2="28" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="226" y1="17.5" x2="226" y2="27.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="259" y1="26.5" x2="249.5" y2="29" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="240.5" y1="29.5" x2="233" y2="36" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="252.5" y1="19" x2="258" y2="27" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="253" y1="26.5" x2="246.5" y2="34" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="226" y1="33" x2="216" y2="35" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="405" y1="24" x2="395" y2="24" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="392.5" y1="29.5" x2="402" y2="33.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="388.5" y1="31.5" x2="389" y2="41.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="398" y1="33.5" x2="391" y2="40.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="401" y1="21" x2="391.5" y2="24" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="353" y1="24" x2="352" y2="34" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="368" y1="21" x2="377.5" y2="24.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="390.5" y1="19.5" x2="389.5" y2="29.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="364" y1="35.5" x2="354.5" y2="39" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="383" y1="22" x2="381" y2="31.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="372.5" y1="31" x2="369.5" y2="40.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="382.5" y1="24.5" x2="392" y2="26.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="391.5" y1="19.5" x2="398.5" y2="27" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="342" y1="23.5" x2="339" y2="33" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="342.5" y1="29" x2="352" y2="31" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="358" y1="29" x2="355.5" y2="39" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
-  <line x1="250" y1="224" x2="250" y2="185" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M250,172 L256.5,186 L243.5,186 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="370" y1="224" x2="370" y2="185" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M370,172 L376.5,186 L363.5,186 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M220,165 V110 A90,90 0 0 1 400,110 V165 H340 V110 A30,30 0 0 0 280,110 V165 Z" fill="#c92a2a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="220" y="133" width="60" height="32" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="340" y="133" width="60" height="32" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <line x1="229.5" y1="171" x2="238.5" y2="175" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="275.5" y1="178" x2="267.5" y2="184" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="250.5" y1="180" x2="260.5" y2="182" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="261.5" y1="166" x2="261" y2="175.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="256" y1="168" x2="265.5" y2="172" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="246.5" y1="170" x2="255.5" y2="175" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="249" y1="172.5" x2="244.5" y2="181.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="267.5" y1="174" x2="257.5" y2="174" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="240.5" y1="176" x2="249.5" y2="180.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="255.5" y1="166" x2="249.5" y2="174" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="227.5" y1="163.5" x2="227.5" y2="173.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="259" y1="172" x2="249" y2="174.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="241.5" y1="174" x2="234" y2="181" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="252" y1="164.5" x2="257.5" y2="173" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="253" y1="171.5" x2="246.5" y2="179" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="227.5" y1="177.5" x2="218" y2="180" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="403" y1="170" x2="393" y2="170" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="391" y1="174.5" x2="400" y2="178.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="387.5" y1="176" x2="387.5" y2="186" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="396.5" y1="178" x2="389.5" y2="185" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="399" y1="167" x2="389.5" y2="170" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="354.5" y1="169.5" x2="353" y2="179.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="367.5" y1="167" x2="377" y2="170" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="389" y1="165" x2="388" y2="175" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="365" y1="179.5" x2="355.5" y2="183.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="382" y1="167.5" x2="380" y2="177" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="372.5" y1="175.5" x2="369.5" y2="185" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="381.5" y1="170" x2="391" y2="172" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="390" y1="165.5" x2="397" y2="172.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="344" y1="169" x2="341" y2="178.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="344" y1="174" x2="353.5" y2="176" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="359" y1="174" x2="356.5" y2="183.5" stroke="#6c757d" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="250" y1="240" x2="250" y2="207" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M250,194 L256.5,208 L243.5,208 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="370" y1="240" x2="370" y2="207" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M370,194 L376.5,208 L363.5,208 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="468" y1="100" x2="402" y2="100" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <circle cx="402" cy="100" r="4" fill="#6b7480"/>
   <foreignObject x="475" y="85.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{magneetti}$</div></foreignObject>
-  <line x1="440" y1="28" x2="392" y2="30" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="392" cy="30" r="4" fill="#6b7480"/>
-  <foreignObject x="445" y="13.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{rautajauhe}$</div></foreignObject>
+  <line x1="440" y1="178" x2="400" y2="176" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="400" cy="176" r="4" fill="#6b7480"/>
+  <foreignObject x="445" y="163.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{rautajauhe}$</div></foreignObject>
   <foreignObject x="460" y="260.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{hiekka}$</div></foreignObject>
   <line x1="478" y1="275" x2="415" y2="275" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <circle cx="415" cy="275" r="4" fill="#6b7480"/>
@@ -381,22 +360,22 @@ Laboratoriossa uutetaan usein **erotussuppilossa** kahdella nesteellä, jotka ei
   <circle cx="110" cy="222" r="6" fill="#a97a35"/>
   <circle cx="200" cy="286" r="6" fill="#a97a35"/>
   <circle cx="160" cy="284" r="6" fill="#a97a35"/>
-  <foreignObject x="45" y="339.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{uutto: teevesi}$</div></foreignObject>
+  <foreignObject x="10" y="339.5" width="270" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{uutto: teen haudutus}$</div></foreignObject>
   <line x1="300" y1="30" x2="300" y2="360" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
-  <path d="M393,40 L393,62 Q345,100 345,145 Q349,200 405,255 L405,290 L425,290 L425,255 Q481,200 485,145 Q485,100 437,62 L437,40 Z" fill="#eef5f9" stroke-linejoin="round"/>
-  <path d="M347,122 L483,122 Q487,150 475,175 L355,175 Q343,150 347,122 Z" fill="#b2f2bb" stroke-linejoin="round"/>
-  <path d="M355,177 L475,177 Q455,220 425,252 L405,252 Q375,220 355,177 Z" fill="#a9d1f0" stroke-linejoin="round"/>
-  <path d="M393,40 L393,62 Q345,100 345,145 Q349,200 405,255 L405,290 L425,290 L425,255 Q481,200 485,145 Q485,100 437,62 L437,40 Z" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
-  <rect x="399" y="26" width="32" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="415" cy="272" r="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="424" y1="272" x2="449" y2="272" stroke="#1f2933" stroke-width="5" stroke-linecap="round"/>
-  <line x1="494" y1="130" x2="462" y2="140" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="462" cy="140" r="4" fill="#6b7480"/>
-  <foreignObject x="500" y="113.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ylempi}$</div></foreignObject>
-  <line x1="494" y1="200" x2="446" y2="196" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="446" cy="196" r="4" fill="#6b7480"/>
-  <foreignObject x="500" y="187.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{alempi}$</div></foreignObject>
-  <foreignObject x="305" y="339.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{erotussuppilo}$</div></foreignObject>
+  <path d="M353,40 L353,62 Q305,100 305,145 Q309,200 365,255 L365,290 L385,290 L385,255 Q441,200 445,145 Q445,100 397,62 L397,40 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M307,122 L443,122 Q447,150 435,175 L315,175 Q303,150 307,122 Z" fill="#b2f2bb" stroke-linejoin="round"/>
+  <path d="M315,177 L435,177 Q415,220 385,252 L365,252 Q335,220 315,177 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <path d="M353,40 L353,62 Q305,100 305,145 Q309,200 365,255 L365,290 L385,290 L385,255 Q441,200 445,145 Q445,100 397,62 L397,40 Z" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="359" y="26" width="32" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="375" cy="272" r="9" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="384" y1="272" x2="409" y2="272" stroke="#1f2933" stroke-width="5" stroke-linecap="round"/>
+  <line x1="452" y1="130" x2="422" y2="140" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="422" cy="140" r="4" fill="#6b7480"/>
+  <foreignObject x="456" y="113.5" width="144" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ylempi neste}$</div></foreignObject>
+  <line x1="452" y1="200" x2="406" y2="196" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="406" cy="196" r="4" fill="#6b7480"/>
+  <foreignObject x="456" y="187.5" width="144" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{alempi neste}$</div></foreignObject>
+  <foreignObject x="310" y="339.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{erotussuppilo}$</div></foreignObject>
 </svg>
 
 ### Kiehumispiste: haihdutus ja tislaus
@@ -459,7 +438,7 @@ Meren äärellä suolaa saadaan altaissa, joissa aurinko ja tuuli haihduttavat v
 
 Suolaa voidaan saada haihduttamalla myös maan alta pumpatusta suolavedestä.
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-suola-altaat-avaruudesta.webp" alt="Avaruusasemalta otettu kuva suurista altaista kuivan maaston keskellä, osa punertavia."><figcaption>Haihdutusaltaita Botswanassa Kansainväliseltä avaruusasemalta kuvattuina. Pohjan alta pumpattavasta suolavedestä haihdutetaan soodaa ja suolaa. Punainen väri tulee suolaa sietävistä levistä.</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-suola-altaat-avaruudesta.webp" alt="Avaruusasemalta otettu kuva suurista altaista kuivan maaston keskellä, osa punertavia."><figcaption>Haihdutusaltaita Botswanassa Kansainväliseltä avaruusasemalta kuvattuina. Pohjan alta pumpattavasta suolavedestä haihdutetaan soodaa ja suolaa. Punainen väri tulee suolaisessa vedessä viihtyvistä levistä.</figcaption></figure>
 
 **Tislaus** toimii, kun aineet höyrystyvät eri lämpötiloissa. Kun halutaan talteen vesi, liuos keitetään, höyry johdetaan jäähdyttimeen ja se tiivistyy takaisin nesteeksi. Suola jää kolviin.
 
@@ -492,10 +471,7 @@ Suolaa voidaan saada haihduttamalla myös maan alta pumpatusta suolavedestä.
   <line x1="408" y1="305" x2="419" y2="305" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <line x1="501" y1="305" x2="512" y2="305" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <rect x="54" y="332" width="152" height="42" rx="10" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
-  <path d="M72,330 q6,-10 0,-18" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M107,330 q6,-10 0,-18" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M142,330 q6,-10 0,-18" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M177,330 q6,-10 0,-18" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="70" y="332" width="120" height="10" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="12" y="390.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lämmitin}$</div></foreignObject>
   <line x1="148" y1="80" x2="134" y2="85" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <circle cx="134" cy="85" r="4" fill="#6b7480"/>
@@ -514,7 +490,7 @@ Suolaa voidaan saada haihduttamalla myös maan alta pumpatusta suolavedestä.
   <foreignObject x="362" y="405.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vastaanotin}$</div></foreignObject>
 </svg>
 
-Jäähdytysvesi johdetaan jäähdyttimeen alapäästä, jotta vaippa täyttyy vedellä kokonaan. Lämpömittarin säiliö on sivuputken korkeudella, koska silloin se mittaa höyryn lämpötilaa. Vastaanotin jää avoimeksi, sillä laitteisto ei saa olla umpinainen.
+Jäähdytysvesi johdetaan jäähdyttimeen alapäästä, jotta vaippa täyttyy vedellä kokonaan. Lämpömittarin säiliö on sivuputken korkeudella, koska silloin se mittaa höyryn lämpötilaa. Vastaanotin jää avoimeksi, sillä umpinaisessa laitteistossa paine kasvaisi. Kiehumakivet tasaavat kiehumisen.
 
 <figure class="unit-photo wide"><img src="pics/ke1/ke1-6-tislauslaitteisto.webp" alt="Laboratorion tislauslaitteisto: lämmitysvaippa, pyöreäpohjainen kolvi, lämpömittari, vinossa oleva lasijäähdytin ja keitinlasi."><figcaption>Tislauslaitteisto: lämmitysvaippa, pyöreäpohjainen kolvi, lämpömittari, jäähdytin ja keitinlasi vastaanottimena. Kuvan kolvi on tyhjä, eikä jäähdytysvesiletkuja ole kytketty.</figcaption></figure>
 
@@ -606,15 +582,19 @@ Tässä $m(\text{aine})$ on erotetun aineen massa ja $m(\text{seos})$ koko seoks
 
 ### Luokassa: paljonko seoksessa on hiekkaa?
 
-1. Punnitse hiekan ja suolan seos.
+1. Punnitse hiekan ja suolan seos sekä erikseen kuiva suodatinpaperi ja tyhjä haihdutusmalja.
 2. Liuota suola veteen.
 3. Suodata seos. Huuhtele suodattimelle jäänyt hiekka.
-4. Kuivaa hiekka ja punnitse se.
-5. Haihduta suodos, kuivaa suola ja punnitse se.
+4. Kuivaa hiekka ja suodatinpaperi, punnitse ne yhdessä ja vähennä paperin massa.
+5. Haihduta suodos maljassa, kuivaa suola, punnitse malja ja suola ja vähennä maljan massa.
 
-Kirjaa seoksen, kuivan hiekan ja kuivan suolan massa. Vaaka mittaa vain sen massan, mitä kupilla on. Kosteaksi jäänyt näyte antaa liian suuren tuloksen, ja suodattimeen jäänyt tai roiskunut aine liian pienen. Vertaa hiekan ja suolan massojen summaa seoksen massaan.
+Kirjaa seoksen, kuivan hiekan ja kuivan suolan massa. Vaaka mittaa vain sen massan, joka kupilla on. Kosteaksi jäänyt näyte antaa liian suuren tuloksen, ja suodattimeen jäänyt tai roiskunut aine liian pienen. Vertaa hiekan ja suolan massojen summaa seoksen massaan.
 
-**Turvallisuus.** Haihdutuksessa käytetään suojalaseja ja mietoa lämmitystä. Seosta ei haihduteta kuivaksi kovalla lämmöllä, koska suola roiskuu. Kuumaa astiaa käsitellään pihdeillä. Tislaus tehdään vain opettajan näytöksenä. Tislauksessa käytetään kiehumakiviä, eikä laitteisto saa olla umpinainen. Hiekka laitetaan sekajätteeseen ja pieni määrä ruokasuolaliuosta viemäriin koulun ohjeen mukaan. Rautajauhetta ei puhalleta.
+**Turvallisuus.** Käytä suojalaseja koko työn ajan. Haihdutuksessa käytetään suojalaseja ja mietoa lämmitystä. Seosta ei haihduteta kuivaksi kovalla lämmöllä, koska suola roiskuu. Kuumaa astiaa käsitellään pihdeillä.
+
+Jos saat palovamman, jäähdytä sitä heti viileällä juoksevalla vedellä. Kerro opettajalle. Jos silmään roiskuu, huuhtele silmää heti runsaalla vedellä. Kerro opettajalle.
+
+Tislaus tehdään vain opettajan näytöksenä. Tislauksessa käytetään kiehumakiviä, eikä laitteisto saa olla umpinainen. Hiekka laitetaan sekajätteeseen ja pieni määrä ruokasuolaliuosta viemäriin koulun ohjeen mukaan. Rautajauhetta ei puhalleta.
 
 ### Kromatografia
 
@@ -667,7 +647,7 @@ Paperille piirretään piste **lähtöviivalle**. Paperin alareuna kastetaan liu
   <foreignObject x="390" y="353.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{3. värit erillään}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-kromatogrammi-varit.webp" alt="Keitinlasissa oleva paperiliuska, jolle väri on jakautunut useaksi eriväriseksi vyöhykkeeksi."><figcaption>Paperikromatografia käynnissä. Väri on jakautunut paperiliuskalle useaksi eriväriseksi vyöhykkeeksi.</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-kromatogrammi-varit.webp" alt="Keitinlasissa oleva paperiliuska, jolla on vierekkäin useita värejä, muun muassa mustaa, vihreää, keltaista, punaista ja violettia."><figcaption>Paperikromatografia käynnissä. Paperilla on useita värejä vierekkäin, ja liuotin kuljettaa niitä ylöspäin.</figcaption></figure>
 
 ### $R_\mathrm{f}$-arvo
 

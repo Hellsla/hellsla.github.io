@@ -20,28 +20,33 @@
 
 ## ke1-6-L1-05
 **Kysytty:** menetelmä
-**Periaate:** Rauta on magneettista, hiekka ei.
-**Mallivastaus:** Magneettierotus: magneetti vetää rautanaulat puoleensa, ja hiekka jää jäljelle.
-
-## ke1-6-L1-06
-**Kysytty:** menetelmä
 **Periaate:** Vesi höyrystyy, mutta suola ei.
 **Mallivastaus:** Tislaus: liuos keitetään, ja höyrystynyt vesi tiivistetään jäähdyttimessä vastaanottimeen. Suola jää kolviin.
 
-## ke1-6-L1-07
+## ke1-6-L1-06
 **Annettu:** kromatogrammi, jossa on kolme erivärisiä täplää eri korkeuksilla
 **Kysytty:** väriaineiden vähimmäismäärä
 **Periaate:** Eri väriaineet kulkevat paperilla eri matkat, joten erillisistä täplistä jokainen on eri väriaine.
-**Kaava:** $N = N_\text{täplät}$
+**Kaava:** $N = \text{täplien määrä}$, kun $N$ on väriaineiden vähimmäismäärä
 **Muunnokset:** Ei tarvita: lasketaan täpliä.
-**Sijoitus:** $$\begin{aligned} N &= N_\text{täplät} \\ &= 3 \end{aligned}$$
+**Sijoitus:** $N = 3$
 **Vastaus:** vähintään $3$ väriainetta. Lukumäärä on tarkka.
 **Järkevyys:** Täpliä voi olla vähemmän kuin väriaineita, jos kaksi väriainetta kulkee yhtä pitkälle. Siksi vastaus on vähimmäismäärä.
 
-## ke1-6-L1-08
+## ke1-6-L1-07
 **Kysytty:** aineiden kohtalo erottamisessa
 **Periaate:** Erottaminen perustuu ominaisuuseroihin, eikä se ole kemiallinen reaktio.
 **Mallivastaus:** Aineet eivät muutu toisiksi aineiksi. Ne siirtyvät eri paikkoihin, ja jokainen pysyy omana aineenaan.
+
+## ke1-6-L1-08
+**Annettu:** $m(\text{seos}) = 5{,}00\,\text{g}$ ja $m(\text{hiekka}) = 1{,}85\,\text{g}$
+**Kysytty:** hiekan massaprosentti, yksikkö $\%$
+**Periaate:** Massaprosentti on aineen massan osuus koko seoksen massasta.
+**Kaava:** $$\begin{aligned} &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \end{aligned}$$
+**Muunnokset:** Ei tarvita: molemmat massat ovat grammoina.
+**Sijoitus:** $$\begin{aligned} &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \\ &= \dfrac{1{,}85\,\text{g}}{5{,}00\,\text{g}} \cdot 100\,\% \\ &= 37{,}0\,\% \end{aligned}$$
+**Vastaus:** $37{,}0\,\%$, kolme merkitsevää numeroa kuten massoissa.
+**Järkevyys:** $1{,}85\,\text{g}$ on vähän yli kolmasosa $5{,}00\,\text{g}$:sta, joten tulos on vähän yli $33\,\%$.
 
 ## ke1-6-L2-01
 **Annettu:** kromatogrammi ja viivain, jonka nollakohta on lähtöviivalla
@@ -82,17 +87,17 @@
 ## ke1-6-L2-06
 **Kysytty:** näytteet, joissa on sama väriaine
 **Periaate:** Samassa kokeessa sama väriaine kulkee yhtä pitkälle.
-**Mallivastaus:** Näytteiden 1 ja 3 punaiset täplät ovat samalla korkeudella, joten niiden perusteella näytteissä on sama väriaine. Näytteen 2 punainen täplä on alempana, joten se on toinen väriaine, vaikka väri näyttää samalta.
+**Mallivastaus:** Näytteiden 1 ja 3 punaiset täplät ovat samalla korkeudella, joten niiden perusteella näytteissä voi olla sama väriaine. Se ei vielä todista asiaa, koska kaksi eri väriainetta voi kulkea yhtä pitkälle. Näytteen 2 punainen täplä on alempana, joten se on toinen väriaine, vaikka väri näyttää samalta.
 
 ## ke1-6-L2-07
 **Kysytty:** menetelmät
-**Periaate:** Vesi liuottaa kahvista aineita, ja suodatin pidättää liukenemattomat purut.
-**Mallivastaus:** Kyseessä on uutto, jossa vesi ottaa mukaansa kahvista liukenevia aineita, ja suodatus, jossa purut jäävät paperille.
+**Periaate:** Kuuma vesi liuottaa yrteistä aineita, ja siivilä pidättää suuret yrtin palat.
+**Mallivastaus:** Kyseessä on uutto, jossa vesi ottaa mukaansa yrteistä liukenevia aineita, ja siivilöinti, jossa yrtit jäävät siivilään.
 
 ## ke1-6-L3-01
 **Kysytty:** vaiheiden menetelmät
 **Periaate:** Rauta on magneettista, korkki on vettä harvempaa ja kelluu, hiekka ei liukene, ja suola liukenee veteen.
-**Mallivastaus:** Vaiheessa 1 rautajauhe otetaan magneetilla. Vaiheessa 2 lisätään vettä ja kuoritaan pinnalla kelluva korkki pois. Vaiheessa 3 seos suodatetaan, ja hiekka jää paperille. Vaiheessa 4 suodos haihdutetaan, ja suola jää astiaan.
+**Mallivastaus:** Vaiheessa 1 rautajauhe otetaan magneetilla. Vaiheessa 2 lisätään vettä ja kerätään pinnalla kelluva korkkimurska pois. Vaiheessa 3 seos suodatetaan, ja hiekka jää paperille. Vaiheessa 4 suodos haihdutetaan, ja suola jää astiaan.
 
 ## ke1-6-L3-02
 **Kysytty:** menetelmien vertailu
@@ -101,15 +106,17 @@
 
 ## ke1-6-L3-03
 **Kysytty:** eron syyt
-**Periaate:** Vaaka mittaa vain sen massan, mitä kupilla on. Aineita ei synny eikä häviä erottamisessa.
+**Periaate:** Vaaka mittaa vain sen massan, joka kupilla on. Aineita ei synny eikä häviä erottamisessa.
 **Mallivastaus:** Ensimmäisellä kerralla summa on $7{,}10\,\text{g} + 12{,}60\,\text{g} = 19{,}70\,\text{g}$, eli $0{,}30\,\text{g}$ puuttuu. Osa hiekasta tai suolasta on voinut jäädä suodattimeen tai astioihin, tai sitä on roiskunut haihdutuksessa. Toisella kerralla summa on $0{,}40\,\text{g}$ liian suuri, jolloin hiekkaan tai suolaan on jäänyt vettä. Näyte pitäisi kuivata loppuun ja punnita uudelleen.
 
 ## ke1-6-L3-04
 **Kysytty:** liuottimen valinta ja erotus
 **Periaate:** Uutossa liuottimeen siirtyvät ne aineet, jotka liukenevat siihen hyvin.
-**Mallivastaus:** Etanoli liuottaa tuoksuaineet hyvin, joten ne siirtyvät kuoriraasteesta liuokseen. Vesi liuottaisi niitä vain vähän. Liukenematon raaste saadaan erilleen suodattamalla.
+**Mallivastaus:** Valitsen etanolin, koska tuoksuaineet liukenevat siihen hyvin mutta sokeri huonosti. Vedellä saisin liuokseen paljon sokeria ja vain vähän tuoksuaineita. Kuitu ei liukene kumpaankaan, joten saan raasteen erilleen suodattamalla: raaste jää suodatinpaperille, ja liuos valuu läpi.
 
 ## ke1-6-L3-05
 **Kysytty:** koesuunnitelma
 **Periaate:** Kromatografia erottaa väriaineet, jos ne kulkevat liuottimen mukana eri matkat.
-**Mallivastaus:** Liuotan värikuoren väriä pieneen määrään vettä. Piirrän paperille lähtöviivan lyijykynällä, teen väristä pisteen viivalle ja kastan paperin alareunan veteen niin, että piste jää pinnan yläpuolelle. Kirjaan täplien värit, niiden matkat ja liuottimen matkan ja lasken jokaisen täplän $R_\mathrm{f}$-arvon. Jos täpliä tulee useita, väriaineita on useita. Jos täpliä on vain yksi, väriaineita voi silti olla useampi, jos ne kulkevat yhtä pitkälle. Liuottimena käytetään vain vettä; kotona ei muita liuottimia.
+**Mallivastaus:** Liuotan värikuoren väriä pieneen määrään vettä. Piirrän paperille lähtöviivan lyijykynällä, teen väristä pisteen viivalle ja kastan paperin alareunan veteen niin, että piste jää pinnan yläpuolelle. Kirjaan täplien värit, niiden matkat ja liuottimen matkan ja lasken jokaisen täplän $R_\mathrm{f}$-arvon.
+
+Jos täpliä tulee useita, väriaineita on useita. Jos täpliä on vain yksi, väriaineita voi silti olla useampi, jos ne kulkevat yhtä pitkälle. Käytän liuottimena vain vettä.
