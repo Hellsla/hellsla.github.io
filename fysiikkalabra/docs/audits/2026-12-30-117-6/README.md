@@ -29,3 +29,22 @@ local server; pages built in the session (`preview/`). A simulated phone, not a 
   fy4-14 and fy6-12, and opening the pages with `#sim` or `#tutki` gave no layout shift (CLS 0).
 - If a file fails to load, the reserved space is released and the existing message about the simulation not starting is
   shown. `scripts/test_sim_load.py` covers this and keyboard focus.
+
+## Delta after the failed CI plan job (run 52832840989)
+
+The shared text "20 s:n kohdalla" and the new setup of the jumped-cube test made fy4-14 (fi) and fy4-17 (fi, en, fi-easy)
+drafts. `main` and #2251 (dd1a8db1) were merged in first, then the reviews that `scope` asked for were run:
+
+| lesson | reviews | result |
+|---|---|---|
+| fy4-14 fi | science and pedagogy full, visual delta | PASS |
+| fy4-17 fi, en | science full (pedagogy and visual carried) | PASS |
+| fy4-17 fi-easy | science full | FAIL: inquiry.json, retrieval choice "Yläpintaan", feedback |
+| fy4-17 fi-easy, round 2 | science full, pedagogy and visual delta | PASS |
+
+The one text change (easy Finnish), found by the science review:
+
+- NYT: "Yläpinnan päällä on vettä, mutta alapinnan päällä on enemmän vettä. Alapinta on kuution korkeuden verran syvemmällä, joten sen päällä on korkeampi vesipatsas. Paine riippuu syvyydestä. Alapinta on syvemmällä, joten siellä paine on suurempi."
+- UUSI: "Yläpinnan päällä on vettä, mutta paine riippuu syvyydestä eikä siitä, mitä suoraan pinnan päällä on. Alapinta on kuution korkeuden verran syvemmällä, joten siellä paine on suurempi."
+
+The optional polish notes of the reports were not applied.
