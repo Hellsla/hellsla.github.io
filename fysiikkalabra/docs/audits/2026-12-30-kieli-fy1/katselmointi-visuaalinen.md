@@ -55,3 +55,14 @@ Range `git diff --word-diff d1f0595d HEAD -- content` (HEAD 27d30054). Every cha
 
 **Optional (Minor, wording older than this batch, does not block)**
 - `content/fi-easy/FY1/fy1-7/exercises/solutions.md:125`: "alumiinia on kaksi kertaa niin paljon tilavuutena" is stiff. Fix: "alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan".
+
+## Fourth batch (B 1220)
+
+VERDICT: PASS
+
+Range `git show --word-diff 0cab0fa468 -- content lessons`. The changed sentences in fi, fi-easy and en were read: no language or typography errors, so no change to the approved Finnish is proposed.
+
+**Looked at** (built previews, 390 px, fi, fi-easy and en): the fy1-1-L1-11 solution (row 2), the fy1-3-L2-07 model answer (row 4), the fy1-4 conclusion question with $d$ (row 5), the fy1-5 feedback with the two points (row 6), the fy1-8 feedback with $\text{s}^2/\text{m}$ (row 7), the fy1-8 book-length task, and the fy1-1 theory paragraph (fi, fi-easy). The maths wraps cleanly, with no clipping, horizontal overflow or KaTeX error. Row 3 (figure aria-label) was read in source only.
+
+**Optional (Minor, does not block)**
+- `content/en/FY1/fy1-5/inquiry.json`, row 6 feedback, `preview/en/fy1-5.html` at 390 px: "$s$-axis" breaks after the hyphen. Possible fix: replace "the line cuts the $s$-axis at about $0.4\,\text{m}$" with "the line cuts the vertical axis at about $0.4\,\text{m}$".
