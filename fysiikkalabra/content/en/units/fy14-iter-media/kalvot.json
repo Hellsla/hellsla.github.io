@@ -1,0 +1,302 @@
+{
+ "title": "ITER: promise, progress and reality",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Reading a **news** article",
+    "Results, **plans**, opinions",
+    "Then and **now**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A good article, a wrong picture",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can a well-researched article about ITER still give a wrong picture a few years later?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "What ages fastest?",
+   "left": [
+    {
+     "p": "**Which statement in a careful 2018 article is most likely to be out of date by 2026?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "A result, such as the year the site was chosen"
+      },
+      {
+       "text": "An opinion, such as a researcher's hope"
+      },
+      {
+       "text": "A plan, such as a future date",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Plans change; results stay; opinions are judgements.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kinds",
+   "title": "Three kinds of statements",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "All three can appear in a good article. Ask also **who says it**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Read news about science with three questions: when was it written and which plan does it report, what kind of claim is it, and who says it."
+  },
+  {
+   "type": "vertaa",
+   "id": "thennow",
+   "title": "ITER then and now",
+   "left": [
+    {
+     "p": "**What has changed since the 2018 article?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/now",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "2018: the 2016 baseline. 2026: the 2024 baseline. The cost of about €20 billion was a 2017 estimate; about €5 billion more is for repairs and changes. D–T operation is planned."
+  },
+  {
+   "type": "vertaa",
+   "id": "thennow2",
+   "title": "More changes",
+   "left": [
+    {
+     "fig": "kalvo/now2",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "The wall facing the plasma changed to tungsten (decided 2023, part of the 2024 baseline). Pietro Barabaschi has been Director-General since 2022."
+  },
+  {
+   "type": "tilanne",
+   "id": "pit",
+   "title": "Building goes on",
+   "left": [
+    {
+     "p": "Construction has moved on: \"halfway\" to first plasma (December 2017); **7 of 9** vessel modules in the pit (November 2026).",
+     "f": false
+    },
+    {
+     "p": "In June 2026 all six modules of the central solenoid were stacked.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pit",
+     "f": false,
+     "credit": "Photo: Oak Ridge National Laboratory, CC BY 2.0"
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "same",
+   "title": "What has not changed",
+   "left": [
+    {
+     "fig": "kalvo/same",
+     "f": false
+    },
+    {
+     "p": "Nor has the physics of fusion.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "wrong",
+   "title": "Was the article wrong?",
+   "left": [
+    {
+     "p": "A 2018 newspaper wrote that ITER's first plasma would come in 2025. **Was the article wrong?**",
+     "f": false
+    },
+    {
+     "p": "Not then: 2025 was the official plan. The plan was replaced in 2024, so today you check the newest baseline.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energy",
+   "title": "How fusion releases energy",
+   "left": [
+    {
+     "fig": "kalvo/dt",
+     "f": false
+    },
+    {
+     "p": "The products have less mass than the fuel; the missing mass becomes energy, $E = mc^2$: $17.6\\,\\text{MeV}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "hard",
+   "title": "Why is it difficult?",
+   "left": [
+    {
+     "p": "\"Fusion is so hard because the fuel is very rare.\" **What is the most accurate correction?**",
+     "f": false
+    },
+    {
+     "p": "Deuterium is plentiful. The hard part: nuclei repel, so the plasma must be about $150$ million °C, dense and held long enough.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dt",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "Tritium is radioactive and rare, so a future plant must breed it from lithium. The walls must survive heat and neutrons. A high gain is still not electricity: ITER has no turbines."
+  },
+  {
+   "type": "sovella",
+   "id": "result",
+   "title": "Result, plan or opinion?",
+   "left": [
+    {
+     "p": "\"In July 2026 a sixth vessel module was installed.\" \"D–T operation will start in 2039.\" \"Fusion will solve the world's energy problems.\"",
+     "f": false
+    },
+    {
+     "p": "**Which is which?**",
+     "f": false
+    },
+    {
+     "p": "The first is a **result**, the second a **plan**, the third an **opinion** or hope.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kinds",
+     "f": true
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "sovella",
+   "id": "source",
+   "title": "Which source first?",
+   "left": [
+    {
+     "p": "You want ITER's current schedule. **Which source should you check first?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "The newest baseline on iter.org",
+       "right": true
+      },
+      {
+       "text": "A 2022 video"
+      },
+      {
+       "text": "The 2018 article"
+      }
+     ]
+    },
+    {
+     "p": "**A.** A primary source with the newest plan.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "write",
+   "title": "A correction note",
+   "left": [
+    {
+     "p": "Write 2–3 sentences a news site could add today under a 2018 article saying \"ITER's first plasma is planned for 2025\". Be fair and precise.",
+     "f": false
+    },
+    {
+     "p": "Name the old plan (2016 baseline: 2025) and the new one (2024: research operation 2034, D–T 2039).",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}

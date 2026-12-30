@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["black-body"], ["energy-packet"]],
+  "why": [["thermal-radiation"]],
+  "thermal": [["thermal-radiation"], ["infrared"], ["black-body", "g1"]],
+  "p1": [["wavelength"], ["black-body"]],
+  "curves": [["wavelength", "left3"], ["black-body"]],
+  "wien": [["wien-law"], ["spectrum"], ["infrared", "g2"]],
+  "waves": [["standing-wave"]],
+  "p2": [["standing-wave"], ["wavelength"]],
+  "catastrophe": [["uv-catastrophe"], ["ultraviolet"]],
+  "planck": [["energy-packet"], ["planck-constant"], ["frequency", "g1"]],
+  "fix": [["energy-packet"], ["uv-catastrophe"]],
+  "lamp": [["black-body"], ["wien-law"]],
+  "lamp-sol": [["infrared", "g3"]],
+  "skin": [["infrared"], ["wien-law"]],
+  "error": [["wien-law"], ["infrared"]],
+  "back": [["uv-catastrophe"], ["energy-packet", "left3"]]
+}}

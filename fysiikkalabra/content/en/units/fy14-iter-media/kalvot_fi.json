@@ -1,0 +1,302 @@
+{
+ "title": "ITER: lupaus, edistys ja todellisuus",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Uutisartikkelin** lukeminen",
+    "Tulokset, **suunnitelmat**, mielipiteet",
+    "Silloin ja **nyt**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Hyvä juttu, väärä kuva",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi huolella tehty juttu ITERistä voi silti antaa väärän kuvan muutaman vuoden päästä?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Mikä vanhenee nopeimmin?",
+   "left": [
+    {
+     "p": "**Mikä huolellisen vuoden 2018 jutun väite on todennäköisimmin vanhentunut vuonna 2026?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Tulos, kuten paikan valintavuosi"
+      },
+      {
+       "text": "Mielipide, kuten tutkijan toive"
+      },
+      {
+       "text": "Suunnitelma, kuten tuleva päivämäärä",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Suunnitelmat muuttuvat, tulokset pysyvät, mielipiteet ovat arvioita.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kinds",
+   "title": "Kolme väitetyyppiä",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "Kaikkia kolmea voi olla hyvässä jutussa. Kysy myös, **kuka sanoo**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Lue tiedeuutisia kolmella kysymyksellä: milloin juttu on kirjoitettu ja mitä suunnitelmaa se kertoo, millainen väite on kyseessä ja kuka sen sanoo."
+  },
+  {
+   "type": "vertaa",
+   "id": "thennow",
+   "title": "ITER silloin ja nyt",
+   "left": [
+    {
+     "p": "**Mikä on muuttunut vuoden 2018 jutun jälkeen?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/now",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "2018: vuoden 2016 perussuunnitelma. 2026: vuoden 2024 perussuunnitelma. Noin 20 miljardin euron hinta-arvio on vuodelta 2017; noin 5 miljardia lisää on korjauksiin ja muutoksiin. D–T-käyttö on suunnitelma."
+  },
+  {
+   "type": "vertaa",
+   "id": "thennow2",
+   "title": "Lisää muutoksia",
+   "left": [
+    {
+     "fig": "kalvo/now2",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Plasmaa kohti oleva seinä vaihtui volframiin (päätös 2023, osa vuoden 2024 perussuunnitelmaa). Pietro Barabaschi on ollut pääjohtaja vuodesta 2022."
+  },
+  {
+   "type": "tilanne",
+   "id": "pit",
+   "title": "Rakentaminen etenee",
+   "left": [
+    {
+     "p": "Rakentaminen on edennyt: ”puolivälissä” ensimmäiseen plasmaan (joulukuu 2017); **7/9** astiamoduulia kuopassa (marraskuu 2026).",
+     "f": false
+    },
+    {
+     "p": "Kesäkuussa 2026 keskussolenoidin kaikki kuusi moduulia oli pinottu.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pit",
+     "f": false,
+     "credit": "Kuva: Oak Ridge National Laboratory, CC BY 2.0"
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "same",
+   "title": "Mikä ei ole muuttunut",
+   "left": [
+    {
+     "fig": "kalvo/same",
+     "f": false
+    },
+    {
+     "p": "Fuusion fysiikkakaan ei ole muuttunut.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "wrong",
+   "title": "Oliko juttu väärässä?",
+   "left": [
+    {
+     "p": "Vuonna 2018 lehti kirjoitti, että ITERin ensimmäinen plasma saadaan vuonna 2025. **Oliko juttu väärässä?**",
+     "f": false
+    },
+    {
+     "p": "Ei silloin: 2025 oli virallinen suunnitelma. Suunnitelma korvattiin vuonna 2024, joten nyt tarkistetaan uusin perussuunnitelma.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energy",
+   "title": "Miten fuusio vapauttaa energiaa",
+   "left": [
+    {
+     "fig": "kalvo/dt",
+     "f": false
+    },
+    {
+     "p": "Tuotteiden massa on pienempi kuin polttoaineen; puuttuva massa muuttuu energiaksi, $E = mc^2$: $17{,}6\\,\\text{MeV}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "hard",
+   "title": "Miksi se on vaikeaa?",
+   "left": [
+    {
+     "p": "”Fuusio on vaikeaa, koska polttoaine on hyvin harvinaista.” **Mikä on tarkin korjaus?**",
+     "f": false
+    },
+    {
+     "p": "Deuteriumia on runsaasti. Vaikeaa on se, että ytimet hylkivät toisiaan: plasman on oltava noin $150$ miljoonaa °C, tiheää ja koossa riittävän kauan.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dt",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "Tritium on radioaktiivista ja harvinaista, joten tulevan voimalan on hyödettävä se litiumista. Seinien on kestettävä kuumuus ja neutronit. Suuri vahvistuskaan ei ole sähköä: ITERissä ei ole turbiineja."
+  },
+  {
+   "type": "sovella",
+   "id": "result",
+   "title": "Tulos, suunnitelma vai mielipide?",
+   "left": [
+    {
+     "p": "”Heinäkuussa 2026 asennettiin kuudes astiamoduuli.” ”D–T-käyttö alkaa vuonna 2039.” ”Fuusio ratkaisee maailman energiaongelmat.”",
+     "f": false
+    },
+    {
+     "p": "**Mikä on mikäkin?**",
+     "f": false
+    },
+    {
+     "p": "Ensimmäinen on **tulos**, toinen **suunnitelma**, kolmas **mielipide** tai toive.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kinds",
+     "f": true
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "sovella",
+   "id": "source",
+   "title": "Mikä lähde ensin?",
+   "left": [
+    {
+     "p": "Haluat tietää ITERin nykyisen aikataulun. **Mikä lähde kannattaa tarkistaa ensin?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Uusin perussuunnitelma sivulla iter.org",
+       "right": true
+      },
+      {
+       "text": "Vuoden 2022 video"
+      },
+      {
+       "text": "Vuoden 2018 juttu"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Alkuperäislähde, jossa on uusin suunnitelma.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "write",
+   "title": "Oikaisuhuomautus",
+   "left": [
+    {
+     "p": "Kirjoita 2–3 virkettä, jotka uutissivusto voisi nyt lisätä vuoden 2018 jutun alle, jossa sanotaan: ”ITERin ensimmäisen plasman suunnitelma on 2025.” Ole reilu ja tarkka.",
+     "f": false
+    },
+    {
+     "p": "Mainitse vanha suunnitelma (2016: 2025) ja uusi (2024: tutkimuskäyttö 2034, D–T 2039).",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paper",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}
