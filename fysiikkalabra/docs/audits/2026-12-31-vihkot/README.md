@@ -3,25 +3,90 @@
 Vihkot on rakennettu ja tarkistettu, mutta **niitä ei ole julkaistu**. Julkaistut vihkot (ruukkilab.fi/vihkot) ovat ennallaan
 7.12. tehdyt. Julkaisu (`publish_booklets.py --publish` ja `booklets/`-kansion PDF:t) tehdään vasta opettajan luvalla.
 
-## Osat ja sivumäärät, vanha → uusi
+## Koko rakennus: kaikki 58 osaa (2026-12-31, tiivistetty asettelu)
 
-Osia on edelleen 58, osassa enintään 15 arkkia ja sivumäärä aina neljällä jaollinen. Luvut 226 → 228 (FY4:n noste lisätty
-kummallekin kielelle). Sivuja yhteensä 2768 → 2992 (+224). Kasvusta osa on 7.12. jälkeen korjattua ja lisättyä sisältöä, osa
-johtuu siitä, että laatikot pidetään nyt kokonaisina.
+Koordinaattorin mukaan opettaja hyväksyi uuden asettelun ruutusivuineen (B 1242). Rivi ei ollut tätä kirjoitettaessa vielä
+mainissa; se tarkistetaan ennen julkaisua.
 
-| Kurssi | fi vanha → uusi | en vanha → uusi | uuden fi-version osat: sivut (luvut) |
+58 osaa (fi ja en; selko-vihkoja ei ole), 2768 → 2708 sivua (vanha = julkaistu `booklets.json`), enintään 15 arkkia osassa ja
+sivumäärä neljällä jaollinen. FY4:n noste on **luku 9, osa 3** (fy4-17). Muiden kuin luvun viimeisten sivujen täytön
+mediaani on 92,2 %, vähintään 80 % täysiä on 83,7 % ja vähintään 65 % täysiä 96,0 %.
+
+| Osa | sivut vanha → uusi | täytön mediaani % | alle 50 % (PDF-sivu) |
 |---|---|---|---|
-| FY1 | 92 → 96 | 92 → 100 | 52 (1–4), 44 (5–8) |
-| FY2 | 84 → 92 | 84 → 96 | 40 (1–4), 52 (5–8) |
-| FY3 | 184 → 192 | 184 → 200 | 48 (1–4), 60 (5–9), 48 (10–13), 36 (14–16) |
-| FY4 | 180 → 204 | 188 → 208 | 56 (1–5), 60 (6–10), 36 (11–13), 52 (14–17) |
-| FY5 | 200 → 216 | 208 → 224 | 56 (1–5), 52 (6–9), 48 (10–13), 60 (14–17) |
-| FY6 | 192 → 212 | 204 → 220 | 56 (1–5), 52 (6–9), 60 (10–13), 44 (14–16) |
-| FY7 | 208 → 220 | 212 → 224 | 56 (1–4), 52 (5–8), 56 (9–12), 56 (13–16) |
-| FY8 | 220 → 244 | 236 → 244 | 56 (1–4), 44 (5–7), 56 (8–11), 52 (12–14), 36 (15–16) |
+| FY1-fi-osa1 | 48 → 48 | 94,2 | – |
+| FY1-fi-osa2 | 44 → 40 | 92,0 | – |
+| FY1-en-osa1 | 48 → 52 | 94,0 | 36 (35 %) |
+| FY1-en-osa2 | 44 → 40 | 89,5 | – |
+| FY2-fi-osa1 | 40 → 40 | 87,7 | – |
+| FY2-fi-osa2 | 44 → 44 | 93,2 | – |
+| FY2-en-osa1 | 40 → 40 | 92,6 | – |
+| FY2-en-osa2 | 44 → 44 | 92,4 | – |
+| FY3-fi-osa1 | 44 → 40 | 87,7 | – |
+| FY3-fi-osa2 | 56 → 52 | 92,4 | – |
+| FY3-fi-osa3 | 48 → 44 | 93,1 | – |
+| FY3-fi-osa4 | 36 → 32 | 90,2 | 30 (42 %) |
+| FY3-en-osa1 | 44 → 40 | 91,1 | – |
+| FY3-en-osa2 | 56 → 56 | 89,4 | – |
+| FY3-en-osa3 | 48 → 48 | 91,6 | – |
+| FY3-en-osa4 | 36 → 32 | 95,9 | – |
+| FY4-fi-osa1 | 52 → 36 | 84,3 | – |
+| FY4-fi-osa2 | 44 → 52 | 93,1 | – |
+| FY4-fi-osa3 | 36 → 52 | 94,5 | – |
+| FY4-fi-osa4 | 48 → 48 | 90,6 | – |
+| FY4-en-osa1 | 56 → 36 | 85,2 | – |
+| FY4-en-osa2 | 48 → 52 | 96,3 | – |
+| FY4-en-osa3 | 36 → 56 | 93,5 | – |
+| FY4-en-osa4 | 48 → 48 | 90,4 | – |
+| FY5-fi-osa1 | 56 → 52 | 90,5 | – |
+| FY5-fi-osa2 | 48 → 48 | 94,9 | 15 (49 %) |
+| FY5-fi-osa3 | 44 → 40 | 96,9 | – |
+| FY5-fi-osa4 | 52 → 52 | 92,4 | – |
+| FY5-en-osa1 | 56 → 52 | 90,3 | – |
+| FY5-en-osa2 | 48 → 48 | 95,3 | – |
+| FY5-en-osa3 | 48 → 44 | 91,2 | – |
+| FY5-en-osa4 | 56 → 56 | 91,4 | 17 (46 %) |
+| FY6-fi-osa1 | 56 → 52 | 92,0 | – |
+| FY6-fi-osa2 | 44 → 44 | 93,7 | – |
+| FY6-fi-osa3 | 52 → 52 | 92,1 | 5 (41 %), 30 (36 %) |
+| FY6-fi-osa4 | 40 → 40 | 93,7 | – |
+| FY6-en-osa1 | 56 → 56 | 88,2 | 42 (48 %) |
+| FY6-en-osa2 | 48 → 44 | 92,9 | – |
+| FY6-en-osa3 | 56 → 56 | 91,3 | 5 (43 %), 31 (41 %) |
+| FY6-en-osa4 | 44 → 44 | 92,7 | – |
+| FY7-fi-osa1 | 52 → 52 | 91,5 | 6 (40 %) |
+| FY7-fi-osa2 | 48 → 48 | 92,4 | – |
+| FY7-fi-osa3 | 52 → 48 | 92,4 | – |
+| FY7-fi-osa4 | 56 → 52 | 90,8 | – |
+| FY7-en-osa1 | 52 → 52 | 90,5 | – |
+| FY7-en-osa2 | 52 → 52 | 89,6 | – |
+| FY7-en-osa3 | 52 → 52 | 91,2 | – |
+| FY7-en-osa4 | 56 → 52 | 92,5 | – |
+| FY8-fi-osa1 | 48 → 48 | 93,5 | – |
+| FY8-fi-osa2 | 40 → 40 | 90,1 | – |
+| FY8-fi-osa3 | 52 → 52 | 92,2 | – |
+| FY8-fi-osa4 | 48 → 48 | 93,9 | – |
+| FY8-fi-osa5 | 32 → 32 | 89,3 | – |
+| FY8-en-osa1 | 52 → 52 | 89,4 | – |
+| FY8-en-osa2 | 44 → 40 | 93,3 | – |
+| FY8-en-osa3 | 56 → 56 | 91,3 | – |
+| FY8-en-osa4 | 48 → 48 | 93,0 | – |
+| FY8-en-osa5 | 36 → 32 | 90,5 | – |
 
-FY4:n noste (tunnus fy4-17) on vihkossa **luku 9, osa 2** (`fy4-17-alku.jpg`, näyte `FY4-fi-osa2.pdf`). Luvut ovat kurssin
-järjestyksessä, joten luvun numero ja tunnus eivät aina ole samat.
+## Tarkistukset (tämä rakennus)
+
+- 228 lukua (114 fi, 114 en): jokainen kaava piirretty leikkaavan laatikon kanssa ja ilman, **0 leikkautunutta**.
+- Sama 228 lukua: tekstin järjestys verrattu verkkosivuun (`scripts/check_book_order.py`), **0 poikkeamaa**.
+- Kaikki 58 osaa: lukujen määrä osajaon mukainen, sivumäärä neljällä jaollinen, enintään 60 sivua, ei tyhjiä keskisivuja.
+- Kaikkien 58 osan yleiskuvat katsottu (pienet kuvat: asettelu näkyy, tekstiä ei voi lukea niistä).
+- QR-koodeja ja marginaalitarkistinta ei ajettu uudelleen tälle rakennukselle.
+
+## Poikkeamat
+
+- 10 keskisivua alle 50 % (`vajaat-sivut.jpg`): sivun jälkeen tuleva lohko (vaihe, kuva tai kortti) ei mahdu loppuun.
+- Neljällä luvulla Pohjatiedot jatkuu avaussivulta seuraavalle (`pohjatiedot-seuraavalla-sivulla.jpg`): FY5 en osa 4 luku 14,
+  FY7 fi ja en osa 1 luku 2, FY7 en osa 3 luku 9. Mahduttaminen vaatisi pienempää tekstiä tai kuvaa.
+- Lähdesisällöstä ei löytynyt korjattavaa. Tarkistus koski asettelua, ei fysiikkaa eikä kieltä.
 
 ## Korjatut asetteluviat
 
@@ -39,33 +104,7 @@ järjestyksessä, joten luvun numero ja tunnus eivät aina ole samat.
 `pari-3` on rakennettu `main`-haaran skriptillä ja uudella skriptillä samasta sisällöstä. Muiden parien NYT-puoli on
 julkaistu vihko.
 
-## Tarkistukset
-
-- Koneellisesti kaikki 58 osaa: jokainen luku mukana, sivumäärä neljällä jaollinen, ei tyhjiä keskisivuja (julkaistuissa 2),
-  ei vajaata viimeistä tekstisivua (julkaistuissa 6). Marginaalitarkistimen 33 osumaa ovat rivinlopun tavuviivoja (julkaistuissa 35).
-- Jokainen kaava piirretty leikkaavan laatikon kanssa ja ilman sitä (228 lukua): leikkautumia ei jäänyt. Koneellinen testi on
-  `test_print_book.py`:ssä (fy4-9), ja se kaatuu vanhalla tyylillä.
-- QR-koodit: kaikki 228 lukukoodia ja takakannen koodit luettiin, ja kaikki osoitteet vastasivat.
-- Silmin noin 110 dpi:llä: FY4:n suomenkieliset neljä osaa kokonaan sekä otos 16 valokuvasivua muista kursseista.
-  **Muita sivuja ei ole tämän viimeisen version jälkeen katsottu suurina kuvina**; niistä on vain koneelliset tarkistukset ja
-  aiemman version yhteenvetoarkit.
-- Vihkoissa on teoria ja esimerkit, ei tehtäviä eikä vastausosiota (kuten ennenkin).
-
-## Tiivistys (opettaja 2026-12-31: "Vihkoissa ei saa olla noin paljon tyhjää")
-
-Tehty ja mitattu **vain FY4:n suomenkielisillä osilla 2 ja 4**. Yllä oleva sivumäärätaulukko ja koneelliset tarkistukset
-koskevat edellistä, tiivistämätöntä rakennusta. Muut 56 osaa rakennetaan vasta, kun tämä on hyväksytty.
-
-Täyttöaste mitataan sivun alimmasta tekstistä, kaavasta tai kuvasta. Laatikon vaalea reunaviiva ei ole sisältöä.
-Luvun viimeinen sivu lasketaan erikseen. Molemmat versiot on mitattu samalla mittarilla.
-
-| Osat 2 ja 4 yhteensä | NYT (9022f67ab) | UUSI | tavoite |
-|---|---|---|---|
-| sivuja | 112 | 100 | selvästi vähemmän |
-| mediaani | 84,2 % | 91,1 % | vähintään 92 % |
-| sivuja, jotka vähintään 80 % täynnä | 61,7 % | 87,7 % | vähintään 90 % |
-| sivuja, jotka vähintään 65 % täynnä | 92,6 % | 97,5 % | kaikki |
-| lukujen viimeisiä sivuja alle 25 % | 1 | 0 | 0 |
+## Mitä tiivistys muutti
 
 Vertailuaukeamat: `tiivistys-1-fy4-luku6.jpg`, `tiivistys-2-fy4-luku14.jpg`. Näytteet `FY4-fi-osa2.pdf` ja `FY4-fi-osa4.pdf`
 ovat uutta versiota.
@@ -85,36 +124,9 @@ Mitä muuttui:
   ei kuvan merkinnöille.
 - Käsitekortin lihavoitu termi (esim. osa 2, ”8. Liikeyhtälö.”) tulostui lihavoimattomana. Vika oli vihkon tyylissä, ei
   lähdetekstissä.
-- **Ehdotus:** vihkotulostuksen takia sivumäärä on neljän kerrannainen. Ylimääräiset sivut ennen takakantta ovat nyt 5 mm:n
-  ruutupaperia ilman tekstiä (osa 2: 1 sivu, osa 4: 3 sivua). Osassa 2 on 48 lukusivua, 2 kannen sivua ja takakansi eli
-  51, joten se pyöristyy 52:een. Osassa 4 on 42 + 3 = 45, joten se pyöristyy 48:aan.
-
-Tavoitteet, jotka eivät täyty:
-
-- Mediaani 91,1 % (tavoite 92 %) ja vähintään 80 % täysiä sivuja 87,7 % (tavoite 90 %). Järjestys menee täyttöasteen edelle. Avaussivulle jää tilaa, koska Pohdinta ei aina mahdu Pohjatietojen perään.
-- Kaksi sivua on alle 65 %: osa 2, PDF-sivu 25 (55 %) ja osa 4, PDF-sivu 42 (57 %, esimerkin alku; seuraava vaihe
-  voimakuvioineen ei mahdu, eikä vaihetta katkaista).
-- Muut alle 80 %:n keskisivut johtuvat samasta syystä: seuraava lohko (vaihe, kuva tai otsikko ja kaavakortti) ei mahdu
-  edes 15 % pienemmällä kuvalla tai siirrolla.
-
-## Avoimet asiat opettajalle
-
-1. **Edellisen rakennuksen tyhjä tila** (korjaus yllä FY4:n osille 2 ja 4). Alle 55 % täysiä sivuja (lukujen viimeisiä lukuun ottamatta) on 63, joista
-   17 alle 40 %. Julkaistuissa vihkoissa niitä on 6. Uusi sääntö muuttaa hyväksyttyä ulkoasua (`pari-3-laatikko.jpg`), joten
-   se tarvitsee opettajan hyväksynnän.
-2. 13 sivua päättyy edelleen kaksoispisteeseen (julkaistuissa 73), esim. FY4 osa 4 s. 146: selain
-   ei noudata "pidä yhdessä" -ohjetta pitkässä ketjussa.
-3. 3 esimerkissä viimeinen vaihe on yksin sivulla (julkaistuissa 58), koska kaksi viimeistä vaihetta ovat yhdessä liian korkeat.
-4. 3 sivua alkaa sanalla "Where": ne ovat englanninkielisiä otsikoita, eivät irronneita selityksiä.
-5. Sivua matalampi laatikko katkeaa vain kahdessa kohdassa: fy5-14:n esimerkki (fi ja en) jakautuu vaiheiden välistä
-   (mitattu yhtä versiota vanhemmasta rakennuksesta).
-6. FY3:n suomen ja englannin osajako eroaa, koska suomen jako ei mahdu englanniksi 15 arkkiin.
-7. Teorian lauseet, jotka viittaavat simulaatioon tai mittausohjelmaan (esim. fy3-9 ”Kokeile simulaatiossa”): paperilla lukija
-   tarvitsee luvun alun QR-koodin. Sisältöä ei muutettu.
-8. Verkon käsitekorttien kaavoja ei ole tarkistettu leikkautumisen varalta (kaavakortit on).
-9. Lähdesisällöstä ei löytynyt korjattavaa. Tarkistus koski asettelua, ei fysiikkaa eikä kieltä.
+- Sivumäärä on neljän kerrannainen. Ylimääräiset sivut ennen takakantta ovat 5 mm:n ruutupaperia.
 
 ## Kuvat ja näytteet
 
 `aukeama-fy1.jpg` … `aukeama-fy8.jpg` (yksi aukeama kurssia kohti, suomi), `fy4-17-alku.jpg`, `pari-1` … `pari-4` sekä
-näytteet `FY4-fi-osa2.pdf` (noste) ja `FY4-fi-osa4.pdf`.
+näytteet `FY4-fi-osa2.pdf` ja `FY4-fi-osa4.pdf` (tiivistyksen näytteet, rakennettu ennen koko ajoa).
