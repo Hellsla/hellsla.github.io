@@ -221,11 +221,12 @@ def theory_anchors(course, lid, md_text, folder):
     heads = lambda t: re.findall(r"^### +(.+?)\s*$", t, re.M)
     fi, own = heads((courses.ROOT / "content" / i18n.SOURCE / course / lid / "lesson.md").read_text(encoding="utf-8")), heads(md_text)
     if len(fi) != len(own): return md_text
-    marks = {fi.index(g["theory"]): g["id"].rsplit("-", 1)[1] for g in wanted if g["theory"] in fi}
+    marks = {}                                              # two goals may name the same heading
+    for g in wanted:
+        if g["theory"] in fi: marks.setdefault(fi.index(g["theory"]), []).append(g["id"].rsplit("-", 1)[1])
     n = iter(range(len(own)))
     def mark(m):
-        i = next(n)
-        return m.group(0).rstrip() + (f' <span id="teoria-{marks[i]}"></span>' if i in marks else "")
+        return m.group(0).rstrip() + "".join(f' <span id="teoria-{t}"></span>' for t in marks.get(next(n), []))
     return re.sub(r"^### +.+$", mark, md_text, flags=re.M)
 
 

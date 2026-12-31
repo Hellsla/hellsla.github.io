@@ -1,8 +1,8 @@
 # Tavoitekartta (työjono 115)
 
-Yksi JSON-tiedosto kurssia kohti (`fy4.json`: luvut 1–3). Mikään sivu ei vielä lue sitä.
+Yksi JSON-tiedosto kurssia kohti (`fy4.json`: luvut 1–17). Sivut lukevat sitä vain kokeilukytkimen (`?ohjaus=1`) takana.
 
-- `id`: `<luku>-t<n>`, pysyvä. `t<n>` on luvun itsearvioinnin väite `tavoite-<n>` (`itsearvio/fi.json`); väitteiden tekstiä ei kopioida tänne.
+- `id`: `<luku>-t<n>`, pysyvä. `t<n>` on luvun itsearvioinnin väite `tavoite-<n>` (`itsearvio/fi.json`; jos luvulta puuttuu oma, `inquiry.json`:n `learn`-rivi); väitteiden tekstiä ei kopioida tänne.
 - `main`: tehtävät, jotka mittaavat juuri tätä tavoitetta. `secondary`: tavoite tarvitaan, mutta tehtävän pääasia on muu. Luokittele tehtävän fysikaalisen sisällön mukaan.
 - `theory`: luvun `lesson.md`:n `###`-otsikko sanasta sanaan tai `null` (koko Teoria-vaihe). `sim`: `inquiry.json`:n kohtien tunnisteet, tyhjä jos omaa ei ole. `example`: `"example"`.
 

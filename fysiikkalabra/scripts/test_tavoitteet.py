@@ -41,6 +41,9 @@ for name, goals, want in CASES:
     if not any(want in e for e in errors): failed.append(f"{name}: {errors}")
 if not run(broken(main=["a"], secondary=["b", "c", "d"]))[1]: failed.append("a thin goal gives no warning")
 if tavoitteet.main() != 0: failed.append("the repository's own maps")
+fy4 = tavoitteet.read(tavoitteet.ROOT / "tavoitteet/fy4.json")["goals"]
+if {g["id"].rsplit("-t", 1)[0] for g in fy4} != {f"fy4-{n}" for n in range(1, 18)}: failed.append("fy4: every chapter from 1 to 17 has goals")
+if len(tavoitteet.statements(tavoitteet.ROOT, "FY4", "fy4-17", "fi")) != 3: failed.append("a chapter without statements of its own uses its learn lines")
 for f in failed: print(f"FAIL {f}")
 print(f"test_tavoitteet: {len(failed)} failed")
 sys.exit(1 if failed else 0)

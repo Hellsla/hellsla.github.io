@@ -16,6 +16,15 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def statements(root, course, lid, lang):
+    """The chapter's self-assessment statements as the pages show them (build.self_goals): the lesson's own extra ones,
+    else itsearvio/<lang>.json, else the lesson's learn lines."""
+    d = root / "content" / lang / course / lid / "inquiry.json"
+    inq = read(d) if d.is_file() else {}
+    f = root / "itsearvio" / f"{lang}.json"
+    return inq.get("self_extra") or (read(f).get(lid) if f.is_file() else None) or inq.get("learn") or []
+
+
 def chapter_facts(root, course, lid):
     """(exercise ids, ### headings, inquiry activity ids) of a chapter, or None when it does not exist."""
     d = root / "content/fi" / course / lid
@@ -35,7 +44,6 @@ def check_map(root, path):
         if data["v"] != 1 or course.lower() != path.stem or not isinstance(goals, list): raise ValueError("v, course or goals")
     except (ValueError, KeyError, TypeError, AttributeError) as e:
         return [f"{name}: not a goal map ({e})"], []
-    statements = {l: read(root / "itsearvio" / f"{l}.json") for l in ("fi", "en")}
     chapters, seen = {}, set()
     for g in goals:
         gid = g.get("id") if isinstance(g, dict) else None
@@ -50,9 +58,9 @@ def check_map(root, path):
         if facts is None:
             errors.append(f"{name}: no chapter {lid}"); continue
         tasks, heads, acts = facts
-        for lang, st in statements.items():
-            if sorted(n for n, _ in items) != list(range(1, len(st.get(lid) or []) + 1)):
-                errors.append(f"{lid}: the goals do not match the statements of itsearvio/{lang}.json")
+        for lang in ("fi", "en"):
+            if sorted(n for n, _ in items) != list(range(1, len(statements(root, course, lid, lang)) + 1)):
+                errors.append(f"{lid}: the goals do not match the {lang} statements")
         used = set()
         for _, g in items:
             gid, listed = g["id"], g["main"] + g["secondary"]

@@ -224,7 +224,7 @@ with sync_playwright() as pw:
           KEY: done(fy4_1_L1_05="own", fy4_1_L1_09="own", fy4_1_L2_04="own", fy4_1_L1_01="todo", fy4_1_L1_02="sol", fy4_1_L1_04="hint")}, MOD)
     page.click(".my-toggle")
     page.wait_for_selector(".oh-col")
-    expect("one button for each mapped chapter's column", page.eval_on_selector_all(".oh-col", "(b) => b.map((x) => x.dataset.ch)") == ["fy4-1", "fy4-2", "fy4-3"])
+    expect("one button for each mapped chapter's column", page.eval_on_selector_all(".oh-col", "(b) => b.map((x) => x.dataset.ch)") == [f"fy4-{n}" for n in range(1, 18)])
     expect("a column's button reaches the grid's last row", page.evaluate("() => { const b = document.querySelector('.oh-col').getBoundingClientRect(), g = document.querySelector('.sm-grid').getBoundingClientRect(); return b.height >= g.height - 4; }"))
     expect("every cell's name says its level", page.eval_on_selector_all(".sm-cell:not(.sm-gap)", "(c) => c.every((x) => x.getAttribute('role') === 'img' && /\\(.+\\)$/.test(x.getAttribute('aria-label')))"))
     expect("the panel is closed until a chapter is chosen", not page.is_visible(".oh-panel"))
@@ -292,6 +292,23 @@ with sync_playwright() as pw:
     page.click(".oh-recall summary")
     expect("390 px: no horizontal scroll, today's boxes", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
     page.set_viewport_size({"width": 1280, "height": 900})
+
+    # ---- chapters 4-17: the whole module is mapped (a later chapter, a shared theory heading, a chapter without statements) ----
+    seed({on: "1", "ruukkilabra:itsearvio:fy4-9": rate({2: "c"}), KEY: json.dumps({"v": 1, "tasks": hist(fy4_9_L2_07=("todo", 3))})}, MOD)
+    page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    today = [t.replace("\xa0", " ") for t in texts(".oh-today li")]
+    expect("a later chapter's difficulty is offered today", any("impulssi kuvaajan pinta-alasta" in t for t in today), today)
+    for ch in ("fy4-4", "fy4-9", "fy4-13", "fy4-17"):
+        page.click(f'.oh-col[data-ch="{ch}"]')
+        page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
+        hrefs = page.eval_on_selector_all(".oh-links a, .oh-goal .oh-go", "(a) => a.map((x) => x.getAttribute('href'))")
+        text = (SITE / f"{ch}.html").read_text()
+        missing = [h for h in hrefs if f'id="{h.split("#")[1]}"' not in text]
+        expect(f"{ch}: three goals, every link leads to a place on the chapter", page.locator(".oh-goal").count() == 3 and hrefs and not missing, missing)
+    seed({on: "1"}, PAGE.replace("fy4-1.html", "fy4-9.html"))
+    page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] label[data-level="d"]')
+    go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] .pr-go')
+    expect("fy4-9: a goal rated 'harjoittelen vielä' offers a task", go is not None and go.get_attribute("href").startswith("#fy4-9-L"), go and go.get_attribute("href"))
 
     seed({"ruukkilabra:ohjaus-kokeilu": "1"}, PAGE)
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="d"]')
