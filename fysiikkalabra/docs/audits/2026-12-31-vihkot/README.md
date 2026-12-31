@@ -78,7 +78,7 @@ mediaani on 92,2 %, vähintään 80 % täysiä on 84,1 % ja vähintään 65 % t�
 - 228 lukua (114 fi, 114 en): jokainen kaava piirretty leikkaavan laatikon kanssa ja ilman, **0 leikkautunutta**.
 - Sama 228 lukua: tekstin järjestys verrattu verkkosivuun (`scripts/check_book_order.py`), **0 poikkeamaa**.
 - Kaikki 58 osaa: lukujen määrä osajaon mukainen, sivumäärä neljällä jaollinen, enintään 60 sivua, ei tyhjiä keskisivuja.
-- Kaikkien 58 osan yleiskuvat katsottu (pienet kuvat: asettelu näkyy, tekstiä ei voi lukea niistä).
+- Kaikkien 58 osan yleiskuvat katsottu ennen viimeisiä 14 korjausta (korjatut sivut katsottu erikseen) (pienet kuvat: asettelu näkyy, tekstiä ei voi lukea niistä).
 - QR-koodeja ja marginaalitarkistinta ei ajettu uudelleen tälle rakennukselle.
 
 ## Aiemmat 14 poikkeamaa, korjattu yleisinä sääntöinä
@@ -134,5 +134,5 @@ Mitä muuttui:
 
 ## Kuvat ja näytteet
 
-`aukeama-fy1.jpg` … `aukeama-fy8.jpg` (yksi aukeama kurssia kohti, suomi), `fy4-17-alku.jpg`, `pari-1` … `pari-4` sekä
-näytteet `FY4-fi-osa2.pdf` ja `FY4-fi-osa4.pdf` (tiivistyksen näytteet, rakennettu ennen koko ajoa).
+`yleiskuva-fy1.jpg` … `yleiskuva-fy8.jpg` (kurssin suomenkielisen osan 1 kaikki sivut, lopullinen asettelu), `fy4-17-alku.jpg`, `pari-1` … `pari-4` sekä
+näytteet `FY4-fi-osa2.pdf` ja `FY4-fi-osa4.pdf` (lopullisesta asettelusta).
