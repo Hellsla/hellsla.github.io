@@ -4156,7 +4156,7 @@
     "mx_todo_n": "{{n}} to practise",
     "mx_theory": "Read the theory",
     "mx_sim": "Explore the simulation",
-    "mx_example": "See the example",
+    "mx_example": "See example {{n}}",
     "mx_practise": "Practise: task {{num}}",
     "rec_move_on": "You can move on.",
     "rec_check": "Check it with one more task.",

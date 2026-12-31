@@ -6,6 +6,7 @@ its theory heading, experiments, worked example and exercises. No page reads it 
 Errors: a malformed file, a repeated or wrong goal id, goals that do not match the chapter's statements (fi and en), a
 task, heading, experiment or example that does not exist, a task listed twice in a goal, a chapter exercise in no goal."""
 import json, pathlib, re, sys
+import inquiry
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FEW = 4   # fewer main tasks than this: no strong recommendation and no fresh task for a review
@@ -25,14 +26,43 @@ def statements(root, course, lid, lang):
     return inq.get("self_extra") or (read(f).get(lid) if f.is_file() else None) or inq.get("learn") or []
 
 
+# A goal's "theory" names where "Lue teoria" lands: a ### heading word for word, or {"para": the start of a paragraph}.
+# Both are given in Finnish; a translation is found by place, so it must be cut into the same headings.
+def layout(md):
+    """[(heading level, heading, offset of the heading line's end, [(offset, paragraph)])] of a lesson.md, one per heading."""
+    masked = re.sub(r"<(svg|figure)\b.*?</\1>|^```.*?^```", lambda m: "<" * len(m.group(0)), md, flags=re.S | re.M)
+    out = []
+    for m in re.finditer(r"^(#+) +(.+?)[ \t]*$|^(?=(?:\*|\$(?!\$)|[^\W\d_]))(.+)$", masked, re.M):
+        if m[1]:
+            out.append((len(m[1]), md[m.start(2):m.end(2)], m.end(2), []))
+        elif out and (masked[m.start() - 2:m.start()] == "\n\n" or m.start() == out[-1][2] + 1):   # after a blank line or right under its heading
+            out[-1][3].append((m.start(), md[m.start():m.end()]))
+    return out
+
+
+def place(fi, own, theory):
+    """(offset in the text of layout `own` for the mark, "head" or "para"), or None. `fi` is the Finnish layout."""
+    if isinstance(theory, str):
+        hits, same = [(i, None) for i, h in enumerate(fi) if h[0] == 3 and h[1] == theory], None
+    else:
+        hits = [(i, j) for i, h in enumerate(fi) for j, p in enumerate(h[3]) if p[1].startswith(theory["para"])]
+    if len(hits) != 1 or [h[0] for h in fi] != [h[0] for h in own]: return None
+    i, j = hits[0]
+    if j is None: return own[i][2], "head"
+    if len(own[i][3]) == len(fi[i][3]): return own[i][3][j][0], "para"
+    return own[i][2], "head"      # the section is cut differently here: its heading
+
+
 def chapter_facts(root, course, lid):
-    """(exercise ids, ### headings, inquiry activity ids) of a chapter, or None when it does not exist."""
+    """(exercise ids, {language: layout of lesson.md}, inquiry activity ids, example box ids) of a chapter, or None."""
     d = root / "content/fi" / course / lid
     if not d.is_dir(): return None
     tasks = [e["id"] for items in read(d / "exercises/exercises.json").values() for e in items]
-    heads = {l[4:].strip() for l in (d / "lesson.md").read_text(encoding="utf-8").split("\n") if l.startswith("### ")}
-    acts = {a["id"] for a in read(d / "inquiry.json")["activities"] if a.get("id")}
-    return tasks, heads, acts
+    texts = {l: root / "content" / l / course / lid / "lesson.md" for l in ("fi", "en", "fi-easy")}
+    texts = {l: layout(f.read_text(encoding="utf-8")) for l, f in texts.items() if f.is_file()}
+    acts = read(d / "inquiry.json")["activities"]
+    boxes = [a["id"] for a, _ in inquiry.example_boxes(lid, [a for a in acts if a.get("stage") == "sovella"])]
+    return tasks, texts, {a["id"] for a in acts if a.get("id")}, boxes
 
 
 def check_map(root, path):
@@ -57,7 +87,7 @@ def check_map(root, path):
         facts = chapter_facts(root, course, lid)
         if facts is None:
             errors.append(f"{name}: no chapter {lid}"); continue
-        tasks, heads, acts = facts
+        tasks, texts, acts, boxes = facts
         for lang in ("fi", "en"):
             if sorted(n for n, _ in items) != list(range(1, len(statements(root, course, lid, lang)) + 1)):
                 errors.append(f"{lid}: the goals do not match the {lang} statements")
@@ -68,10 +98,16 @@ def check_map(root, path):
             for t in listed:
                 if t not in tasks: errors.append(f"{gid}: no task {t} in {lid}")
             if len(listed) != len(set(listed)): errors.append(f"{gid}: a task is listed twice")
-            if g["theory"] is not None and g["theory"] not in heads: errors.append(f"{gid}: no heading {g['theory']!r}")
+            spec = g["theory"]
+            if spec is not None and not (isinstance(spec, str) or (isinstance(spec, dict) and set(spec) == {"para"} and spec["para"])):
+                errors.append(f"{gid}: theory is a heading, {{\"para\": …}} or null")
+            elif spec is not None:
+                for lang, own in texts.items():
+                    if place(texts["fi"], own, spec) is None:
+                        errors.append(f"{gid}: no one place for theory {spec!r} in {lang}"); break
             for s in g["sim"]:
                 if s not in acts: errors.append(f"{gid}: no experiment {s}")
-            if g["example"] not in acts: errors.append(f"{gid}: no example {g['example']}")
+            if g["example"] is not None and g["example"] not in boxes: errors.append(f"{gid}: no example {g['example']}")
             if len(g["main"]) < FEW: warnings.append(f"{gid}: only {len(g['main'])} main tasks")
         errors += [f"{lid}: task {t} is in no goal" for t in tasks if t not in used]
     return errors, warnings

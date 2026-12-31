@@ -72,7 +72,7 @@
     const links = el('p', 'oh-links'), link = (key, hash, cls, v) => { const a = el('a', cls, S(key, v)); a.href = ch.id + '.html#' + hash; return a; };
     links.append(link('mx_theory', goal.theory ? 'teoria-t' + k : 'selita'));
     if (goal.sim) links.append(link('mx_sim', goal.sim));
-    if (goal.example) links.append(link('mx_example', goal.example));
+    if (goal.example) links.append(link('mx_example', goal.example.id, undefined, { n: goal.example.n }));
     body.append(links);
     const tid = next(goal, all);
     if (tid && D.nums[tid]) { const p = el('p'); p.append(link('mx_practise', tid, 'oh-go', { num: D.nums[tid] })); body.append(p); }

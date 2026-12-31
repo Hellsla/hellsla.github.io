@@ -273,6 +273,29 @@ with sync_playwright() as pw:
     tops = page.eval_on_selector_all(".oh-goal", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().top))")
     expect("390 px: the goals one under another, no horizontal scroll", len(set(tops)) == 3 and page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"), tops)
     page.set_viewport_size({"width": 1280, "height": 900})
+    # each goal's own theory place, simulation and example: every link lands where its target is in view, a closed box opened
+    seed({"ruukkilabra:ohjaus-kokeilu": "1"}, MOD)
+    page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    hrefs = {}
+    for ch in [f"fy4-{n}" for n in range(1, 18)]:
+        page.click(f'.oh-col[data-ch="{ch}"]')
+        hrefs[ch] = page.eval_on_selector_all(".oh-goal", "(g) => g.map((d) => [...d.querySelectorAll('.oh-links a')].map((a) => [a.textContent, a.getAttribute('href')]))")
+    one = hrefs["fy4-1"]
+    expect("chapter 1: three goals, three different theory places, simulations and examples",
+           all(len({g[k][1] for g in one}) == 3 for k in range(3)), one)
+    expect("the example link says which example", [g[-1][0].replace("\xa0", " ") for g in one] == ["Katso esimerkki 3", "Katso esimerkki 2", "Katso esimerkki 1"], [g[-1][0] for g in one])
+    lost, hidden = [], []
+    for ch, goals in hrefs.items():
+        for url in sorted({h for g in goals for _, h in g}):
+            page.goto("about:blank"); page.goto(PAGE.replace("fy4-1.html", url)); page.wait_for_load_state("load"); page.wait_for_timeout(700)
+            seen = page.evaluate("""() => { const e = document.getElementById(location.hash.slice(1)); if (!e) return null;
+                const t = e.tagName === 'SPAN' ? e.parentElement : e, at = e.tagName === 'SPAN' ? e : t, b = t.getBoundingClientRect(), top = at.getBoundingClientRect().top;
+                const hit = document.elementFromPoint(b.left + Math.min(20, b.width / 2), Math.max(top, 0) + 4), box = e.closest('details');
+                return [Math.round(top), innerHeight, !!(hit && hit.closest('.toc')), t.getClientRects().length > 0 && (!box || box.open)]; }""")
+            if seen is None: lost.append(url)
+            elif not (seen[3] and not seen[2] and -1 <= seen[0] < seen[1]): hidden.append((url, seen))
+    expect("every theory, simulation and example link has its target", not lost, lost)
+    expect("and lands with it in view, its box open", not hidden, hidden)
     # ---- step 5: Tänään sinulle and Muistatko vielä?, only inside Näytä edistyminen ----
     def ago(n):
         return (datetime.date.today() - datetime.timedelta(days=n)).isoformat()

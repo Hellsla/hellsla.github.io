@@ -4156,7 +4156,7 @@
     "mx_todo_n": "{{n}} harjoiteltavaa",
     "mx_theory": "Lue teoria",
     "mx_sim": "Tutki simulaatiota",
-    "mx_example": "Katso esimerkki",
+    "mx_example": "Katso esimerkki {{n}}",
     "mx_practise": "Harjoittele tehtävä {{num}}",
     "rec_move_on": "Voit jatkaa eteenpäin.",
     "rec_check": "Tee vielä yksi tehtävä ja tarkista, että osaat.",
