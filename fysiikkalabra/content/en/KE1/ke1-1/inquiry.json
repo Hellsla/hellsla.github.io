@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "contribution": "The chemistry chapter on the safety of everyday substances: labels are interpreted, the reliability of sources is evaluated, and LD50 and ADI values are used correctly.",
+  "learn": [
+    "read the hazard pictograms and instructions on a chemical package.",
+    "choose protective equipment that suits the situation.",
+    "evaluate whether a source of safety information can be trusted."
+  ],
+  "prior": [
+    "Substance, mixture and solution (lower secondary school)",
+    "Working safely in chemistry lessons (lower secondary school)",
+    "Percentage calculations and unit conversions (lower secondary school)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "In the cleaning cupboard there is a bottle whose label has a red-bordered square and the word *Danger*. Next to it is a jar of table salt.",
+      "question": "What do the pictogram and the word tell you before you open the cap?"
+    },
+    {
+      "id": "pr-seos",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Review from lower secondary: substance or mixture",
+      "prompt": "The detergent in the bottle contains water and substances dissolved in it. What is the detergent?",
+      "choices": [
+        {
+          "text": "A mixture in which other substances are dissolved in water.",
+          "feedback": "Exactly. That is why the label usually shows the names and concentrations of substances.",
+          "correct": true
+        },
+        {
+          "text": "A pure substance, because the liquid looks uniform.",
+          "feedback": "A solution looks uniform, but it contains several substances. It is a mixture."
+        },
+        {
+          "text": "A compound in which the water and the substances have reacted.",
+          "feedback": "Dissolving does not turn substances into one new substance. The substances are still there separately in the solution."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: which is more toxic?",
+      "prompt": "The oral LD50 value of substance A is $200\\,\\text{mg/kg}$ and that of substance B $3000\\,\\text{mg/kg}$ (invented values). LD50 is a dose per kilogram of body mass obtained from a toxicity test. Both values were measured in the same animal species. Which substance is more acutely toxic, that is, toxic in the short term?",
+      "justify": true,
+      "reveal": {
+        "after": "theory",
+        "pending": "The feedback opens once you have read about the LD50 value in the theory."
+      },
+      "choices": [
+        {
+          "text": "Substance A, because a smaller dose is enough to cause serious harm.",
+          "feedback": "Correct. LD50 is the dose that kills half of the test animals, so a small value means high acute toxicity.",
+          "correct": true
+        },
+        {
+          "text": "Substance B, because its value is larger.",
+          "feedback": "LD50 is the dose needed. A large value means that a lot of the substance is needed, so the substance is less toxic."
+        },
+        {
+          "text": "The substances are equally toxic, because both are poisons.",
+          "feedback": "There are large differences in toxicity, and LD50 shows them when the species and the route of administration are the same."
+        }
+      ]
+    },
+    {
+      "id": "kortit",
+      "stage": "tutki",
+      "type": "interpret",
+      "core": true,
+      "title": "Sorting: pictogram, hazard and protection",
+      "figure": "ke1-1/t-kortit",
+      "text": "The cards show three hazard pictograms (1–3) and three ways of preventing a hazard (A–C). First think, for each pictogram, what kind of hazard it warns about. Then choose the protection card that suits it."
+    },
+    {
+      "id": "laji-1",
+      "stage": "tutki",
+      "type": "choice",
+      "core": true,
+      "title": "Pictogram 1",
+      "prompt": "Which hazard and which protection card suit pictogram 1 best?",
+      "choices": [
+        {
+          "text": "The substance catches fire easily: card C.",
+          "feedback": "Correct. The flame warns of catching fire, so the substance is kept away from open flames.",
+          "correct": true
+        },
+        {
+          "text": "The substance corrodes skin: card B.",
+          "feedback": "The corrosion pictogram shows a liquid corroding a hand and a surface. Look at the picture of pictogram 1 again."
+        },
+        {
+          "text": "The substance is hazardous to aquatic organisms: card A.",
+          "feedback": "The environmental hazard pictogram shows a tree and a fish. Pictogram 1 shows a flame."
+        },
+        {
+          "text": "The substance catches fire easily: card A.",
+          "feedback": "The hazard is correct. A flammable liquid is not poured down the drain either, but the most important thing is to keep the substance away from open flames. Card C says that."
+        }
+      ]
+    },
+    {
+      "id": "laji-2",
+      "stage": "tutki",
+      "type": "choice",
+      "core": true,
+      "title": "Pictogram 2",
+      "prompt": "Which hazard and which protection card suit pictogram 2 best?",
+      "choices": [
+        {
+          "text": "The substance corrodes skin and eyes: card B.",
+          "feedback": "Correct. Safety goggles and protective gloves protect exactly the eyes and the skin.",
+          "correct": true
+        },
+        {
+          "text": "The substance catches fire easily: card C.",
+          "feedback": "The flame pictogram warns of catching fire. Pictogram 2 shows a liquid corroding a hand and a surface."
+        },
+        {
+          "text": "The substance corrodes skin and eyes: card A.",
+          "feedback": "The hazard is correct, but the card about the drain protects neither skin nor eyes."
+        },
+        {
+          "text": "The substance is hazardous to aquatic organisms: card A.",
+          "feedback": "There is no fish or tree in pictogram 2."
+        }
+      ]
+    },
+    {
+      "id": "laji-3",
+      "stage": "tutki",
+      "type": "choice",
+      "core": true,
+      "title": "Pictogram 3",
+      "prompt": "Which hazard and which protection card suit pictogram 3 best?",
+      "choices": [
+        {
+          "text": "The substance is hazardous to aquatic organisms: card A.",
+          "feedback": "Correct. A substance that is hazardous to the environment is not poured down the drain; the waste is handled according to the instructions.",
+          "correct": true
+        },
+        {
+          "text": "The substance can explode: card C.",
+          "feedback": "The exploding bomb warns of explosion. Pictogram 3 shows a tree and a fish."
+        },
+        {
+          "text": "The substance is hazardous to aquatic organisms: card B.",
+          "feedback": "The hazard is correct, but safety goggles and gloves do not stop the substance from getting into water."
+        },
+        {
+          "text": "The substance catches fire easily: card C.",
+          "feedback": "The flame pictogram is pictogram 1. Look at the picture of pictogram 3."
+        }
+      ]
+    },
+    {
+      "id": "ketju",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Conclusion",
+      "prompt": "Choose one pictogram and explain in your own words: what the pictogram shows, what kind of hazard it warns about and how you protect yourself against the hazard.",
+      "model": "For example, pictogram 2: the picture shows a liquid corroding a hand and a surface. It warns of a corrosive substance that can damage skin and eyes. That is why safety goggles and protective gloves are used and the instructions on the label are followed.",
+      "criteria": [
+        "I said what the pictogram shows.",
+        "I named the hazard that the pictogram warns about.",
+        "I chose the protection and said how it relates to the hazard."
+      ]
+    },
+    {
+      "id": "koe-pakkaus",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Experiment 1: what does the package tell you?",
+      "prompt": "Do the experiment at home or in class. Only read the labels of closed packages. Do not open, smell, taste or mix any products. Leave the products where they are. If they have to be moved, ask an adult. Do not open child-resistant packages.\n\nChoose three household products and record for each:\n\n- the product\n- hazard pictograms (or “no pictograms”)\n- signal word\n- one hazard statement\n- protective equipment, if the label mentions any\n- instructions for what to do in an accident\n\nFinally, write where you found the hazards and the protection instructions and what the label did not tell you.",
+      "model": "The hazards and instructions are found in the hazard pictograms, the signal word and the hazard and precautionary statements on the label. The label tells what kind of hazard is related to the substance and its concentration. It does not tell how great the risk is in your own use in particular. More extensive information is in the safety data sheet. If a product has no hazard pictogram, that does not prove that the product is harmless.",
+      "criteria": [
+        "For three products I recorded the pictograms, the signal word and a hazard statement, or noted that there were none.",
+        "I said in which part of the label I found the protection and the instructions for an accident.",
+        "I named one thing that the label did not tell."
+      ]
+    },
+    {
+      "id": "koe-lahde",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Experiment 2: whom would you believe?",
+      "prompt": "Do different sources give the same picture of the same substance? Choose a substance, for example table salt or acetic acid. Look for information on an authority’s page, in a manufacturer’s text and on a private page.\n\nRecord for each: the publisher, the date, one claim, whether a source is mentioned and your own assessment of reliability. Finally, write which source you trust most and why.",
+      "model": "In the comparison it is worth looking at the publisher, the date, the sources and the purpose of the page. An authority’s page is usually the most reliable, because its publisher is known and the purpose of the page is not to sell. A manufacturer’s safety data sheet tells about exactly its own product. A claim on a private page has to be checked elsewhere if no source is mentioned.",
+      "criteria": [
+        "For each source I recorded the publisher, the date and a claim.",
+        "I assessed whether a source is mentioned for the claim.",
+        "I justified my choice with at least two evaluation questions (who, when, based on what, why)."
+      ],
+      "optional": true
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your prediction",
+      "prompt": "Compare your prediction with the theory. What does the LD50 value tell you, and what does it not tell you?",
+      "predictions": [
+        "pred-1"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Find the error",
+      "prompt": "The ADI value of an invented additive is $8.0\\,\\text{mg/kg}$ per day, and a person’s mass is $50\\,\\text{kg}$. A student calculates the maximum amount like this: $50\\,\\text{kg} : 8.0\\,\\text{mg/kg} = 6.25\\,\\text{mg}$. Where is the error?",
+      "choices": [
+        {
+          "text": "The ADI has to be multiplied by the mass, not the mass divided by the ADI.",
+          "feedback": "Correct: $8.0\\,\\text{mg/kg} \\cdot 50\\,\\text{kg} = 400\\,\\text{mg}$. The units also reveal the error, because the result of the division would not be in milligrams.",
+          "correct": true
+        },
+        {
+          "text": "The mass has to be converted into grams first.",
+          "feedback": "The ADI is given per kilogram, so the mass may be in kilograms. The error is in the calculation."
+        },
+        {
+          "text": "The calculation has to use the LD50 value.",
+          "feedback": "The ADI gives the limit for daily intake. LD50 is a poisoning dose for test animals, and it is not used for this."
+        },
+        {
+          "text": "The ADI applies to a whole week, so the result has to be divided by seven.",
+          "feedback": "The ADI is given per day, so no division is needed."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "core": true,
+      "title": "How much still fits within the daily limit?",
+      "prompt": "The ADI value of an invented sweetener is $2.5\\,\\text{mg/kg}$ per day. A person whose mass is $68\\,\\text{kg}$ has already had $90\\,\\text{mg}$ of this substance from drinks on the same day. How many milligrams can they, according to the value, still have at most?",
+      "answer": 80,
+      "unit": "mg",
+      "tolerance": 0.02,
+      "hints": [
+        "What is the ADI given per?",
+        "First calculate how much of the substance they can have in a whole day.",
+        "Subtract the amount already had from the daily limit."
+      ],
+      "mistakes": [
+        {
+          "value": 170,
+          "feedback": "This is the daily limit for the whole day. Subtract the amount already had from it."
+        },
+        {
+          "value": 260,
+          "feedback": "You added the amount already had to the daily limit. It reduces the remaining amount, so it is subtracted."
+        }
+      ],
+      "solution": "**Given:** $\\text{ADI} = 2.5\\,\\text{mg/kg}$ per day (invented value), $m(\\text{person}) = 68\\,\\text{kg}$ and amount already had $m(\\text{had}) = 90\\,\\text{mg}$\n\n**Asked:** amount still allowed $m(\\text{more})$, unit mg\n\n**Principle:** The ADI is given per kilogram of body mass, so the maximum amount for a day is found by multiplying the ADI by the mass. The amount already had is part of this, so it is subtracted.\n\n**Formula:** $\\begin{aligned} &m(\\text{more}) \\\\ &= \\text{ADI} \\cdot m(\\text{person}) \\\\ &\\quad - m(\\text{had}) \\end{aligned}$\n\n**Conversions:** None needed: the kilograms cancel, and both amounts are in milligrams.\n\n**Substitution:** $\\begin{aligned} &m(\\text{more}) \\\\ &= \\text{ADI} \\cdot m(\\text{person}) \\\\ &\\quad - m(\\text{had}) \\\\ &= 2.5\\,\\text{mg/kg} \\cdot 68\\,\\text{kg} \\\\ &\\quad - 90\\,\\text{mg} \\\\ &= 80\\,\\text{mg} \\end{aligned}$\n\n**Answer:** $80\\,\\text{mg}$. The daily limit $170\\,\\text{mg}$ is known to the nearest ten milligrams, so the difference is also given that way.\n\n**Sense check:** The $90\\,\\text{mg}$ already had and the $80\\,\\text{mg}$ still allowed add up to $170\\,\\text{mg}$, which is the daily limit."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. A package without pictograms",
+      "prompt": "The package of a cleaning agent has no hazard pictogram at all. What can you conclude?",
+      "choices": [
+        {
+          "text": "The product has usually not been classified as seriously hazardous, but it can still cause harm.",
+          "feedback": "Correct. The lack of a pictogram does not make a product completely harmless, so it is worth reading the statements on the label.",
+          "correct": true
+        },
+        {
+          "text": "The product is completely harmless, so it can be used in any way you like.",
+          "feedback": "A pictogram tells about the hazard classification. Its absence does not guarantee that a large amount or wrong use could not cause harm."
+        },
+        {
+          "text": "The product comes from nature, so it is safe for everyone.",
+          "feedback": "The lack of a pictogram says nothing about origin, and natural origin does not guarantee safety."
+        },
+        {
+          "text": "The manufacturer has forgotten to put any markings on the product.",
+          "feedback": "Not all products have a hazard pictogram, because not all have been classified as hazardous."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "explain",
+      "core": true,
+      "title": "2. Is LD50 enough?",
+      "prompt": "Why does the LD50 value alone not tell whether a substance is hazardous in everyday life?",
+      "model": "LD50 only tells about acute toxicity in test animals when the substance is given in a certain way. It tells nothing about long-term harm or about how much of the substance you actually get in everyday life. The hazard also depends on the concentration, and the risk also on the amount and the way of use. A substance can, for example, be corrosive even if it is not very toxic when swallowed.",
+      "criteria": [
+        "I said that LD50 concerns acute toxicity and not long-term harm.",
+        "I said that the value depends on the species and the route of administration.",
+        "I mentioned that the concentration, amount or way of use affects the hazard or the risk."
+      ]
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Where do you check?",
+      "prompt": "You want to know in advance what to do if detergent splashes into your eye. Where do you check it, and why from there in particular?",
+      "model": "I check the label of the product, and more extensive information is in the safety data sheet. They concern exactly that product and its concentration. I get the rinsing time and further advice from the Poison Information Centre. I do not trust the advice in an advertisement.",
+      "criteria": [
+        "I named the label or the safety data sheet.",
+        "I justified it by saying that they concern exactly that product."
+      ]
+    }
+  ]
+}

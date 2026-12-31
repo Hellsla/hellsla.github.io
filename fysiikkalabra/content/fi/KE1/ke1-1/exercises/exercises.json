@@ -1,0 +1,590 @@
+{
+ "level1": [
+  {
+   "id": "ke1-1-L1-01",
+   "level": 1,
+   "text": "Millaisesta vaarasta kuvan varoitusmerkki kertoo?",
+   "answer": "Aine syttyy herkästi.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "concept"
+   ],
+   "core": true,
+   "figure": "ke1-1/t-liekki",
+   "choices": [
+    {
+     "text": "Aine syttyy herkästi.",
+     "feedback": "Oikein: merkissä on liekki.",
+     "correct": true
+    },
+    {
+     "text": "Aine syövyttää ihoa.",
+     "feedback": "Syövyttävyyden merkissä näkyy neste, joka syövyttää kättä ja pintaa."
+    },
+    {
+     "text": "Aine voi räjähtää.",
+     "feedback": "Räjähtämisestä varoittaa räjähtävä pommi."
+    },
+    {
+     "text": "Aine on vaarallinen vesieliöille.",
+     "feedback": "Ympäristövaaran merkissä näkyy puu ja kala."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L1-02",
+   "level": 1,
+   "text": "Laboratoriossa kaadetaan syövyttävää liuosta astiasta toiseen. Mikä kuvan välineistä suojaa silmät roiskeilta?",
+   "answer": "Väline 2",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "concept"
+   ],
+   "core": true,
+   "figure": "ke1-1/t-suojaimet",
+   "choices": [
+    {
+     "text": "Väline 1",
+     "feedback": "Se suojaa suun ja nenän, mutta silmät jäävät paljaiksi."
+    },
+    {
+     "text": "Väline 2",
+     "feedback": "Oikein: tiiviit lasit suojaavat silmät myös sivuilta.",
+     "correct": true
+    },
+    {
+     "text": "Väline 3",
+     "feedback": "Tavallisista silmälaseista roiskeet pääsevät silmiin sivuilta."
+    },
+    {
+     "text": "Väline 4",
+     "feedback": "Esiliina suojaa vaatteita, ei silmiä."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L1-03",
+   "level": 1,
+   "text": "Kahden pesuaineen etiketissä on huomiosana. Toisessa lukee ”Vaara” ja toisessa ”Varoitus”. Mitä huomiosanat kertovat?",
+   "answer": "Sana Vaara tarkoittaa vakavampaa vaaraa kuin sana Varoitus.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "concept"
+   ],
+   "core": true,
+   "choices": [
+    {
+     "text": "Sana Vaara tarkoittaa vakavampaa vaaraa kuin sana Varoitus.",
+     "feedback": "Oikein: huomiosana kertoo vaaran vakavuudesta.",
+     "correct": true
+    },
+    {
+     "text": "Sana Varoitus tarkoittaa vakavampaa vaaraa kuin sana Vaara.",
+     "feedback": "Järjestys on päinvastainen: Vaara on vakavampi."
+    },
+    {
+     "text": "Sanat tarkoittavat täsmälleen samaa.",
+     "feedback": "Sanoilla erotetaan vakavammat ja lievemmät vaarat."
+    },
+    {
+     "text": "Sana Vaara koskee vain ympäristöä ja Varoitus ihmistä.",
+     "feedback": "Huomiosana kertoo vakavuudesta, ei siitä, ketä vaara koskee."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L1-04",
+   "level": 1,
+   "text": "Aineen LD50-arvo rotalle suun kautta on $300\\,\\text{mg/kg}$ (keksitty arvo). Mitä arvo tarkoittaa?",
+   "answer": "Annoksella $300\\,\\text{mg}$ kehon massakiloa kohti puolet koe-eläimistä kuolee.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "concept"
+   ],
+   "core": true,
+   "choices": [
+    {
+     "text": "Annoksella $300\\,\\text{mg}$ kehon massakiloa kohti puolet koe-eläimistä kuolee.",
+     "feedback": "Oikein: LD50 on annos, johon puolet koe-eläimistä kuolee.",
+     "correct": true
+    },
+    {
+     "text": "Ihminen voi saada ainetta turvallisesti $300\\,\\text{mg}$ päivässä.",
+     "feedback": "LD50 ei ole turvallinen määrä. Se kuvaa myrkyllisyyttä koe-eläimillä."
+    },
+    {
+     "text": "Jokaisessa kilogrammassa ainetta on $300\\,\\text{mg}$ myrkkyä.",
+     "feedback": "Yksikkö $\\text{mg/kg}$ tarkoittaa tässä annosta eläimen massaa kohti, ei aineen koostumusta."
+    },
+    {
+     "text": "Annoksella $300\\,\\text{mg}$ kehon massakiloa kohti kaikki koe-eläimet kuolevat.",
+     "feedback": "LD50 tarkoittaa puolta eläimistä, ei kaikkia."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L1-05",
+   "level": 1,
+   "text": "Mitä lisäaineen ADI-arvo kertoo?",
+   "answer": "Määrän kehon massakiloa kohti, jonka voi saada joka päivä koko eliniän ajan ilman merkittävää terveyshaittaa.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "concept"
+   ],
+   "core": false,
+   "choices": [
+    {
+     "text": "Määrän kehon massakiloa kohti, jonka voi saada joka päivä koko eliniän ajan ilman merkittävää terveyshaittaa.",
+     "feedback": "Oikein: ADI on hyväksyttävä päivittäinen saanti.",
+     "correct": true
+    },
+    {
+     "text": "Annoksen, jolla puolet koe-eläimistä kuolee.",
+     "feedback": "Se on LD50-arvo."
+    },
+    {
+     "text": "Määrän, joka elintarvikkeessa on vähintään oltava.",
+     "feedback": "ADI on saannin yläraja, ei elintarvikkeen sisältövaatimus."
+    },
+    {
+     "text": "Määrän, jonka ylittäminen yhdellä kerralla aiheuttaa myrkytyksen.",
+     "feedback": "ADI koskee pitkäaikaista saantia eikä ole myrkytysraja."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L1-06",
+   "level": 1,
+   "text": "Mikä etiketin kohta kertoo, miten vaara vältetään tai miten vahingon sattuessa toimitaan?",
+   "answer": "Turvalauseke",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "concept"
+   ],
+   "core": false,
+   "choices": [
+    {
+     "text": "Turvalauseke",
+     "feedback": "Oikein: turvalauseke neuvoo suojautumisessa ja toiminnassa.",
+     "correct": true
+    },
+    {
+     "text": "Vaaralauseke",
+     "feedback": "Vaaralauseke kertoo, millaista haittaa tuote voi aiheuttaa."
+    },
+    {
+     "text": "Huomiosana",
+     "feedback": "Huomiosana kertoo vain vaaran vakavuudesta."
+    },
+    {
+     "text": "Tuotteen nimi",
+     "feedback": "Nimi ei neuvo suojautumisessa."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L1-07",
+   "level": 1,
+   "text": "Kuvassa on puhdistusaineen etiketti, jonka kohdat on numeroitu. Minkä numeron kohdalta näet, miten vaaralta suojaudutaan?",
+   "answer": "Numero 5",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "data"
+   ],
+   "core": true,
+   "figure": "ke1-1/t-etiketti",
+   "choices": [
+    {
+     "text": "Numero 2",
+     "feedback": "Kohdassa 2 kerrotaan aine ja sen pitoisuus."
+    },
+    {
+     "text": "Numero 3",
+     "feedback": "Kohdassa 3 on varoitusmerkki ja huomiosana, jotka kertovat vaaran laadun ja vakavuuden."
+    },
+    {
+     "text": "Numero 4",
+     "feedback": "Kohdassa 4 kerrotaan, mitä haittaa tuote voi aiheuttaa."
+    },
+    {
+     "text": "Numero 5",
+     "feedback": "Oikein: kohdassa 5 on turvalauseke.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L1-08",
+   "level": 1,
+   "text": "Lisäaineen määrä on $450\\,\\text{mg}$. Kuinka monta grammaa se on?",
+   "answer": 0.45,
+   "unit": "g",
+   "tolerance": 0.02,
+   "kind": [
+    "data"
+   ],
+   "core": false
+  }
+ ],
+ "level2": [
+  {
+   "id": "ke1-1-L2-01",
+   "level": 2,
+   "text": "Euroopan elintarviketurvallisuusviranomaisen EFSA:n arvion mukaan makeutusaine aspartaamin ADI-arvo on $40\\,\\text{mg/kg}$ vuorokaudessa. Keksityn juoman yhdessä lasillisessa on aspartaamia $210\\,\\text{mg}$. Kuinka monta kokonaista lasillista ihminen, jonka massa on $48\\,\\text{kg}$, voi arvon mukaan juoda enintään vuorokaudessa?",
+   "answer": 9,
+   "unit": "lasillista",
+   "tolerance": 0.02,
+   "kind": [
+    "data",
+    "model"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-1-L2-02",
+   "level": 2,
+   "text": "Keksityssä putkenavaajassa on natriumhydroksidia $12\\,\\%$ massasta. Pullossa on tuotetta $750\\,\\text{g}$. Kuinka monta grammaa natriumhydroksidia pullossa on?",
+   "answer": 90,
+   "unit": "g",
+   "tolerance": 0.02,
+   "kind": [
+    "data"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-1-L2-03",
+   "level": 2,
+   "text": "Kuvassa on kahden puhdistusaineen etiketit. Kumpaa ainetta on käsiteltävä varovaisemmin, ja miksi?",
+   "answer": "Ainetta B",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "data",
+    "reasoning"
+   ],
+   "core": true,
+   "figure": "ke1-1/t-kaksi",
+   "choices": [
+    {
+     "text": "Ainetta A",
+     "feedback": "Aineen A merkki on huutomerkki ja huomiosana Varoitus, eli vaara on lievempi."
+    },
+    {
+     "text": "Ainetta B",
+     "feedback": "Oikein: aineen B merkinnät kertovat vakavammasta vaarasta.",
+     "correct": true
+    },
+    {
+     "text": "Molempia täsmälleen yhtä varovasti",
+     "feedback": "Huomiosanat ja merkit eroavat, joten vaarat eivät ole yhtä vakavia."
+    }
+   ],
+   "reason_prompt": "Miksi?",
+   "reasons": [
+    {
+     "text": "Syövyttävyyden merkki ja sana Vaara kertovat vakavammasta vaarasta.",
+     "feedback": "Oikein: merkki ja huomiosana yhdessä kertovat vaaran laadun ja vakavuuden.",
+     "correct": true
+    },
+    {
+     "text": "Huutomerkki on suurin varoitus, koska se näkyy helpoimmin.",
+     "feedback": "Huutomerkki kertoo lievemmästä haitasta, esimerkiksi ärsytyksestä."
+    },
+    {
+     "text": "Sana Varoitus on vakavampi kuin sana Vaara.",
+     "feedback": "Vaara on vakavampi huomiosana kuin Varoitus."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L2-04",
+   "level": 2,
+   "text": "Taulukossa on kolmen keksityn aineen LD50-arvot rotalle suun kautta annettuina.",
+   "answer": "A, B, C",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "data",
+    "reasoning"
+   ],
+   "core": true,
+   "prompt": "Järjestä aineet akuutisti myrkyllisimmästä vähiten myrkylliseen.",
+   "data": {
+    "caption": "Keksittyjä LD50-arvoja",
+    "columns": [
+     "Aine",
+     "$\\text{LD50}\\ (\\text{mg/kg})$"
+    ],
+    "rows": [
+     [
+      "C",
+      "5000"
+     ],
+     [
+      "A",
+      "300"
+     ],
+     [
+      "B",
+      "1500"
+     ]
+    ]
+   },
+   "order": [
+    {
+     "text": "Aine A"
+    },
+    {
+     "text": "Aine B"
+    },
+    {
+     "text": "Aine C"
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L2-05",
+   "level": 2,
+   "text": "Haluat tietää, mikä on erään lisäaineen ADI-arvo. Mikä lähde on luotettavin?",
+   "answer": "Elintarviketurvallisuuden viranomaisen päivätty arvio, jossa lähteet on mainittu.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "core": true,
+   "choices": [
+    {
+     "text": "Elintarviketurvallisuuden viranomaisen päivätty arvio, jossa lähteet on mainittu.",
+     "feedback": "Oikein: julkaisija, päiväys ja lähteet ovat tiedossa.",
+     "correct": true
+    },
+    {
+     "text": "Lisäravinteita myyvän kaupan tuotesivu.",
+     "feedback": "Sivun tarkoitus on myydä, joten se ei ole puolueeton."
+    },
+    {
+     "text": "Keskustelupalstan viesti, jossa arvo kerrotaan ilman lähdettä.",
+     "feedback": "Kirjoittaja ja lähde eivät ole tiedossa."
+    },
+    {
+     "text": "Video, jossa esiintyjällä on paljon seuraajia.",
+     "feedback": "Seuraajien määrä ei kerro, onko tieto oikea."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L2-06",
+   "level": 2,
+   "text": "Kuvassa on puhdistusaineen mainos. Mikä mainoksen kohta on ristiriidassa pullon merkinnän kanssa?",
+   "answer": "Väite $100\\,\\%$ turvallinen",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "error",
+    "reasoning"
+   ],
+   "core": true,
+   "figure": "ke1-1/t-mainos",
+   "choices": [
+    {
+     "text": "Väite $100\\,\\%$ turvallinen",
+     "feedback": "Oikein: pullossa on varoitusmerkki, ja mainoksessa lukee, että aine ärsyttää silmiä.",
+     "correct": true
+    },
+    {
+     "text": "Maininta, että aine on valmistettu sitruunasta",
+     "feedback": "Alkuperä ei ole ristiriidassa merkin kanssa, mutta se ei myöskään todista turvallisuutta."
+    },
+    {
+     "text": "Myyjän nimi",
+     "feedback": "Myyjän nimi ei kerro mitään turvallisuudesta."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L2-07",
+   "level": 2,
+   "text": "Uunia pestessä puhdistusainetta roiskui käsivarrelle, ja paidan hiha kastui. Kuvassa on tuotteen etiketti. Mitä teet?",
+   "answer": "Riisun paidan heti ja huuhtelen käsivartta vedellä $30\\text{–}60\\,\\text{min}$.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "experiment",
+    "data"
+   ],
+   "core": true,
+   "figure": "ke1-1/t-roiske",
+   "choices": [
+    {
+     "text": "Riisun paidan heti ja huuhtelen käsivartta vedellä $30\\text{–}60\\,\\text{min}$.",
+     "feedback": "Oikein: etiketti neuvoo riisumaan vaatteen heti. Aine on syövyttävä, joten ihoa huuhdellaan $30\\text{–}60\\,\\text{min}$.",
+     "correct": true
+    },
+    {
+     "text": "Huuhtelen märän hihan nopeasti vedellä ja pidän paidan päällä.",
+     "feedback": "Etiketti neuvoo riisumaan saastuneen vaatteen välittömästi."
+    },
+    {
+     "text": "Pyyhin käsivarren kuivaksi paperilla ja jatkan uunin pesemistä.",
+     "feedback": "Ihoa koskevassa ohjeessa neuvotaan huuhtelemaan iho vedellä."
+    },
+    {
+     "text": "Huuhtelen silmiä vedellä $30\\,\\text{min}$ ja pidän paidan päällä.",
+     "feedback": "Se on silmiä koskeva ohje. Nyt ainetta on iholla."
+    }
+   ]
+  }
+ ],
+ "level3": [
+  {
+   "id": "ke1-1-L3-01",
+   "level": 3,
+   "text": "Arvioi väitteet, jotka koskevat luonnosta peräisin olevia ja teollisesti valmistettuja aineita.",
+   "answer": "Vain toinen ja kolmas väite ovat totta.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning",
+    "concept"
+   ],
+   "core": true,
+   "statements": [
+    {
+     "text": "Luonnosta peräisin oleva aine on aina turvallisempi kuin teollisesti valmistettu.",
+     "true": false,
+     "feedback": "Monet luonnon aineet ovat myrkyllisiä. Alkuperä ei ratkaise turvallisuutta."
+    },
+    {
+     "text": "Aineen turvallisuus riippuu aineen ominaisuuksista, määrästä ja käyttötavasta.",
+     "true": true,
+     "feedback": "Näin on: sama aine voi olla vaaraton pienenä määränä ja haitallinen suurena."
+    },
+    {
+     "text": "Sana kemikaali ei tarkoita myrkkyä.",
+     "true": true,
+     "feedback": "Vesikin on kemikaali."
+    },
+    {
+     "text": "Kun etiketissä lukee ”luonnollinen”, varoitusmerkkiä ei tarvitse lukea.",
+     "true": false,
+     "feedback": "Varoitusmerkki kertoo todellisen vaaraluokituksen, ja se pitää lukea aina."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L3-02",
+   "level": 3,
+   "text": "Pylväskaavio näyttää neljän keksityn aineen LD50-arvot rotalle suun kautta. Arvioi väitteet kaavion perusteella.",
+   "answer": "Vain ensimmäinen väite on totta.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "graph",
+    "reasoning"
+   ],
+   "core": true,
+   "figure": "ke1-1/t-pylvaat",
+   "statements": [
+    {
+     "text": "Aine P on akuutisti myrkyllisin näistä aineista, kun sitä annetaan rotalle suun kautta.",
+     "true": true,
+     "feedback": "Aineella P on pienin LD50."
+    },
+    {
+     "text": "Aine R on turvallisin kaikessa käytössä ja kaikille.",
+     "true": false,
+     "feedback": "LD50 kertoo vain välittömästä myrkyllisyydestä tietyllä tavalla annettuna, ei kaikesta käytöstä."
+    },
+    {
+     "text": "Kaaviosta voi päätellä, että aine P aiheuttaa enemmän pitkäaikaisia haittoja kuin aine R.",
+     "true": false,
+     "feedback": "Kaavio ei kerro pitkäaikaisista haitoista mitään."
+    },
+    {
+     "text": "Aineiden järjestys on varmasti sama ihmisellä ja ihokosketuksessa.",
+     "true": false,
+     "feedback": "Arvot on mitattu rotalle suun kautta, eikä niitä voi siirtää suoraan toiseen lajiin tai antotapaan."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L3-03",
+   "level": 3,
+   "text": "Koulun laboratoriossa aiotaan käyttää laimeaa natriumhydroksidiliuosta. Laadi suunnitelma: mitä tietoja turvallisuusohjeeseen tarvitaan ja mistä ne haetaan?",
+   "answer": "Aine ja pitoisuus, vaarat, suojautuminen, toiminta vahingossa ja jätteen käsittely; tiedot käyttöturvallisuustiedotteesta ja etiketistä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "experiment",
+    "reasoning"
+   ],
+   "core": false
+  },
+  {
+   "id": "ke1-1-L3-04",
+   "level": 3,
+   "text": "Kaksi keksittyä puhdistusainetta puhdistaa pinnan yhtä hyvin. Aineen A pakkauksessa ei ole varoitusmerkkiä, ja siinä lukee ”luonnollinen, siksi turvallinen kaikille”. Aineen B etiketissä on huutomerkki ja sana ”Varoitus”. Kumman valitset ja miksi?",
+   "answer": "Aine A",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning"
+   ],
+   "core": false,
+   "choices": [
+    {
+     "text": "Aine A",
+     "feedback": "Oikein: A:ta ei ole merkitty vaaralliseksi. Mainoslause ei silti todista, että se olisi turvallinen kaikille.",
+     "correct": true
+    },
+    {
+     "text": "Aine B",
+     "feedback": "Aineessa B on varoitusmerkki. Vaarallisempaa ainetta ei kannata valita, jos hyötyä ei ole."
+    },
+    {
+     "text": "Kumman tahansa, koska tulos on sama",
+     "feedback": "Tulos on sama, mutta merkinnät eivät ole. Valinta vaikuttaa turvallisuuteen."
+    }
+   ],
+   "reason_prompt": "Miksi?",
+   "reasons": [
+    {
+     "text": "Merkin puuttuminen viittaa lievempään vaaraan, mutta väite ”turvallinen kaikille” jää todistamatta.",
+     "feedback": "Oikein: merkinnät ja mainosväite arvioidaan erikseen.",
+     "correct": true
+    },
+    {
+     "text": "Sana luonnollinen todistaa, että aine on turvallinen kaikille.",
+     "feedback": "Luonnollinen alkuperä ei takaa turvallisuutta."
+    },
+    {
+     "text": "Aine, jossa on vakavampi varoitus, puhdistaa aina paremmin.",
+     "feedback": "Vaaran vakavuus ei kerro puhdistustehoa, ja tässä tulos on sama."
+    }
+   ]
+  },
+  {
+   "id": "ke1-1-L3-05",
+   "level": 3,
+   "text": "Sosiaalisessa mediassa väitetään, että eräs arjen aine ”puhdistaa elimistön myrkyistä”. Miten tarkistaisit väitteen? Kirjoita suunnitelma, jossa on vähintään kolme vaihetta.",
+   "answer": "Selvitän julkaisijan ja tarkoituksen, etsin väitteelle lähteen ja vertaan viranomaisen tai tutkimuslaitoksen tietoon.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning",
+    "model"
+   ],
+   "core": false
+  }
+ ]
+}
