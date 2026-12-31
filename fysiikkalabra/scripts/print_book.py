@@ -100,7 +100,7 @@ figure,.book-qr,.stop-think{break-inside:avoid}
 .book-box>.book-sum{font-weight:600;break-after:avoid;margin:.6em 0!important}.book-box>.box-body{padding:0!important}
 /* a heading stays with the text after it */
 main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.step-label,.stop-think-label,.stop-think-q{break-after:avoid}
-/* a box taller than about half a page may break, a framed box only when it is nearly a page (print_book.py marks it): moved whole it left a page nearly empty */
+/* only a box taller than a page may break (print_book.py marks it): there is no other way (2026-12-31) */
 .book-may-break{break-inside:auto!important}
 .intro-row{flex-direction:column!important}svg{max-width:100%;height:auto}img{max-width:100%}
 .book-qr{display:flex;gap:4mm;align-items:center;margin:0 0 3mm;padding:2.5mm 3mm;border:1px solid #bbb;border-radius:2mm;break-inside:avoid}
@@ -122,6 +122,14 @@ main .prior-n{line-height:1.6!important}
 main h2.intro-h,.intro-aside h2{font-size:9.3pt!important;line-height:1.3!important}   /* the small caps label of a box: text size, bold, spaced */
 main h3,main h4,main .worked .step-label,main .example-label{font-size:10.5pt!important}
 main .question,main .hook{font-weight:500}
+/* a photograph stands clear of the text above it, and its source line is the size of the caption, not larger (2026-12-31) */
+figure.unit-photo{margin:1.2em auto .8em!important}
+main figcaption .photo-credit{font-size:inherit!important}
+/* a calculation in rows is printed the size of the other display formulas, not smaller (2026-12-31) */
+main .eq-chain .katex{font-size:1.21em!important}
+/* a formula card is never cut in two; the last step of a worked example is not left alone on a page */
+.kaavat,.kaava-rivi{break-inside:avoid}
+.worked .step:last-of-type{break-before:avoid}
 /* a Pohjatiedot list never breaks in the middle of a row, and a row is never left alone on the next page */
 .prior li,.prior-link,.learn li{break-inside:avoid;orphans:2;widows:2}
 .prior>summary{break-after:avoid}
@@ -165,6 +173,19 @@ def _whiten_url(url):
 
 # A calculation split by hand into rows has a narrow (phone) and a wide form; the book uses the narrow one. When its first row is the
 # quantity alone ("s", with "= ..." under it), the wide form ("s = ...") is printed if it fits the column (teacher 2026-12-09, B 326).
+# the sentence that leads into a formula stays on its page, and the "missä ..." / "where ..." that explains it follows it
+KEEP_WITH_FORMULA = r"""() => {
+  const formula = (e) => e && (e.matches('.kaavat,.katex-display,.eq-chain') || (e.matches('p') && !e.textContent.replace(e.querySelector('.katex-display')?.textContent || '', '').trim() && e.querySelector('.katex-display')));
+  for (const f of document.querySelectorAll('main .kaavat,main .katex-display,main .eq-chain')) {
+    let e = f;
+    while (e.parentElement && !e.previousElementSibling && !e.parentElement.matches('.step,.activity,main,article,section')) e = e.parentElement;
+    const before = e.previousElementSibling, after = f.nextElementSibling;
+    if (before && before.matches('p')) before.style.breakAfter = 'avoid';
+    if (before && formula(before)) before.style.breakAfter = 'avoid';
+    if (after && after.matches('p') && /^\s*(missä|where|jossa)(?=\s)/i.test(after.textContent)) after.style.breakBefore = 'avoid';
+  }
+}"""
+
 LONE_FIRST_ROW = r"""() => { const rel = /=|\\approx|<|>|\\le(?![a-z])|\\ge(?![a-z])/;
   for (const n of document.querySelectorAll('main .mj-narrow')) {
     const w = n.previousElementSibling, a = n.querySelector('annotation');
@@ -211,11 +232,11 @@ def render_chapter(page, f, url, label, probe=None):
     page.emulate_media(media="print")
     page.set_viewport_size({"width": round(126 * 96 / 25.4), "height": 900})
     page.evaluate("""() => { const page = 188 * 96 / 25.4;
-      // a framed box is not split needlessly (teacher 2026-12-09, B 326): it stays whole while it fits on a page
-      const framed = '.stop-think,.theory-box,details.prior,details.opt,.worked .step,figure.unit-photo';
+      // a box shorter than a page is never split (teacher 2026-12-09, B 326)
       for (const el of document.querySelectorAll('main *'))
-        if (getComputedStyle(el).breakInside === 'avoid' && el.getBoundingClientRect().height > (el.matches('.stop-think') ? 0.9 : el.matches(framed) ? 0.65 : 0.45) * page)
+        if (getComputedStyle(el).breakInside === 'avoid' && el.getBoundingClientRect().height > 0.97 * page)
           el.classList.add('book-may-break'); }""")
+    page.evaluate(KEEP_WITH_FORMULA)
     # photos as JPEG at print resolution (about 190 dpi over the column): Chromium otherwise embeds them as lossless PNG
     # at full size and a course book grows to 20-30 MB
     page.evaluate("""async () => {

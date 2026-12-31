@@ -209,6 +209,7 @@ li{margin:.4rem 0}
 @media (max-width:600px){.stop-think{padding:.6rem .8rem .4rem}}
 .kaavat .katex-display{border:0;background:none;padding:0;margin:0;text-align:left}
 .kaavat .katex-display>.katex{text-align:left}
+.kaavat .katex-display{padding:.2em .3em;margin:-.2em -.3em}   /* the scroll box has room for the ink that reaches past a glyph's box: the tail of an italic p and the arrow of I were cut off at the left (2026-12-31, booklets and web) */
 @media (max-width:600px){.kaava-rivi{grid-template-columns:minmax(0,1fr);padding:.6rem .8rem}.kaavat:has(dt) .kaava-rivi.nimeton dd{grid-column:1}}
 .notice{margin:.8rem 0 0;padding:.6rem .9rem;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface);font-size:var(--fs-small)}
 .katex{white-space:nowrap}   /* Lauri 2026-11-04: an inline formula never breaks onto two lines; the text wraps before it instead */
@@ -564,6 +565,7 @@ details.answer .answer-body p{display:block;margin:0 0 .4rem;padding:0;backgroun
    operator on a narrow screen instead of running off it */
 .eq-chain{display:grid;grid-template-columns:fit-content(min(55vw,24rem)) minmax(0,1fr);column-gap:.3em;row-gap:.15rem;width:fit-content;max-width:100%;overflow-x:auto;margin:.5rem 0 .7rem;padding:.55rem .9rem;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--inner-radius)}
 .eq-row{display:contents}.eq-row.gap>span,.eq-lead.gap{margin-top:.6rem}
+.eq-chain.lead{color:inherit;font:inherit}   /* "lead" here means a chain whose first row is its left side: it is not the lead paragraph (.lead), which made it grey, serif and small (2026-12-31) */
 .eq-lead{grid-column:1/-1}.eq-chain.lead .eq-r{padding-left:1.4em}
 .eq-l{text-align:right;min-width:0}.eq-r{min-width:0}
 .eq-chain .katex{font-size:1.1em}

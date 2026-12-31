@@ -13,6 +13,7 @@ from pypdf import PdfReader, PdfWriter
 from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import clipped_math
 import print_book as pb  # noqa: E402
 from _browser import launch  # noqa: E402
 
@@ -41,6 +42,13 @@ def codes(img):
     return [c.text for c in zxingcpp.read_barcodes(img)]
 
 
+CARDS = "fy4-9"       # formula cards and a photograph (2026-12-31)
+CHAIN = "fy4-11"      # a last step whose calculation is printed in rows, the left side first
+SIZES = """() => { const s = (q) => [...document.querySelectorAll(q)].filter((e) => e.checkVisibility()).map((e) => parseFloat(getComputedStyle(e).fontSize));
+  return {credit: s('main figcaption .photo-credit'), caption: s('main figcaption'), chain: s('main .eq-chain .katex'), display: s('main .katex-display > .katex'),
+          colour: [...document.querySelectorAll('main .eq-chain.lead')].filter((e) => e.checkVisibility()).map((e) => getComputedStyle(e).color === getComputedStyle(document.querySelector('main p')).color)}; }"""
+
+
 def main():
     f = pb.SITE / f"{LESSON}.html"
     if not f.is_file():
@@ -63,6 +71,13 @@ def main():
         titles_pdf = pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"])[1]
         g = pb.SITE / "en" / f"{LONE}.html"
         lone_pdf = pb.render_chapter(page, g, pb.page_url("en", g.name), pb.TEXT["en"]["qr"])[1]
+        g = pb.SITE / f"{CARDS}.html"
+        cut, sizes = [], {}
+        cards_pdf = pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"],
+                                      probe=lambda p: (sizes.update(p.evaluate(SIZES)), cut.extend(clipped_math.clipped(p))))[1]
+        g = pb.SITE / f"{CHAIN}.html"
+        rows_sizes = {}
+        pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"], probe=lambda p: rows_sizes.update(p.evaluate(SIZES)))
         chapters = []
         for cid in BOOK:
             g = pb.SITE / "en" / f"{cid}.html"
@@ -118,6 +133,15 @@ def main():
     rows = [l.replace(" ", "") for p in PdfReader(io.BytesIO(lone_pdf)).pages for l in p.extract_text().split("\n")]
     check("a calculation never starts with the quantity alone on its row", any(r.startswith("s=30.1AU") for r in rows) and "=30.1AU" not in rows,
           f"rows: {[r for r in rows if '30.1AU' in r][:6]}")
+    check("no formula is cut off by its box", not cut, f"cut: {cut}")
+    cards = ["".join(pg.extract_text().split()) for pg in PdfReader(io.BytesIO(cards_pdf)).pages]
+    check("a formula card is on one page with the sentence that leads into it and the one that explains it",
+          any("impulssiperiaate:" in t and "Impulssi-liikemääräperiaate" in t and "onliikemääränmuutos" in t for t in cards),
+          f"pages with the title: {[i + 1 for i, t in enumerate(cards) if 'Impulssi-liikemääräperiaate' in t]}")
+    check("a photo's source line is the size of its caption", sizes["credit"] and max(sizes["credit"]) <= max(sizes["caption"]), str(sizes))
+    check("a calculation in rows is the size and colour of the other formulas",
+          rows_sizes["chain"] and rows_sizes["display"] and min(rows_sizes["chain"]) >= min(rows_sizes["display"]) - .1
+          and rows_sizes["colour"] and all(rows_sizes["colour"]), str(rows_sizes))
     bare = []      # a box title as the lowest line of a page: its box went to the next one
     for i, pg in enumerate(pypdfium2.PdfDocument(titles_pdf)):
         text = pg.get_textpage()
