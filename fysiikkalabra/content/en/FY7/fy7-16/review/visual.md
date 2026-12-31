@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b68beb316e8855ea
+CONTENT-HASH: 59fe2cbe1ba49a8b
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- delta: only the prompt of the experiment 2 conclusion box (one added sentence; model text unchanged).
-- captures opened: stage-tutki-390-3 (the changed box: wraps cleanly, maths intact, no clipping), lab-1280 (surrounding Tutki layout).
-- diff read for language: the added sentence is clear and consistent with the model answer and the chapter's terms.
+Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: judged from the text diff, without captures of this language.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

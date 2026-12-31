@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9e34d6b623a129c3
+CONTENT-HASH: 9b23863bc8254473
 
 ## Blocking
-None. The voltage axis reads $e$ (V), the fibre angle labels sit by their arcs and are larger, and the changed text shows no KaTeX errors or page overflow.
-
-## Polish
 None.
 
+## Polish
+- [Minor] sovella/solutions.md:173 — at 390 px "$5{,}5^2 \approx 30$-kertainen" wraps before the hyphen, so a line starts "-kertainen" — keep maths and suffix together (shared).
+- [Minor] sovella/solutions.md:480 — outside the changed sentence, "Täyttää rastin" has no subject — "Näin täyttyy myös rasti …".
+
 ## Checked
-- Delta against origin/main: diff of tasks.json, solutions.md, figures.json (fi) and figures.py.
-- fy7-s2-signal, fy7-s4-spectrum, fy7-s4-fibre rendered in fi at 390 and 1280 px and opened (en and fi-easy fibre: labels and SVG code; the painted base checked in the fi capture).
-- preview/FY7-sovella.html at 360 px, all details open: width and KaTeX errors. s1 d, s2 c, s5 d paragraphs opened (fi).
-- Values not recomputed (science role).
-- Recheck: fy7-s4-spectrum (fi) at 390 and 1280 px after "näkyvä" moved to ax.Y(1.08); it is clear of the curve and the axis title.
+- batch delta review of the 121.8 language corrections: changed solution, task and checklist rows opened as element captures of the preview page at 390 px; no KaTeX errors or overflow.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

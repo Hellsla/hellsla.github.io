@@ -54,7 +54,7 @@ Kalvo ei imeä valoa. Valo kulkee sen läpi, ja kumoutuminen tapahtuu vain heija
 - Unohdetaan kierrosluku tai vuon muutoksen aikaväli indusoituvan jännitteen laskussa (d).
 - Luullaan, että suodin vain vaimentaa valoa eikä muuta polarisaation suuntaa (f). Unohdetaan, että häviöteho riippuu virran neliöstä (g).
 - Kohdassa h jaetaan kulma taitekertoimella eikä kulman siniä.
-- Sekoitetaan rajakulman suunta (i).
+- Luullaan, että kokonaisheijastuminen tapahtuu rajakulmaa pienemmillä kulmilla (i).
 
 ## fy7-k2
 

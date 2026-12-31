@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: eeb866667d46b37a
+CONTENT-HASH: 8190482d50a521b6
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: own 390 px render of the current preview, solution open: 4-12 (L2-04, "37 g" in Reasonableness), with its whole solution card for layout.
-- Renders cleanly, nothing clipped, no KaTeX errors.
+- batch delta review of the 121.8 language corrections: changed force sentence and the aligned Formula blocks opened at 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -9,7 +9,7 @@
    "kysymys": "Ensimmäinen maksimi näkyy ${{x}}\\,\\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\mu\\text{m}$, $x={{x}}\\,\\text{m}$, $L={{L}}\\,\\text{m}$, $k=1$. Kysytty: aallonpituus $\\lambda$.",
-    "**Periaate.** Hilasta tuleva valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.",
+    "**Periaate.** Hilasta tuleva valo vahvistuu suunnissa, joissa vierekkäisistä raoista tulevan valon matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.",
     "**Kaava.** $\\sin\\theta=\\dfrac{x}{\\sqrt{x^2+L^2}}$ ja $d\\sin\\theta=\\lambda\\;\\Rightarrow\\;\\lambda=d\\sin\\theta$",
     "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
     "**Sijoitus.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
@@ -25,7 +25,7 @@
    "kysymys": "Toisen kertaluvun maksimi näkyy ${{x}}\\,\\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\mu\\text{m}$, $x={{x}}\\,\\text{m}$, $L={{L}}\\,\\text{m}$, $k=2$. Kysytty: aallonpituus $\\lambda$.",
-    "**Periaate.** Hilasta tuleva valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.",
+    "**Periaate.** Hilasta tuleva valo vahvistuu suunnissa, joissa vierekkäisistä raoista tulevan valon matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.",
     "**Kaava.** $\\sin\\theta=\\dfrac{x}{\\sqrt{x^2+L^2}}$ ja $d\\sin\\theta=2\\lambda\\;\\Rightarrow\\;\\lambda=\\dfrac{d\\sin\\theta}{2}$",
     "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
     "**Sijoitus.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{2\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",

@@ -36,7 +36,7 @@
 **Muunnokset:** $x = 30{,}0\,\text{cm} = 30{,}0 \cdot 0{,}01\,\text{m} = 0{,}300\,\text{m}$.
 **Sijoitus:** $\theta = \tan^{-1}\dfrac{0{,}300\,\text{m}}{1{,}20\,\text{m}} = \tan^{-1} 0{,}250 = 14{,}04^\circ$
 **Vastaus:** $14{,}0^\circ$, kolme merkitsevää numeroa kuten etäisyydet $1{,}20\,\text{m}$ ja $30{,}0\,\text{cm}$.
-**Järkevyys:** Maksimi on neljäsosan varjostimen etäisyydestä sivussa, joten kulman pitää olla selvästi alle $45^\circ$:n, jolla $x$ olisi yhtä suuri kuin $L$. Tarkistus: $$\begin{aligned} &1{,}20\,\text{m} \cdot \tan 14{,}04^\circ \\ &= 0{,}300\,\text{m} \end{aligned}$$.
+**Järkevyys:** Maksimin etäisyys keskimaksimista on neljäsosa varjostimen etäisyydestä, joten kulman pitää olla selvästi alle $45^\circ$:n, jolla $x$ olisi yhtä suuri kuin $L$. Tarkistus: $$\begin{aligned} &1{,}20\,\text{m} \cdot \tan 14{,}04^\circ \\ &= 0{,}300\,\text{m} \end{aligned}$$.
 
 ## fy7-13-L1-05
 **Annettu:** aallonpituus $\lambda = 633\,\text{nm}$, kertaluku $k = 1$, maksimin kulma $\theta = 22{,}0^\circ$
@@ -46,12 +46,12 @@
 **Muunnokset:** $633\,\text{nm} = 633 \cdot 10^{-9}\,\text{m}$ ja lopuksi $1\,\mu\text{m} = 1 \cdot 10^{-6}\,\text{m}$.
 **Sijoitus:** $d = \dfrac{1 \cdot 633 \cdot 10^{-9}\,\text{m}}{\sin 22{,}0^\circ} = \dfrac{633 \cdot 10^{-9}\,\text{m}}{0{,}3746} = 1{,}690 \cdot 10^{-6}\,\text{m} = 1{,}690\,\mu\text{m}$
 **Vastaus:** $1{,}69\,\mu\text{m}$, kolme merkitsevää numeroa kuten aallonpituus ja kulma.
-**Järkevyys:** Hilavakion on oltava suurempi kuin aallonpituus, jotta ensimmäinen maksimi syntyy, ja $1{,}69\,\mu\text{m}$ on noin $2{,}7$ kertaa $0{,}633\,\mu\text{m}$. Se vastaa noin $590$ viivaa millimetrillä, mikä on tavallinen koulun hila.
+**Järkevyys:** Hilavakion on oltava suurempi kuin aallonpituus, jotta ensimmäinen maksimi syntyy, ja $1{,}69\,\mu\text{m}$ on noin $2{,}7$ kertaa $0{,}633\,\mu\text{m}$. Se vastaa noin $590$ viivaa millimetrillä, mikä on koulun hiloissa tavallinen viivatiheys.
 
 ## fy7-13-L1-10
 **Annettu:** aallonpituus $\lambda = 633\,\text{nm}$, rakojen väli $d = 0{,}20\,\text{mm}$, varjostimen etäisyys $L = 2{,}0\,\text{m}$
 **Kysytty:** vierekkäisten kirkkaiden juovien etäisyyden $\Delta y$ suuruusluokka metreinä.
-**Periaate:** Kaksoisraon kirkkaat juovat syntyvät suuntiin, joille $d\sin\theta = k\lambda$. Kulmat ovat pieniä, joten $\sin\theta \approx \tan\theta = y : L$ ja vierekkäisten juovien väli on vakio. Suuruusluokan arvioimiseen riittää, että luvut ovat oikeita kymmenpotensseja.
+**Periaate:** Kaksoisraon kirkkaat juovat syntyvät suuntiin, joille $d\sin\theta = k\lambda$. Kulmat ovat pieniä, joten $\sin\theta \approx \tan\theta = y : L$ ja vierekkäisten juovien väli on vakio. Suuruusluokan arvioimiseen riittää, että lukujen kymmenpotenssit ovat oikein.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Aallonpituus $633\,\text{nm}$, rakojen väli $0{,}20\,\text{mm}$ ja etäisyys $2{,}0\,\text{m}$ on annettu; etäisyydelle $1{,}5\ldots2{,}5\,\text{m}$ tulos pysyy samassa suuruusluokassa. Kulma on pieni.
@@ -60,7 +60,7 @@
 
 $$\Delta y = \lambda L : d$$
 
-**Arvio päässä.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ ja $d \approx 2 \cdot 10^{-4}\,\text{m}$ antavat $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, siis noin $10^{-2}\,\text{m}$.
+**Arvio päässä.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ ja $d \approx 2 \cdot 10^{-4}\,\text{m}$ antavat $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, siis suuruusluokaltaan $10^{-2}\,\text{m}$.
 
 **Tarkempi lasku.** $\Delta y = \lambda L : d$, kun
 
@@ -103,7 +103,7 @@ Kerroin $6{,}3$ on yli $3$, joten luku pyöristyy ylöspäin ja suuruusluokka on
 **Kaava:** $$\begin{aligned} \tan\theta &= \frac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \frac{k\lambda}{\sin\theta} \\ d &= \frac{1\,\text{mm}}{N} \\ N &= \frac{1\,\text{mm}}{d} \end{aligned}$$
 **Muunnokset:** $x = 66{,}8\,\text{cm} : 2 = 33{,}4\,\text{cm} = 33{,}4 \cdot 0{,}01\,\text{m} = 0{,}334\,\text{m}$, $532\,\text{nm} = 532 \cdot 10^{-9}\,\text{m}$ ja $1\,\text{mm} = 1 \cdot 10^{-3}\,\text{m}$.
 **Sijoitus:** $\theta = \tan^{-1}\dfrac{0{,}334\,\text{m}}{1{,}00\,\text{m}} = 18{,}47^\circ$, $d = \dfrac{532 \cdot 10^{-9}\,\text{m}}{\sin 18{,}47^\circ} = \dfrac{532 \cdot 10^{-9}\,\text{m}}{0{,}3168} = 1{,}6793 \cdot 10^{-6}\,\text{m}$ ja $N = \dfrac{1 \cdot 10^{-3}\,\text{m}}{1{,}6793 \cdot 10^{-6}\,\text{m}} = 595{,}5$
-**Vastaus:** noin $595$ viivaa millimetrillä, kolme merkitsevää numeroa kuten etäisyydet. Hila on todennäköisesti valmistajan $600$ viivan millimetrihila, ja ero johtuu mittausepävarmuudesta.
+**Vastaus:** noin $595$ viivaa millimetrillä, kolme merkitsevää numeroa kuten etäisyydet. Valmistajan ilmoittama viivatiheys on todennäköisesti $600$ viivaa millimetrillä, ja ero johtuu mittausepävarmuudesta.
 **Järkevyys:** Kun hilassa on $600$ viivaa millimetrillä, vihreän valon ensimmäinen maksimi on $18{,}6^\circ$:n kulmassa, mikä on lähellä saatua $18{,}5^\circ$:a. Tarkistus: $$\begin{aligned} &1{,}679\,\mu\text{m} \cdot 0{,}3168 \\ &= 0{,}532\,\mu\text{m} \end{aligned}$$.
 
 ## fy7-13-L2-04
@@ -144,7 +144,7 @@ Kerroin $6{,}3$ on yli $3$, joten luku pyöristyy ylöspäin ja suuruusluokka on
 **Muunnokset:** $x_\text{p} = 19{,}9 \cdot 0{,}01\,\text{m} = 0{,}199\,\text{m}$, $x_\text{v} = 0{,}162\,\text{m}$ ja $650\,\text{nm} = 650 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $\theta_\text{p} = \tan^{-1}\dfrac{0{,}199\,\text{m}}{1{,}00\,\text{m}} = 11{,}25^\circ$, $d = \dfrac{650 \cdot 10^{-9}\,\text{m}}{\sin 11{,}25^\circ} = \dfrac{650 \cdot 10^{-9}\,\text{m}}{0{,}1952} = 3{,}330 \cdot 10^{-6}\,\text{m}$, $\theta_\text{v} = \tan^{-1} 0{,}162 = 9{,}202^\circ$ ja $\lambda_\text{v} = 3{,}330 \cdot 10^{-6}\,\text{m} \cdot \sin 9{,}202^\circ = 3{,}330 \cdot 10^{-6}\,\text{m} \cdot 0{,}1599 = 5{,}326 \cdot 10^{-7}\,\text{m} = 532{,}6\,\text{nm}$
 **Vastaus:** $533\,\text{nm}$, kolme merkitsevää numeroa kuten etäisyydet $19{,}9\,\text{cm}$ ja $16{,}2\,\text{cm}$.
-**Järkevyys:** Vihreän laserosoittimen ilmoitettu aallonpituus on $532\,\text{nm}$, ja vihreä maksimi on lähempänä keskimaksimia kuin punainen, koska lyhyempi aallonpituus poikkeaa vähemmän. Hilavakio $3{,}33\,\mu\text{m}$ vastaa $300$ viivaa millimetrillä, mikä on tavallinen koulun hila.
+**Järkevyys:** Vihreän laserosoittimen ilmoitettu aallonpituus on $532\,\text{nm}$, ja vihreä maksimi on lähempänä keskimaksimia kuin punainen, koska lyhyempi aallonpituus poikkeaa vähemmän. Hilavakio $3{,}33\,\mu\text{m}$ vastaa $300$ viivaa millimetrillä, mikä on koulun hiloissa tavallinen viivatiheys.
 
 ## fy7-13-L1-06
 **Kysytty:** miten diffraktiokuvion leveys muuttuu, kun rakoa kavennetaan
@@ -226,7 +226,7 @@ Suhde on $$\begin{aligned} x_2 : x_1 &= 19{,}9\,\text{cm} : 13{,}0\,\text{cm} \\
 
 Pienillä kulmilla $\tan\theta \approx \sin\theta$, joten $x \approx L\lambda : d$. Hilavakio pienenee kolmasosaan, mikä kasvattaa etäisyyttä noin kolminkertaiseksi, ja varjostimen etäisyys puolittuu, mikä puolittaa sen. Yhteensä kerroin on $3 : 2 = 1{,}5$. Tarkka kerroin $1{,}53$ on hieman suurempi, koska uudessa kulmassa $11{,}2^\circ$ tangentti on jo selvästi siniä suurempi.
 
-Jos ottaisi huomioon vain hilan, saisi kolminkertaisen etäisyyden, ja vain varjostimen siirrosta puolet pienemmän. Tiheämpi hila ei taivuta valoa vähemmän vaan enemmän, koska viivatiheyden kasvaessa hilavakio pienenee.
+Jos ottaisi huomioon vain hilan vaihdon, saisi kolminkertaisen etäisyyden, ja jos vain varjostimen siirron, puolet alkuperäisestä. Tiheämpi hila ei taivuta valoa vähemmän vaan enemmän, koska viivatiheyden kasvaessa hilavakio pienenee.
 
 ## fy7-13-L3-04
 **Annettu:** rakoväli $d = 0{,}250\,\text{mm}$, varjostimen etäisyys $L = 2{,}00\,\text{m}$, intensiteettitaulukko
@@ -260,7 +260,7 @@ c) $\dfrac{0{,}7374 - 0{,}74}{0{,}74} \cdot 100\,\% = -0{,}36\,\%$.
 **Järkevyys:** Aallonpituus on vain noin $0{,}7$ kertaa raitaväli, joten $\sin\theta_1 = 0{,}532 : 0{,}7374 = 0{,}72$ ja kulma $46^\circ$ on mahdollinen; maksimi on kauempana sivussa kuin $L$ ($\tan 46^\circ = 1{,}04$). Eri $L$:n arvot antavat lähes saman $d$:n, joten aineisto on johdonmukainen.
 
 ## fy7-13-L1-09
-**Annettu:** viivatiheys $N = 600$ viivaa millimetrillä, kertaluku $k = 1$; heliumin keltaisen viivan aallonpituus haetaan MAFY-taulukon taulukosta *Spektriviivoja*: $\lambda = 587{,}56\,\text{nm}$
+**Annettu:** viivatiheys $N = 600$ viivaa millimetrillä, kertaluku $k = 1$; heliumin keltaisen viivan aallonpituus haetaan MAFY-taulukosta *Spektriviivoja*: $\lambda = 587{,}56\,\text{nm}$
 **Kysytty:** ensimmäisen kertaluvun maksimin kulma $\theta$ asteina
 **Periaate:** Valo tulee kohtisuoraan hilaan, joten maksimin suunta noudattaa hilayhtälöä. Hilavakio saadaan ensin viivatiheydestä, ja ensimmäisessä kertaluvussa vierekkäisten rakojen matkaero on yksi aallonpituus.
 **Kaava:** $$\begin{aligned} d &= \frac{1\,\text{mm}}{N} \\ d\sin\theta &= k\lambda \\ \sin\theta &= \frac{k\lambda}{d} \\ \theta &= \sin^{-1}\frac{k\lambda}{d} \end{aligned}$$

@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 74f25b111f73d9a0
+CONTENT-HASH: 22166ea8d0bb03f7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: mallivastaus vastaa nyt vaihtoehtoa 'Vain sähkökenttä värähtelee'.
-- 6,04·10³ K ja vakion b vertailun perustelu kunnossa.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: one plausibility sentence in solutions.

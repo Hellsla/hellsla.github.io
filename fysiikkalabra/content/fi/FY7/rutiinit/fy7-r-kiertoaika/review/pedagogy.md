@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 553c85c7d14c1bea
+CONTENT-HASH: 742a5f682f02f989
 
 ## Blocking
-- none
 
 ## Polish
-- No figure of the circular path; not needed to answer.
 
 ## Checked
-Delta: non-relativistic condition added (fi, fi-easy, en diffs).
+batch delta review of the 121.8 language corrections: the feedback sentence is clear.

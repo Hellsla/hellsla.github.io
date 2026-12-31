@@ -62,7 +62,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "The number $230\\,\\text{V}$ is the rms value, because it produces the same power as a direct voltage.",
+      "answer": "The number $230\\,\\text{V}$ is the rms value, because the voltage produces the same average power in a resistor as a direct voltage of $230\\,\\text{V}$.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -75,7 +75,7 @@
           "feedback": "The average of a sinusoidal voltage over one period is zero, because the positive and negative values cancel each other. The number $230\\,\\text{V}$ is based on power, not on the average: it is the rms value."
         },
         {
-          "text": "The number $230\\,\\text{V}$ is the rms value, because it produces the same power as a direct voltage.",
+          "text": "The number $230\\,\\text{V}$ is the rms value, because the voltage produces the same average power in a resistor as a direct voltage of $230\\,\\text{V}$.",
           "feedback": "Correct: the rms value is defined through power. It is the direct voltage that would produce the same average power in a resistor, and the peak value of a sinusoidal voltage is $\\sqrt{2}$ times the rms value, about $325\\,\\text{V}$.",
           "correct": true
         },

@@ -9,7 +9,7 @@
    "kysymys": "Mikä on magneettivuon tiheys käämin sisällä? Vastaa yksikössä $\\text{mT}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $I={{i}}\\,\\text{A}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: magneettivuon tiheys $B$.",
-    "**Periaate.** Pitkän käämin sisällä magneettikenttä on lähes tasainen, ja sen voimakkuus riippuu virrasta ja kierroksista pituusyksikköä kohti.",
+    "**Periaate.** Pitkän käämin sisällä magneettikenttä on lähes homogeeninen, ja sen voimakkuus riippuu virrasta ja kierrosten lukumäärästä pituusyksikköä kohti.",
     "**Kaava.** $B=\\mu_0\\dfrac{N}{l}I$",
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $B=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot\\dfrac{ {{N}} }{ {{l}}\\cdot0{,}01\\,\\text{m}}\\cdot{{i}}\\,\\text{A}$",
@@ -25,7 +25,7 @@
    "kysymys": "Kuinka suuri virta tarvitaan, jotta magneettivuon tiheys käämin sisällä on ${{B}}\\,\\text{mT}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $B={{B}}\\,\\text{mT}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: virta $I$.",
-    "**Periaate.** Pitkän käämin sisällä magneettikenttä on lähes tasainen, ja sen voimakkuus riippuu virrasta ja kierroksista pituusyksikköä kohti.",
+    "**Periaate.** Pitkän käämin sisällä magneettikenttä on lähes homogeeninen, ja sen voimakkuus riippuu virrasta ja kierrosten lukumäärästä pituusyksikköä kohti.",
     "**Kaava.** $B=\\mu_0\\dfrac{N}{l}I\\;\\Rightarrow\\; I=\\dfrac{Bl}{\\mu_0 N}$",
     "**Muunnokset.** $1\\,\\text{cm}=0{,}01\\,\\text{m}$ ja $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
     "**Sijoitus.** $I=\\dfrac{ {{B}}\\cdot0{,}001\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{N}}}$",

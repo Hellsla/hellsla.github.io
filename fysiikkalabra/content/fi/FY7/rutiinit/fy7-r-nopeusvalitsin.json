@@ -30,13 +30,13 @@
     "**Muunnokset.** $1\\,\\text{km/s}=1000\\,\\text{m/s}$, ja tulos muunnetaan yksikköön $\\text{kV/m}$.",
     "**Sijoitus.** $E={{v}}\\cdot1000\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}$",
     "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Nopeammat hiukkaset tarvitsevat vahvemman sähkökentän."
+    "**Järkevyys.** Mitä nopeampia hiukkaset ovat, sitä voimakkaampi sähkökenttä tarvitaan."
    ],
    "kuva_alt": "Massaspektrometri. Vasemmalla nopeusvalitsin: levyjen välissä sähkökenttä ylöspäin ja magneettikenttä kuvasta ulos. Oikealla magneettikenttä taivuttaa hiukkaset puoliympyröille."
   }
  },
  "virheet": {
-  "nopeus-tulo": "Voimien tasapainosta nopeus on kenttien osamäärä, ei tulo.",
-  "sahkokentta-osamaara": "Voimien tasapainosta sähkökenttä on nopeuden ja magneettivuon tiheyden tulo."
+  "nopeus-tulo": "Voimien tasapainosta seuraa, että nopeus on kenttien osamäärä, ei tulo.",
+  "sahkokentta-osamaara": "Voimien tasapainosta seuraa, että sähkökentän voimakkuus on nopeuden ja magneettivuon tiheyden tulo."
  }
 }

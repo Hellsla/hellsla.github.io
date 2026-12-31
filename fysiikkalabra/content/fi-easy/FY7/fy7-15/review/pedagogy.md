@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: a4e5ab19a33069c3
+CONTENT-HASH: bccab5de4b70d1b6
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- batch delta review: feedback openings, the added how-to about reading a horizontal vibration from the circles, and "läpinäkyvän aineen pinnasta" for Brewster are clear and consistent across lesson, summary and concept card.
+batch delta review of the 121.8 language corrections: one polarising film (instead of two) for testing polarisation is correct and clear in its paragraph.

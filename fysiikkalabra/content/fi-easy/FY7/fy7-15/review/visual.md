@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a4e5ab19a33069c3
+CONTENT-HASH: bccab5de4b70d1b6
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- batch delta review: figure and row captures, sim-390, and the packet diff.
+- batch delta review of the 121.8 language corrections: changed paragraph at 390 px; theory-1280-1 to -4 for figure placement.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

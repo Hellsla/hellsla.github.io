@@ -28,12 +28,12 @@ Valo on sähkömagneettista aaltoliikettä (luku *Sähkömagneettinen säteily j
 Valo heijastuu samalla tavalla kuin mekaaniset aallot luvussa *Aalto kohtaa esteen tai raon*: heijastuskulma on yhtä suuri kuin tulokulma, ja tuleva säde, heijastunut säde ja normaali ovat samassa tasossa. Sileä pinta, kuten peili tai tyyni vedenpinta, heijastaa yhdensuuntaiset säteet yhdensuuntaisina, joten siitä näkyy kuva. Karhealla pinnalla, kuten paperilla, normaali osoittaa joka kohdassa eri suuntaan. Siksi pinta heijastaa valoa kaikkiin suuntiin, ja paperin näkee mistä suunnasta tahansa. Heijastuslaki pätee silloinkin jokaisessa pinnan pienessä kohdassa.
 
 ### Valo hidastuu aineessa
-Tyhjiössä valo etenee nopeudella $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$. Aineessa valo etenee hitaammin. Aineen **taitekerroin** $n$ kertoo, kuinka monta kertaa hitaammin: vedessä valon nopeus on noin $2{,}26 \cdot 10^{8}\,\text{m/s}$, joten veden taitekerroin on $1{,}33$. Ilman taitekerroin on $1{,}0003$, joten ilmassa valo etenee lähes yhtä nopeasti kuin tyhjiössä. Aine, jonka taitekerroin on suurempi, on **optisesti tiheämpi**. Kun valo siirtyy aineesta toiseen, sen taajuus ei muutu, koska taajuuden määrää valonlähde. Nopeus kuitenkin muuttuu, joten myös aallonpituus muuttuu yhtälön $v = f \lambda$ mukaan: vedessä aallonpituus on $1{,}33$ kertaa lyhyempi kuin ilmassa.
+Tyhjiössä valo etenee nopeudella $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$. Aineessa valo etenee hitaammin. Aineen **taitekerroin** $n$ kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa: vedessä valon nopeus on noin $2{,}26 \cdot 10^{8}\,\text{m/s}$, joten veden taitekerroin on $1{,}33$. Ilman taitekerroin on $1{,}0003$, joten ilmassa valo etenee lähes yhtä nopeasti kuin tyhjiössä. Aine, jonka taitekerroin on suurempi, on **optisesti tiheämpi**. Kun valo siirtyy aineesta toiseen, sen taajuus ei muutu, koska taajuuden määrää valonlähde. Nopeus kuitenkin muuttuu, joten myös aallonpituus muuttuu yhtälön $v = f \lambda$ mukaan: aallonpituus ilmassa on noin $1{,}33$-kertainen verrattuna aallonpituuteen vedessä.
 
 ```pysahdy
 Valo siirtyy ilmasta veteen. Muuttuuko sen taajuus ja muuttuuko sen aallonpituus?
 ---
-Taajuus ei muutu, koska sen määrää valonlähde. Aallonpituus lyhenee: vedessä se on $1{,}33$ kertaa lyhyempi kuin ilmassa, koska nopeus pienenee ja $v = f \lambda$.
+Taajuus ei muutu, koska sen määrää valonlähde. Aallonpituus lyhenee, koska nopeus pienenee ja $v = f \lambda$: aallonpituus ilmassa on noin $1{,}33$-kertainen verrattuna aallonpituuteen vedessä.
 ```
 
 ### Miksi valo taittuu
@@ -51,10 +51,10 @@ Taittuminen johtuu nopeuden muutoksesta. Kuvassa vinosti rajapintaan tulevan aal
 Kun valo siirtyy optisesti tiheämpään aineeseen, esimerkiksi ilmasta veteen, se taittuu **kohti normaalia**: taitekulma on pienempi kuin tulokulma. Kun valo siirtyy optisesti harvempaan aineeseen, esimerkiksi vedestä ilmaan, se taittuu **normaalista poispäin**. Valon kulku on käännettävissä: jos säde kulkee ilmasta veteen tiettyä reittiä, vedestä ilmaan tuleva säde voi kulkea saman reitin takaisin. Mitä enemmän taitekertoimien suhde poikkeaa ykkösestä, sitä enemmän säde taittuu samalla tulokulmalla. Siksi timantti, jonka taitekerroin on $2{,}42$, taittaa valoa paljon enemmän kuin vesi.
 
 ### Osittainen heijastuminen
-Tavallisesti kahden läpinäkyvän aineen rajapinnassa osa valosta heijastuu ja osa läpäisee rajapinnan. Tähän on kuitenkin poikkeuksia: kokonaisheijastumisessa toiseen aineeseen ei etene taittunutta valonsädettä (luku *Kokonaisheijastuminen ja valokuitu*), ja Brewsterin kulmassa tietty valon polarisaatiosuunta ei heijastu (luku *Valon polarisaatio*). Kun valo tulee kohtisuoraan ilmasta lasiin, lasin kummastakin pinnasta heijastuu noin $4\,\%$ valosta ja vedenpinnasta noin $2\,\%$. Mitä suurempi tulokulma on eli mitä enemmän valo tulee pintaa hipoen, sitä suurempi osa heijastuu. Siksi järven pinta peilaa iltaisin rannan puut, vaikka pohja näkyy, kun katsoo suoraan alas. Ikkunasta näkee illalla oman huoneensa heijasteen, koska ulkoa tulee vähän valoa ja huoneesta lasiin osuva valo heijastuu osittain takaisin. Heijastunut ja läpi mennyt osa ovat yhteensä yhtä paljon kuin tuleva valo, kun aine ei absorboi valoa.
+Tavallisesti kahden läpinäkyvän aineen rajapinnassa osa valosta heijastuu ja osa läpäisee rajapinnan. Tähän on kuitenkin poikkeuksia: kokonaisheijastumisessa toiseen aineeseen ei etene taittunutta valonsädettä (luku *Kokonaisheijastuminen ja valokuitu*), ja Brewsterin kulmassa tietty valon polarisaatiosuunta ei heijastu (luku *Valon polarisaatio*). Kun valo tulee kohtisuoraan ilmasta lasiin, lasin kummastakin pinnasta heijastuu noin $4\,\%$ valosta. Vedenpintaan kohtisuoraan tulevasta valosta heijastuu noin $2\,\%$. Mitä suurempi tulokulma on eli mitä enemmän valo tulee pintaa hipoen, sitä suurempi osa heijastuu. Siksi järven pinta peilaa iltaisin rannan puut, vaikka pohja näkyy, kun katsoo suoraan alas. Ikkunasta näkee illalla oman huoneensa heijasteen, koska ulkoa tulee vähän valoa ja huoneesta lasiin osuva valo heijastuu osittain takaisin. Heijastunut ja läpi mennyt osa ovat yhteensä yhtä paljon kuin tuleva valo, kun aine ei absorboi valoa.
 
 ### Näennäinen syvyys
-Kun katsot uima-altaan pohjassa olevaa kolikkoa, kolikosta lähtevät säteet taittuvat vedenpinnassa normaalista poispäin. Silmä ja aivot tulkitsevat, että valo on tullut suoraan viivaa pitkin. Kun silmään tulevat säteet jatketaan taaksepäin veteen, ne näyttävät lähtevän kohdasta, joka on ylempänä kuin kolikko. Siksi allas näyttää matalammalta kuin se on, ja kolikko näyttää olevan lähempänä pintaa. Samasta syystä pillin vedessä oleva osa näyttää nousseen ylemmäs, kun lasia katsotaan vinosti ylhäältä vedenpinnan läpi, ja pilli näyttää katkeavan vedenpinnan kohdalla. Koska katsot vinosti, ylemmäs nostettu osa näkyy samalla sivuun siirtyneenä.
+Kun katsot uima-altaan pohjassa olevaa kolikkoa, kolikosta lähtevät säteet taittuvat vedenpinnassa normaalista poispäin. Silmä ja aivot tulkitsevat, että valo on tullut suoraan viivaa pitkin. Kun silmään tulevat säteet jatketaan taaksepäin veteen, ne näyttävät lähtevän kohdasta, joka on ylempänä kuin kolikko. Siksi allas näyttää matalammalta kuin se on, ja kolikko näyttää olevan lähempänä pintaa. Samasta syystä pillin vedessä oleva osa näyttää nousseen ylemmäs, kun lasia katsotaan vinosti ylhäältä vedenpinnan läpi, ja pilli näyttää katkeavan vedenpinnan kohdalla. Koska katsot vinosti, vedessä oleva osa näyttää samalla siirtyneen sivuun.
 
 <svg data-fig="depth" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, kulmat veden taitekertoimella 1,33: uima-altaan poikkileikkaus. Altaan pohjalla vasemmalla on kolikko. Siitä lähtee kaksi sädettä vinosti ylös oikealle. Vedenpinnassa säteet taittuvat normaalista poispäin ja jatkuvat oikealla ylhäällä olevaan silmään. Säteiden jatkeet on piirretty harmaina katkoviivoina takaisin veteen: ne kohtaavat kolikon yläpuolella, ja siinä kohdassa silmä näkee kolikon. Kolikko näyttää olevan lähempänä pintaa kuin todellisuudessa." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-10-depth.webp" x="1.2" y="1.2" width="597" height="368.2" preserveAspectRatio="none"/>
@@ -73,11 +73,11 @@ Heijastuslaki: heijastuskulma on yhtä suuri kuin tulokulma,
 ```
 missä $\beta$ on heijastuskulma ja $\alpha_1$ tulokulma, molemmat mitattuina rajapinnan normaalista.
 
-Aineen taitekerroin on valon nopeuden suhde tyhjiössä ja aineessa:
+Aineen taitekerroin on tyhjiössä etenevän valon nopeuden suhde aineessa etenevän valon nopeuteen:
 ```kaavat
 taitekerroin sähkömagneettiselle aaltoliikkeelle (valolle) :: n = \frac{c}{v}
 ```
-missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s), tarkasti sanottuna aallon vaihenopeus. Taitekerroin on yksikötön, ja näkyvälle valolle läpinäkyvissä aineissa se on aina suurempi kuin $1$.
+missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s), tarkasti sanottuna aallon vaihenopeus. Taitekerroin on yksikötön, ja läpinäkyvissä aineissa se on näkyvälle valolle aina suurempi kuin $1$.
 
 ```pysahdy
 Valon nopeus tyhjiössä on $3{,}00 \cdot 10^{8}\,\text{m/s}$ ja timantin taitekerroin on $2{,}42$. Kuinka nopeasti valo etenee timantissa?
@@ -158,7 +158,7 @@ Snellin laista $\sin\alpha_2 = 1{,}00 \cdot \sin 40^\circ : 1{,}52 = 0{,}423$, j
 ```
 
 ### Taitekertoimia
-Taitekerroin riippuu hieman valon aallonpituudesta (luku *Dispersio: prisma ja sateenkaari*). Taulukon arvot ovat keltaiselle valolle, jonka aallonpituus on $589\,\text{nm}$, ja huoneenlämpöiselle aineelle. Lasin ja akryylin taitekertoimet vaihtelevat laadun mukaan.
+Taitekerroin riippuu hieman valon aallonpituudesta (luku *Dispersio: prisma ja sateenkaari*). Taulukon arvot koskevat keltaista valoa, jonka aallonpituus on $589\,\text{nm}$, ja huoneenlämpöistä ainetta. Lasin ja akryylin taitekertoimet vaihtelevat laadun mukaan.
 
 | aine | $n$ |
 | --- | --- |
@@ -197,7 +197,7 @@ Kysytään taitekulmaa $\alpha_2$ ja valon nopeutta vedessä $v$.
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Ei tarvita: taitekertoimet ovat yksikköttömiä, ja kulma on asteina. Nopeus saadaan samassa yksikössä kuin $c$ eli metreinä sekunnissa.
+**Yksikkömuunnokset.** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulma on asteina. Nopeus saadaan samassa yksikössä kuin $c$ eli metreinä sekunnissa.
 
 <!-- vaihe -->
 
@@ -220,7 +220,7 @@ Kysytään taitekulmaa $\alpha_2$ ja valon nopeutta vedessä $v$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Säde taittuu kohti normaalia, koska $38{,}0^\circ < 55{,}0^\circ$, kuten optisesti tiheämpään aineeseen siirtyessä pitääkin. Nopeus on pienempi kuin $c$, ja sinien suhde on sama kuin nopeuksien suhde: $\sin 55{,}0^\circ : \sin 38{,}0^\circ \approx 1{,}33$ ja $3{,}00 : 2{,}26 \approx 1{,}33$.
+**Järkevyys.** Säde taittuu kohti normaalia, koska $38{,}0^\circ < 55{,}0^\circ$, kuten optisesti tiheämpään aineeseen siirryttäessä pitääkin. Nopeus on pienempi kuin $c$, ja sinien suhde on sama kuin nopeuksien suhde: $\sin 55{,}0^\circ : \sin 38{,}0^\circ \approx 1{,}33$ ja $3{,}00 : 2{,}26 \approx 1{,}33$.
 
 ## Yleinen virhekäsitys
 Moni mittaa tulokulman rajapinnasta eikä normaalista. Jos säde ja vedenpinta ovat $30^\circ$:n kulmassa, tulokulma on $90^\circ - 30^\circ = 60^\circ$. Toinen virhe on ajatella, että taitekulma on verrannollinen tulokulmaan. Taittumislaki koskee kulmien sinejä: ilmasta veteen tulokulmalla $30^\circ$ taitekulma on $22{,}1^\circ$, mutta tulokulmalla $60^\circ$ se on $40{,}6^\circ$ eikä $44{,}2^\circ$. Kolmas virhe on uskoa, että valo taittuu aina kohti normaalia. Suunta riippuu siitä, kumpi aine on optisesti tiheämpi: vedestä ilmaan tuleva säde taittuu normaalista poispäin. Neljäs virhe on luulla, että valo taittuu, koska se ”törmää” pintaan. Valo taittuu, koska sen nopeus muuttuu.
@@ -228,7 +228,7 @@ Moni mittaa tulokulman rajapinnasta eikä normaalista. Jos säde ja vedenpinta o
 ## Tiivistelmä
 - Rajapinnassa osa valosta yleensä heijastuu ja osa taittuu. Kulmat mitataan rajapinnan normaalista.
 - Heijastuslaki: $\beta = \alpha_1$, ja tuleva säde, heijastunut säde ja normaali ovat samassa tasossa.
-- Taitekerroin $n = c : v$ kertoo, kuinka monta kertaa hitaammin valo etenee aineessa kuin tyhjiössä.
+- Taitekerroin $n = c : v$ kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa.
 - Taittumislaki: $n_1 \sin\alpha_1 = n_2 \sin\alpha_2$. Optisesti tiheämpään aineeseen säde taittuu kohti normaalia, harvempaan normaalista poispäin.
 - Vedessä olevat esineet näyttävät olevan lähempänä pintaa kuin ne ovat, koska niistä tulevat säteet taittuvat vedenpinnassa.
 

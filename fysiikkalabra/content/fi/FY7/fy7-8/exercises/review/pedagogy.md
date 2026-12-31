@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d0a491d1a2aa9e3e
+CONTENT-HASH: 2e196bac164be81a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: perustelut merkitseville numeroille ja suoraan verrannollisuudelle selkeytyneet.
-- 2,031·10⁻⁴ kW⁻¹ tarkistettu.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+B 1220 content corrections, items 68–75, delta: doorbell voltage plausibility sentence; clear.

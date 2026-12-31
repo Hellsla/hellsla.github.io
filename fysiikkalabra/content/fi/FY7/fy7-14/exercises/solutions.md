@@ -1,7 +1,7 @@
 ## fy7-14-L1-01
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, kalvon paksuus $d = 420\,\text{nm}$, kohtisuora tulo
 **Kysytty:** kahdesta pinnasta heijastuneiden aaltojen matkaero $\Delta s$ nanometreinä
-**Periaate:** Alapinnasta heijastunut aalto kulkee kalvon läpi edestakaisin eli lisämatkan $2d$. Kalvossa aallonpituus on $n$ kertaa lyhyempi kuin ilmassa, joten lisämatkaan mahtuu yhtä monta aallonpituutta kuin ilmassa matkaan $2nd$. Kohtisuorassa tulossa matkaero on siksi $2nd$.
+**Periaate:** Alapinnasta heijastunut aalto kulkee kalvon läpi edestakaisin eli lisämatkan $2d$. Aallonpituus ilmassa on $n$-kertainen kalvossa olevaan aallonpituuteen verrattuna, joten lisämatkaan mahtuu yhtä monta aallonpituutta kuin ilmassa matkaan $2nd$. Kohtisuorassa tulossa matkaero on siksi $2nd$.
 **Kaava:** $\Delta s = 2nd$
 **Muunnokset:** Ei tarvita: paksuus on nanometreinä, ja taitekerroin on yksikötön.
 **Sijoitus:** $\Delta s = 2 \cdot 1{,}33 \cdot 420\,\text{nm} = 1117{,}2\,\text{nm}$
@@ -11,7 +11,7 @@
 ## fy7-14-L1-02
 **Annettu:** aallonpituus ilmassa $\lambda = 633\,\text{nm}$, magnesiumfluoridin taitekerroin $n = 1{,}38$
 **Kysytty:** aallonpituus magnesiumfluoridissa $\lambda_n$ nanometreinä
-**Periaate:** Aineessa valo etenee nopeudella $v = c : n$, mutta sen taajuus $f$ ei muutu rajapinnassa. Koska $\lambda = v : f$, aallonpituus lyhenee samassa suhteessa kuin nopeus eli $n$-kertaisesti.
+**Periaate:** Aineessa valo etenee nopeudella $v = c : n$, mutta sen taajuus $f$ ei muutu rajapinnassa. Koska $\lambda = v : f$, aallonpituus lyhenee samassa suhteessa kuin nopeus: se jaetaan taitekertoimella $n$.
 **Kaava:** $$\begin{aligned} \lambda_n &= \frac{v}{f} \\ v &= \frac{c}{n} \\ \lambda_n &= \frac{c}{nf} \\ \lambda &= \frac{c}{f} \\ \lambda_n &= \frac{\lambda}{n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: aallonpituus on nanometreinä, ja taitekerroin on yksikötön.
 **Sijoitus:** $\lambda_n = \dfrac{633\,\text{nm}}{1{,}38} = 458{,}70\,\text{nm}$
@@ -51,7 +51,7 @@
 ## fy7-14-L1-06
 **Kysytty:** kummassa saippuakalvon heijastuksessa aalto kääntyy ja miksi.
 **Periaate:** Heijastunut aalto kääntyy eli saa puolen aallonpituuden siirtymän, kun valo heijastuu suuremman taitekertoimen ainetta vasten. Yläpinnalla valo tulee ilmasta kalvoon ($1{,}00 \to 1{,}33$), joten taitekerroin kasvaa ja aalto kääntyy. Alapinnalla valo tulee kalvosta ilmaan ($1{,}33 \to 1{,}00$), joten taitekerroin pienenee eikä aalto käänny. Kääntyminen ei riipu siitä, tuleeko valo kohtisuoraan.
-**Mallivastaus:** Aalto kääntyy vain kalvon yläpinnassa, koska valo heijastuu siinä suuremman taitekertoimen ainetta vasten. Alapinnassa valo heijastuu pienemmän taitekertoimen ainetta vasten, joten sen heijastus säilyttää vaiheensa. Se, että kalvon molemmin puolin on sama aine, ei tee kummastakaan pinnasta samanlaista: ratkaisevaa on, kasvaako vai pieneneekö taitekerroin kulkusuunnassa. Siksi heijastuksissa on yksi puolen aallonpituuden siirtymä, ja saippuakalvossa vahvistava ehto on $2nd = (k + \tfrac{1}{2})\lambda$.
+**Mallivastaus:** Aalto kääntyy vain kalvon yläpinnassa, koska valo heijastuu siinä suuremman taitekertoimen ainetta vasten. Alapinnassa valo heijastuu pienemmän taitekertoimen ainetta vasten, joten siitä heijastunut aalto ei käänny. Se, että kalvon molemmin puolin on sama aine, ei tee pinnoista samanlaisia: ratkaisevaa on, kasvaako vai pieneneekö taitekerroin kulkusuunnassa. Siksi heijastuksissa on yksi puolen aallonpituuden siirtymä, ja saippuakalvossa vahvistava ehto on $2nd = (k + \tfrac{1}{2})\lambda$.
 
 ## fy7-14-L1-07
 **Annettu:** öljyn taitekerroin $n_\text{ö} = 1{,}47$, veden taitekerroin $n_\text{v} = 1{,}33$, ilman taitekerroin $1{,}00$, aallonpituus $\lambda = 570\,\text{nm}$, kohtisuora tulo
@@ -85,7 +85,7 @@ $$\begin{aligned}
 
 Ensimmäisen tumman renkaan kohdalla kalvon paksuus on $d = \dfrac{\lambda}{2n}$. Esimerkiksi kun $\lambda = 589\,\text{nm}$ ja $n = 1{,}33$, paksuus on $589\,\text{nm} : 2{,}66 \approx 221\,\text{nm}$.
 
-Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on ensimmäisen kirkkaan renkaan paksuus. Lauseke $\lambda : n$ unohtaa, että valo kulkee kalvon läpi edestakaisin. Lauseke $\lambda : 2$ käyttää aallonpituutta ilmassa, ja lauseke $n\lambda : 2$ olettaa virheellisesti, että aallonpituus pitenee kalvossa. Valo hidastuu kalvossa, joten aallonpituus lyhenee.
+Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on kalvon paksuus ensimmäisen kirkkaan renkaan kohdalla. Lausekkeessa $\lambda : n$ on unohdettu, että valo kulkee kalvon läpi edestakaisin. Lausekkeessa $\lambda : 2$ on käytetty aallonpituutta ilmassa, ja lausekkeessa $n\lambda : 2$ on oletettu virheellisesti, että aallonpituus pitenee kalvossa. Valo hidastuu kalvossa, joten aallonpituus lyhenee.
 
 ## fy7-14-L2-01
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, paksuus $d = 240\,\text{nm}$, ilmaa molemmin puolin, näkyvä valo $400$–$700\,\text{nm}$
@@ -95,7 +95,7 @@ Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on ensimmä
 **Muunnokset:** Ei tarvita: paksuus ja aallonpituus ovat kumpikin nanometreinä.
 **Sijoitus:** $k = 1$: $\lambda = \dfrac{2 \cdot 1{,}33 \cdot 240\,\text{nm}}{1} = 638{,}4\,\text{nm}$; arvolla $k = 2$ saadaan $319{,}2\,\text{nm}$, joka on ultraviolettia.
 **Vastaus:** $638\,\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}33$ ja paksuus $240\,\text{nm}$.
-**Järkevyys:** Puuttuva valo on punaista, joten kalvo näyttää tässä kohdassa sinivihreältä. Tulos on lähellä luvun $200\,\text{nm}$:n kalvon puuttuvaa $532\,\text{nm}$:ä ja sitä suurempi, kuten paksummalle kalvolle pitää: puuttuva aallonpituus kasvaa samassa suhteessa kuin paksuus. Paksuus on $1{,}2$-kertainen, ja $1{,}2 \cdot 532\,\text{nm}$ on $638{,}4\,\text{nm}$.
+**Järkevyys:** Puuttuva valo on punaista, joten kalvo näyttää tässä kohdassa sinivihreältä. Luvun tekstissä käsitellystä $200\,\text{nm}$ paksusta kalvosta puuttuu $532\,\text{nm}$. Tulos on sitä suurempi, kuten paksummassa kalvossa kuuluukin: puuttuva aallonpituus kasvaa samassa suhteessa kuin paksuus. Paksuus on $1{,}2$-kertainen, ja $1{,}2 \cdot 532\,\text{nm}$ on $638{,}4\,\text{nm}$.
 
 ## fy7-14-L2-02
 **Annettu:** pinnoitteen taitekerroin $n = 1{,}38$, paksuus $d = 110\,\text{nm}$, lasin taitekerroin $1{,}52$, näkyvä valo $400$–$700\,\text{nm}$
@@ -115,7 +115,7 @@ Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on ensimmä
 **Muunnokset:** Ei tarvita: aallonpituus ja paksuus ovat kumpikin nanometreinä.
 **Sijoitus:** $d = \dfrac{3 \cdot 520\,\text{nm}}{4 \cdot 1{,}38} = \dfrac{1560\,\text{nm}}{5{,}52} = 282{,}61\,\text{nm}$
 **Vastaus:** $283\,\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}38$ ja aallonpituus $520\,\text{nm}$.
-**Järkevyys:** Ohuin pinnoite olisi $$\begin{aligned} &520\,\text{nm} : (4 \cdot 1{,}38) \\ &= 94{,}2\,\text{nm} \end{aligned}$$, ja toiseksi ohuin on sen kolminkertainen, koska matkaero kasvaa yhdellä aallonpituudella eli kaksi kertaa puoli aallonpituutta lisää. Tarkistus: $2 \cdot 1{,}38 \cdot 282{,}61\,\text{nm} = 780\,\text{nm} = 1{,}5 \cdot 520\,\text{nm}$.
+**Järkevyys:** Ohuin pinnoite olisi $$\begin{aligned} &520\,\text{nm} : (4 \cdot 1{,}38) \\ &= 94{,}2\,\text{nm} \end{aligned}$$, ja toiseksi ohuin on sen kolminkertainen, koska matkaero kasvaa puolesta aallonpituudesta puoleentoista aallonpituuteen. Tarkistus: $2 \cdot 1{,}38 \cdot 282{,}61\,\text{nm} = 780\,\text{nm} = 1{,}5 \cdot 520\,\text{nm}$.
 
 ## fy7-14-L2-04
 **Annettu:** kerroksen taitekerroin $n = 2{,}30$, lasin taitekerroin $1{,}52$, aallonpituus $\lambda = 550\,\text{nm}$, valo ilmasta kohtisuoraan
@@ -139,9 +139,9 @@ Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on ensimmä
 **Järkevyys:** Kertaluku on $k = 0$, koska vain se antaa saippuavedelle sopivan taitekertoimen. Tarkistus: rivillä $d = 110\,\text{nm}$ kaava $\lambda = 4nd$ antaa $4 \cdot 1{,}3 \cdot 110\,\text{nm} = 572\,\text{nm}$, ja taulukossa on $584\,\text{nm}$; ero on alle $3\,\%$. Kaikki aallonpituudet ovat näkyvän valon alueella $400$–$700\,\text{nm}$, kuten pitääkin.
 
 ## fy7-14-L2-06
-**Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, paksuus $d = 250\,\text{nm}$, ilmaa molemmin puolin, näkyvä valo $400$–$700\,\text{nm}$, kohtisuora tulo; oppilaan laskema matkaero $2nd = 665\,\text{nm}$
-**Kysytty:** oppilaan päättelyn virhe ja voimakkaimmin heijastuva näkyvän valon aallonpituus $\lambda$ nanometreinä
-**Periaate:** Oppilas laski matkaeron oikein mutta unohti heijastuksen puolen aallonpituuden siirtymän. Yläpinnan heijastus ilmasta kalvoon kääntää aallon, alapinnan heijastus kalvosta ilmaan ei. Kun matkaero on kokonainen aallonpituus, toinen aalto on kääntymisen vuoksi vastakkaisessa vaiheessa, joten aallot heikentävät toisiaan: $2nd = k\lambda$ on heikentävä ehto. Punaisen valon $665\,\text{nm}$ aallot heikentävät toisiaan, ja kalvo ei näytä punaiselta. Voimakkaimmin heijastuu aallonpituus, jolle $2nd = (k + \tfrac{1}{2})\lambda$.
+**Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, paksuus $d = 250\,\text{nm}$, ilmaa molemmin puolin, näkyvä valo $400$–$700\,\text{nm}$, kohtisuora tulo; opiskelijan laskema matkaero $2nd = 665\,\text{nm}$
+**Kysytty:** opiskelijan päättelyn virhe ja voimakkaimmin heijastuva näkyvän valon aallonpituus $\lambda$ nanometreinä
+**Periaate:** Opiskelija laski matkaeron oikein mutta unohti heijastuksen puolen aallonpituuden siirtymän. Yläpinnan heijastus ilmasta kalvoon kääntää aallon, alapinnan heijastus kalvosta ilmaan ei. Kun matkaero on kokonainen aallonpituus, toinen aalto on kääntymisen vuoksi vastakkaisessa vaiheessa, joten aallot heikentävät toisiaan: $2nd = k\lambda$ on heikentävä ehto. Punaisen valon $665\,\text{nm}$ aallot heikentävät toisiaan, ja kalvo ei näytä punaiselta. Voimakkaimmin heijastuu aallonpituus, jolle $2nd = (k + \tfrac{1}{2})\lambda$.
 **Kaava:** $$\begin{aligned} 2nd &= (k + \tfrac{1}{2})\lambda \\ \lambda &= \frac{2nd}{k + \frac{1}{2}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: paksuus ja aallonpituus ovat kumpikin nanometreinä.
 **Sijoitus:** $k = 1$: $\lambda = \dfrac{665\,\text{nm}}{1{,}5} = 443{,}3\,\text{nm}$. Arvolla $k = 0$ saadaan $1330\,\text{nm}$ (infrapunaa) ja arvolla $k = 2$ saadaan $266\,\text{nm}$ (ultraviolettia), joten ne eivät ole näkyvää valoa.
@@ -213,7 +213,7 @@ Purppura väri syntyy, koska heijastus on suurimmillaan kuvaajan molemmissa päi
 ## fy7-14-L3-03
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä
 **Kysytty:** kalvon paksuus $d$ nanometreinä
-**Periaate:** Yksi kääntävä heijastus, joten aallot vahvistavat toisiaan, kun $2nd = (k + \tfrac{1}{2})\lambda$. Sama paksuus vahvistaa kumpaakin aallonpituutta. Lyhyempi aallonpituus mahtuu matkaeroon useamman kerran, ja koska välissä ei ole muita, sen kertaluku on yhtä suurempi: $(k + \tfrac{1}{2})\lambda_1 = (k + \tfrac{3}{2})\lambda_2$. Tästä ratkaistaan ensin $k$ ja sitten $d$.
+**Periaate:** Kalvossa on yksi kääntävä heijastus, joten aallot vahvistavat toisiaan, kun $2nd = (k + \tfrac{1}{2})\lambda$. Sama paksuus vahvistaa kumpaakin aallonpituutta. Lyhyempi aallonpituus mahtuu matkaeroon useamman kerran, ja koska välissä ei ole muita, sen kertaluku on yhtä suurempi: $(k + \tfrac{1}{2})\lambda_1 = (k + \tfrac{3}{2})\lambda_2$. Tästä ratkaistaan ensin $k$ ja sitten $d$.
 **Kaava:** $$\begin{aligned} (k + \tfrac{1}{2})\lambda_1 &= (k + \tfrac{3}{2})\lambda_2 \\ k(\lambda_1 - \lambda_2) &= \tfrac{3}{2}\lambda_2 - \tfrac{1}{2}\lambda_1 \\ k &= \frac{\tfrac{3}{2}\lambda_2 - \tfrac{1}{2}\lambda_1}{\lambda_1 - \lambda_2} \\ 2nd &= (k + \tfrac{1}{2})\lambda_1 \\ d &= \frac{(k + \frac{1}{2})\lambda_1}{2n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: aallonpituudet ja paksuus ovat kumpikin nanometreinä.
 **Sijoitus:** $k = \dfrac{1{,}5 \cdot 450\,\text{nm} - 0{,}5 \cdot 630\,\text{nm}}{630\,\text{nm} - 450\,\text{nm}} = \dfrac{360\,\text{nm}}{180\,\text{nm}} = 2$, joten $d = \dfrac{2{,}5 \cdot 630\,\text{nm}}{2 \cdot 1{,}33} = \dfrac{1575\,\text{nm}}{2{,}66} = 592{,}11\,\text{nm}$
@@ -253,7 +253,7 @@ Kalvo on siis tummempi kuin paksumpi, värikäs kohta, jossa vihreä heijastuu l
 
 Koskettumisviivalla $d = 0$, joten matkaero on nolla ja heijastuneet aallot ovat kääntymisen vuoksi vastakkaisessa vaiheessa: viiva on tumma ja sen raita on $k = 0$.
 
-b) Peräkkäisten tummien raitojen matkaeron ero on yksi aallonpituus, joten ilmakerroksen paksuus kasvaa $\Delta d = \dfrac{\lambda}{2}$ raidasta seuraavaan.
+b) Peräkkäisten tummien raitojen matkaerot eroavat toisistaan yhdellä aallonpituudella, joten ilmakerroksen paksuus kasvaa $\Delta d = \dfrac{\lambda}{2}$ raidasta seuraavaan.
 
 Raidat ovat tasavälisiä, joten kiilan paksuus kasvaa tasaisesti etäisyyden mukana.
 
@@ -268,10 +268,10 @@ c) Raitoja mahtuu matkalle $L$ yhteensä $\dfrac{L}{\Delta x}$, ja jokaista koht
 ## fy7-14-L3-06
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, kohtisuora tulo, kuvaaja $R(\lambda)$ välillä $400$–$700\,\text{nm}$; paksuutta ei anneta
 **Kysytty:** heikentävän ehdon kertaluku $k$ ja kalvon paksuus $d$ nanometreinä
-**Periaate:** Yksi kääntävä heijastus, joten heijastus on pohjassa, kun $2nd = k\lambda_\text{min}$, ja huipussa, kun $2nd = (k' + \tfrac{1}{2})\lambda_\text{max}$. Sama kalvo, joten matkaero $2nd$ on molemmissa sama. Peräkkäisistä ääriarvoista lyhyempi aallonpituus mahtuu matkaeroon useammin, joten pohjan viereisellä pidemmällä huipulla $k' = k - 1$. Tästä ratkaistaan ensin $k$ ja sitten $d$.
+**Periaate:** Kalvossa on yksi kääntävä heijastus, joten heijastus on pohjassa, kun $2nd = k\lambda_\text{min}$, ja huipussa, kun $2nd = (k' + \tfrac{1}{2})\lambda_\text{max}$. Kalvo on sama, joten matkaero $2nd$ on molemmissa sama. Peräkkäisistä ääriarvoista lyhyempi aallonpituus mahtuu matkaeroon useammin, joten pohjan viereisellä pidemmällä huipulla $k' = k - 1$. Tästä ratkaistaan ensin $k$ ja sitten $d$.
 **Kuvaajan lukeminen:** Käyrässä on näkyvällä alueella yksi pohja ja sen oikealla puolella yksi huippu. Pohja on lähes nollassa aallonpituudella $\lambda_\text{min} \approx 466\,\text{nm}$. Huippu on korkeimmillaan, noin $7{,}7\,\%$, aallonpituudella $\lambda_\text{max} \approx 621\,\text{nm}$.
 **Kaava:** $$\begin{aligned} 2nd &= k\lambda_\text{min} \\ 2nd &= (k - \tfrac{1}{2})\lambda_\text{max} \\ k\lambda_\text{min} &= (k - \tfrac{1}{2})\lambda_\text{max} \\ k &= \frac{\lambda_\text{max}}{2(\lambda_\text{max} - \lambda_\text{min})} \\ d &= \frac{k\lambda_\text{min}}{2n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: aallonpituudet ja paksuus ovat kumpikin nanometreinä.
 **Sijoitus:** $k = \dfrac{621\,\text{nm}}{2 \cdot (621\,\text{nm} - 466\,\text{nm})} = \dfrac{621}{310} = 2{,}003 \approx 2$, joten $d = \dfrac{2 \cdot 466\,\text{nm}}{2 \cdot 1{,}33} = 350{,}4\,\text{nm}$
-**Vastaus:** $k = 2$ ja $d \approx 350\,\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}33$. Kertaluvun on oltava kokonaisluku, joten se pyöristetään, ja lukuvirhe vaikuttaa paksuuteen vain vähän.
+**Vastaus:** $k = 2$ ja $d \approx 350\,\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}33$. Kertaluvun on oltava kokonaisluku, joten se pyöristetään, ja lukemavirhe vaikuttaa paksuuteen vain vähän.
 **Järkevyys:** Tarkistus: huippu $(2 - \tfrac{1}{2}) \cdot 621\,\text{nm} = 931\,\text{nm} = 2 \cdot 466\,\text{nm}$ ja $2nd = 2 \cdot 1{,}33 \cdot 350\,\text{nm} = 931\,\text{nm}$. Arvo $k = 1$ antaisi pohjan aallonpituudella $931\,\text{nm}$ eli infrapunassa, joten näkyvällä alueella pohja on juuri $k = 2$. Paksuus on alle mikrometrin kuten ohuella kalvolla.

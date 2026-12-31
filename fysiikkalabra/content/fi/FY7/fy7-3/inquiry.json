@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pöydällä on kompassi, ja sen yläpuolella kulkee pohjois–etelä-suuntainen kuparijohdin. Kun johtimeen kytketään virta $3\\,\\text{A}$, neula kääntyy lähes poikittain johtimeen nähden, kun johdin on aivan neulan yläpuolella. Kun virran suunta vaihdetaan, neula kääntyy toiseen suuntaan, ja kun virta katkaistaan, neula palaa osoittamaan pohjoiseen. Kupari ei ole magneettista ainetta: kuparinaula ei tartu magneettiin.",
+      "text": "Pöydällä on kompassi, ja sen yläpuolella kulkee pohjois–etelä-suuntainen kuparijohdin. Johdin on aivan neulan yläpuolella. Kun siihen kytketään virta $3\\,\\text{A}$, neula kääntyy lähes poikittain johtimeen nähden. Kun virran suunta vaihdetaan, neula kääntyy toiseen suuntaan, ja kun virta katkaistaan, neula palaa osoittamaan pohjoiseen. Kupari ei ole magneettista ainetta: kuparinaula ei tartu magneettiin.",
       "question": "Mistä kompassia kääntävä magneettikenttä tulee, ja miten saman ilmiön voi tehdä niin voimakkaaksi, että se nostaa autonromun?"
     },
     {
@@ -24,7 +24,7 @@
       "type": "choice",
       "title": "Kertaa: kompassi ilman virtaa",
       "optional": true,
-      "prompt": "Kun kuparijohtimessa ei kulje virtaa, kompassi on johtimen vieressä. Mihin suuntaan kompassin neulan pohjoispää osoittaa ja miksi?",
+      "prompt": "Kompassi on kuparijohtimen vieressä, eikä johtimessa kulje virtaa. Mihin suuntaan kompassin neulan pohjoispää osoittaa ja miksi?",
       "choices": [
         {
           "text": "Kenttäviivan suuntaan eli siihen suuntaan, johon Maan magneettikenttä osoittaa kompassin kohdalla.",
@@ -62,9 +62,9 @@
           "feedback": "Mallissa käy toisin: käämin keskellä $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Kenttä ei riipu kierrosten kokonaismäärästä vaan siitä, kuinka tiheässä ne ovat: venytetyssä käämissä kierroksia on metrillä puolet vähemmän."
         },
         {
-          "text": "Se noin puolittuu, koska kierrokset ovat nyt kaksi kertaa harvemmassa.",
+          "text": "Se noin puolittuu, koska kierrostiheys puolittuu.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$, ja kierrostiheys $n$ puolittuu arvosta $1000\\,\\tfrac{1}{\\text{m}}$ arvoon $500\\,\\tfrac{1}{\\text{m}}$. Kentän keskellä suurimman osan tuottavat lähellä olevat kierrokset, ja niitä on nyt harvemmassa."
+          "feedback": "Mallissa käy juuri näin: $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$, ja kierrostiheys $n$ puolittuu arvosta $1000\\,\\tfrac{1}{\\text{m}}$ arvoon $500\\,\\tfrac{1}{\\text{m}}$. Suurimman osan keskikohdan kentästä tuottavat lähellä olevat kierrokset, ja niitä on nyt harvemmassa."
         },
         {
           "text": "Se kasvaa, koska pidempi käämi on suurempi magneetti ja sen kenttä on laajempi.",
@@ -104,7 +104,7 @@
         {
           "text": "Suurempi kuin keskellä, koska napojen kohdalla kenttäviivat ovat tiheimmillään.",
           "figure": "fy7-3/opt-axis-up",
-          "feedback": "Mallissa käy toisin: päässä $B = 1{,}25\\,\\text{mT}$ on pienempi kuin keskellä $2{,}46\\,\\text{mT}$. Käämin päässä kenttäviivat eivät tihene vaan levenevät, kun ne kääntyvät ulkopuolelle."
+          "feedback": "Mallissa käy toisin: päässä kenttä $B = 1{,}25\\,\\text{mT}$ on pienempi kuin keskellä, missä se on $2{,}46\\,\\text{mT}$. Käämin päässä kenttäviivat eivät tihene vaan levenevät, kun ne kääntyvät ulkopuolelle."
         }
       ]
     },
@@ -115,14 +115,14 @@
       "text": "Käämin akselilla liikkuu magneettikenttäanturi. Muuta virtaa, kierroksia, käämin pituutta ja anturin paikkaa ja seuraa, miten magneettivuon tiheys muuttuu.",
       "howto": "Säädä virta $I$, kierrosten lukumäärä $N$, käämin pituus $l$ ja anturin paikka $x$ käämin keskeltä mitattuna. Anturin lukema näkyy anturin yläpuolella ja lukemissa. Alempi kuvaaja näyttää magneettivuon tiheyden $B$ koko akselilla; vaalea alue on käämin kohta, ja rengastettu piste on anturin paikka. Virran suunnan valinta kääntää kentän ja vaihtaa napojen paikat. Nopeus muuttaa vain virtamerkkien liikkeen tahtia.",
       "model": "Käämin säde on $2{,}0\\,\\text{cm}$, ja kierrokset ovat tasavälein koko pituudella. Malli laskee kentän vain käämin akselilla laskemalla yhteen kaikkien kierrosten kentät. Käämissä ei ole rautasydäntä, eikä Maan magneettikenttää ole otettu mukaan. Kenttäviivat on piirretty kaavamaisesti, ja yksi piirretty kierros vastaa kahtakymmentä todellista. Lukemat ovat mallin arvoja, eivät mittauksia.",
-      "calc": "Käämin keskellä ja sen akselilla etäisyydellä $x$ keskeltä malli laskee\n\n$$\\begin{aligned} &B = \\frac{\\mu_0\\, N I}{2 l}\\,(k_1 - k_2) \\\\ &k_1 = \\frac{x + \\tfrac{l}{2}}{\\sqrt{(x + \\tfrac{l}{2})^2 + R^2}} \\\\ &k_2 = \\frac{x - \\tfrac{l}{2}}{\\sqrt{(x - \\tfrac{l}{2})^2 + R^2}} \\end{aligned}$$\n\nmissä $R = 2{,}0\\,\\text{cm}$ on käämin säde ja $\\mu_0 \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kun käämi on paljon pidempi kuin sen säde, keskikohdan arvo on lähes $B = \\mu_0 \\tfrac{N I}{l}$: esimerkiksi oletusarvoilla $1{,}23\\,\\text{mT}$, kun pitkän käämin kaava antaa $1{,}26\\,\\text{mT}$. Kierrostiheys on $n = N : l$."
+      "calc": "Magneettivuon tiheys käämin akselilla etäisyydellä $x$ käämin keskeltä lasketaan mallissa kaavalla\n\n$$\\begin{aligned} &B = \\frac{\\mu_0\\, N I}{2 l}\\,(k_1 - k_2) \\\\ &k_1 = \\frac{x + \\tfrac{l}{2}}{\\sqrt{(x + \\tfrac{l}{2})^2 + R^2}} \\\\ &k_2 = \\frac{x - \\tfrac{l}{2}}{\\sqrt{(x - \\tfrac{l}{2})^2 + R^2}} \\end{aligned}$$\n\nmissä $R = 2{,}0\\,\\text{cm}$ on käämin säde ja $\\mu_0 \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kun käämi on paljon pidempi kuin sen säde, keskikohdan arvo on lähes $B = \\mu_0 \\tfrac{N I}{l}$: esimerkiksi oletusarvoilla $1{,}23\\,\\text{mT}$, kun pitkän käämin kaava antaa $1{,}26\\,\\text{mT}$. Kierrostiheys on $n = N : l$."
     },
     {
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain käämin pituus muuttuu",
-      "intro": "Testaa ennuste 1. Virta, kierrosten määrä ja anturin paikka käämin keskellä pysyvät vakioina; muuta vain käämin pituutta. Kirjaa magneettivuon tiheys ainakin pituuksilla $20\\,\\text{cm}$ ja $40\\,\\text{cm}$, halutessasi myös $10\\,\\text{cm}$ ja $30\\,\\text{cm}$. Vertaa $B$:tä ja kierrostiheyttä $n$.",
+      "intro": "Testaa ennuste 1. Virta, kierrosten määrä ja anturin paikka käämin keskellä pysyvät vakioina; muuta vain käämin pituutta. Kirjaa magneettivuon tiheys ainakin pituuksilla $20\\,\\text{cm}$ ja $40\\,\\text{cm}$, halutessasi myös $10\\,\\text{cm}$ ja $30\\,\\text{cm}$. Vertaa, miten $B$ ja kierrostiheys $n$ muuttuvat.",
       "initial": {
         "I": 2,
         "N": "200",
@@ -230,11 +230,11 @@
       "optional": true,
       "title": "Mallin rajat: milloin kaava pätee?",
       "prompt": "Kaava $B = \\mu_0 \\tfrac{NI}{l}$ pätee, kun käämi on paljon pidempi kuin paksu. Aseta $N = 200$, $I = 2{,}0\\,\\text{A}$ ja $x = 0\\,\\text{cm}$. Kirjaa $B$ pituuksilla $10\\,\\text{cm}$, $20\\,\\text{cm}$ ja $40\\,\\text{cm}$ ja laske, kuinka monta prosenttia se on kaavan arvosta. Käämin halkaisija on $4{,}0\\,\\text{cm}$. Kuinka pitkä käämin pitää olla, jotta kaavan virhe on enintään noin $2\\,\\%$?",
-      "model": "Kaava antaa $5{,}03\\,\\text{mT}$, $2{,}51\\,\\text{mT}$ ja $1{,}26\\,\\text{mT}$. Simulaatio antaa $4{,}67\\,\\text{mT}$, $2{,}46\\,\\text{mT}$ ja $1{,}25\\,\\text{mT}$ eli noin $93\\,\\%$, $98\\,\\%$ ja $99{,}5\\,\\%$ kaavan arvosta. Virhe on noin $2\\,\\%$, kun pituus on $20\\,\\text{cm}$ eli viisi kertaa halkaisija, ja pienenee, kun käämi pitenee. Lyhyessä käämissä kenttä jää pienemmäksi, koska kierroksia puuttuu läheltä kummastakin suunnasta. Vertailu koskee kahta laskumallia, ei mittausta.",
+      "model": "Kaava antaa $5{,}03\\,\\text{mT}$, $2{,}51\\,\\text{mT}$ ja $1{,}26\\,\\text{mT}$. Simulaatio antaa $4{,}67\\,\\text{mT}$, $2{,}46\\,\\text{mT}$ ja $1{,}25\\,\\text{mT}$ eli noin $93\\,\\%$, $98\\,\\%$ ja $99{,}5\\,\\%$ kaavan arvosta. Virhe on noin $2\\,\\%$, kun pituus on $20\\,\\text{cm}$ eli viisi kertaa halkaisija, ja pienenee, kun käämi pitenee. Lyhyessä käämissä kenttä jää pienemmäksi, koska käämi päättyy lähellä keskikohtaa kummassakin suunnassa. Vertailu koskee kahta laskumallia, ei mittausta.",
       "criteria": [
-        "Lasken kaavan arvot ja vertaan niitä simulaation lukemiin prosentteina.",
-        "Päättelen, että virhe on noin $2\\,\\%$, kun käämin pituus on noin viisi kertaa halkaisija.",
-        "Selitän, miksi lyhyessä käämissä kenttä jää kaavan arvoa pienemmäksi."
+        "Laskin kaavan arvot ja vertasin niitä simulaation lukemiin prosentteina.",
+        "Päättelin, että virhe on noin $2\\,\\%$, kun käämin pituus on noin viisi kertaa halkaisija.",
+        "Selitin, miksi lyhyessä käämissä kenttä jää kaavan arvoa pienemmäksi."
       ]
     },
     {
@@ -247,12 +247,12 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: miten käämin keskellä oleva kenttä muuttui, kun sama käämi venytettiin kaksinkertaiseen pituuteen? Mikä suure siis määrää kentän? Miten kenttä muuttui, kun anturi siirtyi keskeltä käämin päähän ja sen ulkopuolelle? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia, ja yksi mallin oletus.",
-      "model": "Kun $200$ kierroksen käämi venytettiin $20\\,\\text{cm}$:stä $40\\,\\text{cm}$:iin, keskikohdan kenttä pieneni noin puoleen, mallin arvoista $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Samalla kierrostiheys $n = N : l$ puolittui. Kenttää ei siis määrää kierrosten kokonaismäärä vaan kierrostiheys ja virta. Kokeessa 2 kenttä pysyi lähes samana käämin keskiosassa ($2{,}46\\,\\text{mT}$ keskellä, $2{,}41\\,\\text{mT}$ kohdassa $5\\,\\text{cm}$), oli käämin päässä noin puolet ($1{,}25\\,\\text{mT}$) ja heikkeni käämin ulkopuolella nopeasti. Pitkän käämin sisällä kenttä on siis lähes homogeeninen, mutta ei aivan päihin asti. Mallissa ei ole rautasydäntä eikä Maan kenttää.",
+      "model": "Kun $200$ kierroksen käämi venytettiin $20\\,\\text{cm}$:stä $40\\,\\text{cm}$:iin, keskikohdan kenttä pieneni noin puoleen, mallissa arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Samalla kierrostiheys $n = N : l$ puolittui. Kenttää ei siis määrää kierrosten kokonaismäärä vaan kierrostiheys ja virta. Kokeessa 2 kenttä pysyi lähes samana käämin keskiosassa ($2{,}46\\,\\text{mT}$ keskellä, $2{,}41\\,\\text{mT}$ kohdassa $5\\,\\text{cm}$), oli käämin päässä noin puolet ($1{,}25\\,\\text{mT}$) ja heikkeni käämin ulkopuolella nopeasti. Pitkän käämin sisällä kenttä on siis lähes homogeeninen, mutta ei aivan päihin asti. Mallissa ei ole rautasydäntä eikä Maan kenttää.",
       "criteria": [
-        "Vertaan kokeen 1 lukuja ja kerron, että kaksinkertainen pituus noin puolitti kentän.",
-        "Päättelen, että kenttä riippuu kierrostiheydestä $N : l$, ei kierrosten kokonaismäärästä.",
-        "Kerron kokeen 2 lukujen avulla, että kenttä on keskiosassa lähes vakio ja päässä noin puolet.",
-        "Kutsun lukuja mallin arvoiksi ja mainitsen ainakin yhden mallin oletuksen."
+        "Vertasin kokeen 1 lukuja ja kerroin, että kaksinkertainen pituus noin puolitti kentän.",
+        "Päättelin, että kenttä riippuu kierrostiheydestä $N : l$, ei kierrosten kokonaismäärästä.",
+        "Kerroin kokeen 2 lukujen avulla, että kenttä on keskiosassa lähes vakio ja päässä noin puolet.",
+        "Kutsuin lukuja mallin arvoiksi ja mainitsin ainakin yhden mallin oletuksen."
       ]
     },
     {
@@ -262,7 +262,7 @@
       "title": "Mittaus: tyhjiön permeabiliteetti käämistä",
       "source": "example",
       "figure": "fy7-3/coil-fit",
-      "text": "Pitkän käämin keskellä $B = \\mu_0 \\tfrac{N I}{l}$, missä $\\mu_0$ on tyhjiön permeabiliteetti, luonnonvakio. Ryhmä määritti sen mittaamalla. Ryhmä mittasi magneettivuon tiheyden käämin keskeltä magneettikenttäanturilla. Käämissä on $N = 320$ kierrosta, ja sen pituus mitattiin viivaimella: $l = 16{,}0\\,\\text{cm}$, epävarmuus $\\Delta l = 0{,}2\\,\\text{cm}$. Käämin halkaisija on $3{,}0\\,\\text{cm}$. Virtaa muutettiin virtalähteellä, ja jokaisella virralla kirjattiin lukemat.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0{,}00$ | $0{,}04$ |\n| $0{,}50$ | $1{,}27$ |\n| $1{,}00$ | $2{,}51$ |\n| $1{,}50$ | $3{,}69$ |\n| $2{,}00$ | $4{,}99$ |\n| $2{,}50$ | $6{,}20$ |\n\nVernier Graphical Analysis sovitti pisteisiin suoran $B = k I + B_0$ ja ilmoitti kulmakertoimen $k = 2{,}465\\,\\tfrac{\\text{mT}}{\\text{A}}$, sen epävarmuuden $\\Delta k = 0{,}012\\,\\tfrac{\\text{mT}}{\\text{A}}$ ja vakiotermin $B_0 = 0{,}035\\,\\text{mT}$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi.",
+      "text": "Pitkän käämin keskellä $B = \\mu_0 \\tfrac{N I}{l}$, missä $\\mu_0$ on tyhjiön permeabiliteetti, luonnonvakio. Ryhmä määritti sen mittaamalla magneettivuon tiheyden käämin keskeltä magneettikenttäanturilla. Käämissä on $N = 320$ kierrosta, ja sen pituus mitattiin viivaimella: $l = 16{,}0\\,\\text{cm}$, epävarmuus $\\Delta l = 0{,}2\\,\\text{cm}$. Käämin halkaisija on $3{,}0\\,\\text{cm}$. Virtaa muutettiin virtalähteellä, ja jokaisella virralla kirjattiin lukemat.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0{,}00$ | $0{,}04$ |\n| $0{,}50$ | $1{,}27$ |\n| $1{,}00$ | $2{,}51$ |\n| $1{,}50$ | $3{,}69$ |\n| $2{,}00$ | $4{,}99$ |\n| $2{,}50$ | $6{,}20$ |\n\nVernier Graphical Analysis sovitti pisteisiin suoran $B = k I + B_0$ ja ilmoitti kulmakertoimen $k = 2{,}465\\,\\tfrac{\\text{mT}}{\\text{A}}$, sen epävarmuuden $\\Delta k = 0{,}012\\,\\tfrac{\\text{mT}}{\\text{A}}$ ja vakiotermin $B_0 = 0{,}035\\,\\text{mT}$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi.",
       "question": {
         "type": "numeric",
         "prompt": "Määritä mittauksesta tyhjiön permeabiliteetti $\\mu_0$. Anna vastaus muodossa $\\ldots \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ eli kirjoita vastaukseksi kerroin.",
@@ -319,10 +319,10 @@
       "type": "interpret",
       "optional": true,
       "title": "Mittaa Maan kenttä kompassilla ja johtimella",
-      "text": "**Turvallisuus:** Käytä vain pienjännitelähdettä, jossa virtaa voi rajoittaa, enintään $6\\,\\text{V}$ ja $2\\,\\text{A}$. Älä koskaan käytä pistorasiaa. Opettaja asettaa virtarajan ennen kuin johdin kytketään. Kytke virta vain mittauksen ajaksi, koska johdin lämpenee.\n\n**Välineet:** pienjännitelähde, virtamittari (tai lähteen näyttö), eristetty kuparijohdin, kompassi (astejako), viivain, teippiä ja puinen pöytä.\n\n**Tehtävä:** Kuinka suuri on Maan magneettikentän vaakakomponentti $B_\\text{h}$? Valitse, muutatko virtaa $I$ vai johtimen ja kompassin etäisyyttä $r$, ja pidä toinen vakiona.\n\n1. Siirrä puhelin, avaimet ja muut rautaesineet pois.\n2. Teippaa johtimesta vähintään $40\\,\\text{cm}$:n suora pätkä neulan suuntaiseksi (pohjois–etelä). Vie paluujohto vähintään $50\\,\\text{cm}$:n päähän.\n3. Aseta kompassi suoran johtimen alle. Mittaa johtimen keskikohdan etäisyys neulaan, $r$.\n4. Kytke johtimen päät virtalähteeseen (virtamittari sarjaan, jos lähteessä ei ole näyttöä). Johdin on lähes oikosulku, joten lähde toimii virranrajoittimena: se pitää virran opettajan asettaman rajan alla.\n5. Kun virta on pois päältä, käännä kompassi niin, että neula näyttää nollaa.\n6. Kytke virta ja kirjaa neulan kääntymiskulma $\\theta$. Sammuta virta.\n7. Toista vähintään neljällä virran tai etäisyyden arvolla (etäisyys esimerkiksi $2$–$5\\,\\text{cm}$).\n8. Laske jokaisesta mittauksesta $B_\\text{h}$.\n\n**Kirjaa:** $I$ (A), $r$ (m), $\\theta$ (°).",
+      "text": "**Turvallisuus:** Käytä vain pienjännitelähdettä, jossa virtaa voi rajoittaa, enintään $6\\,\\text{V}$ ja $2\\,\\text{A}$. Älä koskaan käytä pistorasiaa. Opettaja asettaa virtarajan ennen kuin johdin kytketään. Kytke virta vain mittauksen ajaksi, koska johdin lämpenee.\n\n**Välineet:** pienjännitelähde, virtamittari (tai lähteen näyttö), eristetty kuparijohdin, kompassi (astejako), viivain, teippiä ja puinen pöytä.\n\n**Tehtävä:** Kuinka suuri on Maan magneettikentän vaakakomponentti $B_\\text{h}$? Valitse, muutatko virtaa $I$ vai johtimen ja kompassin etäisyyttä $r$, ja pidä toinen vakiona.\n\n1. Siirrä puhelin, avaimet ja muut rautaesineet pois.\n2. Kiinnitä johtimesta vähintään $40\\,\\text{cm}$:n suora pätkä teipillä vaakasuoraan muutaman senttimetrin korkeudelle pöydästä, esimerkiksi kahden kirjapinon väliin, neulan suuntaiseksi (pohjois–etelä). Vie paluujohto vähintään $50\\,\\text{cm}$:n päähän.\n3. Aseta kompassi suoran johtimen alle. Mittaa johtimen keskikohdan etäisyys neulaan, $r$.\n4. Kytke johtimen päät virtalähteeseen (virtamittari sarjaan, jos lähteessä ei ole näyttöä). Johdin on lähes oikosulku, joten lähde toimii virranrajoittimena: se pitää virran opettajan asettaman rajan alla.\n5. Kun virta on pois päältä, käännä kompassi niin, että neula näyttää nollaa.\n6. Kytke virta ja kirjaa neulan kääntymiskulma $\\theta$. Sammuta virta.\n7. Toista vähintään neljällä virran tai etäisyyden arvolla (etäisyys esimerkiksi $2$–$5\\,\\text{cm}$). Muuta etäisyyttä nostamalla kompassia esimerkiksi ohuen kirjan päälle.\n8. Laske jokaisesta mittauksesta $B_\\text{h}$.\n\n**Kirjaa:** $I$ (A), $r$ (m), $\\theta$ (°).",
       "question": {
         "type": "explain",
-        "prompt": "Kirjoita johtopäätöksesi.",
+        "prompt": "Kuinka suuri Maan magneettikentän vaakakomponentti on mittaustesi mukaan? Perustele tulos mittauksillasi ja vertaa sitä kurssin arvoon $14\\,\\mu\\text{T}$.",
         "model": "Johtimen kenttä $B = \\dfrac{\\mu_0 I}{2\\pi r}$ on neulan kohdalla kohtisuorassa Maan kentän vaakakomponenttia vastaan, joten $\\tan\\theta = \\dfrac{B}{B_\\text{h}}$ ja $B_\\text{h} = \\dfrac{\\mu_0 I}{2\\pi r \\tan\\theta}$.\n\nEsimerkkiaineisto, $r = 2{,}0\\,\\text{cm}$:\n\n| $I$ (A) | $0{,}50$ | $1{,}00$ | $1{,}50$ | $2{,}00$ |\n|---|---|---|---|---|\n| $\\theta$ (°) | $20$ | $34$ | $46$ | $54$ |\n| $B_\\text{h}$ ($\\mu\\text{T}$) | $14$ | $15$ | $14$ | $15$ |\n\nKun $\\tan\\theta$ piirretään virran funktiona, origon kautta kulkevan suoran kulmakerroin on $k = 0{,}688\\,\\text{1/A}$. Siitä $B_\\text{h} = \\dfrac{\\mu_0}{2\\pi r k} \\approx 15\\,\\mu\\text{T}$. Tulos on lähellä kurssin arvoa $14\\,\\mu\\text{T}$.\n\n**Jos tulos on väärä**\n\n- Etäisyys mitattiin johtimen pinnasta tai pöydästä eikä johtimen keskikohdasta neulaan. Pienellä etäisyydellä millimetrin virhe on $5\\,\\%$.\n- Lähellä on rautaa tai magneetteja (pöydän jalat, puhelin, kaiutin).\n- Johdin ei ole pohjois–etelä-suuntainen.\n- Paluujohto on liian lähellä: kun $r = 2{,}0\\,\\text{cm}$, $50\\,\\text{cm}$:n päässä oleva paluujohto muuttaa kenttää enintään noin $4\\,\\%$. Suuremmalla etäisyydellä $r$ vaikutus on suurempi.\n- Kulma on hyvin pieni tai hyvin suuri, jolloin yhden asteen lukuvirhe näkyy tuloksessa paljon. Parhaat kulmat ovat noin $30^\\circ$–$60^\\circ$.",
         "criteria": [
           "Laskin Maan kentän vaakakomponentin $B_\\text{h}$ jokaisesta mittauksesta.",
@@ -346,7 +346,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavaan $B = \\mu_0 \\tfrac{N I}{l}$. Palaa sitten alun kysymykseen: mistä kompassia kääntävä kenttä tulee, ja mitkä kolme keinoa tekevät nosturin magneetista niin voimakkaan, että se nostaa autonromun?",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja kaavaan $B = \\mu_0 \\tfrac{N I}{l}$. Palaa sitten alun kysymykseen: mistä kompassia kääntävä kenttä tulee, ja mitkä kolme keinoa tekevät nosturin magneetista niin voimakkaan, että se nostaa autonromun?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -366,7 +366,7 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija laskee magneettivuon tiheyden käämissä, jossa on $500$ kierrosta, pituus $25\\,\\text{cm}$ ja virta $2{,}0\\,\\text{A}$. Hän kirjoittaa $$\\begin{aligned} B &= \\mu_0 \\tfrac{N I}{l} \\\\ &= 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot \\tfrac{500 \\cdot 2{,}0\\,\\text{A}}{25} \\\\ &= 5{,}0 \\cdot 10^{-5}\\,\\text{T} \\end{aligned}$$ ja päättelee, että käämin kenttä on Maan kentän suuruinen. Mikä laskussa on vialla?",
+      "prompt": "Opiskelija laskee magneettivuon tiheyden käämissä, jossa on $500$ kierrosta, käämin pituus on $25\\,\\text{cm}$ ja virta $2{,}0\\,\\text{A}$. Hän kirjoittaa $$\\begin{aligned} B &= \\mu_0 \\tfrac{N I}{l} \\\\ &= 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot \\tfrac{500 \\cdot 2{,}0\\,\\text{A}}{25} \\\\ &= 5{,}0 \\cdot 10^{-5}\\,\\text{T} \\end{aligned}$$ ja päättelee, että käämin kenttä on Maan kentän suuruinen. Mikä laskussa on vialla?",
       "choices": [
         {
           "text": "Pituus on sijoitettu senttimetreinä; metreinä $l = 0{,}25\\,\\text{m}$, jolloin $B \\approx 5{,}0\\,\\text{mT}$.",
@@ -383,7 +383,7 @@
         },
         {
           "text": "Laskussa ei ole virhettä; käämin kenttä on tavallisesti yhtä heikko kuin Maan kenttä.",
-          "feedback": "Koulun käämien kentät ovat tyypillisesti millitesloja, kymmeniä kertoja tai noin sata kertaa Maan kenttää voimakkaampia. Tarkista yksiköt: $\\mu_0$:n yksikkö vaatii pituuden metreinä."
+          "feedback": "Koulun käämien kentät ovat tyypillisesti millitesloja eli kymmeniä kertoja tai noin sata kertaa niin voimakkaita kuin Maan kenttä. Tarkista yksiköt: $\\mu_0$:n yksikkö vaatii pituuden metreinä."
         }
       ]
     },
@@ -486,10 +486,10 @@
       "prompt": "Selitä, miksi romuttamon nosturin magneetissa on käämi ja rautasydän, ja miksi nosturi päästää romun irti, kun virta katkaistaan. Käytä käsitteitä virta, magneettikenttä, alkeisalue ja kierrostiheys.",
       "model": "Käämissä kulkeva virta synnyttää magneettikentän, joka on käämin sisällä sitä voimakkaampi, mitä suurempi virta ja kierrostiheys $N : l$ ovat. Rautasydämessä käämin kenttä kääntää raudan alkeisalueet samansuuntaisiksi, joten rauta magnetoituu ja sen oma kenttä lisätään käämin kenttään: kokonaiskenttä on moninkertainen. Voimakas kenttä magnetoi myös romun teräksen, ja magneetti vetää sitä puoleensa. Kun virta katkaistaan, käämin kenttä häviää, ja pehmeän raudan alkeisalueet palaavat lähes epäjärjestykseen, joten magneetti menettää vetovoimansa ja romu putoaa. Kestomagneetin alkeisalueet pysyvät järjestyksessä, eikä sitä voi kytkeä pois.",
       "criteria": [
-        "Kerron, että käämin virta synnyttää magneettikentän, joka kasvaa virran ja kierrostiheyden mukana.",
-        "Selitän rautasydämen vaikutuksen alkeisalueilla: ne kääntyvät samansuuntaisiksi ja voimistavat kenttää.",
-        "Selitän, miksi kenttä ja vetovoima häviävät, kun virta katkaistaan.",
-        "Vertaan sähkömagneettia kestomagneettiin."
+        "Kerroin, että käämin virta synnyttää magneettikentän, joka kasvaa virran ja kierrostiheyden mukana.",
+        "Selitin rautasydämen vaikutuksen alkeisalueiden avulla: ne kääntyvät samansuuntaisiksi ja voimistavat kenttää.",
+        "Selitin, miksi kenttä ja vetovoima häviävät, kun virta katkaistaan.",
+        "Vertasin sähkömagneettia kestomagneettiin."
       ]
     },
     {

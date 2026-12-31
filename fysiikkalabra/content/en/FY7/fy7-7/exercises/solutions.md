@@ -53,7 +53,7 @@
 **Principle:** An alternating voltage is given as an rms value: the rms value is the direct voltage that would produce the same average power in a resistor. The peak value of a sinusoidal voltage is $\sqrt{2}$ times the rms value, so it is larger than the rms value.
 
 The average value of the voltage over a period is zero, so it is not a suitable measure of the size of the voltage.
-**Model answer:** The number $230\,\text{V}$ is the rms value: it produces the same power as a direct voltage, and the peak value is larger, about $230\,\text{V} \cdot \sqrt{2} \approx 325\,\text{V}$. The claim that the number is the peak value is wrong, because meters show the rms value.
+**Model answer:** The number $230\,\text{V}$ is the rms value: the voltage produces the same average power in a resistor as a direct voltage of $230\,\text{V}$, and the peak value is larger, about $230\,\text{V} \cdot \sqrt{2} \approx 325\,\text{V}$. The claim that the number is the peak value is wrong, because meters show the rms value.
 
 The claim about the average value is wrong, because the average is zero. The claim that the peak value is smaller than the rms value is wrong, because the peak value is larger than the rms value.
 

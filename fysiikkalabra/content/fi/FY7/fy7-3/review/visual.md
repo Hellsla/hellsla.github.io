@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: aab42fceb4aabe6c
+CONTENT-HASH: 6f104bbc8837e832
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: docs/audits/2026-12-30-117-5-kokeet-fy7-fy8/fy7-3-puhelin-390-mallivastaus.png (opened optional activity, model answer and self-assessment at 390 px); changed wording, numbers and criteria render correctly, natural language, nothing clipped.
+Delta review of the B 1220 corrections and the B 1224 sentence (plain text at the end of koe-maa step 7), judged from the text diff; no new capture was needed. The earlier koe-maa rendering at 390 px predates this sentence.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

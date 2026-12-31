@@ -6,7 +6,7 @@
 **Conversions:** Not needed: the ratio of the numbers of turns has no unit, and the voltage comes out in volts.
 **Substitution:** $U_2 = \dfrac{230\,\text{V} \cdot 60}{1200} = 11.5\,\text{V}$
 **Answer:** $11.5\,\text{V}$, three significant figures like the voltage $230\,\text{V}$; the numbers of turns are exact numbers.
-**Reasonableness:** The secondary coil has $20$ times fewer turns, so the voltage must be $20$ times smaller: $230\,\text{V} : 20 = 11.5\,\text{V}$. A small voltage like this suits a doorbell and is safe to touch.
+**Reasonableness:** The secondary coil has $20$ times fewer turns, so the voltage must be $20$ times smaller: $230\,\text{V} : 20 = 11.5\,\text{V}$. A voltage as low as this suits a doorbell, and it is not dangerous to people.
 
 ## fy7-8-L1-02
 **Given:** primary voltage $U_1 = 230\,\text{V}$, secondary voltage $U_2 = 8.00\,\text{V}$, number of turns of the secondary coil $N_2 = 40$, ideal transformer

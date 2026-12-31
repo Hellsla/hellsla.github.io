@@ -6,7 +6,7 @@
 **Muunnokset:** Lähtöarvot ovat SI-yksiköissä. Vastaus muunnetaan milliwebereiksi: $1\,\text{Wb} = 1000\,\text{mWb}$.
 **Sijoitus:** $\Phi = 0{,}35\,\text{T} \cdot (0{,}12\,\text{m})^2 = 0{,}35\,\text{T} \cdot 0{,}0144\,\text{m}^2 = 0{,}00504\,\text{Wb} = 5{,}04\,\text{mWb}$
 **Vastaus:** $5{,}0\,\text{mWb}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Silmukan pinta-ala on vähän alle $0{,}015\,\text{m}^2$ eli noin A6-arkin (postikortin) kokoinen, ja kenttä on kymmenesosien teslojen luokkaa, joten vuo on tuhannesosien webereiden luokkaa. Kaksinkertainen sivu antaisi nelinkertaisen vuon.
+**Järkevyys:** Silmukan pinta-ala on vähän alle $0{,}015\,\text{m}^2$ eli silmukka on noin A6-arkin (postikortin) kokoinen, ja kenttä on teslan kymmenesosien luokkaa, joten vuo on weberin tuhannesosien luokkaa. Kaksinkertainen sivu antaisi nelinkertaisen vuon.
 
 ## fy7-5-L1-02
 **Annettu:** kierrosten lukumäärä $N = 400$, yhden kierroksen vuon muutos $\Delta\Phi = 1{,}5\,\text{mWb}$, aika $\Delta t = 0{,}20\,\text{s}$
@@ -31,7 +31,7 @@
 ## fy7-5-L1-04
 **Annettu:** kierrosten lukumäärä $N = 150$, keskimääräinen induktiojännite $|e| = 0{,}45\,\text{V}$, aika $\Delta t = 0{,}12\,\text{s}$
 **Kysytty:** yhden kierroksen läpi kulkevan magneettivuon muutos $\Delta\Phi$ milliwebereinä
-**Periaate:** Jännite syntyy, koska vuo pienenee, kun magneetti vedetään pois. Induktiolain mukaan keskimääräinen jännite on vuon muutos jaettuna ajalla kerrottuna kierrosten lukumäärällä, joten kun jännite, aika ja kierrokset tunnetaan, vuon muutos voidaan ratkaista.
+**Periaate:** Jännite syntyy, koska vuo pienenee, kun magneetti vedetään pois. Induktiolain mukaan keskimääräinen jännite on vuon muutoksen ja ajan osamäärä kerrottuna kierrosten lukumäärällä, joten kun jännite, aika ja kierrosten lukumäärä tunnetaan, vuon muutos voidaan ratkaista.
 **Kaava:** $$\begin{aligned} |e| &= N\dfrac{\Delta\Phi}{\Delta t} \\ \Delta\Phi &= \dfrac{|e|\,\Delta t}{N} \end{aligned}$$
 **Muunnokset:** Lähtöarvot ovat SI-yksiköissä, ja $\text{V}\cdot\text{s} = \text{Wb}$. Vastaus muunnetaan milliwebereiksi: $1\,\text{Wb} = 1000\,\text{mWb}$.
 **Sijoitus:** $\Delta\Phi = \dfrac{0{,}45\,\text{V} \cdot 0{,}12\,\text{s}}{150} = \dfrac{0{,}054\,\text{V}\cdot\text{s}}{150} = 3{,}6 \cdot 10^{-4}\,\text{Wb} = 0{,}36\,\text{mWb}$
@@ -56,7 +56,7 @@
 **Muunnokset:** $A_1 = 200\,\text{cm}^2 = 200 \cdot (0{,}01\,\text{m})^2 = 0{,}0200\,\text{m}^2$ ja $A_2 = 50\,\text{cm}^2 = 50 \cdot (0{,}01\,\text{m})^2 = 0{,}0050\,\text{m}^2$
 **Sijoitus:** $A_1 - A_2 = 0{,}0200\,\text{m}^2 - 0{,}0050\,\text{m}^2 = 0{,}0150\,\text{m}^2$ ja $|e| = \dfrac{0{,}80\,\text{T} \cdot 0{,}0150\,\text{m}^2}{0{,}25\,\text{s}} = \dfrac{0{,}012\,\text{Wb}}{0{,}25\,\text{s}} = 0{,}048\,\text{V} = 48\,\text{mV}$
 **Vastaus:** $48\,\text{mV}$, kaksi merkitsevää numeroa kuten kentässä $0{,}80\,\text{T}$ ja ajassa $0{,}25\,\text{s}$.
-**Järkevyys:** Yksi kierros antaa vain kymmenien millivolttien jännitteen, vaikka kenttä on voimakas; tämä sopii siihen, että käytännön laitteissa tarvitaan paljon kierroksia. Jos silmukka puristettaisiin kaksi kertaa nopeammin, jännite olisi kaksinkertainen.
+**Järkevyys:** Yksi kierros antaa vain kymmenien millivolttien jännitteen, vaikka kenttä on voimakas; tämä sopii siihen, että käytännön laitteissa tarvitaan paljon kierroksia. Jos silmukka puristettaisiin kaksi kertaa niin nopeasti, jännite olisi kaksinkertainen.
 
 ## fy7-5-L2-02
 **Annettu:** kierrosten lukumäärä $N = 50$; kuvaajassa yhden kierroksen läpi kulkeva magneettivuo $\Phi$ ajan $t$ funktiona
@@ -69,17 +69,17 @@ Aikavälillä $0{,}50$–$0{,}60\,\text{s}$ vuo pienenee arvosta $4{,}0\,\text{m
 **Muunnokset:** $\Delta\Phi = 4{,}0\,\text{mWb} = 4{,}0 \cdot 10^{-3}\,\text{Wb}$
 **Sijoitus:** $|e| = 50 \cdot \dfrac{4{,}0 \cdot 10^{-3}\,\text{Wb}}{0{,}10\,\text{s}} = 50 \cdot 0{,}040\,\text{V} = 2{,}0\,\text{V}$
 **Vastaus:** $2{,}0\,\text{V}$, kaksi merkitsevää numeroa kuten kuvaajasta luettu vuo $4{,}0\,\text{mWb}$.
-**Järkevyys:** Nousuvaiheessa jännite on $$\begin{aligned} &50 \cdot 4{,}0 \cdot 10^{-3}\,\text{Wb} : 0{,}20\,\text{s} \\ &= 1{,}0\,\text{V} \end{aligned}$$, eli puolet suurimmasta, koska sama vuon muutos kestää kaksi kertaa kauemmin. Laskuvaiheessa jännitteen merkki on vastakkainen kuin nousuvaiheessa, koska vuo pienenee.
+**Järkevyys:** Nousuvaiheessa jännite on $$\begin{aligned} &50 \cdot 4{,}0 \cdot 10^{-3}\,\text{Wb} : 0{,}20\,\text{s} \\ &= 1{,}0\,\text{V} \end{aligned}$$, eli puolet suurimmasta, koska sama vuon muutos kestää kaksi kertaa niin kauan. Laskuvaiheessa jännitteen merkki on vastakkainen kuin nousuvaiheessa, koska vuo pienenee.
 
 ## fy7-5-L2-03
 **Annettu:** kiskojen väli eli tangon kentässä oleva pituus $l = 0{,}40\,\text{m}$, vauhti $v = 3{,}0\,\text{m/s}$, magneettivuon tiheys $B = 0{,}50\,\text{T}$, vastus $R = 2{,}0\,\Omega$; kiskojen ja tangon resistanssi hyvin pieni
 **Kysytty:** vastuksen läpi kulkeva virta $I$ ampeereina
-**Periaate:** Liikkuvan tangon päiden välille syntyy induktiojännite $e = vBl$, koska tangon elektroneihin kohdistuu magneettinen voima. Tanko, kiskot ja vastus muodostavat suljetun virtapiirin, jossa tanko toimii jännitelähteenä. Muun piirin resistanssi on pieni, joten koko jännite on vastuksen yli, ja virta saadaan Ohmin laista.
+**Periaate:** Liikkuvan tangon päiden välille syntyy induktiojännite $e = vBl$, koska tangon elektroneihin kohdistuu magneettinen voima. Tanko, kiskot ja vastus muodostavat suljetun virtapiirin, jossa tanko toimii jännitelähteenä. Muun piirin resistanssi on pieni, joten koko jännite on vastuksen päiden välillä, ja virta saadaan Ohmin laista.
 **Kaava:** $$\begin{aligned} e &= vBl \\ e &= RI \\ I &= \dfrac{e}{R} \\ I &= \dfrac{vBl}{R} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $e = 3{,}0\,\text{m/s} \cdot 0{,}50\,\text{T} \cdot 0{,}40\,\text{m} = 0{,}60\,\text{V}$ ja $I = \dfrac{0{,}60\,\text{V}}{2{,}0\,\Omega} = 0{,}30\,\text{A}$
 **Vastaus:** $0{,}30\,\text{A}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Vuo kasvaa nopeudella $0{,}50\,\text{T} \cdot 0{,}40\,\text{m} \cdot 3{,}0\,\tfrac{\text{m}}{\text{s}} = 0{,}60\,\tfrac{\text{Wb}}{\text{s}}$, mikä antaa saman jännitteen. Kun tankoon kulkee virta, kenttä kohdistaa siihen voiman $IlB = 0{,}060\,\text{N}$; sen suunta selviää luvussa *Lenzin laki ja pyörrevirrat*.
+**Järkevyys:** Vuo kasvaa nopeudella $0{,}50\,\text{T} \cdot 0{,}40\,\text{m} \cdot 3{,}0\,\tfrac{\text{m}}{\text{s}} = 0{,}60\,\tfrac{\text{Wb}}{\text{s}}$, mikä antaa saman jännitteen. Kun tangossa kulkee virta, kenttä kohdistaa siihen voiman $IlB = 0{,}060\,\text{N}$; sen suunta selviää luvussa *Lenzin laki ja pyörrevirrat*.
 
 ## fy7-5-L2-04
 **Annettu:** käämin sivu $l = 5{,}0\,\text{cm}$, kierrosten lukumäärä $N = 20$, vauhti $v = 0{,}25\,\text{m/s}$, magneettivuon tiheys $B = 0{,}30\,\text{T}$ kohtisuorassa käämin tasoa vastaan
@@ -138,7 +138,7 @@ $$
 **Periaate:** Induktiolain mukaan käämiin syntyvä jännite on $e = -N\dfrac{\Delta\Phi}{\Delta t}$, eli se riippuu vuon muutosnopeudesta eikä vuon suuruudesta. Magneetin ollessa levossa käämin suhteen vuo pysyy vakiona, joten $\Delta\Phi = 0$.
 **Mallivastaus:** Käämin läpi kulkeva vuo on suuri, mutta se ei muutu, koska magneetti ja käämi ovat levossa toistensa suhteen. Jännite syntyy vain vuon muuttuessa, joten volttimittari näyttää nollaa.
 
-Kun magneettia liikutetaan, vuo muuttuu ja mittari näyttää jännitettä, sitä suuremman mitä nopeammin vuo muuttuu. Kenttä ei estä jännitteen syntymistä, ja virta ei ole jännitteen syntymisen edellytys: virta on jännitteen seuraus suljetussa piirissä.
+Kun magneettia liikutetaan, vuo muuttuu ja mittari näyttää jännitettä, sitä suuremman, mitä nopeammin vuo muuttuu. Kenttä ei estä jännitteen syntymistä, ja virta ei ole jännitteen syntymisen edellytys: virta on jännitteen seuraus suljetussa piirissä.
 
 ## fy7-5-L1-07
 **Annettu:** ensimmäisen käämin kierrosluku $N_1 = 120$ ja jännite $e_1 = 0{,}90\,\text{V}$; toisen käämin kierrosluku $N_2 = 300$; käämit muuten samanlaiset ja magneetti liikkuu samoin
@@ -148,7 +148,7 @@ Kun magneettia liikutetaan, vuo muuttuu ja mittari näyttää jännitettä, sit�
 **Muunnokset:** Ei tarvita: kierrosluvut ovat lukuja, ja jännite on voltteina.
 **Sijoitus:** $e_2 = \dfrac{300}{120} \cdot 0{,}90\,\text{V} = 2{,}5 \cdot 0{,}90\,\text{V} = 2{,}25\,\text{V} \approx 2{,}3\,\text{V}$
 **Vastaus:** $2{,}3\,\text{V}$, kaksi merkitsevää numeroa kuten jännitteessä $0{,}90\,\text{V}$.
-**Järkevyys:** Kierroksia on yli kaksi kertaa enemmän, joten jännite on yli kaksinkertainen: $2 \cdot 0{,}90\,\text{V} = 1{,}8\,\text{V}$ on pienempi ja $3 \cdot 0{,}90\,\text{V} = 2{,}7\,\text{V}$ suurempi kuin vastaus. Yhden kierroksen jännite on molemmissa $0{,}90\,\text{V} : 120 = 7{,}5\,\text{mV}$.
+**Järkevyys:** Kierroksia on yli kaksinkertainen määrä, joten jännite on yli kaksinkertainen: $2 \cdot 0{,}90\,\text{V} = 1{,}8\,\text{V}$ on pienempi ja $3 \cdot 0{,}90\,\text{V} = 2{,}7\,\text{V}$ suurempi kuin vastaus. Yhden kierroksen jännite on molemmissa $0{,}90\,\text{V} : 120 = 7{,}5\,\text{mV}$.
 
 ## fy7-5-L1-08
 **Annettu:** tangon pituus $l = 0{,}50\,\text{m}$, vauhti $v = 0{,}60\,\text{m/s}$, induktiojännite $e = 18\,\text{mV}$; tanko, nopeus ja kenttä keskenään kohtisuorassa
@@ -158,7 +158,7 @@ Kun magneettia liikutetaan, vuo muuttuu ja mittari näyttää jännitettä, sit�
 **Muunnokset:** $e = 18\,\text{mV} = 18 \cdot 0{,}001\,\text{V} = 0{,}018\,\text{V}$
 **Sijoitus:** $B = \dfrac{0{,}018\,\text{V}}{0{,}60\,\text{m/s} \cdot 0{,}50\,\text{m}} = \dfrac{0{,}018\,\text{V}}{0{,}30\,\text{m}^2/\text{s}} = 0{,}060\,\text{T}$
 **Vastaus:** $0{,}060\,\text{T}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Tarkistus: $0{,}60\,\text{m/s} \cdot 0{,}060\,\text{T} \cdot 0{,}50\,\text{m} = 0{,}018\,\text{V}$. Kenttä on yli tuhat kertaa Maan magneettikenttää voimakkaampi mutta selvästi heikompi kuin voimakkaan sähkömagneetin kenttä, mikä sopii kestomagneetin läheisyyteen.
+**Järkevyys:** Tarkistus: $0{,}60\,\text{m/s} \cdot 0{,}060\,\text{T} \cdot 0{,}50\,\text{m} = 0{,}018\,\text{V}$. Kenttä on yli tuhatkertainen Maan magneettikenttään verrattuna mutta selvästi heikompi kuin voimakkaan sähkömagneetin kenttä, mikä sopii kestomagneetin läheisyyteen.
 
 ## fy7-5-L2-05
 **Annettu:** kierrosten lukumäärä $N = 120$; taulukosta yhden kierroksen vuo $\Phi$ ajan $t$ funktiona, väli $0{,}10\,\text{s}$ (esimerkkiaineisto)
@@ -189,7 +189,7 @@ Välillä $0{,}30$–$0{,}40\,\text{s}$ vuo ei juuri muutu ($0{,}01\,\text{mWb}$
 **Periaate:** Kaava $e = vBl$ johdetaan tilanteesta, jossa nopeus, tanko ja kenttä ovat keskenään kohtisuorassa: magneettinen voima siirtää tangon mukana liikkuvia elektroneja tangon suuntaan, ja päiden välille syntyy jännite. Opiskelijan tehtävässä tanko liikkuu kentän suuntaisesti, joten tämä ehto ei täyty.
 **Mallivastaus:** Kun tanko liikkuu kentän suuntaan, elektronien nopeus on samansuuntainen kuin kenttä, jolloin magneettinen voima on nolla. Elektronit eivät siirry tangon päähän, päihin ei kerry varausta, ja tangon päiden välille ei synny jännitettä.
 
-Opiskelijan tulos $0{,}30\,\text{V}$ on väärä; oikea jännite on nolla. Samaan tulokseen päätyy vuon avulla: tanko ei pyyhkäise kenttäviivojen läpi uutta pinta-alaa, joten vuo ei muutu. Kaavaa $e = vBl$ saa käyttää vain, kun kolme suuntaa ovat kohtisuorassa toisiaan vastaan.
+Opiskelijan tulos $0{,}30\,\text{V}$ on väärä; oikea jännite on nolla. Samaan tulokseen päätyy vuon avulla: tangon pyyhkäisemän pinnan läpi ei kulje kenttäviivoja, joten vuo ei muutu. Kaavaa $e = vBl$ saa käyttää vain, kun kolme suuntaa ovat kohtisuorassa toisiaan vastaan.
 
 ## fy7-5-L3-04
 **Annettu:** tangon pituus $l = 0{,}40\,\text{m}$, magneettivuon tiheys $B = 0{,}25\,\text{T}$, lähtö levosta, tasainen kiihtyvyys; taulukosta $e(t)$ kuuden mittauspisteen avulla (esimerkkiaineisto), muun muassa $e = 198\,\text{mV}$ hetkellä $t = 1{,}2\,\text{s}$
@@ -203,7 +203,7 @@ Opiskelijan tulos $0{,}30\,\text{V}$ on väärä; oikea jännite on nolla. Samaa
 **Järkevyys:** Hetkellä $1{,}2\,\text{s}$ vaunun vauhti on $v = 1{,}64\,\text{m/s}^2 \cdot 1{,}2\,\text{s} = 1{,}97\,\text{m/s}$. Silloin $e = 1{,}97\,\text{m/s} \cdot 0{,}25\,\text{T} \cdot 0{,}40\,\text{m} = 0{,}197\,\text{V}$, mikä vastaa mitattua $198\,\text{mV}$.
 
 ## fy7-5-L3-05
-**Annettu:** kierrosten lukumäärä $N = 250$; taulukosta $e(t)$ ajanhetkillä $0$–$48\,\text{ms}$ välein $4\,\text{ms}$ (esimerkkiaineisto); ennen pudotusta ja sen jälkeen vuo on nolla; jännite on nolla noin hetkellä $24\,\text{ms}$, kun magneetti on käämin keskellä
+**Annettu:** kierrosten lukumäärä $N = 250$; taulukosta $e(t)$ ajanhetkillä $0$–$48\,\text{ms}$, mittausväli $4\,\text{ms}$ (esimerkkiaineisto); ennen pudotusta ja sen jälkeen vuo on nolla; jännite on nolla noin hetkellä $24\,\text{ms}$, kun magneetti on käämin keskellä
 **Kysytty:** a) yhden kierroksen läpi kulkeva suurin magneettivuo $\Phi$ milliwebereinä; b) sama toisesta pulssista ja pulssien erojen selitys
 **Periaate:** Induktiolaista seuraa, että lyhyen aikavälin tulo $e\,\Delta t$ on $-N\Delta\Phi$. Kun nämä tulot lasketaan yhteen koko pulssin yli, summa on jännitekuvaajan $(t, e)$ ja aika-akselin väliin jäävä pinta-ala, ja se on $N$ kertaa vuon kokonaismuutos. Ensimmäisen pulssin aikana vuo kasvaa nollasta suurimpaan arvoon, ja pulssin lopussa jännite on nolla, koska vuo ei enää muutu.
 **Kuvaajan lukeminen:** Pinta-ala arvioidaan puolisuunnikassäännöllä: kunkin $4\,\text{ms}$:n välin pinta-ala on välin päiden jännitteiden keskiarvo kertaa $0{,}004\,\text{s}$. Ensimmäisen pulssin jännitteet ovat $-0{,}02$; $0{,}09$; $0{,}63$; $1{,}77$; $1{,}77$; $0{,}60$ ja $0{,}03\,\text{V}$. Summa on pinta-alan itseisarvo $$\begin{aligned} |A_\text{a}| &= 0{,}004\,\text{s} \cdot (\tfrac{1}{2}(-0{,}02) \\ &+ 0{,}09 + 0{,}63 + 1{,}77 + 1{,}77 \\ &+ 0{,}60 + \tfrac{1}{2} \cdot 0{,}03)\,\text{V} \\ &= 0{,}004\,\text{s} \cdot 4{,}865\,\text{V} \\ &= 0{,}01946\,\text{V}\cdot\text{s} \end{aligned}$$.

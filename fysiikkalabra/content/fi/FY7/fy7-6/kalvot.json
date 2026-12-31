@@ -39,7 +39,7 @@
        {"p": "Magneetin puoleinen sivu on **S-napa**.", "f": "i"},
        {"p": "Rengas **vetää** magneettia takaisin.", "f": "F"}
      ],
-     "notes": "Lenzin laki vastustaa kentän muutosta, ei kenttää: tässä $\\overline{B}_\\text{ind}$ on samaan suuntaan kuin magneetin kenttä."},
+     "notes": "Induktiovirta vastustaa vuon muutosta, ei kenttää: tässä $\\overline{B}_\\text{ind}$ on samaan suuntaan kuin magneetin kenttä."},
 
     {"type": "pohdi", "id": "energia-pohdi", "title": "Miksi virta ei voisi auttaa muutosta?",
      "left": [
@@ -109,7 +109,7 @@
 
     {"type": "esimerkki", "id": "esim2", "title": "Magneetti työnnetään käämiin", "box": "Esimerkki 2", "pen": false, "cols": "c64",
      "left": [
-       {"p": "Vastuksella suljetussa käämissä on $400$ kierrosta. Magneetin N-napa työnnetään käämiin, ja yhden kierroksen läpi kulkeva vuo kasvaa tasaisesti $0{,}60\\,\\text{mWb}$ ajassa $0{,}030\\,\\text{s}$.", "f": false},
+       {"p": "Käämissä on $400$ kierrosta, ja sen päät on yhdistetty vastuksella. Magneetin N-napa työnnetään käämiin, ja yhden kierroksen läpi kulkeva vuo kasvaa tasaisesti $0{,}60\\,\\text{mWb}$ ajassa $0{,}030\\,\\text{s}$.", "f": false},
        {"p": "**a)** Kuinka suuri induktiojännite syntyy?", "f": false},
        {"p": "**b)** Kumpi napa syntyy käämin magneetin puoleiseen päähän? Hylkiikö vai vetääkö käämi magneettia?", "f": false}
      ],
@@ -131,7 +131,7 @@
     {"type": "tilanne", "id": "sovellukset", "title": "Pyörrevirrat hyötykäytössä",
      "left": [
        {"img": "pics/fy7/eddy-current-brake.webp", "alt": "Junan pyörrevirtajarru: akselilla metallilevy ja sen vieressä jarruyksikkö.", "f": false},
-       {"p": "**Pyörrevirtajarru:** ei kuluvia jarrupaloja. Hitaassa vauhdissa jarrutus heikkenee.", "f": false}
+       {"p": "**Pyörrevirtajarru:** ei kuluvia jarrupaloja. Pienellä vauhdilla jarrutus heikkenee.", "f": false}
      ],
      "right": [
        {"img": "pics/fy7/induction-hob.webp", "alt": "Induktioliesi ja teräskattila.", "f": false},
