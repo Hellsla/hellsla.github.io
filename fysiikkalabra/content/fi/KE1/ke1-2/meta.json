@@ -10,7 +10,11 @@
   "prerequisites": [
     "ke1-1"
   ],
-  "glossary": [],
+  "glossary": [
+    "elinkaari",
+    "kiertotalous",
+    "kemianteollisuus"
+  ],
   "sim": false,
   "solutions": "all",
   "image": false
