@@ -148,7 +148,7 @@
       "choices": [
         {
           "text": "Opintopolun tämän vuoden valintaperuste.",
-          "feedback": "Oikein: se on virallinen ja koulutuskohtainen, ja päivämäärä näkyy.",
+          "feedback": "Oikein: se on virallinen, se koskee juuri tätä koulutusta, ja päivämäärä näkyy.",
           "correct": true
         },
         {
@@ -463,7 +463,7 @@
       "id": "ke1-2-L3-04",
       "level": 3,
       "text": "Taulukko näyttää, kuinka suuri osa Suomen tavaraviennistä oli kemianteollisuuden tuotteita. Mitä taulukon perusteella voi päätellä? Mitä siitä ei voi päätellä? Julkaisija on Kemianteollisuus ry, ja tilastot ovat Tullilta.",
-      "answer": "Osuus kasvoi vuosina 2000–2010, ja 2025 se oli sama kuin 2010. Arvo tai työllisyys ei selviä.",
+      "answer": "Osuus kasvoi vuosina 2000–2010, ja 2025 se oli sama kuin 2010. Viennin arvo tai työllisten määrä ei selviä taulukosta.",
       "unit": "",
       "tolerance": 0.02,
       "kind": [

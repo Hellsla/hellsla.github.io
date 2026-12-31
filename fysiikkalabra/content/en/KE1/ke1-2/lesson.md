@@ -169,7 +169,7 @@ In a **circular economy**, products and materials are kept in use for as long as
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-2-romuakut.webp" alt="Used lead car batteries stacked on a pallet in the yard of a car accessory shop."><figcaption>Lead car batteries collected for recycling. They are not phone batteries, but they too are collected separately.</figcaption></figure>
 
-The raw materials of batteries are discussed in society. In favour of a mine speaks, for example, the fact that raw materials are needed for electrical devices and electric cars and that jobs come to the area. Against it speak, for example, the effects of the mine on water bodies, nature and nearby residents. Knowledge of chemistry helps to assess what the effects are and how they can be reduced. Which position you choose also depends on what each person considers important.
+The raw materials of batteries are discussed in society. One argument for a mine, for example, is that raw materials are needed for electrical devices and electric cars, and that it brings jobs to the area. Arguments against it include, for example, its effects on water bodies, nature and nearby residents. Knowledge of chemistry helps to assess what the effects are and how they can be reduced. Which position you choose also depends on what each person considers important.
 
 ### The chemical industry in Finland
 
@@ -277,7 +277,7 @@ Career and study information comes from many places: the pages of educational in
 | When was it updated? | Conditions change. |
 | Is the same information elsewhere? | You can notice an error if the sources contradict each other. |
 
-A proper source also chooses what to stress. The export figures above are published by the industry's organisation, which wants to show the importance of the industry. The figures are based on Finnish Customs statistics, so they can be checked there.
+Even a reliable source chooses what to stress. The export figures above are published by the industry's organisation, which wants to show the importance of the industry. The figures are based on Finnish Customs statistics, so they can be checked there.
 
 Be careful if a claim is very certain or rushes you. The word "chemical-free" tells nothing about safety: all substances are chemical substances, water too.
 
@@ -296,7 +296,7 @@ We are asked for jobs in which chemistry is needed.
 
 <!-- vaihe -->
 
-**Principle.** The life cycle of a product is gone through one stage at a time. At each stage we ask what is done to the substances: they are separated, manufactured, measured, used or recycled.
+**Principle.** We go through the life cycle of a product one stage at a time. At each stage we ask what is done to the substances: they are separated, manufactured, measured, used or recycled.
 
 <!-- vaihe -->
 

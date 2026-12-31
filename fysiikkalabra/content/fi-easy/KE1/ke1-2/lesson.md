@@ -106,7 +106,7 @@ Esimerkiksi laborantti voi työskennellä teollisuudessa tuotekehityksessä eli 
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-2-pipetointirobotti.webp" alt="Laboratorion pipetointirobotti, jonka monta pipetin kärkeä täyttää näytelevyjen kuoppia."><figcaption>Laboratorion pipetointirobotti siirtää pieniä nestemääriä moneen näytekuoppaan samalla kertaa. Ihminen suunnittelee työn ja tulkitsee tulokset eli kertoo, mitä ne tarkoittavat.</figcaption></figure>
 
-Aineisiin liittyvistä riskeistä eli vaaroista kertoo esimerkiksi [Työterveyslaitos](https://www.ttl.fi/teemat/tyoterveys/toissa-terveena-ammatinvalinta-allergia-ihottuma-ja-astma/riskialttiit-ammatit) (luettu 30. joulukuuta 2026). Kampaajan käsittelemät hiustuotteet voivat herkistää ihon eli aiheuttaa allergiaa. Maanviljelijän työssä lypsykoneen pesu on ihoa ärsyttävää märkää työtä. Tulipalojen savukaasut ärsyttävät pelastajan hengitysteitä, ja siksi hän käyttää aina suojavarusteita. Hengitysteitä ovat esimerkiksi nenä ja kurkku.
+Siitä, millaista haittaa aineista voi työssä olla, kertoo esimerkiksi [Työterveyslaitos](https://www.ttl.fi/teemat/tyoterveys/toissa-terveena-ammatinvalinta-allergia-ihottuma-ja-astma/riskialttiit-ammatit) (luettu 30. joulukuuta 2026). Kampaajan käsittelemät hiustuotteet voivat herkistää ihon eli aiheuttaa allergiaa. Maanviljelijän työssä lypsykoneen pesu on ihoa ärsyttävää märkää työtä. Tulipalojen savukaasut ärsyttävät pelastajan hengitysteitä, ja siksi hän käyttää aina suojavarusteita. Hengitysteitä ovat esimerkiksi nenä, kurkku ja keuhkoputket.
 
 ### Tuotteen elinkaari
 
@@ -169,13 +169,13 @@ Kaivoksesta louhitaan eli irrotetaan malmia. Malmi on kiveä, josta saadaan hyö
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-2-romuakut.webp" alt="Kuormalavalle pinottuja käytettyjä auton lyijyakkuja autotarvikeliikkeen pihassa."><figcaption>Kierrätystä varten kerättyjä auton lyijyakkuja. Ne eivät ole puhelinten akkuja, mutta myös ne kerätään erikseen.</figcaption></figure>
 
-Akkujen raaka-aineista keskustellaan yhteiskunnassa. Kaivosta puoltaa eli sen puolesta puhuu esimerkiksi se, että sähkölaitteisiin ja sähköautoihin tarvitaan raaka-aineita ja että alueelle tulee työpaikkoja. Sitä vastaan puhuvat esimerkiksi kaivoksen vaikutukset vesistöihin, luontoon ja lähiseudun asukkaisiin. Kemian tieto auttaa arvioimaan, mitä vaikutuksia on ja miten niitä voi vähentää. Kannan valinta riippuu myös siitä, mitä kukin pitää tärkeänä.
+Akkujen raaka-aineista keskustellaan yhteiskunnassa. Kaivoksen puolesta puhuu esimerkiksi se, että sähkölaitteisiin ja sähköautoihin tarvitaan raaka-aineita ja että alueelle tulee työpaikkoja. Sitä vastaan puhuvat esimerkiksi kaivoksen vaikutukset vesistöihin, luontoon ja lähiseudun asukkaisiin. Kemian tieto auttaa arvioimaan, mitä vaikutuksia on ja miten niitä voi vähentää. Kannan valinta riippuu myös siitä, mitä kukin pitää tärkeänä.
 
 ### Kemianteollisuus Suomessa
 
-**Kemianteollisuuteen** kuuluvat esimerkiksi öljynjalostus, peruskemia sekä lääke-, muovi-, kumi-, maali-, kosmetiikka- ja pesuaineteollisuus. Osa yrityksistä käyttää uusiutuvia raaka-aineita eli sellaisia, joita syntyy koko ajan lisää. Osa käyttää fossiilisia raaka-aineita, kuten raakaöljyä, ja osa mineraalisia eli maaperästä saatavia raaka-aineita. Kierrätysraaka-aineiden käyttöä lisätään.
+**Kemianteollisuuteen** kuuluvat esimerkiksi öljynjalostus, peruskemia sekä lääke-, muovi-, kumi-, maali-, kosmetiikka- ja pesuaineteollisuus. Osa yrityksistä käyttää uusiutuvia raaka-aineita eli sellaisia, joita syntyy koko ajan lisää. Osa käyttää fossiilisia raaka-aineita, kuten raakaöljyä, ja osa mineraalisia raaka-aineita, kuten malmeja ja muita kivistä saatavia aineita. Kierrätysraaka-aineiden käyttöä lisätään.
 
-Vuonna 2025 kemianteollisuuden tavaravienti eli tavaroiden myynti ulkomaille oli $15{,}8\,\text{mrd €}$, eli $20\,\%$ Suomen tavaraviennistä. Ala työllistää Suomessa liki $35\,000$ ihmistä (tilasto kattaa öljynjalostuksen, peruskemian, lääkkeet sekä muovi- ja kumituotteet). Viennin rakenne näkyy kaaviosta.
+Vuonna 2025 kemianteollisuuden tavaravienti eli tavaroiden myynti ulkomaille oli $15{,}8\,\text{mrd €}$, eli $20\,\%$ Suomen tavaraviennistä. Ala työllistää Suomessa lähes $35\,000$ ihmistä (tilastossa ovat mukana öljynjalostus, peruskemia, lääkkeet sekä muovi- ja kumituotteet). Viennin rakenne näkyy kaaviosta.
 
 <svg data-fig="vienti" viewBox="0 0 600 600" role="img" aria-label="Vaakapylväskaavio Suomen kemianteollisuuden tavaraviennin rakenteesta vuonna 2025, prosentteina viennin arvosta: öljytuotteet 33, peruskemia 29, lääkkeet 20, muovituotteet 7, muut kemialliset tuotteet 5, kumituotteet 4, pesuaineet ja kosmetiikka 1, maalit, lakat ja painovärit 1." style="max-width:100%;font-size:24px">
   <foreignObject x="52" y="9.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{öljytuotteet}$</div></foreignObject>
@@ -253,11 +253,13 @@ Esimerkkejä Opintopolun koulutuksista (luettu 30. joulukuuta 2026):
 - **Ammattikorkeakoulu:** laboratorioanalyytikko (AMK), $210\,\text{op}$, ja insinööri (AMK), bio- ja kemiantekniikka, $240\,\text{op}$.
 - **Yliopisto:** kemia tai kemian aineenopettaja (kandidaatti ja maisteri) sekä kemiantekniikka ja prosessitekniikka (kandidaatti ja diplomi-insinööri), kumpikin $3 + 2$ vuotta.
 
+Lyhenteet osp (osaamispiste) ja op (opintopiste) kertovat koulutuksen laajuuden. AMK tarkoittaa ammattikorkeakoulua.
+
 Laboratorioalan perustutkinnosta valmistuu laborantti ja prosessiteollisuuden perustutkinnosta esimerkiksi prosessinhoitaja. Laboratorioanalyytikko työskentelee tutkimus- ja yrityslaboratorioissa analytiikassa, laadunvalvonnassa, tuotekehityksessä ja testauksessa.
 
 ### Kemia opiskelijavalinnassa
 
-Korkeakoulut päättävät itse, miten ne valitsevat opiskelijat. Valintatavat muuttuvat. Esimerkiksi Jyväskylän yliopiston kemian koulutukseen kevään 2027 yhteishaussa opiskelijat valitaan neljällä tavalla (valintaperuste päivätty 22. lokakuuta 2026):
+Korkeakoulut päättävät itse, miten ne valitsevat opiskelijat. Valintatavat muuttuvat. Esimerkiksi Jyväskylän yliopiston kemian koulutukseen kevään 2027 yhteishaussa opiskelijat valitaan neljällä tavalla (valintaperuste eli kuvaus opiskelijoiden valinnasta, päivätty 22. lokakuuta 2026):
 
 - kilpailumenestyksen perusteella
 - suoraan kemian ylioppilaskokeen arvosanalla (vähintään E)

@@ -101,6 +101,10 @@ expect("a chapter reference's title is a name, not a formula of the text",
        check_i18n.formulas("$E = Pt$ (luku *Teho*)") == check_i18n.formulas("$E = Pt$ (chapter *Power: $P = \\Delta E/\\Delta t$*)")
        == check_i18n.formulas("$E = Pt$ (chapter Power: $P = \\Delta E/\\Delta t$)") == ["E=Pt"])
 
+# ke1-2: "mrd €" is a Finnish abbreviation, so a translation may write the unit in its own words
+errs = []; check_i18n.same_data({"unit": "mrd €"}, {"unit": "bn €"}, "d", errs)
+expect("a unit in mrd is a word a translation translates", errs == [], errs)
+
 # 121.9: an experiment's one-word column name or option in lower case is a text, not an id
 import translate_kit
 data = {"names": {"tila": "vertailu", "m": "massa"}, "values": {"aine": {"al": "alumiini", "he": "helium"}}, "id": "koe", "x": {"var": "massa"}}

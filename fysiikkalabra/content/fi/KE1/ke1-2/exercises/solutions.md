@@ -84,7 +84,7 @@
 ## ke1-2-L3-01
 **Kysytty:** kaksi perustetta puolesta ja vastaan, tarvittava kemian tieto ja oma kanta
 **Periaate:** Yhteiskunnallisessa kysymyksessä tosiasiat ja arvot ovat eri asioita, ja kumpaakin puolta on kuunneltava.
-**Mallivastaus:** Puolesta: akkuihin tarvitaan raaka-aineita sähköisiin laitteisiin ja autoihin, ja kaivos voi tuoda työpaikkoja. Vastaan: kaivos voi vaikuttaa vesistöihin ja luontoon ja haitata lähiseudun asukkaita. Kemian tietoa tarvitaan, jotta tiedetään, mitä aineita voi päästä veteen, miten paljon ja miten päästöjä voi vähentää. Oma kanta voi olla kumpi tahansa tai ehdollinen, kunhan sen perustelee. Kanta riippuu myös siitä, mitä pitää tärkeänä.
+**Mallivastaus:** Puolesta: sähkölaitteiden ja sähköautojen akkuihin tarvitaan raaka-aineita, ja kaivos voi tuoda työpaikkoja. Vastaan: kaivos voi vaikuttaa vesistöihin ja luontoon ja haitata lähiseudun asukkaita. Kemian tietoa tarvitaan, jotta tiedetään, mitä aineita voi päästä veteen, miten paljon ja miten päästöjä voi vähentää. Oma kanta voi olla kumpi tahansa tai ehdollinen, kunhan sen perustelee. Kanta riippuu myös siitä, mitä pitää tärkeänä.
 
 ## ke1-2-L3-02
 **Kysytty:** mainosväitteiden arviointi

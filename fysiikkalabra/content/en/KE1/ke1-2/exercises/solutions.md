@@ -82,7 +82,7 @@
 ## ke1-2-L3-01
 **Asked:** two arguments for and against, the knowledge of chemistry needed and your own position
 **Principle:** In a social question, facts and values are different things, and both sides must be listened to.
-**Model answer:** For: raw materials are needed for batteries for electrical devices and cars, and a mine can bring jobs. Against: a mine can affect water bodies and nature and harm nearby residents. Knowledge of chemistry is needed to know what substances can get into the water, how much, and how the emissions can be reduced. Your own position can be either one or conditional, as long as you justify it. The position also depends on what you consider important.
+**Model answer:** For: raw materials are needed for the batteries of electrical devices and electric cars, and a mine can bring jobs. Against: a mine can affect water bodies and nature and harm nearby residents. Knowledge of chemistry is needed to know what substances can get into the water, how much, and how the emissions can be reduced. Your own position can be either one or conditional, as long as you justify it. The position also depends on what you consider important.
 
 ## ke1-2-L3-02
 **Asked:** an evaluation of the advertising claims

@@ -203,7 +203,7 @@
     {
       "id": "ke1-2-L1-08",
       "level": 1,
-      "text": "What does the circular economy mean?",
+      "text": "What does 'circular economy' mean?",
       "answer": "Products and materials are kept in use for as long as possible.",
       "unit": "",
       "tolerance": 0.02,
@@ -322,7 +322,7 @@
       "core": true,
       "text": "The goods exports of Finland's chemical industry were $15.8\\,\\text{bn €}$ in total in 2025. Based on the chart, what was the value of the exports of basic chemicals? Give your answer in billions of euros.",
       "answer": 4.6,
-      "unit": "mrd €",
+      "unit": "bn €",
       "tolerance": 0.02,
       "figure": "ke1-2/vienti",
       "kind": [
@@ -426,7 +426,7 @@
     {
       "id": "ke1-2-L3-01",
       "level": 3,
-      "text": "A mine that would produce raw materials for batteries is being planned in a locality. Write two arguments for the mine and two against it. Also say what knowledge of chemistry would be needed before the decision. What is your own position?",
+      "text": "A mine that would produce raw materials for batteries is being planned near a town. Write two arguments for the mine and two against it. Also say what knowledge of chemistry would be needed before the decision. What is your own position?",
       "answer": "Own position, two arguments on each side and the knowledge of chemistry needed.",
       "unit": "",
       "tolerance": 0.02,
@@ -463,7 +463,7 @@
       "id": "ke1-2-L3-04",
       "level": 3,
       "text": "The table shows how large a share of Finland's goods exports consisted of products of the chemical industry. What can you conclude from the table, and what can you not conclude from it? The publisher is the Chemical Industry Federation of Finland, and the statistics are from Finnish Customs.",
-      "answer": "The share grew from 2000 to 2010, and in 2025 it was the same as in 2010. The value or employment cannot be found out.",
+      "answer": "The share grew from 2000 to 2010, and in 2025 it was the same as in 2010. The table does not show the export value or employment.",
       "unit": "",
       "tolerance": 0.02,
       "kind": [
@@ -471,7 +471,7 @@
         "reasoning"
       ],
       "data": {
-        "caption": "Share of the chemical industry in Finland's goods exports",
+        "caption": "Chemical industry's share of goods exports",
         "columns": [
           "Year",
           "Share"
