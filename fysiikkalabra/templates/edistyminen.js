@@ -34,7 +34,7 @@
   const tidOk = (x) => { need(is.tid(x)); return x; };   // a task id is the <li id> of the page: lower and upper case (fy3-4-L1-01)
 
   // ---- stages: the done stages of a chapter page, per language ----
-  const STAGE_KEY = /^ruukkilabra:((?:en|fi-easy)\/)?(fy\d+-[a-z0-9-]+)$/;
+  const STAGE_KEY = /^ruukkilabra:((?:en|fi-easy)\/)?((?:fy|ke)\d+-[a-z0-9-]+)$/;
   const stageKeys = (scope) => keys().map((k) => { const m = STAGE_KEY.exec(k); if (!m) return null; const v = get(k);
     return v && Array.isArray(v.done) && inScope(scope, m[2]) ? { k, lang: m[1] ? m[1].slice(0, -1) : 'fi', ch: m[2], v } : null; }).filter(Boolean);
   const stageKey = (lang, ch) => 'ruukkilabra:' + (lang === 'fi' ? '' : lang + '/') + ch;
@@ -128,7 +128,7 @@
   });
 
   // ---- self-assessment of the chapter goals ----
-  const selfKeys = (scope) => keys().filter((k) => /^ruukkilabra:itsearvio:fy\d+-[a-z0-9-]+$/.test(k) && inScope(scope, k.slice(22)));
+  const selfKeys = (scope) => keys().filter((k) => /^ruukkilabra:itsearvio:(?:fy|ke)\d+-[a-z0-9-]+$/.test(k) && inScope(scope, k.slice(22)));
   const lastT = (it) => { const h = it && Array.isArray(it.history) ? it.history : []; const t = h.length ? h[h.length - 1][1] : ''; return is.iso(t) ? t : ''; };
   const hist = (it) => (it && Array.isArray(it.history) ? it.history.filter((r) => Array.isArray(r) && LEVEL.test(r[0]) && is.iso(r[1])) : []);
   X.register({
@@ -177,15 +177,15 @@
   const routOk = (e) => is.obj(e) && is.int(e.n, 0, 1e6) && is.int(e.ok, 0, 1e6) && Array.isArray(e.viimeiset) && e.viimeiset.length <= 20 && e.viimeiset.every((x) => x === 0 || x === 1);
   X.register({
     name: 'routines',
-    collect: (scope) => { const out = {}; keys().forEach((k) => { const m = /^ruukkilabra:(fy\d+)-rutiinit$/.exec(k); if (!m || !inScope(scope, m[1] + '-')) return; const v = get(k);
+    collect: (scope) => { const out = {}; keys().forEach((k) => { const m = /^ruukkilabra:((?:fy|ke)\d+)-rutiinit$/.exec(k); if (!m || !inScope(scope, m[1] + '-')) return; const v = get(k);
       if (is.obj(v) && v.v === 1 && is.obj(v.t)) { const o = {}; Object.keys(v.t).forEach((t) => { if (is.id(t) && routOk(v.t[t])) o[t] = { n: v.t[t].n, ok: v.t[t].ok, viimeiset: v.t[t].viimeiset }; }); if (Object.keys(o).length) out[m[1]] = o; } }); return out; },
-    check: (p) => { obj(p, 20); const out = {}; Object.keys(p).forEach((c) => { need(/^fy\d{1,2}$/.test(c)); const ts = obj(p[c], 500); out[c] = {}; Object.keys(ts).forEach((t) => { idOk(t); need(routOk(ts[t])); out[c][t] = { n: ts[t].n, ok: ts[t].ok, viimeiset: ts[t].viimeiset }; }); }); return out; },
-    plan: (p, scope) => { let nw = 0; const items = [], ks = keys().filter((k) => /^ruukkilabra:fy\d+-rutiinit$/.test(k) && inScope(scope, k.slice(12))); Object.keys(p).forEach((c) => { if (!inScope(scope, c + '-')) return; if (!ks.includes(routKey(c))) ks.push(routKey(c)); const v = get(routKey(c)), have = is.obj(v) && is.obj(v.t) ? v.t : {};
+    check: (p) => { obj(p, 20); const out = {}; Object.keys(p).forEach((c) => { need(/^(?:fy|ke)\d{1,2}$/.test(c)); const ts = obj(p[c], 500); out[c] = {}; Object.keys(ts).forEach((t) => { idOk(t); need(routOk(ts[t])); out[c][t] = { n: ts[t].n, ok: ts[t].ok, viimeiset: ts[t].viimeiset }; }); }); return out; },
+    plan: (p, scope) => { let nw = 0; const items = [], ks = keys().filter((k) => /^ruukkilabra:(?:fy|ke)\d+-rutiinit$/.test(k) && inScope(scope, k.slice(12))); Object.keys(p).forEach((c) => { if (!inScope(scope, c + '-')) return; if (!ks.includes(routKey(c))) ks.push(routKey(c)); const v = get(routKey(c)), have = is.obj(v) && is.obj(v.t) ? v.t : {};
       Object.keys(p[c]).forEach((t) => { if (!have[t]) { nw++; items.push({ c, t }); } else if (p[c][t].n > (have[t].n || 0)) items.push({ c, t }); }); });
       return { p, items, keys: ks, counts: { routinesNew: nw } }; },
     apply: (pl) => { const by = {}; pl.items.forEach(({ c, t }) => { (by[c] = by[c] || []).push(t); });
       Object.keys(by).forEach((c) => { const v = get(routKey(c)), all = is.obj(v) && v.v === 1 && is.obj(v.t) ? v : { v: 1, t: {} }; by[c].forEach((t) => { all.t[t] = pl.p[c][t]; }); set(routKey(c), all); }); },
-    purge: (scope) => keys().forEach((k) => { const m = /^ruukkilabra:(fy\d+)-rutiinit$/.exec(k); if (m && inScope(scope, m[1] + '-')) drop(k); }),
+    purge: (scope) => keys().forEach((k) => { const m = /^ruukkilabra:((?:fy|ke)\d+)-rutiinit$/.exec(k); if (m && inScope(scope, m[1] + '-')) drop(k); }),
   });
 
   // ---- FY9 coach (valmentaja.js): the attempt log, the hardest steps, exam summaries, the goal and the revision path ----
@@ -304,7 +304,7 @@
       if (pl.conflicts.length) {
         const fs = el('fieldset', 'siirto-conflicts'); fs.append(el('legend', null, S('siirto_conflicts')));
         pl.conflicts.forEach((x, i) => { const p = el('p'), name = 'c' + i; choices[x.id] = x.pick;
-          p.append(el('span', null, S('siirto_conflict_row', { ch: x.ch.replace(/^fy\d+-/, ''), goal: x.g.replace('tavoite-', '') })), el('br'));
+          p.append(el('span', null, S('siirto_conflict_row', { ch: x.ch.replace(/^(?:fy|ke)\d+-/, ''), goal: x.g.replace('tavoite-', '') })), el('br'));
           [['local', 'siirto_here', x.local], ['file', 'siirto_file', x.file]].forEach(([val, key, v]) => { const l = el('label'), r = el('input'); r.type = 'radio'; r.name = name; r.value = val; r.checked = x.pick === val;
             r.addEventListener('change', () => { choices[x.id] = val; }); l.append(r, ' ', S(key, { level: v.level.toUpperCase(), t: when(v.t) })); p.append(l, el('br')); });
           fs.append(p); });

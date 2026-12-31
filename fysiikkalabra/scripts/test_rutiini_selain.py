@@ -62,9 +62,15 @@ key = rutiini_sivu.storage_key("FY1")
 expect("76.5-G: the routine page has one h1, for screen readers only", rutiini_sivu.page_body("FY9", {"cards": [], "t": {"title": "X", "clear": "Y"}}).count('<h1 class="visually-hidden">X</h1>') == 1)
 expect("the storage key", key == "ruukkilabra:fy1-rutiinit", key)
 pad = (ROOT / "templates" / "padstore.js").read_text(encoding="utf-8")
-expect("the whole-work file carries the key with the module's own (padstore.js KEY_RE, kaikki.js MODULE_ID)",
-       "KEY_RE = new RegExp('(^|[:/])' + CODE.toLowerCase() + '-[a-z0-9]'" in pad and re.search(r"(?:^|[:/])fy1-[a-z0-9]", key.replace("ruukkilabra", "ruukkilabra", 1)) is not None
-       and "(?:^|[:/])(fy\\d+)-[a-z0-9]" in (ROOT / "templates" / "kaikki.js").read_text(encoding="utf-8"))
+kaikki = (ROOT / "templates" / "kaikki.js").read_text(encoding="utf-8")
+lit = re.search(r"const MODULE_ID = /(.+)/i;", kaikki)   # kaikki.js's own expression, run here on the keys
+module_of = lambda k: (lambda m: m.group(1).upper() if m else None)(re.search(lit.group(1).replace(r"\/", "/"), k, re.I)) if lit else None
+ke_key = rutiini_sivu.storage_key("KE1")
+expect("the whole-work file carries the key with the module's own (padstore.js KEY_RE, kaikki.js MODULE_ID), physics and chemistry",
+       "KEY_RE = new RegExp('(^|[:/])' + CODE.toLowerCase() + '-[a-z0-9]'" in pad
+       and lit is not None and lit.group(1) == r"(?:^|[:/])((?:fy|ke)\d+)-[a-z0-9]"
+       and [module_of(k) for k in (key, ke_key, "ruukkilabra:kortit", "ruukkilabra:xy1-rutiinit", "ruukkilabra:fy-rutiinit")] == ["FY1", "KE1", None, None, None],
+       (lit and lit.group(1), key, ke_key, module_of(key), module_of(ke_key)))
 src = (ROOT / "templates" / "rutiini.js").read_text(encoding="utf-8")
 code = re.sub(r"//.*", "", re.sub(r"/\*.*?\*/", "", src, flags=re.S))
 expect("no network call, no sound, no animation", not [w for w in ("fetch", "XMLHttpRequest", "sendBeacon", "WebSocket", "EventSource", "importScripts", "new Image", "Audio", "animation", "requestAnimationFrame") if w in code])

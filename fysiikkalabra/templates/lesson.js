@@ -299,6 +299,7 @@
       saved.of = stages.length;
       const pre = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)(?:ke\/)?[^/]*$/) || [])[1] || '';   // chemistry pages are one folder deeper (ke/)
       const file = location.pathname.split('/').pop().replace(/^([\w-]+)$/, '$1.html');   // an address without .html (72.1) is the same page
+      const LAST_KEY = /^ke\d/.test(file) ? 'ruukkilabra:viimeisin-ke' : 'ruukkilabra:viimeisin';   // chemistry keeps its own (121.10)
       const h1 = document.querySelector('main h1'), num = document.querySelector('.crumbs .ch-menu > summary .t');
       const mod = ((toc.querySelector('.toc-head span') || {}).textContent || '').trim();
       // the title as text with its formulas as $TeX$ (KaTeX's text also holds its MathML and annotation: the formula three times)
@@ -312,7 +313,7 @@
         const k = stages.findIndex((s) => s.t.id === id || s.t.contains(document.getElementById(id)));
         if (k < 0 || !/\.html$/.test(file)) return;
         const label = ((stages[k].a.querySelector('.toc-label') || {}).textContent || '').trim();
-        try { localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify({ pre, file, title: titleTex(),
+        try { localStorage.setItem(LAST_KEY, JSON.stringify({ pre, file, title: titleTex(),
           num: [mod, num ? (num.firstChild.textContent || '').trim() : ''].filter(Boolean).join(' · '), stage: stages[k].t.id, label, n: k + 1, of: stages.length, t: Date.now() })); } catch (e) { /* no storage */ }
       };
       onMark = visit; if (current) visit(current);

@@ -972,8 +972,10 @@ def sa_goals_html(chapter, inquiry, md, lang):
     if not items: return ""
     rows = "".join(sa_fieldset(chapter, sid, plain(x), f'<span class="sa-n">{i + 1}.</span> <span class="sa-statement">{inline(md, x)}</span>', "")
                    for i, (sid, x) in enumerate(items))   # numbered (teacher 2026-11-06)
+    lead = T("inquiry.sa_goals_lead")
+    if not courses.is_chemistry(chapter): lead += " " + T("inquiry.sa_goals_lead_return")   # chemistry has no submission (Palauta)
     return (f'<div class="activity act-selfgoals task-card" id="itsearvio-tavoitteet" data-type="selfgoals"><h3>{T("inquiry.sa_goals_title")}</h3>'
-            f'<p class="sa-lead">{T("inquiry.sa_goals_lead")}</p>{rows}</div>')
+            f'<p class="sa-lead">{lead}</p>{rows}</div>')
 
 
 def plain(text):

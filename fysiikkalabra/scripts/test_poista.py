@@ -44,6 +44,8 @@ DYNAMIC = {
     ("templates/inquiry.js", "saKey(ch)"): ["ruukkilabra:itsearvio:fy1-1"],
     ("templates/selfassess.js", "key(id)"): ["fl:fy1-1.html:q1"],
     ("templates/jatka.js", "k"): ["ruukkilabra:fy1-1", "ruukkilabra:viimeisin"],
+    ("templates/jatka.js", "LAST"): ["ruukkilabra:viimeisin", "ruukkilabra:viimeisin-ke"],
+    ("templates/lesson.js", "LAST_KEY"): ["ruukkilabra:viimeisin", "ruukkilabra:viimeisin-ke"],
     ("templates/jatka.js", "'ruukkilabra:' + PRE + file.replace(/\\.html$/, '')"): ["ruukkilabra:fy1-1"],
     ("templates/kaikki.js", "k"): ["fl:x", "ruukkilabra:x"],
     ("templates/lesson.js", "k"): ["ruukkilabra:tarkistettu", "ruukkilabra:ratkaistu", "ruukkilabra:tuotu"],
@@ -174,7 +176,8 @@ BASE = f"http://127.0.0.1:{srv.server_port}/"
 REMOVE = ["fl:fy1-1.html:q1", "fl:ahjo-x.html:q1", "fx:fy14-1:x", "ruukkilabra:fy1-1", "ruukkilabra:en/fy1-1", "ruukkilabra:viimeisin", "ruukkilabra:vastaukset:fy1-1",
           "ruukkilabra:itsearvio:fy1-1", "ruukkilabra:fy1-1:koe1", "ruukkilabra:kortit", "ruukkilabra:kortit-suunta", "ruukkilabra:tehty", "ruukkilabra:ratkaistu",
           "ruukkilabra:tarkistettu", "ruukkilabra:tuotu", "ruukkilabra:palautuspiste", "ruukkilabra:palautus:FY3", "ruukkilabra:fy1-rutiinit",
-          "ruukkilabra:fy9-valmentaja", "ruukkilabra:fy9-tavoite", "ruukkilabra:fy9-polku", "ruukkilabra:fy9-koetila"]
+          "ruukkilabra:fy9-valmentaja", "ruukkilabra:fy9-tavoite", "ruukkilabra:fy9-polku", "ruukkilabra:fy9-koetila",
+          "ruukkilabra:ke1-3", "ruukkilabra:en/ke1-3", "ruukkilabra:viimeisin-ke", "ruukkilabra:vastaukset:ke1-3", "ruukkilabra:itsearvio:ke1-3", "ruukkilabra:palautus:KE1", "fl:ke1-3.html:q1"]
 KEEP = ["ruukkilabra:arviointi:ryhma:FY3.1", "ruukkilabra:arviointi:ryhmat", "ruukkilabra:arviointi:valittu", "ruukkilabra:arviointi:kieli", "kiviruukki.roster", "kiviruukki.note", "luokka:v1:rytmitys",
         "fl-ra-voice", "fl-ra-rate", "rl-lang", "MathJax-Menu-Settings", "joku-muu-avain"]
 # the teacher's data as the grading page and Ruukkitaulu write it (made-up names)

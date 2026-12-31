@@ -53,8 +53,10 @@
   const get = (k) => { try { const v = localStorage.getItem(k); return v === null ? null : JSON.parse(v); } catch (e) { return null; } };
   const set = (k, v) => localStorage.setItem(k, JSON.stringify(v));
   const drop = (k) => { try { localStorage.removeItem(k); } catch (e) { /* none */ } };
-  const courseOf = (id) => { const m = /^(fy\d+)-/.exec(id || ''); return m ? m[1].toUpperCase() : ''; };
-  const inScope = (scope, id) => !scope || scope.has(courseOf(id));
+  const courseOf = (id) => { const m = /^((?:fy|ke)\d+)-/.exec(id || ''); return m ? m[1].toUpperCase() : ''; };
+  // kept: a replace from a file with no chemistry in it (every file saved before 121.10) leaves the chemistry data alone
+  let keepChem = false;
+  const inScope = (scope, id) => !(keepChem && courseOf(id).startsWith('KE')) && (!scope || scope.has(courseOf(id)));
 
   const groups = [];
   const register = (g) => { const i = groups.findIndex((x) => x.name === g.name); if (i >= 0) groups[i] = g; else groups.push(g); };
@@ -72,7 +74,7 @@
     if (f.format !== FORMAT || !Number.isInteger(f.schema) || f.schema < 1) throw err('broken');
     if (f.schema > SCHEMA) throw err('newer');
     if (!is.iso(f.created) || !is.obj(f.data) || typeof f.sha256 !== 'string') throw err('broken');
-    if (!(f.scope === 'all' || (Array.isArray(f.scope) && f.scope.length <= 20 && f.scope.every((c) => /^FY\d{1,2}$/.test(c))))) throw err('broken');
+    if (!(f.scope === 'all' || (Array.isArray(f.scope) && f.scope.length <= 20 && f.scope.every((c) => /^(?:FY|KE)\d{1,2}$/.test(c))))) throw err('broken');
     const data = Object.create(null);
     groups.forEach((g) => { if (f.data[g.name] !== undefined) { try { data[g.name] = g.check(f.data[g.name]); } catch (e) { throw err('broken'); } } });
     return { file: f, data };
@@ -112,7 +114,10 @@
     try { snap = snapshot([...pl.keys]); } catch (e) { throw err('nostorage'); }
     try {
       let use = pl;
-      if (o.replace) { groups.forEach((g) => { if (pl.groups[g.name] && g.purge) g.purge(o.scope || null); }); use = plan(o.data, o.scope || null); }
+      if (o.replace) {
+        keepChem = !o.scope && !/"ke\d+-/.test(JSON.stringify(o.data));
+        try { groups.forEach((g) => { if (pl.groups[g.name] && g.purge) g.purge(o.scope || null); }); } finally { keepChem = false; }
+        use = plan(o.data, o.scope || null); }
       groups.forEach((g) => { if (use.groups[g.name]) g.apply(use.groups[g.name], { choices: o.choices || {} }); });
     } catch (e) { try { restore(snap); drop(UNDO); } catch (e2) { /* nothing more to do */ } throw err('failed'); }
     return pl.counts;
