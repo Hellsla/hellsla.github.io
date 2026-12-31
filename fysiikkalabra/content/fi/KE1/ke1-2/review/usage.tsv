@@ -1,7 +1,7 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
-2026-12-31T02:01Z	ke1-2	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	1837639	28	15028	1464043	358540	190438	13	1093	26		2.3862	transcript	6d5794d2c19b
-2026-12-31T02:01Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	8039434	84	80135	6685078	1274137	279870	39	3719	61		5.3239	transcript	6d8f42c018d7
-2026-12-31T02:01Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	fix	1	1672912	30	16425	1499383	157074	158088	15	432	26		0.8569	transcript	bca519f87115
-2026-12-31T02:01Z	ke1-2	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	2630053	48	21620	2290053	318332	178820	22	1101	78		1.4701	transcript	9ae0055b7e2b
-2026-12-31T02:01Z	ke1-2	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	972793	24	13753	722974	236042	130861	11	1094	26		0.8723	transcript	5343e9244dfc
-2026-12-31T02:01Z	ke1-2	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	2	19654922	210	48702	19214403	391607	206474	98	10772	108		5.8967	transcript	54ba583ff697
+2026-12-31T02:39Z	ke1-2	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	2652351	38	18919	2067056	566338	208568	17	3400	30		3.6236	transcript	6d5794d2c19b
+2026-12-31T02:39Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	8039434	84	80135	6685078	1274137	279870	39	3719	61		5.3239	transcript	6d8f42c018d7
+2026-12-31T02:39Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	fix	1	1672912	30	16425	1499383	157074	158088	15	432	26		0.8569	transcript	bca519f87115
+2026-12-31T02:39Z	ke1-2	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	3817462	62	25582	3268300	523518	205585	28	3405	89		2.2184	transcript	9ae0055b7e2b
+2026-12-31T02:39Z	ke1-2	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	1545916	34	16708	1145521	383653	147959	15	3392	30		1.3554	transcript	5343e9244dfc
+2026-12-31T02:39Z	ke1-2	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	3	27447857	283	65149	26944739	437686	252711	132	12430	138		7.7917	transcript	54ba583ff697
