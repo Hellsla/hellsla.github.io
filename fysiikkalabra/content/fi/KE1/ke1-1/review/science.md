@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: edc74c072eb6ca4b
+CONTENT-HASH: c521b26cbcfbe1b3
 
 ## Blocking
 
 ## Polish
-- lesson.md:249–250 — opettajan päätettävä (kierros 3): lääkäriin kehotetaan vain oireiden perusteella, kuten HUS. OVA:n natriumhydroksidiohje on tiukempi: silmäroiskeesta aina lääkärin tutkimukseen, ihoroiskeesta heti yhteys lääkäriin.
 
 ## Checked
-- **Round 4**: arvioitu vain muutokset d4a91b9c63..97d396305b; muu aiempien kierrosten varassa.
-- Kierroksen 3 B-kohta korjattu: lesson.md:252 selittää, miksi etiketin "usean minuutin ajan" ei riitä syövyttävälle aineelle (silmä vähintään 30 min, sama kuin HUS), ja check-3:n malli ohjaa huuhteluajassa Myrkytystietokeskukseen. Teoria ja malli ovat yhtäpitävät.
-- Kuva etiketti: vain korkeus muuttui, teksti ennallaan.
-- Turvallisuuslauseet vaativat opettajan hyväksynnän (safety-changes.md, myös kierros 4).
+- **Delta**: arvioitu vain lesson.md:249 ja 256; muu aiempien kierrosten varassa.
+- lesson.md:249 — lisätty virke vastaa OVA:n natriumhydroksidiohjetta: silmäroiskeen jälkeen potilas toimitetaan ensiapuasemalle lääkärin tutkimusta varten ilman oire-ehtoa. Lähde koskee natriumhydroksidia; laajennus kaikkiin syövyttäviin aineisiin lisää varovaisuutta eikä ole virhe.
+- lesson.md:256 — lähderivi oikein: osoite, julkaisija ja päivitys 15.5.2025 vastaavat sivua.
+- Ei ristiriitaa: HUS:n oirelista jää muille aineille, ja 30 min on sama HUS:lla ja OVA:lla. Ihokohta, check-3 ja L2-07 eivät koske silmäroiskeen lääkäriohjetta.
+- Kierroksen 4 avoin kohta on ratkaistu silmän osalta. Ihon lääkäriohje on yhä HUS:n mukainen (OVA: heti yhteys lääkäriin).
+- Opettajan hyväksyntä B 1233 on koordinaattorin välittämä; riviä ei löytynyt tiedostosta docs/hyvaksynnat.md (haara ja main, 2026-12-31).

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: edc74c072eb6ca4b
+CONTENT-HASH: c521b26cbcfbe1b3
 
-Round 4: changes since round 3 only.
+Delta: one sentence and a source link in the Silmä item.
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- The new sentence explains why the label's "usean minuutin ajan" and the longer HUS time differ.
-- The `check-3` model answer agrees with the theory and still meets its two criteria.
-- The etiketti figure change is layout only and gives nothing away.
+- The new sentence is clear and adds the corrosive-substance exception to the symptom rule without contradicting it.
+- The second source line is dated and fits the added advice; no task answer changes or is given away.
