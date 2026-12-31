@@ -46,7 +46,7 @@
    "stage": "ennusta",
    "type": "choice",
    "title": "Ennuste: kumpi on myrkyllisempi?",
-   "prompt": "Aineen A suun kautta mitattu LD50-arvo on $200\\,\\text{mg/kg}$ ja aineen B $3000\\,\\text{mg/kg}$ (keksityt arvot). LD50 on myrkyllisyyskokeesta saatu annos kehon massakiloa kohti. Ne on mitattu samalla eläinlajilla. Kumpi aine on akuutisti eli välittömästi myrkyllisempi?",
+   "prompt": "Aineen A suun kautta mitattu LD50-arvo on $200\\,\\text{mg/kg}$ ja aineen B $3000\\,\\text{mg/kg}$ (keksityt arvot). LD50 on myrkyllisyyskokeesta saatu annos kehon massakiloa kohti. Kumpikin arvo on mitattu samalla eläinlajilla. Kumpi aine on akuutisti eli välittömästi myrkyllisempi?",
    "justify": true,
    "reveal": {
     "after": "theory",

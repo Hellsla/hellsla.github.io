@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5240f575c183789c
+CONTENT-HASH: 93bd7f587288f279
 
 ## Blocking
 
 ## Polish
 
 ## Checked
+- **Delta**: vain inquiry.json pred-1, "Ne on mitattu" → "Kumpikin arvo on mitattu samalla eläinlajilla": oikein, viittaa nyt selvästi arvoihin; laji ja antotapa ovat samat, joten vertailu pätee ja vastaus A pysyy oikeana.
 - **Round 2**: arvioitu vain muutokset 0c07464efb..e6d19c9414; muuttumattomat osat kierroksen 1 varassa.
 - Kierros 1, A (inquiry.json:86, 103, 113, 140): korjattu. Palaute kieltää syttyvän nesteen kaatamisen viemäriin, ja kysytään parhaiten sopivaa korttia.
 - Kierros 1, B (lesson.md:203): korjattu. Väite koskee kemikaaleja, ja lääkkeiden, kosmetiikan ja elintarvikkeiden poikkeus on sanottu; check-1 sanoo saman.
