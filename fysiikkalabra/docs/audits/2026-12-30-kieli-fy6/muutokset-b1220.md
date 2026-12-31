@@ -79,3 +79,7 @@ Opettaja hyväksyi suomenkieliset tekstit 2026-12-30 (`docs/audits/2026-12-30-si
 | 67 | englanti | `fy6-16/inquiry.json` | during the whole of the longer charging. | during the whole of the longer charging time. |
 | 92 sama asia | selkosuomi | `fy6-15/exercises/solutions.md` | Kenkiä ei pidä pitää suojana | Kenkiä ei saa pitää suojana |
 | 64 palaute | selkosuomi | `fy6-11/exercises/exercises.json` | kuin läpilyöntikestävyys $3 | kuin läpilyöntilujuus $3 |
+
+## Täsmennys kohtaan 61 (B 1224 kohta 3, B 1227)
+
+Sovella, fy6-s1 c. Kysymys: "…kuinka suuri osa pariston antamasta sähköenergiasta muuttuu sisäenergiaksi pariston sisäisessä resistanssissa?" (oli "pariston koko sähkötehosta"). Ratkaisun Kysytty ja Vastaus puhuvat samasta energiasta, ja periaatteessa on perustelu "Energian osuus on yhtä suuri kuin tehojen suhde, koska aika on sama." Sama asia englanniksi ja selkosuomeksi. Luvut ja kaavat eivät muuttuneet.

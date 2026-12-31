@@ -109,16 +109,16 @@ The line has been extended as a dashed line to the vertical axis so that the poi
 
 ### c)
 **Given:** $E = 4.60\,\text{V}$, $R_\text{int} = 1.2\,\Omega$ and the external resistor $R = 8.0\,\Omega$
-**Find:** the power $P$ transferred to the resistor and the fraction of the whole electric power of the battery that becomes internal energy in the internal resistance of the battery
+**Find:** the power $P$ transferred to the resistor and the fraction of the electrical energy supplied by the battery that becomes internal energy in the internal resistance of the battery
 **Principle:** In the circuit the battery, the internal resistance and the resistor are in series, so the same current flows through all of them.
 
 According to the loop rule the source voltage is divided between the internal resistance and the resistor: $E - R_\text{int} I - R I = 0$.
 
-Electrical energy becomes internal energy both in the resistor and inside the battery, and the whole power of the battery is the sum of these powers, $E I$.
+Electrical energy becomes internal energy both in the resistor and inside the battery, and the whole power of the battery is the sum of these powers, $E I$. The fraction of the energy equals the ratio of the powers, because the time is the same.
 **Formula:** $$\begin{aligned} E - R_\text{int} I - R I &= 0 \\ I &= \dfrac{E}{R + R_\text{int}} \\ P &= UI \\ &= R I \cdot I \\ &= R I^2 \\ P_\text{int} &= R_\text{int} I^2 \\ \dfrac{P_\text{int}}{P + P_\text{int}} &= \dfrac{R_\text{int} I^2}{R I^2 + R_\text{int} I^2} \\ &= \dfrac{R_\text{int}}{R + R_\text{int}} \end{aligned}$$
 **Conversions:** Not needed, all quantities are in base units.
 **Substitution:** $I = \dfrac{4.60\,\text{V}}{8.0\,\Omega + 1.2\,\Omega} = \dfrac{4.60\,\text{V}}{9.2\,\Omega} = 0.50\,\text{A}$, $P = 8.0\,\Omega \cdot (0.50\,\text{A})^2 = 2.0\,\text{W}$ and $P_\text{int} = 1.2\,\Omega \cdot (0.50\,\text{A})^2 = 0.30\,\text{W}$. The fraction is $\dfrac{0.30\,\text{W}}{2.0\,\text{W} + 0.30\,\text{W}} = 0.13$.
-**Answer:** The power transferred to the resistor is $P \approx 2.0\,\text{W}$, and about $13\,\%$ of the electric power of the battery becomes internal energy inside the battery. The result is given to two significant figures like the initial data.
+**Answer:** The power transferred to the resistor is $P \approx 2.0\,\text{W}$, and about $13\,\%$ of the electrical energy supplied by the battery becomes internal energy inside the battery. The result is given to two significant figures like the initial data.
 **Reasonableness:** The terminal voltage is $R I = 4.0\,\text{V}$, which is the same as $$\begin{aligned} &E - R_\text{int} I \\ &= 4.60\,\text{V} - 0.60\,\text{V} \end{aligned}$$, and on the graph the voltage at a current of $0.50\,\text{A}$ is about $4.0\,\text{V}$.
 
 Since the external resistance is almost seven times the internal resistance, only a small part of the power stays inside the battery.

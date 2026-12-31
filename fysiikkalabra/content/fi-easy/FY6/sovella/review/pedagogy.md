@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1530518e522eae64
+CONTENT-HASH: ca6dcaf7b193a8ac
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the B 1220 content corrections: changed paragraphs read in context (tehtävä c, sen kriteerit ja ratkaisut (rivi 61)); task, solution and criteria agree. The rest stands on the previous PASS.
+Batch delta review of B 1224 and B 1227: fy6-s1 part c question, solution (Kysytty, Periaate, Vastaus) and rubric read together; they fit, and the added sentence explains why the power ratio gives the energy fraction. The rest stands on the previous PASS.

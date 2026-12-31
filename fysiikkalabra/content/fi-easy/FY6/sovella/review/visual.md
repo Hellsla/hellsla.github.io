@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1530518e522eae64
+CONTENT-HASH: ca6dcaf7b193a8ac
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the B 1220 content corrections (fi-easy): row 61 in tasks and solutions: heat wording replaced by conversion into internal energy, formulas intact. Read in context. The rest stands on the previous PASS.
+Batch delta review of B 1224 and B 1227 (fi-easy): task fy6-s1 c and its solution (Find, Principle, Answer) now ask for the fraction of the electrical energy supplied by the battery; language and typography read in the diff. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
