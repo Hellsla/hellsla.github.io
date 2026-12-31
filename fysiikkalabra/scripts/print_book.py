@@ -164,6 +164,18 @@ main .prior li{padding:.25em 0!important}
 main .prior:has(li:nth-child(5)) li{padding:.1em 0!important}
 main .prior:has(li:nth-child(5)) :is(li,.prior-link,.prior-name,.prior-use){line-height:1.22!important}
 main :is(.prior-link,.prior-name,.prior-use,.prior-tag,.prior-ref){display:inline!important;padding:0!important;margin:0 .6em 0 0!important}
+/* a Pohjatiedot box one or two lines too long for the opening page is set with closer lines, the text size unchanged; a longer
+   one goes on over the page between its rows, at least two on each side (2026-12-31) */
+main .prior.book-tight :is(li,summary,.prior-link,.prior-name,.prior-use){line-height:1.13!important}
+main .prior.book-tight li{padding:0!important}
+main details.prior.book-split{break-inside:auto!important}
+.prior.book-split li:nth-child(2){break-before:avoid}
+/* only for a page that would be less than half full (2026-12-31): a drawing and the photograph under it may stand on two pages,
+   and a solution step may break between its text and its calculation (never inside the calculation) */
+.fig.book-split,.worked .step.book-split{break-inside:auto!important}
+.fig.book-split>*{break-inside:avoid}
+/* an optional example box taller than a page has no frame: the frame of a split box ran empty to the foot of the page */
+main details.opt.book-open{border:0!important;background:none!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
 """
 
 
@@ -255,6 +267,8 @@ def shown_url(url):
 # should come next does not fit. Each picture is tried after the paragraph that follows it and at 85 % of its width (the picture
 # only, never the text beside it); a change stays only when the chapter has fewer pages or less empty space.
 FILL_AIM = 0.92
+LOW_PAGE = 0.5          # a page before the chapter's last that is less full than this gets the stronger means too
+LABEL_FLOOR = 0.85 * 9.26    # pt: the smallest text a drawing has in print after the ordinary 15 % (its smallest label is 9.26 pt)
 FIT_MARK = r"""() => {
   let n = 0;
   const seen = (e) => e.getClientRects().length > 0;
@@ -269,8 +283,47 @@ FIT_MARK = r"""() => {
   return [...document.querySelectorAll('[data-move],[data-shrink]')].flatMap((e) =>
     [['move', e.dataset.move], ['shrink', e.dataset.shrink]].filter((x) => x[1] !== undefined).map(([how, i]) => [+i, how]));
 }"""
-FIT_DO = r"""([i, how]) => {
+FIT_MARK_LOW = r"""() => {
+  const steps = [...document.querySelectorAll('[data-shrink]')].map((e) => [+e.dataset.shrink, 'shrink20']);
+  [...document.querySelectorAll('main .fig')].filter((e) => e.querySelector(':scope > figure.unit-photo') && e.children.length > 1)
+    .forEach((e, i) => { e.dataset.pair = i; steps.push([i, 'pair20'], [i, 'pair']); });
+  [...document.querySelectorAll('main .worked .step')].forEach((e, i) => { e.dataset.step = i; steps.push([i, 'step']); });
+  return steps;
+}"""
+FIT_DO = r"""([i, how, floor]) => {
+  if (how === 'shrink20' || how === 'pair20') {
+    // up to 20 % narrower than the picture was, but its smallest label stays at least `floor` pt
+    const list = how === 'shrink20' ? [document.querySelector('[data-shrink="' + i + '"]')]
+      : [...document.querySelectorAll('[data-pair="' + i + '"] [data-shrink]')];
+    let done = false;
+    for (const e of list) {
+      const now = e.getBoundingClientRect().width;
+      const full = e.style.width ? now / 0.85 : now;
+      let label = 1e9;
+      const vb = e.viewBox && e.viewBox.baseVal;
+      if (vb && vb.width) for (const t of e.querySelectorAll('text, foreignObject .katex, foreignObject > div')) {
+        if (!t.textContent.trim() || (t.matches('foreignObject > div') && t.querySelector('.katex'))) continue;
+        label = Math.min(label, parseFloat(getComputedStyle(t).fontSize) * full / vb.width * 0.75); }
+      const want = full * Math.max(0.8, label < 1e9 ? floor / label : 0.8);
+      if (want >= now - 1) continue;
+      e.dataset.was = e.style.width; e.style.setProperty('width', want + 'px', 'important'); e.style.setProperty('height', 'auto', 'important'); done = true;
+    }
+    return done; }
   const e = document.querySelector('[data-' + how + '="' + i + '"]');
+  if (how === 'pair') { e.classList.add('book-split'); return true; }
+  if (how === 'step') {
+    // the break may fall between the step's text and its calculation: the wishes that held them together are lifted here
+    e.classList.add('book-split');
+    const all = [e, ...e.querySelectorAll('*')];
+    for (let s = e.nextElementSibling; s; s = s.nextElementSibling) all.push(s);
+    for (const x of all) for (const k of ['breakBefore', 'breakAfter'])
+      if (x.style && x.style[k]) { x.dataset[k] = x.style[k]; x.style[k] = ''; }
+    // a short lead such as "Substitution." is not left at the foot of a page without its calculation
+    for (const c of e.querySelectorAll('.eq-chain, .katex-display, .kaavat')) {
+      const lead = c.previousElementSibling;
+      if (lead && lead.matches('p') && !lead.matches('.step-label') && lead.textContent.trim().length < 60) {
+        lead.style.breakAfter = 'avoid'; lead.dataset.lead = '1'; } }
+    return true; }
   if (how === 'shrink') { e.style.setProperty('width', 0.85 * e.getBoundingClientRect().width + 'px', 'important'); e.style.setProperty('height', 'auto', 'important'); return true; }
   // past the one paragraph of running text that follows, and nothing else (2026-12-31: the order of the text never changes): not a
   // heading, list, formula or box, not "missä ..." or a lead-in to a formula, and not when the words point at the picture's place
@@ -279,7 +332,21 @@ FIT_DO = r"""([i, how]) => {
       || /(alla|yllä|edellä)\s*(olev|näky)|viereis|seuraava(ssa|n)? kuva|\b(below|above)\b/i.test(near(next) + near(e.previousElementSibling))) return false;
   next.after(e); return true; }"""
 FIT_UNDO = r"""([i, how]) => {
+  if (how === 'shrink20' || how === 'pair20') {
+    for (const e of document.querySelectorAll('[data-was]')) {
+      if (e.dataset.was) e.style.setProperty('width', e.dataset.was, 'important'); else { e.style.removeProperty('width'); e.style.removeProperty('height'); }
+      delete e.dataset.was; }
+    return; }
   const e = document.querySelector('[data-' + how + '="' + i + '"]');
+  if (how === 'pair') { e.classList.remove('book-split'); return; }
+  if (how === 'step') {
+    e.classList.remove('book-split');
+    for (const x of e.querySelectorAll('[data-lead]')) { x.style.breakAfter = ''; delete x.dataset.lead; }
+    const all = [e, ...e.querySelectorAll('*')];
+    for (let s = e.nextElementSibling; s; s = s.nextElementSibling) all.push(s);
+    for (const x of all) for (const k of ['breakBefore', 'breakAfter'])
+      if (x.dataset && x.dataset[k]) { x.style[k] = x.dataset[k]; delete x.dataset[k]; }
+    return; }
   if (how === 'shrink') { e.style.removeProperty('width'); e.style.removeProperty('height'); } else e.previousElementSibling.before(e); }"""
 
 
@@ -309,21 +376,67 @@ def a5_pdf(page):
     return pdf
 
 
+def low_pages(fills):
+    """The pages before the last one that are less than LOW_PAGE full."""
+    return sum(v < LOW_PAGE for v in fills[:-1])
+
+
+# the Pohjatiedot rows that are printed on the chapter's first page, of all of them
+def prior_on_first(pdf, names):
+    import pypdfium2
+    squash = lambda s: re.sub(r"[^a-zåäö]", "", s.lower())
+    first = squash(pypdfium2.PdfDocument(pdf)[0].get_textpage().get_text_range())
+    return sum(squash(n) in first for n in names)
+
+
+def fit_prior(page, pdf):
+    """The Pohjatiedot box on the opening page: closer lines when that is enough, else it goes on over the page between rows."""
+    names = page.evaluate("() => [...document.querySelectorAll('main details.prior li')].map((e) => (e.firstElementChild || e).textContent.trim())")
+    if not names or prior_on_first(pdf, names) == len(names):
+        return pdf
+    mark = lambda name, on: page.evaluate("([c, on]) => document.querySelector('main details.prior').classList.toggle(c, on)", [name, on])
+    mark("book-tight", True)
+    new = a5_pdf(page)
+    if prior_on_first(new, names) == len(names):
+        return new
+    mark("book-tight", False)
+    if len(names) < 4:
+        return pdf
+    mark("book-split", True)
+    new = a5_pdf(page)
+    if prior_on_first(new, names) >= 2 and len(page_fills(new)) <= len(page_fills(pdf)):
+        return new
+    mark("book-split", False)
+    return pdf
+
+
 def fit_pages(page, pdf):
     best = emptiness(page_fills(pdf))
-    if not best[1]:
-        return pdf
-    for step in page.evaluate(FIT_MARK):
-        if not page.evaluate(FIT_DO, step):
-            continue
-        new = a5_pdf(page)
-        score = emptiness(page_fills(new))
-        if score < best:
-            pdf, best = new, score
-            if not best[1]:
-                break
-        else:
-            page.evaluate(FIT_UNDO, step)
+    if best[1]:
+        for step in page.evaluate(FIT_MARK):
+            if not page.evaluate(FIT_DO, step):
+                continue
+            new = a5_pdf(page)
+            score = emptiness(page_fills(new))
+            if score < best:
+                pdf, best = new, score
+                if not best[1]:
+                    break
+            else:
+                page.evaluate(FIT_UNDO, step)
+    low = low_pages(page_fills(pdf))
+    if low:                      # the stronger means, only while a page is less than half full
+        for step in page.evaluate(FIT_MARK_LOW):
+            if not page.evaluate(FIT_DO, [*step, LABEL_FLOOR]):
+                continue
+            new = a5_pdf(page)
+            fills = page_fills(new)
+            if low_pages(fills) < low and len(fills) <= len(page_fills(pdf)):
+                pdf, low = new, low_pages(fills)
+                if not low:
+                    break
+            else:
+                page.evaluate(FIT_UNDO, step)
     return pdf
 
 
@@ -359,7 +472,9 @@ def render_chapter(page, f, url, label, probe=None):
       // a box shorter than a page is never split (teacher 2026-12-09, B 326)
       for (const el of document.querySelectorAll('main *'))
         if (getComputedStyle(el).breakInside === 'avoid' && el.getBoundingClientRect().height > 0.97 * page)
-          el.classList.add('book-may-break'); }""")
+          el.classList.add('book-may-break');
+      for (const d of document.querySelectorAll('main details.opt'))
+        if (d.querySelector('.worked') && d.getBoundingClientRect().height > 0.97 * page) d.classList.add('book-open'); }""")
     page.evaluate(KEEP_WITH_FORMULA)
     # photos as JPEG at print resolution (about 190 dpi over the column): Chromium otherwise embeds them as lossless PNG
     # at full size and a course book grows to 20-30 MB
@@ -403,7 +518,7 @@ def render_chapter(page, f, url, label, probe=None):
       const hero = document.createElement('div'); hero.className = 'book-hero'; media.before(hero);
       hero.appendChild(media); hero.insertAdjacentHTML('beforeend', b); }""", box)
     page.evaluate(LONE_FIRST_ROW)
-    pdf = fit_pages(page, a5_pdf(page))
+    pdf = fit_pages(page, fit_prior(page, a5_pdf(page)))
     if probe:
         probe(page)
     return title, pdf

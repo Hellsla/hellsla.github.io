@@ -47,6 +47,9 @@ CARDS = "fy4-9"       # formula cards and a photograph (2026-12-31)
 CHAIN = "fy4-11"      # a last step whose calculation is printed in rows, the left side first
 ROOMY = "fy4-4"       # pictures that did not fit left pages largely empty (teacher 2026-12-31)
 ORDER = ("fy4-2", "fy4-3")   # a picture row with a formula card was moved past the text around it (2026-12-31)
+PRIOR = "fy7-2"       # a Pohjatiedot box too long for the opening page went whole to the next one (2026-12-31)
+# pages under half full: a drawing and its photograph as one block (fy7-1), a long solution step (en/fy1-3) (2026-12-31)
+HALF = (("fi", "fy7-1"), ("en", "fy1-3"))
 BOLD = "fy4-5"        # a concept card's term in a numbered list lost its bold
 WEIGHTS = """() => [...document.querySelectorAll('main strong.kc-ready')].map((e) => getComputedStyle(e.querySelector('button') || e).fontWeight)"""
 TEXT_SIZES = """() => [...new Set([...document.querySelectorAll('main p')].filter((e) => e.checkVisibility() && !e.closest('figure, figcaption, .book-qr, .intro-head, .prior'))
@@ -90,6 +93,16 @@ def main():
         for cid in ORDER:
             order_wrong += check_book_order.chapter(page, pb.SITE / f"{cid}.html", "fi")[1]
         page.emulate_media(media=None)
+        g = pb.SITE / f"{PRIOR}.html"
+        rows = []
+        prior_pdf = pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"], probe=lambda p: rows.extend(p.evaluate(
+            "() => [...document.querySelectorAll('main .prior li')].map((e) => (e.firstElementChild || e).textContent.trim())")))[1]
+        prior_rows = (pb.prior_on_first(prior_pdf, rows), len(rows))
+        half = {}
+        for lang, cid in HALF:
+            g = pb.SITE / ("" if lang == "fi" else lang) / f"{cid}.html"
+            v = pb.page_fills(pb.render_chapter(page, g, pb.page_url(lang, g.name), pb.TEXT[lang]["qr"])[1])
+            half[f"{lang}/{cid}"] = [round(x, 2) for x in v[:-1] if x < pb.LOW_PAGE]
         g = pb.SITE / f"{BOLD}.html"
         pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"], probe=lambda p: weights.extend(p.evaluate(WEIGHTS)))
         g = pb.SITE / f"{CHAIN}.html"
@@ -171,6 +184,8 @@ def main():
                 break
     check("no page but the last is left largely empty", len(fills) > 2 and min(fills[:-1]) >= 0.65, str([round(v, 2) for v in fills]))
     check("the running text is in the order of the web page", not order_wrong, str(order_wrong[:4]))
+    check("the Pohjatiedot box starts on the opening page, at least two rows of it", prior_rows[0] >= 2, f"(on page 1, all): {prior_rows}")
+    check("no page before a chapter's last is under half full", not any(half.values()), str(half))
     check("a concept card's bold term is printed bold", weights and set(weights) == {"700"}, str(weights))
     check("making pictures smaller does not make the text smaller", len(text_sizes) == 1, str(text_sizes))
     check("no box title is left alone at the foot of a page", not bare, f"pages {bare}")

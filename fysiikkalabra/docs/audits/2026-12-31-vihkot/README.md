@@ -8,70 +8,70 @@ Vihkot on rakennettu ja tarkistettu, mutta **niitä ei ole julkaistu**. Julkaist
 Koordinaattorin mukaan opettaja hyväksyi uuden asettelun ruutusivuineen (B 1242). Rivi ei ollut tätä kirjoitettaessa vielä
 mainissa; se tarkistetaan ennen julkaisua.
 
-58 osaa (fi ja en; selko-vihkoja ei ole), 2768 → 2708 sivua (vanha = julkaistu `booklets.json`), enintään 15 arkkia osassa ja
+58 osaa (fi ja en; selko-vihkoja ei ole), 2768 → 2700 sivua (vanha = julkaistu `booklets.json`), enintään 15 arkkia osassa ja
 sivumäärä neljällä jaollinen. FY4:n noste on **luku 9, osa 3** (fy4-17). Muiden kuin luvun viimeisten sivujen täytön
-mediaani on 92,2 %, vähintään 80 % täysiä on 83,7 % ja vähintään 65 % täysiä 96,0 %.
+mediaani on 92,2 %, vähintään 80 % täysiä on 84,1 % ja vähintään 65 % täysiä 96,2 %. Alle 50 % täysiä ei ole yhtään.
 
-| Osa | sivut vanha → uusi | täytön mediaani % | alle 50 % (PDF-sivu) |
-|---|---|---|---|
-| FY1-fi-osa1 | 48 → 48 | 94,2 | – |
-| FY1-fi-osa2 | 44 → 40 | 92,0 | – |
-| FY1-en-osa1 | 48 → 52 | 94,0 | 36 (35 %) |
-| FY1-en-osa2 | 44 → 40 | 89,5 | – |
-| FY2-fi-osa1 | 40 → 40 | 87,7 | – |
-| FY2-fi-osa2 | 44 → 44 | 93,2 | – |
-| FY2-en-osa1 | 40 → 40 | 92,6 | – |
-| FY2-en-osa2 | 44 → 44 | 92,4 | – |
-| FY3-fi-osa1 | 44 → 40 | 87,7 | – |
-| FY3-fi-osa2 | 56 → 52 | 92,4 | – |
-| FY3-fi-osa3 | 48 → 44 | 93,1 | – |
-| FY3-fi-osa4 | 36 → 32 | 90,2 | 30 (42 %) |
-| FY3-en-osa1 | 44 → 40 | 91,1 | – |
-| FY3-en-osa2 | 56 → 56 | 89,4 | – |
-| FY3-en-osa3 | 48 → 48 | 91,6 | – |
-| FY3-en-osa4 | 36 → 32 | 95,9 | – |
-| FY4-fi-osa1 | 52 → 36 | 84,3 | – |
-| FY4-fi-osa2 | 44 → 52 | 93,1 | – |
-| FY4-fi-osa3 | 36 → 52 | 94,5 | – |
-| FY4-fi-osa4 | 48 → 48 | 90,6 | – |
-| FY4-en-osa1 | 56 → 36 | 85,2 | – |
-| FY4-en-osa2 | 48 → 52 | 96,3 | – |
-| FY4-en-osa3 | 36 → 56 | 93,5 | – |
-| FY4-en-osa4 | 48 → 48 | 90,4 | – |
-| FY5-fi-osa1 | 56 → 52 | 90,5 | – |
-| FY5-fi-osa2 | 48 → 48 | 94,9 | 15 (49 %) |
-| FY5-fi-osa3 | 44 → 40 | 96,9 | – |
-| FY5-fi-osa4 | 52 → 52 | 92,4 | – |
-| FY5-en-osa1 | 56 → 52 | 90,3 | – |
-| FY5-en-osa2 | 48 → 48 | 95,3 | – |
-| FY5-en-osa3 | 48 → 44 | 91,2 | – |
-| FY5-en-osa4 | 56 → 56 | 91,4 | 17 (46 %) |
-| FY6-fi-osa1 | 56 → 52 | 92,0 | – |
-| FY6-fi-osa2 | 44 → 44 | 93,7 | – |
-| FY6-fi-osa3 | 52 → 52 | 92,1 | 5 (41 %), 30 (36 %) |
-| FY6-fi-osa4 | 40 → 40 | 93,7 | – |
-| FY6-en-osa1 | 56 → 56 | 88,2 | 42 (48 %) |
-| FY6-en-osa2 | 48 → 44 | 92,9 | – |
-| FY6-en-osa3 | 56 → 56 | 91,3 | 5 (43 %), 31 (41 %) |
-| FY6-en-osa4 | 44 → 44 | 92,7 | – |
-| FY7-fi-osa1 | 52 → 52 | 91,5 | 6 (40 %) |
-| FY7-fi-osa2 | 48 → 48 | 92,4 | – |
-| FY7-fi-osa3 | 52 → 48 | 92,4 | – |
-| FY7-fi-osa4 | 56 → 52 | 90,8 | – |
-| FY7-en-osa1 | 52 → 52 | 90,5 | – |
-| FY7-en-osa2 | 52 → 52 | 89,6 | – |
-| FY7-en-osa3 | 52 → 52 | 91,2 | – |
-| FY7-en-osa4 | 56 → 52 | 92,5 | – |
-| FY8-fi-osa1 | 48 → 48 | 93,5 | – |
-| FY8-fi-osa2 | 40 → 40 | 90,1 | – |
-| FY8-fi-osa3 | 52 → 52 | 92,2 | – |
-| FY8-fi-osa4 | 48 → 48 | 93,9 | – |
-| FY8-fi-osa5 | 32 → 32 | 89,3 | – |
-| FY8-en-osa1 | 52 → 52 | 89,4 | – |
-| FY8-en-osa2 | 44 → 40 | 93,3 | – |
-| FY8-en-osa3 | 56 → 56 | 91,3 | – |
-| FY8-en-osa4 | 48 → 48 | 93,0 | – |
-| FY8-en-osa5 | 36 → 32 | 90,5 | – |
+| Osa | sivut vanha → uusi | täytön mediaani % |
+|---|---|---|
+| FY1-fi-osa1 | 48 → 48 | 94,2 |
+| FY1-fi-osa2 | 44 → 40 | 92,0 |
+| FY1-en-osa1 | 48 → 52 | 94,0 |
+| FY1-en-osa2 | 44 → 40 | 89,5 |
+| FY2-fi-osa1 | 40 → 40 | 87,7 |
+| FY2-fi-osa2 | 44 → 44 | 93,2 |
+| FY2-en-osa1 | 40 → 40 | 92,6 |
+| FY2-en-osa2 | 44 → 44 | 92,4 |
+| FY3-fi-osa1 | 44 → 40 | 87,7 |
+| FY3-fi-osa2 | 56 → 52 | 92,4 |
+| FY3-fi-osa3 | 48 → 44 | 93,1 |
+| FY3-fi-osa4 | 36 → 32 | 90,9 |
+| FY3-en-osa1 | 44 → 40 | 91,1 |
+| FY3-en-osa2 | 56 → 56 | 89,4 |
+| FY3-en-osa3 | 48 → 48 | 91,6 |
+| FY3-en-osa4 | 36 → 32 | 95,9 |
+| FY4-fi-osa1 | 52 → 36 | 84,3 |
+| FY4-fi-osa2 | 44 → 52 | 93,1 |
+| FY4-fi-osa3 | 36 → 52 | 94,5 |
+| FY4-fi-osa4 | 48 → 48 | 90,6 |
+| FY4-en-osa1 | 56 → 36 | 85,2 |
+| FY4-en-osa2 | 48 → 52 | 96,3 |
+| FY4-en-osa3 | 36 → 56 | 93,5 |
+| FY4-en-osa4 | 48 → 48 | 90,4 |
+| FY5-fi-osa1 | 56 → 52 | 90,5 |
+| FY5-fi-osa2 | 48 → 48 | 94,1 |
+| FY5-fi-osa3 | 44 → 40 | 96,9 |
+| FY5-fi-osa4 | 52 → 52 | 92,4 |
+| FY5-en-osa1 | 56 → 52 | 90,3 |
+| FY5-en-osa2 | 48 → 48 | 95,3 |
+| FY5-en-osa3 | 48 → 44 | 91,2 |
+| FY5-en-osa4 | 56 → 56 | 91,7 |
+| FY6-fi-osa1 | 56 → 52 | 92,0 |
+| FY6-fi-osa2 | 44 → 44 | 93,7 |
+| FY6-fi-osa3 | 52 → 52 | 90,4 |
+| FY6-fi-osa4 | 40 → 40 | 93,7 |
+| FY6-en-osa1 | 56 → 52 | 88,4 |
+| FY6-en-osa2 | 48 → 44 | 92,9 |
+| FY6-en-osa3 | 56 → 52 | 88,2 |
+| FY6-en-osa4 | 44 → 44 | 92,7 |
+| FY7-fi-osa1 | 52 → 52 | 91,7 |
+| FY7-fi-osa2 | 48 → 48 | 92,4 |
+| FY7-fi-osa3 | 52 → 48 | 92,4 |
+| FY7-fi-osa4 | 56 → 52 | 90,8 |
+| FY7-en-osa1 | 52 → 52 | 90,5 |
+| FY7-en-osa2 | 52 → 52 | 89,6 |
+| FY7-en-osa3 | 52 → 52 | 92,4 |
+| FY7-en-osa4 | 56 → 52 | 92,5 |
+| FY8-fi-osa1 | 48 → 48 | 93,5 |
+| FY8-fi-osa2 | 40 → 40 | 90,1 |
+| FY8-fi-osa3 | 52 → 52 | 92,2 |
+| FY8-fi-osa4 | 48 → 48 | 93,9 |
+| FY8-fi-osa5 | 32 → 32 | 89,3 |
+| FY8-en-osa1 | 52 → 52 | 89,4 |
+| FY8-en-osa2 | 44 → 40 | 93,3 |
+| FY8-en-osa3 | 56 → 56 | 91,3 |
+| FY8-en-osa4 | 48 → 48 | 93,0 |
+| FY8-en-osa5 | 36 → 32 | 90,5 |
 
 ## Tarkistukset (tämä rakennus)
 
@@ -81,11 +81,17 @@ mediaani on 92,2 %, vähintään 80 % täysiä on 83,7 % ja vähintään 65 % t�
 - Kaikkien 58 osan yleiskuvat katsottu (pienet kuvat: asettelu näkyy, tekstiä ei voi lukea niistä).
 - QR-koodeja ja marginaalitarkistinta ei ajettu uudelleen tälle rakennukselle.
 
-## Poikkeamat
+## Aiemmat 14 poikkeamaa, korjattu yleisinä sääntöinä
 
-- 10 keskisivua alle 50 % (`vajaat-sivut.jpg`): sivun jälkeen tuleva lohko (vaihe, kuva tai kortti) ei mahdu loppuun.
-- Neljällä luvulla Pohjatiedot jatkuu avaussivulta seuraavalle (`pohjatiedot-seuraavalla-sivulla.jpg`): FY5 en osa 4 luku 14,
-  FY7 fi ja en osa 1 luku 2, FY7 en osa 3 luku 9. Mahduttaminen vaatisi pienempää tekstiä tai kuvaa.
+- **Pohjatiedot** (4 lukua): laatikko, joka on rivin tai kaksi liian pitkä, ladotaan tiiviimmin rivivälein; muuten se
+  jatkuu rivien välistä seuraavalle sivulle (vähintään kaksi riviä kummallakin). Tekstikokoa ei pienennetä. Jatkuva laatikko
+  jää sivun alareunasta avoimeksi.
+- **Alle puoliksi täysi sivu** (10 sivua): vain silloin piirroksen saa pienentää enintään 20 % (sen tekstit pysyvät
+  vähintään 7,87 pt:ssä, joka on tavallisen 15 %:n pienennyksen alaraja), piirros ja sen alla oleva valokuva saavat jäädä
+  eri sivuille, ja ratkaisun vaihe saa katketa tekstin ja kaavaketjun välistä (ei ketjun sisältä; lyhyt johdantosana kuten
+  "Substitution." pysyy kaavan kanssa).
+- Sivua korkeamman lisäesimerkin kehys on poistettu (fy5-14: kehys jatkui tyhjänä sivun loppuun).
+- `test_print_book.py` tarkistaa Pohjatietojen paikan ja alle puoliksi täydet sivut (fy7-2, fy7-1, en/fy1-3).
 - Lähdesisällöstä ei löytynyt korjattavaa. Tarkistus koski asettelua, ei fysiikkaa eikä kieltä.
 
 ## Korjatut asetteluviat
