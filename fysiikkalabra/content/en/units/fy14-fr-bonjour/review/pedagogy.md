@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ad65fecc08df7ec7
+CONTENT-HASH: e6439e57a95180e2
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - (carried over) the Stop and think box on finlandais/finlandaise is placed after the sounds paragraph, although its answer is in item 1 of the list; its model answer is close to verbatim.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the diff, the phrase tip, the gap-fill line with feedback, the role-play with word bank and starters, the classmate task and the changed check feedback. The rule now says which countries take de and which du, d' or des; the whole phrases in the role-play give students what they need.
+Delta review of one sentence only, on top of the previous PASS, not a full review: the silent-final-letters rule in item 1 of "Sounds for Finnish speakers" in unit.md. A 16–19-year-old beginner can follow it: "in longer words" limits the silent final -e, and the parenthesis gives the two short words the learner meets, je and le, where it is heard. The rest of the paragraph (the examples, the final c, r, f, l and finlandais/finlandaise) still follows on from it.

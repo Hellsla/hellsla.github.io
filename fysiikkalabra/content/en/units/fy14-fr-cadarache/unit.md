@@ -62,18 +62,18 @@ opened in nearby Manosque in 2007 for their children.
   <circle cx="88" cy="39.5" r="9" fill="#1f2933"/>
   <foreignObject x="104" y="27.5" width="117" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$\text{Avignon}$</div></foreignObject>
   <circle cx="721" cy="681.5" r="9" fill="#1f2933"/>
-  <foreignObject x="605" y="637.5" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$\text{Toulon}$</div></foreignObject>
+  <foreignObject x="666" y="615.5" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{Toulon}$</div></foreignObject>
   <path d="M629,208.5 L634.5,223 L650,223.5 L638,233 L642,248 L629,239.5 L616.5,248 L620.5,233 L608.5,223.5 L624,223 Z" fill="#c92a2a" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
-  <foreignObject x="397" y="252.5" width="242" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px;color:#c92a2a">$\text{ITER et Cadarache}$</div></foreignObject>
+  <foreignObject x="537" y="286.5" width="242" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px;color:#c92a2a">$\text{ITER et Cadarache}$</div></foreignObject>
   <foreignObject x="234.5" y="690" width="242" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#2f74b5">$\text{mer Méditerranée}$</div></foreignObject>
   <foreignObject x="259" y="91" width="148" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#2f74b5">$\text{la Durance}$</div></foreignObject>
   <foreignObject x="39.5" y="122" width="117" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#2f74b5">$\text{le Rhône}$</div></foreignObject>
   <foreignObject x="158" y="285.5" width="226" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#2f74b5">$\text{l'étang de Berre}$</div></foreignObject>
   <rect x="44" y="646" width="140" height="10" fill="#1f2933"/>
   <foreignObject x="76.5" y="666" width="75" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$20\ \text{km}$</div></foreignObject>
-  <line x1="722.5" y1="513.5" x2="722.5" y2="440.5" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M722.5,421.5 L731.5,441.5 L713.5,441.5 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <foreignObject x="710.5" y="377.5" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{N}$</div></foreignObject>
+  <line x1="705.5" y1="568" x2="705.5" y2="495" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M705.5,476 L714.5,496 L696.5,496 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="693.5" y="432" width="24" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{N}$</div></foreignObject>
 </svg>
 
 ## Asking for help and finding the way
