@@ -1,6 +1,6 @@
-# Opettajan päätettäväksi: viisi riviä
+# Opettajan päättämät viisi riviä
 
-Näitä ei ole muutettu. Numero viittaa luetteloon `loydokset.json` ja README:n taulukoihin.
+Opettaja hyväksyi ehdotukset 2026-12-30 (B 1220, kohdat 85–89), ja ne on tehty myös englantiin ja selkosuomeen. Numero viittaa luetteloon `loydokset.json` ja README:n taulukoihin.
 
 | Nro | Paikka | Nyt | Ehdotus | Miksi |
 | --- | --- | --- | --- | --- |

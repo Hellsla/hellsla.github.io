@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bdba80fa13fc14e3
+CONTENT-HASH: ea861fa5b3d04145
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-batch delta review: 4500 W : 200 V = 22.5 A is exact; device currents 9.6 + 4.3 + 5.7 = 19.6 A agree with the worked example; the divisor argument is right.
+- Batch delta review of the FY6 language pass, content corrections B 1220: rows 91, 93 and "92 sama asia": a circuit breaker is switched on again only when the overload or fault is removed; very short steps or hopping keep the step voltage small; the current bypasses the shoes when the person touches an earthed object.
+- The rest stands on the previous PASS and was not read again.

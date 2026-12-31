@@ -100,7 +100,7 @@
       "choices": [
         {
           "text": "ISS:n, koska siihen vaikuttaa paljon suurempi gravitaatiovoima.",
-          "feedback": "Mallissa käy toisin: nopeudella $7{,}67\\,\\text{km/s}$ kumpikin kiertää samaa rataa samassa ajassa, noin $92{,}4\\,\\text{min}$:ssa. ISS:ään vaikuttaa todella suurempi voima, $3{,}65\\,\\text{MN}$ eikä $8{,}69\\,\\text{N}$, mutta sen massakin on yhtä monta kertaa suurempi, joten kiihtyvyys on sama."
+          "feedback": "Mallissa käy toisin: nopeudella $7{,}67\\,\\text{km/s}$ kumpikin kiertää samaa rataa samassa ajassa, noin $92{,}4\\,\\text{min}$:ssa. ISS:ään vaikuttaa todella suurempi voima, $3{,}65\\,\\text{MN}$ eikä $8{,}69\\,\\text{N}$, mutta sen massa on suurempi samassa suhteessa, joten kiihtyvyys on sama."
         },
         {
           "text": "Kuutiosatelliitin, koska kevyt kappale pysyy radalla vain suurella nopeudella.",
@@ -299,7 +299,7 @@
             "feedback": "Käytit radan säteenä satelliitin korkeutta maanpinnasta. Taulukon $r$ on jo etäisyys Maan keskipisteestä, joten käytä sitä sellaisenaan: $r = 26\\,560\\,\\text{km}$."
           }
         ],
-        "solution": "**Annettu:** GPS-satelliitin radan säde $r = 26\\,560\\,\\text{km}$ ja kiertoaika $T = 11\\,\\text{h}\\;58\\,\\text{min}$ taulukosta\n\n**Kysytty:** ratanopeus $v$ yksikössä km/s\n\n**Periaate:** Rata on lähes ympyrä, ja satelliitti kulkee tasaisella vauhdilla yhden kierroksen aikana ympyrän kehän $2\\pi r$ kiertoajassa $T$.\n\n**Kaava:** $v = \\dfrac{2\\pi r}{T}$\n\n**Muunnokset:** $r = 26\\,560\\,\\text{km} = 2{,}656 \\cdot 10^{7}\\,\\text{m}$ ja $T = 11 \\cdot 3600\\,\\text{s} + 58 \\cdot 60\\,\\text{s} = 43\\,080\\,\\text{s}$\n\n**Sijoitus:** $v = \\dfrac{2\\pi \\cdot 2{,}656 \\cdot 10^{7}\\,\\text{m}}{43\\,080\\,\\text{s}} = 3873{,}8\\,\\text{m/s} = 3{,}8738\\,\\text{km/s}$\n\n**Vastaus:** $3{,}87\\,\\text{km/s}$, kolme merkitsevää numeroa kuten kiertoajassa $11\\,\\text{h}\\;58\\,\\text{min}$.\n\n**Järkevyys:** GPS-satelliitti on noin neljä kertaa kauempana Maan keskipisteestä kuin ISS ($26\\,560\\,\\text{km} : 6790\\,\\text{km}$ $\\approx 3{,}9$), ja sen nopeus on noin puolet ISS:n nopeudesta $7{,}65\\,\\text{km/s}$. Ympyräradan malli $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ antaa samalle säteelle $3{,}873\\,\\text{km/s}$, lähes saman arvon."
+        "solution": "**Annettu:** GPS-satelliitin radan säde $r = 26\\,560\\,\\text{km}$ ja kiertoaika $T = 11\\,\\text{h}\\;58\\,\\text{min}$ taulukosta\n\n**Kysytty:** ratanopeus $v$ yksikössä km/s\n\n**Periaate:** Rata on lähes ympyrä, ja satelliitti kulkee tasaisella vauhdilla yhden kierroksen aikana ympyrän kehän $2\\pi r$ kiertoajassa $T$.\n\n**Kaava:** $v = \\dfrac{2\\pi r}{T}$\n\n**Muunnokset:** $r = 26\\,560\\,\\text{km} = 2{,}656 \\cdot 10^{7}\\,\\text{m}$ ja $T = 11 \\cdot 3600\\,\\text{s} + 58 \\cdot 60\\,\\text{s} = 43\\,080\\,\\text{s}$\n\n**Sijoitus:** $v = \\dfrac{2\\pi \\cdot 2{,}656 \\cdot 10^{7}\\,\\text{m}}{43\\,080\\,\\text{s}} = 3873{,}8\\,\\text{m/s} = 3{,}8738\\,\\text{km/s}$\n\n**Vastaus:** $3{,}87\\,\\text{km/s}$, kolme merkitsevää numeroa kuten kiertoajassa $11\\,\\text{h}\\;58\\,\\text{min}$.\n\n**Järkevyys:** GPS-satelliitti on noin neljä kertaa niin kaukana Maan keskipisteestä kuin ISS ($26\\,560\\,\\text{km} : 6790\\,\\text{km}$ $\\approx 3{,}9$), ja sen nopeus on noin puolet ISS:n nopeudesta $7{,}65\\,\\text{km/s}$. Ympyräradan malli $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ antaa samalle säteelle $3{,}873\\,\\text{km/s}$, lähes saman arvon."
       }
     },
     {
@@ -312,12 +312,12 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: mitä radalle tapahtui, kun lähtönopeus oli liian pieni tai liian suuri, ja millä nopeudella rata oli ympyrä? Vaikuttiko satelliitin massa rataan, vaikka gravitaatiovoima muuttui? Mikä voima pitää satelliitin ympyräradalla?",
-      "model": "Kun lähtönopeus oli $7{,}00\\,\\text{km/s}$, satelliitti törmäsi Maahan, ja nopeudella $7{,}60\\,\\text{km/s}$ se laskeutui noin $155\\,\\text{km}$:n korkeudelle ja palasi lähtökorkeudelle. Nopeudella $8{,}00\\,\\text{km/s}$ se nousi noin $1700\\,\\text{km}$:n korkeudelle. Ympyrärata syntyi noin nopeudella $7{,}67\\,\\text{km/s}$, jolloin alin ja ylin korkeus olivat lähes samat. Kokeessa 2 kaikki massat kiersivät saman radan noin $92{,}4\\,\\text{min}$:ssa, vaikka gravitaatiovoima kasvoi massan mukana (noin $8{,}7\\,\\text{N}$, $8{,}7\\,\\text{kN}$ ja $3{,}65\\,\\text{MN}$). Satelliittia pitää radallaan Maan gravitaatiovoima, joka on ainoa ja siis kokonaisvoima: ympyräradalla se on juuri ympyräliikkeen vaatima voima $\\tfrac{mv^2}{r}$. Koska molemmat ovat verrannollisia massaan, massa ei vaikuta ratanopeuteen. Arvot ovat mallin arvoja.",
+      "model": "Kun lähtönopeus oli $7{,}00\\,\\text{km/s}$, satelliitti törmäsi Maahan, ja nopeudella $7{,}60\\,\\text{km/s}$ se laskeutui noin $155\\,\\text{km}$:n korkeudelle ja palasi lähtökorkeudelle. Nopeudella $8{,}00\\,\\text{km/s}$ se nousi noin $1700\\,\\text{km}$:n korkeudelle. Ympyrärata syntyi noin nopeudella $7{,}67\\,\\text{km/s}$, jolloin alin ja ylin korkeus olivat lähes samat. Kokeessa 2 kaikki massat kiersivät saman radan noin $92{,}4\\,\\text{min}$:ssa, vaikka gravitaatiovoima kasvoi massan mukana (noin $8{,}7\\,\\text{N}$, $8{,}7\\,\\text{kN}$ ja $3{,}65\\,\\text{MN}$). Satelliittia pitää radallaan Maan gravitaatiovoima, joka on ainoa voima ja siis kokonaisvoima: ympyräradalla se on juuri ympyräliikkeen vaatima voima $\\tfrac{mv^2}{r}$. Koska sekä gravitaatiovoima että ympyräliikkeen vaatima voima ovat verrannollisia massaan, massa ei vaikuta ratanopeuteen. Arvot ovat mallin arvoja.",
       "criteria": [
-        "Vastaus kertoo, että liian pienellä nopeudella satelliitti laskeutui tai törmäsi Maahan ja liian suurella nousi kauemmas.",
-        "Vastauksessa on omista lukemista ympyräradan nopeus, noin $7{,}7\\,\\text{km/s}$ $400\\,\\text{km}$:n korkeudella.",
-        "Vastaus kertoo, että massa ei muuttanut rataa eikä kiertoaikaa, vaikka voima muuttui.",
-        "Vastaus nimeää gravitaatiovoiman ainoaksi voimaksi, joka toimii ympyräliikkeen kokonaisvoimana kohti Maan keskipistettä."
+        "Kerroin, että liian pienellä nopeudella satelliitti laskeutui tai törmäsi Maahan ja liian suurella nousi kauemmas.",
+        "Kirjoitin omien lukemieni perusteella ympyräradan nopeuden, noin $7{,}7\\,\\text{km/s}$ $400\\,\\text{km}$:n korkeudella.",
+        "Kerroin, että massa ei muuttanut rataa eikä kiertoaikaa, vaikka voima muuttui.",
+        "Nimesin gravitaatiovoiman ainoaksi voimaksi, joka toimii ympyräliikkeen kokonaisvoimana kohti Maan keskipistettä."
       ]
     },
     {
@@ -351,7 +351,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja teoriaan. Palaa sitten alun kysymykseen: mikä pitää ISS:n radallaan, ja miksi astronautit leijuvat sen sisällä?",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja teoriaan. Palaa sitten alun kysymykseen: mikä pitää ISS:n radallaan, ja miksi astronautit leijuvat sen sisällä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2",
@@ -426,16 +426,16 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Ratanopeus ja etäisyys",
-      "prompt": "Satelliitti A kiertää Maata ympyrärataa, jonka säde on $r$. Satelliitti B kiertää ympyrärataa, jonka säde on $4r$. Miten B:n ratanopeus vertautuu A:n ratanopeuteen?",
+      "prompt": "Satelliitti A kiertää Maata ympyrärataa, jonka säde on $r$. Satelliitti B kiertää ympyrärataa, jonka säde on $4r$. Kuinka suuri B:n ratanopeus on A:n ratanopeuteen verrattuna?",
       "choices": [
         {
           "text": "B:n ratanopeus on puolet A:n ratanopeudesta.",
           "correct": true,
-          "feedback": "Oikein. $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, joten kun säde kasvaa nelinkertaiseksi, nopeus muuttuu tekijällä $\\tfrac{1}{\\sqrt{4}} = \\tfrac{1}{2}$."
+          "feedback": "Oikein. $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, joten kun säde kasvaa nelinkertaiseksi, B:n nopeus on $\\tfrac{1}{\\sqrt{4}} = \\tfrac{1}{2}$ A:n nopeudesta."
         },
         {
           "text": "B:n ratanopeus on neljäsosa A:n ratanopeudesta.",
-          "feedback": "Neljäsosa tulisi, jos nopeus olisi kääntäen verrannollinen säteeseen. Ratanopeus on kuitenkin $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, joten säteen nelinkertaistuminen pienentää nopeutta tekijällä $\\tfrac{1}{\\sqrt{4}} = \\tfrac{1}{2}$."
+          "feedback": "Neljäsosa tulisi, jos nopeus olisi kääntäen verrannollinen säteeseen. Ratanopeus on kuitenkin $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, joten kun säde nelinkertaistuu, nopeus on $\\tfrac{1}{\\sqrt{4}} = \\tfrac{1}{2}$ alkuperäisestä."
         },
         {
           "text": "B:n ratanopeus on kaksinkertainen, koska sen rata on pidempi.",
@@ -496,7 +496,7 @@
           "key": "fbd_representation",
           "detail": "nopeus ja kiihtyvyys ovat ohuina nuolina kappaleen vieressä, eivät voimina"
         },
-        "Selitys kertoo, että gravitaatio kääntää nopeuden suuntaa mutta sivuttainen nopeus pitää satelliitin samalla etäisyydellä Maan keskipisteestä."
+        "Kerroin, että gravitaatio kääntää nopeuden suuntaa mutta sivuttainen nopeus pitää satelliitin samalla etäisyydellä Maan keskipisteestä."
       ]
     },
     {

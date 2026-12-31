@@ -116,7 +116,7 @@ def plants():
     """The page's figure with more space between the rows, so a plant's heat arrow is not read as feeding the next one."""
     f = Fig("kal26-pl", 406, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
             "akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. "
-            "Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää "
+            "Uraanin ydinenergialla tuotetaan höyryä reaktorissa ja polttoaineen kemiallisella energialla kattilassa, ja höyry pyörittää "
             "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta "
             "lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa.")
     rows = [("vesi", "vesiturbiini", True), ("tuuli", "roottori", True), ("säteily", "aurinkopaneeli", False),

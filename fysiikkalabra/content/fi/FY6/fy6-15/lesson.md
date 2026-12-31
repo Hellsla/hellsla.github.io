@@ -25,7 +25,7 @@ Kodin sähköt jaetaan sähkökeskuksessa ryhmiin. Jokaisella ryhmällä on oma 
   <foreignObject x="190" y="301.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I = I_1 + I_2 + I_3$</div></foreignObject>
 </svg>
 
-Ryhmäjohdon johtimilla on pieni resistanssi, ja niissä kehittyy lämpöteho $P = RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*): kun virta kaksinkertaistuu, johdon lämpöteho nelinkertaistuu. Sulakkeen koko valitaan johdon mukaan: johto määrää, kuinka suuren virran sulake saa päästää läpi. Jos virta on pitkään suurempi, johto ja sen liitokset kuumenevat, eriste vaurioituu ja voi syttyä tulipalo. Sulake katkaisee virran ennen sitä. Pieni ylikuorma voi jatkua pitkäänkin, mutta mitä suurempi ylivirta on, sitä nopeammin sulake toimii; oikosulussa virta katkeaa sekunnin murto-osassa. Tulppasulakkeessa ohut lanka sulaa omasta lämpenemisestään, johdonsuojakatkaisija taas laukeaa ja käännetään takaisin päälle. Palanutta sulaketta ei koskaan korvata suuremmalla.
+Ryhmäjohdon johtimilla on pieni resistanssi, ja niissä kehittyy lämpöteho $P = RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*): kun virta kaksinkertaistuu, johdon lämpöteho nelinkertaistuu. Sulakkeen koko valitaan johdon mukaan: johto määrää, kuinka suuren virran sulake saa päästää läpi. Jos virta on pitkään suurempi, johto ja sen liitokset kuumenevat ja eriste vaurioituu, ja seurauksena voi olla tulipalo. Sulake katkaisee virran ennen sitä. Pieni ylikuorma voi jatkua pitkäänkin, mutta mitä suurempi ylivirta on, sitä nopeammin sulake toimii; oikosulussa virta katkeaa sekunnin murto-osassa. Tulppasulakkeessa ohut lanka kuumenee ja sulaa. Johdonsuojakatkaisija taas laukeaa, ja sen voi kääntää takaisin päälle, kun ylikuorma tai vika on poistettu. Palanutta sulaketta ei koskaan korvata suuremmalla.
 
 ```pysahdy
 Ryhmäjohdon virta kasvaa kolminkertaiseksi. Kuinka moninkertaiseksi johdon lämpöteho kasvaa?
@@ -62,7 +62,7 @@ Pesukoneen tai vedenkeittimen johtava metallirunko on kytketty pistotulpan kautt
 </svg>
 
 ### Suojausluokat kertovat, miten laite suojaa käyttäjää
-Laitteen kilvessä on sen **suojausluokan** merkki. Suojausluokan I laitteessa on johtava runko, joka on suojamaadoitettu, ja sen pistotulpassa on maadoituskoskettimet. Suojausluokan II laitteessa ei ole maadoitusta: jännitteiset osat on erotettu käyttäjästä kaksinkertaisella tai vahvistetulla eristyksellä, ja pistotulppa on usein litteä. Suojausluokan III laite toimii pienellä suojajännitteellä, enintään $50\,\text{V}$ vaihtojännitteellä tai $120\,\text{V}$ tasajännitteellä, joka tulee turvamuuntajasta tai akusta. Tavallisissa oloissa sen kosketus ei aiheuta vaarallista virtaa.
+Laitteen kilvessä on sen **suojausluokan** merkki. Suojausluokan I laitteessa on johtava runko, joka on suojamaadoitettu, ja sen pistotulpassa on maadoituskoskettimet. Suojausluokan II laitteessa ei ole maadoitusta: jännitteiset osat on erotettu käyttäjästä kaksinkertaisella tai vahvistetulla eristyksellä, ja pistotulppa on usein litteä. Suojausluokan III laite toimii pienellä suojajännitteellä, enintään $50\,\text{V}$:n vaihtojännitteellä tai $120\,\text{V}$:n tasajännitteellä, joka tulee turvamuuntajasta tai akusta. Tavallisissa oloissa sen jännitteisen osan koskettaminen ei aiheuta vaarallista virtaa.
 
 <svg data-fig="luokat" viewBox="0 0 600 300" role="img" aria-label="Suojausluokkien merkit kolmessa sarakkeessa. Vasemmalla luokka I: maadoitusmerkki, eli pystyviiva ja kolme lyhenevää vaakaviivaa, ympyrän sisällä; suojamaadoitus, esimerkiksi pesukone. Keskellä luokka II: kaksi sisäkkäistä neliötä; kaksoiseristys, esimerkiksi hiustenkuivaaja. Oikealla luokka III: vinoneliö, jonka sisällä on roomalainen numero kolme; suojajännite, esimerkiksi akkuporakone." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-15-luokat.webp" x="15.6" y="6" width="576.9" height="299.3" preserveAspectRatio="none"/>
@@ -96,7 +96,7 @@ Sulake ei huomaa ihmisen kautta kulkevaa virtaa: sen nimellisvirta on ampeereja,
   <foreignObject x="420" y="17.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$I_\text{L} - I_\text{N} = I_\text{v}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy6/residual-current-device.webp" alt="Valkoinen nelinapainen vikavirtasuoja mustalla taustalla: keltainen TEST-painike, musta vipu ja ruuviliittimet ylä- ja alareunassa; kyljessä on merkinnät jännitteestä, laukaisuvirrasta ja nimellisvirrasta."><figcaption>Vikavirtasuoja. Merkintä $I_{\Delta n} = 0{,}03\,\text{A}$ kertoo, että suoja katkaisee virran, kun vaihe- ja nollajohtimen virtojen ero on $30\,\text{mA}$. Keltaisesta TEST-painikkeesta suojan toiminta kokeillaan säännöllisesti.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy6/residual-current-device.webp" alt="Valkoinen nelinapainen vikavirtasuoja mustalla taustalla: keltainen TEST-painike, musta vipu ja ruuviliittimet ylä- ja alareunassa; kyljessä on merkinnät jännitteestä, laukaisuvirrasta ja nimellisvirrasta."><figcaption>Vikavirtasuoja. Merkintä $I_{\Delta n} = 0{,}03\,\text{A}$ kertoo, että suoja katkaisee virran, kun vaihe- ja nollajohtimen virtojen ero on $30\,\text{mA}$. Suojan toiminta kokeillaan säännöllisesti painamalla keltaista TEST-painiketta.</figcaption></figure>
 
 Vikavirtasuoja ei estä kaikkia iskuja. Jos ihminen koskettaa yhtä aikaa vaihejohdinta ja nollajohdinta, virta palaa nollajohdinta pitkin, eikä vaihe- ja nollajohtimen virtojen välille synny eroa. Siksi jännitteisiin osiin ei kosketa, vaikka ryhmässä olisi vikavirtasuoja.
 
@@ -114,7 +114,7 @@ Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jop
 
 Lintu voi istua paljaalla johtimella, koska sen molemmat jalat ovat lähes samassa potentiaalissa: jalkojen välinen potentiaaliero on hyvin pieni, joten linnun kautta kulkee vain erittäin pieni virta. Vaara syntyy, kun keho yhdistää kaksi eri potentiaalissa olevaa kohtaa, esimerkiksi johtimen ja maan.
 
-Jos johdin putoaa maahan, virta leviää maaperään. Maan potentiaali on suurin kosketuskohdassa ja pienenee etäisyyden kasvaessa, joten eri kohtien välillä on jännite. Ihmisen jalkojen välistä jännitettä kutsutaan **askeljännitteeksi**: se on sitä suurempi, mitä lähempänä kosketuskohtaa ollaan ja mitä pidempi askel on. Pudonneen johtimen luota poistutaan lyhyin askelin jalat yhdessä tai tasajalkaa hyppien, johdinta ei lähestytä, ja vahingosta ilmoitetaan hätänumeroon $112$.
+Jos johdin putoaa maahan, virta leviää maaperään. Maan potentiaali on suurin kosketuskohdassa ja pienenee etäisyyden kasvaessa, joten eri kohtien välillä on jännite. Ihmisen jalkojen välistä jännitettä kutsutaan **askeljännitteeksi**: se on sitä suurempi, mitä lähempänä kosketuskohtaa ollaan ja mitä pidempi askel on. Pudonneen johtimen luota poistutaan hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin, tai tasajalkaa hyppien, johdinta ei lähestytä, ja vahingosta ilmoitetaan hätänumeroon $112$.
 
 <svg data-fig="askel" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: maahan pudonnut sähköjohto ja askeljännite. Vasemmalla puupylväs, jonka katkennut johdin on pudonnut maahan; putoamiskohdassa on kipinä. Maan sisällä putoamiskohdan ympärillä on sisäkkäisiä katkoviivakaaria, joilla potentiaali on sama; väri vaalenee punertavasta hiekanväriseksi kauemmas mentäessä, ja nuoli kertoo, että potentiaali pienenee. Keskellä ihminen ottaa pitkän askeleen: hänen jalkansa ovat eri kaarilla, ja jalkojen välillä on askeljännite U askel. Oikealla ihminen seisoo jalat yhdessä, ja hänen jalkojensa välinen jännite on lähes nolla." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-15-askel.webp" x="0" y="0" width="600" height="351.2" preserveAspectRatio="none"/>
@@ -135,7 +135,7 @@ Ryhmän laitteet ovat rinnan samassa jännitteessä, joten jokaisen laitteen vir
 ```latex
 I = \frac{P_1 + P_2 + P_3 + \dots}{U}
 ```
-missä $I$ on ryhmäjohdon kokonaisvirta ($\text{A}$), $P_1, P_2, \dots$ samaan aikaan päällä olevien laitteiden tehot ($\text{W}$) ja $U$ verkkojännite $230\,\text{V}$. Se on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tässä kurssissa niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Ryhmä ei ole ylikuormitettu, kun $I$ on enintään sulakkeen nimellisvirta $I_\text{s}$. Laitteiden yhteisteho saa siis olla $10\,\text{A}$:n ryhmässä enintään $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ ja $16\,\text{A}$:n ryhmässä $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$.
+missä $I$ on ryhmäjohdon kokonaisvirta ($\text{A}$), $P_1, P_2, \dots$ samaan aikaan päällä olevien laitteiden tehot ($\text{W}$) ja $U$ verkkojännite $230\,\text{V}$. Verkkojännite on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tällä kurssilla niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Ryhmä ei ole ylikuormitettu, kun $I$ on enintään sulakkeen nimellisvirta $I_\text{s}$. Laitteiden yhteisteho saa siis olla $10\,\text{A}$:n ryhmässä enintään $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ ja $16\,\text{A}$:n ryhmässä $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$.
 
 ```pysahdy
 Samassa ryhmässä ovat päällä silitysrauta ($1{,}1\,\text{kW}$) ja kahvinkeitin ($0{,}70\,\text{kW}$). Kuinka suuri on ryhmäjohdon virta?
@@ -152,7 +152,7 @@ missä $I$ on kehon läpi kulkeva virta ($\text{A}$), $U$ kosketusjännite eli j
 
 Kehon resistanssi ei ole vakio. Suurin osa siitä on ihossa, ja se riippuu ihon kosteudesta, kosketuspinnan koosta, virran reitistä ja jännitteestä. Kuivalla iholla ja eristävillä kengillä virtatien resistanssi voi olla satoja kilo-ohmeja. Märkä tai hikinen iho, suuri kosketuspinta ja paljaat jalat märällä lattialla pienentävät sen noin kilo-ohmiin, jolloin $230\,\text{V}$:n kosketusjännite antaa virran $230\,\text{V} : 1\,\text{k}\Omega \approx 230\,\text{mA}$. Kehon sisäosien resistanssi on vain satojen ohmien luokkaa.
 
-Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla mihinkään muuhun maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen: silloin virta kulkee kenkien ohi. Kenkiä ei saa pitää sähköiskulta suojaavana varusteena.
+Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla mihinkään maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen. Jos hän koskee, virta kulkee kenkien ohi. Kenkiä ei saa pitää sähköiskulta suojaavana varusteena.
 
 | $I$ (noin) | vaikutus |
 | --- | --- |
@@ -161,7 +161,7 @@ Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva
 | $30\,\text{mA}$ | hengitys vaikeutuu |
 | yli $50\,\text{mA}$ | kammiovärinän vaara |
 
-Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti: se on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin; lyhyempi isku vaatii suuremman virran.
+Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta supistaa lihakset niin, ettei otetta välttämättä saa irti: se on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin; lyhyempi isku vaatii suuremman virran.
 
 Taulukko koskee kodin $50\,\text{Hz}$:n vaihtovirtaa. Vikavirtasuojan tavallinen laukaisuvirta $30\,\text{mA}$ on valittu niin, että suoja katkaisee virran yleensä ennen kuin se ehtii aiheuttaa kammiovärinää. Arvot ovat suuntaa antavia, ja ne perustuvat kansainvälisen standardin IEC 60479-1 kuvaamiin virran vaikutuksiin aikuiseen. Vaikutus riippuu myös virran kestosta ja reitistä sekä ihmisestä, eikä mitään virtaa voi pitää varmasti turvallisena.
 
@@ -238,7 +238,7 @@ I &= \frac{P_1 + P_2 + P_3}{U} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Laitteiden omat virrat ovat $9{,}6\,\text{A}$, $4{,}3\,\text{A}$ ja $5{,}7\,\text{A}$, ja niiden summa on sama $19{,}6\,\text{A}$. Arvio $4500\,\text{W} : 200\,\text{V} = 22{,}5\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Yksikään laite ei yksin ylitä $16\,\text{A}$:ä; vain yhteinen virta ylittää.
+**Järkevyys.** Laitteiden omat virrat ovat $9{,}6\,\text{A}$, $4{,}3\,\text{A}$ ja $5{,}7\,\text{A}$, ja niiden summa on sama $19{,}6\,\text{A}$. Arvio $4500\,\text{W} : 200\,\text{V} = 22{,}5\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Minkään laitteen virta ei yksin ylitä $16\,\text{A}$:a; vasta yhteinen virta ylittää sen.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että sulake suojaa ihmistä sähköiskulta. Sulake suojaa johtoja: sen nimellisvirta on $10\,\text{A}$ tai $16\,\text{A}$, kun taas jo noin $50\,\text{mA}$:n virta kehon läpi voi aiheuttaa sydämen kammiovärinän. Sulake ei huomaa ihmisen kautta kulkevaa niin pientä virtaa lainkaan. Ihmistä se suojaa vain yhdessä suojamaadoituksen kanssa: runkoviassa suuri vikavirta kulkee suojajohdinta pitkin takaisin sähkönsyöttöön, ja sulake katkaisee sen. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta.

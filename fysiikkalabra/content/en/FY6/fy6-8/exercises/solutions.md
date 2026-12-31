@@ -198,10 +198,10 @@ Nor is the internal resistance infinite even though the current is zero, because
 
 ## fy6-8-L3-04
 **Given:** the measured points of the table at currents $0.10\,\text{A}$ … $0.50\,\text{A}$: the terminal voltage of the new battery decreases from $1.56\,\text{V}$ to $1.46\,\text{V}$ and that of the aged battery from $1.41\,\text{V}$ to $0.97\,\text{V}$ (example data); load resistance $R = 2.0\,\Omega$
-**Find:** a) $E$ and $R_\text{s}$ of each battery; b) the share of the electric power produced by the aged battery that is converted into the internal energy of the battery, as a percentage; c) the power delivered to the resistor at the resistances $0.55\,\Omega$, $1.1\,\Omega$, $2.2\,\Omega$ and $4.4\,\Omega$, and the load with the greatest power
+**Find:** a) $E$ and $R_\text{s}$ of each battery; b) the share of the electrical energy produced by the aged battery that is converted into the internal energy of the battery, as a percentage; c) the power delivered to the resistor at the resistances $0.55\,\Omega$, $1.1\,\Omega$, $2.2\,\Omega$ and $4.4\,\Omega$, and the load with the greatest power
 **Principle:** The terminal voltage of both batteries follows the model $U = E - R_\text{s} I$, so the intercept of the fitted line on the vertical axis is $E$ and the slope is $-R_\text{s}$.
 
-Under load the current is $I = E : (R + R_\text{s})$. The power produced by the battery is $P = EI$, the power converted in the internal resistance is $R_\text{s} I^2$ and the power in the load is $RI^2$.
+Under load the current is $I = E : (R + R_\text{s})$. The power produced by the battery is $P = EI$, the power of the internal resistance is $R_\text{s} I^2$ and the power in the load is $RI^2$.
 
 The expression for power comes from the formula for electric power (chapter *Electric power and heating of a resistor*).
 **Reading the graph:** The line of the new battery passes through the points $(0.10\,\text{A};\ 1.56\,\text{V})$ and $(0.50\,\text{A};\ 1.46\,\text{V})$ and that of the aged battery through the points $(0.10\,\text{A};\ 1.41\,\text{V})$ and $(0.50\,\text{A};\ 0.97\,\text{V})$. The points of both lie on the line or at most $0.01\,\text{V}$ from it.
@@ -219,8 +219,8 @@ c) For the aged battery ($E = 1.52\,\text{V}$, $R_\text{s} = 1.10\,\Omega$): $R 
 
 The share converted into the internal energy of the battery: $R = 1.1\,\Omega$: $\dfrac{1.10\,\Omega}{2.2\,\Omega} = 0.50$.
 **Answer:** In the answer box: $35\,\%$. a) New battery: $E = 1.58\,\text{V}$, $R_\text{s} = 0.25\,\Omega$; aged battery: $E = 1.52\,\text{V}$, $R_\text{s} = 1.1\,\Omega$.
-b) For the answer box: about $35\,\%$ of the power produced by the aged battery is converted into the internal energy of the battery, two significant figures like the precision of the load $2.0\,\Omega$. For the new battery the share is only about $11\,\%$, because its internal resistance $0.25\,\Omega$ is much smaller.
-c) The power is greatest, about $0.53\,\text{W}$, with the load $1.1\,\Omega$, which is equal to the internal resistance. Then half of the power produced is converted into the internal energy of the battery.
+b) For the answer box: about $35\,\%$ of the electrical energy produced by the aged battery is converted into the internal energy of the battery, two significant figures like the precision of the load $2.0\,\Omega$. For the new battery the share is only about $11\,\%$, because its internal resistance $0.25\,\Omega$ is much smaller.
+c) The power is greatest, about $0.53\,\text{W}$, with the load $1.1\,\Omega$, which is equal to the internal resistance. Then half of the electrical energy produced by the battery is converted into the internal energy of the battery.
 **Reasonableness:** The powers match: $0.264\,\text{W} + 2.0\,\Omega \cdot (0.490\,\text{A})^2 = 0.264\,\text{W} + 0.481\,\text{W} = 0.745\,\text{W}$, as the power produced. The source voltage of the aged battery is only slightly smaller than that of the new one, but the internal resistance is more than four times as large, and so it heats up much more and gives less power to the load.
 
 The maximum of the power is gentle, as the values $0.47\,\text{W}$, $0.53\,\text{W}$ and $0.47\,\text{W}$ show, but even at the greatest power half of the energy is wasted, so in devices the load is usually chosen larger than $R_\text{s}$.

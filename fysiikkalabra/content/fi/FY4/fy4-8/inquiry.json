@@ -29,7 +29,7 @@
     {
      "text": "Liike-energia nelinkertaistuu.",
      "correct": true,
-     "feedback": "Oikein. Liike-energia on verrannollinen nopeuden neliöön, joten kaksinkertainen nopeus antaa $2^2 = 4$ kertaa suuremman liike-energian (luku *Liike-energia, potentiaalienergia ja mekaaninen energia*)."
+     "feedback": "Oikein. Liike-energia on verrannollinen nopeuden neliöön, joten kaksinkertainen nopeus antaa $2^2 = 4$ kertaa niin suuren liike-energian (luku *Liike-energia, potentiaalienergia ja mekaaninen energia*)."
     },
     {
      "text": "Liike-energia kaksinkertaistuu.",
@@ -56,7 +56,7 @@
     {
      "text": "Nopeus pysyy samana.",
      "correct": true,
-     "feedback": "Oikein. Mallin arvoissa nopeus pohjalla on $14{,}0\\,\\text{m/s}$ kaikilla massoilla. Raskaammalla vaunulla on alussa kaksinkertainen potentiaalienergia, ja sen liikuttamiseen tarvitaan kaksinkertainen liike-energia. Massa supistuu pois."
+     "feedback": "Oikein. Mallin arvoissa nopeus pohjalla on $14{,}0\\,\\text{m/s}$ kaikilla massoilla. Raskaammalla vaunulla on alussa kaksinkertainen potentiaalienergia, mutta se tarvitsee samaan nopeuteen myös kaksinkertaisen liike-energian. Massa supistuu pois."
     },
     {
      "text": "Täysi vaunu on nopeampi, koska suurempi paino vetää sitä voimakkaammin.",
@@ -64,7 +64,7 @@
     },
     {
      "text": "Tyhjä vaunu on nopeampi, koska kevyt kappale on helpompi saada vauhtiin.",
-     "feedback": "Kevyttä vaunua on helpompi kiihdyttää, mutta sitä myös kiihdyttää pienempi paino. Kevyellä vaunulla on alussa vähemmän potentiaalienergiaa, ja se riittää samaan nopeuteen. Mallin arvoissa nopeus on pohjalla $14{,}0\\,\\text{m/s}$ massasta riippumatta."
+     "feedback": "Kevyttä vaunua on helpompi kiihdyttää, mutta myös sitä kiihdyttävä paino on pienempi. Kevyellä vaunulla on alussa vähemmän potentiaalienergiaa, ja se riittää samaan nopeuteen. Mallin arvoissa nopeus on pohjalla $14{,}0\\,\\text{m/s}$ massasta riippumatta."
     }
    ]
   },
@@ -137,7 +137,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 1: vaunun massa",
-   "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee lähtökorkeuden $10\\,\\text{m}$ ja kaarevan radan ilman vastusvoimaa. Muuta vain vaunun massaa. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun vaunu on pysähtynyt.",
+   "intro": "Testaa ensimmäinen ennuste. Paina *Alkutila*: lähtökorkeus on $10\\,\\text{m}$ ja rata on kaareva, eikä vastusvoimaa ole. Muuta vain vaunun massaa. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun vaunu on pysähtynyt.",
    "initial": {
     "h1": 10,
     "F": 0,
@@ -186,7 +186,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 2: vastusvoima",
-   "intro": "Testaa toinen ennuste. Alkutila valitsee lähtökorkeuden $10\\,\\text{m}$, massan $400\\,\\text{kg}$ ja kaarevan radan. Muuta vain vastusvoimaa $F_\\text{vast}$, esimerkiksi arvoihin $0$, $100$ ja $200\\,\\text{N}$. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun vaunu on pysähtynyt. Laske jokaiselta riviltä tulo $F_\\text{vast}\\,s$ ja vertaa sitä mekaanisen energian muutokseen.",
+   "intro": "Testaa toinen ennuste. Paina *Alkutila*: lähtökorkeus on $10\\,\\text{m}$, massa on $400\\,\\text{kg}$ ja rata on kaareva. Muuta vain vastusvoimaa $F_\\text{vast}$, esimerkiksi arvoihin $0$, $100$ ja $200\\,\\text{N}$. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun vaunu on pysähtynyt. Laske jokaiselta riviltä tulo $F_\\text{vast}\\,s$ ja vertaa sitä mekaanisen energian muutokseen.",
    "initial": {
     "h1": 10,
     "m": "400",
@@ -269,7 +269,7 @@
    "type": "experiment",
    "title": "Koe 3: radan muoto",
    "optional": true,
-   "intro": "Testaa kolmas ennuste. Alkutila valitsee lähtökorkeuden $10\\,\\text{m}$, massan $400\\,\\text{kg}$ ja vastusvoiman $0\\,\\text{N}$. Muuta vain radan muotoa. Paina *Käynnistä* ja kirjaa mittaus kummallakin radalla.",
+   "intro": "Testaa kolmas ennuste. Paina *Alkutila*: lähtökorkeus on $10\\,\\text{m}$, massa on $400\\,\\text{kg}$ ja vastusvoima on $0\\,\\text{N}$. Muuta vain radan muotoa. Paina *Käynnistä* ja kirjaa mittaus kummallakin radalla.",
    "initial": {
     "h1": 10,
     "m": "400",
@@ -325,12 +325,12 @@
    ],
    "prompt": "Selitä simulaation lukemien avulla, milloin vaunun mekaaninen energia säilyy ja kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole. Mainitse myös, mihin mekaaninen energia muuttuu vastusvoiman vaikuttaessa.",
    "criteria": [
-    "Vastaus kertoo, että ilman vastusvoimaa vaunu nousi lähtökorkeudelle eli mekaaninen energia säilyi.",
-    "Vastaus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran, ja käyttää omaa simulaation lukemien riviä.",
-    "Vastaus selittää massan merkityksettömyyden sillä, että sekä potentiaalienergia että liike-energia ovat verrannollisia massaan.",
-    "Vastaus kertoo, että hävinnyt mekaaninen energia muuttui sisäenergiaksi eikä kadonnut."
+    "Kerroin, että ilman vastusvoimaa vaunu nousi lähtökorkeudelle eli mekaaninen energia säilyi.",
+    "Kerroin, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran, ja käytin omaa simulaation lukemien riviä.",
+    "Perustelin, ettei massa vaikuta nopeuteen: sekä potentiaalienergia että liike-energia ovat verrannollisia massaan.",
+    "Kerroin, että mekaanista energiaa muuttui sisäenergiaksi eikä energiaa kadonnut."
    ],
-   "model": "Kokeessa 1 vastusvoimaa ei ollut. Mallin arvoissa nopeus pohjalla oli $14{,}0\\,\\text{m/s}$ sekä $400\\,\\text{kg}$:n että $800\\,\\text{kg}$:n vaunulla, ja vaunu nousi takaisin $10{,}0\\,\\text{m}$:n korkeuteen: mekaaninen energia säilyi. Massa ei vaikuta, koska yhtälön $mgh = \\tfrac{1}{2} mv^2$ molemmat puolet ovat verrannollisia massaan, joten $v = \\sqrt{2gh}$. Kokeessa 2 vastusvoima $200\\,\\text{N}$ vaikutti $45{,}9\\,\\text{m}$:n matkan, ja mekaaninen energia pieneni $9{,}19\\,\\text{kJ}$, mikä sopii tuloon $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} \\approx 9{,}2\\,\\text{kJ}$. Vaunu nousi vain $7{,}66\\,\\text{m}$:n korkeuteen. Mekaaninen energia pienenee siis vastusvoiman tekemän työn verran, $\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$. Hävinnyt mekaaninen energia muuttui pyörien, kiskojen ja ilman sisäenergiaksi."
+   "model": "Kokeessa 1 vastusvoimaa ei ollut. Mallin arvoissa nopeus pohjalla oli $14{,}0\\,\\text{m/s}$ sekä $400\\,\\text{kg}$:n että $800\\,\\text{kg}$:n vaunulla, ja vaunu nousi takaisin $10{,}0\\,\\text{m}$:n korkeuteen: mekaaninen energia säilyi. Massa ei vaikuta, koska yhtälön $mgh = \\tfrac{1}{2} mv^2$ molemmat puolet ovat verrannollisia massaan, joten $v = \\sqrt{2gh}$. Kokeessa 2 vastusvoima $200\\,\\text{N}$ vaikutti $45{,}9\\,\\text{m}$:n matkan, ja mekaaninen energia pieneni $9{,}19\\,\\text{kJ}$, mikä sopii tuloon $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} \\approx 9{,}2\\,\\text{kJ}$. Vaunu nousi vain $7{,}66\\,\\text{m}$:n korkeuteen. Mekaaninen energia pienenee siis vastusvoiman tekemän työn verran, $\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$. Vastusvoiman tekemän työn verran mekaanista energiaa muuttui pyörien, kiskojen ja ilman sisäenergiaksi."
   },
   {
    "id": "theory",
@@ -440,7 +440,7 @@
     },
     {
      "text": "Ylös heitetyn pallon nopeus, koska se putoaa korkeammalta.",
-     "feedback": "Ylös heitetty pallo nousee korkeammalle, mutta sen liike-energia muuttuu ensin potentiaalienergiaksi ja takaisin. Parvekkeen kohdalla se kulkee alaspäin samalla nopeudella, jolla se heitettiin. Kaikkien pallojen nopeus on maassa sama."
+     "feedback": "Ylös heitetty pallo nousee korkeammalle, mutta sen liike-energia muuttuu ensin potentiaalienergiaksi ja sitten takaisin liike-energiaksi. Parvekkeen kohdalla se kulkee alaspäin samalla nopeudella, jolla se heitettiin. Kaikkien pallojen nopeus on maassa sama."
     }
    ]
   },
@@ -481,10 +481,10 @@
    "title": "3. Selitä",
    "prompt": "Selitä energian avulla, miksi perinteisen ketjuhissillä toimivan vuoristoradan ensimmäinen mäki on yleensä korkein ja myöhemmät mäet ovat sitä matalampia. Mihin junan mekaaninen energia matkan aikana menee?",
    "criteria": [
-    "Vastaus kertoo, että ketjuhissin tekemä työ antaa junalle sen mekaanisen energian ja että sen jälkeen mikään ei lisää sitä.",
-    "Vastaus kertoo, että ilman häviöitä juna pääsisi enintään lähtökorkeudelle, koska mekaaninen energia säilyy, ja että myöhemmän mäen on oltava tätä matalampi, jotta huipulla jää liike-energiaa.",
-    "Vastaus kertoo, että vierimisvastus ja ilmanvastus tekevät negatiivista työtä, joka kasvaa kuljetun matkan mukana, joten mekaaninen energia pienenee koko ajan.",
-    "Vastaus kertoo, että mekaaninen energia muuttuu sisäenergiaksi eikä katoa."
+    "Kerroin, että ketjuhissin tekemä työ antaa junalle sen mekaanisen energian ja että sen jälkeen mikään ei lisää sitä.",
+    "Kerroin, että ilman häviöitä juna pääsisi enintään lähtökorkeudelle, koska mekaaninen energia säilyy, ja että myöhemmän mäen on oltava tätä matalampi, jotta huipulla jää liike-energiaa.",
+    "Kerroin, että vierimisvastus ja ilmanvastus tekevät negatiivista työtä, joka kasvaa kuljetun matkan mukana, joten mekaaninen energia pienenee koko ajan.",
+    "Kerroin, että mekaaninen energia muuttuu sisäenergiaksi eikä katoa."
    ],
    "model": "Ketjuhissi tekee junaan työtä ja nostaa sen ensimmäisen mäen huipulle. Sen jälkeen junaan vaikuttavat vain paino, radan tukivoima ja vastusvoimat, eikä mikään niistä lisää junan mekaanista energiaa. Jos vastusvoimia ei olisi, mekaaninen energia säilyisi ja juna voisi nousta enintään lähtökorkeudelle, ja silloinkin se pysähtyisi huipulle. Todellisuudessa vierimisvastus ja ilmanvastus tekevät koko ajan negatiivista työtä, joka kasvaa jokaisella kuljetulla metrillä. Junan mekaaninen energia pienenee siis koko matkan ajan. Jokaisen mäen on oltava matalampi kuin korkeus, jolle jäljellä oleva mekaaninen energia riittäisi, jotta junalla on huipulla vielä liike-energiaa. Siksi mäet yleensä madaltuvat radan loppua kohti. Energia ei katoa: se muuttuu pyörien, kiskojen ja ilman sisäenergiaksi, ja lopuksi asemalla jarrut muuttavat loputkin liike-energiasta sisäenergiaksi."
   },

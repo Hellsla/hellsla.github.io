@@ -6,7 +6,7 @@
 **Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $M = 150\,\text{N}\cdot 0{,}25\,\text{m} = 37{,}5\,\text{Nm}$
 **Vastaus:** $37{,}5\,\text{Nm} \approx 38\,\text{Nm}$, kaksi merkitsevää numeroa kuten etäisyydessä $0{,}25\,\text{m}$.
-**Järkevyys:** Neljäsosametrin varrella momentti on neljäsosa voiman lukuarvosta: $150 : 4 \approx 38$. Tavallisen mutterin kiristysmomentti on kymmenien newtonmetrien luokkaa, joten tulos on uskottava.
+**Järkevyys:** Kun varsi on neljäsosametri, momentin lukuarvo on neljäsosa voiman lukuarvosta: $150 : 4 \approx 38$. Tavallisen mutterin kiristysmomentti on kymmenien newtonmetrien luokkaa, joten tulos on uskottava.
 
 ## fy5-1-L1-02
 **Annettu:** työntövoima $F = 12\,\text{N}$ kohtisuoraan ovea vastaan, kahvan etäisyys saranoista $d = 0{,}80\,\text{m}$
@@ -64,7 +64,7 @@ Etäisyys kahvaan olisi varsi vain, jos voima olisi kohtisuorassa oveen nähden,
 ## fy5-1-L1-08
 **Annettu:** voima $F = 15\,\text{N}$ kohtisuoraan sauvaa vastaan, varsi $r = 0{,}60\,\text{m}$, kiertosuunta myötäpäivään
 **Kysytty:** voiman momentti $M$ akselin $O$ suhteen yksikössä $\text{Nm}$, vastapäivään positiivisena
-**Periaate:** Voiman vääntövaikutuksen kertoo momentti $M = Fr$. Voima on kohtisuorassa sauvaa vastaan, joten varsi on etäisyys akselista. Myötäpäivään kiertävä momentti on sovinnon mukaan negatiivinen.
+**Periaate:** Voiman vääntövaikutuksen kertoo momentti $M = Fr$. Voima on kohtisuorassa sauvaa vastaan, joten varsi on etäisyys akselista. Myötäpäivään kiertävä momentti on sopimuksen mukaan negatiivinen.
 **Kaava:** $M = -Fr$, koska voima kiertää myötäpäivään
 **Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $M = -15\,\text{N}\cdot 0{,}60\,\text{m} = -9{,}0\,\text{Nm}$
@@ -95,7 +95,7 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka 
 ## fy5-1-L2-01
 **Annettu:** narun jännitysvoima $F = 40\,\text{N}$, kahvan etäisyys saranoista $d = 0{,}75\,\text{m}$, narun kulma oven tasoon nähden $\alpha = 35^\circ$
 **Kysytty:** narun voiman momentti $M$ saranoiden suhteen yksikössä $\text{Nm}$
-**Periaate:** Ovi kiertyy saranoiden ympäri, joten narun vääntövaikutuksen kertoo sen momentti $M = Fr$. Naru on vinossa ovea vastaan, joten varsi on lyhyempi kuin $d$. Oven taso kulkee saranoista kahvaan, joten kulma $35^\circ$ on voiman ja varren jatkeen välinen kulma, ja $r = d\sin\alpha$.
+**Periaate:** Ovi kiertyy saranoiden ympäri, joten narun vääntövaikutuksen kertoo sen momentti $M = Fr$. Naru on vinossa oveen nähden, joten varsi on lyhyempi kuin $d$. Oven taso kulkee saranoista kahvaan, joten kulma $35^\circ$ on voiman ja varren jatkeen välinen kulma, ja $r = d\sin\alpha$.
 **Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \end{aligned}$$
 **Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $M = 40\,\text{N}\cdot 0{,}75\,\text{m}\cdot\sin 35^\circ = 30\,\text{Nm}\cdot 0{,}5736 = 17{,}21\,\text{Nm}$
@@ -110,7 +110,7 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka 
 **Muunnokset:** Etäisyys muunnetaan metreiksi, jotta momentti saadaan newtonmetreinä: $d = 35\,\text{cm} = 35\cdot 0{,}01\,\text{m} = 0{,}35\,\text{m}$.
 **Sijoitus:** $M = 85\,\text{N}\cdot 0{,}35\,\text{m} = 29{,}75\,\text{Nm}$
 **Vastaus:** $30\,\text{Nm}$, kaksi merkitsevää numeroa kuten voimassa $85\,\text{N}$ ja etäisyydessä $35\,\text{cm}$.
-**Järkevyys:** Ilman muunnosta tulos olisi $2975$, mikä olisi sata kertaa liian suuri: senttimetrit on aina muunnettava metreiksi. Noin kolmasosametrin varrella momentti on noin kolmasosa voiman lukuarvosta, $85 : 3 \approx 28$, mikä on lähellä tulosta.
+**Järkevyys:** Ilman muunnosta tulos olisi $2975$, mikä olisi sata kertaa liian suuri: senttimetrit on aina muunnettava metreiksi. Kun varsi on noin kolmasosametri, momentin lukuarvo on noin kolmasosa voiman lukuarvosta, $85 : 3 \approx 28$, mikä on lähellä tulosta.
 
 ## fy5-1-L2-03
 **Annettu:** voima $F_1 = 30\,\text{N}$ ylöspäin etäisyydellä $r_1 = 0{,}50\,\text{m}$ akselista, voima $F_2 = 40\,\text{N}$ alaspäin etäisyydellä $r_2 = 0{,}20\,\text{m}$; lauta on vaakasuora ja akseli sen vasemmassa päässä
@@ -125,7 +125,7 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka 
 ## fy5-1-L2-04
 **Annettu:** tarvittava momentti $M = 50\,\text{Nm}$, vivun pituus eli otekohdan etäisyys akselista $d = 0{,}25\,\text{m}$, voiman ja vivun jatkeen välinen kulma $\alpha = 60^\circ$
 **Kysytty:** tarvittava voima $F$ yksikössä $\text{N}$
-**Periaate:** Venttiilin kääntymisen ratkaisee momentti $M = Fr$. Voima on vinossa vipua vastaan, joten sen varsi on $r = d\sin\alpha$, lyhyempi kuin vivun pituus. Voima ratkaistaan momentin kaavasta.
+**Periaate:** Venttiilin kääntymisen ratkaisee momentti $M = Fr$. Voima on vinossa vipuun nähden, joten sen varsi on $r = d\sin\alpha$, lyhyempi kuin vivun pituus. Voima ratkaistaan momentin kaavasta.
 **Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \\ F &= \dfrac{M}{d\sin\alpha} \end{aligned}$$
 **Muunnokset:** Momentti on newtonmetreinä ja etäisyys metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = \dfrac{50\,\text{Nm}}{0{,}25\,\text{m}\cdot\sin 60^\circ} = \dfrac{50\,\text{Nm}}{0{,}2165\,\text{m}} = 230{,}9\,\text{N}$
@@ -154,13 +154,13 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka 
 
 ## fy5-1-L2-07
 **Annettu:** voima $F = 90\,\text{N}$ kohtisuoraan vartta vastaan, mitattu etäisyys avaimen pään reunasta käteen $0{,}270\,\text{m}$, mutterin keskikohta $0{,}030\,\text{m}$:n päässä reunasta kohti kättä
-**Kysytty:** voiman momentti $M$ mutterin akselin suhteen yksikössä $\text{Nm}$ ja oppilaan virhe
-**Periaate:** Varsi mitataan kiertoakselista, joka on mutterin keskikohta, ei avaimen reunasta. Oppilas mittasi pituuden avaimen reunasta, joten mittaukseen sisältyy matka $0{,}030\,\text{m}$ reunasta akselille, joka on akselin toisella puolella eikä kuulu varteen. Voima on kohtisuorassa vartta vastaan, joten oikea varsi on akselin etäisyys käteen.
+**Kysytty:** voiman momentti $M$ mutterin akselin suhteen yksikössä $\text{Nm}$ ja opiskelijan virhe
+**Periaate:** Varsi mitataan kiertoakselista, joka on mutterin keskikohta, ei avaimen reunasta. Opiskelija mittasi pituuden avaimen reunasta, joten mittaukseen sisältyy myös matka reunasta akselille, $0{,}030\,\text{m}$. Tämä matka on akselin toisella puolella eikä kuulu varteen. Voima on kohtisuorassa vartta vastaan, joten oikea varsi on akselin etäisyys käteen.
 **Kaava:** Olkoon $d$ mitattu pituus ja $e$ matka reunasta akselille. $$\begin{aligned} r &= d - e \\ M &= Fr \\ M &= F\,(d - e) \end{aligned}$$
 **Muunnokset:** Kaikki pituudet ovat metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $r = 0{,}270\,\text{m} - 0{,}030\,\text{m} = 0{,}240\,\text{m}$ ja $M = 90\,\text{N}\cdot 0{,}240\,\text{m} = 21{,}6\,\text{Nm}$
-**Vastaus:** $21{,}6\,\text{Nm} \approx 22\,\text{Nm}$, kaksi merkitsevää numeroa kuten voimassa $90\,\text{N}$. Oppilaan virhe oli mitata varsi avaimen reunasta eikä kiertoakselista, jolloin varsi ja momentti tulivat liian suuriksi.
-**Järkevyys:** Oikea varsi on lyhyempi kuin mitattu, joten oikea momentti on pienempi kuin oppilaan tulos: $21{,}6\,\text{Nm} < 24{,}3\,\text{Nm}$. Tarkistus: $90\,\text{N}\cdot 0{,}240\,\text{m}$ on noin $90\cdot 0{,}24 \approx 22$, ja virheen suuruus on $90\,\text{N}\cdot 0{,}030\,\text{m} = 2{,}7\,\text{Nm}$, sama kuin erotus $24{,}3\,\text{Nm} - 21{,}6\,\text{Nm}$.
+**Vastaus:** $21{,}6\,\text{Nm} \approx 22\,\text{Nm}$, kaksi merkitsevää numeroa kuten voimassa $90\,\text{N}$. Opiskelijan virhe oli mitata varsi avaimen reunasta eikä kiertoakselista, jolloin varsi ja momentti tulivat liian suuriksi.
+**Järkevyys:** Oikea varsi on lyhyempi kuin mitattu, joten oikea momentti on pienempi kuin opiskelijan tulos: $21{,}6\,\text{Nm} < 24{,}3\,\text{Nm}$. Tarkistus: $90\,\text{N}\cdot 0{,}240\,\text{m}$ on noin $90\cdot 0{,}24 \approx 22$, ja virheen suuruus on $90\,\text{N}\cdot 0{,}030\,\text{m} = 2{,}7\,\text{Nm}$, sama kuin erotus $24{,}3\,\text{Nm} - 21{,}6\,\text{Nm}$.
 
 ## fy5-1-L3-01
 **Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $30^\circ$ vaakatason alapuolella
@@ -205,13 +205,13 @@ Se on suurin, kun kampi on vaakasuorassa ($r = d$), ja nolla, kun kampi on pysty
 
 Ketjun voima on $788\,\text{N}$, ja momentit vaihteilla 2 ja 3 ovat $47{,}3\,\text{Nm}$ ja $31{,}5\,\text{Nm}$.
 
-Jyrkkään ylämäkeen valitaan vaihde 1, koska suurin takahammaspyörä antaa samalla poljinvoimalla suurimman momentin takapyörälle, ja pyörä tarvitsee suuren momentin ylämäessä. Hinta on pienempi nopeus: suuri takahammaspyörä saa pyörän pyörimään hitaammin samalla poljinnopeudella. Pienellä takahammaspyörällä momentti on vastaavasti pienempi mutta nopeus suurempi.
-**Järkevyys:** Kammen varsi on suurempi kuin etuhammaspyörän säde, joten ketjun voima on suurempi kuin polkimen voima: $450\,\text{N}\cdot 1{,}75 = 787{,}5\,\text{N}$. Takahammaspyörän säde on $0{,}90$-kertainen etuhammaspyörän säteeseen nähden, joten $$78{,}75\,\text{Nm}\cdot 0{,}90 = 70{,}9\,\text{Nm}$$. Suuruusluokka on järkevä: $9\,\text{cm}$:n säde on suuri takahammaspyörä, ja sen antama momentti on vain hieman pienempi kuin kammen momentti.
+Jyrkkään ylämäkeen valitaan vaihde 1, koska suurin takahammaspyörä antaa samalla poljinvoimalla suurimman momentin takapyörälle, ja pyörä tarvitsee suuren momentin ylämäessä. Haittana on pienempi nopeus: kun takahammaspyörä on suuri, takapyörä pyörii hitaammin samalla polkemisnopeudella. Pienellä takahammaspyörällä momentti on vastaavasti pienempi mutta nopeus suurempi.
+**Järkevyys:** Kampi on pidempi kuin etuhammaspyörän säde, joten ketjun voima on suurempi kuin polkimen voima: $450\,\text{N}\cdot 1{,}75 = 787{,}5\,\text{N}$. Takahammaspyörän säde on $0{,}90$-kertainen etuhammaspyörän säteeseen nähden, joten $$78{,}75\,\text{Nm}\cdot 0{,}90 = 70{,}9\,\text{Nm}$$. Suuruusluokka on järkevä: takahammaspyörä, jonka säde on $9\,\text{cm}$, on suuri, ja ketjun voiman momentti siinä on vain hieman pienempi kuin kammen momentti.
 
 ## fy5-1-L3-05
 **Annettu:** tarvittava momentti $M = 60{,}0\,\text{Nm}$, taulukosta avaimet A: $d = 0{,}250\,\text{m}$, $\alpha = 90^\circ$; B: $d = 0{,}400\,\text{m}$, $\alpha = 65^\circ$; C: $d = 0{,}600\,\text{m}$, $\alpha = 30^\circ$; henkilön suurin voima $170\,\text{N}$
 **Kysytty:** kunkin avaimen vaatima pienin voima $F$ yksikössä $\text{N}$ ja valittavan avaimen vaatima voima
-**Periaate:** Mutteri lähtee kiertymään, kun momentti on vähintään $60{,}0\,\text{Nm}$. Kulma $\alpha$ on voiman ja varren jatkeen välinen kulma, joten voiman varsi on $r = d\sin\alpha$, ja pienin voima saadaan, kun momentti on juuri $60{,}0\,\text{Nm}$. Avaimen kannattavuuden ratkaisee varsi $r$, ei pelkkä pituus $d$.
+**Periaate:** Mutteri lähtee kiertymään, kun momentti on vähintään $60{,}0\,\text{Nm}$. Kulma $\alpha$ on voiman ja varren jatkeen välinen kulma, joten voiman varsi on $r = d\sin\alpha$, ja pienin voima saadaan, kun momentti on juuri $60{,}0\,\text{Nm}$. Paras avain on se, jolla voiman varsi $r$ on pisin. Pelkkä etäisyys $d$ ei ratkaise.
 **Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \\ F &= \dfrac{M}{d\sin\alpha} \end{aligned}$$
 **Muunnokset:** Pituudet ovat metreinä ja momentti newtonmetreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** Avain A: $r = 0{,}250\,\text{m}\cdot\sin 90^\circ = 0{,}250\,\text{m}$ ja $F = 60{,}0\,\text{Nm} : 0{,}250\,\text{m} = 240\,\text{N}$. Avain B: $r = 0{,}400\,\text{m}\cdot\sin 65^\circ = 0{,}3625\,\text{m}$ ja $F = 60{,}0\,\text{Nm} : 0{,}3625\,\text{m} = 165{,}5\,\text{N}$. Avain C: $r = 0{,}600\,\text{m}\cdot\sin 30^\circ = 0{,}300\,\text{m}$ ja $F = 60{,}0\,\text{Nm} : 0{,}300\,\text{m} = 200\,\text{N}$.

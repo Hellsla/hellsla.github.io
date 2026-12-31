@@ -351,7 +351,7 @@
           "feedback": "Virhe: $\\alpha$ luetaan potenssilla $10^{-5}$. Silloin $\\Delta l = 4{,}8\\,\\text{m}$. Taulukon potenssi on $10^{-6}$, joten tulos on kymmenesosa tästä."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan muutokseen, $\\Delta l = \\alpha l_0 \\Delta T$. Pituus on SI-yksikössä $1000\\,\\text{m}$.",

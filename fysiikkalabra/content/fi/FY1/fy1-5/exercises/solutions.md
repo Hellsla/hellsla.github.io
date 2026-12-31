@@ -3,7 +3,7 @@
 **Kysytty:** kuljettu matka $\Delta s$ metreinä
 **Periaate:** Nopeus on vakio, joten liike on tasaista, ja matka on suoraan verrannollinen aikaan.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{t} \\ \Delta s &= vt \end{aligned}$$
-**Muunnokset:** Ei tarvita: nopeus on m/s ja aika sekunteina, joten tulo on metreinä.
+**Muunnokset:** Ei tarvita: nopeus on yksikössä m/s ja aika sekunteina, joten tulo on metreinä.
 **Sijoitus:** $\Delta s = 5{,}5\,\tfrac{\text{m}}{\text{s}} \cdot 20\,\text{s} = 110\,\text{m}$
 **Vastaus:** $110\,\text{m}$, kaksi merkitsevää numeroa kuten nopeudessa $5{,}5\,\text{m/s}$.
 **Järkevyys:** Noin $5\,\text{m}$ sekunnissa kahdenkymmenen sekunnin ajan on noin $5 \cdot 20 = 100\,\text{m}$, ja yksikkö $\tfrac{\text{m}}{\text{s}} \cdot \text{s} = \text{m}$ on matkan yksikkö.
@@ -22,15 +22,15 @@
 **Annettu:** kuvaaja, jossa kävelijän paikka $s$ on ajan $t$ funktiona suora viiva origosta; liike jatkuu tasaisena kuvaajan ulkopuolella; matka $s = 150\,\text{m}$
 **Kysytty:** aika $t$ sekunteina, kun matka on $150\,\text{m}$
 **Periaate:** Suora viiva origosta tarkoittaa tasaista liikettä, ja viivan kulmakerroin on nopeus. Kun nopeus tunnetaan, aika kuvaajan ulkopuolellekin saadaan jakamalla matka nopeudella.
-**Kuvaajan lukeminen:** Viiva kulkee ruudukon risteyksen kautta, jossa $t_1 = 0\,\text{s}$ ja $s_1 = 0\,\text{m}$ (origo), sekä risteyksen kautta, jossa $t_2 = 8\,\text{s}$ ja $s_2 = 20\,\text{m}$. Muut risteykset ovat esimerkiksi $(4\,\text{s};\,10\,\text{m})$ ja $(10\,\text{s};\,25\,\text{m})$. Lukema on tarkka ruudukosta, joten vastauksen hyväksytään poikkeavan korkeintaan $3\,\%$.
+**Kuvaajan lukeminen:** Viiva kulkee ruudukon risteyksen kautta, jossa $t_1 = 0\,\text{s}$ ja $s_1 = 0\,\text{m}$ (origo), sekä risteyksen kautta, jossa $t_2 = 8\,\text{s}$ ja $s_2 = 20\,\text{m}$. Muut risteykset ovat esimerkiksi $(4\,\text{s};\,10\,\text{m})$ ja $(10\,\text{s};\,25\,\text{m})$. Lukemat näkyvät ruudukosta tarkasti, joten vastaus saa poiketa enintään $3\,\%$.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ s &= vt \\ t &= \dfrac{s}{v} \end{aligned}$$
 **Muunnokset:** Ei tarvita: matka on metreinä ja aika sekunteina.
 **Sijoitus:** $v = \dfrac{20\,\text{m} - 0\,\text{m}}{8\,\text{s} - 0\,\text{s}} = 2{,}5\,\dfrac{\text{m}}{\text{s}}$ ja $t = \dfrac{150\,\text{m}}{2{,}5\,\frac{\text{m}}{\text{s}}} = 60\,\text{s}$
 **Vastaus:** $60\,\text{s}$ eli yksi minuutti; nopeus on luettu kahdella merkitsevällä numerolla, joten vastaus on annettu samalla tarkkuudella.
-**Järkevyys:** Nopeus $2{,}5\,\text{m/s}$ on noin $9\,\text{km/h}$, hidas hölkkä; kävelijälle hyvin reipas vauhti. Kuvaajassa $10\,\text{s}$ vie $25\,\text{m}$, joten $150\,\text{m}$ eli kuusi kertaa pidempi matka vie kuusi kertaa pidemmän ajan, $60\,\text{s}$.
+**Järkevyys:** Nopeus $2{,}5\,\text{m/s}$ on noin $9\,\text{km/h}$, hidas hölkkä; kävelijälle hyvin reipas vauhti. Kuvaajan mukaan $10\,\text{s}$:ssa kuljetaan $25\,\text{m}$. Matka $150\,\text{m}$ on tähän verrattuna kuusinkertainen, joten myös aika on kuusinkertainen, $60\,\text{s}$.
 
 ## fy1-5-L1-04
-**Annettu:** $s_1 = 18\,\text{m}$ ajassa $t_1 = 4{,}0\,\text{s}$; kysytty aika $t_2 = 10\,\text{s}$; liike alkaa lähtöpisteestä, joten $s_0 = 0$
+**Annettu:** $s_1 = 18\,\text{m}$ ajassa $t_1 = 4{,}0\,\text{s}$; toinen aika $t_2 = 10\,\text{s}$; liike alkaa lähtöpisteestä, joten $s_0 = 0$
 **Kysytty:** matka $s_2$ ajassa $t_2$ metreinä
 **Periaate:** Liike on tasaista ja alkaa nollakohdasta, joten matka on suoraan verrannollinen aikaan: suhde $s : t$ on molemmilla ajoilla sama.
 **Kaava:** $$\begin{aligned} v &= \dfrac{s_1}{t_1} \\ v &= \dfrac{s_2}{t_2} \\ \dfrac{s_1}{t_1} &= \dfrac{s_2}{t_2} \\ s_2 &= s_1\,\dfrac{t_2}{t_1} \end{aligned}$$
@@ -47,7 +47,7 @@
 **Muunnokset:** Ei tarvita: paikat ovat metreinä ja ajat sekunteina.
 **Sijoitus:** $v = \dfrac{21\,\text{m} - 7{,}0\,\text{m}}{6{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{14\,\text{m}}{4{,}0\,\text{s}} = 3{,}5\,\tfrac{\text{m}}{\text{s}}$
 **Vastaus:** $3{,}5\,\text{m/s}$, kaksi merkitsevää numeroa kuten paikoissa $7{,}0\,\text{m}$ ja ajoissa $2{,}0\,\text{s}$.
-**Järkevyys:** Osamäärät $7{,}0\,\text{m} : 2{,}0\,\text{s}$ ja $21\,\text{m} : 6{,}0\,\text{s}$ ovat kumpikin $3{,}5\,\text{m/s}$, joten paikka on verrannollinen aikaan ja alkupaikka on nolla. Nopeus $3{,}5\,\text{m/s}$ vastaa pyöräilyä hitaasti, noin $13\,\text{km/h}$.
+**Järkevyys:** Osamäärät $7{,}0\,\text{m} : 2{,}0\,\text{s}$ ja $21\,\text{m} : 6{,}0\,\text{s}$ ovat kumpikin $3{,}5\,\text{m/s}$, joten paikka on verrannollinen aikaan ja alkupaikka on nolla. Nopeus $3{,}5\,\text{m/s}$ vastaa hidasta pyöräilyä, noin $13\,\text{km/h}$.
 
 ## fy1-5-L2-01
 **Annettu:** nopeus $v = 54\,\text{km/h}$, aika $t = 14\,\text{s}$
@@ -102,19 +102,19 @@
 ## fy1-5-L3-02
 **Annettu:** etäisyys $d = 150\,\text{AU}$, signaalin nopeus $c = 299\,792\,458\,\text{m/s}$, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$
 **Kysytty:** edestakaisen matkan kulkuaika $t$ tunteina
-**Periaate:** Radiosignaali etenee tyhjiössä vakionopeudella, joten sen kulkema matka on $s = ct$. Komento ja vastaus kulkevat kumpikin matkan $d$, joten kokonaismatka on $2d$. Luotain liikkuu tänä aikana noin $$\begin{aligned} &15\,\text{km/s} \cdot 1{,}5 \cdot 10^{5}\,\text{s} \\ &\approx 2{,}3 \cdot 10^{6}\,\text{km} \\ &\approx 0{,}015\,\text{AU} \end{aligned}$$, mikä on vain $0{,}01\,\%$ etäisyydestä $150\,\text{AU}$. Maa liikkuu samassa ajassa noin $$\begin{aligned} &30\,\text{km/s} \cdot 1{,}5 \cdot 10^{5}\,\text{s} \\ &\approx 0{,}03\,\text{AU} \end{aligned}$$, vain noin $0{,}02\,\%$, joten kummankaan liikkeen voi jättää huomiotta.
+**Periaate:** Radiosignaali etenee tyhjiössä vakionopeudella, joten sen kulkema matka on $s = ct$. Komento ja vastaus kulkevat kumpikin matkan $d$, joten kokonaismatka on $2d$. Luotain liikkuu tänä aikana noin $$\begin{aligned} &15\,\text{km/s} \cdot 1{,}5 \cdot 10^{5}\,\text{s} \\ &\approx 2{,}3 \cdot 10^{6}\,\text{km} \\ &\approx 0{,}015\,\text{AU} \end{aligned}$$, mikä on vain $0{,}01\,\%$ etäisyydestä $150\,\text{AU}$. Maa liikkuu samassa ajassa noin $$\begin{aligned} &30\,\text{km/s} \cdot 1{,}5 \cdot 10^{5}\,\text{s} \\ &\approx 0{,}03\,\text{AU} \end{aligned}$$, vain noin $0{,}02\,\%$, joten kummankin liikkeen voi jättää huomiotta.
 **Kaava:** $$\begin{aligned} \Delta s &= 2d \\ c &= \dfrac{\Delta s}{t} \\ t &= \dfrac{\Delta s}{c} \\ &= \dfrac{2d}{c} \end{aligned}$$
 **Muunnokset:** $d = 150 \cdot 149\,597\,870{,}7\,\text{km} = 2{,}2440 \cdot 10^{10}\,\text{km} = 2{,}2440 \cdot 10^{13}\,\text{m}$. Lopuksi $1\,\text{h} = 3600\,\text{s}$.
 **Sijoitus:** $t = \dfrac{2 \cdot 2{,}2440 \cdot 10^{13}\,\text{m}}{299\,792\,458\,\text{m/s}} = 1{,}497 \cdot 10^{5}\,\text{s} = \dfrac{1{,}497 \cdot 10^{5}\,\text{s}}{3600\,\text{s/h}} = 41{,}58\,\text{h}$
 **Vastaus:** $41{,}6\,\text{h}$. Annetut arvot ovat tarkkoja (oletettu etäisyys $150\,\text{AU}$ sekä määritelmän mukaiset valon nopeus ja $1\,\text{AU}$), joten tarkkuus valitaan: kolme merkitsevää numeroa riittää.
-**Järkevyys:** Valo kulkee yhden AU:n noin $499\,\text{s} \approx 8{,}3\,\text{min}$, joten $150\,\text{AU}$ vie noin $150 \cdot 8{,}3\,\text{min} \approx 1250\,\text{min} \approx 20{,}8\,\text{h}$ ja edestakaisin $41{,}6\,\text{h}$. Yli vuorokauden viive on järkevä, koska luotain on kymmeniä miljardeja kilometrejä päässä.
+**Järkevyys:** Valolta kuluu yhden AU:n matkaan noin $499\,\text{s} \approx 8{,}3\,\text{min}$, joten $150\,\text{AU}$ vie noin $150 \cdot 8{,}3\,\text{min} \approx 1250\,\text{min} \approx 20{,}8\,\text{h}$ ja edestakaisin $41{,}6\,\text{h}$. Yli vuorokauden viive on järkevä, koska luotain on kymmeniä miljardeja kilometrejä päässä.
 
 ## fy1-5-L3-03
 **Annettu:** kävelijän nopeus $v_1 = 1{,}5\,\text{m/s}$, juoksijan nopeus $v_2 = 4{,}5\,\text{m/s}$, juoksijan viive $t_0 = 40\,\text{s}$; molemmat lähtevät ovelta, joten $s_0 = 0$
 **Kysytty:** etäisyys ovelta $s$ siinä kohdassa, jossa juoksija saavuttaa kävelijän
 **Periaate:** Molemmat liikkuvat tasaisesti. He ovat samassa paikassa silloin, kun heidän etäisyytensä ovelta ovat yhtä suuret. Aika $t$ mitataan kävelijän lähdöstä, joten juoksija on liikkunut ajan $t - t_0$.
 **Kaava:** $$\begin{aligned} s_1 &= v_1 t \\ s_2 &= v_2 (t - t_0) \\ s_1 &= s_2 \\ v_1 t &= v_2 t - v_2 t_0 \\ v_2 t_0 &= (v_2 - v_1)\,t \\ t &= \dfrac{v_2 t_0}{v_2 - v_1} \\ s &= v_1 t \end{aligned}$$
-**Muunnokset:** Ei tarvita: nopeudet ovat m/s ja viive sekunteina.
+**Muunnokset:** Ei tarvita: nopeudet ovat yksikössä m/s ja viive sekunteina.
 **Sijoitus:** $t = \dfrac{4{,}5\,\tfrac{\text{m}}{\text{s}} \cdot 40\,\text{s}}{4{,}5\,\tfrac{\text{m}}{\text{s}} - 1{,}5\,\tfrac{\text{m}}{\text{s}}} = 60\,\text{s}$ ja $s = 1{,}5\,\tfrac{\text{m}}{\text{s}} \cdot 60\,\text{s} = 90\,\text{m}$
 **Vastaus:** $90\,\text{m}$, kaksi merkitsevää numeroa kuten nopeuksissa.
 **Järkevyys:** Juoksija juoksee $60\,\text{s} - 40\,\text{s} = 20\,\text{s}$, ja $4{,}5\,\text{m/s} \cdot 20\,\text{s} = 90\,\text{m}$, sama tulos. Toinen tarkistus: kävelijän etumatka $40\,\text{s}$ jälkeen on $1{,}5 \cdot 40 = 60\,\text{m}$, ja juoksija kuroo sen umpeen nopeuserolla $3{,}0\,\text{m/s}$ ajassa $60 : 3{,}0 = 20\,\text{s}$.
@@ -130,7 +130,7 @@
 **Periaate:** $(t, v)$-kuvaajassa vaakasuora viiva on suorakulmion yläreuna. Suorakulmion korkeus on nopeus $v$ ja leveys aika $t$, joten sen pinta-ala $vt$ on tasaisessa liikkeessä kuljettu matka.
 **Kuvaajan lukeminen:** Korkeus on $v = 0{,}80\,\text{m/s}$ ja leveys $t = 12\,\text{s} - 0\,\text{s} = 12\,\text{s}$.
 **Kaava:** $$\begin{aligned} \Delta s &= A_\text{suorakulmio} \\ A_\text{suorakulmio} &= vt \end{aligned}$$
-**Muunnokset:** Ei tarvita: nopeus on m/s ja aika sekunteina, ja $\tfrac{\text{m}}{\text{s}} \cdot \text{s} = \text{m}$.
+**Muunnokset:** Ei tarvita: nopeus on yksikössä m/s ja aika sekunteina, ja $\tfrac{\text{m}}{\text{s}} \cdot \text{s} = \text{m}$.
 **Sijoitus:** $\Delta s = 0{,}80\,\tfrac{\text{m}}{\text{s}} \cdot 12\,\text{s} = 9{,}6\,\text{m}$
 **Vastaus:** $9{,}6\,\text{m}$, kaksi merkitsevää numeroa kuten nopeudessa $0{,}80\,\text{m/s}$ ja ajassa $12\,\text{s}$.
 **Järkevyys:** Nopeus $0{,}80\,\text{m/s}$ on alle metri sekunnissa, joten $12\,\text{s}$:ssa matka on alle $12\,\text{m}$. Sama tulos saadaan kaavalla $s = vt$, joka on tasaisen liikkeen perusyhtälö.
@@ -148,7 +148,7 @@
 ## fy1-5-L2-05
 **Annettu:** taulukon mittauspisteet $(t;\ s)$: $(0{,}0\,\text{s};\ 1{,}2\,\text{m})$, $(1{,}0\,\text{s};\ 2{,}7\,\text{m})$, $(2{,}0\,\text{s};\ 3{,}9\,\text{m})$, $(3{,}0\,\text{s};\ 5{,}5\,\text{m})$, $(4{,}0\,\text{s};\ 6{,}7\,\text{m})$ ja $(5{,}0\,\text{s};\ 8{,}3\,\text{m})$; kävelijä liikkuu tasaisesti
 **Kysytty:** kävelijän paikka $s$ hetkellä $t = 12\,\text{s}$ metreinä
-**Periaate:** Tasaisessa liikkeessä paikka on ajan lineaarinen funktio $s = s_0 + vt$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten suora sovitetaan pisteiden joukon keskeltä ja nopeus luetaan sitä pitkin.
+**Periaate:** Tasaisessa liikkeessä paikka on ajan lineaarinen funktio $s = s_0 + vt$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten suora sovitetaan pisteiden joukon keskeltä ja nopeus määritetään sen kulmakertoimesta.
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee likimain pisteiden $(0\,\text{s};\ 1{,}2\,\text{m})$ ja $(5{,}0\,\text{s};\ 8{,}2\,\text{m})$ kautta. Ne luetaan suoralta ja valitaan kaukana toisistaan. Alkupaikka on $s_0 = 1{,}2\,\text{m}$, koska suora leikkaa $s$-akselin siinä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ s - s_0 &= vt \\ s &= s_0 + vt \end{aligned}$$
 **Muunnokset:** Ei tarvita: paikat ovat metreinä ja ajat sekunteina.
@@ -171,7 +171,7 @@
 **Kysytty:** pienin matka $s$ metreinä
 **Periaate:** Ajan suhteellinen epävarmuus on $\varepsilon = \Delta t : t$. Koska $\Delta t$ on vakio, suhteellinen epävarmuus pienenee, kun mitattu aika kasvaa. Raja antaa pienimmän ajan, ja tasaisessa liikkeessä matka on nopeus kertaa aika.
 **Kaava:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta t}{t} \\ \dfrac{\Delta t}{t} &\le 0{,}020 \\ t &\ge \dfrac{\Delta t}{0{,}020} \\ s &= vt \end{aligned}$$
-**Muunnokset:** Ei tarvita: ajat ovat sekunteina ja nopeus m/s. Prosentti on $2{,}0\,\% = 0{,}020$.
+**Muunnokset:** Ei tarvita: ajat ovat sekunteina ja nopeus yksikössä m/s. Prosentti on $2{,}0\,\% = 0{,}020$.
 **Sijoitus:** $t \ge \dfrac{0{,}2\,\text{s}}{0{,}020} = 10\,\text{s}$ ja $s = 0{,}80\,\tfrac{\text{m}}{\text{s}} \cdot 10\,\text{s} = 8{,}0\,\text{m}$
 **Vastaus:** Auton on kuljettava vähintään $8{,}0\,\text{m}$. Pitkä matka parantaa mittausta, koska se kestää kauemmin ja ajanoton epävarmuus $0{,}2\,\text{s}$ on silloin pienempi osa koko ajasta. Lyhyellä matkalla, esimerkiksi $1{,}0\,\text{m}$ ($t = 1{,}25\,\text{s}$), suhteellinen epävarmuus olisi $16\,\%$.
 **Järkevyys:** Tarkistus: ajalla $10\,\text{s}$ suhteellinen epävarmuus on $0{,}2\,\text{s} : 10\,\text{s} = 0{,}020 = 2{,}0\,\%$, joten raja täyttyy juuri. Matka $8{,}0\,\text{m}$ mahtuu koulun käytävälle.
@@ -185,7 +185,7 @@
 **Muunnokset:** Ei tarvita: paikat ovat metreinä ja ajat sekunteina.
 **Sijoitus:** Osa 1: $v_1 = \dfrac{30\,\text{m} - 0\,\text{m}}{10\,\text{s} - 0\,\text{s}} = 3{,}0\,\tfrac{\text{m}}{\text{s}}$. Osa 2: $v_2 = \dfrac{60\,\text{m} - 30\,\text{m}}{40\,\text{s} - 10\,\text{s}} = 1{,}0\,\tfrac{\text{m}}{\text{s}}$. Paikka hetkellä $35\,\text{s}$: $s = 30\,\text{m} + 1{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 25\,\text{s} = 55\,\text{m}$. Keskinopeus: $v_\text{ka} = \dfrac{55\,\text{m} - 15\,\text{m}}{35\,\text{s} - 5{,}0\,\text{s}} = \dfrac{40\,\text{m}}{30\,\text{s}} = 1{,}33\,\tfrac{\text{m}}{\text{s}}$.
 **Vastaus:** $1{,}3\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikavälin päätepiste $35\,\text{s}$ on annettu kahdella numerolla. Osien nopeuksien keskiarvo olisi $(3{,}0 + 1{,}0)\,\text{m/s} : 2 = 2{,}0\,\text{m/s}$, mutta se olisi väärin, koska osat kestävät eri ajan: nopeus $3{,}0\,\text{m/s}$ on voimassa vain $5{,}0\,\text{s}$ ja nopeus $1{,}0\,\text{m/s}$ peräti $25\,\text{s}$.
-**Järkevyys:** Osamatkat ovat $3{,}0\,\text{m/s} \cdot 5{,}0\,\text{s} = 15\,\text{m}$ ja $1{,}0\,\text{m/s} \cdot 25\,\text{s} = 25\,\text{m}$, yhteensä $40\,\text{m}$, sama kuin yllä. Keskinopeus $1{,}3\,\text{m/s}$ on lähempänä hitaampaa nopeutta $1{,}0\,\text{m/s}$ kuin nopeampaa $3{,}0\,\text{m/s}$, kuten pitääkin, koska suurin osa ajasta ajetaan hitaasti.
+**Järkevyys:** Osamatkat ovat $3{,}0\,\text{m/s} \cdot 5{,}0\,\text{s} = 15\,\text{m}$ ja $1{,}0\,\text{m/s} \cdot 25\,\text{s} = 25\,\text{m}$, yhteensä $40\,\text{m}$, sama kuin yllä. Keskinopeus $1{,}3\,\text{m/s}$ on lähempänä pienempää nopeutta $1{,}0\,\text{m/s}$ kuin suurempaa $3{,}0\,\text{m/s}$, kuten pitääkin, koska suurin osa ajasta ajetaan hitaasti.
 
 ## fy1-5-L3-05
 **Annettu:** kuvausväli $\Delta t = 0{,}010\,\text{s}$, luodin paikat $s = 2{,}0\,\text{m}$, $5{,}0\,\text{m}$, $8{,}0\,\text{m}$ ja $11{,}0\,\text{m}$ hetkinä $0{,}000\,\text{s}$, $0{,}010\,\text{s}$, $0{,}020\,\text{s}$ ja $0{,}030\,\text{s}$; piirroksen mittakaava: $1{,}0\,\text{s}$ on $10\,\text{cm}$ ja $1{,}0\,\text{m}$ on $1{,}0\,\text{cm}$
@@ -220,7 +220,7 @@ Kuvaajassa A suora nousee, eli paikka kasvaisi ja kävelijä menisi poispäin. K
 **Muunnokset:** $1\,\text{km} = 1000\,\text{m}$, joten $s$ muunnetaan metreistä kilometreiksi jakamalla luvulla $1000$.
 **Sijoitus:** $s = 1482{,}3\,\tfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} = 2964{,}6\,\text{m} = 2{,}9646\,\text{km}$
 **Vastaus:** $3{,}0\,\text{km}$ (tarkemmin $2{,}96\,\text{km}$), kaksi merkitsevää numeroa kuten ajassa $2{,}0\,\text{s}$. Taulukon arvosta riippuen vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa eli ilmaa (noin $343\,\text{m/s}$) yli neljä kertaa nopeammin, joten kahdessa sekunnissa matka on noin $3\,\text{km}$.
+**Järkevyys:** Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa eli yli neljä kertaa niin nopeasti kuin ilmassa (noin $343\,\text{m/s}$), joten kahdessa sekunnissa matka on noin $3\,\text{km}$.
 
 ## fy1-5-L2-09
 **Kysytty:** kävelyyn kuluvan ajan $t$ suuruusluokka sekunteina.

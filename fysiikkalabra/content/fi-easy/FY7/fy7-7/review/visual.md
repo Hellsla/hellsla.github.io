@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4b20379d281f5c49
+CONTENT-HASH: e044b804641bc835
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- delta re-check of 117.4: the re-broken exit answer chain; captures 5-fy7-7-pohdinta at 390 and 1280 px (fi, en, fi-easy), answer open: all of the chain visible, nothing clipped. Earlier figures not re-opened.
+Delta review of the B 1220 corrections (items 68-75), and the \tfrac fix in the koe-2 intro: the one-character \tfrac change judged from the text, without captures of this language.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2ea552bdda2603ec
+CONTENT-HASH: a92ebdfec847aabd
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-5-sim-390, fig-1–6-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.
+Batch delta review of the FY6 language pass: the bird-on-the-line safety sentence, the potential texts, feedback and nine criteria in the inquiry. The rest stands on the previous PASS.

@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Jaksonaika kasvaa, koska kappaleen on kuljettava pidempi matka.",
-          "feedback": "Mallissa käy toisin: jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu, mutta niin kasvaa myös suurin nopeus, $0{,}316\\,\\text{m/s}$:sta $0{,}632\\,\\text{m/s}$:iin, koska jousi vetää kauempana kaksinkertaisella voimalla."
+          "feedback": "Mallissa käy toisin: jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu, mutta samoin kaksinkertaistuu suurin nopeus, $0{,}316\\,\\text{m/s}$:sta $0{,}632\\,\\text{m/s}$:iin, koska jousi vetää kauempana kaksinkertaisella voimalla."
         },
         {
           "text": "Jaksonaika lyhenee, koska jousen voima on suurempi.",
@@ -85,8 +85,8 @@
           "feedback": "Mallissa käy toisin: jaksonaika on $2{,}010\\,\\text{s}$ kaikilla massoilla. Raskaampaan kuulaan vaikuttaa suurempi voima, mutta sitä on yhtä paljon vaikeampi kiihdyttää, joten kiihtyvyys $a = \\tfrac{F}{m}$ on sama, kuten vapaassa pudotuksessa."
         },
         {
-          "text": "Jaksonaika kasvaa, koska raskas kuula on hidas liikkeelle ja pysähtymään.",
-          "feedback": "Mallissa käy toisin: jaksonaika pysyy $2{,}010\\,\\text{s}$:ssa. Suurempi hitaus on totta, mutta myös palauttava voima, painon radan suuntainen komponentti, kasvaa massan mukana. Kun molemmat kymmenkertaistuvat, kiihtyvyys ei muutu."
+          "text": "Jaksonaika kasvaa, koska raskas kuula lähtee liikkeelle ja pysähtyy hitaammin.",
+          "feedback": "Mallissa käy toisin: jaksonaika pysyy $2{,}010\\,\\text{s}$:ssa. Raskaamman kuulan hitaus on kyllä suurempi, mutta myös palauttava voima eli painon radan suuntainen komponentti kasvaa massan mukana. Kun molemmat kymmenkertaistuvat, kiihtyvyys ei muutu."
         },
         {
           "text": "Jaksonaika pysyy samana.",
@@ -100,8 +100,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse värähtelijä, säädä sen suureet ja käynnistä. Seuraa kuvaajasta, kuinka kauan yksi jakso kestää.",
-      "howto": "Valitse *Värähtelijä*: jousi ja kappale tai heiluri. Säädä liukusäätimillä massa ja jousivakio tai pituus sekä amplitudi tai lähtökulma, ja paina *Käynnistä*. Kappale lähtee levosta ääriasennosta. Kuvaaja piirtää paikan $x$ tai kulman $\\alpha$ ajan funktiona, ja merkintä $T$ näyttää kahden viimeisimmän saman puolen ääriasennon välin. Kuvaajan yläpuolella näkyvät sekuntikellon aika $t$ ja täysien jaksojen määrä $n$. Kankaan alla oleva palkki näyttää, miten energia jakautuu liike-energiaan $E_\\text{k}$ ja potentiaalienergiaan $E_\\text{p}$. Jousella nuolten pituudet ovat suhteessa kunkin suureen suurimpaan arvoon liikkeen aikana; heilurilla nuolet on piirretty samassa mittakaavassa kaikilla asetuksilla, joten pienessä heilahduksessa ne ovat lyhyitä. *Nopeus* muuttaa vain animaation tahtia, ei jaksonaikaa. Kun muutat jotakin arvoa, kappale palaa lähtöasentoon.",
-      "model": "Jousen ja kappaleen alusta on kitkaton, ja ainoa liikkeen suuntainen voima on jousen harmoninen voima $F = -kx$. Heiluri on matemaattinen heiluri: pistemäinen kappale massattoman langan varassa ilman ilmanvastusta, ja sen liike lasketaan tarkasta yhtälöstä myös suurilla kulmilla, joten pienen kulman likimääräisyyttä ei ole tehty. Vaimenemista ei ole, joten energia säilyy. Jaksonaika, taajuus ja energiat ovat mallin laskemia arvoja, eivät mittauksia.",
+      "howto": "Valitse *Värähtelijä*: jousi ja kappale tai heiluri. Säädä liukusäätimillä massa ja jousivakio tai pituus sekä amplitudi tai lähtökulma, ja paina *Käynnistä*. Kappale lähtee levosta ääriasennosta. Kuvaaja piirtää paikan $x$ tai kulman $\\alpha$ ajan funktiona, ja merkintä $T$ näyttää ajan, joka kului kahden viimeisimmän samalla puolella olleen ääriasennon välillä. Kuvaajan yläpuolella näkyvät sekuntikellon aika $t$ ja täysien jaksojen määrä $n$. Kuvan alla oleva palkki näyttää, miten energia jakautuu liike-energiaan $E_\\text{k}$ ja potentiaalienergiaan $E_\\text{p}$. Jousella nuolten pituudet ovat suhteessa kunkin suureen suurimpaan arvoon liikkeen aikana; heilurilla nuolet on piirretty samassa mittakaavassa kaikilla asetuksilla, joten pienessä heilahduksessa ne ovat lyhyitä. *Nopeus* muuttaa vain animaation tahtia, ei jaksonaikaa. Kun muutat jotakin arvoa, kappale palaa lähtöasentoon.",
+      "model": "Jousen ja kappaleen alusta on kitkaton, ja ainoa liikkeen suuntainen voima on jousen harmoninen voima $F = -kx$. Heiluri on matemaattinen heiluri: pistemäinen kappale massattoman langan varassa ilman ilmanvastusta, ja sen liike lasketaan tarkasta yhtälöstä myös suurilla kulmilla, joten laskussa ei käytetä pienten kulmien likiarvoa. Vaimenemista ei ole, joten energia säilyy. Jaksonaika, taajuus ja energiat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Liike lasketaan pienin aika-askelin: jokaisella askeleella kiihtyvyys saadaan voimasta ($a = -\\tfrac{k}{m}x$ jouselle ja ratakiihtyvyys $a_\\text{t} = -g\\sin\\alpha$ heilurille), ja siitä päivitetään nopeus ja paikka. Jaksonaika $T$ on liikkeestä mitattu aika lähtöhetkestä siihen, kun kappale on taas pysähtynyt samaan ääriasentoon; sitä ei lasketa jaksonajan kaavasta. Taajuus on $f = \\tfrac{1}{T}$. Energia on jouselle $E = \\tfrac{1}{2}kA^2$ ja heilurille $E = mgl(1 - \\cos\\alpha_0)$, kun potentiaalienergian nollataso on heilurin alimmassa kohdassa; $g = 9{,}81\\,\\text{m/s}^2$."
     },
     {
@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain amplitudi muuttuu",
-      "intro": "Testaa ennuste 1. Kappaleen massa ja jousivakio pysyvät vakioina; muuta vain amplitudia. Kirjaa jaksonaika, suurin nopeus ja energia ainakin amplitudeilla $0{,}05\\,\\text{m}$ ja $0{,}10\\,\\text{m}$, halutessasi myös $0{,}20\\,\\text{m}$. Käynnistä välillä ja katso, kuinka pitkä jakso on kuvaajassa.",
+      "intro": "Testaa ennuste 1. Kappaleen massa ja jousivakio pysyvät vakioina; muuta vain amplitudia. Kirjaa jaksonaika, suurin nopeus ja energia ainakin amplitudeilla $0{,}05\\,\\text{m}$ ja $0{,}10\\,\\text{m}$, halutessasi myös $0{,}20\\,\\text{m}$. Käynnistä liike jokaisella amplitudilla ja katso kuvaajasta, kuinka pitkä jakso on.",
       "initial": {
         "tila": "jousi",
         "m": 0.5,
@@ -390,10 +390,10 @@
       "prompt": "Tutki, mistä jousivärähtelijän jaksonaika riippuu. Valitse itse yksi suure, jota muutat, ja kirjoita ensin ennusteesi. Päätä, mitkä suureet pidät samoina ja mitkä kolme arvoa kokeilet. Kirjaa jaksonajat taulukkoon. Vastaako tulos ennustettasi, ja miten tarkistaisit tuloksen oikealla jousella?",
       "model": "Ennustan, että jäykempi jousi vetää kappaletta voimakkaammin, joten jaksonaika lyhenee. Pidän samoina massan ($0{,}50\\,\\text{kg}$) ja amplitudin ($0{,}10\\,\\text{m}$).\n\n| $k$ | $20\\,\\text{N/m}$ | $40\\,\\text{N/m}$ | $80\\,\\text{N/m}$ |\n|---|---|---|---|\n| $T$ | $0{,}993\\,\\text{s}$ | $0{,}702\\,\\text{s}$ | $0{,}497\\,\\text{s}$ |\n\nJaksonaika lyhenee, kun jousivakio kasvaa. Se ei kuitenkaan ole kääntäen verrannollinen jousivakioon: kun $k$ nelinkertaistuu, $T$ puolittuu ($0{,}993\\,\\text{s} : 0{,}497\\,\\text{s} \\approx 2{,}0$). Tulos sopii kaavaan $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$.\n\nLuvut ovat mallin arvoja, eivät mittauksia. Oikealla jousella mittaisin kymmenen jakson ajan ja jakaisin sen kymmenellä, jotta käynnistyksen ja pysäytyksen virhe jakautuu kymmenelle jaksolle. Toistaisin mittauksen kolmella jousella, joiden jousivakiot olen määrittänyt punnuksilla. Kitka ja jousen oma massa voivat muuttaa tulosta, koska malli ei ota niitä huomioon.",
       "criteria": [
-        "Vastaus sisältää ennusteen, yhden muutettavan suureen ja ne suureet, jotka pidetään samoina.",
-        "Vastauksessa on jaksonajat kolmella eri arvolla.",
-        "Vastaus vertaa tulosta ennusteeseen ja kertoo, miten jaksonaika riippuu valitusta suureesta.",
-        "Vastaus ehdottaa, miten tuloksen voisi tarkistaa oikealla jousella."
+        "Kirjoitin ennusteen ja kerroin, minkä yhden suureen arvoa muutin ja mitkä suureet pidin samoina.",
+        "Kirjoitin jaksonajat kolmella eri arvolla.",
+        "Vertasin tulosta ennusteeseen ja kerroin, miten jaksonaika riippuu valitsemastani suureesta.",
+        "Ehdotin, miten tuloksen voisi tarkistaa oikealla jousella."
       ]
     },
     {
@@ -431,7 +431,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavoihin $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ ja $T = 2\\pi\\sqrt{\\tfrac{l}{g}}$. Palaa sitten alun kysymykseen: heilahtavatko lapsi ja isä samassa tahdissa, jos he keinuvat yhtä pitkillä ketjuilla pienin heilahduksin? Mikä määrää puisen linnun pomppimisen tahdin?",
+      "prompt": "Vertaa ennusteitasi kokeissa kirjaamiisi arvoihin ja kaavoihin $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ ja $T = 2\\pi\\sqrt{\\tfrac{l}{g}}$. Palaa sitten alun kysymykseen: heilahtavatko lapsi ja isä samassa tahdissa, jos he keinuvat yhtä pitkillä ketjuilla pienin heilahduksin? Mikä määrää puisen linnun pomppimisen tahdin?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -461,7 +461,7 @@
       "type": "interpret",
       "title": "Kokeellisesti: heilurin heilahdusajan määrittäminen",
       "source": "example",
-      "text": "Opiskelija ripusti punnuksen ohueen lankaan niin, että heilurin pituus kiinnityskohdasta punnuksen painopisteeseen oli $1{,}000\\,\\text{m}$, ja poikkeutti sitä noin $5^\\circ$. Hän mittasi sekuntikellolla kymmenen täyden jakson ajan viisi kertaa. Kello alkoi ja pysähtyi, kun punnus ohitti tasapainoaseman samaan suuntaan liikkuen, koska siinä kohdassa punnus liikkuu nopeimmin ja ohitushetken näkee tarkimmin.\n\n| Mittaus | $10T$ (s) |\n| --- | --- |\n| 1 | $20{,}12$ |\n| 2 | $19{,}94$ |\n| 3 | $20{,}21$ |\n| 4 | $19{,}88$ |\n| 5 | $20{,}05$ |\n\nKäsin ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$, vaikka kello näyttää sadasosat. Kymmenen jakson mittaamisessa sama epävarmuus jakautuu kymmenelle jaksolle.",
+      "text": "Opiskelija ripusti punnuksen ohueen lankaan niin, että heilurin pituus kiinnityskohdasta punnuksen painopisteeseen oli $1{,}000\\,\\text{m}$, ja poikkeutti sitä noin $5^\\circ$. Hän mittasi sekuntikellolla kymmenen täyden jakson ajan viisi kertaa. Hän käynnisti ja pysäytti kellon, kun punnus ohitti tasapainoaseman samaan suuntaan liikkuen, koska siinä kohdassa punnus liikkuu nopeimmin ja ohitushetken näkee tarkimmin.\n\n| Mittaus | $10T$ (s) |\n| --- | --- |\n| 1 | $20{,}12$ |\n| 2 | $19{,}94$ |\n| 3 | $20{,}21$ |\n| 4 | $19{,}88$ |\n| 5 | $20{,}05$ |\n\nKun aika otetaan käsin, epävarmuus on noin $0{,}2\\,\\text{s}$, vaikka kello näyttää sadasosat. Kymmenen jakson mittaamisessa sama epävarmuus jakautuu kymmenelle jaksolle.",
       "question": {
         "type": "numeric",
         "prompt": "Laske mittausten keskiarvosta heilurin jaksonaika $T$. Vastaa sekunteina.",
@@ -483,7 +483,7 @@
             "feedback": "Jaoit keskiarvon viidellä, mittausten määrällä. Taulukon luku on kymmenen jakson aika, joten se jaetaan kymmenellä."
           }
         ],
-        "solution": "**Annettu:** heilurin pituus $l = 1{,}000\\,\\text{m}$, kymmenen jakson ajat $20{,}12\\,\\text{s}$, $19{,}94\\,\\text{s}$, $20{,}21\\,\\text{s}$, $19{,}88\\,\\text{s}$ ja $20{,}05\\,\\text{s}$, käsin ajanoton epävarmuus noin $0{,}2\\,\\text{s}$\n\n**Kysytty:** jaksonaika $T$ yksikössä $\\text{s}$\n\n**Periaate:** Toistettujen mittausten keskiarvo pienentää satunnaisen virheen vaikutusta. Kymmenen jakson aika on kymmenen kertaa jaksonaika, ja koska ajanoton epävarmuus koskee vain alku- ja loppuhetkeä, kymmenen jakson mittaaminen pienentää jaksonajan epävarmuuden kymmenesosaan.\n\n**Kaava:** $\\overline{t}_{10} = \\dfrac{t_1 + t_2 + t_3 + t_4 + t_5}{5}$ ja $T = \\dfrac{\\overline{t}_{10}}{10}$, $\\Delta T = \\dfrac{\\Delta t}{10}$\n\n**Muunnokset:** Ajat ovat sekunteina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $\\overline{t}_{10} = \\dfrac{100{,}20\\,\\text{s}}{5} = 20{,}04\\,\\text{s}$, $T = \\dfrac{20{,}04\\,\\text{s}}{10} = 2{,}004\\,\\text{s}$ ja $\\Delta T = \\dfrac{0{,}2\\,\\text{s}}{10} = 0{,}02\\,\\text{s}$\n\n**Vastaus:** $T = 2{,}004\\,\\text{s}$ eli epävarmuuksineen $T = (2{,}00 \\pm 0{,}02)\\,\\text{s}$. Epävarmuus on sadasosasekunteja, joten tulos ilmoitetaan sadasosien tarkkuudella.\n\n**Järkevyys:** Pienten heilahdusten kaava antaa metrin heilurille jaksonajan $2{,}006\\,\\text{s}$, mikä on mittauksen epävarmuusvälin sisällä. Mittausten hajonta on samaa suuruusluokkaa kuin arvioitu epävarmuus: puolet vaihteluvälistä on $\\tfrac{20{,}21\\,\\text{s} - 19{,}88\\,\\text{s}}{2} \\approx 0{,}17\\,\\text{s}$."
+        "solution": "**Annettu:** heilurin pituus $l = 1{,}000\\,\\text{m}$, kymmenen jakson ajat $20{,}12\\,\\text{s}$, $19{,}94\\,\\text{s}$, $20{,}21\\,\\text{s}$, $19{,}88\\,\\text{s}$ ja $20{,}05\\,\\text{s}$, käsin tehdyn ajanoton epävarmuus noin $0{,}2\\,\\text{s}$\n\n**Kysytty:** jaksonaika $T$ yksikössä $\\text{s}$\n\n**Periaate:** Toistettujen mittausten keskiarvo pienentää satunnaisen virheen vaikutusta. Kymmenen jakson aika on kymmenen kertaa jaksonaika, ja koska ajanoton epävarmuus koskee vain alku- ja loppuhetkeä, kymmenen jakson mittaaminen pienentää jaksonajan epävarmuuden kymmenesosaan.\n\n**Kaava:** $\\overline{t}_{10} = \\dfrac{t_1 + t_2 + t_3 + t_4 + t_5}{5}$ ja $T = \\dfrac{\\overline{t}_{10}}{10}$, $\\Delta T = \\dfrac{\\Delta t}{10}$\n\n**Muunnokset:** Ajat ovat sekunteina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $\\overline{t}_{10} = \\dfrac{100{,}20\\,\\text{s}}{5} = 20{,}04\\,\\text{s}$, $T = \\dfrac{20{,}04\\,\\text{s}}{10} = 2{,}004\\,\\text{s}$ ja $\\Delta T = \\dfrac{0{,}2\\,\\text{s}}{10} = 0{,}02\\,\\text{s}$\n\n**Vastaus:** $T = 2{,}004\\,\\text{s}$ eli epävarmuuksineen $T = (2{,}00 \\pm 0{,}02)\\,\\text{s}$. Epävarmuus on sadasosasekunteja, joten tulos ilmoitetaan sadasosien tarkkuudella.\n\n**Järkevyys:** Pienten heilahdusten kaava antaa metrin heilurille jaksonajan $2{,}006\\,\\text{s}$, mikä on mittauksen epävarmuusvälin sisällä. Mittausten hajonta on samaa suuruusluokkaa kuin arvioitu epävarmuus: puolet vaihteluvälistä on $\\tfrac{20{,}21\\,\\text{s} - 19{,}88\\,\\text{s}}{2} \\approx 0{,}17\\,\\text{s}$."
       }
     },
     {
@@ -491,7 +491,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Miksi kymmenen jaksoa?",
-      "prompt": "Toinen opiskelija mittaa saman heilurin yhden jakson ajan. Hänenkin ajanottonsa epävarmuus on noin $0{,}2\\,\\text{s}$. Kuinka suuri on hänen jaksonaikansa epävarmuus verrattuna kymmenen jakson mittaukseen?",
+      "prompt": "Toinen opiskelija mittaa saman heilurin yhden jakson ajan. Hänenkin ajanottonsa epävarmuus on noin $0{,}2\\,\\text{s}$. Kuinka suuri on hänen mittaamansa jaksonajan epävarmuus verrattuna kymmenen jakson mittauksesta saatavan jaksonajan epävarmuuteen?",
       "choices": [
         {
           "text": "Noin $0{,}2\\,\\text{s}$ eli kymmenkertainen.",
@@ -504,7 +504,7 @@
         },
         {
           "text": "Noin $0{,}01\\,\\text{s}$, koska kello näyttää sadasosasekunnit.",
-          "feedback": "Kellon resoluutio on $0{,}01\\,\\text{s}$, mutta käsin ajanotossa reaktioaika on paljon suurempi epävarmuuden lähde. Epävarmuus voi olla suurempi kuin pienin asteikkoväli: noin $0{,}2\\,\\text{s}$ yhtä mittausta kohti."
+          "feedback": "Kellon resoluutio on $0{,}01\\,\\text{s}$, mutta käsin tehdyssä ajanotossa reaktioaika on paljon suurempi epävarmuuden lähde. Epävarmuus voi olla suurempi kuin pienin asteikkoväli: noin $0{,}2\\,\\text{s}$ yhtä mittausta kohti."
         },
         {
           "text": "Noin $2\\,\\text{s}$ eli satakertainen.",
@@ -524,7 +524,7 @@
       "tolerance": 0.02,
       "hints": [
         "Kumpaa jaksonajan kaavaa käytät, ja mikä suure siitä on nyt ratkaistava?",
-        "Korota $T = 2\\pi\\sqrt{\\tfrac{l}{g}}$ toiseen ja ratkaise $g$.",
+        "Korota $T = 2\\pi\\sqrt{\\tfrac{l}{g}}$ toiseen potenssiin ja ratkaise $g$.",
         "$g = \\dfrac{4\\pi^2 l}{T^2} = \\dfrac{4\\pi^2 \\cdot 1{,}000\\,\\text{m}}{(2{,}004\\,\\text{s})^2}$."
       ],
       "mistakes": [
@@ -576,7 +576,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "hints": [
-        "Miksi jousen jaksonaika toimii painottomuudessakin, vaikka paino ei? Mikä suure jaksonajan kaavassa on tuntematon?",
+        "Miksi massan voi mitata jousen avulla painottomassakin tilassa, vaikka vaaka ei siellä toimi? Mikä suure jaksonajan kaavassa on tuntematon?",
         "Laske ensin $T$ kymmenen jakson ajasta, ja ratkaise kaavasta $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ värähtelevä kokonaismassa $m = \\tfrac{kT^2}{4\\pi^2}$.",
         "Kokonaismassa on $\\dfrac{1200\\,\\text{N/m} \\cdot (1{,}66\\,\\text{s})^2}{4\\pi^2} \\approx 83{,}8\\,\\text{kg}$. Mitä siitä on vielä vähennettävä?"
       ],
@@ -664,10 +664,10 @@
       "prompt": "Jousen päässä oleva kappale värähtelee kitkattomasti. Selitä energian säilymisen avulla, missä kohdassa kappaleen nopeus on suurin, miksi amplitudin kaksinkertaistaminen kaksinkertaistaa suurimman nopeuden ja mitä tämä kertoo jaksonajasta.",
       "model": "Kitkattomassa värähtelyssä mekaaninen energia säilyy: $\\tfrac{1}{2}mv^2 + \\tfrac{1}{2}kx^2 = \\tfrac{1}{2}kA^2$. Jousen potentiaalienergia on nolla tasapainoasemassa $x = 0$, joten siellä kaikki energia on liike-energiaa ja nopeus on suurin. Ääriasennoissa nopeus on nolla. Suurimmasta nopeudesta saadaan $\\tfrac{1}{2}mv_\\text{max}^2 = \\tfrac{1}{2}kA^2$ eli $v_\\text{max} = A\\sqrt{\\tfrac{k}{m}}$, joten se on suoraan verrannollinen amplitudiin. Kaksinkertainen amplitudi nelinkertaistaa energian, ja koska liike-energia on verrannollinen nopeuden neliöön, nopeus kaksinkertaistuu. Siksi kaksinkertainen matka kuljetaan samassa jaksonajassa.",
       "criteria": [
-        "Nimeän tasapainoaseman kohdaksi, jossa nopeus on suurin, ja perustelen sen sillä, että jousen potentiaalienergia on siellä nolla.",
-        "Kirjoitan energian säilymisen yhtälön tai sanallisen vastineen.",
-        "Päättelen, että energia nelinkertaistuu mutta nopeus vain kaksinkertaistuu, koska liike-energia on verrannollinen nopeuden neliöön.",
-        "Kytken tuloksen siihen, ettei jaksonaika riipu amplitudista."
+        "Nimesin tasapainoaseman kohdaksi, jossa nopeus on suurin, ja perustelin sen sillä, että jousen potentiaalienergia on siellä nolla.",
+        "Kirjoitin energian säilymisen yhtälönä tai sanoin.",
+        "Päättelin, että energia nelinkertaistuu mutta nopeus vain kaksinkertaistuu, koska liike-energia on verrannollinen nopeuden neliöön.",
+        "Kytkin tuloksen siihen, ettei jaksonaika riipu amplitudista."
       ]
     },
     {

@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2833274f354844aa
+CONTENT-HASH: 03c12165bc28bf8d
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] `ratkaisu` Sijoitus (`kytketyt-t`) — the units are gathered after the fraction, unlike the other templates; for science: confirm this form.
+(none)
 
 ## Checked
-- Delta review of 95a23bbec4 ("kevyt"/"light" removed before the cart, `pieni`, fi, en, fi-easy): diff read, sentences correct and natural; text only, no new captures. Hash run at start and end.
-- Delta review: hash run at start and end. Rebuilt page at 360 px in fi, en, fi-easy: 25 loads per language with solutions open, no equation box overflows; cards with open solutions viewed.
-- Earlier full review (below):
-- Closed cards at 360 px in fi, en, fi-easy (all capture tiles). Solutions: 25 loads per language with ?ratkaisut=1, horizontal overflow measured; open-solution sheets viewed. Feedback texts read in source only, not triggered.
-- Picture: rutiini-kytketyt.webp.
+- batch delta review: rows 668-669 read for language and typography; card rendered with solution open, no raw LaTeX, KaTeX error or overflow.
+- Opened: solutions-open card of fy4-r-kytketyt at 390 px, unpublished card rendered from its JSON (scratchpad/kv/rut-kytketyt.png).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

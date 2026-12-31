@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c02287f113477cd4
+CONTENT-HASH: 45d773b218d6225a
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 - Carried over, unchanged text: the "Nimesin ensimmäisen puutteen" tick does not require a relevant flaw.
 
 ## Checked
-- Round 1 delta: the diff, packet head, solutions s1 a-c and common mistakes, the s1 task and its data.
-- Fits recomputed: t >= 0.4 s gives 0.7998 m/s, so the figure in the common mistake is right.
-- Follow-up: only the diff of the rewritten "Kuvaajan lukeminen" sentence; the Important finding is resolved.
+- Delta of the FY1 language edit only: git diff origin/main HEAD of this folder, each changed sentence read in the diff and in context where its meaning depends on it.
+- Meaning, numbers, answers and points are unchanged; nothing new is disclosed before the student acts.
+- Not checked: unchanged text, figures, captures, phone layout, physics (science review).
+- s1 solutions c and d, s2 c, s3 "merkittävä puute" (task and Hyväksytään myös agree) and the intro (matches the three tasks). "näytön askel $0{,}1\,\text{mm}$" now reads without claiming that accuracy.

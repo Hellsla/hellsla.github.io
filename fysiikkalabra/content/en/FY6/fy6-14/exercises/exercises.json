@@ -356,7 +356,7 @@
     {
       "id": "fy6-14-L3-03",
       "level": 3,
-      "text": "An LED strip has many identical groups in parallel, and each group has three white LEDs in series and a series resistor. The strip is connected to a voltage of $12\\,\\text{V}$. The voltage of each LED is $3.0\\,\\text{V}$, and the current of each group is $20\\,\\text{mA}$. What percentage of the electric power of the strip becomes internal energy of the series resistors?",
+      "text": "An LED strip has many identical groups in parallel, and each group has three white LEDs in series and a series resistor. The strip is connected to a voltage of $12\\,\\text{V}$. The voltage of each LED is $3.0\\,\\text{V}$, and the current of each group is $20\\,\\text{mA}$. What percentage of the electrical energy used by the strip is converted into internal energy of the series resistors?",
       "answer": 25.0,
       "unit": "%",
       "tolerance": 0.02,

@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 382abaa1bb81900f
+CONTENT-HASH: 82c8f181b0c66d55
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json, conclusion's model answer (not in this diff, still open from the last report) — "$P_2$ did not keep growing" suggests a rise first, but at the suggested values P₂ only falls: 9.0 → 8.0 → 5.76 W (R₂ = 4, 8, 16 Ω) — say that P₂ decreased.
+None.
 
 ## Checked
-- batch delta review: the English prompt's new last sentence agrees with the last criterion and the model answer's end. Series 4.0 and 8.0 W and parallel 36 and 18 W recomputed, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: read all 4 changed rows of this item in their context. "The power at which electrical energy is transformed into internal energy" is right in lesson, summary, solution and model answer, and says the same as the Finnish; with the same current P is proportional to R.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

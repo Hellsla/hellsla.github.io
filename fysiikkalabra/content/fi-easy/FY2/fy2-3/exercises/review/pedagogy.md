@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ea61980127c27abf
+CONTENT-HASH: a99ae64a58d29f2a
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta: keskitehon periaate ei enää vaadi tasaista muuntumista, ja perustelu on selkeä.
-- Hevosvoimatehtävän vastaus on seurattavissa ilman poistettua toleranssilausetta.
+compact delta review: taivutus ja vertailu selkeitä.

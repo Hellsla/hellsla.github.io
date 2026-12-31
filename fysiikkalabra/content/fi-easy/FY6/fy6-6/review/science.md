@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ca3046d3b5cc156a
+CONTENT-HASH: 9d2957c53d04dbba
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json, conclusion's model answer (not in this diff, still open from the last report) — "Siksi $P_2$ ei kasvanut koko ajan" suggests a rise first, but at the suggested values P₂ only falls: 9,0 → 8,0 → 5,76 W (R₂ = 4, 8, 16 Ω) — say that P₂ decreased.
+None.
 
 ## Checked
-- batch delta review: the prompt's new last sentence agrees with the last criterion and the model answer's end. Series 4,0 and 8,0 W and parallel 36 and 18 W recomputed, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: read all 4 changed rows of this item in their context. Joule's law as the power at which electrical energy is transformed: right in lesson, summary, solution and model answer, the same as the standard Finnish.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

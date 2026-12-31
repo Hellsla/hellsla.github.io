@@ -25,7 +25,7 @@
     "**Muunnos.** $100\\,\\text{snt}=1\\,\\text{€}$.",
     "**Sijoitus.** Hinta on ${{W}}\\,\\text{kWh}\\cdot {{c}}\\,\\text{snt/kWh}$.",
     "**Vastaus.** Hinta on ${{a}}\\,\\text{€}$. Vastaus annetaan kolmella merkitsevällä numerolla.",
-    "**Järkevyys.** Kilowattitunnit supistuvat, ja jäljelle jää raha."
+    "**Järkevyys.** Kilowattitunnit supistuvat, ja jäljelle jää rahayksikkö."
    ]
   }
  },

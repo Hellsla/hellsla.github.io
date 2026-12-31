@@ -127,7 +127,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: does the point $P$ travel with the wave?",
-      "intro": "Test prediction 1. The frequency and the tension stay constant. Press *Start* and let the wave travel for at least three seconds, so that it has passed the point $P$ and reached the right edge of the picture. Record the measurement. Then change the kind of wave to longitudinal, start again and record again.",
+      "intro": "Test prediction 1. The frequency and the tension stay constant. Press *Start* and let the wave travel for at least three seconds, so that it has passed the point $P$ and reached the right edge of the picture. Record the distance the wave has travelled and the greatest displacement of the point $P$. Then change the kind of wave to longitudinal, start again and record the same readings.",
       "initial": {
         "aalto": "poik",
         "lahde": "jatkuva",

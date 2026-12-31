@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f5028637d0bb907f
+CONTENT-HASH: c004f49672c9e705
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: wording change since b9b0c503 (fi-easy "kysytty suure", "symboleilla", "Tarkista kertolaskulla:"); hash run at start and end.
-- Rendered at 360 px with ?ratkaisut=1 in fi, en, fi-easy: all four variants, solutions open (captures opened). The built preview omits the card while its reviews are stale, so it was injected (gate off) into a temporary copy of the preview page, then removed.
-- No card or page overflow, KaTeX error or unfilled placeholder; new fi-easy sentences read naturally and wrap cleanly.
+- Mode: delta of the language edit: the Periaate sentence, identical in all four variants; read in the solution's context, natural Finnish.
+- Rendered from current source at 390 px with ?ratkaisut=1 (the built page leaves a stale card out, so a temporary copy in the session scratchpad carried it), Finnish only: variant tilavuus. No clipping, overflow, KaTeX error or unfilled placeholder.
+- Not covered: the other three variants' cards, English and fi-easy (unchanged).

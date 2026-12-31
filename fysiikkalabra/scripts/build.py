@@ -29,8 +29,9 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 import kemia
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, simload, luvut, tyomaara, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
+figcat.OWNER_CACHE = {}                        # the tree does not change during a build, and owner() lists every lesson folder per call
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
 BASE_URL = "https://ruukkilab.fi/"
@@ -40,6 +41,7 @@ COURSES = {}                                   # content/<lang>/courses.json of 
 arg = sys.argv[1] if len(sys.argv) > 1 else None
 build_all = arg == "--all"; only = None if build_all else arg
 LIVE = ROOT / (os.environ.get("BUILD_SITE_DIR") or "site")   # the plain build swaps its render in here; BUILD_SITE_DIR (a folder under the root, git-ignored, e.g. site-local) keeps site/ untouched (work queue 0g PR 2)
+SIM_LIBS = ["vendor/p5.min.js", "sim-embed.js"]   # a lesson's simulation loads these later (scripts/simload.py)
 SITE = ROOT / ("preview" if (only or build_all) else "site.tmp")   # the plain build renders here and swaps it in at the end
 if SITE.name == "site.tmp":
     if SITE.exists(): shutil.rmtree(SITE)             # leftover of an interrupted build
@@ -324,13 +326,14 @@ def grading_file():
     return fs[-1] if fs else None
 
 
-def teacher_page_body(name):
+def teacher_page_body(name, extra=""):
     """Työkalut (teacher 2026-11-08; in English too, teacher 2026-11-08 "tee työkalusivu myös enkuksi"): the classroom
     screen and the newest grading tool to download and the steps in short, texts in lang/<lang>.json "teacher". No
     student data: the tool reads the Drive zip on the teacher's own computer and keeps the points in that browser."""
     pal = f'<a href="{FORMS_PAGE}">{esc(forms_title())}</a>' if FORMS else esc(T("teacher.returns_page"))
     return (f'<h1>{esc(T("teacher.title"))}</h1>'
             f'<p class="lead">{esc(T("teacher.lead"))}</p>'
+            + extra
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.luokka_h"))}</h2><p>{esc(T("teacher.luokka_p"))}</p>'
             f'<p><a class="pad-btn" href="tyokalut/luokka/{"en/" if URL.endswith("/en/") else ""}index.html">{esc(T("teacher.luokka_open"))}</a></p></section>'   # Luokkahuonetyökalut (work queue 79.1b, named B 400; the separate classroom-screen card was removed in 79.4, B 422: Ruukkitaulu is one of the tools); the English page links the English start page
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.grading_h"))}</h2>'
@@ -1152,7 +1155,7 @@ removed = []   # lessons on the live site that this build leaves out
 
 def rebase(html):
     """A page of another language lives in site/<lang>/ and shares the assets of site/ (style, scripts, vendor/, the
-    simulations and pictures): every relative src, href, poster and data-base that is not a page gets the prefix ../ .
+    simulations and pictures): every relative src, href, poster, data-base and data-sim that is not a page gets the prefix ../ .
     Every page passes here, so here a figure shown twice gets its own definition ids (svgids.py, teacher 2026-10-29)
     and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12),
     and its number fields get a keyboard with a minus sign when an answer is negative (inquiry.minus_keys)."""
@@ -1160,7 +1163,7 @@ def rebase(html):
     if svgids.duplicates(html): sys.exit(f"ERROR: repeated ids on a page: {', '.join(svgids.duplicates(html))} (scripts/svgids.py)")
     if not UP: return html
     keep = lambda v: re.match(r"[a-z]+:|#|/|\.\./", v) or re.match(r"[\w.-]+\.html([#?]|$)", v) or v == "manifest.webmanifest"   # the manifest is each language's own
-    return re.sub(r'\b(src|href|data-base|poster)="([^"]*)"', lambda m: m.group(0) if keep(m.group(2)) else f'{m.group(1)}="{UP}{m.group(2)}"', html)
+    return simload.rebase(re.sub(r'\b(src|href|data-base|poster)="([^"]*)"', lambda m: m.group(0) if keep(m.group(2)) else f'{m.group(1)}="{UP}{m.group(2)}"', html), UP)
 
 
 def languages_nav(name):
@@ -1415,9 +1418,9 @@ def build_units(lang, out, unit_pub):
             pub = "sims/" + d["sim"]
             shutil.copytree(sf, SITE / pub, dirs_exist_ok=True); assets.append(f"{pub}/sim.js")
             css = f'<link rel="stylesheet" href="{pub}/sim.css">' if (sf / "sim.css").is_file() else ""
-            model = f'<script src="{pub}/model.js"></script>' if (sf / "model.js").is_file() else ""
-            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>'
-                   f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script>{model}<script src="{pub}/sim.js"></script><!--sim-info--></section>')
+            model = (sf / "model.js").is_file()
+            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"{simload.reserve([f"{pub}/sim.js"])}></div>' +
+                   simload.tag(SIM_LIBS + ([f"{pub}/model.js"] if model else []) + [f"{pub}/sim.js"]) + '<!--sim-info--></section>')
         exit_html = ""
         if (f / "exit-ticket.json").is_file():
             exit_q = json.loads((f / "exit-ticket.json").read_text())
@@ -1599,18 +1602,18 @@ def build_language(lang):
         where = courses.sim_dir(folder, meta)
         if where and where[0] == "lesson":                # FY3: sim.js in the lesson folder, published as <id>-sim.js
             shutil.copy(courses.lesson_file(folder, "sim.js"), SITE / f"{meta['id']}-sim.js"); assets.append(f"{meta['id']}-sim.js")
-            sim = (f'<section id="sim">{sim_head(inq)}<div id="sim-root"></div>'
-                   f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script><script src="{meta["id"]}-sim.js"></script><!--sim-info--></section>')
+            sim = (f'<section id="sim">{sim_head(inq)}<div id="sim-root"{simload.reserve([meta["id"] + "-sim.js"])}></div>' +
+                   simload.tag(SIM_LIBS + [f"{meta['id']}-sim.js"]) + '<!--sim-info--></section>')
         elif where:                                       # a simulation folder of the course (or shared): published whole
             src, pub = where[1], where[2]
             if not (src / "sim.js").is_file(): sys.exit(f"{meta['id']}: simulation folder {src.relative_to(ROOT)} has no sim.js")
             shutil.copytree(src, SITE / pub, dirs_exist_ok=True); assets.append(f"{pub}/sim.js")
             css = f'<link rel="stylesheet" href="{pub}/sim.css">' if (src / "sim.css").is_file() else ""
             # model.js: the physics without drawing (README "Simulation models"), loaded first and tested by test_models.py
-            model = f'<script src="{pub}/model.js"></script>' if (src / "model.js").is_file() else ""
+            model = (src / "model.js").is_file()
             if model: assets.append(f"{pub}/model.js")
-            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>'
-                   f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script>{model}<script src="{pub}/sim.js"></script><!--sim-info--></section>')
+            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"{simload.reserve([f"{pub}/sim.js"])}></div>' +
+                   simload.tag(SIM_LIBS + ([f"{pub}/model.js"] if model else []) + [f"{pub}/sim.js"]) + '<!--sim-info--></section>')
         copy_pics(meta["id"], [(courses.lesson_file(folder, n).read_text() if courses.lesson_file(folder, n).exists() else "") for n in courses.LESSON_TEXTS] + [ex_text, sol_text])   # pictures the text refers to, at the same relative path
         name = f"{meta['id']}.html"
         titles = chapter_titles(meta["course"])
@@ -1993,6 +1996,9 @@ def build_language(lang):
     local_notes = "".join(f'<p class="unavailable" id="unavailable-{code}" role="note" tabindex="-1">'
                           f'{T("site.local_unavailable_note", title=esc(code + " " + c["title"]))}</p>'
                           for code, c in local_courses.load().items() if code not in local)
+    if lang != i18n.SOURCE and grading_file() and not only:   # the teacher's page that only the Finnish has (B 1201): where its language links lead
+        local_notes += (f'<p class="unavailable" id="unavailable-{tyomaara.PAGE[:-5]}" role="note" tabindex="-1">'
+                        + T("site.local_unavailable_note", title='<span lang="fi">' + esc(tyomaara.TITLE) + "</span>") + "</p>")
 
     # The front page (restyle 1a, teacher 2026-12-06, B 287: a bento grid where every course shows; it replaces the
     # compact one-screen page of 2026-11-03, the Tulossa list, the planned courses' grey rows and the work-in-progress
@@ -2105,7 +2111,18 @@ def build_language(lang):
             if TOOLS.is_dir(): shutil.copytree(TOOLS, out / "tyokalut")
             (out / "tyokalut").mkdir(exist_ok=True)
             if gf.is_file(): shutil.copyfile(gf, out / "tyokalut" / gf.name)   # else palautus_tasks.py adds it after this build
-        (out / TEACHER_PAGE).write_text(page(T("teacher.title"), teacher_page_body(gf.name), f'<a href="index.html">{T("site.name")}</a> › {esc(T("teacher.title"))}',
+        workload = ""
+        if lang == i18n.SOURCE and not only:   # Ydinpolku ja työmäärä (B 1201): the teacher's, in Finnish
+            chem = courses.chemistry()
+            chapters = [(code, m["title"], [(("ke/" if code in chem else "") + f'{x["id"]}.html', x["title"],
+                                             tyomaara.estimate(courses.find_lesson(x["id"]), core_ids))
+                                            for x in sorted(metas, key=lambda x: int(x["id"].rsplit("-", 1)[1]))])
+                        for code, m, metas in [(k, v, built.get(k, [])) for k, v in modules] + [(k, chem[k], v) for k, v in sorted(ke_built.items())]
+                        if metas]
+            (out / tyomaara.PAGE).write_text(page(tyomaara.TITLE, tyomaara.body(chapters), f'<a href="index.html">{T("site.name")}</a> › <a href="{TEACHER_PAGE}">{esc(T("teacher.title"))}</a> › {esc(tyomaara.TITLE)}',
+                                                  tyomaara.PAGE, tyomaara.LEAD, main_class="reading teacher-page"))
+            workload = f'<p><a href="{tyomaara.PAGE}">{esc(tyomaara.TITLE)}</a></p>'
+        (out / TEACHER_PAGE).write_text(page(T("teacher.title"), teacher_page_body(gf.name, workload), f'<a href="index.html">{T("site.name")}</a> › {esc(T("teacher.title"))}',
                                              TEACHER_PAGE, T("teacher.desc"), main_class="reading teacher-page"))
         teacher_built = True
     # Ahjo Makerspace (teacher 2026-11-08, scripts/ahjo.py): its start page, resource bank and safety section in every language
@@ -2173,7 +2190,7 @@ def build_language(lang):
     # until then; a preview has the pages too. Another language has them once its courses.json has "_chemistry".
     expected.extend(kemia.build(sys.modules[__name__], SITE, lang, ke_built, cards))
     pre = out.relative_to(SITE).as_posix() + "/" if out != SITE else ""
-    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built + pankki_built
+    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([tyomaara.PAGE] if teacher_built and lang == i18n.SOURCE and not only else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built + pankki_built
                     + [f"{u}.html" for u, ls in unit_pub.items() if lang in ls and not only])
     if SITE.name == "site.tmp" and lang in units.languages():   # a unit that lost its reviews leaves the site only with a warning
         for u in units.ids(lang):

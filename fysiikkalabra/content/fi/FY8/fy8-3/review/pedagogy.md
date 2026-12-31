@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d0d693e6fa65d834
+CONTENT-HASH: 2da5229ab8030d8d
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: d0d693e6fa65d834
 - none
 
 ## Checked
-batch delta review: lesson L117, L250; earlier L250 blocker fixed; clear, natural and consistent.
+batch delta review: reflect prompt asks spectral region; clear.

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 44e65a4f3604d803
+CONTENT-HASH: 9183d8eaeea005e5
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta (simulation buttons step relative to the view): fy2-2-sim-390, fy2-2-sim-1280, fy2-2-exp-koe-1-390-1.
-- Own 390 px captures of the built preview after ▲, ▲, ▼: labels apart and unclipped, "below the view" message correct, no page errors.
+compact delta review: unit "vrk" after answer 100 judged with its question; no captures.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -422,7 +422,7 @@
       "unit": "m",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 500, "feedback": "Intensity falls with the square of the distance. Check how the distance is solved from the level difference."}
+        {"value": 500, "feedback": "Intensity is inversely proportional to the square of the distance. Check how the distance is solved from the level difference."}
       ]
     },
     {

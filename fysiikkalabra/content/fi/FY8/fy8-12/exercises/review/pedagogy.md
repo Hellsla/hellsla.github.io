@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bc8216949a0d6ced
+CONTENT-HASH: 2a00d19539cd444c
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: bc8216949a0d6ced
 - none
 
 ## Checked
-batch delta review: solutions L201; clear, natural and consistent.
+batch delta review: item c) request clear; model answer c) covers meter, distance, background, dose and radiation type.

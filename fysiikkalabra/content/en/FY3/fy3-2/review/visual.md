@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 537770b251043afa
+CONTENT-HASH: ab8020dc346615ae
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] review/shots/fy3-2-fig-2-390.png: the label "motion" on the right touches the figure's edge; move it a few pixels inwards.
+- [Minor] carry-lift figure: the label "motion" on the right runs to the edge of the figure's box (not clipped on the page at 390 px, shots/carry-en-390.png); move it a few pixels inwards.
 
 ## Checked
-batch delta review: sim-390, figures 1–6, theory 390 (parts 1–4), opened Summary and conclusion, open-ennusta-1280.
+- Delta (kierros6): joule-kuvan alt-teksti (hämmentää / stirs); piirros ennallaan; verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 10-joule-en-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

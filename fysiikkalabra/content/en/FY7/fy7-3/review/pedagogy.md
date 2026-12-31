@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f20c353bfe0fc105
+CONTENT-HASH: 90306474982e3e20
 
 ## Blocking
 
 ## Polish
-- Step 7: when the distance is varied, a small current gives a very small angle; suggest keeping the current at, say, $2\,\text{A}$.
 
 ## Checked
-batch delta review: step 7 now matches the choose-one-variable task and its distance range suits the model data; the self-check criteria are observable, first person like the lesson's other criteria.
+B 1224 delta: koe-maa step 7 now says how to change the distance (raise the compass on a thin book); it works with the set-up of step 2.

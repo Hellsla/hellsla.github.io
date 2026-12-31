@@ -73,7 +73,7 @@
        {"math": "1\\,\\text{mm}^2 = 10^{-6}\\,\\text{m}^2"}
      ],
      "right": [{"fig": "kalvo/wire", "crop": "30 20 540 320", "f": false}],
-     "notes": "Kaksi kertaa pidempi lanka: kaksinkertainen R. Kaksinkertainen poikkipinta-ala: puolet. Kysy ennuste ennen kuin osoitat kuvaa."},
+     "notes": "Kaksi kertaa niin pitkä lanka: kaksinkertainen R. Kaksinkertainen poikkipinta-ala: puolet. Kysy ennuste ennen kuin osoitat kuvaa."},
 
     {"type": "tilanne", "id": "aineet", "title": "Miksi juuri lanka lämpenee?", "cols": "c64",
      "left": [{"fig": "kalvo/rho", "f": false}],
@@ -105,7 +105,7 @@
        {"answer": "$l = {n:ex-l:2}\\,\\text{m}$ ja $I = {n:ex-check-I:2}\\,\\text{A}$"}
      ],
      "right": [{"fig": "kalvo/res-circuit", "f": false}],
-     "notes": "Järkevyys: yksi metri tätä lankaa on 2,5 ohmia, joten 12 ohmia vaatii vajaat viisi metriä."},
+     "notes": "Järkevyys: metrin pituisen langan resistanssi on 2,5 ohmia, joten 12 ohmia vaatii vajaat viisi metriä."},
 
     {"type": "pohdi", "id": "lopuksi", "title": "Lopuksi: lyhyempi ja paksumpi lanka",
      "left": [

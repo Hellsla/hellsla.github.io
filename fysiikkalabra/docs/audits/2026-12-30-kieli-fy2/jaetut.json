@@ -1,0 +1,33 @@
+[
+  {
+    "avain": "lang/fi.json: sims.fy2-2.ylos",
+    "nyt": "▲ 10 kertaa enemmän",
+    "ehdotus": "▲ Kerro 10:llä"
+  },
+  {
+    "avain": "lang/fi.json: sims.fy2-2.alas",
+    "nyt": "▼ 10 kertaa vähemmän",
+    "ehdotus": "▼ Jaa 10:llä"
+  },
+  {
+    "avain": "lang/fi.json: sims.fy2-8.taso_tupla",
+    "nyt": "hiilidioksidia kaksinkertaisesti",
+    "ehdotus": "kaksinkertainen määrä hiilidioksidia",
+    "huomaa": "Sama teksti muuttuu samalla kertaa tiedostoissa content/fi/FY2/fy2-8/inquiry.json (activities[koe-1].values.co2.560), content/fi-easy/FY2/fy2-8/inquiry.json, lang/fi-easy.json, lessons/FY2/fy2-8/sim-spec.md ja tests/sims/fy2-8.json."
+  },
+  {
+    "avain": "lang/fi-easy.json: sims.fy2-2.ylos",
+    "nyt": "▲ 10 kertaa enemmän",
+    "ehdotus": "▲ Kerro 10:llä"
+  },
+  {
+    "avain": "lang/fi-easy.json: sims.fy2-2.alas",
+    "nyt": "▼ 10 kertaa vähemmän",
+    "ehdotus": "▼ Jaa 10:llä"
+  },
+  {
+    "avain": "lang/fi-easy.json: sims.fy2-8.taso_tupla",
+    "nyt": "hiilidioksidia kaksinkertaisesti",
+    "ehdotus": "kaksinkertainen määrä hiilidioksidia"
+  }
+]

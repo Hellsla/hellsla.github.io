@@ -59,8 +59,8 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Kummankin varauksen potentiaalienergia pienenee, koska sähkökenttä tekee siirtymän aikana työtä kumpaankin varaukseen positiivisesti.",
-          "feedback": "Kenttä tekee työn $q(V_A - V_B)$, ja sen etumerkki riippuu varauksen etumerkistä. Kentän suuntaan negatiiviseen varaukseen kohdistuu voima vastakkaiseen suuntaan, joten kenttä tekee siihen negatiivisen työn ja sen potentiaalienergia kasvaa."
+          "text": "Kummankin varauksen potentiaalienergia pienenee, koska sähkökenttä tekee siirtymän aikana kumpaankin varaukseen positiivisen työn.",
+          "feedback": "Kenttä tekee työn $q(V_A - V_B)$, ja sen etumerkki riippuu varauksen etumerkistä. Negatiiviseen varaukseen kohdistuva voima osoittaa kenttää vastaan. Kun negatiivinen varaus siirtyy kentän suuntaan, kenttä tekee siihen siis negatiivisen työn ja sen potentiaalienergia kasvaa."
         },
         {
           "text": "Positiivisen varauksen potentiaalienergia kasvaa ja negatiivisen pienenee, koska potentiaali kasvaa kentän suuntaan ja $E_\\text{p} = qV$.",
@@ -73,7 +73,7 @@
         },
         {
           "text": "Kummankin varauksen potentiaalienergia pysyy samana, koska varaukset siirtyvät saman matkan samassa homogeenisessa kentässä.",
-          "feedback": "Kenttä on homogeeninen, mutta potentiaali ei ole sama kaikkialla: se muuttuu tasaisesti matkan funktiona, $V = Ex$, kun potentiaalin nollakohta on negatiivisella levyllä ja $x$ on etäisyys siitä. Kun varaus siirtyy kentän suuntaan, sen kohdan potentiaali muuttuu ja potentiaalienergia $qV$ muuttuu sen mukana."
+          "feedback": "Kenttä on homogeeninen, mutta potentiaali ei ole sama kaikkialla: se muuttuu tasaisesti matkan funktiona, $V = Ex$, kun potentiaalin nollakohta on negatiivisella levyllä ja $x$ on etäisyys siitä. Kun varaus siirtyy kentän suuntaan, se tulee kohtaan, jonka potentiaali on pienempi, ja potentiaalienergia $qV$ muuttuu potentiaalin mukana."
         }
       ]
     },
@@ -158,18 +158,18 @@
     {
       "id": "fy6-12-L2-04",
       "level": 2,
-      "text": "Elektronitykissä elektronit lähtevät levosta ja kiihdytetään jännitteellä. Kuinka suuri jännite tarvitaan, jotta elektronin nopeus on $1{,}0 \\cdot 10^{7}\\,\\text{m/s}$? Vastaa voltteina. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.",
+      "text": "Elektronitykissä elektronit lähtevät levosta, ja ne kiihdytetään jännitteellä. Kuinka suuri jännite tarvitaan, jotta elektronin nopeus on $1{,}0 \\cdot 10^{7}\\,\\text{m/s}$? Vastaa voltteina. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.",
       "answer": 284.301,
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 568.6, "feedback": "Liike-energian kaavassa on kerroin, joka näyttää puuttuvan tai tulevan väärin päin."}
+        {"value": 568.6, "feedback": "Liike-energian kaavassa on kerroin, joka näyttää puuttuvan tai olevan väärin päin."}
       ]
     },
     {
       "id": "fy6-12-L2-05",
       "level": 2,
-      "text": "Kahden yhdensuuntaisen levyn väli on $d = 6{,}0\\,\\text{cm}$. Levyjen välistä mitataan potentiaali eri etäisyyksillä $x$ negatiivisesta levystä, joka on nollakohta. Taulukon arvot ovat esimerkkiaineistoa, ja niissä on pientä mittaushajontaa.\n\na) Sovita mittapisteisiin origon kautta kulkeva suora ja laske sen kulmakertoimesta (pienimmän neliösumman menetelmällä tai lukemalla suoralta yksi piste) kentänvoimakkuus $E$ yksikössä $\\text{V/m}$.\n\nb) Päättele levyjen välinen jännite $U$.\n\nVastauslaatikkoon tulee kohdan b) tulos voltteina.",
+      "text": "Kahden yhdensuuntaisen levyn väli on $d = 6{,}0\\,\\text{cm}$. Levyjen välistä mitataan potentiaali eri etäisyyksillä $x$ negatiivisesta levystä, joka on nollakohta. Taulukon arvot ovat esimerkkiaineistoa, ja niissä on pientä mittaushajontaa.\n\na) Sovita mittapisteisiin origon kautta kulkeva suora ja laske sen kulmakertoimesta (pienimmän neliösumman menetelmällä tai lukemalla suoralta yksi piste) sähkökentän voimakkuus $E$ yksikössä $\\text{V/m}$.\n\nb) Päättele levyjen välinen jännite $U$.\n\nVastauslaatikkoon tulee kohdan b) tulos voltteina.",
       "kind": [
         "data",
         "experiment"
@@ -225,7 +225,7 @@
         },
         {
           "text": "Varaukseen ei vaikuta voimaa lainkaan, ennen kuin se on saavuttanut nollapotentiaalin, joten varaus ei lähde itsestään liikkeelle.",
-          "feedback": "Voima riippuu kentänvoimakkuudesta, ei siitä, missä nollakohta on. Homogeenisessa kentässä varaukseen vaikuttaa joka kohdassa sama voima $qE$, ja nollakohdan valinta on vain sopimus, joka ei muuta kenttää."
+          "feedback": "Voima riippuu sähkökentän voimakkuudesta, ei siitä, missä nollakohta on. Homogeenisessa kentässä varaukseen vaikuttaa joka kohdassa sama voima $qE$, ja nollakohdan valinta on vain sopimus, joka ei muuta kenttää."
         },
         {
           "text": "Varaus liikkuu kohti suurempaa potentiaalia, jos potentiaali on positiivinen, ja kohti pienempää potentiaalia, jos potentiaali on negatiivinen.",
@@ -282,7 +282,7 @@
     {
       "id": "fy6-12-L2-08",
       "level": 2,
-      "text": "Kahden yhdensuuntaisen levyn välissä on homogeeninen sähkökenttä. Elektroni lähtee levosta kohdasta A, jonka potentiaali negatiiviseen levyyn nähden on $30\\,\\text{V}$, ja kulkee kohtaan B, jonka potentiaali on $120\\,\\text{V}$. Vain sähköinen voima tekee työtä elektroniin.\n\nOppilas laskee elektronin liike-energian kohdassa B. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nRivi 1: elektronin varaus on negatiivinen, joten sähköinen voima osoittaa kenttää vastaan, ja levosta lähtenyt elektroni liikkuu kohti suurempaa potentiaalia eli kohdasta A kohtaan B.\n\nRivi 2: elektronin potentiaalienergia pienenee matkalla, koska negatiivisen varauksen potentiaalienergia $E_\\text{p} = qV$ on sitä pienempi, mitä suurempi potentiaali on.\n\nRivi 3: elektroni kulkee potentiaalieron $U = 120\\,\\text{V}$ läpi, joten sen liike-energia kohdassa B on $E_\\text{k} = eU = 120\\,\\text{eV}$.\n\nRivi 4: jouleina $E_\\text{k} = 120 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, eli $E_\\text{k} = 1{,}9 \\cdot 10^{-17}\\,\\text{J}$.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
+      "text": "Kahden yhdensuuntaisen levyn välissä on homogeeninen sähkökenttä. Elektroni lähtee levosta kohdasta A, jonka potentiaali negatiiviseen levyyn nähden on $30\\,\\text{V}$, ja kulkee kohtaan B, jonka potentiaali on $120\\,\\text{V}$. Vain sähköinen voima tekee työtä elektroniin.\n\nOpiskelija laskee elektronin liike-energian kohdassa B. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nRivi 1: elektronin varaus on negatiivinen, joten sähköinen voima osoittaa kenttää vastaan, ja levosta lähtenyt elektroni liikkuu kohti suurempaa potentiaalia eli kohdasta A kohtaan B.\n\nRivi 2: elektronin potentiaalienergia pienenee matkalla, koska negatiivisen varauksen potentiaalienergia $E_\\text{p} = qV$ on sitä pienempi, mitä suurempi potentiaali on.\n\nRivi 3: elektroni kulkee potentiaalieron $U = 120\\,\\text{V}$ läpi, joten sen liike-energia kohdassa B on $E_\\text{k} = eU = 120\\,\\text{eV}$.\n\nRivi 4: jouleina $E_\\text{k} = 120 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, eli $E_\\text{k} = 1{,}9 \\cdot 10^{-17}\\,\\text{J}$.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
       "kind": [
         "error",
         "reasoning"
@@ -293,20 +293,20 @@
       "choices": [
         {
           "text": "Rivi 1: elektronin liikkeen suunta",
-          "feedback": "Rivi 1 on oikein: negatiiviseen varaukseen vaikuttava voima osoittaa kenttää vastaan, kohti suurempaa potentiaalia. Jos rivin luulee virheelliseksi, ajattelee, että jokainen varaus liikkuu kohti pienempää potentiaalia."
+          "feedback": "Rivi 1 on oikein: negatiiviseen varaukseen vaikuttava voima osoittaa kenttää vastaan, kohti suurempaa potentiaalia. Jos pidit riviä virheellisenä, ajattelit ehkä, että jokainen varaus liikkuu kohti pienempää potentiaalia."
         },
         {
           "text": "Rivi 2: potentiaalienergian muutos",
-          "feedback": "Rivi 2 on oikein: $qV_A = -30\\,\\text{eV}$ ja $qV_B = -120\\,\\text{eV}$, joten potentiaalienergia pienenee. Jos rivin luulee virheelliseksi, sekoittaa potentiaalin ja potentiaalienergian, jonka merkki riippuu varauksesta."
+          "feedback": "Rivi 2 on oikein: $qV_A = -30\\,\\text{eV}$ ja $qV_B = -120\\,\\text{eV}$, joten potentiaalienergia pienenee. Jos pidit riviä virheellisenä, sekoitit ehkä potentiaalin ja potentiaalienergian. Potentiaalienergian etumerkki riippuu varauksen etumerkistä."
         },
         {
           "text": "Rivi 3: liike-energia elektronivoltteina",
           "correct": true,
-          "feedback": "Oikein, tämä rivi on väärin: $120\\,\\text{V}$ on kohdan B potentiaali, ei potentiaaliero. Laskettaessa tulee $U = V_B - V_A = 90\\,\\text{V}$, joten $E_\\text{k} = 90\\,\\text{eV}$ ja jouleina $1{,}4 \\cdot 10^{-17}\\,\\text{J}$."
+          "feedback": "Oikein, tämä rivi on väärin: $120\\,\\text{V}$ on kohdan B potentiaali, ei potentiaaliero. Laskussa pitää käyttää potentiaalieroa $U = V_B - V_A = 90\\,\\text{V}$, joten $E_\\text{k} = 90\\,\\text{eV}$ ja jouleina $1{,}4 \\cdot 10^{-17}\\,\\text{J}$."
         },
         {
           "text": "Rivi 4: muunnos jouleiksi",
-          "feedback": "Rivi 4 on rivin 3 arvolla oikein: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, joten elektronivoltit kerrotaan tällä luvulla. Jos rivin luulee virheelliseksi, ajattelee ehkä, että muunnoksessa pitäisi jakaa."
+          "feedback": "Rivi 4 on rivin 3 arvolla oikein: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, joten elektronivoltit kerrotaan tällä luvulla. Jos pidit riviä virheellisenä, ajattelit ehkä, että muunnoksessa pitäisi jakaa."
         },
         {
           "text": "Laskussa ei ole virhettä",
@@ -339,7 +339,7 @@
     {
       "id": "fy6-12-L3-02",
       "level": 3,
-      "text": "Elektroni ja protoni lähtevät levosta ja kulkevat kumpikin saman potentiaalieron läpi, kumpikin omaan suuntaansa. Kuinka monta kertaa suurempi on elektronin nopeus kuin protonin nopeus? Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja protonin massa $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$.",
+      "text": "Elektroni ja protoni lähtevät levosta ja kulkevat kumpikin saman potentiaalieron läpi, kumpikin omaan suuntaansa. Kuinka moninkertainen elektronin nopeus on protonin nopeuteen verrattuna? Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja protonin massa $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$.",
       "answer": 42.8561,
       "unit": "",
       "tolerance": 0.02,
@@ -361,7 +361,7 @@
     {
       "id": "fy6-12-L3-04",
       "level": 3,
-      "text": "Katodisädeputkessa elektronit lähtevät käytännössä levosta ja kiihdytetään $1{,}8\\,\\text{kV}$:n jännitteellä. Sen jälkeen ne saapuvat kahden vaakasuoran poikkeutuslevyn väliin levyjen suuntaisesti keskeltä väliä. Levyt ovat $5{,}0\\,\\text{cm}$ pitkät, niiden väli on $1{,}5\\,\\text{cm}$ ja niiden välinen jännite on $120\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Poikkeutuslevyjen välillä kenttä on homogeeninen, ja levyjen ulkopuolella kenttä jätetään huomiotta.\n\na) Laske elektronin nopeus ennen poikkeutuslevyjä.\n\nb) Laske, kuinka paljon elektroni on poikkeutunut levyjen suuntaisesta suorasta poistuessaan levyjen väliltä, ja tarkista, osuuko se levyyn.\n\nc) Perustele laskemalla, että painovoima voidaan jättää huomiotta.\n\nVastauslaatikkoon tulee kohdan b) poikkeama millimetreinä.",
+      "text": "Katodisädeputkessa elektronit lähtevät käytännössä levosta, ja ne kiihdytetään $1{,}8\\,\\text{kV}$:n jännitteellä. Sen jälkeen ne tulevat kahden vaakasuoran poikkeutuslevyn väliin levyjen suuntaisesti, yhtä kaukana kummastakin levystä. Levyt ovat $5{,}0\\,\\text{cm}$ pitkät, niiden väli on $1{,}5\\,\\text{cm}$ ja niiden välinen jännite on $120\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Poikkeutuslevyjen välissä kenttä on homogeeninen, ja levyjen ulkopuolella kenttä jätetään huomiotta.\n\na) Laske elektronin nopeus ennen poikkeutuslevyjä.\n\nb) Laske, kuinka paljon elektroni on poikkeutunut levyjen suuntaisesta suorasta poistuessaan levyjen välistä, ja tarkista, osuuko se levyyn.\n\nc) Perustele laskemalla, että painovoima voidaan jättää huomiotta.\n\nVastauslaatikkoon tulee kohdan b) poikkeama millimetreinä.",
       "kind": [
         "model",
         "reasoning"
@@ -376,7 +376,7 @@
     {
       "id": "fy6-12-L3-05",
       "level": 3,
-      "text": "Elektronisuihkun elektronien liike-energiat vaihtelevat. Jakaumaa tutkitaan vastajännitteellä: elektronit saapuvat hilalle eli ohuelle metalliverkolle, jonka potentiaali on $U_\\text{v}$ verran pienempi kuin lähteen, joten elektroni pääsee hilan läpi vain, jos sen liike-energia on vähintään $eU_\\text{v}$. Läpi päässeiden elektronien osuus mitataan eri vastajännitteillä. Taulukon arvot ovat esimerkkiaineistoa.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Nopeudet ovat niin pieniä valon nopeuteen verrattuna, että lauseke $\\tfrac{1}{2}mv^2$ pätee.\n\na) Kuinka suuri osuus elektroneista on liike-energialtaan vähintään $40\\,\\text{eV}$ mutta alle $60\\,\\text{eV}$? Perustele.\n\nb) Laske osuudet kullekin $20\\,\\text{eV}$:n energiavälille ja arvioi elektronien keskimääräinen liike-energia olettaen, että jokaisen välin elektronien energia on välin keskikohdassa.\n\nc) Laske nopeus, joka vastaa tätä keskimääräistä liike-energiaa.\n\nd) Perustele lyhyesti, miksi kohdan b) tulos on arvio eikä tarkka arvo.\n\nVastauslaatikkoon tulee kohdan c) nopeus.",
+      "text": "Elektronisuihkun elektronien liike-energiat vaihtelevat. Jakaumaa tutkitaan vastajännitteellä: elektronit saapuvat hilalle eli ohuelle metalliverkolle, jonka potentiaali on $U_\\text{v}$ verran pienempi kuin lähteen, joten elektroni pääsee hilan läpi vain, jos sen liike-energia on vähintään $eU_\\text{v}$. Läpi päässeiden elektronien osuus mitataan eri vastajännitteillä. Taulukon arvot ovat esimerkkiaineistoa.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Nopeudet ovat niin pieniä valon nopeuteen verrattuna, että lauseke $\\tfrac{1}{2}mv^2$ pätee.\n\na) Kuinka suurella osalla elektroneista liike-energia on vähintään $40\\,\\text{eV}$ mutta alle $60\\,\\text{eV}$? Perustele.\n\nb) Laske osuudet kullekin $20\\,\\text{eV}$:n energiavälille ja arvioi elektronien keskimääräinen liike-energia olettaen, että jokaisen välin elektronien energia on välin keskikohdassa.\n\nc) Laske nopeus, joka vastaa tätä keskimääräistä liike-energiaa.\n\nd) Perustele lyhyesti, miksi kohdan b) tulos on arvio eikä tarkka arvo.\n\nVastauslaatikkoon tulee kohdan c) nopeus.",
       "kind": [
         "data",
         "model",

@@ -328,7 +328,7 @@ The production $1000\,\text{GWh}$ is in a different column from the emission, an
 &= 6.6\,\text{t}
 \end{aligned}
 $$
-**Answer:** $\Delta m \approx 6.6\,\text{t}$, two significant figures, because the difference of the emission factors, $330\,\tfrac{\text{g}}{\text{kWh}}$, is a difference of two read values.
+**Answer:** $\Delta m \approx 6.6\,\text{t}$, two significant figures, because the emission factors read from the figure, $820$ and $490\,\tfrac{\text{g}}{\text{kWh}}$, are rounded to two significant figures.
 **Reasonableness:** With coal the emission is $820 \cdot 20\,000\,\text{g} = 16.4\,\text{t}$ and with gas $490 \cdot 20\,000\,\text{g} = 9.8\,\text{t}$. The difference $16.4\,\text{t} - 9.8\,\text{t} = 6.6\,\text{t}$ matches the result, and it is about $40\,\%$ of the coal emission.
 
 ## fy2-8-L2-10
@@ -432,7 +432,7 @@ If the comparison is made with the emissions produced at the power plant only, w
 
 The emission of the power plant alone would therefore underestimate the emissions of clean production methods and ignore, for example, the emissions of the fuel chain.
 
-e) The claim does not hold. The table has only two years, $2000$ and $2025$, so it shows the total change but not what happened in the years between.
+e) The claim cannot be shown to be true with the table. The table has only two years, $2000$ and $2025$, so it shows the total change but not what happened in the years between.
 
 The development may have been steady, but also sudden, for example with a new power plant or the weather (wind, water), and the emission factor may have grown in some years. To show that the decrease was steady, the values for every year would be needed; the page shows them.
 

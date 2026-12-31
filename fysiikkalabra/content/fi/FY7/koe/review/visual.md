@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4b57a307cf625582
+CONTENT-HASH: 5cddff5bc0b31f18
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] koe/solutions.md:317 and tasks.json:861 — "vaihtoehdossa B jännite on $5{,}5$-kertainen" names the comparison only later — "vaihtoehdon B jännite on $5{,}5$-kertainen A:n jännitteeseen verrattuna".
+None.
 
 ## Checked
-- batch delta review of the 121.8 language corrections: changed solution, task, option and checklist rows and the voltage graph opened at 390 px; no KaTeX errors or overflow.
+Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: the text diff only (plain body text of about the same length); no captures opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

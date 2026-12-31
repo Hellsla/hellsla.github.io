@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0169b674ffdd295f
+CONTENT-HASH: f402abe2bcf749a4
 
 ## Blocking
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- batch delta review: sim-390, sim-1280 (Tauko button), all fig-*-390 (hero and graph match their revised descriptions), theory-1280-2; text diffs.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Batch delta review: all changed segments (inquiry, lesson text and caption, kalvot); theory-1280-1.

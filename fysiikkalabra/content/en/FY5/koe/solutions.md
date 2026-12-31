@@ -363,7 +363,7 @@ The horizontal axis shows the length of the string $l\ (\text{m})$ and the verti
   <foreignObject x="285.5" y="324" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 4.02\,\text{s}^2/\text{m}$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points lie almost on a line, so the square of the period depends linearly on the measured string length $l$. According to the model of the pendulum $T^2$ is directly proportional to the length $L$ of the pendulum, and the measured $l$ differs from it by an addition. The line is drawn through the middle of the set of points, and the points are not joined into a broken line, because measurement points do not usually lie exactly on the same line because of measurement uncertainty. When the line is extended to the vertical axis, it crosses it slightly above the origin, at about $0.09\,\text{s}^2$.
+**Model answer:** The points lie almost on a line, so the square of the period depends linearly on the measured string length $l$. According to the model of the pendulum $T^2$ is directly proportional to the length $L$ of the pendulum, and the measured $l$ is shorter than it by the radius of the ball. The line is drawn through the middle of the set of points, and the points are not joined into a broken line, because measurement points do not usually lie exactly on the same line because of measurement uncertainty. When the line is extended to the vertical axis, it crosses it slightly above the origin, at about $0.09\,\text{s}^2$.
 
 ### c)
 **Given:** the line of part b

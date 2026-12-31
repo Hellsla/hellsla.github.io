@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 65b951811baf8895
+CONTENT-HASH: 9e4214dd99929ba3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta, kierros 2: pred-3: paino ja pohjan ala tuhatkertaisia, joten paine on sama; siirto: 13 600/1000 = 13,6 veteen verrattuna.
+Kierros 6: tiivistelmän kohta paineen suunnasta. Voima on kohtisuorassa pintaa vastaan, ja paine on levossa olevassa nesteessä yhtä suuri joka suuntaan; ehto "levossa" on mukana. Sama väite on teoriassa (lesson.md:46) ja palautteessa (inquiry.json:407).

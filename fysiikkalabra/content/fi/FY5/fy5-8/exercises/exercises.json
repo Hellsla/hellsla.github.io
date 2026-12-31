@@ -24,14 +24,14 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4.05, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"},
-        {"value": 13.5, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Yksi neliö näyttää jääneen pois."}
+        {"value": 4.05, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"},
+        {"value": 13.5, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Venymän korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
       "id": "fy5-8-L1-04",
       "level": 1,
-      "text": "Kuvaajassa on jousta venyttävä voima $F_\\text{v}$ jousen venymän $x$ funktiona. Lue kuvaajasta kaksi suoran pistettä. Kuinka suuri on jousen jousivakio?",
+      "text": "Kuvaaja esittää jousta venyttävää voimaa $F_\\text{v}$ jousen venymän $x$ funktiona. Lue kuvaajasta kaksi suoran pistettä. Kuinka suuri on jousen jousivakio?",
       "figure": "fy5-8/ex-suora",
       "answer": 60.0,
       "unit": "N/m",
@@ -75,7 +75,7 @@
         {
           "text": "Kun jousta ei venytetä liian pitkälle, koska liian suurella venymällä voima ei enää kasva tasaisesti.",
           "correct": true,
-          "feedback": "Oikein. Harmoninen voima on malli, joka pätee pienillä venymillä. Kun jousta venytetään liikaa, jousen aine alkaa venyä eri tavalla tai jäädä pysyvästi vääntyneeksi, eikä mittauspisteiden suora enää jatku."
+          "feedback": "Oikein. Harmoninen voima on malli, joka pätee pienillä venymillä. Kun jousta venytetään liikaa, jousi alkaa venyä eri tavalla tai sen muoto muuttuu pysyvästi, eivätkä mittauspisteet enää osu suoralle."
         }
       ]
     },
@@ -92,7 +92,7 @@
       "choices": [
         {
           "text": "Se kaksinkertaistuu, koska venyttävä voima kaksinkertaistuu ja energia on verrannollinen voimaan.",
-          "feedback": "Voima kaksinkertaistuu, mutta venytys tehdään myös kaksi kertaa pidemmällä matkalla. Siksi työ eli energia kasvaa enemmän kuin voima."
+          "feedback": "Voima kaksinkertaistuu, mutta myös venytysmatka on kaksinkertainen. Siksi työ eli energia kasvaa enemmän kuin voima."
         },
         {
           "text": "Se pysyy samana, koska jousivakio ja jousen lepopituus eivät muutu venyttäessä.",
@@ -113,7 +113,7 @@
       "id": "fy5-8-L1-08",
       "level": 1,
       "core": true,
-      "text": "Kuvaajassa on kahden jousen A ja B venymä ja jousta venyttävä voima. Lue kuvaajasta jousen B suoran (katkoviiva) kaksi pistettä. Kuinka suuri on jousen B jousivakio?",
+      "text": "Kuvaaja esittää jousia A ja B venyttävää voimaa venymän funktiona. Lue kuvaajasta kaksi pistettä jousen B suoralta (katkoviiva). Kuinka suuri on jousen B jousivakio?",
       "kind": [
         "graph"
       ],
@@ -147,8 +147,8 @@
       "unit": "N/m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 250, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"},
-        {"value": 30, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Yksi neliö näyttää jääneen pois."}
+        {"value": 250, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"},
+        {"value": 30, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Venymän korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -166,22 +166,22 @@
     {
       "id": "fy5-8-L2-04",
       "level": 2,
-      "text": "Kahden jousen A ja B jousta venyttävät voimat on esitetty venymän funktiona samassa kuvaajassa. Määritä ensin jousen A jousivakio kuvaajasta. Jousta A venytetään $0{,}080\\,\\text{m}$. Kuinka paljon jousen potentiaalienergiaa siihen varastoituu?",
+      "text": "Samassa kuvaajassa on esitetty jousia A ja B venyttävät voimat venymän funktiona. Määritä ensin jousen A jousivakio kuvaajasta. Jousta A venytetään $0{,}080\\,\\text{m}$. Kuinka paljon jousen potentiaalienergiaa siihen varastoituu?",
       "figure": "fy5-8/ex-kaksi",
       "answer": 0.192,
       "unit": "J",
       "tolerance": 0.03,
       "mistakes": [
         {"value": 0.08, "feedback": "Tarkista, kumman jousen suoraa luit."},
-        {"value": 0.384, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"},
-        {"value": 2.4, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Yksi neliö näyttää jääneen pois."}
+        {"value": 0.384, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"},
+        {"value": 2.4, "feedback": "Tarkista kaavasta, missä potenssissa venymä on. Venymän korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
       "id": "fy5-8-L2-05",
       "level": 2,
       "core": true,
-      "text": "Oppilaat määrittivät jousen jousivakion ripustamalla jouseen punnuksia ja mittaamalla jousen venymän. Taulukossa on esimerkkiaineisto mittauksesta; $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Mitkä mittauspisteet ovat lineaarisella alueella, jolla jousta venyttävä voima on suoraan verrannollinen venymään?\n\nb) Piirrä $(x, F_\\text{v})$-kuvaaja ja sovita lineaarisen alueen pisteisiin origon kautta kulkeva suora. Kuinka suuri on jousen jousivakio?\n\nAnna kohdan b) tulos vastauslaatikkoon.",
+      "text": "Opiskelijat määrittivät jousen jousivakion ripustamalla jouseen punnuksia ja mittaamalla jousen venymän. Taulukossa on esimerkkiaineisto mittauksesta; $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Mitkä mittauspisteet ovat lineaarisella alueella, jolla jousta venyttävä voima on suoraan verrannollinen venymään?\n\nb) Piirrä $(x, F_\\text{v})$-kuvaaja ja sovita lineaarisen alueen pisteisiin origon kautta kulkeva suora. Kuinka suuri on jousen jousivakio?\n\nAnna kohdan b) tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "graph",
@@ -223,7 +223,7 @@
     {
       "id": "fy5-8-L2-06",
       "level": 2,
-      "text": "Opiskelija mittaa jousen jousivakion. Jousen pituus on ilman kuormaa $12{,}0\\,\\text{cm}$. Kun jouseen ripustetaan $0{,}200\\,\\text{kg}$:n punnus, jousen pituus on levossa $20{,}0\\,\\text{cm}$. Jousen massa jätetään huomiotta; $g = 9{,}81\\,\\text{m/s}^2$.\n\nOpiskelija laskee: ”Jousta venyttää punnuksen paino $0{,}200\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2 = 1{,}962\\,\\text{N}$ ja jousen pituus on $0{,}200\\,\\text{m}$, joten $k = \\dfrac{F_\\text{v}}{x} = \\dfrac{1{,}962\\,\\text{N}}{0{,}200\\,\\text{m}} = 9{,}81\\,\\text{N/m}$.”\n\nMikä opiskelijan laskussa on virhe? Laske oikea jousivakio ja anna se vastauslaatikkoon.",
+      "text": "Opiskelija mittaa jousen jousivakion. Jousen pituus on ilman kuormaa $12{,}0\\,\\text{cm}$. Kun jouseen ripustetaan $0{,}200\\,\\text{kg}$:n punnus, jousen pituus on levossa $20{,}0\\,\\text{cm}$. Jousen massa jätetään huomiotta; $g = 9{,}81\\,\\text{m/s}^2$.\n\nOpiskelija laskee: ”Jousta venyttää punnuksen paino $0{,}200\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2 = 1{,}962\\,\\text{N}$ ja jousen pituus on $0{,}200\\,\\text{m}$, joten $k = \\dfrac{F_\\text{v}}{x} = \\dfrac{1{,}962\\,\\text{N}}{0{,}200\\,\\text{m}} = 9{,}81\\,\\text{N/m}$.”\n\nMikä virhe opiskelijan laskussa on? Laske oikea jousivakio ja anna se vastauslaatikkoon.",
       "kind": [
         "error",
         "data"
@@ -238,7 +238,7 @@
     {
       "id": "fy5-8-L2-07",
       "level": 2,
-      "text": "Kaksi jousta venytetään kumpikin levossa samalla jousta venyttävällä voimalla $12\\,\\text{N}$. Jousen 1 jousivakio on $80\\,\\text{N/m}$ ja jousen 2 jousivakio $240\\,\\text{N/m}$. Opiskelija väittää: ”Jäykempään jouseen varastoituu enemmän energiaa, koska se on jäykempi.”\n\na) Laske kummankin jousen venymä.\n\nb) Laske kummankin jousen potentiaalienergia.\n\nc) Kuinka paljon enemmän jousen potentiaalienergiaa on pehmeämmässä jousessa kuin jäykemmässä? Anna kohdan c) tulos vastauslaatikkoon.",
+      "text": "Kahta jousta venytetään: kumpaakin venyttää yhtä suuri voima $12\\,\\text{N}$, ja jouset ovat levossa. Jousen 1 jousivakio on $80\\,\\text{N/m}$ ja jousen 2 jousivakio $240\\,\\text{N/m}$. Opiskelija väittää: ”Jäykempään jouseen varastoituu enemmän energiaa, koska se on jäykempi.”\n\na) Laske kummankin jousen venymä.\n\nb) Laske kummankin jousen potentiaalienergia.\n\nc) Kuinka paljon enemmän jousen potentiaalienergiaa on pehmeämmässä jousessa kuin jäykemmässä? Anna kohdan c) tulos vastauslaatikkoon.",
       "kind": [
         "reasoning",
         "error"
@@ -253,7 +253,7 @@
     {
       "id": "fy5-8-L2-08",
       "level": 2,
-      "text": "Oppilaat venyttivät jousta voimamittarilla ja mittasivat jousen venymän $x$ ja jousta venyttävän voiman $F_\\text{v}$. Taulukossa on esimerkkiaineisto. Voimamittarin lukeman epävarmuus on $\\pm 0{,}05\\,\\text{N}$, ja venymän epävarmuus on niin pieni, ettei sitä tarvitse ottaa huomioon.\n\nMikä johtopäätös aineistosta on perusteltu?",
+      "text": "Opiskelijat venyttivät jousta voimamittarilla ja mittasivat jousen venymän $x$ ja jousta venyttävän voiman $F_\\text{v}$. Taulukossa on esimerkkiaineisto. Voimamittarin lukeman epävarmuus on $\\pm 0{,}05\\,\\text{N}$, ja venymän epävarmuus on niin pieni, ettei sitä tarvitse ottaa huomioon.\n\nMikä johtopäätös aineistosta on perusteltu?",
       "kind": [
         "data",
         "experiment"
@@ -332,7 +332,7 @@
       "unit": "m",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 0.367, "feedback": "Vertaa laskuasi energian kaavaan: onko siinä kaikki kertoimet mukana?"}
+        {"value": 0.367, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"}
       ]
     },
     {

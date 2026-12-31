@@ -721,7 +721,7 @@
      "hints": [
        "Mikä mittauksessa on epätarkinta? Miten sen voisi mitata kahden pisteen avulla?",
        "Miten suhteellinen epävarmuus $\\dfrac{\\Delta x}{x}$ muuttuu, kun $x$ kasvaa? Miten epävarmuudet $\\Delta x$ ja $\\Delta L$ vaikuttavat tulokseen $\\lambda = \\dfrac{d\\sin\\theta}{k}$?",
-       "Miten ilmoittaisit tuloksen, jotta sitä voi verrata valmistajan arvoon? Mitä muuta voit tehdä mittauksen luotettavuuden parantamiseksi, ja mitä turvallisuutta laserin kanssa pitää noudattaa?"
+       "Miten ilmoittaisit tuloksen, jotta sitä voi verrata valmistajan arvoon? Mitä muuta voit tehdä mittauksen luotettavuuden parantamiseksi, ja mitä turvallisuusohjeita laserin käytössä pitää noudattaa?"
      ],
      "criteria": [
       {

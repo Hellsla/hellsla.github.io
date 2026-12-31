@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ee4012b7a9c79f53
+CONTENT-HASH: 74119c2b16a6e81d
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta: changed wording read in the diff and in the 1280 px captures open-exercises-1280-2 (task 1-4) and open-exercises-L3-1280-2 (task 1-20); "siirtyy jokaista coulombia kohti" is clear, no layout break.
-- No 390 px capture of these solutions was opened.
+Batch delta review of the FY6 language pass: only Finnish figures.json keys changed; new keys match, plain-Finnish labels and alt texts still say ampeerimittari/volttimittari, as the exercise text does. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

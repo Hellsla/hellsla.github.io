@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c3b210cd81d84a0b
+CONTENT-HASH: 0015f6aaeb5316c3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 5 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.
+- batch delta review: radon gives about 4 of 5.9 mSv in the lesson, so measuring the home concentration and reducing it if necessary is right; the action now has its condition.

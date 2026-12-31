@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 640b69aa02a685be
+CONTENT-HASH: 5e5ceaaf5a52d209
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta: fy2-1-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
-- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -186,7 +186,7 @@ In addition, the axes lacked quantities and units, so from the reading $3.3$ you
 **Conversions:** The distance is in metres and the time in seconds, so no conversions are needed.
 **Substitution:** $v = \dfrac{2.40\,\text{m} - 0.60\,\text{m}}{8.0\,\text{s} - 2.0\,\text{s}} = \dfrac{1.80\,\text{m}}{6.0\,\text{s}} = 0.30\,\text{m/s}$
 **Answer:** $0.30\,\text{m/s}$, two significant figures like the points read. The student's number $3.3$ is a reciprocal: $\dfrac{1}{0.30\,\text{m/s}} = 3.3\,\text{s/m}$. In a correctly drawn graph $t$ is on the horizontal axis and $s$ on the vertical axis, and the axes have a quantity and a unit, for example $t\,(\text{s})$ and $s\,(\text{m})$.
-**Reasonableness:** The measurement points grow by about $0.6\,\text{m}$ every two seconds, that is, about $0.3\,\text{m/s}$. The result is of the order of the speed of a toy car.
+**Reasonableness:** In the measurement points the distance grows by about $0.6\,\text{m}$ every two seconds, so the speed is about $0.3\,\text{m/s}$. The result is of the order of the speed of a toy car.
 
 ## fy1-8-L3-04
 **Given:** $\bar{t}_{50} = 3.12\,\text{s} \pm 0.04\,\text{s}$, $\bar{t}_{200} = 3.08\,\text{s} \pm 0.04\,\text{s}$; hand-timing uncertainty $\Delta t_\text{hand} = 0.15\,\text{s}$; the claims of the discussion “the experiment went well”, “the hypothesis was correct” and “there were few errors”

@@ -212,8 +212,8 @@ def hero():
     x = nut + L (1 − 2^(−k/12))."""
     f = H.hero("fy513-hero", "Kuvitus: akustinen kitara makaa avatussa kotelossaan ylhäältä katsottuna. Kaulalla on kapo, joka "
                "painaa kielet otelautaa vasten kolmannen nauhan kohdalta. Yksi kielistä on näpätty, ja se värähtelee: "
-               "kieli on suurimmillaan kapon ja tallan puolivälissä ja pysyy paikallaan kummassakin päässä, ja sen "
-               "liikealue näkyy vaaleansinisenä. Kotelo on puulattialla, ja sen vieressä on plektra.")
+               "kielen poikkeama on suurimmillaan kapon ja tallan puolivälissä, ja kielen päät pysyvät paikallaan. "
+               "Kielen liikealue näkyy vaaleansinisenä. Kotelo on puulattialla, ja sen vieressä on plektra.")
     cy, nut, L = 302, 214, 676.0
     saddle = nut + L
     fret = [nut + L * (1 - 2 ** (-k / 12)) for k in range(21)]

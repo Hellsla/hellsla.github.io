@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 22e723d63e3f4083
+CONTENT-HASH: b22429ac6ca2fbe4
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- batch delta review: packet diff; changed solution principle paragraph rendered and viewed at 390 px.
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography. Model answer c) covers the new request.

@@ -290,7 +290,7 @@
           "feedback": "Gluons mediate the strong interaction between quarks. The electron is a lepton, and the strong interaction does not act on it."
         },
         {
-          "text": "The electrons exchange $W$ bosons, because all forces of leptons are weak.",
+          "text": "The electrons exchange $W$ bosons, because only the weak interaction acts on leptons.",
           "feedback": "$W$ bosons mediate the weak interaction, which can change the type of a particle. The repulsion of charges is electromagnetic: its mediator is the photon."
         },
         {

@@ -421,7 +421,7 @@
           "feedback": "Tämä vaatisi alan $1{,}5\\cdot10^{-10}\\,\\text{m}^2$, jolloin $R \\approx 1{,}1\\cdot10^{4}\\,\\Omega$. Silloin $1\\,\\text{mm}^2$ olisi $10^{-10}\\,\\text{m}^2$, ja langan paksuus olisi vain noin $10\\,\\mu\\text{m}$, hiusta ohuempi. Tavallisen jatkojohdon johdin on paljon paksumpi."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Metallin resistanssi on aina yhtä suuri kuin sen resistiivisyys $\\rho$, joten $R \\approx 10^{-8}\\,\\Omega$.",

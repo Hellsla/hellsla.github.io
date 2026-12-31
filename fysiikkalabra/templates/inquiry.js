@@ -263,9 +263,12 @@
   // 3. experiments: the physics stays in the simulation; this only sets, locks, reads and resets it.
   // p5 runs the sketch's setup (which defines the adapter) after the window load event, so bind lazily.
   const whenAdapter = (cb) => {
-    const t0 = Date.now();
-    const tick = () => { if (window.simAdapter) cb(window.simAdapter); else if (Date.now() - t0 < 4000) setTimeout(tick, 100); else cb(null); };
-    tick();
+    const wait = () => {
+      const t0 = Date.now();
+      const tick = () => { if (window.simAdapter) cb(window.simAdapter); else if (Date.now() - t0 < 4000) setTimeout(tick, 100); else cb(null); };
+      tick();
+    };
+    if (window.flSimLoaded) window.flSimLoaded.then(wait); else wait();   // the simulation's files may come later (sim-load.js)
   };
   // The page has one simulation. On a wide screen it stays in its column beside the experiments (.lab, site.css), which
   // sticks in view while the student works down through them. On a phone and a tablet an experiment that starts brings

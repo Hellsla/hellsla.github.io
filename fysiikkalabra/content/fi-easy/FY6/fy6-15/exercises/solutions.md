@@ -38,7 +38,7 @@
 **Vastaus:** $4{,}6\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $50\,\text{k}\Omega$.
 **Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna. Se jää kuitenkin alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, ja silloin virta on kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla.
 
-Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan. Muuten virta kulkee kenkien ohi. Kenkiä ei pidä pitää suojana.
+Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan. Jos hän koskee, virta kulkee kenkien ohi. Kenkiä ei saa pitää suojana.
 
 ## fy6-15-L1-05
 **Annettu:** johtimien resistanssi $R = 0{,}20\,\Omega$, virta $I = 16\,\text{A}$
@@ -154,7 +154,7 @@ Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$. Til
 ## fy6-15-L2-07
 **Annettu:** sulake $16\,\text{A}$, kosketusjännite $U = 230\,\text{V}$, virtatien resistanssi $R = 2{,}00\,\text{k}\Omega$
 **Kysytty:** a) virhe opiskelijan väitteessä ja laite, joka katkaisee pienen virran; b) kehon läpi kulkeva virta $I$ milliampeereina
-**Periaate:** Sulake suojaa johtoa ylikuumenemiselta, ja sen nimellisvirta on kymmenen ampeerin suuruusluokkaa. Ihmisen läpi kulkeva virta on kymmeniä tai satoja milliampeereja eli satoja kertoja pienempi. Sulake ei huomaa sitä lainkaan. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta. Kehon läpi kulkeva virta saadaan Ohmin laista.
+**Periaate:** Sulake suojaa johtoa ylikuumenemiselta, ja sen nimellisvirta on kymmenen ampeerin suuruusluokkaa. Ihmisen läpi kulkeva virta on kymmeniä tai satoja milliampeereja eli enintään muutama sadasosa siitä. Sulake ei huomaa sitä lainkaan. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta. Kehon läpi kulkeva virta saadaan Ohmin laista.
 **Kaava:** $U = RI$, josta $I = \dfrac{U}{R}$
 **Muunnokset:** $R = 2{,}00\,\text{k}\Omega = 2{,}00 \cdot 1000\,\Omega = 2000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{2000\,\Omega} = 0{,}115\,\text{A} = 115\,\text{mA}$

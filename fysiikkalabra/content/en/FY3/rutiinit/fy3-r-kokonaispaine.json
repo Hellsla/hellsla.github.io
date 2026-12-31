@@ -21,9 +21,9 @@
   },
   "syvyys": {
    "tilanne": {
-    "jarvi": "A diver is in a lake whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. A pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$.",
-    "meri": "A diver is in the sea, whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. A pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$.",
-    "sailio": "An open tank holds glycerol with the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. A pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$."
+    "jarvi": "A diver is in a lake whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. The diver's pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$.",
+    "meri": "A diver is in the sea, whose water has the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. The diver's pressure gauge shows the total pressure $p={{p}}\\,\\text{kPa}$.",
+    "sailio": "An open tank holds glycerol with the density $\\rho={{rho}}\\,\\text{kg/m}^3$. The air pressure on the surface is $p_0={{p0}}\\,\\text{kPa}$. A pressure gauge immersed in the glycerol shows the total pressure $p={{p}}\\,\\text{kPa}$."
    },
    "kysymys": "How deep is the gauge? Give the answer in metres.",
    "ratkaisu": [

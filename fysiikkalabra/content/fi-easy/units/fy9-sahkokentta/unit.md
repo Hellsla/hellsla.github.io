@@ -658,7 +658,7 @@ Nämä virheet tulevat vastaan usein. Jokaisen perässä on oikea tapa.
 - **Virhe: kondensaattorin energia on $QU$.** Oikein on, että kondensaattoriin varastoituu $\tfrac12 QU$. Toinen puoli muuttuu latauksessa johtimien sisäenergiaksi.
 - **Virhe: kun irrotettuun kondensaattoriin työnnetään eriste, jännite ja energia kasvavat.** Oikein on, että varaus pysyy samana. Siksi jännite ja energia pienenevät, eivät kasva.
 - **Virhe: etuvastuksen yli on koko lähteen jännite.** Oikein on, että vastuksen yli on vain $U - U_\text{D}$.
-- **Virhe: suuri jännite on aina vaarallinen.** Oikein on, että vaara syntyy virrasta, joka kulkee kehon kautta. Virran ajaa eli aiheuttaa kahden kohdan välinen jännite.
+- **Virhe: suuri jännite on aina vaarallinen.** Oikein on, että vaara syntyy virrasta, joka kulkee kehon kautta. Virran aiheuttaa kehon kahden kohdan välinen jännite.
 
 ## Kertaa tarvittaessa {Kertaa}
 

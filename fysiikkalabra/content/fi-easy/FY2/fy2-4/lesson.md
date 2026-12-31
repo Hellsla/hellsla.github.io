@@ -171,7 +171,7 @@ Moni ajattelee, että häviöissä energia katoaa. Energia säilyy kuitenkin kai
 Toinen virhe on pitää suuritehoista laitetta tehokkaana. Hyötysuhde on suhdeluku, ei määrä. $100\,\text{W}$:n hehkulamppu antaa valoa $5\,\text{W}$ ja $60\,\text{W}$:n lamppu $3\,\text{W}$. Molempien hyötysuhde on silti $5\,\%$. Suuritehoinen laite käyttää enemmän energiaa. Teho ei kuitenkaan kerro, kuinka suuri osa energiasta on hyötyä.
 
 ## Tiivistelmä
-- Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta: $\eta = \tfrac{E_\text{a}}{E_\text{o}} = \tfrac{P_\text{a}}{P_\text{o}}$. Se ilmoitetaan usein prosentteina. Se on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa energiasta ei päädy hyötyyn. Sähkölämmittimellä se on lähes $100\,\%$.
+- Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta: $\eta = \tfrac{E_\text{a}}{E_\text{o}} = \tfrac{P_\text{a}}{P_\text{o}}$. Se ilmoitetaan usein prosentteina. Se on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa energiasta ei muutu hyötyenergiaksi. Sähkölämmittimellä se on lähes $100\,\%$.
 - Energia säilyy: $E_\text{o} = E_\text{a} + E_\text{h}$. Häviöt ovat yleensä lämpöä, joka leviää ympäristöön.
 - Energiavirtakuviossa nuolen paksuus on verrannollinen energiaan tai tehoon. Hyötysuhde on hyötynuolen osuus tulevasta nuolesta.
 - Tasaisesti käyvän laitteen hyötysuhde ei riipu käyntiajasta, koska aika supistuu energioiden suhteesta. Käyttötilanne voi kuitenkin muuttaa sitä. Esimerkiksi bensiinimoottorin hyötysuhde on pienellä kuormalla selvästi pienempi.

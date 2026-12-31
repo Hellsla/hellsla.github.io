@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 51c365e8d71616cb
+CONTENT-HASH: a26b7a1d394f169c
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Delta review (error-value formulas, two range limits, hand tests, generated rows); only the fi 360 px capture was looked at (card after one wrong check, solution open). Breakdown-voltage variant: numbers, units and aligned conversion correct; nothing clipped.
-- Other languages unchanged, not re-checked.
+Batch delta review of the FY6 language pass: term 'sähkökentän voimakkuus' in the Principle. No captures; judged from diff and text. The rest stands on the previous PASS.

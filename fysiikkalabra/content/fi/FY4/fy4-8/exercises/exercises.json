@@ -84,7 +84,7 @@
   {
    "id": "fy4-8-L1-08",
    "level": 1,
-   "text": "Oppilas ratkaisee tehtävän: \"Laatikko liukuu kaltevaa lankkua alas $5{,}0\\,\\text{m}$:n matkan. Lankun päiden korkeusero on $1{,}5\\,\\text{m}$, ja liikettä vastustava kitkavoima on $8{,}0\\,\\text{N}$. Kuinka suuren työn kitka tekee laatikkoon?\"\n\nOppilaan ratkaisu: $$\\begin{aligned} &W = -F_\\mu h \\\\ &= -8{,}0\\,\\text{N} \\cdot 1{,}5\\,\\text{m} \\\\ &= -12\\,\\text{J} \\end{aligned}$$.\n\nMikä oppilaan ratkaisussa on virheellistä?",
+   "text": "Opiskelija ratkaisee tehtävän: \"Laatikko liukuu kaltevaa lankkua alas $5{,}0\\,\\text{m}$:n matkan. Lankun päiden korkeusero on $1{,}5\\,\\text{m}$, ja liikettä vastustava kitkavoima on $8{,}0\\,\\text{N}$. Kuinka suuren työn kitka tekee laatikkoon?\"\n\nOpiskelijan ratkaisu: $$\\begin{aligned} &W = -F_\\mu h \\\\ &= -8{,}0\\,\\text{N} \\cdot 1{,}5\\,\\text{m} \\\\ &= -12\\,\\text{J} \\end{aligned}$$.\n\nMikä opiskelijan ratkaisussa on virheellistä?",
    "kind": [
     "error",
     "concept"
@@ -100,7 +100,7 @@
     },
     {
      "text": "Etumerkki on väärä, koska kitka kasvattaa laatikon mekaanista energiaa.",
-     "feedback": "Kitka vastustaa liikettä, joten sen työ on negatiivinen ja mekaaninen energia pienenee. Oppilaan etumerkki on oikein."
+     "feedback": "Kitka vastustaa liikettä, joten sen työ on negatiivinen ja mekaaninen energia pienenee. Opiskelijan etumerkki on oikein."
     },
     {
      "text": "Kitkavoima pitää kertoa laatikon painolla eikä korkeuserolla.",
@@ -219,7 +219,7 @@
   {
    "id": "fy4-8-L2-05",
    "level": 2,
-   "text": "Oppilaat tutkivat heilurin energiaa valoportilla. Heilurin kuula päästetään levosta eri korkeuksilta $h$ mitattuna heilurin alimmasta kohdasta, ja alimmassa kohdassa oleva valoportti mittaa kuulan nopeuden $v$. Kitka ja ilmanvastus jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaisesta mittauksesta $v^2$, piirrä pisteet $(h, v^2)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda säilymislaista kulmakertoimen ja putoamiskiihtyvyyden $g$ yhteys ja laske $g$.\n\nc) Perustele, miksi suoran pitää kulkea origon kautta.\n\nVastauskenttään tulee kohdan b) tulos.",
+   "text": "Opiskelijat tutkivat heilurin energiaa valoportilla. Heilurin kuula päästetään levosta eri korkeuksilta $h$ mitattuna heilurin alimmasta kohdasta, ja alimmassa kohdassa oleva valoportti mittaa kuulan nopeuden $v$. Kitka ja ilmanvastus jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaisesta mittauksesta $v^2$, piirrä pisteet $(h, v^2)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda säilymislaista kulmakertoimen ja putoamiskiihtyvyyden $g$ yhteys ja laske $g$.\n\nc) Perustele, miksi suoran pitää kulkea origon kautta.\n\nVastauskenttään tulee kohdan b) tulos.",
    "kind": [
     "data",
     "graph",
@@ -313,7 +313,7 @@
   {
    "id": "fy4-8-L2-07",
    "level": 2,
-   "text": "Oppilaat määrittävät kitkavoiman kokeella. Puupalikka, jonka massa on $0{,}50\\,\\text{kg}$, annetaan liukua vaakasuoralla pöydällä eri alkunopeuksilla $v_0$, ja jokaisella kerralla mitataan palikan pysähtymismatka $s$. Ilmanvastus jätetään huomiotta ja kitkavoiman oletetaan olevan vakio. Taulukko on esimerkkiaineisto.\n\na) Laske $v_0^2$, piirrä pisteet $(v_0^2, s)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda energiaperiaatteesta kulmakertoimen ja kitkavoiman $F_\\mu$ yhteys ja laske kitkavoima.\n\nVastauskenttään tulee kohdan b) tulos newtoneina.",
+   "text": "Opiskelijat määrittävät kitkavoiman kokeella. Puupalikka, jonka massa on $0{,}50\\,\\text{kg}$, annetaan liukua vaakasuoralla pöydällä eri alkunopeuksilla $v_0$, ja jokaisella kerralla mitataan palikan pysähtymismatka $s$. Ilmanvastus jätetään huomiotta ja kitkavoiman oletetaan olevan vakio. Taulukko on esimerkkiaineisto.\n\na) Laske $v_0^2$, piirrä pisteet $(v_0^2, s)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda energiaperiaatteesta kulmakertoimen ja kitkavoiman $F_\\mu$ yhteys ja laske kitkavoima.\n\nVastauskenttään tulee kohdan b) tulos newtoneina.",
    "kind": [
     "data",
     "graph",
@@ -374,7 +374,7 @@
   {
    "id": "fy4-8-L2-09",
    "level": 2,
-   "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta ja liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Paino ja tukivoima eivät ole ainoita voimia: kelkkaan vaikuttaa myös suuruudeltaan vakio kitka, joka on liikkeen suuntaa vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
+   "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta ja liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Painon ja tukivoiman lisäksi kelkkaan vaikuttaa kitka, jonka suuruus on vakio ja joka osoittaa liikettä vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
    "kind": [
     "data",
     "graph"
@@ -392,7 +392,7 @@
   {
    "id": "fy4-8-L2-10",
    "level": 2,
-   "text": "Sivu <a href=\"https://www.liikenneturva.fi/liikenteessa/turvallinen-ajonopeus/\" target=\"_blank\" rel=\"noopener\">Liikenneturva: Turvallinen ajonopeus</a> (luettu 16. marraskuuta 2026) kertoo, miten ajonopeus vaikuttaa törmäyksen seurauksiin. Lue sivulta kohta ”Nopeus lisää törmäysvoimaa”. Tarkastellaan autoa, jonka massa on $1500\\,\\text{kg}$.\n\na) Laske auton liike-energia nopeuksilla $30\\,\\text{km/h}$, $50\\,\\text{km/h}$ ja $90\\,\\text{km/h}$. Nopeudet ovat tarkkoja vertailuarvoja.\n\nb) Aineiston mukaan ”Ajoneuvon törmäysenergia nelinkertaistuu, kun törmäysnopeus kaksinkertaistuu.” Perustele väite liike-energian lausekkeella. Kuinka moninkertainen auton liike-energia on nopeudella $90\\,\\text{km/h}$ verrattuna nopeuteen $30\\,\\text{km/h}$?\n\nc) Auto törmää kiinteään esteeseen ja pysähtyy. Mihin auton liike-energia siirtyy tai miksi se muuttuu?\n\nd) Aineisto ilmoittaa, että kun auto törmää kiinteään esteeseen nopeudella $50\\,\\text{km/h}$, ihmiseen, jonka massa on $80\\,\\text{kg}$, vaikuttava törmäysvoima ”on $3\\,000\\,\\text{kg}$”. Kilogramma on massan yksikkö, joten tulkitse luku voimaksi, joka on yhtä suuri kuin $3000\\,\\text{kg}$:n kappaleen paino. Kuinka pitkällä matkalla ihminen tällöin pysähtyy, kun voima oletetaan vakioksi?\n\ne) Selitä d-kohdan avulla, miksi pelkän liike-energian perusteella ei voi yksikäsitteisesti ennustaa, millaisia henkilövahinkoja törmäyksessä syntyy.\n\nVastauskenttään tulee kohdan d) pysähtymismatka.",
+   "text": "Sivu <a href=\"https://www.liikenneturva.fi/liikenteessa/turvallinen-ajonopeus/\" target=\"_blank\" rel=\"noopener\">Liikenneturva: Turvallinen ajonopeus</a> (luettu 16. marraskuuta 2026) kertoo, miten ajonopeus vaikuttaa törmäyksen seurauksiin. Lue sivulta kohta ”Nopeus lisää törmäysvoimaa”. Tarkastellaan autoa, jonka massa on $1500\\,\\text{kg}$.\n\na) Laske auton liike-energia nopeuksilla $30\\,\\text{km/h}$, $50\\,\\text{km/h}$ ja $90\\,\\text{km/h}$. Nopeudet ovat tarkkoja vertailuarvoja.\n\nb) Aineiston mukaan ”Ajoneuvon törmäysenergia nelinkertaistuu, kun törmäysnopeus kaksinkertaistuu.” Perustele väite liike-energian lausekkeella. Kuinka moninkertainen auton liike-energia on nopeudella $90\\,\\text{km/h}$ verrattuna nopeuteen $30\\,\\text{km/h}$?\n\nc) Auto törmää kiinteään esteeseen ja pysähtyy. Mihin auton liike-energia siirtyy tai millaiseksi energiaksi se muuttuu?\n\nd) Aineistossa auto törmää kiinteään esteeseen nopeudella $50\\,\\text{km/h}$. Aineiston mukaan ihmiseen, jonka massa on $80\\,\\text{kg}$, vaikuttaa silloin törmäysvoima, joka ”on $3\\,000\\,\\text{kg}$”. Kilogramma on massan yksikkö, joten tulkitse luku voimaksi, joka on yhtä suuri kuin $3000\\,\\text{kg}$:n kappaleen paino. Kuinka pitkällä matkalla ihminen tällöin pysähtyy, kun voima oletetaan vakioksi?\n\ne) Selitä d-kohdan avulla, miksi pelkän liike-energian perusteella ei voi yksikäsitteisesti ennustaa, millaisia henkilövahinkoja törmäyksessä syntyy.\n\nVastauskenttään tulee kohdan d) pysähtymismatka.",
    "kind": [
     "data",
     "reasoning",
@@ -431,7 +431,7 @@
   {
    "id": "fy4-8-L3-04",
    "level": 3,
-   "text": "Lumilautailija, jonka massa varusteineen on $70\\,\\text{kg}$, laskee levosta rinteen yläpäästä. Rinteen korkeusero on $6{,}0\\,\\text{m}$ ja rinteen pituus $45\\,\\text{m}$. Rinteen alapäästä hän liukuu vaakasuoralla lumella pysähtymiseen asti ja mittaa pysähtymiseen kuluneen matkan $s$. Taulukko on esimerkkiaineisto kuudesta laskusta. Ilmanvastus jätetään huomiotta, ja lumen kitkavoima oletetaan vakioksi sekä rinteessä että vaakasuoralla.\n\na) Laske pysähtymismatkan keskiarvo.\n\nb) Laske lumen keskimääräinen kitkavoima energiaperiaatteella.\n\nc) Laske lautailijan nopeus rinteen alapäässä ja perustele, miksi se on pienempi kuin kitkattomassa tapauksessa.\n\nVastauskenttään tulee kohdan b) tulos.",
+   "text": "Lumilautailija, jonka massa varusteineen on $70\\,\\text{kg}$, laskee levosta rinteen yläpäästä. Rinteen korkeusero on $6{,}0\\,\\text{m}$ ja rinteen pituus $45\\,\\text{m}$. Rinteen alapäästä hän liukuu vaakasuoralla lumella pysähtymiseen asti ja mittaa pysähtymismatkan $s$. Taulukko on esimerkkiaineisto kuudesta laskusta. Ilmanvastus jätetään huomiotta, ja lumen kitkavoima oletetaan vakioksi sekä rinteessä että vaakasuoralla.\n\na) Laske pysähtymismatkan keskiarvo.\n\nb) Laske lumen keskimääräinen kitkavoima energiaperiaatteella.\n\nc) Laske lautailijan nopeus rinteen alapäässä ja perustele, miksi se on pienempi kuin kitkattomassa tapauksessa.\n\nVastauskenttään tulee kohdan b) tulos.",
    "kind": [
     "data",
     "model"
@@ -476,7 +476,7 @@
   {
    "id": "fy4-8-L3-05",
    "level": 3,
-   "text": "Tennispallo, jonka massa on $0{,}057\\,\\text{kg}$, pudotetaan levosta kovalle lattialle $1{,}20\\,\\text{m}$:n korkeudelta. Pallon korkeus mitataan videolta jokaisen kimmahduksen jälkeen ylimmässä kohdassa. Taulukko on esimerkkiaineisto. Ilmanvastus jätetään huomiotta, joten mekaaninen energia muuttuu vain kimmahduksissa. Nollataso on lattia.\n\na) Laske pallon mekaaninen energia jokaisessa ylimmässä kohdassa sekä se osuus, jonka pallo säilyttää kustakin kimmahduksesta.\n\nb) Laske säilyneiden osuuksien keskiarvo prosentteina.\n\nc) Laske, kuinka paljon mekaanista energiaa muuttuu sisäenergiaksi ensimmäisessä kimmahduksessa. Perustele aineiston avulla, säilyykö pallon mekaaninen energia kimmahduksissa ja säilyykö kokonaisenergia.\n\nVastauskenttään tulee kohdan b) tulos.",
+   "text": "Tennispallo, jonka massa on $0{,}057\\,\\text{kg}$, pudotetaan levosta kovalle lattialle $1{,}20\\,\\text{m}$:n korkeudelta. Pallon korkeus mitataan videolta jokaisen kimmahduksen jälkeen ylimmässä kohdassa. Taulukko on esimerkkiaineisto. Ilmanvastus jätetään huomiotta, joten mekaaninen energia muuttuu vain kimmahduksissa. Nollataso on lattia.\n\na) Laske pallon mekaaninen energia jokaisessa ylimmässä kohdassa sekä se osuus mekaanisesta energiasta, jonka pallo säilyttää kussakin kimmahduksessa.\n\nb) Laske säilyneiden osuuksien keskiarvo prosentteina.\n\nc) Laske, kuinka paljon mekaanista energiaa muuttuu sisäenergiaksi ensimmäisessä kimmahduksessa. Perustele aineiston avulla, säilyykö pallon mekaaninen energia kimmahduksissa ja säilyykö kokonaisenergia.\n\nVastauskenttään tulee kohdan b) tulos.",
    "kind": [
     "data",
     "reasoning",

@@ -1,0 +1,2124 @@
+# FY1: vanha → uusi (vaihe 2)
+
+Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, lopuksi selkosuomi ja englanti.
+
+
+## fy1-1 (116)
+
+- **fy1-1/1** inquiry.json, contribution
+  - VANHA: Fysiikka rakentaa malleja ja testaa ne mittauksilla, ja kohteiden koot käsitetään kymmenpotensseina: koko kirjoitetaan muodossa $a\cdot10^{n}$, kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja jokainen kymmenpotenssin askel on kymmenkertainen koko.
+  - UUSI: Fysiikka rakentaa malleja ja testaa ne mittauksilla, ja kohteiden koot käsitetään kymmenpotensseina: koko kirjoitetaan muodossa $a\cdot10^{n}$, kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja jokainen kymmenpotenssin askel kymmenkertaistaa koon.
+- **fy1-1/2** inquiry.json, pred-1 / choices / b / feedback
+  - VANHA: Atomi on siis kymmeniätuhansia kertoja ydintään suurempi: jos atomi olisi jalkapallostadion, ydin olisi sen keskellä herneen kokoinen.
+  - UUSI: Atomi on siis kymmeniätuhansia kertoja niin suuri kuin sen ydin: jos atomi olisi jalkapallostadion, ydin olisi sen keskellä herneen kokoinen.
+- **fy1-1/3** inquiry.json, pred-2 / prompt
+  - VANHA: Aurinkokunnan planeetat kiertävät Aurinkoa Neptunuksen rataa myöten.
+  - UUSI: Aurinkokunnan planeettojen alue ulottuu Auringosta Neptunuksen rataan asti.
+- **fy1-1/4** inquiry.json, pred-2 / choices / b / feedback
+  - VANHA: Neljä suuruusluokkaa on vasta Neptunuksen radan ja lähimmän tähden etäisyyden luokkaa, ja Linnunrata on vielä paljon suurempi.
+  - UUSI: Neljä suuruusluokkaa on vasta Neptunuksen radan koon ja lähimmän tähden etäisyyden ero, ja Linnunrata on vielä paljon suurempi.
+- **fy1-1/5** inquiry.json, pred-2 / choices / c / feedback
+  - VANHA: Linnunrata on noin sata miljoonaa kertaa planeettojen aluetta suurempi.
+  - UUSI: Linnunrata on noin sata miljoonaa kertaa niin suuri kuin planeettojen alue.
+- **fy1-1/6** inquiry.json, pred-2 / choices / d / feedback
+  - VANHA: Jo kahdeksan kymmenkertaistusta tekee sadan miljoonan kertaisen eron.
+  - UUSI: Jo kahdeksan kymmenkertaistusta merkitsee satamiljoonakertaista eroa.
+- **fy1-1/7** inquiry.json, exp-1 / question / hints / 2
+  - VANHA: Askelten määrä on eksponenttien erotus, suuremmasta pienempi.
+  - UUSI: Askelten määrä saadaan, kun suuremmasta eksponentista vähennetään pienempi.
+- **fy1-1/8** inquiry.json, exp-1 / question / mistakes / 1 / feedback
+  - VANHA: Tämä on kokojen suhde eli se, kuinka monta kertaa suurempi atomi on.
+  - UUSI: Tämä on kokojen suhde eli se, kuinka moninkertainen atomin koko on ytimeen verrattuna.
+- **fy1-1/9** inquiry.json, exp-1 / question / mistakes / 2 / feedback
+  - VANHA: Tämä on kokojen suhde eli se, kuinka monta kertaa suurempi atomi on.
+  - UUSI: Tämä on kokojen suhde eli se, kuinka moninkertainen atomin koko on ytimeen verrattuna.
+- **fy1-1/10** inquiry.json, exp-1 / question / mistakes / 3 / feedback
+  - VANHA: Atomi on ydintään suurempi, joten ero lasketaan suuremmasta pienempi: $-10 - (-15) = 5$.
+  - UUSI: Atomi on ydintään suurempi, joten suuremmasta eksponentista vähennetään pienempi: $-10 - (-15) = 5$.
+- **fy1-1/11** inquiry.json, exp-1 / question / solution
+  - VANHA: Jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko, ja askelten määrä on eksponenttien erotus, suuremmasta pienempi.
+  - UUSI: Jokainen askel kymmenpotenssista seuraavaan kymmenkertaistaa koon, ja askelten määrä saadaan, kun suuremmasta eksponentista vähennetään pienempi.
+- **fy1-1/12** inquiry.json, exp-3 / intro
+  - VANHA: Laske kysymyksessä näiden puoliväli.
+  - UUSI: Laske alla olevassa kysymyksessä näiden kahden rivin eksponenttien puoliväli.
+- **fy1-1/13** inquiry.json, exp-3 / question / mistakes / 2 / feedback
+  - VANHA: Otit keskiarvon kokoina metreinä, mikä antaa suunnilleen maailmankaikkeuden koon puolikkaan.
+  - UUSI: Laskit keskiarvon suoraan metreinä ilmoitetuista luvuista, mikä antaa suunnilleen puolet maailmankaikkeuden koosta.
+- **fy1-1/14** inquiry.json, menetelmat / text
+  - VANHA: Mikään simulaation koko ei ole yhden mittanauhan tulos.
+  - UUSI: Simulaation kokoja ei voi mitata yhdellä mittanauhalla.
+- **fy1-1/15** inquiry.json, menetelmat / question / choices / a / feedback
+  - VANHA: Mikään mittanauha ei ole näin pieni, eikä protoni ole valon aallonpituutta suurempi, joten sitä ei voi nähdä suurennuslasilla.
+  - UUSI: Mikään mittanauha ei ole näin pieni, ja protoni on paljon valon aallonpituutta pienempi, joten sitä ei voi nähdä suurennuslasilla.
+- **fy1-1/16** inquiry.json, tunnista / choices / d / feedback
+  - VANHA: Tunnetut tähtien jäänteinä syntyneet mustat aukot ovat noin kolme kertaa Auringon massaisia tai raskaampia, joten $1{,}4$ Auringon massan kohde, jolla on $20\,\text{km}$:n kokoinen pyörivä pinta, on neutronitähti.
+  - UUSI: Tunnettujen tähtien jäänteinä syntyneiden mustien aukkojen massa on vähintään noin kolme Auringon massaa, joten $1{,}4$ Auringon massan kohde, jolla on $20\,\text{km}$:n kokoinen pyörivä pinta, on neutronitähti.
+- **fy1-1/17** inquiry.json, vuorovaikutukset / choices / b / feedback
+  - VANHA: Ytimen hiukkasten välinen gravitaatio on aivan liian heikko: kahden protonin sähköinen hylkiminen on noin $10^{36}$ kertaa niiden gravitaatiota voimakkaampi.
+  - UUSI: Ytimen hiukkasten välinen gravitaatio on aivan liian heikko: kahden protonin sähköinen hylkiminen on noin $10^{36}$ kertaa niin voimakas kuin niiden välinen gravitaatio.
+- **fy1-1/18** inquiry.json, virhe / prompt
+  - VANHA: Aurinko on siis kaksi kertaa Maata suurempi."
+  - UUSI: Aurinko on siis kaksi kertaa niin suuri kuin Maa."
+- **fy1-1/19** inquiry.json, virhe / choices / b / text
+  - VANHA: Ero $2$ on kymmenpotenssien lukumäärä, joten Aurinko on noin $10^{2} = 100$ kertaa suurempi eikä 2 kertaa.
+  - UUSI: Ero $2$ on kymmenpotenssien lukumäärä, joten Aurinko on noin $10^{2} = 100$ kertaa niin suuri kuin Maa eikä 2 kertaa niin suuri.
+- **fy1-1/20** inquiry.json, siirto / prompt
+  - VANHA: Kaksi mittaajaa seisoo samalla pohjois–etelä-suoralla etäisyyden $8{,}0\cdot10^{2}\,\text{km}$ päässä toisistaan.
+  - UUSI: Kaksi mittaajaa seisoo samalla pohjois–etelä-suoralla $8{,}0\cdot10^{2}\,\text{km}$:n päässä toisistaan.
+- **fy1-1/21** inquiry.json, siirto / prompt
+  - VANHA: Keskipäivällä Aurinko on toisen kohdalla suoraan pään päällä, mutta toisen mittaajan pystysuora tikku heittää varjon, joka kertoo, että Auringon säde on $7{,}2^\circ$ kulmassa tikkuun nähden.
+  - UUSI: Keskipäivällä Aurinko on ensimmäisen mittaajan kohdalla suoraan pään päällä, mutta toisen mittaajan pystysuora tikku heittää varjon, josta päätellään, että auringonsäteet ovat $7{,}2^\circ$:n kulmassa tikkuun nähden.
+- **fy1-1/22** inquiry.json, siirto / prompt
+  - VANHA: Aurinko on niin kaukana, että sen säteet ovat yhdensuuntaiset, joten kulma $7{,}2^\circ$ on myös mittaajien välinen kaarikulma Maan keskipisteestä.
+  - UUSI: Aurinko on niin kaukana, että sen säteet ovat yhdensuuntaiset, joten kulma $7{,}2^\circ$ on myös mittaajien välistä kaarta vastaava keskuskulma Maan keskipisteessä.
+- **fy1-1/23** inquiry.json, siirto / hints / 1
+  - VANHA: Koko maapallon ympäri kaarikulma on $360^\circ$.
+  - UUSI: Koko maapallon ympäri kierrettäessä keskuskulma on $360^\circ$.
+- **fy1-1/24** inquiry.json, siirto / solution
+  - VANHA: **Annettu:** mittaajien välimatka $s = 8{,}0\cdot10^{2}\,\text{km}$ ja kaarikulma $\alpha = 7{,}2^\circ$; Maa on pallo
+  - UUSI: **Annettu:** mittaajien välimatka $s = 8{,}0\cdot10^{2}\,\text{km}$ ja keskuskulma $\alpha = 7{,}2^\circ$; Maa on pallo
+- **fy1-1/25** inquiry.json, check-1 / choices / a / feedback
+  - VANHA: Jätit kerroinosan huomiotta.
+  - UUSI: Jätit kertoimen huomiotta.
+- **fy1-1/26** inquiry.json, check-1 / choices / a / feedback
+  - VANHA: Kun kerroinosa on yli noin 3, lähin kymmenpotenssi on seuraava: kymmenpotenssien akselilla luku $4{,}0\cdot10^{16}$ on lähempänä kohtaa $10^{17}$ kuin kohtaa $10^{16}$.
+  - UUSI: Kun kerroin on yli noin 3, lähin kymmenpotenssi on seuraava: kymmenpotenssien akselilla luku $4{,}0\cdot10^{16}$ on lähempänä kohtaa $10^{17}$ kuin kohtaa $10^{16}$.
+- **fy1-1/27** inquiry.json, check-1 / choices / b / feedback
+  - VANHA: Kerroinosa $4{,}0$ on yli noin 3, joten lähin kymmenpotenssi on $10^{17}\,\text{m}$.
+  - UUSI: Kerroin $4{,}0$ on yli noin 3, joten lähin kymmenpotenssi on $10^{17}\,\text{m}$.
+- **fy1-1/28** inquiry.json, check-1 / choices / d / feedback
+  - VANHA: Poimit kerroinosan neljä eksponentiksi.
+  - UUSI: Poimit kertoimen neljä eksponentiksi.
+- **fy1-1/29** inquiry.json, check-1 / choices / d / feedback
+  - VANHA: Eksponentti on $16$, ja kerroinosa $4{,}0$ vain ratkaisee, pyöristyykö se alas vai ylös.
+  - UUSI: Eksponentti on $16$, ja kerroin $4{,}0$ ratkaisee vain sen, pyöristetäänkö alas- vai ylöspäin.
+- **fy1-1/30** inquiry.json, check-c2 / prompt
+  - VANHA: Kuinka monta kertaa suurempi $\text{B}$ on suuruusluokan tarkkuudella?
+  - UUSI: Kuinka moninkertainen kohteen $\text{B}$ koko on kohteeseen $\text{A}$ verrattuna suuruusluokan tarkkuudella?
+- **fy1-1/31** inquiry.json, check-c2 / choices / a / text
+  - VANHA: Noin $5$ kertaa suurempi
+  - UUSI: Noin $5$-kertainen
+- **fy1-1/32** inquiry.json, check-c2 / choices / a / feedback
+  - VANHA: Ero 5 kertoo kymmenpotenssin askelten määrän, ja jokainen askel on kymmenkertainen koko, joten suhde on $10^{5}$.
+  - UUSI: Ero 5 kertoo kymmenpotenssin askelten määrän, ja jokainen askel kymmenkertaistaa koon, joten suhde on $10^{5}$.
+- **fy1-1/33** inquiry.json, check-c2 / choices / b / text
+  - VANHA: Noin $10^{5}$ eli satatuhatta kertaa suurempi
+  - UUSI: Noin $10^{5}$-kertainen eli satatuhatkertainen
+- **fy1-1/34** inquiry.json, check-c2 / choices / b / feedback
+  - VANHA: Suuruusluokkien välissä on $8-3 = 5$ askelta, ja jokainen askel on kymmenkertainen koko: $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$.
+  - UUSI: Suuruusluokkien välissä on $8-3 = 5$ askelta, ja jokainen askel kymmenkertaistaa koon: $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$.
+- **fy1-1/35** inquiry.json, check-c2 / choices / c / text
+  - VANHA: Noin $10^{11}$ eli sata miljardia kertaa suurempi
+  - UUSI: Noin $10^{11}$-kertainen eli satamiljardikertainen
+- **fy1-1/36** inquiry.json, check-c2 / choices / d / text
+  - VANHA: Noin $8/3 \approx 2{,}7$ eli lähes kolme kertaa suurempi
+  - UUSI: Noin $8/3 \approx 2{,}7$-kertainen eli lähes kolminkertainen
+- **fy1-1/37** inquiry.json, check-c2 / choices / d / feedback
+  - VANHA: Koko on kymmenpotenssi, ei eksponentti: suhde on $10^{8}/10^{3}$, ja se on eksponenttien erotus ylhäällä, $10^{8-3} = 10^{5}$.
+  - UUSI: Koko on kymmenpotenssi, ei eksponentti: suhde on $10^{8}/10^{3}$, ja sen eksponentti on eksponenttien erotus: $10^{8-3} = 10^{5}$.
+- **fy1-1/38** inquiry.json, check-2 / prompt
+  - VANHA: Kuinka monta kertaa Auringon halkaisija on neutronitähden halkaisijaa suurempi?
+  - UUSI: Kuinka moninkertainen Auringon halkaisija on neutronitähden halkaisijaan verrattuna?
+- **fy1-1/39** inquiry.json, check-2 / hints / 1
+  - VANHA: Kysymys "kuinka monta kertaa suurempi" on jakolasku: suurempi koko jaetaan pienemmällä.
+  - UUSI: Kysymykseen "kuinka moninkertainen" vastataan jakolaskulla: suurempi koko jaetaan pienemmällä.
+- **fy1-1/40** inquiry.json, check-2 / mistakes / 2 / feedback
+  - VANHA: Kun kysytään, kuinka monta kertaa Aurinko on suurempi, Auringon halkaisija jaetaan neutronitähden halkaisijalla.
+  - UUSI: Kun kysytään, kuinka moninkertainen Auringon halkaisija on, Auringon halkaisija jaetaan neutronitähden halkaisijalla.
+- **fy1-1/41** inquiry.json, check-2 / solution
+  - VANHA: **Kysytty:** kokojen suhde $k$ (kuinka monta kertaa Auringon halkaisija on neutronitähden halkaisijaa suurempi)
+  - UUSI: **Kysytty:** kokojen suhde $k$ (kuinka moninkertainen Auringon halkaisija on neutronitähden halkaisijaan verrattuna)
+- **fy1-1/42** inquiry.json, check-2 / solution
+  - VANHA: **Periaate:** Kysymys "kuinka monta kertaa suurempi" on jakolasku: suurempi koko jaetaan pienemmällä.
+  - UUSI: **Periaate:** Kysymykseen "kuinka moninkertainen" vastataan jakolaskulla: suurempi koko jaetaan pienemmällä.
+- **fy1-1/43** inquiry.json, check-3 / model
+  - VANHA: Suuruusluokkien ero kertoo, montako kymmenpotenssin askelta kohteiden koot ovat toisistaan, ja jokainen askel on kymmenkertainen koko.
+  - UUSI: Suuruusluokkien ero kertoo, montako kymmenpotenssin askelta kohteiden kokojen välillä on, ja jokainen askel kymmenkertaistaa koon.
+- **fy1-1/44** inquiry.json, check-3 / model
+  - VANHA: Jos ero on viisi, suurempi kohde on noin $10^{5}$ eli satatuhatta kertaa suurempi.
+  - UUSI: Jos ero on viisi, suurempi kohde on noin $10^{5}$ eli satatuhatta kertaa niin suuri kuin pienempi.
+- **fy1-1/45** lesson.md, ### Suuruusluokka kertoo karkean koon
+  - VANHA: Kohteiden koot ovat pyöristettyjä arvoja: ihmiset, muurahaiset ja galaksit eivät ole kaikki samankokoisia.
+  - UUSI: Kohteiden koot ovat pyöristettyjä arvoja: ihmiset ovat keskenään erikokoisia, samoin muurahaiset ja galaksit.
+- **fy1-1/46** lesson.md, ## Kaava: Kuinka monta kertaa suurempi?
+  - VANHA: ## Kaava: Kuinka monta kertaa suurempi?
+  - UUSI: ## Kaava: Kuinka moninkertainen koko?
+- **fy1-1/47** lesson.md, ## Kaava: Kuinka monta kertaa suurempi?
+  - VANHA: Kun halutaan tietää, kuinka monta kertaa jokin on toista suurempi, suurempi koko jaetaan pienemmällä:
+  - UUSI: Kun halutaan tietää, kuinka moninkertainen jokin koko on toiseen verrattuna, suurempi koko jaetaan pienemmällä:
+- **fy1-1/48** lesson.md, ## Kaava: Kuinka monta kertaa suurempi?
+  - VANHA: Tässä $k$ on kokojen suhde eli se, kuinka monta kertaa suurempi kohde on.
+  - UUSI: Tässä $k$ on kokojen suhde eli se, kuinka moninkertainen suurempi koko on pienempään verrattuna.
+- **fy1-1/49** lesson.md, ## Kaava: Kuinka monta kertaa suurempi?
+  - VANHA: Jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko.
+  - UUSI: Jokainen askel kymmenpotenssista seuraavaan kymmenkertaistaa koon.
+- **fy1-1/50** lesson.md, ## Kaava: Kuinka monta kertaa suurempi?
+  - VANHA: Niiden välissä on viisi askelta, joten atomi on noin $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$ eli satatuhatta kertaa protonia suurempi.
+  - UUSI: Niiden välissä on viisi askelta, joten atomi on noin $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$ eli satatuhatta kertaa niin suuri kuin protoni.
+- **fy1-1/51** lesson.md, ## Kaava: Kuinka monta kertaa suurempi?
+  - VANHA: Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa protonia suurempi."
+  - UUSI: Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa niin suuri kuin protoni."
+- **fy1-1/52** lesson.md, ## Kaava: Kuinka monta kertaa suurempi?
+  - VANHA: 5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa suurempi}
+  - UUSI: 5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa niin suuri}
+- **fy1-1/53** lesson.md, ### Atomi on ydintään kymmeniätuhansia kertoja suurempi
+  - VANHA: ### Atomi on ydintään kymmeniätuhansia kertoja suurempi
+  - UUSI: ### Atomi on kymmeniätuhansia kertoja niin suuri kuin sen ydin
+- **fy1-1/54** lesson.md, ### Atomi on ydintään kymmeniätuhansia kertoja suurempi
+  - VANHA: Suuruusluokkia niiden välillä on neljä tai viisi, joten atomi on kymmeniätuhansia kertoja ydintään suurempi.
+  - UUSI: Suuruusluokkia niiden välillä on neljä tai viisi, joten atomi on kymmeniätuhansia kertoja niin suuri kuin sen ydin.
+- **fy1-1/56** lesson.md, ### Kohdetyyppejä, ei portaita
+  - VANHA: Kaikki tähtitieteelliset kohteet eivät ole portaita samassa sisäkkäisyydessä.
+  - UUSI: Kaikki tähtitieteelliset kohteet eivät ole saman sisäkkäisen rakenteen portaita.
+- **fy1-1/57** lesson.md, ## Esimerkki
+  - VANHA: Kuinka monta kertaa vetyatomi on protonia suurempi, ja kuinka monta kymmenpotenssia niiden suuruusluokkien välillä on?
+  - UUSI: Kuinka moninkertainen vetyatomin halkaisija on protonin halkaisijaan verrattuna, ja kuinka monta kymmenpotenssia niiden suuruusluokkien välillä on?
+- **fy1-1/58** lesson.md, ## Esimerkki
+  - VANHA: Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+  - UUSI: Kysymykseen ”kuinka moninkertainen” vastataan jakolaskulla: suurempi koko jaetaan pienemmällä.
+- **fy1-1/59** lesson.md, ## Esimerkki
+  - VANHA: Vetyatomi on noin $6{,}5\cdot10^{4}$ eli noin 65 000 kertaa protonia suurempi.
+  - UUSI: Vetyatomi on noin $6{,}5\cdot10^{4}$ eli noin 65 000 kertaa niin suuri kuin protoni.
+- **fy1-1/60** lesson.md, ## Esimerkki
+  - VANHA: Suuruusluokkatarkistus: jos protoni suurennettaisiin millimetrin kokoiseksi, atomi olisi $65\,000\,\text{mm} = 65\,\text{m}$ eli noin kymmenien metrien luokkaa.
+  - UUSI: Suuruusluokkatarkistus: jos protoni suurennettaisiin millimetrin kokoiseksi, atomi olisi $65\,000\,\text{mm} = 65\,\text{m}$ eli kymmenien metrien luokkaa.
+- **fy1-1/61** lesson.md, ## Yleinen virhekäsitys
+  - VANHA: Lisäksi hyvin erikokoiset kohteet eivät kaikki erotu tunnistettavina samassa mittakaavakuvassa, jos ne piirretään oikeassa kokosuhteessa.
+  - UUSI: Lisäksi hyvin erikokoisia kohteita ei voi kaikkia tunnistaa samasta kuvasta, jos ne piirretään oikeassa kokosuhteessa.
+- **fy1-1/62** lesson.md, ## Tiivistelmä
+  - VANHA: - Kymmenpotenssimuoto $a\cdot10^{n}$ kirjoittaa hyvin pienet ja hyvin suuret luvut lyhyesti; yksi askel eksponentissa on kymmenkertainen koko.
+  - UUSI: - Kymmenpotenssimuodossa $a\cdot10^{n}$ hyvin pienet ja hyvin suuret luvut voi kirjoittaa lyhyesti; kun eksponentti kasvaa yhdellä, koko kymmenkertaistuu.
+- **fy1-1/63** lesson.md, ## Tiivistelmä
+  - VANHA: Kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja jokainen kymmenpotenssin askel on kymmenkertainen koko.
+  - UUSI: Kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja jokainen kymmenpotenssin askel kymmenkertaistaa koon.
+- **fy1-1/64** lesson.md, ## Tiivistelmä
+  - VANHA: Atomi on kymmeniätuhansia kertoja ydintään suurempi.
+  - UUSI: Atomi on kymmeniätuhansia kertoja niin suuri kuin sen ydin.
+- **fy1-1/65** exercises.json, fy1-1-L1-02 / text
+  - VANHA: Montako suuruusluokkaa niiden koon välillä on?
+  - UUSI: Montako suuruusluokkaa niiden kokojen välillä on?
+- **fy1-1/66** exercises.json, fy1-1-L1-04 / text
+  - VANHA: Kuinka monta kertaa atomi on ydintään suurempi?
+  - UUSI: Kuinka moninkertainen atomin halkaisija on ytimen halkaisijaan verrattuna?
+- **fy1-1/67** exercises.json, fy1-1-L1-05 / text
+  - VANHA: Kuinka monta kertaa hius on punasolua paksumpi?
+  - UUSI: Kuinka moninkertainen hiuksen paksuus on punasolun halkaisijaan verrattuna?
+- **fy1-1/68** exercises.json, fy1-1-L1-06 / choices / b / feedback
+  - VANHA: Malli kuvaa ilmiötä ja tuottaa ennusteita, ja sen paikkansapitävyys on rajattu tiettyihin oloihin: esimerkiksi putoamismalli, joka ei huomioi ilmanvastusta, ei kuvaa höyhenen putoamista.
+  - UUSI: Malli kuvaa ilmiötä ja tuottaa ennusteita, ja se pätee vain tietyissä oloissa: esimerkiksi putoamismalli, joka ei huomioi ilmanvastusta, ei kuvaa höyhenen putoamista.
+- **fy1-1/69** exercises.json, fy1-1-L1-06 / choices / c / feedback
+  - VANHA: Kun uusi mittaus poikkeaa ennusteesta, mallia korjataan tai sen voimassaolo rajataan.
+  - UUSI: Kun uusi mittaus poikkeaa ennusteesta, mallia korjataan tai sen pätevyysalue rajataan.
+- **fy1-1/70** exercises.json, fy1-1-L1-06 / choices / d / feedback
+  - VANHA: Kun huolellinen mittaus poikkeaa mallin ennusteesta, ratkaisee koe: malli korjataan tai sen voimassaolo rajataan, eikä mittausta hylätä pelkästään siksi, että se ei sovi malliin.
+  - UUSI: Kun huolellinen mittaus poikkeaa mallin ennusteesta, ratkaisee koe: mallia korjataan tai sen pätevyysalue rajataan, eikä mittausta hylätä pelkästään siksi, että se ei sovi malliin.
+- **fy1-1/71** exercises.json, fy1-1-L1-08 / text
+  - VANHA: Kuinka monta kertaa suurempi hiekanjyvä on virusta suuruusluokkien perusteella?
+  - UUSI: Kuinka moninkertainen hiekanjyvän halkaisija on viruksen halkaisijaan verrattuna suuruusluokkien perusteella?
+- **fy1-1/72** exercises.json, fy1-1-L1-09 / text
+  - VANHA: Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi.
+  - UUSI: Kohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun.
+- **fy1-1/73** exercises.json, fy1-1-L1-09 / choices / a / feedback
+  - VANHA: Oikein: Auringon halkaisija on $$\begin{aligned} &1{,}39\cdot10^{9}\,\text{m} : 3{,}47\cdot10^{6}\,\text{m} \\ &\approx400 \end{aligned}$$ kertaa Kuun halkaisija, joten Aurinko on noin $400$ kertaa Kuuta kauempana: $$\begin{aligned} &3{,}84\cdot10^{8}\,\text{m}\cdot400 \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$.
+  - UUSI: Oikein: Auringon halkaisija on $$\begin{aligned} &1{,}39\cdot10^{9}\,\text{m} : 3{,}47\cdot10^{6}\,\text{m} \\ &\approx400 \end{aligned}$$ kertaa Kuun halkaisija, joten Aurinko on noin $400$ kertaa niin kaukana kuin Kuu: $$\begin{aligned} &3{,}84\cdot10^{8}\,\text{m}\cdot400 \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$.
+- **fy1-1/74** exercises.json, fy1-1-L1-09 / choices / b / feedback
+  - VANHA: Tämä on vain noin $4$ kertaa Kuun etäisyys, vaikka Aurinko on noin $400$ kertaa Kuuta suurempi.
+  - UUSI: Tämä on vain noin $4$ kertaa Kuun etäisyys, vaikka Auringon halkaisija on noin $400$ kertaa Kuun halkaisija.
+- **fy1-1/75** exercises.json, fy1-1-L1-09 / choices / b / feedback
+  - VANHA: Niin lähellä Aurinko näyttäisi noin sata kertaa Kuuta suuremmalta, eikä Kuu peittäisi sitä pimennyksessä.
+  - UUSI: Niin lähellä Aurinko näyttäisi noin sata kertaa niin leveältä kuin Kuu, eikä Kuu peittäisi sitä pimennyksessä.
+- **fy1-1/76** exercises.json, fy1-1-L1-11 / text
+  - VANHA: Arvioi ensin päässä, minkä suuruusluokan lukumäärä atomeja jonoon mahtuu.
+  - UUSI: Arvioi ensin päässä, mitä suuruusluokkaa jonoon mahtuvien atomien lukumäärä on.
+- **fy1-1/77** exercises.json, fy1-1-L1-11 / choices / a / feedback
+  - VANHA: Tämä vaatisi atomin halkaisijaksi noin $7\cdot10^{-9}\,\text{m}$, eli noin $70$ kertaa vetyatomia suuremman.
+  - UUSI: Tämä vaatisi atomin halkaisijaksi noin $7\cdot10^{-9}\,\text{m}$, eli noin $70$ kertaa vetyatomin halkaisijan.
+- **fy1-1/78** exercises.json, fy1-1-L2-01 / text
+  - VANHA: Kuinka monta Linnunradan halkaisijaa mahtuisi rivissä havaittavan maailmankaikkeuden halkaisijalle?
+  - UUSI: Kuinka monta Linnunrataa mahtuisi peräkkäin havaittavan maailmankaikkeuden halkaisijan matkalle?
+- **fy1-1/79** exercises.json, fy1-1-L2-04 / text
+  - VANHA: Kuinka monta kertaa suurempi Auringon tilavuus on kuin Maan tilavuus?
+  - UUSI: Kuinka moninkertainen Auringon tilavuus on Maan tilavuuteen verrattuna?
+- **fy1-1/80** exercises.json, fy1-1-L2-07 / text
+  - VANHA: Pino, jossa on $N$ arkkia, on $h = dN$ korkea, missä $d$ on yhden arkin paksuus, joten pisteet asettuvat suoralle, joka kulkee origon kautta ja jonka kulmakerroin on $d$.
+  - UUSI: Kun pinossa on $N$ arkkia, sen korkeus on $h = dN$, missä $d$ on yhden arkin paksuus, joten pisteet asettuvat suoralle, joka kulkee origon kautta ja jonka kulmakerroin on $d$.
+- **fy1-1/81** exercises.json, fy1-1-L3-01 / text
+  - VANHA: Tehdään pienoismalli, jossa Maa on $1{,}0\,\text{cm}$ halkaisijaltaan oleva pallo ja kaikki muut etäisyydet piirretään samassa mittakaavassa.
+  - UUSI: Tehdään pienoismalli, jossa Maa on pallo, jonka halkaisija on $1{,}0\,\text{cm}$, ja kaikki etäisyydet piirretään samassa mittakaavassa.
+- **fy1-1/82** exercises.json, fy1-1-L3-04 / text
+  - VANHA: Kuinka monta pisaraa kentälle putoaa miljardeina?
+  - UUSI: Kuinka monta miljardia pisaraa kentälle putoaa?
+- **fy1-1/83** exercises.json, fy1-1-L3-05 / text
+  - VANHA: Selitä, miksi havainto tukee mallia mutta ei todista, että Voyager liikkuu samalla nopeudella aina.
+  - UUSI: Selitä, miksi havainto tukee mallia mutta ei todista, että Voyager liikkuu aina samalla nopeudella.
+- **fy1-1/84** solutions.md, ## fy1-1-L1-02
+  - VANHA: **Periaate:** Akselilla jokainen viiva on kymmenpotenssi, ja yksi askel oikealle on kymmenkertainen koko.
+  - UUSI: **Periaate:** Akselilla jokainen viiva on kymmenpotenssi, ja yksi askel oikealle kymmenkertaistaa koon.
+- **fy1-1/85** solutions.md, ## fy1-1-L1-02
+  - VANHA: Kahdeksan askelta tarkoittaa noin $10^{8}$ eli sata miljoonaa kertaa suurempaa kokoa.
+  - UUSI: Kahdeksan askelta tarkoittaa noin $10^{8}$-kertaista eli satamiljoonakertaista kokoa.
+- **fy1-1/86** solutions.md, ## fy1-1-L1-04
+  - VANHA: **Kysytty:** kokojen suhde $k$ (kuinka monta kertaa atomi on ydintään suurempi)
+  - UUSI: **Kysytty:** kokojen suhde $k$ (kuinka moninkertainen atomin halkaisija on ytimen halkaisijaan verrattuna)
+- **fy1-1/87** solutions.md, ## fy1-1-L1-04
+  - VANHA: **Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+  - UUSI: **Periaate:** Kysymykseen ”kuinka moninkertainen” vastataan jakolaskulla: suurempi koko jaetaan pienemmällä.
+- **fy1-1/88** solutions.md, ## fy1-1-L1-05
+  - VANHA: **Kysytty:** kokojen suhde $k$ (kuinka monta kertaa hius on paksumpi)
+  - UUSI: **Kysytty:** kokojen suhde $k$ (kuinka moninkertainen hiuksen paksuus on punasolun halkaisijaan verrattuna)
+- **fy1-1/89** solutions.md, ## fy1-1-L1-05
+  - VANHA: **Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+  - UUSI: **Periaate:** Kysymykseen ”kuinka moninkertainen” vastataan jakolaskulla: suurempi koko jaetaan pienemmällä.
+- **fy1-1/90** solutions.md, ## fy1-1-L2-01
+  - VANHA: **Kysytty:** kuinka monta Linnunradan halkaisijaa $N$ mahtuu havaittavan maailmankaikkeuden halkaisijalle, tuhansina
+  - UUSI: **Kysytty:** kuinka monta tuhatta Linnunrataa mahtuu peräkkäin havaittavan maailmankaikkeuden halkaisijan matkalle (lukumäärä $N$)
+- **fy1-1/91** solutions.md, ## fy1-1-L2-01
+  - VANHA: Lopuksi tuhansiksi jakamalla luvulla $1000$.
+  - UUSI: Lopuksi tulos ilmoitetaan tuhansina jakamalla se luvulla $1000$.
+- **fy1-1/92** solutions.md, ## fy1-1-L2-01
+  - VANHA: Havaittavaan maailmankaikkeuteen mahtuu siis noin miljoona Linnunradan läpimittaa rivissä.
+  - UUSI: Havaittavaan maailmankaikkeuteen mahtuu siis noin miljoona Linnunrataa peräkkäin.
+- **fy1-1/93** solutions.md, ## fy1-1-L2-02
+  - VANHA: **Kysytty:** valon matka-aika $t$ vuosina
+  - UUSI: **Kysytty:** valon kulkuaika $t$ vuosina
+- **fy1-1/94** solutions.md, ## fy1-1-L2-03
+  - VANHA: **Periaate:** Jono ulottuu ympäri, kun ihmisten pituudet yhteensä ovat ympärysmitan pituiset.
+  - UUSI: **Periaate:** Jono ulottuu ympäri, kun ihmisten pituuksien summa on yhtä suuri kuin ympärysmitta.
+- **fy1-1/95** solutions.md, ## fy1-1-L2-03
+  - VANHA: Miljoonina ilmaistuna $10^{6}$ jää pois: $1\text{ miljoona} = 10^{6}$.
+  - UUSI: Kun tulos ilmoitetaan miljoonina, se jaetaan luvulla $10^{6}$, koska $1\text{ miljoona} = 10^{6}$.
+- **fy1-1/96** solutions.md, ## fy1-1-L3-02
+  - VANHA: **Periaate:** Ensin kunkin koon suuruusluokka: kerroin on alle noin 3 jokaisessa luvussa, joten suuruusluokan eksponentti on lukuun kirjoitettu eksponentti.
+  - UUSI: **Periaate:** Ensin määritetään kunkin koon suuruusluokka: kerroin on jokaisessa luvussa alle noin 3, joten suuruusluokan eksponentti on sama kuin luvun eksponentti.
+- **fy1-1/97** solutions.md, ## fy1-1-L3-02
+  - VANHA: Sitten kahden koon ero on eksponenttien erotus.
+  - UUSI: Sitten lasketaan kahden koon suuruusluokkien ero, joka on eksponenttien erotus.
+- **fy1-1/98** solutions.md, ## fy1-1-L3-03
+  - VANHA: **Periaate:** Sama kuva suurentaa kaikkia pituuksia samalla kertoimella $M$.
+  - UUSI: **Periaate:** Samassa kuvassa kaikki pituudet on suurennettu samalla kertoimella $M$.
+- **fy1-1/99** solutions.md, ## fy1-1-L1-06
+  - VANHA: Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: jos huolellinen mittaus poikkeaa ennusteesta, mallia korjataan tai sen voimassaolo rajataan.
+  - UUSI: Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: jos huolellinen mittaus poikkeaa ennusteesta, mallia korjataan tai sen pätevyysalue rajataan.
+- **fy1-1/100** solutions.md, ## fy1-1-L1-08
+  - VANHA: **Kysytty:** kokojen suhde $k$ eli kuinka monta kertaa suurempi hiekanjyvä on
+  - UUSI: **Kysytty:** kokojen suhde $k$ eli kuinka moninkertainen hiekanjyvän halkaisija on viruksen halkaisijaan verrattuna
+- **fy1-1/101** solutions.md, ## fy1-1-L1-08
+  - VANHA: **Periaate:** Suuruusluokat ovat kymmenpotensseja, ja jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko.
+  - UUSI: **Periaate:** Suuruusluokat ovat kymmenpotensseja, ja jokainen askel kymmenpotenssista seuraavaan kymmenkertaistaa koon.
+- **fy1-1/102** solutions.md, ## fy1-1-L1-08
+  - VANHA: Suuruusluokkien ero on neljä askelta, mutta koko ero on kymmenentuhatkertainen eikä nelinkertainen.
+  - UUSI: Suuruusluokkien ero on neljä askelta, mutta koot eroavat kymmenentuhatkertaisesti eivätkä nelinkertaisesti.
+- **fy1-1/103** solutions.md, ## fy1-1-L1-08
+  - VANHA: Hiekanjyvä on selvästi paljon viruksen kokoa suurempi.
+  - UUSI: Hiekanjyvä on siis paljon virusta suurempi.
+- **fy1-1/104** solutions.md, ## fy1-1-L2-07
+  - VANHA: **Annettu:** taulukon pisteet $(N;\ h)$: $(50;\ 5{,}0\,\text{mm})$, $(100;\ 10{,}5\,\text{mm})$, $(150;\ 15{,}0\,\text{mm})$, $(200;\ 20{,}5\,\text{mm})$, $(250;\ 25{,}5\,\text{mm})$ ja $(300;\ 30{,}5\,\text{mm})$; viivaimen luku on puolen millimetrin tarkkuudella
+  - UUSI: **Annettu:** taulukon pisteet $(N;\ h)$: $(50;\ 5{,}0\,\text{mm})$, $(100;\ 10{,}5\,\text{mm})$, $(150;\ 15{,}0\,\text{mm})$, $(200;\ 20{,}5\,\text{mm})$, $(250;\ 25{,}5\,\text{mm})$ ja $(300;\ 30{,}5\,\text{mm})$; viivaimen lukemat on kirjattu puolen millimetrin tarkkuudella
+- **fy1-1/105** solutions.md, ## fy1-1-L2-07
+  - VANHA: **Järkevyys:** Kopiopaperin arkki on tuttuun tapaan noin $0{,}1\,\text{mm}$ paksu, ja $500$ arkin nippu on $500\cdot0{,}10\,\text{mm} = 50\,\text{mm}$ eli noin viiden sentin paksuinen.
+  - UUSI: **Järkevyys:** Kopiopaperin arkki on tavallisesti noin $0{,}1\,\text{mm}$ paksu, ja $500$ arkin nippu on $500\cdot0{,}10\,\text{mm} = 50\,\text{mm}$ eli noin viiden sentin paksuinen.
+- **fy1-1/106** solutions.md, ## fy1-1-L3-04
+  - VANHA: Arvio on malli, jonka oletukset ovat näkyvissä: pisarat ovat saman kokoisia palloja, ja sade on tasaista.
+  - UUSI: Arvio on malli, jonka oletukset ovat näkyvissä: pisarat ovat samankokoisia palloja, ja sade on tasaista.
+- **fy1-1/107** solutions.md, ## fy1-1-L3-04
+  - VANHA: Jos sade-intensiteetti, kesto tai ala on $20\,\%$ liian suuri, $N$ kasvaa $20\,\%$.
+  - UUSI: Jos sateen voimakkuus, kesto tai kentän ala on $20\,\%$ liian suuri, $N$ kasvaa $20\,\%$.
+- **fy1-1/108** solutions.md, ## fy1-1-L1-09
+  - VANHA: **Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi.
+  - UUSI: **Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun.
+- **fy1-1/109** solutions.md, ## fy1-1-L1-10
+  - VANHA: **Muunnokset:** Molemmat säteet ovat valmiiksi kilometreinä, joten muunnoksia ei tarvita; kaksoiskerroin $2$ supistuu pois.
+  - UUSI: **Muunnokset:** Molemmat säteet ovat valmiiksi kilometreinä, joten muunnoksia ei tarvita; kerroin $2$ supistuu pois.
+- **fy1-1/110** solutions.md, ## fy1-1-L1-10
+  - VANHA: Tulos $109$ täsmää tähän, ja Aurinko on tunnetusti Maata satakunta kertaa leveämpi.
+  - UUSI: Tulos $109$ täsmää tähän, ja Auringon halkaisija on tunnetusti satakunta kertaa Maan halkaisija.
+- **fy1-1/111** solutions.md, ## fy1-1-L1-11
+  - VANHA: Atomit ovat kosketuksissa toisiinsa; todellinen hius vaihtelee välillä $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$ (ohuesta paksuun hiukseen) ja atomin halkaisija välillä $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$.
+  - UUSI: Atomit ovat kosketuksissa toisiinsa; todellisen hiuksen paksuus vaihtelee välillä $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$ (ohuesta paksuun hiukseen) ja atomin halkaisija välillä $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$.
+- **fy1-1/113** kalvot.json, stadion / notes
+  - VANHA: Atomin halkaisija noin $10^{-10}\,\text{m}$, ytimen $10^{-15}$–$10^{-14}\,\text{m}$: atomi on kymmeniätuhansia kertoja suurempi.
+  - UUSI: Atomin halkaisija noin $10^{-10}\,\text{m}$, ytimen $10^{-15}$–$10^{-14}\,\text{m}$: atomi on kymmeniätuhansia kertoja niin suuri kuin ydin.
+- **fy1-1/114** kalvot.json, esim1 / title
+  - VANHA: Kuinka monta kertaa suurempi?
+  - UUSI: Kuinka moninkertainen koko?
+- **fy1-1/115** kalvot.json, esim1 / left / 2 / p
+  - VANHA: **a)** Kuinka monta kertaa vetyatomi on protonia suurempi?
+  - UUSI: **a)** Kuinka moninkertainen vetyatomin halkaisija on protonin halkaisijaan verrattuna?
+- **fy1-1/116** kalvot.json, ratk1 / left / 7 / answer
+  - VANHA: Vetyatomi on noin ${n:kk:2}\cdot10^{4}$ kertaa protonia suurempi.
+  - UUSI: Vetyatomi on noin ${n:kk:2}\cdot10^{4}$ kertaa niin suuri kuin protoni.
+- **fy1-1/119** figures.py, kuvan teksti
+  - VANHA: Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa protonia suurempi.
+  - UUSI: Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa niin suuri kuin protoni.
+- **fy1-1/120** figures.py, kuvan teksti
+  - VANHA: 5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa suurempi}
+  - UUSI: 5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa niin suuri}
+
+## fy1-2 (55)
+
+- **fy1-2/1** inquiry.json, prior / 1
+  - VANHA: Koot vaihtelevat Planckin pituudesta havaittavaan maailmankaikkeuteen yli kuudellakymmenellä kymmenpotenssilla (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)
+  - UUSI: Planckin pituuden ja havaittavan maailmankaikkeuden koon välillä on yli kuusikymmentä kymmenpotenssia (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)
+- **fy1-2/2** inquiry.json, hook / question
+  - VANHA: Miksi sama etäisyys ilmoitetaan eri tavoilla, ja mitä lukujen välillä pitää tehdä, jotta ne tarkoittavat samaa?
+  - UUSI: Miksi sama etäisyys ilmoitetaan eri tavoilla, ja miten yhden esitystavan lukuarvosta saadaan toisen esitystavan lukuarvo?
+- **fy1-2/3** inquiry.json, kertaus / choices / c / feedback
+  - VANHA: Yksikön vaihto muuttaa lukuarvoa: kilometri on tuhat kertaa metriä suurempi, joten saman matkan lukuarvo on tuhat kertaa pienempi eikä sama.
+  - UUSI: Yksikön vaihto muuttaa lukuarvoa: kilometri on tuhat metriä, joten saman matkan lukuarvo kilometreinä on tuhannesosa metrien lukuarvosta eikä sama.
+- **fy1-2/4** inquiry.json, ennuste-1 / prompt
+  - VANHA: Voyager 2 on Auringosta yli sata kertaa kauempana kuin Maa.
+  - UUSI: Voyager 2 on yli sata kertaa niin kaukana Auringosta kuin Maa.
+- **fy1-2/5** inquiry.json, ennuste-1 / prompt
+  - VANHA: Kuinka kauan radiosignaalilla, joka kulkee valon nopeudella, kestää kulkea Auringon luota Voyager 2:n luo?
+  - UUSI: Kuinka kauan valon nopeudella kulkevalta radiosignaalilta kuluu matkaan Auringon luota Voyager 2:n luo?
+- **fy1-2/6** inquiry.json, ennuste-1 / choices / b / feedback
+  - VANHA: Tunnissa valo kulkee vain noin $7\,\text{AU}$, vähän vähemmän kuin matkan Auringosta Saturnukseen ($9{,}5\,\text{AU}$), kun Voyager 2 on yli $140\,\text{AU}$:n päässä.
+  - UUSI: Tunnissa valo kulkee vain noin $7\,\text{AU}$ eli vähemmän kuin Auringon ja Saturnuksen välimatkan ($9{,}5\,\text{AU}$), mutta Voyager 2 on yli $140\,\text{AU}$:n päässä.
+- **fy1-2/7** inquiry.json, simulaatio / howto
+  - VANHA: Vieritä kuvaa vetämällä, hiiren pyörällä tai nuolinäppäimillä (Shift suurentaa askelta) tai nuolipainikkeilla: mitä pidempään painiketta pidät, sitä nopeammin kuva vierii.
+  - UUSI: Vieritä kuvaa vetämällä, hiiren pyörällä, nuolinäppäimillä (Shift suurentaa askelta) tai nuolipainikkeilla: mitä pidempään pidät painiketta painettuna, sitä nopeammin kuva vierii.
+- **fy1-2/8** inquiry.json, simulaatio / howto
+  - VANHA: *Matkusta valon nopeudella* lähettää valopulssin näkymän keskikohdasta; *Nopeus* kertoo, millä moninkertaisella tahdilla aika kuluu (1-, 100- tai 10 000-kertainen), ja kulunut aika sekä kuljettu matka näkyvät luvuissa.
+  - UUSI: *Matkusta valon nopeudella* lähettää valopulssin näkymän keskikohdasta; *Nopeus* kertoo, kuinka moninkertaisella nopeudella aika kuluu (1-, 100- tai 10 000-kertainen), ja kulunut aika sekä kuljettu matka näkyvät luvuissa.
+- **fy1-2/9** inquiry.json, koe-1 / intro
+  - VANHA: Siirrä liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen $n = 8{,}00$ (ja niin edelleen), ja paina sitten *Kirjaa mittaus*.
+  - UUSI: Siirrä liukusäädintä, kunnes sen otsikossa oleva eksponentti on täsmälleen haluttu, esimerkiksi $n = 8{,}00$, ja paina *Kirjaa mittaus*. Tee samoin muilla kahdella arvolla.
+- **fy1-2/10** inquiry.json, koe-1 / intro
+  - VANHA: Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.
+  - UUSI: Vertaa lopuksi, millaisilla lukuarvoilla rivin $n = 9$ etäisyys ilmoitetaan kilometreinä, AU:na ja valon kulkuaikana sekunteina.
+- **fy1-2/11** inquiry.json, koe-1 / intro
+  - VANHA: Liu'uta etäisyyttä $d = 10^{n}\,\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina.
+  - UUSI: Muuta liukusäätimellä etäisyyttä $d = 10^{n}\,\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina.
+- **fy1-2/12** inquiry.json, koe-1 / question / choices / d / feedback
+  - VANHA: Vakio nopeus ei tarkoita vakiota aikaa.
+  - UUSI: Se, että nopeus on vakio, ei tarkoita, että aika pysyisi samana.
+- **fy1-2/13** inquiry.json, voyager-malli / text
+  - VANHA: Heliopaussi on raja, jonka ulkopuolella Auringon hiukkastuuli ei enää hallitse avaruutta.
+  - UUSI: Heliopaussi on raja, jonka ulkopuolella aurinkotuuli ei enää hallitse avaruutta.
+- **fy1-2/14** inquiry.json, voyager-malli / question / choices / c / text
+  - VANHA: Arvot on keksitty havainnollistamaan, eikä niillä ole yhteyttä todellisiin tietoihin.
+  - UUSI: Arvot on keksitty havainnollistukseksi, eikä niillä ole yhteyttä todellisiin tietoihin.
+- **fy1-2/15** inquiry.json, johtopaatos / prompt
+  - VANHA: Kuinka monta kertaa pidempi Voyager 2:n signaalin kulkuaika on kuin yhden AU:n kulkuaika, ja miksi etäisyys voidaan ilmoittaa kolmella eri tavalla?
+  - UUSI: Kuinka moninkertainen Voyager 2:n signaalin kulkuaika on yhden AU:n kulkuaikaan verrattuna, ja miksi etäisyys voidaan ilmoittaa kolmella eri tavalla?
+- **fy1-2/16** inquiry.json, virhe / choices / a / feedback
+  - VANHA: Yksikkö on neliö, joten sijoitetaan koko neliö: $$\begin{aligned} 1\,\text{km}^2 &= (1000\,\text{m})^2 \\ &= 10^{6}\,\text{m}^2 \end{aligned}$$.
+  - UUSI: Yksikkö on neliökilometri, joten myös kerroin tuhat korotetaan toiseen potenssiin: $$\begin{aligned} 1\,\text{km}^2 &= (1000\,\text{m})^2 \\ &= 10^{6}\,\text{m}^2 \end{aligned}$$.
+- **fy1-2/17** inquiry.json, virhe / choices / a / feedback
+  - VANHA: Tuloksen olisi voinut huomata vääräksi arvioimalla: neliökilometri on kilometrin pituisen ja kilometrin levyisen neliön ala, ja siihen mahtuu miljoona metrin neliötä.
+  - UUSI: Tuloksen olisi voinut huomata vääräksi arvioimalla: neliökilometri on kilometrin pituisen ja kilometrin levyisen neliön ala, ja siihen mahtuu miljoona neliömetrin kokoista ruutua.
+- **fy1-2/18** inquiry.json, virhe / choices / c / feedback
+  - VANHA: Kymmenpotenssimuoto vain kirjoittaa luvun toisin: $2{,}5\cdot10^{3}$ ja $2500$ ovat sama luku, joten väärä tulos pysyy vääränä.
+  - UUSI: Kymmenpotenssimuodossa luku vain kirjoitetaan toisin: $2{,}5\cdot10^{3}$ ja $2500$ ovat sama luku, joten väärä tulos pysyy vääränä.
+- **fy1-2/19** inquiry.json, siirto / mistakes / 2 / feedback
+  - VANHA: AU on $1{,}496\cdot10^{8}\,\text{km}$, tuhat kertaa pidempi, joten lukuarvo on tuhannesosa siitä.
+  - UUSI: AU on $1{,}496\cdot10^{8}\,\text{km}$ eli tuhat kertaa käyttämäsi arvo, joten oikea lukuarvo on tuhannesosa saamastasi.
+- **fy1-2/20** inquiry.json, tarkistus-1 / prompt
+  - VANHA: Pituus on mitattu tulokseksi $0{,}0250\,\text{m}$.
+  - UUSI: Pituuden mittaustulos on $0{,}0250\,\text{m}$.
+- **fy1-2/21** inquiry.json, tarkistus-1 / choices / a / feedback
+  - VANHA: Loppunolla on merkitsevä, koska se kertoo, että lukema on ilmoitettu kymmenestuhannesosametrin eli $0{,}1\,\text{mm}$:n tarkkuudella.
+  - UUSI: Loppunolla on merkitsevä, koska se kertoo, että lukema on ilmoitettu metrin kymmenestuhannesosan eli $0{,}1\,\text{mm}$:n tarkkuudella.
+- **fy1-2/22** inquiry.json, check-c2 / choices / c / feedback
+  - VANHA: Pidempi matka vie pidempään eikä lyhyempään: aika kasvaa samassa suhteessa kuin matka, joten se kerrotaan luvulla 9,5, ei jaeta.
+  - UUSI: Pidempään matkaan kuluu enemmän aikaa eikä vähemmän: aika kasvaa samassa suhteessa kuin matka, joten se kerrotaan luvulla 9,5, ei jaeta.
+- **fy1-2/24** lesson.md, ### SI-järjestelmä
+  - VANHA: Sillä on seitsemän perussuuretta, ja jokaiselle on oma perusyksikkönsä.
+  - UUSI: Siinä on seitsemän perussuuretta, ja jokaisella on oma perusyksikkönsä.
+- **fy1-2/25** lesson.md, ### Etuliitteet ja kymmenpotenssit
+  - VANHA: Yleisimmät etuliitteet etenevät tuhannen kertoimen portain (poikkeuksia ovat esimerkiksi senti $10^{-2}$ ja desi $10^{-1}$), ja suuret ja pienet luvut kirjoitetaan kymmenpotenssimuodossa $a\cdot10^{n}$, jossa $1 \le a < 10$ ja $n$ on kokonaisluku.
+  - UUSI: Yleisimmät etuliitteet etenevät tuhatkertaisin portain (poikkeuksia ovat esimerkiksi senti $10^{-2}$ ja desi $10^{-1}$), ja suuret ja pienet luvut kirjoitetaan kymmenpotenssimuodossa $a\cdot10^{n}$, jossa $1 \le a < 10$ ja $n$ on kokonaisluku.
+- **fy1-2/26** lesson.md, ### Etuliitteet ja kymmenpotenssit
+  - VANHA: Nuolten välillä kerroin kasvaa joka askeleella tuhatkertaiseksi.
+  - UUSI: Jokaisen nuolen kohdalla kerroin kasvaa tuhatkertaiseksi.
+- **fy1-2/27** lesson.md, ### Etuliitteet ja kymmenpotenssit
+  - VANHA: \text{yksi askel oikealle = tuhat kertaa suurempi}
+  - UUSI: \text{yksi askel oikealle = tuhatkertainen kerroin}
+- **fy1-2/28** lesson.md, ### Merkitsevät numerot
+  - VANHA: Ensimmäisestä nollasta eroavasta numerosta alkaen kaikki numerot, myös desimaaliluvun loppunollat, ovat merkitseviä: $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja $3{,}0\,\text{m}$ kaksi.
+  - UUSI: Ensimmäisestä nollasta eroavasta numerosta alkaen kaikki numerot, myös desimaaliluvun loppunollat, ovat merkitseviä: arvossa $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja arvossa $3{,}0\,\text{m}$ kaksi.
+- **fy1-2/29** lesson.md, ### Merkitsevät numerot
+  - VANHA: Kymmenpotenssimuoto tekee tarkkuuden näkyväksi: $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja $3\cdot10^{8}$ yksi.
+  - UUSI: Kymmenpotenssimuoto tekee tarkkuuden näkyväksi: luvussa $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja luvussa $3\cdot10^{8}$ yksi.
+- **fy1-2/30** lesson.md, ## Kaava: Yksikkömuunnokset
+  - VANHA: Tulosta kannattaa aina järkeillä: pienemmässä yksikössä lukuarvo on suurempi, koska pieniä yksiköitä tarvitaan enemmän.
+  - UUSI: Tuloksen järkevyys kannattaa aina tarkistaa: pienemmässä yksikössä lukuarvo on suurempi, koska pieniä yksiköitä tarvitaan enemmän.
+- **fy1-2/31** lesson.md, ## Kaava: Yksikkömuunnokset
+  - VANHA: Kun sivu on $1000$ kertaa pidempi, pinta-ala on $1000 \cdot 1000$ kertaa suurempi.
+  - UUSI: Kun neliön sivu pitenee $1000$-kertaiseksi, pinta-ala kasvaa $1000 \cdot 1000$-kertaiseksi.
+- **fy1-2/32** lesson.md, ### Yksikkö kertoo kaavan oikeellisuuden
+  - VANHA: ### Yksikkö kertoo kaavan oikeellisuuden
+  - UUSI: ### Yksikkö kertoo, voiko kaava olla oikein
+- **fy1-2/33** lesson.md, ### Yksikkö kertoo kaavan oikeellisuuden
+  - VANHA: Yksikkötarkastelu ei todista kaavaa oikeaksi, koska luku- ja muut kertoimet, kuten $2$ tai $\pi$, eivät näy yksiköistä.
+  - UUSI: Yksikkötarkastelu ei todista kaavaa oikeaksi, koska yksiköttömät kertoimet, kuten $2$ tai $\pi$, eivät näy yksiköistä.
+- **fy1-2/34** exercises.json, fy1-2-L2-07 / text
+  - VANHA: Tarkista oppilaan laskun yksiköt ja selitä, mistä yksikkötarkastelu paljastaa virheen.
+  - UUSI: Tarkista opiskelijan laskun yksiköt ja selitä, miten yksikkötarkastelu paljastaa virheen.
+- **fy1-2/35** exercises.json, fy1-2-L2-08 / text
+  - VANHA: Vastauskenttään tulee kohdan b) yhden milligramman muutos prosentteina.
+  - UUSI: Kirjoita vastauskenttään kohdan b) suhteellinen muutos prosentteina.
+- **fy1-2/36** exercises.json, fy1-2-L2-09 / text
+  - VANHA: Tietokoneen prosessorin kellotaajuus on $3{,}2\,\text{GHz}$ eli prosessori suorittaa niin monta kellojaksoa sekunnissa.
+  - UUSI: Tietokoneen prosessorin kellotaajuus on $3{,}2\,\text{GHz}$. Se kertoo, kuinka monta kellojaksoa prosessori suorittaa sekunnissa.
+- **fy1-2/37** exercises.json, fy1-2-L2-09 / reason_prompt
+  - VANHA: Mikä päättely tuottaa vastauksesi?
+  - UUSI: Miten päättelit vastauksesi?
+- **fy1-2/38** exercises.json, fy1-2-L2-09 / reasons / c / feedback
+  - VANHA: Jakso $3{,}1\cdot10^{-10}\,\text{s}$ on lyhyt, mutta valo on nopea: matka on $9{,}4\cdot10^{-2}\,\text{m} = 94\,\text{mm}$, siis paljon yli millimetri.
+  - UUSI: Jakso $3{,}1\cdot10^{-10}\,\text{s}$ on lyhyt, mutta valo on nopea: matka on $9{,}4\cdot10^{-2}\,\text{m} = 94\,\text{mm}$, siis paljon yli millimetrin.
+- **fy1-2/39** exercises.json, fy1-2-L3-02 / mistakes / 1 / feedback
+  - VANHA: Kysytään, moninkertainenko se on näytön leveyteen verrattuna.
+  - UUSI: Kysytään, kuinka moninkertainen se on näytön leveyteen verrattuna.
+- **fy1-2/40** exercises.json, fy1-2-L3-05 / text
+  - VANHA: Kuinka monta tuntia kauemmin pidempään toimiva virtalähde toimii?
+  - UUSI: Kumpi virtalähde toimii kauemmin, ja kuinka monta tuntia kauemmin?
+- **fy1-2/41** solutions.md, ## fy1-2-L1-01
+  - VANHA: **Järkevyys:** Millimetri on tuhat kertaa suurempi yksikkö kuin mikrometri, joten lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een.
+  - UUSI: **Järkevyys:** Millimetri on tuhat mikrometriä, joten lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een.
+- **fy1-2/42** solutions.md, ## fy1-2-L1-03
+  - VANHA: Leveyden loppunolla on merkitsevä: se kertoo, että leveys on mitattu sadasosametrin tarkkuudella.
+  - UUSI: Leveyden loppunolla on merkitsevä: se kertoo, että leveys on mitattu metrin sadasosan tarkkuudella.
+- **fy1-2/43** solutions.md, ## fy1-2-L1-06
+  - VANHA: Gramma on tuhannesosa kilogrammasta, $1\,\text{g} = 10^{-3}\,\text{kg}$, eli kilogramman desimaalinen osa eikä perusyksikkö; etuliitteet liitetään grammaan, joten kilogramma on tuhat grammaa.
+  - UUSI: Gramma on tuhannesosa kilogrammasta, $1\,\text{g} = 10^{-3}\,\text{kg}$, eikä se ole perusyksikkö; etuliitteet liitetään grammaan, joten kilogramma on tuhat grammaa.
+- **fy1-2/44** solutions.md, ## fy1-2-L2-02
+  - VANHA: **Järkevyys:** Millimetri on tuhat mikrometriä, joten $1\,\text{mm}$:iin mahtuisi 1000 mikrometrin mittaista kappaletta.
+  - UUSI: **Järkevyys:** Millimetri on tuhat mikrometriä, joten $1\,\text{mm}$:iin mahtuisi tuhat kappaletta, joiden pituus on yksi mikrometri.
+- **fy1-2/45** solutions.md, ## fy1-2-L2-06
+  - VANHA: **Periaate:** Mittaustulosta arvioidaan aina järkevyydellä.
+  - UUSI: **Periaate:** Mittaustuloksen järkevyys arvioidaan aina.
+- **fy1-2/46** solutions.md, ## fy1-2-L2-07
+  - VANHA: **Järkevyys:** Joka sekunti tulee viidesosa litraa, joten litra täyttyy viidessä sekunnissa ja $12\,\textsf{l}$ kahtatoista kertaa pidemmässä ajassa, $60\,\text{s}$.
+  - UUSI: **Järkevyys:** Joka sekunti tulee viidesosa litraa, joten litra täyttyy viidessä sekunnissa ja $12\,\textsf{l}$ kaksitoistakertaisessa ajassa eli $60\,\text{s}$:ssa.
+- **fy1-2/47** solutions.md, ## fy1-2-L3-01
+  - VANHA: **Mallivastaus b):** Valovuoden pituus on $63\,250\,\text{AU}$, joten $142\,\text{AU}$ on $\dfrac{142}{63\,250} = 0{,}00225$, eli $0{,}225\,\%$ valovuodesta, eli noin yksi $445$:stä osasta.
+  - UUSI: **Mallivastaus b):** Valovuoden pituus on $63\,250\,\text{AU}$, joten $142\,\text{AU}$ on $\dfrac{142}{63\,250} = 0{,}00225$, eli $0{,}225\,\%$ valovuodesta. Valovuosi on siis noin $445$ kertaa niin pitkä kuin tämä matka.
+- **fy1-2/48** solutions.md, ## fy1-2-L3-02
+  - VANHA: Väite "alle minuutti" on väärä: aikaa kuluu yli kymmenkertaisesti.
+  - UUSI: Väite "alle minuutti" on väärä: aikaa kuluu yli kymmenen minuuttia.
+- **fy1-2/49** solutions.md, ## fy1-2-L3-02
+  - VANHA: Mittakaavakuva ei siis sovi etäisyyksien näkemiseen yhdellä silmäyksellä: kun Kuu on yksi kuvapiste, Aurinkokunnan koko ylittää näytön satoja kertoja, ja etäisyydet pitää käydä läpi osissa tai esittää pienemmässä mittakaavassa.
+  - UUSI: Mittakaavakuva ei siis sovi etäisyyksien näkemiseen yhdellä silmäyksellä: kun Kuu on yksi kuvapiste, Aurinkokunta on satojen näytönleveyksien kokoinen, ja etäisyydet pitää käydä läpi osissa tai esittää pienemmässä mittakaavassa.
+- **fy1-2/50** solutions.md, ## fy1-2-L2-08
+  - VANHA: Uudessa määritelmässä Planckin vakiolle on päätetty tarkka lukuarvo $h = 6{,}626\,070\,15\cdot10^{-34}\,\text{J}\,\text{s}$, ja kilogramma seuraa siitä yhdessä metrin ja sekunnin määritelmien kanssa.
+  - UUSI: Uudessa määritelmässä Planckin vakiolle on päätetty tarkka lukuarvo $h = 6{,}626\,070\,15\cdot10^{-34}\,\text{J}\,\text{s}$, ja kilogramman suuruus määräytyy siitä yhdessä metrin ja sekunnin määritelmien kanssa.
+- **fy1-2/51** solutions.md, ## fy1-2-L2-08
+  - VANHA: Se on $40$ kertaa suurempi kuin vertailukappaleiden havaittu ero $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$.
+  - UUSI: Se on $40$-kertainen verrattuna vertailukappaleiden havaittuun eroon $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$.
+- **fy1-2/52** kalvot.json, etuliitteet / left / 5 / p
+  - VANHA: Poikkeuksia tuhannen portaisiin ovat esimerkiksi **senti** $10^{-2}$ ja **desi** $10^{-1}$.
+  - UUSI: Kaikki etuliitteet eivät etene tuhatkertaisin portain: esimerkiksi **senti** on $10^{-2}$ ja **desi** $10^{-1}$.
+- **fy1-2/54** figures.py, kuvan teksti
+  - VANHA: Nuolten välillä kerroin 
+  - UUSI: Jokaisen nuolen kohdalla kerroin 
+- **fy1-2/55** figures.py, kuvan teksti
+  - VANHA: kasvaa joka askeleella tuhatkertaiseksi.
+  - UUSI: kasvaa tuhatkertaiseksi.
+- **fy1-2/56** figures.py, kuvan teksti
+  - VANHA: \text{yksi askel oikealle = tuhat kertaa suurempi}
+  - UUSI: \text{yksi askel oikealle = tuhatkertainen kerroin}
+- **fy1-2/57** kalvot_figures.py, kuvan teksti
+  - VANHA: Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakoväli on eri tiheä.
+  - UUSI: Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakovälit ovat eripituiset.
+
+## fy1-3 (67)
+
+- **fy1-3/1** inquiry.json, learn / 3
+  - VANHA: korjaamaan systemaattisen virheen ja arvioimaan, onko mittaus toistettava ja oikea.
+  - UUSI: korjaamaan systemaattisen virheen ja arvioimaan mittauksen toistettavuutta ja oikeellisuutta.
+- **fy1-3/2** inquiry.json, hook / text
+  - VANHA: Jokaisella on samanlainen käsikello, ja jokainen painaa sitä omalla kädellään.
+  - UUSI: Jokaisella on samanlainen käsikello, ja jokainen ottaa ajan itse.
+- **fy1-3/3** inquiry.json, hook / text
+  - VANHA: Opettaja sanoo, että kuulan todellinen aika on olemassa, mutta ei kerro sitä.
+  - UUSI: Opettaja sanoo, että kuulan todellinen vierimisaika on olemassa, mutta ei kerro sitä.
+- **fy1-3/4** inquiry.json, pred-1 / prompt
+  - VANHA: Miten keskiarvo suhtautuu oikeaan aikaan, kun mittauksia on yhä enemmän?
+  - UUSI: Mitä keskiarvon ja oikean ajan erolle tapahtuu, kun mittauksia on yhä enemmän?
+- **fy1-3/5** inquiry.json, pred-2 / prompt
+  - VANHA: Mihin suuntaan keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
+  - UUSI: Mihin keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
+- **fy1-3/6** inquiry.json, pred-2 / choices / b / text
+  - VANHA: Oikean ajan yläpuolelle, ja ero jää pysyvästi.
+  - UUSI: Oikean ajan yläpuolelle, ja ero jää pysyväksi.
+- **fy1-3/7** inquiry.json, pred-2 / choices / d / text
+  - VANHA: Mihinkään, vaan keskiarvo vaihtelee yhä yhtä paljon kuin alussa.
+  - UUSI: Ei mihinkään, vaan keskiarvo vaihtelee yhä yhtä paljon kuin alussa.
+- **fy1-3/8** inquiry.json, exp-1 / intro
+  - VANHA: Alkutila asettaa satunnaisvirheeksi $0{,}15\,\text{s}$ ja systemaattiseksi virheeksi nollan.
+  - UUSI: Alkutilassa satunnaisvirhe on $0{,}15\,\text{s}$ ja systemaattinen virhe nolla.
+- **fy1-3/9** inquiry.json, exp-1 / question / choices / c / text
+  - VANHA: Keskiarvo pysyy samana kaikilla $n$, ja vain vaihteluväli muuttuu.
+  - UUSI: Keskiarvo pysyy samana kaikilla $n$:n arvoilla, ja vain vaihteluväli muuttuu.
+- **fy1-3/10** inquiry.json, exp-2 / intro
+  - VANHA: Alkutila asettaa satunnaisvirheeksi $0{,}15\,\text{s}$ ja systemaattiseksi virheeksi $+0{,}30\,\text{s}$.
+  - UUSI: Alkutilassa satunnaisvirhe on $0{,}15\,\text{s}$ ja systemaattinen virhe $+0{,}30\,\text{s}$.
+- **fy1-3/11** inquiry.json, exp-2 / intro
+  - VANHA: Oikea aika on $T = 2{,}40\,\text{s}$, jonka malli tuntee mutta oikeassa kokeessa ei tunnettaisi.
+  - UUSI: Oikea aika on $T = 2{,}40\,\text{s}$. Malli tuntee sen, mutta oikeassa kokeessa sitä ei tunnettaisi.
+- **fy1-3/12** inquiry.json, exp-3 / intro
+  - VANHA: Alkutila asettaa $n = 40$ ja systemaattisen virheen nollaksi.
+  - UUSI: Alkutilassa $n = 40$ ja systemaattinen virhe on nolla.
+- **fy1-3/13** inquiry.json, exp-3 / question / prompt
+  - VANHA: Kuinka monta kertaa suurempi vaihteluvälin puolikas on, kun satunnaisvirhe on $0{,}30\,\text{s}$, kuin kun se on $0{,}05\,\text{s}$?
+  - UUSI: Kuinka monta kertaa niin suuri vaihteluvälin puolikas on satunnaisvirheellä $0{,}30\,\text{s}$ kuin satunnaisvirheellä $0{,}05\,\text{s}$?
+- **fy1-3/14** inquiry.json, exp-3 / question / mistakes / 1 / feedback
+  - VANHA: Kysyttiin, kuinka monta kertaa suurempi puolikas on satunnaisvirheellä $0{,}30\,\text{s}$.
+  - UUSI: Kysyttiin, kuinka moninkertainen puolikas on satunnaisvirheellä $0{,}30\,\text{s}$.
+- **fy1-3/15** inquiry.json, exp-3 / question / solution
+  - VANHA: **Vastaus:** $6{,}2$ kertaa.
+  - UUSI: **Vastaus:** $6{,}2$-kertainen.
+- **fy1-3/16** inquiry.json, data / question / choices / c / feedback
+  - VANHA: Oikea arvo on $0\,{}^\circ\text{C}$, ja jokainen lukema on siitä yli yhden asteen poissa.
+  - UUSI: Oikea arvo on $0\,{}^\circ\text{C}$, ja jokainen lukema poikkeaa siitä yli asteen.
+- **fy1-3/17** inquiry.json, tehtavat / text
+  - VANHA: Tason 1 tehtävät käyttävät yhtä kaavaa, taso 3 vaatii päättelyä.
+  - UUSI: Tason 1 tehtävissä käytetään yhtä kaavaa, taso 3 vaatii päättelyä.
+- **fy1-3/18** lesson.md, # Mittaaminen ja mittauksen luotettavuus
+  - VANHA: > **Miksi** kymmenen oppilasta saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikki käyttävät samaa kelloa?
+  - UUSI: > **Miksi** kymmenen opiskelijaa saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikilla on samanlainen kello?
+- **fy1-3/19** lesson.md, ### Karkea virhe
+  - VANHA: Karkeaa virhettä ei arvioida eikä keskiarvoisteta, vaan se etsitään: poikkeava tulos tarkistetaan ja mittaus voidaan tarvittaessa toistaa.
+  - UUSI: Karkean virheen suuruutta ei arvioida eikä sitä yritetä vaimentaa keskiarvolla, vaan se etsitään: poikkeava tulos tarkistetaan ja mittaus voidaan tarvittaessa toistaa.
+- **fy1-3/20** lesson.md, ### Systemaattinen virhe
+  - VANHA: Mittarin nollakohta on väärässä.
+  - UUSI: Mittarin nollakohta on väärässä paikassa.
+- **fy1-3/21** lesson.md, ### Toistettavuus ja oikeellisuus
+  - VANHA: Mittaus voi olla toistettava mutta ei oikea, kuten kuvan alempi sarja.
+  - UUSI: Mittauksen toistettavuus voi olla hyvä, vaikka oikeellisuus on huono, kuten kuvan alempi sarja.
+- **fy1-3/22** lesson.md, ### Toistettavuus ja oikeellisuus
+  - VANHA: Onko mittaus toistettava ja onko se oikea?
+  - UUSI: Onko mittauksen toistettavuus hyvä? Entä oikeellisuus?
+- **fy1-3/23** lesson.md, ### Toistettavuus ja oikeellisuus
+  - VANHA: Mittaus on toistettava, koska tulokset osuvat lähelle toisiaan.
+  - UUSI: Toistettavuus on hyvä, koska tulokset osuvat lähelle toisiaan.
+- **fy1-3/24** lesson.md, ### Toistettavuus ja oikeellisuus
+  - VANHA: Se ei ole oikea, koska keskiarvo on kaukana oikeasta arvosta.
+  - UUSI: Oikeellisuus on huono, koska keskiarvo on kaukana oikeasta arvosta.
+- **fy1-3/25** lesson.md, ## Kaava: Keskiarvo ja virhearvio
+  - VANHA: Keskiarvo summaa tulokset ja jakaa summan lukumäärällä, joten yhden tuloksen heitto vaikuttaa siihen sitä vähemmän, mitä enemmän mittauksia on.
+  - UUSI: Keskiarvo saadaan, kun tulosten summa jaetaan mittausten lukumäärällä, joten yhden tuloksen heitto vaikuttaa siihen sitä vähemmän, mitä enemmän mittauksia on.
+- **fy1-3/26** lesson.md, ### Virhearvio
+  - VANHA: Tässä kurssissa toistettujen tulosten hajontaa eli satunnaisvirheen suuruutta arvioidaan yksinkertaisella likimääräisellä menetelmällä, vaihteluvälin puolikkaana:
+  - UUSI: Tällä kurssilla toistettujen tulosten hajontaa eli satunnaisvirheen suuruutta arvioidaan yksinkertaisella likimääräisellä menetelmällä, vaihteluvälin puolikkaana:
+- **fy1-3/27** lesson.md, ### Virhearvio
+  - VANHA: Jos kaikki tulokset ovat samat, hajontaa ei näy, mutta epävarmuus ei silti ole nolla: silloin arvioidaan lukeman epävarmuus, kuten alla.
+  - UUSI: Jos kaikki tulokset ovat samat, hajontaa ei näy, mutta epävarmuus ei silti ole nolla: silloin arvioidaan lukeman epävarmuus, kuten kohdassa *Lukeman epävarmuus* neuvotaan.
+- **fy1-3/28** lesson.md, ### Kahden tuloksen vertaaminen
+  - VANHA: Kahta mittaustulosta verrataan niiden epävarmuusväleillä.
+  - UUSI: Kahta mittaustulosta verrataan niiden epävarmuusvälien avulla.
+- **fy1-3/29** lesson.md, ## Esimerkki
+  - VANHA: Virhearvio $0{,}12\,\text{s}$ on kahden numeron luku, koska sen ensimmäinen numero on 1.
+  - UUSI: Virhearvio $0{,}12\,\text{s}$ ilmoitetaan kahdella merkitsevällä numerolla, koska sen ensimmäinen numero on 1.
+- **fy1-3/30** lesson.md, ## Esimerkki
+  - VANHA: Suhteellinen epävarmuus on muutaman prosentin, mikä on tavallista käsin otetulle ajalle.
+  - UUSI: Suhteellinen epävarmuus on muutama prosentti, mikä on tavallista käsin otetulle ajalle.
+- **fy1-3/31** lesson.md, ## Yleinen virhekäsitys
+  - VANHA: Moni ajattelee, että tarkka laite tai paljon toistoja takaavat oikean tuloksen.
+  - UUSI: Moni ajattelee, että tarkka laite tai suuri toistojen määrä takaa oikean tuloksen.
+- **fy1-3/32** lesson.md, ## Yleinen virhekäsitys
+  - VANHA: Kolmas on laskea keskiarvo erilaisissa yksiköissä olevista luvuista: tulokset muunnetaan ensin samaan yksikköön.
+  - UUSI: Kolmas on laskea keskiarvo eri yksiköissä olevista luvuista: tulokset muunnetaan ensin samaan yksikköön.
+- **fy1-3/33** lesson.md, ## Tiivistelmä
+  - VANHA: Tässä kurssissa hajontaa arvioidaan likimääräisesti vaihteluvälin puolikkaalla $\Delta x$, joka on keskiarvolle varovainen epävarmuusarvio.
+  - UUSI: Tällä kurssilla hajontaa arvioidaan likimääräisesti vaihteluvälin puolikkaalla $\Delta x$, joka on keskiarvolle varovainen epävarmuusarvio.
+- **fy1-3/34** lesson.md, ## Tiivistelmä
+  - VANHA: Luotettava mittaus on sekä toistettava että oikea.
+  - UUSI: Luotettavassa mittauksessa sekä toistettavuus että oikeellisuus on hyvä.
+- **fy1-3/35** lesson.md, ## Tiivistelmä
+  - VANHA: - Kahta mittaustulosta verrataan niiden epävarmuusväleillä: jos välit menevät päällekkäin, mittaukset eivät osoita eroa.
+  - UUSI: - Kahta mittaustulosta verrataan niiden epävarmuusvälien avulla: jos välit menevät päällekkäin, mittaukset eivät osoita eroa.
+- **fy1-3/36** exercises.json, fy1-3-L1-08 / text
+  - VANHA: Kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus kuin viivaimen?
+  - UUSI: Kuinka moninkertainen viivaimen lukeman epävarmuus on työntömitan lukeman epävarmuuteen verrattuna?
+- **fy1-3/37** exercises.json, fy1-3-L1-10 / text
+  - VANHA: Arvioi ensin päässä, minkä suuruusluokan massa ammeessa olevalla vedellä on.
+  - UUSI: Arvioi ensin päässä, mitä suuruusluokkaa ammeessa olevan veden massa on.
+- **fy1-3/38** exercises.json, fy1-3-L2-06 / text
+  - VANHA: Kumpi mittaussarja on toistettavampi ja kumpi lähempänä oikeaa arvoa?
+  - UUSI: Kummassa mittaussarjassa toistettavuus on parempi, ja kumman keskiarvo on lähempänä oikeaa arvoa?
+- **fy1-3/39** exercises.json, fy1-3-L2-07 / text
+  - VANHA: Käsin tehdyssä ajanotossa kellon käynnistys ja pysäytys aiheuttavat reaktioajasta yhteensä noin $0{,}2\,\text{s}$:n epävarmuuden koko mitattuun aikaan (arvio, joka ei riipu mitatun ajan pituudesta).
+  - UUSI: Käsin tehdyssä ajanotossa kellon käynnistys ja pysäytys aiheuttavat reaktioajan vuoksi yhteensä noin $0{,}2\,\text{s}$:n epävarmuuden koko mitattuun aikaan (arvio, joka ei riipu mitatun ajan pituudesta).
+- **fy1-3/40** exercises.json, fy1-3-L2-08 / choices / a / feedback
+  - VANHA: Näin pieni ero voi syntyä pelkästä satunnaisvaihtelusta, joten sitä ei voi pitää todisteena eroavuudesta.
+  - UUSI: Näin pieni ero voi syntyä pelkästä satunnaisvaihtelusta, joten sitä ei voi pitää todisteena siitä, että heilahdusajat ovat erisuuret.
+- **fy1-3/41** exercises.json, fy1-3-L2-08 / choices / d / feedback
+  - VANHA: Laskimen antamat keskiarvot $14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä, koska tulosten epävarmuus on $0{,}2\,\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella.
+  - UUSI: Laskimen antamia keskiarvoja $14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ käytetään vertailussa pyöristämättöminä, mutta tulos ilmoitetaan vain kymmenesosasekunnin tarkkuudella, koska tulosten epävarmuus on $0{,}2\,\text{s}$.
+- **fy1-3/42** exercises.json, fy1-3-L3-04 / text
+  - VANHA: Laske silloin keskiarvo kaikista kahdeksasta tuloksesta ja vertaa vaihteluvälin puolikasta tuloksen kanssa ja ilman sitä.
+  - UUSI: Laske silloin keskiarvo kaikista kahdeksasta tuloksesta ja vertaa vaihteluvälin puolikkaita, kun poikkeava tulos on mukana ja kun se on jätetty pois.
+- **fy1-3/43** exercises.json, fy1-3-L3-05 / text
+  - VANHA: Etsi päättelyn virhe ja arvioi epävarmuusväleillä, ovatko tulokset sopusoinnussa.
+  - UUSI: Etsi päättelyn virhe ja arvioi epävarmuusvälien avulla, ovatko tulokset sopusoinnussa.
+- **fy1-3/44** solutions.md, ## fy1-3-L2-04
+  - VANHA: Pienempi puolikas tarkoittaa parempaa toistettavuutta, joten suhde kertoo, kuinka paljon paremmin toinen mittari toistuu.
+  - UUSI: Pienempi puolikas tarkoittaa parempaa toistettavuutta, joten suhde kertoo, kuinka paljon parempi toistettavuus toisella mittarilla on.
+- **fy1-3/45** solutions.md, ## fy1-3-L2-04
+  - VANHA: **Vastaus:** $10$ kertaa; erotukset $0{,}4\,\text{cm}$ ja $0{,}04\,\text{cm}$ ovat yhden numeron lukuja, joten suhde annetaan yhdellä merkitsevällä numerolla.
+  - UUSI: **Vastaus:** $10$-kertainen; erotuksissa $0{,}4\,\text{cm}$ ja $0{,}04\,\text{cm}$ on yksi merkitsevä numero, joten suhde annetaan yhdellä merkitsevällä numerolla.
+- **fy1-3/46** solutions.md, ## fy1-3-L2-04
+  - VANHA: **Järkevyys:** Mittarin B tulokset mahtuvat $0{,}04\,\text{cm}$ levyiselle välille ja mittarin A tulokset $0{,}4\,\text{cm}$ levyiselle, eli kymmenen kertaa leveämmälle.
+  - UUSI: **Järkevyys:** Mittarin B tulokset mahtuvat $0{,}04\,\text{cm}$ levyiselle välille ja mittarin A tulokset $0{,}4\,\text{cm}$ levyiselle eli kymmenen kertaa niin leveälle välille.
+- **fy1-3/47** solutions.md, ## fy1-3-L3-02
+  - VANHA: Yhden arkin mittaaminen suoraan viivaimella antaisi epävarmuudeksi $0{,}5\,\text{mm}$ eli suhteellisesti noin $500\,\%$, joten pinon mittaaminen pienentää suhteellisen epävarmuuden 250-osaan.
+  - UUSI: Yhden arkin mittaaminen suoraan viivaimella antaisi epävarmuudeksi $0{,}5\,\text{mm}$ eli suhteellisesti noin $500\,\%$, joten pinoa mitattaessa suhteellinen epävarmuus on vain 1/250 tästä.
+- **fy1-3/48** solutions.md, ## fy1-3-L1-07
+  - VANHA: **Vastaus:** $5{,}43\,\text{cm}$, sillä virhearvio $0{,}04\,\text{cm}$ on yhden numeron luku sadasosien kohdalla (ensimmäinen numero ei ole 1).
+  - UUSI: **Vastaus:** $5{,}43\,\text{cm}$, sillä virhearvio $0{,}04\,\text{cm}$ ilmoitetaan yhdellä merkitsevällä numerolla eli sadasosina (ensimmäinen numero ei ole 1).
+- **fy1-3/49** solutions.md, ## fy1-3-L1-08
+  - VANHA: **Kysytty:** kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus $\Delta x_\text{t}$ kuin viivaimen $\Delta x_\text{v}$
+  - UUSI: **Kysytty:** kuinka moninkertainen viivaimen lukeman epävarmuus $\Delta x_\text{v}$ on työntömitan lukeman epävarmuuteen $\Delta x_\text{t}$ verrattuna
+- **fy1-3/50** solutions.md, ## fy1-3-L1-08
+  - VANHA: **Vastaus:** $100$ kertaa pienempi.
+  - UUSI: **Vastaus:** $100$-kertainen.
+- **fy1-3/51** solutions.md, ## fy1-3-L2-05
+  - VANHA: **Vastaus:** Virhearvio $0{,}015\,\text{s}$ on kahden numeron luku, koska ensimmäinen numero on 1, joten tulos pyöristetään tuhannesosiin: $T = 1{,}820\,\text{s} \pm 0{,}015\,\text{s}$.
+  - UUSI: **Vastaus:** Virhearvio $0{,}015\,\text{s}$ ilmoitetaan kahdella merkitsevällä numerolla, koska ensimmäinen numero on 1, joten tulos pyöristetään tuhannesosiin: $T = 1{,}820\,\text{s} \pm 0{,}015\,\text{s}$.
+- **fy1-3/52** solutions.md, ## fy1-3-L2-06
+  - VANHA: **Kysytty:** sarjan A keskiarvon poikkeama $\bar{V}_\text{A} - V_\text{oikea}$ etumerkkeineen yksikössä $\text{ml}$; kumpi sarja on toistettavampi ja kumpi lähempänä oikeaa arvoa
+  - UUSI: **Kysytty:** sarjan A keskiarvon poikkeama $\bar{V}_\text{A} - V_\text{oikea}$ etumerkkeineen yksikössä $\text{ml}$; kummassa sarjassa toistettavuus on parempi ja kumman keskiarvo on lähempänä oikeaa arvoa
+- **fy1-3/53** solutions.md, ## fy1-3-L2-06
+  - VANHA: Sarja A on toistettavampi ($0{,}15\,\text{ml} < 0{,}55\,\text{ml}$), mutta sen tulokset ovat kaikki yli $50\,\text{ml}$, eli siinä on systemaattinen virhe.
+  - UUSI: Sarjan A toistettavuus on parempi ($0{,}15\,\text{ml} < 0{,}55\,\text{ml}$), mutta sen tulokset ovat kaikki yli $50\,\text{ml}$, eli siinä on systemaattinen virhe.
+- **fy1-3/55** solutions.md, ## fy1-3-L3-05
+  - VANHA: **Järkevyys:** Epävarmuudet ovat noin $2\,\%$ tuloksista, joten $5\,\%$ ero on yli kaksinkertainen niihin verrattuna.
+  - UUSI: **Järkevyys:** Epävarmuudet ovat noin $2\,\%$ tuloksista, joten $5\,\%$:n ero on yli kaksinkertainen niihin verrattuna.
+- **fy1-3/56** solutions.md, ## fy1-3-L2-08
+  - VANHA: Väite ”massa ei vaikuta” menee liian pitkälle, koska mittaus ei kykene erottamaan edes pientä todellista eroa.
+  - UUSI: Väite ”massa ei vaikuta” menee liian pitkälle, koska mittauksella ei voi erottaa pientä todellista eroa.
+- **fy1-3/57** solutions.md, ## fy1-3-L1-09
+  - VANHA: **Järkevyys:** Kaikki mittaukset ovat taulukon arvoa suurempia, ja poikkeama on yli prosentin, mutta veden tiheys on likimain $1\,\text{g/cm}^3$, joten keskiarvo on oikean kokoinen ja poikkeama pieni.
+  - UUSI: **Järkevyys:** Kaikki mittaukset ovat taulukon arvoa suurempia, ja poikkeama on yli prosentin, mutta veden tiheys on likimain $1\,\text{g/cm}^3$, joten keskiarvo on oikeaa suuruusluokkaa ja poikkeama pieni.
+- **fy1-3/58** solutions.md, ## fy1-3-L3-06
+  - VANHA: Riippumaton ICARUS-koe mittasi neutriinojen kulkuajan sopivaksi valon nopeuteen, ja seuraavaksi neljä Gran Sasson koetta (Borexino, ICARUS, LVD ja OPERA) mittasi kaikki kulkuajan, joka sopii valon nopeuteen.
+  - UUSI: Riippumattomassa ICARUS-kokeessa mitattu neutriinojen kulkuaika sopi valon nopeuteen, ja seuraavaksi neljä Gran Sasson koetta (Borexino, ICARUS, LVD ja OPERA) mittasi kaikki kulkuajan, joka sopii valon nopeuteen.
+- **fy1-3/59** solutions.md, ## fy1-3-L3-06
+  - VANHA: Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$.
+  - UUSI: Kulkuaika on noin $40\,000$ kertaa niin pitkä kuin poikkeama $60\,\text{ns}$, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$.
+- **fy1-3/60** kalvot.json, karkea / left / 4 / p
+  - VANHA: Sitä ei keskiarvoisteta, vaan se etsitään: tulos tarkistetaan ja mittaus voidaan tarvittaessa toistaa.
+  - UUSI: Sitä ei yritetä vaimentaa keskiarvolla, vaan se etsitään: tulos tarkistetaan ja mittaus voidaan tarvittaessa toistaa.
+- **fy1-3/61** kalvot.json, pysahdy-ka / title
+  - VANHA: Mittarin nollakohta on väärässä
+  - UUSI: Mittarin nollakohta on väärässä paikassa
+- **fy1-3/62** kalvot.json, virheet / left / 4 / p
+  - VANHA: **Systemaattinen virhe** vääristää kaikkia samaan suuntaan.
+  - UUSI: **Systemaattinen virhe** vääristää kaikkia tuloksia samaan suuntaan.
+- **fy1-3/63** kalvot.json, toistettavuus / notes
+  - VANHA: Jatkokysymys: voiko toistettava mittaus olla väärin?
+  - UUSI: Jatkokysymys: voiko mittaus olla väärin, vaikka sen toistettavuus on hyvä?
+- **fy1-3/64** kalvot.json, suhteellinen / left / 4 / p
+  - VANHA: $0{,}5\,\text{mm}$ on pieni epävarmuus metrin mittauksessa mutta suuri millimetrin paksuisessa langassa.
+  - UUSI: $0{,}5\,\text{mm}$ on pieni epävarmuus metrin mittauksessa mutta suuri millimetrin paksuisen langan mittauksessa.
+- **fy1-3/65** kalvot.json, nollakohta / left / 1 / p
+  - VANHA: Tyhjä vaaka näyttää $1{,}2\,\text{g}$: nollakohta on väärässä.
+  - UUSI: Tyhjä vaaka näyttää $1{,}2\,\text{g}$: nollakohta on väärässä paikassa.
+- **fy1-3/66** kalvot_figures.py, kuvan teksti
+  - VANHA: ("toistettava", "ja oikea")
+  - UUSI: ("molemmat", "hyvät")
+- **fy1-3/67** kalvot_figures.py, kuvan teksti
+  - VANHA: ("toistettava,", "ei oikea")
+  - UUSI: ("oikeellisuus", "huono")
+- **fy1-3/68** kalvot_figures.py, kuvan teksti
+  - VANHA: ("oikea,", "ei toistettava")
+  - UUSI: ("toistettavuus", "huono")
+
+## fy1-4 (67)
+
+- **fy1-4/1** inquiry.json, ennuste-2 choices[2].feedback
+  - VANHA: Nesteen $20\,\text{ml} \cdot 0{,}80\,\text{g/ml} = 16\,\text{g}$ verran pienempi massa on $V = 0$ kohdassa $78{,}5\,\text{g} - 16\,\text{g}$ eli noin $61$–$63\,\text{g}$.
+  - UUSI: Kohdassa $V = 0$ massa on siis nesteen massan verran pienempi. Nesteen massa on $20\,\text{ml} \cdot 0{,}80\,\text{g/ml} = 16\,\text{g}$, joten saadaan $78{,}5\,\text{g} - 16\,\text{g}$ eli noin $61$–$63\,\text{g}$.
+- **fy1-4/2** inquiry.json, simulaatio calc
+  - VANHA: se on pieni, kun suora on lähellä kaikkia pisteitä.
+  - UUSI: Se on pieni, kun suora on lähellä kaikkia pisteitä.
+- **fy1-4/3** inquiry.json, koe-1 intro
+  - VANHA: Muuta vain kulmakerrointa $k$ ja kirjaa simulaation lukemat vähintään kolme kertaa: kerran, kun suora on mielestäsi parhaimmillaan, sekä sen molemmin puolin.
+  - UUSI: Muuta vain kulmakerrointa $k$ ja kirjaa simulaation lukemat vähintään kolme kertaa: kerran, kun suora on mielestäsi parhaimmillaan, ja lisäksi yhdellä pienemmällä ja yhdellä suuremmalla kulmakertoimen arvolla.
+- **fy1-4/4** inquiry.json, koe-3 intro
+  - VANHA: Laita myös valintaruutu päälle ja katso, missä kohdissa pisteet ovat parhaan suoran ylä- ja alapuolella.
+  - UUSI: Valitse myös ruutu *Näytä laskettu paras suora* ja katso, missä kohdissa pisteet ovat parhaan suoran ylä- ja alapuolella.
+- **fy1-4/6** inquiry.json, koe-3 question.choices[1].feedback
+  - VANHA: Satunnaisvirheessä poikkeamat vaihtelisivat molempiin suuntiin sattumanvaraisesti.
+  - UUSI: Jos syynä olisi vain satunnaisvirhe, poikkeamat vaihtelisivat molempiin suuntiin sattumanvaraisesti.
+- **fy1-4/8** inquiry.json, johtopaatos model
+  - VANHA: Vakiotermi on siis tyhjän mittalasin massa, koska kun nestettä on nolla, jäljelle jää lasi.
+  - UUSI: Vakiotermi on siis tyhjän mittalasin massa, koska ilman nestettä jäljelle jää lasi.
+- **fy1-4/9** inquiry.json, johtopaatos criteria[4]
+  - VANHA: Kokeen 3 osalta totesin, että suora ei sovi, kun poikkeamat ovat systemaattisia (päissä ylä-, keskellä alapuolella tai päinvastoin), vaikka $d$ olisi pienin.
+  - UUSI: Kokeen 3 osalta totesin, että suora ei sovi, kun poikkeamat ovat systemaattisia (päissä ylä-, keskellä alapuolella tai päinvastoin), vaikka $d$ olisi pienin mahdollinen.
+- **fy1-4/10** inquiry.json, virhe choices[0].text
+  - VANHA: Kulmakerroin on pitänyt laskea jakamalla aikaero matkaerolla, eli laskemalla $\Delta t : \Delta s$ eikä $\Delta s : \Delta t$.
+  - UUSI: Kulmakerroin olisi pitänyt laskea jakamalla aikaero matkaerolla, eli laskemalla $\Delta t : \Delta s$ eikä $\Delta s : \Delta t$.
+- **fy1-4/11** inquiry.json, virhe choices[1].feedback
+  - VANHA: Kaukana olevat pisteet sovitetulta suoralta antavat luotettavan arvon.
+  - UUSI: Luotettava arvo saadaan sovitetun suoran kahdesta kaukana toisistaan olevasta pisteestä.
+- **fy1-4/12** inquiry.json, virhe choices[2].feedback
+  - VANHA: Tulos $0{,}2\,\text{m/s}$ eroaa muista väleistä, joten yksi pisteväli ei kerro koko liikkeestä.
+  - UUSI: Tulos $0{,}2\,\text{m/s}$ eroaa muiden välien tuloksista, joten yksi pisteväli ei kerro koko liikkeestä.
+- **fy1-4/13** inquiry.json, virhe choices[3].feedback
+  - VANHA: Suoralta luetut kaksi kaukaista pistettä ovat luotettavampi tapa.
+  - UUSI: Luotettavampi tapa on lukea suoralta kaksi kaukana toisistaan olevaa pistettä.
+- **fy1-4/14** inquiry.json, kuvaajasta question.hints[0]
+  - VANHA: Mistä kohdasta akselilta luet pisteen koordinaatin?
+  - UUSI: Mistä kohdasta akselia luet pisteen koordinaatin?
+- **fy1-4/15** inquiry.json, kuvaajasta question.solution
+  - VANHA: **Annettu:** kuvaajan suora, jolla ovat merkityt pisteet $P_1$ ja $P_2$; akseleilla matka $s\ (\text{km})$ ja aika $t\ (\text{h})$
+  - UUSI: **Annettu:** kuvaajan suora, jolle on merkitty pisteet $P_1$ ja $P_2$; akseleilla matka $s\ (\text{km})$ ja aika $t\ (\text{h})$
+- **fy1-4/16** inquiry.json, kuvaajasta question.solution
+  - VANHA: Tarkistus kolmannella pisteellä: kun $t = 2{,}0\,\text{h}$, suora on kuvaajassa noin $35\,\text{km}$, ja $15\,\tfrac{\text{km}}{\text{h}} \cdot 2{,}0\,\text{h} + 5\,\text{km} = 35\,\text{km}$.
+  - UUSI: Tarkistus kolmannella pisteellä: kun $t = 2{,}0\,\text{h}$, suoralta luetaan noin $35\,\text{km}$, ja $15\,\tfrac{\text{km}}{\text{h}} \cdot 2{,}0\,\text{h} + 5\,\text{km} = 35\,\text{km}$.
+- **fy1-4/17** inquiry.json, siirto hints[0]
+  - VANHA: Mikä on suoran kulmakerroin ja mitä yksikköä se käyttää?
+  - UUSI: Mikä on suoran kulmakerroin ja mikä on sen yksikkö?
+- **fy1-4/18** inquiry.json, siirto solution
+  - VANHA: Ennuste ulottuu mitatun alueen ulkopuolelle ja olettaa kasvun jatkuvan samanlaisena.
+  - UUSI: Ennuste ulottuu mitatun alueen ulkopuolelle, joten oletetaan, että kasvu jatkuu samanlaisena.
+- **fy1-4/19** inquiry.json, tarkistus-1 choices[1].feedback
+  - VANHA: Esimerkiksi taksimatka, jossa on alkumaksu, ei maksa kaksinkertaista kaksinkertaisella matkalla.
+  - UUSI: Esimerkiksi alkumaksullisen taksimatkan hinta ei kaksinkertaistu, vaikka matka kaksinkertaistuu.
+- **fy1-4/20** inquiry.json, tarkistus-2 hints[0]
+  - VANHA: Mikä kysytään: aikaa vai matkaa?
+  - UUSI: Kumpaa kysytään: aikaa vai matkaa?
+- **fy1-4/21** inquiry.json, tarkistus-2 solution
+  - VANHA: Aika on lyhyempi kuin $22\,\text{km} : 3{,}0\,\tfrac{\text{km}}{\text{h}} \approx 7{,}3\,\text{h}$, koska lähtömatka $4{,}0\,\text{km}$ on jo kuljettu.
+  - UUSI: Aika on lyhyempi kuin $22\,\text{km} : 3{,}0\,\tfrac{\text{km}}{\text{h}} \approx 7{,}3\,\text{h}$, koska retkeläinen oli kulkenut jo $4{,}0\,\text{km}$, kun kello käynnistettiin.
+- **fy1-4/22** lesson.md, ### Suora sovitetaan, pisteitä ei yhdistetä
+  - VANHA: Silloin väliltä voi arvioida arvon pala kerrallaan, mutta murtoviiva ei ole malli eikä kerro, miksi suure muuttuu.
+  - UUSI: Silloin kahden pisteen väliltä voi arvioida arvon, mutta murtoviiva ei ole malli eikä kerro, miksi suure muuttuu.
+- **fy1-4/23** lesson.md, ### Lineaarinen malli
+  - VANHA: Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
+  - UUSI: Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi niin, että päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
+- **fy1-4/24** lesson.md, ### Lineaarinen malli
+  - VANHA: Kummassa arvossa jännitteen $U$ tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
+  - UUSI: Kumpi suoralta luettu jännitteen $U$ arvo on luotettavampi, arvo kohdassa $x = 6$ vai arvo kohdassa $x = 30$?
+- **fy1-4/25** lesson.md, ## Yleinen virhekäsitys
+  - VANHA: Pisteet luetaan sovitetulta suoralta ja kauas toisistaan.
+  - UUSI: Pisteet luetaan sovitetulta suoralta, ja niiden pitää olla kaukana toisistaan.
+- **fy1-4/26** exercises.json, fy1-4-L1-06 choices[2].feedback
+  - VANHA: Yksittäisessä pisteessä on yhtä lailla mittausepävarmuutta kuin muissakin.
+  - UUSI: Päätepisteissä on mittausepävarmuutta aivan kuten muissakin pisteissä.
+- **fy1-4/27** exercises.json, fy1-4-L1-07 choices[2].feedback
+  - VANHA: Tämä on sekoitettu vakiotermiin $b$, joka on suoran ja pystyakselin leikkauskohta.
+  - UUSI: Tässä kulmakerroin on sekoitettu vakiotermiin $b$, joka on suoran ja pystyakselin leikkauskohta.
+- **fy1-4/28** exercises.json, fy1-4-L2-02 text
+  - VANHA: Tasaisesti liikkuvan kärryn kulkema matka $s$ mitattiin ajan $t$ funktiona kuudessa mittauksessa.
+  - UUSI: Tasaisesti liikkuvan kärryn kulkema matka $s$ mitattiin ajan $t$ funktiona kuudella ajanhetkellä.
+- **fy1-4/29** exercises.json, fy1-4-L2-02 text
+  - VANHA: Sovita pisteisiin silmämääräisesti suora (piirrä pisteet ruutupaperille tai käytä viivoitinta) niin, että se kulkee pisteiden joukon keskeltä.
+  - UUSI: Sovita pisteisiin silmämääräisesti suora (piirrä pisteet ruutupaperille ja käytä viivoitinta) niin, että se kulkee pisteiden joukon keskeltä.
+- **fy1-4/30** exercises.json, fy1-4-L2-06 text
+  - VANHA: Kärry liikkui tasaisesti radalla, ja sen paikka $x$ radan merkistä mitattiin ajan $t$ funktiona.
+  - UUSI: Kärry liikkui tasaisesti radalla, ja sen paikka $x$ mitattiin radalla olevasta merkistä alkaen ajan $t$ funktiona.
+- **fy1-4/31** exercises.json, fy1-4-L2-07 text
+  - VANHA: Kahdesta tasalaatuisesta metallista, A:sta ja B:stä, valmistettiin kummastakin useita eritilavuuksisia kappaleita, ja jokaisen kappaleen massa punnittiin.
+  - UUSI: Kummastakin tasalaatuisesta metallista, A:sta ja B:stä, valmistettiin useita eritilavuuksisia kappaleita, ja jokaisen kappaleen massa punnittiin.
+- **fy1-4/32** exercises.json, fy1-4-L2-07 text
+  - VANHA: Kuinka monta kertaa suurempi on B:n suoran kulmakerroin kuin A:n?
+  - UUSI: Kuinka monta kertaa niin suuri B:n suoran kulmakerroin on kuin A:n?
+- **fy1-4/33** exercises.json, fy1-4-L2-07 mistakes[0].feedback
+  - VANHA: Kysyttiin, kuinka monta kertaa suurempi B:n on.
+  - UUSI: Kysyttiin, kuinka monta kertaa niin suuri B:n kulmakerroin on kuin A:n.
+- **fy1-4/34** exercises.json, fy1-4-L2-08 choices[0].feedback
+  - VANHA: Virhe on jossakin toisessa rivissä.
+  - UUSI: Virhe on jollakin toisella rivillä.
+- **fy1-4/35** exercises.json, fy1-4-L2-08 choices[1].feedback
+  - VANHA: Jos tämän rivin luulee virheelliseksi, sekoittaa tilavuuden muutoksen tilavuuteen $17{,}0\,\textsf{l}$ tai laskee erotuksen väärään suuntaan.
+  - UUSI: Jos pidit tätä riviä virheellisenä, sekoitit ehkä tilavuuden muutoksen tilavuuteen $17{,}0\,\textsf{l}$ tai laskit erotuksen väärään suuntaan.
+- **fy1-4/36** exercises.json, fy1-4-L2-09 text
+  - VANHA: Kirjaa havaintojesi asema ja päivämäärä.
+  - UUSI: Kirjaa muistiin sääasema ja havaintojen päivämäärä.
+- **fy1-4/37** exercises.json, fy1-4-L2-09 text
+  - VANHA: Vastauskenttään tulee taulukon aineiston lämpötilan keskimääräinen muutosnopeus aikavälillä klo 6–12 yksikössä ${}^\circ\text{C/h}$.
+  - UUSI: Kirjoita vastauskenttään, mikä on lämpötilan keskimääräinen muutosnopeus taulukon aineistossa klo 6–12 yksikössä ${}^\circ\text{C/h}$.
+- **fy1-4/38** exercises.json, fy1-4-L3-02 text
+  - VANHA: Kuinka monta kertaa suurempi on lämpötilan muutos minuutissa (kulmakertoimen itseisarvo) ensimmäisellä kymmenen minuutin välillä kuin viimeisellä?
+  - UUSI: Kuinka monta kertaa niin suuri lämpötilan muutos minuutissa (kulmakertoimen itseisarvo) on ensimmäisellä kymmenen minuutin välillä kuin viimeisellä?
+- **fy1-4/39** exercises.json, fy1-4-L3-03 text
+  - VANHA: Kuinka monta kertaa suurempi on kulmakertoimen suhteellinen epävarmuus lähekkäisistä pisteistä laskettuna?
+  - UUSI: Kuinka monta kertaa niin suuri kulmakertoimen suhteellinen epävarmuus on, kun pisteet ovat lähekkäin, kuin silloin, kun ne ovat kaukana toisistaan?
+- **fy1-4/40** exercises.json, fy1-4-L3-04 text
+  - VANHA: Millä kuormien välillä lineaarinen malli pätee?
+  - UUSI: Millä kuorman massan arvoilla lineaarinen malli pätee?
+- **fy1-4/41** exercises.json, fy1-4-L3-05 text
+  - VANHA: Piirrä sitten pisteiden kaistan läpi vielä kaksi suoraa, joiden molemmin puolin on mittauspisteitä.
+  - UUSI: Piirrä sitten pisteiden muodostaman kaistan läpi vielä kaksi suoraa, joiden molemmin puolin on mittauspisteitä.
+- **fy1-4/42** exercises.json, fy1-4-L3-05 text
+  - VANHA: Vertaa kulmakerrointa omasta sovitetusta suorastasi tähän väliin ja selitä, mitä arvio kertoo ja mitä se ei takaa.
+  - UUSI: Vertaa oman sovitetun suorasi kulmakerrointa tähän väliin ja selitä, mitä arvio kertoo ja mitä se ei takaa.
+- **fy1-4/43** solutions.md, ## fy1-4-L1-01 Periaate
+  - VANHA: Suoralla $s$ kasvaa joka kohdassa yhtä paljon aikayksikköä kohti, joten kulmakerroin on sama, minkä tahansa kahden suoran pisteen väliltä se lasketaan.
+  - UUSI: Suoralla $s$ kasvaa joka kohdassa yhtä paljon aikayksikköä kohti, joten kulmakerroin on sama riippumatta siitä, minkä kahden suoran pisteen väliltä se lasketaan.
+- **fy1-4/44** solutions.md, ## fy1-4-L2-01 Periaate
+  - VANHA: Se on sama, mistä tahansa kahdesta suoran pisteestä se lasketaan, ja yksiköt on muunnettava SI-yksiköiksi ennen tuloksen ilmoittamista.
+  - UUSI: Se on sama riippumatta siitä, mistä kahdesta suoran pisteestä se lasketaan, ja yksiköt on muunnettava SI-yksiköiksi ennen tuloksen ilmoittamista.
+- **fy1-4/45** solutions.md, ## fy1-4-L2-02 Periaate
+  - VANHA: Ennuste olettaa, että liike jatkuu samanlaisena myös mittausalueen jälkeen.
+  - UUSI: Ennusteessa oletetaan, että liike jatkuu samanlaisena myös mittausalueen jälkeen.
+- **fy1-4/46** solutions.md, ## fy1-4-L2-02 Vastaus
+  - VANHA: Silmämääräinen sovitus vaihtelee, joten vastaus $6{,}5\ldots7{,}3\,\text{m}$ hyväksytään, ja se on tehtävän toleranssin sisällä.
+  - UUSI: Silmämääräinen sovitus vaihtelee, joten vastaus $6{,}5\ldots7{,}3\,\text{m}$ hyväksytään.
+- **fy1-4/47** solutions.md, ## fy1-4-L3-01 Vastaus
+  - VANHA: Tulos olettaa, että kärry liikkui samalla nopeudella jo ennen kellon käynnistämistä, koska suoraa jatketaan mittausalueen ulkopuolelle ($t < 0$).
+  - UUSI: Tuloksessa oletetaan, että kärry liikkui samalla nopeudella jo ennen kellon käynnistämistä, koska suoraa jatketaan mittausalueen ulkopuolelle ($t < 0$).
+- **fy1-4/48** solutions.md, ## fy1-4-L3-02 Periaate
+  - VANHA: Lasketaan kulmakerroin ensimmäiseltä ja viimeiseltä välillä ja verrataan niitä.
+  - UUSI: Lasketaan kulmakerroin ensimmäiseltä ja viimeiseltä väliltä ja verrataan niitä.
+- **fy1-4/49** solutions.md, ## fy1-4-L3-02 Vastaus
+  - VANHA: Yksi suora ei sovi, koska kulmakerroin ei ole vakio: kahvi jäähtyy ensin kaksi kertaa nopeammin kuin lopussa, ja väliltä 10–$20\,\text{min}$ saadaan vielä kolmas arvo $-1{,}2\,\tfrac{{}^\circ\text{C}}{\text{min}}$.
+  - UUSI: Yksi suora ei sovi, koska kulmakerroin ei ole vakio: kahvi jäähtyy ensin kaksi kertaa niin nopeasti kuin lopussa, ja väliltä 10–$20\,\text{min}$ saadaan vielä kolmas arvo $-1{,}2\,\tfrac{{}^\circ\text{C}}{\text{min}}$.
+- **fy1-4/50** solutions.md, ## fy1-4-L3-03 Annettu
+  - VANHA: **Annettu:** suora $y = 2{,}0\,x$; $y$-lukeman lukemavirhe on enintään $\Delta y_\text{luku} = 0{,}1$, joten kahden lukeman erotuksen $\Delta y$ virhe on pahimmassa tapauksessa $2\,\Delta y_\text{luku} = 2 \cdot 0{,}1 = 0{,}2$; lähekkäin $\Delta x_1 = 4{,}5 - 4{,}0 = 0{,}5$, kaukana $\Delta x_2 = 9{,}0 - 1{,}0 = 8{,}0$
+  - UUSI: **Annettu:** suora $y = 2{,}0\,x$; $y$-arvon lukemavirhe on enintään $\Delta y_\text{luku} = 0{,}1$, joten kahden lukeman erotuksen $\Delta y$ virhe on pahimmassa tapauksessa $2\,\Delta y_\text{luku} = 2 \cdot 0{,}1 = 0{,}2$; lähekkäin $\Delta x_1 = 4{,}5 - 4{,}0 = 0{,}5$, kaukana $\Delta x_2 = 9{,}0 - 1{,}0 = 8{,}0$
+- **fy1-4/51** solutions.md, ## fy1-4-L3-03 Kysytty
+  - VANHA: **Kysytty:** kuinka monta kertaa suurempi on kulmakertoimen suhteellinen epävarmuus lähekkäisistä pisteistä laskettuna
+  - UUSI: **Kysytty:** kuinka monta kertaa niin suuri lähekkäisistä pisteistä lasketun kulmakertoimen suhteellinen epävarmuus on kuin kaukana toisistaan olevista pisteistä lasketun
+- **fy1-4/52** solutions.md, ## fy1-4-L3-03 Järkevyys
+  - VANHA: Lähekkäisten pisteiden epävarmuus $20\,\%$ on liian suuri, kaukana oleva noin $1{,}3\,\%$ on hyvä.
+  - UUSI: Lähekkäisten pisteiden epävarmuus $20\,\%$ on liian suuri, mutta kaukana toisistaan olevien pisteiden epävarmuus on vain noin $1{,}3\,\%$.
+- **fy1-4/53** solutions.md, ## fy1-4-L3-03 Järkevyys
+  - VANHA: Suhde 16 on sama kuin $\Delta x$:n suhde $8{,}0 : 0{,}5$, kuten kaavasta pitää seurata.
+  - UUSI: Suhde 16 on sama kuin $\Delta x$:n suhde $8{,}0 : 0{,}5$, kuten kaavasta seuraa.
+- **fy1-4/54** solutions.md, ## fy1-4-L2-07 Periaate
+  - VANHA: Kummassakin metallissa aine on tasalaatuista ja kappaleet ovat samaa ainetta, joten massa on tilavuuden lineaarinen funktio $m = kV$.
+  - UUSI: Kumpikin metalli on tasalaatuista, joten massa on tilavuuden lineaarinen funktio $m = kV$.
+- **fy1-4/55** solutions.md, ## fy1-4-L3-04 Periaate
+  - VANHA: Mitatuista pisteistä alueella $100\text{–}500\,\text{g}$ venymä kasvaa tasaisesti, mutta suuremmilla kuormilla jousi venyy enemmän kuin suora ennustaa.
+  - UUSI: Kun kuorma on $100\text{–}500\,\text{g}$, venymä kasvaa tasaisesti, mutta suuremmilla kuormilla jousi venyy enemmän kuin suora ennustaa.
+- **fy1-4/56** solutions.md, ## fy1-4-L3-04 Vastaus
+  - VANHA: Lineaarinen malli pätee mitatuista pisteistä välillä $100\text{–}500\,\text{g}$, ja ekstrapoloiden sen voi olettaa pätevän myös pienemmille kuormille aina kuormattomaan jouseen asti, koska suora kulkee likimain origon kautta ja kuormaton jousi ei veny.
+  - UUSI: Mittausten mukaan lineaarinen malli pätee välillä $100\text{–}500\,\text{g}$, ja ekstrapoloiden sen voi olettaa pätevän myös pienemmille kuormille aina kuormattomaan jouseen asti, koska suora kulkee likimain origon kautta ja kuormaton jousi ei veny.
+- **fy1-4/57** solutions.md, ## fy1-4-L3-04 Vastaus
+  - VANHA: Kuormat $600\,\text{g}$ ja $700\,\text{g}$ poikkeavat suorasta selvästi enemmän kuin mittaushajonta selittää: jousen lineaarinen alue ylittyy, eikä venymä ole enää suoraan verrannollinen kuormaan.
+  - UUSI: Kuormilla $600\,\text{g}$ ja $700\,\text{g}$ pisteet poikkeavat suorasta selvästi enemmän kuin mittaushajonta selittää: jousen lineaarinen alue ylittyy, eikä venymä ole enää suoraan verrannollinen kuormaan.
+- **fy1-4/58** solutions.md, ## fy1-4-L3-04 Järkevyys
+  - VANHA: Alkuosan kulmakerroin $0{,}080\,\text{mm/g}$ vastaa pienen kuorman jousta (vrt. $8\,\text{mm}$ kuormalla $100\,\text{g}$).
+  - UUSI: Alkuosan kulmakerroin $0{,}080\,\text{mm/g}$ sopii pienellä kuormalla mitattuun venymään (noin $8\,\text{mm}$ kuormalla $100\,\text{g}$).
+- **fy1-4/59** solutions.md, ## fy1-4-L3-04 Järkevyys
+  - VANHA: Jos suora sovitettaisiin kaikkiin seitsemään pisteeseen, kulmakerroin kasvaisi ja väli $100\text{–}500\,\text{g}$ kuvautuisi huonommin.
+  - UUSI: Jos suora sovitettaisiin kaikkiin seitsemään pisteeseen, kulmakerroin kasvaisi ja suora kuvaisi väliä $100\text{–}500\,\text{g}$ huonommin.
+- **fy1-4/60** solutions.md, ## fy1-4-L3-05 Järkevyys
+  - VANHA: Pisteiden hajonta on noin $\pm 0{,}2\,\text{m}$, mikä on noin $7\,\%$ koko nousun $2{,}75\,\text{m}$:stä, ja koko kaistan leveys noin $0{,}4\,\text{m}$ on noin $15\,\%$ noususta.
+  - UUSI: Pisteiden hajonta on noin $\pm 0{,}2\,\text{m}$, mikä on noin $7\,\%$ koko noususta $2{,}75\,\text{m}$, ja koko kaistan leveys noin $0{,}4\,\text{m}$ on noin $15\,\%$ noususta.
+- **fy1-4/61** solutions.md, ## fy1-4-L1-09 Järkevyys
+  - VANHA: Alumiini on noin kolme kertaa vettä tiheämpää, ja $45\,\text{cm}^3$:n veden massa olisi noin $45\,\text{g}$.
+  - UUSI: Alumiinin tiheys on noin kolminkertainen veden tiheyteen verrattuna, ja $45\,\text{cm}^3$:n veden massa olisi noin $45\,\text{g}$.
+- **fy1-4/62** solutions.md, ## fy1-4-L2-09 Periaate
+  - VANHA: Keskimääräinen muutosnopeus on lämpötilan muutos jaettuna sen vaatimalla ajalla, eli aikavälin pisteisiin sovitetun suoran kulmakerroin.
+  - UUSI: Keskimääräinen muutosnopeus on lämpötilan muutos jaettuna siihen kuluneella ajalla, eli aikavälin pisteisiin sovitetun suoran kulmakerroin.
+- **fy1-4/63** solutions.md, ## fy1-4-L2-09 Kuvaajan lukeminen
+  - VANHA: Vaaka-akselille tulee aika $t$ tunteina ja pystyakselille lämpötila $T$ Celsius-asteina.
+  - UUSI: Vaaka-akselille tulee aika $t$ tunteina ja pystyakselille lämpötila $T$ celsiusasteina.
+- **fy1-4/64** solutions.md, ## fy1-4-L2-09 Muunnokset
+  - VANHA: Ei tarvita: ajat ovat tunteina ja lämpötilat Celsius-asteina.
+  - UUSI: Ei tarvita: ajat ovat tunteina ja lämpötilat celsiusasteina.
+- **fy1-4/65** solutions.md, ## fy1-4-L2-09 Muunnokset
+  - VANHA: Lämpötilan muutos on yhtä suuri Celsius-asteina ja kelvineinä, joten $1\,{}^\circ\text{C/h} = 1\,\text{K/h}$.
+  - UUSI: Lämpötilan muutos on yhtä suuri celsiusasteina ja kelvineinä, joten $1\,{}^\circ\text{C/h} = 1\,\text{K/h}$.
+- **fy1-4/66** kalvot.json, slides[0].notes
+  - VANHA: Kysy: mitä kuvaaja kertoo, mitä lukutaulukko ei kerro heti?
+  - UUSI: Kysy: mitä kuvaajasta näkee heti, mutta lukutaulukosta ei?
+- **fy1-4/67** kalvot.json, slides[8].left[1].symbols[3][1]
+  - VANHA: vakiotermi: leikkauskohta pystyakselin kanssa
+  - UUSI: vakiotermi: suoran ja pystyakselin leikkauskohta
+- **fy1-4/68** kalvot.json, slides[13].notes
+  - VANHA: Tulokset kahdella merkitsevällä numerolla, koska suoralta luetaan kaksi numeroa.
+  - UUSI: Tulokset kahdella merkitsevällä numerolla, koska suoralta luetut arvot ovat kahden numeron tarkkuudella.
+- **fy1-4/69** kalvot.json, slides[14].left[2].p
+  - VANHA: Satunnainen hajonta on molemmin puolin sikin sokin, ei säännöllistä kaarta.
+  - UUSI: Satunnaisessa hajonnassa pisteitä on sikin sokin suoran molemmin puolin, eivätkä ne muodosta säännöllistä kaarta.
+
+## fy1-5 (50)
+
+- **fy1-5/1** inquiry.json, kertaus choices[1].text
+  - VANHA: Kuinka paljon kulkuaika kasvaa etäisyyden yhtä yksikköä kohti.
+  - UUSI: Kuinka paljon kulkuaika kasvaa, kun etäisyys kasvaa yhden yksikön.
+- **fy1-5/2** inquiry.json, ennuste-1 choices[0].text
+  - VANHA: Suoralla, joka leikkaa $s$-akselin kohdassa $s > 0$, koska kärry on jo liikkeessä, kun aika alkaa.
+  - UUSI: Suoralla, joka leikkaa $s$-akselin kohdassa $s > 0$, koska kärry on jo liikkeessä, kun ajanotto alkaa.
+- **fy1-5/3** inquiry.json, ennuste-1 choices[1].feedback
+  - VANHA: Aika kaksinkertaistuu ja paikka kaksinkertaistuu, joten pisteet ovat suoralla, joka lähtee origosta.
+  - UUSI: Kun aika kaksinkertaistuu, myös paikka kaksinkertaistuu, joten pisteet ovat suoralla, joka lähtee origosta.
+- **fy1-5/4** inquiry.json, ennuste-1 choices[3].feedback
+  - VANHA: Aika kaksinkertaistuu ja paikka kaksinkertaistuu, esimerkiksi $4{,}0\,\text{m}$ ja $8{,}0\,\text{m}$, joten pisteet ovat suoralla eivätkä käyrällä.
+  - UUSI: Kun aika kaksinkertaistuu, myös paikka kaksinkertaistuu, esimerkiksi $4{,}0\,\text{m}$ ja $8{,}0\,\text{m}$, joten pisteet ovat suoralla eivätkä käyrällä.
+- **fy1-5/5** inquiry.json, ennuste-2 choices[0].text
+  - VANHA: $20\,\text{m}$, koska aika kaksinkertaistuu ja paikka kaksinkertaistuu.
+  - UUSI: $20\,\text{m}$, koska myös paikka kaksinkertaistuu, kun aika kaksinkertaistuu.
+- **fy1-5/6** inquiry.json, simulaatio text
+  - VANHA: Muuta alkupaikkaa ja nopeutta, käynnistä liike tai vedä hetkeä, ja katso, miten $(t, s)$-kuvaaja piirtyy.
+  - UUSI: Muuta alkupaikkaa ja nopeutta, käynnistä liike tai vedä *Hetki*-säädintä ja katso, miten $(t, s)$-kuvaaja piirtyy.
+- **fy1-5/7** inquiry.json, simulaatio howto
+  - VANHA: Kuvaajaan piirtyy suora hetkeen asti, jossa olet käynyt.
+  - UUSI: Kuvaajaan piirtyy suora siihen hetkeen asti, johon olet edennyt.
+- **fy1-5/8** inquiry.json, simulaatio howto
+  - VANHA: Kun olet käynyt hetkessä $6\,\text{s}$, kuvaajaan ilmestyy kulmakolmio.
+  - UUSI: Kun olet edennyt hetkeen $6\,\text{s}$, kuvaajaan ilmestyy kulmakolmio.
+- **fy1-5/9** inquiry.json, koe-2 intro
+  - VANHA: Laske kummastakin sarakkeesta osamäärä (paikka tai matka) jaettuna ajalla $t$.
+  - UUSI: Jaa joka rivillä sekä paikka että matka ajalla $t$.
+- **fy1-5/11** inquiry.json, virhe choices[1].feedback
+  - VANHA: Muunnos ei ole tarpeen: nopeus on jo m/s ja aika sekunteina, joten yksiköt sopivat yhteen.
+  - UUSI: Muunnos ei ole tarpeen: nopeus on jo yksikössä m/s ja aika sekunteina, joten yksiköt sopivat yhteen.
+- **fy1-5/12** inquiry.json, virhe choices[3].feedback
+  - VANHA: Verrannollisia ovat matka ja aika, ei paikka, kun alkupaikka on eri kuin nolla.
+  - UUSI: Kun alkupaikka ei ole nolla, aikaan on verrannollinen matka, ei paikka.
+- **fy1-5/13** inquiry.json, siirto solution
+  - VANHA: Pyöräilijän nopeus on vakio, joten liike on tasaista, ja paikka seuraa lineaarista mallia.
+  - UUSI: Pyöräilijän nopeus on vakio, joten liike on tasaista, ja paikka noudattaa lineaarista mallia.
+- **fy1-5/14** inquiry.json, siirto solution
+  - VANHA: Alkupaikka $120\,\text{m}$ lisää tähän, ja paikka on suurempi kuin alkupaikka, kuten pitääkin, kun pyöräilijä etenee poispäin.
+  - UUSI: Kun tähän lisätään alkupaikka $120\,\text{m}$, saatu paikka on suurempi kuin alkupaikka, kuten pitääkin, kun pyöräilijä etenee poispäin.
+- **fy1-5/15** inquiry.json, harjoitukset text
+  - VANHA: Tason 1 tehtävät käyttävät kaavaa suoraan, tason 2 tehtävissä muunnetaan yksiköitä tai käytetään alkupaikkaa, ja taso 3 vaatii päättelyä, esimerkiksi Voyager 2 -luotaimen etäisyyden laskemista.
+  - UUSI: Tason 1 tehtävissä käytetään kaavaa suoraan, tason 2 tehtävissä muunnetaan yksiköitä tai käytetään alkupaikkaa, ja taso 3 vaatii päättelyä, esimerkiksi Voyager 2 -luotaimen etäisyyden laskemista.
+- **fy1-5/16** inquiry.json, tarkistus-1 choices[2].feedback
+  - VANHA: Tasaisen liikkeen tunnus on suora, ei se, että suora kulkee origon kautta.
+  - UUSI: Tasaisen liikkeen tunnistaa siitä, että kuvaaja on suora, eikä suoran tarvitse kulkea origon kautta.
+- **fy1-5/17** inquiry.json, tarkistus-1 choices[2].feedback
+  - VANHA: Origosta poikkeava suora kuvaa tasaista liikettä, joka alkaa kohdasta $s_0$: $s = s_0 + vt$.
+  - UUSI: Suora, joka ei kulje origon kautta, kuvaa tasaista liikettä, joka alkaa kohdasta $s_0$: $s = s_0 + vt$.
+- **fy1-5/18** inquiry.json, tarkistus-2 solution
+  - VANHA: Alkupaikka on pienempi kuin $7{,}0\,\text{m}$, kuten pitääkin, koska kappale etenee eteenpäin.
+  - UUSI: Alkupaikka on pienempi kuin $7{,}0\,\text{m}$, kuten pitääkin, koska kappale liikkuu positiiviseen suuntaan.
+- **fy1-5/19** inquiry.json, tarkistus-3 criteria[3]
+  - VANHA: Vertasin mallia JPL:n arvoon ja arvioin, kuinka tarkasti vertailu voi mallia testata.
+  - UUSI: Vertasin mallia JPL:n arvoon ja arvioin, kuinka tarkasti mallia voi testata tällä vertailulla.
+- **fy1-5/20** inquiry.json, tarkistus-3 model
+  - VANHA: Tarkemmin tämä vertailu ei mallia testaa, mutta malli sopii muutaman vuoden tarkasteluun.
+  - UUSI: Tarkemmin mallia ei voi testata tällä vertailulla, mutta malli sopii muutaman vuoden tarkasteluun.
+- **fy1-5/21** lesson.md, ### Nopeus kuvaajasta
+  - VANHA: missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s).
+  - UUSI: missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ siihen kulunut aika (s).
+- **fy1-5/22** lesson.md, ## Esimerkki
+  - VANHA: Aikaväli 5. marraskuuta 2018 – 5. marraskuuta 2026 on 8 vuotta, joissa on karkauspäivät 2020 ja 2024: $8 \cdot 365 + 2 = 2922$ vuorokautta.
+  - UUSI: Aikaväli 5. marraskuuta 2018 – 5. marraskuuta 2026 on 8 vuotta, joihin sisältyvät vuosien 2020 ja 2024 karkauspäivät: $8 \cdot 365 + 2 = 2922$ vuorokautta.
+- **fy1-5/23** lesson.md, ## Esimerkki
+  - VANHA: Nopeus $15\,\text{km/s}$ vie vuodessa noin $15\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 4{,}7 \cdot 10^{8}\,\text{km} \approx 3{,}2\,\text{AU}$, joten 8 vuodessa luotain etenee noin $26\,\text{AU}$ ja $119{,}0\,\text{AU} + 26\,\text{AU} \approx 145\,\text{AU}$.
+  - UUSI: Nopeudella $15\,\text{km/s}$ luotain etenee vuodessa noin $15\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 4{,}7 \cdot 10^{8}\,\text{km} \approx 3{,}2\,\text{AU}$, joten 8 vuodessa luotain etenee noin $26\,\text{AU}$ ja $119{,}0\,\text{AU} + 26\,\text{AU} \approx 145\,\text{AU}$.
+- **fy1-5/24** lesson.md, ### Vertailu havaintoon
+  - VANHA: Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$, mikä on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$): malli ja havainto täsmäävät noin $1\,\text{AU}$:n tarkkuudella, ja tarkemmin tämä vertailu ei mallia testaa.
+  - UUSI: Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$, mikä on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$): malli ja havainto täsmäävät noin $1\,\text{AU}$:n tarkkuudella, eikä mallia voi testata tällä vertailulla tarkemmin.
+- **fy1-5/25** lesson.md, ### Vertailu havaintoon
+  - VANHA: Se on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
+  - UUSI: Yksi astronominen yksikkö on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
+- **fy1-5/26** exercises.json, fy1-5-L1-07 text
+  - VANHA: Viivan ja $t$-akselin väliin jäävän suorakulmion pinta-ala on vastaava kuljettu matka.
+  - UUSI: Viivan ja $t$-akselin väliin jäävän suorakulmion pinta-ala vastaa kuljettua matkaa.
+- **fy1-5/27** exercises.json, fy1-5-L1-09 text
+  - VANHA: Kaiuttimen ääni kulkee vedessä tasaisella nopeudella ajan $2{,}0\,\text{s}$.
+  - UUSI: Kaiuttimen ääni kulkee vedessä tasaisella nopeudella $2{,}0\,\text{s}$:n ajan.
+- **fy1-5/28** exercises.json, fy1-5-L2-01 mistakes[0].feedback
+  - VANHA: Kerroit keskenään $\text{km/h}$ ja sekunnit.
+  - UUSI: Kerroit nopeuden ($\text{km/h}$) sekunneilla.
+- **fy1-5/29** exercises.json, fy1-5-L2-04 text
+  - VANHA: Salaman jälkeen ukkosen jyrähdys kuuluu $5{,}0\,\text{s}$ kuluttua.
+  - UUSI: Ukkosen jyrähdys kuuluu $5{,}0\,\text{s}$ salaman välähdyksen jälkeen.
+- **fy1-5/30** exercises.json, fy1-5-L2-05 text
+  - VANHA: Kuinka monta metriä lähtömerkistä hän silloin on?
+  - UUSI: Kuinka monen metrin päässä lähtömerkistä hän silloin on?
+- **fy1-5/31** exercises.json, fy1-5-L2-08 text
+  - VANHA: Sitten hän kävelee tasaisesti vauhdilla $1{,}0\,\text{m/s}$ suoraan takaisin kohti lähtöpistettä, kunnes on siinä.
+  - UUSI: Sitten hän kävelee tasaisesti vauhdilla $1{,}0\,\text{m/s}$ suoraan takaisin kohti lähtöpistettä, kunnes on perillä.
+- **fy1-5/32** exercises.json, fy1-5-L2-09 reason_prompt
+  - VANHA: Mikä päättely tuottaa vastauksesi?
+  - UUSI: Miten päättelit vastauksesi?
+- **fy1-5/33** exercises.json, fy1-5-L3-02 text
+  - VANHA: Luotaimen liike ja sen käsittelyaika vastausta varten jätetään huomiotta.
+  - UUSI: Luotaimen liike ja aika, joka luotaimelta kuluu komennon käsittelyyn, jätetään huomiotta.
+- **fy1-5/34** solutions.md, ## fy1-5-L1-01 Muunnokset
+  - VANHA: Ei tarvita: nopeus on m/s ja aika sekunteina, joten tulo on metreinä.
+  - UUSI: Ei tarvita: nopeus on yksikössä m/s ja aika sekunteina, joten tulo on metreinä.
+- **fy1-5/35** solutions.md, ## fy1-5-L1-03 Kuvaajan lukeminen
+  - VANHA: Lukema on tarkka ruudukosta, joten vastauksen hyväksytään poikkeavan korkeintaan $3\,\%$.
+  - UUSI: Lukemat näkyvät ruudukosta tarkasti, joten vastaus saa poiketa enintään $3\,\%$.
+- **fy1-5/36** solutions.md, ## fy1-5-L1-03 Järkevyys
+  - VANHA: Kuvaajassa $10\,\text{s}$ vie $25\,\text{m}$, joten $150\,\text{m}$ eli kuusi kertaa pidempi matka vie kuusi kertaa pidemmän ajan, $60\,\text{s}$.
+  - UUSI: Kuvaajan mukaan $10\,\text{s}$:ssa kuljetaan $25\,\text{m}$. Matka $150\,\text{m}$ on tähän verrattuna kuusinkertainen, joten myös aika on kuusinkertainen, $60\,\text{s}$.
+- **fy1-5/37** solutions.md, ## fy1-5-L1-04 Annettu
+  - VANHA: $s_1 = 18\,\text{m}$ ajassa $t_1 = 4{,}0\,\text{s}$; kysytty aika $t_2 = 10\,\text{s}$; liike alkaa lähtöpisteestä, joten $s_0 = 0$
+  - UUSI: $s_1 = 18\,\text{m}$ ajassa $t_1 = 4{,}0\,\text{s}$; toinen aika $t_2 = 10\,\text{s}$; liike alkaa lähtöpisteestä, joten $s_0 = 0$
+- **fy1-5/38** solutions.md, ## fy1-5-L1-05 Järkevyys
+  - VANHA: Nopeus $3{,}5\,\text{m/s}$ vastaa pyöräilyä hitaasti, noin $13\,\text{km/h}$.
+  - UUSI: Nopeus $3{,}5\,\text{m/s}$ vastaa hidasta pyöräilyä, noin $13\,\text{km/h}$.
+- **fy1-5/39** solutions.md, ## fy1-5-L3-02 Periaate
+  - VANHA: Maa liikkuu samassa ajassa noin $$\begin{aligned} &30\,\text{km/s} \cdot 1{,}5 \cdot 10^{5}\,\text{s} \\ &\approx 0{,}03\,\text{AU} \end{aligned}$$, vain noin $0{,}02\,\%$, joten kummankaan liikkeen voi jättää huomiotta.
+  - UUSI: Maa liikkuu samassa ajassa noin $$\begin{aligned} &30\,\text{km/s} \cdot 1{,}5 \cdot 10^{5}\,\text{s} \\ &\approx 0{,}03\,\text{AU} \end{aligned}$$, vain noin $0{,}02\,\%$, joten kummankin liikkeen voi jättää huomiotta.
+- **fy1-5/40** solutions.md, ## fy1-5-L3-02 Järkevyys
+  - VANHA: Valo kulkee yhden AU:n noin $499\,\text{s} \approx 8{,}3\,\text{min}$, joten $150\,\text{AU}$ vie noin $150 \cdot 8{,}3\,\text{min} \approx 1250\,\text{min} \approx 20{,}8\,\text{h}$ ja edestakaisin $41{,}6\,\text{h}$.
+  - UUSI: Valolta kuluu yhden AU:n matkaan noin $499\,\text{s} \approx 8{,}3\,\text{min}$, joten $150\,\text{AU}$ vie noin $150 \cdot 8{,}3\,\text{min} \approx 1250\,\text{min} \approx 20{,}8\,\text{h}$ ja edestakaisin $41{,}6\,\text{h}$.
+- **fy1-5/41** solutions.md, ## fy1-5-L3-03 Muunnokset
+  - VANHA: Ei tarvita: nopeudet ovat m/s ja viive sekunteina.
+  - UUSI: Ei tarvita: nopeudet ovat yksikössä m/s ja viive sekunteina.
+- **fy1-5/42** solutions.md, ## fy1-5-L1-07 Muunnokset
+  - VANHA: Ei tarvita: nopeus on m/s ja aika sekunteina, ja $\tfrac{\text{m}}{\text{s}} \cdot \text{s} = \text{m}$.
+  - UUSI: Ei tarvita: nopeus on yksikössä m/s ja aika sekunteina, ja $\tfrac{\text{m}}{\text{s}} \cdot \text{s} = \text{m}$.
+- **fy1-5/43** solutions.md, ## fy1-5-L2-05 Periaate
+  - VANHA: Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten suora sovitetaan pisteiden joukon keskeltä ja nopeus luetaan sitä pitkin.
+  - UUSI: Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten suora sovitetaan pisteiden joukon keskeltä ja nopeus määritetään sen kulmakertoimesta.
+- **fy1-5/44** solutions.md, ## fy1-5-L2-07 Muunnokset
+  - VANHA: Ei tarvita: ajat ovat sekunteina ja nopeus m/s.
+  - UUSI: Ei tarvita: ajat ovat sekunteina ja nopeus yksikössä m/s.
+- **fy1-5/45** solutions.md, ## fy1-5-L3-04 Järkevyys
+  - VANHA: Keskinopeus $1{,}3\,\text{m/s}$ on lähempänä hitaampaa nopeutta $1{,}0\,\text{m/s}$ kuin nopeampaa $3{,}0\,\text{m/s}$, kuten pitääkin, koska suurin osa ajasta ajetaan hitaasti.
+  - UUSI: Keskinopeus $1{,}3\,\text{m/s}$ on lähempänä pienempää nopeutta $1{,}0\,\text{m/s}$ kuin suurempaa $3{,}0\,\text{m/s}$, kuten pitääkin, koska suurin osa ajasta ajetaan hitaasti.
+- **fy1-5/46** solutions.md, ## fy1-5-L1-09 Järkevyys
+  - VANHA: Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa eli ilmaa (noin $343\,\text{m/s}$) yli neljä kertaa nopeammin, joten kahdessa sekunnissa matka on noin $3\,\text{km}$.
+  - UUSI: Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa eli yli neljä kertaa niin nopeasti kuin ilmassa (noin $343\,\text{m/s}$), joten kahdessa sekunnissa matka on noin $3\,\text{km}$.
+- **fy1-5/47** kalvot.json, slides[8].title
+  - VANHA: Aja autoa ja katso kuvaajaa
+  - UUSI: Liikuta kärryä ja katso kuvaajaa
+- **fy1-5/48** kalvot.json, slides[12].notes
+  - VANHA: Aikaväli on 8 vuotta, joissa on karkauspäivät 2020 ja 2024: 8 · 365 + 2 = 2922 vuorokautta.
+  - UUSI: Aikaväli on 8 vuotta, joihin sisältyvät vuosien 2020 ja 2024 karkauspäivät: 8 · 365 + 2 = 2922 vuorokautta.
+- **fy1-5/49** kalvot.json, slides[13].notes
+  - VANHA: Järkevyys: 15 km/s vie vuodessa noin 3,2 AU, kahdeksassa vuodessa noin 26 AU.
+  - UUSI: Järkevyys: nopeudella 15 km/s luotain etenee vuodessa noin 3,2 AU, kahdeksassa vuodessa noin 26 AU.
+- **fy1-5/50** kalvot_figures.py, kuva: three_six
+  - VANHA: Kärry kulkee 6 m kolmessa sekunnissa; 9 sekunnin matka on kysymys.
+  - UUSI: Kärry kulkee 6 m kolmessa sekunnissa; 9 sekunnissa kuljettua matkaa kysytään.
+- **fy1-5/51** kalvot_figures.py, kuva: speed
+  - VANHA: Muunnos: kilometriä tunnissa metreiksi sekunnissa jakamalla 3,6:lla.
+  - UUSI: Muunnos: kilometrit tunnissa muunnetaan metreiksi sekunnissa jakamalla luvulla 3,6.
+
+## fy1-6 (52)
+
+- **fy1-6/1** exit-ticket.json, [0].q
+  - VANHA: Kuinka suuri on levosta pudotetun kiven nopeus $3{,}0\,\text{s}$:n kuluttua, ja kuinka monta kertaa suurempi nopeus olisi Maassa samassa ajassa, kun ilmanvastusta ei oteta huomioon?
+  - UUSI: Kuinka suuri on levosta pudotetun kiven nopeus $3{,}0\,\text{s}$:n kuluttua, ja kuinka monta kertaa niin suuri nopeus olisi Maassa saman ajan kuluttua, kun ilmanvastusta ei oteta huomioon?
+- **fy1-6/2** exit-ticket.json, [0].a
+  - VANHA: Nopeus on suoraan verrannollinen putoamiskiihtyvyyteen, joten Maassa se on $9{,}81 : 1{,}62 \approx 6{,}06$ kertaa suurempi.
+  - UUSI: Nopeus on suoraan verrannollinen putoamiskiihtyvyyteen, joten Maassa se on $9{,}81 : 1{,}62 \approx 6{,}06$ kertaa niin suuri kuin Kuussa.
+- **fy1-6/3** inquiry.json, pred-2 prompt
+  - VANHA: Miten niiden nopeudet vertautuvat, kun pudotuksen alusta on kulunut $3{,}0\,\text{s}$?
+  - UUSI: Millaiset pallojen nopeudet ovat toisiinsa verrattuna, kun pudotuksen alusta on kulunut $3{,}0\,\text{s}$?
+- **fy1-6/4** inquiry.json, simulaatio howto
+  - VANHA: Nuolen pituus on nopeus, ja pisteet merkitsevät kokonaisia sekunteja.
+  - UUSI: Nuolen pituus kuvaa nopeutta, ja pisteet merkitsevät kokonaisia sekunteja.
+- **fy1-6/5** inquiry.json, exp-1 intro
+  - VANHA: Alkutila valitsee tyhjiön ja asettaa pallojen massoiksi $1{,}0\,\text{kg}$ ja $8{,}0\,\text{kg}$.
+  - UUSI: Alkutilassa pallot ovat tyhjiössä ja niiden massat ovat $1{,}0\,\text{kg}$ ja $8{,}0\,\text{kg}$.
+- **fy1-6/6** inquiry.json, exp-1 question.solution
+  - VANHA: $9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska aikaväli $2{,}0\,\text{s}$ on kahdella numerolla.
+  - UUSI: $9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska aikaväli $2{,}0\,\text{s}$ on kahden numeron tarkkuudella.
+- **fy1-6/7** inquiry.json, exp-2 intro
+  - VANHA: Alkutila valitsee tyhjiön ja hetken $t = 3{,}0\,\text{s}$ ja asettaa pallon A massaksi $1{,}0\,\text{kg}$.
+  - UUSI: Alkutilassa pallot ovat tyhjiössä, hetki on $t = 3{,}0\,\text{s}$ ja pallon A massa on $1{,}0\,\text{kg}$.
+- **fy1-6/8** inquiry.json, exp-2 question.choices[2].feedback
+  - VANHA: Sarake $v_\text{B}$ pysyy samana kaikilla riveillä, ei pienene.
+  - UUSI: Sarake $v_\text{B}$ ei pienene, vaan sen luku on sama kaikilla riveillä.
+- **fy1-6/9** inquiry.json, exp-3 intro
+  - VANHA: Alkutila valitsee ilman ja hetken $t = 4{,}0\,\text{s}$ ja asettaa pallon A massaksi $1{,}0\,\text{kg}$.
+  - UUSI: Alkutilassa pallot ovat ilmassa, hetki on $t = 4{,}0\,\text{s}$ ja pallon A massa on $1{,}0\,\text{kg}$.
+- **fy1-6/10** inquiry.json, avoin-1 model
+  - VANHA: Pallon A nopeus on hetkellä $1{,}0\,\text{s}$ $9{,}5\,\text{m/s}$, kun $g\,t = 9{,}8\,\text{m/s}$: ero on noin $3\,\%$.
+  - UUSI: Hetkellä $1{,}0\,\text{s}$ pallon A nopeus on $9{,}5\,\text{m/s}$, kun $g\,t = 9{,}8\,\text{m/s}$: ero on noin $3\,\%$.
+- **fy1-6/11** inquiry.json, avoin-1 model
+  - VANHA: Pallon B nopeus on vielä hetkellä $4{,}0\,\text{s}$ $37{,}5\,\text{m/s}$, kun $g\,t = 39{,}2\,\text{m/s}$: ero on noin $4\,\%$, joten kaava kelpaa koko tarkastellun ajan.
+  - UUSI: Vielä hetkellä $4{,}0\,\text{s}$ pallon B nopeus on $37{,}5\,\text{m/s}$, kun $g\,t = 39{,}2\,\text{m/s}$: ero on noin $4\,\%$, joten kaava kelpaa koko tarkastellun ajan.
+- **fy1-6/12** inquiry.json, data text
+  - VANHA: Teräskuulan putoamisesta otetaan videokuva, ja kuulan nopeus lasketaan kuvista eri hetkillä.
+  - UUSI: Teräskuulan putoaminen kuvataan videolle, ja kuulan nopeus lasketaan kuvista eri hetkillä.
+- **fy1-6/13** inquiry.json, data text
+  - VANHA: Kuvaan on piirretty pisteisiin origon kautta sovitettu suora niin, että pisteet jäävät suunnilleen tasaisesti sen molemmille puolille.
+  - UUSI: Kuvaan on piirretty pisteisiin sovitettu, origon kautta kulkeva suora niin, että pisteet jäävät suunnilleen tasaisesti sen molemmille puolille.
+- **fy1-6/14** inquiry.json, data question.solution
+  - VANHA: $9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kuvaajasta luettu arvo $4{,}9\,\text{m/s}$ ja aika $0{,}50\,\text{s}$ ovat kahdella numerolla.
+  - UUSI: $9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kuvaajasta luettu arvo $4{,}9\,\text{m/s}$ ja aika $0{,}50\,\text{s}$ ovat kahden numeron tarkkuudella.
+- **fy1-6/15** inquiry.json, tehtavat text
+  - VANHA: Tason 1 tehtävät käyttävät yhtä kaavaa, taso 3 vaatii päättelyä.
+  - UUSI: Tason 1 tehtävissä käytetään yhtä kaavaa, taso 3 vaatii päättelyä.
+- **fy1-6/16** inquiry.json, check-2 mistakes[0].feedback
+  - VANHA: Putoamiskiihtyvyys $g$ on yksikössä $\text{m/s}^2$, joten nopeuden pitää olla $\text{m/s}$.
+  - UUSI: Putoamiskiihtyvyys $g$ on yksikössä $\text{m/s}^2$, joten nopeuden pitää olla yksikössä $\text{m/s}$.
+- **fy1-6/17** inquiry.json, check-2 mistakes[2].feedback
+  - VANHA: Ratkaisussa $v = g\,t$ aika on $t = \dfrac{v}{g}$.
+  - UUSI: Kaavasta $v = g\,t$ ratkaistu aika on $t = \dfrac{v}{g}$.
+- **fy1-6/18** inquiry.json, check-3 criteria[1]
+  - VANHA: Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samanmuotoisista ja samankokoisista kappaleista, kun nopeus on sama, ja että höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.
+  - UUSI: Sanoin, että ilmanvastus hidastaa samanmuotoisista ja samankokoisista kappaleista kevyttä enemmän kuin raskasta, kun nopeus on sama, ja että höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.
+- **fy1-6/19** lesson.md, ### Massa ei vaikuta putoamiseen
+  - VANHA: Tässä luvussa se otetaan koetulokseksi, jonka tutkit itse.
+  - UUSI: Se, ettei massa vaikuta, on tässä luvussa koetulos, jonka tutkit itse.
+- **fy1-6/20** lesson.md, ## Kaava: Vapaan pudotuksen nopeus
+  - VANHA: Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu: se on nopeuden muutos jaettuna aikavälillä, jossa muutos tapahtuu.
+  - UUSI: Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu: se on nopeuden muutos jaettuna aikavälillä, jonka aikana muutos tapahtuu.
+- **fy1-6/21** lesson.md, ## Kaava: Vapaan pudotuksen nopeus
+  - VANHA: missä $a$ on kiihtyvyys ($\text{m/s}^2$), $\Delta v$ nopeuden muutos ($\text{m/s}$) aikavälillä $\Delta t$ ($\text{s}$).
+  - UUSI: missä $a$ on kiihtyvyys ($\text{m/s}^2$) ja $\Delta v$ nopeuden muutos ($\text{m/s}$) aikavälillä $\Delta t$ ($\text{s}$).
+- **fy1-6/22** lesson.md, ## Kaava: Vapaan pudotuksen nopeus
+  - VANHA: Sen kulmakerroin $\tfrac{\Delta v}{\Delta t}$ on putoamiskiihtyvyys, joten $g$ saadaan kuvaajasta lukemalla siltä kaksi kaukana toisistaan olevaa pistettä.
+  - UUSI: Sen kulmakerroin $\tfrac{\Delta v}{\Delta t}$ on putoamiskiihtyvyys, joten $g$ saadaan lukemalla suoralta kaksi kaukana toisistaan olevaa pistettä.
+- **fy1-6/23** lesson.md, ## Tiivistelmä
+  - VANHA: - Ilmassa ilmanvastus hidastaa samanmuotoisia ja samankokoisia kappaleita samalla nopeudella sitä enemmän, mitä pienempi massa on, joten kaava $v = g\,t$ pätee vain, kun ilmanvastus voidaan jättää huomiotta.
+  - UUSI: - Ilmassa ilmanvastus hidastaa kevyttä kappaletta enemmän kuin samanmuotoista ja samankokoista raskasta, kun nopeus on sama. Kaava $v = g\,t$ pätee vain, kun ilmanvastus voidaan jättää huomiotta.
+- **fy1-6/24** exercises.json, fy1-6-L1-06 choices[1].feedback
+  - VANHA: Arkikokemus näyttää toista vain siksi, että ilma hidastaa kappaletta, jolla on suuri pinta ja pieni massa, eniten, ja Kuussa ilmaa ei ole.
+  - UUSI: Arkikokemus näyttää toista vain siksi, että ilma hidastaa eniten kappaletta, jolla on suuri pinta ja pieni massa, ja Kuussa ilmaa ei ole.
+- **fy1-6/25** exercises.json, fy1-6-L1-07 choices[3].feedback
+  - VANHA: Suora kulkee origosta alkaen.
+  - UUSI: Suora alkaa origosta.
+- **fy1-6/26** exercises.json, fy1-6-L1-10 choices[0].feedback
+  - VANHA: Kaava on kuitenkin $v = g\,t$: kertoimena on $g$, ei jakajana, ja nopeus kasvaa joka sekunti.
+  - UUSI: Kaava on kuitenkin $v = g\,t$: $g$ on kertoja, ei jakaja, ja nopeus kasvaa joka sekunti.
+- **fy1-6/27** exercises.json, fy1-6-L2-07 text
+  - VANHA: Oppilaat mittaavat putoamiskiihtyvyyden kahdella valoportilla, jotka ovat pystysuunnassa toistensa alapuolella.
+  - UUSI: Opiskelijat mittaavat putoamiskiihtyvyyden kahdella allekkain olevalla valoportilla.
+- **fy1-6/28** exercises.json, fy1-6-L2-08 choices[0].feedback
+  - VANHA: Tämä olettaa, että nopeus on verrannollinen massaan ja nelinkertaisesti kevyempi pallo olisi nelinkertaisesti hitaampi.
+  - UUSI: Tämä olettaa, että nopeus on verrannollinen massaan ja että kevyemmän pallon nopeus olisi neljäsosa raskaamman pallon nopeudesta, koska sen massakin on neljäsosa.
+- **fy1-6/29** exercises.json, fy1-6-L2-08 choices[3].feedback
+  - VANHA: Tämä olettaa, että kevyt pallo kiihtyy nelinkertaisesti, koska se on nelinkertaisesti kevyempi.
+  - UUSI: Tämä olettaa, että kevyemmän pallon kiihtyvyys on nelinkertainen, koska sen massa on neljäsosa raskaamman pallon massasta.
+- **fy1-6/30** exercises.json, fy1-6-L3-01 text
+  - VANHA: Kuinka paljon suurempi on kevyemmän pallon nopeus, kun raskaampi on pudonnut $1{,}5\,\text{s}$?
+  - UUSI: Kuinka paljon suurempi kevyemmän pallon nopeus on kuin raskaamman, kun raskaampi on pudonnut $1{,}5\,\text{s}$?
+- **fy1-6/31** exercises.json, fy1-6-L3-03 text
+  - VANHA: Kuinka monta $\text{m/s}$ pienempi nopeus on kuin nopeus, joka pallolla olisi vapaassa pudotuksessa ilman ilmanvastusta?
+  - UUSI: Kuinka paljon pienempi mitattu nopeus on kuin nopeus, joka pallolla olisi vapaassa pudotuksessa ilman ilmanvastusta? Anna vastaus yksikössä $\text{m/s}$.
+- **fy1-6/32** exercises.json, fy1-6-L3-04 text
+  - VANHA: Missä kohdin ja miksi malli $v = g\,t$ lakkaa pätemästä suodatinpaperille mutta ei vielä pallolle?
+  - UUSI: Millä hetkellä ja miksi malli $v = g\,t$ lakkaa pätemästä suodatinpaperille mutta ei vielä pallolle?
+- **fy1-6/33** exercises.json, fy1-6-L3-04 mistakes[1].feedback
+  - VANHA: Mihin arvoon prosenttia verrataan sanoissa ”pienempi kuin”?
+  - UUSI: Mihin arvoon erotusta pitää verrata, kun kysytään, kuinka monta prosenttia pienempi paperin nopeus on kuin mallin nopeus?
+- **fy1-6/34** solutions.md, ## fy1-6-L1-02 Kysytty
+  - VANHA: **Kysytty:** omenan nopeus $v$ osuessaan maahan yksikössä $\text{m/s}$
+  - UUSI: **Kysytty:** omenan nopeus $v$ sen osuessa maahan yksikössä $\text{m/s}$
+- **fy1-6/35** solutions.md, ## fy1-6-L1-03 Järkevyys
+  - VANHA: Kuun $g$ on noin kuudesosa Maan arvosta, joten nopeuden pitää olla noin kuudesosa Maan nopeudesta samalla ajalla: $\dfrac{9{,}81\,\text{m/s}^2 \cdot 4{,}0\,\text{s}}{6} \approx 6{,}5\,\text{m/s}$.
+  - UUSI: Kuun $g$ on noin kuudesosa Maan arvosta, joten nopeuden pitää olla noin kuudesosa siitä, mikä se olisi Maassa saman ajan kuluttua: $\dfrac{9{,}81\,\text{m/s}^2 \cdot 4{,}0\,\text{s}}{6} \approx 6{,}5\,\text{m/s}$.
+- **fy1-6/36** solutions.md, ## fy1-6-L1-05 Periaate
+  - VANHA: Tehtävässä ei ole ilmanvastusta, joten kappale on vapaassa pudotuksessa ja nopeus kasvaa joka sekunti saman verran.
+  - UUSI: Ilmanvastus jätetään huomiotta, joten kappale on vapaassa pudotuksessa ja nopeus kasvaa joka sekunti saman verran.
+- **fy1-6/37** solutions.md, ## fy1-6-L2-02 Järkevyys
+  - VANHA: Planeetan B kiihtyvyys $8{,}0\,\text{m/s}^2$ on kaksi kertaa A:n kiihtyvyys $\dfrac{20\,\text{m/s}}{5{,}0\,\text{s}} = 4{,}0\,\text{m/s}^2$, joten B:llä sama nopeus saavutetaan puolessa ajassa: $\tfrac{5{,}0\,\text{s}}{2} = 2{,}5\,\text{s}$.
+  - UUSI: Planeetan B kiihtyvyys $8{,}0\,\text{m/s}^2$ on kaksi kertaa niin suuri kuin A:n kiihtyvyys $\dfrac{20\,\text{m/s}}{5{,}0\,\text{s}} = 4{,}0\,\text{m/s}^2$, joten B:llä sama nopeus saavutetaan puolessa ajassa: $\tfrac{5{,}0\,\text{s}}{2} = 2{,}5\,\text{s}$.
+- **fy1-6/38** solutions.md, ## fy1-6-L2-04 Järkevyys
+  - VANHA: Laskemalla ensimmäisestä mittauksesta pelkällä jakolaskulla $\dfrac{9{,}7\,\text{m/s}}{1{,}0\,\text{s}} = 9{,}7\,\text{m/s}^2$ ja toisesta $\dfrac{29{,}3\,\text{m/s}}{3{,}0\,\text{s}} = 9{,}8\,\text{m/s}^2$ saadaan lähes sama, joten mittaukset sopivat suoraan origon kautta.
+  - UUSI: Pelkkä jakolasku antaa ensimmäisestä mittauksesta $\dfrac{9{,}7\,\text{m/s}}{1{,}0\,\text{s}} = 9{,}7\,\text{m/s}^2$ ja toisesta $\dfrac{29{,}3\,\text{m/s}}{3{,}0\,\text{s}} = 9{,}8\,\text{m/s}^2$. Arvot ovat lähes samat, joten mittaukset sopivat suoralle, joka kulkee origon kautta.
+- **fy1-6/39** solutions.md, ## fy1-6-L3-02 Kysytty
+  - VANHA: **Kysytty:** aika $t_2$ yksikössä $\text{s}$, jolloin nopeus on $30{,}0\,\text{m/s}$
+  - UUSI: **Kysytty:** aika $t_2$ yksikössä $\text{s}$, jonka kuluttua nopeus on $30{,}0\,\text{m/s}$
+- **fy1-6/40** solutions.md, ## fy1-6-L3-02 Vastaus
+  - VANHA: $8{,}1\,\text{s}$, kaksi merkitsevää numeroa, koska aika $4{,}0\,\text{s}$ on annettu kahdella numerolla ja rajoittaa tulosta.
+  - UUSI: $8{,}1\,\text{s}$, kaksi merkitsevää numeroa, koska aika $4{,}0\,\text{s}$ on annettu kahdella numerolla ja rajoittaa tuloksen tarkkuutta.
+- **fy1-6/42** solutions.md, ## fy1-6-L3-02 Järkevyys
+  - VANHA: Planeetan $g = 3{,}70\,\text{m/s}^2$ on Marsin kaltainen.
+  - UUSI: Planeetan $g = 3{,}70\,\text{m/s}^2$ on lähellä Marsin putoamiskiihtyvyyttä.
+- **fy1-6/43** solutions.md, ## fy1-6-L3-03 Vastaus
+  - VANHA: Aika $3{,}00\,\text{s}$ antaa nopeudelle $29{,}43\,\text{m/s}$ kolme merkitsevää numeroa, mutta erotuksella on yhtä monta desimaalia kuin heikoimmalla luvulla eli mitatulla arvolla $25{,}0\,\text{m/s}$.
+  - UUSI: Aika $3{,}00\,\text{s}$ antaa nopeudelle $29{,}43\,\text{m/s}$ kolme merkitsevää numeroa, mutta erotuksella on yhtä monta desimaalia kuin epätarkimmalla luvulla eli mitatulla arvolla $25{,}0\,\text{m/s}$.
+- **fy1-6/44** solutions.md, ## fy1-6-L2-07 Periaate
+  - VANHA: Tämä on keskinopeus katkoksen aikana, ja tasaisesti kiihtyvällä liikkeellä se on yhtä suuri kuin nopeus katkoksen puolivälissä, joten kello merkitsee hetken, jolloin katkos on puolivälissä.
+  - UUSI: Tämä on keskinopeus katkoksen aikana, ja tasaisesti kiihtyvässä liikkeessä se on yhtä suuri kuin nopeus katkoksen puolivälissä, joten kello merkitsee hetken, jolloin katkos on puolivälissä.
+- **fy1-6/45** solutions.md, ## fy1-6-L2-07 Periaate
+  - VANHA: Jos pudotushetken kellon lukema on väärä, se siirtää molempia aikoja yhtä paljon ja kumoutuu erotuksessa.
+  - UUSI: Jos kelloa ei käynnistetä täsmälleen pudotushetkellä, kummankin hetken lukema siirtyy yhtä paljon, ja siirtymä kumoutuu erotuksessa.
+- **fy1-6/46** solutions.md, ## fy1-6-L2-07 Vastaus
+  - VANHA: $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kappaleen pituus $L = 5{,}0\,\text{cm}$ on annettu kahdella numerolla ja rajoittaa tulosta.
+  - UUSI: $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kappaleen pituus $L = 5{,}0\,\text{cm}$ on annettu kahdella numerolla ja rajoittaa tuloksen tarkkuutta.
+- **fy1-6/47** solutions.md, ## fy1-6-L2-07 Vastaus
+  - VANHA: Kahden portin kautta saatu $g$ ei vaadi tietoa pudotushetkestä: nopeudet saadaan kappaleen pituudesta ja valon katkeamisajasta, ja kiihtyvyys aikaerosta $t_2 - t_1$.
+  - UUSI: Kahden portin mittauksesta $g$ saadaan, vaikka pudotushetkeä ei tunneta: nopeudet saadaan kappaleen pituudesta ja valon katkeamisajasta, ja kiihtyvyys aikaerosta $t_2 - t_1$.
+- **fy1-6/48** solutions.md, ## fy1-6-L3-05 Periaate
+  - VANHA: Kellon lukema on $t = t_0 + t_\text{putoaa}$, joten osamäärä $\dfrac{v}{t}$ on liian pieni, ja virhe on suhteellisesti suurin lyhyellä lukemalla.
+  - UUSI: Kellon lukema on $t = t_0 + t_\text{putoaa}$, joten osamäärä $\dfrac{v}{t}$ on liian pieni, ja virhe on suhteellisesti suurin, kun lukema on pieni.
+- **fy1-6/49** solutions.md, ## fy1-6-L3-05 Vastaus
+  - VANHA: Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri, ja virhe vaikuttaa eniten lyhyeen lukemaan.
+  - UUSI: Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri, ja virhe vaikuttaa eniten pieneen lukemaan.
+- **fy1-6/50** solutions.md, ## fy1-6-L1-10 Periaate
+  - VANHA: Suuruusluokan arvioimiseen riittää, että luku on oikeaa kymmenpotenssia.
+  - UUSI: Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi.
+- **fy1-6/51** kalvot.json, slides[7].left[1].p
+  - VANHA: Nyt $a = g$, ja levosta lähtien:
+  - UUSI: Nyt $a = g$, ja kun kappale lähtee levosta:
+- **fy1-6/52** kalvot.json, slides[14].left[1].p
+  - VANHA: **Ei kumpikaan.**
+  - UUSI: **Kumpaankin vastaus on ei.**
+- **fy1-6/56** figures.py, kuva: light_gates
+  - VANHA: Kaavakuva: telineessä on kaksi valoporttia pystysuunnassa toistensa alapuolella.
+  - UUSI: Kaavakuva: telineessä on kaksi valoporttia allekkain.
+
+## fy1-7 (64)
+
+- **fy1-7/1** inquiry.json, kertaus choices[0].feedback
+  - VANHA: Pituus muunnetaan ensin metreiksi, ja tilavuudessa se on kolmannessa potenssissa, joten myös kymmenpotenssi: $(10^{-2})^{3} = 10^{-6}$
+  - UUSI: Pituus muunnetaan ensin metreiksi, ja tilavuudessa se korotetaan kolmanteen potenssiin, joten myös kymmenpotenssi korotetaan kolmanteen: $(10^{-2})^{3} = 10^{-6}$
+- **fy1-7/2** inquiry.json, ennuste-1 choices[0].feedback
+  - VANHA: Alumiinin jokaista kuutiosenttimetriä kohti on massaa $54\,\text{g} : 20\,\text{cm}^3 = 2{,}7\,\text{g/cm}^3$, joten $40\,\text{cm}^3$ lisää massaa $108\,\text{g}$, ja yhteensä $162\,\text{g}$.
+  - UUSI: Alumiinin jokaista kuutiosenttimetriä kohti on massaa $54\,\text{g} : 20\,\text{cm}^3 = 2{,}7\,\text{g/cm}^3$, joten kun tilavuus kasvaa $40\,\text{cm}^3$, massa kasvaa $108\,\text{g}$ ja on yhteensä $162\,\text{g}$.
+- **fy1-7/3** inquiry.json, ennuste-2 choices[0].text
+  - VANHA: Kaksi samaa suoraa, koska kumpikin aine on metallia.
+  - UUSI: Sama suora kummallekin aineelle, koska kumpikin on metallia.
+- **fy1-7/4** inquiry.json, ennuste-2 choices[1].feedback
+  - VANHA: Nollatilavuudessa massa on nolla, joten suorat lähtevät origosta.
+  - UUSI: Kun tilavuus on nolla, myös massa on nolla, joten suorat lähtevät origosta.
+- **fy1-7/5** inquiry.json, metalli text
+  - VANHA: Tiheys on massan ja tilavuuden suoran kulmakerroin.
+  - UUSI: Tiheys on massa–tilavuuskuvaajan suoran kulmakerroin.
+- **fy1-7/6** inquiry.json, metalli text
+  - VANHA: Kahden pisteen käyttö on nopea likiarvo; luotettavin arvo on kaikkiin pisteisiin sovitetun suoran kulmakerroin (luvun teoriaosa).
+  - UUSI: Kahdesta pisteestä saa nopeasti likiarvon; luotettavin arvo on kaikkiin pisteisiin sovitetun suoran kulmakerroin (luvun teoriaosa).
+- **fy1-7/7** inquiry.json, metalli question.prompt
+  - VANHA: Lue piirtämäsi suoran kulmakerroin kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi suoran alku- ja loppupäästä (tässä aineistossa ensimmäinen ja viimeinen rivi), kaavalla $\rho = \Delta m : \Delta V$.
+  - UUSI: Määritä piirtämäsi suoran kulmakerroin $\rho = \Delta m : \Delta V$ kahdesta kaukana toisistaan olevasta pisteestä. Valitse pisteet esimerkiksi suoran alku- ja loppupäästä (tässä aineistossa ensimmäinen ja viimeinen rivi).
+- **fy1-7/8** inquiry.json, metalli question.prompt
+  - VANHA: Vertaa tulosta lopuksi kirjan taulukkoon (luvun teoriaosa): alumiini $2{,}70$, rauta $7{,}87$, kupari $8{,}96$, lyijy $11{,}3$ ja kulta $19{,}3\,\text{g/cm}^3$ ja nimeä metalli.
+  - UUSI: Vertaa tulosta lopuksi luvun teoriaosan taulukon tiheyksiin (alumiini $2{,}70$, rauta $7{,}87$, kupari $8{,}96$, lyijy $11{,}3$ ja kulta $19{,}3\,\text{g/cm}^3$) ja nimeä metalli.
+- **fy1-7/9** inquiry.json, neste question.choices[1].text
+  - VANHA: Kokonaismassa ei ole suoraan verrannollinen: se kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\,\text{g}$.
+  - UUSI: Kokonaismassa ei ole suoraan verrannollinen tilavuuteen: se kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\,\text{g}$.
+- **fy1-7/10** inquiry.json, johtopaatos prompt
+  - VANHA: Kirjoita kolmen taulukon perusteella: Mistä tiedät, että alumiinipalojen massa on suoraan verrannollinen tilavuuteen?
+  - UUSI: Vastaa kolmen taulukon perusteella näihin kysymyksiin: Mistä tiedät, että alumiinipalojen massa on suoraan verrannollinen tilavuuteen?
+- **fy1-7/11** inquiry.json, johtopaatos model
+  - VANHA: Nesteen kokonaismassa astian kanssa ei ole verrannollinen tilavuuteen, koska tyhjän astian massa on mukana.
+  - UUSI: Nesteen ja astian yhteismassa ei ole verrannollinen tilavuuteen, koska tyhjän astian massa on mukana.
+- **fy1-7/12** inquiry.json, siirto mistakes[0].feedback
+  - VANHA: Kysytään kuitenkin yksikössä $\text{kg/m}^3$, ja $1\,\text{g/cm}^3 = 1000\,\text{kg/m}^3$.
+  - UUSI: Tiheys kysytään kuitenkin yksikössä $\text{kg/m}^3$, ja $1\,\text{g/cm}^3 = 1000\,\text{kg/m}^3$.
+- **fy1-7/13** inquiry.json, siirto solution
+  - VANHA: Kivet ovat tavallisesti noin 2,5–3-kertaisen tiheitä veteen verrattuna, ja $2{,}7 \cdot 10^3\,\text{kg/m}^3$ on tällä välillä.
+  - UUSI: Kiven tiheys on tavallisesti noin 2,5–3 kertaa veden tiheys, ja $2{,}7 \cdot 10^3\,\text{kg/m}^3$ on tällä välillä.
+- **fy1-7/14** inquiry.json, harjoitukset text
+  - VANHA: Tason 1 tehtävät käyttävät kaavaa $\rho = m : V$ suoraan, tason 2 tehtävissä muunnetaan yksiköitä tai käsitellään mittaustuloksia, ja taso 3 vaatii päättelyä.
+  - UUSI: Tason 1 tehtävissä käytetään kaavaa $\rho = m : V$ suoraan, tason 2 tehtävissä muunnetaan yksiköitä tai käsitellään mittaustuloksia, ja taso 3 vaatii päättelyä.
+- **fy1-7/15** inquiry.json, check-c2 choices[3].feedback
+  - VANHA: Tiheys pienenisi, jos tilavuus kasvaisi suhteessa enemmän kuin massa, esimerkiksi ilman että massa kasvaa.
+  - UUSI: Tiheys pienenisi, jos tilavuus kasvaisi suhteessa enemmän kuin massa, esimerkiksi jos tilavuus kasvaisi mutta massa ei.
+- **fy1-7/16** lesson.md, # Tiheys: $m = \rho V$
+  - VANHA: **Miksi** kaksi samankokoista metallikuutiota voi tuntua kädessä aivan eripainoisilta, ja miten tuntemattoman kappaleen aineen voi päätellä pelkästä vaa'asta ja mittalasista?
+  - UUSI: **Miksi** kaksi samankokoista metallikuutiota voi tuntua kädessä aivan eripainoisilta, ja miten tuntemattoman kappaleen aineen voi päätellä pelkän vaa'an ja mittalasin avulla?
+- **fy1-7/17** lesson.md, ## Ydinajatus
+  - VANHA: Kaksi samankokoista kappaletta voivat olla massaltaan erisuuria, jos ne ovat eri ainetta: mäntykuutio, jonka tilavuus on $10\,\text{cm}^3$, on kevyt, alumiinikuutio selvästi raskaampi ja rautakuutio raskain.
+  - UUSI: Kahden samankokoisen kappaleen massat voivat olla erisuuret, jos kappaleet ovat eri ainetta: mäntykuutio, jonka tilavuus on $10\,\text{cm}^3$, on kevyt, alumiinikuutio selvästi raskaampi ja rautakuutio raskain.
+- **fy1-7/18** lesson.md, ### Massa on suoraan verrannollinen tilavuuteen
+  - VANHA: Kun mitataan saman aineen erikokoisia paloja, havaitaan säännönmukaisuus: kaksinkertainen tilavuus antaa kaksinkertaisen massan, ja puolet tilavuudesta antaa puolet massasta.
+  - UUSI: Kun mitataan saman aineen erikokoisia paloja, havaitaan säännönmukaisuus: kun tilavuus kaksinkertaistuu, myös massa kaksinkertaistuu, ja kun tilavuus puolittuu, massakin puolittuu.
+- **fy1-7/19** lesson.md, ### Tilavuuden mittaaminen
+  - VANHA: Kun lähtöarvossa on epävarmuutta, laske tulos kahdesti: kerran arvolla, joka tekee tuloksesta suurimman, ja kerran arvolla, joka tekee siitä pienimmän.
+  - UUSI: Kun lähtöarvossa on epävarmuutta, laske tulos kahdesti: ensin arvolla, jolla tulos on suurin mahdollinen, ja sitten arvolla, jolla se on pienin mahdollinen.
+- **fy1-7/20** lesson.md, ## Yleinen virhekäsitys
+  - VANHA: Jos massa on grammoina mutta tilavuus kuutiometreinä ja tulos luetaan yksikössä $\text{kg/m}^3$, lukuarvo on tuhat kertaa liian suuri.
+  - UUSI: Jos massa on grammoina mutta tilavuus kuutiometreinä ja tulos luetaan yksikössä $\text{kg/m}^3$, lukuarvo on tuhatkertainen oikeaan arvoon verrattuna.
+- **fy1-7/21** lesson.md, ## Yleinen virhekäsitys
+  - VANHA: Yksittäisestä punnituksesta se vähennetään ennen tiheyden laskemista; kuvaajasta tiheys luetaan kulmakertoimesta.
+  - UUSI: Yksittäisen punnituksen tuloksesta se vähennetään ennen tiheyden laskemista; kuvaajasta tiheys luetaan kulmakertoimesta.
+- **fy1-7/22** exercises.json, fy1-7-L1-06 choices[1].feedback
+  - VANHA: Puolittuu massa ja tilavuus, ei tiheys.
+  - UUSI: Massa ja tilavuus puolittuvat, mutta tiheys ei.
+- **fy1-7/23** exercises.json, fy1-7-L1-07 choices[0].feedback
+  - VANHA: Oikein: saman tilavuuden öljyssä on vähemmän massaa kuin vedessä ($0{,}92$ kertaa), joten öljy nousee veden päälle.
+  - UUSI: Oikein: öljyn massa on $0{,}92$ kertaa samantilavuisen vesimäärän massa, joten öljy nousee veden päälle.
+- **fy1-7/24** exercises.json, fy1-7-L1-10 text
+  - VANHA: Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on.
+  - UUSI: Arvioi päässä laskien, mikä on huoneen ilman massan suuruusluokka.
+- **fy1-7/25** exercises.json, fy1-7-L1-10 choices[0].feedback
+  - VANHA: Virhe: huoneen korkeudeksi on otettu $0{,}3\,\text{m}$ eikä $3\,\text{m}$ (kymmenen kertaa liian pieni), jolloin $V = 18\,\text{m}^3$ ja $m \approx 2{,}3 \cdot 10^{1}\,\text{kg}$.
+  - UUSI: Virhe: huoneen korkeudeksi on otettu $0{,}3\,\text{m}$ eikä $3\,\text{m}$ (vain kymmenesosa oikeasta), jolloin $V = 18\,\text{m}^3$ ja $m \approx 2{,}3 \cdot 10^{1}\,\text{kg}$.
+- **fy1-7/26** exercises.json, fy1-7-L1-10 choices[2].feedback
+  - VANHA: Virhe: huoneen korkeudeksi on otettu $30\,\text{m}$ eikä $3\,\text{m}$ (kymmenen kertaa liian suuri), jolloin $V = 1800\,\text{m}^3$ ja $m \approx 2{,}3 \cdot 10^{3}\,\text{kg}$.
+  - UUSI: Virhe: huoneen korkeudeksi on otettu $30\,\text{m}$ eikä $3\,\text{m}$ (kymmenkertainen oikeaan verrattuna), jolloin $V = 1800\,\text{m}^3$ ja $m \approx 2{,}3 \cdot 10^{3}\,\text{kg}$.
+- **fy1-7/27** exercises.json, fy1-7-L2-03 mistakes[0].feedback
+  - VANHA: Jaoit massan koko lukemalla upotuksen jälkeen.
+  - UUSI: Jaoit massan upotuksen jälkeisellä lukemalla.
+- **fy1-7/28** exercises.json, fy1-7-L2-06 text
+  - VANHA: Nestettä kaadettiin mittalasiin vaiheittain, ja vaaka näytti mittalasin ja nesteen yhteismassan $m_\text{yht}$ nesteen tilavuuden $V$ funktiona.
+  - UUSI: Nestettä kaadettiin mittalasiin vaiheittain. Taulukossa on vaa'an näyttämä mittalasin ja nesteen yhteismassa $m_\text{yht}$ nesteen eri tilavuuksilla $V$.
+- **fy1-7/29** exercises.json, fy1-7-L2-07 text
+  - VANHA: Oppilas määritti metallikappaleen tiheyden vedensiirtomenetelmällä.
+  - UUSI: Opiskelija määritti metallikappaleen tiheyden vedensiirtymällä.
+- **fy1-7/30** exercises.json, fy1-7-L2-09 text
+  - VANHA: Miksi Saturnuksen ero on paljon suurempi kuin Maan?
+  - UUSI: Miksi ero on Saturnuksella paljon suurempi kuin Maalla?
+- **fy1-7/31** exercises.json, fy1-7-L3-01 text
+  - VANHA: Kummankin täytyy olla ontto vai vain toisen?
+  - UUSI: Täytyykö kummankin olla ontto vai vain toisen?
+- **fy1-7/32** exercises.json, fy1-7-L3-01 text
+  - VANHA: Perustele päättelemällä tiheyksien avulla, laskematta uutta lukua.
+  - UUSI: Perustele tiheyksien avulla ilman uutta laskua.
+- **fy1-7/33** exercises.json, fy1-7-L3-04 text
+  - VANHA: Oppilas määrittää metallikappaleen tiheyden vedensiirtomenetelmällä.
+  - UUSI: Opiskelija määrittää metallikappaleen tiheyden vedensiirtymällä.
+- **fy1-7/34** exercises.json, fy1-7-L3-04 text
+  - VANHA: Laske myös oppilaan alun perin saama tiheys ja sen prosenttivirhe, päättele taulukon perusteella, mitä metallia kumpikin tiheys antaisi ymmärtää kappaleen olevan, ja kerro, miten kupla olisi voitu poistaa tai havaita.
+  - UUSI: Laske myös opiskelijan alun perin saama tiheys ja sen prosenttivirhe. Päättele taulukon perusteella, mihin metalliin kumpikin tiheys viittaa. Kerro lopuksi, miten kupla olisi voitu poistaa tai havaita.
+- **fy1-7/35** solutions.md, ## fy1-7-L1-03
+  - VANHA: Ei tarvita: massa on grammoina ja tiheys $\text{g/cm}^3$, joten gramma supistuu ja jäljelle jää $\text{cm}^3$.
+  - UUSI: Ei tarvita: massa on grammoina ja tiheys yksikössä $\text{g/cm}^3$, joten gramma supistuu ja jäljelle jää $\text{cm}^3$.
+- **fy1-7/36** solutions.md, ## fy1-7-L1-04
+  - VANHA: Laatta on kolme neljäsosaa kuutiometristä, joten sen massa on noin $1{,}8\,\text{t}$: yli tonnin, kuten betonilaatta.
+  - UUSI: Laatta on kolme neljäsosaa kuutiometristä, joten sen massa on noin $1{,}8\,\text{t}$, mikä on suurelle betonilaatalle uskottavaa.
+- **fy1-7/37** solutions.md, ## fy1-7-L2-03
+  - VANHA: kuva mittalasista ennen ja jälkeen kappaleen upottamisen
+  - UUSI: kuva mittalasista ennen kappaleen upottamista ja sen jälkeen
+- **fy1-7/38** solutions.md, ## fy1-7-L3-02
+  - VANHA: Tiheyksiä ei lasketa yhteen eikä keskiarvoisteta suoraan.
+  - UUSI: Tiheyksiä ei lasketa yhteen eikä niistä lasketa suoraan keskiarvoa.
+- **fy1-7/39** solutions.md, ## fy1-7-L3-02
+  - VANHA: Keskiarvo kohtelee kumpaakin ainetta yhtä painavasti, mutta alumiinia on kaksinkertainen tilavuus.
+  - UUSI: Tavallisessa keskiarvossa kumpikin aine vaikuttaa yhtä paljon, mutta alumiinin tilavuus on kaksinkertainen raudan tilavuuteen verrattuna.
+- **fy1-7/40** solutions.md, ## fy1-7-L3-02
+  - VANHA: Tulos on alumiinin ja raudan tiheyksien välissä, ja lähempänä alumiinia, koska alumiinia on kaksi kertaa niin paljon tilavuutena.
+  - UUSI: Tulos on alumiinin ja raudan tiheyksien välissä, ja lähempänä alumiinia, koska alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan.
+- **fy1-7/41** solutions.md, ## fy1-7-L3-02
+  - VANHA: perustelen, että alumiinia on kaksi kertaa niin paljon tilavuutena, joten keskitiheyden täytyy olla lähempänä alumiinin kuin raudan tiheyttä
+  - UUSI: perustelen, että alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan, joten keskitiheyden täytyy olla lähempänä alumiinin tiheyttä kuin raudan tiheyttä
+- **fy1-7/42** solutions.md, ## fy1-7-L3-03
+  - VANHA: Ohueksi, tuhannesosametrin paksuiseksi langaksi vedettynä se riittää kymmenien metrien pituudelle, joten $71\,\text{m}$ on uskottava.
+  - UUSI: Millimetrin paksuiseksi langaksi vedettynä se riittää kymmeniksi metreiksi, joten $71\,\text{m}$ on uskottava.
+- **fy1-7/43** solutions.md, ## fy1-7-L1-07
+  - VANHA: mitä tapahtuu, kun ruokaöljyä kaadetaan veteen, kun öljyn tiheys on $920\,\text{kg/m}^3$ ja veden $1000\,\text{kg/m}^3$.
+  - UUSI: mitä tapahtuu, kun ruokaöljyä kaadetaan veteen; öljyn tiheys on $920\,\text{kg/m}^3$ ja veden $1000\,\text{kg/m}^3$.
+- **fy1-7/44** solutions.md, ## fy1-7-L1-07
+  - VANHA: Pienemmän tiheyden neste on samassa tilavuudessa kevyempää, ja se asettuu tiheämmän nesteen päälle.
+  - UUSI: Kahdesta samantilavuisesta nestemäärästä kevyempi on se, jonka tiheys on pienempi, ja se asettuu tiheämmän nesteen päälle.
+- **fy1-7/45** solutions.md, ## fy1-7-L2-05
+  - VANHA: Suora pakotettiin origon kautta, joten tarkistetaan sen sijaan, että pisteet ovat suoran molemmin puolin.
+  - UUSI: Suora piirrettiin tarkoituksella origon kautta, joten origo ei kelpaa tarkistukseksi. Tarkistetaan sen sijaan, että pisteet ovat suoran molemmin puolin.
+- **fy1-7/46** solutions.md, ## fy1-7-L2-06
+  - VANHA: nesteen tiheys $\rho$ yksikössä $\text{kg/m}^3$, tyhjän mittalasin massa $m_0$ ja syy sille, miksi suora ei kulje origon kautta
+  - UUSI: nesteen tiheys $\rho$ yksikössä $\text{kg/m}^3$, tyhjän mittalasin massa $m_0$ ja syy siihen, miksi suora ei kulje origon kautta
+- **fy1-7/47** solutions.md, ## fy1-7-L2-07
+  - VANHA: Vedensiirtomenetelmässä kappaleen tilavuus on mittalasin lukemien erotus.
+  - UUSI: Vedensiirtymällä mitattu kappaleen tilavuus on mittalasin lukemien erotus.
+- **fy1-7/48** solutions.md, ## fy1-7-L2-07
+  - VANHA: Oppilas jakoi massan upotuksen jälkeisellä lukemalla $72\,\text{ml}$, eikä lukemien erotuksella, joten tilavuus oli kuusinkertainen ja tiheys liian pieni.
+  - UUSI: Opiskelija jakoi massan upotuksen jälkeisellä lukemalla $72\,\text{ml}$ eikä lukemien erotuksella, joten tilavuus oli kuusinkertainen ja tiheys liian pieni.
+- **fy1-7/49** solutions.md, ## fy1-7-L2-07
+  - VANHA: Tulos $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$ on yli kahdeksankertainen veteen verrattuna, mikä sopii metallille.
+  - UUSI: Tulos $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$ on yli kahdeksan kertaa veden tiheys, mikä on metallille tavallista.
+- **fy1-7/50** solutions.md, ## fy1-7-L3-04
+  - VANHA: Vedensiirtomenetelmässä tilavuus on lukemien erotus $V_2 - V_1$.
+  - UUSI: Vedensiirtymällä mitattu tilavuus on lukemien erotus $V_2 - V_1$.
+- **fy1-7/51** solutions.md, ## fy1-7-L3-04
+  - VANHA: Todellinen tiheys vastaa lyijyä ($11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$), mutta virheellinen tulos on lähempänä kuparia ($8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$), joten kupla voi johtaa väärään metalliin.
+  - UUSI: Todellinen tiheys vastaa lyijyä ($11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$), mutta virheellinen tulos on lähempänä kuparia ($8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$), joten kuplan takia metalli voidaan tunnistaa väärin.
+- **fy1-7/52** solutions.md, ## fy1-7-L2-08
+  - VANHA: Tiheys on massa tilavuutta kohti, $\rho = \dfrac{m}{V}$, joten kappaleita voi verrata vain, kun kaikilla on sama yksikkö.
+  - UUSI: Tiheys on massa tilavuutta kohti, $\rho = \dfrac{m}{V}$, joten kappaleiden tiheyksiä voi verrata suoraan vain, kun ne on ilmoitettu samassa yksikössä.
+- **fy1-7/53** solutions.md, ## fy1-7-L1-09
+  - VANHA: Kupari on noin $9$ kertaa vettä tiheämpää, ja $50\,\text{cm}^3$:n veden massa on $50\,\text{g}$.
+  - UUSI: Kupari on noin $9$ kertaa niin tiheää kuin vesi, ja $50\,\text{cm}^3$:n veden massa on $50\,\text{g}$.
+- **fy1-7/54** solutions.md, ## fy1-7-L2-09
+  - VANHA: Neljä suurinta planeettaa ovat aineiston harvimmat, ja suurin planeetta Jupiter on noin neljä kertaa harvempi kuin Maa.
+  - UUSI: Neljän suurimman planeetan tiheydet ovat aineiston pienimmät, ja suurimman planeetan Jupiterin tiheys on vain noin neljäsosa Maan tiheydestä.
+- **fy1-7/55** solutions.md, ## fy1-7-L2-09
+  - VANHA: Väite ei päde ryhmien sisälläkään: Saturnus on Neptunusta suurempi mutta Saturnuksen tiheys on alle puolet Neptunuksen tiheydestä, ja pieni Merkurius on tiheämpi kuin suurempi Mars.
+  - UUSI: Väite ei päde ryhmien sisälläkään: Saturnus on Neptunusta suurempi, mutta Saturnuksen tiheys on alle puolet Neptunuksen tiheydestä, ja pieni Merkurius on tiheämpi kuin suurempi Mars.
+- **fy1-7/56** solutions.md, ## fy1-7-L2-09
+  - VANHA: kumosin väitteen taulukon vastaesimerkeillä, esimerkiksi suurella mutta harvalla Jupiterilla ja pienellä mutta tiheällä Merkuriuksella
+  - UUSI: kumosin väitteen taulukon vastaesimerkeillä, esimerkiksi Jupiterilla, joka on suuri mutta tiheydeltään pieni, ja Merkuriuksella, joka on pieni mutta tiheä
+- **fy1-7/57** solutions.md, ## fy1-7-L2-10
+  - VANHA: Alumiini on noin $2{,}7$ kertaa vettä tiheämpää, ja alumiinikappale uppoaa simulaation altaassa.
+  - UUSI: Alumiini on noin $2{,}7$ kertaa niin tiheää kuin vesi, ja alumiinikappale uppoaa simulaation altaassa.
+- **fy1-7/58** solutions.md, ## fy1-7-L1-10
+  - VANHA: Suuruusluokan arvioimiseen ei tarvita tarkkoja mittoja: riittää, että tilavuus ja tiheys ovat oikeaa kymmenpotenssia.
+  - UUSI: Suuruusluokan arvioimiseen ei tarvita tarkkoja mittoja: riittää, että tilavuuden ja tiheyden suuruusluokat ovat oikein.
+- **fy1-7/59** solutions.md, ## fy1-7-L1-10
+  - VANHA: Luku on järkevä: $232\,\text{kg}$ on noin neljännes pienen auton massasta ($10^{3}\,\text{kg}$), ja se sopii: ilma on tuhat kertaa vettä ohuempaa, mutta huone on iso.
+  - UUSI: Luku on järkevä: $232\,\text{kg}$ on noin neljännes pienen auton massasta ($10^{3}\,\text{kg}$), mikä on uskottavaa: ilman tiheys on vain noin tuhannesosa veden tiheydestä, mutta huone on iso.
+- **fy1-7/60** kalvot.json, otsikko notes
+  - VANHA: Jos saatavilla, anna oppilaiden punnita käsissään kaksi samankokoista kappaletta eri aineista.
+  - UUSI: Jos mahdollista, anna opiskelijoiden punnita käsissään kahta samankokoista kappaletta, jotka ovat eri ainetta.
+- **fy1-7/61** kalvot.json, verrannollisuus left[0].p
+  - VANHA: Saman aineen paloissa **kaksinkertainen tilavuus** antaa **kaksinkertaisen massan**.
+  - UUSI: Kun saman aineen **tilavuus kaksinkertaistuu**, myös **massa kaksinkertaistuu**.
+- **fy1-7/62** kalvot.json, yksikot left[3].p
+  - VANHA: Muuten tulos voi olla tuhat kertaa väärin.
+  - UUSI: Muuten tuloksen lukuarvo voi olla tuhatkertainen tai vain tuhannesosa oikeasta arvosta.
+- **fy1-7/63** kalvot.json, ratk1 notes
+  - VANHA: Järkevyys: 1,92 dm³ vettä painaisi noin 1,9 kg, ja rauta on noin 7,9 kertaa tiheämpää: noin 15 kg.
+  - UUSI: Järkevyys: 1,92 dm³ vettä painaisi noin 1,9 kg, ja rauta on noin 7,9 kertaa niin tiheää kuin vesi: noin 15 kg.
+- **fy1-7/64** figures.py, vaihtoteksti
+  - VANHA: Kuva mittalasista ennen ja jälkeen metallikappaleen upottamisen.
+  - UUSI: Kuva mittalasista ennen metallikappaleen upottamista ja sen jälkeen.
+
+## fy1-8 (60)
+
+- **fy1-8/1** exit-ticket.json, [0].q
+  - VANHA: Kuinka pitkä aika pitää vähintään mitata, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
+- **fy1-8/2** exit-ticket.json, [1].q
+  - VANHA: miksi epätavalliselta näyttävää mittausta ei poisteta hiljaa?
+  - UUSI: miksi epätavalliselta näyttävää mittausta ei saa poistaa kertomatta siitä?
+- **fy1-8/3** inquiry.json, hook text
+  - VANHA: Matkalla $2{,}00\,\text{m}$ keskiaika on $4{,}73\,\text{s}$, ja ryhmä B laskee nopeudeksi $0{,}42\,\text{m/s}$.
+  - UUSI: Matkalla $2{,}00\,\text{m}$ aikojen keskiarvo on $4{,}73\,\text{s}$, ja ryhmä B laskee nopeudeksi $0{,}42\,\text{m/s}$.
+- **fy1-8/4** inquiry.json, kertaus choices[3].feedback
+  - VANHA: Tämä on vaihteluväli, suurin ja pienin lukema erotettuna: $2{,}2\,\text{s} - 1{,}8\,\text{s} = 0{,}4\,\text{s}$.
+  - UUSI: Tämä on vaihteluväli eli suurimman ja pienimmän lukeman erotus: $2{,}2\,\text{s} - 1{,}8\,\text{s} = 0{,}4\,\text{s}$.
+- **fy1-8/5** inquiry.json, ennuste-1 choices[3].feedback
+  - VANHA: Se arvioidaan epävarmuudella ja sitä pienennetään toistoilla ja pidemmällä mittausajalla.
+  - UUSI: Vaihtelun suuruutta kuvataan epävarmuudella, ja sen vaikutusta pienennetään toistoilla ja pidemmällä mittausajalla.
+- **fy1-8/6** inquiry.json, poytakirja-kysymys question.choices[0].feedback
+  - VANHA: Kolmella pisimmällä matkalla nopeus ei kasva lainkaan, joten ero ei näytä muutokselta vaan mittauksen heitolta.
+  - UUSI: Kolmella pisimmällä matkalla nopeus ei kasva lainkaan, joten ero ei näytä muutokselta vaan mittaustulosten satunnaiselta vaihtelulta.
+- **fy1-8/7** inquiry.json, poytakirja-kysymys question.choices[2].feedback
+  - VANHA: Puolet vaihteluvälistä $\Delta t$ kertoo, kuinka paljon tulos voi heittää, ja sen perusteella voi arvioida, mitkä erot ovat todellisia.
+  - UUSI: Puolet vaihteluvälistä $\Delta t$ kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta, ja sen perusteella voi arvioida, mitkä erot ovat todellisia.
+- **fy1-8/8** inquiry.json, graafi text
+  - VANHA: Kuvaajassa ovat ryhmän B keskiajat ja matkat.
+  - UUSI: Kuvaajassa ovat ryhmän B mittaamien aikojen keskiarvot ja matkat.
+- **fy1-8/9** inquiry.json, graafi text
+  - VANHA: Matka on pystyakselilla, vaikka sitä muutettiin: kulmakerroin $(s_2 - s_1) : (t_2 - t_1)$ vaatii, että aika on vaaka-akselilla.
+  - UUSI: Matka on pystyakselilla, vaikka sitä muutettiin, koska suoran kulmakerroin $(s_2 - s_1) : (t_2 - t_1)$ on nopeus vain, kun aika on vaaka-akselilla.
+- **fy1-8/10** inquiry.json, graafi-kysymys question.solution
+  - VANHA: $0{,}42\,\text{m/s}$, kaksi merkitsevää numeroa, koska kuvaajalta luettu matka $2{,}1\,\text{m}$ on luettavissa kahden numeron tarkkuudella.
+  - UUSI: $0{,}42\,\text{m/s}$, kaksi merkitsevää numeroa, koska kuvaajasta luettu matka $2{,}1\,\text{m}$ tunnetaan kahden numeron tarkkuudella.
+- **fy1-8/11** inquiry.json, reilu-koe choices[1].feedback
+  - VANHA: Paristojen määrän tutkija valitsee itse, koska se on se asia, jonka vaikutusta tutkitaan.
+  - UUSI: Paristojen määrän tutkija valitsee itse, koska juuri sen vaikutusta tutkitaan.
+- **fy1-8/13** inquiry.json, siirto hints[0]
+  - VANHA: Mikä ajan pituus tekee suhteellisesta epävarmuudesta $3{,}0\,\%$, kun epävarmuus on $0{,}3\,\text{s}$?
+  - UUSI: Kuinka pitkän ajan suhteellinen epävarmuus on $3{,}0\,\%$, kun epävarmuus on $0{,}3\,\text{s}$?
+- **fy1-8/14** inquiry.json, suunnittele model
+  - VANHA: Pallo päästetään aina samasta kohdasta lyhyen lähtörampin yli, ja aika alkaa, kun pallo ohittaa lattialle merkityn alkuviivan, jolloin vauhti on jo tasaantunut.
+  - UUSI: Pallo päästetään aina samasta kohdasta vierimään alas lyhyttä lähtöramppia, ja ajanotto alkaa, kun pallo ohittaa lattialle merkityn alkuviivan, jolloin vauhti on jo tasaantunut.
+- **fy1-8/15** inquiry.json, suunnittele model
+  - VANHA: Muutettava muuttuja on matka alkuviivasta (esimerkiksi $1{,}6$–$3{,}2\,\text{m}$ viidellä tasavälisellä arvolla), mitattava on aika käsikellolla, ja vakioidaan pallo, rampin korkeus ja lähtökohta, alusta sekä lähtötapa (pallo päästetään irti ilman työntöä).
+  - UUSI: Muutettava muuttuja on matka alkuviivasta (esimerkiksi $1{,}6$–$3{,}2\,\text{m}$ viidellä tasavälisellä arvolla), mitattava muuttuja on käsikellolla mitattu aika, ja vakioitavia ovat pallo, rampin korkeus ja lähtökohta, alusta ja lähtötapa (pallo päästetään irti ilman työntöä).
+- **fy1-8/16** inquiry.json, suunnittele model
+  - VANHA: Oikea pallo hidastuu vierimisen aikana hieman vierimisvastuksen takia, joten koe testaa myös sen, onko nopeus riittävän vakio.
+  - UUSI: Oikea pallo hidastuu vierimisen aikana hieman vierimisvastuksen takia, joten koe testaa myös sen, pysyykö nopeus riittävän tarkasti vakiona.
+- **fy1-8/17** inquiry.json, suunnittele model
+  - VANHA: Matka $1{,}6\,\text{m}$ antaa ajan $4\,\text{s}$.
+  - UUSI: Matkaan $1{,}6\,\text{m}$ kuluu aikaa $4\,\text{s}$.
+- **fy1-8/18** inquiry.json, suunnittele criteria[0]
+  - VANHA: Kysymys on mitattavissa, ja hypoteesista seuraa ennuste, joka voi osoittautua vääräksi.
+  - UUSI: Muotoilin kysymyksen niin, että siihen voi vastata mittaamalla, ja hypoteesistani seuraa ennuste, joka voi osoittautua vääräksi.
+- **fy1-8/19** inquiry.json, harjoitukset text
+  - VANHA: Tason 1 tehtävät käyttävät yhtä kaavaa tai taulukon lukemista, tason 2 tehtävissä on kaksi vaihetta tai muunnos, ja taso 3 vaatii päättelyä.
+  - UUSI: Tason 1 tehtävissä käytetään yhtä kaavaa tai luetaan taulukkoa, tason 2 tehtävissä on kaksi vaihetta tai muunnos, ja taso 3 vaatii päättelyä.
+- **fy1-8/20** inquiry.json, check-c2 choices[3].text
+  - VANHA: Vakioiden pitämistä ei tarvita, jos jokainen mittaus toistetaan useita kertoja.
+  - UUSI: Muuttujia ei tarvitse vakioida, jos jokainen mittaus toistetaan useita kertoja.
+- **fy1-8/21** lesson.md, ## Ydinajatus
+  - VANHA: Hyvä tutkimus ei ole sellainen, jossa oletus osoittautuu oikeaksi, vaan sellainen, jossa mittaus voisi näyttää oletuksen vääräksi.
+  - UUSI: Hyvä tutkimus ei ole sellainen, jossa oletus osoittautuu oikeaksi, vaan sellainen, jossa mittaus voisi osoittaa oletuksen vääräksi.
+- **fy1-8/22** lesson.md, ### Tutkimuskysymys ja hypoteesi
+  - VANHA: Kysymys ”Mikä auto on paras?” ei kelpaa, koska sitä ei voi mitata.
+  - UUSI: Kysymys ”Mikä auto on paras?” ei kelpaa, koska siihen ei voi vastata mittaamalla.
+- **fy1-8/23** lesson.md, ### Tutkimuskysymys ja hypoteesi
+  - VANHA: Siitä seuraa mitattava asia, ja mittaus voi näyttää sen vääräksi, jos aika ei kaksinkertaistu.
+  - UUSI: Siitä seuraa mitattava asia, ja mittaus voi osoittaa sen vääräksi, jos aika ei kaksinkertaistu.
+- **fy1-8/24** lesson.md, ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
+  - VANHA: Epävarmuuden $\Delta t = 0{,}2\,\text{s}$ ja rajan $5\,\%$ yhdistelmällä aikaa pitää olla vähintään $4\,\text{s}$.
+  - UUSI: Kun epävarmuus on $\Delta t = 0{,}2\,\text{s}$ ja raja $5\,\%$, mitattavan ajan pitää olla vähintään $4\,\text{s}$.
+- **fy1-8/25** lesson.md, ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
+  - VANHA: Kuinka pitkä aika vähintään pitää mitata?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla?
+- **fy1-8/26** lesson.md, ## Esimerkki
+  - VANHA: Ajanmittauksen suhteellinen epävarmuus halutaan enintään $5{,}0\,\%$.
+  - UUSI: Ajanmittauksen suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\,\%$.
+- **fy1-8/27** lesson.md, ## Tiivistelmä
+  - VANHA: Tutkimus alkaa mitattavissa olevasta kysymyksestä ja testattavasta hypoteesista, joka voi osoittautua vääräksi.
+  - UUSI: Tutkimus alkaa kysymyksestä, johon voi vastata mittaamalla, ja testattavasta hypoteesista, joka voi osoittautua vääräksi.
+- **fy1-8/28** lesson.md, ## Tiivistelmä
+  - VANHA: Esikoe tarkistaa suunnitelman.
+  - UUSI: Suunnitelma tarkistetaan esikokeella.
+- **fy1-8/29** lesson.md, ## Tiivistelmä
+  - VANHA: Mitään mittausta ei poisteta hiljaa.
+  - UUSI: Mitään mittausta ei poisteta kertomatta siitä.
+- **fy1-8/30** exercises.json, fy1-8-L1-03 text
+  - VANHA: Leluauton merkitty ajomatka on $1{,}50\,\text{m}$, ja auto kulkee sen ajassa $3{,}6\,\text{s}$.
+  - UUSI: Leluautolle on merkitty $1{,}50\,\text{m}$:n pituinen ajomatka, ja auto kulkee sen ajassa $3{,}6\,\text{s}$.
+- **fy1-8/32** exercises.json, fy1-8-L1-06 text
+  - VANHA: Hän liuottaa saman kokoisia sokeripaloja samaan vesimäärään eri lämpötiloissa ja mittaa liukenemisajan.
+  - UUSI: Hän liuottaa samankokoisia sokeripaloja samaan vesimäärään eri lämpötiloissa ja mittaa liukenemisajan.
+- **fy1-8/33** exercises.json, fy1-8-L1-07 choices[1].feedback
+  - VANHA: Kysymys on liian väljä: siinä ei mainita mitattavia suureita, eikä siihen voi vastata mittaamalla yhtä muuttujaa muuttaen.
+  - UUSI: Kysymys on liian väljä: siinä ei mainita mitattavia suureita, eikä siihen voi vastata kokeella, jossa muutetaan yhtä muuttujaa.
+- **fy1-8/34** exercises.json, fy1-8-L1-09 statements[0].feedback
+  - VANHA: Oikein: massaa muutetaan tarkoituksella ja sen vaikutusta mitataan ajasta.
+  - UUSI: Oikein: massaa muutetaan tarkoituksella ja mitataan, miten se vaikuttaa aikaan.
+- **fy1-8/35** exercises.json, fy1-8-L1-10 text
+  - VANHA: Äänen nopeutta ilmassa ($20\,{}^\circ\text{C}$) mitataan käsin ajanotolla, jonka epävarmuus on $0{,}2\,\text{s}$.
+  - UUSI: Äänen nopeutta ilmassa ($20\,{}^\circ\text{C}$) mitataan käsiajanotolla, jonka epävarmuus on $0{,}2\,\text{s}$.
+- **fy1-8/36** exercises.json, fy1-8-L2-04 mistakes[0].feedback
+  - VANHA: Tehtävä kysyy poikkeamaa hypoteesin arvosta.
+  - UUSI: Tehtävässä kysytään poikkeamaa hypoteesin ennustamasta arvosta.
+- **fy1-8/37** exercises.json, fy1-8-L3-03 text
+  - VANHA: Jokainen mittauskerta kuluttaa $2{,}0\,\text{min}$, kun palautus alkuun ja kirjaaminen lasketaan mukaan.
+  - UUSI: Yhteen mittauskertaan kuluu $2{,}0\,\text{min}$, kun mukaan lasketaan myös palautus alkuun ja tuloksen kirjaaminen.
+- **fy1-8/38** exercises.json, fy1-8-L3-03 text
+  - VANHA: Kuinka monta toistoa jokaiselle matkalle ehtii, kun toistoja on yhtä monta joka matkalla?
+  - UUSI: Kuinka monta toistoa kullakin matkalla ehditään tehdä, kun toistoja tehdään joka matkalla yhtä monta?
+- **fy1-8/39** exercises.json, fy1-8-L3-04 text
+  - VANHA: Perustele sen avulla ja tulosten väleillä, mitä pohdinnan väitteitä aineisto tukee ja mitä ei, ja kirjoita pohdintaan kaksi parempaa lausetta.
+  - UUSI: Perustele tämän suhteen ja tulosten epävarmuusvälien avulla, mitä pohdinnan väitteitä aineisto tukee ja mitä ei, ja kirjoita pohdintaan kaksi parempaa lausetta.
+- **fy1-8/40** exercises.json, fy1-8-L3-05 text
+  - VANHA: Hän kaataa yhtä monta desilitraa $80\,{}^\circ\text{C}$ vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi) ja lukee lämpötilan joka minuutti.
+  - UUSI: Hän kaataa yhtä monta desilitraa $80\,{}^\circ\text{C}$:n lämpöistä vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi) ja lukee lämpötilan joka minuutti.
+- **fy1-8/41** solutions.md, ## fy1-8-L1-02
+  - VANHA: Sattumanvaraiset ajanoton virheet menevät välillä yli ja välillä ali.
+  - UUSI: Satunnaisten ajanottovirheiden takia mitattu aika on välillä liian pitkä ja välillä liian lyhyt.
+- **fy1-8/42** solutions.md, ## fy1-8-L1-05
+  - VANHA: Se saadaan jakamalla pöytäkirjaan kirjattu epävarmuus keskiajalla; matkaa ei tarvita.
+  - UUSI: Se saadaan jakamalla pöytäkirjaan kirjattu epävarmuus aikojen keskiarvolla; matkaa ei tarvita.
+- **fy1-8/43** solutions.md, ## fy1-8-L2-01
+  - VANHA: Epävarmuus $0{,}2\,\text{s}$ on yhden numeron karkea arvio, joten raportissa suhteellinen epävarmuus riittää pyöristää yhteen merkitsevään numeroon, noin $3\,\%$.
+  - UUSI: Epävarmuus $0{,}2\,\text{s}$ on yhden numeron karkea arvio, joten raportissa suhteellinen epävarmuus voidaan pyöristää yhteen merkitsevään numeroon, noin $3\,\%$.
+- **fy1-8/44** solutions.md, ## fy1-8-L2-04
+  - VANHA: Poikkeama suhteutetaan ennusteeseen, jotta ero voidaan verrata mittauksen epävarmuuteen riippumatta yksiköstä.
+  - UUSI: Poikkeama suhteutetaan ennusteeseen, jotta eroa voidaan verrata mittauksen epävarmuuteen riippumatta yksiköstä.
+- **fy1-8/45** solutions.md, ## fy1-8-L2-04
+  - VANHA: Kummatkin nopeudet ovat yksikössä $\text{m/s}$, joten yksiköt supistuvat.
+  - UUSI: Molemmat nopeudet ovat yksikössä $\text{m/s}$, joten yksiköt supistuvat.
+- **fy1-8/46** solutions.md, ## fy1-8-L2-04
+  - VANHA: Jos nopeuden epävarmuus olisi vain muutaman prosentin, ero olisi liian suuri sattumalle, ja hypoteesi olisi syytä hylätä tai tarkistaa.
+  - UUSI: Jos nopeuden epävarmuus olisi vain muutaman prosentin, ero olisi liian suuri selittyäkseen sattumalla, ja hypoteesi olisi syytä hylätä tai tarkistaa.
+- **fy1-8/47** solutions.md, ## fy1-8-L3-01
+  - VANHA: Jos hypoteesi ennustaisi $0{,}50\,\text{m/s}$, se olisi yli kaksi epävarmuutta mitattua arvoa suurempi: väli on $0{,}397$–$0{,}463\,\text{m/s}$, eikä ennuste mahdu siihen.
+  - UUSI: Jos hypoteesi ennustaisi $0{,}50\,\text{m/s}$, ennusteen ja mitatun arvon ero olisi yli kaksi kertaa epävarmuuden suuruinen: väli on $0{,}397$–$0{,}463\,\text{m/s}$, eikä ennuste mahdu siihen.
+- **fy1-8/48** solutions.md, ## fy1-8-L3-03
+  - VANHA: Neljä toistoa kuudella matkalla on 24 mittausta, ja $24 \cdot 2{,}0\,\text{min} = 48\,\text{min}$ sekä valmistelun $12\,\text{min}$ summa on $60\,\text{min}$.
+  - UUSI: Neljä toistoa kuudella matkalla on 24 mittausta, ja $24 \cdot 2{,}0\,\text{min} = 48\,\text{min}$. Kun tähän lisätään valmistelun $12\,\text{min}$, saadaan $60\,\text{min}$.
+- **fy1-8/49** solutions.md, ## fy1-8-L2-07
+  - VANHA: Lisäksi akselilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
+  - UUSI: Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
+- **fy1-8/50** solutions.md, ## fy1-8-L2-07
+  - VANHA: Mittauspisteet kasvavat noin $0{,}6\,\text{m}$ joka kahden sekunnin välein, eli noin $0{,}3\,\text{m/s}$.
+  - UUSI: Matka kasvaa mittauspisteissä noin $0{,}6\,\text{m}$ joka kahden sekunnin aikana, joten nopeus on noin $0{,}3\,\text{m/s}$.
+- **fy1-8/51** solutions.md, ## fy1-8-L3-04
+  - VANHA: Kokeen ei sanota todistavan hypoteesia varmaksi, eikä lauseen ”virheitä oli vähän” pidä jäädä ilman lukuja.
+  - UUSI: Pohdinnassa ei pidä väittää, että koe todistaa hypoteesin, ja väite ”virheitä oli vähän” pitää perustella luvuilla.
+- **fy1-8/52** solutions.md, ## fy1-8-L3-04
+  - VANHA: noin $3{,}8$ kertaa.
+  - UUSI: noin $3{,}8$-kertainen.
+- **fy1-8/53** solutions.md, ## fy1-8-L3-04
+  - VANHA: Väite ”virheitä oli vähän” ei myöskään pidä: käsiajanoton epävarmuus on moninkertainen eroon nähden.
+  - UUSI: Väite ”virheitä oli vähän” ei myöskään pidä paikkaansa: käsiajanoton epävarmuus on moninkertainen eroon nähden.
+- **fy1-8/54** solutions.md, ## fy1-8-L3-05
+  - VANHA: Vakioitavia suureita: vesimäärä (muuten lämpökapasiteetti ja pinta-ala muuttuvat), veden alkulämpötila (jäähtymisnopeus riippuu lämpötilaerosta huoneeseen) ja ympäristö eli huoneen lämpötila ja ilmavirta sekä kansi tai ei kantta.
+  - UUSI: Vakioitavia suureita: vesimäärä (muuten lämpökapasiteetti ja pinta-ala muuttuvat), veden alkulämpötila (jäähtymisnopeus riippuu lämpötilaerosta huoneeseen) ja ympäristö eli huoneen lämpötila ja ilmavirta. Lisäksi kansi on joko kaikissa astioissa tai ei missään niistä.
+- **fy1-8/55** solutions.md, ## fy1-8-L3-05
+  - VANHA: Käyrät piirretään samaan kuvaajaan, ja niitä verrataan alun kulmakertoimilla (laskunopeus samalla lämpötilan laskulla $T_\text{lasku}$, esimerkiksi ensimmäisen $20\,\text{K}$ laskun aikana) epävarmuus huomioiden.
+  - UUSI: Käyrät piirretään samaan kuvaajaan, ja niiden alun kulmakertoimia eli laskunopeuksia verrataan yhtä suuren lämpötilan laskun $T_\text{lasku}$ ajalta, esimerkiksi ajalta, jona lämpötila laskee ensimmäiset $20\,\text{K}$. Epävarmuus otetaan vertailussa huomioon.
+- **fy1-8/56** solutions.md, ## fy1-8-L1-10
+  - VANHA: Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsin ajanotolla matkan täytyy olla pitkä.
+  - UUSI: Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsiajanotolla mitattaessa matkan täytyy olla pitkä.
+- **fy1-8/57** kalvot.json, tutkimus left[3].p
+  - VANHA: Hyvässä tutkimuksessa mittaus **voisi näyttää oletuksen vääräksi**.
+  - UUSI: Hyvässä tutkimuksessa mittaus **voisi osoittaa oletuksen vääräksi**.
+- **fy1-8/58** kalvot.json, hypoteesi left[1].p
+  - VANHA: ”Mikä auto on paras?” ei kelpaa: sitä ei voi mitata.
+  - UUSI: ”Mikä auto on paras?” ei kelpaa: siihen ei voi vastata mittaamalla.
+- **fy1-8/59** kalvot.json, pysahdy-hyp left[1].p
+  - VANHA: Siitä seuraa mitattava asia, ja mittaus voi näyttää sen vääräksi.
+  - UUSI: Siitä seuraa mitattava asia, ja mittaus voi osoittaa sen vääräksi.
+- **fy1-8/60** kalvot.json, poytakirja left[2].p
+  - VANHA: Älä poista outoa mittausta **hiljaa**: merkitse se ja kirjaa, mitä tapahtui.
+  - UUSI: Älä poista outoa mittausta **kertomatta siitä**: merkitse se ja kirjaa, mitä tapahtui.
+- **fy1-8/61** kalvot.json, pysahdy-eps left[0].p
+  - VANHA: Kuinka pitkä aika vähintään pitää mitata?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla?
+- **fy1-8/62** kalvot.json, esim1 left[1].p
+  - VANHA: Ajanmittauksen suhteellinen epävarmuus halutaan enintään $5{,}0\,\%$.
+  - UUSI: Ajanmittauksen suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\,\%$.
+
+## Esimerkkikoe (21)
+
+- **koe/1** solutions.md, ## fy1-k1 ### e)
+  - VANHA: $10^{3}$ ja $10^{9}$ eivät vastaa suhdetta: tähtien väliset etäisyydet ovat satojatuhansia kertoja Maan ja Auringon etäisyyttä suurempia.
+  - UUSI: $10^{3}$ ja $10^{9}$ eivät vastaa suhdetta: tähtien väliset etäisyydet ovat satojatuhansia kertoja niin suuria kuin Maan ja Auringon välinen etäisyys.
+- **koe/2** solutions.md, ## fy1-k1 ### f)
+  - VANHA: Vastaus $16{,}80\,\text{km/h}$ väittää tuloksen tunnetuksi paljon tarkemmin kuin lähtötiedot sallivat, ja $20\,\text{km/h}$ on pyöristetty liikaa.
+  - UUSI: Vastauksen $16{,}80\,\text{km/h}$ mukaan tulos tunnettaisiin paljon tarkemmin kuin lähtötiedot sallivat, ja $20\,\text{km/h}$ on pyöristetty liikaa.
+- **koe/3** solutions.md, ## fy1-k2 ### c)
+  - VANHA: Mallin mukaan kynttilä on $2{,}0\,\text{cm}$ pitkä noin $110\,\text{min}$ eli vajaan kahden tunnin kuluttua sytyttämisestä.
+  - UUSI: Mallin mukaan kynttilä on $2{,}0\,\text{cm}$ pitkä noin $110\,\text{min}$:n eli vajaan kahden tunnin kuluttua sytyttämisestä.
+- **koe/4** solutions.md, ## fy1-k2 ### d)
+  - VANHA: Ennuste ulottuu yli kaksi kertaa mittausaikaa pidemmälle, joten mittaukset eivät osoita mallin pätevän siellä.
+  - UUSI: Ennustettu aika on yli kaksinkertainen mittausaikaan verrattuna, joten mittaukset eivät osoita mallin pätevän niin pitkälle.
+- **koe/5** solutions.md, ## fy1-k3 ### Yleisiä virheitä
+  - VANHA: Aaron paikaksi kirjoitetaan $s_\text{A} = v_\text{A}t$, jolloin Aaro lähtisi samaan aikaan.
+  - UUSI: Aaron paikaksi kirjoitetaan $s_\text{A} = v_\text{A}t$, jolloin Aaro lähtisi samaan aikaan kuin Elina.
+- **koe/6** solutions.md, ## fy1-k4 ### b)
+  - VANHA: Tässä kurssissa tulosten hajontaa arvioidaan vaihteluvälin puolikkaalla, ja sitä käytetään varovaisena epävarmuusarviona.
+  - UUSI: Tällä kurssilla tulosten hajontaa arvioidaan vaihteluvälin puolikkaalla, ja sitä käytetään varovaisena epävarmuusarviona.
+- **koe/7** solutions.md, ## fy1-k4 ### c)
+  - VANHA: Reaktioajan vaihtelu, noin $0{,}1$–$0{,}2\,\text{s}$, on suunnilleen yhtä suuri mitattiinpa yksi tai kymmenen heilahdusta.
+  - UUSI: Reaktioajan vaihtelu, noin $0{,}1$–$0{,}2\,\text{s}$, on suunnilleen yhtä suuri, mitattiinpa yksi tai kymmenen heilahdusta.
+- **koe/8** solutions.md, ## fy1-k4 ### d)
+  - VANHA: virheen laji ja paljastuuko se toistamalla
+  - UUSI: virheen laji ja se, paljastuuko virhe toistamalla
+- **koe/9** solutions.md, ## fy1-k4 ### d)
+  - VANHA: Virhe huomataan vertaamalla tulosta toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta tai valoportilla mitattuun aikaan, tai mittaamalla sama heiluri toisen opiskelijan kanssa.
+  - UUSI: Virhe huomataan vertaamalla tulosta toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta tai valoportilla mitattuun aikaan, tai siten, että myös toinen opiskelija mittaa saman heilurin ja tuloksia verrataan.
+- **koe/10** solutions.md, ## fy1-k5 ### b)
+  - VANHA: Alumiini on selvästi poissuljettu, sillä sen tiheys $2{,}70\,\text{g/cm}^3$ on vain noin kolmasosa mitatusta.
+  - UUSI: Alumiini voidaan sulkea pois varmasti, sillä sen tiheys $2{,}70\,\text{g/cm}^3$ on vain noin kolmasosa mitatusta.
+- **koe/11** solutions.md, ## fy1-k5 ### c)
+  - VANHA: lukemien epävarmuus $0{,}5\,\text{ml}$ kumpikin, $m = 96\,\text{g}$
+  - UUSI: kummankin lukeman epävarmuus $0{,}5\,\text{ml}$, $m = 96\,\text{g}$
+- **koe/12** solutions.md, ## fy1-k5 ### c)
+  - VANHA: Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella, joten messinki on epätodennäköinen, mutta vain niukasti.
+  - UUSI: Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella, joten messinki on epätodennäköinen, mutta ero välin ylärajaan on pieni.
+- **koe/13** solutions.md, ## fy1-k6 ### d)
+  - VANHA: Tunnissa $3600\,\text{s}$, joten $1\,\tfrac{\text{m}}{\text{s}} = \tfrac{3600\,\text{m}}{1\,\text{h}} = 3{,}6\,\tfrac{\text{km}}{\text{h}}$.
+  - UUSI: Tunnissa on $3600\,\text{s}$, joten $1\,\tfrac{\text{m}}{\text{s}} = \tfrac{3600\,\text{m}}{1\,\text{h}} = 3{,}6\,\tfrac{\text{km}}{\text{h}}$.
+- **koe/14** solutions.md, ## fy1-k6 ### d)
+  - VANHA: Ennuste on mittausalueen ulkopuolella: nopeus on noin kolminkertainen mitattuun suurimpaan verrattuna.
+  - UUSI: Ennuste on mittausalueen ulkopuolella: nopeus on noin kolminkertainen suurimpaan mitattuun nopeuteen verrattuna.
+- **koe/15** solutions.md, ## fy1-k7 ### d)
+  - VANHA: Pakkauksen neliömassa $80\,\text{g/m}^2$ oletetaan tarkaksi (valmistajan toleranssia ei huomioida), joten tarkkuutta rajoittaa arkin paksuus: sen noin $2\,\%$:n epävarmuus tekee tiheyteen noin $20\,\text{kg/m}^3$:n epävarmuuden, ja tulos pyöristetään kymmeniin.
+  - UUSI: Pakkauksen neliömassa $80\,\text{g/m}^2$ oletetaan tarkaksi (valmistajan toleranssia ei huomioida), joten tarkkuutta rajoittaa arkin paksuus: sen noin $2\,\%$:n epävarmuus aiheuttaa tiheyteen noin $20\,\text{kg/m}^3$:n epävarmuuden, ja tulos pyöristetään kymmeniin.
+- **koe/16** solutions.md, ## fy1-k7 ### Yleisiä virheitä
+  - VANHA: Mikrometrin ja millimetrin suhde muunnetaan väärin, esimerkiksi $0{,}102\,\text{mm} = 10{,}2\,\mu\text{m}$.
+  - UUSI: Millimetrit muunnetaan mikrometreiksi väärin, esimerkiksi $0{,}102\,\text{mm} = 10{,}2\,\mu\text{m}$.
+- **koe/17** tasks.json, i parts[8].text
+  - VANHA: Mikä pitää paikkansa $0{,}5\,\text{s}$ kuluttua?
+  - UUSI: Mikä pitää paikkansa $0{,}5\,\text{s}$:n kuluttua?
+- **koe/18** tasks.json, b parts[1].criteria[2].text
+  - VANHA: Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa.
+  - UUSI: Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa mitatusta tiheydestä.
+- **koe/19** tasks.json, c parts[2].criteria[3].detail
+  - VANHA: Messingin $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella: messinki on epätodennäköinen mutta niukasti, ja varma erottelu vaatisi tarkemman mittauksen.
+  - UUSI: Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella: messinki on epätodennäköinen, mutta ero välin ylärajaan on pieni, ja varma erottelu vaatisi tarkemman mittauksen.
+- **koe/20** tasks.json, a parts[0].text
+  - VANHA: Sovita kummankin pisteisiin niihin sopiva malli.
+  - UUSI: Sovita kummankin kappaleen pisteisiin sopiva malli.
+- **koe/21** tasks.json, d parts[3].text
+  - VANHA: Laske b-kohdan mallilla pallon nopeus $1{,}2\,\text{s}$ kuluttua kilometreinä tunnissa.
+  - UUSI: Laske b-kohdan mallilla pallon nopeus $1{,}2\,\text{s}$:n kuluttua kilometreinä tunnissa.
+
+## Sovella itsenäisesti (9)
+
+- **sovella/1** solutions.md, ## fy1-s1 ### c)
+  - VANHA: Videolla paikan epävarmuutta voi arvioida kuvapisteen koosta: pallon reunan paikka voi heittää kuvapisteen tai kaksi.
+  - UUSI: Videolla paikan epävarmuutta voi arvioida kuvapisteen koosta: pallon reunan paikka voi poiketa todellisesta kuvapisteen tai kaksi.
+- **sovella/2** solutions.md, ## fy1-s1 ### c)
+  - VANHA: Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä ja voi antaa paikan kuvapisteen osina, mutta reuna on liikkuvassa pallossa hieman sumea.
+  - UUSI: Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä ja voi antaa paikan kuvapistettä tarkemmin, mutta reuna on liikkuvassa pallossa hieman sumea.
+- **sovella/3** solutions.md, ## fy1-s1 ### c)
+  - VANHA: Sovelluksen näyttämä $0{,}1\,\text{mm}$:n numero syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eikä se kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.
+  - UUSI: Sovelluksen näyttämän luvun viimeinen desimaali (näytön askel $0{,}1\,\text{mm}$) syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eikä se kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.
+- **sovella/4** solutions.md, ## fy1-s1 ### d)
+  - VANHA: Suora on testattu vain välillä $0{,}4\text{–}2{,}0\,\text{s}$ eli $1{,}6\,\text{s}$:n ajalta, ja päätelmä jatkaa sitä $8\,\text{s}$ eli viisi kertaa mittausvälin pituuden verran sen ulkopuolelle.
+  - UUSI: Suora on testattu vain välillä $0{,}4\text{–}2{,}0\,\text{s}$ eli $1{,}6\,\text{s}$:n ajalta, mutta päätelmässä sitä jatketaan vielä $8\,\text{s}$ eli viisi kertaa mittausvälin pituuden verran.
+- **sovella/5** solutions.md, ## fy1-s2 ### c)
+  - VANHA: Ero $0{,}03\,\text{s}$ on pienempi kuin mittausten epävarmuus, joten hypoteesi raskaan kuulan nopeammasta vierimisestä ei saanut tukea.
+  - UUSI: Ero $0{,}03\,\text{s}$ on pienempi kuin mittausten epävarmuus, joten hypoteesi, jonka mukaan raskas kuula vierii nopeammin, ei saanut tukea.
+- **sovella/6** solutions.md, ## fy1-s2 ### Hyväksytään myös
+  - VANHA: Mikä tahansa muu aiheellinen puute perusteluineen ja korjauksineen kelpaa, vaikka se ei ole mallivastauksen luettelossa; neljä riittää.
+  - UUSI: Mikä tahansa muu merkittävä puute perusteluineen ja korjauksineen kelpaa, vaikka se ei ole mallivastauksen luettelossa; neljä riittää.
+- **sovella/7** tasks.json, intro
+  - VANHA: Kaksi tehtävää kokoaa moduulin mittaamisen, kuvaajien ja tutkimisen taidot.
+  - UUSI: Kahdessa ensimmäisessä tehtävässä käytät moduulin taitoja: mittaamista, kuvaajia ja tutkimista.
+- **sovella/8** tasks.json, intro
+  - VANHA: Kolmannella arvioit oman tutkimusraporttisi.
+  - UUSI: Kolmannessa arvioit oman tutkimusraporttisi.
+- **sovella/9** tasks.json, a parts[0].text
+  - VANHA: Nimeä neljä aiheellista puutetta ja kerro kunkin kohdalla, miksi se heikentää tutkimusta ja miten se korjataan.
+  - UUSI: Nimeä neljä merkittävää puutetta ja kerro kunkin kohdalla, miksi se heikentää tutkimusta ja miten se korjataan.
+
+## Rutiinitehtävät (8)
+
+- **rutiinit/1** fy1-r-ratkaise.json, variantit.tilavuus.ratkaisu[1]
+  - VANHA: Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.
+  - UUSI: Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.
+- **rutiinit/2** fy1-r-ratkaise.json, variantit.massa.ratkaisu[1]
+  - VANHA: Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.
+  - UUSI: Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.
+- **rutiinit/3** fy1-r-ratkaise.json, variantit.aika.ratkaisu[1]
+  - VANHA: Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.
+  - UUSI: Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.
+- **rutiinit/4** fy1-r-ratkaise.json, variantit.matka.ratkaisu[1]
+  - VANHA: Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.
+  - UUSI: Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.
+- **rutiinit/5** fy1-r-sijoitus.json, variantit.massa-litra.ratkaisu[6]
+  - VANHA: Tilavuus on vain litroja, joten massan pitää olla paljon pienempi: ${{a}}\,\text{kg}$ on.
+  - UUSI: Tilavuus on vain litroja, joten massan pitää olla paljon pienempi, kuten ${{a}}\,\text{kg}$ onkin.
+- **rutiinit/6** fy1-r-sijoitus.json, variantit.massa-litra.ratkaisu[6]
+  - VANHA: Yksi kuutiometri ainetta olisi massaltaan ${{r}}\,\text{kg}$.
+  - UUSI: Jos ainetta olisi yksi kuutiometri, sen massa olisi ${{r}}\,\text{kg}$.
+- **rutiinit/7** fy1-r-sn.json, variantit.pyorista-3.ratkaisu[2]
+  - VANHA: Pyöristyssääntö: jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä.
+  - UUSI: Pyöristyssääntö: jos ensimmäinen pois jäävä numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä.
+- **rutiinit/8** fy1-r-sn.json, variantit.pyorista-2.ratkaisu[2]
+  - VANHA: Pyöristyssääntö: jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä.
+  - UUSI: Pyöristyssääntö: jos ensimmäinen pois jäävä numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä.
+
+## Katselmointien lisäkorjaukset
+
+- content/fi-easy/FY1/fy1-4/exercises/exercises.json
+  - VANHA: Millä kuorman massan vaihteluvälillä
+  - UUSI: Millä kuorman massan arvoilla
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: kuinka monta kertaa Aurinko on suurempi,
+  - UUSI: kuinka monta kertaa niin suuri Auringon halkaisija on,
+
+## Koko kurssi, kaikki kohdat
+
+- oppilas → opiskelija kaikissa sijamuodoissa, 163 kohtaa (suomi 84, selkosuomi 79).
+- Itsearvioinnin kriteerit menneeseen muotoon (Sanon → Sanoin, Mainitsen → Mainitsin, Perustelen → Perustelin ja muut), 116 kohtaa.
+- Selitä ja siirrä → Selitä ja sovella (fy1-2, suomi ja selkosuomi).
+
+## Kaikki kurssit: reason_prompt
+
+- VANHA: Mikä päättely tuottaa vastauksesi?
+- UUSI: Miten päättelit vastauksesi?
+
+
+## Selkosuomi
+
+- fy1-1/exercises/exercises.json
+  - VANHA: Kuinka monta kertaa suurempi hiekanjyvä on virusta suuruusluokkien perusteella?
+  - UUSI: Kuinka monta kertaa niin suuri hiekanjyvä on kuin virus suuruusluokkien perusteella?
+- fy1-1/exercises/exercises.json
+  - VANHA: Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi.
+  - UUSI: Kohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun.
+- fy1-1/exercises/exercises.json
+  - VANHA: Siksi Aurinko on noin $400$ kertaa Kuuta kauempana:
+  - UUSI: Siksi Aurinko on noin $400$ kertaa niin kaukana kuin Kuu:
+- fy1-1/exercises/exercises.json
+  - VANHA: vaikka Aurinko on noin $400$ kertaa Kuuta suurempi. Niin lähellä Aurinko näyttäisi noin sata kertaa Kuuta suuremmalta.
+  - UUSI: vaikka Auringon halkaisija on noin $400$ kertaa Kuun halkaisija. Niin lähellä Aurinko näyttäisi noin sata kertaa niin leveältä kuin Kuu.
+- fy1-1/exercises/exercises.json
+  - VANHA: noin $70$ kertaa vetyatomia suurempi.
+  - UUSI: noin $70$ kertaa niin leveä kuin vetyatomi.
+- fy1-1/exercises/exercises.json
+  - VANHA: Kuinka monta kertaa suurempi Auringon tilavuus on kuin Maan tilavuus?
+  - UUSI: Kuinka monta kertaa niin suuri Auringon tilavuus on kuin Maan tilavuus?
+- fy1-1/exercises/solutions.md (2 kohtaa)
+  - VANHA: Kysymys ”kuinka monta kertaa suurempi” on jakolasku:
+  - UUSI: Kysymys ”kuinka monta kertaa niin suuri” on jakolasku:
+- fy1-1/exercises/solutions.md
+  - VANHA: eli kuinka monta kertaa suurempi hiekanjyvä on
+  - UUSI: eli kuinka monta kertaa niin suuri hiekanjyvä on kuin virus
+- fy1-1/exercises/solutions.md
+  - VANHA: Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi.
+  - UUSI: Kohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun.
+- fy1-1/exercises/solutions.md
+  - VANHA: Aurinko on noin sata kertaa Maata leveämpi.
+  - UUSI: Auringon halkaisija on noin sata kertaa Maan halkaisija.
+- fy1-1/inquiry.json (2 kohtaa)
+  - VANHA: Tämä on kokojen suhde eli se, kuinka monta kertaa suurempi atomi on.
+  - UUSI: Tämä on kokojen suhde eli se, kuinka monta kertaa niin suuri atomi on kuin ydin.
+- fy1-1/inquiry.json
+  - VANHA: Aurinko on siis kaksi kertaa Maata suurempi.
+  - UUSI: Aurinko on siis kaksi kertaa niin suuri kuin Maa.
+- fy1-1/inquiry.json
+  - VANHA: $10^{2} = 100$ kertaa suurempi eikä 2 kertaa.
+  - UUSI: $10^{2} = 100$ kertaa niin suuri kuin Maa eikä 2 kertaa niin suuri.
+- fy1-1/inquiry.json (2 kohtaa)
+  - VANHA: Kysymys "kuinka monta kertaa suurempi" on jakolasku:
+  - UUSI: Kysymys "kuinka monta kertaa niin suuri" on jakolasku:
+- fy1-1/inquiry.json
+  - VANHA: (kuinka monta kertaa Auringon halkaisija on neutronitähden halkaisijaa suurempi)
+  - UUSI: (kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija)
+- fy1-1/inquiry.json
+  - VANHA: eli satatuhatta kertaa suurempi. Linnunrata
+  - UUSI: eli satatuhatta kertaa niin suuri. Linnunrata
+- fy1-1/lesson.md
+  - VANHA: ## Kaava: Kuinka monta kertaa suurempi?
+  - UUSI: ## Kaava: Kuinka monta kertaa niin suuri?
+- fy1-1/lesson.md
+  - VANHA: Se kertoo, kuinka monta kertaa suurempi kohde on.
+  - UUSI: Se kertoo, kuinka monta kertaa niin suuri suurempi kohde on kuin pienempi.
+- fy1-1/lesson.md
+  - VANHA: eli satatuhatta kertaa protonia suurempi. Askelten
+  - UUSI: eli satatuhatta kertaa niin suuri kuin protoni. Askelten
+- fy1-1/lesson.md
+  - VANHA: Kysymys ”kuinka monta kertaa suurempi” on jakolasku.
+  - UUSI: Kysymys ”kuinka monta kertaa niin suuri” on jakolasku.
+- fy1-1/lesson.md
+  - VANHA: eli noin 65 000 kertaa protonia suurempi.
+  - UUSI: eli noin 65 000 kertaa niin suuri kuin protoni.
+- fy1-2/exercises/exercises.json
+  - VANHA: Metreinä matka on tuhat kertaa suurempi,
+  - UUSI: Metreinä luku on tuhat kertaa niin suuri,
+- fy1-2/exercises/solutions.md
+  - VANHA: Millimetri on tuhat kertaa suurempi yksikkö kuin mikrometri.
+  - UUSI: Millimetri on tuhat mikrometriä.
+- fy1-2/exercises/solutions.md
+  - VANHA: Se on $40$ kertaa suurempi kuin vertailukappaleiden
+  - UUSI: Se on $40$ kertaa niin suuri kuin vertailukappaleiden
+- fy1-2/inquiry.json
+  - VANHA: Kilometri on tuhat kertaa metriä suurempi, joten saman matkan lukuarvo on tuhat kertaa pienempi. Se ei ole sama.
+  - UUSI: Kilometri on tuhat metriä, joten saman matkan lukuarvo kilometreinä on tuhannesosa metrien lukuarvosta. Se ei ole sama.
+- fy1-2/inquiry.json
+  - VANHA: Voyager 2 on Auringosta yli sata kertaa kauempana kuin Maa.
+  - UUSI: Voyager 2 on yli sata kertaa niin kaukana Auringosta kuin Maa.
+- fy1-2/inquiry.json
+  - VANHA: Kuinka monta kertaa pidempi Voyager 2:n signaalin kulkuaika on kuin
+  - UUSI: Kuinka monta kertaa niin pitkä Voyager 2:n signaalin kulkuaika on kuin
+- fy1-2/inquiry.json
+  - VANHA: eli tuhat kertaa pidempi. Lukuarvo on siis tuhannesosa siitä.
+  - UUSI: eli tuhat kertaa niin pitkä. Oikea lukuarvo on siis tuhannesosa saamastasi.
+- fy1-2/inquiry.json
+  - VANHA: Miksi sama etäisyys ilmoitetaan eri tavoilla? Mitä lukujen välillä pitää tehdä, jotta ne tarkoittavat samaa?
+  - UUSI: Miksi sama etäisyys ilmoitetaan eri tavoilla? Miten yhdellä tavalla ilmoitetusta luvusta saadaan toisella tavalla ilmoitettu luku?
+- fy1-2/inquiry.json
+  - VANHA: siirrä ensin liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen oikea arvo, esimerkiksi
+  - UUSI: siirrä ensin liukusäädintä niin, että sen otsikossa oleva eksponentti on täsmälleen oikea, esimerkiksi
+- fy1-2/lesson.md
+  - VANHA: Kun sivu on $1000$ kertaa pidempi, pinta-ala on $1000 \cdot 1000$ kertaa suurempi.
+  - UUSI: Kun sivu on $1000$ kertaa niin pitkä, pinta-ala on $1000 \cdot 1000$ kertaa niin suuri.
+- fy1-3/exercises/exercises.json
+  - VANHA: Kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus kuin viivaimen?
+  - UUSI: Kuinka monta kertaa niin suuri on viivaimen lukeman epävarmuus kuin työntömitan?
+- fy1-3/exercises/exercises.json
+  - VANHA: Laskimen antamat keskiarvot $14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä.
+  - UUSI: Laskimen antamia keskiarvoja $14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ ei pyöristetä ennen vertailua, mutta tulos ilmoitetaan pyöristettynä.
+- fy1-3/exercises/exercises.json
+  - VANHA: Vertaa vaihteluvälin puolikasta tuloksen kanssa ja ilman sitä.
+  - UUSI: Laske vaihteluvälin puolikas kahdesti: kun poikkeava tulos on mukana ja kun se on jätetty pois. Vertaa puolikkaita.
+- fy1-3/exercises/solutions.md
+  - VANHA: levyiselle välille, joka on kymmenen kertaa leveämpi.
+  - UUSI: levyiselle välille, joka on kymmenen kertaa niin leveä.
+- fy1-3/exercises/solutions.md
+  - VANHA: kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus $\Delta x_\text{t}$ kuin viivaimen $\Delta x_\text{v}$
+  - UUSI: kuinka monta kertaa niin suuri on viivaimen lukeman epävarmuus $\Delta x_\text{v}$ kuin työntömitan $\Delta x_\text{t}$
+- fy1-3/exercises/solutions.md
+  - VANHA: $100$ kertaa pienempi. Suhde
+  - UUSI: $100$ kertaa niin suuri. Suhde
+- fy1-3/exercises/solutions.md
+  - VANHA: Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika,
+  - UUSI: Kulkuaika on noin $40\,000$ kertaa niin pitkä kuin poikkeama $60\,\text{ns}$,
+- fy1-3/exercises/solutions.md
+  - VANHA: koska mittaus ei kykene erottamaan edes pientä todellista eroa.
+  - UUSI: koska mittauksella ei voi erottaa pientä todellista eroa.
+- fy1-3/inquiry.json
+  - VANHA: Kuinka monta kertaa suurempi vaihteluvälin puolikas on, kun satunnaisvirhe on $0{,}30\,\text{s}$, kuin kun se on $0{,}05\,\text{s}$?
+  - UUSI: Kuinka monta kertaa niin suuri vaihteluvälin puolikas on satunnaisvirheellä $0{,}30\,\text{s}$ kuin satunnaisvirheellä $0{,}05\,\text{s}$?
+- fy1-3/inquiry.json
+  - VANHA: Kysyttiin, kuinka monta kertaa suurempi puolikas on satunnaisvirheellä
+  - UUSI: Kysyttiin, kuinka monta kertaa niin suuri puolikas on satunnaisvirheellä
+- fy1-3/inquiry.json
+  - VANHA: Mihinkään, vaan keskiarvo vaihtelee
+  - UUSI: Ei mihinkään, vaan keskiarvo vaihtelee
+- fy1-3/lesson.md
+  - VANHA: Keskiarvo summaa tulokset ja jakaa summan lukumäärällä.
+  - UUSI: Keskiarvo saadaan, kun tulosten summa jaetaan mittausten lukumäärällä.
+- fy1-4/exercises/exercises.json
+  - VANHA: Kuinka monta kertaa suurempi on B:n suoran kulmakerroin kuin A:n?
+  - UUSI: Kuinka monta kertaa niin suuri B:n suoran kulmakerroin on kuin A:n?
+- fy1-4/exercises/exercises.json
+  - VANHA: Kysytään, montako kertaa suurempi B on.
+  - UUSI: Kysytään, montako kertaa niin suuri B:n luku on kuin A:n luku.
+- fy1-4/exercises/exercises.json
+  - VANHA: Kuinka monta kertaa suurempi on lämpötilan muutos minuutissa
+  - UUSI: Kuinka monta kertaa niin suuri on lämpötilan muutos minuutissa
+- fy1-4/exercises/exercises.json
+  - VANHA: Kuinka monta kertaa suurempi on kulmakertoimen suhteellinen epävarmuus, kun se lasketaan lähekkäisistä pisteistä?
+  - UUSI: Laske kulmakertoimen suhteellinen epävarmuus kummallakin tavalla. Kuinka monta kertaa niin suuri se on lähekkäisistä pisteistä laskettuna kuin kaukana toisistaan olevista pisteistä laskettuna?
+- fy1-4/exercises/exercises.json
+  - VANHA: Millä kuormien välillä lineaarinen malli pätee?
+  - UUSI: Millä kuorman massan vaihteluvälillä lineaarinen malli pätee?
+- fy1-4/exercises/solutions.md
+  - VANHA: Kahvi jäähtyy ensin kaksi kertaa nopeammin kuin lopussa.
+  - UUSI: Kahvi jäähtyy ensin kaksi kertaa niin nopeasti kuin lopussa.
+- fy1-4/exercises/solutions.md
+  - VANHA: kuinka monta kertaa suurempi on kulmakertoimen suhteellinen epävarmuus lähekkäisistä pisteistä laskettuna
+  - UUSI: kuinka monta kertaa niin suuri kulmakertoimen suhteellinen epävarmuus on lähekkäisistä pisteistä laskettuna kuin kaukana toisistaan olevista pisteistä laskettuna
+- fy1-4/exercises/solutions.md
+  - VANHA: Alumiini on noin kolme kertaa vettä tiheämpää.
+  - UUSI: Alumiini on noin kolme kertaa niin tiheää kuin vesi.
+- fy1-5/exercises/solutions.md
+  - VANHA: on kuusi kertaa pidempi, joten se vie kuusi kertaa pidemmän ajan,
+  - UUSI: on kuusi kertaa niin pitkä, joten myös aika on kuusi kertaa niin pitkä,
+- fy1-5/exercises/solutions.md
+  - VANHA: joten vedessä ääni on yli neljä kertaa nopeampi.
+  - UUSI: joten vedessä ääni on yli neljä kertaa niin nopea.
+- fy1-5/lesson.md
+  - VANHA: Aika on kolme kertaa pidempi. Siksi myös matka on kolme kertaa pidempi:
+  - UUSI: Aika on kolme kertaa niin pitkä. Siksi myös matka on kolme kertaa niin pitkä:
+- fy1-6/exercises/exercises.json
+  - VANHA: eli että neljä kertaa kevyempi pallo on neljä kertaa hitaampi.
+  - UUSI: eli että kevyemmän pallon nopeus on neljäsosa raskaamman pallon nopeudesta, koska sen massakin on neljäsosa.
+- fy1-6/exercises/exercises.json
+  - VANHA: että kevyt pallo kiihtyy neljä kertaa enemmän, koska se on neljä kertaa kevyempi.
+  - UUSI: että kevyemmän pallon kiihtyvyys on nelinkertainen, koska sen massa on neljäsosa raskaamman pallon massasta.
+- fy1-6/exercises/exercises.json
+  - VANHA: Mihin arvoon ”pienempi kuin” vertaa?
+  - UUSI: Kysytään, kuinka monta prosenttia pienempi paperin nopeus on kuin mallin nopeus. Mihin arvoon erotusta silloin verrataan?
+- fy1-6/exercises/exercises.json
+  - VANHA: Portit ovat pystysuunnassa toistensa alapuolella.
+  - UUSI: Portit ovat allekkain.
+- fy1-6/inquiry.json
+  - VANHA: Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samanmuotoisista ja samankokoisista kappaleista, kun nopeus on sama.
+  - UUSI: Vertaan kahta samanmuotoista ja samankokoista kappaletta, joilla on sama nopeus. Sanon, että ilmanvastus hidastaa kevyttä enemmän kuin raskasta.
+- fy1-7/exercises/solutions.md
+  - VANHA: Kupari on noin $9$ kertaa vettä tiheämpää.
+  - UUSI: Kupari on noin $9$ kertaa niin tiheää kuin vesi.
+- fy1-7/exercises/solutions.md
+  - VANHA: Neljä suurinta planeettaa ovat aineiston harvimmat, ja suurin planeetta Jupiter on noin neljä kertaa harvempi kuin Maa.
+  - UUSI: Neljän suurimman planeetan tiheydet ovat aineiston pienimmät. Suurimman planeetan Jupiterin tiheys on vain noin neljäsosa Maan tiheydestä.
+- fy1-7/exercises/solutions.md
+  - VANHA: Alumiini on noin $2{,}7$ kertaa vettä tiheämpää,
+  - UUSI: Alumiini on noin $2{,}7$ kertaa niin tiheää kuin vesi,
+- fy1-7/exercises/solutions.md
+  - VANHA: Ilma on tuhat kertaa vettä ohuempaa, mutta huone on iso.
+  - UUSI: Ilman tiheys on vain noin tuhannesosa veden tiheydestä, mutta huone on iso.
+- fy1-8/inquiry.json
+  - VANHA: Se arvioidaan epävarmuudella. Sitä pienennetään toistoilla ja pidemmällä mittausajalla.
+  - UUSI: Vaihtelun suuruutta kuvataan epävarmuudella. Sen vaikutusta pienennetään toistoilla ja pidemmällä mittausajalla.
+- fy1-8/inquiry.json
+  - VANHA: Pallo päästetään aina samasta kohdasta lyhyen lähtörampin yli. Aika alkaa,
+  - UUSI: Pallo päästetään aina samasta kohdasta vierimään alas lyhyttä lähtöramppia. Ajanotto alkaa,
+- fy1-8/inquiry.json
+  - VANHA: Vakioiden pitämistä ei tarvita, jos
+  - UUSI: Muuttujia ei tarvitse vakioida, jos
+- fy1-8/exercises/solutions.md
+  - VANHA: Mittauspisteet kasvavat noin $0{,}6\,\text{m}$ joka kahden sekunnin välein, eli noin $0{,}3\,\text{m/s}$.
+  - UUSI: Matka kasvaa mittauspisteissä noin $0{,}6\,\text{m}$ joka kahden sekunnin aikana, joten nopeus on noin $0{,}3\,\text{m/s}$.
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: Kuinka monta kertaa suurempi $\text{B}$ on suuruusluokan tarkkuudella?
+  - UUSI: Kuinka monta kertaa niin suuri kohteen $\text{B}$ koko on kuin kohteen $\text{A}$ koko suuruusluokan tarkkuudella?
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: Noin $5$ kertaa suurempi
+  - UUSI: Noin $5$ kertaa niin suuri
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: Noin $10^{5}$ eli satatuhatta kertaa suurempi
+  - UUSI: Noin $10^{5}$ eli satatuhatta kertaa niin suuri
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: Noin $10^{11}$ eli sata miljardia kertaa suurempi
+  - UUSI: Noin $10^{11}$ eli sata miljardia kertaa niin suuri
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: Noin $8/3 \approx 2{,}7$ eli lähes kolme kertaa suurempi
+  - UUSI: Noin $8/3 \approx 2{,}7$ eli lähes kolme kertaa niin suuri
+- content/fi-easy/FY1/fy1-2/inquiry.json
+  - VANHA: Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.
+  - UUSI: Vertaa lopuksi, millaisilla lukuarvoilla rivin $n = 9$ etäisyys ilmoitetaan kilometreinä, AU:na ja valon kulkuaikana sekunteina.
+- content/fi-easy/FY1/fy1-2/lesson.md
+  - VANHA: ### Yksikkö kertoo kaavan oikeellisuuden
+  - UUSI: ### Yksikkö kertoo, voiko kaava olla oikein
+- content/fi-easy/FY1/fy1-3/exercises/exercises.json
+  - VANHA: Kumpi mittaussarja on toistettavampi ja kumpi lähempänä oikeaa arvoa?
+  - UUSI: Kummassa mittaussarjassa toistettavuus on parempi, ja kumman keskiarvo on lähempänä oikeaa arvoa?
+- content/fi-easy/FY1/fy1-3/exercises/solutions.md
+  - VANHA: **Kysytty:** sarjan A keskiarvon poikkeama $\bar{V}_\text{A} - V_\text{oikea}$ etumerkkeineen yksikössä $\text{ml}$; kumpi sarja on toistettavampi ja kumpi lähempänä oikeaa arvoa
+  - UUSI: **Kysytty:** sarjan A keskiarvon poikkeama $\bar{V}_\text{A} - V_\text{oikea}$ etumerkkeineen yksikössä $\text{ml}$; kummassa sarjassa toistettavuus on parempi ja kumman keskiarvo on lähempänä oikeaa arvoa
+- content/fi-easy/FY1/fy1-3/inquiry.json
+  - VANHA: korjaamaan systemaattisen virheen ja arvioimaan, onko mittaus toistettava ja oikea.
+  - UUSI: korjaamaan systemaattisen virheen ja arvioimaan mittauksen toistettavuutta ja oikeellisuutta.
+- content/fi-easy/FY1/fy1-3/lesson.md
+  - VANHA: > **Miksi** kymmenen oppilasta saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikki käyttävät samaa kelloa?
+  - UUSI: > **Miksi** kymmenen oppilasta saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikilla on samanlainen kello?
+- content/fi-easy/FY1/fy1-3/lesson.md
+  - VANHA: Mittaus voi olla toistettava mutta ei oikea, kuten kuvan alempi sarja.
+  - UUSI: Mittauksen toistettavuus voi olla hyvä, vaikka oikeellisuus on huono, kuten kuvan alempi sarja.
+- content/fi-easy/FY1/fy1-3/lesson.md
+  - VANHA: Se ei ole oikea, koska keskiarvo on kaukana oikeasta arvosta.
+  - UUSI: Oikeellisuus on huono, koska keskiarvo on kaukana oikeasta arvosta.
+- content/fi-easy/FY1/fy1-3/lesson.md
+  - VANHA: Luotettava mittaus on sekä toistettava että oikea.
+  - UUSI: Luotettavassa mittauksessa sekä toistettavuus että oikeellisuus on hyvä.
+- content/fi-easy/FY1/fy1-6/exercises/solutions.md
+  - VANHA: Suuruusluokan arvioimiseen riittää, että luku on oikeaa kymmenpotenssia.
+  - UUSI: Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi.
+- content/fi-easy/FY1/koe/tasks.json
+  - VANHA: Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa.
+  - UUSI: Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa mitatusta tiheydestä.
+- content/fi-easy/FY1/fy1-3/exercises/solutions.md
+  - VANHA: Sarja A on toistettavampi ($0{,}15
+  - UUSI: Sarjan A toistettavuus on parempi ($0{,}15
+- content/fi-easy/FY1/fy1-3/lesson.md
+  - VANHA: Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Jos välit menevät päällekkäin
+  - UUSI: Kahta mittaustulosta verrataan niiden epävarmuusvälien avulla. Jos välit menevät päällekkäin
+- content/fi-easy/FY1/fy1-3/lesson.md
+  - VANHA: Onko mittaus toistettava? Onko se oikea?
+  - UUSI: Onko mittauksen toistettavuus hyvä? Entä oikeellisuus?
+- content/fi-easy/FY1/fy1-3/lesson.md
+  - VANHA: Mittaus on toistettava, koska tulokset ovat lähellä toisiaan.
+  - UUSI: Toistettavuus on hyvä, koska tulokset ovat lähellä toisiaan.
+- content/fi-easy/FY1/fy1-6/exit-ticket.json
+  - VANHA: Kuinka monta kertaa suurempi nopeus olisi Maassa samassa ajassa?
+  - UUSI: Kuinka monta kertaa niin suuri nopeus olisi Maassa saman ajan kuluttua?
+- content/fi-easy/FY1/fy1-6/exit-ticket.json
+  - VANHA: 6{,}06$ kertaa suurempi.
+  - UUSI: 6{,}06$ kertaa niin suuri kuin Kuussa.
+- content/fi-easy/FY1/fy1-7/inquiry.json
+  - VANHA: Kokonaismassa ei ole suoraan verrannollinen. Se kasvaa
+  - UUSI: Kokonaismassa ei ole suoraan verrannollinen tilavuuteen. Se kasvaa
+- content/fi-easy/FY1/fy1-7/lesson.md
+  - VANHA: kerran arvolla, joka tekee tuloksesta suurimman, ja kerran arvolla, joka tekee siitä pienimmän.
+  - UUSI: ensin arvolla, jolla tulos on suurin mahdollinen, ja sitten arvolla, jolla se on pienin mahdollinen.
+- content/fi-easy/FY1/koe/tasks.json
+  - VANHA: Messinki on epätodennäköinen, mutta vain niukasti, ja varma erottelu vaatisi tarkemman mittauksen.
+  - UUSI: Messinki on epätodennäköinen, mutta ero välin ylärajaan on pieni. Varma erottelu vaatisi tarkemman mittauksen.
+- content/fi-easy/FY1/fy1-1/inquiry.json
+  - VANHA: Kuinka monta kertaa Auringon halkaisija on neutronitähden halkaisijaa suurempi?
+  - UUSI: Kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija?
+- content/fi-easy/FY1/fy1-1/exercises/solutions.md
+  - VANHA: Sitten kahden koon ero on eksponenttien erotus.
+  - UUSI: Sitten lasketaan kahden koon suuruusluokkien ero, joka on eksponenttien erotus.
+- content/fi-easy/FY1/fy1-3/inquiry.json
+  - VANHA: Mihin suuntaan keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
+  - UUSI: Mihin keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
+- content/fi-easy/FY1/fy1-6/inquiry.json
+  - VANHA: Sarake $v_\text{B}$ pysyy samana kaikilla riveillä, ei pienene.
+  - UUSI: Sarake $v_\text{B}$ ei pienene, vaan sen luku on sama kaikilla riveillä.
+- content/fi-easy/FY1/fy1-8/exit-ticket.json
+  - VANHA: Kuinka pitkä aika pitää vähintään mitata, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
+- content/fi-easy/FY1/fy1-8/inquiry.json
+  - VANHA: kertoo, kuinka paljon tulos voi heittää.
+  - UUSI: kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta.
+- content/fi-easy/FY1/sovella/solutions.md
+  - VANHA: Pallon reunan paikka voi heittää kuvapisteen tai kaksi.
+  - UUSI: Pallon reunan paikka voi poiketa todellisesta kuvapisteen tai kaksi.
+- content/fi-easy/FY1/fy1-8/inquiry.json
+  - VANHA: Ero ei siis näytä muutokselta vaan mittauksen heitolta.
+  - UUSI: Ero ei siis näytä muutokselta vaan mittaustulosten satunnaiselta vaihtelulta.
+- content/fi-easy/FY1/fy1-8/lesson.md
+  - VANHA: Kuinka pitkä aika pitää vähintään mitata?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla?
+- content/fi-easy/FY1/fy1-7/exercises/solutions.md
+  - VANHA: alumiinia on kaksi kertaa niin paljon tilavuutena
+  - UUSI: alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan
+
+## Englanti
+
+- fy1-2/inquiry.json
+  - VANHA: and what must be done between the numbers so that they mean the same thing?
+  - UUSI: and how do you get from the number in one form to the number in another?
+- fy1-2/inquiry.json
+  - VANHA: Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*.
+  - UUSI: Move the slider until the exponent in its title is exactly the value you want, for example $n = 8.00$, and press *Record measurement*. Do the same for the other two values.
+- fy1-3/inquiry.json
+  - VANHA: Nowhere, but the mean still varies as much as at the start.
+  - UUSI: It does not settle: the mean still varies as much as at the start.
+- fy1-3/exercises/solutions.md
+  - VANHA: because the measurement cannot tell apart even a small real difference.
+  - UUSI: because the measurement cannot detect a small real difference.
+- fy1-7/exercises/solutions.md
+  - VANHA: air is a thousand times thinner than water,
+  - UUSI: the density of air is only about a thousandth of the density of water,
+- fy1-8/inquiry.json
+  - VANHA: always released from the same point over a short starting ramp,
+  - UUSI: always released from the same point to roll down a short starting ramp,
+- fy1-8/exercises/solutions.md
+  - VANHA: The measurement points grow by about $0.6\,\text{m}$ every two seconds, that is, about $0.3\,\text{m/s}$.
+  - UUSI: In the measurement points the distance grows by about $0.6\,\text{m}$ every two seconds, so the speed is about $0.3\,\text{m/s}$.
+- content/en/FY1/fy1-1/inquiry.json
+  - VANHA: How many times larger is $\text{B}$, to the accuracy of an order of magnitude?
+  - UUSI: How many times larger is $\text{B}$ than $\text{A}$, to the accuracy of an order of magnitude?
+- content/en/FY1/fy1-8/inquiry.json
+  - VANHA: tells how much the result can vary, and you can use it
+  - UUSI: tells roughly how far a result can be from the mean, and you can use it
+
+## Kohdat B 1220 selkosuomeksi ja englanniksi
+
+| Kohta | Kieli | Paikka | Vanha | Uusi |
+| --- | --- | --- | --- | --- |
+| 1 | fi-easy | content/fi-easy/FY1/fy1-1/lesson.md | `energia syntyy sen ytimessä fuusioreaktioissa` | `energia vapautuu sen ytimessä fuusioreaktioissa` |
+| 2 | fi-easy | content/fi-easy/FY1/fy1-1/exercises/solutions.md | `Tulos sopii: atomi on noin $7\cdot10^{5}$ kertaa hiusta pienempi. Pyöristettynä kymmenpotenssien välillä on kuusi askelta (` | `Tulos on järkevä. Hius on niin ohut, että sen juuri ja juuri erottaa silmin. Sen paksuus on silti noin $7\cdot10^{5}$ kertaa atomin halkaisija. Pyöristettynä eroa on kuusi kymmenpotenssin askelta (` |
+| 2 | en | content/en/FY1/fy1-1/exercises/solutions.md | `The result fits: a hair is barely thick enough to see and an atom is about $7\cdot10^{5}$ times smaller than a hair, which rounds to six steps of powers of ten (` | `The result is reasonable: a hair is so thin that the eye can only just see it, and yet its thickness is about $7\cdot10^{5}$ times the diameter of an atom, which rounds to a difference of six steps of powers of ten (` |
+| 3 | fi-easy | content/fi-easy/FY1/fy1-2/lesson.md | `Viivain ja kynä on piirretty mittakaavassa. Vaakasuunnassa 1 cm on noin 39 yksikköä.` | `Viivain ja kynä on piirretty mittakaavassa.` |
+| 3 | en | content/en/FY1/fy1-2/lesson.md | `The ruler and the pencil are drawn to scale, horizontally 1 cm is about 39 units.` | `The ruler and the pencil are drawn to scale.` |
+| 4 | fi-easy | content/fi-easy/FY1/fy1-3/exercises/solutions.md | `Reaktioajan virhe ei kasva ajan pituuden mukana. Se on suunnilleen sama alussa ja lopussa.` | `Reaktioajan aiheuttama virhe ei kasva mitattavan ajan mukana. Se on suunnilleen yhtä suuri lyhyessä ja pitkässä mittauksessa.` |
+| 4 | en | content/en/FY1/fy1-3/exercises/solutions.md | `The error from reaction time does not grow with the length of the time; it is about the same at the start and at the end.` | `The error caused by reaction time does not grow with the time being measured; it is about the same in a short and in a long measurement.` |
+| 5 | fi-easy | content/fi-easy/FY1/fy1-4/inquiry.json | `Mitä kulmakertoimelle ja vakiotermille tapahtui?` | `Millä kulmakertoimen ja vakiotermin arvoilla poikkeama $d$ oli pienin?` |
+| 5 | en | content/en/FY1/fy1-4/inquiry.json | `What happened to the slope and the constant term?` | `At what values of the slope and the constant term was the deviation $d$ smallest?` |
+| 6 | fi-easy | content/fi-easy/FY1/fy1-5/inquiry.json | `Hetkistä $1{,}0\,\text{s}$ ja $5{,}0\,\text{s}$ saadaan $\Delta s = 1{,}9\,\text{m}$ ja $\Delta t = 4{,}0\,\text{s}$, joten` | `Suoralta luetaan esimerkiksi pisteet $(0\,\text{s};\ 0{,}4\,\text{m})$ ja $(5{,}0\,\text{s};\ 2{,}9\,\text{m})$. Niistä saadaan $\Delta s = 2{,}5\,\text{m}$ ja $\Delta t = 5{,}0\,\text{s}$, joten` |
+| 6 | en | content/en/FY1/fy1-5/inquiry.json | `From the times $1.0\,\text{s}$ and $5.0\,\text{s}$, $\Delta s = 1.9\,\text{m}$ and $\Delta t = 4.0\,\text{s}$, so` | `For example, the points $(0\,\text{s};\ 0.4\,\text{m})$ and $(5.0\,\text{s};\ 2.9\,\text{m})$ are read from the line. They give $\Delta s = 2.5\,\text{m}$ and $\Delta t = 5.0\,\text{s}$, so` |
+| 7 | fi-easy | content/fi-easy/FY1/fy1-8/inquiry.json | `Jos epävarmuus jaettaisiin nopeudella, tuloksella ei olisi matkan yksikköä.` | `Jos epävarmuus jaettaisiin nopeudella, tuloksen yksikkö olisi $\text{s}^2/\text{m}$. Se ei ole matkan yksikkö.` |
+| 7 | en | content/en/FY1/fy1-8/inquiry.json | `Dividing the uncertainty by the speed would give a combination of seconds and speed that has no unit of distance.` | `If the uncertainty were divided by the speed, the unit of the result would be $\text{s}^2/\text{m}$, which is not a unit of distance.` |
+| 8 | fi-easy | content/fi-easy/FY1/fy1-8/exercises/exercises.json | `Pöydän pituus mitataan viisi` | `Kirjan pituus mitataan viisi` |
+| 8 | en | content/en/FY1/fy1-8/exercises/exercises.json | `The length of a table is measured five times` | `The length of a book is measured five times` |

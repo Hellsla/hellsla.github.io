@@ -1,0 +1,6 @@
+[
+  {
+    "q": "A friend prepares a salt solution whose molar concentration should be $1.0\\,\\text{mol/}\\textsf{l}$. They add $58.44\\,\\text{g}$ of table salt $\\ce{NaCl}$ to a litre of water. What went wrong?",
+    "a": "There is $1.00\\,\\text{mol}$ of salt, but the molar concentration is calculated per volume of solution. When the salt dissolves in a litre of water, the volume of the solution is not exactly a litre but a little more, so the molar concentration ends up slightly below $1.0\\,\\text{mol/}\\textsf{l}$. The salt should have been dissolved in a smaller amount of water in a volumetric flask, and water added until there was $1\\,\\textsf{l}$ of solution."
+  }
+]

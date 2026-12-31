@@ -84,7 +84,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Paristoon kytketään $8{,}0\\,\\Omega$:n vastus. Kuinka suuri teho siirtyy vastukseen? Kuinka suuri osa pariston koko sähkötehosta siirtyy lämpönä pariston sisäiseen resistanssiin?",
+          "text": "Paristoon kytketään $8{,}0\\,\\Omega$:n vastus. Kuinka suuri teho siirtyy vastukseen? Kuinka suuri osa pariston antamasta sähköenergiasta muuttuu sisäenergiaksi pariston sisäisessä resistanssissa?",
           "answer": [
             {
               "name": "P",

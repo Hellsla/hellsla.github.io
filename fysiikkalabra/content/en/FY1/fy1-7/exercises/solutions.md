@@ -435,4 +435,4 @@ A reliable identification needs other properties, such as colour, transparency, 
 
 **Answer:** $10^{2}\,\text{kg}$.
 
-**Reasonableness:** With other assumptions ($h = 2.5\ldots3.5\,\text{m}$, $\rho = 1.2\ldots1.29\,\text{kg/m}^3$) the result is $180\ldots270\,\text{kg}$, always the same order of magnitude. The value is sensible: $232\,\text{kg}$ is about a quarter of the mass of a small car ($10^{3}\,\text{kg}$), which fits: air is a thousand times thinner than water, but the room is large.
+**Reasonableness:** With other assumptions ($h = 2.5\ldots3.5\,\text{m}$, $\rho = 1.2\ldots1.29\,\text{kg/m}^3$) the result is $180\ldots270\,\text{kg}$, always the same order of magnitude. The value is sensible: $232\,\text{kg}$ is about a quarter of the mass of a small car ($10^{3}\,\text{kg}$), which fits: the density of air is only about a thousandth of the density of water, but the room is large.

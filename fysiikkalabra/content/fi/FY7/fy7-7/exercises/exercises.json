@@ -62,7 +62,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Luku $230\\,\\text{V}$ on tehollinen arvo, koska se tuottaa saman tehon kuin tasajännite.",
+      "answer": "Luku $230\\,\\text{V}$ on tehollinen arvo, koska jännite tuottaa vastukseen saman keskimääräisen tehon kuin $230\\,\\text{V}$:n tasajännite.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -75,7 +75,7 @@
           "feedback": "Sinimuotoisen jännitteen keskiarvo yhden jakson aikana on nolla, koska positiiviset ja negatiiviset arvot kumoavat toisensa. Luku $230\\,\\text{V}$ perustuu tehoon eikä keskiarvoon: se on tehollinen arvo."
         },
         {
-          "text": "Luku $230\\,\\text{V}$ on tehollinen arvo, koska se tuottaa saman tehon kuin tasajännite.",
+          "text": "Luku $230\\,\\text{V}$ on tehollinen arvo, koska jännite tuottaa vastukseen saman keskimääräisen tehon kuin $230\\,\\text{V}$:n tasajännite.",
           "feedback": "Oikein: tehollinen arvo on määritelty tehon kautta. Se on se tasajännite, joka tuottaisi vastukseen saman keskimääräisen tehon, ja sinimuotoisen jännitteen huippuarvo on $\\sqrt{2}$-kertainen teholliseen arvoon verrattuna eli noin $325\\,\\text{V}$.",
           "correct": true
         },

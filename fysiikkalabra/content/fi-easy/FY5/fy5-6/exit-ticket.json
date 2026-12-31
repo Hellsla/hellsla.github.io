@@ -5,6 +5,6 @@
   },
   {
     "q": "Mainitse yksi tilanne, jossa tasaisen ympyräliikkeen malli ei sovi kappaleen radan kuvaamiseen. Perustele.",
-    "a": "Esimerkiksi Halleyn komeetta. Sen etäisyys Auringosta vaihtelee noin $88\\,\\text{milj. km}$:stä noin $5250\\,\\text{milj. km}$:iin. Rata on hyvin pitkänomainen eikä ympyrä. Malli ei sovi myöskään, jos satelliitin nopeus ei ole sen radan ympyräradan nopeus. Se ei sovi myöskään, jos ilmanvastus jarruttaa satelliittia selvästi."
+    "a": "Esimerkiksi Halleyn komeetta. Sen etäisyys Auringosta vaihtelee noin $88\\,\\text{milj. km}$:stä noin $5250\\,\\text{milj. km}$:iin. Rata on hyvin pitkänomainen eikä ympyrä. Malli ei sovi myöskään, jos satelliitin nopeus ei ole se, jonka ympyrärata tällä etäisyydellä vaatii. Se ei sovi myöskään, jos ilmanvastus jarruttaa satelliittia selvästi."
   }
 ]

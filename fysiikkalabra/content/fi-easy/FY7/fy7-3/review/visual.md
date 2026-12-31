@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f94d6742f629412d
+CONTENT-HASH: eed4917d8b5b5497
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: the opened optional activity with model answer and self-assessment at 390 px, captured from preview/ into the scratchpad; changed wording, numbers and criteria render correctly, natural language, nothing clipped.
+Delta review of the B 1220 corrections and the B 1224 sentence (plain text at the end of koe-maa step 7), judged from the text diff; no new capture was needed. No captures of this language were opened.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

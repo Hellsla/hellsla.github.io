@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5db7939077a89648
+CONTENT-HASH: b6ec9d4e320ba5fe
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: the price unit is now $16\,\text{c/kWh}$, consistent with the conversions line; the earlier Polish finding is fixed.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the cable power question. The rest stands on the previous PASS.

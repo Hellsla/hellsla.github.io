@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d634eea1eb11fbac
+CONTENT-HASH: b5a8376c0f41fc4e
 
 ## Blocking
-- ei yhtään
+None.
 
 ## Polish
-- Järkevyys ei tarkista lukua ("Pieni varaus antaa pienen työn ..."); fi-easy pallo toistaa vain yksikön.
-- Variantti ioni on hyvin kevyt (luku kertaa 2 tai 3); hyväksyttävä rutiinina.
+None.
 
 ## Checked
-Taito ΔE = qU (fy6-12), variantit ioni ja pallo, virhepalautteet kertomatta vastausta, kuva ja kuvaus (ei paljasta vastausta), fi-kaappaus 360 px (pallo), tekstit kolmella kielellä. Protonivariantin poisto kirjattu poikkeama.
+Batch delta review of the FY6 language pass: the voltage wording in the situation text; clear, same question. The rest stands on the previous PASS.

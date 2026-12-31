@@ -51,7 +51,7 @@
 ## fy7-7-L1-06
 **Kysytty:** mikä väite pistorasian jännitteestä $230\,\text{V}$ on oikein.
 **Periaate:** Vaihtojännite ilmoitetaan tehollisarvona: tehollinen arvo on se tasajännite, joka tuottaisi vastukseen saman keskimääräisen tehon. Sinimuotoisen jännitteen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna, joten se on suurempi kuin tehollinen arvo. Jännitteen keskiarvo jakson yli on nolla, joten se ei kelpaa jännitteen suuruuden mitaksi.
-**Mallivastaus:** Luku $230\,\text{V}$ on tehollinen arvo: se tuottaa saman tehon kuin tasajännite, ja huippuarvo on suurempi, noin $230\,\text{V} \cdot \sqrt{2} \approx 325\,\text{V}$. Väite, jonka mukaan luku olisi huippuarvo, on väärin, koska mittarit näyttävät tehollisarvon. Väite keskiarvosta on väärin, koska keskiarvo on nolla. Väite, jonka mukaan huippuarvo olisi tehollista arvoa pienempi, on väärin, koska huippuarvo on tehollista arvoa suurempi.
+**Mallivastaus:** Luku $230\,\text{V}$ on tehollinen arvo: jännite tuottaa vastukseen saman keskimääräisen tehon kuin $230\,\text{V}$:n tasajännite, ja huippuarvo on suurempi, noin $230\,\text{V} \cdot \sqrt{2} \approx 325\,\text{V}$. Väite, jonka mukaan luku olisi huippuarvo, on väärin, koska mittarit näyttävät tehollisarvon. Väite keskiarvosta on väärin, koska keskiarvo on nolla. Väite, jonka mukaan huippuarvo olisi tehollista arvoa pienempi, on väärin, koska huippuarvo on tehollista arvoa suurempi.
 
 ## fy7-7-L1-07
 **Annettu:** pyörimisnopeus $3000$ kierrosta minuutissa

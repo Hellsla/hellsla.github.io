@@ -1,0 +1,328 @@
+{
+ "title": "Reading French news without a dictionary",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Read** French news about fusion",
+    "Use **look-alike** words",
+    "Watch for **false friends**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Without a dictionary",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**How much of a French news text about fusion can you understand after a few weeks of French?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "cafe",
+   "title": "A newspaper on the table",
+   "left": [
+    {
+     "p": "Imagine: it is the last morning of your visit, and you are having breakfast in a café in Manosque. The regional newspaper has the words tokamak, Cadarache and ITER on its science page. You have no dictionary.",
+     "f": false
+    },
+    {
+     "p": "The news text was written for this course in the style of a newspaper; its facts were checked against the CEA, EUROfusion and ITER in November 2026.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "gist",
+   "title": "How much will you understand?",
+   "left": [
+    {
+     "p": "A French news text of about 200 words, no dictionary, five minutes. **Commit now.**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "The topic and the main facts",
+       "right": true
+      },
+      {
+       "text": "Almost nothing"
+      },
+      {
+       "text": "Every sentence, word by word"
+      }
+     ]
+    },
+    {
+     "p": "Most beginners manage the topic and the main facts: names, numbers and international words carry them.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "why-words",
+   "title": "You know more than you think",
+   "left": [
+    {
+     "p": "English took very many words from French and Latin, and Swedish took many from French: trottoar (trottoir), paraply (parapluie), byrå (bureau).",
+     "f": false
+    },
+    {
+     "fig": "kalvo/chain",
+     "f": "g1"
+    },
+    {
+     "p": "Science uses the same international words everywhere: plasma, tokamak, physiciens, projet.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "five",
+   "title": "Five strategies",
+   "left": [
+    {
+     "p": "1. Start with what is easy: title, place, names, dates, numbers.",
+     "f": false
+    },
+    {
+     "p": "2. Use look-alike words in English, Swedish or Finnish. Read them aloud if the spelling hides them.",
+     "f": false
+    },
+    {
+     "p": "3. Use word endings.",
+     "f": false
+    },
+    {
+     "p": "4. Guess from the context: what does the sentence need?",
+     "f": false
+    },
+    {
+     "p": "5. Skip what you do not need.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "first",
+   "title": "First look: names and numbers",
+   "left": [
+    {
+     "p": "**Fusion nucléaire : record de durée à Cadarache**",
+     "f": false
+    },
+    {
+     "p": "Saint-Paul-lez-Durance (Bouches-du-Rhône). Le 12 février 2025, dans leur tokamak WEST, installé au centre de Cadarache, les physiciens du CEA ont maintenu un plasma pendant 1 337 secondes, soit plus de 22 minutes. Selon le CEA, ils ont battu un record mondial de durée : c’est 25 % de plus que le record du tokamak chinois EAST, établi quelques semaines plus tôt.",
+     "f": false
+    },
+    {
+     "p": "**Read only the names and numbers. What is the text about?** A fusion record: WEST held a plasma for 1,337 seconds.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "plasma",
+   "title": "Magnets from context",
+   "left": [
+    {
+     "p": "Un plasma est un gaz très chaud, à plusieurs dizaines de millions de degrés. Aucun matériau ne résiste à cette température : la machine utilise donc des aimants très puissants pour garder le plasma loin des parois.",
+     "f": false
+    },
+    {
+     "p": "**What are aimants? What must they do?**",
+     "f": "g1"
+    },
+    {
+     "p": "They hold a hot gas away from the walls, so they must be magnets.",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "iter",
+   "title": "The ITER paragraph",
+   "left": [
+    {
+     "p": "Selon les chercheurs, ce résultat est important pour ITER, le grand projet international construit juste à côté. Sept membres participent au projet : la Chine, l’Union européenne, l’Inde, le Japon, la Corée, la Russie et les États-Unis. Leur objectif : produire 500 mégawatts de puissance de fusion avec seulement 50 mégawatts de chauffage. Attention : ITER ne produira pas d’électricité. C’est une expérience scientifique.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/power",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "site",
+   "title": "The worksite",
+   "left": [
+    {
+     "p": "Le chantier avance. En juillet 2026, les équipes ont installé le sixième des neuf modules qui forment le cœur de la machine, avec presque six mois d’avance sur le calendrier. Selon le calendrier actuel, les premières expériences scientifiques commenceront en 2034.",
+     "f": false
+    },
+    {
+     "p": "**What is le chantier? Which words tell you?**",
+     "f": "g1"
+    },
+    {
+     "p": "A construction site: it moves forward, and teams installed modules there.",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "vertaa",
+   "id": "truefalse",
+   "title": "Vrai or faux?",
+   "left": [
+    {
+     "p": "**The earlier record was set in Japan.**",
+     "f": false
+    },
+    {
+     "p": "Faux: le record du tokamak chinois EAST. It was set in China.",
+     "f": true
+    },
+    {
+     "p": "**ITER will produce electricity for Provence.**",
+     "f": "g1"
+    },
+    {
+     "p": "Faux: ITER ne produira pas d’électricité. It is a scientific experiment.",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "actuel",
+   "title": "A look-alike",
+   "left": [
+    {
+     "p": "The text ends: « Selon le calendrier actuel … » **What does actuel mean?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "actual, real"
+      },
+      {
+       "text": "current, present",
+       "right": true
+      },
+      {
+       "text": "accurate, exact"
+      }
+     ]
+    },
+    {
+     "p": "Actuel is a false friend: le calendrier actuel is the current schedule. Actuellement means currently, not actually.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "friends",
+   "title": "False friends",
+   "left": [
+    {
+     "symbols": [
+      [
+       "actuel",
+       "current"
+      ],
+      [
+       "éventuellement",
+       "possibly (not eventually)"
+      ],
+      [
+       "une expérience",
+       "an experiment, or an experience"
+      ],
+      [
+       "un milliard",
+       "a billion, $10^{9}$ (not a million)"
+      ],
+      [
+       "un billion",
+       "a trillion, $10^{12}$"
+      ],
+      [
+       "une librairie",
+       "a bookshop (not a library)"
+      ],
+      [
+       "le calendrier",
+       "a calendar, but also a schedule"
+      ]
+     ],
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "endings",
+   "title": "Word endings",
+   "left": [
+    {
+     "p": "Many French endings have a regular English partner.",
+     "f": false
+    },
+    {
+     "p": "**What does réacteur mean?** Reactor.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/endings",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "summary",
+   "title": "Partial is real",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Partial comprehension is real comprehension:** the topic, the facts and the numbers are already most of a news text.",
+     "f": false
+    }
+   ],
+   "pen": false,
+   "layout": "hero"
+  }
+ ]
+}

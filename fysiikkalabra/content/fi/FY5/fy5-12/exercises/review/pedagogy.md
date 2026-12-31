@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c386c25745bef1d1
+CONTENT-HASH: 4519e074ba07c52a
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: the loudspeaker task's part c) now says odd multiples also weaken the sound and shows 510 Hz as one and a half wavelengths; a student can follow it.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+- Batch delta review: Judged L153 and L176 feedback against tasks L2-02 and L2-04 (clearer, answer not disclosed) and the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

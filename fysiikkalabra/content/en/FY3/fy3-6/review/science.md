@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 33477a634bdbe196
+CONTENT-HASH: 0cf3e2e02ad141da
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Muuttui vain figures.json-tiedoston suomenkielinen avain; englanninkielinen vaihtoteksti (noin viisi kertaa) on ennallaan ja oikein: 4190/800 = 5,2.
+Round 6: instruction of experiment 2. Only the mass of the hot water varies; the example masses give 40.0, 55.0 and 63.1 °C, and the mean of the initial temperatures, 55 °C, comes at 0.50 kg. "At least two masses" matches min = 2. Same as the Finnish.

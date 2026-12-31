@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ad0d50bf6f63c969
+CONTENT-HASH: 9610f0ea24837133
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json selitystehtävän kriteeri — "Vastaus käyttää omaa simulaation lukemien riviä" on kömpelö — "Vastaus käyttää yhtä riviä omista simulaation lukemista."
+(none)
 
 ## Checked
-- batch delta review: sim-390 and sim-t25/t50/t100-390 (shorter v and p arrows stay inside and readable), figs 1–5, 8, fig-row-1280; changed text judged in the diff.
+- delta review, B 1220: item 37 (inquiry.json exp-3 intro): language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

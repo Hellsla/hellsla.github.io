@@ -588,7 +588,7 @@
         },
         {
           "text": "Equal at all voltages, because the light stays the same.",
-          "feedback": "The light brings the same power, but the power $UI$ that becomes electricity depends on the operating point. The graph shows that the area of the rectangle $U \\cdot I$ varies from zero to its greatest value at about $5\\,\\text{V}$."
+          "feedback": "The light brings the same power, but the power $UI$ at which radiant energy is converted into electrical energy depends on the operating point. The graph shows that the area of the rectangle $U \\cdot I$ varies from zero to its greatest value at about $5\\,\\text{V}$."
         }
       ]
     },

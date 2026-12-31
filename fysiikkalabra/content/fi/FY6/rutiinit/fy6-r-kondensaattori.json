@@ -37,7 +37,7 @@
    "kysymys": "Millä jännitteellä eriste pettää? Vastaa kilovoltteina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E_\\text{max}={{E}}\\,\\text{MV/m}$ ja $d={{d}}\\,\\text{mm}$. Kysytty: läpilyöntijännite $U_\\text{max}$.",
-    "**Periaate.** Eriste pettää, kun kentänvoimakkuus ylittää läpilyöntilujuuden.",
+    "**Periaate.** Eriste pettää, kun sähkökentän voimakkuus ylittää läpilyöntilujuuden.",
     "**Kaava.** $U_\\text{max}=E_\\text{max}d$",
     "**Muunnos.** $1\\,\\text{MV/m}\\cdot 1\\,\\text{mm}=10^{6}\\,\\tfrac{\\text{V}}{\\text{m}}\\cdot 10^{-3}\\,\\text{m}=1\\,\\text{kV}$",
     "**Sijoitus.** $U_\\text{max}={{E}}\\,\\text{MV/m}\\cdot {{d}}\\,\\text{mm}$",

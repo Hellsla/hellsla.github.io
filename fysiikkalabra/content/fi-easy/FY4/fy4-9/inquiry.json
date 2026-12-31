@@ -268,7 +268,7 @@
       "type": "experiment",
       "title": "Koe 3: kärryn massa",
       "optional": true,
-      "intro": "Tutki vielä massan vaikutusta. Alkutilassa alkunopeus on $2{,}0\\,\\text{m/s}$, puskuri on keskikova ja kärry pysähtyy. Muuta vain kärryn massaa. Miten impulssi riippuu massasta, kun nopeus pysyy samana?",
+      "intro": "Tutki vielä massan vaikutusta. Alkutilassa alkunopeus on $2{,}0\\,\\text{m/s}$, puskuri on keskikova ja kärry pysähtyy. Muuta vain kärryn massaa. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun kärry on pysähtynyt. Miten impulssi riippuu massasta, kun nopeus pysyy samana?",
       "initial": {
         "v1": 2,
         "puskuri": "keski",

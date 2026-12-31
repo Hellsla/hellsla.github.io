@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff2de421c4b5ba65
+CONTENT-HASH: 8c927d3cd16787d3
 
 ## Blocking
 None.
@@ -8,9 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta review: the diff and the tasks it touches read; hash the same at the start and the end.
-- Changed answers recomputed with my own formulas: L2-03 ratio 3.20, L3-02 sum 0.1522 V, L3-05 difference 2.90 ohm, range limits 11.2 / 29.25 / 209 mV. All agree.
-- 0.15 A lies on a grid line of the figure (0.05 A grid); the battery-voltage explanation is taught in the lesson's text.
-- Mistake values are the results of the errors their feedback names (percent part alone, rounded limits).
-- Answers, tolerances, units and mistake values compared by script in fi, fi-easy and en: identical.
-- answers.py run; answers of tasks outside the diff were printed, not recomputed.
+- Batch delta review of the FY6 language pass, second round: rows 14, 22, 31-33, 35, 37, 39: on OL the current is cut first, then the lead and the selector are moved to the larger range, in agreement with the correct option; the voltmeter in series shows 9.0 V.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The rest stands on the previous PASS and was not read again.

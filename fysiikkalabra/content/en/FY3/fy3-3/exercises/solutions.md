@@ -147,7 +147,7 @@ $$\begin{aligned}
 \Delta\theta_4 &= 54.4 - 48.6 = 5.8\,\text{K} \\
 \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10.1\,\text{K}}{5.8\,\text{K}} = 1.741
 \end{aligned}$$
-**Answer:** $1.7$ times, two significant figures like the drops $10.1\,\text{K}$ and $5.8\,\text{K}$. Explanation: at the start the water is $60.0\,\text{K}$ warmer than the room and at the end only $28.6\,\text{K}$ warmer.
+**Answer:** $1.7$ times, two significant figures like the drop $5.8\,\text{K}$. Explanation: at the start the water is $60.0\,\text{K}$ warmer than the room and at the end only $28.6\,\text{K}$ warmer.
 
 When the temperature difference to the room gets smaller, the drop slows down: in the first hour the drop is $10.1 : 60.0 \approx 0.17$ and in the last hour $5.8 : 34.4 \approx 0.17$ of the temperature difference at the start of the hour.
 

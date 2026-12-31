@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: cf37b8491c3e27e0
+CONTENT-HASH: d1f8258e46f9569f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: tighter binding agrees with 7.07 against 1.11 and 2.83 MeV; tracer part recomputed, 280 MBq x 2^(270/109.8) = 1540 MBq, matches the key.
+- batch delta review: "thickness" / "paksuus" names the compared quantity correctly; 35 mm is thicker than the calculated 32 mm, so the advice is on the safe side.

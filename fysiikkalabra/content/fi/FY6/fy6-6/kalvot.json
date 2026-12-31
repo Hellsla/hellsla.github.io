@@ -193,7 +193,7 @@
    "id": "koe1",
    "title": "Sarjaan: seuraa tehoja ja lämpötiloja",
    "poster": "kalvo/series",
-   "notes": "Kytkentä: sarjaan, $U = 12\\,\\text{V}$, $R_1 = 4\\,\\Omega$, $R_2 = 8\\,\\Omega$. Käynnistä. Vaihda sitten $R_2$ arvoon $16\\,\\Omega$ ja kysy ennuste ensin. Malli jättää lämpöhäviöt huomiotta."
+   "notes": "Kytkentä: sarjaan, $U = 12\\,\\text{V}$, $R_1 = 4\\,\\Omega$, $R_2 = 8\\,\\Omega$. Käynnistä. Kysy sitten ennuste ja vaihda vasta sen jälkeen vastuksen $R_2$ arvoksi $16\\,\\Omega$. Malli jättää lämpöhäviöt huomiotta."
   },
   {
    "type": "ennusta",
@@ -228,7 +228,7 @@
   {
    "type": "kokeile",
    "id": "koe2", "start": {"Kytkentä": "rinnan"},
-   "title": "Rinnan: valitse kytkennäksi rinnan",
+   "title": "Rinnan: seuraa tehoja ja lämpötiloja",
    "poster": "kalvo/parallel",
    "notes": "Vaihda kytkentä rinnan ja käynnistä. Vertaa tehopalkkeja ja lämpötiloja sarjaankytkentään. Vastusten tehot ovat yhteensä lähteen teho."
   },
@@ -265,7 +265,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Vastukset $4\\,\\Omega$ ja $8\\,\\Omega$ ovat sarjassa $12\\,\\text{V}$:n lähteessä. Opiskelija laskee vastuksen $8\\,\\Omega$ tehon:",
+     "p": "Vastukset $4\\,\\Omega$ ja $8\\,\\Omega$ on kytketty sarjaan $12\\,\\text{V}$:n lähteeseen. Opiskelija laskee vastuksen $8\\,\\Omega$ tehon:",
      "f": false
     },
     {
@@ -402,7 +402,7 @@
      "p": "Johto: $P = 0{,}050\\,\\Omega \\cdot (3{,}9\\,\\text{A})^2 \\approx {n:hook-cord-P:1}\\,\\text{W}$, koko johdon pituudelle."
     },
     {
-     "p": "Lankaan tuleva teho on **yli tuhat kertaa** suurempi: $59\\,\\Omega : 0{,}050\\,\\Omega \\approx {n:ratio:2}$."
+     "p": "Lankaan tuleva teho on **yli tuhatkertainen** johdon tehoon verrattuna: $59\\,\\Omega : 0{,}050\\,\\Omega \\approx {n:ratio:2}$."
     },
     {
      "p": "Sama virta, $P = RI^2$: **suuri resistanssi** saa suuren tehon. Siksi lanka hehkuu ja johto pysyy viileänä."

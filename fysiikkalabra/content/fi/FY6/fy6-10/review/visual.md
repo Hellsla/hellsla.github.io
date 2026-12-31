@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1ea1ab318c1e1a26
+CONTENT-HASH: 835f3b163ab71f15
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-10-sim-390, fig-1–15, 18-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Koe 2 with its Ydintehtävä tag, outside the closed box.
+Batch delta review of the FY6 language pass: inquiry prompts fy6-10/39 and /40; both earlier findings are fixed. The rest stands on the earlier reviews.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

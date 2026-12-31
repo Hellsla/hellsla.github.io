@@ -1,12 +1,12 @@
 ## fy6-2-L1-01
 **Annettu:** lukema $U = 12{,}46\,\text{V}$ alueella $20\,\text{V}$, resoluutio $r = 0{,}01\,\text{V}$, virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$
 **Kysytty:** lukeman virheraja $\Delta U$ voltteina
-**Periaate:** Valmistajan ilmoittama virheraja koostuu kahdesta osasta: osuudesta lukemasta ja muutamasta viimeisen numeron askeleesta. Yksi ”numero” tarkoittaa alueen resoluutiota eli pienintä askelta, jonka näyttö voi ottaa, tässä $0{,}01\,\text{V}$.
+**Periaate:** Valmistajan ilmoittama virheraja koostuu kahdesta osasta: osuudesta lukemasta ja muutamasta viimeisen numeron askeleesta. Yksi ”numero” tarkoittaa alueen resoluutiota eli pienintä askelta, jolla näytön lukema voi muuttua, tässä $0{,}01\,\text{V}$.
 **Kaava:** $\Delta U = p \cdot U + n \cdot r$
 **Muunnokset:** $p = 0{,}5\,\% = 0{,}005$; muita muunnoksia ei tarvita, koska lukema ja resoluutio ovat voltteina.
 **Sijoitus:** $\Delta U = 0{,}005 \cdot 12{,}46\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}0623\,\text{V} + 0{,}02\,\text{V} = 0{,}0823\,\text{V}$
 **Vastaus:** $0{,}08\,\text{V}$, yksi merkitsevä numero, koska virheraja pyöristetään kuten virhearvio (laskimen arvo $0{,}0823\,\text{V}$).
-**Järkevyys:** Prosenttiosa on noin puolet sadasosasta $12\,\text{V}$:sta eli noin $0{,}06\,\text{V}$, ja kaksi askelta lisää $0{,}02\,\text{V}$: yhteensä noin $0{,}08\,\text{V}$. Virheraja on alle prosentti lukemasta, mikä sopii hyvään mittariin.
+**Järkevyys:** Prosenttiosa on noin puolet $12\,\text{V}$:n sadasosasta eli noin $0{,}06\,\text{V}$, ja kaksi askelta lisää $0{,}02\,\text{V}$: yhteensä noin $0{,}08\,\text{V}$. Virheraja on alle prosentti lukemasta, mikä sopii hyvään mittariin.
 
 ## fy6-2-L1-02
 **Annettu:** lukema $I = 146{,}3\,\text{mA}$ alueella $200\,\text{mA}$, resoluutio $r = 0{,}1\,\text{mA}$, virheraja $\pm(1{,}0\,\% + 2\ \text{numeroa})$
@@ -23,7 +23,7 @@
 **Kysytty:** suhteellinen virheraja $s$ prosentteina
 **Periaate:** Suhteellinen virheraja kertoo, kuinka suuri osa lukemasta virheraja on. Se tekee erisuuruisten mittausten tarkkuuden vertailukelpoiseksi.
 **Kaava:** $s = \dfrac{\Delta U}{U}$
-**Muunnokset:** Ei tarvita: kummatkin ovat voltteina, ja yksikkö supistuu. Tulos kerrotaan sadalla, jotta se saadaan prosentteina.
+**Muunnokset:** Ei tarvita: molemmat ovat voltteina, ja yksikkö supistuu. Tulos kerrotaan sadalla, jotta se saadaan prosentteina.
 **Sijoitus:** $s = \dfrac{0{,}06\,\text{V}}{8{,}00\,\text{V}} = 0{,}0075 = 0{,}75\,\%$
 **Vastaus:** $0{,}8\,\%$, yksi merkitsevä numero kuten virherajassa $0{,}06\,\text{V}$.
 **Järkevyys:** Prosentti $8\,\text{V}$:sta olisi $0{,}08\,\text{V}$; virheraja $0{,}06\,\text{V}$ on vähän pienempi, joten tuloksen on oltava vähän alle $1\,\%$, ja $0{,}8\,\%$ on.
@@ -71,7 +71,7 @@
 ## fy6-2-L2-03
 **Annettu:** alueella $2\,\text{V}$ lukema $U_2 = 1{,}234\,\text{V}$ ja resoluutio $r_2 = 0{,}001\,\text{V}$; alueella $20\,\text{V}$ lukema $U_{20} = 1{,}23\,\text{V}$ ja resoluutio $r_{20} = 0{,}01\,\text{V}$; kummallakin virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$
 **Kysytty:** virherajojen suhde $\dfrac{\Delta U_{20}}{\Delta U_2}$ paljaana lukuna
-**Periaate:** Prosenttiosa on molemmilla alueilla lähes sama, koska lukema on sama. Ero syntyy numeroiden osuudesta: suuremmalla alueella viimeinen numero on kymmenen kertaa karkeampi.
+**Periaate:** Prosenttiosa on molemmilla alueilla lähes sama, koska lukema on sama. Ero syntyy numeroiden osuudesta: suuremmalla alueella viimeisen numeron askel on kymmenkertainen.
 **Kaava:** $$\begin{aligned} \Delta U &= p \cdot U + n \cdot r \\ \Delta U_{2} &= p \cdot U_{2} + n \cdot r_{2} \\ \Delta U_{20} &= p \cdot U_{20} + n \cdot r_{20} \\ \dfrac{\Delta U_{20}}{\Delta U_{2}} &= \dfrac{p \cdot U_{20} + n \cdot r_{20}}{p \cdot U_{2} + n \cdot r_{2}} \end{aligned}$$
 **Muunnokset:** $p = 0{,}5\,\% = 0{,}005$; jännitteet ovat voltteina.
 **Sijoitus:** $$\begin{aligned} \Delta U_2 &= 0{,}005 \cdot 1{,}234\,\text{V} \\ &+ 2 \cdot 0{,}001\,\text{V} \\ &= 0{,}00817\,\text{V} \end{aligned}$$ ja $\Delta U_{20} = 0{,}005 \cdot 1{,}23\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}02615\,\text{V}$, joten $\dfrac{\Delta U_{20}}{\Delta U_2} = \dfrac{0{,}02615\,\text{V}}{0{,}00817\,\text{V}} = 3{,}20$
@@ -89,19 +89,19 @@
 **Järkevyys:** Simulaatiossa sarjaan kytketty jännitemittari näytti pariston jännitteen $4{,}50\,\text{V}$, ja lamppu sammui. Lukema ei voi olla pariston jännitettä suurempi, ja koska virta on lähes nolla, se ei ole juuri sitä pienempikään.
 
 ## fy6-2-L3-01
-**Annettu:** mittarin yli jäävä jännite $1{,}0\,\text{mV}$ milliampeeria kohti alueella $200\,\text{mA}$, mittarin lukema $I = 97{,}8\,\text{mA}$, paristojen jännite $U_0 = 4{,}5\,\text{V}$, ihanteellinen paristo
+**Annettu:** mittarin yli jäävä jännite $1{,}0\,\text{mV}$ milliampeeria kohti alueella $200\,\text{mA}$, mittarin lukema $I = 97{,}8\,\text{mA}$, paristojen jännite $U_0 = 4{,}5\,\text{V}$, ideaalinen paristo
 **Kysytty:** mittarin yli jäävän jännitteen osuus $\dfrac{U_\text{m}}{U_0}$ prosentteina
 **Periaate:** Todellisen virtamittarin resistanssi ei ole nolla, joten mittarin yli jää pieni jännite. Käyttöohjeen mukaan se kasvaa samassa suhteessa kuin mittarin läpi kulkeva virta. Tämä jännite on poissa lampulta ja vastukselta, joten mittari pienentää piirin virtaa hieman.
 **Kaava:** $$\begin{aligned} U_\text{m} &= k \cdot I \\ \dfrac{U_\text{m}}{U_0} &= \dfrac{k \cdot I}{U_0} \end{aligned}$$ missä $k = 1{,}0\,\tfrac{\text{mV}}{\text{mA}}$
 **Muunnokset:** $U_0 = 4{,}5\,\text{V} = 4{,}5 \cdot 1000\,\text{mV} = 4500\,\text{mV}$
 **Sijoitus:** $U_\text{m} = 1{,}0\,\tfrac{\text{mV}}{\text{mA}} \cdot 97{,}8\,\text{mA} = 97{,}8\,\text{mV}$, joten $\dfrac{U_\text{m}}{U_0} = \dfrac{97{,}8\,\text{mV}}{4500\,\text{mV}} = 0{,}0217 = 2{,}17\,\%$
 **Vastaus:** $2{,}2\,\%$, kaksi merkitsevää numeroa kuten jännitehäviö $1{,}0\,\text{mV}$ milliampeeria kohti ja paristojen jännite $4{,}5\,\text{V}$.
-**Järkevyys:** Noin $100\,\text{mA}$ antaa noin $100\,\text{mV}$ eli $0{,}1\,\text{V}$, ja $0{,}1\,\text{V} : 4{,}5\,\text{V} \approx 0{,}022$. Mittari vie piiristä muutaman prosentin jännitteen, joten se pienentää virtaa saman verran: ilman mittaria virta olisi noin $100\,\text{mA}$, mikä sopii simulaation lukemiin $97{,}8\,\text{mA}$ ja $0{,}10\,\text{A}$.
+**Järkevyys:** Noin $100\,\text{mA}$ antaa noin $100\,\text{mV}$ eli $0{,}1\,\text{V}$, ja $0{,}1\,\text{V} : 4{,}5\,\text{V} \approx 0{,}022$. Mittarin yli jää muutama prosentti paristojen jännitteestä, joten se pienentää virtaa saman verran: ilman mittaria virta olisi noin $100\,\text{mA}$, mikä sopii simulaation lukemiin $97{,}8\,\text{mA}$ ja $0{,}10\,\text{A}$.
 
 ## fy6-2-L3-02
 **Annettu:** mittari A: lukema $U_\text{A} = 5{,}02\,\text{V}$, virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$; mittari B: lukema $U_\text{B} = 5{,}14\,\text{V}$, virheraja $\pm(1{,}5\,\% + 3\ \text{numeroa})$; molemmilla resoluutio $r = 0{,}01\,\text{V}$; lukemien ero $0{,}12\,\text{V}$
 **Kysytty:** virherajojen summa $\Delta U_\text{A} + \Delta U_\text{B}$ voltteina ja voidaanko eroa pitää todisteena viasta
-**Periaate:** Kummankin lukeman todellinen arvo on valmistajan mukaan oman virherajansa sisällä. Lukemat ovat sopusoinnussa, jos niiden välit menevät päällekkäin eli jos ero on pienempi kuin virherajojen summa. Silloin eroa ei voi osoittaa mittareiden vikaan liittyväksi.
+**Periaate:** Valmistajan mukaan todellinen arvo on kummankin lukeman virherajojen sisällä. Lukemat ovat sopusoinnussa, jos niiden välit menevät päällekkäin eli jos ero on pienempi kuin virherajojen summa. Silloin ero ei osoita, että jompikumpi mittari olisi viallinen.
 **Kaava:** $$\begin{aligned} \Delta U_\text{A} &= p_\text{A} \cdot U_\text{A} + n_\text{A} \cdot r \\ \Delta U_\text{B} &= p_\text{B} \cdot U_\text{B} + n_\text{B} \cdot r \\ \Delta U_\text{A} + \Delta U_\text{B} &= p_\text{A} \cdot U_\text{A} + n_\text{A} \cdot r \\ &\quad + p_\text{B} \cdot U_\text{B} + n_\text{B} \cdot r \end{aligned}$$
 **Muunnokset:** $p_\text{A} = 0{,}5\,\% = 0{,}005$ ja $p_\text{B} = 1{,}5\,\% = 0{,}015$; jännitteet ovat voltteina.
 **Sijoitus:** $\Delta U_\text{A} = 0{,}005 \cdot 5{,}02\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}0451\,\text{V}$ ja $\Delta U_\text{B} = 0{,}015 \cdot 5{,}14\,\text{V} + 3 \cdot 0{,}01\,\text{V} = 0{,}1071\,\text{V}$, joten $$\begin{aligned} &\Delta U_\text{A} + \Delta U_\text{B} \\ &= 0{,}0451\,\text{V} + 0{,}1071\,\text{V} \\ &= 0{,}1522\,\text{V} \end{aligned}$$
@@ -141,11 +141,11 @@ Silloin sama virta kulkee pariston, mittarin ja lampun läpi, ja mittari näytt�
 
 Mittaria ei liitetä lampun napojen väliin, koska niin kytketään jännitemittari ja virtamittarin pieni resistanssi aiheuttaisi oikosulun.
 
-Sitä ei myöskään liitetä pariston napojen väliin eikä jätetä johdoitta lampun viereen, sillä mittari mittaa vain oman johtimensa läpi kulkevan virran.
+Sitä ei myöskään liitetä pariston napojen väliin eikä jätetä johdoitta lampun viereen, sillä mittari mittaa vain sen virran, joka kulkee mittarin läpi.
 
 ## fy6-2-L1-07
 **Kysytty:** miksi jännitemittarin resistanssin pitää olla hyvin suuri.
-**Periaate:** Jännitemittari kytketään rinnalle, joten osa piirin virrasta kulkee mittarin kautta. Mittarin läpi kulkeva virta on sitä pienempi, mitä suurempi mittarin resistanssi on, ja virta pois komponentilta muuttaisi juuri sitä jännitettä, jota yritetään mitata.
+**Periaate:** Jännitemittari kytketään rinnalle, joten osa piirin virrasta kulkee mittarin kautta. Mittarin läpi kulkeva virta on sitä pienempi, mitä suurempi mittarin resistanssi on, ja mittarin kautta kulkeva virta on pois komponentilta ja muuttaa juuri sitä jännitettä, jota yritetään mitata.
 **Mallivastaus:** Kun jännitemittarin resistanssi on hyvin suuri, mittarin läpi kulkee vain hyvin pieni virta. Silloin mittari ei vie virtaa mitattavalta komponentilta eikä muuta piiriä, ja lukema on lähellä jännitettä, joka komponentilla oli ennen mittaria. Suuri resistanssi ei vahvista jännitettä, ei kasvata mittarin läpi kulkevaa virtaa eikä liity johtojen kuumenemiseen. Samasta syystä virtamittarin resistanssin pitää olla päinvastoin hyvin pieni.
 
 ## fy6-2-L1-08
@@ -174,9 +174,9 @@ $\Delta U_{200} = 0{,}005 \cdot 1{,}8\,\text{V} + 2 \cdot 0{,}1\,\text{V} = 0{,}
 ## fy6-2-L2-06
 **Kysytty:** mitä tehdään, kun virta-alueella $200\,\text{mA}$ mittarin näytössä lukee OL.
 **Periaate:** OL tarkoittaa, että mitattava arvo on yli valitun mittausalueen. Se ei ole vikailmoitus eikä tarkoita nollaa. Kun suuruusluokkaa ei tiedetä, mittaus aloitetaan suurimmalta alueelta ja siirrytään pienimmälle alueelle, jolle lukema mahtuu.
-**Mallivastaus:** Lampun virta on suurempi kuin $200\,\text{mA}$, joten valitaan suurempi virta-alue, virta katkaistaan tai piiri avataan, ja vasta sitten punainen johto siirretään suurille virroille tarkoitettuun liittimeen.
+**Mallivastaus:** Lampun virta on suurempi kuin $200\,\text{mA}$, joten tarvitaan suurempi virta-alue. Ensin virta katkaistaan tai piiri avataan. Vasta sitten punainen johto siirretään suurille virroille tarkoitettuun liittimeen ja valitsin käännetään suuremmalle alueelle.
 
-Kun lukema saadaan, alue voidaan vaihtaa pienimmäksi alueeksi, jolle lukema mahtuu, jotta virheraja pienenee.
+Kun lukema saadaan, voidaan siirtyä pienimmälle alueelle, jolle lukema mahtuu, jotta virheraja pienenee.
 
 Pienemmälle alueelle siirtyminen ei auttaisi, koska virta ylittää jo nykyisen alueen.
 
@@ -201,7 +201,7 @@ Toistaminen ei auttaisi, koska hajonta $0{,}03\,\text{V}$ on jo pieni ja virhera
 **Järkevyys:** Tulosväli $12{,}41$–$12{,}57\,\text{V}$ ei sisällä arvoa $12{,}60\,\text{V}$, mutta se on lähellä, joten akku on vain vähän vajaa. Virheraja $0{,}08\,\text{V}$ on lähes kolminkertainen hajonnan arvioon $0{,}03\,\text{V}$ nähden, joten mittarin oma virheraja hallitsee tulosta eikä lukemien toistaminen pienennä sitä.
 
 ## fy6-2-L3-04
-**Annettu:** esimerkkitilanne: jännitelähde $U_0 = 12{,}0\,\text{V}$ (ihanteellinen), vastukset $R_1 = R_2 = 1{,}0\,\text{M}\Omega$ peräkkäin, mittarin resistanssi $R_\text{m} = 10\,\text{M}\Omega$ vastuksen $R_2$ rinnalla; mittarin alueen $20\,\text{V}$ virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$, resoluutio $0{,}01\,\text{V}$
+**Annettu:** esimerkkitilanne: jännitelähde $U_0 = 12{,}0\,\text{V}$ (ideaalinen), vastukset $R_1 = R_2 = 1{,}0\,\text{M}\Omega$ peräkkäin, mittarin resistanssi $R_\text{m} = 10\,\text{M}\Omega$ vastuksen $R_2$ rinnalla; mittarin alueen $20\,\text{V}$ virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$, resoluutio $0{,}01\,\text{V}$
 **Kysytty:** a) $R_2$:n jännite ilman mittaria, b) mittarin näyttämä jännite $U$, c) mittarin aiheuttama jännitteen pieneneminen prosentteina (vastauslaatikkoon), d) vertailu virherajaan ja luotettavampi mittaus
 **Periaate:** Mittari on vastuksen $R_2$ rinnalla, joten ne ovat samassa jännitteessä $U$ ja mittarin läpi kulkeva virta on pois piirin muusta virrasta. Vastuksen $R_1$ läpi kulkeva virta on vastuksen $R_2$ ja mittarin virtojen summa. Jännitteet ovat samassa silmukassa: $U_1 + U = U_0$. Virta saadaan vastuksen jännitteestä ja resistanssista: $I = U : R$.
 **Kaava:** $$\begin{aligned} U_0 &= U_1 + U \\ U_1 &= R_1 I_1 \\ I_1 &= I_2 + I_\text{m} \\ I_2 &= \dfrac{U}{R_2} \\ I_\text{m} &= \dfrac{U}{R_\text{m}} \\ \dfrac{U_0 - U}{R_1} &= \dfrac{U}{R_2} + \dfrac{U}{R_\text{m}} \\ U_0 - U &= U \cdot \dfrac{R_1}{R_2} + U \cdot \dfrac{R_1}{R_\text{m}} \\ U_0 &= U \left(1 + \dfrac{R_1}{R_2} + \dfrac{R_1}{R_\text{m}}\right) \\ U &= \dfrac{U_0}{1 + \dfrac{R_1}{R_2} + \dfrac{R_1}{R_\text{m}}} \\ s &= \dfrac{U_\text{ilman} - U}{U_\text{ilman}} \end{aligned}$$
@@ -235,7 +235,7 @@ Opiskelijan päätelmä on väärä: ero nimellisarvoon on $2{,}3\,\Omega$, mik�
 
 Raportissa pitää antaa tulos virherajoineen ja pyöristää tulos virherajan mukaan, eikä kirjoittaa viittä merkitsevää numeroa ilman virherajaa.
 
-Jännitemittarin virta on $4{,}52\,\text{V} : 10\,\text{M}\Omega = 0{,}45\,\mu\text{A}$, mikä on vain $0{,}001\,\%$ virrasta $38{,}4\,\text{mA}$, joten sen voi jättää huomiotta (suuri mittarin resistanssi verrattuna vastukseen $118\,\Omega$).
+Jännitemittarin virta on $4{,}52\,\text{V} : 10\,\text{M}\Omega = 0{,}45\,\mu\text{A}$, mikä on vain $0{,}001\,\%$ virrasta $38{,}4\,\text{mA}$, joten sen voi jättää huomiotta (mittarin resistanssi on hyvin suuri vastuksen resistanssiin $118\,\Omega$ verrattuna).
 **Järkevyys:** Jännitteen ja virran suhteelliset virherajat ovat noin yksi ja puolitoista prosenttia, joten niiden summa on noin kaksi ja puoli prosenttia, ja $2{,}5\,\%$ luvusta $118\,\Omega$ on noin $3\,\Omega$. Nimellisarvo $120\,\Omega$ poikkeaa mittaustuloksesta noin $2\,\%$ ($2{,}29\,\Omega : 117{,}71\,\Omega = 1{,}95\,\%$), mikä on pienempi kuin $2{,}5\,\%$.
 
 ## fy6-2-L2-08
@@ -267,7 +267,7 @@ Oikea vastaus on rivi 3.
 **Annettu:** kuva: näytön lukema $U = 1{,}37\,\text{V}$ ja valitsin alueella $20\,\text{V}$; virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$
 **Kysytty:** lukeman virheraja $\Delta U$ voltteina
 **Periaate:** Valmistajan virheraja on osuus lukemasta lisättynä kahdella viimeisen numeron askeleella. Lukema ja alue luetaan kuvasta, koska resoluutio riippuu alueesta.
-**Kuvaajan lukeminen:** Näytössä on $1{,}37\,\text{V}$, eli lukema on $U = 1{,}37\,\text{V}$. Valitsimen osoitin on alueella $20\,\text{V}$, ja näytössä on kaksi desimaalia, joten viimeisen numeron askel eli resoluutio on $r = 0{,}01\,\text{V}$.
+**Kuvan lukeminen:** Näytössä on $1{,}37\,\text{V}$, eli lukema on $U = 1{,}37\,\text{V}$. Valitsimen osoitin on alueella $20\,\text{V}$, ja näytössä on kaksi desimaalia, joten viimeisen numeron askel eli resoluutio on $r = 0{,}01\,\text{V}$.
 **Kaava:** $\Delta U = p \cdot U + n \cdot r$
 **Muunnokset:** $p = 0{,}5\,\% = 0{,}005$. Kaikki jännitteet ovat voltteina.
 **Sijoitus:** $\Delta U = 0{,}005 \cdot 1{,}37\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}00685\,\text{V} + 0{,}02\,\text{V} = 0{,}02685\,\text{V}$
@@ -278,9 +278,9 @@ Oikea vastaus on rivi 3.
 **Annettu:** kuva: lukema $U = 1{,}37\,\text{V}$ alueella $20\,\text{V}$; valmistajan arvo $U_0 = 1{,}45\,\text{V}$; virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$
 **Kysytty:** suhde $\dfrac{U_0 - U}{\Delta U}$ puhtaana lukuna ja johtopäätös
 **Periaate:** Lukema on sopusoinnussa nimellisarvon kanssa, jos arvojen ero on enintään lukeman virheraja. Siksi eroa verrataan virherajaan.
-**Kuvaajan lukeminen:** Näytön lukema on $U = 1{,}37\,\text{V}$ ja valitsin on alueella $20\,\text{V}$, joten resoluutio on $r = 0{,}01\,\text{V}$ (kaksi desimaalia).
+**Kuvan lukeminen:** Näytön lukema on $U = 1{,}37\,\text{V}$ ja valitsin on alueella $20\,\text{V}$, joten resoluutio on $r = 0{,}01\,\text{V}$ (kaksi desimaalia).
 **Kaava:** $$\begin{aligned} \Delta U &= p \cdot U + n \cdot r \\ q &= \dfrac{U_0 - U}{\Delta U} \end{aligned}$$
 **Muunnokset:** $p = 0{,}5\,\% = 0{,}005$. Kaikki jännitteet ovat voltteina.
 **Sijoitus:** $\Delta U = 0{,}005 \cdot 1{,}37\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}02685\,\text{V}$ ja ero $U_0 - U = 1{,}45\,\text{V} - 1{,}37\,\text{V} = 0{,}08\,\text{V}$, joten $\dfrac{0{,}08\,\text{V}}{0{,}02685\,\text{V}} = 2{,}98$
-**Vastaus:** noin $3{,}0$ kertaa. Ero on kolminkertainen virherajaan nähden eli suurempi kuin virheraja, joten lukema ei ole sopusoinnussa valmistajan arvon kanssa. Mittarin virheraja ei selitä eroa.
+**Vastaus:** noin $3{,}0$-kertainen. Ero on siis suurempi kuin virheraja, joten lukema ei ole sopusoinnussa valmistajan arvon kanssa. Mittarin virheraja ei selitä eroa.
 **Järkevyys:** Lukeman virheraja antaa välin $1{,}34\,\text{V}$–$1{,}40\,\text{V}$, ja $1{,}45\,\text{V}$ on sen ulkopuolella, mikä sopii suhteeseen $3{,}0 > 1$. Syy voi olla esimerkiksi lampun käyttö eri jännitteellä kuin nimellisarvo, ei mittari.

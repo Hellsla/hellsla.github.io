@@ -56,7 +56,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Kun paristosta ei oteta virtaa, koska silloin sisäisessä resistanssissa ei synny jännitehäviötä.",
+      "answer": "Kun paristosta ei oteta virtaa, koska silloin sisäisen resistanssin jännite on nolla.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -69,7 +69,7 @@
           "feedback": "Silloin lähdejännite todella jakautuu tasan, mutta juuri siksi napajännite on vain puolet lähdejännitteestä. Napajännite on lähdejännitteen suuruinen vasta, kun virtaa ei kulje."
         },
         {
-          "text": "Kun paristosta ei oteta virtaa, koska silloin sisäisessä resistanssissa ei synny jännitehäviötä.",
+          "text": "Kun paristosta ei oteta virtaa, koska silloin sisäisen resistanssin jännite on nolla.",
           "feedback": "Oikein: napajännite on $U = E - R_\\text{s} I$, ja kun $I = 0$, sisäisessä resistanssissa ei jännite laske. Siksi vain ilman kuormaa jännitemittari näyttää lähdejännitteen.",
           "correct": true
         },
@@ -152,7 +152,7 @@
       "unit": "W",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 6.75, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"},
+        {"value": 6.75, "feedback": "Paristolla on sisäinen resistanssi. Miten se vaikuttaa virtaan?"},
         {"value": 4.5, "feedback": "Tämä on pariston kehittämä teho. Kaikki siitä ei päädy lamppuun."}
       ]
     },
@@ -165,7 +165,7 @@
       "unit": "A",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.25, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"},
+        {"value": 1.25, "feedback": "Paristolla on sisäinen resistanssi. Miten se vaikuttaa virtaan?"},
         {"value": 1.111, "feedback": "Sarjassa on kaksi paristoa. Kuinka monen sisäisen resistanssin läpi virta kulkee?"}
       ]
     },
@@ -271,7 +271,7 @@
     {
       "id": "fy6-8-L2-07",
       "level": 2,
-      "text": "Oppilas mittaa paristoa jännitemittarilla, joka on kytketty pariston napoihin ilman kuormaa. Mittari näyttää $1{,}58\\,\\text{V}$ (esimerkkiaineisto). Oppilas päättelee: ”Napajännite on sama kuin pariston lähdejännite, joten pariston sisäinen resistanssi on nolla.”\n\nMikä väite oppilaan päätelmästä on oikein?",
+      "text": "Opiskelija mittaa paristoa jännitemittarilla, joka on kytketty pariston napoihin ilman kuormaa. Mittari näyttää $1{,}58\\,\\text{V}$ (esimerkkiaineisto). Opiskelija päättelee: ”Napajännite on sama kuin pariston lähdejännite, joten pariston sisäinen resistanssi on nolla.”\n\nMikä seuraavista väitteistä arvioi päätelmää oikein?",
       "kind": [
         "experiment",
         "error"
@@ -398,7 +398,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.9474, "feedback": "Yksi paristo on väärin päin. Vaikuttaako sen lähdejännite samaan suuntaan kuin muiden?"},
-        {"value": 0.375, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"}
+        {"value": 0.375, "feedback": "Paristolla on sisäinen resistanssi. Miten se vaikuttaa virtaan?"}
       ]
     },
     {
@@ -412,7 +412,7 @@
     {
       "id": "fy6-8-L3-04",
       "level": 3,
-      "text": "Saman mallin paristojen napajännite mitattiin eri kuormitusvirroilla, kun paristo oli uusi ja kun se oli ikääntynyt (esimerkkiaineisto). Piirrä kummankin pariston mittauspisteistä $(I, U)$-kuvaaja ja sovita pisteisiin suorat.\n\na) Määritä kummankin pariston lähdejännite ja sisäinen resistanssi.\n\nb) Ikääntynyt paristo kytketään vastukseen, jonka resistanssi on $2{,}0\\,\\Omega$. Kuinka monta prosenttia pariston kehittämästä sähkötehosta muuttuu pariston itsensä sisäenergiaksi? Vertaa uuteen paristoon samalla kuormalla.\n\nc) Laske ikääntyneen pariston vastukseen siirtämä teho, kun vastuksen resistanssi on $0{,}55\\,\\Omega$, $1{,}1\\,\\Omega$, $2{,}2\\,\\Omega$ ja $4{,}4\\,\\Omega$. Millä näistä teho on suurin, ja kuinka suuri osa kehitetystä tehosta silloin lämmittää paristoa?\n\nVastauslaatikkoon tulee b)-kohdan tulos ikääntyneelle paristolle.",
+      "text": "Kahden samanmallisen pariston, uuden ja ikääntyneen, napajännite mitattiin eri kuormitusvirroilla (esimerkkiaineisto). Piirrä kummankin pariston mittauspisteistä $(I, U)$-kuvaaja ja sovita pisteisiin suorat.\n\na) Määritä kummankin pariston lähdejännite ja sisäinen resistanssi.\n\nb) Ikääntynyt paristo kytketään vastukseen, jonka resistanssi on $2{,}0\\,\\Omega$. Kuinka monta prosenttia pariston kehittämästä sähköenergiasta muuttuu pariston itsensä sisäenergiaksi? Vertaa uuteen paristoon samalla kuormalla.\n\nc) Laske ikääntyneen pariston vastukseen siirtämä teho, kun vastuksen resistanssi on $0{,}55\\,\\Omega$, $1{,}1\\,\\Omega$, $2{,}2\\,\\Omega$ ja $4{,}4\\,\\Omega$. Millä näistä teho on suurin, ja kuinka suuri osa kehitetystä tehosta silloin lämmittää paristoa?\n\nVastauslaatikkoon tulee b)-kohdan tulos ikääntyneelle paristolle.",
       "kind": [
         "data",
         "graph",
@@ -460,7 +460,7 @@
     {
       "id": "fy6-8-L3-05",
       "level": 3,
-      "text": "Oppilas määritti neljän AA-pariston ryhmän sisäisen resistanssin ja oikosulkuvirran mittaamalla virran ja jännitteen kuudella kuormalla (esimerkkiaineisto). Jännitemittari oli kytketty kuormitusvastuksen napoihin, ja paristoryhmän ja vastuksen välisten johtimien yhteenlaskettu resistanssi on erikseen mitattuna $0{,}30\\,\\Omega$.\n\nOppilas sovitti pisteisiin suoran, sai kulmakertoimen itseisarvoksi $1{,}1\\,\\Omega$ ja päätteli: ”Sisäinen resistanssi on $1{,}1\\,\\Omega$, joten oikosulkuvirta on $E : 1{,}1\\,\\Omega = 5{,}6\\,\\text{A}$.”\n\na) Piirrä mittauspisteistä kuvaaja, sovita suora ja lue sen avulla paristoryhmän lähdejännite $E$.\n\nb) Selitä, miksi oppilaan sisäinen resistanssi on liian suuri, ja laske paristoryhmän oikea sisäinen resistanssi.\n\nc) Laske paristoryhmän oikea oikosulkuvirta, kun navat yhdistetään suoraan ilman johtimia. Miten mittaus olisi pitänyt tehdä, jotta johtimet eivät vaikuta tulokseen?\n\nVastauslaatikkoon tulee c)-kohdan oikosulkuvirta.",
+      "text": "Opiskelija määritti neljän AA-pariston ryhmän sisäisen resistanssin ja oikosulkuvirran mittaamalla virran ja jännitteen kuudella kuormalla (esimerkkiaineisto). Jännitemittari oli kytketty kuormitusvastuksen napoihin, ja paristoryhmän ja vastuksen välisten johtimien yhteenlaskettu resistanssi on erikseen mitattuna $0{,}30\\,\\Omega$.\n\nOpiskelija sovitti pisteisiin suoran, sai kulmakertoimen itseisarvoksi $1{,}1\\,\\Omega$ ja päätteli: ”Sisäinen resistanssi on $1{,}1\\,\\Omega$, joten oikosulkuvirta on $E : 1{,}1\\,\\Omega = 5{,}6\\,\\text{A}$.”\n\na) Piirrä mittauspisteistä kuvaaja, sovita suora ja lue sen avulla paristoryhmän lähdejännite $E$.\n\nb) Selitä, miksi opiskelijan sisäinen resistanssi on liian suuri, ja laske paristoryhmän oikea sisäinen resistanssi.\n\nc) Laske paristoryhmän oikea oikosulkuvirta, kun navat yhdistetään suoraan ilman johtimia. Miten mittaus olisi pitänyt tehdä, jotta johtimet eivät vaikuta tulokseen?\n\nVastauslaatikkoon tulee c)-kohdan oikosulkuvirta.",
       "kind": [
         "data",
         "graph",

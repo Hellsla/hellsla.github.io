@@ -151,7 +151,7 @@
      "id": "i",
      "kind": "choice",
      "points": 2,
-     "text": "Kaksi samankokoista kuulaa, joiden massat ovat $0{,}2\\,\\text{kg}$ ja $2\\,\\text{kg}$, pudotetaan levosta yhtä aikaa. Ilmanvastus on merkityksetön. Mikä pitää paikkansa $0{,}5\\,\\text{s}$ kuluttua?",
+     "text": "Kaksi samankokoista kuulaa, joiden massat ovat $0{,}2\\,\\text{kg}$ ja $2\\,\\text{kg}$, pudotetaan levosta yhtä aikaa. Ilmanvastus on merkityksetön. Mikä pitää paikkansa $0{,}5\\,\\text{s}$:n kuluttua?",
      "options": [
       "Raskaamman kuulan nopeus on $10$ kertaa kevyemmän nopeus.",
       "Raskaamman kuulan nopeus on vähän suurempi.",
@@ -659,7 +659,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa.",
+       "text": "Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa mitatusta tiheydestä.",
        "detail": "Myös kupari hyväksytään, jos se perustellaan mittausepävarmuudella.",
        "tag": "math",
        "points": 1
@@ -704,7 +704,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Messingin $8{,}5\\,\\text{g/cm}^3$ on juuri välin ulkopuolella: messinki on epätodennäköinen mutta niukasti, ja varma erottelu vaatisi tarkemman mittauksen."
+       "detail": "Messingin tiheys $8{,}5\\,\\text{g/cm}^3$ on juuri välin ulkopuolella: messinki on epätodennäköinen, mutta ero välin ylärajaan on pieni, ja varma erottelu vaatisi tarkemman mittauksen."
       }
      ]
     },
@@ -756,7 +756,7 @@
      "id": "a",
      "kind": "graph",
      "points": 6,
-     "text": "Piirrä molempien kappaleiden $(t, v)$-kuvaajat samaan koordinaatistoon. Sovita kummankin pisteisiin niihin sopiva malli.",
+     "text": "Piirrä molempien kappaleiden $(t, v)$-kuvaajat samaan koordinaatistoon. Sovita kummankin kappaleen pisteisiin sopiva malli.",
      "criteria": [
       {
        "key": "graph_axes",
@@ -857,7 +857,7 @@
      "id": "d",
      "kind": "calc",
      "points": 5,
-     "text": "Sama pallo pudotetaan korkean rakennuksen katolta. Laske b-kohdan mallilla pallon nopeus $1{,}2\\,\\text{s}$ kuluttua kilometreinä tunnissa. Arvioi, onko ennuste luotettava.",
+     "text": "Sama pallo pudotetaan korkean rakennuksen katolta. Laske b-kohdan mallilla pallon nopeus $1{,}2\\,\\text{s}$:n kuluttua kilometreinä tunnissa. Arvioi, onko ennuste luotettava.",
      "answer": {
       "value": 42,
       "unit": "km/h",

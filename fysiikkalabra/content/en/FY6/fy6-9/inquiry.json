@@ -259,7 +259,7 @@
       "type": "explain",
       "optional": true,
       "title": "Does the model explain the charging of a phone?",
-      "prompt": "In the phone at the start of the chapter the charge level rose from $10\\,\\%$ to about $50\\,\\%$ in half an hour, but the last ten percent took almost as long.\n\na) Set the charger voltage to $4.5\\,\\text{V}$ and the resistance to $0.4\\,\\Omega$. Use the simulation to find how long charging takes from $10\\,\\%$ to about $50\\,\\%$ and how long from $90\\,\\%$ to full. Which of the two claims at the start holds in the model?\n\nb) Change only the charger voltage so that the last ten percent take at least as long as charging from $10\\,\\%$ to $50\\,\\%$. Use the voltage law to explain why the change affects the end of charging more than the start.\n\nc) Name one way in which the model differs from a real phone charger. What would you measure on a real phone to check the model?",
+      "prompt": "In the phone at the start of the chapter the charge level rose from $10\\,\\%$ to about $50\\,\\%$ in half an hour, but the last ten percent took almost as long.\n\na) Set the charger voltage to $4.5\\,\\text{V}$ and the resistance to $0.4\\,\\Omega$. First set the charge level at the start to $10\\,\\%$ and record the duration of charging at which the charge level is about $50\\,\\%$. Then set the charge level at the start to $90\\,\\%$ and record the duration at which the cell is full. Which of the two claims at the start holds in the model?\n\nb) Change only the charger voltage so that the last ten percent take at least as long as charging from $10\\,\\%$ to $50\\,\\%$. Use the voltage law to explain why the change affects the end of charging more than the start.\n\nc) Name one way in which the model differs from a real phone charger. What would you measure on a real phone to check the model?",
       "model": "a) When the charge level at the start is $10\\,\\%$, it is $52\\,\\%$ after $0.5\\,\\text{h}$. When the start is $90\\,\\%$, the charge level is $97\\,\\%$ after $0.2\\,\\text{h}$, and at $0.3\\,\\text{h}$ the cell is full. The first claim holds and the second does not: the last ten percent take about $0.3\\,\\text{h}$, which is clearly less than $0.5\\,\\text{h}$.\n\nb) For example, at $4.3\\,\\text{V}$ charging from $10\\,\\%$ to $50\\,\\%$ takes slightly over $0.6\\,\\text{h}$ ($49\\,\\%$ at $0.6\\,\\text{h}$), and the last ten percent take $0.7$–$0.8\\,\\text{h}$. The current is $I = (U_\\text{ch} - E) : (R + R_\\text{s})$. At the end the source voltage is close to $4.2\\,\\text{V}$, so the difference $U_\\text{ch} - E$ is small: with a $4.5\\,\\text{V}$ charger it is $0.3\\,\\text{V}$ in a full cell, and with a $4.3\\,\\text{V}$ charger only $0.1\\,\\text{V}$. So the current at the end falls to a third. At the start the difference is large, $1.02\\,\\text{V}$ or $0.82\\,\\text{V}$, so the same change of $0.2\\,\\text{V}$ has little effect.\n\nc) For example: the model keeps the charger voltage constant all the time, but a real charger first charges with a constant current and only at the end with a constant voltage. The source voltage of the cell in the model also grows steadily, which a real one does not. To check the model I would record the charge level of a phone, for example every five minutes, and plot it as a function of time. The numbers of the simulation are values of a model, so only a measurement tells how well the model describes the phone.",
       "criteria": [
         "I read both charging times from the simulation and compared them with the claims at the start.",
@@ -343,7 +343,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "The capacity of a power bank is marked $10\\,000\\,\\text{mAh}$, and the nominal voltage of its cells is $3.7\\,\\text{V}$. The capacity of a phone battery is $4000\\,\\text{mAh}$ and its nominal voltage is $3.85\\,\\text{V}$. In the transfer $30\\,\\%$ of the energy becomes internal energy of the voltage converter, the wires and the batteries. How many full charges of the phone battery does the energy from the power bank correspond to when the losses are taken into account? Give the answer as a number of charges.",
+      "prompt": "The capacity of a power bank is marked $10\\,000\\,\\text{mAh}$, and the nominal voltage of its cells is $3.7\\,\\text{V}$. The capacity of a phone battery is $4000\\,\\text{mAh}$ and its nominal voltage is $3.85\\,\\text{V}$. In the transfer $30\\,\\%$ of the energy becomes internal energy of the voltage converter, the wires and the batteries. How many times can the phone battery be charged from empty to full with the energy of the power bank when the losses are taken into account? Give the answer to one decimal place.",
       "answer": 1.68,
       "unit": "times",
       "tolerance": 0.02,
@@ -363,6 +363,10 @@
         },
         {
           "value": 1.75,
+          "feedback": "You took the losses into account but compared milliampere-hours. The voltages of the batteries are different, so compare the energies $W = UQ$."
+        },
+        {
+          "value": 1.8,
           "feedback": "You took the losses into account but compared milliampere-hours. The voltages of the batteries are different, so compare the energies $W = UQ$."
         }
       ],

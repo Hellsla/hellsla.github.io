@@ -97,7 +97,7 @@ t &= \dfrac{c_\text{j} m \Delta T + s m}{P}
 $$\begin{aligned} t &= \dfrac{8400\,\text{J} + 133\,600\,\text{J}}{800\,\tfrac{\text{J}}{\text{s}}} \\ &= 177{,}5\,\text{s} \end{aligned}$$
 
 **Vastaus:** $180\,\text{s}$, kaksi merkitsevää numeroa, koska massa $0{,}40\,\text{kg}$ ja lämpötilan muutos $10\,\text{K}$ ovat kahdella numerolla; teho ja taulukkoarvot eivät rajoita tarkemmin.
-**Järkevyys:** Jään lämmittäminen vie vain $8400 / 142\,000 \approx 6\,\%$ kokonaisenergiasta ja loput kuluu sulattamiseen. Arvio: $0{,}4\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 134\,\text{kJ}$ ja $134\,\text{kJ} / 0{,}8\,\tfrac{\text{kJ}}{\text{s}} \approx 170\,\text{s}$. Noin kolme minuuttia on järkevä aika vedenkeittimen kokoiselle laitteelle.
+**Järkevyys:** Jään lämmittäminen vie vain $8400 / 142\,000 \approx 6\,\%$ kokonaisenergiasta ja loput kuluu sulattamiseen. Arvio: $0{,}4\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 134\,\text{kJ}$ ja $134\,\text{kJ} / 0{,}8\,\tfrac{\text{kJ}}{\text{s}} \approx 170\,\text{s}$. Noin kolme minuuttia on järkevä aika $800\,\text{W}$:n kuumentimelle.
 
 ## fy3-14-L2-04
 **Annettu:** vesi $m_\text{v} = 0{,}200\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}0500\,\text{kg}$, $T_\text{j} = 0\,{}^\circ\text{C}$; lopputila $T = 8{,}1\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$

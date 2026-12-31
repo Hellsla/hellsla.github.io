@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fee568dc4255067c
+CONTENT-HASH: a23d74ae18c49256
 
 ## Blocking
 - none
@@ -8,7 +8,4 @@ CONTENT-HASH: fee568dc4255067c
 - none
 
 ## Checked
-- Delta review: new exit-ticket item 3 only, with its answer opened, in fy5-5-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Batch delta review: inquiry L115 sentence on the arrow of a very small force or acceleration not being to scale: clear (easy Finnish). Text only; no new captures, as the packet says.

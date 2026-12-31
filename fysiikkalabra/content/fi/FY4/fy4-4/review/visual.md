@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e8b80c8fe87009f8
+CONTENT-HASH: 34e07b0ecdfad383
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json howto: "näkyy $2{,}5\,\text{s}$:ssa" is unidiomatic. Write "($1{,}0\,\text{s}$:n ajo kestää ruudulla $2{,}5\,\text{s}$)".
-- [Minor] inquiry.json criterion: "omia simulaation lukemia" is awkward. Write "itse simulaatiosta luettuja arvoja".
-- [Minor] sim-t100-390 graph (carried over): $t\ (\text{s})$ sits on the last data points when $v_x$ is small. Move the title below the axis.
+(none)
 
 ## Checked
-- batch delta review: sim-390, sim-t100-390, own 390 px run with 0,5 N (short acceleration arrow reads), figs 1–4 and 6–9, fig-row-1280, example-390-1/2 (new result text and 1,0 m/s²), exp-exp-1-390-1.
+- batch delta review: rows 148-166 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-4-fi row 165 (mont1.png), fy4-4-fi row 164 (mont1.png), fy4-4-kalvot row 163 (mont8.png), fy4-4-kalvot row 162 (mont8.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

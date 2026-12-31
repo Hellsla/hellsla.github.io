@@ -159,7 +159,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: only the amount of hot water changes",
-      "intro": "Test prediction 2. The object is now water at a temperature of $90\\,{}^\\circ\\text{C}$, and the container has $0.50\\,\\text{kg}$ of water at a temperature of $20\\,{}^\\circ\\text{C}$. Change only the mass of the hot water. Record the equilibrium temperature for at least two masses, for example $0.20\\,\\text{kg}$, $0.50\\,\\text{kg}$ and $0.80\\,\\text{kg}$. At what mass is the result the mean of the initial temperatures?",
+      "intro": "Test prediction 2. The object is now water at a temperature of $90\\,{}^\\circ\\text{C}$, and the container has $0.50\\,\\text{kg}$ of water at a temperature of $20\\,{}^\\circ\\text{C}$. Change only the mass of the hot water. Record the equilibrium temperature for at least two masses. Try, for example, the masses $0.20\\,\\text{kg}$, $0.50\\,\\text{kg}$ and $0.80\\,\\text{kg}$. At what mass is the result the mean of the initial temperatures?",
       "initial": {
         "mW": 0.5,
         "TW0": 20,

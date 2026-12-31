@@ -6,7 +6,7 @@
 **Muunnokset:** Suureet ovat SI-yksiköissä, ja $\tfrac{\text{N}}{\text{kg}} = \tfrac{\text{m}}{\text{s}^2}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{6{,}0\,\text{N}}{2{,}5\,\text{kg}} = 2{,}4\,\text{m/s}^2$
 **Vastaus:** $2{,}4\,\text{m/s}^2$ kokonaisvoiman suuntaan, kaksi merkitsevää numeroa kuten lähtötiedoissa $6{,}0\,\text{N}$ ja $2{,}5\,\text{kg}$.
-**Järkevyys:** Kokonaisvoima on hieman yli kaksi kertaa niin monta newtonia kuin massa on kilogrammoja, joten kiihtyvyys on hieman yli $2\,\text{m/s}^2$. Leikkiauton nopeus kasvaa sekunnissa $2{,}4\,\text{m/s}$, mikä sopii reippaaseen tönäisyyn.
+**Järkevyys:** Kokonaisvoiman lukuarvo on hieman yli kaksi kertaa niin suuri kuin massan lukuarvo, joten kiihtyvyys on hieman yli $2\,\text{m/s}^2$. Leikkiauton nopeus kasvaa sekunnissa $2{,}4\,\text{m/s}$, mikä sopii reippaaseen tönäisyyn.
 
 ## fy4-4-L1-02
 **Annettu:** yhteismassa $m = 80\,\text{kg}$, kiihtyvyys $a = 1{,}5\,\text{m/s}^2$
@@ -150,7 +150,7 @@ a alas
 **Muunnokset:** $36\,\text{km/h} = 36 : 3{,}6\,\text{m/s} = 10\,\text{m/s}$, $10\,\text{t} = 10\,000\,\text{kg}$ ja $25\,\text{t} = 25\,000\,\text{kg}$
 **Sijoitus:** $\Sigma F = 10\,000\,\text{kg}\cdot\dfrac{10\,\text{m/s}}{8{,}0\,\text{s}} = 12\,500\,\text{N}$ ja $\Delta t_2 = \dfrac{25\,000\,\text{kg}\cdot 10\,\text{m/s}}{12\,500\,\text{N}} = 20\,\text{s}$
 **Vastaus:** $20\,\text{s}$, kaksi merkitsevää numeroa kuten ajassa $8{,}0\,\text{s}$.
-**Järkevyys:** Massa kasvaa $2{,}5$-kertaiseksi, joten kiihtyvyys pienenee $2{,}5$-kertaisesti ja aika pitenee $2{,}5$-kertaiseksi: $2{,}5\cdot 8{,}0\,\text{s} = 20\,\text{s}$. Tämä selittää, miksi lastattu auto jää liikennevaloista jälkeen.
+**Järkevyys:** Massa kasvaa $2{,}5$-kertaiseksi, joten kiihtyvyys jaetaan luvulla $2{,}5$ ja aika pitenee $2{,}5$-kertaiseksi: $2{,}5\cdot 8{,}0\,\text{s} = 20\,\text{s}$. Tämä selittää, miksi lastattu auto jää liikennevaloista jälkeen.
 
 ## fy4-4-L3-03
 **Annettu:** $m = 30\,\text{kg}$, alkunopeus $v_0 = 4{,}0\,\text{m/s}$, loppunopeus $v = 0$, kitkavoima $F_\mu = 18\,\text{N}$
@@ -168,14 +168,14 @@ a vasen
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta t = \dfrac{30\,\text{kg}\cdot(4{,}0\,\text{m/s} - 0)}{18\,\text{N}} = \dfrac{120\,\text{kg}\cdot\text{m/s}}{18\,\text{N}} = 6{,}67\,\text{s}$
 **Vastaus:** $6{,}7\,\text{s}$, kaksi merkitsevää numeroa kuten lähtötiedoissa $4{,}0\,\text{m/s}$, $18\,\text{N}$ ja $30\,\text{kg}$.
-**Järkevyys:** Hidastuvuus on $18\,\text{N} : 30\,\text{kg} = 0{,}60\,\text{m/s}^2$, joten nopeus pienenee sekunnissa $0{,}6\,\text{m/s}$, ja $4{,}0\,\text{m/s}$ kuluu noin seitsemässä sekunnissa. Pulkka liikkuu koko ajan eteenpäin, vaikka kokonaisvoima osoittaa taaksepäin: se vain hidastuu.
+**Järkevyys:** Hidastuvuus on $18\,\text{N} : 30\,\text{kg} = 0{,}60\,\text{m/s}^2$, joten nopeus pienenee sekunnissa $0{,}6\,\text{m/s}$, ja nopeus $4{,}0\,\text{m/s}$ pienenee nollaan noin seitsemässä sekunnissa. Pulkka liikkuu koko ajan eteenpäin, vaikka kokonaisvoima osoittaa taaksepäin: se vain hidastuu.
 
 ## fy4-4-L1-06
 **Kysytty:** mihin suuntaan hissiin vaikuttava kokonaisvoima $\Sigma\overline{F}$ osoittaa, kun hissi nousee ja hidastuu
 **Periaate:** Newtonin toisen lain mukaan $\Sigma\overline{F} = m\overline{a}$, joten kokonaisvoima osoittaa aina kiihtyvyyden suuntaan. Kiihtyvyyden suunta on nopeuden muutoksen suunta: kun nopeus pienenee, kiihtyvyys osoittaa nopeutta vastaan.
 **Mallivastaus:** Oikea väite on se, jonka mukaan kokonaisvoima osoittaa alas, koska nopeus pienenee ja kiihtyvyys osoittaa alas. Hissi liikkuu yhä ylöspäin, mutta sen nopeus pienenee, joten kiihtyvyys ja kokonaisvoima osoittavat alas. Köyden voima on silloin painoa pienempi. Väite, jonka mukaan nopeuden suunta ratkaisee kokonaisvoiman suunnan, sekoittaa nopeuden ja kiihtyvyyden.
 
-Väite nollasta kokonaisvoimasta pätisi vain tasaisessa nousussa. Väite, jonka mukaan köyden voima on aina painoa suurempi, pätee vain nousua aloittaessa.
+Väite nollasta kokonaisvoimasta pätisi vain tasaisessa nousussa. Väite, jonka mukaan köyden voima on aina painoa suurempi, pätee vain nousun alkaessa.
 
 ## fy4-4-L1-07
 **Annettu:** $m = 170\,\text{g}$, $a = 400\,\text{m/s}^2$
@@ -185,7 +185,7 @@ Väite nollasta kokonaisvoimasta pätisi vain tasaisessa nousussa. Väite, jonka
 **Muunnokset:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0{,}170\,\text{kg}$
 **Sijoitus:** $\Sigma F = 0{,}170\,\text{kg}\cdot 400\,\text{m/s}^2 = 68{,}0\,\text{N}$
 **Vastaus:** $68{,}0\,\text{N}$ liikkeen suuntaan, kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Kiekon paino on $0{,}170\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 1{,}67\,\text{N}$, joten isku on noin $40$ kertaa painon suuruinen, kun kiihtyvyys on noin $40$ kertaa putoamiskiihtyvyys: $400 : 9{,}81 \approx 41$. Pieni kiekko tarvitsee suuren voiman, koska kiihtyvyys on suuri.
+**Järkevyys:** Kiekon paino on $0{,}170\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 1{,}67\,\text{N}$, joten iskun voima on noin $40$ kertaa niin suuri kuin paino, kun kiihtyvyys on noin $40$ kertaa niin suuri kuin putoamiskiihtyvyys: $400 : 9{,}81 \approx 41$. Pieni kiekko tarvitsee suuren voiman, koska kiihtyvyys on suuri.
 
 ## fy4-4-L1-08
 **Annettu:** $\Sigma F = 0{,}60\,\text{kN}$, $a = 1{,}5\,\text{m/s}^2$
@@ -211,7 +211,7 @@ Väite nollasta kokonaisvoimasta pätisi vain tasaisessa nousussa. Väite, jonka
 ## fy4-4-L2-06
 **Annettu:** vetovoima vakio, taulukon pisteet $(m, a)$, esimerkiksi $m = 0{,}20\,\text{kg}$ ja $a = 6{,}1\,\text{m/s}^2$; kitka jätetään huomiotta
 **Kysytty:** vetävän voiman suuruus $F$ yksikössä $\text{N}$
-**Periaate:** Vakiovoimalla $a = F \cdot \dfrac{1}{m}$, joten kiihtyvyys on verrannollinen massan käänteislukuun $\dfrac{1}{m}$. Käänteisluvun avulla käyrä $(m, a)$ muuttuu suoraksi, ja suoran kulmakerroin on voima $F$. Suora kulkee origon kautta, koska hyvin suurella massalla kiihtyvyys olisi lähes nolla. Kulmakertoimen ja suoran mielekkyyden edellytys on, että vain massa muuttuu: vetävän voiman, alustan ja kitkan pitää pysyä samoina.
+**Periaate:** Vakiovoimalla $a = F \cdot \dfrac{1}{m}$, joten kiihtyvyys on verrannollinen massan käänteislukuun $\dfrac{1}{m}$. Käänteisluvun avulla käyrä $(m, a)$ muuttuu suoraksi, ja suoran kulmakerroin on voima $F$. Suora kulkee origon kautta, koska hyvin suurella massalla kiihtyvyys olisi lähes nolla. Kuvaajasta tulee suora vain, jos pelkkä massa muuttuu: vetävän voiman, alustan ja kitkan pitää pysyä samoina.
 **Kuvaajan lukeminen:** Käänteisluvut ovat $5{,}0$, $3{,}3$, $2{,}5$, $2{,}0$ ja $1{,}7\,\tfrac{1}{\text{kg}}$. Pisteet $(1/m, a)$ asettuvat suoralle, ja suoralta luetaan pisteet $(0, 0)$ ja $(5{,}0\,\tfrac{1}{\text{kg}}, 6{,}0\,\text{m/s}^2)$.
 **Kaava:** Newtonin toinen laki on $\Sigma F = ma$, ja kitkattomana $\Sigma F = F$, joten $a = F \cdot \dfrac{1}{m}$. Kulmakerroin on $k = \dfrac{\Delta a}{\Delta(1/m)} = F$
 **Muunnokset:** Suureet ovat SI-yksiköissä, ja $\text{kg}\cdot\dfrac{\text{m}}{\text{s}^2} = \text{N}$, joten muunnoksia ei tarvita.
@@ -222,7 +222,7 @@ Väite nollasta kokonaisvoimasta pätisi vain tasaisessa nousussa. Väite, jonka
 ## fy4-4-L2-07
 **Annettu:** $m = 820\,\text{kg}$, kiihtyvyyden suuruus $a = 1{,}20\,\text{m/s}^2$, elementti liikkuu alas ja hidastuu; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** köyden jännitysvoima $T$ yksikössä $\text{N}$ ja opiskelijan ratkaisun virhe
-**Periaate:** Newtonin toisen lain $\Sigma\overline{F} = m\overline{a}$ mukaan kokonaisvoima osoittaa kiihtyvyyden suuntaan, ei nopeuden suuntaan. Elementti liikkuu alas mutta hidastuu, joten sen nopeus pienenee ja kiihtyvyys osoittaa ylös. Opiskelija valitsi kiihtyvyyden suunnaksi liikkeen suunnan eli alas. Köyden täytyy vetää ylöspäin painoa enemmän, jotta kokonaisvoima osoittaa ylös.
+**Periaate:** Newtonin toisen lain $\Sigma\overline{F} = m\overline{a}$ mukaan kokonaisvoima osoittaa kiihtyvyyden suuntaan, ei nopeuden suuntaan. Elementti liikkuu alas mutta hidastuu, joten sen nopeus pienenee ja kiihtyvyys osoittaa ylös. Opiskelija valitsi kiihtyvyyden suunnaksi liikkeen suunnan eli alas. Köyden täytyy vetää ylöspäin painoa suuremmalla voimalla, jotta kokonaisvoima osoittaa ylös.
 **Voimakuvio:** Betonielementti suorakulmiona, positiivinen suunta ylös. Köyden jännitysvoima $\overline{T}$ yläpinnasta ylös ja paino $\overline{G}$ keskipisteestä alas. Nuoli $\overline{T}$ on pidempi kuin $\overline{G}$. Nopeus osoittaa alas ja kiihtyvyys ylös.
 ```voimakuvio
 T 9028 ylös
@@ -266,7 +266,7 @@ v ylös
 **Järkevyys:** Hissi pysähtyy: $$\begin{aligned} &3{,}0\,\text{m/s} \\ &- 0{,}75\,\text{m/s}^2 \cdot 4{,}0\,\text{s} \\ &= 0 \end{aligned}$$. Tukivoiman ja painon erotus on $686{,}7\,\text{N} - 634{,}2\,\text{N} = 52{,}5\,\text{N} = 70\,\text{kg}\cdot 0{,}75\,\text{m/s}^2$, joten voimat täsmäävät liikeyhtälön kanssa. Vaiheessa 1 tukivoima olisi vastaavasti painoa suurempi, $$\begin{aligned} &70\,\text{kg}\cdot 10{,}81\,\text{m/s}^2 \\ &= 756{,}7\,\text{N} \end{aligned}$$, ja tasaisessa vaiheessa 2 yhtä suuri kuin paino.
 
 ## fy4-4-L2-08
-**Kysytty:** onko oppilaan laskussa virhe ja millä rivillä, kun lasketaan vaakasuoraan työnnetyn ostoskärryn kiihtyvyys $a$.
+**Kysytty:** onko opiskelijan laskussa virhe ja millä rivillä, kun lasketaan vaakasuoraan työnnetyn ostoskärryn kiihtyvyys $a$.
 **Periaate:** Newtonin toisen lain mukaan $\Sigma F = ma$, joten kiihtyvyys on kokonaisvoima jaettuna massalla. Ensin valitaan positiivinen suunta ja kirjoitetaan kokonaisvoima etumerkkeineen: työntövoima liikkeen suuntaan ja kitkavoima sitä vastaan. Vaakasuoralla lattialla paino ja tukivoima kumoavat toisensa, joten paino ei vastusta liikettä; kiihtyvyyttä pienentää massa. Laskun voi tarkistaa rivi riviltä: kokonaisvoiman lauseke, sen arvo, paino ja kiihtyvyys.
 **Mallivastaus:** Rivi 1: $\Sigma F = F - F_\mu$ on oikein, koska kitka osoittaa työntövoimaa vastaan.
 
@@ -289,7 +289,7 @@ Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan, kaksi merkitsevää
 **Kaava:** $\Sigma F = ma$, joten $F - G = ma$. Painoksi tulee $G = mg$, ja siitä $F = m(g + a)$
 **Muunnokset:** Suureet ovat SI-yksiköissä. Tulos tulee newtoneina, ja $1\,\text{kN} = 1000\,\text{N}$, joten $31\,830\,\text{N} = 31{,}83\,\text{kN}$.
 **Sijoitus:** $$\begin{aligned} &F \\ &= 15\,000\,\text{kg} \\ &\cdot (1{,}622\,\text{m/s}^2 \\ &+ 0{,}50\,\text{m/s}^2) \\ &= 31\,830\,\text{N} \\ &= 31{,}83\,\text{kN} \end{aligned}$$
-**Vastaus:** $32\,\text{kN}$, kaksi merkitsevää numeroa kuten kiihtyvyydessä $0{,}50\,\text{m/s}^2$. Taulukon arvo $g = 1{,}622\,\text{m/s}^2$ on tarkempi kuin kiihtyvyys; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $32\,\text{kN}$, kaksi merkitsevää numeroa kuten kiihtyvyydessä $0{,}50\,\text{m/s}^2$. Taulukon arvo $g = 1{,}622\,\text{m/s}^2$ on tarkempi kuin kiihtyvyys; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Leijuessa ($a = 0$) työntövoima olisi aluksen paino Kuussa, $$\begin{aligned} &15\,000\,\text{kg} \cdot 1{,}622\,\text{m/s}^2 \\ &\approx 24\,\text{kN} \end{aligned}$$. Hidastamiseen tarvitaan sen lisäksi $ma = 7{,}5\,\text{kN}$, ja yhteensä $31{,}8\,\text{kN}$. Työntövoima on painoa suurempi, koska kokonaisvoima osoittaa ylös.
 
 ## fy4-4-L1-10
@@ -331,4 +331,4 @@ Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan, kaksi merkitsevää
 
 **Vastaus:** $10^{5}\,\text{N}$. Perustelu: $a = \Delta v : \Delta t$ ja $F = ma$, kun massa on kilogrammoina ja nopeus metreinä sekunnissa.
 
-**Järkevyys:** Ajalla $50\ldots70\,\text{s}$ voima on $1{,}3\cdot10^{5}\ldots1{,}8\cdot10^{5}\,\text{N}$, aina sama suuruusluokka. Kokonaisvoima on tässä nettovoima: veto miinus vierintä- ja ilmanvastus. Vertailu: voima vastaa noin $15$ tonnin painoa, mikä sopii junalle, jonka massa on $400$ tonnia ja joka kiihtyy verkkaisesti.
+**Järkevyys:** Ajalla $50\ldots70\,\text{s}$ voima on $1{,}3\cdot10^{5}\ldots1{,}8\cdot10^{5}\,\text{N}$, aina sama suuruusluokka. Kokonaisvoima on tässä vetovoima, josta on vähennetty vierimisvastus ja ilmanvastus. Vertailu: voima vastaa noin $15$ tonnin painoa, mikä sopii junalle, jonka massa on $400$ tonnia ja joka kiihtyy verkkaisesti.

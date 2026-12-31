@@ -1214,7 +1214,7 @@
           "id": "e",
           "kind": "calc",
           "points": 5,
-          "text": "Samat $16$ kennoa voidaan kytkeä myös $12{,}8\\,\\text{V}$:n akustoksi. Siinä on neljä rinnakkaista ryhmää, ja kussakin ryhmässä on neljä kennoa sarjassa.\n\nArvioi nimellisjännitteen avulla, kuten c-kohdassa, tämän akuston virta. Arvioi myös teho, joka muuttuu sisäenergiaksi kaapelissa, ja teho, joka muuttuu sisäenergiaksi akuston sisäisessä resistanssissa. Vaihtosuuntaaja ottaa samaa kaapelia pitkin tehon $5{,}0\\,\\text{kW}$.\n\nArvioi tulosten perusteella, kumpi kytkentä on parempi. Arvioi myös, mikä rajoittaa akuston jännitteen nostamista vielä suuremmaksi. Vertaa virtaa kaapelin sulakkeen nimellisvirtaan.",
+          "text": "Samat $16$ kennoa voidaan kytkeä myös $12{,}8\\,\\text{V}$:n akustoksi. Siinä on neljä rinnakkaista ryhmää, ja kussakin ryhmässä on neljä kennoa sarjassa.\n\nArvioi nimellisjännitteen avulla, kuten c-kohdassa, tämän akuston virta. Arvioi myös, kuinka suurella teholla energiaa muuttuu sisäenergiaksi kaapelissa ja kuinka suurella teholla akuston sisäisessä resistanssissa. Vaihtosuuntaaja ottaa samaa kaapelia pitkin tehon $5{,}0\\,\\text{kW}$.\n\nArvioi tulosten perusteella, kumpi kytkentä on parempi. Arvioi myös, mikä rajoittaa akuston jännitteen nostamista vielä suuremmaksi. Vertaa virtaa kaapelin sulakkeen nimellisvirtaan.",
           "answer": [
             {
               "name": "I",

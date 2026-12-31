@@ -32,7 +32,7 @@
 ## fy1-1-L1-04
 **Annettu:** lyijyatomin halkaisija $d_\text{atomi} = 3{,}5\cdot10^{-10}\,\text{m}$ ja sen ytimen halkaisija $d_\text{ydin} = 1{,}4\cdot10^{-14}\,\text{m}$
 **Kysytty:** kokojen suhde $k$ (kuinka monta kertaa atomi on ydintään suurempi)
-**Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+**Periaate:** Kysymys ”kuinka monta kertaa niin suuri” on jakolasku: suurempi koko jaetaan pienemmällä.
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{suurempi}}{d_\text{pienempi}} \\ &= \dfrac{d_\text{atomi}}{d_\text{ydin}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Molemmat halkaisijat ovat metreinä, joten yksiköt supistuvat ja $k$ on pelkkä luku.
 **Sijoitus:** $k = \dfrac{3{,}5\cdot10^{-10}\,\text{m}}{1{,}4\cdot10^{-14}\,\text{m}} = 2{,}5\cdot10^{4}$
@@ -42,7 +42,7 @@
 ## fy1-1-L1-05
 **Annettu:** hiuksen paksuus $d_\text{hius} = 7{,}0\cdot10^{-5}\,\text{m}$ ja punasolun halkaisija $d_\text{punasolu} = 7{,}5\cdot10^{-6}\,\text{m}$
 **Kysytty:** kokojen suhde $k$ (kuinka monta kertaa hius on paksumpi)
-**Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+**Periaate:** Kysymys ”kuinka monta kertaa niin suuri” on jakolasku: suurempi koko jaetaan pienemmällä.
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{suurempi}}{d_\text{pienempi}} \\ &= \dfrac{d_\text{hius}}{d_\text{punasolu}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Molemmat pituudet ovat metreinä, joten yksiköt supistuvat ja $k$ on pelkkä luku.
 **Sijoitus:** $k = \dfrac{7{,}0\cdot10^{-5}\,\text{m}}{7{,}5\cdot10^{-6}\,\text{m}} = 9{,}33$
@@ -102,7 +102,7 @@
 ## fy1-1-L3-02
 **Annettu:** suuruusluokat: Planckin pituus $1{,}6\cdot10^{-35}\,\text{m}$, protoni $1{,}7\cdot10^{-15}\,\text{m}$, ihminen $1{,}7\,\text{m}$
 **Kysytty:** kummassa välissä on enemmän suuruusluokkia, ja kuinka monta
-**Periaate:** Ensin haetaan kunkin koon suuruusluokka. Kerroin on alle noin 3 jokaisessa luvussa, joten suuruusluokan eksponentti on lukuun kirjoitettu eksponentti. Sitten kahden koon ero on eksponenttien erotus.
+**Periaate:** Ensin haetaan kunkin koon suuruusluokka. Kerroin on alle noin 3 jokaisessa luvussa, joten suuruusluokan eksponentti on lukuun kirjoitettu eksponentti. Sitten lasketaan kahden koon suuruusluokkien ero, joka on eksponenttien erotus.
 **Kaava:** $$\begin{aligned} n_\text{Planck} &= -35 \\ n_\text{protoni} &= -15 \\ n_\text{ihminen} &= 0 \\ \text{askelia} &= n_\text{suurempi} - n_\text{pienempi} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Eksponentit ovat yksiköttömiä lukuja.
 **Sijoitus:** Planckin pituudesta protoniin $-15 - (-35) = 20$ askelta ja protonista ihmiseen $0 - (-15) = 15$ askelta
@@ -140,7 +140,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus. J
 
 ## fy1-1-L1-08
 **Annettu:** hiekanjyvän suuruusluokka $10^{-3}\,\text{m}$ ja viruksen suuruusluokka $10^{-7}\,\text{m}$
-**Kysytty:** kokojen suhde $k$ eli kuinka monta kertaa suurempi hiekanjyvä on
+**Kysytty:** kokojen suhde $k$ eli kuinka monta kertaa niin suuri hiekanjyvä on kuin virus
 **Periaate:** Suuruusluokat ovat kymmenpotensseja. Jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko. Kun askelia on $n_1 - n_2$, suhde on $10^{n_1 - n_2}$, ei $n_1 - n_2$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{10^{n_\text{hiekka}}}{10^{n_\text{virus}}} \\ &= 10^{\,n_\text{hiekka} - n_\text{virus}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Koot ovat samassa yksikössä, joten suhde on pelkkä luku.
@@ -198,12 +198,12 @@ Jos sade-intensiteetti, kesto tai ala on $20\,\%$ liian suuri, $N$ kasvaa $20\,\
 
 ## fy1-1-L3-05
 **Annettu:** $d_0 = 119{,}0\,\text{AU}$, $v = 15{,}341\,\text{km/s}$, $t = 7{,}25\,\text{a}$, $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$, $1\,\text{a} = 3{,}156\cdot10^{7}\,\text{s}$ ja havainto $143{,}05\,\text{AU}$ Maasta (JPL, helmikuu 2026)
-**Kysytty:** oppilaan virhe, mallin ennuste $d$ yksikössä AU ja se, mitä mittaus kertoo mallista
+**Kysytty:** opiskelijan virhe, mallin ennuste $d$ yksikössä AU ja se, mitä mittaus kertoo mallista
 **Periaate:** Voyagerin etäisyys mallinnetaan tasaisella liikkeellä, $d = d_0 + vt$, koska nopeus muuttuu tällä välillä hyvin vähän. Yhteenlaskussa ja tulossa suureiden yksiköiden on sovittava yhteen.
 **Kaava:** $$\begin{aligned} s &= vt \\ d &= d_0 + s \end{aligned}$$ Ennen kuin lukuarvot lasketaan yhteen, molemmat matkat muutetaan yksikköön AU.
 **Muunnokset:** $t = 7{,}25\,\text{a} = 7{,}25\cdot3{,}156\cdot10^{7}\,\text{s} = 2{,}288\cdot10^{8}\,\text{s}$.
 **Sijoitus:** $s = 15{,}341\,\text{km/s}\cdot2{,}288\cdot10^{8}\,\text{s} = 3{,}510\cdot10^{9}\,\text{km} = \dfrac{3{,}510\cdot10^{9}\,\text{km}}{1{,}496\cdot10^{8}\,\text{km/AU}} = 23{,}46\,\text{AU}$ ja $d = 119{,}0\,\text{AU} + 23{,}46\,\text{AU} = 142{,}46\,\text{AU}$
-**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Oppilas kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka. Lisäksi hän laski yhteen kilometrejä ja astronomisia yksiköitä. Malli ei ollut väärä.
+**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Opiskelija kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka. Lisäksi hän laski yhteen kilometrejä ja astronomisia yksiköitä. Malli ei ollut väärä.
 **Mallivastaus mittauksesta:** Ennuste $142{,}5\,\text{AU}$ on etäisyys Auringosta. Havainto $143{,}05\,\text{AU}$ on etäisyys Maasta. Ero on noin $0{,}6\,\text{AU}$. Se on alle noin $1\,\text{AU}$:n, jonka verran nämä etäisyydet voivat erota, koska Maa kiertää Aurinkoa.
 
 Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja havainto tukee mallia. Se ei kuitenkaan todista mallia kaikkiin tilanteisiin. Nopeus voi muuttua hitaasti, ja malli pätee vain lähellä tarkasteltua väliä.
@@ -212,7 +212,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 ## fy1-1-L1-09
 **Annettu:** Kuun etäisyys $3{,}84\cdot10^{8}\,\text{m}$, Kuun halkaisija $3{,}47\cdot10^{6}\,\text{m}$, Auringon halkaisija $1{,}39\cdot10^{9}\,\text{m}$. Pimennyksessä Aurinko ja Kuu näyttävät yhtä suurilta.
 **Kysytty:** Maan etäisyys Auringosta $d_\text{A}$. Se valitaan neljästä vaihtoehdosta, joiden suuruusluokka on eri.
-**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Tehtävässä oletetaan pimennys, jossa Aurinko ja Kuu näyttävät suunnilleen yhtä suurilta. Siksi etäisyyksien suhde on suunnilleen sama kuin halkaisijoiden suhde.
+**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun. Tehtävässä oletetaan pimennys, jossa Aurinko ja Kuu näyttävät suunnilleen yhtä suurilta. Siksi etäisyyksien suhde on suunnilleen sama kuin halkaisijoiden suhde.
 **Mallivastaus:** Halkaisijoiden suhde on $\dfrac{1{,}39\cdot10^{9}\,\text{m}}{3{,}47\cdot10^{6}\,\text{m}}\approx400$. Siksi $$\begin{aligned} d_\text{A}&\approx400\cdot3{,}84\cdot10^{8}\,\text{m} \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$. Se on oikea vastaus. Arvo $1{,}5\cdot10^{8}\,\text{m}$ on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä. Arvo $1{,}5\cdot10^{9}\,\text{m}$ on vain noin $4$ kertaa Kuun etäisyys. Arvo $1{,}5\cdot10^{13}\,\text{m}$ on noin $39\,000$ kertaa Kuun etäisyys. Kumpikaan ei vastaa kerrointa $400$.
 **Järkevyys:** Valo kulkee matkan $1{,}5\cdot10^{11}\,\text{m} : 3{,}0\cdot10^{8}\,\text{m/s} = 5{,}0\cdot10^{2}\,\text{s}$ eli noin $8\,\text{min}$. Se on Auringon valon tunnettu kulkuaika.
 
@@ -224,7 +224,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Muunnokset:** Molemmat säteet ovat jo kilometreinä, joten muunnoksia ei tarvita. Luku $2$ supistuu pois.
 **Sijoitus:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109{,}08$
 **Vastaus:** $k \approx 109$, kolme merkitsevää numeroa riittää tähän vertailuun. Arvot ovat MAFY-taulukosta (Aurinkokunta). Vastaus hyväksytään, kun se poikkeaa oikeasta arvosta enintään noin $\pm 4\,\%$.
-**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ sopii siihen. Aurinko on noin sata kertaa Maata leveämpi.
+**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ sopii siihen. Auringon halkaisija on noin sata kertaa Maan halkaisija.
 
 ## fy1-1-L1-11
 **Kysytty:** kuinka monta vetyatomia mahtuu vierekkäin hiuksen paksuuden matkalle. Kysytään lukumäärän $N$ suuruusluokkaa.
@@ -235,4 +235,4 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Arvio päässä.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$ eli noin miljoona.
 **Tarkempi lasku.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$.
 **Vastaus:** $10^{6}$.
-**Järkevyys:** Muilla oletuksilla (hiuksen paksuus $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atomin halkaisija $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$. Suuruusluokka on aina sama. Tulos sopii: atomi on noin $7\cdot10^{5}$ kertaa hiusta pienempi. Pyöristettynä kymmenpotenssien välillä on kuusi askelta ($10^{-4}$:stä $10^{-10}$:een).
+**Järkevyys:** Muilla oletuksilla (hiuksen paksuus $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atomin halkaisija $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$. Suuruusluokka on aina sama. Tulos on järkevä. Hius on niin ohut, että sen juuri ja juuri erottaa silmin. Sen paksuus on silti noin $7\cdot10^{5}$ kertaa atomin halkaisija. Pyöristettynä eroa on kuusi kymmenpotenssin askelta ($10^{-4}$:stä $10^{-10}$:een).

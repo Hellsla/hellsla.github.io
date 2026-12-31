@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1af64f3a7d37ed2d
+CONTENT-HASH: f1da51598a31be8a
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sähköverkko figure at 390 px (carried, not re-checked) — the enlarge button covers the "0,4 kV" label — reserve room above the figure.
+- [Minor] inquiry.json, johtopäätös prompt: "Mitä häviöön menneelle energialle tapahtuu?" is stiff. Write "Mitä häviöenergialle tapahtuu?"
 
 ## Checked
-- Delta: fy2-7-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; the changed criterion (hidden until opened) read in the diff.
-- The new sentence is fluent, asks a clear distinction (model values vs. statistics), sits inside the card and wraps without clipping; the choices, text field and button around it keep their layout.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- batch delta review: changed sentences from the diff; theory-1280-1 and contact-4 (theory, open Ennusta and Testaa ja arvioi); Finnish fits, no clipping or broken maths.

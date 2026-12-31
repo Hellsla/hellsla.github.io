@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 74b381182a4bb986
+CONTENT-HASH: 55b8f63f24355c2a
 
 ## Blocking
 (none)
@@ -8,7 +8,4 @@ CONTENT-HASH: 74b381182a4bb986
 (none)
 
 ## Checked
-- Delta (wording only). Own captures at 390 and 1280 px of the changed 1 Gy paragraph and the text around it (no overflow, no KaTeX errors).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.

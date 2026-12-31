@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6e4c9d3270fcb101
+CONTENT-HASH: 5c670719b2f84925
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- The check "the distance is half the path" repeats the principle; compare with a typical depth instead.
+- none
 
 ## Checked
-Round 1 Blocking fixed: the ultrasound solution lists 1 m = 100 cm with the other conversions, and the picture is wordless in all languages (en capture). Three contexts, fi, en and fi-easy captures at 360 px.
+- Batch delta review: unit case endings in three echo stems.

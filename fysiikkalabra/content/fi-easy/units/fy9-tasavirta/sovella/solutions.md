@@ -341,7 +341,7 @@ Virtalain mukaan ryhmän johdossa kulkee näiden virtojen summa $12{,}4\,\text{A
 
 ### c)
 **Kysytty:** pitääkö väite 3 paikkansa, ja kuinka suuri jännite on linnun jalkojen välillä
-**Periaate:** Virtaa kehon läpi ajaa potentiaaliero eli jännite niiden kahden kohdan välillä, joissa keho koskettaa johdinta (luku *Kirchhoffin lait ja potentiaali virtapiirissä*). Johtimessa potentiaali laskee virran suuntaan $RI$:n verran. Lyhyen johtimen palan resistanssi on $R = \rho\,\tfrac{l}{A}$ (luku *Resistanssi ja Ohmin laki*).
+**Periaate:** Kehon läpi kulkevan virran aiheuttaa potentiaaliero eli jännite niiden kahden kohdan välillä, joissa keho koskettaa johdinta (luku *Kirchhoffin lait ja potentiaali virtapiirissä*). Johtimessa potentiaali laskee virran suuntaan $RI$:n verran. Lyhyen johtimen palan resistanssi on $R = \rho\,\tfrac{l}{A}$ (luku *Resistanssi ja Ohmin laki*).
 **Mallivastaus:** Väite pitää paikkansa. Linnun jalkojen välinen johdon pala on $4{,}0\,\text{cm}$ pitkä. Sen resistanssi on $$
 \begin{aligned}
 &2{,}7 \cdot 10^{-8}\,\Omega\cdot\text{m} \cdot \tfrac{0{,}040\,\text{m}}{400 \cdot 10^{-6}\,\text{m}^2} \\

@@ -56,7 +56,7 @@
 **Muunnokset:** $20\,\text{mA} = 20 \cdot 0{,}001\,\text{A} = 0{,}020\,\text{A}$ ja $1{,}5\,\text{h} = 1{,}5 \cdot 3600\,\text{s} = 5400\,\text{s}$
 **Sijoitus:** $Q = 0{,}020\,\text{A}\cdot 5400\,\text{s} = 108\,\text{C}$
 **Vastaus:** $108\,\text{C} \approx 1{,}1 \cdot 10^{2}\,\text{C}$, kaksi merkitsevää numeroa kuten virrassa $20\,\text{mA}$ ja ajassa $1{,}5\,\text{h}$.
-**Järkevyys:** Virta on pieni, $0{,}02\,\text{C}$ sekunnissa, mutta tunnissa on $3600$ sekuntia. Tunnissa kulkee siis $72\,\text{C}$, ja puolessatoista tunnissa puolitoista kertaa enemmän eli $108\,\text{C}$. Jos tunteja ei muuttaisi sekunneiksi, tulokseksi saisi vain $0{,}03\,\text{C}$, mikä olisi aivan liian vähän.
+**Järkevyys:** Virta on pieni, $0{,}02\,\text{C}$ sekunnissa, mutta tunnissa on $3600$ sekuntia. Tunnissa kulkee siis $72\,\text{C}$, ja puolessatoista tunnissa puolitoista kertaa niin paljon eli $108\,\text{C}$. Jos tunteja ei muuttaisi sekunneiksi, tulokseksi saisi vain $0{,}03\,\text{C}$, mikä olisi aivan liian vähän.
 
 ## fy6-1-L2-02
 **Annettu:** virta $I = 0{,}16\,\text{A}$, aika $t = 1{,}0\,\text{s}$, alkeisvaraus $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
@@ -87,7 +87,7 @@
 **Muunnokset:** Virrat ovat ampeereina ja ajat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $Q = 0{,}40\,\text{A}\cdot 20\,\text{s} + 0{,}10\,\text{A}\cdot 30\,\text{s} = 8{,}0\,\text{C} + 3{,}0\,\text{C} = 11\,\text{C}$
 **Vastaus:** $11\,\text{C}$, kaksi merkitsevää numeroa kuten kuvaajasta luetuissa virroissa.
-**Järkevyys:** Jos virta olisi ollut koko $50\,\text{s}$ suurempi arvo $0{,}40\,\text{A}$, varaus olisi $20\,\text{C}$, ja jos pienempi arvo $0{,}10\,\text{A}$, varaus olisi $5{,}0\,\text{C}$. Tulos $11\,\text{C}$ on näiden välissä, kuten pitääkin.
+**Järkevyys:** Jos virta olisi ollut koko $50\,\text{s}$:n ajan $0{,}40\,\text{A}$, varaus olisi $20\,\text{C}$, ja jos se olisi ollut $0{,}10\,\text{A}$, varaus olisi $5{,}0\,\text{C}$. Tulos $11\,\text{C}$ on näiden välissä, kuten pitääkin.
 
 ## fy6-1-L3-01
 **Annettu:** pariston varaus $Q = 2{,}0\,\text{Ah}$, lampun virta $I = 0{,}25\,\text{A}$
@@ -97,30 +97,30 @@
 **Muunnokset:** $2{,}0\,\text{Ah} = 2{,}0\,\text{A}\cdot 3600\,\text{s} = 7200\,\text{C}$; vastaus muutetaan lopuksi tunneiksi jakamalla sekuntimäärä luvulla $3600$, koska $1\,\text{h} = 3600\,\text{s}$.
 **Sijoitus:** $t = \dfrac{7200\,\text{C}}{0{,}25\,\text{A}} = 28\,800\,\text{s} = 8{,}0\,\text{h}$
 **Vastaus:** $8{,}0\,\text{h}$, kaksi merkitsevää numeroa kuten varauksessa $2{,}0\,\text{Ah}$ ja virrassa $0{,}25\,\text{A}$.
-**Järkevyys:** Sama tulos saadaan suoraan ampeeritunneista: $2{,}0\,\text{Ah} : 0{,}25\,\text{A} = 8{,}0\,\text{h}$, koska ampeerit supistuvat. Virta on neljäsosa ampeerista, joten paristo kestää neljä kertaa niin monta tuntia kuin sen ampeeritunteja on. Muutaman illan käyttö taskulampulla on tavallinen kokemus.
+**Järkevyys:** Sama tulos saadaan suoraan ampeeritunneista: $2{,}0\,\text{Ah} : 0{,}25\,\text{A} = 8{,}0\,\text{h}$, koska ampeerit supistuvat. Virta on neljäsosa ampeerista, joten paristo kestää neljä kertaa niin monta tuntia kuin sen ampeeritunteja on. Kahdeksan tuntia vastaa muutaman illan käyttöä, mikä on taskulampulle tavallista.
 
 ## fy6-1-L3-02
 **Annettu:** $9{,}0\,\text{V}$:n paristo: $U_1 = 9{,}0\,\text{V}$, $Q_1 = 0{,}50\,\text{Ah}$; AA-paristo: $U_2 = 1{,}5\,\text{V}$, $Q_2 = 2{,}5\,\text{Ah}$
-**Kysytty:** energioiden suhde, eli kuinka monta kertaa suurempi on $9{,}0\,\text{V}$:n pariston energia $E_1$ kuin AA-pariston energia $E_2$
+**Kysytty:** energioiden suhde eli kuinka moninkertainen $9{,}0\,\text{V}$:n pariston energia $E_1$ on AA-pariston energiaan $E_2$ verrattuna
 **Periaate:** Pariston siirtämä energia riippuu sekä varauksesta että jännitteestä, koska jännite kertoo energian jokaista varausyksikköä kohti. Lasketaan kummankin energia $E = UQ$ ja verrataan niitä yhdellä jakolaskulla. Suurempi varaus ei yksin ratkaise, koska AA-paristosta siirtyy jokaista coulombia kohti vähemmän energiaa.
 **Kaava:** $$\begin{aligned} E_1 &= U_1 Q_1 \\ E_2 &= U_2 Q_2 \\ \dfrac{E_1}{E_2} &= \dfrac{U_1 Q_1}{U_2 Q_2} \end{aligned}$$
 **Muunnokset:** $0{,}50\,\text{Ah} = 0{,}50\,\text{A}\cdot 3600\,\text{s} = 1800\,\text{C}$ ja $2{,}5\,\text{Ah} = 2{,}5\,\text{A}\cdot 3600\,\text{s} = 9000\,\text{C}$
 **Sijoitus:** $E_1 = 9{,}0\,\text{V}\cdot 1800\,\text{C} = 16\,200\,\text{J}$ ja $E_2 = 1{,}5\,\text{V}\cdot 9000\,\text{C} = 13\,500\,\text{J}$, joten $\dfrac{E_1}{E_2} = \dfrac{16\,200\,\text{J}}{13\,500\,\text{J}} = 1{,}2$
-**Vastaus:** $1{,}2$ kertaa, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Jännite on $9{,}0\,\text{V}$ : $1{,}5\,\text{V}$ eli kuusi kertaa suurempi, mutta varaus on viisi kertaa pienempi. Kuusi viidesosaa on $1{,}2$, sama tulos ilman muunnoksia. Pienempi paristo voi siis siirtää hieman enemmän energiaa, vaikka sen varaus on paljon pienempi.
+**Vastaus:** $1{,}2$-kertaisen, kaksi merkitsevää numeroa kuten lähtötiedoissa.
+**Järkevyys:** Jännite on $9{,}0\,\text{V}$ : $1{,}5\,\text{V}$ eli kuusinkertainen, mutta varaus on vain viidesosa AA-pariston varauksesta. Kuusi viidesosaa on $1{,}2$, sama tulos ilman muunnoksia. Pienempi paristo voi siis siirtää hieman enemmän energiaa, vaikka sen varaus on paljon pienempi.
 
 ## fy6-1-L3-03
-**Kysytty:** pyörän valon kytkentäkaavio, jossa on kaksi paristoa peräkkäin, kytkin, lamppu ja ampeerimittari samassa silmukassa, sekä sovittu virran suunta
-**Periaate:** Kytkentäkaavio näyttää, mitkä komponentit on kytketty toisiinsa ja missä järjestyksessä virta kulkee niiden läpi. Paristo piirretään pitkällä ohuella viivalla (plusnapa) ja lyhyellä paksulla viivalla (miinusnapa), lamppu ympyränä, jossa on risti, ja ampeerimittari ympyränä, jossa on A. Ampeerimittari mittaa sen läpi kulkevaa virtaa, joten se kytketään samaan silmukkaan lampun kanssa. Virta kulkee ulkoisessa piirissä plusnavasta miinusnapaan.
+**Kysytty:** pyörän valon kytkentäkaavio, jossa on kaksi paristoa peräkkäin, kytkin, lamppu ja virtamittari samassa silmukassa, sekä sovittu virran suunta
+**Periaate:** Kytkentäkaavio näyttää, mitkä komponentit on kytketty toisiinsa ja missä järjestyksessä virta kulkee niiden läpi. Paristo piirretään pitkällä ohuella viivalla (plusnapa) ja lyhyellä paksulla viivalla (miinusnapa), lamppu ympyränä, jossa on risti, ja virtamittari ympyränä, jossa on A. Virtamittari mittaa sen läpi kulkevaa virtaa, joten se kytketään samaan silmukkaan lampun kanssa. Virta kulkee ulkoisessa piirissä plusnavasta miinusnapaan.
 **Mallivastaus:** Piirsin yhden suorakulmion muotoisen silmukan.
 
 Sen vasempaan reunaan tulevat kaksi paristokennoa peräkkäin niin, että ylemmän kennon miinusnapa on kiinni alemman kennon plusnavassa ja ylemmän kennon plusnapa on ylöspäin.
 
-Yläreunaan piirsin suljetun kytkimen (vipu kosketuksissa) ja lampun, oikeaan reunaan ampeerimittarin.
+Yläreunaan piirsin suljetun kytkimen (vipu kosketuksissa) ja lampun, oikeaan reunaan virtamittarin.
 
 Johtimet ovat suoria vaaka- ja pystyviivoja, ja kaikki komponentit ovat samassa silmukassa, joten sama virta kulkee jokaisen läpi.
 
-Virran nuoli osoittaa plusnavasta yläreunaa pitkin kytkimen ja lampun kautta ampeerimittariin ja sieltä alareunaa pitkin miinusnapaan.
+Virran nuoli osoittaa plusnavasta yläreunaa pitkin kytkimen ja lampun kautta virtamittariin ja sieltä alareunaa pitkin miinusnapaan.
 
 Komponenttien järjestys silmukassa voi olla toinenkin, koska virta on sama silmukan joka kohdassa.
 
@@ -158,27 +158,27 @@ Väite, jonka mukaan elektronit liikkuvat kytkimen raon yli, on väärin, koska 
 
 ## fy6-1-L2-05
 **Annettu:** virta $I$ ajanhetkinä $t = 0\,\text{s},\ 10\,\text{s},\ \ldots,\ 60\,\text{s}$ taulukosta: $0{,}50\,\text{A}$, $0{,}46\,\text{A}$, $0{,}42\,\text{A}$, $0{,}37\,\text{A}$, $0{,}34\,\text{A}$, $0{,}30\,\text{A}$, $0{,}28\,\text{A}$
-**Kysytty:** a) lampun läpi $60\,\text{s}$:ssa kulkenut varaus $Q$ yksikössä $\text{C}$; b) virran keskiarvo $I_{\text{ka}}$ yksikössä $\text{A}$; c) toisen ampeerimittarin lukema hetkellä $30\,\text{s}$
+**Kysytty:** a) lampun läpi $60\,\text{s}$:ssa kulkenut varaus $Q$ yksikössä $\text{C}$; b) virran keskiarvo $I_{\text{ka}}$ yksikössä $\text{A}$; c) toisen virtamittarin lukema hetkellä $30\,\text{s}$
 **Periaate:** Kun virta on vakio, varaus on $Q = It$. Virta muuttuu tasaisesti jokaisella $10\,\text{s}$:n välillä, joten välin virtana käytetään välin päiden virtojen keskiarvoa, ja välien varaukset lasketaan yhteen. Keskivirta on kokonaisvaraus jaettuna kokonaisajalla. Virta ei kulu lampussa, koska varaus kiertää suljetussa piirissä, joten virta on lampun molemmin puolin yhtä suuri.
 **Kaava:** $$\begin{aligned} Q &= \sum I_{\text{väli}}\,\Delta t \\ I_{\text{ka}} &= \dfrac{Q}{t} \end{aligned}$$
 **Muunnokset:** Virrat ovat ampeereina ja ajat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** Välien keskivirrat ovat $0{,}48\,\text{A}$, $0{,}44\,\text{A}$, $0{,}395\,\text{A}$, $0{,}355\,\text{A}$, $0{,}32\,\text{A}$ ja $0{,}29\,\text{A}$, joten välien varaukset ovat $4{,}8\,\text{C}$, $4{,}4\,\text{C}$, $3{,}95\,\text{C}$, $3{,}55\,\text{C}$, $3{,}2\,\text{C}$ ja $2{,}9\,\text{C}$. Summa on $22{,}8\,\text{C}$, joten $Q = 22{,}8\,\text{C}$ ja $I_{\text{ka}} = \dfrac{22{,}8\,\text{C}}{60\,\text{s}} = 0{,}38\,\text{A}$.
-**Vastaus:** a) $23\,\text{C}$ (laskettu $22{,}8\,\text{C}$), kaksi merkitsevää numeroa kuten virroissa. b) Keskivirta on $0{,}38\,\text{A}$. c) Toinen ampeerimittari näyttää samaa kuin ensimmäinen, $0{,}37\,\text{A}$, koska virta ei kulu lampussa.
+**Vastaus:** a) $23\,\text{C}$ (laskettu $22{,}8\,\text{C}$), kaksi merkitsevää numeroa kuten virroissa. b) Keskivirta on $0{,}38\,\text{A}$. c) Toinen virtamittari näyttää samaa kuin ensimmäinen, $0{,}37\,\text{A}$, koska virta ei kulu lampussa.
 **Järkevyys:** Virta pysyy koko ajan välillä $0{,}28\,\text{A}$–$0{,}50\,\text{A}$, joten varaus on välillä $0{,}28\,\text{A}\cdot 60\,\text{s} = 16{,}8\,\text{C}$ ja $0{,}50\,\text{A}\cdot 60\,\text{s} = 30\,\text{C}$. Tulos $22{,}8\,\text{C}$ ja keskivirta $0{,}38\,\text{A}$ ovat näiden välissä, kuten pitääkin.
 
 ## fy6-1-L2-06
-**Kysytty:** a) palaako lamppu piirissä A ja mikä on oppilaan päättelyn virhe; b) palaako lamppu piirissä B ja minne virta kulkee; c) kuinka piiri A korjataan
+**Kysytty:** a) palaako lamppu piirissä A ja mikä on opiskelijan päättelyn virhe; b) palaako lamppu piirissä B ja minne virta kulkee; c) kuinka piiri A korjataan
 **Periaate:** Sähkövirta kulkee vain suljetussa virtapiirissä, jossa varaus kiertää paristosta komponentin läpi takaisin paristoon. Virta ei kulu lampussa, vaan sama virta tulee lamppuun ja lähtee siitä. Paksu johto päästää virran kulkemaan paljon helpommin kuin lampun hehkulanka, joten lähes koko virta kulkee johdon kautta.
-**Mallivastaus:** a) Lamppu ei pala piirissä A. Silmukka ei ole suljettu, koska lampun toinen kanta ja pariston miinusnapa eivät ole yhteydessä, joten varaus ei pääse kiertämään eikä virta kulje missään. Oppilaan virhe on ajatella, että virta kuluu lampussa loppuun: virta ei kulu, vaan varaus kiertää ja palaa paristoon, ja siksi paluujohto tarvitaan.
+**Mallivastaus:** a) Lamppu ei pala piirissä A. Silmukka ei ole suljettu, koska lampun toinen napa ja pariston miinusnapa eivät ole yhteydessä, joten varaus ei pääse kiertämään eikä virta kulje missään. Opiskelijan virhe on ajatella, että virta kuluu lampussa loppuun: virta ei kulu, vaan varaus kiertää ja palaa paristoon, ja siksi paluujohto tarvitaan.
 
-b) Lamppu ei pala piirissä B. Lamppu on ohitettu paksulla johdolla, ja varaus kulkee silmukan suljettuna pitävän johdon kautta lampun ohi. Lampun läpi ei kulje virtaa, joten siihen ei siirry energiaa. Johto yhdistää lampun kannat, joten se ohittaa lampun; tämä on oikosulku, jota ei saa tehdä todellisella paristolla, koska paristo ja johto voivat lämmetä.
+b) Lamppu ei pala piirissä B. Paksu johto yhdistää lampun navat, joten varaus kulkee johtoa pitkin lampun ohi. Lampun läpi ei juuri kulje virtaa, joten siihen ei juuri siirry energiaa. Tämä on oikosulku, jota ei saa tehdä todellisella paristolla, koska paristo ja johto voivat lämmetä.
 
-c) Piiri A korjataan yhdistämällä lampun toinen kanta johdolla pariston miinusnapaan, jolloin syntyy suljettu silmukka ja virta kulkee lampun läpi.
+c) Piiri A korjataan yhdistämällä lampun toinen napa johdolla pariston miinusnapaan, jolloin syntyy suljettu silmukka ja virta kulkee lampun läpi.
 
 ## fy6-1-L2-07
-**Kysytty:** a) miten ampeerimittari kytketään ja mittaus tehdään; b) virtojen keskiarvot ennen lamppua ja lampun jälkeen; c) tukevatko mittaukset sitä, että virta kuluu lampussa
-**Periaate:** Ampeerimittari mittaa virran, joka kulkee sen läpi, joten se kytketään virtapiirin silmukkaan sarjaan, jolloin koko mitattava virta kulkee sen kautta. Jos virta kuluisi lampussa, mittarin pitäisi näyttää lampun jälkeen selvästi pienempää lukemaa kuin ennen lamppua. Mittaustulokset eivät ole täsmälleen samat, koska lukemaan liittyy epävarmuus, ja pienet erot suuntaan ja toiseen kuuluvat tähän.
-**Mallivastaus:** a) Ampeerimittari kytketään silmukkaan sarjaan: piiri avataan mitattavasta kohdasta ja mittari liitetään avoimeen kohtaan, niin että koko virta kulkee sen läpi. Ensin mittari on lampun ja pariston plusnavan välissä, ennen lamppua. Sitten mittari siirretään lampun ja pariston miinusnavan väliin, jolloin se mittaa virran lampun jälkeen.
+**Kysytty:** a) miten virtamittari kytketään ja mittaus tehdään; b) virtojen keskiarvot ennen lamppua ja lampun jälkeen; c) tukevatko mittaukset sitä, että virta kuluu lampussa
+**Periaate:** Virtamittari mittaa virran, joka kulkee sen läpi, joten se kytketään virtapiirin silmukkaan sarjaan, jolloin koko mitattava virta kulkee sen kautta. Jos virta kuluisi lampussa, mittarin pitäisi näyttää lampun jälkeen selvästi pienempää lukemaa kuin ennen lamppua. Mittaustulokset eivät ole täsmälleen samat, koska lukemaan liittyy epävarmuus, ja pienet erot suuntaan ja toiseen kuuluvat tähän.
+**Mallivastaus:** a) Virtamittari kytketään silmukkaan sarjaan: piiri avataan mitattavasta kohdasta ja mittari liitetään avoimeen kohtaan, niin että koko virta kulkee sen läpi. Ensin mittari on lampun ja pariston plusnavan välissä, ennen lamppua. Sitten mittari siirretään lampun ja pariston miinusnavan väliin, jolloin se mittaa virran lampun jälkeen.
 
 b) Ennen lamppua summa on $$\begin{aligned} &0{,}32\,\text{A} + 0{,}30\,\text{A} + 0{,}33\,\text{A} \\ &+ 0{,}29\,\text{A} + 0{,}31\,\text{A} \\ &= 1{,}55\,\text{A} \end{aligned}$$, joten keskiarvo on $1{,}55\,\text{A} : 5 = 0{,}310\,\text{A}$. Lampun jälkeen summa on $$\begin{aligned} &0{,}31\,\text{A} + 0{,}30\,\text{A} + 0{,}32\,\text{A} \\ &+ 0{,}30\,\text{A} + 0{,}30\,\text{A} \\ &= 1{,}53\,\text{A} \end{aligned}$$, joten keskiarvo on $1{,}53\,\text{A} : 5 = 0{,}306\,\text{A}$.
 
@@ -202,7 +202,7 @@ c) Keskiarvojen ero on $0{,}004\,\text{A}$, mikä on pienempi kuin mittarin reso
 **Muunnokset:** Nopeus lasketaan ensin yksikössä $\text{m/s}$ ja muutetaan: $1\,\text{m/s} = 1000\,\text{mm/s}$. Aika sekunneista tunneiksi: $1\,\text{h} = 3600\,\text{s}$.
 **Sijoitus:** Sekunnissa kulkee $\dfrac{N}{t} = \dfrac{0{,}40\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 2{,}50 \cdot 10^{18}\,\text{1/s}$ elektronia, joten $v = \dfrac{2{,}50 \cdot 10^{18}\,\text{1/s}}{1{,}3 \cdot 10^{23}\,\text{1/m}} = 1{,}92 \cdot 10^{-5}\,\text{m/s} = 1{,}92 \cdot 10^{-2}\,\text{mm/s}$. Aika on $t = \dfrac{1{,}0\,\text{m}}{1{,}92 \cdot 10^{-5}\,\text{m/s}} \approx 5{,}21 \cdot 10^{4}\,\text{s} = \dfrac{5{,}21 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} \approx 14{,}5\,\text{h}$.
 **Vastaus:** a) $0{,}019\,\text{mm/s}$, kaksi merkitsevää numeroa kuten virrassa $0{,}40\,\text{A}$ ja elektronien tiheydessä. b) Matkan $1{,}0\,\text{m}$ kulkemiseen kuluu noin $14\,\text{h}$. c) Lamppu syttyy lähes heti, koska johto on valmiiksi täynnä vapaita elektroneja. Kytkentämuutos etenee piirissä hyvin nopeasti mutta rajallisella nopeudella, joten elektronit lähtevät liikkeelle koko piirissä lähes heti. Energiaa siirtyy lamppuun, vaikka kukin elektroni etenee hitaasti, koska lampun oman hehkulangan elektronit alkavat liikkua eikä lamppu odota pariston elektroneja.
-**Järkevyys:** Nopeus $0{,}019\,\text{mm/s}$ tarkoittaa noin $$\begin{aligned} &0{,}0192\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ tunnissa, joten metriin kuluu noin $14\,\text{h}$ kuten laskettiin. Sekunnissa kulkeva $2{,}5 \cdot 10^{18}$ elektronia on mitättömän pieni osa johdon $1{,}3 \cdot 10^{23}$ elektronista metriä kohti, mikä sopii hitaaseen etenemiseen. Virta $0{,}40\,\text{A}$ tarkoittaa joka sekunti varausta $0{,}40\,\text{C}$, joka vastaa noin $2{,}5 \cdot 10^{18}$ elektronia.
+**Järkevyys:** Nopeus $0{,}019\,\text{mm/s}$ tarkoittaa noin $$\begin{aligned} &0{,}0192\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ tunnissa, joten metriin kuluu noin $14\,\text{h}$ kuten laskettiin. Poikkileikkauksen läpi kulkee sekunnissa $2{,}5 \cdot 10^{18}$ elektronia. Se on mitättömän pieni osa niistä $1{,}3 \cdot 10^{23}$ vapaasta elektronista, jotka ovat metrin pituisessa johdossa, mikä sopii hitaaseen etenemiseen. Virta $0{,}40\,\text{A}$ tarkoittaa joka sekunti varausta $0{,}40\,\text{C}$, joka vastaa noin $2{,}5 \cdot 10^{18}$ elektronia.
 
 ## fy6-1-L1-09
 **Kysytty:** mitkä viidestä väitteestä taskulampun virrasta, varauksesta ja energiasta ovat tosia.
@@ -232,7 +232,7 @@ $E = UQ = 3{,}0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Muunnokset:** Virta on ampeereina ja ajat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $Q = 0{,}50\,\text{A}\cdot 40\,\text{s} + \tfrac{1}{2}\cdot 0{,}50\,\text{A}\cdot 60\,\text{s} = 20\,\text{C} + 15\,\text{C} = 35\,\text{C}$, ja $E = 4{,}0\,\text{V}\cdot 35\,\text{C} = 140\,\text{J}$
 **Vastaus:** $140\,\text{J} \approx 1{,}4 \cdot 10^{2}\,\text{J}$, kaksi merkitsevää numeroa kuten luetuissa virroissa ja jännitteessä.
-**Järkevyys:** Jos virta olisi koko $100\,\text{s}$ suurin arvo $0{,}50\,\text{A}$, varaus olisi $50\,\text{C}$ ja energia $200\,\text{J}$. Virta on suurimmasta arvostaan vain osan aikaa, joten tulos $140\,\text{J}$ on pienempi, kuten pitääkin.
+**Järkevyys:** Jos virta olisi koko $100\,\text{s}$:n ajan $0{,}50\,\text{A}$, varaus olisi $50\,\text{C}$ ja energia $200\,\text{J}$. Virta on suurimmasta arvostaan vain osan aikaa, joten tulos $140\,\text{J}$ on pienempi, kuten pitääkin.
 
 ## fy6-1-L1-10
 **Kysytty:** johdon poikkileikkauksen läpi $1{,}0\,\text{s}$:ssa kulkevien elektronien lukumäärän $N$ suuruusluokka.
@@ -243,4 +243,4 @@ $E = UQ = 3{,}0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Arvio päässä.** $Q \approx 10^{-2}\,\text{A}\cdot1\,\text{s} = 10^{-2}\,\text{C}$ ja $e \approx 1{,}6\cdot10^{-19}\,\text{C}$ antavat $N \approx 10^{-2} : 10^{-19} \approx 10^{17}$.
 **Tarkempi lasku.** $Q = 0{,}010\,\text{A}\cdot1{,}0\,\text{s} = 0{,}010\,\text{C}$ ja $N = Q : e = 6{,}2\cdot10^{16}$. Suuruusluokan raja on noin $3$ (tarkemmin $\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kerroin $6{,}2$ on rajaa suurempi, joten suuruusluokka on $10^{17}$.
 **Vastaus:** $10^{17}$.
-**Järkevyys:** Virralla $9{,}5\ldots10{,}5\,\text{mA}$ lukumäärä on $5{,}9\cdot10^{16}\ldots6{,}6\cdot10^{16}$ eli aina sama suuruusluokka. Luku on valtava: siksi virtaa ei mitata elektroneina vaan ampeereina, jossa yksi $\text{A}$ on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa.
+**Järkevyys:** Virralla $9{,}5\ldots10{,}5\,\text{mA}$ lukumäärä on $5{,}9\cdot10^{16}\ldots6{,}6\cdot10^{16}$ eli aina sama suuruusluokka. Luku on valtava: siksi virtaa ei ilmoiteta elektroneina sekunnissa vaan ampeereina ($\text{A}$). Jo yksi ampeeri on noin $6{,}2\cdot10^{18}$ elektronia sekunnissa.

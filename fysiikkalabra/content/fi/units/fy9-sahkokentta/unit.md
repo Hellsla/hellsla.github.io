@@ -639,7 +639,7 @@ Vastuksen yli on siis vain se osa lähteen jännitteestä, joka ei jää LEDin y
 - **Energia $QU$.** Kondensaattoriin varastoituu $\tfrac12 QU$; toinen puoli muuttuu latauksessa johtimien sisäenergiaksi.
 - **Eriste irrotetussa kondensaattorissa.** Varaus pysyy, joten jännite ja energia pienenevät, eivät kasva.
 - **Etuvastus ilman LEDin jännitettä.** Vastuksen yli on vain $U - U_\text{D}$.
-- **Suuri jännite on aina vaarallinen.** Vaara syntyy kehon kautta kulkevasta virrasta, jonka ajaa kahden kohdan välinen jännite.
+- **Suuri jännite on aina vaarallinen.** Vaara syntyy kehon kautta kulkevasta virrasta, jonka kehon kahden kohdan välinen jännite aiheuttaa.
 
 ## Kertaa tarvittaessa {Kertaa}
 

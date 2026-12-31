@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b16dd330f01ddf15
+CONTENT-HASH: 9e8c52aaefe92389
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: b16dd330f01ddf15
 (none)
 
 ## Checked
-- Own 390 px captures from preview/ (built after the edit), solutions opened: L2-05 (changed sum, table and mean), whole card; values shown consistently.
-- Packet capture open-exercises-L2-1280-7 for layout. No clipping, KaTeX errors or overflow.
+- batch delta review, round 3: the Opiskelija/Opiskelijan line (crop fy4-7-0); opened at 390 px from the rebuilt page (scratchpad/kv/r3m.png): correct, no raw LaTeX or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

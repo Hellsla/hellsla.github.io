@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ade7b4132249a6c7
+CONTENT-HASH: ba245e8da1a701f5
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review of the 121.8 language corrections: diff read; both predictions opened, 1280; slides montage.
+Delta review of the B 1220 corrections (items 68-75), and the \tfrac fix in the koe-2 intro: koe-2 intro rendered at 390 px from the rebuilt preview/fy7-7.html: line spacing even, fraction legible.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -159,7 +159,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vain kuuman veden määrä muuttuu",
-      "intro": "Testaa ennuste 2. Kappale on nyt vettä, jonka lämpötila on $90\\,{}^\\circ\\text{C}$. Astiassa on $0{,}50\\,\\text{kg}$ vettä, jonka lämpötila on $20\\,{}^\\circ\\text{C}$. Muuta vain kuuman veden massaa. Kirjaa tasapainolämpötila ainakin kahdella massalla, esimerkiksi $0{,}20\\,\\text{kg}$, $0{,}50\\,\\text{kg}$ ja $0{,}80\\,\\text{kg}$. Millä massalla tulos on alkulämpötilojen keskiarvo?",
+      "intro": "Testaa ennuste 2. Kappale on nyt vettä, jonka lämpötila on $90\\,{}^\\circ\\text{C}$. Astiassa on $0{,}50\\,\\text{kg}$ vettä, jonka lämpötila on $20\\,{}^\\circ\\text{C}$. Muuta vain kuuman veden massaa. Kirjaa tasapainolämpötila ainakin kahdella massalla. Kokeile esimerkiksi massoja $0{,}20\\,\\text{kg}$, $0{,}50\\,\\text{kg}$ ja $0{,}80\\,\\text{kg}$. Millä massalla tulos on alkulämpötilojen keskiarvo?",
       "initial": {
         "mW": 0.5,
         "TW0": 20,

@@ -1,13 +1,13 @@
 ## fy2-k1
 
 ### a)
-**Perustelu:** Pyöräilijä polkee lihaksillaan. Lihasten energia tulee ravinnon kemiallisesta energiasta. Polkeminen antaa pyörälle liike-energiaa. Dynamo muuttaa osan pyörän liike-energiasta sähköenergiaksi, ja lamppu muuttaa sähköenergian säteilyenergiaksi eli valoksi (ja lämmöksi). Ensimmäinen vaihtoehto unohtaa, mistä sähkö tulee.
+**Perustelu:** Pyöräilijä polkee lihaksillaan. Lihasten energia tulee ravinnon kemiallisesta energiasta. Polkeminen antaa pyörälle liike-energiaa. Dynamo muuttaa osan pyörän liike-energiasta sähköenergiaksi, ja lamppu muuttaa sähköenergian säteilyenergiaksi eli valoksi (ja lämmöksi). Ensimmäisessä vaihtoehdossa ei oteta huomioon, mistä sähkö on peräisin.
 
 ### b)
 **Perustelu:** Jokaisessa pompussa osa pallon mekaanisesta energiasta eli liike- ja potentiaalienergiasta muuttuu pallon ja lattian lämpöenergiaksi ja ääneksi. Energia ei häviä. Se muuttuu kuitenkin muotoon, josta pallo ei saa sitä takaisin liikkeeseen. Energian säilyminen ei vaadi, että pallo pomppaa yhtä korkealle. Se vaatii, että kaikkien energiamuotojen summa pysyy samana.
 
 ### c)
-**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, mikä on $43\,200\,\text{J} \approx 43\,\text{kJ}$. Vastaus $12\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
+**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, mikä on $43\,200\,\text{J} \approx 43\,\text{kJ}$. Vastaukseksi saadaan $12\,\text{kJ}$, jos wattituntia luullaan kilojouleksi.
 
 ### d)
 **Perustelu:** Energia on teho kertaa aika. LED-lamppu kuluttaa $5\,\text{W} \cdot 10\,\text{h} = 50\,\text{Wh}$ ja hehkulamppu $60\,\text{W} \cdot 1\,\text{h} = 60\,\text{Wh}$. Hehkulamppu kuluttaa enemmän, vaikka se palaa vain kymmenesosan ajasta. Pelkkä teho tai pelkkä aika ei ratkaise.
@@ -143,7 +143,7 @@ $$
 **Muunnokset:** $E_\text{hyöty} = 18\,000 \cdot 3{,}6\,\text{MJ} = 64\,800\,\text{MJ}$; $1\,000\,\text{g} = 1\,\text{kg}$
 **Sijoitus:** Pelletit: $m = \dfrac{112\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}85} \approx 8{,}54 \cdot 10^{6}\,\text{g} \approx 8540\,\text{kg}$. Öljy: $m = \dfrac{74\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}90} \approx 5{,}33 \cdot 10^{6}\,\text{g} \approx 5330\,\text{kg}$
 **Vastaus:** Pelletit vapauttavat poltettaessa noin $8500\,\text{kg} = 8{,}5\,\text{t}$ ja öljy noin $5300\,\text{kg} = 5{,}3\,\text{t}$ hiilidioksidia vuodessa. Vastaus on annettu kahdella merkitsevällä numerolla, koska päästökerroin $74\,\text{g/MJ}$ on annettu kahdella.
-**Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama. Loppu tulee pelletin pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykselle.
+**Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama. Loppu tulee pellettikattilan pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykseen.
 
 ### d)
 **Kysytty:** millä ehdoilla pellettilämmitys voi olla ilmaston kannalta öljylämmitystä parempi
@@ -275,7 +275,7 @@ Se on yli $10$ kertaa suurempi kuin epävarmuus $40\,\text{kWh}$, ja välit ovat
 - Pienikin ero lukemissa tulkitaan todelliseksi, vaikka se on epävarmuutta pienempi.
 - Kuukausituotannot yhdistetään viivalla tai niihin sovitetaan suora.
 - Keskiteho lasketaan jakamalla vuosituotanto $12$ kuukaudella, jolloin yksikkö on kilowattitunti kuukaudessa eikä teho.
-- Huipputeho luullaan tehoksi, jolla paneelit tuottavat koko ajan.
+- Huipputehoa luullaan tehoksi, jolla paneelit tuottavat sähköä koko ajan.
 
 ## fy2-k5
 
@@ -383,7 +383,7 @@ $$
 ### b)
 **Annettu:** $P = 150\,\text{W}$, $t = 1\,\text{h}$, $\eta = 0{,}25$, banaani $0{,}45\,\text{MJ}$
 **Kysytty:** ravintoenergia $E_\text{ravinto}$ ja banaanien määrä
-**Periaate:** Lihasten antama energia on teho kertaa aika. Lihakset muuttavat vain neljäsosan ravinnon energiasta polkemiseksi, joten ravintoenergiaa kuluu nelinkertaisesti.
+**Periaate:** Lihasten antama energia on teho kertaa aika. Lihakset muuttavat vain neljäsosan ravinnon energiasta polkemisen hyötyenergiaksi, joten ravintoenergiaa kuluu neljä kertaa niin paljon kuin hyötyenergiaa saadaan.
 **Kaava:** $$
 \begin{aligned}
 E &= Pt \\

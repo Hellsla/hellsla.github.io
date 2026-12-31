@@ -156,7 +156,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: jaksonajan sovitus",
-      "intro": "Testaa ennuste 2. Mallin amplitudi on $6{,}0\\,\\text{cm}$, ja se pysyy vakiona. Muuta vain mallin jaksonaikaa ja kirjaa ainakin arvot $0{,}80\\,\\text{s}$ ja $1{,}60\\,\\text{s}$. Katso, miten huippujen määrä muuttuu. Katso myös, millä jaksonajalla sovitusvirhe on pienin.",
+      "intro": "Testaa ennuste 2. Mallin amplitudi on $6{,}0\\,\\text{cm}$, ja se pysyy vakiona. Muuta vain mallin jaksonaikaa. Kirjaa täysien värähdysten määrä $N$ ja sovitusvirhe $d$ ainakin jaksonajoilla $0{,}80\\,\\text{s}$ ja $1{,}60\\,\\text{s}$. Katso, miten huippujen määrä muuttuu. Katso myös, millä jaksonajalla sovitusvirhe on pienin.",
       "initial": {
         "aineisto": "1",
         "A": 6,

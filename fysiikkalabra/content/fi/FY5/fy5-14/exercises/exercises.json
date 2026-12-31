@@ -54,7 +54,7 @@
     {
       "id": "fy5-14-L1-06",
       "level": 1,
-      "text": "Kaksi äänirautaa soi vuorotellen ilmassa. Toinen ääni kuulostaa selvästi korkeammalta kuin toinen, mutta kumpikin kuulostaa yhtä voimakkaalta. Mikä seuraavista on korkeammasta äänestä pakostakin totta?",
+      "text": "Kaksi äänirautaa soi vuorotellen ilmassa. Toinen ääni kuulostaa selvästi korkeammalta kuin toinen, mutta kumpikin kuulostaa yhtä voimakkaalta. Mikä seuraavista pitää varmasti paikkansa korkeammasta äänestä?",
       "kind": [
         "concept"
       ],
@@ -85,31 +85,31 @@
       "id": "fy5-14-L1-07",
       "level": 1,
       "core": true,
-      "text": "Ambulanssi ajaa tasaisella nopeudella suoraan kohti paikallaan seisovaa kuulijaa ja sireeni soi koko ajan samalla omalla taajuudellaan. Ilma on tyyntä. Mitä kuulija kuulee sireenin äänenkorkeudelle ambulanssin lähestyessä?",
+      "text": "Ambulanssi ajaa tasaisella nopeudella suoraan kohti paikallaan seisovaa kuulijaa, ja sireeni soi koko ajan samalla omalla taajuudellaan. Ilma on tyyntä. Millaisena kuulija kuulee sireenin äänenkorkeuden ambulanssin lähestyessä?",
       "kind": [
         "concept"
       ],
-      "answer": "Vakio ja korkeampi kuin sireenin oma, koska aaltorintamat tihenevät edessä.",
+      "answer": "Samana koko ajan ja korkeampana kuin sireenin oma ääni, koska aaltorintamat tihenevät auton edessä.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Yhä korkeampi mitä lähempänä auto on, koska matka kuulijaan lyhenee koko ajan.",
+          "text": "Sitä korkeampana, mitä lähempänä auto on, koska matka kuulijaan lyhenee koko ajan.",
           "figure": "fy5-14/pick-rise",
           "feedback": "Tämä on yleinen virhekäsitys. Kuultu taajuus riippuu auton nopeudesta, ei etäisyydestä. Kun nopeus on vakio, myös kuultu taajuus on vakio. Lähestyessä kasvaa äänen voimakkuus, ei korkeus."
         },
         {
-          "text": "Täsmälleen sireenin oma taajuus, koska auton liike muuttaa vain äänen voimakkuutta.",
+          "text": "Täsmälleen sireenin oman taajuuden mukaisena, koska auton liike muuttaa vain äänen voimakkuutta.",
           "figure": "fy5-14/pick-same",
           "feedback": "Sireeni värähtelee koko ajan taajuudella $f_0$, mutta kuulija havaitsee aaltorintamat tiheämmin, koska lähde liikkuu niiden perässä. Liike muuttaa siis myös kuultua taajuutta, ei vain voimakkuutta."
         },
         {
-          "text": "Sireenin omaa matalampi, koska auton liike hidastaa äänen etenemistä ilmassa.",
+          "text": "Matalampana kuin sireenin oma ääni, koska auton liike hidastaa äänen etenemistä ilmassa.",
           "figure": "fy5-14/pick-lower",
           "feedback": "Äänen nopeus ilmassa ei riipu lähteen liikkeestä. Lähestyvän lähteen edessä aallonpituus lyhenee, joten kuultu taajuus on suurempi, ei pienempi."
         },
         {
-          "text": "Vakio ja korkeampi kuin sireenin oma, koska aaltorintamat tihenevät edessä.",
+          "text": "Samana koko ajan ja korkeampana kuin sireenin oma ääni, koska aaltorintamat tihenevät auton edessä.",
           "figure": "fy5-14/pick-higher",
           "feedback": "Oikein: lähde kulkee omien aaltorintamiensa perässä, joten rintamat ovat sen edessä tiheässä ja aallonpituus on lyhyempi. Kuultu taajuus $f = \\tfrac{v}{\\lambda}$ on siksi suurempi kuin $f_0$ ja pysyy samana, kunnes auto ohittaa kuulijan.",
           "correct": true
@@ -133,7 +133,7 @@
       "kind": [
         "concept"
       ],
-      "text": "Viulun soittaman sävelen FFT-spektrissä on piikit taajuuksilla $330\\,\\text{Hz}$, $660\\,\\text{Hz}$, $990\\,\\text{Hz}$ ja $1320\\,\\text{Hz}$. Voimakkain piikki on taajuudella $660\\,\\text{Hz}$.\n\nToisessa tilanteessa kuulija seisoo aivan suoran tien vieressä. Auto ajaa tasaisella nopeudella suoraan häntä kohti, ohittaa hänet ja loittonee suoraan hänestä poispäin. Auton torven oma taajuus on $400\\,\\text{Hz}$, ja ilma on tyyntä.\n\nLuvut ovat esimerkkiarvoja. Päättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+      "text": "Viulun soittaman sävelen FFT-spektrissä on piikit taajuuksilla $330\\,\\text{Hz}$, $660\\,\\text{Hz}$, $990\\,\\text{Hz}$ ja $1320\\,\\text{Hz}$. Voimakkain piikki on taajuudella $660\\,\\text{Hz}$.\n\nToisessa tilanteessa kuulija seisoo suoran tien varressa, aivan tien reunassa. Auto ajaa tasaisella nopeudella suoraan häntä kohti, ohittaa hänet ja loittonee suoraan hänestä poispäin. Auton torven oma taajuus on $400\\,\\text{Hz}$, ja ilma on tyyntä.\n\nLuvut ovat esimerkkiarvoja. Päättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
       "answer": "1 epätosi, 2 tosi, 3 epätosi, 4 epätosi, 5 tosi",
       "unit": "",
       "tolerance": 0.02,
@@ -180,7 +180,7 @@
     {
       "id": "fy5-14-L1-11",
       "level": 1,
-      "text": "Pillistä lähtee ääni, jonka taajuus on $2{,}0\\,\\text{kHz}$. Ääni etenee ilmassa nopeudella $343{,}4\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan aallonpituus äänellä on.",
+      "text": "Pillistä lähtee ääni, jonka taajuus on $2{,}0\\,\\text{kHz}$. Ääni etenee ilmassa nopeudella $343{,}4\\,\\text{m/s}$. Arvioi ensin päässä, mitä suuruusluokkaa äänen aallonpituus on.",
       "kind": [
         "model",
         "reasoning"
@@ -195,7 +195,7 @@
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Virhe: etuliite kilo on tulkittu kymmenentuhatta kertaa, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$, jolloin $\\lambda \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Etuliite kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
+          "feedback": "Virhe: etuliitteen kilo on tulkittu tarkoittavan kymmentätuhatta, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$, jolloin $\\lambda \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Etuliite kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
@@ -204,7 +204,7 @@
         },
         {
           "text": "$10^{2}\\,\\text{m}$",
-          "feedback": "Virhe: taajuudeksi on otettu $2{,}0\\,\\text{Hz}$ eli etuliite kilo on unohdettu, jolloin $\\lambda \\approx 1{,}7\\cdot10^{2}\\,\\text{m}$. Tuhat kertaa pidempi aalto kuin kysytty ei mahtuisi huoneeseen."
+          "feedback": "Virhe: taajuudeksi on otettu $2{,}0\\,\\text{Hz}$ eli etuliite kilo on unohdettu, jolloin $\\lambda \\approx 1{,}7\\cdot10^{2}\\,\\text{m}$. Vastauksesi on tuhatkertainen oikeaan verrattuna. Niin pitkä aalto ei mahtuisi huoneeseen."
         }
       ]
     }
@@ -359,7 +359,7 @@
       "choices": [
         {
           "text": "$527\\,\\text{Hz}$: huojuntataajuus on $4\\,\\text{Hz}$ ja ääniraudan taajuus oli korkeampi kuin $523\\,\\text{Hz}$.",
-          "feedback": "Huojuntataajuus $4\\,\\text{Hz}$ on oikein, mutta puolta ei voi päätellä pelkästä huojunnasta. Jos tuntematon äänirauta olisi korkeampi, vahan lisääminen laskisi sen taajuutta lähemmäs $523\\,\\text{Hz}$:ää, ja erotus pienenisi eli huojunta hidastuisi. Huojunta nopeutui, joten äänirauta oli matalampi."
+          "feedback": "Huojuntataajuus $4\\,\\text{Hz}$ on oikein, mutta pelkästä huojunnasta ei voi päätellä, kumpi taajuus on suurempi. Jos tuntematon äänirauta olisi korkeampi, vahan lisääminen laskisi sen taajuutta lähemmäs $523\\,\\text{Hz}$:ää, ja erotus pienenisi eli huojunta hidastuisi. Huojunta nopeutui, joten äänirauta oli matalampi."
         },
         {
           "text": "$519\\,\\text{Hz}$: huojuntataajuus on $4\\,\\text{Hz}$ ja ääniraudan taajuus oli matalampi kuin $523\\,\\text{Hz}$.",
@@ -393,7 +393,7 @@
     {
       "id": "fy5-14-L3-01",
       "level": 3,
-      "text": "Syventävä tehtävä. Kuulija seisoo aivan suoran tien vieressä ja mittaa puhelimen sovelluksella ohi ajavan ambulanssin sireenin taajuuden: auton lähestyessä $476\\,\\text{Hz}$ ja sen loitotessa $404\\,\\text{Hz}$. Ambulanssin nopeus on vakio, mutta sireenin omaa taajuutta ei tiedetä.\n\nKuinka suuri on ambulanssin nopeus? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+      "text": "Syventävä tehtävä. Kuulija seisoo suoran tien varressa, aivan tien reunassa, ja mittaa puhelimen sovelluksella ohi ajavan ambulanssin sireenin taajuuden: auton lähestyessä $476\\,\\text{Hz}$ ja sen loitotessa $404\\,\\text{Hz}$. Ambulanssin nopeus on vakio, mutta sireenin omaa taajuutta ei tiedetä.\n\nKuinka suuri on ambulanssin nopeus? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
       "answer": 28,
       "unit": "m/s",
       "tolerance": 0.02
@@ -466,7 +466,7 @@
     {
       "id": "fy5-14-L3-05",
       "level": 3,
-      "text": "Kitaransoittaja näpäyttää $0{,}650\\,\\text{m}$ pitkää kieltä kahdella tavalla: kielen keskikohdasta ja aivan sillan läheltä. Äänet nauhoitetaan, ja FFT-spektreistä luetaan piikkien taajuudet ja suhteelliset amplitudit (esimerkkiaineisto). Kummassakin spektrissä perustaajuuden amplitudi on merkitty arvoksi $1{,}00$.\n\na) Mikä on kielen perustaajuus? Mitkä harmoniset puuttuvat lähes kokonaan, kun kieltä näpätään keskeltä?\n\nb) Laske aallon nopeus kielessä. Anna vastauslaatikkoon tämän kohdan tulos.\n\nc) Selitä, miksi osa harmonisista puuttuu keskeltä näpäytettäessä, ja kerro, kummalla tavalla soitettu ääni kuulostaa kirkkaammalta ja miksi.",
+      "text": "Kitaransoittaja näppää $0{,}650\\,\\text{m}$ pitkää kieltä kahdella tavalla: kielen keskeltä ja aivan tallan läheltä. Äänet nauhoitetaan, ja FFT-spektreistä luetaan piikkien taajuudet ja suhteelliset amplitudit (esimerkkiaineisto). Kummassakin spektrissä perustaajuuden amplitudi on merkitty arvoksi $1{,}00$.\n\na) Mikä on kielen perustaajuus? Mitkä harmoniset puuttuvat lähes kokonaan, kun kieltä näpätään keskeltä?\n\nb) Laske aallon nopeus kielessä. Anna vastauslaatikkoon tämän kohdan tulos.\n\nc) Selitä, miksi osa harmonisista puuttuu keskeltä näpättäessä, ja kerro, kummalla tavalla soitettu ääni kuulostaa kirkkaammalta ja miksi.",
       "kind": [
         "data",
         "model"
@@ -479,7 +479,7 @@
         "columns": [
           "$f\\,(\\text{Hz})$",
           "Keskeltä",
-          "Sillan lähellä"
+          "Tallan lähellä"
         ],
         "rows": [
           [

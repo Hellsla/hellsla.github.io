@@ -6,7 +6,7 @@
       "text": "Kattolamppu roikkuu paikallaan pystysuoran johdon varassa. Lampun paino on $18\\,\\text{N}$. Kuinka suuri on johdon jännitysvoima lamppuun?",
       "answer": 18,
       "unit": "N",
-      "tolerance": 0.02, "reason_prompt": "Mikä laki perustelee vastauksen?", "reasons": [{"text": "Newtonin I laki: lamppu on levossa, joten jännitysvoima ja paino kumoavat toisensa; molemmat vaikuttavat lamppuun.", "feedback": "Oikein. Kumoavat voimat vaikuttavat samaan kappaleeseen.", "correct": true}, {"text": "Newtonin III laki: johdon voima lamppuun on painon vastavoima.", "feedback": "Painon vastavoima on lampun voima Maahan, ei johdon voima."}, {"text": "Newtonin II laki: voima on massa kertaa kiihtyvyys.", "feedback": "Massaa ja kiihtyvyyttä ei tarvita. Lamppu on levossa, joten siihen vaikuttavien voimien summa on nolla."}]},
+      "tolerance": 0.02, "reason_prompt": "Mikä laki perustelee vastauksen?", "reasons": [{"text": "Newtonin I laki: lamppu on levossa, joten jännitysvoima ja paino kumoavat toisensa; molemmat vaikuttavat lamppuun.", "feedback": "Oikein. Toisensa kumoavat voimat vaikuttavat samaan kappaleeseen.", "correct": true}, {"text": "Newtonin III laki: johdon voima lamppuun on painon vastavoima.", "feedback": "Painon vastavoima on lampun voima Maahan, ei johdon voima."}, {"text": "Newtonin II laki: voima on massa kertaa kiihtyvyys.", "feedback": "Massaa ja kiihtyvyyttä ei tarvita. Lamppu on levossa, joten siihen vaikuttavien voimien summa on nolla."}]},
     {
       "id": "fy4-3-L1-02",
       "level": 1,
@@ -91,7 +91,7 @@
         },
         {
           "text": "Pöydän voima lattiaan, koska pöytä tukee kirjaa ja lattia pöytää",
-          "feedback": "Pöytä painaa lattiaa ja lattia tukee pöytää, mutta tämä on toinen vuorovaikutus. Tukivoiman vastavoima on voima, jonka tukivoiman aiheuttaja saa osakseen kirjalta."
+          "feedback": "Pöytä painaa lattiaa ja lattia tukee pöytää, mutta tämä on toinen vuorovaikutus. Tukivoiman vastavoima on voima, jolla kirja vaikuttaa tukivoiman aiheuttajaan."
         },
         {
           "text": "Kirjan voima pöytään, koska tukivoima on kirjan ja pöydän välinen vuorovaikutus",
@@ -103,7 +103,7 @@
     {
       "id": "fy4-3-L1-08",
       "level": 1,
-      "text": "Lapsi vetää kelkkaa köydellä vaakasuoraan ja kelkka liikkuu suoraan tasaisella nopeudella. Lapsi vetää köyttä $38\\,\\text{N}$:n voimalla. Köyden paino jätetään huomiotta. Kuinka suurella voimalla köysi vetää lasta?",
+      "text": "Lapsi vetää kelkkaa köydellä vaakasuoraan, ja kelkka liikkuu suoraan tasaisella nopeudella. Lapsi vetää köyttä $38\\,\\text{N}$:n voimalla. Köyden paino jätetään huomiotta. Kuinka suurella voimalla köysi vetää lasta?",
       "kind": [
         "reasoning"
       ],
@@ -162,7 +162,7 @@
     {
       "id": "fy4-3-L2-05",
       "level": 2,
-      "text": "Oppilas vetää köyttä, jonka toinen pää on kiinni seinässä. Voima-anturi A on oppilaan päässä ja voima-anturi B seinän päässä. Köysi on koko mittauksen ajan paikallaan, ja sen paino jätetään huomiotta. Taulukossa on esimerkkiaineisto antureiden lukemista.\n\nMillä voimalla seinä vetää köyttä sillä hetkellä, kun anturi A näyttää suurimman lukemansa? Perustele vastauksesi Newtonin laeilla. Vastauslaatikkoon tulee voiman suuruus.",
+      "text": "Opiskelija vetää köyttä, jonka toinen pää on kiinni seinässä. Voima-anturi A on opiskelijan päässä ja voima-anturi B seinän päässä. Köysi on koko mittauksen ajan paikallaan, ja sen paino jätetään huomiotta. Taulukossa on esimerkkiaineisto antureiden lukemista.\n\nMillä voimalla seinä vetää köyttä sillä hetkellä, kun anturi A näyttää suurimman lukemansa? Perustele vastauksesi Newtonin laeilla. Vastauslaatikkoon tulee voiman suuruus.",
       "kind": [
         "data",
         "experiment"
@@ -255,7 +255,7 @@
       "id": "fy4-3-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas perustelee: \"Kun nyrkki osuu seinään, seinä työntää nyrkkiä takaisin yhtä suurella voimalla. Voimat ovat vastakkaiset ja yhtä suuret, joten ne kumoavat toisensa eikä nyrkin liike muutu.\"\n\nMikä virhe oppilaan päättelyssä on?",
+      "text": "Opiskelija perustelee: \"Kun nyrkki osuu seinään, seinä työntää nyrkkiä takaisin yhtä suurella voimalla. Voimat ovat vastakkaiset ja yhtä suuret, joten ne kumoavat toisensa eikä nyrkin liike muutu.\"\n\nMikä virhe opiskelijan päättelyssä on?",
       "kind": [
         "concept"
       ],
@@ -296,7 +296,7 @@
       "choices": [
         {
           "text": "$F_{\\text{HK}} = \\tfrac{1}{10}\\,F_{\\text{KH}}$",
-          "feedback": "Tämä jakaa voimat massojen suhteessa, ikään kuin raskaampi auto työntäisi voimakkaammin. Massojen suhde $1{,}2\\,\\text{t} : 12\\,\\text{t}$ ei kuitenkaan määrää vuorovaikutuksen voimien suhdetta."
+          "feedback": "Tässä voimat on jaettu massojen suhteessa, ikään kuin raskaampi auto työntäisi voimakkaammin. Massojen suhde $1{,}2\\,\\text{t} : 12\\,\\text{t}$ ei kuitenkaan määrää vuorovaikutuksen voimien suhdetta."
         },
         {
           "text": "$F_{\\text{HK}} = F_{\\text{KH}}$",
@@ -305,7 +305,7 @@
         },
         {
           "text": "$F_{\\text{HK}} = 0$",
-          "feedback": "Tämä olettaa, että vain liikkuva auto voi työntää. Paikallaan olevakin henkilöauto on vuorovaikutuksessa kuorma-auton kanssa: kun kuorma-auto painaa sitä, se työntää kuorma-autoa takaisin."
+          "feedback": "Tässä on oletettu, että vain liikkuva auto voi työntää. Paikallaan olevakin henkilöauto on vuorovaikutuksessa kuorma-auton kanssa: kun kuorma-auto painaa sitä, se työntää kuorma-autoa takaisin."
         }
       ],
       "reason_prompt": "Mikä perustelu selittää vastauksesi?",
@@ -338,7 +338,7 @@
       "tolerance": 0.1,
       "figure": "fy4-3/anturit",
       "mistakes": [
-        {"value": 0.05, "feedback": "Vaikutusaika alkaa, kun lukema lähtee nollasta, ja päättyy, kun se palaa nollaan. Lue molemmat hetket ja vähennä ne."},
+        {"value": 0.05, "feedback": "Vaikutusaika alkaa, kun lukema lähtee nollasta, ja päättyy, kun se palaa nollaan. Lue molemmat hetket ja laske niiden erotus."},
         {"value": 0.15, "feedback": "Tämä on hetki kuvaajan aika-akselilla, ei kesto. Kesto on loppuhetken ja alkuhetken erotus."}
       ]
     }
@@ -347,7 +347,7 @@
     {
       "id": "fy4-3-L3-01",
       "level": 3,
-      "text": "Kuumailmapallo laskeutuu suoraan alas tasaisella nopeudella. Pallon, sen sisällä olevan kuuman ilman, korin ja matkustajien yhteinen paino on $4{,}62\\,\\text{kN}$, ja ympäröivän ilman noste on $4{,}35\\,\\text{kN}$.\n\nKuinka suuri on ilmanvastus palloon, ja mihin suuntaan se osoittaa? Vastaa suuruus kilonewtoneina ja kerro suunta sanoin; vain suuruus tarkistetaan.",
+      "text": "Kuumailmapallo laskeutuu suoraan alas tasaisella nopeudella. Pallon, sen sisällä olevan kuuman ilman, korin ja matkustajien yhteinen paino on $4{,}62\\,\\text{kN}$, ja ympäröivän ilman noste on $4{,}35\\,\\text{kN}$.\n\nKuinka suuri on ilmanvastus palloon, ja mihin suuntaan se osoittaa? Anna suuruus kilonewtoneina ja kerro suunta sanoin; vain suuruus tarkistetaan.",
       "answer": 0.27,
       "unit": "kN",
       "tolerance": 0.02
@@ -371,7 +371,7 @@
     {
       "id": "fy4-3-L3-04",
       "level": 3,
-      "text": "Hevonen vetää kärryä vaakasuoralla tiellä suoraan eteenpäin tasaisella nopeudella. Kärryyn vaikuttaa tien vierimisvastus $410\\,\\text{N}$ ja ilmanvastus $40\\,\\text{N}$. Hevoseen vaikuttaa ilmanvastus $30\\,\\text{N}$. Köyden massa jätetään huomiotta. Arvot ovat esimerkkiaineistoa.\n\na) Laske köyden voima kärryyn.\n\nb) Laske voima, jolla tie työntää hevosen kavioita eteenpäin. Hevosen jalat eivät liu'u tiellä.\n\nc) Oppilas sanoo: \"Hevonen vetää kärryä ja kärry vetää hevosta yhtä lujaa taaksepäin, joten ne kumoavat toisensa eikä mikään voi liikkua.\" Selitä, miksi päättely on väärä ja mikä saa hevosen ja kärryn liikkeelle.\n\nVastauslaatikkoon tulee kohdan b) voima.",
+      "text": "Hevonen vetää kärryä vaakasuoralla tiellä suoraan eteenpäin tasaisella nopeudella. Kärryyn vaikuttaa tien vierimisvastus $410\\,\\text{N}$ ja ilmanvastus $40\\,\\text{N}$. Hevoseen vaikuttaa ilmanvastus $30\\,\\text{N}$. Köyden massa jätetään huomiotta. Arvot ovat esimerkkiaineistoa.\n\na) Laske köyden voima kärryyn.\n\nb) Laske voima, jolla tie työntää hevosen kavioita eteenpäin. Hevosen jalat eivät liu'u tiellä.\n\nc) Opiskelija sanoo: \"Hevonen vetää kärryä ja kärry vetää hevosta yhtä lujaa taaksepäin, joten ne kumoavat toisensa eikä mikään voi liikkua.\" Selitä, miksi päättely on väärä ja mikä saa hevosen ja kärryn liikkeelle.\n\nVastauslaatikkoon tulee kohdan b) voima.",
       "kind": [
         "model",
         "reasoning"
@@ -383,7 +383,7 @@
     {
       "id": "fy4-3-L3-05",
       "level": 3,
-      "text": "Oppilas vetää kärryä vaakasuoralla pöydällä köydellä. Köyden päässä kädessä on voima-anturi, ja liikeanturi mittaa kärryn nopeuden. Köysi on koko ajan vaakasuorassa, ja sen massa jätetään huomiotta. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Päättele taulukosta, milloin kärryyn vaikuttavien voimien summa on nolla. Perustele ensimmäisellä lailla.\n\nb) Määritä pöydän kitkavoima kärryyn. Nopeuden ollessa vakio kärryn liikettä vastustavat voimat ovat yhtä suuria kuin köyden voima.\n\nc) Selitä, miksi anturin lukema on alussa suurempi kuin kitka, ja millä voimalla kärry vetää tällöin köyttä.\n\nVastauslaatikkoon tulee kohdan b) kitkavoima.",
+      "text": "Opiskelija vetää kärryä vaakasuoralla pöydällä köydellä. Köyden siinä päässä, josta opiskelija vetää, on voima-anturi, ja liikeanturi mittaa kärryn nopeuden. Köysi on koko ajan vaakasuorassa, ja sen massa jätetään huomiotta. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Päättele taulukosta, milloin kärryyn vaikuttavien voimien summa on nolla. Perustele ensimmäisellä lailla.\n\nb) Määritä pöydän kitkavoima kärryyn. Nopeuden ollessa vakio kärryn liikettä vastustavat voimat ovat yhtä suuria kuin köyden voima.\n\nc) Selitä, miksi anturin lukema on alussa suurempi kuin kitka, ja millä voimalla kärry vetää tällöin köyttä.\n\nVastauslaatikkoon tulee kohdan b) kitkavoima.",
       "kind": [
         "data",
         "model",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f8f70579fcb12966
+CONTENT-HASH: a0fe94a636125893
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: order-of-magnitude feedback and check agree with 15 kV; new field-line description is clear.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (ratkaisut ja L1-09 (rivit 62-64)); task, solution and criteria agree. The rest stands on the previous PASS.

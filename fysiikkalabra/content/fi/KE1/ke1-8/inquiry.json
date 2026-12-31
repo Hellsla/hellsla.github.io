@@ -1,0 +1,427 @@
+{
+ "version": 1,
+ "contribution": "Pitoisuus suhteena: massaprosentti massoista ja konsentraatio ainemäärästä ja liuoksen tilavuudesta.",
+ "learn": [
+  "laskemaan liuoksen massaprosentin.",
+  "laskemaan konsentraation ainemäärästä ja liuoksen tilavuudesta.",
+  "vertailemaan liuosten pitoisuuksia."
+ ],
+ "prior": [
+  "Liuos, liuotin ja liuennut aine (luku *Puhtaat aineet ja seokset*)",
+  "Ainemäärä ja moolimassa (luku *Ainemäärä ja moolimassa*)",
+  "Prosenttilaskenta ja tilavuuden yksiköt $\\textsf{ml}$ ja $\\textsf{l}$ (yläkoulu)"
+ ],
+ "activities": [
+  {
+   "id": "hook",
+   "stage": "herata",
+   "type": "hook",
+   "text": "Mehutiivisteen pullossa lukee: sekoita $1 + 4$. Jokainen lasillinen maistuu samalta, olipa lasi pieni tai suuri.",
+   "question": "Miten liuoksen väkevyyden voi ilmoittaa niin, että sen ymmärtää ilman maistamista?"
+  },
+  {
+   "id": "pr-mehu",
+   "stage": "herata",
+   "type": "choice",
+   "title": "Kertaa yläkoulusta: seossuhde",
+   "prompt": "Mitä mehutiivisteen ohje $1 + 4$ tarkoittaa?",
+   "choices": [
+    {
+     "text": "Yksi osa tiivistettä ja neljä osaa vettä.",
+     "feedback": "Juuri näin. Osia on yhteensä viisi, joten tiivistettä on viidesosa juomasta.",
+     "correct": true
+    },
+    {
+     "text": "Tiivistettä on neljäsosa koko juomasta.",
+     "feedback": "Osia on yhteensä $1 + 4 = 5$, joten tiivistettä on viidesosa. Neljäsosa olisi ohje $1 + 3$."
+    },
+    {
+     "text": "Yksi osa vettä ja neljä osaa tiivistettä.",
+     "feedback": "Ensimmäinen luku on tiivisteen osa, ja vettä on enemmän. Muuten juoma olisi hyvin väkevää."
+    }
+   ]
+  },
+  {
+   "id": "pred-1",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste: kaksi lasia",
+   "justify": true,
+   "prompt": "Lasiin A liuotetaan $10\\,\\text{g}$ sokeria $90\\,\\text{g}$:aan vettä ja lasiin B $20\\,\\text{g}$ sokeria $90\\,\\text{g}$:aan vettä. Onko lasin B liuoksen massaprosentti kaksi kertaa niin suuri kuin lasin A?",
+   "reveal": {
+    "after": "exp-1",
+    "min": 2
+   },
+   "choices": [
+    {
+     "text": "On, sillä sokeria on kaksi kertaa niin paljon.",
+     "feedback": "Vertaa taulukon massaprosentteja: $10{,}0\\,\\%$ ja $18{,}2\\,\\%$. Sokerin lisääminen kasvattaa myös liuoksen massaa, joka on nimittäjässä."
+    },
+    {
+     "text": "Ei, se on pienempi kuin kaksi kertaa A:n massaprosentti.",
+     "feedback": "Taulukossa on $10{,}0\\,\\%$ ja $18{,}2\\,\\%$. Kun sokeria lisätään, myös liuoksen massa kasvaa, joten osuus ei kaksinkertaistu.",
+     "correct": true
+    },
+    {
+     "text": "Ei, ne ovat yhtä suuret, koska vettä on yhtä paljon.",
+     "feedback": "Taulukossa massaprosentit ovat $10{,}0\\,\\%$ ja $18{,}2\\,\\%$. Vettä on yhtä paljon, mutta liuennutta ainetta ei."
+    }
+   ]
+  },
+  {
+   "id": "pred-2",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste: suurempi mittapullo",
+   "prompt": "Liuotat $12\\,\\text{g}$ ruokasuolaa ensin niin, että liuosta on $100\\,\\textsf{ml}$, ja sitten niin, että liuosta on $500\\,\\textsf{ml}$. Miten konsentraatio muuttuu?",
+   "reveal": {
+    "after": "exp-2",
+    "min": 3
+   },
+   "choices": [
+    {
+     "text": "Se pienenee viidesosaan.",
+     "feedback": "Taulukossa konsentraatio on $2{,}05\\,\\text{mol/}\\textsf{l}$ ja $0{,}411\\,\\text{mol/}\\textsf{l}$. Ainemäärä on sama, mutta liuosta on viisi kertaa niin paljon.",
+     "correct": true
+    },
+    {
+     "text": "Se pysyy samana, koska suolaa on yhtä paljon.",
+     "feedback": "Ainemäärä pysyy samana, mutta konsentraatio on ainemäärä liuoksen tilavuutta kohti. Taulukossa se pienenee, kun tilavuus kasvaa."
+    },
+    {
+     "text": "Se kasvaa viisinkertaiseksi.",
+     "feedback": "Kun liuosta on enemmän, sama ainemäärä jakautuu suurempaan tilavuuteen. Konsentraatio pienenee."
+    }
+   ]
+  },
+  {
+   "id": "simulaatio",
+   "stage": "tutki",
+   "type": "sim",
+   "text": "Kaksi näkymää: massaprosentti massoista ja konsentraatio mittapullossa.",
+   "howto": "Valitse näkymä ja aine. Säädä aineen massaa. Massanäkymässä säädät lisäksi veden massaa, tilavuusnäkymässä valitset mittapullon.",
+   "model": "Hiukkaset on piirretty mallina. Liuoksessa ruokasuolan natrium- ja kloridi-ionit ovat toisistaan erillään: yksi $\\ce{Na+}$-ympyrä ja yksi $\\ce{Cl-}$-ympyrä vastaavat yhdessä $0{,}01\\,\\text{mol}$ ruokasuolaa. Sakkaroosilla ja glukoosilla yksi ympyrä vastaa $0{,}01\\,\\text{mol}$ ainetta. Ympyröitä on vähintään yksi kutakin lajia. Koot eivät ole mittakaavassa, ja nesteen korkeus massanäkymässä on piirretty likimäärin. Aineiden määrät pysyvät liukoisuuden alapuolella. Simulaatio ei muunna massaprosenttia konsentraatioksi eikä päinvastoin, koska siihen tarvittaisiin liuoksen tiheys.",
+   "calc": "Massanäkymässä $m(\\text{liuos}) = m(\\text{aine}) + m(\\text{vesi})$ ja massaprosentti on $\\tfrac{m(\\text{aine})}{m(\\text{liuos})} \\cdot 100\\,\\%$. Tilavuusnäkymässä $n = \\tfrac{m}{M}$ ja $c = \\tfrac{n}{V}$."
+  },
+  {
+   "id": "exp-1",
+   "stage": "tutki",
+   "type": "experiment",
+   "core": true,
+   "title": "Koe 1: sokeria lisää",
+   "intro": "Paina *Alkutila*: lasiin liuotetaan $10\\,\\text{g}$ sakkaroosia $90\\,\\text{g}$:aan vettä. Kirjaa liuoksen massa ja massaprosentti. Muuta sitten aineen massaksi $20\\,\\text{g}$ ja kirjaa uudelleen.",
+   "initial": {
+    "view": "massa",
+    "aine": "sak",
+    "m": 10,
+    "mv": 90
+   },
+   "locked": [
+    "view",
+    "aine",
+    "mv"
+   ],
+   "vary": "m",
+   "vary_decimals": 0,
+   "units": {
+    "m": "g",
+    "mv": "g"
+   },
+   "names": {
+    "view": "näkymä",
+    "aine": "aine",
+    "mv": "veden massa",
+    "m": "aineen massa"
+   },
+   "values": {
+    "view": {
+     "massa": "massa"
+    },
+    "aine": {
+     "sak": "sakkaroosi"
+    }
+   },
+   "measure": [
+    {
+     "key": "mliuos",
+     "label": "liuoksen massa (g)",
+     "decimals": 0
+    },
+    {
+     "key": "mp",
+     "label": "massaprosentti (%)",
+     "decimals": 1
+    }
+   ],
+   "min": 2
+  },
+  {
+   "id": "exp-2",
+   "stage": "tutki",
+   "type": "experiment",
+   "core": true,
+   "title": "Koe 2: sama suolamäärä, eri pullot",
+   "intro": "Paina *Alkutila*: mittapulloon liuotetaan $12\\,\\text{g}$ ruokasuolaa. Kirjaa ainemäärä ja konsentraatio kolmessa pullossa ($100$, $250$ ja $500\\,\\textsf{ml}$). Mikä pysyy samana ja mikä muuttuu?",
+   "initial": {
+    "view": "tilavuus",
+    "aine": "NaCl",
+    "m": 12,
+    "V": 100
+   },
+   "locked": [
+    "view",
+    "aine",
+    "m"
+   ],
+   "vary": "V",
+   "vary_decimals": 0,
+   "units": {
+    "m": "g",
+    "V": "ml"
+   },
+   "names": {
+    "view": "näkymä",
+    "aine": "aine",
+    "m": "aineen massa",
+    "V": "liuoksen tilavuus"
+   },
+   "values": {
+    "view": {
+     "tilavuus": "tilavuus"
+    },
+    "aine": {
+     "NaCl": "ruokasuola"
+    }
+   },
+   "measure": [
+    {
+     "key": "n",
+     "label": "n (mol)",
+     "decimals": 3
+    },
+    {
+     "key": "c",
+     "label": "c (mol/l)",
+     "decimals": 3
+    }
+   ],
+   "min": 3
+  },
+  {
+   "id": "exp-3",
+   "stage": "tutki",
+   "type": "experiment",
+   "optional": true,
+   "title": "Sama massa, eri aineet",
+   "intro": "Paina *Alkutila*: pulloon liuotetaan $15\\,\\text{g}$ ainetta ja liuosta tehdään $250\\,\\textsf{ml}$. Kirjaa konsentraatio jokaisella aineella. Miksi arvot ovat erilaiset?",
+   "initial": {
+    "view": "tilavuus",
+    "aine": "NaCl",
+    "m": 15,
+    "V": 250
+   },
+   "locked": [
+    "view",
+    "m",
+    "V"
+   ],
+   "vary": "aine",
+   "units": {
+    "m": "g",
+    "V": "ml"
+   },
+   "names": {
+    "view": "näkymä",
+    "aine": "aine",
+    "m": "aineen massa",
+    "V": "liuoksen tilavuus"
+   },
+   "values": {
+    "view": {
+     "tilavuus": "tilavuus"
+    },
+    "aine": {
+     "NaCl": "ruokasuola",
+     "sak": "sakkaroosi",
+     "glu": "glukoosi"
+    }
+   },
+   "measure": [
+    {
+     "key": "n",
+     "label": "n (mol)",
+     "decimals": 3
+    },
+    {
+     "key": "c",
+     "label": "c (mol/l)",
+     "decimals": 3
+    }
+   ],
+   "min": 2
+  },
+  {
+   "id": "johtopaatos",
+   "stage": "tutki",
+   "type": "explain",
+   "after": [
+    "exp-1",
+    "exp-2"
+   ],
+   "title": "Johtopäätös",
+   "prompt": "Kirjoita taulukoidesi perusteella, miten massaprosentti muuttuu, kun liuennutta ainetta lisätään, ja miten konsentraatio muuttuu, kun liuoksen tilavuus kasvaa.",
+   "model": "Kun sakkaroosia lisättiin ja veden määrä pidettiin samana, massaprosentti kasvoi mutta ei kaksinkertaistunut, koska myös liuoksen massa kasvoi. Kun suolan ainemäärä pidettiin samana ja liuoksen tilavuutta kasvatettiin, konsentraatio pieneni. Lukemat ovat simulaation laskemia mallin arvoja.",
+   "criteria": [
+    "Kerroin, että massaprosentti kasvoi mutta ei kaksinkertaistunut, koska myös liuoksen massa kasvoi.",
+    "Kerroin, että konsentraatio pieneni, kun sama ainemäärä oli suuremmassa tilavuudessa."
+   ]
+  },
+  {
+   "id": "theory",
+   "stage": "selita",
+   "type": "theory",
+   "sections": [
+    "Ydinajatus",
+    "Kaava"
+   ]
+  },
+  {
+   "id": "reflect",
+   "stage": "selita",
+   "type": "reflect",
+   "optional": true,
+   "title": "Palaa ennusteisiisi",
+   "prompt": "Vertaa ennusteitasi taulukoihin ja teoriaan. Miten selität nyt ne?",
+   "predictions": [
+    "pred-1",
+    "pred-2"
+   ]
+  },
+  {
+   "id": "example",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Esimerkki"
+   ]
+  },
+  {
+   "id": "siirto",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "Liuoksen valmistaminen",
+   "prompt": "Haluat $150\\,\\textsf{ml}$ glukoosiliuosta, jonka konsentraatio on $0{,}20\\,\\text{mol/}\\textsf{l}$. Kuinka monta grammaa glukoosia $\\ce{C6H12O6}$ punnitset?",
+   "answer": 5.4,
+   "unit": "g",
+   "tolerance": 0.02,
+   "hints": [
+    "Mitä tunnetaan ja mitä kysytään? Tarvitset ainemäärän.",
+    "Ratkaise ensin $n = cV$ ja muunna tilavuus litroiksi.",
+    "Massa saadaan $m = nM$, ja glukoosin moolimassa on $180{,}156\\,\\text{g/mol}$."
+   ],
+   "mistakes": [
+    {
+     "value": 0.03,
+     "feedback": "Tämä on glukoosin ainemäärä mooleina. Kysyttiin massaa: kerro ainemäärä moolimassalla."
+    },
+    {
+     "value": 5405,
+     "feedback": "Tilavuus jäi millilitroiksi. Muunna se ensin litroiksi."
+    }
+   ],
+   "solution": "**Annettu:** $V = 150\\,\\textsf{ml}$, $c(\\ce{C6H12O6}) = 0{,}20\\,\\text{mol/}\\textsf{l}$; taulukosta $M(\\ce{C}) = 12{,}01\\,\\text{g/mol}$, $M(\\ce{H}) = 1{,}008\\,\\text{g/mol}$ ja $M(\\ce{O}) = 16{,}00\\,\\text{g/mol}$\n\n**Kysytty:** massa $m(\\ce{C6H12O6})$ grammoina\n\n**Periaate:** Konsentraatio ja liuoksen tilavuus määräävät ainemäärän, ja moolimassan avulla ainemäärästä saadaan massa.\n\n**Kaava:** $$\\begin{aligned} &n(\\ce{C6H12O6}) \\\\ &= c(\\ce{C6H12O6}) \\cdot V \\\\ &m(\\ce{C6H12O6}) \\\\ &= n(\\ce{C6H12O6}) \\cdot M(\\ce{C6H12O6}) \\end{aligned}$$\n\n**Muunnokset:** $V = 150\\,\\textsf{ml} = 0{,}150\\,\\textsf{l}$\n\n**Sijoitus:** $$\\begin{aligned} &n(\\ce{C6H12O6}) \\\\ &= c(\\ce{C6H12O6}) \\cdot V \\\\ &= 0{,}20\\,\\text{mol/}\\textsf{l} \\cdot 0{,}150\\,\\textsf{l} \\\\ &= 0{,}030\\,\\text{mol} \\end{aligned}$$ $$\\begin{aligned} &M(\\ce{C6H12O6}) \\\\ &= 6 \\cdot M(\\ce{C}) + 12 \\cdot M(\\ce{H}) \\\\ &\\quad + 6 \\cdot M(\\ce{O}) \\\\ &= 6 \\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 12 \\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 180{,}156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} &m(\\ce{C6H12O6}) \\\\ &= n(\\ce{C6H12O6}) \\cdot M(\\ce{C6H12O6}) \\\\ &= 0{,}030\\,\\text{mol} \\cdot 180{,}156\\,\\text{g/mol} \\\\ &= 5{,}40468\\,\\text{g} \\end{aligned}$$\n\n**Vastaus:** $5{,}4\\,\\text{g}$, kaksi merkitsevää numeroa kuten konsentraatiossa $0{,}20\\,\\text{mol/}\\textsf{l}$.\n\n**Järkevyys:** Litraan liuosta, jonka konsentraatio on $0{,}20\\,\\text{mol/}\\textsf{l}$, tarvittaisiin glukoosia noin $36\\,\\text{g}$, joten $0{,}15\\,\\textsf{l}$:aan noin $5\\,\\text{g}$."
+  },
+  {
+   "id": "koti",
+   "stage": "sovella",
+   "type": "explain",
+   "optional": true,
+   "title": "Kotikoe: sokeriliuos",
+   "prompt": "Kuinka paljon sokeria ja vettä tarvitaan $500\\,\\text{g}$:aan liuosta, jonka massaprosentti on $5{,}0\\,\\%$? Laske ensin sokerin ja veden massa. Punnitse ne sitten kotona tai luokassa ja liuota sokeri veteen. Kirjaa sokerin, veden ja liuoksen massa ja laske massaprosentti. Talousvaaka näyttää massan yleensä $1\\,\\text{g}$:n tarkkuudella. Jos valmistaisit liuosta vain $100\\,\\text{g}$, sokeria olisi niin vähän, että punnitusvirhe olisi suuri. Tee siksi $500\\,\\text{g}$:n erä.\n\n**Välineet:** talousvaaka, kulho, lusikka, sokeri ja vesi.\n\n**Turvallisuus:** kokeessa käytetään vain sokeria, vettä ja talousvaakaa. Mitään ei kuumenneta, eikä koeastioista maisteta mitään.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, älä koske siruihin paljain käsin. Kotona kerää ne harjalla ja rikkalapiolla. Koulussa kerro heti opettajalle äläkä kerää siruja.\n\n**Jätteet:** kaada sokeriliuos lopuksi viemäriin. Kotona kääri lasinsirut paperiin ja laita ne sekajätteeseen, sillä juomalasin sirut eivät kuulu lasinkeräykseen.",
+   "model": "Sokeria tarvitaan $5{,}0\\,\\%$ massasta $500\\,\\text{g}$ eli $25\\,\\text{g}$. Vettä tarvitaan loput, $475\\,\\text{g}$. Liuoksen massa on silloin $500\\,\\text{g}$ ja massaprosentti $25 : 500 \\cdot 100\\,\\% = 5{,}0\\,\\%$. Suuressa erässä vaa'an $1\\,\\text{g}$:n tarkkuus vaikuttaa tulokseen vähän.",
+   "criteria": [
+    "Kirjasin sokerin, veden ja liuoksen massan.",
+    "Laskin massaprosentin liuoksen massan avulla."
+   ]
+  },
+  {
+   "id": "vari",
+   "stage": "sovella",
+   "type": "explain",
+   "optional": true,
+   "title": "Luokkakoe: arvio väristä",
+   "prompt": "Tässä kokeessa selvität, mihin kahden tunnetun liuoksen väliin tuntematon näyte kuuluu. Vertaat värejä elintarvikevärin laimennossarjaan.\n\n**Välineet:** viisi samanlaista lasiastiaa, neljä elintarvikeväriliuosta, joiden pitoisuudet tunnetaan, tuntematon näyte ja valkoinen paperi taustaksi. Kaada jokaiseen astiaan yhtä paljon liuosta, noin $50\\,\\textsf{ml}$.\n\nVertaa näytteen väriä sarjaan. Kirjaa tunnettujen liuosten pitoisuudet ja se, mihin kahden tunnetun liuoksen väliin näyte kuuluu. Selitä, mitä silmä voi verrata ja mitä se ei kerro.\n\n**Turvallisuus:** käytössä on vain elintarvikeväriä ja vettä. Käytä suojalaseja, koska astiat ovat lasia. Liuoksia ei maisteta.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, kerro heti opettajalle äläkä kerää siruja.\n\n**Jätteet:** liuokset voi kaataa viemäriin. Opettaja huolehtii lasinsiruista.",
+   "model": "Näyte kuuluu niiden kahden liuoksen väliin, joista toinen on sitä vaaleampi ja toinen voimakkaamman värinen. Silmä vertaa vain värin voimakkuutta samanlaisissa astioissa, kun väriaine on sama. Silmä ei anna pitoisuudelle lukuarvoa.",
+   "criteria": [
+    "Kirjasin, mihin kahden tunnetun liuoksen väliin näyte kuuluu.",
+    "Kerroin, että vertailu vaatii saman väriaineen ja samanlaiset astiat.",
+    "Kerroin, että silmä ei anna lukuarvoa."
+   ]
+  },
+  {
+   "id": "harjoitukset",
+   "stage": "sovella",
+   "type": "exercises"
+  },
+  {
+   "id": "pohdinta",
+   "stage": "tarkista",
+   "type": "exit"
+  },
+  {
+   "id": "check-1",
+   "stage": "tarkista",
+   "type": "choice",
+   "title": "1. Käsite",
+   "prompt": "Samasta suolaliuoksesta kaadetaan $50\\,\\textsf{ml}$ pieneen lasiin ja $200\\,\\textsf{ml}$ suureen lasiin. Kummassa lasissa konsentraatio on suurempi?",
+   "choices": [
+    {
+     "text": "Se on yhtä suuri kummassakin.",
+     "feedback": "Oikein. Suuressa lasissa on neljä kertaa niin paljon suolaa mutta myös neljä kertaa niin paljon liuosta, joten ainemäärän ja tilavuuden suhde on sama.",
+     "correct": true
+    },
+    {
+     "text": "Se on suurempi suuressa lasissa.",
+     "feedback": "Suuressa lasissa on enemmän suolaa, mutta myös enemmän liuosta. Konsentraatio on niiden suhde."
+    },
+    {
+     "text": "Se on suurempi pienessä lasissa.",
+     "feedback": "Molempiin kaadettiin samaa liuosta. Pienessä lasissa on neljäsosa liuoksesta ja myös neljäsosa suolasta."
+    }
+   ]
+  },
+  {
+   "id": "check-2",
+   "stage": "tarkista",
+   "type": "numeric",
+   "title": "2. Konsentraatio",
+   "prompt": "Liuoksessa on $0{,}040\\,\\text{mol}$ sakkaroosia, ja liuosta on $80\\,\\textsf{ml}$. Mikä on sakkaroosin konsentraatio?",
+   "answer": 0.5,
+   "unit": "mol/l",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.0005,
+     "feedback": "Tilavuus jäi millilitroiksi. Muunna se litroiksi ennen jakamista."
+    },
+    {
+     "value": 2,
+     "feedback": "Jaoit tilavuuden ainemäärällä. Konsentraatio on $c = n/V$."
+    }
+   ],
+   "solution": "**Annettu:** $n(\\ce{C12H22O11}) = 0{,}040\\,\\text{mol}$, $V = 80\\,\\textsf{ml}$\n\n**Kysytty:** konsentraatio $c(\\ce{C12H22O11})$ yksikössä $\\text{mol/}\\textsf{l}$\n\n**Periaate:** Konsentraatio on liuenneen aineen ainemäärä liuoksen tilavuutta kohti.\n\n**Kaava:** $c(\\ce{C12H22O11}) = \\dfrac{n(\\ce{C12H22O11})}{V}$\n\n**Muunnokset:** $V = 80\\,\\textsf{ml} = 0{,}080\\,\\textsf{l}$\n\n**Sijoitus:** $$\\begin{aligned} c(\\ce{C12H22O11}) &= \\dfrac{n(\\ce{C12H22O11})}{V} \\\\ &= \\dfrac{0{,}040\\,\\text{mol}}{0{,}080\\,\\textsf{l}} \\\\ &= 0{,}50\\,\\text{mol/}\\textsf{l} \\end{aligned}$$\n\n**Vastaus:** $0{,}50\\,\\text{mol/}\\textsf{l}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** Litra on $12{,}5$ kertaa niin paljon kuin $80\\,\\textsf{ml}$, joten litrassa olisi sakkaroosia $12{,}5 \\cdot 0{,}040\\,\\text{mol} = 0{,}50\\,\\text{mol}$, mikä vastaa tulosta."
+  },
+  {
+   "id": "check-3",
+   "stage": "tarkista",
+   "type": "explain",
+   "title": "3. Merivesi",
+   "prompt": "Valtameren veden suolojen massaprosentti on noin $3{,}5\\,\\%$. Mitä tämä tarkoittaa?",
+   "model": "$100\\,\\text{g}$:ssa valtameren vettä on noin $3{,}5\\,\\text{g}$ liuenneita suoloja, suurimmaksi osaksi ruokasuolaa. Luku on massojen osuus koko liuoksesta, joten se ei riipu näytteen koosta. Se ei kerro suoraan, montako grammaa suolaa on litrassa valtameren vettä.",
+   "criteria": [
+    "Kerroin, montako grammaa suolaa on $100\\,\\text{g}$:ssa valtameren vettä.",
+    "Kerroin, että luku on osuus koko liuoksen massasta."
+   ]
+  }
+ ]
+}

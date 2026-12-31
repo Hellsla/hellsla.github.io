@@ -26,7 +26,7 @@
   }
   function go() {
     navigator.serviceWorker.register(sw).then(function () { return navigator.serviceWorker.ready; })
-      .then(function (reg) { if (first) warm(reg); }).catch(function () {});
+      .then(function (reg) { if (first) return Promise.resolve(window.flSimLoaded).then(function () { warm(reg); }); }).catch(function () {});
   }
   if (document.readyState === "complete") go(); else window.addEventListener("load", go);
 })();

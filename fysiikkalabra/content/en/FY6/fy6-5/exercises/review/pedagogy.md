@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 957b90b0be8cb9b9
+CONTENT-HASH: 90f65c89aa9d1542
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: SI-unit wording, voltage wording, current-law labels and the new circuit description are clear and give no answer away.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the energy balance sentence in solutions.md. The rest stands on the previous PASS.

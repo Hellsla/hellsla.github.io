@@ -76,7 +76,7 @@
         {
           "text": "Vasara osuu maahan ensin, koska se on raskaampi.",
           "figure": "fy1-6/opt-hammer-first",
-          "feedback": "Raskaampi kappale ei putoa nopeammin. Arkikokemus näyttää toista vain siksi, että ilma hidastaa kappaletta, jolla on suuri pinta ja pieni massa, eniten, ja Kuussa ilmaa ei ole."
+          "feedback": "Raskaampi kappale ei putoa nopeammin. Arkikokemus näyttää toista vain siksi, että ilma hidastaa eniten kappaletta, jolla on suuri pinta ja pieni massa, ja Kuussa ilmaa ei ole."
         },
         {
           "text": "Vasara ja höyhen osuvat maahan yhtä aikaa.",
@@ -117,7 +117,7 @@
         },
         {
           "text": "Kappaleen nopeus on $9{,}8\\,\\text{m/s}$ vasta sekunnin kuluttua, ja sitä ennen se on nolla.",
-          "feedback": "Nopeus kasvaa tasaisesti jo heti pudotuksen alusta, joten se on esimerkiksi $4{,}9\\,\\text{m/s}$ puolen sekunnin kuluttua. Suora kulkee origosta alkaen."
+          "feedback": "Nopeus kasvaa tasaisesti jo heti pudotuksen alusta, joten se on esimerkiksi $4{,}9\\,\\text{m/s}$ puolen sekunnin kuluttua. Suora alkaa origosta."
         }
       ]
     },
@@ -161,7 +161,7 @@
       "choices": [
         {
           "text": "$10^{-1}\\,\\text{m/s}$",
-          "feedback": "Tämä vaatisi, että nopeus olisi $v = t/g \\approx 0{,}2\\,\\text{m/s}$, eli kävelyä hitaampi. Kaava on kuitenkin $v = g\\,t$: kertoimena on $g$, ei jakajana, ja nopeus kasvaa joka sekunti."
+          "feedback": "Tämä vaatisi, että nopeus olisi $v = t/g \\approx 0{,}2\\,\\text{m/s}$, eli kävelyä hitaampi. Kaava on kuitenkin $v = g\\,t$: $g$ on kertoja, ei jakaja, ja nopeus kasvaa joka sekunti."
         },
         {
           "text": "$10^{0}\\,\\text{m/s}$",
@@ -320,7 +320,7 @@
     {
       "id": "fy1-6-L2-07",
       "level": 2,
-      "text": "Oppilaat mittaavat putoamiskiihtyvyyden kahdella valoportilla, jotka ovat pystysuunnassa toistensa alapuolella. Levosta pudotetun $5{,}0\\,\\text{cm}$ pitkän kappaleen nopeus saadaan kummassakin portissa kappaleen pituudesta ja valon katkeamisajasta $\\Delta t_\\text{valo}$.\n\nPudotushetkeä ei tunneta tarkasti, mutta kello mittaa hetket $t$, jolloin valon katkos on ajallisesti puolivälissä. Tällä hetkellä kappaleen nopeus on yhtä suuri kuin sen keskinopeus katkoksen aikana.\n\nLaske putoamiskiihtyvyys taulukon mittauksista. Selitä, miksi $g$ saadaan kahden portin nopeuksista, vaikka pudotushetki ei ole tiedossa.",
+      "text": "Opiskelijat mittaavat putoamiskiihtyvyyden kahdella allekkain olevalla valoportilla. Levosta pudotetun $5{,}0\\,\\text{cm}$ pitkän kappaleen nopeus saadaan kummassakin portissa kappaleen pituudesta ja valon katkeamisajasta $\\Delta t_\\text{valo}$.\n\nPudotushetkeä ei tunneta tarkasti, mutta kello mittaa hetket $t$, jolloin valon katkos on ajallisesti puolivälissä. Tällä hetkellä kappaleen nopeus on yhtä suuri kuin sen keskinopeus katkoksen aikana.\n\nLaske putoamiskiihtyvyys taulukon mittauksista. Selitä, miksi $g$ saadaan kahden portin nopeuksista, vaikka pudotushetki ei ole tiedossa.",
       "figure": "fy1-6/light-gates",
       "kind": [
         "data",
@@ -367,7 +367,7 @@
       "choices": [
         {
           "text": "$4{,}9\\,\\text{m/s}$",
-          "feedback": "Tämä olettaa, että nopeus on verrannollinen massaan ja nelinkertaisesti kevyempi pallo olisi nelinkertaisesti hitaampi. Vapaassa pudotuksessa nopeus $v = g\\,t$ ei riipu massasta."
+          "feedback": "Tämä olettaa, että nopeus on verrannollinen massaan ja että kevyemmän pallon nopeus olisi neljäsosa raskaamman pallon nopeudesta, koska sen massakin on neljäsosa. Vapaassa pudotuksessa nopeus $v = g\\,t$ ei riipu massasta."
         },
         {
           "text": "$9{,}8\\,\\text{m/s}$",
@@ -380,7 +380,7 @@
         },
         {
           "text": "$78\\,\\text{m/s}$",
-          "feedback": "Tämä olettaa, että kevyt pallo kiihtyy nelinkertaisesti, koska se on nelinkertaisesti kevyempi. Massa ei vaikuta putoamiskiihtyvyyteen, joten nopeus on sama kuin raskaammalla pallolla."
+          "feedback": "Tämä olettaa, että kevyemmän pallon kiihtyvyys on nelinkertainen, koska sen massa on neljäsosa raskaamman pallon massasta. Massa ei vaikuta putoamiskiihtyvyyteen, joten nopeus on sama kuin raskaammalla pallolla."
         }
       ],
       "reason_prompt": "Mikä perustelu selittää vastauksesi?",
@@ -409,7 +409,7 @@
     {
       "id": "fy1-6-L3-01",
       "level": 3,
-      "text": "Tyhjiökammiossa pudotetaan levosta kaksi palloa, joiden massat ovat $0{,}50\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Raskaampi pallo päästetään irti $0{,}50\\,\\text{s}$ kevyemmän jälkeen. Kuinka paljon suurempi on kevyemmän pallon nopeus, kun raskaampi on pudonnut $1{,}5\\,\\text{s}$? Muuttuuko ero pudotuksen jatkuessa?",
+      "text": "Tyhjiökammiossa pudotetaan levosta kaksi palloa, joiden massat ovat $0{,}50\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Raskaampi pallo päästetään irti $0{,}50\\,\\text{s}$ kevyemmän jälkeen. Kuinka paljon suurempi kevyemmän pallon nopeus on kuin raskaamman, kun raskaampi on pudonnut $1{,}5\\,\\text{s}$? Muuttuuko ero pudotuksen jatkuessa?",
       "answer": 4.905,
       "unit": "m/s",
       "tolerance": 0.02
@@ -428,7 +428,7 @@
     {
       "id": "fy1-6-L3-03",
       "level": 3,
-      "text": "Pallo pudotetaan ilmassa levosta, ja sen nopeudeksi mitataan $3{,}00\\,\\text{s}$:n kuluttua $25{,}0\\,\\text{m/s}$. Kuinka monta $\\text{m/s}$ pienempi nopeus on kuin nopeus, joka pallolla olisi vapaassa pudotuksessa ilman ilmanvastusta?",
+      "text": "Pallo pudotetaan ilmassa levosta, ja sen nopeudeksi mitataan $3{,}00\\,\\text{s}$:n kuluttua $25{,}0\\,\\text{m/s}$. Kuinka paljon pienempi mitattu nopeus on kuin nopeus, joka pallolla olisi vapaassa pudotuksessa ilman ilmanvastusta? Anna vastaus yksikössä $\\text{m/s}$.",
       "answer": 4.43,
       "unit": "m/s",
       "tolerance": 0.02,
@@ -439,7 +439,7 @@
     {
       "id": "fy1-6-L3-04",
       "level": 3,
-      "text": "Kahden kappaleen, pienen pallon ja suodatinpaperin, nopeus mitattiin videolta hetkinä $t$ pudotuksen alusta. Kappaleet päästettiin putoamaan levosta ilmassa.\n\nPiirrä molempien $(t, v)$-kuvaajat samaan koordinaatistoon. Missä kohdin ja miksi malli $v = g\\,t$ lakkaa pätemästä suodatinpaperille mutta ei vielä pallolle? Malli lakkaa pätemästä, kun mitattu nopeus poikkeaa mallin antamasta nopeudesta yli $5\\,\\%$. Kuinka monta prosenttia suodatinpaperin nopeus on pienempi kuin mallin antama nopeus hetkellä $0{,}40\\,\\text{s}$?",
+      "text": "Kahden kappaleen, pienen pallon ja suodatinpaperin, nopeus mitattiin videolta hetkinä $t$ pudotuksen alusta. Kappaleet päästettiin putoamaan levosta ilmassa.\n\nPiirrä molempien $(t, v)$-kuvaajat samaan koordinaatistoon. Millä hetkellä ja miksi malli $v = g\\,t$ lakkaa pätemästä suodatinpaperille mutta ei vielä pallolle? Malli lakkaa pätemästä, kun mitattu nopeus poikkeaa mallin antamasta nopeudesta yli $5\\,\\%$. Kuinka monta prosenttia suodatinpaperin nopeus on pienempi kuin mallin antama nopeus hetkellä $0{,}40\\,\\text{s}$?",
       "kind": [
         "data",
         "graph",
@@ -495,13 +495,13 @@
       },
       "mistakes": [
         {"value": 37.9135, "feedback": "Tämä kertoo, kuinka suuri osa mallin nopeudesta paperilla on. Kysyttiin, kuinka paljon pienempi nopeus on."},
-        {"value": 163.758, "feedback": "Vertasit erotusta paperin nopeuteen. Mihin arvoon prosenttia verrataan sanoissa ”pienempi kuin”?"}
+        {"value": 163.758, "feedback": "Vertasit erotusta paperin nopeuteen. Mihin arvoon erotusta pitää verrata, kun kysytään, kuinka monta prosenttia pienempi paperin nopeus on kuin mallin nopeus?"}
       ]
     },
     {
       "id": "fy1-6-L3-05",
       "level": 3,
-      "text": "Oppilas pudotti kappaleen levosta ja mittasi sen nopeuden kolmella kellon lukemalla $t$. Kello oli käynnissä jo ennen pudotusta, mutta oppilas ei tiennyt, kuinka kauan.\n\nOppilas laski jokaisesta rivistä osamäärän $\\dfrac{v}{t}$ ja sai arvot $7{,}5\\,\\text{m/s}^2$, $8{,}9\\,\\text{m/s}^2$ ja $9{,}2\\,\\text{m/s}^2$. Putoamiskiihtyvyys on kuitenkin vakio.\n\nSelitä, miksi osamäärät eroavat toisistaan ja miksi ne ovat liian pieniä. Laske $g$ toisella tavalla niin, että kellon nollakohta ei vaikuta tulokseen, ja perustele menetelmä. Kuinka monta sekuntia ennen pudotusta kello oli käynnistetty?",
+      "text": "Opiskelija pudotti kappaleen levosta ja mittasi sen nopeuden kolmella kellon lukemalla $t$. Kello oli käynnissä jo ennen pudotusta, mutta opiskelija ei tiennyt, kuinka kauan.\n\nOpiskelija laski jokaisesta rivistä osamäärän $\\dfrac{v}{t}$ ja sai arvot $7{,}5\\,\\text{m/s}^2$, $8{,}9\\,\\text{m/s}^2$ ja $9{,}2\\,\\text{m/s}^2$. Putoamiskiihtyvyys on kuitenkin vakio.\n\nSelitä, miksi osamäärät eroavat toisistaan ja miksi ne ovat liian pieniä. Laske $g$ toisella tavalla niin, että kellon nollakohta ei vaikuta tulokseen, ja perustele menetelmä. Kuinka monta sekuntia ennen pudotusta kello oli käynnistetty?",
       "kind": [
         "data",
         "reasoning",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 33477a634bdbe196
+CONTENT-HASH: 0cf3e2e02ad141da
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-figures.json:n lähdeteksti on päivitetty suomen uuteen vaihtotekstiin; englannin sisältö ei muutu.
+Ennusteen 2 testauksen johdanto (inquiry.json): massat annetaan kokeiltaviksi esimerkkeinä omassa virkkeessään; muuttujien hallinta ja kysymys ennallaan.

@@ -350,7 +350,7 @@
           "feedback": "Virhe: voima on laskettu jakamalla, $F = p/A = \\tfrac{1{,}01\\cdot10^{5}}{0{,}010} = 1{,}0\\cdot10^{7}$. Kaavasta $p = F/A$ seuraa $F = pA$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Paine on voima jaettuna pinta-alalla, joten $F = p/A$.",

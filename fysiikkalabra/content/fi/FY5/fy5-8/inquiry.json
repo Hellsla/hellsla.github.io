@@ -17,8 +17,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Flipperipelissä kuula ammutaan pelikentälle laukaisimella. Pelaaja vetää männän nuppia taaksepäin, jolloin männän jousi puristuu, ja päästää irti. Lyhyt veto lähettää kuulan hiljalleen, pitkä veto niin kovaa, että kuula kiertää koko kentän. Kun nuppia pitää paikallaan, jousi tuntuu kädessä.",
-      "question": "Mihin suuntaan jousi työntää mäntää, ja kuinka paljon enemmän energiaa jouseen varastoituu, kun puristusmatka kaksinkertaistuu?"
+      "text": "Flipperipelissä kuula ammutaan pelikentälle laukaisimella. Pelaaja vetää männän nuppia taaksepäin, jolloin männän jousi puristuu, ja päästää irti. Lyhyt veto lähettää kuulan liikkeelle hitaasti, pitkä veto niin kovaa, että kuula kiertää koko kentän. Kun nuppia pitää paikallaan, jousi tuntuu kädessä.",
+      "question": "Mihin suuntaan jousi työntää mäntää, ja kuinka moninkertaiseksi jousen energia kasvaa, kun puristusmatka kaksinkertaistuu?"
     },
     {
       "id": "kertaus",
@@ -146,7 +146,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: voiman suunta ja suuruus",
-      "intro": "Testaa ennusteet 1 ja 2. Alkutila valitsee jousen B. Muuta vain kärryn paikkaa $x$ ja kirjaa mittaus ensin puristetulla jousella kohdissa $-0{,}10$ ja $-0{,}05\\,\\text{m}$, sitten venytetyllä kohdissa $0{,}05$, $0{,}10$ ja $0{,}20\\,\\text{m}$. Katso kunkin kohdalla, mihin suuntaan nuolet osoittavat.",
+      "intro": "Testaa ennusteet 1 ja 2. Alkutila valitsee jousen B. Muuta vain kärryn paikkaa $x$ ja kirjaa mittaus ensin puristetulla jousella kohdissa $-0{,}10$ ja $-0{,}05\\,\\text{m}$, sitten venytetyllä kohdissa $0{,}05$, $0{,}10$ ja $0{,}20\\,\\text{m}$. Katso jokaisessa kohdassa, mihin suuntaan voimanuolet osoittavat.",
       "initial": {
         "jousi": "B",
         "x": 0
@@ -227,7 +227,7 @@
       "type": "experiment",
       "title": "Koe 3: jäykkä ja pehmeä jousi",
       "optional": true,
-      "intro": "Alkutila asettaa kärryn kohtaan $x = 0{,}10\\,\\text{m}$. Muuta vain jousta ja kirjaa mittaus jousilla A, B ja C. Vertaa lopuksi, minkä jousen voima on samalla venymällä suurin.",
+      "intro": "Alkutila asettaa kärryn kohtaan $x = 0{,}10\\,\\text{m}$. Muuta vain jousta ja kirjaa mittaus jousilla A, B ja C. Vertaa lopuksi voimia: millä jousella voima on samalla venymällä suurin?",
       "initial": {
         "x": 0.1,
         "jousi": "A"
@@ -264,7 +264,7 @@
         "unit": "N/m",
         "tolerance": 0.02,
         "hints": [
-          "Mitä kuvaajan pystyakselin voima $F_\\text{v}$ ja venymä $x$ kertovat jousivakiosta?",
+          "Miten jousivakio lasketaan, kun tunnetaan venyttävä voima $F_\\text{v}$ ja venymä $x$?",
           "Venyttävä voima on $F_\\text{v} = kx$, joten $k = \\dfrac{F_\\text{v}}{x}$.",
           "Jousella C taulukossa $F_\\text{v} = 8{,}0\\,\\text{N}$, kun $x = 0{,}10\\,\\text{m}$."
         ],
@@ -288,9 +288,9 @@
       ],
       "prompt": "Selitä simulaation lukemien avulla, mihin suuntaan jousen voima osoittaa venytettynä ja puristettuna, miten sen suuruus riippuu poikkeamasta ja miten jousen potentiaalienergia muuttuu, kun venymä kaksinkertaistuu.",
       "criteria": [
-        "Vastaus kertoo, että jousen voima osoittaa sekä venytettynä että puristettuna kohti tasapainoasemaa, ja käyttää taulukon etumerkkejä perusteluna.",
-        "Vastaus kertoo, että kaksinkertainen poikkeama antaa kaksinkertaisen voiman, ja nimeää taulukosta lukuparin, joka sen osoittaa.",
-        "Vastaus kertoo, että kaksinkertainen venymä antaa nelinkertaisen energian, ja liittää sen kuvaajan kolmion pinta-alaan."
+        "Kerroin, että jousen voima osoittaa kohti tasapainoasemaa sekä venytettynä että puristettuna, ja perustelin sen taulukon etumerkeillä.",
+        "Kerroin, että kaksinkertainen poikkeama antaa kaksinkertaisen voiman, ja mainitsin taulukosta lukuparin, joka osoittaa sen.",
+        "Kerroin, että kaksinkertainen venymä antaa nelinkertaisen energian, ja perustelin sen kuvaajan kolmion pinta-alalla."
       ],
       "model": "Taulukossa jousen voima on negatiivinen, kun $x > 0$, ja positiivinen, kun $x < 0$: jousen B voima on kohdassa $-0{,}10\\,\\text{m}$ $+5{,}0\\,\\text{N}$ ja kohdassa $0{,}10\\,\\text{m}$ $-5{,}0\\,\\text{N}$. Voima osoittaa siis aina kohti tasapainoasemaa, ja käden voima on sille vastakkainen. Voiman suuruus kasvaa suoraan verrannollisesti poikkeamaan: $0{,}05\\,\\text{m}$ antaa $2{,}5\\,\\text{N}$, $0{,}10\\,\\text{m}$ $5{,}0\\,\\text{N}$ ja $0{,}20\\,\\text{m}$ $10\\,\\text{N}$. Jousen potentiaalienergia on mallin arvoissa $0{,}063\\,\\text{J}$, $0{,}250\\,\\text{J}$ ja $1{,}00\\,\\text{J}$, joten kaksinkertainen venymä antaa nelinkertaisen energian. Kuvaajan kolmio on silloin kaksi kertaa niin leveä ja kaksi kertaa niin korkea. Puristettuna $0{,}10\\,\\text{m}$ energia on sama $0{,}250\\,\\text{J}$ kuin venytettynä."
     },
@@ -309,7 +309,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Palaa myös alun flipperiin: mihin suuntaan jousi työntää mäntää, ja kuinka paljon enemmän energiaa jouseen varastoituu, kun puristusmatka kaksinkertaistuu?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Palaa myös alun flipperiin: mihin suuntaan jousi työntää mäntää, ja kuinka moninkertaiseksi jousen energia kasvaa, kun puristusmatka kaksinkertaistuu?",
       "predictions": [
         "pred-1",
         "pred-2",
@@ -480,7 +480,7 @@
       "fbd": "draw",
       "draw": true,
       "model_figure": "fy5-8/malli-laatikko",
-      "prompt": "Laatikkoa, jonka massa on $6{,}0\\,\\text{kg}$, vedetään vaakasuoralla lattialla vaakasuoran jousen avulla niin, että laatikko liukuu tasaisella nopeudella. Lattian liukukitka laatikkoon on $18\\,\\text{N}$, ja jousen jousivakio on $120\\,\\text{N/m}$. Piirrä laatikon voimakuvio paperille: laatikko suorakulmiona ja jokainen voima vaikutuskohdastaan. Kirjoita liikeyhtälöt ja laske, kuinka paljon jousi on venynyt.",
+      "prompt": "Laatikkoa, jonka massa on $6{,}0\\,\\text{kg}$, vedetään vaakasuoralla lattialla vaakasuoran jousen avulla niin, että laatikko liukuu tasaisella nopeudella. Lattian laatikkoon kohdistama liukukitka on $18\\,\\text{N}$, ja jousen jousivakio on $120\\,\\text{N/m}$. Piirrä laatikon voimakuvio paperille: laatikko suorakulmiona ja jokainen voima vaikutuskohdastaan. Kirjoita liikeyhtälöt ja laske, kuinka paljon jousi on venynyt.",
       "criteria": [
         {
           "key": "fbd_object",

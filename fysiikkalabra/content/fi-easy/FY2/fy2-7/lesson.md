@@ -12,7 +12,7 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään. Voimalaitos 
 
 ### Sähköverkko
 
-**Sähköverkko** vie sähköenergian voimalaitokselta kotiin. Pitkät matkat kulkevat kantaverkon voimalinjoissa. Niiden jännite on $110\text{–}400\,\text{kV}$. Lähempänä käyttäjää jännite lasketaan ensin arvoon $20\,\text{kV}$. Lopuksi se lasketaan pienjänniteverkon arvoon $0{,}4\,\text{kV}$. Siitä kodin pistorasiat saavat $230\,\text{V}$. Jännitettä muutetaan muuntajissa.
+**Sähköverkko** vie sähköenergian voimalaitokselta kotiin. Pitkät matkat sähkö kulkee kantaverkon voimalinjoissa. Niiden jännite on $110\text{–}400\,\text{kV}$. Lähempänä käyttäjää jännite lasketaan ensin arvoon $20\,\text{kV}$. Lopuksi se lasketaan pienjänniteverkon arvoon $0{,}4\,\text{kV}$. Siitä kodin pistorasiat saavat $230\,\text{V}$. Jännitettä muutetaan muuntajissa.
 
 <svg data-fig="grid" viewBox="0 0 600 332" role="img" aria-label="Kaavakuva siitä, miten sähkö kulkee voimalaitokselta kotiin. Vasemmalta oikealle: voimalaitos ja muuntaja, joka nostaa jännitettä; kantaverkon voimalinja (110–400 kV); sähköasema, jonka muuntaja laskee jännitteen 20 kV:iin; jakeluverkon pylväät (20 kV); pylväsmuuntaja, joka on pylväässä ja laskee jännitteen 0,4 kV:iin; ja koti (pistorasiassa 230 V). Alla oranssi nuoli näyttää, miten energia kulkee voimalaitokselta kotiin. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-7-grid.webp" x="0" y="-1.2" width="600" height="338.8" preserveAspectRatio="none"/>
@@ -26,9 +26,9 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään. Voimalaitos 
   <foreignObject x="450" y="247.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{jakeluverkko}$</div></foreignObject>
 </svg>
 
-### Miksi pitkä matka siirretään korkealla jännitteellä
+### Miksi sähkö siirretään pitkät matkat korkealla jännitteellä
 
-Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa. Sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa siirtyy sähkövarauksen yksikköä kohti. Sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista. Mitä enemmän energiaa siirtyy varausyksikköä kohti, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla. Voi käyttää pientä jännitettä ja suurta sähkövirtaa. Voi myös käyttää suurta jännitettä ja pientä sähkövirtaa. Mitä suurempi virta johtimessa kulkee, sitä enemmän johdin lämpenee. Lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä. Silloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
+Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa. Sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa siirtyy sähkövarauksen yksikköä kohti. Sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista. Mitä enemmän energiaa siirtyy varausyksikköä kohti, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla. Voi käyttää pientä jännitettä ja suurta sähkövirtaa. Voi myös käyttää suurta jännitettä ja pientä sähkövirtaa. Mitä suurempi virta johtimessa kulkee, sitä enemmän johdin lämpenee. Lämmitykseen menevä energia on häviötä. Siksi sähkö siirretään pitkät matkat suurella jännitteellä. Silloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
 
 Kuva on kaaviokuva. Se ei ole mittakaavassa. Johdin on molemmissa samanlainen.
 
@@ -157,7 +157,7 @@ Kuvassa virran leveys kuvaa energian määrää. Sähköverkossa $4\,\%$ lähtev
 
 ### Laskeminen häviöprosentista
 
-Häviöprosentti kerrotaan aina lähtevästä energiasta. Jos häviö on $9{,}0\,\%$, perille tulee $100\,\% - 9{,}0\,\% = 91{,}0\,\%$ lähtevästä. Lisäksi $91{,}0\,\% = 91{,}0 : 100 = 0{,}910$. Tarvittava energia ratkaistaan kaavasta: $E_\text{perille} = \eta\, E_\text{lähtö}$ ja $E_\text{lähtö} = E_\text{perille} : \eta$.
+Häviöprosentti lasketaan aina lähtevästä energiasta. Jos häviö on $9{,}0\,\%$, perille tulee $100\,\% - 9{,}0\,\% = 91{,}0\,\%$ lähtevästä. Lisäksi $91{,}0\,\% = 91{,}0 : 100 = 0{,}910$. Tarvittava energia ratkaistaan kaavasta: $E_\text{perille} = \eta\, E_\text{lähtö}$ ja $E_\text{lähtö} = E_\text{perille} : \eta$.
 
 Sama koskee tehoa. Perille tuleva teho on $\eta$ kertaa lähtevä teho. Energia ja teho liittyvät toisiinsa kaavalla $P = \tfrac{E}{t}$ (luku *Teho*). Jos häviöteho $P_\text{häviö}$ on tasainen, energiaa häviää ajassa $t$ määrä $E_\text{häviö} = P_\text{häviö} \cdot t$.
 

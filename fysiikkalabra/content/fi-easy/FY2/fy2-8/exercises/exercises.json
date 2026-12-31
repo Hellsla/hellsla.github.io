@@ -306,7 +306,7 @@
     {
       "id": "fy2-8-L2-08",
       "level": 2,
-      "text": "Taulukossa on esimerkkivoimalan vuosittainen sähköntuotanto $E$ ja sen vuosittainen elinkaaripäästö $m$ hiilidioksidiekvivalentteina (esimerkkiaineisto, ei tilasto). Elinkaaripäästö sisältää kaikkien vaiheiden päästöt voimalan rakentamisesta ja polttoaineen hankinnasta voimalan purkamiseen. Jokaisen vuoden päästöarvon epävarmuus on $\\Delta m = 10\\,\\text{kt}$. Minkä seuraavista päätelmistä taulukon aineisto tukee? Aineisto tukee päätelmää, kun taulukon luvut riittävät sen perusteluksi.",
+      "text": "Taulukossa on esimerkkivoimalan vuosittainen sähköntuotanto $E$ ja sen vuosittainen elinkaaripäästö $m$ hiilidioksidiekvivalentteina (esimerkkiaineisto, ei tilasto). Elinkaaripäästö sisältää kaikkien vaiheiden päästöt voimalan rakentamisesta ja polttoaineen hankinnasta voimalan purkamiseen. Jokaisen vuoden päästöarvon epävarmuus on $\\Delta m = 10\\,\\text{kt}$. Mitä seuraavista päätelmistä taulukon aineisto tukee? Aineisto tukee päätelmää, kun taulukon luvut riittävät sen perusteluksi.",
       "kind": [
         "data",
         "reasoning"
@@ -389,7 +389,7 @@
     {
       "id": "fy2-8-L2-10",
       "level": 2,
-      "text": "Tarkastellaan, kuinka vähäpäästöistä eri maiden sähkö on. Sivun <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (luettu 16. marraskuuta 2026) kaavio esittää sähköntuotannon elinkaaren aikaisen päästökertoimen $e$ (sivulla ”lifecycle carbon intensity”, lähteenä Ember) ja tuotantomuotojen osuudet. Taulukossa ovat sivulta luetut arvot, joten tehtävä toimii, vaikka sivun tiedot ovat myöhemmin muuttuneet. Sivun nykyistä näkymää voi verrata taulukkoon, mutta yksikään vastaus ei riipu siitä.\n\na) Vertaa Suomen, Ruotsin ja Puolan sähköntuotantoa vuonna $2025$. Mitkä kaksi tuotantomuotoa tuottavat kussakin maassa eniten sähköä?\n\nb) Laske suurimman ja pienimmän päästökertoimen $e$ suhde. Montako kertaa suurempi suurin arvo on?\n\nc) Sähkölaite kuluttaa $5{,}0\\,\\text{kWh}$ sähköä. Laske, kuinka paljon päästöjä siitä syntyy laskennallisesti kussakin kolmessa maassa. Käytä maan päästökerrointa. Anna vastaus kilogrammoina.\n\nd) Selitä yhdellä lauseella, miksi päästökerroin ei yksin kerro, minkä maan sähköntuotanto on ympäristöystävällisintä.\n\nVastauskenttään tulee kohdan c) Puolan päästö kilogrammoina.",
+      "text": "Tarkastellaan, kuinka vähäpäästöistä eri maiden sähkö on. Sivun <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (luettu 16. marraskuuta 2026) kaavio esittää sähköntuotannon elinkaaren aikaisen päästökertoimen $e$ (sivulla ”lifecycle carbon intensity”, lähteenä Ember) ja tuotantomuotojen osuudet. Taulukossa ovat sivulta luetut arvot, joten tehtävä toimii, vaikka sivun tiedot ovat myöhemmin muuttuneet. Sivun nykyistä näkymää voi verrata taulukkoon, mutta yksikään vastaus ei riipu siitä.\n\na) Vertaa Suomen, Ruotsin ja Puolan sähköntuotantoa vuonna $2025$. Mitkä kaksi tuotantomuotoa tuottavat kussakin maassa eniten sähköä?\n\nb) Laske suurimman ja pienimmän päästökertoimen $e$ suhde. Kuinka moninkertainen suurin arvo on pienimpään verrattuna?\n\nc) Sähkölaite kuluttaa $5{,}0\\,\\text{kWh}$ sähköä. Laske, kuinka paljon päästöjä siitä syntyy laskennallisesti kussakin kolmessa maassa. Käytä maan päästökerrointa. Anna vastaus kilogrammoina.\n\nd) Selitä yhdellä lauseella, miksi päästökerroin ei yksin kerro, minkä maan sähköntuotanto on ympäristöystävällisintä.\n\nVastauskenttään tulee kohdan c) Puolan päästö kilogrammoina.",
       "kind": [
         "data",
         "reasoning"
@@ -469,7 +469,7 @@
     {
       "id": "fy2-8-L2-11",
       "level": 2,
-      "text": "Tuulivoimalla tuotetun sähkön määrä vaihtelee sään mukaan. Sivu <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) näyttää Suomen sähköntuotannon ja kulutetun sähkön hiilidioksidipäästön arvion yksikössä $\\text{g/kWh}$. Taulukossa ovat sivun ”Tänään”-näkymän tasatuntien lukemat 16. marraskuuta 2026 (Suomen aikaa). Sivu ilmoittaa arvion perustuvan tuotantomuotokohtaisiin päästökertoimiin. Sivun nykyistä näkymää voi verrata taulukkoon, mutta yksikään vastaus ei riipu siitä.\n\na) Laske tuulivoiman osuus Suomen sähköntuotannosta jokaisena kolmena ajankohtana. Vertaa osuuksia kulutetun sähkön päästöarvioon $e$.\n\nb) Laske $10\\,\\text{kWh}$:n sähkönkulutuksen laskennallinen päästö jokaisena ajankohtana. Anna vastaus grammoina.\n\nc) Selitä yhdellä lauseella, miksi päästöarvio $e$ on pienin silloin, kun tuulivoiman osuus on suurin.\n\nVastauskenttään tulee kohdan b) päästö klo 10:00 grammoina.",
+      "text": "Tuulivoimalla tuotetun sähkön määrä vaihtelee sään mukaan. Sivu <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) näyttää Suomen sähköntuotannon ja kulutetun sähkön hiilidioksidipäästön arvion yksikössä $\\text{g/kWh}$. Taulukossa ovat sivun ”Tänään”-näkymän tasatuntien lukemat 16. marraskuuta 2026 (Suomen aikaa). Sivu ilmoittaa arvion perustuvan tuotantomuotokohtaisiin päästökertoimiin. Sivun nykyistä näkymää voi verrata taulukkoon, mutta yksikään vastaus ei riipu siitä.\n\na) Laske tuulivoiman osuus Suomen sähköntuotannosta kaikkina kolmena ajankohtana. Vertaa osuuksia kulutetun sähkön päästöarvioon $e$.\n\nb) Laske $10\\,\\text{kWh}$:n sähkönkulutuksen laskennallinen päästö jokaisena ajankohtana. Anna vastaus grammoina.\n\nc) Selitä yhdellä lauseella, miksi päästöarvio $e$ on pienin silloin, kun tuulivoiman osuus on suurin.\n\nVastauskenttään tulee kohdan b) päästö klo 10:00 grammoina.",
       "kind": [
         "data",
         "reasoning"
@@ -510,7 +510,7 @@
     {
       "id": "fy2-8-L2-12",
       "level": 2,
-      "text": "Omakotitalo lämmitetään maakaasukattilalla. Talo tarvitsee vuodessa tyypillisesti lämpöä $15\\,000\\ldots25\\,000\\,\\text{kWh}$. Käytä keskimmäistä arvoa $20\\,000\\,\\text{kWh}$. Kattilan hyötysuhde on $90\\,\\%$. Se tarkoittaa, että $90\\,\\%$ polttoaineen energiasta menee lämmitykseen. Maakaasun lämpöarvo on $H = 47\\,\\text{MJ/kg}$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Polttoaineesta vapautuva energia on $E = Hm$. Arvioi ensin päässä, minkä suuruusluokan massan maakaasua talo polttaa vuodessa. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+      "text": "Omakotitalo lämmitetään maakaasukattilalla. Talo tarvitsee vuodessa tyypillisesti lämpöä $15\\,000\\ldots25\\,000\\,\\text{kWh}$. Käytä keskimmäistä arvoa $20\\,000\\,\\text{kWh}$. Kattilan hyötysuhde on $90\\,\\%$. Se tarkoittaa, että $90\\,\\%$ polttoaineen energiasta menee lämmitykseen. Maakaasun lämpöarvo on $H = 47\\,\\text{MJ/kg}$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Polttoaineesta vapautuva energia on $E = Hm$. Arvioi ensin päässä, mitä suuruusluokkaa talossa vuodessa poltettavan maakaasun massa on. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -537,7 +537,7 @@
           "feedback": "Näin käy, jos muunnat $1\\,\\text{kWh}$:n $3600\\,\\text{MJ}$:ksi. Luku $3600$ on sekuntien määrä tunnissa. Energia on $3{,}6\\cdot10^{6}\\,\\text{J} = 3{,}6\\,\\text{MJ}$. Silloin $m = 1{,}7\\cdot10^{6}\\,\\text{kg}$, tuhat tonnia yhdelle talolle vuodessa."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Massa saadaan kertomalla polttoaineen energia lämpöarvolla, $m = HE$.",
@@ -571,7 +571,7 @@
     {
       "id": "fy2-8-L3-02",
       "level": 3,
-      "text": "Esimerkkikaupunki tarvitsee sähköä $100\\,\\text{GWh}$ vuodessa ja vertailee kahta tapaa. Aurinkopuisto tuottaa sähköä noin $0{,}50\\,\\text{GWh}$ vuodessa hehtaaria kohti. Energiaksi kasvatetusta pellosta saadaan voimalassa sähköä noin $0{,}010\\,\\text{GWh}$ vuodessa hehtaaria kohti. (Luvut ovat pyöristettyjä esimerkkiarvoja; $1\\,\\text{ha} = 0{,}01\\,\\text{km}^2$.)\n\nBiomassasähkö tarvitsee peltoa. Kuinka moninkertainen peltoala tarvittaisiin aurinkopuiston alaan verrattuna? Mitä maankäyttö kertoo tuotantotavoista sellaista, mitä päästökerroin ei kerro?",
+      "text": "Esimerkkikaupunki tarvitsee sähköä $100\\,\\text{GWh}$ vuodessa ja vertailee kahta tapaa tuottaa se. Aurinkopuisto tuottaa sähköä noin $0{,}50\\,\\text{GWh}$ vuodessa hehtaaria kohti. Kun pellolla kasvatetaan biomassaa voimalan polttoaineeksi, siitä saadaan sähköä noin $0{,}010\\,\\text{GWh}$ vuodessa hehtaaria kohti. (Luvut ovat pyöristettyjä esimerkkiarvoja; $1\\,\\text{ha} = 0{,}01\\,\\text{km}^2$.)\n\nBiomassasähkö tarvitsee peltoa. Kuinka moninkertainen peltoala tarvittaisiin aurinkopuiston alaan verrattuna? Mitä maankäyttö kertoo tuotantotavoista sellaista, mitä päästökerroin ei kerro?",
       "answer": 50,
       "unit": "kertaa",
       "tolerance": 0.02,

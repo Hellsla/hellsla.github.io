@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d42343da1ab89937
+CONTENT-HASH: 0e778dbfd0efe8e3
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: d42343da1ab89937
 - none
 
 ## Checked
-batch delta review: solutions L90; clear, natural and consistent.
+batch delta review: counting-time condition in s3 d criterion matches the model answer; clear.

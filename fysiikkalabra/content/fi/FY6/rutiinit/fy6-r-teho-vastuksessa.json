@@ -3,7 +3,7 @@
  "nimi": "Vastuksen teho",
  "variantit": {
   "virrasta": {
-   "tilanne": "Vastuksen resistanssi on ${{R}}\\,\\Omega$, ja sen läpi kulkee ${{I}}\\,\\text{A}$ virta.",
+   "tilanne": "Vastuksen resistanssi on ${{R}}\\,\\Omega$, ja sen läpi kulkee ${{I}}\\,\\text{A}$:n virta.",
    "kysymys": "Mikä on vastuksen teho?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $R={{R}}\\,\\Omega$ ja $I={{I}}\\,\\text{A}$. Kysytty: teho $P$.",

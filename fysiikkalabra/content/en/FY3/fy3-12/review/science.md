@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 88248758b6c58321
+CONTENT-HASH: 2cd9243252570898
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the question about model or measured values is new, and the model answer covers it (example values of a simple model; real values from satellites and surface measurements). Numbers and claims match the Finnish text; hash the same at the start and the end.
+Round 6: the two sentences on energy balance. The radiation balance (1361 W/m², 30 % reflected) gives 254.6 K or −18.6 °C, so "about −18 °C" holds as the value of the model; the measured +15 °C is kept apart from it. The effective radiating temperature is named correctly. Same as the Finnish and as inquiry.json.

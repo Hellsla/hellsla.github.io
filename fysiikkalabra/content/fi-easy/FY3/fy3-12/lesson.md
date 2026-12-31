@@ -40,7 +40,7 @@ Seinä eristää paremmin, koska sen U-arvo on pienempi. Sen läpi siirtyy vähe
 ```
 
 ### Energiatasapaino
-Kappaleen lämpötila pysyy vakiona, kun siihen tulee yhtä suuri teho kuin siitä lähtee. Tätä sanotaan energiatasapainoksi. Maapallo saa energiaa Auringon säteilynä. Noin $30\,\%$ siitä heijastuu suoraan takaisin avaruuteen. Heijastajia ovat pilvet, jää ja vaaleat pinnat. Loppu säteilystä imeytyy. Maapallo säteilee saman tehon pois pitkäaaltoisena lämpösäteilynä. Yksinkertainen säteilytasapainomalli laskee lämpötilan, joka Maalla olisi ilman kasvihuoneilmiötä. Tätä sanotaan efektiiviseksi säteilylämpötilaksi, ja se on noin $-18\,{}^\circ\text{C}$. Maanpinnan mitattu keskilämpötila on noin $+15\,{}^\circ\text{C}$.
+Kappaleen lämpötila pysyy vakiona, kun siihen tulee yhtä suuri teho kuin siitä lähtee. Tätä sanotaan energiatasapainoksi. Maapallo saa energiaa Auringon säteilynä. Noin $30\,\%$ siitä heijastuu suoraan takaisin avaruuteen. Heijastajia ovat pilvet, jää ja vaaleat pinnat. Loppu säteilystä imeytyy. Maapallo säteilee saman tehon pois pitkäaaltoisena lämpösäteilynä. Yksinkertaisen mallin mukaan Maan lämpötila olisi ilman kasvihuoneilmiötä noin $-18\,{}^\circ\text{C}$. Tätä sanotaan efektiiviseksi säteilylämpötilaksi. Maanpinnan mitattu keskilämpötila on kuitenkin noin $+15\,{}^\circ\text{C}$.
 
 ### Kasvihuoneilmiö
 Ilmakehässä on vesihöyryä, hiilidioksidia ja metaania. Ne päästävät auringonvalon pääosin läpi. Noin viidesosa valosta kuitenkin imeytyy ilmakehään. Samat kaasut imevät maanpinnan lähettämää lämpösäteilyä. Ne säteilevät osan siitä takaisin alas. Maanpinta saa siksi enemmän energiaa kuin pelkästä Auringosta. Tasapaino asettuu noin $+15\,{}^\circ\text{C}$:een. Tätä sanotaan kasvihuoneilmiöksi. Se vastaa alun kysymykseen.

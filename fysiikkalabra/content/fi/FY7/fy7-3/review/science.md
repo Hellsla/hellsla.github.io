@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 813ff11238730e0e
+CONTENT-HASH: 6f104bbc8837e832
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json, koe-maa model answer — carried over: only "vary I" is worked out — add that if r is varied, tan θ is plotted against 1/r.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one and the guardrails; on-axis coil formula recomputed: 4.67, 2.46, 1.25 mT in the middle, 2.41 at 5 cm, 1.25 at the end; 93, 98 and 99.5 % of the long-coil value. The pole of end P is right. One correct option in every choice.
+batch delta review of the 121.8 language corrections (round 1): coil values recomputed, one correct option in every choice.
+Delta B 1220: the unchanged model answer and criteria answer the new question; recomputed 14.5 µT from the slope 0.688 1/A. The raised wire fits steps 3–6, and the 6 V and 2 A limits stay.
+- Delta B 1224: step 7 now says that r is changed by raising the compass; with the wire at a fixed height this shortens r and keeps the compass under the wire. The earlier note is resolved.

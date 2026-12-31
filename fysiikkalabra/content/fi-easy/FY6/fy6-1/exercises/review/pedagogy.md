@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ee4012b7a9c79f53
+CONTENT-HASH: 74119c2b16a6e81d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: in L1-04 and L3-02 the new wording (energy transferred per coulomb) is plain, matches U = E/Q and keeps each principle easy to follow.
-- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.
+Batch delta review of the FY6 language pass: only the Finnish keys of figures.json changed (virtamittari, jännitemittari, two descriptions); the translated values are unchanged, so the pages read as before. The rest stands on the previous PASS.

@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vaunun massa",
-      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee lähtökorkeuden $10\\,\\text{m}$ ja kaarevan radan ilman vastusvoimaa. Muuta vain vaunun massaa. Paina joka kerta *Käynnistä*. Kirjaa mittaus, kun vaunu on pysähtynyt.",
+      "intro": "Testaa ensimmäinen ennuste. Paina *Alkutila*: lähtökorkeus on $10\\,\\text{m}$ ja rata on kaareva. Vastusvoimaa ei ole. Muuta vain vaunun massaa. Paina joka kerta *Käynnistä*. Kirjaa mittaus, kun vaunu on pysähtynyt.",
       "initial": {
         "h1": 10,
         "F": 0,
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vastusvoima",
-      "intro": "Testaa toinen ennuste. Alkutila valitsee lähtökorkeuden $10\\,\\text{m}$, massan $400\\,\\text{kg}$ ja kaarevan radan. Muuta vain vastusvoimaa $F_\\text{vast}$, esimerkiksi arvoihin $0$, $100$ ja $200\\,\\text{N}$. Paina joka kerta *Käynnistä*. Kirjaa mittaus, kun vaunu on pysähtynyt. Laske jokaiselta riviltä tulo $F_\\text{vast}\\,s$. Vertaa sitä mekaanisen energian muutokseen.",
+      "intro": "Testaa toinen ennuste. Paina *Alkutila*: lähtökorkeus on $10\\,\\text{m}$, massa on $400\\,\\text{kg}$ ja rata on kaareva. Muuta vain vastusvoimaa $F_\\text{vast}$, esimerkiksi arvoihin $0$, $100$ ja $200\\,\\text{N}$. Paina joka kerta *Käynnistä*. Kirjaa mittaus, kun vaunu on pysähtynyt. Laske jokaiselta riviltä tulo $F_\\text{vast}\\,s$. Vertaa sitä mekaanisen energian muutokseen.",
       "initial": {
         "h1": 10,
         "m": "400",
@@ -269,7 +269,7 @@
       "type": "experiment",
       "title": "Koe 3: radan muoto",
       "optional": true,
-      "intro": "Testaa kolmas ennuste. Alkutila valitsee lähtökorkeuden $10\\,\\text{m}$, massan $400\\,\\text{kg}$ ja vastusvoiman $0\\,\\text{N}$. Muuta vain radan muotoa. Paina *Käynnistä*. Kirjaa mittaus kummallakin radalla.",
+      "intro": "Testaa kolmas ennuste. Paina *Alkutila*: lähtökorkeus on $10\\,\\text{m}$, massa on $400\\,\\text{kg}$ ja vastusvoima on $0\\,\\text{N}$. Muuta vain radan muotoa. Paina *Käynnistä*. Kirjaa mittaus kummallakin radalla.",
       "initial": {
         "h1": 10,
         "m": "400",

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a21262e2c948e85f
+CONTENT-HASH: d85b2938fce572ce
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-14 L2-01, L3-05.
-- no horizontal overflow, no KaTeX error on these.
+Batch delta review of the FY6 language pass: the percentage question and the Reasonableness sentence. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

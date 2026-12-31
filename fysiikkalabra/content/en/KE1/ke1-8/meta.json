@@ -1,0 +1,25 @@
+{
+  "id": "ke1-8",
+  "course": "KE1",
+  "title": "Concentration: mass percentage and molar concentration",
+  "goals": [
+    "LOPS KE1: amount of substance and concentration",
+    "LOPS KE1: is able to experimentally examine the composition and concentration of a mixture and observe the occupational safety aspects",
+    "Specification: mass percentage in words, molar concentration c = n/V, volume percentage and ppm briefly; dilution calculations in KE3"
+  ],
+  "prerequisites": [
+    "ke1-5",
+    "ke1-7"
+  ],
+  "glossary": [
+    "solution",
+    "solvent",
+    "solute",
+    "concentration",
+    "mass percentage",
+    "molar concentration"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}

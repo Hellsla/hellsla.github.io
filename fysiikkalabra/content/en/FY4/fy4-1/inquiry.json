@@ -156,7 +156,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: two different velocities",
-      "intro": "Test prediction 1. The initial state selects case 1, where carts A and B start from the same point. Press *Start* and watch how the graphs are drawn. Then stop the clock by dragging the *Moment $t$* slider and record the positions at at least three different moments, for example $t = 0$, $t = 4.0\\,\\text{s}$ and $t = 10\\,\\text{s}$.",
+      "intro": "Test prediction 1. Press *Set up*: case 1 appears, where carts A and B start from the same point. Press *Start* and watch how the graphs are drawn. Then stop the clock by dragging the *Moment $t$* slider and record the positions at at least three different moments, for example $t = 0$, $t = 4.0\\,\\text{s}$ and $t = 10\\,\\text{s}$.",
       "initial": {
         "tapaus": "1",
         "t": 0
@@ -212,7 +212,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: a different starting position",
-      "intro": "Test prediction 2. The initial state selects case 2, where cart C starts ahead of A in the positive direction. Press *Start* and look at the graphs. Then record the positions at at least three different moments, for example $t = 0$, $t = 4.0\\,\\text{s}$ and $t = 10\\,\\text{s}$, and calculate the change in position of each cart between the rows.",
+      "intro": "Test prediction 2. Press *Set up*: case 2 appears, where cart C starts ahead of A in the positive direction. Press *Start* and look at the graphs. Then record the positions at at least three different moments, for example $t = 0$, $t = 4.0\\,\\text{s}$ and $t = 10\\,\\text{s}$, and calculate the change in position of each cart between the rows.",
       "initial": {
         "tapaus": "2",
         "t": 0
@@ -268,7 +268,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 3: opposite directions",
-      "intro": "Test prediction 3. The initial state selects case 3, where cart D moves towards the origin. Press *Start* and watch where the graphs cross. Record the positions at at least three different moments, for example $t = 0$, $t = 6.0\\,\\text{s}$ and $t = 10\\,\\text{s}$.",
+      "intro": "Test prediction 3. Press *Set up*: case 3 appears, where cart D moves towards the origin. Press *Start* and watch where the graphs cross. Record the positions at at least three different moments, for example $t = 0$, $t = 6.0\\,\\text{s}$ and $t = 10\\,\\text{s}$.",
       "initial": {
         "tapaus": "3",
         "t": 0

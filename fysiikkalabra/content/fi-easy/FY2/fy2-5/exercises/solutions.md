@@ -122,7 +122,7 @@ $$
 **Kysytty:** sähköteho $P$ megawatteina
 **Periaate:** Turve vapauttaa tunnissa energian $E_\text{sisään} = Hm$. Hyötysuhteen mukaan vain osa $\eta$ siitä tulee sähköksi (luku *Hyötysuhde*). Teho on energia aikayksikköä kohti. Siksi teho = energia : aika (luku *Teho: $P = \Delta E/\Delta t$*).
 **Kaava:** $P = \dfrac{E_\text{hyöty}}{t}$ (eli $E_\text{hyöty} = Pt$), $E_\text{hyöty} = \eta\, E_\text{sisään}$ ja $E_\text{sisään} = Hm$, yhdessä $P = \dfrac{\eta H m}{t}$
-**Muunnokset:** $36\,\text{t} = 36 \cdot 1000\,\text{kg} = 36\,000\,\text{kg}$ ja $1\,\text{h} = 3600\,\text{s}$. Koska $1\,\text{MJ/s} = 1\,\text{MW}$, tehon yksikkö tulee suoraan megawatteina.
+**Muunnokset:** $36\,\text{t} = 36 \cdot 1000\,\text{kg} = 36\,000\,\text{kg}$ ja $1\,\text{h} = 3600\,\text{s}$. Koska $1\,\text{MJ/s} = 1\,\text{MW}$, teho saadaan suoraan megawatteina.
 **Sijoitus:** $P = \dfrac{\eta H m}{t} = \dfrac{0{,}35 \cdot 10\,\tfrac{\text{MJ}}{\text{kg}} \cdot 36\,000\,\text{kg}}{3600\,\text{s}} = 35\,\text{MJ/s} = 35\,\text{MW}$ (väliarvo $E_\text{sisään} = 360\,000\,\text{MJ}$)
 **Vastaus:** $35\,\text{MW}$, kaksi merkitsevää numeroa kuten tiedoissa $10\,\tfrac{\text{MJ}}{\text{kg}}$ ja $35\,\%$.
 **Järkevyys:** Jos kaikki turpeen energia muuttuisi sähköksi, teho olisi $$
@@ -182,9 +182,9 @@ $$
 **Järkevyys:** Lämpöarvojen suhde on $14{,}7 : 10{,}4 = 1{,}41$. Kostean puun massa on siis noin $1{,}41$ kertaa niin suuri: $1{,}41 \cdot 13{,}61\,\text{kg} = 19{,}2\,\text{kg}$. Kostea puu antaa vähemmän energiaa kilogrammaa kohti, joten massaa tarvitaan enemmän. Erotus on positiivinen.
 
 ## fy2-5-L2-06
-**Kysytty:** missä oppilaan laskussa on virhe ja mikä on oikea tulos
+**Kysytty:** missä opiskelijan laskussa on virhe ja mikä on oikea tulos
 **Periaate:** Lämpöarvo on energia yhtä kilogrammaa kohti. Siksi kaavassa $E = Hm$ massa pitää sijoittaa kilogrammoina. Tonni ei ole kilogramma: $1\,\text{t} = 1000\,\text{kg}$.
-**Mallivastaus:** Oppilas sijoitti massan tonneina, vaikka lämpöarvon yksikkö on $\text{MJ/kg}$. Oikein $3{,}0\,\text{t} = 3{,}0 \cdot 1000\,\text{kg} = 3000\,\text{kg}$ ja $$
+**Mallivastaus:** Opiskelija sijoitti massan tonneina, vaikka lämpöarvon yksikkö on $\text{MJ/kg}$. Oikein $3{,}0\,\text{t} = 3{,}0 \cdot 1000\,\text{kg} = 3000\,\text{kg}$ ja $$
 \begin{aligned}
 E &= Hm \\
 &= 26\,\tfrac{\text{MJ}}{\text{kg}} \cdot 3000\,\text{kg} \\
@@ -192,7 +192,7 @@ E &= Hm \\
 \end{aligned}
 $$.
 
-Oppilaan tulos $78\,\text{MJ}$ on tuhat kertaa liian pieni. Kaava, kivihiilen lämpöarvo ja vastauksen yksikkö $\text{MJ}$ olivat oikein.
+Opiskelijan tulos $78\,\text{MJ}$ on tuhat kertaa liian pieni. Kaava, kivihiilen lämpöarvo ja vastauksen yksikkö $\text{MJ}$ olivat oikein.
 
 Tuhatkertaisen virheen huomaa myös arviosta: yksi kilogramma kivihiiltä antaa jo $26\,\text{MJ}$. Kolme tonnia antaa siis paljon enemmän kuin $78\,\text{MJ}$.
 
@@ -284,7 +284,7 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 **Muunnokset:** Ei tarvita: massat ovat kilogrammoina.
 **Sijoitus:** $m_\text{p} = \dfrac{H_\text{b}m_\text{b}}{H_\text{p}} = \dfrac{43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 12\,\text{kg}}{15\,\tfrac{\text{MJ}}{\text{kg}}} = 34{,}4\,\text{kg}$ (väliarvo $E = 516\,\text{MJ}$)
 **Vastaus:** $m_\text{p} \approx 34\,\text{kg}$, kaksi merkitsevää numeroa kuten massassa $12\,\text{kg}$.
-**Järkevyys:** Bensiinin lämpöarvo on noin kolme kertaa polttopuun lämpöarvo ($43 : 15 \approx 2{,}9$). Siksi puuta tarvitaan noin kolme kertaa enemmän: $3 \cdot 12\,\text{kg} \approx 36\,\text{kg}$. Tulos sopii tähän.
+**Järkevyys:** Bensiinin lämpöarvo on noin kolme kertaa polttopuun lämpöarvo ($43 : 15 \approx 2{,}9$). Siksi puuta tarvitaan noin kolme kertaa niin paljon: $3 \cdot 12\,\text{kg} \approx 36\,\text{kg}$. Tulos sopii tähän.
 
 ## fy2-5-L1-10
 **Kysytty:** täyden bensiinitankin palamisessa vapautuvan energian $E$ suuruusluokka.

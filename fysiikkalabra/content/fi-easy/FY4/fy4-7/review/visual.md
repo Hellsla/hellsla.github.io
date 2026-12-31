@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8d3daeda1bfcd7bc
+CONTENT-HASH: 2a83196e24150d87
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md: "Siitä kerrotaan FY5:n gravitaatiossa" is clumsy for S2 readers — "Asiaa opiskellaan lisää moduulissa FY5, jossa käsitellään gravitaatiota."
-- [Minor] inquiry.json howto: "Normaali on puolet hitaampi" is ambiguous — "Normaali näyttää liikkeen puolet hitaampana."
+(none)
 
 ## Checked
-- Delta: the rewritten hook in stage-herata-390 (quantities render, paragraph flows, question block and retrieval card intact).
-- top-1280 (opening and Miksi question, consistent with the new hook).
+- delta review, B 1220: item 36 (inquiry.json check-1 prompt and its options): language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

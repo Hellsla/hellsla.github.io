@@ -377,7 +377,7 @@
           "feedback": "Virhe: arvoa $R = 0{,}0831$ (baarille ja litralle) käytetään pascalien ja kuutiometrien kanssa. Silloin $n = \\tfrac{10^{5}\\cdot168}{0{,}0831\\cdot293} = 6{,}9\\cdot10^{5}\\,\\text{mol}$. SI-yksiköillä $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Ainemäärä riippuu vain paineesta ja lämpötilasta, $n = \\tfrac{p}{RT}$, joten huoneen koolla ei ole väliä.",

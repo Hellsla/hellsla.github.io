@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4b57a307cf625582
+CONTENT-HASH: 5cddff5bc0b31f18
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review of the 121.8 language corrections: the two voltage sentences now name option B and read clearly; round 1 findings fixed.
+B 1220 content corrections, items 68–75, delta: critical-angle common mistake now names the actual misconception.

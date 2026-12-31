@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7279e479b48f7c5d
+CONTENT-HASH: 98fae12a25abbc7d
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: test charge wording where changed, graph reading, rounding and the two-sphere principle are consistent and followable.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (ratkaisun hyväksymisvirke (rivi 60)); task, solution and criteria agree. The rest stands on the previous PASS.

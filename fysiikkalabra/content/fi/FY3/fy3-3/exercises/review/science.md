@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7962b1bc7aa5908e
+CONTENT-HASH: 9c44f8e1bfdfd814
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta, kierros 2: L2-04: 400/100 = 4,00; L2-06: 10,1/5,8 ≈ 1,7; L2-08: 85 ja 97 °C poikkeavat arvosta 90,9 °C 6,5 % ja 6,7 %, eli enintään noin 7 %.
+Kierros 6: L2-06: 10,1/5,8 = 1,741 ≈ 1,7. Kahdella numerolla on vain lasku 5,8 K (10,1 K on kolmella), joten uusi perustelu on oikein. Vastaus vastaa sijoitusta; tarkistuksen luvut 10,1/60,0 = 0,168 ja 5,8/34,4 = 0,169 täsmäävät.

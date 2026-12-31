@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 00d3e2187ad37930
+CONTENT-HASH: bec1b0762dc906e5
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: only the changed reasonableness line of L3-03 was judged, in the context of the whole task and solution.
-- Loss 0,15 · 2,0² · 5400 = 3240 J; energy to the battery 4 V · 3,0 Ah = 12 Wh = 43,2 kJ; the ratio is 7,5 %, so "alle kymmenesosa siitä" is right.
-- Key 3,24 kJ with tolerance 0.02 accepts the rounded 3,2 kJ.
-- Hash 00d3e2187ad37930 at the start and the end.
+- Batch delta review of the FY6 language pass, content corrections B 1220: row 59: the added definition of efficiency (energy obtained : energy used) is the one the solution uses, 8.52 Wh : 11.0 Wh = 77.45 %.
+- The rest stands on the previous PASS and was not read again.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 36300a016a6b6dc9
+CONTENT-HASH: 4ebdd49bbd674c9c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 8-21 (fy6-8-L3-04), whole card.
-- Share 0.3548 sits aligned in its chain; answer parts a), b), c) start on their own lines. No horizontal overflow, clipped formula or KaTeX error on these.
+Batch delta review of the FY6 language pass: the electrical-energy wording in exercises.json and solutions.md. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5

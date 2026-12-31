@@ -68,7 +68,7 @@
       "choices": [
         {
           "text": "Korkea jännite lisää voimalaitoksen tuottamaa energiaa, joten häviöillä ei ole väliä.",
-          "feedback": "Jännite ei lisää energiaa. Muuntaja muuttaa jännitettä, mutta energiaa se ei tuota, ja häviöt pienennetään siksi, että niitä on muuten paljon."
+          "feedback": "Jännite ei lisää energiaa. Muuntaja muuttaa jännitettä mutta ei tuota energiaa. Häviöitä pienennetään siksi, että ne olisivat muuten suuria."
         },
         {
           "text": "Korkealla jännitteellä energia ei muutu matkalla lämmöksi lainkaan, joten häviötä ei synny.",
@@ -113,7 +113,7 @@
       "unit": "MJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     }
   ],
@@ -209,7 +209,7 @@
     {
       "id": "fy2-7-L2-06",
       "level": 2,
-      "text": "Taulukossa on esimerkkiaineisto: samalla voimalinjalla siirretään sähkötehoa $100\\,\\text{MW}$, ja taulukossa on idealisoidut mallin mukaiset häviötehon arvot eri jännitteillä.\n\na) Päättele taulukosta, miten häviöteho muuttuu, kun jännite kaksinkertaistetaan, ja arvioi häviöteho jännitteellä $320\\,\\text{kV}$. Anna vastaus megawatteina.\n\nb) Perustele lyhyesti kirjallisesti, miksi suurjännite vähentää häviötä.",
+      "text": "Taulukossa on esimerkkiaineisto: samalla voimalinjalla siirretään sähkötehoa $100\\,\\text{MW}$ eri jännitteillä, ja häviötehon arvot on laskettu idealisoidulla mallilla.\n\na) Päättele taulukosta, miten häviöteho muuttuu, kun jännite kaksinkertaistetaan, ja arvioi häviöteho jännitteellä $320\\,\\text{kV}$. Anna vastaus megawatteina.\n\nb) Perustele lyhyesti kirjallisesti, miksi suurjännite vähentää häviötä.",
       "kind": [
         "data",
         "reasoning"
@@ -247,7 +247,7 @@
       "id": "fy2-7-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas kirjoittaa: ”Sähkö kulkee johtoa pitkin valon nopeudella, joten sähkön siirrossa ei synny häviöitä.” Mikä seuraavista korjaa väitteen oikein?",
+      "text": "Opiskelija kirjoittaa: ”Sähkö kulkee johtoa pitkin valon nopeudella, joten sähkön siirrossa ei synny häviöitä.” Mikä seuraavista korjaa väitteen oikein?",
       "kind": [
         "error",
         "concept"
@@ -266,7 +266,7 @@
         },
         {
           "text": "Osa energiasta katoaa matkalla kokonaan olemattomiin, vaikka sähkö kulkee nopeasti johdossa.",
-          "feedback": "Energia ei katoa. Häviöenergia siirtyy lämpönä ympäristöön, mutta käyttäjä ei saa sitä hyötyyn."
+          "feedback": "Energia ei katoa. Häviöenergia siirtyy lämpönä ympäristöön, eikä käyttäjä voi hyödyntää sitä."
         },
         {
           "text": "Sähkö kulkee nopeasti, mutta virta lämmittää johdinta ja osa energiasta muuttuu lämmöksi.",
@@ -289,7 +289,7 @@
       "choices": [
         {
           "text": "Kaukolämpöverkossa",
-          "feedback": "Tämä vertaa vain häviöprosentteja. Prosentti kertoo osuuden lähtevästä energiasta, mutta häviävä energia riippuu myös siitä, kuinka paljon energiaa verkkoon lähtee."
+          "feedback": "Vertasit vain häviöprosentteja. Prosentti kertoo osuuden lähtevästä energiasta, mutta häviävä energia riippuu myös siitä, kuinka paljon energiaa verkkoon lähtee."
         },
         {
           "text": "Sähköverkossa",
@@ -338,7 +338,7 @@
     {
       "id": "fy2-7-L2-10",
       "level": 2,
-      "text": "Fingridin sivu <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) näyttää Suomen sähköjärjestelmän tilan reaaliajassa. Taulukossa ovat sivun lukemat 16. marraskuuta 2026 klo 10:48. Taulukon luvuilla tehtävä toimii, vaikka sivun lukemat ovat sillä välin muuttuneet; voit silti katsoa myös sivun nykyistä näkymää ja verrata sitä taulukkoon. Sivulla tuonti on negatiivinen ja vienti positiivinen. Tuotantomuotojen summa ei täsmää tarkasti kokonaistuotantoon, koska reaaliaikaisissa mittauksissa on pieniä eroja.\n\na) Laske kulutustehon ja tuotantotehon erotus ja vertaa sitä nettotuontiin.\n\nb) Laske, kuinka paljon sähköenergiaa Suomessa kuluisi yhden tunnin aikana, jos kulutusteho pysyisi taulukon tasolla. Anna vastaus gigawattitunteina.\n\nc) Laske tuulivoiman ja ydinvoiman osuudet kokonaistuotannosta.\n\nVastauskenttään tulee kohdan b) energia.",
+      "text": "Fingridin sivu <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) näyttää Suomen sähköjärjestelmän tilan reaaliajassa. Taulukossa ovat sivun lukemat 16. marraskuuta 2026 klo 10:48. Käytä laskuissa taulukon lukuja, sillä sivun lukemat muuttuvat koko ajan. Voit myös katsoa sivun nykyistä näkymää ja verrata sitä taulukkoon. Sivulla tuonti on negatiivinen ja vienti positiivinen. Tuotantomuotojen summa ei täsmää tarkasti kokonaistuotantoon, koska reaaliaikaisissa mittauksissa on pieniä eroja.\n\na) Laske kulutustehon ja tuotantotehon erotus ja vertaa sitä nettotuontiin.\n\nb) Laske, kuinka paljon sähköenergiaa Suomessa kuluisi yhden tunnin aikana, jos kulutusteho pysyisi taulukon tasolla. Anna vastaus gigawattitunteina.\n\nc) Laske tuulivoiman ja ydinvoiman osuudet kokonaistuotannosta.\n\nVastauskenttään tulee kohdan b) energia.",
       "kind": [
         "data",
         "reasoning"
@@ -403,7 +403,7 @@
     {
       "id": "fy2-7-L2-11",
       "level": 2,
-      "text": "Kotitalouden sähkönkäyttöä voi arvioida keskitehosta: energia on $E = Pt$, ja yksikkömuunnos on $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$. Suuren asunnon sähkölaitteiden (valot, jääkaappi, ruoanlaitto, viihde-elektroniikka; ei sähkölämmitystä) keskiteho koko vuoden ajalta on esimerkiksi noin $0{,}5\\,\\text{kW}$. Arvioi ensin päässä, minkä suuruusluokan energian asunto käyttää sähkönä vuodessa jouleina.",
+      "text": "Kotitalouden sähkönkäyttöä voi arvioida keskitehosta: energia on $E = Pt$, ja yksikkömuunnos on $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$. Suuren asunnon sähkölaitteiden (valot, jääkaappi, ruoanlaitto, viihde-elektroniikka; ei sähkölämmitystä) keskiteho koko vuoden ajalta on esimerkiksi noin $0{,}5\\,\\text{kW}$. Arvioi ensin päässä, mitä suuruusluokkaa asunnon vuodessa käyttämä sähköenergia on jouleina.",
       "kind": [
         "model",
         "reasoning"
@@ -414,11 +414,11 @@
       "choices": [
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, jos kilowattitunti muunnetaan jouleiksi arvolla $3600\\,\\text{J}$ eli kilo unohtuu. Silloin tulos on $1{,}6\\cdot10^{7}\\,\\text{J}$. Oikea kerroin on $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$, koska $1\\,\\text{kW} = 1000\\,\\text{W}$ ja $1\\,\\text{h} = 3600\\,\\text{s}$."
+          "feedback": "Saat tämän tuloksen, jos muunnat kilowattitunnin jouleiksi arvolla $3600\\,\\text{J}$ eli unohdat etuliitteen kilo. Silloin tulos on $1{,}6\\cdot10^{7}\\,\\text{J}$. Oikea kerroin on $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$, koska $1\\,\\text{kW} = 1000\\,\\text{W}$ ja $1\\,\\text{h} = 3600\\,\\text{s}$."
         },
         {
           "text": "$10^{9}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, jos lasketaan vain kuukauden kulutus: kuukaudessa on noin $730\\,\\text{h}$, joten $E = 365\\,\\text{kWh}$, ja tämä on $1{,}3\\cdot10^{9}\\,\\text{J}$. Kysytty aika on kuitenkin koko vuosi, $8760\\,\\text{h}$, joka on yli $10$ kertaa pidempi."
+          "feedback": "Saat tämän tuloksen, jos lasket vain kuukauden kulutuksen: kuukaudessa on noin $730\\,\\text{h}$, joten $E = 365\\,\\text{kWh}$, ja tämä on $1{,}3\\cdot10^{9}\\,\\text{J}$. Kysytty aika on kuitenkin koko vuosi, $8760\\,\\text{h}$, joka on yli $10$ kertaa niin pitkä."
         },
         {
           "text": "$10^{10}\\,\\text{J}$",
@@ -427,14 +427,14 @@
         },
         {
           "text": "$10^{11}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, jos keskitehoksi otetaan $5\\,\\text{kW}$ eli kymmenkertainen teho. Silloin $E = 43\\,800\\,\\text{kWh}$, ja se on $1{,}6\\cdot10^{11}\\,\\text{J}$. Keskiteho on kuitenkin $0{,}5\\,\\text{kW}$."
+          "feedback": "Saat tämän tuloksen, jos käytät keskitehona $5\\,\\text{kW}$ eli kymmenkertaista tehoa. Silloin $E = 43\\,800\\,\\text{kWh}$, ja se on $1{,}6\\cdot10^{11}\\,\\text{J}$. Keskiteho on kuitenkin $0{,}5\\,\\text{kW}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Teho $0{,}5\\,\\text{kW}$ kerrotaan vuoden sekunneilla $3{,}2\\cdot10^{7}\\,\\text{s}$, ja tulo on suoraan jouleja.",
-          "feedback": "Yksikkö jää huomaamatta: tulo on $1{,}6\\cdot10^{7}\\,\\text{kJ}$, koska teho on kilowatteina. Jouleina tulos on $1{,}6\\cdot10^{10}\\,\\text{J}$, tuhatkertainen."
+          "feedback": "Yksikkö jää huomaamatta: tulo on $1{,}6\\cdot10^{7}\\,\\text{kJ}$, koska teho on kilowatteina. Jouleina lukuarvo on tuhatkertainen, $1{,}6\\cdot10^{10}\\,\\text{J}$."
         },
         {
           "text": "Kun aika on tunteina, $E = Pt$ antaa kilowattitunteja, ja $1\\,\\text{kWh}$ on $3{,}6\\cdot10^{6}\\,\\text{J}$.",
@@ -447,7 +447,7 @@
         },
         {
           "text": "Tunnissa on $3600\\,\\text{s}$, joten $1\\,\\text{kWh}$ on $3600\\,\\text{J}$ ja kerroin on $3600\\,\\text{J/kWh}$.",
-          "feedback": "Tunnin sekunnit antavat vasta wattitunnin: $1\\,\\text{Wh} = 3600\\,\\text{J}$. Kilowattitunti on tuhat kertaa suurempi, $3{,}6\\cdot10^{6}\\,\\text{J}$. Tulo $4380\\cdot 3600\\,\\text{J} = 1{,}6\\cdot10^{7}\\,\\text{J}$ olisi tuhannesosa oikeasta."
+          "feedback": "Tunnin sekunnit antavat vasta wattitunnin: $1\\,\\text{Wh} = 3600\\,\\text{J}$. Kilowattitunti on siihen verrattuna tuhatkertainen, $3{,}6\\cdot10^{6}\\,\\text{J}$. Tulo $4380\\cdot 3600\\,\\text{J} = 1{,}6\\cdot10^{7}\\,\\text{J}$ olisi tuhannesosa oikeasta."
         }
       ]
     }
@@ -475,7 +475,7 @@
     {
       "id": "fy2-7-L3-03",
       "level": 3,
-      "text": "Kaukolämpöputkiston häviöteho on tasaisesti $150\\,\\text{kW}$. Yhden omakotitalon lämmitys kuluttaa vuodessa $20\\,\\text{MWh}$. Kuinka monen talon vuosittaista lämmitysenergiaa vastaa putkiston häviö vuodessa, kun vuodessa on $8760\\,\\text{h}$?",
+      "text": "Kaukolämpöputkiston häviöteho on tasaisesti $150\\,\\text{kW}$. Yhden omakotitalon lämmitys kuluttaa vuodessa $20\\,\\text{MWh}$. Kuinka monen talon vuotuista lämmitysenergiaa putkiston vuotuinen häviö vastaa, kun vuodessa on $8760\\,\\text{h}$?",
       "answer": 66,
       "unit": "kpl",
       "tolerance": 0.02,
@@ -486,7 +486,7 @@
     {
       "id": "fy2-7-L3-04",
       "level": 3,
-      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana rakenneosittain. Talon lämpö tulee pienestä kaukolämpöverkosta, jonka häviö on $20\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $20\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske kunkin parannuksen talossa säästämä lämpöenergia lämmityskaudessa ja valitse eniten säästävä parannus.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskaudessa, kun talo toteuttaa tämän parannuksen? Anna vastaus megawattitunteina.\n\nc) Perustele kirjallisesti valintasi ja se, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
+      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana rakenneosittain. Talon lämpö tulee pienestä kaukolämpöverkosta, jonka häviö on $20\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $20\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske, kuinka paljon lämpöenergiaa kukin parannus säästää talossa lämmityskauden aikana, ja valitse parannus, joka säästää eniten.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskauden aikana, kun taloon tehdään tämä parannus? Anna vastaus megawattitunteina.\n\nc) Perustele kirjallisesti valintasi ja se, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
       "kind": [
         "data",
         "reasoning"
@@ -530,7 +530,7 @@
     {
       "id": "fy2-7-L3-05",
       "level": 3,
-      "text": "Taulukossa on esimerkkiaineisto alueen sähköverkon vuorokaudesta: verkkoon syötetty keskiteho ja häviön osuus jakson aikana syötetystä energiasta.\n\na) Laske vuorokauden aikana verkkoon syötetty energia ja siinä häviävä energia. Kuinka suuri osa koko vuorokauden syötetystä energiasta häviää? Anna vastaus prosentteina.\n\nb) Vertaa tulosta Suomen sähköverkon noin $4\\,\\%$:n häviöön (Energiateollisuus, 2024).\n\nc) Millä jaksolla häviävä energia on suurin? Perustele kirjallisesti, miksi häviön osuus kasvaa, kun verkkoa kuormitetaan enemmän. Vihje: kun virta kaksinkertaistuu, häviöteho kasvaa noin nelinkertaiseksi.",
+      "text": "Taulukossa on esimerkkiaineisto alueen sähköverkon vuorokaudesta: verkkoon syötetty keskiteho ja häviön osuus jakson aikana syötetystä energiasta.\n\na) Laske vuorokauden aikana verkkoon syötetty energia ja verkossa häviävä energia. Kuinka suuri osa koko vuorokauden syötetystä energiasta häviää? Anna vastaus prosentteina.\n\nb) Vertaa tulosta Suomen sähköverkon noin $4\\,\\%$:n häviöön (Energiateollisuus, 2024).\n\nc) Millä jaksolla häviävä energia on suurin? Perustele kirjallisesti, miksi häviön osuus kasvaa, kun verkkoa kuormitetaan enemmän. Vihje: kun virta kaksinkertaistuu, häviöteho kasvaa noin nelinkertaiseksi.",
       "kind": [
         "data",
         "model"

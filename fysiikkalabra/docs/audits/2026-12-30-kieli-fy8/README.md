@@ -1181,3 +1181,8 @@ Suluissa on osan rivien määrä. Amerikium-rivi (fy8-8) koskee molempia osia.
 | rutiinit.51 | fy8-r-vaimeneminen.json: `.variantit.paksuus.tilanne.testi` | `Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona.` | `Kuvassa on nettopulssitaajuus levyjen kokonaispaksuuden $d$ funktiona. Nettopulssitaajuudesta on vähennetty taustasäteily.` | sivulause katkaisee rakenteen | A |
 | rutiinit.52 | fy8-r-vaimeneminen.json: `.variantit.paksuus.tilanne.testi` | `Nettopulssitaajuudesta halutaan jäävän $ {{p}}\,\%$ alkuperäisestä.` | `Nettopulssitaajuuden halutaan olevan levyjen takana $ {{p}}\,\%$ alkuperäisestä.` | sijat eivät sovi yhteen | A |
 | rutiinit.53 | fy8-r-vaimeneminen.json: `.variantit.paksuus.ratkaisu[1]` | `Jokainen puoliintumispaksuuden verran ainetta puolittaa säteilyn.` | `Jokainen puoliintumispaksuuden paksuinen ainekerros puolittaa säteilyn intensiteetin.` | virheellinen lauserakenne | A |
+
+## Simulaatiotestin korjaus fy8-7 (2026-12-31)
+
+- `tests/sims/fy8-7.json`: kaksi viimeistä tarkistusta odottavat, että muutos on piirretty, eivätkä lue arvoa kiinteän viiveen jälkeen. Odotusarvot ja toleranssit eivät muuttuneet.
+- `reviews.py` luokitteli muutoksen `tests-weakened`, joka pyytää tieteeltä täyttä katselmointia. Tiedekatselmointi rajattiin testimuutokseen, koska teksti ja simulaatio eivät muuttuneet edellisen PASS-tuloksen jälkeen. Tulos: PASS (fi, en, fi-easy), kumpikaan tarkistus ei ole löyhempi. Koordinaattori hyväksyi rajauksen 2026-12-31.

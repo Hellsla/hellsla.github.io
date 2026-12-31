@@ -117,7 +117,7 @@ PLACES = [  # name, lon, lat, label anchor, dx, dy
     ("Aix-en-Provence", 5.447, 43.530, "start", 16, 0),
     ("Manosque", 5.791, 43.836, "end", -16, 0),
     ("Avignon", 4.806, 43.949, "start", 16, 6),
-    ("Toulon", 5.928, 43.124, "end", -14, -26),
+    ("Toulon", 5.928, 43.124, "middle", -4, -48),
 ]
 ITER = (5.765, 43.704)
 
@@ -148,7 +148,7 @@ def map_():
         a = -math.pi / 2 + k * math.pi / 5
         pts.append((x + r * math.cos(a), y + r * math.sin(a)))
     f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts) + " Z", HOT, INK, 1.5)
-    f.tex(x + 10, y + 40, r"\text{ITER et Cadarache}", "end", color=HOT)
+    f.tex(x + 150, y + 74, r"\text{ITER et Cadarache}", "end", color=HOT)
     f.tex(*P(5.28, 43.09), r"\text{mer Méditerranée}", "middle", color=WATER)
     lx, ly = P(5.24, 43.86)
     f.tex(lx, ly, r"\text{la Durance}", "middle", color=WATER)
@@ -158,7 +158,7 @@ def map_():
     x0, y0 = 44, HGT - 132
     f.rect(x0, y0, 20 * PX, 10, INK)
     f.tex(x0 + 10 * PX, y0 + 38, r"20\ \text{km}", "middle")
-    ax, ay = P(5.93, 43.34)
+    ax, ay = P(5.90, 43.27)
     f.arrow(ax, ay, ax, ay - 92, INK, 4, 20)
     f.tex(ax, ay - 118, r"\text{N}", "middle")
     return f.svg()

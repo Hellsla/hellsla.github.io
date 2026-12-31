@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4aa35356b58d1f6c
+CONTENT-HASH: fa9b88a91690a3c0
 
 ## Blocking
 None.
@@ -19,3 +19,4 @@ None.
 - Figures viewed: charger, and hob with the eddy current opposite to the coil current.
 - Hob: thin layer and resistance at the same coil current, limited to ordinary hobs; glass carries no current.
 - Every choice has one correct option; feedback, summary, criteria and exit ticket agree with the theory.
+- Delta B 1220 (the lines above are earlier rounds; only its rows were judged): with poor alignment a larger share of the energy heats the coils; same as the Finnish.

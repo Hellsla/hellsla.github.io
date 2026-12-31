@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8da0c2962b4412fe
+CONTENT-HASH: f2430ee1450bdc4d
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet rivit ja lista 14.1–14.21. Laskettu L1-05:n suhde 1/13, L2-02 68 g, L2-08:n keskiarvo 13,6 °C, L3-03 −3,5 °C, L3-04 373 ja 335 kJ/kg, L3-05 29,2 °C; L1-08:ssa ja L2-07:ssä yksi oikea vaihtoehto.
+Kierros 6: L2-03:n järkevyys. (8400 + 133 600) J / 800 W = 177,5 s ≈ 180 s eli kolme minuuttia, ja arvio 134/0,8 ≈ 170 s; 800 W on tehtävän annettu kuumentimen teho, joten vertailukohta on nyt tehtävästä.

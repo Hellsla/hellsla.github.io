@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 23673263e57afdbc
+CONTENT-HASH: 785e43e5266c0859
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 8 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.
+- batch delta review: only the change to the last two assertions of tests/sims/fy8-7.json was reviewed; text, simulation and model are unchanged since the previous PASS and were not read again.
+- Expected values (3 and 1) and tolerances are the same. Each step must now be drawn before the next, and an unfinished sequence gives null, so neither assertion is looser and each tests its note. test_sims.py passes.

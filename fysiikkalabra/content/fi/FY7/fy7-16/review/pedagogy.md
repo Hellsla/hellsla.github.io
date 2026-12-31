@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8752de31d7dc1eb8
+CONTENT-HASH: 5c8010fe34d9d305
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-batch delta review of the 121.8 language corrections: feedback, howto, experiment intros, criteria, theory sentences.
+B 1220 content corrections, items 68–75, delta: charging feedback now says a larger part of the energy heats the coils.

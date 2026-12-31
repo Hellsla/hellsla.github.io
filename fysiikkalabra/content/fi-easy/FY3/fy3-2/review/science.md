@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7d8b014d7ce387bb
+CONTENT-HASH: fb09228454236b2f
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta: check-3:n otsikko ja neljä kriteeriä: sama fysiikka kuin ennen.
+Kierros 6: Joulen kokeen kuvan vaihtoteksti: siipipyörä hämmentää vettä, ja työ kasvattaa sisäenergiaa. Tämä sopii pysähdy-kysymykseen, jossa vettä ei lämmitetty.

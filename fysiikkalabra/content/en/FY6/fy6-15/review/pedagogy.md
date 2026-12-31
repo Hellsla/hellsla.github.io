@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f740dec34e9c48d5
+CONTENT-HASH: 95342427fbdb4a24
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the estimate 22.5 A with an equals sign is correct and still supports the comparison with 19.6 A.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (sulake-, kenkä- ja askeljännitevirkkeet ja kalvo (rivit 91-93)); task, solution and criteria agree. The rest stands on the previous PASS.
