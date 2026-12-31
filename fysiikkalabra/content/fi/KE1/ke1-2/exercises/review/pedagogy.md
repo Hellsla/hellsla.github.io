@@ -1,20 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 009b2d827fad6df3
+VERDICT: PASS
+CONTENT-HASH: 255e7c245f64979a
 
 ## Blocking
-- exercises/exercises.json:262 — L2-02 is pure reading of two lines from the advert, with distractors (doctor, mining machines) rejectable without any chemistry; it is level 1, not Soveltava — ask the student to connect the listed tasks to something further, e.g. which training from the chapter suits this job and why, with plausible wrong trainings.
-- exercises/exercises.json:337 — L2-05 is one-fact recall from the theory, with absurd distractors (milk turns into medicine, water always turns into toxic gas); not level 2 and it repairs no misconception — apply the idea to a new case (e.g. which precaution fits daily wet washing and why), with plausible errors such as "only the lungs need protecting" or "diluted detergent cannot irritate skin".
 
 ## Polish
-- exercises/exercises.json:413 — "Pelastajan savukaasut" says the smoke is the firefighter's — "Palojen savukaasut ärsyttävät pelastajan hengitysteitä."
-- exercises/exercises.json:428 — "kaksi perustetta kummankin puolen puolesta" is clumsy — "Kerro kaksi perustetta kaivoksen puolesta ja kaksi sitä vastaan sekä se, mitä kemian tietoa tarvittaisiin ennen päätöstä."
-- exercises/solutions.md:100 — "Osuus kasvoi … kaksinkertaiseksi" — "Osuus kaksinkertaistui vuosina 2000–2010 ($10\,\%$:sta $20\,\%$:iin)".
+- lessons/KE1/ke1-2/figures.py (figure t-ilmoitus) — L2-02 now asks which training fits, but the advert's title still says "Haemme laboranttia", which shortens the matching to one recalled fact — title it "Haemme työntekijää".
+- exercises/exercises.json:262 — L2-02 and L2-06 share the correct answer (Laboratorioalan perustutkinto); they test different things (job tasks versus entry route), so not duplicates, but one primes the other — separate them in order or make L2-06's answer another route.
 - exercises/exercises.json:4 — L1-01 and L1-02 distractors (mirror placement, architecture) are giveaways — use chemistry-adjacent alternatives.
-- exercises/exercises.json:142 — L1-06 nearly duplicates the lesson check "Opintotieto" — vary one, e.g. judge a source with a date from an earlier year.
+- exercises/exercises.json:142 — L1-06 nearly duplicates the lesson check "Opintotieto" — vary one, e.g. judge a source dated from an earlier year.
+- exercises/solutions.md:102 — "Osuus kasvoi … kaksinkertaiseksi" — "Osuus kaksinkertaistui vuosina 2000–2010 ($10\,\%$:sta $20\,\%$:iin)".
 
 ## Checked
-- Sixteen core and level-3 items cover jobs, life cycle, study paths and source evaluation.
-- L2-04 chart reading and calculation: solution can be followed step by step.
-- Figure tasks need their figures and are legible at 390 px; blanks do not disclose answers.
-- Level-3 tasks ask for justification and have followable model answers.
-- No exercise repeats the shampoo example.
+- Round 2 was a delta check: the exercise diff and the L2-02 advert figure; L2-02 and L2-05 judged in full, the rest rests on round 1.
+- Fixed: L2-02 now matches job tasks to a training, with plausible wrong trainings and feedback that repairs each.
+- Fixed: L2-05 applies the wet-work risk to a new job; distractors reflect real misconceptions; solution can be followed.
+- L2-07, L3-01 and L3-02 rewordings are correct and natural.
