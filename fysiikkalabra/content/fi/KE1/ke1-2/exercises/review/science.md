@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 255e7c245f64979a
+CONTENT-HASH: 7fd1c95c9f640b79
 
 ## Blocking
 
 ## Polish
-- solutions.md, L2-05 "Periaate" — Työterveyslaitoksen samalla sivulla on siivoojan oma kohta (päivittäiset puhdistusaineet, käsivoide useita kertoja päivässä, suojakäsineet). Se tukee vastausta suoremmin kuin maanviljelijän kohta, ja siihen kannattaa viitata.
 
 ## Checked
-- Kierros 2 oli muutostarkistus (delta): luin kaikki tehtävien ja ratkaisujen muutokset ja arvioin L2-02:n ja L2-05:n kokonaan. Muu perustuu kierroksen 1 täyteen lukuun.
-- L2-02: tehtävät (näytteet, liuokset, tulokset) vastaavat laborantin työtä teoriassa; yksi oikea vaihtoehto, ja prosessinhoitajan ja insinöörin (AMK) vaihtoehtojen perustelut kumotaan oikein.
-- L2-05: vastaus on Työterveyslaitoksen siivoojan ja maanviljelijän kohtien mukainen ("käsineet suojaavat ihoa likaisissa ja kosteissa töissä"); yksi oikea, väärät todella vääriä. Tehtävä neuvoo suojautumaan, joten opettaja hyväksyy sen ennen julkaisua.
-- Kierroksen 1 huomautukset (L2-07, L3-01, L3-04) korjattu.
+- Kierros 3 oli muutostarkistus (delta): luin tehtävien ja ratkaisujen tekstimuutokset. Muu perustuu kierrosten 1 (täysi) ja 2 (delta) lukuun.
+- L1-02: uusi väärä vaihtoehto (valmistuslinjan ohjaaminen valvomosta) on prosessinhoitajan työtä kuten teoriassa; tasan yksi oikea.
+- L1-01, L1-04, L2-01, L2-03 ja L2-07: uudet sanamuodot eivät muuta oikeaa vastausta.
+- L3-01, L3-02, L3-03 ja L3-05: mallivastaukset vastaavat uusia kysymyksiä.
 - Jokaisen monivalinnan `answer` on sama kuin ainoa oikea vaihtoehto (ajettu uudelleen); määrät 8 + 7 + 5.
-- Kierros 1: L2-04 laskettu itse, 15,8 · 29/100 = 4,582 → 4,6 mrd €; L3-04:n osuudet vastaavat lähdettä (Tulli).
+- L2-04 ennallaan: 4,582 → 4,6 mrd €.
+- L2-05 neuvoo suojautumaan, joten opettaja hyväksyy sen ennen julkaisua.

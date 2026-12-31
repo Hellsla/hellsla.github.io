@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e40f5fa44a5dadfb
+CONTENT-HASH: 15ff93dc85f56138
 
 ## Blocking
 
 ## Polish
+- inquiry.json, `siirto` — kysymys pyytää nyt kertomaan, mitä kemiaa kumpikin työtehtävä vaatii, mutta malli nimeää vain tehtävät eikä mikään kriteeri kysy kemiaa. Ehdotus malliin: tuotteista on tiedettävä oikea määrä ja haitat, mittaamisessa se, mitä vedestä mitataan ja mitä tulos kertoo; lisäksi kriteeri "Kerroin, mitä kemian tietoa kumpikin tehtävä vaatii".
+- figures.py:446–447, `kortit` — hammashoitajan kortissa on suojakäsineet, ja kuvauskin mainitsee ne, mikä vihjaa ryhmään "suojautuu". Käsineet voi jättää pois kuvasta ja kuvauksesta. Ei tee vastausta vääräksi.
 
 ## Checked
-- Kierros 2 oli muutostarkistus (delta): luin kierroksen 1 jälkeiset muutokset (lesson.md, inquiry.json, figures.py) ja uuden elinkaarikuvan. Muu perustuu kierroksen 1 täyteen lukuun.
-- Kierroksen 1 löydökset korjattu: henkilöstötilaston lähde on nyt Tilastokeskus; `kortit`-kriteeri hyväksyy perustellun "ei kuulu mihinkään", ja hammashoitajalla on ryhmä; lääkärin kohta vastaa Työterveyslaitoksen sivua.
-- Muutetut kohdat (lähdetaulukko, kaivoksen perusteet, muovien lajittelu, mallivastaukset): ei uusia virheitä.
-- Elinkaarikuva: nuolten suunnat ja vihreä paluunuoli kierrätyksestä valmistukseen vastaavat tekstiä ja aria-label-kuvausta.
-- Kierros 1: vienti 2025 (15,8 mrd €, 20 %, osuuksien summa 100 %), "liki 35 000", Opintopolun laajuudet ja Jyväskylän valintatavat vastaavat lähteitä.
-- Kierros 1: LOPS-tavoitteet ja tukimateriaalin r. 238–255 katettu; monivalinnoissa yksi oikea.
-- Ei reaktioyhtälöitä eikä kemiallisia kokeita. Suojautumismaininnat hyväksyy lisäksi opettaja ennen julkaisua.
-- Ei tarkistettu: valokuvien lisenssit; yhtäpitävyys luvun ke1-1 kanssa.
+- Kierros 3 oli muutostarkistus (delta): luin tekstimuutokset (lesson.md, inquiry.json, exit-ticket.json) ja ammattikorttien kuvauksen koodista. Kuvakaappauksia en avannut. Muu perustuu kierrosten 1 (täysi) ja 2 (delta) lukuun.
+- Muutetut väitteet (savukaasut, lähteiden ristiriita, elinkaari, laborantin kemian tieto) pitävät paikkansa ja ovat yhtäpitäviä teorian, mallien ja tiivistelmän kesken.
+- `erot`: edelleen yksi oikea vaihtoehto.
+- Kierrosten 1 ja 2 korjaukset ovat ennallaan; vientiluvut, henkilöstöluku ja opintotiedot eivät muuttuneet.
+- Suojautumismaininnat hyväksyy lisäksi opettaja ennen julkaisua.
+- Ei tarkistettu: uudelleen piirrettyjen kuvien ulkoasu, valokuvien lisenssit, yhtäpitävyys luvun ke1-1 kanssa.
