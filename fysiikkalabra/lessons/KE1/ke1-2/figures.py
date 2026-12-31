@@ -1,9 +1,55 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py ke1-2` writes them into lesson.md.
-People are drawn with herolib.walker (the style of the fy10-aanennopeus opening illustration). Job advertisement,
+People are drawn in the detailed style of lessons/FY10/people.py (B 1106). Job advertisement,
 web pages and posters are invented. The occupation cards show only who the person is, never how chemistry is used."""
 from figlib import (Fig, INK, MUTED, WHITE, RULE, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, SAND, SAND_DARK, GRAIN,
                     HEAT, HEAT_LIGHT, HOT, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT, ALUMINIUM, METAL_EDGE, IRON, PAPER, n)
 import herolib as H
+import math, pathlib, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "FY10"))
+import people as P  # noqa: E402
+
+# Work clothes of this lesson, added to the family's colours.
+P.SHIRT["white"] = ("#eef2f7", "#d5dde7")
+GLOVE = ("#5aa7e0", "#3f8cc6")
+
+
+def put(f, x, floor, h, inner, flip=False):
+    """Shapes drawn in a person's own frame (500 units high, feet on y = 0), placed like the person."""
+    f.add(P._place(x, floor, h, inner, flip))
+
+
+def shape(d, fill, h, k=1.0, stroke=INK):
+    return P._p(d, fill, P._sw(h) * k, stroke)
+
+
+def stroke(d, w, color=INK):
+    return P._line(d, w, color)
+
+
+def grip(arm, h, skin):
+    """The hand again, over the tool it holds."""
+    _, _, (wx, wy), ang = arm
+    return P._hand(wx, wy, ang, skin, P._sw(h))
+
+
+def apron(h, fill):
+    return shape("M4,-345 L36,-340 Q34,-290 38,-245 L46,-130 L-4,-130 L-2,-245 Z", fill, h) + stroke("M-30,-250 L4,-248", P._sw(h) * 1.4)
+
+
+def chef_hat(h, cx=6):
+    return shape(f"M{cx - 30},-482 L{cx - 33},-508 Q{cx - 60},-525 {cx - 36},-548 Q{cx - 24},-572 {cx},-556 Q{cx + 24},-575 {cx + 38},-550 "
+                 f"Q{cx + 62},-528 {cx + 34},-508 L{cx + 30},-482 Z", "#ffffff", h)
+
+
+def baker(f, x, floor, h):
+    lk = P.look("light", "auburn", "bob", "white", "dark")
+    arms = [((-52, -370), (-82, -300), (-46, -278), 10), ((52, -370), (82, -300), (46, -278), 170)]
+    f.add(P.front(x, floor, h, lk, arms=arms))
+    g = shape("M-32,-355 L32,-355 L44,-150 L-44,-150 Z", "#f1dfb5", h) + chef_hat(h, 0)
+    g += "".join(shape(f"M{dx - 34},-288 Q{dx - 30},-326 {dx},-326 Q{dx + 30},-326 {dx + 34},-288 Z", SAND, h) for dx in (-38, 36))
+    g += shape("M-100,-290 H100 V-270 H-100 Z", ALUMINIUM, h)
+    put(f, x, floor, h, g + grip(arms[0], h, P.SKIN["light"]) + grip(arms[1], h, P.SKIN["light"]))
 
 
 def path(f, d, fill="none", stroke=INK, w=2.5, round_cap=True):
@@ -90,9 +136,7 @@ def hero():
     path(f, "M110,320 V190 L215,130 L320,190 V320 Z", SAND_LIGHT, INK, 3)
     f.rect(140, 220, 70, 100, GRAIN, INK, 2.5)
     f.rect(235, 220, 60, 50, COLD_LIGHT, INK, 2.5)
-    head = H.walker(f, 355, 330, coat=COLD_LIGHT, sc=0.38, hand=(400, 250))
-    f.rect(head[0] - 14, head[1] - 34, 28, 24, WHITE, INK, 2, 6)
-    f.rect(386, 238, 44, 14, SAND, INK, 2, 7)
+    baker(f, 392, 338, 240)
     # mine and factory
     mine(f, 452, 320, 1.1)
     factory(f, 640, 320, 0.9)
@@ -100,8 +144,11 @@ def hero():
     tank(f, 850, 200, 90, 120, COLD_LIGHT)
     f.rect(940, 270, 80, 16, ALUMINIUM, INK, 2)
     tank(f, 1020, 225, 75, 95)
-    head = H.walker(f, 1125, 334, coat=COLD, sc=0.4, hand=(1080, 250))
-    path(f, "M1070,230 h20 v30 q0,8 -10,8 q-10,0 -10,-8 Z", WATER_LIGHT, INK, 2)
+    lk = P.look("brown", "black", "curly", "teal", "dark")
+    arm = ((-2, -368), (40, -300), (100, -318), 0)
+    f.add(P.side(1152, 342, 232, lk, arm=arm, flip=True))
+    put(f, 1152, 342, 232, shape("M110,-372 h26 v36 l28,58 q8,18 -12,18 h-58 q-20,0 -12,-18 l28,-58 Z", GLASS, 200)
+        + shape("M96,-300 H150 L164,-276 q4,12 -10,12 h-60 q-14,0 -10,-12 Z", WATER_LIGHT, 200, stroke="none") + grip(arm, 232, P.SKIN["brown"]), flip=True)
     # the table and the three products
     for x in (120, 1050):
         f.rect(x, 500, 26, 90, GRAIN, INK, 3)
@@ -187,8 +234,11 @@ def matka():
     tank(f, 30, 80, 42, 90, SAND_LIGHT)
     tank(f, 80, 100, 36, 70)
     factory(f, 170, 170, 0.65)
-    H.walker(f, 368, 172, coat=HOT, sc=0.3, hand=(398, 114))
-    f.rect(392, 88, 18, 34, COLD_LIGHT, INK, 2, 5)
+    lk = P.look("tan", "brown", "short", "orange", "jeans", collar=False)
+    arms = [((-52, -370), (-66, -298), (-70, -232), 96), ((52, -370), (92, -300), (88, -340), -80)]
+    f.add(P.front(362, 172, 140, lk, arms=arms))
+    put(f, 362, 172, 140, shape("M80,-420 h24 v22 q18,6 18,24 v66 q0,10 -10,10 h-40 q-10,0 -10,-10 v-66 q0,-18 18,-24 Z", COLD_LIGHT, 140)
+        + shape("M78,-440 h28 v20 h-28 Z", HOT, 140) + grip(arms[1], 140, P.SKIN["tan"]))
     bin_box(f, 490, 170, 0.75)
     for x0, x1 in ((124, 158), (288, 322), (424, 462)):
         f.arrow(x0, 132, x1, 132, INK, 4, 14)
@@ -251,59 +301,159 @@ def t_polku():
                  "korkeakoulut. Toisessa korkeakoulussa lukee yliopisto ja toisessa kysymysmerkki. Alimpana on työelämä.", [r"\text{?}"])
 
 
-def person_card(f, x, y, kind, name):
-    """One occupation card, 290 × 190, at (x, y): a person with the things that tell who they are."""
-    f.rect(x + 4, y + 4, 288, 182, "none", RULE, 2, 14)
-    px, floor = x + 66, y + 166
-    coats = {"kampaaja": "#7048e8", "pelastaja": HOT, "laakari": ALUMINIUM, "kokki": METAL_EDGE, "viljelija": GOOD,
-             "ohjelmoija": IRON, "hoitaja": COLD_LIGHT, "tarkastaja": SAND}
-    hand = (px + 40, floor - 80)
-    head = H.walker(f, px, floor, coat=coats[kind], sc=0.33, hand=hand)
-    hx, hy = hand
-    cx, cy = head
-    if kind == "kampaaja":
-        path(f, f"M{hx},{hy} l26,-24 M{hx},{hy - 14} l28,14", "none", INK, 3.5)
-        f.circle(hx - 4, hy + 4, 6, "none", INK, 3)
-        f.circle(hx - 4, hy - 18, 6, "none", INK, 3)
-    elif kind == "pelastaja":
-        for r in (20, 12, 4):
-            f.circle(hx + 16, hy + 8, r, SAND_DARK if r == 20 else "none", INK, 2.5)
-        f.line(px - 12, floor - 70, px + 10, floor - 70, HEAT_LIGHT, 6)
-    elif kind == "laakari":
-        path(f, f"M{cx - 6},{cy + 16} q-4,34 14,38 q18,-4 14,-38", "none", INK, 3)
-        f.circle(cx + 8, cy + 58, 6, ALUMINIUM, INK, 2.5)
-    elif kind == "kokki":
-        path(f, f"M{cx - 12},{cy - 10} v-6 q-12,-3 -5,-12 q8,-6 17,0 q8,-6 17,0 q7,9 -5,12 v6 Z", WHITE, INK, 2.5)
-        path(f, f"M{hx},{hy} l24,-18", "none", INK, 4)
-        path(f, f"M{hx + 18},{hy - 22} q4,20 18,10 q6,-8 2,-14 Z", ALUMINIUM, INK, 2)
-    elif kind == "viljelija":
-        path(f, f"M{cx - 26},{cy - 6} H{cx + 30} M{cx - 10},{cy - 8} q2,-22 12,-22 q12,0 14,22 Z", SAND, GRAIN, 4)
-        f.line(hx + 6, hy + 70, hx + 6, hy - 50, GRAIN, 5)
-        path(f, f"M{hx - 6},{hy - 74} v24 h24 v-24 M{hx + 6},{hy - 74} v24", "none", INK, 3)
-    elif kind == "ohjelmoija":
-        path(f, f"M{hx - 4},{hy} h44 M{hx + 36},{hy} l12,-36", "none", INK, 4.5)
-        path(f, f"M{hx + 33},{hy - 3} l11,-32 l5,2 l-11,32 Z", COLD_LIGHT, INK, 1.5)
-    elif kind == "hoitaja":
-        f.line(hx, hy, hx + 28, hy - 22, METAL_EDGE, 4, cap="round")
-        f.circle(hx + 33, hy - 27, 8, ALUMINIUM, INK, 2.5)
-    else:
-        f.rect(hx - 4, hy - 30, 34, 44, PAPER, INK, 2.5, 3)
-        f.rect(hx + 5, hy - 35, 16, 8, IRON, INK, 1.5, 2)
-        for k in range(3):
-            f.line(hx + 2, hy - 16 + 9 * k, hx + 24, hy - 16 + 9 * k, MUTED, 2)
-    lines = name.split("|")
-    for i, t in enumerate(lines):
-        f.tex(x + 214, y + 96 + (i - (len(lines) - 1) / 2) * 30, r"\text{" + t + "}", "middle", w=150)
+H_CARD = 208
+
+
+def card_hairdresser(f, x, fl):
+    h = H_CARD
+    # the client in the chair, in a cape, facing right
+    put(f, x, fl, h, shape("M28,-330 H56 V-150 H170 V-124 H28 Z", IRON, h) + stroke("M100,-124 V-10 M50,-6 H150", P._sw(h) * 3))
+    c = x + 100 * h / 500
+    client = P.look("light", "auburn", "bob", "grey", "jeans", collar=False)
+    f.add(P.side(c, fl, h, client, legs=[((-6, -180), (70, -175), (90, -40)), ((6, -180), (88, -180), (116, -40))], drop=70))
+    put(f, x, fl, h, shape("M84,-326 Q50,-300 36,-150 Q100,-132 196,-160 Q170,-300 120,-326 Q102,-314 84,-326 Z", "#7252c4", h))
+    # the hairdresser behind her: comb and scissors at the hair
+    lk = P.look("tan", "black", "crop", "teal", "dark")
+    a1 = ((-2, -368), (52, -322), (118, -372), -25)
+    a0 = ((-2, -368), (50, -385), (112, -450), -10)
+    sx = x - 90 * h / 500
+    f.add(P.side(sx, fl, h, lk, arm=a1, back_arm=a0))
+    g = stroke("M134,-452 L178,-428 M134,-430 L178,-458", 8) + "".join(
+        f'<circle cx="126" cy="{cy}" r="10" fill="none" stroke="{INK}" stroke-width="6"/>' for cy in (-458, -424))
+    g += shape("M128,-390 L192,-402 L194,-390 L130,-378 Z", SAND_DARK, h) + stroke("M140,-380 v16 M154,-383 v16 M168,-386 v16 M182,-388 v16", 4)
+    put(f, sx, fl, h, g + grip(a0, h, P.SKIN["tan"]) + grip(a1, h, P.SKIN["tan"]))
+
+
+def card_rescuer(f, x, fl):
+    h = H_CARD
+    px = x - 70 * h / 500
+    lk = P.look("light", "brown", "pony", "navy", "dark", collar=False)
+    arm = ((-2, -368), (25, -298), (92, -300), 0)
+    back = ((-2, -368), (-30, -290), (36, -270), 0)
+    put(f, px, fl, h, stroke("M70,-275 C-20,-240 -70,-200 -110,-80 C-140,0 -190,-10 -240,-14", 28) + stroke("M70,-275 C-20,-240 -70,-200 -110,-80 C-140,0 -190,-10 -240,-14", 18, SAND))
+    f.add(P.side(px, fl, h, lk, arm=arm, back_arm=back, legs=[((-6, -250), (-48, -138), (-82, -26)), ((6, -250), (46, -142), (58, -26))]))
+    g = stroke("M-34,-268 Q0,-258 32,-270", 14, "#f2d33b") + stroke("M-36,-348 Q0,-338 38,-350", 14, "#f2d33b")
+    g += stroke("M-84,-66 L-58,-58 M38,-74 L68,-72", 13, "#f2d33b")
+    g += shape("M56,-292 L120,-318 L170,-318 V-288 H122 L60,-260 Z", ALUMINIUM, h) + shape("M170,-324 h20 v42 h-20 Z", IRON, h)
+    g += stroke("M196,-308 Q270,-336 352,-318 M196,-302 Q270,-300 356,-276 M196,-312 Q260,-366 330,-372", 9, WATER)
+    g += shape("M-42,-466 Q-44,-524 8,-526 Q58,-524 54,-470 L66,-458 Q20,-468 -50,-448 Z", "#f2d33b", h) + stroke("M-16,-514 Q8,-524 34,-512", 8, "#b8960f")
+    put(f, px, fl, h, g + grip(back, h, ("#3b3f46", "#2b2f35")) + grip(arm, h, ("#3b3f46", "#2b2f35")))
+
+
+def card_doctor(f, x, fl):
+    h = H_CARD
+    lk = P.look("brown", "black", "bob", "white", "dark")
+    arms = [((-52, -370), (-70, -298), (-72, -234), 94), ((52, -370), (92, -296), (48, -312), 200)]
+    f.add(P.front(x, fl, h, lk, arms=arms))
+    g = shape("M-50,-256 L-6,-254 L-12,-130 L-66,-134 Z M50,-256 L6,-254 L12,-130 L66,-134 Z", "#eef2f7", h)
+    g += shape("M-16,-392 L16,-392 L0,-344 Z", "#2a6cb3", h) + stroke("M0,-344 V-250", P._sw(h) * 0.8)
+    g += stroke("M-20,-396 Q-46,-340 -28,-318 Q-6,-300 2,-340 M20,-396 Q44,-350 22,-316 Q14,-296 28,-300", 9, "#3c4654")
+    g += f'<circle cx="30" cy="-298" r="15" fill="{ALUMINIUM}" stroke="{INK}" stroke-width="7"/>'
+    g += shape("M24,-236 h32 v30 h-32 Z", "#d5dde7", h) + stroke("M34,-248 v18", 6, "#2a6cb3")
+    put(f, x, fl, h, g + grip(arms[1], h, P.SKIN["brown"]))
+
+
+def card_cook(f, x, fl):
+    h = H_CARD
+    px = x - 70 * h / 500
+    lk = P.look("light", "brown", "short", "white", "dark")
+    arm = ((-2, -368), (30, -298), (94, -330), -20)
+    f.add(P.side(px, fl, h, lk, arm=arm))
+    put(f, px, fl, h, apron(h, "#c2413b") + chef_hat(h) + stroke("M16,-366 h4 M20,-340 h4", 10))
+    g = shape("M70,-222 H270 V0 H70 Z", ALUMINIUM, h) + shape("M92,-180 H248 V-40 H92 Z", IRON, h) + stroke("M108,-160 H232", 9, ALUMINIUM)
+    g += stroke("M104,-318 L164,-250", 14, METAL_EDGE)
+    g += shape("M118,-296 H236 V-232 Q236,-222 224,-222 H130 Q118,-222 118,-232 Z", "#6d7681", h) + shape("M110,-308 H244 V-292 H110 Z", METAL_EDGE, h)
+    g += stroke("M150,-330 q-16,-24 0,-46 q16,-22 0,-44 M196,-330 q-16,-24 0,-46 q16,-22 0,-44", 7, MUTED)
+    put(f, px, fl, h, g + grip(arm, h, P.SKIN["light"]))
+
+
+def card_farmer(f, x, fl):
+    h = H_CARD
+    lk = P.look("light", "blond", "pony", "red", "jeans")
+    arms = [((-52, -370), (-72, -298), (-74, -234), 94), ((52, -370), (100, -296), (116, -334), -20)]
+    put(f, x, fl, h, shape("M-270,-118 H-90 V0 H-270 Z", "#e9c35c", h) + stroke("M-250,-90 H-120 M-245,-55 H-140 M-230,-25 H-100 M-222,-118 V0 M-140,-118 V0", 6, GRAIN))
+    f.add(P.front(x, fl, h, lk, arms=arms))
+    g = shape("M-30,-340 H30 L40,-258 L50,-236 H-50 L-40,-258 Z", "#3f5f87", h) + stroke("M-30,-338 L-40,-392 M30,-338 L40,-392", 13, "#335075")
+    g += "".join(shape(f"M{d - 20},-92 H{d + 20} L{d + 24},-10 Q{d + 24},4 {d + 8},4 H{d - 16} Q{d - 28},4 {d - 24},-10 Z", "#2f8f4e", h) for d in (-29, 29))
+    g += shape("M-74,-482 Q0,-510 74,-482 Q0,-462 -74,-482 Z", "#e9c35c", h) + shape("M-38,-488 Q-36,-540 0,-540 Q36,-540 38,-488 Q0,-500 -38,-488 Z", "#e9c35c", h)
+    g += stroke("M-36,-500 Q0,-512 36,-500", 10, GRAIN)
+    g += stroke("M128,-4 V-440", 16, GRAIN) + stroke("M98,-520 V-456 Q98,-440 128,-440 Q158,-440 158,-456 V-520 M128,-440 V-526", 10, "#59616b")
+    put(f, x, fl, h, g + grip(arms[1], h, P.SKIN["light"]))
+
+
+def card_programmer(f, x, fl):
+    h = H_CARD
+    px = x - 70 * h / 500
+    lk = P.look("tan", "black", "curly", "violet", "khaki", collar=False)
+    arm = ((-2, -368), (16, -288), (88, -272), 5)
+    put(f, px, fl, h, shape("M-86,-350 H-58 V-188 H46 V-164 H-86 Z", IRON, h) + stroke("M-20,-164 V-18 M-68,-8 H30", P._sw(h) * 3))
+    f.add(P.side(px, fl, h, lk, arm=arm, legs=[((-6, -190), (62, -184), (56, -26)), ((6, -190), (86, -188), (88, -26))], drop=60))
+    g = stroke("M-16,-402 Q-34,-462 18,-454", 13, IRON) + f'<ellipse cx="-12" cy="-388" rx="17" ry="23" fill="#c2413b" stroke="{INK}" stroke-width="6"/>'
+    g += shape("M62,-214 H290 V-196 H62 Z", SAND_DARK, h) + stroke("M262,-196 V0 M134,-196 V0", 16, GRAIN)
+    g += shape("M96,-228 H188 V-214 H96 Z", METAL_EDGE, h) + shape("M184,-218 L214,-360 L232,-356 L202,-214 Z", IRON, h)
+    put(f, px, fl, h, g + grip((arm[0], arm[1], (88, -212), 5), h, P.SKIN["tan"]))
+
+
+def card_hygienist(f, x, fl):
+    h = H_CARD
+    # the patient leaning back in the treatment chair
+    g = shape("M70,-228 L190,-196 L330,-150 L336,-122 L180,-150 L66,-196 Z", "#178a8a", h) + stroke("M200,-148 V-14 M140,-8 H270", 22, "#59616b")
+    g += P._limb([(170, -222), (250, -200)], [62, 50], "#c99a5b", P._sw(h)) + P._limb([(246, -198), (300, -188), (356, -140)], [48, 38, 28], "#3f5f87", P._sw(h))
+    g += f'<g transform="translate(120,-240) rotate(-78)">{P.head_profile(P.look("light", "auburn", "crop"), P._sw(h), "open")}</g>'
+    px = x - 70 * h / 500
+    put(f, px, fl, h, g)
+    lk = P.look("light", "black", "short", "teal", "dark", collar=False)
+    lean = 14
+
+    def un(p):
+        """The point that the leaned upper body brings to p."""
+        a = math.radians(-lean)
+        dx, dy = p[0], p[1] + 255
+        return (round(dx * math.cos(a) - dy * math.sin(a), 1), round(dx * math.sin(a) + dy * math.cos(a) - 255, 1))
+
+    arm = ((-2, -368), un((60, -292)), un((110, -296)), -5)
+    back = ((-2, -368), un((66, -350)), un((108, -332)), 15)
+    f.add(P.side(px, fl, h, lk, arm=arm, back_arm=back, lean=lean))
+    mask = shape("M20,8 L48,8 Q52,30 36,44 L14,36 Z", "#bfe0f5", h, 0.8) + stroke("M20,10 L-12,2 M14,36 L-12,14", 4)
+    put(f, px, fl, h, f'<g transform="rotate({lean},0,-255)"><g transform="translate(6,-450)">{mask}</g></g>')
+    # mirror and probe, then the gloved hands over them
+    g = stroke("M122,-296 L140,-266", 8, METAL_EDGE) + f'<circle cx="143" cy="-261" r="10" fill="{ALUMINIUM}" stroke="{INK}" stroke-width="5"/>'
+    g += stroke("M118,-330 L142,-286 L134,-274", 7, METAL_EDGE)
+    for a in (back, arm):
+        g_a = P._hand(a[2][0], a[2][1], a[3], GLOVE, P._sw(h))
+        g += f'<g transform="rotate({lean},0,-255)">{g_a}</g>'
+    put(f, px, fl, h, g)
+
+
+def card_inspector(f, x, fl):
+    h = H_CARD
+    put(f, x, fl, h, shape("M-340,-60 Q-230,-84 -110,-56 L-96,0 H-340 Z", WATER_LIGHT, h, stroke=WATER) + stroke("M-300,-36 h50 M-230,-18 h60", 7, WATER)
+        + stroke("M-126,-4 V-124 M-148,-4 L-160,-100 M-106,-4 L-92,-92", 9, GOOD)
+        + "".join(f'<ellipse cx="{cx}" cy="{cy}" rx="9" ry="24" fill="{GRAIN}"/>' for cx, cy in ((-126, -130), (-160, -108), (-92, -98)))
+        + stroke("M250,0 V-170", 26, GRAIN) + shape("M186,-170 Q150,-250 222,-290 Q230,-380 280,-330 Q350,-290 312,-220 Q316,-150 250,-166 Q204,-140 186,-170 Z", "#5aa86f", h))
+    lk = P.look("brown", "black", "curly", "green", "khaki")
+    arms = [((-52, -370), (-84, -296), (-44, -276), 5), ((52, -370), (80, -290), (34, -296), 195)]
+    f.add(P.front(x, fl, h, lk, arms=arms))
+    g = shape("M-54,-382 L-22,-390 L-8,-250 L-50,-250 Z M54,-382 L22,-390 L8,-250 L50,-250 Z", "#f28c28", h) + stroke("M-50,-284 H-12 M12,-284 H50", 11, "#fff3b0")
+    g += shape("M-48,-340 L30,-340 L34,-240 L-44,-240 Z", SAND_LIGHT, h) + shape("M-24,-352 h30 v20 h-30 Z", IRON, h)
+    g += stroke("M-34,-314 H18 M-34,-294 H10 M-33,-274 H16", 5, MUTED) + stroke("M20,-304 L-4,-272", 9, "#2a6cb3")
+    put(f, x, fl, h, g + grip(arms[0], h, P.SKIN["brown"]) + grip(arms[1], h, P.SKIN["brown"]))
 
 
 def kortit():
-    f = Fig("ke12-kortit", 780, "Kahdeksan ammattikorttia, joissa jokaisessa on ihminen ja ammatin nimi: kampaaja (sakset), pelastaja "
-            "(paloletku), lääkäri (stetoskooppi), kokki (kokin hattu ja kauha), maanviljelijä (olkihattu ja talikko), ohjelmoija "
-            "(kannettava tietokone), hammashoitaja (hammaspeili) ja ympäristötarkastaja (kirjoitusalusta).")
-    cards = [("kampaaja", "kampaaja"), ("pelastaja", "pelastaja"), ("laakari", "lääkäri"), ("kokki", "kokki"),
-             ("viljelija", "maan-|viljelijä"), ("ohjelmoija", "ohjelmoija"), ("hoitaja", "hammas-|hoitaja"), ("tarkastaja", "ympäristö-|tarkastaja")]
-    for i, (kind, name) in enumerate(cards):
-        person_card(f, 4 + 296 * (i % 2), 4 + 193 * (i // 2), kind, name)
+    f = Fig("ke12-kortit", 1184, "Kahdeksan ammattikorttia, joissa jokaisessa on ihminen työssään ja ammatin nimi: kampaaja leikkaa asiakkaan "
+            "hiuksia, pelastaja pitää paloletkua kypärä päässä, lääkärillä on valkoinen takki ja stetoskooppi, kokki hämmentää kattilaa, "
+            "maanviljelijä pitää talikkoa heinäpaalin vieressä, ohjelmoija istuu tietokoneen ääressä, hammashoitaja tutkii potilaan "
+            "suuta suojakäsineet kädessä ja ympäristötarkastaja kirjoittaa muistiinpanoja järven rannalla.")
+    cards = [(card_hairdresser, "kampaaja"), (card_rescuer, "pelastaja"), (card_doctor, "lääkäri"), (card_cook, "kokki"),
+             (card_farmer, "maanviljelijä"), (card_programmer, "ohjelmoija"), (card_hygienist, "hammashoitaja"),
+             (card_inspector, "ympäristötarkastaja")]
+    for i, (draw, name) in enumerate(cards):
+        x, y = 4 + 296 * (i % 2), 4 + 295 * (i // 2)
+        f.rect(x + 2, y + 2, 288, 287, "none", RULE, 2, 14)
+        f.line(x + 14, y + 248, x + 278, y + 248, RULE, 2)
+        draw(f, x + 146, y + 248)
+        f.tex(x + 146, y + 271, r"\text{" + name + "}", "middle", w=280)
     return f.svg()
 
 
@@ -375,9 +525,12 @@ def t_pipetti():
 
 def t_vaihe():
     f = Fig("ke12-tvaihe", 340, "Ihminen pudottaa vanhaa puhelinta keräyslaatikkoon, jonka kyljessä on kaksi kiertävää nuolta.")
-    H.walker(f, 190, 310, coat=COLD, sc=0.62, hand=(300, 168))
-    phone(f, 300, 118, 36, 62, battery=False)
     bin_box(f, 330, 310, 1.35)
+    lk = P.look("light", "blond", "pony", "blue", "dark")
+    arm = ((-2, -368), (55, -315), (128, -334), -10)
+    f.add(P.side(236, 310, 274, lk, arm=arm))
+    phone(f, 303, 108, 34, 58, battery=False)
+    put(f, 236, 310, 274, grip(arm, 274, P.SKIN["light"]))
     f.line(40, 311, 560, 311, RULE, 3)
     return f.svg()
 

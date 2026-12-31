@@ -1,5 +1,5 @@
 ## ke1-2-L1-01
-**Kysytty:** työtehtävä, jossa kemia näkyy
+**Kysytty:** tehtävä, jossa kampaajan on tunnettava käyttämänsä aineet
 **Periaate:** Työterveyslaitoksen mukaan kampaajan käsittelemät tuotteet voivat herkistää ihon.
 **Mallivastaus:** Hiusvärin levittämisessä. Hiusvärit voivat herkistää ihon, joten kampaaja suojaa kätensä käsineillä.
 
@@ -82,7 +82,7 @@
 **Mallivastaus:** ”Kemian koulutukset ovat kiinnostavimpia” on mielipide. Muut väitteet voi tarkistaa tilastosta, valintaperusteesta tai asiantuntijalähteestä.
 
 ## ke1-2-L3-01
-**Kysytty:** perusteltu kanta
+**Kysytty:** kaksi perustetta puolesta ja vastaan, tarvittava kemian tieto ja oma kanta
 **Periaate:** Yhteiskunnallisessa kysymyksessä tosiasiat ja arvot ovat eri asioita, ja kumpaakin puolta on kuunneltava.
 **Mallivastaus:** Puolesta: akkuihin tarvitaan raaka-aineita sähköisiin laitteisiin ja autoihin, ja kaivos voi tuoda työpaikkoja. Vastaan: kaivos voi vaikuttaa vesistöihin ja luontoon ja haitata lähiseudun asukkaita. Kemian tietoa tarvitaan, jotta tiedetään, mitä aineita voi päästä veteen, miten paljon ja miten päästöjä voi vähentää. Oma kanta voi olla kumpi tahansa tai ehdollinen, kunhan sen perustelee. Kanta riippuu myös siitä, mitä pitää tärkeänä.
 

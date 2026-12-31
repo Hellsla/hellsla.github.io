@@ -3,7 +3,7 @@
   {
    "id": "ke1-2-L1-01",
    "level": 1,
-   "text": "Missä seuraavista kampaajan tehtävistä ihon suojaaminen vaatii tietoa aineista?",
+   "text": "Missä seuraavista tehtävistä kampaajan on tunnettava käyttämänsä aineet, jotta hän osaa suojata ihonsa?",
    "answer": "Hiusvärin levittämisessä.",
    "unit": "",
    "tolerance": 0.02,
@@ -45,8 +45,8 @@
      "feedback": "Lääkehoidosta päättää lääkäri."
     },
     {
-     "text": "Rakennusten arkkitehtuurin suunnittelu.",
-     "feedback": "Tämä on arkkitehdin työtä."
+     "text": "Tehtaan valmistuslinjan ohjaaminen valvomosta.",
+     "feedback": "Tehtaan valmistusta ohjaa prosessinhoitaja. Laborantti tutkii näytteitä laboratoriossa."
     }
    ],
    "kind": [
@@ -85,7 +85,7 @@
   {
    "id": "ke1-2-L1-04",
    "level": 1,
-   "text": "Missä akun elinkaaren vaiheessa kuvan ihminen on mukana?",
+   "text": "Kuvan ihminen pudottaa vanhan puhelimensa keräyslaatikkoon. Mihin akun elinkaaren vaiheeseen tämä kuuluu?",
    "answer": "Kierrätyksessä.",
    "unit": "",
    "tolerance": 0.02,
@@ -232,7 +232,7 @@
   {
    "id": "ke1-2-L2-01",
    "level": 2,
-   "text": "Kuvan elinkaaresta puuttuu kaksi vaiheen nimeä. Mitkä nimet kuuluvat kohtiin 1 ja 2?",
+   "text": "Kuvan elinkaaresta puuttuu kahden vaiheen nimi. Mitkä nimet kuuluvat kohtiin 1 ja 2?",
    "answer": "Vaihe 1 on jalostus ja vaihe 2 kierrätys.",
    "unit": "",
    "tolerance": 0.02,
@@ -290,7 +290,7 @@
   {
    "id": "ke1-2-L2-03",
    "level": 2,
-   "text": "Haluat tietää, millä perusteella koulutukseen valitaan. Kumpi kuvan lähteistä on tähän luotettavampi, ja miksi?",
+   "text": "Haluat tietää, millä perusteella koulutukseen valitaan. Kumpaan kuvan lähteistä luotat tässä enemmän, ja miksi?",
    "answer": "Lähde A, koska julkaisija ja päivitysaika näkyvät.",
    "unit": "",
    "tolerance": 0.02,
@@ -411,7 +411,7 @@
      "feedback": "Tämän voi tarkistaa päivätystä valintaperusteesta."
     },
     {
-     "text": "Palojen savukaasut ärsyttävät pelastajan hengitysteitä.",
+     "text": "Tulipalojen savukaasut ärsyttävät pelastajan hengitysteitä.",
      "feedback": "Tämän voi tarkistaa asiantuntijalähteestä, kuten Työterveyslaitokselta."
     }
    ],
@@ -426,7 +426,7 @@
   {
    "id": "ke1-2-L3-01",
    "level": 3,
-   "text": "Paikkakunnalle suunnitellaan kaivosta, josta saataisiin akkujen raaka-aineita. Ota asiaan perusteltu kanta. Kerro kaksi perustetta kaivoksen puolesta ja kaksi sitä vastaan sekä se, mitä kemian tietoa tarvittaisiin ennen päätöstä.",
+   "text": "Paikkakunnalle suunnitellaan kaivosta, josta saataisiin akkujen raaka-aineita. Kirjoita kaksi perustetta kaivoksen puolesta ja kaksi sitä vastaan. Kerro myös, mitä kemian tietoa tarvittaisiin ennen päätöstä. Mikä on oma kantasi?",
    "answer": "Oma kanta, kaksi perustetta molemmilta puolilta ja tarvittava kemian tieto.",
    "unit": "",
    "tolerance": 0.02,
@@ -437,7 +437,7 @@
   {
    "id": "ke1-2-L3-02",
    "level": 3,
-   "text": "Arvioi kuvan keksittyä mainosta. Mitkä väitteet ovat ongelmallisia ja miksi? Mitä haluaisit tietää ennen kuin uskot ne?",
+   "text": "Kuvassa on keksitty mainos. Kirjoita, mitkä sen väitteistä ovat ongelmallisia ja miksi. Mitä haluaisit tietää ennen kuin uskoisit ne?",
    "answer": "Kemikaaliton-väite on virheellinen, eikä turvallisuusväitettä tai tutkijoiden suositusta perustella.",
    "unit": "",
    "tolerance": 0.02,
@@ -450,7 +450,7 @@
   {
    "id": "ke1-2-L3-03",
    "level": 3,
-   "text": "Haluat selvittää, miten päästään laborantiksi ja mitä työssä tehdään. Suunnittele tiedonhaku: mitä haet, mistä ja miten tarkistat, että tieto pitää paikkansa?",
+   "text": "Haluat selvittää, miten päästään laborantiksi ja mitä työssä tehdään. Suunnittele tiedonhaku. Kirjoita, mitä tietoja haet, mistä lähteistä ja miten tarkistat, että ne pitävät paikkansa.",
    "answer": "Kaksi riippumatonta, päivättyä lähdettä ja tarkistettavat kysymykset.",
    "unit": "",
    "tolerance": 0.02,
@@ -495,7 +495,7 @@
   {
    "id": "ke1-2-L3-05",
    "level": 3,
-   "text": "Millaista kemian osaamista uskot tarvittavan tulevaisuudessa? Valitse yksi ongelma, kuten akkujen kierrätys, ja kerro, mitä siinä pitäisi osata ja miksi.",
+   "text": "Valitse yksi tulevaisuuden ongelma, esimerkiksi akkujen kierrätys. Kirjoita, mitä kemian osaamista sen ratkaisemiseen tarvitaan, ja perustele.",
    "answer": "Yksi ongelma, tarvittavat taidot ja perustelu.",
    "unit": "",
    "tolerance": 0.02,

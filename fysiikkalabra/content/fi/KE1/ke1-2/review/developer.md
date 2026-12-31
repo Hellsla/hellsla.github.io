@@ -1,8 +1,10 @@
 VERDICT: DONE
 
-- lesson.md: lähderivi (Tulli/Tilastokeskus), pipettikuva laboranttikappaleen jälkeen, kaivoskappale, lähdetaulukko, esimerkin vaihe 5 (johdantolause, jotta luettelo näkyy luettelona) ja kierrätysrivi.
-- inquiry.json: lajittelun kriteeri, lääkäri (vain TTL:n sivun väitteet) ja hammashoitaja, siirron malli, pr-lahde-palaute.
-- exercises.json + solutions.md: L2-02 (koulutuksen valinta) ja L2-05 (siivoojan märkä työ; suojautumisväite, opettajan nähtäväksi) uusittu; L2-07, L3-01, L3-02, L3-04 sanamuodot.
-- figures.py: elinkaaressa yksi yhtenäinen vihreä nuoli, otsikko irti nuolesta ja puhelimesta.
+Fix, kierros 3.
 
-Ei korjattavissa täällä: scripts/build.py `example_md` poistaa tyhjän rivin, kun Sijoitus-vaihe (tai muu display-vaihe) alkaa suoraan luettelolla.
+- figures.py: ihmiset B 1106 -tyylillä (lessons/FY10/people.py): kahdeksan korttia työtilanteessa, avauskuva, matka ja t-vaihe.
+- lesson.md: sämpylä ja valmistaja, tulipalojen savukaasut, lähdetaulukko, esimerkin tehtävänanto.
+- inquiry.json, exit-ticket.json: tehtävänannot selkeämmiksi.
+- exercises.json, solutions.md: tehtävänannot selkeämmiksi; L1-02:n arkkitehtivaihtoehdon tilalle prosessinohjaus.
+
+Ei korjattavissa täällä: esimerkin vaiheiden nimet. scripts/check_solutions.py vaatii täsmälleen nimet "Tunnetut ja kysytty · Periaate · Kaava ratkaistuna · Yksikkömuunnokset · Sijoitus · Tulos · Järkevyys", myös kun esimerkki ei ole lasku.
