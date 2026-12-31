@@ -1376,12 +1376,14 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .my-wrap.oh-on>.my-row{align-items:stretch}.my-wrap.oh-on>.siirto{max-width:none}
 .oh-panel{margin:-.8rem 0 1.8rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius);scroll-margin-top:var(--sticky-top)}
 .oh-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin:0 0 .6rem}.oh-head>h3{margin:0}
-.oh-close{flex:none;width:44px;height:44px;background:none;border:1px solid var(--line);border-radius:999px;font:400 1.5rem/1 var(--sans);color:var(--ink-2);cursor:pointer}
-.oh-goals{display:grid;gap:.5rem;align-items:start}@media (min-width:66rem){.oh-goals{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.oh-close{flex:none;width:44px;height:44px;background:none;border:1px solid var(--line);border-radius:999px;display:grid;place-items:center;padding:0;color:var(--ink-2);cursor:pointer}
+.oh-goals{display:grid;gap:.5rem}
+/* side by side the cards are as tall as each other and the next task's button stands at the foot of each */
+@media (min-width:66rem){.oh-goals{grid-template-columns:repeat(3,minmax(0,1fr))}.oh-goal[open]{position:relative;padding-bottom:calc(44px + .8rem)}.oh-goal .oh-act{position:absolute;left:.8rem;bottom:.6rem;margin:0}}
 .oh-goal{margin:0;border:1px solid var(--line);border-radius:var(--card-radius)}
 .oh-goal>summary{min-height:44px;padding:.6rem .8rem;cursor:pointer}
 .oh-body{padding:0 .8rem .2rem}.oh-body p{margin:0 0 .6rem}.oh-lbl{font-weight:700}.oh-rec{font-weight:600}
-.oh-links{display:flex;flex-wrap:wrap;gap:0 1.2rem}.oh-links a,.oh-go{display:inline-flex;align-items:center;min-height:44px}
+.oh-body p.oh-links{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:1.2rem;line-height:1.2}.oh-links a:nth-child(3){grid-column:1/-1}.oh-links a,.oh-go{display:inline-flex;align-items:center;min-height:44px}
 .oh-go{text-decoration:none;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;font:600 var(--fs-ui) var(--sans)}
 .pr-go{display:inline-flex;align-items:center;min-height:44px}
 .oh-today,.oh-recall{margin:0 0 1rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}

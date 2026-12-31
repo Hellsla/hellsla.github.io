@@ -20,6 +20,21 @@ Tasot: perus (1), soveltava (2). Monivalinnassa oikea vaihtoehto on merkitty **(
 
 Yhteensä 14 tehtävää.
 
+## Päällekkäisyys luvun nykyisen sisällön kanssa
+
+Verrattu luvun tehtäviin, esimerkkiin, tarkistuskysymyksiin, lopputehtävään ja teoriaan.
+
+| Ehdotus | Toistaa | Suositus |
+|---|---|---|
+| 2A | fy4-2:n tarkistus 1 (ylös heitetyn pallon nopeus ja kiihtyvyys lakipisteessä) ja Yleinen virhekäsitys | jätä pois tai vaihda tilanne |
+| 9A | fy4-9:n "Sovella uuteen tilanteeseen" (sieppari vetää kättään taaksepäin) | vaihda tilanne |
+| 15B, väite 2 | fy4-15:n tarkistus 1 (miksi kaikkea tuulen energiaa ei saada) | vaihda väite 2 |
+| 10A | osittain fy4-10:n Johtopäätös (perustelu Newtonin III lailla) | voi pitää: tämä on valinta, siinä kirjoitettu selitys |
+
+Muut eivät toista tehtävää. Teoriateksti käsittelee samoja asioita, mikä kuuluu asiaan (7A–7C, 13A).
+
+Kuvat `kuva-13a.png` ja `kuva-14a.png` ovat luonnoksia (B 815, B 820), tehty tiedostolla `uudet-tehtavat-kuvat.py`. Tehtävään 2A ei ole kuvaajaa, koska se paljastaisi vastauksen.
+
 ## fy4-2-t1: kiihtyvyyden etumerkki
 
 ### 2A (perus, monivalinta)
@@ -39,7 +54,7 @@ Pallo heitetään suoraan ylöspäin, ja positiivinen suunta on ylös. Ilmanvast
 
 **Ratkaisu**
 **Kysytty:** kiihtyvyyden etumerkki koko lennon ajan.
-**Periaate:** Kiihtyvyys on nopeuden muutos jaettuna ajalla, $a = \Delta v : \Delta t$. Pallolle vaikuttaa koko lennon ajan vain paino, joten nopeus muuttuu koko ajan alaspäin.
+**Periaate:** Kiihtyvyys on nopeuden muutos jaettuna ajalla, $a = \dfrac{\Delta v}{\Delta t}$. Pallolle vaikuttaa koko lennon ajan vain paino, joten nopeus muuttuu koko ajan alaspäin.
 **Mallivastaus:** Kiihtyvyys on negatiivinen koko lennon ajan. Noustessa positiivinen nopeus pienenee, lakipisteessä nopeus vaihtaa merkkiä ja pudotessa negatiivinen nopeus kasvaa suuruudeltaan. Kaikissa kolmessa nopeuden muutos on negatiivinen.
 
 ### 2B (soveltava, lasku)
@@ -64,20 +79,20 @@ Pyöräilijä ajaa länteen, ja positiivinen suunta on itään. Pyöräilijän n
 
 ### 2C (perus, lasku)
 
-Opiskelija pudotti pientä teräskuulaa levosta korkeudelta $1{,}20\,\text{m}$ ja mittasi putoamisajan kolme kertaa. Ilmanvastus jätetään huomiotta. Ajat (esimerkkiaineisto) ovat $0{,}498\,\text{s}$, $0{,}492\,\text{s}$ ja $0{,}495\,\text{s}$. Määritä putoamiskiihtyvyys aikojen keskiarvon avulla.
+Opiskelija pudotti pientä teräskuulaa levosta korkeudelta $1{,}20\,\text{m}$ ja mittasi putoamisajan valoporteilla kolme kertaa. Ilmanvastus jätetään huomiotta. Ajat (esimerkkiaineisto) ovat $0{,}497\,\text{s}$, $0{,}492\,\text{s}$ ja $0{,}493\,\text{s}$. Määritä putoamiskiihtyvyys aikojen keskiarvon avulla.
 
-**Vastaus:** $9{,}80\,\text{m/s}^2$ (hyväksytään $\pm 0{,}02$). **Palaute oikeasta:** Tulos on hyvin lähellä taulukkoarvoa $9{,}81\,\text{m/s}^2$. **Tyypillinen virhe** $4{,}90$: *Levosta lähtevälle $h = \tfrac{1}{2}\,g t^2$. Tarkista, ettei kerroin $2$ jäänyt pois.*
+**Vastaus:** $9{,}83\,\text{m/s}^2$ (hyväksytään $\pm 0{,}02$). **Palaute oikeasta:** Tulos on hyvin lähellä taulukkoarvoa $9{,}81\,\text{m/s}^2$. **Tyypillinen virhe** $4{,}92$: *Levosta lähtevälle $h = \tfrac{1}{2}\,g t^2$. Tarkista, ettei kerroin $2$ jäänyt pois.*
 
 **Vihje:** Laske ensin aikojen keskiarvo ja käytä yhtälöä, joka yhdistää putoamismatkan ja ajan.
 
 **Ratkaisu**
-**Annettu:** $h = 1{,}20\,\text{m}$, ajat $0{,}498\,\text{s}$, $0{,}492\,\text{s}$, $0{,}495\,\text{s}$
+**Annettu:** $h = 1{,}20\,\text{m}$, ajat $0{,}497\,\text{s}$, $0{,}492\,\text{s}$, $0{,}493\,\text{s}$
 **Kysytty:** putoamiskiihtyvyys $g$
 **Periaate:** Levosta lähtevä kappale putoaa tasaisesti kiihtyvässä liikkeessä, joten $h = \tfrac{1}{2}\,g t^2$. Useamman mittauksen keskiarvo pienentää satunnaisvirhettä.
 **Kaava:** $g = \dfrac{2h}{t^2}$
 **Muunnokset:** Ei tarvita.
-**Sijoitus:** $$\begin{aligned} &t = \dfrac{0{,}498\,\text{s} + 0{,}492\,\text{s} + 0{,}495\,\text{s}}{3} \\ &= 0{,}495\,\text{s} \end{aligned}$$ $$\begin{aligned} &g = \dfrac{2 \cdot 1{,}20\,\text{m}}{(0{,}495\,\text{s})^2} \\ &= 9{,}795\,\text{m/s}^2 \end{aligned}$$
-**Vastaus:** $9{,}80\,\text{m/s}^2$, kolme merkitsevää numeroa kuten annetuissa arvoissa.
+**Sijoitus:** $$\begin{aligned} &t = \dfrac{0{,}497\,\text{s} + 0{,}492\,\text{s} + 0{,}493\,\text{s}}{3} \\ &= 0{,}494\,\text{s} \end{aligned}$$ $$\begin{aligned} &g = \dfrac{2 \cdot 1{,}20\,\text{m}}{(0{,}494\,\text{s})^2} \\ &= 9{,}835\,\text{m/s}^2 \end{aligned}$$
+**Vastaus:** $9{,}83\,\text{m/s}^2$, kolme merkitsevää numeroa kuten annetuissa arvoissa.
 **Järkevyys:** Arvo eroaa taulukkoarvosta vain noin $0{,}2\,\%$.
 
 ## fy4-3-t1: Newtonin ensimmäinen laki
@@ -122,7 +137,7 @@ Mikä seuraavista voimista on konservatiivinen?
 **Ratkaisu**
 **Kysytty:** mikä voimista on konservatiivinen.
 **Periaate:** Voima on konservatiivinen, jos sen tekemä työ riippuu vain alku- ja loppukohdasta.
-**Mallivastaus:** Paino. Kun kappale nostetaan alakorkeudelta yläkorkeudelle mitä tahansa reittiä, painon työ on sama. Liukukitkan ja ilmanvastuksen työ kasvaa reitin pituuden mukana.
+**Mallivastaus:** Paino. Kun kappale nostetaan alhaalta ylös mitä tahansa reittiä, painon työ on sama. Liukukitkan ja ilmanvastuksen työ kasvaa reitin pituuden mukana.
 
 ### 7B (soveltava, tosi vai epätosi)
 
@@ -144,7 +159,7 @@ Kirja nostetaan lattialta hyllylle. Päättele, mitkä väitteet ovat tosia ja m
 
 ### 7C (soveltava, lasku)
 
-Laatikko liu'utetaan lattialla kohdasta A kohtaan B kahta reittiä. Suora reitti on $3{,}0\,\text{m}$ ja mutkainen $5{,}0\,\text{m}$ pitkä. Lattian kitkavoima laatikkoon on $12\,\text{N}$ molemmilla reiteillä, ja ilmanvastus jätetään huomiotta. Kuinka paljon enemmän mekaanista energiaa muuttuu muuksi energiaksi mutkaisella reitillä kuin suoralla?
+Laatikko liu'utetaan lattialla kohdasta A kohtaan B kahta reittiä. Suora reitti on $3{,}0\,\text{m}$ ja mutkainen $5{,}0\,\text{m}$ pitkä. Lattian kitkavoima laatikkoon on $12\,\text{N}$ molemmilla reiteillä, ja ilmanvastus jätetään huomiotta. Kuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi mutkaisella reitillä kuin suoralla?
 
 **Vastaus:** $24\,\text{J}$ (hyväksytään $\pm 0{,}02$). **Palaute oikeasta:** Kitkan työ riippuu reitistä, joten kitka ei ole konservatiivinen voima. **Tyypillinen virhe** $0$: *Kitkan työ ei riipu vain päätepisteistä. Laske kummankin reitin työ erikseen.*
 
@@ -164,7 +179,7 @@ Laatikko liu'utetaan lattialla kohdasta A kohtaan B kahta reittiä. Suora reitti
 
 ### 9A (perus, monivalinta)
 
-Pesäpallossa koppari vetää käden taaksepäin, kun ottaa kovaa lyötyä palloa kiinni. Miksi tämä tekee kiinnioton hellävaraisemmaksi?
+Pesäpallossa koppari vetää käden taaksepäin, kun hän ottaa kovaa lyötyä palloa kiinni. Miksi tämä tekee kiinnioton hellävaraisemmaksi?
 
 - **(oikea)** Pallon pysäyttäminen kestää pidempään, joten sama liikemäärän muutos saadaan pienemmällä voimalla.
   - *Palaute:* Oikein: impulssiperiaatteen mukaan $F\,\Delta t = \Delta p$. Kun $\Delta p$ on sama ja $\Delta t$ suurempi, voima $F$ on pienempi.
@@ -184,7 +199,7 @@ Pesäpallossa koppari vetää käden taaksepäin, kun ottaa kovaa lyötyä pallo
 
 ### 9B (soveltava, lasku)
 
-Kananmuna, jonka massa on $60\,\text{g}$, osuu lattiaan nopeudella $4{,}0\,\text{m/s}$ ja pysähtyy kimpoamatta (esimerkkiarvot). Kova lattia pysäyttää sen ajassa $2{,}0\,\text{ms}$ ja vaahtomuovimatto ajassa $80\,\text{ms}$. Painon vaikutus pysähtymisen aikana jätetään huomiotta. Kuinka moninkertainen keskimääräinen voima on kovalla lattialla vaahtomuoviin verrattuna?
+Kananmuna, jonka massa on $60\,\text{g}$, osuu lattiaan nopeudella $4{,}0\,\text{m/s}$ ja pysähtyy kimpoamatta (esimerkkiarvot). Kova lattia pysäyttää sen ajassa $2{,}0\,\text{ms}$ ja vaahtomuovimatto ajassa $80\,\text{ms}$. Kuinka moninkertainen keskimääräinen kokonaisvoima on kovalla lattialla vaahtomuoviin verrattuna?
 
 **Vastaus:** $40$ (hyväksytään $\pm 0{,}02$). **Palaute oikeasta:** Liikemäärän muutos on sama, joten voima on kääntäen verrannollinen pysäytysaikaan. **Tyypillinen virhe** $0{,}025$: *Kysytään, kuinka moninkertainen voima on kovalla lattialla. Lyhyempi aika antaa suuremman voiman.*
 
@@ -192,13 +207,13 @@ Kananmuna, jonka massa on $60\,\text{g}$, osuu lattiaan nopeudella $4{,}0\,\text
 
 **Ratkaisu**
 **Annettu:** $m = 60\,\text{g}$, $v = 4{,}0\,\text{m/s}$, $\Delta t_1 = 2{,}0\,\text{ms}$, $\Delta t_2 = 80\,\text{ms}$
-**Kysytty:** suhde $F_1 : F_2$
-**Periaate:** Muna pysähtyy kummassakin tapauksessa, joten liikemäärän muutos on sama. Impulssiperiaate antaa $F = \Delta p : \Delta t$.
-**Kaava:** $\dfrac{F_1}{F_2} = \dfrac{\Delta p : \Delta t_1}{\Delta p : \Delta t_2} = \dfrac{\Delta t_2}{\Delta t_1}$
+**Kysytty:** suhde $\dfrac{F_1}{F_2}$
+**Periaate:** Muna pysähtyy kummassakin tapauksessa, joten liikemäärän muutos on sama. Impulssiperiaate antaa $F = \dfrac{\Delta p}{\Delta t}$.
+**Kaava:** $\dfrac{F_1}{F_2} = \dfrac{\Delta p / \Delta t_1}{\Delta p / \Delta t_2} = \dfrac{\Delta t_2}{\Delta t_1}$
 **Muunnokset:** Ajat ovat samassa yksikössä, joten muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &\dfrac{F_1}{F_2} = \dfrac{80\,\text{ms}}{2{,}0\,\text{ms}} \\ &= 40 \end{aligned}$$
 **Vastaus:** $40$. Kovalla lattialla voima on noin $40$-kertainen. Suhteeseen ei tarvita munan massaa eikä nopeutta.
-**Järkevyys:** Voimat ovat noin $120\,\text{N}$ ja $3{,}0\,\text{N}$. Painon suuruus on $0{,}59\,\text{N}$, joten kovalla lattialla painon huomiotta jättäminen on perusteltua.
+**Järkevyys:** Voimat ovat noin $120\,\text{N}$ ja $3{,}0\,\text{N}$.
 
 ## fy4-10-t1: liikemäärän säilyminen
 
@@ -211,7 +226,7 @@ Kaksi vaunua törmää suoralla, vaakasuoralla radalla, ja kitka jätetään huo
 - Vaunujen nopeudet eivät muutu törmäyksessä.
   - *Palaute:* Kummankin vaunun nopeus yleensä muuttuu. Säilyvä suure on niiden yhteenlaskettu liikemäärä.
 - Kevyempi vaunu saa suuremman voiman, joten raskaampi ei menetä liikemäärää.
-  - *Palaute:* Kumpikin vaunu saa yhtä suuren voiman. Kevyemmän nopeus vain muuttuu enemmän.
+  - *Palaute:* Vaunuihin vaikuttaa yhtä suuri voima. Kevyemmän nopeus vain muuttuu enemmän.
 - Liike-energia säilyy, joten myös liikemäärä säilyy.
   - *Palaute:* Kimmottomassa törmäyksessä liike-energiaa muuttuu muuksi energiaksi, mutta kokonaisliikemäärä säilyy silti.
 
@@ -226,15 +241,17 @@ Kaksi vaunua törmää suoralla, vaakasuoralla radalla, ja kitka jätetään huo
 
 ### 13A (perus, monivalinta)
 
-Kaksi laatikkoa on sidottu toisiinsa kevyellä narulla vaakasuoralla lattialla. Etummaista laatikkoa vedetään vaakasuoraan eteenpäin voimalla $F$. Molempiin vaikuttaa kitka, ja ilmanvastus jätetään huomiotta. Mitkä voimat kuuluvat takimmaisen laatikon voimakuvioon?
+Kaksi laatikkoa on sidottu toisiinsa kevyellä narulla vaakasuoralla lattialla. Etummaista laatikkoa vedetään vaakasuoraan eteenpäin voimalla $F$. Molempiin vaikuttaa kitka, ja ilmanvastus jätetään huomiotta. Mikä kuvioista A–D on takimmaisen laatikon voimakuvio?
 
-- **(oikea)** Paino, lattian tukivoima, lattian kitkavoima ja narun jännitysvoima eteenpäin.
+![Voimakuviovaihtoehdot A–D](kuva-13a.png)
+
+- **(oikea)** Kuvio A: Paino, lattian tukivoima, lattian kitkavoima ja narun jännitysvoima eteenpäin.
   - *Palaute:* Oikein: voimakuvioon tulevat vain tähän kappaleeseen kohdistuvat voimat. Voima $F$ koskee etummaista laatikkoa, ja naru välittää vaikutuksen.
-- Paino, tukivoima, kitkavoima ja voima $F$ eteenpäin.
-  - *Palaute:* Voimaa $F$ ei kohdisteta takimmaiseen laatikkoon. Siihen vaikuttaa vain narun jännitysvoima.
-- Paino, tukivoima, kitkavoima, jännitysvoima eteenpäin ja voima $F$ eteenpäin.
+- Kuvio B: Paino, tukivoima, kitkavoima ja voima $F$ eteenpäin.
+  - *Palaute:* Voima $F$ ei vaikuta takimmaiseen laatikkoon. Siihen vaikuttaa vain narun jännitysvoima.
+- Kuvio C: Paino, tukivoima, kitkavoima, jännitysvoima eteenpäin ja voima $F$ eteenpäin.
   - *Palaute:* Voima $F$ kuuluu etummaisen laatikon kuvioon. Takimmaiseen se vaikuttaa vain narun kautta, joten sitä ei merkitä kahdesti.
-- Paino, tukivoima, kitkavoima ja etummaisen laatikon paino.
+- Kuvio D: Paino, tukivoima, kitkavoima ja etummaisen laatikon paino.
   - *Palaute:* Etummaisen laatikon paino vaikuttaa etummaiseen laatikkoon, ei takimmaiseen.
 
 **Vihje:** Kysy jokaisesta voimasta, mikä kappale sen kohdistaa juuri takimmaiseen laatikkoon.
@@ -248,15 +265,17 @@ Kaksi laatikkoa on sidottu toisiinsa kevyellä narulla vaakasuoralla lattialla. 
 
 ### 14A (perus, monivalinta)
 
-Pallo heitetään suoraan ylös. Mitkä voimat vaikuttavat palloon lakipisteessä?
+Pallo heitetään suoraan ylös. Ilma on tyyni. Mikä kuvioista A–D näyttää oikein palloon lakipisteessä vaikuttavat voimat?
 
-- **(oikea)** Vain paino.
+![Voimakuviovaihtoehdot A–D](kuva-14a.png)
+
+- **(oikea)** Kuvio A: Vain paino.
   - *Palaute:* Oikein: lakipisteessä pallon nopeus on hetken nolla, joten ilmanvastustakaan ei ole. Paino vaikuttaa koko ajan.
-- Paino alaspäin ja ilmanvastus ylöspäin.
+- Kuvio B: Paino alaspäin ja ilmanvastus ylöspäin.
   - *Palaute:* Ilmanvastus syntyy liikkeestä ilman suhteen. Lakipisteessä pallo on hetken paikallaan, joten ilmanvastus on nolla.
-- Paino alaspäin ja ilmanvastus alaspäin.
+- Kuvio C: Paino alaspäin ja ilmanvastus alaspäin.
   - *Palaute:* Noustessa ilmanvastus osoittaa alaspäin, mutta lakipisteessä nopeus on nolla ja ilmanvastus häviää.
-- Ei mitään voimaa, koska pallo pysähtyy hetkeksi.
+- Kuvio D: Ei mitään voimaa, koska pallo pysähtyy hetkeksi.
   - *Palaute:* Pysähtyminen hetkeksi ei poista voimia. Paino jatkaa vaikuttamistaan ja saa pallon putoamaan.
 
 **Vihje:** Mistä ilmanvastus riippuu?

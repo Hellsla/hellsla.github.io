@@ -3,9 +3,9 @@
 v1, v2, t = -6.0, -2.0, 4.0
 print("2B  a =", (v2 - v1) / t, "m/s2")
 # fy4-2: free-fall acceleration from three drop times
-h, times = 1.20, [0.498, 0.492, 0.495]
-tm = sum(times) / 3
-print("2C  t_ka =", round(tm, 4), "s; g =", round(2 * h / tm**2, 3), "m/s2")
+h, times = 1.20, [0.497, 0.492, 0.493]
+tm = sum(times) / 3    # rounded only when printed: every result comes from the exact values
+print("2C  t_ka =", round(tm, 4), "s; g =", round(2 * h / tm**2, 3), "m/s2; difference from 9.81:", round((2 * h / tm**2 / 9.81 - 1) * 100, 2), "%; without the 2:", round(h / tm**2, 3))
 # fy4-7: friction along two paths
 F, s1, s2 = 12, 3.0, 5.0
 print("7C  W1 =", F * s1, "J; W2 =", F * s2, "J; difference", F * (s2 - s1), "J")

@@ -232,9 +232,9 @@ with sync_playwright() as pw:
     expect("the chapter's three goals", page.locator(".oh-goal").count() == 3 and page.inner_text(".oh-panel h3").startswith("Luku 1 · "))
     page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
     goals = [page.locator(".oh-goal").nth(i).inner_text().replace("\xa0", " ") for i in range(3)]
-    expect("three own: one more; level in words", "Osaan osittain" in goals[0] and "3 itse" in goals[0] and "Kokeile vielä yhtä" in goals[0], goals[0])
-    expect("repeated difficulties with a known goal: check it", "1 vihjeen" not in goals[1] and "1 harjoiteltavaa" in goals[1] and "Varmista osaamisesi" in goals[1], goals[1])
-    expect("one task with a hint, not rated: do a task or two more", "ei vielä arvioitu" in goals[2] and "1 vihjeen avulla" in goals[2] and "Tee vielä tehtävä tai kaksi" in goals[2], goals[2])
+    expect("three own: one more; level in words", "Osaan osittain" in goals[0] and "Tehtävistä: 3 ratkaistu itse" in goals[0] and "Kokeile vielä yhtä" in goals[0], goals[0])
+    expect("repeated difficulties with a known goal: check it", "1 vihjeen" not in goals[1] and "Tehtävistä: 1 tehty ratkaisun avulla, 1 vielä harjoiteltavana" in goals[1] and "Varmista osaamisesi" in goals[1], goals[1])
+    expect("one task with a hint, not rated: do a task or two more", "ei vielä arvioitu" in goals[2] and "Tehtävistä: 1 ratkaistu vihjeen avulla" in goals[2] and "Tee vielä tehtävä tai kaksi" in goals[2], goals[2])
     href = page.eval_on_selector(".oh-goal:nth-of-type(2) .oh-go", "(a) => a.getAttribute('href')")
     expect("the next task is the one to practise", href == "fy4-1.html#fy4-1-L1-01", href)
     for t in [t for t in page.evaluate("() => [...document.querySelectorAll('.oh-links a, .oh-go')].map((a) => a.getAttribute('href'))") if t.startswith("fy4-1.html#")]:
@@ -256,6 +256,12 @@ with sync_playwright() as pw:
     row, pan, siirto = box("#omat-tiedot > .my-row"), box("#oh-paneeli"), box("#omat-tiedot > .siirto")
     tops = page.eval_on_selector_all(".oh-goal", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().top))")
     cards = page.eval_on_selector_all("#omat-tiedot > .my-row > section", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().bottom))")
+    level = page.evaluate("""() => { const r = (s) => [...document.querySelectorAll(s)].map((x) => x.getBoundingClientRect());
+        const x = document.querySelector('.oh-close').getBoundingClientRect(), i = document.querySelector('.oh-close svg').getBoundingClientRect();
+        return [r('.oh-goal').map((b) => Math.round(b.height)), r('.oh-goal[open] .oh-go').map((b) => Math.round(b.bottom)),
+          Math.abs(x.left + x.width / 2 - i.left - i.width / 2), Math.abs(x.top + x.height / 2 - i.top - i.height / 2)]; }""")
+    expect("the three goal cards are as tall, their buttons level, the close mark in the middle",
+           len(set(level[0])) == 1 and len(level[1]) == 3 and len(set(level[1])) == 1 and max(level[2:]) < 1, level)
     expect("1280 px: the panel under the cards at full width, three goals side by side",
            pan[:2] == row[:2] and pan[2] >= row[3] and len(set(tops)) == 1, (row, pan, tops))
     expect("the cards are level and Siirrä edistyminen lines up with them", len(set(cards)) == 1 and siirto[:2] == row[:2] and siirto[2] >= pan[3], (cards, row, siirto))

@@ -66,7 +66,8 @@
     const body = el('div', 'oh-body'); d.append(body);
     const line = (label, value) => { const p = el('p'); p.append(el('span', 'oh-lbl', label), ' ' + value); body.append(p); };
     line(S('mx_self'), lv ? String(L['sa_' + lv + '_short'] || '') : S('mx_none'));
-    const n = count(goal.main, all), parts = ['own', 'hint', 'sol', 'todo'].filter((c) => n[c]).map((c) => S('mx_' + c + '_n', { n: n[c] }));
+    const n = count(goal.main, all);   // the first part carries the verb the later ones share ("1 ratkaistu vihjeen avulla", then "1 ratkaisun avulla")
+    const parts = ['own', 'hint', 'sol', 'todo'].filter((c) => n[c]).map((c, i) => S('mx_' + c + (!i && (c === 'hint' || c === 'sol') ? '_first' : '_n'), { n: n[c] }));
     line(S('mx_practice'), parts.join(', ') || S('mx_no_data'));
     body.append(el('p', 'oh-rec', S(advice(lv, goal, all))));
     const links = el('p', 'oh-links'), link = (key, hash, cls, v) => { const a = el('a', cls, S(key, v)); a.href = ch.id + '.html#' + hash; return a; };
@@ -75,7 +76,7 @@
     if (goal.example) links.append(link('mx_example', goal.example.id, undefined, { n: goal.example.n }));
     body.append(links);
     const tid = next(goal, all);
-    if (tid && D.nums[tid]) { const p = el('p'); p.append(link('mx_practise', tid, 'oh-go', { num: D.nums[tid] })); body.append(p); }
+    if (tid && D.nums[tid]) { const p = el('p'); p.append(link('mx_practise', tid, 'oh-go', { num: D.nums[tid] })); body.append(p); p.className = 'oh-act'; }
     return d;
   };
 
@@ -103,7 +104,8 @@
     panel.hidden = !map;
     if (!map) { panel.replaceChildren(); return; }
     const all = records();
-    const head = el('div', 'oh-head'), h = el('h3', null, map.title), x = el('button', 'oh-close', '×'), goals = el('div', 'oh-goals');
+    const head = el('div', 'oh-head'), h = el('h3', null, map.title), x = el('button', 'oh-close'), goals = el('div', 'oh-goals');
+    x.innerHTML = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
     h.id = 'oh-goal-h'; h.tabIndex = -1; x.type = 'button'; x.setAttribute('aria-label', String(L.siirto_qr_close || '')); x.addEventListener('click', close);
     panel.setAttribute('role', 'region'); panel.setAttribute('aria-labelledby', h.id);
     head.append(h, x); goals.append(...ch.goals.slice(0, map.goals.length).map((text, i) => goalRow(ch, map, i + 1, text, all)));
