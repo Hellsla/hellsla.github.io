@@ -119,11 +119,14 @@
     "fy8-15": "Neutronin hajoaminen",
     "fy8-16": "Galaksin punasiirtymä",
     "ke1-8": "Ruokasuolaliuoksen konsentraatio",
-    "ke1-6": "Hiekan osuus seoksessa"
+    "ke1-6": "Hiekan osuus seoksessa",
+    "ke1-2": "Shampoopullon elinkaari",
+    "ke1-1": "Lisäaineen suurin päivittäinen määrä"
   },
   "en": {
     "ke1-5": "Four substances and two cooling curves",
     "ke1-7": "Molecules in a glass of water",
+    "ke1-2": "Life cycle of a shampoo bottle",
     "ke1-3": "Sodium atom and calcium ion",
     "ke1-4": "Calcium and an unknown element",
     "fy1-1": "Hydrogen atom and proton",
@@ -240,7 +243,8 @@
     "fy8-15": "Decay of a neutron",
     "fy8-16": "Redshift of a galaxy",
     "ke1-8": "Concentration of a table salt solution",
-    "ke1-6": "Share of sand in a mixture"
+    "ke1-6": "Share of sand in a mixture",
+    "ke1-1": "Maximum daily amount of an additive"
   },
   "fi-easy": {
     "ke1-5": "Neljä ainetta ja kaksi käyrää"

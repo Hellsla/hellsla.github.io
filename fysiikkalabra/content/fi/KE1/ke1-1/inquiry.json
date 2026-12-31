@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "contribution": "Kemian luku arjen aineiden turvallisuudesta: merkinnät tulkitaan, lähteiden luotettavuutta arvioidaan, ja LD50- ja ADI-arvoja käytetään oikein.",
+ "learn": [
+  "lukemaan kemikaalipakkauksen varoitusmerkit ja ohjeet.",
+  "valitsemaan tilanteeseen sopivat suojavarusteet.",
+  "arvioimaan, voiko turvallisuustiedon lähteeseen luottaa."
+ ],
+ "prior": [
+  "Aine, seos ja liuos (yläkoulu)",
+  "Turvallinen työskentely kemian tunneilla (yläkoulu)",
+  "Prosenttilaskenta ja yksikkömuunnokset (yläkoulu)"
+ ],
+ "activities": [
+  {
+   "id": "hook",
+   "stage": "herata",
+   "type": "hook",
+   "text": "Siivouskomerossa on pullo, jonka etiketissä on punareunainen neliö ja sana *Vaara*. Vieressä on purkki, jossa on ruokasuolaa.",
+   "question": "Mitä merkki ja sana kertovat sinulle, ennen kuin avaat korkin?"
+  },
+  {
+   "id": "pr-seos",
+   "stage": "herata",
+   "type": "choice",
+   "title": "Kertaa yläkoulusta: aine vai seos",
+   "prompt": "Pullon pesuaineessa on vettä ja siihen liuenneita aineita. Mitä pesuaine on?",
+   "choices": [
+    {
+     "text": "Seos, jossa veteen on liuennut muita aineita.",
+     "feedback": "Juuri näin. Etiketissä näkyy siksi yleensä aineiden nimiä ja pitoisuuksia.",
+     "correct": true
+    },
+    {
+     "text": "Puhdas aine, koska neste näyttää yhtenäiseltä.",
+     "feedback": "Liuos näyttää yhtenäiseltä, mutta siinä on useita aineita. Se on seos."
+    },
+    {
+     "text": "Yhdiste, jossa vesi ja aineet ovat reagoineet.",
+     "feedback": "Liukeneminen ei tee aineista yhtä uutta ainetta. Aineet ovat yhä erikseen liuoksessa."
+    }
+   ]
+  },
+  {
+   "id": "pred-1",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste: kumpi on myrkyllisempi?",
+   "prompt": "Aineen A suun kautta mitattu LD50-arvo on $200\\,\\text{mg/kg}$ ja aineen B $3000\\,\\text{mg/kg}$ (keksityt arvot). LD50 on myrkyllisyyskokeesta saatu annos kehon massakiloa kohti. Kumpikin arvo on mitattu samalla eläinlajilla. Kumpi aine on akuutisti eli välittömästi myrkyllisempi?",
+   "justify": true,
+   "reveal": {
+    "after": "theory",
+    "pending": "Palaute avautuu, kun olet lukenut LD50-arvosta teoriassa."
+   },
+   "choices": [
+    {
+     "text": "Aine A, koska pienempi annos riittää vakavaan haittaan.",
+     "feedback": "Oikein. LD50 on annos, johon puolet koe-eläimistä kuolee, joten pieni arvo tarkoittaa suurta välitöntä myrkyllisyyttä.",
+     "correct": true
+    },
+    {
+     "text": "Aine B, koska sen arvo on suurempi.",
+     "feedback": "LD50 on tarvittava annos. Suuri arvo tarkoittaa, että ainetta tarvitaan paljon, joten aine on vähemmän myrkyllinen."
+    },
+    {
+     "text": "Aineet ovat yhtä myrkyllisiä, koska kumpikin on myrkky.",
+     "feedback": "Myrkyllisyydessä on suuria eroja, ja LD50 kertoo niistä, kun laji ja antotapa ovat samat."
+    }
+   ]
+  },
+  {
+   "id": "kortit",
+   "stage": "tutki",
+   "type": "interpret",
+   "core": true,
+   "title": "Lajittelu: merkki, vaara ja suojaus",
+   "figure": "ke1-1/t-kortit",
+   "text": "Korteissa on kolme varoitusmerkkiä (1–3) ja kolme tapaa torjua vaara (A–C). Mieti ensin kunkin merkin kohdalla, millaisesta vaarasta se varoittaa. Valitse sitten siihen sopiva suojauskortti."
+  },
+  {
+   "id": "laji-1",
+   "stage": "tutki",
+   "type": "choice",
+   "core": true,
+   "title": "Merkki 1",
+   "prompt": "Mikä vaara ja mikä suojauskortti sopivat parhaiten merkkiin 1?",
+   "choices": [
+    {
+     "text": "Aine syttyy herkästi: kortti C.",
+     "feedback": "Oikein. Liekki varoittaa syttymisestä, joten aine pidetään poissa avotulen läheltä.",
+     "correct": true
+    },
+    {
+     "text": "Aine syövyttää ihoa: kortti B.",
+     "feedback": "Syövyttävyyden merkissä näkyy nestettä, joka syövyttää kättä ja pintaa. Katso merkin 1 kuvaa uudelleen."
+    },
+    {
+     "text": "Aine on vaarallinen vesieliöille: kortti A.",
+     "feedback": "Ympäristövaaran merkissä näkyy puu ja kala. Merkissä 1 on liekki."
+    },
+    {
+     "text": "Aine syttyy herkästi: kortti A.",
+     "feedback": "Vaara on oikein. Syttyvääkään nestettä ei kaadeta viemäriin, mutta tärkeintä on pitää aine poissa avotulen läheltä. Sen kertoo kortti C."
+    }
+   ]
+  },
+  {
+   "id": "laji-2",
+   "stage": "tutki",
+   "type": "choice",
+   "core": true,
+   "title": "Merkki 2",
+   "prompt": "Mikä vaara ja mikä suojauskortti sopivat parhaiten merkkiin 2?",
+   "choices": [
+    {
+     "text": "Aine syövyttää ihoa ja silmiä: kortti B.",
+     "feedback": "Oikein. Suojalasit ja suojakäsineet suojaavat juuri silmiä ja ihoa.",
+     "correct": true
+    },
+    {
+     "text": "Aine syttyy herkästi: kortti C.",
+     "feedback": "Liekkimerkki varoittaa syttymisestä. Merkissä 2 näkyy nestettä, joka syövyttää kättä ja pintaa."
+    },
+    {
+     "text": "Aine syövyttää ihoa ja silmiä: kortti A.",
+     "feedback": "Vaara on oikein, mutta viemäriä koskeva kortti ei suojaa ihoa eikä silmiä."
+    },
+    {
+     "text": "Aine on vaarallinen vesieliöille: kortti A.",
+     "feedback": "Merkissä 2 ei ole kalaa eikä puuta."
+    }
+   ]
+  },
+  {
+   "id": "laji-3",
+   "stage": "tutki",
+   "type": "choice",
+   "core": true,
+   "title": "Merkki 3",
+   "prompt": "Mikä vaara ja mikä suojauskortti sopivat parhaiten merkkiin 3?",
+   "choices": [
+    {
+     "text": "Aine on vaarallinen vesieliöille: kortti A.",
+     "feedback": "Oikein. Ympäristölle vaarallista ainetta ei kaadeta viemäriin, vaan jäte käsitellään ohjeen mukaan.",
+     "correct": true
+    },
+    {
+     "text": "Aine voi räjähtää: kortti C.",
+     "feedback": "Räjähtämisestä varoittaa räjähtävä pommi. Merkissä 3 näkyy puu ja kala."
+    },
+    {
+     "text": "Aine on vaarallinen vesieliöille: kortti B.",
+     "feedback": "Vaara on oikein, mutta suojalasit ja käsineet eivät estä ainetta joutumasta veteen."
+    },
+    {
+     "text": "Aine syttyy herkästi: kortti C.",
+     "feedback": "Liekkimerkki on merkki 1. Katso merkin 3 kuvaa."
+    }
+   ]
+  },
+  {
+   "id": "ketju",
+   "stage": "tutki",
+   "type": "explain",
+   "core": true,
+   "title": "Johtopäätös",
+   "prompt": "Valitse yksi merkki ja selitä omin sanoin: mitä merkissä näkyy, millaisesta vaarasta se varoittaa ja miten vaaralta suojaudutaan.",
+   "model": "Esimerkiksi merkki 2: kuvassa neste syövyttää kättä ja pintaa. Se varoittaa syövyttävästä aineesta, joka voi vahingoittaa ihoa ja silmiä. Siksi käytetään suojalaseja ja suojakäsineitä ja toimitaan etiketin ohjeen mukaan.",
+   "criteria": [
+    "Kerroin, mitä merkissä näkyy.",
+    "Nimesin vaaran, josta merkki varoittaa.",
+    "Valitsin suojauksen ja kerroin, miten se liittyy vaaraan."
+   ]
+  },
+  {
+   "id": "koe-pakkaus",
+   "stage": "tutki",
+   "type": "explain",
+   "title": "Koe 1: mitä pakkaus kertoo?",
+   "prompt": "Tee koe kotona tai luokassa. Lue vain suljettujen pakkausten etikettejä. Älä avaa, haista, maista tai sekoita tuotteita. Jätä tuotteet paikoilleen. Jos niitä pitää siirtää, pyydä aikuista. Älä avaa lapsilukittuja pakkauksia.\n\nValitse kolme kotitalouden tuotetta ja kirjaa jokaisesta:\n\n- tuote\n- varoitusmerkit (tai ”ei merkkejä”)\n- huomiosana\n- yksi vaaralauseke\n- suojavaruste, jos etiketti mainitsee sellaisen\n- toimintaohje vahingon varalle\n\nKirjoita lopuksi, mistä löysit vaarat ja suojautumisohjeet ja mitä etiketti ei kertonut.",
+   "model": "Vaarat ja ohjeet löytyvät etiketin varoitusmerkeistä, huomiosanasta sekä vaara- ja turvalausekkeista. Etiketti kertoo, millainen vaara aineeseen ja sen pitoisuuteen liittyy. Se ei kerro, kuinka suuri riski juuri omassa käytössäsi on. Laajemmat tiedot ovat käyttöturvallisuustiedotteessa. Jos tuotteessa ei ole varoitusmerkkiä, se ei todista, että tuote olisi vaaraton.",
+   "criteria": [
+    "Kirjasin kolmesta tuotteesta merkit, huomiosanan ja vaaralausekkeen tai totesin, ettei niitä ole.",
+    "Kerroin, mistä etiketin kohdasta suojautuminen ja vahinkotilanteen ohje löytyivät.",
+    "Nimesin yhden asian, jota etiketti ei kertonut."
+   ]
+  },
+  {
+   "id": "koe-lahde",
+   "stage": "tutki",
+   "type": "explain",
+   "title": "Koe 2: kenelle uskoisit?",
+   "prompt": "Antavatko eri lähteet saman kuvan samasta aineesta? Valitse aine, esimerkiksi ruokasuola tai etikkahappo. Hae tietoa viranomaisen sivulta, valmistajan tekstistä ja yksityiseltä sivulta.\n\nKirjaa jokaisesta: julkaisija, päiväys, yksi väite, onko lähde mainittu ja oma arviosi luotettavuudesta. Kirjoita lopuksi, mihin lähteeseen luotat eniten ja miksi.",
+   "model": "Vertailussa kannattaa katsoa julkaisijaa, päiväystä, lähteitä ja sivun tarkoitusta. Viranomaisen sivu on yleensä luotettavin, koska sen julkaisija on tiedossa eikä sivun tarkoitus ole myydä. Valmistajan käyttöturvallisuustiedote kertoo juuri omasta tuotteesta. Yksityisen sivun väite pitää tarkistaa muualta, jos lähdettä ei mainita.",
+   "criteria": [
+    "Kirjasin jokaisesta lähteestä julkaisijan, päiväyksen ja väitteen.",
+    "Arvioin, onko väitteelle mainittu lähde.",
+    "Perustelin valintani vähintään kahdella arviointikysymyksellä (kuka, milloin, mihin perustuen, miksi)."
+   ],
+   "optional": true
+  },
+  {
+   "id": "theory",
+   "stage": "selita",
+   "type": "theory",
+   "sections": [
+    "Ydinajatus",
+    "Kaava"
+   ]
+  },
+  {
+   "id": "reflect",
+   "stage": "selita",
+   "type": "reflect",
+   "optional": true,
+   "title": "Palaa ennusteeseesi",
+   "prompt": "Vertaa ennustettasi teoriaan. Mitä LD50-arvo kertoo ja mitä se ei kerro?",
+   "predictions": [
+    "pred-1"
+   ]
+  },
+  {
+   "id": "example",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Esimerkki"
+   ]
+  },
+  {
+   "id": "virhe",
+   "stage": "sovella",
+   "type": "choice",
+   "optional": true,
+   "title": "Etsi virhe",
+   "prompt": "Keksityn lisäaineen ADI-arvo on $8{,}0\\,\\text{mg/kg}$ vuorokaudessa, ja ihmisen massa on $50\\,\\text{kg}$. Opiskelija laskee suurimman määrän näin: $50\\,\\text{kg} : 8{,}0\\,\\text{mg/kg} = 6{,}25\\,\\text{mg}$. Missä virhe on?",
+   "choices": [
+    {
+     "text": "ADI pitää kertoa massalla, ei massaa jakaa ADI-arvolla.",
+     "feedback": "Oikein: $8{,}0\\,\\text{mg/kg} \\cdot 50\\,\\text{kg} = 400\\,\\text{mg}$. Myös yksiköt paljastavat virheen, sillä jakolaskun tulos ei olisi milligrammoja.",
+     "correct": true
+    },
+    {
+     "text": "Massa pitää ensin muuntaa grammoiksi.",
+     "feedback": "ADI on ilmoitettu kilogrammaa kohti, joten massa saa olla kilogrammoina. Virhe on laskutoimituksessa."
+    },
+    {
+     "text": "Laskussa pitää käyttää LD50-arvoa.",
+     "feedback": "ADI kertoo päivittäisen saannin rajan. LD50 on myrkytysannos koe-eläimille, eikä sitä käytetä tähän."
+    },
+    {
+     "text": "ADI koskee koko viikkoa, joten tulos pitää jakaa seitsemällä.",
+     "feedback": "ADI ilmoitetaan vuorokautta kohti, joten jakoa ei tarvita."
+    }
+   ]
+  },
+  {
+   "id": "siirto",
+   "stage": "sovella",
+   "type": "numeric",
+   "core": true,
+   "title": "Paljonko vielä mahtuu päivärajaan?",
+   "prompt": "Keksityn makeutusaineen ADI-arvo on $2{,}5\\,\\text{mg/kg}$ vuorokaudessa. Ihminen, jonka massa on $68\\,\\text{kg}$, on jo saanut juomista $90\\,\\text{mg}$ tätä ainetta samana päivänä. Kuinka monta milligrammaa hän voi arvon mukaan vielä saada enintään?",
+   "answer": 80,
+   "unit": "mg",
+   "tolerance": 0.02,
+   "hints": [
+    "Mitä kohti ADI ilmoitetaan?",
+    "Laske ensin, kuinka paljon ainetta hän voi saada koko vuorokaudessa.",
+    "Vähennä päivärajasta jo saatu määrä."
+   ],
+   "mistakes": [
+    {
+     "value": 170,
+     "feedback": "Tämä on koko vuorokauden päiväraja. Vähennä siitä jo saatu määrä."
+    },
+    {
+     "value": 260,
+     "feedback": "Lisäsit jo saadun määrän päivärajaan. Se pienentää jäljellä olevaa määrää, joten se vähennetään."
+    }
+   ],
+   "solution": "**Annettu:** $\\text{ADI} = 2{,}5\\,\\text{mg/kg}$ vuorokaudessa (keksitty arvo), $m(\\text{ihminen}) = 68\\,\\text{kg}$ ja jo saatu määrä $m(\\text{saatu}) = 90\\,\\text{mg}$\n\n**Kysytty:** vielä sallittu määrä $m(\\text{lisää})$, yksikkö mg\n\n**Periaate:** ADI on ilmoitettu kehon massakiloa kohti, joten päivän suurin määrä saadaan kertomalla ADI massalla. Jo saatu määrä on osa tätä, joten se vähennetään.\n\n**Kaava:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\end{aligned}$\n\n**Muunnokset:** Ei tarvita: kilogrammat supistuvat, ja kumpikin määrä on milligrammoina.\n\n**Sijoitus:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\\\ &= 2{,}5\\,\\text{mg/kg} \\cdot 68\\,\\text{kg} \\\\ &\\quad - 90\\,\\text{mg} \\\\ &= 80\\,\\text{mg} \\end{aligned}$\n\n**Vastaus:** $80\\,\\text{mg}$. Päiväraja $170\\,\\text{mg}$ tunnetaan kymmenien milligrammojen tarkkuudella, joten myös erotus ilmoitetaan niin.\n\n**Järkevyys:** Jo saatu $90\\,\\text{mg}$ ja vielä sallittu $80\\,\\text{mg}$ ovat yhteensä $170\\,\\text{mg}$, eli päivärajan verran."
+  },
+  {
+   "id": "harjoitukset",
+   "stage": "sovella",
+   "type": "exercises"
+  },
+  {
+   "id": "pohdinta",
+   "stage": "tarkista",
+   "type": "exit"
+  },
+  {
+   "id": "check-1",
+   "stage": "tarkista",
+   "type": "choice",
+   "title": "1. Merkitön pakkaus",
+   "prompt": "Puhdistusaineen pakkauksessa ei ole yhtään varoitusmerkkiä. Mitä voit päätellä?",
+   "choices": [
+    {
+     "text": "Tuotetta ei yleensä ole luokiteltu vakavasti vaaralliseksi, mutta se voi silti aiheuttaa haittaa.",
+     "feedback": "Oikein. Merkin puuttuminen ei tee tuotteesta täysin vaaratonta, joten etiketin lausekkeet kannattaa lukea.",
+     "correct": true
+    },
+    {
+     "text": "Tuote on täysin vaaraton, joten sitä voi käyttää miten tahansa.",
+     "feedback": "Merkki kertoo vaaraluokituksesta. Sen puuttuminen ei takaa, ettei suuri määrä tai väärä käyttö voisi vahingoittaa."
+    },
+    {
+     "text": "Tuote on luonnosta peräisin, joten se on turvallinen kaikille.",
+     "feedback": "Merkin puuttuminen ei kerro alkuperästä, eikä luonnollinen alkuperä takaa turvallisuutta."
+    },
+    {
+     "text": "Valmistaja on unohtanut tuotteen merkinnät kokonaan pois.",
+     "feedback": "Kaikissa tuotteissa ei ole varoitusmerkkiä, koska kaikkia ei ole luokiteltu vaarallisiksi."
+    }
+   ]
+  },
+  {
+   "id": "check-2",
+   "stage": "tarkista",
+   "type": "explain",
+   "core": true,
+   "title": "2. Riittääkö LD50?",
+   "prompt": "Miksi pelkkä LD50-arvo ei kerro, onko aine arjessa vaarallinen?",
+   "model": "LD50 kertoo vain välittömästä myrkyllisyydestä koe-eläimillä, kun aine annetaan tietyllä tavalla. Se ei kerro pitkäaikaisista haitoista eikä siitä, kuinka paljon ainetta arjessa todella saa. Vaara riippuu myös pitoisuudesta ja riski lisäksi määrästä ja käyttötavasta. Aine voi esimerkiksi syövyttää, vaikka se ei olisi kovin myrkyllistä nieltynä.",
+   "criteria": [
+    "Kerroin, että LD50 koskee välitöntä myrkyllisyyttä eikä pitkäaikaisia haittoja.",
+    "Kerroin, että arvo riippuu lajista ja antotavasta.",
+    "Mainitsin, että pitoisuus, määrä tai käyttötapa vaikuttaa vaaraan tai riskiin."
+   ]
+  },
+  {
+   "id": "check-3",
+   "stage": "tarkista",
+   "type": "explain",
+   "title": "3. Mistä tarkistat?",
+   "prompt": "Haluat tietää etukäteen, miten toimitaan, jos pesuainetta roiskuu silmään. Mistä tarkistat sen, ja miksi juuri sieltä?",
+   "model": "Tarkistan tuotteen etiketistä, ja laajemmat tiedot käyttöturvallisuustiedotteesta. Ne koskevat juuri kyseistä tuotetta ja sen pitoisuutta. Huuhteluajan ja lisäohjeet saan Myrkytystietokeskuksesta. Mainoksen ohjeeseen en luota.",
+   "criteria": [
+    "Nimesin etiketin tai käyttöturvallisuustiedotteen.",
+    "Perustelin, että ne koskevat juuri kyseistä tuotetta."
+   ]
+  }
+ ]
+}
