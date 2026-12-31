@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: aa040a61165be61e
+CONTENT-HASH: 70fba1c25d27f4f0
 
 ## Blocking
 None.
@@ -10,10 +10,9 @@ None.
 - [Minor] example Vaihe 3–4 — "Kaava ratkaistuna", "Yksikkömuunnokset" sit oddly in a non-calculation — use fitting lead-ins if the lint allows.
 
 ## Checked
-- Round 4 was a delta check (round4.diff) on refreshed captures; the rest rests on rounds 1–3.
-- Opened: the doctor card cropped from fig-2-390 and enlarged: the bent arm now reads as an arm.
-- The new uimahalli model answer and criterion (closed in captures) judged from the diff.
-- round4.diff also held changed lines of the other two exercise reviews; my judgement rests on the captures and content lines.
+- Delta check: only the hammashoitaja sentence of the sorting model answer changed; the rest rests on rounds 1–4.
+- Opened: stage-tutki-390-1 (the card task's layout survives).
+- The model answer is closed in the captures; the sentence was judged from the source and reads naturally.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
