@@ -11,7 +11,7 @@
 ## fy7-4-L1-02
 **Annettu:** $l = 15\,\text{cm}$, $I = 8{,}0\,\text{A}$, $B = 0{,}25\,\text{T}$, johtimen ja kentän välinen kulma $\alpha = 40^\circ$
 **Kysytty:** johdinosaan kohdistuva voima $F$ newtoneina
-**Periaate:** Johdin on vinossa kenttään nähden, joten voimaa synnyttää vain kentän johtimeen kohtisuora komponentti $B \sin\alpha$. Kenttä on homogeeninen, joten voima on $F = I l B \sin\alpha$.
+**Periaate:** Johdin on vinossa kenttään nähden, joten voiman synnyttää vain kentän johdinta vastaan kohtisuora komponentti $B \sin\alpha$. Kenttä on homogeeninen, joten voima on $F = I l B \sin\alpha$.
 **Kaava:** $F = I l B \sin\alpha$
 **Muunnokset:** $$\begin{aligned} l &= 15\,\text{cm} \\ &= 15 \cdot 0{,}01\,\text{m} \\ &= 0{,}15\,\text{m} \end{aligned}$$
 **Sijoitus:** $F = 8{,}0\,\text{A} \cdot 0{,}15\,\text{m} \cdot 0{,}25\,\text{T} \cdot \sin 40^\circ = 0{,}30\,\text{N} \cdot 0{,}6428 = 0{,}1928\,\text{N}$
@@ -56,12 +56,12 @@
 ## fy7-4-L1-07
 **Annettu:** etäisyys $r_1 = 4{,}0\,\text{cm}$, voima $F_1 = 0{,}60\,\text{N}$, uusi etäisyys $r_2 = 8{,}0\,\text{cm}$; virrat $I_1$ ja $I_2$ ja pituus $l = 1{,}0\,\text{m}$ pysyvät samoina
 **Kysytty:** voima $F_2$ newtoneina uudella etäisyydellä
-**Periaate:** Toisen johtimen kentän suuruus on $B_1 = \dfrac{\mu_0 I_1}{2\pi r}$, ja se pienenee etäisyyden kasvaessa. Voima toiseen johtimeen on $F = I_2 l B_1$, joten voima on kääntäen verrannollinen etäisyyteen, kun virrat ja pituus eivät muutu.
+**Periaate:** Ensimmäisen johtimen kentän suuruus on $B_1 = \dfrac{\mu_0 I_1}{2\pi r}$, ja se pienenee etäisyyden kasvaessa. Toiseen johtimeen kohdistuva voima on $F = I_2 l B_1$, joten voima on kääntäen verrannollinen etäisyyteen, kun virrat ja pituus eivät muutu.
 **Kaava:** $$\begin{aligned} F &= I_2 l B_1 \\ B_1 &= \dfrac{\mu_0 I_1}{2\pi r} \\ F &= \dfrac{\mu_0 I_1 I_2 l}{2\pi r} \\ F_1 r_1 &= F_2 r_2 \\ F_2 &= F_1 \cdot \dfrac{r_1}{r_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: etäisyyksiä verrataan keskenään, joten senttimetrit supistuvat.
 **Sijoitus:** $F_2 = 0{,}60\,\text{N} \cdot \dfrac{4{,}0\,\text{cm}}{8{,}0\,\text{cm}} = 0{,}60\,\text{N} \cdot 0{,}50 = 0{,}30\,\text{N}$
 **Vastaus:** $0{,}30\,\text{N}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Etäisyys kaksinkertaistui, joten kenttä ja voima puolittuivat: $0{,}60\,\text{N} : 2 = 0{,}30\,\text{N}$. Voima ei muutu neljännekseen, koska se on verrannollinen etäisyyden ensimmäiseen potenssiin eikä neliöön.
+**Järkevyys:** Etäisyys kaksinkertaistui, joten kenttä ja voima puolittuivat: $0{,}60\,\text{N} : 2 = 0{,}30\,\text{N}$. Voima ei pienene neljäsosaan, koska se on kääntäen verrannollinen etäisyyteen eikä etäisyyden neliöön.
 
 ## fy7-4-L1-08
 **Annettu:** kulma $\alpha_1 = 20^\circ$, voima $F_1 = 0{,}050\,\text{N}$, uusi kulma $\alpha_2 = 40^\circ$; $I$, $l$ ja $B$ pysyvät samoina
@@ -122,12 +122,12 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 ## fy7-4-L2-05
 **Annettu:** taulukon mittaukset $(l;\ \Delta m)$: $(2{,}0\,\text{cm};\ 0{,}35\,\text{g})$, $(3{,}0\,\text{cm};\ 0{,}51\,\text{g})$, $(4{,}0\,\text{cm};\ 0{,}71\,\text{g})$, $(5{,}0\,\text{cm};\ 0{,}86\,\text{g})$ ja $(6{,}0\,\text{cm};\ 1{,}04\,\text{g})$; virta $I = 2{,}0\,\text{A}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** magneettivuon tiheyden keskiarvo $B_{\text{ka}}$ tesloina ja hajonta
-**Periaate:** Kun virta kulkee kentässä, johtimeen kohdistuu voima $F = I l B$, ja vaaka mittaa sen painon muutoksena $F = \Delta m \cdot g$. Jokainen mittaus antaa oman arvon $B$:lle. Tulokset eivät yleensä ole täsmälleen samat mittausepävarmuuden vuoksi, joten ne keskiarvoistetaan.
+**Periaate:** Kun virta kulkee kentässä, johtimeen kohdistuu voima $F = I l B$, ja vaa'an lukeman muutoksesta saadaan sen suuruus $F = \Delta m \cdot g$. Jokainen mittaus antaa oman arvon $B$:lle. Tulokset eivät yleensä ole täsmälleen samat mittausepävarmuuden vuoksi, joten niistä lasketaan keskiarvo.
 **Kaava:** $$\begin{aligned} F &= I l B \\ F &= \Delta m \cdot g \\ \Delta m \cdot g &= I l B \\ B &= \dfrac{\Delta m \cdot g}{I l} \end{aligned}$$
 **Muunnokset:** $\Delta m$ grammoista kilogrammoiksi ja $l$ senttimetreistä metreiksi: esimerkiksi $0{,}35\,\text{g} = 0{,}35 \cdot 10^{-3}\,\text{kg}$ ja $2{,}0\,\text{cm} = 0{,}020\,\text{m}$.
 **Sijoitus:** Ensimmäinen rivi: $B = \dfrac{0{,}35 \cdot 10^{-3}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{2{,}0\,\text{A} \cdot 0{,}020\,\text{m}} = 0{,}0858\,\text{T}$. Samoin muut rivit antavat $0{,}0834\,\text{T}$, $0{,}0871\,\text{T}$, $0{,}0844\,\text{T}$ ja $0{,}0850\,\text{T}$. Summa on $0{,}4257\,\text{T}$, joten $B_{\text{ka}} = 0{,}4257\,\text{T} : 5 = 0{,}08513\,\text{T}$. Hajonta on $$\begin{aligned} &(0{,}0871\,\text{T} - 0{,}0834\,\text{T}) : 2 \\ &= 0{,}0018\,\text{T} \end{aligned}$$.
 **Vastaus:** $B_{\text{ka}} = 0{,}085\,\text{T}$, kaksi merkitsevää numeroa kuten virrassa ja pituuksissa; hajonta on likimain $0{,}002\,\text{T}$, joten tulos on $(0{,}085 \pm 0{,}002)\,\text{T}$. Hajonta on yksinkertainen arvio mittausten vaihtelusta, ei keskiarvon epävarmuus.
-**Järkevyys:** Pituus kolminkertaistui ($2{,}0\,\text{cm} \to 6{,}0\,\text{cm}$) ja lukeman muutos kasvoi $0{,}35\,\text{g} \to 1{,}04\,\text{g}$ eli noin kolminkertaiseksi, kuten kaava $F = I l B$ ennustaa. Kenttä on laboratoriomagneetin tyypillinen, noin kymmenesosa teslaa.
+**Järkevyys:** Pituus kolminkertaistui ($2{,}0\,\text{cm} \to 6{,}0\,\text{cm}$) ja lukeman muutos kasvoi $0{,}35\,\text{g} \to 1{,}04\,\text{g}$ eli noin kolminkertaiseksi, kuten kaava $F = I l B$ ennustaa. Kenttä on laboratoriomagneetille tyypillinen, noin kymmenesosa teslaa.
 
 ## fy7-4-L2-06
 **Annettu:** johtimen vaakasuoran osan pituus $6{,}0\,\text{cm}$, kentässä oleva pituus $l = 2{,}5\,\text{cm}$, virta $I = 3{,}0\,\text{A}$, lukeman muutos $\Delta m = 0{,}31\,\text{g}$, $g = 9{,}81\,\text{m/s}^2$
@@ -137,7 +137,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Muunnokset:** $\Delta m = 0{,}31\,\text{g} = 0{,}31 \cdot 10^{-3}\,\text{kg}$ ja $l = 2{,}5\,\text{cm} = 0{,}025\,\text{m}$
 **Sijoitus:** $B = \dfrac{0{,}31 \cdot 10^{-3}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{3{,}0\,\text{A} \cdot 0{,}025\,\text{m}} = \dfrac{3{,}041 \cdot 10^{-3}\,\text{N}}{0{,}075\,\text{A}\cdot\text{m}} = 0{,}04055\,\text{T}$
 **Vastaus:** a) Opiskelija jakoi voiman koko johtimen pituudella $6{,}0\,\text{cm}$ kentässä olevan osan $2{,}5\,\text{cm}$ sijaan. b) $B = 0{,}041\,\text{T}$, kaksi merkitsevää numeroa kuten lukeman muutoksessa $0{,}31\,\text{g}$.
-**Järkevyys:** Opiskelijan tulos $0{,}017\,\text{T}$ on oikeaan nähden suhteessa $2{,}5 : 6{,}0 = 0{,}42$, ja $0{,}041\,\text{T} \cdot 0{,}42 = 0{,}017\,\text{T}$, joten virhe selittää juuri sen eron. Oikea arvo on suurempi, koska sama voima syntyy lyhyemmästä johtimesta vain, jos kenttä on voimakkaampi.
+**Järkevyys:** Opiskelijan tuloksen $0{,}017\,\text{T}$ suhde oikeaan tulokseen on $2{,}5 : 6{,}0 = 0{,}42$, ja $0{,}041\,\text{T} \cdot 0{,}42 = 0{,}017\,\text{T}$, joten virhe selittää juuri sen eron. Oikea arvo on suurempi, koska sama voima syntyy lyhyemmästä johtimesta vain, jos kenttä on voimakkaampi.
 
 ## fy7-4-L2-07
 **Annettu:** taulukon pisteet $(I;\ F)$: $(0{,}20\,\text{A};\ 1{,}18\,\text{N})$, $(0{,}40\,\text{A};\ 2{,}27\,\text{N})$, $(0{,}60\,\text{A};\ 3{,}52\,\text{N})$, $(0{,}80\,\text{A};\ 4{,}58\,\text{N})$ ja $(1{,}00\,\text{A};\ 5{,}83\,\text{N})$; $B = 1{,}1\,\text{T}$, kenttä kohtisuorassa johdinta vastaan
@@ -158,7 +158,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Muunnokset:** $m = 12\,\text{g} = 12 \cdot 0{,}001\,\text{kg} = 0{,}012\,\text{kg}$ ja $$\begin{aligned} l &= 20\,\text{cm} \\ &= 20 \cdot 0{,}01\,\text{m} \\ &= 0{,}20\,\text{m} \end{aligned}$$
 **Sijoitus:** $I = \dfrac{0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}20\,\text{m} \cdot 0{,}25\,\text{T}} = \dfrac{0{,}11772\,\text{N}}{0{,}050\,\text{T}\cdot\text{m}} = 2{,}354\,\text{A}$
 **Vastaus:** $2{,}4\,\text{A}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Muutaman ampeerin virta riittää kannattelemaan kevyen tangon, mikä sopii laboratoriokokeeseen. Jos virran suunta käännettäisiin, voima osoittaisi alaspäin ja langat kiristyisivät: jännitys olisi silloin kaksinkertainen painoon verrattuna.
+**Järkevyys:** Muutaman ampeerin virta riittää kannattelemaan kevyen tangon, mikä sopii laboratoriokokeeseen. Jos virran suunta käännettäisiin, voima osoittaisi alaspäin ja langat kiristyisivät: lankojen yhteinen jännitysvoima olisi silloin kaksinkertainen tangon painoon verrattuna.
 
 ## fy7-4-L3-02
 **Annettu:** kiskojen etäisyys $r = 0{,}30\,\text{m}$, virrat $I_1 = I_2 = 20\,\text{kA}$ vastakkaisiin suuntiin, tarkasteltava pituus $l = 1{,}0\,\text{m}$, $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
@@ -178,7 +178,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Muunnokset:** $m = 2{,}7\,\text{g} = 2{,}7 \cdot 0{,}001\,\text{kg} = 0{,}0027\,\text{kg}$ ja $B = 53\,\mu\text{T} = 53 \cdot 10^{-6}\,\text{T}$. Lopuksi $1\,\text{kA} = 1000\,\text{A}$.
 **Sijoitus:** $I = \dfrac{0{,}0027\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{1{,}0\,\text{m} \cdot 53 \cdot 10^{-6}\,\text{T} \cdot \cos 74^\circ} = \dfrac{0{,}026487\,\text{N}}{1{,}4609 \cdot 10^{-5}\,\text{T}\cdot\text{m}} = 1813\,\text{A} = 1{,}813\,\text{kA}$
 **Vastaus:** $1{,}8\,\text{kA}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Tarvittava virta on valtava: ohut lanka sulaisi siinä heti. Tulos osoittaa, kuinka heikko Maan magneettikenttä on, noin $0{,}05\,\text{mT}$, verrattuna laboratoriomagneetin kymmenesosaan teslaa. Kompassineula kääntyy silti, koska se on magneetti eikä virtajohdin.
+**Järkevyys:** Tarvittava virta on valtava: ohut lanka sulaisi siinä heti. Tulos osoittaa, kuinka heikko Maan magneettikenttä on, noin $0{,}05\,\text{mT}$, verrattuna laboratoriomagneetin kenttään, joka on noin kymmenesosa teslaa. Kompassineula kääntyy silti, koska se on magneetti eikä virtajohdin.
 
 ## fy7-4-L3-04
 **Annettu:** kiskojen väli (tangon kentässä oleva pituus) $l = 12\,\text{cm}$, tangon massa $m = 45\,\text{g}$, pystysuora kenttä, liukukitka vakio; taulukon pisteet $(I;\ a)$: $(4{,}0\,\text{A};\ 1{,}8\,\text{m/s}^2)$, $(6{,}0\,\text{A};\ 3{,}6\,\text{m/s}^2)$, $(8{,}0\,\text{A};\ 5{,}6\,\text{m/s}^2)$, $(10{,}0\,\text{A};\ 7{,}3\,\text{m/s}^2)$ ja $(12{,}0\,\text{A};\ 9{,}3\,\text{m/s}^2)$; $g = 9{,}81\,\text{m/s}^2$
@@ -210,7 +210,7 @@ b) Leijuminen on vakaata pystysuunnassa: jos ylempi johdin nousee, etäisyys $r$
 
 Perustelu: voima on kohtisuorassa virtaa ja kenttää vastaan, ja oikean käden sääntö antaa sen suunnan. Ajatus, että johdin liikkuisi kenttäviivojen suuntaan kohti etelänapaa, on virhekäsitys, jossa virtajohdinta ajatellaan rautakappaleen tavoin.
 
-Kuparin ferromagneettisuuden puuttuminen on tosi, mutta se selittää vain sen, ettei virratonta johdinta vedetä. Elektronit liikkuvat kyllä ylöspäin, mutta niiden negatiivinen varaus kääntää voiman takaisin, joten tulos on sama kuin säännöstä suoraan virran suunnalla. Jos virran suunta käännetään, johdin heilahtaa poispäin katsojasta.
+On totta, ettei kupari ole ferromagneettista, mutta se selittää vain, miksi magneetti ei vedä virratonta johdinta. Elektronit liikkuvat kyllä ylöspäin, mutta niiden negatiivinen varaus kääntää voiman takaisin, joten tulos on sama kuin silloin, kun sääntöä käytetään suoraan virran suuntaan. Jos virran suunta käännetään, johdin heilahtaa poispäin katsojasta.
 
 ## fy7-4-L2-09
 **Annettu:** virta $I = 6{,}0\,\text{A}$, kentässä olevan johtimen pituus $l = 25\,\text{cm}$; kuvaajassa voima $F$ johtimen ja kentän välisen kulman $\alpha$ funktiona

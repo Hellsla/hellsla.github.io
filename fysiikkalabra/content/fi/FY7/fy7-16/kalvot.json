@@ -51,7 +51,7 @@
      "left": [
        {"p": "Vastaanotinkäämissä on $14$ kierrosta, ja laturin taajuus on $120\\,\\text{kHz}$. Vuo vaihtelee sinimuotoisesti.", "f": false},
        {"p": "**a)** Yhden kierroksen läpi kulkevan vuon huippuarvo on $0{,}55\\,\\mu\\text{Wb}$. Mikä on jännitteen huippuarvo?", "f": false},
-       {"p": "**b)** Puhelin siirtyy sivuun, ja vuon huippuarvo on enää $0{,}20\\,\\mu\\text{Wb}$. Mikä on huippuarvo nyt?", "f": false}
+       {"p": "**b)** Puhelin siirtyy sivuun, ja vuon huippuarvo on enää $0{,}20\\,\\mu\\text{Wb}$. Mikä on jännitteen huippuarvo nyt?", "f": false}
      ],
      "right": [{"fig": "kalvo/rx", "crop": "60 5 480 490", "f": false}]},
 
@@ -83,7 +83,7 @@
        {"p": "Sama liesi, sama kela. Teräskattilassa vesi kiehuu, alumiinikattilalla liesi ei yleensä edes käynnisty.", "f": false},
        {"p": "**Teräs:** ferromagneettinen pohja vahvistaa ja kokoaa kenttää.", "f": "fe"},
        {"p": "Virta kulkee ohuessa pintakerroksessa: $R$ on suuri, ja pohja lämpenee nopeasti.", "f": "fe"},
-       {"p": "**Alumiini:** johtaa hyvin, $R$ jää pieneksi ja lämpenemistä tulee vähän.", "f": "al"}
+       {"p": "**Alumiini:** johtaa hyvin, $R$ jää pieneksi ja pohja lämpenee vain vähän.", "f": "al"}
      ],
      "right": [{"fig": "kalvo/pans", "f": false}],
      "notes": "Periaate ei vaadi ferromagneettisuutta: myös muut johteet lämpenevät, jos laite on suunniteltu niille."},

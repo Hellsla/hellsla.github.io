@@ -4,7 +4,7 @@
  "variantit": {
   "huippu": {
    "tilanne": {
-    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$ homogeenisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
    },
    "kysymys": "Mikä on jännitteen huippuarvo?",
    "ratkaisu": [
@@ -14,13 +14,13 @@
     "**Muunnokset.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
     "**Sijoitus.** $e_0={{N}}\\cdot{{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot2\\pi\\cdot{{f}}\\,\\text{Hz}$",
     "**Vastaus.** $e_0={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Huippuarvo kasvaa, kun kierroksia, kenttää, pinta-alaa tai pyörimistaajuutta lisätään."
+    "**Järkevyys.** Huippuarvo kasvaa, kun kierrosten lukumäärää, magneettivuon tiheyttä, pinta-alaa tai pyörimistaajuutta suurennetaan."
    ],
    "kuva_alt": "Generaattorin periaate: suorakulmainen silmukka pyörii magneetin napojen välissä. Liukurenkaat ja harjat johtavat virran lamppuun."
   },
   "tehollinen": {
    "tilanne": {
-    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$ homogeenisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
    },
    "kysymys": "Mikä on jännitteen tehollinen arvo?",
    "ratkaisu": [

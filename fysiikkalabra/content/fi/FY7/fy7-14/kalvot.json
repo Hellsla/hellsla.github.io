@@ -80,7 +80,7 @@
        {"p": "Punaista ja violettia heijastuu: kalvo näyttää **purppuralta**."}
      ],
      "right": [{"fig": "kalvo/bands", "f": false}],
-     "notes": "Kukin väriraita on kohta, jossa kalvo on yhtä paksu. Kuvan kirkkautta on vahvistettu."},
+     "notes": "Kukin väriraita kulkee pitkin kohtia, joissa kalvo on yhtä paksu. Kuvan kirkkautta on vahvistettu."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Saippuakuplan seinämä", "box": "Esimerkki 1", "pen": false, "cols": "c46",
      "left": [

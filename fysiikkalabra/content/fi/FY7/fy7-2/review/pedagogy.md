@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6ef5330d3241dcfe
+CONTENT-HASH: c3f734c93b90c52a
 
 ## Blocking
+(none)
 
 ## Polish
-
+(none)
 
 ## Checked
-- batch delta review: the conclusion prompt now asks whether the values are model or measured values, matching the model answer and the fourth criterion; clear Finnish.
+batch delta review of the 121.8 language corrections: ratio phrasings, radius comparison, summary bullets and past-tense criteria are natural and consistent with the models and feedback.

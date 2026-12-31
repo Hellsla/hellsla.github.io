@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3acee309c704b7ca
+CONTENT-HASH: 2a7f2f82ca04d365
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi/FY7/fy7-1/lesson.md:116 — "se poikkeaa itään nykyään Etelä-Suomessa noin 10°" has awkward word order — "se poikkeaa Etelä-Suomessa nykyään noin 10° ja Lapissa noin 15° itään".
 
 ## Checked
-batch delta review: "Selitä taulukoidesi avulla" matches the two experiments' measurements; "pohjois–etelä-suuntaan" and the shortened Periaate sentence are clear; the redrawn two-magnets check figure keeps an empty null point and curving lines, so the task and feedback still hold and nothing marks the answer.
+batch delta review of the 121.8 language corrections: changed hook question, experiment intro, ratio wording, past-tense criteria and lesson sentences are clear and agree with their model answers.

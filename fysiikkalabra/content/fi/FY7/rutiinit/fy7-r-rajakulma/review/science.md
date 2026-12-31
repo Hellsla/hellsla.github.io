@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d47b7e5217a4bf97
+CONTENT-HASH: 2d7a668ecb2431c8
 
 ## Blocking
 None.
 
 ## Polish
-- kerroin-sin feedback: the reciprocal follows from n₂ = 1.00, not "koska n₁ > 1" (round 1).
+None.
 
 ## Checked
-- Stage 7 now uses the ratio n₂/n₁ in three languages: right, since sin α = n₂/n₁ increases with the angle. No "ero" sentence is left.
-- Neutral template unchanged, so the round 1 recomputation (12 tests, 36 rows, 0 differences) stands.
+batch delta review of the 121.8 language corrections: the feedback (ratio is the sine, angle by arcsin) is right.

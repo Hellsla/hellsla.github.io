@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d47b7e5217a4bf97
+CONTENT-HASH: 2d7a668ecb2431c8
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] variant `kulma`: with two liquids the upper medium is still white like air; label the media n_1, n_2.
+None.
 
 ## Checked
-- Delta: diff from 9169e7d3; {fi,en,fi-easy}-fy7-r-rajakulma.png (360 px, solutions open).
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 34307d8ba114d098
+CONTENT-HASH: d95640cccac7527c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] figure: the length dimension line has no label l.
-- [Minor] for science: "Kenttä on millitesloja" and values below 1 mT.
+None.
 
 ## Checked
-- caps/fi-fy7-r-kaami.png (360 px, solution open, all variants); delta after the previous PASS.
-- Hash same at start and end.
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

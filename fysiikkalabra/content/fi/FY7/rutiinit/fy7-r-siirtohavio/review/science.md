@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 30db7b98ed522c20
+CONTENT-HASH: 9d38b9ebd5031e3b
 
 ## Blocking
 None.
 
 ## Polish
-- virta, Järkevyys: "pitää virran pienenä" covers currents up to 488 A; "pienempänä kuin matalalla jännitteellä" would hold in every row.
+None.
 
 ## Checked
-- Earlier blocking 1 fixed: all 300 values of havio-nelio recomputed as R·I in kW (row 0000: 0.197): agree.
-- The formula line now joins the two equations with "ja": correct.
-- All 600 rows recomputed again: agree. Loss at most 2.5 % of the sent power.
+batch delta review of the 121.8 language corrections: "verrannollinen virran neliöön" agrees with P_h = RI²; the energy wording follows the guardrail.

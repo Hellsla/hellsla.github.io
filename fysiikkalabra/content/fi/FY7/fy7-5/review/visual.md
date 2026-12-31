@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b690405b3b7325f6
+CONTENT-HASH: dc4ffdb21b9368bc
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: sim-390, listed figures, fig-row-1280, sim with v = 0,20 m/s at 390/1280, split theory paragraphs at 390; text from the diff.
+batch delta review of the 121.8 language corrections, final round: the changed sentence in review-batch/kierros3.diff only, judged as text (captures from the previous round, not remade).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

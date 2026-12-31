@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 74f25b111f73d9a0
+CONTENT-HASH: 22166ea8d0bb03f7
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md card 9-16 — with the task reference removed, "pizzauunin holvin huippu" comes without context — add "(vrt. pizzauunin holvi)" after naming what it is, or drop the comparison.
+- [Minor] (outside changed rows) solutions.md, the celsius error task, Järkevyys — "lämpötilaa $1500$ eikä $1773{,}15$" lacks units; write $1500\,\text{K}$ and $1773{,}15\,\text{K}$.
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-9.html with the solutions open (changed steps only).
-- Cards: 9-6, 9-16, 9-17, 9-25; wrong-option feedback rendered in 9-10.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+- batch delta review of the 121.8 language corrections: diff read; tasks and solutions L2-1280-5 and L2-1280-6.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: aab42fceb4aabe6c
+CONTENT-HASH: 813ff11238730e0e
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:326 (`koe-maa`) — the model answer covers only the choice "vary I", although step 7 now names the distance too — add one sentence: if r is varied, tan θ is plotted against 1/r.
-- inquiry.json:326 (`koe-maa`) — "Pienellä etäisyydellä … $5\,\%$" for a 1 mm error is the value at r = 2.0 cm; with the new range it is 2 % at 5 cm — name the distance.
+None.
 
 ## Checked
-- batch delta review: step 7 and the three criteria judged. Range 2–5 cm recomputed with B_h = 14 µT and I = 2 A: θ = 55°, 44°, 36°, 30° at 2, 3, 4, 5 cm, inside the recommended 30°–60°; the long-wire formula is at most 3 % high for a 40 cm wire; a return wire at 50 cm changes the field by at most 4–10 %, as the model answer says (larger at larger r). Example data unchanged and right (13.7, 14.8, 14.5, 14.5 µT; k = 0.688 1/A). The criteria keep their content and match the task. Hash identical at the start and the end.
+batch delta review of the 121.8 language corrections: every changed row read against the old one and the guardrails; on-axis coil formula recomputed: 4.67, 2.46, 1.25 mT in the middle, 2.41 at 5 cm, 1.25 at the end; 93, 98 and 99.5 % of the long-coil value. The pole of end P is right. One correct option in every choice.

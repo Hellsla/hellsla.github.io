@@ -40,7 +40,7 @@
  "virheet": {
   "aika-ei-2pi": "Kierroksen pituus on $2\\pi r$, joten kaavassa tarvitaan $2\\pi$.",
   "aika-pi": "Radan pituus on $2\\pi r$, ei $\\pi r$.",
-  "taajuus-ei-2pi": "Taajuudessa jaetaan luvulla $2\\pi m$: $2\\pi$ kuuluu kierroksen pituuteen.",
+  "taajuus-ei-2pi": "Taajuuden kaavassa jaetaan lausekkeella $2\\pi m$: $2\\pi$ kuuluu kierroksen pituuteen.",
   "taajuus-pi": "Radan pituus on $2\\pi r$, ei $\\pi r$."
  }
 }

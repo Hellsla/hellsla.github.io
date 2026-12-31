@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a10dd7cfc4650e00
+CONTENT-HASH: dcf76dad659a1a9f
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] figure shows both current cases although the numeric tasks state neither.
-- [Minor] numeric "Sijoitus": wrapped fractions are tight; add row space.
+- [Minor] variants `voima` and `etaisyys`, Sijoitus at 390 px (unchanged row) — the denominator $2\pi$ collides with the numerator of the fraction on the wrapped line below — fix the row spacing in the shared calculation component.
 
 ## Checked
-- caps/fi-fy7-r-kaksi-johdinta.png (solution open, all variants): the 4π·10⁻⁷ constant renders, no clipping.
-- Delta round 3; hash same at start and end.
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

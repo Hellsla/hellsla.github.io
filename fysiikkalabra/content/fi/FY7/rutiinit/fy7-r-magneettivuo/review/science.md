@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a19a0c8c8017effc
+CONTENT-HASH: 8794c32f36acd643
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy kulma still does not explain normaali, although the other two variants do.
+None.
 
 ## Checked
-- The uniform field is now stated in every variant (vuo, kentta, kulma) in fi, en and fi-easy.
-- Neutral template unchanged, so the round 1 recomputation (12 tests, 57 rows, 0 differences) stands.
+batch delta review of the 121.8 language corrections: "homogeeninen" and the new description of flux, with only the perpendicular component counting, agree with Φ = BA cos α in all three variants.

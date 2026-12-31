@@ -8,12 +8,12 @@ Vaihtoehto, jossa kappaleet ovat pelkkiä napoja, tulee käsityksestä, että na
 ### b)
 **Perustelu:** Pitkän käämin sisällä $$\begin{aligned} B &= \mu_0 \dfrac{N}{l} I \\ &= 4\pi \cdot 10^{-7}\,\text{Tm/A} \\ &\cdot \dfrac{500}{0{,}250\,\text{m}} \cdot 1{,}20\,\text{A} \\ &\approx 3{,}02\,\text{mT} \end{aligned}$$.
 
-Vastaus $0{,}754\,\text{mT}$ jättää pituuden pois, $30{,}2\,\mu\text{T}$ käyttää pituutta senttimetreinä, ja $6{,}03\,\mu\text{T}$ jättää kierrosluvun pois.
+Vastaus $0{,}754\,\text{mT}$ saadaan, jos pituus jätetään pois, $30{,}2\,\mu\text{T}$, jos pituus sijoitetaan senttimetreinä, ja $6{,}03\,\mu\text{T}$, jos kierrosluku jätetään pois.
 
 ### c)
 **Perustelu:** Johdin, jossa kulkee virta $I_1$, aiheuttaa etäisyydellä $r$ olevan toisen johtimen (virta $I_2$) kohdalle kentän $B = \tfrac{\mu_0 I_1}{2\pi r}$, ja voima johdinpituutta kohti on $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. Voima on verrannollinen virtaan $I_1$ ja kääntäen verrannollinen etäisyyteen $r$ (ei sen neliöön), joten kaksinkertainen virta ja kaksinkertainen etäisyys kumoavat toisensa: voima pysyy $F$:nä.
 
-Vaihtoehto $F/2$ syntyy, jos voiman luullaan riippuvan etäisyyden neliöstä kuten pistevarausten välillä, ja $2F$ jos etäisyyden vaikutus unohdetaan.
+Vaihtoehto $F/2$ syntyy, jos voiman luullaan riippuvan etäisyyden neliöstä kuten pistevarausten välillä, ja $2F$, jos etäisyyden vaikutus unohdetaan.
 
 ### d)
 **Perustelu:** Indusoituva jännite on $|e| = N\tfrac{\Delta\Phi}{\Delta t}$, ja hetki $4{,}5\,\text{s}$ on jaksolla $4{,}0\,\text{s}$–$5{,}5\,\text{s}$, jolla vuo pienenee $0{,}6\,\text{mWb}$ ajassa $1{,}5\,\text{s}$. Siis $|e| = 200 \cdot \tfrac{0{,}6 \cdot 10^{-3}\,\text{Wb}}{1{,}5\,\text{s}} = 0{,}08\,\text{V}$. Arvo $0{,}06\,\text{V}$ on ensimmäisen jakson ($0$–$2\,\text{s}$) jännite, ja $0{,}12\,\text{V}$ saadaan, kun aikaväli unohdetaan ($200 \cdot 0{,}6\,\text{mWb}$). Arvo $0{,}40\,\text{mV}$ on vuon muutosnopeus $\tfrac{0{,}6\,\text{mWb}}{1{,}5\,\text{s}}$ ilman kierroslukua $200$.
@@ -24,29 +24,29 @@ Vaihtoehto $F/2$ syntyy, jos voiman luullaan riippuvan etäisyyden neliöstä ku
 Muovi on eriste, joten siinä pyörrevirtoja ei synny ja magneetti putoaa lähes vapaasti. Kupari ei ole ferromagneettista: magneetti ei vedä sitä puoleensa. Hitaasti putoavaan magneettiin vaikuttava ilmanvastus on pieni, joten se ei selitä eroa. Magneetti ei myöskään varaudu.
 
 ### f)
-**Perustelu:** Ensimmäinen suodin päästää läpi vain yhden suunnan mukaisesti polarisoituneen valon, ja toinen, siihen nähden kohtisuorassa oleva suodin pysäyttää sen. Kun väliin asetetaan $45^\circ$ kulmassa oleva suodin, se päästää läpi ensimmäisen suotimen valon komponentin, joka on sen läpäisysuunnassa, ja läpäissyt valo on polarisoitunut tämän suotimen suuntaan. Tällä valolla on komponentti myös viimeisen suotimen läpäisysuunnassa, joten osa valosta pääsee läpi, vaikka intensiteetti on pienempi kuin alussa. Suodin ei siis vain vaimenna: se muuttaa polarisaation suuntaa.
+**Perustelu:** Ensimmäinen suodin päästää läpi vain yhden suunnan mukaisesti polarisoituneen valon, ja toinen, siihen nähden kohtisuorassa oleva suodin pysäyttää sen. Kun väliin asetetaan $45^\circ$:n kulmassa oleva suodin, se päästää läpi ensimmäisen suotimen valon komponentin, joka on sen läpäisysuunnassa, ja läpäissyt valo on polarisoitunut tämän suotimen suuntaan. Tällä valolla on komponentti myös viimeisen suotimen läpäisysuunnassa, joten osa valosta pääsee läpi, vaikka intensiteetti on pienempi kuin alussa. Suodin ei siis vain vaimenna: se muuttaa polarisaation suuntaa.
 
-Vaihtoehto, jossa valo pääsee täysin läpi, unohtaa, että jokainen suodin pysäyttää suuntaansa vastaan kohtisuoran komponentin. Vaihtoehto, jossa suodin kääntää polarisaation takaisin, ei pidä paikkaansa, koska läpäissyt valo on polarisoitunut keskimmäisen suotimen suuntaan eikä ensimmäisen.
+Valo ei voi päästä läpi vaimentumatta, koska jokainen suodin pysäyttää läpäisysuuntaansa vastaan kohtisuoran komponentin. Vaihtoehto, jossa suodin kääntää polarisaation takaisin, ei pidä paikkaansa, koska läpäissyt valo on polarisoitunut keskimmäisen suotimen suuntaan eikä ensimmäisen.
 
 ### g)
-**Perustelu:** Samalla teholla $P = UI$ virta on $I = P/U$, joten kymmenkertainen jännite tarkoittaa kymmenesosaa virrasta. Häviöteho on $P_\text{h} = RI^2$, joten se pienenee $10^2 = 100$-kertaisesti eli sadasosaan.
+**Perustelu:** Samalla teholla $P = UI$ virta on $I = P/U$, joten kymmenkertainen jännite tarkoittaa kymmenesosaa virrasta. Häviöteho on $P_\text{h} = RI^2$, joten se jaetaan luvulla $10^2 = 100$ eli pienenee sadasosaan.
 
 Kymmenesosa tulee, kun virran neliöllistä vaikutusta ei huomioida. Häviöteho ei voi kasvaa, koska jännitteen nosto pienentää virtaa; kasvu syntyisi, jos virheellisesti käytettäisiin kaavaa $P_\text{h} = U^2/R$ johdon yli olevalle koko jännitteelle.
 
 ### h)
 **Perustelu:** Snellin lain mukaan $n_1 \sin\alpha_1 = n_2 \sin\alpha_2$, joten $$\begin{aligned} \sin\alpha_2 &= \dfrac{n_1}{n_2}\sin\alpha_1 \\ &= \dfrac{1{,}000}{1{,}333} \cdot \sin 45{,}0^\circ \approx 0{,}5305 \end{aligned}$$ ja $\alpha_2 \approx 32{,}0^\circ$. Vedessä valo kulkee hitaammin, joten säde taittuu normaaliin päin.
 
-Vastaus $33{,}8^\circ$ jakaa kulman eikä sen siniä, $45{,}0^\circ$ olettaa, ettei säde taitu, ja $70{,}5^\circ$ on laskettu taitekertoimet väärin päin.
+Vastaus $33{,}8^\circ$ saadaan, jos taitekertoimella jaetaan kulma eikä sen siniä, $45{,}0^\circ$, jos oletetaan, ettei säde taitu, ja $70{,}5^\circ$, jos taitekertoimet sijoitetaan väärin päin.
 
 ### i)
-**Perustelu:** Kokonaisheijastus ytimestä kuoreen alkaa rajakulmasta $\alpha_\text{r}$, jolle $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, joten $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulmassa $76^\circ$ kulma on rajakulmaa suurempi, ja valo heijastuu kokonaan; kulmassa $70^\circ$ se on pienempi, ja osa valosta taittuu kuoreen.
+**Perustelu:** Kokonaisheijastus ytimestä kuoreen alkaa rajakulmasta $\alpha_\text{r}$, jolle $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, joten $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulma $76^\circ$ on rajakulmaa suurempi, joten valo heijastuu kokonaan; kulma $70^\circ$ on rajakulmaa pienempi, joten osa valosta taittuu kuoreen.
 
-Tiheämmästä aineesta tuleminen on välttämätön mutta ei riittävä ehto, joten väite kummastakin kulmasta ei toimi. Pienempi kulma ei lisää kokonaisheijastusta: päinvastoin.
+Tiheämmästä aineesta tuleminen on välttämätön mutta ei riittävä ehto, joten väite, että valo heijastuu kokonaan molemmissa tapauksissa, on väärä. Pienempi kulma ei lisää kokonaisheijastusta: päinvastoin.
 
 ### j)
-**Perustelu:** Ilmasta tiheämpään aineeseen heijastuessa aalto vaihtaa vaihetta puoli aallonpituutta, mutta kalvon takapinnalla (kalvosta ilmaan) vaihe ei muutu. Kun kalvo on paljon aallonpituutta ohuempi, matkaero on lähes nolla, joten kahdesta pinnasta heijastuneet aallot ovat vastakkaisissa vaiheissa ja kumoavat toisensa kaikilla aallonpituuksilla: reuna on musta.
+**Perustelu:** Kun ilmassa kulkeva aalto heijastuu optisesti tiheämmän aineen pinnasta, sen vaihe kääntyy, mikä vastaa puolen aallonpituuden matkaeroa. Kalvon takapinnasta (kalvon ja ilman rajasta) heijastuvan aallon vaihe ei muutu. Kun kalvo on paljon aallonpituutta ohuempi, matkaero on lähes nolla, joten kahdesta pinnasta heijastuneet aallot ovat vastakkaisissa vaiheissa ja kumoavat toisensa kaikilla aallonpituuksilla: reuna on musta.
 
-Kalvo ei absorboi valoa; sen läpi valo kulkee ja kumoutuu vain heijastuksessa. Vaihtoehto, jossa kumoutuminen vaatii paksuutta $\tfrac{\lambda}{2}$, on väärä: yhden vaihekäännön vuoksi heijastus on voimakkain paksuudella $\tfrac{\lambda}{4n}$, ja paksuudella $\tfrac{\lambda}{2n}$ matkaero $2nd = \lambda$ kumoaa vain sen aallonpituuden, ei kaikkia; reuna on kuitenkin paljon ohuempi kuin aallonpituus.
+Kalvo ei absorboi valoa; valo kulkee sen läpi, ja vain heijastuneet aallot kumoavat toisensa. Vaihtoehto, jossa kumoutuminen vaatii paksuutta $\tfrac{\lambda}{2}$, on väärä: yhden vaihekäännön vuoksi heijastus on voimakkain paksuudella $\tfrac{\lambda}{4n}$, ja paksuudella $\tfrac{\lambda}{2n}$ matkaero $2nd = \lambda$ kumoaa vain sen aallonpituuden, ei kaikkia; reuna on kuitenkin paljon ohuempi kuin aallonpituus.
 
 ### Yleisiä virheitä
 - Luullaan, että magneetin navat voi erottaa sahaamalla (a).
@@ -134,13 +134,13 @@ Kalvo ei absorboi valoa; sen läpi valo kulkee ja kumoutuu vain heijastuksessa. 
 ### b)
 **Annettu:** $B = 0{,}80\,\text{mT}$, kuvaaja kohdasta a
 **Kysytty:** elektronin ominaisvaraus $e / m_\text{e}$
-**Periaate:** Jännite $U$ antaa elektronille liike-energian, ja magneettinen voima toimii ympyräliikkeen keskeisvoimana. Yhdistämällä nämä saadaan $r^2$ jännitteen suoraksi funktioksi, jolloin suoran kulmakerroin kertoo ominaisvarauksen.
+**Periaate:** Jännite $U$ antaa elektronille liike-energian, ja magneettinen voima toimii ympyräliikkeen keskeisvoimana. Yhdistämällä nämä saadaan $r^2$ jännitteen lineaarisena funktiona, jolloin suoran kulmakerroin kertoo ominaisvarauksen.
 **Kuvaajan lukeminen:** Suoralta luetaan kaukana toisistaan olevat pisteet $(80\,\text{V};\ 1{,}4 \cdot 10^{-3}\,\text{m}^2)$ ja $(240\,\text{V};\ 4{,}3 \cdot 10^{-3}\,\text{m}^2)$.
 **Kaava:** $$\begin{aligned} eU &= \tfrac{1}{2} m_\text{e} v^2 \\ F_\text{m} &= |q| v B \sin 90^\circ = evB \\ evB &= \dfrac{m_\text{e} v^2}{r} \\ v &= \sqrt{\dfrac{2eU}{m_\text{e}}} \\ r &= \dfrac{m_\text{e} v}{eB} \\ r^2 &= \dfrac{m_\text{e}^2 v^2}{e^2 B^2} = \dfrac{2m_\text{e}}{eB^2}\,U \\ k &= \dfrac{2m_\text{e}}{eB^2} \\ \dfrac{e}{m_\text{e}} &= \dfrac{2}{B^2 k} \end{aligned}$$
 **Muunnokset:** $B = 0{,}80\,\text{mT} = 0{,}80 \cdot 10^{-3}\,\text{T}$. Kuvaajasta luetut $r^2$:n arvot ovat jo neliömetreinä, ja kerroin $10^{-3}$ pidetään laskussa mukana.
 **Sijoitus:** $k = \dfrac{(4{,}3 - 1{,}4) \cdot 10^{-3}\,\text{m}^2}{(240 - 80)\,\text{V}} = 1{,}81 \cdot 10^{-5}\,\text{m}^2/\text{V}$, ja $B^2 = (0{,}80 \cdot 10^{-3}\,\text{T})^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, joten $$\begin{aligned} B^2 k &= 6{,}4 \cdot 10^{-7}\,\text{T}^2 \\ &\cdot 1{,}81 \cdot 10^{-5}\,\text{m}^2/\text{V} \\ &= 1{,}16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V} \end{aligned}$$ ja $\dfrac{e}{m_\text{e}} = \dfrac{2}{1{,}16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $\approx 1{,}7 \cdot 10^{11}\,\text{C/kg}$
 **Vastaus:** Elektronin ominaisvaraus on noin $1{,}7 \cdot 10^{11}\,\text{C/kg}$ (pienimmän neliösumman sovitus antaa $1{,}74 \cdot 10^{11}\,\text{C/kg}$, jota käytetään c-kohdassa).
-**Järkevyys:** Arvo on lähellä tunnettua $1{,}76 \cdot 10^{11}\,\text{C/kg}$. Yksikkö $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ on sama kuin $\text{C/kg}$. Ratasäde on noin $6{,}6\,\text{cm}$, kun jännite on $240\,\text{V}$. Se on tavallinen laboratoriokokoluokka.
+**Järkevyys:** Arvo on lähellä tunnettua $1{,}76 \cdot 10^{11}\,\text{C/kg}$. Yksikkö $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ on sama kuin $\text{C/kg}$. Ratasäde on noin $6{,}6\,\text{cm}$, kun jännite on $240\,\text{V}$. Tämän kokoinen rata mahtuu tavalliseen laboratoriolaitteeseen.
 
 ### c)
 **Annettu:** viisi pistettä virhepalkkeineen, $B = 0{,}80\,\text{mT}$, $e / m_\text{e} \approx 1{,}74 \cdot 10^{11}\,\text{C/kg}$
@@ -151,8 +151,8 @@ Kalvo ei absorboi valoa; sen läpi valo kulkee ja kumoutuu vain heijastuksessa. 
 **Sijoitus:** Jyrkin suora kulkee pisteiden $(80\,\text{V};\ 1{,}368 \cdot 10^{-3}\,\text{m}^2)$ ja $(200\,\text{V};\ 3{,}599 \cdot 10^{-3}\,\text{m}^2)$ kautta (kulmakerroin $1{,}859 \cdot 10^{-5}\,\text{m}^2/\text{V}$), loivin pisteiden $(80\,\text{V};\ 1{,}520 \cdot 10^{-3}\,\text{m}^2)$ ja $(240\,\text{V};\ 4{,}224 \cdot 10^{-3}\,\text{m}^2)$ kautta ($1{,}690 \cdot 10^{-5}\,\text{m}^2/\text{V}$).
 
 Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{min} = \dfrac{2}{1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1{,}68 \cdot 10^{11}\,\text{C/kg}$. Loivimmalle suoralle $B^2 k = 1{,}082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{max} = 1{,}85 \cdot 10^{11}\,\text{C/kg}$, joten $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1{,}849 - 1{,}681) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0{,}084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$
-**Vastaus:** $(1{,}74 \pm 0{,}08) \cdot 10^{11}\,\text{C/kg}$. Ominaisvarauksen $e / m_\text{e}$ tunnettu arvo $1{,}759 \cdot 10^{11}\,\text{C/kg}$ kuuluu väliin, joten mittaus on sopusoinnussa.
-**Järkevyys:** Suhteellinen epävarmuus on noin $5\,\%$, mikä sopii säteen lukuepävarmuuteen $\pm 1\,\text{mm}$ eli $2$–$3\,\%$ ja sen neliöintiin.
+**Vastaus:** $(1{,}74 \pm 0{,}08) \cdot 10^{11}\,\text{C/kg}$. Ominaisvarauksen $e / m_\text{e}$ tunnettu arvo $1{,}759 \cdot 10^{11}\,\text{C/kg}$ on tällä välillä, joten mittaustulos on sopusoinnussa tunnetun arvon kanssa.
+**Järkevyys:** Suhteellinen epävarmuus on noin $5\,\%$, mikä sopii säteen lukemaepävarmuuteen $\pm 1\,\text{mm}$ eli $2$–$3\,\%$ ja sen neliöintiin.
 
 ### d)
 **Kysytty:** miksi rata on ympyrä ja miksi nopeuden suuruus ei muutu
@@ -179,7 +179,7 @@ Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}
 **Muunnokset:** Ei tarvita; kaikki ovat SI-yksiköissä.
 **Sijoitus:** $e = 2{,}5\,\text{m/s} \cdot 0{,}40\,\text{T} \cdot 0{,}30\,\text{m} = 0{,}30\,\text{V}$
 **Vastaus:** Sauvaan indusoituu jännite $0{,}30\,\text{V}$ (kaksi merkitsevää numeroa, kuten lähtötiedoissa).
-**Järkevyys:** Yksikkö $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, ja pienillä nopeuksilla ja kentillä jännite on muutaman kymmenesosavoltin luokkaa.
+**Järkevyys:** Yksikkö $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, ja pienillä nopeuksilla ja kentillä jännite on voltin kymmenesosien luokkaa.
 
 ### b)
 **Kysytty:** virran suunta sauvassa
@@ -191,7 +191,7 @@ Sama saadaan voimasta sauvan varauksiin: $\overline{v}$ oikealle ja $\overline{B
 ### c)
 **Annettu:** $e = 0{,}30\,\text{V}$, $R = 0{,}60\,\Omega$, $l = 0{,}30\,\text{m}$, $B = 0{,}40\,\text{T}$, $v = 2{,}5\,\text{m/s}$
 **Kysytty:** virta $I$, magneettinen voima $F$ ja vetoteho $P$
-**Periaate:** Virta syntyy kohdan a jännitteestä vastuksen läpi. Virrallinen sauva magneettikentässä kokee voiman, ja vakionopeudella vetävä voima on yhtä suuri kuin se. Voima kertaa nopeus antaa vetotehon.
+**Periaate:** Kohdan a jännite saa virran kulkemaan vastuksen läpi. Magneettikentässä olevaan virralliseen sauvaan kohdistuu magneettinen voima, ja kun nopeus on vakio, vetävä voima on yhtä suuri kuin magneettinen voima. Vetoteho on vetävän voiman ja nopeuden tulo.
 **Kaava:** $$\begin{aligned} I &= \dfrac{e}{R} \\ F &= IlB\sin 90^\circ = IlB = \dfrac{e\,lB}{R} \\ P &= Fv = \dfrac{e\,lBv}{R} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $I = \dfrac{0{,}30\,\text{V}}{0{,}60\,\Omega} = 0{,}50\,\text{A}$, $F = 0{,}50\,\text{A} \cdot 0{,}30\,\text{m} \cdot 0{,}40\,\text{T} = 0{,}060\,\text{N}$ ja $P = 0{,}060\,\text{N} \cdot 2{,}5\,\text{m/s} = 0{,}15\,\text{W}$
@@ -201,7 +201,7 @@ Sama saadaan voimasta sauvan varauksiin: $\overline{v}$ oikealle ja $\overline{B
 ### d)
 **Kysytty:** miksi virran suunta ei voi olla päinvastainen ja mihin vetoteho päätyy
 **Periaate:** Energian säilyminen: sähköenergiaa ei voi syntyä tyhjästä.
-**Mallivastaus:** Jos virta kulkisi päinvastaiseen suuntaan, magneettinen voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi, vuon muutos ja jännite kasvaisivat ja virta kasvaisi lisää: sauva saisi liike-energiaa ja vastus sisäenergiaa ilman ulkoista työtä, mikä rikkoo energian säilymisen. Oikeassa tilanteessa sauvaan vaikuttava magneettinen voima vastustaa liikettä ja tekee sauvaan negatiivista työtä, joten vetävä voima tekee työn ja se muuttuu sähköenergiaksi.
+**Mallivastaus:** Jos virta kulkisi päinvastaiseen suuntaan, magneettinen voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi, vuon muutos ja jännite kasvaisivat ja virta kasvaisi lisää: sauva saisi liike-energiaa ja vastus sisäenergiaa ilman ulkoista työtä, mikä on ristiriidassa energian säilymislain kanssa. Oikeassa tilanteessa sauvaan vaikuttava magneettinen voima vastustaa liikettä ja tekee sauvaan negatiivista työtä, joten vetävä voima tekee työn ja se muuttuu sähköenergiaksi.
 
 Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ muuttuu vastuksessa sisäenergiaksi, joka siirtyy lämpönä ympäristöön, joten se on sama kuin vetoteho.
 
@@ -218,8 +218,8 @@ Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ mu
 
 ### a)
 **Annettu:** kuvaaja jännitteestä $e(t)$
-**Kysytty:** huippuarvo $e_0$, jakso $T$, taajuus $f$ ja tehollinen jännite $U$
-**Periaate:** Sinimuotoisen vaihtojännitteen huippuarvo ja jakso luetaan kuvaajalta. Taajuus on jakson käänteisluku, ja tehollinen jännite on huippuarvo jaettuna luvulla $\sqrt{2}$.
+**Kysytty:** huippuarvo $e_0$, jaksonaika $T$, taajuus $f$ ja tehollinen jännite $U$
+**Periaate:** Sinimuotoisen vaihtojännitteen huippuarvo ja jaksonaika luetaan kuvaajalta. Taajuus on jaksonajan käänteisluku, ja tehollinen jännite on huippuarvo jaettuna luvulla $\sqrt{2}$.
 **Kuvaajan lukeminen:** Käyrän huippu on ruudukon $15\,\text{V}$:n ja $20\,\text{V}$:n viivojen puolivälissä: $e_0 = 17{,}5\,\text{V}$. Käyrä nousee nollasta ja palaa nollaan kohdassa $12{,}5\,\text{ms}$ ja täyttää yhden jakson kohdassa $25\,\text{ms}$: $T = 25\,\text{ms}$.
 **Kaava:** $f = \dfrac{1}{T}$ ja $U = \dfrac{e_0}{\sqrt{2}}$
 **Muunnokset:** $T = 25\,\text{ms} = 0{,}025\,\text{s}$
@@ -240,19 +240,19 @@ Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ mu
 ### c)
 **Annettu:** $N_1 = 150$, $U_1 = 12{,}37\,\text{V}$ (kohdan a tulos lisänumerolla), $U_2 = 230\,\text{V}$, $P = 46\,\text{W}$
 **Kysytty:** toisiokäämin kierrosluku $N_2$ ja ensiövirta $I_1$
-**Periaate:** Ideaalisessa muuntajassa jännitteet suhtautuvat kuten kierrosluvut ja virrat käänteisesti. Toisiovirta saadaan kuorman tehosta.
+**Periaate:** Ideaalisessa muuntajassa jännitteiden suhde on sama kuin kierroslukujen suhde, ja virtojen suhde on sen käänteisluku. Toisiovirta saadaan kuorman tehosta.
 **Kaava:** $$\begin{aligned} \dfrac{U_1}{U_2} &= \dfrac{N_1}{N_2} = \dfrac{I_2}{I_1} \\ I_2 &= \dfrac{P}{U_2} \\ N_2 &= \dfrac{N_1 U_2}{U_1} \\ I_1 &= \dfrac{I_2 U_2}{U_1} = \dfrac{P}{U_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $N_2 = \dfrac{150 \cdot 230\,\text{V}}{12{,}37\,\text{V}} = 2789$, $I_2 = \dfrac{46\,\text{W}}{230\,\text{V}} = 0{,}200\,\text{A}$ ja $I_1 = \dfrac{0{,}200\,\text{A} \cdot 230\,\text{V}}{12{,}37\,\text{V}} = 3{,}72\,\text{A}$
 **Vastaus:** Toisiossa tarvitaan noin $2790$ kierrosta, ja ensiökäämin virta on noin $3{,}7\,\text{A}$.
-**Järkevyys:** Jännite nousee $18{,}6$-kertaiseksi, joten kierrosluku kasvaa saman verran ja virta on $18{,}6$-kertainen toisiovirtaan nähden. Teho $U_1 I_1 = 12{,}37\,\text{V} \cdot 3{,}72\,\text{A} = 46\,\text{W}$ on kuorman teho.
+**Järkevyys:** Jännite nousee $18{,}6$-kertaiseksi, joten toisiokäämin kierrosluku on ensiökäämin kierroslukuun verrattuna yhtä moninkertainen ja ensiövirta on $18{,}6$-kertainen toisiovirtaan verrattuna. Teho $U_1 I_1 = 12{,}37\,\text{V} \cdot 3{,}72\,\text{A} = 46\,\text{W}$ on kuorman teho.
 
 ### d)
 **Kysytty:** miksi muuntaja toimii vain vaihtovirralla ja miksi siirtojännite on suuri
-**Periaate:** Muuntaja toimii sähkömagneettisen induktion avulla, ja siirrossa häviöt ovat virran neliöllisiä.
-**Mallivastaus:** Ensiökäämin virta synnyttää rautasydämeen magneettivuon, ja toisiojännite indusoituu vuon muuttuessa. Vaihtovirran vuo muuttuu jatkuvasti, joten toisiossa on jännite. Tasavirta antaa vakiovuon, jolloin $\Delta\Phi/\Delta t = 0$ eikä toisiojännitettä synny (vain kytkentä- ja katkaisuhetkellä).
+**Periaate:** Muuntaja toimii sähkömagneettisen induktion avulla, ja siirrossa häviöteho on verrannollinen virran neliöön.
+**Mallivastaus:** Ensiökäämin virta synnyttää rautasydämeen magneettivuon, ja toisiojännite indusoituu vuon muuttuessa. Vaihtovirran vuo muuttuu jatkuvasti, joten toisiossa on jännite. Tasavirta antaa vakiovuon, jolloin $\Delta\Phi/\Delta t = 0$ eikä toisiojännitettä synny (paitsi kytkentä- ja katkaisuhetkellä).
 
-Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi, ja johdon häviöteho $P_\text{h} = RI^2$ pienenee virran neliön mukaan. Esimerkiksi jännitteen kymmenkertaistaminen pienentää häviöt sadasosaan. Vaihtovirralla jännite voidaan muuntaa voimalaitoksella ylös ja kuluttajan lähellä alas yksinkertaisella muuntajalla.
+Samalla teholla $P = UI$ virta on suuremmalla jännitteellä pienempi, ja johdon häviöteho $P_\text{h} = RI^2$ pienenee virran neliön mukaan. Esimerkiksi jännitteen kymmenkertaistaminen pienentää häviöt sadasosaan. Vaihtovirralla jännitettä voidaan nostaa voimalaitoksella ja laskea kuluttajan lähellä yksinkertaisella muuntajalla.
 
 ### Yleisiä virheitä
 - Käytetään huippuarvoa tehollisen jännitteen tilalla muuntajalaskussa (c).
@@ -265,17 +265,17 @@ Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi, ja johdon häv
 ### a)
 **Annettu:** $\lambda = 532\,\text{nm}$, $L = 1{,}500\,\text{m}$, $k = 1$, $x = 0{,}243\,\text{m}$
 **Kysytty:** hilavakio $d$
-**Periaate:** Maksimin suuntakulma saadaan suorakulmaisesta kolmiosta, jonka kateetit ovat $x$ ja $L$. Maksimi syntyy, kun matkaero vierekkäisistä raoista on kokonaisluku aallonpituuksia.
+**Periaate:** Maksimin suuntakulma saadaan suorakulmaisesta kolmiosta, jonka kateetit ovat $x$ ja $L$. Maksimi syntyy, kun vierekkäisistä raoista tulevien aaltojen matkaero on aallonpituuden monikerta.
 **Kaava:** $$\begin{aligned} \tan\theta &= \dfrac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \dfrac{k\lambda}{\sin\theta} \end{aligned}$$
 **Muunnokset:** $532\,\text{nm} = 5{,}32 \cdot 10^{-7}\,\text{m}$
 **Sijoitus:** $\tan\theta = \dfrac{0{,}243\,\text{m}}{1{,}500\,\text{m}} = 0{,}162$, joten $\theta = 9{,}20^\circ$ ja $d = \dfrac{1 \cdot 5{,}32 \cdot 10^{-7}\,\text{m}}{\sin 9{,}20^\circ} = 3{,}33 \cdot 10^{-6}\,\text{m}$
 **Vastaus:** Hilavakio on noin $3{,}33\,\mu\text{m}$ (kolme merkitsevää numeroa, kuten mittauksessa).
-**Järkevyys:** Hilavakio on muutaman aallonpituuden kokoinen, ja vastaa noin $300$ viivaa millimetriä kohti, tavallista kouluhilaa.
+**Järkevyys:** Hilavakio on muutaman aallonpituuden kokoinen ja vastaa noin $300$ viivaa millimetriä kohti, tavallista kouluhilaa.
 
 ### b)
 **Annettu:** $x = 0{,}243$, $0{,}503$ ja $0{,}822\,\text{m}$ kertaluvuilla $1$, $2$ ja $3$, $\Delta x = 2\,\text{mm}$
 **Kysytty:** hilavakio kustakin kertaluvusta, sen paras arvio ja luotettavin kertaluku
-**Periaate:** Jokaisesta maksimista voi laskea hilavakion. Lukemaepävarmuus etenee tulokseen: siirretään $x$ arvon $\pm\Delta x$ verran ja katsotaan, kuinka paljon $d$ muuttuu.
+**Periaate:** Jokaisesta maksimista voi laskea hilavakion. Lukemaepävarmuus etenee tulokseen: muutetaan etäisyyttä $x$ epävarmuuden $\pm\Delta x$ verran ja katsotaan, kuinka paljon $d$ muuttuu.
 **Kaava:** $$\begin{aligned} d\sin\theta &= k\lambda \\ \theta &= \arctan\dfrac{x}{L} \\ d &= \dfrac{k\lambda}{\sin\theta} \\ \Delta d &= \dfrac{d_{x-\Delta x} - d_{x+\Delta x}}{2} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $k = 1$: $d = 3{,}327\,\mu\text{m}$, $k = 2$: $\theta = 18{,}54^\circ$, $d = \dfrac{2 \cdot 0{,}532\,\mu\text{m}}{\sin 18{,}54^\circ} = 3{,}347\,\mu\text{m}$ ja $k = 3$: $\theta = 28{,}72^\circ$, $d = \dfrac{3 \cdot 0{,}532\,\mu\text{m}}{\sin 28{,}72^\circ} = 3{,}321\,\mu\text{m}$. Keskiarvo $\dfrac{3{,}327 + 3{,}347 + 3{,}321}{3}\,\mu\text{m} = 3{,}33\,\mu\text{m}$. Epävarmuudet ovat $\pm 27\,\text{nm}$, $\pm 12\,\text{nm}$ ja $\pm 6\,\text{nm}$ eli $0{,}8\,\%$, $0{,}4\,\%$ ja $0{,}2\,\%$.
@@ -294,10 +294,10 @@ Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi, ja johdon häv
 
 ### d)
 **Kysytty:** kuvio valkoisella valolla ja sen selitys
-**Periaate:** Maksimi syntyy, kun matkaero $d\sin\theta$ on kokonaisluku aallonpituuksia, $d\sin\theta = k\lambda$, ja suuntakulma riippuu aallonpituudesta.
-**Mallivastaus:** Keskimaksimissa $k = 0$ matkaero on nolla kaikilla aallonpituuksilla, joten kaikki värit vahvistavat toisiaan samassa kohdassa ja keskimaksimi on valkoinen. Ensimmäisen kertaluvun maksimi syntyy, kun matkaero vierekkäisistä raoista on täsmälleen yksi aallonpituus, $d\sin\theta = \lambda$. Pidemmällä aallonpituudella sama matkaero saavutetaan suuremmalla kulmalla, joten valo hajoaa spektriksi: violetti on lähimpänä keskimaksimia ja punainen kauimpana. Keskimaksimin kummallakin puolella on oma spektrinsä.
+**Periaate:** Maksimi syntyy, kun matkaero $d\sin\theta$ on aallonpituuden monikerta, $d\sin\theta = k\lambda$, ja suuntakulma riippuu aallonpituudesta.
+**Mallivastaus:** Keskimaksimissa $k = 0$ matkaero on nolla kaikilla aallonpituuksilla, joten kaikki värit vahvistavat toisiaan samassa kohdassa ja keskimaksimi on valkoinen. Ensimmäisen kertaluvun maksimi syntyy, kun vierekkäisistä raoista tulevien aaltojen matkaero on täsmälleen yksi aallonpituus, $d\sin\theta = \lambda$. Pidemmällä aallonpituudella sama matkaero saavutetaan suuremmalla kulmalla, joten valo hajoaa spektriksi: violetti on lähimpänä keskimaksimia ja punainen kauimpana. Keskimaksimin kummallakin puolella on oma spektrinsä.
 
-Korkeammilla kertaluvuilla hajaantuminen on leveämpää ja spektrit menevät päällekkäin; esimerkiksi kertaluvun $3$ violetti ($3 \cdot 400\,\text{nm} = 1200\,\text{nm}$) on lähempänä keskimaksimia kuin kertaluvun $2$ punainen ($2 \cdot 700\,\text{nm} = 1400\,\text{nm}$).
+Korkeammilla kertaluvuilla spektrit ovat leveämpiä ja menevät päällekkäin; esimerkiksi kertaluvun $3$ violetti ($3 \cdot 400\,\text{nm} = 1200\,\text{nm}$) on lähempänä keskimaksimia kuin kertaluvun $2$ punainen ($2 \cdot 700\,\text{nm} = 1400\,\text{nm}$).
 
 ### Yleisiä virheitä
 - Kulma lasketaan kaavalla $\sin\theta = x / L$ tangentin $\tan\theta = x/L$ asemesta (a).
@@ -314,13 +314,13 @@ Korkeammilla kertaluvuilla hajaantuminen on leveämpää ja spektrit menevät p�
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= RI^2 = \dfrac{RP^2}{U^2} \end{aligned}$$
 **Muunnokset:** $12\,\text{MW} = 12 \cdot 10^{6}\,\text{W}$, $20\,\text{kV} = 20 \cdot 10^{3}\,\text{V}$ ja $110\,\text{kV} = 110 \cdot 10^{3}\,\text{V}$
 **Sijoitus:** A: $I = \dfrac{12 \cdot 10^{6}\,\text{W}}{20 \cdot 10^{3}\,\text{V}} = 600\,\text{A}$ ja $P_\text{h} = 4{,}8\,\Omega \cdot (600\,\text{A})^2 = 1{,}728 \cdot 10^{6}\,\text{W}$, osuus $\dfrac{1{,}728\,\text{MW}}{12\,\text{MW}} = 0{,}144$. B: $I = \dfrac{12 \cdot 10^{6}\,\text{W}}{110 \cdot 10^{3}\,\text{V}} = 109{,}1\,\text{A}$ ja $P_\text{h} = 4{,}8\,\Omega \cdot (109{,}1\,\text{A})^2 = 5{,}71 \cdot 10^{4}\,\text{W}$, osuus $0{,}0048$
-**Vastaus:** Vaihtoehdossa A virta on $600\,\text{A}$ ja häviöteho noin $1{,}7\,\text{MW}$ eli $14\,\%$ tehosta. Vaihtoehdossa B virta on noin $109\,\text{A}$ ja häviöteho noin $57\,\text{kW}$ eli $0{,}48\,\%$. Ero johtuu siitä, että jännite on $5{,}5$-kertainen, virta $5{,}5$ kertaa pienempi ja häviöteho virran neliön mukaan $30$ kertaa pienempi.
-**Järkevyys:** Seitsemäsosan häviö tehosta on liian suuri käytännön voimajohdolle; jännitehäviö $RI = 2{,}9\,\text{kV}$ on $14\,\%$ siirtojännitteestä. B:n häviö alle prosentti on tavallinen suuruusluokka.
+**Vastaus:** Vaihtoehdossa A virta on $600\,\text{A}$ ja häviöteho noin $1{,}7\,\text{MW}$ eli $14\,\%$ tehosta. Vaihtoehdossa B virta on noin $109\,\text{A}$ ja häviöteho noin $57\,\text{kW}$ eli $0{,}48\,\%$. Ero johtuu siitä, että vaihtoehdossa B jännite on $5{,}5$-kertainen, joten vaihtoehdon A virta on $5{,}5$-kertainen ja häviöteho virran neliön mukaan noin $30$-kertainen vaihtoehtoon B verrattuna.
+**Järkevyys:** Seitsemäsosan häviö tehosta on liian suuri käytännön voimajohdolle; jännitehäviö $RI = 2{,}9\,\text{kV}$ on $14\,\%$ siirtojännitteestä. B:n häviö on alle prosentin, mikä on tavallista suuruusluokkaa.
 
 ### b)
 **Annettu:** $U_1 = 20\,\text{kV}$, $U_2 = 110\,\text{kV}$, $N_2 = 2750$, $P = 12\,\text{MW}$
 **Kysytty:** $20\,\text{kV}$:n puolen kierrosluku $N_1$ ja virta $I_1$
-**Periaate:** Ideaalisessa muuntajassa jännitteet suhtautuvat kuten kierrosluvut ja teho säilyy.
+**Periaate:** Ideaalisessa muuntajassa jännitteiden suhde on sama kuin kierroslukujen suhde, ja teho säilyy.
 **Kaava:** $$\begin{aligned} \dfrac{U_1}{U_2} &= \dfrac{N_1}{N_2} = \dfrac{I_2}{I_1} \\ N_1 &= \dfrac{N_2 U_1}{U_2} \\ P &= U_1 I_1 \\ I_1 &= \dfrac{P}{U_1} \end{aligned}$$
 **Muunnokset:** Kilovolttien suhde riittää.
 **Sijoitus:** $N_1 = \dfrac{2750 \cdot 20\,\text{kV}}{110\,\text{kV}} = 500$ ja $I_1 = \dfrac{12 \cdot 10^{6}\,\text{W}}{20 \cdot 10^{3}\,\text{V}} = 600\,\text{A}$
@@ -330,7 +330,7 @@ Korkeammilla kertaluvuilla hajaantuminen on leveämpää ja spektrit menevät p�
 ### c)
 **Annettu:** $P_\text{h,A} = 1{,}728\,\text{MW}$, $P_\text{h,B} = 57{,}1\,\text{kW}$, $4000\,\text{h}$, $50\,\text{€/MWh}$, lisäkustannus $3{,}0\,\text{M€}$
 **Kysytty:** vuosisäästö ja takaisinmaksuaika
-**Periaate:** Häviöenergia on häviöteho kerrottuna ajalla, ja sen arvo saadaan hinnalla. Takaisinmaksuaika on lisäkustannus jaettuna vuosisäästöllä.
+**Periaate:** Häviöenergia on häviöteho kerrottuna ajalla, ja sen arvo saadaan kertomalla se sähkön hinnalla. Takaisinmaksuaika on lisäkustannus jaettuna vuosisäästöllä.
 **Kaava:** Merkitään hintaa $p$, lisäkustannusta $K$ ja säästöä $S$. $$\begin{aligned} E &= P_\text{h} t_\text{käyttö} \\ S &= (E_\text{A} - E_\text{B})\,p \\ &= (P_\text{h,A} - P_\text{h,B})\,t_\text{käyttö}\,p \\ t_\text{takaisin} &= \dfrac{K}{S} \\ &= \dfrac{K}{(P_\text{h,A} - P_\text{h,B})\,t_\text{käyttö}\,p} \end{aligned}$$
 **Muunnokset:** $E_\text{A} = 1{,}728\,\text{MW} \cdot 4000\,\text{h} = 6912\,\text{MWh}$ ja $E_\text{B} = 0{,}0571\,\text{MW} \cdot 4000\,\text{h} = 228{,}5\,\text{MWh}$
 **Sijoitus:** $$\begin{aligned} S &= (6912\,\text{MWh} - 228{,}5\,\text{MWh}) \\ &\quad \cdot 50\,\text{€/MWh} \\ &= 334\,200\,\text{€} \end{aligned}$$ ja $t_\text{takaisin} = \dfrac{3{,}0 \cdot 10^{6}\,\text{€}}{334\,200\,\text{€/a}} = 8{,}98\,\text{a}$
@@ -340,11 +340,11 @@ Korkeammilla kertaluvuilla hajaantuminen on leveämpää ja spektrit menevät p�
 ### d)
 **Kysytty:** oletusten arviointi ja vaihtoehdon valinta
 **Periaate:** Mallin tulokset ovat yhtä luotettavia kuin sen oletukset. Valinta perustellaan luvuilla ja huomioidaan mallin rajat.
-**Mallivastaus:** Malli oletti, että siirto tapahtuu tasavirralla, teho ja jännite ovat vakioita ja kaapelin resistanssi on vakio. Todellisuudessa tuotanto vaihtelee tuulen mukaan, ja häviö riippuu virran neliöstä, joten tehon pienentyessä häviöteho pienenee suhteellisesti enemmän kuin teho; kaapelin resistanssi kasvaa lämpötilan mukana; kolmivaiheisessa vaihtovirrassa tehokerroin ja kapasitiivisuus vaikuttavat; muuntajillakin on omat häviönsä (noin $0{,}5\,\%$), joita ei otettu huomioon; sähkön hinta voi muuttua. Nämä eivät kuitenkaan muuta johtopäätöstä: vaihtoehdossa A häviö on $14\,\%$ ja B:ssä muuntajien häviötkin mukaan lukien vain noin $1{,}5\,\%$.
+**Mallivastaus:** Mallissa oletettiin, että siirto tapahtuu tasavirralla, teho ja jännite ovat vakioita ja kaapelin resistanssi on vakio. Todellisuudessa tuotanto vaihtelee tuulen mukaan, ja häviö riippuu virran neliöstä, joten tehon pienentyessä häviöteho pienenee suhteellisesti enemmän kuin teho; kaapelin resistanssi kasvaa lämpötilan mukana; kolmivaiheisessa vaihtovirrassa tehokerroin ja kapasitiivisuus vaikuttavat; muuntajillakin on omat häviönsä (noin $0{,}5\,\%$), joita ei otettu huomioon; sähkön hinta voi muuttua. Nämä eivät kuitenkaan muuta johtopäätöstä: vaihtoehdossa A häviö on $14\,\%$ ja B:ssä muuntajien häviötkin mukaan lukien vain noin $1{,}5\,\%$.
 
 B säästää noin $0{,}33\,\text{M€}$ vuodessa ja maksaa $3{,}0\,\text{M€}$:n lisäkustannuksen takaisin noin $9$–$10$ vuodessa, joten B kannattaa, jos laitteiden käyttöikä on tätä selvästi pidempi (muuntajat kestävät usein vuosikymmeniä). B:n eristys ja turvallisuus voivat tuoda lisäkustannuksia, mutta A:ssa jännite laskee $14\,\%$ kaapelin päässä, mikä on jo itsessään ongelma.
 
-Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,\text{kW}$, enemmän kuin B:n kaapeli ($57\,\text{kW}$); yhteensä noin $177\,\text{kW}$ on silti vain noin kymmenesosa A:n häviöstä $1{,}73\,\text{MW}$, joten B voittaa. Johtopäätös: valitaan B.
+Jos kummankin muuntajan häviö on $0{,}5\,\%$, muuntajien häviöteho on yhteensä noin $120\,\text{kW}$, enemmän kuin B:n kaapelin häviöteho ($57\,\text{kW}$); yhteensä noin $177\,\text{kW}$ on silti vain noin kymmenesosa A:n häviöstä $1{,}73\,\text{MW}$, joten B voittaa. Johtopäätös: valitaan B.
 
 ### Yleisiä virheitä
 - Häviöteho lasketaan kaavalla $P_\text{h} = UI$ koko jännitteellä (a).
@@ -435,7 +435,7 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 **Periaate:** Verrataan poikkeamaa mittauksen satunnaiseen epävarmuuteen: jos poikkeama on suurempi, syy on todennäköisesti systemaattinen.
 **Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien summa $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Muunnokset:** Poikkeama prosentteina: kerrotaan $100\,\%$:lla.
-**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus pienimmällä lämpötilalla on $\dfrac{50\,\text{K}}{2200\,\text{K}} + \dfrac{15\,\text{nm}}{1262\,\text{nm}} = 0{,}023 + 0{,}012 = 0{,}035$, eli noin $3{,}5\,\%$.
+**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus alimmassa lämpötilassa on $\dfrac{50\,\text{K}}{2200\,\text{K}} + \dfrac{15\,\text{nm}}{1262\,\text{nm}} = 0{,}023 + 0{,}012 = 0{,}035$, eli noin $3{,}5\,\%$.
 **Vastaus:** Tulos on noin $4{,}8\,\%$ pienempi kuin kirjallisuuden arvo. Poikkeama on suurempi kuin satunnainen epävarmuus, ja kaikki yksittäiset $\lambda_\text{max} T$-tulot ovat samalla puolella kirjallisuuden arvoa, joten ero on todennäköisesti systemaattinen. Mahdollinen virhelähde on, että volframi ei ole musta kappale: sen emissiokyky pienenee aallonpituuden kasvaessa, jolloin huippu siirtyy hieman lyhyemmälle aallonpituudelle ja $b$ tulee liian pieneksi.
 **Järkevyys:** Vain muutaman prosentin poikkeama on uskottava, kun lanka ei ole täydellinen musta kappale ja lämpötila on arvioitu epäsuorasti.
 
@@ -447,24 +447,24 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 **Muunnokset:** $T = 33 + 273{,}15 = 306{,}15\,\text{K}$
 **Sijoitus:** $\lambda_\text{max} = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{306{,}15\,\text{K}} = 9{,}47 \cdot 10^{-6}\,\text{m}$
 **Vastaus:** Huipun aallonpituus on noin $9{,}5\,\mu\text{m}$, mikä on infrapunasäteilyä. Lämpökamera havaitsee infrapunan, jota ihminen ei näe, ja iho säteilee näkyvän valon alueella niin vähän, ettei se näy pimeässä.
-**Järkevyys:** Huippu on kaukana näkyvästä valosta ($400$–$700\,\text{nm}$), kuten lähellä huoneenlämpöä olevalle kappaleelle kuuluukin; kuuma lanka säteilisi lyhyemmällä aallonpituudella, mikä on kohdan b mukaista.
+**Järkevyys:** Huippu on kaukana näkyvästä valosta ($400$–$700\,\text{nm}$), kuten lähellä huoneenlämpöä olevalle kappaleelle kuuluukin; kuuman langan spektrin huippu on lyhyemmällä aallonpituudella, mikä on kohdan b mukaista.
 
 ### e)
 **Annettu:** $\lambda_\text{max} = 550\,\text{nm}$, $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, volframin sulamispiste $3695\,\text{K}$
 **Kysytty:** lämpötila, jolla huippu on näkyvässä valossa, ja sen seuraukset
-**Periaate:** Wienin siirtymälaki ratkaistuna lämpötilalle, ja tuloksen vertailu langan kestämään lämpötilaan.
+**Periaate:** Wienin siirtymälaista ratkaistaan lämpötila, ja tulosta verrataan langan kestämään lämpötilaan.
 **Kaava:** Wienin siirtymälaki $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$
 **Muunnokset:** $550\,\text{nm} = 5{,}50 \cdot 10^{-7}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{5{,}50 \cdot 10^{-7}\,\text{m}} = 5269\,\text{K}$
 **Vastaus:** Lämpötilan olisi oltava noin $5270\,\text{K}$, mikä on selvästi volframin sulamispistettä $3695\,\text{K}$ korkeampi.
 
 Mitatulla lämpötila-alueella $2200$–$3000\,\text{K}$ huippu on aallonpituuksilla $1{,}3\,\mu\text{m}$–$0{,}97\,\mu\text{m}$ eli infrapunassa, ja sulamispisteen lähelläkin ($3695\,\text{K}$) huippu on vasta $0{,}78\,\mu\text{m}$:n kohdalla, joten suurin osa säteilystä on näkymätöntä lämpösäteilyä ja lampun hyötysuhde valon tuotossa on pieni. Päättely perustuu malliin, jota on testattu vain välillä $2200$–$3000\,\text{K}$, joten päättely on ekstrapolointia; todellinen lanka ei ole täydellinen musta kappale, eikä Wienin laki yksin kerro, kuinka suuri osa säteilystä on näkyvää (siihen tarvittaisiin koko spektri).
-**Järkevyys:** Lämpötila $5270\,\text{K}$ on lähellä Auringon pintalämpötilaa, jonka spektrin huippu on näkyvässä valossa; kiinteä lanka ei tällaista lämpötilaa kestä.
+**Järkevyys:** Lämpötila $5270\,\text{K}$ on lähellä Auringon pintalämpötilaa, ja Auringon spektrin huippu on näkyvän valon alueella; kiinteä lanka ei tällaista lämpötilaa kestä.
 
 ### Yleisiä virheitä
 - Piirretään $\lambda_\text{max}$ lämpötilan $T$ funktiona ja yritetään sovittaa suora, vaikka riippuvuus on käänteinen (a).
 - Lämpötila sijoitetaan celsiusasteina (d).
-- Poikkeama selitetään pelkästään "inhimillisillä virheillä", ei verrata satunnaiseen epävarmuuteen (c).
+- Poikkeama selitetään pelkästään "inhimillisillä virheillä" eikä sitä verrata satunnaiseen epävarmuuteen (c).
 - Ekstrapolointia (e) pidetään yhtä luotettavana kuin mitattua aluetta.
 
 ### Hyväksytään myös

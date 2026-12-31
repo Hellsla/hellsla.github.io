@@ -40,7 +40,7 @@
      "left": [
        {"p": "Tyhjiössä $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$, aineessa valo etenee hitaammin.", "f": false},
        {"math": "n = \\frac{c}{v}", "main": true},
-       {"p": "**Taitekerroin** $n$ kertoo, kuinka monta kertaa hitaammin. Se on yksikötön."},
+       {"p": "**Taitekerroin** $n$ kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa. Se on yksikötön."},
        {"p": "Suurempi $n$: aine on **optisesti tiheämpi**."},
        {"p": "Taajuus $f$ ei muutu. Koska $v = f\\lambda$, myös aallonpituus lyhenee."}
      ],
@@ -51,7 +51,7 @@
        {"p": "Aaltorintamat ovat kohtisuorassa sädettä vastaan.", "f": false},
        {"p": "Rintaman toinen pää saapuu veteen ensin ja **hidastuu**, kun toinen kulkee vielä ilmassa."},
        {"p": "Siksi rintama **kääntyy**. Vedessä rintamat ovat tiheämmässä: $\\lambda_2 < \\lambda_1$."},
-       {"p": "Kohtisuoraan tuleva valo ei muuta suuntaa."}
+       {"p": "Kohtisuoraan tuleva valo ei muuta suuntaansa."}
      ],
      "right": [{"fig": "kalvo/wavefronts", "f": false}]},
 
@@ -116,7 +116,7 @@
        {"answer": "$f \\approx {n:f_g:3} \\cdot 10^{14}\\,\\text{Hz}$, $\\lambda_2 \\approx {n:l_ak:3}\\,\\text{nm}$"}
      ],
      "right": [{"fig": "kalvo/ex2", "f": false}],
-     "notes": "Järkevyys: akryylissä aallonpituus on lyhyempi kuin ilmassa, koska nopeus pienenee ja taajuus pysyy."},
+     "notes": "Järkevyys: akryylissä aallonpituus on lyhyempi kuin ilmassa, koska nopeus pienenee ja taajuus pysyy samana."},
 
     {"type": "tilanne", "id": "syvyys", "title": "Kolikko uima-altaan pohjassa", "cols": "c64",
      "left": [{"fig": "kalvo/depth", "f": false}],

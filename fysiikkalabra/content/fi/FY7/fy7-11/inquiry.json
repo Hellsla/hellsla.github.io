@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Kesäsateen jälkeen taivaalla on sateenkaari. Sen ulkoreuna on punainen ja sisäreuna violetti, ja joskus sen ulkopuolella näkyy toinen, himmeämpi kaari. Samat värit näkyvät, kun aurinko paistaa lasiprisman tai kattokruunun kristallin läpi. Sadepisarat ja lasi ovat värittömiä, ja auringonvalo on valkoista.",
-      "question": "Mistä sateenkaaren värit tulevat, ja miksi ne ovat pääsateenkaaressa samassa järjestyksessä?"
+      "question": "Mistä sateenkaaren värit tulevat, ja miksi ne ovat pääsateenkaaressa aina samassa järjestyksessä?"
     },
     {
       "id": "kertaus-taittuminen",
@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: huippukulma kasvaa",
-      "intro": "Testaa ennuste 1. Prisma on kruunulasia ja tulokulma $\\alpha_1 = 50^\\circ$; muuta vain huippukulmaa $A$. Kirjaa ainakin huippukulmat $30^\\circ$, $40^\\circ$, $50^\\circ$, $60^\\circ$ ja $70^\\circ$. Vertaa punaisen ja violetin poikkeamakulmia ja niiden eroa.",
+      "intro": "Testaa ennuste 1. Prisma on kruunulasia ja tulokulma $\\alpha_1 = 50^\\circ$; muuta vain huippukulmaa $A$. Kirjaa mittaukset ainakin huippukulmilla $30^\\circ$, $40^\\circ$, $50^\\circ$, $60^\\circ$ ja $70^\\circ$. Vertaa punaisen ja violetin poikkeamakulmia ja niiden eroa.",
       "initial": {
         "A": 30,
         "a1": 50,
@@ -155,7 +155,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: tulokulma ja pienin poikkeama",
-      "intro": "Prisma on kruunulasia ja huippukulma $A = 60^\\circ$; muuta vain tulokulmaa $\\alpha_1$. Kirjaa ainakin tulokulmat $40^\\circ$, $45^\\circ$, $50^\\circ$, $55^\\circ$, $60^\\circ$, $70^\\circ$ ja $80^\\circ$. Seuraa punaisen poikkeamakulmaa $\\delta_\\text{p}$.",
+      "intro": "Prisma on kruunulasia ja huippukulma $A = 60^\\circ$; muuta vain tulokulmaa $\\alpha_1$. Kirjaa mittaukset ainakin tulokulmilla $40^\\circ$, $45^\\circ$, $50^\\circ$, $55^\\circ$, $60^\\circ$, $70^\\circ$ ja $80^\\circ$. Seuraa punaisen poikkeamakulmaa $\\delta_\\text{p}$.",
       "initial": {
         "A": 60,
         "a1": 40,
@@ -243,7 +243,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kokeen mallin arvoihin ja teoriaan. Palaa sitten alun kysymykseen: miksi pääsateenkaaren ulkoreunalla on punaista ja sisäreunalla violettia, ja miksi kaari näkyy vain selkä aurinkoon päin?",
+      "prompt": "Vertaa ennusteitasi kokeessa saamiisi mallin arvoihin ja teoriaan. Palaa sitten alun kysymykseen: miksi pääsateenkaaren ulkoreunalla on punaista ja sisäreunalla violettia, ja miksi kaaren näkee vain selkä aurinkoon päin?",
       "predictions": [
         "ennuste-vari",
         "ennuste-kaari"
@@ -272,7 +272,7 @@
         },
         {
           "text": "Taitekerroin olisi pitänyt kertoa eikä jakaa, jolloin taitekulmaksi saadaan $91{,}8^\\circ$.",
-          "feedback": "Taitekulma ei voi olla yli $90^\\circ$, ja lasiin tullessa valo taittuu kohti normaalia, joten kulman on pienennyttävä. Virhe on siinä, että taittumislaki koskee sinejä: $\\sin\\alpha_2 = \\sin\\alpha_1 : n$, josta $\\alpha_2 = 34{,}5^\\circ$."
+          "feedback": "Taitekulma ei voi olla yli $90^\\circ$, ja lasiin tullessaan valo taittuu kohti normaalia, joten kulman on pienennyttävä. Virhe on siinä, että taittumislaki koskee sinejä: $\\sin\\alpha_2 = \\sin\\alpha_1 : n$, josta $\\alpha_2 = 34{,}5^\\circ$."
         },
         {
           "text": "Laskutapa on oikein, mutta violetille valolle olisi pitänyt käyttää punaisen taitekerrointa.",
@@ -335,7 +335,7 @@
         },
         {
           "text": "Värit erottuvat, kun valo heijastuu prisman sisäpinnoista monta kertaa edestakaisin.",
-          "feedback": "Prismassa säde taittuu kahdesti, sisään tullessa ja ulos lähtiessä; heijastuminen ei erota värejä, koska heijastuslaki on kaikille väreille sama. Värit erottuvat taittumisessa, koska taitekerroin riippuu aallonpituudesta."
+          "feedback": "Prismassa säde taittuu kahdesti, sisään tullessaan ja ulos lähtiessään; heijastuminen ei erota värejä, koska heijastuslaki on kaikille väreille sama. Värit erottuvat taittumisessa, koska taitekerroin riippuu aallonpituudesta."
         },
         {
           "text": "Punainen valo kulkee ilmassa nopeammin kuin violetti, joten se ehtii prismaan ensin.",
@@ -367,7 +367,7 @@
           "feedback": "Tulos on oikein metreinä sekunnissa. Muunna kilometreiksi sekunnissa: $1\\,\\text{km/s} = 1000\\,\\text{m/s}$."
         }
       ],
-      "solution": "**Annettu:** punaisen taitekerroin $n_\\text{p} = 1{,}3315$, violetin $n_\\text{v} = 1{,}3431$, valon nopeus tyhjiössä $c = 3{,}00 \\cdot 10^8\\,\\text{m/s}$\n\n**Kysytty:** nopeuksien erotus $\\Delta v = v_\\text{p} - v_\\text{v}$ kilometreinä sekunnissa\n\n**Periaate:** Taitekerroin kertoo, kuinka monta kertaa hitaammin valo kulkee aineessa kuin tyhjiössä, $n = c : v$. Taitekerroin riippuu aallonpituudesta, joten punaisella ja violetilla on vedessä eri nopeudet.\n\n**Kaava:** $n = \\dfrac{c}{v}$, josta $v = \\dfrac{c}{n}$, ja $\\Delta v = \\dfrac{c}{n_\\text{p}} - \\dfrac{c}{n_\\text{v}}$\n\n**Muunnokset:** $c = 3{,}00 \\cdot 10^8\\,\\text{m/s} = 3{,}00 \\cdot 10^5\\,\\text{km/s}$, koska $1\\,\\text{km} = 1000\\,\\text{m}$.\n\n**Sijoitus:** $v_\\text{p} = \\dfrac{3{,}00 \\cdot 10^5\\,\\text{km/s}}{1{,}3315} = 225\\,310\\,\\text{km/s}$ ja $v_\\text{v} = \\dfrac{3{,}00 \\cdot 10^5\\,\\text{km/s}}{1{,}3431} = 223\\,364\\,\\text{km/s}$, joten $\\Delta v = 225\\,310\\,\\text{km/s} - 223\\,364\\,\\text{km/s} = 1946\\,\\text{km/s}$\n\n**Vastaus:** $1{,}95 \\cdot 10^3\\,\\text{km/s}$, kolme merkitsevää numeroa kuten valon nopeudessa $3{,}00 \\cdot 10^8\\,\\text{m/s}$.\n\n**Järkevyys:** Ero on noin $1\\,\\%$ nopeudesta, sillä taitekertoimetkin eroavat noin prosentin: $1{,}3431 : 1{,}3315 \\approx 1{,}009$. Punainen on nopeampi, koska sen taitekerroin on pienempi."
+      "solution": "**Annettu:** punaisen taitekerroin $n_\\text{p} = 1{,}3315$, violetin $n_\\text{v} = 1{,}3431$, valon nopeus tyhjiössä $c = 3{,}00 \\cdot 10^8\\,\\text{m/s}$\n\n**Kysytty:** nopeuksien erotus $\\Delta v = v_\\text{p} - v_\\text{v}$ kilometreinä sekunnissa\n\n**Periaate:** Taitekerroin kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa, $n = c : v$. Taitekerroin riippuu aallonpituudesta, joten punaisella ja violetilla on vedessä eri nopeudet.\n\n**Kaava:** $n = \\dfrac{c}{v}$, josta $v = \\dfrac{c}{n}$, ja $\\Delta v = \\dfrac{c}{n_\\text{p}} - \\dfrac{c}{n_\\text{v}}$\n\n**Muunnokset:** $c = 3{,}00 \\cdot 10^8\\,\\text{m/s} = 3{,}00 \\cdot 10^5\\,\\text{km/s}$, koska $1\\,\\text{km} = 1000\\,\\text{m}$.\n\n**Sijoitus:** $v_\\text{p} = \\dfrac{3{,}00 \\cdot 10^5\\,\\text{km/s}}{1{,}3315} = 225\\,310\\,\\text{km/s}$ ja $v_\\text{v} = \\dfrac{3{,}00 \\cdot 10^5\\,\\text{km/s}}{1{,}3431} = 223\\,364\\,\\text{km/s}$, joten $\\Delta v = 225\\,310\\,\\text{km/s} - 223\\,364\\,\\text{km/s} = 1946\\,\\text{km/s}$\n\n**Vastaus:** $1{,}95 \\cdot 10^3\\,\\text{km/s}$, kolme merkitsevää numeroa kuten valon nopeudessa $3{,}00 \\cdot 10^8\\,\\text{m/s}$.\n\n**Järkevyys:** Ero on noin $1\\,\\%$ nopeudesta, sillä taitekertoimetkin eroavat noin prosentin: $1{,}3431 : 1{,}3315 \\approx 1{,}009$. Punainen on nopeampi, koska sen taitekerroin on pienempi."
     },
     {
       "id": "tarkistus-3",
@@ -375,12 +375,12 @@
       "type": "explain",
       "title": "3. Selitä: sateenkaaren värien järjestys",
       "prompt": "Selitä, miten sateenkaari syntyy vesipisaroissa ja miksi pääsateenkaaren ulkoreunalla on punaista ja sisäreunalla violettia. Kerro myös, miksi kaaren näkee vain, kun aurinko on selän takana.",
-      "model": "Auringonvalo taittuu pisaraan, heijastuu pisaran takapinnasta ja taittuu ulos, joten valo palaa takaisin aurinkoa kohti kääntyneenä. Veden taitekerroin on violetille suurempi kuin punaiselle, joten taittumisissa värit erkanevat: pisaroista lähtee punaista valoa voimakkaimmin noin $42^\\circ$:n ja violettia noin $40{,}6^\\circ$:n kulmassa siihen suuntaan nähden, josta auringonvalo tuli. Katsojan silmään tulee punaista valoa niistä pisaroista, jotka näkyvät $42^\\circ$:n kulmassa vastapisteestä eli oman pään varjon suunnasta, ja violettia pisaroista, jotka näkyvät $40{,}6^\\circ$:n kulmassa. Punaisen ympyrä on suurempi, joten punainen on ulkoreunalla. Koska valo palaa pisarasta aurinkoa kohti ja kaaren keskipiste on vastapiste, kaari näkyy vain selkä aurinkoon päin.",
+      "model": "Auringonvalo taittuu pisaraan, heijastuu pisaran takapinnasta ja taittuu ulos, joten valo palaa takaisin aurinkoa kohti, mutta ei täsmälleen siihen suuntaan, josta se tuli. Veden taitekerroin on violetille suurempi kuin punaiselle, joten taittumisissa värit erkanevat: pisaroista lähtee punaista valoa voimakkaimmin noin $42^\\circ$:n ja violettia noin $40{,}6^\\circ$:n kulmassa siihen suuntaan nähden, josta auringonvalo tuli. Katsojan silmään tulee punaista valoa niistä pisaroista, jotka näkyvät $42^\\circ$:n kulmassa vastapisteestä eli oman pään varjon suunnasta, ja violettia pisaroista, jotka näkyvät $40{,}6^\\circ$:n kulmassa. Punaisen ympyrä on suurempi, joten punainen on ulkoreunalla. Koska valo palaa pisarasta aurinkoa kohti ja kaaren keskipiste on vastapiste, kaaren näkee vain selkä aurinkoon päin.",
       "criteria": [
-        "Kerron, että valo taittuu pisaraan, heijastuu sen takapinnasta ja taittuu ulos.",
-        "Selitän, että veden taitekerroin on violetille suurempi, joten värit lähtevät pisarasta eri kulmissa.",
-        "Kerron, että punainen näkyy noin $42^\\circ$:n ja violetti noin $40{,}6^\\circ$:n kulmassa vastapisteestä, joten punainen on ulkoreunalla.",
-        "Perustelen, että kaaren keskipiste on vastapiste auringon vastakkaisella puolella, joten aurinko on selän takana."
+        "Kerroin, että valo taittuu pisaraan, heijastuu sen takapinnasta ja taittuu ulos.",
+        "Selitin, että veden taitekerroin on violetille suurempi, joten värit lähtevät pisarasta eri kulmissa.",
+        "Kerroin, että punainen näkyy noin $42^\\circ$:n ja violetti noin $40{,}6^\\circ$:n kulmassa vastapisteestä, joten punainen on ulkoreunalla.",
+        "Perustelin, että kaaren keskipiste on vastapiste auringon vastakkaisella puolella, joten aurinko on selän takana."
       ]
     },
     {

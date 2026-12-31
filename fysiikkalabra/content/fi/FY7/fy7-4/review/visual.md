@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 081b9961c12e51d6
+CONTENT-HASH: 200181d93cb11ccf
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] lesson.md, paragraph after the parallel-wire formula — now long for one paragraph — a break before "Voiman suunta saadaan" would help.
+None.
 
 ## Checked
-- batch delta review: sim-390, figs 1-6 and 8, theory-1280-2, Teoria stage 390 parts 3-4.
+batch delta review of the 121.8 language corrections, final round: the changed sentence in review-batch/kierros3.diff only, judged as text (captures from the previous round, not remade).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

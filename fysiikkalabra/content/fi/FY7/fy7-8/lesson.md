@@ -74,7 +74,7 @@ missä $U_1$ on ensiöjännite (V), $U_2$ toisiojännite (V), $N_1$ ja $N_2$ ens
 ```pysahdy
 Muuntajan ensiökäämissä on $460$ kierrosta ja sen jännite on $230\,\text{V}$. Toisiokäämissä on $40$ kierrosta. Mikä on toisiojännite, kun muuntaja on ideaalinen?
 ---
-Jännitteet suhtautuvat kuten kierrosluvut, joten $U_2 = U_1 \cdot \tfrac{N_2}{N_1} = 230\,\text{V} \cdot \tfrac{40}{460} = 20{,}0\,\text{V}$.
+Jännitteiden suhde on sama kuin kierroslukujen suhde, joten $U_2 = U_1 \cdot \tfrac{N_2}{N_1} = 230\,\text{V} \cdot \tfrac{40}{460} = 20{,}0\,\text{V}$.
 ```
 
 ### Siirtojohdon tehohäviö
@@ -171,7 +171,7 @@ Kysytään ensiökäämin kierrosten lukumäärää $N_1$ ja ensiövirtaa $I_1$.
 
 <!-- vaihe -->
 
-**Periaate.** Ideaalisessa muuntajassa sama muuttuva magneettivuo kulkee kummankin käämin läpi, joten jännitteet suhtautuvat kuten kierrosten lukumäärät. Muuntaja ei kuluta energiaa, joten teho säilyy, $U_1 I_1 = U_2 I_2$, ja virrat suhtautuvat kääntäen kuten jännitteet.
+**Periaate.** Ideaalisessa muuntajassa sama muuttuva magneettivuo kulkee kummankin käämin läpi, joten jännitteiden suhde on sama kuin kierrosten lukumäärien suhde. Muuntaja ei kuluta energiaa, joten teho säilyy, $U_1 I_1 = U_2 I_2$, ja virtojen suhde on jännitteiden suhteen käänteisluku.
 
 <!-- vaihe -->
 
@@ -210,7 +210,7 @@ Kysytään ensiökäämin kierrosten lukumäärää $N_1$ ja ensiövirtaa $I_1$.
 **Järkevyys.** Muuntaja laskee jännitettä, joten ensiökäämissä on oltava enemmän kierroksia ja pienempi virta kuin toisiokäämissä, kuten tuloksessa. Teho säilyy: $110\,\text{kV} \cdot 81{,}82\,\text{A} = 9{,}0\,\text{MW}$ ja $20\,\text{kV} \cdot 450\,\text{A} = 9{,}0\,\text{MW}$.
 
 ## Yleinen virhekäsitys
-Moni laskee voimajohdon häviötehon lausekkeella $P = U^2 : R$ ja päättelee, että suurempi jännite lisää häviöitä. Lausekkeessa $U$ on kuitenkin vastuksen yli oleva jännite. Siirtojännite on johtimien ja maan tai johtimien keskinäinen jännite, ja johdon resistanssin yli on vain pieni jännitehäviö $R I$. Oikea tapa on laskea ensin virta $I = P : U$ ja sitten häviöteho $P_\text{h} = R I^2$: suurempi jännite pienentää virtaa ja häviöitä. Toinen virhe on ajatella, että jännitettä nostava muuntaja lisää tehoa. Ideaalisessa muuntajassa teho säilyy, joten jännitteen kasvaessa virta pienenee. Kolmas virhe on olettaa, että muuntaja toimii myös akulla. Se tarvitsee muuttuvan magneettivuon, eli vaihtovirran.
+Moni laskee voimajohdon häviötehon lausekkeella $P = U^2 : R$ ja päättelee, että suurempi jännite lisää häviöitä. Lausekkeessa $U$ on kuitenkin vastuksen yli oleva jännite. Siirtojännite on johtimien keskinäinen jännite tai johtimen ja maan välinen jännite, ja johdon resistanssin yli on vain pieni jännitehäviö $R I$. Oikea tapa on laskea ensin virta $I = P : U$ ja sitten häviöteho $P_\text{h} = R I^2$: suurempi jännite pienentää virtaa ja häviöitä. Toinen virhe on ajatella, että jännitettä nostava muuntaja lisää tehoa. Ideaalisessa muuntajassa teho säilyy, joten jännitteen kasvaessa virta pienenee. Kolmas virhe on olettaa, että muuntaja toimii myös akulla. Muuntaja tarvitsee muuttuvan magneettivuon ja siksi vaihtovirran.
 
 ## Tiivistelmä
 - Muuntajassa ensiökäämin vaihtovirta synnyttää rautasydämeen muuttuvan magneettivuon, joka indusoi toisiokäämiin vaihtojännitteen. Vakiosuuruisella tasavirralla vuo ei muutu, eikä muuntaja toimi.
