@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2a4f758c5a5d7555
+CONTENT-HASH: 6afa03407ffb9efa
 
 ## Blocking
 None.
@@ -9,10 +9,8 @@ None.
 - [Minor] chart in L2-04 (2-12) — percentages without a named quantity — add "osuus kemianteollisuuden viennin arvosta".
 
 ## Checked
-- Round 4 was a delta check (round4.diff, L1-04) on refreshed captures; the rest rests on rounds 1–3.
-- Opened: stage-exercises-390-2 (task 2-4 with its figure), fig-10-390.
-- L1-04: the new question and the illative options agree and read naturally; the L1-04 solution line judged from the diff.
-- round4.diff also held changed lines of the other two exercise reviews; my judgement rests on the captures and content lines.
+- Delta check: only the L3-01 model answer sentence changed; the rest rests on earlier rounds.
+- Opened: open-exercises-1280-1 (L3-01 solution open): the new sentence reads naturally and fits its card.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2a4f758c5a5d7555
+CONTENT-HASH: 6afa03407ffb9efa
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Kierros 4 oli muutostarkistus (delta): ainoa muutos on L1-04. Muu perustuu kierrosten 1 (täysi), 2 ja 3 (delta) lukuun.
-- L1-04: kysymys, vaihtoehdot, `answer` ja ratkaisu ovat yhtäpitäviä; tasan yksi oikea (kierrätykseen), ja vaihe on sama kuin teorian elinkaaressa.
-- L2-04 ennallaan: 15,8 · 29/100 = 4,582 → 4,6 mrd €.
+- Kierros 5 oli muutostarkistus (delta): ainoa muutos on ratkaisun L3-01 lause "sähkölaitteiden ja sähköautojen akkuihin tarvitaan raaka-aineita". Muu perustuu kierrosten 1–4 lukuun.
+- L3-01: lause on oikein ja sama kuin teorian peruste kaivoksen puolesta; muu mallivastaus ennallaan.
 - L2-05 neuvoo suojautumaan, joten opettaja hyväksyy sen ennen julkaisua.

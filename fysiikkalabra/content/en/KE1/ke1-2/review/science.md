@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a158b78a2f434362
+CONTENT-HASH: a7480ca9eca825cf
 
 ## Blocking
 
 ## Polish
-- inquiry.json:80 — "washing hands and foodstuffs can cause skin symptoms" voidaan lukea "käsien ja ruoka-aineiden pesu"; suomeksi syitä on kaksi, käsien pesu ja ruoka-aineet — "because foodstuffs and washing hands can cause skin symptoms".
 
 ## Checked
-- Turvallisuuslauseet suomea vasten: "can cause skin sensitisation" = voi herkistää ihon; märkä työ ärsyttää ihoa; savukaasut ärsyttävät hengitysteitä ja suojavarusteita käytetään aina; käsineet. Sama varmuusaste (can, may, always).
-- Lääkäri ja hammashoitaja: käsineiden ja käsien pesun vaikutus ihoon kuten suomeksi.
-- Uimahalli: kloorin annostelu, desinfiointi, tarvittava määrä, suojautuminen, klooripitoisuus ja pH; ei annosteluohjetta.
-- Luvut samat kuin suomeksi (koneellinen vertailu); osuuksien summa 100 %, 33 % + 29 % = 62 %.
-- Oikeat vaihtoehdot samat kuin suomeksi, yksi oikea kussakin; väärät ovat vääriä.
-- Vientikaavion, elinkaaren ja opintopolun kuvatekstit vastaavat tekstiä.
-- Suojautumis- ja kloorimaininnat tarvitsevat opettajan hyväksynnän ennen julkaisua; tämä katselmointi ei anna sitä.
-- Ei tarkistettu: ulkoiset lähteet uudelleen (suomenkielinen luku on läpäissyt), valokuvien lisenssit, yhtäpitävyys luvun ke1-1 kanssa (ei tässä haarassa).
+- Kierros 2 oli muutostarkistus (delta): luettu kierroksen 1 jälkeiset muutokset; muu perustuu kierroksen 1 täyteen lukuun.
+- Kokin kohta: ruoka-aineet ja käsien pesu ovat nyt selvästi kaksi eri syytä iho-oireisiin, kuten suomeksi.
+- Kaivoksen perusteet puolesta ja vastaan, lähteen arviointi ja esimerkin periaate: sama merkitys kuin suomeksi.
+- Uimahalli: vain sananvalinta (cleanliness, keeps the water clean); kloorin annostelu, määrä ja suojautuminen ennallaan.
+- Käsineet, ihon herkistyminen ja savukaasut ennallaan ja samat kuin suomeksi (kierros 1).
+- Turvallisuusmaininnat tarvitsevat opettajan hyväksynnän ennen julkaisua; tämä katselmointi ei anna sitä.

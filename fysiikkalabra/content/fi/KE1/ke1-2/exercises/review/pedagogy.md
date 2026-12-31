@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2a4f758c5a5d7555
+CONTENT-HASH: 6afa03407ffb9efa
 
 ## Blocking
 
@@ -10,5 +10,6 @@ CONTENT-HASH: 2a4f758c5a5d7555
 - exercises/solutions.md:102 — "Osuus kasvoi … kaksinkertaiseksi" — "Osuus kaksinkertaistui vuosina 2000–2010 ($10\,\%$:sta $20\,\%$:iin)".
 
 ## Checked
-- Round 4 was a delta check: the L1-04 wording and solution; the rest rests on rounds 1 to 3.
-- Fixed: L1-04 no longer narrates the picture, so the figure is needed; options and answer agree in case.
+- Delta review: the diff (L3-01 model answer), on top of the round 4 PASS.
+- The sentence now says whose batteries need raw materials; same two arguments for and against, so the model answer still answers the task.
+- Polish items carried over from round 4; those lines did not change.

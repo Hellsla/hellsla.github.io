@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4400e4f396a67c1d
+CONTENT-HASH: ca36514d778c73e3
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/KE1/ke1-2/exercises/exercises.json:151 — "koulutuskohtainen" on S2-lukijalle vaikea — "se on virallinen, se koskee juuri tätä koulutusta, ja päivämäärä näkyy."
 
 ## Checked
-- 20 exercises, 8/7/5; ids, answers and kinds match the Finnish set as listed.
-- None repeats the worked example.
-- Choice feedback names each misconception in clear Finnish.
-- L2-04 solution is symbolic first, with a graph reading and a sense check.
-- Solutions can be followed without solving the task first.
-- Exit ticket tests the core idea.
+- Delta review: round 1 (full) plus the diff; the set not reread.
+- L1-06 feedback no longer uses "koulutuskohtainen".
+- L3-04 answer and L3-01 model answer are clearer, same content.

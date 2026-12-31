@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1e62cd648f9a0444
+CONTENT-HASH: 63a81af61436ab7e
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/KE1/ke1-2/lesson.md:252 — "osp", "op" ja "AMK" jäävät selittämättä — lisää: "osp eli osaamispiste ja op eli opintopiste kertovat koulutuksen laajuuden. AMK tarkoittaa ammattikorkeakoulua."
-- content/fi-easy/KE1/ke1-2/lesson.md:178 — "liki" ja "tilasto kattaa" ovat vaikeita — "lähes 35 000 ihmistä (tilastossa ovat mukana ...)".
-- content/fi-easy/KE1/ke1-2/lesson.md:260 — "valintaperuste" jää selittämättä, vaikka tehtävä 2-6 käyttää sitä vastauksena — "valintaperuste eli kuvaus siitä, miten opiskelijat valitaan".
+- content/fi-easy/KE1/ke1-2/inquiry.json (pred-1 feedback) — "riskejä" lost its explanation "eli vaaroja" — "aineisiin liittyy riskejä eli vaaroja", as in round 1.
 
 ## Checked
-- Same path and slot goals as the passed Finnish chapter; no step or reason dropped.
-- Three key concepts in meta.json; difficult words mostly explained at first use.
-- Instructions are short and concrete; prediction feedback stays gated.
-- Staged example, one step per stage.
-- Figure labels legible and match the text (contact sheet 1).
-- Exit ticket and checks test what they ask.
+- Delta review: round 1 (full) plus the diff; chapters not reread.
+- Round 1 items fixed: osp, op and AMK explained beside the list; "lähes", "mukana"; valintaperuste explained.
+- Hook question and the risk sentence are clearer; no reason or step dropped.
+- "Mineraalisia raaka-aineita" now has concrete examples.
