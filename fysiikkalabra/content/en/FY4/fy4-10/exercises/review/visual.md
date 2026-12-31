@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 9422c3c48c82f80a
+VERDICT: PASS
+CONTENT-HASH: 4686cc98bb3c15af
+SCOPE: delta added-exercise from dc8e1799773cda3e base 9922ac031838
 
 ## Blocking
-- [Major] L1-09 feedback of the "larger force" option — "An equally large force acts on the carts. Only the velocity of the lighter cart changes more." — the singular force "on the carts" and "Only … changes more" are unclear and clumsy — write "The forces on the two carts are equally large. The difference is that the velocity of the lighter cart changes more."
 
 ## Polish
 None.
 
 ## Checked
-- Own element captures of preview/en/fy4-10.html at 360 and 1280 px, details and solutions open: L1-09. No .katex-error, no horizontal overflow.
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L1-09 (feedback rewritten and correct). No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
 (Finnish score refers to the English editorial quality.)
