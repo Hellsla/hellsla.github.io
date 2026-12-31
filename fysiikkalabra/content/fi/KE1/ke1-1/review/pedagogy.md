@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4a2ceba1237a458a
+CONTENT-HASH: edc74c072eb6ca4b
 
-Round 3: changes since round 2 only.
+Round 4: changes since round 3 only.
 
 ## Blocking
 
 ## Polish
-- lesson.md (Jos ainetta joutuu silmään tai iholle) — product labels may say only "usean minuutin ajan", so the longer times can look contradictory — add: "Etiketin ohje voi olla yleisluonteinen. Syövyttävää ainetta huuhdellaan vähintään näin kauan."
 
 ## Checked
-- Rinsing times are taught in theory before L2-07 asks for them.
-- The accident section is two short bullets and emergency numbers; not overloaded.
-- Official mark names are consistent between figure and table, each tied to its picture.
-- The longer H/P label wording is legible at 390 px.
-- No new figure gives away a task answer.
-- The `check-1` "Sitä" wording is fixed.
+- The new sentence explains why the label's "usean minuutin ajan" and the longer HUS time differ.
+- The `check-3` model answer agrees with the theory and still meets its two criteria.
+- The etiketti figure change is layout only and gives nothing away.
