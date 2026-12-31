@@ -37,6 +37,7 @@
   const count = (ids, all) => { const n = { own: 0, hint: 0, sol: 0, todo: 0, saved: 0 }; ids.forEach((id) => { const c = outcome(all[id]); if (c) n[c]++; }); return n; };
   const advice = (lv, goal, all) => {
     const n = count(goal.main, all), known = n.own + n.hint + n.sol + n.todo, hard = n.todo + n.sol >= REPEATED, knows = lv === 'a' || lv === 'b';
+    if (!goal.main.length) return 'rec_thin';          // no task measures this goal yet
     if (!known) return 'rec_start';
     if (hard) return knows ? 'rec_check' : 'rec_revise';
     if (goal.main.length < THIN) return 'rec_thin';

@@ -305,6 +305,10 @@ with sync_playwright() as pw:
         text = (SITE / f"{ch}.html").read_text()
         missing = [h for h in hrefs if f'id="{h.split("#")[1]}"' not in text]
         expect(f"{ch}: three goals, every link leads to a place on the chapter", page.locator(".oh-goal").count() == 3 and hrefs and not missing, missing)
+    page.click('.oh-col[data-ch="fy4-7"]')
+    page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
+    none = page.locator(".oh-goal").nth(2)
+    expect("a goal no task measures: theory and example, no task offered", "Kertaa teoria ja esimerkki" in none.inner_text() and none.locator(".oh-go").count() == 0, none.inner_text())
     seed({on: "1"}, PAGE.replace("fy4-1.html", "fy4-9.html"))
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] label[data-level="d"]')
     go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] .pr-go')
