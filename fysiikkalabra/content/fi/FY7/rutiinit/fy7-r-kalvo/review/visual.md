@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d010c002c29718f6
+CONTENT-HASH: e1ffba94c66b047e
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] figure fy7-rutiini-kalvo: air, coating and glass are unlabelled; label them.
-- [Minor] fi Periaate: "valo kääntää vaihettaan" is awkward; write "heijastuvan valon vaihe muuttuu puoli aallonpituutta".
+None.
 
 ## Checked
-- Delta: diff from 9169e7d3; {fi,en,fi-easy}-fy7-r-kalvo.png (360 px, solutions open). New figure fy7-rutiini-kalvo.png opened; round 1 blocker fixed.
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

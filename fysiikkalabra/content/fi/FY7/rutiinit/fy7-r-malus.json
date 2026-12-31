@@ -54,7 +54,7 @@
   "analysaattori-sin": "Läpi pääsee läpäisysuuntainen komponentti, joten kaavassa on kosini, ei sini.",
   "kulma-ei-juuri": "Kosini on toisessa potenssissa: ota ensin neliöjuuri suhteesta $I:I_0$.",
   "kulma-sin": "Käytä kosinia: $\\cos^2\\theta=I:I_0$.",
-  "kaksi-ei-puolitus": "Polarisoimaton valo puolittuu jo ensimmäisessä polarisaattorissa.",
+  "kaksi-ei-puolitus": "Polarisoimattoman valon intensiteetti puolittuu jo ensimmäisessä polarisaattorissa.",
   "kaksi-ei-kulmaa": "Tämä on intensiteetti ensimmäisen polarisaattorin jälkeen. Ota huomioon myös toinen polarisaattori."
  }
 }

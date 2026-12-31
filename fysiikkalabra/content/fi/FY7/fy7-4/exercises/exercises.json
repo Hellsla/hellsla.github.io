@@ -62,7 +62,7 @@
       "choices": [
         {
           "text": "Pohjoiseen, koska magneettikenttä vetää virtajohdinta kenttäviivojen suuntaan kohti magneetin napaa, jossa kenttä on voimakkain.",
-          "feedback": "Voima ei ole kentän suuntainen. Se on kohtisuorassa kenttää vastaan: kentän suuntaan oleva komponentti ei synnytä voimaa lainkaan, ja virtajohdin ei kulje kohti napaa kuin rautakappale."
+          "feedback": "Voima ei ole kentän suuntainen. Se on kohtisuorassa kenttää vastaan: virran kentän suuntainen komponentti ei synnytä voimaa lainkaan, eikä virtajohdin liiku kohti napaa rautakappaleen tavoin."
         },
         {
           "text": "Itään, koska voima kulkee virran suuntaan ja työntää johtimessa liikkuvia varauksia eteenpäin, kuten tuuli purjevenettä.",
@@ -82,7 +82,7 @@
     {
       "id": "fy7-4-L1-07",
       "level": 1,
-      "text": "Kaksi pitkää rinnakkaista johdinta on $4{,}0\\,\\text{cm}$:n etäisyydellä toisistaan, ja niissä kulkee sama virta samaan suuntaan. Toisen johtimen $1{,}0\\,\\text{m}$:n pituiseen osaan kohdistuu toisen johtimen kentässä $0{,}60\\,\\text{N}$:n voima. Kuinka suuri voima samaan osaan kohdistuu, kun johtimien etäisyys kasvatetaan $8{,}0\\,\\text{cm}$:iin ja virrat pysyvät samoina?",
+      "text": "Kaksi pitkää rinnakkaista johdinta on $4{,}0\\,\\text{cm}$:n etäisyydellä toisistaan, ja niissä kulkee sama virta samaan suuntaan. Kummankin johtimen $1{,}0\\,\\text{m}$:n pituiseen osaan kohdistuu toisen johtimen kentässä $0{,}60\\,\\text{N}$:n voima. Kuinka suuri voima samaan osaan kohdistuu, kun johtimien etäisyys kasvatetaan $8{,}0\\,\\text{cm}$:iin ja virrat pysyvät samoina?",
       "kind": [
         "reasoning"
       ],
@@ -90,7 +90,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.15, "feedback": "Voima ei pienene etäisyyden neliössä. Tarkista, miten suoran johtimen kenttä riippuu etäisyydestä."},
+        {"value": 0.15, "feedback": "Voima ei pienene etäisyyden neliön mukaan. Tarkista, miten suoran johtimen kenttä riippuu etäisyydestä."},
         {"value": 1.2, "feedback": "Voima kasvoi, vaikka johtimet ovat nyt kauempana toisistaan. Tarkista riippuvuuden suunta."}
       ]
     },
@@ -148,7 +148,7 @@
     {
       "id": "fy7-4-L2-04",
       "level": 2,
-      "text": "Kaksi vaakasuoraa metallikiskoa on $8{,}0\\,\\text{cm}$:n etäisyydellä toisistaan, ja niiden päällä on poikittain $20\\,\\text{g}$:n metallitanko. Kiskojen alueella on pystysuora magneettikenttä, jonka magneettivuon tiheys on $0{,}30\\,\\text{T}$.\n\nVirta $15\\,\\text{A}$ kulkee toista kiskoa pitkin tankoon, tangon läpi ja toista kiskoa pitkin takaisin.\n\nKuinka suuri on tangon kiihtyvyys, kun kitka jätetään huomiotta?",
+      "text": "Kaksi vaakasuoraa metallikiskoa on $8{,}0\\,\\text{cm}$:n etäisyydellä toisistaan, ja niiden päällä on poikittain $20\\,\\text{g}$:n metallitanko. Kiskojen alueella on pystysuora magneettikenttä, jonka magneettivuon tiheys on $0{,}30\\,\\text{T}$.\n\nVirta $15\\,\\text{A}$ kulkee yhtä kiskoa pitkin tankoon, tangon läpi ja toista kiskoa pitkin takaisin.\n\nKuinka suuri on tangon kiihtyvyys, kun kitka jätetään huomiotta?",
       "answer": 18,
       "unit": "m/s²",
       "tolerance": 0.02,
@@ -159,7 +159,7 @@
     {
       "id": "fy7-4-L2-05",
       "level": 2,
-      "text": "Opiskelijat mittasivat virtavaa'alla magneetin napojen välisen magneettivuon tiheyden. Vaa'an johdinsilmukan vaakasuoran osan pituus $l$ vaihdettiin vaihtamalla silmukkaa. Osa oli joka kerralla kokonaan kentässä ja kohtisuorassa sitä vastaan, ja virta oli $2{,}0\\,\\text{A}$. Vaa'an lukeman muutos $\\Delta m$ mitattiin virran kytkemisen jälkeen (keksitty esimerkkiaineisto).\n\na) Laske magneettivuon tiheys $B$ jokaisesta mittauksesta, kun voima on $F = \\Delta m \\cdot g$.\n\nb) Laske tulosten keskiarvo $B_{\\text{ka}}$ ja arvioi hajonta puolena suurimman ja pienimmän tuloksen erotuksesta.\n\nKirjoita vastauslaatikkoon keskiarvo b)-kohdasta.",
+      "text": "Opiskelijat mittasivat virtavaa'alla magneetin napojen välisen magneettivuon tiheyden. Vaa'an johdinsilmukan vaakasuoran osan pituutta $l$ muutettiin vaihtamalla silmukkaa. Osa oli joka kerralla kokonaan kentässä ja kohtisuorassa sitä vastaan, ja virta oli $2{,}0\\,\\text{A}$. Vaa'an lukeman muutos $\\Delta m$ mitattiin virran kytkemisen jälkeen (keksitty esimerkkiaineisto).\n\na) Laske magneettivuon tiheys $B$ jokaisesta mittauksesta, kun voima on $F = \\Delta m \\cdot g$.\n\nb) Laske tulosten keskiarvo $B_{\\text{ka}}$ ja arvioi hajonta puolena suurimman ja pienimmän tuloksen erotuksesta.\n\nKirjoita vastauslaatikkoon keskiarvo b)-kohdasta.",
       "kind": [
         "data",
         "experiment"
@@ -219,7 +219,7 @@
       "id": "fy7-4-L2-07",
       "level": 2,
       "core": true,
-      "text": "Kaiuttimen puhekelan voimaa mitattiin, kun kela oli magneetin raossa. Raossa säteittäisen magneettikentän magneettivuon tiheys on $1{,}1\\,\\text{T}$, ja kenttä on joka kohdassa kohtisuorassa kelan johdinta vastaan.\n\nKelan virtaa $I$ muutettiin, ja kelaan kohdistuva voima $F$ mitattiin voima-anturilla (esimerkkiaineisto).\n\nPiirrä mittauspisteistä kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Määritä suoran kulmakertoimesta kelan johtimen kokonaispituus $l$.",
+      "text": "Kaiuttimen puhekelaan kohdistuvaa voimaa mitattiin, kun kela oli magneetin raossa. Raossa säteittäisen magneettikentän magneettivuon tiheys on $1{,}1\\,\\text{T}$, ja kenttä on joka kohdassa kohtisuorassa kelan johdinta vastaan.\n\nKelan virtaa $I$ muutettiin, ja kelaan kohdistuva voima $F$ mitattiin voima-anturilla (esimerkkiaineisto).\n\nPiirrä mittauspisteistä kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Määritä suoran kulmakertoimesta kelan johtimen kokonaispituus $l$.",
       "kind": [
         "data",
         "graph"
@@ -283,7 +283,7 @@
         {
           "text": "Johdin heilahtaa poispäin katsojasta.",
           "figure": "fy7-4/pick-pois",
-          "feedback": "Suunta on kääntynyt väärin päin. Oikean käden sääntö annetaan virran suunnalle, joka on positiivisen varauksen liikkeen suunta, joten sitä ei käännetä elektronien takia."
+          "feedback": "Suunta on kääntynyt väärin päin. Oikean käden sääntö koskee virran suuntaa, joka on positiivisen varauksen liikkeen suunta, joten sitä ei käännetä elektronien takia."
         },
         {
           "text": "Johdin ei heilahda lainkaan.",
@@ -295,7 +295,7 @@
       "reasons": [
         {
           "text": "Kenttäviivat kulkevat pohjoisnavasta etelänapaan, ja virtajohdin liikkuu kenttäviivojen suuntaan.",
-          "feedback": "Tämä on virhekäsitys, että magneetti vetää johdinta kohti napaa. Voima on kohtisuorassa kenttää vastaan, ja se kääntyy, kun virran suunta käännetään, vaikka magneetti on sama."
+          "feedback": "Taustalla on virhekäsitys, että magneetti vetää johdinta kohti napaa. Voima on kohtisuorassa kenttää vastaan, ja se kääntyy, kun virran suunta käännetään, vaikka magneetti on sama."
         },
         {
           "text": "Kupari ei ole ferromagneettista, joten magneetin kenttä ei vaikuta kuparijohtimeen.",
@@ -307,8 +307,8 @@
           "feedback": "Oikein: peukalo osoittaa virran suuntaan alas ja muut sormet kentän suuntaan oikealle, jolloin kämmen työntää kohti katsojaa."
         },
         {
-          "text": "Elektronit kulkevat virtaa vastaan, joten voima on vastakkainen kuin oikean käden sääntö antaa.",
-          "feedback": "Tässä varauksen merkki on otettu huomioon kahdesti. Negatiiviset elektronit liikkuvat ylöspäin, ja kaksi vastakkaisuutta kumoavat toisensa. Siksi sääntö annetaan suoraan virran suunnalle."
+          "text": "Elektronit kulkevat virtaa vastaan, joten voiman suunta on vastakkainen oikean käden säännön antamaan suuntaan nähden.",
+          "feedback": "Tässä varauksen merkki on otettu huomioon kahdesti. Negatiiviset elektronit liikkuvat ylöspäin, ja kaksi vastakkaisuutta kumoavat toisensa. Siksi sääntöä käytetään suoraan virran suuntaan."
         }
       ]
     },
@@ -360,7 +360,7 @@
     {
       "id": "fy7-4-L3-04",
       "level": 3,
-      "text": "Fysiikan työssä tutkittiin kiskoilla liukuvan tangon kiihtyvyyttä. Kaksi vaakasuoraa kiskoa on $12\\,\\text{cm}$:n etäisyydellä toisistaan, ja niiden päällä on poikittain tanko, jonka massa on $45\\,\\text{g}$. Kiskojen alueella on pystysuora homogeeninen magneettikenttä, jonka magneettivuon tiheyttä $B$ ei tunneta. Virta kulkee toista kiskoa pitkin tankoon, tangon läpi ja toista kiskoa pitkin takaisin. Tanko liukuu kiskoilla, ja liukukitka on vakio. Virtaa $I$ muutettiin ja tangon kiihtyvyys $a$ mitattiin (esimerkkiaineisto).\n\na) Piirrä mittauspisteistä kuvaaja ja sovita pisteisiin suora. Perustele Newtonin toisen lain avulla, miksi pisteiden pitäisi asettua suoralle ja miksi suora ei kulje origon kautta.\n\nb) Määritä magneettivuon tiheys $B$ suoran kulmakertoimesta.\n\nc) Määritä liukukitkakerroin $\\mu$ suoran ja pystyakselin leikkauspisteestä.\n\nKirjoita vastauslaatikkoon magneettivuon tiheys b)-kohdasta.",
+      "text": "Fysiikan työssä tutkittiin kiskoilla liukuvan tangon kiihtyvyyttä. Kaksi vaakasuoraa kiskoa on $12\\,\\text{cm}$:n etäisyydellä toisistaan, ja niiden päällä on poikittain tanko, jonka massa on $45\\,\\text{g}$. Kiskojen alueella on pystysuora homogeeninen magneettikenttä, jonka magneettivuon tiheyttä $B$ ei tunneta. Virta kulkee yhtä kiskoa pitkin tankoon, tangon läpi ja toista kiskoa pitkin takaisin. Tanko liukuu kiskoilla, ja liukukitka on vakio. Virtaa $I$ muutettiin ja tangon kiihtyvyys $a$ mitattiin (esimerkkiaineisto).\n\na) Piirrä mittauspisteistä kuvaaja ja sovita pisteisiin suora. Perustele Newtonin toisen lain avulla, miksi pisteiden pitäisi asettua suoralle ja miksi suora ei kulje origon kautta.\n\nb) Määritä magneettivuon tiheys $B$ suoran kulmakertoimesta.\n\nc) Määritä liukukitkakerroin $\\mu$ suoran ja pystyakselin leikkauspisteestä.\n\nKirjoita vastauslaatikkoon magneettivuon tiheys b)-kohdasta.",
       "kind": [
         "data",
         "graph",
@@ -402,7 +402,7 @@
     {
       "id": "fy7-4-L3-05",
       "level": 3,
-      "text": "Kaksi pitkää vaakasuoraa johdinta on päällekkäin. Alempi johdin on kiinteä. Ylempi johdin on $0{,}50\\,\\text{m}$ pitkä, sen massa on $3{,}0\\,\\text{g}$, ja se voi liikkua vain pystysuunnassa ilman kitkaa. Johtimet on kytketty sarjaan, joten niissä kulkee sama virta $I$. Johtimet ovat niin pitkiä verrattuna etäisyyteen, että alemman johtimen kenttä voidaan käsitellä äärettömän pitkän johtimen kenttänä. Kun virta kytketään lyhyeksi ajaksi, ylempi johdin leijuu paikallaan $1{,}0\\,\\text{cm}$:n etäisyydellä alemmasta.\n\na) Perustele, missä suunnissa virran täytyy kulkea johtimissa, ja laske tarvittava virta.\n\nb) Perustele, onko leijuminen vakaata pystysuunnassa: mitä tapahtuu, jos ylempi johdin siirtyy hieman ylemmäs tai alemmas?\n\nKirjoita vastauslaatikkoon virta a)-kohdasta.",
+      "text": "Kaksi pitkää vaakasuoraa johdinta on päällekkäin. Alempi johdin on kiinteä. Ylempi johdin on $0{,}50\\,\\text{m}$ pitkä, sen massa on $3{,}0\\,\\text{g}$, ja se voi liikkua vain pystysuunnassa ilman kitkaa. Johtimet on kytketty sarjaan, joten niissä kulkee sama virta $I$. Johtimet ovat niin pitkiä verrattuna etäisyyteen, että alemman johtimen kenttä voidaan käsitellä äärettömän pitkän johtimen kenttänä. Kun virta kytketään lyhyeksi ajaksi, ylempi johdin leijuu paikallaan $1{,}0\\,\\text{cm}$:n etäisyydellä alemmasta.\n\na) Perustele, mihin suuntiin virran täytyy kulkea johtimissa, ja laske tarvittava virta.\n\nb) Perustele, onko leijuminen vakaata pystysuunnassa: mitä tapahtuu, jos ylempi johdin siirtyy hieman ylemmäs tai alemmas?\n\nKirjoita vastauslaatikkoon virta a)-kohdasta.",
       "kind": [
         "model",
         "reasoning"

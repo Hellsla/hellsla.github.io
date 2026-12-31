@@ -1,7 +1,7 @@
 ## fy7-12-L1-01
 **Annettu:** veden taitekerroin $n_1 = 1{,}33$, ilman taitekerroin $n_2 = 1{,}00$
 **Kysytty:** veden ja ilman rajapinnan rajakulma $\alpha_\text{r}$ asteina
-**Periaate:** Lampun valo tulee vedestä ilmaan eli suuremman taitekertoimen aineesta pienemmän, joten rajakulma on olemassa. Rajakulmassa taitekulma on $90^\circ$, joten rajakulman sini saadaan taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$.
+**Periaate:** Lampun valo tulee vedestä ilmaan eli suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen, joten rajakulma on olemassa. Rajakulmassa taitekulma on $90^\circ$, joten rajakulman sini saadaan taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$.
 **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \alpha_\text{r} &= \sin^{-1}\frac{n_2}{n_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä lukuja, ja kulma saadaan asteina.
 **Sijoitus:** $\alpha_\text{r} = \sin^{-1}\dfrac{1{,}00}{1{,}33} = \sin^{-1} 0{,}7519 = 48{,}75^\circ$
@@ -11,7 +11,7 @@
 ## fy7-12-L1-02
 **Annettu:** timantin taitekerroin $n_1 = 2{,}42$, ilman taitekerroin $n_2 = 1{,}00$
 **Kysytty:** timantin ja ilman rajapinnan rajakulma $\alpha_\text{r}$ asteina
-**Periaate:** Valo tulee timantista ilmaan eli suuremman taitekertoimen aineesta pienemmän, joten rajakulma on olemassa. Rajakulmassa taitekulma on $90^\circ$, ja taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ saadaan rajakulman sini.
+**Periaate:** Valo tulee timantista ilmaan eli suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen, joten rajakulma on olemassa. Rajakulmassa taitekulma on $90^\circ$, ja taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ saadaan rajakulman sini.
 **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \alpha_\text{r} &= \sin^{-1}\frac{n_2}{n_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä lukuja.
 **Sijoitus:** $\alpha_\text{r} = \sin^{-1}\dfrac{1{,}00}{2{,}42} = \sin^{-1} 0{,}4132 = 24{,}41^\circ$
@@ -31,12 +31,12 @@
 ## fy7-12-L1-04
 **Annettu:** lasin taitekerroin $n = 1{,}47$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
 **Kysytty:** valon nopeus $v$ kuidun lasissa kilometreinä sekunnissa
-**Periaate:** Taitekerroin kertoo, kuinka monta kertaa suurempi valon nopeus tyhjiössä on kuin valon nopeus aineessa. Siksi lasissa valo etenee nopeudella $c : n$.
+**Periaate:** Taitekerroin kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa. Siksi lasissa valo etenee nopeudella $c : n$.
 **Kaava:** $n = \dfrac{c}{v}$, josta $v = \dfrac{c}{n}$
 **Muunnokset:** Lopuksi $1\,\text{km} = 1000\,\text{m}$, joten $1\,\tfrac{\text{m}}{\text{s}} = \tfrac{1}{1000}\,\tfrac{\text{km}}{\text{s}}$.
 **Sijoitus:** $v = \dfrac{3{,}00 \cdot 10^8\,\text{m/s}}{1{,}47} = 2{,}041 \cdot 10^8\,\text{m/s} = 2{,}041 \cdot 10^5\,\text{km/s}$
 **Vastaus:** $2{,}04 \cdot 10^5\,\text{km/s}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}47$.
-**Järkevyys:** Nopeus on noin kaksi kolmasosaa valon nopeudesta tyhjiössä, $300\,000\,\text{km/s}$, kuten lasille pitää. Se on pienempi kuin $c$, koska taitekerroin on suurempi kuin yksi.
+**Järkevyys:** Nopeus on noin kaksi kolmasosaa valon nopeudesta tyhjiössä, $300\,000\,\text{km/s}$, kuten lasissa kuuluukin. Se on pienempi kuin $c$, koska taitekerroin on suurempi kuin yksi.
 
 ## fy7-12-L1-05
 **Annettu:** valon nopeus kuidussa $v = 2{,}0 \cdot 10^8\,\text{m/s}$, kuidun pituus $s = 100\,\text{km}$
@@ -46,7 +46,7 @@
 **Muunnokset:** $s = 100\,\text{km} = 100 \cdot 1000\,\text{m} = 1{,}00 \cdot 10^5\,\text{m}$. Lopuksi $1\,\text{s} = 1000\,\text{ms}$.
 **Sijoitus:** $t = \dfrac{1{,}00 \cdot 10^5\,\text{m}}{2{,}0 \cdot 10^8\,\text{m/s}} = 5{,}0 \cdot 10^{-4}\,\text{s} = 0{,}50\,\text{ms}$
 **Vastaus:** $0{,}50\,\text{ms}$, kaksi merkitsevää numeroa kuten nopeus $2{,}0 \cdot 10^8\,\text{m/s}$.
-**Järkevyys:** Valo kulkee kuidussa $200\,\text{km}$ millisekunnissa, joten puoleen matkaan, $100\,\text{km}$:iin, kuluu puoli millisekuntia. Aika on lyhyt, kuten valon nopeudella pitää.
+**Järkevyys:** Valo kulkee kuidussa $200\,\text{km}$ millisekunnissa, joten puolet lyhyempään, $100\,\text{km}$:n matkaan kuluu puoli millisekuntia. Aika on lyhyt, kuten valon nopeudella kuuluukin.
 
 ## fy7-12-L2-01
 **Annettu:** ytimen taitekerroin $n_1 = 1{,}47$, ytimen ja kuoren rajapinnan rajakulma $\alpha_\text{r} = 75{,}0^\circ$
@@ -71,7 +71,7 @@
 ## fy7-12-L2-03
 **Annettu:** muovin ja ilman rajapinnan rajakulma $\alpha_\text{r} = 42{,}0^\circ$, ilman taitekerroin $n_2 = 1{,}00$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
 **Kysytty:** valon nopeus $v$ muovissa kilometreinä sekunnissa
-**Periaate:** Rajakulmasta saadaan muovin taitekerroin, koska rajakulmassa taitekulma ilmassa on $90^\circ$. Taitekerroin taas kertoo, kuinka monta kertaa hitaammin valo etenee muovissa kuin tyhjiössä.
+**Periaate:** Rajakulmasta saadaan muovin taitekerroin, koska rajakulmassa taitekulma ilmassa on $90^\circ$. Taitekerroin taas kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen muovissa.
 **Kaava:** $$\begin{aligned} n \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n} \\ n &= \frac{n_2}{\sin\alpha_\text{r}} \\ v &= \frac{c}{n} \\ &= \frac{c \sin\alpha_\text{r}}{n_2} \end{aligned}$$
 **Muunnokset:** Lopuksi $1\,\text{km} = 1000\,\text{m}$.
 **Sijoitus:** $n = \dfrac{1{,}00}{\sin 42{,}0^\circ} = \dfrac{1{,}00}{0{,}6691} = 1{,}494$ ja $v = \dfrac{3{,}00 \cdot 10^8\,\text{m/s}}{1{,}494} = 2{,}007 \cdot 10^8\,\text{m/s} = 2{,}007 \cdot 10^5\,\text{km/s}$
@@ -111,7 +111,7 @@
 ## fy7-12-L3-03
 **Annettu:** lasin taitekerroin $n_1 = 1{,}50$, veden taitekerroin $n_2 = 1{,}33$, tulokulma $\alpha_1 = 60^\circ$
 **Kysytty:** taitekulma $\alpha_2$ vesipisarassa asteina
-**Periaate:** Ensin tarkistetaan, kokonaisheijastuuko säde myös vettä vasten: lasin ja veden rajakulma on $\sin\alpha_\text{r} = 1{,}33 : 1{,}50$, josta $\alpha_\text{r} = 62{,}46^\circ$. Tulokulma $60^\circ$ on pienempi kuin rajakulma, joten säde ei kokonaisheijastu vaan taittuu veteen. Taitekulma saadaan taittumislaista. Ilmaa vasten rajakulma on vain $41{,}8^\circ$, joten ilmaa vasten säde kokonaisheijastuu.
+**Periaate:** Ensin tarkistetaan, kokonaisheijastuuko säde myös vettä vasten: lasin ja veden rajakulmalle pätee $\sin\alpha_\text{r} = 1{,}33 : 1{,}50$, josta $\alpha_\text{r} = 62{,}46^\circ$. Tulokulma $60^\circ$ on pienempi kuin rajakulma, joten säde ei kokonaisheijastu vaan taittuu veteen. Taitekulma saadaan taittumislaista. Ilmaa vasten rajakulma on vain $41{,}8^\circ$, joten ilmaa vasten säde kokonaisheijastuu.
 **Kaava:** $n_1 \sin\alpha_1 = n_2 \sin\alpha_2$, josta $\alpha_2 = \sin^{-1}\dfrac{n_1 \sin\alpha_1}{n_2}$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulmat ovat asteina.
 **Sijoitus:** $\alpha_2 = \sin^{-1}\dfrac{1{,}50 \cdot \sin 60^\circ}{1{,}33} = \sin^{-1}\dfrac{1{,}299}{1{,}33} = \sin^{-1} 0{,}9767 = 77{,}61^\circ$
@@ -126,7 +126,7 @@
 ## fy7-12-L1-07
 **Annettu:** akryylin taitekerroin $n_1 = 1{,}49$, veden taitekerroin $n_2 = 1{,}33$
 **Kysytty:** akryylin ja veden rajapinnan rajakulma $\alpha_\text{r}$ asteina
-**Periaate:** Valo tulee akryylistä veteen eli suuremman taitekertoimen aineesta pienemmän, joten rajakulma on olemassa. Rajakulmassa taitekulma on $90^\circ$, joten taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ saadaan rajakulman sini.
+**Periaate:** Valo tulee akryylistä veteen eli suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen, joten rajakulma on olemassa. Rajakulmassa taitekulma on $90^\circ$, joten taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ saadaan rajakulman sini.
 **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \alpha_\text{r} &= \sin^{-1}\frac{n_2}{n_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä lukuja, ja kulma saadaan asteina.
 **Sijoitus:** $\alpha_\text{r} = \sin^{-1}\dfrac{1{,}33}{1{,}49} = \sin^{-1} 0{,}8926 = 63{,}20^\circ$
@@ -146,7 +146,7 @@
 ## fy7-12-L2-05
 **Annettu:** taulukon rajakulmat $41{,}8^\circ$, $42{,}6^\circ$, $41{,}5^\circ$, $42{,}3^\circ$ ja $42{,}0^\circ$; ilman taitekerroin $n_2 = 1{,}00$; taulukkoarvot: akryyli $1{,}49$ ja polystyreeni $1{,}59$
 **Kysytty:** muovin taitekerroin $n$ rajakulman keskiarvosta, sen hajonta ja muovin tunnistus
-**Periaate:** Valo tulee muovista ilmaan eli suuremman taitekertoimen aineesta pienemmän, joten rajakulmassa $n \sin\alpha_\text{r} = n_2 \sin 90^\circ$. Toistetun mittauksen tulos on keskiarvo, ja puolet vaihteluvälistä on yksinkertainen arvio mittaussarjan hajonnasta. Hajonta kertoo, millä välillä taitekertoimen arvo on todennäköisesti.
+**Periaate:** Valo tulee muovista ilmaan eli suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen, joten rajakulmassa $n \sin\alpha_\text{r} = n_2 \sin 90^\circ$. Toistetun mittauksen tulos on keskiarvo, ja puolet vaihteluvälistä on yksinkertainen arvio mittaussarjan hajonnasta. Hajonta kertoo, millä välillä taitekertoimen arvo on todennäköisesti.
 **Kaava:** $$\begin{aligned} n \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n} \\ n &= \frac{n_2}{\sin\alpha_\text{r}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekerroin on yksikötön.
 **Sijoitus:** Mittausten summa on $$\begin{aligned} &41{,}8^\circ + 42{,}6^\circ + 41{,}5^\circ \\ &+ 42{,}3^\circ + 42{,}0^\circ \\ &= 210{,}2^\circ \end{aligned}$$, joten keskiarvo on $\alpha_\text{r} = 210{,}2^\circ : 5 = 42{,}04^\circ$, joten $n = \dfrac{1{,}00}{\sin 42{,}04^\circ} = \dfrac{1{,}00}{0{,}6696} = 1{,}493$. Hajonta on $\tfrac{1}{2} \cdot (42{,}6^\circ - 41{,}5^\circ) = 0{,}55^\circ$. Ääriarvoja vastaavat taitekertoimet ovat $n = 1{,}00 : \sin 42{,}6^\circ = 1{,}477$ ja $n = 1{,}00 : \sin 41{,}5^\circ = 1{,}509$.
@@ -196,7 +196,7 @@ Kuidulla B taitekertoimien ero on suurin, ja siksi sekä vastaanottokulma että 
 **Kysytty:** pienin taivutussäde $R_\text{min}$ millimetreinä, jolla vaarallisinkin säde vielä kokonaisheijastuu
 **Periaate:** Mutkaan tuleva akselin suuntainen säde jatkaa suoraan ja osuu ulkoreunan rajapintaan. Mutkan keskipisteestä $\text{O}$ mitattuna ulkoreunan säde on $R + a$ ja sisäreunan vierestä kulkevan säteen etäisyys keskipisteestä on $R - a$. Säde on kohtisuorassa mutkan alkukohdan sädettä vastaan, joten keskipisteestä säteen reitille piirretty kohtisuora on pituudeltaan $R - a$.
 
-Suorakulmaisessa kolmiossa, jonka hypotenuusa on ulkoreunan säde $R + a$, tulokulman $\alpha$ sini on $\sin\alpha = (R - a) : (R + a)$. Tämä on pienin kaikista tulokulmista, koska muiden säteiden reitit ovat kauempana keskipisteestä, joten sisäreunan vierestä kulkeva säde vuotaa ulos ensimmäisenä. Kokonaisheijastukseen vaaditaan $\alpha \ge \alpha_\text{r}$, jolle $\sin\alpha_\text{r} = n_2 : n_1$.
+Suorakulmaisessa kolmiossa, jonka hypotenuusa on ulkoreunan säde $R + a$, tulokulman $\alpha$ sini on $\sin\alpha = (R - a) : (R + a)$. Tämä on pienin kaikista tulokulmista, koska muiden säteiden reitit ovat kauempana keskipisteestä, joten sisäreunan vierestä kulkeva säde vuotaa ulos ensimmäisenä. Kokonaisheijastumiseen vaaditaan $\alpha \ge \alpha_\text{r}$, jolle $\sin\alpha_\text{r} = n_2 : n_1$.
 
 <svg data-fig="fy7-12/kuitu"></svg>
 
@@ -225,14 +225,14 @@ $\alpha_\text{r} = 48{,}75^\circ \approx 48{,}8^\circ$
 
 Tulokulma $50{,}0^\circ$ on suurempi kuin rajakulma $48{,}8^\circ$. Taittumislaista tulisi $\sin\alpha_2 = 1{,}33 \cdot \sin 50{,}0^\circ$, eli $\sin\alpha_2 = 1{,}02 > 1$, joten taittunutta sädettä ei ole. Säde kokonaisheijastuu: kaikki valo heijastuu vedenpinnasta takaisin veteen heijastuskulmassa $50{,}0^\circ$.
 
-Perustelu on siis, että tulokulma $50{,}0^\circ$ on suurempi kuin veden ja ilman rajakulma $48{,}8^\circ$. Jos kulman $40{,}0^\circ$ pitää tulokulmana, mittaa kulman pinnasta, ja silloin päätyy väärin osittaiseen taittumiseen ilmaan.
+Perustelu on siis, että tulokulma $50{,}0^\circ$ on suurempi kuin veden ja ilman rajakulma $48{,}8^\circ$. Jos tulokulmaksi ottaa $40{,}0^\circ$, on mitannut kulman pinnasta eikä normaalista ja päätyy virheellisesti siihen, että osa valosta taittuu ilmaan.
 
 Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näyttää siltä, ettei rajakulmaa ole. Väite taittumisesta normaalista poispäin on tosi, mutta se ei kerro, ylittääkö tulokulma rajakulman. Valo kulkisi pitkin vedenpintaa vain, jos tulokulma olisi täsmälleen rajakulma.
 
 ## fy7-12-L1-09
 **Annettu:** safiirin taitekerroin $n_1 = 1{,}77$, ilman taitekerroin $n_2 = 1{,}00$, kuvaaja rajakulmasta taitekertoimen funktiona
 **Kysytty:** safiirin ja ilman rajakulma $\alpha_\text{r}$ asteina
-**Periaate:** Valo tulee safiirista ilmaan eli suuremman taitekertoimen aineesta pienemmän, joten rajakulma on olemassa. Kuvaajan käyrä esittää juuri tätä riippuvuutta, joten rajakulma voidaan lukea suoraan käyrältä. Lukemisen voi tarkistaa kaavalla $\sin\alpha_\text{r} = n_2 : n_1$.
+**Periaate:** Valo tulee safiirista ilmaan eli suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen, joten rajakulma on olemassa. Kuvaajan käyrä esittää juuri tätä riippuvuutta, joten rajakulma voidaan lukea suoraan käyrältä. Lukemisen voi tarkistaa kaavalla $\sin\alpha_\text{r} = n_2 : n_1$.
 **Kuvaajan lukeminen:** Vaaka-akselin kohdasta $n_1 = 1{,}77$ vedetään pystysuora viiva käyrään. Käyrän pisteestä mennään vaakasuoraan pystyakselille, ja kulma luetaan ruudukon viivoilta: se on viivojen $30^\circ$ ja $35^\circ$ välissä, aivan lähellä $35^\circ$:n viivaa. Luku on $\alpha_\text{r} \approx 34^\circ$ (lukematarkkuus noin $\pm 1^\circ$).
 **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \alpha_\text{r} &= \sin^{-1}\frac{n_2}{n_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulma luetaan asteina.
@@ -252,7 +252,7 @@ Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näy
 **Järkevyys:** Valo kulkee aineessa hitaammin kuin tyhjiössä ($3{,}00 \cdot 10^5\,\text{km/s}$), ja nopeus on tässä noin $57\,\%$ siitä. Taitekerroin $1{,}74$ on lasin ($1{,}50$) ja timantin ($2{,}42$) välissä, joten nopeuden pitää olla lasin nopeuden ($2{,}00 \cdot 10^5\,\text{km/s}$) ja timantin nopeuden ($1{,}24 \cdot 10^5\,\text{km/s}$) välissä.
 
 ## fy7-12-L2-10
-**Kysytty:** valon kuidun läpi kulkemiseen kuluvan ajan $t$ suuruusluokka sekunteina.
+**Kysytty:** ajan $t$ suuruusluokka sekunteina, kun valo kulkee kuidun läpi.
 **Periaate:** Aineessa valo kulkee nopeudella $v = c : n$, ja tasaisella nopeudella kuljettu matka on $L = vt$. Siksi aika on $t = L : v = nL : c$.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
@@ -260,7 +260,7 @@ Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näy
 
 **Kaava symbolein.** $t = \dfrac{L}{v} = \dfrac{nL}{c}$.
 
-**Arvio päässä.** $t \approx \dfrac{1{,}5\cdot10^{5}}{3\cdot10^{8}}\,\text{s} = 5\cdot10^{-4}\,\text{s}$, siis noin $10^{-3}\,\text{s}$.
+**Arvio päässä.** $t \approx \dfrac{1{,}5\cdot10^{5}}{3\cdot10^{8}}\,\text{s} = 5\cdot10^{-4}\,\text{s}$, siis suuruusluokaltaan $10^{-3}\,\text{s}$.
 
 **Tarkempi lasku.** $t = nL : c = 4{,}9\cdot10^{-4}\,\text{s}$. Suuruusluokkien raja on kerroin noin $3$ (tarkemmin $\sqrt{10} \approx 3{,}2$), ja $4{,}9$ on rajan yli, joten suuruusluokka on $10^{-3}\,\text{s}$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
 

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 80f7010f8ecbe0c4
+CONTENT-HASH: fcd5261827bfff9c
 
 ## Blocking
 None.
@@ -8,6 +8,4 @@ None.
 None.
 
 ## Checked
-- "Ihanteellisen" added to fi-easy kaksi; all variants in three languages now state ideal polarisers.
-- Figure and alts removed from two variants; no text refers to a figure.
-- Neutral template: only the picture was removed, so the round 1 recomputation (12 tests, 57 rows, 0 differences) stands.
+batch delta review of the 121.8 language corrections: the feedback now names the intensity as the halved quantity, which agrees with I₁ = ½I₀.

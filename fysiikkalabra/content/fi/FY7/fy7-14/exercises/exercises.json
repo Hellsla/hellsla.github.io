@@ -8,7 +8,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 840, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
+        {"value": 840, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
         {"value": 558.6, "feedback": "Aalto, joka heijastuu takapinnasta, kulkee kalvon läpi kahdesti."}
       ]
     },
@@ -26,12 +26,12 @@
     {
       "id": "fy7-14-L1-03",
       "level": 1,
-      "text": "Kameran linssin lasin pinnalle höyrystetään $\\text{MgF}_2$-pinnoite ($n = 1{,}38$), jotta aallonpituuden $500\\,\\text{nm}$ valo heijastuisi mahdollisimman vähän. Lasin taitekerroin on $1{,}52$, ja valo tulee kohtisuoraan. Kuinka paksu on ohuin tällainen pinnoite?",
+      "text": "Kameran linssin lasin pinnalle höyrystetään $\\text{MgF}_2$-pinnoite ($n = 1{,}38$), jotta valo, jonka aallonpituus on $500\\,\\text{nm}$, heijastuisi mahdollisimman vähän. Lasin taitekerroin on $1{,}52$, ja valo tulee kohtisuoraan. Kuinka paksu on ohuin tällainen pinnoite?",
       "answer": 90.5797,
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 125, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
+        {"value": 125, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
         {"value": 181.2, "feedback": "Tarkista interferenssiehto. Tutki kumpikin pinta erikseen: kääntyykö heijastuva aalto siinä? Päättele siitä, kuinka suuri matkaero heikentää heijastusta."}
       ]
     },
@@ -39,13 +39,13 @@
       "id": "fy7-14-L1-04",
       "level": 1,
       "core": true,
-      "text": "Saippuakalvon taitekerroin on $1{,}33$, ja sen molemmin puolin on ilmaa. Valo tulee kohtisuoraan kalvoon. Kuinka paksu on ohuin kalvo, joka heijastaa aallonpituuden $600\\,\\text{nm}$ valoa voimakkaimmin?",
+      "text": "Saippuakalvon taitekerroin on $1{,}33$, ja sen molemmin puolin on ilmaa. Valo tulee kohtisuoraan kalvoon. Kuinka paksu on ohuin kalvo, joka heijastaa voimakkaimmin valoa, jonka aallonpituus on $600\\,\\text{nm}$?",
       "answer": 112.782,
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 225.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka monta aallonpituuden osaa matkaeron pitää olla."},
-        {"value": 150, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 225.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka suuri osa aallonpituudesta matkaeron pitää olla."},
+        {"value": 150, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
@@ -71,12 +71,12 @@
         {
           "text": "Kummassakin pinnassa, koska kalvon molemmin puolin on täsmälleen samaa ainetta eli ilmaa.",
           "figure": "fy7-14/pick-both",
-          "feedback": "Aine kalvon molemmin puolin on sama, mutta kääntyminen riippuu rajapinnan taitekertoimista. Vain pinta, jossa taitekerroin kasvaa, kääntää aallon, ja pintoja on kaksi eri laatua."
+          "feedback": "Aine kalvon molemmin puolin on sama, mutta kääntyminen riippuu rajapinnan taitekertoimista. Vain pinta, jossa taitekerroin kasvaa, kääntää aallon. Kalvon toisessa pinnassa taitekerroin kasvaa ja toisessa pienenee."
         },
         {
           "text": "Vain alapinnassa, koska valo heijastuu siinä pienemmän taitekertoimen ainetta vasten.",
           "figure": "fy7-14/pick-low",
-          "feedback": "Päinvastoin: kalvosta ilmaan (1,33 → 1,00) valo heijastuu pienemmän taitekertoimen ainetta vasten, ja silloin aalto ei käänny. Alapinnan heijastus säilyttää vaiheensa."
+          "feedback": "Päinvastoin: kalvosta ilmaan (1,33 → 1,00) valo heijastuu pienemmän taitekertoimen ainetta vasten, ja silloin aalto ei käänny. Alapinnasta heijastuneen aallon vaihe ei muutu."
         },
         {
           "text": "Vain yläpinnassa, koska valo heijastuu siinä suuremman taitekertoimen ainetta vasten.",
@@ -94,7 +94,7 @@
     {
       "id": "fy7-14-L1-07",
       "level": 1,
-      "text": "Veden ($n = 1{,}33$) pinnalla on öljykalvo, jonka taitekerroin on $1{,}47$. Valo tulee ilmasta kohtisuoraan kalvoon. Kuinka paksu on ohuin öljykalvo, joka heijastaa aallonpituuden $570\\,\\text{nm}$ valoa voimakkaimmin?",
+      "text": "Veden ($n = 1{,}33$) pinnalla on öljykalvo, jonka taitekerroin on $1{,}47$. Valo tulee ilmasta kohtisuoraan kalvoon. Kuinka paksu on ohuin öljykalvo, joka heijastaa voimakkaimmin valoa, jonka aallonpituus on $570\\,\\text{nm}$?",
       "kind": [
         "reasoning"
       ],
@@ -102,7 +102,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 193.9, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka monta aallonpituuden osaa matkaeron pitää olla."}
+        {"value": 193.9, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka suuri osa aallonpituudesta matkaeron pitää olla."}
       ]
     },
     {
@@ -116,7 +116,7 @@
       "unit": "",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.128, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
+        {"value": 1.128, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
         {"value": 0.75, "feedback": "Aalto, joka heijastuu takapinnasta, kulkee kalvon läpi kahdesti."}
       ]
     },
@@ -134,7 +134,7 @@
       "choices": [
         {
           "text": "$d = \\dfrac{\\lambda}{4n}$",
-          "feedback": "Tässä on unohdettu yläpinnan heijastuksen puolen aallonpituuden siirtymä. Siirtymän vuoksi matkaero $2nd = \\tfrac{1}{2}\\lambda$ tekee interferenssistä vahvistavan, joten tämä paksuus on ensimmäinen kirkas rengas."
+          "feedback": "Tässä on unohdettu yläpinnan heijastuksen puolen aallonpituuden siirtymä. Siirtymän vuoksi matkaero $2nd = \\tfrac{1}{2}\\lambda$ tekee interferenssistä vahvistavan, joten tällä paksuudella on ensimmäinen kirkas rengas."
         },
         {
           "text": "$d = \\dfrac{\\lambda}{n}$",
@@ -166,7 +166,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 480, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 480, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
@@ -177,36 +177,36 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 440, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 440, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
       "id": "fy7-14-L2-03",
       "level": 2,
-      "text": "Lasin ($n = 1{,}52$) pinnalle tehdään $\\text{MgF}_2$-pinnoite ($n = 1{,}38$), jonka pitää heijastaa aallonpituuden $520\\,\\text{nm}$ valoa mahdollisimman vähän, kun valo tulee kohtisuoraan. Valmistaja haluaa kerroksen, joka on paksumpi kuin ohuin mahdollinen. Kuinka paksu on toiseksi ohuin pinnoite, joka heijastaa tätä aallonpituutta heikoimmin?",
+      "text": "Lasin ($n = 1{,}52$) pinnalle tehdään $\\text{MgF}_2$-pinnoite ($n = 1{,}38$), jonka pitää heijastaa valoa mahdollisimman vähän aallonpituudella $520\\,\\text{nm}$, kun valo tulee kohtisuoraan. Valmistaja haluaa kerroksen, joka on paksumpi kuin ohuin mahdollinen. Kuinka paksu on toiseksi ohuin pinnoite, joka heijastaa tätä aallonpituutta heikoimmin?",
       "answer": 282.6087,
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
         {"value": 94.2, "feedback": "Tämä on ohuin mahdollinen pinnoite. Kysytään toiseksi ohuinta."},
-        {"value": 390, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 390, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
       "id": "fy7-14-L2-04",
       "level": 2,
-      "text": "Säteenjakajassa lasin ($n = 1{,}52$) pinnalle tehdään ohut titaanidioksidikerros, jonka pitää heijastaa aallonpituuden $550\\,\\text{nm}$ valoa mahdollisimman paljon. Oletetaan, että kerroksen taitekerroin on $2{,}30$ ja että valo tulee ilmasta kohtisuoraan kerrokseen. Kuinka paksu on ohuin tällainen kerros?",
+      "text": "Säteenjakajassa lasin ($n = 1{,}52$) pinnalle tehdään ohut titaanidioksidikerros, jonka pitää heijastaa valoa mahdollisimman paljon aallonpituudella $550\\,\\text{nm}$. Oletetaan, että kerroksen taitekerroin on $2{,}30$ ja että valo tulee ilmasta kohtisuoraan kerrokseen. Kuinka paksu on ohuin tällainen kerros?",
       "answer": 59.7826,
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 119.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka monta aallonpituuden osaa matkaeron pitää olla."}
+        {"value": 119.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka suuri osa aallonpituudesta matkaeron pitää olla."}
       ]
     },
     {
       "id": "fy7-14-L2-05",
       "level": 2,
-      "text": "Taulukossa on esimerkkiaineisto: ohuen saippuakalvon paksuus $d$ ja voimakkaimmin heijastuva näkyvän valon aallonpituus $\\lambda$ viidessä kohdassa. Kalvo on ilmassa, valo tulee kohtisuoraan, ja kaikissa kohdissa heijastuu voimakkaimmin sama kertaluku $k$.\n\na) Piirrä kuvaaja, jossa aallonpituus $\\lambda$ on paksuuden $d$ funktio, ja sovita pisteisiin suora. Päättele kertaluku $k$ ja perustele, miksi toinen mahdollinen kertaluku ei käy.\n\nb) Määritä kalvon taitekerroin $n$ suoran kulmakertoimesta.\n\nVastauslaatikkoon tulee b-kohdan taitekerroin.",
+      "text": "Taulukossa on esimerkkiaineisto: ohuen saippuakalvon paksuus $d$ ja voimakkaimmin heijastuva näkyvän valon aallonpituus $\\lambda$ viidessä kohdassa. Kalvo on ilmassa, valo tulee kohtisuoraan, ja voimakkaimmin heijastuvan aallonpituuden kertaluku $k$ on kaikissa kohdissa sama.\n\na) Piirrä kuvaaja, jossa aallonpituus $\\lambda$ on paksuuden $d$ funktio, ja sovita pisteisiin suora. Päättele kertaluku $k$ ja perustele, miksi toinen mahdollinen kertaluku ei käy.\n\nb) Määritä kalvon taitekerroin $n$ suoran kulmakertoimesta.\n\nVastauslaatikkoon tulee b-kohdan taitekerroin.",
       "kind": [
         "data",
         "graph",
@@ -248,7 +248,7 @@
     {
       "id": "fy7-14-L2-06",
       "level": 2,
-      "text": "Oppilas tutki saippuakalvoa ($n = 1{,}33$), jonka paksuus on eräässä kohdassa $250\\,\\text{nm}$ ja jonka molemmin puolin on ilmaa. Valkoinen valo tulee kohtisuoraan kalvoon.\n\nOppilaan ratkaisu: ”Matkaero on $2nd = 2 \\cdot 1{,}33 \\cdot 250\\,\\text{nm} = 665\\,\\text{nm}$. Se on yksi kokonainen punaisen valon aallonpituus, joten punaisen valon aallot ovat samassa vaiheessa ja vahvistavat toisiaan. Kalvo näyttää tässä kohdassa punaiselta.”\n\na) Mikä virhe oppilaan päättelyssä on?\n\nb) Mikä näkyvän valon ($400$–$700\\,\\text{nm}$) aallonpituus heijastuu tässä kohdassa todella voimakkaimmin?\n\nVastauslaatikkoon tulee b-kohdan aallonpituus.",
+      "text": "Opiskelija tutki saippuakalvoa ($n = 1{,}33$), jonka paksuus on eräässä kohdassa $250\\,\\text{nm}$ ja jonka molemmin puolin on ilmaa. Valkoinen valo tulee kohtisuoraan kalvoon.\n\nOpiskelijan ratkaisu: ”Matkaero on $2nd = 2 \\cdot 1{,}33 \\cdot 250\\,\\text{nm} = 665\\,\\text{nm}$. Se on yksi kokonainen punaisen valon aallonpituus, joten punaisen valon aallot ovat samassa vaiheessa ja vahvistavat toisiaan. Kalvo näyttää tässä kohdassa punaiselta.”\n\na) Mikä virhe opiskelijan päättelyssä on?\n\nb) Mikä näkyvän valon ($400$–$700\\,\\text{nm}$) aallonpituus heijastuu tässä kohdassa todella voimakkaimmin?\n\nVastauslaatikkoon tulee b-kohdan aallonpituus.",
       "kind": [
         "error",
         "reasoning"
@@ -257,7 +257,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 665, "feedback": "Tämä on oppilaan päättelyn arvo. Kääntyykö aalto heijastuessaan jommassakummassa pinnassa?"}
+        {"value": 665, "feedback": "Tämä on opiskelijan päättelyn arvo. Kääntyykö aalto heijastuessaan jommassakummassa pinnassa?"}
       ]
     },
     {
@@ -334,7 +334,7 @@
     {
       "id": "fy7-14-L2-09",
       "level": 2,
-      "text": "Kameran linssin lasipinnalla on heijastuksenestopinnoite, jonka taitekerroin on $1{,}38$ ja joka on mitoitettu vihreälle valolle, jonka aallonpituus on $550\\,\\text{nm}$. Arvioi ensin päässä, minkä suuruusluokan paksuuden ohuin mahdollinen pinnoite tarvitsee. Vastaa metreinä.",
+      "text": "Kameran linssin lasipinnalla on heijastuksenestopinnoite, jonka taitekerroin on $1{,}38$ ja joka on mitoitettu vihreälle valolle, jonka aallonpituus on $550\\,\\text{nm}$. Arvioi ensin päässä, mitä suuruusluokkaa ohuimman mahdollisen pinnoitteen paksuus on. Vastaa metreinä.",
       "kind": [
         "model",
         "reasoning"
@@ -412,13 +412,13 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 787.5, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 787.5, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
       "id": "fy7-14-L3-04",
       "level": 3,
-      "text": "Syventävä tehtävä. Veden pinnalle on päässyt öljyä, ja se muodostaa ohuen kalvon. Taitekertoimet ovat ilmalla $1{,}00$, öljyllä $1{,}47$ ja vedellä $1{,}33$. Valkoinen valo tulee kohtisuoraan kalvoon. Eräässä kohdassa kalvon paksuus on $450\\,\\text{nm}$.\n\na) Päättele, kumpi pinnoista kääntää heijastuvan aallon, ja laske, mitkä näkyvän valon ($400$–$700\\,\\text{nm}$) aallonpituudet heijastuvat tässä kohdassa voimakkaimmin. Mikä väri kohta on?\n\nb) Kalvo ohenee, kun öljy leviää. Kuinka paksuksi kalvo on ohentunut, kun a-kohdassa voimakkaimmin heijastunut aallonpituus heijastuu ensimmäistä kertaa heikoimmin (heikentävä interferenssi, $2nd = k\\lambda$)?\n\nc) Selitä, miksi kalvo näyttää tummalta ja lähes värittömältä kohdassa, jossa sen paksuus on paljon pienempi kuin näkyvän valon aallonpituus.\n\nVastauslaatikkoon tulee b-kohdan paksuus.",
+      "text": "Syventävä tehtävä. Veden pinnalle on päässyt öljyä, ja se muodostaa ohuen kalvon. Taitekertoimet ovat ilmalla $1{,}00$, öljyllä $1{,}47$ ja vedellä $1{,}33$. Valkoinen valo tulee kohtisuoraan kalvoon. Eräässä kohdassa kalvon paksuus on $450\\,\\text{nm}$.\n\na) Päättele, kumpi pinnoista kääntää heijastuvan aallon, ja laske, mitkä näkyvän valon ($400$–$700\\,\\text{nm}$) aallonpituudet heijastuvat tässä kohdassa voimakkaimmin. Minkä värinen kohta on?\n\nb) Kalvo ohenee, kun öljy leviää. Kuinka paksu kalvo on, kun a-kohdassa voimakkaimmin heijastunut aallonpituus heijastuu ensimmäistä kertaa heikoimmin (heikentävä interferenssi, $2nd = k\\lambda$)?\n\nc) Selitä, miksi kalvo näyttää tummalta ja lähes värittömältä kohdassa, jossa sen paksuus on paljon pienempi kuin näkyvän valon aallonpituus.\n\nVastauslaatikkoon tulee b-kohdan paksuus.",
       "kind": [
         "model",
         "reasoning"

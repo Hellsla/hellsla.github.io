@@ -83,7 +83,7 @@
      "notes": "Ikkunalasin pinnat ovat yhdensuuntaiset, prisman vinot: siksi prisma levittää värit näkyviin."},
 
     {"type": "kokeile", "id": "aine", "title": "$A = 60^\\circ$, $\\alpha_1 = 50^\\circ$: missä aineessa värit erkanevat eniten?", "poster": "fy7-11/prism",
-     "notes": "Pidä $A = 60^\\circ$ ja $\\alpha_1 = 50^\\circ$. Ennustakaa, sitten vaihda ainetta: kruunulasi, flinttilasi, vesi."},
+     "notes": "Pidä $A = 60^\\circ$ ja $\\alpha_1 = 50^\\circ$. Pyydä ennusteet ja vaihda sitten ainetta: kruunulasi, flinttilasi, vesi."},
 
     {"type": "esimerkki", "id": "esim2", "title": "Sininen valo vedessä", "box": "Esimerkki 2", "cols": "c46", "pen": false,
      "left": [

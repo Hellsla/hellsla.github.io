@@ -110,7 +110,7 @@
        {"p": "Koulun käämi: $600$ kierrosta, pituus $15{,}0\\,\\text{cm}$, virta $2{,}50\\,\\text{A}$.", "f": false},
        {"p": "Käämi on pitkä paksuuteensa verrattuna, ja sen sisällä on ilmaa.", "f": false},
        {"p": "**a)** Kuinka suuri on magneettivuon tiheys käämin keskellä?", "f": false},
-       {"p": "**b)** Montako kertaa Maan kenttä $50\\,\\mu\\text{T}$ se on?", "f": false}
+       {"p": "**b)** Kuinka moninkertainen se on Maan kenttään $50\\,\\mu\\text{T}$ verrattuna?", "f": false}
      ],
      "right": [{"fig": "kalvo/coil", "f": false}]},
 

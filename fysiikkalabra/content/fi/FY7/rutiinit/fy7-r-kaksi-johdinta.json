@@ -7,10 +7,10 @@
     "kisko": "Kahdessa pitkässä yhdensuuntaisessa virtakiskossa kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kiskot ovat ${{d}}\\,\\text{cm}$:n päässä toisistaan.",
     "kaapeli": "Kahdessa pitkässä yhdensuuntaisessa kaapelissa kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kaapelien etäisyys on ${{d}}\\,\\text{cm}$."
    },
-   "kysymys": "Kuinka suuri voima kohdistuu ${{l}}\\,\\text{m}$ pitkään osaan yhtä johdinta? Vastaa yksikössä $\\text{mN}$.",
+   "kysymys": "Kuinka suuri voima kohdistuu yhden johtimen ${{l}}\\,\\text{m}$:n pituiseen osaan? Vastaa yksikössä $\\text{mN}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $I_1={{i1}}\\,\\text{A}$, $I_2={{i2}}\\,\\text{A}$, $l={{l}}\\,\\text{m}$, $d={{d}}\\,\\text{cm}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: voiman suuruus $F$.",
-    "**Periaate.** Toisen johtimen virta synnyttää magneettikentän, joka kohdistaa voiman toiseen johtimeen.",
+    "**Periaate.** Yhden johtimen virta synnyttää magneettikentän, joka kohdistaa voiman toiseen johtimeen.",
     "**Kaava.** $F=\\dfrac{\\mu_0 I_1 I_2 l}{2\\pi d}$",
     "**Muunnokset.** Etäisyys on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $F=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{d}}\\cdot0{,}01\\,\\text{m}}$",
@@ -21,12 +21,12 @@
   },
   "etaisyys": {
    "tilanne": {
-    "kaapeli": "Kahdessa pitkässä yhdensuuntaisessa johtimessa kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Johtimen ${{l}}\\,\\text{m}$ pitkään osaan kohdistuu voima ${{F}}\\,\\text{mN}$."
+    "kaapeli": "Kahdessa pitkässä yhdensuuntaisessa johtimessa kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Johtimen ${{l}}\\,\\text{m}$:n pituiseen osaan kohdistuu voima ${{F}}\\,\\text{mN}$."
    },
    "kysymys": "Kuinka kaukana toisistaan johtimet ovat? Vastaa yksikössä $\\text{cm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $I_1={{i1}}\\,\\text{A}$, $I_2={{i2}}\\,\\text{A}$, $l={{l}}\\,\\text{m}$, $F={{F}}\\,\\text{mN}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: johtimien etäisyys $d$.",
-    "**Periaate.** Toisen johtimen virta synnyttää magneettikentän, joka kohdistaa voiman toiseen johtimeen.",
+    "**Periaate.** Yhden johtimen virta synnyttää magneettikentän, joka kohdistaa voiman toiseen johtimeen.",
     "**Kaava.** $F=\\dfrac{\\mu_0 I_1 I_2 l}{2\\pi d}\\;\\Rightarrow\\; d=\\dfrac{\\mu_0 I_1 I_2 l}{2\\pi F}$",
     "**Muunnokset.** Voima on millinewtoneina: $1\\,\\text{mN}=0{,}001\\,\\text{N}$. Tulos muunnetaan senttimetreiksi.",
     "**Sijoitus.** $d=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{F}}\\cdot0{,}001\\,\\text{N}}$",
@@ -47,12 +47,12 @@
    },
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: virtojen suunnat. Kysytty: voiman suunta.",
-    "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.",
-    "**Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.",
+    "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virtajohtimeen.",
+    "**Sääntö.** Oikean käden säännöllä päätellään ensin kentän ja sitten voiman suunta.",
     "**Muunnokset.** Ei tarvita.",
     "**Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä kohti johdinta 1.",
     "**Vastaus.** Johtimet vetävät toisiaan puoleensa.",
-    "**Järkevyys.** Kumpaankin johtimeen kohdistuu yhtä suuri ja vastakkaissuuntainen voima (voiman ja vastavoiman laki)."
+    "**Järkevyys.** Johtimiin kohdistuvat voimat ovat yhtä suuret ja vastakkaissuuntaiset (voiman ja vastavoiman laki)."
    ]
   },
   "suunta-vasta": {
@@ -67,12 +67,12 @@
    },
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: virtojen suunnat. Kysytty: voiman suunta.",
-    "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.",
-    "**Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.",
+    "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virtajohtimeen.",
+    "**Sääntö.** Oikean käden säännöllä päätellään ensin kentän ja sitten voiman suunta.",
     "**Muunnokset.** Ei tarvita.",
     "**Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä poispäin johtimesta 1.",
     "**Vastaus.** Johtimet hylkivät toisiaan.",
-    "**Järkevyys.** Kumpaankin johtimeen kohdistuu yhtä suuri ja vastakkaissuuntainen voima (voiman ja vastavoiman laki)."
+    "**Järkevyys.** Johtimiin kohdistuvat voimat ovat yhtä suuret ja vastakkaissuuntaiset (voiman ja vastavoiman laki)."
    ]
   }
  },

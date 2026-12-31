@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 7ddb48710e22fa5c
+CONTENT-HASH: 98e15b379987dc02
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: välitulosten tarkkuudet (34,73°; 35,17°) ja 'paksuuden' oikein.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: one plausibility sentence in solutions.

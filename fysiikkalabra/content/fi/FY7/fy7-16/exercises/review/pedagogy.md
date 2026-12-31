@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 6dc5b911b9f6a087
+CONTENT-HASH: 0c2a11066632d70a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: '3 mm:n ja 6 mm:n päässä' oikea sijamuoto.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: eddy-current feedback: comma and clause added; correct.

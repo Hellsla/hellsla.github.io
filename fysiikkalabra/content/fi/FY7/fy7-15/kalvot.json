@@ -26,7 +26,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Lampun valo kulkee kahden polarisaattorikalvon läpi. Jälkimmäistä kierretään: kalvojen kulma $\\theta$ kasvaa $0^\\circ \\to 90^\\circ$. $I_1$ on intensiteetti ensimmäisen kalvon jälkeen.",
+     "p": "Lampun valo kulkee kahden polarisaattorikalvon läpi. Jälkimmäistä kierretään: läpäisysuuntien välinen kulma $\\theta$ kasvaa $0^\\circ \\to 90^\\circ$. $I_1$ on intensiteetti ensimmäisen kalvon jälkeen.",
      "f": false
     },
     {
@@ -210,7 +210,7 @@
     },
     {"p": "$I_0$: tuleva **polarisoitunut** valo", "f": "s"},
     {"p": "$I$: läpi tullut valo", "f": "s"},
-    {"p": "$\\theta$: polarisaatio- ja läpäisysuunnan kulma", "f": "s"},
+    {"p": "$\\theta$: polarisaatio- ja läpäisysuunnan välinen kulma", "f": "s"},
     {
      "p": "$30^\\circ \\to 75\\,\\%$, $\\ 45^\\circ \\to 50\\,\\%$, $\\ 60^\\circ \\to 25\\,\\%$"
     }

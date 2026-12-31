@@ -55,7 +55,7 @@ Valitsimen jälkeen kaikilla ioneilla on sama nopeus, joten radan säde on suora
 **Kaava:** $$\begin{aligned} F_\text{m} &= m a_\text{r} \\ evB &= \dfrac{m_{11} v^2}{r} \\ B &= \dfrac{m_{11} v}{e r} \\ r_{10} &= \dfrac{m_{10} v}{eB} = \dfrac{m_{10}}{m_{11}}\,r \\ \Delta x &= 2r - 2r_{10} = 2(r - r_{10}) \end{aligned}$$
 **Muunnokset:** $r = 40{,}0\,\text{cm} = 0{,}400\,\text{m}$
 **Sijoitus:** $mv = 1{,}8281 \cdot 10^{-26}\,\text{kg} \cdot 7{,}251 \cdot 10^{5}\,\text{m/s} = 1{,}3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}$, joten $B = \dfrac{1{,}3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}400\,\text{m}} = 0{,}2069\,\text{T}$. Boori-10-ionien säde on $r_{10} = \dfrac{1{,}6627}{1{,}8281} \cdot 0{,}400\,\text{m} = 0{,}3638\,\text{m}$, joten $\Delta x = 2 \cdot (0{,}400\,\text{m} - 0{,}3638\,\text{m}) = 0{,}0724\,\text{m}$
-**Vastaus:** Kentän on oltava $B \approx 0{,}207\,\text{T}$. Etäisyys on $\Delta x \approx 7{,}2\,\text{cm}$: boori-10-ionit osuisivat seinään noin $7\,\text{cm}$ lähemmäs ionien tulokohtaa kuin rako. Kentässä kolme merkitsevää numeroa kuten lähtötiedoissa; etäisyys on kahden lähes yhtä suuren luvun erotus, joten siihen jää kaksi.
+**Vastaus:** Kentän on oltava $B \approx 0{,}207\,\text{T}$. Etäisyys on $\Delta x \approx 7{,}2\,\text{cm}$: boori-10-ionit osuisivat seinään noin $7\,\text{cm}$ lähemmäs ionien tulokohtaa kuin rako. Magneettivuon tiheys ilmoitetaan kolmella merkitsevällä numerolla kuten lähtötiedot. Etäisyys on kahden lähes yhtä suuren luvun erotus, joten siihen jää kaksi merkitsevää numeroa.
 **Järkevyys:** Kenttä on samaa suuruusluokkaa kuin tavallisen sähkömagneetin kenttä. Massat eroavat noin $9\,\%$, joten säteetkin eroavat noin $9\,\%$ eli noin $3{,}6\,\text{cm}$, ja halkaisijat kaksinkertaisen määrän. Magneetti erottaa isotoopit, kun rako on selvästi tätä eroa kapeampi.
 
 ### e)
@@ -76,9 +76,9 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 
 ### Yleisiä virheitä
 - Magneettinen voima piirretään nopeuden tai kentän suuntaan, tai sen suunta päätellään negatiivisen varauksen säännöllä.
-- Sähköinen voima piirretään levyistä riippumatta, ja ylemmästä levystä päätellään, että sähkökenttä osoittaa kohti positiivista levyä.
+- Sähköisen voiman suuntaa ei perustella levyjen merkeillä, tai päätellään, että sähkökenttä osoittaa kohti positiivista levyä.
 - Nopeus piirretään voimakuvioon voimana tai voimien kanssa samalla värillä.
-- Kiihdytysjännitteen kilovoltit unohdetaan muuntaa volteiksi, jolloin nopeus on noin $32$ kertaa liian pieni.
+- Kiihdytysjännitteen kilovoltit unohdetaan muuntaa volteiksi, jolloin oikea nopeus on noin $32$-kertainen saatuun verrattuna.
 - c-kohdassa jännite lasketaan kaavalla $U = Ed$ ottamatta huomioon, että $E$ on ensin ratkaistava voimien tasapainosta.
 - d-kohdassa osumakohtien etäisyydeksi annetaan säteiden erotus eikä halkaisijoiden erotus.
 
@@ -88,7 +88,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 **Annettu:** dynamon jännitteen kuvaaja, kun valo on pois päältä
 **Kysytty:** jännitteen taajuus $f$ ja tehollinen arvo $U$
 **Periaate:** Jännite vaihtelee sinimuotoisesti, joten jaksonaika on yhden kokonaisen vaihtelun kesto ja taajuus sen käänteisluku. Tehollinen arvo on se tasajännite, joka tuottaisi vastukseen saman keskimääräisen tehon. Sinimuotoiselle jännitteelle se on huippuarvo jaettuna luvulla $\sqrt{2}$.
-**Kuvaajan lukeminen:** Jännite alkaa nollasta ja palaa nollaan samaan suuntaan muuttuen kohdissa $30\,\text{ms}$, $60\,\text{ms}$ ja $90\,\text{ms}$: kolme jaksoa kestää $90\,\text{ms}$, joten $T = 90\,\text{ms} : 3 = 30\,\text{ms}$. Kolmen jakson lukeminen on tarkempaa kuin yhden. Huiput ovat kohdissa $7{,}5\,\text{ms}$, $37{,}5\,\text{ms}$ ja $67{,}5\,\text{ms}$ ruudukon viivalla $14\,\text{V}$, joten $e_0 = 14\,\text{V}$.
+**Kuvaajan lukeminen:** Jännite on alussa nolla ja kasvaa. Se on uudelleen nollassa ja kasvamassa kohdissa $30\,\text{ms}$, $60\,\text{ms}$ ja $90\,\text{ms}$: kolme jaksoa kestää $90\,\text{ms}$, joten $T = 90\,\text{ms} : 3 = 30\,\text{ms}$. Kolmen jakson lukeminen on tarkempaa kuin yhden. Huiput ovat kohdissa $7{,}5\,\text{ms}$, $37{,}5\,\text{ms}$ ja $67{,}5\,\text{ms}$ ruudukon viivalla $14\,\text{V}$, joten $e_0 = 14\,\text{V}$.
 **Kaava:** $f = \dfrac{1}{T}$ ja $U = \dfrac{e_0}{\sqrt{2}}$
 **Muunnokset:** $T = 30\,\text{ms} = 0{,}030\,\text{s}$
 **Sijoitus:** $f = \dfrac{1}{0{,}030\,\text{s}} = 33{,}3\,\text{Hz}$ ja $U = \dfrac{14\,\text{V}}{\sqrt{2}} = 9{,}90\,\text{V}$
@@ -98,7 +98,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 ### b)
 **Annettu:** $f = 33{,}3\,\text{Hz}$ (a-kohta), $14$ jännitteen jaksoa pyörän kierrosta kohti ja pyörän halkaisija $D = 0{,}70\,\text{m}$
 **Kysytty:** pyöräilijän vauhti $v$
-**Periaate:** Magneettirenkaassa on $14$ pohjois- ja etelänavan paria. Kun yksi napapari ohittaa käämin, vuo käämin läpi tekee yhden kokonaisen vaihtelun, joten jännitteessä on $14$ jaksoa yhtä pyörän kierrosta kohti. Pyörän pyörimistaajuus on siksi $14$ kertaa pienempi kuin jännitteen taajuus. Kun pyörä vierii luistamatta, se etenee yhdellä kierroksella kehänsä pituuden $\pi D$.
+**Periaate:** Magneettirenkaassa on $14$ pohjois- ja etelänavan paria. Kun yksi napapari ohittaa käämin, vuo käämin läpi tekee yhden kokonaisen vaihtelun, joten jännitteessä on $14$ jaksoa yhtä pyörän kierrosta kohti. Jännitteen taajuus on siksi $14$-kertainen pyörän pyörimistaajuuteen verrattuna. Kun pyörä vierii luistamatta, se etenee yhdellä kierroksella kehänsä pituuden $\pi D$.
 **Kaava:** $$\begin{aligned} f_\text{p} &= \dfrac{f}{14} \\ v &= \dfrac{s}{\Delta t} = \dfrac{\pi D}{T_\text{p}} = \pi D f_\text{p} \\ v &= \pi D \cdot \dfrac{f}{14} \end{aligned}$$
 **Muunnokset:** Vastaus muutetaan lopuksi: $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** $f_\text{p} = \dfrac{33{,}3\,\text{Hz}}{14} = 2{,}381\,\text{Hz}$ ja $v = \pi \cdot 0{,}70\,\text{m} \cdot 2{,}381\,\tfrac{1}{\text{s}} = 5{,}236\,\text{m/s} = 5{,}236 \cdot 3{,}6\,\text{km/h} = 18{,}8\,\text{km/h}$
@@ -114,16 +114,16 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 **Sijoitus:** $v_\text{min} = 5{,}236\,\text{m/s} \cdot \dfrac{6{,}0\,\text{V}}{9{,}90\,\text{V}} = 3{,}17\,\text{m/s} = 3{,}17 \cdot 3{,}6\,\text{km/h} = 11{,}4\,\text{km/h}$
 Tarkka raja on $11{,}4\,\text{km/h}$; $11\,\text{km/h}$ ei riitä, joten pyöristetään ylöspäin.
 **Vastaus:** Vauhdin on oltava vähintään noin $12\,\text{km/h}$ ($3{,}2\,\text{m/s}$ ennen pyöristystä ylös). Kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Tulos on hidasta pyöräilyä mutta reippaampaa kuin kävely, joten kävelyvauhdilla valo jää himmeäksi. Oletus on kuitenkin karkea: kun valo on päällä, käämissä kulkee virta ja osa jännitteestä jää käämiin itseensä, joten valo saa vähemmän kuin tyhjäkäynnin jännitteen. Todellinen pienin vauhti on siksi jonkin verran suurempi.
+**Järkevyys:** Tulos on hidasta pyöräilyä mutta reippaampaa kuin kävely, joten kävelyvauhdilla valo jää himmeäksi. Oletus on kuitenkin karkea: kun valo on päällä, käämissä kulkee virta ja osa jännitteestä jää käämiin itseensä, joten valon saama jännite on pienempi kuin tyhjäkäynnillä. Todellinen pienin vauhti on siksi jonkin verran suurempi.
 
 ### d)
 **Kysytty:** jarruttaako dynamo pyörää valon ollessa päällä ja pois päältä
-**Periaate:** Kun käämi on suljetussa virtapiirissä, muuttuva vuo synnyttää siihen induktiovirran. Lenzin lain mukaan induktiovirran magneettikenttä vastustaa muutosta, joka sen synnyttää. Energian säilymisen mukaan valon säteilemä energia on tultava jostakin. Muuttuva magneettikenttä synnyttää myös johtaviin metalliosiin pyörrevirtoja.
-**Mallivastaus:** *Valo päällä.* Käämissä kulkee induktiovirta, jonka magneettikenttä vastustaa vuon muutosta: se työntää lähestyvää magneettinapaa poispäin ja vetää loittonevaa takaisin. Pyörivään magneettirenkaaseen kohdistuu siis jarruttava magneettinen voima, vaikka mikään ei kosketa toisiaan. Sama seuraa energian säilymisestä: valo säteilee energiaa, joka on peräisin pyöräilijän tekemästä työstä. Jos jarruttavaa voimaa ei olisi, valo saisi energiaa tyhjästä. Väitteen ensimmäinen osa pitää paikkansa.
+**Periaate:** Kun käämi on suljetussa virtapiirissä, muuttuva vuo synnyttää siihen induktiovirran. Lenzin lain mukaan induktiovirran magneettikenttä vastustaa muutosta, joka sen synnyttää. Energian säilymisen mukaan valon säteilemän energian on tultava jostakin. Muuttuva magneettikenttä synnyttää myös johtaviin metalliosiin pyörrevirtoja.
+**Mallivastaus:** *Valo päällä.* Käämissä kulkee induktiovirta, jonka magneettikenttä vastustaa vuon muutosta: se työntää lähestyvää magneettinapaa poispäin ja vetää loittonevaa takaisin. Pyörivään magneettirenkaaseen kohdistuu siis jarruttava magneettinen voima, vaikka magneettirengas ja käämi eivät kosketa toisiaan. Sama seuraa energian säilymisestä: valo säteilee energiaa, joka on peräisin pyöräilijän tekemästä työstä. Jos jarruttavaa voimaa ei olisi, valo saisi energiaa tyhjästä. Väitteen ensimmäinen osa pitää paikkansa.
 
 *Valo pois päältä.* Piiri on auki, joten käämissä ei kulje virtaa eikä käämi jarruta. Magneettirenkaan muuttuva kenttä kuitenkin synnyttää pyörrevirtoja dynamon metalliosiin, esimerkiksi käämin rautasydämeen ja metalliseen napaan. Pyörrevirrat lämmittävät metallia ja jarruttavat pyörimistä Lenzin lain mukaisesti. Lisäksi rautasydämen magnetoituminen vaihtaa suuntaansa jatkuvasti, mikä vie hieman energiaa.
 
-*Johtopäätös.* Väitteen toinen osa ei pidä tarkasti: dynamo jarruttaa pyörää hieman myös valon ollessa pois päältä. Jarrutus on silloin kuitenkin paljon pienempi kuin valon ollessa päällä, koska rautasydän tehdään ohuista eristetyistä levyistä, joissa pyörrevirrat jäävät pieniksi.
+*Johtopäätös.* Väitteen toinen osa ei pidä täysin paikkaansa: dynamo jarruttaa pyörää hieman myös valon ollessa pois päältä. Jarrutus on silloin kuitenkin paljon pienempi kuin valon ollessa päällä, koska rautasydän tehdään ohuista eristetyistä levyistä, joissa pyörrevirrat jäävät pieniksi.
 
 ### e)
 **Annettu:** valon teho $P_\text{valo} = 3{,}0\,\text{W}$, dynamon hyötysuhde $\eta = 60\,\% = 0{,}60$, vauhti $v = 5{,}236\,\text{m/s}$ (b-kohta) sekä ilmanvastus ja vierimisvastus yhteensä noin $10\,\text{N}$
@@ -164,13 +164,13 @@ R &= 2{,}82 \cdot 10^{-8}\,\Omega\,\text{m} \\
 \end{aligned}
 $$, $I = \dfrac{6{,}0 \cdot 10^{6}\,\text{W}}{20 \cdot 10^{3}\,\text{V}} = 300\,\text{A}$ ja $P_\text{h} = 9{,}40\,\Omega \cdot (300\,\text{A})^2 = 846\,000\,\text{W}$. Osuus on $846\,\text{kW} : 6000\,\text{kW} = 0{,}141 = 14{,}1\,\%$.
 **Vastaus:** Häviöteho on $P_\text{h} \approx 850\,\text{kW}$ eli noin $14\,\%$ johtoon syötetystä tehosta, kaksi merkitsevää numeroa kuten tehossa ja jännitteessä.
-**Järkevyys:** Sähköverkon häviöt ovat Suomessa yhteensä vain muutamia prosentteja, joten $14\,\%$:n häviö yhdessä johdossa on aivan liian suuri. Pienellä jännitteellä tarvitaan suuri virta, ja häviö kasvaa virran neliönä. Kaivokselle jää vain noin $6{,}0\,\text{MW} - 0{,}85\,\text{MW}$
+**Järkevyys:** Sähköverkon häviöt ovat Suomessa yhteensä vain muutamia prosentteja, joten $14\,\%$:n häviö yhdessä johdossa on aivan liian suuri. Pienellä jännitteellä tarvitaan suuri virta, ja häviöteho on verrannollinen virran neliöön. Kaivokselle jää vain noin $6{,}0\,\text{MW} - 0{,}85\,\text{MW}$
 $\approx 5{,}2\,\text{MW}$.
 
 ### b)
 **Annettu:** a-kohdan tiedot ja resistanssi $R = 9{,}40\,\Omega$, siirtojännite $U = 110\,\text{kV}$
 **Kysytty:** häviöteho $P_\text{h}$
-**Periaate:** Sama teho siirretään $110 : 20 = 5{,}5$-kertaisella jännitteellä, joten virta on $5{,}5$ kertaa pienempi. Häviöteho on verrannollinen virran neliöön, joten se pienenee $5{,}5^2 \approx 30$-kertaisesti. Johtimet ovat samat, joten resistanssi on sama kuin a-kohdassa.
+**Periaate:** Sama teho siirretään $110 : 20 = 5{,}5$-kertaisella jännitteellä, joten alkuperäinen virta on $5{,}5$-kertainen uuteen verrattuna. Häviöteho on verrannollinen virran neliöön, joten alkuperäinen häviöteho on $5{,}5^2 \approx 30$-kertainen uuteen verrattuna. Johtimet ovat samat, joten resistanssi on sama kuin a-kohdassa.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= R I^2 = R\left(\dfrac{P}{U}\right)^2 \end{aligned}$$
 **Muunnokset:** $U = 110\,\text{kV} = 110 \cdot 10^{3}\,\text{V}$
 **Sijoitus:** $I = \dfrac{6{,}0 \cdot 10^{6}\,\text{W}}{110 \cdot 10^{3}\,\text{V}} = 54{,}5\,\text{A}$ ja $P_\text{h} = 9{,}40\,\Omega \cdot (54{,}5\,\text{A})^2 = 27\,970\,\text{W}$. Osuus on $28{,}0\,\text{kW} : 6000\,\text{kW} \approx 0{,}47\,\%$.
@@ -184,17 +184,17 @@ $\approx 5{,}2\,\text{MW}$.
 **Kaava:** $$\begin{aligned} U &= U_\text{R} + U_\text{k} \\ U_\text{R} &= RI \\ U_\text{k} &= U - U_\text{R} = U - RI \end{aligned}$$
 **Muunnokset:** $U = 20\,\text{kV} = 20\,000\,\text{V}$
 **Sijoitus:** $RI = 9{,}40\,\Omega \cdot 300\,\text{A} = 2820\,\text{V}$ ja $U_\text{k} = 20\,000\,\text{V} - 2820\,\text{V} = 17\,180\,\text{V}$. Poikkeama on $2820\,\text{V} : 20\,000\,\text{V} \approx 14\,\%$.
-**Vastaus:** Kaivokselle jää jännite $U_\text{k} \approx 17{,}2\,\text{kV}$, mikä on noin $14\,\%$ nimellisarvoa pienempi. Se ei kelpaa, koska poikkeama on yli $10\,\%$. Kolme merkitsevää numeroa, jotta poikkeaman voi verrata rajaan.
+**Vastaus:** Kaivokselle jää jännite $U_\text{k} \approx 17{,}2\,\text{kV}$, mikä on noin $14\,\%$ nimellisarvoa pienempi. Se ei kelpaa, koska poikkeama on yli $10\,\%$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, jotta poikkeamaa voi verrata rajaan.
 **Järkevyys:** Jännitehäviön ja virran tulo $2820\,\text{V} \cdot 300\,\text{A} = 846\,\text{kW}$ on sama kuin a-kohdan häviöteho, kuten pitää. $110\,\text{kV}$:n johdossa jännitehäviö olisi vain $9{,}40\,\Omega \cdot 54{,}5\,\text{A} \approx 0{,}51\,\text{kV}$ eli alle $0{,}5\,\%$.
 
 ### d)
 **Kysytty:** voiko $20\,\text{kV}$:n johdon häviön saada yhtä pieneksi paksummilla johtimilla
 **Periaate:** Häviöteho on $P_\text{h} = RI^2$. Kun jännite on $20\,\text{kV}$, virta on aina $300\,\text{A}$, joten ainoa keino pienentää häviötä on pienentää resistanssia. Resistanssi on kääntäen verrannollinen poikkipinta-alaan, ja johtimien massa on suoraan verrannollinen niiden tilavuuteen.
-**Mallivastaus:** *Tarvittava paksuus.* Jotta häviö olisi sama kuin $110\,\text{kV}$:n johdossa, resistanssin on oltava $846\,\text{kW} : 28{,}0\,\text{kW} \approx 30$ kertaa pienempi. Poikkipinta-alan on siis oltava $30{,}25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. Umpinaisen pyöreän johtimen halkaisija olisi $2\sqrt{4{,}5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7{,}6\,\text{cm}$.
+**Mallivastaus:** *Tarvittava paksuus.* Jotta häviö olisi sama kuin $110\,\text{kV}$:n johdossa, resistanssin on pienennyttävä suhteessa $846\,\text{kW} : 28{,}0\,\text{kW} \approx 30$ eli noin kolmaskymmenesosaan. Poikkipinta-alan on siis oltava $30{,}25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. Umpinaisen pyöreän johtimen halkaisija olisi $2\sqrt{4{,}5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7{,}6\,\text{cm}$.
 
 *Alumiinin määrä.* Nykyisten johtimien massa on $m = \rho_\text{Al} l A = 2700\,\text{kg/m}^3$ $\cdot\, 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
 
-*Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä: $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa, joten saman tuloksen saamiseksi johdinta on paksunnettava $30$-kertaisesti.
+*Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä: $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa, joten saman tuloksen saamiseksi poikkipinta-ala on kasvatettava noin $30$-kertaiseksi.
 
 *Johtopäätös.* Ehdotus toimisi periaatteessa, mutta johto olisi valtavan raskas ja kallis. Siksi pitkät siirrot tehdään suurella jännitteellä ja jännite lasketaan muuntajalla vasta käyttöpaikan lähellä.
 
@@ -217,7 +217,7 @@ Johtimen metrin paino saadaan sen massasta, joka on tiheyden ja tilavuuden tulo.
 \end{aligned}
 $$.
 **Vastaus:** Johtimet hylkivät toisiaan. Voima on normaalikäytössä noin $0{,}012\,\text{N}$ ja oikosulussa noin $8{,}5\,\text{N}$ johtimen jokaista metriä kohti, kaksi merkitsevää numeroa kuten etäisyydessä ja oikosulkuvirrassa. Normaalikäytössä voimalla ei ole merkitystä, mutta oikosulussa se on noin kaksinkertainen johtimen painoon nähden.
-**Järkevyys:** Normaalikäytössä voima on vain noin $0{,}3\,\%$ johtimen painosta, noin $4{,}0\,\text{N}$ metriä kohti. Oikosulussa virta on noin $27$-kertainen, ja voima kasvaa virran neliönä, joten se on noin $710$-kertainen: $8{,}53 : 3{,}97 \approx 2{,}1$ kertaa johtimen paino.
+**Järkevyys:** Normaalikäytössä voima on vain noin $0{,}3\,\%$ johtimen painosta, noin $4{,}0\,\text{N}$ metriä kohti. Oikosulussa virta on noin $27$-kertainen, ja voima on verrannollinen virran neliöön, joten se on noin $710$-kertainen: $8{,}53 : 3{,}97 \approx 2{,}1$ kertaa johtimen paino.
 
 Pylväiden välillä roikkuvat johtimet heilahtavat silloin erilleen ja voivat heilahtaa takaisin ja lyödä yhteen. Siksi johtimien väli mitoitetaan oikosulun mukaan ja oikosulku katkaistaan sekunnin murto-osassa.
 
@@ -231,26 +231,26 @@ Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resi
 - e-kohdassa myös muu perusteltu vertailukohta voiman suuruudelle hyväksytään.
 
 ### Yleisiä virheitä
-- Johdon pituudeksi otetaan $25\,\text{km}$, vaikka virtapiirissä on kaksi johdinta, jolloin resistanssi ja häviöt ovat puolet liian pienet.
+- Johdon pituudeksi otetaan $25\,\text{km}$, vaikka virtapiirissä on kaksi johdinta, jolloin resistanssiksi ja häviöiksi saadaan vain puolet oikeista arvoista.
 - Poikkipinta-alan neliömillimetrit muunnetaan neliömetreiksi kertoimella $10^{-3}$ eikä $10^{-6}$.
 - Häviöteho lasketaan kaavalla $U^2 : R$ käyttäen siirtojännitettä, vaikka siirtojännite ei ole johdon resistanssin yli oleva jännite.
 - b-kohdassa oletetaan, että virta pysyy samana jännitteen kasvaessa.
 - d-kohdassa luullaan, että häviö pienenee paksuuden eli halkaisijan suhteessa, vaikka resistanssi riippuu poikkipinta-alasta.
 - e-kohdassa päätellään, että johtimet vetävät toisiaan puoleensa, vaikka virrat kulkevat niissä vastakkaisiin suuntiin.
-- e-kohdassa virtaa ei korota toiseen potenssiin, vaikka toisen johtimen kenttä ja johtimeen kohdistuva voima ovat kumpikin suoraan verrannollisia virtaan.
+- e-kohdassa virtaa ei koroteta toiseen potenssiin, vaikka toisen johtimen kenttä ja johtimeen kohdistuva voima ovat kumpikin suoraan verrannollisia virtaan.
 
 ## fy7-s4
 
 ### a)
 **Annettu:** aihion säteilyn spektri (kuvaaja) ja $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$
 **Kysytty:** aihion pinnan lämpötila celsiusasteina
-**Periaate:** Kuuman kappaleen lämpösäteilyn spektri on jatkuva, ja sen huippu siirtyy lyhyempiin aallonpituuksiin lämpötilan kasvaessa. Mustan kappaleen spektrin huipun aallonpituuden ja absoluuttisen lämpötilan tulo on vakio (Wienin siirtymälaki). Aihio oletetaan mustaksi kappaleeksi, kuten kuvaaja tekee.
+**Periaate:** Kuuman kappaleen lämpösäteilyn spektri on jatkuva, ja sen huippu siirtyy lyhyempiin aallonpituuksiin lämpötilan kasvaessa. Mustan kappaleen spektrin huipun aallonpituuden ja absoluuttisen lämpötilan tulo on vakio (Wienin siirtymälaki). Aihio oletetaan mustaksi kappaleeksi, kuten kuvaajassa.
 **Kuvaajan lukeminen:** Käyrän huippu on ruudukon pystysuoralla viivalla $2{,}0\,\mu\text{m}$:n kohdalla, joten $\lambda_\text{max} = 2{,}0\,\mu\text{m}$. Huippu on loiva, joten sen paikan voi lukea noin $\pm 0{,}05\,\mu\text{m}$:n tarkkuudella (d-kohta).
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$. Celsiusasteina lämpötilan lukuarvo on $273$ pienempi kuin kelvineinä.
 **Muunnokset:** $\lambda_\text{max} = 2{,}0\,\mu\text{m} = 2{,}0 \cdot 10^{-6}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}0 \cdot 10^{-6}\,\text{m}} = 1449\,\text{K}$, joten $t = (1449 - 273)\,{}^\circ\text{C} \approx 1176\,{}^\circ\text{C}$
 **Vastaus:** Aihion pinnan lämpötila on $T \approx 1450\,\text{K}$ eli $t \approx 1180\,{}^\circ\text{C}$, kolme merkitsevää numeroa, koska huippu on ruudukon viivalla; lukutarkkuuden vaikutus arvioidaan d-kohdassa.
-**Järkevyys:** Kuumavalssattava teräs on tyypillisesti noin $1100$–$1250\,{}^\circ\text{C}$:n lämpötilassa, ja se hehkuu oranssinpunaisena, kuten tuloksen mukaan kuuluu. Lämpötila on selvästi teräksen sulamispistettä, noin $1500\,{}^\circ\text{C}$, pienempi, kuten pitää, koska aihio on kiinteä.
+**Järkevyys:** Kuumavalssattava teräs on tyypillisesti noin $1100$–$1250\,{}^\circ\text{C}$:n lämpötilassa, ja se hehkuu oranssinpunaisena, kuten tuloksen mukaan kuuluu. Lämpötila on selvästi teräksen sulamispistettä, noin $1500\,{}^\circ\text{C}$, matalampi, kuten pitää, koska aihio on kiinteä.
 
 ### b)
 **Kysytty:** miksi aihio hehkuu oranssinpunaisena, vaikka spektrin huippu on infrapuna-alueella
@@ -285,12 +285,12 @@ Päätypinta on kohtisuorassa sivupintaa vastaan, joten päätypinnan normaali o
 
 ### d)
 **Kysytty:** onko a-kohdan tulos ristiriidassa termoparin lukeman $1210\,{}^\circ\text{C}$ kanssa ja mistä ero voi johtua
-**Periaate:** Kaksi mittausta ovat ristiriidassa vain, jos niiden ero on suurempi kuin niiden epävarmuus. Lisäksi on mietittävä, mittaavatko menetelmät samaa asiaa ja ovatko mallin oletukset voimassa.
+**Periaate:** Kaksi mittausta on ristiriidassa vain, jos niiden ero on suurempi kuin niiden epävarmuus. Lisäksi on mietittävä, mittaavatko menetelmät samaa asiaa ja ovatko mallin oletukset voimassa.
 **Mallivastaus:** *Epävarmuus.* Spektrin huippu on loiva, joten sen paikan voi lukea kuvaajalta noin $\pm 0{,}05\,\mu\text{m}$:n tarkkuudella. Lämpötila on kääntäen verrannollinen huipun aallonpituuteen, joten suhteellinen epävarmuus on sama: $0{,}05 : 2{,}0 = 2{,}5\,\%$ eli $0{,}025 \cdot 1449\,\text{K} \approx 36\,\text{K}$. Ero termopariin on $1210\,{}^\circ\text{C} - 1176\,{}^\circ\text{C} = 34\,\text{K}$, joten se mahtuu lukutarkkuuden rajoihin.
 
 *Mitä menetelmät mittaavat.* Pyrometri mittaa pinnan säteilyä, termopari aihion sisäosan lämpötilaa. Pinta jäähtyy säteilemällä sekä ilman ja valssien vaikutuksesta nopeammin kuin sisäosa, joten pinta voi todella olla kymmeniä asteita viileämpi.
 
-*Mallin oletukset.* Pyrometri olettaa aihion mustaksi kappaleeksi. Jos teräs säteilisi jokaisella aallonpituudella saman osuuden mustan kappaleen säteilystä, spektri olisi vain matalampi ja huippu samassa kohdassa, eikä tulos muuttuisi. Todellisen teräksen ja sen pinnan hilsekerroksen säteilykyky kuitenkin riippuu aallonpituudesta, joten spektrin muoto ja huipun paikka poikkeavat mustan kappaleen spektristä. Siksi mallin antama lämpötila on vain likimääräinen.
+*Mallin oletukset.* Pyrometrimittauksessa aihio oletetaan mustaksi kappaleeksi. Jos teräs säteilisi jokaisella aallonpituudella saman osuuden mustan kappaleen säteilystä, spektri olisi vain matalampi ja huippu samassa kohdassa, eikä tulos muuttuisi. Todellisen teräksen ja sen pinnan hilsekerroksen säteilykyky kuitenkin riippuu aallonpituudesta, joten spektrin muoto ja huipun paikka poikkeavat mustan kappaleen spektristä. Siksi mallin antama lämpötila on vain likimääräinen.
 
 *Johtopäätös.* Tulokset eivät ole ristiriidassa: ero on lukutarkkuuden rajoissa ja selittyy myös pinnan jäähtymisellä. Pyrometrin ei voi sanoa näyttävän väärin. Tarkempaa vertailua varten pyrometri kannattaisi kalibroida tunnetun lämpötilan kappaleella.
 
@@ -299,7 +299,7 @@ Päätypinta on kohtisuorassa sivupintaa vastaan, joten päätypinnan normaali o
 **Kysytty:** ohuimman heijastusta vähentävän kalvon paksuus $d$ ja onko vihertävä heijastus merkki väärästä kalvosta
 **Periaate:** Kalvon ylä- ja alapinnasta heijastuneet aallot interferoivat.
 
-Kun valo tulee kohtisuoraan, alapinnasta heijastunut aalto kulkee lisämatkan $2d$ kalvossa, jossa aallonpituus on $\lambda : n$, joten matkaero on $2nd$ ilman aallonpituuksina. Kumpikin heijastus tapahtuu suuremman taitekertoimen ainetta vasten ($1{,}00 \to 1{,}38 \to 1{,}50$), joten kumpikin kääntää aallon vaiheen ja käännökset kumoavat toisensa.
+Kun valo tulee kohtisuoraan, alapinnasta heijastunut aalto kulkee lisämatkan $2d$ kalvossa, jossa aallonpituus on $\lambda : n$, joten ilmassa olevaan aallonpituuteen verrattava matkaero on $2nd$. Kumpikin heijastus tapahtuu suuremman taitekertoimen ainetta vasten ($1{,}00 \to 1{,}38 \to 1{,}50$), joten kumpikin kääntää aallon vaiheen ja käännökset kumoavat toisensa.
 
 Silloin aallot heikentävät toisiaan, kun $2nd = (k + \tfrac{1}{2})\lambda$, ja vahvistavat toisiaan, kun $2nd = k\lambda$. Ohuin heikentävä kalvo saadaan arvolla $k = 0$.
 **Kaava:** $$\begin{aligned} \Delta s &= 2nd \\ \Delta s &= \tfrac{1}{2}\lambda \\ 2nd &= \tfrac{1}{2}\lambda \\ d &= \dfrac{\lambda}{4n} \end{aligned}$$
@@ -428,7 +428,7 @@ Esimerkiksi toisen kertaluvun punaiselle viivalle $k\lambda = 2 \cdot 656{,}28\,
 **Muunnokset:** $1\,\text{mm} = 10^{6}\,\text{nm}$
 **Sijoitus:** $d = \dfrac{1}{6{,}00 \cdot 10^{-4}\,\tfrac{1}{\text{nm}}} = 1667\,\text{nm}$ ja $N = \dfrac{10^{6}\,\text{nm}}{1667\,\text{nm}} = 600$
 **Vastaus:** Hilavakio on $d \approx 1{,}67\,\mu\text{m}$, joten hilassa on noin $600$ viivaa millimetrillä, kolme merkitsevää numeroa kuten kuvaajalta luetussa pisteessä.
-**Järkevyys:** Opetuskäytön hiloissa on tyypillisesti $100$–$600$ viivaa millimetrillä, joten tulos on tavallinen. Hilavakio on kolmisen kertaa näkyvän valon aallonpituus, joten ensimmäisen kertaluvun maksimit ovat noin $15$–$25^\circ$:n kulmissa, kuten mitattiin.
+**Järkevyys:** Opetuskäytön hiloissa on tyypillisesti $100$–$600$ viivaa millimetrillä, joten tulos on tavallinen. Hilavakio on noin kolminkertainen näkyvän valon aallonpituuteen verrattuna, joten ensimmäisen kertaluvun maksimit ovat noin $15$–$25^\circ$:n kulmissa, kuten mitattiin.
 
 ### c)
 **Annettu:** keltaisen viivan ensimmäisen kertaluvun maksimi kulmassa $\theta = 20{,}7^\circ$ ja hilavakio $d = 1667\,\text{nm}$ (b-kohta)
@@ -459,7 +459,7 @@ $$. Aallonpituuden epävarmuus on siis noin $\pm 3\,\text{nm}$, eli $\lambda = (
 
 Mittaus ei siis erota natriumia heliumista, eikä ryhmän päätelmä ole perusteltu tällä mittauksella. Lampussa voi olla natriumia, mutta se ei seuraa tästä mittauksesta.
 
-*Parannukset.* Maksimien ehdosta $\sin\theta = \dfrac{k\lambda}{d}$ nähdään, että kun aallonpituus muuttuu, kulman sini muuttuu $k$-kertaisesti.
+*Parannukset.* Maksimien ehdosta $\sin\theta = \dfrac{k\lambda}{d}$ nähdään, että kun aallonpituus muuttuu, kulman sinin muutos on suoraan verrannollinen kertalukuun $k$.
 
 Toisessa kertaluvussa heliumin ja natriumin maksimit ovat kulmissa $44{,}84^\circ$ ja $44{,}98^\circ$, eli ero on noin $0{,}14^\circ$, lähes kolminkertainen ensimmäiseen kertalukuun verrattuna, ja epävarmuus aallonpituudessa on noin $\pm 1\,\text{nm}$. Toinen kertaluku helpottaisi erottamista, mutta yksinään se riittää vain niukasti: kulmaero on vain hieman lukematarkkuutta $0{,}1^\circ$ suurempi, ja $\pm 1\,\text{nm}$ on lähes yhtä suuri kuin viivojen väli $1{,}4\,\text{nm}$.
 
@@ -477,7 +477,7 @@ Siksi tarvitaan lisäksi tarkempi goniometri tai tiheämpi hila, jossa kulmat ov
 ### Hyväksytään myös
 - a-kohdassa vaaka-akselille voi valita $k\lambda$:n metreinä tai mikrometreinä; silloin kulmakerroin on vastaavassa yksikössä. Täyttää rastit *Valitsin akseleiksi $k\lambda$:n ja $\sin\theta$:n ja …* ja *Merkitsin kuvaajan kummallekin akselille suureen ja …*.
 - b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä. Täyttää rastin *Luin kulmakertoimen origon kautta kulkevalta suoralta …*.
-- c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun pystyakselilta on ensin laskettu $\sin 20{,}7^\circ$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun ensin lasketaan $\sin 20{,}7^\circ$ ja etsitään tämä arvo pystyakselilta. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 - d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$, mikä on alle lukematarkkuuden. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden …*.
 - d-kohdassa: etsitään spektristä heliumin muita viivoja tai verrataan natrium- ja heliumlampun spektriin. Täyttää rastin *Ehdotin parannuksen, joka erottaa maksimit …*.
 

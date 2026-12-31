@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 224f6a004d532b14
+CONTENT-HASH: d676a8c8f44bcdc6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: yhdysmerkit (itä–länsi-suunta) oikein.
-- 0,36 N vastaa noin 37 g:n painoa; korjaus oikea.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: force-direction feedback wording; meaning unchanged.

@@ -36,7 +36,7 @@
         },
         {
           "text": "Kaikkiin suuntiin, myös etenemissuuntaan.",
-          "feedback": "Etenemissuuntaista värähtelyä valossa ei ole. Sähkökenttä värähtelee aina kohtisuorassa etenemissuuntaa vastaan, joskin tässä tasossa sen suunta voi vaihdella (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*)."
+          "feedback": "Etenemissuuntaista värähtelyä valossa ei ole. Sähkökenttä värähtelee aina kohtisuorassa etenemissuuntaa vastaan, mutta tässä tasossa sen suunta voi vaihdella (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*)."
         }
       ],
       "optional": true
@@ -57,7 +57,7 @@
         {
           "text": "Se pienenee tasaisesti kulman mukana, ja $90^\\circ$:ssa valoa ei tule lainkaan.",
           "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "Mallissa käy toisin: tasaisesti pienentyessä $30^\\circ$:ssa analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta eli $33{,}3\\,\\%$ lampun valosta, mutta malli antaa $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti: $60^\\circ$:ssa jäljellä on $12{,}5\\,\\%$."
+          "feedback": "Mallissa käy toisin: jos intensiteetti pienenisi tasaisesti, $30^\\circ$:n kulmalla analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta eli $33{,}3\\,\\%$ lampun valosta, mutta malli antaa $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti: $60^\\circ$:ssa jäljellä on $12{,}5\\,\\%$."
         },
         {
           "text": "Se pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin, ja $90^\\circ$:ssa valoa ei tule lainkaan.",
@@ -149,7 +149,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: analysaattorin kulma",
-      "intro": "Testaa ennuste 1. Polarisaattoreita on kaksi, ja ensimmäisen läpäisysuunta on pystysuora, $\\theta_1 = 0^\\circ$; muuta vain analysaattorin kulmaa $\\theta_3$. Kirjaa ainakin kulmat $0^\\circ$, $30^\\circ$, $60^\\circ$ ja $90^\\circ$, halutessasi myös $15^\\circ$, $45^\\circ$ ja $75^\\circ$. Vertaa joka rivillä lukemaa $I_3$ lukemaan $I_1$.",
+      "intro": "Testaa ennuste 1. Polarisaattoreita on kaksi, ja ensimmäisen läpäisysuunta on pystysuora, $\\theta_1 = 0^\\circ$; muuta vain analysaattorin kulmaa $\\theta_3$. Kirjaa mittaukset ainakin kulmilla $0^\\circ$, $30^\\circ$, $60^\\circ$ ja $90^\\circ$, halutessasi myös $15^\\circ$, $45^\\circ$ ja $75^\\circ$. Vertaa joka rivillä lukemaa $I_3$ lukemaan $I_1$.",
       "initial": {
         "n": 2,
         "theta1": 0,
@@ -241,7 +241,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: kolmas kalvo väliin",
-      "intro": "Testaa ennuste 3. Polarisaattoreita on kolme. Uloimmat ovat ristissä, $\\theta_1 = 0^\\circ$ ja $\\theta_3 = 90^\\circ$; muuta vain keskimmäisen kulmaa $\\theta_2$. Kirjaa ainakin kulmat $0^\\circ$, $30^\\circ$, $45^\\circ$, $60^\\circ$ ja $90^\\circ$.",
+      "intro": "Testaa ennuste 3. Polarisaattoreita on kolme. Uloimmat ovat ristissä, $\\theta_1 = 0^\\circ$ ja $\\theta_3 = 90^\\circ$; muuta vain keskimmäisen kulmaa $\\theta_2$. Kirjaa mittaukset ainakin kulmilla $0^\\circ$, $30^\\circ$, $45^\\circ$, $60^\\circ$ ja $90^\\circ$.",
       "initial": {
         "n": 3,
         "theta1": 0,
@@ -404,10 +404,10 @@
           },
           {
             "value": 14.6,
-            "feedback": "Tämä on suoran vakiotermi eli lukema, kun $\\cos^2\\theta = 0$. Se on huoneen taustavaloa, joka ei kulje näytöstä. Näytön valon osuus on kulmakerroin."
+            "feedback": "Tämä on suoran vakiotermi eli lukema, kun $\\cos^2\\theta = 0$. Se on huoneen taustavaloa, joka ei ole peräisin näytöstä. Näytön valon osuus on kulmakerroin."
           }
         ],
-        "solution": "**Annettu:** ohjelman sovittama suora $E = A \\cos^2\\theta + B$ kuvaajassa, kulmakertoimen epävarmuus $\\Delta A = 2{,}4\\,\\text{lx}$ ja vakiotermi $B = 14{,}6\\,\\text{lx}$; mittauspisteet kuvaajassa\n\n**Kysytty:** valaistusvoimakkuus $E_\\text{p}$, jonka näytön polarisoitunut valo yksinään antaa, kun kalvo on näytön polarisaation suuntainen, luksiyksikössä\n\n**Periaate:** Malusin lain mukaan näytön polarisoituneesta valosta pääsee kalvon läpi osa $\\cos^2\\theta$, joten sen antama lukema on $E_\\text{p} \\cos^2\\theta$. Huoneen taustavalo $E_\\text{t}$ ei ole näytön polarisoitunutta valoa, ja se lisää jokaiseen lukemaan saman verran. Lukema on siis $E = E_\\text{p} \\cos^2\\theta + E_\\text{t}$, eli $\\cos^2\\theta$:n funktiona suora, jonka kulmakerroin on $E_\\text{p}$ ja vakiotermi $E_\\text{t}$. Kulmakerroin luetaan sovitetusta suorasta, koska suora ottaa huomioon kaikki mittaukset.\n\n**Kuvaajan lukeminen:** Sovitettu suora kulkee likimain pisteiden $(0;\\ 15\\,\\text{lx})$ ja $(1{,}0;\\ 375\\,\\text{lx})$ kautta, joten kulmakerroin on noin $$\\begin{aligned} &(375\\,\\text{lx} - 15\\,\\text{lx}) : 1{,}0 \\\\ &= 360\\,\\text{lx} \\end{aligned}$$. Ohjelman laskema tarkka arvo on $A = 360{,}7\\,\\text{lx}$.\n\n**Kaava:** $E = E_\\text{p} \\cos^2\\theta + E_\\text{t}$ ja $E = A \\cos^2\\theta + B$, josta $E_\\text{p} = A$\n\n**Muunnokset:** Ei tarvita: $\\cos^2\\theta$ on yksikötön, joten kulmakertoimen yksikkö on sama kuin lukeman, $\\text{lx}$.\n\n**Sijoitus:** $E_\\text{p} = A = 360{,}7\\,\\text{lx}$\n\n**Vastaus:** $E_\\text{p} \\approx 361\\,\\text{lx}$, kolme merkitsevää numeroa, koska kulmakertoimen epävarmuus $2{,}4\\,\\text{lx}$ on ykkösten suuruinen: $E_\\text{p} = (361 \\pm 2)\\,\\text{lx}$.\n\n**Järkevyys:** Pisteet asettuvat hyvin suoralle, joten valo noudattaa Malusin lakia. Lukema kulmalla $0^\\circ$ on $374\\,\\text{lx}$, ja siitä on vähennettävä taustavalo noin $15\\,\\text{lx}$, jolloin saadaan noin $360\\,\\text{lx}$, kuten kulmakertoimesta. Kun kalvo on ristissä näytön polarisaation kanssa, lukema $15\\,\\text{lx}$ on lähes sama kuin vakiotermi, joten se on taustavaloa."
+        "solution": "**Annettu:** ohjelman sovittama suora $E = A \\cos^2\\theta + B$ kuvaajassa, kulmakertoimen epävarmuus $\\Delta A = 2{,}4\\,\\text{lx}$ ja vakiotermi $B = 14{,}6\\,\\text{lx}$; mittauspisteet kuvaajassa\n\n**Kysytty:** valaistusvoimakkuus $E_\\text{p}$, jonka näytön polarisoitunut valo yksinään antaa, kun kalvo on näytön polarisaation suuntainen, luksiyksikössä\n\n**Periaate:** Malusin lain mukaan näytön polarisoituneesta valosta pääsee kalvon läpi osa $\\cos^2\\theta$, joten sen antama lukema on $E_\\text{p} \\cos^2\\theta$. Huoneen taustavalo $E_\\text{t}$ ei ole näytön polarisoitunutta valoa, ja se lisää jokaiseen lukemaan saman verran. Lukema on siis $E = E_\\text{p} \\cos^2\\theta + E_\\text{t}$, eli $\\cos^2\\theta$:n funktiona suora, jonka kulmakerroin on $E_\\text{p}$ ja vakiotermi $E_\\text{t}$. Kulmakerroin luetaan sovitetusta suorasta, koska suora ottaa huomioon kaikki mittaukset.\n\n**Kuvaajan lukeminen:** Sovitettu suora kulkee likimain pisteiden $(0;\\ 15\\,\\text{lx})$ ja $(1{,}0;\\ 375\\,\\text{lx})$ kautta, joten kulmakerroin on noin $$\\begin{aligned} &(375\\,\\text{lx} - 15\\,\\text{lx}) : 1{,}0 \\\\ &= 360\\,\\text{lx} \\end{aligned}$$. Ohjelman laskema tarkka arvo on $A = 360{,}7\\,\\text{lx}$.\n\n**Kaava:** $E = E_\\text{p} \\cos^2\\theta + E_\\text{t}$ ja $E = A \\cos^2\\theta + B$, josta $E_\\text{p} = A$\n\n**Muunnokset:** Ei tarvita: $\\cos^2\\theta$ on yksikötön, joten kulmakertoimen yksikkö on sama kuin lukeman, $\\text{lx}$.\n\n**Sijoitus:** $E_\\text{p} = A = 360{,}7\\,\\text{lx}$\n\n**Vastaus:** $E_\\text{p} \\approx 361\\,\\text{lx}$, kolme merkitsevää numeroa, koska kulmakertoimen epävarmuus $2{,}4\\,\\text{lx}$ on ykkösten suuruusluokkaa: $E_\\text{p} = (361 \\pm 2)\\,\\text{lx}$.\n\n**Järkevyys:** Pisteet asettuvat hyvin suoralle, joten valo noudattaa Malusin lakia. Lukema kulmalla $0^\\circ$ on $374\\,\\text{lx}$, ja siitä on vähennettävä taustavalo noin $15\\,\\text{lx}$, jolloin saadaan noin $360\\,\\text{lx}$, kuten kulmakertoimesta. Kun kalvo on ristissä näytön polarisaation kanssa, lukema $15\\,\\text{lx}$ on lähes sama kuin vakiotermi, joten se on taustavaloa."
       },
       "optional": true
     },
@@ -416,7 +416,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi teoriaan ja kokeen mallin arvoihin. Palaa sitten alun kysymykseen: miksi polaroidut lasit sammuttavat järven kimalluksen mutta tavalliset tummat lasit eivät, ja miksi kimallus palaa, kun kalastaja kallistaa päätään?",
+      "prompt": "Vertaa ennusteitasi teoriaan ja kokeissa saamiisi mallin arvoihin. Palaa sitten alun kysymykseen: miksi polaroidut lasit sammuttavat järven kimalluksen mutta tavalliset tummat lasit eivät, ja miksi kimallus palaa, kun kalastaja kallistaa päätään?",
       "predictions": [
         "ennuste-kierto",
         "ennuste-yksi",
@@ -433,9 +433,9 @@
       "prompt": "Kalastaja katsoo tyyntä järveä polaroiduilla aurinkolaseilla, ja pinnan häikäisy himmenee selvästi. Kun hän kallistaa päänsä olkapäätä vasten, häikäisy palaa. Selitä kumpikin havainto.",
       "model": "Vaakasuorasta vedenpinnasta heijastunut valo on osittain polarisoitunutta, ja sen sähkökenttä värähtelee enimmäkseen vaakasuunnassa. Lasien läpäisysuunta on pystysuora, joten ne absorboivat vaakasuuntaisen värähtelyn ja heijastus himmenee. Kun pää kallistuu $90^\\circ$, läpäisysuunta kääntyy vaakasuoraksi eli samaksi kuin heijastuneen valon polarisaatiosuunta, ja heijastus pääsee läpi.",
       "criteria": [
-        "Kerron, että vedenpinnasta heijastunut valo on osittain polarisoitunutta vaakasuunnassa.",
-        "Kerron, että polaroitujen lasien läpäisysuunta on pystysuora, joten ne absorboivat vaakasuuntaisen värähtelyn.",
-        "Selitän, että pään kallistaminen kääntää läpäisysuunnan vaakasuoraksi."
+        "Kerroin, että vedenpinnasta heijastunut valo on osittain polarisoitunutta vaakasuunnassa.",
+        "Kerroin, että polaroitujen lasien läpäisysuunta on pystysuora, joten ne absorboivat vaakasuuntaisen värähtelyn.",
+        "Selitin, että pään kallistaminen kääntää läpäisysuunnan vaakasuoraksi."
       ]
     },
     {
@@ -451,10 +451,10 @@
       ],
       "model": "Vasemman linssin läpäisysuunnan pitää olla pystysuora ja oikean vaakasuora. Vasen linssi päästää läpi vasemman silmän kuvan pystysuuntaisen värähtelyn. Oikean silmän kuvan vaakasuuntainen värähtely on ristissä vasemman linssin läpäisysuunnan kanssa, joten se ei pääse läpi. Oikealle linssille käy päinvastoin, joten kumpikin silmä näkee vain oman kuvansa. Kun katsoja kallistaa päätään $90^\\circ$, linssien läpäisysuunnat vaihtuvat: vasen silmä näkee oikean silmän kuvan ja oikea silmä vasemman, joten kolmiulotteinen vaikutelma menee sekaisin. Kun päätä kallistetaan $45^\\circ$, kummankin linssin läpäisysuunta on $45^\\circ$:n kulmassa kumpaankin polarisaatiosuuntaan. Silloin kummastakin kuvasta pääsee kummankin linssin läpi yhtä paljon valoa, ja kumpikin silmä näkee molemmat kuvat päällekkäin. Siksi monissa teattereissa käytetään ympyräpolarisaatiota, joka ei häiriinny pään kallistamisesta.",
       "criteria": [
-        "Kerron, että vasemman linssin läpäisysuunta on pystysuora ja oikean vaakasuora.",
-        "Selitän, että toisen silmän kuvan valo on ristissä linssin läpäisysuunnan kanssa eikä pääse läpi.",
-        "Kerron, että $90^\\circ$:n kallistus vaihtaa silmien kuvat keskenään.",
-        "Selitän, että $45^\\circ$:n kallistuksella kummastakin kuvasta pääsee kumpaankin silmään valoa, joten kuvat näkyvät päällekkäin."
+        "Kerroin, että vasemman linssin läpäisysuunta on pystysuora ja oikean vaakasuora.",
+        "Selitin, että toisen silmän kuvan valon polarisaatiosuunta on ristissä linssin läpäisysuunnan kanssa, joten valo ei pääse läpi.",
+        "Kerroin, että $90^\\circ$:n kallistus vaihtaa silmien kuvat keskenään.",
+        "Selitin, että $45^\\circ$:n kallistuksella kummastakin kuvasta pääsee kumpaankin silmään valoa, joten kuvat näkyvät päällekkäin."
       ]
     },
     {
@@ -551,12 +551,12 @@
       "type": "explain",
       "title": "2. Selitä: onko linssi polaroitu?",
       "prompt": "Myyjä haluaa tarkistaa, ovatko aurinkolasit polaroidut. Hän katsoo valkoista, polarisoimattomalla valolla valaistua seinää ensin tutkittavan linssin ja sen takana olevan varmasti polaroidun linssin läpi ja kiertää sitten toista linssiä. Mitä hän näkee, jos tutkittava linssi on polaroitu, ja mitä, jos se on vain tumma? Kuinka suuri osa seinästä tulevan valon intensiteetistä pääsee kahden ihanteellisen polaroidun linssin läpi, kun läpäisysuuntien välinen kulma on $60^\\circ$?",
-      "model": "Jos tutkittava linssi on polaroitu, linssit toimivat polarisaattorina ja analysaattorina: kirkkaus muuttuu kiertäessä, ja kun läpäisysuunnat ovat kohtisuorassa, seinä näkyy lähes mustana. Jos linssi on vain tumma, se himmentää valoa joka asennossa yhtä paljon, joten kirkkaus ei muutu kierrettäessä. Kun molemmat linssit ovat polaroituja, tilanne on sama kuin kokeessa 1: ensimmäinen ihanteellinen polarisaattori päästää läpi puolet polarisoimattomasta valosta, ja taulukon mukaan $60^\\circ$:n kulmalla analysaattorin läpi tulee $12{,}5\\,\\%$ alkuperäisestä intensiteetistä.",
+      "model": "Jos tutkittava linssi on polaroitu, linssit toimivat polarisaattorina ja analysaattorina: kirkkaus muuttuu linssiä kierrettäessä, ja kun läpäisysuunnat ovat kohtisuorassa, seinä näkyy lähes mustana. Jos linssi on vain tumma, se himmentää valoa joka asennossa yhtä paljon, joten kirkkaus ei muutu kierrettäessä. Kun molemmat linssit ovat polaroituja, tilanne on sama kuin kokeessa 1: ensimmäinen ihanteellinen polarisaattori päästää läpi puolet polarisoimattomasta valosta, ja taulukon mukaan $60^\\circ$:n kulmalla analysaattorin läpi tulee $12{,}5\\,\\%$ alkuperäisestä intensiteetistä.",
       "criteria": [
-        "Kerron, että kahden polaroidun linssin läpi näkyvä kirkkaus muuttuu kiertäessä ja on pienin, kun läpäisysuunnat ovat kohtisuorassa.",
-        "Kerron, että pelkästään tumma linssi ei muuta kirkkautta kierrettäessä.",
-        "Kerron, että ensimmäinen polarisaattori päästää läpi puolet polarisoimattomasta valosta.",
-        "Kerron kokeen 1 taulukon tai laskun perusteella, että $60^\\circ$:n kulmalla läpi pääsee $12{,}5\\,\\%$."
+        "Kerroin, että kahden polaroidun linssin läpi näkyvä kirkkaus muuttuu linssiä kierrettäessä ja on pienin, kun läpäisysuunnat ovat kohtisuorassa.",
+        "Kerroin, että kirkkaus ei muutu linssiä kierrettäessä, jos linssi on pelkästään tumma.",
+        "Kerroin, että ensimmäinen polarisaattori päästää läpi puolet polarisoimattomasta valosta.",
+        "Kerroin kokeen 1 taulukon tai laskun perusteella, että $60^\\circ$:n kulmalla läpi pääsee $12{,}5\\,\\%$."
       ],
       "core": true
     },
