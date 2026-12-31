@@ -64,7 +64,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka pitkä kielen värähtelevän osan on oltava, jotta kieli soi H-säveltä $123{,}5\\,\\text{Hz}$? Kuinka kaukana satulasta nauha on?",
+          "text": "Kuinka pitkä kielen värähtelevän osan on oltava, jotta kielestä kuuluu H-sävel, jonka taajuus on $123{,}5\\,\\text{Hz}$? Kuinka kaukana satulasta nauha on?",
           "hints": [
             "Mikä kielessä pysyy samana, kun kieltä painetaan nauhaa vasten? Mikä muuttuu? Mitä se kertoo aallon nopeudesta?",
             "Kieli ja sen kireys eivät muutu. Siksi aallon nopeus $v$ on sama kuin a-kohdassa. Lyhentyneen osan perustaajuus on $f' = \\dfrac{v}{2L'}$.",
@@ -299,7 +299,7 @@
           "points": 3,
           "text": "Oletetaan, että lepakko käyttäisi kuuloalueen ääntä, jonka taajuus on $3\\,\\text{kHz}$. Kuuloalueen ääni on ääni, jonka ihminen kuulee. Selitä, miksi lepakko ei silloin voisi havaita hyttystä.",
           "hints": [
-            "Mitä aallonpituudelle tapahtuu, kun taajuus on kymmenesosa? Miten aallonpituus suhtautuu hyttysen kokoon kummassakin tapauksessa?",
+            "Mitä aallonpituudelle tapahtuu, kun taajuus pienenee kymmenesosaan? Miten aallonpituus suhtautuu hyttysen kokoon kummassakin tapauksessa?",
             "Aallonpituus on $\\lambda = \\dfrac{v}{f}$. Aalto taipuu esteen ohi eli diffraktoituu sitä enemmän, mitä suurempi aallonpituus on esteeseen verrattuna.",
             "Laske aallonpituus taajuuksilla $3\\,\\text{kHz}$ ja $30{,}0\\,\\text{kHz}$. Vertaa niitä hyttysen pituuteen $5\\,\\text{mm}$. Kummalle aallolle hyttynen on tuntuva este?"
           ],
@@ -629,7 +629,7 @@
           "points": 4,
           "text": "Laske äänen nopeus mittausten keskiarvosta. Arvioi tuloksen epävarmuus.",
           "hints": [
-            "Minkä matkan ääni kulkee, ennen kuin ryhmä kuulee kaiun? Millä ajalla se kuljetaan, kun käytät kaikkia viittä mittausta?",
+            "Minkä matkan ääni kulkee, ennen kuin ryhmä kuulee kaiun? Kuinka pitkä aika matkaan kuluu, kun käytät kaikkia viittä mittausta?",
             "Ääni kulkee seinälle ja takaisin. Siis $v = \\dfrac{2d}{\\bar{t}}$. Ajan epävarmuuden arvio on $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$.",
             "Laske ensin viiden ajan keskiarvo $\\bar{t}$. Laske sitten ajan epävarmuus $\\Delta t$. Laske suhteellinen epävarmuus $\\dfrac{\\Delta t}{\\bar{t}}$. Käytä sitä nopeuden epävarmuuden arvioon."
           ],
@@ -1201,7 +1201,7 @@
           "points": 3,
           "text": "Täryttäjän taajuudeksi asetetaan $20\\,\\text{Hz}$. Syntyykö narussa selvä seisova aalto? Perustele.",
           "hints": [
-            "Mitä ehtoa narun päissä täytyy vaatia, jotta naruun syntyy seisova aalto? Mitä se asettaa narun pituuden ja aallonpituuden suhteelle?",
+            "Minkä ehdon narun päiden on täytettävä, jotta naruun syntyy seisova aalto? Mitä siitä seuraa narun pituuden ja aallonpituuden suhteelle?",
             "Seisova aalto syntyy ominaistaajuuksilla $f_n = n\\dfrac{v}{2L}$, $n = 1, 2, 3, \\ldots$",
             "Laske kaksi alinta ominaistaajuutta $f_1$ ja $f_2$. Käytä b-kohdan nopeutta ja narun pituutta. Vertaa niitä taajuuteen $20\\,\\text{Hz}$."
           ],

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f447a3631a533eec
+CONTENT-HASH: 3186fbf66bbb382f
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] sovella s9 (earlier, still open) — the task gives $70{,}0\,\%$ and $40{,}0\,\text{m}^3$, the hints write $70\,\%$ — use one precision.
+None.
 
 ## Checked
-- Kaava T = θ + 273,15 K renderöity 390 ja 1280 px: desimaalipilkku, pysty yksikkö ja ohut väli.
-- Yksikköineen-kohdat (arviointilauseet, representatiivinen näyte) renderöity 390 px; ei KaTeX-virheitä eikä vaakaylivuotoa.
+- Read all 15 changed fi-easy rows outside the task bank in the old/new list (inquiry 5, Sovella 10): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No fi-easy capture of this unit opened: judged from the list only, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

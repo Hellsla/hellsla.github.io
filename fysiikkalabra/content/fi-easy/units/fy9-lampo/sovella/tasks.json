@@ -617,7 +617,7 @@
             {
               "key": "conclusion",
               "points": 2,
-              "detail": "Johtopäätös ei pidä. Korjattu tulos on sama kuin taulukkoarvo, ja ero johtui väärästä oletuksesta eikä taulukosta. Muki ei selitä eroa: se jäähtyy veden mukana ja antaa energiaa jäälle, joten mukin pois jättäminen pienentäisi tulosta eikä suurentaisi sitä."
+              "detail": "Johtopäätös ei pidä paikkaansa. Korjattu tulos on sama kuin taulukkoarvo, ja ero johtui väärästä oletuksesta eikä taulukosta. Muki ei selitä eroa: se jäähtyy veden mukana ja antaa energiaa jäälle, joten mukin pois jättäminen pienentäisi tulosta eikä suurentaisi sitä."
             }
           ]
         },
@@ -680,7 +680,7 @@
           "points": 4,
           "text": "Auto pysäytetään tasaisella tiellä nopeudesta $90\\,\\text{km/h}$. Kuinka paljon jarrulevyjen lämpötila nousee?",
           "hints": [
-            "Auton liike-energia häviää jarrutuksessa, mutta energia ei katoa. Minne se menee? Mikä yhteys kertoo, kuinka paljon levyjen lämpötila nousee, kun niihin siirtyy energiaa?",
+            "Auton liike-energia pienenee jarrutuksessa nollaan, mutta energia ei katoa. Minne se menee? Mikä yhteys kertoo, kuinka paljon levyjen lämpötila nousee, kun niihin siirtyy energiaa?",
             "Liike-energia on $E_\\text{k} = \\tfrac{1}{2} m v^2$. Levyihin siirtyy siitä osuus $0{,}85$: $0{,}85\\,E_\\text{k} = c\\,m_\\text{l}\\,\\Delta T$.",
             "Muuta nopeus ensin yksikköön $\\text{m/s}$. Käytä liike-energiassa koko auton massaa. Käytä lämpenemisessä pelkkien levyjen massaa."
           ],
@@ -824,7 +824,7 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka monta kelvintä kappaleen lämpötila nousee sekunnissa?",
+          "text": "Kuinka monta kelviniä kappaleen lämpötila nousee sekunnissa?",
           "hints": [
             "Kuvaajassa lämpötila on ajan funktiona. Mikä kuvaajan ominaisuus kertoo, kuinka monta kelvintä lämpötila nousee sekunnissa?",
             "Se on suoran kulmakerroin: $\\dfrac{\\Delta T}{\\Delta t}$.",
@@ -1369,10 +1369,10 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Vertaa, kuinka paljon ilman osapaine ja kuinka paljon vesihöyryn paine kasvavat lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $100\\,{}^\\circ\\text{C}$. Selitä, miksi vesihöyryn paine kasvaa niin paljon enemmän.",
+          "text": "Vertaa, kuinka paljon ilman osapaine ja kuinka paljon vesihöyryn paine kasvaa, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen. Selitä, miksi vesihöyryn paine kasvaa niin paljon enemmän.",
           "hints": [
             "Mitä ilman ja vesihöyryn hiukkasmäärille tapahtuu, kun astiaa lämmitetään?",
-            "Ilman ainemäärä on vakio, joten sen paine kasvaa verrannollisena lämpötilaan. Vesihöyryn paine seuraa höyrynpainekäyrää, ja sitä ylläpitää nesteen haihtuminen."
+            "Ilman ainemäärä on vakio, joten sen paine on suoraan verrannollinen kelvinlämpötilaan. Vesihöyryn paine seuraa höyrynpainekäyrää, ja sitä ylläpitää nesteen haihtuminen."
           ],
           "criteria": [
             {

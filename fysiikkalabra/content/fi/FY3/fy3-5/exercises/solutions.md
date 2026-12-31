@@ -16,7 +16,7 @@
 **Muunnokset:** Ei tarvita: $Q$ on annettu kilojouleina ja vastaus halutaan kilojouleina, joten $W = 0\,\text{kJ}$ riittää.
 **Sijoitus:** $\Delta U = -8{,}4\,\text{kJ} + 0\,\text{kJ} = -8{,}4\,\text{kJ}$
 **Vastaus:** $-8{,}4\,\text{kJ}$, kaksi merkitsevää numeroa kuten lämpömäärässä $8{,}4\,\text{kJ}$.
-**Järkevyys:** Etumerkki on negatiivinen, koska kahvi luovuttaa energiaa ja jäähtyy. Energia ei katoa: sama $8{,}4\,\text{kJ}$ siirtyy pöytään ja huoneen ilmaan, joten ympäristön sisäenergia kasvaa $+8{,}4\,\text{kJ}$ ja kokonaisuuden summa on nolla.
+**Järkevyys:** Etumerkki on negatiivinen, koska kahvi luovuttaa energiaa ja jäähtyy. Energia ei katoa: sama $8{,}4\,\text{kJ}$ siirtyy pöytään ja huoneen ilmaan, joten ympäristön sisäenergian muutos on $+8{,}4\,\text{kJ}$ eikä kokonaisenergia muutu.
 
 ## fy3-5-L1-03
 **Annettu:** systeemi on pallon ilma; $Q = +350\,\text{J}$ (lämpöä siirtyy ilmaan), $W = -100\,\text{J}$ (ilma tekee työtä ympäristöön laajetessaan)
@@ -31,7 +31,7 @@
 ## fy3-5-L1-04
 **Annettu:** systeemi on palokaasu; $W = -320\,\text{J}$ (kaasu tekee työtä mäntään), $Q = -180\,\text{J}$ (lämpöä siirtyy kaasusta seiniin)
 **Kysytty:** kaasun sisäenergian muutos $\Delta U$ etumerkkeineen
-**Periaate:** Energia säilyy, joten sisäenergian muutos on lämmön ja työn summa. Tässä kaasu luovuttaa energiaa kahta reittiä: työnä laajetessaan ja lämpönä seinille. Kumpikin on systeemistä pois, joten kumpikin on negatiivinen.
+**Periaate:** Energia säilyy, joten sisäenergian muutos on lämmön ja työn summa. Tässä kaasu luovuttaa energiaa kahta reittiä: työnä laajetessaan ja lämpönä seinille. Kumpaakin reittiä energiaa siirtyy systeemistä pois, joten sekä lämpömäärä että työ on negatiivinen.
 **Kaava:** $\Delta U = Q + W$, ja kysytty $\Delta U$ on jo yhtälön vasemmalla puolella
 **Muunnokset:** Ei tarvita: kumpikin siirto on annettu jouleina.
 **Sijoitus:** $\Delta U = -180\,\text{J} + (-320\,\text{J}) = -500\,\text{J}$
@@ -127,7 +127,7 @@
 ## fy3-5-L1-07
 **Kysytty:** mitä energialle tapahtuu, kun kuumaa ja kylmää vettä sekoitetaan eristetyssä astiassa (astian oma lämpeneminen jätetään huomiotta)
 **Periaate:** Eristetyn systeemin kokonaisenergia pysyy vakiona (energian säilyminen). Lämpöä siirtyy kuumemmasta kylmempään, kunnes lämpötilat ovat samat. Kuuman veden luovuttama energia on siis täsmälleen se energia, jonka kylmä vesi saa.
-**Mallivastaus:** Kuuman veden sisäenergia pienenee sen verran kuin kylmän veden sisäenergia kasvaa, joten kokonaisenergia säilyy. Väite, että energiaa häviää sekoituksessa, rikkoo energian säilymistä, koska energiaa ei siirry astian ulkopuolelle. Sisäenergia ei voi pysyä kummassakin ennallaan, koska lämpötilat muuttuvat. Kylmä vesi ei myöskään voi saada enempää energiaa kuin kuuma luovuttaa.
+**Mallivastaus:** Kuuman veden sisäenergia pienenee sen verran kuin kylmän veden sisäenergia kasvaa, joten kokonaisenergia säilyy. Väite, että energiaa häviää sekoituksessa, on ristiriidassa energian säilymisen kanssa, koska energiaa ei siirry astian ulkopuolelle. Sisäenergia ei voi pysyä kummassakin ennallaan, koska lämpötilat muuttuvat. Kylmä vesi ei myöskään voi saada enempää energiaa kuin kuuma luovuttaa.
 
 ## fy3-5-L1-08
 **Annettu:** systeemi on vesi; teho $P = 0{,}80\,\text{kW}$, aika $t = 45\,\text{s}$, lämpöä ei karkaa ympäristöön, $W = 0$
@@ -150,14 +150,14 @@
 **Järkevyys:** Kierrossa kaasuun tulee lämpöä yhteensä $130\,\text{J}$, joten sen täytyy tehdä ympäristöön työtä yhteensä $130\,\text{J}$: $$\begin{aligned} &-250\,\text{J} + 0 + 210\,\text{J} - 90\,\text{J} \\ &= -130\,\text{J} \end{aligned}$$, ja $130\,\text{J} - 130\,\text{J} = 0$. Vaiheessa 4 lämpöä ei siirry, joten työn tekeminen pienentää kaasun sisäenergiaa: $\Delta U_4 = 0 + (-90\,\text{J}) = -90\,\text{J}$, ja kaasu jäähtyy.
 
 ## fy3-5-L2-06
-**Annettu:** systeemi on pumpun ilma; $W = +30\,\text{J}$ (mäntä tekee työtä ilmaan), ilmasta siirtyy pois lämpömäärä $10\,\text{J}$; oppilaan tulos $\Delta U = 40\,\text{J}$
-**Kysytty:** a) oppilaan virhe, b) oikea $\Delta U$ etumerkkeineen
+**Annettu:** systeemi on pumpun ilma; $W = +30\,\text{J}$ (mäntä tekee työtä ilmaan), ilmasta siirtyy pois lämpömäärä $10\,\text{J}$; opiskelijan tulos $\Delta U = 40\,\text{J}$
+**Kysytty:** a) opiskelijan virhe, b) oikea $\Delta U$ etumerkkeineen
 **Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Merkit kertovat suunnan: energia systeemiin on positiivista ja systeemistä pois negatiivista. Ilmasta lähtevä lämpö vähentää sisäenergiaa, joten $Q$ on negatiivinen.
 **Kaava:** $\Delta U = Q + W$, ja kysytty $\Delta U$ on jo yhtälön vasemmalla puolella
 **Muunnokset:** Ei tarvita: kumpikin siirto on annettu jouleina.
-**Sijoitus:** a) Oppilas antoi lämmölle etumerkin plus, vaikka lämpöä siirtyy ilmasta pois ja oikea arvo on $Q = -10\,\text{J}$. Työn etumerkki $W = +30\,\text{J}$ on oikein. b) $\Delta U = -10\,\text{J} + 30\,\text{J} = 20\,\text{J}$
+**Sijoitus:** a) Opiskelija antoi lämmölle etumerkin plus, vaikka lämpöä siirtyy ilmasta pois ja oikea arvo on $Q = -10\,\text{J}$. Työn etumerkki $W = +30\,\text{J}$ on oikein. b) $\Delta U = -10\,\text{J} + 30\,\text{J} = 20\,\text{J}$
 **Vastaus:** $20\,\text{J}$, kokonaisina jouleina, koska siirrot on annettu kokonaisina jouleina.
-**Järkevyys:** Työ toi ilmaan $30\,\text{J}$ ja lämpönä lähti $10\,\text{J}$, joten sisäenergian on kasvettava vähemmän kuin työn verran: $20\,\text{J} < 30\,\text{J}$. Oppilaan tulos oli suurempi kuin työ, vaikka ilmasta lähti energiaa, mikä ei voi pitää paikkaansa.
+**Järkevyys:** Työ toi ilmaan $30\,\text{J}$ ja lämpönä lähti $10\,\text{J}$, joten sisäenergian on kasvettava vähemmän kuin työn verran: $20\,\text{J} < 30\,\text{J}$. Opiskelijan tulos oli suurempi kuin työ, vaikka ilmasta lähti energiaa, mikä ei voi pitää paikkaansa.
 
 ## fy3-5-L2-07
 **Annettu:** systeemi on palikka ja pöytä; vetoja $n = 20$, matka vedolla $s = 0{,}600\,\text{m}$, voimat $4{,}1\,\text{N}$, $4{,}3\,\text{N}$, $4{,}2\,\text{N}$, $4{,}0\,\text{N}$ ja $4{,}4\,\text{N}$; $Q = 0$
@@ -182,7 +182,7 @@
 
 ## fy3-5-L3-05
 **Annettu:** systeemi on vesi; taulukon $E_\text{v}$ ja $\Delta U$ ajanhetkillä $0$, $30$, $60$, $90$ ja $120\,\text{s}$; $W = 0$; vastus siirtää veteen energian $E_\text{v}$ lämpönä
-**Kysytty:** a) keskimääräinen teho $P$, b) vedestä ympäristöön siirtynyt lämpömäärä $Q_\text{ulos}$ ajanhetkellä $120\,\text{s}$ ja sen osuus prosentteina, c) selitys energian säilymisen avulla
+**Kysytty:** a) keskimääräinen teho $P$, b) vedestä ympäristöön siirtynyt lämpömäärä $Q_\text{ulos}$ ajanhetkeen $120\,\text{s}$ mennessä ja sen osuus prosentteina, c) selitys energian säilymisen avulla
 **Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Vettä ei sekoiteta eikä siihen tehdä työtä, joten $W = 0$. Vastuksen ja keittimen rungon oman lämpenemisen oletetaan merkityksettömäksi, joten veteen siirtyvä nettolämpö on vastuksen siirtämä energia miinus ympäristöön karkaava lämpö: $Q = E_\text{v} - Q_\text{ulos}$. Siis $\Delta U = E_\text{v} - Q_\text{ulos}$ ja $Q_\text{ulos} = E_\text{v} - \Delta U$. Teho on energia jaettuna ajalla: $P = \dfrac{E_\text{v}}{t}$.
 **Taulukon lukeminen:** Viimeisellä rivillä $t = 120\,\text{s}$, $E_\text{v} = 239{,}9\,\text{kJ}$ ja $\Delta U = 205{,}1\,\text{kJ}$. Ensimmäisellä rivillä molemmat ovat nollia.
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q &= E_\text{v} - Q_\text{ulos} \\ Q_\text{ulos} &= E_\text{v} - \Delta U \\ P &= \dfrac{E_\text{v}}{t} \\ \text{osuus} &= \dfrac{Q_\text{ulos}}{E_\text{v}} \cdot 100\,\% \end{aligned}$$
@@ -194,7 +194,7 @@ Kohta a): keskiteho on $P = 2{,}00\,\text{kW}$.
 
 Kohta c): Puuttuva energia ei ole kadonnut: se on siirtynyt lämpönä keittimen seinän kautta ympäröivään ilmaan ja pöytään, joiden sisäenergia on kasvanut sen verran. Ensimmäinen pääsääntö on voimassa, kun vedelle lasketaan nettolämpö $Q = E_\text{v} - Q_\text{ulos}$. Kertynyt häviö $E_\text{v} - \Delta U$ kasvaa taulukossa jokaisella rivillä: $8{,}1$, $16{,}3$, $26{,}1$ ja $34{,}8\,\text{kJ}$, koska lämmin vesi luovuttaa ympäristöön lämpöä koko ajan.
 
-**Järkevyys:** Häviö on pienempi kuin vastuksen energia ($34{,}8\,\text{kJ} < 239{,}9\,\text{kJ}$), joten veden sisäenergia kasvaa edelleen, kuten taulukossa. Tase: $$\begin{aligned} &205{,}1\,\text{kJ} + 34{,}8\,\text{kJ} \\ &= 239{,}9\,\text{kJ} \end{aligned}$$. Mittauksessa teho on $2{,}00\,\text{kW}$ ja häviö noin $0{,}29\,\text{kW}$ koko ajan keskimäärin, mikä on noin $15\,\%$ tehosta eli selvästi mitattava osa.
+**Järkevyys:** Häviö on pienempi kuin vastuksen energia ($34{,}8\,\text{kJ} < 239{,}9\,\text{kJ}$), joten veden sisäenergia kasvaa edelleen, kuten taulukossa. Tase: $$\begin{aligned} &205{,}1\,\text{kJ} + 34{,}8\,\text{kJ} \\ &= 239{,}9\,\text{kJ} \end{aligned}$$. Vastuksen teho on $2{,}00\,\text{kW}$, ja lämpöä siirtyy ympäristöön keskimäärin noin $0{,}29\,\text{kW}$:n teholla. Se on noin $15\,\%$ vastuksen tehosta eli selvästi mitattava osa.
 
 ## fy3-5-L1-09
 **Annettu:** työ $W = 60\,\text{J}$ (ympäristö tekee ilmaan), lämpöä ei siirry eli $Q = 0$, ilma pysyy kaasuna
@@ -215,7 +215,7 @@ Väite 3 on epätosi: $60\,\text{J}$ on työ, ja lämpö on nolla. Väite 4 on e
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ Q &= N \cdot 4{,}1868\,\text{J} \end{aligned}$$, missä $N$ on kalorien lukumäärä
 **Muunnokset:** $2{,}0\,\text{kcal} = 2000\,\text{cal}$ ja $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $Q = 2000 \cdot 4{,}1868\,\text{J} = 8373{,}6\,\text{J} = 8{,}3736\,\text{kJ}$, joten $\Delta U = 8{,}3736\,\text{kJ} + 3{,}0\,\text{kJ} = 11{,}3736\,\text{kJ} \approx 11\,\text{kJ}$
-**Vastaus:** $11\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiedoissa $2{,}0\,\text{kcal}$ ja $3{,}0\,\text{kJ}$. Kalorin arvo $4{,}1868\,\text{J}$ on MAFY-taulukosta; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $11\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiedoissa $2{,}0\,\text{kcal}$ ja $3{,}0\,\text{kJ}$. Kalorin arvo $4{,}1868\,\text{J}$ on MAFY-taulukosta; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Yksi kilokalori on noin $4{,}2\,\text{kJ}$, joten $2{,}0\,\text{kcal} \approx 8{,}4\,\text{kJ}$. Kun siihen lisätään $3{,}0\,\text{kJ}$, tulos on noin $11{,}4\,\text{kJ}$. Tulos on positiivinen, koska systeemiin tulee energiaa sekä lämpönä että työnä.
 
 ## fy3-5-L2-08

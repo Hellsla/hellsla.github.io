@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1826cc985e93b4ac
+CONTENT-HASH: 428e626f12b8f168
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (reasonableness); shared page generator, being fixed elsewhere.
+None.
 
 ## Checked
-- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy (one variant each); layout intact, no red macro or clipping. The changed shopping-bag sentence ("Ostoskassiin kohdistuva painovoima") is not in the captures; checked in the diff, correct Finnish.
+- Read 1 changed rows (fi, fi-easy): variantit/g-g/ratkaisu/6.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

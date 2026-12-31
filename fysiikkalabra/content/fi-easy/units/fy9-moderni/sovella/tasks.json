@@ -373,7 +373,7 @@
           "points": 5,
           "text": "Perustele, miksi pisteisiin sopii suora. Sovita pisteisiin suora. Jatka suoraa niin, että se leikkaa molemmat akselit.",
           "hints": [
-            "Kun valovirta juuri lakkaa, mitä nopeimman elektronin liike-energialle on tapahtunut sähkökentässä? Mikä energia on säilynyt?",
+            "Kun valovirta juuri lakkaa, mitä nopeimman elektronin liike-energialle on tapahtunut sähkökentässä? Miksi energiaksi se on muuttunut?",
             "Yhdistä kaksi yhtälöä. Ensimmäinen on valosähköinen yhtälö: fotonin energia $hf$ jakautuu irrotustyöhön $W$ (energia, joka irrottaa elektronin metallista) ja liike-energiaan. Toinen on pysäytysjännitteen ehto. Minkä muotoinen funktio $U$ on taajuuden $f$ suhteen?",
             "Piirrä suora pisteiden lomitse niin, että pisteitä on sen molemmin puolin. Jatka suoraa katkoviivana vaaka-akselin yli. Jatka sitä pystyakselille asti, jossa $f = 0$."
           ],
@@ -633,7 +633,7 @@
           "text": "Määritä puoliintumisaika aineistosta. Ota taustasäteily huomioon.",
           "hints": [
             "GM-putki laskee myös taustasäteilyn pulssit. Mitä jokaiselle lukemalle pitää tehdä, ennen kuin etsit puoliintumisaikaa?",
-            "Näytteen pulssimäärä noudattaa hajoamislakia, joten $\\ln N$ on ajan suora. Puoliintumisaika saadaan hajoamisvakiosta:\n$$\nN = N_0\\,e^{-\\lambda t}, \\quad T_{1/2} = \\dfrac{\\ln 2}{\\lambda}\n$$",
+            "Näytteen pulssimäärä noudattaa hajoamislakia, joten $\\ln N$ riippuu ajasta lineaarisesti. Puoliintumisaika saadaan hajoamisvakiosta:\n$$\nN = N_0\\,e^{-\\lambda t}, \\quad T_{1/2} = \\dfrac{\\ln 2}{\\lambda}\n$$",
             "Laske $\\ln N$ jokaiselle lukemalle, kun tausta on vähennetty. Piirrä pisteet $(t,\\ \\ln N)$. Suoran kulmakerroin on $-\\lambda$. Sovita suora kaikkiin pisteisiin, älä vain ensimmäiseen ja viimeiseen."
           ],
           "answer": {
@@ -889,7 +889,7 @@
           "points": 3,
           "text": "Hiilivoimala tuottaisi saman sähköenergian. Kuinka monta tonnia kivihiiltä se polttaisi vuodessa?",
           "hints": [
-            "Kuinka paljon sähköenergiaa voimala tuottaa vuodessa? Kuinka paljon lämpöenergiaa hiilivoimalan pitää polttaa sen tuottamiseen?",
+            "Kuinka paljon sähköenergiaa voimala tuottaa vuodessa? Kuinka paljon energiaa hiilen palamisessa on sitä varten vapauduttava?",
             "Sähköenergia on teho kertaa aika. Hiilivoimalan hyötysuhde yhdistää sen hiilen lämpöarvoon $H$:\n$$\nE_\\text{s} = P_\\text{s}\\,t, \\quad \\eta_\\text{h} H m_\\text{h} = E_\\text{s}\n$$",
             "Muunna $1600\\,\\text{MW} = 1600 \\cdot 10^{6}\\,\\text{W}$ ja $24\\,\\dfrac{\\text{MJ}}{\\text{kg}} = 24 \\cdot 10^{6}\\,\\dfrac{\\text{J}}{\\text{kg}}$. Muunna vastaus lopuksi kilogrammoista tonneiksi: $1\\,\\text{t} = 1000\\,\\text{kg}$."
           ],
@@ -944,7 +944,7 @@
           "hints": [
             "Mitkä kaksi energialukua aineistossa mainitaan ja mihin kumpikin liittyy?",
             "Kumpi energia on syöte ja kumpi tulos? Mieti, kumman suuruus riippuu siitä, että fuusioreaktio todella tapahtuu.",
-            "Lue aineistosta kohta, joka kertoo, mitä toinen energia sisältää tai jättää pois. Kuuluuko siihen laserilaitteiston toimintaan kulunut energia?"
+            "Lue aineistosta kohta, joka kertoo, mitä toinen energia sisältää tai jättää pois. Kuuluuko siihen laserlaitteiston toimintaan kulunut energia?"
           ],
           "criteria": [
             {
@@ -1292,7 +1292,7 @@
           "points": 4,
           "text": "Määritä kuvaajan avulla Hubblen vakio $H_0$.",
           "hints": [
-            "Mikä kuvaajan suoran ominaisuus on Hubblen vakio? Missä pisteessä suora kulkee?",
+            "Mikä kuvaajan suoran ominaisuus on Hubblen vakio? Minkä pisteen kautta suora kulkee?",
             "Hubblen lain $v = H_0\\,d$ mukaan $H_0 = \\dfrac{v}{d}$. Suoralta luettujen kahden pisteen avulla:\n$$\nH_0 = \\dfrac{v_2 - v_1}{d_2 - d_1}\n$$",
             "Valitse suoralta piste, jonka arvot voi lukea tarkasti ja joka on kaukana origosta. Lue sekä $v$ että $d$. Anna tulos kahdella merkitsevällä numerolla, kuten kuvaajasta luetut arvot."
           ],
@@ -1364,7 +1364,7 @@
           "points": 5,
           "text": "Arvioi, kuinka kauan sitten galaksien väliset etäisyydet olivat nollia. Oleta, että etäisyydet ovat kasvaneet koko ajan samalla nopeudella. Anna vastaus vuosina.",
           "hints": [
-            "Jos etäisyys kasvaa koko ajan samalla nopeudella, kuinka kauan siltä kuluu, että etäisyys kasvaa nollasta nykyiseen arvoonsa?",
+            "Jos etäisyys kasvaa koko ajan samalla nopeudella, kuinka kauan kestää, että etäisyys kasvaa nollasta nykyiseen arvoonsa?",
             "Aika on matka jaettuna nopeudella. Mitä on $\\dfrac{d}{v}$, kun $v = H_0\\,d$?",
             "Muunna $H_0$ yksikköön $1/\\text{s}$: $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$, jolloin $\\text{km}$ supistuu. Muunna aika lopuksi vuosiksi: $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$. Tarkista lopuksi suuruusluokka: onko aika sekunteja, miljoonia vai miljardeja vuosia?"
           ],
@@ -1405,10 +1405,10 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Selitä, miksi havainto, että kaikki kaukaiset galaksit etääntyvät meistä, ei tarkoita, että Linnunrata olisi maailmankaikkeuden keskipiste.",
+          "text": "Havaintojen mukaan kaikki kaukaiset galaksit etääntyvät meistä. Selitä, miksi tämä ei tarkoita, että Linnunrata olisi maailmankaikkeuden keskipiste.",
           "hints": [
             "Mitä kuvaajan suoruus kertoo siitä, miten nopeus riippuu etäisyydestä? Mitä havaitsisit, jos katsoisit jostakin toisesta galaksista?",
-            "Kuvittele ilmapallo, jonka pintaan on piirretty pisteitä. Täytä sitä ilmalla. Miltä mikä tahansa piste näkee muut pisteet?",
+            "Kuvittele ilmapallo, jonka pintaan on piirretty pisteitä. Täytä sitä ilmalla. Miltä muiden pisteiden liike näyttää mistä tahansa pisteestä katsottuna?",
             "Liikkuvatko galaksit avaruuden läpi vai venyykö avaruus niiden välillä? Onko ilmapallon pinnalla keskipistettä, josta laajeneminen alkaa?"
           ],
           "criteria": [

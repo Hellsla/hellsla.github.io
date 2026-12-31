@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a35b789521b9d492
+CONTENT-HASH: e68871381872ac0e
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy: "epävarmuus" ja "erotus" voisi avata yhdellä esimerkkilauseella.
+None.
 
 ## Checked
-Kierros 2: ei Blocking-kohtia aiemmin; muutokset (fi-easy-otsikko, yksikkömuoto, pienet tekstikorjaukset) luettu, ei uusia ongelmia. Rajoitteet ja virhepalaute ennallaan. Hash alussa ja lopussa sama.
+- 1 changed template rows read.
+- rubber band tilanne: unstretched and stretched.

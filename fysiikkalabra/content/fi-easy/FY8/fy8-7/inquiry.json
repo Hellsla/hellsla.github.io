@@ -127,7 +127,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kolmitasoinen laser",
-      "intro": "Testaa ennuste 1. Laseraine on kolmitasoinen ja peilit ovat paikallaan. Muuta vain pumppaustehoa. Kirjaa ainakin tehot $1{,}0\\,\\text{W}$, $1{,}5\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $3{,}0\\,\\text{W}$. Katso myös, miten $N_2$ muuttuu, kun säde syntyy.",
+      "intro": "Testaa ennuste 1. Laseraine on kolmitasoinen ja peilit ovat paikallaan. Muuta vain pumppaustehoa. Kirjaa lukemat ainakin pumppaustehoilla $1{,}0\\,\\text{W}$, $1{,}5\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $3{,}0\\,\\text{W}$. Katso myös, miten $N_2$ muuttuu, kun säde syntyy.",
       "initial": {
         "levels": 3,
         "mirrors": 1,
@@ -181,7 +181,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: kaksitasoinen aine",
-      "intro": "Testaa ennuste 2. Laseraine on nyt kaksitasoinen, ja peilit ovat paikallaan. Kirjaa ainakin tehot $1{,}0\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Mitä arvoa osuus $N_2$ lähestyy?",
+      "intro": "Testaa ennuste 2. Laseraine on nyt kaksitasoinen, ja peilit ovat paikallaan. Kirjaa lukemat ainakin pumppaustehoilla $1{,}0\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Mitä arvoa osuus $N_2$ lähestyy?",
       "initial": {
         "levels": 2,
         "mirrors": 1,
@@ -236,7 +236,7 @@
       "type": "experiment",
       "title": "Koe 3: ilman peilejä",
       "optional": true,
-      "intro": "Poista peilit ja toista koe kolmitasoisella aineella. Kirjaa ainakin tehot $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Syntyykö populaatioinversio? Syntyykö lasersäde?",
+      "intro": "Poista peilit ja toista koe kolmitasoisella aineella. Kirjaa lukemat ainakin pumppaustehoilla $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Syntyykö populaatioinversio? Syntyykö lasersäde?",
       "initial": {
         "levels": 3,
         "mirrors": 0,

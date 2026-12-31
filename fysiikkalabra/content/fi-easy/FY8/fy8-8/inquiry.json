@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Melkein jokaisen asunnon katossa on savuilmaisin. Monessa niistä on sisällä pieni americium-241-näyte. Näytteestä lähtee joka sekunti kymmeniätuhansia alfahiukkasia. Ne ionisoivat ilmaa kahden metallilevyn välissä eli irrottavat ilman atomeista elektroneja. Silloin ilma johtaa vähän sähköä. Kun savua pääsee kammioon, virta pienenee ja hälytin soi. Näyte toimii näin vuosikymmeniä.",
-      "question": "Mitä americiumytimelle tapahtuu, kun alfahiukkanen lähtee? Miksi ytimestä tulee lisäksi gammasäteilyä?"
+      "text": "Melkein jokaisen asunnon katossa on savuilmaisin. Monessa niistä on sisällä pieni amerikium-241-näyte. Näytteestä lähtee joka sekunti kymmeniätuhansia alfahiukkasia. Ne ionisoivat ilmaa kahden metallilevyn välissä eli irrottavat ilman atomeista elektroneja. Silloin ilma johtaa vähän sähköä. Kun savua pääsee kammioon, virta pienenee ja hälytin soi. Näyte toimii näin vuosikymmeniä.",
+      "question": "Mitä amerikiumytimelle tapahtuu, kun alfahiukkanen lähtee? Miksi ytimestä tulee lisäksi gammasäteilyä?"
     },
     {
       "id": "kertaus",
@@ -222,7 +222,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi sarjan tietoihin. Palaa sitten alun kysymykseen. Mikä ydin syntyy, kun americium-241 ${}^{241}_{95}\\text{Am}$ lähettää alfahiukkasen? Miksi samalla voi syntyä gammafotoni?",
+      "prompt": "Vertaa ennusteitasi sarjan tietoihin. Palaa sitten alun kysymykseen. Mikä ydin syntyy, kun amerikium-241 ${}^{241}_{95}\\text{Am}$ lähettää alfahiukkasen? Miksi samalla voi syntyä gammafotoni?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

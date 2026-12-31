@@ -1,8 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a8198f179090f88d
+CONTENT-HASH: e309272d016989ec
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Answer step (nopeus, lämpötila): "only 2 significant figures in the difference" is correct but the student does not see why. Write the difference out (e.g. t2 − t1 = 8,0 s) or say that subtraction is limited by decimal places.
+None.
+
+## Checked
+- 15 changed template rows read.
+- principle, reciprocal and through-origin feedbacks read; each names its own error.

@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d0c3d61ea57bf1ec
+CONTENT-HASH: fd7bbfca48f5b4ec
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta review of the changed lines only; no captures opened (plain prose changes).
-- Correct-option feedback now compares the upper and lower laser levels, matching the option text and the lesson condition N2 > N1; it repairs the earlier "ground state" wording, which is wrong for a four-level laser.
-- No answer disclosed early and the task demand is unchanged.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

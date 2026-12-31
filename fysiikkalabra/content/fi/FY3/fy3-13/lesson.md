@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Luvun *Termodynaaminen systeemi, tilanmuuttujat ja lämpötila* esimerkissä jatkoit paineen suoraa nollaan ja sait noin $-270\,{}^\circ\text{C}$. Siinä pisteet olivat valmiiksi suoralla. Nyt aineistossa on hajontaa, ja uutta on kysymys: kuinka tarkka tulos on? Suljetussa jäykässä astiassa kaasun tilavuus ja ainemäärä eivät muutu, joten paine riippuu vain lämpötilasta. Kaasulämpömittarissa lasipullo on vesihauteessa. Hauteen lämpötila $\theta$ luetaan lämpömittarista ja kaasun paine $p$ painemittarista, kun haude lämpenee.
+Luvun *Termodynaaminen systeemi, tilanmuuttujat ja lämpötila* esimerkissä jatkoit paineen suoraa nollaan ja sait noin $-270\,{}^\circ\text{C}$. Siinä pisteet olivat valmiiksi suoralla. Nyt aineistossa on hajontaa, joten on myös kysyttävä, kuinka tarkka tulos on. Suljetussa jäykässä astiassa kaasun tilavuus ja ainemäärä eivät muutu, joten paine riippuu vain lämpötilasta. Kaasulämpömittarissa lasipullo on vesihauteessa. Hauteen lämpötila $\theta$ luetaan lämpömittarista ja kaasun paine $p$ painemittarista, kun haude lämpenee.
 
 <svg data-fig="thermometer" viewBox="0 0 600 372" role="img" aria-label="Kaasulämpömittari: suljettu lasipullo, jossa on ilmaa, on vesihauteessa, jota lämmitetään. Pullon kaasun tilavuus ei muutu. Vesihauteen lämpötila luetaan lämpömittarista ja kaasun paine painemittarista. Kuva on kaavio eikä mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-13-thermometer.webp" x="0" y="0" width="600" height="378.8" preserveAspectRatio="none"/>
@@ -24,7 +24,7 @@ Kun mittaustulokset piirretään kuvaajaan, pisteet asettuvat lähes suoralle: p
 ```pysahdy
 Suora piirretään pisteparven keskeltä. Pitääkö sen kulkea jokaisen pisteen kautta?
 ---
-Ei. Sen pitää kulkea epävarmuuspalkkien kautta, ei välttämättä jokaisen pisteen, koska mittausepävarmuus saa pisteet hajoamaan.
+Ei. Sen pitää kulkea epävarmuusjanojen kautta, ei välttämättä jokaisen pisteen, koska pisteet poikkeavat suorasta mittausepävarmuuden vuoksi.
 ```
 
 <figure class="unit-photo"><img src="pics/fy3/liquid-nitrogen-dish.webp" alt="Käsi pitelee lasimaljaa, jossa on nestemäistä typpeä. Maljan ympäriltä valuu valkoista sumua tummaa taustaa vasten."><figcaption>Nestemäistä typpeä lasimaljassa tiedefestivaalilla vuonna 2025. Valkoinen sumu on kylmän typpihöyryn ympärille tiivistyneitä vesipisaroita.</figcaption></figure>
@@ -62,7 +62,7 @@ Epävarmuus arvioidaan piirtämällä kaksi ääriviivaa, jotka vielä kulkevat 
 ```latex
 \Delta\theta_0 = \frac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2}
 ```
-missä $\theta_{0,\text{max}}$ on suurempi (vähemmän negatiivinen) ja $\theta_{0,\text{min}}$ pienempi nollapaineen lämpötila. Tulos on muotoa $\theta_0 \pm \Delta\theta_0$. Tämä sopii, kun parhaan suoran arvo on lähellä välin keskikohtaa; muuten käytä epävarmuutena suurempaa poikkeamaa siitä. Väli on arvio, ei taattu raja: se ottaa huomioon pisteiden epävarmuuden mutta ei sitä, pysyykö riippuvuus suorana mittausalueen ulkopuolella.
+missä $\theta_{0,\text{max}}$ on suurempi (vähemmän negatiivinen) ja $\theta_{0,\text{min}}$ pienempi nollapaineen lämpötila. Tulos on muotoa $\theta_0 \pm \Delta\theta_0$. Tämä sopii, kun parhaan suoran arvo on lähellä välin keskikohtaa. Muuten epävarmuutena käytetään parhaan suoran arvon ja kauempana olevan ääriarvon erotusta. Väli on arvio, ei taattu raja: se ottaa huomioon pisteiden epävarmuuden mutta ei sitä, pysyykö riippuvuus suorana mittausalueen ulkopuolella.
 
 <svg viewBox="0 0 600 368" role="img" aria-label="Kaasun paine lämpötilan funktiona koko lämpötila-alueella −300 °C … 100 °C. Mittauspisteet ovat vain alueella 10–100 °C. Paras suora ja sen katkoviivajatke ekstrapoloivat nollapaineeseen, joka on lämpötilassa θ₀ ≈ −276 °C. Jyrkin ja loivin ääriviiva osuvat p = 0 -akselille lämpötiloissa noin −259 °C ja −295 °C, mikä antaa epävarmuusvälin. Kuva on mittakaavassa; ±1 kPa:n virhejanat ovat pisteiden kokoisia." style="max-width:100%;font-size:24px">
 <line x1="78.0" y1="270.0" x2="78.0" y2="30.0" stroke="#e3dccb" stroke-width="1.5"/>
@@ -125,7 +125,7 @@ Esimerkkiaineistossa on suljetun pullon ilman paine seitsemässä lämpötilassa
 | 85 | 132 |
 | 100 | 138 |
 
-Määritä absoluuttinen nollapiste ekstrapoloimalla ja arvioi tuloksen epävarmuus. Pisteisiin sovitettu paras suora on kuvassa yllä; sen jyrkin ja loivin vaihtoehto, jotka vielä kulkevat kaikkien epävarmuusvälien kautta, ovat $p = 100{,}1\,\text{kPa} + 0{,}387\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$ ja $p = 102{,}3\,\text{kPa} + 0{,}347\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$. Jyrkin koskettaa epävarmuusjanojen päitä lämpötiloissa $10\,{}^\circ\text{C}$ ja $85\,{}^\circ\text{C}$, loivin lämpötiloissa $25\,{}^\circ\text{C}$ ja $100\,{}^\circ\text{C}$.
+Määritä absoluuttinen nollapiste ekstrapoloimalla ja arvioi tuloksen epävarmuus. Pisteisiin sovitettu paras suora on edellisessä kuvassa. Jyrkin ja loivin suora, jotka vielä kulkevat kaikkien epävarmuusjanojen kautta, ovat $p = 100{,}1\,\text{kPa} + 0{,}387\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$ ja $p = 102{,}3\,\text{kPa} + 0{,}347\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$. Jyrkin koskettaa epävarmuusjanojen päitä lämpötiloissa $10\,{}^\circ\text{C}$ ja $85\,{}^\circ\text{C}$, loivin lämpötiloissa $25\,{}^\circ\text{C}$ ja $100\,{}^\circ\text{C}$.
 
 <!-- vaihe -->
 
@@ -202,7 +202,7 @@ Epävarmuus on suuri, koska mittaus tehtiin yli $270\,{}^\circ\text{C}$:n pääs
 Moni ajattelee, että nollapiste on mitattu, koska se on kuvaajassa. Mitattuja ovat vain seitsemän pistettä välillä 10–$100\,{}^\circ\text{C}$; loppu on suoran jatketta, ja jatke on oletus siitä, että paine käyttäytyy samoin kylmemmässä. Toinen virhe on pitää tulosta epäonnistuneena, jos se ei ole täsmälleen $-273{,}15\,{}^\circ\text{C}$. Tulos $-276\,{}^\circ\text{C}$ poikkeaa hyväksytystä arvosta noin 3 astetta, kun epävarmuus on 18 astetta, eli se sopii yhteen arvon kanssa. Kolmas virhe on vetää suora kaikkien pisteiden kautta mutkitellen: pisteiden vaihtelu ylös ja alas johtuu mittausepävarmuudesta, ja suora kuuluu vetää pisteiden joukon keskeltä.
 
 ## Tiivistelmä
-- Suljetussa jäykässä astiassa harvan kaasun paine on mittausalueella lineaarinen funktio lämpötilasta: $p = p_0 + k\theta$. Mittausaineisto muuttuu suoraksi piirtämällä $p$ lämpötilan funktiona ja vetämällä suora pisteiden joukon keskeltä.
+- Suljetussa jäykässä astiassa harvan kaasun paine on mittausalueella lineaarinen funktio lämpötilasta: $p = p_0 + k\theta$. Mittausaineistosta saadaan suora, kun $p$ piirretään lämpötilan funktiona ja vedetään suora pisteiden joukon keskeltä.
 - Mittausepävarmuus kuvaa mittaustulokseen liittyvää epävarmuutta, eikä se yleensä ole ehdoton suurin mahdollinen poikkeama oikeasta arvosta. Suoran ei tarvitse osua jokaiseen pisteeseen vaan kulkea epävarmuusvälien kautta.
 - Ekstrapolointi jatkaa suoraa mittausalueen ulkopuolelle: nollapaineen lämpötila on $\theta_0 = -p_0/k$.
 - Epävarmuus arvioidaan ääriviivoista: $\Delta\theta_0 = (\theta_{0,\text{max}} - \theta_{0,\text{min}})/2$. Tulos $\theta_0 \pm \Delta\theta_0$ sopii yhteen hyväksytyn arvon $-273{,}15\,{}^\circ\text{C}$ kanssa, jos se kuuluu väliin.

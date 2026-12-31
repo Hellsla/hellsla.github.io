@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 213a17afbc6fb7ae
+CONTENT-HASH: b477592863fff45b
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,9 +10,8 @@ None.
 None.
 
 ## Checked
-- Source diff: sovella solutions and tasks, text and formulas only; no figure changed.
-- preview/en/fy9-kaasut.html at 360 px, opened hints and model answer (own capture): F_b in hint 3 renders cleanly; no KaTeX errors, no page overflow.
-- Only the top of the opened solutions was looked at.
+- Read all 3 changed en rows outside the task bank in the old/new list (Sovella 3): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- Opened the en sample capture(s) of this unit at 390 px: rendering, wrapping and maths of the sampled sentences; the other rows from the list only.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

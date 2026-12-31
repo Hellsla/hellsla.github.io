@@ -32,7 +32,7 @@
           "feedback": "Oikein. Energiatasot ovat kvantittuneet, joten absorboituvien fotonien energiat ja aallonpituudet ovat vedylle ominaiset (luku *Spektrit paljastavat atomin energiatasot*). Siksi vedyn viivat tunnistetaan myös galaksin valosta, vaikka ne olisivat siirtyneet."
         },
         {
-          "text": "Vetykaasu absorboi kaikkia aallonpituuksia, mutta näitä vähän enemmän kuin muita.",
+          "text": "Vetykaasu absorboi valon kaikkia aallonpituuksia, mutta juuri näitä hieman enemmän kuin muita.",
           "feedback": "Kaasu ei vaimenna kaikkia aallonpituuksia tasaisesti. Atomi absorboi vain fotonin, jonka energia vastaa täsmälleen kahden energiatason erotusta, joten muut aallonpituudet kulkevat kaasun läpi (luku *Spektrit paljastavat atomin energiatasot*)."
         },
         {
@@ -59,10 +59,10 @@
       "prompt": "Galaksien etäisyydet tunnetaan muista mittauksista. Miten galaksin punasiirtymä ja sitä vastaava etääntymisnopeus riippuvat galaksin etäisyydestä?",
       "choices": [
         {
-          "text": "Ne kasvavat suoraan verrannollisesti etäisyyteen: kaksi kertaa kauempana, kaksi kertaa nopeammin.",
+          "text": "Ne ovat suoraan verrannollisia etäisyyteen: kun etäisyys on kaksinkertainen, myös nopeus on kaksinkertainen.",
           "figure": "fy8-16/opt-suora",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: galaksi 2 on $45\\,\\text{Mpc}$:n päässä ja loittonee $2840\\,\\text{km/s}$, galaksi 4 on $110\\,\\text{Mpc}$:n päässä ja loittonee $7560\\,\\text{km/s}$, ja galaksi 8 on $275\\,\\text{Mpc}$:n päässä ja loittonee $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä origon kautta kulkevaa suoraa."
+          "feedback": "Mallissa käy juuri näin: galaksi 2 on $45\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $2840\\,\\text{km/s}$, galaksi 4 on $110\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $7560\\,\\text{km/s}$, ja galaksi 8 on $275\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä origon kautta kulkevaa suoraa."
         },
         {
           "text": "Kaikilla galakseilla on suunnilleen sama punasiirtymä, koska ne loittonevat yhtä nopeasti.",
@@ -72,7 +72,7 @@
         {
           "text": "Lähimmillä galakseilla on suurin punasiirtymä, ja kaukaiset galaksit loittonevat hitaammin.",
           "figure": "fy8-16/opt-laskeva",
-          "feedback": "Mallissa käy toisin: lähin galaksi 1 loittonee $1800\\,\\text{km/s}$ ja kaukaisin galaksi 8 $19\\,030\\,\\text{km/s}$. Nopeus kasvaa etäisyyden mukana, ei pienene."
+          "feedback": "Mallissa käy toisin: lähin galaksi eli galaksi 1 loittonee nopeudella $1800\\,\\text{km/s}$ ja kaukaisin eli galaksi 8 nopeudella $19\\,030\\,\\text{km/s}$. Nopeus kasvaa etäisyyden mukana, ei pienene."
         },
         {
           "text": "Punasiirtymällä ja etäisyydellä ei ole yhteyttä, koska galaksit liikkuvat satunnaisesti.",
@@ -101,7 +101,7 @@
         {
           "text": "Avaruus laajenee kaikkialla, joten mistä tahansa galaksista katsottuna muut loittonevat samalla tavalla.",
           "correct": true,
-          "feedback": "Oikein. Kun kaikki etäisyydet kasvavat samassa suhteessa, kaksi kertaa kauempana oleva galaksi siirtyy samassa ajassa kaksi kertaa pidemmän matkan, olipa tarkastelija missä galaksissa tahansa. Laajenemisella ei ole keskipistettä."
+          "feedback": "Oikein. Kun kaikki etäisyydet kasvavat samassa suhteessa, kaksi kertaa niin kaukana oleva galaksi siirtyy samassa ajassa kaksi kertaa niin pitkän matkan, olipa tarkastelija missä galaksissa tahansa. Laajenemisella ei ole keskipistettä."
         },
         {
           "text": "Linnunradan painovoima hylkii muita galakseja ja työntää niitä poispäin.",
@@ -114,8 +114,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse galaksi. Vertaa sen vedyn viivoja laboratorion viivoihin, ja kokoa kuvaajaan galaksien nopeudet etäisyyden funktiona. Sovita lopuksi pisteisiin origon kautta kulkeva suora.",
-      "howto": "Valitse *Galaksi*-valikosta galaksi $1$–$8$. Karttaan galaksi on rengastettu, ja siitä Linnunrataan kulkee valoaalto, jonka aallonpituus venyy matkalla. Spektrikuvassa ylempänä ovat vedyn absorptioviivat laboratoriossa ja alempana samat viivat galaksin valossa; katkoviiva näyttää punaisen $\\text{H}\\alpha$-viivan siirtymän. Lukemissa ovat galaksin etäisyys $d$, $\\text{H}\\alpha$-viivan aallonpituus ja siirtymä $\\Delta\\lambda$, punasiirtymä $z$ ja nopeus $v$. Jokainen valitsemasi galaksi jättää kuvaajaan pisteen $(d, v)$. Liukusäädin *Suoran kulmakerroin $H_0$* kääntää origon kautta kulkevaa suoraa $v = H_0\\,d$: säädä se kulkemaan pisteiden keskeltä. *Nopeus* muuttaa vain valoaallon liikettä, ja *Tyhjennä kuvaaja* poistaa pisteet.",
-      "model": "Galaksit ja niiden etäisyydet ovat keksittyjä, mutta niiden nopeudet noudattavat Hubblen ja Lemaîtren lakia, johon on lisätty jokaiselle galaksille oma, muutaman sadan kilometrin sekuntinopeus. Etäisyydet oletetaan tunnetuiksi tarkasti, kuten ne olisi mitattu esimerkiksi supernovien kirkkaudesta. Punasiirtymät ovat pieniä, alle $0{,}1$, joten nopeus on $v = cz$. Kartta näyttää galaksien suunnat ja etäisyydet suunnilleen oikeassa suhteessa, ja valoaallon venyminen on liioiteltu kahdeksankertaiseksi. Lukemat ovat mallin arvoja eivätkä mittauksia.",
+      "howto": "Valitse *Galaksi*-valikosta galaksi $1$–$8$. Kartalla valittu galaksi on ympyröity, ja siitä kulkee Linnunrataan valoaalto, jonka aallonpituus venyy matkalla. Spektrikuvassa ylempänä ovat vedyn absorptioviivat laboratoriossa ja alempana samat viivat galaksin valossa; katkoviiva näyttää punaisen $\\text{H}\\alpha$-viivan siirtymän. Lukemista näet galaksin etäisyyden $d$, $\\text{H}\\alpha$-viivan aallonpituuden ja siirtymän $\\Delta\\lambda$, punasiirtymän $z$ ja nopeuden $v$. Jokainen valitsemasi galaksi jättää kuvaajaan pisteen $(d, v)$. Liukusäätimellä *Suoran kulmakerroin $H_0$* käännät origon kautta kulkevaa suoraa $v = H_0\\,d$. Säädä suora kulkemaan pisteiden keskeltä. *Nopeus* muuttaa vain valoaallon liikettä, ja *Tyhjennä kuvaaja* poistaa pisteet.",
+      "model": "Galaksit ja niiden etäisyydet ovat keksittyjä, mutta niiden nopeudet noudattavat Hubblen ja Lemaîtren lakia, johon on lisätty jokaisen galaksin oma liike, muutamia satoja kilometrejä sekunnissa. Etäisyydet oletetaan tarkasti tunnetuiksi, ikään kuin ne olisi mitattu esimerkiksi supernovien kirkkauden avulla. Punasiirtymät ovat pieniä, alle $0{,}1$, joten nopeus on $v = cz$. Kartta näyttää galaksien suunnat ja etäisyydet suunnilleen oikeassa suhteessa, ja valoaallon venyminen on liioiteltu kahdeksankertaiseksi. Lukemat ovat mallin arvoja eivätkä mittauksia.",
       "calc": "Jokainen vedyn viiva näkyy aallonpituudella $\\lambda = \\lambda_0\\,(1 + z)$, joten punasiirtymä on $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ ja nopeus $v = cz$, missä $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Laboratorion aallonpituudet ovat $\\text{H}\\alpha$ $656{,}3\\,\\text{nm}$, $\\text{H}\\beta$ $486{,}1\\,\\text{nm}$, $\\text{H}\\gamma$ $434{,}0\\,\\text{nm}$ ja $\\text{H}\\delta$ $410{,}2\\,\\text{nm}$. Suoran kulmakertoimesta lasketaan aika $\\tfrac{1}{H_0}$ sijoittamalla $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$ ja $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$; se näytetään miljardeina vuosina."
     },
     {
@@ -123,7 +123,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe: punasiirtymä ja etäisyys",
-      "intro": "Testaa ennuste 1. Valitse galaksit vuorotellen ja kirjaa jokaisesta etäisyys $d$, $\\text{H}\\alpha$-viivan siirtymä $\\Delta\\lambda$, punasiirtymä $z$ ja nopeus $v$, ainakin viidestä galaksista, mieluiten kaikista kahdeksasta. Katso, miten pisteet asettuvat kuvaajaan.",
+      "intro": "Testaa ennuste 1. Valitse galaksit vuorotellen ja kirjaa jokaisesta etäisyys $d$, $\\text{H}\\alpha$-viivan siirtymä $\\Delta\\lambda$, punasiirtymä $z$ ja nopeus $v$. Tee näin ainakin viidelle galaksille, mieluiten kaikille kahdeksalle. Katso, miten pisteet asettuvat kuvaajaan.",
       "initial": {
         "galaksi": "1",
         "H0": 50
@@ -170,7 +170,7 @@
       ],
       "question": {
         "type": "numeric",
-        "prompt": "Säädä liukusäädintä $H_0$, kunnes suora kulkee pisteiden keskeltä niin, että pisteitä jää suunnilleen yhtä paljon suoran kummallekin puolelle. Mikä on sovituksesi antama Hubblen vakio yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$?",
+        "prompt": "Säädä liukusäädintä $H_0$, kunnes suora kulkee pisteiden keskeltä niin, että pisteitä jää suunnilleen yhtä paljon suoran kummallekin puolelle. Minkä arvon saat sovituksestasi Hubblen vakiolle yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$?",
         "answer": 70,
         "unit": "km/s/Mpc",
         "tolerance": 0.07,
@@ -201,7 +201,7 @@
         "koe-1"
       ],
       "prompt": "Kirjoita taulukkosi ja kuvaajan perusteella: Miten galaksin nopeus riippuu sen etäisyydestä? Miksi pisteet eivät ole täsmälleen suoralla? Mitä sovittamasi suoran kulmakerroin $H_0$ kertoo maailmankaikkeudesta?",
-      "model": "Mallin arvoina nopeus kasvaa suoraan verrannollisesti etäisyyteen: galaksi 2 ($45\\,\\text{Mpc}$) loittonee $2840\\,\\text{km/s}$, galaksi 4 ($110\\,\\text{Mpc}$) $7560\\,\\text{km/s}$ ja galaksi 8 ($275\\,\\text{Mpc}$) $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä origon kautta kulkevaa suoraa $v = H_0\\,d$, jonka kulmakerroin on noin $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Pisteet poikkeavat suorasta muutamia satoja kilometrejä sekunnissa, koska galakseilla on myös omaa liikettään; kaukaisilla galakseilla se on pieni verrattuna laajenemisnopeuteen. Suora verrannollisuus tarkoittaa, että kaikki etäisyydet kasvavat samassa suhteessa eli avaruus laajenee. Syventävä lisähuomio: jos laajenemisnopeus olisi pysynyt samana, kaikki galaksit olisivat olleet samassa paikassa ajan $\\tfrac{1}{H_0} \\approx 14$ miljardia vuotta sitten.",
+      "model": "Mallin arvojen mukaan nopeus on suoraan verrannollinen etäisyyteen: galaksi 2 ($45\\,\\text{Mpc}$) loittonee nopeudella $2840\\,\\text{km/s}$, galaksi 4 ($110\\,\\text{Mpc}$) nopeudella $7560\\,\\text{km/s}$ ja galaksi 8 ($275\\,\\text{Mpc}$) nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä origon kautta kulkevaa suoraa $v = H_0\\,d$, jonka kulmakerroin on noin $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Pisteet poikkeavat suorasta muutamia satoja kilometrejä sekunnissa, koska galakseilla on myös omaa liikettään; kaukaisilla galakseilla se on pieni verrattuna laajenemisnopeuteen. Suora verrannollisuus tarkoittaa, että kaikki etäisyydet kasvavat samassa suhteessa eli avaruus laajenee. Syventävä lisähuomio: jos laajenemisnopeus olisi pysynyt samana, kaikki galaksit olisivat olleet samassa paikassa ajan $\\tfrac{1}{H_0} \\approx 14$ miljardia vuotta sitten.",
       "criteria": [
         "Kuvaan mallin arvoilla, että nopeus on suoraan verrannollinen etäisyyteen ja pisteet ovat lähellä origon kautta kulkevaa suoraa.",
         "Selitän pisteiden hajonnan galaksien omalla liikkeellä.",
@@ -224,7 +224,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeen mallin arvoihin ja teoriaan. Palaa sitten alun kysymykseen: mitä galaksien punasiirtymä kertoo maailmankaikkeuden menneisyydestä, ja miksi se ei tarkoita, että olisimme keskipisteessä?",
+      "prompt": "Vertaa ennusteitasi simulaatiosta saamiisi arvoihin ja teoriaan. Palaa sitten alun kysymykseen: mitä galaksien punasiirtymä kertoo maailmankaikkeuden menneisyydestä, ja miksi se ei tarkoita, että olisimme keskipisteessä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -244,7 +244,7 @@
       "type": "choice",
       "title": "Syventävä: etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija arvioi maailmankaikkeuden iän, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Hän sijoittaa $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{22}\\,\\text{m}$ ja kirjoittaa\n\n$$\\begin{aligned} &t = \\frac{1}{H_0} = \\frac{3{,}086 \\cdot 10^{22}}{70}\\,\\text{s} \\\\ &= 4{,}4 \\cdot 10^{20}\\,\\text{s} \\\\ &\\approx 1{,}4 \\cdot 10^{13}\\,\\text{a} \\end{aligned}$$\n\nTulos on tuhat kertaa liian suuri. Missä on virhe?",
+      "prompt": "Opiskelija arvioi maailmankaikkeuden iän, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Hän sijoittaa $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{22}\\,\\text{m}$ ja kirjoittaa\n\n$$\\begin{aligned} &t = \\frac{1}{H_0} = \\frac{3{,}086 \\cdot 10^{22}}{70}\\,\\text{s} \\\\ &= 4{,}4 \\cdot 10^{20}\\,\\text{s} \\\\ &\\approx 1{,}4 \\cdot 10^{13}\\,\\text{a} \\end{aligned}$$\n\nTulos on tuhatkertainen oikeaan verrattuna. Missä on virhe?",
       "choices": [
         {
           "text": "Megaparsek on muutettu metreiksi, mutta nopeus on yhä kilometreinä sekunnissa.",
@@ -253,7 +253,7 @@
         },
         {
           "text": "Iän arvio on $\\tfrac{1}{2H_0}$ eikä $\\tfrac{1}{H_0}$, joten tulos pitää puolittaa.",
-          "feedback": "Arvio $t = \\tfrac{d}{v} = \\tfrac{1}{H_0}$ olettaa vakionopeuden, ja se on tässä tarkoitus. Puolittaminen ei korjaisi tuhatkertaista virhettä. Virhe on yksiköissä: megaparsek on metreinä mutta nopeus kilometreinä sekunnissa."
+          "feedback": "Arviossa $t = \\tfrac{d}{v} = \\tfrac{1}{H_0}$ nopeus oletetaan vakioksi, ja se on tässä tarkoitus. Puolittaminen ei korjaisi tuhatkertaista virhettä. Virhe on yksiköissä: megaparsek on metreinä mutta nopeus kilometreinä sekunnissa."
         },
         {
           "text": "Sekunnit on muutettu vuosiksi väärin, sillä vuodessa on $3{,}156 \\cdot 10^{4}\\,\\text{s}$.",
@@ -306,16 +306,16 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Kosminen taustasäteily vapautui noin $380\\,000$ vuotta alkuräjähdyksen jälkeen, kun kaasun lämpötila oli noin $3000\\,\\text{K}$. Miksi se havaitaan nyt mikroaaltoina eikä näkyvänä tai infrapunavalona?",
+      "prompt": "Kosminen taustasäteily vapautui noin $380\\,000$ vuotta alkuräjähdyksen jälkeen, kun kaasun lämpötila oli noin $3000\\,\\text{K}$. Miksi se havaitaan nyt mikroaaltoina eikä näkyvänä valona tai infrapunasäteilynä?",
       "choices": [
         {
           "text": "Maailmankaikkeuden laajeneminen on venyttänyt sen aallonpituudet noin $1100$-kertaisiksi.",
           "correct": true,
-          "feedback": "Oikein. Säteily vapautui lähi-infrapunana ja punaisena valona, mutta avaruuden laajeneminen on venyttänyt jokaista aallonpituutta matkan aikana. Nyt säteily vastaa kappaletta, jonka lämpötila on $2{,}725\\,\\text{K}$."
+          "feedback": "Oikein. Säteily vapautui lähi-infrapunana ja punaisena valona, mutta avaruuden laajeneminen on venyttänyt jokaista aallonpituutta matkan aikana. Nyt säteilyn spektri on samanlainen kuin kappaleella, jonka lämpötila on $2{,}725\\,\\text{K}$."
         },
         {
           "text": "Säteily menettää energiaa törmäillessään matkalla galaksien välisiin kaasupilviin.",
-          "feedback": "Kun atomit syntyivät, vapaita elektroneja, joista fotonit olivat sironneet, jäi hyvin vähän. Siksi säteily on kulkenut sen jälkeen lähes törmäilemättä. Aallonpituudet ovat kasvaneet, koska avaruus laajenee ja venyttää niitä."
+          "feedback": "Fotonit olivat sironneet vapaista elektroneista, mutta kun atomit syntyivät, vapaita elektroneja jäi hyvin vähän. Siksi säteily on kulkenut sen jälkeen lähes törmäilemättä. Aallonpituudet ovat kasvaneet, koska avaruus laajenee ja venyttää niitä."
         },
         {
           "text": "Säteilyä lähettää nyt kylmä pöly, joka on jäähtynyt lähelle absoluuttista nollapistettä.",
@@ -361,7 +361,7 @@
       "criteria": [
         "Selitän sidosenergiakäyrällä, että fuusio vapauttaa energiaa vain rautaan asti.",
         "Totean, että alkuräjähdyksen fuusio kesti vain minuutteja ja tuotti lähinnä heliumia.",
-        "Nimeän neutronisieppauksen sekä supernovat tai neutronitähtien törmäykset kullan syntypaikoiksi."
+        "Kerron, että kulta syntyi neutronisieppauksessa, ja nimeän syntypaikaksi supernovat tai neutronitähtien törmäykset."
       ]
     },
     {

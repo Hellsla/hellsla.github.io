@@ -6,8 +6,8 @@ import herolib as H
 def pressure_area():
     f = Fig("fy34-pa", 380, "Sama voima F kohdistuu samanlaiseen tiiliskiveen kahdella tavalla. Vasemmalla tiili on pystyssä "
             "ja koskettaa alustaa pienellä alalla A1, jolloin paine p1 = F/A1 on suuri. Oikealla tiili on kyljellään "
-            "ja koskettaa alustaa kolme kertaa suuremmalla alalla A2 = 3 A1, jolloin paine p2 = F/A2 on kolmasosa "
-            "vasemman paineesta. Voimanuolet ovat yhtä pitkät. Kontaktialat ovat mittakaavassa, kaaviokuva muuten.")
+            "ja koskettaa alustaa kolminkertaisella alalla A2 = 3 A1, jolloin paine p2 = F/A2 on kolmasosa vasemmanpuoleisen tiilen "
+            "paineesta. Voimanuolet ovat yhtä pitkät. Kontaktialat ovat mittakaavassa, kaaviokuva muuten.")
     f.defs_add(f'<pattern id="fy34-snow" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="{GLASS}"/>'
                f'<circle cx="3" cy="4" r="1.3" fill="{WATER_LIGHT}"/><circle cx="10" cy="10" r="1.3" fill="{WATER_LIGHT}"/></pattern>')
     ground = 240

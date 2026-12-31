@@ -349,7 +349,7 @@
           "id": "c",
           "kind": "calc",
           "points": 5,
-          "text": "Kuinka suuri ainemäärä ilmaa ruiskussa on? Käytä kulmakerrointa, jonka määritit kuvaajasta.",
+          "text": "Kuinka suuri on ruiskussa olevan ilman ainemäärä? Käytä kulmakerrointa, jonka määritit kuvaajasta.",
           "hints": [
             "Kirjoita tilanyhtälö niin, että tilavuus on lämpötilan funktio. Mikä pysyy vakiona, kun paine on vakio? Mitä se tekee kuvaajan suoralle?",
             "Vakiopaineessa $V = \\dfrac{nR}{p}\\,T$. Siksi kulmakerroin on $k = \\dfrac{nR}{p}$. Kelvinin ja celsiusasteen muutos ovat yhtä suuret. Voit siis käyttää b-kohdan kulmakerrointa sellaisenaan. Ratkaise $n$.",
@@ -402,7 +402,7 @@
             {
               "key": "error_sources",
               "points": 2,
-              "detail": "Päättelee suunnan: nollakohta $\\theta_0 = -\\dfrac{V_0 + 1{,}5\\,\\text{ml}}{k}$ siirtyy kylmemmäksi, noin $11\\,\\text{K}$ ($1{,}5 : 37{,}5 \\cdot 273\\,\\text{K}$)."
+              "detail": "Päättelee suunnan: nollakohta $\\theta_0 = -\\dfrac{V_0 + 1{,}5\\,\\text{ml}}{k}$ siirtyy alemmaksi, noin $11\\,\\text{K}$ ($1{,}5 : 37{,}5 \\cdot 273\\,\\text{K}$)."
             },
             {
               "key": "conclusion",
@@ -1430,7 +1430,7 @@
           "text": "Kuinka suuren lastin proomu saa kuljettaa joessa?",
           "hints": [
             "Mikä rajoittaa lastin suuruutta? Kuinka syvälle pohja saa enintään painua?",
-            "Suurin syväys on rungon korkeus miinus vapaalaita. Laske kokonaismassa, kun syväys on suurin. Käytä ehtoa noste = paino: $m_\\text{kok} = \\rho A h_\\text{max}$."
+            "Syväys on pohjan syvyys vedenpinnasta. Vapaalaita on kannen reunan korkeus vedenpinnasta. Suurin syväys on rungon korkeus miinus vapaalaita. Laske kokonaismassa, kun syväys on suurin. Käytä ehtoa noste = paino: $m_\\text{kok} = \\rho A h_\\text{max}$."
           ],
           "answer": {
             "value": 43.8,
@@ -1464,7 +1464,7 @@
           "id": "c",
           "kind": "calc",
           "points": 6,
-          "text": "Lastattu proomu hinataan joesta merelle. Sen kokonaismassa on sama kuin b-kohdassa. Laske, kuinka syvällä pohja on meriveden pinnan alla. Perustele, miksi syväys on erilainen kuin joessa, vaikka noste on molemmissa yhtä suuri.",
+          "text": "Lastattu proomu hinataan joesta merelle. Sen kokonaismassa on sama kuin b-kohdassa. Laske, kuinka syvällä pohja on meriveden pinnan alla. Perustele, miksi syväys (pohjan syvyys vedenpinnasta) on erilainen kuin joessa, vaikka noste on molemmissa yhtä suuri.",
           "hints": [
             "Mikä on noste joessa ja mikä merellä? Mikä niissä on erilaista?",
             "Merellä pätee sama ehto $\\rho_\\text{meri} A h = m_\\text{kok}$. Ratkaise $h$. Vertaa tulosta jokiveden arvoon $1{,}10\\,\\text{m}$."

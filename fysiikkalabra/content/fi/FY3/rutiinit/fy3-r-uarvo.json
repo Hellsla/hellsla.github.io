@@ -1,6 +1,6 @@
 {
  "v": 1,
- "nimi": "Lämpöteho rakenteen läpi",
+ "nimi": "Rakenteen läpi siirtyvä lämpöteho",
  "variantit": {
   "teho": {
    "tilanne": {

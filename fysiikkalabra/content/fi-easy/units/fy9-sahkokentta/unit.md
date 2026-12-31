@@ -11,7 +11,7 @@
 Kaikki tunnin tehtävät alkavat samasta ajatuksesta: **varaus synnyttää ympärilleen sähkökentän, ja kenttä kohdistaa toiseen varaukseen voiman** $\overline{F} = q\overline{E}$. Kohdistaa tarkoittaa, että voima vaikuttaa varaukseen. Positiiviseen varaukseen voima osoittaa kentän suuntaan. Negatiiviseen varaukseen voima osoittaa kenttää vastaan. Kun kenttä siirtää varausta, kenttä tekee työtä. Silloin varauksen energia muuttuu. Se muuttuu samalla tavalla kuin pallon korkeusenergia painovoimakentässä. Tätä energiaa sanotaan potentiaalienergiaksi. Kondensaattori on komponentti, joka varastoi sähköenergiaa kahden metallilevyn väliseen kenttään. Levyjen välissä on eriste. Eriste on aine, joka ei johda sähköä. Samat suureet ovat tärkeitä myös puolijohdekomponenteissa ja sähköturvallisuudessa. Puolijohdekomponentti on esimerkiksi LED. Suureet ovat jännite, virta ja kenttä, jonka eriste kestää.
 
 ```pysahdy
-Mihin suuntaan sähkökentän voima osoittaa elektroniin, kun kenttä osoittaa oikealle?
+Mihin suuntaan elektroniin kohdistuva sähköinen voima osoittaa, kun kenttä osoittaa oikealle?
 ---
 Elektronin varaus on negatiivinen. Siksi voima osoittaa kenttää vastaan, eli vasemmalle.
 ```

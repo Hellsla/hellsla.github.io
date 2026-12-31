@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ca697238ea7aa114
+CONTENT-HASH: 773ec4c66b079652
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: feedback openings, "virta–jännite-kuvaajasta", "erivärisen", and the soft-threshold wording agree across theory, summary, feedback and explain model; theory figures and the 390 px simulation legible, colour with labels.
+batch delta review: koe-2 hint and johtopaatos criterion against prompt and model answer; clear, natural and consistent.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 286fd74fcd59d3cb
+CONTENT-HASH: 9c2022fcd7d2edb3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: word order of the pysähdy question only; 6 h is three half-lives, 8000 · (1/2)³ = 1000 recomputed, and the question and answer still agree.
+- batch delta review: approved wording only (opiskelija or section title); physics, numbers and answers unchanged.

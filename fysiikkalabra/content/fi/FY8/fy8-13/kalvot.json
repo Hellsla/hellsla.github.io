@@ -33,7 +33,7 @@
     {"type": "pohdi", "id": "palat", "title": "Kummalla palalla on suurempi absorboitunut annos?",
      "left": [
        {"p": "Kaksi kudospalaa absorboi saman säteilyenergian. Toisen massa on kaksinkertainen.", "f": false},
-       {"p": "**Kevyemmällä, kaksinkertainen.** Sen jokainen kilogramma saa kaksinkertaisen energian."}
+       {"p": "**Kevyemmällä: sen annos on kaksinkertainen.** Sen jokainen kilogramma saa kaksinkertaisen energian."}
      ],
      "right": [{"fig": "kalvo/pieces", "f": false}]},
 
@@ -88,7 +88,7 @@
      ],
      "notes": "Ennuste ja perustelu ensin. Tarkistetaan simulaatiolla."},
 
-    {"type": "ennusta", "id": "ennuste-suoja", "title": "Lyijyä kaksinkertaisesti. Mitä mittari näyttää?",
+    {"type": "ennusta", "id": "ennuste-suoja", "title": "Lyijyä kaksi kertaa niin paljon. Mitä mittari näyttää?",
      "left": [
        {"p": "$6\\,\\text{mm}$ lyijyä pienentää annosnopeuden arvosta $40\\,\\mu\\text{Sv/h}$ arvoon $20\\,\\mu\\text{Sv/h}$. Entä $12\\,\\text{mm}$? Mittarin etäisyys ei muutu.", "f": false},
        {"options": [{"fig": "kalvo/m20"}, {"fig": "kalvo/m10", "right": true}, {"fig": "kalvo/m0"}], "f": false},

@@ -40,9 +40,9 @@ Atomissa aalto on kolmiulotteinen, joten sen solmut ovat pintoja, ja solmupinnal
 </svg>
 
 ```pysahdy
-Vetyatomin tilan aallossa on yhteensä kaksi solmua. Mikä on tilan pääkvanttiluku, ja onko tilan energia suurempi kuin tilassa $n = 2$?
+Vetyatomin tilan aallossa on yhteensä kaksi solmua. Mikä on tilan pääkvanttiluku, ja onko tilan energia suurempi kuin kuoren $n = 2$ tilojen energia?
 ---
-Solmuja on $n - 1$, joten $n = 3$. Solmuja on enemmän kuin tilassa $n = 2$, joten energia on suurempi.
+Solmuja on $n - 1$, joten $n = 3$. Solmuja on enemmän kuin kuoren $n = 2$ tiloissa, joten energia on suurempi.
 ```
 
 ### Todennäköisyystulkinta
@@ -1102,7 +1102,7 @@ Kun mittaustulokset merkitään pisteiksi, syntyy elektronipilvi, joka on tihein
   <foreignObject x="438" y="339.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{läpivalaisu}$</div></foreignObject>
 </svg>
 
-Pilvi on tihein ytimen kohdalla, mutta yleisin etäisyys ytimestä ei ole nolla. Ohueen pallokuoreen kauempana ytimestä mahtuu enemmän tilavuutta kuin pieneen palloon aivan ytimen ympärillä, joten $1\text{s}$-elektroni havaitaan useimmin noin $0{,}053\,\text{nm}$:n etäisyydellä. Se on sama kuin Bohrin mallin pienimmän radan säde: Bohrin rata on aaltomallissa yleisin etäisyys, ei elektronin kulkema reitti.
+Pilvi on tihein ytimen kohdalla, mutta yleisin etäisyys ytimestä ei ole nolla. Ohuen pallokuoren tilavuus kauempana ytimestä on suurempi kuin pienen pallon tilavuus aivan ytimen ympärillä, joten $1\text{s}$-elektroni havaitaan useimmin noin $0{,}053\,\text{nm}$:n etäisyydellä. Se on sama kuin Bohrin mallin pienimmän radan säde: Bohrin rata on aaltomallissa yleisin etäisyys, ei elektronin kulkema reitti.
 
 <figure class="unit-photo"><img src="pics/fy8/stm-laboratory.webp" alt="Suuri laboratoriolaite, jonka osat on kääritty alumiinifolioon. Ympärillä on putkia, johtoja ja pumppuja."><figcaption>Tunnelointimikroskooppi laboratoriossa Soulissa. Sen terävä kärki liikkuu aivan näytteen pinnan yläpuolella, ja kärjen ja pinnan välisestä pienestä sähkövirrasta saadaan kuva pinnan yksittäisistä atomeista.</figcaption></figure>
 
@@ -1111,7 +1111,7 @@ Vetyatomissa tilan energia riippuu vain pääkvanttiluvusta $n$, ja aaltomalli a
 ```kaavat
 elektronin energia vetyatomissa :: E_n = -\frac{13{,}6\,\text{eV}}{n^2}
 ```
-missä $E_n$ on elektronin energia (eV) kuorella $n = 1, 2, 3, \ldots$ Samaan pääkvanttilukuun kuuluvat tilat muodostavat elektronikuoren. Kuorella, jonka pääkvanttiluku on $n$, on $n$ alikuorta. Ensimmäiset alikuoret merkitään kirjaimilla s, p, d ja f, ja niissä on vastaavasti $1$, $3$, $5$ ja $7$ orbitaalia. Kun pääkvanttiluku kasvaa yli neljän, mahdollisia alikuoria on lisää. Kuoren kaikkien orbitaalien lukumäärä on $n^2$.
+missä $E_n$ on elektronin energia (eV) kuorella $n = 1, 2, 3, \ldots$ Samaan pääkvanttilukuun kuuluvat tilat muodostavat elektronikuoren. Kuorella, jonka pääkvanttiluku on $n$, on $n$ alikuorta. Ensimmäiset alikuoret merkitään kirjaimilla s, p, d ja f, ja niissä on vastaavasti $1$, $3$, $5$ ja $7$ orbitaalia. Kun pääkvanttiluku on suurempi kuin neljä, alikuoria on vielä enemmän. Kuoren kaikkien orbitaalien lukumäärä on $n^2$.
 
 Alikuoren orbitaalien määrä riippuu aallon muodosta. s-orbitaali on pallo, joten sitä voi olla vain yksi. p-orbitaalin lohkopari voi osoittaa kolmeen toisiaan vastaan kohtisuoraan suuntaan ($x$, $y$ ja $z$), joten p-orbitaaleja on kolme; tämän luvun kuvissa näkyy niistä yksi, jonka lohkot ovat pystysuunnassa. d- ja f-alikuorilla erilaisia orbitaaleja on vastaavasti viisi ja seitsemän. Elektronilla on lisäksi spin, sen oma ominaisuus, jolla on vain kaksi mahdollista arvoa. Kullakin orbitaalilla voi siksi olla enintään kaksi elektronia, ja niillä on vastakkainen spin (Paulin kieltosääntö). Kuorelle mahtuu siksi enintään
 ```latex
@@ -1129,7 +1129,7 @@ elektronia, missä $N_\text{max}$ on elektronien enimmäismäärä ja $n$ kuoren
 ```pysahdy
 Montako elektronia mahtuu enintään $3\text{p}$-alikuorelle?
 ---
-P-alikuorella on kolme orbitaalia, ja kullakin orbitaalilla voi olla enintään kaksi elektronia. Enintään $3 \cdot 2 = 6$ elektronia.
+Tällä p-alikuorella on kolme orbitaalia, ja kullakin orbitaalilla voi olla enintään kaksi elektronia. Enintään $3 \cdot 2 = 6$ elektronia.
 ```
 
 Kun elektroni siirtyy ylemmästä tilasta alempaan, atomi lähettää fotonin, jonka energia on tilojen energioiden erotus (luku *Spektrit paljastavat atomin energiatasot*). Vetyatomissa saman kuoren tiloilla on sama energia, joten esimerkiksi siirtymät $3\text{d} \to 2\text{p}$ ja $3\text{s} \to 2\text{p}$ tuottavat saman spektriviivan.

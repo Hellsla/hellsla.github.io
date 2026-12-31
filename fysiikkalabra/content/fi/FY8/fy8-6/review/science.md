@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ca697238ea7aa114
+CONTENT-HASH: 773ec4c66b079652
 
 ## Blocking
 
 ## Polish
-- inquiry.json:226, 228 (not in the diff) — "sininen ja violetti eivät johtaneet lainkaan" is stronger than the feedback's "käytännössä nolla" and the new "kynnys ei ole tarkka raja" — write "eivät johtaneet käytännössä lainkaan".
 
 ## Checked
-- batch delta review: the threshold is now a steep rise, not a sharp limit; theory, summary, options' feedback and the model answer say the same, and eU_k ≈ hf stays an approximation. A weak glow below the threshold is right (carriers' thermal energy). No number changed; each prediction keeps one correct option. Simulation not run: no number of it changed.
+- batch delta review: 2 changed rows of kieli-fy8 R3 read in context; meaning and conditions unchanged, consistent with the answer; 28.9/55.5 = 0.52 V, threshold 1.88 V recomputed; model answer and criteria answer the clarified prompt.

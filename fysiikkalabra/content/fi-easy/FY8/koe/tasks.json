@@ -601,7 +601,7 @@
      "text": "Sidosenergia nukleonia kohti on deuteriumilla $1{,}11\\,\\text{MeV}$ ja tritiumilla $2{,}83\\,\\text{MeV}$. Selitä näiden ja a-kohdassa laskemasi helium-4:n arvon avulla, miksi reaktio vapauttaa energiaa. Selitä myös, miksi fuusion käynnistäminen vaatii noin sadan miljoonan kelvinin lämpötilan.",
      "criteria": [
       {
-       "text": "Vertasin sidosenergioita nukleonia kohti (helium $7{,}07\\,\\text{MeV}$, deuterium $1{,}11\\,\\text{MeV}$, tritium $2{,}83\\,\\text{MeV}$). Kirjoitin, että helium on tiukemmin sidottu.",
+       "text": "Vertasin sidosenergioita nukleonia kohti (helium $7{,}07\\,\\text{MeV}$, deuterium $1{,}11\\,\\text{MeV}$, tritium $2{,}83\\,\\text{MeV}$). Kirjoitin, että helium on tiiviimmin sidottu.",
        "tag": "concept",
        "points": 1
       },
@@ -1010,7 +1010,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka suuri aktiivisuus merkkiainetta on valmistettava, jotta injektiohetkellä, $4{,}5\\,\\text{h}$ valmistuksen jälkeen, aktiivisuus on $280\\,\\text{MBq}$?",
+     "text": "Kuinka suuri merkkiaineen aktiivisuuden on oltava valmistushetkellä, jotta se on injektiohetkellä eli $4{,}5\\,\\text{h}$ myöhemmin $280\\,\\text{MBq}$?",
      "answer": {
       "value": 1540,
       "unit": "MBq",

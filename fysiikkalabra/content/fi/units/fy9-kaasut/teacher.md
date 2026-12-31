@@ -21,7 +21,7 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 - Kysymys 5: ainemäärä ei riipu kaasun laadusta (luku *Ideaalikaasun tilanyhtälö $pV = nRT$*).
 - Kysymys 6: lämpövoimakoneen raja (luku *Kaasun tekemä työ ja lämpövoimakone*).
 
-Jos yli kolmannes ryhmästä vastaa väärin kysymykseen 4, laske taululla yksi esimerkki celsius- ja kelvinasteilla rinnakkain ennen Sovella-osaa. Kysymyksen 2 virheet korjautuvat yleensä Sovella-tehtävässä *Hyppyaltaan huoltoluukku*.
+Jos yli kolmannes ryhmästä vastaa väärin kysymykseen 4, laske taululla yksi esimerkki celsiusasteilla ja kelvineillä rinnakkain ennen Sovella-osaa. Kysymyksen 2 virheet korjautuvat yleensä Sovella-tehtävässä *Hyppyaltaan huoltoluukku*.
 
 ## Parityö
 - Tutki: toinen lukee kuvaajasta, toinen muuntaa yksiköt; vaihdetaan kaasun B kohdalla.

@@ -12,7 +12,7 @@
     "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{kW}$, $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$. Kysytty: aika $t$.",
     "**Periaate.** Laitteen siirtämä energia on yhtä suuri kuin veden saama lämpömäärä.",
     "**Kaava.** $Pt=cm\\Delta T\\;\\Rightarrow\\;t=\\dfrac{cm\\Delta T}{P}$",
-    "**Muunnokset.** $c$ on kilojouleina ja $P$ kilowatteina, joten kilot supistuvat.",
+    "**Muunnokset.** $c$ on kilojouleina ja $P$ kilowatteina, joten kilo-etuliitteet supistuvat.",
     "**Sijoitus.** $t=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{ {{P}} }\\,\\text{s}$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Korkeintaan muutaman litran veden lämmittäminen kotitalouden laitteella kestää tavallisesti alle minuutista noin neljännestuntiin, joten tulos on uskottava."
@@ -49,7 +49,7 @@
     "**Muunnokset.** $P$ on kilowatteina ja $c$ kilojouleina, joten kilot supistuvat.",
     "**Sijoitus.** $\\Delta T=\\dfrac{ {{P}}\\cdot{{ts}} }{ {{c}}\\cdot{{m}} }\\,\\text{K}$",
     "**Vastaus.** $\\Delta T={{a}}\\,\\text{K}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Normaalissa ilmanpaineessa vesi ei lämpene yli sataa astetta, ja lämpötilan muutos on alle $100\\,\\text{K}$."
+    "**Järkevyys.** Normaalissa ilmanpaineessa nestemäisen veden lämpötila ei nouse yli sadan celsiusasteen, joten lämpötilan muutos on alle $100\\,\\text{K}$."
    ],
    "kuva_alt": "Astia, jossa on vettä, lämmittimen päällä: teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
   }

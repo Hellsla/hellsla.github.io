@@ -53,7 +53,7 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Metalli on huoneessa alempana lämpötilassa kuin puu, koska se ei pysty pitämään lämpöä sisällään.",
+          "text": "Metalli on huoneessa alemmassa lämpötilassa kuin puu, koska se ei pysty pitämään lämpöä sisällään.",
           "feedback": "Pitkään huoneessa olleet kappaleet ovat lämpötilatasapainossa ympäristönsä kanssa, joten molempien lämpötila on sama kuin huoneen. Tuntuma johtuu siitä, kuinka nopeasti lämpö siirtyy kädestä, ei kahvan omasta lämpötilasta."
         },
         {
@@ -119,7 +119,7 @@
       "unit": "kJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Aineiden olomuodon muutokset: Nesteet*."
+        "Arvo löytyy MAFY-taulukosta *Aineiden olomuodon muutokset: Nesteet*."
       ]
     }
   ],
@@ -152,7 +152,7 @@
     {
       "id": "fy3-16-L2-04",
       "level": 2,
-      "text": "Kylmäjuomaa varten lasiin kaadetaan $0{,}33\\,\\text{kg}$ limonadia, jonka lämpötila on $22\\,{}^\\circ\\text{C}$ ja ominaislämpökapasiteetti veden arvo. Lasiin lisätään jäätä, jota on riittävästi. Kuinka monta grammaa jäätä sulaa, kun limonadi jäähtyy $0\\,{}^\\circ\\text{C}$:seen? Oleta, ettei lämpöä siirry ympäristöstä. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
+      "text": "Kylmäjuomaa varten lasiin kaadetaan $0{,}33\\,\\text{kg}$ limonadia, jonka lämpötila on $22\\,{}^\\circ\\text{C}$ ja ominaislämpökapasiteetti sama kuin veden. Lasiin lisätään jäätä, jota on riittävästi. Kuinka monta grammaa jäätä sulaa, kun limonadi jäähtyy $0\\,{}^\\circ\\text{C}$:seen? Oleta, ettei lämpöä siirry ympäristöstä. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 91,
       "unit": "g",
       "tolerance": 0.02
@@ -198,7 +198,7 @@
       "id": "fy3-16-L2-06",
       "level": 2,
       "core": true,
-      "text": "Taulukossa on esimerkkiaineisto omakotitalon kuukausittain kuluneesta lämmitysenergiasta $E$ ja kuukauden keskilämpötilasta ulkona $T_\\text{ulko}$. Oleta, että lämmitysenergia on yhtä suuri kuin rakenteiden läpi poistuva energia, että sisälämpötila on joka kuukausi sama ja että kuukaudessa on $720\\,\\text{h}$.\n\na) Piirrä pisteistä $(T_\\text{ulko}, E)$-kuvaaja ja sovita siihen suora.\n\nb) Määritä suoran kulmakertoimesta talon lämpöhäviökerroin $UA$ yksikössä W/K, kun teho on $P = UA\\Delta T$.\n\nc) Missä ulkolämpötilassa suora leikkaa vaaka-akselin, ja mitä se kertoo talosta?\n\nAnna vastauslaatikkoon kohdan b) tulos.",
+      "text": "Taulukossa on esimerkkiaineisto omakotitalon kuukausittain kuluttamasta lämmitysenergiasta $E$ ja ulkoilman keskilämpötilasta $T_\\text{ulko}$ samoina kuukausina. Oleta, että lämmitysenergia on yhtä suuri kuin rakenteiden läpi poistuva energia, että sisälämpötila on joka kuukausi sama ja että kuukaudessa on $720\\,\\text{h}$.\n\na) Piirrä pisteistä $(T_\\text{ulko}, E)$-kuvaaja ja sovita siihen suora.\n\nb) Määritä suoran kulmakertoimesta talon lämpöhäviökerroin $UA$ yksikössä W/K, kun teho on $P = UA\\Delta T$.\n\nc) Missä ulkolämpötilassa suora leikkaa vaaka-akselin, ja mitä se kertoo talosta?\n\nAnna vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "graph"
@@ -286,7 +286,7 @@
     {
       "id": "fy3-16-L2-10",
       "level": 2,
-      "text": "Kylmälaukkuun pakataan $0{,}60\\,\\text{kg}$ jäätä, joka on pakastimesta otettuna alussa lämpötilassa $-16\\,{}^\\circ\\text{C}$. Kuvaajassa on tämän jään lämpötila siirretyn energian funktiona. Laukun seinien läpi siirtyy jäähän lämpöä tasaisesti teholla $25\\,\\text{W}$. Kuinka kauan kestää, ennen kuin kaikki jää on sulanut vedeksi, jonka lämpötila on $0\\,{}^\\circ\\text{C}$? Lue tarvittava energia kuvaajasta ja anna vastaus tunteina.",
+      "text": "Kylmälaukkuun pakataan $0{,}60\\,\\text{kg}$ pakastimesta otettua jäätä, jonka lämpötila on aluksi $-16\\,{}^\\circ\\text{C}$. Kuvaajassa on tämän jään lämpötila siirretyn energian funktiona. Laukun seinien läpi siirtyy jäähän lämpöä tasaisesti teholla $25\\,\\text{W}$. Kuinka kauan kestää, ennen kuin kaikki jää on sulanut vedeksi, jonka lämpötila on $0\\,{}^\\circ\\text{C}$? Lue tarvittava energia kuvaajasta ja anna vastaus tunteina.",
       "figure": "fy3-7/melting-curve",
       "answer": 2.4444,
       "unit": "h",
@@ -313,7 +313,7 @@
     {
       "id": "fy3-16-L3-03",
       "level": 3,
-      "text": "Kylmälaukun seinien yhteispinta-ala on $0{,}50\\,\\text{m}^2$ ja U-arvo $1{,}5\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$.\n\nLaukkuun pakataan $0{,}50\\,\\text{kg}$ juomia, joiden lämpötila on $24\\,{}^\\circ\\text{C}$ ja ominaislämpökapasiteetti veden arvo $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, sekä pakastimesta otettu jääpussi, jonka lämpötila on $-10\\,{}^\\circ\\text{C}$ ($c_\\text{jää} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$). Ulkona on $30\\,{}^\\circ\\text{C}$.\n\nJäätä pitää riittää 6,0 tunniksi.\n\nOleta, että juomat jäähtyvät heti $0\\,{}^\\circ\\text{C}$:seen, että jää lämpenee ensin $0\\,{}^\\circ\\text{C}$:seen ja sulaa sitten, ja että seinän läpi tulee sama teho koko ajan kuin sisällä olisi $0\\,{}^\\circ\\text{C}$.\n\nKuinka suuri jääpussin massan vähintään pitää olla? Pyöristä vastaus ylöspäin, jotta jää varmasti riittää, ja anna se kilogrammoina. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
+      "text": "Kylmälaukun seinien yhteispinta-ala on $0{,}50\\,\\text{m}^2$ ja U-arvo $1{,}5\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$.\n\nLaukkuun pakataan $0{,}50\\,\\text{kg}$ juomia, joiden lämpötila on $24\\,{}^\\circ\\text{C}$ ja ominaislämpökapasiteetti veden arvo $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, sekä pakastimesta otettu jääpussi, jonka lämpötila on $-10\\,{}^\\circ\\text{C}$ ($c_\\text{jää} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$). Ulkona on $30\\,{}^\\circ\\text{C}$.\n\nJäätä pitää riittää 6,0 tunniksi.\n\nOleta, että juomat jäähtyvät heti $0\\,{}^\\circ\\text{C}$:seen, että jää lämpenee ensin $0\\,{}^\\circ\\text{C}$:seen ja sulaa sitten, ja että seinän läpi tulee koko ajan sama teho kuin silloin, kun sisällä on $0\\,{}^\\circ\\text{C}$.\n\nKuinka suuri jääpussin massan vähintään pitää olla? Pyöristä vastaus ylöspäin, jotta jää varmasti riittää, ja anna se kilogrammoina. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 1.6,
       "unit": "kg",
       "tolerance": 0.06

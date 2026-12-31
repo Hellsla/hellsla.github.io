@@ -611,7 +611,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
 
 ### Tulos ja sen epävarmuus
 
-Toistetun mittauksen paras arvio on keskiarvo $\bar{x}$. Tässä kurssissa hajontaa arvioidaan vaihteluvälin puolikkaana, ja tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$:
+Toistetun mittauksen paras arvio on keskiarvo $\bar{x}$. Tällä kurssilla hajontaa arvioidaan vaihteluvälin puolikkaana, ja tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$:
 
 ```latex
 \begin{aligned}
@@ -632,7 +632,7 @@ Ei poista. Toisto vaimentaa satunnaisvirheen vaikutusta keskiarvossa, mutta syst
 
 ### Suoran yhtälö ja sen tulkinta
 
-Jos pisteet asettuvat likimain suoralle, niihin sovitetaan suora pisteiden lomaan:
+Jos pisteet asettuvat likimain suoralle, pisteiden lomaan sovitetaan suora:
 
 ```kaavat
 y = kx + b
@@ -818,7 +818,7 @@ Kulmakerroin on $k = \tfrac{a}{2}$, joten kiihtyvyys on kaksi kertaa kulmakerroi
 
 ## Taitopolku: aineistosta tulokseen
 
-Aineiston käsittelyn ketju on *taulukko → laskettu sarake → kuvaaja → analyysi*. Tämän jälkeen tehtävissä tuki vähenee: ensin ohjattu tehtävä, sitten tehtävä, jossa tunnistat itse tarvittavan muunnoksen, ja lopuksi tehtävä toisesta moduulista.
+Aineiston käsittelyn ketju on *taulukko → laskettu sarake → kuvaaja → analyysi*. Seuraavissa tehtävissä tuki vähenee vaiheittain: ensin ohjattu tehtävä, sitten tehtävä, jossa tunnistat itse tarvittavan muunnoksen, ja lopuksi tehtävä toisesta moduulista.
 
 **Aineisto.** Muunna yksiköt ja laske tarvittava suure uudeksi sarakkeeksi, esimerkiksi $s\ (\text{m}) = s\ (\text{cm}) \cdot 0{,}01\,\text{m/cm}$ tai $T = t_{10}/10$. Toistetuista mittauksista lasketaan keskiarvo. Suuresta aineistosta tunnista olennainen: lajittele tai suodata rivit niin, että näet kohdan, jossa tilanne muuttuu (liike alkaa tai loppuu, anturi kyllästyy). Poikkeavaa riviä ei poisteta perustelematta.
 
@@ -830,9 +830,9 @@ Aineiston käsittelyn ketju on *taulukko → laskettu sarake → kuvaaja → ana
 |---|---|---|
 | suoran kulmakerroin $\tfrac{\Delta y}{\Delta x}$ | muutosnopeus, jos riippuvuus on lineaarinen | $[y]/[x]$ |
 | käyrän tangentin kulmakerroin (graafinen derivointi) | muutosnopeus kyseisellä hetkellä: $s(t)$-kuvaajasta nopeus $v$, $v(t)$-kuvaajasta kiihtyvyys $a$ | $[y]/[x]$ |
-| käyrän ja vaaka-akselin välinen pinta-ala (graafinen integrointi) | tulon $y \cdot x$ summa: $v(t)$-kuvaajasta matka $s$, $F(x)$-kuvaajasta työ $W$ | $[y] \cdot [x]$ |
+| käyrän ja vaaka-akselin välinen pinta-ala (graafinen integrointi) | tulojen $y \cdot \Delta x$ summa: $v(t)$-kuvaajasta matka $s$, $F(x)$-kuvaajasta työ $W$ | $[y] \cdot [x]$ |
 
-Tangentti piirretään kosketuspisteeseen, ja sen kulmakerroin luetaan tangentin kahdesta kaukana toisistaan olevasta pisteestä, ei mittauspisteistä. Pinta-ala jaetaan suorakulmioihin ja kolmioihin. Koevastaukseen kirjoitetaan, mistä luettiin ja mitä se tarkoittaa: ”Tangentti kulkee pisteiden $(\ldots)$ ja $(\ldots)$ kautta, joten nopeus $v = \tfrac{\Delta s}{\Delta t} = \ldots$” tai ”Suoran alle jäävä kolmio: matka $s = \tfrac{1}{2} \cdot \ldots \cdot \ldots = \ldots$”.
+Tangentti piirretään kosketuspisteeseen, ja sen kulmakerroin luetaan tangentin kahdesta kaukana toisistaan olevasta pisteestä, ei mittauspisteistä. Pinta-ala jaetaan suorakulmioihin ja kolmioihin. Koevastaukseen kirjoitetaan, mistä kohdasta kuvaajaa arvo luettiin ja mitä se tarkoittaa: ”Tangentti kulkee pisteiden $(\ldots)$ ja $(\ldots)$ kautta, joten nopeus $v = \tfrac{\Delta s}{\Delta t} = \ldots$” tai ”Suoran alle jäävä kolmio: matka $s = \tfrac{1}{2} \cdot \ldots \cdot \ldots = \ldots$”.
 
 **Pätevyysalue.** Sovite pätee mitatulla alueella. Interpolointi eli arvo mitattujen pisteiden välissä on yleensä luotettavaa, ekstrapolointi alueen ulkopuolella vain mallin ennuste. Malli lakkaa pätemästä, kun sen oletus rikkoutuu: jousi ylittää kimmorajansa, heilurin heilahduskulma kasvaa suureksi tai auto pysähtyy, jolloin nopeus ei muutu enää negatiiviseksi. Ilmoita siksi väli, jolla tulos on mitattu.
 

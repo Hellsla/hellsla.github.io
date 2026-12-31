@@ -197,7 +197,7 @@ Mass is not a force: in a slow lift the lifting force is equal to the weight $G 
 
 $$\begin{aligned} G &= 40\,\text{kg} \cdot 9.81\,\dfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N} \\ W &= 392.4\,\text{N} \cdot 1.5\,\text{m} = 588.6\,\text{J} \end{aligned}$$
 **Answer:** $590\,\text{J}$, two significant figures like the mass $40\,\text{kg}$ and the height $1.5\,\text{m}$.
-**Reasonableness:** The student's result is almost a tenth of the correct one, which corresponds to the factor $g \approx 9.81\,\text{m/s}^2$ that was left out. Rough estimate: the weight is about $400\,\text{N}$, so $400\,\text{N} \cdot 1.5\,\text{m} = 600\,\text{J}$. Units: the student's number $40$ was a mass in kilograms and not in newtons, so the product could not be in joules.
+**Reasonableness:** The student's result is about a tenth of the correct one, which corresponds to the factor $g \approx 9.81\,\text{m/s}^2$ that was left out. Rough estimate: the weight is about $400\,\text{N}$, so $400\,\text{N} \cdot 1.5\,\text{m} = 600\,\text{J}$. Units: the student's number $40$ was a mass in kilograms and not in newtons, so the product could not be in joules.
 
 ## fy3-2-L3-04
 **Given:** from the table $(s, F)$: $(2.0\,\text{cm};\ 1.9\,\text{N})$, $(4.0\,\text{cm};\ 4.2\,\text{N})$, $(6.0\,\text{cm};\ 5.8\,\text{N})$, $(8.0\,\text{cm};\ 8.1\,\text{N})$, $(10.0\,\text{cm};\ 10.0\,\text{N})$; extension $s_\text{max} = 10.0\,\text{cm}$; mass to be lifted $m = 0.20\,\text{kg}$, $g = 9.81\,\text{m/s}^2$

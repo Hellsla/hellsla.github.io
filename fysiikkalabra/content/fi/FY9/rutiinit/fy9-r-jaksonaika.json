@@ -4,9 +4,9 @@
  "variantit": {
   "jakso10": {
    "tilanne": {
-    "heiluri": "Opiskelija mittaa heilurin jaksonajan. Hän ottaa kellolla ajan kymmenelle täydelle edestakaiselle heilahdukselle, ja aika on ${{t}}\\,\\text{s}$.",
-    "jousi": "Jouseen ripustettu punnus värähtelee pystysuunnassa. Opiskelija ottaa ajan kymmenelle täydelle värähdykselle, ja aika on ${{t}}\\,\\text{s}$.",
-    "keinu": "Pihakeinu heilahtaa edestakaisin. Opiskelija ottaa kellolla ajan kymmenelle täydelle heilahdukselle, ja aika on ${{t}}\\,\\text{s}$."
+    "heiluri": "Opiskelija mittaa heilurin jaksonajan. Hän mittaa kellolla, että kymmenen täyttä edestakaista heilahdusta kestää ${{t}}\\,\\text{s}$.",
+    "jousi": "Jouseen ripustettu punnus värähtelee pystysuunnassa. Opiskelija mittaa, että kymmenen täyttä värähdystä kestää ${{t}}\\,\\text{s}$.",
+    "keinu": "Pihakeinu heilahtaa edestakaisin. Opiskelija mittaa kellolla, että kymmenen täyttä heilahdusta kestää ${{t}}\\,\\text{s}$."
    },
    "kysymys": "Laske yhden heilahduksen jaksonaika $T$ yksikössä $\\text{s}$.",
    "ratkaisu": [
@@ -22,8 +22,8 @@
   "jakso20": {
    "tilanne": {
     "heiluri": "Opiskelija mittaa pitkän heilurin jaksonajan ottamalla ajan kahdellekymmenelle täydelle edestakaiselle heilahdukselle. Aika on ${{t}}\\,\\text{s}$.",
-    "viivain": "Muoviviivain on kiinnitetty pöydän reunaan, ja sen vapaa pää värähtelee. Opiskelija ottaa ajan kahdellekymmenelle täydelle värähdykselle, ja aika on ${{t}}\\,\\text{s}$.",
-    "jousi": "Jouseen ripustettu punnus värähtelee pystysuunnassa. Opiskelija ottaa ajan kahdellekymmenelle täydelle värähdykselle, ja aika on ${{t}}\\,\\text{s}$."
+    "viivain": "Muoviviivain on kiinnitetty pöydän reunaan, ja sen vapaa pää värähtelee. Opiskelija mittaa, että kaksikymmentä täyttä värähdystä kestää ${{t}}\\,\\text{s}$.",
+    "jousi": "Jouseen ripustettu punnus värähtelee pystysuunnassa. Opiskelija mittaa, että kaksikymmentä täyttä värähdystä kestää ${{t}}\\,\\text{s}$."
    },
    "kysymys": "Laske yhden heilahduksen jaksonaika $T$ yksikössä $\\text{s}$.",
    "ratkaisu": [
@@ -38,9 +38,9 @@
   },
   "epavarmuus10": {
    "tilanne": {
-    "heiluri": "Opiskelija mittaa heilurin kymmenen heilahduksen ajan käsin otetulla ajanotolla. Ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$.",
-    "jousi": "Opiskelija ottaa jousessa värähtelevän punnuksen kymmenen värähdyksen ajan sekuntikellolla. Ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$.",
-    "keinu": "Opiskelija ottaa keinun kymmenen heilahduksen ajan, ja ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$."
+    "heiluri": "Opiskelija mittaa sekuntikellolla, kuinka kauan heilurin kymmenen heilahdusta kestää. Ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$.",
+    "jousi": "Opiskelija mittaa sekuntikellolla, kuinka kauan jousessa värähtelevän punnuksen kymmenen värähdystä kestää. Ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$.",
+    "keinu": "Opiskelija mittaa, kuinka kauan keinun kymmenen heilahdusta kestää, ja ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$."
    },
    "kysymys": "Laske yhden heilahduksen jaksonajan epävarmuus $u(T)$ yksikössä $\\text{s}$.",
    "ratkaisu": [
@@ -56,11 +56,11 @@
  },
  "virheet": {
   "jakso10-ei-jaettu": "Tulos on koko mittausaika. Jaksonaika on yhden heilahduksen kesto, joten kokonaisaika jaetaan heilahdusten määrällä: $T=t/N$.",
-  "jakso10-jaettu-9": "Jakajana on $N-1$. Jakajan pitää olla mitattujen heilahdusten määrä $N=10$, ei sitä yhtä pienempi luku.",
+  "jakso10-jaettu-9": "Jakajana on $N-1$. Jakajan pitää olla mitattujen heilahdusten määrä $N=10$, ei yhtä pienempi luku.",
   "jakso10-kerrottu": "Aika on kerrottu heilahdusten määrällä. Yhden heilahduksen aika on kokonaisaikaa lyhyempi, joten tulos pienenee: $T=t/N$.",
   "jakso20-ei-jaettu": "Tulos on koko mittausaika. Jaksonaika on yhden heilahduksen kesto, joten kokonaisaika jaetaan heilahdusten määrällä: $T=t/N$.",
   "jakso20-jaettu-10": "Jakajana on 10, mutta heilahduksia mitattiin 20. Jaa kokonaisaika mitattujen heilahdusten määrällä $N=20$.",
   "epavarmuus10-ei-jaettu": "Tulos on kymmenen heilahduksen ajan epävarmuus. Jaksonajan epävarmuus saadaan jakamalla se heilahdusten määrällä: $u(T)=u(t)/N$.",
-  "epavarmuus10-kerrottu": "Epävarmuus on kerrottu luvulla $N$. Jakaminen pienentää epävarmuutta, kun jaksonaika lasketaan jakamalla: $u(T)=u(t)/N$."
+  "epavarmuus10-kerrottu": "Epävarmuus on kerrottu luvulla $N$. Kun jaksonaika saadaan jakamalla, myös epävarmuus jaetaan samalla luvulla: $u(T)=u(t)/N$."
  }
 }

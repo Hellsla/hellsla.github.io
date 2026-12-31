@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 46316584ea2b071e
+CONTENT-HASH: 663b0e14a8e29cbe
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: own 390 px element captures of the built preview (en), solutions opened: fy8-2-L3-06 (Reading the graph, answer, reasonableness, model answer).
-- The changed sentences wrap inside the card; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.

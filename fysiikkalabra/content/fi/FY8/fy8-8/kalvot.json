@@ -7,10 +7,10 @@
 
     {"type": "tilanne", "id": "savuilmaisin", "title": "Mitä savuilmaisimen sisällä tapahtuu?", "cols": "c46",
      "left": [
-       {"p": "Monessa savuilmaisimessa on pieni **americium-241**-näyte.", "f": false},
+       {"p": "Monessa savuilmaisimessa on pieni **amerikium-241**-näyte.", "f": false},
        {"p": "Siitä lähtee joka sekunti kymmeniätuhansia **alfahiukkasia**, jotka ionisoivat ilmaa kahden metallilevyn välissä."},
        {"p": "Näyte toimii näin vuosikymmeniä."},
-       {"p": "Mitä americiumytimelle tapahtuu, kun hiukkanen lähtee?"}
+       {"p": "Mitä amerikiumytimelle tapahtuu, kun hiukkanen lähtee?"}
      ],
      "right": [{"fig": "kalvo/chamber", "f": false}],
      "notes": "Kerää veikkaukset taululle. Niihin palataan viimeisellä kalvolla."},
@@ -84,7 +84,7 @@
      ],
      "right": [
        {"img": "pics/fy8/cloud-chamber-beta.webp", "alt": "Sumukammiossa ohuita, mutkittelevia jälkiä säteilylähteen kohdalta.", "f": false},
-       {"p": "**Beeta:** kevyt elektroni ionisoi vähemmän: jälki on ohut, pitkä ja mutkittelee."}
+       {"p": "**Beeta:** kevyt elektroni ionisoi vähemmän: jälki on ohut, pitkä ja mutkitteleva."}
      ],
      "notes": "Kysy ensin: kummassa kuvassa on alfahiukkasia? Perustele. Haarautuvassa kuviossa jokainen haara on oma suora jälkensä, ja kummassakin kuvassa näkyy myös muita hiukkasia."},
 
@@ -115,7 +115,7 @@
        {"p": "Tasojen erot ovat tyypillisesti kymmeniä kiloelektronivoltteja tai enemmän, atomissa elektronivoltteja."}
      ],
      "right": [{"fig": "fy8-8/levels", "f": false}],
-     "notes": "Fotonienergioiden summa $2505{,}7\\,\\text{keV}$ jää tasosta noin $0{,}1\\,\\text{keV}$: enimmäkseen pyöristystä, rekyyli on vain noin $0{,}03\\,\\text{keV}$."},
+     "notes": "Fotonienergioiden summa $2505{,}7\\,\\text{keV}$ on noin $0{,}1\\,\\text{keV}$ pienempi kuin tason energia: enimmäkseen pyöristystä, rekyyli on vain noin $0{,}03\\,\\text{keV}$."},
 
     {"type": "pohdi", "id": "gamma", "title": "Viritetty teknetiumydin lähettää gammafotonin. Vaihtuuko alkuaine?", "cols": "c46",
      "left": [
@@ -148,7 +148,7 @@
      "right": [{"fig": "kalvo/cesium", "f": false}],
      "notes": "Järkevyys: näkyvän valon $500\\,\\text{nm}$ on noin $270\\,000$ kertaa pidempi, joten fotonin energia on satojatuhansia kertoja suurempi."},
 
-    {"type": "pohdi", "id": "lopuksi", "title": "Mitä americiumytimelle tapahtuu savuilmaisimessa?", "cols": "c46",
+    {"type": "pohdi", "id": "lopuksi", "title": "Mitä amerikiumytimelle tapahtuu savuilmaisimessa?", "cols": "c46",
      "left": [
        {"p": "Entä miksi ytimestä voi tulla lisäksi gammasäteilyä?", "f": false},
        {"p": "Alfahajoamisessa $Z$ pienenee kahdella ja $A$ neljällä: syntyy **toinen alkuaine**.", "f": "v"},

@@ -166,7 +166,7 @@ Kokeen tehtävät ovat erilaisia. Tunnista ensin tehtävän tyyppi. Tyyppi kerto
 | Kokeellinen | tutkimuksen suunnittelu tai arviointi | menetelmä, välineet, muuttujat, suureen määritys ja luotettavuus |
 | Aihealueita yhdistävä | tilanne, jossa tarvitaan monen luvun asioita | tunnista tilanteen osat ja valitse kuhunkin sopiva malli |
 
-Seuraavat luvut näyttävät, miten kukin tyyppi vastataan.
+Seuraavat luvut näyttävät, miten kunkin tyypin tehtävään vastataan.
 
 ## Täydellinen ratkaisu {Ydinajatus}
 
@@ -416,7 +416,7 @@ Esimerkki: putoamiskiihtyvyyden mittaus. Mittaat pudotusajan $t$ eri korkeuksilt
 - Selitykseksi kirjoitetaan vain kaava. Syy ja seuraus puuttuvat.
 - Tulosta ei verrata kokemukseen. Silloin selvä laskuvirhe jää huomaamatta.
 - Vastaukseksi jää vain luku tai ohjelman antama tulos. Siitä ei näy, mikä malli pätee ja miksi.
-- Tehtävän sana jää huomaamatta: *selitä* vastataan laskemalla tai *osoita* antamalla vain tulos.
+- Tehtävän sana jää huomaamatta: *selitä*-tehtävään vastataan laskemalla tai *osoita*-tehtävään antamalla vain tulos.
 - Vastaukseksi jätetään enemmän tehtäviä kuin sallittu. Silloin pienin pistesumma jää laskuun.
 
 ## Kertaa tarvittaessa {Kertaa}

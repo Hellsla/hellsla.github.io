@@ -74,10 +74,10 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Lähtötaso 2: kapea ja leveä",
-      "prompt": "Kapeassa putkessa ja leveässä altaassa on vettä yhtä korkealle, $2{,}0\\,\\text{m}$. Altaassa on tuhat kertaa enemmän vettä kuin putkessa. Kummassa veden paine pohjalla on suurempi?",
+      "prompt": "Kapeassa putkessa ja leveässä altaassa on vettä yhtä korkealle, $2{,}0\\,\\text{m}$. Altaassa on tuhat kertaa niin paljon vettä kuin putkessa. Kummassa veden paine pohjalla on suurempi?",
       "choices": [
         {
-          "text": "Altaassa, koska siinä on tuhat kertaa enemmän vettä.",
+          "text": "Altaassa, koska siinä on tuhat kertaa niin paljon vettä.",
           "feedback": "Altaan vesi painaa enemmän. Paino kuitenkin jakautuu myös pohjalle, joka on tuhat kertaa suurempi. Paine pohjalla on $p_0 + \\rho g h$. Se riippuu vain syvyydestä ja tiheydestä. Kertaa luvussa *Paine ja hydrostaattinen paine*."
         },
         {
@@ -530,10 +530,10 @@
       "title": "3. Selitä",
       "prompt": "Mökin kaivossa vedenpinta on $12\\,\\text{m}$ maanpinnan alapuolella. Maan pinnalla on imupumppu. Pumppu on tehokas ja täysin tiivis, mutta se ei saa vettä nousemaan putkessa ylös asti. Selitä, miksi vesi nousee imuputkessa. Selitä myös, miksi vesi ei nouse yli noin $10\\,\\text{m}$:n korkeudelle. Kerro lopuksi, miten vesi saadaan ylös.",
       "criteria": [
-        "Vastaus kertoo, että pumppu ei vedä vettä. Pumppu pienentää painetta putken yläosassa, ja kaivon pinnalla vaikuttava ilmanpaine työntää vettä ylös.",
-        "Vastaus kertoo, että vesi nousee, kunnes vesipatsaan paine $\\rho g h$ ja putken yläosan paine ovat yhteensä yhtä suuret kuin ilmanpaine.",
-        "Vastaus laskee tai arvioi rajan: putken paine voi olla pienimmillään nolla, joten $h = p_0 : (\\rho g) \\approx 10\\,\\text{m}$. Tehokkaampi pumppu ei muuta tätä rajaa.",
-        "Vastaus kertoo ratkaisun: pumppu laitetaan kaivoon veden alle. Silloin se työntää vettä ylös ylipaineella."
+        "Kerroin, että pumppu ei vedä vettä. Pumppu pienentää painetta putken yläosassa, ja kaivon pinnalla vaikuttava ilmanpaine työntää vettä ylös.",
+        "Kerroin, että vesi nousee, kunnes vesipatsaan paine $\\rho g h$ ja putken yläosan paine ovat yhteensä yhtä suuret kuin ilmanpaine.",
+        "Laskin tai arvioin rajan: putken paine voi olla pienimmillään nolla, joten $h = p_0 : (\\rho g) \\approx 10\\,\\text{m}$. Tehokkaampi pumppu ei muuta tätä rajaa.",
+        "Kerroin ratkaisun: pumppu laitetaan kaivoon veden alle. Silloin se työntää vettä ylös ylipaineella."
       ],
       "model": "Imupumppu ei vedä vettä ylös. Se poistaa ilmaa putken yläosasta, ja silloin paine siellä pienenee. Kaivon vedenpinnalla vaikuttaa ilmanpaine $p_0 \\approx 101\\,\\text{kPa}$. Ilmanpaine työntää vettä putkeen. Vesi nousee, kunnes vesipatsaan ylipaine $\\rho g h$ ja putken yläosan paine ovat yhteensä yhtä suuret kuin ilmanpaine. Paras pumppu voi pienentää putken yläosan paineen melkein nollaan, mutta ei alle nollan. Siksi vesi voi nousta enintään korkeudelle $$\n\\begin{aligned}\nh &= \\dfrac{p_0}{\\rho g} \\\\\n&= \\dfrac{101\\,000\\,\\text{Pa}}{1000\\,\\text{kg/m}^3 \\cdot 9{,}81\\,\\text{m/s}^2} \\\\\n&\\approx 10{,}3\\,\\text{m}\n\\end{aligned}\n$$. Käytännössä korkeus on vähän pienempi, koska vesi alkaa kiehua, kun paine on matala. Tehokkaampi imupumppu ei siis auta $12\\,\\text{m}$:n kaivossa. Vesi saadaan ylös uppopumpulla. Uppopumppu on kaivossa veden alla, ja se työntää vettä ylipaineella putkea pitkin ylös. Työntävällä pumpulla ei ole samaa rajaa.",
       "practice": "Kertaa ilmanpaine ja paine syvyydellä luvussa [*Paine ja hydrostaattinen paine*](fy3-4.html)."

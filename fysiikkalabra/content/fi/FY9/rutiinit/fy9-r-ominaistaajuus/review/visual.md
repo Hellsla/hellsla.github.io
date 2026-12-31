@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: a2726225010d1d59
+CONTENT-HASH: 72b1c5cbb74ca3a6
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,6 +10,8 @@ None.
 None.
 
 ## Checked
-- Round 2. Round-1 items fixed: unlabelled figure removed; "Suljettuun päähän"; fi-easy "Kielen kumpikaan pää ei liiku".
-- brief/ominaistaajuus-360.png (fi, en, fi-easy, solution open); sheet0-2.png (all variants of this template, fi, solution open); diff of the language JSON since 2595b870.
-- Overflow and KaTeX errors: caller's script result, not re-run. Unit A·h is a known limitation.
+- Read 1 changed rows (fi): variantit/om-suljettu/ratkaisu/1.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

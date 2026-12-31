@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: db551807da7bd73e
+CONTENT-HASH: a631bc0b58da6a1c
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-English routine: "Asked: the buoyancy F_b" defines the symbol; formula, substitution, answer, feedback and alternative text agree with the new picture, where F_b is legible and distinct from the string force F and the weight G. This removes the earlier mismatch with a string force and F_n. Finnish unchanged. Captures: fy9-rutiini-noste.en.webp; diff; text of preview/en/FY9-rutiinit.html.
+- 2 changed template rows read.
+- 10 N per litre sanity and question read; question asks the same force.

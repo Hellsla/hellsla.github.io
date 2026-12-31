@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a0ee008ba48666c5
+CONTENT-HASH: 6bc704041b7f3fef
 
 ## Blocking
+None.
 
 ## Polish
+- inquiry.json koe-oikea: taulukkoarvo $333\,\text{kJ/kg}$, muualla luvussa $334$ -> sama arvo ja prosenttiluku sen mukaan.
 
 ## Checked
-- batch delta review: koe-oikea wording only; diff, plus the Finnish 390 px capture fy3-14-puhelin-390.png, which shows the same changed prompt and layout; no fi-easy capture opened in this round.
+Tutki-vaihe 390; koe-oikea avattuna mallivastauksineen 1280 px.

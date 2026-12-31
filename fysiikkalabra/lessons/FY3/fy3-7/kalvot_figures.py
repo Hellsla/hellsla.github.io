@@ -256,7 +256,7 @@ def states(narrow=False):
 
 def sr():
     """The two latent heats of water as bars on one true scale."""
-    f = Fig("k37-sr", 500, "Kaksi pylvästä samalla asteikolla yhdelle kilogrammalle vettä: sulattamiseen tarvitaan 334 kJ ja höyrystämiseen 2260 kJ, noin seitsemän kertaa enemmän.", width=520, size=34)
+    f = Fig("k37-sr", 500, "Kaksi pylvästä samalla asteikolla yhdelle kilogrammalle vettä: sulattamiseen tarvitaan 334 kJ ja höyrystämiseen 2260 kJ, noin seitsemän kertaa niin paljon.", width=520, size=34)
     base, k = 400, 330 / 2260
     f.line(20, base, 500, base, INK, 4)
     for x, v, col, name in ((140, 334, ICE, r"\text{sulaminen}"), (370, 2260, HEAT_LIGHT, r"\text{höyrystyminen}")):

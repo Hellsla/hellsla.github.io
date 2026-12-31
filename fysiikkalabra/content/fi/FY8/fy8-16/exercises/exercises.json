@@ -54,12 +54,12 @@
       "choices": [
         {
           "text": "Avaruus laajenee valon matkan aikana, ja laajeneminen venyttää samalla valon aallonpituutta.",
-          "feedback": "Oikein: kun avaruus laajenee, se venyttää myös siinä kulkevan valon aallonpituutta. Mitä pidempi matka, sitä suurempi venymä, ja sama osuus aallonpituudesta koskee jokaista spektriviivaa.",
+          "feedback": "Oikein: kun avaruus laajenee, se venyttää myös siinä kulkevan valon aallonpituutta. Mitä pidempi matka on, sitä enemmän aallonpituus venyy. Jokainen spektriviiva siirtyy yhtä suuren osuuden omasta aallonpituudestaan.",
           "correct": true
         },
         {
           "text": "Galaksien tähdet ovat kylmiä ja punaisia, joten niiden valon aallonpituudet ovat pitkiä.",
-          "feedback": "Punasiirtymä ei tarkoita galaksin väriä. Spektriviivat siirtyvät samassa suhteessa aallonpituuteensa, ja siirtymä syntyy valon matkalla, ei tähtien lämpötilasta."
+          "feedback": "Punasiirtymä ei tarkoita galaksin väriä. Spektriviivat siirtyvät samassa suhteessa aallonpituuteensa, ja siirtymä syntyy valon matkan aikana, eikä se johdu tähtien lämpötilasta."
         },
         {
           "text": "Galaksien välinen pöly ja kaasu imevät lyhyet aallonpituudet, joten jäljelle jää pitkäaaltoista valoa.",
@@ -74,7 +74,7 @@
     {
       "id": "fy8-16-L1-07",
       "level": 1,
-      "text": "Galaksi on etäisyydellä $185\\,\\text{Mpc}$, ja se etääntyy meistä nopeudella $12\\,800\\,\\text{km/s}$. Kuinka suuri Hubblen vakio $H_0$ on tämän galaksin mittauksen mukaan? Anna vastaus yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$.",
+      "text": "Galaksi on etäisyydellä $185\\,\\text{Mpc}$, ja se etääntyy meistä nopeudella $12\\,800\\,\\text{km/s}$. Kuinka suuri Hubblen vakio $H_0$ on tästä galaksista mitattujen arvojen perusteella? Anna vastaus yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$.",
       "kind": [
         "data"
       ],
@@ -214,7 +214,7 @@
     {
       "id": "fy8-16-L2-06",
       "level": 2,
-      "text": "Vedyn $\\text{H}\\beta$-viiva on laboratoriossa $486{,}1\\,\\text{nm}$ ja erään galaksin spektrissä $505{,}5\\,\\text{nm}$. Galaksin etäisyys halutaan laskea, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$.\n\nOppilaan ratkaisu: ”Punasiirtymä on $z = 0{,}0399$ ja nopeus $v = c\\,z = 1{,}196 \\cdot 10^{4}\\,\\text{km/s}$. Etäisyys on $$\n\\begin{aligned}\nd &= v \\cdot H_0 \\\\\n&= 1{,}196 \\cdot 10^{4} \\cdot 70 \\\\\n&= 8{,}4 \\cdot 10^{5}\\,\\text{Mpc}\n\\end{aligned}\n$$.”\n\na) Etsi oppilaan virhe ja perustele, miksi tulos on jo yksiköiden perusteella mahdoton.\n\nb) Laske galaksin oikea etäisyys megaparsekeina.\n\nAnna b)-kohdan tulos vastauskenttään.",
+      "text": "Vedyn $\\text{H}\\beta$-viivan aallonpituus on laboratoriossa $486{,}1\\,\\text{nm}$ ja erään galaksin spektrissä $505{,}5\\,\\text{nm}$. Galaksin etäisyys halutaan laskea, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$.\n\nOpiskelijan ratkaisu: ”Punasiirtymä on $z = 0{,}0399$ ja nopeus $v = c\\,z = 1{,}196 \\cdot 10^{4}\\,\\text{km/s}$. Etäisyys on $$\n\\begin{aligned}\nd &= v \\cdot H_0 \\\\\n&= 1{,}196 \\cdot 10^{4} \\cdot 70 \\\\\n&= 8{,}4 \\cdot 10^{5}\\,\\text{Mpc}\n\\end{aligned}\n$$.”\n\na) Etsi opiskelijan virhe ja perustele, miksi tulos on jo yksiköiden perusteella mahdoton.\n\nb) Laske galaksin oikea etäisyys megaparsekeina.\n\nAnna b)-kohdan tulos vastauskenttään.",
       "kind": [
         "error"
       ],
@@ -225,7 +225,7 @@
     {
       "id": "fy8-16-L2-07",
       "level": 2,
-      "text": "Oppilas päättelee: ”Galaksit loittonevat meistä joka suunnassa. Alkuräjähdys oli siis räjähdys Linnunradan kohdalla, ja galaksit lentävät siitä tyhjään avaruuteen.” Mikä korjaus oppilaan päättelyyn on oikea?",
+      "text": "Opiskelija päättelee: ”Galaksit loittonevat meistä joka suunnassa. Alkuräjähdys oli siis räjähdys Linnunradan kohdalla, ja galaksit lentävät siitä tyhjään avaruuteen.” Mikä vaihtoehdoista korjaa opiskelijan päättelyn oikein?",
       "kind": [
         "error",
         "concept"
@@ -244,7 +244,7 @@
         },
         {
           "text": "Galaksit eivät oikeasti loitone, vaan punasiirtymän aiheuttaa se, että valo väsyy ja menettää energiaa matkalla.",
-          "feedback": "Havaintojen tulkinta on, että etäisyydet todella kasvavat avaruuden laajetessa. Punasiirtymä syntyy, kun laajeneminen venyttää valon aallonpituutta, eikä oppilaan alkuperäinen havainto galaksien loittonemisesta ole väärä."
+          "feedback": "Havaintojen perusteella etäisyydet todella kasvavat avaruuden laajetessa. Punasiirtymä syntyy, kun laajeneminen venyttää valon aallonpituutta. Opiskelijan havainto galaksien loittonemisesta on siis oikea."
         },
         {
           "text": "Avaruus itse laajenee kaikkialla, joten jokaisesta galaksista katsoen kuva on sama eikä keskipistettä ole.",
@@ -274,7 +274,7 @@
         },
         {
           "text": "noin $2{,}2$-kertainen",
-          "feedback": "Tässä on verrattu siirtymiä nanometreinä, $14{,}6\\,\\text{nm}$ ja $6{,}6\\,\\text{nm}$. Siirtymä on sama osuus viivan omasta aallonpituudesta, joten lyhyempi $\\text{H}\\beta$-viiva siirtyy samalla punasiirtymällä vähemmän nanometrejä."
+          "feedback": "Tässä on verrattu siirtymiä nanometreinä, $14{,}6\\,\\text{nm}$ ja $6{,}6\\,\\text{nm}$. Siirtymä on sama osuus viivan omasta aallonpituudesta, joten lyhytaaltoisempi $\\text{H}\\beta$-viiva siirtyy samalla punasiirtymällä nanometreinä vähemmän."
         },
         {
           "text": "noin $3{,}0$-kertainen",
@@ -307,7 +307,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12.5, "feedback": "Heliumytimessä on muutakin kuin neutroneja. Mitä kaikki sen massaan kuuluu?"}
+        {"value": 12.5, "feedback": "Heliumytimessä on muitakin hiukkasia kuin neutroneja. Mistä kaikista hiukkasista sen massa koostuu?"}
       ]
     },
     {
@@ -329,7 +329,7 @@
     {
       "id": "fy8-16-L3-04",
       "level": 3,
-      "text": "Spiraaligalaksin tähtien ja kaasun ratanopeus $v_{\\text{hav}}$ on mitattu eri etäisyyksillä $r$ galaksin keskustasta. Taulukon kolmannessa sarakkeessa on nopeus $v_{\\text{näk}}$, jonka näkyvä aine eli tähdet, kaasu ja pöly yksin mallin mukaan aiheuttaisivat.\n\na) Kuinka monta prosenttia havaittu nopeus muuttuu etäisyyksien $10\\,\\text{kpc}$ ja $30\\,\\text{kpc}$ välillä? Entä mallin nopeus?\n\nb) Laske havaitun ja mallin nopeuden suhde $\\dfrac{v_{\\text{hav}}}{v_{\\text{näk}}}$ etäisyydellä $30\\,\\text{kpc}$.\n\nc) Mitä aineisto kertoo galaksin massasta? Perustele, miksi ero ei selity mittausvirheillä, ja päättele, mitä pimeä aine on tässä tulkinnassa.\n\nAnna b)-kohdan tulos vastauskenttään.",
+      "text": "Spiraaligalaksin tähtien ja kaasun ratanopeus $v_{\\text{hav}}$ on mitattu eri etäisyyksillä $r$ galaksin keskustasta. Taulukon kolmannessa sarakkeessa on nopeus $v_{\\text{näk}}$, joka ratanopeus olisi mallin mukaan, jos galaksissa olisi vain näkyvää ainetta eli tähtiä, kaasua ja pölyä.\n\na) Kuinka monta prosenttia havaittu nopeus muuttuu etäisyyksien $10\\,\\text{kpc}$ ja $30\\,\\text{kpc}$ välillä? Entä mallin nopeus?\n\nb) Laske havaitun ja mallin nopeuden suhde $\\dfrac{v_{\\text{hav}}}{v_{\\text{näk}}}$ etäisyydellä $30\\,\\text{kpc}$.\n\nc) Mitä aineisto kertoo galaksin massasta? Perustele, miksi ero ei selity mittausvirheillä, ja päättele, mitä pimeä aine on tässä tulkinnassa.\n\nAnna b)-kohdan tulos vastauskenttään.",
       "kind": [
         "data",
         "model",
@@ -387,7 +387,7 @@
     {
       "id": "fy8-16-L3-05",
       "level": 3,
-      "text": "Esimerkkitilanne: kaukaisen kvasaarin spektrissä vedyn ultraviolettiviiva (Lyman-alfa), jonka aallonpituus laboratoriossa on $121{,}6\\,\\text{nm}$, näkyy aallonpituudella $486{,}4\\,\\text{nm}$. Valon aallonpituus on venynyt samassa suhteessa kuin avaruus on laajentunut valon matkan aikana.\n\nKosmisen taustasäteilyn lämpötila on kääntäen verrannollinen avaruuden venymiseen: jos avaruus on venynyt $k$-kertaiseksi, lämpötila oli silloin $k$ kertaa nykyinen. Voit tarkistaa säännön luvuista: taustasäteilyn aallonpituudet ovat venyneet noin $1100$-kertaisiksi, ja lämpötila on laskenut arvosta $3000\\,\\text{K}$ arvoon $2{,}725\\,\\text{K}$.\n\na) Laske kvasaarin punasiirtymä $z$.\n\nb) Oppilas laskee nopeuden kaavalla $v = c\\,z$ ja saa kolminkertaisen valon nopeuden. Miksi tulosta ei voi pitää galaksin nopeutena?\n\nc) Kuinka suuri oli taustasäteilyn lämpötila silloin, kun kvasaarin valo lähti matkaan? Nykyinen lämpötila on $2{,}725\\,\\text{K}$.\n\nAnna c)-kohdan tulos kelvineinä vastauskenttään.",
+      "text": "Esimerkkitilanne: kaukaisen kvasaarin spektrissä vedyn ultraviolettiviiva (Lyman-alfa), jonka aallonpituus laboratoriossa on $121{,}6\\,\\text{nm}$, näkyy aallonpituudella $486{,}4\\,\\text{nm}$. Valon aallonpituus on venynyt samassa suhteessa kuin avaruus on laajentunut valon matkan aikana.\n\nKosmisen taustasäteilyn lämpötila laskee samassa suhteessa kuin avaruus venyy: jos avaruus on jostakin hetkestä venynyt $k$-kertaiseksi, lämpötila oli tuolla hetkellä $k$-kertainen nykyiseen verrattuna. Voit tarkistaa säännön luvuilla: taustasäteilyn aallonpituudet ovat venyneet noin $1100$-kertaisiksi, ja lämpötila on laskenut arvosta $3000\\,\\text{K}$ arvoon $2{,}725\\,\\text{K}$.\n\na) Laske kvasaarin punasiirtymä $z$.\n\nb) Opiskelija laskee nopeuden kaavalla $v = c\\,z$ ja saa kolminkertaisen valon nopeuden. Miksi tulosta ei voi pitää galaksin nopeutena?\n\nc) Kuinka suuri oli taustasäteilyn lämpötila silloin, kun kvasaarin valo lähti matkaan? Nykyinen lämpötila on $2{,}725\\,\\text{K}$.\n\nAnna c)-kohdan tulos kelvineinä vastauskenttään.",
       "kind": [
         "model",
         "reasoning"
@@ -402,7 +402,7 @@
     {
       "id": "fy8-16-L3-06",
       "level": 3,
-      "text": "Kuvassa on yhdeksän galaksin etääntymisnopeus $v$ etäisyyden $d$ funktiona megaparsekeina. Pisteisiin on sovitettu origon kautta kulkeva suora. Kaava $v = c\\,z$ pätee vain, kun punasiirtymä on pieni, noin $z < 0{,}10$. Valon nopeus on $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Kuvan akseli päättyy etäisyyteen $300\\,\\text{Mpc}$, ja kaukaisimman pisteen etäisyys on noin $285\\,\\text{Mpc}$.\n\na) Lue kuvasta Hubblen vakio $H_0$ suoran kulmakertoimena. Suora kulkee ruudukon pisteen kautta.\n\nb) Jatketaan suoraa kuvan ulkopuolelle. Millä etäisyydellä suora antaa etääntymisnopeudeksi $0{,}10\\,c$?\n\nc) Miksi tämä etäisyys on kuvan perusteella epävarma arvio, ja miksi kaavalla $v = c\\,z$ ei voi päätellä nopeutta galakseista, joiden punasiirtymä on selvästi yli $0{,}10$?\n\nAnna b)-kohdan tulos vastauskenttään megaparsekeina.",
+      "text": "Kuvassa on yhdeksän galaksin etääntymisnopeus $v$ etäisyyden $d$ funktiona megaparsekeina. Pisteisiin on sovitettu origon kautta kulkeva suora. Kaava $v = c\\,z$ pätee vain, kun punasiirtymä on pieni, noin $z < 0{,}10$. Valon nopeus on $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Kuvan akseli päättyy etäisyyteen $300\\,\\text{Mpc}$, ja kaukaisimman pisteen etäisyys on noin $285\\,\\text{Mpc}$.\n\na) Lue kuvasta Hubblen vakio $H_0$ suoran kulmakertoimena. Suora kulkee ruudukon pisteen kautta.\n\nb) Jatketaan suoraa kuvan ulkopuolelle. Millä etäisyydellä suora antaa etääntymisnopeudeksi $0{,}10\\,c$?\n\nc) Miksi tämä etäisyys on kuvan perusteella epävarma arvio, ja miksi kaavalla $v = c\\,z$ ei voi laskea sellaisten galaksien nopeutta, joiden punasiirtymä on selvästi yli $0{,}10$?\n\nAnna b)-kohdan tulos vastauskenttään megaparsekeina.",
       "kind": [
         "graph",
         "reasoning",

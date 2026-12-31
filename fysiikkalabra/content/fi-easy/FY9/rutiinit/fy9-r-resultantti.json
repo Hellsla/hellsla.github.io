@@ -78,6 +78,6 @@
   "res-kn-vain-f1": "Vastakkainen voima $F_2$ puuttuu laskusta. Kokonaisvoima on molempien voimien vaikutus yhdessä: $\\Sigma F=F_1-F_2$.",
   "res-sama-vain-f1": "Toinen voima puuttuu laskusta. Kun voimat vaikuttavat samaan suuntaan, molemmat lasketaan mukaan: $\\Sigma F=F_1+F_2$.",
   "res-tuntematon-summa": "Kokonaisvoima on pienempi kuin $F_1$, joten $F_2$ ei voi olla summa. Ratkaise yhtälöstä $\\Sigma F=F_1-F_2$: $F_2=F_1-\\Sigma F$.",
-  "res-tuntematon-vain-f1": "Kokonaisvoima puuttuu laskusta. Vastakkainen voima on se osa $F_1$:stä, joka ei tule kokonaisvoimaksi: $F_2=F_1-\\Sigma F$."
+  "res-tuntematon-vain-f1": "Kokonaisvoima puuttuu laskusta. Osa voimasta $F_1$ kumoaa vastakkaisen voiman ja loput on kokonaisvoima, joten $F_2=F_1-\\Sigma F$."
  }
 }

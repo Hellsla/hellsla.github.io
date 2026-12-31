@@ -247,17 +247,17 @@
    "id": "fy8-11-L2-07",
    "level": 2,
    "core": true,
-   "text": "Oppilas kirjoittaa: ”Uraani-235-ydin kaappaa neutronin ja jakautuu. Ennen reaktiota nukleoneja on $236$ ja reaktion jälkeen $236$, joten tuotteiden massa on sama kuin lähtöaineiden massa. Siksi fissiossa ei vapaudu energiaa.” Fissio kuitenkin vapauttaa energiaa. Mikä oppilaan päättelyssä on virhe?",
+   "text": "Opiskelija kirjoittaa: ”Uraani-235-ydin kaappaa neutronin ja jakautuu. Ennen reaktiota nukleoneja on $236$ ja reaktion jälkeen $236$, joten tuotteiden massa on sama kuin lähtöaineiden massa. Siksi fissiossa ei vapaudu energiaa.” Fissio kuitenkin vapauttaa energiaa. Mikä opiskelijan päättelyssä on virhe?",
    "kind": [
     "error",
     "concept"
    ],
-   "answer": "Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiukemmin sidottuja, joten massa pienenee ja massaero vapautuu energiana.",
+   "answer": "Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiiviimmin sidottuja, joten massa pienenee ja massaero vapautuu energiana.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiukemmin sidottuja, joten massa pienenee ja massaero vapautuu energiana.",
+     "text": "Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiiviimmin sidottuja, joten massa pienenee ja massaero vapautuu energiana.",
      "correct": true,
      "feedback": "Oikein. Nukleonien lukumäärä säilyy, mutta massa ei riipu pelkästään lukumäärästä. Tuotteissa sidosenergia nukleonia kohti on suurempi, joten niiden kokonaismassa on pienempi. Massaeroa vastaava energia vapautuu."
     },
@@ -271,7 +271,7 @@
     },
     {
      "text": "Tuotteiden nukleonit ovat löyhemmin sidottuja kuin lähtöaineiden, joten tuotteiden massa on suurempi ja energia vapautuu massan kasvaessa.",
-     "feedback": "Tilanne on päinvastainen. Tuotteissa sidosenergia nukleonia kohti on suurempi, ei pienempi. Tiukemmin sidottujen nukleonien kokonaismassa on pienempi. Pienenevä massa vapauttaa energiaa."
+     "feedback": "Tilanne on päinvastainen. Tuotteissa sidosenergia nukleonia kohti on suurempi, ei pienempi. Tiiviimmin sidottujen nukleonien kokonaismassa on pienempi. Pienenevä massa vapauttaa energiaa."
     }
    ]
   },
@@ -367,7 +367,7 @@
   {
    "id": "fy8-11-L3-04",
    "level": 3,
-   "text": "Reaktorista poistetun käytetyn ydinpolttoaineen aktiivisuus mitattiin jäähdytysaltaassa viiden vuosikymmenen ajan (taulukko, esimerkkiaineisto, aktiivisuus tonnia polttoainetta kohti). Aika $t$ lasketaan noin $10$ vuotta poiston jälkeen, kun lyhytikäiset fissiotuotteet ovat jo hajonneet. Tällöin aktiivisuuden määräävät pääasiassa cesium-137 ja strontium-90.\n\na) Piirrä aktiivisuuden luonnollinen logaritmi $\\ln A$ ajan funktiona. Sovita pisteisiin suora ja määritä sen avulla aktiivisuuden puoliintumisaika.\n\nb) Kuinka monta vuotta kuluu, kunnes fissiotuotteiden aktiivisuus on laskenut arvoon $100\\,\\tfrac{\\text{TBq}}{\\text{t}}$ (esimerkkiarvo), jos aktiivisuus noudattaa koko ajan samaa hajoamislakia?\n\nc) Perustele, miksi todellinen aktiivisuus ei noudata tätä lakia enää satojen vuosien kuluttua. Perustele myös, miksi Onkaloon loppusijoitettu polttoaine on eristettävä tuhansia vuosia. Käytä esimerkkinä plutonium-239:ää, jonka puoliintumisaika on $24\\,100\\,\\text{a}$.\n\nVastauslaatikkoon tulee kohdan b) tulos vuosina.",
+   "text": "Reaktorista poistetun käytetyn ydinpolttoaineen aktiivisuus mitattiin jäähdytysaltaassa viiden vuosikymmenen ajan (taulukko, esimerkkiaineisto, aktiivisuus tonnia polttoainetta kohti). Aika $t$ lasketaan hetkestä, jolloin poistosta on kulunut noin $10$ vuotta. Silloin lyhytikäiset fissiotuotteet ovat jo hajonneet. Tällöin aktiivisuuden määräävät pääasiassa cesium-137 ja strontium-90.\n\na) Piirrä aktiivisuuden luonnollinen logaritmi $\\ln A$ ajan funktiona. Sovita pisteisiin suora ja määritä sen avulla aktiivisuuden puoliintumisaika.\n\nb) Kuinka monta vuotta kuluu, kunnes fissiotuotteiden aktiivisuus on laskenut arvoon $100\\,\\tfrac{\\text{TBq}}{\\text{t}}$ (esimerkkiarvo), jos aktiivisuus noudattaa koko ajan samaa hajoamislakia?\n\nc) Perustele, miksi todellinen aktiivisuus ei noudata tätä lakia enää satojen vuosien kuluttua. Perustele myös, miksi Onkaloon loppusijoitettu polttoaine on eristettävä tuhansia vuosia. Käytä esimerkkinä plutonium-239:ää, jonka puoliintumisaika on $24\\,100\\,\\text{a}$.\n\nVastauslaatikkoon tulee kohdan b) tulos vuosina.",
    "kind": [
     "data",
     "graph",

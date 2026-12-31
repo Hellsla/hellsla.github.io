@@ -41,7 +41,7 @@
  },
  "virheet": {
   "kentta-kaanteinen": "Suhde on väärin päin. Kun hiukkanen ja nopeus pysyvät samoina, säde on kääntäen verrannollinen magneettivuon tiheyteen: $r=\\dfrac{mv}{QB}$.",
-  "kentta-ennallaan": "Säde ei pysy samana. Kentän voimakkuus vaikuttaa magneettiseen voimaan ja siten säteeseen: $r=\\dfrac{mv}{QB}$.",
+  "kentta-ennallaan": "Säde ei pysy samana. Magneettivuon tiheys vaikuttaa magneettiseen voimaan ja siten säteeseen: $r=\\dfrac{mv}{QB}$.",
   "nopeus-kaanteinen": "Suhde on väärin päin. Säde on suoraan verrannollinen nopeuteen: $r=\\dfrac{mv}{QB}$.",
   "nopeus-ennallaan": "Säde ei pysy samana, kun nopeus muuttuu: $r=\\dfrac{mv}{QB}$."
  }
