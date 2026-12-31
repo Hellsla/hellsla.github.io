@@ -39,17 +39,16 @@ Syy lähes kaikkeen oli sama: komponentit tunnistivat vain `fy`-tunnukset. Kemia
 
 ## Puuttuva sisältö (ei kirjoitettu)
 
-1. Lukujen ke1-1 ja ke1-2 omat itsearvioväitteet (alla ehdotus).
-2. Käsitekortit KE1 (fi ja en).
-3. Virhevihjeiden säännöt kemian laskuihin (moolimassa, ainemäärä, massaprosentti, konsentraatio).
-4. Äänitteet.
-5. Kemian kaavahakemisto ja sanasto.
-6. KE1:n Haastetehtävät, Esimerkkikoe ja Rutiiniharjoitukset.
-7. Palautusryhmät ja arviointisivu, jos kemian töitä halutaan palauttaa.
+1. Käsitekortit KE1 (fi ja en).
+2. Virhevihjeiden säännöt kemian laskuihin (moolimassa, ainemäärä, massaprosentti, konsentraatio).
+3. Äänitteet.
+4. Kemian kaavahakemisto ja sanasto.
+5. KE1:n Haastetehtävät, Esimerkkikoe ja Rutiiniharjoitukset.
+6. Palautusryhmät ja arviointisivu, jos kemian töitä halutaan palauttaa.
 
-## Itsearvioväitteet: ke1-3…ke1-8 lisätty haaraan, ke1-1 ja ke1-2 ehdotus
+## Itsearvioväitteet: ke1-1…ke1-8 lisätty
 
-Koordinaattorin mukaan opettaja hyväksyi 2026-12-31 näkymän ja lukujen ke1-3…ke1-8 väitteet (rivi B 1239, ei vielä mainissa). Väitteet ovat tiedostoissa `itsearvio/fi.json` ja `en.json`. PR:ää ei yhdistetä ennen kuin rivi on mainissa. Lukujen ke1-1 ja ke1-2 väitteitä ei ole lisätty. Puuttuvan sisällön järjestys: [puuttuva-sisalto.md](puuttuva-sisalto.md).
+Opettaja hyväksyi väitteet 2026-12-31 (rivit B 1239 ja B 1240). Ne ovat tiedostoissa `itsearvio/fi.json` ja `en.json`, selkosuomi käyttää suomen väitteitä. Puuttuvan sisällön järjestys: [puuttuva-sisalto.md](puuttuva-sisalto.md).
 
 Sarake "Nyt" näkyy sivulla tämän muutoksen jälkeen (ke1-1 ja ke1-2 haarasta `claude/ke1-1`, c9d43e05, kun #2263 on yhdistetty). Fysiikassa väitteet ovat omia tekstejä (`itsearvio/<kieli>.json`). Selkosuomi käyttää silloin suomen väitteitä, kuten fysiikassa.
 
