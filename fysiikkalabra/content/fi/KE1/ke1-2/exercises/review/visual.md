@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7fd1c95c9f640b79
+CONTENT-HASH: 2a4f758c5a5d7555
 
 ## Blocking
 None.
@@ -9,10 +9,10 @@ None.
 - [Minor] chart in L2-04 (2-12) — percentages without a named quantity — add "osuus kemianteollisuuden viennin arvosta".
 
 ## Checked
-- Round 3 was a delta check (redrawn L1-04 figure, round3-text.diff) on current captures; the rest rests on rounds 1–2.
-- Opened: fig-10-390, contact-3 (tasks 2-1, 2-2, 2-4, 2-9 as rendered).
-- L1-04 figure: clear proportions, face and hand holding the phone.
-- Other reworded tasks and solutions judged from the diff.
+- Round 4 was a delta check (round4.diff, L1-04) on refreshed captures; the rest rests on rounds 1–3.
+- Opened: stage-exercises-390-2 (task 2-4 with its figure), fig-10-390.
+- L1-04: the new question and the illative options agree and read naturally; the L1-04 solution line judged from the diff.
+- round4.diff also held changed lines of the other two exercise reviews; my judgement rests on the captures and content lines.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

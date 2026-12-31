@@ -11,4 +11,6 @@ ja korjausten jälkeiset kaappaukset (ulkoasu vain muuttuneet kohdat), eivät ko
 raporttia ovat PASS (luku `e40f5fa44a5dadfb`, tehtävät `255e7c245f64979a`). L2-02 ja L2-05 arvioitiin kokonaan, koska ne kirjoitettiin uudelleen.
 Kierros 3 (koordinaattorin palaute: ihmisfiguurit B 1106 -tyyliin, tekstikorjaukset; raja 680 k) oli samoin delta: kemia ja pedagogiikka lukivat
 tekstin muutokset, ulkoasu muuttuneet kuvat. Kaikki PASS (luku `15ff93dc85f56138`, tehtävät `7fd1c95c9f640b79`).
+Kierros 4 (koordinaattorin Polish-erä: siirtotehtävä, L1-04, lääkärin käsivarsi) oli pieni delta, kaikki PASS (luku `aa040a61165be61e`, tehtävät `2a4f758c5a5d7555`).
+Huomio: kierroksen 4 diffitiedosto sisälsi vahingossa rivejä muiden arvioijien raporteista (ulkoasuarvioija huomasi sen), joten arvioijien riippumattomuus ei ollut täysi tällä kierroksella.
 Uudet ihmiskuvat: `nyt-uusi-ihmiskuvat.jpg` (NYT/UUSI, opettajalle). Turvallisuuslauseet odottavat opettajan hyväksyntää.
