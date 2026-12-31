@@ -6369,5 +6369,32 @@
     ],
     "see_also": [],
     "locked": false
+  },
+  {
+    "term": "elinkaari",
+    "definition": "Tuotteen vaiheet raaka-aineista valmistuksen ja käytön kautta kierrätykseen tai jätteeksi.",
+    "lessons": [
+      "ke1-2"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "kiertotalous",
+    "definition": "Talous, jossa tuotteet ja materiaalit pidetään käytössä mahdollisimman pitkään korjaamalla, käyttämällä uudelleen ja kierrättämällä.",
+    "lessons": [
+      "ke1-2"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "kemianteollisuus",
+    "definition": "Teollisuudenala, joka valmistaa raaka-aineista kemian avulla esimerkiksi polttoaineita, peruskemikaaleja, lääkkeitä, muoveja ja pesuaineita.",
+    "lessons": [
+      "ke1-2"
+    ],
+    "see_also": [],
+    "locked": false
   }
 ]

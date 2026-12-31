@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "contribution": "Miten kemiaa käytetään eri ammateissa, millaisia opintopolkuja on ja voiko ammatteja ja opintoja koskevaan tietoon luottaa.",
+  "learn": [
+    "kuvaamaan, miten kemiaa käytetään eri ammateissa.",
+    "etsimään koulutuksen, joka johtaa sinua kiinnostavaan työhön.",
+    "arvioimaan, voiko ammatteja tai opintoja koskevaan tietolähteeseen luottaa."
+  ],
+  "prior": [
+    "Tuotteiden varoitusmerkinnät ja tietolähteiden arviointi (luku *Kemia omassa elämässä ja arjen aineiden turvallisuus*)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "Hampurilaissämpylä, puhelimen akku ja lasillinen hanavettä. Jokaisen takana on ihmisiä. Heidän täytyy työssään tuntea aineita.",
+      "question": "Ketkä ovat tehneet työtä, jotta nämä ovat olemassa? Mihin he tarvitsevat tietoa kemiasta?"
+    },
+    {
+      "id": "pr-lahde",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Kertaa: tietolähteet",
+      "prompt": "Haluat tietää, voiko kotikuntasi hanavettä juoda. Mihin tietoon luotat eniten?",
+      "choices": [
+        {
+          "text": "Vesilaitoksen julkaisemiin, päivättyihin mittaustuloksiin.",
+          "feedback": "Juuri näin. Julkaisija vastaa vedestä, tulokset on mitattu, ja päivämäärä kertoo, kuinka uusia ne ovat.",
+          "correct": true
+        },
+        {
+          "text": "Videoon, jossa joku maistaa vettä ja kehuu makua.",
+          "feedback": "Maku ei kerro, mitä vedessä on. Videon tekijällä ei ole myöskään mittaustuloksia."
+        },
+        {
+          "text": "Vedensuodatinta myyvän yrityksen mainokseen.",
+          "feedback": "Myyjä haluaa myydä laitteen. Siksi mainos voi kertoa vain hanaveden huonot puolet. Tarkista mittaustulokset vesilaitokselta eli yritykseltä, joka toimittaa veden."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: kahdeksan ammattia",
+      "justify": true,
+      "prompt": "Kampaaja, pelastaja, lääkäri, kokki, maanviljelijä, ohjelmoija, hammashoitaja ja ympäristötarkastaja. Ketkä heistä tarvitsevat työssään kemiaa?",
+      "reveal": {
+        "after": "theory",
+        "pending": "Palaute avautuu, kun olet lukenut teorian kohdan Ydinajatus."
+      },
+      "choices": [
+        {
+          "text": "Vain ne, joiden työpaikka on sairaala tai laboratorio.",
+          "feedback": "Työpaikka ei ratkaise asiaa. Kampaaja käsittelee hiusvärejä ja maanviljelijä pesuaineita, vaikka kumpikaan ei ole töissä laboratoriossa."
+        },
+        {
+          "text": "Useimmat, mutta eri tavoin, ja ohjelmoijalla se riippuu työn aiheesta.",
+          "feedback": "Näin on. Työterveyslaitos kertoo, että monissa ammateissa aineisiin liittyy riskejä. Ohjelmoija tarvitsee kemiaa lähinnä silloin, kun ohjelma liittyy kemiaan.",
+          "correct": true
+        },
+        {
+          "text": "Kaikki kahdeksan samalla tavalla, ainemääriä laskien.",
+          "feedback": "Kemiaa voi tarvita monella tavalla: tuotteiden käsittelyyn, mittaamiseen, valmistamiseen tai suojautumiseen. Kaikkien työhön ei kuulu ainemäärien laskeminen."
+        }
+      ]
+    },
+    {
+      "id": "kortit",
+      "stage": "tutki",
+      "type": "interpret",
+      "core": true,
+      "title": "Ammattikorttien lajittelu",
+      "text": "Lajittele ammatit sen mukaan, miten niissä käytetään kemiaa. Ryhmät ovat:\n\n- **käsittelee tuotteita** (käyttää aineita, esimerkiksi pesuaineita)\n- **mittaa ja tutkii** (ottaa näytteitä ja selvittää, mitä niissä on)\n- **valmistaa** (tekee aineista uutta)\n- **suojautuu** (välttää aineiden haittoja).",
+      "figure": "ke1-2/kortit",
+      "question": {
+        "type": "explain",
+        "prompt": "Kirjoita jokaiseen ryhmään siihen kuuluvat ammatit. Perustele jokainen sijoitus yhdellä työtehtävällä. Sama ammatti voi kuulua useaan ryhmään.",
+        "model": "Tässä on yksi mahdollinen lajittelu. Myös muut sijoitukset käyvät, jos perustelet ne. Tiedot riskeistä ovat [Työterveyslaitoksen sivulta](https://www.ttl.fi/teemat/tyoterveys/toissa-terveena-ammatinvalinta-allergia-ihottuma-ja-astma/riskialttiit-ammatit).\n\n- **Kampaaja:** käsittelee hiusvärejä, permanenttinesteitä, vaalennusaineita ja shampoita. Suojautuu käsineillä, koska aineet voivat herkistää.\n- **Kokki:** valmistaa ruokaa, ja ruoan valmistuksessa aineet muuttuvat. Suojaa ihoaan, koska käsien pesu ja ruoka-aineet voivat aiheuttaa iho-oireita.\n- **Maanviljelijä:** käsittelee lypsykoneen pesuaineita. Suojautuu ihoa ärsyttävältä märältä työltä ja heinä- ja viljapölyltä.\n- **Lääkäri:** voi joutua tekemisiin ärsyttävien ja herkistävien aineiden kanssa. Pesee käsiään usein, mikä voi rasittaa ihoa. Jotkut lääkärit käyttävät käsineitä suuren osan päivästä, ja käsineet voivat ärsyttää ihoa.\n- **Hammashoitaja:** mittaa ja tutkii, koska hän ottaa näytteitä. Käyttää suojakäsineitä suuren osan työpäivästä. Huolehtii ihostaan, koska pitkä käsineiden käyttö ja käsien pesu rasittavat ihoa.\n- **Pelastaja:** suojautuu tulipalojen savukaasuilta, jotka ärsyttävät hengitysteitä.\n- **Ympäristötarkastaja:** voi mitata ja tutkia, esimerkiksi arvioida näytteiden tuloksia.\n- **Ohjelmoija:** riippuu siitä, mihin ohjelmaa käytetään. Kemiaan liittyvän ohjelman tekijän on ymmärrettävä kemiaa.\n\nYmpäristötarkastajan ja ohjelmoijan kohdat ovat yleisiä arvioita, eivät ole peräisin lähteestä.",
+        "criteria": [
+          "Sijoitin jokaisen ammatin ainakin yhteen ryhmään tai perustelin, miksi se ei kuulu mihinkään.",
+          "Perustelin jokaisen sijoituksen työtehtävällä enkä vain ammatin nimellä.",
+          "Huomasin, että sama ammatti voi kuulua useaan ryhmään."
+        ]
+      }
+    },
+    {
+      "id": "erot",
+      "stage": "tutki",
+      "type": "choice",
+      "title": "Mistä aineet tulevat?",
+      "prompt": "Sekä kampaaja että pelastaja suojautuvat aineilta. Mikä on tärkein ero heidän tilanteidensa välillä?",
+      "choices": [
+        {
+          "text": "Vain kampaajan työssä on haitallisia aineita.",
+          "feedback": "Myös tulipalon savukaasut ovat haitallisia: ne ärsyttävät hengitysteitä."
+        },
+        {
+          "text": "Vain pelastaja tarvitsee suojavarusteita.",
+          "feedback": "Myös kampaaja suojautuu, esimerkiksi käsineillä, koska hiustuotteet voivat herkistää."
+        },
+        {
+          "text": "Kampaaja käyttää aineita itse, mutta pelastaja kohtaa aineita, joita syntyy tulipalossa.",
+          "feedback": "Juuri näin. Kampaaja tietää, mitä pulloissa on, mutta tulipalossa syntyvää savua ei voi valita. Molemmissa tarvitaan tietoa aineista.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "ammatin-kemia",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Tutkimus 1: Ammatin kemia",
+      "prompt": "Valitse ammatti, joka kiinnostaa sinua. Selvitä oppilaitoksen tai ammattialan sivulta, mitä kemiaa siinä tarvitaan. Kirjaa nämä: **ammatti**, **yksi työtehtävä**, **kemian tieto, jota tehtävässä tarvitaan**, **koulutus**, **lähde** ja **lähteen päivämäärä** (jos päivämäärää ei ole, kirjoita niin).",
+      "model": "Esimerkki: ammatti on laborantti. Työtehtävä on näytteiden ottaminen ja analysointi eli tutkiminen. Tarvittava kemian tieto: miten liuoksia valmistetaan ja miten pitoisuus mitataan. Koulutus on laboratorioalan perustutkinto. Lähde: Opintopolku, luettu 30. joulukuuta 2026. Oma vastauksesi voi olla aivan toisesta ammatista.",
+      "criteria": [
+        "Kirjasin ammatin, työtehtävän ja siinä tarvittavan kemian tiedon.",
+        "Kirjasin koulutuksen, joka johtaa ammattiin.",
+        "Kirjasin lähteen ja sen päivämäärän tai kirjoitin, ettei päivämäärää ole."
+      ]
+    },
+    {
+      "id": "opintopolku",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Tutkimus 2: Opintopolku",
+      "prompt": "Etsi [Opintopolusta](https://opintopolku.fi) yksi koulutus, jossa lukion kemiasta on hyötyä. Kirjaa **koulutus**, **oppilaitos**, **miten kemian osaaminen vaikuttaa opiskelijoiden valintaan** (tai että sitä ei mainita), **lähde** ja **lukupäivä** eli päivä, jona luit tiedon.",
+      "model": "Esimerkki: koulutus on kemian kandidaatin ja maisterin tutkinto, ja oppilaitos on Jyväskylän yliopisto. Kevään 2027 yhteishaussa yksi tapa päästä sisään on kemian ylioppilaskokeen arvosana, vähintään E. Muita tapoja ovat kilpailumenestys, todistusvalinta ja pääsykoe. Lähde: Opintopolun valintaperuste, päivätty 22. lokakuuta 2026. Vaatimukset voivat muuttua, joten tarkista oman hakuvuotesi tiedot.",
+      "criteria": [
+        "Kirjasin koulutuksen ja oppilaitoksen.",
+        "Kirjasin, miten kemian osaaminen vaikuttaa valintaan, tai kirjoitin, ettei sitä mainita.",
+        "Kirjasin lähteen ja lukupäivän."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Palaa ennusteeseesi",
+      "prompt": "Vertaa ennustettasi lajitteluun ja teoriaan. Mitä muuttaisit?",
+      "predictions": [
+        "pred-1"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "mainos",
+      "stage": "sovella",
+      "type": "choice",
+      "title": "Mainos ja hakuehdot",
+      "prompt": "Kuvassa on keksitty mainos. Mikä on tärkein syy olla varovainen sen kanssa?",
+      "figure": "ke1-2/mainos",
+      "choices": [
+        {
+          "text": "Myyjä lupaa varman työpaikan, eikä lupausta voi tarkistaa.",
+          "feedback": "Juuri näin. Kukaan ei voi luvata työpaikkaa jokaiselle, ja mainoksen tekijällä on oma etu. Vertaa puolueettomaan lähteeseen eli sellaiseen, jolla ei ole omaa etua, kuten Opintopolkuun.",
+          "correct": true
+        },
+        {
+          "text": "Mainoksen kurssi maksaa puolet tavallisesta hinnasta.",
+          "feedback": "Halpa hinta ei itsessään tee tiedosta epäluotettavaa. Kiirehtivä tarjous on kyllä syy pysähtyä, mutta varsinainen ongelma on lupaus."
+        },
+        {
+          "text": "Kurssin nimessä mainitaan kemia ja ammatti.",
+          "feedback": "Aihe ei kerro luotettavuudesta. Katso, kuka väittää, miksi ja voiko väitteen tarkistaa."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "explain",
+      "title": "Uusi tilanne: uimahallin hoitaja",
+      "prompt": "Uimahallin hoitaja huolehtii, että altaiden vesi on puhdasta. Kirjoita kaksi työtehtävää, joissa hän tarvitsee tietoa kemiasta. Kerro, mitä kemiaa kumpikin tehtävä vaatii. Mistä tarkistaisit, että vastauksesi pitää paikkansa?",
+      "hints": [
+        "Käy läpi neljä tapaa: tuotteet, mittaaminen, valmistaminen ja suojautuminen.",
+        "Mitä vedelle tehdään, jotta se pysyy puhtaana, ja mistä hoitaja tietää, että se on puhdasta?",
+        "Kuka vastaa uimahallista tai kouluttaa hoitajia? Milloin tieto on päivitetty?"
+      ],
+      "model": "Hoitaja voi esimerkiksi annostella veteen klooria ja muita vedenkäsittelyn kemikaaleja. Kloori desinfioi veden eli tappaa siitä taudinaiheuttajia. Hoitajan on tiedettävä, mitä kukin aine tekee vedessä, paljonko sitä tarvitaan ja miten hän suojautuu siltä.\n\nToinen tehtävä on veden laadun mittaaminen, esimerkiksi klooripitoisuuden ja pH:n mittaaminen. Hoitajan on ymmärrettävä, mitä tulos kertoo veden puhtaudesta ja milloin käsittelyä on muutettava.\n\nTiedon voi tarkistaa esimerkiksi allasvesiä koskevasta [sosiaali- ja terveysministeriön asetuksesta 315/2002](https://www.finlex.fi/fi/lainsaadanto/2002/315) (luettu 31. joulukuuta 2026). Sitä kannattaa verrata toiseen päivättyyn lähteeseen, kuten ammattiin kouluttavan oppilaitoksen sivuun.",
+      "criteria": [
+        "Nimesin kaksi työtehtävää, joissa kemiaa käytetään eri tavoin.",
+        "Kerroin, mitä kemian tietoa kumpikin tehtävä vaatii.",
+        "Nimesin lähteen, jonka julkaisija tunnetaan.",
+        "Mainitsin, että tarkistaisin päivämäärän tai vertaisin toiseen lähteeseen."
+      ]
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Opintotieto",
+      "prompt": "Kaverisi löysi verkkosivun, joka kertoo kemian koulutuksen hakuehdot. Sivulla ei näy päivämäärää. Miten varmistat, että ehdot ovat voimassa nyt?",
+      "choices": [
+        {
+          "text": "Luen Opintopolusta tämän vuoden ehdot kyseiseen koulutukseen.",
+          "feedback": "Oikein. Ehdot ovat erilaisia eri koulutuksissa ja eri vuosina, ja ne voivat muuttua.",
+          "correct": true
+        },
+        {
+          "text": "Kysyn, montako kertaa sivua on jaettu somessa.",
+          "feedback": "Jakojen määrä ei kerro, onko tieto voimassa."
+        },
+        {
+          "text": "Luotan sivuun, jos siinä on paljon yksityiskohtia.",
+          "feedback": "Yksityiskohdat voivat olla vanhentuneita. Tarkista päivämäärä ja virallinen lähde."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "2. Kaavion tulkinta",
+      "prompt": "Mitä voit päätellä kaaviosta kemianteollisuuden tavaraviennistä vuonna 2025? Tavaravienti tarkoittaa tavaroiden myymistä ulkomaille.",
+      "figure": "ke1-2/vienti",
+      "choices": [
+        {
+          "text": "Öljytuotteet ja peruskemia ovat yhdessä yli puolet viennin arvosta.",
+          "feedback": "Oikein: $33\\,\\% + 29\\,\\% = 62\\,\\%$.",
+          "correct": true
+        },
+        {
+          "text": "Lääkkeiden vienti on arvoltaan suurinta koko alalla.",
+          "feedback": "Lääkkeiden osuus on $20\\,\\%$. Öljytuotteiden ja peruskemian osuudet ovat suurempia."
+        },
+        {
+          "text": "Kemianteollisuus työllistää eniten öljytuotteissa.",
+          "feedback": "Kaavio kertoo viennin arvon jakautumisesta, ei työntekijöiden määrää."
+        }
+      ]
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Kemia ja turvallisuus",
+      "prompt": "Anna esimerkki ammatista, jossa tietoa kemiasta tarvitaan turvallisuuteen. Kerro, mitä työntekijän on tiedettävä ja miksi.",
+      "model": "Esimerkiksi pelastajan on tiedettävä, että tulipalon savukaasut ärsyttävät hengitysteitä. Siksi hän käyttää aina suojavarusteita. Voit valita myös jonkin muun ammatin, esimerkiksi kampaajan: hiustuotteet voivat herkistää ihon, joten käsineitä tarvitaan.",
+      "criteria": [
+        "Nimesin ammatin ja siihen liittyvän aineen tai tilanteen.",
+        "Selitin, mitä haittaa aineesta voi olla.",
+        "Kerroin, miten työntekijä käyttää tietoa suojautumiseen."
+      ]
+    }
+  ]
+}

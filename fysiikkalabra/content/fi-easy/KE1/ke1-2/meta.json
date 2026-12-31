@@ -1,0 +1,35 @@
+{
+  "id": "ke1-2",
+  "course": "KE1",
+  "title": "Kemia työelämässä ja jatko-opinnoissa",
+  "goals": [
+    "LOPS KE1: kemian merkitys työelämässä ja jatko-opinnoissa",
+    "LOPS KE1: tutustuu kemian alan ammatteihin ja siihen, mitä niihin voi opiskella",
+    "LOPS KE1: osaa arvioida tietolähteiden luotettavuutta"
+  ],
+  "prerequisites": [
+    "ke1-1"
+  ],
+  "glossary": [
+    "elinkaari",
+    "kiertotalous",
+    "kemianteollisuus"
+  ],
+  "sim": false,
+  "solutions": "all",
+  "image": false,
+  "key_concepts": [
+    {
+      "term": "elinkaari",
+      "explain": "Elinkaari tarkoittaa tuotteen kaikkia vaiheita raaka-aineista kierrätykseen tai jätteeksi."
+    },
+    {
+      "term": "kiertotalous",
+      "explain": "Kiertotaloudessa tuotteita ja materiaaleja käytetään mahdollisimman pitkään. Niitä korjataan, käytetään uudelleen ja kierrätetään."
+    },
+    {
+      "term": "kemianteollisuus",
+      "explain": "Kemianteollisuus valmistaa raaka-aineista kemian avulla esimerkiksi polttoaineita, lääkkeitä, muoveja ja pesuaineita."
+    }
+  ]
+}
