@@ -90,7 +90,7 @@
           "feedback": "The words are used to separate more serious and less serious hazards."
         },
         {
-          "text": "The word Danger concerns only the environment and Warning people.",
+          "text": "The word Danger concerns only the environment and Warning only people.",
           "feedback": "The signal word tells about seriousness, not about whom the hazard concerns."
         }
       ]
@@ -99,7 +99,7 @@
       "id": "ke1-1-L1-04",
       "level": 1,
       "text": "The oral LD50 value of a substance for rats is $300\\,\\text{mg/kg}$ (invented value). What does the value mean?",
-      "answer": "At a dose of 300 mg per kilogram of body mass, half of the test animals die.",
+      "answer": "At a dose of $300\\,\\text{mg}$ per kilogram of body mass, half of the test animals die.",
       "unit": "",
       "tolerance": 0.02,
       "kind": [
@@ -108,7 +108,7 @@
       "core": true,
       "choices": [
         {
-          "text": "At a dose of 300 mg per kilogram of body mass, half of the test animals die.",
+          "text": "At a dose of $300\\,\\text{mg}$ per kilogram of body mass, half of the test animals die.",
           "feedback": "Correct: LD50 is the dose that kills half of the test animals.",
           "correct": true
         },
@@ -118,10 +118,10 @@
         },
         {
           "text": "Every kilogram of the substance contains $300\\,\\text{mg}$ of poison.",
-          "feedback": "The unit mg/kg means here a dose per mass of the animal, not the composition of the substance."
+          "feedback": "The unit $\\text{mg/kg}$ means here a dose per mass of the animal, not the composition of the substance."
         },
         {
-          "text": "At a dose of 300 mg per kilogram of body mass, all the test animals die.",
+          "text": "At a dose of $300\\,\\text{mg}$ per kilogram of body mass, all the test animals die.",
           "feedback": "LD50 means half of the animals, not all of them."
         }
       ]
@@ -239,7 +239,7 @@
       "level": 2,
       "text": "According to the assessment of the European Food Safety Authority, EFSA, the ADI value of the sweetener aspartame is $40\\,\\text{mg/kg}$ per day. One glass of an invented drink contains $210\\,\\text{mg}$ of aspartame. According to the value, how many whole glasses can a person whose mass is $48\\,\\text{kg}$ drink at most in a day?",
       "answer": 9,
-      "unit": "lasillista",
+      "unit": "glasses",
       "tolerance": 0.02,
       "kind": [
         "data",
@@ -283,7 +283,7 @@
           "correct": true
         },
         {
-          "text": "Both exactly as carefully",
+          "text": "Both with exactly the same care",
           "feedback": "The signal words and pictograms differ, so the hazards are not equally serious."
         }
       ],
@@ -402,7 +402,7 @@
           "correct": true
         },
         {
-          "text": "The statement that the substance is made from lemon",
+          "text": "The statement that the substance is made from lemons",
           "feedback": "The origin does not conflict with the pictogram, but it does not prove safety either."
         },
         {

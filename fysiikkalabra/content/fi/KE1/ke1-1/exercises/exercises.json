@@ -99,7 +99,7 @@
    "id": "ke1-1-L1-04",
    "level": 1,
    "text": "Aineen LD50-arvo rotalle suun kautta on $300\\,\\text{mg/kg}$ (keksitty arvo). Mitä arvo tarkoittaa?",
-   "answer": "Annoksella 300 mg kehon massakiloa kohti puolet koe-eläimistä kuolee.",
+   "answer": "Annoksella $300\\,\\text{mg}$ kehon massakiloa kohti puolet koe-eläimistä kuolee.",
    "unit": "",
    "tolerance": 0.02,
    "kind": [
@@ -108,7 +108,7 @@
    "core": true,
    "choices": [
     {
-     "text": "Annoksella 300 mg kehon massakiloa kohti puolet koe-eläimistä kuolee.",
+     "text": "Annoksella $300\\,\\text{mg}$ kehon massakiloa kohti puolet koe-eläimistä kuolee.",
      "feedback": "Oikein: LD50 on annos, johon puolet koe-eläimistä kuolee.",
      "correct": true
     },
@@ -118,10 +118,10 @@
     },
     {
      "text": "Jokaisessa kilogrammassa ainetta on $300\\,\\text{mg}$ myrkkyä.",
-     "feedback": "Yksikkö mg/kg tarkoittaa tässä annosta eläimen massaa kohti, ei aineen koostumusta."
+     "feedback": "Yksikkö $\\text{mg/kg}$ tarkoittaa tässä annosta eläimen massaa kohti, ei aineen koostumusta."
     },
     {
-     "text": "Annoksella 300 mg kehon massakiloa kohti kaikki koe-eläimet kuolevat.",
+     "text": "Annoksella $300\\,\\text{mg}$ kehon massakiloa kohti kaikki koe-eläimet kuolevat.",
      "feedback": "LD50 tarkoittaa puolta eläimistä, ei kaikkia."
     }
    ]

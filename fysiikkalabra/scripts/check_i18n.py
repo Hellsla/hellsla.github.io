@@ -38,7 +38,7 @@ TEXT_KEYS = {"text", "reason_prompt", "pending", "detail", "q", "a", "title", "q
              "goals", "prerequisites_note", "glossary", "lead", "summary", "name", "mistakes", "explain", "options", "speaker",
              "claim", "why", "fold", "predictions", "rubric", "note", "words",
              "solution", "contribution", "learn", "deepen", "prior", "criteria", "pair", "intro", "source_note", "answer", "practice", "caption", "columns"}
-WORD_UNIT = re.compile(r"kpl|milj|vrk|kertaa|kierros|heilahdus|toistoa|tuhatta|suuruusluokkaa|ihmistä|annosta|ilma|viivaa|vahvistin|prosenttiyksik")   # a unit that is Finnish words
+WORD_UNIT = re.compile(r"kpl|milj|vrk|kertaa|kierros|heilahdus|toistoa|tuhatta|suuruusluokkaa|ihmistä|annosta|ilma|viivaa|vahvistin|prosenttiyksik|lasillista")   # a unit that is Finnish words
 
 
 def is_text(key, value, parent=None):

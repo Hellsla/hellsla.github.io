@@ -253,7 +253,7 @@ Etiketin huuhteluohje on yleinen, ja siinä voi lukea vain ”usean minuutin aja
 
 Myrkytystietokeskus neuvoo ympäri vuorokauden numerossa 0800 147 111. Henkeä uhkaavassa tilanteessa soita hätänumeroon 112.
 
-Lähde: [HUS Myrkytystietokeskus](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus), päivitetty 21. joulukuuta 2026; [Työterveyslaitos: OVA-ohje, natriumhydroksidi](https://ova.ttl.fi/natriumhydroksidi), päivitetty 15. toukokuuta 2025.
+Lähteet: [HUS Myrkytystietokeskus](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus), päivitetty 21. joulukuuta 2026; [Työterveyslaitos: OVA-ohje natriumhydroksidista](https://ova.ttl.fi/natriumhydroksidi), päivitetty 15. toukokuuta 2025.
 
 ### Kenen tietoon luotat?
 

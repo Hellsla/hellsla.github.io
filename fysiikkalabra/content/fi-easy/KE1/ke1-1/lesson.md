@@ -60,7 +60,7 @@
 
 ### Kaikki aine koostuu kemikaaleista
 
-Vesi, ruokasuola, sokeri ja etikka ovat kaikki **kemikaaleja**. Sana kemikaali ei siis tarkoita myrkkyä. Se, kuinka vaarallinen aine on, riippuu sen ominaisuuksista ja pitoisuudesta. Pitoisuus kertoo, kuinka paljon ainetta on seoksessa. Riski eli se, kuinka todennäköisesti haittaa syntyy, riippuu lisäksi määrästä ja siitä, miten ainetta käytetään.
+Vesi, ruokasuola, sokeri ja etikka ovat kaikki **kemikaaleja**. Sana kemikaali ei siis tarkoita myrkkyä. Se, kuinka vaarallinen aine on, riippuu sen ominaisuuksista ja pitoisuudesta. Pitoisuus kertoo, kuinka suuri osa seoksesta on tätä ainetta. Riski eli se, kuinka todennäköisesti haittaa syntyy, riippuu lisäksi määrästä ja siitä, miten ainetta käytetään.
 
 Myös luonnosta saatava aine voi olla vaarallinen. Esimerkiksi monissa kasveissa ja sienissä on myrkyllisiä aineita. Se, mistä aine on peräisin eli tulee, ei siis kerro, onko aine turvallinen.
 
@@ -147,11 +147,11 @@ Vaarallisten aineiden ja seosten pakkauksissa käytetään yhteisiä merkintöj�
 | --- | --- |
 | räjähtävä (räjähtävä pommi) | aine voi räjähtää |
 | palovaarallinen (liekki) | aine syttyy herkästi |
-| hapettava (liekki ympyrän päällä) | aine voi sytyttää tai kiihdyttää paloa |
+| hapettava (liekki ympyrän päällä) | aine voi sytyttää paloa tai kiihdyttää sitä (saada sen palamaan nopeammin) |
 | paineen alainen kaasu (kaasupullo) | säiliössä on kaasua paineen alaisena |
-| syövyttävä (syövyttävä neste) | aine voi syövyttää ihoa, silmiä tai metalleja |
+| syövyttävä (neste syövyttää kättä ja pintaa) | aine voi syövyttää ihoa, silmiä tai metalleja |
 | välittömästi myrkyllinen (pääkallo ja ristikkäiset luut) | pienikin määrä voi aiheuttaa vakavan myrkytyksen |
-| haitallinen/ärsyttävä/herkistävä (huutomerkki) | lievempi haitta, esimerkiksi ihon tai silmien ärsytys |
+| haitallinen/ärsyttävä/herkistävä (huutomerkki) | lievempi haitta, esimerkiksi ihon tai silmien ärsytys; herkistävä aine voi aiheuttaa allergian |
 | vakava terveysvaara (ihmishahmo) | vakava, usein pitkäaikainen terveyshaitta |
 | ympäristövaara (puu ja kala) | aine on vaarallinen vesieliöille |
 
@@ -206,7 +206,7 @@ Etiketistä näet, mitä vaarallisia aineita tuotteessa on ja millaisia vaaroja 
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-1-pullon-etiketti.webp" alt="Käsi pitelee pientä pulloa, jonka etiketissä lukee näytteen nimi ja säilytysohje."><figcaption>Tutkimusnäytteen pullon etiketti: näytteen nimi ja säilytysohje. Varoitusmerkkiä siinä ei näy.</figcaption></figure>
 
-Etiketti ei kerro kaikkea. Enemmän tietoa on **käyttöturvallisuustiedotteessa**. Valmistaja tai maahantuoja eli yritys, joka tuo tuotteen maahan, tekee sen vaarallisesta kemikaalista. Tiedotteessa on ohjeet esimerkiksi suojautumiseen, ensiapuun ja jätteen käsittelyyn.
+Etiketti ei kerro kaikkea. Enemmän tietoa on **käyttöturvallisuustiedotteessa**. Tiedotteen tekee valmistaja tai maahantuoja. Maahantuoja on yritys, joka tuo tuotteen maahan. Tiedote tehdään vaarallisesta kemikaalista. Tiedotteessa on ohjeet esimerkiksi suojautumiseen, ensiapuun ja jätteen käsittelyyn.
 
 Jos pesuaineen tai muun kemikaalin pakkauksessa ei ole varoitusmerkkiä, sitä ei yleensä ole luokiteltu eli arvioitu vakavasti vaaralliseksi. Lue silti etiketin lausekkeet. Myös tavallinen aine voi vahingoittaa suurena annoksena tai väärin käytettynä.
 
@@ -253,7 +253,7 @@ Etiketin huuhteluohje on yleinen, ja siinä voi lukea vain ”usean minuutin aja
 
 Myrkytystietokeskus neuvoo ympäri vuorokauden numerossa 0800 147 111. Henkeä uhkaavassa tilanteessa soita hätänumeroon 112.
 
-Lähde: [HUS Myrkytystietokeskus](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus), päivitetty 21. joulukuuta 2026; [Työterveyslaitos: OVA-ohje, natriumhydroksidi](https://ova.ttl.fi/natriumhydroksidi), päivitetty 15. toukokuuta 2025.
+Lähteet: [HUS Myrkytystietokeskus](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus), päivitetty 21. joulukuuta 2026; [Työterveyslaitos: OVA-ohje natriumhydroksidista](https://ova.ttl.fi/natriumhydroksidi), päivitetty 15. toukokuuta 2025.
 
 ### Kenen tietoon luotat?
 
@@ -297,7 +297,7 @@ Viranomaisen ja tutkimuslaitoksen sivu on yleensä luotettavampi kuin mainos tai
 | --- | --- | --- |
 | viranomaisen sivu | valtion tai EU:n virasto | luokitukset ja raja-arvot |
 | käyttöturvallisuustiedote | valmistaja tai maahantuoja | juuri sen tuotteen vaarat ja ohjeet |
-| mainos tai myyntisivu | myyjä | tuotteen esittely, ei puolueeton arvio |
+| mainos tai myyntisivu | myyjä | tuotteen esittely, ei puolueeton arvio (puolueeton = ei ole kenenkään puolella) |
 | nimetön kirjoitus | ei tiedossa | väite pitää tarkistaa muualta |
 
 Esimerkiksi mainos sanoo: ”Sitruunapesu on täysin turvallinen.” Saman tuotteen käyttöturvallisuustiedotteessa sanotaan, että se ärsyttää silmiä. Tiedotteessa on julkaisija ja päiväys, ja siinä kuvataan juuri tätä tuotetta. Mainoksella halutaan myydä, joten mainoksen väitteeseen ei voi luottaa.
@@ -306,7 +306,7 @@ Esimerkiksi mainos sanoo: ”Sitruunapesu on täysin turvallinen.” Saman tuott
 
 ### Välitön myrkyllisyys: LD50-arvo
 
-**LD50** on annos eli ainemäärä, johon puolet koe-eläimistä kuolee. Koe-eläimet ovat eläimiä, joilla ainetta on tutkittu. LD50 ilmoitetaan milligrammoina eläimen jokaista massakiloa kohti, esimerkiksi $\text{mg/kg}$. **Mitä pienempi LD50, sitä pienempi annos riittää vakavaan haittaan, eli sitä akuutisti myrkyllisempi aine on.**
+**LD50** on annos eli määrä ainetta, johon puolet koe-eläimistä kuolee. Koe-eläimet ovat eläimiä, joilla ainetta on tutkittu. LD50 ilmoitetaan milligrammoina eläimen jokaista massakiloa kohti, esimerkiksi $\text{mg/kg}$. **Mitä pienempi LD50, sitä pienempi annos riittää vakavaan haittaan, eli sitä akuutisti myrkyllisempi aine on.**
 
 LD50 riippuu eläinlajista ja siitä, miten aine annetaan (suun kautta vai iholle). Tätä kutsutaan antotavaksi. Siksi arvoja voi verrata vain, kun laji ja antotapa ovat samat. LD50 kertoo vain **välittömästä (akuutista) myrkyllisyydestä** eli haitasta, joka tulee heti. Se ei kerro, mitä pienistä annoksista seuraa vuosien aikana. Se ei myöskään ole ihmiselle turvallinen määrä.
 
@@ -340,7 +340,7 @@ LD50 riippuu eläinlajista ja siitä, miten aine annetaan (suun kautta vai iholl
 
 ### ADI-arvo
 
-**ADI** on hyväksyttävä päivittäinen saanti. Se on se ainemäärä, jonka ihminen voi arvioiden mukaan saada joka päivä koko elämänsä ajan ilman merkittävää eli selvää terveyshaittaa. ADI ilmoitetaan milligrammoina kehon massakiloa kohti vuorokaudessa. ADI-arvoa käytetään esimerkiksi ruokien lisäaineille. Lisäaine on aine, jota lisätään ruokaan.
+**ADI** on hyväksyttävä päivittäinen saanti. Se on se määrä ainetta, jonka ihminen voi arvioiden mukaan saada joka päivä koko elämänsä ajan ilman merkittävää eli selvää terveyshaittaa. ADI ilmoitetaan milligrammoina kehon massakiloa kohti vuorokaudessa. ADI-arvoa käytetään esimerkiksi ruokien lisäaineille. Lisäaine on aine, jota lisätään ruokaan.
 
 ADI on raja pitkäaikaiselle saannille. Se ei ole myrkytysraja. Jos raja ylittyy yhden kerran, siitä ei välttämättä seuraa mitään. Rajan jatkuvaa ylittämistä kannattaa kuitenkin välttää.
 

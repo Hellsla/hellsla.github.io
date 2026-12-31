@@ -87,7 +87,7 @@
 
 ## ke1-1-L2-07
 **Kysytty:** toiminta roiskeen jälkeen
-**Periaate:** Nyt ainetta on iholla ja vaatteessa, joten valitaan etiketin ihoa koskeva ohje. Etiketin ohje on yleinen eikä kerro huuhteluaikaa, joten syövyttävälle aineelle noudatetaan [HUS Myrkytystietokeskuksen](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus) pidempää aikaa.
+**Periaate:** Nyt ainetta on iholla ja vaatteessa, joten valitaan etiketin ihoa koskeva ohje. Etiketin ohje on yleinen eikä kerro huuhteluaikaa, joten syövyttävän aineen kohdalla huuhdellaan pidempään, kuten [HUS Myrkytystietokeskus](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus) neuvoo.
 **Mallivastaus:** Riisun kastuneen paidan heti ja huuhtelen käsivartta vedellä $30\text{–}60\,\text{min}$. Jos iholla tuntuu voimakasta kipua, siihen kehittyy palovammoja tai se tulehtuu, hakeudun lääkäriin. Kerron myös aikuiselle tai opettajalle ja soitan Myrkytystietokeskukseen numeroon 0800 147 111.
 
 

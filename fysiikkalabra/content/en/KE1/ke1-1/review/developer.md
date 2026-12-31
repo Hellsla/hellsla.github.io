@@ -2,9 +2,11 @@ VERDICT: DONE
 
 Translation of ke1-1 to English (translate_kit.py), 2026-12-31. `check_lesson.py ke1-1`: all ok. Added the `ke1-1` English name in `example-names.json`. No `lang/en.json` or `glossary.json` change was needed.
 
-Safety wording: NOT VERIFIED against an official English source.
+Safety wording: verified 2026-12-31 against the official English CLP Regulation (EC) No 1272/2008 on legislation.gov.uk (retained EU version):
+- https://www.legislation.gov.uk/eur/2008/1272/annex/III (H314, H319, P280, P305+P351+P338, P303+P361+P353; "[or shower]" is optional text, printed "or shower")
+- https://www.legislation.gov.uk/eur/2008/1272/annex/IV (precautionary statements and their conditions)
+- https://www.legislation.gov.uk/eur/2008/1272/annex/V (symbol names: exploding bomb, flame, flame over circle, gas cylinder, corrosion, skull and crossbones, exclamation mark, health hazard, environment)
+- https://www.legislation.gov.uk/eur/2008/1272/article/20 (signal words Danger and Warning)
+The hazard class names in the pictogram figure are descriptive translations.
 
-- Unverified, translated from the known CLP English wording: H314, H319, P280, P305+P351+P338, P303+P361+P353 ("Rinse skin with water or shower"), the signal words Danger and Warning, and all nine pictogram names.
-- Opened 2026-12-31: https://ova.ttl.fi/varoitusmerkit-clp (Finnish only; `?lang=en` gives the same Finnish page, `/en` is 404); www.gov.uk search and the Health Matters pages for acetic acid and sodium hydroxide (no H or P statements or pictogram names). UKHSA PDFs on assets.publishing.service.gov.uk were refused by the session's network settings.
-
-Layout choices: in the mass percentage formula "substance" and "product" are "subst." and "prod." (360 px); in the label figure the leader for the precautionary statement reads "precaution", and P280 on the "Bright Wash" label breaks at a different word.
+Layout choices: in the mass percentage formula the label figure's "precautionary statement" and the "environmental hazard" label are set on two lines through figures.json, and P280 on the "Bright Wash" label breaks at a different word.

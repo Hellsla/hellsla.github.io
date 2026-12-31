@@ -46,7 +46,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Prediction: which is more toxic?",
-      "prompt": "The oral LD50 value of substance A is $200\\,\\text{mg/kg}$ and that of substance B $3000\\,\\text{mg/kg}$ (invented values). LD50 is a dose per kilogram of body mass obtained from a toxicity test. Both values were measured in the same animal species. Which substance is more toxic acutely, that is, immediately?",
+      "prompt": "The oral LD50 value of substance A is $200\\,\\text{mg/kg}$ and that of substance B $3000\\,\\text{mg/kg}$ (invented values). LD50 is a dose per kilogram of body mass obtained from a toxicity test. Both values were measured in the same animal species. Which substance is more acutely toxic, that is, toxic in the short term?",
       "justify": true,
       "reveal": {
         "after": "theory",
@@ -265,7 +265,7 @@
       "unit": "mg",
       "tolerance": 0.02,
       "hints": [
-        "Per what is the ADI given?",
+        "What is the ADI given per?",
         "First calculate how much of the substance they can have in a whole day.",
         "Subtract the amount already had from the daily limit."
       ],

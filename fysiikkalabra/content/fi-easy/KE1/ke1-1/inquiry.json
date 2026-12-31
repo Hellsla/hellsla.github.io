@@ -46,7 +46,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste: kumpi on myrkyllisempi?",
-      "prompt": "Aineen A suun kautta mitattu LD50-arvo on $200\\,\\text{mg/kg}$ ja aineen B $3000\\,\\text{mg/kg}$ (keksityt arvot). LD50 on annos kehon massakiloa kohti, ja se on saatu myrkyllisyyskokeesta. Molemmat arvot on mitattu samalla eläinlajilla. Kumpi aine on akuutisti eli välittömästi (heti vaikuttavasti) myrkyllisempi?",
+      "prompt": "Aineen A suun kautta mitattu LD50-arvo on $200\\,\\text{mg/kg}$ ja aineen B $3000\\,\\text{mg/kg}$ (keksityt arvot). LD50 on annos kehon massakiloa kohti, ja se on saatu myrkyllisyyskokeesta. Molemmat arvot on mitattu samalla eläinlajilla. Kumpi aine on myrkyllisempi heti eli akuutisti?",
       "justify": true,
       "reveal": {
         "after": "theory",
@@ -279,7 +279,7 @@
           "feedback": "Lisäsit jo saadun määrän päivärajaan. Se pienentää jäljellä olevaa määrää, joten se vähennetään."
         }
       ],
-      "solution": "**Annettu:** $\\text{ADI} = 2{,}5\\,\\text{mg/kg}$ vuorokaudessa (keksitty arvo), $m(\\text{ihminen}) = 68\\,\\text{kg}$ ja jo saatu määrä $m(\\text{saatu}) = 90\\,\\text{mg}$\n\n**Kysytty:** vielä sallittu määrä $m(\\text{lisää})$, yksikkö mg\n\n**Periaate:** ADI-arvo ilmoitetaan kehon massakiloa kohti. Siksi päivän suurin määrä saadaan kertomalla ADI massalla. Jo saatu määrä kuuluu tähän päivän määrään, joten se vähennetään.\n\n**Kaava:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\end{aligned}$\n\n**Muunnokset:** Ei tarvita: kilogrammat supistuvat, ja kumpikin määrä on milligrammoina.\n\n**Sijoitus:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\\\ &= 2{,}5\\,\\text{mg/kg} \\cdot 68\\,\\text{kg} \\\\ &\\quad - 90\\,\\text{mg} \\\\ &= 80\\,\\text{mg} \\end{aligned}$\n\n**Vastaus:** $80\\,\\text{mg}$. Päiväraja $170\\,\\text{mg}$ tunnetaan kymmenien milligrammojen tarkkuudella, joten myös erotus ilmoitetaan niin.\n\n**Järkevyys:** Jo saatu $90\\,\\text{mg}$ ja vielä sallittu $80\\,\\text{mg}$ ovat yhteensä $170\\,\\text{mg}$, eli päivärajan verran."
+      "solution": "**Annettu:** $\\text{ADI} = 2{,}5\\,\\text{mg/kg}$ vuorokaudessa (keksitty arvo), $m(\\text{ihminen}) = 68\\,\\text{kg}$ ja jo saatu määrä $m(\\text{saatu}) = 90\\,\\text{mg}$\n\n**Kysytty:** vielä sallittu määrä $m(\\text{lisää})$, yksikkö mg\n\n**Periaate:** ADI-arvo ilmoitetaan kehon massakiloa kohti. Siksi päivän suurin määrä saadaan kertomalla ADI massalla. Jo saatu määrä kuuluu tähän päivän määrään, joten se vähennetään.\n\n**Kaava:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\end{aligned}$\n\n**Muunnokset:** Ei tarvita: kilogrammat supistuvat, ja kumpikin määrä on milligrammoina.\n\n**Sijoitus:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\\\ &= 2{,}5\\,\\text{mg/kg} \\cdot 68\\,\\text{kg} \\\\ &\\quad - 90\\,\\text{mg} \\\\ &= 80\\,\\text{mg} \\end{aligned}$\n\n**Vastaus:** $80\\,\\text{mg}$. Päiväraja $170\\,\\text{mg}$ on laskettu kymmenen milligramman tarkkuudella, joten myös vastaus annetaan niin.\n\n**Järkevyys:** Jo saatu $90\\,\\text{mg}$ ja vielä sallittu $80\\,\\text{mg}$ ovat yhteensä $170\\,\\text{mg}$, eli päivärajan verran."
     },
     {
       "id": "harjoitukset",
