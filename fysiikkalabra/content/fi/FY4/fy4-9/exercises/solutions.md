@@ -291,3 +291,18 @@ Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa, ja molemm
 **Vastaus:** $10^{4}\,\text{N}$. Perustelu: $v = \sqrt{2gh}$, $p = mv$ ja $F = \Delta p : \Delta t$.
 
 **Järkevyys:** Rajoilla $h = 0{,}8\ldots1{,}2\,\text{m}$ ja $\Delta t = 0{,}04\ldots0{,}06\,\text{s}$ voima on $4{,}6\cdot10^{3}\ldots8{,}5\cdot10^{3}\,\text{N}$, aina saman suuruusluokan sisällä. Voima on noin yhdeksänkertainen painoon verrattuna ($mg \approx 690\,\text{N}$). Jos polvet koukistuvat ja pysähtyminen kestää $0{,}5\,\text{s}$, kokonaisvoima on vain $620\,\text{N}$ (lattian voima noin $1{,}3\,\text{kN}$).
+
+## fy4-9-L1-10
+**Kysytty:** miksi venyvä köysi vetää kiipeilijää keskimäärin pienemmällä voimalla kuin lähes venymätön köysi.
+**Periaate:** Impulssiperiaate: $\overline{F}_\text{kok}\,\Delta t = \Delta \overline{p}$, missä $\overline{F}_\text{kok}$ on kiipeilijään vaikuttava keskimääräinen kokonaisvoima.
+**Mallivastaus:** Kiipeilijän nopeus muuttuu kummassakin tapauksessa samasta nopeudesta nollaan, joten liikemäärän muutos on sama. Venyvä köysi pidentää pysäyttämiseen kuluvaa aikaa, joten keskimääräinen kokonaisvoima ylöspäin on pienempi. Kokonaisvoima on köyden voiman ja painon erotus, ja paino on molemmissa sama. Siksi myös köyden voima on venyvällä köydellä pienempi.
+
+## fy4-9-L2-11
+**Annettu:** $m = 60\,\text{g}$, $v = 4{,}0\,\text{m/s}$, $\Delta t_1 = 2{,}0\,\text{ms}$ (kova lattia) ja $\Delta t_2 = 80\,\text{ms}$ (vaahtomuovimatto)
+**Kysytty:** voimien suhde $\dfrac{F_1}{F_2}$
+**Periaate:** Muna pysähtyy kummassakin tapauksessa samasta nopeudesta, joten liikemäärän muutos on sama. Impulssiperiaatteesta $F\,\Delta t = \Delta p$ saadaan keskimääräinen kokonaisvoima.
+**Kaava:** $\dfrac{F_1}{F_2} = \dfrac{\Delta p : \Delta t_1}{\Delta p : \Delta t_2}$, joten $\dfrac{F_1}{F_2} = \dfrac{\Delta t_2}{\Delta t_1}$
+**Muunnokset:** Ajat ovat samassa yksikössä, joten muunnoksia ei tarvita.
+**Sijoitus:** $$\begin{aligned} &\dfrac{F_1}{F_2} = \dfrac{80\,\text{ms}}{2{,}0\,\text{ms}} \\ &= 40 \end{aligned}$$
+**Vastaus:** $40$, eli kovalla lattialla voima on noin $40$-kertainen. Suhteeseen ei tarvita munan massaa eikä nopeutta.
+**Järkevyys:** Voimat itse ovat noin $120\,\text{N}$ ja $3{,}0\,\text{N}$, ja $120 : 3{,}0 = 40$.

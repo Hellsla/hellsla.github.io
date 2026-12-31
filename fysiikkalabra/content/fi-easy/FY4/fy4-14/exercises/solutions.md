@@ -349,3 +349,8 @@ v alas
 Luvun kuvaajan malli antaisi samalle massalle rajanopeuden noin $53\,\text{m/s}$.
 
 Tämän hyppääjän rajanopeus $48\,\text{m/s}$ on pienempi, koska hän putoaa leveämmässä asennossa kuin kuvaajan hyppääjät (suurempi poikkipinta-ala, esimerkiksi väljä puku).
+
+## fy4-14-L1-10
+**Kysytty:** lakipisteessä palloon vaikuttavat voimat.
+**Periaate:** Ilmanvastus vastustaa liikettä ilman suhteen. Se on nolla, kun kappale ei liiku ilman suhteen.
+**Mallivastaus:** Palloon vaikuttaa vain paino, koska nopeus on lakipisteessä hetken nolla ja ilma on tyyni. Siksi pallon kiihtyvyys on lakipisteessä $g$ alaspäin.

@@ -143,6 +143,39 @@
           "feedback": "Lausekkeen yksikkö on $\\tfrac{\\text{m}^2/\\text{s}^2}{\\text{m/s}^2} = \\text{m}$, eli se on korkeus, jolle kitkaton kappale nousee nopeudesta $v$, kuten rampin nousukorkeus luvun teoriassa. Massa puuttuu, joten se ei ole energiaa."
         }
       ]
+    },
+    {
+      "id": "fy4-7-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Mikä seuraavista voimista on konservatiivinen?",
+      "answer": "Paino",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Paino",
+          "feedback": "Oikein: painon tekemä työ riippuu vain korkeuserosta, ei reitistä. Siksi painoon liittyy potentiaalienergia.",
+          "correct": true
+        },
+        {
+          "text": "Liukukitka",
+          "feedback": "Liukukitkan työ on sitä suurempi, mitä pidempi reitti on. Mekaaninen energia muuttuu sisäenergiaksi, eikä sitä saada takaisin."
+        },
+        {
+          "text": "Ilmanvastus",
+          "feedback": "Ilmanvastus vastustaa liikettä koko matkan, joten sen työ riippuu reitistä."
+        },
+        {
+          "text": "Käden työntövoima",
+          "feedback": "Työntövoiman voi valita vapaasti, joten sen työ ei riipu pelkästään alku- ja loppukohdasta."
+        }
+      ],
+      "hints": [
+        "Mihin voimaan liittyy potentiaalienergia?"
+      ]
     }
   ],
   "level2": [
@@ -365,6 +398,60 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy4-7-L2-11",
+      "level": 2,
+      "kind": [
+        "concept"
+      ],
+      "text": "Kirja nostetaan lattialta hyllylle.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+      "answer": "1 tosi, 2 epätosi, 3 tosi, 4 epätosi",
+      "unit": "",
+      "tolerance": 0.02,
+      "statements": [
+        {
+          "text": "Painon tekemä työ on sama, nostetaanpa kirja suoraan tai pitkää kiertotietä.",
+          "true": true,
+          "feedback": "Tosi: painon työ riippuu vain korkeuserosta."
+        },
+        {
+          "text": "Jos kirja liukuu pöytää pitkin, kitkan työ ei riipu reitin pituudesta.",
+          "true": false,
+          "feedback": "Epätosi: mitä pidempi reitti, sitä suuremman työn kitka tekee."
+        },
+        {
+          "text": "Kun kirja nostetaan ja lasketaan takaisin lähtökohtaan, painon kokonaistyö on nolla.",
+          "true": true,
+          "feedback": "Tosi: noustessa painon työ on negatiivinen ja laskettaessa yhtä suuri positiivinen."
+        },
+        {
+          "text": "Kitkaan liittyy potentiaalienergia, koska kitka tekee työtä.",
+          "true": false,
+          "feedback": "Epätosi: työn tekeminen ei riitä. Potentiaalienergia liittyy vain voimaan, jonka työ ei riipu reitistä."
+        }
+      ],
+      "hints": [
+        "Mieti, mitä muuttuu, jos reittiä pidennetään."
+      ]
+    },
+    {
+      "id": "fy4-7-L2-12",
+      "level": 2,
+      "text": "Laatikko liu'utetaan lattialla kohdasta A kohtaan B kahta reittiä. Suora reitti on $3{,}0\\,\\text{m}$ ja mutkainen reitti $5{,}0\\,\\text{m}$ pitkä. Lattian kitkavoima laatikkoon on $12\\,\\text{N}$ molemmilla reiteillä, ja ilmanvastus jätetään huomiotta.\n\nKuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi mutkaisella reitillä kuin suoralla?",
+      "answer": 24,
+      "unit": "J",
+      "tolerance": 0.02,
+      "figure": "fy4-7/reitit",
+      "mistakes": [
+        {
+          "value": 0,
+          "feedback": "Kitkan työ ei riipu vain päätepisteistä. Laske kummankin reitin työ erikseen."
+        }
+      ],
+      "hints": [
+        "Laske kitkan työn suuruus kummallakin reitillä."
+      ]
     }
   ],
   "level3": [

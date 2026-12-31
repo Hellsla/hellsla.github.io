@@ -275,3 +275,28 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
 **Answer:** $10^{3}\,\text{m}$.
 
 **Reasonableness:** With $22\ldots28\,\text{s}$ the distance is $770\ldots980\,\text{m}$, always the same order of magnitude. Real runways are a couple of kilometres long because take-off needs extra margin.
+
+## fy4-2-L1-11
+**Find:** the sign of the acceleration in the three phases of the lift's motion.
+**Principle:** Acceleration is the change in velocity divided by time, $a = \dfrac{\Delta v}{\Delta t}$, so it points in the same direction as the change in velocity. The positive direction is up.
+**Model answer:** In the first phase the downward velocity of the lift grows, so the change points down and the acceleration is negative. In the second phase the velocity does not change, so the acceleration is zero. In the third phase the downward velocity decreases to zero, so the change points up and the acceleration is positive.
+
+## fy4-2-L1-12
+**Given:** $h = 1.20\,\text{m}$, times $0.497\,\text{s}$, $0.492\,\text{s}$ and $0.493\,\text{s}$
+**Find:** the acceleration of free fall $g$ in $\text{m/s}^2$
+**Principle:** An object starting from rest falls with uniformly accelerated motion, so $h = \tfrac{1}{2}\,g t^2$. The average of several measurements reduces the random error.
+**Formula:** $h = \tfrac{1}{2}\,g t^2$, so $g = \dfrac{2h}{t^2}$, where $t$ is the average of the times.
+**Conversions:** All values are in SI units. No conversions are needed.
+**Substitution:** $$\begin{aligned} &t = \dfrac{0.497\,\text{s} + 0.492\,\text{s} + 0.493\,\text{s}}{3} \\ &= 0.494\,\text{s} \end{aligned}$$ $$\begin{aligned} &g = \dfrac{2 \cdot 1.20\,\text{m}}{(0.494\,\text{s})^2} \\ &= 9.835\,\text{m/s}^2 \end{aligned}$$
+**Answer:** $9.83\,\text{m/s}^2$, three significant figures like the given values.
+**Reasonableness:** The result differs from the table value $9.81\,\text{m/s}^2$ by only about $0.2\,\%$.
+
+## fy4-2-L2-09
+**Given:** $v_1 = -6.0\,\text{m/s}$, $v_2 = -2.0\,\text{m/s}$ and $\Delta t = 4.0\,\text{s}$
+**Find:** the acceleration $a$ in $\text{m/s}^2$
+**Principle:** The acceleration is constant, so it is the change in velocity divided by time.
+**Formula:** $a = \dfrac{\Delta v}{\Delta t}$, so $a = \dfrac{v_2 - v_1}{\Delta t}$
+**Conversions:** All values are in SI units. No conversions are needed.
+**Substitution:** $$\begin{aligned} &a = \dfrac{-2.0\,\text{m/s} - (-6.0\,\text{m/s})}{4.0\,\text{s}} \\ &= 1.0\,\text{m/s}^2 \end{aligned}$$
+**Answer:** $+1.0\,\text{m/s}^2$, two significant figures like the given values. The acceleration points east.
+**Reasonableness:** The cyclist moves west and slows down, so the acceleration must point east, that is, be positive. The sign tells that the velocity changes towards the east even though the cyclist is slowing down.

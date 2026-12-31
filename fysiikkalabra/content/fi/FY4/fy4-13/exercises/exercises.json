@@ -115,6 +115,44 @@
           "feedback": "Liikkeen mukana ei ole mitään omaa voimaa: liike-energia on energiaa, ei voima. Voimakuvioon piirretään vain vuorovaikutuksista syntyvät voimat, kuten jännitysvoima."
         }
       ]
+    },
+    {
+      "id": "fy4-13-L1-09",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Kaksi laatikkoa on sidottu toisiinsa kevyellä narulla vaakasuoralla lattialla. Etummaista laatikkoa vedetään vaakasuoraan eteenpäin voimalla $F$, ja laatikoiden vauhti kasvaa. Molempiin vaikuttaa kitka, ja ilmanvastus jätetään huomiotta.\n\nMikä vaihtoehdoista on takimmaisen laatikon voimakuvio?",
+      "answer": "Paino, lattian tukivoima, lattian kitkavoima ja narun jännitysvoima eteenpäin.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Paino, lattian tukivoima, lattian kitkavoima ja narun jännitysvoima eteenpäin.",
+          "figure": "fy4-13/taka-t",
+          "feedback": "Oikein: voimakuvioon tulevat vain tähän kappaleeseen kohdistuvat voimat. Voima $F$ kohdistuu etummaiseen laatikkoon, ja naru välittää vaikutuksen.",
+          "correct": true
+        },
+        {
+          "text": "Paino, lattian tukivoima, lattian kitkavoima ja vetävä voima $F$ eteenpäin.",
+          "figure": "fy4-13/taka-f",
+          "feedback": "Voima $F$ ei vaikuta takimmaiseen laatikkoon. Siihen vaikuttaa vain narun jännitysvoima."
+        },
+        {
+          "text": "Paino, tukivoima, kitkavoima, narun jännitysvoima ja voima $F$ eteenpäin.",
+          "figure": "fy4-13/taka-tf",
+          "feedback": "Voima $F$ kuuluu etummaisen laatikon kuvioon. Takimmaiseen se vaikuttaa vain narun kautta, joten sitä ei merkitä kahdesti."
+        },
+        {
+          "text": "Paino, tukivoima, kitkavoima ja etummaisen laatikon paino.",
+          "figure": "fy4-13/taka-g",
+          "feedback": "Etummaisen laatikon paino kohdistuu etummaiseen laatikkoon, ei takimmaiseen. Lisäksi narun jännitysvoima puuttuu."
+        }
+      ],
+      "hints": [
+        "Kysy jokaisesta voimasta, mikä kappale sen kohdistaa juuri takimmaiseen laatikkoon."
+      ],
+      "fbd": "select"
     }
   ],
   "level2": [

@@ -93,6 +93,39 @@
    "answer": 1.8,
    "unit": "m/s",
    "tolerance": 0.02
+  },
+  {
+   "id": "fy4-10-L1-09",
+   "level": 1,
+   "kind": [
+    "concept"
+   ],
+   "text": "Kaksi vaunua törmää suoralla, vaakasuoralla radalla, ja kitka jätetään huomiotta.\n\nMiksi vaunujen yhteenlaskettu liikemäärä on törmäyksen jälkeen sama kuin ennen sitä?",
+   "answer": "Vaunut kohdistavat toisiinsa yhtä suuret ja vastakkaiset voimat yhtä kauan, joten liikemäärien muutokset kumoavat toisensa.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Vaunut kohdistavat toisiinsa yhtä suuret ja vastakkaiset voimat yhtä kauan, joten liikemäärien muutokset kumoavat toisensa.",
+     "feedback": "Oikein: Newtonin kolmannen lain mukaan voimat ovat yhtä suuret ja vastakkaiset. Siksi $\\Delta p_1 = -\\Delta p_2$.",
+     "correct": true
+    },
+    {
+     "text": "Kummankaan vaunun nopeus ei muutu törmäyksessä, joten myöskään niiden liikemäärät eivät muutu.",
+     "feedback": "Kummankin vaunun nopeus yleensä muuttuu. Säilyvä suure on niiden yhteenlaskettu liikemäärä."
+    },
+    {
+     "text": "Kevyempään vaunuun kohdistuu suurempi voima, joten raskaampi vaunu ei menetä liikemäärää.",
+     "feedback": "Vaunuihin vaikuttaa yhtä suuri voima. Kevyemmän vaunun nopeus vain muuttuu enemmän."
+    },
+    {
+     "text": "Vaunujen liike-energia säilyy törmäyksessä, ja siksi myös niiden yhteenlaskettu liikemäärä säilyy.",
+     "feedback": "Kimmottomassa törmäyksessä liike-energiaa muuttuu muuksi energiaksi, mutta kokonaisliikemäärä säilyy silti."
+    }
+   ],
+   "hints": [
+    "Mitä Newtonin kolmas laki sanoo törmäyksen aikaisista voimista?"
+   ]
   }
  ],
  "level2": [

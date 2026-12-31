@@ -400,3 +400,23 @@ The data does not show how much speed adds to accidents, because the table has n
 The data says nothing about, for example, these factors: the weather and the road surface (friction), visibility and darkness, the volume of traffic and following distances, the driver's alertness and reaction time, the condition of the vehicle, its tyres and safety devices, pedestrians and cyclists, streets, built-up areas and minor roads (the data covers only main roads, Finland's class I and II main roads), roads with variable limits, and the winter season, when the limits and speeds are different. The model of part c is a simplification as well: not all drivers and cars have the same reaction time or deceleration.
 **Answer:** $13\,\text{m}$, two significant figures like the speeds, the reaction time $1.0\,\text{s}$ and the deceleration $8.0\,\text{m/s}^2$.
 **Reasonableness:** The difference can be estimated in parts. During the reaction time the faster car travels $12\,\text{km/h} \cdot 1.0\,\text{s} \approx 3.3\,\text{m/s} \cdot 1.0\,\text{s} \approx 3\,\text{m}$ further. The braking distance grows in the same ratio as the kinetic energy, by about $32\,\%$, which is $0.32 \cdot 30.9\,\text{m} \approx 10\,\text{m}$. In all, the difference is about $13\,\text{m}$, about the length of three passenger cars.
+
+## fy4-7-L1-10
+**Find:** which of the forces is conservative.
+**Principle:** A force is conservative if the work it does depends only on the starting and end points.
+**Model answer:** Weight is a conservative force. When an object is lifted from low to high along any path, the work of the weight is the same. The work of sliding friction and air resistance grows with the length of the path.
+
+## fy4-7-L2-11
+**Find:** the truth value of four statements.
+**Principle:** The work of a conservative force depends only on the starting and end points, so on a closed path it is zero.
+**Model answer:** The work of weight depends only on the height difference, so statements 1 and 3 are true. The work of friction depends on the path, so statements 2 and 4 are false.
+
+## fy4-7-L2-12
+**Given:** $F_\mu = 12\,\text{N}$, $s_1 = 3.0\,\text{m}$ and $s_2 = 5.0\,\text{m}$
+**Find:** the difference in energy turned into internal energy, $\Delta E$, in $\text{J}$
+**Principle:** Friction does work against the motion, of magnitude $F_\mu s$. That much mechanical energy turns into internal energy, which is transferred to the surroundings as heat.
+**Formula:** $\Delta E = F_\mu s_2 - F_\mu s_1$, so $\Delta E = F_\mu (s_2 - s_1)$
+**Conversions:** All values are in SI units. No conversions are needed.
+**Substitution:** $$\begin{aligned} &\Delta E = 12\,\text{N} \cdot (5.0\,\text{m} - 3.0\,\text{m}) \\ &= 24\,\text{J} \end{aligned}$$
+**Answer:** $24\,\text{J}$, two significant figures like the given values. The same starting and end points give different work, so friction is not a conservative force and has no potential energy.
+**Reasonableness:** More energy is turned on the longer route, as it should: the route is $2.0\,\text{m}$ longer, and $12\,\text{N} \cdot 2.0\,\text{m} = 24\,\text{J}$.

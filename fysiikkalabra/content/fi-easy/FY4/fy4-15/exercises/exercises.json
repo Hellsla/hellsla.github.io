@@ -99,6 +99,39 @@
       "hints": [
         "Tiheys on MAFY-taulukon taulukossa *Tiheyksiä: Kaasujen tiheyksiä*."
       ]
+    },
+    {
+      "id": "fy4-15-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Missä järjestyksessä energia muuttuu muodosta toiseen vesivoimalassa?",
+      "answer": "Veden potentiaalienergia → veden liike-energia → turbiinin pyörimisliikkeen energia → sähköenergia",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Veden potentiaalienergia → veden liike-energia → turbiinin pyörimisliikkeen energia → sähköenergia",
+          "feedback": "Oikein. Korkealla oleva vesi virtaa alas ja pyörittää turbiinia (siipiratas). Generaattori muuttaa pyörimisen sähköksi.",
+          "correct": true
+        },
+        {
+          "text": "Veden liike-energia → veden potentiaalienergia → sähköenergia → turbiinin pyörimisliikkeen energia",
+          "feedback": "Ylhäällä olevalla vedellä on ensin potentiaalienergiaa. Sähkö syntyy vasta, kun turbiini pyörittää generaattoria."
+        },
+        {
+          "text": "Sähköenergia → turbiinin pyörimisliikkeen energia → veden liike-energia → veden potentiaalienergia",
+          "feedback": "Näin toimii pumppu. Voimala tuottaa sähköä veden energiasta eikä päinvastoin."
+        },
+        {
+          "text": "Veden sisäenergia → veden liike-energia → turbiinin pyörimisliikkeen energia → sähköenergia",
+          "feedback": "Vesivoimalassa energia saadaan veden korkeudesta, ei veden lämpötilasta."
+        }
+      ],
+      "hints": [
+        "Missä muodossa energia on, ennen kuin vesi liikkuu?"
+      ]
     }
   ],
   "level2": [
@@ -347,6 +380,42 @@
           "text": "Teho on liike-energia $\\tfrac{1}{2}mv^2$, ja massaksi otetaan ilmamäärä $\\rho A$ neliömetrin kohdalla.",
           "feedback": "Arvo $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ on voiman yksikköä, ei tehoa. Massa ei ole $\\rho A$. Sekunnissa neliömetrin läpi kulkee massa $\\rho A v$. Siksi teho on $\\tfrac{1}{2}\\rho A v^3 \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$."
         }
+      ]
+    },
+    {
+      "id": "fy4-15-L2-12",
+      "level": 2,
+      "kind": [
+        "concept"
+      ],
+      "text": "Tarkastellaan tuulivoimalaa. Roottori on voimalan pyörivä osa, jossa on lavat.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+      "answer": "1 tosi, 2 epätosi, 3 tosi, 4 epätosi",
+      "unit": "",
+      "tolerance": 0.02,
+      "statements": [
+        {
+          "text": "Liikkuva ilma pyörittää roottoria, ja roottorin takana ilma liikkuu hitaammin kuin sen edessä.",
+          "true": true,
+          "feedback": "Tosi: ilma antaa osan liike-energiastaan roottorille, joten sen nopeus pienenee."
+        },
+        {
+          "text": "Voimalan roottorin voi jättää mihin asentoon tahansa tuulen suuntaan nähden, ja sen läpi virtaa silti yhtä paljon ilmaa.",
+          "true": false,
+          "feedback": "Epätosi: jos roottori on sivuttain tuuleen nähden, sen läpi virtaa paljon vähemmän ilmaa. Siksi konehuone (voimalan yläosa) käännetään tuulta päin."
+        },
+        {
+          "text": "Generaattori muuttaa roottorin pyörimisliikkeen energiaa sähköenergiaksi.",
+          "true": true,
+          "feedback": "Tosi: generaattori toimii sähkömagneettisen induktion avulla."
+        },
+        {
+          "text": "Voimala tuottaa sähköä, vaikka ilma ei liikkuisi.",
+          "true": false,
+          "feedback": "Epätosi: sähkön energia tulee tuulen liike-energiasta. Tyynellä säällä sitä ei ole."
+        }
+      ],
+      "hints": [
+        "Seuraa energiaa: mistä se tulee ja mihin se menee?"
       ]
     }
   ],

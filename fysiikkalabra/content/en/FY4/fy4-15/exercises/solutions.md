@@ -329,3 +329,13 @@ In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the 
 **Answer:** $10^{3}\,\text{W}$. Reasoning: $P = \tfrac{1}{2}\rho A v^3$ and $50\,\text{km/h} = 13.9\,\text{m/s}$.
 
 **Reasonableness:** At $45\ldots55\,\text{km/h}$ the power is $1.3\cdot10^{3}\ldots2.3\cdot10^{3}\,\text{W}$, always the same order of magnitude. A wind turbine cannot capture all of this power: its efficiency is usually about $0.4\ldots0.5$. Comparison: a kilowatt is the power of a small electric heater.
+
+## fy4-15-L1-10
+**Find:** the order of the energy conversions in a hydroelectric power station.
+**Principle:** Energy is conserved and changes from one form to another.
+**Model answer:** The water in the upper reservoir has potential energy. As it flows down, it turns into kinetic energy, which turns the turbine. The turbine turns the generator, which produces electricity. Part of the energy turns into internal energy, which is transferred to the surroundings as heat.
+
+## fy4-15-L2-12
+**Find:** the truth value of four statements.
+**Principle:** Energy is conserved: the turbine only converts the kinetic energy of the wind.
+**Model answer:** Statements 1 and 3 are true. Statement 2 is false, because much less air flows through the circle swept by a rotor that has turned sideways, and that is why the nacelle is turned to face the wind. Statement 4 is false, because energy does not arise from nothing.

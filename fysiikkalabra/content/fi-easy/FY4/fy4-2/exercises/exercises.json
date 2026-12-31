@@ -162,6 +162,58 @@
           "feedback": "Tämä syntyy, jos kaavaan $s = \\tfrac{1}{2}at^2$ sijoitetaan kiihtyvyyden paikalle nopeus. Silloin saadaan $\\tfrac{1}{2} \\cdot 70 \\cdot 25^2 \\approx 2{,}2\\cdot10^{4}\\,\\text{m}$, ja kiitotie olisi $22\\,\\text{km}$ pitkä. Kaavassa on kiihtyvyys $a = v : t \\approx 2{,}8\\,\\text{m/s}^2$."
         }
       ]
+    },
+    {
+      "id": "fy4-2-L1-11",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Hissi kulkee alaspäin. Positiivinen suunta on ylös. Ensin hissi lähtee levosta ja sen vauhti kasvaa. Sitten se liikkuu tasaisella nopeudella. Lopuksi se hidastaa ja pysähtyy.\n\nMikä on kiihtyvyyden etumerkki (plus, miinus tai nolla) näissä kolmessa vaiheessa?",
+      "answer": "Negatiivinen, nolla, positiivinen",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Negatiivinen, nolla, positiivinen",
+          "feedback": "Oikein. Ensin nopeus alaspäin kasvaa, joten muutos osoittaa alas. Tasaisella nopeudella muutosta ei ole. Kun hissi hidastaa, muutos osoittaa ylös.",
+          "correct": true
+        },
+        {
+          "text": "Negatiivinen, negatiivinen, negatiivinen",
+          "feedback": "Etumerkki ei kerro, mihin suuntaan hissi liikkuu. Se kertoo, mihin suuntaan nopeus muuttuu. Hissi liikkuu koko ajan alas, mutta nopeus muuttuu eri vaiheissa eri tavoin."
+        },
+        {
+          "text": "Positiivinen, nolla, negatiivinen",
+          "feedback": "Positiivinen ei tarkoita, että vauhti kasvaa. Positiivinen suunta on ylös. Kun nopeus alaspäin kasvaa, muutos osoittaa alas."
+        },
+        {
+          "text": "Negatiivinen, negatiivinen, nolla",
+          "feedback": "Jos hissi kulkee tasaisella nopeudella, nopeus ei muutu. Silloin kiihtyvyys on nolla. Kun hissi pysähtyy, nopeus alaspäin pienenee, joten muutos osoittaa ylös."
+        }
+      ],
+      "hints": [
+        "Mieti joka vaiheessa, mihin suuntaan nopeus muuttuu."
+      ],
+      "figure": "fy4-2/hissi"
+    },
+    {
+      "id": "fy4-2-L1-12",
+      "level": 1,
+      "text": "Opiskelija pudotti pientä teräskuulaa levosta, eli kuula oli aluksi paikallaan. Putoamiskorkeus oli $1{,}20\\,\\text{m}$. Opiskelija mittasi putoamisajan kolme kertaa valoporteilla (laite mittaa ajan, kun kappale ohittaa sen). Ajat (esimerkkiaineisto) ovat $0{,}497\\,\\text{s}$, $0{,}492\\,\\text{s}$ ja $0{,}493\\,\\text{s}$. Ilmanvastusta ei oteta huomioon.\n\nMääritä putoamiskiihtyvyys aikojen keskiarvon avulla.",
+      "answer": 9.83,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "figure": "fy4-2/kuula-portit",
+      "mistakes": [
+        {
+          "value": 4.92,
+          "feedback": "Levosta lähtevälle kappaleelle $h = \\tfrac{1}{2}\\,g t^2$. Tarkista, ettei luku $2$ jäänyt pois."
+        }
+      ],
+      "hints": [
+        "Laske ensin aikojen keskiarvo. Käytä sitten yhtälöä, joka yhdistää putoamismatkan ja ajan."
+      ]
     }
   ],
   "level2": [
@@ -353,6 +405,24 @@
           "text": "Pysyy samana",
           "feedback": "Tässä on ajateltu, että jarrutusmatka riippuu vain alkunopeudesta. Alkunopeus on sama. Märällä tiellä nopeus kuitenkin pienenee $2{,}0\\,\\text{m/s}$ joka sekunti eikä $4{,}0\\,\\text{m/s}$. Siksi pysähtyminen kestää kaksi kertaa kauemmin."
         }
+      ]
+    },
+    {
+      "id": "fy4-2-L2-09",
+      "level": 2,
+      "text": "Pyöräilijä ajaa länteen. Positiivinen suunta on itään. Pyöräilijän nopeus on aluksi $-6{,}0\\,\\text{m/s}$ ja $4{,}0\\,\\text{s}$ myöhemmin $-2{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio eli se pysyy samana.\n\nLaske pyöräilijän kiihtyvyys ja merkitse etumerkki (plus tai miinus).",
+      "answer": 1.0,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "figure": "fy4-2/pyorailija",
+      "mistakes": [
+        {
+          "value": -1.0,
+          "feedback": "Nopeuden muutos on loppunopeus miinus alkunopeus: $-2{,}0\\,\\text{m/s} - (-6{,}0\\,\\text{m/s})$."
+        }
+      ],
+      "hints": [
+        "Muista, että alkunopeudenkin etumerkki kuuluu laskuun."
       ]
     }
   ],

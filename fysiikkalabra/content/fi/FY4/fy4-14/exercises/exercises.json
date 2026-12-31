@@ -157,6 +157,44 @@
           "feedback": "Epätosi: kevyemmän pallon paino on pienempi, joten ilmanvastus kumoaa sen jo pienemmällä nopeudella. Kevyemmän pallon rajanopeus on pienempi."
         }
       ]
+    },
+    {
+      "id": "fy4-14-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Pallo heitetään suoraan ylös. Ilma on tyyni.\n\nMikä vaihtoehdoista näyttää oikein palloon lakipisteessä vaikuttavat voimat?",
+      "answer": "Vain paino.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Vain paino.",
+          "figure": "fy4-14/laki-paino",
+          "feedback": "Oikein: lakipisteessä pallon nopeus on hetken nolla, joten ilmanvastustakaan ei ole. Paino vaikuttaa koko ajan.",
+          "correct": true
+        },
+        {
+          "text": "Paino alaspäin ja ilmanvastus ylöspäin.",
+          "figure": "fy4-14/laki-ylos",
+          "feedback": "Ilmanvastus syntyy liikkeestä ilman suhteen. Lakipisteessä pallo on hetken paikallaan, joten ilmanvastus on nolla."
+        },
+        {
+          "text": "Paino alaspäin ja ilmanvastus alaspäin.",
+          "figure": "fy4-14/laki-alas",
+          "feedback": "Noustessa ilmanvastus osoittaa alaspäin, mutta lakipisteessä nopeus on nolla ja ilmanvastus häviää."
+        },
+        {
+          "text": "Ei mitään voimaa, koska pallo pysähtyy hetkeksi.",
+          "figure": "fy4-14/laki-ei",
+          "feedback": "Pysähtyminen hetkeksi ei poista voimia. Paino vaikuttaa edelleen ja saa pallon putoamaan."
+        }
+      ],
+      "hints": [
+        "Mistä ilmanvastus riippuu?"
+      ],
+      "fbd": "select"
     }
   ],
   "level2": [

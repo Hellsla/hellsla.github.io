@@ -115,6 +115,44 @@
           "feedback": "Motion does not bring any force of its own: kinetic energy is energy, not a force. The free-body diagram includes only forces that arise from interactions, such as the tension."
         }
       ]
+    },
+    {
+      "id": "fy4-13-L1-09",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Two crates are tied together with a light string on a horizontal floor. The front crate is pulled horizontally forwards with a force $F$, and the speed of the crates increases. Friction acts on both, and air resistance is neglected.\n\nWhich option is the force diagram of the rear crate?",
+      "answer": "Weight, the floor's normal force, the floor's friction force and the string tension forwards.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Weight, the floor's normal force, the floor's friction force and the string tension forwards.",
+          "figure": "fy4-13/taka-t",
+          "feedback": "Correct: a force diagram includes only the forces on this object. The force $F$ acts on the front crate, and the string passes on its effect.",
+          "correct": true
+        },
+        {
+          "text": "Weight, the floor's normal force, the floor's friction force and the pulling force $F$ forwards.",
+          "figure": "fy4-13/taka-f",
+          "feedback": "The force $F$ does not act on the rear crate. Only the string tension acts on it."
+        },
+        {
+          "text": "Weight, normal force, friction force, string tension and the force $F$ forwards.",
+          "figure": "fy4-13/taka-tf",
+          "feedback": "The force $F$ belongs in the diagram of the front crate. It acts on the rear one only through the string, so it is not marked twice."
+        },
+        {
+          "text": "Weight, normal force, friction force and the weight of the front crate.",
+          "figure": "fy4-13/taka-g",
+          "feedback": "The weight of the front crate acts on the front crate, not on the rear one. In addition, the string tension is missing."
+        }
+      ],
+      "hints": [
+        "For each force, ask which object exerts it on the rear crate itself."
+      ],
+      "fbd": "select"
     }
   ],
   "level2": [

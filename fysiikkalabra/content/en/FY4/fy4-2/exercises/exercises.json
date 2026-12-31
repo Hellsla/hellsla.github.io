@@ -162,6 +162,58 @@
           "feedback": "This comes from putting the speed in place of the acceleration in $s = \\tfrac{1}{2}at^2$: $\\tfrac{1}{2} \\cdot 70 \\cdot 25^2 \\approx 2.2\\cdot10^{4}\\,\\text{m}$. The formula needs the acceleration $a = v : t \\approx 2.8\\,\\text{m/s}^2$, and the runway would be $22\\,\\text{km}$ long."
         }
       ]
+    },
+    {
+      "id": "fy4-2-L1-11",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "A lift is moving downwards, and the positive direction is up. First the lift starts from rest and speeds up, then it moves at constant velocity, and finally it slows down and stops.\n\nWhat is the sign of the acceleration in these three phases?",
+      "answer": "Negative, zero, positive",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Negative, zero, positive",
+          "feedback": "Correct: first the downward velocity grows, so the change points down. At constant velocity there is no change, and while slowing down the change points up.",
+          "correct": true
+        },
+        {
+          "text": "Negative, negative, negative",
+          "feedback": "The sign does not tell the direction of motion but the direction of the change in velocity. The lift moves down all the time, but its velocity changes in a different way in each phase."
+        },
+        {
+          "text": "Positive, zero, negative",
+          "feedback": "Positive does not mean that the speed grows. When up is positive and the downward velocity grows, the change in velocity points down."
+        },
+        {
+          "text": "Negative, negative, zero",
+          "feedback": "The velocity of a lift moving at constant velocity does not change, so the acceleration is zero. While it stops, the downward velocity decreases, so the change points up."
+        }
+      ],
+      "hints": [
+        "In each phase, think about the direction in which the velocity changes."
+      ],
+      "figure": "fy4-2/hissi"
+    },
+    {
+      "id": "fy4-2-L1-12",
+      "level": 1,
+      "text": "A student dropped a small steel ball from rest from a height of $1.20\\,\\text{m}$ and measured the fall time three times with photogates. The times (example data) are $0.497\\,\\text{s}$, $0.492\\,\\text{s}$ and $0.493\\,\\text{s}$. Air resistance is neglected.\n\nDetermine the acceleration of free fall using the average of the times.",
+      "answer": 9.83,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "figure": "fy4-2/kuula-portit",
+      "mistakes": [
+        {
+          "value": 4.92,
+          "feedback": "For an object starting from rest $h = \\tfrac{1}{2}\\,g t^2$. Check that the factor $2$ has not been left out."
+        }
+      ],
+      "hints": [
+        "First calculate the average of the times, and use an equation that links the fall distance and the fall time."
+      ]
     }
   ],
   "level2": [
@@ -353,6 +405,24 @@
           "text": "Stays the same",
           "feedback": "This answer assumes that the braking distance depends only on the initial speed. The initial speed is the same, but on the wet road the speed decreases by $2.0\\,\\text{m/s}$ every second instead of $4.0\\,\\text{m/s}$, so stopping takes twice as long."
         }
+      ]
+    },
+    {
+      "id": "fy4-2-L2-09",
+      "level": 2,
+      "text": "A cyclist rides west, and the positive direction is east. The velocity of the cyclist is at first $-6.0\\,\\text{m/s}$ and $4.0\\,\\text{s}$ later $-2.0\\,\\text{m/s}$. The acceleration is constant.\n\nCalculate the cyclist's acceleration with its sign.",
+      "answer": 1.0,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "figure": "fy4-2/pyorailija",
+      "mistakes": [
+        {
+          "value": -1.0,
+          "feedback": "The change in velocity is the final velocity minus the initial velocity, $-2.0\\,\\text{m/s} - (-6.0\\,\\text{m/s})$."
+        }
+      ],
+      "hints": [
+        "Remember that the sign of the initial velocity also belongs in the calculation."
       ]
     }
   ],

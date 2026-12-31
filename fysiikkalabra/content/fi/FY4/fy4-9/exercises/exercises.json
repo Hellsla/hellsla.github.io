@@ -124,6 +124,39 @@
      "feedback": "Tulos syntyy, kun massa sijoitetaan grammoina lukuna $20$ eikä kilogrammoina $0{,}020\\,\\text{kg}$. Liikemäärän yksikkö on $\\text{kg}\\cdot\\text{m/s}$, joten massa muunnetaan kilogrammoiksi, ja voima on tuhannesosa tästä."
     }
    ]
+  },
+  {
+   "id": "fy4-9-L1-10",
+   "level": 1,
+   "kind": [
+    "concept"
+   ],
+   "text": "Kiipeilijä putoaa, ja dynaaminen kiipeilyköysi venyy pysäyttäessään putoamisen. Oletetaan, että sekä venyvällä köydellä että lähes venymättömällä köydellä kiipeilijällä on sama nopeus, kun köysi alkaa kiristyä, ja että hän pysähtyy lopuksi.\n\nMiksi venyvän köyden voima kiipeilijään on keskimäärin pienempi?",
+   "answer": "Pysäyttäminen kestää pidempään, joten sama liikemäärän muutos syntyy pienemmällä kokonaisvoimalla.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Pysäyttäminen kestää pidempään, joten sama liikemäärän muutos syntyy pienemmällä kokonaisvoimalla.",
+     "feedback": "Oikein: impulssiperiaatteen mukaan $\\overline{F}_\\text{kok}\\,\\Delta t = \\Delta \\overline{p}$. Kun muutos on sama ja aika pidempi, kokonaisvoima on pienempi. Koska paino on sama, myös köyden voima on pienempi.",
+     "correct": true
+    },
+    {
+     "text": "Kiipeilijän liikemäärän muutos on pienempi, koska venyvä köysi ottaa osan siitä itselleen.",
+     "feedback": "Kiipeilijällä on kummassakin tapauksessa sama nopeus alussa, ja hän pysähtyy. Liikemäärän muutos on siis sama."
+    },
+    {
+     "text": "Kokonaisvoiman impulssi on pienempi, koska venyvä köysi vetää kiipeilijää pienemmällä voimalla.",
+     "feedback": "Impulssi on voiman ja ajan tulo, ja se on yhtä suuri kuin liikemäärän muutos. Pienempi voima vaikuttaa pidempään, joten kokonaisimpulssi on sama."
+    },
+    {
+     "text": "Kiipeilijä on köyden venyessä kevyempi, joten köyden tarvitsee kannatella häntä vähemmän.",
+     "feedback": "Kiipeilijän massa ja paino eivät muutu putoamisen aikana. Muutos on pysäyttämiseen kuluvassa ajassa."
+    }
+   ],
+   "hints": [
+    "Mikä pysyy samana ja mikä muuttuu, kun köysi venyy?"
+   ]
   }
  ],
  "level2": [
@@ -372,6 +405,23 @@
      "text": "Pysähtymisaika ei vaikuta voimaan, koska nopeus on sama, vaikka pysähtyisi kuinka nopeasti.",
      "feedback": "Aika vaikuttaa: sama liikemäärä $310\\,\\text{kg}\\cdot\\text{m/s}$ pienenee nollaan ajassa $0{,}5\\,\\text{s}$ voimalla $620\\,\\text{N}$ mutta ajassa $0{,}05\\,\\text{s}$ voimalla $6{,}2\\cdot10^{3}\\,\\text{N}$. Siksi polvien koukistus suojaa."
     }
+   ]
+  },
+  {
+   "id": "fy4-9-L2-11",
+   "level": 2,
+   "text": "Kananmuna, jonka massa on $60\\,\\text{g}$, osuu lattiaan nopeudella $4{,}0\\,\\text{m/s}$ ja pysähtyy kimpoamatta (esimerkkiarvot). Kova lattia pysäyttää sen ajassa $2{,}0\\,\\text{ms}$ ja vaahtomuovimatto ajassa $80\\,\\text{ms}$.\n\nKuinka moninkertainen keskimääräinen kokonaisvoima on kovalla lattialla vaahtomuovimattoon verrattuna?",
+   "answer": 40,
+   "unit": "",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.025,
+     "feedback": "Kysytään, kuinka moninkertainen voima on kovalla lattialla. Lyhyempi aika antaa suuremman voiman."
+    }
+   ],
+   "hints": [
+    "Kirjoita impulssiperiaate kummallekin tapaukselle ja muodosta voimien suhde."
    ]
   }
  ],

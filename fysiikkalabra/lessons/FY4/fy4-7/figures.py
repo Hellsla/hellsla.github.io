@@ -243,8 +243,24 @@ def ep_kuvaaja():
     return f.svg()
 
 
+
+# Task figure of exercise L2-12: two routes from A to B seen from above; no work or result is shown.
+def reitit():
+    f = Fig("fy47-reitit", 300, "Lattia ylhäältä katsottuna. Laatikko on kohdassa A, ja sieltä kohtaan B kulkee kaksi reittiä: "
+            "suora reitti, jonka pituus on 3,0 metriä, ja mutkainen reitti, jonka pituus on 5,0 metriä.")
+    f.rect(20, 16, 560, 268, SAND_LIGHT, INK, 2, 6)
+    f.line(110, 150, 490, 150, INK, 3, "12 8")
+    f.path("M110,150 C150,30 230,40 270,120 C310,200 330,270 390,240 C430,220 440,170 490,150", "none", INK, 3)
+    f.rect(70, 130, 40, 40, COPPER, INK, 2.5, 4)
+    f.circle(110, 150, 6, INK); f.circle(490, 150, 6, INK)
+    f.tex(90, 202, r"A", "middle"); f.tex(512, 150, r"B", "start")
+    f.tex(385, 126, r"3{,}0\,\text{m}", "middle")
+    f.tex(230, 244, r"5{,}0\,\text{m}", "middle")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "ramppi": ramppi, "polut": polut, "nollataso": nollataso, "ek-kuvaaja": ek_kuvaaja,
-           "pallo-ek": pallo_ek, "ep-kuvaaja": ep_kuvaaja}
+           "pallo-ek": pallo_ek, "ep-kuvaaja": ep_kuvaaja, "reitit": reitit}
 
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
@@ -254,4 +270,5 @@ REUSE = {
     "ek-kuvaaja": "reveals: E_k against v for 1,0 kg, 2,0 J at 2,0 m/s and 8,0 J at 4,0 m/s",
     "pallo-ek": "safe: an E_k(v) curve on a grid; the mass is not marked",
     "ep-kuvaaja": "safe: an E_p(h) line on a grid (zero level the floor); the mass is not marked",
+    "reitit": "safe: top view of two routes 3,0 m and 5,0 m from A to B, no result",
 }

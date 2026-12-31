@@ -67,4 +67,6 @@ s1, s2 = sr1 + sj1, sr2 + sj2                           # stopping distances 53,
 a["fy4-7-L2-10"] = sf(s2 - s1, 3)                       # Δs = 13,29 m -> answer 13.3; shown with two significant figures: 13 m
 rounded_ok(s2 - s1, 13, 0.05)
 v_left = math.sqrt(-2 * a_br * (s2 - s1)) * 3.6         # beyond the question: where the slower car has stopped the faster one still has 13,29 m to go: v = √(−2aΔs) = 14,58 m/s = 52 km/h
+# Added exercise (work queue 115): friction work on two routes, ΔE = F_mu (s2 − s1)
+a["fy4-7-L2-12"] = 12 * (5.0 - 3.0)                                             # 60 J − 36 J = 24 J
 print(json.dumps(a))

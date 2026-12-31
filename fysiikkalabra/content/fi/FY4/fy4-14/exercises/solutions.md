@@ -351,3 +351,8 @@ Kiihtyvyys $1{,}5\,\text{m/s}^2$ on selvästi pienempi kuin $g$, mutta ei vielä
 Alussa nopeus on nolla ja ilmanvastus nolla, ja siksi alun kulmakerroin on lähes $g$.
 
 Rajanopeus $48\,\text{m/s}$ on pienempi kuin noin $53\,\text{m/s}$, jonka luvun kuvaajan malli antaisi samalle massalle, koska tämä hyppääjä putoaa leveämmässä asennossa (suurempi poikkipinta-ala, esimerkiksi väljä puku) kuin kuvaajan hyppääjät.
+
+## fy4-14-L1-10
+**Kysytty:** palloon lakipisteessä vaikuttavat voimat.
+**Periaate:** Ilmanvastus vastustaa liikettä ilman suhteen ja on nolla, kun kappale ei liiku ilman suhteen.
+**Mallivastaus:** Palloon vaikuttaa vain paino, koska nopeus on lakipisteessä hetken nolla ja ilma on tyyni. Siksi pallon kiihtyvyys on lakipisteessä $g$ alaspäin.
