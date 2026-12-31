@@ -175,13 +175,22 @@ def _whiten_url(url):
 # quantity alone ("s", with "= ..." under it), the wide form ("s = ...") is printed if it fits the column (teacher 2026-12-09, B 326).
 # the sentence that leads into a formula stays on its page, and the "missä ..." / "where ..." that explains it follows it
 KEEP_WITH_FORMULA = r"""() => {
-  const formula = (e) => e && (e.matches('.kaavat,.katex-display,.eq-chain') || (e.matches('p') && !e.textContent.replace(e.querySelector('.katex-display')?.textContent || '', '').trim() && e.querySelector('.katex-display')));
+  // the neighbour that is printed: a formula may stand alone inside its paragraph, and its phone or wide twin is hidden
+  const near = (f, side) => {
+    for (let e = f; e && !e.matches('.step,.activity,main,article,section'); e = e.parentElement) {
+      let s = e[side];
+      while (s && !s.getClientRects().length) s = s[side];
+      if (s) return s;
+      if (e.parentElement && e.parentElement.matches('p') && e.parentElement.textContent.trim() !== e.textContent.trim()) return null;
+    }
+    return null;
+  };
   for (const f of document.querySelectorAll('main .kaavat,main .katex-display,main .eq-chain')) {
-    let e = f;
-    while (e.parentElement && !e.previousElementSibling && !e.parentElement.matches('.step,.activity,main,article,section')) e = e.parentElement;
-    const before = e.previousElementSibling, after = f.nextElementSibling;
+    if (!f.getClientRects().length) continue;
+    const before = near(f, 'previousElementSibling');
+    let after = near(f, 'nextElementSibling');
+    while (after && after.matches('.fig-row,.fig-text')) after = after.firstElementChild;   // text beside a figure is printed above it
     if (before && before.matches('p')) before.style.breakAfter = 'avoid';
-    if (before && formula(before)) before.style.breakAfter = 'avoid';
     if (after && after.matches('p') && /^\s*(missä|where|jossa)(?=\s)/i.test(after.textContent)) after.style.breakBefore = 'avoid';
   }
 }"""
