@@ -56,15 +56,15 @@ julkaistu vihko.
 Tehty ja mitattu **vain FY4:n suomenkielisillä osilla 2 ja 4**. Yllä oleva sivumäärätaulukko ja koneelliset tarkistukset
 koskevat edellistä, tiivistämätöntä rakennusta. Muut 56 osaa rakennetaan vasta, kun tämä on hyväksytty.
 
-Täyttöaste on sivun alimman sisällön kohta tekstialueella. Luvun viimeinen sivu on laskettu erikseen.
+Täyttöaste mitataan sivun alimmasta tekstistä, kaavasta tai kuvasta. Laatikon vaalea reunaviiva ei ole sisältöä.
+Luvun viimeinen sivu lasketaan erikseen. Molemmat versiot on mitattu samalla mittarilla.
 
 | Osat 2 ja 4 yhteensä | NYT (9022f67ab) | UUSI | tavoite |
 |---|---|---|---|
 | sivuja | 112 | 100 | selvästi vähemmän |
-| mediaani | 84 % | 94 % | vähintään 92 % |
-| sivuja, jotka vähintään 80 % täynnä | 65 % | 91 % | vähintään 90 % |
-| alle 65 % täysiä | 7 | 1 | 0 |
-| jakauma alle 50 / 50–65 / 65–80 / 80–92 / vähintään 92 % | 1 / 6 / 26 / 29 / 32 | 0 / 1 / 6 / 24 / 50 | |
+| mediaani | 84,2 % | 90,7 % | vähintään 92 % |
+| sivuja, jotka vähintään 80 % täynnä | 61,7 % | 90,1 % | vähintään 90 % |
+| sivuja, jotka vähintään 65 % täynnä | 92,6 % | 97,5 % | kaikki |
 | lukujen viimeisiä sivuja alle 25 % | 1 | 0 | 0 |
 
 Vertailuaukeamat: `tiivistys-1-fy4-luku6.jpg`, `tiivistys-2-fy4-luku14.jpg`. Näytteet `FY4-fi-osa2.pdf` ja `FY4-fi-osa4.pdf`
@@ -72,16 +72,27 @@ ovat uutta versiota.
 
 Mitä muuttui:
 
-- Pohjatiedot-rivin nimi ja selite ovat samalla rivillä. Pysähdy ja mieti -laatikon ja lukujen väliotsikoiden tyhjä väli on pienempi.
-- Tiivistelmä, Yleinen virhekäsitys, Pohjatiedot, pitkä luettelokohta ja kappale saavat jatkua seuraavalle sivulle
-  (kappaleessa vähintään 3 riviä kummallakin puolella).
-- Kun kuva ei mahdu, rakennus kokeilee siirtää sen seuraavan kappaleen jälkeen tai pienentää sitä 15 % (vain kuvaa). Muutos
-  jää, jos tyhjää tulee vähemmän. Tekstikoot eivät muutu.
+- Pohjatiedot mahtuu kokonaan luvun avaussivulle (tarkistettu osien 2 ja 4 kaikista yhdeksästä luvusta). QR-koodi ja
+  osoite ovat rinnakkain avauskuvan vieressä, joten rivi on kuvan korkuinen. Kuvan leveys ja QR-koodin koko ovat ennallaan.
+  Miksi- ja Tällä tunnilla opit -laatikoissa on vähemmän täytettä, ja vähintään viiden rivin Pohjatiedot-lista on tiiviimpi.
+- Tiivistelmä, Yleinen virhekäsitys, pitkä luettelokohta ja kappale saavat jatkua seuraavalle sivulle. Katkeava laatikko
+  jää alareunasta avoimeksi.
+- Kun kuva ei mahdu, rakennus kokeilee siirtää sen seuraavan kappaleen jälkeen tai pienentää sitä 15 % (vain kuvaa).
 - Pienennetyn kuvan sisäiset merkinnät pienenevät samassa suhteessa. B 307–309 antaa vähimmäiskoon tekstille (8,2 pt),
   ei kuvan merkinnöille.
+- Käsitekortin lihavoitu termi (esim. osa 2, ”8. Liikeyhtälö.”) tulostui lihavoimattomana. Vika oli vihkon tyylissä, ei
+  lähdetekstissä.
+- **Ehdotus:** vihkotulostuksen takia sivumäärä on neljän kerrannainen. Ylimääräiset sivut ennen takakantta ovat nyt 5 mm:n
+  ruutupaperia ilman tekstiä (osa 2: 1 sivu, osa 4: 3 sivua). Osassa 2 on 48 lukusivua, 2 kannen sivua ja takakansi eli
+  51, joten se pyöristyy 52:een. Osassa 4 on 42 + 3 = 45, joten se pyöristyy 48:aan.
 
-Tavoite, joka ei täyty: yksi sivu on 57 % (osa 4, sivu 42 tiedostossa). Sillä alkaa esimerkki, ja seuraava vaihe, jossa on
-voimakuvio, ei mahdu. Vaihetta ei katkaista.
+Tavoitteet, jotka eivät täyty:
+
+- Mediaani 90,7 % (tavoite 92 %). Avaussivulle jää tilaa, koska Pohdinta ei aina mahdu Pohjatietojen perään.
+- Kaksi sivua on alle 65 %: osa 2, PDF-sivu 25 (55 %) ja osa 4, PDF-sivu 42 (57 %, esimerkin alku; seuraava vaihe
+  voimakuvioineen ei mahdu, eikä vaihetta katkaista).
+- Muut alle 80 %:n keskisivut johtuvat samasta syystä: seuraava lohko (vaihe, kuva tai otsikko ja kaavakortti) ei mahdu
+  edes 15 % pienemmällä kuvalla tai siirrolla.
 
 ## Avoimet asiat opettajalle
 

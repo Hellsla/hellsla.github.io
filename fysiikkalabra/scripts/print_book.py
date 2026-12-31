@@ -96,7 +96,7 @@ table{background:#fff!important;overflow:visible!important}
 /* a box never splits over two pages (a box taller than a page still breaks, there is no other way) */
 blockquote,.katex-display,.notice,table,.eq-chain,.example-task,.intro-aside,.kc,.worked .step,.fig,
 figure,.book-qr,.stop-think{break-inside:avoid}
-.book-box{margin:.7em 0 0;padding:0 3mm 1mm;border:1px solid #d9d2c3;border-radius:2mm;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.book-box{margin:.7em 0 0;padding:0 3mm 1mm;border:1px solid #d9d2c3;border-radius:2mm}
 .book-box>.book-sum{font-weight:600;break-after:avoid;margin:.6em 0!important}.book-box>.box-body{padding:0!important}
 /* a heading stays with the text after it */
 main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.step-label,.stop-think-label,.stop-think-q{break-after:avoid}
@@ -105,6 +105,7 @@ main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.st
    a "Pysähdy ja mieti" box and a step stay whole. */
 main p,main li,main blockquote{orphans:3;widows:3}
 .book-box li{break-inside:avoid}
+.book-box p{orphans:4;widows:4}
 /* an item that holds a list of its own may go on over the page: the site's print rule kept the whole of it together */
 main li:has(ul,ol){break-inside:auto!important}
 /* only a box taller than a page may break (print_book.py marks it): there is no other way (2026-12-31) */
@@ -115,8 +116,8 @@ main li:has(ul,ol){break-inside:auto!important}
 .book-qr .u{font-family:monospace;word-break:normal;overflow-wrap:normal}
 /* the QR code and the address stand beside the chapter's opening illustration (teacher 2026-12-09, B 326), not above it */
 .book-hero{display:flex;flex-direction:row;gap:3mm;align-items:center;break-inside:avoid;width:100%}
-.book-hero>.intro-media{flex:1 1 auto;min-width:0}
-.book-hero>.book-qr{flex:0 0 36mm;box-sizing:border-box;flex-direction:column;gap:2mm;margin:0;padding:2.5mm 2mm;text-align:center}
+.book-hero>.intro-media{flex:0 0 70mm;min-width:0}
+.book-hero>.book-qr{flex:1 1 0;min-width:0;box-sizing:border-box;gap:2mm;margin:0;padding:1.5mm}
 /* ONE SIZE SYSTEM (teacher 2026-12-07, B 308; work queue 65.3). Before: a page had 12.4, 13, 14, 16, 17 and 18 px next to each
    other (Pohjatiedot 17 px, the opening hook 17 px, the question 18 px, the goals list 12.4 px). Now five sizes, all in pt:
    title 15 / section 12 / subsection 10.5 / text 9.3 (body, lists, boxes, goals, Pohjatiedot, hook, question, example, table)
@@ -143,7 +144,13 @@ main svg.zoomable{overflow:clip!important;overflow-clip-margin:4px}
 .prior>summary{break-after:avoid}
 .prior li:last-child{break-before:avoid}
 .prior>ul{margin:0!important;padding-bottom:1mm!important}
-details.prior{box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* the Pohjatiedot list stays whole on the chapter's opening page */
+details.prior{break-inside:avoid}
+/* a concept card's bold term stays bold (the site's strong.kc-ready leaves the weight to the button, whose look is taken off) */
+main strong.kc-ready,main strong.kc-ready .kc-term-btn{font-weight:700!important}
+/* the chapter's opening takes less height: less padding in the Miksi box and in "Tällä tunnilla opit" */
+main .intro-head blockquote{padding:1.5mm 3mm!important}
+main .intro-aside{padding:1.5mm 3mm!important}main .intro-aside ul{margin:0!important}
 /* paper has nothing to press: no control height under a summary or a link, and less room between the blocks (2026-12-31) */
 main :is(summary,.prior-link,.prior-name){min-height:0!important}
 main .stage{margin:1em 0 0!important}main .stage>h2{margin-top:.4em!important}
@@ -153,6 +160,9 @@ main .intro-more{margin:2mm 0 0!important}
 main .prior{margin-bottom:.5em!important}main .prior>summary{padding:1mm 2.5mm 0!important}
 /* a Pohjatiedot row is one line where it fits: the name, then what it is used for */
 main .prior li{padding:.25em 0!important}
+/* a list of five rows or more is set tighter, so that it still fits on the opening page */
+main .prior:has(li:nth-child(5)) li{padding:.1em 0!important}
+main .prior:has(li:nth-child(5)) :is(li,.prior-link,.prior-name,.prior-use){line-height:1.22!important}
 main :is(.prior-link,.prior-name,.prior-use,.prior-tag,.prior-ref){display:inline!important;padding:0!important;margin:0 .6em 0 0!important}
 """
 
@@ -270,13 +280,14 @@ FIT_UNDO = r"""([i, how]) => {
 
 
 def page_fills(pdf):
-    """How far down each A5 page of a printed chapter the content reaches, 0..1 of the text area (10 mm from the top, 188 mm high)."""
+    """How far down each A5 page of a printed chapter the content reaches, 0..1 of the text area (10 mm from the top, 188 mm high):
+    the lowest text, formula or drawing. A box's pale frame does not count, so empty paper inside a box is empty."""
     import pypdfium2   # requirements-ci.txt
     out = []
     for pg in pypdfium2.PdfDocument(pdf):
         img = pg.render(scale=1).to_pil().convert("L")
         k = img.height / 210
-        box = img.crop((0, round(10 * k), img.width, round(199 * k))).point(lambda v: 255 if v < 232 else 0).getbbox()
+        box = img.crop((0, round(10 * k), img.width, round(199 * k))).point(lambda v: 255 if v < 170 else 0).getbbox()
         out.append(min(1.0, box[3] / (188 * k)) if box else 0.0)
     return out
 
@@ -531,6 +542,20 @@ def chapter_pages(pdf):
     return pages
 
 
+def note_page(w, h):
+    """A page of 5 mm squares in light grey, without text: the filler pages before the back cover are pages to write on."""
+    buf = io.BytesIO()
+    c = canvas.Canvas(buf, pagesize=(w, h))
+    c.setStrokeGray(.84)
+    c.setLineWidth(.3)
+    step = 5 * MM
+    nx, ny = int((w - 22 * MM) // step), int((h - 24 * MM) // step)
+    x0, y0 = (w - nx * step) / 2, (h - ny * step) / 2
+    c.grid([x0 + i * step for i in range(nx + 1)], [y0 + i * step for i in range(ny + 1)])
+    c.save()
+    return PdfReader(buf).pages[0]
+
+
 def add_chapter(book, pages, start):
     """Adds a chapter's pages to `book` with their page numbers. The page is stamped after it is in the writer (pypdf 7 refuses
     to change a page that is not)."""
@@ -648,8 +673,8 @@ def main():
             texts.update({len(book.pages) + j: pg.extract_text() for j, pg in enumerate(rendered[i][1])})
             add_chapter(book, rendered[i][1], starts[i])
         n, pad = bp.part_pages(sum(sizes[fa:fb]))
-        for _ in range(pad):                     # blank filler pages, so that the back cover is the last page of the folded booklet
-            book.add_blank_page(width=w, height=h)
+        for _ in range(pad):                     # pages to write on, so that the back cover is the last page of the folded booklet
+            book.add_page(note_page(w, h))
         book.add_page(back.pages[0])
         assert len(book.pages) == n and n % 4 == 0 and n <= 4 * a.max_sheets, (course, k, len(book.pages), n)
         a5 = out / f"{course}-{a.lang}-osa{k}.pdf"
