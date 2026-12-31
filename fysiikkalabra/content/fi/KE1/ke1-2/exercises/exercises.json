@@ -85,22 +85,22 @@
   {
    "id": "ke1-2-L1-04",
    "level": 1,
-   "text": "Kuvan ihminen pudottaa vanhan puhelimensa keräyslaatikkoon. Mihin akun elinkaaren vaiheeseen tämä kuuluu?",
-   "answer": "Kierrätyksessä.",
+   "text": "Mihin akun elinkaaren vaiheeseen kuvan tilanne kuuluu?",
+   "answer": "Kierrätykseen.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "Kierrätyksessä.",
+     "text": "Kierrätykseen.",
      "feedback": "Oikein: vanha puhelin kerätään erikseen, jotta materiaaleja saadaan takaisin.",
      "correct": true
     },
     {
-     "text": "Jalostuksessa.",
+     "text": "Jalostukseen.",
      "feedback": "Jalostuksessa malmista erotetaan ja puhdistetaan aineita. Kuvassa puhelin viedään keräykseen."
     },
     {
-     "text": "Valmistuksessa.",
+     "text": "Valmistukseen.",
      "feedback": "Valmistuksessa akku kootaan tehtaassa. Kuvassa vanha puhelin pannaan keräyslaatikkoon."
     }
    ],

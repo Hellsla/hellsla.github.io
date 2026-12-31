@@ -1,10 +1,10 @@
 VERDICT: DONE
 
-Fix, kierros 3.
+Round 4.
 
-- figures.py: ihmiset B 1106 -tyylillä (lessons/FY10/people.py): kahdeksan korttia työtilanteessa, avauskuva, matka ja t-vaihe.
-- lesson.md: sämpylä ja valmistaja, tulipalojen savukaasut, lähdetaulukko, esimerkin tehtävänanto.
-- inquiry.json, exit-ticket.json: tehtävänannot selkeämmiksi.
-- exercises.json, solutions.md: tehtävänannot selkeämmiksi; L1-02:n arkkitehtivaihtoehdon tilalle prosessinohjaus.
+- inquiry.json: `siirto` model answer now states the chemistry of both tasks (dosing chlorine and other treatment chemicals; measuring chlorine content and pH), sources STM decree 315/2002 (Finlex, read 2026-12-31); one criterion added. `kortit` model: hammashoitaja also "suojautuu käsineillä".
+- exercises.json: L1-04 question no longer narrates the picture; options and answer now in the illative ("Kierrätykseen.").
+- solutions.md: L1-04 model answer to match.
+- figures.py: doctor card's bent arm redrawn as a coat sleeve with a hand holding the chest piece.
 
-Ei korjattavissa täällä: esimerkin vaiheiden nimet. scripts/check_solutions.py vaatii täsmälleen nimet "Tunnetut ja kysytty · Periaate · Kaava ratkaistuna · Yksikkömuunnokset · Sijoitus · Tulos · Järkevyys", myös kun esimerkki ei ole lasku.
+`check_lesson.py ke1-2`: all ok. Reviews of lesson and exercises are stale.

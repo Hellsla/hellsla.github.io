@@ -343,14 +343,18 @@ def card_rescuer(f, x, fl):
 def card_doctor(f, x, fl):
     h = H_CARD
     lk = P.look("brown", "black", "bob", "white", "dark")
-    arms = [((-52, -370), (-70, -298), (-72, -234), 94), ((52, -370), (92, -296), (48, -312), 200)]
-    f.add(P.front(x, fl, h, lk, arms=arms))
+    f.add(P.front(x, fl, h, lk, arms=[((-52, -370), (-70, -298), (-72, -234), 94)]))
     g = shape("M-50,-256 L-6,-254 L-12,-130 L-66,-134 Z M50,-256 L6,-254 L12,-130 L66,-134 Z", "#eef2f7", h)
     g += shape("M-16,-392 L16,-392 L0,-344 Z", "#2a6cb3", h) + stroke("M0,-344 V-250", P._sw(h) * 0.8)
-    g += stroke("M-20,-396 Q-46,-340 -28,-318 Q-6,-300 2,-340 M20,-396 Q44,-350 22,-316 Q14,-296 28,-300", 9, "#3c4654")
-    g += f'<circle cx="30" cy="-298" r="15" fill="{ALUMINIUM}" stroke="{INK}" stroke-width="7"/>'
-    g += shape("M24,-236 h32 v30 h-32 Z", "#d5dde7", h) + stroke("M34,-248 v18", 6, "#2a6cb3")
-    put(f, x, fl, h, g + grip(arms[1], h, P.SKIN["brown"]))
+    g += stroke("M-20,-396 Q-46,-340 -28,-318 Q-6,-300 2,-340 M20,-396 Q44,-350 22,-316 Q8,-292 6,-290", 9, "#3c4654")
+    g += shape("M24,-226 h32 v30 h-32 Z", "#d5dde7", h) + stroke("M34,-238 v18", 6, "#2a6cb3")
+    # the bent arm: upper sleeve down to an elbow outside the coat, forearm back up to the chest piece
+    g += P._limb([(52, -368), (108, -272)], [38, 32], "#d5dde7", P._sw(h))
+    g += P._limb([(108, -272), (50, -292)], [32, 24], "#d5dde7", P._sw(h))
+    g += stroke("M60,-302 L53,-278", P._sw(h))
+    g += f'<circle cx="8" cy="-290" r="17" fill="{ALUMINIUM}" stroke="{INK}" stroke-width="7"/>'
+    g += f'<g transform="translate(46,-294) rotate(184) scale(1.25)">{P._hand(0, 0, 0, P.SKIN["brown"], P._sw(h) * 0.8)}</g>'
+    put(f, x, fl, h, g)
 
 
 def card_cook(f, x, fl):

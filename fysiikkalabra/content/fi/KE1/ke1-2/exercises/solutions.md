@@ -16,7 +16,7 @@
 ## ke1-2-L1-04
 **Kysytty:** elinkaaren vaihe
 **Periaate:** Käytön jälkeen akku kerätään erikseen kierrätystä varten.
-**Mallivastaus:** Kierrätyksessä, tarkemmin keräyksessä: vanha puhelin pannaan keräyslaatikkoon.
+**Mallivastaus:** Kierrätykseen, tarkemmin keräykseen: vanha puhelin pannaan keräyslaatikkoon.
 
 ## ke1-2-L1-05
 **Kysytty:** korkeakoulu kysymysmerkin kohdalla
