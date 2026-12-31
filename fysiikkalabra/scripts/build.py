@@ -1996,6 +1996,9 @@ def build_language(lang):
     local_notes = "".join(f'<p class="unavailable" id="unavailable-{code}" role="note" tabindex="-1">'
                           f'{T("site.local_unavailable_note", title=esc(code + " " + c["title"]))}</p>'
                           for code, c in local_courses.load().items() if code not in local)
+    if lang != i18n.SOURCE and grading_file() and not only:   # the teacher's page that only the Finnish has (B 1201): where its language links lead
+        local_notes += (f'<p class="unavailable" id="unavailable-{tyomaara.PAGE[:-5]}" role="note" tabindex="-1">'
+                        + T("site.local_unavailable_note", title='<span lang="fi">' + esc(tyomaara.TITLE) + "</span>") + "</p>")
 
     # The front page (restyle 1a, teacher 2026-12-06, B 287: a bento grid where every course shows; it replaces the
     # compact one-screen page of 2026-11-03, the Tulossa list, the planned courses' grey rows and the work-in-progress

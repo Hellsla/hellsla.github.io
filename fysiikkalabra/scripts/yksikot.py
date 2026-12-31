@@ -2,7 +2,7 @@
 Usage: python scripts/yksikot.py report [--json]
 
 Read-only. It changes no file and no page. It collects every distinct `unit` string of the numeric tasks whose answer is a number
-(exercises.json of every Finnish lesson, the 217 strings the plan 88.1 counts; the numeric activities of inquiry.json are listed
+(exercises.json of every Finnish lesson, 218 strings: the 217 the plan 88.1 counts and mol/l of ke1-8; the numeric activities of inquiry.json are listed
 after them), and tries to read each string with the PROPOSED table of 88.1b: SI base units, the derived units (N, J, W, Pa, V, Ω, C,
 Hz, T, Wb, F, eV, Wh, l, h, min, ...), the prefixes p ... T, products and quotients (m/s², kg·m/s, J/(kg·K), N m), and a leading power of
 ten (10⁻⁶ 1/K). A string it reads is a dimension (exponents of m, kg, s, A, K, mol, cd, rad) and a factor to SI.
@@ -133,7 +133,7 @@ def parse_unit(u):
 
 
 def collect():
-    """{unit string: count} of the numeric tasks of exercises.json (the plan's 217) and of inquiry.json (extra)."""
+    """{unit string: count} of the numeric tasks of exercises.json (218: the plan's 217 and mol/l) and of inquiry.json (extra)."""
     def num(a):
         return isinstance(a, (int, float)) and not isinstance(a, bool)
     ex, inq = Counter(), Counter()

@@ -52,6 +52,10 @@ if (site / "tyokalut.html").is_file():
     check("only the teacher page links it", not [p.name for p in site.glob("*.html") if p.name not in ("tyokalut.html", tyomaara.PAGE) and f'href="{tyomaara.PAGE}"' in p.read_text()])
     check("no page in another language (the texts are approved in Finnish)", not (site / "en" / tyomaara.PAGE).exists()
           and f'href="{tyomaara.PAGE}"' not in (site / "en/tyokalut.html").read_text())
+    for lang in ("en", "fi-easy"):
+        if not (site / lang / "index.html").is_file(): continue
+        link = f'href="{lang}/index.html#unavailable-tyomaara"'
+        check(f"its {lang} link leads to the note on that front page", link in page.read_text() and 'id="unavailable-tyomaara"' in (site / lang / "index.html").read_text())
 
 print(f"test_tyomaara: {passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)
