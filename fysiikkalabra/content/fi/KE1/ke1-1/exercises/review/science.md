@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6d91546e0c84d121
+CONTENT-HASH: 130dbacd4863e2ec
 
 ## Blocking
 
 ## Polish
-- Kuva t-roiske (lessons/KE1/ke1-1/figures.py; L2-07) — syövyttävän aineen ihohuuhtelussa ei sanota kestoa eikä avun hakemista, vaikka silmäohjeessa ne ovat. Esim. "ja huuhtele iho runsaalla vedellä. Hae apua."; sanamuoto viranomaislähteestä ja opettajan hyväksyttäväksi.
+- solutions.md:91 (L2-07) — "Kerron myös aikuiselle tai opettajalle" poistui lähteen puuttuessa, ja apua haetaan vain oireiden perusteella. Ehdotus: "Kerron aikuiselle ja soitan tarvittaessa Myrkytystietokeskukseen, 0800 147 111." (numero HUS:n sivulta). Opettaja päättää.
+- Kuva t-roiske (L2-07) — P305-lausekkeen "usean minuutin ajan" on lyhyempi kuin HUS:n vähintään 30 min syövyttävälle aineelle. Lauseke pidetään virallisena; ero selitetään ratkaisussa yhdellä virkkeellä tai teoriassa (ks. oppitunnin raportti).
 
 ## Checked
-- **Round 2**: arvioitu vain muutokset 0c07464efb..e6d19c9414; muuttumattomat osat kierroksen 1 varassa.
-- Kierros 1, B (exercises.json:509, L3-02): korjattu; väite on nyt yksiselitteisesti epätosi.
-- Kierroksen 1 pienet kohdat korjattu: sitruunahappo 15 %, silmähuuhtelun kesto, vaate riisutaan ennen ihon huuhtelua.
-- L2-01 laskettu uudelleen: 6,0 · 45 = 270 mg; 270 / 80 = 3,375, joten 3 lasillista (240 mg); neljä olisi 320 mg. Pyöristys alaspäin perusteltu.
-- L2-07 (iho): oikea vaihtoehto vastaa kuvan ohjetta, muut kolme ovat vääriä.
-- L3-04: yksi oikea valinta ja perustelu; merkin puuttumista ei esitetä todisteena vaarattomuudesta.
-- L1-08: ratkaisu 450 mg = 0,45 g oikein.
+- **Round 3**: arvioitu vain muutokset 4a521c2b7f..d4a91b9c63; muu aiempien kierrosten varassa. Lähdesivut avattu 2026-12-31.
+- L2-01 laskettu uudelleen: 40 · 48 = 1920 mg; 1920 / 210 = 9,14, joten 9 lasillista (1890 mg); kymmenen olisi 2100 mg.
+- EFSA (10.12.2013): aspartaamin ADI 40 mg/kg vuorokaudessa; ei koske fenyyliketonuriaa sairastavia: oikein.
+- OVA: H319, P280, P305+P351+P338 ja P303+P361+P353 sanasta sanaan oikein kuvissa t-etiketti ja t-roiske.
+- L2-07: ihon huuhtelu 30–60 min ja lääkäriin hakeutumisen oireet vastaavat HUS:n sivua; yksi oikea vaihtoehto, väärät ovat vääriä.
+- L1-07: ratkaisu ja kuvan kohta 5 (silmiensuojain) vastaavat toisiaan.
 - L2-07:n ensiapuohje vaatii opettajan hyväksynnän.
-- Ei tarkistettu: CLP-asetuksen teksti (verkko esti kierroksella 1).

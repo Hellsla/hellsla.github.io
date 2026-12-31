@@ -163,8 +163,8 @@ def etiketti_draw(f, x, y, w, h):
 
 
 def etiketti():
-    f = Fig("ke11-etiketti", 570, "Keksitty viemärinavaajan etiketti, jonka osat on nimetty viivoilla: tuotteen nimi, vaarallinen aine ja sen pitoisuus, varoitusmerkki, huomiosana Vaara, vaaralauseke Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa sekä turvalauseke Käytä suojakäsineitä/suojavaatetusta/silmiensuojainta/kasvonsuojainta.")
-    etiketti_draw(f, 20, 20, 340, 530)
+    f = Fig("ke11-etiketti", 586, "Keksitty viemärinavaajan etiketti, jonka osat on nimetty viivoilla: tuotteen nimi, vaarallinen aine ja sen pitoisuus, varoitusmerkki, huomiosana Vaara, vaaralauseke Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa sekä turvalauseke Käytä suojakäsineitä/suojavaatetusta/silmiensuojainta/kasvonsuojainta.")
+    etiketti_draw(f, 20, 20, 340, 546)
     words(f, 190, 56, "Putkenavaaja", "middle", 260)
     f.line(44, 84, 336, 84, RULE, 2)
     words(f, 190, 110, "sisältää natriumhydroksidia", "middle", 320)

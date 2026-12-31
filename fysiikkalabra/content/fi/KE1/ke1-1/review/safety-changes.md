@@ -29,3 +29,12 @@
 ## Poistetut
 - L2-07 ratkaisu: ”Kerron myös aikuiselle tai opettajalle.” [ei lähdettä]
 - t-roiske: ”ja hae apua” (silmäohjeen loppu) [ei P-lausekkeessa P305+P351+P338; https://ova.ttl.fi/varoitusmerkit-clp]
+
+## Kierros 4 (2026-12-31)
+- lesson.md, lisätty: (ei ollut) -> ”Etiketin huuhteluohje on yleinen, ja siinä voi lukea vain ”usean minuutin ajan”. Jos aine on syövyttävä, noudata silti HUSin pidempää aikaa ja huuhtele silmiä vähintään 30 min.” [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- check-3 mallivastaus: ”Yleisellä sivulla tai mainoksessa oleva ohje ei välttämättä päde tähän tuotteeseen.” -> ”Huuhteluajan ja lisäohjeet saan Myrkytystietokeskuksesta. Mainoksen ohjeeseen en luota.” [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- L2-07 ratkaisun periaate: ”Syövyttävän aineen huuhteluaika on HUS Myrkytystietokeskuksen ohjeessa.” -> ”Etiketin ohje on yleinen eikä kerro huuhteluaikaa, joten syövyttävälle aineelle noudatetaan HUS Myrkytystietokeskuksen pidempää aikaa.” [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- L2-07 mallivastaus, lisätty: (ei ollut) -> ”Kerron myös aikuiselle tai opettajalle ja soitan Myrkytystietokeskukseen numeroon 0800 147 111.” [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]; aikuiselle tai opettajalle kertomisella ei lähdettä (palautettu lause)
+
+## Huomio opettajalle
+Etiketin virallinen lauseke sanoo ”usean minuutin ajan”, mutta HUS neuvoo huuhtelemaan syövyttävää ainetta silmästä vähintään 30 min. OVA antaa etikkahapolle 15 min, mikä on lyhyempi kuin HUSin aika syövyttäville aineille. Luku käyttää vain HUSin aikoja. Lääkäriin hakeutumisen kriteereitä ei muutettu (HUS vai OVA: opettaja päättää).

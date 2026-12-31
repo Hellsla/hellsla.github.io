@@ -1,17 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 93bd7f587288f279
+VERDICT: FAIL
+CONTENT-HASH: 4a2ceba1237a458a
 
 ## Blocking
+- inquiry.json:340 ja lesson.md:249 — **B**: turvallisuusohjeet ovat ristiriidassa. Teoria antaa yleisen HUS-ohjeen (syövyttävä aine: silmä vähintään 30 min), mutta check-3:n malli sanoo, ettei "yleisellä sivulla" oleva ohje välttämättä päde, ja neuvoo luottamaan etikettiin. Etiketin virallinen lauseke (kuva t-roiske) sanoo vain "usean minuutin ajan", joten opiskelija voi lopettaa huuhtelun liian aikaisin. — Korjaus: lesson.md:249 loppuun "Etiketissä voi lukea vain ”usean minuutin ajan”. Huuhtele syövyttävää ainetta silti vähintään $30\,\text{min}$." Check-3:n malliin viimeisen virkkeen tilalle: "Huuhteluajan ja lisäohjeet saan Myrkytystietokeskuksesta. Mainoksen ohjeeseen en luota."
 
 ## Polish
+- lesson.md:249–250 — lääkäriin kehotetaan vain oireiden perusteella, kuten HUS. OVA:n natriumhydroksidiohje (luvun putkenavaaja) on tiukempi: silmäroiskeesta aina lääkärin tutkimukseen, ihoroiskeesta heti yhteys lääkäriin, ja tuntemus voi viivästyä jopa tunteja. Ehdotus: "Jos aine on syövyttävä, soita Myrkytystietokeskukseen, vaikka oireita ei olisi." Opettaja päättää.
 
 ## Checked
-- **Delta**: vain inquiry.json pred-1, "Ne on mitattu" → "Kumpikin arvo on mitattu samalla eläinlajilla": oikein, viittaa nyt selvästi arvoihin; laji ja antotapa ovat samat, joten vertailu pätee ja vastaus A pysyy oikeana.
-- **Round 2**: arvioitu vain muutokset 0c07464efb..e6d19c9414; muuttumattomat osat kierroksen 1 varassa.
-- Kierros 1, A (inquiry.json:86, 103, 113, 140): korjattu. Palaute kieltää syttyvän nesteen kaatamisen viemäriin, ja kysytään parhaiten sopivaa korttia.
-- Kierros 1, B (lesson.md:203): korjattu. Väite koskee kemikaaleja, ja lääkkeiden, kosmetiikan ja elintarvikkeiden poikkeus on sanottu; check-1 sanoo saman.
-- Kierroksen 1 viisi pientä kohtaa korjattu: GHS09, LD50:n antotavat, etiketin aineet, järkevyys, vaara ja riski (teoria, tiivistelmä ja check-2 yhtäpitävät).
-- Laskettu uudelleen: siirto 2,5 · 68 − 90 = 80 mg; virhearvot 170 ja 260 mg; järkevyys 200, 220 ja 240 mg. Pyöristyksen perustelu oikein.
-- Kortti A (neste viemäriin, rasti) ja ilmanvaihtokuva vastaavat tekstejä.
-- Turvallisuuslauseet vaativat yhä opettajan hyväksynnän (safety-sentences.md). Luvussa ei ole suunnitelman viranomaislähteistä ensiapuohjetta eikä numeroita: opettaja päättää.
-- Ei tarkistettu: CLP-asetuksen teksti (verkko esti kierroksella 1); CLP-kohdat ovat vakiintunutta tietoa.
+- **Round 3**: arvioitu vain muutokset 4a521c2b7f..d4a91b9c63; muu aiempien kierrosten varassa. Lähdesivut avattu 2026-12-31.
+- OVA: yhdeksän merkin nimet sekä H314 ja P280 sanasta sanaan oikein. H314 sopii 20 % natriumhydroksidiin (OVA: yli 5 %).
+- HUS: silmä noin 15 min ja syövyttävä vähintään 30 min, iho 30–60 min, lääkäriin hakeutumisen oireet, 0800 147 111, ympäri vuorokauden, 112 ja päivitys 21.12.2026 vastaavat sivua.
+- HUS ja OVA: etikkahapolla OVA antaa 15 min (silmä ja iho), natriumhydroksidilla 30 min. Luku käyttää yleistä HUS-ohjetta, jonka ajat ovat vähintään yhtä pitkät; ero ei johda harhaan eikä 15 min:n etikkahappo-ohjetta tarvita lukuun.
+- Merkkitaulukon vaarakuvaukset ja kuvat vastaavat uusia nimiä.
+- Turvallisuuslauseet vaativat opettajan hyväksynnän (safety-changes.md).

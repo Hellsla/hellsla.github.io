@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 93bd7f587288f279
+CONTENT-HASH: 4a2ceba1237a458a
 
-Delta: one sentence in `pred-1`.
+Round 3: changes since round 2 only.
 
 ## Blocking
 
 ## Polish
-- inquiry.json (`check-1`, correct option) — "Sitä" may be read as the package — "Tuotetta ei yleensä ole luokiteltu vakavasti vaaralliseksi, mutta se voi silti aiheuttaa haittaa."
+- lesson.md (Jos ainetta joutuu silmään tai iholle) — product labels may say only "usean minuutin ajan", so the longer times can look contradictory — add: "Etiketin ohje voi olla yleisluonteinen. Syövyttävää ainetta huuhdellaan vähintään näin kauan."
 
 ## Checked
-- "Kumpikin arvo on mitattu samalla eläinlajilla" now refers clearly to the two LD50 values; the answer is not disclosed.
+- Rinsing times are taught in theory before L2-07 asks for them.
+- The accident section is two short bullets and emergency numbers; not overloaded.
+- Official mark names are consistent between figure and table, each tied to its picture.
+- The longer H/P label wording is legible at 390 px.
+- No new figure gives away a task answer.
+- The `check-1` "Sitä" wording is fixed.

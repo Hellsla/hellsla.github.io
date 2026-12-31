@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 93bd7f587288f279
+CONTENT-HASH: 4a2ceba1237a458a
 
-Round 3 (the one remaining item, pred-1). Fixed: "Kumpikin arvo on mitattu samalla eläinlajilla." The diff since e6d19c9414 changes only that sentence; other content stands as checked in rounds 1 and 2.
+Round 3 (delta: official pictogram names and label statements, accident section, check-1 option).
 
 ## Blocking
 
 ## Polish
+- [Minor] figure etiketti (fig-4-390) — "kasvonsuojainta." almost touches the label's bottom edge — make the label box a little taller.
+- [Minor] lesson.md pictogram table — "syövyttävä (syövyttävä neste)" repeats the name and does not describe the picture — "syövyttävä (neste syövyttää kättä ja pintaa)".
 
 ## Checked
-- inquiry.json pred-1 and stage-ennusta-390 (current for this hash)
+- fig-3-390 (new names), fig-4-390 (official statements)
+- stage-selita-390-2, -3, -4 (table, source lines, accident section); theory-1280-1, -3
+- open-tarkista-1280-1 (changed option)
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

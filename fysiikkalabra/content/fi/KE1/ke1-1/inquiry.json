@@ -337,7 +337,7 @@
    "type": "explain",
    "title": "3. Mistä tarkistat?",
    "prompt": "Haluat tietää etukäteen, miten toimitaan, jos pesuainetta roiskuu silmään. Mistä tarkistat sen, ja miksi juuri sieltä?",
-   "model": "Tarkistan tuotteen etiketistä, ja laajemmat tiedot käyttöturvallisuustiedotteesta. Ne koskevat juuri kyseistä tuotetta ja sen pitoisuutta. Yleisellä sivulla tai mainoksessa oleva ohje ei välttämättä päde tähän tuotteeseen.",
+   "model": "Tarkistan tuotteen etiketistä, ja laajemmat tiedot käyttöturvallisuustiedotteesta. Ne koskevat juuri kyseistä tuotetta ja sen pitoisuutta. Huuhteluajan ja lisäohjeet saan Myrkytystietokeskuksesta. Mainoksen ohjeeseen en luota.",
    "criteria": [
     "Nimesin etiketin tai käyttöturvallisuustiedotteen.",
     "Perustelin, että ne koskevat juuri kyseistä tuotetta."

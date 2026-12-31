@@ -165,8 +165,8 @@ Merkin yhteydessä on usein **huomiosana**. Sana *Vaara* kertoo vakavammasta vaa
 
 Etiketistä näet, mitä vaarallisia aineita tuotteessa on ja millaisia vaaroja siihen liittyy. **Vaaralauseke** kertoo, millaista haittaa tuote voi aiheuttaa. **Turvalauseke** kertoo, miten vaara vältetään tai miten toimitaan vahingon sattuessa.
 
-<svg data-fig="etiketti" viewBox="0 0 600 570" role="img" aria-label="Keksitty viemärinavaajan etiketti, jonka osat on nimetty viivoilla: tuotteen nimi, vaarallinen aine ja sen pitoisuus, varoitusmerkki, huomiosana Vaara, vaaralauseke Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa sekä turvalauseke Käytä suojakäsineitä/suojavaatetusta/silmiensuojainta/kasvonsuojainta." style="max-width:100%;font-size:24px">
-  <rect x="20" y="20" width="340" height="530" rx="14" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+<svg data-fig="etiketti" viewBox="0 0 600 586" role="img" aria-label="Keksitty viemärinavaajan etiketti, jonka osat on nimetty viivoilla: tuotteen nimi, vaarallinen aine ja sen pitoisuus, varoitusmerkki, huomiosana Vaara, vaaralauseke Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa sekä turvalauseke Käytä suojakäsineitä/suojavaatetusta/silmiensuojainta/kasvonsuojainta." style="max-width:100%;font-size:24px">
+  <rect x="20" y="20" width="340" height="546" rx="14" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
   <foreignObject x="60" y="41.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Putkenavaaja}$</div></foreignObject>
   <line x1="44" y1="84" x2="336" y2="84" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="30" y="95.5" width="320" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sisältää natriumhydroksidia}$</div></foreignObject>
@@ -248,6 +248,8 @@ Koulun kemian laboratoriotöissä käytetään aina vähintään suojalaseja.
 
 - **Silmä:** aloita huuhtelu mahdollisimman nopeasti ja huuhtele silmiä vedellä noin $15\,\text{min}$. Jos aine on syövyttävä, huuhtele vähintään $30\,\text{min}$. Hakeudu lääkäriin, jos silmään kehittyy huuhtelun jälkeen voimakasta kipua, turvotusta, valonarkuutta tai kyynelvuotoa.
 - **Iho:** riisu saastuneet vaatteet ja huuhtele ihoa vedellä. Jos aine on syövyttävä, huuhtele $30\text{–}60\,\text{min}$. Hakeudu lääkäriin, jos iholla tuntuu voimakasta kipua, siihen kehittyy palovammoja tai se tulehtuu.
+
+Etiketin huuhteluohje on yleinen, ja siinä voi lukea vain ”usean minuutin ajan”. Jos aine on syövyttävä, noudata silti HUSin pidempää aikaa ja huuhtele silmiä vähintään $30\,\text{min}$.
 
 Myrkytystietokeskus neuvoo ympäri vuorokauden numerossa 0800 147 111. Henkeä uhkaavassa tilanteessa soita hätänumeroon 112.
 
