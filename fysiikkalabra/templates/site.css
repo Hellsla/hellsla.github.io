@@ -211,7 +211,6 @@ li{margin:.4rem 0}
    inside every such box, taken back by the margin so nothing moves (test_formula_clip.py) */
 .kaavat .katex-display{border:0;background:none;padding:4px;margin:-4px;text-align:left}
 .kaavat .katex-display>.katex{text-align:left}
-.kaavat .katex-display{padding:.2em .3em;margin:-.2em -.3em}   /* the scroll box has room for the ink that reaches past a glyph's box: the tail of an italic p and the arrow of I were cut off at the left (2026-12-31, booklets and web) */
 @media (max-width:600px){.kaava-rivi{grid-template-columns:minmax(0,1fr);padding:.6rem .8rem}.kaavat:has(dt) .kaava-rivi.nimeton dd{grid-column:1}}
 .notice{margin:.8rem 0 0;padding:.6rem .9rem;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface);font-size:var(--fs-small)}
 .katex{white-space:nowrap}   /* Lauri 2026-11-04: an inline formula never breaks onto two lines; the text wraps before it instead */
