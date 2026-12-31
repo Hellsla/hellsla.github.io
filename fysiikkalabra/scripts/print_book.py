@@ -129,7 +129,8 @@ main figcaption .photo-credit{font-size:inherit!important}
 main .eq-chain .katex{font-size:1.21em!important}
 /* a formula card is never cut in two; the last step of a worked example is not left alone on a page */
 .kaavat,.kaava-rivi{break-inside:avoid}
-.worked .step:last-of-type{break-before:avoid}
+/* a label at the very edge of a drawing keeps the tails of its letters */
+main svg.zoomable{overflow:clip!important;overflow-clip-margin:4px}
 /* a Pohjatiedot list never breaks in the middle of a row, and a row is never left alone on the next page */
 .prior li,.prior-link,.learn li{break-inside:avoid;orphans:2;widows:2}
 .prior>summary{break-after:avoid}
@@ -185,12 +186,22 @@ KEEP_WITH_FORMULA = r"""() => {
     }
     return null;
   };
+  // the last step of a worked example is not left alone on a page, when it and the one before fit on one together
+  for (const e of document.querySelectorAll('main .worked .step:last-of-type')) {
+    const prev = e.previousElementSibling;
+    if (prev && prev.matches('.step') && prev.offsetHeight + e.offsetHeight < 0.6 * 188 * 96 / 25.4) e.style.breakBefore = 'avoid';
+  }
   for (const f of document.querySelectorAll('main .kaavat,main .katex-display,main .eq-chain')) {
     if (!f.getClientRects().length) continue;
-    const before = near(f, 'previousElementSibling');
+    let before = near(f, 'previousElementSibling');
+    while (before && before.matches('.fig-row,.fig-text,.fig-flow')) before = before.lastElementChild;
     let after = near(f, 'nextElementSibling');
-    while (after && after.matches('.fig-row,.fig-text')) after = after.firstElementChild;   // text beside a figure is printed above it
-    if (before && before.matches('p')) before.style.breakAfter = 'avoid';
+    while (after && after.matches('.fig-row,.fig-text,.fig-flow')) after = after.firstElementChild;   // text beside a figure is printed above it
+    if (before && before.matches('p')) {
+      before.style.breakAfter = 'avoid';
+      // Chromium does not carry the wish out of a box beside a figure: the formula's own block asks for it too
+      (f.closest('p,.kaavat,.eq-chain') || f).style.breakBefore = 'avoid';
+    }
     if (after && after.matches('p') && /^\s*(missä|where|jossa)(?=\s)/i.test(after.textContent)) after.style.breakBefore = 'avoid';
   }
 }"""
