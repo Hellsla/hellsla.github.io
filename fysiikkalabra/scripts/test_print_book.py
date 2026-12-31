@@ -14,6 +14,7 @@ from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import clipped_math
+import check_book_order
 import print_book as pb  # noqa: E402
 from _browser import launch  # noqa: E402
 
@@ -45,6 +46,7 @@ def codes(img):
 CARDS = "fy4-9"       # formula cards and a photograph (2026-12-31)
 CHAIN = "fy4-11"      # a last step whose calculation is printed in rows, the left side first
 ROOMY = "fy4-4"       # pictures that did not fit left pages largely empty (teacher 2026-12-31)
+ORDER = ("fy4-2", "fy4-3")   # a picture row with a formula card was moved past the text around it (2026-12-31)
 BOLD = "fy4-5"        # a concept card's term in a numbered list lost its bold
 WEIGHTS = """() => [...document.querySelectorAll('main strong.kc-ready')].map((e) => getComputedStyle(e.querySelector('button') || e).fontWeight)"""
 TEXT_SIZES = """() => [...new Set([...document.querySelectorAll('main p')].filter((e) => e.checkVisibility() && !e.closest('figure, figcaption, .book-qr, .intro-head, .prior'))
@@ -84,6 +86,10 @@ def main():
         text_sizes, weights = [], []
         fills = pb.page_fills(pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"],
                                                 probe=lambda p: text_sizes.extend(p.evaluate(TEXT_SIZES)))[1])
+        order_wrong = []
+        for cid in ORDER:
+            order_wrong += check_book_order.chapter(page, pb.SITE / f"{cid}.html", "fi")[1]
+        page.emulate_media(media=None)
         g = pb.SITE / f"{BOLD}.html"
         pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"], probe=lambda p: weights.extend(p.evaluate(WEIGHTS)))
         g = pb.SITE / f"{CHAIN}.html"
@@ -164,6 +170,7 @@ def main():
                     bare.append(i + 1)
                 break
     check("no page but the last is left largely empty", len(fills) > 2 and min(fills[:-1]) >= 0.65, str([round(v, 2) for v in fills]))
+    check("the running text is in the order of the web page", not order_wrong, str(order_wrong[:4]))
     check("a concept card's bold term is printed bold", weights and set(weights) == {"700"}, str(weights))
     check("making pictures smaller does not make the text smaller", len(text_sizes) == 1, str(text_sizes))
     check("no box title is left alone at the foot of a page", not bare, f"pages {bare}")

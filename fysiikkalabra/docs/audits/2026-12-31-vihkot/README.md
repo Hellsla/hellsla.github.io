@@ -62,8 +62,8 @@ Luvun viimeinen sivu lasketaan erikseen. Molemmat versiot on mitattu samalla mit
 | Osat 2 ja 4 yhteensä | NYT (9022f67ab) | UUSI | tavoite |
 |---|---|---|---|
 | sivuja | 112 | 100 | selvästi vähemmän |
-| mediaani | 84,2 % | 90,7 % | vähintään 92 % |
-| sivuja, jotka vähintään 80 % täynnä | 61,7 % | 90,1 % | vähintään 90 % |
+| mediaani | 84,2 % | 91,1 % | vähintään 92 % |
+| sivuja, jotka vähintään 80 % täynnä | 61,7 % | 87,7 % | vähintään 90 % |
 | sivuja, jotka vähintään 65 % täynnä | 92,6 % | 97,5 % | kaikki |
 | lukujen viimeisiä sivuja alle 25 % | 1 | 0 | 0 |
 
@@ -77,7 +77,10 @@ Mitä muuttui:
   Miksi- ja Tällä tunnilla opit -laatikoissa on vähemmän täytettä, ja vähintään viiden rivin Pohjatiedot-lista on tiiviimpi.
 - Tiivistelmä, Yleinen virhekäsitys, pitkä luettelokohta ja kappale saavat jatkua seuraavalle sivulle. Katkeava laatikko
   jää alareunasta avoimeksi.
-- Kun kuva ei mahdu, rakennus kokeilee siirtää sen seuraavan kappaleen jälkeen tai pienentää sitä 15 % (vain kuvaa).
+- Kun kuva ei mahdu, rakennus kokeilee siirtää sen (kuvateksteineen) yhden leipätekstikappaleen yli tai pienentää sitä
+  15 % (vain kuvaa). Tekstit, kaavat ja laatikot eivät koskaan vaihda järjestystä. `scripts/check_book_order.py` vertaa
+  vihkon tekstin järjestystä verkkosivuun (FY4 fi ja en: 0 poikkeamaa), ja `test_print_book.py` ajaa sen.
+  Edellisessä näytteessä tämä oli rikki (esim. osa 2 s. 36–37, kaavakortti G = mg väärässä kohdassa).
 - Pienennetyn kuvan sisäiset merkinnät pienenevät samassa suhteessa. B 307–309 antaa vähimmäiskoon tekstille (8,2 pt),
   ei kuvan merkinnöille.
 - Käsitekortin lihavoitu termi (esim. osa 2, ”8. Liikeyhtälö.”) tulostui lihavoimattomana. Vika oli vihkon tyylissä, ei
@@ -88,7 +91,7 @@ Mitä muuttui:
 
 Tavoitteet, jotka eivät täyty:
 
-- Mediaani 90,7 % (tavoite 92 %). Avaussivulle jää tilaa, koska Pohdinta ei aina mahdu Pohjatietojen perään.
+- Mediaani 91,1 % (tavoite 92 %) ja vähintään 80 % täysiä sivuja 87,7 % (tavoite 90 %). Järjestys menee täyttöasteen edelle. Avaussivulle jää tilaa, koska Pohdinta ei aina mahdu Pohjatietojen perään.
 - Kaksi sivua on alle 65 %: osa 2, PDF-sivu 25 (55 %) ja osa 4, PDF-sivu 42 (57 %, esimerkin alku; seuraava vaihe
   voimakuvioineen ei mahdu, eikä vaihetta katkaista).
 - Muut alle 80 %:n keskisivut johtuvat samasta syystä: seuraava lohko (vaihe, kuva tai otsikko ja kaavakortti) ei mahdu

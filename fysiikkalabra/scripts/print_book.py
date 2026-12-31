@@ -105,7 +105,7 @@ main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.st
    a "Pysähdy ja mieti" box and a step stay whole. */
 main p,main li,main blockquote{orphans:3;widows:3}
 .book-box li{break-inside:avoid}
-.book-box p{orphans:4;widows:4}
+.book-box p{orphans:2;widows:2}
 /* an item that holds a list of its own may go on over the page: the site's print rule kept the whole of it together */
 main li:has(ul,ol){break-inside:auto!important}
 /* only a box taller than a page may break (print_book.py marks it): there is no other way (2026-12-31) */
@@ -258,9 +258,11 @@ FILL_AIM = 0.92
 FIT_MARK = r"""() => {
   let n = 0;
   const seen = (e) => e.getClientRects().length > 0;
-  // what may move: a picture block with no paragraph of the running text in it
-  for (const e of document.querySelectorAll('main .fig, main figure.unit-photo, main .fig-row'))
-    if (seen(e) && !e.parentElement.closest('.fig, figure, .fig-row') && !e.querySelector(':scope > p')) e.dataset.move = n++;
+  // what may move: a picture with its caption and nothing else; a row that also holds text or a formula never moves
+  const pure = (e) => { const c = e.cloneNode(true); c.querySelectorAll('svg, figcaption, button').forEach((x) => x.remove());
+    return !c.textContent.trim() && !c.querySelector('p, ul, ol, li, table, h2, h3, h4, .kaavat, .katex'); };
+  for (const e of document.querySelectorAll('main .fig, main figure.unit-photo'))
+    if (seen(e) && !e.parentElement.closest('.fig, figure') && pure(e)) e.dataset.move = n++;
   // what may shrink: the outermost drawing or photograph itself, not the small pictures inside it or a formula's
   for (const e of document.querySelectorAll('main .fig svg, main .fig img, main .fig-row svg, main figure.unit-photo img'))
     if (seen(e) && !e.parentElement.closest('svg, .katex') && e.getBoundingClientRect().width > 100) e.dataset.shrink = n++;
@@ -270,9 +272,11 @@ FIT_MARK = r"""() => {
 FIT_DO = r"""([i, how]) => {
   const e = document.querySelector('[data-' + how + '="' + i + '"]');
   if (how === 'shrink') { e.style.setProperty('width', 0.85 * e.getBoundingClientRect().width + 'px', 'important'); e.style.setProperty('height', 'auto', 'important'); return true; }
-  // past the next paragraph, unless the words around the picture point at its place
+  // past the one paragraph of running text that follows, and nothing else (2026-12-31: the order of the text never changes): not a
+  // heading, list, formula or box, not "missä ..." or a lead-in to a formula, and not when the words point at the picture's place
   const next = e.nextElementSibling, near = (x) => x ? x.textContent : '';
-  if (!next || !next.matches('p') || /(alla|yllä|edellä)\s*(olev|näky)|viereis|seuraava(ssa|n)? kuva|\b(below|above)\b/i.test(near(next) + near(e.previousElementSibling))) return false;
+  if (!next || !next.matches('p') || next.querySelector('.katex-display, .eq-chain') || /^\s*(missä|jossa|where)(?=\s)/i.test(near(next)) || /:\s*$/.test(near(next))
+      || /(alla|yllä|edellä)\s*(olev|näky)|viereis|seuraava(ssa|n)? kuva|\b(below|above)\b/i.test(near(next) + near(e.previousElementSibling))) return false;
   next.after(e); return true; }"""
 FIT_UNDO = r"""([i, how]) => {
   const e = document.querySelector('[data-' + how + '="' + i + '"]');
