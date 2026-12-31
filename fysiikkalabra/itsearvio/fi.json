@@ -127,5 +127,11 @@
   "fy9-tasavirta": ["Osaan ratkaista virtapiirin virrat ja jännitteet Kirchhoffin lakien avulla.", "Pystyn määrittämään pariston lähdejännitteen ja sisäisen resistanssin kuvaajasta.", "Osaan arvioida sähköenergiaa ja akkuja koskevia väitteitä laskemalla."],
   "fy9-sahkokentta": ["Erotan toisistaan sähkökentän voimakkuuden, potentiaalin ja jännitteen.", "Pystyn määrittämään kapasitanssin mittausaineiston kuvaajan kulmakertoimesta.", "Osaan perustella sähköturvallisuuteen liittyviä ohjeita fysiikan avulla."],
   "fy9-magnetismi-valo": ["Osaan valita magnetismi-, induktio- ja valotehtävään sopivan mallin ja tarkistaa sen ehdot.", "Pystyn tulkitsemaan magneettikentän ja valon mittausaineistojen kuvaajia.", "Osaan selittää omin sanoin, miksi sähkö siirretään pitkiä matkoja suurella jännitteellä."],
-  "fy9-moderni": ["Osaan valita fotoni-, atomi- ja ydintehtävään sopivan mallin.", "Pystyn määrittämään valosähköisen ilmiön kuvaajasta irrotustyön ja Planckin vakion.", "Osaan arvioida säteilyä ja ydinenergiaa koskevia väitteitä perustellusti."]
+  "fy9-moderni": ["Osaan valita fotoni-, atomi- ja ydintehtävään sopivan mallin.", "Pystyn määrittämään valosähköisen ilmiön kuvaajasta irrotustyön ja Planckin vakion.", "Osaan arvioida säteilyä ja ydinenergiaa koskevia väitteitä perustellusti."],
+  "ke1-3": ["Osaan päätellä atomin ja ionin protonien, neutronien ja elektronien lukumäärät.", "Osaan piirtää atomin elektronikuorimallin.", "Pystyn selittämään liekin värin elektronien energiatasojen avulla."],
+  "ke1-4": ["Osaan lukea alkuaineen tiedot jaksollisesta järjestelmästä.", "Päättelen ulkoelektronien lukumäärän ryhmän numerosta.", "Osaan ennustaa alkuaineen ominaisuuksia sen paikan perusteella."],
+  "ke1-5": ["Luokittelen aineita puhtaisiin aineisiin ja seoksiin.", "Erotan hiukkasmallista alkuaineen, yhdisteen ja seoksen.", "Pystyn päättelemään mittauksesta, onko neste puhdas aine vai seos."],
+  "ke1-6": ["Osaan valita seokselle erotusmenetelmän aineiden ominaisuuksien perusteella.", "Osaan määrittää seoksen osien osuudet punnitsemalla.", "Tulkitsen kromatogrammia."],
+  "ke1-7": ["Osaan laskea yhdisteen moolimassan kaavasta.", "Muunnan massan ainemääräksi ja ainemäärän massaksi.", "Pystyn arvioimaan, montako hiukkasta näytteessä on."],
+  "ke1-8": ["Osaan laskea liuoksen massaprosentin.", "Osaan laskea konsentraation ainemäärästä ja liuoksen tilavuudesta.", "Pystyn vertailemaan liuosten pitoisuuksia."]
 }

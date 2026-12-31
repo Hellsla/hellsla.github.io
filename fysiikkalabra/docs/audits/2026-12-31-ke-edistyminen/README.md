@@ -23,7 +23,7 @@ Syy lähes kaikkeen oli sama: komponentit tunnistivat vain `fy`-tunnukset. Kemia
 | Ääneenluku (selaimen ääni) | on | on | ennallaan | |
 | Äänitetty ääni | FY1, FY2 | ei | ei | äänitteitä ei ole |
 | Kertaa käsitteet, Käsitetakomo | on | ei | ei | kemian kortteja ei ole |
-| Virhevihjeet (tyypilliset laskuvirheet) | osassa | ei | ei | kemian sääntöjä ei ole (`virhe_saannot.py`) |
+| Virhevihjeet (tyypilliset laskuvirheet) | osassa | ei | ei | yleiset säännöt toimivat (ke1-7, ke1-8); kemian omia sääntöjä ei ole |
 | Kaavahakemisto, simulaatiogalleria | on | ei | ei | kemian aineisto puuttuu |
 | Haastetehtävät, Esimerkkikoe, Rutiiniharjoitukset | on | ei | ei | sisältö puuttuu |
 | Oppimisen ohjaus (`?ohjaus=1`) | kokeilu | ei | ei | rajattu pois |
@@ -39,7 +39,7 @@ Syy lähes kaikkeen oli sama: komponentit tunnistivat vain `fy`-tunnukset. Kemia
 
 ## Puuttuva sisältö (ei kirjoitettu)
 
-1. Omat itsearvioväitteet (alla ehdotus).
+1. Lukujen ke1-1 ja ke1-2 omat itsearvioväitteet (alla ehdotus).
 2. Käsitekortit KE1 (fi ja en).
 3. Virhevihjeiden säännöt kemian laskuihin (moolimassa, ainemäärä, massaprosentti, konsentraatio).
 4. Äänitteet.
@@ -47,9 +47,11 @@ Syy lähes kaikkeen oli sama: komponentit tunnistivat vain `fy`-tunnukset. Kemia
 6. KE1:n Haastetehtävät, Esimerkkikoe ja Rutiiniharjoitukset.
 7. Palautusryhmät ja arviointisivu, jos kemian töitä halutaan palauttaa.
 
-## Ehdotus: itsearvioväitteet (ei julkaistu)
+## Itsearvioväitteet: ke1-3…ke1-8 lisätty haaraan, ke1-1 ja ke1-2 ehdotus
 
-Sarake "Nyt" näkyy sivulla tämän muutoksen jälkeen (ke1-1 ja ke1-2 haarasta `claude/ke1-1`, c9d43e05, kun #2263 on yhdistetty). Fysiikassa väitteet ovat omia tekstejä (`itsearvio/<kieli>.json`). Jos hyväksyt, ehdotukset lisätään sinne; selkosuomi käyttää silloin suomen väitteitä, kuten fysiikassa.
+Koordinaattorin mukaan opettaja hyväksyi 2026-12-31 näkymän ja lukujen ke1-3…ke1-8 väitteet (rivi B 1239, ei vielä mainissa). Väitteet ovat tiedostoissa `itsearvio/fi.json` ja `en.json`. PR:ää ei yhdistetä ennen kuin rivi on mainissa. Lukujen ke1-1 ja ke1-2 väitteitä ei ole lisätty. Puuttuvan sisällön järjestys: [puuttuva-sisalto.md](puuttuva-sisalto.md).
+
+Sarake "Nyt" näkyy sivulla tämän muutoksen jälkeen (ke1-1 ja ke1-2 haarasta `claude/ke1-1`, c9d43e05, kun #2263 on yhdistetty). Fysiikassa väitteet ovat omia tekstejä (`itsearvio/<kieli>.json`). Selkosuomi käyttää silloin suomen väitteitä, kuten fysiikassa.
 
 | Luku · väite | Nyt | Ehdotus (fi) | Ehdotus (en) |
 |---|---|---|---|
