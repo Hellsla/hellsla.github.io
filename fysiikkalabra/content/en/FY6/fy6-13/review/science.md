@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d4c8105063c3b635
+CONTENT-HASH: 2480d3ab8bcdbe10
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:85 — "charge the capacitor slowly to 300 V, so charging takes seconds" gives slowness as the reason for the time, while the reason is the small power of the sentence before; the paragraph as a whole is right — e.g. "with a small power" for "slowly".
+None.
 
 ## Checked
-- batch delta review: the camera electronics sentence is right (the battery voltage must be raised to reach 300 V), says the same as the Finnish, and agrees with the worked example: 6.75 J, about 3.4 s at 2 W against 1.0 ms. The prompt's new last sentence agrees with the last criterion and the model answer. Simulation not rerun.
+- Batch delta review of the FY6 language pass, content corrections B 1220: rows 65 and 66: the energy QU/2 is proportional to the product of charge and voltage; both double, 11 to 44 microjoules is fourfold.
+- The rest stands on the previous PASS and was not read again.

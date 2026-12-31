@@ -61,7 +61,7 @@
       "choices": [
         {
           "text": "$4\\,\\Omega$:n lasin vesi, koska pienemmän resistanssin läpi virta kulkee helpommin.",
-          "feedback": "Mallissa käy toisin: sarjaankytkennässä molempien vastusten läpi kulkee sama virta $1{,}0\\,\\text{A}$. Vastuksen $4\\,\\Omega$ teho on $4{,}0\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ teho $8{,}0\\,\\text{W}$, joten $8\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
+          "feedback": "Mallissa käy toisin: sarjaankytkennässä molempien vastusten läpi kulkee sama virta $1{,}0\\,\\text{A}$. Vastuksen $4\\,\\Omega$ teho on $4{,}0\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ teho $8{,}0\\,\\text{W}$, joten $8\\,\\Omega$:n lasin vesi lämpenee kaksi kertaa niin nopeasti."
         },
         {
           "text": "$8\\,\\Omega$:n lasin vesi, koska sama virta kulkee molempien läpi ja suurempi resistanssi saa suuremman tehon.",
@@ -70,7 +70,7 @@
         },
         {
           "text": "Molempien lasien vesi lämpenee yhtä nopeasti, koska virta on molemmissa vastuksissa sama.",
-          "feedback": "Virta on todella sama, $1{,}0\\,\\text{A}$, mutta mallin tehot ovat erisuuret: $4{,}0\\,\\text{W}$ ja $8{,}0\\,\\text{W}$. Teho on $P = UI$, ja vastuksen $8\\,\\Omega$ yli on kaksinkertainen jännite, joten siinä muuttuu jokaista coulombia kohti kaksi kertaa enemmän energiaa."
+          "feedback": "Virta on todella sama, $1{,}0\\,\\text{A}$, mutta mallin tehot ovat erisuuret: $4{,}0\\,\\text{W}$ ja $8{,}0\\,\\text{W}$. Teho on $P = UI$, ja vastuksen $8\\,\\Omega$ yli on kaksinkertainen jännite, joten siinä muuttuu jokaista coulombia kohti kaksinkertainen määrä energiaa."
         }
       ]
     },
@@ -93,7 +93,7 @@
         {
           "text": "$4\\,\\Omega$:n lasin vesi, koska molempien yli on sama jännite ja pienemmän resistanssin läpi kulkee suurempi virta.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: vastuksen $4\\,\\Omega$ läpi kulkee $3{,}0\\,\\text{A}$ ja vastuksen $8\\,\\Omega$ läpi $1{,}5\\,\\text{A}$. Tehot ovat $12\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 36\\,\\text{W}$ ja $12\\,\\text{V} \\cdot 1{,}5\\,\\text{A} = 18\\,\\text{W}$, joten $4\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
+          "feedback": "Mallissa käy juuri näin: vastuksen $4\\,\\Omega$ läpi kulkee $3{,}0\\,\\text{A}$ ja vastuksen $8\\,\\Omega$ läpi $1{,}5\\,\\text{A}$. Tehot ovat $12\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 36\\,\\text{W}$ ja $12\\,\\text{V} \\cdot 1{,}5\\,\\text{A} = 18\\,\\text{W}$, joten $4\\,\\Omega$:n lasin vesi lämpenee kaksi kertaa niin nopeasti."
         },
         {
           "text": "Molempien lasien vesi lämpenee yhtä nopeasti, koska molempien vastusten yli on sama jännite.",
@@ -106,8 +106,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse kytkentä, säädä jännitettä ja vastuksia ja käynnistä kello. Seuraa vastusten tehoja ja veden lämpötilaa kummassakin lasissa.",
-      "howto": "Liukusäätimillä asetetaan lähteen jännite $U$ sekä vastukset $R_1$ ja $R_2$, ja *Kytkentä* valitsee, ovatko vastukset sarjassa vai rinnan. *Käynnistä* käynnistää kellon ja *Tauko* pysäyttää sen; *Alusta* palauttaa ajan nollaan ja veden lämpötilaksi $20{,}0\\,{}^\\circ\\text{C}$. *Nopeus* muuttaa vain sitä, kuinka nopeasti simuloitu aika kuluu. Violetit nuolet ovat virtaa sovitussa suunnassa plusnavalta miinusnavalle. Kierukka hehkuu sitä kirkkaammin, mitä suurempi sen teho on, ja oranssi palkki lasin alla on tehon mittakaavassa: täysi palkki on $72\\,\\text{W}$. Lämpömittarin punainen pylväs ja veden sävy näyttävät lämpötilan. Ajo pysähtyy, kun jommankumman lasin vesi on $80\\,{}^\\circ\\text{C}$.",
-      "model": "Jännitelähde on ideaalinen eli sen napojen välinen jännite on aina $U$, eikä johtimilla ole resistanssia. Vastusten resistanssit pysyvät vakioina, vaikka ne lämpenevät. Kummassakin lasissa on $0{,}10\\,\\text{kg}$ vettä, ja koko vastuksen sähköenergia lämmittää vettä: lämpöhäviöt ympäristöön, lasin ja kierukan lämpeneminen jätetään huomiotta. Siksi lämpötila nousee tasaisesti. Todellisessa lasissa nousu hidastuisi, kun vesi lämpenee ja luovuttaa enemmän lämpöä ympäristöön. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
+      "howto": "Liukusäätimillä asetetaan lähteen jännite $U$ sekä vastukset $R_1$ ja $R_2$, ja *Kytkentä* valitsee, ovatko vastukset sarjassa vai rinnan. *Käynnistä* käynnistää kellon ja *Tauko* pysäyttää sen; *Alusta* palauttaa ajan nollaan ja veden lämpötilaksi $20{,}0\\,{}^\\circ\\text{C}$. *Nopeus* muuttaa vain sitä, kuinka nopeasti simuloitu aika kuluu. Violetit nuolet näyttävät virran sovitussa suunnassa plusnavalta miinusnavalle. Kierukka hehkuu sitä kirkkaammin, mitä suurempi sen teho on, ja oranssi palkki lasin alla näyttää tehon: täysi palkki vastaa tehoa $72\\,\\text{W}$. Lämpömittarin punainen pylväs ja veden sävy näyttävät lämpötilan. Ajo pysähtyy, kun jommankumman lasin vesi on $80\\,{}^\\circ\\text{C}$.",
+      "model": "Jännitelähde on ideaalinen eli sen napojen välinen jännite on aina $U$, eikä johtimilla ole resistanssia. Vastusten resistanssit pysyvät vakioina, vaikka ne lämpenevät. Kummassakin lasissa on $0{,}10\\,\\text{kg}$ vettä, ja kaikki vastuksessa muuttuva sähköenergia lämmittää vettä: lämpöhäviöt ympäristöön sekä lasin ja kierukan lämpeneminen jätetään huomiotta. Siksi lämpötila nousee tasaisesti. Todellisessa lasissa nousu hidastuisi, kun vesi lämpenee ja luovuttaa enemmän lämpöä ympäristöön. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Sarjaankytkennässä virta on $I = U : (R_1 + R_2)$, ja vastusten jännitteet ovat $U_1 = R_1 I$ ja $U_2 = R_2 I$. Rinnankytkennässä kummankin vastuksen yli on $U$, virrat ovat $I_1 = U : R_1$ ja $I_2 = U : R_2$, ja lähteen virta on $I = I_1 + I_2$. Kummankin vastuksen teho on sen jännite kertaa virta, $P_1 = U_1 I_1$, ja lähteen teho on $P = UI$. Kun kello käy ajan $\\Delta t$, lasin veden lämpötila nousee\n\n$$\\Delta T = \\frac{P_1 \\Delta t}{c m}$$\n\nmissä $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$ ja $m = 0{,}10\\,\\text{kg}$. Energia on $E_1 = P_1 t$."
     },
     {
@@ -115,7 +115,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: tehot sarjaankytkennässä",
-      "intro": "Testaa ennuste 1. Vastukset ovat sarjassa, lähteen jännite on $12\\,\\text{V}$ ja $R_1 = 4\\,\\Omega$; muuta vain vastusta $R_2$. Kirjaa arvot ainakin kahdella resistanssilla, esimerkiksi $4\\,\\Omega$, $8\\,\\Omega$ ja $16\\,\\Omega$, ja käynnistä kello nähdäksesi, kumpi lasi lämpenee nopeammin. Kumpi vastus saa suuremman tehon?",
+      "intro": "Testaa ennuste 1. Vastukset ovat sarjassa, lähteen jännite on $12\\,\\text{V}$ ja $R_1 = 4\\,\\Omega$; muuta vain vastusta $R_2$. Kirjaa arvot ainakin kahdella resistanssilla, esimerkiksi $4\\,\\Omega$, $8\\,\\Omega$ ja $16\\,\\Omega$, ja käynnistä kello. Katso, kumman lasin vesi lämpenee nopeammin. Kumpi vastus saa suuremman tehon?",
       "initial": {
         "U": 12,
         "R1": 4,
@@ -240,11 +240,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: kumpi vastus sai suuremman tehon sarjaankytkennässä ja kumpi rinnankytkennässä? Mikä suure oli kummassakin kytkennässä vastuksille yhteinen, ja miten se selittää tuloksen? Miten vastusten tehot liittyvät lähteen tehoon? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Sarjaankytkennässä suurempi resistanssi sai suuremman tehon: kun $R_2 = 8\\,\\Omega$, virta oli molemmissa $1{,}0\\,\\text{A}$ ja tehot $P_1 = 4{,}0\\,\\text{W}$ ja $P_2 = 8{,}0\\,\\text{W}$. Yhteinen suure oli virta, joten samalla virralla suuremman resistanssin vastus sai suuremman tehon $P = RI^2$ ($P_2 > P_1$ joka rivillä, jossa $R_2 > R_1$), ja sen yli oli suurempi jännite. Kun $R_2$ kasvoi, koko piirin resistanssi kasvoi ja yhteinen virta pieneni, joten $P_2$ ei kasvanut koko ajan. Rinnankytkennässä pienempi resistanssi sai suuremman tehon: kun $R_2 = 8\\,\\Omega$, tehot olivat $P_1 = 36\\,\\text{W}$ ja $P_2 = 18\\,\\text{W}$. Yhteinen suure oli jännite $12\\,\\text{V}$, joten pienempi resistanssi sai suuremman virran ja teho $P = U^2 : R$ pieneni resistanssin kasvaessa. Kummassakin kytkennässä vastusten tehot olivat yhteensä lähteen teho, esimerkiksi $36\\,\\text{W} + 18\\,\\text{W} = 54\\,\\text{W}$. Arvot ovat mallin laskemia: mallissa lähteellä ja johtimilla ei ole resistanssia.",
       "criteria": [
-        "Vastaus kertoo, että sarjaankytkennässä suuremman resistanssin vastus sai suuremman tehon, ja perustelee sen taulukon luvuilla.",
-        "Vastaus kertoo, että rinnankytkennässä pienemmän resistanssin vastus sai suuremman tehon, ja perustelee sen taulukon luvuilla.",
-        "Vastaus nimeää yhteisen suureen: sarjaankytkennässä virran ja rinnankytkennässä jännitteen.",
-        "Vastaus kertoo, että vastusten tehot ovat yhteensä lähteen teho.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin, että sarjaankytkennässä suuremman resistanssin vastus sai suuremman tehon, ja perustelin sen taulukon luvuilla.",
+        "Kerroin, että rinnankytkennässä pienemmän resistanssin vastus sai suuremman tehon, ja perustelin sen taulukon luvuilla.",
+        "Nimesin yhteisen suureen: sarjaankytkennässä virran ja rinnankytkennässä jännitteen.",
+        "Kerroin, että vastusten tehot ovat yhteensä lähteen teho.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -326,7 +326,7 @@
           "feedback": "Käytit tehona osamäärää $U : R$, joka on virta $5{,}0\\,\\text{A}$, ei teho. Teho on $P = UI = 12\\,\\text{V} \\cdot 5{,}0\\,\\text{A} = 60\\,\\text{W}$."
         }
       ],
-      "solution": "**Annettu:** akun jännite $U = 12\\,\\text{V}$, resistanssi $R = 2{,}4\\,\\Omega$, veden massa $m = 0{,}40\\,\\text{kg}$, lämpötilat $20\\,{}^\\circ\\text{C}$ ja $100\\,{}^\\circ\\text{C}$, veden ominaislämpökapasiteetti $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$\n\n**Kysytty:** lämmitysaika $t$ minuutteina\n\n**Periaate:** Vastuksen yli on koko akun jännite, joten Joulen lain mukaan sen teho on $P = U^2 : R$. Koska koko sähköenergia lämmittää vettä eikä olomuoto muutu ennen kiehumispistettä, vastuksessa muuttuva energia $Pt$ on yhtä suuri kuin veden lämpenemiseen tarvittava energia $cm\\Delta T$.\n\n**Kaava:** $Pt = cm\\Delta T$ ja $P = \\dfrac{U^2}{R}$, joten $t = \\dfrac{cm\\Delta T}{P}$\n\n**Muunnokset:** Lämpötilan muutos on $\\Delta T = 100\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C} = 80\\,\\text{K}$, sillä muutos on sama celsiusasteina ja kelvineinä. Lopuksi $1\\,\\text{min} = 60\\,\\text{s}$.\n\n**Sijoitus:** $P = \\dfrac{(12\\,\\text{V})^2}{2{,}4\\,\\Omega} = 60\\,\\text{W}$ ja $cm\\Delta T = 4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}} \\cdot 0{,}40\\,\\text{kg} \\cdot 80\\,\\text{K} = 134\\,080\\,\\text{J}$, joten $t = \\dfrac{134\\,080\\,\\text{J}}{60\\,\\text{W}} = 2234{,}7\\,\\text{s} = 37{,}2\\,\\text{min}$\n\n**Vastaus:** noin $37\\,\\text{min}$, kaksi merkitsevää numeroa kuten resistanssissa $2{,}4\\,\\Omega$ ja massassa $0{,}40\\,\\text{kg}$.\n\n**Järkevyys:** Keittimen teho $60\\,\\text{W}$ on vain noin kolmaskymmenesosa kodin $2000\\,\\text{W}$:n vedenkeittimen tehosta, joka keittäisi saman veden noin minuutissa. Puolen tunnin luokkaa oleva aika on siis odotettu. Todellisuudessa osa energiasta siirtyy ympäristöön, joten aika olisi vielä pidempi."
+      "solution": "**Annettu:** akun jännite $U = 12\\,\\text{V}$, resistanssi $R = 2{,}4\\,\\Omega$, veden massa $m = 0{,}40\\,\\text{kg}$, lämpötilat $20\\,{}^\\circ\\text{C}$ ja $100\\,{}^\\circ\\text{C}$, veden ominaislämpökapasiteetti $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$\n\n**Kysytty:** lämmitysaika $t$ minuutteina\n\n**Periaate:** Vastuksen yli on koko akun jännite, joten Joulen lain mukaan sen teho on $P = U^2 : R$. Koska koko sähköenergia lämmittää vettä eikä olomuoto muutu ennen kiehumispistettä, vastuksessa muuttuva energia $Pt$ on yhtä suuri kuin veden lämpenemiseen tarvittava energia $cm\\Delta T$.\n\n**Kaava:** $Pt = cm\\Delta T$ ja $P = \\dfrac{U^2}{R}$, joten $t = \\dfrac{cm\\Delta T}{P}$\n\n**Muunnokset:** Lämpötilan muutos on $\\Delta T = 100\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C} = 80\\,\\text{K}$, sillä muutos on sama celsiusasteina ja kelvineinä. Lopuksi $1\\,\\text{min} = 60\\,\\text{s}$.\n\n**Sijoitus:** $P = \\dfrac{(12\\,\\text{V})^2}{2{,}4\\,\\Omega} = 60\\,\\text{W}$ ja $cm\\Delta T = 4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}} \\cdot 0{,}40\\,\\text{kg} \\cdot 80\\,\\text{K} = 134\\,080\\,\\text{J}$, joten $t = \\dfrac{134\\,080\\,\\text{J}}{60\\,\\text{W}} = 2234{,}7\\,\\text{s} = 37{,}2\\,\\text{min}$\n\n**Vastaus:** noin $37\\,\\text{min}$, kaksi merkitsevää numeroa kuten resistanssissa $2{,}4\\,\\Omega$ ja massassa $0{,}40\\,\\text{kg}$.\n\n**Järkevyys:** Keittimen teho $60\\,\\text{W}$ on vain noin kolmaskymmenesosa kodin $2000\\,\\text{W}$:n vedenkeittimen tehosta. Kodin keitin kuumentaisi saman veden noin minuutissa. Puolen tunnin luokkaa oleva aika on siis odotettu. Todellisuudessa osa energiasta siirtyy ympäristöön, joten aika olisi vielä pidempi."
     },
     {
       "id": "harjoitukset",
@@ -344,11 +344,11 @@
         {
           "text": "$40\\,\\text{W}$:n lampun, koska samalla jännitteellä pienempi teho tarkoittaa suurempaa resistanssia.",
           "correct": true,
-          "feedback": "Oikein. Kun jännite on sama, $P = U^2 : R$, joten $R = U^2 : P$. Lampun $40\\,\\text{W}$ resistanssi on noin $1300\\,\\Omega$ ja lampun $100\\,\\text{W}$ noin $530\\,\\Omega$: suurempi resistanssi päästää läpi pienemmän virran."
+          "feedback": "Oikein. Kun jännite on sama, $P = U^2 : R$, joten $R = U^2 : P$. $40\\,\\text{W}$:n lampun resistanssi on noin $1300\\,\\Omega$ ja $100\\,\\text{W}$:n lampun noin $530\\,\\Omega$: suurempi resistanssi päästää läpi pienemmän virran."
         },
         {
           "text": "$100\\,\\text{W}$:n lampun, koska suurempi teho syntyy suuremmasta resistanssista.",
-          "feedback": "Teho kasvaa resistanssin mukana vain, kun virta on sama. Verkkoon kytketyillä lampuilla on sama jännite, joten $R = U^2 : P$: lampun $100\\,\\text{W}$ resistanssi on noin $530\\,\\Omega$ ja lampun $40\\,\\text{W}$ noin $1300\\,\\Omega$."
+          "feedback": "Teho kasvaa resistanssin mukana vain, kun virta on sama. Verkkoon kytketyillä lampuilla on sama jännite, joten $R = U^2 : P$: $100\\,\\text{W}$:n lampun resistanssi on noin $530\\,\\Omega$ ja $40\\,\\text{W}$:n lampun noin $1300\\,\\Omega$."
         },
         {
           "text": "Resistanssit ovat yhtä suuret, koska molempien lamppujen yli on sama jännite.",
@@ -361,7 +361,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Jatkojohdon lämpeneminen",
-      "prompt": "Jatkojohdon kahden johtimen yhteinen resistanssi on $0{,}20\\,\\Omega$. Johdon kautta kulkee virta $8{,}0\\,\\text{A}$ lämpöpuhaltimeen. Kuinka suuri teho muuttuu johdossa sisäenergiaksi? Vastaa watteina.",
+      "prompt": "Jatkojohdon kahden johtimen yhteinen resistanssi on $0{,}20\\,\\Omega$. Johdon kautta kulkee virta $8{,}0\\,\\text{A}$ lämpöpuhaltimeen. Kuinka suurella teholla sähköenergiaa muuttuu johdossa sisäenergiaksi? Vastaa watteina.",
       "answer": 12.8,
       "unit": "W",
       "tolerance": 0.02,
@@ -380,7 +380,7 @@
           "feedback": "Jaoit virran neliön resistanssilla. Joulen laki on $P = RI^2$: resistanssi kerrotaan virran neliöllä."
         }
       ],
-      "solution": "**Annettu:** johdon resistanssi $R = 0{,}20\\,\\Omega$, virta $I = 8{,}0\\,\\text{A}$\n\n**Kysytty:** johdossa sisäenergiaksi muuttuva teho $P$ watteina\n\n**Periaate:** Johdossa on resistanssia, joten Joulen lain mukaan siinä muuttuu sähköenergiaa sisäenergiaksi. Johdon läpi kulkeva virta tunnetaan, joten teho lasketaan muodosta $P = RI^2$.\n\n**Kaava:** $P = RI^2$\n\n**Muunnokset:** Ei tarvita: $\\Omega \\cdot \\text{A}^2 = \\text{V} \\cdot \\text{A} = \\text{W}$.\n\n**Sijoitus:** $P = 0{,}20\\,\\Omega \\cdot (8{,}0\\,\\text{A})^2 = 0{,}20\\,\\Omega \\cdot 64\\,\\text{A}^2 = 12{,}8\\,\\text{W}$\n\n**Vastaus:** noin $13\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa ja virrassa.\n\n**Järkevyys:** Puhaltimen teho on noin $230\\,\\text{V} \\cdot 8{,}0\\,\\text{A} \\approx 1800\\,\\text{W}$, joten johtoon menee alle prosentti. Teho jakautuu metrien matkalle, joten johto lämpenee vain vähän. Jos johto on kelalla, siitä siirtyy energiaa lämpönä ympäristöön huonosti, ja johto voi kuumentua vaarallisesti."
+      "solution": "**Annettu:** johdon resistanssi $R = 0{,}20\\,\\Omega$, virta $I = 8{,}0\\,\\text{A}$\n\n**Kysytty:** teho $P$, jolla sähköenergiaa muuttuu johdossa sisäenergiaksi, watteina\n\n**Periaate:** Johdossa on resistanssia, joten Joulen lain mukaan siinä muuttuu sähköenergiaa sisäenergiaksi. Johdon läpi kulkeva virta tunnetaan, joten teho lasketaan muodosta $P = RI^2$.\n\n**Kaava:** $P = RI^2$\n\n**Muunnokset:** Ei tarvita: $\\Omega \\cdot \\text{A}^2 = \\text{V} \\cdot \\text{A} = \\text{W}$.\n\n**Sijoitus:** $P = 0{,}20\\,\\Omega \\cdot (8{,}0\\,\\text{A})^2 = 0{,}20\\,\\Omega \\cdot 64\\,\\text{A}^2 = 12{,}8\\,\\text{W}$\n\n**Vastaus:** noin $13\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa ja virrassa.\n\n**Järkevyys:** Puhaltimen teho on noin $230\\,\\text{V} \\cdot 8{,}0\\,\\text{A} \\approx 1800\\,\\text{W}$, joten johtoon menee alle prosentti. Teho jakautuu metrien matkalle, joten johto lämpenee vain vähän. Jos johto on kelalla, siitä siirtyy energiaa lämpönä ympäristöön huonosti, ja johto voi kuumentua vaarallisesti."
     },
     {
       "id": "tarkistus-3",
@@ -389,12 +389,12 @@
       "title": "3. Selitä paahtimen ilmiö",
       "optional": true,
       "prompt": "Selitä Joulen lain avulla alun kysymys: miksi leivänpaahtimen vastuslangat hehkuvat, mutta paahtimen johto pysyy viileänä, vaikka molempien läpi kulkee sama virta?",
-      "model": "Vastuslangat ja johto ovat sarjassa, joten niiden läpi kulkee sama virta. Joulen lain $P = RI^2$ mukaan sisäenergiaksi muuttuva teho on silloin verrannollinen resistanssiin. Vastuslangan resistanssi on kymmeniä ohmeja, johdon kuparijohtimien vain sadasosia ohmista, joten johtoon tulee paljon pienempi teho kuin vastuslankaan: esimerkiksi $59\\,\\Omega : 0{,}050\\,\\Omega \\approx 1200$ -kertainen resistanssien suhde tarkoittaa yli tuhat kertaa pienempää tehoa. Lisäksi johdon pieni teho jakautuu metrien matkalle, ja johdosta siirtyy energiaa lämpönä ympäristöön jo, kun se on hieman lämmennyt. Vastuslanka sen sijaan lämpenee, kunnes se luovuttaa lämpöä yhtä nopeasti kuin siihen tulee sähköenergiaa, ja se tapahtuu vasta hehkulämpötilassa.",
+      "model": "Vastuslangat ja johto ovat sarjassa, joten niiden läpi kulkee sama virta. Joulen lain $P = RI^2$ mukaan teho, jolla sähköenergiaa muuttuu sisäenergiaksi, on silloin verrannollinen resistanssiin. Vastuslangan resistanssi on kymmeniä ohmeja, johdon kuparijohtimien vain sadasosia ohmista, joten johtoon tulee paljon pienempi teho kuin vastuslankaan: esimerkiksi $59\\,\\Omega : 0{,}050\\,\\Omega \\approx 1200$ -kertainen resistanssien suhde tarkoittaa, että johdon teho on alle tuhannesosa vastuslangan tehosta. Lisäksi johdon pieni teho jakautuu metrien matkalle, ja johdosta siirtyy energiaa lämpönä ympäristöön jo, kun se on hieman lämmennyt. Vastuslanka sen sijaan lämpenee, kunnes se luovuttaa lämpöä yhtä nopeasti kuin siihen tulee sähköenergiaa, ja se tapahtuu vasta hehkulämpötilassa.",
       "criteria": [
-        "Vastaus kertoo, että vastuslangat ja johto ovat sarjassa ja niiden virta on sama.",
-        "Vastaus käyttää Joulen lakia $P = RI^2$: samalla virralla suurempi resistanssi saa suuremman tehon.",
-        "Vastaus vertaa resistansseja: vastuslangan resistanssi on paljon suurempi kuin johdon.",
-        "Vastaus selittää, että lämpötila tasaantuu, kun lämpöä siirtyy ympäristöön yhtä nopeasti kuin sähköenergiaa tulee."
+        "Kerroin, että vastuslangat ja johto ovat sarjassa ja niiden virta on sama.",
+        "Käytin Joulen lakia $P = RI^2$: samalla virralla suurempi resistanssi saa suuremman tehon.",
+        "Vertasin resistansseja: vastuslangan resistanssi on paljon suurempi kuin johdon.",
+        "Selitin, että lämpötila tasaantuu, kun lämpöä siirtyy ympäristöön yhtä nopeasti kuin sähköenergiaa tulee."
       ]
     },
     {

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1ea1ab318c1e1a26
+CONTENT-HASH: 835f3b163ab71f15
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: the prompt's new last sentence agrees with the criterion on model values and the model answer's end. Experiment 2 is marked core: the conclusion's charge, equal-forces, sign and field-line criteria need it, so this is right. Recomputed 3,99, 0,999, 0,250 and 2,00 mN from Coulomb's law. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: Part A rows 39 and 40: each ball has 5.0 nC, and each ball receives 1.0e11 electrons; both match the solutions.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The other rows of this item were judged in the first round of the batch; the rest stands on the previous PASS and was not read again.

@@ -109,16 +109,16 @@ The line has been extended as a dashed line to the vertical axis so that the poi
 
 ### c)
 **Given:** $E = 4.60\,\text{V}$, $R_\text{int} = 1.2\,\Omega$ and the external resistor $R = 8.0\,\Omega$
-**Find:** the power $P$ transferred to the resistor and the fraction of the whole electric power of the battery that is transferred as heat in the internal resistance of the battery
+**Find:** the power $P$ transferred to the resistor and the fraction of the whole electric power of the battery that becomes internal energy in the internal resistance of the battery
 **Principle:** In the circuit the battery, the internal resistance and the resistor are in series, so the same current flows through all of them.
 
 According to the loop rule the source voltage is divided between the internal resistance and the resistor: $E - R_\text{int} I - R I = 0$.
 
-Electric power is transferred as heat both in the resistor and inside the battery, and the whole power of the battery is the sum of these, $E I$.
+Electrical energy becomes internal energy both in the resistor and inside the battery, and the whole power of the battery is the sum of these powers, $E I$.
 **Formula:** $$\begin{aligned} E - R_\text{int} I - R I &= 0 \\ I &= \dfrac{E}{R + R_\text{int}} \\ P &= UI \\ &= R I \cdot I \\ &= R I^2 \\ P_\text{int} &= R_\text{int} I^2 \\ \dfrac{P_\text{int}}{P + P_\text{int}} &= \dfrac{R_\text{int} I^2}{R I^2 + R_\text{int} I^2} \\ &= \dfrac{R_\text{int}}{R + R_\text{int}} \end{aligned}$$
 **Conversions:** Not needed, all quantities are in base units.
 **Substitution:** $I = \dfrac{4.60\,\text{V}}{8.0\,\Omega + 1.2\,\Omega} = \dfrac{4.60\,\text{V}}{9.2\,\Omega} = 0.50\,\text{A}$, $P = 8.0\,\Omega \cdot (0.50\,\text{A})^2 = 2.0\,\text{W}$ and $P_\text{int} = 1.2\,\Omega \cdot (0.50\,\text{A})^2 = 0.30\,\text{W}$. The fraction is $\dfrac{0.30\,\text{W}}{2.0\,\text{W} + 0.30\,\text{W}} = 0.13$.
-**Answer:** The power transferred to the resistor is $P \approx 2.0\,\text{W}$, and about $13\,\%$ of the electric power of the battery is transferred as heat inside the battery. The result is given to two significant figures like the initial data.
+**Answer:** The power transferred to the resistor is $P \approx 2.0\,\text{W}$, and about $13\,\%$ of the electric power of the battery becomes internal energy inside the battery. The result is given to two significant figures like the initial data.
 **Reasonableness:** The terminal voltage is $R I = 4.0\,\text{V}$, which is the same as $$\begin{aligned} &E - R_\text{int} I \\ &= 4.60\,\text{V} - 0.60\,\text{V} \end{aligned}$$, and on the graph the voltage at a current of $0.50\,\text{A}$ is about $4.0\,\text{V}$.
 
 Since the external resistance is almost seven times the internal resistance, only a small part of the power stays inside the battery.
@@ -178,7 +178,7 @@ Then the total resistance is the sum of the resistance of the cable and the equi
 **Conversions:** Not needed.
 **Substitution:** $$\begin{aligned} U_\text{L} &= 12.0\,\text{V} - 0.80\,\Omega \cdot 2.5\,\text{A} \\ &= 12.0\,\text{V} - 2.0\,\text{V} \\ &= 10.0\,\text{V} \end{aligned}$$ and $P_\text{A} = \dfrac{(10.0\,\text{V})^2}{6.0\,\Omega} = 16.7\,\text{W}$
 **Answer:** $P_\text{A} \approx 17\,\text{W}$, about $70\,\%$ of the rated $24\,\text{W}$, two significant figures as in the initial data ($0.80\,\Omega$, $24\,\text{W}$, $12\,\text{V}$).
-**Reasonableness:** The lamp shines dimmer than at the rated voltage, because its voltage is only $10.0\,\text{V}$. Check: the power of lamp B is $\dfrac{(10.0\,\text{V})^2}{12\,\Omega} = 8.3\,\text{W}$ and the heat transferred to the cable is $0.80\,\Omega \cdot (2.5\,\text{A})^2 = 5.0\,\text{W}$.
+**Reasonableness:** The lamp shines dimmer than at the rated voltage, because its voltage is only $10.0\,\text{V}$. Check: the power of lamp B is $\dfrac{(10.0\,\text{V})^2}{12\,\Omega} = 8.3\,\text{W}$ and the power at which electrical energy becomes internal energy of the cable is $0.80\,\Omega \cdot (2.5\,\text{A})^2 = 5.0\,\text{W}$.
 
 The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &= 30\,\text{W} \end{aligned}$$ is equal to the power of the battery bank, $12.0\,\text{V} \cdot 2.5\,\text{A} = 30\,\text{W}$.
 
@@ -189,7 +189,7 @@ The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &= 
 
 *Brightness.* The smaller current reduces the voltage drop in the cable: $0.80\,\Omega \cdot 1.76\,\text{A} \approx 1.4\,\text{V}$, previously $2.0\,\text{V}$. A larger voltage $U_\text{A} \approx 10.6\,\text{V}$ is therefore left for lamp A, and its power is $\dfrac{(10.6\,\text{V})^2}{6.0\,\Omega} \approx 18.7\,\text{W}$, previously $16.7\,\text{W}$. So lamp A shines brighter, although nothing changed in its own branch.
 
-*Cable.* The power transferred to the cable as heat is $$\begin{aligned} R_\text{cable} I^2 &= 0.80\,\Omega \cdot (1.76\,\text{A})^2 \\ &\approx 2.5\,\text{W} \end{aligned}$$, previously $5.0\,\text{W}$. So the cable warms up less, because the power depends on the square of the current.
+*Cable.* The power at which electrical energy becomes internal energy of the cable is $$\begin{aligned} R_\text{cable} I^2 &= 0.80\,\Omega \cdot (1.76\,\text{A})^2 \\ &\approx 2.5\,\text{W} \end{aligned}$$, previously $5.0\,\text{W}$. So the cable warms up less, because the power depends on the square of the current.
 
 *Conclusion.* Lamps connected in parallel are independent of each other only if the voltage across them stays constant. The resistance of the cable makes the lamps slightly dependent on each other: if the resistance of the cable were zero, the brightness of lamp A would not change at all.
 
@@ -207,7 +207,7 @@ The current exceeds both the rated current of the fuse, $3.15\,\text{A}$, and th
 The voltage of the lamps is $R_\text{par} I = 2.0\,\Omega \cdot 4.3\,\text{A} \approx 8.6\,\text{V}$, so they shine dimmer than before.
 
 The fuse is chosen to protect the weakest part of the circuit, the cable: its rated current is lower than the permitted current of the cable, so that the cable does not warm up dangerously before the circuit is broken.
-**Reasonableness:** The third lamp reduces the resistance of the parallel connection from $4.0\,\Omega$ to $2.0\,\Omega$, so the current must increase from $2.5\,\text{A}$. As long as the fuse has not blown, $0.80\,\Omega \cdot (4.3\,\text{A})^2 \approx 15\,\text{W}$ is transferred to the cable as heat, almost three times the earlier $5.0\,\text{W}$.
+**Reasonableness:** The third lamp reduces the resistance of the parallel connection from $4.0\,\Omega$ to $2.0\,\Omega$, so the current must increase from $2.5\,\text{A}$. As long as the fuse has not blown, electrical energy becomes internal energy of the cable at a power of $0.80\,\Omega \cdot (4.3\,\text{A})^2 \approx 15\,\text{W}$, almost three times the earlier $5.0\,\text{W}$.
 
 The resistances of the lamps were calculated from the rated values, so the result is an estimate.
 

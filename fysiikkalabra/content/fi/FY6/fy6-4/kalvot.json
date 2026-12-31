@@ -37,7 +37,7 @@
      "p": "Miten kytkentätapa vaikuttaa?"
     }
    ],
-   "notes": "Kerää oppilaiden selitykset. Niihin palataan kalvolla, jossa komponentti katkeaa."
+   "notes": "Kerää opiskelijoiden selitykset. Niihin palataan kalvolla, jossa komponentti katkeaa."
   },
   {
    "type": "ennusta",
@@ -89,7 +89,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Pelkällä $R_1$:llä ihanteellisesta paristosta lähtee $60\\,\\text{mA}$. Sen rinnalle kytketään $R_2 = 100\\,\\Omega$.",
+     "p": "Pelkällä $R_1$:llä ideaalisesta paristosta lähtee $60\\,\\text{mA}$. Sen rinnalle kytketään $R_2 = 100\\,\\Omega$.",
      "f": false
     },
     {
@@ -188,7 +188,7 @@
      "f": false
     }
    ],
-   "notes": "Ihanteellinen paristo, johtimien resistanssi jätetään huomiotta."
+   "notes": "Ideaalinen paristo, johtimien resistanssi jätetään huomiotta."
   },
   {
    "type": "pohdi",
@@ -231,7 +231,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "**Kokonaisresistanssi** $R$: resistanssi yhdellä vastuksella, josta paristo antaa saman virran, $U = RI$.",
+     "p": "**Kokonaisresistanssi** $R$: sen vastuksen resistanssi, jolla kytkentä voidaan korvata niin, että pariston virta ei muutu, $U = RI$.",
      "f": false
     },
     {
@@ -404,7 +404,7 @@
      "f": false
     }
    ],
-   "notes": "Paristoa pidetään ihanteellisena, ja johtimien resistanssi jätetään huomiotta. Anna oppilaiden merkitä rinnakkaisosa ensin."
+   "notes": "Paristoa pidetään ideaalisena, ja johtimien resistanssi jätetään huomiotta. Anna opiskelijoiden merkitä rinnakkaisosa ensin."
   },
   {
    "type": "ratkaisu", "pen": true,

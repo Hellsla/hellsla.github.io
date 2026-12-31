@@ -16,7 +16,7 @@
 **Muunnokset:** Tulos watteina muunnetaan kilowateiksi: $1\,\text{W} = 0{,}001\,\text{kW}$.
 **Sijoitus:** $P = 230\,\text{V} \cdot 8{,}0\,\text{A} = 1840\,\text{W} \approx 1{,}8\,\text{kW}$
 **Vastaus:** $1{,}8\,\text{kW}$, kaksi merkitsevää numeroa kuten virrassa $8{,}0\,\text{A}$.
-**Järkevyys:** Teho on samaa suuruusluokkaa kuin vedenkeittimen teho, mutta lataus kestää tunteja. $40\,\text{kWh}$:n lataukseen kuluisi tällä teholla yli $21\,\text{h}$, joten pistorasialataus sopii lähinnä satunnaiseen käyttöön, kuten mökille. Tavallisesta pistorasiasta ladataan enintään $8\,\text{A}$:n virralla, ja pistorasian on oltava hyväkuntoinen, koska pitkä suuri virta lämmittää liitoksia.
+**Järkevyys:** Teho on samaa suuruusluokkaa kuin vedenkeittimen teho, mutta lataus kestää tunteja. $40\,\text{kWh}$:n lataukseen kuluisi tällä teholla yli $21\,\text{h}$, joten pistorasialataus sopii lähinnä satunnaiseen käyttöön, kuten mökille. Tavallisesta pistorasiasta ladataan enintään $8\,\text{A}$:n virralla, ja pistorasian on oltava hyväkuntoinen, koska pitkään jatkuva suuri virta lämmittää liitoksia.
 
 ## fy6-16-L1-03
 **Annettu:** teho $P = 11\,\text{kW}$, kolme vaihetta, vaihejännite $U = 230\,\text{V}$
@@ -36,7 +36,7 @@
 **Muunnokset:** $a = 14\,\text{snt/kWh} = 14 \cdot 0{,}01\,\text{€/kWh} = 0{,}14\,\text{€/kWh}$
 **Sijoitus:** $K = 0{,}14\,\text{€/kWh} \cdot 45\,\text{kWh} = 6{,}30\,\text{€}$
 **Vastaus:** $6{,}3\,\text{€}$, kaksi merkitsevää numeroa kuten energiassa $45\,\text{kWh}$ ja hinnassa $14\,\text{snt/kWh}$.
-**Järkevyys:** Sentteinä $45 \cdot 14\,\text{snt} = 630\,\text{snt}$. Kymmenellä sentillä hinta olisi $4{,}50\,\text{€}$ ja viidellätoista $6{,}75\,\text{€}$, joten tulos on niiden välissä lähellä jälkimmäistä.
+**Järkevyys:** Sentteinä $45 \cdot 14\,\text{snt} = 630\,\text{snt}$. Jos kilowattitunti maksaisi kymmenen senttiä, kustannus olisi $4{,}50\,\text{€}$, ja jos viisitoista senttiä, $6{,}75\,\text{€}$, joten tulos on niiden välissä lähellä jälkimmäistä.
 
 ## fy6-16-L1-05
 **Annettu:** verkosta otettu energia $W_\text{verkko} = 50\,\text{kWh}$, akkuun varastoitunut energia $W_\text{akku} = 44\,\text{kWh}$
@@ -51,7 +51,7 @@
 ## fy6-16-L2-01
 **Annettu:** kuvaajasta luetut tehot ja ajat
 **Kysytty:** verkosta otettu energia $W_\text{verkko}$ kilowattitunteina
-**Periaate:** Kun teho on vakio, energia on teho kertaa aika. Kuvaajassa teho on kahdessa vakiotehoisessa jaksossa, joten energia on kahden suorakulmion pinta-alojen summa.
+**Periaate:** Kun teho on vakio, energia on teho kertaa aika. Kuvaajassa on kaksi jaksoa, joissa teho on vakio, joten energia on kahden suorakulmion pinta-alojen summa.
 **Kuvaajan lukeminen:** Ensimmäisessä jaksossa teho on $P_1 = 11\,\text{kW}$ ajan $0\text{–}2{,}0\,\text{h}$, joten $t_1 = 2{,}0\,\text{h}$. Toisessa jaksossa teho on $P_2 = 5{,}5\,\text{kW}$ ajan $2{,}0\text{–}3{,}0\,\text{h}$, joten $t_2 = 1{,}0\,\text{h}$. Sen jälkeen teho on nolla.
 **Kaava:** $$\begin{aligned} W_1 &= P_1 t_1 \\ W_2 &= P_2 t_2 \\ W_\text{verkko} &= W_1 + W_2 \\ W_\text{verkko} &= P_1 t_1 + P_2 t_2 \end{aligned}$$
 **Muunnokset:** Ei tarvita: kilowateilla ja tunneilla energia saadaan suoraan kilowattitunteina.
@@ -62,7 +62,7 @@
 ## fy6-16-L2-02
 **Annettu:** $U = 230\,\text{V}$, $I = 16\,\text{A}$, yksi vaihe, akun energia $60\,\text{kWh}$, varaustaso $20\,\% \to 80\,\%$, $\eta = 90\,\%$
 **Kysytty:** latausaika $t$ tunteina
-**Periaate:** Akkuun pitää siirtää $60\,\%$ sen energiasta. Teho on vakio, joten verkosta otettu energia on teho kertaa aika, ja akkuun siitä varastoituu hyötysuhteen osuus. Yksivaiheisen aseman teho on jännite kertaa virta.
+**Periaate:** Akkuun pitää siirtää $60\,\%$ sen energiasta. Teho on vakio, joten verkosta otettu energia on teho kertaa aika, ja akkuun siitä varastoituu hyötysuhteen mukainen osuus. Yksivaiheisen aseman teho on jännite kertaa virta.
 **Kaava:** $$\begin{aligned} \eta &= \dfrac{W_\text{akku}}{W_\text{verkko}} \\ W_\text{verkko} &= Pt \\ P &= UI \\ W_\text{akku} &= \eta U I t \\ t &= \dfrac{W_\text{akku}}{\eta U I} \end{aligned}$$
 **Muunnokset:** $W_\text{akku} = (0{,}80 - 0{,}20) \cdot 60\,\text{kWh} = 36\,\text{kWh}$; $UI = 230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W} = 3{,}68\,\text{kW}$; $\eta = 0{,}90$
 **Sijoitus:** $t = \dfrac{36\,\text{kWh}}{0{,}90 \cdot 3{,}68\,\text{kW}} = \dfrac{36\,\text{kWh}}{3{,}312\,\text{kW}} = 10{,}87\,\text{h}$
@@ -92,7 +92,7 @@
 ## fy6-16-L3-01
 **Annettu:** akkuun vuodessa $W_\text{akku} = 3000\,\text{kWh}$, hyötysuhteet $\eta_1 = 82\,\%$ (pistorasia) ja $\eta_2 = 92\,\%$ (latausasema), hinta $a = 15\,\text{snt/kWh}$
 **Kysytty:** vuoden säästö $\Delta K$ euroina
-**Periaate:** Akkuun menee kummallakin tavalla sama energia, mutta verkosta otetaan akkuun menevä energia jaettuna hyötysuhteella. Säästö syntyy siitä, että latausasemalla verkosta otetaan vähemmän, ja se maksetaan samalla hinnalla.
+**Periaate:** Akkuun menee kummallakin tavalla sama energia, mutta verkosta otetaan akkuun menevä energia jaettuna hyötysuhteella. Säästö syntyy siitä, että latausasemalla verkosta otetaan vähemmän energiaa, ja kilowattitunnin hinta on sama.
 **Kaava:** $$\begin{aligned} \eta &= \dfrac{W_\text{akku}}{W_\text{verkko}} \\ W_\text{verkko} &= \dfrac{W_\text{akku}}{\eta} \\ K &= a W_\text{verkko} \\ \Delta K &= K_1 - K_2 \\ \Delta K &= a \left(\dfrac{W_\text{akku}}{\eta_1} - \dfrac{W_\text{akku}}{\eta_2}\right) \end{aligned}$$
 **Muunnokset:** $\eta_1 = 0{,}82$, $\eta_2 = 0{,}92$ ja $a = 15\,\text{snt/kWh} = 0{,}15\,\text{€/kWh}$
 **Sijoitus:** $$\begin{aligned} &\Delta K \\ &= 0{,}15\,\text{€/kWh} \\ &\cdot \left(\dfrac{3000\,\text{kWh}}{0{,}82} - \dfrac{3000\,\text{kWh}}{0{,}92}\right) \\ &= 0{,}15\,\text{€/kWh} \\ &\cdot (3658{,}5\,\text{kWh} - 3260{,}9\,\text{kWh}) \\ &= 0{,}15\,\text{€/kWh} \cdot 397{,}7\,\text{kWh} \\ &= 59{,}7\,\text{€} \end{aligned}$$
@@ -107,7 +107,7 @@
 **Muunnokset:** Ei tarvita: ampeerit supistuvat. Kasvu muunnetaan prosenteiksi kertomalla sadalla.
 **Sijoitus:** $\dfrac{P_2}{P_1} = \left(\dfrac{16\,\text{A}}{10\,\text{A}}\right)^2 = 1{,}6^2 = 2{,}56$, joten kasvu on $2{,}56 - 1 = 1{,}56 = 156\,\%$
 **Vastaus:** $1{,}6 \cdot 10^{2}\,\%$ (laskettu $156\,\%$), kaksi merkitsevää numeroa kuten virroissa $10\,\text{A}$ ja $16\,\text{A}$.
-**Järkevyys:** Virta kasvaa $60\,\%$, mutta teho yli kaksinkertaistuu, koska virta on neliössä. Jos virta kaksinkertaistuisi, teho nelinkertaistuisi eli kasvaisi $300\,\%$; $156\,\%$ on sopivasti $60\,\%$:n ja $300\,\%$:n välissä.
+**Järkevyys:** Virta kasvaa $60\,\%$, mutta teho yli kaksinkertaistuu, koska teho on verrannollinen virran neliöön. Jos virta kaksinkertaistuisi, teho nelinkertaistuisi eli kasvaisi $300\,\%$; $156\,\%$ on sopivasti $60\,\%$:n ja $300\,\%$:n välissä.
 
 ## fy6-16-L3-03
 **Annettu:** akkuun varastoitava energia $W_\text{akku} = 40\,\text{kWh}$, aika kello $22.00\text{–}7.00$, $\eta = 90\,\%$, kolme vaihetta, $U = 230\,\text{V}$
@@ -150,7 +150,7 @@ Esimerkiksi $11\,\text{kW}$:n asema siirtää tunnissa $11\,\text{kWh}$.
 **Muunnokset:** Ei tarvita: ohmit ja ampeerit antavat suoraan watit.
 **Sijoitus:** $P = 0{,}25\,\Omega \cdot (16\,\text{A})^2 = 0{,}25\,\Omega \cdot 256\,\text{A}^2 = 64\,\text{W}$
 **Vastaus:** $64\,\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa $0{,}25\,\Omega$.
-**Järkevyys:** Jännitehäviö on $RI = 0{,}25\,\Omega \cdot 16\,\text{A} = 4{,}0\,\text{V}$, ja teho on jännitehäviö kertaa virta, $4{,}0\,\text{V} \cdot 16\,\text{A} = 64\,\text{W}$. Tulos on pieni verrattuna aseman tehoon, mutta kaapeliin se riittää lämmittämään.
+**Järkevyys:** Jännitehäviö on $RI = 0{,}25\,\Omega \cdot 16\,\text{A} = 4{,}0\,\text{V}$, ja teho on jännitehäviö kertaa virta, $4{,}0\,\text{V} \cdot 16\,\text{A} = 64\,\text{W}$. Tulos on pieni verrattuna aseman tehoon, mutta se riittää lämmittämään kaapelia.
 
 ## fy6-16-L2-05
 **Annettu:** talon teho tunneittain taulukosta, pääsulakkeet $3 \cdot 25\,\text{A}$, $U = 230\,\text{V}$, kolmivaiheinen asema
@@ -164,7 +164,7 @@ Esimerkiksi $11\,\text{kW}$:n asema siirtää tunnissa $11\,\text{kWh}$.
 
 b) Aseman teho saa olla huipun aikana enintään $10{,}4\,\text{kW}$.
 
-c) Asema saa käyttää täyttä tehoa $11\,\text{kW}$, kun talon teho on enintään $$17{,}25\,\text{kW} - 11\,\text{kW} = 6{,}25\,\text{kW}$$. Taulukossa vain kello $19\text{–}20$ ylittää tämän ($6{,}8\,\text{kW}$), joten muina tunteina kuormanhallintaa ei tarvita tämän oletuksen mukaan (talon teho pysyy tunnin ajan taulukon arvossa), mutta kello $19\text{–}20$ asemaa pitää rajoittaa. Todellisuudessa tunnin sisäiset huiput voivat vaatia kuormanhallintaa.
+c) Asema saa käyttää täyttä tehoa $11\,\text{kW}$, kun talon teho on enintään $$17{,}25\,\text{kW} - 11\,\text{kW} = 6{,}25\,\text{kW}$$. Taulukossa talon teho ylittää tämän vain kello $19\text{–}20$ ($6{,}8\,\text{kW}$), joten muina tunteina kuormanhallintaa ei tarvita tämän oletuksen mukaan (talon teho pysyy tunnin ajan taulukon arvossa), mutta kello $19\text{–}20$ asemaa pitää rajoittaa. Todellisuudessa tunnin sisäiset huiput voivat vaatia kuormanhallintaa.
 **Järkevyys:** Virta huipun aikana: talo $6800\,\text{W} : 690\,\text{V} \approx 9{,}9\,\text{A}$ ja asema $10\,400\,\text{W} : 690\,\text{V} \approx 15{,}1\,\text{A}$ jokaisessa vaiheessa, yhteensä noin $24{,}9\,\text{A}$ eli juuri pääsulakkeen rajan alla. Tulos on pienempi kuin aseman $11\,\text{kW}$, kuten huipun aikana pitääkin.
 
 ## fy6-16-L2-06
@@ -223,7 +223,7 @@ Kun energia kerrotaan hyötysuhteella eikä jaeta sillä, aika lyhenee entisest�
 
 $t = 0{,}85 \cdot 24\,\text{kWh} : 1{,}84\,\text{kW}$
 
-eli $t \approx 11\,\text{h}$. Häviöt pidentävät latausta, joten kumpikin on liian lyhyt. Kolmivaiheisen laitteen kaava $P = 3UI$ antaa kolme kertaa liian suuren tehon, vaikka pistorasia on yksivaiheinen, ja aika jää noin arvoon $5{,}1\,\text{h}$.
+eli $t \approx 11\,\text{h}$. Häviöt pidentävät latausta, joten kumpikin on liian lyhyt. Kolmivaiheisen laitteen kaava $P = 3UI$ antaa kolminkertaisen tehon oikeaan verrattuna, vaikka pistorasia on yksivaiheinen, ja ajaksi tulee vain noin $5{,}1\,\text{h}$.
 
 ## fy6-16-L3-04
 **Annettu:** kuukausimatkat taulukosta, sähköauto $16{,}0\,\text{kWh}$ akusta sadalla kilometrillä, $\eta = 90{,}0\,\%$, $a_\text{koti} = 15\,\text{snt/kWh}$, $a_\text{julk} = 0{,}45\,\text{€/kWh}$, bensiiniauto $6{,}50\,\textsf{l}$ sadalla kilometrillä, bensiinin hinta $b = 1{,}85\,\text{€/}\textsf{l}$
@@ -236,7 +236,7 @@ eli $t \approx 11\,\text{h}$. Häviöt pidentävät latausta, joten kumpikin on 
 
 b) Bensiiniauto maksaa vuodessa noin $1{,}37 \cdot 10^{3}\,\text{€}$ enemmän.
 
-c) Julkisella latauksella $$\begin{aligned} K_\text{s} &= 0{,}45\,\text{€/kWh} \cdot 2602{,}7\,\text{kWh} \\ &= 1171{,}2\,\text{€} \end{aligned}$$, mikä on edelleen pienempi kuin bensiiniauton $1760{,}5\,\text{€}$. Säästö pienenee arvoon $1760{,}5\,\text{€} - 1171{,}2\,\text{€} = 589{,}3\,\text{€}$ eli noin $780\,\text{€}$ pienemmäksi, mutta sähköauto on silti edullisempi, koska sen energiankulutus on pieni ja sen kustannus on noin kaksi kolmasosaa bensiiniauton kustannuksesta.
+c) Julkisella latauksella $$\begin{aligned} K_\text{s} &= 0{,}45\,\text{€/kWh} \cdot 2602{,}7\,\text{kWh} \\ &= 1171{,}2\,\text{€} \end{aligned}$$, mikä on edelleen pienempi kuin bensiiniauton $1760{,}5\,\text{€}$. Säästö pienenee arvoon $1760{,}5\,\text{€} - 1171{,}2\,\text{€} = 589{,}3\,\text{€}$ eli on noin $780\,\text{€}$ pienempi kuin kotilatauksella, mutta sähköauto on silti edullisempi, koska sen energiankulutus on pieni ja sen kustannus on noin kaksi kolmasosaa bensiiniauton kustannuksesta.
 **Järkevyys:** Arvio: $15\,000\,\text{km}$ on $150$ kertaa $100\,\text{km}$. Sähköauto maksaa noin $150 \cdot 2{,}7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ maksaa $17{,}8\,\text{kWh} \cdot 0{,}15\,\text{€/kWh}$ $\approx 2{,}7\,\text{€}$) ja bensiiniauto $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ maksaa $6{,}5\,\textsf{l} \cdot 1{,}85\,\text{€/}\textsf{l} \approx 12\,\text{€}$), joten erotus on noin $1400\,\text{€}$. Verkosta otettu energia $17{,}8\,\text{kWh}$ sadalla kilometrillä on suurempi kuin akusta kulutettu $16{,}0\,\text{kWh}$, kuten häviöiden vuoksi pitääkin.
 
 ## fy6-16-L3-05
@@ -250,7 +250,7 @@ c) Julkisella latauksella $$\begin{aligned} K_\text{s} &= 0{,}45\,\text{€/kWh}
 
 b) Asema saa ottaa enintään $7{,}6\,\text{A}$.
 
-c) Kaapelin lämpenemisteho on $24\,\text{W}$ virralla $7{,}6\,\text{A}$ ja $104\,\text{W}$ virralla $16\,\text{A}$. Virta kasvaa kertoimella $16 : 7{,}609 \approx 2{,}1$, mutta teho kasvaa sen neliöllä eli noin $4{,}4$-kertaiseksi. Illalla pääsulake on jo lähes täynnä, ja $16\,\text{A}$ ylittäisi sen ($17{,}4\,\text{A} + 16\,\text{A} = 33{,}4\,\text{A}$), joten kuormanhallinnan pitää rajoittaa latausvirta ruuhka-ajaksi; pienempi virta pitää myös kaapelin viileämpänä.
+c) Kaapelin lämpenemisteho on $24\,\text{W}$ virralla $7{,}6\,\text{A}$ ja $104\,\text{W}$ virralla $16\,\text{A}$. Virta kasvaa kertoimella $16 : 7{,}609 \approx 2{,}1$, mutta teho kasvaa sen neliöllä eli noin $4{,}4$-kertaiseksi. Illalla talon laitteet käyttävät jo suuren osan virrasta, jonka pääsulake sallii. Jos siihen lisätään $16\,\text{A}$:n latausvirta, sulakkeen nimellisvirta ylittyy ($17{,}4\,\text{A} + 16\,\text{A} = 33{,}4\,\text{A}$), joten kuormanhallinnan pitää rajoittaa latausvirtaa ruuhka-aikana; pienempi virta pitää myös kaapelin viileämpänä.
 **Järkevyys:** Talon virta ja aseman virta ovat yhteensä $$17{,}39\,\text{A} + 7{,}609\,\text{A} = 25{,}0\,\text{A}$$ eli täsmälleen pääsulakkeen raja. Aseman teho olisi vain $230\,\text{V} \cdot 7{,}609\,\text{A} \approx 1{,}75\,\text{kW}$, joten hidas lataus on fysikaalisesti järkevä ruuhka-aikaan: yöllä, kun kiuas ja liesi ovat pois, virtaa voi taas lisätä.
 
 ## fy6-16-L2-09

@@ -13,7 +13,7 @@
       "id": "fy6-5-L1-02",
       "level": 1,
       "core": true,
-      "text": "Sarjaan kytketyt kaksi vastusta on liitetty jännitelähteeseen, jonka jännite on $12{,}0\\,\\text{V}$. Ensimmäisen vastuksen jännite on $4{,}5\\,\\text{V}$. Kuinka suuri on toisen vastuksen jännite?",
+      "text": "Kaksi sarjaan kytkettyä vastusta on liitetty jännitelähteeseen, jonka jännite on $12{,}0\\,\\text{V}$. Ensimmäisen vastuksen jännite on $4{,}5\\,\\text{V}$. Kuinka suuri on toisen vastuksen jännite?",
       "answer": 7.5,
       "unit": "V",
       "tolerance": 0.02
@@ -60,12 +60,12 @@
           "feedback": "Virta ei jakaudu aina tasan: haarojen virrat riippuvat haarojen resistansseista. Pienemmän resistanssin haarassa kulkee suurempi virta, mutta virtojen summa on silti sama kuin tuleva virta."
         },
         {
-          "text": "Haarojen jännitteet ovat yhtä suuret kuin lähteen jännite, joten virratkin ovat yhteensä saman suuruiset.",
+          "text": "Haarojen jännitteet ovat yhtä suuret kuin lähteen jännite, joten virratkin ovat yhteensä samansuuruiset.",
           "feedback": "Virtalaki ei seuraa jännitteistä. Rinnakkaisten haarojen jännite voi olla sama, vaikka virrat ovat eri suuret, eikä jännitteen suuruus kerro virtojen summaa. Virtalain syy on varauksen säilyminen."
         },
         {
           "text": "Varausta ei synny, häviä eikä kerry pisteeseen, joten sinne tuleva varaus myös lähtee pois.",
-          "feedback": "Oikein: Kirchhoffin virtalaki seuraa varauksen säilymisestä. Jos pisteeseen tulisi enemmän varausta kuin siitä lähtee, varaus kasaantuisi siihen, eikä pistettä voisi pitää johtimen kohtana.",
+          "feedback": "Oikein: Kirchhoffin virtalaki seuraa varauksen säilymisestä. Jos pisteeseen tulisi enemmän varausta kuin siitä lähtee, varausta kasaantuisi siihen koko ajan, mitä ei tapahdu, kun virrat pysyvät vakioina.",
           "correct": true
         },
         {
@@ -139,7 +139,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Katso, kumman vastuksen yli johdon potentiaali nollakohdasta mitataan."}
+        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Kumpi vastus on nollakohdan ja kysytyn johtimen välissä?"}
       ]
     },
     {
@@ -165,7 +165,7 @@
     {
       "id": "fy6-5-L2-05",
       "level": 2,
-      "text": "Kolme vastusta, $R_1 = 60\\,\\Omega$, $R_2 = 80\\,\\Omega$ ja $R_3 = 50\\,\\Omega$, on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Jokaisen vastuksen kanssa sarjassa on virtamittari, ja pääjohtimessa on virtamittari $\\text{A}_0$. Lähde, johtimet ja virtamittarit oletetaan ideaalisiksi.\n\nTaulukossa ovat mittarien lukemat. Yksi lukemista on virheellinen, koska Kirchhoffin virtalaki ei toteudu.\n\na) Tarkista haaramittarien lukemat Ohmin lailla.\n\nb) Päättele, mikä lukema on virheellinen, ja laske, mitä sen mittarin pitäisi näyttää.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Kolme vastusta, $R_1 = 60\\,\\Omega$, $R_2 = 80\\,\\Omega$ ja $R_3 = 50\\,\\Omega$, on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Jokaisen vastuksen kanssa sarjassa on virtamittari, ja pääjohtimessa on virtamittari $\\text{A}_0$. Lähde, johtimet ja virtamittarit oletetaan ideaalisiksi.\n\nTaulukossa ovat mittarien lukemat. Lukemat eivät toteuta Kirchhoffin virtalakia, joten yksi niistä on virheellinen.\n\na) Tarkista haaramittarien lukemat Ohmin lailla.\n\nb) Päättele, mikä lukema on virheellinen, ja laske, mitä sen mittarin pitäisi näyttää.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "data",
         "error"
@@ -281,14 +281,14 @@
         },
         {
           "text": "$0{,}30\\,\\text{A}$",
-          "feedback": "Tässä koko pääjohtimen virta kulkisi jokaisen vastuksen kautta kuten sarjakytkennässä. Virtalain mukaan virta jakautuu haaroihin, ja haarojen virtojen summa on $0{,}30\\,\\text{A}$."
+          "feedback": "Tässä koko pääjohtimen virta kulkisi jokaisen vastuksen kautta kuten sarjaankytkennässä. Virtalain mukaan virta jakautuu haaroihin, ja haarojen virtojen summa on $0{,}30\\,\\text{A}$."
         }
       ],
-      "reason_prompt": "Mikä perustelu selittää vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Haarautumispiste jakaa virran tasan, koska jokaiseen haaraan tulee yhtä paljon varausta.",
-          "feedback": "Virtalaki sanoo vain, että haarojen virtojen summa on tuleva virta. Se ei kerro jakoa. Jaon ratkaisee haarojen yhteinen jännite ja kunkin haaran resistanssi."
+          "feedback": "Virtalaki sanoo vain, että haarojen virtojen summa on tuleva virta. Se ei kerro, miten virta jakautuu. Jakautumisen ratkaisevat haarojen yhteinen jännite ja kunkin haaran resistanssi."
         },
         {
           "text": "Haaroilla on sama jännite, joten pienemmän resistanssin haaran kautta kulkee suurempi virta.",
@@ -297,7 +297,7 @@
         },
         {
           "text": "Suurimman resistanssin yli on suurin osa jännitteestä, joten sen kautta kulkee suurin virta.",
-          "feedback": "Tässä rinnankytkentää on käsitelty kuin sarjakytkentää. Jännite jakautuu vain sarjaan kytketyille vastuksille; rinnakkaisten haarojen yli on sama jännite."
+          "feedback": "Tässä rinnankytkentää on käsitelty kuin sarjaankytkentää. Jännite jakautuu vain sarjaan kytketyille vastuksille; rinnakkaisten haarojen yli on sama jännite."
         },
         {
           "text": "Virta ei kulu vastuksissa, joten haaroista palaa miinusnapaan yhteensä $0{,}30\\,\\text{A}$.",
@@ -363,7 +363,7 @@
       "unit": "Ω",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 71.43, "feedback": "Tämä on rinnankytkennän yhteinen resistanssi. Mikä on kuorman resistanssi, jos R₂ on sen rinnalla?"}
+        {"value": 71.43, "feedback": "Tämä on rinnankytkennän kokonaisresistanssi. Mikä on kuorman resistanssi, jos R₂ on sen rinnalla?"}
       ],
       "data": {
         "caption": "Pisteen $P$ potentiaali eri kuormilla",

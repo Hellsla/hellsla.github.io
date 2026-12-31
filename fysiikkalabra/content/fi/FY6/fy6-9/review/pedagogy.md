@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 126f4a71d647fcb4
+CONTENT-HASH: ccc0eb101da54080
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request about model values or measurements matches the model answer (simplified model, with what real lithium-ion charging does differently) and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (tutki-tehtävän ohje ja siirtotehtävä: malli, ratkaisu, kriteerit ja virhearvot 1,75/1,8 (rivit 57, 58)); task, solution and criteria agree. The rest stands on the previous PASS.

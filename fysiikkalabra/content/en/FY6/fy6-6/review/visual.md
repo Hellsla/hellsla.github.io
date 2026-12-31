@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 382abaa1bb81900f
+CONTENT-HASH: 82c8f181b0c66d55
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-6-sim-390, fig-1–5-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Conclusion card.
+Batch delta review of the FY6 language pass: the changed power sentences in lesson and inquiry, English and typography. The rest stands on the previous PASS.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

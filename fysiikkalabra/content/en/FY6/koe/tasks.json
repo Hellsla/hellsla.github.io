@@ -1214,7 +1214,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "The same $16$ cells can also be connected as a $12.8\\,\\text{V}$ battery pack with four parallel groups, each group having four cells in series. As in part c), estimate using the nominal voltage the current of this battery pack and the powers that change into internal energy in the cable and in the internal resistance of the battery pack when the inverter takes a power of $5.0\\,\\text{kW}$ along the same cable. Evaluate from the results which connection is better and what limits raising the voltage of the battery pack even higher. Compare the current with the rated current of the cable's fuse.",
+     "text": "The same $16$ cells can also be connected as a $12.8\\,\\text{V}$ battery pack with four parallel groups, each group having four cells in series. The inverter takes a power of $5.0\\,\\text{kW}$ along the same cable. As in part c), estimate the current of this battery pack using the nominal voltage. Estimate also at what power energy is converted into internal energy in the cable and at what power in the internal resistance of the battery pack. Evaluate from the results which connection is better and what limits raising the voltage of the battery pack even higher. Compare the current with the rated current of the cable's fuse.",
      "answer": [
       {
        "name": "I",

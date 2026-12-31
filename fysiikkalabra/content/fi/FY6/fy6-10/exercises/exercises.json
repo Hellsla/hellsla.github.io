@@ -33,7 +33,7 @@
       "id": "fy6-10-L1-04",
       "level": 1,
       "core": true,
-      "text": "Kahden samanlaisen metallipallon varaukset ovat $+12\\,\\text{nC}$ ja $-4{,}0\\,\\text{nC}$. Pallot kosketetaan toisiinsa ja erotetaan. Kuinka suuri on kummankin pallon varaus kosketuksen jälkeen? Vastaa nanocoulombeina.",
+      "text": "Kahden samanlaisen metallipallon varaukset ovat $+12\\,\\text{nC}$ ja $-4{,}0\\,\\text{nC}$. Pallot tuodaan kosketuksiin toistensa kanssa ja erotetaan sitten. Kuinka suuri on kummankin pallon varaus kosketuksen jälkeen? Vastaa nanocoulombeina.",
       "answer": 4.0,
       "unit": "nC",
       "tolerance": 0.02
@@ -41,7 +41,7 @@
     {
       "id": "fy6-10-L1-05",
       "level": 1,
-      "text": "Kaksi pistevarausta, $+2{,}0\\,\\mu\\text{C}$ ja $-4{,}0\\,\\mu\\text{C}$, ovat $0{,}50\\,\\text{m}$:n etäisyydellä toisistaan. Kuinka suuri on niiden välinen sähköinen voima?",
+      "text": "Kaksi pistevarausta, $+2{,}0\\,\\mu\\text{C}$ ja $-4{,}0\\,\\mu\\text{C}$, on $0{,}50\\,\\text{m}$:n etäisyydellä toisistaan. Kuinka suuri on niiden välinen sähköinen voima?",
       "answer": 0.2876,
       "unit": "N",
       "tolerance": 0.02,
@@ -57,7 +57,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Villa on positiivinen ja itseisarvoltaan yhtä suuri, koska elektroneja siirtyi sauvaan.",
+      "answer": "Villan varaus on positiivinen ja itseisarvoltaan yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -68,11 +68,11 @@
         },
         {
           "text": "Villa on negatiivinen kuten sauva, koska hankaus antaa kummallekin ylimääräisiä elektroneja.",
-          "feedback": "Kummallekaan ei voi tulla elektroneja ilman, että ne tulevat jostain. Kun sauva saa elektroneja, villan täytyy menettää niitä, joten villa jää positiiviseksi.",
+          "feedback": "Kummallekaan ei voi tulla elektroneja, ilman että ne tulevat jostain. Kun sauva saa elektroneja, villan täytyy menettää niitä, joten villa jää positiiviseksi.",
           "figure": "fy6-10/pick-wool-negative"
         },
         {
-          "text": "Villa on positiivinen ja itseisarvoltaan yhtä suuri, koska elektroneja siirtyi sauvaan.",
+          "text": "Villan varaus on positiivinen ja itseisarvoltaan yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
           "correct": true,
           "feedback": "Oikein: hierottaessa elektroneja siirtyy kappaleesta toiseen. Sauva sai elektroneja ja villa menetti saman verran, joten kappaleiden varaukset ovat itseisarvoltaan yhtä suuret mutta vastakkaismerkkiset, ja kokonaisvaraus säilyy.",
           "figure": "fy6-10/pick-wool-equal-positive"
@@ -125,7 +125,7 @@
     {
       "id": "fy6-10-L1-09",
       "level": 1,
-      "text": "Kaksi pistevarausta, $+5{,}0\\,\\text{nC}$ ja $+8{,}0\\,\\text{nC}$, ovat $4{,}0\\,\\text{cm}$:n etäisyydellä toisistaan. Hae Coulombin lain vakio $k$ MAFY-taulukosta (mafytaulukot.fi) ja laske varausten välisen sähköisen voiman suuruus. Vastaa millinewtoneina.",
+      "text": "Kaksi pistevarausta, $+5{,}0\\,\\text{nC}$ ja $+8{,}0\\,\\text{nC}$, on $4{,}0\\,\\text{cm}$:n etäisyydellä toisistaan. Hae Coulombin lain vakio $k$ MAFY-taulukosta (mafytaulukot.fi) ja laske varausten välisen sähköisen voiman suuruus. Vastaa millinewtoneina.",
       "lookup": "MAFY",
       "answer": 0.2247,
       "unit": "mN",
@@ -134,7 +134,7 @@
         {"value": 0.008988, "feedback": "Coulombin laissa etäisyys on toisessa potenssissa. Tarkista kaava."}
       ],
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Luonnonvakiot*."
+        "Arvo löytyy MAFY-taulukosta *Luonnonvakiot*."
       ]
     }
   ],
@@ -165,7 +165,7 @@
     {
       "id": "fy6-10-L2-03",
       "level": 2,
-      "text": "Kahden samanlaisen metallipallon varaukset ovat $+18\\,\\text{nC}$ ja $-6{,}0\\,\\text{nC}$. Pallot kosketetaan toisiinsa ja erotetaan niin, että niiden keskipisteiden etäisyys on $4{,}0\\,\\text{cm}$. Kuinka suuri on pallojen välinen voima nyt? Vastaa millinewtoneina.",
+      "text": "Kahden samanlaisen metallipallon varaukset ovat $+18\\,\\text{nC}$ ja $-6{,}0\\,\\text{nC}$. Pallot tuodaan kosketuksiin toistensa kanssa ja erotetaan sitten niin, että niiden keskipisteiden etäisyys on $4{,}0\\,\\text{cm}$. Kuinka suuri on pallojen välinen voima nyt? Vastaa millinewtoneina.",
       "answer": 0.2022,
       "unit": "mN",
       "tolerance": 0.02,
@@ -177,7 +177,7 @@
     {
       "id": "fy6-10-L2-04",
       "level": 2,
-      "text": "Kahden samanlaisen pienen pallon massa on kummankin $0{,}50\\,\\text{g}$, ja niillä on yhtä suuret varaukset. Pallojen keskipisteiden etäisyys on $5{,}0\\,\\text{cm}$. Kuinka suuri varaus palloissa on, kun niiden välinen sähköinen voima on yhtä suuri kuin pallon paino? Vastaa nanocoulombeina.",
+      "text": "Kahdesta samanlaisesta pienestä pallosta kummankin massa on $0{,}50\\,\\text{g}$, ja palloilla on yhtä suuret varaukset. Pallojen keskipisteiden etäisyys on $5{,}0\\,\\text{cm}$. Kuinka suuri kummankin pallon varaus on, kun niiden välinen sähköinen voima on yhtä suuri kuin pallon paino? Vastaa nanocoulombeina.",
       "answer": 36.94,
       "unit": "nC",
       "tolerance": 0.02,
@@ -189,7 +189,7 @@
       "id": "fy6-10-L2-05",
       "level": 2,
       "core": true,
-      "text": "Torsiovaa'alla mitataan kahden samansuuruisesti varatun pienen pallon välistä voimaa $F$ keskipisteiden etäisyyden $r$ funktiona. Mittaustulokset ovat taulukossa (esimerkkiaineisto).\n\na) Laske jokaiselle etäisyydelle $1 : r^2$ ja piirrä pisteet $(1 : r^2,\\, F)$ koordinaatistoon. Perustele kuvaajasta, että voima on kääntäen verrannollinen etäisyyden neliöön.\n\nb) Sovita pisteisiin origon kautta kulkeva suora ja määritä sen kulmakertoimesta kummankin pallon varaus $q$. Coulombin lain vakio on $$k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{C}^2}$$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Torsiovaa'alla mitataan kahden samansuuruisesti varatun pienen pallon välistä voimaa $F$ keskipisteiden etäisyyden $r$ funktiona. Mittaustulokset ovat taulukossa (esimerkkiaineisto).\n\na) Laske jokaiselle etäisyydelle $1 : r^2$ ja piirrä pisteet $(1 : r^2,\\, F)$ koordinaatistoon. Perustele kuvaajan avulla, että voima on kääntäen verrannollinen etäisyyden neliöön.\n\nb) Sovita pisteisiin origon kautta kulkeva suora ja määritä sen kulmakertoimesta kummankin pallon varaus $q$. Coulombin lain vakio on $$k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{C}^2}$$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "graph",
@@ -235,7 +235,7 @@
     {
       "id": "fy6-10-L2-06",
       "level": 2,
-      "text": "Kahden varausparin välistä voimaa mitattiin eri etäisyyksillä (esimerkkiaineisto). Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$ ja toisen tuntematon $q_\\text{B}$. Kaikki varaukset ovat samanmerkkisiä.\n\na) Laske voimien suhde $F_\\text{B} : F_\\text{A}$ jokaiselle etäisyydelle ja selitä, miksi suhde on suunnilleen sama kaikilla etäisyyksillä.\n\nb) Päättele suhteiden keskiarvosta $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Kahdessa varausparissa mitattiin varausten välinen sähköinen voima eri etäisyyksillä (esimerkkiaineisto). Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$ ja toisen tuntematon $q_\\text{B}$. Kaikki varaukset ovat samanmerkkisiä.\n\na) Laske voimien suhde $F_\\text{B} : F_\\text{A}$ jokaiselle etäisyydelle ja selitä, miksi suhde on suunnilleen sama kaikilla etäisyyksillä.\n\nb) Päättele suhteiden keskiarvosta $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -290,7 +290,7 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.02876, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
+        {"value": 0.02876, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske voima uudelleen."}
       ]
     },
     {
@@ -343,7 +343,7 @@
     {
       "id": "fy6-10-L2-10",
       "level": 2,
-      "text": "Kuvaajassa on kahden varausparin A ja B välinen sähköinen voima $F$ keskipisteiden etäisyyden $r$ funktiona. Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$ ja toisen tuntematon $q_\\text{B}$. Kaikki varaukset ovat samanmerkkisiä.\n\na) Lue kuvaajasta parin A voima etäisyydellä $3{,}0\\,\\text{cm}$ ja etäisyys, jolla parin B voima on yhtä suuri.\n\nb) Päättele a)-kohdan lukemista Coulombin lailla $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Kuvaajassa on varausten välinen sähköinen voima $F$ keskipisteiden etäisyyden $r$ funktiona kahdessa varausparissa A ja B. Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$ ja toisen tuntematon $q_\\text{B}$. Kaikki varaukset ovat samanmerkkisiä.\n\na) Lue kuvaajasta parin A voima etäisyydellä $3{,}0\\,\\text{cm}$ ja etäisyys, jolla parin B voima on yhtä suuri.\n\nb) Päättele a)-kohdan lukemista Coulombin lailla $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "figure": "fy6-10/ex-pari",
       "kind": [
         "graph",
@@ -367,11 +367,11 @@
       "choices": [
         {
           "text": "$10^{-11}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, jos etäisyyden eksponentti on $-9$ eikä $-11$, $r = 5{,}3 \\cdot 10^{-9}\\,\\text{m}$: silloin $F = k e^2 : r^2 = 8{,}2 \\cdot 10^{-12}\\,\\text{N}$. Etäisyys on sata kertaa liian suuri, joten voima on $10^{4}$ kertaa liian pieni."
+          "feedback": "Tämä syntyy, jos etäisyyden eksponentti on $-9$ eikä $-11$, $r = 5{,}3 \\cdot 10^{-9}\\,\\text{m}$: silloin $F = k e^2 : r^2 = 8{,}2 \\cdot 10^{-12}\\,\\text{N}$. Etäisyys on satakertainen oikeaan verrattuna, joten oikea voima on $10^{4}$-kertainen tähän verrattuna."
         },
         {
           "text": "$10^{-9}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, jos etäisyyden eksponentti lipsahtaa yhdellä, $r = 5{,}3 \\cdot 10^{-10}\\,\\text{m}$: silloin $F = 8{,}2 \\cdot 10^{-10}\\,\\text{N}$. Etäisyys on kymmenesosa tästä, joten voima on $10^{2}$ kertaa suurempi."
+          "feedback": "Tämä syntyy, jos etäisyyden eksponentti on yhden liian suuri, $r = 5{,}3 \\cdot 10^{-10}\\,\\text{m}$: silloin $F = 8{,}2 \\cdot 10^{-10}\\,\\text{N}$. Oikea etäisyys on kymmenesosa tästä, joten oikea voima on $10^{2}$-kertainen."
         },
         {
           "text": "$10^{-7}\\,\\text{N}$",
@@ -386,11 +386,11 @@
       "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
-          "text": "Voima on $F = k e^2 : r$, koska etäisyyttä ei korotettu toiseen potenssiin.",
+          "text": "Voima on $F = k e^2 : r$, koska etäisyyttä ei koroteta toiseen potenssiin.",
           "feedback": "Coulombin laissa etäisyys on toisessa potenssissa, $F = k e^2 : r^2$. Ilman neliötä voima olisi $4{,}4 \\cdot 10^{-18}\\,\\text{N}$, aivan liian pieni, eikä se vastaa mitään vaihtoehtoa."
         },
         {
-          "text": "Voima on $F = k e \\cdot e : r^2$: kumpikin varaus on $e$ ja etäisyys metreinä neliöitynä.",
+          "text": "Voima on $F = k e \\cdot e : r^2$: kumpikin varaus on $e$, ja metreinä ilmoitettu etäisyys korotetaan toiseen.",
           "feedback": "Oikein: tästä tulee $F \\approx 8{,}2 \\cdot 10^{-8}\\,\\text{N}$, suuruusluokkaa $10^{-7}\\,\\text{N}$.",
           "correct": true
         },
@@ -399,7 +399,7 @@
           "feedback": "Hiukkasten välinen painovoima on mitätön sähköiseen voimaan verrattuna. Atomin pitää koossa sähköinen voima."
         },
         {
-          "text": "Varaukset otetaan $1\\,\\text{C}$:ksi kumpikin, joten $F = k : r^2$.",
+          "text": "Kummankin varauksen suuruus on $1\\,\\text{C}$, joten $F = k : r^2$.",
           "feedback": "Protonin ja elektronin varaus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, ei $1\\,\\text{C}$. Kummallakin $1\\,\\text{C}$:n varauksella voima olisi $3{,}2 \\cdot 10^{30}\\,\\text{N}$."
         }
       ]
@@ -421,7 +421,7 @@
     {
       "id": "fy6-10-L3-02",
       "level": 3,
-      "text": "Vetyatomissa elektroni ja protoni vetävät toisiaan puoleensa sekä sähköisellä voimalla että gravitaatiovoimalla $F_\\text{g} = G\\,\\tfrac{m_\\text{e} m_\\text{p}}{r^2}$, missä $$G = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{kg}^2}$$.\n\nElektronin massa on $m_\\text{e} = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja protonin $m_\\text{p} = 1{,}673 \\cdot 10^{-27}\\,\\text{kg}$.\n\nKuinka monta kertaa suurempi sähköinen voima on kuin gravitaatiovoima? Selitä myös, miksi vastaus ei riipu etäisyydestä.",
+      "text": "Vetyatomissa elektroni ja protoni vetävät toisiaan puoleensa sekä sähköisellä voimalla että gravitaatiovoimalla $F_\\text{g} = G\\,\\tfrac{m_\\text{e} m_\\text{p}}{r^2}$, missä $$G = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{kg}^2}$$.\n\nElektronin massa on $m_\\text{e} = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja protonin $m_\\text{p} = 1{,}673 \\cdot 10^{-27}\\,\\text{kg}$.\n\nKuinka moninkertainen sähköinen voima on gravitaatiovoimaan verrattuna? Selitä myös, miksi vastaus ei riipu etäisyydestä.",
       "answer": 2.268e+39,
       "unit": "",
       "tolerance": 0.02
@@ -429,7 +429,7 @@
     {
       "id": "fy6-10-L3-03",
       "level": 3,
-      "text": "Pistevaraus $+4{,}0\\,\\text{nC}$ on kohdassa $x = 0$ ja pistevaraus $+1{,}0\\,\\text{nC}$ kohdassa $x = 12\\,\\text{cm}$. Niiden välissä olevalle $x$-akselin kohdalle tuodaan kolmas pistevaraus. Missä kohdassa kolmanteen varaukseen ei vaikuta kokonaisvoimaa? Vastaa senttimetreinä kohdasta $x = 0$.",
+      "text": "Pistevaraus $+4{,}0\\,\\text{nC}$ on kohdassa $x = 0$ ja pistevaraus $+1{,}0\\,\\text{nC}$ kohdassa $x = 12\\,\\text{cm}$. Niiden väliin $x$-akselille tuodaan kolmas pistevaraus. Missä kohdassa kolmanteen varaukseen vaikuttava kokonaisvoima on nolla? Ilmoita etäisyys kohdasta $x = 0$ senttimetreinä.",
       "answer": 8.0,
       "unit": "cm",
       "tolerance": 0.02,
@@ -455,7 +455,7 @@
     {
       "id": "fy6-10-L3-05",
       "level": 3,
-      "text": "Esimerkkitilanne: kaksi samanlaista pientä palloa, joiden massa on kummankin $0{,}80\\,\\text{g}$, on ripustettu samasta pisteestä $0{,}30\\,\\text{m}$:n pituisilla kevyillä, sähköä johtamattomilla langoilla.\n\nPallot ovat saaneet yhtä suuret samanmerkkiset varaukset ja hylkivät toisiaan. Tasapainossa kumpikin lanka on kulmassa $\\theta = 10\\,{}^\\circ$ pystysuoraan nähden.\n\nPallot voi käsitellä pistevarauksina, ja $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Piirrä toiseen palloon vaikuttavat voimat ja perustele niiden avulla, että sähköisen voiman suuruus on $F = mg\\tan\\theta$.\n\nb) Laske pallojen keskipisteiden etäisyys ja kummankin pallon varaus $q$. Vastaa varaus nanocoulombeina.\n\nc) Toisen pallon varaus kolminkertaistetaan. Selitä, miksi kummankin langan kulma pystysuoraan nähden on edelleen yhtä suuri, vaikka kulma muuttuu.\n\nKirjoita vastauslaatikkoon kohdan b) varaus.",
+      "text": "Esimerkkitilanne: kaksi samanlaista pientä palloa, joista kummankin massa on $0{,}80\\,\\text{g}$, on ripustettu samasta pisteestä $0{,}30\\,\\text{m}$:n pituisilla kevyillä, sähköä johtamattomilla langoilla.\n\nPallot ovat saaneet yhtä suuret samanmerkkiset varaukset ja hylkivät toisiaan. Tasapainossa kumpikin lanka on kulmassa $\\theta = 10\\,{}^\\circ$ pystysuoraan nähden.\n\nPallot voi käsitellä pistevarauksina, ja $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Piirrä toiseen palloon vaikuttavat voimat ja perustele niiden avulla, että sähköisen voiman suuruus on $F = mg\\tan\\theta$.\n\nb) Laske pallojen keskipisteiden etäisyys ja kummankin pallon varaus $q$. Ilmoita varaus nanocoulombeina.\n\nc) Toisen pallon varaus kolminkertaistetaan. Selitä, miksi langat ovat edelleen keskenään yhtä suuressa kulmassa pystysuoraan nähden, vaikka kulman suuruus muuttuu.\n\nKirjoita vastauslaatikkoon kohdan b) varaus.",
       "kind": [
         "model",
         "reasoning"
@@ -464,7 +464,7 @@
       "unit": "nC",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 20.44, "feedback": "Piirrä kuva ja tarkista pallojen välinen etäisyys: kumpikin lanka on poikkeutettu."}
+        {"value": 20.44, "feedback": "Piirrä kuva ja tarkista pallojen välinen etäisyys: kumpikin lanka on vinossa."}
       ]
     }
   ]

@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: da2e76ea88f6fd02
+CONTENT-HASH: d15cb53f8c85d09c
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-14-sim-390, fig-1–6, 9-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.
+Batch delta review of the FY6 language pass: the inquiry feedback: teho, jolla säteilyenergiaa muuttuu sähköenergiaksi. The rest stands on the previous PASS.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: edd71b345c599ef8
+CONTENT-HASH: b03c546abefc87bb
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-8-sim-390, fig-1–9, 13-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Conclusion card.
+Batch delta review of the FY6 language pass: short-circuit sentences in lesson, exit ticket and slide; inquiry glow sentence. No captures; judged from diff and text. The rest stands on the previous PASS.

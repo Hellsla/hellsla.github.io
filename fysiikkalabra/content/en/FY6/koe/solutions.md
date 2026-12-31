@@ -574,8 +574,8 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 
 ### c)
 **Given:** $P = 5.0\,\text{kW}$, $U = 51.2\,\text{V}$, $16$ cells each with an internal resistance of $0.50\,\text{m}\Omega$, the resistance of the cable $4.0\,\text{m}\Omega$
-**Find:** the current $I$ of the battery pack and the power $P_\text{h}$ that changes into internal energy
-**Principle:** Power is voltage times current. The internal resistances of the cells are in series with each other and with the cable, so the resistances are added. According to Joule's law the power that changes into internal energy in a resistance is $RI^2$, and this energy is transferred as heat to the surroundings.
+**Find:** the current $I$ of the battery pack and the power $P_\text{h}$ at which electrical energy is converted into internal energy
+**Principle:** Power is voltage times current. The internal resistances of the cells are in series with each other and with the cable, so the resistances are added. According to Joule's law the power at which electrical energy is converted into internal energy in a resistance is $RI^2$, and this energy is transferred as heat to the surroundings.
 **Formula:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{s} &= 16\,R_1 \\ R &= R_\text{s} + R_\text{k} \\ P_\text{h} &= RI^2 \end{aligned}$$
 **Conversions:** $5.0\,\text{kW} = 5000\,\text{W}$; $R_\text{s} = 16 \cdot 0.50\,\text{m}\Omega = 8.0\,\text{m}\Omega$, so $R_\text{s} + R_\text{k} = 12\,\text{m}\Omega = 0.012\,\Omega$
 **Substitution:** $I = \dfrac{5000\,\text{W}}{51.2\,\text{V}} \approx 97.7\,\text{A}$ and $P_\text{h} = 0.012\,\Omega \cdot (97.7\,\text{A})^2 \approx 114\,\text{W}$

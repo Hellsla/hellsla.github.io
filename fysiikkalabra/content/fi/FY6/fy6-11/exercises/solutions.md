@@ -1,12 +1,12 @@
 ## fy6-11-L1-01
 **Annettu:** pallon varaus $q = 3{,}0 \cdot 10^{-9}\,\text{C}$, sähköinen voima $F = 1{,}2 \cdot 10^{-4}\,\text{N}$
 **Kysytty:** sähkökentän voimakkuus $E$ yksikössä $\text{N/C}$
-**Periaate:** Sähkökentän voimakkuus on voima, joka kohdistuu kohtaan tuotuun varaukseen, jaettuna tällä varauksella. Pallo on pieni, joten sen oletetaan mittaavan kenttää muuttamatta sitä.
+**Periaate:** Sähkökentän voimakkuus on voima, joka kohdistuu kohtaan tuotuun varaukseen, jaettuna tällä varauksella. Pallo on pieni, joten oletetaan, ettei se muuta mitattavaa kenttää.
 **Kaava:** $F = qE$, josta $E = \dfrac{F}{q}$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja varaus coulombeina.
 **Sijoitus:** $E = \dfrac{1{,}2 \cdot 10^{-4}\,\text{N}}{3{,}0 \cdot 10^{-9}\,\text{C}} = 4{,}0 \cdot 10^{4}\,\text{N/C}$
 **Vastaus:** $4{,}0 \cdot 10^{4}\,\text{N/C}$, kaksi merkitsevää numeroa kuten voimassa ja varauksessa.
-**Järkevyys:** Tarkistus kertomalla: $3{,}0 \cdot 10^{-9}\,\text{C} \cdot 4{,}0 \cdot 10^{4}\,\text{N/C} = 1{,}2 \cdot 10^{-4}\,\text{N}$, joka on annettu voima. Kenttä on samaa suuruusluokkaa kuin muutaman kilovoltin jännite muutaman senttimetrin levyvälillä, mikä on tavallinen koulukokeen kenttä.
+**Järkevyys:** Tarkistus kertomalla: $3{,}0 \cdot 10^{-9}\,\text{C} \cdot 4{,}0 \cdot 10^{4}\,\text{N/C} = 1{,}2 \cdot 10^{-4}\,\text{N}$, joka on annettu voima. Kenttä on samaa suuruusluokkaa kuin levyjen välissä, kun jännite on muutama kilovoltti ja levyjen etäisyys muutama senttimetri. Tällainen kenttä on koulukokeissa tavallinen.
 
 ## fy6-11-L1-02
 **Annettu:** sähkökentän voimakkuus $E = 2{,}0 \cdot 10^{4}\,\text{N/C}$, pallon varaus $q = 5{,}0\,\text{nC}$
@@ -47,12 +47,12 @@
 **Muunnokset:** $120\,\mu\text{N} = 120 \cdot 10^{-6}\,\text{N}$ ja $4{,}0\,\text{nC} = 4{,}0 \cdot 10^{-9}\,\text{C}$.
 **Sijoitus:** $E = \dfrac{120 \cdot 10^{-6}\,\text{N}}{4{,}0 \cdot 10^{-9}\,\text{C}} = 3{,}0 \cdot 10^{4}\,\text{N/C}$
 **Vastaus:** $3{,}0 \cdot 10^{4}\,\text{N/C}$, kaksi merkitsevää numeroa, koska kuvaajasta luetaan ruudukon risteys, jossa voima on $120\,\mu\text{N}$ kahden merkitsevän numeron tarkkuudella.
-**Järkevyys:** Mittauspiste $(3{,}0\,\text{nC};\ 91\,\mu\text{N})$ antaa lähes saman arvon: $$\begin{aligned} &91\,\mu\text{N} : 3{,}0\,\text{nC} \\ &\approx 3{,}0 \cdot 10^{4}\,\text{N/C} \end{aligned}$$. Suora sovitettiin origon kautta, koska mallin $F = qE$ mukaan varaukseton pallo ei tunne homogeenisessa kentässä sähköistä voimaa, vaikka kenttä on olemassa.
+**Järkevyys:** Mittauspiste $(3{,}0\,\text{nC};\ 91\,\mu\text{N})$ antaa lähes saman arvon: $$\begin{aligned} &91\,\mu\text{N} : 3{,}0\,\text{nC} \\ &\approx 3{,}0 \cdot 10^{4}\,\text{N/C} \end{aligned}$$. Suora sovitettiin origon kautta, koska mallin $F = qE$ mukaan varauksettomaan palloon ei kohdistu homogeenisessa kentässä sähköistä voimaa, vaikka kenttä on olemassa.
 
 ## fy6-11-L1-09
 **Annettu:** levyjen etäisyys $d = 2{,}5\,\text{mm}$; ilman läpilyöntikestävyys MAFY-taulukosta (Eristeiden läpilyöntikestävyyksiä, ilma) $E = 3{,}0\,\text{kV/mm}$
 **Kysytty:** suurin jännite $U$ kilovoltteina
-**Periaate:** Levyjen välinen kenttä on homogeeninen, joten $E = U : d$. Ilmaan syntyy kipinä, kun kentän voimakkuus saavuttaa läpilyöntikestävyyden. Suurin jännite saadaan, kun $E$ on tämä arvo.
+**Periaate:** Levyjen välinen kenttä on homogeeninen, joten $E = U : d$. Ilmaan syntyy kipinä, kun kentän voimakkuus saavuttaa läpilyöntilujuuden. Suurin jännite saadaan, kun $E$ on tämä arvo.
 **Kaava:** $E = \dfrac{U}{d}$, joten $U = Ed$
 **Muunnokset:** Yksikköjä ei tarvitse muuntaa, koska $\text{kV/mm} \cdot \text{mm} = \text{kV}$.
 **Sijoitus:** $U = 3{,}0\,\dfrac{\text{kV}}{\text{mm}} \cdot 2{,}5\,\text{mm} = 7{,}5\,\text{kV}$
@@ -61,10 +61,10 @@
 
 ## fy6-11-L1-10
 **Kysytty:** kipinään tarvittavan jännitteen $U$ suuruusluokka.
-**Periaate:** Kipinä syntyy, kun ilman kenttä saavuttaa läpilyöntikestävyyden, ja raossa kenttä on likimain homogeeninen, joten $E = U : d$. Suuruusluokan arvioimiseen riittää, että kenttä ja matka ovat oikeaa kymmenpotenssia.
+**Periaate:** Kipinä syntyy, kun ilman kenttä saavuttaa läpilyöntilujuuden, ja raossa kenttä on likimain homogeeninen, joten $E = U : d$. Suuruusluokan arvioimiseen riittää, että kenttä ja matka ovat oikeaa kymmenpotenssia.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Matka $d \approx 5\,\text{mm}$ (annettu; järkevä väli $4\ldots6\,\text{mm}$). Ilman läpilyöntikestävyys $E = 3{,}0\,\text{kV/mm}$ (MAFY, annettu tehtävässä).
+**Oletukset.** Matka $d \approx 5\,\text{mm}$ (annettu; järkevä väli $4\ldots6\,\text{mm}$). Ilman läpilyöntilujuus $E = 3{,}0\,\text{kV/mm}$ (MAFY, annettu tehtävässä).
 
 **Kaava symbolein.** $E = \dfrac{U}{d}$, joten $U = Ed$.
 
@@ -160,7 +160,7 @@ Väite, että kenttä olisi yhtä voimakas, olisi totta vain, jos viivat olisiva
 ## fy6-11-L1-07
 **Kysytty:** mihin suuntaan negatiiviseen hiukkaseen kohdistuva sähköinen voima osoittaa.
 **Periaate:** Varaukseen $q$ kohdistuu kentässä voima $\overline{F} = q\overline{E}$. Kun $q$ on negatiivinen, voima osoittaa kenttää vastaan. Homogeenisessa kentässä voima on vakio eikä katoa, vaikka kenttä on joka kohdassa sama.
-**Mallivastaus:** Kenttä osoittaa oikealle, joten negatiiviseen hiukkaseen kohdistuva voima osoittaa vasemmalle. Hiukkanen liikkuu siis kohti positiivista levyä, josta kenttäviivat lähtevät. Ajatus, että voima osoittaisi aina kentän suuntaan, pätee vain positiiviselle varaukselle. Ajatus, että hiukkanen vetäytyisi negatiiviselle levylle, on väärä, koska samanmerkkiset varaukset hylkivät toisiaan. Homogeenisessa kentässä voimat eivät kumoa toisiaan, vaan hiukkaseen kohdistuu vakiovoima $F = qE$.
+**Mallivastaus:** Kenttä osoittaa oikealle, joten negatiiviseen hiukkaseen kohdistuva voima osoittaa vasemmalle. Hiukkanen liikkuu siis kohti positiivista levyä, josta kenttäviivat lähtevät. Ajatus, että voima osoittaisi aina kentän suuntaan, pätee vain positiiviselle varaukselle. Ajatus, että negatiivinen levy vetäisi hiukkasta puoleensa, on väärä, koska samanmerkkiset varaukset hylkivät toisiaan. Homogeenisessa kentässä voimat eivät kumoa toisiaan, vaan hiukkaseen kohdistuu vakiovoima $F = qE$.
 
 ## fy6-11-L1-08
 **Annettu:** sähkökentän voimakkuus $E = 4{,}0 \cdot 10^{5}\,\text{V/m}$, jännite $U = 3{,}0\,\text{kV}$
@@ -175,7 +175,7 @@ Väite, että kenttä olisi yhtä voimakas, olisi totta vain, jos viivat olisiva
 ## fy6-11-L2-05
 **Annettu:** Esimerkkiaineisto: testivaraus $q = 5{,}0\,\text{nC}$ ja voimat $F$ etäisyyksillä $d = 2{,}0\,\text{cm}$, $3{,}0\,\text{cm}$, $4{,}0\,\text{cm}$, $5{,}0\,\text{cm}$, $6{,}0\,\text{cm}$ ja $8{,}0\,\text{cm}$; jännite pidetään vakiona
 **Kysytty:** a) $E$ jokaisella etäisyydellä, b) tulo $E \cdot d$ ja sen keskiarvo, c) mitä tulos osoittaa; vastauslaatikkoon keskiarvo voltteina
-**Periaate:** Testivarauksen mittaama kenttä on $E = F : q$. Jos $E = U : d$ ja $U$ on vakio, tulon $E \cdot d$ pitää olla kaikilla etäisyyksillä sama ja yhtä suuri kuin jännite. Mittauksessa tulot vaihtelevat hieman satunnaisvaihtelun takia.
+**Periaate:** Testivarauksella mitattu sähkökentän voimakkuus on $E = F : q$. Jos $E = U : d$ ja $U$ on vakio, tulon $E \cdot d$ pitää olla kaikilla etäisyyksillä sama ja yhtä suuri kuin jännite. Mittauksessa tulot vaihtelevat hieman satunnaisvaihtelun takia.
 **Kaava:** $E = \dfrac{F}{q}$ ja $U = E \cdot d$
 **Muunnokset:** $q = 5{,}0 \cdot 10^{-9}\,\text{C}$, $F = 102\,\mu\text{N} = 102 \cdot 10^{-6}\,\text{N}$ ja niin edelleen; $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ ja niin edelleen.
 **Sijoitus:** a) $E = F : q$ antaa etäisyyksillä $2{,}0$; $3{,}0$; $4{,}0$; $5{,}0$; $6{,}0$ ja $8{,}0\,\text{cm}$ kentät $2{,}04 \cdot 10^{4}$; $1{,}31 \cdot 10^{4}$; $1{,}02 \cdot 10^{4}$; $7{,}8 \cdot 10^{3}$; $6{,}8 \cdot 10^{3}$ ja $4{,}92 \cdot 10^{3}\,\text{N/C}$. b) Tulot $E \cdot d$ ovat samassa järjestyksessä $408\,\text{V}$, $393\,\text{V}$, $408\,\text{V}$, $390\,\text{V}$, $408\,\text{V}$ ja $394\,\text{V}$. Tulojen summa on $2401\,\text{V}$, joten keskiarvo on $2401\,\text{V} : 6 = 400\,\text{V}$.
@@ -190,7 +190,7 @@ Väite, että kenttä olisi yhtä voimakas, olisi totta vain, jos viivat olisiva
 **Muunnokset:** $U = 1{,}8\,\text{kV} = 1800\,\text{V}$, $d = 6{,}0\,\text{cm} = 0{,}060\,\text{m}$; lopuksi $1\,\text{N} = 1000\,\text{mN}$.
 **Sijoitus:** a) Opiskelija käytti kaavassa $E = U : d$ pallon etäisyyttä levystä, $0{,}015\,\text{m}$, vaikka siinä pitää käyttää levyjen etäisyyttä $0{,}060\,\text{m}$. Hän päätteli myös virheellisesti, että voima kasvaa lähempänä levyä. b) $E = \dfrac{1800\,\text{V}}{0{,}060\,\text{m}} = 3{,}0 \cdot 10^{4}\,\text{V/m}$ ja $F = 4{,}0 \cdot 10^{-9}\,\text{C} \cdot 3{,}0 \cdot 10^{4}\,\text{V/m} = 1{,}2 \cdot 10^{-4}\,\text{N} = 0{,}12\,\text{mN}$
 **Vastaus:** $0{,}12\,\text{mN}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Opiskelijan voima $0{,}48\,\text{mN}$ on nelinkertainen oikeaan nähden, koska hän jakoi jännitteen nelinkertaa lyhyemmällä matkalla ($6{,}0\,\text{cm} : 1{,}5\,\text{cm} = 4$). Oikea voima on sama kaikkialla levyjen välissä, myös pallon ollessa levyn vieressä.
+**Järkevyys:** Opiskelijan laskema voima $0{,}48\,\text{mN}$ on nelinkertainen oikeaan nähden, koska hän jakoi jännitteen matkalla, joka on neljäsosa levyjen etäisyydestä ($6{,}0\,\text{cm} : 1{,}5\,\text{cm} = 4$). Oikea voima on sama kaikkialla levyjen välissä, myös pallon ollessa levyn vieressä.
 
 ## fy6-11-L2-07
 **Annettu:** Esimerkkiaineisto: levyjen etäisyys $d = 2{,}0\,\text{cm}$, jännite $U = 600\,\text{V}$, testivaraus $q = 2{,}0\,\text{nC}$, voimat $F = 60{,}2$; $59{,}8$; $59{,}5$; $59{,}0$; $58{,}0$ ja $33{,}0\,\mu\text{N}$ etäisyyksillä $x = 0$; $2{,}0$; $4{,}0$; $6{,}0$; $8{,}0$ ja $10{,}0\,\text{cm}$ keskikohdasta
@@ -200,7 +200,7 @@ Väite, että kenttä olisi yhtä voimakas, olisi totta vain, jos viivat olisiva
 **Muunnokset:** $q = 2{,}0 \cdot 10^{-9}\,\text{C}$ ja $1\,\mu\text{N} = 10^{-6}\,\text{N}$; $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$.
 **Sijoitus:** a) $E = F : q$ antaa pisteissä $x = 0$; $2{,}0$; $4{,}0$; $6{,}0$; $8{,}0$ ja $10{,}0\,\text{cm}$ arvot $3{,}01 \cdot 10^{4}$; $2{,}99 \cdot 10^{4}$; $2{,}98 \cdot 10^{4}$; $2{,}95 \cdot 10^{4}$; $2{,}90 \cdot 10^{4}$ ja $1{,}65 \cdot 10^{4}\,\text{V/m}$.
 
-b) Poikkeamat keskikohdan arvosta ovat $x = 2{,}0$; $4{,}0$; $6{,}0$; $8{,}0$ ja $10{,}0\,\text{cm}$ pisteissä $0{,}7\,\%$, $1{,}2\,\%$, $2{,}0\,\%$, $3{,}7\,\%$ ja $45{,}2\,\%$. Homogeenisia ovat pisteet $x = 0$ – $6{,}0\,\text{cm}$, ja kenttä heikkenee selvästi, kun lähestytään levyn reunaa.
+b) Poikkeamat keskikohdan arvosta ovat pisteissä $x = 2{,}0$; $4{,}0$; $6{,}0$; $8{,}0$ ja $10{,}0\,\text{cm}$ järjestyksessä $0{,}7\,\%$, $1{,}2\,\%$, $2{,}0\,\%$, $3{,}7\,\%$ ja $45{,}2\,\%$. Kenttä on homogeeninen pisteissä $x = 0$ – $6{,}0\,\text{cm}$, ja kenttä heikkenee selvästi, kun lähestytään levyn reunaa.
 
 c) Neljän homogeenisen pisteen voimien summa on $$\begin{aligned} &60{,}2\,\mu\text{N} + 59{,}8\,\mu\text{N} + 59{,}5\,\mu\text{N} \\ &+ 59{,}0\,\mu\text{N} \\ &= 238{,}5\,\mu\text{N} \end{aligned}$$, joten voiman keskiarvo on $238{,}5\,\mu\text{N} : 4 = 59{,}6\,\mu\text{N}$. Kentän keskiarvo on $E = \dfrac{59{,}6 \cdot 10^{-6}\,\text{N}}{2{,}0 \cdot 10^{-9}\,\text{C}} = 2{,}98 \cdot 10^{4}\,\text{V/m}$. Vertailuarvo on $U : d = 600\,\text{V} : 0{,}020\,\text{m} = 3{,}0 \cdot 10^{4}\,\text{V/m}$.
 **Vastaus:** $3{,}0 \cdot 10^{4}\,\text{V/m}$ ($2{,}98 \cdot 10^{4}\,\text{V/m}$), kaksi merkitsevää numeroa kuten testivarauksessa. Tulos on sama kuin $U : d$, joten kenttä on levyjen välissä homogeeninen noin $6\,\text{cm}$:n päähän keskikohdasta.
@@ -236,7 +236,7 @@ Elektronin paino voidaan jättää huomiotta, mutta pölyhiukkasen ei.
 ## fy6-11-L3-04
 **Annettu:** Esimerkkiaineisto: levyjen etäisyys $d = 8{,}0\,\text{mm}$, positiivinen levy ylempänä, $g = 9{,}81\,\text{m/s}^2$; pisaroiden massat $3{,}8$; $4{,}6$; $3{,}2$; $5{,}1$ ja $4{,}2 \cdot 10^{-15}\,\text{kg}$ sekä leijumisjännitteet $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ ja $683\,\text{V}$
 **Kysytty:** a) pisaroiden varaukset ja merkki, b) alkeisvarausten lukumäärät ja alkeisvarauksen arvio, c) vertaus kirjallisuusarvoon, d) ilmanpuhdistimen toiminta; vastauslaatikkoon alkeisvarauksen arvio coulombeina
-**Periaate:** Leijuva pisara on levossa, joten sähköinen voima $qE$ ja paino $mg$ ovat yhtä suuret. Levyjen välinen kenttä on homogeeninen, $E = U : d$. Siis $qU : d = mg$. Kaikki varaukset ovat saman askeleen kokonaislukukertoja. Pienimmän varauksen oletetaan olevan yksi askel, jos muiden suhteet siihen ovat kokonaislukuja.
+**Periaate:** Leijuva pisara on levossa, joten sähköinen voima $qE$ ja paino $mg$ ovat yhtä suuret. Levyjen välinen kenttä on homogeeninen, $E = U : d$. Siis $qU : d = mg$. Kaikki varaukset ovat alkeisvarauksen kokonaislukukertoja. Pienimmän varauksen oletetaan olevan yksi alkeisvaraus, jos muiden varausten suhteet siihen ovat kokonaislukuja.
 **Kaava:** $$\begin{aligned} F &= G \\ qE &= mg \\ E &= \dfrac{U}{d} \\ q &= \dfrac{mgd}{U} \end{aligned}$$
 
 $e \approx \dfrac{S}{N}$, missä $S$ on suhteiden $q : n$ summa ja $N = 5$ pisaroiden lukumäärä
@@ -244,9 +244,9 @@ $e \approx \dfrac{S}{N}$, missä $S$ on suhteiden $q : n$ summa ja $N = 5$ pisar
 **Sijoitus:** a) Pisaralle 1 paino on $mg = 3{,}8 \cdot 10^{-15}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}73 \cdot 10^{-14}\,\text{N}$ ja $mgd = 3{,}73 \cdot 10^{-14}\,\text{N} \cdot 8{,}0 \cdot 10^{-3}\,\text{m} = 2{,}98 \cdot 10^{-16}\,\text{J}$, joten $q_1 = 2{,}98 \cdot 10^{-16}\,\text{J} : 931\,\text{V} = 3{,}20 \cdot 10^{-19}\,\text{C}$. Samoin pisaroille 2–5 saadaan $4{,}84 \cdot 10^{-19}\,\text{C}$, $1{,}59 \cdot 10^{-19}\,\text{C}$, $6{,}38 \cdot 10^{-19}\,\text{C}$ ja $4{,}83 \cdot 10^{-19}\,\text{C}$. Sähköisen voiman täytyy osoittaa ylös kohti positiivista levyä, joten pisarat ovat negatiivisia.
 
 b) Pienin varaus on pisaralla 3, $1{,}59 \cdot 10^{-19}\,\text{C}$. Muiden suhde siihen on $2{,}0$; $3{,}0$; $4{,}0$ ja $3{,}0$, joten alkeisvarausten lukumäärät ovat pisaroilla 1–5 järjestyksessä $n = 2$; $3$; $1$; $4$ ja $3$. Suhteet ovat kokonaislukuja, joten pisaran 3 varaus on yksi alkeisvaraus ($n = 1$). Kohdan c kirjallisuusarvo tukee valintaa. Suhteet $q : n$ ovat $1{,}60$; $1{,}61$; $1{,}59$; $1{,}60$ ja $1{,}61$, kaikki yksikössä $10^{-19}\,\text{C}$. Suhteiden summa on $8{,}01 \cdot 10^{-19}\,\text{C}$, joten $e \approx 8{,}01 \cdot 10^{-19}\,\text{C} : 5 = 1{,}60 \cdot 10^{-19}\,\text{C}$.
-**Vastaus:** c) Alkeisvarauksen arvio on $1{,}60 \cdot 10^{-19}\,\text{C}$, ja se poikkeaa kirjallisuusarvosta $1{,}602 \cdot 10^{-19}\,\text{C}$ alle $1\,\%$, mittaustarkkuuden rajoissa. Pisaroiden varaukset ovat eri suuria mutta tarkasti samojen askelten monikertoja: jos varaus voisi olla mikä tahansa, suhteet $q : n$ eivät olisi lähes vakioita. Siksi aineisto tukee sitä, että varaus esiintyy vain alkeisvarauksen monikertoina.
+**Vastaus:** c) Alkeisvarauksen arvio on $1{,}60 \cdot 10^{-19}\,\text{C}$, ja se poikkeaa kirjallisuusarvosta $1{,}602 \cdot 10^{-19}\,\text{C}$ alle $1\,\%$, mittaustarkkuuden rajoissa. Pisaroiden varaukset ovat erisuuruisia mutta mittaustarkkuuden rajoissa saman varauksen monikertoja: jos varaus voisi olla mikä tahansa, suhteet $q : n$ eivät olisi lähes vakioita. Siksi aineisto tukee sitä, että varaus esiintyy vain alkeisvarauksen monikertoina.
 
-d) Hiukkaset varataan, joten levyjen kentässä niihin kohdistuu voima $F = qE$ kohti vastakkaismerkkistä levyä ja ne liikkuvat sinne ja tarttuvat siihen. Kun jännite kasvaa, kenttä $E = U : d$ kasvaa, jolloin voima ja kiihtyvyys kasvavat samassa suhteessa jännitteeseen. Hiukkaset pääsevät levylle nopeammin, ja myös raskaammat ja vähemmän varautuneet hiukkaset kerääntyvät.
+d) Hiukkaset varataan, joten levyjen kentässä niihin kohdistuu voima $F = qE$ kohti vastakkaismerkkistä levyä. Hiukkaset liikkuvat levylle ja tarttuvat siihen. Kun jännite kasvaa, kenttä $E = U : d$ voimistuu, jolloin voima ja kiihtyvyys kasvavat samassa suhteessa kuin jännite. Hiukkaset pääsevät levylle nopeammin, ja myös raskaammat ja vähemmän varautuneet hiukkaset kerääntyvät levyille.
 **Järkevyys:** Tarkistus pisaralle 3: $$\begin{aligned} &1{,}59 \cdot 10^{-19}\,\text{C} \cdot 1580\,\text{V} \\ &: 0{,}0080\,\text{m} \\ &= 3{,}14 \cdot 10^{-14}\,\text{N} \end{aligned}$$ ja paino $3{,}2 \cdot 10^{-15}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}14 \cdot 10^{-14}\,\text{N}$. Suhteiden $q : n$ hajonta on $1{,}61 - 1{,}59 = 0{,}02$ yksikössä $10^{-19}\,\text{C}$ eli noin $1{,}3\,\%$ arvosta $1{,}60 \cdot 10^{-19}\,\text{C}$, mikä sopii aineiston mittaustarkkuuteen.
 
 ## fy6-11-L3-05
@@ -271,4 +271,4 @@ d) $$\begin{aligned} y &= \dfrac{1}{2} \cdot 1{,}33 \cdot 10^{4}\,\text{m/s}^2 \
 
 e) Pisara tulee puolivälistä, joten se osuu levyyn, jos poikkeama on yli $d : 2 = 2{,}5\,\text{mm}$. Nyt $1{,}67\,\text{mm} < 2{,}5\,\text{mm}$, joten pisara ei osu levyyn. Jännitteen kaksinkertaistuessa myös $E$, $F$ ja $a$ kaksinkertaistuvat, jolloin $y = 3{,}33\,\text{mm} > 2{,}5\,\text{mm}$, joten pisara osuu levyyn. Se saavuttaa poikkeaman $2{,}5\,\text{mm}$ ajassa $t = \sqrt{2 \cdot 2{,}5 \cdot 10^{-3}\,\text{m} : 2{,}67 \cdot 10^{4}\,\text{m/s}^2} = 4{,}3 \cdot 10^{-4}\,\text{s}$, jolloin se on edennyt $20\,\text{m/s} \cdot 4{,}3 \cdot 10^{-4}\,\text{s} = 8{,}7\,\text{mm} < 10\,\text{mm}$, eli osuma tapahtuu ennen levyjen päätä.
 **Vastaus:** $1{,}7\,\text{mm}$, kaksi merkitsevää numeroa kuten lähtötiedoissa. Pisara ei osu levyyn, mutta kaksinkertaisella jännitteellä osuisi.
-**Järkevyys:** Poikkeama on pienempi kuin levyjen puoliväli $2{,}5\,\text{mm}$, mikä sopii kirjoittimeen, jossa pisaran paikkaa säädetään jännitteellä. Vaakanopeudella $20\,\text{m/s}$ pisara kulkee levyjen ohi $0{,}5\,\text{ms}$:ssa, ja sinä aikana sivuttaisnopeus kasvaa arvoon $$\begin{aligned} &a \cdot t \\ &= 1{,}33 \cdot 10^{4}\,\text{m/s}^2 \\ &\cdot 5{,}0 \cdot 10^{-4}\,\text{s} \\ &= 6{,}7\,\text{m/s} \end{aligned}$$, joka on selvästi pienempi kuin $20\,\text{m/s}$.
+**Järkevyys:** Poikkeama on pienempi kuin puolet levyjen etäisyydestä, $2{,}5\,\text{mm}$, mikä sopii kirjoittimeen, jossa pisaran paikkaa säädetään jännitteellä. Vaakanopeudella $20\,\text{m/s}$ pisara kulkee levyjen välin läpi $0{,}5\,\text{ms}$:ssa, ja sinä aikana sivuttaisnopeus kasvaa arvoon $$\begin{aligned} &a \cdot t \\ &= 1{,}33 \cdot 10^{4}\,\text{m/s}^2 \\ &\cdot 5{,}0 \cdot 10^{-4}\,\text{s} \\ &= 6{,}7\,\text{m/s} \end{aligned}$$, joka on selvästi pienempi kuin $20\,\text{m/s}$.

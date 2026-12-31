@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2149115c77e4dcb7
+CONTENT-HASH: ef9412e1b65a026a
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json, `johtopaatos` model — 470 kWh is a rounded value given without "noin", while the other savings have it — "noin 470 kWh vuodessa".
+None.
 
 ## Checked
-- batch delta review: 52 · 9,0 kWh = 468 ≈ 470 kWh, kettle 121,7 ≈ 120 kWh, lamps 191,6 kWh, bill 40,86 + 9,00 = 49,86 € recomputed; no old 468 or 122 is left in lesson.md or inquiry.json; the added condition (stove at rated power, a thermostat lowers the real energy) is right; the choice still has one correct option and right feedback.
+- Batch delta review of the FY6 language pass, second round: read all 14 changed rows of this item in their context. 6,0 kW is three times 2,0 kW; 61 h less use a year; 10 min taken as 0,10 h gives 5,4 kWh; the meter reading is cumulative, so the difference is needed. Criteria against the model answers.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

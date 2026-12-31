@@ -1,5 +1,5 @@
 # Packet: FY6-sovella (Sovella itsenäisesti, fi)
-Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `27b428eedd0ad15c`.
+Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `600f805af57875bb`.
 House rules: `CLAUDE.md` (in your context). This is not a lesson: no inquiry stages, no exercises; judge the page as the Sovella itsenäisesti it is (an investigation: the student's working instructions by working mode, the figures and set-up sketches, the data tables and graphs, the teacher's notes; a guide: the screenshots of the software are the school's own and are judged for legibility and fit, not redrawn).
 
 ## Your standard (docs/EDITORIAL_QUALITY_STANDARD.md: severity and dimensions 7–10)
@@ -63,7 +63,29 @@ in a logical order; no needless repetition, ambiguity or over-long sentences; no
 huomata, että …", stacked "Tämä tarkoittaa, että …", every paragraph ending in a summary); headings consistent in
 form; exercise instructions that say exactly what to do; observations, conclusions and assumptions kept apart;
 correct case after a number and unit ("$80\,\text{N}$:n voimalla", the quantity in LaTeX: NOTES §1). A complete explanation is better than a shorter
-incomplete one: never shorten for brevity, never rewrite a correct sentence because another phrasing is possible.
+incomplete one: never shorten for brevity, never rewrite a sentence that is correct **and natural** because another
+phrasing is possible.
+
+**Clumsy Finnish is a finding, not a matter of taste** (teacher 2026-12-29, after ke1-7 was published with the first
+three sentences below; the old wording of this section let them through). Read every student-facing sentence aloud: the goals,
+the opening, the questions, the answer options, the feedback and the solutions, not only the theory. If a Finnish teacher
+would not say it that way to a class, report it as Important with the corrected sentence. Typical cases:
+
+| Clumsy | Natural | Why |
+| --- | --- | --- |
+| muuntamaan massan ainemääräksi ja takaisin | muuntamaan massan ainemääräksi ja ainemäärän massaksi | "ja takaisin" is a calque of "and back"; it is fine only for a route (kauppaan ja takaisin) |
+| molekyylejä on vielä aivan toista suuruusluokkaa enemmän | molekyylejä on valtavasti enemmän | stacked intensifiers, a mixed idiom |
+| Noin montako jyvää pussissa on? | Kuinka monta jyvää pussissa on suunnilleen? | *noin* belongs to a number, not to a question word |
+| kaksinkertainen määrä atomeja rautaan verrattuna | kaksi kertaa niin paljon atomeja kuin raudassa | noun style; say it with *kuin* |
+| kuinka monta kertaa enemmän | kuinka moninkertainen, kuinka monta kertaa niin paljon | "2 kertaa enemmän" is ambiguous |
+| Kummassa yhdessä tabletissa | Kumman valmisteen tabletissa | the words are piled up in an order nobody says |
+
+The cause is usually an English sentence pattern or a sentence squeezed to a word limit. Fix the sentence, not only the word.
+
+**An instruction says what is asked** (teacher 2026-12-29 on ke1-7 experiments 1 and 2: "En ymmärrä mitä tässä edes kysytään",
+"ainemäärää ei voi mitata vaa'alla"). The text of an experiment answers three things in this order: which question the student
+answers, what to do step by step, what to record. Nothing in it is left unexplained (why is there water on the other scale?).
+An instrument is said to show only what it really measures: a balance shows mass, and the amount of substance is calculated.
 English and Selkeä suomi versions are judged in their own language by the same standard. Selkeä suomi is also judged
 for S2 students (NOTES.md §12): a difficult word or physics term explained where it first appears, abstract ideas made
 concrete with a correct example, instructions that say what to do in order, *Luvun tärkeät käsitteet* that name the
@@ -183,7 +205,7 @@ whitespace anywhere.
   conclusion, a few words, never a sentence run. No new coloured boxes: headings, spacing and type do the work.
 - **A figure goes right after the paragraph, table or list it explains** and nowhere else. The build sets the two
   side by side on a wide screen only when they are about as tall (`build.py fig_side`), otherwise the figure stands
-  under its text; after the unit the text runs on in the reading column. So keep the paragraph a figure explains
+  under its text. What follows the unit runs on beside what is left of the figure (`build.py fig_flow`; teacher 2026-12-25); a photograph right after the figure stands under it in the figure column when enough text follows; a new `##` section starts under it. So keep the paragraph a figure explains
   about the size the figure needs (roughly 40–110 words for a 600×330 figure), and put a figure that explains a
   whole subsection after that subsection's last paragraph, not after a 200-word block.
 - **Calculations** stay in the source as one inline chain per step (§1, §3); the page splits long chains into
@@ -209,14 +231,14 @@ whitespace anywhere.
       "rasti": true,
       "source": "example",
       "source_note": "Mittaustulokset on laadittu tehtävää varten, mutta ne ovat samaa suuruusluokkaa kuin uuden litteän taskulamppupariston mittauksessa.",
-      "text": "Oppilas tutkii uutta litteää taskulamppuparistoa, jonka kyljessä lukee $4{,}5\\,\\text{V}$. Hän kytkee paristoon säädettävän vastuksen ja ampeerimittarin sekä jännitemittarin suoraan pariston napoihin (kuva). Hän säätää vastuksesta virran ja lukee sitä vastaavan napajännitteen $U$. Mittarit näyttävät virran $0{,}01\\,\\text{A}$:n ja jännitteen $0{,}01\\,\\text{V}$:n tarkkuudella. Oppilas mittasi virran kasvavassa järjestyksessä, ja piiri oli kytkettynä kunkin lukeman ajan noin minuutin. Paristo lämpeni mittausten aikana hieman, ja jännite näytti laskevan hitaasti myös silloin, kun virtaa ei muutettu. Tätä jännitteen hidasta muutosta ajan kuluessa kutsutaan ryömimiseksi. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa. Sarjan jälkeen oppilas mittasi jännitteen vielä kerran virralla $0{,}10\\,\\text{A}$: lukema oli $4{,}45\\,\\text{V}$ eli $0{,}03\\,\\text{V}$ pienempi kuin sarjan alussa.\n\nMittaustulokset (virta $I$, napajännite $U$):\n\n- $I = 0{,}10\\,\\text{A}$, $U = 4{,}48\\,\\text{V}$\n- $I = 0{,}20\\,\\text{A}$, $U = 4{,}37\\,\\text{V}$\n- $I = 0{,}30\\,\\text{A}$, $U = 4{,}22\\,\\text{V}$\n- $I = 0{,}40\\,\\text{A}$, $U = 4{,}13\\,\\text{V}$\n- $I = 0{,}50\\,\\text{A}$, $U = 3{,}99\\,\\text{V}$\n- $I = 0{,}60\\,\\text{A}$, $U = 3{,}89\\,\\text{V}$",
+      "text": "Opiskelija tutkii uutta litteää taskulamppuparistoa, jonka kyljessä lukee $4{,}5\\,\\text{V}$. Hän kytkee paristoon säädettävän vastuksen ja virtamittarin sekä jännitemittarin suoraan pariston napoihin (kuva). Hän säätää virtaa vastuksen avulla ja lukee kutakin virtaa vastaavan napajännitteen $U$. Mittarit näyttävät virran $0{,}01\\,\\text{A}$:n ja jännitteen $0{,}01\\,\\text{V}$:n tarkkuudella. Opiskelija mittasi virran kasvavassa järjestyksessä, ja piiri oli kytkettynä kunkin lukeman ajan noin minuutin. Paristo lämpeni mittausten aikana hieman, ja jännite näytti laskevan hitaasti myös silloin, kun virtaa ei muutettu. Tätä jännitteen hidasta muutosta ajan kuluessa kutsutaan ryömimiseksi. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa. Sarjan jälkeen opiskelija mittasi jännitteen vielä kerran virralla $0{,}10\\,\\text{A}$: lukema oli $4{,}45\\,\\text{V}$ eli $0{,}03\\,\\text{V}$ pienempi kuin sarjan alussa.\n\nMittaustulokset (virta $I$, napajännite $U$):\n\n- $I = 0{,}10\\,\\text{A}$, $U = 4{,}48\\,\\text{V}$\n- $I = 0{,}20\\,\\text{A}$, $U = 4{,}37\\,\\text{V}$\n- $I = 0{,}30\\,\\text{A}$, $U = 4{,}22\\,\\text{V}$\n- $I = 0{,}40\\,\\text{A}$, $U = 4{,}13\\,\\text{V}$\n- $I = 0{,}50\\,\\text{A}$, $U = 3{,}99\\,\\text{V}$\n- $I = 0{,}60\\,\\text{A}$, $U = 3{,}89\\,\\text{V}$",
       "figure": "fy6-sovella/fy6-s1-circuit",
       "parts": [
         {
           "id": "a",
           "kind": "graph",
           "points": 4,
-          "text": "Oppilas haluaa selvittää, miten pariston napajännite riippuu virrasta. Valitse paristolle sopiva malli ja esitä aineisto kuvaajana, josta mallin suureet voi lukea.",
+          "text": "Opiskelija haluaa selvittää, miten pariston napajännite riippuu virrasta. Valitse paristolle sopiva malli ja esitä aineisto kuvaajana, josta mallin suureet voi lukea.",
           "criteria": [
             {
               "text": "Kirjoitin pariston mallin, jossa on jännitelähde ja sisäinen resistanssi ($U = E - R_\\text{s} I$), ja valitsin kuvaajan suureiksi $I$ ja $U$.",
@@ -362,7 +384,7 @@ whitespace anywhere.
       "rasti": true,
       "source": "example",
       "source_note": "Kaapelin resistanssi ja lamppujen tiedot ovat keksittyjä, mutta samaa suuruusluokkaa kuin 12 voltin mökkisähköjärjestelmässä.",
-      "text": "Mökin pihavalot saavat sähkönsä $12{,}0\\,\\text{V}$:n akustosta. Akustolta lamppuihin johtaa pitkä kaapeli, jonka molempien johtimien yhteinen resistanssi on $0{,}80\\,\\Omega$. Piirissä on akuston jälkeen sulake. Kaapelin päässä on kaksi rinnan kytkettyä lamppua (kuva). Lamppu A on merkitty $12\\,\\text{V},\\ 24\\,\\text{W}$ ja lamppu B $12\\,\\text{V},\\ 12\\,\\text{W}$: merkintä kertoo tehon, kun lamppuun kytketään nimellisjännite. Oleta lamppujen resistanssit vakioiksi. Akuston sisäinen resistanssi on niin pieni, että sen voi jättää huomiotta.\n\nMuita tietoja:\n\n- sulakkeen nimellisvirta on $3{,}15\\,\\text{A}$\n- kaapeli kestää pitkäaikaisesti enintään $4{,}0\\,\\text{A}$ virran",
+      "text": "Mökin pihavalot saavat sähkönsä $12{,}0\\,\\text{V}$:n akustosta. Akustolta lamppuihin johtaa pitkä kaapeli, jonka molempien johtimien yhteinen resistanssi on $0{,}80\\,\\Omega$. Piirissä on akuston jälkeen sulake. Kaapelin päässä on kaksi rinnan kytkettyä lamppua (kuva). Lamppu A on merkitty $12\\,\\text{V},\\ 24\\,\\text{W}$ ja lamppu B $12\\,\\text{V},\\ 12\\,\\text{W}$: merkintä kertoo tehon, kun lamppuun kytketään nimellisjännite. Oleta lamppujen resistanssit vakioiksi. Akuston sisäinen resistanssi on niin pieni, että sen voi jättää huomiotta.\n\nMuita tietoja:\n\n- sulakkeen nimellisvirta on $3{,}15\\,\\text{A}$\n- kaapeli kestää pitkäaikaisesti enintään $4{,}0\\,\\text{A}$:n virran",
       "figure": "fy6-sovella/fy6-s2-circuit",
       "parts": [
         {
@@ -458,7 +480,7 @@ whitespace anywhere.
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Omistaja lisää piiriin rinnan kolmannen lampun C, joka on merkitty $12\\,\\text{V},\\ 36\\,\\text{W}$. Kuinka suuri virta akustosta tulee nyt kulkemaan? Arvioi, toimiiko piirin suojaus, ja perustele, millä perusteella sulakkeen nimellisvirta valitaan. Laske myös lamppujen jännite.",
+          "text": "Omistaja lisää piiriin rinnan kolmannen lampun C, joka on merkitty $12\\,\\text{V},\\ 36\\,\\text{W}$. Kuinka suuri virta akustosta nyt kulkee? Arvioi, toimiiko piirin suojaus, ja selitä, millä perusteella sulakkeen nimellisvirta valitaan. Laske myös lamppujen jännite.",
           "answer": {
             "value": 4.3,
             "unit": "A",
@@ -502,7 +524,7 @@ whitespace anywhere.
       "title": "Ruiskumaalaus",
       "rasti": true,
       "source": "example",
-      "source_note": "Suuruusluokat ovat samaa luokkaa kuin teollisessa sähköstaattisessa ruiskumaalauksessa, mutta tehtävän arvot on pyöristetty ja yksinkertaistettu.",
+      "source_note": "Arvot ovat samaa suuruusluokkaa kuin teollisessa sähköstaattisessa ruiskumaalauksessa, mutta tehtävän arvot on pyöristetty ja yksinkertaistettu.",
       "text": "Autonosa maalataan sähköstaattisella ruiskulla. Suutinlevyn potentiaali on $+60\\,\\text{kV}$ ja maadoitettu työkappale on $20\\,\\text{cm}$:n päässä. Suuttimesta lähtevät maalipisarat saavat positiivisen varauksen, ja ne kulkevat työkappaletta kohti. Oletetaan, että suutinlevyn ja työkappaleen välinen sähkökenttä on homogeeninen (kuva).\n\nYksi maalipisara:\n\n- massa $4{,}0 \\cdot 10^{-10}\\,\\text{kg}$\n- varaus $q = +6{,}0 \\cdot 10^{-13}\\,\\text{C}$\n- lähtee levosta suutinlevyltä\n\nMuita tietoja: ilman läpilyöntilujuus on noin $3\\,\\text{MV/m}$, putoamiskiihtyvyys $9{,}81\\,\\text{m/s}^2$ ja Coulombin lain vakio $k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{C}^2}$.",
       "figure": "fy6-sovella/fy6-s3-field",
       "parts": [
@@ -510,35 +532,35 @@ whitespace anywhere.
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuri sähkövoima pisaraan vaikuttaa? Arvioi, mitä muita voimia pisaraan vaikuttaa ja ovatko ne merkittäviä, ja arvioi, kestääkö ilma kentän.",
+          "text": "Pisara on matkalla suutinlevyltä alas kohti työkappaletta. Piirrä pisaran voimakuvio ja nimeä voimat. Laske sähköisen voiman suuruus ja arvioi, mitkä voimista ovat merkittäviä. Kestääkö ilma levyjen välisen kentän?",
           "answer": {
             "value": 1.8e-07,
             "unit": "N",
             "tolerance": 0.03
           },
           "criteria": [
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "Homogeenisessa kentässä $E = \\tfrac{U}{d}$ ja pisaraan vaikuttaa voima $F = qE$."
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$E = \\tfrac{60\\,000\\,\\text{V}}{0{,}20\\,\\text{m}} = 3{,}0 \\cdot 10^{5}\\,\\text{V/m}$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$F \\approx 1{,}8 \\cdot 10^{-7}\\,\\text{N}$"
-            },
-            {
-              "text": "Vertasin pisaran painoa sähkövoimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen.",
-              "tag": "math",
-              "points": 1,
-              "detail": "Paino $mg \\approx 3{,}9 \\cdot 10^{-9}\\,\\text{N}$ on vain noin $2\\,\\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny."
-            }
-          ]
+    {
+     "key": "fbd_directions",
+     "points": 1,
+     "detail": "Voimakuviossa sähköinen voima ja paino osoittavat alaspäin ja ilmanvastus ylöspäin, ja voimat on nimetty."
+    },
+    {
+     "key": "equation",
+     "points": 1,
+     "detail": "$E = U : d$ ja $F = qE$ on ratkaistu oikein."
+    },
+    {
+     "key": "units_precision",
+     "points": 1,
+     "detail": "$F \\approx 1{,}8 \\cdot 10^{-7}\\,\\text{N}$ oikealla yksiköllä."
+    },
+    {
+     "text": "Vertasin pisaran painoa sähköiseen voimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen.",
+     "tag": "math",
+     "points": 1,
+     "detail": "Painoa on verrattu sähköiseen voimaan, ilmanvastuksen merkitys on arvioitu (kasvaa nopeuden mukana) ja kenttää on verrattu läpilyöntilujuuteen."
+    }
+   ]
         },
         {
           "id": "b",
@@ -580,7 +602,7 @@ whitespace anywhere.
           "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta. Laske, kuinka suuri osa sähkökentän tekemästä työstä muuttuu liike-energiaksi, ja päättele, minne loput siirtyy.",
           "criteria": [
             {
-              "text": "Kirjoitin, että b-kohdan malli jätti ilmanvastuksen pois ja että ilmanvastus kasvaa nopeuden mukana, kunnes se on likimain yhtä suuri kuin sähkövoima.",
+              "text": "Kirjoitin, että b-kohdan malli jätti ilmanvastuksen pois ja että ilmanvastus kasvaa nopeuden mukana, kunnes se on likimain yhtä suuri kuin sähköinen voima.",
               "tag": "concept",
               "points": 1
             },
@@ -821,12 +843,12 @@ Pystyakselin asteikko alkaa arvosta $3{,}6\,\text{V}$, jotta pisteiden vähäine
 ### b)
 **Annettu:** a-kohdan suora, jolta luetaan pisteet $(0{,}10\,\text{A};\ 4{,}48\,\text{V})$ ja $(0{,}60\,\text{A};\ 3{,}88\,\text{V})$
 **Kysytty:** lähdejännite $E$ ja sisäinen resistanssi $R_\text{s}$
-**Periaate:** Mallin mukaan napajännite on $U = E - R_\text{s} I$. Suoran leikkauskohta pystyakselilla on virran arvolla nolla, jolloin pariston sisällä ei synny jännitehäviötä, joten leikkauskohta on $E$. Kulmakerroin kertoo, kuinka paljon napajännite laskee virran kasvaessa, joten se on $-R_\text{s}$.
+**Periaate:** Mallin mukaan napajännite on $U = E - R_\text{s} I$. Suora leikkaa pystyakselin, kun virta on nolla. Silloin pariston sisällä ei synny jännitehäviötä, joten leikkauskohta on $E$. Kulmakerroin kertoo, kuinka paljon napajännite laskee virran kasvaessa, joten se on $-R_\text{s}$.
 **Kuvaajan lukeminen:** Kulmakerroin luetaan piirretyn suoran kahdesta kaukana toisistaan olevasta pisteestä eikä vierekkäisistä mittauspisteistä: $(0{,}10\,\text{A};\ 4{,}48\,\text{V})$ ja $(0{,}60\,\text{A};\ 3{,}88\,\text{V})$. Niiden välillä $\Delta I = 0{,}50\,\text{A}$ ja $\Delta U = -0{,}60\,\text{V}$ (kuvaajan kulmakertoimen kolmio). Suora leikkaa pystyakselin kohdassa $4{,}60\,\text{V}$.
 **Kaava:** $$\begin{aligned} U &= E - R_\text{s} I \\ \dfrac{\Delta U}{\Delta I} &= -R_\text{s} \\ R_\text{s} &= -\dfrac{\Delta U}{\Delta I} \\ E &= U + R_\text{s} I \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännite on voltteina ja virta ampeereina, ja $1\,\text{V/A} = 1\,\Omega$.
 **Sijoitus:** $R_\text{s} = -\dfrac{-0{,}60\,\text{V}}{0{,}50\,\text{A}} = 1{,}2\,\Omega$ ja $E = 4{,}48\,\text{V} + 1{,}2\,\Omega \cdot 0{,}10\,\text{A} = 4{,}48\,\text{V} + 0{,}12\,\text{V} = 4{,}60\,\text{V}$
-**Vastaus:** $E \approx 4{,}6\,\text{V}$ ja $R_\text{s} \approx 1{,}2\,\Omega$, kaksi merkitsevää numeroa, koska kulmakerroin luetaan kuvaajalta eikä sitä voi lukea tarkemmin kuin kahden numeron tarkkuudella.
+**Vastaus:** $E \approx 4{,}6\,\text{V}$ ja $R_\text{s} \approx 1{,}2\,\Omega$, kaksi merkitsevää numeroa, koska kulmakerroin luetaan kuvaajasta eikä sitä voi lukea tarkemmin kuin kahden numeron tarkkuudella.
 **Järkevyys:** Lähdejännite on hieman pariston nimellisjännitettä $4{,}5\,\text{V}$ suurempi, mikä sopii uudelle paristolle. Sisäinen resistanssi on ohmin luokkaa, kuten litteillä taskulamppuparistoilla. Oikosulkuvirta olisi $\dfrac{E}{R_\text{s}} \approx 3{,}8\,\text{A}$.
 
 ### c)
@@ -850,7 +872,7 @@ Koska aika ja virta kasvavat yhtä aikaa, ajan vaikutus sekoittuu kulmakertoimee
 
 Lämpeneminen muuttaa myös $R_\text{s}$:ää mittauksen aikana (yleensä pienentää sitä), joten sen vaikutuksen suunta on epävarma.
 
-Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin ensin tuoreella paristolla.
+Lähdejännitteeseen vaikutus on pieni, koska pienimmän virran mittaus tehtiin ensimmäisenä, kun paristo oli vielä tuore.
 
 *Ryöminnän suuruus.* Ryömintä tarkoittaa jännitteen hidasta muutosta ajan kuluessa silloin, kun virta pysyy samana, ja ryöminnän suuruutta kuvaa jännitteen muutosnopeus eli muutos aikayksikössä. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa, joka on vain alle millimetri sekunnissa (noin $0{,}07\,\text{mm/s}$ kuparijohtimessa, jonka poikkipinta-ala on $0{,}5\,\text{mm}^2$ ja virta $0{,}5\,\text{A}$). Ryömintä osoittaa, että malli on idealisoitu: se käsittelee $E$:tä ja $R_\text{s}$:ää vakioina, vaikka todellinen paristo purkautuu ja lämpenee mittauksen aikana. Uusi mittaus virralla $0{,}10\,\text{A}$ antoi $4{,}45\,\text{V}$ eli $0{,}03\,\text{V}$ vähemmän kuin sarjan alussa. Sarjassa oli kuusi lukemaa, kukin noin minuutin ajan, joten jännitteen muutosnopeus on noin $\dfrac{0{,}03\,\text{V}}{6\,\text{min}} \approx 0{,}005\,\text{V/min}$. Pahimmillaan viimeinen piste on siis noin $0{,}03\,\text{V}$ liian alhaalla, ja kulmakerroin on liian suuri enintään $\dfrac{0{,}03\,\text{V}}{0{,}50\,\text{A}} = 0{,}06\,\Omega$.
 
@@ -930,23 +952,27 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 - Rinnankytkennän resistanssi lasketaan summana $6{,}0\,\Omega + 12\,\Omega$ tai korvaavaksi resistanssiksi saadaan käänteisluku, jota ei muuteta takaisin ($\tfrac{1}{4{,}0\,\Omega} = 0{,}25\,\text{S}$ kirjoitetaan resistanssiksi $0{,}25\,\Omega$).
 - Lamppujen jännitteeksi otetaan koko akuston jännite $12{,}0\,\text{V}$, ja kaapelin jännitehäviö unohdetaan.
 - c-kohdassa päätellään, että lamppu A ei muutu lainkaan, koska se on rinnan: unohdetaan, että kaapeli on sarjassa.
-- d-kohdassa sulakkeen ylittyminen todetaan, mutta sulakkeen tarkoitusta kaapelin suojaajana ei selitetä.
+- d-kohdassa sulakkeen nimellisvirran ylittyminen todetaan, mutta sulakkeen tarkoitusta kaapelin suojaajana ei selitetä.
 
 ## fy6-s3
 
 ### a)
 **Annettu:** potentiaaliero $U = 60\,\text{kV} = 6{,}0 \cdot 10^{4}\,\text{V}$, etäisyys $d = 20\,\text{cm}$, varaus $q = 6{,}0 \cdot 10^{-13}\,\text{C}$ ja massa $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$
-**Kysytty:** pisaraan vaikuttava sähkövoima $F$, painon merkitys ja kipinöinnin mahdollisuus
-**Periaate:** Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaaliero jaettuna etäisyydellä. Positiivisesti varautuneeseen pisaraan vaikuttaa kentän suuntainen voima, joten pisara kulkee kohti pienempää potentiaalia eli maadoitettua työkappaletta. Painon merkitys arvioidaan vertaamalla sitä sähkövoimaan, ja kipinöinti kentän voimakkuutta ilman läpilyöntilujuuteen.
+**Kysytty:** pisaran voimakuvio, sähköisen voiman suuruus $F$, voimien merkitys ja se, kestääkö ilma kentän
+**Periaate:** Voimakuviossa pisaraan vaikuttavat sähköinen voima $F = qE$ alaspäin, paino $G = mg$ alaspäin ja ilmanvastus liikkeen suuntaa vastaan eli ylöspäin.
+
+<svg data-fig="fy6-s3-forces" viewBox="0 0 300 296" role="img" aria-label="Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta l… <!-- figure body omitted (lines 216–228): see the inventory and the captures --></svg>
+
+Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaaliero jaettuna etäisyydellä.
 **Kaava:** $E = \dfrac{U}{d}$ ja $F = qE$
 **Muunnokset:** $20\,\text{cm} = 0{,}20\,\text{m}$ ja $60\,\text{kV} = 60 \cdot 1000\,\text{V} = 6{,}0 \cdot 10^{4}\,\text{V}$.
-**Sijoitus:** $E = \dfrac{6{,}0 \cdot 10^{4}\,\text{V}}{0{,}20\,\text{m}} = 3{,}0 \cdot 10^{5}\,\text{V/m}$ ja $F = 6{,}0 \cdot 10^{-13}\,\text{C} \cdot 3{,}0 \cdot 10^{5}\,\text{V/m} = 1{,}8 \cdot 10^{-7}\,\text{N}$
+**Sijoitus:** $E = U : d = 60\,\text{kV} : 0{,}20\,\text{m} = 3{,}0 \cdot 10^{5}\,\text{V/m}$ ja $F = qE = 6{,}0 \cdot 10^{-13}\,\text{C} \cdot 3{,}0 \cdot 10^{5}\,\text{V/m} = 1{,}8 \cdot 10^{-7}\,\text{N}$
 **Vastaus:** $F \approx 1{,}8 \cdot 10^{-7}\,\text{N}$ kentän suuntaan kohti työkappaletta, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Pisaran paino on $mg = 4{,}0 \cdot 10^{-10}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}9 \cdot 10^{-9}\,\text{N}$, eli vain noin $2\,\%$ sähkövoimasta, joten painon voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kentän voimakkuus $$3{,}0 \cdot 10^{5}\,\text{V/m} = 0{,}30\,\text{MV/m}$$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, joten kipinöintiä ei synny.
+**Järkevyys:** Paino on noin $3{,}9 \cdot 10^{-9}\,\text{N}$ eli noin $2\,\%$ sähköisestä voimasta, joten sen voi jättää pois. Ilmanvastus on lähdössä nolla, mutta kasvaa nopeuden mukana ja on lopulta merkittävä. Kenttä $0{,}30\,\text{MV/m}$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, joten ilma kestää sen.
 
 ### b)
 **Annettu:** $q = 6{,}0 \cdot 10^{-13}\,\text{C}$, $U = 6{,}0 \cdot 10^{4}\,\text{V}$, $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$ ja pisara lähtee levosta
-**Kysytty:** pisaran nopeus $v$ osuessaan työkappaleeseen; oletus: paino ja ilmanvastus jätetään pois
+**Kysytty:** pisaran nopeus $v$, kun pisara osuu työkappaleeseen; oletus: paino ja ilmanvastus jätetään pois
 **Periaate:** Sähkökentän pisaraan tekemä työ on varaus kertaa potentiaaliero, $W = qU$, ja se kasvattaa pisaran liike-energiaa. Paino ja ilmanvastus jätetään pois, joten muita voimia ei ole. Tällä tavalla riittää tietää potentiaaliero, eikä kentän voimakkuutta tai kiihtyvyyttä tarvita.
 **Kaava:** $$\begin{aligned} W &= qU \\ W &= \Delta E_\text{k} = \dfrac{1}{2} m v^2 - 0 \\ qU &= \dfrac{1}{2} m v^2 \\ v &= \sqrt{\dfrac{2 q U}{m}} \end{aligned}$$
 **Muunnokset:** Ei tarvita, kaikki suureet ovat perusyksiköissä; $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
@@ -956,7 +982,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 
 ### c)
 **Kysytty:** miksi mitattu osumanopeus $5{,}0\,\text{m/s}$ on paljon pienempi kuin b-kohdan tulos ja minne sähkökentän tekemä työ jää
-**Periaate:** B-kohdan malli jätti ilmanvastuksen pois. Ilmanvastus vaikuttaa pisaran liikkeen suuntaa vastaan, ja sen tekemä työ on negatiivista. Kun pisaran nopeus kasvaa, ilmanvastus kasvaa, ja pisara etenee nopeudella, jolla ilmanvastus ja sähkövoima ovat likimain yhtä suuret. Energian säilymisen mukaan sähkökentän tekemä työ ei häviä, vaan se siirtyy muualle.
+**Periaate:** B-kohdan malli jätti ilmanvastuksen pois. Ilmanvastus vaikuttaa pisaran liikkeen suuntaa vastaan, ja sen tekemä työ on negatiivista. Kun pisaran nopeus kasvaa, ilmanvastus kasvaa, ja pisara etenee nopeudella, jolla ilmanvastus ja sähköinen voima ovat likimain yhtä suuret. Energian säilymisen mukaan sähkökentän tekemä työ ei häviä, vaan se siirtyy muualle.
 **Mallivastaus:** *Selitys.* B-kohdan nopeus $13\,\text{m/s}$ olisi mahdollinen vain tyhjiössä. Ilmassa ilmanvastus rajoittaa nopeuden paljon pienemmäksi, joten b-kohdan tulos on pisaran suurin mahdollinen nopeus eli yläraja.
 
 *Laskenta.* Pisaran todellinen liike-energia on $$\begin{aligned} \dfrac{1}{2} m v^2 &= \dfrac{1}{2} \cdot 4{,}0 \cdot 10^{-10}\,\text{kg} \\ &\cdot (5{,}0\,\text{m/s})^2 \\ &= 5{,}0 \cdot 10^{-9}\,\text{J} \end{aligned}$$. Sähkökentän tekemä työ on $3{,}6 \cdot 10^{-8}\,\text{J}$, joten liike-energiaksi päätyy vain $\dfrac{5{,}0 \cdot 10^{-9}\,\text{J}}{3{,}6 \cdot 10^{-8}\,\text{J}} \approx 14\,\%$.
@@ -980,7 +1006,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 - b-kohdan voi ratkaista myös kiihtyvyydestä: $a = \tfrac{F}{m} = 450\,\text{m/s}^2$ ja $v = \sqrt{2 a d}$, kunhan ratkaisu perustuu a-kohdan voimaan ja matkaan $0{,}20\,\text{m}$. Täyttää rastit *Käytin energiaperiaatetta tai voiman…* (b), *Kirjoitin lähtöyhtälön ja ratkaisin…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 
 ### Yleisiä virheitä
-- Potentiaaliero $60\,\text{kV}$ sijoitetaan kilovoltteina, jolloin kenttä saadaan väärin tuhatkertaisena tai tuhannesosana.
+- Potentiaaliero $60\,\text{kV}$ sijoitetaan kilovoltteina, jolloin kentän voimakkuudeksi saadaan tuhatkertainen arvo tai tuhannesosa oikeasta.
 - Voimaksi lasketaan $U : d$, jolloin kentän voimakkuus sekoitetaan voimaan.
 - b-kohdassa käytetään kaavaa $v = \sqrt{2 a d}$ kiihtyvyydellä $g$ tai lasketaan työ painosta.
 - Pisaran energian ilmoitetaan "häviävän" tai "hukkuvan"; energia siirtyy ilmaan, jonka sisäenergia kasvaa, ja sieltä lämpönä ympäristöön.
@@ -1044,8 +1070,9 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 
 ## Figure inventory (inline figures; the captures `fig-N-390` show them in page order)
 - `content/fi/FY6/sovella/solutions.md:24–91` [fy6-s1-graph] in “a)”: Kuvaaja: pariston napajännite U voltteina virran I funktiona ampeereina. Kuusi mustaa pistettä virroilla 0,10–0,60 A; jännite pienenee arvosta 4,48 V arvoon 3,89 V. Pisteisiin on sovitettu suora, joka kulkee pisteiden lo — labels: $0{,}1$ · $0{,}2$ · $0{,}3$ · $0{,}4$ · $0{,}5$ · $0{,}6$ · $0{,}7$ · $0{,}8$ · $3{,}8$ · $4{,}0$ · $4{,}2$ · $4{,}4$ · $4{,}6$ · $4{,}8$ · $I\ (\text{A})$ · $U\ (\text{V})$ · $3{,}6$ · $0$ · <span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta I = 0{,}50\,\text{A}$</span> · <spa
+- `content/fi/FY6/sovella/solutions.md:216–228` [fy6-s3-forces] in “a)”: Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja — labels: $\overline{F}$ · $\overline{G}$ · $\overline{F}_\text{v}$ · $\text{Nuolet eivät ole mittakaavassa.}$
 
-## Screenshots (current: they show the content hash above; paths relative to the folder that holds review/; contact sheets first, then the captures your judgement needs at full size)
+## Screenshots (STALE or MISSING: run `python3 scripts/screenshot.py FY6-sovella --if-stale` first and use the list it writes to review/shots.md; paths relative to the folder that holds review/; contact sheets first, then the captures your judgement needs at full size)
 | file | shows | px | ≈ tokens |
 |---|---|---|---|
 | review/shots/contact-1.png | contact sheet: captures #1–#12 | 1260×1932 | 3245 |
@@ -1058,7 +1085,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/contact-8.png | contact sheet: captures #85–#96 | 1260×1932 | 3245 |
 | review/shots/contact-9.png | contact sheet: captures #97–#108 | 1260×1224 | 2056 |
 | review/shots/contact-10.png | contact sheet: captures #109–#120 | 1260×1224 | 2056 |
-| review/shots/contact-11.png | contact sheet: captures #121–#124 | 1260×416 | 698 |
+| review/shots/contact-11.png | contact sheet: captures #121–#125 | 1260×820 | 1377 |
 | review/shots/FY6-sovella-top-390.png | #1 first screen at 390 px | 390×844 | 438 |
 | review/shots/FY6-sovella-page-390-1.png | #2 the whole page at 390 px, every box open (teacher's notes included) (part 1/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-2.png | #3 the whole page at 390 px, every box open (teacher's notes included) (part 2/43) | 366×1408 | 687 |
@@ -1102,87 +1129,88 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-page-390-40.png | #41 the whole page at 390 px, every box open (teacher's notes included) (part 40/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-41.png | #42 the whole page at 390 px, every box open (teacher's notes included) (part 41/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-42.png | #43 the whole page at 390 px, every box open (teacher's notes included) (part 42/43) | 366×1408 | 687 |
-| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×959 | 467 |
+| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×937 | 457 |
 | review/shots/FY6-sovella-fig-1-390.png | #45 figure 1 in “1Taskulampun paristo 15 p”: Kytkentäkaavio, ei mittakaavassa: pariston mittaus. Vasemmalla on tutkittava paristo, plus | 332×182 | 80 |
 | review/shots/FY6-sovella-fig-2-390.png | #46 figure 2 in “Mallivastaus”: Kuvaaja: pariston napajännite U voltteina virran I funktiona ampeereina. Kuusi mustaa pist | 306×202 | 82 |
 | review/shots/FY6-sovella-fig-3-390.png | #47 figure 3 in “2Mökin pihavalot 15 p”: Kytkentäkaavio, ei mittakaavassa: mökin valaistus. Vasemmalla on 12 voltin akku, plusnapa  | 332×176 | 77 |
 | review/shots/FY6-sovella-fig-4-390.png | #48 figure 4 in “3Ruiskumaalaus 16 p”: Kaaviokuva, ei mittakaavassa: ruiskumaalauksen sähkökenttä. Ylhäällä on vaakasuora suutinl | 332×203 | 89 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-1.png | #49 inquiry stage Taskulampun paristo 15 p (part 1/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-2.png | #50 inquiry stage Taskulampun paristo 15 p (part 2/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-3.png | #51 inquiry stage Taskulampun paristo 15 p (part 3/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-4.png | #52 inquiry stage Taskulampun paristo 15 p (part 4/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-5.png | #53 inquiry stage Taskulampun paristo 15 p (part 5/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-6.png | #54 inquiry stage Taskulampun paristo 15 p (part 6/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-7.png | #55 inquiry stage Taskulampun paristo 15 p (part 7/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-8.png | #56 inquiry stage Taskulampun paristo 15 p (part 8/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-9.png | #57 inquiry stage Taskulampun paristo 15 p (part 9/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-10.png | #58 inquiry stage Taskulampun paristo 15 p (part 10/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-11.png | #59 inquiry stage Taskulampun paristo 15 p (part 11/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-12.png | #60 inquiry stage Taskulampun paristo 15 p (part 12/12) | 366×1128 | 550 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-1.png | #61 inquiry stage Mökin pihavalot 15 p (part 1/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-2.png | #62 inquiry stage Mökin pihavalot 15 p (part 2/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-3.png | #63 inquiry stage Mökin pihavalot 15 p (part 3/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-4.png | #64 inquiry stage Mökin pihavalot 15 p (part 4/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-5.png | #65 inquiry stage Mökin pihavalot 15 p (part 5/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-6.png | #66 inquiry stage Mökin pihavalot 15 p (part 6/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-7.png | #67 inquiry stage Mökin pihavalot 15 p (part 7/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-8.png | #68 inquiry stage Mökin pihavalot 15 p (part 8/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-9.png | #69 inquiry stage Mökin pihavalot 15 p (part 9/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-10.png | #70 inquiry stage Mökin pihavalot 15 p (part 10/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-11.png | #71 inquiry stage Mökin pihavalot 15 p (part 11/11) | 366×1112 | 542 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-1.png | #72 inquiry stage Ruiskumaalaus 16 p (part 1/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-2.png | #73 inquiry stage Ruiskumaalaus 16 p (part 2/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-3.png | #74 inquiry stage Ruiskumaalaus 16 p (part 3/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-4.png | #75 inquiry stage Ruiskumaalaus 16 p (part 4/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-5.png | #76 inquiry stage Ruiskumaalaus 16 p (part 5/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-6.png | #77 inquiry stage Ruiskumaalaus 16 p (part 6/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-7.png | #78 inquiry stage Ruiskumaalaus 16 p (part 7/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-8.png | #79 inquiry stage Ruiskumaalaus 16 p (part 8/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-9.png | #80 inquiry stage Ruiskumaalaus 16 p (part 9/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-10.png | #81 inquiry stage Ruiskumaalaus 16 p (part 10/10) | 366×1351 | 659 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-1.png | #82 inquiry stage Kameran salama 14 p (part 1/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-2.png | #83 inquiry stage Kameran salama 14 p (part 2/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-3.png | #84 inquiry stage Kameran salama 14 p (part 3/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-4.png | #85 inquiry stage Kameran salama 14 p (part 4/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-5.png | #86 inquiry stage Kameran salama 14 p (part 5/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-6.png | #87 inquiry stage Kameran salama 14 p (part 6/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-7.png | #88 inquiry stage Kameran salama 14 p (part 7/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-8.png | #89 inquiry stage Kameran salama 14 p (part 8/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-9.png | #90 inquiry stage Kameran salama 14 p (part 9/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #91 inquiry stage Kameran salama 14 p (part 10/10) | 366×912 | 445 |
-| review/shots/FY6-sovella-top-1280.png | #92 first screen at 1280 px | 1280×900 | 1536 |
-| review/shots/FY6-sovella-page-1280-1.png | #93 the whole page at 1280 px, every box open (teacher's notes included) (part 1/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-2.png | #94 the whole page at 1280 px, every box open (teacher's notes included) (part 2/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-3.png | #95 the whole page at 1280 px, every box open (teacher's notes included) (part 3/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-4.png | #96 the whole page at 1280 px, every box open (teacher's notes included) (part 4/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-5.png | #97 the whole page at 1280 px, every box open (teacher's notes included) (part 5/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-6.png | #98 the whole page at 1280 px, every box open (teacher's notes included) (part 6/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-7.png | #99 the whole page at 1280 px, every box open (teacher's notes included) (part 7/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-8.png | #100 the whole page at 1280 px, every box open (teacher's notes included) (part 8/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-9.png | #101 the whole page at 1280 px, every box open (teacher's notes included) (part 9/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-10.png | #102 the whole page at 1280 px, every box open (teacher's notes included) (part 10/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-11.png | #103 the whole page at 1280 px, every box open (teacher's notes included) (part 11/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-12.png | #104 the whole page at 1280 px, every box open (teacher's notes included) (part 12/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-13.png | #105 the whole page at 1280 px, every box open (teacher's notes included) (part 13/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-14.png | #106 the whole page at 1280 px, every box open (teacher's notes included) (part 14/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-15.png | #107 the whole page at 1280 px, every box open (teacher's notes included) (part 15/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-16.png | #108 the whole page at 1280 px, every box open (teacher's notes included) (part 16/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-17.png | #109 the whole page at 1280 px, every box open (teacher's notes included) (part 17/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-18.png | #110 the whole page at 1280 px, every box open (teacher's notes included) (part 18/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-19.png | #111 the whole page at 1280 px, every box open (teacher's notes included) (part 19/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-20.png | #112 the whole page at 1280 px, every box open (teacher's notes included) (part 20/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-21.png | #113 the whole page at 1280 px, every box open (teacher's notes included) (part 21/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-22.png | #114 the whole page at 1280 px, every box open (teacher's notes included) (part 22/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-23.png | #115 the whole page at 1280 px, every box open (teacher's notes included) (part 23/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-24.png | #116 the whole page at 1280 px, every box open (teacher's notes included) (part 24/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-25.png | #117 the whole page at 1280 px, every box open (teacher's notes included) (part 25/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-26.png | #118 the whole page at 1280 px, every box open (teacher's notes included) (part 26/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-27.png | #119 the whole page at 1280 px, every box open (teacher's notes included) (part 27/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-28.png | #120 the whole page at 1280 px, every box open (teacher's notes included) (part 28/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-29.png | #121 the whole page at 1280 px, every box open (teacher's notes included) (part 29/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-30.png | #122 the whole page at 1280 px, every box open (teacher's notes included) (part 30/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-31.png | #123 the whole page at 1280 px, every box open (teacher's notes included) (part 31/32) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-32.png | #124 the whole page at 1280 px, every box open (teacher's notes included) (part 32/32) | 1160×243 | 375 |
+| review/shots/FY6-sovella-fig-5-390.png | #49 figure 5 in “Mallivastaus”: Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara suorakulmiona. Pisarasta lähtee al | 306×159 | 64 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-1.png | #50 inquiry stage Taskulampun paristo 15 p (part 1/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-2.png | #51 inquiry stage Taskulampun paristo 15 p (part 2/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-3.png | #52 inquiry stage Taskulampun paristo 15 p (part 3/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-4.png | #53 inquiry stage Taskulampun paristo 15 p (part 4/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-5.png | #54 inquiry stage Taskulampun paristo 15 p (part 5/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-6.png | #55 inquiry stage Taskulampun paristo 15 p (part 6/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-7.png | #56 inquiry stage Taskulampun paristo 15 p (part 7/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-8.png | #57 inquiry stage Taskulampun paristo 15 p (part 8/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-9.png | #58 inquiry stage Taskulampun paristo 15 p (part 9/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-10.png | #59 inquiry stage Taskulampun paristo 15 p (part 10/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-11.png | #60 inquiry stage Taskulampun paristo 15 p (part 11/12) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-12.png | #61 inquiry stage Taskulampun paristo 15 p (part 12/12) | 366×1128 | 550 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-1.png | #62 inquiry stage Mökin pihavalot 15 p (part 1/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-2.png | #63 inquiry stage Mökin pihavalot 15 p (part 2/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-3.png | #64 inquiry stage Mökin pihavalot 15 p (part 3/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-4.png | #65 inquiry stage Mökin pihavalot 15 p (part 4/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-5.png | #66 inquiry stage Mökin pihavalot 15 p (part 5/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-6.png | #67 inquiry stage Mökin pihavalot 15 p (part 6/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-7.png | #68 inquiry stage Mökin pihavalot 15 p (part 7/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-8.png | #69 inquiry stage Mökin pihavalot 15 p (part 8/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-9.png | #70 inquiry stage Mökin pihavalot 15 p (part 9/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-10.png | #71 inquiry stage Mökin pihavalot 15 p (part 10/11) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-11.png | #72 inquiry stage Mökin pihavalot 15 p (part 11/11) | 366×1112 | 542 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-1.png | #73 inquiry stage Ruiskumaalaus 16 p (part 1/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-2.png | #74 inquiry stage Ruiskumaalaus 16 p (part 2/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-3.png | #75 inquiry stage Ruiskumaalaus 16 p (part 3/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-4.png | #76 inquiry stage Ruiskumaalaus 16 p (part 4/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-5.png | #77 inquiry stage Ruiskumaalaus 16 p (part 5/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-6.png | #78 inquiry stage Ruiskumaalaus 16 p (part 6/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-7.png | #79 inquiry stage Ruiskumaalaus 16 p (part 7/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-8.png | #80 inquiry stage Ruiskumaalaus 16 p (part 8/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-9.png | #81 inquiry stage Ruiskumaalaus 16 p (part 9/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-10.png | #82 inquiry stage Ruiskumaalaus 16 p (part 10/10) | 366×1328 | 648 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-1.png | #83 inquiry stage Kameran salama 14 p (part 1/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-2.png | #84 inquiry stage Kameran salama 14 p (part 2/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-3.png | #85 inquiry stage Kameran salama 14 p (part 3/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-4.png | #86 inquiry stage Kameran salama 14 p (part 4/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-5.png | #87 inquiry stage Kameran salama 14 p (part 5/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-6.png | #88 inquiry stage Kameran salama 14 p (part 6/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-7.png | #89 inquiry stage Kameran salama 14 p (part 7/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-8.png | #90 inquiry stage Kameran salama 14 p (part 8/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-9.png | #91 inquiry stage Kameran salama 14 p (part 9/10) | 366×1408 | 687 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #92 inquiry stage Kameran salama 14 p (part 10/10) | 366×912 | 445 |
+| review/shots/FY6-sovella-top-1280.png | #93 first screen at 1280 px | 1280×900 | 1536 |
+| review/shots/FY6-sovella-page-1280-1.png | #94 the whole page at 1280 px, every box open (teacher's notes included) (part 1/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-2.png | #95 the whole page at 1280 px, every box open (teacher's notes included) (part 2/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-3.png | #96 the whole page at 1280 px, every box open (teacher's notes included) (part 3/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-4.png | #97 the whole page at 1280 px, every box open (teacher's notes included) (part 4/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-5.png | #98 the whole page at 1280 px, every box open (teacher's notes included) (part 5/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-6.png | #99 the whole page at 1280 px, every box open (teacher's notes included) (part 6/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-7.png | #100 the whole page at 1280 px, every box open (teacher's notes included) (part 7/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-8.png | #101 the whole page at 1280 px, every box open (teacher's notes included) (part 8/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-9.png | #102 the whole page at 1280 px, every box open (teacher's notes included) (part 9/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-10.png | #103 the whole page at 1280 px, every box open (teacher's notes included) (part 10/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-11.png | #104 the whole page at 1280 px, every box open (teacher's notes included) (part 11/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-12.png | #105 the whole page at 1280 px, every box open (teacher's notes included) (part 12/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-13.png | #106 the whole page at 1280 px, every box open (teacher's notes included) (part 13/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-14.png | #107 the whole page at 1280 px, every box open (teacher's notes included) (part 14/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-15.png | #108 the whole page at 1280 px, every box open (teacher's notes included) (part 15/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-16.png | #109 the whole page at 1280 px, every box open (teacher's notes included) (part 16/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-17.png | #110 the whole page at 1280 px, every box open (teacher's notes included) (part 17/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-18.png | #111 the whole page at 1280 px, every box open (teacher's notes included) (part 18/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-19.png | #112 the whole page at 1280 px, every box open (teacher's notes included) (part 19/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-20.png | #113 the whole page at 1280 px, every box open (teacher's notes included) (part 20/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-21.png | #114 the whole page at 1280 px, every box open (teacher's notes included) (part 21/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-22.png | #115 the whole page at 1280 px, every box open (teacher's notes included) (part 22/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-23.png | #116 the whole page at 1280 px, every box open (teacher's notes included) (part 23/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-24.png | #117 the whole page at 1280 px, every box open (teacher's notes included) (part 24/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-25.png | #118 the whole page at 1280 px, every box open (teacher's notes included) (part 25/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-26.png | #119 the whole page at 1280 px, every box open (teacher's notes included) (part 26/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-27.png | #120 the whole page at 1280 px, every box open (teacher's notes included) (part 27/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-28.png | #121 the whole page at 1280 px, every box open (teacher's notes included) (part 28/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-29.png | #122 the whole page at 1280 px, every box open (teacher's notes included) (part 29/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-30.png | #123 the whole page at 1280 px, every box open (teacher's notes included) (part 30/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-31.png | #124 the whole page at 1280 px, every box open (teacher's notes included) (part 31/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-32.png | #125 the whole page at 1280 px, every box open (teacher's notes included) (part 32/32) | 1160×396 | 612 |
 
 ## Report: write `content/fi/FY6/sovella/review/visual.md` with the Write tool (format and severities: .claude/agents/visual-editorial-reviewer.md), under 400 words; a report only in your reply is not recorded: the gate reads the file
 Line 1 `VERDICT: PASS` or `VERDICT: FAIL`; line 2 `CONTENT-HASH: <output of python3 scripts/practice.py hash FY6>` run at the start and again at the end. Then `## Blocking` (FAIL if and only if non-empty; `[Critical|Major] file/figure — problem — why it matters — fix`), `## Polish` (at most five `[Minor]`), `## Checked` (the captures you opened; at most ten lines), `## Scores` (illustrations · typography · Finnish · accessibility, 1–5). A PASS needs the captures: if you could not look, FAIL with `visual verification incomplete`. Never edit any file but your report.

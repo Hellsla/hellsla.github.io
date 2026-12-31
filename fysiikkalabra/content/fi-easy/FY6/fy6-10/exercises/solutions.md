@@ -226,7 +226,7 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Kaava:** $F = k\,\dfrac{\lvert q_1 q_2 \rvert}{r^2}$
 **Muunnokset:** $q_1 = 5{,}0\,\text{nC} = 5{,}0 \cdot 10^{-9}\,\text{C}$; $q_2 = 8{,}0\,\text{nC} = 8{,}0 \cdot 10^{-9}\,\text{C}$; $r = 4{,}0\,\text{cm} = 4{,}0 \cdot 0{,}01\,\text{m} = 0{,}040\,\text{m}$. Lopuksi $1\,\text{N} = 1000\,\text{mN}$.
 **Sijoitus:** $$\begin{aligned} F &= 8{,}987\,55 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{5{,}0 \cdot 10^{-9}\,\text{C} \cdot 8{,}0 \cdot 10^{-9}\,\text{C}}{(0{,}040\,\text{m})^2} \\ &= 2{,}247 \cdot 10^{-4}\,\text{N} \\ &= 0{,}2247\,\text{mN} \end{aligned}$$
-**Vastaus:** $0{,}22\,\text{mN}$. Vastauksessa on kaksi merkitsevää numeroa, koska varaukset ja etäisyys on annettu kahdella numerolla. Voima on hylkivä, koska molemmat varaukset ovat positiivisia. Taulukon eri painosten pienet erot eivät haittaa, koska vastauksessa on toleranssi.
+**Vastaus:** $0{,}22\,\text{mN}$. Vastauksessa on kaksi merkitsevää numeroa, koska varaukset ja etäisyys on annettu kahdella numerolla. Voima on hylkivä, koska molemmat varaukset ovat positiivisia. Vastaus hyväksytään, vaikka vakio olisi taulukossasi pyöristetty vähän eri tavalla.
 **Järkevyys:** Arvio: $$\begin{aligned} &9 \cdot 10^{9} \cdot 40 \cdot 10^{-18} \\ &: 1{,}6 \cdot 10^{-3}\,\text{N} \\ &\approx 2{,}3 \cdot 10^{-4}\,\text{N} \end{aligned}$$. Se on lähes sama luku. Voima on pieni, kuten nanocoulombin varauksilla kuuluukin olla.
 
 ## fy6-10-L2-09

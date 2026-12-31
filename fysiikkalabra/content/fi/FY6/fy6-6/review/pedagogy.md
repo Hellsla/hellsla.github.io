@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ea4a322c08f2b35c
+CONTENT-HASH: a0bee2e4188df15b
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request about model values or measurements matches the model answer ("Arvot ovat mallin laskemia") and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: changed lines read in context (johdon tehon ratkaisu inquiry.jsonissa); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

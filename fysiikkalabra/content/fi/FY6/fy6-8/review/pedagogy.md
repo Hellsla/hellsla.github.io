@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d1ccd7e10d2327ae
+CONTENT-HASH: f3bd0ffcef68afc0
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request about model values or measurements matches the model answer (constant source voltage and internal resistance in the model) and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: the changed feedback, simulation instruction, prompts and criteria in context; clear, terms match the lesson. The rest stands on the previous PASS.

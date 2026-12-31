@@ -310,7 +310,7 @@ The efficiency of a cell is the electric power it gives divided by the power of 
 where $\eta$ is the efficiency, $P$ the electric power of the cell ($\text{W}$), $G$ the irradiance of the radiation incident on the surface, that is, the radiant power per unit area ($\text{W/m}^2$), and $A$ the area of the cell ($\text{m}^2$). On a clear summer day, when the sun shines perpendicularly onto the cell, $G$ is about $1000\,\text{W/m}^2$. The area of the panel in the figure is $60\,\text{cm}^2 = 0.0060\,\text{m}^2$, so the light arriving at it is $1000\,\tfrac{\text{W}}{\text{m}^2} \cdot 0.0060\,\text{m}^2 = 6.0\,\text{W}$, and the efficiency is $0.92\,\text{W} : 6.0\,\text{W} \approx 15\,\%$. The efficiency of ordinary silicon cells is about $15$–$22\,\%$.
 
 ## Worked example
-The red LED of a bicycle's rear light is run on a $6.0\,\text{V}$ battery. The voltage of the LED is $2.0\,\text{V}$ when its current is $20\,\text{mA}$. What series resistor is needed, and how large is the power that becomes internal energy in the resistor?
+The red LED of a bicycle's rear light is run on a $6.0\,\text{V}$ battery. The voltage of the LED is $2.0\,\text{V}$ when its current is $20\,\text{mA}$. What series resistor is needed, and at what power is electrical energy converted into internal energy in the resistor?
 
 <!-- vaihe -->
 
@@ -349,7 +349,7 @@ The red LED of a bicycle's rear light is run on a $6.0\,\text{V}$ battery. The v
 
 <!-- vaihe -->
 
-**Answer.** The resistance of the series resistor is $200\,\Omega$, and the power that becomes internal energy in the resistor is $0.080\,\text{W}$, two significant figures like the voltages and the current.
+**Answer.** The resistance of the series resistor is $200\,\Omega$, and the power of the resistor is $0.080\,\text{W}$, two significant figures like the voltages and the current.
 
 <!-- vaihe -->
 

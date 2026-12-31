@@ -67,8 +67,8 @@
           "feedback": "Oikein: kilowattitunti on energian yksikkö, $1\\,\\text{kWh} = 1\\,\\text{kW} \\cdot 1\\,\\text{h}$. Se kertoo, kuinka paljon sähköenergiaa on käytetty, ei sitä, kuinka nopeasti."
         },
         {
-          "text": "Hintaa, koska sähköyhtiö laskuttaa sähkön tunnin jaksoissa kerrallaan.",
-          "feedback": "Kilowattitunti on energian yksikkö, ei rahan. Hinta lasketaan kertomalla kulutettu energia hinnalla, joka on esimerkiksi $15\\,\\text{snt/kWh}$."
+          "text": "Hintaa, koska sähköyhtiö laskuttaa sähkön tunti kerrallaan.",
+          "feedback": "Kilowattitunti on energian yksikkö, ei rahan. Kustannus lasketaan kertomalla kulutettu energia kilowattitunnin hinnalla, joka on esimerkiksi $15\\,\\text{snt/kWh}$."
         }
       ]
     },
@@ -101,7 +101,7 @@
       "kind": [
         "reasoning"
       ],
-      "text": "Mikroaaltouuni ottaa sähköverkosta tehon $1{,}2\\,\\text{kW}$. Sillä lämmitetään ateria, ja uuni on päällä $3{,}0\\,\\text{min}$. Mikä on uunin lämmityksen aikana käyttämän sähköenergian suuruusluokka?",
+      "text": "Mikroaaltouuni ottaa sähköverkosta tehon $1{,}2\\,\\text{kW}$. Sillä lämmitetään ateria, ja uuni on päällä $3{,}0\\,\\text{min}$. Mitä suuruusluokkaa on sähköenergia, jonka uuni käyttää lämmityksen aikana?",
       "answer": "noin $0{,}060\\,\\text{kWh}$",
       "unit": "",
       "tolerance": 0.02,
@@ -138,7 +138,7 @@
       "unit": "MJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     }
   ],
@@ -186,7 +186,7 @@
       "id": "fy6-7-L2-05",
       "level": 2,
       "core": true,
-      "text": "Kotitalouden laitteiden käyttö on koottu taulukkoon (esimerkkiaineisto). Teho on laitteen teho käytön aikana ja aika käyttöaika vuorokaudessa.\n\na) Laske kunkin laitteen energia vuorokaudessa kilowattitunteina ja selvitä, mikä laite käyttää eniten energiaa.\n\nb) Laske laitteiden yhteinen energia vuodessa ($365$ vuorokautta) kilowattitunteina.\n\nc) Valitse yksi laite, jonka energiaa kannattaa pienentää, ja perustele valinta.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Kotitalouden laitteiden käyttö on koottu taulukkoon (esimerkkiaineisto). Taulukon teho on laitteen teho käytön aikana, ja aika on laitteen käyttöaika vuorokaudessa.\n\na) Laske kunkin laitteen energia vuorokaudessa kilowattitunteina ja selvitä, mikä laite käyttää eniten energiaa.\n\nb) Laske laitteiden yhteinen energia vuodessa ($365$ vuorokautta) kilowattitunteina.\n\nc) Valitse yksi laite, jonka energiankulutusta kannattaa pienentää, ja perustele valintasi.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -234,7 +234,7 @@
       "id": "fy6-7-L2-06",
       "level": 2,
       "core": true,
-      "text": "Perheen sähkömittarin lukemat kirjattiin joka aamu kello 8 viikon ajan (esimerkkiaineisto). Sähkö maksaa siirtoineen $16\\,\\text{snt/kWh}$.\n\na) Laske mittarin lukemien avulla energia kunkin vuorokauden aikana sekä viikon aikana käytetty energia ja keskimääräinen energia vuorokaudessa.\n\nb) Laske kodin sähkötehon keskiarvo viikon aikana watteina.\n\nc) Laske viikon sähkön hinta ilman perusmaksuja.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Perheen sähkömittarin lukemat kirjattiin joka aamu kello 8 viikon ajan (esimerkkiaineisto). Sähkö maksaa siirtoineen $16\\,\\text{snt/kWh}$.\n\na) Laske mittarin lukemien avulla kunkin vuorokauden aikana käytetty energia, koko viikon aikana käytetty energia ja vuorokaudessa keskimäärin käytetty energia.\n\nb) Laske kodin sähkötehon keskiarvo viikon aikana watteina.\n\nc) Laske viikon sähkön hinta ilman perusmaksuja.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "data"
       ],
@@ -286,7 +286,7 @@
     {
       "id": "fy6-7-L2-07",
       "level": 2,
-      "text": "Opiskelija mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta) olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Opiskelija mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi, kuinka paljon energiaa jääkaappi käyttää vuodessa ($365$ vuorokautta), olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "experiment",
         "data",
@@ -373,7 +373,7 @@
     {
       "id": "fy6-7-L2-10",
       "level": 2,
-      "text": "Saunan sähkökiukaan teho on noin $8{,}0\\,\\text{kW}$, ja kiuas on päällä noin kaksi tuntia täydellä teholla. Arvioi ensin päässä, minkä suuruusluokan energian kiuas tänä aikana käyttää jouleina.",
+      "text": "Saunan sähkökiukaan teho on noin $8{,}0\\,\\text{kW}$, ja kiuas on päällä noin kaksi tuntia täydellä teholla. Arvioi ensin päässä, mitä suuruusluokkaa on kiukaan tänä aikana käyttämä energia jouleina.",
       "kind": [
         "model",
         "reasoning"
@@ -384,7 +384,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, kun aika sijoitetaan sekunteina: $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1{,}6\\cdot10^{4}\\,\\text{J}$. Kaksi tuntia on kuitenkin $7200\\,\\text{s}$, ja se tekee tuloksesta yli kolme kertaluokkaa suuremman."
+          "feedback": "Tämä syntyy, kun kaksi tuntia sijoitetaan kahtena sekuntina: $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1{,}6\\cdot10^{4}\\,\\text{J}$. Kaksi tuntia on kuitenkin $7200\\,\\text{s}$, ja se tekee tuloksesta yli kolme kertaluokkaa suuremman."
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
@@ -392,7 +392,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli noin $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on suurempi kuin noin $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
           "correct": true
         },
         {
@@ -417,7 +417,7 @@
         },
         {
           "text": "Ajan täytyy olla sekunteina, joten kiuas on päällä $2\\,\\text{s}$.",
-          "feedback": "Sekunnit ovat oikea aikayksikkö jouleille, mutta kaksi tuntia on $7200\\,\\text{s}$, ei $2\\,\\text{s}$. Kahdella sekunnilla energia olisi vain $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1{,}6\\cdot10^{4}\\,\\text{J}$."
+          "feedback": "Sekunnit ovat oikea aikayksikkö jouleille, mutta kaksi tuntia on $7200\\,\\text{s}$, ei $2\\,\\text{s}$. Kahdessa sekunnissa energiaa kuluisi vain $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1{,}6\\cdot10^{4}\\,\\text{J}$."
         }
       ]
     }
@@ -457,7 +457,7 @@
     {
       "id": "fy6-7-L3-04",
       "level": 3,
-      "text": "Kodin sähkönkulutus ja sähkön hinta mitattiin yhden vuorokauden ajalta neljän tunnin jaksoissa (esimerkkiaineisto). Hinta $a$ on energian ja siirron hinta yhteensä, ja se on sama koko jakson ajan.\n\nLämminvesivaraajan vastus, jonka teho on $2{,}0\\,\\text{kW}$, oli päällä $3{,}0\\,\\text{h}$ jaksolla klo $16$–$20$, ja sen energia sisältyy kyseisen jakson kulutukseen.\n\na) Laske vuorokauden sähköenergian kokonaiskustannus ja keskihinta senttiä kilowattituntia kohti.\n\nb) Varaajan lämmitys siirretään jaksolle klo $00$–$04$, ja muu kulutus pysyy ennallaan. Laske, kuinka paljon rahaa siirto säästää vuorokaudessa.\n\nc) Perustele, miksi säästö syntyy, vaikka energiaa ei kulu vähemmän, ja nimeä yksi syy, miksi siirto ei välttämättä onnistu jokaisena vuorokautena.\n\nVastauskenttään tulee kohdan b) tulos euroina.",
+      "text": "Kodin sähkönkulutus ja sähkön hinta kirjattiin yhden vuorokauden ajalta neljän tunnin jaksoissa (esimerkkiaineisto). Hinta $a$ on energian ja siirron hinta yhteensä, ja se on sama koko jakson ajan.\n\nLämminvesivaraajan vastus, jonka teho on $2{,}0\\,\\text{kW}$, oli päällä $3{,}0\\,\\text{h}$ jaksolla klo $16$–$20$, ja sen energia sisältyy kyseisen jakson kulutukseen.\n\na) Laske vuorokauden sähköenergian kokonaiskustannus ja keskihinta senttiä kilowattituntia kohti.\n\nb) Varaajan lämmitys siirretään jaksolle klo $00$–$04$, ja muu kulutus pysyy ennallaan. Laske, kuinka paljon rahaa siirto säästää vuorokaudessa.\n\nc) Perustele, miksi säästö syntyy, vaikka energiaa ei kulu vähemmän, ja nimeä yksi syy, miksi siirto ei välttämättä onnistu jokaisena vuorokautena.\n\nVastauskenttään tulee kohdan b) tulos euroina.",
       "kind": [
         "data",
         "model",
@@ -510,7 +510,7 @@
     {
       "id": "fy6-7-L3-05",
       "level": 3,
-      "text": "Perheen vanha jääkaappi-pakastin käyttää energiaa $320\\,\\text{kWh}$ vuodessa (energiamittarilla mitattu). Uuden samankokoisen laitteen energiamerkinnän mukaan vuosikulutus on $98\\,\\text{kWh}$, ja laite maksaa $489\\,\\text{€}$. Sähkö maksaa siirtoineen $17\\,\\text{snt/kWh}$. Luvut ovat esimerkkiaineistoa.\n\nOletetaan, että hinta ja kulutukset pysyvät vakioina ja vanha laite viedään pois ilman myyntituloa.\n\na) Laske uuden laitteen vuotuinen energiansäästö kilowattitunteina ja euroina.\n\nb) Laske takaisinmaksuaika eli aika, jossa säästö on yhtä suuri kuin uuden laitteen hinta.\n\nc) Uuden laitteen käyttöikä on $15\\,\\text{a}$. Laske, kuinka paljon rahaa uusi laite säästää käyttöikänsä aikana ostohinnan jälkeen, ja perustele, onko vaihto järkevä. Mainitse yksi tekijä, jota malli ei ota huomioon.\n\nVastauskenttään tulee kohdan b) tulos vuosina.",
+      "text": "Perheen vanha jääkaappi-pakastin käyttää energiaa $320\\,\\text{kWh}$ vuodessa (energiamittarilla mitattu). Uuden samankokoisen laitteen energiamerkinnän mukaan vuosikulutus on $98\\,\\text{kWh}$, ja laite maksaa $489\\,\\text{€}$. Sähkö maksaa siirtoineen $17\\,\\text{snt/kWh}$. Luvut ovat esimerkkiaineistoa.\n\nOletetaan, että hinta ja kulutukset pysyvät vakioina ja vanha laite viedään pois ilman myyntituloa.\n\na) Laske uuden laitteen vuotuinen energiansäästö kilowattitunteina ja euroina.\n\nb) Laske takaisinmaksuaika eli aika, jossa säästö on yhtä suuri kuin uuden laitteen hinta.\n\nc) Uuden laitteen käyttöikä on $15\\,\\text{a}$. Laske, kuinka paljon rahaa uusi laite säästää käyttöikänsä aikana, kun säästöstä vähennetään ostohinta, ja perustele, onko vaihto järkevä. Mainitse yksi tekijä, jota malli ei ota huomioon.\n\nVastauskenttään tulee kohdan b) tulos vuosina.",
       "kind": [
         "model",
         "reasoning"

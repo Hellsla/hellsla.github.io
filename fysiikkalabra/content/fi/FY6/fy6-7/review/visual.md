@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2149115c77e4dcb7
+CONTENT-HASH: ef9412e1b65a026a
 
 ## Blocking
--
+None.
 
 ## Polish
--
+None.
 
 ## Checked
-- batch delta review: fig-1–3-390, fig-row-1280 (opened); text diff (468→470, 122→120, thermostat sentence, bill answer) judged from the packet diff; captures current.
+Batch delta review of the FY6 language pass: the changed inquiry rows read in context. The rest stands on the previous PASS.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

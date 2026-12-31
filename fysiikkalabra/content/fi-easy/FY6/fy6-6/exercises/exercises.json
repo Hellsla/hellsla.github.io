@@ -12,7 +12,7 @@
       "id": "fy6-6-L1-02",
       "level": 1,
       "core": true,
-      "text": "Vastuksen resistanssi on $47\\,\\Omega$. Sen läpi kulkee virta $0{,}20\\,\\text{A}$. Kuinka suuri teho vastuksessa muuttuu sisäenergiaksi?",
+      "text": "Vastuksen resistanssi on $47\\,\\Omega$. Sen läpi kulkee virta $0{,}20\\,\\text{A}$. Kuinka suurella teholla sähköenergiaa muuttuu vastuksessa sisäenergiaksi?",
       "answer": 1.88,
       "unit": "W",
       "tolerance": 0.02,
@@ -402,7 +402,7 @@
     {
       "id": "fy6-6-L3-05",
       "level": 3,
-      "text": "Remontissa $2{,}0\\,\\text{kW}$:n ja $230\\,\\text{V}$:n lämmitin kytketään pistorasiaan $50\\,\\text{m}$:n jatkojohdolla. Jatkojohto on kokonaan rullalla. Taulukossa on kahden johtotyypin johtimien yhteenlaskettu resistanssi (menojohdin ja paluujohdin). Lämmitin ja jatkojohto ovat sarjassa. Pistorasian jännite on $230\\,\\text{V}$. Lämmittimen resistanssi on sama kuin nimellisarvoilla.\n\na) Laske lämmittimen resistanssi sekä virta, kun käytössä on ohut johto.\n\nb) Kuinka suuri teho muuttuu sisäenergiaksi ohuessa johdossa? Laske sama paksulle johdolle.\n\nc) Selitä, miksi ohut rullattu johto lämpenee paljon enemmän kuin paksu. Lämmittimen läpi kulkeva virta on kummallakin johdolla lähes sama.\n\nVastaa laatikkoon kohdan b) ohuen johdon teho.",
+      "text": "Remontissa $2{,}0\\,\\text{kW}$:n ja $230\\,\\text{V}$:n lämmitin kytketään pistorasiaan $50\\,\\text{m}$:n jatkojohdolla. Jatkojohto on kokonaan rullalla. Taulukossa on kahden johtotyypin johtimien yhteenlaskettu resistanssi (menojohdin ja paluujohdin). Lämmitin ja jatkojohto ovat sarjassa. Pistorasian jännite on $230\\,\\text{V}$. Lämmittimen resistanssi on sama kuin nimellisarvoilla.\n\na) Laske lämmittimen resistanssi sekä virta, kun käytössä on ohut johto.\n\nb) Kuinka suurella teholla sähköenergiaa muuttuu sisäenergiaksi ohuessa johdossa? Laske sama paksulle johdolle.\n\nc) Selitä, miksi ohut rullattu johto lämpenee paljon enemmän kuin paksu. Lämmittimen läpi kulkeva virta on kummallakin johdolla lähes sama.\n\nVastaa laatikkoon kohdan b) ohuen johdon teho.",
       "kind": [
         "data",
         "model",
