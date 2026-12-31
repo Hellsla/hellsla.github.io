@@ -1,0 +1,590 @@
+{
+  "level1": [
+    {
+      "id": "ke1-1-L1-01",
+      "level": 1,
+      "text": "What kind of hazard does the hazard pictogram in the picture tell you about?",
+      "answer": "The substance catches fire easily.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept"
+      ],
+      "core": true,
+      "figure": "ke1-1/t-liekki",
+      "choices": [
+        {
+          "text": "The substance catches fire easily.",
+          "feedback": "Correct: the pictogram shows a flame.",
+          "correct": true
+        },
+        {
+          "text": "The substance corrodes skin.",
+          "feedback": "The corrosion pictogram shows a liquid corroding a hand and a surface."
+        },
+        {
+          "text": "The substance can explode.",
+          "feedback": "The exploding bomb warns of explosion."
+        },
+        {
+          "text": "The substance is hazardous to aquatic organisms.",
+          "feedback": "The environmental hazard pictogram shows a tree and a fish."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L1-02",
+      "level": 1,
+      "text": "In a laboratory, a corrosive solution is being poured from one vessel into another. Which item in the picture protects the eyes from splashes?",
+      "answer": "Item 2",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept"
+      ],
+      "core": true,
+      "figure": "ke1-1/t-suojaimet",
+      "choices": [
+        {
+          "text": "Item 1",
+          "feedback": "It protects the mouth and nose, but the eyes are left uncovered."
+        },
+        {
+          "text": "Item 2",
+          "feedback": "Correct: tight goggles protect the eyes from the sides as well.",
+          "correct": true
+        },
+        {
+          "text": "Item 3",
+          "feedback": "With ordinary glasses, splashes get into the eyes from the sides."
+        },
+        {
+          "text": "Item 4",
+          "feedback": "An apron protects clothes, not eyes."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L1-03",
+      "level": 1,
+      "text": "The labels of two detergents have a signal word. One says “Danger” and the other “Warning”. What do the signal words tell you?",
+      "answer": "The word Danger means a more serious hazard than the word Warning.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept"
+      ],
+      "core": true,
+      "choices": [
+        {
+          "text": "The word Danger means a more serious hazard than the word Warning.",
+          "feedback": "Correct: the signal word tells how serious the hazard is.",
+          "correct": true
+        },
+        {
+          "text": "The word Warning means a more serious hazard than the word Danger.",
+          "feedback": "It is the other way round: Danger is more serious."
+        },
+        {
+          "text": "The words mean exactly the same.",
+          "feedback": "The words are used to separate more serious and less serious hazards."
+        },
+        {
+          "text": "The word Danger concerns only the environment and Warning people.",
+          "feedback": "The signal word tells about seriousness, not about whom the hazard concerns."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L1-04",
+      "level": 1,
+      "text": "The oral LD50 value of a substance for rats is $300\\,\\text{mg/kg}$ (invented value). What does the value mean?",
+      "answer": "At a dose of 300 mg per kilogram of body mass, half of the test animals die.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept"
+      ],
+      "core": true,
+      "choices": [
+        {
+          "text": "At a dose of 300 mg per kilogram of body mass, half of the test animals die.",
+          "feedback": "Correct: LD50 is the dose that kills half of the test animals.",
+          "correct": true
+        },
+        {
+          "text": "A person can safely have $300\\,\\text{mg}$ of the substance a day.",
+          "feedback": "LD50 is not a safe amount. It describes toxicity in test animals."
+        },
+        {
+          "text": "Every kilogram of the substance contains $300\\,\\text{mg}$ of poison.",
+          "feedback": "The unit mg/kg means here a dose per mass of the animal, not the composition of the substance."
+        },
+        {
+          "text": "At a dose of 300 mg per kilogram of body mass, all the test animals die.",
+          "feedback": "LD50 means half of the animals, not all of them."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L1-05",
+      "level": 1,
+      "text": "What does the ADI value of an additive tell you?",
+      "answer": "The amount per kilogram of body mass that can be had every day throughout life without significant harm to health.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept"
+      ],
+      "core": false,
+      "choices": [
+        {
+          "text": "The amount per kilogram of body mass that can be had every day throughout life without significant harm to health.",
+          "feedback": "Correct: ADI is the acceptable daily intake.",
+          "correct": true
+        },
+        {
+          "text": "The dose at which half of the test animals die.",
+          "feedback": "That is the LD50 value."
+        },
+        {
+          "text": "The amount that a food must contain at least.",
+          "feedback": "The ADI is an upper limit of intake, not a requirement on the content of a food."
+        },
+        {
+          "text": "The amount that causes poisoning if exceeded once.",
+          "feedback": "The ADI concerns long-term intake and is not a poisoning limit."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L1-06",
+      "level": 1,
+      "text": "Which part of a label tells how to avoid a hazard or what to do if an accident happens?",
+      "answer": "Precautionary statement",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept"
+      ],
+      "core": false,
+      "choices": [
+        {
+          "text": "Precautionary statement",
+          "feedback": "Correct: the precautionary statement advises on protection and action.",
+          "correct": true
+        },
+        {
+          "text": "Hazard statement",
+          "feedback": "The hazard statement tells what kind of harm the product can cause."
+        },
+        {
+          "text": "Signal word",
+          "feedback": "The signal word only tells how serious the hazard is."
+        },
+        {
+          "text": "Name of the product",
+          "feedback": "The name gives no advice on protection."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L1-07",
+      "level": 1,
+      "text": "The picture shows the label of a cleaning agent with its parts numbered. At which number can you see how to protect yourself against the hazard?",
+      "answer": "Number 5",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data"
+      ],
+      "core": true,
+      "figure": "ke1-1/t-etiketti",
+      "choices": [
+        {
+          "text": "Number 2",
+          "feedback": "Part 2 gives the substance and its concentration."
+        },
+        {
+          "text": "Number 3",
+          "feedback": "Part 3 has the hazard pictogram and the signal word, which tell the nature and seriousness of the hazard."
+        },
+        {
+          "text": "Number 4",
+          "feedback": "Part 4 tells what harm the product can cause."
+        },
+        {
+          "text": "Number 5",
+          "feedback": "Correct: part 5 has the precautionary statement.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L1-08",
+      "level": 1,
+      "text": "The amount of an additive is $450\\,\\text{mg}$. How many grams is that?",
+      "answer": 0.45,
+      "unit": "g",
+      "tolerance": 0.02,
+      "kind": [
+        "data"
+      ],
+      "core": false
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-1-L2-01",
+      "level": 2,
+      "text": "According to the assessment of the European Food Safety Authority, EFSA, the ADI value of the sweetener aspartame is $40\\,\\text{mg/kg}$ per day. One glass of an invented drink contains $210\\,\\text{mg}$ of aspartame. According to the value, how many whole glasses can a person whose mass is $48\\,\\text{kg}$ drink at most in a day?",
+      "answer": 9,
+      "unit": "lasillista",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "model"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-1-L2-02",
+      "level": 2,
+      "text": "An invented drain opener contains $12\\,\\%$ sodium hydroxide by mass. There are $750\\,\\text{g}$ of the product in the bottle. How many grams of sodium hydroxide are there in the bottle?",
+      "answer": 90,
+      "unit": "g",
+      "tolerance": 0.02,
+      "kind": [
+        "data"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-1-L2-03",
+      "level": 2,
+      "text": "The picture shows the labels of two cleaning agents. Which substance has to be handled more carefully, and why?",
+      "answer": "Substance B",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "core": true,
+      "figure": "ke1-1/t-kaksi",
+      "choices": [
+        {
+          "text": "Substance A",
+          "feedback": "The pictogram of substance A is an exclamation mark and its signal word is Warning, so the hazard is less serious."
+        },
+        {
+          "text": "Substance B",
+          "feedback": "Correct: the labelling of substance B tells of a more serious hazard.",
+          "correct": true
+        },
+        {
+          "text": "Both exactly as carefully",
+          "feedback": "The signal words and pictograms differ, so the hazards are not equally serious."
+        }
+      ],
+      "reason_prompt": "Why?",
+      "reasons": [
+        {
+          "text": "The corrosion pictogram and the word Danger tell of a more serious hazard.",
+          "feedback": "Correct: the pictogram and the signal word together tell the nature and seriousness of the hazard.",
+          "correct": true
+        },
+        {
+          "text": "The exclamation mark is the greatest warning, because it is the easiest to see.",
+          "feedback": "The exclamation mark tells of a milder harm, for example irritation."
+        },
+        {
+          "text": "The word Warning is more serious than the word Danger.",
+          "feedback": "Danger is a more serious signal word than Warning."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L2-04",
+      "level": 2,
+      "text": "The table shows the oral LD50 values of three invented substances for rats.",
+      "answer": "A, B, C",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "core": true,
+      "prompt": "Put the substances in order from the most to the least acutely toxic.",
+      "data": {
+        "caption": "Invented LD50 values",
+        "columns": [
+          "Substance",
+          "$\\text{LD50}\\ (\\text{mg/kg})$"
+        ],
+        "rows": [
+          [
+            "C",
+            "5000"
+          ],
+          [
+            "A",
+            "300"
+          ],
+          [
+            "B",
+            "1500"
+          ]
+        ]
+      },
+      "order": [
+        {
+          "text": "Substance A"
+        },
+        {
+          "text": "Substance B"
+        },
+        {
+          "text": "Substance C"
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L2-05",
+      "level": 2,
+      "text": "You want to know the ADI value of a certain additive. Which source is the most reliable?",
+      "answer": "A dated assessment by a food safety authority that mentions its sources.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "core": true,
+      "choices": [
+        {
+          "text": "A dated assessment by a food safety authority that mentions its sources.",
+          "feedback": "Correct: the publisher, the date and the sources are known.",
+          "correct": true
+        },
+        {
+          "text": "The product page of a shop that sells food supplements.",
+          "feedback": "The purpose of the page is to sell, so it is not impartial."
+        },
+        {
+          "text": "A post on a discussion forum that gives the value without a source.",
+          "feedback": "The writer and the source are not known."
+        },
+        {
+          "text": "A video whose presenter has a lot of followers.",
+          "feedback": "The number of followers does not tell whether the information is correct."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L2-06",
+      "level": 2,
+      "text": "The picture shows an advertisement for a cleaning agent. Which part of the advertisement conflicts with the marking on the bottle?",
+      "answer": "The claim $100\\,\\%$ safe",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "error",
+        "reasoning"
+      ],
+      "core": true,
+      "figure": "ke1-1/t-mainos",
+      "choices": [
+        {
+          "text": "The claim $100\\,\\%$ safe",
+          "feedback": "Correct: there is a hazard pictogram on the bottle, and the advertisement says that the substance irritates the eyes.",
+          "correct": true
+        },
+        {
+          "text": "The statement that the substance is made from lemon",
+          "feedback": "The origin does not conflict with the pictogram, but it does not prove safety either."
+        },
+        {
+          "text": "The name of the seller",
+          "feedback": "The name of the seller tells nothing about safety."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L2-07",
+      "level": 2,
+      "text": "While you were cleaning an oven, cleaning agent splashed onto your forearm and your shirt sleeve got wet. The picture shows the label of the product. What do you do?",
+      "answer": "I take off the shirt at once and rinse my forearm with water for $30\\text{–}60\\,\\text{min}$.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "experiment",
+        "data"
+      ],
+      "core": true,
+      "figure": "ke1-1/t-roiske",
+      "choices": [
+        {
+          "text": "I take off the shirt at once and rinse my forearm with water for $30\\text{–}60\\,\\text{min}$.",
+          "feedback": "Correct: the label says to take off the clothing immediately. The substance is corrosive, so the skin is rinsed for $30\\text{–}60\\,\\text{min}$.",
+          "correct": true
+        },
+        {
+          "text": "I quickly rinse the wet sleeve with water and keep the shirt on.",
+          "feedback": "The label says to take off contaminated clothing immediately."
+        },
+        {
+          "text": "I wipe my forearm dry with paper and carry on cleaning the oven.",
+          "feedback": "The instruction for skin says to rinse the skin with water."
+        },
+        {
+          "text": "I rinse my eyes with water for $30\\,\\text{min}$ and keep the shirt on.",
+          "feedback": "That is the instruction for the eyes. Now the substance is on the skin."
+        }
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-1-L3-01",
+      "level": 3,
+      "text": "Evaluate the statements about substances that come from nature and industrially made substances.",
+      "answer": "Only the second and third statements are true.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "concept"
+      ],
+      "core": true,
+      "statements": [
+        {
+          "text": "A substance that comes from nature is always safer than an industrially made one.",
+          "true": false,
+          "feedback": "Many natural substances are poisonous. Origin does not decide safety."
+        },
+        {
+          "text": "The safety of a substance depends on the properties of the substance, the amount and the way of use.",
+          "true": true,
+          "feedback": "That is so: the same substance can be harmless in a small amount and harmful in a large one."
+        },
+        {
+          "text": "The word chemical does not mean poison.",
+          "true": true,
+          "feedback": "Water is a chemical too."
+        },
+        {
+          "text": "When a label says “natural”, there is no need to read the hazard pictogram.",
+          "true": false,
+          "feedback": "A hazard pictogram tells the actual hazard classification, and it must always be read."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L3-02",
+      "level": 3,
+      "text": "The bar chart shows the oral LD50 values of four invented substances for rats. Evaluate the statements on the basis of the chart.",
+      "answer": "Only the first statement is true.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "graph",
+        "reasoning"
+      ],
+      "core": true,
+      "figure": "ke1-1/t-pylvaat",
+      "statements": [
+        {
+          "text": "Substance P is the most acutely toxic of these substances when given orally to rats.",
+          "true": true,
+          "feedback": "Substance P has the smallest LD50."
+        },
+        {
+          "text": "Substance R is the safest in all use and for everyone.",
+          "true": false,
+          "feedback": "LD50 only tells about acute toxicity when given in a certain way, not about all use."
+        },
+        {
+          "text": "From the chart you can conclude that substance P causes more long-term harm than substance R.",
+          "true": false,
+          "feedback": "The chart tells nothing about long-term harm."
+        },
+        {
+          "text": "The order of the substances is certainly the same in humans and in skin contact.",
+          "true": false,
+          "feedback": "The values were measured in rats by the oral route, and they cannot be transferred directly to another species or route of administration."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L3-03",
+      "level": 3,
+      "text": "A dilute sodium hydroxide solution is going to be used in the school laboratory. Draw up a plan: what information is needed in the safety instructions, and where is it obtained?",
+      "answer": "Substance and concentration, hazards, protection, action in an accident and handling of waste; the information comes from the safety data sheet and the label.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "experiment",
+        "reasoning"
+      ],
+      "core": false
+    },
+    {
+      "id": "ke1-1-L3-04",
+      "level": 3,
+      "text": "Two invented cleaning agents clean a surface equally well. The package of agent A has no hazard pictogram, and it says “natural, therefore safe for everyone”. The label of agent B has an exclamation mark and the word “Warning”. Which do you choose and why?",
+      "answer": "Agent A",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning"
+      ],
+      "core": false,
+      "choices": [
+        {
+          "text": "Agent A",
+          "feedback": "Correct: A has not been labelled as hazardous. The advertising phrase still does not prove that it is safe for everyone.",
+          "correct": true
+        },
+        {
+          "text": "Agent B",
+          "feedback": "Agent B has a hazard pictogram. There is no point in choosing a more hazardous substance if there is no benefit."
+        },
+        {
+          "text": "Either one, because the result is the same",
+          "feedback": "The result is the same, but the labelling is not. The choice affects safety."
+        }
+      ],
+      "reason_prompt": "Why?",
+      "reasons": [
+        {
+          "text": "The lack of a pictogram suggests a milder hazard, but the claim “safe for everyone” remains unproven.",
+          "feedback": "Correct: the labelling and the advertising claim are evaluated separately.",
+          "correct": true
+        },
+        {
+          "text": "The word natural proves that the substance is safe for everyone.",
+          "feedback": "Natural origin does not guarantee safety."
+        },
+        {
+          "text": "An agent with a more serious warning always cleans better.",
+          "feedback": "The seriousness of the hazard does not tell the cleaning power, and here the result is the same."
+        }
+      ]
+    },
+    {
+      "id": "ke1-1-L3-05",
+      "level": 3,
+      "text": "A claim on social media says that a certain everyday substance “cleanses the body of toxins”. How would you check the claim? Write a plan with at least three steps.",
+      "answer": "I find out the publisher and the purpose, look for a source for the claim and compare it with information from an authority or a research institute.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "core": false
+    }
+  ]
+}
