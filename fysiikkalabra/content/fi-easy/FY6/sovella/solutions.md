@@ -101,12 +101,12 @@ Pystyakselin asteikko alkaa arvosta $3{,}6\,\text{V}$. Silloin pisteiden pieni l
 
 ### c)
 **Annettu:** $E = 4{,}60\,\text{V}$, $R_\text{s} = 1{,}2\,\Omega$ ja ulkoinen vastus $R = 8{,}0\,\Omega$
-**Kysytty:** vastukseen siirtyvä teho $P$ ja se osuus pariston koko sähkötehosta, joka muuttuu sisäenergiaksi pariston sisäisessä resistanssissa
-**Periaate:** Virtapiirissä paristo, sisäinen resistanssi ja vastus ovat sarjassa. Kaikkien läpi kulkee siis sama virta. Silmukkasäännön mukaan jännitteet summautuvat piirin ympäri nollaksi. Siksi lähdejännite jakautuu sisäisen resistanssin ja vastuksen yli: $E - R_\text{s} I - R I = 0$. Sähköenergiaa muuttuu sisäenergiaksi sekä vastuksessa että pariston sisällä. Pariston koko teho on näiden tehojen summa $E I$.
+**Kysytty:** vastukseen siirtyvä teho $P$ ja se osuus pariston antamasta sähköenergiasta, joka muuttuu sisäenergiaksi pariston sisäisessä resistanssissa
+**Periaate:** Virtapiirissä paristo, sisäinen resistanssi ja vastus ovat sarjassa. Kaikkien läpi kulkee siis sama virta. Silmukkasäännön mukaan jännitteet summautuvat piirin ympäri nollaksi. Siksi lähdejännite jakautuu sisäisen resistanssin ja vastuksen yli: $E - R_\text{s} I - R I = 0$. Sähköenergiaa muuttuu sisäenergiaksi sekä vastuksessa että pariston sisällä. Pariston koko teho on näiden tehojen summa $E I$. Energian osuus on yhtä suuri kuin tehojen suhde, koska aika on sama.
 **Kaava:** $$\begin{aligned} E - R_\text{s} I - R I &= 0 \\ I &= \dfrac{E}{R + R_\text{s}} \\ P &= UI \\ &= R I \cdot I \\ &= R I^2 \\ P_\text{s} &= R_\text{s} I^2 \\ \dfrac{P_\text{s}}{P + P_\text{s}} &= \dfrac{R_\text{s} I^2}{R I^2 + R_\text{s} I^2} \\ &= \dfrac{R_\text{s}}{R + R_\text{s}} \end{aligned}$$
 **Muunnokset:** Ei tarvita, kaikki suureet ovat perusyksiköissä.
 **Sijoitus:** $I = \dfrac{4{,}60\,\text{V}}{8{,}0\,\Omega + 1{,}2\,\Omega} = \dfrac{4{,}60\,\text{V}}{9{,}2\,\Omega} = 0{,}50\,\text{A}$, $P = 8{,}0\,\Omega \cdot (0{,}50\,\text{A})^2 = 2{,}0\,\text{W}$ ja $P_\text{s} = 1{,}2\,\Omega \cdot (0{,}50\,\text{A})^2 = 0{,}30\,\text{W}$. Osuus on $\dfrac{0{,}30\,\text{W}}{2{,}0\,\text{W} + 0{,}30\,\text{W}} = 0{,}13$.
-**Vastaus:** Vastukseen siirtyy teho $P \approx 2{,}0\,\text{W}$. Noin $13\,\%$ pariston sähkötehosta muuttuu sisäenergiaksi pariston sisällä. Tulos on annettu kahden merkitsevän numeron tarkkuudella, kuten lähtötiedot.
+**Vastaus:** Vastukseen siirtyy teho $P \approx 2{,}0\,\text{W}$. Noin $13\,\%$ pariston antamasta sähköenergiasta muuttuu sisäenergiaksi pariston sisällä. Tulos on annettu kahden merkitsevän numeron tarkkuudella, kuten lähtötiedot.
 **Järkevyys:** Napajännite on $R I = 4{,}0\,\text{V}$. Se on sama kuin $$\begin{aligned} &E - R_\text{s} I \\ &= 4{,}60\,\text{V} - 0{,}60\,\text{V} \end{aligned}$$. Kuvaajalla virran $0{,}50\,\text{A}$ kohdalla jännite on myös noin $4{,}0\,\text{V}$. Ulkoinen vastus on lähes seitsemän kertaa niin suuri kuin sisäinen resistanssi. Siksi vain pieni osa tehosta jää pariston sisälle.
 
 ### d)
