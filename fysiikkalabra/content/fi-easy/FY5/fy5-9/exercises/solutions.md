@@ -223,7 +223,7 @@ Heilurin jaksonaika kasvaa siis noin $2{,}5$-kertaiseksi, ja jousen jaksonaika p
 **Kaava:** $T = 2\pi\sqrt{\dfrac{l}{g}}$
 **Muunnokset:** Muunnoksia ei tarvita. Kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $T = 2\pi\sqrt{\dfrac{1{,}00\,\text{m}}{3{,}72\,\text{m/s}^2}} = 2\pi \cdot 0{,}5185\,\text{s} = 3{,}258\,\text{s}$
-**Vastaus:** $3{,}26\,\text{s}$. Vastaus on annettu kolmella merkitsevällä numerolla kuten pituus $1{,}00\,\text{m}$. Arvo $g$ on MAFY-taulukosta (Aurinkokunta, Mars). Eri taulukoiden arvot poikkeavat hieman. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $3{,}26\,\text{s}$. Vastaus on annettu kolmella merkitsevällä numerolla kuten pituus $1{,}00\,\text{m}$. Arvo $g$ on MAFY-taulukosta (Aurinkokunta, Mars). Eri taulukoiden arvot poikkeavat hieman. Vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Maassa samanpituisen heilurin jaksonaika on $2\pi\sqrt{1{,}00/9{,}81}\,\text{s} = 2{,}01\,\text{s}$. Marsissa putoamiskiihtyvyys on pienempi. Siksi jaksonaika on pidempi: $\sqrt{9{,}81/3{,}72} = 1{,}62$-kertainen.
 
 ## fy5-9-L1-10

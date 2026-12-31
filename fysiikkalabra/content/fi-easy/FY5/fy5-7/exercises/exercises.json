@@ -103,7 +103,7 @@
       "id": "fy5-7-L1-08",
       "level": 1,
       "core": true,
-      "text": "Oppilas väittää: ”Kun värähtelijän taajuus kaksinkertaistuu, myös jaksonaika kaksinkertaistuu, koska molemmat kertovat värähtelyn nopeudesta.” Mikä seuraavista korjaa väitteen oikein?",
+      "text": "Opiskelija väittää: ”Kun värähtelijän taajuus kaksinkertaistuu, myös jaksonaika kaksinkertaistuu, koska molemmat kertovat värähtelyn nopeudesta.” Mikä seuraavista korjaa väitteen oikein?",
       "kind": [
         "error",
         "concept"
@@ -123,7 +123,7 @@
         {
           "text": "Jaksonaika puolittuu, koska yhtä värähdystä varten on silloin aikaa vain puolet entisestä.",
           "correct": true,
-          "feedback": "Oikein: kun $f$ kaksinkertaistuu, $T = \\tfrac{1}{f}$ puolittuu. Oppilas sekoitti suureet. Nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa."
+          "feedback": "Oikein: kun $f$ kaksinkertaistuu, $T = \\tfrac{1}{f}$ puolittuu. Opiskelija sekoitti suureet. Nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa."
         },
         {
           "text": "Jaksonaika kasvaa hieman, koska värähdyksiä on enemmän ja ne vievät yhteensä enemmän aikaa.",
@@ -260,7 +260,7 @@
     {
       "id": "fy5-7-L2-06",
       "level": 2,
-      "text": "Oppilas mittasi heilurin jaksonajan. Hän otti käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa: ota puolet mittaustulosten vaihteluvälistä ja jaa se kymmenellä. Perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+      "text": "Opiskelija mittasi heilurin jaksonajan. Hän otti käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa: ota puolet mittaustulosten vaihteluvälistä ja jaa se kymmenellä. Perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
       "kind": [
         "data",
         "experiment"
@@ -301,7 +301,7 @@
     {
       "id": "fy5-7-L2-07",
       "level": 2,
-      "text": "Liiketunnistimen kuvaajasta luettiin hetket, jolloin jousen varassa värähtelevä punnus ohittaa tasapainoaseman (esimerkkiaineisto).\n\nOppilas laski: ”Peräkkäiset ohitukset ovat $0{,}37\\,\\text{s}$:n päässä toisistaan, joten jaksonaika on $0{,}37\\,\\text{s}$ ja taajuus $2{,}7\\,\\text{Hz}$.”\n\nSelitä oppilaan virhe ja laske oikea taajuus. Kirjoita vastauslaatikkoon oikea taajuus.",
+      "text": "Liiketunnistimen kuvaajasta luettiin hetket, jolloin jousen varassa värähtelevä punnus ohittaa tasapainoaseman (esimerkkiaineisto).\n\nOpiskelija laski: ”Peräkkäiset ohitukset ovat $0{,}37\\,\\text{s}$:n päässä toisistaan, joten jaksonaika on $0{,}37\\,\\text{s}$ ja taajuus $2{,}7\\,\\text{Hz}$.”\n\nSelitä opiskelijan virhe ja laske oikea taajuus. Kirjoita vastauslaatikkoon oikea taajuus.",
       "kind": [
         "error",
         "data"
@@ -339,7 +339,7 @@
         ]
       },
       "mistakes": [
-        {"value": 2.7, "feedback": "Tämä on oppilaan tulos. Montako kertaa punnus ohittaa tasapainoaseman yhden jakson aikana?"}
+        {"value": 2.7, "feedback": "Tämä on opiskelijan tulos. Montako kertaa punnus ohittaa tasapainoaseman yhden jakson aikana?"}
       ]
     }
   ],

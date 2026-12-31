@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5c3babf0a13762b2
+CONTENT-HASH: ced8f29969241bd6
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: the reworded correct option (strong echo from the bone surface, then quick attenuation in bone) explains both the bright line and the shadow and agrees with its own and the distractors' feedback.
+- Batch delta review: inquiry.json L338: past-tense criterion, consistent with its list.

@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d204114fa2180834
+CONTENT-HASH: cbf38efc68f498af
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fi solution, Järkevyys — 'yli kuusinkertainen säteeseen nähden' checks little; for pedagogy.
-- [Minor] en capture — 'rev-olution', 'circum-ference' hyphen breaks are acceptable but frequent; no action required.
+- none
 
 ## Checked
-- fi, en, fi-easy captures with solution open: decimal marks, units, formula box, input and button.
-- Captures in scratchpad/rev/shots (360 px, solution open), taken 19:09; picture files under assets/pics/fy5 were regenerated at 19:11, after capture.
+- Batch delta review: changed Järkevyys and cm feedback, judged from diff (another variant was drawn); card seen. Supplied capture (solution closed) and my own 360 px render with the solution open: no overflow or KaTeX error.

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 05035cfaa31510ba
+CONTENT-HASH: 6223710bf6a71888
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: rubber-band ratio wording "noin 60 % suurempi" matches 50 and 31 N/m and states the comparison base clearly.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+- Batch delta review: exercises.json L34 graph task; solutions.md L149 grid-point choice.

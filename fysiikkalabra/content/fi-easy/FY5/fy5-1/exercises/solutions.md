@@ -154,13 +154,13 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella. Pidempi
 
 ## fy5-1-L2-07
 **Annettu:** voima $F = 90\,\text{N}$ kohtisuoraan vartta vastaan, mitattu etäisyys avaimen pään reunasta käteen $0{,}270\,\text{m}$, mutterin keskikohta $0{,}030\,\text{m}$:n päässä reunasta kohti kättä
-**Kysytty:** voiman momentti $M$ mutterin akselin suhteen yksikössä $\text{Nm}$ ja oppilaan virhe
-**Periaate:** Varsi mitataan kiertoakselista. Kiertoakseli on mutterin keskikohta, ei avaimen reuna. Oppilas mittasi pituuden avaimen reunasta. Siksi mittaukseen sisältyy matka $0{,}030\,\text{m}$ reunasta akselille. Se on akselin toisella puolella eikä kuulu varteen. Voima on kohtisuorassa vartta vastaan, joten oikea varsi on akselin etäisyys käteen.
+**Kysytty:** voiman momentti $M$ mutterin akselin suhteen yksikössä $\text{Nm}$ ja opiskelijan virhe
+**Periaate:** Varsi mitataan kiertoakselista. Kiertoakseli on mutterin keskikohta, ei avaimen reuna. Opiskelija mittasi pituuden avaimen reunasta. Siksi mittaukseen sisältyy matka $0{,}030\,\text{m}$ reunasta akselille. Se on akselin toisella puolella eikä kuulu varteen. Voima on kohtisuorassa vartta vastaan, joten oikea varsi on akselin etäisyys käteen.
 **Kaava:** Olkoon $d$ mitattu pituus ja $e$ matka reunasta akselille. $$\begin{aligned} r &= d - e \\ M &= Fr \\ M &= F\,(d - e) \end{aligned}$$
 **Muunnokset:** Kaikki pituudet ovat metreinä. Muunnoksia ei tarvita.
 **Sijoitus:** $r = 0{,}270\,\text{m} - 0{,}030\,\text{m} = 0{,}240\,\text{m}$ ja $M = 90\,\text{N}\cdot 0{,}240\,\text{m} = 21{,}6\,\text{Nm}$
-**Vastaus:** $21{,}6\,\text{Nm} \approx 22\,\text{Nm}$. Vastauksessa on kaksi merkitsevää numeroa, koska voimassa $90\,\text{N}$ on kaksi. Oppilaan virhe oli mitata varsi avaimen reunasta eikä kiertoakselista. Silloin varsi ja momentti tulivat liian suuriksi.
-**Järkevyys:** Oikea varsi on lyhyempi kuin mitattu. Siksi oikea momentti on pienempi kuin oppilaan tulos: $21{,}6\,\text{Nm} < 24{,}3\,\text{Nm}$. Tarkistus: $90\,\text{N}\cdot 0{,}240\,\text{m}$ on noin $90\cdot 0{,}24 \approx 22$. Virheen suuruus on $90\,\text{N}\cdot 0{,}030\,\text{m} = 2{,}7\,\text{Nm}$. Se on sama kuin erotus $24{,}3\,\text{Nm} - 21{,}6\,\text{Nm}$.
+**Vastaus:** $21{,}6\,\text{Nm} \approx 22\,\text{Nm}$. Vastauksessa on kaksi merkitsevää numeroa, koska voimassa $90\,\text{N}$ on kaksi. Opiskelijan virhe oli mitata varsi avaimen reunasta eikä kiertoakselista. Silloin varsi ja momentti tulivat liian suuriksi.
+**Järkevyys:** Oikea varsi on lyhyempi kuin mitattu. Siksi oikea momentti on pienempi kuin opiskelijan tulos: $21{,}6\,\text{Nm} < 24{,}3\,\text{Nm}$. Tarkistus: $90\,\text{N}\cdot 0{,}240\,\text{m}$ on noin $90\cdot 0{,}24 \approx 22$. Virheen suuruus on $90\,\text{N}\cdot 0{,}030\,\text{m} = 2{,}7\,\text{Nm}$. Se on sama kuin erotus $24{,}3\,\text{Nm} - 21{,}6\,\text{Nm}$.
 
 ## fy5-1-L3-01
 **Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $30^\circ$ vaakatason alapuolella

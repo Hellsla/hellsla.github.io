@@ -156,7 +156,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: fitting the period",
-      "intro": "Test prediction 2. The amplitude of the model is $6.0\\,\\text{cm}$ and stays constant. Change only the period of the model and record at least the values $0.80\\,\\text{s}$ and $1.60\\,\\text{s}$. Watch how the number of peaks changes and for which period the fit error is the smallest.",
+      "intro": "Test prediction 2. The amplitude of the model is $6.0\\,\\text{cm}$ and stays constant. Change only the period of the model. Record the number of complete cycles $N$ and the fit error $d$ at least for the periods $0.80\\,\\text{s}$ and $1.60\\,\\text{s}$. Watch how the number of peaks changes and for which period the fit error is the smallest.",
       "initial": {
         "aineisto": "1",
         "A": 6,

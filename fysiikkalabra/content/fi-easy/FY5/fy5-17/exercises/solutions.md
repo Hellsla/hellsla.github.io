@@ -221,7 +221,7 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
 **Muunnokset:** $20\,\text{ms} = 20 \cdot 10^{-3}\,\text{s} = 0{,}020\,\text{s}$.
 **Sijoitus:** $d = \dfrac{1402{,}4\,\text{m/s} \cdot 0{,}020\,\text{s}}{2} = 14{,}024\,\text{m}$
-**Vastaus:** $14\,\text{m}$, tarkemmin $14{,}0\,\text{m}$. Aika $20\,\text{ms}$ on sovittu tarkaksi, ja taulukon arvo antaa kolme merkitsevää numeroa. Eri taulukoiden arvot poikkeavat hieman. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $14\,\text{m}$, tarkemmin $14{,}0\,\text{m}$. Aika $20\,\text{ms}$ on sovittu tarkaksi, ja taulukon arvo antaa kolme merkitsevää numeroa. Eri taulukoiden arvot poikkeavat hieman. Vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Kaiun kulkema matka on $$1402{,}4\,\text{m/s} \cdot 0{,}020\,\text{s} = 28\,\text{m}$$, josta puolet on $14\,\text{m}$. Kudoksen arvolla $1540\,\text{m/s}$ tulos olisi $15{,}4\,\text{m}$. Se on noin $10\,\%$ liikaa, joten oikean väliaineen arvo on tärkeä.
 
 ## fy5-17-L2-09

@@ -60,7 +60,7 @@
         },
         {
           "text": "$A = 12\\,\\text{cm}$, ääriasemasta toiseen.",
-          "feedback": "Mallissa käy toisin: arvolla $A = 12\\,\\text{cm}$ sovitusvirhe on $d = 3{,}70\\,\\text{cm}$, ja käyrä käy pisteiden yli ja ali kaksinkertaisena. Koska sinin arvot ovat $-1$:n ja $1$:n välillä, käyrä $A \\sin(\\ldots)$ ulottuu $A$:n verran kumpaankin suuntaan, yhteensä $2A$. Ääriasemien väli $12\\,\\text{cm}$ on siis $2A$, ja $A = 6{,}0\\,\\text{cm}$ antaa pienimmän sovitusvirheen $0{,}13\\,\\text{cm}$."
+          "feedback": "Mallissa käy toisin: arvolla $A = 12\\,\\text{cm}$ sovitusvirhe on $d = 3{,}70\\,\\text{cm}$, ja käyrän huiput ja pohjat ovat kaksi kertaa niin kaukana tasapainoasemasta kuin mittauspisteiden huiput ja pohjat. Koska sinin arvot ovat $-1$:n ja $1$:n välillä, käyrä $A \\sin(\\ldots)$ ulottuu $A$:n verran kumpaankin suuntaan, yhteensä $2A$. Ääriasemien väli $12\\,\\text{cm}$ on siis $2A$, ja $A = 6{,}0\\,\\text{cm}$ antaa pienimmän sovitusvirheen $0{,}13\\,\\text{cm}$."
         },
         {
           "text": "$A = 3{,}0\\,\\text{cm}$, puolet tasapainoaseman ja ääriaseman välistä.",
@@ -85,15 +85,15 @@
           "text": "Huiput harvenevat: täysiä värähdyksiä mahtuu väliin puolet vähemmän.",
           "figure": "fy5-7/opt-slow",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: arvolla $T = 0{,}80\\,\\text{s}$ väliin mahtuu $N = 6$ täyttä värähdystä ja taajuus on $1{,}25\\,\\text{Hz}$, arvolla $T = 1{,}60\\,\\text{s}$ vain $N = 3$ ja taajuus $0{,}625\\,\\text{Hz}$. Yksi värähdys kestää kaksi kertaa kauemmin, joten käyrä venyy vaakasuunnassa ja taajuus $f = \\tfrac{1}{T}$ puolittuu."
+          "feedback": "Mallissa käy juuri näin: arvolla $T = 0{,}80\\,\\text{s}$ väliin mahtuu $N = 6$ täyttä värähdystä ja taajuus on $1{,}25\\,\\text{Hz}$, arvolla $T = 1{,}60\\,\\text{s}$ vain $N = 3$ ja taajuus $0{,}625\\,\\text{Hz}$. Yksi värähdys kestää kaksi kertaa niin kauan, joten käyrä venyy vaakasuunnassa ja taajuus $f = \\tfrac{1}{T}$ puolittuu."
         },
         {
-          "text": "Huiput tihenevät: täysiä värähdyksiä mahtuu väliin kaksi kertaa enemmän.",
+          "text": "Huiput tihenevät: täysiä värähdyksiä mahtuu väliin kaksi kertaa niin monta.",
           "figure": "fy5-7/opt-fast",
           "feedback": "Mallissa käy toisin: värähdyksiä on $N = 6$ arvolla $T = 0{,}80\\,\\text{s}$ mutta vain $N = 3$ arvolla $T = 1{,}60\\,\\text{s}$. Suurempi jaksonaika tarkoittaa, että yksi värähdys kestää kauemmin, joten niitä mahtuu samaan aikaan vähemmän. Tihenemisen saisi aikaan suurempi taajuus eli pienempi jaksonaika."
         },
         {
-          "text": "Huiput nousevat kaksi kertaa korkeammalle, ja värähdyksiä on yhtä monta.",
+          "text": "Huiput nousevat kaksi kertaa niin korkealle, ja värähdyksiä on yhtä monta.",
           "figure": "fy5-7/opt-high",
           "feedback": "Mallissa käy toisin: huippujen korkeus on koko ajan sama, koska amplitudi ei muuttunut, mutta värähdyksiä on $N = 6$:n sijaan $N = 3$. Jaksonaika muuttaa käyrää vaakasuunnassa eli ajan suunnassa, amplitudi pystysuunnassa."
         },
@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Sovita sinikäyrä simuloituun mittaukseen. Säädä mallin amplitudia ja jaksonaikaa, kunnes sininen käyrä kulkee mustien pisteiden keskeltä.",
-      "howto": "Valitse *Aineisto* ja säädä mallin amplitudia $A$ ja jaksonaikaa $T$. Sininen käyrä on mallisi $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$, mustat pisteet simuloitu mittaus. Lukema *Sovitusvirhe* $d$ kertoo, kuinka kaukana pisteet ovat käyrästä keskimäärin: mitä pienempi $d$, sitä paremmin malli sopii. *Käynnistä* toistaa mittauksen $5\\,\\text{s}$: punnus liikkuu kuten mittauksessa, sininen kolmio sen vieressä näyttää mallin poikkeaman, ja katkoviiva kulkee kuvaajassa samaa hetkeä. Jos malli sopii, kolmio pysyy punnuksen kohdalla koko ajan. Lukemat $N$ ja $f$ koskevat mallia. *Nopeus* muuttaa vain toiston tahtia.",
+      "howto": "Valitse *Aineisto* ja säädä mallin amplitudia $A$ ja jaksonaikaa $T$. Sininen käyrä on mallisi $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$, mustat pisteet simuloitu mittaus. Lukema *Sovitusvirhe* $d$ kertoo, kuinka kaukana pisteet ovat käyrästä keskimäärin: mitä pienempi $d$, sitä paremmin malli sopii. *Käynnistä* toistaa $5\\,\\text{s}$ pitkän mittauksen: punnus liikkuu kuten mittauksessa, sininen kolmio sen vieressä näyttää mallin poikkeaman, ja kuvaajassa liikkuva katkoviiva näyttää, mikä hetki on menossa. Jos malli sopii, kolmio pysyy punnuksen kohdalla koko ajan. Lukemat $N$ ja $f$ koskevat mallia. *Nopeus* muuttaa vain toiston tahtia.",
       "model": "Punnus värähtelee pystysuunnassa jousen varassa, ja ylöspäin on positiivinen suunta. Värähtely ei vaimene, ja ajanotto alkaa, kun punnus ohittaa tasapainoaseman ylöspäin. Jokainen aineisto on simuloitu mittaus: pisteet on laskettu sinimallista ja niihin on lisätty pieni satunnaiselta näyttävä virhe, enintään $0{,}25\\,\\text{cm}$, kuten oikeassa mittauksessa. Siksi pisteet eivät osu täsmälleen millekään sinikäyrälle, eikä sovitusvirhe ole koskaan nolla. Kaikki luvut ovat mallin ja simulaation arvoja, eivät mitattuja.",
       "calc": "Mittauspisteitä on $51$, kymmenesosasekunnin välein hetkestä $0$ hetkeen $5{,}0\\,\\text{s}$. Mallin poikkeama hetkellä $t$ on $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$, ja taajuus on $f = \\tfrac{1}{T}$. Sovitusvirhe $d$ on pisteiden ja mallikäyrän pystysuorien etäisyyksien keskiarvo: jokaisesta pisteestä lasketaan $|x_i - A \\sin\\left(\\tfrac{2\\pi t_i}{T}\\right)|$, ja ne lasketaan yhteen ja jaetaan pisteiden määrällä. $N$ on mallin täysien värähdysten määrä välillä $0$–$5{,}0\\,\\text{s}$ eli luvun $\\tfrac{5{,}0\\,\\text{s}}{T}$ kokonaisosa. Lukema *simuloitu mittaus* on lähimmän mittauspisteen arvo."
     },
@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: amplitudin sovitus",
-      "intro": "Testaa ennuste 1. Mallin jaksonaika on aineiston oikea $1{,}60\\,\\text{s}$ ja pysyy vakiona. Muuta vain mallin amplitudia ja kirjaa sovitusvirhe $d$ ainakin arvoilla $3{,}0\\,\\text{cm}$, $6{,}0\\,\\text{cm}$ ja $12\\,\\text{cm}$. Millä amplitudilla käyrän huiput osuvat pisteiden huippuihin?",
+      "intro": "Testaa ennuste 1. Mallin jaksonaika on sama kuin aineiston, $1{,}60\\,\\text{s}$, ja se pysyy vakiona. Muuta vain mallin amplitudia ja kirjaa sovitusvirhe $d$ ainakin arvoilla $3{,}0\\,\\text{cm}$, $6{,}0\\,\\text{cm}$ ja $12\\,\\text{cm}$. Millä amplitudilla käyrän huiput osuvat pisteiden huippuihin?",
       "initial": {
         "aineisto": "1",
         "A": 2,
@@ -156,7 +156,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: jaksonajan sovitus",
-      "intro": "Testaa ennuste 2. Mallin amplitudi on $6{,}0\\,\\text{cm}$ ja pysyy vakiona. Muuta vain mallin jaksonaikaa ja kirjaa ainakin arvot $0{,}80\\,\\text{s}$ ja $1{,}60\\,\\text{s}$. Katso, miten huippujen määrä muuttuu ja millä jaksonajalla sovitusvirhe on pienin.",
+      "intro": "Testaa ennuste 2. Mallin amplitudi on $6{,}0\\,\\text{cm}$ ja pysyy vakiona. Muuta vain mallin jaksonaikaa. Kirjaa täysien värähdysten määrä $N$ ja sovitusvirhe $d$ ainakin jaksonajoilla $0{,}80\\,\\text{s}$ ja $1{,}60\\,\\text{s}$. Katso, miten huippujen määrä muuttuu ja millä jaksonajalla sovitusvirhe on pienin.",
       "initial": {
         "aineisto": "1",
         "A": 6,
@@ -249,7 +249,7 @@
         "tolerance": 0.03,
         "hints": [
           "Paras sovitus on se rivi, jolla sovitusvirhe $d$ on pienin. Jos se on yli $1\\,\\text{cm}$, käyrä ei vielä kulje pisteiden keskeltä.",
-          "Lue kuvaajasta, missä kohdassa pisteet ohittavat tasapainoaseman ylöspäin toisen kerran. Se on yhden täyden värähdyksen kesto.",
+          "Lue kuvaajasta, millä hetkellä pisteet ohittavat tasapainoaseman seuraavan kerran ylöspäin alkuhetken jälkeen. Tämä aika on yhden täyden värähdyksen kesto.",
           "Pisteet nousevat tasapainoaseman läpi hetkellä $0$ ja seuraavan kerran hieman yli hetken $2\\,\\text{s}$. Kokeile malliin arvoja sen läheltä ja katso, missä $d$ on pienin."
         ],
         "mistakes": [
@@ -262,7 +262,7 @@
             "feedback": "Tämä on taajuus $f = \\tfrac{1}{T}$ hertseinä. Kysytty on jaksonaika eli yhden värähdyksen kesto sekunteina."
           }
         ],
-        "solution": "**Annettu:** aineiston 3 simuloidut mittauspisteet ja omat sovitusyritykset taulukossa, malli $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$\n\n**Kysytty:** aineiston jaksonaika $T$ sekunteina\n\n**Periaate:** Malli sopii aineistoon sitä paremmin, mitä pienempi sovitusvirhe $d$ on. Paras sovitus on se mallin jaksonaika, jolla $d$ on pienin, kun amplitudikin on säädetty sopivaksi.\n\n**Kuvaajan lukeminen:** Pisteet ohittavat tasapainoaseman ylöspäin hetkellä $0$ ja seuraavan kerran noin hetkellä $2{,}2\\,\\text{s}$, ja huiput ovat noin $8{,}5\\,\\text{cm}$:ssä. Kun malliin asetetaan $A = 8{,}5\\,\\text{cm}$ ja jaksonaikaa säädetään, $d$ pienenee jyrkästi arvon $2{,}20\\,\\text{s}$ kohdalla.\n\n**Kaava:** Ei laskukaavaa: jaksonaika luetaan suoraan parhaan sovituksen riviltä, $T = T_\\text{paras}$.\n\n**Muunnokset:** Ei tarvita: säädin näyttää jaksonajan sekunteina.\n\n**Sijoitus:** Paras rivi: $A = 8{,}5\\,\\text{cm}$, $T = 2{,}20\\,\\text{s}$, $f = 0{,}455\\,\\text{Hz}$ ja $d = 0{,}13\\,\\text{cm}$, joten $T = 2{,}20\\,\\text{s}$.\n\n**Vastaus:** $2{,}2\\,\\text{s}$, kahden merkitsevän numeron tarkkuudella, koska säätimen askel $0{,}05\\,\\text{s}$ ja pisteiden hajonta rajaavat tarkkuuden.\n\n**Järkevyys:** Välille $0$–$5\\,\\text{s}$ mahtuu $\\tfrac{5{,}0\\,\\text{s}}{2{,}2\\,\\text{s}} \\approx 2{,}3$ värähdystä, eli kaksi täyttä värähdystä ja vähän yli neljäsosa kolmannesta, joten kolmas huippu on aivan kuvaajan oikeassa reunassa. Sovitusvirhe $d = 0{,}13\\,\\text{cm}$ on samaa suuruusluokkaa kuin pisteiden virhe, enintään $0{,}25\\,\\text{cm}$, joten parempaa sovitusta ei voi odottaa. Luvut ovat simulaation arvoja."
+        "solution": "**Annettu:** aineiston 3 simuloidut mittauspisteet ja omat sovitusyritykset taulukossa, malli $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$\n\n**Kysytty:** aineiston jaksonaika $T$ sekunteina\n\n**Periaate:** Malli sopii aineistoon sitä paremmin, mitä pienempi sovitusvirhe $d$ on. Paras jaksonaika on se, jolla $d$ on pienin, kun amplitudikin on säädetty sopivaksi.\n\n**Kuvaajan lukeminen:** Pisteet ohittavat tasapainoaseman ylöspäin hetkellä $0$ ja seuraavan kerran noin hetkellä $2{,}2\\,\\text{s}$, ja huiput ovat noin $8{,}5\\,\\text{cm}$:ssä. Kun malliin asetetaan $A = 8{,}5\\,\\text{cm}$ ja jaksonaikaa säädetään, $d$ pienenee jyrkästi arvon $2{,}20\\,\\text{s}$ kohdalla.\n\n**Kaava:** Ei laskukaavaa: jaksonaika luetaan suoraan parhaan sovituksen riviltä, $T = T_\\text{paras}$.\n\n**Muunnokset:** Ei tarvita: säädin näyttää jaksonajan sekunteina.\n\n**Sijoitus:** Paras rivi: $A = 8{,}5\\,\\text{cm}$, $T = 2{,}20\\,\\text{s}$, $f = 0{,}455\\,\\text{Hz}$ ja $d = 0{,}13\\,\\text{cm}$, joten $T = 2{,}20\\,\\text{s}$.\n\n**Vastaus:** $2{,}2\\,\\text{s}$, kahden merkitsevän numeron tarkkuudella, koska säätimen askel $0{,}05\\,\\text{s}$ ja pisteiden hajonta rajaavat tarkkuuden.\n\n**Järkevyys:** Välille $0$–$5\\,\\text{s}$ mahtuu $\\tfrac{5{,}0\\,\\text{s}}{2{,}2\\,\\text{s}} \\approx 2{,}3$ värähdystä, eli kaksi täyttä värähdystä ja vähän yli neljäsosa kolmannesta, joten kolmas huippu on aivan kuvaajan oikeassa reunassa. Sovitusvirhe $d = 0{,}13\\,\\text{cm}$ on samaa suuruusluokkaa kuin pisteiden virhe, enintään $0{,}25\\,\\text{cm}$, joten parempaa sovitusta ei voi odottaa. Luvut ovat simulaation arvoja."
       }
     },
     {
@@ -278,7 +278,7 @@
       "prompt": "Kirjoita taulukoidesi perusteella: miten amplitudi ja miten jaksonaika muuttavat mallikäyrää? Mistä kohdasta kuvaajaa amplitudi luetaan? Miten löysit aineiston 3 amplitudin ja jaksonajan, ja miksi sovitusvirhe ei mennyt nollaan?",
       "model": "Amplitudi muuttaa käyrää pystysuunnassa: aineistossa 1 arvolla $A = 6{,}0\\,\\text{cm}$ sovitusvirhe oli $0{,}13\\,\\text{cm}$, mutta arvolla $12\\,\\text{cm}$ $3{,}70\\,\\text{cm}$ ja arvolla $3{,}0\\,\\text{cm}$ $1{,}85\\,\\text{cm}$. Amplitudi luetaan siis tasapainoaseman tasolta huipun tasolle, ei huipusta pohjaan. Jaksonaika muuttaa käyrää vaakasuunnassa: arvolla $T = 0{,}80\\,\\text{s}$ väliin $0$–$5\\,\\text{s}$ mahtui $6$ täyttä värähdystä ja taajuus oli $1{,}25\\,\\text{Hz}$, arvolla $1{,}60\\,\\text{s}$ vain $3$ ja taajuus $0{,}625\\,\\text{Hz}$. Aineistossa 3 luin ensin karkeat arvot kuvaajasta ja hienosäädin, kunnes $d$ oli pienin: $A = 8{,}5\\,\\text{cm}$ ja $T = 2{,}20\\,\\text{s}$, $d = 0{,}13\\,\\text{cm}$. Sovitusvirhe ei mene nollaan, koska simuloiduissa pisteissä on pieni virhe kuten oikeissa mittauksissa. Luvut ovat simulaation arvoja.",
       "criteria": [
-        "Kerroin, että amplitudi muuttaa käyrää pystysuunnassa ja että paras amplitudi on tasapainoasemasta huippuun, ja perustelin sen sovitusvirheellä $d$.",
+        "Kerroin, että amplitudi muuttaa käyrää pystysuunnassa ja että amplitudi luetaan tasapainoasemasta huippuun, ja perustelin sen sovitusvirheellä $d$.",
         "Kerroin, että suurempi jaksonaika harventaa huippuja ja pienentää taajuutta, ja käytin taulukon lukuja $N$ tai $f$.",
         "Kuvasin, miten löysin aineiston 3 amplitudin ja jaksonajan, ja annoin ne yksikköineen.",
         "Selitin, miksi sovitusvirhe ei mene nollaan, ja mainitsin, että luvut ovat simulaation arvoja."
@@ -395,7 +395,7 @@
           "feedback": "Tämä on ääriasemien välinen etäisyys $2A$. Kysytty on kannen poikkeama tasapainoasemasta hetkellä $0{,}40\\,\\text{s}$, ja se on enintään amplitudin $4{,}0\\,\\text{cm}$ suuruinen."
         }
       ],
-      "solution": "**Annettu:** amplitudi $A = 4{,}0\\,\\text{cm}$, taajuus $f = 0{,}50\\,\\text{Hz}$, aika tasapainoaseman ohituksesta $t = 0{,}40\\,\\text{s}$\n\n**Kysytty:** kannen poikkeama $x$ tasapainoasemasta senttimetreinä\n\n**Periaate:** Kansi värähtelee sinimuotoisesti, ja aika lasketaan hetkestä, jolloin se ohitti tasapainoaseman positiiviseen suuntaan ylöspäin. Silloin poikkeamaa kuvaa sinimalli, jossa jaksonajan paikalla voi käyttää taajuutta, koska $\\tfrac{1}{T} = f$.\n\n**Kaava:**\n\n$$x = A \\sin(2\\pi f t)$$\n\n**Muunnokset:** Ei tarvita: $\\text{Hz} \\cdot \\text{s} = \\tfrac{1}{\\text{s}} \\cdot \\text{s}$ on yksikötön, joten argumentti on radiaaneja, ja $x$ saadaan senttimetreinä kuten $A$.\n\n**Sijoitus:** $x = 4{,}0\\,\\text{cm} \\cdot$ $\\sin(2\\pi \\cdot 0{,}50\\,\\text{Hz} \\cdot 0{,}40\\,\\text{s})$ $= 4{,}0\\,\\text{cm} \\cdot \\sin 1{,}257$ $= 4{,}0\\,\\text{cm} \\cdot 0{,}9511$ $= 3{,}804\\,\\text{cm}$\n\n**Vastaus:** $3{,}8\\,\\text{cm}$ tasapainoaseman yläpuolella, kaksi merkitsevää numeroa kuten amplitudissa $4{,}0\\,\\text{cm}$ ja taajuudessa $0{,}50\\,\\text{Hz}$.\n\n**Järkevyys:** Jaksonaika on $T = \\tfrac{1}{f} = 2{,}0\\,\\text{s}$, joten kansi on ylimmässä asemassa hetkellä $\\tfrac{T}{4} = 0{,}50\\,\\text{s}$. Hetki $0{,}40\\,\\text{s}$ on vähän ennen sitä, joten kansi on jo lähellä ylintä asemaa: poikkeama $3{,}8\\,\\text{cm}$ on vähän alle amplitudin $4{,}0\\,\\text{cm}$, kuten pitääkin."
+      "solution": "**Annettu:** amplitudi $A = 4{,}0\\,\\text{cm}$, taajuus $f = 0{,}50\\,\\text{Hz}$, aika tasapainoaseman ohituksesta $t = 0{,}40\\,\\text{s}$\n\n**Kysytty:** kannen poikkeama $x$ tasapainoasemasta senttimetreinä\n\n**Periaate:** Kansi värähtelee sinimuotoisesti, ja aika lasketaan hetkestä, jolloin se ohitti tasapainoaseman positiiviseen suuntaan eli ylöspäin. Silloin poikkeamaa kuvaa sinimalli, jossa jaksonajan paikalla voi käyttää taajuutta, koska $\\tfrac{1}{T} = f$.\n\n**Kaava:**\n\n$$x = A \\sin(2\\pi f t)$$\n\n**Muunnokset:** Ei tarvita: $\\text{Hz} \\cdot \\text{s} = \\tfrac{1}{\\text{s}} \\cdot \\text{s}$ on yksikötön, joten argumentti on radiaaneja, ja $x$ saadaan senttimetreinä kuten $A$.\n\n**Sijoitus:** $x = 4{,}0\\,\\text{cm} \\cdot$ $\\sin(2\\pi \\cdot 0{,}50\\,\\text{Hz} \\cdot 0{,}40\\,\\text{s})$ $= 4{,}0\\,\\text{cm} \\cdot \\sin 1{,}257$ $= 4{,}0\\,\\text{cm} \\cdot 0{,}9511$ $= 3{,}804\\,\\text{cm}$\n\n**Vastaus:** $3{,}8\\,\\text{cm}$ tasapainoaseman yläpuolella, kaksi merkitsevää numeroa kuten amplitudissa $4{,}0\\,\\text{cm}$ ja taajuudessa $0{,}50\\,\\text{Hz}$.\n\n**Järkevyys:** Jaksonaika on $T = \\tfrac{1}{f} = 2{,}0\\,\\text{s}$, joten kansi on ylimmässä asemassa hetkellä $\\tfrac{T}{4} = 0{,}50\\,\\text{s}$. Hetki $0{,}40\\,\\text{s}$ on vähän ennen sitä, joten kansi on jo lähellä ylintä asemaa: poikkeama $3{,}8\\,\\text{cm}$ on vähän alle amplitudin $4{,}0\\,\\text{cm}$, kuten pitääkin."
     },
     {
       "id": "harjoitukset",
@@ -425,7 +425,7 @@
         },
         {
           "text": "Amplitudi on $1{,}6\\,\\text{m}$ ja jaksonaika $1{,}5\\,\\text{s}$.",
-          "feedback": "Kumpikin luku on kaksinkertainen tai puolikas oikeasta. Amplitudi on puolet ääriasentojen välistä, $0{,}80\\,\\text{m}$, ja täysi värähdys on meno ja paluu, $3{,}0\\,\\text{s}$."
+          "feedback": "Kumpikin luku on väärin: amplitudi on kaksinkertainen ja jaksonaika puolet oikeasta. Amplitudi on puolet ääriasentojen välistä, $0{,}80\\,\\text{m}$, ja täysi värähdys on meno ja paluu, $3{,}0\\,\\text{s}$."
         }
       ]
     },
@@ -458,7 +458,7 @@
           "feedback": "Laskit koko kuvaajan keston käänteisluvun $\\tfrac{1}{5{,}4\\,\\text{s}}$. Kuvaajassa on kolme täyttä värähdystä, joten yhden kesto on $\\tfrac{5{,}4\\,\\text{s}}{3}$."
         }
       ],
-      "solution": "**Annettu:** kuvaajasta heilurin poikkeama $x$ ajan funktiona välillä $0$–$5{,}4\\,\\text{s}$\n\n**Kysytty:** heilurin taajuus $f$ hertseinä\n\n**Periaate:** Jaksonaika on yhden täyden värähdyksen kesto. Se luetaan tarkimmin usean värähdyksen kestosta ja jaetaan niiden määrällä, ja taajuus on jaksonajan käänteisluku.\n\n**Kuvaajan lukeminen:** Käyrä lähtee nollasta ylöspäin ja ohittaa tasapainoaseman ylöspäin seuraavan kerran hetkinä $1{,}8\\,\\text{s}$, $3{,}6\\,\\text{s}$ ja $5{,}4\\,\\text{s}$. Kuvaajassa on siis $n = 3$ täyttä värähdystä ajassa $t_n = 5{,}4\\,\\text{s}$. Välissä olevat ohitukset hetkinä $0{,}9\\,\\text{s}$, $2{,}7\\,\\text{s}$ ja $4{,}5\\,\\text{s}$ tapahtuvat alaspäin.\n\n**Kaava:** $T = \\dfrac{t_n}{n}$ ja $f = \\dfrac{1}{T}$, josta\n\n$$f = \\frac{n}{t_n}$$\n\n**Muunnokset:** Ei tarvita: aika on sekunteina, joten taajuus saadaan yksikössä $\\tfrac{1}{\\text{s}} = \\text{Hz}$.\n\n**Sijoitus:** $f = \\dfrac{3}{5{,}4\\,\\text{s}} = 0{,}5556\\,\\text{Hz}$\n\n**Vastaus:** $0{,}56\\,\\text{Hz}$, kaksi merkitsevää numeroa kuten kuvaajasta luettu aika $5{,}4\\,\\text{s}$.\n\n**Järkevyys:** Yksi värähdys kestää $1{,}8\\,\\text{s}$, joten sekunnissa ehditään vähän yli puoli värähdystä, mikä sopii tulokseen $0{,}56\\,\\text{Hz}$. Noin $0{,}8\\,\\text{m}$:n mittainen heiluri heilahtaa tällä tahdilla, joten tulos on uskottava."
+      "solution": "**Annettu:** kuvaajasta heilurin poikkeama $x$ ajan funktiona välillä $0$–$5{,}4\\,\\text{s}$\n\n**Kysytty:** heilurin taajuus $f$ hertseinä\n\n**Periaate:** Jaksonaika on yhden täyden värähdyksen kesto. Se luetaan tarkimmin usean värähdyksen kestosta ja jaetaan niiden määrällä, ja taajuus on jaksonajan käänteisluku.\n\n**Kuvaajan lukeminen:** Käyrä lähtee nollasta ylöspäin ja ohittaa tasapainoaseman sen jälkeen ylöspäin hetkillä $1{,}8\\,\\text{s}$, $3{,}6\\,\\text{s}$ ja $5{,}4\\,\\text{s}$. Kuvaajassa on siis $n = 3$ täyttä värähdystä ajassa $t_n = 5{,}4\\,\\text{s}$. Välissä olevat ohitukset hetkinä $0{,}9\\,\\text{s}$, $2{,}7\\,\\text{s}$ ja $4{,}5\\,\\text{s}$ tapahtuvat alaspäin.\n\n**Kaava:** $T = \\dfrac{t_n}{n}$ ja $f = \\dfrac{1}{T}$, josta\n\n$$f = \\frac{n}{t_n}$$\n\n**Muunnokset:** Ei tarvita: aika on sekunteina, joten taajuus saadaan yksikössä $\\tfrac{1}{\\text{s}} = \\text{Hz}$.\n\n**Sijoitus:** $f = \\dfrac{3}{5{,}4\\,\\text{s}} = 0{,}5556\\,\\text{Hz}$\n\n**Vastaus:** $0{,}56\\,\\text{Hz}$, kaksi merkitsevää numeroa kuten kuvaajasta luettu aika $5{,}4\\,\\text{s}$.\n\n**Järkevyys:** Yksi värähdys kestää $1{,}8\\,\\text{s}$, joten sekunnissa ehditään vähän yli puoli värähdystä, mikä sopii tulokseen $0{,}56\\,\\text{Hz}$. Noin $0{,}8\\,\\text{m}$:n mittainen heiluri heilahtaa tällä tahdilla, joten tulos on uskottava."
     },
     {
       "id": "tarkistus-3",
@@ -467,9 +467,9 @@
       "title": "3. Tulkitse sovitus",
       "prompt": "Liiketunnistin mittaa etäisyyden jousen varassa värähtelevään punnukseen. Oletetaan, että Graphical Analysis Pron sinisovitus $y = A \\sin(Bt + C) + D$ antaa arvot $A = 0{,}052\\,\\text{m}$, $B = 7{,}85\\,\\tfrac{1}{\\text{s}}$, $C = 0{,}01$ ja $D = 0{,}430\\,\\text{m}$. Mitä kukin luku kertoo punnuksen liikkeestä, ja mikä on värähtelyn jaksonaika ja taajuus?",
       "criteria": [
-        "Sanon, että $A = 0{,}052\\,\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\,\\text{m}$ tasapainoaseman etäisyys tunnistimesta.",
-        "Lasken jaksonajan $T = \\tfrac{2\\pi}{B} = 0{,}800\\,\\text{s}$ ja taajuuden $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$ yksiköineen.",
-        "Selitän, että $C \\approx 0$ tarkoittaa, että ajanotto alkoi, kun punnus ohitti tasapainoaseman positiiviseen suuntaan."
+        "Sanoin, että $A = 0{,}052\\,\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\,\\text{m}$ tasapainoaseman etäisyys tunnistimesta.",
+        "Laskin jaksonajan $T = \\tfrac{2\\pi}{B} = 0{,}800\\,\\text{s}$ ja taajuuden $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$ yksiköineen.",
+        "Selitin, että $C \\approx 0$ tarkoittaa, että ajanotto alkoi, kun punnus ohitti tasapainoaseman positiiviseen suuntaan."
       ],
       "model": "Amplitudi $A = 0{,}052\\,\\text{m} = 5{,}2\\,\\text{cm}$ on punnuksen suurin poikkeama tasapainoasemasta. Vakio $D = 0{,}430\\,\\text{m}$ on etäisyys tunnistimesta tasapainoasemaan, joten punnus liikkuu etäisyyksien $0{,}378\\,\\text{m}$ ja $0{,}482\\,\\text{m}$ välillä. Vakiosta $B = \\tfrac{2\\pi}{T}$ saadaan jaksonaika $T = \\tfrac{2\\pi}{7{,}85\\,\\tfrac{1}{\\text{s}}} = 0{,}800\\,\\text{s}$ ja taajuus $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$. Vakio $C \\approx 0$ kertoo vaiheen: hetkellä $t = 0$ punnus oli tasapainoasemassa ja liikkui positiiviseen suuntaan eli poispäin tunnistimesta, koska etäisyys alkoi kasvaa.",
       "optional": true

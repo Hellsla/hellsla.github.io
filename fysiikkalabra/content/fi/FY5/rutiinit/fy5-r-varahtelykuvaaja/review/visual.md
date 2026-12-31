@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d04bc63d35cbd192
+CONTENT-HASH: 6ec5aa88ac8b78d5
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d04bc63d35cbd192
 - none
 
 ## Checked
-- Delta review of the invisible kuva_alt text only (d8086b3a3f; fi, en, fi-easy, all six variants): language, punctuation, decimal marks, units, minus signs. No captures opened: nothing visible changed.
+- Batch delta review: 'jaksonajan kaavaan' wording, seen rendered. Supplied capture (solution closed) and my own 360 px render with the solution open: no overflow or KaTeX error.

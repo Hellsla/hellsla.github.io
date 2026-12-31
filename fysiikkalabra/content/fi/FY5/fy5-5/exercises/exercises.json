@@ -8,7 +8,7 @@
       "unit": "µN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3212, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 0.3212, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -20,7 +20,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 500.5, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 500.5, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -31,7 +31,7 @@
       "unit": "m/s²",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 9026311, "feedback": "Tarkista kaavasta, missä potenssissa säde on. Yksi neliö näyttää jääneen pois."}
+        {"value": 9026311, "feedback": "Tarkista kaavasta, missä potenssissa säde on. Säteen korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -53,7 +53,7 @@
       "unit": "µN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."},
+        {"value": 12, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."},
         {"value": 324, "feedback": "Mieti, kasvaako vai pieneneekö voima, kun alukset loittonevat."}
       ]
     },
@@ -130,7 +130,7 @@
         "error",
         "concept"
       ],
-      "answer": "Hän mittaa etäisyyden pinnalta, vaikka sen pitää olla etäisyys Maan keskipisteestä.",
+      "answer": "Hän mittaa etäisyyden pinnasta, vaikka sen pitää olla etäisyys Maan keskipisteestä.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -147,7 +147,7 @@
           "feedback": "Etäisyys pitää antaa SI-yksikössä metreinä. Kaava ei vaadi Maan sädettä yksiköksi."
         },
         {
-          "text": "Hän mittaa etäisyyden pinnalta, vaikka sen pitää olla etäisyys Maan keskipisteestä.",
+          "text": "Hän mittaa etäisyyden pinnasta, vaikka sen pitää olla etäisyys Maan keskipisteestä.",
           "correct": true,
           "feedback": "Oikein: pallosymmetrinen Maa vetää kuin sen massa olisi keskipisteessä, joten $r = R + h \\approx 6800\\,\\text{km}$. Pienellä $r$:llä voima tulee aivan liian suureksi."
         }
@@ -176,7 +176,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 59.97, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 59.97, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -210,13 +210,13 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.1722, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 0.1722, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
       "id": "fy5-5-L2-05",
       "level": 2,
-      "text": "Syventävä tehtävä.\n\nTaulukossa on kolmen kaasujättiplaneetan massat ja keskimääräiset säteet (lähde: NASA Planetary Fact Sheet). Tulkitse säde planeetan pinnaksi ja oleta planeetat pallosymmetrisiksi.\n\na) Laske gravitaatiokentän voimakkuus kunkin planeetan pinnalla.\n\nb) Kuinka moninkertainen Neptunuksen pintakenttä on Uranuksen pintakenttään verrattuna?\n\nc) Saturnuksen massa on yli viisinkertainen Neptunuksen massaan verrattuna, mutta sen pintakenttä on silti lähes sama. Selitä miksi.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
+      "text": "Syventävä tehtävä.\n\nTaulukossa on kolmen kaasujättiplaneetan massat ja keskimääräiset säteet (lähde: NASA Planetary Fact Sheet). Taulukon säde on etäisyys planeetan keskipisteestä sen pinnalle. Oleta planeetat pallosymmetrisiksi.\n\na) Laske gravitaatiokentän voimakkuus kunkin planeetan pinnalla.\n\nb) Kuinka moninkertainen gravitaatiokentän voimakkuus Neptunuksen pinnalla on Uranuksen pinnalla olevaan verrattuna?\n\nc) Saturnuksen massa on yli viisinkertainen Neptunuksen massaan verrattuna, mutta gravitaatiokentän voimakkuus sen pinnalla on silti lähes sama. Selitä miksi.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data"
       ],
@@ -253,7 +253,7 @@
       "id": "fy5-5-L2-06",
       "level": 2,
       "core": true,
-      "text": "Cavendishin tyyppisessä kokeessa mitataan suuren pallon ($M = 1{,}50\\,\\text{kg}$) ja pienen pallon ($m = 20{,}0\\,\\text{g}$) välistä gravitaatiovoimaa $F$ keskipisteiden etäisyyden $r$ funktiona. Taulukossa on esimerkkiaineisto.\n\na) Laske gravitaatiovakion $\\gamma$ arvo jokaisesta mittauksesta ja laske arvojen keskiarvo.\n\nb) Vertaa keskiarvoa tunnettuun arvoon $6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ ja kerro, minkä muotoinen kuvaajan $F$ suhteessa $\\tfrac{1}{r^2}$ pitäisi olla.\n\nKirjoita a-kohdan keskiarvo vastauslaatikkoon yksikössä $10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$.",
+      "text": "Cavendishin tyyppisessä kokeessa mitataan suuren pallon ($M = 1{,}50\\,\\text{kg}$) ja pienen pallon ($m = 20{,}0\\,\\text{g}$) välistä gravitaatiovoimaa $F$ keskipisteiden etäisyyden $r$ funktiona. Taulukossa on esimerkkiaineisto.\n\na) Laske gravitaatiovakion $\\gamma$ arvo jokaisesta mittauksesta ja laske arvojen keskiarvo.\n\nb) Vertaa keskiarvoa tunnettuun arvoon $6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ ja kerro, minkä muotoinen kuvaajan pitäisi olla, kun $F$ esitetään suureen $\\tfrac{1}{r^2}$ funktiona.\n\nKirjoita a-kohdan keskiarvo vastauslaatikkoon yksikössä $10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$.",
       "kind": [
         "data",
         "experiment"
@@ -335,7 +335,7 @@
         "reasoning"
       ],
       "text": "Kaukana kaikista muista taivaankappaleista on kaksi asteroidia, A ja B. Asteroidin A massa on $8{,}0 \\cdot 10^{12}\\,\\text{kg}$ ja asteroidin B massa $2{,}0 \\cdot 10^{12}\\,\\text{kg}$. Asteroidien keskipisteiden etäisyys on $5{,}0\\,\\text{km}$, ja ne ovat aluksi levossa toistensa suhteen. Ainoa niihin vaikuttava voima on niiden välinen gravitaatiovoima. Käsittele asteroideja pallosymmetrisinä kappaleina.\n\nMiten asteroidien kiihtyvyyksien suuruudet $a_{\\text{A}}$ ja $a_{\\text{B}}$ suhtautuvat toisiinsa sillä hetkellä, kun ne lähtevät liikkeelle?",
-      "answer": "Asteroidin B kiihtyvyys on neljä kertaa A:n, $a_{\\text{B}} = 4\\,a_{\\text{A}}$.",
+      "answer": "Asteroidin B kiihtyvyys on neljä kertaa asteroidin A kiihtyvyys, $a_{\\text{B}} = 4\\,a_{\\text{A}}$.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -344,11 +344,11 @@
           "feedback": "Tässä yhtä suuret voimat on sekoitettu yhtä suuriin kiihtyvyyksiin. Voimat ovat Newtonin kolmannen lain mukaan yhtä suuret, mutta kiihtyvyys $a = \\tfrac{F}{m}$ riippuu myös kiihtyvän kappaleen massasta."
         },
         {
-          "text": "Asteroidin A kiihtyvyys on neljä kertaa B:n, $a_{\\text{A}} = 4\\,a_{\\text{B}}$.",
+          "text": "Asteroidin A kiihtyvyys on neljä kertaa asteroidin B kiihtyvyys, $a_{\\text{A}} = 4\\,a_{\\text{B}}$.",
           "feedback": "Tässä on oletettu, että raskaampi asteroidi vetää kevyempää voimakkaammin ja siksi myös itse kiihtyy enemmän. Voimat ovat yhtä suuret, ja suurempi massa kiihtyy samasta voimasta vähemmän."
         },
         {
-          "text": "Asteroidin B kiihtyvyys on neljä kertaa A:n, $a_{\\text{B}} = 4\\,a_{\\text{A}}$.",
+          "text": "Asteroidin B kiihtyvyys on neljä kertaa asteroidin A kiihtyvyys, $a_{\\text{B}} = 4\\,a_{\\text{A}}$.",
           "correct": true,
           "feedback": "Oikein. Valitse seuraavaksi perustelu, joka selittää vastauksesi."
         }
@@ -384,7 +384,7 @@
       "figure": "fy5-5/planeetat",
       "mistakes": [
         {"value": 21.08, "feedback": "Luotain ei ole Jupiterin pinnalla. Miten kentän voimakkuus muuttuu, kun etäisyys keskipisteestä kasvaa?"},
-        {"value": 10.54, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 10.54, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
@@ -394,7 +394,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Käsittele Kuuta pallosymmetrisenä kappaleena. Arvioi ensin päässä, minkä suuruusluokan putoamiskiihtyvyys on Kuun pinnalla.",
+      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Käsittele Kuuta pallosymmetrisenä kappaleena. Arvioi ensin päässä, mitä suuruusluokkaa putoamiskiihtyvyys on Kuun pinnalla.",
       "answer": "$10^{0}\\,\\text{m/s}^2$",
       "unit": "",
       "tolerance": 0.02,
@@ -467,18 +467,18 @@
     {
       "id": "fy5-5-L3-03",
       "level": 3,
-      "text": "Kumpi vetää Maata voimakkaammin, Aurinko vai Kuu, ja kuinka moninkertaisesti?\n\nAuringon massa on $1{,}99 \\cdot 10^{30}\\,\\text{kg}$ ja sen keskipisteen etäisyys Maan keskipisteestä $1{,}50 \\cdot 10^{8}\\,\\text{km}$. Kuun massa on $7{,}35 \\cdot 10^{22}\\,\\text{kg}$ ja etäisyys $3{,}84 \\cdot 10^{5}\\,\\text{km}$.\n\nAnna Auringon Maahan kohdistaman voiman suhde Kuun Maahan kohdistamaan voimaan.",
+      "text": "Kumpi vetää Maata voimakkaammin, Aurinko vai Kuu? Kuinka moninkertainen suurempi voima on pienempään verrattuna?\n\nAuringon massa on $1{,}99 \\cdot 10^{30}\\,\\text{kg}$ ja sen keskipisteen etäisyys Maan keskipisteestä $1{,}50 \\cdot 10^{8}\\,\\text{km}$. Kuun massa on $7{,}35 \\cdot 10^{22}\\,\\text{kg}$ ja etäisyys $3{,}84 \\cdot 10^{5}\\,\\text{km}$.\n\nAnna Auringon Maahan kohdistaman voiman suhde Kuun Maahan kohdistamaan voimaan.",
       "answer": 177,
       "unit": "",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 69312, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Yksi neliö näyttää jääneen pois."}
+        {"value": 69312, "feedback": "Tarkista kaavasta, missä potenssissa etäisyys on. Etäisyyden korotus toiseen potenssiin näyttää jääneen pois."}
       ]
     },
     {
       "id": "fy5-5-L3-04",
       "level": 3,
-      "text": "Syventävä tehtävä.\n\nHenry Cavendish määritti vuonna 1798 lyijypallojen välisen gravitaatiovuorovaikutuksen avulla Maan keskitiheyden. Nykyään laskun voi tehdä toisin päin: kun gravitaatiovakio tunnetaan, Maan massa ja keskitiheys saadaan putoamiskiihtyvyydestä. Tee tämä laskelma nykyarvoilla. Maan pinnalla gravitaatiokentän voimakkuus on $g = 9{,}81\\,\\text{m/s}^2$ ja Maan keskimääräinen säde on $6371\\,\\text{km}$. Mallinna Maa pallosymmetrisenä pallona ja jätä sen pyöriminen huomiotta.\n\na) Laske Maan massa.\n\nb) Laske Maan keskitiheys.\n\nc) Taulukossa on Maan kuoren yleisimpien kivilajien tiheyksiä. Voiko Maa koostua kauttaaltaan tällaisista kivilajeista? Perustele laskemasi keskitiheyden avulla ja päättele, mitä se kertoo Maan sisuksesta.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
+      "text": "Syventävä tehtävä.\n\nHenry Cavendish määritti vuonna 1798 lyijypallojen välisen gravitaatiovuorovaikutuksen avulla Maan keskitiheyden. Nykyään laskun voi tehdä toisin päin: kun gravitaatiovakio tunnetaan, Maan massa ja keskitiheys saadaan putoamiskiihtyvyydestä. Tee tämä laskelma nykyarvoilla. Maan pinnalla gravitaatiokentän voimakkuus on $g = 9{,}81\\,\\text{m/s}^2$ ja Maan keskimääräinen säde on $6371\\,\\text{km}$. Mallinna Maa pallosymmetrisenä kappaleena ja jätä sen pyöriminen huomiotta.\n\na) Laske Maan massa.\n\nb) Laske Maan keskitiheys.\n\nc) Taulukossa on Maan kuoren yleisimpien kivilajien tiheyksiä. Voiko Maa koostua kauttaaltaan tällaisista kivilajeista? Perustele laskemasi keskitiheyden avulla ja päättele, mitä se kertoo Maan sisuksesta.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning",
@@ -512,7 +512,7 @@
     {
       "id": "fy5-5-L3-05",
       "level": 3,
-      "text": "Syventävä tehtävä.\n\nMaa pyörähtää akselinsa ympäri ajassa $T = 24{,}0\\,\\text{h}$. Päiväntasaajalla seisova ihminen kulkee tällöin ympyrärataa, jonka säde on Maan säde $R = 6378\\,\\text{km}$. Mallinna ihminen pistemäisenä ja Maa pallona. Käytä Maan gravitaatiokentän voimakkuudelle likiarvoa $g = 9{,}81\\,\\text{m/s}^2$ sekä päiväntasaajalla että navalla. Likiarvosta ei ole vielä vähennetty pyörimisen vaikutusta. Ihmisen massa on $62{,}0\\,\\text{kg}$, ja vaa'an lukema on vaa'an tukivoiman suuruus.\n\na) Laske ihmisen normaalikiihtyvyys pyörimisen takia ja vaa'an lukema newtoneina päiväntasaajalla.\n\nb) Kuinka suuri olisi vaa'an lukema päiväntasaajalla, jos Maa pyörähtäisi akselinsa ympäri kerran $6{,}0\\,\\text{h}$:ssa? Anna vastaus newtoneina.\n\nc) Selitä sanoin, miksi vaaka näyttää päiväntasaajalla vähemmän kuin navalla, vaikka gravitaatiovoima on oletuksen mukaan yhtä suuri.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
+      "text": "Syventävä tehtävä.\n\nMaa pyörähtää akselinsa ympäri ajassa $T = 24{,}0\\,\\text{h}$. Päiväntasaajalla seisova ihminen kulkee tällöin ympyrärataa, jonka säde on Maan säde $R = 6378\\,\\text{km}$. Mallinna ihminen pistemäisenä ja Maa pallona. Käytä Maan gravitaatiokentän voimakkuudelle likiarvoa $g = 9{,}81\\,\\text{m/s}^2$ sekä päiväntasaajalla että navalla. Likiarvosta ei ole vielä vähennetty pyörimisen vaikutusta. Ihmisen massa on $62{,}0\\,\\text{kg}$, ja vaa'an lukema on vaa'an tukivoiman suuruus.\n\na) Laske normaalikiihtyvyys, joka päiväntasaajalla seisovalla ihmisellä on Maan pyörimisen takia. Laske myös vaa'an lukema newtoneina.\n\nb) Kuinka suuri olisi vaa'an lukema päiväntasaajalla, jos Maa pyörähtäisi akselinsa ympäri kerran $6{,}0\\,\\text{h}$:ssa? Anna vastaus newtoneina.\n\nc) Selitä sanoin, miksi vaaka näyttää päiväntasaajalla vähemmän kuin navalla, vaikka gravitaatiovoima on oletuksen mukaan yhtä suuri.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "model",
         "reasoning"

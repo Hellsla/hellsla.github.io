@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 109a80e16cfc3d44
+CONTENT-HASH: db73178f29bcca86
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-delta review of the F_diver/r_diver rename over the PASS for 32cfcd7a18dfa511: sheet-390.png and sheet-1280.png; subscripts upright, legible, unclipped in rubric text, solution prose and aligned formulas.
+- Batch delta review: task k6 d question and criterion (L935, L975), read against the solution: the new question is answered and the criterion matches, past tense (English). Text only; no new captures, as the packet says.

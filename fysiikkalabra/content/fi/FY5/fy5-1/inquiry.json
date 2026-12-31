@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pyörän mutteri on juuttunut kiinni. Vedät lyhyen kiintoavaimen vartta kaikin voimin, eikä mutteri liikahdakaan. Kaverisi hakee avaimen, jonka varsi on kaksi kertaa pidempi, ja mutteri aukeaa, vaikka hän ei vedä yhtään sinua kovemmin.",
+      "text": "Pyörän mutteri on juuttunut kiinni. Vedät lyhyen kiintoavaimen vartta kaikin voimin, eikä mutteri liikahdakaan. Kaverisi hakee avaimen, jonka varsi on kaksi kertaa niin pitkä, ja mutteri aukeaa, vaikka hän ei vedä yhtään sinua kovemmin.",
       "question": "Mikä ratkaisee, aukeaako mutteri, jos pelkkä voiman suuruus ei sitä ratkaise?"
     },
     {
@@ -51,7 +51,7 @@
         "after": "exp-1",
         "min": 2
       },
-      "prompt": "Tiukassa oleva mutteri aukeaa juuri ja juuri, kun vedät avaimen vartta kohtisuoraan $200\\,\\text{N}$:n voimalla kohdasta, joka on $0{,}15\\,\\text{m}$:n päässä mutterin keskeltä. Kuinka suuri voima tarvitaan, jos tartut varteen kaksi kertaa kauempaa, $0{,}30\\,\\text{m}$:n päästä?",
+      "prompt": "Tiukassa oleva mutteri aukeaa juuri ja juuri, kun vedät avaimen vartta kohtisuoraan $200\\,\\text{N}$:n voimalla kohdasta, joka on $0{,}15\\,\\text{m}$:n päässä mutterin keskeltä. Kuinka suuri voima tarvitaan, jos tartut varteen kaksi kertaa niin kaukaa, $0{,}30\\,\\text{m}$:n päästä?",
       "choices": [
         {
           "text": "Noin $100\\,\\text{N}$ eli puolet.",
@@ -68,7 +68,7 @@
         },
         {
           "text": "Noin $50\\,\\text{N}$ eli neljäsosa.",
-          "feedback": "Mallin arvoissa voima puolittuu $100\\,\\text{N}$:iin eikä neljäsosaan. Vääntövaikutus kasvaa suoraan verrannollisesti etäisyyteen: kaksinkertainen etäisyys, puolet voimasta."
+          "feedback": "Mallin arvoissa voima puolittuu $100\\,\\text{N}$:iin eikä neljäsosaan. Vääntövaikutus on suoraan verrannollinen etäisyyteen: kun etäisyys kaksinkertaistuu, riittää puolet voimasta."
         }
       ]
     },
@@ -105,7 +105,7 @@
       "type": "sim",
       "text": "Simulaatiossa avataan juuttunutta mutteria kiintoavaimella. Säädä käden voimaa, otekohtaa ja vetokulmaa ja kokeile, aukeaako mutteri.",
       "howto": "Säädä voimaa $F$, otekohdan etäisyyttä $d$ mutterin keskeltä ja kulmaa $\\alpha$, jonka voima muodostaa varren jatkeen kanssa. Paina *Väännä*: mutteri joko aukeaa ja avain kääntyy, tai avain vain nytkähtää. Jokainen yritys piirtyy kuvaajaan kohtaan, jonka vaakakoordinaatti on voiman varsi $r$ ja pystykoordinaatti voima $F$: vihreä täytetty piste, kun mutteri aukesi, ja ontto rengas, kun se ei liikkunut. Punainen risti näyttää nykyisen asetuksen. *Mutteri*-valinta vaihtaa tiukassa ja ruosteessa olevan mutterin ja tyhjentää kuvaajan, samoin *Alusta*. *Nopeus* muuttaa vain kääntymisen tahtia. Ruutu *Näytä voiman varsi* piirtää akselista vaikutussuoralle kohtisuoran janan $r$. Lukemat ovat kuvan alla.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Mutteri voi vain kiertyä pultin ympäri, ja kiertoakseli kulkee mutterin keskeltä. Mutteri aukeaa, kun käden voiman momentti on vähintään se momentti, jonka mutterin kitka vaatii. Tätä arvoa ei näytetä, vaan se selvitetään kokeilemalla. Kaikki kulmat $0^\\circ$:n ja $180^\\circ$:n välillä kiertävät mutteria aukeamissuuntaan eli vastapäivään; päätearvoilla momentti on nolla. Avaimen paino jätetään huomiotta. Kääntyminen on vain kuva tuloksesta: simulaatio ei laske, kuinka nopeasti mutteri kiertyy.",
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Mutteri voi vain kiertyä pultin ympäri, ja kiertoakseli kulkee mutterin keskeltä. Mutteri aukeaa, kun käden voiman momentti on vähintään se momentti, jonka mutterin kitka vaatii. Tätä arvoa ei näytetä, vaan se selvitetään kokeilemalla. Kaikilla kulmilla $0^\\circ$:n ja $180^\\circ$:n välillä voima kiertää mutteria aukeamissuuntaan eli vastapäivään; päätearvoilla momentti on nolla. Avaimen paino jätetään huomiotta. Kääntyminen on vain kuva tuloksesta: simulaatio ei laske, kuinka nopeasti mutteri kiertyy.",
       "calc": "Voiman varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta, $r = d\\sin\\alpha$. Momentti on $M = Fr$ yksikössä $\\text{Nm}$. Yritys onnistuu, kun $M$ on vähintään mutterin vaatima momentti."
     },
     {
@@ -158,7 +158,7 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "Laske taulukon rivin $d = 0{,}20\\,\\text{m}$ pienimmästä avaavasta voimasta momentti, jonka mutteri vaatii. Vastaa newtonmetreinä.",
+        "prompt": "Katso taulukosta pienin voima, joka avasi mutterin, kun $d = 0{,}20\\,\\text{m}$. Laske sen avulla momentti, jonka mutteri vaatii. Vastaa newtonmetreinä.",
         "answer": 30,
         "unit": "Nm",
         "tolerance": 0.03,
@@ -264,12 +264,12 @@
       ],
       "prompt": "Selitä simulaation lukemien avulla, mikä ratkaisee, aukeaako mutteri. Käytä sanoja voima, voiman varsi ja momentti, ja kerro, miksi vetokulma vaikuttaa tulokseen.",
       "criteria": [
-        "Vastaus kertoo, että mutteri aukeaa, kun momentti $M = Fr$ saavuttaa tietyn arvon, eikä silloin, kun voima saavuttaa tietyn arvon.",
-        "Vastaus käyttää kokeen 1 tuloksia: pienin avaava voima puolittuu, kun etäisyys kaksinkertaistuu, ja tulo $Fd$ on joka rivillä noin $30\\,\\text{Nm}$.",
-        "Vastaus kertoo, että vinon voiman varsi $r = d\\sin\\alpha$ on lyhyempi kuin $d$, joten momentti pienenee.",
-        "Vastaus käyttää kokeen 2 tulosta, esimerkiksi momenttia kulmilla $90^\\circ$ ja $30^\\circ$."
+        "Kerroin, että mutteri aukeaa, kun momentti $M = Fr$ saavuttaa tietyn arvon, eikä silloin, kun voima saavuttaa tietyn arvon.",
+        "Käytin kokeen 1 tuloksia: pienin avaava voima puolittuu, kun etäisyys kaksinkertaistuu, ja tulo $Fd$ on joka rivillä noin $30\\,\\text{Nm}$.",
+        "Kerroin, että vinon voiman varsi $r = d\\sin\\alpha$ on lyhyempi kuin $d$, joten momentti pienenee.",
+        "Käytin kokeen 2 tulosta, esimerkiksi momenttia kulmilla $90^\\circ$ ja $30^\\circ$."
       ],
-      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$: mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina, mutta kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa saman mutterin yritykset jakautuvat samalla rajalla, koska aukeaminen riippuu vain tulosta $Fr$."
+      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$: mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina, mutta kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa yksi momentin raja-arvo erottaa saman mutterin onnistuneet ja epäonnistuneet avausyritykset, koska aukeaminen riippuu vain tulosta $Fr$."
     },
     {
       "id": "theory",
@@ -310,7 +310,7 @@
         {
           "text": "Etäisyys $d$ ei ole voiman varsi. Varsi on $d\\sin 30^\\circ = 0{,}20\\,\\text{m}$, joten $M = 10\\,\\text{Nm}$.",
           "correct": true,
-          "feedback": "Oikein. Vino voima kiertää vain varrellaan, joka on akselin kohtisuora etäisyys vaikutussuorasta. Kohtisuora veto antaisi $20\\,\\text{Nm}$, mutta $30^\\circ$:n kulmassa momentti on puolet siitä."
+          "feedback": "Oikein. Vinon voiman momentti lasketaan voiman varren avulla, ja varsi on akselin kohtisuora etäisyys vaikutussuorasta. Kohtisuora veto antaisi $20\\,\\text{Nm}$, mutta $30^\\circ$:n kulmassa momentti on puolet siitä."
         },
         {
           "text": "Varsi lasketaan kosinilla, $d\\cos 30^\\circ \\approx 0{,}35\\,\\text{m}$, joten $M \\approx 17\\,\\text{Nm}$.",
@@ -347,7 +347,7 @@
         },
         {
           "value": 113.5,
-          "feedback": "Käytit siniä. Kun puomi on $40^\\circ$ vaakatasosta, painon vaakasuora etäisyys akselista on $1{,}50\\,\\text{m}\\cdot\\cos 40^\\circ$, ei $\\sin 40^\\circ$."
+          "feedback": "Käytit siniä. Kun puomi on $40^\\circ$:n kulmassa vaakatasoon nähden, painon vaikutuskohdan vaakasuora etäisyys akselista on $1{,}50\\,\\text{m}\\cdot\\cos 40^\\circ$. Siihen ei siis kuulu $\\sin 40^\\circ$."
         },
         {
           "value": 270.5,
@@ -422,9 +422,9 @@
       "title": "3. Selitä",
       "prompt": "Selitä momentin avulla, miksi oven kahva sijoitetaan oven reunaan kauas saranoista. Kerro myös, miksi ovi ei aukea, jos sitä työnnetään reunasta oven tasossa kohti saranoita.",
       "criteria": [
-        "Vastaus kertoo, että ovi kiertyy saranoiden kautta kulkevan kiertoakselin ympäri ja että kiertymisen ratkaisee voiman momentti $M = Fr$.",
-        "Vastaus kertoo, että kahva kaukana saranoista antaa pitkän voiman varren, joten pienikin voima antaa riittävän momentin.",
-        "Vastaus kertoo, että oven tasossa kohti saranoita osoittavan voiman vaikutussuora kulkee akselin kautta, joten varsi ja momentti ovat nolla."
+        "Kerroin, että ovi kiertyy saranoiden kautta kulkevan kiertoakselin ympäri ja että kiertymisen ratkaisee voiman momentti $M = Fr$.",
+        "Kerroin, että kaukana saranoista olevasta kahvasta työnnettäessä voiman varsi on pitkä, joten pienikin voima riittää avaamaan oven.",
+        "Kerroin, että oven tasossa kohti saranoita osoittavan voiman vaikutussuora kulkee akselin kautta, joten varsi ja momentti ovat nolla."
       ],
       "model": "Ovi voi vain kiertyä saranoiden kautta kulkevan kiertoakselin ympäri, joten sen kääntymisen ratkaisee voiman momentti $M = Fr$, jossa $r$ on akselin kohtisuora etäisyys voiman vaikutussuorasta. Kun kahva on oven reunassa, kohtisuoran työnnön varsi on lähes koko oven leveys, esimerkiksi $0{,}8\\,\\text{m}$. Silloin pienikin voima antaa riittävän momentin, ja ovi kääntyy helposti. Lähellä saranoita varsi on lyhyt, joten sama voima antaa paljon pienemmän momentin. Jos ovea työnnetään reunasta oven tasossa kohti saranoita, voiman vaikutussuora kulkee kiertoakselin kautta. Varsi on nolla, joten momenttikin on nolla, eikä ovi käänny, vaikka voima olisi suuri."
     },

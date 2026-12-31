@@ -4,7 +4,7 @@
  "variantit": {
   "tuki1": {
    "tilanne": {
-    "*": "Tasa-aineinen lankku, jonka massa on ${{m}}\\,\\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$ ja tuki 2 ${{r2}}\\,\\text{m}$ päässä lankun painopisteestä."
+    "*": "Tasa-aineinen lankku, jonka massa on ${{m}}\\,\\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$:n ja tuki 2 ${{r2}}\\,\\text{m}$:n päässä lankun painopisteestä."
    },
    "kysymys": "Kuinka suuri on tuen 1 tukivoima?",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "tuki2": {
    "tilanne": {
-    "*": "Tasa-aineinen lankku, jonka massa on ${{m}}\\,\\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$ ja tuki 2 ${{r2}}\\,\\text{m}$ päässä lankun painopisteestä."
+    "*": "Tasa-aineinen lankku, jonka massa on ${{m}}\\,\\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\\,\\text{m}$:n ja tuki 2 ${{r2}}\\,\\text{m}$:n päässä lankun painopisteestä."
    },
    "kysymys": "Kuinka suuri on tuen 2 tukivoima?",
    "ratkaisu": [

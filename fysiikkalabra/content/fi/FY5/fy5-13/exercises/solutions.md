@@ -26,7 +26,7 @@
 **Muunnokset:** Ei tarvita: pituus on metreinä ja nopeus metreinä sekunnissa.
 **Sijoitus:** $f_1 = \dfrac{340\,\text{m/s}}{4 \cdot 2{,}60\,\text{m}} = \dfrac{340\,\text{m/s}}{10{,}4\,\text{m}} = 32{,}69\,\text{Hz}$
 **Vastaus:** $32{,}7\,\text{Hz}$, kolme merkitsevää numeroa kuten pillin pituudessa $2{,}60\,\text{m}$.
-**Järkevyys:** Suuret urkupillit tuottavat matalimmat äänet, joita ihminen juuri ja juuri kuulee (noin $20$–$40\,\text{Hz}$). Yhtä pitkä avoin pilli soisi kaksi kertaa korkeammalta, $65{,}4\,\text{Hz}$, joten sulkemalla pillin yläpään saadaan sama matala ääni puolta lyhyemmällä pillillä.
+**Järkevyys:** Suuret urkupillit tuottavat matalimmat äänet, joita ihminen juuri ja juuri kuulee (noin $20$–$40\,\text{Hz}$). Yhtä pitkä avoin pilli soisi kaksinkertaisella taajuudella, $65{,}4\,\text{Hz}$, joten sulkemalla pillin yläpää saadaan sama matala ääni puolta lyhyemmällä pillillä.
 
 ## fy5-13-L1-04
 **Annettu:** seisova aalto narussa, kahden vierekkäisen solmun etäisyys $d = 0{,}35\,\text{m}$
@@ -36,7 +36,7 @@
 **Muunnokset:** Ei tarvita: etäisyys on metreinä.
 **Sijoitus:** $\lambda = 2 \cdot 0{,}35\,\text{m} = 0{,}70\,\text{m}$
 **Vastaus:** $0{,}70\,\text{m}$, kaksi merkitsevää numeroa kuten solmujen etäisyydessä $0{,}35\,\text{m}$.
-**Järkevyys:** Yhdellä aallonpituudella on kaksi silmukkaa eli kolme solmua, joten aallonpituuden on oltava suurempi kuin solmujen väli. Kahden vierekkäisen solmun väliin mahtuu yksi kupu, joka on $\tfrac{\lambda}{4} = 0{,}175\,\text{m}$ päässä kummastakin solmusta.
+**Järkevyys:** Yhdellä aallonpituudella on kaksi silmukkaa eli kolme solmua, joten aallonpituuden on oltava suurempi kuin solmujen väli. Kahden vierekkäisen solmun väliin mahtuu yksi kupu, jonka etäisyys kummastakin solmusta on $\tfrac{\lambda}{4} = 0{,}175\,\text{m}$.
 
 ## fy5-13-L1-05
 **Annettu:** sellon kielen perustaajuus $f_1 = 98{,}0\,\text{Hz}$; kieli on kiinni kummastakin päästä
@@ -66,7 +66,7 @@
 **Muunnokset:** $L = 19{,}3\,\text{cm} = 0{,}193\,\text{m}$
 **Sijoitus:** $v = 4 \cdot 0{,}193\,\text{m} \cdot 440\,\text{Hz} = 0{,}772\,\text{m} \cdot 440\,\text{Hz} = 339{,}68\,\text{m/s}$
 **Vastaus:** $340\,\text{m/s}$, kolme merkitsevää numeroa kuten ilmapatsaan pituudessa $19{,}3\,\text{cm}$.
-**Järkevyys:** Tulos on äänen nopeus ilmassa huoneenlämmössä, noin $340\,\text{m/s}$. Seuraava resonanssi olisi kolmen neljänneksen kohdalla, $\tfrac{3\lambda}{4} = 0{,}579\,\text{m}$; todellisessa mittauksessa päätykorjaus tekee lyhimmästä ilmapatsaasta hieman todellista neljännestä lyhyemmän, mutta tässä tehtävässä sitä ei huomioida.
+**Järkevyys:** Tulos on äänen nopeus ilmassa huoneenlämmössä, noin $340\,\text{m/s}$. Seuraava resonanssi olisi kolmen neljänneksen kohdalla, $\tfrac{3\lambda}{4} = 0{,}579\,\text{m}$; todellisessa mittauksessa päätykorjaus tekee lyhimmästä ilmapatsaasta hieman lyhyemmän kuin neljännes aallonpituudesta, mutta tässä tehtävässä sitä ei huomioida.
 
 ## fy5-13-L2-03
 **Annettu:** molemmista päistä avoin putki, kolmas ominaistaajuus $f_3 = 1530\,\text{Hz}$; äänen nopeus ilmassa $v = 340\,\text{m/s}$
@@ -102,7 +102,7 @@ $f_1' = \dfrac{v}{4 \cdot \tfrac{L}{2}}$
 
 $f_1' = \dfrac{v}{2L}$
 
-Taajuudet ovat samat, eli $f_1' = f_1$. Pituuden puolittuminen kaksinkertaistaa perustaajuuden, ja tulppa puolittaa sen, joten muutokset kumoavat toisensa. Kaksinkertaistuminen olisi tulos, jos suljettu pilli laskettaisiin kuin avoin pilli tai kieli. Puoleen pieneneminen ottaa huomioon vain tulpan, ja nelinkertaistuminen lukee tulpan vaikutuksen väärin päin.
+Taajuudet ovat samat, eli $f_1' = f_1$. Pituuden puolittuminen kaksinkertaistaa perustaajuuden, ja tulppa puolittaa sen, joten muutokset kumoavat toisensa. Kaksinkertaistuminen olisi tulos, jos suljettu pilli laskettaisiin kuin avoin pilli tai kieli. Jos perustaajuus näyttää pienenevän puoleen, on otettu huomioon vain tulppa. Jos se näyttää nelinkertaistuvan, tulpan vaikutus on ymmärretty väärin päin.
 
 ## fy5-13-L3-01
 **Annettu:** avoimen urkupillin perustaajuus $f_\text{a} = 262\,\text{Hz}$; pillin pituus $L$ ja äänen nopeus $v$ pysyvät samoina, kun yläpää suljetaan
@@ -177,11 +177,11 @@ Taajuudet ovat samat, eli $f_1' = f_1$. Pituuden puolittuminen kaksinkertaistaa 
 ## fy5-13-L2-07
 **Kysytty:** mikä selittää sävelkorkeuden nousun, kun kieli painetaan otelautaa vasten eikä kireys muutu
 **Periaate:** Kahdesta päästä kiinnitetyn kielen perustaajuudella $\lambda = 2L$ ja $f = \tfrac{v}{2L}$. Aallon nopeus riippuu kielen kireydestä ja paksuudesta, jotka eivät muutu painettaessa. Pelkkä värähtelevän osan pituus muuttuu.
-**Mallivastaus:** Oikea selitys on, että värähtelevä osa lyhenee, joten aallonpituus pienenee ja taajuus kasvaa, kun aallon nopeus ei muutu. Väite, että aallon nopeus kasvaisi lyhyemmässä kielessä, on väärä, koska nopeus riippuu kireydestä ja paksuudesta eikä pituudesta. Väite aallonpituuden pysymisestä samana on väärä, koska $\lambda = 2L$ lyhenee kielen mukana. Väite amplitudista on väärä, koska amplitudi ei määrää aallon nopeutta eikä taajuutta.
+**Mallivastaus:** Oikea selitys on, että värähtelevä osa lyhenee, joten aallonpituus pienenee ja taajuus kasvaa, kun aallon nopeus ei muutu. Väite, että aallon nopeus kasvaisi lyhyemmässä kielessä, on väärä, koska nopeus riippuu kireydestä ja paksuudesta eikä pituudesta. Väite, että aallonpituus pysyisi samana, on väärä, koska $\lambda = 2L$ lyhenee kielen mukana. Väite amplitudista on väärä, koska amplitudi ei määrää aallon nopeutta eikä taajuutta.
 
 ## fy5-13-L3-04
 **Annettu:** kielen värähtelevän osan pituus $L = 0{,}650\,\text{m}$ (ei muutu); taulukon $F$ ja $f_1$ (esimerkkiaineisto): $20{,}0\,\text{N}$, $40{,}0\,\text{N}$, $60{,}0\,\text{N}$, $80{,}0\,\text{N}$ ja $81{,}0\,\text{Hz}$, $115{,}5\,\text{Hz}$, $140{,}0\,\text{Hz}$, $163{,}0\,\text{Hz}$; ennusteen jännitysvoima $120\,\text{N}$
-**Kysytty:** a) kumpi suhde $\tfrac{f_1}{F}$ vai $\tfrac{f_1^2}{F}$ on vakio; b) perustaajuuden muutos, kun $F$ nelinkertaistuu; c) perustaajuus $f_1$ jännitysvoimalla $120\,\text{N}$ hertseinä
+**Kysytty:** a) kumpi suhteista on vakio, $\tfrac{f_1}{F}$ vai $\tfrac{f_1^2}{F}$; b) perustaajuuden muutos, kun $F$ nelinkertaistuu; c) perustaajuus $f_1$ jännitysvoimalla $120\,\text{N}$ hertseinä
 **Periaate:** Jos $f_1 \propto F$, suhde $\tfrac{f_1}{F}$ olisi vakio. Jos $f_1 \propto \sqrt{F}$, eli $f_1^2 \propto F$, vakio olisi suhde $\tfrac{f_1^2}{F}$. Todellisissa mittauksissa suhteet eivät ole täsmälleen yhtä suuria, joten vakioksi kelpaa suhde, jonka vaihtelu on pientä ja satunnaista. Kielen pituus pysyy samana, joten perustaajuuden muutos johtuu aallon nopeuden muutoksesta, kun kielen kireys muuttuu.
 **Kaava:** $\dfrac{f_1^2}{F} = k$, josta $f_1 = \sqrt{kF}$, missä $k$ on suhteiden keskiarvo
 **Muunnokset:** Ei tarvita: voimat ovat newtoneina ja taajuudet hertseinä.
@@ -189,7 +189,7 @@ Taajuudet ovat samat, eli $f_1' = f_1$. Pituuden puolittuminen kaksinkertaistaa 
 
 b) Koska $f_1 \propto \sqrt{F}$, nelinkertainen $F$ tuottaa $\sqrt{4} = 2$-kertaisen taajuuden. c) Suhteiden summa on $1320{,}3\,\tfrac{\text{Hz}^2}{\text{N}}$, joten $k = 1320{,}3 : 4 = 330{,}1\,\tfrac{\text{Hz}^2}{\text{N}}$. Silloin $f_1 = \sqrt{330{,}1\,\tfrac{\text{Hz}^2}{\text{N}} \cdot 120\,\text{N}} = \sqrt{39610\,\text{Hz}^2} = 199{,}0\,\text{Hz}$
 **Vastaus:** $199\,\text{Hz}$, kolme merkitsevää numeroa kuten mittaustuloksissa. Verrannollisuus $f_1 \propto \sqrt{F}$ sopii aineistoon, mutta $f_1 \propto F$ ei.
-**Järkevyys:** Mitatut taajuudet $81{,}0\,\text{Hz}$ ja $163{,}0\,\text{Hz}$ vastaavat nelinkertaista voimaa $20{,}0\,\text{N}$ ja $80{,}0\,\text{N}$, ja taajuus on kaksinkertainen: $163{,}0 : 81{,}0 = 2{,}01$, mikä tukee kohtaa b). Ennuste on interpolaation sijaan ekstrapolointia: $120\,\text{N}$ on $50\,\%$ suurempi kuin suurin mitattu jännitysvoima $80{,}0\,\text{N}$.
+**Järkevyys:** Kun voima nelinkertaistuu $20{,}0\,\text{N}$:sta $80{,}0\,\text{N}$:iin, mitattu taajuus kasvaa $81{,}0\,\text{Hz}$:stä $163{,}0\,\text{Hz}$:iin eli noin kaksinkertaiseksi: $163{,}0 : 81{,}0 = 2{,}01$. Tämä tukee kohtaa b). Ennuste on ekstrapolointia eikä interpolointia: $120\,\text{N}$ on $50\,\%$ suurempi kuin suurin mitattu jännitysvoima $80{,}0\,\text{N}$.
 
 Ennuste on kohtuullisen luotettava, koska sama kieli ja sama malli kuvaavat koko mitatun alueen, mutta se ei päde, jos kieli lähestyy katkeamista tai venyy eri tavalla. Ennuste on suurempi kuin suurimmalla mitatulla voimalla mitattu taajuus $163{,}0\,\text{Hz}$, kuten pitääkin, koska voima on suurempi.
 
@@ -212,8 +212,8 @@ b) Avoimella A: suhteiden $207{,}0$, $206{,}5$ ja $207{,}0$ summa on $620{,}5\,\
 **Kaava:** $$\begin{aligned} \lambda_1 &= 2L \\ f_1 &= \dfrac{v}{\lambda_1} = \dfrac{v}{2L} \\ \Delta f &= f_{1,\text{He}} - f_{1,\text{ilma}} \\ &= \dfrac{v_\text{He} - v_\text{ilma}}{2L} \end{aligned}$$
 **Muunnokset:** Ei tarvita: pituus on metreinä ja nopeudet metreinä sekunnissa.
 **Sijoitus:** $f_{1,\text{He}} = \dfrac{971\,\text{m/s}}{2 \cdot 0{,}50\,\text{m}} = 971\,\text{Hz}$ ja $f_{1,\text{ilma}} = \dfrac{331{,}5\,\text{m/s}}{1{,}00\,\text{m}} = 331{,}5\,\text{Hz}$, joten $\Delta f = 971\,\text{Hz} - 331{,}5\,\text{Hz} = 639{,}5\,\text{Hz}$
-**Vastaus:** $6{,}4 \cdot 10^{2}\,\text{Hz}$ eli noin $640\,\text{Hz}$, kaksi merkitsevää numeroa kuten pituudessa $0{,}50\,\text{m}$. Taulukon arvot ovat $971\,\text{m/s}$ ja $331{,}5\,\text{m/s}$; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Heliumissa ääni etenee $971 : 331{,}5 = 2{,}93$-kertaisella nopeudella, joten perustaajuus on yhtä moninkertainen: $971\,\text{Hz} : 331{,}5\,\text{Hz} = 2{,}93$. Sävel nousee lähes kolminkertaiseksi eli noin puolitoista oktaavia, mutta ihmisen ääntä se ei muuta samalla tavalla: heliumia hengittäneen ääni kuulostaa oudolta, koska ääniväylän resonanssitaajuudet nousevat, kun taas äänihuulten perustaajuus ei juuri muutu. Erotus on positiivinen, kuten pitääkin, koska helium on ilmaa kevyempi kaasu.
+**Vastaus:** $6{,}4 \cdot 10^{2}\,\text{Hz}$ eli noin $640\,\text{Hz}$, kaksi merkitsevää numeroa kuten pituudessa $0{,}50\,\text{m}$. Taulukon arvot ovat $971\,\text{m/s}$ ja $331{,}5\,\text{m/s}$; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
+**Järkevyys:** Heliumissa ääni etenee $971 : 331{,}5 = 2{,}93$-kertaisella nopeudella, joten perustaajuus on yhtä moninkertainen: $971\,\text{Hz} : 331{,}5\,\text{Hz} = 2{,}93$. Perustaajuus kasvaa lähes kolminkertaiseksi eli sävel nousee noin puolitoista oktaavia, mutta ihmisen ääntä helium ei muuta samalla tavalla: heliumia hengittäneen ääni kuulostaa oudolta, koska ääniväylän resonanssitaajuudet nousevat, kun taas äänihuulten perustaajuus ei juuri muutu. Erotus on positiivinen, kuten pitääkin, koska helium on ilmaa kevyempi kaasu.
 
 ## fy5-13-L2-09
 **Annettu:** aallon nopeus $v = 75{,}0\,\text{m/s}$; täryttäjän ja väkipyörän kohdat ovat solmuja; kuvasta narun värähtelevän osan pituus ja nykyinen silmukoiden määrä; uudessa kuviossa on viisi silmukkaa

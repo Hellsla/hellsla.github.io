@@ -253,7 +253,7 @@
       "id": "fy5-5-L2-06",
       "level": 2,
       "core": true,
-      "text": "Cavendishin tyyppisessä kokeessa mitataan suuren pallon ($M = 1{,}50\\,\\text{kg}$) ja pienen pallon ($m = 20{,}0\\,\\text{g}$) välistä gravitaatiovoimaa $F$. Voima mitataan keskipisteiden etäisyyden $r$ funktiona. Taulukossa on esimerkkiaineisto.\n\na) Laske gravitaatiovakion $\\gamma$ arvo jokaisesta mittauksesta ja laske arvojen keskiarvo.\n\nb) Vertaa keskiarvoa tunnettuun arvoon $6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Kerro myös, minkä muotoinen kuvaajan $F$ suhteessa $\\tfrac{1}{r^2}$ pitäisi olla.\n\nKirjoita a-kohdan keskiarvo vastauslaatikkoon yksikössä $10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$.",
+      "text": "Cavendishin tyyppisessä kokeessa mitataan suuren pallon ($M = 1{,}50\\,\\text{kg}$) ja pienen pallon ($m = 20{,}0\\,\\text{g}$) välistä gravitaatiovoimaa $F$. Voima mitataan keskipisteiden etäisyyden $r$ funktiona. Taulukossa on esimerkkiaineisto.\n\na) Laske gravitaatiovakion $\\gamma$ arvo jokaisesta mittauksesta ja laske arvojen keskiarvo.\n\nb) Vertaa keskiarvoa tunnettuun arvoon $6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Kerro myös, minkä muotoinen kuvaajan pitäisi olla, kun $F$ esitetään suureen $\\tfrac{1}{r^2}$ funktiona.\n\nKirjoita a-kohdan keskiarvo vastauslaatikkoon yksikössä $10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$.",
       "kind": [
         "data",
         "experiment"

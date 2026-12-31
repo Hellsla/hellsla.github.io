@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4d6f557e0500b562
+CONTENT-HASH: df824b9a0157e6c7
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: 'päätykorjaus' on yhtenäinen kaikissa muuttuneissa kohdissa ja selitetty (L2-05).
-- Palaute 'parittomat monikerrat' on selkeämpi eikä paljasta vastausta; ei kuvakaappauksia.
+- Batch delta review: Judged solutions.md L217 "$\pm 4\,\%$:n tarkkuudella": correct inflection, same instruction.

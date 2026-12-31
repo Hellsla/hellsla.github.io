@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 68cb76a6abceeabe
+CONTENT-HASH: 9795b933565723f0
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: only the tolerance of L3-01 was judged, in the context of the whole task and solution.
-- Dose recomputed: 4,0/4,0 + 4,0/16 = 1,25 = 125 %.
-- Tolerance 0.05 accepts 118,75–131,25 %, so the two-figure answer 130 % (the solution's "noin 1,3-kertainen") is now accepted; the mistake value 100 stays outside.
-- Hash 68cb76a6abceeabe at the start and the end.
+- Batch delta review: solutions.md:246 (fi), fy5-16-L3-05 part b, the new reason for two significant figures. Part b uses only the levels 112, 6, 8 and 85 dB and the 8 h reference time, not the 3.0 h concert, so the old reason (the duration) was wrong and the new one is right: 0.5 dB in the level changes the time 1.59 h to 1.41-1.78 h, so more than two figures is not justified. Recomputed: 100 dB, 92 dB, 1.59 h (1.6 h), 190 %, 47 %. Answer key 1.6 h and task text agree; no number or condition changed.

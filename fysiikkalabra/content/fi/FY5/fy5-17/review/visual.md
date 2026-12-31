@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5c3babf0a13762b2
+CONTENT-HASH: ced8f29969241bd6
 
 ## Blocking
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- batch delta review: all fig-*-390, top-390, open-exercises-1280-1; wording and decimal diffs read in source (no figure drawing changed).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Batch delta review: all changed segments (inquiry, lesson, exit ticket, kalvot); theory-1280-1.

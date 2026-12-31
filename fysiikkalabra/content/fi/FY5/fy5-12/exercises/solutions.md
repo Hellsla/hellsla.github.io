@@ -6,7 +6,7 @@
 **Muunnokset:** Ei tarvita: molemmat poikkeamat ovat senttimetreinä.
 **Sijoitus:** $y = 2{,}5\,\text{cm} + 1{,}5\,\text{cm} = 4{,}0\,\text{cm}$
 **Vastaus:** $4{,}0\,\text{cm}$ ylöspäin, kaksi merkitsevää numeroa kuten poikkeamissa $2{,}5\,\text{cm}$ ja $1{,}5\,\text{cm}$.
-**Järkevyys:** Samalla puolella olevat pulssit vahvistavat toisiaan, joten tuloksen pitää olla suurempi kuin kumpikaan yksin, $2{,}5\,\text{cm}$, ja $4{,}0\,\text{cm}$ on. Kohtaamisen jälkeen pulssit jatkavat taas omina $2{,}5\,\text{cm}$:n ja $1{,}5\,\text{cm}$:n pulsseina.
+**Järkevyys:** Samalla puolella olevat pulssit vahvistavat toisiaan, joten tuloksen pitää olla suurempi kuin suuremman pulssin poikkeama $2{,}5\,\text{cm}$, kuten $4{,}0\,\text{cm}$ onkin. Kohtaamisen jälkeen pulssit jatkavat taas omina $2{,}5\,\text{cm}$:n ja $1{,}5\,\text{cm}$:n pulsseina.
 
 ## fy5-12-L1-02
 **Annettu:** pulssien suurimmat poikkeamat $y_1 = +3{,}0\,\text{cm}$ (ylöspäin) ja $y_2 = -1{,}2\,\text{cm}$ (alaspäin), ylöspäin positiivinen
@@ -20,7 +20,7 @@
 
 ## fy5-12-L1-03
 **Kysytty:** onko interferenssi kussakin neljässä pisteessä vahvistava vai heikentävä, kun $\lambda = 0{,}60\,\text{m}$
-**Periaate:** Kahden samassa vaiheessa olevan saman taajuuden lähteen aalloilla interferenssi on vahvistava, kun matkaero on kokonainen määrä aallonpituuksia, $\Delta s = n\lambda$, ja heikentävä, kun se on puolikkaan yli kokonaisen määrän, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. Siksi jokainen matkaero jaetaan aallonpituudella.
+**Periaate:** Kahden samassa vaiheessa olevan saman taajuuden lähteen aalloilla interferenssi on vahvistava, kun matkaero on kokonainen määrä aallonpituuksia, $\Delta s = n\lambda$, ja heikentävä, kun se on puoli aallonpituutta suurempi kuin jokin kokonainen määrä aallonpituuksia, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. Siksi jokainen matkaero jaetaan aallonpituudella.
 **Mallivastaus:** a) $\tfrac{0{,}60\,\text{m}}{0{,}60\,\text{m}} = 1$, kokonaisluku, joten interferenssi on vahvistava. b) $\tfrac{0{,}90\,\text{m}}{0{,}60\,\text{m}} = 1{,}5 = 1 + \tfrac{1}{2}$, joten heikentävä. c) $\tfrac{1{,}20\,\text{m}}{0{,}60\,\text{m}} = 2$, joten vahvistava. d) $\tfrac{1{,}50\,\text{m}}{0{,}60\,\text{m}} = 2{,}5 = 2 + \tfrac{1}{2}$, joten heikentävä. Vahvistavissa pisteissä kauempaa tuleva aalto on jäljessä kokonaisen määrän jaksoja ja saapuu harja harjan kanssa; heikentävissä se on puoli jaksoa enemmän jäljessä, jolloin harja saapuu pohjan kanssa.
 
 Matkaeron suuruus ei yksin ratkaise: suurempi matkaero c) on vahvistava, vaikka pienempi b) on heikentävä.
@@ -43,7 +43,7 @@ Matkaeron suuruus ei yksin ratkaise: suurempi matkaero c) on vahvistava, vaikka 
 **Muunnokset:** Ei tarvita: aallonpituus on senttimetreinä.
 **Sijoitus:** $\Delta s = 2 \cdot 1{,}5\,\text{cm} = 3{,}0\,\text{cm}$
 **Vastaus:** $3{,}0\,\text{cm}$, kaksi merkitsevää numeroa kuten aallonpituudessa $1{,}5\,\text{cm}$.
-**Järkevyys:** Viivalla $n = 0$ matkaero on $0$ ja viivalla $n = 1$ $1{,}5\,\text{cm}$; jokainen seuraava viiva lisää yhden aallonpituuden, joten viivalla $n = 2$ arvo $3{,}0\,\text{cm}$ sopii sarjaan.
+**Järkevyys:** Viivalla $n = 0$ matkaero on $0$, ja viivalla $n = 1$ se on $1{,}5\,\text{cm}$; jokainen seuraava viiva lisää yhden aallonpituuden, joten viivalla $n = 2$ arvo $3{,}0\,\text{cm}$ sopii sarjaan.
 
 ## fy5-12-L2-01
 **Annettu:** kaiuttimien väli $d = 1{,}20\,\text{m}$, kuulijan etäisyys kaiuttimesta B $s_\text{B} = 1{,}60\,\text{m}$ kohtisuoraan kaiuttimien suoraa vastaan, kaiuttimet samassa vaiheessa
@@ -152,7 +152,7 @@ Vene, lähempi aukko ja kauempi aukko muodostavat suorakulmaisen kolmion, joten 
 Tämä on sama $\lambda/2$-väli kuin seisovan aallon solmujen välillä (luku Seisova aalto). Kohdat ovat äänen minimejä eivätkä täyttä hiljaisuutta, koska yhden kaiuttimen lähellä aaltojen voimakkuudet poikkeavat toisistaan eivätkä ne kumoa toisiaan kokonaan.
 **Kaava:** $$\begin{aligned} \Delta x &= \dfrac{x_6 - x_1}{5} \\ \Delta x &= \dfrac{\lambda}{2} \\ \lambda &= 2\Delta x \\ f &= \dfrac{v}{\lambda} \\ f &= \dfrac{v}{2\Delta x} \end{aligned}$$
 **Muunnokset:** Ei tarvita: paikat ovat metreinä ja nopeus yksikössä $\text{m/s}$.
-**Sijoitus:** Taulukossa on kaikki kohdat valitulta väliltä peräkkäin, joten ensimmäisen ja kuudennen kohdan välillä on viisi väliä, joten $\Delta x = \dfrac{1{,}63\,\text{m} - 0{,}38\,\text{m}}{5} = 0{,}250\,\text{m}$ ja $f = \dfrac{340\,\text{m/s}}{2 \cdot 0{,}250\,\text{m}} = 680\,\text{Hz}$
+**Sijoitus:** Taulukossa on kaikki kohdat valitulta väliltä peräkkäin, joten ensimmäisen ja kuudennen kohdan välillä on viisi väliä. Siksi $\Delta x = \dfrac{1{,}63\,\text{m} - 0{,}38\,\text{m}}{5} = 0{,}250\,\text{m}$ ja $f = \dfrac{340\,\text{m/s}}{2 \cdot 0{,}250\,\text{m}} = 680\,\text{Hz}$
 **Vastaus:** $680\,\text{Hz}$, kolme merkitsevää numeroa, koska erotus $1{,}25\,\text{m}$ ja äänen nopeus on annettu kolmen numeron tarkkuudella; viiden välin keskiarvo vähentää yksittäisten lukemien hajontaa.
 **Järkevyys:** Aallonpituus on $\tfrac{340\,\text{m/s}}{680\,\text{Hz}} = 0{,}500\,\text{m}$. Kohdassa $x = 0{,}38\,\text{m}$ matkaero on $2{,}00\,\text{m} - 0{,}76\,\text{m} = 1{,}24\,\text{m}$, joka on $2{,}48$ aallonpituutta eli lähes $2{,}5\lambda$, kuten heikentävässä interferenssissä. Kohdat ovat myös symmetriset janan keskipisteen $1{,}00\,\text{m}$ suhteen: $0{,}38\,\text{m} + 1{,}63\,\text{m} \approx 2{,}00\,\text{m}$.
 
@@ -174,15 +174,15 @@ Tämä on sama $\lambda/2$-väli kuin seisovan aallon solmujen välillä (luku S
 ## fy5-12-L3-04
 **Annettu:** taajuus $f = 170\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, kaiuttimen M etäisyys kuulijasta $s_\text{M} = 3{,}00\,\text{m}$, kaiuttimet samassa vaiheessa ja aallot kuulijalla yhtä suuret
 **Kysytty:** a) kaiuttimen N etäisyys $s_\text{N}$ kuulijasta metreinä, b) pienin taajuus $f_2 > 170\,\text{Hz}$, jolla kuulijan kohdalla on voimakas ääni, hertseinä, c) perustelu
-**Periaate:** Hiljaisuus tarkoittaa heikentävää interferenssiä, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$, ja pienin etäisyys pienimmällä luvulla $n = 0$. Kun kaiuttimien paikat pysyvät ennallaan, matkaero $\Delta s$ pysyy samana, mutta taajuuden muuttuessa aallonpituus muuttuu. Voimakas ääni syntyy vahvistavassa interferenssissä, $\Delta s = n\lambda$ luvulla $n = 1, 2, \ldots$.
+**Periaate:** Hiljaisuus tarkoittaa heikentävää interferenssiä, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$, ja pienin etäisyys saadaan pienimmällä luvulla $n = 0$. Kun kaiuttimien paikat pysyvät ennallaan, matkaero $\Delta s$ pysyy samana, mutta taajuuden muuttuessa aallonpituus muuttuu. Voimakas ääni syntyy vahvistavassa interferenssissä, $\Delta s = n\lambda$ luvulla $n = 1, 2, \ldots$.
 **Kaava:** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ \Delta s &= \tfrac{1}{2}\lambda \\ s_\text{N} &= s_\text{M} + \Delta s \\ \Delta s &= \lambda_2 \\ \lambda_2 &= \dfrac{v}{f_2} \\ f_2 &= \dfrac{v}{\Delta s} \end{aligned}$$
 **Muunnokset:** Ei tarvita: etäisyydet ovat metreinä ja nopeus yksikössä $\text{m/s}$.
 **Sijoitus:** a) $\lambda = \dfrac{340\,\text{m/s}}{170\,\text{Hz}} = 2{,}00\,\text{m}$, $\Delta s = \dfrac{2{,}00\,\text{m}}{2} = 1{,}00\,\text{m}$ ja $s_\text{N} = 3{,}00\,\text{m} + 1{,}00\,\text{m} = 4{,}00\,\text{m}$. b) Voimakas ääni syntyy ensimmäisenä, kun $\Delta s = \lambda_2$, joten $f_2 = \dfrac{340\,\text{m/s}}{1{,}00\,\text{m}} = 340\,\text{Hz}$.
 **Vastaus:** b) $340\,\text{Hz}$, kolme merkitsevää numeroa kuten äänen nopeudessa; a) kaiutin N on $4{,}00\,\text{m}$:n päässä.
-**Mallivastaus:** c) Matkaero $1{,}00\,\text{m}$ on puolikas aallonpituus vain taajuudella $170\,\text{Hz}$. Ääni heikkenee myös taajuuden $170\,\text{Hz}$ parittomilla monikerroilla, kuten taajuudella $510\,\text{Hz}$, jolla matkaero on puolitoista aallonpituutta. Taajuudella $340\,\text{Hz}$ ääni on voimakas, ja siis järjestely vaimentaa vain tiettyjä taajuuksia ja tietyssä kohdassa, kun taas melu sisältää monia taajuuksia ja kuulija liikkuu.
+**Mallivastaus:** c) Matkaero $1{,}00\,\text{m}$ on puolikas aallonpituus vain taajuudella $170\,\text{Hz}$. Ääni heikkenee myös taajuuden $170\,\text{Hz}$ parittomilla monikerroilla, kuten taajuudella $510\,\text{Hz}$, jolla matkaero on puolitoista aallonpituutta. Taajuudella $340\,\text{Hz}$ ääni on voimakas. Järjestely vaimentaa siis vain tiettyjä taajuuksia ja vain tietyssä kohdassa, mutta melussa on monia taajuuksia ja kuulija liikkuu.
 
-Vastamelukuulokkeissa mikrofoni mittaa melun, ja kaiutin tuottaa korvan vieressä aallon, joka on käännetty vastakkaiseen vaiheeseen. Silloin matkaero on lähes nolla ja vaiheero on puoli jaksoa kaikilla taajuuksilla, joten aallot heikentävät toisiaan kuulijan korvan kohdalla.
-**Järkevyys:** Tarkistus: taajuudella $340\,\text{Hz}$ aallonpituus on $1{,}00\,\text{m}$ ja $\tfrac{\Delta s}{\lambda} = \tfrac{1{,}00\,\text{m}}{1{,}00\,\text{m}} = 1$, joten ääni on voimakas. Taajuudella $170\,\text{Hz}$ suhde on $0{,}5$ ja ääni hiljainen; väliin jäävä suhde kasvaa tasaisesti puolesta ykköseen.
+Vastamelukuulokkeissa mikrofoni mittaa melun, ja kaiutin tuottaa korvan vieressä aallon, joka on käännetty vastakkaiseen vaiheeseen. Silloin matkaero on lähes nolla ja vaihe-ero on puoli jaksoa kaikilla taajuuksilla, joten aallot heikentävät toisiaan kuulijan korvan kohdalla.
+**Järkevyys:** Tarkistus: taajuudella $340\,\text{Hz}$ aallonpituus on $1{,}00\,\text{m}$ ja $\tfrac{\Delta s}{\lambda} = \tfrac{1{,}00\,\text{m}}{1{,}00\,\text{m}} = 1$, joten ääni on voimakas. Taajuudella $170\,\text{Hz}$ suhde on $0{,}5$ ja ääni hiljainen; näiden taajuuksien välillä suhde kasvaa tasaisesti puolesta ykköseen.
 
 ## fy5-12-L3-05
 **Annettu:** kaiuttimien väli $d = 1{,}00\,\text{m}$, viivan etäisyys kaiuttimista $L = 4{,}00\,\text{m}$, kaiuttimet kohdissa $y = \pm 0{,}50\,\text{m}$, hiljaiset kohdat taulukosta $y_1 = 0{,}82\,\text{m}$ ja $y_2 = 3{,}01\,\text{m}$, $v = 340\,\text{m/s}$
@@ -194,11 +194,11 @@ Vastamelukuulokkeissa mikrofoni mittaa melun, ja kaiutin tuottaa korvan vieress�
 **Vastaus:** $8{,}5 \cdot 10^{2}\,\text{Hz}$ eli $850\,\text{Hz}$, kaksi merkitsevää numeroa: kaksi estimaattia $853\,\text{Hz}$ ja $851\,\text{Hz}$ eroavat alle prosentin, ja matkaero on kahden lähes yhtä suuren etäisyyden erotus, joten sen tarkkuus on huonompi kuin etäisyyksien.
 **Mallivastaus:** b) Keskinormaalilla $y = 0$ matkaero on nolla ja ääni voimakas. Kun $y$ kasvaa, matkaero kasvaa nollasta, ja ensimmäinen heikentävän interferenssin ehto, jonka se saavuttaa, on $\Delta s = \tfrac{1}{2}\lambda$, siis $n = 0$. Seuraava hiljainen kohta vaatii matkaeroksi $\tfrac{3}{2}\lambda$, siis $n = 1$, ja välissä on voimakkaan äänen kohta $\Delta s = \lambda$.
 
-Toinen kohta antaa matkaeron $0{,}5994\,\text{m}$, joka on kolminkertainen ensimmäiseen $0{,}1994\,\text{m}$ verrattuna ($\tfrac{0{,}5994}{0{,}1994} = 3{,}0$), kuten luvuilla $\tfrac{3}{2}\lambda$ ja $\tfrac{1}{2}\lambda$ pitää; jos kohta $y_1$ olisi ollut $n = 1$, suhde olisi ollut $\tfrac{5}{3}$ eikä $3$.
+Toinen kohta antaa matkaeron $0{,}5994\,\text{m}$, joka on kolminkertainen ensimmäiseen $0{,}1994\,\text{m}$ verrattuna ($\tfrac{0{,}5994}{0{,}1994} = 3{,}0$), kuten luvuilla $\tfrac{3}{2}\lambda$ ja $\tfrac{1}{2}\lambda$ pitää; jos kohta $y_1$ olisi vastannut lukua $n = 1$, suhde olisi ollut $\tfrac{5}{3}$ eikä $3$.
 **Järkevyys:** Aallonpituus $0{,}400\,\text{m}$ on huomattavasti pienempi kuin kaiuttimien väli $1{,}00\,\text{m}$, joten matkaero voi saavuttaa arvon $\tfrac{3}{2}\lambda = 0{,}60\,\text{m} < d$ ja hiljaisia kohtia on ainakin kaksi. Arvio $\Delta s \approx \dfrac{dy}{L} = \dfrac{1{,}00\,\text{m} \cdot 0{,}82\,\text{m}}{4{,}00\,\text{m}} = 0{,}205\,\text{m}$ on lähellä tarkkaa arvoa $0{,}1994\,\text{m}$.
 
 ## fy5-12-L2-08
-**Kysytty:** mikä oppilaan päättelyn riveistä on väärin, kun selvitetään, onko interferenssi pisteessä P vahvistava vai heikentävä.
+**Kysytty:** mikä opiskelijan päättelyn riveistä on väärin, kun selvitetään, onko interferenssi pisteessä P vahvistava vai heikentävä.
 **Periaate:** Lähteet värähtelevät samassa vaiheessa samalla taajuudella, joten interferenssin laadun ratkaisee matkaeron ja aallonpituuden suhde $\tfrac{\Delta s}{\lambda}$. Jos $\Delta s = n\lambda$, aallot saapuvat samassa vaiheessa ja interferenssi on vahvistava. Jos $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$, harja kohtaa pohjan ja interferenssi on heikentävä. Päättelyn voi tarkistaa rivi riviltä: aallonpituus, matkaero, suhde ja päätelmä.
 **Mallivastaus:** Rivi 1 on oikein:
 
@@ -219,7 +219,7 @@ Oikea vastaus on rivi 4. Tarkistus: heikentävän interferenssin matkaerot olisi
 ## fy5-12-L2-09
 **Annettu:** ruudukko (kuva), yksi ruutu $0{,}50\,\text{m}$; kaiuttimet $S_1$ ja $S_2$ samassa vaiheessa
 **Kysytty:** matkaero $\Delta s = |s_1 - s_2|$ pisteessä P metreinä
-**Periaate:** Matkaero on kahden lähteen etäisyyksien erotus pisteestä P. Kuvassa kaiuttimet ja piste P muodostavat suorakulmaisen kolmion, joten pidemmän etäisyyden saa Pythagoraan lauseella.
+**Periaate:** Matkaero on niiden matkojen erotus, jotka aallot kulkevat lähteistä pisteeseen P. Kuvassa kaiuttimet ja piste P muodostavat suorakulmaisen kolmion, joten pidemmän etäisyyden saa Pythagoraan lauseella.
 **Kuvaajan lukeminen:** Piste P on kaiuttimen $S_1$ kanssa samalla vaakaviivalla $12$ ruudun päässä, joten $s_1 = 12 \cdot 0{,}50\,\text{m} = 6{,}0\,\text{m}$. Kaiutin $S_2$ on samalla pystyviivalla $5$ ruutua ylempänä, joten kaiuttimien väli on $d = 5 \cdot 0{,}50\,\text{m} = 2{,}5\,\text{m}$ kohtisuorassa $s_1$:tä vastaan.
 **Kaava:** $$\begin{aligned} s_2 &= \sqrt{s_1^2 + d^2} \\ \Delta s &= s_2 - s_1 \\ \Delta s &= \sqrt{s_1^2 + d^2} - s_1 \end{aligned}$$
 **Muunnokset:** Ruudut metreiksi: $12 \cdot 0{,}50\,\text{m} = 6{,}0\,\text{m}$ ja $5 \cdot 0{,}50\,\text{m} = 2{,}5\,\text{m}$.
@@ -230,7 +230,7 @@ Oikea vastaus on rivi 4. Tarkistus: heikentävän interferenssin matkaerot olisi
 ## fy5-12-L3-06
 **Annettu:** ruudukko (kuva), yksi ruutu $0{,}50\,\text{m}$; kaiuttimet samassa vaiheessa, äänen nopeus $v = 340\,\text{m/s}$, ei heijastuksia
 **Kysytty:** pienin taajuus $f$, jolla pisteessä P on heikentävä interferenssi, hertseinä
-**Periaate:** Heikentävässä interferenssissä matkaero on puolen aallonpituuden verran yli kokonaisen määrän, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. Pienin taajuus tarkoittaa suurinta aallonpituutta, ja se vastaa arvoa $n = 0$. Taajuus saadaan perusyhtälöstä $v = f\lambda$.
+**Periaate:** Heikentävässä interferenssissä matkaero on puoli aallonpituutta suurempi kuin jokin kokonainen määrä aallonpituuksia, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. Pienin taajuus tarkoittaa suurinta aallonpituutta, ja se vastaa arvoa $n = 0$. Taajuus saadaan perusyhtälöstä $v = f\lambda$.
 **Kuvaajan lukeminen:** Piste P on kaiuttimen $S_1$ kanssa samalla vaakaviivalla $12$ ruudun päässä, joten $s_1 = 12 \cdot 0{,}50\,\text{m} = 6{,}0\,\text{m}$. Kaiutin $S_2$ on samalla pystyviivalla $5$ ruutua ylempänä, joten kaiuttimien väli on $d = 5 \cdot 0{,}50\,\text{m} = 2{,}5\,\text{m}$ kohtisuorassa $s_1$:tä vastaan. Pythagoraan lauseella $s_2 = 13$ ruutua $= 6{,}5\,\text{m}$, joten $\Delta s = 6{,}5\,\text{m} - 6{,}0\,\text{m} = 0{,}50\,\text{m}$.
 **Kaava:** $$\begin{aligned} \Delta s &= \tfrac{1}{2}\lambda \\ \lambda &= 2\Delta s \\ f &= \dfrac{v}{\lambda} \\ f &= \dfrac{v}{2\Delta s} \end{aligned}$$
 **Muunnokset:** Ei tarvita: matkaero on metreinä ja nopeus yksikössä $\text{m/s}$, joten $\tfrac{\text{m/s}}{\text{m}} = \text{s}^{-1} = \text{Hz}$.

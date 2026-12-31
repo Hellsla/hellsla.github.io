@@ -89,11 +89,11 @@ Kun kärry vedetään oikealle, jousi venyy ja vetää kärryä vasemmalle. Kun 
 ```pysahdy
 Miksi jousen voimaa kutsutaan palauttavaksi voimaksi?
 ---
-Koska jousen voima osoittaa aina kohti tasapainoasemaa. Kun kappale on poikkeamassa, jousi vetää tai työntää sen takaisin.
+Koska jousen voima osoittaa aina kohti tasapainoasemaa. Kun kappale on siirtynyt pois tasapainoasemasta, jousi vetää tai työntää sitä takaisin.
 ```
 
 ### Harmoninen voima
-Kun jousta ei venytetä eikä puristeta liikaa, jousen voiman suuruus on suoraan verrannollinen poikkeamaan: kaksinkertainen poikkeama antaa kaksinkertaisen voiman. Voimaa, jonka suuruus on suoraan verrannollinen kappaleen poikkeamaan tasapainoasemasta ja joka osoittaa aina kohti tasapainoasemaa, kutsutaan **harmoniseksi voimaksi**. Jousen voima on sen tavallisin esimerkki. Riippuvassa jousessa tasapainoasema ei ole lepopituuden kohta, joten siellä palauttava voima on jousen voiman ja painon summa, ei pelkkä jousen voima. Myös heilurin palauttava voima on pienillä heilahduksilla likimain harmoninen. Luvussa *Jousivärähtelijä ja heiluri* nähdään, millaista liikettä harmoninen voima saa aikaan.
+Kun jousta ei venytetä eikä puristeta liikaa, jousen voiman suuruus on suoraan verrannollinen poikkeamaan: kaksinkertainen poikkeama antaa kaksinkertaisen voiman. Voimaa, jonka suuruus on suoraan verrannollinen kappaleen poikkeamaan tasapainoasemasta ja joka osoittaa aina kohti tasapainoasemaa, kutsutaan **harmoniseksi voimaksi**. Jousen voima on sen tavallisin esimerkki. Riippuvassa jousessa tasapainoasema ei ole lepopituuden kohta, joten silloin palauttava voima on jousen voiman ja painon summa, ei pelkkä jousen voima. Myös heilurin palauttava voima on pienillä heilahduksilla likimain harmoninen. Luvussa *Jousivärähtelijä ja heiluri* nähdään, millaista liikettä harmoninen voima saa aikaan.
 
 ### Jousen voima ja jousta venyttävä voima
 Kun käsi venyttää jousta, kaksi kappaletta vaikuttaa toisiinsa: käsi vetää jousta, ja jousi vetää kättä. Newtonin kolmannen lain mukaan nämä voimat ovat yhtä suuret ja vastakkaissuuntaiset, mutta ne vaikuttavat eri kappaleisiin. Jousta venyttävä voima $\overline{F}_\text{v}$ vaikuttaa jouseen. Jousen voima $\overline{F}$ vaikuttaa käteen tai jousen päässä olevaan kappaleeseen. Siksi kappaleen voimakuvioon piirretään vain jousen voima.
@@ -107,14 +107,14 @@ Kun käsi venyttää jousta, kaksi kappaletta vaikuttaa toisiinsa: käsi vetää
   <foreignObject x="372.5" y="275.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{jousi vetää kättä}$</div></foreignObject>
 </svg>
 
-Kun kärryä pidetään paikallaan poikkeamassa $x$, käsi vetää tai työntää kärryä, ja kärry vetää tai työntää jousta yhtä suurella voimalla. Kärryyn vaikuttavat käden voima ja jousen voima kumoavat toisensa. Voimamittari, jolla jousta venytetään, näyttää venyttävän voiman suuruuden, ja se on yhtä suuri kuin jousen voiman suuruus.
+Kun kärryä pidetään paikallaan kohdassa $x$, käsi vetää tai työntää kärryä, ja kärry vetää tai työntää jousta yhtä suurella voimalla. Kärryyn vaikuttavat käden voima ja jousen voima kumoavat toisensa. Voimamittari, jolla jousta venytetään, näyttää venyttävän voiman suuruuden, ja se on yhtä suuri kuin jousen voiman suuruus.
 
 ## Kaava: Harmoninen voima
 Kun $x$-akselin origo on kohdassa, jossa jousi on lepopituudessaan, ja $x$ on jousen venymä tai puristuma lepopituudesta, jousen kappaleeseen kohdistaman voiman $x$-komponentti on
 ```kaavat
 harmoninen voima :: F = -kx
 ```
-missä $F$ on jousen voima kappaleeseen ($\text{N}$), $x$ jousen venymä tai puristuma lepopituudesta ($\text{m}$) ja $k$ jousen **jousivakio** ($\text{N/m}$). Miinusmerkki kertoo suunnan: voima on aina poikkeamaa vastakkaissuuntainen. Kun $x > 0$, $F < 0$, ja kun $x < 0$, $F > 0$. Voiman suuruus on $k|x|$. Jousivakio kertoo jousen jäykkyyden eli sen, kuinka monta newtonia voimaa tarvitaan venymän metriä kohti. Auton jousituksen jousi voi olla kymmeniä kilonewtoneita metriä kohti, lelun jousi vain muutamia newtoneita metriä kohti. Vaakasuorassa jousessa lepopituuden kohta on myös kappaleen tasapainoasema, joten poikkeama tasapainoasemasta on silloin $x$. Laki pätee vain, kun jousta ei venytetä liikaa eikä puristeta liikaa.
+missä $F$ on jousen voima kappaleeseen ($\text{N}$), $x$ jousen venymä tai puristuma lepopituudesta ($\text{m}$) ja $k$ jousen **jousivakio** ($\text{N/m}$). Miinusmerkki kertoo suunnan: voima on aina poikkeamaa vastakkaissuuntainen. Kun $x > 0$, $F < 0$, ja kun $x < 0$, $F > 0$. Voiman suuruus on $k|x|$. Jousivakio kertoo jousen jäykkyyden eli sen, kuinka monta newtonia voimaa tarvitaan venymän metriä kohti. Auton jousituksessa jousivakio voi olla kymmeniä kilonewtoneita metriä kohti, lelun jousessa vain muutamia newtoneita metriä kohti. Vaakasuorassa jousessa lepopituuden kohta on myös kappaleen tasapainoasema, joten poikkeama tasapainoasemasta on silloin $x$. Laki pätee vain, kun jousta ei venytetä liikaa eikä puristeta liikaa.
 
 ```pysahdy
 Jousen voiman $x$-komponentti on positiivinen. Onko jousi silloin venynyt vai puristunut?
@@ -224,7 +224,7 @@ Kaksinkertaista venymää vastaava kolmio on kaksi kertaa niin leveä ja kaksi k
 ```pysahdy
 Jousta venytetään $2{,}0\,\text{cm}$, ja siihen varastoituu $0{,}10\,\text{J}$ energiaa. Paljonko energiaa on, kun samaa jousta venytetään $6{,}0\,\text{cm}$?
 ---
-Venymä on kolminkertainen, joten energia on $3^2 = 9$ kertaa suurempi. Energia on $9 \cdot 0{,}10\,\text{J} = 0{,}90\,\text{J}$.
+Venymä on kolminkertainen, joten energia on $3^2 = 9$-kertainen. Energia on $9 \cdot 0{,}10\,\text{J} = 0{,}90\,\text{J}$.
 ```
 
 ## Esimerkki
@@ -309,7 +309,7 @@ Kysytään jousivakiota $k$ ja jousen potentiaalienergiaa $E_\text{p}$.
 **Järkevyys.** Energian voi laskea myös $(x, F_\text{v})$-kuvaajan kolmiosta: $\tfrac{1}{2}F_\text{v}x = \tfrac{1}{2}\cdot 11{,}77\,\text{N}\cdot 0{,}030\,\text{m} \approx 0{,}18\,\text{J}$, sama tulos. Noin $400\,\text{N/m}$:n jousi venyy senttimetrin noin $4\,\text{N}$:n voimalla, mikä sopii vaa'alle, jolla punnitaan muutaman kilogramman kaloja. Energia on pieni, koska venymä on pieni.
 
 ## Yleinen virhekäsitys
-Moni pitää jousen voimaa ja jousta venyttävää voimaa samana voimana. Ne ovat Newtonin kolmannen lain voimapari: venyttävä voima vaikuttaa jouseen ja jousen voima kappaleeseen, joten kappaleen voimakuvioon piirretään vain jousen voima. Toinen virhe on lukea lausekkeen $F = -kx$ miinusmerkki niin, että voima olisi aina negatiivinen tai pieni. Miinusmerkki kertoo vain suunnan: voima osoittaa poikkeamaa vastaan, kohti tasapainoasemaa, ja on positiivinen, kun $x < 0$. Kolmas virhe on olettaa, että kaksinkertainen venymä kaksinkertaistaa jousen potentiaalienergian. Voima kaksinkertaistuu, mutta energia nelinkertaistuu, koska se riippuu venymän neliöstä.
+Moni pitää jousen voimaa ja jousta venyttävää voimaa samana voimana. Ne ovat Newtonin kolmannen lain voimapari: venyttävä voima vaikuttaa jouseen ja jousen voima kappaleeseen, joten kappaleen voimakuvioon piirretään vain jousen voima. Toinen virhe on tulkita lausekkeen $F = -kx$ miinusmerkki niin, että voima olisi aina negatiivinen tai pieni. Miinusmerkki kertoo vain suunnan: voima osoittaa poikkeamaa vastaan, kohti tasapainoasemaa, ja on positiivinen, kun $x < 0$. Kolmas virhe on olettaa, että kaksinkertainen venymä kaksinkertaistaa jousen potentiaalienergian. Voima kaksinkertaistuu, mutta energia nelinkertaistuu, koska se riippuu venymän neliöstä.
 
 ## Tiivistelmä
 - Harmoninen voima on suoraan verrannollinen kappaleen poikkeamaan tasapainoasemasta ja osoittaa aina kohti tasapainoasemaa: $F = -kx$.

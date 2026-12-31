@@ -103,7 +103,7 @@
       "choices": [
         {
           "text": "$300\\,\\text{Hz}$, koska ominaistaajuudet ovat perustaajuuden kaikkia kokonaislukukertoja kuten kielellä.",
-          "feedback": "Näin on kahdesta päästä kiinnitetyllä kielellä ja molemmista päistä avoimella putkella. Suljetussa putkessa on solmu ja kupu päissään, joten $2 f_1$ ei ole ominaistaajuus."
+          "feedback": "Näin on kahdesta päästä kiinnitetyllä kielellä ja molemmista päistä avoimella putkella. Suljetun putken toisessa päässä on solmu ja toisessa kupu, joten $2 f_1$ ei ole ominaistaajuus."
         },
         {
           "text": "$450\\,\\text{Hz}$, koska ominaistaajuudet ovat perustaajuuden parittomia monikertoja.",
@@ -111,8 +111,8 @@
           "correct": true
         },
         {
-          "text": "$600\\,\\text{Hz}$, koska suljetun putken ominaistaajuudet ovat perustaajuuden neljän monikertoja.",
-          "feedback": "Neljä kuuluu kaavaan $f_1 = \\tfrac{v}{4L}$, mutta kerroin $n$ on pariton, koska ominaistaajuudet ovat $f_n = n f_1$. Luku $600\\,\\text{Hz} = 4 f_1$ ei ole sellainen."
+          "text": "$600\\,\\text{Hz}$, koska suljetun putken ominaistaajuudet saadaan kertomalla perustaajuus neljän monikerroilla.",
+          "feedback": "Neljä kuuluu kaavaan $f_1 = \\tfrac{v}{4L}$, mutta ominaistaajuuksissa $f_n = n f_1$ kerroin $n$ on aina pariton. Taajuudessa $600\\,\\text{Hz} = 4 f_1$ kerroin on parillinen."
         },
         {
           "text": "$75\\,\\text{Hz}$, koska alempia ominaistaajuuksia saadaan jakamalla perustaajuus kokonaisluvulla.",
@@ -143,7 +143,7 @@
       "unit": "Hz",
       "tolerance": 0.04,
       "hints": [
-        "Arvot löytyvät MAFY-taulukon kohdasta *Aaltoliike*, taulukosta *Äänen nopeuksia eri väliaineissa*."
+        "Arvot löytyvät MAFY-taulukosta *Äänen nopeuksia eri väliaineissa* (kohta *Aaltoliike*)."
       ]
     }
   ],
@@ -243,7 +243,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "data": {
-        "caption": "Resonanssit äänirauta $512\\,\\text{Hz}$",
+        "caption": "Resonanssit, kun ääniraudan taajuus on $512\\,\\text{Hz}$",
         "columns": [
           "Resonanssi",
           "$L\\,(\\text{cm})$"
@@ -301,7 +301,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Urkujen rakentaja tekee kaksi pilliä samasta putkesta. Ensimmäinen pilli on molemmista päistä avoin, ja sen pituus on $L$. Toinen pilli on puolet lyhyempi, $\\tfrac{L}{2}$, ja sen yläpää suljetaan tulpalla. Ilman lämpötila on sama, ja putken päätykorjaus jätetään huomiotta.\n\nMiten toisen pillin perustaajuus muuttuu ensimmäisen pillin perustaajuuteen verrattuna?",
+      "text": "Urkujen rakentaja tekee kaksi pilliä samasta putkesta. Ensimmäinen pilli on molemmista päistä avoin, ja sen pituus on $L$. Toinen pilli on puolet lyhyempi, $\\tfrac{L}{2}$, ja sen yläpää suljetaan tulpalla. Ilman lämpötila on sama, ja putken päätykorjaus jätetään huomiotta.\n\nMiten perustaajuus muuttuu, kun ensimmäinen pilli vaihdetaan toiseen?",
       "answer": "Perustaajuus pysyy samana.",
       "unit": "",
       "tolerance": 0.02,
@@ -317,7 +317,7 @@
         },
         {
           "text": "Perustaajuus pienenee puoleen.",
-          "feedback": "Tässä on otettu huomioon vain tulppa, joka puolittaa saman pituisen pillin perustaajuuden. Pilli on kuitenkin myös puolet lyhyempi, ja lyhyempi pilli soi korkeammalta, joten muutokset kumoavat toisensa."
+          "feedback": "Tässä on otettu huomioon vain tulppa, joka puolittaa samanpituisen pillin perustaajuuden. Pilli on kuitenkin myös puolet lyhyempi, ja lyhyempi pilli soi korkeammalta, joten muutokset kumoavat toisensa."
         },
         {
           "text": "Perustaajuus nelinkertaistuu.",
@@ -328,7 +328,7 @@
     {
       "id": "fy5-13-L2-09",
       "level": 2,
-      "text": "Kuvan narussa aallon nopeus on $75{,}0\\,\\text{m/s}$. Täryttäjän ja väkipyörän välinen naru värähtelee seisovana aaltona, ja täryttäjän ja väkipyörän kohdat ovat solmuja. Täryttäjän taajuus on nyt sellainen, että naru värähtelee kuvan neljän silmukan kuviona. Kuinka monta hertsiä taajuutta pitää nostaa, jotta narussa on viisi silmukkaa? Lue tarvittavat tiedot kuvasta.",
+      "text": "Kuvan narussa aallon nopeus on $75{,}0\\,\\text{m/s}$. Täryttäjän ja väkipyörän välinen naru värähtelee seisovana aaltona, ja täryttäjän ja väkipyörän kohdat ovat solmuja. Täryttäjän taajuus on nyt sellainen, että narussa on neljä silmukkaa kuten kuvassa. Kuinka monta hertsiä taajuutta pitää nostaa, jotta narussa on viisi silmukkaa? Lue tarvittavat tiedot kuvasta.",
       "figure": "fy5-13/kuvio-tehtava",
       "answer": 31.25,
       "unit": "Hz",
@@ -407,7 +407,7 @@
     {
       "id": "fy5-13-L3-05",
       "level": 3,
-      "text": "Kylmässä varastohallissa tutkitaan kahta samanpituista, $0{,}800\\,\\text{m}$:n pituista putkea A ja B. Toinen on avoin molemmista päistä ja toinen suljettu toisesta päästä, mutta merkinnät ovat kadonneet. Putken suun lähellä soi kaiutin, jonka taajuutta nostetaan, ja kolme alinta resonanssitaajuutta mitataan. Putken päätykorjaus jätetään huomiotta. Äänen nopeus ei ole hallissa $340\\,\\text{m/s}$, koska ilma on kylmää. Taulukossa ovat mittaustulokset (esimerkkiaineisto).\n\na) Päättele taajuuksien suhteista, kumpi putki on avoin ja kumpi suljettu.\n\nb) Laske äänen nopeus ilmassa kummankin putken tuloksista ja anna lopputuloksena niiden keskiarvo.\n\nc) Selitä, miksi putket kuulostavat erilaisilta, vaikka ne ovat yhtä pitkiä.\n\nVastauslaatikkoon tulee b)-kohdan keskiarvo.",
+      "text": "Kylmässä varastohallissa tutkitaan putkia A ja B, jotka kumpikin ovat $0{,}800\\,\\text{m}$ pitkiä. Toinen on avoin molemmista päistä ja toinen suljettu toisesta päästä, mutta merkinnät ovat kadonneet. Putken suun lähellä soi kaiutin, jonka taajuutta nostetaan, ja kolme alinta resonanssitaajuutta mitataan. Putken päätykorjaus jätetään huomiotta. Äänen nopeus ei ole hallissa $340\\,\\text{m/s}$, koska ilma on kylmää. Taulukossa ovat mittaustulokset (esimerkkiaineisto).\n\na) Päättele taajuuksien suhteista, kumpi putki on avoin ja kumpi suljettu.\n\nb) Laske äänen nopeus ilmassa kummankin putken tuloksista ja anna lopputuloksena niiden keskiarvo.\n\nc) Selitä, miksi putket kuulostavat erilaisilta, vaikka ne ovat yhtä pitkiä.\n\nVastauslaatikkoon tulee b)-kohdan keskiarvo.",
       "kind": [
         "data",
         "reasoning"
