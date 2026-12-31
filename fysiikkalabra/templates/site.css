@@ -207,7 +207,9 @@ li{margin:.4rem 0}
 .stop-think-a summary{cursor:pointer;font-size:var(--fs-ui);font-weight:600;color:var(--accent-deep);min-height:2.5rem;display:flex;align-items:center}
 .stop-think-a p{margin:.2rem 0 .4rem}
 @media (max-width:600px){.stop-think{padding:.6rem .8rem .4rem}}
-.kaavat .katex-display{border:0;background:none;padding:0;margin:0;text-align:left}
+/* a box that scrolls sideways also cuts what reaches past its edges (an overline, a subscript, the bar of p): 4 px of room
+   inside every such box, taken back by the margin so nothing moves (test_formula_clip.py) */
+.kaavat .katex-display{border:0;background:none;padding:4px;margin:-4px;text-align:left}
 .kaavat .katex-display>.katex{text-align:left}
 @media (max-width:600px){.kaava-rivi{grid-template-columns:minmax(0,1fr);padding:.6rem .8rem}.kaavat:has(dt) .kaava-rivi.nimeton dd{grid-column:1}}
 .notice{margin:.8rem 0 0;padding:.6rem .9rem;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface);font-size:var(--fs-small)}
@@ -955,6 +957,8 @@ h2.intro-h.deepen-h{margin-top:.9rem}.learn ul.deepen li::marker{color:var(--lin
 .act-theory>h3.theory-h:first-child{margin-top:0}
 .act-theory h3.theory-h{margin-top:2.2rem}
 .act-theory h4{font:700 var(--fs-body)/1.35 var(--sans);margin:1.6rem 0 .4rem;color:var(--ink)}   /* a subheading inside a theory section (### in lesson.md) */
+/* "Lue teoria" of the guidance trial (work queue 115): the heading's mark sits at its top, so a heading that wraps is shown whole under the sticky stage bar */
+.act-theory p>span[id^="teoria-"]{scroll-margin-top:var(--sticky-top)}details.opt>.activity{scroll-margin-top:calc(var(--sticky-top) + 3.5rem)}.act-theory h4:has(>span[id^="teoria-"]){position:relative}.act-theory h4>span[id^="teoria-"]{position:absolute;top:0;scroll-margin-top:var(--sticky-top)}
 .hook{font:400 var(--fs-body)/1.6 var(--serif)}.hook>:first-child{margin-top:0}
 .question{font:500 1.125rem/1.45 var(--serif);color:var(--ink);margin:1rem 0 0;padding-left:1rem;border-left:4px solid var(--accent)}
 p.task{margin:.3rem 0 .5rem}
@@ -1369,11 +1373,19 @@ li.is-done .ex-done{color:var(--accent-deep)}
 /* the guidance trial (ohjaus.js): a chapter's column as one button, the goals under the grid, the practice results */
 .sm-grid .oh-col{z-index:1;align-self:stretch;min-width:0;margin:-1px;padding:0;background:none;border:2px solid transparent;border-radius:6px;cursor:pointer}
 .sm-grid .oh-col:hover,.sm-grid .oh-col[aria-expanded=true]{border-color:var(--accent-deep)}
-.oh-panel{margin:1rem 0 0}.oh-panel>h3{margin:0 0 .6rem}
-.oh-goal{margin:0 0 .5rem;border:1px solid var(--line);border-radius:var(--card-radius)}
+/* with the trial on (.oh-on) the two cards are level, the opened chapter's panel is a row of its own under them, its goals side
+   by side on a wide screen, and Siirrä edistyminen is as wide as the row */
+.my-wrap.oh-on>.my-row{align-items:stretch}.my-wrap.oh-on>.siirto{max-width:none}
+.oh-panel{margin:-.8rem 0 1.8rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius);scroll-margin-top:var(--sticky-top)}
+.oh-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin:0 0 .6rem}.oh-head>h3{margin:0}
+.oh-close{flex:none;width:44px;height:44px;background:none;border:1px solid var(--line);border-radius:999px;display:grid;place-items:center;padding:0;color:var(--ink-2);cursor:pointer}
+.oh-goals{display:grid;gap:.5rem}
+/* side by side the cards are as tall as each other and the next task's button stands at the foot of each */
+@media (min-width:66rem){.oh-goals{grid-template-columns:repeat(3,minmax(0,1fr))}.oh-goal[open]{position:relative;padding-bottom:calc(44px + .8rem)}.oh-goal .oh-act{position:absolute;left:.8rem;bottom:.6rem;margin:0}}
+.oh-goal{margin:0;border:1px solid var(--line);border-radius:var(--card-radius)}
 .oh-goal>summary{min-height:44px;padding:.6rem .8rem;cursor:pointer}
 .oh-body{padding:0 .8rem .2rem}.oh-body p{margin:0 0 .6rem}.oh-lbl{font-weight:700}.oh-rec{font-weight:600}
-.oh-links{display:flex;flex-wrap:wrap;gap:0 1.2rem}.oh-links a,.oh-go{display:inline-flex;align-items:center;min-height:44px}
+.oh-body p.oh-links{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:1.2rem;line-height:1.2}.oh-links a:nth-child(3){grid-column:1/-1}.oh-links a,.oh-go{display:inline-flex;align-items:center;min-height:44px}
 .oh-go{text-decoration:none;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;font:600 var(--fs-ui) var(--sans)}
 .pr-go{display:inline-flex;align-items:center;min-height:44px}
 .oh-today,.oh-recall{margin:0 0 1rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
@@ -1384,7 +1396,7 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .oh-skip{min-height:44px;padding:0 1.1rem;background:none;border:1px solid var(--line);border-radius:999px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);cursor:pointer}
 .oh-res{margin:.8rem 0 0}.oh-res>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
 .oh-res ul{list-style:none;margin:0 0 .6rem;padding:0}.oh-res .oh-sym{display:inline-block;width:1.4em}.oh-res b{display:inline-block;min-width:2rem;font-variant-numeric:tabular-nums}
-@media print{#oh-tanaan,.ex-done,.ex-done-msg,.done-count,.my-progress,.my-selfmap{display:none!important}}
+@media print{#oh-tanaan,#oh-paneeli,.ex-done,.ex-done-msg,.done-count,.my-progress,.my-selfmap{display:none!important}}
 .act-core{margin:0 0 .35rem}.act-core .ex-core{margin:0}
 /* Kokeelliset tutkimukset (teacher 2026-10-30, scripts/investigations.py): the lesson page's reading column; the goals
    and levels, the working-mode choice (radios; guidance blocks of other modes are hidden by investigation.js), the
@@ -3015,7 +3027,7 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .kaava-nav a{display:inline-flex;align-items:center;min-height:2.5rem;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-family:var(--sans);font-size:var(--fs-small);font-weight:700;text-decoration:none}
 .kaava-moduuli{margin:2rem 0}
 .kaava-moduuli h2{scroll-margin-top:5rem}
-.kaava-page .kaavat dd .katex-display{margin:.2rem 0}
+.kaava-page .kaavat dd .katex-display{margin:calc(.2rem - 4px) -4px}
 .kaava-luvut,.kaava-huom{margin:.4rem 0 0;font-family:var(--sans);font-size:var(--fs-small);line-height:1.5;color:var(--ink-2)}
 .kaava-luvut-t{font-weight:600}
 .kc-more,.study-more{font-family:var(--sans);font-size:var(--fs-small);margin:.6rem 0 0}

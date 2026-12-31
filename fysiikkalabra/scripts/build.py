@@ -29,7 +29,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 import kemia
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, simload, luvut, tyomaara, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, simload, luvut, tavoitteet, tyomaara, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 figcat.OWNER_CACHE = {}                        # the tree does not change during a build, and owner() lists every lesson folder per call
 
@@ -205,28 +205,30 @@ def guidance_module(course, lang):
         if lid not in chapters:
             meta = next(m for m in (courses.ROOT / "content" / l / course / lid / "meta.json" for l in (lang, i18n.SOURCE)) if m.is_file())
             chapters[lid] = {"title": f'{T("site.chapter_n", n=ids.index(lid) + 1)} · {json.loads(meta.read_text(encoding="utf-8"))["title"]}', "goals": []}
+            acts = inquiry.load(courses.ROOT / "content" / i18n.SOURCE / course / lid)["activities"]   # the ids are the same in every language
+            boxes = {a["id"]: n for n, (a, _) in enumerate(inquiry.example_boxes(lid, [a for a in acts if a.get("stage") == "sovella"]), 1)}
             k = 0
             for items in (assigned.exercises(course, lid) or {}).values():
                 for e in items: k += 1; nums[e["id"]] = f"{ids.index(lid) + 1}-{k}"
-        chapters[lid]["goals"].append({"theory": bool(g["theory"]), "sim": g["sim"][0] if g["sim"] else "", "example": g["example"], "id": g["id"], "main": g["main"], "secondary": g["secondary"]})
+        chapters[lid]["goals"].append({"theory": bool(g["theory"]), "sim": g["sim"][0] if g["sim"] else "", "example": {"id": g["example"], "n": boxes[g["example"]]} if g["example"] else None, "id": g["id"], "main": g["main"], "secondary": g["secondary"]})
     data = {"t": T("harjoittelu"), "chapters": chapters, "nums": nums}
     return ('<script id="fl-ohjaus" type="application/json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + '</script><script src="ohjaus.js"></script>')
 
 
 def theory_anchors(course, lid, md_text, folder):
-    """An anchor span-teoria-tN inside the ### heading a goal of the map names, for the module page's "Lue teoria". The
-    map names the Finnish heading; a translation is cut like the Finnish text, so its heading is found by its place."""
+    """An anchor span-teoria-tN at the place a goal of the map names (a ### heading or the start of a paragraph), for the
+    module page's "Lue teoria". The map names it in Finnish; a translation is found by place (tavoitteet.place)."""
     wanted = [g for g in goal_map(course) if g["id"].startswith(lid + "-t") and g["theory"]]
     if not wanted: return md_text
-    heads = lambda t: re.findall(r"^### +(.+?)\s*$", t, re.M)
-    fi, own = heads((courses.ROOT / "content" / i18n.SOURCE / course / lid / "lesson.md").read_text(encoding="utf-8")), heads(md_text)
-    if len(fi) != len(own): return md_text
-    marks = {fi.index(g["theory"]): g["id"].rsplit("-", 1)[1] for g in wanted if g["theory"] in fi}
-    n = iter(range(len(own)))
-    def mark(m):
-        i = next(n)
-        return m.group(0).rstrip() + (f' <span id="teoria-{marks[i]}"></span>' if i in marks else "")
-    return re.sub(r"^### +.+$", mark, md_text, flags=re.M)
+    fi = tavoitteet.layout((courses.ROOT / "content" / i18n.SOURCE / course / lid / "lesson.md").read_text(encoding="utf-8"))
+    own = tavoitteet.layout(md_text)
+    marks = {}                                              # two goals may name the same place
+    for g in wanted:
+        at = tavoitteet.place(fi, own, g["theory"])
+        if at: marks[at] = marks.get(at, "") + f'<span id="teoria-t{g["id"].rsplit("-t", 1)[1]}"></span>'
+    for (i, kind), spans in sorted(marks.items(), reverse=True):
+        md_text = md_text[:i] + (" " if kind == "head" else "") + spans + md_text[i:]
+    return md_text
 
 
 def course_block(course, lang, only_ids=None):

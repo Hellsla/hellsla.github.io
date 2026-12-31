@@ -224,7 +224,7 @@ with sync_playwright() as pw:
           KEY: done(fy4_1_L1_05="own", fy4_1_L1_09="own", fy4_1_L2_04="own", fy4_1_L1_01="todo", fy4_1_L1_02="sol", fy4_1_L1_04="hint")}, MOD)
     page.click(".my-toggle")
     page.wait_for_selector(".oh-col")
-    expect("one button for each mapped chapter's column", page.eval_on_selector_all(".oh-col", "(b) => b.map((x) => x.dataset.ch)") == ["fy4-1", "fy4-2", "fy4-3"])
+    expect("one button for each mapped chapter's column", sorted(page.eval_on_selector_all(".oh-col", "(b) => b.map((x) => +x.dataset.ch.slice(4))")) == list(range(1, 18)))
     expect("a column's button reaches the grid's last row", page.evaluate("() => { const b = document.querySelector('.oh-col').getBoundingClientRect(), g = document.querySelector('.sm-grid').getBoundingClientRect(); return b.height >= g.height - 4; }"))
     expect("every cell's name says its level", page.eval_on_selector_all(".sm-cell:not(.sm-gap)", "(c) => c.every((x) => x.getAttribute('role') === 'img' && /\\(.+\\)$/.test(x.getAttribute('aria-label')))"))
     expect("the panel is closed until a chapter is chosen", not page.is_visible(".oh-panel"))
@@ -232,9 +232,9 @@ with sync_playwright() as pw:
     expect("the chapter's three goals", page.locator(".oh-goal").count() == 3 and page.inner_text(".oh-panel h3").startswith("Luku 1 · "))
     page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
     goals = [page.locator(".oh-goal").nth(i).inner_text().replace("\xa0", " ") for i in range(3)]
-    expect("three own: one more; level in words", "Osaan osittain" in goals[0] and "3 itse" in goals[0] and "Kokeile vielä yhtä" in goals[0], goals[0])
-    expect("repeated difficulties with a known goal: check it", "1 vihjeen" not in goals[1] and "1 harjoiteltavaa" in goals[1] and "Varmista osaamisesi" in goals[1], goals[1])
-    expect("one task with a hint, not rated: do a task or two more", "ei vielä arvioitu" in goals[2] and "1 vihjeen avulla" in goals[2] and "Tee vielä tehtävä tai kaksi" in goals[2], goals[2])
+    expect("three own: one more; level in words", "Osaan osittain" in goals[0] and "Tehtävistä: 3 ratkaistu itse" in goals[0] and "Kokeile vielä yhtä" in goals[0], goals[0])
+    expect("repeated difficulties with a known goal: check it", "1 vihjeen" not in goals[1] and "Tehtävistä: 1 tehty ratkaisun avulla, 1 vielä harjoiteltavana" in goals[1] and "Varmista osaamisesi" in goals[1], goals[1])
+    expect("one task with a hint, not rated: do a task or two more", "ei vielä arvioitu" in goals[2] and "Tehtävistä: 1 ratkaistu vihjeen avulla" in goals[2] and "Tee vielä tehtävä tai kaksi" in goals[2], goals[2])
     href = page.eval_on_selector(".oh-goal:nth-of-type(2) .oh-go", "(a) => a.getAttribute('href')")
     expect("the next task is the one to practise", href == "fy4-1.html#fy4-1-L1-01", href)
     for t in [t for t in page.evaluate("() => [...document.querySelectorAll('.oh-links a, .oh-go')].map((a) => a.getAttribute('href'))") if t.startswith("fy4-1.html#")]:
@@ -251,6 +251,57 @@ with sync_playwright() as pw:
     page.set_viewport_size({"width": 390, "height": 900})
     expect("390 px: no horizontal scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
     page.set_viewport_size({"width": 1280, "height": 900})
+    # the open panel is a row of its own under the two cards (not inside the self-assessment card)
+    box = lambda sel: page.eval_on_selector(sel, "(e) => { const b = e.getBoundingClientRect(); return [Math.round(b.left), Math.round(b.right), Math.round(b.top + scrollY), Math.round(b.bottom + scrollY)]; }")
+    row, pan, siirto = box("#omat-tiedot > .my-row"), box("#oh-paneeli"), box("#omat-tiedot > .siirto")
+    tops = page.eval_on_selector_all(".oh-goal", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().top))")
+    cards = page.eval_on_selector_all("#omat-tiedot > .my-row > section", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().bottom))")
+    level = page.evaluate("""() => { const r = (s) => [...document.querySelectorAll(s)].map((x) => x.getBoundingClientRect());
+        const x = document.querySelector('.oh-close').getBoundingClientRect(), i = document.querySelector('.oh-close svg').getBoundingClientRect();
+        return [r('.oh-goal').map((b) => Math.round(b.height)), r('.oh-goal[open] .oh-go').map((b) => Math.round(b.bottom)),
+          Math.abs(x.left + x.width / 2 - i.left - i.width / 2), Math.abs(x.top + x.height / 2 - i.top - i.height / 2)]; }""")
+    expect("the three goal cards are as tall, their buttons level, the close mark in the middle",
+           len(set(level[0])) == 1 and len(level[1]) == 3 and len(set(level[1])) == 1 and max(level[2:]) < 1, level)
+    expect("1280 px: the panel under the cards at full width, three goals side by side",
+           pan[:2] == row[:2] and pan[2] >= row[3] and len(set(tops)) == 1, (row, pan, tops))
+    expect("the cards are level and Siirrä edistyminen lines up with them", len(set(cards)) == 1 and siirto[:2] == row[:2] and siirto[2] >= pan[3], (cards, row, siirto))
+    page.focus(".oh-goal summary"); page.keyboard.press("Escape")
+    expect("Escape closes the panel and gives the focus back to the chapter's column",
+           not page.is_visible("#oh-paneeli") and page.evaluate("() => document.activeElement.id") == "oh-col-fy4-1" and page.get_attribute("#oh-col-fy4-1", "aria-expanded") == "false")
+    page.click("#oh-col-fy4-1")
+    page.wait_for_timeout(700)                                        # the scroll to the panel is smooth
+    seen = page.evaluate("() => { const a = document.activeElement, b = a.getBoundingClientRect(); return [a.tagName, a.id, Math.round(b.top), innerHeight]; }")
+    expect("opening moves the focus to the panel's heading, in view", seen[:2] == ["H3", "oh-goal-h"] and 0 <= seen[2] < seen[3], seen)
+    page.click(".oh-close")
+    expect("the close button closes it", not page.is_visible("#oh-paneeli"))
+    page.click("#oh-col-fy4-1")
+    page.set_viewport_size({"width": 390, "height": 900})
+    tops = page.eval_on_selector_all(".oh-goal", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().top))")
+    expect("390 px: the goals one under another, no horizontal scroll", len(set(tops)) == 3 and page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"), tops)
+    page.set_viewport_size({"width": 1280, "height": 900})
+    # each goal's own theory place, simulation and example: every link lands where its target is in view, a closed box opened
+    seed({"ruukkilabra:ohjaus-kokeilu": "1"}, MOD)
+    page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    hrefs = {}
+    for ch in [f"fy4-{n}" for n in range(1, 18)]:
+        page.click(f'.oh-col[data-ch="{ch}"]')
+        hrefs[ch] = page.eval_on_selector_all(".oh-goal", "(g) => g.map((d) => [...d.querySelectorAll('.oh-links a')].map((a) => [a.textContent, a.getAttribute('href')]))")
+    one = hrefs["fy4-1"]
+    expect("chapter 1: three goals, three different theory places, simulations and examples",
+           all(len({g[k][1] for g in one}) == 3 for k in range(3)), one)
+    expect("the example link says which example", [g[-1][0].replace("\xa0", " ") for g in one] == ["Katso esimerkki 3", "Katso esimerkki 2", "Katso esimerkki 1"], [g[-1][0] for g in one])
+    lost, hidden = [], []
+    for ch, goals in hrefs.items():
+        for url in sorted({h for g in goals for _, h in g}):
+            page.goto("about:blank"); page.goto(PAGE.replace("fy4-1.html", url)); page.wait_for_load_state("load"); page.wait_for_timeout(700)
+            seen = page.evaluate("""() => { const e = document.getElementById(location.hash.slice(1)); if (!e) return null;
+                const t = e.tagName === 'SPAN' ? e.parentElement : e, at = e.tagName === 'SPAN' ? e : t, b = t.getBoundingClientRect(), top = at.getBoundingClientRect().top;
+                const hit = document.elementFromPoint(b.left + Math.min(20, b.width / 2), Math.max(top, 0) + 4), box = e.closest('details');
+                return [Math.round(top), innerHeight, !!(hit && hit.closest('.toc')), t.getClientRects().length > 0 && (!box || box.open)]; }""")
+            if seen is None: lost.append(url)
+            elif not (seen[3] and not seen[2] and -1 <= seen[0] < seen[1]): hidden.append((url, seen))
+    expect("every theory, simulation and example link has its target", not lost, lost)
+    expect("and lands with it in view, its box open", not hidden, hidden)
     # ---- step 5: Tänään sinulle and Muistatko vielä?, only inside Näytä edistyminen ----
     def ago(n):
         return (datetime.date.today() - datetime.timedelta(days=n)).isoformat()
@@ -292,6 +343,33 @@ with sync_playwright() as pw:
     page.click(".oh-recall summary")
     expect("390 px: no horizontal scroll, today's boxes", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
     page.set_viewport_size({"width": 1280, "height": 900})
+
+    # ---- chapters 4-17: the whole module is mapped (a later chapter, a shared theory heading, a chapter without statements) ----
+    seed({on: "1", "ruukkilabra:itsearvio:fy4-9": rate({2: "c"}), KEY: json.dumps({"v": 1, "tasks": hist(fy4_9_L2_07=("todo", 3))})}, MOD)
+    page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    today = [t.replace("\xa0", " ") for t in texts(".oh-today li")]
+    expect("a later chapter's difficulty is offered today", any("impulssi kuvaajan pinta-alasta" in t for t in today), today)
+    for ch in ("fy4-4", "fy4-9", "fy4-13", "fy4-17"):
+        page.click(f'.oh-col[data-ch="{ch}"]')
+        page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
+        hrefs = page.eval_on_selector_all(".oh-links a, .oh-goal .oh-go", "(a) => a.map((x) => x.getAttribute('href'))")
+        text = (SITE / f"{ch}.html").read_text()
+        missing = [h for h in hrefs if f'id="{h.split("#")[1]}"' not in text]
+        expect(f"{ch}: three goals, every link leads to a place on the chapter", page.locator(".oh-goal").count() == 3 and hrefs and not missing, missing)
+    page.click('.oh-col[data-ch="fy4-7"]')
+    page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
+    none = page.locator(".oh-goal").nth(2)
+    expect("a goal no task measures: theory and example, no task offered", "Kertaa teoria ja esimerkki" in none.inner_text() and none.locator(".oh-go").count() == 0, none.inner_text())
+    page.set_viewport_size({"width": 390, "height": 800})
+    for url in ("fy4-2.html#teoria-t1", "fy4-4.html#teoria-t2"):   # "Lue teoria": the heading is not left under the sticky stage bar
+        page.goto("about:blank"); page.goto(PAGE.replace("fy4-1.html", url)); page.wait_for_load_state("load"); page.wait_for_timeout(900)
+        seen = page.evaluate("() => { const h = document.getElementById(location.hash.slice(1)).closest('h3,h4'), b = h.getBoundingClientRect(); return [Math.round(b.top), h.contains(document.elementFromPoint(b.left + 5, b.top + 5))]; }")
+        expect(f"390 px: {url} shows the whole heading", seen[1] and seen[0] >= 0, seen)
+    page.set_viewport_size({"width": 1280, "height": 900})
+    seed({on: "1"}, PAGE.replace("fy4-1.html", "fy4-9.html"))
+    page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] label[data-level="d"]')
+    go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] .pr-go')
+    expect("fy4-9: a goal rated 'harjoittelen vielä' offers a task", go is not None and go.get_attribute("href").startswith("#fy4-9-L"), go and go.get_attribute("href"))
 
     seed({"ruukkilabra:ohjaus-kokeilu": "1"}, PAGE)
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="d"]')

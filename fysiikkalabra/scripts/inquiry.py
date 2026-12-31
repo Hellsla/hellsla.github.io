@@ -823,6 +823,15 @@ def extension_kind(title):
     return m.group(1) if m and m.group(1) in (T("inquiry.extension"), T("inquiry.further")) else None
 
 
+def example_boxes(lid, sovella):
+    """The boxes of Esimerkit that are numbered "Esimerkki 1", "Esimerkki 2", …, in page order: [(activity, is the worked
+    example)]. None on a unit whose tasks have no worked example (FY9)."""
+    is_worked = lambda a: a["type"] == "theory" and "Esimerkki" in a.get("sections", ())
+    if not any(map(is_worked, sovella)): return []
+    return [(a, is_worked(a)) for a in sovella if not lahtotaso.is_task(lid, a)          # the diagnostic's tasks are numbered by lahtotaso.py (33.2)
+            and (is_worked(a) or a["type"] in CARD_TYPES or (a["type"] == "theory" and a.get("title")))]
+
+
 def task_titles(lid, by_stage, md):
     """{activity id: shown title} for the boxes of Esimerkit and Itsearvio (teacher 2026-11-06).
     Esimerkit: every box is a guided example, "Esimerkki 1: Paineen nollakohta", "Esimerkki 2: Etsi virhe", numbered
@@ -831,12 +840,8 @@ def task_titles(lid, by_stage, md):
     the kind, numbered on the page from the exit ticket on ("1. Pohdintatehtävä", "2. Käsitetehtävä",
     "3. Laskutehtävä: Lämpötilan kasvu"; teacher 2026-11-06), whatever number the title carries."""
     out, n, k = {}, 0, 0
-    is_worked = lambda a: a["type"] == "theory" and "Esimerkki" in a.get("sections", ())
-    for a in by_stage["sovella"] if any(map(is_worked, by_stage["sovella"])) else ():   # a unit's tasks without a worked example (FY9) stay tasks
+    for a, worked in example_boxes(lid, by_stage["sovella"]):
         t = a["type"]
-        worked = is_worked(a)
-        if lahtotaso.is_task(lid, a): continue   # the diagnostic's tasks are numbered by lahtotaso.py, not as examples (33.2)
-        if not (worked or t in CARD_TYPES or (t == "theory" and a.get("title"))): continue
         n += 1
         name = inline(md, example_name(lid)) if worked else esc(re.sub(r"^(?:Valinnainen|Optional)\s*:\s*", "", a.get("title") or T(f"inquiry.optional_{t}")))
         kind = extension_kind(a.get("title")) if a.get("optional") and not worked else None
