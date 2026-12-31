@@ -955,6 +955,8 @@ h2.intro-h.deepen-h{margin-top:.9rem}.learn ul.deepen li::marker{color:var(--lin
 .act-theory>h3.theory-h:first-child{margin-top:0}
 .act-theory h3.theory-h{margin-top:2.2rem}
 .act-theory h4{font:700 var(--fs-body)/1.35 var(--sans);margin:1.6rem 0 .4rem;color:var(--ink)}   /* a subheading inside a theory section (### in lesson.md) */
+/* "Lue teoria" of the guidance trial (work queue 115): the heading's mark sits at its top, so a heading that wraps is shown whole under the sticky stage bar */
+.act-theory h4:has(>span[id^="teoria-"]){position:relative}.act-theory h4>span[id^="teoria-"]{position:absolute;top:0;scroll-margin-top:var(--sticky-top)}
 .hook{font:400 var(--fs-body)/1.6 var(--serif)}.hook>:first-child{margin-top:0}
 .question{font:500 1.125rem/1.45 var(--serif);color:var(--ink);margin:1rem 0 0;padding-left:1rem;border-left:4px solid var(--accent)}
 p.task{margin:.3rem 0 .5rem}
