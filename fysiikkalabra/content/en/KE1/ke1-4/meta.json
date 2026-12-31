@@ -1,0 +1,29 @@
+{
+  "id": "ke1-4",
+  "course": "KE1",
+  "title": "The periodic table as a tool for chemical reasoning",
+  "goals": [
+    "LOPS KE1: the periodic table and atomic structure using the electron shell model",
+    "LOPS KE1: learns to use the periodic table as an aid to chemical reasoning",
+    "Specification: main groups, outer electrons, metals, non-metals and semimetals, typical ions and reactivity"
+  ],
+  "prerequisites": [
+    "ke1-3"
+  ],
+  "glossary": [
+    "periodic table",
+    "group",
+    "period",
+    "atomic number",
+    "outer electron",
+    "alkali metal",
+    "alkaline earth metal",
+    "halogen",
+    "noble gas",
+    "semimetal",
+    "atomic mass"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}

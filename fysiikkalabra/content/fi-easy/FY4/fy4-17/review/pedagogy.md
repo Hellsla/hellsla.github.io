@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8aa7a50f15c632fe
+CONTENT-HASH: 8c9bd955a5b893fd
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-delta review, B 1220: fy4-17 [fi-easy] lesson: pred-3 sopii vaihtoehtoihin ja palautteisiin; siirron rajatapaus on selvä ja vastaa vihjeitä ja ratkaisua. Luettu fi-easy-muutos; merkitys on sama kuin suomessa.
+- delta: kertaustehtävän palaute korjaa käsityksen "yläpinnan päällä on vettä": paine riippuu syvyydestä; suomi on selkeää ja sopii vaihtoehtoon.
+- Palaute ei paljasta ennusteiden vastauksia.

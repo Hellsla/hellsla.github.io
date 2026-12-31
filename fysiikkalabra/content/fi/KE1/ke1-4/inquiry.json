@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "contribution": "Jaksollisen järjestelmän käyttö päättelyn apuna: paikasta kuoriin, ulkoelektroneihin ja ominaisuuksiin, sekä mallin rajat.",
+  "learn": [
+    "lukemaan alkuaineen tiedot jaksollisesta järjestelmästä.",
+    "päättelemään ulkoelektronien lukumäärän ryhmän numerosta.",
+    "ennustamaan alkuaineen ominaisuuksia sen paikan perusteella."
+  ],
+  "prior": [
+    "Protonit, elektronit ja kuorimalli (luku *Atomin rakenne ja elektronikuorimalli*)",
+    "Alkuaineilla on omat merkkinsä, esimerkiksi $\\ce{Na}$ (yläkoulu)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "Ruokakaupassa samanlaiset tavarat ovat hyllyissä vierekkäin, joten uuden tuotteen paikan voi arvata. Myös alkuaineet on järjestetty taulukkoon tietyllä tavalla.",
+      "question": "Millä perusteella alkuaineet on järjestetty, ja mitä paikasta voi päätellä?"
+    },
+    {
+      "id": "pr-kuori",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Kertaa aiemmin opittua: kuorimalli",
+      "prompt": "Taulukossa jokaisella alkuaineella on järjestysluku. Natriumin järjestysluku on $11$. Miten neutraalin natriumatomin elektronit jakautuvat kuorille?",
+      "choices": [
+        {
+          "text": "$2$, $8$, $1$",
+          "feedback": "Juuri näin: kuoret täyttyvät sisimmästä alkaen, ja uloimmalle jää yksi elektroni.",
+          "correct": true
+        },
+        {
+          "text": "$2$, $9$",
+          "feedback": "L-kuorelle mahtuu enintään kahdeksan elektronia."
+        },
+        {
+          "text": "$1$, $8$, $2$",
+          "feedback": "K-kuori täyttyy ensin, ja sille mahtuu kaksi elektronia."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: kalium ja vesi",
+      "prompt": "Kalium on samassa ryhmässä kuin natrium, ja natrium reagoi veden kanssa vilkkaasti. Miten arvelet kaliumin käyttäytyvän veden kanssa?",
+      "justify": true,
+      "reveal": {
+        "after": "theory"
+      },
+      "choices": [
+        {
+          "text": "Se reagoi vielä rajummin kuin natrium.",
+          "feedback": "Kokeen 4 havainnoissa kalium reagoi natriumia rajummin, ja vety syttyi. Alkalimetallien reaktiivisuus kasvaa ryhmässä alaspäin.",
+          "correct": true
+        },
+        {
+          "text": "Se reagoi yhtä vilkkaasti kuin natrium.",
+          "feedback": "Saman ryhmän alkuaineet muistuttavat toisiaan, mutta reaktiivisuus muuttuu ryhmässä. Vertaa kokeen 4 havaintoja natriumista ja kaliumista."
+        },
+        {
+          "text": "Se ei reagoi veden kanssa lainkaan.",
+          "feedback": "Saman ryhmän alkuaineilla on samankaltaisia ominaisuuksia, ja kokeen 4 havaintojen mukaan kaliumkin reagoi veden kanssa."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: ulkoelektronit ryhmässä",
+      "prompt": "Litium, natrium ja kalium ovat samassa ryhmässä. Montako ulkoelektronia niillä on?",
+      "reveal": {
+        "after": "exp-1",
+        "min": 3
+      },
+      "choices": [
+        {
+          "text": "Jokaisella on yksi.",
+          "feedback": "Katso taulukkoasi: kaikilla kolmella on yksi ulkoelektroni, vaikka jakso vaihtuu.",
+          "correct": true
+        },
+        {
+          "text": "Ulkoelektroneja tulee lisää, kun alkuaine on alempana.",
+          "feedback": "Katso taulukkoasi: kuorien lukumäärä kasvaa alaspäin, mutta ulkoelektronien lukumäärä pysyy samana."
+        },
+        {
+          "text": "Niillä on eri määrä, koska järjestysluvut ovat erisuuret.",
+          "feedback": "Katso taulukkoasi: järjestysluku muuttuu, mutta uloimmalla kuorella on aina yksi elektroni."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Valitse alkuaine ja katso sen paikka järjestelmässä ja sen kuorimalli.",
+      "howto": "Valitse alkuaine liukusäätimellä tai napsauta sen ruutua. Valikosta voit korostaa ryhmän tai jakson tai värittää metallit, epämetallit ja puolimetallit.",
+      "model": "Taulukossa ovat pääryhmien alkuaineet $1$–$20$. Kuorimalli ei ole mittakaavassa, eivätkä kuoret ole elektronien ratoja. Atomimassat ovat luonnon isotooppiseoksen keskiarvoja.",
+      "calc": "Jakso on kuorien lukumäärä. Ulkoelektroneja on uloimmalla kuorella. Elektronit täyttävät kuoret järjestyksessä K, L, M, N."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 1: mitä ryhmällä on yhteistä?",
+      "intro": "Montako ulkoelektronia saman ryhmän alkuaineilla on? Paina *Alkutila*: valittuna on natrium. Kirjaa jakso, ryhmä ja ulkoelektronit. Valitse sitten litium (järjestysluku $3$) ja kalium ($19$) ja kirjaa kummankin lukemat. Mikä pysyy samana ja mikä muuttuu?",
+      "initial": {
+        "z": 11,
+        "k": "r"
+      },
+      "locked": [
+        "k"
+      ],
+      "vary": "z",
+      "vary_decimals": 0,
+      "names": {
+        "z": "järjestysluku",
+        "k": "korostus"
+      },
+      "values": {
+        "k": {
+          "r": "ryhmä"
+        }
+      },
+      "measure": [
+        {
+          "key": "jakso",
+          "label": "jakso",
+          "decimals": 0
+        },
+        {
+          "key": "ryhma",
+          "label": "ryhmä",
+          "decimals": 0
+        },
+        {
+          "key": "ulko",
+          "label": "ulkoelektroneja",
+          "decimals": 0
+        }
+      ],
+      "min": 3
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 2: kulje jakson poikki",
+      "intro": "Miten ulkoelektronien lukumäärä muuttuu jaksossa $3$? Paina *Alkutila*: valittuna on natrium. Kirjaa lukemat. Valitse sitten järjestysluvut $12$, $13$, $17$ ja $18$ ja kirjaa jokaisen lukemat. Mikä yhteys on ryhmän numerolla ja ulkoelektroneilla?",
+      "initial": {
+        "z": 11,
+        "k": "j"
+      },
+      "locked": [
+        "k"
+      ],
+      "vary": "z",
+      "vary_decimals": 0,
+      "names": {
+        "z": "järjestysluku",
+        "k": "korostus"
+      },
+      "values": {
+        "k": {
+          "j": "jakso"
+        }
+      },
+      "measure": [
+        {
+          "key": "ryhma",
+          "label": "ryhmä",
+          "decimals": 0
+        },
+        {
+          "key": "ulko",
+          "label": "ulkoelektroneja",
+          "decimals": 0
+        }
+      ],
+      "min": 3
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "title": "Johtopäätös",
+      "prompt": "Miten ulkoelektronien lukumäärä liittyy ryhmän numeroon? Kirjoita kaksi tai kolme lausetta taulukoidesi perusteella.",
+      "model": "Saman ryhmän alkuaineilla on yhtä monta ulkoelektronia: litiumilla, natriumilla ja kaliumilla yksi. Jakson sisällä ulkoelektroneja tulee lisää, kun siirrytään oikealle. Ryhmissä $1$ ja $2$ niitä on ryhmän numeron verran. Ryhmissä $13$–$18$ niitä on ryhmän numero miinus kymmenen; heliumilla niitä on kaksi. Lukemat ovat simulaation mallin arvoja.",
+      "criteria": [
+        "Kerroin, että saman ryhmän alkuaineilla on yhtä monta ulkoelektronia.",
+        "Kerroin säännön ryhmille $1$ ja $2$ ja ryhmille $13$–$18$.",
+        "Perustelin päätelmän taulukkoni lukemilla."
+      ]
+    },
+    {
+      "id": "johtavuus",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Koe 3: johtaako se sähköä?",
+      "prompt": "Voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla? Tehkää koe pareittain luokassa. Virtapiirissä on paristo, vastus, LED ja näytekohta, ja LED on kytketty oikein päin.\n\n1. Koskettakaa näytettä kahdella johtimella: alumiini, kupari, rauta, sinkki, rikki, grafiitti ja pii.\n2. Kirjatkaa jokaisesta aine, paikka jaksollisessa järjestelmässä, ulkonäkö ja se, palaako LED. Raudan, kuparin ja sinkin paikan löydätte MAFY-taulukkokirjan jaksollisesta järjestelmästä.\n3. Päätelkää, riittääkö johtavuus yksin luokitteluun.\n\nJos koetta ei tehdä, käyttäkää teorian taulukkoa.\n\n*Turvallisuus:* Käyttäkää vain paristoa (enintään $9\\,\\text{V}$), ei verkkovirtaa. Näytteitä ei jauheta, ja pii- ja rikkikappaleet pidetään ehjinä. Käyttäkää suojalaseja ja peskää kädet kokeen jälkeen. Palauttakaa näytteet opettajalle. Jos näyte murenee, älkää koskeko siihen, vaan kertokaa opettajalle.",
+      "model": "Metallit (alumiini, kupari, rauta ja sinkki) johtavat sähköä. Rikki on epämetalli eikä johda. Grafiitti johtaa, vaikka se on hiiltä eli epämetalli. Pii on puolimetalli ja puolijohde, joten LED voi palaa vain heikosti tai jäädä pimeäksi. Johtavuus yksin ei riitä luokitteluun, ja hapettunut pinta tai huono kosketus voi johtaa harhaan.",
+      "criteria": [
+        "Kirjasin näytteet ja sen, palaako LED.",
+        "Perustelin, miksi grafiitti on poikkeus.",
+        "Totesin, että yksi ominaisuus ei riitä luokitteluun."
+      ]
+    },
+    {
+      "id": "alkali",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Koe 4: alkalimetallit ja vesi",
+      "prompt": "Miten litium, natrium ja kalium reagoivat veden kanssa? Niitä ei saa kokeilla itse. Taulukossa on havaintoja reaktioista kylmässä vedessä. Jos opettaja näyttää videon, vertailkaa sitä taulukkoon.\n\n| Metalli | Mitä nähdään? |\n|---|---|\n| litium | kuplii tasaisesti |\n| natrium | reagoi rajummin kuin litium, ja vety voi syttyä |\n| kalium | reagoi rajusti: vety syttyy, ja liekki on violetti |\n\nJokaisessa reaktiossa vapautuu vetykaasua ja syntyy emäksinen liuos.\n\nLähde: Wikipedia, artikkelit Alkali metal ja Potassium (luettu 30.12.2026).\n\n1. Järjestäkää metallit reaktion rajuuden mukaan ja verratkaa järjestystä niiden paikkaan ryhmässä.\n2. Kirjatkaa, mitä reaktiossa syntyy.\n3. Ennustakaa, miten rubidium käyttäytyisi, ja perustelkaa ennuste sen paikalla.",
+      "model": "Litium reagoi rauhallisimmin, natrium rajummin ja kalium rajuimmin, eli rajuus kasvaa ryhmässä alaspäin. Jokaisessa reaktiossa syntyy vetykaasua ja emäksinen liuos. Rubidium on kaliumin alapuolella, joten se reagoisi vielä rajummin.",
+      "criteria": [
+        "Vertasin reaktioiden rajuutta ja metallien paikkaa ryhmässä.",
+        "Kerroin, mitä reaktiossa syntyy.",
+        "Ennustin rubidiumin paikan perusteella."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Palaa ennusteisiisi",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Miten vastaisit nyt alun kysymykseen?",
+      "predictions": [
+        "pred-1",
+        "pred-2"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Etsi virhe",
+      "prompt": "Opiskelija päättelee näin: ”Kloori on ryhmässä $17$, joten sillä on $17$ ulkoelektronia.” Mikä päättelyssä on vialla?",
+      "choices": [
+        {
+          "text": "Ryhmissä $13$–$18$ ulkoelektroneja on ryhmän numero miinus kymmenen, joten kloorilla on seitsemän.",
+          "feedback": "Oikein: kloorin kuorimalli on $2$, $8$, $7$.",
+          "correct": true
+        },
+        {
+          "text": "Ryhmän numero kertoo jakson, joten kloori on jaksossa $17$.",
+          "feedback": "Jakso on vaakarivi ja ryhmä pystysarake. Kloori on jaksossa $3$."
+        },
+        {
+          "text": "Ulkoelektroneja on $17$, sillä vain ryhmän $18$ alkuaineilla niitä on $8$.",
+          "feedback": "Uloimmalla kuorella on kloorilla vain osa sen $17$ elektronista."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Ioni uudesta alkuaineesta",
+      "prompt": "Barium $\\ce{Ba}$ on ryhmässä $2$, ja sen järjestysluku on $56$. Kuinka monta elektronia on bariumin tyypillisessä ionissa?",
+      "answer": 54,
+      "unit": "",
+      "tolerance": 0.002,
+      "hints": [
+        "Mitä ryhmä $2$ kertoo ulkoelektroneista?",
+        "Ryhmän $2$ atomi luovuttaa tyypillisesti kaksi elektronia.",
+        "Neutraalissa atomissa on $56$ elektronia. Vähennä siitä luovutetut."
+      ],
+      "mistakes": [
+        {
+          "value": 56,
+          "feedback": "Tämä on neutraalin atomin elektronien määrä. Ionissa niitä on vähemmän."
+        },
+        {
+          "value": 58,
+          "feedback": "Ryhmän $2$ atomi luovuttaa elektroneja, ei vastaanota niitä."
+        },
+        {
+          "value": 55,
+          "feedback": "Ryhmässä $2$ ulkoelektroneja on kaksi, ei yhtä."
+        }
+      ],
+      "solution": "**Annettu:** $\\ce{Ba}$, järjestysluku $Z = 56$ ja ryhmä $2$\n\n**Kysytty:** ionin elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Ryhmän $2$ atomilla on kaksi ulkoelektronia, ja se luovuttaa ne tyypillisesti. Syntyy ioni, jonka varaus on $+2$. Merkintä $q$ on ionin varaus alkeisvarauksina.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 56 - 2 \\\\ &= 54 \\end{aligned}$$\n\n**Vastaus:** Bariumin ionissa on $54$ elektronia.\n\n**Järkevyys:** Ionissa on kaksi elektronia vähemmän kuin protoneja, joten varaus on $+2$."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Käsite",
+      "prompt": "Mitä saman ryhmän alkuaineilla on yhteistä?",
+      "choices": [
+        {
+          "text": "Niillä on yhtä monta ulkoelektronia.",
+          "feedback": "Oikein: siksi niiden kemialliset ominaisuudet muistuttavat toisiaan.",
+          "correct": true
+        },
+        {
+          "text": "Niillä on yhtä monta elektronikuorta.",
+          "feedback": "Kuorien lukumäärä on sama saman jakson alkuaineilla, ei saman ryhmän."
+        },
+        {
+          "text": "Niillä on yhtä suuri atomimassa.",
+          "feedback": "Atomimassa kasvaa ryhmässä alaspäin mentäessä."
+        },
+        {
+          "text": "Niillä on yhtä suuri järjestysluku.",
+          "feedback": "Jokaisella alkuaineella on oma järjestyslukunsa."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Ulkoelektronit",
+      "prompt": "Lyijy $\\ce{Pb}$ on ryhmässä $14$. Kuinka monta ulkoelektronia sen atomilla on?",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 14,
+          "feedback": "$14$ on ryhmän numero. Vähennä siitä kymmenen."
+        },
+        {
+          "value": 8,
+          "feedback": "Kahdeksan ulkoelektronia on jalokaasuilla ryhmässä $18$ (heliumilla kaksi)."
+        }
+      ],
+      "solution": "**Annettu:** lyijy on ryhmässä $G = 14$\n\n**Kysytty:** ulkoelektronien lukumäärä $N_\\mathrm{u}$\n\n**Periaate:** Ryhmissä $13$–$18$ ulkoelektroneja on ryhmän numero miinus kymmenen.\n\n**Kaava:** $N_\\mathrm{u} = G - 10$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{u} &= G - 10 \\\\ &= 14 - 10 \\\\ &= 4 \\end{aligned}$$\n\n**Vastaus:** Atomilla on $4$ ulkoelektronia.\n\n**Järkevyys:** Pii on lyijyn yläpuolella samassa ryhmässä, ja sillä on neljä ulkoelektronia."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Ennuste paikan perusteella",
+      "prompt": "Cesium $\\ce{Cs}$ on ryhmässä $1$ jaksossa $6$. Mitä voit ennustaa sen ominaisuuksista ja reaktiivisuudesta verrattuna natriumiin?",
+      "model": "Cesium on alkalimetalli, jolla on yksi ulkoelektroni. Se on metalli, reagoi veden kanssa muodostaen vetyä ja emäksisen liuoksen ja muodostaa tyypillisesti ionin, jonka varaus on $+1$. Koska se on ryhmässä natriumia alempana, se on reaktiivisempi kuin natrium.",
+      "criteria": [
+        "Mainitsin, että se on metalli, jolla on yksi ulkoelektroni.",
+        "Ennustin reaktion veden kanssa tai ionin varauksen.",
+        "Vertasin reaktiivisuutta natriumiin ja perustelin sen paikalla."
+      ]
+    }
+  ]
+}

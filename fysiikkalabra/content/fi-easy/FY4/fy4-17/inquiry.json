@@ -34,7 +34,7 @@
         },
         {
           "text": "Yläpintaan, koska yläpinnan päällä on vettä.",
-          "feedback": "Yläpinnan päällä on vettä, mutta alapinnan päällä on enemmän vettä. Alapinta on kuution korkeuden verran syvemmällä, joten sen päällä on korkeampi vesipatsas. Paine riippuu syvyydestä. Alapinta on syvemmällä, joten siellä paine on suurempi."
+          "feedback": "Yläpinnan päällä on vettä, mutta paine riippuu syvyydestä eikä siitä, mitä suoraan pinnan päällä on. Alapinta on kuution korkeuden verran syvemmällä, joten siellä paine on suurempi."
         },
         {
           "text": "Molempiin yhtä suurella paineella, koska kuutio on koko ajan samassa vedessä.",

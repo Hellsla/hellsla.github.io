@@ -3696,3 +3696,17 @@ date	lang	id	file	before	after	source
 2026-12-31	fi-easy	fy5-15	content/fi-easy/FY5/fy5-15/exercises/exercises.json	9b980614b618e21e	6e4cffa29ab24f16	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1208, docs/hyvaksynnat.md
 2026-12-31	fi-easy	fy5-5	content/fi-easy/FY5/fy5-5/exercises/exercises.json	6e7c8075d7d01665	2dbb832b0f1d8ec8	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1208, docs/hyvaksynnat.md
 2026-12-31	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/exercises/exercises.json	7b8fd99c30c095a6	8941e87542401189	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1208, docs/hyvaksynnat.md
+2026-12-30	fi	ke1-4	content/fi/KE1/ke1-4/exit-ticket.json	e3b0c44298fc1c14	f94d99dc6c31192f	B 1196 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 4 ja turvallisuusohjeet"
+2026-12-30	fi	ke1-4	content/fi/KE1/ke1-4/inquiry.json	e3b0c44298fc1c14	2323b472b8d7fea5	B 1196 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 4 ja turvallisuusohjeet"
+2026-12-30	fi	ke1-4	content/fi/KE1/ke1-4/lesson.md	e3b0c44298fc1c14	5689d5f40ac62461	B 1196 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 4 ja turvallisuusohjeet"
+2026-12-30	fi	ke1-4	content/fi/KE1/ke1-4/meta.json	e3b0c44298fc1c14	f560bf3de8df95f0	B 1196 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 4 ja turvallisuusohjeet"
+2026-12-30	fi	ke1-4	lessons/KE1/ke1-4/sim-spec.md	e3b0c44298fc1c14	1b472403f9f2661c	B 1196 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 4 ja turvallisuusohjeet"
+2026-12-30	fi	ke1-4	content/fi/KE1/ke1-4/exercises/exercises.json	e3b0c44298fc1c14	ad4c7188ed1c4df3	B 1196 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 4 ja turvallisuusohjeet"
+2026-12-30	fi	ke1-4	content/fi/KE1/ke1-4/exercises/solutions.md	e3b0c44298fc1c14	c43a311aa1aac8ec	B 1196 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 4 ja turvallisuusohjeet"
+2026-12-30	fi	ke1-5	content/fi/KE1/ke1-5/exit-ticket.json	e3b0c44298fc1c14	c9748933b83cfc84	B 1198 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 5"
+2026-12-30	fi	ke1-5	content/fi/KE1/ke1-5/inquiry.json	e3b0c44298fc1c14	5217785f077074db	B 1198 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 5"
+2026-12-30	fi	ke1-5	content/fi/KE1/ke1-5/lesson.md	e3b0c44298fc1c14	c6c8a06fa2bc744d	B 1198 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 5"
+2026-12-30	fi	ke1-5	content/fi/KE1/ke1-5/meta.json	e3b0c44298fc1c14	35124c1bc0ded7ee	B 1198 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 5"
+2026-12-30	fi	ke1-5	lessons/KE1/ke1-5/sim-spec.md	e3b0c44298fc1c14	83cbebee1d6e7934	B 1198 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 5"
+2026-12-30	fi	ke1-5	content/fi/KE1/ke1-5/exercises/exercises.json	e3b0c44298fc1c14	f867b05a976cbe52	B 1198 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 5"
+2026-12-30	fi	ke1-5	content/fi/KE1/ke1-5/exercises/solutions.md	e3b0c44298fc1c14	264f2739b6d78aea	B 1198 (docs/hyvaksynnat.md): opettaja 2026-12-30 "Hyväksyn luvun 5"

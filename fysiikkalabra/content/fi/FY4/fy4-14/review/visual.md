@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c205df9c74bc5d8b
+CONTENT-HASH: 7fcabc96dd52f31c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json, "Mallin oletukset": with the added sentences the box is one long block; a paragraph break before the sentences on opening the parachute head first would help, if the box allows one.
+(none)
 
 ## Checked
-- delta review, B 1200: the two added sentences read against lesson.md (noin viisinkertainen / yhdeksänkertainen) and the other two languages: same facts and same safety meaning, clear and natural.
-- Opened from the rebuilt page, box open, at 390 and 1280 px (scratchpad/kv/r4m390.png, r4m1280.png): renders fully, no overflow or raw LaTeX.
+- delta review: the one changed string in sim.js, the parachute option "avataan 20 s:n kohdalla". The case ending is now correct and matches the wording in inquiry.json (instructions and the experiment's value label). A native option cannot hold maths, so the plain unit is right there.
+- opened: sim-390, sim-1280, lab-1280, exp-exp-3-390-1. The controls, readout and canvas are intact, with no clipping or overflow. The selects are wide enough for the two added characters (the captures show the closed select with "ei avata", not the longer option).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 5

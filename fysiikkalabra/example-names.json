@@ -3,6 +3,8 @@
   "fi": {
     "ke1-7": "Vesilasin molekyylit",
     "ke1-3": "Natrium ja kalsiumioni",
+    "ke1-4": "Kalsium ja tuntematon alkuaine",
+    "ke1-5": "Neljä ainetta ja kaksi käyrää",
     "fy1-1": "Vetyatomi ja protoni",
     "fy1-2": "Valo Auringosta Neptunukseen",
     "fy1-3": "Vierimisaika ja sen virhearvio",
@@ -118,8 +120,10 @@
     "fy8-16": "Galaksin punasiirtymä"
   },
   "en": {
+    "ke1-5": "Four substances and two cooling curves",
     "ke1-7": "Molecules in a glass of water",
     "ke1-3": "Sodium atom and calcium ion",
+    "ke1-4": "Calcium and an unknown element",
     "fy1-1": "Hydrogen atom and proton",
     "fy1-2": "Light from the Sun to Neptune",
     "fy1-3": "Rolling time and its uncertainty",
@@ -233,5 +237,8 @@
     "fy8-14": "Attenuation of an X-ray beam",
     "fy8-15": "Decay of a neutron",
     "fy8-16": "Redshift of a galaxy"
+  },
+  "fi-easy": {
+    "ke1-5": "Neljä ainetta ja kaksi käyrää"
   }
 }
