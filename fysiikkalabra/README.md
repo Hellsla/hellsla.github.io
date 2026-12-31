@@ -61,10 +61,14 @@ module pages' texts are in the same `content/<lang>/courses.json` under `"_chemi
 A language with `"_chemistry"` has the pages at `site/<lang>/ke/` and the chemistry pages link to it; `check_i18n.py`
 requires all of it then.
 
+**The student's own work works as in physics** (work queue 121.10): the work file, self-assessment, Oma eteneminen and Oma
+itsearvio on a module page with a published chapter, Siirrä edistyminen, Jatka and Tietosuoja's whole-work file and delete.
+The chemistry keys are the chapter ids (`ke1-…`); the chapter opened last is `ruukkilabra:viimeisin-ke`, so the physics
+front page's Jatka never points at chemistry. `ke/` has its own search (`ke/haku.html`, chapters and modules only).
+
 **Still physics only** (not on ke1-7's way; do when needed): `new_course.py`; Sovella itsenäisesti and Esimerkkikoe
-(`practice.py`); routine tasks; theme paths; concept cards and Käsitetakomo; search, the formula index, the simulation gallery,
-the figure catalogue (`figcat.py find`), Luvut and the booklets; the work file, Palautukset and the self-assessment map
-(`SUBMISSION_CHAPTER`, `SELF_ASSESS_COURSES`); a chemistry reading of
+(`practice.py`); routine tasks; theme paths; concept cards and Käsitetakomo; the formula index, the simulation gallery,
+the figure catalogue (`figcat.py find`), Luvut and the booklets; Palautukset (the grading page and the return forms); a chemistry reading of
 formulas in read-aloud; line breaks at a reaction arrow (`mathlayout.py` breaks at relations only); the link from the physics
 front page to `ke/`.
 

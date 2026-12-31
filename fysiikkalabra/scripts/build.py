@@ -104,7 +104,7 @@ if _lt_errs: sys.exit("ERROR: lumatutor.json (scripts/lumatutor.py):\n" + "\n".j
 # only (templates/palautus.js; first FY3-1, then every FY3 chapter); the teacher's side is palautus/ (a local grading
 # page or a Sheets-bound Apps Script), never part of the site.
 SUBMISSION_LANGS = {"fi", "fi-easy", "en"}           # teacher 2026-11-06: also English
-SUBMISSION_CHAPTER = re.compile(r"^fy[1-8]-\d+$|^fy9-[a-z]+(-[a-z]+)*$")   # teacher 2026-11-06: every course FY1-FY8 (was FY3 only) and the FY9 review lessons (units)
+SUBMISSION_CHAPTER = re.compile(r"^(?:fy[1-8]|ke[1-7])-\d+$|^fy9-[a-z]+(-[a-z]+)*$")   # teacher 2026-11-06: every course FY1-FY8 (was FY3 only) and the FY9 review lessons (units); 2026-12-31: chemistry too (121.10)
 
 
 def submits(lang, lesson_id):
@@ -148,7 +148,7 @@ FORMS = submission_forms()
 # first and then every task get a level a-d or x (scripts/inquiry.py sa_fieldset, templates/inquiry.js part 8), kept on
 # the student's device; the submission file carries only the goals' latest levels (templates/palautus.js, version 3,
 # teacher 2026-11-06 evening). FY3 first, then FY1-FY8.
-SELF_ASSESS_COURSES = {"FY1", "FY2", "FY3", "FY4", "FY5", "FY6", "FY7", "FY8", "FY9"}   # teacher 2026-11-06: every chapter with the download button, then the review course FY9
+SELF_ASSESS_COURSES = {"FY1", "FY2", "FY3", "FY4", "FY5", "FY6", "FY7", "FY8", "FY9"} | {f"KE{i}" for i in range(1, 8)}   # teacher 2026-11-06: every chapter with the download button, then the review course FY9; 2026-12-31: chemistry
 
 
 def self_assesses(lang, meta):
@@ -157,7 +157,7 @@ def self_assesses(lang, meta):
 
 def submission_script(lang, lesson_id):
     if not submits(lang, lesson_id): return ""
-    ret = f' data-return="{FORMS_PAGE}"' if FORMS else ""
+    ret = f' data-return="{FORMS_PAGE}"' if FORMS and not courses.is_chemistry(lesson_id) else ""   # palautukset.json has physics groups only
     return f'<script src="palautus.js" data-chapter="{lesson_id}"{ret}></script>'
 
 
@@ -168,7 +168,7 @@ ASSIGNED_IDS = assigned.flat(ASSIGNED)
 
 
 GOAL_PER_OP = 45   # the progress graph's goal line (teacher 2026-11-07): 90 tasks in a 2 op module, 45 in a 1 op one
-COURSE_FILE = {f"FY{i}" for i in range(1, 9)}   # one work file per module (teacher 2026-11-07): FY1-FY8; FY9 keeps the chapter file
+COURSE_FILE = {f"FY{i}" for i in range(1, 9)} | {f"KE{i}" for i in range(1, 8)}   # one work file per module (teacher 2026-11-07): FY1-FY8, KE1-KE7; FY9 keeps the chapter file
 
 
 def self_goals(course, lid, lang):
@@ -229,19 +229,21 @@ def theory_anchors(course, lid, md_text, folder):
     return re.sub(r"^### +.+$", mark, md_text, flags=re.M)
 
 
-def course_block(course, lang):
+def course_block(course, lang, only_ids=None):
     """The module's chapters and their exercise ids (#fl-course) for palautus.js's one work file per module (Tallenna
     työ tiedostoon, Avaa tallennettu työ, Palauta), with the assigned tasks for tehty.js (and the script when there are
     any). Empty outside FY1-FY8 or a language without submissions."""
     if course not in COURSE_FILE or lang not in SUBMISSION_LANGS: return ""
     chs = []
-    for n, l in enumerate(curriculum[course].get("lessons", []), 1):
+    mod = courses.entry(course)
+    for n, l in enumerate(mod.get("lessons", []), 1):
+        if only_ids is not None and l["id"] not in only_ids: continue   # chemistry: only published chapters have a column
         ex = assigned.exercises(course, l["id"])   # the ids are the same in every language
         if ex: chs.append({"id": l["id"], "n": n, "tasks": [e["id"] for items in ex.values() for e in items]})
         goals = self_goals(course, l["id"], lang)
         if goals and chs and chs[-1]["id"] == l["id"]: chs[-1]["goals"] = goals
     given = [i for ids in ASSIGNED.get(course, {}).values() for i in ids]
-    data = {"course": course, "chapters": chs, "assigned": given, "goal": GOAL_PER_OP * curriculum[course].get("op", 2)}
+    data = {"course": course, "chapters": chs, "assigned": given, "goal": GOAL_PER_OP * mod.get("op", 2)}
     return ('<script id="fl-course" type="application/json">' + json.dumps(data, separators=(",", ":")) + "</script>"
             + ('<script src="tehty.js"></script>' if given else ""))
 
@@ -269,12 +271,12 @@ def progress_view(themes, given, block, always=False):
             + block + ("" if given else '<script src="tehty.js"></script>') + '<script src="omaarvio.js"></script><script src="siirto.js"></script><script src="qr-siirto.js"></script><script src="edistyminen.js"></script>')
 
 
-def progress_section(course, lang, mod=None):
+def progress_section(course, lang, mod=None, only_ids=None):
     """The module page's own part (teacher 2026-11-07), after the heading, before the chapters: progress_view and the
     buttons Tallenna työ tiedostoon and Avaa tallennettu työ (palautus.js)."""
-    block = course_block(course, lang) + guidance_module(course, lang)
-    if not block: return ""
-    ret = f' data-return="{FORMS_PAGE}"' if FORMS else ""
+    block = course_block(course, lang, only_ids) + ("" if only_ids is not None else guidance_module(course, lang))
+    if not block or (only_ids is not None and not only_ids): return ""   # a module with nothing published shows no empty grids
+    ret = f' data-return="{FORMS_PAGE}"' if FORMS and not courses.is_chemistry(course) else ""
     themes = [{"t": th["title"], "first": th["first"]} for th in (mod or {}).get("themes", [])]
     view = progress_view(themes, bool(ASSIGNED.get(course)), block)
     return view.replace('</button></div>', '</button><div class="work-tools" id="oma-tyo" hidden></div></div>', 1) + f'<script src="palautus.js" data-course="{course}"{ret}></script>'
@@ -778,24 +780,25 @@ def ahjo_tiles(d, planned):
     return out
 
 
-def resume_texts():
-    return {"resume": T("site.resume"), "go": T("site.resume_go"), "stages": T("site.state_stages"), "started": T("site.state_started"), "stage": T("site.resume_stage"), "clear": T("site.resume_clear"), "clear_label": T("site.resume_clear_label"), "clear_confirm": T("site.resume_clear_confirm")}
+def resume_texts(chem=False):
+    extra = {"last": "ruukkilabra:viimeisin-ke"} if chem else {}   # chemistry pages keep their own "opened last" (templates/jatka.js)
+    return {**extra, "resume": T("site.resume"), "go": T("site.resume_go"), "stages": T("site.state_stages"), "started": T("site.state_started"), "stage": T("site.resume_stage"), "clear": T("site.resume_clear"), "clear_label": T("site.resume_clear_label"), "clear_confirm": T("site.resume_clear_confirm")}
 
 
-def resume_box():
+def resume_box(chem=False):
     """Jatka (design audit 2026-11-10, P0-3): an empty row that templates/jatka.js fills from this browser's own record
     of started chapters; it stays hidden for a reader who has not started one, and without the script. On a module
     page; the front page's large tile does the same there (start_tile, restyle 1b)."""
-    return f'<div class="resume" id="jatka" data-t="{esc(json.dumps(resume_texts(), ensure_ascii=False))}" hidden></div>'
+    return f'<div class="resume" id="jatka" data-t="{esc(json.dumps(resume_texts(chem), ensure_ascii=False))}" hidden></div>'
 
 
-def start_tile(href, num, title):
+def start_tile(href, num, title, chem=False):
     """The front page's large tile (restyle 1b, teacher 2026-12-06, B 287 decisions 1 and 2): in the static page the
     first published chapter and the one button Aloita, so the page is whole without scripts; templates/jatka.js turns
     it into "Olet tässä:" with the chapter to go on with, its stage, Jatka and Tyhjennä for a reader who has started.
     The tile is not a link: its one link is the button, stretched over the tile by site.css."""
     ch = T("site.home_chapters")
-    t = dict(resume_texts(), here=T("site.home_here"), start=T("site.home_start"), done=T("site.home_done"),
+    t = dict(resume_texts(chem), here=T("site.home_here"), start=T("site.home_start"), done=T("site.home_done"),
              chapters=ch["other"], chapters_one=ch["one"], chapter_n=T("site.chapter_n", n="%n"))
     return (f'<div class="tile tile-start" id="jatka" data-t="{esc(json.dumps(t, ensure_ascii=False))}">'
             f'<p class="tile-start-text"><span class="mod-code">{esc(num)}</span><span class="tile-start-title" id="jatka-title">{esc(title)}</span></p>'

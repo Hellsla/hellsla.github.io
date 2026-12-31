@@ -27,7 +27,7 @@ Tietosuoja, …) points one folder up, to the same language's page. The folder i
 import json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
-import module_icons
+import module_icons, haku, inquiry
 
 FILE = ROOT / "kemia/curriculum.json"
 FOLDER = "ke"                       # site/ke/, site/<lang>/ke/
@@ -84,6 +84,7 @@ def _local(html, own, subtitle_from, subtitle_to):
     the folder does not have (the physics site's shared pages, the manifest) points one folder up. The language menu's
     marker stays for build.link_languages."""
     html = html.replace(f"<small>{subtitle_from}</small>", f"<small>{subtitle_to}</small>", 1)
+    html = re.sub(r'(class="brand" href="index\.html" aria-label="[^"]*?)' + re.escape(subtitle_from), lambda m: m.group(1) + subtitle_to, html, count=1)   # the spoken name says what is seen
     def fix(m):
         v = m.group(2)
         if re.match(r"[a-z]+:|#|/|\.\./", v): return m.group(0)
@@ -106,7 +107,7 @@ def _own(d):
     """The pages of site/ke/: the front page, the module pages and every planned chapter's page name (a link to a chapter is
     made only when its page is built)."""
     mods = modules(d)
-    return {"index.html"} | {f"{code}.html" for code, _ in mods} | {f'{l["id"]}.html' for _, m in mods for l in m.get("lessons", [])}
+    return {"index.html", "haku.html"} | {f"{code}.html" for code, _ in mods} | {f'{l["id"]}.html' for _, m in mods for l in m.get("lessons", [])}
 
 
 def write_lesson(b, site, name, html):
@@ -147,10 +148,14 @@ def build(b, site, lang="fi", built=None, cards=None):
         home_crumb = f'<a href="../index.html">{T("site.name")}</a> › '
         def write(name, html):
             (out / name).write_text(_with_mhchem(_local(html, own, esc(T("site.subtitle")), esc(s["subtitle"]))), encoding="utf-8")
-        tiles = ""
+        tiles = ""; big_tile = ""
         for code, m in mods:
             slots = m["lessons"]
-            tiles += b.home_tile(f"{code}.html", code, code, m["title"], m["question"])
+            chapters = [(f'{l["id"]}.html', i, l["title"]) for i, l in enumerate(slots, 1) if l["id"] in built_ids]
+            tiles += b.home_tile(f"{code}.html", code, code, m["title"], m["question"], chapters)
+            if chapters and not big_tile:     # the large tile as on the physics front page: the first published chapter
+                big_tile = b.start_tile(chapters[0][0], f'{code} · {T("site.chapter_n", n=chapters[0][1])}', chapters[0][2], chem=True)
+            progress = b.progress_section(code, lang, m, only_ids={l["id"] for l in slots if l["id"] in built_ids})
             local = m["type"] == "paikallinen"
             kind = "" if local else (T("site.course_type_required") if m["type"] == "pakollinen" else T("site.course_type_optional"))
             eyebrow = code if local else f'{code} · {T("site.credits", n=m["op"])} · {kind}'
@@ -162,22 +167,30 @@ def build(b, site, lang="fi", built=None, cards=None):
             body = (notes + f'<div class="mod-head">{module_icons.img(code, 56, "mod-head-icon")}<div><span class="eyebrow">{eyebrow}</span><h1>{esc(m["title"])}</h1></div></div>'
                     f'<p class="lead">{esc(m["question"])}</p>'
                     f'<p class="mod-status">{T.count("site.lessons_planned", len(slots))}</p>'
-                    f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, built_ids, legacy_ids, cards or {})}'
+                    + progress + (b.resume_box(chem=True) if chapters else "")
+                    + f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, built_ids, legacy_ids, cards or {})}'
                     + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{esc(s["goals_lead"]) if "goals_lead" in s else T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")
-                    + (f'<h2 id="sisallot">{esc(s["contents"])}</h2><ul>{contents}</ul>' if contents else ""))
+                    + (f'<h2 id="sisallot">{esc(s["contents"])}</h2><ul>{contents}</ul>' if contents else "")
+                    + ('<script src="jatka.js"></script>' if chapters else ""))
             desc = s["course_description"].replace("{{code}}", code).replace("{{title}}", m["title"]).replace("{{n}}", str(len(slots)))
             write(f"{code}.html", b.page(T("site.course_title", code=code, title=m["title"]), body,
                                          f'{home_crumb}<a href="index.html">{esc(s["label"])}</a> › {code}', f"{code}.html", desc, main_class="reading module-page"))
         home = (f'<section class="home-intro" aria-labelledby="h-intro"><h1 id="h-intro">{T("site.home_h1")}</h1>'
-                f'<p class="lead">{esc(s["home_sub"])}</p></section>'
+                f'<p class="lead">{esc(s["home_sub"])}</p>'
+                f'<div class="home-search">{b.search_box(lang)}</div></section>{big_tile}'
                 f'<section class="catalogue" id="moduulit" aria-labelledby="h-modules"><h2 id="h-modules" class="visually-hidden">{T("site.modules")}</h2>'
-                f'<ul class="tiles">{tiles}</ul></section>')
+                f'<ul class="tiles">{tiles}</ul></section>' + ('<script src="jatka.js"></script>' if big_tile else ""))
         write("index.html", b.front_chrome(b.page(s["home_title"], home, home_crumb + esc(s["label"]), "index.html", s["home_description"], main_class="home",
                                                   full_title=f'{T("site.name")} — {s["subtitle"]}')))
+        write("haku.html", b.page(T("haku.title"), f'<h1>{esc(T("haku.title"))}</h1>{b.search_box(lang, autofocus=True)}',
+                                  home_crumb + f'<a href="index.html">{esc(s["label"])}</a> › {esc(T("haku.title"))}', "haku.html", T("haku.placeholder"), main_class="reading haku-page"))
+        # the chemistry section's own index (scripts/haku.py): chapters and modules only, so the physics search stays as it is (B 1153)
+        search = haku.write(lang, out, modules=mods, built=built_ids, kaava_mods=[], sim_mods=[], local={}, units=[], pages=[],
+                            labels={**dict(inquiry.stages()), "exercises": inquiry.exercises_title()}, type_words={"s": "", "f": "", "k": ""})
         b.chapter_nav(out, mods, built_ids, set())
     finally:
         b.UP, b.URL = up, url
-    return sorted((out / n).relative_to(site).as_posix() for n in ["index.html"] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
+    return sorted((out / n).relative_to(site).as_posix() for n in ["index.html", "haku.html", search] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
 
 
 if __name__ == "__main__":
