@@ -7,3 +7,7 @@
 **Katselmointi (avoimesti):** viimeiset kierrokset olivat samojen katselmoijien delta-tarkistuksia (muutosluettelo ja uudet kuvat), vaikka `reviews.py` ehdotti täyttä
 katselmusta, koska kuvat muuttuivat (koordinaattorin päätös 2026-12-30). Kaikki muuttuneet kuvat katsottiin kaappauksina. Turvallisuuslauseet ja koeohjeet
 ovat luonnoksia ja odottavat opettajan hyväksyntää.
+
+## Käännökset (2026-12-31)
+
+`en/` ja `fi-easy/`: `sivu-1280-osaNN.jpg`, koko luku 1280 px:n leveydellä opettajanäkymässä (`?ratkaisut=1`): tehtävät, ratkaisut, esimerkin vaiheet ja kokeet auki.
