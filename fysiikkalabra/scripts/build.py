@@ -780,6 +780,14 @@ def ahjo_tiles(d, planned):
     return out
 
 
+def availability(done, n):
+    """Concrete labels for a module: (main, extra), e.g. ("8 oppituntia", "") or ("2 oppituntia saatavilla", "14 tulossa").
+    done is what this language's build published, never a hardcoded count. Physics and chemistry module pages."""
+    if not done: return T.count("site.lessons_planned", n), ""
+    if done == n: return T.count("site.lessons_all", done), ""
+    return T.count("site.lessons_available", done), T.count("site.lessons_coming", n - done)
+
+
 def resume_texts(chem=False):
     extra = {"last": "ruukkilabra:viimeisin-ke"} if chem else {}   # chemistry pages keep their own "opened last" (templates/jatka.js)
     return {**extra, "resume": T("site.resume"), "go": T("site.resume_go"), "stages": T("site.state_stages"), "started": T("site.state_started"), "stage": T("site.resume_stage"), "clear": T("site.resume_clear"), "clear_label": T("site.resume_clear_label"), "clear_confirm": T("site.resume_clear_confirm")}
@@ -1770,12 +1778,6 @@ def build_language(lang):
     # counts or credits). Every module has its tile, with or without published lessons in this language.
     # Availability is what this language's build published (built_ids, practice_built), never a hardcoded count: the
     # module page says it.
-    def availability(done, n):
-        """Concrete labels for a module: (main, extra), e.g. ("8 oppituntia", "") or ("2 oppituntia saatavilla", "14 tulossa")."""
-        if not done: return T.count("site.lessons_planned", n), ""
-        if done == n: return T.count("site.lessons_all", done), ""
-        return T.count("site.lessons_available", done), T.count("site.lessons_coming", n - done)
-
     catalogue = ""; big_tile = ""
     for code, mod in modules:
         slots = mod.get("lessons", [])

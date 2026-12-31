@@ -166,7 +166,7 @@ def build(b, site, lang="fi", built=None, cards=None):
                             for l in slots if l["id"] not in built_ids) if several else ""
             body = (notes + f'<div class="mod-head">{module_icons.img(code, 56, "mod-head-icon")}<div><span class="eyebrow">{eyebrow}</span><h1>{esc(m["title"])}</h1></div></div>'
                     f'<p class="lead">{esc(m["question"])}</p>'
-                    f'<p class="mod-status">{T.count("site.lessons_planned", len(slots))}</p>'
+                    f'<p class="mod-status">{" · ".join(x for x in b.availability(sum(l["id"] in built_ids for l in slots), len(slots)) if x)}</p>'
                     + progress + (b.resume_box(chem=True) if chapters else "")
                     + f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, built_ids, legacy_ids, cards or {})}'
                     + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{esc(s["goals_lead"]) if "goals_lead" in s else T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")

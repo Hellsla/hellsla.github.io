@@ -49,10 +49,16 @@ Syy lähes kaikkeen oli sama: komponentit tunnistivat vain `fy`-tunnukset. Kemia
 
 ## Ehdotus: itsearvioväitteet (ei julkaistu)
 
-Sarake "Nyt" näkyy sivulla tämän muutoksen jälkeen. Fysiikassa väitteet ovat omia tekstejä (`itsearvio/<kieli>.json`). Jos hyväksyt, ehdotukset lisätään sinne; selkosuomi käyttää silloin suomen väitteitä, kuten fysiikassa.
+Sarake "Nyt" näkyy sivulla tämän muutoksen jälkeen (ke1-1 ja ke1-2 haarasta `claude/ke1-1`, c9d43e05, kun #2263 on yhdistetty). Fysiikassa väitteet ovat omia tekstejä (`itsearvio/<kieli>.json`). Jos hyväksyt, ehdotukset lisätään sinne; selkosuomi käyttää silloin suomen väitteitä, kuten fysiikassa.
 
 | Luku · väite | Nyt | Ehdotus (fi) | Ehdotus (en) |
 |---|---|---|---|
+| ke1-1 · 1 | Opin lukemaan kemikaalipakkauksen varoitusmerkit ja ohjeet. | Osaan lukea kemikaalipakkauksen varoitusmerkit ja ohjeet. | I can read the hazard pictograms and instructions on a chemical package. |
+| ke1-1 · 2 | Opin valitsemaan tilanteeseen sopivat suojavarusteet. | Osaan valita tilanteeseen sopivat suojavarusteet. | I can choose protective equipment that suits the situation. |
+| ke1-1 · 3 | Opin arvioimaan, voiko turvallisuustiedon lähteeseen luottaa. | Pystyn arvioimaan, voiko turvallisuustiedon lähteeseen luottaa. | I can evaluate whether a source of safety information can be trusted. |
+| ke1-2 · 1 | Opin kuvaamaan, miten kemiaa käytetään eri ammateissa. | Osaan kuvata, miten kemiaa käytetään eri ammateissa. | I can describe how chemistry is used in different occupations. |
+| ke1-2 · 2 | Opin etsimään sinua kiinnostavaan työhön johtavan koulutuksen. | Osaan etsiä minua kiinnostavaan työhön johtavan koulutuksen. | I can find the education that leads to a job that interests me. |
+| ke1-2 · 3 | Opin arvioimaan, voiko ala- tai opintotietoa antavaan lähteeseen luottaa. | Pystyn arvioimaan, voiko ala- tai opintotietoa antavaan lähteeseen luottaa. | I can evaluate whether a source of career or study information can be trusted. |
 | ke1-3 · 1 | Opin päättelemään atomin ja ionin protonien, neutronien ja elektronien lukumäärät. | Osaan päätellä atomin ja ionin protonien, neutronien ja elektronien lukumäärät. | I can work out the numbers of protons, neutrons and electrons in an atom and an ion. |
 | ke1-3 · 2 | Opin piirtämään atomin elektronikuorimallin. | Osaan piirtää atomin elektronikuorimallin. | I can draw the electron shell model of an atom. |
 | ke1-3 · 3 | Opin selittämään liekin värin elektronien energiatasojen avulla. | Pystyn selittämään liekin värin elektronien energiatasojen avulla. | I can explain flame colour using the energy levels of electrons. |
