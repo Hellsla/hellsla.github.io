@@ -1,0 +1,21 @@
+{
+  "id": "ke1-2",
+  "course": "KE1",
+  "title": "Chemistry in working life and further studies",
+  "goals": [
+    "LOPS KE1: the importance of chemistry in the world of work and further studies",
+    "LOPS KE1: learns about the professions and opportunities for further studies in the field of chemistry",
+    "LOPS KE1: can evaluate the reliability of information sources"
+  ],
+  "prerequisites": [
+    "ke1-1"
+  ],
+  "glossary": [
+    "life cycle",
+    "circular economy",
+    "chemical industry"
+  ],
+  "sim": false,
+  "solutions": "all",
+  "image": false
+}

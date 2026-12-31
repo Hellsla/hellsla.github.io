@@ -273,5 +273,170 @@
     "checked": "2026-12-30",
     "width": 1440,
     "height": 960
+  },
+  "ke1-2-kemikaalitehdas-oulu.webp": {
+    "title": "Kemira factory in Oulu Jun2011 001",
+    "creator": "Methem (Mikko J. Putkonen)",
+    "source": "https://commons.wikimedia.org/wiki/File:Kemira_factory_in_Oulu_Jun2011_001.jpg",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-31",
+    "width": 1200,
+    "height": 800
+  },
+  "ke1-2-pipetointirobotti.webp": {
+    "title": "BioMek FX P200 96 liquid handling robot",
+    "creator": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "source": "https://commons.wikimedia.org/wiki/File:BioMek_FX_P200_96_liquid_handling_robot.jpg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-31",
+    "width": 1200,
+    "height": 675
+  },
+  "ke1-2-romuakut.webp": {
+    "title": "Pallet of scrap lead-acid automotive batteries (wide view)",
+    "creator": "Lack Thereof (English Wikipedia)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pallet_of_scrap_lead-acid_automotive_batteries_(wide_view).jpg",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-31",
+    "width": 1200,
+    "height": 900
+  },
+  "ghs-explos.svg": {
+    "title": "GHS-pictogram-explos",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-explos.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-flamme.svg": {
+    "title": "GHS-pictogram-flamme",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-flamme.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-rondflam.svg": {
+    "title": "GHS-pictogram-rondflam",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-rondflam.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-bottle.svg": {
+    "title": "GHS-pictogram-bottle",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-bottle.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-acid.svg": {
+    "title": "GHS-pictogram-acid",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-acid.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 735,
+    "height": 735
+  },
+  "ghs-skull.svg": {
+    "title": "GHS-pictogram-skull",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-skull.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 735,
+    "height": 735
+  },
+  "ghs-exclam.svg": {
+    "title": "GHS-pictogram-exclam",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-exclam.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 5790,
+    "height": 5790
+  },
+  "ghs-silhouette.svg": {
+    "title": "GHS-pictogram-silhouette",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-silhouette.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 919,
+    "height": 919
+  },
+  "ghs-pollu.svg": {
+    "title": "GHS-pictogram-pollu",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-pollu.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 735,
+    "height": 735
+  },
+  "ke1-1-suojakasine.webp": {
+    "title": "Alix Rodowa in the lab",
+    "creator": "R. Wilson/NIST",
+    "source": "https://www.nist.gov/image/alix-rodowa-lab",
+    "licence": "public domain",
+    "licence_url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "edit": "Rajattu käteen ja pulloihin (henkilö rajattu pois), WebP",
+    "checked": "2026-12-31",
+    "width": 1020,
+    "height": 900
+  },
+  "ke1-1-pullon-etiketti.webp": {
+    "title": "SRM 1989 bottle",
+    "creator": "R. Wilson/NIST",
+    "source": "https://www.nist.gov/image/srm-1989-bottle",
+    "licence": "public domain",
+    "licence_url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "edit": "Rajattu niin, että organisaation logo ja yhteystiedot jäivät pois, WebP",
+    "checked": "2026-12-31",
+    "width": 1500,
+    "height": 1237
+  },
+  "ke1-1-palokoe.webp": {
+    "title": "Fire test (dsc_8064)",
+    "creator": "F. Webber/NIST",
+    "source": "https://www.nist.gov/image/dsc8064editedjpg",
+    "licence": "public domain",
+    "licence_url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-31",
+    "width": 1600,
+    "height": 1068
   }
 }
